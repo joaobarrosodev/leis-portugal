@@ -1,0 +1,7 @@
+###### Artigo 30.º — Direitos adquiridos específicos dos médicos generalistas
+
+1. Cabe a cada Estado-Membro determinar os direitos adquiridos. Contudo, cada um deles deverá considerar como adquirido o direito de exercer a actividade de médico generalista no âmbito do respectivo sistema nacional de segurança social, sem o título de formação constante do ponto 5.1.4 do anexo V, a todos os médicos que beneficiem desse direito na data de referência mencionada no mesmo ponto, por força das disposições aplicáveis à profissão de médico que facultam o acesso às actividades profissionais de médico com formação de base, que nessa data se encontrem estabelecidos no respectivo território e tenham beneficiado do disposto no artigo 21.º ou no artigo 23.º
+
+As autoridades competentes de cada Estado-Membro emitirão a favor dos médicos titulares de direitos adquiridos por força do primeiro parágrafo, e a seu pedido, um certificado atestando o direito de exercer a actividade de médico generalista no âmbito do seu sistema nacional de segurança social, sem o título de formação constante do ponto 5.1.4 do anexo V.
+
+2. Cada Estado-Membro reconhecerá os certificados referidos no segundo parágrafo do n.º 1, emitidos a favor dos nacionais de Estados-Membros por outros Estados-Membros, atribuindo-lhes efeitos idênticos, no seu território, aos dos títulos de formação por si concedidos e que permitem o exercício da actividade de médico generalista no âmbito do seu sistema nacional de segurança social.

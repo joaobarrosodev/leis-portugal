@@ -1,0 +1,3 @@
+###### Artigo 39.º — Direitos adquiridos específicos dos veterinários
+
+Sem prejuízo do n.º 4 do artigo 23.º, no que respeita aos nacionais dos Estados-Membros cujos títulos de formação de veterinário tenham sido concedidos pela Estónia ou cuja formação tenha sido iniciada naquele país antes de 1 de Maio de 2004, os Estados-Membros reconhecerão esses títulos quando acompanhados de um certificado comprovativo de que as pessoas em causa se dedicaram efectiva e licitamente, no território da Estónia, às actividades em causa durante, pelo menos, cinco anos consecutivos no decurso dos sete anos anteriores à emissão do certificado.
