@@ -10,13 +10,21 @@ Manda o Governo, pelos Ministros da Educação e do Emprego e da Segurança Soci
 
 1.º São criados os cursos de:
 
-a) Técnico de electrónica/instrumentação industrial;
+a) (Revogada.)
 
-b) Técnico de informática - gestão;
+> Alterado pelo/a [Portaria n.º 896/2005](https://diariodarepublica.pt/dr/detalhe/portaria/896-2005-147659), publicado em 2005-09-26.
 
-c) Química tecnológica/técnico fabril;
+b) (Revogada.)
 
-d) Química tecnológica/analista de laboratório;
+> Alterado pelo/a [Portaria n.º 913/2005](https://diariodarepublica.pt/dr/detalhe/portaria/913-2005-147640), publicado em 2005-09-26.
+
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 886/2004](https://diariodarepublica.pt/dr/detalhe/portaria/886-2004-505652), publicado em 2004-07-21.
+
+d) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 890/2004](https://diariodarepublica.pt/dr/detalhe/portaria/890-2004-505656), publicado em 2004-07-21.
 
 cujos planos de estudo se anexam.
 
