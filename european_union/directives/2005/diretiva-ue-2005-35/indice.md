@@ -38,20 +38,28 @@
 
 [Artigo 18.º — Destinatários](artigo-0018.md)
 
+## ANEXO
+
+### Resumo, para efeitos de referência, das regras da Convenção Marpol 73/78 relativas às descargas de hidrocarbonetos e de substâncias líquidas nocivas, a que se refere o ponto 2 do artigo 2.º
+
+[Parte I: Hidrocarbonetos (Convenção Marpol 73/78, anexo I)](anexo/parte-i-hidrocarbonetos-convencao-marpol-73-78-anexo-i.md)
+
+[Parte II: Substâncias líquidas nocivas (anexo II da Convenção Marpol 73/78)](anexo/parte-ii-substancias-liquidas-nocivas-anexo-ii-da-convencao.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc1-L_2005255PT.01001101-E0001) [JO C 220 de 16.9.2003, p. 72](http://publications.europa.eu/resource/oj/JOC_2003_220_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0001)) JO C 220 de 16.9.2003, p. 72.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc2-L_2005255PT.01001101-E0002) Parecer do Parlamento Europeu de 13 de Janeiro de 2004 ([JO C 92 E de 16.4.2004, p. 77](http://publications.europa.eu/resource/oj/JOC_2004_092_E_TOC)), Posição Comum do Conselho de 7 de Outubro de 2004 ([JO C 25 E de 1.2.2005, p. 29](http://publications.europa.eu/resource/oj/JOC_2005_025_E_TOC)), Posição do Parlamento Europeu de 23 de Fevereiro de 2005 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 12 de Julho de 2005.
+> ([^2^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 13 de Janeiro de 2004 (JO C 92 E de 16.4.2004, p. 77), Posição Comum do Conselho de 7 de Outubro de 2004 (JO C 25 E de 1.2.2005, p. 29), Posição do Parlamento Europeu de 23 de Fevereiro de 2005 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 12 de Julho de 2005.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc3-L_2005255PT.01001101-E0003) Ver p. 164 do presente Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0003)) Ver p. 164 do presente Jornal Oficial.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc4-L_2005255PT.01001101-E0004) [JO L 208 de 5.8.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_208_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 724/2004 ([JO L 129 de 29.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_129_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0004)) JO L 208 de 5.8.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 724/2004 (JO L 129 de 29.4.2004, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc5-L_2005255PT.01001101-E0005) [JO L 332 de 28.12.2000, p. 81](http://publications.europa.eu/resource/oj/JOL_2000_332_R_TOC). Directiva alterada pela Directiva 2002/84/CE ([JO L 324 de 29.11.2002, p. 53](http://publications.europa.eu/resource/oj/JOL_2002_324_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0005)) JO L 332 de 28.12.2000, p. 81. Directiva alterada pela Directiva 2002/84/CE (JO L 324 de 29.11.2002, p. 53).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc6-L_2005255PT.01001101-E0006) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc7-L_2005255PT.01001101-E0007) Decisão n.º 2850/2000/CE do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2000, que define um quadro comunitário para a cooperação no domínio da poluição marinha acidental ou deliberada ([JO L 332 de 28.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_332_R_TOC)). Decisão alterada pela Decisão n.º 787/2004/CE ([JO L 138 de 30.4.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_138_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0007)) Decisão n.º 2850/2000/CE do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2000, que define um quadro comunitário para a cooperação no domínio da poluição marinha acidental ou deliberada (JO L 332 de 28.12.2000, p. 1). Decisão alterada pela Decisão n.º 787/2004/CE (JO L 138 de 30.4.2004, p. 12).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/e6a25180-e5fa-40f9-b696-8106994d6547.0017.03/DOC_1#ntc8-L_2005255PT.01001101-E0008) [JO L 324 de 29.11.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_324_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 415/2004 da Comissão ([JO L 68 de 6.3.2004, p. 10](http://publications.europa.eu/resource/oj/JOL_2004_068_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#src.E0008)) JO L 324 de 29.11.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 415/2004 da Comissão (JO L 68 de 6.3.2004, p. 10).
