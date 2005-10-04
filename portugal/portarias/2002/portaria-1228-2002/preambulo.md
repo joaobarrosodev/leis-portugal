@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Ficam sujeitos ao regime cinegético especial os prédios rústicos denominados por Herdades do Sobral, Vinha Bela do Cortiço, Queijo e Terrinha, sitos nas freguesias de Nossa Senhora do Bispo e Nossa Senhora da Vila, município de Montemor-o-Novo, com uma área de 583,15 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
 
-2.º Pela presente portaria é concessionada, pelo período de 12 anos, à Associação de Caçadores da Herdade dos Valagões e anexas, com o número de pessoa colectiva 504805410 e sede na Rua de Avis, 54, Montemor-o-Novo, a zona de caça associativa da Herdade dos Valagões (processo n.º 3102-DGF).
+2.º Pela presente portaria é concessionada, pelo período de 12 anos, à Associação de Caçadores da Herdade dos Valagões e anexas, com o número de pessoa colectiva 504805410 e sede na Rua de Avis, 54, Montemor-o-Novo, a zona de caça associativa da Herdade do Queijo, Sobral e outras (processo n.º 3102-DGRF).
+
+> Alterado pelo/a [Portaria n.º 947/2005](https://diariodarepublica.pt/dr/detalhe/portaria/947-2005-149399), publicado em 2005-09-29.
 
 3.º A zona de caça associativa será obrigatoriamente sinalizada com tabuletas do modelo n.º 4 e sinal do modelo n.º 10 definidos na [Portaria n.º 1103/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1103-2000-594974), de 23 de Novembro.
 
@@ -18,4 +20,6 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, Fernando António de Miranda Guedes Bianchi de Aguiar, Secretário de Estado do Desenvolvimento Rural, em 12 de Agosto de 2002.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2002/09/204b00/62666266.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2005/09/188b00/58695869.pdf)
+
+> Alterado pelo/a [Portaria n.º 947/2005](https://diariodarepublica.pt/dr/detalhe/portaria/947-2005-149399), publicado em 2005-09-29.
