@@ -8,9 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios [([^1])](http://publications.europa.eu/resource/cellar/921e1064-6246-4bd5-be43-6f6a47ad5773.0016.03/DOC_1#ntr1-L_2005075PT.01003301-E0001), nomeadamente o n.º 11, segundo parágrafo, do artigo 6.º,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^1^](http://publications.europa.eu/resource/cellar/3e5f9302-dd73-4a9a-80fe-3b37a1842664.0016.03/DOC_1#E0001)), nomeadamente o n.º 11, segundo parágrafo, do artigo 6.º,
 
 (1) O anexo III A da Directiva 2000/13/CE estabelece uma lista de ingredientes alimentares a indicar no rótulo visto que podem potencialmente provocar reacções indesejáveis em indivíduos sensíveis.
 
