@@ -1,4 +1,4 @@
-###### ARTIGO 4.º
+###### Artigo 4.º
 
 A presente lei entra em vigor no dia 1 de Janeiro de 1986.
 
