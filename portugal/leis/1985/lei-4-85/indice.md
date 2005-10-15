@@ -56,9 +56,11 @@
 
 [Artigo 20.º — (Regime fiscal)](artigo-0020.md)
 
-### Capítulo VII — Ministros da República para as regiões autónomas
+### Capítulo VII — Representantes da República nas Regiões Autónomas
 
-[Artigo 21.º — (Remunerações dos ministros da República para as regiões autónomas)](artigo-0021.md)
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, Suplemento n.º 1, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-15
+
+[Artigo 21.º — (Remunerações dos Representantes da República nas Regiões Autónomas)](artigo-0021.md)
 
 [Artigo 22.º — (Residência oficial)](artigo-0022.md)
 
