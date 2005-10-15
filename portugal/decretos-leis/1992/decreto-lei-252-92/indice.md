@@ -70,7 +70,7 @@
 
 [Artigo 19.º — Contagem de tempo de serviço](artigo-0019.md)
 
-[Artigo 20.º — Direito de opção](artigo-0020.md)
+[Artigo 20.º — Segurança social](artigo-0020.md)
 
 [Artigo 21.º — Exercício do direito de opção](artigo-0021.md)
 

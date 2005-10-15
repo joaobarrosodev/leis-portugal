@@ -11,3 +11,5 @@
 5 - No caso de o pagamento das contribuições correspondentes à bonificação se efectuar em prestações, tal facto não impede a passagem do beneficiário à situação de pensionista, se reunir as condições exigidas, mas tal pagamento só produzirá todos os seus efeitos a partir do momento em que se encontre liquidada a totalidade das contribuições referentes ao período de bonificação invocado, circunstância que dá lugar ao recálculo do valor da pensão.
 
 6 - Caso o governador ou vice-governador civil tenha falecido sem ter requerido a contagem do período invocado para a bonificação, podem os requerentes das prestações por morte fazê-lo por ocasião da entrega do respectivo requerimento, sem prejuízo do prévio pagamento das contribuições acrescidas a que se referem os números anteriores.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-15

@@ -11,3 +11,5 @@
 a) Contem mais de 60 anos de idade e 20 anos de serviço;
 
 b) Reúnam 30 anos de serviço, independentemente da respectiva idade.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-15

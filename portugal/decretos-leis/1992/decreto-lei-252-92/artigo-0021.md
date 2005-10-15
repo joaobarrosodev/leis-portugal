@@ -13,3 +13,5 @@
 6 - As taxas a que se refere o número anterior são as vigentes à data do pedido de transferência.
 
 7 - A transferência de valores a que se referem os números anteriores determina a alteração dos correspondentes registos nas instituições de segurança social.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-15
