@@ -4,7 +4,7 @@ No caso dos tomates, pêssegos e peras, os pedidos de ajuda (por produto) conter
 
 a) O nome e o endereço da organização de produtores;
 
-b) A quantidade objecto do pedido de ajuda, não podendo essa quantidade, discriminada por contrato, exceder a quantidade admitida à transformação, depois de deduzidas as taxas de depreciação por falta de requisitos aplicadas;
+b) A quantidade objecto do pedido de ajuda, não podendo essa quantidade, discriminada por contrato e, eventualmente, por nível de ajuda aplicável no Estado-Membro de produção da matéria-prima, exceder a quantidade admitida à transformação, depois de deduzidas as taxas de depreciação por falta de requisitos aplicadas;
 
 c) O preço médio de venda referente à quantidade entregue no âmbito de contratos;
 

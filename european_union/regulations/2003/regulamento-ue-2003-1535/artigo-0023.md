@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Apresentação dos pedidos de ajuda
 
-1. As organizações de produtores de tomates, pêssegos ou peras apresentarão os seus pedidos de ajuda às autoridades competentes do Estado-Membro onde tiverem a sua sede social, desde que, no anexo III do Regulamento (CE) n.º 2201/96, seja definido para o Estado-Membro um limiar de transformação para o produto em causa. As quantidades objecto dos pedidos serão imputadas ao limiar do Estado-Membro.
+1. [**►M6**](http://publications.europa.eu/resource/celex/32005R1663) As organizações de produtores de tomates, pêssegos ou peras apresentarão os seus pedidos de ajuda às autoridades competentes do Estado-Membro onde tiverem a sua sede social, desde que, no anexo III do Regulamento (CE) n.º 2201/96, seja fixado para o Estado-Membro um limiar de transformação para o produto em causa. As quantidades objecto dos pedidos serão imputadas ao limiar do Estado-Membro em que foi produzida a matéria-prima.**◄**
 
 Os transformadores de ameixas secas ou de figos secos apresentarão os seus pedidos de ajuda às autoridades competentes do Estado-Membro em que tiver tido lugar a transformação.
 
