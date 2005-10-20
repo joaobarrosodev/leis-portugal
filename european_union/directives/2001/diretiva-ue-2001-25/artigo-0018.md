@@ -14,7 +14,7 @@ c) Na falta de uma decisão de reconhecimento do país terceiro em causa dentro 
 
 d) Um Estado-Membro pode decidir, relativamente aos navios que arvorem o seu pavilhão, autenticar certificados emitidos por países terceiros reconhecidos pela Comissão, tendo em conta o disposto nos pontos 4 e 5 do anexo II;
 
-e) Os reconhecimentos de certificados emitidos por países terceiros reconhecidos e publicados no *Jornal Oficial da União Europeia*, série C, antes de […] ([^12^](http://publications.europa.eu/resource/cellar/cefab9b1-eb7a-46fb-b410-33e9d8ceaada.0010.03/DOC_1#E0012)) mantêm-se válidos. Estes reconhecimentos podem ser utilizados por todos os Estados-Membros, excepto se tiverem sido posteriormente retirados pela Comissão nos termos do artigo 18.ºA;
+e) Os reconhecimentos de certificados emitidos por países terceiros reconhecidos e publicados no *Jornal Oficial da União Europeia*, série C, antes de […] ([^12^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#E0012)) mantêm-se válidos. Estes reconhecimentos podem ser utilizados por todos os Estados-Membros, excepto se tiverem sido posteriormente retirados pela Comissão nos termos do artigo 18.ºA;
 
 f) A Comissão elabora e actualiza a lista dos países terceiros reconhecidos. A lista será publicada no *Jornal Oficial da União Europeia*, série C.
 

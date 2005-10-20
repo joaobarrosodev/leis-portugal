@@ -1,3 +1,3 @@
 ###### Artigo 4.º — Certificado
 
-Entende-se por "certificado" qualquer documento válido, seja qual for a sua denominação, emitido pela autoridade competente de um Estado-Membro, ou com a sua autorização, que habilite o titular a desempenhar as funções indicadas nesse documento ou autorizadas pelos regulamentos nacionais.
+Por certificado entende-se qualquer documento válido, seja qual for o nome pelo qual é designado, emitido pela autoridade competente, ou em nome desta, de um Estado-Membro, em conformidade com o artigo 5.º e com os requisitos do anexo I.

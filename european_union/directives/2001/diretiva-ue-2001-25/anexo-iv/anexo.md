@@ -50,7 +50,7 @@
 | Artigo 12.º | Artigo 22.º |
 | Artigo 13.º | Artigo 23.º |
 | Artigo 13.ºA | Artigo 24.º |
-| — | Artigo 25.º [(^1^)](http://publications.europa.eu/resource/cellar/cefab9b1-eb7a-46fb-b410-33e9d8ceaada.0010.03/DOC_1#E0014) |
+| — | Artigo 25.º [(^1^)](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#E0014) |
 | Artigo 14.º | Artigo 26.º |
 | — | Artigo 27.º |
 | — | Artigo 28.º |
