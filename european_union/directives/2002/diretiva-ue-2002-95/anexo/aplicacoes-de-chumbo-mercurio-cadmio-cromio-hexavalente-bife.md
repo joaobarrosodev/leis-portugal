@@ -1,0 +1,43 @@
+### Aplicações de chumbo, mercúrio, cádmio, crómio hexavalente, bifenilos polibromados (PBB) ou éteres difenílicos polibromados (PBDE) isentas do disposto no n.º 1 do artigo 4.º
+
+1. Mercúrio em lâmpadas fluorescentes compactas que não ultrapasse 5 mg por lâmpada
+
+2. Mercúrio em lâmpadas fluorescentes clássicas de utilização geral que não exceda: — halofosfato 10 mg — trifosfato de duração normal 5 mg — trifosfato de longa duração 8 mg
+
+— halofosfato 10 mg
+
+— trifosfato de duração normal 5 mg
+
+— trifosfato de longa duração 8 mg
+
+3. Mercúrio em lâmpadas fluorescentes clássicas para fins especiais
+
+4. Mercúrio noutras lâmpadas não especificamente mencionadas no presente anexo
+
+5. Chumbo no vidro de tubos de raios catódicos, componentes electrónicos e lâmpadas fluorescentes
+
+6. Chumbo como elemento de liga em aço contendo até 0,35 % de chumbo em peso, alumínio contendo até 0,4 % de chumbo em peso e como liga de cobre contendo até 4 % de chumbo em peso
+
+7. — Chumbo em soldas com alta temperatura de fusão (isto é, ligas à base de chumbo com um teor de chumbo igual ou superior a 85 % em massa); — Chumbo em soldas para servidores, sistemas de armazenamento de dados, incluindo sistemas matriciais, equipamento de infra-estrutura de rede para comutação, sinalização e transmissão e para gestão de redes de telecomunicações; — Chumbo em componentes electrónicos de cerâmica (por exemplo, dispositivos piezoelectrónicos).
+
+8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7e962677-c0b8-4031-beb4-cec9580bd01e.0016.03/DOC_1#E0013)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/7e962677-c0b8-4031-beb4-cec9580bd01e.0016.03/DOC_1#E0014)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
+
+9. Crómio hexavalente como anticorrosivo de sistemas de arrefecimento de aço ao carbono em frigoríficos de absorção
+
+9A. DecaBDE em polímeros
+
+9B. Chumbo em casquilhos e buchas de chumaceiras de bronze plúmbico
+
+10. No âmbito do procedimento referido no n.º 2 do artigo 7.º, a Comissão deverá avaliar prioritariamente as aplicações de: — deca BDE — mercúrio em lâmpadas fluorescentes clássicas para fins especiais — chumbo em soldas para servidores, sistemas de armazenagem de dados e de *arrays* de armazenagem, bem como em soldas para equipamento de infra-estrutura de rede para comutação, sinalização, transmissão e gestão de redes de telecomunicações (com o objectivo de fixar um prazo específico para esta isenção) — lâmpadas de incandescência a fim de determinar o mais rapidamente possível se estes pontos devem ser alterados em conformidade.
+
+11. Chumbo utilizado em sistemas de conexão por pinos conformes.
+
+12. Chumbo utilizado como material de revestimento para o anel em C de módulos termocondutores.
+
+13. Chumbo e cádmio em vidro óptico e filtros de vidro.
+
+14. Chumbo em soldas com mais de dois elementos para a conexão entre os pinos e o invólucro do microprocessador, com um teor de chumbo superior a 80 % e inferior a 85 % em massa.
+
+15. Chumbo em soldas destinadas a estabelecer uma ligação eléctrica viável entre a pastilha do semicondutor e o substrato, no interior dos invólucros de circuitos integrados do tipo Flip Chip.
+
+---
