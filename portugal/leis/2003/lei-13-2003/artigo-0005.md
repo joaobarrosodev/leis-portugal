@@ -4,28 +4,32 @@
 
 a) O cônjuge ou pessoa que viva com o titular em união de facto há mais de um ano;
 
-b) Os menores, parentes em linha recta até ao 2.º grau;
+b) Os parentes menores;
 
-c) Os menores, parentes em linha colateral até ao 2.º grau;
+c) Os menores, adoptados plenamente;
 
-d) Os menores, adoptados plenamente;
+d) Os menores, adoptados restritamente;
 
-e) Os menores, adoptados restritamente;
+e) Os afins menores;
 
-f) Os afins menores;
+f) Os tutelados menores;
 
-g) Os tutelados menores;
+g) Os menores que lhe sejam confiados por decisão judicial ou dos serviços tutelares de menores;
 
-h) Os menores que lhe sejam confiados por decisão judicial ou dos serviços tutelares de menores;
-
-i) Os menores em vias de adopção, desde que o processo legal respectivo tenha sido iniciado.
+h) Os menores em vias de adopção, desde que o processo legal respectivo tenha sido iniciado.
 
 2 - Para efeitos da presente lei, desde que estejam na dependência económica exclusiva do requerente ou do seu agregado familiar e sejam maiores, são igualmente susceptíveis de integrar o agregado familiar do titular nos termos a definir por decreto regulamentar:
 
-a) Os parentes em linha recta até ao 2.º grau;
+a) Os parentes em linha recta;
 
 b) Os adoptados plenamente;
 
 c) Os adoptados restritamente;
 
-d) Os tutelados.
+d) Os tutelados;
+
+e) Os afins;
+
+f) Os adoptantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2005 - Diário da República n.º 165/2005, Série I-A de 2005-08-29](https://diariodarepublica.pt/dr/detalhe/lei/45-2005-245296), em vigor a partir de 2005-10-28

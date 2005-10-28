@@ -60,7 +60,7 @@
 
 ### Capítulo V — Fiscalização e articulação
 
-[Artigo 25.º — Fiscalização aleatória](artigo-0025.md)
+[Artigo 25.º — Fiscalização](artigo-0025.md)
 
 [Artigo 26.º — Articulação com outras prestações](artigo-0026.md)
 
@@ -109,3 +109,5 @@
 [Artigo 43.º — Regulamentação](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
