@@ -38,7 +38,9 @@ d) A data a partir da qual o reconhecimento produz efeitos.
 
 a) Projecto curricular e formativo;
 
-b) Plano curricular com explicitação das áreas científicas das unidades curriculares obrigatórias e facultativas que o integram, bem como o número de unidades de crédito de cada unidade curricular;
+b) Plano curricular, com explicitação das áreas científicas das unidades curriculares obrigatórias e facultativas que o integram, bem como o número de unidades de crédito de cada unidade curricular, quando aplicável;
+
+> Alterado pelo/a [Portaria n.º 1101/2005](https://diariodarepublica.pt/dr/detalhe/portaria/1101-2005-595311), publicado em 2005-10-24.
 
 c) As unidades de crédito referidas na alínea anterior deverão estar obrigatoriamente em conformidade com o sistema de créditos ECTS previsto na Declaração de Bolonha, aquando da regulamentação deste.
 
