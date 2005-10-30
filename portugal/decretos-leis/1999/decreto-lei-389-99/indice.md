@@ -61,3 +61,5 @@
 [Artigo 22.º — Avaliação](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
