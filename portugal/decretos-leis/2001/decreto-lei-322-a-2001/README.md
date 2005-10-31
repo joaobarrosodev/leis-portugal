@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-09-22 | Declaração de Rectificação n.º 11-I/2003 e mais 1 ato |
 | 2004-08-23 | Decreto-Lei n.º 199/2004 |
 | 2005-07-13 | Decreto-Lei n.º 111/2005 |
+| 2005-10-31 | Declaração de Rectificação n.º 89/2005 e mais 1 ato |
