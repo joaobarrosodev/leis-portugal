@@ -74,6 +74,8 @@
 
 [Artigo 27.º-I](artigo-0027-i.md)
 
+[Artigo 27.º-J](artigo-0027-j.md)
+
 [Artigo 28.º](artigo-0028.md)
 
 [Artigo 29.º](artigo-0029.md)

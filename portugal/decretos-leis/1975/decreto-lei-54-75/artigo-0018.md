@@ -4,4 +4,6 @@
 
 2. O processo e a acção a que se refere o número anterior não poderão prosseguir seus termos sem que lhes seja apenso o processo de apreensão, devidamente instruído com certidão comprovativa do respectivo registo ou documento equivalente.
 
-3. Vendido o veículo ou passada em julgado a decisão declarativa da resolução do contrato de alienação com reserva de propriedade, os documentos apreendidos serão entregues pelo tribunal ao adquirente do veículo ou ao autor da acção, que tomará posse do veículo, independentemente de qualquer outro acto ou formalidade.
+3 - Vendido o veículo ou transitada em julgado a decisão que declare a resolução do contrato de alienação com reserva de propriedade, o certificado de matrícula apreendido é entregue pelo tribunal ao adquirente do veículo ou ao autor da acção que toma posse do veículo, independentemente de qualquer outro acto ou formalidade.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
