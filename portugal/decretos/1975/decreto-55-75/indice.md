@@ -8,7 +8,7 @@
 
 #### Secção I — Livros e verbetes
 
-[Artigo 1.º — (Livro de registos e talonário de apresentações)](regulamento-do-registo-de-automoveis/artigo-0001.md)
+[Artigo 1.º — Talonário de apresentações](regulamento-do-registo-de-automoveis/artigo-0001.md)
 
 [Artigo 2.º — (Desdobramento do livro de registos e do talonário de apresentações)](regulamento-do-registo-de-automoveis/artigo-0002.md)
 
@@ -24,7 +24,7 @@
 
 [Artigo 7.º — (Substituição dos documentos arquivados)](regulamento-do-registo-de-automoveis/artigo-0007.md)
 
-[Artigo 8.º — (Destruição de documentos)](regulamento-do-registo-de-automoveis/artigo-0008.md)
+[Artigo 8.º — Eliminação de documentos do arquivo electrónico](regulamento-do-registo-de-automoveis/artigo-0008.md)
 
 ### Capítulo II — Actos de registo em geral
 
@@ -68,6 +68,8 @@
 
 [Artigo 24.º — (Documentos para registo inicial de propriedade)](regulamento-do-registo-de-automoveis/artigo-0024.md)
 
+[Artigo 27.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0027-b.md)
+
 [Artigo 25.º — (Documentos para outros registos de propriedade)](regulamento-do-registo-de-automoveis/artigo-0025.md)
 
 [Artigo 26.º — (Falta de prova documental do consentimento de terceiro)](regulamento-do-registo-de-automoveis/artigo-0026.md)
@@ -75,6 +77,8 @@
 [Artigo 27.º — (Documento para registo de hipotecas voluntárias)](regulamento-do-registo-de-automoveis/artigo-0027.md)
 
 [Artigo 28.º — (Documento para registo de extinção)](regulamento-do-registo-de-automoveis/artigo-0028.md)
+
+[Artigo 27.º-A — Documento para o registo de afectação do veículo ao regime de aluguer sem condutor](regulamento-do-registo-de-automoveis/artigo-0027-a.md)
 
 [Artigo 29.º — (Documento para registo de mudança de residência ou sede)](regulamento-do-registo-de-automoveis/artigo-0029.md)
 
@@ -86,7 +90,7 @@
 
 [Artigo 31.º — (Apresentação prévia)](regulamento-do-registo-de-automoveis/artigo-0031.md)
 
-[Artigo 32.º — (Quando pode ser lavrada)](regulamento-do-registo-de-automoveis/artigo-0032.md)
+[Artigo 32.º — Rejeição da apresentação](regulamento-do-registo-de-automoveis/artigo-0032.md)
 
 [Artigo 33.º — (Nota de apresentação)](regulamento-do-registo-de-automoveis/artigo-0033.md)
 
@@ -102,7 +106,7 @@
 
 [Artigo 39.º — (Anotação da apresentação na conservatória competente para o acto requerido)](regulamento-do-registo-de-automoveis/artigo-0039.md)
 
-[Artigo 40.º — (Remessa pelo correio)](regulamento-do-registo-de-automoveis/artigo-0040.md)
+[Artigo 40.º — Remessa pelo correio e por via electrónica](regulamento-do-registo-de-automoveis/artigo-0040.md)
 
 [Artigo 41.º — (Domínio de aplicação das disposições desta secção)](regulamento-do-registo-de-automoveis/artigo-0041.md)
 
@@ -112,33 +116,37 @@
 
 [Artigo 43.º — (Ordem e conteúdo dos registos)](regulamento-do-registo-de-automoveis/artigo-0043.md)
 
-[Artigo 44.º — (Unidades do objecto do registo)](regulamento-do-registo-de-automoveis/artigo-0044.md)
+[Artigo 44.º — Pluralidade do objecto do registo](regulamento-do-registo-de-automoveis/artigo-0044.md)
 
 [Artigo 45.º — (Como são lavrados os registos)](regulamento-do-registo-de-automoveis/artigo-0045.md)
 
 [Artigo 46.º — (Registo de reserva de propriedade)](regulamento-do-registo-de-automoveis/artigo-0046.md)
 
-[Artigo 47.º — (Reposição ou renovação de matrícula cancelada)](regulamento-do-registo-de-automoveis/artigo-0047.md)
+[Artigo 46.º-A — Registo de afectação do veículo ao regime de aluguer sem condutor](regulamento-do-registo-de-automoveis/artigo-0046-a.md)
+
+[Artigo 46.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0046-b.md)
 
 ### Capítulo IV — Notas de registo
 
 [Artigo 48.º — (Passagem de nota)](regulamento-do-registo-de-automoveis/artigo-0048.md)
 
+[Artigo 47.º — (Reposição ou renovação de matrícula cancelada)](regulamento-do-registo-de-automoveis/artigo-0047.md)
+
 ### Capítulo V — Recusa do registo
 
-[Artigo 49.º — (Casos especiais da recusa)](regulamento-do-registo-de-automoveis/artigo-0049.md)
+[Artigo 49.º — Casos especiais de recusa](regulamento-do-registo-de-automoveis/artigo-0049.md)
 
 [Artigo 50.º — (Despacho de recusa)](regulamento-do-registo-de-automoveis/artigo-0050.md)
 
 [Artigo 51.º — (Indicação dos motivos de recusa)](regulamento-do-registo-de-automoveis/artigo-0051.md)
 
-[Artigo 52.º — (Prazo para a interposição do recurso)](regulamento-do-registo-de-automoveis/artigo-0052.md)
+[Artigo 52.º — Interposição do recurso](regulamento-do-registo-de-automoveis/artigo-0052.md)
 
 ### Capítulo VI — Publicidade do registo
 
 #### Secção I — Certidões e documentos análogos
 
-[Artigo 53.º — (Quem os pode pedir)](regulamento-do-registo-de-automoveis/artigo-0053.md)
+[Artigo 53.º — Legitimidade](regulamento-do-registo-de-automoveis/artigo-0053.md)
 
 [Artigo 54.º — (Elementos que lhes devem servir de base - Certidões)](regulamento-do-registo-de-automoveis/artigo-0054.md)
 
@@ -168,7 +176,7 @@
 
 [Artigo 64.º — (Preenchimento de impressos pelos serviços)](regulamento-do-registo-de-automoveis/artigo-0064.md)
 
-[Artigo 65.º — (Excesso de preparo)](regulamento-do-registo-de-automoveis/artigo-0065.md)
+[Artigo 65.º — Excesso de preparo](regulamento-do-registo-de-automoveis/artigo-0065.md)
 
 [Artigo 66.º — (Transferência de selo dos livros de modelo antigo)](regulamento-do-registo-de-automoveis/artigo-0066.md)
 
