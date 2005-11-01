@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-10-22 | Regulamento (CE) n.° 1873/2002 do Conselho, de 14 de Outubro de 2002 |
 | 2004-11-01 | REGULAMENTO (CE) N. o 865/2004 |
+| 2005-11-01 | leis-portugal (ato por identificar) |
