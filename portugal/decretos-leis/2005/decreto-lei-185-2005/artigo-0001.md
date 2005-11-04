@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0022" title="Link para Directiva da Comunidade Europeia">96/22/CE</a>, do Conselho, de 29 de Abril, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias beta-agonistas em produção animal, com as alterações que lhe foram introduzidas pela Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0074" title="Link para Directiva da Comunidade Europeia">2003/74/CE</a>, do Parlamento Europeu e do Conselho, de 22 de Setembro.
