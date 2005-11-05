@@ -10,6 +10,8 @@
 
 [Artigo 4.º — rtigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

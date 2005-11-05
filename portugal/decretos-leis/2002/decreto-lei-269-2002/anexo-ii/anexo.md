@@ -54,6 +54,30 @@ Critérios de desempenho para os métodos de análise do 3-MCPD
 
 (ver quadro no documento original)
 
+3.3.3 - Critérios de desempenho - abordagem da função de incerteza. - Todavia, a adequabilidade do método de análise a utilizar pelo laboratório pode, igualmente, ser avaliada através de uma abordagem assente na incerteza.
+
+O laboratório pode utilizar um método que produza resultados até uma incerteza padrão máxima.
+
+A incerteza padrão máxima pode ser calculada por meio da fórmula seguinte:
+
+(ver fórmula no documento original)
+
+Os valores a utilizar constam do quadro abaixo:
+
+(ver quadro no documento original)
+
+e U corresponde à incerteza expandida, utilizando um factor de cobertura de 2, que permite obter um nível de confiança de cerca de 95%.
+
+Se um método analítico produzir resultados cuja incerteza da medição seja inferior à incerteza padrão máxima, esse método será tão adequado quanto um método que respeite as características de desempenho indicadas no quadro n.º 4 do Decreto-Lei n.º 269/2002, de 27 de Novembro.
+
+3.4 - Estimativa do rigor analítico, cálculo da taxa de recuperação e registo dos resultados sempre que possível. - O rigor das análises deve ser estimado mediante inclusão no processo analítico de materiais de referência certificados adequados.
+
+O resultado analítico é registado, corrigido ou não, em função da recuperação. O modo de registo e a taxa de recuperação devem ser indicados.
+
+O analista deve ter em conta o «European Commission report on the relationship between analytical results, the measurement of uncertainty, recovery factors and the provisions in EU food legislation» (relatório da Comissão Europeia sobre a relação entre os resultados analíticos, a medição da incerteza, os factores de recuperação e as disposições da legislação alimentar da UE).
+
+O resultado analítico tem de ser registado como (qui) +/- U, sendo que (qui) é o resultado analítico e U é a incerteza da medição.
+
 3.4 - Estimativa do rigor analítico e cálculo da taxa de recuperação. - Sempre que possível, o rigor das análises deve ser estimado mediante inclusão no processo analítico de materiais de referência certificados adequados.
 
 As Harmonised Guidelines for the Use of Recovery Information in Analytical Measurement (directrizes harmonizadas para a utilização da informação relativa à taxa de recuperação em medições analíticas) (ver nota d), desenvolvidas sob os auspícios da IUPAC/ISO/AOAC, devem ser tidas em conta.
@@ -73,3 +97,5 @@ Referências
 (nota c) «Method of Analysis to Determine 3-Monochloropropane-1,2-Diol in Food and Food Ingredients using Mass Spectrometric Detection», apresentado ao CEN TC 275 e à AOAC International (também disponível como «Report of the Scientific Cooperation task 3.2.6: Provision of validated methods to support the Scientific Committee on Food's recommendations regarding 3-MCPD in hydrolysed protein and other foods»).
 
 (nota d) «ISO/AOAC/IUPAC, Harmonised Guidelines for the Use of Recovery Information in Analytical Measurement», ed. Michael Thompson, Steven L. R. Ellison, Ales Fajgelj, Paul Willetts and Roger Wood, Pure Appl. Chem., n.º 71, 1999, 337-348.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 187/2005 - Diário da República n.º 212/2005, Série I-A de 2005-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2005-583784), em vigor a partir de 2005-11-05
