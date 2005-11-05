@@ -31,3 +31,11 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)
+
+[Anexo III](anexo-iii/anexo.md)
