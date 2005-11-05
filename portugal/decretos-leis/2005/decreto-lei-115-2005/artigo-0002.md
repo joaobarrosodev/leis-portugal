@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Condições de acesso
 
-Da dispensa de pagamento a que se refere o presente diploma só podem beneficiar os agricultores que reúnam cumulativamente as seguintes condições:
+1- Da dispensa de pagamento a que se refere o presente diploma só podem beneficiar os agricultores que reúnam cumulativamente as seguintes condições:
 
-a) Serem detentores de explorações agrícolas com uma dimensão igual ou inferior a 12 unidades de dimensão europeia (UDE);
+a) Serem detentores de explorações agrícolas com uma dimensão igual ou inferior a 16 unidades de dimensão europeia (UDE);
 
 b) Não exercerem qualquer outra actividade geradora de rendimentos de trabalho para além da produção agrícola;
 
@@ -13,3 +13,7 @@ d) Terem como base de incidência contributiva montante não superior a duas vez
 e) Terem sofrido quebras de produção iguais ou superiores a 20% nas regiões desfavorecidas ou 30% nas restantes zonas relativamente à produção média dos últimos três anos;
 
 f) Não serem pensionistas de qualquer regime de protecção social nacional ou estrangeiro.
+
+2 - A falta de cumprimento dos requisitos cumulativos exigidos no número anterior por um dos cônjuges abrangidos pelas medidas estabelecidas no presente decreto-lei não prejudica o deferimento do requerimento do outro cônjuge.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 190/2005 - Diário da República n.º 212/2005, Série I-A de 2005-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/190-2005-583785), em vigor a partir de 2005-11-05
