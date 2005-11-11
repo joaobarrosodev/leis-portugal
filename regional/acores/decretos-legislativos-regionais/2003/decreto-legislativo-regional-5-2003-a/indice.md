@@ -113,3 +113,5 @@
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
+
+[Assinatura](assinatura.md)
