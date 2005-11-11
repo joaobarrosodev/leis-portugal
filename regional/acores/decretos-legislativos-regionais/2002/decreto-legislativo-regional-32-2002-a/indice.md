@@ -14,6 +14,18 @@
 
 #### Secção I — Contratos de cooperação
 
+[Artigo 4.º — Empreendimentos abrangidos](artigo-0004.md)
+
+[Artigo 5.º — Comparticipação indirecta](artigo-0005.md)
+
+[Artigo 6.º — Comparticipação directa](artigo-0006.md)
+
+[Artigo 7.º — Propostas de candidatura](artigo-0007.md)
+
+[Artigo 8.º — Selecção das propostas](artigo-0008.md)
+
+[Artigo 9.º — Aprovação das candidaturas e celebração dos contratos](artigo-0009.md)
+
 ##### Subsecção I — Comparticipação financeira indirecta
 
 [Artigo 10.º — Montante da comparticipação](artigo-0010.md)
@@ -95,3 +107,5 @@
 [Artigo 41.º — Norma transitória](artigo-0041.md)
 
 [Artigo 42.º — Regulamentação](artigo-0042.md)
+
+[Assinatura](assinatura.md)
