@@ -8,6 +8,8 @@
 
 [Artigo 2.º — Conceitos](artigo-0002.md)
 
+[Artigo 2.º-A — Apreciação prévia e decisão](artigo-0002-a.md)
+
 [Artigo 3.º — Dispensa do procedimento de AIA](artigo-0003.md)
 
 [Artigo 4.º — Objectivos da AIA](artigo-0004.md)
@@ -60,13 +62,13 @@
 
 [Artigo 22.º — Princípio geral](artigo-0022.md)
 
-[Artigo 23.º — Âmbito da publicitação](artigo-0023.md)
+[Artigo 23.º — Divulgação](artigo-0023.md)
 
 [Artigo 24.º — Responsabilidade pela publicitação](artigo-0024.md)
 
-[Artigo 25.º — Prazo de publicitação](artigo-0025.md)
+[Artigo 25.º — Prazo de divulgação](artigo-0025.md)
 
-[Artigo 26.º — Modalidades de publicitação](artigo-0026.md)
+[Artigo 26.º — Modalidades de divulgação](artigo-0026.md)
 
 #### Secção V — Pós-avaliação
 
@@ -89,6 +91,8 @@
 [Artigo 34.º — Procedimento](artigo-0034.md)
 
 [Artigo 35.º — Participação em procedimentos de AIA de outros Estados membros da União Europeia](artigo-0035.md)
+
+[Artigo 35.º-A — Acesso à justiça](artigo-0035-a.md)
 
 ### Capítulo V — Fiscalização e sanções
 
@@ -123,3 +127,7 @@
 [Anexo II — Projectos abrangidos pelo n.º 2 do artigo 1.º](anexo-ii/anexo.md)
 
 [Anexo III — Conteúdo mínimo do EIA](anexo-iii/anexo.md)
+
+[Anexo IV — Elementos a fornecer pelo proponente](anexo-iv/anexo.md)
+
+[Anexo V — Critérios de selecção referidos nos n.os 4 e 5 do artigo 1.º](anexo-v/anexo.md)
