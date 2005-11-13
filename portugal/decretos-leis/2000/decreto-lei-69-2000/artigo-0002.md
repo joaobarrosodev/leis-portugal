@@ -18,7 +18,7 @@ d) «Autorização» ou «licença» - decisão que confere ao proponente o dire
 
 e) «Avaliação de impacte ambiental» ou «AIA» - instrumento de carácter preventivo da política do ambiente, sustentado na realização de estudos e consultas, com efectiva participação pública e análise de possíveis alternativas, que tem por objecto a recolha de informação, identificação e previsão dos efeitos ambientais de determinados projectos, bem como a identificação e proposta de medidas que evitem, minimizem ou compensem esses efeitos, tendo em vista uma decisão sobre a viabilidade da execução de tais projectos e respectiva pós-avaliação;
 
-f) «Consulta pública» - procedimento compreendido no âmbito da participação pública e regulado nos termos do presente diploma que visa a recolha de opiniões, sugestões e outros contributos dos interessados sobre cada projecto sujeito a AIA;
+f) 'Consulta pública' - procedimento compreendido no âmbito da participação pública e regulado nos termos do presente diploma que visa a recolha de opiniões, sugestões e outros contributos do público interessado sobre cada projecto sujeito a AIA;
 
 g) «Declaração de impacte ambiental» ou «DIA» - decisão emitida no âmbito da AIA sobre a viabilidade da execução dos projectos sujeitos ao regime previsto no presente diploma;
 
@@ -28,11 +28,11 @@ i) «Estudo de impacte ambiental» ou «EIA» - documento elaborado pelo propone
 
 j) «Impacte ambiental» - conjunto das alterações favoráveis e desfavoráveis produzidas em parâmetros ambientais e sociais, num determinado período de tempo e numa determinada área, resultantes da realização de um projecto, comparadas com a situação que ocorreria, nesse período de tempo e nessa área, se esse projecto não viesse a ter lugar;
 
-k) «Interessados» - cidadãos no gozo dos seus direitos civis e políticos, com residência, principal ou secundária, no concelho ou concelhos limítrofes da localização do projecto, bem como as suas organizações representativas, organizações não governamentais de ambiente e, ainda, quaisquer outras entidades cujas atribuições ou estatutos o justifiquem, salvo quando aquelas sejam consultadas no âmbito do procedimento de AIA;
+k) (Revogado.)
 
 l) «Monitorização» - processo de observação e recolha sistemática de dados sobre o estado do ambiente ou sobre os efeitos ambientais de determinado projecto e descrição periódica desses efeitos por meio de relatórios da responsabilidade do proponente, com o objectivo de permitir a avaliação da eficácia das medidas previstas no procedimento de AIA para evitar, minimizar ou compensar os impactes ambientais significativos decorrentes da execução do respectivo projecto;
 
-m) «Participação pública» - informação e consulta dos interessados, incluindo-se neste conceito a audição das instituições da Administração Pública cujas competências o justifiquem, nomeadamente em áreas específicas de licenciamento do projecto;
+m) 'Participação pública' - formalidade essencial do procedimento de AIA que assegura a intervenção do público interessado no processo de decisão e que inclui a consulta pública;
 
 n) «Pós-avaliação» - processo conduzido após a emissão da DIA, que inclui programas de monitorização e auditorias, com o objectivo de garantir o cumprimento das condições prescritas naquela declaração e avaliar os impactes ambientais ocorridos, designadamente a resposta do sistema ambiental aos efeitos produzidos pela construção, exploração e desactivação do projecto e a eficácia das medidas de gestão ambiental adoptadas, com o fim de evitar, minimizar ou compensar os efeitos negativos do projecto, se necessário, pela adopção de medidas ambientalmente mais eficazes;
 
@@ -40,6 +40,12 @@ o) «Projecto» - concepção e realização de obras de construção ou de outr
 
 p) «Proponente» - pessoa individual ou colectiva, pública ou privada, que formula um pedido de autorização ou de licenciamento de um projecto;
 
-q) «Resumo não técnico» - documento que integra o EIA, de suporte à participação pública, que descreve, de forma coerente e sintética, numa linguagem e com uma apresentação acessível à generalidade do público, as informações constantes do respectivo EIA.
+q) 'Público' - uma ou mais pessoas singulares, pessoas colectivas de direito público ou privado, bem como as suas associações, organizações representativas ou agrupamentos;
+
+r) 'Público interessado' - os titulares de direitos subjectivos ou de interesses legalmente protegidos, no âmbito das decisões tomadas no procedimento administrativo de AIA, bem como o público afectado ou susceptível de ser afectado por essa decisão, designadamente as organizações não governamentais de ambiente (ONGA);
+
+s) «Resumo não técnico» - documento que integra o EIA, de suporte à participação pública, que descreve, de forma coerente e sintética, numa linguagem e com uma apresentação acessível à generalidade do público, as informações constantes do respectivo EIA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13
 
 > Retificado pelo/a [Declaração de Rectificação n.º 7-D/2000 - Diário da República n.º 149/2000, 1º Suplemento, Série I-A de 2000-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-d-2000-665958), produz efeitos a partir de 2000-05-08

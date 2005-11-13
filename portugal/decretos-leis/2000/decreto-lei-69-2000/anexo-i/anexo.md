@@ -87,3 +87,7 @@ b) Fabrico de papel e cartão com uma capacidade de produção superior a 200 t/
 19 - Construção de linhas aéreas de transporte de electricidade com uma tensão igual ou superior a 220 kV, e cujo comprimento seja superior a 15 km.
 
 20 - Instalações de armazenagem de petróleo, produtos petroquímicos ou produtos químicos com uma capacidade de pelo menos 200000 t.
+
+21 - Qualquer alteração ou ampliação de projectos incluídos no presente anexo, se tal alteração ou ampliação, em si mesma, corresponde aos limiares estabelecidos no presente anexo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

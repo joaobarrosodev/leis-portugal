@@ -8,10 +8,12 @@
 
 4 - No caso de estabelecimentos industriais a instalar em áreas de localização empresarial e na condição de a actividade industrial a desenvolver integrar o âmbito da DIA relativa à área de localização empresarial em causa, o prazo referido no n.º 1 poderá ser reduzido, até um mínimo de 80 dias, mediante despacho conjunto dos ministros responsáveis pelas áreas da economia e do ambiente.
 
-5 - No caso previsto no n.º 1, a entidade competente para o licenciamento ou autorização do projecto deve ter em consideração o EIA apresentado pelo proponente.
+5 - No caso previsto no n.º 1, a decisão da entidade competente para o licenciamento ou autorização enuncia as razões de facto e de direito que justificam a decisão, tem em consideração o EIA apresentado pelo proponente e inclui, quando disponíveis, os restantes elementos referidos no n.º 1 do artigo 17.º do presente diploma.
 
 6 - O prazo previsto no n.º 1 suspende-se durante o período em que o procedimento esteja parado por motivo imputável ao proponente, designadamente na situação prevista no n.º 4 do artigo 13.º
 
 7 - O prazo previsto no n.º 1 não se aplica na situação prevista no n.º 3 do artigo 33.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 69/2003 - Diário da República n.º 85/2003, Série I-A de 2003-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2003-226807), em vigor a partir de 2003-05-10

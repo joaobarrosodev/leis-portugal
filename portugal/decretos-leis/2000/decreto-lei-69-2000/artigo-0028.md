@@ -4,7 +4,7 @@
 
 2 - Na situação prevista no número anterior, a DIA estabelece se a verificação da conformidade do projecto de execução pode ser feita em sede de licenciamento, pela entidade competente para a licença ou para a autorização, ou se carece de apreciação pela Autoridade de AIA, nos termos previstos nos números seguintes.
 
-3 - No caso previsto na segunda parte do número anterior, a entidade licenciadora ou competente para a autorização envia a documentação para a Autoridade de AIA, a qual deve, de imediato, remetê-la à comissão de avaliação e enviar uma cópia do relatório ao IPAMB, para efeito de publicitação.
+3 - No caso previsto na segunda parte do número anterior, a entidade licenciadora ou competente para a autorização envia a documentação para a autoridade de AIA, a qual deve, de imediato, remetê-la à comissão de avaliação.
 
 4 - A comissão de avaliação, no prazo de 40 dias contados a partir do seu recebimento, emite e envia à Autoridade de AIA um parecer sobre a conformidade do projecto de execução com a DIA.
 
@@ -13,3 +13,5 @@
 6 - No prazo de cinco dias a contar do recebimento do parecer, a Autoridade de AIA notifica a entidade licenciadora e o proponente, o qual, no caso previsto no número anterior, fica obrigado ao cumprimento das condições constantes daquele parecer.
 
 7 - Decorridos 50 dias contados a partir da recepção, pela Autoridade de AIA, da documentação prevista no n.º 1 sem que nada seja transmitido à entidade licenciadora, considera-se que o projecto de execução está conforme com a DIA, pelo que pode ser licenciado ou autorizado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

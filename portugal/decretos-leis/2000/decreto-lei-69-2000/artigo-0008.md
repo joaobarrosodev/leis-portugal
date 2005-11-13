@@ -11,3 +11,5 @@ c) Elaborar o relatório da consulta pública;
 d) Proceder à publicitação dos documentos e informações relativos ao procedimento de AIA;
 
 e) Organizar e manter actualizado o registo central de todos os EIA e respectivos pareceres finais, DIA e decisões proferidas no âmbito do licenciamento ou da autorização dos projectos sujeitos a procedimento de AIA, bem como dos relatórios da monitorização e das conclusões das auditorias realizados no âmbito do presente diploma.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

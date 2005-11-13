@@ -2,4 +2,6 @@
 
 1 - Sem prejuízo do disposto no artigo anterior, o infractor está sempre obrigado à remoção das causas da infracção e à reconstituição da situação anterior à prática da mesma.
 
-2 - Sempre que o dever de reposição da situação anterior não seja voluntariamente cumprido, os serviços competentes do Ministério do Ambiente e do Ordenamento do Território actuarão directamente por conta do infractor, sendo as despesas cobradas coercivamente através do processo previsto para as execuções fiscais.
+2 - Sempre que o dever de reposição da situação anterior não seja voluntariamente cumprido, os serviços competentes do ministério responsável pela área do ambiente actuarão directamente por conta do infractor, sendo as despesas cobradas coercivamente através do processo previsto para as execuções fiscais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

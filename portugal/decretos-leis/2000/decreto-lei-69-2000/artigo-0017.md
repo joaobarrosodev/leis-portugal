@@ -1,9 +1,19 @@
 ###### Artigo 17.º — Conteúdo
 
-1 - A decisão sobre o procedimento de AIA consta da DIA, a qual pode ser favorável, condicionalmente favorável ou desfavorável, devendo, neste caso, fundamentar as razões daquela conclusão.
+1 - A decisão sobre o procedimento de AIA consta da DIA, a qual pode ser favorável, condicionalmente favorável ou desfavorável e inclui os seguintes elementos:
 
-2 - A DIA condicionalmente favorável especifica as condições em que o projecto pode ser licenciado ou autorizado e contém obrigatoriamente as medidas de minimização dos impactes ambientais negativos que o proponente deve adoptar na execução do projecto.
+a) Pedido formulado pelo proponente;
 
-3 - O disposto na segunda parte do número anterior pode ser igualmente aplicável à DIA favorável.
+b) Resumo do conteúdo do procedimento, incluindo dos pareceres apresentados pelas entidades consultadas;
 
-4 - A DIA deve mencionar as sugestões reiteradamente formuladas pelos interessados no âmbito da consulta pública que não tenham sido acolhidas, fundamentando a posição adoptada.
+c) Resumo do resultado da consulta pública, expressando as preocupações e opiniões apresentadas pelo público interessado e forma como essas considerações foram tidas em conta na decisão;
+
+d) Razões de facto e de direito que justificam a decisão.
+
+2 - A DIA especifica ainda as condições em que o projecto pode ser licenciado ou autorizado e contém obrigatoriamente, quando necessário, as medidas de minimização dos impactes ambientais negativos que o proponente deve adoptar na execução do projecto.
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13

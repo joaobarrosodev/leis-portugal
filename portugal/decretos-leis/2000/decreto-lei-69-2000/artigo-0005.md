@@ -6,8 +6,8 @@ a) Entidade licenciadora ou competente para a autorização;
 
 b) Autoridade de AIA;
 
-c) Instituto de Promoção Ambiental (IPAMB);
+c) Comissão de avaliação;
 
-d) Comissão de avaliação;
+d) Entidade coordenadora e de apoio técnico.
 
-e) Entidade coordenadora e de apoio técnico.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2005 - Diário da República n.º 214/2005, Série I-A de 2005-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2005-583190), em vigor a partir de 2005-11-13
