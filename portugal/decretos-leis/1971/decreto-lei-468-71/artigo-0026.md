@@ -1,4 +1,4 @@
-###### ARTIGO 26.º — (Decurso do prazo)
+###### Artigo 26.º — (Decurso do prazo)
 
 1. Decorrido o prazo da licença ou concessão de uso privativo, as instalações desmontáveis deverão ser removidas do local pelo respectivo proprietário, no prazo que lhe for marcado.
 

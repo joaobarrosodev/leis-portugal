@@ -1,4 +1,4 @@
-###### ARTIGO 23.º — (Uso dos bens e sua fiscalização)
+###### Artigo 23.º — (Uso dos bens e sua fiscalização)
 
 1. Os terrenos dominiais que tenham sido objecto de licença ou concessão de uso privativo, e bem assim as obras neles executadas, não podem, sem autorização da entidade competente, ser utilizados para fim diferente do que expressamente estiver fixado no título constitutivo.
 

@@ -1,4 +1,4 @@
-###### ARTIGO 18.º — (Licenças e concessões)
+###### Artigo 18.º — (Licenças e concessões)
 
 1. O direito de uso privativo de qualquer parcela dominial só pode ser atribuído mediante licença ou concessão.
 

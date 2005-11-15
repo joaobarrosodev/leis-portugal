@@ -1,4 +1,4 @@
-###### ARTIGO 19.º — (Usos de utilidade pública)
+###### Artigo 19.º — (Usos de utilidade pública)
 
 São de utilidade pública, além dos que como tal forem declarados pelo Conselho de Ministros, os usos privativos realizados para algum dos seguintes fins:
 

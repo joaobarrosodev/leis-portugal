@@ -1,4 +1,4 @@
-###### ARTIGO 25.º — (Transmissão das licenças e concessões; hipoteca)
+###### Artigo 25.º — (Transmissão das licenças e concessões; hipoteca)
 
 1. Aqueles a quem for consentido o uso privativo de terrenos dominiais não podem, sem autorização da entidade que conferiu a licença ou a concessão, transmitir para outrem os direitos conferidos, nem por qualquer forma fazer-se substituir no seu exercício.
 

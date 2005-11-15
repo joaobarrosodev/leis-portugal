@@ -1,4 +1,4 @@
-###### ARTIGO 28.º — (Extinção de uso privativo por conveniência de interesse público)
+###### Artigo 28.º — (Extinção de uso privativo por conveniência de interesse público)
 
 1. A entidade competente pode extinguir em qualquer momento, por acto fundamentado, os direitos de uso privativo constituídos mediante licença ou concessão, se os terrenos dominiais forem necessários à utilização pelo público sob a forma de uso comum ou se outro motivo de interesse público assim o exigir.
 

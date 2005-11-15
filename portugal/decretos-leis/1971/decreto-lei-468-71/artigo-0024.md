@@ -1,4 +1,4 @@
-###### ARTIGO 24.º — (Taxas)
+###### Artigo 24.º — (Taxas)
 
 1. Pelo uso privativo de terrenos dominiais é devida uma taxa, a pagar anualmente, salvo estipulação em contrário, calculada de harmonia com as tarifas aprovadas ou, na falta delas, conforme o que em cada caso for fixado pela entidade competente.
 

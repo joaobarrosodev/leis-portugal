@@ -1,4 +1,4 @@
-###### ARTIGO 22.º — (Realização de obras)
+###### Artigo 22.º — (Realização de obras)
 
 1. Sempre que o uso privativo implique a realização do obras pelo interessado, cabe a este submeter o respectivo projecto à aprovação da entidade competente, devendo executar as obras dentro dos prazos que lhe forem fixados e de harmonia com o projecto aprovado e com as leis e regulamentos em vigor.
 

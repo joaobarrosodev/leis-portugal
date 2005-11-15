@@ -1,4 +1,4 @@
-###### ARTIGO 21.º — (Conteúdo do direito de uso privativo)
+###### Artigo 21.º — (Conteúdo do direito de uso privativo)
 
 1. As licenças e concessões de uso privativo, enquanto se mantiverem, conferem aos seus titulares o direito de utilização exclusiva, para os fins e com os limites consignados no respectivo título constitutivo, das parcelas dominiais a que respeitam.
 

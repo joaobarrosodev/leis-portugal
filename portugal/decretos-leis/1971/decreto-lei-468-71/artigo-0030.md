@@ -1,4 +1,4 @@
-###### ARTIGO 30.º — (Utilização abusiva)
+###### Artigo 30.º — (Utilização abusiva)
 
 1. Se for abusivamente ocupada qualquer parcela dominial, ou nela se executarem indevidamente quaisquer obras, a entidade competente intimará o contraventor a desocupar o domínio ou a demolir as obras feitas no prazo que lhe for marcado.
 
