@@ -1,3 +1,5 @@
-###### ARTIGO 1.º — (Âmbito de aplicação)
+###### Artigo 1.º — (Âmbito de aplicação)
 
-Os leitos das águas do mar, correntes de água, lagos e lagoas, bem como as respectivas margens e zonas adjacentes, ficam sujeitos ao preceituado no presente diploma em tudo quanto não seja regulado por leis especiais ou convenções internacionais.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 54/2005](https://diariodarepublica.pt/dr/detalhe/lei/54-2005-583983), publicado em 2005-11-15.
