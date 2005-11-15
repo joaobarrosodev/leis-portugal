@@ -1,5 +1,5 @@
-###### ARTIGO 4.º — (Noção de zona adjacente; sua largura)
+###### Artigo 4.º — Noção de zona adjacente; sua largura
 
-1. Entende-se por zona adjacente toda a área contígua à margem que como tal seja classificada por decreto, por se encontrar ameaçada pelo mar ou pelas cheias.
+(Revogado.)
 
-2. As zonas adjacentes estendem-se deste o limite da margem até uma linha convencional definida, para cada caso, no decreto de classificação, nos termos e para os efeitos do presente diploma
+> Alterado pelo/a [Lei n.º 16/2003](https://diariodarepublica.pt/dr/detalhe/lei/16-2003-553431), publicado em 2003-06-04.
