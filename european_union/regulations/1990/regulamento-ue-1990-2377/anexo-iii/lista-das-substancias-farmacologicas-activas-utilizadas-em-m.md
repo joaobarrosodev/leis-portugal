@@ -34,7 +34,7 @@
 | 100 μg/kg | Fígado |  |  |  |  |
 | 100 μg/kg | Rim |  |  |  |  |
 | [▼M117](http://publications.europa.eu/resource/celex/32005R0075) |  |  |  |  |  |
-| Acetilisovaleriltilosine [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1040) | Soma de acetilisovalerilotilosine e 3-0-acetiltilosine | Aves de capoeira [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1041) | 50 μg/kg | Pele mais tecido adiposo |  |
+| Acetilisovaleriltilosine [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1040) | Soma de acetilisovalerilotilosine e 3-0-acetiltilosine | Aves de capoeira [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1041) | 50 μg/kg | Pele mais tecido adiposo |  |
 | 50 μg/kg | Fígado |  |  |  |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |  |  |  |
 | Eritromicina | Os LMR aplicam-se a todos os resíduos microbiológicos activos como eritromicina equivalente | Bovinos, ovinos | 40 μg/kg | Leite | Os LMR provisórios terminam em 1 de Junho de 2000 |
@@ -164,7 +164,7 @@
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécie animal | LMR | Tecidos alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
 | [▼M111](http://publications.europa.eu/resource/celex/32004R0546) |  |  |  |  |  |
-| Ácido oxolínico [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1032) | Ácido oxolínico | Bovinos [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1033) | 100 μg/kg | Músculo |  |
+| Ácido oxolínico [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1032) | Ácido oxolínico | Bovinos [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1033) | 100 μg/kg | Músculo |  |
 | 50 μg/kg | Tecido adiposo |  |  |  |  |
 | 150 μg/kg | Fígado |  |  |  |  |
 | 150 μg/kg | Rim |  |  |  |  |
@@ -267,7 +267,7 @@
 | 50 μg/kg | Rim |  |  |  |  |
 | Pescado | 50 μg/kg | Músculo e pele em proporções normais |  |  |  |
 | [▼M121](http://publications.europa.eu/resource/celex/32005R1299) |  |  |  |  |  |
-| Tianfenicol [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2225) | Tianfenicol | Suínos | 50 μg/kg | Músculo |  |
+| Tianfenicol [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2225) | Tianfenicol | Suínos | 50 μg/kg | Músculo |  |
 | 50 μg/kg | Pele + tecido adiposo |  |  |  |  |
 | 50 μg/kg | Fígado |  |  |  |  |
 | 50 μg/kg | Rim |  |  |  |  |
@@ -462,7 +462,7 @@
 | [▼M76](http://publications.europa.eu/resource/celex/32000R1960) |  |  |  |  |  |
 |  |  | Pescado | 10 μg/kg | Músculo e pele em proporções normais | Os LMR provisórios terminam em 1.1.2002 |
 | [▼M115](http://publications.europa.eu/resource/celex/32004R1875) |  |  |  |  |  |
-| Fenvalerato [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1035) | Fenvalerato (soma dos isómeros RR, SS, RS e SR) | Bovinos | 25 μg/kg | Músculo |  |
+| Fenvalerato [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1035) | Fenvalerato (soma dos isómeros RR, SS, RS e SR) | Bovinos | 25 μg/kg | Músculo |  |
 | 250 μg/kg | Gordura |  |  |  |  |
 | 25 μg/kg | Fígado |  |  |  |  |
 | 25 μg/kg | Rim |  |  |  |  |
@@ -515,6 +515,12 @@
 | Teflubenzuron | Teflubenzuron | Salmonídeos | 500 μg | Músculo e pele em proporções normais | Os LMR provisórios terminam em 1 de Julho de 1999 |
 | [▼M62](http://publications.europa.eu/resource/celex/31999R0997) |  |  |  |  |  |
 | Diflubenzuron | Diflubenzuron | Salmonídeos | 1 000 μg/kg | Músculo e pele em proporções normais | Os LMR provisórios terminam em 1 de Julho de 2000 |
+| [▼M123](http://publications.europa.eu/resource/celex/32005R1518) |  |  |  |  |  |
+| Fluazurom [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2229) | Fluazurom | Bovinos [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2230) | 200 μg/kg | Músculo |  |
+| 7 000 μg/kg | Tecido adiposo |  |  |  |  |
+| 500 μg/kg | Fígado |  |  |  |  |
+| 500 μg/kg | Rim |  |  |  |  |
+| (^1^)Os LMR provisórios terminam em 1.1.2007. (^2^)Não utilizar em animais produtores de leite para consumo humano. |  |  |  |  |  |
 
 2.2.6. Derivados de pirimidina
 
@@ -585,7 +591,7 @@
 | 500 μg/kg | Fígado |  |  |  |  |
 | 250 μg/kg | Rim |  |  |  |  |
 | [▼M116](http://publications.europa.eu/resource/celex/32004R2232) |  |  |  |  |  |
-| Toltrazuril [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1038) | Toltrazuril sulfona | Bovinos | 100 μg/kg | Músculo |  |
+| Toltrazuril [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1038) | Toltrazuril sulfona | Bovinos | 100 μg/kg | Músculo |  |
 | 150 μg/kg | Tecido adiposo |  |  |  |  |
 | 500 μg/kg | Fígado |  |  |  |  |
 | 250 μg/kg | Rim |  |  |  |  |

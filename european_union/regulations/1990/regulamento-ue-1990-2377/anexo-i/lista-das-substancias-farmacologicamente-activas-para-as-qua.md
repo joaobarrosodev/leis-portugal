@@ -26,8 +26,8 @@
 |  |  |  | 50 μg/kg | Fígado |  |
 |  |  |  | 50 μg/kg | Rim |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Trimetoprima | Trimetoprima | Todas as espécies destinadas a produção de alimentos à excepção de equídeos | 50 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1001) | Não utilizar em animais produtores de ovos para consumo humano |
-| 50 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1002) |  |  |  |  |
+| Trimetoprima | Trimetoprima | Todas as espécies destinadas a produção de alimentos à excepção de equídeos | 50 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1001) | Não utilizar em animais produtores de ovos para consumo humano |
+| 50 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1002) |  |  |  |  |
 | 50 μg/kg | Fígado |  |  |  |  |
 | 50 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
@@ -74,12 +74,12 @@
 | 25 μg/kg | Fígado |  |  |  |  |
 | 25 μg/kg | Rim |  |  |  |  |
 | [▼M121](http://publications.europa.eu/resource/celex/32005R1299) |  |  |  |  |  |
-| Aves de capoeira [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2223) | 25 μg/kg | Músculo |  |  |  |
+| Aves de capoeira [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2223) | 25 μg/kg | Músculo |  |  |  |
 | 25 μg/kg | Pele + tecido adiposo |  |  |  |  |
 | 25 μg/kg | Fígado |  |  |  |  |
 | 25 μg/kg | Rim |  |  |  |  |
 | [▼M111](http://publications.europa.eu/resource/celex/32004R0546) |  |  |  |  |  |
-| Nafcilina | Nafcilina | Todos os ruminantes [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1025) | 300 µg/kg | Músculo |  |
+| Nafcilina | Nafcilina | Todos os ruminantes [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1025) | 300 µg/kg | Músculo |  |
 | 300 µg/kg | Tecido adiposo |  |  |  |  |
 | 300 µg/kg | Fígado |  |  |  |  |
 | 300 µg/kg | Rim |  |  |  |  |
@@ -175,13 +175,13 @@
 | 150 μg/kg | Rim |  |  |  |  |
 | Pescado | 100 μg/kg | Músculo e pele em proporções normais |  |  |  |
 | [▼M122](http://publications.europa.eu/resource/celex/32005R1356) |  |  |  |  |  |
-| Todas as espécies destinadas à produção de alimentos [(^3^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2226) | 100 μg/kg | Músculo [(^4^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2227) |  |  |  |
-| 50 μg/kg | Tecido adiposo [(^5^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2228) |  |  |  |  |
+| Todas as espécies destinadas à produção de alimentos [(^3^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2226) | 100 μg/kg | Músculo [(^4^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2227) |  |  |  |
+| 50 μg/kg | Tecido adiposo [(^5^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2228) |  |  |  |  |
 | 150 μg/kg | Fígado |  |  |  |  |
 | 150 μg/kg | Rim |  |  |  |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Danofloxacine | Danofloxacine | Todas as espécies destinadas a produção de alimentos à excepção de bovinos, ovinos, caprinos e aves de capoeira | 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1003) |  |
-| 50 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1004) |  |  |  |  |
+| Danofloxacine | Danofloxacine | Todas as espécies destinadas a produção de alimentos à excepção de bovinos, ovinos, caprinos e aves de capoeira | 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1003) |  |
+| 50 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1004) |  |  |  |  |
 | 200 μg/kg | Fígado |  |  |  |  |
 | 200 μg/kg | Rim |  |  |  |  |
 | Bovinos, ovinos, caprinos | 200 μg/kg | Músculo |  |  |  |
@@ -193,7 +193,7 @@
 | 100 μg/kg | Pele e tecido adiposo |  |  |  |  |
 | 400 μg/kg | Fígado |  |  |  |  |
 | 400 μg/kg | Rim |  |  |  |  |
-| Difloxacina | Difloxacina | Todas as espécies destinadas a produção de alimentos, à excepção de bovinos, ovinos, caprinos, suínos e aves de capoeira | 300 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1003) |  |
+| Difloxacina | Difloxacina | Todas as espécies destinadas a produção de alimentos, à excepção de bovinos, ovinos, caprinos, suínos e aves de capoeira | 300 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1003) |  |
 | 100 μg/kg | Tecido adiposo |  |  |  |  |
 | 800 μg/kg | Fígado |  |  |  |  |
 | 600 μg/kg | Rim |  |  |  |  |
@@ -209,7 +209,7 @@
 | 400 μg/kg | Pele e tecido |  |  |  |  |
 | 1 900 μg/kg | Fígado |  |  |  |  |
 | 600 μg/kg | Rim |  |  |  |  |
-| Enrofloxacina | Soma de enrofloxacina e da ciprofloxacina | Todas as espécies destinadas a produção de alimentos, à excepção de bovinos, ovinos, caprinos, suínos, coelhos e aves de capoeira | 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1003) |  |
+| Enrofloxacina | Soma de enrofloxacina e da ciprofloxacina | Todas as espécies destinadas a produção de alimentos, à excepção de bovinos, ovinos, caprinos, suínos, coelhos e aves de capoeira | 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1003) |  |
 | 100 μg/kg | Tecido adiposo |  |  |  |  |
 | 200 μg/kg | Fígado |  |  |  |  |
 | 200 μg/kg | Rim |  |  |  |  |
@@ -219,7 +219,7 @@
 | 200 μg/kg | Rim |  |  |  |  |
 | 100 μg/kg | Leite |  |  |  |  |
 | Suínos, coelhos | 100 μg/kg | Músculo |  |  |  |
-| 100 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1004) |  |  |  |  |
+| 100 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1004) |  |  |  |  |
 | 200 μg/kg | Fígado |  |  |  |  |
 | 300 μg/kg | Rim |  |  |  |  |
 | Aves de capoeira | 100 μg/kg | Músculo | Não utilizar em animais produtores de ovos para consumo humano |  |  |
@@ -231,7 +231,7 @@
 | 500 μg/kg | Fígado |  |  |  |  |
 | 1 000 μg/kg | Rim |  |  |  |  |
 | Bovinos, suínos, ovinos, caprinos | 200 μg/kg | Músculo |  |  |  |
-| 300 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1004) |  |  |  |  |
+| 300 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1004) |  |  |  |  |
 | 500 μg/kg | Fígado |  |  |  |  |
 | 1 500 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
@@ -265,9 +265,12 @@
 | 50 μg/kg | Pele + tecido adiposo |  |  |  |  |
 | 50 μg/kg | Fígado |  |  |  |  |
 | 50 μg/kg | Rim |  |  |  |  |
+| [▼M123](http://publications.europa.eu/resource/celex/32005R1518) |  |  |  |  |  |
+| Aves de capoeira [(^5^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E3228) | 50 μg/kg | Pele + tecido adiposo |  |  |  |
+| 50 μg/kg | Fígado |  |  |  |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Eritromicina | Eritromicina A | Todas as espécies destinadas a produção de alimentos | 200 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1005) |  |
-| 200 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1006) |  |  |  |  |
+| Eritromicina | Eritromicina A | Todas as espécies destinadas a produção de alimentos | 200 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1005) |  |
+| 200 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1006) |  |  |  |  |
 | 200 μg/kg | Fígado |  |  |  |  |
 | 200 μg/kg | Rim |  |  |  |  |
 | 40 μg/kg | Leite |  |  |  |  |
@@ -286,8 +289,8 @@
 |  |  |  | 2 000 μg/kg | Fígado |  |
 |  |  |  | 1 000 μg/kg | Rim |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Tilmicosina | Tilmicosina | Todas as espécies destinadas a produção de alimentos, à excepção de aves de capoeira | 50 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1005) |  |
-| 50 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1006) |  |  |  |  |
+| Tilmicosina | Tilmicosina | Todas as espécies destinadas a produção de alimentos, à excepção de aves de capoeira | 50 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1005) |  |
+| 50 μg/kg | Tecido adiposo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1006) |  |  |  |  |
 | 1 000 μg/kg | Fígado |  |  |  |  |
 | 1 000 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
@@ -296,21 +299,21 @@
 | 1 000 μg/kg | Fígado |  |  |  |  |
 | 250 μg/kg | Rim |  |  |  |  |
 | [▼C9](http://publications.europa.eu/resource/celex/32004R1101R%2801%29) |  |  |  |  |  |
-| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetrahidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-trideoxi-3-(dimetilamino)-ß-D-xilo-hexopi-rano-sil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expressado como equivalentes de tulatromicina | Bovinos [(^4^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1029) | 100 μg/kg | Tecido adiposo |  |
+| Tulatromicina | (2R,3S,4R,5R,8R,10R,11R,12S, 13S,14R)-2-etil-3,4,10,13-tetrahidroxi-3,5,8,10,12,14-hexametil-11-[[3,4,6-trideoxi-3-(dimetilamino)-ß-D-xilo-hexopi-rano-sil]oxi]-1-oxa-6-azaciclopenta-decan-15-ona expressado como equivalentes de tulatromicina | Bovinos [(^4^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1029) | 100 μg/kg | Tecido adiposo |  |
 | 3 000 μg/kg | Fígado |  |  |  |  |
 | 3 000 μg/kg | Rim |  |  |  |  |
 | Suínos | 100 μg/kg | Pele + tecido adiposo |  |  |  |
 | 3 000 μg/kg | Fígado |  |  |  |  |
 | 3 000 μg/kg | Rim |  |  |  |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Tilosina | Tilosina A | Todas as espécies destinadas a produção de alimentos | 100 μg/kg | Tecido adiposo [(^3^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1007) |  |
-| 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1005) |  |  |  |  |
+| Tilosina | Tilosina A | Todas as espécies destinadas a produção de alimentos | 100 μg/kg | Tecido adiposo [(^3^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1007) |  |
+| 100 μg/kg | Músculo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1005) |  |  |  |  |
 | 100 μg/kg | Fígado |  |  |  |  |
 | 100 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
 | 200 μg/kg | Ovos |  |  |  |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |  |  |  |
-| (^1^)Para peixes o LMR refere-se a «músculo e pele em proporções naturais». (^2^)Para suínos o LMR refere-se a «pele e tecido adiposo em proporções naturais». (^3^)Para suínos e aves o LMR refere-se a «pele e tecido adiposo em proporções naturais». (^4^)Não utilizar em animais produtores de leite para consumo humano. |  |  |  |  |  |
+| (^1^)Para peixes o LMR refere-se a «músculo e pele em proporções naturais». (^2^)Para suínos o LMR refere-se a «pele e tecido adiposo em proporções naturais». (^3^)Para suínos e aves o LMR refere-se a «pele e tecido adiposo em proporções naturais». (^4^)Não utilizar em animais produtores de leite para consumo humano. (^5^)Não utilizar em animais produtores de ovos para consumo humano. |  |  |  |  |  |
 
 1.2.5. Florfenicol e compostos afins
 
@@ -410,8 +413,8 @@
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécies | LMR | Tecido-alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Lincomicina | Lincomicina | Todas as espécies destinadas a produção de alimentos | 50 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1008) |  |
-| 100 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1009) |  |  |  |  |
+| Lincomicina | Lincomicina | Todas as espécies destinadas a produção de alimentos | 50 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1008) |  |
+| 100 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1009) |  |  |  |  |
 | 500 μg/kg | Fígado |  |  |  |  |
 | 1 500 μg/kg | Rim |  |  |  |  |
 | 150 μg/kg | Leite |  |  |  |  |
@@ -433,8 +436,8 @@
 | 10 000 μg/kg | Fígado |  |  |  |  |
 | 20 000 μg/kg | Rim |  |  |  |  |
 | [▼M110](http://publications.europa.eu/resource/celex/32004R0324) |  |  |  |  |  |
-| Canamicina | Canamicina A | Todas as espécies destinadas a produção de alimentos, à excepção de peixes [(^3^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1022) | 100 μg/kg | Músculo |  |
-| 100 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1010) |  |  |  |  |
+| Canamicina | Canamicina A | Todas as espécies destinadas a produção de alimentos, à excepção de peixes [(^3^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1022) | 100 μg/kg | Músculo |  |
+| 100 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1010) |  |  |  |  |
 | 600 μg/kg | Fígado |  |  |  |  |
 | 2500 μg/kg | Rim |  |  |  |  |
 | 150 μg/kg | Leite |  |  |  |  |
@@ -459,18 +462,18 @@
 | 200 μg/kg | Fígado |  |  |  |  |
 | 750 μg/kg | Rim |  |  |  |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Neomicina (incluindo framicetina) | Neomycin B | Todas as espécies destinadas a produção de alimentos | 500 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1010) |  |
-| 500 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1011) |  |  |  |  |
+| Neomicina (incluindo framicetina) | Neomycin B | Todas as espécies destinadas a produção de alimentos | 500 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1010) |  |
+| 500 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1011) |  |  |  |  |
 | 500 μg/kg | Fígado |  |  |  |  |
 | 5 000 μg/kg | Rim |  |  |  |  |
 | 1 500 μg/kg | Leite |  |  |  |  |
 | 50 μg/kg | Ovos |  |  |  |  |
 | [▼M96](http://publications.europa.eu/resource/celex/32002R1181) |  |  |  |  |  |
-| Paromomicina | Paromomicina | Todas as espécies destinadas a produção de alimentos | 500 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1011) | [**►C8**](http://publications.europa.eu/resource/celex/32002R1181R%2801%29) Não utilizar em animais produtores de leite ou ovos para consumo humano**◄** |
+| Paromomicina | Paromomicina | Todas as espécies destinadas a produção de alimentos | 500 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1011) | [**►C8**](http://publications.europa.eu/resource/celex/32002R1181R%2801%29) Não utilizar em animais produtores de leite ou ovos para consumo humano**◄** |
 | 1 500 μg/kg | Fígado |  |  |  |  |
 | 1 500 μg/kg | Rim |  |  |  |  |
-| Spectinomicina | Spectinomicina | Todas as espécies destinadas a produção de alimentos, à excepção de ovinos | 500 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1010) | Não utilizar em animais produtores de ovos para consumo humano |
-| 300 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1011) |  |  |  |  |
+| Spectinomicina | Spectinomicina | Todas as espécies destinadas a produção de alimentos, à excepção de ovinos | 500 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1010) | Não utilizar em animais produtores de ovos para consumo humano |
+| 300 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1011) |  |  |  |  |
 | 1 000 μg/kg | Fígado |  |  |  |  |
 | 5 000 μg/kg | Rim |  |  |  |  |
 | 200 μg/kg | Leite |  |  |  |  |
@@ -526,8 +529,8 @@
 
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécie animal | LMR | Tecidos alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
-| Colistina | Colistina | Todas as espécies destinadas a produção de alimentos | 150 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1012) |  |
-| 150 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1013) |  |  |  |  |
+| Colistina | Colistina | Todas as espécies destinadas a produção de alimentos | 150 μg/kg | Tecido adiposo [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1012) |  |
+| 150 μg/kg | Músculo [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1013) |  |  |  |  |
 | 150 μg/kg | Fígado |  |  |  |  |
 | 200 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
@@ -780,7 +783,7 @@
 | 500 μg/kg | Tecido adiposo |  |  |  |  |
 | 50 μg/kg | Fígado |  |  |  |  |
 | 50 μg/kg | Rim |  |  |  |  |
-| 50 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1014) |  |  |  |  |
+| 50 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1014) |  |  |  |  |
 | [▼M105](http://publications.europa.eu/resource/celex/32003R1029) |  |  |  |  |  |
 | Cipermetrina | Cipermetrina (soma dos isómeros) | Salmonídeos | 50 μg/kg | Músculo e pele em proporções normais |  |
 | [▼M113](http://publications.europa.eu/resource/celex/32004R1646) |  |  |  |  |  |
@@ -788,13 +791,13 @@
 | 200 μg/kg | Gordura |  |  |  |  |
 | 20 μg/kg | Fígado |  |  |  |  |
 | 20 μg/kg | Rim |  |  |  |  |
-| 20 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1014) |  |  |  |  |
+| 20 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1014) |  |  |  |  |
 | [▼M108](http://publications.europa.eu/resource/celex/32003R2011) |  |  |  |  |  |
 | Alfa-cipermetrina | Cipermetrina (soma dos isómeros) | Bovinos, ovinos | 20 μg/kg | Músculo |  |
 | 200 μg/kg | Tecido adiposo |  |  |  |  |
 | 20 μg/kg | Fígado |  |  |  |  |
 | 20 μg/kg | Rim |  |  |  |  |
-| 20 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1014) |  |  |  |  |
+| 20 μg/kg | Leite [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1014) |  |  |  |  |
 | (^1^)Devem ser respeitadas as disposições suplementares da Directiva 98/82/CE da Comissão (JO L290, 29.10.1998, p. 25). |  |  |  |  |  |
 
 2.2.4. Derivados de acil ureia
@@ -868,7 +871,7 @@
 |  |  |  | 50 μg/kg | Fígado |  |
 |  |  |  | 20 μg/kg | Rim |  |
 | [▼M119](http://publications.europa.eu/resource/celex/32005R0869) |  |  |  |  |  |
-|  |  | Todas os mamíferos produtores de alimentos [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1042) | 100 μg/kg | Tecido adiposo |  |
+|  |  | Todas os mamíferos produtores de alimentos [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1042) | 100 μg/kg | Tecido adiposo |  |
 |  |  |  | 100 μg/kg | Fígado |  |
 |  |  |  | 30 μg/kg | Rim |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |  |  |  |
@@ -927,7 +930,7 @@
 | 1 500 μg/kg | Rim |  |  |  |  |
 | 50 μg/kg | Leite |  |  |  |  |
 | [▼M109](http://publications.europa.eu/resource/celex/32003R2145) |  |  |  |  |  |
-| Ovinos [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1019) | 300 μg/kg | Músculo |  |  |  |
+| Ovinos [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1019) | 300 μg/kg | Músculo |  |  |  |
 | 50 μg/kg | Tecido adiposo |  |  |  |  |
 | 2 000μg/kg | Fígado |  |  |  |  |
 | 1 500μg/kg | Rim |  |  |  |  |
@@ -937,7 +940,7 @@
 
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécie animal | LMR | Tecidos-alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
-| Lasalocida | Lasalocida A | Aves de capoeira [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E0110) | 20 μg/kg | Músculo |  |
+| Lasalocida | Lasalocida A | Aves de capoeira [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E0110) | 20 μg/kg | Músculo |  |
 | 100 μg/kg | Pele + tecido adiposo |  |  |  |  |
 | 100 μg/kg | Fígado |  |  |  |  |
 | 50 μg/kg | Rim |  |  |  |  |
@@ -1084,7 +1087,7 @@
 
 | Substância(s) farmacologicamente activa(s) | Resíduo marcador | Espécie animal | LMR | Tecidos alvo | Observações |
 | --- | --- | --- | --- | --- | --- |
-| Diclofenaco | Diclofenaco | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1024) | 5 μg/kg | Músculo |  |
+| Diclofenaco | Diclofenaco | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1024) | 5 μg/kg | Músculo |  |
 | 1 μg/kg | Tecido adiposo |  |  |  |  |
 | 5 μg/kg | Fígado |  |  |  |  |
 | 10 μg/kg | Rim |  |  |  |  |
@@ -1143,12 +1146,12 @@
 | [▼M103](http://publications.europa.eu/resource/celex/32003R0739) |  |  |  |  |  |
 | Caprinos | 1 μg/kg | Leite | Utilização intravaginal para fins zootécnicos unicamente |  |  |
 | [▼M116](http://publications.europa.eu/resource/celex/32004R2232) |  |  |  |  |  |
-| Altrenogest [(^1^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E1036) | Altrenogest | Suínos | 1 μg/kg | Pele e tecido adiposo |  |
+| Altrenogest [(^1^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E1036) | Altrenogest | Suínos | 1 μg/kg | Pele e tecido adiposo |  |
 | 0,4 μg/kg | Fígado |  |  |  |  |
 | Equídeos | 1 μg/kg | Tecido adiposo |  |  |  |
 | 0,9 μg/kg | Fígado |  |  |  |  |
 | [▼M121](http://publications.europa.eu/resource/celex/32005R1299) |  |  |  |  |  |
-| Norgestomet [(^2^)](http://publications.europa.eu/resource/cellar/7a1775d8-282f-41b5-9027-7c1bfeb956b7.0010.03/DOC_1#E2224) | Norgestomet | Bovinos | 0,2 μg/kg | Músculo |  |
+| Norgestomet [(^2^)](http://publications.europa.eu/resource/cellar/1d1ec1ab-0d6d-4b07-a018-93b2e80d135e.0016.03/DOC_1#E2224) | Norgestomet | Bovinos | 0,2 μg/kg | Músculo |  |
 | 0,2 μg/kg | Tecido adiposo |  |  |  |  |
 | 0,2 μg/kg | Fígado |  |  |  |  |
 | 0,2 μg/kg | Rim |  |  |  |  |
