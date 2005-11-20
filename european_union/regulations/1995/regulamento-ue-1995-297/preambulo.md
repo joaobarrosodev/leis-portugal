@@ -1,6 +1,6 @@
-**Regulamento (CE) nº 297/95 do Conselho, de 10 de Fevereiro de 1995, relativo às taxas cobradas pela Agência Europeia de Avaliação dos Medicamentos** *Jornal Oficial nº L 035 de 15/02/1995 p. 0001 - 0005*
+de 10 de Fevereiro de 1995
 
-REGULAMENTO (CE) Nº 297/95 DO CONSELHO de 10 de Fevereiro de 1995 relativo às taxas cobradas pela Agência Europeia de Avaliação dos Medicamentos
+relativo às taxas cobradas pela Agência Europeia de Avaliação dos Medicamentos
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
@@ -8,7 +8,9 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Considerando que o artigo 58º do Regulamento (CEE) nº 2309/93 do Conselho, de 22 de Julho de 1993, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos (1) (a seguir denominada « Agência »), exige que o Conselho fixe a estrutura e o montante das previstas no nº 1 do artigo 57º;
+[**►C1**](http://publications.europa.eu/resource/celex/31995R0297R%2801%29) Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/9678295a-7807-44ca-b326-19245e96102e.0018.03/DOC_1#E0001))**◄**,
+
+Considerando que o artigo 58º do Regulamento (CEE) nº 2309/93 do Conselho, de 22 de Julho de 1993, que estabelece procedimentos comunitários de autorização e fiscalização de medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos ([^2^](http://publications.europa.eu/resource/cellar/9678295a-7807-44ca-b326-19245e96102e.0018.03/DOC_1#E0002)) (a seguir denominada «Agência»), exige que o Conselho fixe a estrutura e o montante das previstas no nº 1 do artigo 57º;
 
 Considerando que o nº 1 do artigo 57º do citado regulamento determina que as receitas da Agência devem incluir uma contribuição comunitária, bem como as taxas pagas pelas empresas pela obtenção e manutenção das autorizações de comercialização comunitária e por outros serviços prestados pela Agência;
 
@@ -22,7 +24,7 @@ Considerando que a taxa de base deve ser definida como o montante cobrado no mom
 
 Considerando que, para o efeito, deve ser fixada uma taxa suplementar para os pedidos relativos a medicamentos já autorizados, a fim de atender ao trabalho e despesas suplementares resultantes da decisão de o requerente escalonar os seus pedidos;
 
-Considerando que é conveniente prever uma taxa reduzida para os pedidos que possam ser acompanhados de um dossier reduzido por força do disposto, respectivamente, no nº 2, ponto 8, do artigo 4º da Directiva 65/65/CEE do Conselho, de 26 de Janeiro de 1965, relativa à aproximação das disposições legislativas, regulamentares e administrativas, respeitantes aos medicamentos (2) e no nº 2, ponto 8, do artigo 5º da Directiva 81/851/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-membros respeitantes aos medicamentos veterinários (3), bem como aos pedidos relativos a medicamentos para animais não utilizados na alimentação humana;
+Considerando que é conveniente prever uma taxa reduzida para os pedidos que possam ser acompanhados de um dossier reduzido por força do disposto, respectivamente, no nº 2, ponto 8, do artigo 4º da Directiva 65/65/CEE do Conselho, de 26 de Janeiro de 1965, relativa à aproximação das disposições legislativas, regulamentares e administrativas, respeitantes aos medicamentos ([^3^](http://publications.europa.eu/resource/cellar/9678295a-7807-44ca-b326-19245e96102e.0018.03/DOC_1#E0003)) e no nº 2, ponto 8, do artigo 5º da Directiva 81/851/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-membros respeitantes aos medicamentos veterinários ([^4^](http://publications.europa.eu/resource/cellar/9678295a-7807-44ca-b326-19245e96102e.0018.03/DOC_1#E0004)), bem como aos pedidos relativos a medicamentos para animais não utilizados na alimentação humana;
 
 Considerando que a análise das alterações, dos termos das autorizações existentes que não careçam de uma avaliação integral da qualidade, segurança e eficácia do medicamento deve ser facturada de acordo com a complexidade das respectivas alterações e a carga de trabalho que efectivamente ocasionam, ou seja, a uma tarifa muito inferior à utilizada para um pedido normal;
 
