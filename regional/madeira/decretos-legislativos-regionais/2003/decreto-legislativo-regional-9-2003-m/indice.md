@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime e orgânica do Serviço Regional da Saúde
 
 ### Capítulo I — Disposições gerais
