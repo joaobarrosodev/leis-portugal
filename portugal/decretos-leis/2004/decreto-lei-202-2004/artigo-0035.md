@@ -24,4 +24,6 @@ ii) Listagem das espécies cinegéticas objecto de exploração e estimativa qua
 
 iii) Processos de estimação dos efectivos das espécies cinegéticas sedentárias;
 
-e) Identificação do técnico responsável.
+iv) Identificação do técnico responsável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

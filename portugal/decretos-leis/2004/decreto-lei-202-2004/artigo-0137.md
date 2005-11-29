@@ -6,13 +6,13 @@ a) O exercício da caça sem licença de caça válida, em violação do dispost
 
 b) O exercício da caça em local que não seja permitido;
 
-c) Efectuar repovoamentos fora das condições previstas no n.º 1 do artigo 5.º;
+c) Efectuar repovoamentos, reforços cinegéticos e largadas fora das condições previstas no artigo 5.º;
 
-d) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM fixados nas respectivas portarias de constituição de ZCM e nas portarias de transferência de gestão de ZCN;
+d) A violação dos critérios de proporcionalidade no acesso dos caçadores às ZCN e ZCM fixados nas respectivas portarias de constituição de ZCM e nas portarias de transferência de gestão de ZCN e do disposto na alínea e) do artigo 19.º;
 
 e) O não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas f) e i) do artigo 19.º;
 
-f) O não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas b), d), g), e h) do artigo 19.º e no n.º 2 do artigo 25.º;
+f) O não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes nas alíneas b), d), g) e h) do artigo 19.º;
 
 g) A exigência de quaisquer contrapartidas, por parte das ZCA, a caçadores não sócios pelo exercício da caça ou de actividades de carácter venatório;
 
@@ -20,17 +20,17 @@ h) A infracção ao disposto na alínea a) do artigo 19.º e na alínea a) do n.
 
 i) O não cumprimento pelos titulares de zonas de caça do disposto nas alíneas b), c) e f) do n.º 1 do artigo 42.º e no n.º 3 do artigo 43.º;
 
-j) O não cumprimento pelos titulares de zonas de caça do disposto na alínea e) do n.º 1 e nos n.os 2, 3 e 5 do artigo 42.º;
+j) O não cumprimento pelos titulares de zonas de caça do disposto na alínea e) do n.º 1 e nos n.os 2, 3 e 5 do artigo 42.º, nos n.os 2 e 3 do artigo 43.º e no n.º 7 do artigo 117.º;
 
 l) O não cumprimento pelos titulares de zonas de caça do disposto na alínea g) do n.º 1 do artigo 42.º;
 
-m) Não cumprimento pelas respectivas entidades gestoras de ZCN e ZCM das obrigações constantes da alínea c) do artigo 19.º;
+m) O exercício da caça em ZCN e ZCM com violação das respectivas condições de autorização e a caça em ZCA e ZCT a espécies cinegéticas autorizadas pelo calendário venatório e que não constem no respectivo POEC;
 
-n) A prática de actividades de carácter venatório previstas no n.º 1 do artigo 55.º fora de campos de treino de caça;
+n) A prática de actividades de carácter venatório fora de campos de treino de caça;
 
-o) A infracção ao disposto nos n.os 8 e 9 do artigo 55.º;
+o) A infracção ao disposto no n.º 6 do artigo 55.º e no n.º 4 do artigo 79.º;
 
-p) A infracção ao disposto no n.º 4 do artigo 64.º;
+p) A infracção ao diposto no n.º 4 do artigo 64.º e no n.º 2 do artigo 76.º;
 
 q) A infracção ao disposto no n.º 1 do artigo 65.º;
 
@@ -44,7 +44,7 @@ u) A infracção ao disposto nas alíneas a) a c) do n.º 3 do artigo 79.º e na
 
 v) A infracção ao disposto no n.º 5 do artigo 79.º e no n.º 2 do artigo 80.º;
 
-x) A infracção ao disposto no n.º 2 do artigo 83.º, no n.º 7 do artigo 84.º e n.º 3 do artigo 85.º;
+x) A infracção ao disposto no n.º 2 do artigo 83.º, no n.º 4 do artigo 84.º e no n.º 3 do artigo 85.º;
 
 z) A utilização, no exercício venatório, de cães em número superior ao previsto nos n.os 1 e 3 do artigo 84.º;
 
@@ -52,13 +52,13 @@ aa) A infracção ao disposto no n.º 2 do artigo 87.º;
 
 bb) A infracção ao disposto no n.º 4 do artigo 89.º;
 
-cc) A formação nos terrenos cinegéticos ordenados, no processo de caça de salto, de grupos ou linhas com mais de cinco caçadores e bem assim a distância entre grupos ou linhas de menos de 150 m;
+cc) A formação nos terrenos cinegéticos não ordenados, no processo de caça de salto, de grupos ou linhas com mais de cinco caçadores e bem assim a distância entre grupos ou linhas de menos de 150 m;
 
 dd) A infracção ao disposto no n.º 3 do artigo 90.º;
 
 ee) A infracção ao disposto no n.º 4 do artigo 90.º, no n.º 4 do artigo 101.º, no n.º 5 do artigo 103.º, no n.º 2 do artigo 77.º e no n.º 1 do artigo 85.º;
 
-ff) A caça fora dos locais e sem observância das condições estabelecidas no respectivo edital da DGRF, nos termos da alínea b) do n.º 5 do artigo 94.º, no n.º 4 do artigo 96.º, no n.º 4 do artigo 97.º, no n.º 3 do artigo 98.º, no n.º 3 do artigo 99.º, no n.º 3 do artigo 100.º, no n.º 3 do artigo 101.º, no n.º 3 do artigo 102.º, no n.º 4 do artigo 103.º, no n.º 3 do artigo 104.º e no n.º 2 do artigo 105.º, sem prejuízo da aplicação ao caso de outra sanção;
+ff) A caça fora dos locais e sem observância das condições estabelecidas no respectivo edital da DGRF, nos termos da alínea b) do n.º 4 do artigo 94.º, do n.º 4 do artigo 96.º, do n.º 4 do artigo 97.º, do n.º 3 do artigo 98.º, do n.º 3 do artigo 99.º, do n.º 3 do artigo 100.º, do n.º 3 do artigo 101.º, do n.º 3 do artigo 102.º, do n.º 4 do artigo 103.º, do n.º 3 do artigo 104.º e do n.º 2 do artigo 105.º, sem prejuízo da aplicação ao caso de outra sanção;
 
 gg) A não observância das condições previstas nas autorizações a que se refere o n.º 4 do artigo 106.º;
 
@@ -90,16 +90,18 @@ tt) A infracção ao disposto no n.º 6 do artigo 113.º
 
 a) De (euro) 50 a (euro) 500, no caso das alíneas e), j), p), q), r), s), t), x), z), cc), ii), nn) e tt);
 
-b) De (euro) 100 a (euro) 1000, no caso das alíneas h), v), oo) e pp);
+b) De (euro) 100 a (euro) 1000, no caso das alíneas h), m), v), oo) e pp);
 
 c) De (euro) 100 a (euro) 3700, no caso da alínea hh);
 
-d) De (euro) 250 a (euro) 1850, no caso das alíneas g), l), dd) e ee);
+d) De (euro) 250 a (euro) 1850, no caso das alíneas g), l), dd), ee) e ff);
 
-e) De (euro) 300 a (euro) 2500, no caso das alíneas d), m), n), u), aa), ll), mm), qq) e rr);
+e) De (euro) 300 a (euro) 2500, no caso das alíneas d), n), u), aa), ll), mm), qq) e rr);
 
-f) De (euro) 500 a (euro) 3700, no caso das alíneas a), b), c), f), i), o), bb), ff), gg), jj) e ss).
+f) De (euro) 500 a (euro) 3700, no caso das alíneas a), b), c), f), i), o), bb), gg), jj) e ss).
 
 3 - No caso de se tratar de pessoas colectivas, o montante máximo das coimas definidas nas alíneas a), b), c), d) e e) do número anterior é de (euro) 22400.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

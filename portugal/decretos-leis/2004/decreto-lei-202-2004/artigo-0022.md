@@ -1,9 +1,15 @@
 ###### Artigo 22.º — Extinção da transferência
 
-A transferência de gestão prevista no artigo 14.º extingue-se:
+1 - A transferência de gestão prevista no artigo 14.º extingue-se:
 
 a) A pedido da entidade gestora;
 
-b) Por incumprimento das obrigações previstas no artigo 19.º;
+b) Por revogação decorrente do incumprimento das obrigações previstas no artigo 19.º;
 
 c) Por caducidade, se decorrido o prazo de transferência esta não for renovada.
+
+d) Por decisão do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sempre que, por exclusão de terrenos, ao abrigo do disposto nos artigos 28.º e 167.º, a área remanescente não permita prosseguir os objectivos inerentes a este tipo de zonas de caça.
+
+2 - A extinção da transferência prevista nas alíneas a), b) e d) do número anterior é objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

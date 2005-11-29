@@ -86,7 +86,7 @@
 
 [Artigo 32.º — Gestão das zonas de caça turística](artigo-0032.md)
 
-[Artigo 33.º — Prazos de constituição](artigo-0033.md)
+[Artigo 33.º — Prazos de concessão](artigo-0033.md)
 
 [Artigo 34.º — Exercício da caça nas zonas de caça associativas](artigo-0034.md)
 
@@ -394,7 +394,7 @@
 
 [Artigo 160.º — Limitações territoriais](artigo-0160.md)
 
-[Artigo 161.º — Cartas de caçador](artigo-0161.md)
+[Artigo 161.º — Cartas de caçador e licenças de caça](artigo-0161.md)
 
 [Artigo 162.º — Conselhos cinegéticos e de conservação da fauna](artigo-0162.md)
 
@@ -414,7 +414,9 @@
 
 [Artigo 170.º — Revogação](artigo-0170.md)
 
-[Artigo 171.º — Entrada em vigor](artigo-0171.md)
+[Artigo 171.º — Regime transitório](artigo-0171.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista de espécies cinegéticas](anexo-i/anexo.md)
 

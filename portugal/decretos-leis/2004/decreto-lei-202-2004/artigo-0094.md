@@ -4,12 +4,12 @@
 
 2 - É permitida a utilização de chamariz na caça à raposa.
 
-3 - A caça à raposa e ao saca-rabos pode ser permitida nos meses de Outubro a Fevereiro, inclusive, sem prejuízo do disposto no n.º 5.
+3 - A caça à raposa e ao saca-rabos pode ser permitida nos meses de Outubro a Fevereiro, inclusive, sem prejuízo do disposto no número seguinte.
 
-4 - É permitido o uso de bala na caça à raposa e ao saca-rabos durante as montarias e batidas de caça maior realizadas em terreno ordenado.
-
-5 - Em terrenos cinegéticos não ordenados:
+4 - Em terrenos cinegéticos não ordenados:
 
 a) A caça de salto só pode ser permitida nos meses de Outubro a Dezembro, inclusive;
 
 b) A caça de batida e a corricão só pode ser permitida nos meses de Janeiro e Fevereiro e apenas nos locais e nas condições estabelecidos em edital da DGRF.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

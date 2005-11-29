@@ -4,6 +4,8 @@
 
 2 - É permitida a utilização de negaça e chamariz na caça aos patos.
 
-3 - A caça a estas espécies pode ser permitida nos meses de Agosto a Janeiro, inclusive, aos patos e galeirão e até de Fevereiro à galinha-d'água, sem prejuízo do disposto no número seguinte e no artigo 32.º
+3 - A caça a estas espécies pode ser permitido nos meses de Agosto a Janeiro, inclusive, aos patos e galeirão e até Fevereiro à galinha-d'água.
 
-4 - Em terrenos cinegéticos não ordenados, nos meses de Agosto, Setembro e Janeiro, aos patos e galeirão, e, ainda, Fevereiro, à galinha-d'água; a caça a estas espécies só é permitida de espera e de cetraria e apenas nos locais e nas condições estabelecidos por edital da DGRF.
+4 - Em terrenos cinegéticos não ordenados, nos meses de Agosto, Setembro e Janeiro, a caça aos patos, galinha-d'água e galeirão e, ainda, no mês de Fevereiro, no que respeita à galinha-d'água, só é permitida à espera e de cetraria e apenas nos locais e nas condições estabelecidos por edital da DGRF.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

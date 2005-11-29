@@ -18,9 +18,9 @@ g) «Caça», a forma de exploração racional dos recursos cinegéticos;
 
 h) «Caçador», indivíduo que, com excepção dos auxiliares, pratica o acto venatório, sendo titular de carta de caçador ou dela está dispensado nos termos previstos na lei;
 
-i) «Campos de treino de caça», áreas destinadas à prática, durante todo o ano, de actividades de carácter venatório, nomeadamente o exercício de tiro e de treino de cães de caça e aves de presa, a realização de provas de cães de caça, de aves de presa, corricão e de provas de Santo Huberto, sobre espécies cinegéticas produzidas em cativeiro;
+i) 'Campos de treino de caça', as áreas destinadas à prática, durante todo o ano, de actividades de carácter venatório sobre espécies cinegéticas produzidas em cativeiro;
 
-j) «Direito à não caça», faculdade dos proprietários ou pessoas singulares ou colectivas que detêm direitos de uso e fruição nos termos legais, neste caso quando as formas contratuais de uso e fruição incluem a gestão cinegética, de requererem, por períodos renováveis, a proibição da caça nos seus terrenos;
+j) 'Direito à não caça' a faculdade de os proprietários ou usufrutuários e arrendatários, neste caso quando o contrato de arrendamento rural inclua a gestão cinegética, requererem, por períodos renováveis, a proibição da caça nos seus terrenos;
 
 l) «Enclave», terrenos situados no interior de zona de caça não incluídos na mesma, ou que confinam com ela em, pelo menos, quatro sétimos do seu perímetro;
 
@@ -32,7 +32,7 @@ o) «Jornada de caça», exercício do acto venatório de um caçador por um dia
 
 p) «Lança», arma de caça constituída por uma lâmina curta adaptada a uma haste suficientemente longa que possibilite ser empunhada com as mãos afastadas uma da outra ou o conjunto formado por punhal e haste amovível de adaptação, destinada a prolongar o seu punho para ser utilizado como lança;
 
-q) «Largadas», actividade de carácter venatório que consiste na libertação de exemplares de espécies cinegéticas criadas em cativeiro para captura no próprio dia;
+q) 'Largadas' a libertação, em campos de treino de caça, de espécies cinegéticas criadas em cativeiro e de variedades domésticas de Columba livia, para abate no próprio dia;
 
 r) «Matilha de caça maior», conjunto de cães utilizados em montarias, com número máximo de 25 animais;
 
@@ -46,15 +46,15 @@ v) «Organizações do sector da caça (OSC)», as organizações de âmbito nac
 
 x) «Período de lua cheia», o período que decorre entre as oito noites que antecedem a noite de lua cheia e a noite seguinte à noite de lua cheia;
 
-z) «Plano específico de gestão», instrumento que define as normas de ordenamento e exploração das áreas em que se verifiquem importantes concentrações ou passagem de aves migradoras, cuja elaboração compete à Direcção-Geral de Recursos Florestais (DGRF), com a colaboração das OSC;
+z) 'Plano específico de gestão' o instrumento que define as normas de ordenamento e exploração das áreas em que se verifiquem importantes concentrações ou passagens de aves migradoras, cuja elaboração compete à Direcção-Geral dos Recursos Florestais (DGRF), com a colaboração do Instituto da Conservação da Natureza (ICN) e das OSC;
 
-aa) «Plano global de gestão», instrumento que define as normas de ordenamento e exploração de determinada área geográfica, cuja elaboração compete à DGRF, com a colaboração das OSC;
+aa) 'Plano global de gestão' o instrumento que define as normas de ordenamento e exploração de determinada área geográfica, cuja elaboração compete à DGRF, com a colaboração do ICN, quando abranja áreas classificadas, e das OSC;
 
 bb) «Recursos cinegéticos», as aves e os mamíferos terrestres que se encontrem em estado de liberdade natural, quer os mesmos sejam sedentários no território nacional quer migrem através deste, ainda que provenientes de processos de reprodução em meios artificiais ou de cativeiro e que figurem na lista de espécies que seja publicada com vista à regulamentação da presente lei, considerando o seu valor cinegético, e em conformidade com as convenções internacionais e as directivas comunitárias transpostas para a legislação portuguesa;
 
 cc) «Reforço cinegético», actividade de carácter venatório que consiste na libertação de exemplares de espécies cinegéticas criadas em cativeiro para captura no próprio dia ou nos três dias seguintes, a realizar apenas dentro dos períodos venatórios dessas espécies;
 
-dd) «Repovoamento», libertação num determinado território de exemplares de espécies cinegéticas com o objectivo de atingir níveis populacionais compatíveis com as potencialidades do meio e a sua exploração cinegética;
+dd) 'Repovoamento' a libertação num determinado território de exemplares de espécies cinegéticas com o objectivo de atingir níveis populacionais compatíveis com as potencialidades do meio e a sua exploração sustentável;
 
 ee) «Secretário ou mochileiro», auxiliar do caçador que tem a função de transportar equipamentos, mantimentos, munições ou caça abatida e aves de presa;
 
@@ -65,3 +65,5 @@ gg) «Terrenos murados», os terrenos circundados em todo o seu perímetro por m
 hh) «Terrenos não cinegéticos», aqueles onde não é permitido o exercício da caça;
 
 ii) «Unidade biológica», área onde se encontram reunidos os factores físicos e bióticos indispensáveis para o estabelecimento de uma determinada população em todas as fases do seu ciclo de vida.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

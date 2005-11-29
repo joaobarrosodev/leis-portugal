@@ -4,6 +4,8 @@
 
 a) A concessão se torne inconveniente para o interesse público;
 
-b) O titular da zona de caça não cumpra de forma reiterada ou continuada obrigações a que está vinculado, não supra tempestivamente as faltas a que se referem os n.os 1 e 2 do artigo 49.º ou quando deixem de se verificar os requisitos exigidos para a concessão.
+b) O titular da zona de caça não cumpra as obrigações a que está vinculado, não supra tempestivamente as faltas a que se referem os n.os 1 e 2 do artigo 49.º ou quando deixem de se verificar os requisitos exigidos para a concessão.
 
 2 - No caso previsto na alínea a) do número anterior é devida indemnização reportada ao termo do período de concessão ou de cada período de renovação em curso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

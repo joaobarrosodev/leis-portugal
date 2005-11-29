@@ -18,6 +18,10 @@ d) Verificar o cumprimento cabal das obrigações previstas no artigo 19.º
 
 5 - É proibido o exercício da caça até à aprovação do plano anual de exploração.
 
-6 - A suspensão da actividade cinegética, em termos a regulamentar, é determinada por despacho do director-geral das Florestas, que estabelece o prazo para a supressão da falta que a determinou.
+6 - Sem prejuízo da aplicação de outras sanções previstas na lei, o incumprimento das obrigações das entidades gestoras de ZCM pode constituir causa de suspensão do exercício da caça, a determinar por despacho do director-geral dos Recursos Florestais, que estabelece o prazo para a supressão da falta que a determinou.
 
 7 - A extinção da zona de caça é determinada por portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas.
+
+8 - Sempre que as entidades gestoras requeiram atempadamente a renovação e os processos não tenham ficado concluídos até ao termo da transferência de gestão, fica suspenso o exercício da caça até à publicação da portaria de renovação, pelo prazo máximo de seis meses.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

@@ -1,7 +1,9 @@
 ###### Artigo 164.º — Zonas de caça
 
-1 - Exceptuando o disposto no artigo seguinte, as zonas de caça criadas ao abrigo da Lei n.º 30/86, de 27 de Agosto, mantêm-se válidas até ao fim do respectivo período de vigência, salvo se forem renovadas nos termos do presente diploma.
+1 - Exceptuando o disposto no Artigo seguinte, as zonas de caça criadas ao abrigo dos diplomas que regularam a Lei n.º 30/86, de 27 de Agosto, e ao abrigo do Decreto Lei n.º 227-B/2000, de 15 de Setembro, mantêm-se válidas até ao fim do respectivo período de vigência, ficando os respectivos titulares apenas sujeitos ao cumprimento das obrigações previstas no presente diploma.
 
-2 - Com a renovação referida no número anterior, deve ser requerida a mudança de concessionário quando este não reunir os requisitos previstos no n.º 2 do artigo 30.º do presente diploma.
+2 - O presente diploma aplica-se aos processos em instrução ou pendentes de decisão à data da sua entrada em vigor.
 
-3 - Os processos de caça em instrução e pendentes de decisão à data de entrada em vigor do presente diploma regulam-se pela legislação em vigor à data da sua apresentação.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

@@ -6,4 +6,6 @@
 
 a) Documento que permita comprovar a residência no estrangeiro;
 
-b) Documento equivalente à carta de caçador ou licença de caça que comprove estarem habilitados a caçar no país da sua nacionalidade ou residência ou, no caso de nesse país não ser permitida a caça, documento que comprove estarem habilitados a manusear armas de fogo.
+b) Documento equivalente à carta de caçador ou licença de caça que comprove estarem habilitados a caçar no país da sua nacionalidade ou residência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

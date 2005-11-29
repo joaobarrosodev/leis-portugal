@@ -4,16 +4,16 @@
 
 2 - Às organizações representantes das entidades referidas no número anterior compete, no âmbito da respectiva área de actuação:
 
-a) Administrar ou participar na administração dos terrenos cinegéticos nos termos deste decreto-lei;
+a) Propor a atribuição ou conceder subsídios a entidades individuais ou colectivas que tenham desenvolvido actividades relevantes em favor do património cinegético;
 
-b) Propor a atribuição ou conceder subsídios a entidades individuais ou colectivas que tenham desenvolvido actividades relevantes em favor do património cinegético;
+b) Cooperar com os serviços oficiais na apreciação de projectos, planos e orçamentos e na resolução de problemas emergentes da prática do ordenamento e da aplicação da lei e seus regulamentos;
 
-c) Cooperar com os serviços oficiais na apreciação de projectos, planos e orçamentos e na resolução de problemas emergentes da prática do ordenamento e da aplicação da lei e seus regulamentos;
+c) Contribuir para a formação dos gestores e entidades concessionárias das zonas de caça;
 
-d) Contribuir para a formação dos gestores e entidades concessionárias das zonas de caça;
+d) Fomentar nos gestores e entidades concessionárias de zonas de caça o espírito associativo;
 
-e) Fomentar nos gestores e entidades concessionárias de zonas de caça o espírito associativo;
+e) Dar pareceres sobre matérias que lhes sejam solicitadas, designadamente sobre as propostas quanto a espécies, locais e processos de caça para cada época venatória;
 
-f) Dar pareceres sobre matérias que lhes sejam solicitadas, designadamente sobre as propostas quanto a espécies, locais e processos de caça para cada época venatória;
+f) Representar as entidades que se dedicam à exploração comercial dos recursos cinegéticos a nível nacional e internacional.
 
-g) Representar as entidades que se dedicam à exploração comercial dos recursos cinegéticos a nível nacional e internacional.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

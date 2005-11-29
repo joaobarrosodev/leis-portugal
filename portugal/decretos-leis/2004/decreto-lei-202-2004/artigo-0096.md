@@ -6,4 +6,6 @@
 
 3 - É permitida a utilização de negaças na caça à pega-rabuda e à gralha-preta.
 
-4 - Em terrenos cinegéticos não ordenados, nos meses de Agosto, Setembro, Janeiro e Fevereiro, a caça a estas espécies só é permitida nos locais e nas condições estabelecidos por edital da DGRF.
+4 - Em terrenos cinegéticos não ordenados, nos meses de Agosto, Setembro, Janeiro e Fevereiro, a caça a estas espécies só é permitida à espera e de cetraria e apenas nos locais e nas condições estabelecidos por edital da DGRF.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

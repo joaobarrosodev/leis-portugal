@@ -1,6 +1,6 @@
 ###### Artigo 170.º — Revogação
 
-São revogados:
+Sem prejuízo do regime transitório previsto no artigo seguinte, são revogados:
 
 a) O Decreto-Lei n.º 227-B/2000, de 21 de Setembro, e o Decreto-Lei n.º 338/2001, de 26 de Dezembro, que cria o regime jurídico da gestão sustentada dos recursos cinegéticos e regulamenta a Lei n.º 173/99, de 21 de Setembro (Lei de Bases Gerais da Caça);
 
@@ -71,3 +71,5 @@ ii) A Portaria n.º 247/2001, de 22 de Março, que define as condições e os te
 jj) O despacho n.º 25035/2002 (2.ª série), de 25 de Novembro, que estabelece a composição e funcionamento da Comissão Nacional de Homologação de Troféus;
 
 ll) O despacho n.º 1104/2001 (2.ª série), de 19 de Janeiro, que aprova o modelo de guia de transporte de furões (privativo da Direcção-Geral das Florestas, não sendo de reprodução livre) e define as condições da sua utilização e aquisição.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

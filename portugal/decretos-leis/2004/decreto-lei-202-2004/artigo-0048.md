@@ -12,10 +12,12 @@
 
 6 - Os prazos estipulados no número anterior aplicam-se também à renovação automática de concessões, aquando do seu termo.
 
-7 - Sem prejuízo do disposto na alínea a) do artigo 39.º, decorridos os prazos estipulados no n.º 4 do presente artigo, a renovação deve ser recusada pela DGRF.
+7 - Sem prejuízo do disposto na alínea a) do artigo 39.º, decorridos os prazos estipulados no n.º 5 do presente artigo, a renovação deve ser recusada pela DGRF.
 
-8 - À renovação de concessões requerida nos termos do n.º 5 aplica-se o disposto nos artigos 35.º a 41.º, com as necessárias adaptações.
+8 - À renovação de concessões aplica-se o disposto nos artigos 35.º a 41.º, com as necessárias adaptações.
 
-9 - Excepciona-se do número anterior a audição do Conselho Cinegético Municipal prevista na alínea d) do artigo 158.º
+9 - Sempre que a renovação das concessões for requerida nos prazos estabelecidos nos n.os 4 e 5 do presente artigo e os respectivos processos não fiquem concluídos, fica suspenso o exercício da caça e das actividades de carácter venatório, até à publicação da portaria de renovação, pelo prazo máximo de seis meses.
 
-10 - Nas concessões cujos titulares requeiram a renovação da concessão no prazo do n.º 4 do presente artigo e cujos processos não ficaram concluídos até ao termo da concessão ficam suspensas as actividades de carácter venatório.
+10 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

@@ -12,10 +12,12 @@ c) Na caça à raposa a corricão podem ser utilizados até 50 cães.
 
 3 - Na caça à lebre a corricão é proibido utilizar mais de dois cães de busca ou soltar mais de dois galgos a cada espécime.
 
-4 - Nas montarias e caça de salto, prevista no artigo 105.º, o número de cães não é limitado, podendo apenas ser utilizadas matilhas de caça maior.
+4 - Nas montarias e caça de salto, previstas no artigo 105.º, o número de cães não é limitado, devendo no caso das montarias ser utilizadas apenas matilhas de caça maior.
 
 5 - A DGRF deve organizar e manter um cadastro nacional das matilhas de caça maior.
 
 6 - A organização do cadastro referido no número anterior pode ser transferida para as OSC mediante protocolo estabelecido entre o Ministério da Agricultura Desenvolvimento Rural e Pescas e cada uma destas.
 
-7 - Os cães que compõem as matilhas de caça maior devem ser portadores de coleira ou marca corporal que identifique o seu proprietário, sem prejuízo do disposto nos Decretos-Leis n.os 312/2003, 313/2003, 314/2003 e 315/2003, todos de 17 de Dezembro.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

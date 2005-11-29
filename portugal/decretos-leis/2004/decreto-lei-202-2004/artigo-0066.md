@@ -20,8 +20,10 @@ c) Arqueiro-caçador;
 
 d) Cetreiro.
 
-3 - O titular de carta de caçador com a especificação «com arma de fogo» ou «arqueiro-caçador» ou «cetreiro» está habilitado também a exercer os actos venatórios com lança e correspondentes à especificação definida na alínea a) do número anterior.
+3 - O titular de carta de caçador com a especificação 'com arma de fogo' ou 'arqueiro-caçador' ou 'cetreiro' está habilitado também a exercer o acto venatório com lança e os correspondentes à especificação definida na alínea a) do número anterior.
 
 4 - A carta de caçador com a especificação «arqueiro-caçador» permite ao seu titular exercer o acto venatório com arco ou com besta.
 
 5 - Os titulares de carta de caçador em que não conste qualquer especificação estão habilitados a exercer os actos venatórios correspondentes à especificação «com arma de fogo».
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

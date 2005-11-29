@@ -2,12 +2,14 @@
 
 1 - A reprodução, criação e detenção de espécies cinegéticas em cativeiro pode ser autorizada para fins de repovoamento, utilização em campos de treino, produção de reprodutores, consumo alimentar, produção de peles ou fins científicos, didácticos, recreativos e de colecção.
 
-2 - Só é permitida a reprodução, criação e detenção em cativeiro das espécies cinegéticas e subespécies identificadas em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas, que estabelece os fins a que se destina cada espécie e, ainda, as condições de autorização.
+2 - Só é permitida a reprodução, criação e detenção em cativeiro das espécies cinegéticas e subespécies identificadas em portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, ouvido o Ministro do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional, que estabelece os fins a que se destina cada espécie e, ainda, as condições de autorização.
 
-3 - A reprodução, a criação e a detenção de espécies cinegéticas em cativeiro dependem de autorização expressa da DGRF, após parecer favorável da Direcção-Geral da Veterinária sobre os aspectos sanitários, com excepção do pombo, e ainda a reprodução de coelho-bravo de populações locais em zonas de caça com o fim exclusivo de proceder ao respectivo repovoamento.
+3 - A reprodução, a criação e a detenção de espécies cinegéticas em cativeiro dependem de autorização expressa da DGRF e de parecer favorável do ICN nas áreas classificadas, após parecer favorável da Direcção-Geral de Veterinária sobre os aspectos sanitários, com excepção da reprodução de coelho-bravo de populações locais em zonas de caça com o fim exclusivo de proceder ao respectivo repovoamento.
 
 4 - A DGRF pode ainda autorizar a detenção de espécies cinegéticas em centros de recuperação de animais.
 
 5 - Os alvarás para reprodução, criação e detenção de espécies cinegéticas em cativeiro definem as obrigações decorrentes da autorização e são válidos por cinco anos civis, renováveis por iguais períodos.
 
-6 - A reprodução de pombos e de coelho-bravo prevista no n.º 3 não carece de alvará, devendo ser comunicada à DGRF.
+6 - A reprodução de pombo-da-rocha e de coelho-bravo prevista no n.º 3 não carece de alvará, obedecendo a captura dos reprodutores, no caso dos coelhos, ao disposto no n.º 2 do artigo 4.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

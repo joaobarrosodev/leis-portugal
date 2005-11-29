@@ -32,35 +32,33 @@ Melro - Turdus merula.
 
 b) Aves migradoras ou parcialmente migradoras
 
-Pato-real - Anas platyrhynchos (ver nota *).
+Pato-real - Anas platyrhynchos (v. nota de asterisco).
 
-Frisada - Anas strepera (ver nota *).
+Frisada - Anas strepera (v. nota de asterisco).
 
-Marrequinha - Anas crecca (ver nota *).
+Marrequinha - Anas crecca (v. nota de asterisco).
 
-Pato-trombeteiro - Anas clypeata (ver nota *).
+Pato-trombeteiro - Anas clypeata (v. nota de asterisco).
 
-Marreco - Anas querquedula (ver nota *).
+Marreco - Anas querquedula (v. nota de asterisco).
 
-Arrabio - Anas acuta (ver nota *).
+Arrabio - Anas acuta (v. nota de asterisco).
 
-Piadeira - Anas penelope (ver nota *).
+Piadeira - Anas penelope (v. nota de asterisco).
 
-Zarro-comum - Aythya ferina (ver nota *).
+Zarro-comum - Aythya ferina (v. nota de asterisco).
 
-Negrinha - Aythya fuligula (ver nota *).
+Negrinha - Aythya fuligula (v. nota de asterisco).
 
-Galinha d'água - Gallinula chloropus (ver nota *).
+Galinha-d'água - Gallinula chloropus (v. nota de asterisco).
 
-Galeirão - Fulica atra (ver nota *).
+Galeirão - Fulica atra (v. nota de asterisco).
 
 Tarambola-dourada - Pluvialis apricaria.
 
 Galinhola - Scolopax rusticola.
 
 Rola-comum - Streptopelia turtur.
-
-Rola-turca - Streptopelia deacoto.
 
 Codorniz - Coturnix coturnix.
 
@@ -95,3 +93,5 @@ Corço - Capreolus capreolus.
 Muflão - Ovis ammon.
 
 (nota *) Aves aquáticas para efeitos deste diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

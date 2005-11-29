@@ -12,6 +12,8 @@ d) De interesse associativo, a constituir por forma a privilegiar o incremento e
 
 2 - Salvo determinação legal ou regulamentar em contrário, as águas e os terrenos do domínio público fluvial e lacustre existentes no interior das zonas de caça consideram-se abrangidos pelas mesmas e regem-se pelas normas de natureza cinegética aplicáveis à respectiva zona de caça.
 
-3 - Os diplomas que criam zonas de caça podem determinar que as áreas e terrenos do domínio público fluvial e lacustre confinantes sejam abrangidos, na totalidade ou em parte, pela respectiva zona de caça.
+3 - Salvo determinação legal ou regulamentar em contrário, quando os prédios que integrem uma zona de caça confinem com um curso de água, consideram-se abrangidos por aquela os respectivos terrenos e águas até ao meio do curso.
 
-4 - A título excepcional, pode ser autorizada a constituição de zonas de caça em áreas descontínuas.
+4 - Os diplomas que criam zonas de caça podem determinar que as áreas e terrenos do domínio público fluvial e lacustre confinantes sejam abrangidos, na totalidade ou em parte, pela respectiva zona de caça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29

@@ -2,9 +2,9 @@
 
 1 - As associações e federações de caçadores, associações de agricultores, de produtores florestais e de defesa do ambiente, autarquias locais ou outras entidades integradas por aquelas isoladamente ou em parceria podem requerer a transferência da gestão de terrenos cinegéticos não ordenados, mediante apresentação de candidatura na DGRF.
 
-2 - O processo de candidatura é instruído com:
+2 - A candidatura à transferência da gestão de terrenos cinegéticos não ordenados é apresentada na DGRF e é instruída com:
 
-a) Requerimento dirigido ao Ministro da Agricultura, Desenvolvimento Rural e Pescas do qual constem a identificação da entidade que se propõe gerir a ZCM, a designação, a localização e a área do terreno cinegético não ordenado para a qual se pretende a transferência;
+a) Requerimento dirigido ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas do qual constem a identificação da entidade ou entidades que se propõem gerir a ZCM, a designação, a localização e a área do terreno cinegético não ordenado para a qual se pretende a transferência;
 
 b) Planta dos terrenos, com localização daqueles que estão integrados em áreas classificadas e delimitação da área referida no n.º 4 do artigo 26.º, nos termos a definir em portaria do Ministro da Agricultura, Desenvolvimento Rural e Pescas;
 
@@ -25,3 +25,5 @@ vi) Proposta dos critérios de proporcionalidade a utilizar para o acesso dos ca
 vii) Proposta das taxas a cobrar pelo exercício da caça;
 
 viii) Identificação do técnico responsável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29
