@@ -6,7 +6,9 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.ºA](artigo-0003-a.md)
+
+[Artigo 3.ºB](artigo-0003-b.md)
 
 [Artigo 4.º](artigo-0004.md)
 
