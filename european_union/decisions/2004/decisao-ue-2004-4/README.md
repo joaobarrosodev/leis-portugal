@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-01-06 | eu:celex:32004D0004:por |
 | 2004-12-07 | DECISÃO DA COMISSÃO de 6 de Dezembro de 2004 |
+| 2005-11-29 | DECISÃO DA COMISSÃO de 25 de Novembro de 2005 |
