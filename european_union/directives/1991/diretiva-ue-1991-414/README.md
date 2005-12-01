@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-08-19 | Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991 |
 | 2005-04-28 | DIRECTIVA 93/71/CEE DA COMISSÃO de 27 de Julho de 1993 e mais 59 atos |
 | 2005-06-01 | DIRECTIVA 2005/34/CE |
+| 2005-12-01 | DIRECTIVA 2005/58/CE |
