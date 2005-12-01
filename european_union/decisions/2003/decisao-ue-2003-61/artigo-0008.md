@@ -20,4 +20,14 @@ h) Ravenna;
 
 i) Salerno;
 
-j) Savona.
+j) Savona;
+
+k) Lemesos;
+
+l) Larnaca;
+
+m) Marsaxlokk;
+
+n) La Valeta;
+
+o) Sines.
