@@ -1,3 +1,13 @@
-## ANEXO II — Quadro de concordância
+## ANEXO II
 
-"" ID="1">Artigo 13o A> ID="2">Artigo 14o"> ID="1">Artigo 14o> ID="2">Artigo 19o"> ID="1">Artigo 22o> ID="2">Artigo 21o"> ID="1">Anexo> ID="2">Anexo I">
+*Regulamento n.º 122/67/CEE* *Presente regulamento*
+
+Artigo 13.º *A* Artigo 14.º
+
+Artigo 14.º Artigo 19.º
+
+Artigo 22.º Artigo 21.º
+
+Anexo Anexo I
+
+---
