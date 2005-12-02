@@ -1,20 +1,20 @@
-**Regulamento (CEE) nº 2759/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector da carne de suíno** *Jornal Oficial nº L 282 de 01/11/1975 p. 0001 - 0009 Edição especial finlandesa: Capítulo 3 Fascículo 6 p. 0170 Edição especial grega: Capítulo 03 Fascículo 14 p. 0003 Edição especial sueca: Capítulo 3 Fascículo 6 p. 0170 Edição especial espanhola: Capítulo 03 Fascículo 9 p. 0086 Edição especial portuguesa: Capítulo 03 Fascículo 9 p. 0086*
+de 29 de Outubro de 1975
 
-REGULAMENTO (CEE) No 2759/75 DO CONSELHO de 29 de Outubro de 1975 que estabelece a organização comum de mercado no sector da carne de suíno
+que estabelece a organização comum de mercado no sector da carne de suíno
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS;
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia, e nomeadamente os seus artigos 42o e 43o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia, e nomeadamente os seus artigos 42º e 43º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu (1),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/07a5789f-c734-4acf-b835-c8bca4d2cece.0017.03/DOC_1#E0002)),
 
 Considerando que as disposições fundamentais relativas à organização de mercado no sector da carne de suíno foram alteradas por várias vezes desde a sua adopção; que estes textos, devido ao seu número, complexidade e dispersão por diferentes Jornais Oficiais, são difíceis de utilizar e falta-lhes a clareza que qualquer regulamentação deve ter; que convém, nestas condições, proceder à sua codificação;
 
 Considerando que o funcionamento e o desenvolvimento do mercado comum no que respeita aos produtos agrícolas devem ser acompanhados do estabelecimento de uma política agrícola comum e que esta deve, nomeadamente, incluir uma organização comum dos mercados agrícolas podendo tomar diversas formas consoante os produtos;
 
-Considerando que a política agrícola comum tem por finalidade atingir os objectivos do artigo 39o do Tratado; que, nomeadamente no sector da carne de porco, é necessário, a fim de estabilizar os mercados e assegurar um nível de vida equitativo à população agrícola em causa, que possam ser tomadas medidas que permitam facilitar a adaptação da oferta às exigências do mercado, bem como medidas de intervenção; que estas últimas medidas podem tomar a forma de compras efectuadas pelos organismos de intervenção; que é conveniente, todavia, considerar igualmente as medidas de ajuda à armazenagem particular, dado que são estas que menos afectam a comercialização normal dos produtos e que são susceptíveis de reduzir a importância das compras a efectuar pelos organismos de intervenção; que, para este fim, é conveniente prever nomeadamente a fixação de um preço de base que sirva ao desencadeamento das medidas de intervenção, bem como as condições em que se efectua a intervenção;
+Considerando que a política agrícola comum tem por finalidade atingir os objectivos do artigo 39º do Tratado; que, nomeadamente no sector da carne de porco, é necessário, a fim de estabilizar os mercados e assegurar um nível de vida equitativo à população agrícola em causa, que possam ser tomadas medidas que permitam facilitar a adaptação da oferta às exigências do mercado, bem como medidas de intervenção; que estas últimas medidas podem tomar a forma de compras efectuadas pelos organismos de intervenção; que é conveniente, todavia, considerar igualmente as medidas de ajuda à armazenagem particular, dado que são estas que menos afectam a comercialização normal dos produtos e que são susceptíveis de reduzir a importância das compras a efectuar pelos organismos de intervenção; que, para este fim, é conveniente prever nomeadamente a fixação de um preço de base que sirva ao desencadeamento das medidas de intervenção, bem como as condições em que se efectua a intervenção;
 
 Considerando que a realização de um mercado único para a Comunidade no sector da carne de porco implica o estabelecimento de um regime único de trocas nas fronteiras exteriores desta; que um regime de trocas associado ao sistema das intervenções e compreendendo um sistema de direitos niveladores e de restituições à exportação tende igualmente a estabilizar o mercado comunitário, evitando nomeadamente que as flutuações dos preços no mercado mundial se repercutam nos preços praticados no interior da Comunidade;
 
@@ -36,8 +36,8 @@ Considerando que, para facilitar a execução das disposições adoptadas, conv�
 
 Considerando que a realização de um mercado único assentando sobre um sistema de preços comuns seria comprometida pela concessão de certas ajudas; que é, portanto, conveniente que as disposições do Tratado que permitem apreciar as ajudas concedidas pelos Estados-membros e proibir as que são incompatíveis com o mercado comum sejam tornadas aplicáveis no sector da carne de porco;
 
-Considerando que a organização comum de mercado no sector da carne de porco deve ter em conta, paralelamente e de maneira apropriada, os objectivos previstos nos artigos 39o e 110o do Tratado;
+Considerando que a organização comum de mercado no sector da carne de porco deve ter em conta, paralelamente e de maneira apropriada, os objectivos previstos nos artigos 39º e 110º do Tratado;
 
-Considerando que as despesas realizadas pelos Estados-membros em consequência das obrigações decorrentes da aplicação do presente regulamento são da competência da Comunidade nos termos dos artigos 2o e 3o do Regulamento (CEE) no 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum (2), alterado pelo Regulamento (CEE) no 1566/72 (3),
+Considerando que as despesas realizadas pelos Estados-membros em consequência das obrigações decorrentes da aplicação do presente regulamento são da competência da Comunidade nos termos dos artigos 2º e 3º do Regulamento (CEE) nº 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^3^](http://publications.europa.eu/resource/cellar/07a5789f-c734-4acf-b835-c8bca4d2cece.0017.03/DOC_1#E0003)), alterado pelo Regulamento (CEE) nº 1566/72 ([^4^](http://publications.europa.eu/resource/cellar/07a5789f-c734-4acf-b835-c8bca4d2cece.0017.03/DOC_1#E0004)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
