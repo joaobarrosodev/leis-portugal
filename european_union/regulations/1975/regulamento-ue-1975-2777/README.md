@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-11-01 | Regulamento (CEE) nº 2777/75 do Conselho, de 29 de Outubro de 1975 |
+| 2005-12-02 | M1 e mais 13 atos |
