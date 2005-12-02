@@ -21,7 +21,7 @@
 | Países Baixos | 930 |
 | Áustria | 206 |
 | Polónia | 335,88 |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/f24b05e7-740d-4b37-9ce5-48efa046409c.0016.03/DOC_1#E1001) | 2 690 |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/8224b4b8-4d75-4c38-b008-2a005c9d1c0c.0017.03/DOC_1#E0014) | 2 690 |
 | Eslovénia | 84,909 |
 | Eslováquia | 305,756 |
 | Finlândia | 80 |

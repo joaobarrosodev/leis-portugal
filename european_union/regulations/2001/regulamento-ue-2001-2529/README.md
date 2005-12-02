@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-12-22 | Regulamento (CE) n.° 2529/2001 do Conselho, de 19 de Dezembro de 2001 |
 | 2004-05-01 | Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia |
 | 2005-01-01 | REGULAMENTO (CE) N. o 1782/2003 |
+| 2005-12-02 | REGULAMENTO (CE) N. o 1913/2005 |
