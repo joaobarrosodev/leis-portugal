@@ -22,4 +22,12 @@ i) «Marca» o nome comercial do fabricante do automóvel, que consta do certifi
 
 j) «Modelo» a descrição comercial da marca, do tipo e, se pertinente, da variante e versão do automóvel de passageiros;
 
-l) «Tipo», «variante» e «versão» os veículos diferenciados de uma determinada marca que são declarados pelo fabricante, tal como descritos no anexo II-B da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, identificados de forma exclusiva pelos respectivos caracteres alfanuméricos de tipo, variante e versão.
+l) «Tipo», «variante» e «versão» os veículos diferenciados de uma determinada marca que são declarados pelo fabricante, tal como descritos no anexo II-B da Directiva n.º <a href="eurlex.asp?ano=1970&id=370L0156" title="Link para Directiva da Comunidade Europeia">70/156/CEE</a>, identificados de forma exclusiva pelos respectivos caracteres alfanuméricos de tipo, variante e versão;
+
+m) 'Difusão por meios electrónicos' o envio inicial de informação e a sua recepção no destino, através de equipamento electrónico de tratamento (incluindo compressão digital) e armazenagem de dados, bem como a sua transmissão, transporte e recepção integrais por cabo, rádio, via óptica ou outros meios electromagnéticos;
+
+n) 'Material promocional' qualquer forma de informação utilizada na comercialização, publicidade e promoção de automóveis novos de passageiros propostos para venda ou locação ao grande público. Inclui texto e imagens em sítios da Internet cujo conteúdo é legalmente controlado por fabricantes de automóveis ou empresas, organizações e pessoas que propõem automóveis novos de passageiros para venda e locação, bem como sítios da Internet de feiras comerciais em que são apresentados ao grande público automóveis novos de passageiros;
+
+o) 'Suporte de registo electrónico, magnético ou óptico' qualquer material físico no qual possa ser registada informação electronicamente e que possa servir de instrumento de informação para o grande público.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2005 - Diário da República n.º 212/2005, Série I-A de 2005-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2005-583782), em vigor a partir de 2005-12-03

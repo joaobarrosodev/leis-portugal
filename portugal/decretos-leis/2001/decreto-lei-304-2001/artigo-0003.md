@@ -8,4 +8,6 @@ b) Colocar, em posição de destaque, um cartaz ou expositor que contenha uma li
 
 c) Disponibilizar gratuitamente aos consumidores a consulta do guia de economia de combustível, a que se refere o artigo 4.º do presente diploma.
 
-2 - O cartaz ou expositor a que se refere a alínea a) do número anterior deve obedecer aos requisitos constantes do anexo II ao presente diploma, do qual faz parte integrante.
+2 - O cartaz, expositor ou painel a que se refere a alínea b) do número anterior deve obedecer aos requisitos constantes do anexo II do presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/2005 - Diário da República n.º 212/2005, Série I-A de 2005-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2005-583782), em vigor a partir de 2005-12-03

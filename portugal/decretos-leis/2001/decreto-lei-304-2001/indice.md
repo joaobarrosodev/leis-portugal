@@ -28,9 +28,11 @@
 
 [Artigo 13.º — Disposição transitória](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
-[Anexo II — Descrição do cartaz ou expositor a exibir no ponto de venda](anexo-ii/anexo.md)
+[Anexo II — Descrição do cartaz/expositor ou painel a exibir no ponto de venda](anexo-ii/anexo.md)
 
 [Anexo III — Descrição do guia de economia de combustível](anexo-iii/anexo.md)
 
