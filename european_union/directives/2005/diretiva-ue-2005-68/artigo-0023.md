@@ -1,0 +1,5 @@
+###### Artigo 23.º — Participações qualificadas: Poderes da autoridade competente
+
+Os Estados-Membros devem exigir que, caso a influência exercida pelas pessoas referidas no artigo 19.º seja susceptível de prejudicar a sã e prudente gestão de uma empresa de resseguros, as autoridades competentes do Estado-Membro de origem tomem as medidas adequadas para pôr termo a essa situação. Tais medidas podem consistir, nomeadamente, em injunções, em sanções aplicáveis aos dirigentes ou na suspensão do exercício dos direitos de voto correspondentes às acções ou partes de capital detidas pelos accionistas ou sócios em questão.
+
+Devem ser aplicadas medidas semelhantes às pessoas singulares ou colectivas que não cumpram a obrigação de informação prévia imposta nos termos do artigo 19.º. Caso, apesar da oposição das autoridades competentes, seja adquirida uma participação, os Estados-Membros devem estabelecer, independentemente de outras sanções que possam vir a adoptar, a suspensão do exercício dos direitos de voto correspondentes a tal participação ou a nulidade ou anulabilidade dos votos expressos.

@@ -1,0 +1,3 @@
+###### Artigo 20.º — Aquisição por empresas financeiras
+
+Caso o adquirente da participação a que se refere o artigo 19.º seja uma empresa de seguros, uma empresa de resseguros, uma instituição de crédito ou uma empresa de investimento autorizada noutro Estado-Membro, a empresa-mãe de uma entidade desse tipo ou uma pessoa singular ou colectiva que controle tal entidade, e se, em resultado da aquisição, a empresa em que o adquirente se propõe adquirir a participação se transformar numa filial do adquirente ou passar a estar sujeita ao seu controlo, a apreciação da aquisição deve ser objecto da consulta prévia a que se refere o artigo 14.º.

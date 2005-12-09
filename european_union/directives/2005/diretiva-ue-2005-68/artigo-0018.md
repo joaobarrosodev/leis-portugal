@@ -1,0 +1,3 @@
+###### Artigo 18.º — Transferência de carteiras
+
+Os Estados-Membros devem autorizar, nas condições previstas no respectivo direito interno, as empresas de resseguros com administração central no seu território a transferirem a totalidade ou parte dos contratos da respectiva carteira, incluindo os subscritos em regime de estabelecimento ou em regime de livre prestação de serviços, para uma cessionária estabelecida na Comunidade, desde que as autoridades competentes do Estado-Membro de origem da cessionária atestem que esta possui a margem de solvência necessária, tendo em conta essa mesma transferência, a que se refere o capítulo 3.

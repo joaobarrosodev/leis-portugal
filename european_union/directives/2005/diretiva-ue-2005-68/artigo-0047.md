@@ -1,0 +1,7 @@
+###### Artigo 47.º — Incumprimento de normas legais pelas empresas de resseguros
+
+1. Caso as autoridades competentes de um Estado-Membro de acolhimento verifiquem que uma empresa de resseguros que tem uma sucursal ou que opera em regime de livre prestação de serviços no seu território não cumpre as normas legais que lhe são aplicáveis nesse mesmo Estado, solicitar-lhe-ão que ponha fim a essa situação irregular. Simultaneamente, devem dar conhecimento desse facto à autoridade competente do respectivo Estado-Membro de origem.
+
+Se, apesar das medidas tomadas para o efeito pelo Estado-Membro de origem, ou em virtude de tais medidas se terem revelado insuficientes, a empresa de resseguros em causa persistir em violar as normas legais em vigor no Estado-Membro de acolhimento, este último pode, após ter informado as autoridades competentes do Estado-Membro de origem, tomar as medidas adequadas para evitar ou reprimir novas irregularidades e, se for absolutamente necessário, impedir a referida empresa de resseguros de celebrar novos contratos de resseguro no seu território. Os Estados-Membros devem assegurar a possibilidade de, no respectivo território, as empresas de resseguros serem notificadas dos documentos legais necessários para a adopção dessas medidas.
+
+2. Qualquer medida tomada nos termos do n.º 1 que inclua sanções ou restrições ao exercício da actividade de resseguros deve ser devidamente justificada e notificada à empresa de resseguros em questão.
