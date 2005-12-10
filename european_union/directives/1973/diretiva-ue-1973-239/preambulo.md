@@ -8,13 +8,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o n.º 2 do seu artigo 57.º,
 
-Tendo em conta o Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento ([^1^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0001)) e, nomeadamente, o seu Título IV C,
+Tendo em conta o Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento ([^1^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0001)) e, nomeadamente, o seu Título IV C,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0003)),
 
 Considerando que, nos termos do programa geral acima citado, a supressão das restrições à criação de agências e sucursais está, no que respeita às empresas de seguro directo, subordinada à coordenação das condições de acesso e de exercício desta actividade; que esta coordenação deve visar, em primeiro lugar, os seguros directos dos ramos não vida;
 

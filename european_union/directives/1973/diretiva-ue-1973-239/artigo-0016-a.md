@@ -18,7 +18,7 @@ Deste montante será deduzido o montante total dos prémios, ou quotizações, a
 
 O montante assim calculado é divido em duas parcelas, em que a primeira vai até ao valor de 50 000 000 de euros e a segunda inclui o excedente, incidindo sobre cada uma delas as percentagens de, respectivamente, 18 % e 16 %, adicionando-se os resultados assim obtidos.
 
-O montante assim obtido será multiplicado pela relação existente, relativamente à soma dos últimos três exercícios, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro de contratos de resseguro, ficam a cargo da empresa e o montante bruto dos sinistros; esta relação não pode, em caso algum, ser inferior a 50 %.
+A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50%. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.
 
 Com a aprovação das autoridades competentes, podem ser utilizados métodos estatísticos para a afectação dos prémios ou das quotizações aos ramos 11, 12 e 13.
 
@@ -34,7 +34,7 @@ Deduz-se-lhe o montante das provisões para sinistros, constituídas no começo 
 
 Calcula-se um terço ou um sétimo do montante obtido, consoante os períodos a que se refere, de harmonia com o disposto no n.º 1, e divide-se esse resultado em duas parcelas, em que a primeira vai até ao valor de 35 000 000 de euros e a segunda inclui o excedente, incidindo sobre cada uma delas as percentagens de, respectivamente, 26 % e 23 %, adicionando-se os resultados assim obtidos.
 
-O montante assim obtido será multiplicado pela relação existente, relativamente à soma dos últimos três exercícios, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro de contratos de resseguro, ficam a cargo da empresa e o montante bruto dos sinistros; esta relação não pode, em caso algum, ser inferior a 50 %.
+A soma assim obtida é multiplicada pelo rácio existente, relativamente à soma dos últimos três exercícios financeiros, entre o montante dos sinistros que, após dedução dos montantes recuperáveis no quadro da retrocessão, ficam a cargo da empresa, e o montante bruto dos sinistros; este rácio não pode, em caso algum, ser inferior a 50%. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.
 
 Com a aprovação das autoridades competentes, podem ser utilizados métodos estatísticos para a afectação dos sinistros pagos, das provisões para sinistros ou dos reembolsos aos ramos 11, 12 e 13. No caso de riscos classificados no ramo 18 do ponto A do anexo, o montante dos sinistros pagos, que entra no cálculo do valor em relação aos sinistros, corresponde ao custo que resulta para a empresa de seguros da intervenção da assistência efectuada. Estes custos são calculados segundo as disposições nacionais do Estado-Membro de origem.
 

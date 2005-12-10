@@ -58,6 +58,8 @@
 
 [Artigo 17.ºA](artigo-0017-a.md)
 
+[Artigo 17.ºB](artigo-0017-b.md)
+
 [Artigo 18.º](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
@@ -184,34 +186,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0001)) JO n.º 2 de 15. 1. 1962, p. 36/62.
+> ([^1^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0001)) JO n.º 2 de 15. 1. 1962, p. 36/62.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0002)) JO n.º C 27 de 28. 3. 1968, p. 15.
+> ([^2^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0002)) JO n.º C 27 de 28. 3. 1968, p. 15.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0003)) JO n.º 158 de 18. 7. 1967, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0003)) JO n.º 158 de 18. 7. 1967, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0004)) JO n.º L 327 de 19. 12. 1975, p. 4.
+> ([^4^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0004)) JO n.º L 327 de 19. 12. 1975, p. 4.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0005)) JO n.º L 193 de 18. 7. 1983, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0005)) JO n.º L 193 de 18. 7. 1983, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0006)) JO L 374 de 31.12.1991, p. 7.
+> ([^6^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0017)) JO L 323 de 9.12.2005, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0007)) JO L 63 de 13.3.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/12/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 11).
+> ([^7^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0018)) JO L 345 de 19.12.2002, p. 1. Directiva com a ltima redaco que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0008)) JO L 330 de 5.12.1998, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0006)) JO L 374 de 31.12.1991, p. 7.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0009)) JO L 126 de 26.5.2000, p. 1. Directiva alterada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
+> ([^9^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0012)) JO L 35 de 11.2.2003.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0010)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+> ([^10^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0013)) JO L 374 de 31.12.1991, p. 32.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0011)) JO L 141 de 11.6.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/33/CE do Parlamento Europeu e do Conselho (JO L 204 de 21.7.1998, p. 29).
+> ([^11^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0019)) Directiva 92/49/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo não vida (terceira directiva relativa ao seguro não vida) (JO L 228 de 11.8.1992, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0012)) JO L 35 de 11.2.2003.
+> ([^12^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0014)) JO L 172 de 4.7.1988, p. 1. Directiva com a última redacção que foi dada pela Directiva 2000/26/CE do Parlamento Europeu e do Conselho (JO L 181 de 20.7.2000, p. 65).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0013)) JO L 374 de 31.12.1991, p. 32.
+> ([^13^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0015)) JO L 228 de 11.8.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0014)) JO L 172 de 4.7.1988, p. 1. Directiva com a última redacção que foi dada pela Directiva 2000/26/CE do Parlamento Europeu e do Conselho (JO L 181 de 20.7.2000, p. 65).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0015)) JO L 228 de 11.8.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#src.E0016)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^14^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#src.E0016)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).

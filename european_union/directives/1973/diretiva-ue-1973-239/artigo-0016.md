@@ -12,27 +12,27 @@ ii) Os estatutos estabeleçam, relativamente a qualquer pagamento deste tipo ref
 
 iii) As disposições pertinentes dos estatutos só possam ser alteradas depois de as autoridades competentes terem declarado não ter objecções à alteração, sem prejuízo dos critérios constantes das subalíneas i) e ii);
 
-b) As reservas (legais ou livres) que não correspondam aos compromissos;
+b) As reservas (legais e livres) não representativas de compromissos nem classificadas como reservas de compensação;
 
 c) Os lucros ou as perdas a transitar, após dedução dos dividendos a pagar.
 
 À margem de solvência disponível deve ser deduzido o montante de acções próprias directamente detidas pela empresa de seguros.
 
-Relativamente às empresas de seguros que descontam ou aplicam uma redução às respectivas provisões para sinistros a fim de terem em conta os proveitos dos investimentos, tal como permitido pela alínea g) do n.º 1 do artigo 60.º da Directiva 91/674/CEE do Conselho, de 19 de Dezembro de 1991, relativo às contas anuais e às contas consolidadas das empresas de seguros ([^6^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0006)), à margem de solvência disponível deve deduzir-se a diferença entre as provisões técnicas não descontadas ou as provisões técnicas antes de deduções, tal como indicado no anexo às contas, e as provisões técnicas descontadas ou as provisões técnicas após deduções. Este ajustamento deve ser efectuado relativamente a todos os riscos enumerados no ponto A do anexo, com excepção dos riscos enumerados nos ramos 1 e 2. Relativamente aos restantes ramos, não será necessário efectuar qualquer ajustamento relativamente ao desconto de anuidades incluídas nas provisões técnicas.
+Relativamente às empresas de seguros que descontam ou aplicam uma redução às respectivas provisões para sinistros a fim de terem em conta os proveitos dos investimentos, tal como permitido pela alínea g) do n.º 1 do artigo 60.º da Directiva 91/674/CEE do Conselho, de 19 de Dezembro de 1991, relativo às contas anuais e às contas consolidadas das empresas de seguros ([^8^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0006)), à margem de solvência disponível deve deduzir-se a diferença entre as provisões técnicas não descontadas ou as provisões técnicas antes de deduções, tal como indicado no anexo às contas, e as provisões técnicas descontadas ou as provisões técnicas após deduções. Este ajustamento deve ser efectuado relativamente a todos os riscos enumerados no ponto A do anexo, com excepção dos riscos enumerados nos ramos 1 e 2. Relativamente aos restantes ramos, não será necessário efectuar qualquer ajustamento relativamente ao desconto de anuidades incluídas nas provisões técnicas.
 
-A margem de solvência disponível é igualmente deduzida dos seguintes elementos:
+A margem de solvência disponível será igualmente deduzida dos seguintes elementos:
 
-a) Participações detidas pela empresa de seguros em:
+a) Participações que a empresa de seguros detenha em:
 
-— empresas de seguros na acepção do artigo 6.º da presente directiva, do artigo 6.º da primeira Directiva 79/267/CEE do Conselho, de 5 de Março de 1979, relativa à coordenação das disposições legislativas, regulamentares e administrativas, respeitantes ao acesso à actividade de seguro directo de vida e ao seu exercício ([^7^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0007)), ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0008)),
+— empresas de seguros na acepção do artigo 6.º da presente directiva, do artigo 4.º da Directiva 2002/83/CE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho,
 
-— empresas de resseguros na acepção da alínea c) do artigo 1.º da Directiva 98/78/CE,
+— empresas de resseguros na acepção do artigo 3.º da Directiva 2005/68/CE ou empresas de resseguros de países terceiros na acepção do ponto 1 do artigo 1.º da Directiva 98/78/CE,
 
-— sociedades gestoras de participações no sector dos seguros na acepção da alínea i) do artigo 1.º da Directiva 98/78/CE,
+— sociedades gestoras de participações no sector dos seguros na acepção da subalínea i) do artigo 1.º da Directiva 98/78/CE,
 
-— instituições de crédito e instituições financeiras na acepção dos pontos 1 e 5 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0009)),
+— instituições de crédito ou instituições financeiras na acepção dos n.^os^ 1 e 5 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho,
 
-— empresas de investimento e instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE ([^10^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0010)) e dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE ([^11^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0011));
+— empresas de investimento ou instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE do Conselho ou dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE do Conselho;
 
 b) Cada um dos seguintes elementos que a empresa de seguros detenha relativamente às entidades definidas na alínea a) em que detém uma participação:
 
@@ -44,7 +44,7 @@ b) Cada um dos seguintes elementos que a empresa de seguros detenha relativament
 
 Sempre que haja detenção temporária de acções de uma outra instituição de crédito, empresa de investimento, instituição financeira, empresa de seguros ou de resseguros ou sociedade gestora de participações no sector dos seguros para efeitos de uma operação de assistência financeira, destinada a sanear e recuperar essa entidade, a autoridade competente pode autorizar derrogações às disposições em matéria de dedução a que se referem as alíneas a) e b) do quarto parágrafo.
 
-Em alternativa à dedução dos elementos referidos nas alíneas a) e b) do quarto parágrafo detidos pelas empresas de seguros em instituições de crédito, empresas de investimento e instituições financeiras, os Estados-Membros podem autorizar as suas empresas de seguros a aplicar, *mutatis mutandis*, os métodos 1, 2 ou 3 do anexo I da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar das instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^12^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0012)). O método 1 («Consolidação contabilística») só é aplicado se a autoridade competente estiver segura do nível de gestão integrada e controlo interno das entidades a incluir no âmbito da consolidação. O método escolhido é aplicado de modo consistente ao longo do tempo.
+Em alternativa à dedução dos elementos referidos nas alíneas a) e b) do quarto parágrafo detidos pelas empresas de seguros em instituições de crédito, empresas de investimento e instituições financeiras, os Estados-Membros podem autorizar as suas empresas de seguros a aplicar, *mutatis mutandis*, os métodos 1, 2 ou 3 do anexo I da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar das instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^9^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0012)). O método 1 («Consolidação contabilística») só é aplicado se a autoridade competente estiver segura do nível de gestão integrada e controlo interno das entidades a incluir no âmbito da consolidação. O método escolhido é aplicado de modo consistente ao longo do tempo.
 
 Os Estados-Membros podem prever que, para efeitos de cálculo da margem de solvência tal como previsto pela presente directiva, as empresas de seguros sujeitas à supervisão complementar em conformidade com a Directiva 98/78/CE, ou à supervisão complementar em conformidade com a Directiva 2002/87/CE, possam não deduzir os elementos referidos nas alíneas a) e b) do quarto parágrafo que sejam detidos em instituições de crédito, empresas de investimento, instituições financeiras, empresas de seguros ou de resseguros ou sociedades gestoras de participações no sector dos seguros abrangidas pela supervisão complementar.
 
@@ -84,4 +84,4 @@ b) Nos reforços de quotização que as mútuas e as sociedades sob a forma mút
 
 c) No total líquido das mais-valias latentes, que não tenham um carácter excepcional, decorrentes da avaliação dos elementos do activo.
 
-5. As alterações aos n.^os^ 2, 3 e 4, destinadas a ter em conta qualquer evolução que justifique uma adaptação técnica dos elementos elegíveis para efeitos da margem de solvência disponível, serão aprovadas nos termos do artigo 2.º da Directiva 91/675/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0013)).
+5. As alterações aos n.^os^ 2, 3 e 4, destinadas a ter em conta qualquer evolução que justifique uma adaptação técnica dos elementos elegíveis para efeitos da margem de solvência disponível, serão aprovadas nos termos do artigo 2.º da Directiva 91/675/CEE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0013)).

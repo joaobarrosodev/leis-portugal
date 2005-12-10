@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-a) Unidade de conta: a unidade de conta europeia (UCE), definida pela Decisão n.º 3289/75/CECA da Comissão ([^4^](http://publications.europa.eu/resource/cellar/d93c9111-1498-4df2-9079-0f3b239d5cdf.0017.03/DOC_1#E0004)). Quando, na presente directiva, se faz referência à unidade de conta, o contra-valor em moeda nacional a tomar em consideração, a partir de 31 de Dezembro de cada ano, é o correspondente ao último dia do mês de Outubro anterior, para o qual se dispõe dos contra-valores da UCE em todas as moedas da Comunidade;
+a) Unidade de conta: a unidade de conta europeia (UCE), definida pela Decisão n.º 3289/75/CECA da Comissão ([^4^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0004)). Quando, na presente directiva, se faz referência à unidade de conta, o contra-valor em moeda nacional a tomar em consideração, a partir de 31 de Dezembro de cada ano, é o correspondente ao último dia do mês de Outubro anterior, para o qual se dispõe dos contra-valores da UCE em todas as moedas da Comunidade;
 
 b) Congruência: representação dos compromissos exigíveis numa moeda, por activos liberados ou realizáveis nessa mesma moeda;
 
