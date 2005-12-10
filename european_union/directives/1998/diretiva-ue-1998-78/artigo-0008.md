@@ -1,22 +1,24 @@
-###### Artigo 8.º — Operações intragrupo
+###### Artigo 8.º
 
-1. Os Estados-membros determinarão que as autoridades competentes exerçam uma fiscalização geral das operações entre:
+Operações intragrupo
 
-a) Uma empresa de seguros e:
+1. Os Estados-Membros devem determinar que as autoridades competentes exerçam uma supervisão geral das operações entre:
 
-i) uma empresa coligada da empresa de seguros,
+a) Uma empresa de seguros ou de resseguros e:
 
-ii) uma empresa participante da empresa de seguros,
+i) as empresas coligadas da empresa de seguros ou de resseguros;
 
-iii) uma empresa coligada de uma empresa participante da empresa de seguros;
+ii) as empresas participantes na empresa de seguros ou de resseguros;
 
-b) Uma empresa de seguros e uma pessoa singular detentora de uma participação:
+iii) as empresas coligadas de uma empresa participante na empresa de seguros ou de resseguros;
 
-i) na empresa de seguros ou numa das suas empresas coligadas,
+b) Uma empresa de seguros ou de resseguros e uma pessoa singular detentora de uma participação:
 
-ii) numa empresa participante da empresa de seguros,
+i) na empresa de seguros, na empresa de resseguros ou numa das suas empresas coligadas;
 
-iii) numa empresa coligada de uma empresa participante da empresa de seguros.
+ii) numa empresa participante na empresa de seguros ou de resseguros;
+
+iii) numa empresa coligada de uma empresa participante na empresa de seguros ou de resseguros.
 
 Estas operações dizem respeito, nomeadamente, a:
 
@@ -24,14 +26,14 @@ Estas operações dizem respeito, nomeadamente, a:
 
 — garantias e operações extrapatrimoniais,
 
-— elementos a considerar na margem de solvência,
+— elementos a considerar para efeitos da margem de solvência,
 
 — investimentos,
 
-— operações de resseguro,
+— operações de resseguro e de retrocessão,
 
-— acordos de repartição de custos.
+— acordos de partilha de custos.
 
-2. [**►M1**](http://publications.europa.eu/resource/celex/32002L0087) Os Estados-Membros exigem às empresas de seguros que possuam processos de gestão dos riscos e mecanismos de controlo interno adequados, incluindo procedimentos de prestação de informações e contabilísticos sólidos que lhes permitam identificar, medir, acompanhar e controlar, de modo adequado, as operações referidas no n.º 1. Para esse efeito, os Estados-Membros exigem igualmente às empresas de seguros que declarem pelo menos uma vez por ano às autoridades competentes as operações significativas. Estes processos e mecanismos são objecto de supervisão por parte das autoridades competentes.**◄**
+2. Para esse efeito, os Estados-Membros exigirão que as empresas de seguros e de resseguros disponham de procedimentos adequados de gestão de riscos e mecanismos de controlo interno, incluindo procedimentos sólidos de informação financeira e de contabilidade, a fim de identificar, quantificar, acompanhar e controlar operações, tal como previsto no n.º 1, de forma apropriada. Os Estados-Membros exigirão igualmente que as empresas de seguros e de resseguros notifiquem às autoridades competentes, pelo menos uma vez por ano, as operações significativas. Estes procedimentos e mecanismos estarão sujeitos à supervisão das autoridades competentes.
 
-Se, com base nessas informações, se afigurar que a solvência da empresa de seguros está ou pode vir a estar em risco, a autoridade competente tomará as medidas adequadas ao nível da empresa de seguros.
+Se, com base nessas informações, se afigurar que a solvência da empresa de seguros ou de resseguros está ou pode vir a estar em risco, a autoridade competente tomará as medidas adequadas a nível da empresa de seguros ou de resseguros.

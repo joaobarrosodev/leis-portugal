@@ -4,4 +4,4 @@
 
 2. As empresas coligadas, empresas participantes e empresas coligadas de uma empresa participante serão incluídas no cálculo previsto no n.º 1.
 
-3. Se o cálculo previsto no n.º 1 revelar que a solvência corrigida é negativa, as autoridades competentes tomarão as medidas adequadas ao nível da empresa de seguros em questão.
+3. Se o cálculo previsto no n.º 1 revelar que a solvência corrigida é negativa, as autoridades competentes tomarão as medidas adequadas a nível da empresa de seguros ou de resseguros em questão.
