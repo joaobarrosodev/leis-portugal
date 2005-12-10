@@ -8,7 +8,7 @@ a) Primeiro resultado:
 
 b) Segundo resultado:
 
-Para os contratos cujos capitais em risco não sejam negativos, o valor correspondente a 0,3 % dos capitais seguros pela empresa de seguro de vida é multiplicado pela razão entre o montante dos capitais em risco que permanecem a cargo da empresa após cessação em resseguro e a retrocessão e o montante dos capitais em risco sem dedução do resseguro, calculada para o último exercício; esta relação não pode, em caso algum, ser inferior a 50 %.
+Para os contratos cujos capitais em risco não sejam negativos, o valor correspondente a 0,3% dos capitais seguros pela empresa de seguro de vida é multiplicado pela razão entre o montante dos capitais em risco que permanecem a cargo da empresa após cessão em resseguro e a retrocessão e o montante dos capitais em risco sem dedução do resseguro, calculada para o último exercício; esta razão não pode, em caso algum, ser inferior a 50%. Mediante pedido fundamentado da empresa de seguros à autoridade competente do Estado-Membro de origem, e após acordo dessa autoridade, os montantes recuperáveis das entidades instrumentais a que se refere o artigo 46.º da Directiva 2005/68/CE podem igualmente ser deduzidos a título de resseguro.
 
 Para os seguros temporários em caso de morte, com uma duração máxima de três anos, aquela percentagem é reduzida para 0,1 %; para os seguros com uma duração superior a três mas inferior a cinco, a referida percentagem é reduzida para 0,15 %.
 

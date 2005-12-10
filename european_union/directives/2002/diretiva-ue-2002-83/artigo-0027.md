@@ -20,6 +20,36 @@ d) As reservas de lucros que figuram no balanço quando, não tendo sido destina
 
 O montante de acções próprias directamente detidas pela empresa de seguros deve ser deduzido da margem de solvência disponível.
 
+A margem de solvência disponível é igualmente deduzida dos seguintes elementos:
+
+a) Participações que a empresa de seguros detenha em:
+
+— empresas de seguros na acepção do artigo 4.º da presente directiva, do artigo 6.º da Directiva 73/239/CEE ou da alínea b) do artigo 1.º da Directiva 98/78/CE do Parlamento Europeu e do Conselho, de 27 de Outubro de 1998, relativa à fiscalização complementar das empresas de seguros que fazem parte de um grupo segurador ([^19^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0035)),
+
+— empresas de resseguros na acepção do artigo 3.º da Directiva 2005/68/CE ou empresas de resseguros de países terceiros na acepção do ponto 1 do artigo 1.º da Directiva 98/78/CE,
+
+— sociedades gestoras de participações no sector dos seguros na acepção da alínea i) do artigo 1.º da Directiva 98/78/CE,
+
+— instituições de crédito e instituições financeiras na acepção dos n.^os^ 1 e 5 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^20^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0036)),
+
+— empresas de investimento ou instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993 relativa aos serviços de investimento no domínio dos valores mobiliários ([^21^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0037)), ou dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE do Conselho, de 15 de Março de 1993, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^22^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0038));
+
+b) Cada um dos elementos adiante enumerados de que a empresa de seguros disponha em relação às entidades definidas na alínea a), em que detenha uma participação:
+
+— instrumentos a que se refere o n.º 3,
+
+— instrumentos a que se refere o n.º 3 do artigo 16.º da Directiva 73/239/CEE,
+
+— empréstimos subordinados e instrumentos a que se refere o artigo 35.º e o n.º 3 do artigo 36.º da Directiva 2000/12/CE.
+
+Caso as acções numa outra instituição de crédito, empresa de investimento, instituição financeira, empresa de seguros ou resseguros ou sociedade gestora de participações no sector dos seguros sejam detidas temporariamente para efeitos de uma operação de assistência financeira destinada a reorganizar e recuperar essa entidade, a autoridade competente pode estabelecer uma derrogação às disposições relativas à dedução referidas nas alíneas a) e b) do terceiro parágrafo.
+
+Como alternativa à dedução dos elementos referidos nas alíneas a) e b) do terceiro parágrafo que a empresa de resseguros detenha em instituições de crédito, empresas de investimento ou instituições financeiras, os Estados-Membros podem permitir que as suas empresas de resseguros apliquem, com as necessárias adaptações, os métodos 1, 2 ou 3 do anexo I da Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro ([^23^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0039)). O método 1 (Consolidação contabilística) só será aplicado se a autoridade competente considerar adequado o nível de gestão integrada e controlo interno relativamente às entidades que seriam incluídas no âmbito da consolidação. O método escolhido será aplicado ao longo do tempo de uma forma coerente.
+
+Os Estados-Membros podem prever que, para o cálculo da margem de solvência previsto na presente directiva, as empresas de seguros sujeitas a supervisão complementar nos termos da Directiva 98/78/CE ou da Directiva 2002/87/CE não necessitam de deduzir os elementos referidos nas alíneas a) e b) do terceiro parágrafo do presente artigo que detenham em instituições de crédito, empresas de investimento, instituições financeiras, empresas de seguros ou resseguros ou sociedades gestoras de participações no sector dos seguros que sejam incluídos na supervisão complementar.
+
+Para efeitos de dedução das participações a que se refere o presente número, entende-se por participação uma participação na acepção do ponto f) do artigo 1.º da Directiva 98/78/CE.
+
 3. A margem de solvência disponível pode ser igualmente constituída pelo seguinte:
 
 a) As acções preferenciais cumulativas e os empréstimos subordinados até ao limite de 50 % da margem de solvência disponível ou da margem de solvência exigida, se esta for menor, dos quais 25 %, no máximo, compreenderão empréstimos subordinados com prazo fixo ou acções preferenciais cumulativas com duração determinada, desde que existam acordos vinculativos nos termos dos quais, no caso de falência ou liquidação da empresa de seguros, os empréstimos subordinados ou as acções preferenciais ocupam uma categoria inferior em relação aos créditos de todos os outros credores e só sejam reembolsadas após liquidação de todas as outras dívidas em curso nesse momento.

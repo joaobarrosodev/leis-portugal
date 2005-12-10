@@ -4,4 +4,6 @@
 
 2. A supervisão financeira compreende nomeadamente a verificação, quanto ao conjunto das actividades da empresa de seguros, da sua situação de solvência e da constituição de provisões técnicas, incluindo as provisões matemáticas, e dos activos representativos, em conformidade com as regras ou práticas estabelecidas no Estado-Membro de origem, por força das disposições adoptadas a nível comunitário.
 
+O Estado-Membro de origem da empresa de seguros não recusa um contrato de resseguro celebrado pela empresa de seguros com uma empresa de resseguros autorizada nos termos da Directiva 2005/68/CE ou com uma empresa de seguros autorizada nos termos da Directiva 73/239/CEE ou da presente directiva por razões directamente relacionadas com a solidez financeira da empresa de resseguros ou da empresa de seguros.
+
 3. As autoridades competentes do Estado-Membro de origem exigem que as empresas de seguros disponham de uma boa organização administrativa e contabilística e de procedimentos de fiscalização interna adequados.
