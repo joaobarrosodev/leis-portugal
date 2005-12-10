@@ -2,7 +2,7 @@
 
 1. Os Estados-membros determinarão as seguintes condições mínimas:
 
-a) Quaisquer pessoas autorizadas na acepção da Directiva 84/253/CEE ([^13^](http://publications.europa.eu/resource/cellar/6c8d62ca-cdca-43f0-a3e3-9ad5ea8a5661.0010.03/DOC_1#E0013)) que exerçam junto de uma empresa de seguros as funções descritas no artigo 51.º da Directiva 78/660/CEE ([^14^](http://publications.europa.eu/resource/cellar/6c8d62ca-cdca-43f0-a3e3-9ad5ea8a5661.0010.03/DOC_1#E0014)), no artigo 37.º da Directiva 83/349/CEE ou no artigo 31.º da Directiva 85/611/CEE ou quaisquer outras funções legais, têm a obrigação de comunicar rapidamente às autoridades competentes qualquer facto ou decisão respeitante a essa empresa de que tenham tido conhecimento no desempenho das suas funções, que seja susceptível de:
+a) Quaisquer pessoas autorizadas na acepção da Directiva 84/253/CEE ([^13^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0013)) que exerçam junto de uma empresa de seguros as funções descritas no artigo 51.º da Directiva 78/660/CEE ([^14^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0014)), no artigo 37.º da Directiva 83/349/CEE ou no artigo 31.º da Directiva 85/611/CEE ou quaisquer outras funções legais, têm a obrigação de comunicar rapidamente às autoridades competentes qualquer facto ou decisão respeitante a essa empresa de que tenham tido conhecimento no desempenho das suas funções, que seja susceptível de:
 
 — constituir uma violação de fundo das disposições legislativas, regulamentares e administrativas que estabelecem as condições de autorização ou que regem de modo específico o exercício da actividade das empresas de seguros, ou
 

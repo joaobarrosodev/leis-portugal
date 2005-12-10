@@ -1,6 +1,6 @@
 ###### Artigo 21.º
 
-1. O Estado-membro de origem só pode autorizar as empresas de seguros a representar as suas provisões técnicas pelas seguintes categorias de activos:
+1. Os Estados-Membros de origem só podem autorizar as empresas de seguros a representar as suas provisões técnicas e reservas de compensação pelas seguintes categorias de activos:
 
 A. **Investimentos**
 
@@ -16,7 +16,7 @@ e) Terrenos e edifícios, bem como direitos reais imobiliários;
 
 B. **Créditos**
 
-f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas;
+f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas, e sobre entidades instrumentais referidas no artigo 46.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^15^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0018));
 
 g) Depósitos em empresas cedentes; dívidas destas empresas;
 
@@ -38,9 +38,9 @@ n) Custos de aquisição diferidos;
 
 o) Juros e rendas corridos não vencidos e outras contas de regularização.
 
-No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 77/780/CEE ([^15^](http://publications.europa.eu/resource/cellar/6c8d62ca-cdca-43f0-a3e3-9ad5ea8a5661.0010.03/DOC_1#E0015)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
+No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 77/780/CEE ([^16^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0015)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
 
-A inclusão de um activo ou de uma categoria de activos na lista supra não implica que todos esses activos devam ser automaticamente admitidos em representação das provisões técnicas. O Estado-membro de origem estabelecerá regras mais detalhadas fixando as condições de utilização dos activos admissíveis par o efeito; a este respeito, pode exigir garantias reais ou outras garantias, nomeadamente no que se refere aos créditos sobre resseguradoras.
+A inclusão de um activo ou de uma categoria de activos na lista constante do primeiro parágrafo não implica que todos esses activos devam ser automaticamente admitidos em representação das provisões técnicas. Os Estados-Membros de origem devem estabelecer regras mais detalhadas, fixando as condições de utilização dos activos admissíveis.
 
 Para a determinação e aplicação das regras por si estabelecidas, o Estado-membro de origem deverá zelar em especial pelo respeito dos seguintes princípios:
 

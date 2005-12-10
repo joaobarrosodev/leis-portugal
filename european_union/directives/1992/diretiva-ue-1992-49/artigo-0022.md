@@ -1,6 +1,6 @@
 ###### Artigo 22.º
 
-1. O Estado-membro de origem exigirá, relativamente aos activos representativos das suas provisões técnicas, que as empresas de seguros não invistam um montante superior a:
+1. Os Estados-Membros de origem devem exigir, relativamente aos activos representativos das suas provisões técnicas e reservas de compensação, que as empresas de seguros não invistam um montante superior a:
 
 a) 10 % do total das suas provisões técnicas ilíquidas num terreno ou edifício ou em vários terrenos ou edifícios suficientemente próximos entre si para serem considerados efectivamente como um único investimento;
 
@@ -30,11 +30,11 @@ vi) Sempre que os activos incluírem empréstimos a determinadas instituições 
 
 — os empréstimos que não sejam acompanhados por uma garantia bancária, por uma garantia concedida por empresas de seguros, por uma hipoteca ou por qualquer outra forma de garantia, em relação aos empréstimos acompanhados por tais garantias,
 
-— os OICVM não coordenados na acepção da Directiva 85/611/CEE ([^16^](http://publications.europa.eu/resource/cellar/6c8d62ca-cdca-43f0-a3e3-9ad5ea8a5661.0010.03/DOC_1#E0016)) e os outros fundos de investimento, em relação aos OICVM coordenados na acepção da referida directiva,
+— os OICVM não coordenados na acepção da Directiva 85/611/CEE ([^17^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0016)) e os outros fundos de investimento, em relação aos OICVM coordenados na acepção da referida directiva,
 
 — os títulos que não são negociados num mercado regulamentado um relação àqueles que o são,
 
-— os títulos de dívida, obrigações e outros instrumentos do mercado monetário e de capitais cujos emitentes não sejam Estados, uma das suas administrações regionais ou locais ou empresas que pertençam à zona A na acepção da Directiva 89/647/CEE ([^17^](http://publications.europa.eu/resource/cellar/6c8d62ca-cdca-43f0-a3e3-9ad5ea8a5661.0010.03/DOC_1#E0017)) ou cujos emitentes sejam organizações internacionais de que não faça parte um Estado-membro da Comunidade, em relação aos mesmos instrumentos financeiros cujos emitentes apresentem estas características.
+— os títulos de dívida, obrigações e outros instrumentos do mercado monetário e de capitais cujos emitentes não sejam Estados, uma das suas administrações regionais ou locais ou empresas que pertençam à zona A na acepção da Directiva 89/647/CEE ([^18^](http://publications.europa.eu/resource/cellar/46ef527c-c15c-4169-948a-f94adc11e863.0018.03/DOC_1#E0017)) ou cujos emitentes sejam organizações internacionais de que não faça parte um Estado-membro da Comunidade, em relação aos mesmos instrumentos financeiros cujos emitentes apresentem estas características.
 
 4. Os Estados-membros podem elevar o limite previsto no n.º 1, alínea b), para 40 % relativamente a determinadas obrigações, sempre que estas sejam emitidas por instituições de crédito com sede social num Estado-membro e que estejam legalmente sujeitas a um controlo público especial destinado a proteger os titulares dessas obrigações. Em particular, as somas provenientes da emissão dessas obrigações devem ser investidas em conformidade com a lei, em activos que cubram amplamente, durante todo o prazo de validade dessas obrigações, os compromissos delas decorrentes e que estejam afectados por privilégio ao reembolso do capital e ao pagamento dos juros devidos em caso de falha do emissor.
 
