@@ -50,12 +50,12 @@ v) «Organização reconhecida», uma organização reconhecida em conformidade 
 
 x) «Uma milha», 1852 m;
 
-z) «Altura significativa da onda», o valor médio do terço superior das alturas da onda medidas num determinado intervalo de tempo;
+z) 'Navio ou embarcação ro-ro de passageiros', um navio ou embarcação que transporte mais de 12 passageiros com espaços de carga rolada ou espaços de categoria especial, tal como definidos na regra II-2/A/2 constante do anexo I;
 
-aa) «Nível médio do mar», o valor médio adoptado para as alturas de água, resultante de séries de observações maregráficas, de duração variável, relativamente ao qual foram elaboradas as previsões;
+aa) 'Idade', a idade do navio, expressa em número de anos após a data de entrega;
 
-bb) «Regulamento de Inspecção de Navios Estrangeiros (RINE)», o Regulamento aprovado pelo Decreto-Lei n.º 195/98, de 10 de Julho, com as alterações introduzidas por legislação posterior.
+bb) 'Passageiro com mobilidade reduzida', qualquer pessoa com dificuldades específicas na utilização dos transportes públicos, incluindo pessoas de idade, pessoas com deficiências sensoriais e utilizadores de cadeiras de rodas, mulheres grávidas e pessoas com crianças de colo.
 
-cc) 'Convenção SOLAS de 1974' a Convenção Internacional para a Salvaguarda da Vida Humana no Mar, bem como os seus protocolos e alterações, na sua actual redacção.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 210/2005 - Diário da República n.º 233/2005, Série I-A de 2005-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/210-2005-489558), em vigor a partir de 2005-12-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 51/2005 - Diário da República n.º 40/2005, Série I-A de 2005-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2005-584400), em vigor a partir de 2005-03-02
