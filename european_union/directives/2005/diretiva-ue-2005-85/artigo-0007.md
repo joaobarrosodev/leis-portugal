@@ -1,0 +1,5 @@
+###### Artigo 7.º — Direito de permanência no Estado-Membro durante a apreciação do pedido
+
+1. Os requerentes de asilo são autorizados a permanecer no Estado-Membro, unicamente para efeitos do processo, até à pronúncia de uma decisão pelo órgão de decisão nos termos dos procedimentos em primeira instância contemplados no capítulo III. Este direito de permanência não habilita o requerente de asilo à autorização de residência.
+
+2. Os Estados-Membros só podem prever derrogações a este princípio nos casos em que, de acordo com os artigos 32.º e 34.º, não seja prosseguida a apreciação de um pedido de asilo subsequente ou quando, conforme o caso, entregarem ou extraditarem uma pessoa, quer para outro Estado-Membro, por força de uma obrigação decorrente de um mandado de detenção europeu [([^6])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr6-L_2005326PT.01001301-E0006) ou por outro motivo, quer para um país terceiro ou para tribunais penais internacionais ou outros órgãos jurisdicionais.
