@@ -53,3 +53,8 @@
 | 56 | Veículos destinados ao transporte de mercadorias perigosas | 98/91/CE |  |  |  | X | X | X | X | X | X |
 | 57 | Protecção à frente contra o encaixe | 2000/40/CE |  |  |  | X | X |  |  |  |  |
 | 58 | Protecção dos peões | 2003/102/CE |  |  |  |  |  |  |  |  |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32005L0064) |  |  |  |  |  |  |  |  |  |  |  |
+| 59 | Reciclabilidade | 2005/64/CE | — | — | N/A | — | — | — | — | — | — |
+| [▼M27](http://publications.europa.eu/resource/celex/32005L0066) |  |  |  |  |  |  |  |  |  |  |  |
+| 60 | Sistemas de protecção frontal | 2005/66/CE | — | — | — | — | — | — | — | — | — |
+| [▼M17](http://publications.europa.eu/resource/celex/32001L0116) |  |  |  |  |  |  |  |  |  |  |  |

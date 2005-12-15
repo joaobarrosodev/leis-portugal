@@ -1,6 +1,6 @@
 ### Autocaravanas, ambulâncias e carros funerários
 
-| Elemento | Assunto | Directiva | M1 ≤ 2 500 [(^1^)](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#E0017) kg | M1>2 500 [(^1^)](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#E0017) kg | M2 | M3 |
+| Elemento | Assunto | Directiva | M1 ≤ 2 500 [(^1^)](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#E0017) kg | M1>2 500 [(^1^)](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#E0017) kg | M2 | M3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Níveis sonoros | 70/157/CEE | H | G+H | G+H | G+H |
 | 2 | Emissões | 70/220/CEE | Q | G+Q | G+Q | G+Q |
@@ -56,4 +56,9 @@
 | 53 | Colisão frontal | 96/79/CE | N/A | N/A |  |  |
 | 54 | Colisão lateral | 96/27/CE | N/A | N/A |  |  |
 | 58 | Protecção dos peões | 2003/102/CE | X |  |  |  |
-| (^1^) Massa máxima em carga tecnicamente admissível. |  |  |  |  |  |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32005L0064) |  |  |  |  |  |  |
+| 59 | Reciclabilidade | 2005/64/CE | N/A | N/A | — | — |
+| [▼M27](http://publications.europa.eu/resource/celex/32005L0066) |  |  |  |  |  |  |
+| 60 | Sistemas de protecção frontal | 2005/66/CE | X | X [(^2^)](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#E0025) | — | — |
+| [▼M17](http://publications.europa.eu/resource/celex/32001L0116) |  |  |  |  |  |  |
+| (^1^) Massa máxima em carga tecnicamente admissível. [**►M27**](http://publications.europa.eu/resource/celex/32005L0066) (^2^) Não superior a 3,5 toneladas de massa total admissível. **◄** |  |  |  |  |  |  |

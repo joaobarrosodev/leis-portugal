@@ -128,24 +128,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0001)) JO n.º C 160 de 18. 12. 1969, p. 7.
+> ([^1^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0001)) JO n.º C 160 de 18. 12. 1969, p. 7.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0002)) JO n.º C 48 de 16. 4. 1969, p. 14.
+> ([^2^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0002)) JO n.º C 48 de 16. 4. 1969, p. 14.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0003)) JO n.º L 225 de 10. 8. 1992, p. 72.
+> ([^3^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0003)) JO n.º L 225 de 10. 8. 1992, p. 72.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0004)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^4^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0004)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0014)) Os componentes e as unidades técnicas devem ser marcados de acordo com as disposções das directivas específicas pertinentes.
+> ([^5^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0014)) Os componentes e as unidades técnicas devem ser marcados de acordo com as disposções das directivas específicas pertinentes.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0015)) Na norma harmonizada ISO 10011, partes 1, 2 e 3, de 1991, podem ser encontradas orientações sobre o planeamento e a condução das avaliações.
+> ([^6^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0015)) Na norma harmonizada ISO 10011, partes 1, 2 e 3, de 1991, podem ser encontradas orientações sobre o planeamento e a condução das avaliações.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0016)) Isto é, a directiva específica aplicável, se o produto a homologar for um sistema, um componente ou uma unidade técnica, e a Directiva 70/156/CEE, se for um veículo completo.
+> ([^7^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0016)) Isto é, a directiva específica aplicável, se o produto a homologar for um sistema, um componente ou uma unidade técnica, e a Directiva 70/156/CEE, se for um veículo completo.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0020)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
+> ([^8^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0020)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0021)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
+> ([^9^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0021)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0022)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
+> ([^10^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0022)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#src.E0023)) Apenas se o valor tiver sido alterado durante essa fase da homologação.
+> ([^11^](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#src.E0023)) Apenas se o valor tiver sido alterado durante essa fase da homologação.

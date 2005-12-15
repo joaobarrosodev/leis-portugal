@@ -5,7 +5,7 @@
 | M1 | 500 |
 | M2, M3 | 250 |
 | N1 | 500 |
-| N2, N3 [(^*1^)](http://publications.europa.eu/resource/cellar/d1386acf-32d2-4d53-b12f-813b4349aebb.0010.03/DOC_12#E0019) | 250 |
+| N2, N3 [(^*1^)](http://publications.europa.eu/resource/cellar/591f7124-93ff-405c-b228-8055917a94ec.0010.03/DOC_20#E0019) | 250 |
 | O1, O2 | 500 |
 | O3, O4 | 250 |
 | (^*1^) No que diz respeito às gruas móveis, 20 unidades. |  |
