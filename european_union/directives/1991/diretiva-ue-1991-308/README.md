@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-06-28 | Directiva 91/308/CEE do Conselho, de 10 de Junho de 1991 |
+| 2005-12-15 | leis-portugal (ato por identificar) |
