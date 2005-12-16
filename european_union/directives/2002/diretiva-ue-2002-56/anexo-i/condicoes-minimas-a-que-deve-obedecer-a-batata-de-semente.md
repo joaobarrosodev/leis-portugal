@@ -1,4 +1,4 @@
-## ANEXO I — CONDIÇÕES MÍNIMAS A QUE DEVE OBEDECER A BATATA DE SEMENTE
+### CONDIÇÕES MÍNIMAS A QUE DEVE OBEDECER A BATATA DE SEMENTE
 
 1. As sementes de base obedecem às seguintes condições:
 
@@ -18,12 +18,12 @@ c) Na descendência directa, a percentagem em número de plantas que apresentam 
 
 3. Na apreciação da descendência de uma variedade atingida de virose crónica não serão tidos em conta sintomas ligeiros causados pelo vírus em questão.
 
-4. As tolerâncias previstas na alínea c) do n.o 1, na alínea c) do n.o 2 e no n.o 3 aplicam-se apenas às viroses causadas por vírus espalhados pela Europa.
+4. As tolerâncias previstas na alínea c) do n.º 1, na alínea c) do n.º 2 e no n.º 3 aplicam-se apenas às viroses causadas por vírus espalhados pela Europa.
 
-5. O campo de produção não está contaminado por Heterodera rostochiensis Woll.
+5. O campo de produção não está contaminado por *Heterodera rostochiensis* Woll.
 
 6. A cultura está isenta de:
 
-a) Synchytrium endobioticum (Schilb.) Perc.,
+a) *Synchytrium endobioticum* (Schilb.) Perc.,
 
-b) Corynebacterium sepedonicum (Spieck. e Kotth.) Skapt. e Burkh.
+b) *Corynebacterium sepedonicum* (Spieck. e Kotth.) Skapt. e Burkh.

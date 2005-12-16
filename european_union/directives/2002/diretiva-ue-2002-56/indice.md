@@ -64,16 +64,52 @@
 
 [Artigo 31.º](artigo-0031.md)
 
-[ANEXO I — CONDIÇÕES MÍNIMAS A QUE DEVE OBEDECER A BATATA DE SEMENTE](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — CONDIÇÕES MÍNIMAS DE QUALIDADE DOS LOTES DE BATATA DE SEMENTE](anexo-ii/anexo.md)
+[CONDIÇÕES MÍNIMAS A QUE DEVE OBEDECER A BATATA DE SEMENTE](anexo-i/condicoes-minimas-a-que-deve-obedecer-a-batata-de-semente.md)
 
-[ANEXO III — ETIQUETA](anexo-iii/anexo.md)
+## ANEXO II
 
-[ANEXO IV — PARTE A](anexo-iv/anexo.md)
+[CONDIÇÕES MÍNIMAS DE QUALIDADE DOS LOTES DE BATATA DE SEMENTE](anexo-ii/condicoes-minimas-de-qualidade-dos-lotes-de-batata-de-sement.md)
 
-[PARTE B — LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL](anexo-iv/parte-b.md)
+## ANEXO III
 
-## ANEXO V — QUADRO DE CORRESPONDÊNCIA
+### ETIQUETA
 
->POSIÇÃO NUMA TABELA>
+[A. Indicações prescritas](anexo-iii/a-indicacoes-prescritas.md)
+
+[B. Dimensões mínimas](anexo-iii/b-dimensoes-minimas.md)
+
+## ANEXO IV
+
+### PARTE A
+
+### DIRECTIVA REVOGADA E SUAS ALTERAÇÕES SUCESSIVAS
+
+[(referida no artigo 29.º)](anexo-iv/referida-no-artigo-29-o.md)
+
+### PARTE B
+
+### LISTA DOS PRAZOS DE TRANSPOSIÇÃO PARA O DIREITO NACIONAL
+
+[(referidos no artigo 29.º)](anexo-iv/referidos-no-artigo-29-o.md)
+
+## ANEXO V
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-v/quadro-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2320/66. Directiva com a última redacção que lhe foi dada pela Decisão 1999/742/CE da Comissão (JO L 297 de 18.11.1999, p. 39).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0003)) Ver parte A do anexo IV.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0006)) JO L 169 de 10.7.2000, p. 1. Directiva com última redacção que lhe foi dada pela Directiva 2002/28/CE da Comissão (JO L 77 de 20.3.2002, p. 23).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.

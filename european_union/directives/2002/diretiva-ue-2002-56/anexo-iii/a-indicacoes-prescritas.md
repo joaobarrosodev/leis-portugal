@@ -1,8 +1,6 @@
-## ANEXO III — ETIQUETA
+### A. Indicações prescritas
 
-A. Indicações prescritas
-
-1. "Regras e normas CE".
+1. «Regras e normas CE».
 
 2. Serviço de certificação e Estado-Membro ou sua sigla.
 
@@ -19,7 +17,3 @@ A. Indicações prescritas
 8. Calibre.
 
 9. Peso líquido declarado.
-
-B. Dimensões mínimas
-
-110 mm × 67 mm.
