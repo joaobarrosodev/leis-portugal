@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-11-17 | Regulamento (CE) n° 2430/1999 da Comissão, de 16 de Novembro de 1999 |
+| 2005-12-18 | REGULAMENTO (CE) N. o 1756/2002 e mais 1 ato |
