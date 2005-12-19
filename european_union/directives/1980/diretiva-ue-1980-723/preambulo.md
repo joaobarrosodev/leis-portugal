@@ -1,12 +1,12 @@
-**Directiva 80/723/CEE da Comissão, de 25 de Junho de 1980, relativa à transparência das relações financeiras entre os Estados-Membros e as empresas públicas** *Jornal Oficial nº L 195 de 29/07/1980 p. 0035 - 0037 Edição especial finlandesa: Capítulo 8 Fascículo 1 p. 0054 Edição especial grega: Capítulo 08 Fascículo 1 p. 0205 Edição especial sueca: Capítulo 8 Fascículo 1 p. 0054 Edição especial espanhola: Capítulo 08 Fascículo 2 p. 0075 Edição especial portuguesa: Capítulo 08 Fascículo 2 p. 0075*
+de 25 de Junho de 1980
 
-DIRECTIVA DA COMISSÃO de 25 de Junho de 1980 relativa à transparência das relações financeiras entre os Estados-membros e as empresas públicas
+relativa à transparência das relações financeiras entre os Estados-Membros e as empresas públicas, bem como à transparência financeira relativamente a certas empresas
 
 (80/723/CEE)
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o no 3 do seu artigo 90o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o n.º 3 do seu artigo 90.º,
 
 Considerando que as empresas públicas desempenham um papel importante na economia nacional dos Estados-membros;
 
@@ -20,7 +20,7 @@ Considerando, por outro lado, que uma aplicação eficaz e equitativa às empres
 
 Considerando, além disso, que, em matéria de empresas públicas, esta transparência deve permitir uma clara distinção entre o papel do Estado como poder público e como proprietário;
 
-Considerando que o no 1 do artigo 90o impõe obrigações aos Estados-membros no que respeita às empresas públicas; que o no 3 do mesmo artigo impõe à Comissão que vele pelo respeito dessas obrigações, fornecendo-lhe para o efeito os meios específicos necessários; que tal implica a definição das condições que correspondem à necessidade de transparência acima referida;
+Considerando que o n.º 1 do artigo 90.º impõe obrigações aos Estados-membros no que respeita às empresas públicas; que o n.º 3 do mesmo artigo impõe à Comissão que vele pelo respeito dessas obrigações, fornecendo-lhe para o efeito os meios específicos necessários; que tal implica a definição das condições que correspondem à necessidade de transparência acima referida;
 
 Considerando que é conveniente determinar o que se entende por «poderes públicos» e «empresas públicas»;
 
@@ -32,7 +32,7 @@ Considerando que os Estados-membros podem prosseguir através das suas empresas 
 
 Considerando que se devem prever exclusões, tanto sectoriais como quantitativas; que, de facto, se devem excluir certos sectores que não pertencem ao sector concorrencial ou que são já objecto de disposições comunitárias especiais que garantem uma transparência adequada, certos sectores cuja natureza especial justifique que sejam objecto de disposições específicas, assim como as empresas públicas cuja reduzida importância económica não justifique os encargos administrativos que podem resultar das medidas a tomar;
 
-Considerando que a presente directiva não prejudica a aplicação de outras disposições do Tratado CEE e, nomeadamente, do no 2 artigo 90o, e dos artigos 93o e 223o;
+Considerando que a presente directiva não prejudica a aplicação de outras disposições do Tratado CEE e, nomeadamente, do n.º 2 artigo 90.º, e dos artigos 93.º e 223.º;
 
 Considerando que, tratando-se de empresas cujas actividades se exercem em concorrência com as de outras empresas, é conveniente assegurar o segredo profissional no que respeita às informações obtidas;
 
