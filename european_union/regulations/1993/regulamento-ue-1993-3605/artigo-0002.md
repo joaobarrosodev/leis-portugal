@@ -1,3 +1,3 @@
-###### Artigo 2º
+###### Artigo 2.º
 
-O produto interno bruto é o produto interno bruto a preços de mercado (PIB pm), tal como definido no artigo 2º da Directiva 89/130/CEE, Euratom.
+Para efeitos do Protocolo sobre o procedimento relativo aos défices excessivos e do presente regulamento, o produto interno bruto é o produto interno bruto a preços correntes de mercado (PIB pm) (B.1*g), tal como definido no SEC 95.

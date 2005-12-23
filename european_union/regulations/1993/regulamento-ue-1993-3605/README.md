@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-12-31 | Regulamento (CE) nº 3605/93 do Conselho, de 22 de Novembro de 1993 |
+| 2005-12-23 | REGULAMENTO (CE) N. o 475/2000 e mais 2 atos |
