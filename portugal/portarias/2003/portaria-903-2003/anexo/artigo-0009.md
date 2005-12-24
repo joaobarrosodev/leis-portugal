@@ -22,8 +22,10 @@ g) Custos referentes à implementação de sistemas de garantia da qualidade da 
 
 4 - Sempre que o valor do incentivo seja inferior a (euro) 390000, os valores dos limites máximos por rubrica, definidos no número anterior, serão ajustados proporcionalmente.
 
-5 - Os limites referidos no número anterior poderão ser excedidos por despacho do Ministro da Economia e sob proposta do gestor do Programa, em situações devidamente justificadas.
+5 - Os limites referidos no n.º 3 do presente artigo podem ser excedidos por despacho do Ministro da Economia e da Inovação e sob proposta do gestor do Programa, em situações devidamente justificadas.
 
 6 - Os limites absolutos para os incentivos e correspondentes limites máximos por rubrica estão definidos para um período de execução de dois anos, sendo ajustados proporcionalmente à duração do projecto, nos casos em que a duração seja inferior a esse período temporal.
 
 7 - O investimento elegível pode ser ajustado no sentido de redução face ao comprovadamente realizado no ano anterior, não podendo ser efectuadas quaisquer transferências de verbas entre anos em montante superior a 15% do valor das despesas elegíveis do ano anterior.
+
+> Alterado pelo/a [Portaria n.º 1295/2005](https://diariodarepublica.pt/dr/detalhe/portaria/1295-2005-467271), publicado em 2005-12-19.
