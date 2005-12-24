@@ -1,10 +1,6 @@
-**Directiva 2003/90/CE da Comissão, de 6 de Outubro de 2003, que estabelece regras de execução do artigo 7.° da Directiva 2002/53/CE do Conselho no que diz respeito aos caracteres que, no mínimo, devem ser apreciados pelo exame e às condições mínimas para o exame de determinadas variedades de espécies de plantas agrícolas (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 254 de 08/10/2003 p. 0007 - 0010*
-
-Directiva 2003/90/CE da Comissão
-
 de 6 de Outubro de 2003
 
-que estabelece regras de execução do artigo 7.o da Directiva 2002/53/CE do Conselho no que diz respeito aos caracteres que, no mínimo, devem ser apreciados pelo exame e às condições mínimas para o exame de determinadas variedades de espécies de plantas agrícolas
+que estabelece regras de execução do artigo 7.º da Directiva 2002/53/CE do Conselho no que diz respeito aos caracteres que, no mínimo, devem ser apreciados pelo exame e às condições mínimas para o exame de determinadas variedades de espécies de plantas agrícolas
 
 (Texto relevante para efeitos do EEE)
 
@@ -12,13 +8,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2003/53/CE do Conselho, de 13 de Junho de 2002, que diz respeito ao catálogo comum das variedades das espécies de plantas agrícolas(1) e, nomeadamente, o n.o 2, alíneas a) e b), do seu artigo 7.o,
+Tendo em conta a Directiva 2003/53/CE do Conselho, de 13 de Junho de 2002, que diz respeito ao catálogo comum das variedades das espécies de plantas agrícolas ([^1^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#E0001)) e, nomeadamente, o n.º 2, alíneas a) e b), do seu artigo 7.º,
 
-Considerando o seguinte:
+(1) A Directiva 72/180/CEE da Comissão, de 14 de Abril de 1972, relativa à fixação dos caracteres e das condições mínimas para o exame de variedades das espécies de plantas agrícolas ([^2^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#E0002)), alterada pela Directiva 2002/8/CE ([^3^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#E0003)), estabeleceu com vista à admissão oficial das variedades nos catálogos dos Estados-Membros, os caracteres que devem, no mínimo, ser submetidos a exame relativamente às várias espécies e as condições mínimas para a realização dos exames.
 
-(1) A Directiva 72/180/CEE da Comissão, de 14 de Abril de 1972, relativa à fixação dos caracteres e das condições mínimas para o exame de variedades das espécies de plantas agrícolas(2), alterada pela Directiva 2002/8/CE(3), estabeleceu com vista à admissão oficial das variedades nos catálogos dos Estados-Membros, os caracteres que devem, no mínimo, ser submetidos a exame relativamente às várias espécies e as condições mínimas para a realização dos exames.
-
-(2) Foram recentemente estabelecidos princípios directores para o exame das variedades pelo Conselho de Administração do Instituto Comunitário das Variedades Vegetais (ICVV) criado pelo Regulamento (CE) n.o 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais(4), com a última redacção que lhe foi dada pelo Regulamento (CE) n.o 1650/2003(5), no que diz respeito a certas espécies.
+(2) Foram recentemente estabelecidos princípios directores para o exame das variedades pelo Conselho de Administração do Instituto Comunitário das Variedades Vegetais (ICVV) criado pelo Regulamento (CE) n.º 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais ([^4^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#E0004)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1650/2003 ([^5^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#E0005)), no que diz respeito a certas espécies.
 
 (3) Existem, a nível internacional, princípios directores para o exame das variedades. A União Internacional para a protecção das variedades vegetais (UPOV) estabeleceu tais princípios directores.
 

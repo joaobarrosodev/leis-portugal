@@ -18,8 +18,26 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-[ANEXO I — LISTA DE ESPÉCIES QUE DEVEM OBEDECER AOS PRINCÍPIOS DIRECTORES DO ICVV](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — LISTA DE ESPÉCIES QUE DEVEM OBEDECER AOS PRINCÍPIOS DIRECTORES DA UPOV](anexo-ii/anexo.md)
+[Lista de espécies que devem obedecer aos princípios directores do ICVV](anexo-i/lista-de-especies-que-devem-obedecer-aos-principios-director.md)
 
-[ANEXO III — CARACTERES NO QUE DIZ RESPEITO AO EXAME DO VALOR AGRONÓMICO E DE UTILIZAÇÃO](anexo-iii/anexo.md)
+## ANEXO II
+
+[Lista de espécies que devem obedecer aos princípios directores do UPOV](anexo-ii/lista-de-especies-que-devem-obedecer-aos-principios-director.md)
+
+## ANEXO III
+
+[CARACTERES NO QUE DIZ RESPEITO AO EXAME DO VALOR AGRONÓMICO E DE UTILIZAÇÃO](anexo-iii/caracteres-no-que-diz-respeito-ao-exame-do-valor-agronomico.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0001)) JO L 193 de 20.7.2002, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0002)) JO L 108 de 8.5.1972, p. 8.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0003)) JO L 37 de 7.2.2002, p. 7.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0004)) JO L 227 de 1.9.1994, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0005)) JO L 245 de 29.9.2003, p. 28.
