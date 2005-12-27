@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-07-24 | Regulamento (CE) n.° 1334/2002 da Comissão, de 23 de Julho de 2002 |
 | 2003-03-31 | REGULAMENTO (CE) N. o 1965/2002 e mais 1 ato |
 | 2004-07-28 | REGULAMENTO (CE) N. o 1331/2004 |
+| 2005-12-27 | leis-portugal (ato por identificar) |
