@@ -120,7 +120,7 @@ não podem conter corantes, perfumes ou ambos, a menos que tal seja exigido por 
 
 6.1 - É proibida a utilização de níquel e seus compostos, constantes do n.º 8 do anexo II, em:
 
-6.1.1 - Conjuntos de hastes inseridas, a título temporário ou não, em orelhas furadas e noutras partes perfuradas do corpo humano durante a fase de epitelização da ferida causada pela perfuração, a não ser que esses conjuntos sejam homogéneos e o teor de níquel - expresso em massa de níquel por massa total - seja inferior a 0,05%;
+6.1.1 - Todos os conjuntos de hastes inseridas em orelhas furadas e noutras partes perfuradas do corpo humano, a não ser que a taxa de libertação de níquel desses conjuntos seja inferior a 0,2 (mi)g/cm2/semana (limite de migração);
 
 6.1.2 - Produtos destinados a entrar em contacto directo e prolongado com a pele, do tipo dos que se seguem:
 
@@ -351,6 +351,8 @@ i) Formulante nos pesticidas e biocidas.
 16.3 - Por derrogação, no que se refere ao crisótilo, o disposto no n.º 16.1 não se aplica aos diafragmas destinados a instalações de electrólise já existentes até que estes atinjam o fim da sua vida útil ou até que passem a estar disponíveis substitutos adequados que não contenham amianto, consoante a data que for anterior.
 
 16.4 - Sem prejuízo da aplicação de outras disposições relativas à classificação, embalagem ou rotulagem de substâncias e preparações perigosas, só será autorizada a colocação no mercado e a utilização do crisótilo e dos produtos que o contenham se eles ou a sua embalagem ostentarem um rótulo com as disposições do anexo III do presente diploma, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 222/2005 - Diário da República n.º 247/2005, Série I-A de 2005-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2005-463435), em vigor a partir de 2005-12-28
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2005 - Diário da República n.º 183/2005, Série I-A de 2005-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2005-147997), em vigor a partir de 2005-09-23
 
