@@ -10,7 +10,7 @@ Dos pedidos constarão as seguintes informações:
 
 4. Análise custo/benefício, incluindo os efeitos directos e indirectos no emprego, que devem ser quantificados se forem quantificáveis;
 
-5. Avaliação de impacto ambiental, similar à avaliação prevista na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^12^](http://publications.europa.eu/resource/cellar/feb0d205-d11e-4c5e-a0d8-69f93643fd3c.0010.03/DOC_1#E0012));
+5. Avaliação de impacto ambiental, similar à avaliação prevista na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^13^](http://publications.europa.eu/resource/cellar/7a8a8f9c-4050-4673-8d32-03b6f7a7f059.0017.03/DOC_1#E0013));
 
 6. Informações sobre o cumprimento das regras de concorrência e da regulamentação em matéria de contratos públicos;
 
