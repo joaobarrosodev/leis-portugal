@@ -6,13 +6,13 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 308.º
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0004)),
+Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0004)),
 
 (1) Considerando que as conclusões do Conselho Europeu do Luxemburgo, de 12 e 13 de Dezembro de 1997, prevêem uma estratégia reforçada de pré-adesão para os países candidatos da Europa Central e Oriental e uma estratégia de pré-adesão específica para Chipre;
 
@@ -20,7 +20,7 @@ Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.euro
 
 (3) Considerando que a Comunidade decidiu fornecer uma assistência especial a favor dos países candidatos à adesão sob a forma de uma ajuda de pré-adesão, a fim de desenvolver acções destinadas a apoiar o actual processo de reforma económica e social nesses países e a preparar e facilitar a integração das suas economias na economia comunitária;
 
-(4) Considerando que a assistência a título do apoio comunitário a medidas de pré-adesão em matéria de agricultura e desenvolvimento rural nos países candidatos da Europa Central e Oriental durante o período de pré-adesão, juntamente com a assistência comunitária ao abrigo do Regulamento (CE) n.º 1267/1999 do Conselho, de 21 de Junho de 1999, que cria um instrumento estrutural de pré-adesão ([^5^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0005)), será coordenada no quadro do Regulamento (CE) n.º 1266/1999 do Conselho, de 21 de Junho de 1999, relativo à coordenação de assistência aos países candidatos no âmbito da estratégia de pré-adesão e que altera o Regulamento (CEE) n.º 3906/89 ([^6^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0006)) e ficará sujeita às disposições de condicionalidade do Regulamento (CE) n.º 622/98 do Conselho, de 16 de Março de 1998, relativo à assistência aos países candidatos no contexto da estratégia de pré-adesão, nomeadamente ao estabelecimento de parcerias de adesão ([^7^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0007));
+(4) Considerando que a assistência a título do apoio comunitário a medidas de pré-adesão em matéria de agricultura e desenvolvimento rural nos países candidatos da Europa Central e Oriental durante o período de pré-adesão, juntamente com a assistência comunitária ao abrigo do Regulamento (CE) n.º 1267/1999 do Conselho, de 21 de Junho de 1999, que cria um instrumento estrutural de pré-adesão ([^5^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0005)), será coordenada no quadro do Regulamento (CE) n.º 1266/1999 do Conselho, de 21 de Junho de 1999, relativo à coordenação de assistência aos países candidatos no âmbito da estratégia de pré-adesão e que altera o Regulamento (CEE) n.º 3906/89 ([^6^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0006)) e ficará sujeita às disposições de condicionalidade do Regulamento (CE) n.º 622/98 do Conselho, de 16 de Março de 1998, relativo à assistência aos países candidatos no contexto da estratégia de pré-adesão, nomeadamente ao estabelecimento de parcerias de adesão ([^7^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0007));
 
 (5) Considerando que o ponto 17 das conclusões do Conselho Europeu do Luxemburgo, de 12 e 13 de Dezembro de 1997, prêve que o apoio financeiro aos países implicados no processo de alargamento deverá basear-se, para a repartição da ajuda, no princípio da igualdade de tratamento, independentemente da data da adesão, sendo prestada especial atenção aos Estados com maiores necessidades;
 
@@ -30,11 +30,11 @@ Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.euro
 
 (8) Considerando que, no sector agrícola, o apoio comunitário será concretizado sob a forma de programas plurianuais, estabelecidos de acordo com as directrizes e os princípios dos programas operacionais aplicados no âmbito da política estrutural, a fim de facilitar a aplicação dos princípios e dos procedimentos em vigor nos países candidatos;
 
-(9) Considerando que, de acordo com o Regulamento (CE) n.º 1260/1999 do Conselho, de 29 de Junho de 1999, que estabelece disposições gerais sobre os Fundos estruturais ([^8^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0008)) uma medida só pode receber assistência de um único instrumento financeiro comunitário durante um dado período, atentas, no caso do Banco Europeu de Investimento (BEI), as suas próprias regras sobre a concessão de assistência;
+(9) Considerando que, de acordo com o Regulamento (CE) n.º 1260/1999 do Conselho, de 29 de Junho de 1999, que estabelece disposições gerais sobre os Fundos estruturais ([^8^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0008)) uma medida só pode receber assistência de um único instrumento financeiro comunitário durante um dado período, atentas, no caso do Banco Europeu de Investimento (BEI), as suas próprias regras sobre a concessão de assistência;
 
 (10) Considerando que os fundos comunitários não devem substituir o financiamento disponível em cada país candidato e que a assistência da Comunidade constitui uma contribuição financeira para a realização dos projectos;
 
-(11) Considerando que a ajuda de pré-adesão no sector agrícola deve ser concedida sob a forma de uma contribuição financeira condicionada às regras financeiras específicas previstas no Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^9^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0009));
+(11) Considerando que a ajuda de pré-adesão no sector agrícola deve ser concedida sob a forma de uma contribuição financeira condicionada às regras financeiras específicas previstas no Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^9^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0009));
 
 (12) Considerando que a repartição pelos países candidatos dos recursos fixados pela autoridade orçamental no preâmbulo do presente instrumento, deve ter plenamente em conta a prosperidade nacional, com base no produto interno bruto, a população agrícola activa e a superfície agrícola utilizada, bem como, se necessário, as particularidades territoriais específicas;
 
@@ -50,7 +50,7 @@ Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.euro
 
 (18) Considerando que devem ser apresentados ao Parlamento Europeu, ao Conselho, ao Comité Económico e Social e ao Comité das Regiões relatórios sobre os progressos realizados na aplicação da ajuda agrícola de pré-adesão;
 
-(19) Considerando que, durante o período de transição (1 de Janeiro de 1999 a 31 de Dezembro de 2001), qualquer referência ao euro deve, em regra geral, ser entendida como uma referência ao euro enquanto unidade monetária, nos termos do segundo período do artigo 2.º do Regulamento (CE) n.º 974/98 do Conselho, de 3 de Maio de 1998, relativo à introdução do euro ([^10^](http://publications.europa.eu/resource/cellar/8c91aaee-a579-47f1-a252-44789e93a1f5.0010.03/DOC_1#E0010));
+(19) Considerando que, durante o período de transição (1 de Janeiro de 1999 a 31 de Dezembro de 2001), qualquer referência ao euro deve, em regra geral, ser entendida como uma referência ao euro enquanto unidade monetária, nos termos do segundo período do artigo 2.º do Regulamento (CE) n.º 974/98 do Conselho, de 3 de Maio de 1998, relativo à introdução do euro ([^10^](http://publications.europa.eu/resource/cellar/4ed0c307-1a1f-4747-990c-91af454cdc49.0016.03/DOC_1#E0010));
 
 (20) Considerando que a execução destas medidas contribuirá para a realização dos objectivos da União e que o Tratado não prevê, para a adopção do presente regulamento, outros poderes para além dos previstos no artigo 308.º,
 
