@@ -1,3 +1,3 @@
-###### Artigo 19o
+###### Artigo 21º
 
 Os Estados-membros comunicarão à Comissão o texto das principais disposições de direito nacional que adoptem no domínio regulado pela presente directiva.

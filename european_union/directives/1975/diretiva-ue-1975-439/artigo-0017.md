@@ -1,4 +1,4 @@
-###### Artigo 15o
+###### Artigo 17º
 
 Cada Estado-membro comunicará, periodicamente, à Comissão os seus conhecimentos técnicos bem como as experiências e resultados decorrentes da aplicação das disposições adoptadas por força da presente directiva.
 
