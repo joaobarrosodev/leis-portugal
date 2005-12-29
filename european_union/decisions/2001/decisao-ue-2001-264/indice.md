@@ -94,6 +94,10 @@
 
 [DIVULGAÇÃO DE INFORMAÇÕES CLASSIFICADAS DA UE A ESTADOS TERCEIROS OU ORGANIZAÇÕES INTERNACIONAIS](anexo/divulgacao-de-informacoes-classificadas-da-ue-a-estados-terc.md)
 
+#### SECÇÃO XIII
+
+[NORMAS MÍNIMAS COMUNS SOBRE A SEGURANÇA INDUSTRIAL](anexo/normas-minimas-comuns-sobre-a-seguranca-industrial.md)
+
 ## Apêndice 1
 
 ### Lista das autoridades nacionais de segurança
@@ -186,22 +190,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0001)) JO L 149 de 23.6.2000, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0001)) JO L 149 de 23.6.2000, p. 21.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0002)) Ver conclusões do Conselho de 10 de Novembro de 2000.
+> ([^2^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0002)) Ver conclusões do Conselho de 10 de Novembro de 2000.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0003)) JO L 140 de 12.5.1998, p. 12.
+> ([^3^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0003)) JO L 140 de 12.5.1998, p. 12.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0004)) JO C 239 de 23.8.2000, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0004)) JO C 239 de 23.8.2000, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0005)) Consta do apêndice 1 uma lista das ANS responsáveis pela segurança das informações classificadas da UE.
+> ([^5^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0005)) Consta do apêndice 1 uma lista das ANS responsáveis pela segurança das informações classificadas da UE.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0006)) Sem prejuízo da Convenção de Viena de 1961 sobre as relações diplomáticas.
+> ([^6^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0006)) Sem prejuízo da Convenção de Viena de 1961 sobre as relações diplomáticas.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0007)) Consta do apêndice 2 um quadro comparativo dos graus de segurança da UE, da NATO, da UEO e dos Estados-Membros.
+> ([^7^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0007)) Consta do apêndice 2 um quadro comparativo dos graus de segurança da UE, da NATO, da UEO e dos Estados-Membros.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0008)) Desgraduação (*déclassement*) significa uma redução do grau de classificação; desclassificação (*déclassification*) significa a perda da confidencialidade, ou seja, a remoção da classificação.
+> ([^8^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0008)) Desgraduação (*déclassement*) significa uma redução do grau de classificação; desclassificação (*déclassification*) significa a perda da confidencialidade, ou seja, a remoção da classificação.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0011)) Isto implica que a entidade de origem aplique o procedimento definido na secção III, ponto 9, no caso de todas as cópias distribuídas na UE.
+> ([^9^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0011)) Isto implica que a entidade de origem aplique o procedimento definido na secção III, ponto 9, no caso de todas as cópias distribuídas na UE.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#src.E0012)) Isto implica que a entidade de origem aplique o procedimento previsto na secção III, ponto 9, a todas as cópias distribuídas na UE.
+> ([^10^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#src.E0012)) Isto implica que a entidade de origem aplique o procedimento previsto na secção III, ponto 9, a todas as cópias distribuídas na UE.

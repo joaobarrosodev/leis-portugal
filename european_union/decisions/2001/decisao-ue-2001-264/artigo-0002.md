@@ -1,6 +1,6 @@
 ###### Artigo 2.º
 
-1. O Secretário-Geral/Alto Representante toma as medidas adequadas para assegurar que, no tratamento das informações classificadas da UE, as regras a que se refere o artigo 1.º sejam cumpridas no interior do Secretariado-Geral do Conselho (adiante designado «SGC») pelos funcionários e outros agentes do SGC, por prestadores de serviços ao SGC e pelo pessoal destacado para o SGC, bem como nas instalações do Conselho e nos organismos descentralizados da UE ([^2^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#E0002)).
+1. O Secretário-Geral/Alto Representante toma as medidas adequadas para assegurar que, no tratamento das informações classificadas da UE, as regras a que se refere o artigo 1.º sejam cumpridas no interior do Secretariado-Geral do Conselho (adiante designado «SGC») pelos funcionários e outros agentes do SGC, por prestadores de serviços ao SGC e pelo pessoal destacado para o SGC, bem como nas instalações do Conselho e nos organismos descentralizados da UE ([^2^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E0002)).
 
 2. Os Estados-Membros tomam as medidas adequadas, nos termos das disposições nacionais, para assegurar que, quando forem tratadas informações classificadas da UE, as regras a que se refere o artigo 1.º sejam cumpridas nos seus serviços e instalações pelos:
 

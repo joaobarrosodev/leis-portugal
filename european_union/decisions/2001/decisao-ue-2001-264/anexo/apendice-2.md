@@ -7,12 +7,12 @@
 | Zeer geheim | Geheim | Vertrouwelijk | Beperkte verspreiding |  |
 | República Checa | Přísně tajné | Tajné | Důvěrné | Vyhrazené |
 | Dinamarca | Yderst hemmeligt | Hemmeligt | Fortroligt | Til tjenestebrug |
-| Alemanha | Streng geheim | Geheim | VS [(^1^)](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#E1001) — Vertraulich | VS — Nur für den Dienstgebrauch |
+| Alemanha | Streng geheim | Geheim | VS [(^1^)](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E1001) — Vertraulich | VS — Nur für den Dienstgebrauch |
 | Estónia | Täiesti salajane | Salajane | Konfidentsiaalne | Piiratud |
 | Grécia | Άκρως Απόρρητο | Απόρρητο | Εμπιστευτικό | Περιορισμένης Χρήσης |
 | Abr: ΑΑΠ | Abr: (ΑΠ) | Αbr: (ΕΜ) | Abr: (ΠΧ) |  |
 | Espanha | Secreto | Reservado | Confidencial | Difusión Limitada |
-| França | Très Secret Défense [(^2^)](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#E1002) | Secret Défense | Confidentiel Défense | nota [(^3^)](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#E1003) |
+| França | Très Secret Défense [(^2^)](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E1002) | Secret Défense | Confidentiel Défense | nota [(^3^)](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E1003) |
 | Irlanda | Top Secret | Secret | Confidential | Restricted |
 | Itália | Segretissimo | Segreto | Riservatissimo | Riservato |
 | Chipre | Άκρως Απόρρητο | Απόρρητο | Εμπιστευτικό | Περιορισμένης Χρήσης |

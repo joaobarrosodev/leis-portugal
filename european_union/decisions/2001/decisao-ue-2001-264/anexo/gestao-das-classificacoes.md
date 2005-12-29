@@ -2,7 +2,7 @@
 
 1. As informações apenas serão classificadas em caso de necessidade. A classificação deverá ser indicada de forma clara e correcta e apenas deverá ser mantida enquanto as informações necessitarem de protecção.
 
-2. A responsabilidade pela classificação das informações ou por qualquer subsequente desgraduação ou desclassificação ([^8^](http://publications.europa.eu/resource/cellar/9994fb75-5f32-4b93-9c95-731f7bf712a4.0010.03/DOC_1#E0008)) incumbe exclusivamente à entidade de origem. Os funcionários e outros agentes do SGC só poderão proceder à classificação, desgraduação ou desclassificação das informações mediante instruções do seu director-geral, ou com o acordo deste.
+2. A responsabilidade pela classificação das informações ou por qualquer subsequente desgraduação ou desclassificação ([^8^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E0008)) incumbe exclusivamente à entidade de origem. Os funcionários e outros agentes do SGC só poderão proceder à classificação, desgraduação ou desclassificação das informações mediante instruções do seu director-geral, ou com o acordo deste.
 
 3. Os procedimentos pormenorizados para o tratamento dos documentos classificados devem ser concebidos de forma a garantir que estes estarão sujeitos a uma protecção adequada às informações que contêm.
 
