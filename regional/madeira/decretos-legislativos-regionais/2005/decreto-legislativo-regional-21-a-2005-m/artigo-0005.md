@@ -1,0 +1,3 @@
+###### Artigo 5.º — Retenções
+
+Nos termos do disposto no artigo 8.º da [Lei n.º 42/98](https://diariodarepublica.pt/dr/detalhe/lei/42-1998-435422), de 6 de Agosto, na redacção dada pela [Lei n.º 94/2001](https://diariodarepublica.pt/dr/detalhe/lei/94-2001-516052), de 20 de Agosto, fica o Governo Regional autorizado a proceder à retenção das transferências para as autarquias locais da Região Autónoma da Madeira para a regularização de dívidas às empresas participadas pela Região, bem como para o cumprimento dos contratos-programa, protocolos, acordos de cooperação e de colaboração, contratos de financiamento e concessão excepcional de auxílios e outros instrumentos alternativos celebrados no âmbito da cooperação técnica e financeira.

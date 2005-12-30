@@ -1,0 +1,3 @@
+###### Artigo 10.º — Alienação de participações sociais da Região
+
+Fica o Governo Regional autorizado a alienar as participações sociais que a Região Autónoma da Madeira detém em entidades participadas.
