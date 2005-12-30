@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-02-28 | Aviso do Banco de Portugal n.º 2/2005 |
+| 2005-12-30 | Aviso do Banco de Portugal n.º 14/2005 |
