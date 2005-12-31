@@ -66,7 +66,9 @@
 
 [Artigo 27.º — (Ajudas de custo)](artigo-0027.md)
 
-[Artigo 28.º — (Férias e licenças)](artigo-0028.md)
+[Artigo 28.º — Férias e licenças](artigo-0028.md)
+
+[Artigo 28.º-A — Mapas de férias](artigo-0028-a.md)
 
 [Artigo 29.º — (Casa de habitação)](artigo-0029.md)
 
