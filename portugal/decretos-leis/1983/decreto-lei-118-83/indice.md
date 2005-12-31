@@ -20,7 +20,7 @@
 
 ##### Subsecção II — Autarquias locais
 
-[Artigo 5.º — (Autarquias)](artigo-0005.md)
+[Artigo 5.º — Autarquias](artigo-0005.md)
 
 [Artigo 6.º — (Requisitos que devem reunir os beneficiários titulares)](artigo-0006.md)
 
@@ -28,7 +28,7 @@
 
 [Artigo 7.º — (Familiares ou equiparados)](artigo-0007.md)
 
-[Artigo 8.º — (Cônjuges)](artigo-0008.md)
+[Artigo 8.º — Cônjuges e membros de união de facto](artigo-0008.md)
 
 [Artigo 9.º — (Descendentes ou equiparados)](artigo-0009.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 11.º — (Aquisição de qualidade de beneficiário)](artigo-0011.md)
 
-[Artigo 12.º — (Obrigatoriedade de inscrição)](artigo-0012.md)
+[Artigo 12.º — Inscrição e direito de opção por outro subsistema de saúde](artigo-0012.md)
 
 [Artigo 13.º — (Responsabilidade pela inscrição)](artigo-0013.md)
 
@@ -62,6 +62,28 @@
 
 #### Secção II — Dos cuidados de saúde
 
+[Artigo 20.º — (De promoção e vigilância de saúde)](artigo-0020.md)
+
+[Artigo 21.º — (Da prevenção, tratamento e recuperação da doença)](artigo-0021.md)
+
+[Artigo 22.º — (Cuidados médicos)](artigo-0022.md)
+
+[Artigo 23.º — Cuidados hospitalares](artigo-0023.md)
+
+[Artigo 24.º — (Enfermagem)](artigo-0024.md)
+
+[Artigo 25.º — (Termas)](artigo-0025.md)
+
+[Artigo 26.º — (Transportes)](artigo-0026.md)
+
+[Artigo 27.º — (Aposentadoria)](artigo-0027.md)
+
+[Artigo 28.º — (Produtos medicamentosos)](artigo-0028.md)
+
+[Artigo 29.º — (Meios de correcção e compensação)](artigo-0029.md)
+
+[Artigo 30.º — (Lares e casas de repouso)](artigo-0030.md)
+
 ##### Subsecção I — Dos cuidados de saúde no estrangeiro
 
 [Artigo 31.º — (Protecção na doença no estrangeiro)](artigo-0031.md)
@@ -74,7 +96,7 @@
 
 [Artigo 35.º — (Montante das comparticipações)](artigo-0035.md)
 
-[Artigo 36.º — (A quem são pagas as comparticipações)](artigo-0036.md)
+[Artigo 36.º — A quem são pagas as comparticipações](artigo-0036.md)
 
 ##### Subsecção II — Dos acordos e convenções
 

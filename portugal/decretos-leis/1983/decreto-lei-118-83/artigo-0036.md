@@ -1,6 +1,6 @@
-###### Artigo 36.º — (A quem são pagas as comparticipações)
+###### Artigo 36.º — A quem são pagas as comparticipações
 
-1 - As comparticipações poderão ser pagas:
+1 - As comparticipações podem ser pagas:
 
 a) Ao beneficiário titular;
 
@@ -10,10 +10,12 @@ c) Ao representante voluntário;
 
 d) Ao beneficiário familiar, quando requerido e justificado perante a ADSE.
 
-2 - O pagamento das comparticipações poderá ser efectuado, sempre que a ADSE o julgue oportuno:
+2 - O pagamento das comparticipações pode ser efectuado, sempre que a ADSE o julgue oportuno:
 
-Directamente;
+a) Directamente;
 
-Por crédito em conta;
+b) Por crédito em conta;
 
-Por intermédio do serviço de que depende o beneficiário.
+c) Por intermédio do serviço de que depende o beneficiário.
+
+> Alterado pelo/a [Decreto-Lei n.º 234/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2005-473499), em vigor a partir de 2006-01-01
