@@ -170,7 +170,9 @@
 
 [Artigo 58.º — Direito ao lugar](anexo/artigo-0058.md)
 
-[Artigo 59.º — Férias e dias de descanso](anexo/artigo-0059.md)
+[Artigo 59.º — Férias, dias de descanso e dispensas de serviço](anexo/artigo-0059.md)
+
+[Artigo 59.º-A — Mapas de férias](anexo/artigo-0059-a.md)
 
 [Artigo 60.º — Livre trânsito](anexo/artigo-0060.md)
 
