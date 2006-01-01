@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1978-08-15 | Decreto-Lei n.º 227/78 |
 | 1978-10-04 | Decreto-Lei n.º 297/78 |
 | 1985-10-01 | Decreto-Lei n.º 376/85 |
+| 2006-01-01 | Decreto-Lei n.º 219/2005 |
