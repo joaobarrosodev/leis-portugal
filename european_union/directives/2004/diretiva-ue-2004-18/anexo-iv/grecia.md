@@ -46,9 +46,9 @@
 | 43. | Οργανισμός Διαχείρισης Δημοσίου Υλικού Α.Ε. | Organismo de Gestão dos Bens Públicos |
 | 44. | Οργανισμός Γεωργικών Ασφαλίσεων | Organismo de Seguro Agrícola |
 | 45. | Οργανισμός Σχολικών Κτιρίων | Organismo da Construção Escolar |
-| 46. | Γενικό Επιτελείο Στρατού [(^1^)](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E3002) | Estado-Maior do Exército |
-| 47. | Γενικό Επιτελείο Ναυτικού [(^1^)](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E3002) | Estado-Maior da Marinha |
-| 48. | Γενικό Επιτελείο Αεροπορίας [(^1^)](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E3002) | Estado-Maior da Força Aérea |
+| 46. | Γενικό Επιτελείο Στρατού [(^1^)](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E3002) | Estado-Maior do Exército |
+| 47. | Γενικό Επιτελείο Ναυτικού [(^1^)](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E3002) | Estado-Maior da Marinha |
+| 48. | Γενικό Επιτελείο Αεροπορίας [(^1^)](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E3002) | Estado-Maior da Força Aérea |
 | 49. | Ελληνική Επιτροπή Ατομικής Ενέργειας | Comissão da Energia Atómica |
 | 50. | Γενική Γραμματεία Εκπαίδευσης Ενηλίκων | Secretaria de Estado da Educação de Adultos |
 | (^1^)Material não bélico contemplado no anexo V. |  |  |

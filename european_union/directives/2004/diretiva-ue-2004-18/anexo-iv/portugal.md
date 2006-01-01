@@ -4,7 +4,7 @@
 
 — Ministério das Finanças;
 
-— Ministério da Defesa Nacional ([^30^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E1033));
+— Ministério da Defesa Nacional ([^30^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E1033));
 
 — Ministério dos Negócios Estrangeiros e das Comunidades Portuguesas;
 

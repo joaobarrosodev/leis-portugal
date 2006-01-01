@@ -8,9 +8,9 @@ O cálculo do valor desses limiares basear-se-á no valor médio diário do euro
 
 a) Os limiares previstos na alínea a) do primeiro parágrafo do artigo 8.º, no artigo 56.º e no primeiro parágrafo do n.º 1 do artigo 63.º pelo limiar revisto aplicável aos contratos de empreitada de obras públicas;
 
-b) Os limiares previstos na alínea b) do primeiro parágrafo do artigo 8.º e na alínea a) do n.º 1 do artigo 67.º pelo limiar revisto aplicável aos contratos públicos de serviços adjudicados pelas entidades adjudicantes referidas no anexo IV;
+b) O limiar previsto na alínea a) do n.º 1 do artigo 67.º, pelo limiar revisto aplicável aos contratos públicos de serviços adjudicados pelas entidades adjudicantes referidas no anexo IV;
 
-c) O limiar previsto nas alíneas b) e c) do n.º 1 do artigo 67.º pelo limiar revisto aplicável aos contratos públicos de serviços adjudicados por entidades adjudicantes que não sejam referidas no anexo IV.
+c) Nos limiares previstos na alínea b) do primeiro parágrafo do artigo 8.º e nas alíneas b) e c) do n.º 1 do artigo 67.º, pelo limiar revisto aplicável aos contratos públicos de serviços adjudicados por entidades adjudicantes distintas das referidas no anexo IV.
 
 3. O contravalor dos limiares estabelecidos em conformidade com o n.º 1 nas moedas nacionais dos Estados-Membros que não participam na união monetária deverá, em princípio, ser revisto de dois em dois anos, a partir de 1 de Janeiro de 2004. O cálculo desse contravalor basear-se-á no valor médio diário dessas moedas, expresso em euros, durante o período de 24 meses que termina no último dia do mês de Agosto anterior à revisão que produzirá efeitos em 1 de Janeiro.
 

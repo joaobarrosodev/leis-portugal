@@ -5,7 +5,7 @@
 | 2. | Ministero degli Affari Esteri | 2. | Ministério dos Negócios Estrangeiros |
 | 3. | Ministero dell'Interno | 3. | Ministério do Interior |
 | 4. | Ministero della Giustizia | 4. | Ministério da Justiça |
-| 5. | Ministero della Difesa | 5. | Ministério da Defesa [(^1^)](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E2034) |
+| 5. | Ministero della Difesa | 5. | Ministério da Defesa [(^1^)](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E2034) |
 | 6. | Ministero dell'Economia e delle Finanze | 6. | Ministério da Economia e Finanças (antigo Ministério da fazenda Pública e das Finanças) |
 | 7. | Ministero delle Attività Produttive | 7. | Ministério das Actividades Produtivas (antigo Ministério da Indústria, Comércio, Artesanato e Turismo e Ministério do Comércio Externo) |
 | 8. | Ministero delle Comunicazioni | 8. | Ministério das Comunicações (antigo Ministério dos Correios e Telecomunicações) |

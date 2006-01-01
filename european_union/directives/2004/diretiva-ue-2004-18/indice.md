@@ -376,7 +376,7 @@
 
 ## ANEXO IV
 
-### AUTORIDADES GOVERNAMENTAIS CENTRAIS ([^29^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E1032))
+### AUTORIDADES GOVERNAMENTAIS CENTRAIS ([^29^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E1032))
 
 [BÉLGICA](anexo-iv/belgica.md)
 
@@ -560,7 +560,7 @@
 
 ## ANEXO IX
 
-### REGISTOS ([^32^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#E3006))
+### REGISTOS ([^32^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E3006))
 
 ## ANEXO IX A
 
@@ -590,68 +590,68 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3009)) JO C 29 E de 30.1.2001, p. 11, e JO C 203 E de 27.8.2002, p. 210.
+> ([^1^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3009)) JO C 29 E de 30.1.2001, p. 11, e JO C 203 E de 27.8.2002, p. 210.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3010)) JO C 193 de 10.7.2001, p. 7.
+> ([^2^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3010)) JO C 193 de 10.7.2001, p. 7.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3011)) JO C 144 de 16.5.2001, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3011)) JO C 144 de 16.5.2001, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3012)) Parecer do Parlamento Europeu de 17 de Janeiro de 2002 (JO C 271 E de 7.11.2002, p. 176), posição comum do Conselho de 20 de Março de 2003 (JO C 147 E de 24.6.2003, p. 1) e posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 29 de Janeiro de 2004 e decisão do Conselho de 2 de Fevereiro de 2004.
+> ([^4^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3012)) Parecer do Parlamento Europeu de 17 de Janeiro de 2002 (JO C 271 E de 7.11.2002, p. 176), posição comum do Conselho de 20 de Março de 2003 (JO C 147 E de 24.6.2003, p. 1) e posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 29 de Janeiro de 2004 e decisão do Conselho de 2 de Fevereiro de 2004.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3013)) JO L 209 de 24.7.1992, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão (JO L 285 de 29.10.2001, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3013)) JO L 209 de 24.7.1992, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão (JO L 285 de 29.10.2001, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3014)) JO L 199 de 9.8.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3014)) JO L 199 de 9.8.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3015)) JO L 199 de 9.8.1993, p. 54. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^7^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3015)) JO L 199 de 9.8.1993, p. 54. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3016)) JO L 336 de 23.12.1994, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3016)) JO L 336 de 23.12.1994, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3017)) Ver página 1 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3017)) Ver página 1 do presente Jornal Oficial.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3018)) JO L 199 de 9.8.1993, p. 84. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^10^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3018)) JO L 199 de 9.8.1993, p. 84. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3019)) JO L 18 de 21.1.1997, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3019)) JO L 18 de 21.1.1997, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3020)) JO L 340 de 16.12.2002, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3020)) JO L 340 de 16.12.2002, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3021)) JO L 13 de 19.1.2000, p. 12.
+> ([^13^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3021)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3022)) JO L 178 de 17.7.2000, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3022)) JO L 178 de 17.7.2000, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3023)) Directiva 2000/78/CE do Conselho, de 27 de Novembro de 2000, que estabelece um quadro geral de igualdade de tratamento no emprego e na actividade profissional (JO L 303 de 2.12.2000, p. 16).
+> ([^15^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3023)) Directiva 2000/78/CE do Conselho, de 27 de Novembro de 2000, que estabelece um quadro geral de igualdade de tratamento no emprego e na actividade profissional (JO L 303 de 2.12.2000, p. 16).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3024)) Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976, relativa à concretização do princípio da igualdade de tratamento entre homens e mulheres no que se refere ao acesso ao emprego, à formação e promoção profissionais e às condições de trabalho (JO L 39 de 14.2.1976, p. 40). Directiva com a redacção que lhe foi dada pela Directiva 2002/73/CE do Parlamento Europeu e do Conselho — (JO L 269 de 5.10.2002, p. 15).
+> ([^16^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3024)) Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976, relativa à concretização do princípio da igualdade de tratamento entre homens e mulheres no que se refere ao acesso ao emprego, à formação e promoção profissionais e às condições de trabalho (JO L 39 de 14.2.1976, p. 40). Directiva com a redacção que lhe foi dada pela Directiva 2002/73/CE do Parlamento Europeu e do Conselho — (JO L 269 de 5.10.2002, p. 15).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3025)) Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001, que permite a participação voluntária de organizações num sistema comunitário de gestão ambiental e de auditoria (EMAS) (JO L 114 de 24.4.2001, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3025)) Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001, que permite a participação voluntária de organizações num sistema comunitário de gestão ambiental e de auditoria (EMAS) (JO L 114 de 24.4.2001, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3026)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^18^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3026)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3027)) JO L 124 de 8.6.1971, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3027)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3028)) JO L 351 de 29.1.1998, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3028)) JO L 351 de 29.1.1998, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3029)) JO C 195 de 25.6.1997, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3029)) JO C 195 de 25.6.1997, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3030)) JO L 358 de 31.12.1998, p. 2.
+> ([^22^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3030)) JO L 358 de 31.12.1998, p. 2.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3031)) JO C 316 de 27.11.1995, p. 48.
+> ([^23^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3031)) JO C 316 de 27.11.1995, p. 48.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3032)) JO L 166 de 28.6.1991, p. 77. Directiva com a redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
+> ([^24^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3032)) JO L 166 de 28.6.1991, p. 77. Directiva com a redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3033)) JO L 185 de 16.8.1971, p. 15. Decisão com a redacção que lhe foi dada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
+> ([^25^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3033)) JO L 185 de 16.8.1971, p. 15. Decisão com a redacção que lhe foi dada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3034)) JO L 76 de 23.3.1992, p. 14.
+> ([^26^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3034)) JO L 76 de 23.3.1992, p. 14.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E0027)) Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura NACE.
+> ([^27^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E0027)) Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura NACE.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E1028)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
+> ([^28^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E1028)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E1032)) Para efeitos da presente directiva, entende-se por «autoridades governamentais centrais» as autoridades que figuram a título indicativo no presente anexo e, na medida em que sejam efectuadas rectificações, modificações ou emendas a nível nacional, as entidades que lhes sucedam.
+> ([^29^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E1032)) Para efeitos da presente directiva, entende-se por «autoridades governamentais centrais» as autoridades que figuram a título indicativo no presente anexo e, na medida em que sejam efectuadas rectificações, modificações ou emendas a nível nacional, as entidades que lhes sucedam.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E1033)) Material não bélico referido no anexo V.
+> ([^30^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E1033)) Material não bélico referido no anexo V.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3004)) Para efeitos da presente directiva, apenas faz fé o texto constante do ponto 3 do anexo I do acordo.
+> ([^31^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3004)) Para efeitos da presente directiva, apenas faz fé o texto constante do ponto 3 do anexo I do acordo.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3006)) Para os fins do disposto no artigo 46.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional.
+> ([^32^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3006)) Para os fins do disposto no artigo 46.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/8d301f0a-c92f-4a9e-9210-0a4859ac1532.0010.03/DOC_1#src.E3008)) A menção «adaptado» indica uma formulação nova do texto, que não comporta alterações relativamente ao âmbito do texto da directiva revogada. As alterações no âmbito das disposições da directiva revogada são indicadas pela menção «alterado». Esta última menção aparece na última coluna quando a alteração diz respeito às disposições das três directivas revogadas. Quando a alteração só diz respeito a uma única ou duas destas directivas, a menção «alterado» está indicada na coluna das directivas em questão.
+> ([^33^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#src.E3008)) A menção «adaptado» indica uma formulação nova do texto, que não comporta alterações relativamente ao âmbito do texto da directiva revogada. As alterações no âmbito das disposições da directiva revogada são indicadas pela menção «alterado». Esta última menção aparece na última coluna quando a alteração diz respeito às disposições das três directivas revogadas. Quando a alteração só diz respeito a uma única ou duas destas directivas, a menção «alterado» está indicada na coluna das directivas em questão.
