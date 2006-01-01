@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-01-01 | Lei n.º 109-B/2001 |
 | 2003-07-24 | Decreto-Lei n.º 160/2003 |
 | 2005-01-01 | Lei n.º 55-B/2004 |
+| 2006-01-01 | Lei n.º 60-A/2005 |
