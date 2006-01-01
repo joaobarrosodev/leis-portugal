@@ -6,12 +6,14 @@
 
 Tais medidas podem prever um coberto vegetal. Nesse caso, as medidas devem garantir que o coberto vegetal não possa ser utilizado para a produção de sementes nem, [em caso algum,] para fins agrícolas antes de 31 de Agosto, nem, até ao dia 15 de Janeiro seguinte, dar origem a uma produção vegetal destinada a ser comercializada.
 
-3. O disposto no n.º 2 não é aplicável às superfícies retiradas ou florestadas nos termos dos artigos 22.º, 23.º, 24.º e 31.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#E0007)) e contabilizadas para efeitos da obrigação de retirada de terras, quando as medidas referidas no n.º 2 se revelem incompatíveis com as exigências ambientais ou de florestação previstas nesses artigos.
+3. O disposto no n.º 2 não é aplicável às superfícies retiradas ou florestadas nos termos dos artigos 22.º, 23.º, 24.º e 31.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#E0007)) e contabilizadas para efeitos da obrigação de retirada de terras, quando as medidas referidas no n.º 2 se revelem incompatíveis com as exigências ambientais ou de florestação previstas nesses artigos.
 
 4. Para efeitos do n.º 2 do artigo 54.º e do artigo 61.º do Regulamento (CE) n.º 1782/2003, as terras afectadas a pastagens permanentes em 2003 serão:
 
 a) As terras que o agricultor declarar terem estado afectadas a pastagens permanentes no seu pedido de ajuda referente 2003; e
 
 b) As terras não declaradas pelo agricultor no seu pedido de ajuda referente a 2003, salvo se puder demonstrar-se que as terras em questão não estiveram afectadas a pastagens permanentes em 2003.
+
+No entanto, os Estados-Membros podem estabelecer que um pasto permanente em 2003 é uma terra declarada no pedido de ajuda para 2003 e, no mínimo, nos pedidos de ajuda para os cinco anos consecutivos anteriores ao ano de 2003 como terra que serve à produção de gramíneas e outras plantas forrageiras herbáceas.
 
 Nos casos em que determinadas superfícies tenham sido pela primeira vez afectadas no âmbito de um regime nacional de emparcelamento entre a data de apresentação dos pedidos de ajuda relativos a 2003 e a data de apresentação dos pedidos de pagamento único relativos ao primeiro ano de aplicação do regime, o Estado-Membro em questão determinará as superfícies que irão estar afectadas a pastagens permanentes para efeitos do n.º 2 do artigo 54.º e do artigo 61.º do Regulamento (CE) n.º 1782/2003. Nesses casos, os Estados-Membros tomarão em consideração a situação existente a nível dos agricultores antes do emparcelamento, minimizando tanto quanto possível qualquer efeito sobre as possibilidades de utilização dos direitos ao pagamento por parte desses agricultores. Durante esse processo, os Estados-Membros farão o que seja necessário para evitar, nas zonas afectadas pelo regime de emparcelamento, qualquer aumento significativo da superfície total elegível para os direitos por retirada de terras, bem como qualquer diminuição significativa das pastagens permanentes.

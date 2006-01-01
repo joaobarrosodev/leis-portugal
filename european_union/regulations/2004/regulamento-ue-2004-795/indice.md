@@ -126,6 +126,8 @@
 
 [Artigo 31.ºA — Pagamentos para as carnes de bovino, ovino e caprino](artigo-0031-a.md)
 
+[Artigo 31.º-B — Determinação e utilização dos direitos no sector do azeite](artigo-0031-b.md)
+
 ## CAPÍTULO 5
 
 ### RETIRADA DE TERRAS DA PRODUÇÃO
@@ -182,6 +184,16 @@
 
 [Artigo 48.ºA — Aplicação nos novos Estados-Membros](artigo-0048-a.md)
 
+## CAPÍTULO 6-B
+
+### INTEGRAÇÃO DOS PAGAMENTOS RELATIVOS AO TABACO, AO AZEITE, AO ALGODÃO E AO LÚPULO E DO APOIO À BETERRABA SACARINA, À CANA-DE-AÇÚCAR E À CHICÓRIA NO REGIME DE PAGAMENTO ÚNICO
+
+[Artigo 48.º-C — Disposições gerais](artigo-0048-c.md)
+
+[Artigo 48.º-D — Disposições específicas](artigo-0048-d.md)
+
+[Artigo 48.-E — Implementação regional](artigo-0048-e.md)
+
 ## CAPÍTULO 7
 
 ### COMUNICAÇÕES
@@ -189,6 +201,8 @@
 [Artigo 48.ºB — Notificação das decisões](artigo-0048-b.md)
 
 [Artigo 49.º — Regionalização](artigo-0049.md)
+
+[Artigo 49.º-A — Integração do tabaco, do algodão, do azeite, do lúpulo, da beterraba sacarina, da cana-de-açúcar e da chicória](artigo-0049-a.md)
 
 [Artigo 50.º — Dados relativos aos pagamentos](artigo-0050.md)
 
@@ -204,20 +218,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nş 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nş 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
+> ([^2^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
 
-> ([^3^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0107)) JO L 38 de 12.2.2000, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0107)) JO L 38 de 12.2.2000, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0108)) JO L 160 du 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0108)) JO L 160 du 26.6.1999, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0104)) JO L 193 de 20.7.2002, p. 74
+> ([^5^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0104)) JO L 193 de 20.7.2002, p. 74
 
-> ([^6^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0106)) Ver página 1 do presente Jornal Oficial.;
+> ([^6^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0106)) Ver página 1 do presente Jornal Oficial.;
 
-> ([^7^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0005)) JO L 355 de 5.12.1992, p. 32
+> ([^7^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0005)) JO L 355 de 5.12.1992, p. 32
 
-> ([^8^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/374edd8a-9a35-4b64-94c5-553a27505812.0010.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 80.
+> ([^9^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 80.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0077)) JO L 175 de 4.8.1971, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/f86d5088-0ddb-4a0e-9e79-dc5a55085ea1.0010.03/DOC_1#src.E0008)) JO L 157 de 30.5.1998, p. 7.
