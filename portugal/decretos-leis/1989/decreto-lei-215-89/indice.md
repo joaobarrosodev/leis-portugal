@@ -214,7 +214,7 @@
 
 [Artigo 63.º — Sociedades de agricultura de grupo](anexo/artigo-0063.md)
 
-[Artigo 64.º — Aquisição de computadores e outros equipamentos informáticos](anexo/artigo-0064.md)
+[Artigo 64.º — Aquisição de computadores](anexo/artigo-0064.md)
 
 [Artigo 65.º — Prédios situados nas áreas de localização empresarial (ALE)](anexo/artigo-0065.md)
 
