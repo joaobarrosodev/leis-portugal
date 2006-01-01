@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-07-12 | Regulamento (CE) nº 1681/94 da Comissão, de 11 de Julho de 1994 |
+| 2006-01-01 | REGULAMENTO (CE) N. o 2035/2005 |
