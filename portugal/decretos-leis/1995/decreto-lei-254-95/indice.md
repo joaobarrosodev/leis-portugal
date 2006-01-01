@@ -147,3 +147,7 @@
 [Artigo 61.º — Disposições transitórias](artigo-0061.md)
 
 [Artigo 62.º — Norma revogatória](artigo-0062.md)
+
+[Anexo — MAPA I ao MAPA V](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)
