@@ -20,6 +20,8 @@
 
 [Artigo 7.º — Turnos de férias de Verão](artigo-0007.md)
 
+[Artigo 7.º-A — Funcionários das secretarias dos tribunais de turno](artigo-0007-a.md)
+
 [Artigo 8.º — Coadjuvação de autoridades](artigo-0008.md)
 
 #### SECÇÃO II — Composição e competências das secretarias judiciais
@@ -65,6 +67,8 @@
 #### SECÇÃO I — Disposições gerais
 
 [Artigo 22.º — Arquivos](artigo-0022.md)
+
+[Artigo 23.º — Inutilização ou microfilmagem](artigo-0023.md)
 
 #### SECÇÃO II — Arquivo dos serviços judiciais
 
@@ -112,7 +116,7 @@
 
 [Artigo 39.º — Movimentos dos oficiais de justiça](artigo-0039.md)
 
-[Artigo 40.º — Periodicidade dos movimentos dos oficiais de justiça](artigo-0040.md)
+[Artigo 40.º — Requerimentos](artigo-0040.md)
 
 [Artigo 41.º — Natureza do provimento](artigo-0041.md)
 
@@ -130,9 +134,11 @@
 
 ##### SUBSECÇÃO II — Regras de recrutamento
 
-[Artigo 48.º — Secretários dos tribunais superiores](artigo-0048.md)
+[Artigo 48.º — Lugares a prover em comissão de serviço](artigo-0048.md)
 
 [Artigo 49.º — Chefes de repartição](artigo-0049.md)
+
+[Artigo 49.º-A — Secretários judiciais em tribunais superiores e secretarias-gerais](artigo-0049-a.md)
 
 [Artigo 50.º — Secretários judiciais e secretários técnicos](artigo-0050.md)
 
@@ -170,21 +176,23 @@
 
 [Artigo 65.º — Destacamentos](artigo-0065.md)
 
-[Artigo 66.º — Abertura de vaga e provimento interino](artigo-0066.md)
+[Artigo 66.º — Abertura de vaga](artigo-0066.md)
 
 [Artigo 67.º — Restrições à mobilidade de oficiais de justiça](artigo-0067.md)
 
 ##### SUBSECÇÃO V — Posse, início e cessação de funções
 
-[Artigo 68.º — Posse](artigo-0068.md)
+[Artigo 68.º — Aceitação de nomeação](artigo-0068.md)
 
 [Artigo 69.º — Funcionários em comissão](artigo-0069.md)
 
 [Artigo 70.º — Cessação de funções](artigo-0070.md)
 
-#### SECÇÃO IV — Disponibilidade e licença ilimitada
+#### SECÇÃO IV — Disponibilidade, licença e supranumerários
 
-[Artigo 71.º — Disponibilidade e licença ilimitada](artigo-0071.md)
+[Artigo 71.º — Disponibilidade e licenças](artigo-0071.md)
+
+[Artigo 71.º-A — Supranumerários](artigo-0071-a.md)
 
 #### SECÇÃO V — Antiguidade
 
@@ -210,13 +218,13 @@
 
 [Artigo 81.º — Trajo profissional](artigo-0081.md)
 
-[Artigo 82.º — Vencimentos](artigo-0082.md)
+[Artigo 82.º — Sistema retributivo](artigo-0082.md)
 
 [Artigo 83.º — Participação em custas](artigo-0083.md)
 
 [Artigo 84.º — Despesas de deslocação](artigo-0084.md)
 
-[Artigo 85.º — Licença para férias](artigo-0085.md)
+[Artigo 85.º — Direito a férias e a dias de descanso](artigo-0085.md)
 
 [Artigo 86.º — Direito ao lugar](artigo-0086.md)
 
@@ -443,6 +451,8 @@
 ### CAPÍTULO VII — Regime supletivo
 
 [Artigo 182.º — Disposições subsidiárias](artigo-0182.md)
+
+[Artigo 182.º-A](artigo-0182-a.md)
 
 ### CAPÍTULO VIII — Disposições finais e transitórias
 

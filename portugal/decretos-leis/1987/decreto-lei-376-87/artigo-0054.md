@@ -4,4 +4,4 @@
 
 2 - Gozam de preferência os técnicos de justiça auxiliares e escriturários judiciais que tenham realizado o curso há mais tempo.
 
-3 - Sem prejuízo do disposto no número anterior, a nomeação efectua-se segundo a ordem de graduação nos testes públicos e, em caso de igualdade, pela maior antiguidade na categoria.
+3 - Sem prejuízo do disposto no número anterior, a nomeação efectua-se segundo a ordem de graduação nos cursos públicos e, em caso de igualdade, pela maior antiguidade na categoria.
