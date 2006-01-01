@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-01-01 | Lei n.º 107-B/2003 e mais 1 ato |
 | 2005-01-01 | Lei n.º 55-B/2004 |
 | 2005-08-03 | Lei n.º 39-A/2005 |
+| 2006-01-01 | Lei n.º 60-A/2005 |

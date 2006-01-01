@@ -28,12 +28,14 @@ m) Nos empréstimos efectuados pelos sócios às sociedades em que seja estipula
 
 n) Em caso de actos, contratos, documentos, títulos, livros, papéis e outros factos previstos na Tabela anexa ao presente Código em que não intervenham a qualquer título pessoas colectivas ou pessoas singulares no exercício de actividade de comércio, indústria ou prestação de serviços, quando forem apresentados perante qualquer entidade pública;
 
-o) Nos actos referidos na verba n.º 26 da Tabela anexa ao presente Código, no momento da celebração da escritura;
+o) Nos actos referidos na verba n.º 26 da tabela anexa ao presente Código, no momento da celebração da escritura, salvo quando o acto revista a forma de documento particular ou de diploma, caso em que a obrigação tributária se considera constituída, respectivamente, no momento da assinatura do documento ou da entrada em vigor do diploma;
 
 p) Nas sucessões por morte, na data da abertura da sucessão;
 
 q) Nos créditos litigiosos, definidos nos termos do n.º 3 do artigo 579.º do Código Civil, quando transitar em julgado a decisão;
 
 r) Nas aquisições por usucapião, na data em que transitar em julgado a acção de justificação judicial ou for celebrada a escritura de justificação notarial.
+
+> Alterado pelo/a Artigo 47.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

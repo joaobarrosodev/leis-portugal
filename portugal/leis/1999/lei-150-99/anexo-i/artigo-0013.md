@@ -10,6 +10,10 @@
 
 5 - No prazo para a apresentação da participação a que se refere o artigo 26.º, podem os interessados requerer a avaliação de imóveis nos termos e para os efeitos previstos no artigo 30.º do CIMT.
 
+6 - Quando a propriedade for transmitida separadamente do usufruto, o imposto devido pelo adquirente, em consequência da consolidação da propriedade com o usufruto, incide sobre a diferença entre o valor patrimonial tributário do prédio constante da matriz e o valor da sua propriedade considerado na respectiva liquidação.
+
+> Alterado pelo/a Artigo 47.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 322-B/2001 - Diário da República n.º 288/2001, 1º Suplemento, Série I-A de 2001-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-b-2001-330633), em vigor a partir de 2002-01-01
