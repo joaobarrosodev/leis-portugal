@@ -1,9 +1,11 @@
-###### Artigo 82.º — Vencimentos
+###### Artigo 82.º — Sistema retributivo
 
-1 - Para efeitos de vencimento, os funcionários de justiça distribuem-se de acordo com a tabela anexa ao presente diploma.
+1 - Os sistemas retributivos dos funcionários de justiça são regulados em diplomas autónomos.
 
-2 - Os escrivães de direito dos tribunais superiores auferem o vencimento correspondente ao cargo de secretário judicial.
+2 - O suplemento remuneratório diário devido aos oficiais de justiça pela prestação de serviço na secretaria do tribunal de turno é fixado em portaria dos Ministros das Finanças e da Justiça.
 
-3 - A tabela referida no n.º 1 constitui, para os oficiais de justiça e para os secretários de tribunal superior, o vencimento da categoria, do qual fazem parte integrante as diuturnidades.
+3 - A remuneração devida pela execução de serviço urgente aos sábados, domingos e feriados em secretarias de tribunais com sede em comarcas não abrangidas por tribunais de turno é a fixada na portaria referida no número anterior.
 
-4 - Sempre que um funcionário seja provido em nova categoria ou lugar tem direito a receber o vencimento correspondente à situação anterior até tomar posse da nova categoria ou lugar.
+4 - Sempre que um funcionário seja provido em nova categoria ou lugar tem direito a receber a remuneração correspondente à situação anterior até à aceitação da nova categoria ou lugar.
+
+> Alterado pelo/a [Lei n.º 44/96](https://diariodarepublica.pt/dr/detalhe/lei/44-1996-241228), publicado em 1996-09-03.
