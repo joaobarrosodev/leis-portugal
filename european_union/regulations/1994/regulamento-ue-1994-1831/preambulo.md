@@ -1,18 +1,18 @@
-**Regulamento (CE) nº 1831/94 da Comissão, de 26 de Julho de 1994, relativo às irregularidades e à recuperação dos montantes pagos indevidamente no âmbito do financiamento do Fundo de Coesão, assim como à organização de um sistema de informação nesse domínio** *Jornal Oficial nº L 191 de 27/07/1994 p. 0009 - 0012 Edição especial finlandesa: Capítulo 14 Fascículo 1 p. 0211 Edição especial sueca: Capítulo 14 Fascículo 1 p. 0211*
+de 26 de Julho de 1994
 
-REGULAMENTO (CE) Nº 1831/94 DA COMISSÃO de 26 de Julho de 1994 relativo às irregularidades e à recuperação dos montantes pagos indevidamente no âmbito do financiamento do Fundo de Coesão, assim como à organização de um sistema de informação nesse domínio
+relativo às irregularidades e à recuperação dos montantes pagos indevidamente no âmbito do financiamento do Fundo de Coesão, assim como à organização de um sistema de informação nesse domínio
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) nº 1164/94 do Conselho, de 16 de Maio de 1994, que institui o Fundo de Coesão (1) e, nomeadamente, o nº 5 do seu artigo 12º;
+Tendo em conta o Regulamento (CE) n.º 1164/94 do Conselho, de 16 de Maio de 1994, que institui o Fundo de Coesão ([^1^](http://publications.europa.eu/resource/cellar/e8247ba8-84ba-4156-809c-c4ac5beb86bd.0016.03/DOC_1#E0001)) e, nomeadamente, o n.º 5 do seu artigo 12.º;
 
-Considerando que o artigo 12º do Regulamento (CE) nº 1164/94 definiu os princípios que regem, na Comunidade, a luta contra as irregularidades e a recuperação dos montantes perdidos na sequência de casos de abuso ou negligência no domínio do Fundo de Coesão;
+Considerando que o artigo 12.º do Regulamento (CE) n.º 1164/94 definiu os princípios que regem, na Comunidade, a luta contra as irregularidades e a recuperação dos montantes perdidos na sequência de casos de abuso ou negligência no domínio do Fundo de Coesão;
 
-Considerando que as medidas previstas no presente regulamento deve aplicar-se a todas as acções elegíveis previstas no artigo 3º do Regulamento (CE) nº 1164/94;
+Considerando que as medidas previstas no presente regulamento deve aplicar-se a todas as acções elegíveis previstas no artigo 3.º do Regulamento (CE) n.º 1164/94;
 
-Considerando que o presente regulamento apenas prevê alguns dos aspectos das obrigações que incumbem aos Estados-membros beneficiários por força do nº 2 do artigo 12º do Regulamento (CE) nº 1164/94 e que, consequentemente, o presente regulamento não deve prejudicar o cumprimento das restantes obrigações decorrentes da aplicação do referido artigo 12º;
+Considerando que o presente regulamento apenas prevê alguns dos aspectos das obrigações que incumbem aos Estados-membros beneficiários por força do n.º 2 do artigo 12.º do Regulamento (CE) n.º 1164/94 e que, consequentemente, o presente regulamento não deve prejudicar o cumprimento das restantes obrigações decorrentes da aplicação do referido artigo 12.º;
 
 Considerando que, a fim de assegurar à Comunidade um melhor conhecimento das medidas adoptadas pelos Estados-membros para lutar contra as irregularidades, é conveniente precisar as medidas nacionais que deverão ser comunicadas à Comissão;
 

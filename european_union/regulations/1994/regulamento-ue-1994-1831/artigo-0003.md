@@ -1,35 +1,45 @@
-###### Artigo 3º
+###### Artigo 3.º
 
-1. No decurso dos dois meses seguintes ao final de cada trimestre, os Estados-membros beneficiários enviarão à Comissão um relatório sobre os casos de irregularidades que tenham sido objecto de um primeiro auto administrativo ou judicial.
+1. No decurso dos dois meses seguintes ao final de cada trimestre, os Estados-Membros beneficiários enviarão à Comissão um relatório sobre os casos de irregularidades que tenham sido objecto de um primeiro auto administrativo e/ou judicial. Para este fim, fornecerão, em todo o caso, informações precisas relativamente:
 
-Para este fim, fornecerão, na medida do possível, informações precisas relativamente:
+a) À identificação do projecto ou da acção em causa e ao número do projecto ou código CCI (Código Comum de Identificação);
 
-- à identificação do projecto ou da acção em causa,
+b) À disposição que foi transgredida;
 
-- à disposição que foi transgredida,
+c) À data e à fonte da primeira informação que permitiu suspeitar da existência de uma irregularidade;
 
-- à natureza e à importância da despesa; nos casos em que não tenha sido efectuado qualquer pagamento, os montantes que teriam sido indevidamente pagos se a irregularidade não tivesse sido verificada, com excepção dos erros ou negligências cometidos mas detectados antes do pagamento e que não dão lugar a qualquer sanção administrativa ou judicial,
+d) Às práticas utilizadas para cometer a irregularidade;
 
-- ao montante total e à sua repartição entre as diferentes fontes de financiamento,
+e) Se for caso disso, se esta prática indicia uma suspeição de fraude;
 
-- ao período durante o qual ou ao momento em que a irregularidade foi cometida,
+f) À maneira como foi descoberta a irregularidade;
 
-- às práticas utilizadas para cometer a irregularidade,
+g) Se for caso disso, aos Estados-Membros e países terceiros em causa;
 
-- à maneira como foi descoberta a irregularidade,
+h) Ao momento ou ao período durante o qual a irregularidade foi cometida;
 
-- aos serviços ou organismos nacionais que procederam à verificação da irregularidade,
+i) Aos serviços ou organismos nacionais que procederam à verificação da irregularidade e aos serviços responsáveis pelo seguimento administrativo e/ou judicial;
 
-- às consequências financeiras, à eventual suspensão de pagamentos e às possibilidades de recuperação,
+j) À data do primeiro auto administrativo ou judicial da irregularidade;
 
-- à data e à fonte da primeira informação que permitiu suspeitar da existência de uma irregularidade,
+k) À identificação das pessoas singulares e/ou colectivas implicadas ou de outras entidades que participem, excepto no caso de esta indicação não poder ser útil no âmbito da luta contra as irregularidades devido à natureza da irregularidade em causa;
 
-- à data da verificação da irregularidade,
+l) Ao montante total do orçamento aprovado para o projecto ou para a operação em causa e à repartição do seu co-financiamento entre contribuição comunitária, nacional e privada;
 
-- se for caso disso, aos Estados-membros e aos países terceiros em causa,
+m) Ao montante afectado pela irregularidade e à sua repartição entre contribuição comunitária, nacional e privada; nos casos em que não tenha sido efectuado qualquer pagamento de contribuição pública às pessoas e/ou outras entidades identificadas na alínea k), aos montantes que teriam sido indevidamente pagos se a irregularidade não tivesse sido verificada;
 
-- à identificação das pessoas singulares e colectivas implicadas, excepto no caso de esta indicação não poder ser útil no âmbito da luta contra as irregularidades devido à natureza da irregularidade em causa.
+n) À eventual suspensão de pagamentos e às possibilidades de recuperação;
 
-2. No caso das informações referidas no nº 1, nomeadamente as relativas às práticas utilizadas para cometer a irregularidade, assim como à maneira como foi descoberta, não estarem disponíveis, os Estados-membros beneficiários completá-las-ao, na medida do possível, na altura em que transmitirem à Comissão os relatórios trimestrais seguintes.
+o) À natureza da despesa irregular.
+
+Em derrogação do primeiro parágrafo, não devem ser comunicados os casos seguintes:
+
+— o caso em que o único aspecto que constitui uma irregularidade consista numa falta de execução parcial ou total da acção co-financiada pelo orçamento comunitário na sequência da falência do organismo de execução ou do destinatário último. No entanto, devem ser comunicadas as irregularidades que precedem uma falência e qualquer suspeita de fraude;
+
+— os casos assinalados à autoridade administrativa pelo organismo de execução ou pelo destinatário último voluntariamente ou antes da sua descoberta pela autoridade competente, tanto antes como após a concessão da contribuição pública;
+
+— os casos em que a autoridade administrativa verifica existir um erro ao nível da elegibilidade do projecto financiado e procede à sua correcção antes do pagamento da contribuição pública.
+
+2. No caso das informações referidas no n.º 1, nomeadamente as relativas às práticas utilizadas para cometer a irregularidade, assim como à maneira como foi descoberta, não estarem disponíveis, os Estados-membros beneficiários completá-las-ão, na medida do possível, na altura em que transmitirem à Comissão os relatórios trimestrais seguintes.
 
 3. Se as disposições nacionais previrem o segredo de justiça, a comunicação das informações fica sujeita à autorização da autoridade competente.
