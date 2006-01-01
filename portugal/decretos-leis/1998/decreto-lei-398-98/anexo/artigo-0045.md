@@ -8,6 +8,10 @@
 
 4 - O prazo de caducidade conta-se, nos impostos periódicos, a partir do termo do ano em que se verificou o facto tributário e, nos impostos de obrigação única, a partir da data em que o facto tributário ocorreu, excepto no imposto sobre o valor acrescentado e nos impostos sobre o rendimento quando a tributação seja efectuada por retenção na fonte a título definitivo, caso em que aquele prazo se conta a partir do início do ano civil seguinte àquele em que se verificou, respectivamente, a exigibilidade do imposto ou o facto tributário.
 
+5 - Sempre que o direito à liquidação respeite a factos relativamente aos quais foi instaurado inquérito criminal, o prazo a que se refere o n.º 1 é alargado até ao arquivamento ou trânsito em julgado da sentença, acrescido de um ano.
+
+> Alterado pelo/a Artigo 57.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
+
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01

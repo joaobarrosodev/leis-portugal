@@ -8,6 +8,8 @@ b) Pelas dívidas tributárias cujo prazo legal de pagamento ou entrega tenha te
 
 2 - A responsabilidade prevista neste artigo aplica-se aos membros dos órgãos de fiscalização e revisores oficiais de contas nas pessoas colectivas em que os houver, desde que se demonstre que a violação dos deveres tributários destas resultou do incumprimento das suas funções de fiscalização.
 
-3 - A responsabilidade prevista neste artigo aplica-se também aos técnicos oficiais de contas em caso de violação dolosa dos deveres de assunção de responsabilidade pela regularização técnica nas áreas contabilística e fiscal ou de assinatura de declarações fiscais, demonstrações financeiras e seus anexos.
+3 - A responsabilidade prevista neste artigo aplica-se aos técnicos oficiais de contas desde que se demonstre a violação dos deveres de assunção de responsabilidade pela regularização técnica nas áreas contabilística e fiscal ou de assinatura de declarações fiscais, demonstrações financeiras e seus anexos.
+
+> Alterado pelo/a Artigo 57.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 30-G/2000 - Diário da República n.º 299/2000, Suplemento n.º 3, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-g-2000-212015), em vigor a partir de 2001-01-01
