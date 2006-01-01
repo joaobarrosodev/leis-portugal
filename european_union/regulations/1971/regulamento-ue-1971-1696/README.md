@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-08-04 | Regulamento (CEE) nº 1696/71 do Conselho, de 26 de Julho de 1971 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
