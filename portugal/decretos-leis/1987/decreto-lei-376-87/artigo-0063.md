@@ -16,4 +16,6 @@ d) Outros departamentos ministeriais.
 
 4 - As comissões de serviço em departamento estranho ao Ministério da Justiça só podem ser renovadas uma vez, tendo os funcionários direito a optar entre as remunerações que competem aos seus cargos judiciários ou às correspondentes aos cargos efectivamente exercidos, as quais serão suportadas pela entidade onde prestam funções.
 
-5 - Os oficiais de justiça em comissão de serviço no Ministério da Justiça, Conselho Superior da Magistratura ou Procuradoria-Geral da República auferem vencimento correspondente à categoria imediatamente superior.
+5 - (Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 270/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-1990-556837), publicado em 1990-09-03, com efeitos a partir de 1989-10-01.
