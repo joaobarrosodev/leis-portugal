@@ -22,6 +22,8 @@ c) 10% da remuneração base para os titulares de outros cargos dirigentes, para
 
 8 - O suplemento referido nos números anteriores está sujeito a desconto de quota para aposentação, nos termos do artigo 47.º do Estatuto da Aposentação.
 
-9 - Ao pessoal afecto aos centros educativos e a equipas de reinserção social é contado, para efeitos de aposentação, um acréscimo de 20% no tempo de serviço prestado no âmbito daquelas unidades orgânicas, pelo ónus acrescido relacionado com o exercício das suas funções.
+9 - (Revogado.)
 
-10 - O acréscimo referido no número anterior relativamente ao pessoal afecto a equipas de reinserção social não pode exceder quatro anos.
+10 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
