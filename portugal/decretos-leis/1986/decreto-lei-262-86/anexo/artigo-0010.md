@@ -4,17 +4,17 @@
 
 2 - Quando a firma da sociedade for constituída exclusivamente por nomes ou firmas de todos, algum ou alguns sócios deve ser completamente distinta das que já se acharem registadas.
 
-3 - A firma da sociedade constituída por denominação particular ou por denominação e nome ou firma de sócio não pode ser idêntica à firma registada de outra sociedade, ou por tal forma semelhante que possa induzir em erro, e deve dar a conhecer quanto possível o objecto da sociedade.
+3 - A firma da sociedade constituída por denominação particular ou por denominação e nome ou firma de sócio não pode ser idêntica à firma registada de outra sociedade, ou por tal forma semelhante que possa induzir em erro.
 
-4 - Os vocábulos de uso corrente e os topónimos, bem como qualquer indicação de proveniência geográfica, não são considerados de uso exclusivo.
+4 - Não são admitidas denominações constituídas exclusivamente por vocábulos de uso corrente, que permitam identificar ou se relacionem com actividade, técnica ou produto, bem como topónimos e qualquer indicação de proveniência geográfica.
 
 5 - Da denominação das sociedades não podem fazer parte:
 
 a) Expressões que possam induzir em erro quanto à caracterização jurídica da sociedade, designadamente expressões correntemente usadas na designação de organismos públicos ou de pessoas colectivas sem finalidade lucrativa;
 
-b) Expressões que sugiram de forma enganadora uma capacidade técnica, financeira ou âmbito de actuação manifestamente desproporcionados relativamente aos meios disponíveis ou que correspondam a qualidades e ou excelências em detrimento de outrem;
+b) Expressões proibidas por lei ou ofensivas da moral ou dos bons costumes.
 
-c) Expressões proibidas por lei ou ofensivas da moral ou dos bons costumes.
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2006-07-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
