@@ -12,7 +12,7 @@
 
 6 - À modalidade de regime de trabalho de horário acrescido corresponde um acréscimo remuneratório de 37% da remuneração base, cuja percepção só é devida em condições de prestação de trabalho efectivo, ou equiparado, o qual releva para efeitos de subsídios de férias e de Natal.
 
-7 - O regime de trabalho previsto neste artigo confere direito ao acréscimo de 25% no tempo de serviço para efeitos de aposentação, sendo o correspondente acréscimo salarial considerado nos termos do disposto na alínea a) do n.º 1 do artigo 47.º do Estatuto da Aposentação.
+7 - (Revogado).
 
 8 - O regime de horário acrescido pode ser feito cessar por despacho do órgão dirigente máximo do estabelecimento ou serviço, observado um pré-aviso de 60 dias, nos seguintes casos:
 
@@ -25,3 +25,5 @@ c) Quando não subsistirem as necessidades que determinaram a aplicação do reg
 9 - Os técnicos de diagnóstico e terapêutica podem requerer a cessação do regime de horário acrescido, a apresentar com a antecedência mínima de 90 dias, podendo ser autorizada a antecipação da cessação daquele regime em casos excepcionais, mediante requerimento fundamentado do interessado.
 
 10 - Aos técnicos de diagnóstico e terapêutica com idade superior a 55 anos que venham praticando o regime de horário acrescido, ininterruptamente, há, pelo menos, cinco anos, será concedida, se a requererem, redução de uma hora em cada ano, no horário de trabalho semanal, até que o mesmo perfaça as trinta e cinco horas, sem perda de regalias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
