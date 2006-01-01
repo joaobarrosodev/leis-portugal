@@ -20,4 +20,6 @@ a) Tipos de pneus modificados, no que diz respeito às homologações nos termos
 
 b) Designações da medida do pneu adicionais e ou nomes de marcas modificados ou designações comerciais do fabricante e ou padrões do piso, no que diz respeito às homologações nos termos do capítulo V ao presente Regulamento.
 
-9 - A Direcção-Geral de Viação pode aceitar os laboratórios do fabricante de pneus como testes de laboratório homologados até 31 de Dezembro de 2005.
+9 - A Direcção-Geral de Viação pode aceitar os laboratórios dos fabricantes de pneus como laboratórios acreditados, nos termos do disposto no Regulamento da Homologação CE de Modelo de Automóveis e Reboques, Seus Sistemas, Componentes e Unidades Técnicas, aprovado pelo Decreto-Lei n.º 72/2000, de 6 de Maio, com a redacção que lhe foi conferida pelo Decreto-Lei n.º 72-B/2003, de 14 de Abril, e pelo Decreto-Lei n.º 3/2005, de 5 de Janeiro.
+
+> Alterado pelo/a [Decreto-Lei n.º 182/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2005-584866), publicado em 2005-11-03.
