@@ -98,7 +98,7 @@ c) Nos restantes casos, de acordo com as seguintes regras:
 
 17 - (Eliminado).
 
-18 - (Eliminado).
+18 - 18 - As entidades responsáveis pela administração e exploração das Zonas Francas da Madeira e da ilha de Santa Maria devem comunicar, anualmente, até ao último dia do mês de Fevereiro, com referência ao exercício anterior, a identificação das entidades que, naquele exercício ou em parte dele, estiveram autorizadas a exercer actividades no âmbito institucional da respectiva zona franca.
 
 19 - A falta de apresentação das provas de não residente pelas entidades instaladas nas zonas francas que a tal estejam respectivamente obrigadas, nos termos dos n.os 14 e 15, tem, no período de tributação a que respeita, as consequências seguintes:
 
@@ -111,6 +111,8 @@ c) Presume-se que as operações foram realizadas com entidades residentes em te
 20 - As entidades a que se refere a alínea c) do n.º 1, que não exerçam em exclusivo a sua actividade nas zonas francas, devem organizar a contabilidade, de modo a permitir o apuramento dos resultados das operações realizadas no âmbito das zonas francas, para o que podem ser definidos procedimentos por portaria do Ministro das Finanças.
 
 21 - Para efeitos do disposto no n.º 1, não se consideram compreendidas no âmbito institucional da zona franca as actividades de intermediação na celebração de quaisquer contratos em que o alienante dos bens ou prestador dos serviços ou, bem assim, o adquirente ou utilizador dos mesmos, seja entidade residente no restante território português, fora das zonas francas, ou estabelecimento estável de não residente aqui situado, mesmo que os rendimentos auferidos pela entidade instalada na zona franca sejam pagos por não residentes em território português.
+
+> Alterado pelo/a Artigo 55.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
