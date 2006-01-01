@@ -2,82 +2,158 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1º](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2º](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
-[CAPÍTULO I ORGANIZAÇÃO E EFEITOS DOS CONTROLOS — Artigo 3º](capitulo-i-organizacao-e-efeitos-dos-controlos.md)
+## CAPÍTULO I
 
-[Artigo 4º](artigo-0004.md)
+### ORGANIZAÇÃO E EFEITOS DOS CONTROLOS
 
-[Artigo 5º](artigo-0005.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 6º](artigo-0006.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 7º](artigo-0007.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 8º](artigo-0008.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 9º](artigo-0009.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 10º](artigo-0010.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 11º](artigo-0011.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 12º](artigo-0012.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 13º](artigo-0013.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 14º](artigo-0014.md)
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 15º](artigo-0015.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 16º](artigo-0016.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 17º](artigo-0017.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 18º](artigo-0018.md)
+[Artigo 16.º](artigo-0016.md)
 
-[Artigo 19º](artigo-0019.md)
+[Artigo 17.º](artigo-0017.md)
 
-[Artigo 20º](artigo-0020.md)
+[Artigo 18.º](artigo-0018.md)
 
-[Artigo 21º](artigo-0021.md)
+[Artigo 19.º](artigo-0019.md)
 
-[CAPÍTULO II SALVAGUARDA — Artigo 22º](capitulo-ii-salvaguarda.md)
+[Artigo 20.º](artigo-0020.md)
 
-[CAPÍTULO III INSPECÇÃO E CONTROLOS — Artigo 23º](capitulo-iii-inspeccao-e-controlos.md)
+## CAPÍTULO II
 
-[Artigo 24º](artigo-0024.md)
+### SALVAGUARDA
 
-[Artigo 25º](artigo-0025.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Artigo 26º](artigo-0026.md)
+## CAPÍTULO III
 
-[Artigo 27º](artigo-0027.md)
+### INSPECÇÃO E CONTROLOS
 
-[CAPÍTULO IV DISPOSIÇÕES GERAIS — Artigo 28º](capitulo-iv-disposicoes-gerais.md)
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 29º](artigo-0029.md)
+[Artigo 25.º](artigo-0025.md)
 
-[Artigo 30º — Os anexos II e III podem ser completados de acordo com o procedimento previsto no artigo 29º](artigo-0030.md)
+[Artigo 26.º](artigo-0026.md)
 
-[Artigo 31º](artigo-0031.md)
+[Artigo 27.º](artigo-0027.md)
 
-[Artigo 32º](artigo-0032.md)
+## CAPÍTULO IV
 
-[Artigo 33º](artigo-0033.md)
+### DISPOSIÇÕES GERAIS
 
-[Artigo 34º](artigo-0034.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 35º](artigo-0035.md)
+[Artigo 29.º](artigo-0029.md)
 
-[Artigo 36º](artigo-0036.md)
+[Artigo 30.º](artigo-0030.md)
 
-[ANEXO I — TERRITÓRIOS VISADOS NO ARTIGO 1º](anexo-i/anexo.md)
+[Artigo 31.º](artigo-0031.md)
 
-[ANEXO II — CONDIÇÕES DE APROVAÇÃO DOS POSTOS DE INSPECÇÃO FRONTEIRIÇOS](anexo-ii/anexo.md)
+[Artigo 32.º](artigo-0032.md)
 
-[ANEXO III — CONTROLO FÍSICO DOS PRODUTOS](anexo-iii/anexo.md)
+[Artigo 33.º](artigo-0033.md)
 
-## ANEXO IV — >POSIÇÃO NUMA TABELA>
+[Artigo 34.º](artigo-0034.md)
+
+[Artigo 35.º](artigo-0035.md)
+
+[Artigo 36.º](artigo-0036.md)
+
+## ANEXO I
+
+[TERRITÓRIOS VISADOS NO ARTIGO 1.º](anexo-i/territorios-visados-no-artigo-1-o.md)
+
+## ANEXO II
+
+[CONDIÇÕES DE APROVAÇÃO DOS POSTOS DE INSPECÇÃO FRONTEIRIÇOS](anexo-ii/condicoes-de-aprovacao-dos-postos-de-inspeccao-fronteiricos.md)
+
+## ANEXO III
+
+[CONTROLO FÍSICO DOS PRODUTOS](anexo-iii/controlo-fisico-dos-produtos.md)
+
+## ANEXO IV
+
+[TABELA DE CORRESPONDÊNCIA](anexo-iv/tabela-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0001)) JO C 285 de 23.8.1997, p. 7.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0002)) JO C 85 de 17.3.1997, p. 76.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0003)) JO C 66 de 3.3.1997, p. 43.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0004)) JO L 373 de 31.12.1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 162 de 1.7.1996, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0025)) JO L 165 de 30.4.2004, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0005)) JO L 395 de 30.12.1989, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE (JO L 62 de 15.3.1993, p. 49).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0006)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0026)) JO L 273 de 10.10.2002, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0027)) JO L 18 de 23.1.2003, p. 11.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0028)) JO L 139 de 30.4.2004.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0007)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 82/97 do Parlamento Europeu e do Conselho (JO L 17 de 21.1.1997, p. 1).
+
+> ([^12^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0008)) JO L 243 de 25.8.1992, p. 27. Decisão com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0009)) JO L 62 de 15.3.1993, p. 49. Directiva com a última redacção que lhe foi dada pela Directiva 96/90/CE (JO L 13 de 16.1.1997, p. 24).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0010)) JO L 9 de 15.1.1993, p. 33. Decisão com a última redacção que lhe foi dada pela Decisão 96/32/CE (JO L 9 de 12.1.1996, p. 9).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0011)) JO L 331 de 17.11.1992, p. 16.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0013)) JO L 125 de 23.5.1996, p. 10.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0014)) JO L 268 de 14.9.1992, p. 35. Directiva com a última redacção que lhe foi dada pela Directiva 96/23/CE (JO L 125 de 23.5.1996, p. 10).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0015)) JO L 253 de 11.10.1993. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1427/97 (JO L 196 de 24.7.1997, p. 31).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0016)) JO L 243 de 11.10.1995. Decisão com a última redacção que lhe foi dada pela Decisão 97/34/CE (JO L 13 de 16.1.1997, p. 33).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0017)) JO L 125 de 23.5.1996, p. 3.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0018)) JO L 302 de 31.12.1972, p. 28. Directiva com a última redacção que lhe foi dada pela Directiva 96/91/CE (JO L 13 de 16.1.1997, p. 27).
+
+> ([^22^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0019)) JO L 363 de 27.12.1990, p. 51. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0020)) JO L 121 de 12.5.1994, p. 3.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0021)) JO L 268 de 24.9.1991, p. 15. Directiva com a última redacção que lhe foi dada pela Directiva 96/23/CE (JO L 125 de 23.5.1996, p. 10).
+
+> ([^25^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0022)) JO L 378 de 31.12.1982, p. 58. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0023)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pela Decisão 94/370/CE (JO L 168 de 2.7.1994, p. 31).
+
+> ([^27^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#src.E0024)) JO L 255 de 18.10.1968, p. 23.
