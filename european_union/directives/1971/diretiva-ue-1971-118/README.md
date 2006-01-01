@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1971-03-08 | Directiva 71/118/CEE do Conselho, de 15 de Fevereiro de 1971 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
