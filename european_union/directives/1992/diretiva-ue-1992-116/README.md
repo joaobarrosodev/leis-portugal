@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-03-15 | Directiva 92/116/CEE do Conselho, de 17 de Dezembro de 1992 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
