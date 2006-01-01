@@ -8,6 +8,12 @@
 
 4 - Os médicos podem renunciar ao regime de dedicação exclusiva com pré-aviso de seis meses.
 
-5 - Os médicos desta carreira consideram-se em disponibilidade permanente, o que implica a obrigatoriedade de apresentação ao serviço sempre que solicitado, sendo atribuído um suplemento correspondente a 25% da remuneração base mensal auferida pelo médico, de acordo com o seu regime de trabalho.
+5 - Os médicos desta carreira consideram-se em disponibilidade permanente, o que implica a obrigatoriedade de apresentação ao serviço sempre que solicitados, sendo-lhes atribuído um suplemento remuneratório correspondente às percentagens previstas no mapa III anexo ao Decreto-Lei n.º 19/99, de 27 de Janeiro, para o regime de dedicação exclusiva com o horário de quarenta e duas horas semanais.
 
-6 - Em função das condições e necessidades do regular e eficiente funcionamento dos serviços, poderão ser adoptadas modalidades de horários de trabalho previstas na lei geral aplicável à função pública, designadamente horários desfasados, de acordo com regras a aprovar mediante despacho do Ministro da Saúde.
+6 - (Revogado).
+
+7 - Em função das condições e necessidades do regular e eficiente funcionamento dos serviços, poderão ser adoptadas modalidades de horários de trabalho previstas na lei geral aplicável à função pública, designadamente horários desfasados, de acordo com regras a aprovar mediante despacho do Ministro da Saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 412/99 - Diário da República n.º 241/1999, Série I-A de 1999-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), em vigor a partir de 1990-11-01

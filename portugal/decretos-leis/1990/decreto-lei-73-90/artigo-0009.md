@@ -8,7 +8,7 @@ b) Dedicação exclusiva.
 
 2 - O trabalho em regime de tempo parcial poderá ser prestado nas situações e nos termos previstos na lei geral aplicável à função pública.
 
-3 - Ao regime de tempo completo e ao regime de dedicação exclusiva correspondem 35 horas de trabalho normal por semana, podendo os médicos das carreiras médicas hospitalar e de clínica geral em regime de dedicação exclusiva solicitar um horário de 42 horas de trabalho normal por semana.
+3 - Ao regime de tempo completo correspondem trinta e cinco horas de trabalho normal por semana e ao de dedicação exclusiva quarenta e duas horas de trabalho normal por semana, sendo este último apenas aplicável aos médicos das carreiras médicas de clínica geral e hospitalar.
 
 4 - O regime de dedicação exclusiva é incompatível com o desempenho de qualquer actividade profissional pública ou privada, incluindo o exercício de profissão liberal, sem prejuízo do disposto no Decreto-Lei n.º 312/84, de 26 de Setembro, ou o desempenho de funções docentes em escolas dependentes ou sob tutela do Ministério da Saúde, mediante autorização, nos termos da lei.
 
@@ -35,3 +35,5 @@ g) Actividades exercidas, quer no âmbito de contratos entre a instituição a q
 h) Ajudas de custo;
 
 i) Despesas de deslocação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 412/99 - Diário da República n.º 241/1999, Série I-A de 1999-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1999-667138), em vigor a partir de 1990-11-01
