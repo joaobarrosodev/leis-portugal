@@ -9,3 +9,5 @@ A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da
 > Alterado pelo/a [Declaração de Rectificação n.º 15/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2003-466830), em vigor a partir de 2003-12-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 242/2004 - Diário da República n.º 305/2004, Série I-A de 2004-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2004-350149), em vigor a partir de 2005-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 238/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2005-473501), em vigor a partir de 2006-01-01
