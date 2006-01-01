@@ -1,8 +1,8 @@
 ###### Artigo 14.º
 
-1. É revogada a alínea d) do artigo 3.º da Directiva 72/461/CEE ([^11^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0011)).
+1. É revogada a alínea d) do artigo 3.º da Directiva 72/461/CEE ([^11^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0011)).
 
-As decisões 92/183/CEE ([^12^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0012)) e 92/187/CEE ([^13^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0013)) da Comissão continuam a ser aplicáveis para efeitos da presente directiva, sem prejuízo de eventuais alterações a introduzir de acordo com o procedimento previsto no artigo 18.º
+As decisões 92/183/CEE ([^12^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0012)) e 92/187/CEE ([^13^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0013)) da Comissão continuam a ser aplicáveis para efeitos da presente directiva, sem prejuízo de eventuais alterações a introduzir de acordo com o procedimento previsto no artigo 18.º
 
 2. A Directiva 90/667/CEE é alterada do seguinte modo:
 
@@ -10,7 +10,7 @@ a) No artigo 13.º, é aditado o seguinte número:
 
 2.«2. A fim de assegurar o acompanhamento dos controlos previstos no n.º 1:
 
-a) Os produtos transformados obtidos a partir de matérias de baixo risco e as matérias de alto risco deverão satisfazer as exigências do capítulo 6 do anexo I da Directiva 92/118/CEE ([^14^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0014));
+a) Os produtos transformados obtidos a partir de matérias de baixo risco e as matérias de alto risco deverão satisfazer as exigências do capítulo 6 do anexo I da Directiva 92/118/CEE ([^14^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0014));
 
 b) As matérias de baixo risco, as matérias de alto risco tratadas num estabelecimento de outro Estado-membro designado nos termos da segunda frase do artigo 4.º e os produtos transformados a partir de matérias de alto risco ou de baixo risco deverão ser acompanhadas:
 

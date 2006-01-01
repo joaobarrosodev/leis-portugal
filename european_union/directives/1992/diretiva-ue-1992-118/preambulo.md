@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta as propostas da Comissão ([^1^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0001)),
+Tendo em conta as propostas da Comissão ([^1^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0001)),
 
-Tendo em conta os pareceres do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0002)),
+Tendo em conta os pareceres do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0002)),
 
-Tendo em conta os pareceres do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0003)),
+Tendo em conta os pareceres do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0003)),
 
 Considerando que os animais vivos e os produtos de origem animal estão incluídos na lista de produtos enumerados no anexo II do Tratado; que a colocação desses animais e produtos no mercado constitui uma fonte importante de rendimento da população agrícola;
 
@@ -34,7 +34,7 @@ Considerando que pareceu oportuno prever um processo de aprovação dos países 
 
 Considerando que o documento de acompanhamento dos produtos constitui o meio mais adequado de fornecer às autoridades competentes do local de destino a garantia de que determinada remessa cumpre as disposições da presente directiva; que convém manter o certificado sanitário ou de salubridade para controlar o destino de certos produtos importados;
 
-Considerando que as regras, princípios e medidas de salvaguarda estabelecidos pela Directiva 90/675/CEE do Conselho, de 10 de Dezembro de 1990, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#E0004)), devem-se aplicar ao caso presente;
+Considerando que as regras, princípios e medidas de salvaguarda estabelecidos pela Directiva 90/675/CEE do Conselho, de 10 de Dezembro de 1990, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#E0004)), devem-se aplicar ao caso presente;
 
 Considerando que, no contexto do comércio intracomunitário, as regras estabelecidas pela Directiva 89/662/CEE devem ser igualmente aplicáveis;
 

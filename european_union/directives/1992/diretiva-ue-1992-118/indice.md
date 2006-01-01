@@ -144,52 +144,52 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0001)) JO n.º C 327 de 30. 12. 1989, p. 29 e JO n.º C 84 de 2. 4. 1990, p. 102.
+> ([^1^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0001)) JO n.º C 327 de 30. 12. 1989, p. 29 e JO n.º C 84 de 2. 4. 1990, p. 102.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0002)) JO n.º C 113 de 7. 5. 1990, p. 205 e JO n.º C 149 de 18. 6. 1990, p. 259.
+> ([^2^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0002)) JO n.º C 113 de 7. 5. 1990, p. 205 e JO n.º C 149 de 18. 6. 1990, p. 259.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0003)) JO n.º C 124 de 21. 5. 1990, p. 15 e JO n.º C 182 de 23. 7. 1990, p. 250.
+> ([^3^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0003)) JO n.º C 124 de 21. 5. 1990, p. 15 e JO n.º C 182 de 23. 7. 1990, p. 250.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0004)) JO n.º L 373 de 31. 12. 1990, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0004)) JO n.º L 373 de 31. 12. 1990, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0005)) JO n.º L 395 de 30. 12. 1989, p. 13. Com a última redacção que lhe foi dada pela Directiva 91/496/CEE (JO n.º L 268 de 24. 9. 1991, p. 56).
+> ([^5^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0005)) JO n.º L 395 de 30. 12. 1989, p. 13. Com a última redacção que lhe foi dada pela Directiva 91/496/CEE (JO n.º L 268 de 24. 9. 1991, p. 56).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0006)) JO n.º L 378 de 31. 12. 1982, p. 58. Com a última redacção que lhe foi dada pela Decisão 90/134/CEE (JO n.º L 76 de 22. 3. 1990, p. 23).
+> ([^6^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0006)) JO n.º L 378 de 31. 12. 1982, p. 58. Com a última redacção que lhe foi dada pela Decisão 90/134/CEE (JO n.º L 76 de 22. 3. 1990, p. 23).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0007)) JO n.º L 373 de 31. 12. 1990, p. 26.
+> ([^7^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0007)) JO n.º L 373 de 31. 12. 1990, p. 26.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0008)) JO n.º L 26 de 31. 1. 1977, p. 85. Actualizada pela Directiva 92/5/CEE (JO n.º L 57 de 2. 3. 1992, p. 1) e com a última redacção que lhe foi dada pela Directiva 92/45/CEE (JO n.º L 268 de 14. 9. 1992, p. 35.
+> ([^8^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0008)) JO n.º L 26 de 31. 1. 1977, p. 85. Actualizada pela Directiva 92/5/CEE (JO n.º L 57 de 2. 3. 1992, p. 1) e com a última redacção que lhe foi dada pela Directiva 92/45/CEE (JO n.º L 268 de 14. 9. 1992, p. 35.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0009)) JO n.º L 268 de 14. 9. 1992, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0009)) JO n.º L 268 de 14. 9. 1992, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0010)) JO n.º L 268 de 24. 9. 1991, p. 56.
+> ([^10^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0010)) JO n.º L 268 de 24. 9. 1991, p. 56.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0011)) JO n.º L 302 de 31. 12. 1972, p. 24. Com a última redacção que lhe foi dada pela Directiva 91/687/CEE (JO n.º L 377 de 31. 12. 1991, p. 16).
+> ([^11^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0011)) JO n.º L 302 de 31. 12. 1972, p. 24. Com a última redacção que lhe foi dada pela Directiva 91/687/CEE (JO n.º L 377 de 31. 12. 1991, p. 16).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0012)) JO n.º L 84 de 31. 3. 1992, p. 33.
+> ([^12^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0012)) JO n.º L 84 de 31. 3. 1992, p. 33.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0013)) JO n.º L 87 de 2. 4. 1992, p. 20.
+> ([^13^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0013)) JO n.º L 87 de 2. 4. 1992, p. 20.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0014)) JO n.º L 62 de 15. 3. 1993, p. 49.»
+> ([^14^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0014)) JO n.º L 62 de 15. 3. 1993, p. 49.»
 
-> ([^15^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0015)) JO n.º L 255 de 18. 10. 1968, p. 23.
+> ([^15^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0015)) JO n.º L 255 de 18. 10. 1968, p. 23.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0016)) JO n.º 121 de 29. 7. 1964, p. 2012/64. Com a última redacção que lhe foi dada pela Directiva 91/497/CEE (JO n.º L 268 de 24. 9. 1991, p. 69).
+> ([^16^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0016)) JO n.º 121 de 29. 7. 1964, p. 2012/64. Com a última redacção que lhe foi dada pela Directiva 91/497/CEE (JO n.º L 268 de 24. 9. 1991, p. 69).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0019)) JO n.º L 47 de 21. 2. 1980, p. 4. Com a última redacção que lhe foi dada pela Directiva 91/687/CEE (JO n.º L 377 de 31. 12. 1991, p. 16).
+> ([^17^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0019)) JO n.º L 47 de 21. 2. 1980, p. 4. Com a última redacção que lhe foi dada pela Directiva 91/687/CEE (JO n.º L 377 de 31. 12. 1991, p. 16).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0020)) JO n.º L 302 de 31. 12. 1972, p. 28. Com a última redacção que lhe foi dada pela Directiva 91/688/CEE (JO n.º L 377 de 31. 12. 1991, p. 18).
+> ([^18^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0020)) JO n.º L 302 de 31. 12. 1972, p. 28. Com a última redacção que lhe foi dada pela Directiva 91/688/CEE (JO n.º L 377 de 31. 12. 1991, p. 18).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0021)) JO n.º L 302 de 31. 12. 1972, p. 24.
+> ([^19^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0021)) JO n.º L 302 de 31. 12. 1972, p. 24.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0022)) JO n.º L 268 de 24. 9. 1991, p. 35.
+> ([^20^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0022)) JO n.º L 268 de 24. 9. 1991, p. 35.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0023)) JO n.º L 268 de 24. 9. 1991, p. 41.
+> ([^21^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0023)) JO n.º L 268 de 24. 9. 1991, p. 41.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0024)) JO n.º L 302 de 31. 12. 1972, p. 28.
+> ([^22^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0024)) JO n.º L 302 de 31. 12. 1972, p. 28.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0025)) JO n.º L 26 de 31. 1. 1977, p. 85.
+> ([^23^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0025)) JO n.º L 26 de 31. 1. 1977, p. 85.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0027)) JO n.º L 268 de 24. 9. 1991, p. 35.
+> ([^24^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0027)) JO n.º L 268 de 24. 9. 1991, p. 35.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/96ba7adb-7340-40d9-ab8b-cb74ad1f2c26.0010.02/DOC_1#src.E0028)) JO n.º L 268 de 24. 9. 1991, p. 41.
+> ([^25^](http://publications.europa.eu/resource/cellar/180b0d41-c00a-4151-8271-fa28cdbc6b19.0018.03/DOC_1#src.E0028)) JO n.º L 268 de 24. 9. 1991, p. 41.
