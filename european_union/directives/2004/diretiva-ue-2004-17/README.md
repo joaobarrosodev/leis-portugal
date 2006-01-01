@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | Directiva 2004/17/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004 |
 | 2004-11-01 | REGULAMENTO (CE) N. o 1874/2004 |
 | 2005-10-21 | DIRECTIVA 2005/51/CE |
+| 2006-01-01 | REGULAMENTO (CE) N. o 2083/2005 |

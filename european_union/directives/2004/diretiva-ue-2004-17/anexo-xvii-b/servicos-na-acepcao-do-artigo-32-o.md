@@ -7,7 +7,7 @@
 | 19 | Serviços de transporte marítimo e fluvial | 72 | De 61000000-5 a 61530000-9 e de 633700003 a 63372000-7 |
 | 20 | Serviços de transporte de apoio e auxiliares | 74 | 62400000-6, 62440000-8, 62441000-5, 62450000-1, de 63000000-9 a 63600000-5 (excepto 63370000-3, 63371000-0, 633720007), 74322000-2 e 93610000-7 |
 | 21 | Serviços jurídicos | 861 | De 74110000-3 a 74114000-1 |
-| 22 | Serviços de colocação e de fornecimento de pessoal [(^1^)](http://publications.europa.eu/resource/cellar/0dc94a02-de47-4cc8-a6c4-295a87801d36.0010.03/DOC_1#E2039) | 872 | De 74500000-4 a 74540000-6 (excepto 74511000-4) e de 95000000-2 a 95140000-5 |
+| 22 | Serviços de colocação e de fornecimento de pessoal [(^1^)](http://publications.europa.eu/resource/cellar/404124f7-d3a5-447e-882b-10761d2e99f0.0017.03/DOC_1#E2039) | 872 | De 74500000-4 a 74540000-6 (excepto 74511000-4) e de 95000000-2 a 95140000-5 |
 | 23 | Serviços de investigação e de segurança, com excepção dos serviços de veículos blindados | 873 (excepto 87304) | 74511000-4 e de 85000000-9 a 85323000-9 (excepto 85321000-5 e 85322000-2) |
 | 24 | Serviços de educação e formação profissional | 92 | De 80100000-5 a 80430000-7 |
 | 25 | Serviços de saúde e de carácter social | 93 | 74511000-4 e de 85000000-9 a 85323000-9 (excepto 85321000-5 e 85322000-2) |
