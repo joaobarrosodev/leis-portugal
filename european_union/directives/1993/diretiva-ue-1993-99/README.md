@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-11-24 | Directiva 93/99/CEE do Conselho, de 29 de Outubro de 1993 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
