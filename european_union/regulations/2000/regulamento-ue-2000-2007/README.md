@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-23 | Regulamento (CE) n.o 2007/2000 do Conselho, de 18 de Setembro de 2000 |
+| 2006-01-01 | REGULAMENTO (CE) N. o 2563/2000 e mais 5 atos |
