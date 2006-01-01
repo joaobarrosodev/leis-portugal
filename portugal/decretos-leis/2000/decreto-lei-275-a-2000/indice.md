@@ -372,9 +372,13 @@
 
 [Artigo 147.º — Estatuto de disponibilidade](artigo-0147.md)
 
+[Artigo 147.º-A — Contingente em efectividade de serviço](artigo-0147-a.md)
+
 #### Secção II — Aposentação
 
 [Artigo 148.º — Passagem à situação de aposentação](artigo-0148.md)
+
+[Artigo 148.º-A — Passagem à situação de aposentação do pessoal da carreira de segurança](artigo-0148-a.md)
 
 [Artigo 149.º — Direitos e regalias dos funcionários aposentados](artigo-0149.md)
 
