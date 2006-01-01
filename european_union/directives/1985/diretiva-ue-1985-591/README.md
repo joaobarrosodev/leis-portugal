@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-12-31 | Directiva 85/591/CEE do Conselho, de 20 de Dezembro de 1985 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
