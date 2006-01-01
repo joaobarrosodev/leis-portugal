@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-07 | Regulamento (CE) n.° 2182/2002 da Comissão, de 6 de Dezembro de 2002 |
+| 2006-01-01 | REGULAMENTO (CE) N. o 480/2004 e mais 1 ato |

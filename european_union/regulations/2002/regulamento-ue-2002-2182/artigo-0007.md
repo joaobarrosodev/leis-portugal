@@ -14,8 +14,8 @@ e) Os contratantes devem velar por que os resultados dos seus projectos sejam di
 
 f) É concedida preferência a projectos respeitantes ao conjunto do território comunitário apresentados por organizações de saúde pública reconhecidas e/ou que beneficiem do apoio explícito das autoridades nacionais ou regionais no domínio da saúde.
 
-2. Com base nessa avaliação, a Comissão apresentará ao Comité Científico e Técnico referido no artigo 4.o uma lista de projectos a ter em consideração para financiamento. O comité emitirá um parecer sobre essa lista.
+2. Com base nessa avaliação, a Comissão apresentará ao Comité Científico e Técnico referido no artigo 4.º uma lista de projectos a ter em consideração para financiamento. O comité emitirá um parecer sobre essa lista.
 
-3. No quadro dos processos de concurso público, os projectos a realizar por iniciativa e por conta da Comissão, e a ter em consideração para financiamento, serão igualmente apresentados pela Comissão ao Comité Científico e Técnico referido no artigo 4.o O comité emitirá um parecer sobre esses projectos.
+3. No quadro dos processos de concurso público, os projectos a realizar por iniciativa e por conta da Comissão, e a ter em consideração para financiamento, serão igualmente apresentados pela Comissão ao Comité Científico e Técnico referido no artigo 4.º O comité emitirá um parecer sobre esses projectos.
 
-4. Em aplicação do n.o 4 do artigo 5.o da Decisão 646/96/CE do Parlamento Europeu e do Conselho(6), a Comissão comunicará ao comité previsto no artigo 5.o da referida decisão os projectos a ter em consideração para financiamento, acompanhados do parecer do Comité Científico e Técnico referido no artigo 4.o do presente regulamento.
+4. Em aplicação do n.º 4 do artigo 5.º da Decisão 646/96/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b01fe42f-c4ac-454b-82e5-540f4fef174c.0018.03/DOC_1#E0006)), a Comissão comunicará ao comité previsto no artigo 5.º da referida decisão os projectos a ter em consideração para financiamento, acompanhados do parecer do Comité Científico e Técnico referido no artigo 4.º do presente regulamento.
