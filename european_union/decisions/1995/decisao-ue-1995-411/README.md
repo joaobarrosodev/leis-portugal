@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-10-11 | eu:celex:31995D0411:por |
 | 1998-03-24 | leis-portugal (ato por identificar) |
+| 2006-01-01 | leis-portugal (ato por identificar) |
