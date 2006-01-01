@@ -10,6 +10,8 @@
 
 5 - Nos casos previstos nos números anteriores, quando a entrega não efectuada for superior a (euro) 50000, a pena é a de prisão de um a cinco anos e de multa de 240 a 1200 dias para as pessoas colectivas.
 
-6 - Se o valor da prestação a que se referem os números anteriores não exceder (euro) 1000, a responsabilidade criminal extingue-se pelo pagamento da prestação, juros respectivos e valor mínimo da coima aplicável pela falta de entrega da prestação no prazo legal, até 30 dias após a notificação para o efeito pela administração tributária.
+6 - Se o valor da prestação a que se referem os números anteriores não exceder (euro) 2000, a responsabilidade criminal extingue-se pelo pagamento da prestação, juros respectivos e valor mínimo da coima aplicável pela falta de entrega da prestação no prazo legal, até 30 dias após a notificação para o efeito pela administração tributária.
 
 7 - Para efeitos do disposto nos números anteriores, os valores a considerar são os que, nos termos da legislação aplicável, devam constar de cada declaração a apresentar à administração tributária.
+
+> Alterado pelo/a Artigo 60.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, Suplemento n.º 1, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01

@@ -38,4 +38,8 @@ p) Introduzir no consumo ou comercializar produtos com violação das regras de 
 
 4 - O montante da coima é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
 
+5 - O montante máximo da coima é agravado para o dobro nos casos previstos na alínea p) do n.º 2.
+
+> Alterado pelo/a Artigo 60.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, Suplemento n.º 1, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2004-01-01
+
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, Suplemento n.º 2, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01
