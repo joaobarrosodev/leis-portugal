@@ -18,11 +18,13 @@ Revalorizar as carreiras do grupo de pessoal oficial de justiça estabelecendo p
 
 Uniformizar a percentagem da chamada participação em custas para todas as categorias de funcionários, com o objectivo de pôr cobro às disparidades existentes, fruto de uma divisão já ultrapassada e, portanto, fictícia, das comarcas em grupos, de acordo com o movimento respectivo.
 
-Em todos o caso, a situação remuneratório foi alterada apenas no estritamente necessário, devendo o problema ser reequacionado depois de concluído o trabalho que tem vindo a ser desenvolvido pela Comissão para o Estudo do Sistema Retribuitivo da Função Pública;
+Em todo o caso, a situação remuneratório foi alterada apenas no estritamente necessário, devendo o problema ser reequacionado depois de concluído o trabalho que tem vindo a ser desenvolvido pela Comissão para o Estudo do Sistema Retribuitivo da Função Pública;
+
+> Retificado pelo/a [Declaração](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-219505), publicado em 1988-03-31.
 
 Obter uma maior eficácia e celeridade no preenchimento das vagas existentes nos quadros;
 
-Responder às aspirações dos oficiais de justiça criando um centro de formação permanente e aprovando novas normas sobre a apreciação do respectivo serviço e mérito que possibilitam também a recolha dos elementos indispensáveis ao conhecimento do estado, necessidades e deficiências dos serviços;
+Responder às aspirações dos oficiais de justiça criando um centro de formação permanente e aprovando novas normas sobre a apreciação do respectivo serviço e mérito que possibilitem também a recolha dos elementos indispensáveis ao conhecimento do estado, necessidades e deficiências dos serviços;
 
 Transferir para as secretarias judiciais competências anteriormente exercidas pelos magistrados, por forma a libertar estes de tarefas que não impliquem qualquer apreciação jurisdicional.
 
