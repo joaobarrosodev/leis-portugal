@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-12-22 | Regulamento (CE) n. o 2073/2005 da Comissão de 15 de Novembro de 2005 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
