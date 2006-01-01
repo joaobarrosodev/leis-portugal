@@ -27,3 +27,5 @@ d) Efectuar a certificação de vinhos de mesa e de outros produtos vínicos at�
 5 - Junto de cada Divisão de Fiscalização Vitivinícola I, II e III funciona um núcleo de apoio administrativo, coordenado por um funcionário da carreira administrativa, ao qual compete proceder à recepção, classificação, expedição, arquivo e expediente relativos às respectivas atribuições.
 
 6 - As divisões de fiscalização vitivinícola poderão ser organizadas em núcleos a definir pelo presidente do IVV.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 237/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2005-473500), em vigor a partir de 2006-01-01

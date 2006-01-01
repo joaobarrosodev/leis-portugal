@@ -21,3 +21,5 @@ g) Promover e realizar acções de formação e de sensibilização nos domínio
 3 - Integram o Laboratório Vitivinícola a Câmara de Provadores e as unidades de análise química localizadas em Lisboa, Mealhada e Vila Nova de Gaia.
 
 4 - A Câmara de Provadores e as unidades de análise química localizadas em Lisboa, Mealhada e Vila Nova de Gaia são coordenadas por técnicos designados para o efeito pelo presidente.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 237/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2005-473500), em vigor a partir de 2006-01-01
