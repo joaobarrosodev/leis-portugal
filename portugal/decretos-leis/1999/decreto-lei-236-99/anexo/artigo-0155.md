@@ -16,6 +16,8 @@ c) A requerimento do próprio, mediante despacho favorável do CEM do ramo.
 
 5 - O militar na reserva pode ser nomeado para frequentar cursos ou estágios de actualização.
 
-6 - Os efectivos e as condições em que os militares na situação de reserva podem prestar serviço efectivo são definidos em portaria do MDN, sob proposta do CCEM.
+6 - Os efectivos e as condições em que estes prestam serviço são definidos anualmente por portaria do Ministro da Defesa Nacional, sob proposta do CCEM, tendo em conta as necessidades de exercício de funções descritas no n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 166/2005 - Diário da República n.º 184/2005, Série I-A de 2005-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2005-147857), em vigor a partir de 2006-01-01.
 
 > Alterado pelo/a [Decreto-Lei n.º 197-A/2003 - Diário da República n.º 200/2003, 2º Suplemento, Série I-A de 2003-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-a-2003-426744)
