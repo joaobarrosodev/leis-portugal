@@ -1,7 +1,5 @@
 ###### Artigo 46.º — Desistências
 
-1 - Os oficiais de justiça que desistam do provimento num lugar para o qual foram nomeados ficam impedidos de ser deslocados, a qualquer título, antes de decorrido um ano após o deferimento do pedido de desistência.
+Os oficiais de justiça que sejam autorizados a desistir de provimento em lugar para o qual foram nomeados passam à situação de disponibilidade, não gozando, contudo, da preferência consagrada no n.º 4 do artigo 71.º
 
-2 - Os candidatos que desistam da primeira nomeação para lugares de ingresso no quadro de oficiais de justiça não podem ser nomeados para tais lugares antes de decorrido um ano após o deferimento do pedido de desistência.
-
-3 - Sem prejuízo do disposto no n.º 1, os oficiais de justiça cujo pedido de desistência obtenha deferimento passam à situação de supranumerários no quadro de pessoal das secretarias onde estavam colocados e são nele integrados logo que ocorra vaga em lugar da respectiva categoria.
+> Alterado pelo/a [Decreto-Lei n.º 150/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/150-1997-367398), publicado em 1997-06-16.
