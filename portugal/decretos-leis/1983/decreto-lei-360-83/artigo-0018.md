@@ -1,3 +1,5 @@
-###### Artigo 18.º — (Tempo acrescido)
+###### Artigo 18.º — Tempo acrescido
 
-A contagem do tempo de serviço para efeitos de aposentarão será acrescida de uma bonificação de 25% cobre o tempo prestado na categoria de portageiro e de 10% sobre o tempo prestado na categoria de fiscal de portagem.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 229/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), publicado em 2005-12-29.

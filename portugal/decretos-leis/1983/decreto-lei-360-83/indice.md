@@ -48,7 +48,7 @@
 
 #### SECÇÃO IV — Contagem de tempo
 
-[Artigo 18.º — (Tempo acrescido)](artigo-0018.md)
+[Artigo 18.º — Tempo acrescido](artigo-0018.md)
 
 [Artigo 19.º — (Remunerações acessórias)](artigo-0019.md)
 
