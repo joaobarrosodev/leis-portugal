@@ -6,7 +6,7 @@ a) EET: todas as encefalopatias espongiformes transmissíveis, com excepção da
 
 b) Introdução no mercado: qualquer operação cujo objectivo seja fornecer a terceiros, na Comunidade, animais vivos ou produtos de origem animal abrangidos pelo presente regulamento para efeitos de venda ou de qualquer outra forma de transferência para terceiros, a título gratuito ou oneroso, ou de armazenagem com vista ao fornecimento a terceiros;
 
-c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE ([^5^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0005)) ou 90/425/CEE ([^6^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0006)), ou que contenha tal produto derivado;
+c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE ([^5^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0005)) ou 90/425/CEE ([^6^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0006)), ou que contenha tal produto derivado;
 
 d) Produtos de base: matérias-primas e quaisquer outros produtos de origem animal a partir dos quais, ou através dos quais, são produzidos os produtos referidos no n.º 2, alíneas a) e b), do artigo 1.º;
 
@@ -30,4 +30,4 @@ m) Testes alternativos: os testes referidos no n.º 2 do artigo 8.º, utilizados
 
 2. As definições específicas previstas no anexo I são igualmente aplicáveis.
 
-3. Quando os termos do presente regulamento não se encontrem definidos no n.º 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.º 1760/2000 ([^7^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0007)) e das Directivas 64/432/CEE ([^8^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0008)), 89/662/CEE, 90/425/CEE e 91/68/CEE ([^9^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0009)) ou elaboradas nos termos destas.
+3. Quando os termos do presente regulamento não se encontrem definidos no n.º 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.º 1760/2000 ([^7^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0007)) e das Directivas 64/432/CEE ([^8^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0008)), 89/662/CEE, 90/425/CEE e 91/68/CEE ([^9^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0009)) ou elaboradas nos termos destas.

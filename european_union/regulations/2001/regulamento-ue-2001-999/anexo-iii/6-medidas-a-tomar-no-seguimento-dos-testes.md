@@ -4,7 +4,7 @@
 
 6.2. Os Estados-Membros podem derrogar ao disposto no ponto 6.1 se existir um sistema oficial no matadouro que garanta que nenhuma parte dos animais examinados que apresentem a marca de salubridade sai do matadouro sem que tenha sido obtido um resultado negativo no teste rápido.
 
-6.3. Todas as partes do corpo de um animal testado para detectar a presença de EEB, incluindo a pele, devem ser mantidas sob controlo oficial até se obter um resultado negativo no teste rápido, excepto se forem eliminadas em conformidade com o n.º 2, alíneas a) e b), do artigo 4.º do Regulamento (CE) n.º 1774/2002 ([^20^](http://publications.europa.eu/resource/cellar/c5bcd8ae-abf8-465a-9cab-eca6bdce61bd.0010.03/DOC_1#E0020)) do Parlamento Europeu e do Conselho.
+6.3. Todas as partes do corpo de um animal testado para detectar a presença de EEB, incluindo a pele, devem ser mantidas sob controlo oficial até se obter um resultado negativo no teste rápido, excepto se forem eliminadas em conformidade com o n.º 2, alíneas a) e b), do artigo 4.º do Regulamento (CE) n.º 1774/2002 ([^20^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0020)) do Parlamento Europeu e do Conselho.
 
 6.4. Todas as partes do corpo de um animal com resultados positivos ao teste rápido, incluindo a pele, serão eliminadas em conformidade com o n.º 2, alíneas a) e b), do artigo 4.º do Regulamento (CE) n.º 1774/2002, com excepção do material a conservar para os registos, nos termos da parte III do capítulo B.
 
