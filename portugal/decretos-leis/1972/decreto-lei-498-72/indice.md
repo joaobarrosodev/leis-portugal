@@ -126,7 +126,7 @@
 
 [Artigo 55.º — (Pensão equiparada à extraordinária)](estatuto-da-aposentacao/artigo-0055.md)
 
-[Artigo 56.º — (Não redução da pensão)](estatuto-da-aposentacao/artigo-0056.md)
+[Artigo 56.º — Redução da pensão](estatuto-da-aposentacao/artigo-0056.md)
 
 [Artigo 57.º — (Deduções na pensão)](estatuto-da-aposentacao/artigo-0057.md)
 
