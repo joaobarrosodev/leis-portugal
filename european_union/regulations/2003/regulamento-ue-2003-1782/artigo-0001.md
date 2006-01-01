@@ -6,4 +6,4 @@ O presente regulamento estabelece:
 
 — um apoio ao rendimento dos agricultores (a seguir designado por «regime de pagamento único»),
 
-— regimes de apoio aos agricultores que produzem lúpulo.
+— regimes de apoio aos agricultores que produzem trigo duro, proteaginosas, arroz, frutos de casca rija, culturas energéticas, batata para fécula, leite, sementes, culturas arvenses, carne de ovino e de caprino, carne de bovino, leguminosas para grão, algodão, tabaco, lúpulo e aos olivicultores.

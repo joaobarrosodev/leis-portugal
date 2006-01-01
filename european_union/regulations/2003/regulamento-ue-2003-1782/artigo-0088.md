@@ -4,6 +4,6 @@
 
 Entende-se por «culturas energéticas» as culturas destinadas essencialmente à produção dos seguintes produtos energéticos:
 
-— produtos considerados biocombustíveis indicados no n.º 2 do artigo 2.º da Directiva 2003/30/CE do Parlamento Europeu e do Conselho, de 8 de Maio de 2003, relativa à promoção da utilização de biocombustíveis ou de outros combustíveis renováveis nos transportes ([^31^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0033)),
+— produtos considerados biocombustíveis indicados no n.º 2 do artigo 2.º da Directiva 2003/30/CE do Parlamento Europeu e do Conselho, de 8 de Maio de 2003, relativa à promoção da utilização de biocombustíveis ou de outros combustíveis renováveis nos transportes ([^32^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0033)),
 
 — energia eléctrica e térmica produzida a partir da biomassa.

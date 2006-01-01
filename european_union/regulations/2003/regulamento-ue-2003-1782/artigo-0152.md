@@ -8,4 +8,6 @@ b) Artigos 3.º a 25.º do Regulamento (CE) n.º 1254/1999;
 
 c) Artigos 3.º a 11.º do Regulamento (CE) n.º 2529/2001;
 
-e) Artigos 12.º e 13.º do Regulamento (CEE) n.º 1696/71 ([^57^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0031)). Essas disposições continuam, no entanto, a ser aplicáveis aos pedidos de pagamentos directos para a colheita de 2004 e a colheita de 2005 caso um Estado-Membro decida aplicar o regime de pagamento único depois do período transitório em relação ao lúpulo a que se refere o terceiro parágrafo do n.º 1 do artigo 71.º do presente regulamento.
+d) Títulos I e II do Regulamento (CEE) n.º 2075/92. Estas disposições continuam, no entanto, a ser aplicáveis aos pedidos de pagamentos directos em relação à colheita de 2005;
+
+e) Artigos 12.º e 13.º do Regulamento (CEE) n.º 1696/71 ([^60^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0031)). Essas disposições continuam, no entanto, a ser aplicáveis aos pedidos de pagamentos directos para a colheita de 2004 e a colheita de 2005 caso um Estado-Membro decida aplicar o regime de pagamento único depois do período transitório em relação ao lúpulo a que se refere o terceiro parágrafo do n.º 1 do artigo 71.º do presente regulamento.

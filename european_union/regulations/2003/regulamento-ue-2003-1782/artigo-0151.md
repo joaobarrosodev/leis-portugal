@@ -6,7 +6,7 @@ O Regulamento (CE) n.º 1673/2000 é alterado do seguinte modo:
 
 a) A alínea a) do n.º2 passa a ter a seguinte redacção:
 
-«a) “Agricultor”, o agricultor tal como definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^56^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0069))»;
+«a) “Agricultor”, o agricultor tal como definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^59^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0069))»;
 
 b) No n.º 3, os termos «Regulamento (CE) n.º 1251/1999» são substituídos por «artigo 52.º do Regulamento (CE) n.º 1782/2003».
 

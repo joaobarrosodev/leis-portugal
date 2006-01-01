@@ -8,11 +8,11 @@ Contudo, no caso previsto no n.º 2 do artigo 37.º, o número total de direitos
 
 2. O número de hectares referido no n.º 1 inclui, além disso:
 
-a) Em relação à fécula de batata, às forragens secas e às sementes enumeradas no Anexo VII, o número de hectares cuja produção tenha beneficiado de ajuda no período de referência, calculado nos termos dos pontos B, D e F do Anexo VII;
+a) Em relação às ajudas à fécula de batata, às forragens secas, às sementes, aos olivais e ao tabaco enumeradas no anexo VII, o número de hectares cuja produção tenha beneficiado de ajudas no período de referência, calculado nos termos dos pontos B, D, F, H e I do anexo VII;
 
 b) A totalidade da superfície forrageira durante o período de referência.
 
-3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0025)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
+3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0025)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
 
 — os edifícios, os bosques, os lagos e os caminhos;
 

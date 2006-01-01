@@ -16,4 +16,8 @@ e) O Capítulo 9 do Título IV é aplicável a partir da campanha de comercializ
 
 f) Os artigos 151.º e 152.º são aplicáveis a partir de 1 de Janeiro de 2005, com excepção da alínea a) do artigo 152.º, que é aplicável a partir da campanha de comercialização de 2005/2006.
 
+g) O capítulo 10A do título IV é aplicável a partir de 1 de Janeiro de 2006 ao algodão cultivado desde essa data.
+
+h) O capítulo 10B do título IV é aplicável a partir da campanha de comercialização de 2005/2006.
+
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.

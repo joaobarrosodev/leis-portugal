@@ -8,6 +8,8 @@
 
 4. É revogado o Regulamento (CE) n.º 1259/1999 com efeitos a 1 de Maio de 2004. No entanto, os artigos 2.º-A e 11.º do Regulamento (CE) n.º 1259/1999, bem como, para efeitos de aplicação desses artigos, o Anexo do referido regulamento, continuam a ser aplicáveis até 31 de Dezembro de 2005. Além disso, os artigos 3.º, 4.º e 5.º, bem como, para efeitos de aplicação desses artigos, o Anexo do mesmo regulamento, continuam a ser aplicáveis até 31 de Dezembro de 2004.
 
+4a. É revogado o Regulamento (CE) n.º 1051/2001 ([^61^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0133)). Este regulamento continua, no entanto, a ser aplicável em relação à campanha de comercialização de 2005/2006.
+
 4b. É revogado o Regulamento (CE) n.º 1098/98. Este regulamento continua, no entanto, a ser aplicável até 31 de Dezembro de 2005 caso um Estado-Membro decida aplicar o regime de pagamento único depois do período transitório em relação ao lúpulo a que se refere o terceiro parágrafo do n.º 1 do artigo 71º
 
 5. As referências aos regulamentos revogados entendem-se como referências ao presente regulamento.

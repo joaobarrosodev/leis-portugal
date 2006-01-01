@@ -12,7 +12,7 @@ d) Pagamentos complementares previstos no artigo 14.º do Regulamento (CE) n.º 
 
 e) Ajudas previstas, a título do regime aplicável aos ovinos e caprinos:
 
-— no artigo 5.º do Regulamento (CE) n.º 2467/98 e no artigo 1.º do Regulamento (CEE) n.º 1323/90 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/2b580390-78c4-4ffd-b8e7-009d2b53be58.0010.03/DOC_1#E0026)), para os anos civis de 2000 e 2001,
+— no artigo 5.º do Regulamento (CE) n.º 2467/98 e no artigo 1.º do Regulamento (CEE) n.º 1323/90 do Conselho ([^27^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0026)), para os anos civis de 2000 e 2001,
 
 — nos artigos 4.º e 5.º e no n.º 1, bem como nos primeiro, segundo e quarto travessões do n.º 2, do artigo 11.º do Regulamento (CE) n.º 2529/2001, para o ano civil de 2002.
 

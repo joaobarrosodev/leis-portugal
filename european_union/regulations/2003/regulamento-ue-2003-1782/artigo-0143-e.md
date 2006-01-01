@@ -1,0 +1,3 @@
+###### Artigo 143.ºE — Transferência financeira para a reestruturação nas regiões produtoras de tabaco
+
+A partir do exercício orçamental de 2011, ficará disponível um montante de 484 milhões de euros que representam 50 % da média do montante total da ajuda nos três anos de 2000, 2001 e 2002 ao tabaco subsidiado, a título de apoio comunitário suplementar às medidas a favor das regiões produtoras de tabaco no âmbito da programação de desenvolvimento rural financiada pela secção Garantia do FEOGA em conformidade com o Regulamento (CE) n.º 1257/1999, para os Estados-Membros cujos produtores de tabaco receberam ajuda nos termos do Regulamento (CEE) n.º 2075/92 durante os anos de 2000, 2001 e 2002.
