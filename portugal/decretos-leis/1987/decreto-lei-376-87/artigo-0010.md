@@ -4,7 +4,7 @@
 
 a) Efectuar o registo dos requerimentos dirigidos à presidência e dos despachos preferidos pelo presidente;
 
-b) Elaborar os termos de posse;
+b) Elaborar os termos de aceitação e posse;
 
 c) Organizar a biblioteca;
 
@@ -42,16 +42,14 @@ f) Desempenhar quaisquer outras funções conferidas por lei.
 
 3 - Compete aos serviços do Ministério Público da Secretaria do Supremo Tribunal de Justiça:
 
-a) Elaborar os termos de posse dos magistrados do Ministério Público e dos funcionários dos respectivos serviços;
+a) Movimentar os processos e efectuar o respectivo registo e expediente;
 
-b) Organizar o arquivo e respectivos índices;
+b) Coadjuvar o procurador-geral-adjunto e os procuradores da República na movimentação dos processos a cargo das secções, designadamente no controle de prazos e elaboração de pareceres, alegações e contra-alegações;
 
-c) Movimentar os processos e efectuar o respectivo registo e expediente;
+c) Preparar, tratar e organizar os elementos e dados necessários à elaboração do relatório anual;
 
-d) Coadjuvar o procurador-geral-adjunto e os procuradores da República na movimentação dos processos a cargo das secções, designadamente no controle de prazos e elaboração de pareceres, alegações e contra-alegações;
+d) Passar certidões, cópias e extractos;
 
-e) Preparar, tratar e organizar os elementos e dados necessários à elaboração do relatório anual;
+e) Desempenhar quaisquer outras funções conferidas por lei.
 
-f) Passar certidões, cópias e extractos;
-
-g) Desempenhar quaisquer outras funções conferidas por lei.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

@@ -1,7 +1,5 @@
 ###### Artigo 42.º — Recusa de visto
 
-1 - A recusa do visto pelo Tribunal de Contas relativamente a despachos de nomeação por promoção, transferência ou transição, proferidos no âmbito dos movimentos de oficiais de justiça, não afecta a validade dos restantes e determina a passagem do interessado à situação de supranumerário.
+(Revogado.)
 
-2 - Após o conhecimento oficial da recusa do visto referido no número anterior, os oficiais de justiça por ela abrangidos regressam no prazo máximo de 30 dias ao exercício de funções na secretaria onde anteriormente estavam colocados.
-
-3 - O prazo referido no número anterior é fixado pela Direcção-Geral dos Serviços Judiciários, tendo em conta a localização geográfica da secretaria.
+> Revogado pelo/a Artigo 71.º-A do/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

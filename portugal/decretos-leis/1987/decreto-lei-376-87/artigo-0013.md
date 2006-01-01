@@ -1,7 +1,7 @@
 ###### Artigo 13.º — Secretarias-gerais
 
-1 - Onde a natureza e o volume de serviço o exigirem haverá secretarias judiciais com funções de centralização administrativa, designadas por secretarias-gerais.
+1 - Onde a natureza e o volume de serviço o exijam, haverá secretarias judiciais com funções de centralização administrativa, designadas por secretarias-gerais, abrangendo um ou mais tribunais ou um ou mais serviços do Ministério Público.
 
-2 - As secretarias-gerais compreendem uma secção de expediente geral e uma secção de informações e arquivo.
+2 - As secretarias-gerais compreendem uma secção de expediente geral, uma secção de informações e arquivo e, quando exista, a secção central de serviço externo.
 
-3 - Nas comarcas de Lisboa e Porto há uma secretaria-geral que abrange todos os tribunais com excepção dos tribunais do trabalho, que dispõem de uma secretaria-geral própria.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

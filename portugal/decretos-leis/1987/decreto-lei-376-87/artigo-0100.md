@@ -6,4 +6,6 @@
 
 3 - Não pode haver candidatos por mais de uma lista.
 
-4 - Na falta de candidaturas, os vogais a que se refere a alínea d) do artigo 96.º são designados pelo director-geral dos Serviços Judiciários, devendo convocar-se novas eleições decorridos dois anos sobre esta designação.
+4 - Na falta de candidaturas, serão designadas novas eleições, a realizar no prazo de seis meses, mantendo-se em funções os vogais anteriormente eleitos.
+
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

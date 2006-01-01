@@ -1,19 +1,15 @@
 ###### Artigo 58.º — Processo de admissão
 
-1 - A abertura do processo de admissão é anunciada por aviso a publicar pela Direcção-Geral dos Serviços Judiciários no Diário da República, 2.ª série, do qual constem, designadamente, a indicação do programa geral das provas de aptidão e a data e o local da sua realização.
+1 - O processo de admissão inicia-se com a publicação de aviso na 2.ª série do Diário da República, do qual devem constar, designadamente, a forma e o prazo para apresentação de candidaturas e a especificação dos métodos de selecção a utilizar.
 
-2 - Os candidatos devem requerer a sua admissão às provas nos quinze dias seguintes à publicação do aviso, dirigindo o requerimento ao director-geral dos Serviços Judiciários.
+2 - A aprovação no processo de selecção é válida pelo prazo de quatro anos contados desde a data da publicação da lista dos candidatos aprovados, não podendo tais candidatos submeter-se nesse período a novo processo de admissão.
 
-3 - Entre a data da publicação do aviso a que se refere o n.º 1 e a da realização das provas mediará um espaço de tempo não inferior a 30 dias.
+3 - A lista dos candidatos aprovados ou o aviso de abertura de novo estágio, conforme os casos, são publicados na 2.ª série do Diário da República e conterão a indicação da data do início do estágio, do seu programa e do número de estagiários a colocar em cada secretaria judicial.
 
-4 - A validade das provas de aptidão é de dois anos, contados desde a data da publicação das provas.
+4 - No prazo de 10 dias a contar da publicação da lista ou do aviso a que se refere o número anterior, os candidatos aprovados indicam as secretarias judiciais onde pretendem efectuar o estágio, por ordem de preferência e em linhas separadas.
 
-5 - A lista dos candidatos declarados aptos ou o aviso de abertura de novo estágio, conforme os casos, são publicados no Diário da República, 2.ª série, e conterão a indicação da data do início do estágio, do seu programa e do número de estagiários a colocar em cada secretaria judicial, o qual não pode exceder o de escrivães de direito que nela prestam serviço.
+5 - Os candidatos são colocados por despacho do director-geral dos Serviços Judiciários, de acordo com a graduação na lista classificativa, preferindo, em caso de igualdade, os mais velhos.
 
-6 - No prazo de dez dias a contar da publicação da lista ou do aviso a que se refere o número anterior, os candidatos declarados aptos indicam, por ordem de preferência e em linhas separadas, as secretarias judiciais onde pretendem efectuar o estágio.
+6 - As colocações são publicadas na 2.ª série do Diário da República e afixadas nos tribunais cujas secretarias foram designadas para a realização do estágio.
 
-7 - Os candidatos são colocados, por despacho do director-geral dos Serviços Judiciários, de acordo com a graduação na lista classificativa, preferindo, em caso de igualdade, os mais velhos.
-
-8 - As colocações são publicadas no Diário da República, 2.ª série, e afixadas nos tribunais cujas secretarias foram designadas para a realização do estágio.
-
-9 - As provas de aptidão dos candidatos residentes nas regiões autónomas são realizadas nas sedes dos círculos judiciais do Funchal e de Ponta Delgada, devendo os avisos, listas e colocações a que se referem os números anteriores ser publicados no Diário da República, 2.ª série.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

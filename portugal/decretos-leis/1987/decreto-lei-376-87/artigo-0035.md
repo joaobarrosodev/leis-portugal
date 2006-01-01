@@ -1,8 +1,8 @@
 ###### Artigo 35.º — Pessoal auxiliar
 
-1 - Nas secretarias judiciais e nos serviços do Ministério Público podem ser criados lugares das carreiras e categorias não insertas em carreiras do grupo auxiliar, designadamente:
+Nas secretarias judiciais e nos serviços do Ministério Público podem ser criados lugares das carreiras e categorias insertas em carreiras do grupo auxiliar, designadamente:
 
-a) Oficial-porteiro;
+a) Oficial porteiro;
 
 b) Auxiliar de segurança;
 
@@ -14,4 +14,4 @@ e) Telefonista;
 
 f) Auxiliar administrativo.
 
-2 - As carreiras mencionadas no número anterior integram as categorias previstas no regime geral de carreiras da função pública.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

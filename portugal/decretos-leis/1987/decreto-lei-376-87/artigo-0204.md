@@ -1,3 +1,5 @@
 ###### Artigo 204.º — Inscrição na Câmara dos Solicitadores
 
-Os secretários judiciais, os secretários técnicos, os escrivães de direito e os técnicos de justiça principais têm direito à inscrição na Câmara dos Solicitadores, independentemente de quaisquer requisitos, desde que possuam classificação não inferior a Bom.
+(Revogado.)
+
+> Revogado pelo/a Artigo 71.º-A do/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

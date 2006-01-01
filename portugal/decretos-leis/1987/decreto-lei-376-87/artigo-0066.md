@@ -1,5 +1,5 @@
-###### Artigo 66.º — Abertura de vaga e provimento interino
+###### Artigo 66.º — Abertura de vaga
 
-1 - Em caso de provimento de funcionário em comissão de serviço, o director-geral dos Serviços Judiciários, ponderada a conveniência dos serviços, pode declarar vagos os lugares de origem.
+Em caso de requisição para departamento estranho ao Ministério da Justiça para a qual o funcionário tenha dado a sua anuência ou de provimento de funcionário em comissão de serviço, o director-geral dos Serviços Judiciários, ponderada a conveniência dos serviços, pode declarar vago o lugar de origem.
 
-2 - Pode ser provido interinamente o lugar de origem de funcionários em comissão de serviço, na situação de requisição e, em geral, em quaisquer situações que não determinem a abertura de vaga.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

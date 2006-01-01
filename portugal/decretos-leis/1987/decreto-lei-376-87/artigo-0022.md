@@ -4,8 +4,4 @@
 
 2 - Nas comarcas onde existam secretarias-gerais o arquivo centraliza-se nas mesmas.
 
-Artigo 23.ºInutilização ou microfilmagem
-
-1 - Ponderadas a sua antiguidade e espécies e atenta a falta de espaço nos arquivos, pode o Ministro da Justiça, em condições a definir por portaria, determinar a inutilização ou microfilmagem dos processos e inquéritos findos, bem como dos demais livros e papéis.
-
-2 - Mantém-se em vigor a [Portaria n.º 660/84](https://diariodarepublica.pt/dr/detalhe/portaria/660-1984-373628), de 31 de Agosto.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

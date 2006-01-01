@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Pessoal operário
 
-1 - Nas secretarias judiciais podem ser criados lugares da carreira de operário qualificado, designadamente:
+Nas secretarias judiciais podem ser criados lugares das carreiras de operário qualificado e semiqualificado, designadamente:
 
 a) Canalizador;
 
@@ -8,6 +8,8 @@ b) Electricista;
 
 c) Carpinteiro;
 
-d) Serralheiro.
+d) Serralheiro;
 
-2 - A carreira mencionada no número anterior integra as categorias previstas no regime geral de carreiras da função pública.
+e) Jardineiro.
+
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

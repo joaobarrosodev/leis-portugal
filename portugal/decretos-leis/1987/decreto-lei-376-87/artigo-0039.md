@@ -1,23 +1,11 @@
 ###### Artigo 39.º — Movimentos dos oficiais de justiça
 
-1 - A Direcção-Geral dos Serviços Judiciários realiza movimentos dos oficiais de justiça para provimento dos lugares vagos e a vagar.
+1 - A Direcção-Geral dos Serviços Judiciários realiza movimentos dos oficiais de justiça para preenchimento dos lugares vagos e a vagar.
 
-2 - O provimento em lugares do quadro da secretaria de qualquer tribunal ou serviço do Ministério Público é efectuado mediante requerimento dirigido ao director-geral dos Serviços Judiciários.
+2 - Os movimentos dos oficiais de justiça podem ser ordinários ou extraordinários.
 
-3 - O provimento em lugares de diversas categorias depende de apresentação de requerimento para cada uma delas.
+3 - São ordinários os movimentos dos oficiais de justiça que se realizam nos meses de Fevereiro, Junho e Novembro.
 
-4 - O requerimento obedece às seguintes formalidades:
+4 - São extraordinários os movimentos dos oficiais de justiça que a Direcção-Geral dos Serviços Judiciários realiza para além daqueles a que se refere o número anterior.
 
-a) Graduação dos diferentes lugares em linhas separadas e por ordem de preferência de provimento;
-
-b) Indicação do título, efectivo ou interino, do provimento pretendido;
-
-c) Menção da categoria preferida, na hipótese de apresentação de requerimentos para categorias diferentes.
-
-5 - Não são considerados os requerimentos dos interessados que à data da sua entrada na Direcção-Geral dos Serviços Judiciários não reúnam os requisitos de admissão para os lugares pretendidos.
-
-6 - Em cada movimento são considerados os requerimentos que tenham dado entrada na Direcção-Geral dos Serviços Judiciários até ao dia 20 do mês anterior.
-
-7 - Os requerimentos caducam com a apresentação de novo requerimento para idêntica categoria ou com a nomeação para um dos lugares pretendidos.
-
-8 - Os requerimentos referentes ao primeiro movimento de oficiais de justiça para o preenchimento de lugares dos quadros dos serviços do Ministério Público não estão sujeitos ao prazo previsto no n.º 6.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

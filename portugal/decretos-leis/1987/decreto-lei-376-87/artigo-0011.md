@@ -2,7 +2,7 @@
 
 1 - Compete à Repartição Administrativa da secretarias das relações:
 
-a) Elaborar os termos de posse;
+a) Elaborar os termos de aceitação e posse;
 
 b) Organizar a biblioteca;
 
@@ -48,7 +48,7 @@ b) Apresentar os processos prontos para julgamento;
 
 c) Passar certidões relativas a processos pendentes;
 
-d) Preencher verbetes estatísticos relativos aos processos;
+d) Preencher verbetes estatísticos relativos aos processos e fornecer os dados necessários à elaboração dos respectivos mapas;
 
 e) Efectuar liquidações;
 
@@ -67,3 +67,5 @@ d) Passar certidões, cópias e extractos;
 e) Registar e tratar a informação criminal e de outra natureza;
 
 f) Desempenhar quaisquer outras funções conferidas por lei.
+
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

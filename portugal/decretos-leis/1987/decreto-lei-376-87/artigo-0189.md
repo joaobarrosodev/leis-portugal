@@ -1,3 +1,5 @@
 ###### Artigo 189.º — Supranumerários
 
-Os supranumerários são colocados na primeira vaga que ocorrer em lugar da respectiva categoria no quadro das secretarias judiciais a que pertencem e, salvo o disposto no n.º 3 do artigo 46.º, gozam de preferência no provimento em vaga que se verificar em qualquer outra secretaria judicial.
+(Revogado.)
+
+> Revogado pelo/a Artigo 71.º-A do/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.

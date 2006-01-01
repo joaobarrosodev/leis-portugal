@@ -10,10 +10,14 @@ b) Operador de meios áudio-visuais;
 
 c) Tradutor.
 
+d) Técnico-adjunto de biblioteca e documentação;
+
+e) Técnico-adjunto de arquivo.
+
 3 - Nas secretarias judiciais e nos serviços do Ministério Público podem ser criados lugares das carreiras técnico-profissionais de nível 3, designadamente:
 
 a) Técnico auxiliar;
 
-b) Técnico auxiliar de biblioteca, arquivo e documentação;
+b) Secretário-recepcionista.
 
-c) Secretário-recepcionista.
+> Alterado pelo/a [Decreto-Lei n.º 364/93](https://diariodarepublica.pt/dr/detalhe/decreto-lei/364-1993-666745), publicado em 1993-10-22.
