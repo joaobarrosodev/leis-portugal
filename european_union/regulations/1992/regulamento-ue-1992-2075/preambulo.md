@@ -1,20 +1,20 @@
-**Regulamento (CEE) nº 2075/92 do Conselho, de 30 de Junho de 1992, que estabelece a organização comum de mercado no sector do tabaco em rama** *Jornal Oficial nº L 215 de 30/07/1992 p. 0070 - 0076 Edição especial finlandesa: Capítulo 3 Fascículo 43 p. 0217 Edição especial sueca: Capítulo 3 Fascículo 43 p. 0217*
+de 30 de Junho de 1992
 
-REGULAMENTO (CEE) No. 2075/92 DO CONSELHO de 30 de Junho de 1992 que estabelece a organização comum de mercado no sector do tabaco em rama
+que estabelece a organização comum de mercado no sector do tabaco em rama
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 42o. e 43o.,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 42.º e 43.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0003)),
 
 Considerando que o funcionamento e o desenvolvimento do mercado comum para os produtos agrícolas devem ser acompanhados pelo estabelecimento de uma política agrícola comum, e que esta deve, nomeadamente, incluir uma organização comum de mercado que pode tomar diversas formas conforme os produtos;
 
-Considerando que, nomeadamente no sector do tabaco em rama, a política agrícola comum se destina a permitir alcançar os objectivos do artigo 39o. do Tratado, designadamente a estabilização dos mercados e a garantia de um nível de vida equitativo à população agrícola interessada; que estes objectivos podem ser alcançados através de uma adaptação dos recursos às necessidades, baseada nomeadamente numa política de qualidade;
+Considerando que, nomeadamente no sector do tabaco em rama, a política agrícola comum se destina a permitir alcançar os objectivos do artigo 39.º do Tratado, designadamente a estabilização dos mercados e a garantia de um nível de vida equitativo à população agrícola interessada; que estes objectivos podem ser alcançados através de uma adaptação dos recursos às necessidades, baseada nomeadamente numa política de qualidade;
 
 Considerando que a situação actual no mercado do tabaco, caracterizada por uma inadequação da oferta à procura, exige uma alteração substancial do regime comunitário que tem regido este mercado, sem deixar de manter a cultura do tabaco pelos produtores tradicionais; que esta alteração se destina a simplificar os mecanismos de gestão do mercado, a garantir um controlo da produção que satisfaça simultaneamente as necessidades do mercado e os imperativos orçamentais e a reforçar os meios de controlo de forma a garantir que os mecanismos de gestão permitam alcançar plenamente os objectivos da organização comum de mercado;
 
@@ -32,7 +32,7 @@ Considerando que é indispensável que as empresas de primeira transformação n
 
 Considerando que é conveniente limitar os regimes de prémios e de controlo da produção, numa primeira fase, até 1997, a fim de permitir o reexame destes regimes à luz da experência adquirida, com vista à sua eventual adaptação para o futuro;
 
-Considerando que as medidas de orientação da produção podem contribuir para um saneamento do mercado do tabaco e para a melhoria qualitativa da produção; que, em especial, uma ajuda específica irá permitir que os agrupamentos de produtores possam contribuir para uma melhoria da organização e da orientação da produção; que, além disso, um programa de investigação financiado através de uma diminuição do prémio irá permitir uma melhor orientação da produção de tabaco no sentido de satisfazer os requisitos comunitários no domínio da saúde pública; que, finalmente, é necessário um programa de reconversão destinado aos produtores das variedades Mavra, Tsebelia, Forchheimer Havanna IIc e híbridos de Geudertheimer, dada a importância da cultura destas variedades para a economia de certas regiões da Comunidade;
+Considerando que as medidas de orientação da produção podem contribuir para um saneamento do mercado do tabaco e para a melhoria qualitativa da produção; que, em especial, uma ajuda específica irá permitir que os agrupamentos de produtores possam contribuir para uma melhoria da organização e da orientação da produção; que, além disso, um programa de investigação financiado através de uma diminuição do prémio irá permitir uma melhor orientação da produção de tabaco no sentido de satisfazer os requisitos comunitários no domínio da saúde pública; que, finalmente, é necessário um programa de reconversão destinado aos produtores das variedades *Mavra, Tsebelia, Forchheimer Havanna IIc* e híbridos de *Geudertheimer*, dada a importância da cultura destas variedades para a economia de certas regiões da Comunidade;
 
 Considerando que a realização de um mercado único implica o estabelecimento de um regime único de trocas comerciais aplicável nas fronteiras externas;
 
@@ -42,12 +42,12 @@ Considerando que as circunstâncias imprevistas do mercado podem tornar necessá
 
 Considerando que a realização do mercado único seria comprometida pela concessão de certas ajudas; que, em consequência, convém que as disposições do Tratado que permitem apreciar os auxílios concedidos pelos Estados-membros e proibir aqueles que são incompatíveis com o mercado comum sejam aplicáveis no sector do tabaco;
 
-Considerando que é necessário prever a responsabilidade financeira da Comunidade em relação às despesas efectuadas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento, nos termos do Regulamento (CEE) no. 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum (4);
+Considerando que é necessário prever a responsabilidade financeira da Comunidade em relação às despesas efectuadas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento, nos termos do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^4^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0004));
 
 Considerando que a experiência adquirida revelou ser indispensável um reforço do controlo no sector do tabaco, e que, eventualmente, certos poderes de controlo poderiam ser atribuídos a uma agência de controlo autónoma, para fazer face às exigências específicas deste mercado;
 
-Considerando que a organização comum de mercado no sector do tabaco deve ter em conta, paralelamente e de maneira adequada, os objectivos previstos nos artigos 39o. e 110o. do Tratado;
+Considerando que a organização comum de mercado no sector do tabaco deve ter em conta, paralelamente e de maneira adequada, os objectivos previstos nos artigos 39.º e 110.º do Tratado;
 
-Considerando que a transição do regime instituído pelo Regulamento (CEE) no. 727/70 do Conselho, de 21 de Abril de 1970, que estabelece uma organização comum de mercado no sector do tabaco em rama (5), para o regime previsto no presente regulamento, deve efectuar-se nas melhores condições; que, para tal, podem revelar-se necessárias medidas transitórias; que, além disso, convém que o novo regime só seja aplicável a partir da colheita de 1993,
+Considerando que a transição do regime instituído pelo Regulamento (CEE) n.º 727/70 do Conselho, de 21 de Abril de 1970, que estabelece uma organização comum de mercado no sector do tabaco em rama ([^5^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0005)), para o regime previsto no presente regulamento, deve efectuar-se nas melhores condições; que, para tal, podem revelar-se necessárias medidas transitórias; que, além disso, convém que o novo regime só seja aplicável a partir da colheita de 1993,
 
 ADOPTOU O PRESENTE REGULAMENTO:

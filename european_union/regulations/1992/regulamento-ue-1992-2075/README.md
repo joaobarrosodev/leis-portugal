@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-07-30 | Regulamento (CEE) nº 2075/92 do Conselho, de 30 de Junho de 1992 |
+| 2006-01-01 | REGULAMENTO (CE) N. o 3290/94 e mais 13 atos |

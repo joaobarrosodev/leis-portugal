@@ -1,4 +1,4 @@
-###### Artigo 5o.
+###### Artigo 5.º
 
 A concessão do prémio fica sujeita, nomeadamente, às seguintes condições:
 
