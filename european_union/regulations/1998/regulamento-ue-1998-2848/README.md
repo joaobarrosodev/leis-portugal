@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-12-31 | Regulamento (CE) nº 2848/98 da Comissão de 22 de Dezembro de 1998 |
+| 2006-01-01 | leis-portugal (ato por identificar) |
