@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Norma revogatória](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Regime e estatuto de pessoal

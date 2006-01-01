@@ -7,3 +7,5 @@
 3 - Os funcionários do SEF, ainda que já tenham passado à situação de disponibilidade ou aposentação, quando sejam detidos, sujeitos a prisão preventiva ou a penas de privação de liberdade cumpri-las-ão nos estabelecimentos prisionais especiais ou estabelecimentos prisionais comuns, conforme opção do funcionário, em regime de separação dos restantes detidos ou presos.
 
 4 - Os funcionários da carreira de investigação e fiscalização têm direito ao uso e porte de arma de calibre legalmente autorizado, independentemente de licença, ficando obrigados ao seu manifesto quando as mesmas sejam de sua propriedade.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 229/2005 - Diário da República n.º 249/2005, Série I-A de 2005-12-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), em vigor a partir de 2006-01-01
