@@ -1,11 +1,7 @@
-###### Artigo 33º
+###### Artigo 33.º
 
-1. Quando se faça referência ao procedimento definido no presente artigo, o Comité veterinário permanente será imediatamente convocado pelo seu Presidente, por sua iniciativa ou a pedido de um Estado-membro.
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ([^28^](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0027)).
 
-2. O representante da Comissão apresentará um projecto das medidas a tomar. O Comité emitirá o seu parecer sobre essas medidas num prazo que o Presidente pode fixar em função da urgência das questões. O Comité pronunciar-se-á por maioria de sessenta e dois votos.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^29^](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0028)).
 
-3. a) A Comissão adoptará as medidas e dar-lhes-á imediatamente aplicação, se estiverem em conformidade com o parecer do Comité;
-
-b) Se as medidas previstas não estiverem em conformidade com o parecer do Comité ou na falta de parecer, a Comissão apresentará imediatamente ao Conselho uma proposta das medidas a tomar. O Conselho adoptará as medidas por maioria qualificada.
-
-Se, no termo de um prazo de três meses a contar da data em que a proposta da Comissão lhe foi apresentada, o Conselho não tiver adoptado medidas, a Comissão adoptará as medidas propostas e dar-lhes-á imediatamente aplicação, excepto se o Conselho se pronunciar por maioria simples contra as medidas em causa.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.

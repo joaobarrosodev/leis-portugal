@@ -1,4 +1,4 @@
-## ANEXO IV — NÍVEIS E FREQUÊNCIA DE AMOSTRAGEM
+### NÍVEIS E FREQUÊNCIA DE AMOSTRAGEM
 
 O objectivo do presente anexo é definir o número mínimo de animais de que devem ser colhidas amostras.
 
