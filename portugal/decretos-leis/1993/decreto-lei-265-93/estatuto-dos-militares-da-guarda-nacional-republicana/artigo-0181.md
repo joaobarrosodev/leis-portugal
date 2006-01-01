@@ -20,4 +20,8 @@ b) Em estado de sítio, guerra ou emergência, ao militar na situação de reser
 
 6 - O militar na situação de licença ilimitada pode requerer a passagem à situação de reserva, desde que reúna as condições previstas no artigo 77.º, podendo manter-se na situação de licença ilimitada.
 
-7 - O militar não pode estar na situação de licença ilimitada, no activo por mais de três anos seguidos ou seis interpolados, após o que, se se mantiver nessa situação, passa à reserva ou, se a ela não tiver direito, é abatido aos quadros da Guarda.
+7 - O militar não pode estar na situação de licença ilimitada no activo por mais de três anos seguidos ou seis interpolados, após o que, se se mantiver nessa situação, passa à reserva ou, se a ela não tiver direito, é abatido aos quadros da Guarda, com excepção dos militares que transitem para a situação de licença ilimitada ao abrigo do número seguinte.
+
+8 - Transita automaticamente para a situação de licença ilimitada o militar que complete cinco anos na situação de reserva que tenha requerido ao abrigo do disposto na alínea b) do n.º 1 do artigo 77.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01

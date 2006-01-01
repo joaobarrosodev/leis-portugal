@@ -6,6 +6,8 @@ a) Atinja o limite de idade estabelecido para o respectivo posto;
 
 b) Tendo prestado 20 ou mais anos de serviço, a requeira e esta lhe seja concedida;
 
-c) A requeira, depois de completar 36 anos de serviço.
+c) O declare, depois de completar 55 anos de idade e 36 anos de serviço.
 
 2 - A passagem de um militar à situação de reserva é da competência do Comando-Geral da Guarda.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2007-01-01

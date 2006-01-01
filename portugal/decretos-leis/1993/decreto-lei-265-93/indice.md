@@ -232,7 +232,7 @@
 
 [Artigo 81.º — Prestação de serviço na situação de reserva](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0081.md)
 
-[Artigo 82.º — Normas de prestação de serviço](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0082.md)
+[Artigo 82.º — Reserva fora da efectividade de serviço](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0082.md)
 
 [Artigo 83.º — Regresso à efectividade de serviço](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0083.md)
 
@@ -274,7 +274,7 @@
 
 [Artigo 100.º — Contagem de tempo de serviço militar](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0100.md)
 
-[Artigo 101.º — Contagem de tempo de serviço efectivo](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0101.md)
+[Artigo 101.º — Contagem do tempo de serviço efectivo](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0101.md)
 
 [Artigo 102.º — Contagem de tempo de permanência no posto](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0102.md)
 

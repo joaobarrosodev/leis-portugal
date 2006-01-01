@@ -1,4 +1,4 @@
-###### Artigo 101.º — Contagem de tempo de serviço efectivo
+###### Artigo 101.º — Contagem do tempo de serviço efectivo
 
 1 - Conta-se como tempo de serviço efectivo o tempo de serviço prestado na Guarda ou em funções profissionais fora do seu âmbito, acrescidas das seguintes:
 
@@ -18,6 +18,8 @@ b) Aquele em que o militar esteve no cumprimento das penas de presídio militar 
 
 c) Aquele que, nos termos da legislação disciplinar aplicável, seja considerado como efeito das respectivas penas disciplinares.
 
-3 - Todo o tempo de serviço efectivo prestado na Guarda e na extinta Guarda Fiscal, em comissão normal, é aumentado em 25% para efeitos do disposto nos artigos 77.º e 85.º, salvo o disposto no n.º 4 do artigo 178.º
+3 - Todo o tempo de serviço efectivo prestado na Guarda Nacional Republicana é aumentado em 15% para efeitos do disposto nos artigos 77.º e 85.º, salvo o disposto no n.º 4 do artigo 178.º
 
 4 - O tempo de serviço efectivo prestado na Guarda em situações estipuladas em legislação especial é aumentado da percentagem que for estabelecida para as Forças Armadas que actuem na mesma área, para efeitos de contagem de tempo de serviço militar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01

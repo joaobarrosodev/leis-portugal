@@ -1,13 +1,9 @@
 ###### Artigo 81.º — Prestação de serviço na situação de reserva
 
-1 - O militar dos quadros da Guarda na situação de reserva, fora da efectividade do serviço ou ao transitar para esta situação pode, respectivamente, ser chamado a prestar serviço efectivo ou manter-se ao serviço, para exercer funções inerentes ao seu posto, compatíveis com o seu estado físico e psíquico, nas seguintes condições:
+1 - Ao militar dos quadros da Guarda na situação de reserva em efectividade de serviço são atribuídas funções e regime horário adequados à idade, desgaste sofrido e respectivo posto, em termos a definir por despacho do Ministro da Administração Interna.
 
-a) Por decisão do comandante-geral, se especiais razões de serviço o justificarem;
+2 - É colocado na situação de reserva fora da efectividade de serviço o militar que o requeira e lhe seja deferido pelo comandante-geral, nos termos do artigo seguinte.
 
-b) A seu requerimento, se este lhe for deferido pelo comandante-geral;
+3 - O militar na situação de reserva na efectividade de serviço só em situações especiais poderá exercer funções de comando, direcção ou chefia.
 
-c) Quando o declare abrangido pelo previsto na alínea a) do n.º 1 do artigo 77.º, até completar 36 anos de serviço.
-
-2 - Na apreciação do requerimento referido na alínea b) do número anterior, levar-se-á em conta o interesse da Guarda, os serviços anteriormente prestados pelo militar e as actividades por ele desempenhadas, de carácter público ou privado, enquanto fora da efectividade do serviço.
-
-3 - Ao militar na situação de reserva na efectividade de serviço não devem ser cometidas funções de comando e só em situações especiais poderão exercer funções de direcção ou chefia.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01
