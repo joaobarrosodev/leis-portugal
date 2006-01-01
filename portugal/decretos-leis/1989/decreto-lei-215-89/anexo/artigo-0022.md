@@ -10,7 +10,7 @@ a) Tratando-se de rendimentos, que não sejam mais-valias, obtidos em territóri
 
 3) Ou à taxa de 25% sobre o respectivo valor líquido obtido em cada ano, no caso de rendimentos não sujeitos a retenção na fonte, sendo o imposto entregue pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar;
 
-b) Tratando-se de rendimentos obtidos fora do território português, que não sejam mais-valias, há lugar à tributação, autonomamente, à taxa de 20%, tratando-se de rendimentos de títulos de dívida e de rendimentos provenientes de fundos de investimentos, e à taxa de 25% nos restantes casos, incidente sobre o respectivo valor líquido obtido em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar;
+b) Tratando-se de rendimentos obtidos fora do território português, que não sejam mais-valias, há lugar a tributação, autonomamente à taxa de 20%, relativamente a rendimentos de títulos de dívida, lucros distribuídos e rendimentos de fundos de investimento, e à taxa de 25%, nos restantes casos, incidente sobre o respectivo valor líquido obtido em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar;
 
 c) Tratando-se de mais-valias, obtidas em território português ou fora dele, há lugar a tributação, autonomamente, nas mesmas condições em que se verificaria se desses rendimentos fossem titulares pessoas singulares residentes em território português, fazendo-se a tributação à taxa de 10% sobre a diferença positiva entre as mais-valias e as menos-valias obtidas em cada ano, sendo o imposto entregue ao Estado pela respectiva entidade gestora até ao fim do mês de Abril do ano seguinte àquele a que respeitar.
 
@@ -71,6 +71,8 @@ c) Sempre que sejam obtidos, no mesmo ano, rendimentos provenientes de diferente
 d) Os rendimentos que dão direito ao crédito de imposto devem ser considerados, para efeitos de tributação, pelas respectivas importâncias ilíquidas dos impostos sobre o rendimento pagos no estrangeiro;
 
 e) As sociedades gestoras dos fundos de investimento são obrigadas a manter um registo apropriado que evidencie os montantes dos rendimentos obtidos no estrangeiro, discriminados por país, e os montantes do imposto sobre o rendimento efectivamente pago.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 192/2005 - Diário da República n.º 213/2005, Série I-A de 2005-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2005-583434), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 42.º do/a [Lei n.º 107-B/2003 - Diário da República n.º 301/2003, 2º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-b-2003-669556), em vigor a partir de 2004-01-01, produz efeitos a partir de 2004-01-01
 
