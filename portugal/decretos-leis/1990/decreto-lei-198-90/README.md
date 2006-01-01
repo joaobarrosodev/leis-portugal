@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-01 | Lei n.º 30-C/2000 |
 | 2004-01-01 | Decreto-Lei n.º 256/2003 |
 | 2004-05-23 | Decreto-Lei n.º 96/2004 |
+| 2006-01-01 | Lei n.º 60-A/2005 |
