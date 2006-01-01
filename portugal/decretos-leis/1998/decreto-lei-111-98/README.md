@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-12-09 | leis-portugal (ato por identificar) |
 | 2001-10-24 | Decreto-Lei n.º 278/2001 |
+| 2006-01-01 | Decreto-Lei n.º 229/2005 |
