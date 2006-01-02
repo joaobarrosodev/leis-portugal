@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que os requerentes de asilo tenham direito a interpor recurso efectivo perante um órgão jurisdicional:
 
-a) Da decisão proferida sobre o seu pedido de asilo, incluindo a decisão: i) que determina inadmissibilidade do pedido, nos termos do n.º 2 do artigo 25.º, ii) proferida na fronteira ou nas zonas de trânsito de um Estado-Membro, conforme descrito no n.º 1 do artigo 35.º, iii) de não proceder à apreciação, em aplicação do artigo 36.º;
+a) Da decisão proferida sobre o seu pedido de asilo, incluindo a decisão:
 
 i) que determina inadmissibilidade do pedido, nos termos do n.º 2 do artigo 25.º,
 

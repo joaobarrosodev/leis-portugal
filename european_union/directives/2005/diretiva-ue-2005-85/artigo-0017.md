@@ -2,7 +2,7 @@
 
 1. Relativamente a todos os procedimentos previstos na presente directiva, e sem prejuízo dos artigos 12.º e 14.º, os Estados-Membros devem:
 
-a) Assim que possível, tomar medidas para garantir que o menor não acompanhado disponha de um representante que o represente e/ou assista no que se refere à apreciação do pedido. Esse representante pode ser o representante referido no artigo 19.º da Directiva 2003/9/CE, de 27 de Janeiro de 2003, que estabelece normas mínimas em matéria de acolhimento dos requerentes de asilo nos Estados-Membros [([^7])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr7-L_2005326PT.01001301-E0007);
+a) Assim que possível, tomar medidas para garantir que o menor não acompanhado disponha de um representante que o represente e/ou assista no que se refere à apreciação do pedido. Esse representante pode ser o representante referido no artigo 19.º da Directiva 2003/9/CE, de 27 de Janeiro de 2003, que estabelece normas mínimas em matéria de acolhimento dos requerentes de asilo nos Estados-Membros ([^7^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0007));
 
 b) Assegurar que seja dada ao representante a oportunidade de informar o menor não acompanhado do significado e das eventuais consequências da entrevista pessoal e, se adequado, da forma de se preparar para a entrevista pessoal. Os Estados-Membros autorizam o representante a estar presente nessa entrevista e a fazer perguntas e comentários no quadro fixado pela pessoa que conduz a entrevista.
 

@@ -6,13 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente, o ponto 1, alínea d), do primeiro parágrafo do artigo 63.º,
 
-Tendo em conta a proposta da Comissão [([^1])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr1-L_2005326PT.01001301-E0001),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu [([^2])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr2-L_2005326PT.01001301-E0002),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^3])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr3-L_2005326PT.01001301-E0003),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^3^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0003)),
 
 (1) Uma política comum de asilo, que inclua um sistema comum europeu de asilo, faz parte integrante do objectivo da União Europeia de criar progressivamente um espaço de liberdade, segurança e justiça aberto a todos aqueles que, por força das circunstâncias, procuram legitimamente protecção na Comunidade.
 
@@ -56,7 +54,7 @@ Considerando o seguinte:
 
 (21) A designação de um país terceiro como país de origem seguro, para efeitos da presente directiva, não pode constituir garantia absoluta de segurança para os nacionais desse país. Pela sua natureza intrínseca, a avaliação subjacente à designação só pode atender à situação civil, jurídica e política no referido país e ao facto de os autores de perseguições, torturas ou penas ou tratamentos desumanos ou degradantes estarem, na prática, sujeitos a sanções quando indiciados no país em questão. Por esse motivo, é importante que, se o requerente demonstrar que, na sua situação específica, existem motivos válidos para considerar que o país não é seguro, a designação desse país como país seguro deixe de ser considerada relevante no que lhe diz respeito.
 
-(22) Os Estados-Membros deverão apreciar todos os pedidos quanto ao fundo, ou seja, avaliar se o requerente em causa preenche as condições necessárias para beneficiar do estatuto de refugiado, nos termos da Directiva 2004/83/CE do Conselho, de 29 de Abril de 2004, que estabelece normas mínimas relativas às condições a preencher por nacionais de países terceiros ou apátridas para poderem beneficiar do estatuto de refugiado ou de pessoa que, por outros motivos, necessite de protecção internacional, bem como relativas ao respectivo estatuto e relativas ao conteúdo da protecção concedida [([^4])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr4-L_2005326PT.01001301-E0004), salvo disposição em contrário da presente directiva, em especial quando se possa razoavelmente presumir que outro país procederia à apreciação ou proporcionaria protecção suficiente. Concretamente, os Estados-Membros não deverão ser obrigados a apreciar um pedido de asilo quanto ao fundo caso um primeiro país de asilo tenha concedido ao requerente o estatuto de refugiado ou outra forma de protecção suficiente e o requerente vá ser readmitido nesse país.
+(22) Os Estados-Membros deverão apreciar todos os pedidos quanto ao fundo, ou seja, avaliar se o requerente em causa preenche as condições necessárias para beneficiar do estatuto de refugiado, nos termos da Directiva 2004/83/CE do Conselho, de 29 de Abril de 2004, que estabelece normas mínimas relativas às condições a preencher por nacionais de países terceiros ou apátridas para poderem beneficiar do estatuto de refugiado ou de pessoa que, por outros motivos, necessite de protecção internacional, bem como relativas ao respectivo estatuto e relativas ao conteúdo da protecção concedida ([^4^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0004)), salvo disposição em contrário da presente directiva, em especial quando se possa razoavelmente presumir que outro país procederia à apreciação ou proporcionaria protecção suficiente. Concretamente, os Estados-Membros não deverão ser obrigados a apreciar um pedido de asilo quanto ao fundo caso um primeiro país de asilo tenha concedido ao requerente o estatuto de refugiado ou outra forma de protecção suficiente e o requerente vá ser readmitido nesse país.
 
 (23) Do mesmo modo, os Estados-Membros não deverão ser obrigados a apreciar um pedido de asilo quanto ao fundo sempre que seja razoável esperar que o requerente, devido a uma ligação a um país terceiro definida pelo direito interno, procure protecção nesse país terceiro. Os Estados-Membros só deverão proceder nessa base caso esse requerente, em concreto, esteja em segurança no país terceiro em causa. Com o intuito de prevenir fluxos secundários de requerentes de asilo, deverão ser estabelecidos princípios comuns aplicáveis à designação dos países terceiros seguros pelos Estados-Membros.
 
@@ -70,7 +68,7 @@ Considerando o seguinte:
 
 (28) De harmonia com o artigo 64.º do Tratado, a presente directiva não prejudica o exercício das responsabilidades que incumbem aos Estados-Membros em matéria de manutenção da ordem pública e de garantia da segurança interna.
 
-(29) A presente directiva não abrange os procedimentos regidos pelo Regulamento (CE) n.º 343/2003 do Conselho, de 18 de Fevereiro de 2003, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de asilo apresentado num dos Estados-Membros por um nacional de um país terceiro [([^5])](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntr5-L_2005326PT.01001301-E0005).
+(29) A presente directiva não abrange os procedimentos regidos pelo Regulamento (CE) n.º 343/2003 do Conselho, de 18 de Fevereiro de 2003, que estabelece os critérios e mecanismos de determinação do Estado-Membro responsável pela análise de um pedido de asilo apresentado num dos Estados-Membros por um nacional de um país terceiro ([^5^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#E0005)).
 
 (30) A aplicação da presente directiva deverá ser sujeita a avaliações regulares com uma periodicidade máxima de dois anos.
 

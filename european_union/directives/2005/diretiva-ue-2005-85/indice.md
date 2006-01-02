@@ -130,18 +130,30 @@
 
 [Artigo 46.º — Destinatários](artigo-0046.md)
 
+## ANEXO I
+
+[Definição de «órgão de decisão»](anexo-i/definicao-de-orgao-de-decisao.md)
+
+## ANEXO II
+
+[Designação de países de origem seguros para efeitos do artigo 29.º e do n.º 1 do artigo 30.º](anexo-ii/designacao-de-paises-de-origem-seguros-para-efeitos-do-artig.md)
+
+## ANEXO III
+
+[Definição de «requerente» ou «requerente de asilo»](anexo-iii/definicao-de-requerente-ou-requerente-de-asilo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc1-L_2005326PT.01001301-E0001) [JO C 62 de 27.2.2001, p. 231](http://publications.europa.eu/resource/oj/JOC_2001_062_R_TOC) e [JO C 291 de 26.11.2002, p. 143](http://publications.europa.eu/resource/oj/JOC_2002_291_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0001)) JO C 62 de 27.2.2001, p. 231 e JO C 291 de 26.11.2002, p. 143.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc2-L_2005326PT.01001301-E0002) [JO C 77 de 28.3.2002, p. 94](http://publications.europa.eu/resource/oj/JOC_2002_077_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0002)) JO C 77 de 28.3.2002, p. 94.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc3-L_2005326PT.01001301-E0003) [JO C 193 de 10.7.2001, p. 77](http://publications.europa.eu/resource/oj/JOC_2001_193_R_TOC). Parecer emitido na sequência de consulta facultativa.
+> ([^3^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0003)) JO C 193 de 10.7.2001, p. 77. Parecer emitido na sequência de consulta facultativa.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc4-L_2005326PT.01001301-E0004) [JO L 304 de 30.9.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_304_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0004)) JO L 304 de 30.9.2004, p. 12.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc5-L_2005326PT.01001301-E0005) [JO L 50 de 25.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_050_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0005)) JO L 50 de 25.2.2003, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc6-L_2005326PT.01001301-E0006) Ver Decisão-Quadro 2002/584/JAI do Conselho, de 13 de Junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros ([JO L 190 de 18.7.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_190_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0006)) Ver Decisão-Quadro 2002/584/JAI do Conselho, de 13 de Junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados-Membros (JO L 190 de 18.7.2002, p. 1).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/6883b88f-8a50-403a-ac64-c2ceb118179b.0016.03/DOC_1#ntc7-L_2005326PT.01001301-E0007) [JO L 31 de 6.2.2003, p. 18](http://publications.europa.eu/resource/oj/JOL_2003_031_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/103e117c-9dab-4964-9fc9-55aa5bbcec59.0006.03/DOC_1#src.E0007)) JO L 31 de 6.2.2003, p. 18.

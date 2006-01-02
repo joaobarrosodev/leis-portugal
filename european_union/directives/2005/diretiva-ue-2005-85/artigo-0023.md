@@ -18,7 +18,7 @@ a) O requerente, ao apresentar o pedido e ao expor os factos, tiver evocado apen
 
 b) O requerente não preencher claramente as condições para ser considerado refugiado ou para lhe ser concedido o estatuto de refugiado num Estado-Membro em conformidade com a Directiva 2004/83/CE; ou
 
-c) O pedido de asilo for considerado infundado: i) porque o requerente provém de um país de origem seguro, na acepção dos artigos 29.º, 30.º e 31.º, ou ii) porque o país que não é um Estado-Membro é considerado país terceiro seguro para o requerente, sem prejuízo do n.º 1 do artigo 28.º; ou
+c) O pedido de asilo for considerado infundado:
 
 i) porque o requerente provém de um país de origem seguro, na acepção dos artigos 29.º, 30.º e 31.º, ou
 
