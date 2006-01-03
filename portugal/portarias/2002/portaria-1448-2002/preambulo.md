@@ -54,9 +54,11 @@ As condições de acesso ao curso são as fixadas nos termos da lei.
 
 Número máximo de alunos
 
-1 - O número de novos alunos a admitir anualmente não pode exceder 70.
+1 - O número máximo de novos alunos a admitir anualmente não pode exceder 100.
 
-2 - A frequência global do curso não pode exceder 280 alunos.
+2 - A frequência global do curso não pode exceder 400 alunos.
+
+> Alterado pelo/a [Portaria n.º 1334/2005](https://diariodarepublica.pt/dr/detalhe/portaria/1334-2005-469031), publicado em 2005-12-29.
 
 8.º
 
