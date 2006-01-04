@@ -14,4 +14,6 @@ c) A melhoria das técnicas de gestão da vinha relacionadas com os objectivos d
 
 O regime não abrange a renovação normal das vinhas que cheguem ao fim do seu ciclo de vida natural.
 
-4. O regime só é acessível nas regiões em relação às quais os Estados-Membros tenham realizado o inventário do potencial de produção nos termos do artigo 16.o
+O regime cobre os novos direitos de plantação concedidos no âmbito dos planos de melhoria material referidos no Regulamento (CE) n.º 950/97, bem como os concedidos aos jovens agricultores durante as campanhas de 2000/01, 2001/02 e 2002/03.
+
+4. O regime só é acessível nas regiões em relação às quais os Estados-Membros tenham realizado o inventário do potencial de produção nos termos do artigo 16.º

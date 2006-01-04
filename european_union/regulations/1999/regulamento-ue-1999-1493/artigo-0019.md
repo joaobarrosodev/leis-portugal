@@ -1,20 +1,22 @@
 ###### Artigo 19.º
 
-1. Os Estados-Membros procederão à classificação das castas destinadas à produção de vinho. Todas as castas incluídas nessa classificação devem pertencer à espécie "Vitis vinifera" ou provir de um cruzamento entre esta e outra expécie do género "Vitis". Não podem ser incluídas nesta classificação as seguintes castas:
+1. Os Estados-Membros procederão à classificação das castas destinadas à produção de vinho. Todas as castas incluídas nessa classificação devem pertencer à espécie «Vitis vinifera» ou provir de um cruzamento entre esta e outra expécie do género «Vitis». Não podem ser incluídas nesta classificação as seguintes castas:
 
-- Noah,
+— Noah,
 
-- Othello,
+— Othello,
 
-- Isabelle,
+— Isabelle,
 
-- Jacquez,
+— Jacquez,
 
-- Clinton,
+— Clinton,
 
-- Herbemont.
+— Herbemont.
 
-2. Os Estados-Membros indicarão na classificação as castas aptas à produção de cada um dos vqprd produzidos no seu território. Essas castas pertencerão obrigatoriamente à espécie "Vitis vinifera".
+2. Os Estados-Membros indicarão na classificação as castas aptas à produção de cada um dos vqprd produzidos no seu território. Essas castas pertencerão obrigatoriamente à espécie «Vitis vinifera».
+
+Se a Polónia for classificada como zona vitícola nos termos do n.º 3 do artigo 1.º, deverá indicar, aquando da adesão, as castas de videira adequadas para a produção de cada um dos vinhos de qualidade produzidos no seu território.
 
 3. Na Comunidade só podem ser plantadas, replantadas e enxertadas as castas de vinha destinadas à produção de vinho incluídas na classificação. Esta restrição não é aplicável às vinhas utilizadas na investigação e em experiências científicas.
 

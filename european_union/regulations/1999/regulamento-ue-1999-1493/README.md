@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-14 | Regulamento (CE) n° 1493/1999 do Conselho de 17 de Maio de 1999 |
+| 2006-01-04 | REGULAMENTO (CE) N. o 1622/2000 e mais 6 atos |

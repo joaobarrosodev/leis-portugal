@@ -1,9 +1,9 @@
 ###### Artigo 75.º
 
-1. Sempre que se faça referência ao presente artigo, o comité será chamado a pronunciar-se pelo seu presidente, por sua própria iniciativa ou a pedido do representante de um Estado-Membro.
+1. A Comissão é assistida pelo Comité de Gestão dos Vinhos.
 
-2. O representante da Comissão submete ao comité um projecto de medidas a tomar. O comité emitirá o seu parecer sobre o projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no n.o 2 do artigo 205.o do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-Membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE ([^39^](http://publications.europa.eu/resource/cellar/2e6bc227-08c5-4935-a913-662241379ad8.0016.03/DOC_1#E0039)).
 
-A Comissão adoptará medidas que são imediatamente aplicáveis. Todavia, se não forem conformes ao parecer emitido pelo comité, essas medidas serão imediatamente comunicadas pela Comissão ao Conselho. Nesse caso, a Comissão pode diferir, por um período de um mês, no máximo, a contar dessa comunicação, a aplicação das medidas que aprovou.
+O prazo previsto no n.º 3 do artigo 4.º da Decisão 1999/468/CE é de um mês.
 
-O Conselho, deliberando por maioria qualificada, pode tomar uma decisão diferente no prazo previsto no primeiro parágrafo.
+3. O comité aprovará o seu regulamento interno.
