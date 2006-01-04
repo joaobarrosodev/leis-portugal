@@ -62,7 +62,15 @@ e) Devem efectuar-se pelo menos duas determinações sobre a mesma amostra.
 
 10.1 - Cálculo. - O teor de humidade do produto, expresso em gramas, por 100 g de amostra (percentagem), é dado pela expressão:
 
-(ver fórmula no documento original)
+((m(índice 2) - m(índice 3))/(m(índice 2) - m(índice 1))) x 100
+
+sendo:
+
+m(índice 1) - massa, em gramas, do conjunto cristalizador, areia e vareta;
+
+m(índice 2) - massa, em gramas, do conjunto cristalizador, areia, vareta e toma para análise;
+
+m(índice 3) - massa, em gramas, do conjunto cristalizador, areia, vareta e toma para análise, após secagem.
 
 10.2 - Apresentação. - O resultado apresenta-se arredondado às décimas e é dado pela média aritmética de duas determinações paralelas efectuadas pelo mesmo analista.
 
@@ -74,6 +82,8 @@ IPQ (NP 2282), 1991. Determinação do Teor de Humidade. Lisboa, Instituto Portu
 
 II - Desvio
 
-No produto desfiado ou migas e pelo facto de na amostra não existirem pele ou espinhas, é admissível o desvio, para mais, de até 5% inclusive, no teor de humidade determinado pelo presente método.
+No produto desfiado ou migas e pelo facto de na amostra não existirem pele ou espinhas, é admissível o desvio, para mais, de até 10% inclusive, no teor de humidade determinado pelo presente método.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 4/2006 - Diário da República n.º 2/2006, Série I-A de 2006-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2006-203011) O disposto no n.º II do anexo II do Decreto-Lei n.º 25/2005, de 28 de Janeiro, com a redacção que ora lhe é conferida, aplica-se ao produto embalado após a data de entrada em vigor do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2006 - Diário da República n.º 2/2006, Série I-A de 2006-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2006-203011), em vigor a partir de 2006-01-04

@@ -14,7 +14,7 @@ e) Ossos claviculares expostos, com rasgo do músculo;
 
 f) Excesso de sal aderente ao peixe seco e ou muco na face dorsal, em consequência de o peixe não ter sido devidamente lavado antes da secagem;
 
-g) Deficiência de salga - quando a relação entre os teores de cloreto de sódio e água no interior dos tecidos é inferior a 0,32 ou superior a 0,37;
+g) (Revogada);
 
 h) Queimado - peixe que se apresenta pegajoso na face dorsal, com desorganização da textura, resultante do excesso de calor;
 
@@ -33,3 +33,5 @@ o) Presença de corpos estranhos;
 p) Presença de parasitas detectáveis a olho nu.
 
 2 - O produto que contenha os defeitos referidos nas alíneas g) a p) do número anterior não pode ser exposto para venda nem vendido ao consumidor final.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 4/2006 - Diário da República n.º 2/2006, Série I-A de 2006-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2006-203011), em vigor a partir de 2006-01-04
