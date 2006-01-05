@@ -176,11 +176,19 @@ Rejeição, se a amostra global exceder o limite máximo, com um grau de confian
 
 5.6 - Outros produtos que apresentem partículas relativamente grosseiras (distribuição heterogénea da contaminação pelas aflatoxinas) - método de colheita e aceitação em conformidade com o disposto nos n.os 5.2 e 5.3 deste anexo para produtos agrícolas não transformados.
 
-6 - Colheita de amostras na venda a retalho.
+5.7 - Géneros alimentícios destinados a lactentes e a crianças jovens:
 
-Sempre que possível, a colheita de amostras de géneros alimentícios a aplicar na venda a retalho deverá ser feita em conformidade com as disposições de amostragem acima mencionadas. Quando tal não for possível, pode recorrer-se a outros métodos eficazes de colheita de amostras, desde que garantam uma representatividade suficiente do lote amostrado.
+5.7.1 - Método de colheita - é aplicável o método de colheita mencionado relativamente ao leite e aos produtos derivados, bem como aos géneros alimentícios compostos mencionados nos n.os 5.4, 5.5 e 5.6.
+
+5.7.2 - Aceitação do lote:
+
+Aceitação, se a amostra global for conforme ao limite máximo, atendendo à incerteza de medição e à correcção em função da recuperação;
+
+Rejeição, se a amostra global exceder o limite máximo para além de qualquer dúvida razoável, tendo em conta a incerteza de medição e a correcção em função da recuperação.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880) Com as alterações produzidas pelo Decreto-Lei n.º 72-I/2003, ao quadro n.º 2 do n.º 5.2 do presente anexo, é aditado o produto «especiarias».
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 8/2006 - Diário da República n.º 3/2006, Série I-A de 2006-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2006-203442), em vigor a partir de 2006-01-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2004 - Diário da República n.º 130/2004, Série I-A de 2004-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2004-281205), em vigor a partir de 2004-06-08
 

@@ -14,7 +14,11 @@ Os frutos de casca rija inteiros constituintes das amostras podem ser descascado
 
 O método de preparação da amostra pode aplicar-se ao fruto de casca rija inteiro com a sua casca. O método de amostragem e de análise deve nesse caso incluir a estimativa da massa do miolo do fruto na amostra global. Este valor é estimado mediante a aplicação de um factor adequado que represente a proporção de casca relativamente ao miolo nos frutos inteiros. Essa proporção permite determinar a quantidade de miolo na amostra global utilizada para a preparação e para a análise da amostra. Para esse efeito, é colhida do lote ou da amostra global uma centena de frutos de casca rija inteiros. A proporção pode ser obtida pesando aproximadamente 100 frutos inteiros, retirando-lhes a casca e pesando as porções de casca e de miolo. A proporção de casca relativamente ao miolo determinada pelo laboratório pode ser tida em conta nos trabalhos de análise efectuados em seguida. No entanto, a proporção deve ser determinada pelo processo acima descrito se a amostra não respeitar o limite máximo.
 
-2 - Tratamento da amostra recebida no laboratório - cada amostra para laboratório deve ser finamente triturada e cuidadosamente misturada segundo um método que garanta uma homogeneização completa.
+2 - Tratamento da amostra como recebida no laboratório:
+
+Triturar finamente e misturar completamente cada amostra de laboratório, mediante um processo relativamente ao qual se tenha demonstrado que permita uma homogeneização completa;
+
+No caso de o nível máximo se aplicar à matéria seca, o teor desta será determinado numa parte da amostra homogeneizada, mediante um processo relativamente ao qual se tenha demonstrado que determina com exactidão o teor de matéria seca.
 
 3 - Subdivisão das amostras para medidas executórias e acções de defesa - as amostras para análise destinadas a medidas executórias, a fins comerciais ou a procedimentos de arbitragem são colhidas das amostras para laboratório depois de homogeneizadas.
 
@@ -77,6 +81,8 @@ O resultado analítico deve ser registado como x +/- U, em que x é o resultado 
 4.5 - Normas de qualidade aplicáveis aos laboratórios - os laboratórios devem obedecer às disposições do Decreto-Lei n.º 132/2000.
 
 > Nota: [Artigo 2.º, Decreto-Lei n.º 72-I/2003 - Diário da República n.º 88/2003, 1º Suplemento, Série I-A de 2003-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-i-2003-315880) Com as alterações produzidas pelo Decreto-Lei n.º 72-I/2003, no quadro constante do n.º 4.3 do presente anexo, a amplitude de concentração «0,01-0,5 (mi)g/kg» relativa à recuperação aflatoxina M(índice 1) deve ser substituída por «0,01-0,05 (mi)g/kg.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 8/2006 - Diário da República n.º 3/2006, Série I-A de 2006-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2006-203442), em vigor a partir de 2006-01-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2004 - Diário da República n.º 130/2004, Série I-A de 2004-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2004-281205), em vigor a partir de 2004-06-08
 
