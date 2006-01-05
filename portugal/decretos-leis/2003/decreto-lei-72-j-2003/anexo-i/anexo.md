@@ -86,26 +86,22 @@ Número de amostras elementares a colher em função da massa do lote de café t
 
 (ver quadro no documento original)
 
-4.6 - Colheita de amostra na venda a retalho - a colheita de amostras dos géneros alimentícios na venda a retalho deverá fazer-se, sempre que possível, em conformidade com as disposições aplicáveis à colheita de amostras acima descritas. Quando isto não for possível, poderão usar-se outros métodos eficazes utilizados nessa fase sempre que assegurem uma representatividade suficiente para o lote amostrado.
+4.6 - Método de colheita para géneros alimentícios destinados a lactentes e crianças jovens:
 
-4.6.a - Disposições aplicáveis à colheita de amostras de vinho e passas de uvas - a amostra global deve pesar, no mínimo, 1 kg, a menos que tal não seja possível, por exemplo quando a amostra for constituída por uma única garrafa.
+É aplicável o método de colheita de amostras mencionado relativamente aos cereais e produtos derivados dos cereais, no n.º 4.5 do presente anexo. Tal significa que o número de amostras elementares a recolher depende da massa do lote, com um mínimo de 10 e um máximo de 100, em conformidade com o quadro n.º 2 do n.º 4.5;
 
-O número mínimo de amostras elementares a colher do lote é o indicado no quadro n.º 4.
+A massa da amostra elementar deve ser de cerca de 100 g. No caso de os lotes se apresentarem em embalagens para venda a retalho, a massa da amostra elementar será em função do peso da embalagem para venda a retalho;
 
-O número de amostras elementares depende da forma como os produtos em questão são comercializados. No caso de produtos líquidos comercializados a granel, o lote deve, na medida do possível, ser cuidadosamente misturado e de forma a não afectar a qualidade do produto, quer manual quer mecanicamente, imediatamente antes da recolha da amostra. Neste caso, pode pressupor-se a existência de uma distribuição homogénea de ocratoxina A num determinado lote. É, por conseguinte, suficiente colher três amostras elementares de um lote a fim de constituir uma amostra global.
+Massa da amostra global = 1 kg - 10 kg suficientemente misturados.
 
-QUADRO N.º 4
-
-Número mínimo de amostras elementares a colher do lote
-
-(ver quadro no documento original)
-
-As amostras elementares, que podem frequentemente apresentar-se sob forma de garrafa ou pacote, deverão ser de massa semelhante. Uma amostra elementar deve pesar, no mínimo, 100 g, dando origem a uma amostra global de cerca de 1 kg. Todas as derrogações a este procedimento devem ser assinaladas no registo previsto no n.º 3.8.
+4.7 - Amostragem na fase de retalho - sempre que possível, a colheita de amostras de géneros alimentícios a aplicar na fase de retalho deverá ser feita em conformidade com as disposições aplicáveis à colheita de amostras acima mencionadas. Quando isto não for possível, poderão usar-se outros métodos de colheita eficazes nessa fase, sempre que assegurem uma representatividade suficiente para o lote amostrado.
 
 5 - Aceitação do lote ou sublote:
 
-Aceitação se a amostra global respeitar o limite máximo;
+Aceitação, se a amostra global for conforme ao limite máximo, atendendo à incerteza de medição e à correcção em função da recuperação;
 
-Rejeição se a amostra global exceder o limite máximo.
+Rejeição, se a amostra global exceder o limite máximo para além de qualquer dúvida razoável, tendo em conta a incerteza de medição e a correcção em função da recuperação.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 8/2006 - Diário da República n.º 3/2006, Série I-A de 2006-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2006-203442), em vigor a partir de 2006-01-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 189/2005 - Diário da República n.º 212/2005, Série I-A de 2005-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/189-2005-583780), em vigor a partir de 2005-11-05

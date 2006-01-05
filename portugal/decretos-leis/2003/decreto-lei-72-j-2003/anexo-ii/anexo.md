@@ -4,7 +4,11 @@
 
 Para a preparação do material a testar, deve ser utilizada a totalidade do produto recebido no laboratório.
 
-2 - Tratamento da amostra recebida pelo laboratório - a amostra global deve ser finamente triturada e cuidadosamente misturada, utilizando-se um método que garanta uma homogeneização completa.
+2 - Tratamento da amostra como recebida no laboratório:
+
+Triturar finamente e misturar completamente cada amostra de laboratório, mediante um processo relativamente ao qual se tenha demonstrado que permite uma homogeneização completa;
+
+No caso de o nível máximo se aplicar à matéria seca, o teor desta será determinado numa parte da amostra homogeneizada, mediante um processo relativamente ao qual se tenha demonstrado que determina com exactidão o teor de matéria seca.
 
 3 - Subdivisão das amostras para medidas executórias e acções de defesa - as amostras para análise destinadas a medidas executórias, a fins comerciais ou a procedimentos de arbitragem são colhidas a partir do material homogeneizado, desde que esse procedimento não infrinja as regras de amostragem dos Estados membros.
 
@@ -46,6 +50,14 @@ C é a taxa de concentração (ou seja, 1 = 100g/100g, 0,001 = 1000 mg/kg).
 
 Trata-se de uma equação geral relativa à precisão, considerada independente da substância analisada ou da matriz e dependente apenas da concentração para a maior parte dos métodos de análise de rotina.
 
-4.4 - Cálculo da taxa de recuperação - o resultado analítico é registado, corrigido ou não para o valor da taxa de recuperação. O modo de registo e a taxa de recuperação devem ser indicados.
+4.4 - Cálculo da taxa de recuperação e registo dos resultados:
+
+O resultado analítico é registado, corrigido ou não para o valor da taxa de recuperação. O modo de registo e a taxa de recuperação devem ser indicados. O resultado analítico corrigido para o valor da taxa de recuperação será utilizado para verificar a conformidade (v. o n.º 5 do anexo I);
+
+O resultado analítico tem de ser registado enquanto x +/- U, sendo que x é o resultado analítico e U é a incerteza de medição;
+
+U corresponde à incerteza expandida, utilizando um factor de cobertura de 2 que permite obter um nível de confiança de cerca de 95%.
 
 4.5 - Normas de qualidade aplicáveis aos laboratórios - os laboratórios devem respeitar o disposto no Decreto-Lei n.º 132/2000, de 13 de Julho, que transpôs para o ordenamento jurídico as Directivas do Conselho n.os 89/397/CEE, de 14 de Junho, relativa ao controlo oficial dos géneros alimentícios, e 93/99/CEE, de 29 de Outubro, relativa a medidas adicionais respeitantes ao controlo oficial dos géneros alimentícios.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 8/2006 - Diário da República n.º 3/2006, Série I-A de 2006-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2006-203442), em vigor a partir de 2006-01-05
