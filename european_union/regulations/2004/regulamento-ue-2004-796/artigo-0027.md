@@ -1,6 +1,6 @@
 ###### Artigo 27º — Selecção da amostra de controlo
 
-1. Os agricultores a submeter a controlos *in loco* serão seleccionados pela autoridade competente com base numa análise de risco e num elemento de representatividade dos pedidos de ajudas apresentados. A eficácia dos parâmetros da análise do risco utilizados em anos anteriores deve ser avaliada anualmente.
+As amostras de controlo para os controlos *in loco* em conformidade com o presente regulamento serão seleccionadas pela autoridade competente com base numa análise de risco e de modo a serem representativas dos pedidos de ajudas apresentados. A eficácia dos parâmetros da análise do risco utilizados em anos anteriores deve ser avaliada anualmente.
 
 Para garantir esse elemento de representatividade, os Estados-Membros seleccionarão aleatoriamente entre 20 % e 25 % do número mínimo de agricultores a submeter a controlos *in loco*, conforme previsto nos n.ºs 1 e 2 do artigo 26.º.
 
@@ -26,6 +26,10 @@ i) A quantidade de batata destinada ao fabrico de fécula em relação à superf
 
 j) No caso de pedidos de ajudas às sementes previstas no capítulo 9 do título IV do Regulamento (CE) nº 1782/2003, as quantidades de sementes certificadas em relação às superfícies declaradas;
 
-k) Outros factores a determinar pelos Estados-Membros.
+k) No caso dos pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, as quantidades de tabaco em rama, por variedade, abrangidas por contratos de cultura, em relação às superfícies plantadas com tabaco declaradas;
+
+l) No caso dos controlos às empresas de primeira transformação no quadro dos pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, as diferentes dimensões dessas empresas;
+
+m) Outros factores a determinar pelos Estados-Membros.
 
 3. A autoridade competente conservará registos das razões da selecção de cada agricultor para um controlo *in loco*. O inspector que realize um controlo *in loco* será informado dessas razões antes do início do controlo *in loco*.

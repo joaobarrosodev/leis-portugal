@@ -8,9 +8,11 @@ a) 5 % de todos os agricultores que apresentem pedidos a título da ajuda à bat
 
 b) 5 % por espécie, para as sementes relativamente às quais são pedidas ajudas nos termos do artigo 99.º do Regulamento (CE) n.º 1782/2003;
 
-c) 50 % de todos os agricultores que apresentem pedidos a título da ajuda para os frutos de casca rija prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003, caso o Estado-Membro recorra à possibilidade que lhe é conferida, nos termos do n.º 3 do artigo 6.º do presente regulamento, de não introduzir no SIG um nível adicional de informação.
+c) 5 % dos agricultores que apresentem pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003;
 
-Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a c) do segundo parágrafo, tais requerentes podem ser considerados no cálculo das taxas de controlo fixadas nessas alíneas.
+d) 10 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija, prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003, caso o Estado-Membro recorra à possibilidade que lhe é conferida, nos termos do n.º 3 do artigo 6.º do presente regulamento, de não introduzir no SIG um nível adicional de informação.
+
+Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a d) do segundo parágrafo, esses requerentes podem ser considerados no cálculo das taxas de controlo fixadas nessas alíneas.
 
 2. Anualmente, os controlos *in loco* incidirão, além disso, pelo menos:
 
@@ -22,7 +24,11 @@ c) Em 10 % de todos os agricultores que apresentem pedidos a título do regime d
 
 d) Em 2 % de todos os produtores de leite que apresentem pedidos de prémio aos produtos lácteos ou de pagamentos complementares;
 
-e) Sobre 5 % dos agricultores cujas parcelas agrícolas sejam declaradas por um agrupamento de produtores que apresente um pedido de pagamentos para o lúpulo nos termos do artigo 15.ºA.
+e) Sobre 5 % dos agricultores cujas parcelas agrícolas sejam declaradas por um agrupamento de produtores que apresente um pedido de pagamentos para o lúpulo nos termos do artigo 15.ºA;
+
+f) No que respeita aos pedidos de ajuda a título do pagamento específico para o algodão em conformidade com o capítulo 10A do título IV do Regulamento (CE) n.º 1782/2003, em 20 % das organizações interprofissionais aprovadas em conformidade com o artigo 110.ºD do mesmo regulamento, das quais os agricultores se tenham declarado membros nos seus pedidos únicos;
+
+g) No que respeita aos pedidos a título da ajuda ao tabaco em conformidade com o capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, em 5 % das empresas de primeira transformação, no tocante ao controlo no estádio da primeira transformação e acondicionamento.
 
 3. Se os controlos *in loco* revelarem a existência de irregularidades significativas no contexto de um dado regime de ajudas ou numa região ou parte de região, as autoridades competentes aumentarão em conformidade o número de controlos *in loco* durante o ano em curso e a percentagem de agricultores a controlar *in loco* no ano seguinte.
 

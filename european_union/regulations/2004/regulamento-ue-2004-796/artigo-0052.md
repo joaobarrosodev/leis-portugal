@@ -1,8 +1,8 @@
-###### Artigo 52º — Reduções relativamente aos pedidos de ajudas à batata para fécula e às sementes
+###### Artigo 52º — Reduções por irregularidades no que respeita às dimensões das superfícies declaradas para o pagamento da ajuda à batata para fécula, às sementes e ao tabaco
 
-1. Se se concluir que a superfície efectivamente cultivada é inferior em mais de 10 % à superfície declarada para o pagamento das ajudas à batata para fécula previstas no capítulo 6 do Regulamento (CE) n.º 1782/2003, a ajuda a pagar será diminuída do dobro da diferença detectada.
+1. Se se verificar que a superfície efectivamente cultivada com batata ou com tabaco é inferior, em mais de 10 %, à superfície declarada para o pagamento das ajudas à batata para fécula ou ao tabaco, previstas, respectivamente, nos capítulos 6 e 10C do título IV do Regulamento (CE) n.º 1782/2003, a ajuda a pagar será diminuída do dobro da diferença constatada.
 
-2. Se se constatar que a superfície efectivamente cultivada é superior em mais de 10 % à superfície declarada para o pagamento da ajuda às sementes prevista no capítulo 9 do Regulamento (CE) n.º 1782/2003, a ajuda a pagar será reduzida do dobro da diferença constatada.
+2. Se se verificar que a superfície efectivamente cultivada com sementes é superior, em mais de 10 %, à superfície declarada para o pagamento da ajuda às sementes, prevista no capítulo 9 do título IV do Regulamento (CE) n.º 1782/2003, a ajuda a pagar será diminuída do dobro da diferença constatada.
 
 3. Sempre que se verificar que as irregularidades referidas nos n.ºs 1 e 2 são deliberadas por parte do agricultor, será recusada a totalidade do montante das ajudas referidas nos n.ºs 1 e 2.
 

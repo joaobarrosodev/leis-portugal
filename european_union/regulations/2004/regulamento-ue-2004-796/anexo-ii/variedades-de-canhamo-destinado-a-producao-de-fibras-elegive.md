@@ -38,7 +38,7 @@ b) Variedades de cânhamo destinado à produção de fibras admitidas durante a 
 
 Bialobrzeskie
 
-Chamaeleon ([^30^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0101))
+Chamaeleon ([^32^](http://publications.europa.eu/resource/cellar/2a24e574-a2db-4747-95eb-1a62a52dbd61.0010.03/DOC_1#E0101))
 
 Cannacomp
 
@@ -56,7 +56,7 @@ Finola
 
 Lipko
 
-Silesia ([^31^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0102))
+Silesia ([^33^](http://publications.europa.eu/resource/cellar/2a24e574-a2db-4747-95eb-1a62a52dbd61.0010.03/DOC_1#E0102))
 
 Tiborszállási
 

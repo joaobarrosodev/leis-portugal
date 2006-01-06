@@ -1,6 +1,6 @@
 ###### Artigo 13º — Requisitos especificamente aplicáveis ao pedido único
 
-1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE ([^20^](http://publications.europa.eu/resource/cellar/c8d244d7-c00b-4701-9850-9b05d079fb6b.0010.03/DOC_1#E0016)), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
+1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE ([^22^](http://publications.europa.eu/resource/cellar/2a24e574-a2db-4747-95eb-1a62a52dbd61.0010.03/DOC_1#E0016)), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
 
 Caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os referidos rótulos ou documentos devem ser apresentados até 30 de Junho.
 
@@ -39,3 +39,27 @@ c) A indicação da quantidade de semente certificada produzida, expressa em qui
 d) Uma cópia dos documentos comprovativos de que as quantidades de sementes referidas foram oficialmente certificadas; contudo, os Estados-Membros podem prever que essa informação possa ser apresentada até uma data ulterior, que não deverá ser posterior a [**►M1**](http://publications.europa.eu/resource/celex/32005R0239) 15 de Junho**◄** do ano seguinte ao da colheita.
 
 9. No caso dos pedidos relativos à ajuda complementar ao lúpulo prevista no artigo 68.ºA do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma indicação das superfícies correspondentes.
+
+10. No caso dos pedidos a título do pagamento específico para o algodão previsto no capítulo 10A do título IV do Regulamento (CE) n.º 1782/2003, o pedido único mencionará:
+
+a) O nome da variedade de semente de algodão utilizada;
+
+b) Se for caso disso, o nome e endereço da organização interprofissional aprovada da qual o agricultor seja membro.
+
+11. No caso dos pedidos a título da ajuda para os olivais prevista no capítulo 10B do título IV do Regulamento (CE) n.º 1782/2003, o pedido único mencionará, relativamente a cada parcela oleícola, o número e a localização na parcela:
+
+a) Das oliveiras arrancadas e substituídas;
+
+b) Das oliveiras arrancadas e não substituídas;
+
+c) Das oliveiras suplementares plantadas.
+
+12. No caso dos pedidos a título da ajuda ao tabaco prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, o pedido único incluirá:
+
+a) Uma cópia do contrato de cultura referido na alínea c) do artigo 110.ºK do Regulamento (CE) n.º 1782/2003 ou uma referência ao número de registo desse contrato;
+
+b) A indicação da variedade de tabaco cultivada em cada parcela agrícola;
+
+c) Uma cópia do atestado de controlo emitido pela autoridade competente, comprovativo da quantidade, em quilogramas, de folhas de tabaco secas entregue à empresa de primeira transformação.
+
+Os Estados-Membros podem estabelecer que as informações referidas na alínea c) possam ser apresentadas separadamente até uma data ulterior, mas o mais tardar no dia 15 de Maio do ano subsequente à colheita.

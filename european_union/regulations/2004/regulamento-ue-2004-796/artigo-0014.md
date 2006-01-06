@@ -12,6 +12,8 @@ Os Estados-Membros podem determinar que o primeiro e segundo parágrafos não se
 
 2. Em relação ao primeiro ano de aplicação do regime de pagamento único, os Estados-Membros podem derrogar do disposto nos artigos 12.º e 13.º caso os direitos ao pagamento ainda não estejam definitivamente estabelecidos na última data fixada para a apresentação do pedido único.
 
+A derrogação prevista no primeiro parágrafo também se aplica ao primeiro ano no caso dos novos sectores incluídos no regime de pagamento único, se os direitos ao pagamento ainda não estiverem definitivamente estabelecidos no tocante aos agricultores abrangidos por essa inclusão.
+
 3. Os Estados-Membros podem decidir que todos os pedidos de ajudas no âmbito do título IV do Regulamento (CE) n.º 1782/2003 sejam abrangidas pelo pedido único. Nesse caso, os capítulos II e III do presente título serão aplicáveis, *mutatis mutandis*, no respeitante aos requisitos específicos a que estão subordinados os pedidos de ajudas a título desses regimes.
 
 4. Cada Estado-membro determinará a dimensão mínima das parcelas agrícolas que podem ser objecto de um pedido. Contudo, a dimensão mínima não pode exceder 0,3 hectares.

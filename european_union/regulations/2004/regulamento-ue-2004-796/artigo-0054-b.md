@@ -1,0 +1,3 @@
+###### Artigo 54.ºB — Reduções e exclusões relativas ao pagamento específico para o algodão
+
+Sem prejuízo das reduções ou exclusões que devam ser aplicadas em conformidade com os artigos 51.º ou 53.º, se se verificar que um agricultor não respeitou as obrigações decorrentes dos n.^os^ 1 e 2 do artigo 171.ºAF do Regulamento (CE) n.º 1973/2004, esse agricultor perderá o direito ao acréscimo da ajuda previsto no n.º 2 do artigo 110.ºF do Regulamento (CE) n.º 1782/2003. Além disso, no que respeita ao agricultor em causa, a ajuda ao algodão por hectare elegível, em conformidade com o artigo 110.ºC, será diminuída do montante do acréscimo previsto no n.º 2 do artigo 110.ºF do Regulamento (CE) n.º 1782/2003.
