@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Selecção e provimento dos cargos de direcção intermédia](artigo-0005.md)
 
+[Artigo 5.º-A — Constituição e composição dos júris para recrutamento dos cargos de direcção intermédia ou equiparados](artigo-0005-a.md)
+
 [Artigo 6.º — Cargos de direcção específica](artigo-0006.md)
 
 [Artigo 7.º — Exercício de funções de coordenação](artigo-0007.md)
@@ -27,3 +29,5 @@
 [Artigo 12.º — Norma transitória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

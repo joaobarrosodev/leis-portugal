@@ -2,7 +2,7 @@
 
 1 - Sempre que a natureza, o âmbito e a dimensão dos serviços desconcentrados não justifiquem a criação dos cargos de direcção previstos nos artigos anteriores, podem ser criados por decreto regulamentar regional outros cargos de direcção na dependência directa do membro do Governo Regional ou do dirigente máximo do serviço onde se insere a respectiva unidade orgânica.
 
-2 - Os cargos a que se refere o número anterior são de 1.º e 2.º graus, com as seguintes áreas de recrutamento:
+2 - Os cargos a que se refere o número anterior, de 1.º e 2.º graus, são recrutados, mediante escolha, de acordo com as seguintes regras:
 
 a) Para os cargos de 1.º grau, o recrutamento faz-se de entre indivíduos de reconhecido mérito e competência na área, detentores de licenciatura ou curso superior que não configura grau de licenciatura, sendo remunerados pelo índice 830 do regime geral da função pública, sem prejuízo do disposto no número seguinte;
 
