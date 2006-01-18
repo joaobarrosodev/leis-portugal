@@ -1,3 +1,3 @@
-###### Artigo 13º
+###### Artigo 13.º
 
-Os artigos 14º, 15º e 16º são aplicáveis a partir do final do período de transição.
+Os artigos 10.º, 11.º, 14.º, 15.º e 16.º são aplicáveis a partir da respectiva data da passagem para as notas e moedas em euros em cada Estado-Membro participante.
