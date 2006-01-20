@@ -1,0 +1,7 @@
+###### Artigo 81.º — Excesso de financiamento
+
+1 - Se se verificar que, durante cinco anos consecutivos e por razões estruturais, o valor da quota-parte do fundo de pensões, correspondente ao financiamento de um plano de pensões de benefício definido ou, na parte aplicável aos planos de benefício definido, ao financiamento de um plano de pensões misto, excede anualmente uma percentagem do valor actual das responsabilidades totais, o montante do excesso pode ser devolvido ao associado, desde que se mantenha uma percentagem mínima de financiamento, nos termos que para o efeito sejam estabelecidos em norma regulamentar do Instituto de Seguros de Portugal.
+
+2 - A devolução ao associado do montante em excesso está sujeita a aprovação prévia do Instituto de Seguros de Portugal, requerida conjuntamente, de forma fundamentada, pela entidade gestora e pelo associado, devendo o requerimento ser acompanhado de um relatório do actuário responsável do plano de pensões envolvido.
+
+3 - Na decisão, o Instituto de Seguros de Portugal atende às circunstâncias concretas que em cada caso originaram o excesso de financiamento, tendo em consideração o interesse dos participantes e beneficiários, e não autoriza a devolução, quando tiver resultado, directa ou indirectamente, de uma mudança nos pressupostos ou métodos de cálculo do valor actual das responsabilidades, de uma alteração do plano de pensões ou de uma redução drástica do número de participantes em planos de pensões sem direitos adquiridos.
