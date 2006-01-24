@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-09-20 | leis-portugal (ato por identificar) |
 | 2003-10-18 | Portaria n.º 1199/2003 |
 | 2004-05-15 | Portaria n.º 508/2004 |
+| 2006-01-24 | Portaria n.º 84/2006 |
