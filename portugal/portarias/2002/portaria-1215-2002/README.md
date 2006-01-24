@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-09-04 | Portaria n.º 1215/2002 |
 | 2003-09-28 | Portaria n.º 1048/2003 |
+| 2006-01-24 | Portaria n.º 84/2006 |
