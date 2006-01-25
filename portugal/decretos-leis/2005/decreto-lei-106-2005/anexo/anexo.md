@@ -1,27 +1,7 @@
-## Anexo — (a que se refere o artigo 10.º)
+## Anexo — (a que se refere o n.º 2 do artigo 1.º)
 
-Características gerais de qualidade
+Características específicas de qualidade dos óleos de arroz, de bolota e de semente de tomate
 
-1 - Cor - característica do produto designado.
+(ver tabela no documento original)
 
-2 - Aroma e sabor - característicos do produto designado e isentos de aroma e sabor estranhos e de ranço.
-
-3 - Índice de acidez (expresso em mg de KOH/g):
-
-Gorduras e óleos virgens - máx. 4;
-
-Gorduras e óleos refinados - máx. 0,6.
-
-4 - Índice de peróxido (expresso em miliequivalente de oxigénio activo/kg):
-
-Gorduras e óleos virgens - máx. 15;
-
-Gorduras e óleos refinados sem antioxidantes - máx. 10.
-
-Características específicas de qualidade
-
-As que constam das tabelas seguintes:
-
-Da TABELA N.º 1 à TABELA N.º 4
-
-(ver tabelas no documento original)
+> Alterado pelo/a [Decreto-Lei n.º 13/2006 - Diário da República n.º 15/2006, Série I-A de 2006-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2006-538998), em vigor a partir de 2006-01-25

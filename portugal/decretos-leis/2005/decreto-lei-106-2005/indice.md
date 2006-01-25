@@ -46,4 +46,6 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
-[Anexo — (a que se refere o artigo 10.º)](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 2 do artigo 1.º)](anexo/anexo.md)
