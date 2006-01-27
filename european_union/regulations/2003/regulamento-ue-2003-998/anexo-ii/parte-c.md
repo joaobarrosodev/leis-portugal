@@ -1,6 +1,6 @@
 #### PARTE C
 
-AC — ilha da Ascensão
+AC — Ilha da Ascensão
 
 AE — Emirados Árabes Unidos
 
@@ -17,6 +17,8 @@ AW — Aruba
 BB — Barbados
 
 BH — Barém
+
+BL — Bielorrússia
 
 BM — Bermudas
 
@@ -36,13 +38,15 @@ JM — Jamaica
 
 JP — Japão
 
-KN — São Cristóvão e Nevis
+KN — Saint Kitts e Nevis
 
 KY — Ilhas Caimão
 
 MS — Monserrate
 
 MU — Maurícia
+
+MX — México
 
 NC — Nova Caledónia
 
@@ -52,15 +56,19 @@ PF — Polinésia Francesa
 
 PM — São Pedro e Miquelon
 
-RU — Federação Russa
+RO — Roménia
+
+RU — Federação da Rússia
 
 SG — Singapura
 
 SH — Santa Helena
 
+TT — Trindade e Tobago
+
 TW — Taiwan
 
-US — Estados Unidos da América
+US — Estados Unidos da América (incluindo GU — Guam)
 
 VC — São Vicente e Granadinas
 
