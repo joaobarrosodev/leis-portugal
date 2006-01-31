@@ -86,7 +86,7 @@
 
 ## ANEXO V
 
-### Códigos da Nomenclatura Combinada (NC) de produtos que contêm substâncias regulamentadas ([^9^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E0009))
+### Códigos da Nomenclatura Combinada (NC) de produtos que contêm substâncias regulamentadas ([^9^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E0009))
 
 [1. Equipamentos de ar condicionado para automóveis e camiões](anexo-v/1-equipamentos-de-ar-condicionado-para-automoveis-e-camioes.md)
 
@@ -152,22 +152,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0001)) JO C 286 de 15.9.1998, p. 6, e
+> ([^1^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0001)) JO C 286 de 15.9.1998, p. 6, e
 
 > JO C 83 de 25.3.1999, p. 4.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0002)) JO C 40 de 15.2.1999, p. 34.
+> ([^2^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0002)) JO C 40 de 15.2.1999, p. 34.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Dezembro de 1998 (JO C 98 de 9.4.1999, p. 266), confirmado em 16 de Setembro de 1999, posição comum do Conselho de 23 de Fevereiro de 1999 (JO C 123 de 4.5.1999, p. 28) e Decisão do Parlamento Europeu de 15 de Dezembro de 1999 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 13 de Junho de 2000 e Decisão do Conselho de 16 de Junho de 2000.
+> ([^3^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Dezembro de 1998 (JO C 98 de 9.4.1999, p. 266), confirmado em 16 de Setembro de 1999, posição comum do Conselho de 23 de Fevereiro de 1999 (JO C 123 de 4.5.1999, p. 28) e Decisão do Parlamento Europeu de 15 de Dezembro de 1999 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 13 de Junho de 2000 e Decisão do Conselho de 16 de Junho de 2000.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0004)) JO L 297 de 31.10.1988, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0004)) JO L 297 de 31.10.1988, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0005)) JO L 333 de 22.12.1994, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0005)) JO L 333 de 22.12.1994, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0007)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 955/1999 (JO L 119 de 7. 5.1999, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0007)) JO L 302 de 19.10.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 955/1999 (JO L 119 de 7. 5.1999, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0008)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE da Comissão (JO L 135 de 6.6.1996, p. 32).
+> ([^8^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0008)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE da Comissão (JO L 135 de 6.6.1996, p. 32).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#src.E0009)) Estes códigos pautais são fornecidos para orientação das autoridades aduaneiras dos Estados-Membros.
+> ([^9^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#src.E0009)) Estes códigos pautais são fornecidos para orientação das autoridades aduaneiras dos Estados-Membros.

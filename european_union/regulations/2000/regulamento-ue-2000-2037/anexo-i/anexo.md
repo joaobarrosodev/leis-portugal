@@ -1,6 +1,6 @@
 ## ANEXO I
 
-| Grupo | Substância | Potencial de empobrecimento do ozono [(^1^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1001) |  |
+| Grupo | Substância | Potencial de empobrecimento do ozono [(^1^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1001) |  |
 | --- | --- | --- | --- |
 | Grupo I | CFCl3 | (CFC-11) | 1,0 |
 | CF2Cl2 | (CFC-12) | 1,0 |  |
@@ -21,7 +21,7 @@
 | CF3Br | (halon-1301) | 10,0 |  |
 | C2F4Br2 | (halon-2402) | 6,0 |  |
 | Grupo IV | CCl4 | (tetracloreto de carbono) | 1,1 |
-| Grupo V | C2H3Cl3 [(^2^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1002) | (1,1,1-tricloroetano) | 0,1 |
+| Grupo V | C2H3Cl3 [(^2^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1002) | (1,1,1-tricloroetano) | 0,1 |
 | Grupo VI | CH3Br | (brometo de metilo) | 0,6 |
 | Grupo VII | CHFBr2 |  | 1,00 |
 | CHF2Br |  | 0,74 |  |
@@ -57,28 +57,28 @@
 | C3H5FBr2 |  | 0,4 |  |
 | C3H5F2Br |  | 0,8 |  |
 | C3H6FBr |  | 0,7 |  |
-| Grupo VIII | CHFCl2 | (HCFC-21) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,040 |
-| CHF2Cl | (HCFC-22) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,055 |  |
+| Grupo VIII | CHFCl2 | (HCFC-21) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,040 |
+| CHF2Cl | (HCFC-22) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,055 |  |
 | CH2FCl | (HCFC-31) | 0,020 |  |
 | C2HFCl4 | (HCFC-121) | 0,040 |  |
 | C2HF2Cl3 | (HCFC-122) | 0,080 |  |
-| C2HF3Cl2 | (HCFC-123) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,020 |  |
-| C2HF4Cl | (HCFC-124) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,022 |  |
+| C2HF3Cl2 | (HCFC-123) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,020 |  |
+| C2HF4Cl | (HCFC-124) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,022 |  |
 | C2H2FCl3 | (HCFC-131) | 0,050 |  |
 | C2H2F2Cl2 | (HCFC-132) | 0,050 |  |
 | C2H2F3Cl | (HCFC-133) | 0,060 |  |
 | C2H3FCl2 | (HCFC-141) | 0,070 |  |
-| CH3CFCl2 | (HCFC-141b) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,110 |  |
+| CH3CFCl2 | (HCFC-141b) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,110 |  |
 | C2H3F2Cl | (HCFC-142) | 0,070 |  |
-| CH3CF2Cl | (HCFC-142b) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,065 |  |
+| CH3CF2Cl | (HCFC-142b) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,065 |  |
 | C2H4FCl | (HCFC-151) | 0,005 |  |
 | C3HFCl6 | (HCFC-221) | 0,070 |  |
 | C3HF2Cl5 | (HCFC-222) | 0,090 |  |
 | C3HF3Cl4 | (HCFC-223) | 0,080 |  |
 | C3HF4Cl3 | (HCFC-224) | 0,090 |  |
 | C3HF5Cl2 | (HCFC-225) | 0,070 |  |
-| CF3CF2CHCl2 | (HCFC-225ca) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,025 |  |
-| CF2ClCF2CHClF | (HCFC-225cb) [(^3^)](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E1003) | 0,033 |  |
+| CF3CF2CHCl2 | (HCFC-225ca) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,025 |  |
+| CF2ClCF2CHClF | (HCFC-225cb) [(^3^)](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E1003) | 0,033 |  |
 | C3HF6Cl | (HCFC-226) | 0,100 |  |
 | C3H2FCl5 | (HCFC-231) | 0,090 |  |
 | C3H2F2Cl4 | (HCFC-232) | 0,100 |  |

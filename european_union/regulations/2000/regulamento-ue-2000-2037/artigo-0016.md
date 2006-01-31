@@ -20,4 +20,4 @@ serão recuperadas para destruição através de tecnologias aprovadas pelas par
 
 6. Os Estados-Membros apresentarão à Comissão, até 31 de Dezembro de 2001 e seguidamente em relação a cada período de 12 meses, um relatório sobre os sistemas que tenham criado para a recuperação de substâncias regulamentadas usadas e sobre as quantidades de substâncias regulamentadas usadas que tenham recuperado, reciclado, valorizado ou destruído.
 
-7. O presente artigo é aplicável sem prejuízo do disposto na Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^8^](http://publications.europa.eu/resource/cellar/420b292d-2b84-4b17-91c0-e69f54c09f59.0010.03/DOC_1#E0008)), nem das medidas tomadas ao abrigo do n.º 2 do artigo 2.º da mesma directiva.
+7. O presente artigo é aplicável sem prejuízo do disposto na Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^8^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E0008)), nem das medidas tomadas ao abrigo do n.º 2 do artigo 2.º da mesma directiva.
