@@ -1,3 +1,0 @@
-## ANEXO V — PRAZOS PARA APLICAÇÃO DAS MEDIDAS DE TRANSPOSIÇÃO
-
-/* Quadros: ver JO */

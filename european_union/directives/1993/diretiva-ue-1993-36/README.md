@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-08-09 | Directiva 93/36/CEE do Conselho, de 14 de Junho de 1993 |
+| 2006-01-31 | leis-portugal (ato por identificar) |
