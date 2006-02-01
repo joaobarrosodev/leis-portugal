@@ -188,7 +188,7 @@
 
 [Artigo 73.º — Carreira médica hospitalar](artigo-0073.md)
 
-[Artigo 74.º — Internato complementar](artigo-0074.md)
+[Artigo 74.º — Formação médica com vista à especialização em medicina legal](artigo-0074.md)
 
 #### Secção II — Especialistas superiores de medicina legal e técnicos-ajudantes de medicina legal
 
