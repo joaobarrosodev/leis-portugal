@@ -1,0 +1,3 @@
+###### Artigo 11.º — Confidencialidade
+
+Caso a informação seja mantida confidencial por um Estado-Membro nos termos do artigo 4.º da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente [([^10])](http://publications.europa.eu/resource/cellar/a346ea24-b297-404e-95a7-b3ab1880f456.0017.03/DOC_1#ntr10-L_2006033PT.01000101-E0010), esse Estado-Membro indicará no relatório a apresentar nos termos do n.º 2 do artigo 7.º do presente regulamento, por ano de referência e por estabelecimento que solicita a confidencialidade, qual o tipo de informação retidas e a razão da sua retenção.

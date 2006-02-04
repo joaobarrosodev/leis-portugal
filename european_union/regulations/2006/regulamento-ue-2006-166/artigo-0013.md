@@ -1,0 +1,3 @@
+###### Artigo 13.º — Acesso à justiça
+
+O acesso à justiça no âmbito do acesso do público a informações sobre ambiente é assegurado nos termos do artigo 6.º da Directiva 2003/4/CE e, caso estejam envolvidas as instituições comunitárias, nos termos dos artigos 6.º, 7.º e 8.º do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão [([^11])](http://publications.europa.eu/resource/cellar/a346ea24-b297-404e-95a7-b3ab1880f456.0017.03/DOC_1#ntr11-L_2006033PT.01000101-E0011).
