@@ -23,3 +23,7 @@ i) Equilíbrio na distribuição das cargas horárias de cada um dos três anos 
 j) Racionalidade da carga horária lectiva semanal;
 
 l) Alargamento da duração dos tempos lectivos, de forma a permitir maior diversidade de metodologias e estratégias de ensino e melhor consolidação das aprendizagens.
+
+m) Introdução opcional da língua estrangeira de iniciação nos cursos de nível secundário de educação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/2006 - Diário da República n.º 26/2006, Série I-A de 2006-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2006-551873), em vigor a partir de 2006-02-07

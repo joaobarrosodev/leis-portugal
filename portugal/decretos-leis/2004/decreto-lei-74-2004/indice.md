@@ -47,3 +47,7 @@
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

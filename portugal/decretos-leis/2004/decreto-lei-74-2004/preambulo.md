@@ -35,5 +35,3 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 26 de Maio.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido na alínea e) do n.º 1 do artigo 59.º da Lei n.º 46/86, de 14 de Outubro, na redacção que lhe foi dada pela Lei n.º 115/97, de 19 de Setembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Decreto-Lei n.º 139/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2012-178548) A revogação do presente Decreto-Lei, produz efeitos a partir do ano letivo de 2012-2013.

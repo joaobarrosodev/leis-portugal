@@ -10,18 +10,14 @@ a) A avaliação sumativa interna, da responsabilidade dos professores e dos ór
 
 b) A avaliação sumativa externa, da responsabilidade dos competentes serviços centrais do Ministério da Educação, concretizada na realização de exames finais nacionais.
 
-4 - Sem prejuízo do disposto no número seguinte, a avaliação sumativa externa realiza-se no ano terminal da respectiva disciplina e aplica-se aos alunos de todos os cursos do nível secundário de educação previstos no presente diploma, nos termos seguintes:
+4 - A avaliação sumativa externa realiza-se no ano terminal da respectiva disciplina e aplica-se aos alunos dos cursos científico-humanísticos, excluindo os do ensino recorrente, nos termos seguintes:
 
-a) Em todos os cursos, na disciplina de Português;
+a) Na disciplina de Português da componente de formação geral;
 
-b) Em todos os cursos, com excepção dos cursos profissionais, na disciplina de Filosofia, da componente de formação geral;
+b) Na disciplina trienal e nas duas disciplinas bienais da componente de formação específica.
 
-c) Nos cursos científico-humanísticos, incluindo de ensino recorrente, na disciplina trienal e numa das disciplinas bienais estruturantes da componente de formação específica;
+5 - (Revogado.)
 
-d) Nos cursos tecnológicos, incluindo de ensino recorrente, na disciplina trienal da componente de formação científica;
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/2006 - Diário da República n.º 26/2006, Série I-A de 2006-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2006-551873), em vigor a partir de 2006-02-07
 
-e) Nos cursos artísticos especializados, incluindo de ensino recorrente, numa das disciplinas da componente de formação científica;
-
-f) Nos cursos profissionais, em duas disciplinas da componente de formação científica.
-
-5 - A modalidade de avaliação referida no número anterior não se aplica aos alunos dos cursos de ensino recorrente e profissional que não pretendam prosseguir estudos no ensino superior.
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2004 - Diário da República n.º 122/2004, Série I-A de 2004-05-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2004-252206), produz efeitos a partir de 2004-03-31
