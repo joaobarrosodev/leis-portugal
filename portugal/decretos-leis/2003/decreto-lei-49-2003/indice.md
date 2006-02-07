@@ -28,7 +28,7 @@
 
 ##### Subsecção I — Serviços centrais
 
-[Artigo 9.º — Centro Nacional de Operações de Socorro](artigo-0009.md)
+[Artigo 9.º — Comando Nacional de Operações de Socorro](artigo-0009.md)
 
 [Artigo 10.º — Divisão de Vigilância e Alerta](artigo-0010.md)
 
@@ -70,7 +70,7 @@
 
 ##### Subsecção II — Serviços distritais
 
-[Artigo 29.º — Centros distritais de operações de socorro](artigo-0029.md)
+[Artigo 29.º — Comandos distritais de operações de socorro](artigo-0029.md)
 
 [Artigo 30.º — Atribuições](artigo-0030.md)
 
@@ -102,7 +102,7 @@
 
 [Artigo 41.º — Quadro de pessoal](artigo-0041.md)
 
-[Artigo 42.º — Recrutamento de coordenadores](artigo-0042.md)
+[Artigo 42.º — Recrutamento do comandante, do 2.º comandante e dos adjuntos de operações](artigo-0042.md)
 
 [Artigo 43.º — Provimento dos coordenadores](artigo-0043.md)
 
@@ -119,6 +119,8 @@
 [Artigo 48.º — Financiamento dos corpos de bombeiros](artigo-0048.md)
 
 [Artigo 49.º — Escola Nacional de Bombeiros](artigo-0049.md)
+
+[Artigo 49.º-A — Recrutamento excepcional transitório](artigo-0049-a.md)
 
 [Artigo 50.º — Transição do pessoal](artigo-0050.md)
 

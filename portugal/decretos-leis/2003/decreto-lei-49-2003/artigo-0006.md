@@ -35,3 +35,7 @@ o) Exercer as demais competências previstas na lei e as que lhe sejam delegadas
 3 - O presidente é nomeado ouvida a Associação Nacional de Municípios Portugueses e a Liga dos Bombeiros Portugueses.
 
 4 - O presidente é substituído, na sua ausência ou impedimento, pelo vice-presidente que indicar ao Ministro da Administração Interna.
+
+5 - O presidente pode ser autorizado, no despacho de nomeação, a acumular uma actividade privada não incompatível com o conteúdo funcional do cargo e sem prejuízo do serviço, desde que indispensável para garantir a manutenção de uma aptidão técnica profissional específica.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 21/2006 - Diário da República n.º 24/2006, Série I-A de 2006-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2006-552522), em vigor a partir de 2006-02-07
