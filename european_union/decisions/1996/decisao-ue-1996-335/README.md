@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-06-01 | eu:celex:31996D0335:por |
+| 2006-02-09 | DECISÃO DA COMISSÃO de 9 de Fevereiro de 2006 |
