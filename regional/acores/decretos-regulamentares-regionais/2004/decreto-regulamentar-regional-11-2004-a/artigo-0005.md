@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Correcção de dissonâncias e anomalias arquitectónicas
 
-1 - São objecto de comparticipação até ao valor máximo de 50% do custo total de intervenção os imóveis com dissonâncias que prejudiquem o conjunto construído e que se encontrem nesse estado à data de entrada em vigor do Plano Especial de Ordenamento da Paisagem Protegida de Interesse Regional da Cultura da Vinha da Ilha do Pico.
+1 - São objecto de comparticipação até ao valor máximo de 50% do custo total de intervenção os imóveis com dissonâncias que prejudiquem o conjunto construído.
 
 2 - Podem ser objecto da comparticipação prevista no número anterior os imóveis cujos proprietários aceitem corrigir as dissonâncias arquitectónicas, desde que se verifiquem cumulativamente as seguintes condições:
 
@@ -15,3 +15,5 @@ b) A intervenção esteja conforme o determinado por despacho do membro do Gover
 a) A intervenção tenha parecer favorável da comissão directiva;
 
 b) A intervenção esteja conforme o determinado por despacho do membro do Governo Regional competente em matéria de ambiente e dela resulte claro benefício para o enquadramento do núcleo e para a paisagem envolvente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2006/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2006-553612), publicado em 2006-02-09.
