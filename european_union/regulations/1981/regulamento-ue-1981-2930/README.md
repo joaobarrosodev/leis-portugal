@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1981-10-13 | Regulamento (CEE) nº 2930/81 da Comissão, de 12 de Outubro de 1981 |
+| 2006-02-10 | leis-portugal (ato por identificar) |
