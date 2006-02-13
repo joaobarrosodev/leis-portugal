@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME ESPECIAL DE TRIBUTAÇÃO DOS RENDIMENTOS DE VALORES MOBILIÁRIOS REPRESENTATIVOS DE DÍVIDA
 
 #### Secção I — Objecto, definições e âmbito
