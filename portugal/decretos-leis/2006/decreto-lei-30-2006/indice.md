@@ -1,0 +1,203 @@
+# Decreto-Lei n.º 30/2006
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito](artigo-0002.md)
+
+[Artigo 3.º — Definições](artigo-0003.md)
+
+[Artigo 4.º — Objectivo e princípios gerais](artigo-0004.md)
+
+[Artigo 5.º — Obrigações de serviço público](artigo-0005.md)
+
+[Artigo 6.º — Protecção dos consumidores](artigo-0006.md)
+
+[Artigo 7.º — Protecção do ambiente](artigo-0007.md)
+
+[Artigo 8.º — Medidas de salvaguarda](artigo-0008.md)
+
+[Artigo 9.º — Competências do Governo](artigo-0009.md)
+
+### Capítulo II — Organização, regime de actividades e funcionamento
+
+#### Secção I — Composição do Sistema Nacional de Gás Natural
+
+[Artigo 10.º — Sistema Nacional de Gás Natural](artigo-0010.md)
+
+[Artigo 11.º — Rede pública de gás natural](artigo-0011.md)
+
+[Artigo 12.º — Utilidade pública das infra-estruturas da RPGN](artigo-0012.md)
+
+[Artigo 13.º — Actividades do SNGN](artigo-0013.md)
+
+[Artigo 14.º — Intervenientes no SNGN](artigo-0014.md)
+
+#### Secção II — Exploração de redes de transporte, de infra-estruturas de armazenamento subterrâneo e de terminais de GNL
+
+##### Subsecção I — Regime de exercício, composição e operação
+
+[Artigo 15.º — Regime de exercício](artigo-0015.md)
+
+[Artigo 16.º — Composição da rede de transporte, infra-estruturas de armazenamento subterrâneo e terminais de GNL](artigo-0016.md)
+
+[Artigo 17.º — Gestão técnica global do SNGN](artigo-0017.md)
+
+[Artigo 18.º — Operador de terminal de GNL](artigo-0018.md)
+
+[Artigo 19.º — Operador de armazenamento subterrâneo](artigo-0019.md)
+
+[Artigo 20.º — Operador da rede de transporte](artigo-0020.md)
+
+[Artigo 21.º — Separação jurídica e patrimonial das actividades](artigo-0021.md)
+
+[Artigo 22.º — Qualidade de serviço](artigo-0022.md)
+
+##### Subsecção II — Ligação e acesso às infra-estruturas da RNTIAT
+
+##### Subsecção III — Relacionamento comercial
+
+[Artigo 24.º — Acesso às infra-estruturas da RNTIAT](artigo-0024.md)
+
+##### Subsecção IV — Planeamento
+
+[Artigo 25.º — Relacionamento das concessionárias da RNTIAT](artigo-0025.md)
+
+[Artigo 26.º — Planeamento da RNTIAT](artigo-0026.md)
+
+#### Secção III — Exploração das redes de distribuição de gás natural
+
+##### Subsecção I — Regime de exercício, composição e operação
+
+[Artigo 27.º — Regime de exercício](artigo-0027.md)
+
+[Artigo 28.º — Composição das redes de distribuição](artigo-0028.md)
+
+[Artigo 29.º — Operação da rede de distribuição](artigo-0029.md)
+
+[Artigo 30.º — Operador de rede de distribuição](artigo-0030.md)
+
+[Artigo 31.º — Separação jurídica da actividade de distribuição](artigo-0031.md)
+
+[Artigo 32.º — Qualidade de serviço](artigo-0032.md)
+
+##### Subsecção II — Ligação e acesso às redes de distribuição
+
+[Artigo 33.º — Ligação às redes de distribuição](artigo-0033.md)
+
+[Artigo 34.º — Acesso às redes de distribuição](artigo-0034.md)
+
+##### Subsecção III — Relacionamento comercial
+
+[Artigo 35.º — Relacionamento das concessionárias e licenciadas das redes de distribuição](artigo-0035.md)
+
+##### Subsecção IV — Planeamento das redes de distribuição
+
+[Artigo 36.º — Planeamento das redes de distribuição](artigo-0036.md)
+
+#### Secção IV — Comercialização de gás natural
+
+##### Subsecção I — Regime do exercício
+
+[Artigo 37.º — Regime do exercício](artigo-0037.md)
+
+[Artigo 38.º — Separação jurídica da actividade](artigo-0038.md)
+
+##### Subsecção II — Relacionamento comercial
+
+[Artigo 39.º — Relacionamento dos comercializadores de gás natural](artigo-0039.md)
+
+##### Subsecção III — Comercializador de último recurso
+
+[Artigo 40.º — Exercício da actividade de comercialização de último recurso](artigo-0040.md)
+
+[Artigo 41.º — Separação jurídica da actividade de comercializador de último recurso](artigo-0041.md)
+
+[Artigo 42.º — Obrigação de fornecimento de gás natural](artigo-0042.md)
+
+[Artigo 43.º — Relacionamento comercial do comercializador de último recurso](artigo-0043.md)
+
+#### Secção V — Gestão de mercados organizados
+
+[Artigo 44.º — Regime de exercício](artigo-0044.md)
+
+[Artigo 45.º — Deveres dos operadores de mercados](artigo-0045.md)
+
+[Artigo 46.º — Integração da gestão de mercados organizados](artigo-0046.md)
+
+### Capítulo III — Consumidores
+
+[Artigo 47.º — Direitos](artigo-0047.md)
+
+[Artigo 48.º — Direitos de informação](artigo-0048.md)
+
+[Artigo 49.º — Deveres](artigo-0049.md)
+
+### Capítulo IV — Regulação
+
+#### Secção I — Disposições e atribuições gerais
+
+[Artigo 50.º — Finalidade da regulação do SNGN](artigo-0050.md)
+
+[Artigo 51.º — Incumbência da regulação](artigo-0051.md)
+
+[Artigo 52.º — Atribuições da regulação](artigo-0052.md)
+
+[Artigo 53.º — Direito de acesso à informação](artigo-0053.md)
+
+[Artigo 54.º — Dever de informação](artigo-0054.md)
+
+#### Secção II — Sistema tarifário
+
+[Artigo 55.º — Princípios aplicáveis ao cálculo e à fixação das tarifas](artigo-0055.md)
+
+[Artigo 56.º — Regulamento Tarifário](artigo-0056.md)
+
+### Capítulo V — Segurança do abastecimento
+
+[Artigo 57.º — Monitorização da segurança do abastecimento](artigo-0057.md)
+
+[Artigo 58.º — Reservas de segurança de gás natural](artigo-0058.md)
+
+### Capítulo VI — Prestação de informação
+
+[Artigo 59.º — Deveres](artigo-0059.md)
+
+### Capítulo VII — Regiões Autónomas
+
+[Artigo 60.º — Âmbito de aplicação do decreto-lei às Regiões Autónomas](artigo-0060.md)
+
+[Artigo 61.º — Extensão da regulação às Regiões Autónomas](artigo-0061.md)
+
+[Artigo 62.º — Aplicação da regulamentação](artigo-0062.md)
+
+[Artigo 63.º — Adaptação específica às Regiões Autónomas](artigo-0063.md)
+
+### Capítulo VIII — Regime transitório
+
+[Artigo 64.º — Abertura do mercado](artigo-0064.md)
+
+[Artigo 65.º — Modificação do actual contrato de concessão da rede de alta pressão](artigo-0065.md)
+
+[Artigo 66.º — Concessões e licenças de distribuição de gás natural](artigo-0066.md)
+
+[Artigo 67.º — Atribuição transitória da qualidade de comercializador de último recurso](artigo-0067.md)
+
+### Capítulo IX — Disposições finais
+
+[Artigo 68.º — Arbitragem](artigo-0068.md)
+
+[Artigo 69.º — Garantias](artigo-0069.md)
+
+[Artigo 70.º — Regime sancionatório](artigo-0070.md)
+
+[Artigo 71.º — Regulamentação](artigo-0071.md)
+
+[Artigo 72.º — Operação logística de mudança de comercializador de gás natural](artigo-0072.md)
+
+[Artigo 73.º — Norma revogatória](artigo-0073.md)
+
+[Artigo 74.º — Entrada em vigor](artigo-0074.md)
