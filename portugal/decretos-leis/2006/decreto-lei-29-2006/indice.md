@@ -1,0 +1,211 @@
+# Decreto-Lei n.º 29/2006
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
+
+[Artigo 3.º — Definições](artigo-0003.md)
+
+[Artigo 4.º — Objectivo e princípios gerais](artigo-0004.md)
+
+[Artigo 5.º — Obrigações de serviço público](artigo-0005.md)
+
+[Artigo 6.º — Protecção dos consumidores](artigo-0006.md)
+
+[Artigo 7.º — Protecção do ambiente](artigo-0007.md)
+
+[Artigo 8.º — Medidas de salvaguarda](artigo-0008.md)
+
+[Artigo 9.º — Competências do Governo](artigo-0009.md)
+
+### Capítulo II — Organização, regime de actividades e funcionamento
+
+#### Secção I — Produção de electricidade
+
+##### Subsecção I — Regime de exercício e classificação
+
+[Artigo 15.º — Regime de exercício](artigo-0015.md)
+
+[Artigo 16.º — Classificação](artigo-0016.md)
+
+[Artigo 17.º — Produção de electricidade em regime ordinário](artigo-0017.md)
+
+[Artigo 18.º — Produção de electricidade em regime especial](artigo-0018.md)
+
+##### Subsecção II — Relacionamento comercial
+
+[Artigo 19.º — Relacionamento dos produtores de electricidade em regime ordinário](artigo-0019.md)
+
+[Artigo 20.º — Relacionamento dos produtores de electricidade em regime especial](artigo-0020.md)
+
+#### Secção II — Exploração das redes de transporte de electricidade
+
+##### Subsecção I — Regime de exercício, constituição e operação
+
+[Artigo 21.º — Regime de exercício](artigo-0021.md)
+
+[Artigo 22.º — Composição da RNT](artigo-0022.md)
+
+[Artigo 23.º — Gestão técnica global do SEN](artigo-0023.md)
+
+[Artigo 24.º — Operador da RNT](artigo-0024.md)
+
+[Artigo 25.º — Separação jurídica e patrimonial da actividade de transporte](artigo-0025.md)
+
+[Artigo 26.º — Qualidade de serviço](artigo-0026.md)
+
+##### Subsecção II — Ligação e acesso às redes de transporte
+
+[Artigo 27.º — Ligação às redes](artigo-0027.md)
+
+[Artigo 28.º — Acesso à rede nacional de transporte](artigo-0028.md)
+
+##### Subsecção III — Relacionamento comercial
+
+[Artigo 29.º — Relacionamento da concessionária da RNT](artigo-0029.md)
+
+##### Subsecção IV — Planeamento
+
+[Artigo 30.º — Planeamento da RNT](artigo-0030.md)
+
+#### Secção III — Exploração das redes de distribuição de electricidade
+
+##### Subsecção I — Regime de exercício, instalações e operação
+
+[Artigo 31.º — Regime de exercício](artigo-0031.md)
+
+[Artigo 32.º — Composição da rede de distribuição em MT e AT](artigo-0032.md)
+
+[Artigo 33.º — Composição das redes de distribuição em BT](artigo-0033.md)
+
+[Artigo 34.º — Operação da rede de distribuição](artigo-0034.md)
+
+[Artigo 35.º — Operador de rede de distribuição](artigo-0035.md)
+
+[Artigo 36.º — Separação jurídica da actividade de distribuição](artigo-0036.md)
+
+[Artigo 37.º — Qualidade de serviço](artigo-0037.md)
+
+##### Subsecção II — Ligação e acesso às redes de distribuição
+
+[Artigo 38.º — Ligação às redes de distribuição MT, AT e BT](artigo-0038.md)
+
+[Artigo 39.º — Acesso às redes de distribuição](artigo-0039.md)
+
+##### Subsecção III — Relacionamento comercial
+
+[Artigo 40.º — Relacionamento das concessionárias das redes de distribuição](artigo-0040.md)
+
+##### Subsecção IV — Planeamento das redes de distribuição
+
+[Artigo 41.º — Planeamento das redes de distribuição](artigo-0041.md)
+
+#### Secção IV — Comercialização de electricidade
+
+##### Subsecção I — Regime do exercício
+
+[Artigo 42.º — Regime de exercício](artigo-0042.md)
+
+[Artigo 43.º — Separação jurídica da actividade](artigo-0043.md)
+
+##### Subsecção II — Relacionamento comercial
+
+[Artigo 44.º — Relacionamento dos comercializadores de electricidade](artigo-0044.md)
+
+[Artigo 45.º — Rotulagem da electricidade](artigo-0045.md)
+
+##### Subsecção III — Comercializador de último recurso
+
+[Artigo 46.º — Exercício da actividade de comercialização de último recurso](artigo-0046.md)
+
+[Artigo 47.º — Separação jurídica da actividade de comercializador de último recurso](artigo-0047.md)
+
+[Artigo 48.º — Obrigação de fornecimento de electricidade](artigo-0048.md)
+
+[Artigo 49.º — Relacionamento comercial do comercializador de último recurso](artigo-0049.md)
+
+#### Secção V — Gestão de mercados organizados
+
+[Artigo 50.º — Regime de exercício](artigo-0050.md)
+
+[Artigo 51.º — Deveres dos operadores de mercados](artigo-0051.md)
+
+[Artigo 52.º — Integração da gestão de mercados organizados](artigo-0052.md)
+
+### Capítulo III — Consumidores
+
+[Artigo 53.º — Direitos](artigo-0053.md)
+
+[Artigo 54.º — Direitos de informação](artigo-0054.md)
+
+[Artigo 55.º — Deveres](artigo-0055.md)
+
+### Capítulo IV — Regulação
+
+#### Secção I — Disposições e atribuições gerais
+
+[Artigo 56.º — Finalidade da regulação do sistema eléctrico nacional](artigo-0056.md)
+
+[Artigo 57.º — Incumbência da regulação](artigo-0057.md)
+
+[Artigo 58.º — Atribuições da regulação](artigo-0058.md)
+
+[Artigo 59.º — Direito de acesso à informação](artigo-0059.md)
+
+[Artigo 60.º — Dever de informação](artigo-0060.md)
+
+#### Secção II — Sistema tarifário
+
+[Artigo 61.º — Princípios aplicáveis ao cálculo e à fixação das tarifas](artigo-0061.md)
+
+[Artigo 62.º — Regulamento tarifário](artigo-0062.md)
+
+### Capítulo V — Segurança do abastecimento
+
+[Artigo 63.º — Monitorização da segurança do abastecimento](artigo-0063.md)
+
+[Artigo 64.º — Segurança do fornecimento](artigo-0064.md)
+
+### Capítulo VI — Prestação de informação
+
+[Artigo 65.º — Deveres](artigo-0065.md)
+
+### Capítulo VII — Regiões Autónomas
+
+[Artigo 66.º — Âmbito de aplicação e órgãos competentes](artigo-0066.md)
+
+[Artigo 67.º — Extensão da regulação às Regiões Autónomas](artigo-0067.md)
+
+[Artigo 68.º — Aplicação da regulamentação](artigo-0068.md)
+
+### Capítulo VIII — Regime transitório
+
+[Artigo 69.º — Contrato de concessão da RNT](artigo-0069.md)
+
+[Artigo 70.º — Licença de distribuição de electricidade em MT E AT](artigo-0070.md)
+
+[Artigo 71.º — Concessões de distribuição de electricidade em BT](artigo-0071.md)
+
+[Artigo 72.º — Manutenção do equilíbrio contratual dos contratos de aquisição de energia](artigo-0072.md)
+
+[Artigo 73.º — Atribuição transitória da qualidade de comercializador de último recurso](artigo-0073.md)
+
+### Capítulo IX — Disposições finais
+
+[Artigo 74.º — Arbitragem](artigo-0074.md)
+
+[Artigo 75.º — Garantias](artigo-0075.md)
+
+[Artigo 76.º — Regime sancionatório](artigo-0076.md)
+
+[Artigo 77.º — Regulamentação](artigo-0077.md)
+
+[Artigo 78.º — Operação logística de mudança de comercializador de electricidade](artigo-0078.md)
+
+[Artigo 79.º — Norma revogatória](artigo-0079.md)
+
+[Artigo 80.º — Entrada em vigor](artigo-0080.md)
