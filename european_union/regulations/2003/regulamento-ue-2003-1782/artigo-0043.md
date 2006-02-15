@@ -12,7 +12,7 @@ a) Em relação às ajudas à fécula de batata, às forragens secas, às sement
 
 b) A totalidade da superfície forrageira durante o período de referência.
 
-3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0025)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
+3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0025)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
 
 — os edifícios, os bosques, os lagos e os caminhos;
 

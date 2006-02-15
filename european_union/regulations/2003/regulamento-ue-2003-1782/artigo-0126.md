@@ -24,27 +24,27 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 
 | Bélgica | 394 253 |
 | --- | --- |
-| República Checa [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 90 300 |
+| República Checa [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 90 300 |
 | Dinamarca | 112 932 |
 | Alemanha | 639 535 |
-| Estónia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 13 416 |
+| Estónia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 13 416 |
 | Grécia | 138 005 |
-| Espanha [(^2^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0047) | 1 441 539 |
-| França [(^3^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0048) | 3 779 866 |
+| Espanha [(^2^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0047) | 1 441 539 |
+| França [(^3^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0048) | 3 779 866 |
 | Irlanda | 1 102 620 |
 | Itália | 621 611 |
-| Chipre [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 500 |
-| Letónia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 19 368 |
-| Lituânia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 47 232 |
+| Chipre [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 500 |
+| Letónia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 19 368 |
+| Lituânia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 47 232 |
 | Luxemburgo | 18 537 |
-| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 117 000 |
-| Malta [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 454 |
+| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 117 000 |
+| Malta [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 454 |
 | Países Baixos | 63 236 |
 | Áustria | 375 000 |
-| Polónia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 325 581 |
-| Portugal [(^4^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0049) [(^5^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0050) | 416 539 |
-| Eslovénia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 86 384 |
-| Eslováquia [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0046) | 28 080 |
+| Polónia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 325 581 |
+| Portugal [(^4^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0049) [(^5^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0050) | 416 539 |
+| Eslovénia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 86 384 |
+| Eslováquia [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0046) | 28 080 |
 | Finlândia | 55 000 |
 | Suécia | 155 000 |
 | Reino Unido | 1 699 511 |

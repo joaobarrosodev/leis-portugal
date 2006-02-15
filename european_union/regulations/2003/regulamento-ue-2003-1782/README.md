@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-01 | REGULAMENTO (CE) N. o 583/2004 e mais 1 ato |
 | 2005-02-03 | REGULAMENTO (CE) N. o 2217/2004 e mais 1 ato |
 | 2006-01-01 | REGULAMENTO (CE) N. o 2183/2005 |
+| 2006-02-15 | REGULAMENTO (CE) N. o 247/2006 e mais 1 ato |

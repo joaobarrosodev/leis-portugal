@@ -6,25 +6,33 @@ Os suplementos de prémio só podem ser concedidos a título de montante supleme
 
 2. Pagamentos complementares: montantes globais expressos em milhões de euros:
 
-|  | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/a1965707-919c-4cde-9c4d-e71f37f04b5b.0010.03/DOC_1#E0036) |
+| Estados-Membros | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0158) |
 | --- | --- | --- | --- |
 | Bélgica | 12,12 | 24,30 | 36,45 |
+| República Checa | 9,817 | 19,687 | 29,530 |
 | Dinamarca | 16,31 | 32,70 | 49,05 |
-| [▼M3](http://publications.europa.eu/resource/celex/32004R2217) |  |  |  |
-| Alemanha | 101,99 | 204,52 | 306,78 |
-| [▼B](http://publications.europa.eu/resource/celex/32003R1782) |  |  |  |
+| Alemanha | 101,99 | 204,53 | 306,79 |
+| Estónia | 2,286 | 4,584 | 6,876 |
 | Grécia | 2,31 | 4,63 | 6,94 |
 | Espanha | 20,38 | 40,86 | 61,29 |
 | França | 88,70 | 177,89 | 266,84 |
 | Irlanda | 19,20 | 38,50 | 57,76 |
 | Itália | 36,34 | 72,89 | 109,33 |
+| Chipre | 0,531 | 1,066 | 1,599 |
+| Letónia | 2,545 | 5,104 | 7,656 |
+| Lituânia | 6,028 | 12,089 | 18,133 |
 | Luxemburgo | 0,98 | 1,97 | 2,96 |
+| Hungria | 7,127 | 14,293 | 21,440 |
+| Malta | 0,178 | 0,357 | 0,536 |
 | Países Baixos | 40,53 | 81,29 | 121,93 |
-| [▼M3](http://publications.europa.eu/resource/celex/32004R2217) |  |  |  |
-| Áustria | 10,06 | 20,19 | 30,28 |
-| [▼B](http://publications.europa.eu/resource/celex/32003R1782) |  |  |  |
+| Áustria | 10,06 | 20,18 | 30,27 |
+| Polónia | 32,808 | 65,796 | 98,694 |
 | Portugal | 6,85 | 13,74 | 20,62 |
+| Eslovénia | 2,051 | 4,114 | 6,170 |
+| Eslováquia | 3,709 | 7,438 | 11,157 |
 | Finlândia | 8,81 | 17,66 | 26,49 |
 | Suécia | 12,09 | 24,24 | 36,37 |
 | Reino Unido | 53,40 | 107,09 | 160,64 |
 | (^1^)E, em caso de aplicação do artigo 70.º, anos civis seguintes. |  |  |  |
+
+Nos novos Estados-Membros, os montantes globais são aplicados segundo o calendário de aumentos estabelecido no artigo 143.ºA.

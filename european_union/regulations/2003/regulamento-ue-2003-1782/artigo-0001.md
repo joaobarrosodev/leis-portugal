@@ -6,4 +6,6 @@ O presente regulamento estabelece:
 
 — um apoio ao rendimento dos agricultores (a seguir designado por «regime de pagamento único»),
 
+— um apoio ao rendimento dos agricultores dos novos Estados-Membros, simplificado e de carácter transitório (a seguir designado «regime de pagamento único por superfície»),
+
 — regimes de apoio aos agricultores que produzem trigo duro, proteaginosas, arroz, frutos de casca rija, culturas energéticas, batata para fécula, leite, sementes, culturas arvenses, carne de ovino e de caprino, carne de bovino, leguminosas para grão, algodão, tabaco, lúpulo e aos olivicultores.

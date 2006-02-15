@@ -10,6 +10,6 @@ c) Relativamente ao qual não sejam pedidos, para o mesmo ano, pagamentos a tít
 
 2. A superfície de pastagens permanentes numa região relativamente à qual podem ser concedidos pagamentos por superfície não excede a superfície de base regional correspondente.
 
-As superfícies de base regionais são estabelecidas pelos Estados-Membros com base no número médio de hectares de pastagens permanentes disponíveis para a criação de bovinos em 1995, 1996 e 1997.[**►M1**](http://publications.europa.eu/resource/celex/32004R0583) Para os novos Estados-Membros, os anos de referência são os anos de 1999, 2000 e 2001.**◄**
+As superfícies de base regionais são estabelecidas pelos Estados-Membros com base no número médio de hectares de pastagens permanentes disponíveis para a criação de bovinos em 1995, 1996 e 1997.[**►M2**](http://publications.europa.eu/resource/celex/32004R0583) Para os novos Estados-Membros, os anos de referência são os anos de 1999, 2000 e 2001.**◄**
 
 3. O pagamento máximo por superfície que pode ser concedido, incluindo, se for caso disso, os pagamentos por superfície efectuados nos termos do artigo 96.º, não pode exceder 350 euros por hectare.
