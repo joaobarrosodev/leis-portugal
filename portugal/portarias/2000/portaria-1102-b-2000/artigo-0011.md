@@ -6,4 +6,6 @@
 
 3 - O manifesto previsto nos números anteriores é obrigatório mesmo nos casos de repovoamento, devendo ser indicados as quantidades e o estabelecimento receptor.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 144/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/144-2006-676832), em vigor a partir de 2006-02-21
+
 > Alterado pelo/a [Portaria n.º 477/2001 - Diário da República n.º 108/2001, Série I-B de 2001-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/477-2001-313810), em vigor a partir de 2001-05-15

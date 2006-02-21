@@ -21,3 +21,5 @@ Região Autónoma dos Açores (ver nota *).
 Região Autónoma da Madeira (ver nota *).
 
 (nota *) A definir pelos órgãos próprios de Governo Regional.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 144/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/144-2006-676832), em vigor a partir de 2006-02-21

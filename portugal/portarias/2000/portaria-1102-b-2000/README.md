@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-02-21 | leis-portugal (ato por identificar) |
 | 2001-05-15 | Portaria n.º 477/2001 |
+| 2006-02-21 | Portaria n.º 144/2006 |

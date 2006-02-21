@@ -2,100 +2,94 @@
 
 I - Univalves ou gastrópodos:
 
-a) Borrelho, burrié ou caramujo (Littorina littorea, Gibbula spp. e Monodonta lineata);
+a) Burrié (Gibbula spp., Littorina littorea e Monodonta lineata);
 
 b) Buzina (Charonia spp.);
 
-c) Búzio, canilha (Phyllonotus trunculus e Bolinus brandaris);
+c) Búzio (Bolinus brandaris e Hexaplex trunculus);
 
-d) Ferro de engomar (Cymbium olla);
+d) Ferro-de-engomar (Cymbium olla);
 
 e) Lapa (Patella spp.);
 
-f) Orelha ou lapa-real (Haliotis spp.).
+f) Orelha-do-mar (Haliotis spp.).
 
 II - Bivalves ou lamelibrânquios:
 
-a) Amêijoa-boa ou cristã (Ruditapes decussatus);
+a) Amêijoa-boa (Ruditapes decussatus);
 
-b) Amêijoa-branca (Spisula solida e Spisula subtruncata);
+b) Amêijoa-branca (Spisula solida);
 
-c) Amêijola, amêijoa-brilhante ou clame-dura (Callista chione);
+c) Amêijoa-dourada (Spisula subtruncata);
 
-d) Amêijoa-cão ou bicuda (Venerupis aurea);
+d) Amêijoa-cão (Venerupis aurea);
 
-e) Amêijoa-macha ou judia (Venerupis pullastra);
+e) Amêijoa-macha (Venerupis pullastra);
 
-f) Amêijoa-redonda ou relógio (Dosinia exoleta);
+f) Amêijoa-relógio (Dosinia exoleta);
 
-g) Amêijoa-vermelha ou amêijoa-rolada (Venerupis rhomboides);
+g) Amêijoa-vermelha (Venerupis rhomboides);
 
-h) Amêijoa-lisa (Mactra spp.);
+h) Amêijola (Callista chione, Mactra spp.);
 
-i) Berbigão ou crica (Cerastoderma edule, Cerastoderma lamarckii e Cerastoderma glaucum);
+i) Berbigão (Cerastoderma spp., Laevicardium crassum);
 
-j) Berbigão-lustroso, (Laevicardium norvegicum);
+j) Castanhola (Glycymeris glycymeris);
 
-k) Castanhola, amêndoa-da-pedra ou castanha (Glycymeris glycymeris);
+l) Conquilha (Donax spp.);
 
-l) Conquilha ou cadelinha (Donax trunculus e Donax vittatus);
+m) Funil (Pinna spp.);
 
-m) Lambujinha (Scrobicularia plana);
+n) Lambujinha (Scrobicularia plana);
 
-n) Longueirão, lingueirão, faca, navalha ou canivete (Solen marginatus, Pharus legumen e Ensis spp.);
+o) Longueirão (Ensis spp., Pharus legumen e Solen spp.);
 
-o) Mexilhão (Mytilus edulis e M. galloprovincialis);
+p) Mexilhão (Mytilus spp.);
 
-p) Ostra-portuguesa, carcanhola ou cascabulho (Crassostrea angulata);
+q) Ostra (Crassostrea spp., Ostrea spp.);
 
-q) Ostra-redonda ou ostra-plana (Ostrea edulis);
+r) Pé-de-burro (Venus verrucosa);
 
-r) Pé-de-burrinho (Venus striatula e Chamelea gallina);
+s) Pé-de-burrico (Venus casina);
 
-s) Pé-de-burro (Venus verrucosa);
+t) Pé-de-burrinho (Chamelea gallina);
 
-t) Taralhão (Lutraria lutraria);
+u) Taralhão (Lutraria lutraria);
 
-u) Vieira (Pecten maximus e Chlamys spp.);
+v) Vieira (Aequipecten opercularis, Chlamys spp., Pecten spp.).
 
-v) Funil escamudo, conquilhão (Pinna spp.).
-
-III - Anelídeos e Sipunculídeos:
+III - Anelídeos e sipunculídeos:
 
 a) Casuleta (Sabella pavonina);
 
-b) Minhocão ou ganso (Marphysa sanguinea e Sipunculus spp.);
+b) Minhocão (Marphysa sanguinea);
 
-c) Minhocas e casulos (poliquetas dos géneros Marphysa, Diopatra e Nereis).
+c) Minhocas (Diopatra spp., Nereis spp. e Sipunculus spp.).
 
 IV - Equinodermes:
 
-a) Ouriços-do-mar (Paracentrotus lividus, Sphaerechinus granularis e Echinus spp.);
+a) Ouriço-do-mar (Echinus spp., Paracentrotus lividus e Sphaerechinus granularis);
 
-b) Pepinos-do-mar (Holoturidae).
+b) Pepino-do-mar (Holothuria forskal, Mesothuria intestinalis e Stichopus regalis).
 
 V - Crustáceos:
 
-a) Caranguejo-murraceiro (Eriphia verrucosa);
+a) Caranguejo (Carcinus maenas, Chaceon affinis, Eriphia verrucosa e Uca tangeri);
 
-b) Caranguejo-verde ou caranguejo-mouro (Carcinus maenas);
+b) Cavaco (Scyllarides latus);
 
-c) Caranguejo-real (Chaceon affinis);
+c) Cigarra-do-mar (Scyllarus arctus);
 
-d) Cavaco (Scyllarides latus);
+d) Craca (Megabalanus azoricus);
 
-e) Craca (Megabalanus spp.);
+e) Navalheiras (Liocarcinus spp. e Necora spp.);
 
-f) Escava-terra ou bocas-de-cavalete (Uca tangeri);
+f) Perceve (Pollicipes pollicipes);
 
-g) Grilos, cigarros ou bruxas (Scyllarus arctus);
+g) Ralo (Upogebia spp.);
 
-h) Navalheiras (Necora puber e Liocarcinus spp.);
+h) Santola (Maja squinado).
 
-i) Percebe ou perceve (Pollicipes pollicipes);
-
-j) Ralo (Upogebia spp.);
-
-l) Santola (Maja squinado).
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 144/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/144-2006-676832), em vigor a partir de 2000-02-21
 
 > Retificado pelo/a [Declaração de Rectificação n.º 16-L/2000 - Diário da República n.º 277/2000, 4º Suplemento, Série I-B de 2000-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-l-2000-515207), em vigor a partir de 2000-11-27

@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Apanha com fins comerciais](artigo-0005.md)
 
-[Artigo 6.º — Condições de exercício da apanha com fins comerciais](artigo-0006.md)
+[Artigo 6.º — Zonas e período de operação](artigo-0006.md)
 
 [Artigo 7.º — Utensílios e instrumentos auxiliares](artigo-0007.md)
 
@@ -24,7 +24,7 @@
 
 [Artigo 9.º — Exercício da apanha por mergulho](artigo-0009.md)
 
-[Artigo 10.º — Zonas de actividade e período de defeso - Proibição de uso de utensílios e equipamento](artigo-0010.md)
+[Artigo 10.º — Medidas de gestão](artigo-0010.md)
 
 [Artigo 11.º — Manifesto de captura](artigo-0011.md)
 
