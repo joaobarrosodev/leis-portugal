@@ -60,7 +60,9 @@ Número máximo de alunos
 
 Início de funcionamento do curso
 
-O curso pode começar a funcionar a partir do ano lectivo de 2005-2006, inclusive, um ano curricular em cada ano lectivo.
+O curso pode começar a funcionar a partir do ano lectivo de 2005-2006, inclusive.
+
+> Alterado pelo/a [Portaria n.º 155/2006](https://diariodarepublica.pt/dr/detalhe/portaria/155-2006-676825), publicado em 2006-02-20.
 
 9.º
 
