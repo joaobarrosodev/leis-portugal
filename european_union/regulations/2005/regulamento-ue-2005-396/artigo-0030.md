@@ -10,7 +10,7 @@ b) O número de amostras a colher e de análises a efectuar;
 
 c) Os pesticidas a analisar;
 
-d) Os critérios aplicados na elaboração dos programas, incluindo: i) as combinações pesticida/produto a seleccionar, ii) o número de amostras colhidas respectivamente para produtos nacionais e não nacionais, iii) o consumo dos produtos que constituem o regime alimentar nacional, iv) o programa comunitário de controlo, v) os resultados de anteriores programas de controlo.
+d) Os critérios aplicados na elaboração dos programas, incluindo:
 
 i) as combinações pesticida/produto a seleccionar,
 

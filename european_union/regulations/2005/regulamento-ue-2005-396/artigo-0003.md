@@ -16,7 +16,7 @@ e) «LCX»: um LMR fixado pela Comissão do *Codex Alimentarius*;
 
 f) «Limite de determinação» (LD): a menor concentração de resíduos validada que pode ser quantificada e registada no âmbito da vigilância de rotina com métodos de controlo validados;
 
-g) «Tolerância de importação»: um LMR fixado para produtos importados para satisfazer as exigências do comércio internacional, sempre que: — a utilização da substância activa em produtos fitofarmacêuticos em certas mercadorias não seja autorizada na Comunidade por razões não referentes à saúde pública para um produto específico e uma utilização específica, ou — um nível diferente seja adequado, dado o LMR existente na Comunidade ter sido fixado por razões não referentes à saúde pública para um produto específico e uma utilização específica;
+g) «Tolerância de importação»: um LMR fixado para produtos importados para satisfazer as exigências do comércio internacional, sempre que:
 
 — a utilização da substância activa em produtos fitofarmacêuticos em certas mercadorias não seja autorizada na Comunidade por razões não referentes à saúde pública para um produto específico e uma utilização específica, ou
 

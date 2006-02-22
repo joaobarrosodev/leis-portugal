@@ -4,7 +4,7 @@
 
 a) O nome e o endereço do requerente;
 
-b) Uma apresentação do processo do pedido, incluindo: i) um resumo do pedido, ii) os principais argumentos de fundo, iii) um índice da documentação, iv) uma cópia das BPA pertinentes aplicáveis à utilização específica da substância activa em questão;
+b) Uma apresentação do processo do pedido, incluindo:
 
 i) um resumo do pedido,
 
