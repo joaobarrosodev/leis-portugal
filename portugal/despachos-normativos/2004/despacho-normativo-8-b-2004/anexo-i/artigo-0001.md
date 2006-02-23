@@ -30,7 +30,7 @@ Artigo 4.º
 
 Condições de elegibilidade dos projectos
 
-Os projectos a candidatar pelo INFTUR a cada uma das medidas previstas no presente Regulamento têm de reunir as seguintes condições de elegibilidade:
+1 - Os projectos a candidatar pelo INFTUR a cada uma das medidas previstas no presente Regulamento têm de reunir as seguintes condições de elegibilidade:
 
 a) Enquadrarem-se nos objectivos da medida e nas linhas de estratégia sectorial definidas;
 
@@ -43,6 +43,8 @@ d) Apresentarem memória descritiva e cronograma de trabalhos;
 e) Apresentarem uma estrutura de custos pormenorizada, fundamentada e ajustada aos fins a prosseguir;
 
 f) Não estar iniciada a respectiva execução material até seis meses antes da apresentação da candidatura e não estar realizada em mais de 25%.
+
+2 - O prazo para a execução material e financeira dos projectos termina em 31 de Dezembro de 2008.
 
 Artigo 5.º
 
@@ -340,7 +342,7 @@ Artigo 5.º
 
 Condições de elegibilidade dos projectos
 
-Os projectos a candidatar a cada uma das medidas previstas no presente Regulamento têm de reunir as seguintes condições de elegibilidade:
+1 - Os projectos a candidatar a cada uma das medidas previstas no presente Regulamento têm de reunir as seguintes condições de elegibilidade:
 
 a) Enquadrarem-se nos objectivos da medida a que se candidatam;
 
@@ -355,6 +357,8 @@ e) Apresentarem uma adequada cobertura financeira, com explicitação das fontes
 f) Demonstrarem relevância turística;
 
 g) Não estar iniciada a respectiva execução material até seis meses antes da apresentação da candidatura e não estar realizado o investimento em mais de 25%.
+
+2 - O prazo para a execução material e financeira dos projectos termina em 31 de Dezembro de 2008.
 
 Artigo 6.º
 
@@ -378,7 +382,7 @@ g) Outras despesas com a promoção do projecto, bem como com a organização de
 
 h) Aquisição e instalação de equipamentos pedagógicos em estruturas formativas públicas com actividade relevante na área do turismo;
 
-i) Remodelação, recuperação, adaptação e modernização de edifícios, bem como estudos referentes à aquisição e instalação de equipamentos em estruturas formativas públicas com actividade relevante na área do turismo.
+i) Construção, ampliação, remodelação, recuperação, adaptação e modernização de edifícios, bem como estudos referentes à aquisição e instalação de equipamentos em estruturas formativas públicas com actividade relevante na área do turismo.
 
 2 - Todas as despesas elegíveis são objecto de uma análise de razoabilidade e de adequação aos valores médios de mercado.
 
@@ -625,3 +629,5 @@ CF = critério F.
 5 - A intensidade do incentivo a conceder determina-se, em cada medida, em função da pontuação obtida pelos projectos nos termos seguintes:
 
 [[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00090019.pdf)
+
+> Alterado pelo/a [Despacho Normativo n.º 12/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/12-2006-676196), publicado em 2006-02-22.
