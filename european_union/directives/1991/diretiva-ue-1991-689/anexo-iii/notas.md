@@ -1,0 +1,5 @@
+### Notas
+
+1. A atribuição das características de perigo «tóxico» (e «muito tóxico»), «nocivo», «corrosivo» e «irritante» será efectuada de acordo com os critérios fixados pelo anexo VI, parte I A e parte II B, da Directiva 67/548/CEE do Conselho, de 27 de Junho de 1967, relativa à aproximação das disposições legislativas regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^13^](http://publications.europa.eu/resource/cellar/4a37ebeb-edba-46cc-87e6-6352da6e8a19.0018.03/DOC_1#E0013)), com a redacção que lhe foi dada pela Directiva 79/831/CEE do Conselho ([^14^](http://publications.europa.eu/resource/cellar/4a37ebeb-edba-46cc-87e6-6352da6e8a19.0018.03/DOC_1#E0014)).
+
+2. No que respeita à atribuição das características «cancerígeno», «teratogénico» e «mutagénico», e face ao estado actual dos conhecimentos, existem dados suplementares no guia de classificação e de rotulagem do anexo VI (parte II D) da Directiva 67/548/CEE, com a redacção que lhe foi dada pela Directiva 83/467/CEE da Comissão ([^15^](http://publications.europa.eu/resource/cellar/4a37ebeb-edba-46cc-87e6-6352da6e8a19.0018.03/DOC_1#E0015)).
