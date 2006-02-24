@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-02-18 | Despacho Normativo n.º 8-A/2004 |
+| 2006-02-24 | Despacho Normativo n.º 13/2006 |

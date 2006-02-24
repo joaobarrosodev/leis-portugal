@@ -129,3 +129,9 @@ Medida n.º 1.2, «Qualificação da oferta de relevância turística»
 Medida n.º 1.3, «Potenciação da oferta turística»
 
 [[[[[[[[[[[[[[[(ver tabela no documento original)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)](https://files.diariodarepublica.pt/1s/2004/02/041b01/00020009.pdf)
+
+6.1 - Os projectos que podem beneficiar de apoio são hierarquizados, nos termos previstos no artigo 25.º do presente Regulamento, por ordem decrescente da pontuação obtida na análise da respectiva valia.
+
+6.2 - Em caso de empate na pontuação, preferem, sucessivamente, os projectos apresentados à medida n.º 1.1, 'Implementação de projectos estruturantes no território', e, se necessário, os projectos com data de apresentação mais antiga.
+
+> Alterado pelo/a [Despacho Normativo n.º 13/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/13-2006-676641), publicado em 2006-02-23.

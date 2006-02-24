@@ -72,7 +72,7 @@
 
 #### SECÇÃO VI — Procedimentos
 
-[Artigo 25.º — Candidaturas](anexo/artigo-0025.md)
+[Artigo 25.º — Candidaturas, análise e hierarquização](anexo/artigo-0025.md)
 
 [Artigo 26.º — Tramitação subsequente](anexo/artigo-0026.md)
 
