@@ -1,26 +1,26 @@
-**Directiva 96/61/CE do Conselho de 24 de Setembro de 1996 relativa à prevenção e controlo integrados da poluição** *Jornal Oficial nº L 257 de 10/10/1996 p. 0026 - 0040*
+de 24 de Setembro de 1996
 
-DIRECTIVA 96/61/CE DO CONSELHO de 24 de Setembro de 1996 relativa à prevenção e controlo integrados da poluição
+relativa à prevenção e controlo integrados da poluição
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o nº 1 do seu artigo 130ºS,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 1 do seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0003)),
 
-(1) Considerando que os objectivos e princípios da política comunitária para o ambiente, estabelecidos no artigo 130ºR do Tratado, consistem, nomeadamente, na prevenção, no controlo e, tanto quanto possível, na eliminação da poluição mediante uma intervenção prioritariamente na fonte e uma gestão prudente dos recursos naturais em conformidade com o princípio do poluidor-pagador e da acção preventiva;
+(1) Considerando que os objectivos e princípios da política comunitária para o ambiente, estabelecidos no artigo 130.ºR do Tratado, consistem, nomeadamente, na prevenção, no controlo e, tanto quanto possível, na eliminação da poluição mediante uma intervenção prioritariamente na fonte e uma gestão prudente dos recursos naturais em conformidade com o princípio do poluidor-pagador e da acção preventiva;
 
-(2) Considerando que o quinto programa de acção em matéria de ambiente, cuja abordagem geral foi aprovada pelo Conselho e pelos representantes dos Governos dos Estados-membros reunidos no Conselho, na sua resolução de 1 de Fevereiro de 1993 (4), dá prioridade ao controlo integrado da poluição, enquanto elemento importante para a obtenção de um equilíbrio mais duradouro entre a actividade humana e o desenvolvimento socioeconómico, por um lado, e os recursos e a capacidade regeneradora da natureza, por outro;
+(2) Considerando que o quinto programa de acção em matéria de ambiente, cuja abordagem geral foi aprovada pelo Conselho e pelos representantes dos Governos dos Estados-membros reunidos no Conselho, na sua resolução de 1 de Fevereiro de 1993 ([^4^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0004)), dá prioridade ao controlo integrado da poluição, enquanto elemento importante para a obtenção de um equilíbrio mais duradouro entre a actividade humana e o desenvolvimento socioeconómico, por um lado, e os recursos e a capacidade regeneradora da natureza, por outro;
 
 (3) Considerando que a concretização de uma abordagem integrada do combate à poluição requer uma acção de âmbito comunitário que altere e complete a legislação comunitária em vigor no domínio da prevenção e controlo da poluição causada pelas instalações industriais;
 
-(4) Considerando que a Directiva 84/360/CEE do Conselho, de 28 de Junho de 1984, relativa à luta contra a poluição atmosférica provocada por instalações industriais (5), estabeleceu um enquadramento geral que exige o licenciamento prévio da exploração de instalações industriais que possam cuasar poluição atmosférica para a introdução de quaisquer alterações substanciais nessas instalações;
+(4) Considerando que a Directiva 84/360/CEE do Conselho, de 28 de Junho de 1984, relativa à luta contra a poluição atmosférica provocada por instalações industriais ([^5^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0005)), estabeleceu um enquadramento geral que exige o licenciamento prévio da exploração de instalações industriais que possam cuasar poluição atmosférica para a introdução de quaisquer alterações substanciais nessas instalações;
 
-(5) Considerando que a Directiva 76/464/CEE do Conselho, de 4 de Maio de 1976, relativa à poluição causada por determinadas substâncias perigosas lançadas no meio aquático da Comunidade (6), exige uma licença para a descarga dessas substâncias;
+(5) Considerando que a Directiva 76/464/CEE do Conselho, de 4 de Maio de 1976, relativa à poluição causada por determinadas substâncias perigosas lançadas no meio aquático da Comunidade ([^6^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0006)), exige uma licença para a descarga dessas substâncias;
 
 (6) Considerando que, embora haja legislação comunitária para o combate à poluição atmosférica e a prevenção ou minimização da descarga de substâncias perigosas no meio aquático, não existia legislação comunitária comparável para a prevenção ou minimização das emissões para o solo;
 
@@ -30,7 +30,7 @@ Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
 
 (9) Considerando que a presente directiva estabelece um enquadramento geral para a prevenção e controlo integrados da poluição; que prevê as medidas necessárias para aplicar a prevenção e o controlo integrados da poluição, a fim de se alcançar um nível elevado de protecção do ambiente no seu todo; que uma abordagem integrada do controlo da poluição favorece a aplicação do princípio do desenvolvimento sustentável;
 
-(10) Considerando que a presente directiva se aplica sem prejuízo da Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente (7); que, sempre que, para um licenciamento, devam ser consideradas informações ou conclusões obtidas na sequência da aplicação da referida directiva, a presente directiva não obsta à aplicação da Directiva 85/337/CEE;
+(10) Considerando que a presente directiva se aplica sem prejuízo da Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^7^](http://publications.europa.eu/resource/cellar/60576ec4-cc46-4173-9767-66d219677506.0018.03/DOC_1#E0007)); que, sempre que, para um licenciamento, devam ser consideradas informações ou conclusões obtidas na sequência da aplicação da referida directiva, a presente directiva não obsta à aplicação da Directiva 85/337/CEE;
 
 (11) Considerando que os Estados-membros deverão adoptar as disposições necessárias para garantir que o operador satisfaz os princípios gerais de certas obrigações fundamentais; que, para esse efeito basta que as autoridades competentes tenham em conta esses princípios gerais ao determinarem as condições de licenciamento;
 

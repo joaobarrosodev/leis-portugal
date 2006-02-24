@@ -1,13 +1,21 @@
-###### Artigo 15º — Acesso à informação e participação do público no processo de licenciamento
+###### Artigo 15.º — Acesso à informação e participação do público no processo de licenciamento
 
-1. Sem prejuízo da Directiva 90/313/CEE do Conselho, de 7 de Junho de 1990, relativa à liberdade de acesso à informação em matéria de ambiente (14), os Estados-membros devem tomar as medidas necessárias para assegurar que, durante um período adequado, o público tenha acesso aos pedidos de licenciamento de novas instalações ou de alterações substanciais, para que possa pronunciar-se antes de a autoridade competente tomar uma decisão.
+1. Os Estados-Membros devem assegurar que seja dada ao público em causa a oportunidade efectiva de participar suficientemente cedo no processo de:
 
-A decisão, acompanhada, pelo menos, de uma cópia da licença e de cada uma das actualizações posteriores, deve ser colocada à disposição do público.
+— emissão de uma licença para novas instalações,
 
-2. Os resultados da monitorização das emissões dos resíduos, exigidos em conformidade com as condições de licenciamento a que se refere o artigo 9º e na posse da autoridade competente, devem ser igualmente colocados à disposição do público.
+— emissão de uma licença para qualquer alteração substancial na exploração de uma instalação,
 
-3. A Comissão publica de três em três anos um inventário das principais emissões e fontes responsáveis, com base nos elementos transmitidos pelos Estados-membros. Compete à Comissão fixar o formato e os dados característicos necessários ao envio dessas informações, nos termos do procedimento previsto no artigo 19º
+— actualização de uma licença ou das condições de licenciamento para uma instalação nos termos do primeiro travessão do n.º 2 do artigo 13.º
 
-A Comissão pode propor, nos termos do mesmo procedimento, as medidas necessárias para garantir a intercomparabilidade e a complementaridade dos dados sobre emissões constantes do inventário, referido no primeiro parágrafo com os de outros registos e fontes de dados sobre emissões.
+O processo estabelecido no anexo V é aplicável para efeitos dessa participação.
 
-4. Os nºs 1, 2 e 3 são aplicáveis sem prejuízo das restrições previstas nos nºs 2 e 3 do artigo 3º da Directiva 90/313/CEE.
+2. Os resultados da monitorização das emissões dos resíduos, exigidos em conformidade com as condições de licenciamento a que se refere o artigo 9.º e na posse da autoridade competente, devem ser igualmente colocados à disposição do público.
+
+4. Os n.^os^ 1, 2 e 3 são aplicáveis sem prejuízo das restrições previstas nos n.^os^ 2 e 3 do artigo 3.º da Directiva 90/313/CEE.
+
+5. Depois de tomada uma decisão, a autoridade competente deve informar o público do facto, de acordo com os procedimentos adequados, e facultar-lhe as seguintes informações:
+
+a) Teor da decisão, incluindo uma cópia da licença e de eventuais condições e subsequentes actualizações; e
+
+b) Tendo examinado as preocupações e opiniões expressas pelo público interessado, os motivos e considerações em que se baseia a decisão, incluindo informações sobre o processo de participação do público.

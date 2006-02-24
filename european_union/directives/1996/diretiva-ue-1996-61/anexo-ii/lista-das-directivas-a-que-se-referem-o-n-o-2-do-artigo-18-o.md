@@ -1,4 +1,4 @@
-## ANEXO II — LISTA DAS DIRECTIVAS A QUE SE REFEREM O Nº 2 DO ARTIGO 18º E O ARTIGO 20º
+### LISTA DAS DIRECTIVAS A QUE SE REFEREM O N.º 2 DO ARTIGO 18.º E O ARTIGO 20.º
 
 1. Directiva 87/217/CEE relativa à prevenção e à redução da poluição do ambiente provocada pelo amianto.
 
