@@ -10,7 +10,9 @@ Ouvidos o Conselho Cinegético Municipal e o Conselho Nacional da Caça e da Con
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de oito anos, a concessão da zona de caça associativa da Gachinha e outras (processo n.º 32-DGF), abrangendo os prédios rústicos designados «Herdades do Furadouro, Ratinho, Godinha, Briosa» e outros, sitos na freguesia de Ciladas de São Romão, município de Vila Viçosa, com uma área de 769 ha.
+1.º Pela presente portaria é renovada, por um período de seis anos, a concessão da zona de caça associativa da Herdade do Ratinho e outras (processo n.º 32-DGRF), abrangendo os prédios rústicos designados Herdades do Furadouro, Ratinho, Godinha, Brioa e outros, sitos na freguesia de Ciladas de São Romão, município de Vila Viçosa, com a área de 769 ha.
+
+> Alterado pelo/a [Portaria n.º 179/2006](https://diariodarepublica.pt/dr/detalhe/portaria/179-2006-676190), publicado em 2006-02-22.
 
 2.º É revogada a [Portaria n.º 55/2001](https://diariodarepublica.pt/dr/detalhe/portaria/55-2001-315108), de 29 de Janeiro.
 
