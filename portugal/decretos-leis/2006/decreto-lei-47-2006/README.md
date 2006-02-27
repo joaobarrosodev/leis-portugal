@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 47/2006
+
+Define as condições de colocação no mercado de certos motores de combustão interna de ignição comandada destinados
+
+- Identificador: `pt:dre:693855:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-122116638)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2006/decreto-lei-47-2006.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2006-02-27 | Decreto-Lei n.º 47/2006 |
