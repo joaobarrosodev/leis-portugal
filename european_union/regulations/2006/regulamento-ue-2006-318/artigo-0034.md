@@ -1,0 +1,3 @@
+###### Artigo 34.º — Limites aplicáveis às exportações
+
+A observância dos compromissos de volume decorrentes dos acordos celebrados nos termos do artigo 300.º do Tratado é assegurada com base nos certificados de exportação emitidos para os períodos de referência aplicáveis aos produtos em causa.
