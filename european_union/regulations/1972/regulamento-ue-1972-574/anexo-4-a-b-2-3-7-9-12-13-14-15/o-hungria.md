@@ -16,6 +16,8 @@
 | c) Outras prestações pecuniárias: | Országos Nyugdíjbiztosítási Főigazgatóság (Administração Central do Seguro Nacional de Pensões de Aposentação), Budapeste |
 | 5. Desemprego: |  |
 | Prestações pecuniárias: | Foglalkoztatási Hivatal (Serviço de Emprego), Budapeste |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 6. Prestações familiares: |  |
-| Prestações pecuniárias: | Államháztartási Hivatal (Serviço de Finanças Públicas), Budapeste |
-| — prestações e subsídios de maternidade: | Országos Egészségbiztosítási Pénztár (Fundo Nacional de Seguro de Doença), Budapeste |
+| — Prestações pecuniárias: | 1. Magyar Államkincstár (Tesouro Público Húngaro) 2. Országos Egészségbiztosítási Pénztár (Caixa Nacional de Seguro de Doença) |
+| — Prestações e subsídios de maternidade: | Országos Egészségbiztosítási Pénztár (Caixa Nacional de Seguro de Doença) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |

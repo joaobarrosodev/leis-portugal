@@ -1,3 +1,3 @@
 ### L. LETÓNIA
 
-O custo médio anual das prestações é calculado tendo em conta as prestações em espécie (serviços de saúde) administrados pelo Serviço Nacional de Seguro de Saúde Obrigatório.
+O custo médio anual das prestações será calculado tendo em conta as prestações em espécie (serviços de saúde) administradas pela Agência Estatal do Seguro de Saúde Obrigatório.

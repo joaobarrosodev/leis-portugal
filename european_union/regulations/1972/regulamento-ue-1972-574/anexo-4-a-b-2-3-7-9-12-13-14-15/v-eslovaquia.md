@@ -10,4 +10,5 @@
 | f) Subsídios por morte: | Úrady práce, sociálnych vecí a rodiny (Serviços Centrais do Trabalho, Assuntos Sociais e Família), Bratislava |
 | g) Desemprego: | Sociálna poisťovňa (Serviço de Seguro Social), Bratislava |
 | h) Prestações familiares: | Úrady práce, sociálnych vecí a rodiny (Serviços do Trabalho, Assuntos Sociais e Família), Bratislava |
-| 2. **Prestações em espécie:** | Úrad pre dohľad nad zdravotnou starostlivosťou, Bratislava |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 2. Prestações em espécie: | Úrad pre dohľad nad zdravotnou starostlivosťou (Autoridade de Supervisão de Cuidados de Saúde), Bratislava |

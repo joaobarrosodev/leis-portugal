@@ -23,9 +23,10 @@
 | 10. Para a aplicação do n.º 2 do artigo 86.º do Regulamento de execução: | Serviço municipal do local de residência dos membros da família que tenha competência em matéria de estado civil |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
 | 11. Para a aplicação do n.º 2 do artigo 91.º do Regulamentode execução (em relação com o pagamento de prestações em conformidade com os artigos 77.º e 78.º do Regulamento): | Úrady práce, sociálnych vecí a rodiny (Serviços do Trabalho, Assuntos Sociais e Família) competentes em função do local de residência ou de estada da parte demandante |
-| 12. Para efeitos do n.º 2 do artigo 102.º do Regulamento de execução: |  |
-| a) Em relação aos reembolsos mencionados nos artigos 36.º e 63.º do Regulamento: | Úrad pre dohľad nad zdravotnou starostlivosťou, Bratislava |
-| b) Em relação com o reembolso nos termos do artigo 70.º do Regulamento: | Sociálna poist’ovòa (Serviço de Seguro Social), Bratislava |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 12. Para efeitos da aplicação do n.º 2 do artigo 102.º do regulamento de execução: |  |
+| a) Em relação aos reembolsos mencionados nos artigos 36.º e 63.º do regulamento: | Úrad pre dohľad nad zdravotnou starostlivosťou (Autoridade de Supervisão de Cuidados de Saúde), Bratislava |
+| b) Em relação ao reembolso mencionado no artigo 70.º do regulamento: | Sociálna poist’ovòa (Serviço de Seguro Social), Bratislava |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 13. Para a aplicação dos artigos 109.º e 110.º do Regulamento de execução: |  |
 | a) Prestações de doença, maternidade, invalidez, velhice, acidentes de trabalho e doenças profissionais: | Sociálna poisťovňa (Serviço de Seguro Social), Bratislava |

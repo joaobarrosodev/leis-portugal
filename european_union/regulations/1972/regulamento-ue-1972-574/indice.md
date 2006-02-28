@@ -752,7 +752,7 @@
 
 [66. DINAMARCA-ESLOVÁQUIA](anexo-5-a-b-4-7-9-12-13-14-15/66-dinamarca-eslovaquia.md)
 
-[►A1 67.◄ DINAMARCA-FINLÂNDIA](anexo-5-a-b-4-7-9-12-13-14-15/a1-67-dinamarca-finlandia.md)
+[67. DINAMARCA — FINLÂNDIA](anexo-5-a-b-4-7-9-12-13-14-15/67-dinamarca.md)
 
 [68. DINAMARCA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/68-dinamarca-suecia.md)
 
@@ -878,7 +878,7 @@
 
 [129. GRÉCIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/129-grecia-reino-unido.md)
 
-[►A1 130.◄ ESPANHA-FRANÇA](anexo-5-a-b-4-7-9-12-13-14-15/a1-130-espanha-franca.md)
+[130. ESPANHA — FRANÇA](anexo-5-a-b-4-7-9-12-13-14-15/130-espanha.md)
 
 [131. ESPANHA-IRLANDA](anexo-5-a-b-4-7-9-12-13-14-15/131-espanha-irlanda.md)
 
@@ -902,7 +902,7 @@
 
 [141. ESPANHA-POLÓNIA](anexo-5-a-b-4-7-9-12-13-14-15/141-espanha-polonia.md)
 
-[►A1 142.◄ ESPANHA-PORTUGAL](anexo-5-a-b-4-7-9-12-13-14-15/a1-142-espanha-portugal.md)
+[142. ESPANHA — PORTUGAL](anexo-5-a-b-4-7-9-12-13-14-15/142-espanha.md)
 
 [143. ESPANHA-ESLOVÉNIA](anexo-5-a-b-4-7-9-12-13-14-15/143-espanha-eslovenia.md)
 
@@ -910,7 +910,7 @@
 
 [►A1 145.◄ ESPANHA-FINLÂNDIA](anexo-5-a-b-4-7-9-12-13-14-15/a1-145-espanha-finlandia.md)
 
-[146. ESPANHA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/146-espanha-suecia.md)
+[146. ESPANHA — SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/146-espanha.md)
 
 [147. ESPANHA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/147-espanha-reino-unido.md)
 
@@ -1198,7 +1198,7 @@
 
 [289. PORTUGAL-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/289-portugal-suecia.md)
 
-[290. PORTUGAL-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/290-portugal-reino-unido.md)
+[290. PORTUGAL — REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/290-portugal.md)
 
 [291. ESLOVÉNIA-ESLOVÁQUIA](anexo-5-a-b-4-7-9-12-13-14-15/291-eslovenia-eslovaquia.md)
 
@@ -1214,7 +1214,7 @@
 
 [297. ESLOVÁQUIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/297-eslovaquia-reino-unido.md)
 
-[►A1 298.◄ FINLÂNDIA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/a1-298-finlandia-suecia.md)
+[298. FINLÂNDIA — SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/298-finlandia.md)
 
 [299. FINLÂNDIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/299-finlandia-reino-unido.md)
 
@@ -1406,10 +1406,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b7af4759-8c69-45b0-9315-f408ba481195.0010.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

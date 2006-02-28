@@ -2,8 +2,10 @@
 
 | I. INSTITUIÇÕES DO LUGAR DE RESIDÊNCIA |  |
 | --- | --- |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 1. Doença e maternidade: |  |
-| Prestações em espécie e prestações pecuniárias: | Országos Egészségbiztosítási Pénztár megyei pénztára (Serviço da Prefeitura do Fundo Nacional de Seguro de Doença) |
+| Prestações em espécie e prestações pecuniárias: | Országos Egészségbiztosítási Pénztárés a megyei egészségbiztosítási pénztárak (Caixa Nacional do Seguro de Doença e Caixa Regional do Seguro de Doença) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 2. Invalidez: |  |
 | a) Prestações em espécie: | Országos Egészségbiztosítási Pénztár megyei pénztára (Serviço da Prefeitura do Fundo Nacional de Seguro de Doença) |
 | b) Prestações pecuniárias: | Országos Nyugdíjbiztosítási Főigazgatóság (Administração Central do Seguro Nacional de Pensões de Aposentação) |
@@ -18,11 +20,15 @@
 | c) Outras prestações pecuniárias: | Országos Nyugdíjbiztosítási Főigazgatóság (Administração Central do Seguro Nacional de Pensões de Aposentação) |
 | 5. Desemprego: |  |
 | Prestações pecuniárias: | Foglalkoztatási Hivatal megyei munkaügyi központja (Serviço da Prefeitura do Instituto de Emprego) |
-| 6. Família: |  |
-| Prestações pecuniárias: | — *Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál* (Serviço de apoio pecuniário à família, caso esse tipo de serviço seja providenciado pela entidade patronal) — Területi Államháztartás — i Hivatal (Serviço Regional de Finanças Públicas) — Országos Egészségbiztosítási Pénztár (Fundo Nacional de Seguro de Doença), Budapeste |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 6. Prestações familiares: |  |
+| Prestações pecuniárias: | 1. Magyar Államkincstár Budapesti és Pest megyei Regionális Igazgatósága (Direcção Regional de Budapeste e do Condado de Peste do Tesouro do Estado Húngaro) 2. Országos Egészségbiztosítási Pénztár (Caixa Nacional do Seguro de Doença) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | II. INSTITUIÇÕES DO LUGAR DE ESTADIA |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 1. Doença e maternidade: |  |
-| Prestações em espécie e prestações pecuniárias: | Országos Egészségbiztosítási Pénztár megyei pénztára (Serviço da Prefeitura do Fundo Nacional de Seguro de Doença) |
+| Prestações em espécie e prestações pecuniárias: | Országos Egészségbiztosítási Pénztárés a megyei egészségbiztosítási pénztárak (Caixa Nacional de Seguro de Doença e Caixa Regional de Seguro de Doença) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 2. Invalidez: |  |
 | a) Prestações em espécie: | Országos Egészségbiztosítási Pénztár megyei pénztára (Serviço Regional do Fundo Nacional de Seguro de Doença) |
 | b) Prestações pecuniárias: | Országos Nyugdíjbiztosítási Főigazgatóság (Administração Central do Seguro Nacional de Pensões de Aposentação) |
@@ -37,5 +43,7 @@
 | c) Outras prestações pecuniárias: | Országos Nyugdíjbiztosítási Főigazgatóság (Administração Central do Seguro Nacional de Pensões de Aposentação) |
 | 5. Desemprego: |  |
 | Prestações pecuniárias: | Foglalkoztatási Hivatal megyei munkaügyi központja (Serviço da Prefeitura do Instituto de Emprego) |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 6. Prestações familiares: |  |
-| Prestações pecuniárias: | — *Családi pótlék kifizetőhely, ha ilyen kifizetőhely létezik a munkáltatónál* (Serviço de apoio pecuniário à família, caso esse tipo de serviço seja providenciado pela entidade patronal) — Területi Államháztartási Hivatal (Serviço Regional de Finanças Públicas) — Országos Egészségbiztosítási Pénztár (Fundo Nacional de Seguro de Doença), Budapeste |
+| Prestações pecuniárias: | 1. Magyar Államkincstár Budapesti és Pest megyei Regionális Igazgatósága (Direcção Regional de Budapeste e do Condado de Peste do Tesouro do Estado Húngaro) 2. Országos Egészségbiztosítási Pénztár (Caixa Nacional do Seguro de Doença) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |

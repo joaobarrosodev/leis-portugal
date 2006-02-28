@@ -2,10 +2,11 @@
 
 | 1. Doença, maternidade, acidentes de trabalho, doenças profissionais: |  |
 | --- | --- |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | a) Prestações em espécie: |  |
-| i) Instituições do lugar de residência: | Uma das caixas de doença competentes para o lugar de residência, à escolha do interessado |
+| i) Instituição do lugar de residência: | CZ em Tilburg |
+| ii) Instituição do lugar de estada: | Onderlinge Waarborgmaatschappij Agis Zorgverzekeringen u.a. (Mútua Agis de Seguros de Doença), Amersfoort |
 | [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
-| ii) Instituições do local de estada: | Onderlinge Waarborgmaatschappij Agis Zorgverzekeringen u.a. (Mútua Agis de Seguros de Doença), Utrecht. |
 | b) Prestações pecuniárias: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
 | 2. Invalidez: |  |
 | a) Quando, mesmo sem aplicar o regulamento, o direito às prestações é previsto apenas pela legislação dos Países Baixos: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |

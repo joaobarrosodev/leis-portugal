@@ -3,7 +3,14 @@
 | 1. Para a aplicação da alínea a) do n.º 1 do artigo 14.º e do artigo 17.º do Regulamento, em conjugação com o artigo 11.º do Regulamento de execução, dos n.^os^ 2 e 3 do artigo 14.º do Regulamento, em conjugação com o artigo 12.ºA do Regulamento de execução, da alínea a) do n.º 1 do artigo 14.ºA e do artigo 17.º do Regulamento, em conjugação com o artigo 11.ºA do Regulamento de execução, dos n.^os^ 2, 3 e 4 do artigo 14.ºA do Regulamento, em conjugação com o artigo 12.ºA do Regulamento de execução, dos n.^os^ 1 e 2 do artigo 14.ºB, em conjugação com a alínea a) do n.º 1 do artigo 14.º do Regulamento de execução, do artigo 14.ºC do Regulamento, em conjugação com o artigo 12.ºA do Regulamento de execução e do n.º 3 do artigo 14.ºD do Regulamento: | extensões do Zakład Ubezpieczeń Społecznych (Instituto do Seguro Social — ZUS) com jurisdição territorial sobre a sede oficial da entidade patronal do segurado (ou do trabalhador não assalariado) |
 | --- | --- |
 | 2. Para a aplicação da alínea b) do n.º 1 do artigo 14.º e do artigo 17.º do Regulamento, em conjugação com o artigo 11.º do Regulamento de execução, da alínea b) do n.º 1 do artigo 14.ºA e do artigo 17.º do Regulamento, em conjugação com o artigo 11.ºA do Regulamento de execução, dos n.^os^ 1 e 2 do artigo 14.ºB, em conjugação com a alínea b) do n.º 1 do artigo 14.º e com o artigo 17.º do Regulamento: | Zakład Ubezpieczeń Społecznych — Centrala (Instituto do Seguro Social — ZUS — sede principal) Varsóvia |
-| 3. Para a aplicação do n.º 1 do artigo 6.º, do artigo 10.ºB, dos n.^os^ 2 e 3 do artigo 13.º, do artigo 14.º e do artigo 109.º do Regulamento de execução: |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 3. Para efeitos da aplicação do n.º 1 do artigo 6.º, do artigo 10.º-B, dos n.^os^ 2 e 3 do artigo 13.º e do artigo 14.º do regulamento de execução: |  |
+| a) Prestações em espécie: | Narodowy Fundusz Zdrowia (Instituto de Segurança Social), Varsóvia |
+| b) Outras prestações: |  |
+| i) Para trabalhadores assalariados e trabalhadores não assalariados, com excepção de agricultores independentes: | agências locais do Zakład Ubezpieczeń Społecznych (Instituto do Seguro Social — ZUS) com jurisdição territorial sobre a sede oficial do empregador do segurado (ou do trabalhador não assalariado) |
+| ii) Para agricultores independentes: | serviços regionais do Kasa Rolniczego Ubezpieczenia Społecznego (Fundo do Seguro Social Agrícola — KRUS) com jurisdição territorial sobre o lugar de seguro do agricultor |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
+| 4. Para a aplicação do artigo 8.º do Regulamento de execução: |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
 | a) Prestações em espécie: | Narodowy Fundusz Zdrowia (Instituto de Segurança Social), Varsóvia |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
@@ -53,3 +60,5 @@
 | 11. Para efeitos de aplicação dos artigos 36.º e 63.º do regulamento e do artigo 102.º, n.º 2, do Regulamento de execução: | Narodowy Fundusz Zdrowia (Instituto de Segurança Social), Varsóvia |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 12. Para a aplicação do n.º 2 do artigo 102.º do Regulamento de execução, em conjugação com o artigo 70.º do Regulamento: | Ministerstwo Gospodarki, Pracy i Polityki Społecznej (Ministério da Economia, do Trabalho e da Política Social — MGPiPS), Varsóvia |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 13. Para efeitos do artigo 109.º do regulamento de execução: | agências locais do Zakład Ubezpieczeń Społecznych (Instituto do Seguro Social — ZUS) com jurisdição territorial sobre o lugar de residência do trabalhador assalariado |

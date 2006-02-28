@@ -40,31 +40,35 @@
 | [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 2. Ministero della Salute (Ministério da Saúde), Roma. **◄** |  |
 | [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 3. Ministero della Giustizia (Ministério da Justiça), Roma. **◄** |  |
 | [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 4. Ministero dell'Economia e delle Finanze (Ministério da Economia e das Finanças), Roma. **◄** |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| K. CHIPRE: | 1. Υπουργός Εργασίας και Κοινωνικών Ασφαλίσεων (ministro do Trabalho e do Seguro Social), Nicosia |
+| 2. Υπουργός Υγείας (ministro da Saúde), Nicosia |  |
+| 3. Yπουργός Οικονομικών (ministro das Finanças), Nicosia |  |
+| L. LETÓNIA: | 1. Labklâjîbas ministrija, Rîga (Ministério da Previdência, Riga) |
+| 2. Veselîbas ministrija, Rîga (Ministério da Saúde, Riga) |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
-| K. CHIPRE: | 1. Υπουργός Εργασίας και Κοινωνικών Ασφαλίσεων (Ministério do Trabalho e do Seguro Social) Λευκωσία. |
-| 2. Υπουργός Υγείας (Ministério da Saúde), Λευκωσία. |  |
-| L. LETÓNIA: | Labklājības ministrija (Ministério da Previdência), Riga. |
 | M. LITUÂNIA: | 1. Socialinės apsaugos ir darbo ministras (Ministério da Segurança Social e do Trabalho), Vilnius. |
 | 2. Sveikatos apsaugos ministras (Ministério da Saúde), Vilnius. |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) N. LUXEMBURGO: **◄** | 1. Ministre du Travail et de la Sécurité Sociale (Ministro do Trabalho e da Segurança Social), Luxemburgo |
 | 2. Ministre de la Famille (Ministro da Família), Luxemburgo |  |
 | [**►M3**](http://publications.europa.eu/resource/celex/31998R1606) 3. Ministère de la fonction publique et de la réforme administrative, Luxembourg (Ministério da Função Pública e da Reforma Administrativa, Luxemburgo) **◄** |  |
-| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
-| O. HUNGRIA: | 1. Egészségügyi, Szociális és Családügyi Minisztérium (Ministério da Saúde, dos Assuntos Sociais e da Família), Budapeste. |
-| 2. Foglalkoztatáspolitikai és Munkaügyi Minisztérium (Ministério do Emprego e do Trabalho), Budapeste. |  |
-| 3. Pénzügyminisztérium (Ministério das Finanças), Budapeste. |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| O. HUNGRIA: | 1. Egészségügyi Minisztérium (Ministério da Saúde), Budapeste |
+| 2. Ifjúsági, Családügyi, Szociális és Esélyegyenlőségi Minisztérium (Ministério da Juventude, dos Assuntos Sociais e da Família e da Igualdade de Oportunidades), Budapeste |  |
+| 3. Foglalkoztatáspolitikai és Munkaügyi Minisztérium (Ministério do Emprego e do Trabalho), Budapeste |  |
+| 4. Pénzügyminisztérium (Ministério das Finanças), Budapeste |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
 | P. MALTA: | 1. Ministeru ghall-Familja u Solidarjeta' Socjali (Ministério da Família e da Solidariedade Social) |
 | 2. Ministeru tas-Sahha, l-Anzjani u Kura fil-Komunita' (Ministério da Saúde, dos Idosos e da Assistência). |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) Q. PAÍSES BAIXOS: **◄** | 1. Minister van Sociale Zaken en Werkgelegenheid, (Ministro dos Assuntos Sociais e do Emprego), Haia |
-| [**►M1**](http://publications.europa.eu/resource/celex/31997R1290) 2. Minister van Volksgezondheid, Welzijn en Sport (Ministro da Saúde, do Bem-Estar e do Desporto), Rijswijk. **◄** |  |
-| [▼M2](http://publications.europa.eu/resource/celex/31998R1223) |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) R. ÁUSTRIA: **◄** | [**►M8**](http://publications.europa.eu/resource/celex/32002R0410) 1. Bundesminister für soziale Sicherheit und Generationen (Ministro federal da Segurança Social e Gerações), Viena **◄** |
-| [**►M8**](http://publications.europa.eu/resource/celex/32002R0410) 2. Bundesminister für soziale Sicherheit und Generationen (Ministro federal da Segurança Social e Gerações), Viena **◄** |  |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| [**►M8**](http://publications.europa.eu/resource/celex/32002R0410) 3. Relativamente a regimes especiais para funcionários públicos:Bundesminister für öffentliche Leistung und Sport (Ministro federal da Administração Pública e Desporto), Viena e/ou o Governo regional pertinente **◄** |  |
+| [**►M13**](http://publications.europa.eu/resource/celex/32006R0207) 2. Minister van Volksgezondheid, Welzijn en Sport (ministro da Saúde Pública, do Bem-Estar e do Desporto), Haia **◄** |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| R. ÁUSTRIA: | 1. Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz (ministro federal da Segurança Social, das Gerações e da Defesa do Consumidor), Viena |
+| 2. Bundesminister für Wirtschaft und Arbeit (ministro federal da Economia e do Trabalho), Viena |  |
+| 3. Bundesministerium für Gesundheit und Frauen (ministro federal da Saúde e das Mulheres), Viena |  |
+| 4. Regimes especiais de funcionários públicos: Bundeskanzler (chanceler federal), Viena, ou Governo competente do Estado federado |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | S. POLÓNIA: | [**►M11**](http://publications.europa.eu/resource/celex/32005R0077) 1. Minister Polityki Spolecznej (Ministério da Política Social), Varsóvia. **◄** |
 | 2. Minister Zdrowia (Ministério da Saúde), Varsóvia. |  |

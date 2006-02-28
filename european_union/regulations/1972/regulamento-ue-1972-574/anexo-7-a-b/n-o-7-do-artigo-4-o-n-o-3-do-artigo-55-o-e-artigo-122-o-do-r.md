@@ -11,8 +11,8 @@
 | E. ESTÓNIA: | Hansapank (Hansabank), Tallin |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
 | F. GRÉCIA: | Τράπευα της Ελλάδας, Αθήνα(Banco da Grécia), Atenas |  |
-| [▼M5](http://publications.europa.eu/resource/celex/31999R1399) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) G. ESPANHA: **◄** | Banco Santander, Madrid |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
+| G. ESPANHA: | Banco Popular, Madrid |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) H. FRANÇA: **◄** | Banque de France (Banco de França), Paris |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) I. IRLANDA: **◄** | Central Bank of Ireland (Banco Central da Irlanda), Dublin |  |
@@ -37,8 +37,8 @@
 | U. ESLOVÉNIA: | Banka Slovenije (Banco da Eslovénia), Liubliana |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |  |
 | V. ESLOVÁQUIA: | Národná banka Slovenska (Banco Nacional da Eslováquia) Bratislava. Štátna pokladnica (Tesouro Público), Bratislava |  |
-| [▼M5](http://publications.europa.eu/resource/celex/31999R1399) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) W. FINLÂNDIA: **◄** | Leonia Pankki Oyi, Helsinki/Leonia bank Abp, Helsingfors |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
+| W. FINLÂNDIA | Nenhum |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) X. SUÉCIA: **◄** | Nenhum |  |
 | [**►A1**](http://publications.europa.eu/resource/celex/12003T) Y. REINO UNIDO: **◄** | *Grã-Bretanha:* | Bank of England (Banco de Inglaterra), Londres |

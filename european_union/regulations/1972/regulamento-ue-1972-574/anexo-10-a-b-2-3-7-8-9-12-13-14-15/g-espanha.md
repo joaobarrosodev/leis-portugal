@@ -1,21 +1,23 @@
 ### G. ESPANHA
 
-| [▼M1](http://publications.europa.eu/resource/celex/31997R1290) |  |
-| --- | --- |
-| 1. Para efeitos do artigo 17.º do regulamento a casos individuais e para efeitos do n.º 1 do artigo 6.º (com excepção da convenção especial dos trabalhadores marítimos com o Instituto Social de la Marina), do n.º 1 do artigo 11.º, do artigo 11.ºA, do artigo 12.ºA, dos n.^os^ 2 e 3 do artigo 13.º, dos n.^os^ 1, 2 e 3 do artigo 14.º e do artigo 109.º do regulamento de execução: | Tesoreria General de la Seguridad Social (Tesouraria Geral da Segurança Social). |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| 2. Para aplicação do n.º 2 do artigo 102.º (excepto no que se refere aos trabalhadores marítimos e às prestações de desemprego), do artigo 110.º e do n.º 2 do artigo 113.º do Regulamento de execução: | Instituto Nacional de la Seguridad Social (Instituto Nacional de Segurança Social), Madrid |
-| [**►M3**](http://publications.europa.eu/resource/celex/31998R1606) 3. Para efeitos de aplicação do n.º 1 do artigo 6.º (salvo o disposto na convenção especial com o Instituto Social da Marinha, relativo aos trabalhadores marítimos), dos n.^os^ 2 e 3 do artigo 13.º, do artigo 14.º do regulamento, do n.º 1 do artigo 11.º e dos artigos 11.ºA, 12.ºA e 109.º do regulamento de execução: **◄** | Direcciones Provinciales del Instituto Nacional de la Seguridad Social (direcções provinciais do Instituto Nacional de Segurança Social) |
-| 4. Para aplicação do n.º 1 do artigo 6.º (convenção especial relativa aos trabalhadores marítimos), do n.º 1 do artigo 38.º (no que se refere aos trabalhadores marítimos), do n.º 1 do artigo 70.º, do n.º 2 do artigo 80.º, do artigo 81.º, do n.º 2 do artigo 82.º, do n.º 2 do artigo 85.º, do n.º 2 do artigo 86.º e do n.º 2 do artigo 102.º (excepto no que se refere às prestações de desemprego) do Regulamento de execução: | Direcciones Provinciales del Instituto Social de la Marina (direcções provinciais do Instituto Social da Marinha) |
-| [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
-| 5. Para aplicação do n.º 2 do artigo 102.º, no caso de prestações de desemprego: | Servicio Público de Empleo Estatal. INEM, Madrid (Serviços Públicos de Emprego Estatal INEM, Madrid) |
-| 6. Para aplicação do n.º 2 do artigo 80.º, do artigo 81º e do n.º 2 do artigo 82.º do Regulamento de execução, no que se refere às prestações de desemprego, excepto para os trabalhadores marítimos: | Direcciones Provinciales del Servicio Público de Empleo Estatal. INEM (Direcções Provinciais do Serviço Público de Emprego Estatal. INEM) |
-| [▼M3](http://publications.europa.eu/resource/celex/31998R1606) |  |
-| 7. Para efeitos de aplicação do n.º 2 dos artigos 85.º e86.º do regulamento de execução, no que diz respeito às prestações familiares para as pessoas abrangidas pelo regime especial das forças armadas: | La Dirección General de Personal del Ministerio de Defensa (Direcção-Geral de Pessoal, Ministério da Defesa) |
-| [▼M6](http://publications.europa.eu/resource/celex/32001R0089) |  |
-| 8. Regimes especiais de funcionários públicos: |  |
-| Para a aplicação dos artigos 14.ºE, 14.ºF e 17.º do regulamento, bem como do artigo 12.ºB do regulamento de execução: | Mutualidad General de Funcionarios Civiles del Estado, Servicios Centrales (Mutualidade Geral dos Funcionários Civis do Estado, Serviços Centrais), Madrid. |
-| 9. Regime especial do pessoal das forças armadas: |  |
-| Para a aplicação dos artigos 14.ºE, 14.ºF e 17.º do regulamento, bem como do artigo 12.ºB do regulamento de execução: | Instituto Social de las Fuerzas Armadas (Instituto Social das Forças Armadas), Madrid. |
-| 10. Regime especial de funcionários da administração de justiça: |  |
-| Para a aplicação dos artigos 14.ºE, 14.ºF e 17.º do regulamento, bem como do artigo 12.ºB do regulamento de execução: | Mutualidad General Judicial (Mutualidade Geral Judicial), Madrid. |
+1. Para efeitos da aplicação do artigo 17.º do regulamento a casos individuais e do n.º 1 do artigo 6.º (com excepção da convenção especial dos trabalhadores marítimos com o «Instituto Social de la Marina»), do n.º 1 do artigo 11.º, do artigo 11.º-A, do artigo 12.º-A, dos n.^os^ 2 e 3 do artigo 13.º, dos n.^os^ 1, 2 e 3 do artigo 14.º e do artigo 109.º do regulamento de execução: Tesoreria General de la Seguridad Social (Tesouraria Geral da Segurança Social)
+
+2. Para efeitos da aplicação do n.º 2 do artigo 102.º (excepto no que se refere aos trabalhadores marítimos e às prestações de desemprego), do artigo 110.º (excepto no que se refere aos trabalhadores marítimos) e do n.º 2 do artigo 113.º do regulamento de execução: Instituto Nacional de la Seguridad Social (Instituto Nacional da Segurança Social), Madrid
+
+3. Para efeitos da aplicação do n.º 2 do artigo 102.º no que se refere aos trabalhadores marítimos (excepto em relação às prestações de desemprego) e do artigo 110.º do regulamento de execução: Instituto Social de la Marina (Instituto Social da Marinha), Madrid
+
+4. Para efeitos da aplicação do n.º 1 do artigo 38.º, do n.º 1 do artigo 70.º, do n.º 2 do artigo 85.º e do n.º 2 do artigo 86.º do regulamento de execução, salvo no que diz respeito aos trabalhadores marítimos e, em relação aos dois últimos artigos mencionados, salvo no que diz respeito às pessoas do regime especial dos membros das forças armadas: Direcciones Provinciales del Instituto Nacional de la Seguridad Social (Direcções Provinciais do Instituto Nacional da Segurança Social)
+
+5. Para efeitos da aplicação do n.º 1 do artigo 6.º (convenção especial relativa aos trabalhadores marítimos), do n.º 1 do artigo 38.º (no que se refere aos trabalhadores marítimos), do n.º 1 do artigo 70.º, do n.º 2 do artigo 80.º, do artigo 81.º, do n.º 2 do artigo 82.º, do n.º 2 do artigo 85.º, do n.º 2 do artigo 86.º do regulamento de execução: Direcciones Provinciales del Instituto Social de la Marina (Direcções Provinciais do Instituto Social da Marinha)
+
+6. Para efeitos da aplicação do n.º 2 do artigo 102.º, no caso de prestações de desemprego: Servicio Público de Empleo Estatal (Serviços Públicos de Emprego Estatal), INEM, Madrid
+
+7. Para efeitos da aplicação do n.º 2 do artigo 80.º, do artigo 81.º e do n.º 2 do artigo 82.º do regulamento de execução, no que se refere às prestações de desemprego, salvo no que respeita aos trabalhadores marítimos: Direcciones Provinciales del Servicio Público de Empleo Estatal (Direcções Provinciais do Serviço Público de Emprego Estatal), INEM, Madrid
+
+8. Para efeitos da aplicação do n.º 2 dos artigos 85.º e 86.º do regulamento de execução, no que diz respeito às prestações familiares para as pessoas abrangidas pelo regime especial das forças armadas: Dirección General de Personal, Ministerio de Defensa (Direcção-Geral do Pessoal, Ministério da Defesa), Madrid
+
+9. Regime especial dos funcionários públicos: Para efeitos da aplicação dos artigos 14.º-E, 14.º-F e 17.º do regulamento e do artigo 12.º-A do regulamento de execução: Mutualidad General de Funcionarios Civiles del Estado, Servicios Centrales (Mutualidade Geral dos Funcionários Civis do Estado, Serviços Centrais), Madrid
+
+10. Regime especial dos membros das forças armadas: Para efeitos da aplicação dos artigos 14.º-E, 14.º-F e 17.º do regulamento e do artigo 12.º-A do regulamento de execução: Instituto Social de las Fuerzas Armadas (Instituto Social das Forças Armadas), Madrid
+
+11. Regime especial de Funcionários da Administração de Justiça: Para efeitos da aplicação dos artigos 14.º-E,14.º-F e 17.º do regulamento e do artigo 12.º-A do regulamento de execução: Mutualidad General Judicial (Mutualidade Geral Judicial), Madrid

@@ -1,7 +1,7 @@
 ### W. FINLÂNDIA
 
-| 1. **Seguro de doença e de maternidade, pensões nacionais[**►M2**](http://publications.europa.eu/resource/celex/31998R1223) e pensões de emprego**◄**:** | Kansaneläkelaitos —Folkpensionsanstalten (Instituto do Seguro Social), Helsínquia |
-| --- | --- |
-| [▼M2](http://publications.europa.eu/resource/celex/31998R1223) ————— |  |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| 3. **Acidentes de trabalho, doenças profissionais:** | Tapaturmavakuutuslaitosten Liitto —Olyckfallsförsäkringsanstalternas Förbund (Federação das Instituições de Seguro de Acidentes), Helsínquia |
+1. Seguro de doença e de maternidade, pensões nacionais, prestações familiares, prestações de desemprego e pensões de emprego: Kansaneläkelaitos/Folkpensionsanstalten (Instituto do Seguro Social), Helsínquia
+
+2. Pensões de emprego: Eläketurvakeskus/Pensionsskyddscentralen, Helsínquia
+
+3. Acidentes de trabalho, doenças profissionais Tapaturmavakuutuslaitosten Liitto — Olycksfallsförsäkringsanstalternas Förbund (Federação das Instituições de Seguro de Acidentes), Helsínquia

@@ -1,7 +1,9 @@
 ### B. REPÚBLICA CHECA
 
-| 1. **Prestações em espécie:** | o organismo de seguro de saúde (consoante a escolha) |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | --- | --- |
+| 1. Prestações em espécie: | a) Em geral: o organismo de seguro de saúde (consoante a escolha) b) Para o Serviço de Busca e Salvamento Aéreo: Ministerstvo zdravotnictví (Ministério da Saúde) |
+| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 2. Prestações pecuniárias: |  |
 | a) Para doença e maternidade: | Česká správa sociálního zabezpečení (Administração da Segurança Social Checa, Praga, e respectivos serviços regionais) |
 | b) Para invalidez, velhice e morte (pensões): | Česká správa sociálního zabezpečení (Administração da Segurança Social Checa) Praga, e respectivas unidades regionais |

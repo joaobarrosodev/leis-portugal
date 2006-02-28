@@ -5,11 +5,16 @@
 | a) Conforme a natureza da última actividade exercida: | as instituições do seguro de pensão dos operários e dos empregados constantes do Anexo 2, em relação aos diferentes Estados-membros |
 | b) Se não for possível determinar a natureza da última actividade: | as instituições do seguro de pensão dos operários constantes do Anexo 2, em relação aos diferentes Estados-membros |
 | c) Pessoas que estiveram seguradas por força dalegislação neerlandesa sobre o seguro geral de velhice (Algemene Ouderdomswet), enquanto exerciam não abrangida pelo seguro obrigatório, por força de legislação alemã: | Bundesversicherungsanstalt für Angestellte (Serviço Federal de Seguro dos Empregados), Berlim |
-| 2. Para a aplicação: a) Do n.º 1, alínea a), do artigo 14.º e do n.º 1 do artigo 14.ºB do Regulamento e em caso de acordos celebrados em aplicação do artigo 17.º do Regulamento, conjugado com o artigo 11.º do Regulamento de execução; b) Do n.º 1, alínea a), do artigo 14.º e do n.º 2 do artigo 14.ºB do Regulamento e em caso de acordos celebrados em aplicação do artigo 17.º do Regulamento, conjugado com o artigo 11.ºA do Regulamento de execução; c) Do n.º 2, alínea b), do artigo 14.º, do n.º 3 do artigo 14.º, dos n.^os^ 2 a 4 do artigo 14.ºA e da alínea a) do artigo 14.ºC do Regulamento e em caso de acordos celebrados em aplicação do artigo 17.º do Regulamento, conjugado com o artigo 12.ºA do Regulamento de execução: |  |
-| i) Pessoa inscrita ao seguro de doença: | instituição em que está inscrita em relação a esse seguro |
-| ii) Pessoas não inscritas no seguro de doença: |  |
-| — empregados: | Bundesversicherungsanstalt für Angestellte (Serviço Federal dos Seguros dos Empregados), Berlim |
-| — operários: | a instituição competente de seguro de pensão dos operários |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 2. Para efeitos da aplicação: |  |
+| — Da alínea a) do n.º 1 do artigo 14.º e do n.º 1 do artigo 14.º-B do regulamento e, em caso de acordos celebrados em aplicação do artigo 17.º do regulamento, conjugado com o artigo 11.º do regulamento de execução |  |
+| — Da alínea a) do n.º 1 do artigo 14.º e do n.º 2 do artigo 14.º-B do regulamento e, em caso de acordos celebrados em aplicação do artigo 17.º do Regulamento, conjugado com o artigo 11.º-A do regulamento de execução |  |
+| — Da alínea b) do n.º 2 do artigo 14.º, do n.º 3 do artigo 14.º, dos n.^os^ 2 a 4 do artigo 14.º-A e da alínea a) do artigo 14.º-C do regulamento e, em caso de acordos celebrados em aplicação do artigo 17.º do regulamento, conjugado com o artigo 12.º-A do regulamento de execução: |  |
+| i) Pessoas inscritas no seguro de doença: | instituição em que estiverem inscritas, e também as autoridades aduaneiras no que se refere a controlos |
+| ii) Pessoas não inscritas no seguro de doença |  |
+| — Trabalhadores assalariados: | Bundesversicherungsanstalt für Angestellte (Serviço Federal dos Seguros dos Empregados), Berlim, e também as autoridades aduaneiras no que se refere a controlos |
+| — Operários: | a instituição competente de seguro de pensão dos operários, e também as autoridades aduaneiras no que se refere a controlos |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | 3. Para a aplicação do n.º 1, alínea b) do artigo 14.º, do n.º 1, alínea b), do artigo 14.ºA e do n.º 1 do artigo 14.ºB, [conjugado com o n.º 1, alínea b), do artigo 14.º], do n.º 2 do artigo 14.ºB [conjugado com o n.º 1, alínea b), do artigo 14.ºA] e do artigo 17.º do Regulamento: | *Deutsche Verbindungsstelle Krankenversicherung — Ausland*, Bona 2 |
 | [▼M1](http://publications.europa.eu/resource/celex/31997R1290) |  |
 | 4. Para efeitos dos n.^os^ 2, 3 e 4 do artigo 13.º e do artigo 14.º do regulamento de execução: | A caixa de doença escolhida pelo interessado na zona da cidade de Bona. |

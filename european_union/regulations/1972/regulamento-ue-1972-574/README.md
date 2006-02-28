@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1972-03-27 | Regulamento (CEE) nº 574/72 do Conselho, de 21 de Março de 1972 |
 | 2005-02-09 | REGULAMENTO (CE) N. o 1290/97 e mais 11 atos |
 | 2005-05-05 | REGULAMENTO (CE) N. o 647/2005 |
+| 2006-02-28 | REGULAMENTO (CE) N. o 207/2006 |

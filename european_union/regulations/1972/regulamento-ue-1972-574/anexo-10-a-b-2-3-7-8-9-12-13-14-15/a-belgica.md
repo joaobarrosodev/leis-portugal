@@ -4,20 +4,20 @@
 | --- | --- |
 | Trabalhadores assalariados: | o organismo segurador em que o segurado está filiado ou inscrito |
 | Trabalhadores não assalariados: | Institut national d'assurances social pour travailleurs indépendants (Instituto Nacional de Seguros Sociais para Trabalhadores Independentes), Bruxelas |
-| 1. Para a aplicação do artigo 14.º do Regulamento e do n.º 1, alínea a), e do n.º 2 do artigo 11.º e dos artigos 12.ºA, 13.º e 14.º do Regulamento de execução: | Office national de sécurité sociale (Serviço Nacional de Segurança Social), Bruxelas |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 1. Para efeitos da aplicação do artigo 14.º do Regulamento e da alínea a) do n.º 1, e do n.º 2 do artigo 11.º e dos artigos 12.º-A, 13.º e 14.º do regulamento de execução: | Office national de sécurité sociale — Rijksdienst voor Sociale Zekerheid, Brussel (Serviço Nacional de Segurança Social, Bruxelas) |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | 2. Para a aplicação do n.º 1 do artigo 14.ºB do Regulamento e do artigo 11.º do Regulamento de execução: | Caisse de secours et de prévoyance en faveur des marins (Caixa de socorros e de previdência em favor dos marítimos), Antuérpia |
 | 3. Para a aplicação do artigo 14.ºA do Regulamento e do n.º 1, alínea a), do artigo 11.ºA e dó artigo 12.ºA do Regulamento de execução: | Institut national d'assurances sociales por travailleurs indépendants (Instituto Nacional de Seguros Sociais para Trabalhadores Independentes), Bruxelas |
 | 3A. Para aplicação do artigo 14.ºC do Regulamento e do artigo 12.ºA do Regulamento de execução: |  |
 | — actividade assalariada: | Office national de sécurité sociale (Serviço Nacional de Segurança Social), Bruxelas |
 | — actividade não assalariada: | Institut national d'assurances sociales pour travailleurs indépendents (Instituto National de Seguros Sociais para Trabalhadores Independentes), Bruxelas |
-| [▼M3](http://publications.europa.eu/resource/celex/31998R1606) |  |
-| 3B. Para efeitos de aplicação dos artigos 14.ºE e 14.ºF do regulamento e do artigo 12.ºB do regulamento de execução: | Ministère des Affaires Sociales Ministerie van Sociale Zaken (Ministério dos Assuntos Sociais), |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| 4. Para a aplicação do artigo 17.º do Regulamento e: |  |
-| — do n.º 1, alínea b), do artigo 11.º do Regulamento de execução: | [**►M1**](http://publications.europa.eu/resource/celex/31997R1290) Ministère des affaires sociales, de la santé publique et de l'environnement (Ministério dos Assuntos Sociais, da Saúde Pública e do Ambiente);administration de la sécurité sociale, service des relations internationales, Bruxelles (Administração da Segurança Social, Serviço de Relações Internacionais, Bruxelas),**◄** |
-| — do n.º 1, alínea b), do artigo 11.ºA do Regulamento de execução: | [**►M1**](http://publications.europa.eu/resource/celex/31997R1290) Ministère des classes moyennes et de l'agriculture (Ministério das Classes Médias e da Agricultura);administration du statut social des indépendants, Bruxelles (Administração do Estatuto Social dos Trabalhadores Independentes, Bruxelas).**◄** |
-| [▼M3](http://publications.europa.eu/resource/celex/31998R1606) |  |
-| 4A. Para efeitos de aplicação do artigo 17.º do regulamento quando se trate de um regime especial de funcionários públicos: | Ministère des Affaires Sociales Ministerie van Sociale Zaken (Ministério dos Assuntos Sociais), juntamente com a instituição competente para o regime especial dos funcionários públicos em causa |
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| 3B. Para efeitos da aplicação dos artigos 14.º-E e 14.º-F do regulamento e do artigo 12.º-B do regulamento de execução: | Service public fédéral sécurité sociale, Bruxelles — Federale Overheidsdienst Sociale Zekerheid, Brussel (Serviço Público Federal de Segurança Social, Bruxelas) |
+| 4. Para efeitos da aplicação do artigo 17.º do regulamento e: |  |
+| — da alínea b) do n.º 1 do artigo 11.º do regulamento de execução: | a) Apenas em casos individualizados especiais: Office national de sécurité sociale/Rijksdienst voor Sociale Zekerheid (Serviço Nacional de Segurança Social), Bruxelas; b) Excepções no interesse de grupos específicos de trabalhadores: Service public fédéral de sécurité sociale, Direction générale Politique sociale/Federale Overheidsdienst Sociale Zekerheid, Directie-Generaal Sociaal Beleid (Serviço Público Federal de Segurança Social, Direcção-Geral de Política Social), Bruxelas; |
+| — da alínea b) do n.º 1 do artigo 11.º-A do regulamento de execução: | Service public fédéral de sécurité sociale, Direction générale Indépendants/Federale Overheidsdienst Sociale Zekerheid, Directie-Generaal Zelfstandigen (Serviço Público Federal de Segurança Social, Direcção-Geral da Actividade não Assalariada), Bruxelas |
+| 4A. Para efeitos da aplicação do artigo 17.º do regulamento quando se trate de um regime especial de funcionários públicos: | Service public fédéral de sécurité sociale, Bruxelles/Federale Overheidsdienst Sociale Zekerheid (Serviço Público Federal de Segurança Social), Bruxelas |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | 5. Para a aplicação do n.º 2 do artigo 80.º, do artigo 81.º, do n.º 2 do artigo 82.º, do n.º 2 do artigo 85.º e do artigo 88.º do Regulamento de execução: |  |
 | a) Em regra geral: | Office national de l'emploi (Serviço Nacional do Emprego), Bruxelas |
