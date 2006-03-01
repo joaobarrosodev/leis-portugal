@@ -1,8 +1,3 @@
-| 5.7.1991 | PT | Jornal Oficial da União Europeia | L 177/22 |
-| --- | --- | --- | --- |
-
-DIRECTIVA DA COMISSÃO
-
 de 29 de Maio de 1991
 
 relativa ao estabelecimento de valores limite com carácter indicativo por meio da aplicação da Directiva 80/1107/CEE do Conselho relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho
@@ -13,11 +8,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
 
-Tendo em conta a Directiva 80/1107/CEE do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho[(1)](http://publications.europa.eu/resource/cellar/4e508ca2-cf2a-4fb7-b726-39a4f36762d2.0011.05/DOC_1#ntr1-L_1991177PT.01002201-E0001), com a última redacção que lhe foi dada pela Directiva 88/642/CEE[(2)](http://publications.europa.eu/resource/cellar/4e508ca2-cf2a-4fb7-b726-39a4f36762d2.0011.05/DOC_1#ntr2-L_1991177PT.01002201-E0002), e, nomeadamente, o primeiro parágrafo do n.o 4 do seu artigo 8.o,
+Tendo em conta a Directiva 80/1107/CEE do Conselho, de 27 de Novembro de 1980, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes químicos, físicos e biológicos durante o trabalho ([^1^](http://publications.europa.eu/resource/cellar/fddf2a42-6648-4ebf-93ef-cb9c81e2575e.0019.03/DOC_1#E0001)), com a última redacção que lhe foi dada pela Directiva 88/642/CEE ([^2^](http://publications.europa.eu/resource/cellar/fddf2a42-6648-4ebf-93ef-cb9c81e2575e.0019.03/DOC_1#E0002)), e, nomeadamente, o primeiro parágrafo do n.º 4 do seu artigo 8.º,
 
 Tendo em conta o parecer do Comité Consultivo para a Segurança, Higiene e Protecção da Saúde no Local de Trabalho,
 
-Considerando que o terceiro parágrafo do n.o 4 do artigo 8.o da Directiva 80/1107/CEE declara que os valores limite de exposição profissional com carácter indicativo serão fixados tendo em conta avaliações de peritos baseadas em dados científicos;
+Considerando que o terceiro parágrafo do n.º 4 do artigo 8.º da Directiva 80/1107/CEE declara que os valores limite de exposição profissional com carácter indicativo serão fixados tendo em conta avaliações de peritos baseadas em dados científicos;
 
 Considerando que a fixação destes valores tem por objectivo a harmonização das condições neste domínio, mantendo simultaneamente os progressos realizados;
 
@@ -37,6 +32,6 @@ Considerando que os valores limite de exposição profissional devem ser mantido
 
 Considerando que, para alguns agentes, é necessário contemplar, no futuro, todas as vias de absorção, nomeadamente a eventualidade de penetração cutânea, com vista a assegurar o melhor nível de protecção possível;
 
-Considerando que as medidas previstas na presente directiva estão em conformidade com o parecer do comité criado por força do artigo 9.o da Directiva 80/1107/CEE,
+Considerando que as medidas previstas na presente directiva estão em conformidade com o parecer do comité criado por força do artigo 9.º da Directiva 80/1107/CEE,
 
 ADOPTOU A PRESENTE DIRECTIVA:
