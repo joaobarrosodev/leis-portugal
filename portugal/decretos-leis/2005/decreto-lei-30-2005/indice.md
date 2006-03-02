@@ -10,6 +10,10 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — Regulamento e tabela das taxas emolumentares devidas pelo registo de obras literárias e artísticas
+
 [Artigo 1.º](anexo/artigo-0001.md)
 
 [Artigo 2.º](anexo/artigo-0002.md)
@@ -23,3 +27,7 @@
 [Artigo 6.º](anexo/artigo-0006.md)
 
 [Artigo 7.º](anexo/artigo-0007.md)
+
+[Artigo 8.º](anexo/artigo-0008.md)
+
+[Artigo 9.º](anexo/artigo-0009.md)
