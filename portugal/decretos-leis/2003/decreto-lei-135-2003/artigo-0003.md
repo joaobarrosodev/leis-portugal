@@ -27,3 +27,7 @@ l) «Bem-estar animal» estado de equilíbrio fisiológico e etológico de um an
 m) «Proprietário ou detentor» qualquer pessoa singular ou colectiva responsável ou que tenha a seu cargo porcos a título permanente ou temporário;
 
 n) «Autoridade competente» a Direcção-Geral de Veterinária (DGV), enquanto autoridade veterinária nacional, e as direcções regionais de agricultura (DRA), enquanto autoridades veterinárias regionais.
+
+o) 'Sistema de criação e engorda em regime intensivo' o que em área coberta ou ao ar livre não utiliza o pastoreio em qualquer das fases do processo produtivo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 48/2006 - Diário da República n.º 43/2006, Série I-A de 2006-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2006-694200), em vigor a partir de 2006-03-02

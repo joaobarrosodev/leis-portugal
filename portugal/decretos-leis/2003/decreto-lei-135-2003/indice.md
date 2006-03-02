@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Condições gerais
@@ -57,3 +59,11 @@
 [Artigo 7.º — Mutilações](anexo/artigo-0007.md)
 
 [Capítulo II — Disposições específicas para várias categorias de suínos](anexo/capitulo-ii.md)
+
+[A — Varrascos](anexo/a.md)
+
+[B — Porcas e marrãs](anexo/b.md)
+
+[C — Leitões](anexo/c.md)
+
+[D — Leitões desmamados e porcos de criação](anexo/d.md)
