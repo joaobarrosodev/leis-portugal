@@ -1,0 +1,3 @@
+###### Artigo 6.º — Preparações lácteas
+
+Em derrogação do artigo 2.º, durante o período compreendido entre 1 de Janeiro de 2006 e 31 de Dezembro de 2009, as ilhas Canárias podem continuar a abastecer-se em preparações lácteas dos códigos NC 1901 90 99 e NC 2106 90 92 destinadas à transformação industrial no limite de, respectivamente, 800 toneladas por ano e 45 toneladas por ano. A ajuda paga para o abastecimento a partir de Comunidade no que respeita a estes dois produtos não pode exceder 210 euros por tonelada e 59 euros por tonelada, respectivamente, e está incluída no limite referido no artigo 23.º

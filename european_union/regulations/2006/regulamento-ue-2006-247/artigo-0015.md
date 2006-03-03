@@ -1,0 +1,11 @@
+###### Artigo 15.º — Desenvolvimento rural
+
+1. Em derrogação do artigo 7.º do Regulamento (CE) n.º 1257/1999, no caso das regiões ultraperiféricas o valor total da ajuda aos investimentos destinados, designadamente, a fomentar a diversificação, a reestruturação ou a orientação para uma agricultura sustentável em explorações agrícolas de dimensão económica reduzida, a definir nos complementos de programação referidos no n.º 3 do artigo 18.º e no n.º 4 do artigo 19.º do Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^21^](http://publications.europa.eu/resource/cellar/3102d32a-d72f-4d92-a4b9-5d2e5f9a562e.0016.03/DOC_1#E0021)), não pode exceder 75 % do volume de investimentos elegível.
+
+2. Em derrogação do n.º 2 do artigo 28.º do Regulamento (CE) n.º 1257/1999, no caso das regiões ultraperiféricas o valor total da ajuda aos investimentos em empresas de transformação e de comercialização de produtos agrícolas provenientes principalmente da produção local e pertencentes a sectores a definir no âmbito dos complementos de programação referidos no n.º 3 do artigo 18.º e no n.º 4 do artigo 19.º do Regulamento (CE) n.º 1260/1999 não pode exceder 65 % do volume de investimentos elegível. No caso das pequenas e médias empresas, o valor total da ajuda em questão, nas mesmas condições, não pode exceder 75 %.
+
+3. O limite previsto no n.º 3 do artigo 29.º do Regulamento (CE) n.º 1257/1999 não é aplicável às florestas tropicais ou subtropicais nem às superfícies arborizadas situadas no território dos DOM, dos Açores e da Madeira.
+
+4. Em derrogação do n.º 2 do artigo 24.º do Regulamento (CE) n.º 1257/1999, os montantes máximos anuais elegíveis para apoio comunitário, previstos no anexo desse regulamento, podem ser aumentados até ao dobro no caso da medida de protecção das lagoas dos Açores e da medida de preservação da paisagem e das características tradicionais das terras agrícolas, nomeadamente no que se refere à conservação dos muros de pedra de suporte dos socalcos na Madeira.
+
+5. As medidas previstas ao abrigo do presente artigo serão descritas, se for caso disso, no âmbito dos programas para essas regiões referidos nos artigos 18.º e 19.º do Regulamento (CE) n.º 1260/1999.
