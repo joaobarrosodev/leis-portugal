@@ -114,6 +114,26 @@
 
 [Artigo 44.º — Publicidade](artigo-0044.md)
 
+#### Secção III — Música portuguesa
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 7/2006 - Diário da República n.º 45/2006, Série I-A de 2006-03-03](https://diariodarepublica.pt/dr/detalhe/lei/7-2006-693066), em vigor a partir de 2006-03-08
+
+[Artigo 44.º-A — Difusão de música portuguesa](artigo-0044-a.md)
+
+[Artigo 44.º-B — Serviço público](artigo-0044-b.md)
+
+[Artigo 44.º-C — Música em língua portuguesa](artigo-0044-c.md)
+
+[Artigo 44.º-D — Música recente](artigo-0044-d.md)
+
+[Artigo 44.º-E — Excepções](artigo-0044-e.md)
+
+[Artigo 44.º-F — Regulamentação](artigo-0044-f.md)
+
+[Artigo 44.º-G — Cálculo das percentagens](artigo-0044-g.md)
+
+[Artigo 44.º-H — Música recente](artigo-0044-h.md)
+
 ### Capítulo IV — Serviço público
 
 [Artigo 45.º — Âmbito da concessão](artigo-0045.md)
