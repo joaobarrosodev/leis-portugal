@@ -54,13 +54,19 @@
 
 #### Secção II — Património arqueológico subaquático
 
+[Artigo 23.º — Conceito](artigo-0023-2.md)
+
 [Artigo 24.º — Trabalhos arqueológicos subaquáticos](artigo-0024.md)
+
+[Artigo 25.º — Limitações](artigo-0025.md)
+
+[Artigo 26.º — Propriedade dos bens](artigo-0026.md)
+
+#### Secção III — Propriedade dos bens e inventariação
 
 [Artigo 27.º — Achados fortuitos](artigo-0027-2.md)
 
-[Artigo 28.º — Auto de achamento](artigo-0025.md)
-
-[Artigo 26.º — Propriedade dos bens](artigo-0026.md)
+[Artigo 28.º — Auto de achamento](artigo-0028-2.md)
 
 [Artigo 29.º — Inventariação](artigo-0029.md)
 
@@ -72,14 +78,30 @@
 
 [Artigo 33.º — Comissão arbitral](artigo-0030.md)
 
+#### Secção IV — Fiscalização
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2006/A - Diário da República n.º 50/2006, Série I-A de 2006-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2006-666921), em vigor a partir de 2006-03-11
+
 [Artigo 34.º — Fiscalização](artigo-0034.md)
 
 [Artigo 35.º — Contra-ordenações](artigo-0035.md)
 
 ### Capítulo III — Parques arqueológicos
 
-[Artigo 36.º — Criação de parques arqueológicos](artigo-0036.md)
+[Artigo 36.º — Criação de parques arqueológicos](artigo-0036-2.md)
+
+[Artigo 36.º-A — Actividades interditas](artigo-0033.md)
+
+[Artigo 36.º-B — Fiscalização](artigo-0036-b.md)
+
+[Artigo 36.º-C — Coimas](artigo-0036-c.md)
+
+[Artigo 36.º-D — Instrução do processo](artigo-0036.md)
+
+[Artigo 36.º-E — Produto das coimas](artigo-0037.md)
 
 [Artigo 37.º — Competências](artigo-0039.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)

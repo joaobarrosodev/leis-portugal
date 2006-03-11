@@ -9,3 +9,5 @@ b) De (euro) 2000 a (euro) 5000 e de (euro) 8000 a (euro) 50000, a violação do
 c) De (euro) 3000 a (euro) 5000 e de (euro) 30000 a (euro) 50000, a violação do n.º 2 do artigo 4.º, dos n.os 1 e 2 do artigo 22.º e do n.º 1 do artigo 25.º, conforme seja praticada por pessoa singular ou colectiva, respectivamente.
 
 2 - O produto de todas as coimas constitui receita da Região Autónoma dos Açores.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 8/2006/A - Diário da República n.º 50/2006, Série I-A de 2006-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2006-666921), em vigor a partir de 2006-03-11
