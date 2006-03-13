@@ -2,7 +2,9 @@
 
 Universidade Atlântica
 
-Curso em Gestão em Saúde
+Curso de Gestão em Saúde
+
+> Alterado pelo/a [Portaria n.º 227/2006](https://diariodarepublica.pt/dr/detalhe/portaria/227-2006-687042), publicado em 2006-03-08.
 
 Grau de licenciado
 
@@ -10,22 +12,30 @@ QUADRO N.º 1
 
 1.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)
+
+> Alterado pelo/a [Portaria n.º 227/2006](https://diariodarepublica.pt/dr/detalhe/portaria/227-2006-687042), publicado em 2006-03-08.
 
 QUADRO N.º 2
 
 2.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)
+
+> Alterado pelo/a [Portaria n.º 227/2006](https://diariodarepublica.pt/dr/detalhe/portaria/227-2006-687042), publicado em 2006-03-08.
 
 QUADRO N.º 3
 
 3.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)
+
+> Alterado pelo/a [Portaria n.º 227/2006](https://diariodarepublica.pt/dr/detalhe/portaria/227-2006-687042), publicado em 2006-03-08.
 
 QUADRO N.º 4
 
 4.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)](https://files.diariodarepublica.pt/1s/2002/06/146b00/50815082.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17271729.pdf)
+
+> Alterado pelo/a [Portaria n.º 227/2006](https://diariodarepublica.pt/dr/detalhe/portaria/227-2006-687042), publicado em 2006-03-08.
