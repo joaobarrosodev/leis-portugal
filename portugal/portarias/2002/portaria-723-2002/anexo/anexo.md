@@ -10,22 +10,30 @@ QUADRO N.º 1
 
 1.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)
+
+> Alterado pelo/a [Portaria n.º 225/2006](https://diariodarepublica.pt/dr/detalhe/portaria/225-2006-687040), publicado em 2006-03-08.
 
 QUADRO N.º 2
 
 2.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)
+
+> Alterado pelo/a [Portaria n.º 225/2006](https://diariodarepublica.pt/dr/detalhe/portaria/225-2006-687040), publicado em 2006-03-08.
 
 QUADRO N.º 3
 
 3.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)
 
-QUADRO N.º41
+> Alterado pelo/a [Portaria n.º 225/2006](https://diariodarepublica.pt/dr/detalhe/portaria/225-2006-687040), publicado em 2006-03-08.
+
+QUADRO N.º 4
 
 4.º ano
 
-[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)](https://files.diariodarepublica.pt/1s/2002/06/145b00/50155017.pdf)
+[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)](https://files.diariodarepublica.pt/1s/2006/03/048b00/17241726.pdf)
+
+> Alterado pelo/a [Portaria n.º 225/2006](https://diariodarepublica.pt/dr/detalhe/portaria/225-2006-687040), publicado em 2006-03-08.
