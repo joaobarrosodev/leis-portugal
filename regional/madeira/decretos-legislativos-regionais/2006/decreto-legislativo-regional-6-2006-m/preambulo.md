@@ -1,0 +1,13 @@
+Cria o CARAM - Centro de Abate da Região Autónoma da Madeira, E.P.E, ao qual é cometido o direito de explorar e administrar o Centro de Abate do Santo da Serra, o Centro de Abate do Porto Santo, bem como todos os centros de abate de natureza pública que possam ser criados na Região Autónoma da Madeira, tudo nos termos e condições constantes do presente diploma.
+
+Considerando que, com a construção do novo Centro de Abate, situado na freguesia de Santo António da Serra, concelho de Santa Cruz, a Região Autónoma da Madeira ficou dotada dos meios, técnicas e condições que lhe permitem transformar o modelo da prestação dos serviços tradicionalmente afectos à actividade dos matadouros num modelo mais moderno, segundo padrões de eficiência e qualidade, de forma a poderem, tais serviços, revestir a sua verdadeira natureza de actividade industrial, comercial e de prestação de serviços, economicamente autónoma, conferindo, assim, uma rentabilidade acrescida ao avultado investimento público realizado no sector;
+
+Considerando que é convicção do Governo Regional da Madeira que a criação de uma entidade pública empresarial, à qual é cometida a exploração dos centros de abate de natureza pública situados na Região Autónoma da Madeira, permitirá o recurso a métodos de gestão mais flexíveis e conferirá uma maior eficiência e economia dos meios disponíveis;
+
+Considerando ainda que esta solução é não só a resposta a uma necessidade própria desta Região Autónoma mas também uma solução regional que oferece as garantias de uma adequada gestão e optimização dos seus recursos próprios, solução essa que está, assim, plenamente justificada do ponto de vista do interesse público:
+
+Foram ouvidos o Sindicato dos Trabalhadores da Função Pública, o Sindicato da Agricultura, Alimentação e Florestas e o Sindicato da Administração Pública.
+
+Assim:
+
+A Assembleia Legislativa da Região Autónoma da Madeira decreta, ao abrigo da alínea a) do n.º 1 do artigo 227.º e do n.º 1 do artigo 228.º, ambos da Constituição da República Portuguesa, do artigo 46.º da [Lei Constitucional n.º 1/2004](https://diariodarepublica.pt/dr/detalhe/lei-constitucional/1-2004-506783), de 24 de Julho, e das alíneas c) e i) do n.º 1 do artigo 37.º e c), g), ee) e pp) do artigo 40.º do Estatuto Político-Administrativo da Região Autónoma da Madeira, aprovado pela [Lei n.º 13/91](https://diariodarepublica.pt/dr/detalhe/lei/13-1991-629666), de 5 de Junho, com as alterações introduzidas pela [Lei n.º 130/99](https://diariodarepublica.pt/dr/detalhe/lei/130-1999-434224), de 21 de Agosto, e pela [Lei n.º 12/2000](https://diariodarepublica.pt/dr/detalhe/lei/12-2000-303585), de 21 de Junho, o seguinte:
