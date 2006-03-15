@@ -1,0 +1,3 @@
+###### Artigo 6.º — Produção de efeitos
+
+O presente decreto-lei produz efeitos a partir de 1 de Janeiro de 2006.
