@@ -7,3 +7,5 @@
 3 - O anúncio de lançamento e o prospecto não podem ser divulgados antes de o registo provisório se converter em definitivo.
 
 4 - O registo provisório caduca no prazo de 12 meses.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

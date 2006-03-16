@@ -25,3 +25,5 @@ j) Entidade responsável pelo apuramento e pela divulgação do resultado da ofe
 2 - O anúncio de lançamento de oferta pública de distribuição deve fazer também referência à opção de distribuição de lote suplementar, caso exista.
 
 3 - O anúncio de lançamento deve ser publicado, em simultâneo com a divulgação do prospecto, em meio de comunicação com grande difusão no País e no boletim do mercado regulamentado em que os valores mobiliários estejam ou se destinem a estar admitidos à negociação.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

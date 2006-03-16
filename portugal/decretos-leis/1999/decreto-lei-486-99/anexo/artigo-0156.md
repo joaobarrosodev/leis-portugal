@@ -9,3 +9,5 @@ b) O emitente exerça a sua actividade há menos de dois anos;
 c) O emitente tenha tido prejuízos, revelados nas contas individuais ou consolidadas, em pelo menos dois dos três últimos exercícios;
 
 d) A fixação do preço da oferta se baseie de modo predominante nas perspectivas de rendibilidade futura do emitente.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

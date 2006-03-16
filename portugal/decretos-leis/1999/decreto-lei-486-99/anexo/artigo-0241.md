@@ -19,3 +19,5 @@ g) De obrigações que sejam emitidas, de modo contínuo ou frequente, por insti
 h) De acções atribuídas aos trabalhadores da sociedade emitente, se acções da mesma categoria já estiverem admitidas à negociação na mesma bolsa;
 
 i) De valores mobiliários emitidos por instituições financeiras, por instituições de investimento colectivo cujas unidades de participação sejam negociáveis em bolsa ou por sociedades que tenham como actividade exclusiva a gestão de valores mobiliários.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

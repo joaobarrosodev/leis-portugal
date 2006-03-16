@@ -6,6 +6,8 @@
 
 3 - Na medida do que for necessário para o cumprimento dos seus deveres, o intermediário financeiro deve informar-se sobre a situação financeira dos clientes, a sua experiência em matéria de investimentos e os objectivos que prosseguem através dos serviços a prestar.
 
-4 - Os intermediários financeiros estão sujeitos ao dever de segredo profissional nos termos previstos para o segredo bancário.
+4 - Os intermediários financeiros estão sujeitos ao dever de segredo profissional nos termos previstos para o segredo bancário, sem prejuízo das excepções previstas na lei, nomeadamente o cumprimento do disposto no artigo 382.º
 
 5 - Estes princípios e os deveres referidos nos artigos seguintes são aplicáveis aos titulares do órgão de administração do intermediário financeiro e às pessoas que efectivamente dirigem ou fiscalizam cada uma das actividades de intermediação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

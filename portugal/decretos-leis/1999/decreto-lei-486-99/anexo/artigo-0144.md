@@ -6,4 +6,6 @@
 
 3 - O prospecto a que se referem os números anteriores pode ser, no todo ou em parte, redigido numa língua de uso corrente nos mercados financeiros internacionais, nos casos dos artigos 163.º-A e 237.º-A.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

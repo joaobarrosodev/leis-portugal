@@ -10,7 +10,7 @@ b) Participem no sistema de liquidação das operações realizadas nesse mercad
 
 3 - Podem ainda ser admitidos como membros de mercado:
 
-a) Investidores institucionais, desde que preencham os requisitos da alínea b) do número anterior;
+a) Investidores qualificados referidos nos n.os 1 e 3 do artigo 30.º, desde que preencham os requisitos da alínea b) do número anterior;
 
 b) Outras entidades que negoceiem exclusivamente por conta própria, nos termos a definir em regulamento da CMVM e desde que preencham os requisitos da alínea b) do número anterior.
 
@@ -21,5 +21,7 @@ b) Outras entidades que negoceiem exclusivamente por conta própria, nos termos 
 6 - A intervenção dos membros de um mercado pode consistir no mero registo de operações.
 
 7 - A CMVM pode autorizar que as funções dos membros de mercado não regulamentado sejam exercidas pela respectiva entidade gestora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

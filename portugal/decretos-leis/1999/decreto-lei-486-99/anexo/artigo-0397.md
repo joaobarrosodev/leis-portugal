@@ -28,8 +28,10 @@ a) De conservar os documentos pelo prazo legalmente exigido;
 
 b) De elaborar o regulamento interno;
 
-c) De aceitar ordens que devam ser recusadas;
+c) De aceitar ordens;
 
-d) De recusar ordens que deva aceitar;
+d) De recusar ordens;
 
 e) De registar na CMVM as cláusulas contratuais gerais que utilize na contratação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

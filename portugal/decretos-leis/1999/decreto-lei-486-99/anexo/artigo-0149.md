@@ -21,3 +21,7 @@ h) As demais pessoas que aceitem ser nomeadas no prospecto como responsáveis po
 2 - A culpa é apreciada de acordo com elevados padrões de diligência profissional.
 
 3 - A responsabilidade é excluída se alguma das pessoas referidas no n.º 1 provar que o destinatário tinha ou devia ter conhecimento da deficiência de conteúdo do prospecto à data da emissão da sua declaração contratual ou em momento em que a respectiva revogação ainda era possível.
+
+4 - A responsabilidade é ainda excluída se os danos previstos no n.º 1 resultarem apenas do sumário de prospecto, ou de qualquer das suas traduções, salvo se o mesmo contiver menções enganosas, inexactas ou incoerentes quando lido em conjunto com os outros documentos que compõem o prospecto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

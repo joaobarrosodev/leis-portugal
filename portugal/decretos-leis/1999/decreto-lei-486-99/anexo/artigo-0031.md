@@ -1,8 +1,8 @@
 ###### Artigo 31.º — Acção popular
 
-1 - Gozam do direito de acção popular para a protecção de interesses individuais homogéneos ou colectivos dos investidores não institucionais em valores mobiliários:
+1 - Gozam do direito de acção popular para a protecção de interesses individuais homogéneos ou colectivos dos investidores não qualificados em valores mobiliários:
 
-a) Os investidores não institucionais;
+a) Os investidores não qualificados;
 
 b) As associações de defesa dos investidores que reúnam os requisitos previstos no artigo seguinte;
 
@@ -15,5 +15,7 @@ c) As fundações que tenham por fim a protecção dos investidores em valores m
 a) O fundo de garantia relacionado com a actividade em que se insere o facto gerador da indemnização;
 
 b) Não existindo o fundo de garantia referido na alínea anterior, o sistema de indemnização dos investidores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

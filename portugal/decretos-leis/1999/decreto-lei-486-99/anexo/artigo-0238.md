@@ -1,5 +1,9 @@
-###### Artigo 238.º — Conteúdo do prospecto
+###### Artigo 238.º — Regime do prospecto de admissão
 
-Ao conteúdo do prospecto de admissão de acções e de obrigações são aplicáveis, com as necessárias adaptações, os artigos 135.º, 136.º, 137.º e 142.º e o n.º 1 do artigo 146.º
+1 - Ao prospecto de admissão de valores mobiliários em mercado regulamentado são aplicáveis, com as necessárias adaptações, o artigo 110.º-A, os n.os 1 a 4 do artigo 118.º, o n.º 3 do artigo 134.º, os artigos 135.º, 135.º-A, 135.º-B, 135.º-C, as alíneas a), c), e), f) e g) do artigo 136.º e os artigos 136.º-A, 137.º, 139.º, 140.º, 141.º, 142.º, 145.º, 146.º e 147.º
+
+2 - Em prospecto de admissão à negociação em mercado regulamentado de valores mobiliários não representativos de capital social com um valor nominal de, pelo menos, (euro) 50000 não é obrigatório apresentar um sumário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01

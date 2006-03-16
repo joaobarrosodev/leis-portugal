@@ -15,3 +15,7 @@ d) Formação de quadros e troca de experiências no âmbito das respectivas atr
 3 - Os acordos a que se refere o número anterior podem abranger a participação subordinada de representantes de instituições congéneres de Estado estrangeiro em actos da competência da CMVM, quando haja suspeita de violação de lei daquele Estado.
 
 4 - A cooperação a que se refere o presente artigo deve ser desenvolvida nos termos da lei, do direito comunitário e das convenções internacionais que vinculam o Estado Português.
+
+5 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às relações decorrentes da participação da CMVM em organizações internacionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

@@ -6,6 +6,8 @@ a) Efectua as inspecções que entenda necessárias às entidades sujeitas à su
 
 b) Realiza inquéritos para averiguação de infracções de qualquer natureza cometidas no âmbito dos mercados de valores mobiliários ou que afectem o seu normal funcionamento;
 
-c) Executa as diligências necessárias ao cumprimento dos princípios referidos no artigo 358.º
+c) Executa as diligências necessárias ao cumprimento dos princípios referidos no artigo 358.º, nomeadamente perante as operações descritas no artigo 311.º
 
 2 - A CMVM participa às entidades competentes as infracções de que tome conhecimento e cuja instrução e sanção não se enquadrem na sua competência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

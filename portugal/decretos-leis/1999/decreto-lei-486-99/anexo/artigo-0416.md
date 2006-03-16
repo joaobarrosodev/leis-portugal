@@ -12,4 +12,8 @@
 
 6 - A desistência da acusação pelo Ministério Público depende da concordância da CMVM.
 
-7 - A CMVM tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitam recurso.
+7 - A CMVM tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitem recurso, bem como para responder a recursos interpostos.
+
+8 - Não é aplicável aos processos de contra-ordenação instaurados e decididos nos termos deste Código a proibição de reformatio in pejus, devendo essa informação constar de todas as decisões finais que admitam impugnação ou recurso.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

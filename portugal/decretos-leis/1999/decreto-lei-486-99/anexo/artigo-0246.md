@@ -6,7 +6,7 @@ a) O montante líquido do volume de negócios;
 
 b) O resultado antes ou após dedução de impostos;
 
-c) O texto integral do relatório de auditor registado na CMVM.
+c) [Revogada].
 
 2 - A informação exigida no n.º 1 contém os elementos necessários para que os investidores formem um juízo fundamentado sobre a evolução da actividade e dos resultados da sociedade desde o termo do exercício anterior, bem como, se possível, a evolução previsível no exercício em curso, em particular:
 
@@ -15,3 +15,5 @@ a) Qualquer factor específico que tenha influenciado a sua actividade e resulta
 b) Comparação dos elementos apresentados com os correspondentes ao exercício anterior.
 
 3 - Se a sociedade estiver obrigada a elaborar contas consolidadas, a informação referida no número anterior é também publicada sob forma consolidada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

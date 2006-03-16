@@ -2,10 +2,12 @@
 
 1 - A partir da publicação do anúncio preliminar e até ao apuramento do resultado da oferta, o oferente e as pessoas que com este estejam em alguma das situações previstas no artigo 20.º:
 
-a) Não podem negociar fora de bolsa valores mobiliários da categoria dos que são objecto da oferta ou dos que integram a contrapartida, excepto se forem autorizados pela CMVM, com parecer prévio da sociedade visada;
+a) Não podem negociar fora de mercado regulamentado valores mobiliários da categoria dos que são objecto da oferta ou dos que integram a contrapartida, excepto se forem autorizados pela CMVM, com parecer prévio da sociedade visada;
 
 b) Devem informar diariamente a CMVM sobre as transacções realizadas por cada uma delas sobre valores mobiliários emitidos pela sociedade visada ou da categoria dos que integram a contrapartida.
 
 2 - As aquisições de valores mobiliários da categoria daqueles que são objecto da oferta ou dos que integram a contrapartida, feitas depois da publicação do anúncio preliminar, são imputadas no cálculo da quantidade mínima que o adquirente se propõe adquirir.
 
 3 - A CMVM pode determinar a revisão da contrapartida se, por efeito das aquisições referidas no número anterior, a contrapartida inicial não se mostrar equitativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

@@ -1,23 +1,11 @@
 ###### Artigo 137.º — Conteúdo do prospecto de oferta pública de distribuição
 
-1 - O prospecto de oferta pública de distribuição deve incluir também informação sobre:
+1 - O conteúdo do prospecto de oferta pública de distribuição obedece ao disposto no Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril.
 
-a) O património, a situação financeira e os resultados do emitente e a sua evolução nos três últimos exercícios ou apenas nos exercícios decorridos desde a constituição do emitente;
+2 - O prospecto de oferta pública de distribuição deve incluir também declarações efectuadas pelas pessoas que, nos termos do artigo 149.º, são responsáveis pelo seu conteúdo que atestem que, tanto quanto é do seu conhecimento, a informação constante do prospecto está de acordo com os factos e de que não existem omissões susceptíveis de alterar o seu alcance.
 
-b) As conclusões do relatório ou parecer de auditor elaborado nos termos dos artigos 8.º e 9.º;
+3 - Se a oferta incidir sobre valores mobiliários admitidos ou que se prevê que venham a ser admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal ou noutro Estado membro da Comunidade Europeia, pode ser aprovado e utilizado um único prospecto que satisfaça os requisitos exigidos para ambos os efeitos.
 
-c) As perspectivas de evolução dos negócios do emitente relativas pelo menos ao exercício em curso, na medida em que sejam relevantes para a avaliação do investimento;
+4 - [Revogado].
 
-d) O estudo de viabilidade, nos casos previstos no artigo 156.º;
-
-e) O regime da distribuição incompleta, quando diferente do previsto no artigo 161.º;
-
-f) Se os valores mobiliários se destinam a ser admitidos à negociação em mercado regulamentado;
-
-g) Os contratos de fomento de mercado, de estabilização de preços e a opção de distribuição de lote suplementar, caso existam.
-
-2 - Se a oferta incidir sobre valores mobiliários admitidos ou que se prevê que venham a ser admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal ou noutro Estado membro da Comunidade Europeia, pode ser aprovado e utilizado um único prospecto que satisfaça os requisitos exigidos para ambos os efeitos.
-
-3 - Se a oferta incidir sobre valores mobiliários representativos de dívida cujo reembolso seja garantido por outrem, as informações previstas nas alíneas d) a f) do artigo anterior devem ser também dadas em relação ao garante.
-
-4 - Se a oferta respeitar a valores mobiliários que confiram direito à subscrição ou à aquisição de outros valores mobiliários, devem também ser dadas informações sobre estes últimos, sobre o respectivo emitente, sobre as condições de exercício do direito e sobre os termos em que estas condições podem ser afectadas por vicissitudes relevantes dos valores mobiliários que servem de activo subjacente.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

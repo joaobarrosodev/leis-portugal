@@ -1,6 +1,6 @@
 ###### Artigo 249.º — Outras informações
 
-1 - Os emitentes de valores mobiliários admitidos à negociação enviam à CMVM e à entidade gestora da bolsa:
+1 - Os emitentes de valores mobiliários admitidos à negociação enviam à CMVM e à entidade gestora do mercado regulamentado:
 
 a) Projecto de alteração dos estatutos, até à data da convocação do órgão competente para aprovar as alterações;
 
@@ -21,3 +21,5 @@ d) Emissão de outras acções e de outras obrigações, com indicação dos pri
 a) Alterações aos elementos que tenham sido exigidos para a admissão dos valores mobiliários à negociação;
 
 b) Aquisição de acções próprias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

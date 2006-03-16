@@ -15,3 +15,5 @@ e) De valores mobiliários distribuídos através de oferta pública de subscri�
 f) De valores mobiliários já admitidos à negociação, em bolsa situada ou a funcionar num Estado membro da Comunidade Europeia, nos três anos anteriores ao pedido de admissão à negociação em bolsa situada ou a funcionar em Portugal, desde que o emitente tenha cumprido os requisitos de admissão e os deveres de informação exigidos pelo direito comunitário e que a autoridade competente do Estado membro onde os valores mobiliários estão admitidos à negociação ateste o cumprimento pelo emitente.
 
 2 - Nos casos referidos na alínea f) do número anterior pode ser exigida apenas a publicação das informações necessárias à actualização do prospecto.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

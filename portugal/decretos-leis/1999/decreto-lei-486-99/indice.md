@@ -68,6 +68,16 @@
 
 [Artigo 12.º — Notação de risco](anexo/artigo-0012.md)
 
+[Artigo 12.º-A — Recomendações de investimento](anexo/artigo-0012-a.md)
+
+[Artigo 12.º-B — Conteúdo das recomendações de investimento](anexo/artigo-0012-b.md)
+
+[Artigo 12.º-C — Recomendações de investimento e divulgação de conflito de interesses](anexo/artigo-0012-c.md)
+
+[Artigo 12.º-D — Divulgação de recomendações de investimento elaboradas por terceiros](anexo/artigo-0012-d.md)
+
+[Artigo 12.º-E — Divulgação através de remissão](anexo/artigo-0012-e.md)
+
 ### Capítulo IV — Sociedades abertas
 
 #### Secção I — Disposições gerais
@@ -114,7 +124,7 @@
 
 ### Capítulo V — Investidores
 
-[Artigo 30.º — Investidores institucionais](anexo/artigo-0030.md)
+[Artigo 30.º — Investidores qualificados](anexo/artigo-0030.md)
 
 [Artigo 31.º — Acção popular](anexo/artigo-0031.md)
 
@@ -324,25 +334,29 @@
 
 [Artigo 110.º — Ofertas particulares](anexo/artigo-0110.md)
 
+[Artigo 110.º-A — Qualificação facultativa](anexo/artigo-0110-a.md)
+
 [Artigo 111.º — Âmbito](anexo/artigo-0111.md)
 
 [Artigo 112.º — Igualdade de tratamento](anexo/artigo-0112.md)
 
 [Artigo 113.º — Intermediação obrigatória](anexo/artigo-0113.md)
 
-#### Secção II — Registo e publicidade
+#### Secção II — Aprovação de prospecto, registo e publicidade
 
-[Artigo 114.º — Registo prévio](anexo/artigo-0114.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16
+
+[Artigo 114.º — Aprovação de prospecto e registo prévio](anexo/artigo-0114.md)
 
 [Artigo 115.º — Instrução do pedido](anexo/artigo-0115.md)
 
 [Artigo 116.º — Relatórios e contas especiais](anexo/artigo-0116.md)
 
-[Artigo 117.º — Conformidade com direito estrangeiro](anexo/artigo-0117.md)
+[Artigo 117.º — Legalidade da oferta](anexo/artigo-0117.md)
 
 [Artigo 118.º — Decisão](anexo/artigo-0118.md)
 
-[Artigo 119.º — Recusa de registo](anexo/artigo-0119.md)
+[Artigo 119.º — Recusa de aprovação de prospecto e de registo](anexo/artigo-0119.md)
 
 [Artigo 120.º — Caducidade do registo](anexo/artigo-0120.md)
 
@@ -370,7 +384,7 @@
 
 [Artigo 130.º — Revogação da oferta](anexo/artigo-0130.md)
 
-[Artigo 131.º — Retirada da oferta](anexo/artigo-0131.md)
+[Artigo 131.º — Retirada e proibição da oferta](anexo/artigo-0131.md)
 
 [Artigo 132.º — Efeitos da revogação e da retirada](anexo/artigo-0132.md)
 
@@ -378,13 +392,23 @@
 
 #### Secção V — Prospecto
 
-##### Subsecção I — Exigibilidade e conteúdo
+##### Subsecção I — Exigibilidade, formato e conteúdo
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16
 
 [Artigo 134.º — Exigibilidade de prospecto](anexo/artigo-0134.md)
 
 [Artigo 135.º — Princípios gerais](anexo/artigo-0135.md)
 
+[Artigo 135.º-A — Sumário do prospecto de oferta pública de distribuição](anexo/artigo-0135-a.md)
+
+[Artigo 135.º-B — Formato do prospecto de oferta pública de distribuição](anexo/artigo-0135-b.md)
+
+[Artigo 135.º-C — Prospecto de base](anexo/artigo-0135-c.md)
+
 [Artigo 136.º — Conteúdo comum do prospecto](anexo/artigo-0136.md)
+
+[Artigo 136.º-A — Inserção por remissão](anexo/artigo-0136-a.md)
 
 [Artigo 137.º — Conteúdo do prospecto de oferta pública de distribuição](anexo/artigo-0137.md)
 
@@ -394,11 +418,13 @@
 
 [Artigo 140.º — Divulgação](anexo/artigo-0140.md)
 
+[Artigo 140.º-A — Aviso sobre disponibilidade do prospecto](anexo/artigo-0140-a.md)
+
 [Artigo 141.º — Dispensa de inclusão de matérias no prospecto](anexo/artigo-0141.md)
 
 [Artigo 142.º — Adenda ao prospecto e rectificação do prospecto](anexo/artigo-0142.md)
 
-[Artigo 143.º — Prospecto complementar](anexo/artigo-0143.md)
+[Artigo 143.º — Validade do prospecto](anexo/artigo-0143.md)
 
 [Artigo 144.º — Prospecto de referência](anexo/artigo-0144.md)
 
@@ -406,9 +432,9 @@
 
 [Artigo 145.º — Autoridade competente](anexo/artigo-0145.md)
 
-[Artigo 146.º — Informação](anexo/artigo-0146.md)
+[Artigo 146.º — Âmbito comunitário do prospecto](anexo/artigo-0146.md)
 
-[Artigo 147.º — Reconhecimento mútuo](anexo/artigo-0147.md)
+[Artigo 147.º — Emitentes não comunitários](anexo/artigo-0147.md)
 
 [Artigo 148.º — Cooperação](anexo/artigo-0148.md)
 
@@ -440,7 +466,7 @@
 
 [Artigo 158.º — Distribuição de lote suplementar](anexo/artigo-0158.md)
 
-[Artigo 159.º — Preço da oferta](anexo/artigo-0159.md)
+[Artigo 159.º — Omissão de informação](anexo/artigo-0159.md)
 
 [Artigo 160.º — Estabilização de preços](anexo/artigo-0160.md)
 
@@ -456,7 +482,7 @@
 
 [Artigo 164.º — Admissibilidade](anexo/artigo-0164.md)
 
-[Artigo 165.º — Registo](anexo/artigo-0165.md)
+[Artigo 165.º — Prospecto preliminar](anexo/artigo-0165.md)
 
 [Artigo 166.º — Responsabilidade pelo prospecto](anexo/artigo-0166.md)
 
@@ -501,6 +527,8 @@
 [Artigo 182.º — Limitação dos poderes da sociedade visada](anexo/artigo-0182.md)
 
 [Artigo 183.º — Prazo da oferta](anexo/artigo-0183.md)
+
+[Artigo 183.º-A — Anúncio de lançamento](anexo/artigo-0183-a.md)
 
 [Artigo 184.º — Revisão da oferta](anexo/artigo-0184.md)
 
@@ -568,25 +596,31 @@
 
 [Artigo 212.º — Regulamentos da CMVM](anexo/artigo-0212.md)
 
-### Capítulo II — Bolsas
+### Capítulo II — Mercados regulamentados
 
-#### Secção I — Mercados de bolsa em geral
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
+
+#### Secção I — Mercados regulamentados em geral
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 [Artigo 213.º — Noção](anexo/artigo-0213.md)
 
-[Artigo 214.º — Mercados de bolsa](anexo/artigo-0214.md)
+[Artigo 214.º — Estrutura](anexo/artigo-0214.md)
 
-[Artigo 215.º — Acordos entre bolsas](anexo/artigo-0215.md)
+[Artigo 215.º — Acordos entre entidades gestoras de mercados regulamentados](anexo/artigo-0215.md)
 
-[Artigo 216.º — Admissão dos membros da bolsa](anexo/artigo-0216.md)
+[Artigo 216.º — Admissão dos membros de mercado regulamentado](anexo/artigo-0216.md)
 
-[Artigo 217.º — Funções dos membros da bolsa](anexo/artigo-0217.md)
+[Artigo 217.º — Funções dos membros do mercado regulamentado](anexo/artigo-0217.md)
 
-[Artigo 218.º — Deveres dos membros da bolsa](anexo/artigo-0218.md)
+[Artigo 218.º — Deveres dos membros do mercado regulamentado](anexo/artigo-0218.md)
 
-[Artigo 219.º — Sessões de bolsa](anexo/artigo-0219.md)
+[Artigo 219.º — Sessões de mercado regulamentado](anexo/artigo-0219.md)
 
-#### Secção II — Operações de bolsa
+#### Secção II — Operações de mercado regulamentado
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 [Artigo 220.º — Sistemas de negociação](anexo/artigo-0220.md)
 
@@ -594,7 +628,7 @@
 
 [Artigo 222.º — Informação sobre preços e quantidades](anexo/artigo-0222.md)
 
-[Artigo 223.º — Publicações da bolsa](anexo/artigo-0223.md)
+[Artigo 223.º — Publicações da entidade gestora do mercado regulamentado](anexo/artigo-0223.md)
 
 #### Secção III — Operações a contado
 
@@ -604,7 +638,9 @@
 
 [Artigo 226.º — Direitos inerentes](anexo/artigo-0226.md)
 
-#### Secção IV — Admissão à negociação em mercado de bolsa a contado
+#### Secção IV — Admissão à negociação em mercado regulamentado a contado
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 ##### Subsecção I — Requisitos e efeitos da admissão
 
@@ -636,7 +672,7 @@
 
 [Artigo 237.º-A — Idioma](anexo/artigo-0237-a.md)
 
-[Artigo 238.º — Conteúdo do prospecto](anexo/artigo-0238.md)
+[Artigo 238.º — Regime do prospecto de admissão](anexo/artigo-0238.md)
 
 [Artigo 239.º — Critérios gerais de dispensa do prospecto](anexo/artigo-0239.md)
 
@@ -658,11 +694,17 @@
 
 [Artigo 247.º — Regulamentação](anexo/artigo-0247.md)
 
-[Artigo 248.º — Factos relevantes](anexo/artigo-0248.md)
+[Artigo 248.º — Informação privilegiada relativa a emitentes](anexo/artigo-0248.md)
+
+[Artigo 248.º-A — Diferimento da divulgação de informação](anexo/artigo-0248-a.md)
+
+[Artigo 248.º-B — Comunicação de transacções](anexo/artigo-0248-b.md)
+
+[Artigo 248.º-C — Documento de consolidação da informação anual](anexo/artigo-0248-c.md)
 
 [Artigo 249.º — Outras informações](anexo/artigo-0249.md)
 
-[Artigo 250.º — Dispensa de publicação de informação](anexo/artigo-0250.md)
+[Artigo 250.º — Dispensa de divulgação da informação](anexo/artigo-0250.md)
 
 [Artigo 251.º — Responsabilidade civil](anexo/artigo-0251.md)
 
@@ -694,7 +736,7 @@
 
 [Artigo 264.º — Caução dos membros do mercado](anexo/artigo-0264.md)
 
-[Artigo 265.º — Gestão de operações fora de bolsa](anexo/artigo-0265.md)
+[Artigo 265.º — Gestão de operações fora de mercado regulamentado](anexo/artigo-0265.md)
 
 ## Título V — Sistemas de liquidação
 
@@ -728,7 +770,9 @@
 
 [Artigo 277.º — Invalidade dos negócios subjacentes](anexo/artigo-0277.md)
 
-#### Secção II — Liquidação de operações de bolsa
+#### Secção II — Liquidação de operações de mercado regulamentado
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 [Artigo 278.º — Princípios](anexo/artigo-0278.md)
 
@@ -838,7 +882,7 @@
 
 #### Secção I — Regras gerais
 
-[Artigo 321.º — Contratos com investidores não institucionais](anexo/artigo-0321.md)
+[Artigo 321.º — Contratos com investidores não qualificados](anexo/artigo-0321.md)
 
 [Artigo 322.º — Contratos celebrados fora do estabelecimento](anexo/artigo-0322.md)
 
@@ -972,7 +1016,9 @@
 
 [Artigo 376.º — Cooperação com instituições congéneres estrangeiras](anexo/artigo-0376.md)
 
-[Artigo 377.º — Participação em organizações internacionais](anexo/artigo-0377.md)
+[Artigo 377.º — Cooperação e assistência no quadro da União Europeia](anexo/artigo-0377.md)
+
+[Artigo 377.º-A — Medidas cautelares na cooperação internacional](anexo/artigo-0377-a.md)
 
 ## Título VIII — Crimes e ilícitos de mera ordenação social
 
@@ -985,6 +1031,8 @@
 [Artigo 379.º — Manipulação do mercado](anexo/artigo-0379.md)
 
 [Artigo 380.º — Penas acessórias](anexo/artigo-0380.md)
+
+[Artigo 380.º-A — Apreensão e perda das vantagens do crime](anexo/artigo-0380-a.md)
 
 #### Secção II — Crime de desobediência
 
@@ -1081,3 +1129,5 @@
 [Artigo 420.º — Concurso de infracções](anexo/artigo-0420.md)
 
 [Artigo 421.º — Dever de notificar](anexo/artigo-0421.md)
+
+[Artigo 422.º — Divulgação de decisões](anexo/artigo-0422.md)

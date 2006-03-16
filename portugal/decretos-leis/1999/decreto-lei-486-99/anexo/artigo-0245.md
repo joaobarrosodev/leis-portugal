@@ -1,6 +1,6 @@
 ###### Artigo 245.º — Relatório e contas anuais
 
-1 - Os emitentes de valores mobiliários admitidos à negociação em bolsa publicam, logo que possível e o mais tardar até 30 dias após a sua aprovação:
+1 - Os emitentes de valores mobiliários admitidos à negociação em mercado regulamentado publicam, logo que possível, e o mais tardar até 30 dias após a sua aprovação:
 
 a) O relatório de gestão, as contas anuais, a certificação legal de contas e demais documentos de prestação de contas exigidos por lei ou regulamento;
 
@@ -16,6 +16,8 @@ b) Elementos correspondentes à certificação legal de contas, se esta não for
 
 4 - Se o relatório e contas anuais não derem uma imagem exacta do património, da situação financeira e dos resultados da sociedade, pode a CMVM ordenar a publicação de informações complementares.
 
-5 - Os documentos que integram o relatório e as contas anuais são enviados à CMVM e à entidade gestora da bolsa logo que sejam colocados à disposição dos accionistas.
+5 - Os documentos que integram o relatório e as contas anuais são enviados à CMVM e à entidade gestora de mercado regulamentado logo que sejam colocados à disposição dos accionistas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2003-01-01
