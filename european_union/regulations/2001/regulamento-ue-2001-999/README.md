@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-07-01 | REGULAMENTO (CE) N.O 932/2005 |
 | 2005-09-01 | REGULAMENTO (CE) N. o 1292/2005 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 1974/2005 |
+| 2006-03-17 | REGULAMENTO (CE) N. o 253/2006 e mais 1 ato |

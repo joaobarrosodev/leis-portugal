@@ -80,7 +80,7 @@ a) Sémen de machos reprodutores do genótipo ARR/ARR;
 
 b) Embriões portadores de, pelo menos, um alelo ARR e sem alelo VRQ.
 
-6) Em derrogação da restrição estabelecida na alínea b) do ponto 4, durante um período transitório que pode ir, o mais tardar, até 1 de Janeiro de 2006, em que será difícil obter ovinos de substituição de um genótipo conhecido, os Estados-Membros podem decidir autorizar a introdução de ovelhas não grávidas de genótipo desconhecido nas explorações referidas na alínea b), subalíneas i) e ii), do ponto 2.
+6) Durante um período transitório que pode ir, o mais tardar, até 1 de Janeiro de 2007, no qual será difícil obter ovinos de substituição de um genótipo conhecido, e em derrogação à restrição estabelecida na alínea b) do ponto 4, os Estados-Membros podem decidir autorizar a introdução de ovelhas não grávidas de genótipo desconhecido nas explorações às quais se aplicam as medidas referidas nas subalíneas i) e ii) da alínea b) do ponto 2.
 
 7) Na sequência da aplicação das medidas referidas na alínea b), subalíneas i) e ii), do ponto 2 a uma exploração:
 
@@ -92,7 +92,7 @@ b) Os ovinos portadores de apenas um alelo ARR poderão abandonar a exploração
 
 — se a autoridade competente assim o decidir, os borregos portadores de apenas um alelo ARR e sem alelo VRQ podem ser transferidos para outras explorações exclusivamente para fins de engorda antes do abate; a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo;
 
-c) Se o Estado-Membro assim o decidir, os ovinos e caprinos com menos de dois meses poderão abandonar a exploração para serem directamente enviados para abate para consumo humano; todavia, a cabeça e os órgãos da cavidade abdominal desses animais serão destruídos em conformidade com o disposto no n.º 2, alíneas a), b) ou c) do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/2cd928ca-1377-4052-b729-a11ce2fb2435.0016.03/DOC_1#E0042));
+c) Se o Estado-Membro assim o decidir, os ovinos e caprinos com menos de dois meses poderão abandonar a exploração para serem directamente enviados para abate para consumo humano; todavia, a cabeça e os órgãos da cavidade abdominal desses animais serão destruídos em conformidade com o disposto no n.º 2, alíneas a), b) ou c) do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/6d42e262-30a8-438a-980c-6c31b2eb435c.0016.03/DOC_1#E0042));
 
 d) Sem prejuízo do disposto na alínea c), os ovinos de genótipos não referidos nas alíneas a) e b) só podem sair da exploração para serem destruídos.
 
