@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-07-30 | Despacho Normativo n.º 42/2002 |
+| 2006-03-18 | Despacho Normativo n.º 19/2006 |
