@@ -80,13 +80,9 @@ As condições de acesso ao curso de especialização são as fixadas nos termos
 
 Regulamento
 
-1 - O regulamento a que se refere o artigo 9.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809) e as respectivas alterações estão sujeitos a registo.
+O regulamento a que se refere o artigo 9.º do [Decreto-Lei n.º 216/92](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-1992-225809) é aprovado pelo órgão legal e estatutariamente competente do estabelecimento de ensino e está sujeito ao disposto neste diploma legal e na presente portaria.
 
-2 - O registo efectua-se através de despacho do Ministro da Ciência e do Ensino Superior, ouvida a comissão de especialistas a que se refere o n.º 3 do artigo 52.º do Estatuto do Ensino Superior Particular e Cooperativo.
-
-3 - O Ministro da Ciência e do Ensino Superior recusa o registo se o mesmo for desconforme com a lei ou com os Estatutos da Universidade Lusófona de Humanidades e Tecnologias.
-
-4 - Após o registo, a entidade instituidora faz publicar o regulamento, bem como as suas alterações, na 2.ª série do Diário da República.
+> Alterado pelo/a [Portaria n.º 269/2006](https://diariodarepublica.pt/dr/detalhe/portaria/269-2006-667161), publicado em 2006-03-17.
 
 11.º
 
