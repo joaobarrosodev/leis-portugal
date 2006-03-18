@@ -1,7 +1,9 @@
 ## ANEXO — Universidade Lusófona de Humanidades e Tecnologias
 
-Curso: Museologia
+Curso de especialização em Museologia
 
-Grau: mestre
+Grau de mestre
 
-[(ver quadros n.os 1 e 2 no documento original)](https://files.diariodarepublica.pt/1s/1999/05/116b00/27052707.pdf)
+[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/09/189b00/58875888.pdf)
+
+> Alterado pelo/a [Portaria n.º 955/2005](https://diariodarepublica.pt/dr/detalhe/portaria/955-2005-149052), publicado em 2005-09-30.
