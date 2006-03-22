@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei designa a autoridade competente para desempenhar as funções administrativas estabelecidas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0850" title="Link para Regulamento da Comunidade Europeia">850/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativo a poluentes orgânicos persistentes, que alterou a Directiva n.º <a href="eurlex.asp?ano=1979&id=379L0117" title="Link para Directiva da Comunidade Europeia">79/117/CEE</a>, do Conselho, de 21 de Dezembro de 1978, adiante designado por regulamento, e estabelece o regime sancionatório relativo ao incumprimento do disposto nesse mesmo regulamento.
