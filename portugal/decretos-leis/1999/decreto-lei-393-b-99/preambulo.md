@@ -13,3 +13,5 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
 
 > Nota: [Artigo 17.º, Decreto-Lei n.º 64/2006 - Diário da República n.º 57/2006, Série I-A de 2006-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773) Todas as referências feitas pelo presente diploma, ao «exame extraordinário de avaliação de capacidade para acesso ao ensino superior» passam a ser feitas às «provas especialmente adequadas destinadas a avaliar a capacidade para a frequência do ensino superior dos maiores de 23 anos».
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 64/2006 - Diário da República n.º 57/2006, Série I-A de 2006-03-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2006-667773), em vigor a partir de 2006-03-22
