@@ -1,4 +1,6 @@
-###### Artigo 12.º — Informação do público
+###### Artigo 12.º
+
+Informação do público
 
 1. Os Estados‐Membros garantem que as seguintes informações sejam activamente divulgadas e prontamente disponibilizadas, durante a época balnear, num local de fácil acesso nas proximidades imediatas de cada zona balnear:
 
@@ -6,7 +8,7 @@ a) Classificação actual das águas balneares e qualquer proibição ou desacon
 
 b) Descrição geral das águas balneares, em linguagem não técnica, baseada no perfil das águas balneares estabelecido em conformidade com o anexo III;
 
-c) No caso de águas balneares sujeitas a poluição de curta duração: — notificação de que as águas balneares estão sujeitas a episódios de poluição de curta duração, — indicação do número de dias em que a prática balnear esteve proibida ou foi desaconselhada durante a época balnear anterior devido a essa poluição, e — um aviso sempre que se prevejam ou se verifiquem episódios dessa poluição;
+c) No caso de águas balneares sujeitas a poluição de curta duração:
 
 — notificação de que as águas balneares estão sujeitas a episódios de poluição de curta duração,
 
@@ -30,7 +32,7 @@ b) A classificação das águas balneares durante os últimos três anos e os re
 
 c) No caso de águas balneares classificadas como «medíocres», informações sobre as causas de poluição e as medidas tomadas com vista a prevenir a exposição dos banhistas à poluição e a tratar as suas causas, tal como referido no n.º 4 do artigo 5.º; e
 
-d) No caso de águas balneares sujeitas a poluição de curta duração, informações gerais sobre: — as condições que possam provocar episódios de poluição de curta duração, — a probabilidade de tais episódios e respectiva duração provável, — as causas de poluição e as medidas tomadas com vista a prevenir a exposição dos banhistas à poluição e a tratar as suas causas.
+d) No caso de águas balneares sujeitas a poluição de curta duração, informações gerais sobre:
 
 — as condições que possam provocar episódios de poluição de curta duração,
 

@@ -1,4 +1,6 @@
-###### Artigo 5.º — Classificação da qualidade das águas balneares
+###### Artigo 5.º
+
+Classificação da qualidade das águas balneares
 
 1. Em função da avaliação da qualidade das águas balneares efectuada em conformidade com o artigo 4.º, os Estados-Membros procedem, em conformidade com os critérios definidos no anexo II, à classificação das águas balneares como:
 
@@ -16,7 +18,7 @@ d) «Excelentes».
 
 4. Contudo, não obstante a obrigação geral estabelecida no n.º 3, as águas balneares podem ser classificadas temporariamente como «medíocres» e continuar a ser conformes com a presente directiva. Nesses casos, os Estados-Membros garantem o cumprimento das seguintes condições:
 
-a) Relativamente às águas balneares classificadas como «medíocres», devem ser tomadas as seguintes medidas, com efeito a partir da época balnear que se segue à classificação: i) medidas de gestão adequadas, incluindo a proibição da prática balnear ou o seu desaconselhamento, para evitar a exposição dos banhistas à poluição, ii) identificação das causas e razões da impossibilidade de obtenção da classificação de qualidade «suficientes», iii) medidas adequadas para prevenir, reduzir ou eliminar as causas da poluição, e iv) nos termos do artigo 12.º, prevenção do público por meio de um sinal de aviso claro e simples e sua informação das causas da poluição e das medidas tomadas com base no perfil das águas balneares;
+a) Relativamente às águas balneares classificadas como «medíocres», devem ser tomadas as seguintes medidas, com efeito a partir da época balnear que se segue à classificação:
 
 i) medidas de gestão adequadas, incluindo a proibição da prática balnear ou o seu desaconselhamento, para evitar a exposição dos banhistas à poluição,
 

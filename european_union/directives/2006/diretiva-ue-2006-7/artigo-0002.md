@@ -1,4 +1,6 @@
-###### Artigo 2.º — Definições
+###### Artigo 2.º
+
+Definições
 
 Para os efeitos da presente directiva, são aplicáveis as seguintes definições:
 
@@ -14,7 +16,7 @@ Para os efeitos da presente directiva, são aplicáveis as seguintes definiçõe
 
 6. «Época balnear» significa o período em que se prevê uma grande afluência de banhistas.
 
-7. «Medidas de gestão» significa as medidas a seguir indicadas relativamente às águas balneares: a) Estabelecimento e manutenção de um perfil das águas balneares; b) Estabelecimento de um calendário de amostragem; c) Monitorização das águas balneares; d) Avaliação da qualidade das águas balneares; e) Classificação das águas balneares; f) Detecção e avaliação das causas de poluição que possam afectar as águas balneares e prejudicar a saúde dos banhistas; g) Fornecimento de informação ao público; h) Desenvolvimento de acções para prevenir a exposição dos banhistas à poluição; i) Desenvolvimento de acções para reduzir o risco de poluição.
+7. «Medidas de gestão» significa as medidas a seguir indicadas relativamente às águas balneares:
 
 a) Estabelecimento e manutenção de um perfil das águas balneares;
 
@@ -44,4 +46,4 @@ i) Desenvolvimento de acções para reduzir o risco de poluição.
 
 12. «Proliferação de cianobactérias» significa um crescimento de cianobactérias sob a forma de florescência, tapete ou espuma.
 
-13. O termo «público interessado» tem a mesma acepção que na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente [([^13])](http://publications.europa.eu/resource/cellar/e4fa9f93-6d2f-4ecf-9491-64423fc26fa6.0017.03/DOC_1#ntr13-L_2006064PT.01003701-E0013).
+13. O termo «público interessado» tem a mesma acepção que na Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^13^](http://publications.europa.eu/resource/cellar/ffa7473d-74a1-46ac-b9cd-5aa4707ddb37.0004.03/DOC_1#E0013)).

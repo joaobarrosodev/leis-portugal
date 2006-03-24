@@ -1,0 +1,3 @@
+### 1. Qualidade medíocre
+
+As águas balneares são classificadas como «medíocres» se, no conjunto de dados recolhidos sobre a qualidade das águas balneares para o último período de avaliação ([^14^](http://publications.europa.eu/resource/cellar/ffa7473d-74a1-46ac-b9cd-5aa4707ddb37.0004.03/DOC_1#E0018)), os valores de percentil ([^15^](http://publications.europa.eu/resource/cellar/ffa7473d-74a1-46ac-b9cd-5aa4707ddb37.0004.03/DOC_1#E0019)) para as contagens microbiológicas forem inferiores ([^16^](http://publications.europa.eu/resource/cellar/ffa7473d-74a1-46ac-b9cd-5aa4707ddb37.0004.03/DOC_1#E0020)) ao valor de «qualidade suficiente» indicado na coluna D do anexo I.
