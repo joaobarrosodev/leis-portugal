@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-12-30 | Regulamento (CE) nº 3051/95 do Conselho, de 8 de Dezembro de 1995 |
+| 2006-03-24 | leis-portugal (ato por identificar) |
