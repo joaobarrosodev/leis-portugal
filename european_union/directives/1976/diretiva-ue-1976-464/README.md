@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-05-18 | Directiva 76/464/CEE do Conselho, de 4 de Maio de 1976 |
+| 2006-03-24 | leis-portugal (ato por identificar) |
