@@ -104,6 +104,10 @@
 
 ##### Divisão II — Protecção do património genético
 
+## Secção I — Âmbito
+
+[Artigo 41.º — Agentes susceptíveis de implicar riscos para o património genético](artigo-0041.md)
+
 ##### Divisão III — Actividades proibidas que envolvam agentes biológicos, físicos ou químicos proibidos
 
 [Artigo 42.º — Agentes biológicos, físicos ou químicos proibidos](artigo-0042.md)
@@ -1088,6 +1092,8 @@
 
 [Artigo 413.º — Substituição de árbitros na composição do tribunal arbitral](artigo-0413.md)
 
+[Artigo 412.º-A — Constituição do tribunal arbitral](artigo-0412-a.md)
+
 [Artigo 414.º — Substituição na lista de árbitros](artigo-0414.md)
 
 [Artigo 415.º — Limitações de actividades](artigo-0415.md)
@@ -1307,3 +1313,5 @@
 [Artigo 498.º — Recursos humanos e financeiros](artigo-0498.md)
 
 [Artigo 499.º — Regulamento de funcionamento](artigo-0499.md)
+
+[Assinatura](assinatura.md)

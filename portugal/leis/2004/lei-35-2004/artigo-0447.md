@@ -1,5 +1,5 @@
 ###### Artigo 447.º — Decisão
 
-1 - A notificação da decisão é efectuada até setenta e duas horas antes do início do período da greve.
+A notificação da decisão é efectuada até quarenta e oito horas antes do início do período da greve.
 
-2 - No caso de o aviso prévio ser de cinco dias úteis, a notificação da decisão é efectuada até vinte e quatro horas antes do início do período da greve.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

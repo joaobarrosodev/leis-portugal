@@ -1,15 +1,17 @@
 ###### Artigo 438.º — Encargos do processo
 
-1 - O pagamento dos encargos do processo de arbitragem compete:
-
-a) Ao ministério responsável pela área laboral - 80%;
-
-b) A cada uma das partes - 10%.
+1 - Os encargos resultantes do recurso à arbitragem são suportados pelo Orçamento do Estado, através do Conselho Económico e Social.
 
 2 - Constituem encargos do processo:
 
-a) Os honorários, despesas de deslocação e estada dos árbitros;
+a) Os honorários, abono de ajudas de custo e transporte dos árbitros;
 
-b) Os honorários, despesas de deslocação e estada dos peritos.
+b) Os honorários, abono de ajudas de custo e transporte dos peritos;
 
-3 - As despesas de estada são devidas sempre que o árbitro ou perito resida a mais de 50 km do local onde se realiza a arbitragem ou qualquer diligência.
+c) Custos suplementares com pessoal administrativo, devidamente comprovados.
+
+3 - O disposto nos números anteriores e no artigo 437.º aplica-se, com as devidas adaptações, aos processos de mediação e arbitragem voluntária sempre que, a requerimento conjunto das partes, o ministro responsável pela área laboral autorize que o mediador ou o árbitro presidente sejam escolhidos de entre a lista de árbitros presidentes prevista no artigo 570.º do Código do Trabalho.
+
+4 - Nas situações previstas no número anterior, os encargos serão suportados pelo Orçamento do Estado, através do ministério responsável pela área laboral.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

@@ -1,3 +1,3 @@
 ###### Artigo 415.º — Limitações de actividades
 
-Quem fizer parte de lista de árbitros, bem como nos dois anos subsequentes ao seu termo, desde que neste caso tenha intervindo numa arbitragem, está impedido de ser membro de corpos sociais de associação sindical, associação de empregadores e de exercer qualquer actividade ao serviço destas entidades.
+Os árbitros que tenham intervindo num processo de arbitragem ficam impedidos, nos dois anos subsequentes ao seu termo, de ser membros dos corpos sociais ou prestar actividade a qualquer das partes nesse processo.

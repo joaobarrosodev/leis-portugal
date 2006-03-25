@@ -1,3 +1,5 @@
 ###### Artigo 448.º — Designação dos trabalhadores
 
-Na situação referida no n.º 2 do artigo anterior, os representantes dos trabalhadores a que se refere o artigo 593.º do Código do Trabalho devem designar os trabalhadores que ficam adstritos à prestação dos serviços mínimos até doze horas antes do início do período de greve e, se não o fizerem, deve o empregador proceder a essa designação.
+(Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

@@ -4,4 +4,6 @@
 
 2 - O pedido de escusa deve ser apresentado imediatamente após a comunicação do sorteio por parte do secretário-geral.
 
-3 - A decisão do requerimento e do pedido previstos nos números anteriores compete ao presidente do Conselho Económico e Social.
+3 - A decisão do requerimento e do pedido previstos nos números anteriores compete ao presidente do Conselho Económico e Social, o qual, em caso de verificação de impedimento, procede à imediata substituição do árbitro efectivo pelo suplente seguinte na ordem de sorteio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25
