@@ -1,6 +1,6 @@
 ###### Artigo 569.º — Funcionamento
 
-1 - Nas quarenta e oito horas subsequentes à notificação do despacho que determina a realização de arbitragem obrigatória, as partes nomeiam o respectivo árbitro, cuja identificação é comunicada, no prazo de vinte e quatro horas, à outra parte, aos serviços competentes do ministério responsável pela área laboral e ao secretário-geral do Conselho Económico e Social.
+1 - Nas quarenta e oito horas subsequentes à notificação do despacho que determina a realização de arbitragem obrigatória, as partes nomeiam, com observância dos impedimentos aplicáveis aos árbitros referidos no n.º 1 do artigo 570.º, o respectivo árbitro, cuja identificação é comunicada, no prazo de vinte e quatro horas, à outra parte, aos serviços competentes do ministério responsável pela área laboral e ao secretário-geral do Conselho Económico e Social.
 
 2 - No prazo de setenta e duas horas a contar da comunicação referida no número anterior, os árbitros procedem à escolha do terceiro árbitro, cuja identificação é comunicada, nas vinte e quatro horas subsequentes, às entidades referidas na parte final do número anterior.
 
@@ -11,3 +11,5 @@
 5 - O secretário-geral do Conselho Económico e Social notifica os representantes da parte trabalhadora e empregadora do dia e hora do sorteio, realizando-se este à hora marcada na presença de todos os representantes ou, na falta destes, uma hora depois com os que estiveram presentes.
 
 6 - O regime da arbitragem voluntária estabelecido na secção anterior é subsidiariamente aplicável, sem prejuízo da regulamentação prevista em legislação especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

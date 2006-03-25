@@ -8,8 +8,24 @@ a) A convenção renova-se sucessivamente por períodos de um ano;
 
 b) Havendo denúncia, a convenção colectiva renova-se por um período de um ano e, estando as partes em negociação, por novo período de um ano;
 
-c) Decorridos os prazos previstos nas alíneas anteriores, a convenção colectiva mantém-se em vigor, desde que se tenha iniciado a conciliação ou a mediação, até à conclusão do respectivo procedimento, não podendo a sua vigência durar mais de seis meses.
+c) Decorridos os prazos previstos nas alíneas anteriores, a convenção colectiva mantém-se em vigor, desde que se tenha iniciado a conciliação e, ou, a mediação e a arbitragem voluntária, até à conclusão do respectivo procedimento, não podendo este prazo prolongar-se por mais de seis meses.
 
-3 - No caso de se ter iniciado a arbitragem durante o período fixado no número anterior, a convenção colectiva mantém os seus efeitos até à entrada em vigor da decisão arbitral.
+3 - Decorridos os prazos previstos nas alíneas b) e c) do número anterior, a convenção colectiva mantém-se em vigor até 60 dias após a comunicação ao ministério responsável pela área laboral e à outra parte, por qualquer das partes, sobre a verificação cumulativa dos seguintes requisitos:
 
-4 - Decorrida a sobrevigência prevista nos números anteriores, a convenção cessa os seus efeitos.
+a) Que a conciliação e, ou, a mediação se frustraram;
+
+b) Que, tendo sido proposta a realização de arbitragem voluntária, não foi possível obter decisão arbitral.
+
+4 - Na ausência de acordo anterior quanto aos efeitos da convenção colectiva em caso de caducidade, o ministro responsável pela área laboral, dentro do prazo referido no número anterior, notifica as partes para que, querendo, estipulem esses efeitos no prazo de 15 dias.
+
+5 - Esgotado o prazo referido no n.º 3 e não tendo sido determinada a realização de arbitragem obrigatória, a convenção colectiva caduca, mantendo-se, até à entrada em vigor de uma outra convenção colectiva de trabalho ou decisão arbitral, os efeitos definidos por acordo das partes ou, na sua falta, os já produzidos pela mesma convenção nos contratos individuais de trabalho no que respeita a:
+
+a) Retribuição do trabalhador;
+
+b) Categoria do trabalhador e respectiva definição;
+
+c) Duração do tempo de trabalho.
+
+6 - Para além dos efeitos referidos no número anterior, o trabalhador beneficiará dos demais direitos e garantias decorrentes da aplicação do presente Código.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

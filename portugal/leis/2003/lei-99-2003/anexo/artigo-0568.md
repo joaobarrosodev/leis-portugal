@@ -1,6 +1,8 @@
 ###### Artigo 568.º — Determinação
 
-1 - Mediante requerimento de qualquer das partes, a arbitragem obrigatória pode ser determinada por despacho, devidamente fundamentado, do ministro responsável pela área laboral, que deve atender:
+1 - A arbitragem obrigatória pode ser determinada por despacho do ministro responsável pela área laboral, depois de ouvidas as partes ou, no caso da alínea a) do n.º 1 do artigo anterior, a contraparte requerida e as entidades reguladoras e de supervisão do sector de actividade em causa.
+
+2 - O despacho deve ser devidamente fundamentado e atender:
 
 a) Ao número de trabalhadores e empregadores afectados pelo conflito;
 
@@ -8,8 +10,10 @@ b) À relevância da protecção social dos trabalhadores abrangidos pela conven
 
 c) Aos efeitos sociais e económicos da existência do conflito.
 
-2 - O despacho previsto no número anterior pode igualmente ser emitido na sequência de recomendação da Comissão Permanente de Concertação Social, sendo obrigatório sempre que estiver em causa um conflito entre partes filiadas em associações de trabalhadores e empregadores com assento naquela Comissão e for apresentado requerimento conjunto por elas subscrito.
+d) À posição das partes quanto ao objecto da arbitragem.
 
 3 - O despacho previsto nos números anteriores deve ser precedido de audiência das entidades reguladoras e de supervisão do sector de actividade em causa.
 
 4 - O regime previsto no Código do Procedimento Administrativo é subsidiariamente aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

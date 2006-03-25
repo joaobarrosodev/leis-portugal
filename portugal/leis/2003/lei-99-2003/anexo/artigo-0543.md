@@ -16,4 +16,6 @@ f) Prazo de vigência, caso exista;
 
 g) Valores expressos da retribuição base para todas as profissões e categorias profissionais, caso tenham sido acordadas;
 
-h) Número de empregadores e trabalhadores abrangidos pela convenção colectiva.
+h) Estimativa pelas entidades celebrantes do número de empregadores e trabalhadores abrangidos pela convenção colectiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25

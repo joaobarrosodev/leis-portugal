@@ -1422,7 +1422,7 @@
 
 [Artigo 550.º — Recusa de depósito](anexo/artigo-0550.md)
 
-[Artigo 551.º — Alteração das convenções até ao depósito](anexo/artigo-0551.md)
+[Artigo 551.º — Alteração das convenções](anexo/artigo-0551.md)
 
 #### Secção V — Âmbito pessoal
 
@@ -1442,7 +1442,7 @@
 
 [Artigo 558.º — Denúncia](anexo/artigo-0558.md)
 
-[Artigo 559.º — Revogação](anexo/artigo-0559.md)
+[Artigo 559.º — Cessação](anexo/artigo-0559.md)
 
 [Artigo 560.º — Sucessão de convenções colectivas](anexo/artigo-0560.md)
 

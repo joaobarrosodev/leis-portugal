@@ -10,6 +10,8 @@ c) Se os sujeitos outorgantes carecerem de capacidade para a sua celebração;
 
 d) Se não tiver decorrido o prazo de 10 meses após a data da entrada em vigor da convenção;
 
-e) Se não for entregue o texto consolidado, no caso de ter havido 3 alterações ou modificações em mais de 10 cláusulas.
+e) Se não for entregue o texto consolidado, no caso de ter havido três revisões.
 
 2 - A decisão de recusa do depósito, com a respectiva fundamentação, é imediatamente notificada às partes e devolvida a respectiva convenção colectiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25
