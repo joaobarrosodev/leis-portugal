@@ -9,3 +9,5 @@ b) Maternidade;
 c) Doença grave e prolongada do aluno ou acidente grave, quando a situação ocorra no decurso do prazo para a entrega e para a defesa da dissertação;
 
 d) Exercício efectivo de uma das funções a que se refere o artigo 73.º do Decreto-Lei n.º 448/79, de 13 de Novembro, ratificado, com alterações, pela Lei n.º 19/80, de 16 de Julho.
+
+> Revogado pelo/a Artigo 84.º do/a [Decreto-Lei n.º 74/2006 - Diário da República n.º 60/2006, Série I-A de 2006-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), em vigor a partir de 2006-03-25

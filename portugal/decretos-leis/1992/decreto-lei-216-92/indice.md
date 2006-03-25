@@ -14,6 +14,8 @@
 
 ### Capítulo II — Mestrado
 
+> Revogado pelo/a Artigo 84.º do/a [Decreto-Lei n.º 74/2006 - Diário da República n.º 60/2006, Série I-A de 2006-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), em vigor a partir de 2006-03-25
+
 [Artigo 5.º — Grau de mestre](artigo-0005.md)
 
 [Artigo 6.º — Habilitação de acesso](artigo-0006.md)
@@ -39,6 +41,8 @@
 [Artigo 16.º — Deliberação do júri](artigo-0016.md)
 
 ### Capítulo III — Doutoramento
+
+> Revogado pelo/a Artigo 84.º do/a [Decreto-Lei n.º 74/2006 - Diário da República n.º 60/2006, Série I-A de 2006-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2006-671387), em vigor a partir de 2006-03-25
 
 [Artigo 17.º — Grau de doutor](artigo-0017.md)
 
@@ -73,3 +77,5 @@
 [Artigo 31.º — Aplicação dos estabelecimentos universitários não integrados](artigo-0031.md)
 
 [Artigo 32.º — Disposições revogatórias](artigo-0032.md)
+
+[Assinatura](assinatura.md)
