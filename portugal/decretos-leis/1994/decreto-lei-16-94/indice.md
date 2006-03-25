@@ -62,7 +62,7 @@
 
 [Artigo 21.º — Participação de docentes e discentes](anexo/artigo-0021.md)
 
-[Artigo 22.º — Conselho científico](anexo/artigo-0022.md)
+[Artigo 22.º — Órgãos científicos e adaptações orgânicas](anexo/artigo-0022.md)
 
 #### SECÇÃO III — Corpo docente
 
@@ -150,6 +150,8 @@
 
 [Artigo 56.º — Transmissão, integração ou fusão de estabelecimento](anexo/artigo-0056.md)
 
+[Artigo 56.º-A — Funcionamento de estabelecimento não reconhecido](anexo/artigo-0056-a.md)
+
 #### SECÇÃO II — Autorização do funcionamento de cursos e pedido de reconhecimento de grau
 
 [Artigo 57.º — Requerimento para o funcionamento de cursos](anexo/artigo-0057.md)
@@ -170,7 +172,7 @@
 
 [Artigo 65.º — Remissão](anexo/artigo-0065.md)
 
-[Artigo 66.º — Revogação](anexo/artigo-0066.md)
+[Artigo 66.º — Regime transitório e revogação](anexo/artigo-0066.md)
 
 [Artigo 67.º — Alteração a planos de estudos](anexo/artigo-0067.md)
 

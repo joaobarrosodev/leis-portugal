@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-01-22 | Decreto-Lei n.º 16/94 |
+| 2006-03-25 | Lei n.º 37/94 e mais 2 atos |
