@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal da freguesia de Cercal do Alentejo (processo n.º 3546-DGF), pelo período de seis anos, e transferida a sua gestão para a Associação de Caçadores e Pescadores do Regime Livre de Santiago do Cacém, com o número de pessoa colectiva 506121410 e sede no Bairro de Zeca Afonso, 7555 Cercal do Alentejo.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria, e que dela faz parte integrante, sitos nas freguesias de Cercal do Alentejo e Vale d'Água, município de Santiago do Cacém, com a área de 10409 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos nas freguesias de Cercal do Alentejo e Vale d'Água, município de Santiago do Cacém, com a área de 10036 ha.
+
+> Alterado pelo/a [Portaria n.º 292/2006](https://diariodarepublica.pt/dr/detalhe/portaria/292-2006-667710), publicado em 2006-03-22.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
@@ -30,4 +32,6 @@ d) 20% aos demais caçadores conforme é referido na alínea d) do citado artigo
 
 Pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, João Manuel Alves Soares, Secretário de Estado das Florestas, em 11 de Dezembro de 2003.
 
-[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2004/01/008b00/01610161.pdf)
+[(ver planta no documento original)](https://files.diariodarepublica.pt/1s/2006/03/058b00/21062107.pdf)
+
+> Alterado pelo/a [Portaria n.º 292/2006](https://diariodarepublica.pt/dr/detalhe/portaria/292-2006-667710), publicado em 2006-03-22.
