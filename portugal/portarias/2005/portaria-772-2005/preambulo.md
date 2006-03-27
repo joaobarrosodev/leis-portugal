@@ -1,6 +1,8 @@
 de 5 de Setembro
 
-Pela [Portaria n.º 888/95](https://diariodarepublica.pt/dr/detalhe/portaria/888-1995-460231), de 14 de Julho, foi concessionada à São José do Marco - Agricultura, Lda., a zona de caça turística da Herdade de Pães-Água-Apariça (processo n.º 1726-DGRF), situada no município de Castro Verde, válida até 15 de Maio de 2005.
+Pela [Portaria n.º 888/95](https://diariodarepublica.pt/dr/detalhe/portaria/888-1995-460231), de 14 de Julho, foi concessionada à São José do Marco - Agro-Pecuária, Silvicultura e Caça, Lda., a zona de caça turística da Herdade de Pães-Água-Apariça (processo n.º 1726-DGRF), situada no município de Castro Verde, válida até 15 de Maio de 2005.
+
+> Alterado pelo/a [Portaria n.º 290/2006](https://diariodarepublica.pt/dr/detalhe/portaria/290-2006-667715), publicado em 2006-03-22.
 
 Entretanto, a entidade concessionária veio requerer a sua renovação.
 
