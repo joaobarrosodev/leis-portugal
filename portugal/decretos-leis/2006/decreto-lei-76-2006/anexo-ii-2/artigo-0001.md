@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma transpõe para a ordem jurídica nacional a Directiva n.º [90/385/CEE](http://data.europa.eu/eli/dir/1990/385/oj?locale=pt), de 20 de Junho, com as alterações introduzidas, na parte respeitante aos dispositivos médicos implantáveis activos, pelas Directivas n.os [93/42/CEE](http://data.europa.eu/eli/dir/1993/42/oj?locale=pt), de 14 de Junho, e [93/68/CEE](http://data.europa.eu/eli/dir/1993/68/oj?locale=pt), de 22 de Julho, e estabelece as regras a que devem obedecer o fabrico, a comercialização e a colocação em serviço dos dispositivos médicos implantáveis activos para fins de diagnóstico, de terapêutica e de investigação clínica.
