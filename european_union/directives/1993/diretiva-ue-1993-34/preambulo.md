@@ -1,22 +1,18 @@
-**Directiva 93/34/CEE do Conselho, de 14 de Junho de 1993, relativa às inscrições regulamentares dos veículos a motor de duas ou três rodas** *Jornal Oficial nº L 188 de 29/07/1993 p. 0038 - 0043 Edição especial finlandesa: Capítulo 7 Fascículo 4 p. 0244 Edição especial sueca: Capítulo 7 Fascículo 4 p. 0244*
-
-DIRECTIVA 93/34/CEE DO CONSELHO
-
 de 14 de Junho de 1993
 
 relativa às inscrições regulamentares dos veículos a motor de duas ou três rodas
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100ºA,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.ºA,
 
-Tendo em conta a Directiva 92/61/CEE do Conselho, de 30 de Junho de 1992, relativa à recepção dos veículos a motor de duas ou três rodas (1),
+Tendo em conta a Directiva 92/61/CEE do Conselho, de 30 de Junho de 1992, relativa à recepção dos veículos a motor de duas ou três rodas ([^1^](http://publications.europa.eu/resource/cellar/68082236-3014-4a05-91e5-c761dd6aa070.0018.03/DOC_1#E0001)),
 
-Tendo em conta a proposta da Comissão (2),
+Tendo em conta a proposta da Comissão ([^2^](http://publications.europa.eu/resource/cellar/68082236-3014-4a05-91e5-c761dd6aa070.0018.03/DOC_1#E0002)),
 
-Em cooperação com o Parlamento Europeu (3),
+Em cooperação com o Parlamento Europeu ([^3^](http://publications.europa.eu/resource/cellar/68082236-3014-4a05-91e5-c761dd6aa070.0018.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social (4),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/68082236-3014-4a05-91e5-c761dd6aa070.0018.03/DOC_1#E0004)),
 
 Considerando que o mercado interno compreende um espaço sem fronteiras internas no qual é assegurada a livre circulação de mercadorias, pessoas, serviços e capitais; que importa adoptar as medidas necessárias para o efeito;
 
