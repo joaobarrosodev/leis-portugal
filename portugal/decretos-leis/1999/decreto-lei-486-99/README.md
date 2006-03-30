@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-08-30 | Decreto-Lei n.º 357-A/2007 e mais 1 ato |
 | 2004-03-25 | Decreto-Lei n.º 66/2004 |
 | 2006-03-16 | Decreto-Lei n.º 52/2006 |
+| 2006-03-30 | Decreto-Lei n.º 357-A/2007 e mais 2 atos |
