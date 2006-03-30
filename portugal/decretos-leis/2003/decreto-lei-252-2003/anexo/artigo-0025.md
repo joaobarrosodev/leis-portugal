@@ -1,9 +1,11 @@
 ###### Artigo 25.º — Subscrição de unidades de participação
 
-1 - A subscrição das unidades de participação de OIC fechados está sujeita ao estipulado no título III do Código dos Valores Mobiliários, salvo o disposto no presente artigo.
+1 - As ofertas públicas de unidades de participação de OIC fechados regem-se pelo disposto no título III do Código dos Valores Mobiliários, sendo o conteúdo do correspondente prospecto completo de oferta pública ou de admissão à negociação em mercado regulamentado definido pelo Regulamento (CE) n.º 809/2004, da Comissão, de 29 de Abril.
 
 2 - O registo da emissão é oficiosamente concedido pela CMVM com a aprovação do prospecto da emissão, relativamente aos OIC autorizados nos termos do presente diploma.
 
 3 - O prazo da oferta tem a duração máxima de 30 dias.
 
 4 - O fundo de investimento considera-se constituído na data da liquidação financeira, que ocorre no final do período de subscrição para todos os participantes.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

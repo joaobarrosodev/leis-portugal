@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Regulamentação](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime jurídico dos organismos de investimento colectivo
 
 ## Título I — Dos organismos de investimento colectivo
