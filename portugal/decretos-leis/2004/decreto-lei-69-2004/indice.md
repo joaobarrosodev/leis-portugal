@@ -30,9 +30,9 @@
 
 ## Título III — Ofertas e admissão
 
-[Artigo 12.º — Modalidades e registo simplificado](artigo-0012.md)
+[Artigo 12.º — Modalidades e aprovação de nota informativa](artigo-0012.md)
 
-[Artigo 13.º — Instrução do pedido de registo](artigo-0013.md)
+[Artigo 13.º — Instrução do pedido](artigo-0013.md)
 
 [Artigo 14.º — Retirada da oferta](artigo-0014.md)
 
@@ -63,3 +63,5 @@
 [Artigo 25.º — Revogação](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)
