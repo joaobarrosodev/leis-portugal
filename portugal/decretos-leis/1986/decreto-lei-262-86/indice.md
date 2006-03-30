@@ -28,6 +28,8 @@
 
 [Artigo 4.º — (Sociedades com actividade em Portugal)](anexo/artigo-0004.md)
 
+[Artigo 4.º-A — Forma escrita](anexo/artigo-0004-a.md)
+
 ### Capítulo II — Personalidade e capacidade
 
 [Artigo 5.º — (Personalidade)](anexo/artigo-0005.md)
@@ -106,7 +108,7 @@
 
 #### Secção III — Regime da sociedade antes do registo. Invalidade do contrato
 
-[Artigo 36.º — Relações anteriores à escritura pública](anexo/artigo-0036.md)
+[Artigo 36.º — Relações anteriores à celebração do contrato de sociedade](anexo/artigo-0036.md)
 
 [Artigo 37.º — (Relações entre os sócios antes do registo)](anexo/artigo-0037.md)
 
@@ -164,9 +166,11 @@
 
 [Artigo 63.º — Actas](anexo/artigo-0063.md)
 
-### Capítulo V — Administração
+### Capítulo V — Administração e fiscalização
 
-[Artigo 64.º — (Dever de diligência)](anexo/artigo-0064.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+[Artigo 64.º — Deveres fundamentais](anexo/artigo-0064.md)
 
 ### Capítulo VI — Apreciação anual da situação da sociedade
 
@@ -260,6 +264,14 @@
 
 [Artigo 101.º — (Consulta de documentos)](anexo/artigo-0101.md)
 
+[Artigo 101.º-A — Oposição dos credores](anexo/artigo-0101-a.md)
+
+[Artigo 101.º-B — Efeitos da oposição](anexo/artigo-0101-b.md)
+
+[Artigo 101.º-C — Credores obrigacionistas](anexo/artigo-0101-c.md)
+
+[Artigo 101.º-D — Portadores de outros títulos](anexo/artigo-0101-d.md)
+
 [Artigo 102.º — (Reunião da assembleia)](anexo/artigo-0102.md)
 
 [Artigo 103.º — (Deliberação)](anexo/artigo-0103.md)
@@ -268,7 +280,7 @@
 
 [Artigo 105.º — (Direito de exoneração dos sócios)](anexo/artigo-0105.md)
 
-[Artigo 106.º — (Escritura de fusão)](anexo/artigo-0106.md)
+[Artigo 106.º — Forma e disposições aplicáveis](anexo/artigo-0106.md)
 
 [Artigo 107.º — (Publicidade da fusão e oposição dos credores)](anexo/artigo-0107.md)
 
@@ -334,7 +346,7 @@
 
 [Artigo 136.º — (Participações dos sócios)](anexo/artigo-0136.md)
 
-[Artigo 137.º — (Protecção dos sócios discordantes)](anexo/artigo-0137.md)
+[Artigo 137.º — Direito de exoneração dos sócios](anexo/artigo-0137.md)
 
 [Artigo 138.º — (Credores obrigacionistas)](anexo/artigo-0138.md)
 
@@ -342,17 +354,19 @@
 
 [Artigo 140.º — (Direitos incidentes sobre as participações)](anexo/artigo-0140.md)
 
+[Artigo 140.º-A — Registo da transformação](anexo/artigo-0140-a.md)
+
 ### Capítulo XII — Dissolução da sociedade
 
 [Artigo 141.º — Casos de dissolução imediata](anexo/artigo-0141.md)
 
-[Artigo 142.º — Causas de dissolução por sentença ou deliberação](anexo/artigo-0142.md)
+[Artigo 142.º — Causas de dissolução administrativa ou por deliberação dos sócios](anexo/artigo-0142.md)
 
-[Artigo 143.º — (Redução dos sócios a número inferior ao mínimo legal)](anexo/artigo-0143.md)
+[Artigo 143.º — Causas de dissolução oficiosa](anexo/artigo-0143.md)
 
-[Artigo 144.º — (Regime da dissolução judicial)](anexo/artigo-0144.md)
+[Artigo 144.º — Regime do procedimento administrativo de dissolução](anexo/artigo-0144.md)
 
-[Artigo 145.º — (Escritura e registo da dissolução)](anexo/artigo-0145.md)
+[Artigo 145.º — Forma e registo da dissolução](anexo/artigo-0145.md)
 
 ### Capítulo XIII — Liquidação da sociedade
 
@@ -451,6 +465,8 @@
 [Artigo 187.º — (Destino da parte social extinta)](anexo/artigo-0187.md)
 
 [Artigo 188.º — (Liquidação da parte)](anexo/artigo-0188.md)
+
+[Artigo 188.º-A — Registo de partes sociais](anexo/artigo-0188-a.md)
 
 ### Capítulo II — Deliberações dos sócios e gerência
 
@@ -562,7 +578,7 @@
 
 [Artigo 227.º — (Pendência da amortização ou aquisição)](anexo/artigo-0227.md)
 
-[Artigo 228.º — (Transmissão entre vivos e cessão de quotas. Regime geral)](anexo/artigo-0228.md)
+[Artigo 228.º — Transmissão entre vivos e cessão de quotas](anexo/artigo-0228.md)
 
 [Artigo 229.º — (Cláusulas contratuais)](anexo/artigo-0229.md)
 
@@ -597,6 +613,22 @@
 [Artigo 241.º — (Exclusão de sócio)](anexo/artigo-0241.md)
 
 [Artigo 242.º — (Exclusão judicial de sócio)](anexo/artigo-0242.md)
+
+#### Secção VII — Registo das quotas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+[Artigo 242.º-A — Eficácia dos factos relativos a quotas](anexo/artigo-0242-a.md)
+
+[Artigo 242.º-B — Promoção do registo](anexo/artigo-0242-b.md)
+
+[Artigo 242.º-C — Prioridade da promoção do registo](anexo/artigo-0242-c.md)
+
+[Artigo 242.º-D — Sucessão de registos](anexo/artigo-0242-d.md)
+
+[Artigo 242.º-E — Deveres da sociedade](anexo/artigo-0242-e.md)
+
+[Artigo 242.º-F — Responsabilidade civil](anexo/artigo-0242-f.md)
 
 ### Capítulo IV — Contrato de suprimento
 
@@ -714,7 +746,7 @@
 
 [Artigo 282.º — (Regime especial de invalidade da deliberação)](anexo/artigo-0282.md)
 
-[Artigo 283.º — (Escritura do contrato de sociedade)](anexo/artigo-0283.md)
+[Artigo 283.º — Contrato de sociedade](anexo/artigo-0283.md)
 
 [Artigo 284.º — (Sociedades com subscrição pública)](anexo/artigo-0284.md)
 
@@ -742,7 +774,7 @@
 
 [Artigo 291.º — (Direito colectivo à informação)](anexo/artigo-0291.md)
 
-[Artigo 292.º — (Inquérito judicial)](anexo/artigo-0292.md)
+[Artigo 292.º — Inquérito judicial](anexo/artigo-0292.md)
 
 [Artigo 293.º — (Outros titulares do direito à informação)](anexo/artigo-0293.md)
 
@@ -896,7 +928,7 @@
 
 [Artigo 351.º — Registo](anexo/artigo-0351.md)
 
-[Artigo 352.º — Títulos de obrigações](anexo/artigo-0352.md)
+[Artigo 352.º — Denominação do valor nominal das obrigações](anexo/artigo-0352.md)
 
 [Artigo 353.º — (Subscrição pública incompleta)](anexo/artigo-0353.md)
 
@@ -934,7 +966,7 @@
 
 [Artigo 369.º — (Atribuição de juros e de dividendos)](anexo/artigo-0369.md)
 
-[Artigo 370.º — Escritura e registo do aumento do capital](anexo/artigo-0370.md)
+[Artigo 370.º — Formalização e registo do aumento do capital](anexo/artigo-0370.md)
 
 [Artigo 371.º — Emissão de acções para conversão de obrigações](anexo/artigo-0371.md)
 
@@ -950,11 +982,13 @@
 
 [Artigo 374.º — (Mesa da assembleia geral)](anexo/artigo-0374.md)
 
+[Artigo 374.º-A — Independência dos membros da mesa da assembleia geral](anexo/artigo-0374-a.md)
+
 [Artigo 375.º — Assembleias gerais de accionistas](anexo/artigo-0375.md)
 
 [Artigo 376.º — (Assembleia geral anual)](anexo/artigo-0376.md)
 
-[Artigo 377.º — (Convocação da assembleia)](anexo/artigo-0377.md)
+[Artigo 377.º — Convocação e forma de realização da assembleia](anexo/artigo-0377.md)
 
 [Artigo 378.º — (Inclusão de assuntos na ordem do dia)](anexo/artigo-0378.md)
 
@@ -1036,9 +1070,13 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
-[Artigo 413.º — (Composição do órgão de fiscalização)](anexo/artigo-0413.md)
+[Artigo 413.º — Estrutura e composição quantitativa](anexo/artigo-0413.md)
 
-[Artigo 414.º — Requisitos e incompatibilidades](anexo/artigo-0414.md)
+[Artigo 414.º — Composição qualitativa](anexo/artigo-0414.md)
+
+[Artigo 414.º-A — Incompatibilidades](anexo/artigo-0414-a.md)
+
+[Artigo 414.º-B — Presidente do conselho fiscal](anexo/artigo-0414-b.md)
 
 [Artigo 415.º — Designação e substituição](anexo/artigo-0415.md)
 
@@ -1048,9 +1086,11 @@
 
 [Artigo 418.º — (Nomeação judicial a requerimento de minorias)](anexo/artigo-0418.md)
 
+[Artigo 418.º-A — Caução ou seguro de responsabilidade](anexo/artigo-0418-a.md)
+
 [Artigo 419.º — (Destituição)](anexo/artigo-0419.md)
 
-[Artigo 420.º — Competência do fiscal único e do conselho fiscal](anexo/artigo-0420.md)
+[Artigo 420.º — Competências do fiscal único e do conselho fiscal](anexo/artigo-0420.md)
 
 [Artigo 420.º-A — Dever de vigilância](anexo/artigo-0420-a.md)
 
@@ -1058,43 +1098,67 @@
 
 [Artigo 422.º — Deveres do fiscal único e dos membros do conselho fiscal](anexo/artigo-0422.md)
 
+[Artigo 422.º-A — Remuneração](anexo/artigo-0422-a.md)
+
 [Artigo 423.º — (Reuniões e deliberações)](anexo/artigo-0423.md)
 
 [Artigo 423.º-A — Norma de remissão](anexo/artigo-0423-a.md)
 
-#### Secção III — Direcção
+#### Secção III — Comissão de auditoria
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+[Artigo 423.º-B — Composição da comissão de auditoria](anexo/artigo-0423-b.md)
+
+[Artigo 423.º-C — Designação da comissão de auditoria](anexo/artigo-0423-c.md)
+
+[Artigo 423.º-D — Remuneração da comissão de auditoria](anexo/artigo-0423-d.md)
+
+[Artigo 423.º-E — Destituição dos membros da comissão de auditoria](anexo/artigo-0423-e.md)
+
+[Artigo 423.º-F — Competências da comissão de auditoria](anexo/artigo-0423-f.md)
+
+[Artigo 423.º-G — Deveres dos membros da comissão de auditoria](anexo/artigo-0423-g.md)
+
+[Artigo 423.º-H — Remissões](anexo/artigo-0423-h.md)
+
+#### Secção IV — Conselho de administração executivo
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Aditado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
 
-[Artigo 424.º — (Composição da direcção)](anexo/artigo-0424.md)
+[Artigo 424.º — Composição do conselho de administração executivo](anexo/artigo-0424.md)
 
 [Artigo 425.º — Designação](anexo/artigo-0425.md)
 
 [Artigo 426.º — (Nomeação judicial)](anexo/artigo-0426.md)
 
-[Artigo 427.º — (Presidente e director do trabalho)](anexo/artigo-0427.md)
+[Artigo 427.º — Presidente](anexo/artigo-0427.md)
 
-[Artigo 428.º — (Exercício de outras actividades)](anexo/artigo-0428.md)
+[Artigo 428.º — Exercício de outras actividades e negócios com a sociedade](anexo/artigo-0428.md)
 
 [Artigo 429.º — (Remuneração)](anexo/artigo-0429.md)
 
-[Artigo 430.º — (Destituição)](anexo/artigo-0430.md)
+[Artigo 430.º — Destituição e suspensão](anexo/artigo-0430.md)
 
-[Artigo 431.º — (Competência da direcção)](anexo/artigo-0431.md)
+[Artigo 431.º — Competências do conselho de administração executivo](anexo/artigo-0431.md)
 
-[Artigo 432.º — (Relações da direcção com o conselho geral)](anexo/artigo-0432.md)
+[Artigo 432.º — Relações do conselho de administração executivo com o conselho geral e de supervisão](anexo/artigo-0432.md)
 
 [Artigo 433.º — (Remissões)](anexo/artigo-0433.md)
 
-#### Secção IV — Conselho geral
+#### Secção V — Conselho geral e de supervisão
 
-[Artigo 434.º — (Composição do conselho geral)](anexo/artigo-0434.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
+[Artigo 434.º — Composição do conselho geral e de supervisão](anexo/artigo-0434.md)
 
 [Artigo 435.º — (Designação)](anexo/artigo-0435.md)
 
-[Artigo 436.º — (Presidência do conselho geral)](anexo/artigo-0436.md)
+[Artigo 436.º — Presidência do conselho geral e de supervisão](anexo/artigo-0436.md)
 
-[Artigo 437.º — (Incompatibilidade entre funções de director e de membro do conselho geral)](anexo/artigo-0437.md)
+[Artigo 437.º — Incompatibilidade entre funções de administrador e de membro do conselho geral e de supervisão](anexo/artigo-0437.md)
 
 [Artigo 438.º — (Substituição)](anexo/artigo-0438.md)
 
@@ -1102,21 +1166,27 @@
 
 [Artigo 440.º — (Remuneração)](anexo/artigo-0440.md)
 
-[Artigo 441.º — (Competência do conselho geral)](anexo/artigo-0441.md)
+[Artigo 441.º — Competência do conselho geral e de supervisão](anexo/artigo-0441.md)
+
+[Artigo 441.º-A — Dever de segredo](anexo/artigo-0441-a.md)
 
 [Artigo 442.º — (Poderes de gestão)](anexo/artigo-0442.md)
 
 [Artigo 443.º — (Poderes de representação)](anexo/artigo-0443.md)
 
-[Artigo 444.º — (Comissões do conselho geral)](anexo/artigo-0444.md)
+[Artigo 444.º — Comissões do conselho geral e de supervisão](anexo/artigo-0444.md)
 
 [Artigo 445.º — (Remissões)](anexo/artigo-0445.md)
 
-#### Secção V — Revisor oficial de contas
+#### Secção VI — Revisor oficial de contas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 [Artigo 446.º — (Designação)](anexo/artigo-0446.md)
 
-#### Secção VI — Secretário da sociedade
+#### Secção VII — Secretário da sociedade
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 
@@ -1144,11 +1214,11 @@
 
 ### Capítulo VIII — Apreciação anual da situação da sociedade
 
-[Artigo 451.º — Exame das contas nas sociedades com conselho fiscal](anexo/artigo-0451.md)
+[Artigo 451.º — Exame das contas nas sociedades com conselho fiscal e com comissão de auditoria](anexo/artigo-0451.md)
 
-[Artigo 452.º — Apreciação pelo conselho fiscal](anexo/artigo-0452.md)
+[Artigo 452.º — Apreciação pelo conselho fiscal e comissão de auditoria](anexo/artigo-0452.md)
 
-[Artigo 453.º — Exame das contas nas sociedades com conselho geral](anexo/artigo-0453.md)
+[Artigo 453.º — Exame das contas nas sociedades com conselho geral e de supervisão](anexo/artigo-0453.md)
 
 [Artigo 454.º — Deliberação do conselho geral](anexo/artigo-0454.md)
 
@@ -1156,7 +1226,7 @@
 
 ### Capítulo IX — Aumento e redução do capital
 
-[Artigo 456.º — (Aumento do capital deliberação pelo órgão de administração)](anexo/artigo-0456.md)
+[Artigo 456.º — Aumento do capital deliberado pelo órgão de administração](anexo/artigo-0456.md)
 
 [Artigo 457.º — (Subscrição incompleta)](anexo/artigo-0457.md)
 

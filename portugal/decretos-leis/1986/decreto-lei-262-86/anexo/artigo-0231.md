@@ -6,7 +6,7 @@
 
 a) Se for omitida a proposta referida no número anterior;
 
-b) Se o negócio proposto não for efectivado dentro dos 60 dias seguintes à aceitação;
+b) Se a proposta e a aceitação não respeitarem a forma escrita e o negócio não for celebrado por escrito nos 60 dias seguintes à aceitação, por causa imputável à sociedade;
 
 c) Se a proposta não abranger todas as quotas para cuja cessão o sócio tenha simultaneamente pedido o consentimento da sociedade;
 
@@ -17,3 +17,5 @@ e) Se a proposta comportar diferimento do pagamento e não for no mesmo acto ofe
 3 - O disposto nos números anteriores só é aplicável se a quota estiver há mais de três anos na titularidade do cedente, do seu cônjuge ou de pessoa a quem tenham, um ou outro, sucedido por morte.
 
 4 - Se a sociedade deliberar a aquisição da quota, o direito a adquiri-la é atribuído aos sócios que declarem pretendê-la no momento da respectiva deliberação, proporcionalmente às quotas que então possuírem; se os sócios não exercerem esse direito, pertencerá ele à sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

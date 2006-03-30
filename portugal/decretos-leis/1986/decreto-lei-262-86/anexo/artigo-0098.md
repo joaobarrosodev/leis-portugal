@@ -1,14 +1,14 @@
 ###### Artigo 98.º — (Projecto de fusão)
 
-1 - As administrações das sociedades que pretendam fundir-se elaborarão, em conjunto, um projecto de fusão donde constem, além de outros elementos necessários ou convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico, como no aspecto económico:
+1 - As administrações das sociedades que pretendam fundir-se elaboram, em conjunto, um projecto de fusão donde constem, além de outros elementos necessários ou convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico, como no aspecto económico, os seguintes elementos:
 
 a) A modalidade, os motivos, as condições e os objectivos da fusão, relativamente a todas as sociedades participantes;
 
-b) A firma, a sede, o montante do capital e o número e data da inscrição do registo comercial de cada uma das sociedades;
+b) A firma, a sede, o montante do capital e o número de matrícula no registo comercial de cada uma das sociedades;
 
 c) A participação que alguma das sociedades tenha no capital de outra;
 
-d) Balanços das sociedades intervenientes, especialmente organizados, donde conste designadamente o valor dos elementos do activo e do passivo a transferir para a sociedade incorporante ou para a nova sociedade;
+d) O balanço de cada uma das sociedades intervenientes, donde conste designadamente o valor dos elementos do activo e do passivo a transferir para a sociedade incorporante ou para a nova sociedade;
 
 e) As partes, acções ou quotas a atribuir aos sócios da sociedade a incorporar nos termos da alínea a) do n.º 4 do artigo anterior ou das sociedades a fundir nos termos da alínea b) desse número e, se as houver, as quantias em dinheiro a atribuir aos mesmos sócios, especificando-se a relação de troca das participações sociais;
 
@@ -26,4 +26,12 @@ l) Quaisquer vantagens especiais atribuídas aos peritos que intervenham na fus�
 
 m) Nas fusões em que seja anónima a sociedade incorporante ou a nova sociedade, as modalidades de entrega das acções dessas sociedades e a data a partir da qual estas acções dão direito a lucros, bem como as modalidades desse direito.
 
-2 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases da relação de troca referida na alínea e) do número anterior.
+2 - O balanço referido na alínea d) do número anterior é:
+
+a) O balanço do último exercício, desde que tenha sido encerrado nos seis meses anteriores à data do projecto de fusão; ou
+
+b) Um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês anterior à data do projecto de fusão.
+
+3 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases da relação de troca referida na alínea e) do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

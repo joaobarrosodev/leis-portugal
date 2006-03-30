@@ -1,4 +1,4 @@
-###### Artigo 292.º — (Inquérito judicial)
+###### Artigo 292.º — Inquérito judicial
 
 1 - O accionista a quem tenha sido recusada informação pedida ao abrigo dos artigos 288.º e 291.º ou que tenha recebido informação presumivelmente falsa, incompleta ou não elucidativa pode requerer ao tribunal inquérito à sociedade.
 
@@ -6,11 +6,11 @@
 
 a) A destituição de pessoas cuja responsabilidade por actos praticados no exercício de cargos sociais tenha sido apurada;
 
-b) A nomeação de um administrador ou director;
+b) A nomeação de um administrador;
 
 c) A dissolução da sociedade, se forem apurados factos que constituam causa de dissolução, nos termos da lei ou do contrato, e ela tenha sido requerida.
 
-3 - Ao administrador ou director nomeados nos termos previstos na alínea anterior compete, conforme for determinado pelo tribunal:
+3 - Ao administrador nomeado nos termos previstos na alínea b) do número anterior compete, conforme determinado pelo tribunal:
 
 a) Propor e seguir, em nome da sociedade, acções de responsabilidade, baseadas em factos apurados no processo;
 
@@ -18,12 +18,14 @@ b) Assegurar a gestão da sociedade, se, por causa de destituições fundadas na
 
 c) Praticar os actos indispensáveis para reposição da legalidade.
 
-4 - No caso previsto na alínea c) do número anterior, o juiz pode suspender os restantes administradores ou directores que se mantenham em funções ou proibi-los de interferir nas tarefas confiadas à pessoa nomeada.
+4 - No caso previsto na alínea c) do número anterior, o juiz pode suspender os restantes administradores que se mantenham em funções ou proibi-los de interferir nas tarefas confiadas à pessoa nomeada.
 
-5 - As funções do administrador ou director nomeado ao abrigo do disposto no n.º 2, alínea b), terminam:
+5 - As funções do administrador nomeado ao abrigo do disposto na alínea b) do n.º 2 terminam:
 
 a) Nos casos previstos nas alíneas a) e c) do n.º 3, quando, ouvidos os interessados, o juiz considere desnecessária a sua continuação;
 
-b) No caso previsto na alínea b) do n.º 3, quando forem eleitos os novos administradores ou directores.
+b) No caso previsto na alínea b) do n.º 3, quando forem eleitos os novos administradores.
 
 6 - O inquérito pode ser requerido sem precedência de pedido de informações à sociedade se as circunstâncias do caso fizerem presumir que a informação não será prestada ao accionista, nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

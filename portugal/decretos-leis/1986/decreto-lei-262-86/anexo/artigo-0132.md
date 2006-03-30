@@ -1,11 +1,15 @@
 ###### Artigo 132.º — (Relatório e convocação)
 
-1 - A administração da sociedade organizará um relatório justificativo da transformação, o qual será acompanhado:
+1 - A administração da sociedade organiza um relatório justificativo da transformação, o qual é acompanhado:
+
+a) Do balanço do último exercício, desde que tenha sido encerrado nos seis meses anteriores à data da deliberação de transformação ou de um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês anterior à data da deliberação de transformação;
 
 a) Do balanço da sociedade a transformar, que será ou o balanço do último exercício, devidamente aprovado, encerrado menos de seis meses antes da deliberação de transformação, ou um balanço elaborado especialmente para o efeito;
 
 b) Do projecto do contrato pelo qual a sociedade passará a reger-se.
 
-2 - Se for apresentado o balanço do último exercício, a administração assegurará, no relatório, que a situação patrimonial da sociedade não sofreu modificações significativas ou indicará as que tiverem ocorrido.
+2 - No relatório referido no número anterior, a administração deve assegurar que a situação patrimonial da sociedade não sofreu modificações significativas desde a data a que se reporta o balanço considerado ou, no caso contrário, indicar as que tiverem ocorrido.
 
 3 - Aplica-se, com as necessárias adaptações, o disposto nos artigos 99.º e 101.º, devendo os documentos estar à disposição dos sócios a partir da data de convocação da assembleia geral.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

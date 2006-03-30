@@ -20,10 +20,12 @@ b) Sobre as designações para os órgãos sociais.
 
 8 - Com o voto unânime de todos os promotores e subscritores podem ser introduzidas alterações no projecto de contrato de sociedade.
 
-9 - Havendo subscrição particular, com entradas que não consistam em dinheiro, a eficácia da deliberação de constituição da sociedade fica dependente da efectivação daquelas entradas na escritura do contrato.
+9 - Havendo subscrição particular, com entradas que não consistam em dinheiro, a eficácia da deliberação de constituição da sociedade fica dependente da efectivação daquelas entradas.
 
 10 - No caso previsto no artigo 280.º, n.º 3, a deliberação ali referida deve fixar o montante do capital e o número das acções, em conformidade com as subscrições efectuadas.
 
 11 - A acta deve ser assinada pelos promotores e por todos os subscritores que tenham aprovado a constituição da sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

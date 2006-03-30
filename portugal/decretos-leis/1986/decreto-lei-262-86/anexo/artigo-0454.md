@@ -8,4 +8,6 @@
 
 4 - Se o conselho geral, em desacordo com tal certificação do revisor oficial de contas, não aprovar as contas ou as aprovar com reservas diferentes, a divergência deve ser submetida à assembleia geral que delibera sobre os pontos de discordância entre as contas apresentadas pela direcção, a certificação ou declaração do revisor oficial de contas e a deliberação do conselho geral.
 
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 328/95 - Diário da República n.º 283/1995, Série I-A de 1995-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1995-631865), em vigor a partir de 1996-01-08

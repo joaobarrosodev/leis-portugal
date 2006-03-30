@@ -10,6 +10,8 @@ c) Menção de um objecto ilícito ou contrário à ordem pública;
 
 d) Falta de cumprimento dos preceitos legais que exigem a liberação mínima do capital social;
 
-e) Não ter sido reduzido a escritura pública o contrato de sociedade.
+e) Não ter sido observada a forma legalmente exigida para o contrato de sociedade.
 
 2 - São sanáveis por deliberação dos sócios, tomada nos termos estabelecidos para as deliberações sobre alteração do contrato, os vícios decorrentes de falta ou nulidade da firma e da sede da sociedade, bem como do valor da entrada de algum sócio e das prestações realizadas por conta desta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

@@ -10,11 +10,11 @@ c) Pela realização completa do objecto contratual;
 
 d) Pela ilicitude superveniente do objecto contratual;
 
-e) Pela declaração de falência da sociedade.
+e) Pela declaração de insolvência da sociedade.
 
-f) (Revogada).
+2 - Nos casos de dissolução imediata previstos nas alíneas a), c) e d) do número anterior, os sócios podem deliberar, por maioria simples dos votos produzidos na assembleia, o reconhecimento da dissolução e, bem assim, pode qualquer sócio, sucessor de sócio, credor da sociedade ou credor de sócio de responsabilidade ilimitada promover a justificação notarial ou o procedimento simplificado de justificação.
 
-2 - No caso da dissolução imediata prevista nas alíneas a), c) e d) do n.º 1, podem os sócios deliberar, por maioria simples dos votos produzidos em assembleia, o reconhecimento da dissolução, e, bem assim, pode qualquer sócio, sucessor de sócio, credor da sociedade ou credor de sócio de responsabilidade ilimitada promover a justificação notarial da dissolução.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 19/2005 - Diário da República n.º 12/2005, Série I-A de 2005-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2005-624874), em vigor a partir de 2005-01-23, produz efeitos a partir de 2004-12-31
 

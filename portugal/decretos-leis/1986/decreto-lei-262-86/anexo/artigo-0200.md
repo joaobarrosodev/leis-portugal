@@ -4,4 +4,6 @@
 
 2 - Na firma não podem ser incluídas ou mantidas expressões indicativas de um objecto social que não esteja especificamente previsto na respectiva cláusula do contrato de sociedade.
 
-3 - No caso de o objecto contratual da sociedade ser alterado, deixando de incluir actividade especificada na firma, a escritura de alteração do objecto não pode ser outorgada sem que se proceda simultaneamente à modificação da firma.
+3 - No caso de o objecto contratual da sociedade ser alterado, deixando de incluir actividade especificada na firma, a alteração do objecto deve ser simultaneamente acompanhada da modificação da firma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

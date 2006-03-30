@@ -1,11 +1,19 @@
 ###### Artigo 348.º — Emissão de obrigações
 
-1 - As sociedades anónimas podem, obtidas as autorizações administrativas eventualmente necessárias, emitir títulos negociáveis que, numa mesma emissão, conferem direitos de crédito iguais para o mesmo valor nominal e que se denominam obrigações.
+1 - As sociedades anónimas podem emitir valores mobiliários que, numa mesma emissão, conferem direitos de crédito iguais e que se denominam obrigações.
 
-2 - Só podem emitir obrigações as sociedades cujo contrato esteja definitivamente registado há mais de dois anos e cujos dois últimos balanços estejam regularmente aprovados ou que tenham resultado da fusão ou cisão de sociedades das quais uma, pelo menos, se encontre nestas condições, a não ser que o Estado ou entidade pública a ele equiparada por lei para este efeito possua a maior parte das acções ou que a emissão seja especialmente autorizada pelo Estado ou garantida pelo Estado ou por aquela outra entidade ou ainda por meio de títulos de crédito sobre o Estado ou aquelas entidades.
+2 - Só podem emitir obrigações as sociedades cujo contrato esteja definitivamente registado há mais de um ano, salvo se:
+
+a) Tenham resultado de fusão ou de cisão de sociedades das quais uma, pelo menos, se encontre registada há mais de um ano; ou
+
+b) O Estado ou entidade pública equiparada detenha a maioria do capital social da sociedade;
+
+c) As obrigações forem objecto de garantia prestada por instituição de crédito, pelo Estado ou entidade pública equiparada.
 
 3 - Por portaria dos Ministros das Finanças e da Justiça podem ser dispensados, no todo ou em parte, os requisitos previstos no número anterior.
 
 4 - As obrigações não podem ser emitidas antes de o capital estar inteiramente liberado ou de, pelo menos, estarem colocados em mora todos os accionistas que não hajam liberado oportunamente as suas acções.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

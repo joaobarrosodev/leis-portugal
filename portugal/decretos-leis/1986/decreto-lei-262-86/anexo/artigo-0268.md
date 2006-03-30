@@ -2,8 +2,12 @@
 
 1 - Os sócios que aprovarem a deliberação de aumento de capital a realizar por eles próprios ficam, sem mais, obrigados a efectuar as respectivas entradas na proporção do seu inicial direito de preferência, se nesse caso o tiverem.
 
-2 - Sendo o aumento de capital destinado à admissão de novos sócios, estes outorgarão também a escritura, nela declarando que aceitam associar-se nas condições do contrato vigente e da deliberação de aumento de capital.
+2 - Sendo o aumento de capital destinado à admissão de novos sócios, estes devem declarar que aceitam associar-se nas condições do contrato vigente e da deliberação de aumento do capital.
 
-3 - Efectuada a entrada em espécie ou em dinheiro, pode o interessado notificar, por carta registada, a sociedade para celebrar a escritura em prazo não inferior a 30 dias, decorrido o qual poderá exigir a restituição da entrada efectuada e a indemnização que no caso couber.
+3 - A declaração prevista no n.º 2 do artigo 88.º apenas pode ser prestada depois de todos os novos sócios terem dado cumprimento ao disposto no número anterior.
 
-4 - A deliberação de aumento de capital caduca se a sociedade não tiver celebrado a escritura na hipótese prevista no número anterior ou se o interessado não cumprir o disposto no n.º 2 deste artigo, na data que a sociedade lhe tenha marcado, por carta registada, com a antecedência mínima de 30 dias.
+4 - Efectuada a entrada em espécie ou em dinheiro, pode o interessado notificar, por carta registada, a sociedade para proceder à declaração prevista no número anterior em prazo não inferior a 30 dias, decorrido o qual pode exigir a restituição da entrada efectuada e a indemnização que no caso couber.
+
+5 - A deliberação de aumento do capital caduca se a sociedade não tiver emitido a declaração, na hipótese prevista no número anterior, ou se o interessado não cumprir o disposto no n.º 2 deste artigo, na data que a sociedade lhe tenha marcado, por carta registada, com a antecedência mínima de 20 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

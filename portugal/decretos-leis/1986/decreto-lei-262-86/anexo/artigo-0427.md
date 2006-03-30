@@ -1,9 +1,11 @@
-###### Artigo 427.º — (Presidente e director do trabalho)
+###### Artigo 427.º — Presidente
 
-1 - O presidente da direcção é designado e destituído pelo conselho geral.
+1 - Se não for designado no acto de designação dos membros do conselho de administração executivo, este conselho escolhe o seu presidente, podendo neste caso substituí-lo a todo o tempo.
 
-2 - No acto de designação do presidente, o conselho geral pode conceder-lhe voto de qualidade nas deliberações da direcção.
+2 - Aplica-se, com as devidas adaptações, o disposto nos n.os 3 e 4 do artigo 395.º
 
-3 - Quando haja vários directores, o conselho geral deve designar o director do trabalho, especialmente encarregado das relações com os trabalhadores.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

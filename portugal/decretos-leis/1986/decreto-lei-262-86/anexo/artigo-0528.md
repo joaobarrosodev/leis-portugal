@@ -1,6 +1,6 @@
 ###### Artigo 528.º — Ilícitos de mera ordenação social
 
-1 - O gerente, administrador ou director de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade até ao fim do prazo previsto no n.º 1 do artigo 376.º, o relatório de gestão, as contas do exercício e os demais documentos de prestação de contas previstos na lei, e cuja apresentação lhe esteja cometida por lei, pelo contrato social, ou por outro título, bem como viole o disposto no artigo 65.º-A, será punido com coima de 10000$00 a 300000$00.
+1 - O gerente ou administrador de sociedade que não submeter, ou por facto próprio impedir outrem de submeter, aos órgãos competentes da sociedade, até ao fim do prazo previsto no n.º 1 do artigo 376.º, o relatório da gestão, as contas do exercício e os demais documentos de prestação de contas previstos na lei, e cuja apresentação lhe esteja cometida por lei ou pelo contrato social, ou por outro título, bem como viole o disposto no artigo 65.º-A, é punido com coima de (euro) 50 a (euro) 1500.
 
 2 - A sociedade que omitir em actos externos, no todo ou em parte, as indicações referidas no artigo 171.º deste Código será punida com coima de 50000$00 a 300000$00.
 
@@ -15,6 +15,8 @@
 7 - Na graduação da pena serão tidos em conta os valores do capital e do volume de negócios das sociedades, os valores das acções a que diga respeito a infracção e a condição económica pessoal dos infractores.
 
 8 - A organização do processo e a decisão sobre aplicação da coima caberão ao conservador do registo comercial territorialmente competente na área da sede da sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 486/99 - Diário da República n.º 265/1999, Série I-A de 1999-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/486-1999-682983), em vigor a partir de 2000-03-01
 

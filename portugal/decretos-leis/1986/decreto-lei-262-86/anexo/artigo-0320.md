@@ -10,6 +10,8 @@ c) A modalidade da alienação;
 
 d) O preço mínimo ou outra contrapartida das alienações a título oneroso.
 
-2 - A alienação de acções próprias pode ser decidida pelo conselho de administração ou pela direcção, se for imposta por lei.
+2 - A alienação de acções próprias pode ser decidida pelo conselho de administração ou pelo conselho de administração executivo, se for imposta por lei.
 
-3 - No caso do número anterior, devem os administradores ou directores, na primeira assembleia geral seguinte, expor os motivos e todas as condições da operação efectuada.
+3 - No caso do número anterior, devem os administradores, na primeira assembleia geral seguinte, expor os motivos e todas as condições da operação efectuada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

@@ -10,4 +10,6 @@
 
 5 - O consentimento dado a uma cessão posterior a outra não consentida torna esta eficaz, na medida necessária para assegurar a legitimidade do cedente.
 
-6 - Considera-se prestado o consentimento da sociedade quando o cessionário tenha participado em deliberação dos sócios e nenhum deles a impugnar com esse fundamento; para efeitos de registo da cessão, o consentimento tácito prova-se pela acta da deliberação e por certidão do registo comercial donde conste não ter sido intentada em devido tempo a referida impugnação judicial.
+6 - Considera-se prestado o consentimento da sociedade quando o cessionário tenha participado em deliberação dos sócios e nenhum deles a impugnar com esse fundamento, provando-se o consentimento tácito, para efeitos de registo da cessão, pela acta da deliberação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

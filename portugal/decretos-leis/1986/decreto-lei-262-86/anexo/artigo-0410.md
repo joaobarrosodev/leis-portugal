@@ -14,6 +14,8 @@
 
 7 - As deliberações são tomadas por maioria dos votos dos administradores presentes ou representados e dos que, caso o contrato de sociedade o permita, votem por correspondência.
 
-8 - De cada reunião deve ser lavrada acta no livro respectivo, assinada por todos os que nela tenham participado.
+8 - Se não for proibido pelos estatutos, as reuniões do conselho podem realizar-se através de meios telemáticos, se a sociedade assegurar a autenticidade das declarações e a segurança das comunicações, procedendo ao registo do seu conteúdo e dos respectivos intervenientes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

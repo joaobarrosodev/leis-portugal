@@ -6,10 +6,12 @@
 
 3 - Podem ainda estar presentes nas assembleias gerais de accionistas os representantes comuns de titulares de acções preferenciais sem voto e de obrigacionistas.
 
-4 - Devem estar presentes nas assembleias gerais de accionistas os administradores ou directores, os membros do conselho fiscal ou do conselho geral e, na assembleia anual, os revisores oficiais de contas.
+4 - Devem estar presentes nas assembleias gerais de accionistas os administradores, os membros do conselho fiscal ou do conselho geral e de supervisão e, na assembleia anual, os revisores oficiais de contas que tenham examinado as contas.
 
 5 - Sempre que o contrato de sociedade exija a posse de um certo número de acções para conferir voto, poderão os accionistas possuidores de menor número de acções agrupar-se de forma a completarem o número exigido ou um número superior e fazer-se representar por um dos agrupados.
 
 6 - A presença na assembleia geral de qualquer pessoa não indicada nos números anteriores depende de autorização do presidente da mesa, mas a assembleia pode revogar essa autorização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286)
 
 > Retificado pelo/a Declaração - Diário da República n.º 276/1986, 1º Suplemento, Série I de 1986-11-29, em vigor a partir de 1986-11-29.

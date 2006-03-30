@@ -4,7 +4,7 @@
 
 2 - As sociedades dissolvidas podem fundir-se com outras sociedades, dissolvidas ou não, ainda que a liquidação seja feita judicialmente, se preencherem os requisitos de que depende o regresso ao exercício da actividade social.
 
-3 - Não é permitido a uma sociedade fundir-se a partir do requerimento para apresentação à falência e convocação de credores, previsto no artigo 1140.º, n.º 1, do Código de Processo Civil, e do requerimento de declaração de falência ou da participação, previstos no artigo 1177.º do mesmo Código.
+3 - Não é permitido a uma sociedade fundir-se a partir da data da petição de apresentação à insolvência ou do pedido de declaração desta.
 
 4 - A fusão pode realizar-se:
 
@@ -13,3 +13,5 @@ a) Mediante a transferência global do património de uma ou mais sociedades par
 b) Mediante a constituição de uma nova sociedade, para a qual se transferem globalmente os patrimónios das sociedades fundidas, sendo aos sócios destas atribuídas partes, acções ou quotas da nova sociedade.
 
 5 - Além das partes, acções ou quotas da sociedade incorporante ou da nova sociedade referidas no número anterior, podem ser atribuídas aos sócios da sociedade incorporada ou das sociedades fundidas quantias em dinheiro que não excedam 10% do valor nominal das participações que lhes forem atribuídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

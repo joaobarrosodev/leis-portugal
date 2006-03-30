@@ -15,3 +15,5 @@ e) Terem sido consignadas em depósito as importâncias devidas aos opoentes.
 2 - Se julgar procedente a oposição, o tribunal determinará o reembolso do crédito do opoente ou, não podendo este exigi-lo, a prestação de caução.
 
 3 - O disposto no artigo anterior e nos n.os 1 e 2 do presente artigo não obsta à aplicação das cláusulas contratuais que atribuam ao credor o direito à imediata satisfação do seu crédito, se a sociedade devedora se fundir com outra.
+
+> Revogado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

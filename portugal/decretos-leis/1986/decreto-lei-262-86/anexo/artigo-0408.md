@@ -6,4 +6,6 @@
 
 3 - As notificações ou declarações de terceiros à sociedade podem ser dirigidas a qualquer dos administradores, sendo nula toda a disposição em contrário do contrato de sociedade.
 
-4 - As notificações ou declarações de um administrador cujo destinatário seja a sociedade devem ser dirigidas ao presidente do conselho de administração ou, sendo ele o autor ou não havendo presidente, ao conselho fiscal.
+4 - As notificações ou declarações de um administrador cujo destinatário seja a sociedade devem ser dirigidas ao presidente do conselho de administração ou, sendo ele o autor, ao conselho fiscal ou à comissão de auditoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

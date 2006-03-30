@@ -6,8 +6,12 @@
 
 3 - Para a liberação total do capital, aumentado por novas entradas em cumprimento do disposto no n.º 1 deste artigo, podem ser fixados prazos até cinco anos.
 
-4 - As sociedades que não tenham procedido ao aumentou do capital e à liberação deste, em conformidade com os números anteriores, devem ser dissolvidas a requerimento do Ministério Público, mediante participação do conservador do Registo Comercial.
+4 - As sociedades que não tenham procedido ao aumento do capital e à liberação deste, em conformidade com os números anteriores, devem ser dissolvidas nos termos previstos no artigo 143.º
 
 5 - Podem ser mantidos os valores nominais de quotas ou acções estipulados de harmonia com a legislação anterior, embora sejam inferiores aos valores mínimos estabelecidos nesta lei, os quais, porém, passarão a ser aplicáveis desde que o capital seja aumentado por força deste artigo ou por outras circunstâncias.
+
+6 - O disposto no n.º 4 é aplicável às sociedades que não tenham procedido ao aumento do capital até ao montante mínimo previsto no artigo 201.º ou no n.º 3 do artigo 276.º, na redacção dada pelo Decreto-Lei n.º 343/98, de 6 de Novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 184/87 - Diário da República n.º 92/1987, Série I de 1987-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-1987-665895), em vigor a partir de 1987-05-21

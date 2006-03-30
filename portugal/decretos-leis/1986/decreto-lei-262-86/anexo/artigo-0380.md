@@ -1,5 +1,7 @@
 ###### Artigo 380.º — (Representação de accionistas)
 
-1 - O contrato de sociedade não pode proibir que um accionista se faça representar na assembleia geral, contanto que o representante seja um membro do conselho de administração ou da direcção da sociedade, o cônjuge, ascendente ou descendente do accionista ou outro accionista.
+1 - O contrato de sociedade não pode proibir que um accionista se faça representar na assembleia geral.
 
-2 - Como instrumento de representação voluntária basta uma carta, com assinatura, dirigida ao presidente da mesa; tais cartas ficarão arquivadas na sociedade pelo período de conservação obrigatória de documentos.
+2 - Como instrumento de representação voluntária basta um documento escrito, com assinatura, dirigido ao presidente da mesa; tais documentos ficam arquivados na sociedade pelo período obrigatório de conservação de documentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

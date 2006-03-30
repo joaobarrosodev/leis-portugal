@@ -1,11 +1,7 @@
-###### Artigo 428.º — (Exercício de outras actividades)
+###### Artigo 428.º — Exercício de outras actividades e negócios com a sociedade
 
-1 - Os directores não podem, sem autorização do conselho geral, exercer qualquer outra actividade comercial, por conta própria ou alheia, ou ser membros de órgão de administração ou de fiscalização de qualquer sociedade, sem prejuízo do disposto na alínea c) do n.º 5 do artigo 425.º
+Aplica-se aos administradores o disposto nos artigos 397.º e 398.º, competindo ao conselho geral e de supervisão as autorizações aí referidas.
 
-2 - A autorização do conselho geral deve ser dada para cada caso e só pode ser concedida para o exercício de funções em mais duas sociedades.
-
-3 - Quando a actividade exercida pelo director, sem autorização do conselho geral, for concorrente com a da sociedade, deve aquele indemnizar os prejuízos sofridos por esta, os quais se consideram, pelo menos, de montante igual aos lucros ou proventos auferidos pelo director.
-
-4 - Aplica-se aos directores o disposto no artigo 397.º, competindo ao conselho geral a autorização ali referida.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

@@ -12,6 +12,8 @@ b) Satisfazendo os pedidos superiores à importância referida na primeira parte
 
 4 - O direito de preferência conferido por este artigo só pode ser limitado ou suprimido em conformidade com o disposto no artigo 460.º
 
-5 - Os sócios devem exercer o direito referido no n.º 1 no prazo de dez dias a contar da data da deliberação de aumento de capital ou da recepção da comunicação que para esse efeito os gerentes lhes devem fazer, conforme tenham ou não estado presentes ou representados na assembleia.
+5 - Os sócios devem exercer o direito referido no n.º 1 até à assembleia que aprove o aumento do capital, devendo para este efeito ser informados das condições desse aumento na convocatória da assembleia ou em comunicação efectuada pelos gerentes com, pelo menos, 10 dias de antecedência relativamente à data de realização da assembleia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29

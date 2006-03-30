@@ -4,8 +4,10 @@
 
 2 - Quando for designada administrador uma pessoa que, na sociedade ou em sociedades referidas no número anterior, exerça qualquer das funções mencionadas no mesmo número, os contratos relativos a tais funções extinguem-se, se tiverem sido celebrados há menos de um ano antes da designação, ou suspendem-se, caso tenham durado mais do que esse ano.
 
-3 - Os administradores não podem, sem autorização da assembleia geral, exercer, por conta própria ou alheia, actividade concorrente com a da sociedade.
+3 - Na falta de autorização da assembleia geral, os administradores não podem exercer por conta própria ou alheia actividade concorrente da sociedade nem exercer funções em sociedade concorrente ou ser designados por conta ou em representação desta.
 
-4 - Aplica-se o disposto nos n.os 2 a 6 do artigo 254.º
+4 - A autorização a que se refere o número anterior deve definir o regime de acesso a informação sensível por parte do administrador.
 
-> Nota: [III - Decisão, Acórdão do Tribunal Constitucional n.º 774/2019 - Diário da República n.º 18/2020, Série I de 2020-01-27](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/774-2019-128515584) Declara a inconstitucionalidade, com força obrigatória geral, da norma constante do n.º 2 do artigo 398.º do Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro, na parte em que determina a extinção do contrato de trabalho, celebrado há menos de um ano, de titular que seja designado administrador da sociedade empregadora, por violação do disposto na alínea d) do artigo 55.º e na alínea a) do n.º 2 do artigo 57.º da Constituição, na redação vigente à data em que a norma foi editada (Lei Constitucional n.º 1/82, de 30 de setembro). Esta Declaração de inconstitucionalidade produz efeitos a partir de 27 de janeiro de 2020.
+5 - Aplica-se o disposto nos n.os 2, 5 e 6 do artigo 254.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

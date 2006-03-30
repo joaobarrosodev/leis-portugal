@@ -16,6 +16,10 @@
 
 8 - A deliberação de remição de acções está sujeita a registo e publicação.
 
-9 - O contrato de sociedade pode prever sanções para o incumprimento pela sociedade da obrigação de remir na data nele fixada; na falta de disposição contratual, qualquer titular dessas acções pode requerer judicialmente a dissolução da sociedade, depois de passado um ano sobre aquela data sem a remição ter sido efectuada.
+9 - O contrato de sociedade pode prever sanções para o incumprimento pela sociedade da obrigação de remir na data nele fixada.
+
+10 - Na falta de disposição contratual, qualquer titular dessas acções pode requerer a dissolução da sociedade por via administrativa, depois de passado um ano sobre aquela data sem a remição ter sido efectuada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

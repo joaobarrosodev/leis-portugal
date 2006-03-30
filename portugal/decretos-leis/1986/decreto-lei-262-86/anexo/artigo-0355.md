@@ -30,4 +30,6 @@ f) Autorização do representante comum para a proposição de acções judiciai
 
 9 - É vedado à assembleia deliberar o aumento de encargos dos obrigacionistas ou quaisquer medidas que impliquem o tratamento desigual destes.
 
-10 - O obrigacionista pode fazer-se representar na assembleia por mandatário constituído por simples carta dirigida ao presidente da assembleia, com a assinatura reconhecida por notário.
+10 - O obrigacionista pode fazer-se representar na assembleia por mandatário constituído por simples carta dirigida ao presidente da assembleia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

@@ -8,6 +8,8 @@
 
 4 - Os liquidatários darão conhecimento da acção a todos os antigos sócios, pela forma mais rápida que lhes for possível, e podem exigir destes adequada provisão para encargos judiciais.
 
-5 - Os liquidatários não podem escusar-se a funções atribuídas neste artigo; tendo eles falecido, tais funções serão exercidas pelos últimos gerentes, administradores ou directores ou, no caso de falecimento destes, pelos sócios, por ordem decrescente da sua participação no capital da sociedade.
+5 - Os liquidatários não podem escusar-se a funções atribuídas neste artigo, sendo essas funções exercidas, quando tenham falecido, pelos últimos gerentes ou administradores ou, no caso de falecimento destes, pelos sócios, por ordem decrescente da sua participação no capital da sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 280/87 - Diário da República n.º 154/1987, Série I de 1987-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/280-1987-420068), em vigor a partir de 1987-07-13

@@ -2,7 +2,7 @@
 
 1 - As entradas em bens diferentes de dinheiro devem ser objecto de um relatório elaborado por um revisor oficial de contas sem interesses na sociedade, designado por deliberação dos sócios na qual estão impedidos de votar os sócios que efectuam as entradas.
 
-2 - O revisor que tenha elaborado o relatório exigido pelo n.º 1 não pode, durante dois anos contados da escritura da sociedade, exercer quaisquer cargos ou funções profissionais na mesma sociedade ou em sociedades em relação de domínio ou de grupo com aquela.
+2 - O revisor que tenha elaborado o relatório exigido pelo número anterior não pode, durante dois anos contados da data do registo do contrato de sociedade, exercer quaisquer cargos ou funções profissionais nessa sociedade ou em sociedades que com ela se encontrem em relação de domínio ou de grupo.
 
 3 - O relatório do revisor deve, pelo menos:
 
@@ -18,7 +18,9 @@ d) Declarar se os valores encontrados atingem ou não o valor nominal da parte, 
 
 5 - O relatório do revisor deve ser posto à disposição dos fundadores da sociedade pelo menos quinze dias antes da celebração do contrato; o mesmo se fará quanto à informação referida no n.º 4 até essa celebração.
 
-6 - O relatório do revisor, incluindo a informação referida no n.º 4, faz parte integrante da documentação sujeita às formalidades de publicidade prescritas nesta lei. Pode, todavia, publicar-se apenas menção do depósito do relatório no registo comercial, acompanhada de extracto donde constem as indicações referidas nas alíneas c) e d) do n.º 3.
+6 - O relatório do revisor, incluindo a informação referida no n.º 4, faz parte integrante da documentação sujeita às formalidades de publicidade prescritas nesta lei, podendo publicar-se apenas menção do depósito do relatório no registo comercial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Retificado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 257/96 - Diário da República n.º 302/1996, Série I-A de 1996-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/257-1996-492203), em vigor a partir de 1997-01-05
 

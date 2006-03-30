@@ -1,6 +1,6 @@
-###### Artigo 420.º — Competência do fiscal único e do conselho fiscal
+###### Artigo 420.º — Competências do fiscal único e do conselho fiscal
 
-1 - Compete ao fiscal único ou ao conselho fiscal:
+1 - Compete ao fiscal único ou conselho fiscal:
 
 a) Fiscalizar a administração da sociedade;
 
@@ -10,19 +10,37 @@ c) Verificar a regularidade dos livros, registos contabilísticos e documentos q
 
 d) Verificar, quando o julgue conveniente e pela forma que entenda adequada, a extensão da caixa e as existências de qualquer espécie dos bens ou valores pertencentes à sociedade ou por ela recebidos em garantia, depósito ou outro título;
 
-e) Verificar a exactidão do balanço e da demonstração dos resultados;
+e) Verificar a exactidão dos documentos de prestação de contas;
 
-f) Verificar se os critérios valorimétricos adoptados pela sociedade conduzem a uma correcta avaliação do património e dos resultados;
+f) Verificar se as políticas contabilísticas e os critérios valorimétricos adoptados pela sociedade conduzem a uma correcta avaliação do património e dos resultados;
 
 g) Elaborar anualmente relatório sobre a sua acção fiscalizadora e dar parecer sobre o relatório, contas e propostas apresentados pela administração;
 
 h) Convocar a assembleia geral, quando o presidente da respectiva mesa o não faça, devendo fazê-lo;
 
-i) Cumprir as demais atribuições constantes da lei ou do contrato de sociedade.
+i) Fiscalizar a eficácia do sistema de gestão de riscos, do sistema de controlo interno e do sistema de auditoria interna, se existentes;
 
-2 - O fiscal único ou qualquer membro do conselho fiscal, quando este exista devem proceder, conjunta ou separadamente e em qualquer época do ano, a todos os actos de verificação e inspecção que considere convenientes para cumprimento das suas obrigações de fiscalização.
+j) Receber as comunicações de irregularidades apresentadas por accionistas, colaboradores da sociedade ou outros;
 
-3 - O revisor oficial de contas membro do conselho fiscal tem, especialmente e sem prejuízo da actuação dos outros membros, o dever de proceder a todos os exames e verificações necessários à revisão e certificação legais das contas, nos termos previstos em lei especial, e bem assim os outros deveres especiais que esta lei lhe imponha.
+l) Contratar a prestação de serviços de peritos que coadjuvem um ou vários dos seus membros no exercício das suas funções, devendo a contratação e a remuneração dos peritos ter em conta a importância dos assuntos a eles cometidos e a situação económica da sociedade;
+
+m) Cumprir as demais atribuições constantes da lei ou do contrato de sociedade.
+
+2 - Quando seja adoptada a modalidade referida na alínea b) do n.º 1 do artigo 413.º, para além das competências referidas no número anterior, compete ainda ao conselho fiscal:
+
+a) Fiscalizar o processo de preparação e de divulgação de informação financeira;
+
+b) Propor à assembleia geral a nomeação do revisor oficial de contas;
+
+c) Fiscalizar a revisão de contas aos documentos de prestação de contas da sociedade;
+
+d) Fiscalizar a independência do revisor oficial de contas, designadamente no tocante à prestação de serviços adicionais.
+
+3 - O fiscal único ou qualquer membro do conselho fiscal, quando este exista, devem proceder, conjunta ou separadamente e em qualquer momento do ano, a todos os actos de verificação e inspecção que considerem convenientes para o cumprimento das suas obrigações de fiscalização.
+
+4 - O revisor oficial de contas tem, especialmente e sem prejuízo da actuação dos outros membros, o dever de proceder a todos os exames e verificações necessários à revisão e certificação legais das contas, nos termos previstos em lei especial, e bem assim os outros deveres especiais que esta lei lhe imponha.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 5-A/97 - Diário da República n.º 50/1997, 2º Suplemento, Série I-A de 1997-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-a-1997-574701), em vigor a partir de 1997-01-05
 

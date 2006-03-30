@@ -1,9 +1,5 @@
-###### Artigo 144.º — (Regime da dissolução judicial)
+###### Artigo 144.º — Regime do procedimento administrativo de dissolução
 
-1 - A acção de dissolução deve ser proposta contra a sociedade por algum sócio, credor social, credor de sócio de responsabilidade ilimitada, ou pelo Ministério Público, no caso da alínea d) do n.º 1 do artigo 142.º e noutros em que a lei lhe atribua legitimidade para isso.
+O regime do procedimento administrativo de dissolução é regulado em diploma próprio.
 
-2 - No caso previsto na alínea d) do n.º 1 do artigo 142.º, a dissolução não será ordenada se, na pendência da acção, o vício for sanado.
-
-3 - A acção de dissolução deve ser proposta no prazo de seis meses a contar da data em que o autor tomou conhecimento da ocorrência do facto previsto no contrato como causa de dissolução, mas não depois de decorridos dois anos sobre a verificação do facto.
-
-4 - Quando o autor seja o Ministério Público, a acção pode ser proposta em qualquer tempo.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
