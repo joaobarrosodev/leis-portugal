@@ -42,7 +42,9 @@ e) O risco de insolvência inerente a cada unidade de titularização.
 
 8 - A decisão deve ser notificada pela CMVM à requerente no prazo de 30 dias a contar da data de recepção do pedido ou, se for o caso, da recepção dos pareceres previstos no n.º 5, das informações complementares ou dos documentos alterados a que se refere o número anterior, mas em caso nenhum depois de decorridos 90 dias sobre a data de apresentação do pedido.
 
-9 - Quando a sociedade gestora requeira que a emissão das unidades de titularização se realize por recurso a subscrição pública, a concessão de autorização implica o registo da oferta pública de subscrição.
+9 - Quando a sociedade gestora requeira que a emissão das unidades de titularização se realize através de oferta pública, a concessão de autorização implica a aprovação do respectivo prospecto.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 303/2003 - Diário da República n.º 281/2003, Série I-A de 2003-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-2003-429629), em vigor a partir de 2003-12-06
 
