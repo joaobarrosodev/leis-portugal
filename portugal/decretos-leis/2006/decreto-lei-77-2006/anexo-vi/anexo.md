@@ -1,0 +1,153 @@
+## Anexo VI — Monitorização das águas superficiais
+
+1 - Monitorização do estado ecológico e químico das águas superficiais. - A rede de monitorização é concebida de modo a proporcionar uma panorâmica coerente e completa do estado ecológico e químico em cada bacia hidrográfica e permitirá classificar as massas de água em cinco classes, de acordo com as definições normativas enunciadas no n.º 1.2 do anexo V.
+
+A Autoridade Nacional da Água fornece à Comissão Europeia um ou mais mapas que mostrem a rede de monitorização das águas superficiais no plano de gestão de bacia hidrográfica.
+
+Para cada período de vigência de um plano de gestão de bacia hidrográfica a Autoridade Nacional da Água estabelece, com base na caracterização e no estudo de impacte efectuados nos termos dos anexos I, II e III, um programa de monitorização de vigilância, um programa de monitorização operacional e programas de monitorização de investigação, caso seja necessário.
+
+A Autoridade Nacional da Água monitoriza os parâmetros indicativos do estado de cada elemento de qualidade pertinente. Para a selecção dos parâmetros relativos aos elementos de qualidade biológica, a Autoridade Nacional da Água determina o nível taxonómico apropriado para que os elementos de qualidade possam ser classificados com fiabilidade e precisão adequadas. Do plano de gestão de bacia hidrográfica constam as estimativas dos níveis de fiabilidade e precisão dos resultados fornecidos pelos programas de monitorização.
+
+2 - Concepção da monitorização de vigilância. - Objectivos. - A Autoridade Nacional da Água estabelece programas de monitorização de vigilância destinados a fornecer informações que permitam:
+
+Completar e validar o processo de avaliação do impacte descrito no anexo III;
+
+Conceber de forma eficaz e eficiente os futuros programas de monitorização;
+
+Avaliar as alterações a longo prazo nas condições naturais; e
+
+Avaliar as alterações a longo prazo resultantes do alargamento da actividade antropogénica.
+
+Os resultados desta monitorização são analisados e utilizados, juntamente com o processo de estudo do impacte descrito no anexo III, para determinar os requisitos a satisfazer pelos programas de monitorização tanto do actual como de subsequentes planos de gestão de bacia hidrográfica.
+
+Selecção dos pontos de monitorização. - A monitorização de vigilância é efectuada num número de massas de águas superficiais suficiente para fornecer uma avaliação do estado da globalidade das águas superficiais em cada bacia ou sub-bacia da região hidrográfica. Ao seleccionar essas massas de água a Autoridade Nacional da Água garante que, quando for adequado, a monitorização seja realizada:
+
+Em pontos em que o caudal seja significativo, tendo em conta a globalidade da região hidrográfica, incluindo em pontos de grandes rios, nos casos em que a área de drenagem seja superior a 2500 km2;
+
+Em pontos em que o volume de água presente seja significativo, tendo em conta a região hidrográfica, incluindo em lagos e albufeiras de grandes dimensões;
+
+Em massas de água significativas que atravessem a fronteira de um Estado membro;
+
+Em locais identificados na Decisão n.º 77/975/CEE, relativa à troca de informações;
+
+Em quaisquer outros locais que sejam necessários para avaliar a carga poluente transferida através das fronteiras dos Estados membros e subsequentemente transferida para o ambiente marinho.
+
+Selecção dos elementos de qualidade. - A monitorização de vigilância é efectuada para cada ponto de monitorização ao longo de um ano durante o período de vigência de cada plano de gestão de bacia hidrográfica e abrange:
+
+Os parâmetros indicativos de todos os elementos de qualidade biológica;
+
+Os parâmetros indicativos de todos os elementos de qualidade hidromorfológica;
+
+Os parâmetros indicativos de todos os elementos de qualidade físico-química geral;
+
+Os poluentes da lista prioritária descarregados na bacia ou sub-bacia hidrográfica;
+
+Os outros poluentes descarregados em quantidades significativas na bacia ou sub-bacia hidrográfica.
+
+Se o exercício de monitorização de vigilância anterior tiver demonstrado que a massa de água em questão atingiu um estado «bom» e a análise do impacte da actividade humana nos termos do anexo III não tiver revelado qualquer alteração dos impactes sobre a massa de água, a monitorização de vigilância deve ser efectuada uma única vez durante a vigência de três planos de gestão de bacia hidrográfica consecutivos.
+
+3 - Concepção da monitorização operacional. - A monitorização operacional é efectuada com os seguintes objectivos:
+
+Determinar o estado das massas de água identificadas como estando em risco de não atingirem os seus objectivos ambientais; e
+
+Avaliar as alterações do estado dessas massas resultantes dos programas de medidas.
+
+O programa pode ser alterado durante o período de vigência do plano de gestão de bacia hidrográfica, à luz das informações obtidas no cumprimento dos requisitos do anexo III ou de parte do presente anexo, nomeadamente para permitir a redução das frequências nos casos em que os impactes não sejam significativos ou as pressões em causa tenham sido eliminadas.
+
+Selecção dos pontos de monitorização. - A monitorização operacional é efectuada para todas as massas de água que, com base no estudo de impacte realizado nos termos do disposto no anexo III ou na monitorização de vigilância, sejam identificadas como estando em risco de não atingirem os seus objectivos ambientais nos termos dos artigos 46.º e 48.º da Lei n.º 58/2005, de 29 de Dezembro, bem como para as massas de água em que sejam descarregadas substâncias prioritárias.
+
+Os pontos de monitorização para as substâncias prioritárias são seleccionados conforme especificado na legislação que estabelece a norma de qualidade ambiental pertinente. Em todos os outros casos, inclusivamente para as substâncias prioritárias em relação às quais a referida legislação não forneça orientações específicas, os pontos de monitorização são seleccionados do seguinte modo:
+
+Para as massas de água em risco de sofrerem pressões significativas de fontes tópicas, pontos de monitorização suficientes em cada massa de água, para avaliar a magnitude e o impacte das pressões em causa. Nos casos em que uma massa de água esteja sujeita a várias pressões provenientes de fontes tópicas, os pontos podem ser seleccionados de forma a avaliar a magnitude e o impacte do conjunto dessas pressões;
+
+Para as massas de água em risco de sofrerem pressões significativas de fontes difusas, pontos de monitorização suficientes num conjunto seleccionado dessas massas, para avaliar a magnitude e o impacte das pressões em causa. A selecção das massas de água é efectuada de forma que essas massas sejam representativas dos riscos relativos de ocorrência de pressões de fontes difusas e dos riscos relativos de não se atingir um bom estado das águas superficiais;
+
+Para as massas de água em risco de sofrerem pressões hidromorfológicas significativas, pontos de monitorização suficientes num conjunto seleccionado dessas massas para avaliar a magnitude e o impacte das pressões hidromorfológicas. A selecção das massas de água é indicativa do impacte global da pressão hidromorfológica a que está sujeita a totalidade dessas massas.
+
+Selecção dos elementos de qualidade. - Para avaliar a magnitude da pressão a que estão sujeitas as massas de águas superficiais, os Estados membros efectuam a monitorização dos elementos de qualidade que sejam indicativos das pressões a que a massa ou massas estão sujeitas. Para avaliar o impacte dessas pressões, a Autoridade Nacional da Água monitoriza, conforme pertinente:
+
+Os parâmetros indicativos do elemento, ou elementos, de qualidade biológica mais sensível às pressões a que as massas de água estão sujeitas;
+
+Todas as substâncias prioritárias descarregadas e outros poluentes descarregados em quantidades significativas;
+
+Os parâmetros indicativos do elemento de qualidade hidromorfológica mais sensível à pressão identificada.
+
+4 - Concepção da monitorização de investigação. - Objectivos. - A monitorização de investigação é efectuada:
+
+Quando não se conhecer o motivo de eventuais excessos;
+
+Quando a monitorização de vigilância indicar que é provável que não venham a ser atingidos os objectivos especificados nos artigos 46.º e 48.º da Lei n.º 58/2005, de 29 de Dezembro, para uma massa de água, e não tiver ainda sido efectuada a monitorização operacional, a fim de determinar as causas que fazem que uma ou mais massas de água não atinjam os objectivos ambientais; ou
+
+Para avaliar a magnitude e o impacte da poluição acidental;
+
+e origina o estabelecimento de um programa de medidas para o cumprimento dos objectivos ambientais e de medidas específicas necessárias para corrigir os efeitos da poluição acidental.
+
+Frequência da monitorização. - Durante o período de monitorização de vigilância aplicam-se, para a monitorização dos parâmetros indicativos dos elementos de qualidade físico-química, as frequências previstas no quadro seguinte, a não ser que os conhecimentos técnicos e o parecer dos peritos justifiquem intervalos maiores. Para os elementos de qualidade biológica ou hidromorfológica, a monitorização é efectuada pelo menos uma vez durante o período de monitorização de vigilância.
+
+Para a monitorização operacional, a frequência de monitorização necessária para cada parâmetro é determinada pelos Estados membros de modo a fornecer dados suficientes para uma avaliação fiável do estado do elemento de qualidade pertinente. A título de orientação, a monitorização deve realizar-se a intervalos não superiores aos indicados no quadro abaixo, a não ser que os conhecimentos técnicos e o parecer dos peritos justifiquem intervalos maiores.
+
+As frequências são escolhidas de modo que se atinja um nível de fiabilidade e precisão aceitável. O plano de gestão de bacia hidrográfica deve conter estimativas da fiabilidade e precisão alcançadas pelo sistema de monitorização.
+
+São seleccionadas frequências de monitorização que tenham em conta a variabilidade dos parâmetros resultante tanto das condições naturais como das condições antropogénicas. Os momentos para a realização da monitorização são seleccionados de modo a minimizar o impacte das variações sazonais nos resultados, garantindo assim que estes reflictam as alterações registadas na massa de água, em resultado de pressões antropogénicas. Para atingir este objectivo deve-se, quando necessário, realizar a monitorização suplementar em estações diferentes do mesmo ano.
+
+(ver quadro no documento original)
+
+Normas para a monitorização dos elementos de qualidade. - Os métodos utilizados para a monitorização dos parâmetros tipo devem respeitar as normas internacionais a seguir indicadas ou quaisquer outras normas nacionais ou internacionais que assegurem a obtenção de dados igualmente comparáveis e de qualidade científica equivalente.
+
+Amostragem de macroinvertebrados:
+
+ISO 5667-3:1995 - Water quality - Sampling - Part 3: Guidance on the preservation and handling of samples;
+
+EN 27828:1994 - Water quality - Methods for biological sampling - Guidance on hand net sampling of benthic macroinvertebrates;
+
+EN 28265:1994 - Water quality - Methods for biological sampling - Guidance on the design and use of quantitative samplers for benthic macroinvertebrates on stony substrata in shallow waters;
+
+EN ISO 9391:1995 - Water quality - Sampling in deep waters for macroinvertebrates - Guidance on the use of colonization, qualitative and quantitative samplers;
+
+EN ISO 8689-1:1999 - Biological classification of rivers - Part I: Guidance on the interpretation of biological quality data from surveys of benthic macroinvertebrates in running waters;
+
+EN ISO 8689-2:1999 - Biological classification of rivers - Part II: Guidance on the presentation of biological quality data from surveys of benthic macroinvertebrates in running waters.
+
+Amostragem de macrófitos - normas CEN/ISO em elaboração.
+
+Amostragem de peixes - normas CEN/ISO em elaboração.
+
+Amostragem de diatomáceas - normas CEN/ISO em elaboração.
+
+Normas para os parâmetros físico-químicos. - Quaisquer normas CEN/ISO pertinentes.
+
+Normas para os parâmetros hidromorfológicos. - Quaisquer normas CEN/ISO pertinentes.
+
+5 - Classificação e apresentação do estado ecológico. - Comparabilidade dos resultados da monitorização biológica:
+
+i) A Autoridade Nacional da Água estabelece sistemas de monitorização para estimar os valores dos elementos de qualidade biológica especificados para cada categoria de águas superficiais ou para as massas de águas artificiais ou fortemente modificadas. Ao aplicar o procedimento adiante indicado às massas de águas artificiais ou fortemente modificadas, as referências ao estado ecológico devem ser entendidas como referências ao potencial ecológico. Os referidos sistemas podem utilizar espécies ou grupos de espécies determinadas que sejam representativas do elemento de qualidade no seu conjunto.
+
+ii) Para assegurar a comparabilidade dos sistemas de monitorização, os resultados dos sistemas utilizados são expressos, para efeitos de classificação do estado ecológico, como rácios de qualidade ecológica. Esses rácios representam a relação entre os valores dos parâmetros biológicos observados para uma dada massa de águas superficiais e os valores desses parâmetros nas condições de referência aplicáveis a essa mesma massa de água. O rácio é expresso através de um valor numérico entre 0 e 1, sendo um estado ecológico excelente representado por valores próximos de 1 e um mau estado ecológico representado por valores próximos de 0.
+
+iii) A escala de rácios de qualidade ecológica do sistema de monitorização para cada categoria de águas superficiais é dividida em cinco classes, de «excelente» a «mau estado ecológico», tal como definido no n.º 1.2 do anexo V, atribuindo um valor numérico a cada uma das fronteiras entre as classes. O valor das fronteiras entre o estado «excelente» e o estado «bom» e entre este e o estado «razoável» é estabelecido por meio do exercício de intercalibração adiante descrito.
+
+iv) O sistema de monitorização é aplicado aos pontos da rede de intercalibração que simultaneamente façam parte da ecorregião e pertençam ao tipo de massa de águas superficiais a que o sistema é aplicado por força do disposto na presente directiva. Os resultados da aplicação do sistema são utilizados para estabelecer os valores numéricos correspondentes às fronteiras entre as diversas classes no sistema de monitorização.
+
+Apresentação dos resultados da monitorização e classificação do estado ecológico e do potencial ecológico:
+
+i) No tocante às categorias de águas superficiais, a classificação do estado ecológico da massa de água é representada pelo menor dos valores dos resultados de monitorização biológica e físico-química dos elementos de qualidade pertinentes classificados de acordo com a col. 1.ª do quadro que adiante se apresenta.
+
+A Autoridade Nacional da Água faculta um mapa de cada região hidrográfica, ilustrando a classificação do estado ecológico de cada massa de água, colorido de acordo com a col. 2.ª do quadro abaixo a fim de reflectir a classificação do estado ecológico da massa de água:
+
+(ver quadro no documento original)
+
+ii) No tocante às massas de água artificiais ou fortemente modificadas, a classificação do potencial ecológico de cada massa de água é representada pelo menor dos valores dos resultados da monitorização biológica e físico-química dos elementos de qualidade pertinentes classificados de acordo com a col. 1.ª do quadro que adiante se apresenta.
+
+A Autoridade Nacional da Água faculta um mapa de cada região hidrográfica ilustrando a classificação do potencial ecológico de cada massa de água, colorido, no que se refere às massas de água artificiais, de acordo com a col. 2.ª do quadro seguinte e, em relação às massas de água fortemente modificadas, de acordo com a col. 3.ª do mesmo quadro:
+
+(ver quadro no documento original)
+
+iii) A Autoridade Nacional da Água indica também, com uma bola preta no mapa, as massas de água em que o estado ou o potencial ecológico «bom» não tenha sido atingido por falta de cumprimento de uma ou mais normas de qualidade ambiental que tenham sido estabelecidas para a massa de água em causa em relação a poluentes específicos, sintéticos e não sintéticos.
+
+Apresentação dos resultados da monitorização e classificação do estado químico. - Uma massa de água é registada como estando em bom estado químico ou em mau estado químico conforme cumpra ou não todas as normas de qualidade ambiental previstas no artigo 7.º do presente decreto-lei e noutra legislação comunitária pertinente que estabeleça normas de qualidade ambiental.
+
+A Autoridade Nacional da Água faculta um mapa de cada região hidrográfica ilustrando o estado químico de cada massa de água, colorido de acordo com a col. 2.ª do quadro que se segue, de forma a reflectir a classificação do estado químico das massas de água:
+
+(ver quadro no documento original)
+
+> Nota: [Artigo 3.º, Decreto-Lei n.º 42/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2016-75069303) (1) O disposto neste ponto 4.1 aplica-se igualmente à monitorização de vigilância e à monitorização operacional. (2) O disposto neste ponto 4.2 aplica-se igualmente à monitorização de vigilância e à monitorização operacional.
