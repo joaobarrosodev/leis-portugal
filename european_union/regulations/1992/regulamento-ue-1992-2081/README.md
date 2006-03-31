@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-07-24 | Regulamento (CEE) nº 2081/92 do Conselho, de 14 de Julho de 1992 |
+| 2006-03-31 | leis-portugal (ato por identificar) |
