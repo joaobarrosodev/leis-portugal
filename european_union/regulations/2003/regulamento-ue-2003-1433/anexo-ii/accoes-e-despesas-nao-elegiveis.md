@@ -40,6 +40,6 @@
 
 15. Contratos de subcontratação relativos a acções ou despesas referidas na presente lista.
 
-16. IVA e outros impostos ou encargos, nas condições estabelecidas no ponto 4 da regra n.º 7 do Regulamento (CE) n.º 1685/2000 ([^23^](http://publications.europa.eu/resource/cellar/b62d3efc-3a80-4ee5-9f8b-3ec567ae1cb2.0010.03/DOC_1#E0022)).
+16. IVA e outros impostos ou encargos, nas condições estabelecidas no ponto 4 da regra n.º 7 do Regulamento (CE) n.º 1685/2000 ([^23^](http://publications.europa.eu/resource/cellar/4766adae-1435-4c5f-9bdd-46ea9c315c25.0016.03/DOC_1#E0022)).
 
 17. Investimentos relativos à transformação de produtos frescos (não são consideradas transformação as operações efectuadas pelas organizações de produtores para a preparação de produtos com vista à sua comercialização, nomeadamente a limpeza, o corte, a apara, a secagem e a embalagem).
