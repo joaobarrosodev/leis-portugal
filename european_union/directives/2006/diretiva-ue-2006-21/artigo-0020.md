@@ -1,0 +1,3 @@
+###### Artigo 20.º — Inventário das instalações de resíduos encerradas
+
+Os Estados-Membros assegurarão que seja realizado, e periodicamente actualizado, um inventário das instalações de resíduos encerradas, incluindo as instalações abandonadas, situadas no seu território que causem impactos ambientais negativos graves ou sejam susceptíveis de se tornar, a curto ou médio prazo, numa ameaça grave para a saúde humana ou para o ambiente. Tal inventário, que deve ser acessível ao público, deverá ser efectuado até 1 de Maio de 2012, tendo em conta as metodologias referidas no artigo 21.º, se disponíveis.
