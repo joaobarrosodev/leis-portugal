@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## REGULAMENTO DE APLICAÇÃO DA ACÇÃO N.º 3.4: COLHEITA, TRANSFORMAÇÃO E COMERCIALIZAÇÃO DE CORTIÇA
+
 [Artigo 1.º — Objecto e objectivos](regulamento-de-aplicacao-da-accao-n-o-3-4-colheita-transform/artigo-0001.md)
 
 [Artigo 2.º — Definições](regulamento-de-aplicacao-da-accao-n-o-3-4-colheita-transform/artigo-0002.md)

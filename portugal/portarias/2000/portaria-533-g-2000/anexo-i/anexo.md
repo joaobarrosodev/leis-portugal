@@ -34,7 +34,7 @@ iii) Aquisição de equipamentos e programas informáticos.
 
 a) Despesas gerais, nomeadamente com estudos técnico-económicos, aquisição de patentes e licenças e imprevistos, até ao limite de 12% das despesas elegíveis;
 
-b) São igualmente elegíveis, e dentro do limite referido na alínea anterior, os seguros de construção e de incêndio, bem como, até 2% daquele valor, os custos associados às garantias exigidas no âmbito da análise de risco do projecto até à libertação da última parcela do incentivo.
+b) São igualmente elegíveis, e dentro do limite referido na alínea anterior, os seguros de construção e de incêndio, bem como, até 2% do valor das despesas elegíveis, os custos associados às garantias exigidas no âmbito da análise de risco do projecto até à libertação da última parcela do incentivo.
 
 3 - Não são elegíveis os investimentos relativos a:
 
@@ -53,3 +53,5 @@ iii) Projectos e actos administrativos relativos à obtenção das autorizaçõe
 iv) Encomendas de máquinas ou equipamentos, aparelhos e materiais de construção, desde que, respectivamente, a sua montagem, instalação e entrega não tenham lugar antes da data de apresentação da candidatura;
 
 v) Vedação de terrenos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11-M/2000 - Diário da República n.º 227/2000, 2º Suplemento, Série I-B de 2000-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-m-2000-569899), produz efeitos a partir de 2000-08-06
