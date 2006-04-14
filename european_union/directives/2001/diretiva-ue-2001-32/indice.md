@@ -4,8 +4,6 @@
 
 [Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
-
 [Artigo 3.º](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
@@ -18,8 +16,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dffb402d-9d5f-4fa5-b414-ba20b33d8546.0016.03/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dffb402d-9d5f-4fa5-b414-ba20b33d8546.0016.03/DOC_1#src.E0002)) JO L 305 de 21.10.1992, p. 12.
+> ([^2^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#src.E0002)) JO L 305 de 21.10.1992, p. 12.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dffb402d-9d5f-4fa5-b414-ba20b33d8546.0016.03/DOC_1#src.E0003)) JO L 103 de 28.4.2000, p. 72.
+> ([^3^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#src.E0003)) JO L 103 de 28.4.2000, p. 72.
