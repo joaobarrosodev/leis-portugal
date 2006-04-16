@@ -7,3 +7,9 @@
 3 - As DRA verificam no local a conclusão da plantação dos olivais e comunicam ao INGA a identificação do olivicultor e respectiva exploração, com vista à liberação da caução, caso a totalidade da plantação esteja terminada ou a área subutilizada, em caso contrário.
 
 4 - No prazo máximo de 30 dias contados da verificação da conclusão da plantação dos olivais o INGA promove a liberação da caução prestada.
+
+5 - A comunicação prevista no n.º 2 deste artigo deve incluir, no que respeita à área efectivamente plantada, a indicação da alteração de parcelas, bem como a alteração do compasso de plantação se a tal tiver havido lugar aquando da plantação definitiva do olival.
+
+6 - São admitidas correcções à comunicação prevista no n.º 2, caso já tenha sido apresentada dentro dos 20 dias seguintes à entrada em vigor deste despacho.
+
+> Alterado pelo/a Artigo único do/a [Despacho Normativo n.º 23/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/23-2006-651681), publicado em 2006-04-11.
