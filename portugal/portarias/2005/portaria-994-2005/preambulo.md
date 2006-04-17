@@ -8,7 +8,9 @@ Cumpridos os preceitos legais, com fundamento no disposto no artigo 48.º do [De
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente por um período igual, a concessão da zona da caça associativa da Herdade das Estacas (processo n.º 156-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Vimieiro, município de Arraiolos, com a área de 558 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente por um período igual, a concessão da zona da caça associativa da Herdade das Estacas (processo n.º 156-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Vimieiro, município de Arraiolos, com a área de 588 ha.
+
+> Alterado pelo/a [Portaria n.º 361/2006](https://diariodarepublica.pt/dr/detalhe/portaria/361-2006-651972), publicado em 2006-04-12.
 
 2.º A presente portaria produz efeitos a partir do dia 16 de Outubro de 2005.
 
