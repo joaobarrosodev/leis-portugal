@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Meimão (processo n.º 4162-DGRF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caça e Pesca de Meimão, com o número de pessoa colectiva 502520973 e sede na Rua de São Domingos, 3, 6320-192 Meimão.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Meimão, município de Penamacor, com a área de 1866 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Meimão, município de Penamacor, com a área de 1847 ha.
+
+> Alterado pelo/a [Portaria n.º 366/2006](https://diariodarepublica.pt/dr/detalhe/portaria/366-2006-650370), publicado em 2006-04-13.
 
 3.º De acordo com o estabelecido no artigo 15.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
