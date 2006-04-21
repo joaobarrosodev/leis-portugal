@@ -1,0 +1,31 @@
+### 2. Minerais
+
+Cálcio (mg)
+
+Magnésio (mg)
+
+Ferro (mg)
+
+Cobre (μg)
+
+Iodo (μg)
+
+Zinco (mg)
+
+Manganês (mg)
+
+Sódio (mg)
+
+Potássio (mg)
+
+Selénio (μg)
+
+Crómio (μg)
+
+Molibdénio (μg)
+
+Fluoreto (mg)
+
+Cloreto (mg)
+
+Fósforo (mg)

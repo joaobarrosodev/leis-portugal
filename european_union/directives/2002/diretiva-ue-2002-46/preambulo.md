@@ -1,7 +1,3 @@
-**Directiva 2002/46/CE do Parlamento Europeu e do Conselho, de 10 de Junho de 2002, relativa à aproximação das legislações dos Estados-Membros respeitantes aos suplementos alimentares (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 183 de 12/07/2002 p. 0051 - 0057*
-
-Directiva 2002/46/CE do Parlamento Europeu e do Conselho
-
 de 10 de Junho de 2002
 
 relativa à aproximação das legislações dos Estados-Membros respeitantes aos suplementos alimentares
@@ -10,15 +6,13 @@ relativa à aproximação das legislações dos Estados-Membros respeitantes aos
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0003)),
 
 (1) Existe um número crescente de produtos comercializados na Comunidade como alimentos que constituem uma fonte concentrada de nutrientes e são apresentados como complemento aos nutrientes ingeridos num regime alimentar normal.
 
@@ -52,12 +46,12 @@ Considerando o seguinte:
 
 (16) A adopção de valores específicos correspondentes aos limites máximos e mínimos de vitaminas e minerais nos suplementos alimentares, com base nos critérios fixados na presente directiva e nos pareceres científicos apropriados, deverá constituir uma medida de execução e ser confiada à Comissão.
 
-(17) A Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios(4), inclui, disposições gerais e definições, em matéria de rotulagem, que não é necessário repetir. A presente directiva deveria, por conseguinte, limitar-se às disposições adicionais necessárias.
+(17) A Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^4^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0004)), inclui, disposições gerais e definições, em matéria de rotulagem, que não é necessário repetir. A presente directiva deveria, por conseguinte, limitar-se às disposições adicionais necessárias.
 
-(18) A Directiva 90/496/CEE do Conselho, de 24 de Setembro de 1990, relativa à rotulagem nutricional dos géneros alimentícios(5), não se aplica a suplementos alimentares. As informações relativas ao teor de nutrientes nos suplementos alimentares é essencial para permitir que o consumidor que os adquire o faça com conhecimento de causa e os utilize de forma correcta e em segurança. Tendo em conta a natureza desses produtos em apreço, essas informações deverão limitar-se aos nutrientes realmente presentes e ser obrigatórias.
+(18) A Directiva 90/496/CEE do Conselho, de 24 de Setembro de 1990, relativa à rotulagem nutricional dos géneros alimentícios ([^5^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0005)), não se aplica a suplementos alimentares. As informações relativas ao teor de nutrientes nos suplementos alimentares é essencial para permitir que o consumidor que os adquire o faça com conhecimento de causa e os utilize de forma correcta e em segurança. Tendo em conta a natureza desses produtos em apreço, essas informações deverão limitar-se aos nutrientes realmente presentes e ser obrigatórias.
 
 (19) Atendendo à natureza específica dos suplementos alimentares, deverão ser facultados meios suplementares aos organismos de controlo, por forma a facilitar um controlo eficaz desses produtos.
 
-(20) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(6),
+(20) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#E0006)),
 
 ADOPTARAM A PRESENTE DIRECTIVA:
