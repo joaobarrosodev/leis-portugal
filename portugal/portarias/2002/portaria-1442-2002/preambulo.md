@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal da Herdade do Cabido e anexas (processo n.º 3205-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caçadores da Represa com o número de pessoa colectiva 502454288 e sede na Rua de Lisboa, 20, Montemor-o-Novo.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo, com a a área de 1023,2550 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Nossa Senhora da Vila, município de Montemor-o-Novo, com a área de 871 ha.
+
+> Alterado pelo/a [Portaria n.º 376/2006](https://diariodarepublica.pt/dr/detalhe/portaria/376-2006-650277), publicado em 2006-04-18.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
