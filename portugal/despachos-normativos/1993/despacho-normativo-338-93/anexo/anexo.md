@@ -102,25 +102,13 @@ Avaliação sumativa interna
 
 24 - A avaliação interna é da responsabilidade conjunta dos professores que integram o conselho de turma, devendo o seu resultado ser comunicado ao aluno e ao encarregado de educação pelo director de turma.
 
-25 - Entre os elementos da avaliação interna, a considerar para classificação da disciplina, inclui-se uma prova escrita global, realizada em todas as disciplinas, no final dos 10.º e 11.º anos, e nas de carácter prático e de aplicação do 12.º ano, as quais não se encontram sujeitas a exame final.
+25 - (Revogado.)
 
-26 - As provas globais são realizadas a nível de escola, sendo elaboradas pelo departamento curricular, segundo critérios aprovados pelo conselho pedagógico.
+> Revogado pelo/a [Despacho Normativo n.º 11/2003](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2003-220344), publicado em 2003-03-03, com efeitos a partir de 2003-03-04.
 
-27 - A classificação a atribuir na avaliação interna anual da disciplina é a seguinte:
+26 - (Revogado.)
 
-a) Quando se realiza prova global, o resultado da média ponderada da avaliação da frequência e da prova global, de acordo com a seguinte fórmula:
-
-CI = (3CF + PG)/4
-
-em que:
-
-CI = Classificação da avaliação interna da disciplina;
-
-CF = Classificação da avaliação da frequência no final do 3.º período;
-
-PG = Classificação da prova global;
-
-b) Quando não se realiza prova global, o resultado da avaliação da frequência no final do 3.º período.
+27 - (Revogado.)
 
 28 - Para efeitos de formalização da avaliação interna, o conselho de turma reunirá no final de cada período lectivo, a fim de decidir sobre a classificação a atribuir ao aluno em cada disciplina.
 
@@ -174,17 +162,19 @@ b) Nas disciplinas plurianuais, da média aritmética simples, arredondada às u
 
 41 - A aprovação em disciplinas do 12.º ano, sujeitas a exame final, verifica-se quando, na respectiva avaliação, o aluno obtém uma classificação final, igual ou superior a 10 valores, calculada nos termos do número seguinte.
 
-42 - A classificação final das disciplinas referidas no número anterior é o resultado da média ponderada, arredondada às unidades, das classificações obtidas na avaliação interna, relativa aos anos em que a disciplina foi ministrada, e da classificação obtida em exame final, de acordo com a seguinte fórmula:
+42 - A classificação final das disciplinas referidas no número anterior é o resultado da média ponderada, arredondada às unidades, da classificação obtida na avaliação interna final da disciplina e da classificação obtida em exame final, de acordo com a seguinte fórmula:
 
-CFD = (3CI + 2CE)/5
+CFD = (7 CIF + 3 CE)/10
 
 em que:
 
-CFD = Classificação final da disciplina;
+CFD - classificação final da disciplina;
 
-CI = Média aritmética simples, arredondada às unidades, das classificações obtidas na avaliação interna, referente aos anos em que a disciplina é ministrada;
+CIF - classificação interna final, que é a média aritmética simples, arredondada às unidades, das classificações obtidas na avaliação interna referente aos anos em que a disciplina foi ministrada;
 
-CE = Classificação em exame final.
+CE - classificação do exame final.
+
+> Alterado pelo/a [Despacho Normativo n.º 45/96](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-1996-179543), publicado em 1996-10-31.
 
 43 - A aprovação e classificação final em disciplinas terminais, qualquer que seja o ano a que pertencem, pode também obter-se, pelo recurso à realização exclusiva de provas de exame, nos termos dos números seguintes.
 
@@ -227,6 +217,14 @@ Conclusão e classificação do ensino secundário
 57 - Consideram-se aprovados e como tendo concluído o ensino secundário os alunos que, nos termos dos números anteriores, obtiveram aprovação em todas as disciplinas do plano de estudos do respectivo curso.
 
 58 - A classificação final do ensino secundário é o resultado da média aritmética simples, arredondada às unidades, da classificação final obtida pelo aluno em todas as disciplinas do respectivo curso.
+
+58.1 - A classificação interna de frequência obtida pelo aluno que efectuou a matrícula ao abrigo do disposto no n.º 1 do despacho n.º 16068/2005 (2.ª série), de 22 de Julho, é considerada para o cálculo da classificação final da disciplina, independentemente do ano de aprovação no curso já concluído.
+
+58.2 - A faculdade prevista no número anterior é exercida uma única vez para todo o curso.
+
+58.3 - Para os efeitos do disposto no n.º 58 do [Despacho Normativo n.º 338/93](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/338-1993-668953), de 21 de Outubro, é considerada a classificação final mais elevada obtida na disciplina.
+
+> Aditado pelo/a [Despacho Normativo n.º 25/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/25-2006-650365), publicado em 2006-04-19.
 
 Apoios e complementos educativos
 
