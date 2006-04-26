@@ -50,7 +50,7 @@
 
 [Artigo 19.º — Contra-ordenações](artigo-0019.md)
 
-[Artigo 20.º — Aplicação e destino das coimas](artigo-0020.md)
+[Artigo 20.º — Procedimento de contra-ordenação e aplicação de coimas](artigo-0020.md)
 
 [Artigo 21.º — Recursos](artigo-0021.md)
 
