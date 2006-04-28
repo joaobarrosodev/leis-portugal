@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-02-01 | Regulamento (CE) n.° 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002 |
+| 2006-04-28 | REGULAMENTO (CE) N. o 1642/2003 e mais 1 ato |

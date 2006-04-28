@@ -1,24 +1,18 @@
-**Regulamento (CE) n.° 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios** *Jornal Oficial nº L 031 de 01/02/2002 p. 0001 - 0024*
-
-Regulamento (CE) n.o 178/2002 do Parlamento Europeu e do Conselho
-
 de 28 de Janeiro de 2002
 
 que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 37.o, 95.o e 133.o e o n.o 4, alínea b), do seu artigo 152.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 37.º, 95.º e 133.º e o n.º 4, alínea b), do seu artigo 152.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado(4),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0004)),
 
 (1) A livre circulação de géneros alimentícios seguros e sãos constitui um aspecto essencial do mercado interno, contribuindo significativamente para a saúde e o bem-estar dos cidadãos e para os seus interesses sociais e económicos.
 
@@ -30,7 +24,7 @@ Considerando o seguinte:
 
 (5) Consequentemente, é necessário aproximar esses conceitos, princípios e procedimentos, de modo a que constituam uma base comum para as medidas que regem os géneros alimentícios e os alimentos para animais tomadas a nível dos Estados-Membros e da Comunidade. Todavia, é preciso prever um prazo suficiente para a adaptação de quaisquer disposições que entrem em conflito na legislação vigente, a nível tanto nacional como comunitário, e estipular que, na pendência dessa adaptação, a legislação pertinente deverá ser aplicada à luz dos princípios estabelecidos no presente regulamento.
 
-(6) A água é ingerida, directa ou indirectamente, como os outros géneros alimentícios, contribuindo assim para a exposição global do consumidor às substâncias ingeridas, incluindo contaminantes químicos e microbiológicos. Todavia, uma vez que a qualidade da água destinada ao consumo humano já se encontra regida pelas Directivas 80/778/CEE(5) e 98/83/CE(6) do Conselho, basta considerar a água do ponto de vista dos limiares de conformidade referidos no artigo 6.o dessa última directiva.
+(6) A água é ingerida, directa ou indirectamente, como os outros géneros alimentícios, contribuindo assim para a exposição global do consumidor às substâncias ingeridas, incluindo contaminantes químicos e microbiológicos. Todavia, uma vez que a qualidade da água destinada ao consumo humano já se encontra regida pelas Directivas 80/778/CEE ([^5^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0005)) e 98/83/CE ([^6^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0006)) do Conselho, basta considerar a água do ponto de vista dos limiares de conformidade referidos no artigo 6.º dessa última directiva.
 
 (7) No contexto da legislação alimentar, é conveniente incluir requisitos relativos aos alimentos para animais, incluindo à sua produção e utilização sempre que se destinem a animais produtores de géneros alimentícios, sem prejuízo dos requisitos semelhantes que têm sido aplicados até à data e que serão aplicados no futuro na legislação relativa aos alimentos para animais aplicável a todos eles, incluindo os animais de estimação.
 
@@ -52,7 +46,7 @@ Considerando o seguinte:
 
 (16) As medidas adoptadas pelos Estados-Membros e pela Comunidade para reger os géneros alimentícios e os alimentos para animais devem geralmente basear-se numa análise dos riscos, excepto quando tal não for adequado às circunstâncias ou à natureza da medida. O recurso à análise dos riscos antes da adopção de tais medidas deve ajudar a evitar os obstáculos injustificados à livre circulação dos géneros alimentícios.
 
-(17) Sempre que a legislação alimentar se destine a reduzir, eliminar ou evitar um risco para a saúde, as três componentes interligadas da análise dos riscos - avaliação, gestão e comunicação dos riscos - constituem uma metodologia sistemática para a determinação de medidas eficazes, proporcionadas e orientadas ou de outras acções destinadas a proteger a saúde.
+(17) Sempre que a legislação alimentar se destine a reduzir, eliminar ou evitar um risco para a saúde, as três componentes interligadas da análise dos riscos — avaliação, gestão e comunicação dos riscos — constituem uma metodologia sistemática para a determinação de medidas eficazes, proporcionadas e orientadas ou de outras acções destinadas a proteger a saúde.
 
 (18) Para que exista confiança na base científica da legislação alimentar, as avaliações dos riscos devem ser efectuadas de forma independente, objectiva e transparente e baseadas nas informações e nos dados científicos disponíveis.
 
@@ -84,7 +78,7 @@ Considerando o seguinte:
 
 (32) A base científica e técnica da legislação comunitária relativa à segurança dos géneros alimentícios e dos alimentos para animais deve contribuir para se alcançar um elevado nível de protecção da saúde na Comunidade. Esta deve poder dispor de apoio científico e técnico independente, eficiente e de elevada qualidade.
 
-(33) Os aspectos científicos e técnicos relacionados com a segurança dos géneros alimentícios e dos alimentos para animais estão a tornar-se cada vez mais importantes e complexos. A criação de uma Autoridade Europeia para a Segurança dos Alimentos, a seguir designada por "Autoridade", deve reforçar o actual sistema de apoio científico e técnico, que já não se encontra em condições de responder às crescentes solicitações.
+(33) Os aspectos científicos e técnicos relacionados com a segurança dos géneros alimentícios e dos alimentos para animais estão a tornar-se cada vez mais importantes e complexos. A criação de uma Autoridade Europeia para a Segurança dos Alimentos, a seguir designada por «Autoridade», deve reforçar o actual sistema de apoio científico e técnico, que já não se encontra em condições de responder às crescentes solicitações.
 
 (34) Em conformidade com os princípios gerais da legislação alimentar, a Autoridade deve assumir o papel de referência científica independente na avaliação dos riscos e, ao fazê-lo, contribuir para assegurar o bom funcionamento do mercado interno. Pode ser chamada a formular pareceres sobre questões científicas contenciosas, permitindo, deste modo, que as instituições comunitárias e os Estados-Membros tomem decisões esclarecidas em matéria de gestão dos riscos a fim de garantir a segurança dos géneros alimentícios e dos alimentos para animais, evitando ao mesmo tempo a fragmentação do mercado interno através da adopção de medidas que criem obstáculos injustificados ou desnecessários à livre circulação dos géneros alimentícios e dos alimentos para animais.
 
@@ -94,7 +88,7 @@ Considerando o seguinte:
 
 (37) Uma vez que alguns produtos permitidos nos termos da legislação alimentar, como os pesticidas ou os aditivos nos alimentos para animais, podem envolver riscos para o ambiente ou a segurança dos trabalhadores, alguns aspectos ambientais e da protecção dos trabalhadores devem também ser avaliados pela Autoridade em conformidade com a legislação pertinente.
 
-(38) A fim de evitar a duplicação de avaliações científicas e de pareceres científicos conexos sobre organismos geneticamente modificados, a Autoridade deve também fornecer pareceres científicos sobre produtos que não sejam géneros alimentícios nem alimentos para animais relacionados com OGM, como definidos na Directiva 2001/18/CE(7) e sem prejuízo dos procedimentos aí estabelecidos.
+(38) A fim de evitar a duplicação de avaliações científicas e de pareceres científicos conexos sobre organismos geneticamente modificados, a Autoridade deve também fornecer pareceres científicos sobre produtos que não sejam géneros alimentícios nem alimentos para animais relacionados com OGM, como definidos na Directiva 2001/18/CE ([^7^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0007)) e sem prejuízo dos procedimentos aí estabelecidos.
 
 (39) Através da prestação de apoio em questões científicas, a Autoridade deve contribuir para o papel da Comunidade e dos Estados-Membros na elaboração e no estabelecimento de normas internacionais em matéria de segurança dos géneros alimentícios, assim como de acordos comerciais.
 
@@ -136,20 +130,20 @@ Considerando o seguinte:
 
 (58) É necessário permitir a participação de países europeus não membros da União Europeia e que tenham celebrado acordos que os obriguem a transpor e a aplicar o acervo comunitário no domínio regido pelo presente regulamento.
 
-(59) Existe já um sistema de alerta rápido no quadro da Directiva 92/59/CEE do Conselho, de 29 de Junho de 1992, relativa à segurança geral dos produtos(8). O âmbito de aplicação do sistema existente inclui géneros alimentícios e produtos industriais, mas não alimentos para animais. As recentes crises alimentares demonstraram a necessidade de criar um sistema de alerta rápido aperfeiçoado e alargado, que abranja os géneros alimentícios e os alimentos para animais. Este sistema revisto deve ser gerido pela Comissão e incluir como membros da rede os Estados-Membros, a Comissão e a Autoridade. O sistema em questão não deve abranger as regras comunitárias de troca rápida de informações em caso de emergência radiológica nos termos da Decisão 87/600/Euratom do Conselho(9).
+(59) Existe já um sistema de alerta rápido no quadro da Directiva 92/59/CEE do Conselho, de 29 de Junho de 1992, relativa à segurança geral dos produtos ([^8^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0008)). O âmbito de aplicação do sistema existente inclui géneros alimentícios e produtos industriais, mas não alimentos para animais. As recentes crises alimentares demonstraram a necessidade de criar um sistema de alerta rápido aperfeiçoado e alargado, que abranja os géneros alimentícios e os alimentos para animais. Este sistema revisto deve ser gerido pela Comissão e incluir como membros da rede os Estados-Membros, a Comissão e a Autoridade. O sistema em questão não deve abranger as regras comunitárias de troca rápida de informações em caso de emergência radiológica nos termos da Decisão 87/600/Euratom do Conselho ([^9^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0009)).
 
 (60) Os recentes incidentes relacionados com a segurança dos géneros alimentícios demonstraram a necessidade de estabelecer medidas apropriadas em situações de emergência que garantam que todos os géneros alimentícios, qualquer que seja o seu tipo ou origem, e todos os alimentos para animais sejam submetidos a medidas comuns, em caso de risco grave para a saúde humana, a saúde animal ou o ambiente. Este tipo de abordagem abrangente das medidas de emergência em matéria de segurança dos géneros alimentícios deve permitir que se tomem medidas eficazes e se evitem disparidades artificiais no tratamento de um risco grave relacionado com géneros alimentícios ou alimentos para animais.
 
 (61) As recentes crises alimentares demonstraram ainda o interesse de a Comissão dispor de procedimentos mais rápidos e correctamente adaptados à gestão de crises. Esses procedimentos organizacionais devem permitir melhorar a coordenação de esforços e determinar as medidas mais eficazes com base nas melhores informações científicas. Por conseguinte, os procedimentos revistos devem ter em conta as responsabilidades da Autoridade e prever a sua assistência científica e técnica, sob forma de parecer, em caso de crise alimentar.
 
-(62) A fim de assegurar uma abordagem mais eficaz e abrangente da cadeia alimentar, deve ser instituído um Comité da Cadeia Alimentar e da Saúde Animal, que substituirá o Comité Veterinário Permanente, o Comité Permanente dos Géneros Alimentícios e o Comité Permanente dos Alimentos para Animais. Consequentemente, devem ser revogadas as Decisões 68/361/CEE(10), 69/414/CEE(11) e 70/372/CEE(12) do Conselho. Pelo mesmo motivo, o Comité da Cadeia Alimentar e da Saúde Animal substituirá também o Comité Fitossanitário Permanente no que diz respeito à sua competência (ao abrigo das Directivas 76/895/CEE(13), 86/362/CEE(14), 86/363/CEE(15), 90/642/CEE(16) e 91/414/CEE(17) em matéria de produtos fitossanitários e de fixação de limites máximos de resíduos.
+(62) A fim de assegurar uma abordagem mais eficaz e abrangente da cadeia alimentar, deve ser instituído um Comité da Cadeia Alimentar e da Saúde Animal, que substituirá o Comité Veterinário Permanente, o Comité Permanente dos Géneros Alimentícios e o Comité Permanente dos Alimentos para Animais. Consequentemente, devem ser revogadas as Decisões 68/361/CEE ([^10^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0010)), 69/414/CEE ([^11^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0011)) e 70/372/CEE ([^12^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0012)) do Conselho. Pelo mesmo motivo, o Comité da Cadeia Alimentar e da Saúde Animal substituirá também o Comité Fitossanitário Permanente no que diz respeito à sua competência (ao abrigo das Directivas 76/895/CEE ([^13^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0013)), 86/362/CEE ([^14^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0014)), 86/363/CEE ([^15^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0015)), 90/642/CEE ([^16^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0016)) e 91/414/CEE ([^17^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0017)) em matéria de produtos fitossanitários e de fixação de limites máximos de resíduos.
 
-(63) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(18).
+(63) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^18^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0018)).
 
 (64) É necessário que os operadores disponham de um prazo suficiente para se adaptarem a alguns dos requisitos estabelecidos no presente regulamento e que a Autoridade Europeia para a Segurança dos Alimentos inicie as suas actividades em 1 de Janeiro de 2002.
 
-(65) É importante evitar confusões entre as atribuições da Autoridade e as da Agência Europeia de Avaliação dos Medicamentos (AEAM) criada pelo Regulamento (CEE) n.o 2309/93 do Conselho(19). Por conseguinte, torna-se necessário estabelecer que o presente regulamento não prejudica as competências da AEAM, incluindo as conferidas pelo Regulamento (CEE) n.o 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos géneros alimentícios de origem animal(20).
+(65) É importante evitar confusões entre as atribuições da Autoridade e as da Agência Europeia de Avaliação dos Medicamentos (AEAM) criada pelo Regulamento (CEE) n.º 2309/93 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0019)). Por conseguinte, torna-se necessário estabelecer que o presente regulamento não prejudica as competências da AEAM, incluindo as conferidas pelo Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos géneros alimentícios de origem animal ([^20^](http://publications.europa.eu/resource/cellar/d837f784-1455-4831-8c40-8ede28d2cc7d.0018.03/DOC_1#E0020)).
 
-(66) Para a consecução dos objectivos fundamentais do presente regulamento, é necessário e conveniente prever a aproximação dos conceitos, princípios e procedimentos que constituem a base comum da legislação alimentar na Comunidade e criar uma Autoridade Europeia para a Segurança dos Alimentos. De acordo com o princípio da proporcionalidade previsto no artigo 5.o do Tratado, o presente regulamento não excede o necessário para atingir esses objectivos,
+(66) Para a consecução dos objectivos fundamentais do presente regulamento, é necessário e conveniente prever a aproximação dos conceitos, princípios e procedimentos que constituem a base comum da legislação alimentar na Comunidade e criar uma Autoridade Europeia para a Segurança dos Alimentos. De acordo com o princípio da proporcionalidade previsto no artigo 5.º do Tratado, o presente regulamento não excede o necessário para atingir esses objectivos,
 
 ADOPTARAM O PRESENTE REGULAMENTO:

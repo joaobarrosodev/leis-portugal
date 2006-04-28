@@ -14,7 +14,7 @@ a) Painel dos aditivos alimentares, aromatizantes, auxiliares tecnológicos e ma
 
 b) Painel dos aditivos e produtos ou substâncias utilizados nos alimentos para animais;
 
-c) Painel da fitossanidade, dos produtos fitossanitários e respectivos resíduos;
+c) Painel dos produtos fitossanitários e respectivos resíduos;
 
 d) Painel dos organismos geneticamente modificados;
 
@@ -24,11 +24,13 @@ f) Painel dos riscos biológicos;
 
 g) Painel dos contaminantes da cadeia alimentar;
 
-h) Painel da saúde e bem-estar animal.
+h) Painel da saúde e bem-estar animal;
 
-O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade, em conformidade com o procedimento previsto no n.o 2 do artigo 58.o
+i) Painel da fitossanidade.
 
-5. Os membros do Comité Científico que não pertençam a painéis científicos e os membros dos painéis científicos serão designados pelo Conselho de Administração, sob proposta do Director Executivo, para um mandato de três anos, renovável, no seguimento da publicação de um convite a manifestações de interesse no Jornal Oficial das Comunidades Europeias, nas publicações científicas mais importantes e no sítio Internet da Autoridade.
+O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade, em conformidade com o procedimento previsto no n.º 2 do artigo 58.º
+
+5. Os membros do Comité Científico que não pertençam a painéis científicos e os membros dos painéis científicos serão designados pelo Conselho de Administração, sob proposta do Director Executivo, para um mandato de três anos, renovável, no seguimento da publicação de um convite a manifestações de interesse no *Jornal Oficial das Comunidades Europeias*, nas publicações científicas mais importantes e no sítio Internet da Autoridade.
 
 6. O Comité Científico e os painéis científicos elegerão cada um, de entre os seus membros, um presidente e dois vice-presidentes.
 
