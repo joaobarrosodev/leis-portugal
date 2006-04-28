@@ -80,7 +80,7 @@ b) No caso dos mercados regulamentados: o Estado-Membro onde se situa a sede est
 
 23) «Instituição de crédito»: uma instituição de crédito tal como definida na Directiva 2000/12/CE;
 
-24) «Sociedade gestora de OICVM»: uma sociedade gestora tal como definida nos termos da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legais, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^18^](http://publications.europa.eu/resource/cellar/cd47bdad-2304-44ce-a1fd-76c4621edea4.0010.03/DOC_1#E0018));
+24) «Sociedade gestora de OICVM»: uma sociedade gestora tal como definida nos termos da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legais, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^18^](http://publications.europa.eu/resource/cellar/54d04735-0181-43d5-abc1-124d7b6ed225.0017.03/DOC_1#E0018));
 
 25) «Agente vinculado»: uma pessoa singular ou colectiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome actua, promove serviços de investimento e/ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros e/ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
@@ -88,7 +88,7 @@ b) No caso dos mercados regulamentados: o Estado-Membro onde se situa a sede est
 
 27) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação directa ou indirecta que represente pelo menos 10% do capital ou dos direitos de voto, em conformidade com o artigo 92.º da Directiva 2001/34/CE, ou que permita exercer uma influência significativa na gestão da empresa de investimento que é objecto da participação;
 
-28) «Empresa-mãe»: uma empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^19^](http://publications.europa.eu/resource/cellar/cd47bdad-2304-44ce-a1fd-76c4621edea4.0010.03/DOC_1#E0019));
+28) «Empresa-mãe»: uma empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^19^](http://publications.europa.eu/resource/cellar/54d04735-0181-43d5-abc1-124d7b6ed225.0017.03/DOC_1#E0019));
 
 29) «Filial»: uma empresa filial na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE, incluindo qualquer empresa filial de uma empresa filial da empresa-mãe de que essas empresas dependem em última instância;
 
