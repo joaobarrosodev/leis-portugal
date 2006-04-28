@@ -226,7 +226,7 @@
 
 ## Aplicação do artigo 55.º do Regulamento
 
-[Artigo 62.º — Prestações em espécie no caso de estada num Estado-membro que não seja o Estado competente](artigo-0062.md)
+[Artigo 62.º](artigo-0062.md)
 
 [Artigo 63.º — Prestações em espécie aos trabalhadores assalariados ou não assalariados em caso de transferência de residência ou de regresso ao país de residência, bem como aos trabalhadores assalariados ou não assalariados autorizados a deslocarem-se para outro Estado-membro, a fim de aí serem tratados](artigo-0063.md)
 
@@ -1406,10 +1406,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/ad5197a3-8bef-43ee-a7cc-925c0c7c937d.0016.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/ad5197a3-8bef-43ee-a7cc-925c0c7c937d.0016.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/ad5197a3-8bef-43ee-a7cc-925c0c7c937d.0016.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/ad5197a3-8bef-43ee-a7cc-925c0c7c937d.0016.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

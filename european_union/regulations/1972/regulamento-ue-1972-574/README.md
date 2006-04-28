@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-02-09 | REGULAMENTO (CE) N. o 1290/97 e mais 11 atos |
 | 2005-05-05 | REGULAMENTO (CE) N. o 647/2005 |
 | 2006-02-28 | REGULAMENTO (CE) N. o 207/2006 |
+| 2006-04-28 | REGULAMENTO (CE) N. o 629/2006 |

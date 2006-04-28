@@ -1,4 +1,4 @@
-###### Artigo 95.º ([^3^](http://publications.europa.eu/resource/cellar/70e09afa-10fc-400d-8b04-e2786e1c8ec5.0010.03/DOC_1#E0003)) — Reembolso das prestações em espécie do seguro de doença maternidade concedidas aos titulares de pensões ou de rendas e aos membros da sua família que não residam num Estado-membro nos termos de cuja legislação beneficiam de uma pensão ou de uma renda e tenham direito às prestações
+###### Artigo 95.º ([^3^](http://publications.europa.eu/resource/cellar/ad5197a3-8bef-43ee-a7cc-925c0c7c937d.0016.03/DOC_1#E0003)) — Reembolso das prestações em espécie do seguro de doença maternidade concedidas aos titulares de pensões ou de rendas e aos membros da sua família que não residam num Estado-membro nos termos de cuja legislação beneficiam de uma pensão ou de uma renda e tenham direito às prestações
 
 1. O montante das prestações em espécie concedidas nos termos do n.º 1 do artigo 28.º e do artigo 28.ºA do Regulamento é reembolsado pelas instituições competentes às instituições que concederam as referidas prestações, com base num montante fixo tão próximo, quanto possível, das despesas efectivas.
 
