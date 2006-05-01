@@ -1,4 +1,4 @@
-## ANEXO V — INSTRUMENTOS INTERNACIONAIS REFERIDAS NO N.o 4 DO ARTIGO 4.o
+### INSTRUMENTOS INTERNACIONAIS REFERIDAS NO N.º 4 DO ARTIGO 4.º
 
 a) Convenção de Paris, de 29 de Julho de 1960, sobre a Responsabilidade Civil no domínio da Energia Nuclear, e Convenção Complementar de Bruxelas, de 31 de Janeiro de 1963;
 

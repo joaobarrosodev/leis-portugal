@@ -1,30 +1,24 @@
-**Directiva 2004/35/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa à responsabilidade ambiental em termos de prevenção e reparação de danos ambientais** *Jornal Oficial nº L 143 de 30/04/2004 p. 0056 - 0075*
-
-Directiva 2004/35/CE do Parlamento Europeu e do Conselho
-
 de 21 de Abril de 2004
 
 relativa à responsabilidade ambiental em termos de prevenção e reparação de danos ambientais
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.o 1 do artigo 175.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 1 do artigo 175.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado(3), em função do projecto comum aprovado pelo Comité de Conciliação em 10 de Março de 2004,
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0003)), em função do projecto comum aprovado pelo Comité de Conciliação em 10 de Março de 2004,
 
 (1) Existem hoje na Comunidade muitos sítios contaminados que suscitam riscos significativos para a saúde, e a perda da biodiversidade acelerou-se acentuadamente durante as últimas décadas. A falta de acção poderá resultar no acréscimo da contaminação e da perda da biodiversidade no futuro. Prevenir e reparar, tanto quanto possível, os danos ambientais contribui para concretizar os objectivos e princípios da política de ambiente da Comunidade, previstos no Tratado. A decisão relativa à reparação dos danos ambientais deve ter em conta as condições locais.
 
 (2) A prevenção e a reparação de danos ambientais devem ser efectuadas mediante a aplicação do princípio do poluidor-pagador, previsto no Tratado e em consonância com o princípio do desenvolvimento sustentável. O princípio fundamental da presente directiva deve portanto ser o da responsabilização financeira do operador cuja actividade tenha causado danos ambientais ou a ameaça iminente de tais danos, a fim de induzir os operadores a tomarem medidas e a desenvolverem práticas por forma a reduzir os riscos de danos ambientais.
 
-(3) Atendendo a que o objectivo da presente directiva, nomeadamente, estabelecer um quadro comum de prevenção e reparação de danos ambientais a custos razoáveis para a sociedade, não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão da presente directiva e às suas implicações para outra legislação comunitária -, designadamente a Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens(4), a Directiva 92/43/CEE do Conselho, de 21 de Maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens(5), e a Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água(6) -, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
+(3) Atendendo a que o objectivo da presente directiva, nomeadamente, estabelecer um quadro comum de prevenção e reparação de danos ambientais a custos razoáveis para a sociedade, não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão da presente directiva e às suas implicações para outra legislação comunitária -, designadamente a Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens ([^4^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0004)), a Directiva 92/43/CEE do Conselho, de 21 de Maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens ([^5^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0005)), e a Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^6^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0006)) —, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
 
 (4) Os danos ambientais incluem igualmente os danos causados pela poluição atmosférica, na medida em que causem danos à água, ao solo, às espécies ou aos habitats naturais protegidos.
 
@@ -38,7 +32,7 @@ Considerando o seguinte:
 
 (9) Em relação aos danos causados às espécies e habitats naturais protegidos, a presente directiva deve também aplicar-se a quaisquer actividades ocupacionais distintas das já directa ou indirectamente identificadas por referência à legislação comunitária como suscitando um risco potencial ou real para a saúde humana ou o ambiente. Nesses casos, o operador só será responsável nos termos da presente directiva, se houver culpa ou negligência da sua parte.
 
-(10) Devem ser expressamente tidos em conta o Tratado Euratom, as convenções internacionais aplicáveis e a legislação comunitária que regulem de forma mais abrangente e rigorosa o exercício de quaisquer actividades incluídas no âmbito da presente directiva. A presente directiva, que não prevê regras adicionais de conflitos de leis ao precisar os poderes das autoridades competentes, não prejudica as normas relativas à jurisdição internacional dos tribunais, previstas, nomeadamente, no Regulamento (CE) n.o 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial(7). A presente directiva não se deverá aplicar a actividades cujo principal objectivo seja a defesa nacional ou a segurança internacional.
+(10) Devem ser expressamente tidos em conta o Tratado Euratom, as convenções internacionais aplicáveis e a legislação comunitária que regulem de forma mais abrangente e rigorosa o exercício de quaisquer actividades incluídas no âmbito da presente directiva. A presente directiva, que não prevê regras adicionais de conflitos de leis ao precisar os poderes das autoridades competentes, não prejudica as normas relativas à jurisdição internacional dos tribunais, previstas, nomeadamente, no Regulamento (CE) n.º 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial ([^7^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0007)). A presente directiva não se deverá aplicar a actividades cujo principal objectivo seja a defesa nacional ou a segurança internacional.
 
 (11) A presente directiva tem por objectivo prevenir e reparar os danos ambientais e não afecta os direitos de compensação por danos tradicionais concedidos ao abrigo de qualquer acordo internacional relevante que regulamente a responsabilidade civil.
 
@@ -54,7 +48,7 @@ Considerando o seguinte:
 
 (17) Deve ser devidamente prevista a eventualidade da ocorrência de diversas situações de danos ambientais sem que a autoridade competente possa assegurar a tomada simultânea das medidas de reparação necessárias. Nesse caso, a autoridade competente deve poder decidir que danos ambientais serão reparados prioritariamente.
 
-(18) Segundo o princípio do "poluidor-pagador", o operador que cause danos ambientais ou crie a ameaça iminente desses danos deve, em princípio, custear as medidas de prevenção ou reparação necessárias. Se a autoridade competente actuar, por si própria ou por intermédio de terceiros, em lugar do operador, deve assegurar que o custo em causa seja cobrado ao operador. Também se justifica que os operadores custeiem a avaliação dos danos ambientais ou, consoante o caso, da avaliação da sua ameaça iminente.
+(18) Segundo o princípio do «poluidor-pagador», o operador que cause danos ambientais ou crie a ameaça iminente desses danos deve, em princípio, custear as medidas de prevenção ou reparação necessárias. Se a autoridade competente actuar, por si própria ou por intermédio de terceiros, em lugar do operador, deve assegurar que o custo em causa seja cobrado ao operador. Também se justifica que os operadores custeiem a avaliação dos danos ambientais ou, consoante o caso, da avaliação da sua ameaça iminente.
 
 (19) Os Estados-Membros podem prever a determinação forfetária dos custos administrativos, jurídicos, de execução e outros custos gerais a cobrar.
 

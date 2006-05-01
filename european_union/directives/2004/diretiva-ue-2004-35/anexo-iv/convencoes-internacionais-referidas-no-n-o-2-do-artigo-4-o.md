@@ -1,4 +1,4 @@
-## ANEXO IV — CONVENÇÕES INTERNACIONAIS REFERIDAS NO N.o 2 DO ARTIGO 4.o
+### CONVENÇÕES INTERNACIONAIS REFERIDAS NO N.º 2 DO ARTIGO 4.º
 
 a) Convenção Internacional de 27 de Novembro de 1992 sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos;
 
