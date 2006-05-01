@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-10-09 | Regulamento (CE) nº 2135/98 do Conselho de 24 de Setembro de 1998 |
+| 2006-05-01 | REGULAMENTO (CE) N. o 1360/2002 e mais 1 ato |
