@@ -1,81 +1,85 @@
 #### PARTE C
 
-AC — Ilha da Ascensão
+AC Ilha da Ascensão
 
-AE — Emirados Árabes Unidos
+AE Emirados Árabes Unidos
 
-AG — Antígua e Barbuda
+AG Antígua e Barbuda
 
-AN — Antilhas Holandesas
+AN Antilhas Holandesas
 
-AR — Argentina
+AR Argentina
 
-AU — Austrália
+AU Austrália
 
-AW — Aruba
+AW Aruba
 
-BB — Barbados
+BA Bósnia-Herzegovina
 
-BH — Barém
+BB Barbados
 
-BL — Bielorrússia
+BG Bulgária
 
-BM — Bermudas
+BH Barém
 
-CA — Canadá
+BM Bermudas
 
-CL — Chile
+BY Bielorrússia
 
-FJ — Fiji
+CA Canadá
 
-FK — Ilhas Falkland
+CL Chile
 
-HK — Hong Kong
+FJ Fiji
 
-HR — Croácia
+FK Ilhas Falkland
 
-JM — Jamaica
+HK Hong Kong
 
-JP — Japão
+HR Croácia
 
-KN — Saint Kitts e Nevis
+JM Jamaica
 
-KY — Ilhas Caimão
+JP Japão
 
-MS — Monserrate
+KN Saint Kitts e Nevis
 
-MU — Maurícia
+KY Ilhas Caimão
 
-MX — México
+MS Monserrate
 
-NC — Nova Caledónia
+MU Maurícia
 
-NZ — Nova Zelândia
+MX México
 
-PF — Polinésia Francesa
+NC Nova Caledónia
 
-PM — São Pedro e Miquelon
+NZ Nova Zelândia
 
-RO — Roménia
+PF Polinésia Francesa
 
-RU — Federação da Rússia
+PM São Pedro e Miquelon
 
-SG — Singapura
+RO Roménia
 
-SH — Santa Helena
+RU Federação da Rússia
 
-TT — Trindade e Tobago
+SG Singapura
 
-TW — Taiwan
+SH Santa Helena
 
-US — Estados Unidos da América (incluindo GU — Guam)
+TT Trindade e Tobago
 
-VC — São Vicente e Granadinas
+TW Taiwan
 
-VU — Vanuatu
+US Estados Unidos da América (incluindo GU — Guam)
 
-WF — Wallis e Futuna
+VC São Vicente e Granadinas
 
-YT — Mayotte
+VU Vanuatu
+
+WF Wallis e Futuna
+
+YT Mayotte
 
 ---
