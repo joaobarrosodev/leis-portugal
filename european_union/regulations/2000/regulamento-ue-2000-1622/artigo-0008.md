@@ -22,4 +22,4 @@ O emprego de ácido tartárico, cuja utilização, para efeitos de desacidifica�
 
 — Moselle luxembourgeoise.
 
-O ácido tartárico cujo emprego é previsto nas alíneas l) e m) do ponto 1 e nas alíneas k) e l) do ponto 3 do anexo IV do Regulamento (CE) n.º 1493/1999, igualmente designado por ácido L-tartárico, deve ser de origem agrícola, podendo ser extraído, nomeadamente, de produtos vitivinícolas. Deve satisfazer igualmente os critérios de pureza estabelecidos pela Directiva 96/77/CE da Comissão ([^22^](http://publications.europa.eu/resource/cellar/edfac7b4-01c6-4a88-b266-da31dbf3c143.0016.04/DOC_1#E0022)).
+O ácido tartárico cujo emprego é previsto nas alíneas l) e m) do ponto 1 e nas alíneas k) e l) do ponto 3 do anexo IV do Regulamento (CE) n.º 1493/1999, igualmente designado por ácido L-tartárico, deve ser de origem agrícola, podendo ser extraído, nomeadamente, de produtos vitivinícolas. Deve satisfazer igualmente os critérios de pureza estabelecidos pela Directiva 96/77/CE da Comissão ([^22^](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E0022)).

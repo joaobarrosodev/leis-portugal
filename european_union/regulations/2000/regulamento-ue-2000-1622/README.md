@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-05-01 | REGULAMENTO (CE) N. o 2451/2000 e mais 7 atos |
 | 2004-08-01 | REGULAMENTO (CE) N. o 1427/2004 e mais 1 ato |
 | 2005-07-27 | REGULAMENTO (CE) N. o 1163/2005 |
+| 2006-05-05 | REGULAMENTO (CE) N. o 643/2006 |
