@@ -2,4 +2,4 @@
 
 — Konkurzné konanie
 
-— Vyrovnanie
+— Reštrukturalizačné konanie

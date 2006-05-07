@@ -1,9 +1,9 @@
 #### FRANCE
 
-— Représentant des créanciers
+— Mandataire judiciaire
 
-— Mandataire liquidateur
+— Liquidateur
 
 — Administrateur judiciaire
 
-— Commissaire à l’exécution de plan
+— Commissaire à l'exécution du plan

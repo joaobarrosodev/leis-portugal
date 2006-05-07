@@ -1,5 +1,5 @@
 #### MAGYARORSZÁG
 
-— Csődeljárás
+— Vagyonfelügyelő
 
-— Felszámolási eljárás
+— Felszámoló

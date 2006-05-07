@@ -2,6 +2,6 @@
 
 — Het faillissement
 
-— De surséance van betaling
+— De surseance van betaling
 
 — De schuldsaneringsregeling natuurlijke personen

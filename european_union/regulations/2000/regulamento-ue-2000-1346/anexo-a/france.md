@@ -1,5 +1,7 @@
 #### FRANCE
 
-— Liquidation judiciaire
+— Sauvegarde
 
-— Redressement judiciaire avec nomination d’un administrateur
+— Redressement judiciaire
+
+— Liquidation judiciaire

@@ -6,10 +6,10 @@
 
 — Os processos especiais de recuperação de empresa, ou seja:
 
-— À concordata
+A concordata
 
-— A reconstituição empresarial
+A reconstituição empresarial
 
-— A reestruturação financeira
+A reestruturação financeira
 
-— A gestão controlada
+A gestão controlada

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-06-30 | Regulamento (CE) n.o 1346/2000 do Conselho, de 29 de Maio de 2000 |
 | 2005-04-21 | REGULAMENTO (CE) N. o 603/2005 e mais 1 ato |
+| 2006-05-07 | REGULAMENTO (CE) N. o 694/2006 |

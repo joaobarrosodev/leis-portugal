@@ -1,5 +1,3 @@
 #### SLOVENSKO
 
-–– Konkurzné konanie
-
-–– Vyrovnanie
+— Konkurzné konanie
