@@ -8,7 +8,9 @@ Manda o Governo, pelos Ministros da Agricultura, Pescas e Florestas e do Ambient
 
 1.º Pela presente portaria é criada a zona de caça municipal de Ferradosa (processo n.º 3347-DGRF) pelo período de seis anos e transferida a sua gestão para a Junta de Freguesia de Ferradosa, com o número de pessoa colectiva 680004149 e sede em Ferradosa, 5350 Alfândega da Fé.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Ferradosa, município de Alfândega da Fé, com a área de 1937 ha, e na freguesia de Felgar, município de Torre de Moncorvo, com a área de 334 ha, perfazendo a área total de 2271 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Ferradosa e Cerejais, município de Alfândega da Fé, com a área de 1937 ha e na freguesia de Felgar, município de Torre de Moncorvo, com a área de 334 ha, perfazendo a área total de 2271 ha.
+
+> Alterado pelo/a [Portaria n.º 423/2006](https://diariodarepublica.pt/dr/detalhe/portaria/423-2006-659947), publicado em 2006-05-02.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
