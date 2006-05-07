@@ -6,20 +6,6 @@ Curso de Engenharia da Produção
 
 1.º ciclo - Grau de bacharel
 
-QUADRO N.º 1
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2006/05/084b00/31783181.pdf)
 
-1.º ano
-
-[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)
-
-QUADRO N.º 2
-
-2.º ano
-
-[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)
-
-QUADRO N.º 3
-
-3.º ano
-
-[[[[[[[[[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)](https://files.diariodarepublica.pt/1s/2002/06/144b00/49624965.pdf)
+> Alterado pelo/a [Portaria n.º 428/2006](https://diariodarepublica.pt/dr/detalhe/portaria/428-2006-659944), publicado em 2006-05-02.
