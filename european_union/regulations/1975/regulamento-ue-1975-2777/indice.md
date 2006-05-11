@@ -52,18 +52,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0001)) Este acto não existe na língua portuguesa.
+> ([^1^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0001)) Este acto não existe na língua portuguesa.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0002)) JO nº C 60 de 13. 3. 1975, p. 41.
+> ([^2^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0002)) JO nº C 60 de 13. 3. 1975, p. 41.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0003)) JO nº L 94 de 28. 4. 1970, p. 13.
+> ([^3^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0003)) JO nº L 94 de 28. 4. 1970, p. 13.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0004)) JO nº L 167 de 25. 7. 1972, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0004)) JO nº L 167 de 25. 7. 1972, p. 5.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45)..
+> ([^5^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45)..
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0006)) JO nº L 281 de 1. 11. 1975, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0006)) JO nº L 281 de 1. 11. 1975, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0007)) JO nº 117 de 19. 6. 1967, p. 2301/67.
+> ([^7^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0007)) JO nº 117 de 19. 6. 1967, p. 2301/67.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#src.E0008)) JO nº L 2 de 1. 1. 1973, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#src.E0008)) JO nº L 2 de 1. 1. 1973, p. 1.

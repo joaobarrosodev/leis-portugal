@@ -1,8 +1,16 @@
 ###### Artigo 14.º
 
-1. A fim de ter em conta as limitações à livre circulação que possam resultar da aplicação de medidas destinadas a combater a propagação de doenças dos animais, podem ser tomadas medidas excepcionais de apoio do mercado afectado por essas limitações, nos termos do artigo 17.º. Essas medidas são tomadas a pedido do Estado-Membro ou dos Estados-Membros em causa. Só podem ser tomadas se o Estado-Membro ou os Estados-Membros em causa tiverem adoptado medidas veterinárias e sanitárias para pôr rapidamente termo às epizootias e na medida e pelo período estritamente necessários ao apoio desse mercado.
+1. Podem ser tomadas medidas excepcionais de apoio do mercado afectado, nos termos do n.º 2 do artigo 17.º, a fim de ter em conta:
 
-2. A Comunidade participa no financiamento das medidas excepcionais referidas no n.º 1, tomadas em relação directa com as medidas veterinárias e sanitárias, até ao limite de 50 % das despesas suportadas pelos Estados-Membros.
+a) Limitações à livre circulação que possam resultar da aplicação de medidas destinadas a combater a propagação de doenças dos animais; ou
+
+b) Graves perturbações do mercado directamente relacionadas com uma perda de confiança dos consumidores devida à existência de riscos para a saúde pública ou animal.
+
+Essas medidas serão tomadas a pedido do ou dos Estados-Membros interessados.
+
+Em caso de limitações à livre circulação a que se refere a alínea a), só podem ser tomadas medidas excepcionais se o ou os Estados-Membros em causa tiverem adoptado medidas veterinárias e sanitárias conformes com a legislação comunitária, a fim de pôr rapidamente termo às epizootias e na medida e pelo período estritamente necessários para apoiar esse mercado.
+
+2. Quanto às medidas excepcionais a que se refere a alínea a) do n.º 1 que se relacionem directamente com medidas de saúde e veterinárias, e quanto às medidas excepcionais a que se refere a alínea b) do n.º 1, a Comunidade prestará um financiamento parcial equivalente a 50 % da despesa incorrida pelos Estados-Membros.
 
 3. Os Estados-Membros devem assegurar que, caso os produtores contribuam para as despesas suportadas pelos Estados-Membros, tal facto não provoque distorções de concorrência entre produtores de diferentes Estados-Membros.
 

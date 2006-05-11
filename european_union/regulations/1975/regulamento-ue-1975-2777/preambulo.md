@@ -8,7 +8,7 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#E0002)),
+Tendo em conta o parecer do parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#E0002)),
 
 Considerando que as disposições fundamentais relativas à organização de mercado no sector da carne de aves foram modificadas em várias ocasiões desde a sua adopção; que estes textos, devido ao seu número, à sua complexidade e à sua dispersão por diferentes Jornais Oficiais, são difíceis de utilizar e carecem, por consequinte, da clareza necessária que deve apresentar qualquer regulamentação; que convém, nestas condições, proceder à sua codificação;
 
@@ -36,6 +36,6 @@ Considerando que a realização de um mercado único seria comprometida pela con
 
 Considerando que a organização comum de mercado no sector da carne de aves deve ter em conta, paralelamente e de maneira apropriada, os objetivos previstos nos artigos 39º e 110º do Tratado;
 
-Considerando que as despesas suportadas pelos Estados-membros em consequência das obrigações resulatantes da aplicação do presente regulamento, devem ser suportadas pela Comunidade, de acordo com os artigos 2º e 3º do Regulamento (CEE) nº 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^3^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#E0003)), alterado pelo Regulamento (CEE) nº 1566/72 ([^4^](http://publications.europa.eu/resource/cellar/7398481a-d6d5-44e3-9811-a4cebbe51d3b.0016.03/DOC_1#E0004)),
+Considerando que as despesas suportadas pelos Estados-membros em consequência das obrigações resulatantes da aplicação do presente regulamento, devem ser suportadas pela Comunidade, de acordo com os artigos 2º e 3º do Regulamento (CEE) nº 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^3^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#E0003)), alterado pelo Regulamento (CEE) nº 1566/72 ([^4^](http://publications.europa.eu/resource/cellar/2a33794c-38ac-48bd-b56d-92f7d487aae3.0017.03/DOC_1#E0004)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
