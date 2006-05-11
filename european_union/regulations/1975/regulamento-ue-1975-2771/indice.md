@@ -52,16 +52,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0001)) JO n.º C 60 de 13. 3. 1975, p. 41.
+> ([^1^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0001)) JO n.º C 60 de 13. 3. 1975, p. 41.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0002)) JO n.º L 94 de 28. 4. 1970, p. 13.
+> ([^2^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0002)) JO n.º L 94 de 28. 4. 1970, p. 13.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0003)) JO n.º L 167 de 25. 7. 1972, p. 5.
+> ([^3^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0003)) JO n.º L 167 de 25. 7. 1972, p. 5.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45)..
+> ([^4^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45)..
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0005)) JO n.º L 281 de 1. 11. 1975, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0005)) JO n.º L 281 de 1. 11. 1975, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0006)) JO n.º L 117 de 19. 6. 1967, p. 2293/67.
+> ([^6^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0006)) JO n.º L 117 de 19. 6. 1967, p. 2293/67.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#src.E0007)) JO n.º L 2 de 1. 1. 1973, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#src.E0007)) JO n.º L 2 de 1. 1. 1973, p. 1.

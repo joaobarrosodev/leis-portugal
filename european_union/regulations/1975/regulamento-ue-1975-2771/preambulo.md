@@ -8,7 +8,7 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia, e, nomea
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#E0001)),
 
 Considerando que as disposições fundamentais respeitantes à organização comum de mercado no sector dos ovos foram modificadas em várias ocasiões após a sua adopção; que estes textos são difícies de utilizar devido ao seu número, à sua complexidade e à sua dispersão pelos diferentes jornais oficiais, e carecem por conseguinte da clareza necessária que deve apresentar toda a regulamentação; que, nestas condições, convém proceder à sua codificação;
 
@@ -36,6 +36,6 @@ Considerando que a realização de um mercado único seria comprometida pela con
 
 Considerando que a organização comum de mercado no sector dos ovos deve ter em conta, paralelamente e de maneira apropriada, os objectivos previstos nos artigos 39.º e 110.º do Tratado;
 
-Considerando que as despesas feitas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento incumbem à Comunidade, em conformidade com os artigos 2.º e 3.º do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^2^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#E0002)), alterado pelo Regulamento (CEE) n.º 1566/72 ([^3^](http://publications.europa.eu/resource/cellar/d88af7ec-e8c4-4355-9d8d-ee66a9263f41.0016.03/DOC_1#E0003)),
+Considerando que as despesas feitas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento incumbem à Comunidade, em conformidade com os artigos 2.º e 3.º do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^2^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#E0002)), alterado pelo Regulamento (CEE) n.º 1566/72 ([^3^](http://publications.europa.eu/resource/cellar/8748aeb5-cb1f-4ac0-9022-a26d83318571.0017.03/DOC_1#E0003)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
