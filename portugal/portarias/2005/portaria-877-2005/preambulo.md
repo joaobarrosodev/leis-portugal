@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Ourique:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a Silvino Fernando Raposo Soares, com o número de identificação fiscal 182332004, a zona de caça turística do Monte do Algaremo (processo n.º 4061-DGRF), com sede na Rua do Frei Amador Arrais, bloco B, 2, rés-do-chão, 7670 Ourique, englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Panoias, município de Ourique, com a área de 563 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renováveis automaticamente por um período igual, a Sílvio Fernando Raposo Soares, com o número de identificação fiscal 182332004, a zona de caça turística do Monte do Algaremo (processo n.º 4061-DGRF), com sede na Rua do Frei Amador Arrais, bloco B, 2, rés-do-chão, 7670 Ourique, englobando os prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Panoias, município de Ourique, com a área de 563 ha.
+
+> Alterado pelo/a [Portaria n.º 444/2006](https://diariodarepublica.pt/dr/detalhe/portaria/444-2006-632188), publicado em 2006-05-12.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
