@@ -1,0 +1,7 @@
+###### Artigo 5.º — Critérios de habilitação e formação das equipas de inspecção e dos respectivos líderes
+
+1. A Agência estabelecerá programas de formação com vista à qualificação apropriada do seu pessoal, na sua qualidade de eventuais funcionários autorizados pela Agência, bem como do pessoal autorizado dos Estados-Membros para a participação em inspecções das autoridades nacionais da aviação e, quando necessário, em inspecções de empresas ou conjuntos de empresas.
+
+2. A Agência definirá critérios de habilitação do seu pessoal e do pessoal dos Estados-Membros que participa nas equipas de inspecção. Esses critérios de qualificação incluirão o conhecimento e experiência de técnicas de auditoria, bem como o conhecimento teórico e a experiência prática nas questões técnicas relevantes abrangidas pelo Regulamento (CE) n.º 1592/2002 e pelas respectivas normas de execução.
+
+3. Os líderes das equipas terão uma experiência profissional significativa nos domínios abrangidos pelo Regulamento (CE) n.º 1592/2002 e respectivas normas de execução, bem como pelo menos 5 anos de experiência na qualidade de inspectores e/ou de auditores no domínio da normalização. Tanto os líderes como os restantes membros das equipas serão formados em relação às exigências e aos procedimentos de normalização aplicáveis. Os membros das equipas devem dispor de uma experiência prática de pelo menos 5 anos no domínio relevante abrangido pela inspecção e estar familiarizados com o conceito da investigação da qualidade do sistema.

@@ -1,0 +1,5 @@
+###### Artigo 10.º — Fase de elaboração de relatórios
+
+Durante a fase de elaboração de relatórios, a Agência redigirá um relatório final de inspecção que incluirá pormenores da realização da inspecção e que tratará, em particular, qualquer constatação concreta da inspecção, como se descreve no artigo 13.º. Esse relatório incluirá igualmente os comentários eventualmente apresentados pela autoridade nacional da aviação inspeccionada. O relatório final da inspecção será enviado à autoridade nacional da aviação inspeccionada, à Comissão e ao Estado-Membro em questão. A Comissão poderá posteriormente transmitir esse relatório a todas as autoridades nacionais da aviação.
+
+Nos casos em que um relatório preliminar de inspecção exija a adopção de medidas correctivas imediatas, como previsto no n.º 1, alínea d), do artigo 9.º, e em que essa exigência não tenha merecido uma resposta satisfatória por parte da autoridade nacional da aviação em causa, o relatório final da inspecção incluirá uma referência a esse facto.
