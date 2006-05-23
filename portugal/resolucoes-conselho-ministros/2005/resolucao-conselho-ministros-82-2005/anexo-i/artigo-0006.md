@@ -1,9 +1,9 @@
-###### Artigo 6.º — Deliberações
+###### Artigo 6.º — Súmula da reunião do Conselho de Ministros
 
-1 - O Conselho de Ministros delibera validamente desde que esteja presente a maioria dos seus membros com direito a voto.
+1 - De cada reunião do Conselho de Ministros é elaborada, pelo Secretário de Estado da Presidência do Conselho de Ministros, uma súmula da qual consta a indicação sobre o resultado da apreciação das questões a ele submetidas e, em especial, das deliberações tomadas.
 
-2 - As deliberações do Conselho de Ministros são tomadas por votação ou por consenso.
+2 - De cada súmula existem três exemplares autenticados, sendo um conservado no Gabinete do Primeiro-Ministro, outro no Gabinete do Ministro da Presidência e outro no Gabinete do Secretário de Estado da Presidência do Conselho de Ministros.
 
-3 - Dispõem de direito a voto o Primeiro-Ministro, os ministros e os secretários de Estado que estejam nas condições previstas nos n.os 2 e 3 do artigo 2.º, tendo o Primeiro-Ministro voto de qualidade.
+3 - O acesso à súmula a que se referem os números anteriores é facultado a qualquer membro do Conselho de Ministros que o solicite.
 
-4 - Os projectos submetidos a Conselho de Ministros são objecto de deliberação de aprovação, de aprovação na generalidade, de rejeição, de adiamento para apreciação posterior ou de remessa para discussão em reunião de secretários de Estado, podendo também ser retirados pelos respectivos proponentes.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

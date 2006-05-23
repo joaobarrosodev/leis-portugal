@@ -1,11 +1,11 @@
-###### Artigo 8.º — Alterações, revogações, aditamentos e suspensões
+###### Artigo 8.º — Remissões
 
-1 - As alterações, revogações, aditamentos e suspensões devem ser expressos, discriminando as disposições alteradas, revogadas, aditadas ou suspensas e respeitando a hierarquia das normas.
+1 - As remissões para artigos e números do mesmo ou de outros diplomas devem ser usadas apenas quando indispensáveis, indicando primeiro as alíneas e depois os números dos artigos em causa.
 
-2 - Não deve utilizar-se o mesmo artigo para proceder à alteração de mais de um diploma.
+2 - Sem prejuízo das remissões para artigos constantes de códigos, nas remissões para artigos que fazem parte de outros actos devem indicar-se os elementos caracterizadores do acto normativo em causa, designadamente a sua forma, número, data, título e alterações sofridas.
 
-3 - Quando se proceda à alteração ou aditamento de vários diplomas, a ordem dos artigos de alteração inicia-se pelo acto que a motiva, seguindo-se os restantes pela ordem hierárquica e, dentro desta, cronológica, dando precedência aos mais antigos.
+3 - Não devem ser utilizadas remissões para normas que, por sua vez, remetem para outras normas.
 
-4 - Deve ser prevista a introdução das alterações no local próprio do diploma que se pretende alterar ou aditar, transcrevendo a sistematização de todo o artigo e assinalando as partes não modificadas, incluindo epígrafes, quando existam.
+4 - Devem evitar-se remissões para artigos que ainda não tenham sido mencionados no acto normativo.
 
-5 - A caducidade de disposições normativas pode ser declarada aquando de revisões dos diplomas em que estejam inseridas.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

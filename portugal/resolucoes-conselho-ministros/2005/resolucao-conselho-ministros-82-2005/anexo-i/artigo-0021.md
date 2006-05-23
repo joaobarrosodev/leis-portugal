@@ -1,3 +1,5 @@
-###### Artigo 21.º — Envio de projectos
+###### Artigo 21.º — Parecer do Ministro de Estado e dos Negócios Estrangeiros
 
-Os originais dos projectos de proposta de lei, de proposta de resolução, de decreto-lei, de decreto regulamentar, de decreto ou de resolução, bem como qualquer outra matéria a submeter à apreciação do Conselho de Ministros, são remetidos ao Gabinete do Secretário de Estado da Presidência do Conselho de Ministros pelo gabinete do ministro proponente, o qual deve também remeter o mesmo texto pelo correio electrónico da rede informática do Governo.
+Carecem de parecer do Ministro de Estado e dos Negócios Estrangeiros os projectos de actos normativos que visem a transposição para a ordem jurídica nacional de actos normativos da União Europeia, designadamente directivas comunitárias ou decisões-quadro, ou que se mostrem necessários a assegurar o cumprimento das obrigações decorrentes dos tratados institutivos da Comunidade Europeia e da União Europeia.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

@@ -1,13 +1,7 @@
-###### Artigo 16.º — Abreviaturas
+###### Artigo 16.º — Menções formulárias
 
-1 - Só podem ser utilizadas abreviaturas com prévia descodificação da mesma no próprio acto normativo do Governo, através de uma menção inicial por extenso, seguida da abreviatura entre parênteses.
+1 - As menções formulárias iniciais apresentam-se após o preâmbulo ou exposição de motivos, devendo incluir a indicação das disposições constitucionais e legais ao abrigo das quais o acto é aprovado, nos termos da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de Novembro.
 
-2 - Havendo descodificação, deve, por regra, ser utilizada a abreviatura ao longo do texto do diploma.
+2 - As menções formulárias finais apresentam-se no final do texto do acto, nos termos da [Lei n.º 74/98](https://diariodarepublica.pt/dr/detalhe/lei/74-1998-234316), de 11 de Novembro.
 
-3 - Podem ser utilizadas abreviaturas sem prévia descodificação no próprio acto normativo do Governo ou proposta de lei nos seguintes casos:
-
-a) Designações cerimoniais ou protocolares de titulares de cargos públicos e designações académicas ou profissionais;
-
-b) Abreviaturas que remetam para um número de um artigo;
-
-c) Abreviaturas de uso corrente.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

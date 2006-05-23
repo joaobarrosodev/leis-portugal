@@ -1,15 +1,5 @@
-###### Artigo 28.º — Agenda
+###### Artigo 28.º — Envio de projectos
 
-1 - A organização da agenda da reunião de secretários de Estado cabe ao Ministro da Presidência, sendo coadjuvado nessa função pelo Secretário de Estado da Presidência do Conselho de Ministros.
+Os projectos de proposta de lei, de proposta de resolução, de decreto-lei, de decreto regulamentar, de decreto ou de resolução, bem como qualquer outra matéria a submeter à apreciação do Conselho de Ministros, são remetidos ao Gabinete do Secretário de Estado da Presidência do Conselho de Ministros pelo gabinete do ministro proponente, através do sistema de gestão documental da rede informática do Governo.
 
-2 - A agenda da reunião de secretários de Estado é remetida pelo Gabinete do Secretário de Estado da Presidência do Conselho de Ministros até à sexta-feira anterior à reunião aos gabinetes de todos os ministros e secretários de Estado que nela participam.
-
-3 - A agenda da reunião de secretários de Estado comporta quatro partes:
-
-a) A primeira, relativa à troca de informações sobre assuntos sectoriais;
-
-b) A segunda, relativa à apreciação de projectos postos em circulação que lhe sejam submetidos pela primeira vez;
-
-c) A terceira, relativa à apreciação de projectos transitados de anteriores reuniões e de projectos remetidos pelo Conselho de Ministros;
-
-d) A quarta, relativa à apreciação das iniciativas referidas na alínea c) do n.º 1 e no n.º 2 do artigo 27.º
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

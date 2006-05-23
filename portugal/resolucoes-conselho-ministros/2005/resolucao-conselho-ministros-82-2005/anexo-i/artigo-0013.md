@@ -1,5 +1,9 @@
-###### Artigo 13.º — Transposição de directivas comunitárias
+###### Artigo 13.º — Confidencialidade
 
-1 - O Gabinete do Ministro de Estado e dos Negócios Estrangeiros informa os gabinetes dos ministros e o Gabinete do Secretário de Estado da Presidência do Conselho de Ministros, com a regularidade e antecedência razoáveis, dos prazos de transposição de directivas comunitárias para a ordem jurídica nacional.
+1 - Salvo para efeitos de negociação ou audição a efectuar nos termos da lei ou do presente Regimento, é vedada a divulgação de quaisquer projectos submetidos ou a submeter à apreciação do Conselho de Ministros e da Reunião de Secretários de Estado.
 
-2 - Os gabinetes dos ministros informam o Gabinete do Ministro de Estado e dos Negócios Estrangeiros e o Gabinete do Secretário de Estado da Presidência do Conselho de Ministros das iniciativas legislativas em preparação que visem a transposição de directivas comunitárias.
+2 - Sem prejuízo do disposto nos artigos 6.º e 12.º, as agendas, as apreciações, os debates, as deliberações e as súmulas do Conselho de Ministros e da Reunião de Secretários de Estado são confidenciais.
+
+3 - Os gabinetes dos membros do Governo devem tomar as providências necessárias para obstar a qualquer violação da referida confidencialidade.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

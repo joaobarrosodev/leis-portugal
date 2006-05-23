@@ -1,13 +1,7 @@
-###### Artigo 18.º — Numerais
+###### Artigo 18.º — Expressões em idiomas estrangeiros
 
-1 - Na redacção de numerais em actos normativos do Governo ou propostas de lei, os cardinais e ordinais devem ser escritos por extenso.
+1 - O uso de vocábulos em idioma estrangeiro só é admissível quando não exista termo correspondente na língua portuguesa ou se, na matéria em causa, não estiver consagrada a sua utilização.
 
-2 - O numeral não deve ser escrito por extenso nas seguintes situações:
+2 - Sempre que for necessário escrever uma palavra em idioma estrangeiro deve ser utilizado o itálico.
 
-a) Quando remeta para um artigo ou número de acto normativo, número de identificação ou data;
-
-b) Quando expresse um valor monetário;
-
-c) Na redacção de datas, se indique um dia e ano;
-
-d) Na redacção de percentagens e permilagens.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

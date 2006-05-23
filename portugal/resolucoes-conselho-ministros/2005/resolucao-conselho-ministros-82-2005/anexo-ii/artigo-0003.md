@@ -1,11 +1,13 @@
-###### Artigo 3.º — Sumário
+###### Artigo 3.º — Preâmbulo e exposição de motivos
 
-1 - O sumário a publicar no Diário da República deve conter os elementos necessários e suficientes para dar, de modo sintético e rigoroso, a noção do conteúdo do diploma.
+1 - Os actos normativos do Governo devem conter um preâmbulo, devendo as propostas de lei a apresentar à Assembleia da República ser acompanhadas de uma exposição de motivos.
 
-2 - O sumário deve indicar a legislação alterada, revogada ou suspensa, referindo qual o número de ordem da alteração do diploma relativamente à redacção original.
+2 - O preâmbulo deve ser redigido de modo a dar a conhecer aos destinatários das normas, de forma simples e concisa, as linhas orientadoras do diploma e a sua motivação, formando um corpo único com o respectivo articulado.
 
-3 - Se o novo acto normativo for exclusivamente modificativo, revogatório ou suspensivo de outro, não se deve limitar a indicar o número e a data dos actos afectados, devendo referir os sumários desses actos.
+3 - A exposição de motivos deve ser redigida de forma a fornecer os dados necessários para uma tomada de decisão objectiva e fundamentada pela Assembleia da República.
 
-4 - Os sumários respeitantes a propostas de leis orgânicas, propostas de leis de bases e de leis quadro, de propostas de lei, de actos de transposição de directivas e de decretos-leis aprovados na sequência de autorizações legislativas devem conter menção expressa a essas categorias de actos.
+4 - O preâmbulo ou a exposição de motivos não devem conter exposições doutrinais, nem pronunciar-se sobre matéria omissa no respectivo diploma.
 
-5 - O sumário de um acto do Governo que aprove a vinculação internacional do Estado Português deve incluir a indicação da matéria a que respeita ou a designação da convenção, a data e o local da assinatura, bem como a identificação das partes ou da organização internacional no âmbito da qual foi adoptada.
+5 - Na parte final do preâmbulo ou da exposição de motivos, deve referir-se, quando for caso disso, a realização de consultas a cidadãos eleitores, a negociação e a participação ou audição de entidades, procedendo-se à identificação das entidades envolvidas e do seu carácter obrigatório ou facultativo.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

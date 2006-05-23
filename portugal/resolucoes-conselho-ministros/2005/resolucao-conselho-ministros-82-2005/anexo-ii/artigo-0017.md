@@ -1,7 +1,9 @@
-###### Artigo 17.º — Siglas
+###### Artigo 17.º — Uniformidade de expressões e conceitos
 
-1 - A utilização de siglas em actos normativos do Governo ou propostas de lei deve cingir-se aos casos já consagrados.
+1 - As expressões e conceitos a utilizar no acto normativo devem ser utilizados com o sentido que têm no ordenamento jurídico.
 
-2 - Só podem ser utilizadas siglas com prévia descodificação da mesma no próprio acto normativo do Governo ou proposta de lei através de uma menção inicial por extenso, seguida da sigla entre parênteses, em letra maiúscula.
+2 - O sentido e o alcance das expressões e conceitos devem ser uniformes ao longo de todo o diploma.
 
-3 - Podem ser utilizadas siglas sem prévia descodificação no próprio acto normativo do Governo ou proposta de lei quando as siglas sejam criadas pelo ordenamento jurídico.
+3 - Quanto tal se mostre necessário para a uniformização dos sentidos de expressões ou conceitos essenciais de um acto normativo, podem ser introduzidas normas definitórias nos artigos iniciais do acto.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

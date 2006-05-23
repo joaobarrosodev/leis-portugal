@@ -1,5 +1,9 @@
-###### Artigo 12.º — Início do procedimento legislativo
+###### Artigo 12.º — Súmula da Reunião de Secretários de Estado
 
-1 - Os gabinetes dos ministros informam o Gabinete do Secretário de Estado da Presidência do Conselho de Ministros, em prazo razoável, das iniciativas legislativas em preparação, tendo em vista o início da respectiva tramitação do procedimento legislativo.
+1 - De cada Reunião de Secretários de Estado é elaborada, pelo Secretário de Estado da Presidência do Conselho de Ministros, uma súmula da qual consta a indicação sobre o resultado da apreciação das questões a ele submetidas e, em especial, das deliberações tomadas.
 
-2 - O Ministro da Presidência e o Secretário de Estado da Presidência do Conselho de Ministros podem solicitar o envio de anteprojectos, sempre que a natureza das iniciativas legislativas o justifique.
+2 - De cada súmula existem três exemplares autenticados, sendo um conservado no Gabinete do Primeiro-Ministro, outro no Gabinete do Ministro da Presidência e outro no Gabinete do Secretário de Estado da Presidência do Conselho de Ministros.
+
+3 - O acesso à súmula a que se referem os números anteriores é facultado a qualquer membro do Governo que o solicite.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

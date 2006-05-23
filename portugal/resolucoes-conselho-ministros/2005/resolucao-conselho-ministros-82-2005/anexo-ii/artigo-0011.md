@@ -1,9 +1,11 @@
-###### Artigo 11.º — Clareza do discurso
+###### Artigo 11.º — Republicação
 
-1 - As frases devem ser simples, claras e concisas.
+Deve proceder-se à republicação integral dos diplomas objecto de alteração sempre que:
 
-2 - Deve ser evitada a utilização de redacções excessivamente vagas, apenas se utilizando conceitos indeterminados quando estritamente necessário.
+a) Sejam introduzidas alterações, independentemente da sua natureza ou extensão, a leis orgânicas, leis de bases, leis quadro e à lei relativa à publicação, identificação e formulário de diplomas;
 
-3 - As regras devem ser enunciadas na voz activa e de forma afirmativa, evitando-se a dupla negativa.
+b) Se somem alterações que afectem substancialmente o preceituado de um acto legislativo em vigor, atenta a sua versão originária ou a última versão republicada;
 
-4 - As palavras devem ser utilizadas no seu sentido corrente, sem prejuízo da utilização de terminologia técnica, quando tal se mostre indispensável ou aconselhável.
+c) Se registem alterações que modifiquem substancialmente o pensamento legislativo das leis em vigor.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

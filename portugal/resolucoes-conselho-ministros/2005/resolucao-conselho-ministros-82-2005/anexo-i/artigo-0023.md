@@ -1,9 +1,9 @@
-###### Artigo 23.º — Devolução e circulação
+###### Artigo 23.º — Audição das Regiões Autónomas
 
-1 - Compete ao Secretário de Estado da Presidência do Conselho de Ministros a apreciação dos projectos que lhe sejam remetidos, após o que, consoante os casos:
+1 - A audição prévia dos órgãos de governo próprio das Regiões Autónomas compete ao Secretário de Estado da Presidência do Conselho de Ministros.
 
-a) Determina a sua devolução às entidades proponentes, caso não tenham sido respeitados os requisitos previstos por este Regimento, não tenha sido observada a forma adequada ou existam quaisquer inconstitucionalidades, ilegalidades, irregularidades ou deficiências grosseiras ou flagrantes, sempre que tais vícios não possam ser desde logo supridos;
+2 - No que respeita à Região Autónoma dos Açores, o prazo de audição é de 20 ou 15 dias, consoante o órgão que se deva pronunciar seja a Assembleia Legislativa da Região Autónoma ou o Governo Regional, sendo em caso de urgência de 10 dias.
 
-b) Determina a sua circulação pelos gabinetes de todos os membros do Conselho de Ministros.
+3 - No que respeita à Região Autónoma da Madeira, o prazo de audição é de 15 ou 10 dias, consoante o órgão que se deva pronunciar seja a Assembleia Legislativa da Região Autónoma ou o Governo Regional, sendo em caso de urgência de 8 dias.
 
-2 - Com respeito pelo disposto no artigo anterior, a circulação inicia-se às sextas-feiras, mediante a distribuição pelos gabinetes referidos no número anterior de uma lista de circulação, acompanhada das respectivas cópias dos projectos, através da rede informática do Governo.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

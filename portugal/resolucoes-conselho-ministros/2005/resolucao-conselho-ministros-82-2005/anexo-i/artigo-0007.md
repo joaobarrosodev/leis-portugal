@@ -1,5 +1,5 @@
-###### Artigo 7.º — Comunicado final
+###### Artigo 7.º — Solidariedade
 
-1 - De cada reunião do Conselho de Ministros é elaborado um comunicado final, que é transmitido à comunicação social, sob orientação do Ministro da Presidência.
+Todos os membros do Governo estão vinculados às deliberações tomadas em Conselho de Ministros, bem como ao dever de sigilo sobre as posições tomadas e as deliberações efectuadas.
 
-2 - A elaboração do comunicado final deve contar com a cooperação de todos os gabinetes governamentais, nomeadamente através do fornecimento tempestivo, ao Gabinete do Secretário de Estado da Presidência do Conselho de Ministros, de dados estatísticos e informações técnicas relativas às medidas a anunciar.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

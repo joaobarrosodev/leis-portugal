@@ -1,11 +1,7 @@
-###### Artigo 27.º — Objecto
+###### Artigo 27.º — Procedimento de audição aberta
 
-1 - As reuniões de secretários de Estado são preparatórias do Conselho de Ministros e têm por objecto:
+1 - Para além das audições a entidades públicas e privadas, nos termos dos artigos anteriores, pode ser realizada uma audição aberta, através do portal do Governo na Internet, competindo ao ministro proponente desencadear os respectivos procedimentos, em articulação com o Ministro da Presidência.
 
-a) Analisar a situação política e debater assuntos específicos de políticas sectoriais;
+2 - Os procedimentos de audição aberta a adoptar são definidos por despacho do Ministro da Presidência.
 
-b) Analisar os projectos postos em circulação;
-
-c) Apreciar, a título excepcional, mediante solicitação do membro do Governo competente, as iniciativas normativas no âmbito da função administrativa dos vários departamentos.
-
-2 - No caso de grave dificuldade sentida no processo de assinatura de portarias ou despachos conjuntos, pode qualquer dos membros do Governo competente em razão da matéria solicitar a intervenção do Ministro da Presidência no sentido de promover reunião conjunta ou optar por submissão a reunião de secretários de Estado.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.

@@ -1,3 +1,7 @@
-###### Artigo 11.º — Solidariedade
+###### Artigo 11.º — Deliberações da Reunião de Secretários de Estado
 
-Todos os membros do Governo estão vinculados às deliberações tomadas em Conselho de Ministros, bem como ao dever de sigilo sobre as posições tomadas e as deliberações efectuadas.
+1 - A Reunião de Secretários de Estado delibera validamente desde que esteja presente a maioria dos seus membros com direito a voto.
+
+2 - As deliberações da Reunião de Secretários de Estado são tomadas por votação ou por consenso.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 64/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/64-2006-633527), publicado em 2006-05-18.
