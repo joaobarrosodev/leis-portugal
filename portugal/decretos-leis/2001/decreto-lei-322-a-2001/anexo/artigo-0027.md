@@ -42,6 +42,28 @@
 
 5 - Por cada certificado emitido nos termos do artigo 133.º do Regulamento dos Serviços dos Registos e do Notariado ... 50
 
+6 - Reconhecimentos e termos de autenticação:
+
+6.1 - Pelo reconhecimento de cada assinatura e de letra e assinatura - (euro) 8;
+
+6.2 - Pelo reconhecimento que contenha, a pedido dos interessados, menção de qualquer circunstância especial - (euro) 12,50;
+
+6.3 - Por cada termo de autenticação com um só interveniente - (euro) 17,50;
+
+6.4 - Por cada interveniente a mais - (euro) 4;
+
+6.5 - Por cada termo de autenticação de procuração com um só mandante e mandatário - (euro) 15;
+
+6.6 - Por cada mandante ou mandatário adiciona - (euro) 6.
+
+7 - Traduções e certificados:
+
+7.1 - Pelo certificado de exactidão da tradução de cada documento realizada por tradutor ajuramentado - (euro) 17,50;
+
+7.2 - Pela tradução de documentos, por cada página - (euro) 15.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22

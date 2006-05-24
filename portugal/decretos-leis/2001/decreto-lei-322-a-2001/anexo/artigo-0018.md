@@ -70,11 +70,11 @@
 
 7 - Certidões, certificados, fotocópias e boletins:
 
-7.1 - Pelo certificado de exactidão de tradução de documento feita por tradutor ajuramentado ... 24
+7.1 -  (Revogado.)
 
 7.2 - Certidões:
 
-7.2.1 - Por cada certidão de registo ... 15
+7.2.1 - Por cada certidão de registo ou de documentos - «eur» 16,50;
 
 7.2.2 - Sendo a certidão para fins de abono de família, segurança social, e de nascimento para bilhete de identidade ... 8
 
@@ -82,7 +82,7 @@
 
 7.2.4 - Por cada certidão negativa de registo ... 23
 
-7.3 - Pela certidão de documento, além do emolumento previsto no n.º 7.2.1 acresce, por cada página ... 2,50
+7.3 - (Revogado.)
 
 7.4 - Por cada certificado de nacionalidade ... 34
 
@@ -125,5 +125,7 @@
 12.6 - Autorização de uso de apelidos de ex-cônjuge ... 150
 
 12.7 - Declaração de dispensa de prazo internupcial ... 25
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
