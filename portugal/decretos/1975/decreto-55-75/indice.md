@@ -68,17 +68,17 @@
 
 [Artigo 24.º — (Documentos para registo inicial de propriedade)](regulamento-do-registo-de-automoveis/artigo-0024.md)
 
-[Artigo 27.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0027-b.md)
-
 [Artigo 25.º — (Documentos para outros registos de propriedade)](regulamento-do-registo-de-automoveis/artigo-0025.md)
 
 [Artigo 26.º — (Falta de prova documental do consentimento de terceiro)](regulamento-do-registo-de-automoveis/artigo-0026.md)
 
 [Artigo 27.º — (Documento para registo de hipotecas voluntárias)](regulamento-do-registo-de-automoveis/artigo-0027.md)
 
-[Artigo 28.º — (Documento para registo de extinção)](regulamento-do-registo-de-automoveis/artigo-0028.md)
-
 [Artigo 27.º-A — Documento para o registo de afectação do veículo ao regime de aluguer sem condutor](regulamento-do-registo-de-automoveis/artigo-0027-a.md)
+
+[Artigo 27.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0027-b.md)
+
+[Artigo 28.º — (Documento para registo de extinção)](regulamento-do-registo-de-automoveis/artigo-0028.md)
 
 [Artigo 29.º — (Documento para registo de mudança de residência ou sede)](regulamento-do-registo-de-automoveis/artigo-0029.md)
 
@@ -126,11 +126,11 @@
 
 [Artigo 46.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0046-b.md)
 
+[Artigo 47.º — (Reposição ou renovação de matrícula cancelada)](regulamento-do-registo-de-automoveis/artigo-0047.md)
+
 ### Capítulo IV — Notas de registo
 
 [Artigo 48.º — (Passagem de nota)](regulamento-do-registo-de-automoveis/artigo-0048.md)
-
-[Artigo 47.º — (Reposição ou renovação de matrícula cancelada)](regulamento-do-registo-de-automoveis/artigo-0047.md)
 
 ### Capítulo V — Recusa do registo
 

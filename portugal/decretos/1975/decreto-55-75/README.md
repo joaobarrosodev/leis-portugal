@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1984-07-11 | Decreto-Lei n.º 226/84 |
 | 2002-01-01 | Decreto-Lei n.º 323/2001 |
 | 2005-10-31 | Decreto-Lei n.º 178-A/2005 |
+| 2006-05-24 | Decreto-Lei n.º 85/2006 |
