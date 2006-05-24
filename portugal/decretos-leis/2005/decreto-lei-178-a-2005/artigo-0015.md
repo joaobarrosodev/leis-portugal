@@ -82,8 +82,14 @@ Artigo 28.º
 
 17 - ...
 
-18 - Os registos relativos a veículo que utilize exclusivamente energia eléctrica ou solar, ou outra forma não poluente de energia, estão isentos de emolumentos.
+18 - ...
 
-19 - Os registos relativos a veículo que utilize exclusivamente combustível de petróleo liquefeito (GPL) ou gás natural beneficiam de uma redução de 60% do valor do emolumento.
+19 - ...
 
-20 - Os registos relativos a veículos que, no acto da entrada no consumo interno, se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de gás de petróleo liquefeito (GPL), gás natural, energia eléctrica ou solar, quer de gasolina ou gasóleo, beneficiam de uma redução de 30% do valor do emolumento.»
+20 - Os registos relativos a veículo que utilize exclusivamente energia eléctrica ou solar, ou outra forma não poluente de energia, estão isentos de emolumentos.
+
+21 - Os registos relativos a veículo que utilize exclusivamente combustível de petróleo liquefeito (GPL) ou gás natural beneficiam de uma redução de 60% do valor do emolumento.
+
+22 - Os registos relativos a veículos que, no acto da entrada no consumo interno, se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de gás de petróleo liquefeito (GPL), gás natural, energia eléctrica ou solar, quer de gasolina ou gasóleo, beneficiam de uma redução de 30% do valor do emolumento.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/2005 - Diário da República n.º 247/2005, Série I-A de 2005-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-2005-463437), em vigor a partir de 2005-10-31

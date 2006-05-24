@@ -6,4 +6,6 @@
 
 3 - Os postos de atendimento referidos no número anterior são criados por despacho conjunto dos dirigentes máximos dos serviços envolvidos.
 
-4 - Qualquer serviço desconcentrado da DGV, conservatória de registos ou posto de atendimento de conservatória de registos competentes para a prática de actos de registo de veículos pode, nos termos do protocolo referido no n.º 1, receber qualquer tipo de pedido relativo a acto sobre o veículo, independentemente da sua competência para a prática do acto.
+4 - Qualquer serviço desconcentrado da DGV, conservatória de registos ou posto de atendimento de conservatória de registos competente para a prática de actos de registo de veículos pode, nos termos do protocolo referido no n.º 1, receber qualquer tipo de pedido relativo a acto sobre o veículo, independentemente da sua competência para a prática do acto.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/2005 - Diário da República n.º 247/2005, Série I-A de 2005-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-2005-463437), em vigor a partir de 2005-10-31
