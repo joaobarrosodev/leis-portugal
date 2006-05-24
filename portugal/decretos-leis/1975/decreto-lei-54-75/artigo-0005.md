@@ -10,7 +10,7 @@ c) A hipoteca, a modificação e cessão dela, bem como a cessão do grau de pri
 
 d) A locação financeira e a transmissão dos direitos dela emergentes;
 
-e) O aluguer por prazo superior a um ano;
+e) O aluguer por prazo superior a um ano, quando do respectivo contrato resulte a existência de uma expectativa de transmissão da propriedade;
 
 f) A afectação do veículo ao regime de aluguer sem condutor;
 
@@ -27,6 +27,8 @@ l) Quaisquer outros factos jurídicos sujeitos por lei a registo.
 2 - É obrigatório o registo dos factos previstos nas alíneas a), b), d), e), f) e i) e o registo da mudança de nome ou denominação e da residência habitual ou sede dos proprietários, usufrutuários e locatários dos veículos.
 
 3 - É dispensado o registo de propriedade, em caso de sucessão hereditária, quando o veículo se destine a ser alienado pelo herdeiro ou herdeiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 85/2006 - Diário da República n.º 99/2006, Série I-A de 2006-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2006-633290), em vigor a partir de 2006-05-24
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
 
