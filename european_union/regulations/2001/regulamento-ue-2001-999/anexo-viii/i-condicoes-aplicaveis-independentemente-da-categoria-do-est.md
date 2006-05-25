@@ -2,7 +2,7 @@
 
 As seguintes condições aplicam-se às trocas de ovinos e caprinos:
 
-a) Os ovinos e caprinos de reprodução e de criação deverão possuir o genótipo de proteína do Prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^27^](http://publications.europa.eu/resource/cellar/6d42e262-30a8-438a-980c-6c31b2eb435c.0016.03/DOC_1#E0031)), ou ter permanecido continuamente, desde o nascimento ou nos últimos três anos, numa exploração ou explorações que, há pelo menos três anos, preencham os seguintes requisitos:
+a) Os ovinos e caprinos de reprodução e de criação deverão possuir o genótipo de proteína do Prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^27^](http://publications.europa.eu/resource/cellar/f0bb1b5f-8fe9-4db3-8c4b-ecc405d62ae4.0016.03/DOC_1#E0031)), ou ter permanecido continuamente, desde o nascimento ou nos últimos três anos, numa exploração ou explorações que, há pelo menos três anos, preencham os seguintes requisitos:
 
 i) até 30 de Junho de 2007:
 
@@ -76,6 +76,6 @@ d) A partir de 1 de Janeiro de 2005 o sémen e os embriões de ovinos e caprinos
 
 i) serão recolhidos de animais que tenham permanecido sem interrupção, desde o nascimento ou nos últimos três anos de vida, numa exploração ou explorações que cumpram os requisitos da alínea a), subalínea i) ou, se adequado, da alínea a), subalínea ii) durante três anos; ou
 
-ii) no caso de sémen de ovinos, será recolhido de machos com o genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^28^](http://publications.europa.eu/resource/cellar/6d42e262-30a8-438a-980c-6c31b2eb435c.0016.03/DOC_1#E0043)); ou
+ii) no caso de sémen de ovinos, será recolhido de machos com o genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^28^](http://publications.europa.eu/resource/cellar/f0bb1b5f-8fe9-4db3-8c4b-ecc405d62ae4.0016.03/DOC_1#E0043)); ou
 
 iii) no caso de embriões de ovinos, serão do genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão.
