@@ -160,7 +160,7 @@ Número de homologação CE: ...
 
 3.6 - Facultativo: potência nominal: ... kW a: ... min(elevado a -1) (ver nota 3).
 
-3.6.1 - Potência na tomada de força ... kW (ver nota 3) a ... min(elevado a -1) (em conformidade com o código OCDE 1 ou 2 ou a ISO 789-10 - 1990).
+3.6.1 - Potência na tomada de força ... kW (3) a ... min(elevado a -1) (em conformidade com o código 2 da OCDE ou a ISO 789-10:1990).
 
 4 - Transmissão de movimento:
 
@@ -525,3 +525,5 @@ Suécia: ...
 (nota 2) Indicar os valores mínimos.
 
 (nota 3) Entre outras, todas as indicações necessárias no que diz respeito aos diferentes domínios ou valores facultativos e interdependências (se necessário, sob a forma de quadro).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2006 - Diário da República n.º 100/2006, Série I-A de 2006-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2006-285511), em vigor a partir de 2006-05-29
