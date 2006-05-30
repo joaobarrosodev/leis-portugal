@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Contra-ordenações
 
-1 - Constitui contra-ordenação, punível com coima de 10000$00 a 750000$00, no caso de pessoas singulares, e de 100000$00 a 9000000$00, no caso de pessoa colectiva:
+1 - Constitui contra-ordenação, punível com coima de (euro) 50 a (euro) 3740, no caso de pessoas singulares, e de (euro) 500 a (euro) 44890, no caso de pessoa colectiva:
 
 a) A colocação no mercado, pelo embalador ou importador, de produtos embalados sem que a gestão das respectivas embalagens ou resíduos de embalagens tenha sido assegurada nos termos do n.º 1 do artigo 5.º e das portarias previstas no artigo 9.º;
 
@@ -15,3 +15,5 @@ e) A colocação no mercado, pelo embalador ou importador, de produtos embalados
 f) A omissão do dever de comunicação de dados ao Instituto dos Resíduos ou a errada transmissão destes, nos termos das portarias previstas no artigo 9.º
 
 2 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30

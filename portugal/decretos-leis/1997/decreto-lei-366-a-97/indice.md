@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Princípios de gestão](artigo-0003.md)
 
+[Artigo 3.º-A — Prevenção](artigo-0003-a.md)
+
 [Artigo 4.º — Responsabilidade pela gestão das embalagens e resíduos de embalagens](artigo-0004.md)
 
 [Artigo 5.º — Cumprimento de obrigações](artigo-0005.md)
@@ -32,8 +34,12 @@
 
 [Artigo 15.º — Comissão de Acompanhamento da Gestão de Embalagens e Resíduos de Embalagens](artigo-0015.md)
 
-[Artigo 16.º — Revogação](artigo-0016.md)
+[Artigo 16.º — Taxas](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Anexo I — Critérios auxiliares para a definição de 'embalagem' a que se referem a alínea a) do n.º 1 e o n.º 2 do artigo 2.º](anexo-i/anexo.md)
+
+[Anexo II — Sistema de identificação dos materiais de embalagem estabelecido na Decisão n.º 97/129/CE, da Comissão, de 28 de Janeiro, a que se refere o n.º 5 do artigo 6.º](anexo-ii/anexo.md)
 
 [Assinatura](anexo-ii/assinatura.md)

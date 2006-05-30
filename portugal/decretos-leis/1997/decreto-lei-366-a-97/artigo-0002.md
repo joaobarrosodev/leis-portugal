@@ -2,7 +2,7 @@
 
 1 - Para efeitos do presente diploma, entende-se por:
 
-a) «Embalagem», todos e quaisquer produtos feitos de materiais de qualquer natureza utilizados para conter, proteger, movimentar, manusear, entregar e apresentar mercadorias, tanto matérias-primas como produtos transformados, desde o produtor ao utilizador ou consumidor, incluindo todos os artigos «descartáveis» utilizados para os mesmos fins, sem prejuízo do disposto no número seguinte;
+a) 'Embalagem' todos e quaisquer produtos feitos de materiais de qualquer natureza utilizados para conter, proteger, movimentar, manusear, entregar e apresentar mercadorias, tanto matérias-primas como produtos transformados, desde o produtor ao utilizador ou consumidor, incluindo todos os artigos descartáveis utilizados para os mesmos fins, atento o disposto no número seguinte e no anexo I ao presente decreto-lei, que dele faz parte integrante;
 
 b) «Resíduos de embalagem», qualquer embalagem ou material de embalagem abrangido pela definição de resíduo adoptada na legislação em vigor aplicável nesta matéria, excluindo os resíduos de produção;
 
@@ -43,3 +43,5 @@ b) Embalagem grupada ou embalagem secundária, que compreende qualquer embalagem
 c) Embalagem de transporte ou embalagem terciária, que engloba qualquer embalagem concebida de modo a facilitar a movimentação e o transporte de uma série de unidades de venda ou embalagens grupadas, a fim de evitar danos físicos durante a movimentação e o transporte; a embalagem de transporte não inclui os contentores para transporte rodoviário, ferroviário, marítimo e aéreo.
 
 3 - As responsabilidades atribuídas pelo presente diploma ao embalador e ao importador são atribuídas, quando estes não estiverem identificados na embalagem ou tiverem sede noutro Estado membro da União Europeia, ao responsável pela primeira colocação no mercado nacional dos produtos embalados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30
