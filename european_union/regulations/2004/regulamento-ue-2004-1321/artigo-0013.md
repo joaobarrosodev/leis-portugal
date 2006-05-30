@@ -1,0 +1,3 @@
+###### Artigo 13.º — Disposições financeiras
+
+As regras financeiras aplicáveis à Autoridade serão aprovadas pelo Conselho de Administração após consulta da Comissão. Essas regras apenas poderão divergir do Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 23 de Dezembro de 2002, que institui o Regulamento Financeiro-Quadro dos organismos referidos no artigo 185.° do Regulamento (CE, Euratom) n.° 1605/2002 [([^6])](http://publications.europa.eu/resource/cellar/79cede46-1031-410b-b01f-4b4078fb4a86.0016.03/DOC_1#ntr6-L_2004246PT.01000101-E0006), se as exigências específicas do funcionamento da Autoridade a isso obrigarem e com o acordo prévio da Comissão.
