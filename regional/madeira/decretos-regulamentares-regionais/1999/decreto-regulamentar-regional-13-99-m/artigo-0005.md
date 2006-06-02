@@ -8,6 +8,8 @@ a) Documento comprovativo da sua qualidade de beneficiário de subsistema ou, no
 
 b) Documento comprovativo do seu direito ao regime especial de comparticipação de medicamentos.
 
-3 - O preenchimento do formulário de identificação pode ser informatizado ou manual, sem prejuízo da observância das regras relativas ao modelo e instruções de preenchimento que forem aprovadas por portaria do Secretário Regional dos Assuntos Sociais e Parlamentares, observados os requisitos em vigor a nível nacional.
+3 - O preenchimento do formulário de identificação pode ser informatizado ou manual, sem prejuízo da observância das regras relativas ao modelo e instruções de preenchimento que forem aprovadas por portaria do Secretário Regional dos Assuntos Sociais, observados os requisitos em vigor a nível nacional.
 
 4 - Os serviços referidos no n.º 1 do artigo 2.º devem facultar ao utente uma cópia autenticada do formulário de identificação, devidamente preenchido, para efeitos de comprovação da sua situação perante o Serviço Regional de Saúde, até à data de atribuição do respectivo cartão de identificação do utente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2006/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2006-353757), publicado em 2006-06-01.
