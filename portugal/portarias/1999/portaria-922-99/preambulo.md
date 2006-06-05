@@ -8,9 +8,9 @@ Manda o Governo, pelo Ministro das Finanças, nos termos do artigo 2.º do [Decr
 
 1.2 - Modelo n.º 6-B, destinado aos veículos de peso bruto igual ou superior a 12 t.
 
-2.º - É aprovada a declaração de autoliquidação prevista no n.º 2 do artigo 9.º do Regulamento dos Impostos de Circulação e Camionagem:
+2.º - (Revogado.)
 
-2.1 - Modelo n.º 6, que constitui exclusivo da Imprensa Nacional-Casa da Moeda, S. A., destinada aos veículos em que a informação pré-impressa constante dos documentos de cobrança referidos nos n.os 1.1 e 1.2 contenha incorrecções, omissões ou qualquer outra anomalia, bem como a substituí-los no caso de não recebimento pelo sujeito passivo.
+> Alterado pelo/a [Portaria n.º 499/2006](https://diariodarepublica.pt/dr/detalhe/portaria/499-2006-286952), publicado em 2006-05-31.
 
 3.º Os modelos referidos nos números anteriores, em anexo, fazem parte integrante da presente portaria.
 
