@@ -1,0 +1,3 @@
+###### Artigo 31.º — Responsabilidade dos revisores
+
+Antes de 1 de Janeiro de 2007, a Comissão deve apresentar um relatório sobre o impacto das disposições nacionais vigentes em matéria de responsabilidade inerente à realização de revisões legais de contas nos mercados europeus de capitais e sobre as condições de seguro dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, incluindo uma análise objectiva das limitações da responsabilidade financeira. A Comissão deve realizar, se necessário, uma consulta pública. À luz desse relatório, a Comissão deve apresentar, se necessário, recomendações aos Estados-Membros.

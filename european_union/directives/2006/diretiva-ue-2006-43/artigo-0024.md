@@ -1,0 +1,3 @@
+###### Artigo 24.º — Independência e objectividade dos revisores oficiais de contas que realizam a revisão legal das contas por conta de sociedades de revisores oficiais de contas
+
+Os Estados-Membros devem assegurar que os proprietários ou os accionistas de uma sociedade de revisores oficiais de contas, bem como os membros dos órgãos de administração, de direcção e de fiscalização dessa sociedade, ou de uma sociedade afiliada, não intervêm em quaisquer circunstâncias na execução de uma revisão legal das contas, susceptível de comprometer a independência e a objectividade do revisor oficial de contas que realiza a revisão legal das contas por conta da sociedade de revisores oficiais de contas.

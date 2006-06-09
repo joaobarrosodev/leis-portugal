@@ -1,0 +1,7 @@
+###### Artigo 34.º — Reconhecimento mútuo de disposições regulamentares entre Estados-Membros
+
+1. As disposições regulamentares dos Estados-Membros devem respeitar o princípio da regulação pelo país de origem e da supervisão pelo Estado-Membro em que foi aprovado o revisor oficial de contas ou a sociedade de revisores oficiais de contas e em que a entidade examinada tem a sua sede estatutária.
+
+2. No caso de revisão legal das contas consolidadas, o Estado-Membro que exige essa revisão não pode impor, no quadro dessa revisão, ao revisor oficial de contas ou à sociedade de revisores oficiais de contas que realiza a revisão legal das contas de uma filial dessa sociedade estabelecida noutro Estado-Membro, requisitos adicionais no que diz respeito ao registo, à verificação do controlo de qualidade, às normas de auditoria, à deontologia profissional e à independência.
+
+3. No caso de uma sociedade cujos valores mobiliários são negociados num mercado regulamentado de um outro Estado-Membro, que não aquele em que essa empresa tem a sua sede estatutária, o Estado-Membro em que os valores mobiliários são negociados não pode impor, no quadro dessa revisão, quaisquer requisitos adicionais ao revisor oficial de contas ou à sociedade de revisores oficiais de contas que realiza a revisão legal das contas anuais ou consolidadas da sociedade acima referida no que diz respeito ao registo, à verificação do controlo da qualidade, às normas de auditoria, à deontologia profissional e à independência.
