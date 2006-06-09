@@ -1,0 +1,3 @@
+###### Artigo 10.º — Procedimento de oposição a uma norma harmonizada
+
+Sempre que um Estado-Membro ou a Comissão considere que uma norma harmonizada não satisfaz inteiramente os requisitos essenciais de saúde e de segurança por ela abrangidos tal como enunciados no anexo I, a Comissão ou o Estado-Membro submete a questão à apreciação do comité criado pela Directiva 98/34/CE, expondo as suas razões. O comité emite um parecer com carácter de urgência. Face ao parecer do Comité, a Comissão toma uma decisão de publicação, de não publicação, de publicação com restrições, de manutenção, de manutenção com restrições ou de supressão das referências à norma harmonizada em questão no *Jornal Oficial da União Europeia*.
