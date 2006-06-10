@@ -2,11 +2,11 @@
 
 1. Dois ou mais Estados-Membros podem cooperar na criação de um sistema comum de direitos de utilização aplicável ao conjunto dos seus territórios. Nesse caso, esses Estados-Membros associarão estreitamente a Comissão a essa cooperação, bem como ao posterior funcionamento e à eventual modificação do sistema.
 
-2. Para além das condições previstas no artigo 7.o, o sistema comum fica sujeito às seguintes disposições:
+2. Para além das condições previstas no artigo 7.º, o sistema comum fica sujeito às seguintes disposições:
 
-a) As taxas do direito de utilização comum serão fixadas pelos Estados-Membros participantes a níveis não superiores às taxas máximas previstas no n.o 7 do artigo 7.o;
+a) As taxas do direito de utilização comum serão fixadas pelos Estados-Membros participantes a níveis não superiores às taxas máximas previstas no n.º 7 do artigo 7.º;
 
-b) O pagamento do direito de utilização comum dará acesso à rede definida pelos Estados-Membros participantes nos termos do n.o 2 do artigo 7.o;
+b) O pagamento do direito de utilização comum confere acesso à rede definida pelos Estados-Membros participantes nos termos do n.º 1 do artigo 7.º;
 
 c) Podem aderir ao sistema comum outros Estados-Membros;
 

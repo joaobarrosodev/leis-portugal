@@ -1,75 +1,117 @@
 ###### Artigo 3.º
 
-1. Os impostos sobre veículos a que se refere o artigo 1.o são os seguintes:
+1. Os impostos sobre veículos a que se refere o artigo 1.º são os seguintes:
 
-- Bélgica:
+— *Bélgica*:
 
-taxe de circulation sur les véhicules automobiles//verkeers- belasting op de autovoertuigen,
+taxe de circulation sur les véhicules automobiles/verkeers- belasting op de autovoertuigen,
 
-- Dinamarca:
+— *República Checa*:
+
+silniční daň,
+
+— *Dinamarca*:
 
 vaegtafgift af motorkrretejer m.v.,
 
-- Alemanha:
+— *Alemanha*:
 
 Kraftfahrzeugsteuer,
 
-- Grécia:
+— *Estónia*:
+
+raskeveokimaks,
+
+— *Grécia*:
 
 Τέλη κυκλοφορίας
 
-- Espanha:
+— *Espanha*:
 
 a) impuesto sobre vehículos de tracción mecánica,
 
-b) impuesto sobre actividades económicas (apenas no que diz respeito aos montantes cobrados sobre veículos automóveis),
+b) *impuesto sobre actividades económicas* (apenas no que diz respeito aos montantes cobrados sobre veículos automóveis),
 
-- França:
+— *França*:
 
 a) taxe spéciale sur certains véhicules routiers
 
 b) taxe différentielle sur les véhicules à moteur,
 
-- Irlanda:
+— *Irlanda*:
 
 vehicle excise duty,
 
-- Itália:
+— *Itália*:
 
 a) tassa automobilistica
 
 b) addizionale del 5 % sulla tassa automobilistica,
 
-- Luxemburgo:
+— *Chipre*:
+
+Τέλη Κυκλοφορίας Οχημάτων,
+
+— *Letónia*:
+
+transportlīdzekļa ikgadējā nodeva,
+
+— *Lituânia*:
+
+a) Transporto priemonių savininkų ar valdytojų naudotojo mokestis;
+
+b) Mokestis už Lietuvoje įregistruotas krovinines transporto priemones,
+
+— *Luxemburgo*:
 
 taxe sur les véhicules automoteurs,
 
-- Países Baixos:
+— *Hungria*:
+
+gépjárműadó,
+
+— *Malta*:
+
+liċenzja tat-triq/road licence fee,
+
+— *Países Baixos*:
 
 motorrijtuigenbelasting,
 
-- Áustria:
+— *Áustria*:
 
 Kraftfahrzeugsteuer,
 
-- Portugal:
+— *Polónia*:
+
+podatek od środków transportowych,
+
+— *Portugal*:
 
 a) imposto de camionagem,
 
 b) imposto de circulação,
 
-- Finlândia:
+— *Eslovénia*:
 
-varsinainen ajoneuvovero/egentlig fordonsskatt,
+letno povračilo za uporabo javnih cest za motorna in priklopna vozila,
 
-- Suécia:
+— *Eslováquia*:
+
+cestná daň,
+
+— *Finlândia*:
+
+varsinainen ajoneuvoveroegentlig fordonsskatt,
+
+— *Suécia*:
 
 fordonsskatt,
 
-- Reino Unido:
+— *Reino Unido*:
 
 a) vehicle excise duty,
 
 b) motor vehicles licence.
 
-2. Os Estados-Membros que substítuirem um dos impostos referidos no n.o 1 por outro da mesma natureza devem informar desse facto a Comissão, que procederá às adaptações necessárias.
+2. Os Estados-Membros que substítuirem um dos impostos referidos no n.º 1 por outro da mesma natureza devem informar desse facto a Comissão, que procederá às adaptações necessárias.

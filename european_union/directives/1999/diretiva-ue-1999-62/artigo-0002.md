@@ -2,20 +2,34 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-a) "Auto-estrada", uma estrada especialmente concebida e construída para a circulação automóvel, que não sirva os terrenos adjacentes e que:
+a) «Rede rodoviária transeuropeia», a rede rodoviária definida na Secção 2 do anexo I da Decisão n.º 1692/96/CE do Parlamento Europeu e do Conselho, de 23 de Julho de 1996, relativa às orientações comunitárias para o desenvolvimento da rede transeuropeia de transportes ([^10^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0010)), tal como ilustrada nos mapas. Os mapas remetem para as secções correspondentes mencionadas no dispositivo e/ou no anexo II a essa decisão;
 
-i) excepto em certos locais ou a título temporário, disponha, para os dois sentidos de circulação, de faixas de rodagem distintas separadas por uma faixa central não destinada à circulação ou, excepcionalmente, por outro meio,
+a-A) «Custos de construção», os custos relacionados com a construção, incluindo, se for caso disso, os custos de financiamento de:
 
-ii) não tenha cruzamentos, ao mesmo nível, com estradas, vias de caminho-de-ferro, vias de eléctricos ou caminhos destinados à circulação de peões,
+— novas infra-estruturas ou de novas melhorias introduzidas nas infra-estruturas (incluindo reparações estruturais significativas); ou
 
-iii) esteja especificamente sinalizada como sendo uma auto-estrada;
+— infra-estruturas ou de melhorias introduzidas nas infra-estruturas (incluindo reparações estruturais significativas) que tenham sido concluídas, no máximo, 30 anos antes de 10 de Junho de 2008, no caso de em 10 de Junho de 2008 se encontrar já em vigor um novo sistema de cobrança de portagens, ou, no máximo, 30 anos antes da instituição de quaisquer novos sistemas de cobrança de portagens introduzidos após 10 de Junho de 2008; os custos das infra-estruturas ou das melhorias introduzidas nas infra-estruturas concluídas antes das referidas datas podem também ser considerados custos de construção, caso:
 
-b) "Portagem", o pagamento de um determinado montante pela realização, por um veículo, de um percurso entre dois pontos de uma das infra-estruturas referidas no n.o 2 do artigo 7.o; esse montante deve ter por base a distância percorrida e a categoria do veículo;
+i) o Estado-Membro tenha criado um sistema de cobrança prevendo a amortização desses custos através de um contrato com um operador do sistema de cobrança de portagens, ou outro acto jurídico de efeito equivalente, que entre em vigor antes de 10 de Junho de 2008, ou
 
-c) "Direito de utilização", o pagamento de um determinado montante que confere o direito à utilização, por um veículo, das infra-estruturas referidas no n.o 2 do artigo 7.o durante um dado período de tempo;
+ii) o Estado-Membro possa demonstrar que a construção da infra-estrutura em causa depende do facto de o seu período de vida pré-definido ser superior a 30 anos.
 
-d) "Veículo", um veículo a motor ou um conjunto de veículos acoplados, exclusivamente destinados ao transporte rodoviário de mercadorias e com um peso bruto máximo autorizado igual ou superior a 12 toneladas;
+a-B) «Custos de financiamento», os juros sobre os empréstimos contraídos e/ou a remuneração do financiamento da aquisição de participações por accionistas;
 
-e) "Veículo EURO I", um veículo com as características definidas na linha A do quadro que figura no ponto 8.3.1.1. do anexo I da Directiva 88/77/CEE do Conselho, de 3 de Dezembro de 1987, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e particulas poluentes pelos motores diesel utilizados em veículos(10);
+a-C) «Reparações estruturais significativas», as reparações estruturais, com exclusão das reparações que já não tenham actualmente qualquer vantagem para os utentes da rede rodoviária, por exemplo quando as obras de reparação tenham sido substituídas por novas obras de renovação das camadas de desgaste ou outras obras de construção;
 
-f) "Veículo EURO II", um veículo com as características definidas na linha B do quadro que figura no ponto 8.3.1.1. do anexo I da Directiva 88/77/CEE.
+b) «Portagem», um determinado montante a pagar pela realização, por um veículo, de um dado percurso nas infra-estruturas referidas no n.º 1 do artigo 7.º; esse montante deve ter por base a distância percorrida e a categoria do veículo;
+
+b-A) «Montante médio ponderado das portagens», o total das receitas provenientes das portagens cobradas em determinado período, dividido pelo número de quilómetros percorridos pelos veículos numa determinada rede sujeita a portagem no mesmo período, sendo as receitas e os quilómetros percorridos pelos veículos calculados relativamente aos veículos a que se aplicam portagens;
+
+c) «Direito de utilização», um determinado montante cujo pagamento confere o direito à utilização, por um veículo, das infra-estruturas referidas no n.º 1 do artigo 7.º durante um dado período de tempo;
+
+d) «Veículo», um veículo a motor ou um conjunto de veículos articulados destinados ou exclusivamente utilizados no transporte rodoviário de mercadorias e com um peso máximo autorizado superior a 3,5 toneladas;
+
+e) Veículo da categoria «EURO 0», «EURO I», «EURO II», «EURO III», «EURO IV», «EURO V» e «VEA», um veículo que satisfaz os limites de emissão estabelecidos no anexo 0;
+
+f) «Categoria de veículo», a categoria na qual um veículo é classificado segundo o número de eixos, as dimensões ou o peso, ou qualquer outro factor de classificação dos veículos consoante os danos causados às estradas, designadamente o sistema de classificação por danos causados às estradas estabelecido no anexo IV, desde que o sistema de classificação utilizado se baseie nas características dos veículos que figuram na documentação do veículo utilizada em todos os Estados-Membros ou que são claramente visíveis;
+
+g) «Contrato de concessão», uma concessão de obras públicas ou uma concessão de serviços, conforme definidas no artigo 1.º da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^11^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0011));
+
+h) «Portagem concessionada», uma portagem cobrada por um concessionário ao abrigo de um contrato de concessão.
