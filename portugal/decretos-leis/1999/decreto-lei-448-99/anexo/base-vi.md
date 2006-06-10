@@ -1,6 +1,6 @@
 ###### Base VI — Prazo da concessão
 
-1 - O contrato de concessão entra em vigor na data da sua assinatura e é válido por um período de 30 anos.
+1 - O contrato de concessão entra em vigor na data da sua assinatura e é válido pelo período de 30 anos, terminando em 1 de Setembro de 2030.
 
 2 - O contrato pode ser renovado sucessivamente por períodos mínimos de 15 anos, mediante acordo das partes, devendo qualquer delas, se estiver interessada na prorrogação, notificar a outra para esse efeito, com a antecedência mínima de 5 anos em relação ao termo do contrato inicial ou de qualquer das suas renovações.
 
@@ -19,3 +19,5 @@ c) De desenvolvimento tecnológico e qualitativo da rede postal pública, em ord
 6 - Em caso de conflito entre o concedente e a concessionária quanto aos valores inerentes à compensação e à indemnização referidas no número anterior, compete ao tribunal arbitral a que alude a base XXXVIII a sua determinação.
 
 7 - A falta de aprovação pelos representantes do concedente dos actos previstos no n.º 3 terá como consequência a não assunção das respectivas obrigações por parte do Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2006 - Diário da República n.º 112/2006, Série I-A de 2006-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2006-346360), em vigor a partir de 2006-06-10

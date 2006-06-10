@@ -1,6 +1,6 @@
 ###### Base V — Rede postal pública
 
-1 - A concessionária é obrigada a estabelecer, manter e desenvolver, em moldes adequados à eficaz prestação do serviço universal, a rede postal pública, a qual abrange designadamente o conjunto de meios humanos e materiais afectos à prestação do serviço postal universal, designadamente os existentes nas seguintes unidades operativas:
+1 - A concessionária é obrigada a estabelecer, manter e desenvolver, em moldes adequados à eficaz prestação do serviço universal, a rede postal pública, a qual abrange o conjunto de meios humanos e materiais afectos à prestação do serviço postal universal, designadamente os existentes nas seguintes unidades operativas:
 
 a) Os centros de tratamento dos envios postais;
 
@@ -8,12 +8,8 @@ b) Os centros de distribuição dos envios postais;
 
 c) As estações de correios.
 
-2 - Fazem ainda parte da rede postal pública:
+2 - O disposto no número anterior não prejudica a possibilidade de alienação, substituição ou oneração dos bens que integram a rede postal pública, exceptuando os que pertençam ao domínio público ou privado do Estado, desde que tal em nada afecte a prestação dos serviços concessionados.
 
-a) Os bens imóveis em que se implantem as unidades operativas da concessão referidas no número anterior;
+3 - A concessionária é obrigada a informar fundamentadamente o ICP-ANACOM sobre as deliberações que tomar relativamente às matérias referidas no número anterior.
 
-b) Outros bens imóveis, ou partes destes, onde se encontrem instalados serviços da concessionária para o desenvolvimento das actividades concedidas;
-
-c) Os bens móveis utilizados para a exploração das actividades concedidas;
-
-d) Os direitos e deveres objecto das relações jurídicas que se encontrem em cada momento conexionadas com a concessão, incluindo os laborais, de mútuo, de empreitada, de locação e de prestação de serviços.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2006 - Diário da República n.º 112/2006, Série I-A de 2006-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2006-346360), em vigor a partir de 2006-06-10

@@ -10,8 +10,12 @@ b) Deficiências graves no regular desenvolvimento das actividades e serviços o
 
 c) Deficiências no estado geral das instalações e equipamentos da rede postal pública que comprometam a continuidade e ou a qualidade da prestação dos serviços objecto da concessão.
 
-3 - Verificado o sequestro, a concessionária suportará todos os encargos resultantes da manutenção dos serviços e as despesas extraordinárias necessárias ao restabelecimento da normalidade da exploração.
+3 - Verificando-se qualquer situação que possa dar lugar ao sequestro da concessão nos termos previstos nos números anteriores, observa-se, com as devidas adaptações, o processo de sanação do incumprimento previsto nos n.os 2 e 3 da base XXXIV.
 
-4 - Logo que cessem as razões que motivaram o sequestro e o concedente o julgue oportuno, será a concessionária notificada para retomar, no prazo que lhe for fixado, a normalidade da exploração das actividades e serviços objecto da concessão.
+4 - Verificado o sequestro, a concessionária suportará todos os encargos resultantes da manutenção dos serviços e as despesas extraordinárias necessárias ao restabelecimento da normalidade da exploração.
 
-5 - Se a concessionária não quiser ou não puder retomar a concessão ou, quando o tiver feito, continuarem a verificar-se graves deficiências na exploração das actividades e serviços objecto da concessão, poderá o concedente determinar a imediata rescisão do contrato.
+5 - Logo que cessem as razões que motivaram o sequestro e o concedente o julgue oportuno, será a concessionária notificada para retomar, no prazo que lhe for fixado, a normalidade da exploração das actividades e serviços objecto da concessão.
+
+6 - Se a concessionária não quiser ou não puder retomar a concessão ou, quando o tiver feito, continuarem a verificar-se graves deficiências na exploração das actividades e serviços objecto da concessão, poderá o concedente determinar a imediata rescisão do contrato.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2006 - Diário da República n.º 112/2006, Série I-A de 2006-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2006-346360), em vigor a partir de 2006-06-10

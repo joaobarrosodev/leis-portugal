@@ -8,7 +8,7 @@ b) Através da dedução do respectivo valor à renda a pagar pela concessionár
 
 c) Através dos sistemas tarifários em vigor.
 
-2 - Para efeitos do disposto no número anterior, deve a concessionária, em complemento e simultaneamente com a entrega do plano de desenvolvimento a que alude a base XVI, demonstrar especificadamente os custos associados à prestação do serviço universal e submetê-los à aprovação de uma comissão integrada por representantes do ICP e da concessionária, que se terá de pronunciar no prazo de 30 dias.
+2 - Para efeitos do disposto no número anterior, deve a concessionária, em complemento e simultaneamente com a entrega do plano de desenvolvimento a que alude a base XVI, demonstrar especificamente os custos associados à prestação do serviço universal e submetê-los à aprovação de uma comissão integrada por representantes do ICP-ANACOM e da concessionária, que tem de pronunciar-se no prazo de 30 dias.
 
 3 - Em caso de aprovação, deve a concessionária adaptar a sua contabilidade ao perfeito acompanhamento e demonstração dos proveitos e custos associados à prestação do serviço universal.
 
@@ -17,3 +17,5 @@ c) Através dos sistemas tarifários em vigor.
 5 - Nos casos referidos no número anterior, a entidade que assumir a obrigação de prestar o serviço universal é compensada pelos custos associados a essa prestação, nos termos do n.º 1.
 
 6 - Em caso de não existência de prestadores alternativos que, nos termos do n.º 4, assegurem a prestação do serviço ou enquanto vigorarem os exclusivos constantes da base IV, compete ao tribunal arbitral decidir sobre a verificação dos encargos económicos e financeiros não razoáveis, em caso de não aprovação pela comissão, nos termos do n.º 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 112/2006 - Diário da República n.º 112/2006, Série I-A de 2006-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2006-346360), em vigor a partir de 2006-06-10
