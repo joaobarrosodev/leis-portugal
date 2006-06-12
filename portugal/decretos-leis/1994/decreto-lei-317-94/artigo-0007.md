@@ -1,11 +1,13 @@
-###### Artigo 7.º — Acesso aos dados
+###### Artigo 7.º — Acesso e comunicação de dados
 
-1 - A Direcção-Geral e as delegações distritais da DGV e nas Regiões Autónomas os serviços competentes acedem aos dados contidos na base de dados a que se refere o artigo 2.º através de uma linha de transmissão de dados.
+1 - A Direcção-Geral, as direcções regionais, as delegações de viação e as divisões de contra-ordenações da DGV e, nas Regiões Autónomas, os serviços competentes acedem aos dados contidos na base de dados a que se refere o artigo 2.º através de uma linha de transmissão de dados.
 
-2 - Os dados conhecidos nos termos dos números anteriores não podem ser transmitidos a terceiros, salvo se tal for autorizado pelo responsável da base de dados e nos termos do presente diploma.
+2 - Os dados registados no RIC não podem ser transmitidos a outras entidades distintas das mencionadas no número anterior, salvo o disposto no número seguinte.
 
-3 - No âmbito da cooperação referida no n.º 3 do artigo anterior, os dados pessoais constantes na base de dados do RIC podem ser comunicados às forças de segurança ou aos governos civis, no quadro das atribuições dessas forças e dos governos civis no âmbito da aplicação do Código da Estrada e ainda quando:
+3 - No âmbito da cooperação referida no n.º 4 do artigo anterior, os dados pessoais constantes na base de dados podem ser comunicados às forças de segurança ou aos governos civis, no quadro das respectivas atribuições, no âmbito da aplicação do Código da Estrada e legislação complementar, e ainda quando:
 
 a) Exista obrigação ou autorização legal nesse sentido;
 
 b) Os dados sejam indispensáveis ao destinatário para o cumprimento das suas competências próprias e desde que a finalidade da recolha ou do tratamento dos dados pelo destinatário não seja incompatível com a finalidade determinante da recolha na origem ou com obrigações legais da DGV.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 105/2006 - Diário da República n.º 110/2006, Série I-A de 2006-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542), em vigor a partir de 2006-06-12

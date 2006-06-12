@@ -1,4 +1,4 @@
-###### Artigo 4.º — Registo individual de condutores
+###### Artigo 4.º — Registo de infracções de condutores
 
 1 - O RIC é um ficheiro constituído por dados relativos:
 
@@ -46,13 +46,29 @@ j) Data do fim do período de inibição;
 
 l) Suspensão de execução de sanção acessória;
 
-m) Substituição por caução;
+m) Data do início do período de suspensão;
 
-n) Período de caução;
+n) Data do fim do período de suspensão;
 
-o) Data da prestação da caução;
+o) Substituição por caução;
 
-p) Acidente de viação.
+p) Período de caução;
+
+q) Valor da caução;
+
+r) Data da prestação da caução;
+
+s) Data da devolução da caução;
+
+t) Substituição por frequência de acção de formação;
+
+u) Período da acção de formação;
+
+v) Data do início da frequência de acção de formação;
+
+x) Data do fim da frequência de acção de formação;
+
+z) Acidente de viação.
 
 4 - Relativamente à existência de uma inibição de condução comunicada por organismos estrangeiros são recolhidos os seguintes dados:
 
@@ -71,3 +87,5 @@ a) Data da cassação;
 b) Entidade responsável;
 
 c) Fundamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 105/2006 - Diário da República n.º 110/2006, Série I-A de 2006-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542), em vigor a partir de 2006-06-12

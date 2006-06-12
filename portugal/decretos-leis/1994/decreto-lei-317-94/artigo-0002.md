@@ -1,5 +1,7 @@
-###### Artigo 2.º — Responsável das bases de dados
+###### Artigo 2.º — Responsável pela base de dados
 
-1 - É responsável pelas bases de dados da DGV, nos termos e para os efeitos do disposto na alínea h) do artigo 2.º da Lei n.º 10/91, de 29 de Abril, o director-geral de Viação.
+1 - É responsável pela base de dados do RIC, nos termos e para os efeitos do disposto na alínea d) do artigo 3.º da Lei n.º 67/98, de 26 de Outubro, o director-geral de Viação.
 
 2 - Cabe, em especial, ao director-geral de Viação assegurar o direito de informação e de acesso aos dados pelos respectivos titulares e a correcção de inexactidões, bem como velar para que a consulta ou a comunicação da informação respeitem as condições previstas na lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 105/2006 - Diário da República n.º 110/2006, Série I-A de 2006-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542), em vigor a partir de 2006-06-12
