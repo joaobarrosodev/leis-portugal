@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1974-05-24 | Directiva 74/268/CEE da Comissão, de 2 de Maio de 1974 |
+| 2006-06-13 | leis-portugal (ato por identificar) |
