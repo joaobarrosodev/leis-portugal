@@ -1,0 +1,3 @@
+###### Artigo 14.º — Assistência técnica
+
+As medidas financeiras comunitárias podem cobrir as despesas relativas às actividades de preparação, acompanhamento, controlo, auditoria e avaliação, necessárias para executar e avaliar as medidas adoptadas no âmbito do presente regulamento e para apreciar a realização dos seus objectivos, nomeadamente estudos, reuniões, colaboração de peritos, informação, sensibilização, formação, publicações, bem como as despesas ligadas à tecnologia da informação, incluindo redes informáticas para a troca de informações, as despesas relativas a pessoal temporário e quaisquer outras despesas administrativas ou de assistência técnica efectuadas pela Comissão.

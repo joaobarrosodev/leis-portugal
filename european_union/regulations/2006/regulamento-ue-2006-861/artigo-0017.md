@@ -1,0 +1,3 @@
+###### Artigo 17.º — Taxas de co-financiamento no domínio da recolha de dados suplementares
+
+No respeitante às medidas financeiras comunitárias a que se refere o artigo 10.º, a taxa de co-financiamento não pode exceder 50 % das despesas elegíveis no que se refere às acções empreendidas na sequência de um convite à apresentação de propostas. As universidades e os organismos públicos de investigação que, de acordo com a legislação nacional por que se regem, devam tomar a seu cargo os custos marginais, podem apresentar propostas que cubram até 100 % dos custos marginais suportados no âmbito do projecto.

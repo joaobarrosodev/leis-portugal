@@ -1,0 +1,3 @@
+###### Artigo 5.º — Objectivos específicos no domínio da recolha de dados e pareceres científicos
+
+As medidas financeiras comunitárias a que se referem os artigos 9.º, 10.º e 11.º contribuem para o objectivo de melhorar a recolha e gestão dos dados, assim como os pareceres científicos necessários para avaliar o estado dos recursos, o nível da pesca, o impacto das pescarias nos recursos e no ecossistema marinho e os resultados do sector das pescas, tanto nas águas comunitárias como nas não comunitárias, através da concessão de apoio financeiro aos Estados-Membros com vista à constituição de séries plurianuais de dados agregados, recolhidos segundo métodos científicos, que incluam informações biológicas, técnicas, ambientais e económicas.
