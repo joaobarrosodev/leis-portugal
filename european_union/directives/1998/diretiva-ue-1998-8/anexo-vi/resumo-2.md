@@ -1,0 +1,3 @@
+#### Resumo
+
+94. Em cada uma das áreas em que se tenha procedido à avaliação do risco, ou seja, os efeitos no ser humano, nos animais e no ambiente, os Estados-membros devem integrar as conclusões obtidas no que respeita à substância activa e às substâncias potencialmente perigosas, por forma a chegarem a uma conclusão global sobre o produto biocida no seu todo. Deverá também ser feito um resumo sobre a avaliação da eficácia e os efeitos inaceitáveis. O resultado será: — um resumo dos efeitos do produto biocida no ser humano, — um resumo dos efeitos do produto biocida nos animais, — um resumo dos efeitos do produto biocida no ambiente, — um resumo da avaliação da eficácia, — um resumo dos efeitos inaceitáveis.

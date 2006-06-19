@@ -1,0 +1,11 @@
+### MICRORGANISMOS, INCLUINDO VÍRUS E FUNGOS
+
+1. Para efeitos do presente anexo, o termo «microrganismos» será entendido como incluindo também os vírus e fungos. O presente anexo estabelece os requisitos respeitantes aos dados para a autorização de um produto biocida baseado em preparações com microrganismos. No que respeita a todos os produtos ou preparações biocidas contendo microrganismos que são objecto do pedido, devem ser fornecida toda a informação e conhecimentos relevantes disponíveis na literatura especializada. A informação relacionada com a identificação e a caracterização de todos os componentes de um produto biocida é particularmente importante, devendo ser incluída nas secções I a IV e definindo a base para a avaliação dos potenciais impactos na saúde humana e no ambiente.
+
+2. Quando um determinado dado for desnecessário em virtude da natureza do microrganismo, será aplicável o n.º 5 do artigo 8.º
+
+3. As informações poderão ser baseadas em dados já existentes, desde que para tal seja dada uma justificação considerada aceitável pelas autoridades competentes. As disposições da Directiva 67/548/CEE e da Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^54^](http://publications.europa.eu/resource/cellar/52055d70-dffa-48c5-836f-4fe756df6fd6.0016.03/DOC_1#E0056)), em particular, serão utilizadas sempre que possível para reduzir ao mínimo os ensaios com animais.
+
+4. Quando sejam efectuados ensaios, deve ser fornecida uma descrição pormenorizada (especificação) do material utilizado e das suas impurezas, como previsto na rubrica II. Quando necessário, os dados referidos nos anexos II B e III B serão exigíveis para todos os componentes químicos do produto biocida que sejam relevantes do ponto de vista da toxicologia/ecotoxicologia, em especial se esses componentes forem substâncias potencialmente perigosas, tal como definidas na alínea e) do n.º 1 do artigo 2.º
+
+5. Quando esteja em causa uma nova preparação, pode ser aceitável a extrapolação do anexo IV A, desde que sejam também avaliados todos os possíveis efeitos dos componentes, sobretudo no que diz respeito à patogenicidade e infecciosidade.

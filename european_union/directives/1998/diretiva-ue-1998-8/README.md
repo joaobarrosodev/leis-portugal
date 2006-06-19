@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-04-24 | Directiva 98/8/CE do Parlamento Europeu e do Conselho de 16 de Fevereiro de 1998 |
+| 2006-06-19 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |

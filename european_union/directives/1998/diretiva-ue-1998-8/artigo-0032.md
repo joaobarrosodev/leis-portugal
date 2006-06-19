@@ -1,0 +1,3 @@
+###### Artigo 32.º — Cláusula de salvaguarda
+
+Sempre que um Estado-membro tenha razões válidas para considerar que um produto biocida que autorizou, registou ou deveria autorizar ou registar, nos termos dos artigos 3.º ou 3.ºA, constitui um risco inaceitável para a saúde humana ou animal, ou para o ambiente, pode restringir ou proibir provisoriamente a utilização ou a venda desse produto no seu território. Esse Estado-membro deve informar imediatamente a Comissão e os outros Estados-membros de tal medida e indicar as razões da sua decisão. Deverá ser tomada uma decisão sobre a matéria no prazo de 90 dias, de acordo com o procedimento previsto no n.º 3 do artigo 28.º
