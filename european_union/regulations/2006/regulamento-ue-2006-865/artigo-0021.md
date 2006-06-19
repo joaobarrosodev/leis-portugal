@@ -1,0 +1,5 @@
+###### Artigo 21.º — Licenças de importação emitidas para espécimes de espécies incluídas no anexo I da convenção e constantes do anexo A do Regulamento (CE) n.º 338/97
+
+No caso de uma licença de importação emitida para espécimes de espécies incluídas no anexo I da convenção e constantes do anexo A do Regulamento (CE) n.º 338/97, a «cópia destinada ao país de exportação ou de reexportação» pode ser devolvida ao requerente para apresentação à autoridade administrativa do país de exportação ou de reexportação para efeitos de emissão de uma licença de exportação ou de um certificado de reexportação. Em conformidade com a subalínea ii) da alínea b) do n.º 1 do artigo 4.º do citado regulamento, o original da licença de importação será retido até à apresentação da licença de exportação ou do certificado de reexportação correspondente.
+
+No caso de a «cópia destinada ao país de exportação ou de reexportação» não lhe ser devolvida, o requerente receberá uma declaração escrita certificando que será emitida uma licença de importação e em que condições.

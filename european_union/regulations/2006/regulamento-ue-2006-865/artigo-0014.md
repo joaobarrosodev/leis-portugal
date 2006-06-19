@@ -1,0 +1,5 @@
+###### Artigo 14.º — Validade dos documentos de países terceiros
+
+No caso da introdução de espécimes na Comunidade, os documentos exigidos de países terceiros só serão considerados válidos quando emitidos para exportação ou reexportação do país em causa e utilizados para esse fim antes do último dia do seu prazo de validade e quando utilizados para introdução de espécimes na Comunidade no prazo máximo de seis meses a contar da sua data de emissão.
+
+Todavia, os certificados de origem para espécimes das espécies enumeradas no anexo C do Regulamento (CE) n.º 338/97 podem ser utilizados para fins da sua introdução na Comunidade durante um período de 12 meses a contar da data da sua emissão e os certificados de exposição itinerante e certificados de propriedade pessoal podem ser utilizados para fins da sua introdução na Comunidade e para fins de pedido de certificados em conformidade com os artigos 30.º e 37.º do presente regulamento durante um período de três anos a contar da data da sua emissão.

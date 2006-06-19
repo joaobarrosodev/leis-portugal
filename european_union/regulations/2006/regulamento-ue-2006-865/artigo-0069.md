@@ -1,0 +1,31 @@
+###### Artigo 69.º — Relatórios sobre as importações, exportações e reexportações
+
+1. Os Estados-Membros recolherão dados sobre as importações para a Comunidade e as exportações e reexportações da Comunidade efectuadas com base nas licenças e certificados emitidos pelas suas autoridades administrativas, independentemente do local de introdução ou (re)exportação.
+
+Em conformidade com o disposto na alínea a) do n.º 4 do artigo 15.º do Regulamento (CE) n.º 338/97, os Estados-Membros comunicarão à Comissão, em suporte informático, de acordo com o calendário estabelecido no n.º 4 do presente artigo, todos os dados relativos ao ano civil anterior respeitantes às espécies dos anexos A, B e C do citado regulamento, tendo em conta as «Directrizes para a preparação e apresentação dos relatórios anuais CITES» publicadas pelo secretariado da convenção.
+
+Os relatórios incluirão informações sobre as remessas apreendidas e confiscadas.
+
+2. Os dados referidos no n.º 1 serão apresentados em duas partes distintas:
+
+a) Uma parte sobre a importação, a exportação e a reexportação de espécimes das espécies incluídas nos anexos da convenção;
+
+b) Uma parte sobre a importação, a exportação e a reexportação de espécimes de outras espécies incluídas nos anexos A, B e C do Regulamento (CE) n.º 338/97 e sobre a introdução na Comunidade de espécimes das espécies incluídas no anexo D do mesmo regulamento.
+
+3. No que se refere às importações de remessas que incluam animais vivos, os Estados-Membros conservarão, na medida do possível, um registo das percentagens de espécimes das espécies referidas nos anexos A e B do Regulamento (CE) n.º 338/97 encontrados mortos no momento da sua introdução na Comunidade.
+
+4. As informações referidas nos n.^os^ 1, 2 e 3 serão comunicados à Comissão por espécie e por país de (re)exportação, relativamente a cada ano civil, antes de 15 de Junho do ano seguinte.
+
+5. As informações referidas na alínea c) do n.º 4 do artigo 15.º do Regulamento (CE) n.º 338/97 incluirão pormenores sobre as medidas legislativas, regulamentares e administrativas adoptadas para aplicar e executar as disposições desse regulamento e as do presente regulamento.
+
+Além disso, os Estados-Membros devem comunicar os seguintes dados:
+
+a) Pessoas e entidades registadas em conformidade com os artigos 18.º e 19.º do presente regulamento;
+
+b) Instituições científicas registadas em conformidade com o artigo 60.º do presente regulamento;
+
+c) Criadores aprovados em conformidade com o artigo 63.º do presente regulamento;
+
+d) Estabelecimentos de (re)embalagem de caviar licenciados em conformidade com o n.º 7 do artigo 66.º do presente regulamento;
+
+e) A utilização de certificados fitossanitários em conformidade com o artigo 17.º do presente regulamento.
