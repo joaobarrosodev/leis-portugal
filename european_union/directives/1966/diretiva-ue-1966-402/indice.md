@@ -106,8 +106,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/93dddfcc-0526-47ea-be2a-89030fc37e37.0017.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1760/64.
+> ([^1^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1760/64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/93dddfcc-0526-47ea-be2a-89030fc37e37.0017.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacçao que lhe foi dada pala Decisão 2000/441/CE da Comissão (JO L 176 de 15.7.2000, p. 50).
+> ([^2^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacçao que lhe foi dada pala Decisão 2000/441/CE da Comissão (JO L 176 de 15.7.2000, p. 50).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/93dddfcc-0526-47ea-be2a-89030fc37e37.0017.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.

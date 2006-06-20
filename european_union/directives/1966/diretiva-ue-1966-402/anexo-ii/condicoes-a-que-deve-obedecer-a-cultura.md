@@ -54,7 +54,7 @@ C. Híbridos de centeioAs sementes só serão declaradas sementes certificadas s
 | [▼M8](http://publications.europa.eu/resource/celex/31978L0387) |  |  |  |  |  |  |  |  |  |
 | *Zea mays* | 90 | 98 | 0 |  |  |  |  |  |  |
 
-| 3. | A quantidade de organismos prejudiciais que diminuem a eficiência das sementes deve ser tão reduzida quando possível. Em especial, as sementes devem obedecer às seguintes normas relativamente ao *Claviceps purpurea* (número máximo de exclerotos ou fragmentos de esclerotos numa amostra com peso definido na coluna 3 do anexo III): Categoria *Claviceps purpures* 1 2 Cereais, excluindo os híbridos de centeio: — sementes de base 1 — sementes certificadas 3 Híbridos de centeio: — sementes de base 1 — sementes certificadas 4 [()](http://publications.europa.eu/resource/cellar/93dddfcc-0526-47ea-be2a-89030fc37e37.0017.03/DOC_1#E0004) (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |
+| 3. | A quantidade de organismos prejudiciais que diminuem a eficiência das sementes deve ser tão reduzida quando possível. Em especial, as sementes devem obedecer às seguintes normas relativamente ao *Claviceps purpurea* (número máximo de exclerotos ou fragmentos de esclerotos numa amostra com peso definido na coluna 3 do anexo III): Categoria *Claviceps purpures* 1 2 Cereais, excluindo os híbridos de centeio: — sementes de base 1 — sementes certificadas 3 Híbridos de centeio: — sementes de base 1 — sementes certificadas 4 [()](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#E0004) (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |
 | --- | --- |
 | Categoria | *Claviceps purpures* |
 | 1 | 2 |
@@ -63,5 +63,5 @@ C. Híbridos de centeioAs sementes só serão declaradas sementes certificadas s
 | — sementes certificadas | 3 |
 | Híbridos de centeio: |  |
 | — sementes de base | 1 |
-| — sementes certificadas | 4 [()](http://publications.europa.eu/resource/cellar/93dddfcc-0526-47ea-be2a-89030fc37e37.0017.03/DOC_1#E0004) |
+| — sementes certificadas | 4 [()](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#E0004) |
 | (^1^)A presença de cinco esclerotos ou fragmentos de esclerotos numa amostra com o peso prescrito deve ser considerada em conformidade com as normas, sempre que uma segunda amostra de mesmo peso contenha, no máximo, quatro esclerotos ou fragmentos de esclerotos. |  |
