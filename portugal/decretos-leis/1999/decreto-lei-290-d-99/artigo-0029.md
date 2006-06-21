@@ -4,7 +4,7 @@
 
 a) Nome ou denominação do titular da assinatura e outros elementos necessários para a sua identificação inequívoca e, quando existam poderes de representação, o nome do seu representante ou representantes habilitados, ou um pseudónimo distintivo do titular da assinatura, claramente mencionado como tal;
 
-b) Nome e assinatura electrónica qualificada da entidade certificadora, bem como a indicação do país onde se encontra estabelecida;
+b) Nome e assinatura electrónica avançada da entidade certificadora, bem como indicação do país onde se encontra estabelecida;
 
 c) Dados de verificação de assinatura correspondentes aos dados de criação de assinatura detidos pelo titular;
 
@@ -23,5 +23,7 @@ i) Eventual referência a uma qualidade específica do titular da assinatura, em
 j) Indicação de que é emitido como certificado qualificado.
 
 2 - A pedido do titular podem ser incluídas no certificado de assinatura ou em certificado complementar informações relativas a poderes de representação conferidos ao titular por terceiro, à sua qualificação profissional ou a outros atributos, mediante fornecimento da respectiva prova, ou com a menção de se tratar de informações não confirmadas.
+
+> Alterado pelo/a [Decreto-Lei n.º 165/2004 - Diário da República n.º 157/2004, Série I-A de 2004-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2004-517375), em vigor a partir de 2004-06-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2003 - Diário da República n.º 79/2003, Série I-A de 2003-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2003-232885), em vigor a partir de 2003-04-04
