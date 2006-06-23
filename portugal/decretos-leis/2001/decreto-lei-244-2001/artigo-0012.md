@@ -1,9 +1,9 @@
-###### Artigo 12.º — Recursos financeiros
+###### Artigo 12.º — Autoridade de pagamento
 
-No âmbito da aplicação do Programa LEADER + compete à Direcção-Geral do Tesouro:
+No âmbito de aplicação do Programa LEADER + e no que se refere aos recursos financeiros, compete ao IDRHa, enquanto autoridade de pagamento, o seguinte:
 
-a) Movimentar e gerir a conta de operações de tesouraria relativas à aplicação dos recursos comunitários provenientes do Programa LEADER +;
+a) Movimentar e gerir as contas relativas à aplicação dos recursos comunitários e nacionais provenientes do LEADER +, abertas para o efeito junto da Direcção-Geral do Tesouro;
 
-b) Processar o pagamento dos recursos recebidos da Comunidade referente ao Programa LEADER +, ordenado pelo organismo intermediário;
+b) Processar o pagamento dos recursos recebidos da Comunidade referentes ao Programa LEADER +, ordenado pelo organismo intermediário.
 
-c) Informar o organismo intermediário dos processamentos e pagamentos efectuados.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 119/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2006-370980), publicado em 2006-06-22.

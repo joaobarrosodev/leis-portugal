@@ -22,9 +22,9 @@
 
 [Artigo 10.º — Comissões regionais de acompanhamento](artigo-0010.md)
 
-[Artigo 11.º — Grupos de acção local](artigo-0011.md)
+[Artigo 11.º — Execução do Programa](artigo-0011.md)
 
-[Artigo 12.º — Recursos financeiros](artigo-0012.md)
+[Artigo 12.º — Autoridade de pagamento](artigo-0012.md)
 
 [Artigo 13.º — Regulamentação do Programa](artigo-0013.md)
 
