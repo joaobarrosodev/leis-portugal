@@ -36,4 +36,8 @@ j) Chinchorro (para a captura de enguia);
 
 l) Sertela, remolhão ou minhoqueiro (para a captura de enguia).
 
+m) Engaço, para a captura de mexilhão.
+
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 575/2006 - Diário da República n.º 116/2006, Série I-B de 2006-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/575-2006-345171), em vigor a partir de 2006-06-24

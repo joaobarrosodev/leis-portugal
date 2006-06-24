@@ -2,17 +2,19 @@
 
 (a que se refere o n.º 3 do artigo 4.º)
 
-1 - Agulheira ou branqueira
+1 - Redes de tresmalho de deriva
 
 Descrição: rede de emalhar de três panos (tresmalho) de deriva.
 
 Características:
 
-Comprimento máximo da rede - 100 m;
+Comprimento máximo da rede - 300 m;
 
 Altura máxima da rede - 2 m;
 
-Malhagem mínima do pano central (miúdo) - 40 mm.
+Malhagem mínima do pano central (miúdo) - 70 mm;
+
+Número máximo de redes a bordo - 1.
 
 2 - Amostra, corrico ou corripo
 
@@ -24,21 +26,25 @@ Abertura mínima do anzol - 8 mm.
 
 3 - Berbigoeira
 
-Descrição: travessa de ferro com dentes, tendo a meio uma vara para servir de cabo e ligado um arco onde entralha o saco da rede.
+Descrição: travessa de ferro com dentes, tendo a meio uma vara para servir de cabo e ligado a um arco onde entralha o saco da rede.
+
+Pode ser usado, a partir de embarcação ou a pé, por pescador apeado.
 
 Características:
 
-Comprimento máximo da travessa - 1,3 m;
+Comprimento máximo da travessa - 1 m;
 
-Número máximo de dentes - 30;
+Número máximo de dentes - 48;
 
-Comprimento máximo dos dentes - 15 cm;
+Comprimento máximo dos dentes - 10 cm;
 
-Comprimento máximo da vara - 8 m;
+Espaçamento mínimo entre dentes - 1,5 cm;
 
-Diâmetro máximo do saco - 1 m;
+Malhagem mínima do saco - 35 mm;
 
-Malhagem mínima do saco - 35 mm.
+Comprimento máximo do saco - 1,5 m;
+
+Comprimento máximo da vara - 12 m.
 
 4 - Camboa
 
@@ -96,13 +102,15 @@ Número máximo de aparelhos por embarcação - 12.
 
 8 - Galricho
 
-Descrição: armadilha constituída por um saco de rede distendido a intervalos regulares por aros e calada por duas varas que se lhe prendem aos extremos; interiormente tem bocas ou endiches, mantidos em posição por pequenos cabos ligados ao interior do saco.
+Descrição: armadilha constituída por um saco de rede distendido a intervalos regulares por aros, calada por uma tralha que se lhe prende nos extremos e tendo interiormente bocas mantidas em posição por cabos ligados ao interior do saco. A arte deve ser assinalada com bóias de presença, com a inscrição da matrícula da embarcação.
 
 Características:
 
-Comprimento da armadilha - 70 cm;
+Comprimento máximo do saco - 70 cm;
 
-Malhagem mínima da rede - 20 mm.
+Malhagem mínima da rede - 16 mm;
+
+Número máximo por embarcação - 50.
 
 9 - Nassa para camarão ou camaroeira
 
@@ -114,20 +122,40 @@ Diâmetro máximo do aro - 50 cm;
 
 Altura máxima do saco - 40 cm;
 
-Malhagem mínima do saco - 18 cm.
+Malhagem mínima do pano central (miúdo) - 18 cm;
+
+Número máximo de nassas por embarcação - 20.
 
 10 - Sertela, remolhão ou minhoqueiro
 
 Descrição: cana de bambu, com uma vara mais delgada na extremidade, da qual se pendura um novelo de minhocas.
 
-11 - Solheira
+11 - Redes de tresmalho de fundo
 
 Descrição: rede de emalhar de três panos (tresmalho) fundeada.
 
 Características:
 
-Comprimento máximo da rede - 500 m;
+Comprimento máximo de cada rede - 50 m;
 
-Altura máxima da rede - 60 cm;
+Número máximo de redes por caçada - 8;
 
-Malhagem mínima do pano central (miúdo) - 100 mm.
+Número máximo de caçadas - 2;
+
+Altura máxima da rede - 75 cm;
+
+Malhagem mínima do pano central (miúdo) - 80 mm.
+
+12 - Engaço
+
+Descrição: engaço em ferro com cinco dentes, tendo a meio uma vara para servir de cabo, sem saco.
+
+Características:
+
+Comprimento máximo dos dentes - 33 cm;
+
+Número máximo de dentes - 5;
+
+Comprimento máximo da vara - 8 m.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 575/2006 - Diário da República n.º 116/2006, Série I-B de 2006-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/575-2006-345171), em vigor a partir de 2006-06-24
