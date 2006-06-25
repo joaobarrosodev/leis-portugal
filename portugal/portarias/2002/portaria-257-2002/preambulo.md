@@ -14,7 +14,9 @@ Nos termos do disposto na [Lei n.º 46/86](https://diariodarepublica.pt/dr/detal
 
 Manda o Governo, pelos Ministros da Economia e da Educação, o seguinte:
 
-1.º São aprovados os planos curriculares dos cursos de Alojamento Hoteleiro, de Cozinha, de Restaurante/Bar e de Turismo, promovidos pelo INFTUR e ministrados pelos estabelecimentos de ensino dele dependentes, designados por escolas de hotelaria e turismo, constantes do anexo I da presente portaria, que dela faz parte integrante.
+1.º São aprovados os planos curriculares dos cursos de Alojamento Hoteleiro, de Cozinha, de Restaurante/Bar e de Turismo promovidos pelo INFTUR e ministrados pelos estabelecimentos dele dependentes, designados por escolas de hotelaria e turismo, e pela Escola Profissional de Hotelaria e Turismo da Madeira, constantes do anexo I da [Portaria n.º 257/2002](https://diariodarepublica.pt/dr/detalhe/portaria/257-2002-265288), de 13 de Março, que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 582/2006](https://diariodarepublica.pt/dr/detalhe/portaria/582-2006-345313), publicado em 2006-06-20.
 
 2.º Estes cursos destinam-se a jovens habilitados com o 9.º ano de escolaridade completo e capacitados para a frequência integral das respectivas componentes de formação tecnológica e prática em contexto de trabalho.
 
