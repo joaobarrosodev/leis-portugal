@@ -1,0 +1,15 @@
+O Regulamento (CE) n.º [1782/2003](http://data.europa.eu/eli/reg/2003/1782/oj?locale=pt), do Conselho, de 29 de Setembro, alterado pelo Regulamento (CE) n.º [864/2004](http://data.europa.eu/eli/reg/2004/864/oj?locale=pt), do Conselho, de 29 de Abril, veio determinar as condições da integração do regime de ajuda à produção de tabaco no sistema de pagamento único, alterando, em consequência, o Regulamento (CEE) n.º [2075/92](http://data.europa.eu/eli/reg/1992/2075/oj?locale=pt), do Conselho, de 30 de Junho, que estabelece a Organização Comum de Mercado no sector do tabaco em rama.
+
+Aplicando-se, a partir da colheita de 2006, este novo regime, e considerando-se revogado o anterior sistema de prémio, bem como as disposições relativas ao controlo da produção definidas no Regulamento (CEE) n.º [2075/92](http://data.europa.eu/eli/reg/1992/2075/oj?locale=pt), do Conselho, de 30 de Junho, deixa de fazer sentido manter a vigência do Despacho Normativo n.º 17/2001, de 6 de Abril, em sede de direito nacional.
+
+Porém, com o objectivo de facilitar o ajustamento da produção nas regiões onde se realiza a cultura do tabaco, a Comissão Europeia permitiu que os Estados membros pudessem manter 60% do montante da ajuda ligada à produção, tendo sido então determinado, através do Despacho Normativo n.º 41/2005, de 12 de Agosto, o desligamento de 50% do valor da ajuda.
+
+Nestes termos, importa estabelecer as regras gerais relativas à ajuda directa à produção, dentro dos limites estabelecidos pelo artigo 110.ºL do Regulamento (CE) n.º [1782/2003](http://data.europa.eu/eli/reg/2003/1782/oj?locale=pt), estabelecendo-se as condições e procedimentos necessários à aprovação das empresas de primeira transformação de tabaco, bem como ao reconhecimento de novos agrupamentos de produtores de tabaco.
+
+Relativamente a estes, mantém-se a terminologia anteriormente utilizada, apesar da alteração regulamentar que os passa a referenciar como associações, dada a evidente sinonímia jurídica comunitária da nomenclatura e a sua possível divergência em sede de direito puramente nacional.
+
+Por último, importa ainda referir que, ao abrigo do disposto no artigo 70.º do Regulamento (CE) n.º [1782/2003](http://data.europa.eu/eli/reg/2003/1782/oj?locale=pt), do Conselho, de 29 de Setembro, Portugal optou por excluir do regime de pagamento único a Região Autónoma dos Açores, daí resultando a necessidade de fixação de um limite máximo orçamental relativo ao pagamento directo para aquela região, através de legislação comunitária especial.
+
+Deste modo, enquanto não for adoptada a referida legislação para enquadramento da situação, aplicar-se-á também à Região Autónoma dos Açores o disposto no presente despacho.
+
+Assim, ao abrigo do disposto no capítulo 10C do título IV do Regulamento (CE) n.º [1782/2003](http://data.europa.eu/eli/reg/2003/1782/oj?locale=pt), do Conselho, de 29 de Setembro, e no capítulo 17C do Regulamento (CE) n.º [1973/2004](http://data.europa.eu/eli/reg/2004/1973/oj?locale=pt), da Comissão, de 29 de Outubro, determina-se o seguinte:
