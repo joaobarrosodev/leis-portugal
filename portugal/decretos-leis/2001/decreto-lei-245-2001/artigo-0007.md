@@ -1,25 +1,25 @@
-###### Artigo 7.º — Observatório da prevenção
+###### Artigo 7.º — Observatório da Prevenção
 
-1 - É criado o Observatório da Prevenção, com a natureza de comissão especializada do CNHST, cuja função principal é a de prestar apoio ao Conselho, o qual poderá suscitar a sua intervenção, designadamente no desenvolvimento das seguintes tarefas:
+1 - Por deliberação do CNHST, pode ser criado um Observatório da Prevenção, com a natureza de grupo de trabalho de apoio, de objectivos e duração previamente definidos, com vista ao desenvolvimento das seguintes tarefas:
 
-a) Monitorização da execução das políticas de prevenção e combate à sinistralidade laboral, em particular dos níveis de execução e de eficácia do PNAP;
+a) Identificação e análise de deficiências, obstáculos e problemas de efectividade das políticas e da legislação relativa à prevenção e combate à sinistralidade laboral e aos serviços de prevenção das empresas;
 
-b) Identificação e análise de deficiências, obstáculos e problemas de efectividade das políticas e da legislação relativa à prevenção e combate à sinistralidade laboral e aos serviços de prevenção das empresas;
+b) Identificação de boas práticas empresariais no âmbito da prevenção de riscos profissionais e respectiva divulgação;
 
-c) Identificação das áreas prioritárias de intervenção político-legislativa;
+c) Avaliação dos custos económicos e sociais dos acidentes de trabalho e das doenças profissionais, bem como dos benefícios resultantes de medidas para um ambiente de trabalho saudável;
 
-d) Identificação de boas práticas empresariais no âmbito da prevenção de riscos profissionais e respectiva divulgação;
+d) Tratamento, informação e divulgação de dados estatísticos.
 
-e) Avaliação dos custos económicos e sociais dos acidentes de trabalho e das doenças profissionais, bem como dos benefícios resultantes de medidas para um ambiente de trabalho saudável;
+2 - O programa e a duração anual de funcionamento do Observatório de Prevenção são definidos no âmbito do CNHST, que propõe a respectiva orçamentação ao ministério com responsabilidades na área laboral.
 
-f) Identificação e análise de causas de incumprimento da legislação sobre higiene e segurança no trabalho e proposição de medidas para melhorar a eficácia da fiscalização;
+3 - O Observatório da Prevenção tem composição variável, consoante a natureza dos objectivos a atingir, a designar pelo CNHST, não podendo a sua composição ultrapassar seis elementos.
 
-g) Tratamento, informação e divulgação de dados estatísticos.
+4 - A coordenação dos trabalhos a desenvolver pelo Observatório da Prevenção cabe ao CNHST.
 
-2 - O Observatório da Prevenção será de composição tripartida, a designar pelo CNHST.
+5 - As verbas a afectar aos projectos a desenvolver pelo Observatório de Prevenção são suportadas pelo orçamento do serviço com competências na área da prevenção.
 
-3 - O programa do Observatório será definido no âmbito do CNHST, que proporá a respectiva orçamentação ao Ministério do Trabalho e da Solidariedade.
+6 - Os elementos referidos no n.º 3 são designados de entre os quadros afectos à Administração Pública.
 
-4 - O funcionamento do Observatório da Prevenção será objecto de regulamento interno, a aprovar por despacho do Ministro do Trabalho e da Solidariedade, sob proposta do CNHST.
+7 - Quando tal se revele mais adequado à natureza dos objectivos a atingir, o CNHST pode deliberar que as tarefas previstas no n.º 1 sejam desenvolvidas por via de acordo celebrado com entidade terceira.
 
-5 - As verbas a afectar aos projectos a desenvolver pelo Observatório serão suportadas pelo orçamento do IDICT.
+> Alterado pelo/a [Decreto-Lei n.º 121/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2006-370982), publicado em 2006-06-22.

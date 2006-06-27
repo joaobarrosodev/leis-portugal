@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Regulamento](artigo-0006.md)
 
-[Artigo 7.º — Observatório da prevenção](artigo-0007.md)
+[Artigo 7.º — Observatório da Prevenção](artigo-0007.md)
 
 [Artigo 8.º — Comissão de acompanhamento](artigo-0008.md)
 
