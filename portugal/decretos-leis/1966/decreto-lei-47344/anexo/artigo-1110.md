@@ -1,11 +1,9 @@
-###### Artigo 1110.º — (Incomunicabilidade do arrendamento)
+###### Artigo 1110.º — Duração, denúncia ou oposição à renovação
 
-1. Seja qual for o regime matrimonial, a posição do arrendatário não se comunica ao cônjuge e caduca por sua morte, sem prejuízo do disposto no artigo seguinte.
+1 - As regras relativas à duração, denúncia e oposição à renovação dos contratos de arrendamento para fins não habitacionais são livremente estabelecidas pelas partes, aplicando-se, na falta de estipulação, o disposto quanto ao arrendamento para habitação.
 
-2. Obtido o divórcio ou a separação judicial de pessoas e bens, podem os cônjuges acordar em que a posição de arrendatário fique pertencendo a qualquer deles.
+2 - Na falta de estipulação, o contrato considera-se celebrado com prazo certo, pelo período de 10 anos, não podendo o arrendatário denunciá-lo com antecedência inferior a um ano.
 
-3. Na falta de acordo, cabe ao tribunal decidir, tendo em conta a situação patrimonial dos cônjuges, as circunstâncias de facto relativas à ocupação da casa, o interesse dos filhos, a culpa imputada ao arrendatário na separação ou divórcio, o facto de ser o arrendamento anterior ou posterior ao casamento, e quaisquer outras razões atendíveis; estando o processo pendente no tribunal de menores, cabe a este a decisão.
-
-4. A transferência do direito ao arrendamento para o cônjuge do arrendatário, por efeito de acordo ou decisão judicial, deve ser notificada oficiosamente ao senhorio.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)

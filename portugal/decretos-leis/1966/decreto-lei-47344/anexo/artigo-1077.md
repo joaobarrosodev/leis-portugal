@@ -1,7 +1,17 @@
-###### Artigo 1077.º — (Caducidade por expropriação)
+###### Artigo 1077.º — Actualização de rendas
 
-1. Caducando o contrato em consequência de expropriação por utilidade pública, o arrendamento é considerado como encargo autónomo para o efeito de o arrendatário ser indemnizado pelo expropriante; na indemnização, além do valor dos frutos pendentes ou das colheitas inutilizadas, acrescido das importâncias devidas por benfeitorias, será considerado o prejuízo do arrendatário pela cessação da exploração, em função do tempo que faltar para o termo do contrato e até ao limite máximo de quatro vezes o valor da renda anual.
+1 - As partes estipulam, por escrito, a possibilidade de actualização da renda e o respectivo regime.
 
-2. Se a expropriação for parcial, o arrendatário pode optar pela resolução do contrato ou pela diminuição proporcional da renda, independentemente dos direitos facultados no número anterior em relação à parte expropriada.
+2 - Na falta de estipulação, aplica-se o seguinte regime:
+
+a) A renda pode ser actualizada anualmente, de acordo com os coeficientes de actualização vigentes;
+
+b) A primeira actualização pode ser exigida um ano após o início da vigência do contrato e as seguintes, sucessivamente, um ano após a actualização anterior;
+
+c) O senhorio comunica, por escrito e com a antecedência mínima de 30 dias, o coeficiente de actualização e a nova renda dele resultante;
+
+d) A não actualização prejudica a recuperação dos aumentos não feitos, podendo, todavia, os coeficientes ser aplicados em anos posteriores, desde que não tenham passado mais de três anos sobre a data em que teria sido inicialmente possível a sua aplicação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

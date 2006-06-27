@@ -1,9 +1,15 @@
-###### Artigo 1072.º — (Benfeitorias feitas pelo senhorio)
+###### Artigo 1072.º — Uso efectivo do locado
 
-1. O senhorio pode fazer no prédio benfeitorias úteis ou voluptuárias com o consentimento do arrendatário ou com autorização judicial.
+1 - O arrendatário deve usar efectivamente a coisa para o fim contratado, não deixando de a utilizar por mais de um ano.
 
-2. O senhorio indemnizará o arrendatário pelo prejuízo que as obras lhe causem.
+2 - O não uso pelo arrendatário é lícito:
 
-3. Se das benfeitorias consentidas por escrito pelo arrendatário ou judicialmente autorizadas resultar aumento da produtividade do prédio, o senhorio tem o direito de exigir um acréscimo proporcional da renda.
+a) Em caso de força maior ou de doença;
+
+b) Se a ausência, não perdurando há mais de dois anos, for devida ao cumprimento de deveres militares ou profissionais do próprio, do cônjuge ou de quem viva com o arrendatário em união de facto;
+
+c) Se a utilização for mantida por quem, tendo direito a usar o locado, o fizesse há mais de um ano.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

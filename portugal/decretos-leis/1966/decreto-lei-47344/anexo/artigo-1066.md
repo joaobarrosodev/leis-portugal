@@ -1,9 +1,11 @@
-###### Artigo 1066.º — (Não renovação do contrato)
+###### Artigo 1066.º — Arrendamentos mistos
 
-1. O facto de o contrato não ser renovado não isenta o arrendatário do dever de assegurar, para o futuro, a produtividade normal do prédio.
+1 - O arrendamento conjunto de uma parte urbana e de uma parte rústica é havido por urbano quando essa seja a vontade dos contratantes.
 
-2. Este dever não compreende a prática de actos de que o arrendatário não possa já tirar proveito; mas, neste caso, ele é obrigado a permitir que o senhorio tome as providências necessárias para assegurar a produtividade do prédio, sem prejuízo da indemnização a que tenha direito pelos danos sofridos.
+2 - Na dúvida, atende-se, sucessivamente, ao fim principal do contrato e à renda que os contratantes tenham atribuído a cada uma delas.
 
-3. Devem ser observados os usos locais quanto às providências referidas no número anterior.
+3 - Na falta ou insuficiência de qualquer dos critérios referidos no número anterior, o arrendamento tem-se por urbano.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

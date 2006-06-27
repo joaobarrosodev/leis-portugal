@@ -1,11 +1,7 @@
-###### Artigo 1065.º — (Prazo)
+###### Artigo 1065.º — Imóveis mobilados e acessórios
 
-1. Os arrendamentos rurais não podem ser celebrados por menos de seis anos; se for estabelecida duração mais curta, valem por aquele prazo.
+A locação de imóveis mobilados e seus acessórios presume-se unitária, originando uma única renda e submetendo-se à presente secção.
 
-2. Findo o prazo mínimo, ou o prazo convencionado, se for superior, entende-se renovado o contrato por mais três anos, e assim sucessivamente, se nenhuma das partes o tiver denunciado.
-
-3. A renovação contratual nunca pode ser feita por prazo inferior a três anos.
-
-4. Os arrendamentos para fins silvícolas podem ser celebrados pelo prazo máximo de noventa e nove anos; se forem convencionados prazos superiores, serão reduzidos a esse limite.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

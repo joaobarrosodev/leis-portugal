@@ -1,5 +1,13 @@
-###### Artigo 1081.º — (Pagamento da renda em prestações)
+###### Artigo 1081.º — Efeitos da cessação
 
-Nos arrendamentos ao cultivador directo, quando se verifique alguma das circunstâncias previstas no artigo 1069.º, o tribunal pode autorizar que a renda reduzida seja paga em prestações.
+1 - A cessação do contrato torna imediatamente exigível, salvo se outro for o momento legalmente fixado ou acordado pelas partes, a desocupação do local e a sua entrega, com as reparações que incumbam ao arrendatário.
+
+2 - Com antecedência não superior a três meses sobre a obrigação de desocupação do local, o senhorio pode exigir ao arrendatário a colocação de escritos, quando correspondam aos usos da terra.
+
+3 - O arrendatário deve, em qualquer caso, mostrar o local a quem o pretender tomar de arrendamento durante os três meses anteriores à desocupação, em horário acordado com o senhorio.
+
+4 - Na falta de acordo, o horário é, nos dias úteis, das 17 horas e 30 minutos às 19 horas e 30 minutos e, aos sábados e domingos, das 15 às 19 horas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

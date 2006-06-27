@@ -1,9 +1,7 @@
-###### Artigo 1080.º — (Prazo)
+###### Artigo 1080.º — Imperatividade
 
-1. O prazo mínimo de duração dos arrendamentos ao cultivador directo é de um ano.
+O disposto nesta subsecção tem natureza imperativa, salvo disposição legal em contrário.
 
-2. O prazo de renovação legal é igualmente de um ano, mesmo que tenha sido estipulado prazo superior para o arrendamento.
-
-3. O senhorio não pode opor-se às três primeiras renovações anuais.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30

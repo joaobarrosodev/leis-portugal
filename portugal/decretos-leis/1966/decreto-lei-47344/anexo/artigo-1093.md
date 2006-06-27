@@ -1,33 +1,15 @@
-###### Artigo 1093.º — (Casos de resolução)
+###### Artigo 1093.º — Pessoas que podem residir no local arrendado
 
-1. O senhorio só pode resolver o contrato:
+1 - Nos arrendamentos para habitação podem residir no prédio, além do arrendatário:
 
-a) Se o arrendatário não pagar a renda no tempo e lugar próprios nem fizer depósito liberatório;
+a) Todos os que vivam com ele em economia comum;
 
-b) Se usar ou consentir que outrem use o prédio arrendado para fim ou ramo de negócio diverso daquele ou daqueles a que se destina;
+b) Um máximo de três hóspedes, salvo cláusula em contrário.
 
-c) Se aplicar o prédio, reiterada ou habitualmente, a práticas ilícitas, imorais ou desonestas;
+2 - Consideram-se sempre como vivendo com o arrendatário em economia comum a pessoa que com ele viva em união de facto, os seus parentes ou afins na linha recta ou até ao 3.º grau da linha colateral, ainda que paguem alguma retribuição, e bem assim as pessoas relativamente às quais, por força da lei ou de negócio jurídico que não respeite directamente à habitação, haja obrigação de convivência ou de alimentos.
 
-d) Se fizer no prédio, sem consentimento escrito do senhorio, obras que alterem substancialmente a sua estrutura externa ou a disposição interna das suas divisões, ou praticar quaisquer actos que nele causem deteriorações consideráveis, igualmente não consentidas e que não possam justificar-se nos termos dos artigos 1043.º ou 1092.º;
+3 - Consideram-se hóspedes as pessoas a quem o arrendatário proporcione habitação e preste habitualmente serviços relacionados com esta, ou forneça alimentos, mediante retribuição.
 
-e) Se der hospedagem a mais de três pessoas das mencionadas no n.º 3 do artigo 1109.º, quando não seja esse o fim para que o prédio foi arrendado;
-
-f) Se subarrendar ou emprestar, total ou parcialmente, o prédio arrendado, ou ceder a sua posição contratual, nos casos em que estes actos são ilícitos, inválidos por falta de forma ou ineficazes em relação ao senhorio, salvo o disposto no artigo 1049.º;
-
-g) Se cobrar do sublocatário renda superior à que é permitida nos termos do artigo 1062.º;
-
-h) Se conservar encerrado por mais de um ano, consecutivamente, o prédio arrendado para comércio, indústria ou exercício de profissão liberal, salvo caso de força maior ou ausência forçada do arrendatário, que não se prolongue por mais de dois anos;
-
-i) Se conservar o prédio desabitado por mais de um ano, consecutivamente, ou, sendo o prédio destinado a habitação, não tiver nele residência permanente, habite ou não outra casa, própria ou alheia;
-
-j) Se deixar de prestar ao proprietário ou ao senhorio os serviços pessoais que determinaram a ocupação do prédio.
-
-2. Não tem aplicação o disposto na alínea i) do número anterior:
-
-a) Em caso de força maior ou de doença;
-
-b) Se o arrendatário se ausentar por tempo não superior a dois anos, em cumprimento de deveres militares, ou no exercício de outras funções públicas ou de serviço particular por conta de outrem, e bem assim, sem dependência de prazo, se a ausência resultar de comissão de serviço público, civil ou militar, por tempo determinado;
-
-c) Se permanecerem no prédio os familiares do arrendatário.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
