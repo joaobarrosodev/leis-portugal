@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Avaliação de prédios já inscritos na matriz](artigo-0015.md)
 
-[Artigo 16.º — Prédios urbanos não arrendados Actualização do valor patrimonial tributário](artigo-0016.md)
+[Artigo 16.º — Actualização do valor patrimonial tributário](artigo-0016.md)
 
 [Artigo 17.º — Regime transitório para os prédios urbanos arrendados](artigo-0017.md)
 

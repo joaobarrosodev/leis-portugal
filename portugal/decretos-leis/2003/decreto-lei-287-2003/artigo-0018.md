@@ -7,3 +7,5 @@
 3 - Tratando-se de senhorios que sejam pessoas colectivas, a participação referida no n.º 2 é também acompanhada de fotocópia do extracto de conta corrente da correspondente conta de proveitos, nos termos do Plano Oficial de Contabilidade.
 
 4 - A falta de apresentação da participação, a sua apresentação desacompanhada dos elementos probatórios referidos nos n.os 2 e 3, a não declaração, até 31 de Dezembro de 2002, de rendas para efeitos de imposto sobre o rendimento das pessoas singulares e de imposto sobre o rendimento das pessoas colectivas respeitantes ao ano de 2001, ou a divergência entre a renda participada e a renda constante daquelas declarações, bem como a cessação do contrato de arrendamento, determinam a aplicação do regime geral estabelecido no artigo 16.º
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
