@@ -2566,7 +2566,7 @@
 
 [Artigo 1041.º — (Mora do locatário)](anexo/artigo-1041.md)
 
-[Artigo 1042.º — (Depósito das rendas ou alugueres em atraso)](anexo/artigo-1042.md)
+[Artigo 1042.º — Cessação da mora](anexo/artigo-1042.md)
 
 ##### Subsecção III — Restituição da coisa locada
 
@@ -2582,7 +2582,7 @@
 
 ##### Subsecção I — Resolução
 
-[Artigo 1047.º — (Falta de cumprimento por parte do locatário)](anexo/artigo-1047.md)
+[Artigo 1047.º — Resolução](anexo/artigo-1047.md)
 
 [Artigo 1048.º — (Falta de pagamento da renda ou aluguer)](anexo/artigo-1048.md)
 
@@ -2600,7 +2600,7 @@
 
 [Artigo 1054.º — (Renovação do contrato)](anexo/artigo-1054.md)
 
-[Artigo 1055.º — (Denúncia)](anexo/artigo-1055.md)
+[Artigo 1055.º — Oposição à renovação](anexo/artigo-1055.md)
 
 [Artigo 1056.º — (Outra causa de renovação)](anexo/artigo-1056.md)
 
@@ -2622,149 +2622,203 @@
 
 [Artigo 1063.º — (Direitos do locador em relação ao sublocatário)](anexo/artigo-1063.md)
 
-#### Secção VII — Arrendamento rural
+#### Secção VII — Arrendamento de prédios urbanos
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
 
 ##### Subsecção I — Disposições gerais
 
-> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
-
-[Artigo 1064.º — (Noção e disposições aplicáveis)](anexo/artigo-1064.md)
-
-[Artigo 1065.º — (Prazo)](anexo/artigo-1065.md)
-
-[Artigo 1066.º — (Não renovação do contrato)](anexo/artigo-1066.md)
-
-[Artigo 1067.º — (Renda)](anexo/artigo-1067.md)
-
-[Artigo 1068.º — (Mora do arrendatário)](anexo/artigo-1068.md)
-
-[Artigo 1069.º — (Redução da renda)](anexo/artigo-1069.md)
-
-[Artigo 1070.º — (Revisão da renda)](anexo/artigo-1070.md)
-
-[Artigo 1071.º — (Cláusulas proibidas)](anexo/artigo-1071.md)
-
-[Artigo 1072.º — (Benfeitorias feitas pelo senhorio)](anexo/artigo-1072.md)
-
-[Artigo 1073.º — (Denúncia do contrato em consequência de benfeitorias)](anexo/artigo-1073.md)
-
-[Artigo 1074.º — (Benfeitorias feitas pelo arrendatário)](anexo/artigo-1074.md)
-
-[Artigo 1075.º — (Resolução do contrato)](anexo/artigo-1075.md)
-
-[Artigo 1076.º — (Caducidade por morte do arrendatário)](anexo/artigo-1076.md)
-
-[Artigo 1077.º — (Caducidade por expropriação)](anexo/artigo-1077.md)
-
-[Artigo 1078.º — (Subarrendamento)](anexo/artigo-1078.md)
-
-##### Subsecção II — Arrendamento rural ao cultivador directo
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
 
 > Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
 
-[Artigo 1079.º — (Disposições aplicáveis)](anexo/artigo-1079.md)
+[Artigo 1064.º — Âmbito](anexo/artigo-1064.md)
 
-[Artigo 1080.º — (Prazo)](anexo/artigo-1080.md)
+[Artigo 1065.º — Imóveis mobilados e acessórios](anexo/artigo-1065.md)
 
-[Artigo 1081.º — (Pagamento da renda em prestações)](anexo/artigo-1081.md)
+[Artigo 1066.º — Arrendamentos mistos](anexo/artigo-1066.md)
 
-[Artigo 1082.º — (Indemnização por benfeitorias)](anexo/artigo-1082.md)
+[Artigo 1067.º — Fim do contrato](anexo/artigo-1067.md)
+
+[Artigo 1068.º — Comunicabilidade](anexo/artigo-1068.md)
+
+##### Subsecção II — Celebração
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 201/75 - Diário do Governo n.º 88/1975, Série I de 1975-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-1975-162082), em vigor a partir de 1975-04-30
+
+[Artigo 1069.º — Forma](anexo/artigo-1069.md)
+
+[Artigo 1070.º — Requisitos de celebração](anexo/artigo-1070.md)
+
+##### Subsecção III — Direitos e obrigações das partes
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+##### Divisão I — Obrigações não pecuniárias
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1071.º — Limitações ao exercício do direito](anexo/artigo-1071.md)
+
+[Artigo 1072.º — Uso efectivo do locado](anexo/artigo-1072.md)
+
+[Artigo 1073.º — Deteriorações lícitas](anexo/artigo-1073.md)
+
+[Artigo 1074.º — Obras](anexo/artigo-1074.md)
+
+##### Divisão II — Renda e encargos
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1075.º — Disposições gerais](anexo/artigo-1075.md)
+
+[Artigo 1076.º — Antecipação de rendas](anexo/artigo-1076.md)
+
+[Artigo 1077.º — Actualização de rendas](anexo/artigo-1077.md)
+
+[Artigo 1078.º — Encargos e despesas](anexo/artigo-1078.md)
+
+##### Subsecção IV — Cessação
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+##### Divisão I — Disposições comuns
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1079.º — Formas de cessação](anexo/artigo-1079.md)
+
+[Artigo 1080.º — Imperatividade](anexo/artigo-1080.md)
+
+[Artigo 1081.º — Efeitos da cessação](anexo/artigo-1081.md)
+
+##### Divisão II — Cessação por acordo entre as partes
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1082.º — Revogação](anexo/artigo-1082.md)
+
+##### Divisão III — Resolução
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1083.º — Fundamento da resolução](anexo/artigo-1083.md)
+
+[Artigo 1084.º — Modo de operar](anexo/artigo-1084.md)
+
+[Artigo 1085.º — Caducidade do direito de resolução](anexo/artigo-1085.md)
+
+[Artigo 1086.º — Cumulações](anexo/artigo-1086.md)
+
+[Artigo 1087.º — Desocupação](anexo/artigo-1087.md)
+
+##### Subsecção V — Subarrendamento
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+[Artigo 1088.º — Autorização do senhorio](anexo/artigo-1088.md)
+
+[Artigo 1089.º — Caducidade](anexo/artigo-1089.md)
+
+[Artigo 1090.º — Direitos do senhorio em relação ao subarrendatário](anexo/artigo-1090.md)
+
+##### Subsecção VI — Direito de preferência
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+[Artigo 1091.º — Regra geral](anexo/artigo-1091.md)
+
+##### Subsecção VII — Disposições especiais do arrendamento para habitação
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+##### Divisão I — Âmbito do contrato
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1092.º — Indústrias domésticas](anexo/artigo-1092.md)
+
+[Artigo 1093.º — Pessoas que podem residir no local arrendado](anexo/artigo-1093.md)
+
+##### Divisão II — Duração
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1094.º — Tipos de contratos](anexo/artigo-1094.md)
+
+##### Subdivisão I — Contrato com prazo certo
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1095.º — Estipulação de prazo certo](anexo/artigo-1095.md)
+
+[Artigo 1096.º — Renovação automática](anexo/artigo-1096.md)
+
+[Artigo 1097.º — Oposição à renovação deduzida pelo senhorio](anexo/artigo-1097.md)
+
+[Artigo 1098.º — Oposição à renovação ou denúncia pelo arrendatário](anexo/artigo-1098.md)
+
+##### Subdivisão II — Contrato de duração indeterminada
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1099.º — Princípio geral](anexo/artigo-1099.md)
+
+[Artigo 1100.º — Denúncia pelo arrendatário](anexo/artigo-1100.md)
+
+[Artigo 1101.º — Denúncia pelo senhorio](anexo/artigo-1101.md)
+
+[Artigo 1102.º — Denúncia para habitação](anexo/artigo-1102.md)
+
+[Artigo 1103.º — Denúncia justificada](anexo/artigo-1103.md)
+
+[Artigo 1104.º — Confirmação da denúncia](anexo/artigo-1104.md)
+
+##### Divisão III — Transmissão
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+[Artigo 1105.º — Comunicabilidade e transmissão em vida para o cônjuge](anexo/artigo-1105.md)
+
+[Artigo 1106.º — Transmissão por morte](anexo/artigo-1106.md)
+
+[Artigo 1107.º — Comunicação](anexo/artigo-1107.md)
+
+##### Subsecção VIII — Disposições especiais do arrendamento para fins não habitacionais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
+
+[Artigo 1108.º — Âmbito](anexo/artigo-1108.md)
+
+[Artigo 1109.º — Locação de estabelecimento](anexo/artigo-1109.md)
+
+[Artigo 1110.º — Duração, denúncia ou oposição à renovação](anexo/artigo-1110.md)
+
+[Artigo 1111.º — Obras](anexo/artigo-1111.md)
+
+[Artigo 1112.º — Transmissão da posição do arrendatário](anexo/artigo-1112.md)
+
+[Artigo 1113.º — Morte do arrendatário](anexo/artigo-1113.md)
 
 #### Secção VIII — Arrendamento de prédios urbanos e arrendamento de prédios rústicos não abrangidos na secção precedente
 
 > Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-##### Subsecção I — Disposições gerais
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1083.º — (Normas aplicáveis)](anexo/artigo-1083.md)
-
-[Artigo 1084.º — (Arrendamentos mistos)](anexo/artigo-1084.md)
-
-[Artigo 1085.º — (Estabelecimento comercial)](anexo/artigo-1085.md)
-
-[Artigo 1086.º — (Fim do contrato)](anexo/artigo-1086.md)
-
-[Artigo 1087.º — (Prazo)](anexo/artigo-1087.md)
-
-[Artigo 1088.º — (Prova)](anexo/artigo-1088.md)
-
-[Artigo 1089.º — (Quantitativo da renda)](anexo/artigo-1089.md)
-
-[Artigo 1090.º — (Vencimento da renda)](anexo/artigo-1090.md)
-
-[Artigo 1091.º — (Antecipação de renda)](anexo/artigo-1091.md)
-
-[Artigo 1092.º — (Deteriorações lícitas)](anexo/artigo-1092.md)
-
-##### Subsecção II — Resolução do contrato
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1093.º — (Casos de resolução)](anexo/artigo-1093.md)
-
-[Artigo 1094.º — (Prazo)](anexo/artigo-1094.md)
-
-##### Subsecção III — Denúncia do contrato
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1095.º — (Princípio geral)](anexo/artigo-1095.md)
-
-[Artigo 1096.º — (Excepções)](anexo/artigo-1096.md)
-
-[Artigo 1097.º — (Forma e prazo da denúncia)](anexo/artigo-1097.md)
-
-[Artigo 1098.º — (Denúncia para habitação)](anexo/artigo-1098.md)
-
-[Artigo 1099.º — (Indemnização e reocupação do prédio)](anexo/artigo-1099.md)
-
-[Artigo 1100.º — (Denúncia para aumento de capacidade do prédio)](anexo/artigo-1100.md)
-
-##### Subsecção IV — Subarrendamento
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1101.º — (Autorização do senhorio)](anexo/artigo-1101.md)
-
-[Artigo 1102.º — (Caducidade)](anexo/artigo-1102.md)
-
-[Artigo 1103.º — (Direitos do senhorio em relação ao subarrendatário)](anexo/artigo-1103.md)
-
-##### Subsecção V — Actualização das rendas
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1104.º — (Aumento da renda)](anexo/artigo-1104.md)
-
-[Artigo 1105.º — (Avaliação fiscal)](anexo/artigo-1105.md)
-
-[Artigo 1106.º — (Obras no prédio)](anexo/artigo-1106.md)
-
-##### Subsecção VI — Disposições especiais dos arrendamentos para habitação
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1107.º — (Casas mobiladas)](anexo/artigo-1107.md)
-
-[Artigo 1108.º — (Indústrias domésticas)](anexo/artigo-1108.md)
-
-[Artigo 1109.º — (Pessoas que podem residir no prédio)](anexo/artigo-1109.md)
-
-[Artigo 1110.º — (Incomunicabilidade do arrendamento)](anexo/artigo-1110.md)
-
-[Artigo 1111.º — (Transmissão por morte do arrendatário)](anexo/artigo-1111.md)
-
-##### Subsecção VII — Disposições especiais dos arrendamentos para comércio ou indústria
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
-
-[Artigo 1112.º — (Noção)](anexo/artigo-1112.md)
-
-[Artigo 1113.º — (Morte do arrendatário)](anexo/artigo-1113.md)
 
 [Artigo 1114.º — (Cessação por caducidade ou por denúncia do senhorio)](anexo/artigo-1114.md)
 
@@ -2775,10 +2829,6 @@
 [Artigo 1117.º — (Direito de preferência)](anexo/artigo-1117.md)
 
 [Artigo 1118.º — (Trespasse de estabelecimento comercial ou industrial)](anexo/artigo-1118.md)
-
-##### Subsecção VIII — Disposições especiais dos arrendamentos para o exercício de profissões liberais
-
-> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 321-B/90 - Diário da República n.º 238/1990, 1º Suplemento, Série I de 1990-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/321-b-1990-667147)
 
 [Artigo 1119.º — (Remissão)](anexo/artigo-1119.md)
 
