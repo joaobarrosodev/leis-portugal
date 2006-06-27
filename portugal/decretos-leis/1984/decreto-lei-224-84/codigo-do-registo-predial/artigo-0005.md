@@ -14,4 +14,8 @@ c) Os factos relativos a bens indeterminados, enquanto estes não forem devidame
 
 4 - Terceiros, para efeitos de registo, são aqueles que tenham adquirido de um autor comum direitos incompatíveis entre si.
 
+5 - Não é oponível a terceiros a duração superior a seis anos do arrendamento não registado.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
