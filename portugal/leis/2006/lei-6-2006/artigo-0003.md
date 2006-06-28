@@ -438,7 +438,7 @@ Denúncia para habitação
 
 1 - O direito de denúncia para habitação do senhorio depende do pagamento do montante equivalente a um ano de renda e da verificação dos seguintes requisitos:
 
-a) Ser o senhorio comproprietário ou usufrutuário do prédio há mais de cinco anos ou, independentemente deste prazo, se o tiver adquirido por sucessão;
+a) Ser o senhorio proprietário, comproprietário ou usufrutuário do prédio há mais de cinco anos ou, independentemente deste prazo, se o tiver adquirido por sucessão;
 
 b) Não ter o senhorio, há mais de um ano, na área dos concelhos de Lisboa ou do Porto e seus limítrofes, ou no respectivo concelho quanto ao resto do País, casa própria ou arrendada que satisfaça as necessidades de habitação própria ou dos seus descendentes em 1.º grau.
 
@@ -577,3 +577,5 @@ Morte do arrendatário
 1 - O arrendamento não caduca por morte do arrendatário, mas os sucessores podem renunciar à transmissão, comunicando a renúncia ao senhorio no prazo de três meses, com cópia dos documentos comprovativos da ocorrência.
 
 2 - É aplicável o disposto no artigo 1107.º, com as necessárias adaptações.»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 24/2006 - Diário da República n.º 75/2006, Série I-A de 2006-04-17](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/24-2006-650957), em vigor a partir de 2006-06-28

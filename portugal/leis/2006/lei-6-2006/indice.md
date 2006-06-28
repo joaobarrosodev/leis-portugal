@@ -4,6 +4,8 @@
 
 ## Título I — Novo Regime do Arrendamento Urbano
 
+[Artigo 1.º — Objecto](artigo-0001.md)
+
 ### Capítulo I — Alterações legislativas
 
 [Artigo 2.º — Alteração ao Código Civil](artigo-0002.md)
@@ -86,6 +88,8 @@
 
 #### Secção II — Actualização de rendas
 
+##### Subsecção I — Arrendamento para habitação
+
 [Artigo 30.º — Rendas passíveis de actualização](artigo-0030.md)
 
 [Artigo 31.º — Valor máximo da renda actualizada](artigo-0031.md)
@@ -126,7 +130,7 @@
 
 [Artigo 49.º — Comissão arbitral municipal](artigo-0049.md)
 
-#### Secção III — Transmissão
+##### Subsecção II — Arrendamento para fim não habitacional
 
 [Artigo 50.º — Regime aplicável](artigo-0050.md)
 
@@ -141,6 +145,8 @@
 [Artigo 55.º — Resposta do arrendatário](artigo-0055.md)
 
 [Artigo 56.º — Actualização imediata da renda](artigo-0056.md)
+
+#### Secção III — Transmissão
 
 [Artigo 57.º — Transmissão por morte no arrendamento para habitação](artigo-0057.md)
 
@@ -161,6 +167,8 @@
 [Artigo 64.º — Legislação complementar](artigo-0064.md)
 
 [Artigo 65.º — Entrada em vigor](artigo-0065.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — Republicação do capítulo IV do título II do livro II do Código Civil
 
@@ -361,6 +369,8 @@
 [Artigo 1093.º — Pessoas que podem residir no local arrendado](anexo/artigo-1093.md)
 
 ##### Divisão II — Duração
+
+[Artigo 1094.º — Tipos de contratos](anexo/artigo-1094.md)
 
 ##### Subdivisão I — Contrato com prazo certo
 
