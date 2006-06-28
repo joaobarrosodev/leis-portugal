@@ -22,7 +22,7 @@
 
 #### Secção I — Exercício da pesca
 
-[Artigo 4 — Artes de pesca autorizadas](anexo/artigo-0004.md)
+[Artigo 4.º — Artes de pesca autorizadas](anexo/artigo-0004.md)
 
 #### Secção II — Exercício da pesca
 
@@ -61,6 +61,8 @@
 [Artigo 19.º — Redes de emalhar de um pano, de deriva](anexo/artigo-0019.md)
 
 [Artigo 19.º-A — Cumulação das artes](anexo/artigo-0019-a.md)
+
+[Artigo 19.º-B — Exercício da pesca com a arte de ganchorra manobrada com sarilho](anexo/artigo-0019-b.md)
 
 [Artigo 20.º — Trânsito de embarcações](anexo/artigo-0020.md)
 

@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-10-02 | Portaria n.º 892/2000 |
 | 2001-01-20 | Portaria n.º 27/2001 |
 | 2002-11-27 | Portaria n.º 1483/2002 |
+| 2006-06-28 | Portaria n.º 618/2006 |
