@@ -1,3 +1,3 @@
 ###### Artigo 4.º
 
-O artigo 1.o é aplicável durante um período de três anos a contar de 1 de Julho de 2003.
+O artigo 1.º é aplicável até 31 de Dezembro de 2006.

@@ -1,24 +1,18 @@
-**Directiva 2002/38/CE do Conselho, de 7 de Maio de 2002, que altera, a título tanto definitivo como temporário, a Directiva 77/388/CEE no que se refere ao regime do imposto sobre o valor acrescentado aplicável aos serviços de radiodifusão e televisão e a determinados serviços prestados por via electrónica** *Jornal Oficial nº L 128 de 15/05/2002 p. 0041 - 0044*
-
-Directiva 2002/38/CE do Conselho
-
 de 7 de Maio de 2002
 
 que altera, a título tanto definitivo como temporário, a Directiva 77/388/CEE no que se refere ao regime do imposto sobre o valor acrescentado aplicável aos serviços de radiodifusão e televisão e a determinados serviços prestados por via electrónica
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 93.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 93.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fbdfd7a4-3ad0-4a3a-8613-e56e8a38f1ca.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu(2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/fbdfd7a4-3ad0-4a3a-8613-e56e8a38f1ca.0016.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social(3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/fbdfd7a4-3ad0-4a3a-8613-e56e8a38f1ca.0016.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) As normas actuais do imposto sobre o valor acrescentado (IVA) aplicáveis aos serviços de radiodifusão e televisão e aos serviços prestados por via electrónica nos termos do artigo 9.o da sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios - sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme(4), são inadequadas para a tributação de tais serviços quando consumidos na Comunidade, bem como para a prevenção de distorções da concorrência neste domínio.
+(1) As normas actuais do imposto sobre o valor acrescentado (IVA) aplicáveis aos serviços de radiodifusão e televisão e aos serviços prestados por via electrónica nos termos do artigo 9.º da sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^4^](http://publications.europa.eu/resource/cellar/fbdfd7a4-3ad0-4a3a-8613-e56e8a38f1ca.0016.03/DOC_1#E0004)), são inadequadas para a tributação de tais serviços quando consumidos na Comunidade, bem como para a prevenção de distorções da concorrência neste domínio.
 
 (2) A fim de garantir o bom funcionamento do mercado interno, convém eliminar tais distorções e introduzir novas regras harmonizadas para este tipo de actividade. Em especial, devem adoptar-se medidas destinadas a assegurar a tributação na Comunidade dos serviços em questão quando prestados a título oneroso e consumidos por clientes estabelecidos na Comunidade, bem como a sua não tributação no caso de serem consumidos fora da Comunidade.
 
@@ -32,7 +26,7 @@ Considerando o seguinte:
 
 (7) O Estado-Membro de identificação deverá, sob certas condições, estar apto a excluir um operador não estabelecido do regime especial.
 
-(8) Se o operador não estabelecido optar pelo regime especial, o IVA a montante que tenha pago relativo a bens e serviços por ele utilizados para efeitos das suas actividades tributadas ao abrigo do regime especial deverá ser reembolsado pelo Estado-Membro em que o IVA a montante foi pago, em conformidade com o disposto na décima terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios-modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade(5). As restrições opcionais de reembolso previstas nos n.os 2 ou 3 do artigo 2.o, ou no n.o 2 do artigo 4.o da referida directiva não deverão ser aplicadas.
+(8) Se o operador não estabelecido optar pelo regime especial, o IVA a montante que tenha pago relativo a bens e serviços por ele utilizados para efeitos das suas actividades tributadas ao abrigo do regime especial deverá ser reembolsado pelo Estado-Membro em que o IVA a montante foi pago, em conformidade com o disposto na décima terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios-modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade ([^5^](http://publications.europa.eu/resource/cellar/fbdfd7a4-3ad0-4a3a-8613-e56e8a38f1ca.0016.03/DOC_1#E0005)). As restrições opcionais de reembolso previstas nos n.^os^ 2 ou 3 do artigo 2.º, ou no n.º 2 do artigo 4.º da referida directiva não deverão ser aplicadas.
 
 (9) Os Estados-Membros deverão autorizar e poderão mesmo obrigar, segundo modalidades por eles determinadas, a transmissão de certas declarações fiscais por via electrónica.
 
