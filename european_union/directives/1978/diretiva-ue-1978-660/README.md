@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-08-14 | Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978 |
+| 2006-06-29 | leis-portugal (ato por identificar) |

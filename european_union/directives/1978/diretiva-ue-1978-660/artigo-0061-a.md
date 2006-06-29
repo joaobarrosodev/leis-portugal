@@ -1,0 +1,3 @@
+###### Artigo 61.ºA
+
+A Comissão deve analisar até 1 de Janeiro de 2007 as disposições dos [**►M10**](http://publications.europa.eu/resource/celex/32003L0051) artigos 42.ºA a 42.ºF**◄**, do n.º 1, pontos 10 e 14, do artigo 43.º, do n.º 1 do artigo 44.º, do n.º 2, alínea f), do artigo 46.º e do n.º 2, alíneas a) e b), do artigo 59.º à luz da experiência adquirida com a aplicação das disposições em matéria de contabilidade pelo justo valor e tendo em conta a evolução a nível internacional no domínio da contabilidade e, sendo caso disso, apresentará uma proposta ao Parlamento Europeu e ao Conselho tendo em vista a alteração dos artigos supracitados.
