@@ -1,0 +1,5 @@
+###### Artigo 13.º — Transporte de pescada do Sul e de lagostins
+
+1. As autoridades competentes dos Estados-Membros podem exigir que qualquer quantidade de capturas da unidade populacional referida na alínea a) do artigo 1.º superior a 300 kg, ou qualquer quantidade de capturas das unidades populacionais referidas nas alíneas b) e/ou c) superior a 150 kg, capturada numa das zonas geográficas referidas no artigo 1.º e desembarcada pela primeira vez nesse Estado-Membro seja pesada antes de ser transportada do porto de primeiro desembarque para outro local.
+
+2. Em derrogação do artigo 13.º do Regulamento (CEE) n.º 2847/93, as quantidades de capturas da unidade populacional referida na alínea a) do artigo 1.º superiores a 300 kg que sejam transportadas para um local diferente do local do desembarque ou de importação devem ser acompanhadas de uma cópia de uma das declarações previstas no n.º 1 do artigo 8.º do Regulamento (CEE) n.º 2847/93 referente às quantidades dessas espécies transportadas. Não é aplicável a isenção prevista na alínea b) do n.º 4 do artigo 13.º do Regulamento (CEE) n.º 2847/93.
