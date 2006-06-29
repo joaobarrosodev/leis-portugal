@@ -1,0 +1,9 @@
+O Decreto-Lei n.º 76-A/2006, de 29 de Março, procedeu a uma profunda alteração do Código do Registo Comercial, designadamente, com a eliminação da competência territorial das conservatórias do registo comercial, a redução do número de actos sujeitos a registo, a consagração de um novo regime de registo por depósito de documentos, a criação de condições para a plena utilização dos sistemas informáticos e a reformulação de actos e procedimentos internos.
+
+Simultaneamente, procedeu à revogação do Regulamento do Registo Comercial, pelo que se torna necessário aprovar uma nova regulamentação daquele Código, desenvolvendo as novas soluções nele previstas.
+
+Sem prejuízo da regulamentação, a aprovar futuramente, da apresentação por via electrónica de pedidos de registo e de certidão, procede-se, desde já, à regulamentação determinada pelo n.º 2 do artigo 28.º e pelo n.º 1 do artigo 77.º do Código do Registo Comercial, respeitante às formas de apresentação dos pedidos de registo e de requisição de certidões.
+
+Assim:
+
+Manda o Governo, pelo Ministro da Justiça, tendo em conta, designadamente, o disposto no n.º 2 do artigo 28.º e no n.º 1 do artigo 77.º do Código do Registo Comercial, o seguinte:
