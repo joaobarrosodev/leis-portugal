@@ -24,10 +24,14 @@ j) Representantes que, para o efeito, são obrigatoriamente nomeados em Portugal
 
 l) Representantes que, para o efeito, são obrigatoriamente nomeados em Portugal por quaisquer entidades que, no território português, realizem quaisquer outras operações abrangidas pela incidência do presente Código em regime de livre prestação de serviços.
 
+m) Conservadores e oficiais dos registos, em exclusivo, nos casos em que os actos referidos na verba n.º 26 da tabela anexa ao presente Código não revistam a forma de escritura pública.
+
 2 - Nas transmissões gratuitas, são sujeitos passivos do imposto as pessoas singulares para quem se transmitam os bens, sem prejuízo das seguintes regras:
 
 a) Nas sucessões por morte, o imposto é devido pela herança, representada pelo cabeça-de-casal, e pelos legatários;
 
 b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião, o imposto é devido pelos respectivos beneficiários.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 125-A/2006 - Diário da República n.º 124/2006, 2º Suplemento, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-a-2006-536220), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
