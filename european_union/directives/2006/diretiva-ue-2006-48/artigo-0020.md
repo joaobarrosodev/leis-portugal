@@ -1,0 +1,3 @@
+###### Artigo 20.º
+
+Os Estados-Membros devem exigir que qualquer pessoa singular ou colectiva que tencione deixar de deter, directa ou indirectamente, uma participação qualificada numa instituição de crédito informe previamente do facto as autoridades competentes e comunique o novo montante da sua participação. A referida pessoa singular ou colectiva deve igualmente informar as autoridades competentes da sua eventual intenção de diminuir a respectiva participação qualificada de modo tal que a proporção de direitos de voto ou partes de capital por ela detida desça a um nível inferior aos limiares de 20%, 33% ou 50% ou que a instituição deixe de ser sua filial.

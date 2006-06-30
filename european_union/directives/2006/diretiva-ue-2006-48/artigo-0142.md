@@ -1,0 +1,3 @@
+###### Artigo 142.º
+
+Os Estados-Membros devem determinar que, sem prejuízo da sua lei penal, possam ser aplicadas às companhias financeiras e às companhias mistas ou aos seus dirigentes responsáveis que infrinjam disposições legislativas, regulamentares ou administrativas aprovadas em aplicação do presente artigo e dos artigos 124.º a 141.º, sanções ou medidas destinadas a pôr fim às infracções verificadas ou às suas causas. As autoridades competentes cooperarão estreitamente entre si a fim de que tais sanções ou medidas permitam obter os efeitos pretendidos, em especial quando a sede da companhia financeira ou da companhia mista não for o local em que se situa a sua administração central ou o seu estabelecimento principal.

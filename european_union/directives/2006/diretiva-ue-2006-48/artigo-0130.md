@@ -1,0 +1,5 @@
+###### Artigo 130.º
+
+1. Quando se verificar uma situação de emergência no interior de um grupo bancário, susceptível de pôr em risco a estabilidade do sistema financeiro em qualquer dos Estados-Membros em que tenham sido autorizadas entidades desse grupo, a autoridade competente responsável pelo exercício da supervisão numa base consolidada deve alertar para tal situação, tão rapidamente quanto possível e sem prejuízo do disposto na Secção 2 do Capítulo 1, as autoridades referidas na alínea a) do artigo 49.º e no artigo 50.º. Esta obrigação aplica-se a todas as autoridades competentes identificadas nos artigos 125.º e 126.º relativamente a um grupo específico, e à autoridade competente identificada no n.º 1 do artigo 129.º. Sempre que possível, a autoridade competente deve utilizar canais de comunicação específicos já existentes.
+
+2. Sempre que necessitar de informações já fornecidas a outra autoridade competente, a autoridade competente responsável pela supervisão numa base consolidada deve contactar, sempre que possível, essa outra autoridade a fim de evitar uma duplicação de prestação de informações às diversas autoridades envolvidas na supervisão.

@@ -1,0 +1,3 @@
+###### Artigo 121.º
+
+As acções ou partes do capital social detidas temporariamente por força de uma operação de assistência financeira destinada ao saneamento ou à recuperação de uma empresa ou em virtude da tomada firme de uma emissão de títulos durante o período normal dessa tomada firme, ou em nome próprio mas por conta de terceiros, não são consideradas participações qualificadas para efeitos do cálculo dos limites fixados nos n.ºs 1 e 2 do artigo 120.º. As acções ou partes do capital social que não tenham o carácter de imobilizações financeiras na acepção do n.º 2 do artigo 35.º da Directiva 86/635/CEE, não são consideradas participações qualificadas para efeitos do cálculo.

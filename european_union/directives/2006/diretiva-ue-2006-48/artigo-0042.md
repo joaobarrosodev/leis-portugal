@@ -1,0 +1,3 @@
+###### Artigo 42.º
+
+As autoridades competentes dos Estados-Membros interessados devem colaborar estreitamente na fiscalização da actividade das instituições de crédito que actuam, nomeadamente por intermédio de uma sucursal, num ou em vários Estados-Membros que não sejam o da sua sede. Essas autoridades devem comunicar entre si todas as informações relativas à direcção, gestão e propriedade daquelas instituições de crédito que possam facilitar a sua supervisão e o exame das condições da sua autorização, bem como todas as informações susceptíveis de facilitar a supervisão das referidas instituições, especialmente em matéria de liquidez, solvabilidade, garantia dos depósitos, limitação dos grandes riscos, organização administrativa e contabilística e controlo interno.

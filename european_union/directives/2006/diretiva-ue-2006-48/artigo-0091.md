@@ -1,0 +1,3 @@
+###### Artigo 91.º
+
+As instituições de crédito que utilizam o Método Padrão previsto nos artigos 78.º a 83.º ou o Método IRB previsto nos artigos 84.º a 89.º, mas que não utilizam estimativas próprias de LGD e factores de conversão em conformidade com os artigos 87.º e 88.º, podem reconhecer a redução do risco de crédito, em conformidade com a presente subsecção, no cálculo dos montantes das posições ponderadas pelo risco para efeitos da alínea a) do artigo 75.º ou, consoante os casos, dos montantes das perdas esperadas para efeitos do cálculo referido na alínea q) do artigo 57.º e no n.º 3 do artigo 63.º.
