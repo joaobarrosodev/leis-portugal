@@ -12,6 +12,10 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º e do n.º 5 do artigo 112.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-06-30
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
+
 > Alterado pelo/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2005-07-13
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05

@@ -224,6 +224,8 @@
 
 [Artigo 80.º — Conservadores e conservadores auxiliares](anexo/artigo-0080.md)
 
+[Artigo 80.º-A — Oficiais dos registos](anexo/artigo-0080-a.md)
+
 ### Capítulo II — Pessoal
 
 [Artigo 81.º — Estatuto do pessoal](anexo/artigo-0081.md)
