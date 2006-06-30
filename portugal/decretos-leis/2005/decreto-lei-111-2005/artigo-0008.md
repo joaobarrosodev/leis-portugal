@@ -4,7 +4,7 @@
 
 a) Cobrança dos encargos que se mostrem devidos;
 
-b) Afectação, por via informática e a favor da sociedade a constituir, da firma escolhida e do número de identificação de pessoa colectiva (NIPC) que lhe está associado, nos casos previstos na primeira parte da alínea a) do artigo 3.º;
+b) Afectação, por via informática e a favor da sociedade a constituir, da firma escolhida ou da firma e marca escolhidas e do número de identificação de pessoa colectiva (NIPC) associado à firma, nos casos previstos na primeira parte da alínea a) do artigo 3.º;
 
 c) Preenchimento do pacto ou acto constitutivo, por documento particular, de acordo com o modelo previamente escolhido, nos termos das indicações dos interessados;
 
@@ -20,4 +20,8 @@ h) Emissão e entrega do cartão de identificação de pessoa colectiva bem como
 
 i) Sendo caso disso, completamento da declaração de início de actividade, para menção da firma, NIPC e CAE.
 
-2 - A realização dos actos previstos nas alíneas d) e f) do número anterior é da competência do conservador.
+2 - A realização dos actos previstos no número anterior é da competência do conservador e dos oficiais do registo.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-07-14
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

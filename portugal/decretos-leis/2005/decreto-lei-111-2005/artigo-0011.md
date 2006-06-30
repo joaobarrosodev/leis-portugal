@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Caducidade do direito ao uso da firma
 
-A não conclusão do procedimento no prazo previsto no artigo 5.º, por facto imputável aos interessados, determina a caducidade do direito ao uso da firma afecta à sociedade a constituir, nos termos da alínea b) do n.º 1 do artigo 8.º, não conferindo o direito à restituição dos encargos cobrados.
+A não conclusão do procedimento no prazo previsto no artigo 5.º por facto imputável aos interessados determina a caducidade do direito ao uso da firma, ou da firma e marca escolhidas afectas à sociedade a constituir, nos termos da alínea b) do n.º 1 do artigo 8.º, não conferindo o direito à restituição dos encargos cobrados.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-07-14

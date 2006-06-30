@@ -12,4 +12,8 @@ a) A prática de todos os actos próprios das conservatórias respectivas que se
 
 b) A prática dos actos de registo comercial relativos aos processos previstos no artigo 1.º do Decreto-Lei n.º 78-A/98, de 31 de Março, e para os quais seja competente a conservatória do registo comercial a que pertencem.
 
-5 - A competência dos postos de atendimento pode ser alargada à prática de outros actos do registo comercial, por portaria do Ministro da Justiça.
+c) A emissão e confirmação de certidões e cópias não certificadas de registo, nos termos legalmente previstos para a conservatória a que pertencem.
+
+5 - A competência dos postos de atendimento pode ser alargada à prática de outros actos do registo comercial, por despacho do director-geral dos Registos e do Notariado.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

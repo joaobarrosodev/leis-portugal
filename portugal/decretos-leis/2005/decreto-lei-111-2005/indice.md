@@ -32,7 +32,7 @@
 
 [Artigo 14.º — Encargos](artigo-0014.md)
 
-[Artigo 15.º — Bolsa de firmas](artigo-0015.md)
+[Artigo 15.º — Bolsas de firmas e de marcas](artigo-0015.md)
 
 [Artigo 16.º — Protocolos](artigo-0016.md)
 
@@ -65,3 +65,5 @@
 [Artigo 27.º — Período experimental](artigo-0027.md)
 
 [Artigo 28.º — Entrada em vigor](artigo-0028.md)
+
+[Assinatura](assinatura.md)
