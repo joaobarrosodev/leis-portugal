@@ -8,13 +8,15 @@
 
 4 - Durante o período de intervenção, compete ao delegado da Caixa Central a orientação, supervisão e disciplina dos serviços, podendo fazer-se assistir por profissionais da sua escolha.
 
-5 - A nomeação do delegado bem como os respectivos poderes devem ser registados por averbamento à matrícula da caixa agrícola, sob pena de não produzirem efeitos relativamente a terceiros.
+5 - A nomeação do delegado, bem como os respectivos poderes, devem ser registados, sob pena de não produzirem efeitos relativamente a terceiros.
 
 6 - A designação do delegado da Caixa Central a que se refere o n.º 2 só poderá ser feita pelo prazo máximo de um ano, o qual, havendo motivo fundado, poderá ser prorrogado por igual período.
 
 7 - A Caixa Central informará o Banco de Portugal, no prazo de cinco dias, das decisões que tomar, nos termos deste artigo, e da respectiva fundamentação.
 
 8 - A Caixa Central enviará ao Banco de Portugal cópia dos relatórios elaborados pelo seu delegado no exercício das funções a que se refere este artigo.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
 

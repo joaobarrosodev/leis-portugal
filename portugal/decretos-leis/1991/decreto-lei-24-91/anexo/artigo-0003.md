@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Forma de constituição
 
-As caixas agrícolas constituem-se por escritura pública e sob a forma de cooperativas de responsabilidade limitada.
+As caixas agrícolas constituem-se sob a forma de cooperativas de responsabilidade limitada e a sua constituição deve ser reduzida a escrito, salvo se forma mais solene for exigida para a transmissão dos bens que representem o seu capital social inicial.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

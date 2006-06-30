@@ -10,7 +10,7 @@ c) A verificação dos factos previstos nos n.os 2 e 3 do artigo 79.º e 8 do ar
 
 2 - A deliberação de exclusão, tomada em assembleia geral da Caixa Central e de cuja convocatória deverá constar, será imediatamente comunicada ao Banco de Portugal para efeitos de averbamento no registo a que se refere o artigo 10.º
 
-3 - O Banco de Portugal providenciará ainda a publicação da deliberação de exclusão no Diário da República e a afixação de avisos nas instalações da caixa agrícola.
+3 - O Banco de Portugal deve promover a publicação da deliberação de exclusão, nos termos do n.º 1 do artigo 167.º do Código das Sociedades Comerciais, bem como a afixação de avisos nas instalações da caixa agrícola.
 
 4 - A exclusão só produzirá efeitos relativamente a terceiros após a publicação referida no número anterior.
 
@@ -23,6 +23,8 @@ c) A verificação dos factos previstos nos n.os 2 e 3 do artigo 79.º e 8 do ar
 8 - As sanções só poderão ser aplicadas mediante processo escrito e com audição prévia da associada.
 
 9 - O produto da aplicação das sanções de natureza pecuniária reverte integralmente a favor do Fundo de Garantia do Crédito Agrícola Mútuo independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 
