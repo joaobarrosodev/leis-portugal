@@ -238,7 +238,7 @@
 
 [Artigo 82.º — Trespasse de estabelecimento comercial ou industrial](anexo/artigo-0082.md)
 
-[Artigo 83.º — Sociedades inactivas](anexo/artigo-0083.md)
+[Artigo 83.º — Sujeitos passivos inactivos](anexo/artigo-0083.md)
 
 #### Secção III — Do pagamento voluntário
 
