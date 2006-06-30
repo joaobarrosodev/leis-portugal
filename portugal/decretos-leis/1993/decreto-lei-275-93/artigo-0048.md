@@ -42,7 +42,7 @@ c) Terem sido titulares, gerentes ou administradores de um estabelecimento indiv
 
 9 - Para efeitos do disposto no n.º 4, o vendedor deve apresentar na Direcção-Geral do Turismo um requerimento instruído com os seguintes elementos:
 
-a) Certidão da escritura pública de constituição do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial;
+a) Certidão do acto constitutivo do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial;
 
 b) Certidão do registo comercial definitivo do estabelecimento individual de responsabilidade limitada, da cooperativa ou da sociedade comercial;
 
@@ -51,6 +51,8 @@ c) Certidão que ateste que o estabelecimento individual de responsabilidade lim
 d) Certidão que ateste que o estabelecimento individual de responsabilidade limitada, a cooperativa ou a sociedade tem a situação regularizada para com a segurança social;
 
 e) Cópia dos contratos celebrados entre o vendedor e o ou os proprietários das unidades de alojamento sujeitas ao regime dos direitos de habitação turística, que garantam o gozo pleno dos direitos objecto do contrato ou contrato-promessa de transmissão desses direitos, pelo período de duração neles previstos.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 
