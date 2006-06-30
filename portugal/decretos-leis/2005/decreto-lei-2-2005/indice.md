@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME JURÍDICO DAS SOCIEDADES ANÓNIMAS EUROPEIAS
 
 ### Capítulo I — Disposições gerais

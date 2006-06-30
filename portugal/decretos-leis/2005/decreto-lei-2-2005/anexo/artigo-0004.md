@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Forma e publicidade do processo constitutivo e de transferência de sede
 
-1 - A constituição de uma sociedade anónima europeia com sede em Portugal, em qualquer das modalidades previstas no Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro, bem como a alteração dos estatutos decorrente da transferência de sede daquela sociedade para Portugal, está sujeita a escritura pública, bem como a registo e publicação nos termos da legislação respectiva.
+1 - A constituição de uma sociedade anónima europeia com sede em Portugal, em qualquer das modalidades previstas no Regulamento (CE) n.º 2157/2001, do Conselho, de 8 de Outubro, bem como a alteração dos estatutos decorrente da transferência de sede daquela sociedade para Portugal, está sujeita às exigências de forma, assim como ao registo e publicação previstos na legislação aplicável às sociedades anónimas.
 
 2 - Estão igualmente sujeitos a registo e publicação:
 
@@ -9,3 +9,5 @@ a) Os projectos de constituição de sociedades anónimas europeias, em qualquer
 b) A verificação das condições para a constituição de uma sociedade anónima europeia nos termos do n.º 3 do artigo 33.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2001&id=301R2157" title="Link para Regulamento da Comunidade Europeia">2157/2001</a>, do Conselho, de 8 de Outubro;
 
 c) O projecto de transferência de sede de sociedade anónima europeia registada em Portugal para outro Estado membro.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

@@ -12,6 +12,8 @@
 
 6 - A não realização da aquisição no prazo estabelecido por motivo imputável ao sócio determina para ele a perda do direito à exoneração, obstando à realização da fusão quando seja imputável à sociedade.
 
-7 - Se, apesar do disposto na parte final do número anterior, a sociedade promover a realização da escritura pública e do registo da fusão, a sociedade anónima europeia constituída fica obrigada a adquirir a participação social que tenha sido atribuída ao sócio exonerando mediante contrapartida idêntica à anteriormente fixada em conformidade com o n.º 4, devendo ainda compensá-lo pelos prejuízos sofridos.
+7 - Se, apesar do disposto na parte final do número anterior, a sociedade promover o registo da constituição por fusão, a sociedade anónima europeia constituída fica obrigada a adquirir a participação social que tenha sido atribuída ao sócio exonerando mediante contrapartida idêntica à anteriormente fixada em conformidade com o n.º 4, devendo ainda compensá-lo pelos prejuízos sofridos.
 
 8 - Os administradores da sociedade fundida e, bem assim, os da sociedade anónima europeia obrigada respondem solidariamente com esta.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
