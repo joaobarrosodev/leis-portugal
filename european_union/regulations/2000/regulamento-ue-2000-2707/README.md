@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-12-12 | Regulamento (CE) n.o 2707/2000 da Comissão, de 11 de Dezembro de 2000 |
 | 2004-05-01 | REGULAMENTO (CE) N. o 816/2004 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 2107/2005 |
+| 2006-06-30 | REGULAMENTO (CE) N. o 943/2006 |

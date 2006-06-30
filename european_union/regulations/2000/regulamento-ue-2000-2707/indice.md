@@ -78,26 +78,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0001)) JO L 160 de 26.6.1999, p. 48.
+> ([^1^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0001)) JO L 160 de 26.6.1999, p. 48.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0002)) JO L 193 de 29.7.2000, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0002)) JO L 193 de 29.7.2000, p. 10.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0003)) JO L 148 de 28.6.1968, p. 13.
+> ([^3^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0003)) JO L 148 de 28.6.1968, p. 13.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0004)) JO L 206 de 16.8.1996, p. 21.
+> ([^4^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0004)) JO L 206 de 16.8.1996, p. 21.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0005)) JO L 183 de 7.7.1983, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0005)) JO L 183 de 7.7.1983, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0006)) JO L 277 de 10.10.1997, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0006)) JO L 277 de 10.10.1997, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0007)) JO L 306 de 11.12.1993, p. 27.
+> ([^7^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0007)) JO L 306 de 11.12.1993, p. 27.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0008)) JO L 306 de 11.11.1997, p. 11.
+> ([^8^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0008)) JO L 306 de 11.11.1997, p. 11.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0010)) JO L 351 de 23.12.1997, p. 13.
+> ([^9^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0010)) JO L 351 de 23.12.1997, p. 13.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E1014)) JO L 139 de 30.4.2004, p. 1. Versão rectificada no JO L 226 de 25.6.2004, p. 3.
+> ([^10^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E1014)) JO L 139 de 30.4.2004, p. 1. Versão rectificada no JO L 226 de 25.6.2004, p. 3.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E1015)) JO L 139 de 30.4.2004, p. 55. Versão rectificada no JO L 226 de 25.6.2004, p. 22.
+> ([^11^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E1015)) JO L 139 de 30.4.2004, p. 55. Versão rectificada no JO L 226 de 25.6.2004, p. 22.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/6b78602d-0e02-42e8-9322-6e0a9514f5cc.0016.03/DOC_1#src.E0012)) 1 Para efeitos da presente categoria, entende-se por queijo não aromatizado o queijo derivado exclusivamente do leite, podendo ser adicionadas substâncias necessárias ao seu fabrico, desde que essas substâncias não sejam utilizadas para substituir, no todo ou em parte, qualquer um dos constituintes do leite.
+> ([^12^](http://publications.europa.eu/resource/cellar/34157f89-3f7c-42f4-8c17-35506978e149.0016.03/DOC_1#src.E0012)) 1 Para efeitos da presente categoria, entende-se por queijo não aromatizado o queijo derivado exclusivamente do leite, podendo ser adicionadas substâncias necessárias ao seu fabrico, desde que essas substâncias não sejam utilizadas para substituir, no todo ou em parte, qualquer um dos constituintes do leite.

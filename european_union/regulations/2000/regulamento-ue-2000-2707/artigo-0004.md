@@ -6,6 +6,6 @@
 
 3. Em caso de alteração do montante da ajuda, expresso em euros, o referido montante, no que respeita às quantidades fornecidas no mês em curso, é o montante aplicável no primeiro dia do mês.
 
-Todavia, em relação ao ano lectivo de 2003/2004, o montante da ajuda aplicável no primeiro dia de Junho pode ser aplicável durante o mês de Julho, se o ano lectivo do Estado-Membro terminar em Julho.
+Todavia, em relação ao ano lectivo de 2005/2006, o montante da ajuda aplicável no primeiro dia de Junho pode ser aplicado durante o mês de Julho, se o ano lectivo no Estado-Membro terminar em Julho.
 
 4. Se as quantidades de produtos fornecidos forem expressas em litros, a conversão de litros em quilogramas é efectuada por aplicação do coeficiente 1,03.
