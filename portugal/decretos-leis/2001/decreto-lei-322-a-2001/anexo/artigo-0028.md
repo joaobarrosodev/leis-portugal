@@ -54,7 +54,7 @@
 
 18 - Os registos relativos a veículo que utilize exclusivamente energia eléctrica ou solar, ou outra forma não poluente de energia, estão isentos de emolumentos.
 
-19 - Os registos relativos a veículo que utilize exclusivamente combustível de petróleo liquefeito (GPL) ou gás natural beneficiam de uma redução de 60% do valor do emolumento.
+19 - Os emolumentos devidos pelos regimes especiais de constituição imediata e de constituição on-line de sociedades são reduzidos em (euro) 60 quando a actividade principal da sociedade seja classificada como actividade informática ou conexa, ou ainda como de investigação e desenvolvimento, não sendo devida participação emolumentar pela referida redução.
 
 20 - Os registos relativos a veículos que, no acto da entrada no consumo interno, se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de gás de petróleo liquefeito (GPL), gás natural, energia eléctrica ou solar, quer de gasolina ou gasóleo, beneficiam de uma redução de 30% do valor do emolumento.»
 
@@ -193,6 +193,8 @@ Isenções ou reduções emolumentares
 26 - Os emolumentos devidos pelo fornecimento em suporte electrónico de mapas estatísticos de registo de veículos a entidades sem fins lucrativos são reduzidos a um quarto.
 
 27 - Se o registo for solicitado por entidades licenciadas que exerçam a actividade de transportes rodoviários de mercadorias por conta de outrem, o primeiro registo de transmissão de reboques está isento de tributação emolumentar e os emolumentos devidos pelos subsequentes registos de transmissão de reboques são reduzidos a três quartos.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 85/2006 - Diário da República n.º 99/2006, Série I-A de 2006-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2006-633290), em vigor a partir de 2006-05-24
 
