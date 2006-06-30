@@ -24,7 +24,9 @@ d) O parecer do órgão de fiscalização, quando exista.
 
 4 - As fotocópias dos documentos previstos nos números anteriores não carecem de autenticação.
 
-5 - O registo da prestação de contas não está sujeito a anotação no livro Diário, sendo entregue ao interessado fotocópia do impresso a que se refere o artigo 28.º, com nota do recebimento dos documentos apresentados.
+5 - Revogado.
+
+> Alterado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 198/99 - Diário da República n.º 132/1999, Série I-A de 1999-06-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1999-311260), em vigor a partir de 1999-06-13
 

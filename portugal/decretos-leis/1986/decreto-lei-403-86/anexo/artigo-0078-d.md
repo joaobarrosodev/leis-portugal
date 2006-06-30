@@ -1,0 +1,33 @@
+###### Artigo 78.º-D — Dados recolhidos
+
+1 - São recolhidos para tratamento automatizado os dados pessoais referentes a:
+
+a) Sujeitos do registo;
+
+b) Apresentantes dos pedidos de registo.
+
+2 - Relativamente aos sujeitos do registo, são recolhidos os seguintes dados pessoais:
+
+a) Nome;
+
+b) Estado civil e, sendo o de solteiro, menção de maioridade ou menoridade;
+
+c) Nome do cônjuge e regime de bens;
+
+d) Residência habitual ou domicílio profissional;
+
+e) Número de identificação fiscal.
+
+3 - Relativamente aos apresentantes dos pedidos de registo, são recolhidos os seguintes dados pessoais:
+
+a) Nome;
+
+b) Residência habitual ou domicílio profissional;
+
+c) Número do documento de identificação;
+
+d) Número de identificação bancária, se disponibilizado pelo apresentante.
+
+4 - São ainda recolhidos quaisquer outros dados referentes à situação jurídica das entidades sujeitas a registo.
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01

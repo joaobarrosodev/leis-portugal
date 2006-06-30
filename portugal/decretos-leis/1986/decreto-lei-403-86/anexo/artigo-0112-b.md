@@ -1,6 +1,6 @@
 ###### Artigo 112.º-B — Nomeação de auditores e de revisores oficiais de contas
 
-1 - Sempre que a lei exija a nomeação de peritos ou de auditores, bem como de revisores oficiais de contas, e a mesma não possa ser feita pela sociedade, mas seja admitida por processo extrajudicial, deve a entidade interessada requerer à conservatória do registo comercial competente, nos termos do n.º 2 do artigo anterior, que designe os peritos respectivos.
+1 - Sempre que a lei exija a nomeação de peritos ou de auditores, bem como de revisores oficiais de contas, e a mesma não possa ser feita pela sociedade, mas seja admitida por processo extrajudicial, deve a entidade interessada requerer à conservatória competente que designe os peritos respectivos.
 
 2 - Logo que apresentado o requerimento, a conservatória oficia, no prazo de dois dias, à Câmara dos Revisores Oficiais de Contas ou, não sendo esta entidade a legalmente competente, ao organismo representativo dos peritos em causa, havendo-o, ou, ainda, em caso negativo, à câmara de comércio mencionada pelo requerente, solicitando a indicação dos nomes e das moradas dos peritos a nomear.
 
@@ -10,9 +10,11 @@
 
 5 - Não existindo incompatibilidade, o conservador procede imediatamente à nomeação, por despacho exarado no próprio requerimento, e comunica o facto, no prazo de vinte e quatro horas, à entidade interessada.
 
-6 - Tratando-se de projecto de fusão de sociedades, é competente para efectuar a nomeação uma das conservatórias onde estiver situada a sede de qualquer das sociedades envolvidas no processo.
+6 - (Revogado.)
 
 7 - O disposto nos números anteriores não é aplicável à designação de peritos independentes no âmbito dos processos de constituição ou transformação de sociedades anónimas europeias, prevista nas normas comunitárias correspondentes, a qual se rege pelo disposto na legislação nacional aprovada em execução dessas normas.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2005 - Diário da República n.º 2/2005, Série I-A de 2005-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2005-457217), em vigor a partir de 2005-01-05
 

@@ -1,7 +1,7 @@
-###### Artigo 74.º — Buscas
+###### Artigo 74.º — Cópias não certificadas
 
-1 - Para efeitos do disposto no artigo anterior, apenas os funcionários podem consultar os livros, pastas, fichas e documentos, de harmonia com as indicações dadas pelos interessados.
+1 - Podem ser passadas cópias integrais ou parciais não certificadas, com o valor de informação, dos registos e despachos e de quaisquer documentos.
 
-2 - Podem ser passadas fotocópias ou cópias, integrais ou parciais, não certificadas, com o valor de informações, dos registos e despachos e de quaisquer documentos.
+2 - Nas cópias referidas no número anterior deve ser aposta a menção «cópia não certificada».
 
-3 - Nestas cópias deve ser aposta, de forma bem visível, a menção «cópia não certificada».
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01

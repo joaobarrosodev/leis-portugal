@@ -1,13 +1,17 @@
 ###### Artigo 51.º — Obrigações fiscais
 
-1 - Os comerciantes individuais, as pessoas colectivas sujeitas a registo e os estabelecimentos individuais de responsabilidade limitada não podem ser registados sem que seja exibida a declaração de início de actividade apresentada para efeitos fiscais.
+1 - Revogado;
 
-2 - Nenhum acto sujeito a encargos de natureza fiscal pode ser definitivamente registado sem que se mostrem pagos ou assegurados os direitos do fisco.
+1 - Nenhum acto sujeito a encargos de natureza fiscal pode ser definitivamente registado sem que se mostrem pagos ou assegurados os direitos do fisco.
 
-3 - Não está sujeita à apreciação do conservador a correcção da liquidação de encargos fiscais feita nas repartições de finanças.
+2 - Não está sujeita à apreciação do funcionário competente para o registo a correcção da liquidação de encargos fiscais feita nas repartições de finanças.
 
-4 - O imposto sobre as sucessões e doações presume-se assegurado desde que se mostre instaurado o respectivo processo de liquidação e dele conste a quota ou parte social a que o registo se refere.
+3 - Presume-se assegurado o pagamento dos direitos correspondentes a qualquer transmissão desde que tenham decorrido os prazos de caducidade da liquidação ou de prescrição previstos nas leis fiscais.
 
-5 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial e em escrituras de doação, bem como às que tenham ocorrido há mais de vinte anos.
+4 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial e em escrituras de doação, bem como às que tenham ocorrido há mais de vinte anos.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 111/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2005-235906), em vigor a partir de 2006-07-13
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 349/89 - Diário da República n.º 236/1989, Série I de 1989-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/349-1989-548986), em vigor a partir de 1990-01-01

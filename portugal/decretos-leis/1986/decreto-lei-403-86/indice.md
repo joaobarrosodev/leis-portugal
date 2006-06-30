@@ -88,6 +88,10 @@
 
 [Artigo 29.º — Legitimidade](anexo/artigo-0029.md)
 
+[Artigo 29.º-A — Registo de factos relativos a participações sociais e respectivos titulares a promover pela sociedade](anexo/artigo-0029-a.md)
+
+[Artigo 29.º-B — Promoção do registo de factos relativos a participações sociais e respectivos titulares por outras entidades](anexo/artigo-0029-b.md)
+
 [Artigo 30.º — Representação](anexo/artigo-0030.md)
 
 [Artigo 31.º — Princípio do trato sucessivo](anexo/artigo-0031.md)
@@ -101,6 +105,10 @@
 [Artigo 35.º — Sociedades](anexo/artigo-0035.md)
 
 [Artigo 36.º — Sociedades anónimas europeias](anexo/artigo-0036.md)
+
+[Artigo 36.º-A — Certificados relativos às sociedades anónimas europeias](anexo/artigo-0036-a.md)
+
+[Artigo 36.º-B — Transferência de sede de sociedade anónima europeia](anexo/artigo-0036-b.md)
 
 [Artigo 37.º — Empresas públicas](anexo/artigo-0037.md)
 
@@ -120,7 +128,9 @@
 
 [Artigo 45.º — Anotação da apresentação](anexo/artigo-0045.md)
 
-[Artigo 46.º — Rejeição da apresentação](anexo/artigo-0046.md)
+[Artigo 45.º-A — Omissão de anotação de apresentações](anexo/artigo-0045-a.md)
+
+[Artigo 46.º — Rejeição da apresentação ou do pedido](anexo/artigo-0046.md)
 
 [Artigo 47.º — Princípio da legalidade](anexo/artigo-0047.md)
 
@@ -138,23 +148,27 @@
 
 ### Capítulo IV — Actos de registo
 
+[Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
+
 [Artigo 54.º — Prazo e ordem dos registos](anexo/artigo-0054.md)
 
 [Artigo 55.º — Âmbito e data do registo](anexo/artigo-0055.md)
 
+[Artigo 55.º-A — Funcionário competente para o registo](anexo/artigo-0055-a.md)
+
 [Artigo 56.º — Suportes documentais](anexo/artigo-0056.md)
 
-[Artigo 57.º — Pastas e fichas](anexo/artigo-0057.md)
+[Artigo 57.º — Organização do arquivo](anexo/artigo-0057.md)
 
 [Artigo 58.º — Termos em que são feitos os registos](anexo/artigo-0058.md)
 
-[Artigo 59.º — Depósito](anexo/artigo-0059.md)
+[Artigo 59.º — Arquivo de documentos](anexo/artigo-0059.md)
 
 [Artigo 60.º — Natureza do depósito](anexo/artigo-0060.md)
 
 [Artigo 61.º — Primeiro registo](anexo/artigo-0061.md)
 
-[Artigo 62.º — Elementos da matrícula](anexo/artigo-0062.md)
+[Artigo 62.º — Matrícula](anexo/artigo-0062.md)
 
 [Artigo 62.º-A — Cancelamento da matrícula](anexo/artigo-0062-a.md)
 
@@ -180,21 +194,57 @@
 
 ### Capítulo V — Publicidade e prova do registo
 
+#### Secção I — Publicidade
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
+
 [Artigo 73.º — Carácter público do registo](anexo/artigo-0073.md)
 
-[Artigo 74.º — Buscas](anexo/artigo-0074.md)
+[Artigo 74.º — Cópias não certificadas](anexo/artigo-0074.md)
+
+#### Secção II — Meios de prova
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
 [Artigo 75.º — Meios de prova](anexo/artigo-0075.md)
 
-[Artigo 76.º — Certidões e fotocópias](anexo/artigo-0076.md)
+[Artigo 76.º — Competência para a emissão](anexo/artigo-0076.md)
 
-[Artigo 77.º — Conteúdo de certidões](anexo/artigo-0077.md)
+[Artigo 77.º — Requisição de certidões](anexo/artigo-0077.md)
 
-[Artigo 78.º — Notas de registo](anexo/artigo-0078.md)
+[Artigo 78.º — Conteúdo das certidões de registo](anexo/artigo-0078.md)
+
+[Artigo 78.º-A — Emissão de certidões](anexo/artigo-0078-a.md)
+
+#### Secção III — Bases de dados do registo comercial
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
+
+[Artigo 78.º-B — Finalidade da base de dados](anexo/artigo-0078-b.md)
+
+[Artigo 78.º-C — Entidade responsável pelo tratamento da base de dados](anexo/artigo-0078-c.md)
+
+[Artigo 78.º-D — Dados recolhidos](anexo/artigo-0078-d.md)
+
+[Artigo 78.º-E — Modo de recolha](anexo/artigo-0078-e.md)
+
+[Artigo 78.º-F — Comunicação e acesso aos dados](anexo/artigo-0078-f.md)
+
+[Artigo 78.º-G — Condições de comunicação e acesso aos dados](anexo/artigo-0078-g.md)
+
+[Artigo 78.º-H — Acesso directo aos dados](anexo/artigo-0078-h.md)
+
+[Artigo 78.º-I — Direito à informação](anexo/artigo-0078-i.md)
+
+[Artigo 78.º-J — Segurança da informação](anexo/artigo-0078-j.md)
+
+[Artigo 78.º-L — Sigilo](anexo/artigo-0078-l.md)
 
 ### Capítulo VI — Suprimento, rectificação e reconstituição do registo
 
 [Artigo 79.º — Suprimento](anexo/artigo-0079.md)
+
+[Artigo 79.º-A — Procedimento simplificado de justificação](anexo/artigo-0079-a.md)
 
 [Artigo 80.º — Suprimento em caso de arresto penhora ou apreensão](anexo/artigo-0080.md)
 
@@ -220,9 +270,9 @@
 
 [Artigo 91.º — Instrução e decisão](anexo/artigo-0091.md)
 
-[Artigo 92.º — Recurso para o tribunal de 1.ª instância](anexo/artigo-0092.md)
+[Artigo 92.º — Recurso hierárquico e impugnação judicial](anexo/artigo-0092.md)
 
-[Artigo 93.º — Decisão do recurso](anexo/artigo-0093.md)
+[Artigo 93.º — Decisão da impugnação judicial](anexo/artigo-0093.md)
 
 [Artigo 93.º-A — Recurso para o tribunal da Relação](anexo/artigo-0093-a.md)
 
@@ -240,7 +290,9 @@
 
 [Artigo 97.º — Suprimento de omissões não reclamadas](anexo/artigo-0097.md)
 
-### Capítulo VII — Impugnação das decisões do conservador
+### Capítulo VII — Impugnação de decisões
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
 [Artigo 98.º — Reclamação](anexo/artigo-0098.md)
 
@@ -248,25 +300,31 @@
 
 [Artigo 100.º — Apreciação da reclamação](anexo/artigo-0100.md)
 
-[Artigo 101.º — Recurso hierárquico](anexo/artigo-0101.md)
+[Artigo 101.º — Admissibilidade e prazo](anexo/artigo-0101.md)
 
-[Artigo 102.º — Apreciação do recurso hierárquico](anexo/artigo-0102.md)
+[Artigo 101.º-A — Interposição de recurso hierárquico e impugnação judicial](anexo/artigo-0101-a.md)
+
+[Artigo 101.º-B — Tramitação subsequente](anexo/artigo-0101-b.md)
+
+[Artigo 102.º — Decisão do recurso hierárquico](anexo/artigo-0102.md)
 
 [Artigo 103.º — Notificação da decisão](anexo/artigo-0103.md)
 
-[Artigo 104.º — Recurso contencioso](anexo/artigo-0104.md)
+[Artigo 104.º — Impugnação judicial subsequente a recurso hierárquico](anexo/artigo-0104.md)
 
-[Artigo 105.º — Julgamento do recurso contencioso](anexo/artigo-0105.md)
+[Artigo 105.º — Julgamento](anexo/artigo-0105.md)
 
 [Artigo 106.º — Recurso de sentença](anexo/artigo-0106.md)
 
 [Artigo 107.º — Comunicações oficiosas](anexo/artigo-0107.md)
 
-[Artigo 108.º — Valor do recurso e isenção](anexo/artigo-0108.md)
+[Artigo 108.º — Valor da acção](anexo/artigo-0108.md)
 
 [Artigo 109.º — Interposição de reclamação ou recurso por notário](anexo/artigo-0109.md)
 
-[Artigo 110.º — Impugnação da conta dos actos e da recusa da passagem de certidões](anexo/artigo-0110.md)
+[Artigo 109.º-A — Direito subsidiário](anexo/artigo-0109-a.md)
+
+[Artigo 110.º — Impugnação da conta dos actos e da recusa de emissão de certidões](anexo/artigo-0110.md)
 
 [Artigo 111.º — Efeitos da impugnação](anexo/artigo-0111.md)
 
@@ -284,6 +342,8 @@
 
 [Artigo 113.º — Modelos oficiais](anexo/artigo-0113.md)
 
-[Artigo 114.º — Contas](anexo/artigo-0114.md)
+[Artigo 114.º — Contas emolumentares](anexo/artigo-0114.md)
 
 [Artigo 115.º — Direito subsidiário](anexo/artigo-0115.md)
+
+[Artigo 116.º — Tramitação, comunicações e notificações por via electrónica](anexo/artigo-0116.md)
