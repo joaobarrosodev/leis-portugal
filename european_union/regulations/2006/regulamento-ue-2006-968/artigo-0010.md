@@ -1,0 +1,9 @@
+###### Artigo 10.º — Concessão da ajuda à reestruturação
+
+1. A Comissão elaborará uma lista de todos os pedidos completos de ajuda à reestruturação, pela ordem cronológica de apresentação que resulte dos avisos de recepção do Estado-Membro em causa.
+
+2. Antes da expiração do prazo definido no n.º 1 do artigo 5.º do Regulamento (CE) n.º 320/2006, a Comissão determinará a disponibilidade previsível de recursos financeiros do fundo de reestruturação para todos os pedidos relativos à próxima campanha de comercialização ou, no caso dos pedidos relativos à campanha de comercialização 2006/2007, relativos à mesma campanha de comercialização, que tenham sido recebidos dentro do prazo previsto no n.º 1 do artigo 4.º do mesmo regulamento e que tenham sido considerados elegíveis pelo Estado-Membro em causa, bem como de todas as ajudas relacionadas com esses pedidos.
+
+3. A Comissão informará o Comité dos Fundos Agrícolas referido no n.º 1 do artigo 41.º do Regulamento (CE) n.º 1290/2005 [([^5])](http://publications.europa.eu/resource/cellar/e3aabd37-48d1-4435-ae13-cb52ac9cd9bf.0016.03/DOC_1#ntr5-L_2006176PT.01003201-E0005) das decisões tomadas em conformidade com o n.º 1 do presente artigo. No que respeita à campanha de comercialização de 2006/2007, a Comissão informará o Comité dos Fundos referido no n.º 1 do artigo 13.º do Regulamento (CE) n.º 1258/1999 do Conselho [([^6])](http://publications.europa.eu/resource/cellar/e3aabd37-48d1-4435-ae13-cb52ac9cd9bf.0016.03/DOC_1#ntr6-L_2006176PT.01003201-E0006).
+
+4. Os Estados-Membros informarão os requerentes da concessão de uma ajuda à reestruturação para o respectivo plano de reestruturação elegível dentro do prazo previsto no n.º 1 do artigo 5.º do Regulamento (CE) n.º 320/2006. A autoridade competente do Estado-Membro enviará à Comissão uma cópia completa do plano de reestruturação aprovado.
