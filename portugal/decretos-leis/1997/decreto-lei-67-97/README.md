@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-04-03 | Decreto-Lei n.º 67/97 |
 | 1997-09-21 | Lei n.º 107/97 |
 | 1999-08-07 | Decreto-Lei n.º 303/99 |
+| 2006-06-30 | Decreto-Lei n.º 76-A/2006 |
