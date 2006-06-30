@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-12-23 | Regulamento (CEE) nº 2598/70 da Comissão, de 18 de Dezembro de 1970 |
+| 2006-06-30 | leis-portugal (ato por identificar) |
