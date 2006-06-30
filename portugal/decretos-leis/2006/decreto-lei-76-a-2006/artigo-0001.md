@@ -2,7 +2,7 @@
 
 1 - O presente decreto-lei adopta medidas de simplificação e eliminação de actos e procedimentos registrais e notariais, tais como:
 
-a) A eliminação da obrigatoriedade das escrituras públicas relativas aos actos da vida das empresas, ressalvando situações como quando seja exigida forma mais solene para a transmissão dos bens com que os sócios entram para a sociedade;
+a) A eliminação da obrigatoriedade das escrituras públicas relativas aos actos da vida das empresas, ressalvando situações como aquelas em que seja exigida forma mais solene para a transmissão dos bens com que os sócios entram para a sociedade;
 
 b) A reformulação do regime e dos procedimentos do registo comercial, designadamente através da redução do número de actos sujeitos a registo, da prática de actos através do registo por depósito, da criação de um novo regime de registo de transmissão de quotas, da simplificação do regime da fusão e cisão de sociedades, da criação de condições para a plena utilização e aplicação dos sistemas informáticos e da reformulação de actos e procedimentos internos, sempre com garantia da segurança jurídica e da legalidade;
 
@@ -21,3 +21,5 @@ h) A eliminação da competência territorial das conservatórias do registo com
 2 - O presente decreto-lei visa ainda actualizar a legislação societária nacional, adoptando designadamente medidas para actualizar e flexibilizar os modelos de governo das sociedades anónimas.
 
 3 - Aprova-se ainda o regime jurídico dos procedimentos administrativos de dissolução e de liquidação de entidades comerciais, que se publica em anexo ao presente decreto-lei, do qual faz parte integrante.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

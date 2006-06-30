@@ -116,11 +116,11 @@ Artigo 15.º
 
 [...]
 
-1 - O registo dos factos referidos nas alíneas a) a c) e e) a z) do n.º 1 e no n.º 2 do artigo 3.º, no artigo 4.º, nas alíneas a), d) e e) do artigo 5.º, nos artigos 6.º, 7.º e 8.º e nas alíneas c) e d) do artigo 10.º é obrigatório.
+1 - O registo dos factos referidos nas alíneas a) a c) e e) a z) do n.º 1 e no n.º 2 do artigo 3.º, no artigo 4.º, nas alíneas a), e) e f) do artigo 5.º, nos artigos 6.º, 7.º e 8.º e nas alíneas c) e d) do artigo 10.º é obrigatório.
 
 2 - Salvo o disposto nos números seguintes, o registo dos factos referidos no número anterior deve ser pedido no prazo de dois meses a contar da data em que tiverem sido titulados.
 
-3 - O registo dos factos referidos nas alíneas a), d) e e) do artigo 5.º deve ser requerido no prazo de dois meses a contar da data da publicação do decreto que os determinou.
+3 - O registo dos factos referidos nas alíneas a), e) e f) do artigo 5.º deve ser requerido no prazo de dois meses a contar da data da publicação do decreto que os determinou.
 
 4 - (Anterior n.º 3.)
 
@@ -941,3 +941,5 @@ Contas emolumentares
 1 - (Anterior corpo do artigo.)
 
 2 - Para a confirmação da liquidação de contas emolumentares é competente o conservador e qualquer oficial dos registos.»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

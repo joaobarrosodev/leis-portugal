@@ -18,10 +18,12 @@ d) Advertência de que, se dos elementos do processo resultar a existência de a
 
 5 - Na falta de resposta da Inspecção-Geral do Trabalho e dos serviços competentes da segurança social no prazo referido no número anterior pode o procedimento administrativo de dissolução prosseguir e vir a ser decidido sem essa resposta.
 
-6 - A notificação aos trabalhadores da entidade comercial prevista no n.º 5, bem como, consoante os casos, aos credores da entidade comercial e aos credores de sócios e cooperadores de responsabilidade ilimitada, deve conter:
+6 - A notificação aos trabalhadores da entidade comercial prevista no n.º 4, bem como, consoante os casos, aos credores da entidade comercial e aos credores de sócios e cooperadores de responsabilidade ilimitada, deve conter:
 
 a) Os elementos referidos no n.º 7 do artigo anterior;
 
 b) O aviso e a advertência a que se referem as alíneas c) e d) do n.º 1;
 
 c) A informação de que a comunicação da existência de créditos e direitos que detenham sobre a entidade comercial em causa, bem como da existência de bens e direitos de que esta seja titular, determina a sua responsabilidade pelo pagamento dos encargos com os liquidatários e peritos nomeados pelo conservador, sem prejuízo da aplicação do disposto no n.º 6 do artigo 4.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

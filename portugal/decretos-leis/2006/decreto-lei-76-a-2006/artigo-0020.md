@@ -56,22 +56,26 @@ Artigo 80.º
 
 a) ...
 
+a) ...
+
 b) ...
 
 c) ...
 
 d) ...
 
-e) Os actos de constituição e liquidação de sociedades comerciais, sociedades civis sob a forma comercial e sociedades civis, se essa for a forma exigida para a transmissão dos bens com que os sócios entram para a sociedade;
+e) Os actos de constituição de sociedades comerciais, sociedades civis sob a forma comercial e sociedades civis, se essa for a forma exigida para a transmissão dos bens com que os sócios entram para a sociedade;
 
 f) (Revogada.)
 
-g) (Revogada.)
+g) ...
 
 h) ...
 
-i) ...
+i) (Revogada.)
 
 j) ...
 
-l) ...»
+l) ...».
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

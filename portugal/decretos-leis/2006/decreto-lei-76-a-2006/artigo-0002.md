@@ -204,7 +204,7 @@ Artigo 44.º
 
 [...]
 
-1 - A acção de declaração de nulidade pode ser intentada, dentro do prazo de três anos a contar do registo, por qualquer membro da administração, do conselho fiscal ou do conselho geral e de supervisão da sociedade ou por sócio, bem como por qualquer terceiro que tenha um interesse relevante e sério na procedência da acção, sendo que, no caso de vício sanável, a acção não pode ser proposta antes de decorridos 90 dias sobre a interpelação da sociedade para sanar o vício.
+1 - A acção de declaração de nulidade pode ser intentada, dentro do prazo de três anos a contar do registo, por qualquer membro da administração, do conselho fiscal ou do conselho geral e de supervisão da sociedade ou por sócio, bem como por qualquer terceiro que tenha um interesse relevante e sério na procedência da acção, sendo que, no caso de vício sanável, a acção não pode ser proposta antes de decorridos 90 dias sobre a interpelação à sociedade para sanar o vício.
 
 2 - ...
 
@@ -356,7 +356,7 @@ Artigo 78.º
 
 4 - ...
 
-5 - Ao direito de indemnização previsto neste artigo é aplicável o disposto nos n.os 3 a 6 do artigo 72.º, no artigo 73.º e no n.º 1 do artigo 74.º
+5 - Ao direito de indemnização previsto neste artigo é aplicável o disposto nos n.os 2 a 6 do artigo 72.º, no artigo 73.º e no n.º 1 do artigo 74.º
 
 Artigo 79.º
 
@@ -364,7 +364,7 @@ Artigo 79.º
 
 1 - Os gerentes ou administradores respondem também, nos termos gerais, para com os sócios e terceiros pelos danos que directamente lhes causarem no exercício das suas funções.
 
-2 - Aos direitos de indemnização previstos neste artigo é aplicável o disposto nos n.os 3 a 6 do artigo 72.º, no artigo 73.º e no n.º 1 do artigo 74.º
+2 - Aos direitos de indemnização previstos neste artigo é aplicável o disposto nos n.os 2 a 6 do artigo 72.º, no artigo 73.º e no n.º 1 do artigo 74.º
 
 Artigo 80.º
 
@@ -410,7 +410,7 @@ Artigo 88.º
 
 [...]
 
-1 - Para todos os efeitos internos, o capital considera-se aumentado e as participações consideram-se constituídas na data da deliberação, se da respectiva acta constar quais as entradas já realizadas e que não é exigida por lei ou pelo contrato a realização de outras entradas.
+1 - Para todos os efeitos internos, o capital considera-se aumentado e as participações consideram-se constituídas na data da deliberação, se da respectiva acta constar quais as entradas já realizadas e que não é exigida por aquela, pela lei ou pelo contrato a realização de outras entradas.
 
 2 - Caso a deliberação não faça referência aos factos mencionados na parte final do número anterior, o capital considera-se aumentado e as participações consideram-se constituídas na data em que qualquer membro da administração declarar, por escrito e sob sua responsabilidade, quais as entradas já realizadas e que não é exigida pela lei, pelo contrato ou pela deliberação a realização de outras entradas.
 
@@ -494,7 +494,7 @@ a) O balanço do último exercício, desde que tenha sido encerrado nos seis mes
 
 b) Um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês anterior à data do projecto de fusão.
 
-3 - (Anterior n.º 2.)
+3 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases de relação de troca referida na alínea e) do n.º 1.
 
 Artigo 99.º
 
@@ -604,7 +604,7 @@ Artigo 116.º
 
 a) No projecto de fusão seja indicado que não há prévia deliberação de assembleias gerais, caso a respectiva convocação não seja requerida nos termos previstos na alínea d) deste número;
 
-b) Tenha sido dada publicidade aos factos referidos no n.º 3 do artigo 100.º com a antecedência mínima de um mês relativamente à data da apresentação a registo do projecto de fusão;
+b) Tenha sido dada publicidade aos factos referidos no n.º 3 do artigo 100.º com a antecedência mínima de um mês relativamente à data da apresentação a registo da fusão;
 
 c) ...
 
@@ -952,7 +952,7 @@ Artigo 219.º
 
 4 - ...
 
-5 - A unificação deve ser reduzida a escrito, registada e comunicada à sociedade.
+5 - A unificação deve ser reduzida a escrito, comunicada à sociedade e registada.
 
 6 - ...
 
@@ -2432,13 +2432,13 @@ Artigo 434.º
 
 Composição do conselho geral e de supervisão
 
-1 - O conselho geral e de supervisão, a que se refere a alínea b) do n.º 1 do artigo 278.º, é composto pelo número de membros fixado no contrato de sociedade, mas sempre superior ao número de administradores.
+1 - O conselho geral e de supervisão, a que se refere a alínea c) do n.º 1 do artigo 278.º, é composto pelo número de membros fixado no contrato de sociedade, mas sempre superior ao número de administradores.
 
 2 - (Revogado.)
 
 3 - ...
 
-4 - À composição do conselho geral e de supervisão são aplicáveis os artigos 414.º e 414.º-A, com excepção do disposto na alínea f) do n.º 1 deste último artigo, salvo no que diz respeito à comissão prevista no n.º 2 do artigo 444.º
+4 - À composição do conselho geral e de supervisão são aplicáveis os n.os 4 a 6 do artigo 414.º e o artigo 414.º-A, com excepção do disposto na alínea f) do n.º 1 deste último artigo, salvo no que diz respeito à comissão prevista no n.º 2 do artigo 444.º
 
 5 - Na falta de autorização da assembleia geral, os membros do conselho geral e de supervisão não podem exercer por conta própria ou alheia actividade concorrente da sociedade nem exercer funções em sociedade concorrente ou ser designados por conta ou em representação desta.
 
@@ -2726,7 +2726,7 @@ Artigo 456.º
 
 a) ...
 
-b) Fixar o prazo durante o qual aquela competência pode ser exercida, sendo que, na falta de indicação, o prazo é de cinco anos;
+b) Fixar o prazo, não excedente a cinco anos, durante o qual aquela competência pode ser exercida, sendo que, na falta de indicação, o prazo é de cinco anos;
 
 c) ...
 
@@ -2949,3 +2949,5 @@ Artigo 533.º
 5 - ...
 
 6 - O disposto no n.º 4 é aplicável às sociedades que não tenham procedido ao aumento do capital até ao montante mínimo previsto no artigo 201.º ou no n.º 3 do artigo 276.º, na redacção dada pelo Decreto-Lei n.º 343/98, de 6 de Novembro.»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

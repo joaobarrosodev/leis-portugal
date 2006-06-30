@@ -160,6 +160,8 @@
 
 [Artigo 64.º — Entrada em vigor](artigo-0064.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Republicação do Código das Sociedades Comerciais](anexo-i/anexo.md)
 
 ## Título I — Parte geral

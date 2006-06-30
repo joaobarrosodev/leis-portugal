@@ -62,7 +62,7 @@ Artigo 140.º-A
 
 Registo da transformação
 
-1 - Para efeitos do registo da transformação, qualquer membro da administração deve declarar por escrito, sob sua responsabilidade e sem dependência de especial designação pelos sócios, que não houve oposição à transformação, nos termos dos n.os 2 e 3 do artigo 131.º, bem como reproduzir o novo contrato.
+1 - Para efeitos do registo da transformação, qualquer membro da administração deve declarar por escrito, sob sua responsabilidade e sem dependência de especial designação pelos sócios, que não houve oposição à transformação, nos termos dos n.os 2 e 3 do artigo 131.º, bem como, em caso de necessidade, reproduzir o novo contrato.
 
 2 - Sem prejuízo do disposto no número anterior, se algum sócio exercer o direito de se exonerar, nos termos do artigo 137.º, o membro da administração deve:
 
@@ -290,7 +290,7 @@ Deveres dos membros da comissão de auditoria
 
 1 - Os membros da comissão de auditoria têm o dever de:
 
-a) Participar nas reuniões da comissão de auditoria, que devem ter, no mínimo, periodicidade bimensal;
+a) Participar nas reuniões da comissão de auditoria, que devem ter, no mínimo, periodicidade bimestral;
 
 b) Participar nas reuniões do conselho de administração e da assembleia geral;
 
@@ -315,3 +315,5 @@ Artigo 441.º-A
 Dever de segredo
 
 Os membros do conselho geral e de supervisão estão obrigados a guardar segredo dos factos e informações de que tiverem conhecimento em razão das suas funções.»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

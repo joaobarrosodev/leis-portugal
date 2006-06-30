@@ -14,8 +14,10 @@ e) O artigo 4.º do Regime do Estabelecimento Individual de Responsabilidade Lim
 
 f) O Regulamento do Registo Comercial, aprovado pela Portaria n.º 883/89, de 13 de Outubro;
 
-g) As alíneas f) e g) do n.º 2 do artigo 80.º do Código do Notariado, aprovado pelo Decreto-Lei n.º 207/95, de 14 de Agosto;
+g) As alíneas f) e i) do n.º 2 do artigo 80.º do Código do Notariado, aprovado pelo Decreto-Lei n.º 207/95, de 14 de Agosto;
 
 h) O n.º 4 do artigo 12.º do Código Cooperativo, aprovado pela Lei n.º 51/96, de 7 de Setembro;
 
 i) O n.º 4 do artigo 5.º do Decreto-Lei n.º 267/93, de 31 de Julho.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

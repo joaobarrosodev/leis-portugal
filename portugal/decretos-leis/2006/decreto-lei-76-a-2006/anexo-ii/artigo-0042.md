@@ -4,7 +4,7 @@
 
 a) O relatório da gestão;
 
-b) O balanço analítico, a demonstração dos resultados e o anexo ao balanço e à demonstração dos resultados;
+b) O balanço, a demonstração dos resultados e o anexo ao balanço e à demonstração dos resultados;
 
 c) A certificação legal de contas;
 
@@ -25,3 +25,5 @@ d) O parecer do órgão de fiscalização, quando exista.
 4 - As fotocópias dos documentos previstos nos números anteriores não carecem de autenticação.
 
 5 - (Revogado.)
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30
