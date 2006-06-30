@@ -44,6 +44,8 @@
 
 #### Secção II — Da propriedade colectiva dos fogos
 
+[Artigo 18.º — Modalidade de atribuição dos fogos](artigo-0018.md)
+
 ##### Subsecção I — Direito de habitação
 
 [Artigo 19.º — Direito de habitação](artigo-0019.md)
@@ -81,3 +83,5 @@
 [Artigo 32.º — Revogação](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
