@@ -6,7 +6,7 @@ a) A designação do dia, mês, ano e lugar em que for lavrado ou assinado e, qu
 
 b) O nome completo do funcionário que nele interveio, a menção da respectiva qualidade e a designação do cartório a que pertence;
 
-c) O nome completo, estado, naturalidade e residência habitual dos outorgantes, bem como das pessoas singulares por estes representadas, a identificação das sociedades nos termos da lei comercial e as denominações das demais pessoas colectivas que os outorgantes representem, com indicação das suas sedes;
+c) O nome completo, estado, naturalidade e residência habitual dos outorgantes, bem como das pessoas singulares por estes representadas, a identificação das sociedades, nos termos da lei comercial, e das demais pessoas colectivas que os outorgantes representem, com menção, quanto a estas últimas, das suas denominações, sedes e números de identificação de pessoa colectiva;
 
 d) A referência à forma como foi verificada a identidade dos outorgantes, das testemunhas instrumentárias e dos abonadores;
 
@@ -39,5 +39,7 @@ n) As assinaturas, em seguida ao contexto, dos outorgantes que possam e saibam a
 6 - Os instrumentos de actas de reuniões de órgãos sociais são lavrados pelo notário, com base na declaração de quem dirigir a assembleia, devendo ser assinados pelos sócios presentes e pelo notário, quando relativos a sociedades em nome colectivo ou sociedades por quotas, e pelos membros da mesa e pelo notário quanto às demais.
 
 7 - O notário pode inserir, nas actas a que se refere o número anterior, qualquer declaração dos intervenientes que lhe seja requerida para delas constar.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 410/99 - Diário da República n.º 241/1999, Série I-A de 1999-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/410-1999-667144), em vigor a partir de 1999-10-25
