@@ -6,8 +6,10 @@ a) O documento comprovativo do acto constitutivo;
 
 b) O relatório a que se refere o n.º 7 do artigo 3.º, se for caso disso;
 
-c) Os documentos comprovativos de estar cumprido o disposto no n.º 4 do artigo 3.º
+c) Documento comprovativo do cumprimento do disposto no n.º 4 do artigo 3.º
 
-2 - O conservador do registo comercial deve promover, nos termos da legislação a este aplicável, a publicação do acto constitutivo no Diário da República.
+2 - Compete à conservatória do registo competente, nos termos da legislação que lhe é aplicável, promover a publicação do acto constitutivo.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 36/2000 - Diário da República n.º 62/2000, Série I-A de 2000-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-2000-411872), em vigor a partir de 2000-05-01

@@ -22,7 +22,7 @@
 
 [Artigo 8.º — (Administração)](artigo-0008.md)
 
-[Artigo 9.º — (Menções da correspondência)](artigo-0009.md)
+[Artigo 9.º — (Actos externos)](artigo-0009.md)
 
 [Artigo 10.º — (Dívidas pelas quais responde o património do estabelecimento individual de responsabilidade limitada)](artigo-0010.md)
 
@@ -66,7 +66,7 @@
 
 [Artigo 24.º — (Casos de liquidação imediata)](artigo-0024.md)
 
-[Artigo 25.º — (Casos de liquidação judicial)](artigo-0025.md)
+[Artigo 25.º — (Liquidação por via administrativa)](artigo-0025.md)
 
 [Artigo 26.º — (Publicação da liquidação)](artigo-0026.md)
 
@@ -89,6 +89,8 @@
 [Artigo 34.º — (Declarações feitas para a constituição, alteração ou registo do acto constitutivo do estabelecimento individual de responsabilidade limitada).](artigo-0034.md)
 
 [Artigo 35.º — (Infracções relativas aos documentos que sirvam de base às contas anuais)](artigo-0035.md)
+
+[Artigo 35.º-A — Capital mínimo](artigo-0035-a.md)
 
 [Artigo 36.º — (Vigência)](artigo-0036.md)
 
