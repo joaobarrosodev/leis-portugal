@@ -30,7 +30,7 @@
 
 [Artigo 12.º — Acta](artigo-0012.md)
 
-[Artigo 13.º — Constituição por escritura pública](artigo-0013.md)
+[Artigo 13.º — Alteração dos estatutos](artigo-0013.md)
 
 [Artigo 14.º — Denominação](artigo-0014.md)
 

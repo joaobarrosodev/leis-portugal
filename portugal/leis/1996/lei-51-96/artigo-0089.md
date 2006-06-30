@@ -1,11 +1,13 @@
 ###### Artigo 89.º — Dissolução das cooperativas
 
-O INSCOOP deve requerer, através do Ministério Público, junto do tribunal territorial competente, a dissolução das cooperativas:
+1 - O INSCOOP deve requerer, através do Ministério Público, junto do tribunal competente, a dissolução das cooperativas:
 
 a) Que não respeitem, no seu funcionamento, os princípios cooperativos;
 
-b) Cuja actividade não coincida com o objecto expresso nos estatutos;
+b) Que utilizem sistematicamente meios ilícitos para a prossecução do seu objecto;
 
-c) Que utilizem sistematicamente meios ilícitos para a prossecução do seu objecto;
+c) Que recorram à forma de cooperativa para alcançar indevidamente benefícios legais.
 
-d) Que recorram à forma de cooperativa para alcançar indevidamente benefícios legais.
+2 - O INSCOOP deve requerer junto do serviço do registo competente o procedimento administrativo de dissolução das cooperativas cuja actividade não coincida com o objecto expresso nos estatutos.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

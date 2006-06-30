@@ -2,10 +2,6 @@
 
 1 - A fusão ou cisão terão a tramitação e o formalismo exigidos para a constituição de cooperativas nos termos deste diploma, com as necessárias adaptações.
 
-2 - O registo da fusão ou da cisão terá carácter provisório durante um período de 90 dias contado da publicação no Diário da República, a qual deverá ser efectuada dentro de idêntico prazo contado da data do registo provisório.
+2 - No que não contrariar a natureza das cooperativas, a fusão e a cisão de cooperativas, regem-se pelas normas que regulam a fusão e a cisão de sociedades.
 
-3 - Durante o período do registo provisório, os cooperadores que não tenham participado na assembleia geral que tiver aprovado a deliberação, ou que tiverem exarado em acta o seu voto contrário, bem como os credores da cooperativa, poderão deduzir oposição escrita à fusão ou à cisão.
-
-4 - O registo provisório só será convertido em definitivo se for demonstrado que os créditos dos oponentes estão devidamente pagos.
-
-5 - No que não contrariar o disposto nos números anteriores deste artigo a fusão e a cisão de cooperativas regem-se, respectivamente, pelos artigos 98.º e seguintes e 119.º e seguintes do Código das Sociedades Comerciais.
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

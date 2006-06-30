@@ -22,4 +22,6 @@ h) A identificação dos fundadores que tiverem aprovado a acta.
 
 3 - Os estatutos aprovados constarão de documento anexo à acta e serão assinados pelos fundadores.
 
-4 - Cinco das assinaturas da acta e dos estatutos carecem de reconhecimento notarial.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

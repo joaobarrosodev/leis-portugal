@@ -4,13 +4,17 @@
 
 2 - As cooperativas ficam obrigadas a proceder, no prazo máximo de cinco anos, à actualização do capital social, nos termos deste Código.
 
-3 - O representante do Ministério Público junto do tribunal territorialmente competente promoverá, oficiosamente ou a requerimento do INSCOOP, bem como de qualquer interessado, a dissolução das cooperativas que não tenham procedido ao registo do capital social actualizado no prazo previsto no número anterior.
+3 - As cooperativas que não tenham procedido ao registo do capital social actualizado no prazo previsto no número anterior, devem ser dissolvidas mediante procedimento administrativo de dissolução, oficiosamente instaurado pelo serviço do registo competente.
 
-4 - Enquanto, nos termos do n.º 2 do artigo 18.º, não for fixado outro valor mínimo pela legislação complementar aplicável aos ramos de produção operária, artesanato, cultura e serviços, mantém-se para as cooperativas desses ramos o valor mínimo de 250 euros.
+4 - O disposto no número anterior é aplicável às cooperativas que não tenham procedido à actualização do capital social para o montante mínimo previsto no n.º 2 do artigo 18.º, na redacção dada pelo Decreto-Lei n.º 343/98, de 6 de Novembro.
 
-5 - Se a legislação complementar fixar um mínimo de capital social diferente do estabelecido pelo n.º 2 do artigo 18.º deste Código, o prazo referido no n.º 2 deste artigo, se outro inferior não for previsto, começará a contar-se a partir da data de publicação dessa legislação complementar.
+5 - Enquanto, nos termos do n.º 2 do artigo 18.º, não for fixado outro valor mínimo pela legislação complementar aplicável aos ramos de produção operária, artesanato, cultura e serviços, mantém-se para as cooperativas desses ramos o valor mínimo de 250 euros.
 
-6 - A conversão dos títulos de capital e dos títulos de investimento emitidos por cooperativas de titulados em escriturais ou de escriturais em titulados é feita nos termos do disposto no Código dos Valores Mobiliários para estas duas formas de conversão.
+6 - Se a legislação complementar fixar um mínimo de capital social diferente do estabelecido pelo n.º 2 do artigo 18.º deste Código, o prazo referido no n.º 2 deste artigo, se outro inferior não for previsto, começará a contar-se a partir da data de publicação dessa legislação complementar.
+
+7 - A conversão dos títulos de capital e dos títulos de investimento emitidos por cooperativas de titulados em escriturais ou de escriturais em titulados é feita nos termos do disposto no Código dos Valores Mobiliários para estas duas formas de conversão.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 204/2004 - Diário da República n.º 195/2004, Série I-A de 2004-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-2004-480515), em vigor a partir de 2004-08-24
 

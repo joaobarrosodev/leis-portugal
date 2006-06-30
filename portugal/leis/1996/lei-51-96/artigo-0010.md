@@ -1,5 +1,5 @@
 ###### Artigo 10.º — Forma de constituição
 
-1 - As cooperativas do primeiro grau podem ser constituídas através de instrumento particular.
+A constituição das cooperativas de 1.º grau deve ser reduzida a escrito, salvo se forma mais solene for exigida para a transmissão dos bens que representem o capital social inicial da cooperativa.
 
-2 - A legislação complementar aplicável aos diversos ramos do sector cooperativo poderá exigir a forma de escritura pública para a constituição de cooperativas.
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
