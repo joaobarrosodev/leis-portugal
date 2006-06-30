@@ -1,3 +1,5 @@
 ###### Artigo 16.º — (Forma de constituição)
 
-As cooperativas de ensino só podem constituir-se por escritura pública.
+A constituição das cooperativas de ensino deve ser reduzida a escrito, salvo se forma mais solene for exigida para a transmissão dos bens que representem o capital social inicial da cooperativa.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
