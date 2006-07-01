@@ -20,7 +20,7 @@
 
 7. — Chumbo em soldas com alta temperatura de fusão (isto é, ligas à base de chumbo com um teor de chumbo igual ou superior a 85 % em massa); — Chumbo em soldas para servidores, sistemas de armazenamento de dados, incluindo sistemas matriciais, equipamento de infra-estrutura de rede para comutação, sinalização e transmissão e para gestão de redes de telecomunicações; — Chumbo em componentes electrónicos de cerâmica (por exemplo, dispositivos piezoelectrónicos).
 
-8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/7e962677-c0b8-4031-beb4-cec9580bd01e.0016.03/DOC_1#E0013)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/7e962677-c0b8-4031-beb4-cec9580bd01e.0016.03/DOC_1#E0014)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
+8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/d00cecfc-4bce-4f06-aa6d-d19fca954136.0016.03/DOC_1#E0013)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/d00cecfc-4bce-4f06-aa6d-d19fca954136.0016.03/DOC_1#E0014)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
 
 9. Crómio hexavalente como anticorrosivo de sistemas de arrefecimento de aço ao carbono em frigoríficos de absorção
 
@@ -39,5 +39,17 @@
 14. Chumbo em soldas com mais de dois elementos para a conexão entre os pinos e o invólucro do microprocessador, com um teor de chumbo superior a 80 % e inferior a 85 % em massa.
 
 15. Chumbo em soldas destinadas a estabelecer uma ligação eléctrica viável entre a pastilha do semicondutor e o substrato, no interior dos invólucros de circuitos integrados do tipo Flip Chip.
+
+16. Chumbo em lâmpadas lineares incandescentes com tubos revestidos de silicatos.
+
+17. Halogeneto de chumbo como agente radiante em lâmpadas HID (*High Intensity Discharge*) utilizadas em aplicações profissionais de reprografia.
+
+18. Chumbo como activador do pó fluorescente (teor ponderal de chumbo não superior a 1 %) das lâmpadas de descarga quando utilizadas como lâmpadas bronzeadoras contendo substâncias fosforescentes como BSP (BaSi2O5:Pb) e quando utilizadas como lâmpadas especiais para a reprografia com impressão diazo, litografia, armadilhas para insectos, processos fotoquímicos e de cura que façam uso de substâncias fosforescentes como SMS [(Sr,Ba)2MgSi2O7:Pb].
+
+19. Chumbo com PbBiSn-Hg e PbInSn-Hg em composições específicas como amálgama principal e com PbSn-Hg como amálgama auxiliar em lâmpadas económicas ESL (*Energy Saving Lamps*) muito compactas.
+
+20. Óxido de chumbo presente no vidro utilizado para ligar os substratos anteriores e posteriores das lâmpadas planas fluorescentes utilizadas nos ecrãs de cristais líquidos (LCD).
+
+Para os fins do n.º 1, alínea a), do artigo 5.º, é tolerada uma concentração máxima de 0,1 %, em massa, de chumbo, mercúrio, crómio hexavalente, bifenilos polibromados (PBB) e éteres difenílicos polibromados (PBDE) em materiais homogéneos, bem como uma concentração máxima de 0,01 %, em massa, de cádmio em materiais homogéneos.
 
 ---

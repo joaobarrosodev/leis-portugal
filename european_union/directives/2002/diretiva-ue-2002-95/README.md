@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-02-13 | Directiva 2002/95/CE do Parlamento Europeu e do Conselho, de 27 de Janeiro de 2003 |
 | 2005-10-25 | DECISÃO DA COMISSÃO de 13 de Outubro de 2005 e mais 1 ato |
+| 2006-07-01 | DECISÃO DA COMISSÃO de 18 de Agosto de 2005 e mais 1 ato |
