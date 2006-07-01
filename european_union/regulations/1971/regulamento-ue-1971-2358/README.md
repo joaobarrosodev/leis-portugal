@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1971-11-05 | Regulamento (CEE) nº 2358/71 do Conselho, de 26 de Outubro de 1971 |
 | 2002-07-01 | M1 e mais 26 atos |
 | 2005-07-01 | REGULAMENTO (CE) N. o 1782/2003 |
+| 2006-07-01 | leis-portugal (ato por identificar) |
