@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-06-30 | Regulamento (CE) n.° 1260/2001 do Conselho, de 19 de Junho de 2001 |
+| 2006-07-01 | leis-portugal (ato por identificar) |
