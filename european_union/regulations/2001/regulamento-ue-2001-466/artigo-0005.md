@@ -12,4 +12,8 @@ Para o efeito, os Estados-Membros e as partes interessadas devem comunicar anual
 
 A secção 5 do anexo I será novamente revista até 31 de Dezembro de 2006, o mais tardar, com o objectivo de reduzir significativamente os níveis máximos e, possivelmente, estabelecer níveis máximos para outros géneros alimentícios.
 
-4. A Comissão reexaminará os teores máximos para a patulina estabelecidos nos pontos 2.3.1 e 2.3.2 da secção 2 do anexo I, o mais tardar, até 30 de Junho de 2005, tendo em vista a sua redução por forma a ter em conta os progressos nos conhecimentos científicos e tecnológicos e a implementação do «Código de Prática para a prevenção e redução da contaminação com patulina do sumo de maçã e do sumo de maçã usado como ingrediente noutras bebidas».
+4. A Comissão reexaminará os teores máximos para a patulina estabelecidos nos pontos 2.3.1 e 2.3.2 da secção 2 do anexo I, o mais tardar, até30 de Junho de 2005, tendo em vista a sua redução por forma a ter em conta os progressos nos conhecimentos científicos e tecnológicos e a implementação do «Código de Prática para a prevenção e redução da contaminação com patulina do sumo de maçã e do sumo de maçã usado como ingrediente noutras bebidas».
+
+5. A Comissão reexaminará os pontos 2.4, 2.5, 2.6 e 2.7 da secção 2 do anexo I até 1 de Julho de 2008, no que diz respeito aos teores máximos de desoxinivalenol, zearalenona e fumonisinas B1+B2, e com vista a incluir um teor máximo para as toxinas T-2 e HT-2 nos cereais e produtos à base de cereais.
+
+Para o efeito, os Estados-Membros e as partes interessadas devem comunicar anualmente à Comissão os resultados dos estudos efectuados, incluindo dados relativos à ocorrência, e os progressos conseguidos na aplicação de medidas preventivas destinadas a evitar contaminações por desoxinivalenol, zearalenona, toxinas T-2 e HT-2 e fumonisinas B1+B2.

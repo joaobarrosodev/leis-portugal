@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-11-01 | REGULAMENTO (CE) N. o 2375/2001 e mais 12 atos |
 | 2005-04-01 | REGULAMENTO (CE) N. o 78/2005 e mais 2 atos |
 | 2005-11-29 | REGULAMENTO (CE) N. o 1822/2005 |
+| 2006-07-01 | REGULAMENTO (CE) N. o 856/2005 |
