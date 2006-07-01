@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem:
 
-a) Adoptar, no âmbito da política agrícola comum, todas as disposições legislativas, regulamentares e administrativas, bem como quaisquer outras medidas necessárias para assegurar uma protecção eficaz dos interesses financeiros da Comunidade em especial a fim de: i) se certificarem da realidade e regularidade das operações financiadas pelo FEAGA e pelo FEADER, ii) prevenir irregularidades e proceder judicialmente contra as mesmas, iii) recuperar os montantes perdidos devido a irregularidades ou negligências;
+a) Adoptar, no âmbito da política agrícola comum, todas as disposições legislativas, regulamentares e administrativas, bem como quaisquer outras medidas necessárias para assegurar uma protecção eficaz dos interesses financeiros da Comunidade em especial a fim de:
 
 i) se certificarem da realidade e regularidade das operações financiadas pelo FEAGA e pelo FEADER,
 

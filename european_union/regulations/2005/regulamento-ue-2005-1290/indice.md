@@ -148,38 +148,44 @@
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
 
+## ANEXO
+
+[Quadro de correspondência](anexo/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc1-L_2005209PT.01000101-E0001) Parecer emitido em 26 de Maio de 2005 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0001)) Parecer emitido em 26 de Maio de 2005 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc2-L_2005209PT.01000101-E0002) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0002)) JO L 248 de 16.9.2002, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc3-L_2005209PT.01000101-E0003) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão ([JO L 24 de 27.1.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_024_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0003)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc4-L_2005209PT.01000101-E0004) [JO C 172 de 18.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOC_1999_172_R_TOC). Acordo Interinstitucional com a última redacção que lhe foi dada pela Decisão 2003/429/CE do Parlamento Europeu e do Conselho ([JO L 147 de 14.6.2003, p. 25](http://publications.europa.eu/resource/oj/JOL_2003_147_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0004)) JO C 172 de 18.6.1999, p. 1. Acordo Interinstitucional com a última redacção que lhe foi dada pela Decisão 2003/429/CE do Parlamento Europeu e do Conselho (JO L 147 de 14.6.2003, p. 25).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc5-L_2005209PT.01000101-E0005) [JO L 160 de 26.6.1999, p. 103](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 103.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc6-L_2005209PT.01000101-E0006) [JO L 160 de 26.6.1999, p. 113](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0006)) JO L 160 de 26.6.1999, p. 113.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc7-L_2005209PT.01000101-E0007) [JO L 30 de 20.4.1962, p. 991](http://publications.europa.eu/resource/oj/JOP_1962_030_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 728/70 ([JO L 94 de 28.4.1970, p. 9](http://publications.europa.eu/resource/oj/JOL_1970_094_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0007)) JO L 30 de 20.4.1962, p. 991. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 728/70 (JO L 94 de 28.4.1970, p. 9).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc8-L_2005209PT.01000101-E0008) [JO L 108 de 25.4.1997, p. 6](http://publications.europa.eu/resource/oj/JOL_1997_108_R_TOC). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 2136/2001 ([JO L 288 de 1.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_288_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0008)) JO L 108 de 25.4.1997, p. 6. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 2136/2001 (JO L 288 de 1.11.2001, p. 1).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc9-L_2005209PT.01000101-E0009) [JO L 67 de 14.3.1991, p. 11](http://publications.europa.eu/resource/oj/JOL_1991_067_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0009)) JO L 67 de 14.3.1991, p. 11.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc10-L_2005209PT.01000101-E0010) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc11-L_2005209PT.01000101-E0011) [JO C 121 de 20.5.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_121_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0011)) JO C 121 de 20.5.2005, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc12-L_2005209PT.01000101-E0012) Parecer emitido em 9 de Fevereiro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^12^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0012)) Parecer emitido em 9 de Fevereiro de 2005 (ainda não publicado no Jornal Oficial).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc13-L_2005209PT.01000101-E0013) [JO L 11 de 16.1.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_011_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0110)) JO L 58 de 28.2.2006, p. 42.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc14-L_2005209PT.01000101-E0014) [JO L 83 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_083_R_TOC). Regulamento alterado pelo Acto de Adesão de 2003.
+> ([^14^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0013)) JO L 11 de 16.1.2003, p. 1.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc15-L_2005209PT.01000101-E0015) [JO L 270 de 21.10.2003, p. 123](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 2217/2004 ([JO L 375 de 23.12.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_375_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0014)) JO L 83 de 27.3.1999, p. 1. Regulamento alterado pelo Acto de Adesão de 2003.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc16-L_2005209PT.01000101-E0016) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 ([JO L 29 de 2.2.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_029_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0015)) JO L 270 de 21.10.2003, p. 123. Regulamento alterado pelo Regulamento (CE) n.º 2217/2004 (JO L 375 de 23.12.2004, p. 1).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/b8ec155b-b6c8-4ebd-b55f-15406964668d.0016.03/DOC_1#ntc17-L_2005209PT.01000101-E0017) [JO L 292 de 15.11.1996, p. 2](http://publications.europa.eu/resource/oj/JOL_1996_292_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0016)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#src.E0017)) JO L 292 de 15.11.1996, p. 2.

@@ -14,7 +14,7 @@ As regras de execução do presente regulamento são adoptadas pela Comissão no
 
 6. As regras gerais aplicáveis aos controlos no local,
 
-7. A forma, o conteúdo, a periodicidade, os prazos e as regras de transmissão à Comissão ou de colocação à sua disposição: — das declarações de despesas e dos mapas previsionais de despesas, assim como da respectiva actualização, — da declaração de fiabilidade e das contas anuais dos organismos pagadores; — dos relatórios de certificação das contas, — dos dados de identificação dos organismos pagadores acreditados, dos organismos de coordenação acreditados e dos organismos de certificação, — das regras de tomada em consideração e de pagamento das despesas financiadas ao abrigo do FEAGA e do FEADER, — das notificações das correcções financeiras efectuadas pelos Estados-Membros no âmbito de operações ou programas de desenvolvimento rural e dos mapas recapitulativos dos procedimentos de recuperação aplicados pelos Estados-Membros na sequência de irregularidades, — das informações relativas às medidas tomadas nos termos do artigo 9.º,
+7. A forma, o conteúdo, a periodicidade, os prazos e as regras de transmissão à Comissão ou de colocação à sua disposição:
 
 — das declarações de despesas e dos mapas previsionais de despesas, assim como da respectiva actualização,
 

@@ -13,13 +13,3 @@ No entanto, as disposições seguintes são aplicáveis a partir de 16 de Outubr
 — os artigos 38.º, 39.º, 41.º, 44.º e 45.º, no que diz respeito às despesas declaradas em 2006 a título do exercício orçamental de 2007.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito no Luxemburgo, em 21 de Junho de 2005.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**F. BODEN**
-
----
