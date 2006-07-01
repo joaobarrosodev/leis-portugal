@@ -2,11 +2,11 @@
 
 [Diploma — Publicação, identificação e formulário dos diplomas](preambulo.md)
 
-[Artigo 1.º — Publicação](artigo-0001.md)
+[Artigo 1.º — Publicação e registo da distribuição](artigo-0001.md)
 
 [Artigo 2.º — Vigência](artigo-0002.md)
 
-[Artigo 3.º — Publicação na 1.ª série do Diário da República](artigo-0003.md)
+[Artigo 3.º — Publicação no Diário da República](artigo-0003.md)
 
 [Artigo 4.º — Envio dos textos para publicação](artigo-0004.md)
 
@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Identificação](artigo-0007.md)
 
-[Artigo 8.º — Numeração](artigo-0008.md)
+[Artigo 8.º — Numeração e apresentação](artigo-0008.md)
 
 [Artigo 9.º — Disposições gerais sobre formulário dos diplomas](artigo-0009.md)
 

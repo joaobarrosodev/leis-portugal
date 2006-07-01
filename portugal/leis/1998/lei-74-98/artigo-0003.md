@@ -1,12 +1,12 @@
-###### Artigo 3.º — Publicação na 1.ª série do Diário da República
+###### Artigo 3.º — Publicação no Diário da República
 
-1 - A 1.ª série do Diário da República compreende a parte A e a parte B.
+1 - O Diário da República compreende a 1.ª e a 2.ª séries.
 
-2 - São objecto de publicação na parte A da 1.ª série do Diário da República:
+2 - São objecto de publicação na 1.ª série do Diário da República:
 
 a) As leis constitucionais;
 
-b) As convenções internacionais, os respectivos decretos presidenciais e avisos de ratificação, bem como os restantes avisos a elas respeitantes;
+b) As convenções internacionais, os respectivos decretos presidenciais, os avisos de depósito de instrumento de vinculação, designadamente os de ratificação, e demais avisos a elas respeitantes;
 
 c) As leis orgânicas, as leis, os decretos-leis e os decretos legislativos regionais;
 
@@ -30,22 +30,24 @@ m) As moções de rejeição do Programa do Governo, de confiança e de censura;
 
 n) Os pareceres do Conselho de Estado previstos nas alíneas a) a e) do artigo 145.º da Constituição e aqueles que o próprio Conselho delibere fazer publicar.
 
-3 - São objecto de publicação na parte B da 1.ª série do Diário da República:
+o) Os demais decretos do Governo;
 
-a) Os demais decretos do Governo;
+p) As resoluções do Conselho de Ministros e as portarias que contenham disposições genéricas;
 
-b) As resoluções do Conselho de Ministros e as portarias que contenham disposições genéricas;
+q) As resoluções das Assembleias Legislativas das Regiões Autónomas e os decretos regulamentares regionais;
 
-c) As resoluções das Assembleias Legislativas das Regiões Autónomas e os decretos regulamentares regionais;
+r) As decisões de outros tribunais não mencionados nas alíneas anteriores às quais a lei confira força obrigatória geral;
 
-d) Os despachos normativos dos membros do Governo;
+s) As declarações relativas à renúncia ou à perda de mandato dos deputados à Assembleia da República e às Assembleias Legislativas das Regiões Autónomas.
 
-e) As decisões de outros tribunais não mencionados no número anterior às quais a lei confira força obrigatória geral;
+3 - Sem prejuízo dos demais actos sujeitos a dever de publicação oficial na 2.ª série, são nela publicados:
 
-f) Os resultados das eleições para os órgãos das autarquias locais;
+a) Os despachos normativos dos membros do Governo;
 
-g) Os orçamentos dos serviços do Estado que a lei mande publicar na 1.ª série e as declarações sobre transferências de verbas;
+b) Os resultados das eleições para os órgãos das autarquias locais;
 
-h) As declarações relativas à renúncia ou à perda de mandato dos deputados à Assembleia da República e às Assembleias Legislativas das Regiões Autónomas.
+c) Os orçamentos dos serviços do Estado cuja publicação no Diário da República seja exigida por lei e as declarações sobre transferências de verbas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2006 - Diário da República n.º 125/2006, Série I-A de 2006-06-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2006-357350), em vigor a partir de 2006-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 2/2005 - Diário da República n.º 16/2005, Série I-A de 2005-01-24](https://diariodarepublica.pt/dr/detalhe/lei/2-2005-623841), em vigor a partir de 2005-01-29
