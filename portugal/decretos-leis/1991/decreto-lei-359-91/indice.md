@@ -14,7 +14,7 @@
 
 [Artigo 4.º — Taxa anual de encargos efectiva global](artigo-0004.md)
 
-[Artigo 5.º — Publicidade](artigo-0005.md)
+[Artigo 5.º — Comunicações comerciais](artigo-0005.md)
 
 [Artigo 6.º — Requisitos do contrato de crédito](artigo-0006.md)
 
