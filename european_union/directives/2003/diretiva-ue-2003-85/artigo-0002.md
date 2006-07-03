@@ -44,7 +44,7 @@ r) «*Região*»: uma zona tal como definida na alínea p) do n.º 2 do artigo 2
 
 s) «*Sub-região*»: uma zona especificada no Anexo da Decisão 2000/807/CE;
 
-t) «*Banco comunitário de antigénios e vacinas*»: as instalações, designadas em conformidade com a presente directiva, adequadas para o armazenamento das reservas comunitárias tanto de antigénios inactivados concentrados do vírus da febre aftosa para a produção de vacinas contra a febre aftosa, como de medicamentos veterinários imunológicos (vacinas) reconstituídos a partir desses antigénios e autorizados em conformidade com a Directiva 2001/82/CE ([^39^](http://publications.europa.eu/resource/cellar/67262f5a-2c14-47cc-bd2b-aa9b683eaf9b.0016.03/DOC_1#E0039));
+t) «*Banco comunitário de antigénios e vacinas*»: as instalações, designadas em conformidade com a presente directiva, adequadas para o armazenamento das reservas comunitárias tanto de antigénios inactivados concentrados do vírus da febre aftosa para a produção de vacinas contra a febre aftosa, como de medicamentos veterinários imunológicos (vacinas) reconstituídos a partir desses antigénios e autorizados em conformidade com a Directiva 2001/82/CE ([^39^](http://publications.europa.eu/resource/cellar/f3509e6e-dd8c-4bb7-b4ac-776848ac23b5.0016.03/DOC_1#E0039));
 
 u) «*Vacinação de emergência*»: a vacinação em conformidade com n.º 1 do artigo 50.º;
 

@@ -2,13 +2,13 @@
 
 Os tratamentos que se seguem são reconhecidos como dando garantias suficientes no que diz respeito à destruição do vírus da febre aftosa no leite e nos produtos lácteos não destinados ao consumo humano ou destinados ao consumo animal. Devem ser sempre tomadas as precauções necessárias para evitar o contacto do leite e dos produtos lácteos com qualquer fonte potencial de vírus da febre aftosa após a transformação.
 
-1. O leite não destinado ao consumo humano e o leite destinado ao consumo animal devem ser submetidos a, pelo menos, um dos seguintes tratamentos: 1.1. Esterilização a um nível de pelo menos F03; 1.2. Tratamento UHT ([^44^](http://publications.europa.eu/resource/cellar/67262f5a-2c14-47cc-bd2b-aa9b683eaf9b.0016.03/DOC_1#E0044)), associado a um dos outros tratamentos físicos referidos nos pontos 1.4.1 ou 1.4.2; 1.3. Tratamento HTST ([^45^](http://publications.europa.eu/resource/cellar/67262f5a-2c14-47cc-bd2b-aa9b683eaf9b.0016.03/DOC_1#E0045))aplicado duas vezes; 1.4. Tratamento HTST, associado a um dos seguintes tratamentos físicos: 1.4.1. Redução do pH para menos de 6 durante pelo menos uma hora, ou 1.4.2. Aquecimento adicional, a uma temperatura igual ou superior a 72 °C, associado a secagem.
+1. O leite não destinado ao consumo humano e o leite destinado ao consumo animal devem ser submetidos a, pelo menos, um dos seguintes tratamentos: 1.1. Esterilização a um nível de pelo menos F03; 1.2. Tratamento UHT ([^44^](http://publications.europa.eu/resource/cellar/f3509e6e-dd8c-4bb7-b4ac-776848ac23b5.0016.03/DOC_1#E0044)), associado a um dos outros tratamentos físicos referidos nos pontos 1.4.1 ou 1.4.2; 1.3. Tratamento HTST ([^45^](http://publications.europa.eu/resource/cellar/f3509e6e-dd8c-4bb7-b4ac-776848ac23b5.0016.03/DOC_1#E0045))aplicado duas vezes; 1.4. Tratamento HTST, associado a um dos seguintes tratamentos físicos: 1.4.1. Redução do pH para menos de 6 durante pelo menos uma hora, ou 1.4.2. Aquecimento adicional, a uma temperatura igual ou superior a 72 °C, associado a secagem.
 
 1.1. Esterilização a um nível de pelo menos F03;
 
-1.2. Tratamento UHT ([^44^](http://publications.europa.eu/resource/cellar/67262f5a-2c14-47cc-bd2b-aa9b683eaf9b.0016.03/DOC_1#E0044)), associado a um dos outros tratamentos físicos referidos nos pontos 1.4.1 ou 1.4.2;
+1.2. Tratamento UHT ([^44^](http://publications.europa.eu/resource/cellar/f3509e6e-dd8c-4bb7-b4ac-776848ac23b5.0016.03/DOC_1#E0044)), associado a um dos outros tratamentos físicos referidos nos pontos 1.4.1 ou 1.4.2;
 
-1.3. Tratamento HTST ([^45^](http://publications.europa.eu/resource/cellar/67262f5a-2c14-47cc-bd2b-aa9b683eaf9b.0016.03/DOC_1#E0045))aplicado duas vezes;
+1.3. Tratamento HTST ([^45^](http://publications.europa.eu/resource/cellar/f3509e6e-dd8c-4bb7-b4ac-776848ac23b5.0016.03/DOC_1#E0045))aplicado duas vezes;
 
 1.4. Tratamento HTST, associado a um dos seguintes tratamentos físicos: 1.4.1. Redução do pH para menos de 6 durante pelo menos uma hora, ou 1.4.2. Aquecimento adicional, a uma temperatura igual ou superior a 72 °C, associado a secagem.
 
