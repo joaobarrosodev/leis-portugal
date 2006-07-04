@@ -18,13 +18,13 @@ Nos termos da alínea g) do artigo 199.º da Constituição, bem como ao abrigo 
 
 2 - Aprovar a despesa relativa à aquisição do fornecimento a que se refere o número anterior, até ao montante global de (euro) 22584100, a que acresce o IVA à taxa legal.
 
-3 - Estabelecer que os encargos resultantes da adjudicação não poderão, em cada ano económico, exceder as seguintes importâncias, acrescidas de IVA:
+3 - Estabelecer que os encargos resultantes da adjudicação são suportados no ano económico de 2006 através do orçamento do Serviço Nacional de Saúde, inscrito no Instituto de Gestão Informática e Financeira da Saúde.
 
-2006 - (euro) 7700000;
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 83/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2006-356349), publicado em 2006-06-29.
 
-2007 - (euro) 14884100.
+4 - (Revogado.)
 
-4 - Determinar que a importância fixada para 2007 poderá ser acrescida do saldo apurado de 2006.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 83/2006](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/83-2006-356349), publicado em 2006-06-29.
 
 5 - Determinar que os encargos referidos nos números anteriores serão suportados por verbas adequadas a inscrever no orçamento do Instituto de Gestão Informática e Financeira da Saúde.
 
