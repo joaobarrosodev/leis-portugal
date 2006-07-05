@@ -23,3 +23,5 @@
 [Artigo 10.º — Ressalva dos direitos dos autores](artigo-0010.md)
 
 [Artigo 11.º — Âmbito de aplicação no tempo](artigo-0011.md)
+
+[Assinatura](assinatura.md)

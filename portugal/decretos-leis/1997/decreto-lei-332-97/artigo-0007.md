@@ -4,7 +4,7 @@
 
 a) Ao artista intérprete ou executante, no que respeita à fixação da sua prestação;
 
-b) Ao produtor de fonogramas ou videogramas, no que respeita aos seus fonogramas e videogramas;
+b) Ao produtor de fonogramas, no que respeita aos seus fonogramas;
 
 c) Ao produtor das primeiras fixações de um filme, no que respeita ao original e às cópias desse filme.
 
@@ -13,3 +13,5 @@ c) Ao produtor das primeiras fixações de um filme, no que respeita ao original
 3 - Para além do disposto nos números anteriores, é ainda reconhecido ao produtor das primeiras fixações de um filme o direito de autorizar a reprodução do original e das cópias desse filme.
 
 4 - Para os efeitos do disposto no presente diploma, entende-se por «filme» a obra cinematográfica, a obra audiovisual e toda e qualquer sequência de imagens animadas, acompanhadas ou não de sons.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 24/2006 - Diário da República n.º 125/2006, Série I-A de 2006-06-30](https://diariodarepublica.pt/dr/detalhe/lei/24-2006-357349), em vigor a partir de 2006-07-05
