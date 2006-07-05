@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-09-08 | Lei n.º 114/91 |
 | 1997-12-01 | Decreto-Lei n.º 332/97 |
 | 2004-09-23 | Lei n.º 50/2004 |
+| 2006-07-05 | Lei n.º 24/2006 |
