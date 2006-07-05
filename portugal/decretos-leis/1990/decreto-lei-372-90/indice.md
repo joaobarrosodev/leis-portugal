@@ -20,17 +20,21 @@
 
 [Artigo 9.º — Direitos](artigo-0009.md)
 
+[Artigo 9.º-A — Deveres das associações](artigo-0009-a.md)
+
 [Artigo 10.º — Participação na definição da política educativa](artigo-0010.md)
 
 [Artigo 11.º — Participação na elaboração da legislação](artigo-0011.md)
 
-[Artigo 12.º — Reunião com órgãos directivos](artigo-0012.md)
+[Artigo 12.º — Reunião com órgãos de administração e gestão](artigo-0012.md)
 
 [Artigo 13.º — Apoio documental](artigo-0013.md)
 
-[Artigo 14.º — Deveres dos órgãos directivos dos estabelecimentos de educação ou de ensino](artigo-0014.md)
+[Artigo 14.º — Dever de colaboração](artigo-0014.md)
 
 [Artigo 15.º — Regime especial de faltas](artigo-0015.md)
+
+[Artigo 15.º-A — Utilidade pública e mecenato](artigo-0015-a.md)
 
 [Artigo 16.º — Contratos-programa](artigo-0016.md)
 
