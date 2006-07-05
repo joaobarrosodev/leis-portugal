@@ -1,0 +1,3 @@
+###### Artigo 9.º — Veículos sem homologação europeia.....
+
+O requerimento para matrícula de veículos cujo modelo corresponda a uma homologação geral nacional deve ser acompanhado de documento comprovativo do pagamento, garantia ou isenção do imposto automóvel, de acordo com o disposto no n.º 1 do artigo 5.º
