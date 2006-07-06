@@ -74,7 +74,7 @@ a) De quantidades nacionais garantidas para os seguintes Estados-Membros:
 
 b) De 5 000 toneladas a repartir em quantidades nacionais garantidas, para cada campanha de comercialização, entre a Dinamarca, a Grécia, a Irlanda, a Itália e o Luxemburgo. A referida repartição é estabelecida em função das superfícies que são objecto de um dos contratos ou do compromisso referidos no n.º 1 do artigo 2.º
 
-As quantidades nacionais garantidas para as fibras curtas de linho e as fibras de cânhamo, eventualmente reduzidas em conformidade com o n.º 5, deixam de ser aplicáveis a partir da campanha 2006/2007.
+As quantidades nacionais garantidas para as fibras curtas de linho e as fibras de cânhamo deixam de se aplicar a partir da campanha de comercialização de 2008/2009.
 
 3. No caso de as fibras obtidas num Estado-Membro serem provenientes de palhas produzidas noutro Estado-Membro, as quantidades de fibras em causa devem ser imputadas na quantidade nacional garantida do Estado-Membro onde teve lugar a recolha das palhas. A ajuda é paga pelo Estado-Membro em cuja quantidade nacional garantida foi efectuada a imputação.
 

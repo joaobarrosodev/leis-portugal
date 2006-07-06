@@ -16,13 +16,13 @@ b) No caso de o agricultor conservar a propriedade da palha que manda transforma
 
 a) No que respeita às fibras longas de linho:
 
-— 100 euros para a campanha de comercialização 2001/2002,
+— 100 EUR para a campanha de comercialização de 2001/2002,
 
-— 160 euros para as campanhas de comercialização 2002/2003, 2003/2004, 2004/2005 e 2005/2006,
+— 160 EUR para as campanhas de comercialização de 2002/2003 a 2007/2008,
 
-— 200 euros a partir da campanha de comercialização 2006/2007;
+— 200 EUR a partir da campanha de comercialização de 2008/2009;
 
-b) No que respeita às fibras curtas de linho e às fibras de cânhamo, contendo no máximo 7,5 % de impurezas e de cana: 90 euros para as campanhas de comercialização 2001/2002 a 2005/2006.
+b) No que respeita às fibras curtas de linho e às fibras de cânhamo contendo no máximo 7,5 % de impurezas e de cana: 90 EUR para as campanhas de comercialização de 2001/2002 a 2007/2008.
 
 — para fibras curtas de linho que contenham uma percentagem de impurezas e de cana compreendida entre 7,5 % e 15 %,
 

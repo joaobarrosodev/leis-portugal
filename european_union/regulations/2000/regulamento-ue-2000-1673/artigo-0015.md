@@ -8,10 +8,14 @@ Sendo caso disso, o relatório servirá de base para uma nova repartição e, ev
 
 O relatório incluirá uma avaliação do impacto da ajuda à transformação, nomeadamente sobre:
 
-- a situação dos produtores no que respeita às superfícies cultivadas e aos preços por eles obtidos,
+— a situação dos produtores no que respeita às superfícies cultivadas e aos preços por eles obtidos,
 
-- as tendências dos mercados de fibras têxteis e o desenvolvimento de novos produtos,
+— as tendências dos mercados de fibras têxteis e o desenvolvimento de novos produtos,
 
-- a indústria de transformação.
+— a indústria de transformação.
 
-O relatório indicará, tendo em conta a produção alternativa, se a indústria está apta a funcionar segundo as orientações definidas. Tratará igualmente da possibilidade de perenizar para além da campanha 2005/2006 a ajuda à transformação por tonelada de fibras curtas de linho e de fibras de cânhamo, e a ajuda complementar por hectare de linho referida no artigo 4.o
+O relatório indicará, tendo em conta a produção alternativa, se a indústria está apta a funcionar segundo as orientações definidas. Tratará igualmente da possibilidade de perenizar para além da campanha 2005/2006 a ajuda à transformação por tonelada de fibras curtas de linho e de fibras de cânhamo, e a ajuda complementar por hectare de linho referida no artigo 4.º
+
+3. A Comissão deve apresentar um relatório ao Parlamento Europeu e ao Conselho, se necessário acompanhado de propostas, com antecedência suficiente para permitir a aplicação das medidas propostas durante a campanha de comercialização de 2008/2009.
+
+O relatório deve apreciar o impacto da ajuda à transformação nos produtores, na indústria transformadora e no mercado das fibras têxteis. Deve examinar a possibilidade de prorrogar a ajuda à transformação das fibras curtas de linho e das fibras de cânhamo, bem como a ajuda complementar, para além da campanha de comercialização de 2007/2008 e a possibilidade de integrar este regime de ajuda no quadro geral de apoio aos agricultores no âmbito da política agrícola comum, estabelecido pelo Regulamento (CE) n.º 1782/2003.
