@@ -8,6 +8,10 @@ b) Providenciar na manutenção em estado de adequada operacionalidade do materi
 
 c) Instalar os materiais e equipamentos referidos na alínea anterior;
 
-d) Colaborar e cooperar com as entidades de superintendência de garantia da segurança dos banhistas;
+d) Contratar os nadadores-salvadores, assegurando uma prestação dos seus serviços no período da época balnear;
 
-e) Liquidar com prontidão as taxas devidas nos termos do contrato de concessão.
+e) Colaborar e cooperar com as entidades de superintendência de garantia da segurança dos banhistas;
+
+f) Liquidar com prontidão as taxas devidas nos termos do contrato de concessão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 100/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2005-226186), produz efeitos a partir de 2005-06-24

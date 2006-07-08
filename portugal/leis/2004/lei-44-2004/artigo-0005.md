@@ -12,8 +12,8 @@ d) Ao Ministério da Defesa Nacional, no âmbito dos órgãos locais da Direcç�
 
 e) À Autoridade Marítima Nacional, através do Instituto de Socorros a Náufragos, certificar e fiscalizar a actividade de vigilância, salvamento e prestação de assistência aos banhistas;
 
-f) Ao Ministério das Cidades, Ordenamento do Território e Ambiente, no âmbito dos seus órgãos regionais, contratar os nadadores salvadores, assegurando uma prestação dos seus serviços, no período da época balnear;
+f) Ao Ministério das Cidades, Ordenamento do Território e Ambiente, através do Instituto da Água, informar os banhistas relativamente aos locais referidos na alínea c) do artigo 2.º;
 
-g) Ao Ministério das Cidades, Ordenamento do Território e Ambiente, através do Instituto da Água, informar os banhistas relativamente aos locais referidos na alínea c) do artigo 2.º;
+g) Ao Governo, que definirá o regime jurídico relativo ao estatuto do nadador salvador, bem como o enquadramento legal das associações de nadadores salvadores.
 
-h) Ao Governo, que definirá o regime jurídico relativo ao estatuto do nadador salvador, bem como o enquadramento legal das associações de nadadores salvadores.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 100/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2005-226186), produz efeitos a partir de 2005-06-24
