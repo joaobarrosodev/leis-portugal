@@ -6,13 +6,11 @@ a) O do peso bruto rebocável máximo tecnicamente admissível, estabelecido com
 
 b) Metade da tara do automóvel, não podendo exceder 750 kg nos veículos destinados a atrelar reboques sem travão de serviço;
 
-c) O valor do peso bruto do automóvel, nos veículos com peso bruto inferior ou igual a 3500 kg destinados a atrelar reboques equipados com travões de serviço;
+c) O valor do peso bruto do automóvel, nos veículos com peso bruto inferior ou igual a 35 kg destinados a puxar reboques equipados com travões de serviço, e uma vez e meia o peso bruto do automóvel, não podendo exceder 3500 kg, no caso dos veículos 'fora de estrada';
 
-d) Uma vez e meia o peso bruto do automóvel, não podendo exceder 3500 kg, nos veículos «fora de estrada»;
+d) 3500 kg nos veículos com peso bruto superior a 3500 kg destinados a atrelar reboques equipados com travões de serviço de inércia;
 
-e) 3500 kg nos veículos com peso bruto superior a 3500 kg destinados a atrelar reboques equipados com travões de serviço de inércia;
-
-f) Uma vez e meia o peso bruto do automóvel, nos veículos com um peso bruto superior a 3500 kg destinados a atrelar reboques com sistema de travagem contínua.
+e) Uma vez e meia o peso bruto do automóvel, nos veículos com um peso bruto superior a 3500 kg destinados a atrelar reboques com sistema de travagem contínua.
 
 2 - O peso bruto rebocável dos tractores agrícolas deve ser o menor dos seguintes valores:
 
@@ -33,3 +31,5 @@ f) Seis vezes o peso bruto do tractor, nos veículos com sistema de travagem hid
 a) O constante no documento de identificação do reboque, se esse valor for menor ou igual ao peso bruto rebocável constante no documento de identificação do veículo tractor;
 
 b) O valor do peso bruto rebocável do veículo tractor, se o peso bruto constante no documento de identificação do reboque exceder aquele valor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2006 - Diário da República n.º 132/2006, Série I de 2006-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2006-537251), em vigor a partir de 2006-07-12

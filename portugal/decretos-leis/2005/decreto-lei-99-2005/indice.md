@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Norma revogatória](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — REGULAMENTO QUE FIXA OS PESOS E AS DIMENSÕES MÁXIMOS AUTORIZADOS PARA OS VEÍCULOS EM CIRCULAÇÃO
 
 #### Secção I — Âmbito de aplicação e definições
@@ -39,6 +41,8 @@
 #### Secção IV — Pesos brutos máximos dos veículos para efeitos de circulação
 
 [Artigo 8.º — Peso bruto máximo dos veículos](anexo-i/artigo-0008.md)
+
+[Artigo 8.º-A — Transporte de material lenhoso](anexo-i/artigo-0008-a.md)
 
 [Artigo 9.º — Peso bruto máximo por eixo](anexo-i/artigo-0009.md)
 
