@@ -8,7 +8,11 @@
 
 [Artigo 3.º — Competências do pessoal dirigente](artigo-0003.md)
 
+[Artigo 3.º-A — Requisitos e condições gerais de recrutamento dos cargos de direcção intermédia](artigo-0003-a.md)
+
 [Artigo 4.º — Recrutamento dos cargos de direcção intermédia](artigo-0004.md)
+
+[Artigo 4.º-A — Procedimento de selecção dos cargos de direcção intermédia](artigo-0004-a.md)
 
 [Artigo 5.º — Provimento](artigo-0005.md)
 
@@ -29,3 +33,5 @@
 [Artigo 13.º — Revogação](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)
