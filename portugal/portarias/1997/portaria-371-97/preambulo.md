@@ -47,3 +47,5 @@ d) Regime de amortização a definir livremente entre as partes.
 Ministérios das Finanças e do Equipamento, do Planeamento e da Administração do Território.
 
 > Alterado pelo/a [Portaria n.º 982/2006 (2.ª série) - Diário da República n.º 115/2006, Série II de 2006-06-16](https://diariodarepublica.pt/dr/detalhe/portaria/982-2006-1267140), em vigor a partir de 2006-06-21
+
+> Alterado pelo/a [Portaria n.º 696/2006 - Diário da República n.º 131/2006, Série I de 2006-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/696-2006-537253), em vigor a partir de 2006-07-15
