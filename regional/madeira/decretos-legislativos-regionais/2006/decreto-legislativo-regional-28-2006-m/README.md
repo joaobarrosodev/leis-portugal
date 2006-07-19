@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 28/2006/M
+
+Estabelece e regulamenta o estatuto de pessoal, regime de carreira e suplementos dos funcionários da Direcção Regional
+
+- Identificador: `pt:dre:537579:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2006-205689397)
+- Registo no leis-portugal: `data/regional/madeira/decretos-legislativos-regionais/2006/decreto-legislativo-regional-28-2006-m.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2006-07-19 | Decreto Legislativo Regional n.º 28/2006/M |
