@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-05-26 | Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000 |
+| 2006-07-20 | leis-portugal (ato por identificar) |
