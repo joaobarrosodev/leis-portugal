@@ -26,6 +26,14 @@
 
 [Artigo 12.º — Aplicação no espaço](artigo-0012.md)
 
+[Artigo 12.º-A — Requerentes com residência habitual noutro Estado membro da União Europeia](artigo-0012-a.md)
+
+[Artigo 12.º-B — Indemnização a ser concedida por outro Estado membro da União Europeia](artigo-0012-b.md)
+
+[Artigo 12.º-C — Formalidades na transmissão dos pedidos](artigo-0012-c.md)
+
+[Artigo 12.º-D — Idioma em situações transfronteiriças](artigo-0012-d.md)
+
 [Artigo 13.º — Encargos](artigo-0013.md)
 
 [Artigo 14.º — Aplicação no tempo](artigo-0014.md)
