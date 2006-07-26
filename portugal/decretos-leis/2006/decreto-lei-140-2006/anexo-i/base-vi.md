@@ -1,0 +1,7 @@
+###### Base VI — Princípios aplicáveis às relações com os utilizadores da RNTGN
+
+1 - A concessionária deve proporcionar aos utilizadores da RNTGN, de forma não discriminatória e transparente, o acesso às respectivas infra-estruturas, nos termos previstos nas presentes bases e na legislação e na regulamentação aplicáveis, não podendo estabelecer diferenças de tratamento entre os referidos utilizadores que não resultem da aplicação de critérios ou de condicionalismos legais, regulamentares ou técnicos, ou ainda de condicionalismos de natureza contratual desde que aceites pela ERSE.
+
+2 - O disposto no número anterior não impede a concessionária de celebrar contratos a longo prazo, no respeito pelas regras da concorrência.
+
+3 - A concessionária deve manter um registo das queixas ou reclamações que lhe tenham sido apresentadas pelos utilizadores.

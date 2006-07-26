@@ -1,0 +1,7 @@
+###### Base XXVI — Cobertura por seguros
+
+1 - Para além do seguro referido na base anterior, a concessionária deve assegurar a existência e a manutenção em vigor das apólices de seguro necessárias para garantir uma efectiva cobertura dos riscos da concessão.
+
+2 - No âmbito da obrigação referida no número anterior, a concessionária fica obrigada a constituir seguros envolvendo todas as infra-estruturas e instalações que integram a RNTGN contra riscos de incêndio, explosão e danos devido a terramoto ou a temporal, nos termos fixados no contrato de concessão.
+
+3 - O disposto nos números anteriores pode ser objecto de regulamentação pelo Instituto de Seguros de Portugal.
