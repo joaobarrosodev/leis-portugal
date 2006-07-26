@@ -1,0 +1,16 @@
+# Portaria n.º 736/2006
+
+Aprova o regulamento de condições mínimas para os trabalhadores administrativos
+
+- Identificador: `pt:dre:539235:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2006-70819835)
+- Registo no leis-portugal: `data/portugal/portarias/2006/portaria-736-2006.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2006-07-26 | Portaria n.º 736/2006 |
