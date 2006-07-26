@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | Regulamento (CE) n.° 795/2004 da Comissão, de 21 de Abril 2004, que estabelece as normas de execução do regime de pagamento |
 | 2005-01-01 | REGULAMENTO (CE) N. o 1974/2004 e mais 4 atos |
 | 2006-01-01 | REGULAMENTO (CE) N. o 2183/2005 e mais 1 ato |
+| 2006-07-26 | REGULAMENTO (CE) N. o 1134/2006 |
