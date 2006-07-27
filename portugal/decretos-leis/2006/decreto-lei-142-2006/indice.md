@@ -1,0 +1,147 @@
+# Decreto-Lei n.º 142/2006
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Definições](artigo-0002.md)
+
+[Artigo 3.º — Registo das explorações](artigo-0003.md)
+
+[Artigo 4.º — Identificação das explorações e centros de agrupamento](artigo-0004.md)
+
+[Artigo 5.º — Obrigações dos detentores](artigo-0005.md)
+
+[Artigo 6.º — Proibição de abate de animais na exploração](artigo-0006.md)
+
+[Artigo 7.º — Bases de dados](artigo-0007.md)
+
+[Artigo 8.º — Comunicação da morte dos animais](artigo-0008.md)
+
+[Artigo 9.º — Financiamento do sistema](artigo-0009.md)
+
+### Capítulo II — Centros de agrupamento, comerciantes e transportadores
+
+[Artigo 10.º — Centros de agrupamento](artigo-0010.md)
+
+[Artigo 11.º — Comerciantes](artigo-0011.md)
+
+[Artigo 12.º — Transportadores](artigo-0012.md)
+
+### Capítulo III — Circulação animal
+
+[Artigo 13.º — Documentos de acompanhamento](artigo-0013.md)
+
+[Artigo 14.º — Normas sanitárias para a circulação](artigo-0014.md)
+
+[Artigo 15.º — Modelos e emissão de documentos](artigo-0015.md)
+
+[Artigo 16.º — Inutilização dos meios de identificação e documentos de circulação](artigo-0016.md)
+
+[Artigo 17.º — Abate sanitário ou compulsivo](artigo-0017.md)
+
+[Artigo 18.º — Transumância](artigo-0018.md)
+
+[Artigo 19.º — Medidas em caso de surto de epizootia](artigo-0019.md)
+
+### Capítulo IV — Meios de identificação electrónica
+
+[Artigo 20.º — Introdução no mercado de meios de identificação electrónica](artigo-0020.md)
+
+[Artigo 21.º — Taxas](artigo-0021.md)
+
+### Capítulo V — Controlos nas explorações e centros de agrupamento
+
+[Artigo 22.º — Controlos](artigo-0022.md)
+
+[Artigo 23.º — Rastreabilidade](artigo-0023.md)
+
+### Capítulo VI — Fiscalização e regime sancionatório
+
+[Artigo 24.º — Tipificação das contra-ordenações](artigo-0024.md)
+
+[Artigo 25.º — Sanções acessórias](artigo-0025.md)
+
+[Artigo 26.º — Fiscalização](artigo-0026.md)
+
+[Artigo 27.º — Instrução e decisão](artigo-0027.md)
+
+[Artigo 28.º — Afectação do produto das coimas](artigo-0028.md)
+
+[Artigo 29.º — Apreensão](artigo-0029.md)
+
+### Capítulo VII — Disposições finais e transitórias
+
+[Artigo 30.º — Regiões Autónomas](artigo-0030.md)
+
+[Artigo 31.º — Norma revogatória](artigo-0031.md)
+
+[Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+## Anexo I — Identificação, registo e circulação de bovinos
+
+[Artigo 1.º — Princípios gerais](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Identificação](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Identificação electrónica](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Marcas auriculares e meios de identificação electrónica](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Queda, remoção ou substituição de meios de identificação](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Animais provenientes de outro Estado membro ou de país terceiro](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Passaporte](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Devolução do passaporte](anexo-i/artigo-0008.md)
+
+[Artigo 9.º — Registo de existências e deslocações](anexo-i/artigo-0009.md)
+
+[Artigo 10.º — Documentos de acompanhamento](anexo-i/artigo-0010.md)
+
+## Anexo II — Marcação, identificação, registo e circulação de ovinos e caprinos
+
+[Artigo 1.º — Princípios gerais](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Identificação](anexo-ii/artigo-0002.md)
+
+[Artigo 3.º — Marcas auriculares e meios de identificação electrónica](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Passaporte de rebanho](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Animais destinados a abate com menos de 12 meses](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Queda, remoção ou substituição de meios de identificação](anexo-ii/artigo-0006.md)
+
+[Artigo 7.º — Animais provenientes de outro Estado membro ou de país terceiro](anexo-ii/artigo-0007.md)
+
+[Artigo 8.º — Registo de existências e deslocações](anexo-ii/artigo-0008.md)
+
+[Artigo 9.º — Documentos de acompanhamento](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Declaração de existências](anexo-ii/artigo-0010.md)
+
+## Anexo III — Marcação, identificação, registo e circulação de suínos
+
+[Artigo 1.º — Marcação](anexo-iii/artigo-0001.md)
+
+[Artigo 2.º — Identificação](anexo-iii/artigo-0002.md)
+
+[Artigo 3.º — Registo](anexo-iii/artigo-0003.md)
+
+[Artigo 4.º — Documentos de acompanhamento](anexo-iii/artigo-0004.md)
+
+[Artigo 5.º — Declaração de alteração do efectivo e de existências](anexo-iii/artigo-0005.md)
+
+## Anexo IV — Marcação, identificação, registo e circulação de equídeos
+
+[Artigo 1.º — Princípios gerais](anexo-iv/artigo-0001.md)
+
+[Artigo 2.º — Marcação](anexo-iv/artigo-0002.md)
+
+[Artigo 3.º — Documento de identificação](anexo-iv/artigo-0003.md)
+
+[Artigo 4.º — Documentos de acompanhamento](anexo-iv/artigo-0004.md)
