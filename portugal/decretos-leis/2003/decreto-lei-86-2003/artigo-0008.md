@@ -1,35 +1,41 @@
 ###### Artigo 8.º — Preparação e estudo de parcerias
 
-1 - Quando um ministério der início ao estudo e preparação do lançamento de uma parceria público-privada, deve notificar por escrito o Ministro das Finanças ou a entidade que este para o efeito designar.
+1 - Os ministros das tutelas sectoriais que pretendam iniciar processos de parceria público-privada devem notificar o Ministro das Finanças, para efeitos de constituição de uma comissão de acompanhamento da preparação e da avaliação prévia do projecto, apresentando o respectivo estudo estratégico e as minutas dos instrumentos jurídicos para a realização do procedimento prévio à contratação.
 
-2 - O estudo e preparação referidos no número anterior devem ter em consideração a conveniência de averiguação prévia do posicionamento do sector privado relativamente ao tipo de parceria em análise, tendo em vista, designadamente, a constatação dos potenciais interessados e das condições de mercado existentes.
+2 - As entidades mencionadas no n.º 2 do artigo 2.º que pretendam iniciar processos de parceria público-privada devem apresentar ao ministro da respectiva tutela sectorial uma proposta contendo os elementos a que se refere o número anterior.
 
-3 - No prazo máximo de 15 dias após a notificação referida no n.º 1 será constituída, mediante despacho conjunto dos Ministros das Finanças e da tutela sectorial, uma comissão de acompanhamento do projecto de parceria em preparação, a qual será composta por um mínimo de dois membros e um máximo de cinco em representação de cada um dos Ministros das Finanças e da tutela sectorial.
+3 - A comissão de acompanhamento é nomeada por despacho conjunto dos Ministros das Finanças e da tutela sectorial, no prazo de 15 dias após a notificação a que se refere o n.º 1.
 
-4 - Qualquer membro da comissão de acompanhamento tem poderes para obter da entidade encarregue pelo ministério da tutela sectorial da preparação do projecto, bem como das entidades que eventualmente desempenhem funções de consultoria, assessoria, ou que, por qualquer forma, colaborem na preparação do projecto, toda a informação relativa ao decurso e evolução dos trabalhos.
+4 - A comissão de acompanhamento é composta por três ou cinco membros efectivos e dois suplentes, sendo:
 
-5 - A comissão de acompanhamento poderá emitir as recomendações que considere convenientes em função da evolução dos trabalhos.
+a) O respectivo coordenador indicado por acordo entre os Ministros das Finanças e da tutela sectorial;
 
-6 - Quando a entidade encarregue pelo ministério da tutela sectorial da preparação do projecto considerar que o mesmo se encontra em estado de prosseguir para a fase de lançamento, notificará por escrito a comissão de acompanhamento e enviará os documentos necessários para instruir o despacho referido no n.º 10.
+b) Um ou dois membros efectivos, consoante a comissão seja constituída por três ou cinco membros, indicados por cada um dos ministros;
 
-7 - Após a notificação referida no número anterior, é obrigatória a emissão de dois pareceres independentes, não vinculativos, por parte dos membros nomeados por cada um dos ministérios para a comissão de acompanhamento, no prazo de 30 dias.
+c) Cada um dos suplentes indicados por cada um dos ministros.
 
-8 - O parecer dos membros nomeados pelo Ministro das Finanças analisa em especial a conformidade da versão definitiva do projecto de parceria com o disposto no n.º 1 do artigo 6.º e no artigo 7.º do presente diploma e discrimina, tanto quanto possível quantitativamente, os custos e riscos assumidos pelo sector público implícitos no projecto.
+5 - O estudo e preparação da parceria devem ter em consideração a conveniência de averiguação prévia do posicionamento do sector privado relativamente ao tipo de parceria em estudo, tendo em vista, designadamente, a identificação de potenciais interessados e a análise das condições de mercado existentes, procedendo, quando aplicável, à actualização do estudo estratégico a que se refere o n.º 2 do artigo 7.º-A.
 
-9 - Uma vez emitidos os pareceres referidos no n.º 7, os Ministros das Finanças e da tutela sectorial aprovam mediante despacho conjunto as condições de lançamento da parceria.
+6 - No despacho a que se refere o n.º 3, é fixado o prazo em que a comissão de acompanhamento deve apresentar o seu relatório, o qual contém a recomendação de decisão a ser tomada, não podendo o prazo exceder 60 dias, salvo em casos devidamente fundamentados.
 
-10 - O despacho conjunto referido no número anterior contém:
+7 - Compete à comissão de acompanhamento apreciar os pressupostos a que obedeceu o estudo apresentado e desenvolver e aprofundar a análise estratégica e financeira subjacente, com vista à sua adequada inserção nos objectivos do Governo e a maximizar o seu impacte positivo na economia, bem como, especificamente:
 
-a) O programa de concurso;
+a) Promover uma eficaz articulação entre as entidades envolvidas, com vista a imprimir maior celeridade e eficácia à respectiva acção;
 
-b) O caderno de encargos;
+b) Propor ao Governo as soluções e medidas que considere mais consentâneas com a defesa do interesse público;
 
-c) A análise das opções que determinaram a configuração do projecto;
+c) Propor os instrumentos jurídicos adequados ao lançamento e execução do projecto de parceria;
 
-d) A descrição do projecto e do seu modo de financiamento;
+d) Apresentar, quando solicitado, o desenvolvimento e aprofundamento do estudo estratégico da parceria e a justificação do modelo a adoptar, demonstrando a inexistência de alternativas equiparáveis dotadas de maior eficiência técnica e operacional ou de maior racionalidade financeira;
 
-e) A demonstração do seu interesse público;
+e) Demonstrar a comportabilidade orçamental da parceria;
 
-f) A justificação do modelo de parceria escolhida;
+f) Colaborar com as entidades incumbidas da fiscalização e acompanhamento global das parcerias público-privadas.
 
-g) A demonstração da comportabilidade dos custos e riscos decorrentes da parceria em função da programação financeira plurianual do sector público administrativo.
+8 - A comissão de acompanhamento tem poderes para solicitar a qualquer serviço e organismo do ministério da tutela sectorial ou às entidades a que se refere o n.º 2 do artigo 2.º, consoante o caso, a informação e o apoio técnico que se revelem necessários ao desenvolvimento e execução do projecto.
+
+9 - A comissão de acompanhamento deve envolver activamente no desenvolvimento do projecto as entidades que venham a assumir responsabilidades no acompanhamento e controlo da execução do contrato de parceria a celebrar, de forma que estas possam proceder, de forma eficaz, a um acompanhamento e controlo da execução do referido contrato.
+
+10 - Em casos excepcionais, devidamente fundamentados, a constituição da comissão de acompanhamento pode ser dispensada, nos termos e no prazo referidos no n.º 3.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-08-01

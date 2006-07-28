@@ -18,6 +18,8 @@
 
 [Artigo 7.º — Partilha de riscos](artigo-0007.md)
 
+[Artigo 7.º-A — Programas sectoriais de parcerias](artigo-0007-a.md)
+
 ### Capítulo II — Avaliação das parcerias
 
 [Artigo 8.º — Preparação e estudo de parcerias](artigo-0008.md)
@@ -36,6 +38,18 @@
 
 [Artigo 14.º — Alterações das parcerias](artigo-0014.md)
 
+[Artigo 14.º-A — Competências da comissão de negociação](artigo-0014-a.md)
+
+[Artigo 14.º-B — Processo de alteração da parceria](artigo-0014-b.md)
+
+[Artigo 14.º-C — Equilíbrio financeiro e novas actividades](artigo-0014-c.md)
+
+[Artigo 14.º-D — Acréscimo de encargos](artigo-0014-d.md)
+
+[Artigo 14.º-E — Acompanhamento de processos arbitrais](artigo-0014-e.md)
+
+[Artigo 14.º-F — Consultores externos](artigo-0014-f.md)
+
 ### Capítulo IV — Disposições finais
 
 [Artigo 15.º — Delegação e subdelegação](artigo-0015.md)
@@ -47,3 +61,5 @@
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)

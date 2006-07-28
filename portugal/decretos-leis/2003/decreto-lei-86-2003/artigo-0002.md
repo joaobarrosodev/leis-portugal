@@ -8,7 +8,7 @@ a) O Estado e entidades públicas estaduais;
 
 b) Os fundos e serviços autónomos;
 
-c) As empresas públicas e as entidades por elas constituídas com vista à satisfação de interesses comuns.
+c) As entidades públicas empresariais.
 
 3 - O presente diploma é igualmente aplicável a todas as parcerias em que o equivalente ao parceiro não público seja uma empresa pública, uma cooperativa ou uma instituição privada sem fins lucrativos.
 
@@ -34,6 +34,10 @@ b) Os arrendamentos;
 
 c) Os contratos públicos de aprovisionamento;
 
-d) Todas as parcerias público-privadas que envolvam um encargo acumulado actualizado inferior a 10 milhões de euros ou um investimento inferior a 25 milhões de euros, excluindo-se destes montantes os provenientes de fundos comunitários;
+d) Todas as parcerias público-privadas que envolvam, cumulativamente, um encargo acumulado actualizado inferior a 10 milhões de euros e um investimento inferior a 25 milhões de euros;
 
 e) Todos os outros contratos de fornecimento de bens ou de prestação de serviços, com prazo de duração igual ou inferior a três anos, que não envolvam a assunção automática de obrigações para o parceiro público no termo ou para além do termo do contrato.
+
+6 - As parcerias público-privadas promovidas por empresas públicas sob a forma societária devem observar, com as devidas adaptações, as exigências materiais e os princípios constantes do presente decreto-lei, designadamente os resultantes dos artigos 4.º, 5.º, 6.º, 7.º, 14.º-C e 14.º-F, sendo o respectivo acompanhamento e controlo pelos Ministros das Finanças e da tutela sectorial exercidos através da função accionista do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 141/2006 - Diário da República n.º 144/2006, Série I de 2006-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2006-539230), em vigor a partir de 2006-07-28
