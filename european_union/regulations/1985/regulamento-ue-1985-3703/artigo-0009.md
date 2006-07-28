@@ -1,13 +1,3 @@
-###### Artigo 9º
+###### Artigo 9.º
 
-O presente regulamento entra em vigor no terceiro dia seguinte ao da sua publicação no Jornal Oficial das Comunidades Europeias.
-
-O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-membros.
-
-Feito em Bruxelas em 23 de Dezembro de 1985.
-
-Pela Comissão
-
-Karl-Heinz NARJES
-
-Vice-Presidente
+Os Estados-membros assegurarão, através de controlos efectuados regularmente, o respeito das disposições do Regulamento (CEE) n.º 103/76 relativas aos produtos classificados de acordo com o sistema de amostragem.

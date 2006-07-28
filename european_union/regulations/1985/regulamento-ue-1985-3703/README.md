@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-12-28 | Regulamento (CEE) nº 3703/85 da Comissão, de 23 de Dezembro de 1985 |
+| 2006-07-28 | REGULAMENTO (CEE) N. o 3506/89 e mais 1 ato |
