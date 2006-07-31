@@ -1,0 +1,13 @@
+###### Artigo 4.º — Coerência e concentração do apoio
+
+1. Os Estados-Membros devem assegurar que as acções apoiadas pelo FSE sejam coerentes com as acções empreendidas no âmbito da Estratégia Europeia para o Emprego e contribuam para as mesmas. Devem, em especial, assegurar que a estratégia prevista no quadro de referência estratégico nacional e as acções previstas nos programas operacionais promovam os objectivos, prioridades e metas da Estratégia em cada Estado-Membro no âmbito dos programas nacionais de reformas e dos planos de acção nacionais para a inclusão social.
+
+Os Estados-Membros devem também concentrar os apoios, nos casos em que o FSE possa contribuir para as políticas, na execução das recomendações pertinentes em matéria de emprego formuladas ao abrigo do n.º 4 do artigo 128.º do Tratado e dos objectivos pertinentes da Comunidade em matéria de emprego no domínio da inclusão social, ensino e formação. Os Estados-Membros devem agir num ambiente de programação estável.
+
+2. No âmbito dos programas operacionais, os recursos são afectados às necessidades mais importantes e concentram-se nos domínios em que o apoio do FSE pode produzir efeitos sensíveis na realização dos objectivos do programa. A fim de optimizar a eficiência do apoio do FSE, os programas operacionais têm, se for caso disso, em particular consideração as regiões e localidades que enfrentam os problemas mais graves, como as zonas urbanas desfavorecidas e as regiões ultraperiféricas, as zonas rurais em declínio e as zonas dependentes da pesca, bem como as zonas que sofram efeitos particularmente adversos de processos de relocalização de empresas.
+
+3. Sempre que for caso disso, os relatórios nacionais sobre a protecção e a inclusão social elaborados pelos Estados-Membros no âmbito do método aberto de coordenação incluem uma síntese da contribuição do FSE para a promoção dos aspectos do mercado de trabalho respeitantes à inclusão social.
+
+4. Os indicadores incluídos nos programas operacionais co-financiados pelo FSE são de natureza estratégica e em número limitado e reflectem os indicadores utilizados na execução da Estratégia Europeia para o Emprego e no contexto dos objectivos relevantes da Comunidade nos domínios da inclusão social e do ensino e formação.
+
+5. As avaliações efectuadas relativamente à acção do FSE devem analisar também a contribuição das acções apoiadas pelo FSE para a execução da Estratégia Europeia para o Emprego e para os objectivos da Comunidade nos domínios da inclusão social, da não discriminação, da igualdade entre mulheres e homens e do ensino e formação no Estado-Membro em causa.

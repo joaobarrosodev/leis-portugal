@@ -1,0 +1,7 @@
+###### Artigo 2.º — Atribuições
+
+1. O FSE contribui para as prioridades da Comunidade no que respeita ao reforço da coesão económica e social, melhorando o emprego e as oportunidades de emprego, promovendo um elevado nível de emprego e mais e melhores empregos. Actua através do apoio às políticas dos Estados-Membros destinadas a atingir o pleno emprego e a qualidade e produtividade no trabalho, a promover a inclusão social, nomeadamente o acesso das pessoas desfavorecidas ao emprego, e a reduzir as disparidades de emprego a nível nacional, regional e local.
+
+Em especial, o FSE apoia acções compatíveis com as medidas tomadas pelos Estados-Membros com base nas orientações no âmbito da Estratégia Europeia para o Emprego, incluídas nas Orientações Integradas para o Crescimento e o Emprego, e nas recomendações de acompanhamento.
+
+2. No cumprimento das atribuições referidas no n.º 1, o FSE apoia as prioridades da Comunidade no que diz respeito à necessidade de reforçar a coesão social, aumentar a produtividade e a competitividade e promover o crescimento económico e o desenvolvimento sustentável. Ao fazê-lo, o FSE tem em conta as prioridades relevantes e os objectivos da Comunidade nos domínios do ensino e formação, do aumento da participação no mercado de trabalho das pessoas economicamente inactivas, do combate à exclusão social — em especial dos grupos desfavorecidos, como as pessoas portadoras de deficiência — e da promoção da igualdade entre mulheres e homens e da não discriminação.
