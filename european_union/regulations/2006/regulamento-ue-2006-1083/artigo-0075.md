@@ -1,0 +1,5 @@
+###### Artigo 75.º — Autorizações orçamentais
+
+1. As autorizações orçamentais comunitárias relativas aos programas operacionais (adiante designadas «autorizações orçamentais») são efectuadas anualmente, relativamente a cada fundo e objectivo, durante o período compreendido entre 1 de Janeiro de 2007 e 31 de Dezembro de 2013. A primeira autorização orçamental é efectuada antes da adopção pela Comissão da decisão que aprova o programa operacional. Regra geral, as autorizações subsequentes são efectuadas pela Comissão, até 30 de Abril de cada ano, com base na decisão relativa à participação dos fundos referida no artigo 32.º
+
+2. Sempre que tenham sido efectuados quaisquer pagamentos, o Estado-Membro pode solicitar, até 30 de Setembro do ano n, que sejam transferidas para outros programas operacionais quaisquer autorizações dos programas operacionais relacionados com a reserva nacional para imprevistos referida no artigo 51.º No seu pedido, o Estado-Membro deve especificar quais os programas operacionais que beneficiarão dessa transferência.

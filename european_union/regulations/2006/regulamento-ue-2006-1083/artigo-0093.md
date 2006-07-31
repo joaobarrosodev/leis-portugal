@@ -1,0 +1,11 @@
+###### Artigo 93.º — Princípios
+
+1. É automaticamente anulada pela Comissão qualquer parte de uma autorização orçamental relativa a um programa operacional que não tenha sido utilizada para o pagamento do pré-financiamento ou para a realização de pagamentos intermédios, ou em relação à qual não tenha sido apresentado à Comissão, até 31 de Dezembro do segundo ano seguinte ao da autorização orçamental, qualquer pedido de pagamento, em conformidade com o artigo 86.º, com a excepção mencionada no n.º 2.
+
+2. No que respeita aos Estados-Membros cujo PIB entre 2001 e 2003 tenha sido inferior a 85 % da média da UE-25 relativamente ao mesmo período, tal como consta do anexo II, o prazo referido no n.º 1 vai até 31 de Dezembro do terceiro ano seguinte ao da autorização orçamental anual de 2007 a 2010, no âmbito dos respectivos programas operacionais.
+
+Esse prazo deve igualmente ser aplicado à autorização orçamental anual de 2007 a 2010 no âmbito de um programa operacional abrangido pelo Objectivo da Cooperação Territorial Europeia se pelo menos um dos participantes for um dos Estados-Membros a que se refere o primeiro parágrafo.
+
+3. É automaticamente anulada a parte das autorizações orçamentais ainda em aberto em 31 de Dezembro de 2015 se a Comissão não tiver recebido, até 31 de Março de 2017, qualquer pedido de pagamento considerado admissível.
+
+4. Se o presente regulamento entrar em vigor após 1 de Janeiro de 2007, o prazo no termo do qual pode ser efectuada a primeira anulação automática, tal como indicado no n.º 1, deve ser prorrogado, no que diz respeito à primeira autorização, pelo número de meses compreendidos entre 1 de Janeiro de 2007 e a data da primeira autorização orçamental.

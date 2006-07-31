@@ -1,0 +1,3 @@
+###### Artigo 101.º — Obrigações dos Estados-Membros
+
+A aplicação de uma correcção financeira pela Comissão não prejudica a obrigação que incumbe aos Estados-Membros de procederem às recuperações previstas no n.º 2 do artigo 98.º do presente regulamento e de recuperarem os montantes concedidos a título de auxílios estatais ao abrigo do artigo 87.º do Tratado e do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 88.º do Tratado CE [([^17])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr17-L_2006210PT.01002501-E0017).

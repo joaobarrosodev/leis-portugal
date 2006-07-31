@@ -1,0 +1,19 @@
+###### Artigo 82.º — Pagamentos
+
+1. Na sequência da decisão da Comissão que aprova a participação dos fundos num programa operacional, a Comissão paga ao organismo designado pelo Estado-Membro um montante único para o período de 2007-2013, a título de pré-financiamento.
+
+O montante do pré-financiamento é pago em várias fracções, nos seguintes moldes:
+
+a) Para os Estados-Membros da União Europeia tal como constituída antes de 1 de Maio de 2004: em 2007, 2 % da participação dos fundos estruturais no programa operacional e, em 2008, 3 % da participação dos fundos estruturais no programa operacional;
+
+b) Para os Estados-Membros que aderiram à União Europeia em ou após 1 de Maio de 2004: em 2007, 2 % da participação dos fundos estruturais no programa operacional, em 2008, 3 % da participação dos fundos estruturais no programa operacional e, em 2009, 2 % da participação dos fundos estruturais no programa operacional;
+
+c) Se o programa operacional estiver abrangido pelo Objectivo da Cooperação Territorial Europeia e se pelo menos um dos participantes for um dos Estados-Membros que aderiram à União Europeia em ou após 1 de Maio de 2004: em 2007, 2 % da participação do FEDER no programa operacional, em 2008, 3 % da participação do FEDER no programa operacional e, em 2009, 2 % da participação do FEDER no programa operacional;
+
+d) Para os Estados-Membros da União Europeia tal como constituída antes de 1 de Maio de 2004: em 2007, 2 % da participação do Fundo de Coesão no programa operacional, em 2008, 3 % da participação do Fundo de Coesão no programa operacional e, em 2009, 2,5 % da participação do Fundo de Coesão no programa operacional;
+
+e) Para os Estados-Membros que aderiram à União Europeia em ou após 1 de Maio de 2004: em 2007, 2,5 % da participação do Fundo de Coesão no programa operacional, em 2008, 4 % da participação do Fundo de Coesão no programa operacional e, em 2009, 4 % da participação do Fundo de Coesão no programa operacional.
+
+2. O montante total pago a título de pré-financiamento deve ser reembolsado à Comissão pelo organismo designado pelo Estado-Membro, caso não seja enviado, no prazo de vinte e quatro meses a contar do pagamento pela Comissão da primeira fracção do pré-financiamento, qualquer pedido de pagamento a título do programa operacional.
+
+A participação total dos fundos no programa operacional não é afectada por esse reembolso.
