@@ -2,11 +2,13 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Base de dados de emissão dos passaportes
+### Capítulo I — Sistema de informação do passaporte electrónico português
 
-[Artigo 1.º — Finalidade da base de dados](artigo-0001.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 139/2006 - Diário da República n.º 143/2006, Série I de 2006-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2006-539237), em vigor a partir de 2006-07-31
 
-[Artigo 2.º — Dados recolhidos](artigo-0002.md)
+[Artigo 1.º — Finalidade do sistema](artigo-0001.md)
+
+[Artigo 2.º — Do procedimento de recolha de dados](artigo-0002.md)
 
 [Artigo 3.º — Modo de recolha e actualização](artigo-0003.md)
 
@@ -38,6 +40,8 @@
 
 [Artigo 14.º — Segurança da informação](artigo-0014.md)
 
-[Artigo 15.º — Entidade responsável pela BADEP](artigo-0015.md)
+[Artigo 15.º — Entidade responsável pelo SIPEP](artigo-0015.md)
 
 [Artigo 16.º — Sigilo](artigo-0016.md)
+
+[Assinatura](assinatura.md)

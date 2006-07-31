@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Segurança da informação
 
-1 - À BADEP devem ser conferidas as garantias de segurança necessárias a impedir a consulta, a modificação, a supressão, o adicionamento, a destruição ou a comunicação de dados por forma não consentida pelo presente diploma.
+1 - Ao SIPEP devem ser conferidas as garantias de segurança necessárias a impedir a consulta, a modificação, a supressão, o adicionamento, a destruição ou a comunicação de dados por forma não consentida pelo presente diploma.
 
 2 - Será garantido o controlo, tendo em vista a segurança da informação:
 
