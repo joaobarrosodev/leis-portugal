@@ -1,0 +1,3 @@
+###### Artigo 16.º — Medidas de apoio
+
+A assistência pode cobrir igualmente as despesas relacionadas com as acções de preparação, acompanhamento, controlo, auditoria e avaliação directamente necessárias para a administração do programa e a consecução dos seus objectivos, nomeadamente estudos, reuniões, acções de informação e sensibilização, despesas relacionadas com as redes informáticas para o intercâmbio de informação, bem como quaisquer outras despesas de assistência administrativa e técnica em que a Comissão possa incorrer para a gestão do programa. A assistência abrange igualmente as despesas de apoio administrativo decorrentes da desconcentração da gestão dos programas nas delegações da Comissão nos países terceiros.

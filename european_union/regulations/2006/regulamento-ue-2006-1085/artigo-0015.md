@@ -1,0 +1,9 @@
+###### Artigo 15.º — Tipos de assistência
+
+1. A assistência prestada a título do presente regulamento pode financiar, nomeadamente, investimentos, contratos de aquisição, subvenções, incluindo bonificações de juros, empréstimos especiais, garantias de empréstimos e assistência financeira, apoio orçamental e outras formas específicas de ajuda orçamental, bem como contribuições para o capital de instituições financeiras internacionais ou de bancos regionais de desenvolvimento, na medida em que o risco financeiro da Comunidade esteja limitado ao montante desses fundos. O apoio orçamental tem carácter excepcional e objectivos precisos acompanhados de critérios de referência, e está subordinado ao facto de o país beneficiário assegurar uma gestão das despesas públicas suficientemente transparente, fiável e eficaz e ter adoptado políticas sectoriais ou macroeconómicas correctamente definidas e aprovadas em princípio pelas instituições financeiras internacionais. O desembolso do apoio orçamental está subordinado à obtenção de progressos satisfatórios no sentido do alcance dos objectivos fixados em termos de impacto e de resultados.
+
+2. A assistência pode ser executada através de medidas de cooperação administrativa em que participem peritos do sector público enviados pelos Estados-Membros. Esses projectos devem ser realizados em conformidade com as regras de execução definidas pela Comissão.
+
+3. A assistência pode igualmente ser utilizada para cobrir os custos da participação da Comunidade em missões, iniciativas ou organizações internacionais que actuem no interesse do país beneficiário, nomeadamente as despesas administrativas.
+
+4. Em princípio, o financiamento comunitário não deve ser utilizado para o pagamento de impostos, direitos ou encargos nos países beneficiários enumerados nos anexos I e II.

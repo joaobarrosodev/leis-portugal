@@ -1,0 +1,5 @@
+###### Artigo 10.º — Componente «desenvolvimento regional»
+
+1. A componente «desenvolvimento regional» apoia os países enumerados no anexo I na definição de políticas e na preparação para a aplicação e a gestão da política de coesão da Comunidade, em especial no que respeita à sua preparação para o Fundo Europeu de Desenvolvimento Regional e para o Fundo de Coesão.
+
+2. Esta componente pode contribuir, designadamente, para o financiamento do tipo de acções previstas no Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional [([^15])](http://publications.europa.eu/resource/cellar/c0656a24-a245-4774-993a-62ec5bec507e.0017.03/DOC_1#ntr15-L_2006210PT.01008201-E0015), e no Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, que estabelece o Fundo de Coesão [([^16])](http://publications.europa.eu/resource/cellar/c0656a24-a245-4774-993a-62ec5bec507e.0017.03/DOC_1#ntr16-L_2006210PT.01008201-E0016).

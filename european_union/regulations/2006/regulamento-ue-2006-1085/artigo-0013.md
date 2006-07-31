@@ -1,0 +1,13 @@
+###### Artigo 13.º — Gestão da assistência, elaboração de relatórios
+
+1. A Comissão é responsável pela aplicação do presente regulamento, agindo nos termos do artigo 14.º e das regras de execução a que se refere o n.º 3 do artigo 3.º
+
+2. As medidas adoptadas no âmbito do presente regulamento são geridas, controladas, avaliadas e objecto de relatórios em conformidade com o Regulamento (CE, Euratom) n.º 1605/2002. O financiamento comunitário pode assumir a forma de convenções de financiamento entre a Comissão e o país beneficiário, contratos de aquisição ou convenções de subvenção, celebrados com organismos públicos, nacionais ou internacionais, ou com pessoas singulares ou colectivas responsáveis pela execução das acções, ou ainda a forma de contratos de trabalho. No caso de programas transfronteiriços com os Estados-Membros, em conformidade com o artigo 9.º do presente regulamento, a competência de execução pode ser delegada nos Estados-Membros, devendo ser exercida mediante gestão partilhada nos termos das disposições aplicáveis do Regulamento (CE, Euratom) n.º 1605/2002. Em caso de gestão partilhada, a autoridade de gestão deve observar os princípios e regras estabelecidos no Regulamento (CE) n.º 1083/2006.
+
+3. A Comissão pode também receber e gerir fundos provenientes de outras entidades financiadoras enquanto receitas afectadas em conformidade com o artigo 18.º do Regulamento (CE, Euratom) n.º 1605/2002, a fim de executar acções com essas entidades.
+
+4. Em casos devidamente justificados, e em conformidade com o artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002, a Comissão pode decidir conferir competências de poder público, nomeadamente competências de execução orçamental, aos organismos indicados no n.º 2 do artigo 54.º do referido regulamento. Esses organismos, definidos na alínea c) do n.º 2 do artigo 54.º do referido regulamento, podem exercer competências de poder público desde que possuam um estatuto internacional reconhecido, respeitem os sistemas de gestão e controlo internacionalmente reconhecidos e sejam controlados por autoridades públicas.
+
+5. As autorizações orçamentais correspondentes a medidas cuja execução se prolongue por vários exercícios financeiros podem ser repartidas em parcelas anuais, ao longo de vários anos.
+
+6. A Comissão envia todos os anos ao Parlamento Europeu e ao Conselho um relatório sobre a execução da assistência comunitária no âmbito do presente regulamento. O relatório, que deve incluir informações relativas às acções financiadas no decorrer do exercício e aos resultados das actividades de controlo, avalia os resultados obtidos em matéria de execução da assistência.
