@@ -22,7 +22,7 @@
 
 [Artigo 9.º — Modelo dos requerimentos](artigo-0009.md)
 
-[Artigo 10.º — Custos de emissão](artigo-0010.md)
+[Artigo 10.º — Custos de concessão](artigo-0010.md)
 
 [Artigo 11.º — Remessa do passaporte](artigo-0011.md)
 
@@ -38,23 +38,23 @@
 
 [Artigo 15.º — Competência para a concessão e emissão](artigo-0015.md)
 
-[Artigo 16.º — Apresentação do pedido de concessão](artigo-0016.md)
+[Artigo 16.º — Do pedido de concessão](artigo-0016.md)
 
 [Artigo 17.º — Serviço externo](artigo-0017.md)
 
 [Artigo 18.º — Prova de identidade](artigo-0018.md)
 
-[Artigo 19.º — Elementos que acompanham o pedido](artigo-0019.md)
+[Artigo 19.º — Prova complementar](artigo-0019.md)
 
-[Artigo 20.º — Prova complementar](artigo-0020.md)
+[Artigo 20.º — Controlo da concessão e da emissão](artigo-0020.md)
 
-[Artigo 21.º — Impedimentos à emissão de passaporte](artigo-0021.md)
+[Artigo 21.º — Impedimentos à concessão de passaporte](artigo-0021.md)
 
-[Artigo 22.º — Prazos de emissão](artigo-0022.md)
+[Artigo 22.º — Da emissão](artigo-0022.md)
 
 [Artigo 23.º — Passaporte para menores](artigo-0023.md)
 
-[Artigo 24.º — Validade e emissão de novo passaporte](artigo-0024.md)
+[Artigo 24.º — Validade do passaporte](artigo-0024.md)
 
 [Artigo 25.º — Substituição do passaporte válido](artigo-0025.md)
 
@@ -62,7 +62,7 @@
 
 [Artigo 27.º — Concessão de segundo passaporte](artigo-0027.md)
 
-[Artigo 28.º — Caducidade do passaporte](artigo-0028.md)
+[Artigo 28.º — Cancelamento do passaporte](artigo-0028.md)
 
 #### Secção II — Passaporte diplomático
 
@@ -89,6 +89,22 @@
 [Artigo 37.º — Emissão](artigo-0037.md)
 
 [Artigo 38.º — Validade](artigo-0038.md)
+
+#### Secção IV-A — Passaportes temporários
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2006 - Diário da República n.º 143/2006, Série I de 2006-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2006-539241), em vigor a partir de 2006-07-31
+
+[Artigo 38.º-A — Passaporte temporário](artigo-0038-a.md)
+
+[Artigo 38.º-B — Identificação, características e controlo de autenticidade](artigo-0038-b.md)
+
+[Artigo 38.º-C — Elementos que acompanham o pedido de passaporte temporário](artigo-0038-c.md)
+
+[Artigo 38.º-D — Competência para a concessão e emissão do passaporte temporário](artigo-0038-d.md)
+
+[Artigo 38.º-E — Custos de emissão do passaporte temporário](artigo-0038-e.md)
+
+[Artigo 38.º-F — Concessão de passaporte comum a titular de passaporte temporário](artigo-0038-f.md)
 
 #### Secção V — Título de viagem única
 
@@ -129,3 +145,5 @@
 [Artigo 52.º — Entrada em vigor](artigo-0052.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Modelo do passaporte temporário](anexo-i/anexo.md)

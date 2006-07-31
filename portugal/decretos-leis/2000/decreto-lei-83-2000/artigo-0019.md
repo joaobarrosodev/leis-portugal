@@ -1,7 +1,7 @@
-###### Artigo 19.º — Elementos que acompanham o pedido
+###### Artigo 19.º — Prova complementar
 
-O pedido de concessão do passaporte comum é instruído com os seguintes elementos:
+1 - Sempre que se suscitem dúvidas sobre a veracidade dos dados constantes do bilhete de identidade, bem como sobre a respectiva autenticidade, devem ser praticadas pelos serviços competentes para a concessão do passaporte comum as diligências necessárias à comprovação e pode ser exigida a prestação de prova complementar.
 
-a) Duas fotografias do rosto do requerente, tipo passe, actualizadas, a cores e fundo liso, com boas condições de identificação e medidas adequadas ao modelo de passaporte;
+2 - Os serviços responsáveis pela identificação civil e demais serviços cuja competência releve para os efeitos previstos no número anterior prestam a cooperação adequada à realização célere das diligências necessárias.
 
-b) Impresso próprio devidamente preenchido.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 138/2006 - Diário da República n.º 143/2006, Série I de 2006-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2006-539241), em vigor a partir de 2006-07-31

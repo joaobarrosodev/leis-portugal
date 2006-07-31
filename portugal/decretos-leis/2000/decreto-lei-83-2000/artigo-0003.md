@@ -1,7 +1,13 @@
 ###### Artigo 3.º — Identificação
 
-O passaporte, de modelo uniforme e leitura óptica, é constituído por um caderno com 32 páginas numeradas, identificado:
+O passaporte electrónico português (PEP), de leitura óptica e por radiofrequência, é constituído por um caderno contendo a folha biográfica e 32 páginas numeradas, sendo identificado:
 
-a) Pela impressão de uma letra e de um número composto por seis algarismos a ser aposto na primeira página do caderno e na página biográfica;
+a) Pelo símbolo internacional de documento electrónico;
 
-b) Pela combinação perfurada nas restantes páginas, incluindo a contracapa.
+b) Por um conjunto alfanumérico constituído por uma letra e seis algarismos:
+
+i) Impresso na contracapa anterior e gravado na página biográfica;
+
+ii) Perfurado nas restantes páginas e na contracapa posterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 138/2006 - Diário da República n.º 143/2006, Série I de 2006-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2006-539241), em vigor a partir de 2006-07-31
