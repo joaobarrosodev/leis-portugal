@@ -2,7 +2,7 @@
 
 1. A Comissão efectua o pagamento do saldo final desde que:
 
-a) O Estado-Membro tenha enviado um pedido de pagamento acompanhado dos seguintes documentos até 31 de Março de 2017: i) um pedido de pagamento do saldo final e uma declaração de despesas, nos termos do artigo 78.º, ii) o relatório final de execução relativo ao programa operacional, de que devem constar as informações indicadas no artigo 67.º, iii) a declaração de encerramento a que se refere a alínea e) do n.º 1 do artigo 62.º, e
+a) O Estado-Membro tenha enviado um pedido de pagamento acompanhado dos seguintes documentos até 31 de Março de 2017:
 
 i) um pedido de pagamento do saldo final e uma declaração de despesas, nos termos do artigo 78.º,
 

@@ -4,7 +4,7 @@ A autoridade de certificação de um programa operacional é responsável em par
 
 a) Elaborar e apresentar à Comissão declarações de despesas certificadas e pedidos de pagamento;
 
-b) Certificar que: i) a declaração de despesas é exacta, resulta de sistemas de contabilidade fiáveis e se baseia em documentos justificativos verificáveis, ii) as despesas declaradas estão em conformidade com as regras comunitárias e nacionais aplicáveis e foram incorridas em relação a operações seleccionadas para financiamento em conformidade com os critérios aplicáveis ao programa e com as regras nacionais e comunitárias;
+b) Certificar que:
 
 i) a declaração de despesas é exacta, resulta de sistemas de contabilidade fiáveis e se baseia em documentos justificativos verificáveis,
 

@@ -6,7 +6,7 @@
 
 a) Progressos realizados na execução do programa operacional e seus eixos prioritários em relação aos seus objectivos específicos e verificáveis, incluindo, se e quando tal seja possível, uma quantificação utilizando os indicadores referidos na alínea c) do n.º 1 do artigo 37.º a nível do eixo prioritário;
 
-b) Dados relativos à execução financeira do programa operacional, que devem incluir, para cada um dos eixos prioritários: i) as despesas pagas pelos beneficiários incluídas nos pedidos de pagamento transmitidos à autoridade de gestão e a participação pública correspondente, ii) os pagamentos totais recebidos da Comissão, bem como uma quantificação dos indicadores financeiros referidos no n.º 2 do artigo 66.º, e iii) as despesas pagas pelo organismo responsável pelos pagamentos aos beneficiários, sempre que adequado, os dados relativos à execução financeira nas zonas que beneficiam de apoio transitório são apresentados separadamente para cada um dos programas operacionais;
+b) Dados relativos à execução financeira do programa operacional, que devem incluir, para cada um dos eixos prioritários:
 
 i) as despesas pagas pelos beneficiários incluídas nos pedidos de pagamento transmitidos à autoridade de gestão e a participação pública correspondente,
 
@@ -16,7 +16,7 @@ iii) as despesas pagas pelo organismo responsável pelos pagamentos aos benefici
 
 c) Exclusivamente para efeitos de informação, a repartição indicativa dos fundos por categoria, de acordo com as regras de execução aprovadas pela Comissão nos termos do n.º 3 do artigo 103.º;
 
-d) Medidas adoptadas pela autoridade de gestão ou pelo comité de acompanhamento para assegurar a qualidade e a eficácia da execução, em especial: i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados, ii) uma síntese dos problemas mais importantes encontrados durante a execução do programa operacional e das eventuais medidas adoptadas, incluindo as respostas às observações eventualmente formuladas nos termos do n.º 2 do artigo 68.º, iii) a utilização da assistência técnica;
+d) Medidas adoptadas pela autoridade de gestão ou pelo comité de acompanhamento para assegurar a qualidade e a eficácia da execução, em especial:
 
 i) as medidas de acompanhamento e de avaliação, incluindo disposições em matéria de recolha de dados,
 

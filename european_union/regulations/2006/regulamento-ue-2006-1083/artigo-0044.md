@@ -6,7 +6,7 @@ Sempre que essas operações sejam organizadas através de fundos de participaç
 
 a) Adjudicação de um contrato público de acordo com a legislação aplicável em matéria de contratos públicos;
 
-b) Noutros casos, quando o acordo não é um contrato público de serviços na acepção da legislação em matéria de contratos públicos, a concessão de uma subvenção, definida para o efeito como uma participação financeira directa por via de donativo: i) ao BEI ou ao FEI, ii) à instituição financeira sem convite à apresentação de propostas, se tal for consentâneo com o direito nacional compatível com o Tratado.
+b) Noutros casos, quando o acordo não é um contrato público de serviços na acepção da legislação em matéria de contratos públicos, a concessão de uma subvenção, definida para o efeito como uma participação financeira directa por via de donativo:
 
 i) ao BEI ou ao FEI,
 

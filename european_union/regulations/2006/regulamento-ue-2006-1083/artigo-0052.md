@@ -12,7 +12,7 @@ d) Índice de mobilização do financiamento privado, em especial a título das 
 
 e) Inclusão da cooperação inter-regional, tal como referido na alínea b) do n.º 6 do artigo 37.º, no âmbito dos Objectivos da Convergência e da Competitividade Regional e do Emprego;
 
-f) No âmbito do Objectivo da Competitividade Regional e do Emprego, a cobertura de zonas com desvantagens geográficas ou naturais, definidas do seguinte modo: i) Estados-Membros insulares elegíveis a título do Fundo de Coesão, e outras ilhas, com excepção daquelas em que se localizar a capital de um Estado-Membro ou que disponham de uma ligação permanente ao continente; ii) zonas de montanha, tal como definidas na legislação nacional do Estado-Membro; iii) zonas de baixa densidade populacional (menos de 50 habitantes por km^2^ ou de muito baixa densidade populacional (menos de 8 habitantes por km^2^; iv) zonas que constituíam fronteiras externas da Comunidade em 30 de Abril de 2004 e que deixaram de o ser a partir dessa data.
+f) No âmbito do Objectivo da Competitividade Regional e do Emprego, a cobertura de zonas com desvantagens geográficas ou naturais, definidas do seguinte modo:
 
 i) Estados-Membros insulares elegíveis a título do Fundo de Coesão, e outras ilhas, com excepção daquelas em que se localizar a capital de um Estado-Membro ou que disponham de uma ligação permanente ao continente;
 

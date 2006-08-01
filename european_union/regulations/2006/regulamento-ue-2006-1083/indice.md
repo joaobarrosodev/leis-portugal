@@ -418,44 +418,68 @@
 
 [Artigo 108.º — Entrada em vigor](artigo-0108.md)
 
+## ANEXO I
+
+### Repartição anual das dotações de autorização para 2007-2013
+
+[(a que se refere o artigo 18.º)](anexo-i/a-que-se-refere-o-artigo-18-o.md)
+
+## ANEXO II
+
+### Quadro financeiro
+
+[Critérios e métodos a que se refere o artigo 18.º](anexo-ii/criterios-e-metodos-a-que-se-refere-o-artigo-18-o.md)
+
+## ANEXO III
+
+### Limites máximos aplicáveis às taxas de co-financiamento
+
+[(a que se refere o artigo 53.º)](anexo-iii/a-que-se-refere-o-artigo-53-o.md)
+
+## ANEXO IV
+
+### Categorias de despesas
+
+[(a que se refere o n.º 3 do artigo 9.º)](anexo-iv/a-que-se-refere-o-n-o-3-do-artigo-9-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc1-L_2006210PT.01002501-E0001) Parecer favorável emitido em 4 de Julho de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0001)) Parecer favorável emitido em 4 de Julho de 2006 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc2-L_2006210PT.01002501-E0002) [JO C 255 de 14.10.2005, p. 79](http://publications.europa.eu/resource/oj/JOC_2005_255_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0002)) JO C 255 de 14.10.2005, p. 79.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc3-L_2006210PT.01002501-E0003) [JO C 231 de 20.9.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_231_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0003)) JO C 231 de 20.9.2005, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc4-L_2006210PT.01002501-E0004) [JO C 121 de 20.5.2005, p. 14](http://publications.europa.eu/resource/oj/JOC_2005_121_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0004)) JO C 121 de 20.5.2005, p. 14.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc5-L_2006210PT.01002501-E0005) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0005)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc6-L_2006210PT.01002501-E0006) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC). Regulamento com a última redacção que lhe foI dada pelo Regulamento (CE) n.º 173/2005 ([JO L 29 de 2.2.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_029_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foI dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc7-L_2006210PT.01002501-E0007) [JO L 154 de 21.6.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_154_R_TOC). Regulamento com a ultima redacção que lhe foI dada pelo Regulamento (CE) n.º 1888/2005 ([JO L 309 de 25.11.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0007)) JO L 154 de 21.6.2003, p. 1. Regulamento com a ultima redacção que lhe foI dada pelo Regulamento (CE) n.º 1888/2005 (JO L 309 de 25.11.2005, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc8-L_2006210PT.01002501-E0008) Ver página 82 do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0008)) Ver página 82 do presente Jornal Oficial.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc9-L_2006210PT.01002501-E0009) [JO C 139 de 14.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOC_2006_139_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0009)) JO C 139 de 14.6.2006, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc10-L_2006210PT.01002501-E0010) Ver página 1 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0010)) Ver página 1 do presente Jornal Oficial.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc11-L_2006210PT.01002501-E0011) Ver página 12 do presente Jornal Oficial.
+> ([^11^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0011)) Ver página 12 do presente Jornal Oficial.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc12-L_2006210PT.01002501-E0012) Ver página 79 do presente Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0012)) Ver página 79 do presente Jornal Oficial.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc13-L_2006210PT.01002501-E0013) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0013)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc14-L_2006210PT.01002501-E0014) [JO L 134 de 30.4.2004, p. 114](http://publications.europa.eu/resource/oj/JOL_2004_134_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0014)) JO L 134 de 30.4.2004, p. 114.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc15-L_2006210PT.01002501-E0015) [JO L 205 de 6.8.2005, p. 21](http://publications.europa.eu/resource/oj/JOL_2005_205_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0015)) JO L 205 de 6.8.2005, p. 21.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc16-L_2006210PT.01002501-E0016) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0016)) JO L 248 de 16.9.2002, p. 1.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc17-L_2006210PT.01002501-E0017) [JO L 83 de 27.3.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_083_R_TOC). Regulamento alterado pelo Acto de Adesão de 2003. Nota: o título do Regulamento (CE) n.º 659/1999 foI adaptado para tomar em conta a renumeração dos artigos do Tratado que instituI a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
+> ([^17^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0017)) JO L 83 de 27.3.1999, p. 1. Regulamento alterado pelo Acto de Adesão de 2003. Nota: o título do Regulamento (CE) n.º 659/1999 foI adaptado para tomar em conta a renumeração dos artigos do Tratado que instituI a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; originalmente, o título referia o artigo 93.º do Tratado.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc18-L_2006210PT.01002501-E0018) Regulamento (CEE) n.º 2052/88 do Conselho, de 24 de Junho de 1988, relativo às missões dos fundos com finalidade estrutural, à sua eficácia e à coordenação das suas intervenções, entre si, com as intervenções do Banco Europeu de Investimento e com as dos outros instrumentos financeiros existentes ([JO L 185 de 15.7.1988, p. 9](http://publications.europa.eu/resource/oj/JOL_1988_185_R_TOC)). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
+> ([^18^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0018)) Regulamento (CEE) n.º 2052/88 do Conselho, de 24 de Junho de 1988, relativo às missões dos fundos com finalidade estrutural, à sua eficácia e à coordenação das suas intervenções, entre si, com as intervenções do Banco Europeu de Investimento e com as dos outros instrumentos financeiros existentes (JO L 185 de 15.7.1988, p. 9). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc19-L_2006210PT.01002501-E0019) Regulamento (CEE) n.º 4253/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as disposições de aplicação do Regulamento (CEE) n.º 2052/88 no que respeita à coordenação entre as intervenções dos diferentes fundos estruturais, por um lado, e entre estas e as do Banco Europeu de Investimento e dos outros instrumentos financeiros existentes, por outro ([JO L 374 de 31.12.1988, p. 1](http://publications.europa.eu/resource/oj/JOL_1988_374_R_TOC)). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
+> ([^19^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0019)) Regulamento (CEE) n.º 4253/88 do Conselho, de 19 de Dezembro de 1988, que estabelece as disposições de aplicação do Regulamento (CEE) n.º 2052/88 no que respeita à coordenação entre as intervenções dos diferentes fundos estruturais, por um lado, e entre estas e as do Banco Europeu de Investimento e dos outros instrumentos financeiros existentes, por outro (JO L 374 de 31.12.1988, p. 1). Regulamento revogado pelo Regulamento (CE) n.º 1260/1999.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntc20-L_2006210PT.01002501-E0020) Regulamento (CE) n.º 1164/94 do Conselho, de 16 de Maio de 1994, que instituI o Fundo de Coesão ([JO L 130 de 25.5.1994, p. 1](http://publications.europa.eu/resource/oj/JOL_1994_130_R_TOC)). Regulamento com a última redacção que lhe foI dada pelo Acto de Adesão de 2003.
+> ([^20^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#src.E0020)) Regulamento (CE) n.º 1164/94 do Conselho, de 16 de Maio de 1994, que instituI o Fundo de Coesão (JO L 130 de 25.5.1994, p. 1). Regulamento com a última redacção que lhe foI dada pelo Acto de Adesão de 2003.

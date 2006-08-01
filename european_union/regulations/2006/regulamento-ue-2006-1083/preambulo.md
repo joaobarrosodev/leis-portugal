@@ -8,15 +8,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer favorável do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr1-L_2006210PT.01002501-E0001),
+Tendo em conta o parecer favorável do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr2-L_2006210PT.01002501-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões [([^3])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr3-L_2006210PT.01002501-E0003),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Tribunal de Contas [([^4])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr4-L_2006210PT.01002501-E0004),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Tribunal de Contas ([^4^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0004)),
 
 (1) O artigo 158.º do Tratado estabelece que, a fim de reforçar a sua coesão económica e social, a Comunidade procurará reduzir a disparidade entre os níveis de desenvolvimento das diversas regiões e o atraso das regiões e das ilhas menos favorecidas, incluindo as zonas rurais. O artigo 159.º do Tratado impõe que essa acção seja apoiada através dos fundos com finalidade estrutural (fundos estruturais), do Banco Europeu de Investimento (BEI) e dos demais instrumentos financeiros existentes.
 
@@ -28,11 +26,11 @@ Considerando o seguinte:
 
 (5) O Fundo de Coesão deverá ser integrado na programação da ajuda estrutural com vista a conseguir uma maior coerência na intervenção dos diversos fundos.
 
-(6) Deverá ser especificado o papel dos instrumentos de ajuda ao desenvolvimento rural, a saber o Fundo Europeu Agrícola de Desenvolvimento Rural nos termos do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) [([^5])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr5-L_2006210PT.01002501-E0005), e no sector das pescas, a saber um Fundo Europeu das Pescas (FEP). Esses instrumentos deverão ser integrados nos instrumentos da política agrícola comum e da política comum da pesca e coordenados com os instrumentos da política de coesão.
+(6) Deverá ser especificado o papel dos instrumentos de ajuda ao desenvolvimento rural, a saber o Fundo Europeu Agrícola de Desenvolvimento Rural nos termos do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([^5^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0005)), e no sector das pescas, a saber um Fundo Europeu das Pescas (FEP). Esses instrumentos deverão ser integrados nos instrumentos da política agrícola comum e da política comum da pesca e coordenados com os instrumentos da política de coesão.
 
 (7) Os fundos que intervêm a título da política de coesão estão, por conseguinte, limitados ao Fundo Europeu de Desenvolvimento Regional (FEDER), ao Fundo Social Europeu (FSE) e ao Fundo de Coesão. As regras aplicáveis a cada fundo devem ser especificadas em regulamentos de execução a aprovar em conformidade com os artigos 148.º, 161.º e 162.º do Tratado.
 
-(8) Por força do artigo 55.º do Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais [([^6])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr6-L_2006210PT.01002501-E0006), o Conselho deve reexaminar o referido regulamento, sob proposta da Comissão, até 31 de Dezembro de 2006. Para executar a reforma dos fundos proposta pelo presente regulamento, o Regulamento (CE) n.º 1260/1999 deverá ser revogado.
+(8) Por força do artigo 55.º do Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0006)), o Conselho deve reexaminar o referido regulamento, sob proposta da Comissão, até 31 de Dezembro de 2006. Para executar a reforma dos fundos proposta pelo presente regulamento, o Regulamento (CE) n.º 1260/1999 deverá ser revogado.
 
 (9) Para aumentar o valor acrescentado da política comunitária de coesão, a acção dos fundos estruturais e do Fundo de Coesão deverá ser concentrada e simplificada e os objectivos estabelecidos no Regulamento (CE) n.º 1260/1999 deverão ser redefinidos em conformidade, tendo em vista a convergência dos Estados-Membros e das regiões, a competitividade regional e o emprego, bem como a cooperação territorial europeia.
 
@@ -48,7 +46,7 @@ Considerando o seguinte:
 
 (15) As acções destinadas às zonas com desvantagens naturais, ou seja, certas ilhas, zonas de montanha e zonas com baixa densidade populacional, assim como as destinadas a certas zonas fronteiriças da Comunidade na sequência do alargamento, deverão ser reforçadas para lhes permitir dar resposta às suas dificuldades particulares de desenvolvimento.
 
-(16) É necessário fixar critérios objectivos para a definição das regiões e zonas elegíveis. Para o efeito, a identificação das regiões e das zonas prioritárias a nível comunitário deverá basear-se no sistema comum de classificação das regiões estabelecido pelo Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) [([^7])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr7-L_2006210PT.01002501-E0007).
+(16) É necessário fixar critérios objectivos para a definição das regiões e zonas elegíveis. Para o efeito, a identificação das regiões e das zonas prioritárias a nível comunitário deverá basear-se no sistema comum de classificação das regiões estabelecido pelo Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) ([^7^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0007)).
 
 (17) O Objectivo da Convergência tem em vista os Estados-Membros e as regiões com atrasos de desenvolvimento. As regiões abrangidas por esse objectivo são as regiões cujo produto interno bruto (PIB) *per capita*, medido em termos de paridade do poder de compra, é inferior a 75 % da média comunitária. As regiões que sofrem do efeito estatístico ligado à redução da média comunitária na sequência do alargamento da União Europeia beneficiarão de uma substancial ajuda transitória para concluir o respectivo processo de convergência. Essa ajuda terminará em 2013 e não será seguida de outro período transitório. Os Estados-Membros abrangidos pelo Objectivo da Convergência cujo rendimento nacional bruto (RNB) *per capita* é inferior a 90 % da média comunitária beneficiarão de ajuda a título do Fundo de Coesão.
 
@@ -56,7 +54,7 @@ Considerando o seguinte:
 
 (19) O Objectivo da Cooperação Territorial Europeia tem em vista as regiões que possuem fronteiras terrestres ou marítimas e as zonas de cooperação transnacional definidas em relação a acções que promovam o desenvolvimento territorial integrado, bem como o apoio à cooperação inter-regional e ao intercâmbio de experiências.
 
-(20) O melhoramento e a simplificação da cooperação ao longo das fronteiras externas da Comunidade implicam a utilização dos instrumentos da ajuda externa da Comunidade, nomeadamente de um Instrumento Europeu de Vizinhança e Parceria e do Instrumento de Assistência de Pré-adesão, estabelecido pelo Regulamento (CE) n.º 1085/2006 do Conselho [([^8])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr8-L_2006210PT.01002501-E0008).
+(20) O melhoramento e a simplificação da cooperação ao longo das fronteiras externas da Comunidade implicam a utilização dos instrumentos da ajuda externa da Comunidade, nomeadamente de um Instrumento Europeu de Vizinhança e Parceria e do Instrumento de Assistência de Pré-adesão, estabelecido pelo Regulamento (CE) n.º 1085/2006 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0008)).
 
 (21) A participação do FEDER para a referida cooperação ao longo das fronteiras externas da Comunidade ajuda a corrigir os principais desequilíbrios regionais na Comunidade e, por conseguinte, a reforçar a sua coesão económica e social.
 
@@ -78,7 +76,7 @@ Considerando o seguinte:
 
 (30) No contexto do esforço em prol da coesão económica e social, em todas as fases de aplicação dos fundos, a Comunidade tem por objectivo eliminar as desigualdades e promover a igualdade entre mulheres e homens, tal como consagrado nos artigos 2.º e 3.º do Tratado, bem como combater a discriminação em razão do sexo, raça ou origem étnica, religião ou crença, deficiência, idade ou orientação sexual.
 
-(31) A Comissão deverá estabelecer a repartição indicativa anual de dotações autorizadas disponíveis através de um método objectivo e transparente, tendo em conta a proposta da Comissão, as conclusões do Conselho Europeu de 15 e 16 de Dezembro de 2005 e o Acordo Interinstitucional de 17 de Maio de 2006 entre o Parlamento Europeu, o Conselho e a Comissão, sobre a disciplina orçamental e a boa gestão financeira [([^9])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr9-L_2006210PT.01002501-E0009), com vista a garantir uma concentração significativa nas regiões com atrasos de desenvolvimento, incluindo as que recebem apoio transitório devido ao efeito estatístico.
+(31) A Comissão deverá estabelecer a repartição indicativa anual de dotações autorizadas disponíveis através de um método objectivo e transparente, tendo em conta a proposta da Comissão, as conclusões do Conselho Europeu de 15 e 16 de Dezembro de 2005 e o Acordo Interinstitucional de 17 de Maio de 2006 entre o Parlamento Europeu, o Conselho e a Comissão, sobre a disciplina orçamental e a boa gestão financeira ([^9^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0009)), com vista a garantir uma concentração significativa nas regiões com atrasos de desenvolvimento, incluindo as que recebem apoio transitório devido ao efeito estatístico.
 
 (32) A concentração financeira no Objectivo da Convergência deverá ser reforçada devido ao aumento das disparidades na União Europeia alargada; o esforço em favor do Objectivo da Competitividade Regional e do Emprego com vista a melhorar a competitividade e o emprego no resto da Comunidade deverá ser mantido e os recursos para o Objectivo da Cooperação Territorial Europeia deverão ser reforçados tendo em conta o seu valor acrescentado específico.
 
@@ -136,7 +134,7 @@ Considerando o seguinte:
 
 (59) As datas de início e de termo para a elegibilidade das despesas deverão ser estabelecidas de modo a garantir uma aplicação uniforme e equitativa dos fundos em toda a Comunidade. A fim de facilitar a execução dos programas operacionais, é adequado estabelecer que a data de início para a elegibilidade das despesas poderá ser anterior a 1 de Janeiro de 2007 se o Estado-Membro em questão apresentar um programa operacional antes dessa data.
 
-(60) Em conformidade com o princípio da subsidiariedade e sem prejuízo das excepções previstas no Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional [([^10])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr10-L_2006210PT.01002501-E0010), no Regulamento (CE) n.º 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Social Europeu [([^11])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr11-L_2006210PT.01002501-E0011), e no Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, relativo ao Fundo de Coesão [([^12])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr12-L_2006210PT.01002501-E0012), a elegibilidade das despesas é determinada através das regras nacionais.
+(60) Em conformidade com o princípio da subsidiariedade e sem prejuízo das excepções previstas no Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional ([^10^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0010)), no Regulamento (CE) n.º 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Social Europeu ([^11^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0011)), e no Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, relativo ao Fundo de Coesão ([^12^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0012)), a elegibilidade das despesas é determinada através das regras nacionais.
 
 (61) A fim de garantir a eficácia, a equidade e o impacto sustentável da intervenção dos fundos, são necessárias disposições que assegurem a perenidade dos investimentos na actividade empresarial, evitando que os fundos sejam utilizados para introduzir vantagens indevidas. É necessário garantir que os investimentos que beneficiam da ajuda dos fundos possam ser amortizados durante um período suficientemente longo.
 
@@ -162,492 +160,171 @@ Considerando o seguinte:
 
 (72) Os procedimentos de encerramento deverão ser simplificados, oferecendo a possibilidade aos Estados-Membros que o desejarem, em conformidade com o calendário que escolherem, de encerrar parcialmente um programa operacional relativamente às operações concluídas; para tal, é conveniente definir um enquadramento adequado.
 
-(73) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^13])](http://publications.europa.eu/resource/cellar/2fa906b7-387c-4828-b393-75f3aa68395b.0017.03/DOC_1#ntr13-L_2006210PT.01002501-E0013). A Comissão aprovará as medidas de execução do presente regulamento que assegurem a transparência e clarifiquem as disposições aplicáveis à gestão dos programas operacionais no que se refere à organização das despesas por categorias, à engenharia financeira, à gestão e controlo, ao intercâmbio electrónico de dados e à publicidade, após ter obtido o parecer do Comité de Coordenação dos fundos na qualidade de comité de gestão. É conveniente que a Comissão publique a lista das zonas elegíveis para o Objectivo da Cooperação Territorial Europeia em aplicação dos critérios estabelecidos no presente regulamento, as orientações indicativas sobre a análise de rentabilidade necessária para a preparação e apresentação dos principais projectos e para os projectos geradores de receitas, as orientações indicativas em matéria de avaliação e a lista das acções elegíveis ao abrigo da assistência técnica por iniciativa da Comissão, após consulta ao Comité de Coordenação dos fundos na qualidade de comité consultivo,
+(73) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^13^](http://publications.europa.eu/resource/cellar/182f29f6-ae20-4e16-aa8d-eff4c5814ccb.0017.03/DOC_1#E0013)). A Comissão aprovará as medidas de execução do presente regulamento que assegurem a transparência e clarifiquem as disposições aplicáveis à gestão dos programas operacionais no que se refere à organização das despesas por categorias, à engenharia financeira, à gestão e controlo, ao intercâmbio electrónico de dados e à publicidade, após ter obtido o parecer do Comité de Coordenação dos fundos na qualidade de comité de gestão. É conveniente que a Comissão publique a lista das zonas elegíveis para o Objectivo da Cooperação Territorial Europeia em aplicação dos critérios estabelecidos no presente regulamento, as orientações indicativas sobre a análise de rentabilidade necessária para a preparação e apresentação dos principais projectos e para os projectos geradores de receitas, as orientações indicativas em matéria de avaliação e a lista das acções elegíveis ao abrigo da assistência técnica por iniciativa da Comissão, após consulta ao Comité de Coordenação dos fundos na qualidade de comité consultivo,
 
 ADOPTOU O PRESENTE REGULAMENTO:
 
-| TÍTULO I | OBJECTIVOS E REGRAS GERAIS DA INTERVENÇÃO | 36 |
-| --- | --- | --- |
-
-| CAPÍTULO I | ÂMBITO DE APLICAÇÃO E DEFINIÇÕES | 36 |
-| --- | --- | --- |
-
-| Artigo 1.º | Objecto | 36 |
-| --- | --- | --- |
-
-| Artigo 2.º | Definições | 36 |
-| --- | --- | --- |
-
-| CAPÍTULO II | OBJECTIVOS E MISSÕES | 36 |
-| --- | --- | --- |
-
-| Artigo 3.º | Objectivos | 36 |
-| --- | --- | --- |
-
-| Artigo 4.º | Instrumentos e missões | 37 |
-| --- | --- | --- |
-
-| CAPÍTULO III | ELEGIBILIDADE GEOGRÁFICA | 37 |
-| --- | --- | --- |
-
-| Artigo 5.º | Convergência | 37 |
-| --- | --- | --- |
-
-| Artigo 6.º | Competitividade regional e emprego | 38 |
-| --- | --- | --- |
-
-| Artigo 7.º | Cooperação territorial europeia | 38 |
-| --- | --- | --- |
-
-| Artigo 8.º | Apoio transitório | 38 |
-| --- | --- | --- |
-
-| CAPÍTULO IV | PRINCÍPIOS DA INTERVENÇÃO | 38 |
-| --- | --- | --- |
-
-| Artigo 9.º | Complementaridade, coerência, coordenação e conformidade | 38 |
-| --- | --- | --- |
-
-| Artigo 10.º | Programação | 39 |
-| --- | --- | --- |
-
-| Artigo 11.º | Parceria | 39 |
-| --- | --- | --- |
-
-| Artigo 12.º | Nível territorial de execução | 39 |
-| --- | --- | --- |
-
-| Artigo 13.º | Intervenção proporcional | 39 |
-| --- | --- | --- |
-
-| Artigo 14.º | Gestão partilhada | 39 |
-| --- | --- | --- |
-
-| Artigo 15.º | Adicionalidade | 40 |
-| --- | --- | --- |
-
-| Artigo 16.º | Igualdade entre homens e mulheres e não discriminação | 40 |
-| --- | --- | --- |
-
-| Artigo 17.º | Desenvolvimento sustentável | 40 |
-| --- | --- | --- |
-
-| CAPÍTULO V | QUADRO FINANCEIRO | 40 |
-| --- | --- | --- |
-
-| Artigo 18.º | Recursos globais | 40 |
-| --- | --- | --- |
-
-| Artigo 19.º | Recursos para o Objectivo da Convergência | 41 |
-| --- | --- | --- |
-
-| Artigo 20.º | Recursos para o Objectivo da Competitividade Regional e do Emprego | 41 |
-| --- | --- | --- |
-
-| Artigo 21.º | Recursos para o Objectivo da Cooperação Territorial Europeia | 41 |
-| --- | --- | --- |
-
-| Artigo 22.º | Não transferibilidade dos recursos | 42 |
-| --- | --- | --- |
-
-| Artigo 23.º | Recursos para a reserva de desempenho | 42 |
-| --- | --- | --- |
-
-| Artigo 24.º | Recursos para assistência técnica | 42 |
-| --- | --- | --- |
-
-| TÍTULO II | ABORDAGEM ESTRATÉGICA DA COESÃO | 42 |
-| --- | --- | --- |
-
-| CAPÍTULO I | ORIENTAÇÕES ESTRATÉGICAS DA COMUNIDADE EM MATÉRIA DE COESÃO | 42 |
-| --- | --- | --- |
-
-| Artigo 25.º | Conteúdo | 42 |
-| --- | --- | --- |
-
-| Artigo 26.º | Adopção e revisão | 42 |
-| --- | --- | --- |
-
-| CAPÍTULO II | QUADRO DE REFERÊNCIA ESTRATÉGICO NACIONAL | 43 |
-| --- | --- | --- |
-
-| Artigo 27.º | Conteúdo | 43 |
-| --- | --- | --- |
-
-| Artigo 28.º | Preparação e adopção | 43 |
-| --- | --- | --- |
-
-| CAPÍTULO III | ACOMPANHAMENTO ESTRATÉGICO | 44 |
-| --- | --- | --- |
-
-| Artigo 29.º | Apresentação dos relatórios estratégicos dos Estados-Membros | 44 |
-| --- | --- | --- |
-
-| Artigo 30.º | Apresentação de relatórios estratégicos pela Comissão e debate sobre a política de coesão | 44 |
-| --- | --- | --- |
-
-| Artigo 31.º | Relatório sobre a coesão | 44 |
-| --- | --- | --- |
-
-| TÍTULO III | PROGRAMAÇÃO | 45 |
-| --- | --- | --- |
-
-| CAPÍTULO I | DISPOSIÇÕES GERAIS RELATIVAS AOS FUNDOS ESTRUTURAIS E AO FUNDO DE COESÃO | 45 |
-| --- | --- | --- |
-
-| Artigo 32.º | Preparação e aprovação dos programas operacionais | 45 |
-| --- | --- | --- |
-
-| Artigo 33.º | Revisão dos programas operacionais | 45 |
-| --- | --- | --- |
-
-| Artigo 34.º | Especificidade dos fundos | 45 |
-| --- | --- | --- |
-
-| Artigo 35.º | Âmbito geográfico | 45 |
-| --- | --- | --- |
-
-| Artigo 36.º | Participação do Banco Europeu de Investimento e do Fundo Europeu de Investimento | 46 |
-| --- | --- | --- |
-
-| CAPÍTULO II | CONTEÚDO DA PROGRAMAÇÃO | 46 |
-| --- | --- | --- |
-
-| SECÇÃO 1 | PROGRAMAS OPERACIONAIS | 46 |
-| --- | --- | --- |
-
-| Artigo 37.º | Programas operacionais relativos aos Objectivos da Convergência e da Competitividade Regional e do Emprego | 46 |
-| --- | --- | --- |
-
-| Artigo 38.º | Programas operacionais relativos ao Objectivo da Cooperação Territorial Europeia | 47 |
-| --- | --- | --- |
-
-| SECÇÃO 2 | GRANDES PROJECTOS | 47 |
-| --- | --- | --- |
-
-| Artigo 39.º | Conteúdo | 47 |
-| --- | --- | --- |
-
-| Artigo 40.º | Informações apresentadas à Comissão | 47 |
-| --- | --- | --- |
-
-| Artigo 41.º | Decisão da Comissão | 48 |
-| --- | --- | --- |
-
-| SECÇÃO 3 | SUBVENÇÕES GLOBAIS | 48 |
-| --- | --- | --- |
-
-| Artigo 42.º | Disposições gerais | 48 |
-| --- | --- | --- |
-
-| Artigo 43.º | Regras de execução | 48 |
-| --- | --- | --- |
-
-| SECÇÃO 4 | ENGENHARIA FINANCEIRA | 48 |
-| --- | --- | --- |
-
-| Artigo 44.º | Instrumentos de engenharia financeira | 48 |
-| --- | --- | --- |
-
-| SECÇÃO 5 | ASSISTÊNCIA TÉCNICA | 49 |
-| --- | --- | --- |
-
-| Artigo 45.º | Assistência técnica por iniciativa da Comissão | 49 |
-| --- | --- | --- |
-
-| Artigo 46.º | Assistência técnica por iniciativa dos Estados-Membros | 49 |
-| --- | --- | --- |
-
-| TÍTULO IV | EFICÁCIA | 50 |
-| --- | --- | --- |
-
-| CAPÍTULO I | AVALIAÇÃO | 50 |
-| --- | --- | --- |
-
-| Artigo 47.º | Disposições gerais | 50 |
-| --- | --- | --- |
-
-| Artigo 48.º | Responsabilidades dos Estados-Membros | 50 |
-| --- | --- | --- |
-
-| Artigo 49.º | Responsabilidades da Comissão | 50 |
-| --- | --- | --- |
-
-| CAPÍTULO II | RESERVAS | 51 |
-| --- | --- | --- |
-
-| Artigo 50.º | Reserva nacional de desempenho | 51 |
-| --- | --- | --- |
-
-| Artigo 51.º | Reserva nacional para imprevistos | 51 |
-| --- | --- | --- |
-
-| TÍTULO V | PARTICIPAÇÃO FINANCEIRA DOS FUNDOS | 51 |
-| --- | --- | --- |
-
-| CAPÍTULO I | PARTICIPAÇÃO DOS FUNDOS | 51 |
-| --- | --- | --- |
-
-| Artigo 52.º | Modulação das taxas de participação | 51 |
-| --- | --- | --- |
-
-| Artigo 53.º | Participação dos fundos | 51 |
-| --- | --- | --- |
-
-| Artigo 54.º | Outras disposições | 52 |
-| --- | --- | --- |
-
-| CAPÍTULO II | PROJECTOS GERADORES DE RECEITAS | 52 |
-| --- | --- | --- |
-
-| Artigo 55.º | Projectos geradores de receitas | 52 |
-| --- | --- | --- |
-
-| CAPÍTULO III | ELEGIBILIDADE DAS DESPESAS | 53 |
-| --- | --- | --- |
-
-| Artigo 56.º | Elegibilidade das despesas | 53 |
-| --- | --- | --- |
-
-| CAPÍTULO IV | DURABILIDADE DAS OPERAÇÕES | 53 |
-| --- | --- | --- |
-
-| Artigo 57.º | Durabilidade das operações | 53 |
-| --- | --- | --- |
-
-| TÍTULO VI | GESTÃO, ACOMPANHAMENTO E CONTROLOS | 53 |
-| --- | --- | --- |
-
-| CAPÍTULO I | SISTEMAS DE GESTÃO E CONTROLO | 53 |
-| --- | --- | --- |
-
-| Artigo 58.º | Princípios gerais dos sistemas de gestão e controlo | 53 |
-| --- | --- | --- |
-
-| Artigo 59.º | Designação das autoridades | 54 |
-| --- | --- | --- |
-
-| Artigo 60.º | Funções da autoridade de gestão | 54 |
-| --- | --- | --- |
-
-| Artigo 61.º | Funções da autoridade de certificação | 55 |
-| --- | --- | --- |
-
-| Artigo 62.º | Funções da autoridade de auditoria | 55 |
-| --- | --- | --- |
-
-| CAPÍTULO II | ACOMPANHAMENTO | 56 |
-| --- | --- | --- |
-
-| Artigo 63.º | Comité de acompanhamento | 56 |
-| --- | --- | --- |
-
-| Artigo 64.º | Composição | 56 |
-| --- | --- | --- |
-
-| Artigo 65.º | Atribuições | 56 |
-| --- | --- | --- |
-
-| Artigo 66.º | Disposições em matéria de acompanhamento | 56 |
-| --- | --- | --- |
-
-| Artigo 67.º | Relatórios anuais e final de execução | 56 |
-| --- | --- | --- |
-
-| Artigo 68.º | Análise anual dos programas | 57 |
-| --- | --- | --- |
-
-| CAPÍTULO III | INFORMAÇÃO E PUBLICIDADE | 58 |
-| --- | --- | --- |
-
-| Artigo 69.º | Informação e publicidade | 58 |
-| --- | --- | --- |
-
-| CAPÍTULO IV | RESPONSABILIDADES DOS ESTADOS-MEMBROS E DA COMISSÃO | 58 |
-| --- | --- | --- |
-
-| SECÇÃO 1 | RESPONSABILIDADES DOS ESTADOS-MEMBROS | 58 |
-| --- | --- | --- |
-
-| Artigo 70.º | Gestão e controlo | 58 |
-| --- | --- | --- |
-
-| Artigo 71.º | Criação dos sistemas de gestão e controlo | 58 |
-| --- | --- | --- |
-
-| SECÇÃO 2 | RESPONSABILIDADES DA COMISSÃO | 59 |
-| --- | --- | --- |
-
-| Artigo 72.º | Responsabilidades da Comissão | 59 |
-| --- | --- | --- |
-
-| Artigo 73.º | Cooperação com as autoridades de auditoria dos Estados-Membros | 59 |
-| --- | --- | --- |
-
-| SECÇÃO 3 | PROPORCIONALIDADE EM MATÉRIA DE CONTROLO DOS PROGRAMAS OPERACIONAIS | 59 |
-| --- | --- | --- |
-
-| Artigo 74.º | Disposições sobre a proporcionalidade em matéria de controlos | 59 |
-| --- | --- | --- |
-
-| TÍTULO VII | GESTÃO FINANCEIRA | 60 |
-| --- | --- | --- |
-
-| CAPÍTULO I | GESTÃO FINANCEIRA | 60 |
-| --- | --- | --- |
-
-| SECÇÃO 1 | AUTORIZAÇÕES ORÇAMENTAIS | 60 |
-| --- | --- | --- |
-
-| Artigo 75.º | Autorizações orçamentais | 60 |
-| --- | --- | --- |
-
-| SECÇÃO 2 | DISPOSIÇÕES COMUNS EM MATÉRIA DE PAGAMENTOS | 60 |
-| --- | --- | --- |
-
-| Artigo 76.º | Disposições comuns em matéria de pagamentos | 60 |
-| --- | --- | --- |
-
-| Artigo 77.º | Regras comuns de cálculo dos pagamentos intermédios e dos pagamentos do saldo final | 60 |
-| --- | --- | --- |
-
-| Artigo 78.º | Declaração de despesas | 61 |
-| --- | --- | --- |
-
-| Artigo 79.º | Acumulação de pré-financiamento e de pagamentos intermédios | 61 |
-| --- | --- | --- |
-
-| Artigo 80.º | Pagamento integral aos beneficiários | 62 |
-| --- | --- | --- |
-
-| Artigo 81.º | Utilização do euro | 62 |
-| --- | --- | --- |
-
-| SECÇÃO 3 | PRÉ-FINANCIAMENTO | 62 |
-| --- | --- | --- |
-
-| Artigo 82.º | Pagamentos | 62 |
-| --- | --- | --- |
-
-| Artigo 83.º | Juros | 62 |
-| --- | --- | --- |
-
-| Artigo 84.º | Apuramento de contas | 62 |
-| --- | --- | --- |
-
-| SECÇÃO 4 | PAGAMENTOS INTERMÉDIOS | 63 |
-| --- | --- | --- |
-
-| Artigo 85.º | Pagamentos intermédios | 63 |
-| --- | --- | --- |
-
-| Artigo 86.º | Admissibilidade dos pedidos de pagamento | 63 |
-| --- | --- | --- |
-
-| Artigo 87.º | Data de apresentação dos pedidos de pagamento e respectivos prazos | 63 |
-| --- | --- | --- |
-
-| SECÇÃO 5 | ENCERRAMENTO DO PROGRAMA E PAGAMENTO DO SALDO FINAL | 63 |
-| --- | --- | --- |
-
-| Artigo 88.º | Encerramento parcial | 63 |
-| --- | --- | --- |
-
-| Artigo 89.º | Condições de pagamento do saldo final | 63 |
-| --- | --- | --- |
-
-| Artigo 90.º | Disponibilização de documentos | 64 |
-| --- | --- | --- |
-
-| SECÇÃO 6 | INTERRUPÇÃO DO PRAZO DE PAGAMENTO E SUSPENSÃO DOS PAGAMENTOS | 64 |
-| --- | --- | --- |
-
-| Artigo 91.º | Interrupção do prazo de pagamento | 64 |
-| --- | --- | --- |
-
-| Artigo 92.º | Suspensão dos pagamentos | 64 |
-| --- | --- | --- |
-
-| SECÇÃO 7 | ANULAÇÃO AUTOMÁTICA | 65 |
-| --- | --- | --- |
-
-| Artigo 93.º | Princípios | 65 |
-| --- | --- | --- |
-
-| Artigo 94.º | Período de interrupção para os grandes projectos e regimes de auxílio | 65 |
-| --- | --- | --- |
-
-| Artigo 95.º | Período de interrupção para efeitos de processos judiciais e recursos administrativos | 65 |
-| --- | --- | --- |
-
-| Artigo 96.º | Excepções à anulação automática | 65 |
-| --- | --- | --- |
-
-| Artigo 97.º | Procedimento | 65 |
-| --- | --- | --- |
-
-| CAPÍTULO II | CORRECÇÕES FINANCEIRAS | 66 |
-| --- | --- | --- |
-
-| SECÇÃO 1 | CORRECÇÕES FINANCEIRAS EFECTUADAS PELOS ESTADOS-MEMBROS | 66 |
-| --- | --- | --- |
-
-| Artigo 98.º | Correcções financeiras efectuadas pelos Estados-Membros | 66 |
-| --- | --- | --- |
-
-| SECÇÃO 2 | CORRECÇÕES FINANCEIRAS EFECTUADAS PELA COMISSÃO | 66 |
-| --- | --- | --- |
-
-| Artigo 99.º | Critérios de correcção | 66 |
-| --- | --- | --- |
-
-| Artigo 100.º | Procedimento | 66 |
-| --- | --- | --- |
-
-| Artigo 101.º | Obrigações dos Estados-Membros | 67 |
-| --- | --- | --- |
-
-| Artigo 102.º | Reembolso | 67 |
-| --- | --- | --- |
-
-| TÍTULO VIII | COMITÉS | 67 |
-| --- | --- | --- |
-
-| CAPÍTULO I | COMITÉ DE COORDENAÇÃO DOS FUNDOS | 67 |
-| --- | --- | --- |
-
-| Artigo 103.º | Procedimento de Comité | 67 |
-| --- | --- | --- |
-
-| CAPÍTULO II | COMITÉ PREVISTO NO ARTIGO 147.º DO TRATADO | 67 |
-| --- | --- | --- |
-
-| Artigo 104.º | Comité previsto no artigo 147.º do Tratado | 67 |
-| --- | --- | --- |
-
-| TÍTULO IX | DISPOSIÇÕES FINAIS | 68 |
-| --- | --- | --- |
-
-| Artigo 105.º | Disposições transitórias | 68 |
-| --- | --- | --- |
-
-| Artigo 106.º | Cláusula de reexame | 68 |
-| --- | --- | --- |
-
-| Artigo 107.º | Revogação | 68 |
-| --- | --- | --- |
-
-| Artigo 108.º | Entrada em vigor | 68 |
-| --- | --- | --- |
-
-| ANEXO I | Repartição anual das dotações de autorização para 2007-2013 | 70 |
-| --- | --- | --- |
-
-| ANEXO II | Quadro financeiro | 71 |
-| --- | --- | --- |
-
-| ANEXO III | Limites máximos aplicáveis às taxas de co-financiamento | 75 |
-| --- | --- | --- |
-
-| ANEXO IV | Categorias de despesas | 76 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| TÍTULO I | OBJECTIVOS E REGRAS GERAIS DA INTERVENÇÃO |
+| CAPÍTULO I | ÂMBITO DE APLICAÇÃO E DEFINIÇÕES |
+| Artigo 1.º | Objecto |
+| Artigo 2.º | Definições |
+| CAPÍTULO II | OBJECTIVOS E MISSÕES |
+| Artigo 3.º | Objectivos |
+| Artigo 4.º | Instrumentos e missões |
+| CAPÍTULO III | ELEGIBILIDADE GEOGRÁFICA |
+| Artigo 5.º | Convergência |
+| Artigo 6.º | Competitividade regional e emprego |
+| Artigo 7.º | Cooperação territorial europeia |
+| Artigo 8.º | Apoio transitório |
+| CAPÍTULO IV | PRINCÍPIOS DA INTERVENÇÃO |
+| Artigo 9.º | Complementaridade, coerência, coordenação e conformidade |
+| Artigo 10.º | Programação |
+| Artigo 11.º | Parceria |
+| Artigo 12.º | Nível territorial de execução |
+| Artigo 13.º | Intervenção proporcional |
+| Artigo 14.º | Gestão partilhada |
+| Artigo 15.º | Adicionalidade |
+| Artigo 16.º | Igualdade entre homens e mulheres e não discriminação |
+| Artigo 17.º | Desenvolvimento sustentável |
+| CAPÍTULO V | QUADRO FINANCEIRO |
+| Artigo 18.º | Recursos globais |
+| Artigo 19.º | Recursos para o Objectivo da Convergência |
+| Artigo 20.º | Recursos para o Objectivo da Competitividade Regional e do Emprego |
+| Artigo 21.º | Recursos para o Objectivo da Cooperação Territorial Europeia |
+| Artigo 22.º | Não transferibilidade dos recursos |
+| Artigo 23.º | Recursos para a reserva de desempenho |
+| Artigo 24.º | Recursos para assistência técnica |
+| TÍTULO II | ABORDAGEM ESTRATÉGICA DA COESÃO |
+| CAPÍTULO I | ORIENTAÇÕES ESTRATÉGICAS DA COMUNIDADE EM MATÉRIA DE COESÃO |
+| Artigo 25.º | Conteúdo |
+| Artigo 26.º | Adopção e revisão |
+| CAPÍTULO II | QUADRO DE REFERÊNCIA ESTRATÉGICO NACIONAL |
+| Artigo 27.º | Conteúdo |
+| Artigo 28.º | Preparação e adopção |
+| CAPÍTULO III | ACOMPANHAMENTO ESTRATÉGICO |
+| Artigo 29.º | Apresentação dos relatórios estratégicos dos Estados-Membros |
+| Artigo 30.º | Apresentação de relatórios estratégicos pela Comissão e debate sobre a política de coesão |
+| Artigo 31.º | Relatório sobre a coesão |
+| TÍTULO III | PROGRAMAÇÃO |
+| CAPÍTULO I | DISPOSIÇÕES GERAIS RELATIVAS AOS FUNDOS ESTRUTURAIS E AO FUNDO DE COESÃO |
+| Artigo 32.º | Preparação e aprovação dos programas operacionais |
+| Artigo 33.º | Revisão dos programas operacionais |
+| Artigo 34.º | Especificidade dos fundos |
+| Artigo 35.º | Âmbito geográfico |
+| Artigo 36.º | Participação do Banco Europeu de Investimento e do Fundo Europeu de Investimento |
+| CAPÍTULO II | CONTEÚDO DA PROGRAMAÇÃO |
+| SECÇÃO 1 | PROGRAMAS OPERACIONAIS |
+| Artigo 37.º | Programas operacionais relativos aos Objectivos da Convergência e da Competitividade Regional e do Emprego |
+| Artigo 38.º | Programas operacionais relativos ao Objectivo da Cooperação Territorial Europeia |
+| SECÇÃO 2 | GRANDES PROJECTOS |
+| Artigo 39.º | Conteúdo |
+| Artigo 40.º | Informações apresentadas à Comissão |
+| Artigo 41.º | Decisão da Comissão |
+| SECÇÃO 3 | SUBVENÇÕES GLOBAIS |
+| Artigo 42.º | Disposições gerais |
+| Artigo 43.º | Regras de execução |
+| SECÇÃO 4 | ENGENHARIA FINANCEIRA |
+| Artigo 44.º | Instrumentos de engenharia financeira |
+| SECÇÃO 5 | ASSISTÊNCIA TÉCNICA |
+| Artigo 45.º | Assistência técnica por iniciativa da Comissão |
+| Artigo 46.º | Assistência técnica por iniciativa dos Estados-Membros |
+| TÍTULO IV | EFICÁCIA |
+| CAPÍTULO I | AVALIAÇÃO |
+| Artigo 47.º | Disposições gerais |
+| Artigo 48.º | Responsabilidades dos Estados-Membros |
+| Artigo 49.º | Responsabilidades da Comissão |
+| CAPÍTULO II | RESERVAS |
+| Artigo 50.º | Reserva nacional de desempenho |
+| Artigo 51.º | Reserva nacional para imprevistos |
+| TÍTULO V | PARTICIPAÇÃO FINANCEIRA DOS FUNDOS |
+| CAPÍTULO I | PARTICIPAÇÃO DOS FUNDOS |
+| Artigo 52.º | Modulação das taxas de participação |
+| Artigo 53.º | Participação dos fundos |
+| Artigo 54.º | Outras disposições |
+| CAPÍTULO II | PROJECTOS GERADORES DE RECEITAS |
+| Artigo 55.º | Projectos geradores de receitas |
+| CAPÍTULO III | ELEGIBILIDADE DAS DESPESAS |
+| Artigo 56.º | Elegibilidade das despesas |
+| CAPÍTULO IV | DURABILIDADE DAS OPERAÇÕES |
+| Artigo 57.º | Durabilidade das operações |
+| TÍTULO VI | GESTÃO, ACOMPANHAMENTO E CONTROLOS |
+| CAPÍTULO I | SISTEMAS DE GESTÃO E CONTROLO |
+| Artigo 58.º | Princípios gerais dos sistemas de gestão e controlo |
+| Artigo 59.º | Designação das autoridades |
+| Artigo 60.º | Funções da autoridade de gestão |
+| Artigo 61.º | Funções da autoridade de certificação |
+| Artigo 62.º | Funções da autoridade de auditoria |
+| CAPÍTULO II | ACOMPANHAMENTO |
+| Artigo 63.º | Comité de acompanhamento |
+| Artigo 64.º | Composição |
+| Artigo 65.º | Atribuições |
+| Artigo 66.º | Disposições em matéria de acompanhamento |
+| Artigo 67.º | Relatórios anuais e final de execução |
+| Artigo 68.º | Análise anual dos programas |
+| CAPÍTULO III | INFORMAÇÃO E PUBLICIDADE |
+| Artigo 69.º | Informação e publicidade |
+| CAPÍTULO IV | RESPONSABILIDADES DOS ESTADOS-MEMBROS E DA COMISSÃO |
+| SECÇÃO 1 | RESPONSABILIDADES DOS ESTADOS-MEMBROS |
+| Artigo 70.º | Gestão e controlo |
+| Artigo 71.º | Criação dos sistemas de gestão e controlo |
+| SECÇÃO 2 | RESPONSABILIDADES DA COMISSÃO |
+| Artigo 72.º | Responsabilidades da Comissão |
+| Artigo 73.º | Cooperação com as autoridades de auditoria dos Estados-Membros |
+| SECÇÃO 3 | PROPORCIONALIDADE EM MATÉRIA DE CONTROLO DOS PROGRAMAS OPERACIONAIS |
+| Artigo 74.º | Disposições sobre a proporcionalidade em matéria de controlos |
+| TÍTULO VII | GESTÃO FINANCEIRA |
+| CAPÍTULO I | GESTÃO FINANCEIRA |
+| SECÇÃO 1 | AUTORIZAÇÕES ORÇAMENTAIS |
+| Artigo 75.º | Autorizações orçamentais |
+| SECÇÃO 2 | DISPOSIÇÕES COMUNS EM MATÉRIA DE PAGAMENTOS |
+| Artigo 76.º | Disposições comuns em matéria de pagamentos |
+| Artigo 77.º | Regras comuns de cálculo dos pagamentos intermédios e dos pagamentos do saldo final |
+| Artigo 78.º | Declaração de despesas |
+| Artigo 79.º | Acumulação de pré-financiamento e de pagamentos intermédios |
+| Artigo 80.º | Pagamento integral aos beneficiários |
+| Artigo 81.º | Utilização do euro |
+| SECÇÃO 3 | PRÉ-FINANCIAMENTO |
+| Artigo 82.º | Pagamentos |
+| Artigo 83.º | Juros |
+| Artigo 84.º | Apuramento de contas |
+| SECÇÃO 4 | PAGAMENTOS INTERMÉDIOS |
+| Artigo 85.º | Pagamentos intermédios |
+| Artigo 86.º | Admissibilidade dos pedidos de pagamento |
+| Artigo 87.º | Data de apresentação dos pedidos de pagamento e respectivos prazos |
+| SECÇÃO 5 | ENCERRAMENTO DO PROGRAMA E PAGAMENTO DO SALDO FINAL |
+| Artigo 88.º | Encerramento parcial |
+| Artigo 89.º | Condições de pagamento do saldo final |
+| Artigo 90.º | Disponibilização de documentos |
+| SECÇÃO 6 | INTERRUPÇÃO DO PRAZO DE PAGAMENTO E SUSPENSÃO DOS PAGAMENTOS |
+| Artigo 91.º | Interrupção do prazo de pagamento |
+| Artigo 92.º | Suspensão dos pagamentos |
+| SECÇÃO 7 | ANULAÇÃO AUTOMÁTICA |
+| Artigo 93.º | Princípios |
+| Artigo 94.º | Período de interrupção para os grandes projectos e regimes de auxílio |
+| Artigo 95.º | Período de interrupção para efeitos de processos judiciais e recursos administrativos |
+| Artigo 96.º | Excepções à anulação automática |
+| Artigo 97.º | Procedimento |
+| CAPÍTULO II | CORRECÇÕES FINANCEIRAS |
+| SECÇÃO 1 | CORRECÇÕES FINANCEIRAS EFECTUADAS PELOS ESTADOS-MEMBROS |
+| Artigo 98.º | Correcções financeiras efectuadas pelos Estados-Membros |
+| SECÇÃO 2 | CORRECÇÕES FINANCEIRAS EFECTUADAS PELA COMISSÃO |
+| Artigo 99.º | Critérios de correcção |
+| Artigo 100.º | Procedimento |
+| Artigo 101.º | Obrigações dos Estados-Membros |
+| Artigo 102.º | Reembolso |
+| TÍTULO VIII | COMITÉS |
+| CAPÍTULO I | COMITÉ DE COORDENAÇÃO DOS FUNDOS |
+| Artigo 103.º | Procedimento de Comité |
+| CAPÍTULO II | COMITÉ PREVISTO NO ARTIGO 147.º DO TRATADO |
+| Artigo 104.º | Comité previsto no artigo 147.º do Tratado |
+| TÍTULO IX | DISPOSIÇÕES FINAIS |
+| Artigo 105.º | Disposições transitórias |
+| Artigo 106.º | Cláusula de reexame |
+| Artigo 107.º | Revogação |
+| Artigo 108.º | Entrada em vigor |
+| ANEXO I | Repartição anual das dotações de autorização para 2007-2013 |
+| ANEXO II | Quadro financeiro |
+| ANEXO III | Limites máximos aplicáveis às taxas de co-financiamento |
+| ANEXO IV | Categorias de despesas |

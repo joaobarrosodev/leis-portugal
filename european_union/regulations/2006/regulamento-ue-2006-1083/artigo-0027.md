@@ -18,7 +18,7 @@ d) Uma descrição da forma como as despesas a título dos Objectivos da Converg
 
 e) A dotação anual indicativa a título de cada fundo por programa;
 
-f) Em relação unicamente às regiões do Objectivo da Convergência: i) as medidas previstas para reforçar a eficiência administrativa dos Estados-Membros; ii) o montante da dotação anual total prevista no âmbito do FEADER e do FEP; iii) as informações necessárias para a verificação *ex ante* da observância do princípio de adicionalidade a que se refere o artigo 15.º;
+f) Em relação unicamente às regiões do Objectivo da Convergência:
 
 i) as medidas previstas para reforçar a eficiência administrativa dos Estados-Membros;
 
