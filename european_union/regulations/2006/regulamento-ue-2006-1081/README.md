@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-07-31 | Regulamento (CE) n. o 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006 |
+| 2006-08-01 | REGULAMENTO (CE) N. o 396/2009 |

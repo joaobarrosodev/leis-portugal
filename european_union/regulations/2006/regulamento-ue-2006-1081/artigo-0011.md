@@ -4,7 +4,7 @@
 
 2. As seguintes despesas não são elegíveis para participação do FSE:
 
-a) Imposto sobre o valor acrescentado;
+a) Imposto sobre o valor acrescentado recuperável;
 
 b) Juros devedores;
 
@@ -14,8 +14,20 @@ c) Aquisição de mobiliário, equipamento, veículos, infra-estruturas, bens im
 
 a) Os salários ou abonos desembolsados por terceiros em benefício dos participantes numa operação e certificados ao beneficiário;
 
-b) No caso de subsídios, os custos indirectos declarados numa base forfetária, até um máximo de 20 % dos custos directos de cada operação;
+b) no caso de subsídios:
 
-c) Os custos de amortização dos bens amortizáveis enumerados na alínea c) do n.º 2, atribuídos exclusivamente para a duração da operação, na medida em que a aquisição desses bens não tenha sido realizada com o contributo de subvenções públicas.
+i) os custos indirectos declarados numa base forfetária, até um máximo de 20 % dos custos directos de cada operação,
+
+ii) custos de taxa forfetária calculados por aplicação de escalas normalizadas de custos unitários tal como definidas pelo Estado-Membro,
+
+iii) montantes fixos destinados a cobrir a totalidade ou parte dos custos de uma operação;
+
+c) [**►C1**](http://publications.europa.eu/resource/celex/32006R1081R%2801%29) Os custos de amortização dos bens amortizáveis enumerados na alínea c) do n.º 2, imputados exclusivamente no período de duração da operação, na medida em que a aquisição desses bens não tenha sido realizada com o contributo de subvenções públicas**◄**.
+
+As opções referidas nos pontos i), ii) e iii) da alínea b) só podem ser combinadas se cada uma delas se referir a uma categoria diferente de custos elegíveis ou se forem utilizados para projectos diferentes no âmbito da mesma operação.
+
+Os custos referidos nos pontos i), ii) e iii) da alínea b) são estabelecidos previamente com base num cálculo justo, equitativo e verificável.
+
+O montante fixo referido no ponto iii) da alínea b) não excede 50 000 EUR.
 
 4. As regras de elegibilidade estabelecidas no artigo 7.º do Regulamento (CE) n.º 1080/2006 aplicam-se às acções co-financiadas pelo FSE que sejam abrangidas pelo âmbito de aplicação do artigo 3.º daquele regulamento.

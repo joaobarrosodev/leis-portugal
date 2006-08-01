@@ -34,14 +34,14 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc1-L_2006210PT.01001201-E0001) [JO C 234 de 22.9.2005, p. 27](http://publications.europa.eu/resource/oj/JOC_2005_234_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0001)) JO C 234 de 22.9.2005, p. 27.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc2-L_2006210PT.01001201-E0002) [JO C 164 de 5.7.2005, p. 48](http://publications.europa.eu/resource/oj/JOC_2005_164_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0002)) JO C 164 de 5.7.2005, p. 48.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc3-L_2006210PT.01001201-E0003) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc4-L_2006210PT.01001201-E0004) Ver página 25 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0004)) Ver página 25 do presente Jornal Oficial.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc5-L_2006210PT.01001201-E0005) [JO L 213 de 13.8.1999, p. 5](http://publications.europa.eu/resource/oj/JOL_1999_213_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0005)) JO L 213 de 13.8.1999, p. 5.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntc6-L_2006210PT.01001201-E0006) Ver a página 1 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#src.E0006)) Ver a página 1 do presente Jornal Oficial.

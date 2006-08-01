@@ -8,15 +8,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntr1-L_2006210PT.01001201-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntr2-L_2006210PT.01001201-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^3])](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntr3-L_2006210PT.01001201-E0003),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) O Regulamento (CE) n.º 1083/2006 do Conselho, de 11 de Julho de 2006, que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão [([^4])](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntr4-L_2006210PT.01001201-E0004), cria o enquadramento da acção dos fundos estruturais e do Fundo de Coesão e define, nomeadamente, os objectivos, princípios e regras relativos à parceria, programação, avaliação e gestão. É, pois, necessário definir a missão do Fundo Social Europeu (FSE) em relação às atribuições previstas no artigo 146.º do Tratado e no contexto do empenhamento dos Estados-Membros e da Comunidade em desenvolver uma estratégia coordenada em matéria de emprego nos termos do artigo 125.º do Tratado.
+(1) O Regulamento (CE) n.º 1083/2006 do Conselho, de 11 de Julho de 2006, que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão ([^4^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#E0004)), cria o enquadramento da acção dos fundos estruturais e do Fundo de Coesão e define, nomeadamente, os objectivos, princípios e regras relativos à parceria, programação, avaliação e gestão. É, pois, necessário definir a missão do Fundo Social Europeu (FSE) em relação às atribuições previstas no artigo 146.º do Tratado e no contexto do empenhamento dos Estados-Membros e da Comunidade em desenvolver uma estratégia coordenada em matéria de emprego nos termos do artigo 125.º do Tratado.
 
 (2) Deverão estabelecer-se disposições específicas relativas ao tipo de actividades que podem ser financiadas pelo FSE no âmbito dos objectivos que constam do Regulamento (CE) n.º 1083/2006.
 
@@ -52,6 +50,6 @@ Considerando o seguinte:
 
 (18) O Regulamento (CE) n.º 1083/2006 dispõe que as regras de elegibilidade das despesas devem ser determinadas a nível nacional, com algumas excepções em relação às quais é necessário estabelecer disposições específicas. Deverão, pois, ser aprovadas disposições relativamente às excepções relacionadas com o FSE.
 
-(19) Por razões de clareza, o Regulamento (CE) n.º 1784/1999 do Parlamento Europeu e do Conselho, de 12 de Julho de 1999, relativo ao Fundo Social Europeu [([^5])](http://publications.europa.eu/resource/cellar/2c3871ce-e8fd-4d6c-8336-86de3092a9c4.0017.03/DOC_1#ntr5-L_2006210PT.01001201-E0005), deverá ser, pois, revogado,
+(19) Por razões de clareza, o Regulamento (CE) n.º 1784/1999 do Parlamento Europeu e do Conselho, de 12 de Julho de 1999, relativo ao Fundo Social Europeu ([^5^](http://publications.europa.eu/resource/cellar/4905acd1-0ec8-4077-a4c9-16598cedf729.0019.03/DOC_1#E0005)), deverá ser, pois, revogado,
 
 ADOPTARAM O PRESENTE REGULAMENTO:
