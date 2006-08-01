@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-04-28 | DIRECTIVA 93/71/CEE DA COMISSÃO de 27 de Julho de 1993 e mais 59 atos |
 | 2005-06-01 | DIRECTIVA 2005/34/CE |
 | 2005-12-01 | DIRECTIVA 2005/58/CE |
+| 2006-08-01 | DIRECTIVA 2005/53/CE e mais 7 atos |

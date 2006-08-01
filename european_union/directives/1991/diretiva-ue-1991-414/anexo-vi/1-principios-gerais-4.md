@@ -18,7 +18,7 @@ b) Contém, além disso, as informações referentes à protecção dos utilizad
 
 c) Especifica, nomeadamente, as condições ou restrições de utilização do produto fitofarmacêutico indicadas nos pontos 1.1 a 1.5;
 
-d) A autorização deverá referir as indicações mencionadas no n.º 1, alíneas g) e h), do artigo 16.º da presente directiva e os pontos 1.2, 2.4, 2.5 e 2.6 do artigo 10.º da Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^70^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0078)).
+d) A autorização deverá referir as indicações mencionadas no n.º 1, alíneas g) e h), do artigo 16.º da presente directiva e os pontos 1.2, 2.4, 2.5 e 2.6 do artigo 10.º da Directiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de Maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^70^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0078)).
 
 1.7. Antes de emitirem a autorização, os Estados-Membros:
 

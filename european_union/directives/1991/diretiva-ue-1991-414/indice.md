@@ -92,7 +92,7 @@
 
 ### PARTE A
 
-### Substâncias químicas ([^19^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0026))
+### Substâncias químicas ([^19^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0026))
 
 [1. Identidade da substância activa](anexo-ii/1-identidade-da-substancia-activa.md)
 
@@ -1120,154 +1120,154 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0001)) JO n.º C 89 de 10. 4. 1989, p. 22.
+> ([^1^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0001)) JO n.º C 89 de 10. 4. 1989, p. 22.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0002)) JO n.º C 72 de 18. 3. 1991, p. 33.
+> ([^2^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0002)) JO n.º C 72 de 18. 3. 1991, p. 33.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0003)) JO n.º C 56 de 7. 3. 1990, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0003)) JO n.º C 56 de 7. 3. 1990, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0004)) JO n.º L 358 de 18. 12. 1986, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0004)) JO n.º L 358 de 18. 12. 1986, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0005)) JO n.º L 117 de 8. 5. 1990, p. 15.
+> ([^5^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0005)) JO n.º L 117 de 8. 5. 1990, p. 15.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0006)) JO n.º L 206 de 29. 7. 1978, p. 13.
+> ([^6^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0006)) JO n.º L 206 de 29. 7. 1978, p. 13.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0007)) JO n.º L 144 de 30. 5. 1984, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0007)) JO n.º L 144 de 30. 5. 1984, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0008)) JO n.º 196 de 16. 8. 1967, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0008)) JO n.º 196 de 16. 8. 1967, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0009)) JO n.º L 287 de 19. 10. 1990, p. 37.
+> ([^9^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0009)) JO n.º L 287 de 19. 10. 1990, p. 37.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0010)) A presente directiva foi notificada aos Estados-membros em 26 de Julho de 1991.
+> ([^10^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0010)) A presente directiva foi notificada aos Estados-membros em 26 de Julho de 1991.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0011)) JO n.º L 155 de 22. 6. 1988, p. 2.
+> ([^11^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0011)) JO n.º L 155 de 22. 6. 1988, p. 2.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0074)) JO L 70 de 16.3.2005, p. 1..
+> ([^12^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0074)) JO L 70 de 16.3.2005, p. 1..
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0015)) JO n.º L 33 de 8. 2. 1979, p. 36.
+> ([^13^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0015)) JO n.º L 33 de 8. 2. 1979, p. 36.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0016)) JO n.º L 296 de 27. 10. 1990, p. 63.
+> ([^14^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0016)) JO n.º L 296 de 27. 10. 1990, p. 63.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0017)) JO n.º L 158 de 23. 6. 1990, p. 56.
+> ([^15^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0017)) JO n.º L 158 de 23. 6. 1990, p. 56.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0018)) JO L 31 de 1.2.2002, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0018)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^17^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0025)) JO n.º L 15 de 17. 1. 1987, p. 29.
+> ([^18^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0025)) JO n.º L 15 de 17. 1. 1987, p. 29.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0026)) Substância na acepção da definição constante do ponto 3 do artigo 2.º
+> ([^19^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0026)) Substância na acepção da definição constante do ponto 3 do artigo 2.º
 
-> ([^20^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0027)) JO n.º L 196 de 16. 8. 1967, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0027)) JO n.º L 196 de 16. 8. 1967, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0028)) JO n.º L 133 de 30. 5. 1988, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0028)) JO n.º L 133 de 30. 5. 1988, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0029)) JO n.º L 383 A de 29. 12. 1992, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0029)) JO n.º L 383 A de 29. 12. 1992, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0030)) Standardized System of Nomenclature and Diagnostic Criteria — Guides for Toxicologic Pathology.
+> ([^23^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0030)) Standardized System of Nomenclature and Diagnostic Criteria — Guides for Toxicologic Pathology.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0031)) JO n.º L 327 de 3. 12. 1980, p. 8.
+> ([^24^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0031)) JO n.º L 327 de 3. 12. 1980, p. 8.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0032)) «Guidelines for Good Epidemiology Practices for Occupational and Environmental Research», elaboradas pelo Chemical Manufacturers Association's Epidemiology Task Group no âmbito do Epidemiology Resource and Information Center (ERIC) Pilot Project, 1991.
+> ([^25^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0032)) «Guidelines for Good Epidemiology Practices for Occupational and Environmental Research», elaboradas pelo Chemical Manufacturers Association's Epidemiology Task Group no âmbito do Epidemiology Resource and Information Center (ERIC) Pilot Project, 1991.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0033)) Directrizes em elaboração.
+> ([^26^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0033)) Directrizes em elaboração.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0034)) Society of Environmental Toxicology and Chemistry (SETAC), 1995. «Procedures for Assessing the Environmental Fate and Ecotoxicology of Pesticides, ISBN 90-5607-002-9».
+> ([^27^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0034)) Society of Environmental Toxicology and Chemistry (SETAC), 1995. «Procedures for Assessing the Environmental Fate and Ecotoxicology of Pesticides, ISBN 90-5607-002-9».
 
-> ([^28^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0035)) Society of Environmental Toxicology and Chemistry (SETAC), 1995. *Procedures for Assessing the Environmental Fate and Ecotoxicity of Pesticides;* ISBN 90-5607-002-9.
+> ([^28^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0035)) Society of Environmental Toxicology and Chemistry (SETAC), 1995. *Procedures for Assessing the Environmental Fate and Ecotoxicity of Pesticides;* ISBN 90-5607-002-9.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0036)) JO n.º L 383 de 29. 12. 1992, p. 113.
+> ([^29^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0036)) JO n.º L 383 de 29. 12. 1992, p. 113.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0037)) Do seminário *European Standard Characteristics of beneficial Regulatory Testing* (ESCORT), 28-30 de Março de 1994, ISBN 09522535 26.
+> ([^30^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0037)) Do seminário *European Standard Characteristics of beneficial Regulatory Testing* (ESCORT), 28-30 de Março de 1994, ISBN 09522535 26.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0038)) JO n.º L 133 de 30. 5. 1988, p. 1.
+> ([^31^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0038)) JO n.º L 133 de 30. 5. 1988, p. 1.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0039)) *US EPA Microbial pesticide test guidelines, OPPTS Series 885, February 1996*(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
+> ([^32^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0039)) *US EPA Microbial pesticide test guidelines, OPPTS Series 885, February 1996*(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 
-> ([^33^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0040)) JO L 117 de 8.5.1990, p. 15.
+> ([^33^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0040)) JO L 117 de 8.5.1990, p. 15.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0041)) Ver Doc. 6853/VI/98: «Concise outline report of the first peer review meeting on micro-organisms».
+> ([^34^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0041)) Ver Doc. 6853/VI/98: «Concise outline report of the first peer review meeting on micro-organisms».
 
-> ([^35^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0042)) JO L 327 de 3.12.1980, p. 8.
+> ([^35^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0042)) JO L 327 de 3.12.1980, p. 8.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0043)) JO L 374 de 31.12.1990, p. 1.
+> ([^36^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0043)) JO L 374 de 31.12.1990, p. 1.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0044)) Os métodos disponíveis para testar a hipersensibilização dérmica não são adequados para testar microrganismos. A hipersensibilização por via inalatória constitui provavelmente um problema mais importante do que o resultante da exposição dérmica a microrganismos, embora, até ao momento, não haja métodos de ensaio validados. É, portanto, extremamente importante o desenvolvimento deste tipo de métodos. Até que tal se verifique, todos os microrganismos devem ser considerados fontes potenciais de hipersensibilização. Esta abordagem atende igualmente aos imunodeficientes e a outros indivíduos sensíveis da população (como as grávidas, os recém-nascidos e os idosos).
+> ([^37^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0044)) Os métodos disponíveis para testar a hipersensibilização dérmica não são adequados para testar microrganismos. A hipersensibilização por via inalatória constitui provavelmente um problema mais importante do que o resultante da exposição dérmica a microrganismos, embora, até ao momento, não haja métodos de ensaio validados. É, portanto, extremamente importante o desenvolvimento deste tipo de métodos. Até que tal se verifique, todos os microrganismos devem ser considerados fontes potenciais de hipersensibilização. Esta abordagem atende igualmente aos imunodeficientes e a outros indivíduos sensíveis da população (como as grávidas, os recém-nascidos e os idosos).
 
-> ([^38^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0045)) Dada a inexistência de métodos de ensaio adequados, todos os microrganismos serão considerados fontes potenciais de hipersensibilização, a menos que o requerente pretenda demonstrar que tal facto se não verifica, graças à apresentação de dados. Por conseguinte, este requisito informativo deve ser provisoriamente considerado facultuativo, e não compulsivo.
+> ([^38^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0045)) Dada a inexistência de métodos de ensaio adequados, todos os microrganismos serão considerados fontes potenciais de hipersensibilização, a menos que o requerente pretenda demonstrar que tal facto se não verifica, graças à apresentação de dados. Por conseguinte, este requisito informativo deve ser provisoriamente considerado facultuativo, e não compulsivo.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0046)) O estudo por via inalatória pode ser substituído por um estudo por via intratraqueal.
+> ([^39^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0046)) O estudo por via inalatória pode ser substituído por um estudo por via intratraqueal.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0047)) Uma vez que os actuais métodos de ensaio foram concebidos para substâncias químicas solúveis, é necessário que os métodos sejam desenvolvidos por forma a que sejam relevantes para os microrganismos.
+> ([^40^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0047)) Uma vez que os actuais métodos de ensaio foram concebidos para substâncias químicas solúveis, é necessário que os métodos sejam desenvolvidos por forma a que sejam relevantes para os microrganismos.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0048)) «International Rules for Seed Testing, 1985. Proceedings of the International Seed Testing Association, Seed Science and Technology», volume 13, número 2, 1985.
+> ([^41^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0048)) «International Rules for Seed Testing, 1985. Proceedings of the International Seed Testing Association, Seed Science and Technology», volume 13, número 2, 1985.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0049)) JO n.º L 327 de 3. 12. 1980, p. 8.
+> ([^42^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0049)) JO n.º L 327 de 3. 12. 1980, p. 8.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0050)) JO n.º L 196 de 26. 7. 1990, p. 1.
+> ([^43^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0050)) JO n.º L 196 de 26. 7. 1990, p. 1.
 
-> ([^44^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0051)) JO n.º L 76 de 22. 3. 1991, p. 35.
+> ([^44^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0051)) JO n.º L 76 de 22. 3. 1991, p. 35.
 
-> ([^45^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0052)) OEPP/EPPO (1993). Decision-making schemes for the environmental risk assessment of plant protection products. Bulletin OEPP/EPPO Boletim 23, 1-154 e Buletim 24, 1-87.
+> ([^45^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0052)) OEPP/EPPO (1993). Decision-making schemes for the environmental risk assessment of plant protection products. Bulletin OEPP/EPPO Boletim 23, 1-154 e Buletim 24, 1-87.
 
-> ([^46^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0053)) OEPP/EPPO (1993). *Decision-making schemes for the environmental risk assessment of plant protection products*. Bulletin OEPP/EPPO 23, 1-154 and 24, 1-87.
+> ([^46^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0053)) OEPP/EPPO (1993). *Decision-making schemes for the environmental risk assessment of plant protection products*. Bulletin OEPP/EPPO 23, 1-154 and 24, 1-87.
 
-> ([^47^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0054)) US EPA Microbial Pesticide Test Guidelines, OPPTS Series 885, February 1996(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
+> ([^47^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0054)) US EPA Microbial Pesticide Test Guidelines, OPPTS Series 885, February 1996(http://www.epa.gov/oppbppd1/biopesticides/guidelines/series885.htm).
 
-> ([^48^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0055)) Collaborative International Pesticides Analytical Council.
+> ([^48^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0055)) Collaborative International Pesticides Analytical Council.
 
-> ([^49^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0056)) International Group of National Pesticide Manufacturer's Associations.
+> ([^49^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0056)) International Group of National Pesticide Manufacturer's Associations.
 
-> ([^50^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0057)) JO L 221 de 31.8.1993, p. 27.
+> ([^50^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0057)) JO L 221 de 31.8.1993, p. 27.
 
-> ([^51^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0058)) JO L 383 de 29.12.1992, p. 113.
+> ([^51^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0058)) JO L 383 de 29.12.1992, p. 113.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0059)) JO L 200 de 30.7.1999, p. 1.
+> ([^52^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0059)) JO L 200 de 30.7.1999, p. 1.
 
-> ([^53^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0060)) JO L 76 de 22.3.1991, p. 35.
+> ([^53^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0060)) JO L 76 de 22.3.1991, p. 35.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0061)) Os resíduos não extraíveis presentes nos vegetais e nos solos são definidos como entidades químicas provenientes de pesticidas utilizados de acordo com boas práticas agrícolas, que não é possível extrair por métodos que não modifiquem significativamente a natureza química desses resíduos. Considera-se que estes resíduos não extraíveis excluem quaisquer fragmentos por transformação metabólica em produtos naturais.
+> ([^54^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0061)) Os resíduos não extraíveis presentes nos vegetais e nos solos são definidos como entidades químicas provenientes de pesticidas utilizados de acordo com boas práticas agrícolas, que não é possível extrair por métodos que não modifiquem significativamente a natureza química desses resíduos. Considera-se que estes resíduos não extraíveis excluem quaisquer fragmentos por transformação metabólica em produtos naturais.
 
-> ([^55^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0062)) JO L 206 de 29. 7. 1978, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 92/32/CEE (JO L 154 de 5. 6. 1992, p. 1).
+> ([^55^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0062)) JO L 206 de 29. 7. 1978, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 92/32/CEE (JO L 154 de 5. 6. 1992, p. 1).
 
-> ([^56^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0063)) JO L 327 de 3. 12. 1980, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 88/642/CEE (JO L 356 de 24. 12. 1988, p. 74).
+> ([^56^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0063)) JO L 327 de 3. 12. 1980, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 88/642/CEE (JO L 356 de 24. 12. 1988, p. 74).
 
-> ([^57^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0064)) JO L 196 de 26. 7. 1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/42/CE (JO L 179 de 8. 7. 1997, p. 4).
+> ([^57^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0064)) JO L 196 de 26. 7. 1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/42/CE (JO L 179 de 8. 7. 1997, p. 4).
 
-> ([^58^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0065)) Por limite máximo de resíduos comunitário entende-se um limite máximo de resíduos estabelecido em conformidade com a Directiva 76/895/CEE do Conselho, de 23 de Novembro de 1976, relativa à fixação de teores máximos de resíduos de pesticidas nas e sobre as frutas e produtos hortícolas ([^59^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0066)), da Directiva 86/362/CEE, de 24 de Julho de 1986, relativa à fixação dos teores máximos para os resíduos de pesticidas à superfície e no interior de cereais ([^60^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0067)), da Directiva 86/363/CEE do Conselho, de 24 de Julho de 1986, relativa à fixação de teores máximos para os resíduos de pesticidas à superfície e no interior dos géneros alimentícios de origem animal ([^61^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0068)), do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento dos limites máximos de resíduos de medicamentos veterinários de origem animal ([^62^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0069)), da Directiva 90/642/CEE do Conselho, de 27 de Novembro de 1990, relativa à fixação de teores máximos de resíduos de pesticidas nos e sobre determinados produtos de origem vegetal, incluindo frutas e produtos hortícolas ([^63^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0070)), ou da Directiva 91/132/CEE do Conselho, de 4 de Março de 1991, que altera a Directiva 74/63/CEE relativa às substâncias e produtos indesejáveis na alimentação dos animais ([^64^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0071)).
+> ([^58^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0065)) Por limite máximo de resíduos comunitário entende-se um limite máximo de resíduos estabelecido em conformidade com a Directiva 76/895/CEE do Conselho, de 23 de Novembro de 1976, relativa à fixação de teores máximos de resíduos de pesticidas nas e sobre as frutas e produtos hortícolas ([^59^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0066)), da Directiva 86/362/CEE, de 24 de Julho de 1986, relativa à fixação dos teores máximos para os resíduos de pesticidas à superfície e no interior de cereais ([^60^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0067)), da Directiva 86/363/CEE do Conselho, de 24 de Julho de 1986, relativa à fixação de teores máximos para os resíduos de pesticidas à superfície e no interior dos géneros alimentícios de origem animal ([^61^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0068)), do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento dos limites máximos de resíduos de medicamentos veterinários de origem animal ([^62^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0069)), da Directiva 90/642/CEE do Conselho, de 27 de Novembro de 1990, relativa à fixação de teores máximos de resíduos de pesticidas nos e sobre determinados produtos de origem vegetal, incluindo frutas e produtos hortícolas ([^63^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0070)), ou da Directiva 91/132/CEE do Conselho, de 4 de Março de 1991, que altera a Directiva 74/63/CEE relativa às substâncias e produtos indesejáveis na alimentação dos animais ([^64^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0071)).
 
-> ([^59^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0066)) JO L 340 de 9. 12. 1976, p. 26. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
+> ([^59^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0066)) JO L 340 de 9. 12. 1976, p. 26. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
 
-> ([^60^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0067)) JO L 221 de 7. 8. 1986, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
+> ([^60^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0067)) JO L 221 de 7. 8. 1986, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
 
-> ([^61^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0068)) JO L 221 de 7. 8. 1986, p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
+> ([^61^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0068)) JO L 221 de 7. 8. 1986, p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
 
-> ([^62^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0069)) JO L 224 de 18. 8. 1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 749/97 da Comissão (JO L 110 de 26. 4. 1997, p. 24).
+> ([^62^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0069)) JO L 224 de 18. 8. 1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 749/97 da Comissão (JO L 110 de 26. 4. 1997, p. 24).
 
-> ([^63^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0070)) JO L 350 de 14. 12. 1990, p. 71. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
+> ([^63^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0070)) JO L 350 de 14. 12. 1990, p. 71. Directiva com a última redacção que lhe foi dada pela Directiva 97/41/CE (JO L 184 de 12. 7. 1997, p. 33).
 
-> ([^64^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0071)) JO L 66 de 13. 3. 1991, p. 16.
+> ([^64^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0071)) JO L 66 de 13. 3. 1991, p. 16.
 
-> ([^65^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0072)) JO L 229 de 30. 8. 1980, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31. 12. 1991, p. 48).
+> ([^65^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0072)) JO L 229 de 30. 8. 1980, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31. 12. 1991, p. 48).
 
-> ([^66^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0073)) JO L 194 de 25. 7. 1975, p. 34. Directiva com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31. 12. 1991, p. 48).
+> ([^66^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0073)) JO L 194 de 25. 7. 1975, p. 34. Directiva com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31. 12. 1991, p. 48).
 
-> ([^67^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0075)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 (JO L 268 de 18.10.2003, p. 24).
+> ([^67^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0075)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 (JO L 268 de 18.10.2003, p. 24).
 
-> ([^68^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0076)) Ver definição de «geneticamente modificado» na Directiva 2001/18/CE.
+> ([^68^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0076)) Ver definição de «geneticamente modificado» na Directiva 2001/18/CE.
 
-> ([^69^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0077)) JO L 330 de 5.12.1998, p. 32. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^69^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0077)) JO L 330 de 5.12.1998, p. 32. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^70^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0078)) JO L 200 de 30.7.1999, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
+> ([^70^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0078)) JO L 200 de 30.7.1999, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> ([^71^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0079)) JO L 131 de 5.5.1998, p. 11.
+> ([^71^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0079)) JO L 131 de 5.5.1998, p. 11.
 
-> ([^72^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0080)) JO L 262 de 17.10.2000, p. 21.
+> ([^72^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0080)) JO L 262 de 17.10.2000, p. 21.
 
-> ([^73^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0081)) JO L 158 de 30.4.1999, p. 50.
+> ([^73^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0081)) JO L 158 de 30.4.1999, p. 50.
 
-> ([^74^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0082)) JO L 393 de 30.12.1989, p. 18.
+> ([^74^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0082)) JO L 393 de 30.12.1989, p. 18.
 
-> ([^75^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0083)) JO L 327 de 22.12.2000, p. 1. Directiva com a redacção que lhe foi dada pela Decisão n.º 2455/2001/CE.
+> ([^75^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0083)) JO L 327 de 22.12.2000, p. 1. Directiva com a redacção que lhe foi dada pela Decisão n.º 2455/2001/CE.
 
-> ([^76^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#src.E0084)) JO L 194 de 25.7.1975, p. 26. Directiva revogada com efeitos a 22 de Dezembro de 2007 pela Directiva 2000/60/CE (JO L 327 de 22.12.2000, p. 1).
+> ([^76^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#src.E0084)) JO L 194 de 25.7.1975, p. 26. Directiva revogada com efeitos a 22 de Dezembro de 2007 pela Directiva 2000/60/CE (JO L 327 de 22.12.2000, p. 1).

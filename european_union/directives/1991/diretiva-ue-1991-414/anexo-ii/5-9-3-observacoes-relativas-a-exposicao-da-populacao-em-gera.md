@@ -1,3 +1,3 @@
 ### 5.9.3. Observações relativas à exposição da população em geral e, ser for adequado, estudos epidemiológicos
 
-Os estudos epidemiológicos disponíveis são particularmente importantes e devem ser apresentados, desde que sejam acompanhados de informações relativas à intensidade e duração da exposição e tenham sido realizados em conformidade com normas reconhecidas ([^25^](http://publications.europa.eu/resource/cellar/c8108292-5bef-4e40-ba89-ef7e79a386e9.0016.03/DOC_1#E0032)).
+Os estudos epidemiológicos disponíveis são particularmente importantes e devem ser apresentados, desde que sejam acompanhados de informações relativas à intensidade e duração da exposição e tenham sido realizados em conformidade com normas reconhecidas ([^25^](http://publications.europa.eu/resource/cellar/97fb72c4-25ad-42a8-97ff-a49c617b69c5.0016.03/DOC_1#E0032)).
