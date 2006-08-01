@@ -8,4 +8,4 @@ b) As reduções e exclusões nos termos do capítulo II do título IV serão ap
 
 As reduções ou exclusões referidas no primeiro parágrafo serão aplicadas em conformidade com o procedimento previsto no n.º 2 do artigo 71.º-A.
 
-2. Sob reserva do artigo 6.º do Regulamento (CE) n.º 2988/95 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/2a24e574-a2db-4747-95eb-1a62a52dbd61.0010.03/DOC_1#E0035)), as reduções e exclusões previstas no presente regulamento são aplicáveis sem prejuízo de sanções adicionais a título de outras disposições do direito comunitário ou nacional.
+2. Sob reserva do artigo 6.º do Regulamento (CE) n.º 2988/95 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0035)), as reduções e exclusões previstas no presente regulamento são aplicáveis sem prejuízo de sanções adicionais a título de outras disposições do direito comunitário ou nacional.

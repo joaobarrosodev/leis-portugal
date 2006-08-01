@@ -10,9 +10,11 @@ b) 5 % por espécie, para as sementes relativamente às quais são pedidas ajuda
 
 c) 5 % dos agricultores que apresentem pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003;
 
-d) 10 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija, prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003, caso o Estado-Membro recorra à possibilidade que lhe é conferida, nos termos do n.º 3 do artigo 6.º do presente regulamento, de não introduzir no SIG um nível adicional de informação.
+d) 5 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003;
 
-Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a d) do segundo parágrafo, esses requerentes podem ser considerados no cálculo das taxas de controlo fixadas nessas alíneas.
+e) 5 % dos agricultores que apresentem pedidos a título da ajuda aos produtores de beterraba açucareira e de cana-de-açúcar prevista no capítulo 10-F do título IV do Regulamento (CE) n.º 1782/2003.
+
+Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a e) do segundo parágrafo, esses requerentes podem ser considerados no cálculo das taxas de controlo fixadas nessas alíneas.
 
 2. Anualmente, os controlos *in loco* incidirão, além disso, pelo menos:
 
@@ -28,7 +30,9 @@ e) Sobre 5 % dos agricultores cujas parcelas agrícolas sejam declaradas por um 
 
 f) No que respeita aos pedidos de ajuda a título do pagamento específico para o algodão em conformidade com o capítulo 10A do título IV do Regulamento (CE) n.º 1782/2003, em 20 % das organizações interprofissionais aprovadas em conformidade com o artigo 110.ºD do mesmo regulamento, das quais os agricultores se tenham declarado membros nos seus pedidos únicos;
 
-g) No que respeita aos pedidos a título da ajuda ao tabaco em conformidade com o capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, em 5 % das empresas de primeira transformação, no tocante ao controlo no estádio da primeira transformação e acondicionamento.
+g) No que respeita aos pedidos a título da ajuda ao tabaco em conformidade com o capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003, em 5 % das empresas de primeira transformação, no tocante ao controlo no estádio da primeira transformação e acondicionamento;
+
+h) No que respeita aos pedidos da ajuda aos produtores de beterraba açucareira e de cana-de-açúcar prevista no capítulo 10-F do título IV do Regulamento (CE) n.º 1782/2003, no que se refere aos controlos nos fabricantes de açúcar relativos à quantidade de açúcar de quota obtida a partir de beterraba açucareira ou de cana-de-açúcar entregue em conformidade com o artigo 110.º-R do mesmo regulamento, em pelo menos 5 % dos requerentes que efectuam entregas ao fabricante em causa.
 
 3. Se os controlos *in loco* revelarem a existência de irregularidades significativas no contexto de um dado regime de ajudas ou numa região ou parte de região, as autoridades competentes aumentarão em conformidade o número de controlos *in loco* durante o ano em curso e a percentagem de agricultores a controlar *in loco* no ano seguinte.
 

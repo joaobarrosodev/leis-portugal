@@ -6,12 +6,12 @@
 
 3. Sempre que se verifique, relativamente aos pedidos de prémio complementar, que menos de 50 % da superfície da exploração utilizada para a agricultura se situa nas zonas referidas no n.º 1 do artigo 114.º do Regulamento (CE) n.º 1782/2003, não será efectuado qualquer pagamento do prémio complementar e o prémio por ovelha ou por cabra será reduzido de um montante equivalente a 50 % do prémio complementar.
 
-4. Caso se determine que menos de 50 % da superfície da exploração utilizada para a agricultura se situa nas zonas enumeradas no anexo I do Regulamento (CE) n.º 2550/2001, o prémio por cabra não será pago.
+4. Caso se determine que menos de 50 % da superfície da exploração utilizada para a agricultura se situa nas zonas enumeradas no anexo X do Regulamento (CE) n.º 1973/2004, o prémio por cabra não será pago.
 
 5. Sempre que se verifique que um produtor que pratique a transumância e apresente um pedido de prémio complementar não apascentou 90 % dos seus animais durante pelo menos 90 dias numa zona referida no n.º 2, alínea b), do artigo 114.º do Regulamento (CE) n.º 1782/2003, não será efectuado qualquer pagamento do prémio complementar e o prémio por ovelha ou por cabra será reduzido de um montante equivalente a 50 % do prémio complementar.
 
 6. Sempre que se verifique que a irregularidade referida nos n.ºs 2, 3, 4 ou 5 resulta de um incumprimento deliberado, será recusada a totalidade do montante da ajuda referida nesses números.
 
-Nesse caso, o agricultor será excluído uma vez mais da ajuda, relativamente a um montante igual. Esse montante será deduzido dos pagamentos das ajudas a título do regime de ajudas «ovinos/caprinos» a que o agricultor tenha direito no contexto dos pedidos que apresentar nos três anos civis seguintes ao ano civil em que a diferença seja detectada.
+Nesse caso, o agricultor será excluído uma vez mais da ajuda, relativamente a um montante igual. [**►M7**](http://publications.europa.eu/resource/celex/32006R0659) Esse montante será deduzido dos pagamentos das ajudas ao abrigo de qualquer dos regimes de ajudas referidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003 a que o agricultor tenha direito no contexto dos pedidos que apresentar nos três anos civis seguintes ao ano civil em que a diferença seja detectada.**◄**
 
 7. Relativamente aos agricultores que detêm ovelhas e cabras com direito ao mesmo nível de prémio, se um controlo *in loco* revelar uma diferença na composição do efectivo em termos de número de animais de cada espécie, os animais devem ser considerados do mesmo grupo.

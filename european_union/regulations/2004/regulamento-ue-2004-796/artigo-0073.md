@@ -2,7 +2,7 @@
 
 1. Em caso de pagamento indevido, incumbe ao agricultor reembolsar o montante em questão acrescido de juros calculados de acordo com o n.º 3.
 
-2. Os Estados-Membros podem decidir que a recuperação de um pagamento indevido seja efectuada por meio da dedução do montante correspondente de quaisquer adiantamentos ou pagamentos a título dos regimes de ajudas referidos nos títulos III e IV do Regulamento (CEE) n.º 1782/2003 efectuados ao agricultor depois da data da decisão de recuperação. Todavia, o agricultor pode efectuar o reembolso sem esperar essa dedução.
+2. [**►M7**](http://publications.europa.eu/resource/celex/32006R0659) Os Estados-Membros podem decidir que a recuperação de um pagamento indevido seja efectuada por meio da dedução do montante correspondente de quaisquer adiantamentos ou pagamentos a título dos regimes de ajudas referidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003 efectuados ao agricultor depois da data da decisão de recuperação.**◄** Todavia, o agricultor pode efectuar o reembolso sem esperar essa dedução.
 
 3. Os juros serão calculados relativamente ao período decorrido entre a notificação ao agricultor da obrigação de reembolso e o reembolso ou dedução.
 

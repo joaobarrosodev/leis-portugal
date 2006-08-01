@@ -12,7 +12,7 @@ d) Se for o caso, o compromisso do agricultor de manter os animais referidos na 
 
 e) Se for o caso, o limite individual ou limite máximo relativo aos animais em questão;
 
-f) Se for o caso, a quantidade de referência individual de leite atribuída ao agricultor em 31 de Março ou, se o Estado-Membro decidir recorrer à derrogação prevista no artigo 44.ºA do Regulamento (CE) n.º 2342/1999, em 1 de Abril do ano civil em causa; caso essa quantidade não seja conhecida na data de apresentação do pedido, será comunicada à autoridade competente na primeira oportunidade;
+f) Se for o caso, a quantidade de referência individual de leite atribuída ao agricultor em 31 de Março ou, se o Estado-Membro decidir recorrer à derrogação prevista no artigo 130.º do Regulamento (CE) n.º 1973/2004, em 1 de Abril do ano civil em causa; caso essa quantidade não seja conhecida na data de apresentação do pedido, será comunicada à autoridade competente na primeira oportunidade;
 
 g) Uma declaração do produtor em que reconheça ter conhecimento das condições relativas à ajuda em causa.
 

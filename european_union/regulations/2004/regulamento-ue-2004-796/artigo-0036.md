@@ -6,6 +6,6 @@ a) Quer em, pelo menos, 30 % de todos os matadouros, seleccionados com base numa
 
 b) Quer em, pelo menos, 20 % dos matadouros aprovados anteriormente de acordo com critérios especiais de fiabilidade a determinar pelos Estados-Membros, seleccionados com base numa análise de risco; neste caso, os controlos incidirão numa amostra de 2 % do número total de bovinos abatidos no matadouro em causa nos 12 meses anteriores ao controlo *in loco*.
 
-Estes controlos *in loco* nos matadouros incluirão uma análise *a posteriori* de documentos, uma comparação com as inscrições na base de dados informatizada referente aos bovinos e controlos de relações de certificados de abate, ou das informações que os substituam, enviadas para outros Estados-Membros em conformidade com o n.º 3 do artigo 35.º do Regulamento (CE) n.º 2342/1999.
+Estes controlos *in loco* nos matadouros incluirão uma análise *a posteriori* de documentos, uma comparação com as inscrições na base de dados informatizada referente aos bovinos e controlos de relações de certificados de abate, ou das informações que os substituam, enviadas para outros Estados-Membros em conformidade com o n.º 3 do artigo 121.º do Regulamento (CE) n.º 1973/2004.
 
 2. Os controlos *in loco* efectuados nos matadouros incluirão controlos físicos, realizados com base numa amostra, dos métodos de abate aplicados no dia do controlo *in loco*. Se necessário, verificar-se-á se as carcaças apresentadas para pesagem são elegíveis para as ajudas.

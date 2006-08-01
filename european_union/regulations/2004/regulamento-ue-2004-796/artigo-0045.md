@@ -4,7 +4,7 @@
 
 2. No que diz respeito aos requisitos ou normas por que é responsável, a autoridade de controlo competente seleccionará os agricultores a controlar em conformidade com o artigo 44.º de entre os agricultores já seleccionados nos termos dos artigos 26.º e 27.º e aos quais se aplicam os requisitos ou normas relevantes.
 
-3. Em derrogação do n.º 2, a autoridade de controlo competente pode, no que diz respeito aos requisitos ou normas por que é responsável, seleccionar uma amostra de controlo de 1 % de todos os agricultores que apresentem pedidos de ajudas a título dos regimes de apoio estabelecidos nos títulos III e IV do Regulamento (CE) n.º 1782/2003 e que têm a obrigação de respeitar, pelo menos, um dos requisitos ou normas.
+3. [**►M7**](http://publications.europa.eu/resource/celex/32006R0659) Em derrogação do n.º 2, a autoridade de controlo competente pode, no que diz respeito aos requisitos ou normas por que é responsável, seleccionar uma amostra de controlo de 1 % de todos os agricultores que apresentem pedidos de ajudas a título dos regimes de apoio estabelecidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003 e que têm a obrigação de respeitar, pelo menos, um dos requisitos ou normas.**◄**
 
 Nesse caso:
 

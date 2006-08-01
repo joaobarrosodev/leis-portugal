@@ -9,3 +9,5 @@ Se o atraso for superior a 25 dias, o pedido não é admissível e não serão a
 Nessa eventualidade, e sem prejuízo dos casos de força maior e das circunstâncias excepcionais referidos no n.º 3, primeiro parágrafo, do artigo 34.º do Regulamento (CE) n.º 1782/2003, a apresentação de uma candidatura ao regime de pagamento único em conformidade com aquele artigo depois de terminado o prazo correspondente implicará uma redução de 3 %, por dia útil, dos montantes a pagar no primeiro ano de aplicação do regime de pagamento único, no que respeita aos direitos de pagamento a atribuir ao agricultor.
 
 Se o atraso for superior a 25 dias, o pedido não é admissível e não serão atribuídos, ao agricultor, quaisquer direitos de pagamento.
+
+3. No primeiro ano da inclusão de novos sectores no regime de pagamento único, os n.^os^ 1 e 2 são igualmente aplicáveis a pedidos de agricultores no que respeita à sua participação nesses sectores.

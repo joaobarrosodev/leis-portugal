@@ -2,7 +2,7 @@
 
 1. No caso dos pedidos de ajuda a título dos regimes de ajuda «superfícies», com excepção das ajudas à batata para fécula, às sementes e ao tabaco, previstas, respectivamente, nos capítulos 6, 9 e 10C do título IV do Regulamento (CE) n.º 1782/2003, se se verificar que a superfície declarada num pedido de ajuda é superior à superfície determinada para o grupo de culturas em causa, será utilizada no cálculo da ajuda a superfície declarada.
 
-2. Sem prejuízo de quaisquer reduções ou exclusões a aplicar na sequência da determinação efectiva da superfície em conformidade com os artigos 51.º e 53.º, no que diz respeito a um pedido de ajudas a título do regime de pagamento único, se se verificar uma diferença entre os direitos aos pagamentos declarados e a superfície declarada, o cálculo do pagamento basear-se-á no valor mais baixo.
+2. No que diz respeito a um pedido de ajuda a título do regime de pagamento único, se se verificar uma diferença entre os direitos ao pagamento declarados e a superfície declarada, o cálculo do pagamento basear-se-á no valor mais baixo.
 
 3. Sem prejuízo das reduções e exclusões em conformidade com os artigos 51.º e 53.º, no caso dos pedidos de ajuda a título dos regimes de ajuda «superfícies», com excepção das ajudas à batata para fécula, às sementes e ao tabaco, previstas, respectivamente, nos capítulos 6, 9 e 10C do título IV do Regulamento (CE) n.º 1782/2003, se se verificar que a superfície declarada num pedido único é superior à superfície determinada para o grupo de culturas em causa, a ajuda será calculada com base na superfície determinada para esse grupo de culturas.
 

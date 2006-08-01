@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-01 | REGULAMENTO (CE) N. o 239/2005 |
 | 2005-03-25 | REGULAMENTO (CE) N. o 436/2005 |
 | 2006-01-06 | REGULAMENTO (CE) N. o 1954/2005 e mais 1 ato |
+| 2006-08-01 | REGULAMENTO (CE) N. o 263/2006 e mais 2 atos |

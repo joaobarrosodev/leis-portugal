@@ -4,6 +4,8 @@ As amostras de controlo para os controlos *in loco* em conformidade com o presen
 
 Para garantir esse elemento de representatividade, os Estados-Membros seleccionarão aleatoriamente entre 20 % e 25 % do número mínimo de agricultores a submeter a controlos *in loco*, conforme previsto nos n.ºs 1 e 2 do artigo 26.º.
 
+No entanto, se o número de agricultores a submeter a controlos *in loco* exceder o número mínimo de agricultores a submeter a controlos *in loco* previsto nos n.^os^ 1 e 2 do artigo 26.º, a percentagem de agricultores seleccionados aleatoriamente na amostra adicional não excederá 25 %.
+
 2. A análise de risco terá em conta:
 
 a) Os montantes das ajudas;

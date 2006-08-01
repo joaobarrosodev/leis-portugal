@@ -4,7 +4,7 @@
 
 Além disso, se um Estado-Membro fizer uso da possibilidade prevista no artigo 68.ºA do Regulamento (CE) n.º 1782/2003 para efectuar pagamentos aos agrupamentos de produtores reconhecidos a que se refere o segundo parágrafo do mesmo artigo, o agricultor declarará igualmente as parcelas agrícolas que utilizar no cultivo de lúpulo, numa rubrica separada do formulário de pedido único. Nesse caso, o agricultor indicará ainda no formulário de pedido único o agrupamento de produtores de que for membro.
 
-As utilizações de superfícies que não sejam abrangidas pelos regimes de ajudas previstos nos títulos III e IV do Regulamento (CE) n.º 1782/2003, nem estejam indicadas no anexo V do mesmo regulamento, serão declaradas numa ou mais rubricas «Outras utilizações».
+As utilizações de superfícies que não sejam abrangidas pelos regimes de ajudas previstos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003, nem estejam indicadas no anexo V do mesmo regulamento, serão declaradas numa ou mais rubricas «Outras utilizações».
 
 Os Estados-Membros podem determinar que o primeiro e segundo parágrafos não sejam aplicáveis sempre que as autoridades competentes disponham das informações em causa no quadro de outros sistemas de gestão e de controlo que garantam a compatibilidade com o sistema integrado, em conformidade com o artigo 26.º do Regulamento (CE) n.º 1782/2003.
 
@@ -12,7 +12,9 @@ Os Estados-Membros podem determinar que o primeiro e segundo parágrafos não se
 
 2. Em relação ao primeiro ano de aplicação do regime de pagamento único, os Estados-Membros podem derrogar do disposto nos artigos 12.º e 13.º caso os direitos ao pagamento ainda não estejam definitivamente estabelecidos na última data fixada para a apresentação do pedido único.
 
-A derrogação prevista no primeiro parágrafo também se aplica ao primeiro ano no caso dos novos sectores incluídos no regime de pagamento único, se os direitos ao pagamento ainda não estiverem definitivamente estabelecidos no tocante aos agricultores abrangidos por essa inclusão.
+Nas mesmas condições, os Estados-Membros podem, igualmente, autorizar alterações no que respeita à utilização ou ao regime de ajuda, relativamente a parcelas agrícolas já declaradas no pedido único.
+
+As derrogações previstas no primeiro e no segundo parágrafos também se aplicam ao primeiro ano no caso dos novos sectores incluídos no regime de pagamento único, se os direitos ao pagamento ainda não estiverem definitivamente estabelecidos no tocante aos agricultores abrangidos por essa inclusão.
 
 3. Os Estados-Membros podem decidir que todos os pedidos de ajudas no âmbito do título IV do Regulamento (CE) n.º 1782/2003 sejam abrangidas pelo pedido único. Nesse caso, os capítulos II e III do presente título serão aplicáveis, *mutatis mutandis*, no respeitante aos requisitos específicos a que estão subordinados os pedidos de ajudas a título desses regimes.
 

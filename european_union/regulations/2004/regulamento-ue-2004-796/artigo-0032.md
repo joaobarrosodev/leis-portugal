@@ -20,13 +20,13 @@ f) As verificações efectuadas aquando dos controlos realizados nos anos anteri
 
 3. Os controlos *in loco* por teledetecção abrangerão:
 
-a) Todos os pedidos de ajudas em relação aos quais, pelo menos, 80 % da superfície que é objecto de pedidos de ajudas no âmbito dos regimes estabelecidos nos títulos III e IV do Regulamento (CE) n.º 1782/2003 se situe na respectiva zona, ou
+a) Todos os pedidos de ajudas em relação aos quais, pelo menos, 80 % da superfície que é objecto de pedidos de ajudas no âmbito dos regimes estabelecidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003 se situe na respectiva zona, ou
 
 b) Pedidos de ajudas a seleccionar pela autoridade competente nos termos do n.º 2 do artigo 27.º do presente regulamento.
 
 Os pedidos seleccionados aleatoriamente em conformidade com o n.º 1, segundo parágrafo, do artigo 27.º, podem ser controlados por teledetecção.
 
-4. Em relação aos agricultores seleccionados para um controlo *in loco* nos termos do n.º 3, devem ser objecto desse controlo por teledetecção 80 %, no mínimo, das superfícies relativamente às quais esses agricultores solicitem uma ajuda no âmbito dos regimes de ajudas estabelecidos nos títulos III e IV do Regulamento (CEE) n.º 1782/2003.
+4. Em relação aos agricultores seleccionados para um controlo *in loco* nos termos do n.º 3, devem ser objecto desse controlo por teledetecção 80 %, no mínimo, das superfícies relativamente às quais esses agricultores solicitem uma ajuda no âmbito dos regimes de ajudas estabelecidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003.
 
 5. Os Estados-Membros que recorram à possibilidade de efectuar controlos *in loco* por teledetecção devem:
 

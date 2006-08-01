@@ -14,13 +14,15 @@ e) Através da base de dados informatizada referente aos bovinos, para verificar
 
 f) Quando devam ser apresentados documentos comprovativos, contratos ou declarações de multiplicação, e se for caso disso, das parcelas agrícolas declaradas no pedido único, por um lado, e dos documentos comprovativos, contratos ou declarações de multiplicação, por outro lado, a fim de verificar a elegibilidade da superfície em causa a título da ajuda;
 
-g) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância das condições previstas pelas directivas indicadas no n.º 1 do artigo 1.º do Regulamento (CEE) n.º 1674/72 do Conselho, de 2 de Agosto de 1972, que fixa as regras gerais da concessão e do financiamento da ajuda no sector das sementes ([^25^](http://publications.europa.eu/resource/cellar/2a24e574-a2db-4747-95eb-1a62a52dbd61.0010.03/DOC_1#E0018));
+g) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância das condições previstas pelas directivas indicadas no n.º 1 do artigo 1.º do Regulamento (CEE) n.º 1674/72 do Conselho, de 2 de Agosto de 1972, que fixa as regras gerais da concessão e do financiamento da ajuda no sector das sementes ([^23^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0018));
 
 h) Das parcelas agrícolas declaradas pelos agrupamentos de produtores em conformidade com o artigo 15.ºA e das parcelas correspondentes declaradas pelos membros de cada agrupamento de produtores em conformidade com o n.º 1, segundo parágrafo, do artigo 14.º, bem como das parcelas de referência do sistema de identificação das parcelas agrícolas, para verificar a elegibilidade para a ajuda;
 
 i) Das parcelas agrícolas declaradas no pedido único e das parcelas autorizadas pelo Estado-Membro para a produção de algodão, em conformidade com o artigo 110.ºB do Regulamento (CE) n.º 1782/2003;
 
 j) Da declaração do agricultor no pedido único de ser membro de uma organização interprofissional aprovada, das informações previstas no n.º 10, alínea b), do artigo 13.º e das informações transmitidas pela organização interprofissional aprovada em causa, para verificar a elegibilidade para o acréscimo da ajuda previsto no n.º 2 do artigo 110.ºF do Regulamento (CE) n.º 1782/2003;
+
+k) Entre as informações fornecidas no contrato de entrega referido no artigo 110.º-R do Regulamento (CE) n.º 1782/2003 e as informações sobre as entregas transmitidas pelo fabricante de açúcar.
 
 2. A indicação de irregularidades resultantes de controlos cruzados será seguida dos procedimentos administrativos adequados e, se for caso disso, de controlos *in loco*.
 
