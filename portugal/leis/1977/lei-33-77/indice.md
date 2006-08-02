@@ -25,3 +25,5 @@
 [Artigo 11.º — (Harmonização com as leis especiais vigentes)](artigo-0011.md)
 
 [Artigo 12.º — (Exercício de pesca a embarcações estrangeiras)](artigo-0012.md)
+
+[Assinatura](assinatura.md)
