@@ -2,7 +2,7 @@
 
 1. Os agricultores têm acesso ao regime de pagamento único se:
 
-a) lhes tiver sido concedido um pagamento no período de referência definido no artigo 38.o, a título de pelo menos um dos regimes de apoio referidos no Anexo VI; ou
+a) lhes tiver sido concedido um pagamento no período de referência definido no artigo 38.º, a título de, pelo menos, um dos regimes de apoio referidos no Anexo VI ou, no caso do azeite, nas campanhas de comercialização referidas no segundo parágrafo do n.º 1 do artigo 37.º, ou, no caso da beterraba açucareira, cana-de-açúcar e chicória, se tiverem beneficiado de apoio ao mercado no período representativo referido no ponto K do Anexo VII
 
 b) Tiverem recebido a exploração ou parte desta, por herança ou herança antecipada, de um agricultor que preenchia as condições referidas na alínea a); ou
 
@@ -12,4 +12,4 @@ c) Tiverem recebido um direito a pagamento a título da reserva nacional ou por 
 
 3. Em caso de fusão durante o período de referência ou o mais tardar até 31 de Dezembro do ano anterior ao ano de aplicação do regime de pagamento único, o agricultor que gira a nova exploração tem acesso a este regime nas mesmas condições do que os agricultores que geriam inicialmente as explorações.
 
-Em caso de cisão durante o período de referência ou o mais tardar até 31 de Dezembro do ano anterior ao ano de aplicação do regime de pagamento único, os agricultores que giram as explorações têm acesso, pro rata, a este regime nas mesmas condições do que o agricultor que geria inicialmente a exploração.
+Em caso de cisão durante o período de referência ou o mais tardar até 31 de Dezembro do ano anterior ao ano de aplicação do regime de pagamento único, os agricultores que giram as explorações têm acesso, *pro rata*, a este regime nas mesmas condições do que o agricultor que geria inicialmente a exploração.

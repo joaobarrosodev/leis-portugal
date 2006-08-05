@@ -2,7 +2,7 @@
 
 O pagamento por superfície é fixado por hectare e diferenciado a nível regional.
 
-O pagamento por superfície é concedido relativamente à superfície ocupada com culturas arvenses ou retirada da produção nos termos do artigo 107.º e que não exceda o número total de hectares da superfície ou das superfícies de base regionais fixadas no Anexo VI do Regulamento (CE) n.º 2316/1999 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0037)), tendo em conta a aplicação do Regulamento (CE) n.º 1017/94.
+O pagamento por superfície é concedido relativamente à superfície ocupada com culturas arvenses ou retirada da produção nos termos do artigo 107.º e que não exceda o número total de hectares da superfície ou das superfícies de base regionais fixadas no Anexo VI do Regulamento (CE) n.º 2316/1999 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0037)), tendo em conta a aplicação do Regulamento (CE) n.º 1017/94.
 
 No entanto, a ou as superfícies regionais de base nos novos Estados-Membros são fixadas pela Comissão nos termos do n.º 2 do artigo 144.º, dentro dos limites das superfícies de base nacionais enumeradas no anexo IX B.
 

@@ -14,4 +14,6 @@ Não receberão direitos por retirada de terras os agricultores que declarem um 
 
 3. Em derrogação do n.º 4 do artigo 43.º e do n.º 3 do artigo 49.º, os Estados-Membros podem também decidir, até 1 de Agosto de 2004, o mais tardar[**►C1**](http://publications.europa.eu/resource/celex/32003R1782R%2801%29), e no respeito dos princípios gerais do direito comunitário,**◄** que os direitos estabelecidos nos termos da presente secção sejam alterados progressivamente, por etapas pré-definidas e de acordo com critérios objectivos.
 
+Todavia, relativamente à inclusão da componente de pagamentos da beterraba açucareira, cana-de-açúcar e chicória no regime de pagamento único, os Estados-Membros podem decidir até 30 de Abril de 2006, aplicar a derrogação prevista no primeiro parágrafo.
+
 4. Salvo disposição em contrário da presente Secção, são aplicáveis as restantes disposições do presente Título.

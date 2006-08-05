@@ -33,7 +33,7 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 | Países Baixos | 930 |
 | Áustria | 206 |
 | Polónia | 335,88 |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/119eb35e-b37f-42a1-85ff-e847f962b98e.0016.03/DOC_1#E0038) | 2 690 |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0038) | 2 690 |
 | Eslovénia | 84,909 |
 | Eslováquia | 305,756 |
 | Finlândia | 80 |
