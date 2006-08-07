@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1990-06-05 | Decreto-Lei n.º 172-A/90 |
 | 2003-07-24 | Decreto-Lei n.º 160/2003 |
 | 2005-08-08 | Decreto-Lei n.º 124/2005 |
+| 2006-08-07 | Decreto-Lei n.º 150/2006 |

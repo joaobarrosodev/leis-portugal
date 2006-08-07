@@ -80,6 +80,8 @@
 
 [Artigo 34.º — Apreciação dos pedidos](artigo-0034.md)
 
+[Artigo 34.º-A — Isenção de garantia](artigo-0034-a.md)
+
 [Artigo 35.º — Local dos pagamentos](artigo-0035.md)
 
 [Artigo 36.º — Liquidação das prestações](artigo-0036.md)
