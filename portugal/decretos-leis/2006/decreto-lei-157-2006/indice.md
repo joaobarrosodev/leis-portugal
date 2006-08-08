@@ -1,0 +1,121 @@
+# Decreto-Lei n.º 157/2006
+
+[Diploma](preambulo.md)
+
+#### Secção I — Disposições comuns
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Regra geral](artigo-0002.md)
+
+[Artigo 3.º — Obras coercivas](artigo-0003.md)
+
+#### Secção II — Regime geral
+
+##### Subsecção I — Iniciativa do senhorio
+
+[Artigo 4.º — Remodelação ou restauro profundos](artigo-0004.md)
+
+[Artigo 5.º — Denúncia ou suspensão para remodelação ou restauro](artigo-0005.md)
+
+[Artigo 6.º — Denúncia para remodelação ou restauro](artigo-0006.md)
+
+[Artigo 7.º — Denúncia para demolição](artigo-0007.md)
+
+##### Subsecção II — Iniciativa do município
+
+[Artigo 12.º — Âmbito](artigo-0012.md)
+
+[Artigo 13.º — Poderes do município](artigo-0013.md)
+
+[Artigo 14.º — Orçamento](artigo-0014.md)
+
+[Artigo 15.º — Realojamento ou indemnização](artigo-0015.md)
+
+[Artigo 16.º — Comunicação ao arrendatário](artigo-0016.md)
+
+[Artigo 17.º — Reocupação pelo arrendatário](artigo-0017.md)
+
+[Artigo 18.º — Compensação](artigo-0018.md)
+
+[Artigo 19.º — Depósito das rendas](artigo-0019.md)
+
+[Artigo 20.º — Arrendamento pelo município](artigo-0020.md)
+
+[Artigo 21.º — Arrolamento de bens](artigo-0021.md)
+
+[Artigo 22.º — Obras por iniciativa de outras entidades](artigo-0022.md)
+
+#### Secção III — Regime especial transitório
+
+##### Subsecção I — Disposições gerais
+
+[Artigo 23.º — Âmbito de aplicação](artigo-0023.md)
+
+##### Subsecção II — Iniciativa do senhorio
+
+[Artigo 24.º — Denúncia para demolição](artigo-0024.md)
+
+[Artigo 25.º — Denúncia no arrendamento para habitação](artigo-0025.md)
+
+[Artigo 26.º — Denúncia no arrendamento para fim não habitacional](artigo-0026.md)
+
+[Artigo 27.º — Actualização da renda](artigo-0027.md)
+
+##### Subsecção III — Iniciativa do município
+
+[Artigo 28.º — Actualização da renda](artigo-0028.md)
+
+##### Subsecção IV — Iniciativa do arrendatário
+
+##### Divisão I — Âmbito de aplicação
+
+[Artigo 29.º — Responsabilidade pelas obras ou pelos danos](artigo-0029.md)
+
+##### Divisão II — Manutenção do arrendamento
+
+[Artigo 30.º — Actuação do arrendatário](artigo-0030.md)
+
+[Artigo 31.º — Legitimidade](artigo-0031.md)
+
+[Artigo 32.º — Procedimento](artigo-0032.md)
+
+[Artigo 33.º — Compensação e valor das obras](artigo-0033.md)
+
+[Artigo 34.º — Compensação e valor da renda](artigo-0034.md)
+
+##### Divisão III — Aquisição do locado pelo arrendatário
+
+[Artigo 35.º — Legitimidade](artigo-0035.md)
+
+[Artigo 36.º — Acção de aquisição](artigo-0036.md)
+
+[Artigo 37.º — Legitimidade passiva](artigo-0037.md)
+
+[Artigo 38.º — Valor da aquisição](artigo-0038.md)
+
+[Artigo 39.º — Obrigação de reabilitação e manutenção](artigo-0039.md)
+
+[Artigo 40.º — Reversão](artigo-0040.md)
+
+[Artigo 41.º — Registo predial](artigo-0041.md)
+
+[Artigo 42.º — Prédios constituídos em propriedade horizontal](artigo-0042.md)
+
+[Artigo 43.º — Prédios não constituídos em propriedade horizontal](artigo-0043.md)
+
+[Artigo 44.º — Aquisição de outras fracções](artigo-0044.md)
+
+[Artigo 45.º — Actualização da renda](artigo-0045.md)
+
+[Artigo 46.º — Direito de preferência](artigo-0046.md)
+
+#### Secção IV — Disposições finais e transitórias
+
+[Artigo 47.º — Comunicações](artigo-0047.md)
+
+[Artigo 48.º — Alteração ao Decreto-Lei n.º 555/99, de 16 de Dezembro](artigo-0048.md)
+
+[Artigo 49.º — Norma revogatória](artigo-0049.md)
+
+[Artigo 50.º — Entrada em vigor](artigo-0050.md)
