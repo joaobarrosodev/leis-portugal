@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-01-15 | Aviso do Banco de Portugal n.º 6/2003 |
 | 2005-06-24 | Aviso do Banco de Portugal n.º 9/2005 |
+| 2006-08-08 | Aviso do Banco de Portugal n.º 4/2006 |
