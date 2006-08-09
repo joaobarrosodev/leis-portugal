@@ -1,0 +1,3 @@
+###### Artigo 21.º — Disposições gerais relativas aos documentos de residência
+
+A posse do certificado de registo a que se refere o artigo 14.º, do certificado de residência permanente, de um certificado que ateste que foi pedido um cartão de residência de familiar, de um cartão de residência ou de um cartão de residência permanente não é, em caso algum, uma condição prévia para o exercício de um direito ou o cumprimento de uma formalidade administrativa, podendo a qualidade de beneficiário dos direitos de residente ao abrigo do regime comunitário ser atestada por qualquer outro meio de prova.
