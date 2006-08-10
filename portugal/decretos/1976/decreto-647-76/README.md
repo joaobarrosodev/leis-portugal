@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-07-31 | Decreto n.º 647/76 |
+| 2006-08-10 | Lei n.º 30/2006 |

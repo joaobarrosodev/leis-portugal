@@ -1,3 +1,5 @@
 ###### Artigo 8.º
 
-As infracções ao disposto no presente regulamento são puníveis com multa até 100000$00, e nunca inferior a 20000$00, no caso de reincidência, se não lhes couber pena mais grave pela lei geral.
+A infracção ao disposto no presente diploma constitui contra-ordenação sancionada com coima de (euro) 200 a (euro) 1000, se sanção mais grave não for aplicável por força de outra disposição legal.
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 30/2006 - Diário da República n.º 132/2006, Série I de 2006-07-11](https://diariodarepublica.pt/dr/detalhe/lei/30-2006-537249), em vigor a partir de 2006-08-10
