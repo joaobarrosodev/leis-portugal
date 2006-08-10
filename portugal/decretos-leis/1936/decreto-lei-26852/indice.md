@@ -136,6 +136,8 @@
 
 [Artigo 58.º](regulamento-de-licencas-para-instalacoes-electricas/artigo-0058.md)
 
+[Artigo 58.º-A](regulamento-de-licencas-para-instalacoes-electricas/artigo-0058-a.md)
+
 ### Capítulo VI — Penalidades
 
 [Artigo 59.º](regulamento-de-licencas-para-instalacoes-electricas/artigo-0059.md)
