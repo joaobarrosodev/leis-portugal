@@ -2,6 +2,12 @@
 
 [Diploma](preambulo.md)
 
+[Artigo único](artigo-unico.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo I — MODELO DE REGULAMENTO DOS CEMITÉRIOS MUNICIPAIS
+
 ### Capítulo I — Da organização e funcionamento dos serviços
 
 [Artigo 1.º](anexo-i/artigo-0001.md)
@@ -161,6 +167,10 @@
 [Artigo 64.º](anexo-i/artigo-0064.md)
 
 [Artigo 65.º](anexo-i/artigo-0065.md)
+
+[Assinatura](anexo-i/assinatura.md)
+
+## Anexo II — MODELO DE REGULAMENTO DOS CEMITÉRIOS PAROQUIAIS
 
 ### Capítulo I — Da organização e funcionamento dos serviços
 
@@ -323,3 +333,5 @@
 [Artigo 65.º](anexo-ii/artigo-0065.md)
 
 [Artigo 66.º](anexo-ii/artigo-0066.md)
+
+[Assinatura](anexo-ii/assinatura.md)
