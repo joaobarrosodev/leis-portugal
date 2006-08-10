@@ -8,7 +8,9 @@
 
 ### Capítulo II — Alteração a regimes jurídicos que tipificam contravenções e transgressões
 
-#### Secção I — Concursos de apostas mútuas concedidos à Santa Casa da Misericórdia de Lisboa
+#### Secção I — Lotarias e concursos de apostas mútuas concedidos à Santa Casa da Misericórdia de Lisboa
+
+> Alterado pelo/a [Declaração de Rectificação n.º 47/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2006-538646), em vigor a partir de 2006-08-10
 
 [Artigo 2.º — Contra-ordenações](artigo-0002.md)
 
@@ -117,3 +119,5 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)

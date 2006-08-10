@@ -6,6 +6,8 @@ a) Perda de bens, incluindo equipamentos técnicos, meios de transporte, título
 
 b) Encerramento do estabelecimento onde a actividade se realize e cujo funcionamento esteja sujeito a autorização ou licença de autoridade administrativa;
 
-c) Interdição do exercício de qualquer actividade relativa aos concursos de apostas mútuas concedidos em regime de exclusivo à Santa Casa da Misericórdia de Lisboa.
+c) Interdição do exercício de qualquer actividade relativa às lotarias e concursos de apostas mútuas concedidos em regime de exclusivo à Santa Casa da Misericórdia de Lisboa.
 
 2 - Caso algum título de jogo apreendido tenha direito a prémio, o mesmo é recebido e integra o valor dos bens apreendidos.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 47/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2006-538646), em vigor a partir de 2006-08-10
