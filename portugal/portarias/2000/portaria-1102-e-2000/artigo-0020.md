@@ -2,4 +2,6 @@
 
 1 - As embarcações licenciadas para o exercício da pesca com ganchorra não podem operar simultaneamente com mais de duas daquelas artes.
 
-2 - Sem prejuízo do disposto no número anterior, o número máximo de bocas de ganchorra permitidas a bordo é de três, não podendo ser mantidas a bordo mais de quatro sacos ou grelhas de retenção, de dois dos tipos referidos no n.º 5 e alínea f) do n.º 6 do artigo 17.º
+2 - (revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12

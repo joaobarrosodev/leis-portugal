@@ -2,6 +2,8 @@
 
 (ver tabela no documento original)
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12
+
 > Alterado pelo/a [Portaria n.º 1423-B/2003 - Diário da República n.º 301/2003, 3º Suplemento, Série I-B de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1423-b-2003-302512), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Anexo do/a [Portaria n.º 419-B/2001 - Diário da República n.º 91/2001, 1º Suplemento, Série I-B de 2001-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2001-468398), em vigor a partir de 2001-04-23

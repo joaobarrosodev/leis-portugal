@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Características da ganchorra rebocada por embarcação
 
-1 - A largura máxima da boca da ganchorra não pode exceder 1,5 m quando utilizada na Zona Ocidental Norte e 1 m quando utilizada na Zona Ocidental Sul e na Zona Sul.
+1 - A largura máxima da boca da ganchorra não pode exceder 2 m quando utilizada na Zona Ocidental Norte e 1 m quando utilizada na Zona Ocidental Sul e na Zona Sul.
 
 2 - O pente de dentes da ganchorra deverá obedecer aos seguintes requisitos:
 
@@ -9,6 +9,8 @@ a) O comprimento máximo dos dentes não pode exceder 200 mm, quando se destine 
 b) O comprimento máximo dos dentes não pode exceder 550 mm quando se destine à pesca de longueirão e navalha;
 
 c) O intervalo entre os dentes não pode ser inferior a 15 mm.
+
+d) A largura máxima não pode exceder 1,5 m quando utilizada na Zona Ocidental Norte e 1 m quando utilizada na Zona Ocidental Sul e na Zona Sul.
 
 3 - É proibido dotar a ganchorra de qualquer dispositivo em forma de lâmina, nomeadamente na parte inferior da armação metálica, ou de patins no caso das ganchorras que utilizem sacos de rede.
 
@@ -29,6 +31,8 @@ d) Número máximo de estruturas elevatórias ou patins - 3 para a parte anterio
 e) Largura máxima das estruturas elevatórias ou patins - 1,5 cm na parte anterior e 10 cm na parte posterior;
 
 f) O espaçamento entre barras é de 27 mm para a captura dirigida à amêijola, de 12 mm para a captura dirigida à amêijoa-branca e pé-de-burrinho, 8 mm para a captura dirigida à conquilha e 9 mm para a captura dirigida à navalha e longueirão, com uma tolerância de (mais ou menos) 0,5 mm, desde que, em média, em cada uma das faces da grelha, não seja ultrapassado o valor aqui fixado para o espaçamento entre barras.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12
 
 > Alterado pelo/a [Portaria n.º 1423-B/2003 - Diário da República n.º 301/2003, 3º Suplemento, Série I-B de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1423-b-2003-302512), em vigor a partir de 2004-01-01
 
