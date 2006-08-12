@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-02-16 | Resolução da Assembleia da República n.º 20/2004 |
 | 2004-12-28 | Resolução da Assembleia da República n.º 82/2004 |
+| 2006-08-12 | Resolução da Assembleia da República n.º 53/2006 |

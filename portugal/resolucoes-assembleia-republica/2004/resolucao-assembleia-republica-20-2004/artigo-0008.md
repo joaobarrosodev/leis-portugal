@@ -21,3 +21,7 @@ a) A Divisão de Apoio ao Plenário (DAPLEN);
 b) A Divisão de Apoio às Comissões (DAC);
 
 c) A Divisão de Redacção e Apoio Audiovisual (DRAA).
+
+3 - É criada, junto da DSATS, para apoio técnico à comissão especializada que detenha competência em matéria orçamental e financeira e sob sua orientação directa, a Unidade Técnica de Apoio Orçamental (UTAO).
+
+> Alterado pelo/a [Resolução da Assembleia da República n.º 53/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/53-2006-538625), em vigor a partir de 2006-08-12

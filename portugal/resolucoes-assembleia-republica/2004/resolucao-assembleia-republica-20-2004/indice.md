@@ -34,6 +34,8 @@
 
 [Artigo 10.º — Divisão de Redacção e Apoio Audiovisual](artigo-0011.md)
 
+[Artigo 10.º-A — Unidade Técnica de Apoio Orçamental](artigo-0012.md)
+
 #### Secção II — Direcção de Serviços de Documentação, Informação e Comunicação
 
 [Artigo 11.º — Competências e estrutura](artigo-0013.md)
