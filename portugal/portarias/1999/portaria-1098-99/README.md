@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-07-21 | Portaria n.º 577/2003 |
 | 2004-09-19 | Portaria n.º 1182/2004 |
 | 2006-01-01 | Decreto-Lei n.º 229/2005 e mais 1 ato |
+| 2006-08-14 | Portaria n.º 778/2006 |
