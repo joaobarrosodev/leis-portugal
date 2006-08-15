@@ -514,6 +514,10 @@
 
 [Artigo 172.º-G — Supervisão complementar de empresas de seguros que sejam filiais de uma sociedade gestora de participações no sector dos seguros, de uma empresa de resseguros ou de uma empresa de seguros de um país terceiro.](artigo-0172-g.md)
 
+[Artigo 172.º-H — Órgãos de administração e de fiscalização das sociedades gestoras de participações no sector dos seguros](artigo-0172-h.md)
+
+[Artigo 172.º-I — Supervisão complementar de empresas de seguros que sejam filiais de uma companhia financeira mista](artigo-0172-i.md)
+
 ### Capítulo VI — Regime fiscal
 
 [Artigo 173.º — Regime fiscal](artigo-0173.md)

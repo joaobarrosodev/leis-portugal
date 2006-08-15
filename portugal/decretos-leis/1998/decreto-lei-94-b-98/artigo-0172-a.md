@@ -14,13 +14,15 @@ e) Filial, a empresa prevista no n.º 4) do artigo 3.º, bem como qualquer empre
 
 f) Participação, seja os direitos no capital de outras empresas, materializados ou não por títulos, que, criando uma ligação duradoura com estas, se destinam a contribuir para a actividade da empresa, seja a titularidade, directa ou indirecta, de 20% ou mais dos direitos de voto ou do capital de uma empresa;
 
-g) Empresa participante, uma empresa mãe nos termos da alínea d) ou uma empresa que detenha uma participação;
+g) 'Empresa participante' uma empresa-mãe, uma empresa que detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-h) Empresa participada, uma empresa que seja ou uma filial nos termos da alínea e) ou qualquer outra empresa na qual se detenha uma participação;
+h) 'Empresa participada' uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-i) Sociedade gestora de participações no sector dos seguros, uma empresa mãe nos termos da alínea d) cuja actividade principal consista na aquisição e detenção de participações em empresas filiais, nos termos da alínea e), quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros;
+i) 'Sociedade gestora de participações no sector dos seguros' uma empresa-mãe cuja actividade principal consista na aquisição e na detenção de participações em empresas filiais quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro;
 
-j) Sociedade gestora de participações mistas de seguros, uma empresa mãe nos termos da alínea d) que não seja uma empresa de seguros, uma empresa de seguros de um país terceiro, uma empresa de resseguros ou uma sociedade gestora de participações no sector dos seguros, sendo pelo menos uma das suas filiais, na acepção da alínea e), uma empresa de seguros.
+j) 'Sociedade gestora de participações mistas de seguros' uma empresa-mãe que não seja uma empresa de seguros, uma empresa de seguros de um país terceiro, uma empresa de resseguros ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro, sendo pelo menos uma das suas filiais uma empresa de seguros.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 

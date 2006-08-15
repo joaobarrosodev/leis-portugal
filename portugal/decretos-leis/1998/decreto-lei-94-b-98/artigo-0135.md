@@ -17,3 +17,7 @@ f) Receber as participações de sinistros e proceder à sua regulação;
 g) Aceitar e propor a resolução do contrato.
 
 2 - Poderão ainda, mediante acordo entre as co-seguradoras, ser atribuídas à líder outras funções para além das referidas no número anterior.
+
+3 - No caso previsto na alínea a) do artigo 138.º, em derrogação do previsto na alínea c) do n.º 1, a apólice pode ser assinada apenas pela co-seguradora líder, em nome de todas as co-seguradoras, mediante acordo escrito entre todas, que deve ser mencionado na apólice.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

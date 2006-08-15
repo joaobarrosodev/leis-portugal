@@ -1,0 +1,5 @@
+###### Artigo 172.º-H — Órgãos de administração e de fiscalização das sociedades gestoras de participações no sector dos seguros
+
+Aos membros dos órgãos de administração e de fiscalização de uma sociedade gestora de participações no sector dos seguros são aplicáveis os requisitos de qualificação e idoneidade previstos no artigo 51.º
+
+> Aditado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

@@ -36,12 +36,38 @@ b) Imobilizado incorpóreo;
 
 c) Menos-valias, não incluídas na reserva de reavaliação, que não tenham carácter excepcional e que resultem da avaliação de elementos do activo;
 
-d) Responsabilidades previsíveis que, nos termos de norma regulamentar, o Instituto de Seguros de Portugal considere que não se encontram, para esse efeito, adequadamente reflectidas nas contas da empresa de seguros.
+d) Participações, na acepção da alínea f) do artigo 172.º-A, detidas pela empresa de seguros:
 
-5 - Para efeitos de determinação da margem de solvência disponível, o Instituto de Seguros de Portugal pode ainda deduzir aos elementos referidos nos n.os 1 a 3 os montantes referentes a subavaliações de elementos do passivo decorrentes de uma aplicação inadequada da regulamentação em vigor.
+i) Em empresas de seguros na acepção das alíneas a) e b) do artigo 172.º-A;
 
-6 - Para as sucursais com sede fora do território da União Europeia, a margem de solvência disponível relativa ao ramo 'Vida' compreende os elementos referidos nas alíneas b) e c) do n.º 1 e no n.º 2, com exclusão das acções preferenciais, e, mediante autorização do Instituto de Seguros de Portugal, os mencionados nas alíneas a) a c) do n.º 3.
+ii) Em empresas de resseguros na acepção da alínea c) do artigo 172.º-A;
 
-7 - Para efeitos da determinação da margem de solvência disponível das sucursais com sede fora do território da União Europeia, devem ser deduzidos aos elementos referidos no número anterior os montantes mencionados nas alíneas b) a d) do n.º 4, aplicando-se igualmente o disposto no n.º 5.
+iii) Em sociedades gestoras de participações no sector dos seguros na acepção da alínea i) do artigo 172.º-A;
+
+iv) Em instituições de crédito, sociedades financeiras e instituições financeiras na acepção, respectivamente, dos artigos 2.º, 5.º e 13.º, n.º 4, do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro;
+
+v) Em empresas de investimento na acepção do n.º 3 do artigo 199.º-A do referido Regime Geral das Instituições de Crédito e Sociedades Financeiras;
+
+e) Os instrumentos referidos no n.º 2 que a empresa de seguros detenha relativamente às entidades definidas na alínea anterior em que detém uma participação;
+
+f) Os empréstimos subordinados e os instrumentos referidos nos n.os 8), 9), 11), 12) e 13) do n.º 3 do aviso do Banco de Portugal n.º 12/92, publicado no Diário da República, 2.ª série, n.º 299, de 29 de Dezembro de 1992, que a empresa de seguros detenha relativamente às entidades definidas na alínea d) em que detém uma participação;
+
+g) Responsabilidades previsíveis que, nos termos de norma regulamentar, o Instituto de Seguros de Portugal considere que não se encontram, para esse efeito, adequadamente reflectidas nas contas da empresa de seguros.
+
+5 - Sempre que haja detenção temporária de acções de uma outra instituição de crédito, empresa de investimento, sociedade financeira, instituição financeira, empresa de seguros ou de resseguros ou sociedade gestora de participações no sector dos seguros para efeitos de uma operação de assistência financeira destinada a sanear e recuperar essa entidade, o Instituto de Seguros de Portugal pode autorizar derrogações às disposições em matéria de dedução a que se referem as alíneas d) a f) do número anterior.
+
+6 - Em alternativa à dedução dos elementos previstos nas alíneas d) a f) do n.º 4, o Instituto de Seguros de Portugal pode autorizar que a empresa de seguros efectue, com as devidas adaptações, o cálculo da adequação de fundos próprios previsto no artigo 11.º do decreto-lei que transpõe a Directiva n.º 2002/87/CE, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+
+7 - A opção prevista no número anterior, assim como a forma de cálculo da adequação de fundos próprios, deve ser aplicada de modo consistente ao longo do tempo.
+
+8 - A dedução dos elementos previstos nas alíneas d) a f) do n.º 4 não tem de ser efectuada sempre que a empresa de seguros esteja sujeita à supervisão complementar ao nível do grupo de seguros ou à supervisão complementar ao nível do conglomerado financeiro.
+
+9 - Para efeitos de determinação da margem de solvência disponível, o Instituto de Seguros de Portugal pode ainda deduzir aos elementos referidos nos n.os 1 a 3 os montantes referentes a subavaliações de elementos do passivo decorrentes de uma aplicação inadequada da regulamentação em vigor.
+
+10 - Para as sucursais com sede fora do território da União Europeia, a margem de solvência disponível relativa ao ramo 'Vida' compreende os elementos referidos nas alíneas b) e c) do n.º 1 e no n.º 2, com exclusão das acções preferenciais, e, mediante autorização do Instituto de Seguros de Portugal, os mencionados nas alíneas a) a c) do n.º 3.
+
+11 - Para efeitos da determinação da margem de solvência disponível das sucursais com sede fora do território da União Europeia, devem ser deduzidos aos elementos referidos no número anterior os montantes mencionados nas alíneas b) a g) do n.º 4 e no n.º 5, aplicando-se igualmente o disposto nos n.os 6 a 9.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

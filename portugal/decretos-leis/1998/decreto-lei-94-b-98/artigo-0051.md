@@ -18,12 +18,14 @@ c) Ter sido condenada, no país ou no estrangeiro, pela prática de infracções
 
 4 - Presume-se existir qualificação adequada através de experiência profissional quando a pessoa em causa tenha previamente exercido, com competência, funções de responsabilidade no domínio financeiro e técnico, devendo a duração dessa experiência, bem como a natureza e grau de responsabilidade das funções antes exercidas, estar em consonância com as características e dimensão da empresa de seguros.
 
-5 - O Instituto de Seguros de Portugal pode fazer uma consulta prévia junto da respectiva autoridade competente para verificar o preenchimento do requisito referido no número anterior e, bem assim, para os efeitos do presente artigo, trocar informações com o Banco de Portugal e a Comissão do Mercado de Valores Mobiliários.
+5 - O Instituto de Seguros de Portugal, para efeitos da verificação dos requisitos previstos no presente artigo, consulta as autoridades de supervisão previstas nos n.os 4 e 5 do artigo 15.º e a Comissão do Mercado de Valores Mobiliários.
 
 6 - A maioria dos membros da administração deve, sem prejuízo do disposto no número seguinte, ser nacional de Portugal ou de um outro Estado membro da União Europeia.
 
 7 - Os membros da administração devem ter conhecimentos bastantes da língua portuguesa.
 
 8 - No caso de serem eleitos ou designados para a administração pessoas colectivas, as pessoas por estas designadas para o exercício da função devem cumprir o disposto no presente artigo.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

@@ -6,4 +6,6 @@ a) De qualquer autorização concedida para a constituição de uma filial de um
 
 b) De qualquer tomada de participação de uma empresa-mãe sujeita à lei nacional de um país terceiro numa empresa de seguros com sede em Portugal e que tenha por efeito transformar esta última numa filial da referida empresa-mãe.
 
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

@@ -8,6 +8,10 @@
 
 4 - No caso de pedido de teor idêntico ao do previsto no número anterior recebido de autoridade congénere de outro Estado-Membro, o Instituto de Seguros de Portugal dar-lhe-á seguimento, quer procedendo ele à verificação solicitada, quer permitindo que a mesma seja efectuada pela requerente ou por revisor ou perito mandatado para o efeito.
 
+5 - Ainda que a verificação seja efectuada pelo Instituto de Seguros de Portugal, a autoridade de supervisão que apresentou o pedido pode, se o desejar, participar na verificação.
+
+> Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
