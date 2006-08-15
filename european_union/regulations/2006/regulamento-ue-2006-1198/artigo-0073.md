@@ -1,0 +1,11 @@
+###### Artigo 73.º — Cooperação com as autoridades de auditoria dos Estados-Membros
+
+1. A fim de utilizar o melhor possível os recursos e evitar duplicações desnecessárias, a Comissão colabora com a autoridade de auditoria do programa operacional de modo a coordenar os respectivos planos e métodos de auditoria e procede imediatamente à troca dos resultados das auditorias efectuadas no que respeita aos sistemas de gestão e controlo.
+
+A Comissão e a autoridade de auditoria reúnem-se regularmente e pelo menos uma vez por ano, salvo acordo em contrário, a fim de analisarem em conjunto o relatório anual de controlo e o parecer apresentados nos termos do artigo 61.º e de trocarem pontos de vista sobre outras questões relacionadas com a melhoria da gestão e controlo do programa operacional.
+
+2. A fim de determinar a sua própria estratégia de auditoria, a Comissão identifica, com base nos resultados das auditorias efectuadas pela Comissão e pelo Estado-Membro, os programas operacionais cuja conformidade com o sistema previsto no n.º 2 do artigo 71.º foi objecto de parecer sem reservas, ou em relação aos quais as reservas foram retiradas na sequência da aplicação de medidas correctivas, e aqueles em que a estratégia de auditoria adoptada pela autoridade de auditoria foi considerada satisfatória e para os quais foram obtidas garantias suficientes do bom funcionamento dos sistemas de gestão e controlo.
+
+3. Relativamente a esses programas operacionais, a Comissão pode concluir que pode basear-se essencialmente no parecer referido na subalínea ii) da alínea e) do n.º 1 do artigo 61.º quanto ao bom funcionamento dos sistemas e que apenas efectuará auditorias no local se existirem dados que indiquem deficiências do sistema que afectem as despesas certificadas à Comissão durante um ano e em relação às quais tenha sido emitido, nos termos da subalínea ii) da alínea e) do n.º 1 do artigo 61.º, um parecer sem reservas respeitantes a essas deficiências.
+
+Sempre que chegue a tal conclusão, a Comissão informa do facto o Estado-Membro em causa. Quando haja dados que indiquem deficiências, pode solicitar ao Estado-Membro a realização de auditorias em conformidade com o n.º 3 do artigo 72.º ou pode efectuar as suas próprias auditorias nos termos do n.º 2 do artigo 72.º

@@ -1,0 +1,3 @@
+###### Artigo 74.º — Autorizações orçamentais
+
+As autorizações orçamentais comunitárias relativas aos programas operacionais (a seguir designadas «autorizações orçamentais») são efectuadas anual e separadamente para os Objectivos da Convergência/não ligados à Convergência durante o período compreendido entre 1 de Janeiro de 2007 e 31 de Dezembro de 2013. A primeira autorização orçamental é efectuada antes da adopção pela Comissão da decisão que aprova o programa operacional. Regra geral, as autorizações subsequentes são efectuadas pela Comissão, até 30 de Abril de cada ano, com base na decisão relativa à participação do FEP referida no artigo 17.º
