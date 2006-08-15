@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-07-26 | Directiva 2006/52/CE do Parlamento Europeu e do Conselho, de 5 de Julho de 2006 |
+| 2006-08-15 | leis-portugal (ato por identificar) |
