@@ -88,6 +88,8 @@
 
 [Artigo 29.º — Caixas económicas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
 
+[Artigo 29.º-B — Intervenção do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
+
 [Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
 
 ### Capítulo III — Administração e fiscalização
@@ -361,6 +363,10 @@
 [Artigo 131.º — Âmbito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0131.md)
 
 [Artigo 132.º — Regras especiais de competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132.md)
+
+[Artigo 132.º-A — Empresas-mães sediadas em países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-a.md)
+
+[Artigo 132.º-B — Operações intragrupo com as companhias mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-b.md)
 
 [Artigo 133.º — Outras regras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0133.md)
 

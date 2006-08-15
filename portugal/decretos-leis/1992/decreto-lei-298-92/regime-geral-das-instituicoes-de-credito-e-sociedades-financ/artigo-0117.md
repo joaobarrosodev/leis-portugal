@@ -6,6 +6,8 @@
 
 3 - Exceptuam-se da aplicação do número anterior as sociedades gestoras de participações sociais sujeitas à supervisão do Instituto de Seguros de Portugal.
 
-4 - O disposto no artigo 43.º-A é aplicável às sociedades gestoras de participações sociais a que se refere o n.º 1 do presente artigo.
+4 - O disposto nos artigos 30.º, 31.º e 43.º-A é aplicável às sociedades gestoras de participações sociais sujeitas à supervisão do Banco de Portugal.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

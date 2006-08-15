@@ -16,4 +16,8 @@ e) Declaração de compromisso de que efectuará o depósito referido no n.º 2 
 
 3 - A autorização pode ser recusada nos casos referidos nas alíneas a), b) e e) do n.º 1 do artigo 20.º, bem como se o Banco de Portugal considerar insuficiente o sistema de supervisão a que a instituição de crédito estiver sujeita.
 
+4 - O Banco de Portugal notifica a Comissão Europeia e o Comité Bancário Europeu das autorizações concedidas ao abrigo do disposto no n.º 1 deste artigo.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

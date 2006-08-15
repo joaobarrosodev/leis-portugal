@@ -9,3 +9,7 @@ a) Quando as autoridades de supervisão das referidas filiais e a autoridade de 
 b) Se não existir o acordo mencionado na alínea anterior, quando a instituição de crédito com sede em Portugal possuir o total de balanço mais elevado em relação aos das outras instituições de crédito filiais ou, se houver igualdade dos totais dos balanços, quando a autorização da filial com sede em Portugal tiver sido a primeira a ser concedida.
 
 3 - O Banco de Portugal poderá acordar com as entidades de supervisão das instituições de crédito dos outros Estados interessados a redistribuição das responsabilidades pela supervisão em base consolidada.
+
+4 - Sem prejuízo da aplicação das disposições relativas à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro, nos casos em que a empresa-mãe de uma instituição de crédito for uma companhia financeira mista, o Banco de Portugal pode aplicar as disposições relativas à supervisão em base consolidada, na mesma medida em que tais disposições seriam aplicadas caso não existisse a referida supervisão complementar.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
