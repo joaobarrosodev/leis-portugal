@@ -1,4 +1,6 @@
-###### Artigo 2.º — Definições
+###### Artigo 2.º
+
+Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -8,7 +10,7 @@ b) «Transportadora aérea», a empresa de transporte aéreo titular de uma lice
 
 c) «Transportadora aérea operadora», a transportadora aérea que opera ou pretende operar um voo ao abrigo de um contrato com um passageiro ou em nome de uma pessoa colectiva ou singular que tenha celebrado um contrato com esse passageiro;
 
-d) «Transportadora aérea comunitária», uma transportadora aérea titular de uma licença de exploração válida concedida por um Estado-Membro em conformidade com o disposto no Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas [([^7])](http://publications.europa.eu/resource/cellar/398c5d9c-5c74-44e0-8419-9cb1b326a47b.0017.03/DOC_1#ntr7-L_2006204PT.01000101-E0007);
+d) «Transportadora aérea comunitária», uma transportadora aérea titular de uma licença de exploração válida concedida por um Estado-Membro em conformidade com o disposto no Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^7^](http://publications.europa.eu/resource/cellar/88a98652-688f-47ff-b79a-e55231b96a2a.0010.03/DOC_1#E0007));
 
 e) «Operador turístico», o organizador ou retalhista, distinto da transportadora aérea, na acepção dos n.^os^ 2 e 3 do artigo 2.º da Directiva 90/314/CEE;
 

@@ -1,4 +1,6 @@
-###### Artigo 7.º — Direito à assistência nos aeroportos
+###### Artigo 7.º
+
+Direito à assistência nos aeroportos
 
 1. Quando uma pessoa com deficiência ou uma pessoa com mobilidade reduzida chega a um aeroporto para efectuar uma viagem aérea, cabe à entidade gestora do aeroporto assegurar a prestação da assistência especificada no anexo I, de forma a que essa pessoa possa apanhar o voo para o qual tem uma reserva, caso as necessidades específicas de assistência da pessoa tenham sido notificadas à transportadora aérea, ao seu agente ou ao operador turístico em causa com uma antecedência mínima de 48 horas relativamente à hora de partida do voo publicada. A notificação abrange igualmente um voo de regresso, se o voo de ida e o voo de regresso tiverem sido reservados junto da mesma transportadora aérea.
 
@@ -8,13 +10,13 @@
 
 4. O disposto no n.º 1 aplica-se desde que:
 
-a) A pessoa se apresente para registo: i) À hora previamente estabelecida por escrito (incluindo por meios electrónicos) pela transportadora aérea, pelo seu agente ou pelo operador turístico, ou ii) Caso não tenha sido estabelecida uma hora de apresentação para registo, com a antecedência mínima de uma hora relativamente à hora da partida publicada; ou
+a) A pessoa se apresente para registo:
 
 i) À hora previamente estabelecida por escrito (incluindo por meios electrónicos) pela transportadora aérea, pelo seu agente ou pelo operador turístico, ou
 
 ii) Caso não tenha sido estabelecida uma hora de apresentação para registo, com a antecedência mínima de uma hora relativamente à hora da partida publicada; ou
 
-b) A pessoa chegue a um ponto situado dentro do perímetro do aeroporto, designado em conformidade com o artigo 5.º: i) À hora previamente estabelecida por escrito (incluindo por meios electrónicos) pela transportadora aérea, pelo seu agente ou pelo operador turístico, ou ii) Caso não tenha sido estabelecida uma hora de apresentação para registo, com a antecedência mínima de duas horas relativamente à hora da partida publicada.
+b) A pessoa chegue a um ponto situado dentro do perímetro do aeroporto, designado em conformidade com o artigo 5.º:
 
 i) À hora previamente estabelecida por escrito (incluindo por meios electrónicos) pela transportadora aérea, pelo seu agente ou pelo operador turístico, ou
 
