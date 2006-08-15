@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-09-10 | Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994 |
+| 2006-08-15 | DIRECTIVA 96/83/CE e mais 3 atos |
