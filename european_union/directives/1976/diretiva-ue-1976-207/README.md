@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-02-14 | Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976 |
+| 2006-08-15 | leis-portugal (ato por identificar) |
