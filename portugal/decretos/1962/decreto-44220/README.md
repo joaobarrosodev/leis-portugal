@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1964-08-17 | leis-portugal (ato por identificar) |
 | 1971-11-07 | Decreto n.º 463/71 |
 | 1976-12-21 | Decreto n.º 857/76 |
+| 2006-08-17 | Decreto-Lei n.º 168/2006 |
