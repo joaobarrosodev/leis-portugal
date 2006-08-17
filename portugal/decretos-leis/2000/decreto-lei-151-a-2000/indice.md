@@ -71,3 +71,5 @@
 [Artigo 28.º — Regularização das licenças](artigo-0028.md)
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
+
+[Assinatura](assinatura.md)

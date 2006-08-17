@@ -47,3 +47,7 @@ i) A exclusividade ou a partilha de frequências ou canais consignados.
 9 - O montante das taxas cobradas nos termos dos números anteriores constitui receita do ICP.
 
 10 - O acto de atribuição de frequências pode estar sujeito ao pagamento de uma taxa, nos termos a definir por portaria do membro do Governo responsável pela área das comunicações, a qual fixará o correspondente montante tendo em conta o valor económico das frequências atribuídas, bem como o destino da receita.
+
+11 - Ficam ainda isentas do pagamento das taxas previstas no n.º 1 as entidades em cada momento envolvidas no SIRESP, designadamente a respectiva entidade gestora, a operadora e seus utilizadores no âmbito da segurança e emergência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 167/2006 - Diário da República n.º 157/2006, Série I de 2006-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2006-538834), em vigor a partir de 2006-08-17
