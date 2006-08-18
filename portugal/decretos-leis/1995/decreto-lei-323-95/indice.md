@@ -4,6 +4,8 @@
 
 ### Capítulo I — Sistema poupança-emigrante
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 169/2006 - Diário da República n.º 158/2006, Série I de 2006-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), em vigor a partir de 2006-08-18
+
 [Artigo 1.º — Contas de emigrantes](artigo-0001.md)
 
 [Artigo 2.º — Empréstimos a emigrantes](artigo-0002.md)
@@ -18,6 +20,8 @@
 
 ### Capítulo II — Conta-emigrante
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 169/2006 - Diário da República n.º 158/2006, Série I de 2006-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), em vigor a partir de 2006-08-18
+
 [Artigo 7.º — Natureza](artigo-0007.md)
 
 [Artigo 8.º — Abertura e titularidade](artigo-0008.md)
@@ -27,6 +31,8 @@
 [Artigo 10.º — Remuneração](artigo-0010.md)
 
 ### Capítulo III — Empréstimos de poupança-emigrante
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 169/2006 - Diário da República n.º 158/2006, Série I de 2006-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), em vigor a partir de 2006-08-18
 
 [Artigo 11.º — Concessão de empréstimos](artigo-0011.md)
 
@@ -41,6 +47,8 @@
 [Artigo 16.º — Utilização irregular do empréstimo](artigo-0016.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 169/2006 - Diário da República n.º 158/2006, Série I de 2006-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2006-538820), em vigor a partir de 2006-08-18
 
 [Artigo 17.º — Regime transitório](artigo-0017.md)
 
