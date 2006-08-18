@@ -210,6 +210,8 @@
 
 [Artigo 73.º — Tipos de licenças](artigo-0073.md)
 
+[Artigo 73.º-A — Autorização](artigo-0073-a.md)
+
 ##### Subsecção I — Licença sem vencimento até 90 dias
 
 [Artigo 74.º — Regime](artigo-0074.md)

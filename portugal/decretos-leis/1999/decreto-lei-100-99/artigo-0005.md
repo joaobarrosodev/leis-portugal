@@ -1,8 +1,8 @@
 ###### Artigo 5.º — Marcação das férias
 
-1 - As férias podem ser gozadas seguida ou interpoladamente, não podendo um dos períodos ser inferior a metade dos dias de férias a que o funcionário ou agente tenha direito.
+1 - As férias podem ser gozadas seguida ou interpoladamente, não podendo ser gozados, seguidamente, mais de 22 dias úteis, sem prejuízo dos direitos já adquiridos pelo pessoal abrangido pelo presente diploma, nem, no caso de gozo interpolado, um dos períodos pode ser inferior a metade dos dias de férias a que o funcionário tenha direito.
 
-2 - Sem prejuízo dos casos de conveniência de serviço devidamente fundamentada, não pode ser imposto ao funcionário ou agente o gozo interpolado das férias a que tem direito.
+2 - Sem prejuízo do disposto no número anterior e salvo os casos de conveniência de serviço devidamente fundamentada, não pode ser imposto ao funcionário ou agente o gozo interpolado das férias a que tem direito.
 
 3 - Salvo o disposto na parte final do n.º 1 e sem prejuízo dos casos de conveniência de serviço, devidamente fundamentada, a Administração não pode limitar o número de períodos de férias que o funcionário ou agente pretenda gozar.
 
@@ -17,3 +17,5 @@
 8 - Sem prejuízo do disposto no n.º 2 do presente artigo, a preferência prevista no número anterior é extensiva ao pessoal cujo cônjuge, caso seja também funcionário ou agente, tenha, por força da lei ou pela natureza do serviço, de gozar férias num determinado período do ano.
 
 9 - O disposto nos n.os 7 e 8 é aplicável às pessoas que vivam há mais de dois anos em condições análogas às dos cônjuges.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 157/2001 - Diário da República n.º 109/2001, Série I-A de 2001-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2001-314193), com efeitos a partir de 2001-01-01.
