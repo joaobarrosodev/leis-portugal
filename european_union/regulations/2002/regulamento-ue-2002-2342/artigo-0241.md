@@ -6,21 +6,23 @@ Limiares e procedimentos de adjudicação no âmbito de contratos de serviços
 
 1. No caso de contratos de serviços, os limiares e procedimentos referidos no artigo 167.º do Regulamento Financeiro são fixados da seguinte forma:
 
-a) [**►C2**](http://publications.europa.eu/resource/celex/32002R2342R%2802%29) Relativamente aos contratos de valor igual ou superior a 200 000 euros: concurso limitado internacional na acepção do n.º 2, segundo parágrafo, do artigo 122.º e do n.º 2, alínea a), do artigo 240.º;**◄**
+a) Contratos de valor igual ou superior a 200 000 EUR: concurso limitado internacional na acepção do n.º 2 do artigo 122.º e do n.º 2, alínea a), do artigo 240.º;
 
 b) Contratos de valor inferior a 200 000 euros: procedimento por negociação na acepção do n.º 3, desde que o recurso a um contrato-quadro existente seja impossível ou infrutífero.
 
-Os contratos de valor inferior à 5 000 euros podem ser objecto de uma só proposta.
+Os contratos de valor inferior ou igual a 5 000 EUR podem ser adjudicados com base numa só proposta.
 
 2. No caso de um concurso limitado internacional referido na alínea a) do n.º 1, o anúncio de contrato indicará o número de candidatos convidados a apresentar uma proposta. Para os contratos de serviços, o número de candidatos situar-se-á entre 4 e 8. O número de candidatos admitidos a apresentar uma proposta deve ser suficiente para assegurar uma concorrência real.
 
 A lista dos candidatos seleccionados será publicada no sítio Internet da Comissão.
 
-3. No caso do procedimento por negociação referido na alínea b) do n.º 1, a entidade abjudicante elaborará uma lista de, no mínimo, três prestadores de serviços da sua escolha. O procedimento implica um convite a concorrer restrito, sem ser objecto de publicação, designado procedimento por negociação concorrencial, não sendo abrangido pelo artigo 124.º.
+Se o número de candidatos que satisfazem os critérios de selecção ou os níveis mínimos de capacidade for inferior ao número mínimo, a entidade adjudicante só pode convidar para apresentar uma proposta os candidatos que satisfazem os critérios para a apresentação de uma proposta.
 
-A abertura e avaliação das propostas é efectuada por uma comissão de avaliação dotada das competências técnicas e administrativas necessárias. Os membros da comissão de avaliação deverão assinar uma declaração de imparcialidade.
+3. No caso do procedimento referido na alínea b) do n.º 1, a entidade adjudicante elaborará uma lista de, no mínimo, três proponentes da sua escolha. O procedimento implica um convite a concorrer restrito, sem ser objecto de publicação, e é designado procedimento por negociação concorrencial, não sendo abrangido pelo artigo 124.º
 
-Caso a entidade adjudicante não receba no mínimo três propostas válidas, o procedimento deve ser anulado e reiniciado. Se o segundo procedimento não permitir receber três propostas válidas, a entidade adjudicante pode adjudicar o contrato com base numa única proposta válida.
+A abertura e a avaliação das propostas serão efectuadas por uma comissão de avaliação dotada das competências técnicas e administrativas necessárias. Os membros da comissão de avaliação deverão assinar uma declaração de imparcialidade.
+
+Se, após consulta dos proponentes, a entidade adjudicante receber apenas uma proposta que seja administrativa e tecnicamente válida, o contrato pode ser adjudicado desde que os critérios de adjudicação estejam reunidos.
 
 4. As propostas devem ser enviadas em sobrescrito duplo, isto é, numa embalagem ou sobrescrito exterior, que conterá dois sobrescritos distintos e selados, que conterão as menções: Sobrescrito A «Proposta técnica» e Sobrescrito B «Proposta financeira». No sobrescrito exterior indicar-se-á:
 

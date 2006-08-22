@@ -4,10 +4,12 @@ Contratos de reduzido valor
 
 (Artigo 91.º do Regulamento Financeiro)
 
-1. Os contratos de valor inferior a 50 000 euros podem ser objecto de um concurso limitado com consulta de pelo menos cinco candidatos, sem convite à manifestação de interesse, sob reserva do disposto nos artigos 126.º e 127.º.
+1. Os contratos de valor inferior ou igual a 60 000 EUR podem ser objecto de um procedimento por negociação com consulta de, pelo menos, cinco candidatos.
 
-2. Os contratos de valor inferior a 13 800 euros podem ser objecto de um procedimento por negociação com, pelo menos, três candidatos.
+Se, após consulta dos candidatos, a entidade adjudicante receber apenas uma proposta que seja administrativa e tecnicamente válida, o contrato pode ser adjudicado desde que os critérios de adjudicação estejam reunidos.
 
-3. Os contratos de valor inferior a 3 500 euros podem ser objecto de uma só proposta.
+2. Os contratos de valor inferior ou igual a 25 000 EUR podem ser objecto do procedimento referido no n.º 1 com consulta de, pelo menos, três candidatos.
 
-4. Os pagamentos efectuados relativamente a despesas de montante inferior a 200 euros podem ter lugar mediante simples reembolso de factura, sem que seja necessária a aceitação prévia de uma proposta.
+3. Os contratos de valor inferior ou igual a 3 500 EUR podem ser adjudicados com base numa só proposta.
+
+4. Os pagamentos relativos a despesas de valor inferior ou igual a 200 EUR podem consistir simplesmente em pagamentos contra factura, sem aceitação prévia de uma proposta.

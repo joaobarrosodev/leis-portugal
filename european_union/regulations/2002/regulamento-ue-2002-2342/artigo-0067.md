@@ -1,6 +1,8 @@
-###### Artigo 67.º — Condições que regem a criação de fundos e os pagamentos
+###### Artigo 67.º
 
-(Artigo 63.o do Regulamento Financeiro)
+Condições que regem a criação de fundos e os pagamentos
+
+(Artigo 63.º do Regulamento Financeiro)
 
 1. A decisão de criação de um fundo para adiamentos e de designação de um gestor de um fundo para adiamentos, assim como a decisão de alteração das condições de funcionamento de um fundo para adiamentos, estabelecerão nomeadamente:
 
@@ -26,7 +28,7 @@ a) Seja prioritariamente utilizada a via orçamental, sempre que esteja disponí
 
 b) Apenas se recorra a fundos para adiantamentos no casos em que tal se justifique.
 
-Com a excepção de fundos para adiantamentos especificamente abertos no domínio da ajuda humanitária e da gestão de situações de crise, na acepção do n.o 2 do artigo 168.o, o montante máximo previsto no primeiro parágrafo, alínea c), não pode exceder 30000 euros por despesa.
+O montante máximo que pode ser pago pelo gestor de fundos para adiantamentos não pode ultrapassar 60 000 EUR para cada rubrica de despesas, quando os pagamentos segundo os procedimentos orçamentais forem materialmente impossíveis ou ineficientes.
 
 3. O gestor de fundos para adiamentos pode proceder a pagamentos a terceiros com base e no respeito dos limites:
 

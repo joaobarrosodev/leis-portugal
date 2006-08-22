@@ -6,7 +6,7 @@ Comissão de avaliação das propostas e dos pedidos de participação
 
 1. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) Todos os pedidos de participação e propostas declarados conformes serão objecto de avaliação e classificados por uma comissão de avaliação constituída para cada uma das duas etapas com base, respectivamente, nos critérios de exclusão e de selecção, por um lado, e de adjudicação, por outro lado, previamente enunciados.**◄**
 
-Esta comissão será nomeada pelo gestor orçamental competente para efeitos da formulação de um parecer consultivo, no que se refere a contratos de valor superior ao limiar fixado no n.º 2 do artigo 129.º
+Esta comissão será nomeada pelo gestor orçamental competente para efeitos da formulação de um parecer consultivo, no que se refere a contratos de valor superior ao limiar fixado no n.º 1 do artigo 129.º.
 
 2. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) A comissão de avaliação será composta, no mínimo, por três pessoas que representem, pelo menos, duas entidades orgânicas da Instituição em causa sem qualquer relação hierárquica entre si, das quais pela menos uma não depende do gestor orçamental competente. No intuito de prevenir qualquer situação de conflito de interesses, estas pessoas estarão sujeitas às obrigações referidas no artigo 52.º do Regulamento Financeiro.
 

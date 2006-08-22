@@ -18,7 +18,7 @@ c) Que a confidencialidade das propostas seja preservada e que a entidade adjudi
 
 Se necessário, por razões de prova jurídica, as entidades adjudicantes podem exigir que os pedidos de participação transmitidos por fax sejam confirmados o mais brevemente possível por carta ou via electrónica e de qualquer forma antes da data-limite prevista nos artigos 140.º e 251.º
 
-As entidades adjudicantes podem exigir que as propostas por via electrónica sejam acompanhadas de uma assinatura electrónica avançada na acepção da Directiva 1999/93/CE do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0027)).
+As entidades adjudicantes podem exigir que as propostas por via electrónica sejam acompanhadas de uma assinatura electrónica avançada na acepção da Directiva 1999/93/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/aecb40a8-6b9f-4d17-ae5f-8cd3c03d25aa.0016.03/DOC_1#E0020)).
 
 1-A. Quando a entidade adjudicante autorizar a transmissão das propostas e dos pedidos de participação por via electrónica, os instrumentos utilizados, bem como as suas especificações técnicas, não devem ser discriminatórios, devem estar em geral disponíveis para o público e ser compatíveis com as tecnologias da informação e da comunicação geralmente utilizadas. As informações relativas às especificações necessárias à apresentação das propostas e dos pedidos de participação, incluindo a cifragem, serão postas à disposição dos proponentes ou requerentes.
 

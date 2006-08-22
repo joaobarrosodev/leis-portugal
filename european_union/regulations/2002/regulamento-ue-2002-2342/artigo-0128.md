@@ -1,10 +1,12 @@
-###### Artigo 128.º — Concurso limitado com convite à manifestação de interesse
+###### Artigo 128.º
 
-(Artigo 91.o do Regulamento Financeiro)
+Concurso limitado com convite à manifestação de interesse
 
-1. O convite à manifestação de interesse constitui um modo de pré-selecção dos candidatos que serão convidados a apresentar uma proposta aquando de futuros concursos limitados referentes a contratos com um valor igual ou superior a 50 000 euros, sob reserva do disposto nos artigos 126.o e 127.o
+(Artigo 91.º do Regulamento Financeiro)
 
-2. A lista elaborada na sequência de um convite à manifestação de interesse será válida, no máximo, durante três anos a contar da data de envio ao SPOCE do anúncio a que se refere o n.o 1, alínea a), do artigo 119.o
+1. O convite à manifestação de interesse constitui um modo de pré-selecção dos candidatos que serão convidados a apresentar uma proposta aquando de futuros concursos limitados, referentes a contratos com um valor superior a 60 000 EUR, sob reserva do disposto nos artigos 126.º e 127.º.
+
+2. A lista elaborada na sequência de um convite à manifestação de interesse será válida, no máximo, durante três anos a contar da data de envio ao SPOCE do anúncio a que se refere o n.º 1, alínea a), do artigo 119.º
 
 Qualquer interessado pode apresentar a sua candidatura em qualquer momento do período de validade da lista, com excepção nos três últimos meses desse período.
 

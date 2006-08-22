@@ -1,14 +1,16 @@
-###### Artigo 257.º — Âmbito de aplicação
+###### Artigo 257.º
 
-(Artigo 171.o do Regulamento Financeiro)
+Âmbito de aplicação
 
-Os serviços ou organismos a que se refere o artigo 171.o do Regulamento Financeiro são os seguintes:
+(Artigo 171.º do Regulamento Financeiro)
+
+Os serviços ou organismos a que se refere o artigo 171.º do Regulamento Financeiro são os seguintes:
 
 a) Serviço das Publicações Oficiais;
 
 b) Organismo de Luta Antifraude;
 
-c) Serviço de Selecção de Pessoal das Comunidades Europeias;
+c) O Serviço de Selecção de Pessoal das Comunidades Europeias e a Escola Europeia de Administração, administrativamente dependente desse serviço;
 
 d) Serviço de Gestão e Liquidação dos Direitos Individuais;
 

@@ -4,7 +4,7 @@ Capacidade económica e financeira
 
 (N.º 1 do artigo 97.º do Regulamento Financeiro)
 
-A capacidade financeira e económica pode, nomeadamente, ser comprovada por um ou mais dos seguintes documentos:
+1. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) A capacidade financeira e económica pode, nomeadamente, ser comprovada por um ou mais dos seguintes documentos:**◄**
 
 a) Declarações adequadas de bancos ou a prova de um seguro de riscos profissionais;
 

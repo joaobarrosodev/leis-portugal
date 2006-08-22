@@ -8,4 +8,4 @@ Os limiares referidos no artigo 118.º para além dos quais será publicado um a
 
 a) 750 000 euros, no caso dos contratos de fornecimentos e de serviços que figuram no anexo II A da Directiva 2004/18/CE;
 
-b) 5 923 000 euros, no caso de contratos de obras.
+b) 5 278 000 EUR, no caso de contratos de obras.

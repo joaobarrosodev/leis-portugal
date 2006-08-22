@@ -24,7 +24,7 @@ ii) Da taxa máxima de financiamento dos custos da acção ou do programa de tra
 
 e) A descrição circunstanciada da acção ou, no caso de uma subvenção ao funcionamento, o programa de trabalho acordado pelo gestor orçamental para o exercício;
 
-f) As condições gerais aplicáveis a todas as convenções do mesmo tipo, que incluirão, designadamente, a determinação da legislação aplicável à convenção, a jurisdição competente em caso de contencioso e a aceitação pelo beneficiário dos controlos da Comissão, do OLAF e do Tribunal de Contas, bem como as disposições em matéria de publicidade ex post referidas no artigo 169.º, em conformidade com o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0018)). A convenção pode fixar as modalidades e prazos em matéria de suspensão, em conformidade com o artigo 183.º;
+f) As condições gerais aplicáveis a todas as convenções do mesmo tipo, que incluirão, designadamente, a determinação da legislação aplicável à convenção, a jurisdição competente em caso de contencioso e a aceitação pelo beneficiário dos controlos da Comissão, do OLAF e do Tribunal de Contas, bem como as disposições em matéria de publicidade ex post referidas no artigo 169.º, em conformidade com o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/aecb40a8-6b9f-4d17-ae5f-8cd3c03d25aa.0016.03/DOC_1#E0021)). A convenção pode fixar as modalidades e prazos em matéria de suspensão, em conformidade com o artigo 183.º;
 
 g) O orçamento previsional e os custos elegíveis, discriminados, da acção ou do programa de trabalhos acordado, salvo nos casos de contribuições de montante fixo e de tabelas de custos unitários referidos no n.º 1 do artigo 181.º;
 
@@ -33,6 +33,8 @@ h) Nos casos em que a execução da acção necessita da adjudicação de contra
 i) As responsabilidades do beneficiário, nomeadamente em matéria de boa gestão financeira e apresentação de relatórios de actividades e financeiros;
 
 j) As modalidades e prazos de aprovação destes relatórios e de pagamento pela Comissão.
+
+1-A. A convenção de subvenção pode fixar as modalidades e prazos em matéria de suspensão, em conformidade com o artigo 183.º.
 
 2. Nos casos a que se refere o artigo 163.º, a convenção-quadro deve precisar as informações contempladas nas alíneas a), b), c)i), d)ii), f), h), i) e j) do n.º 1 do presente artigo.
 

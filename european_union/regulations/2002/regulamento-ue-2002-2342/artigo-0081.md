@@ -1,6 +1,8 @@
-###### Artigo 81.º — Emissão das ordens de cobrança
+###### Artigo 81.º
 
-(Artigo 72.o do Regulamento Financeiro)
+Emissão das ordens de cobrança
+
+(Artigo 72.º do Regulamento Financeiro)
 
 1. A ordem de cobrança deve mencionar:
 
@@ -14,7 +16,7 @@ d) O montante a cobrar, em euros;
 
 e) O nome e o endereço do devedor;
 
-f) A data de vencimento;
+f) O prazo referido no n.º 3, alínea b), do artigo 78.º;
 
 g) O modo de cobrança possível, incluindo, em especial, por compensação ou execução de qualquer garantia prévia.
 

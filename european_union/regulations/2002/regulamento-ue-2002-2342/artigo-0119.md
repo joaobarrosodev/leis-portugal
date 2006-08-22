@@ -8,7 +8,7 @@ Disposições em matéria de publicidade dos contratos não regidos pela Directi
 
 a) Na ausência de um anúncio de concurso referido no n.º 3 do artigo 118.º, um convite à manifestação de interesse, no caso de contratos com objecto similar de valor igual ou superior ao montante referido no n.º 1 do artigo 128.º;
 
-b) A publicação anual de uma lista de contratantes com indicação do objecto e montante do contrato adjudicado, relativamente aos contratos de valor igual ou superior a 13 800 euros.
+b) A publicação anual de uma lista de contratantes, especificando o objecto e o valor do contrato adjudicado, para contratos com valor igual ou superior a 25 000 EUR.
 
 A publicação prevista na alínea b) do primeiro parágrafo não é obrigatória para os contratos específicos baseados num contrato-quadro.
 

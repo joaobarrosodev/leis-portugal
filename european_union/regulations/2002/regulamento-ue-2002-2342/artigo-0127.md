@@ -14,6 +14,10 @@ c) Nos casos em que, nomeadamente na área dos serviços financeiros, ou de pres
 
 d) No que se refere a contratos de obras, nos casos em que as obras realizadas têm apenas fins de investigação, experimentação ou aperfeiçoamento e não o de assegurar a rendibilidade ou a recuperação dos custos de investigação e de desenvolvimento;
 
-e) No que se refere aos contratos de serviços inventariados no anexo II B da Directiva 2004/18/CE, sob reserva do disposto no n.º 1, alíneas i) e j), do primeiro parágrafo do artigo 126.º e segundo parágrafo do presente regulamento.
+e) No que se refere aos contratos de serviços inventariados no anexo II B da Directiva 2004/18/CE, sob reserva do disposto no n.º 1, alíneas i) e j), do primeiro parágrafo do artigo 126.º e segundo parágrafo do presente regulamento;
+
+f) No que se refere a serviços de investigação e desenvolvimento, com excepção daqueles cujos resultados se destinem exclusivamente à entidade adjudicante para utilização no exercício da sua própria actividade, desde que a prestação do serviço seja inteiramente remunerada pela referida entidade;
+
+g) No que se refere a contratos de prestação de serviços que tenham por objecto a aquisição, desenvolvimento, produção ou co-produção de programas destinados a emissão por parte de organismos de radiodifusão e contratos de tempos de antena.
 
 2. Nos casos referidos na alínea a) do n.º 1, as entidades adjudicantes podem não publicar um anúncio de contrato se incluírem no procedimento por negociação todos os proponentes e apenas os proponentes que satisfaçam os critérios de selecção que, no procedimento anterior, tenham apresentado propostas que correspondam aos requisitos formais do processo de adjudicação.

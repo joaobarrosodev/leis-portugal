@@ -6,19 +6,19 @@ Limiares e procedimentos de adjudicação de contratos de fornecimentos
 
 1. No caso de contratos de fornecimentos, os limiares e procedimentos referidos no artigo 167.º do Regulamento Financeiro são fixados da seguinte forma:
 
-a) Contratos de valor igual ou superior a 150 000 euros: concurso público internacional na acepção do n.º 2, alínea a), do artigo 122.º e n.º 2, alínea a), do artigo 240.º;
+a) Contratos de valor igual ou superior a 150 000 EUR: concurso público internacional na acepção do n.º 2 do artigo 122.º e do n.º 2, alínea a), do artigo 240.º;
 
-b) Contratos de valor igual ou superior a 30 000 euros, mas inferior a 150 000 euros: concurso público local na acepção do n.º 2, alínea a), do artigo 122.º e do n.º 2, alínea b), do artigo 240.º;
+b) Contratos de valor superior ou igual a 30 000 EUR mas inferior a 150 000 EUR: concurso público local na acepção do n.º 2 do artigo 122.º e do n.º 2, alínea b), do artigo 240.º;
 
 c) Contratos de valor inferior a 30 000 euros: procedimento por negociação concorrencial na acepção do n.º 2;
 
-Os contratos de valor inferior à 5 000 euros podem ser objecto de uma só proposta.
+Os contratos de valor inferior ou igual a 5 000 EUR podem ser adjudicados com base numa só proposta.
 
-2. No caso do procedimento por negociação referido na alínea c) do n.º 1, a entidade abjudicante elaborará uma lista de, no mínimo, três fornecedores da sua escolha. O procedimento implicará um convite a concorrer limitado, sem ser objecto de publicação, designado procedimento por negociação concorrencial, não sendo abrangido pelo artigo 124.º
+2. No caso do procedimento referido na alínea c) do n.º 1, a entidade adjudicante elaborará uma lista de, no mínimo, três fornecedores da sua escolha. O procedimento implica um convite a concorrer restrito, sem ser objecto de publicação, e é designado procedimento por negociação concorrencial, não sendo abrangido pelo artigo 124.º
 
-A abertura e avaliação das propostas é efectuada por uma comissão de avaliação dotada das competências técnicas e administrativas necessárias. Os membros da comissão deverão assinar uma declaração de imparcialidade.
+A abertura e a avaliação das propostas serão efectuadas por uma comissão de avaliação dotada das competências técnicas e administrativas necessárias. Os membros da comissão de avaliação deverão assinar uma declaração de imparcialidade.
 
-Caso a entidade abjudicante não receba, no mínimo, três propostas válidas, o procedimento deve ser anulado e reiniciado.
+Se, após a consulta dos fornecedores, a entidade adjudicante receber apenas uma proposta que seja administrativa e tecnicamente válida, o contrato pode ser adjudicado desde que os critérios de adjudicação estejam reunidos.
 
 3. Cada proposta técnica e financeira deve ser apresentada numa embalagem ou sobrescrito exterior, por sua vez dentro de um sobrescrito único e selado, em que será mencionado:
 

@@ -1,7 +1,9 @@
-###### Artigo 45.º — Assistência aos gestores orçamentais delegados e subdelegados
+###### Artigo 45.º
 
-(Artigo 59.o do Regulamento Financeiro)
+Assistência aos gestores orçamentais delegados e subdelegados
 
-1. O gestor orçamental competente pode ser assistido nas suas funções por funcionários ou outros agentes (a seguir designados "agentes"), encarregados de efectuar, sob a sua responsabilidade, certas operações necessárias à execução do orçamento e à apresentação de informações financeiras e de gestão. Por forma a prevenir potenciais conflitos de interesses, os agentes que assistem os gestores orçamentais delegados ou subdelegados estarão sujeitos às obrigações referidas no artigo 52.o do Regulamento Financeiro.
+(Artigo 59.º do Regulamento Financeiro)
 
-2. Cada Instituição informará a Autoridade Orçamental sempre que um gestor orçamental delegado de grau A 1 assume as suas funções, muda de funções ou cessa as suas funções.
+1. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) O gestor orçamental competente pode ser assistido nas suas funções por pessoas abrangidas pelo Estatuto dos funcionários (a seguir designadas como «membros do pessoal»), encarregadas de efectuar, sob a sua responsabilidade, certas operações necessárias à execução do orçamento e à apresentação de informações financeiras e de gestão.**◄** Por forma a prevenir potenciais conflitos de interesses, os agentes que assistem os gestores orçamentais delegados ou subdelegados estarão sujeitos às obrigações referidas no artigo 52.º do Regulamento Financeiro.
+
+2. Cada instituição informará a Autoridade Orçamental sempre que um gestor orçamental delegado assuma as suas funções, mude de funções ou cesse as suas funções.

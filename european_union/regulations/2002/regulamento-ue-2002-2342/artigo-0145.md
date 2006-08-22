@@ -6,7 +6,7 @@ Abertura das propostas e dos pedidos de participação
 
 1. Todos os pedidos de participação e todas as propostas que respeitem as disposições previstas no artigo 143.º serão abertos.
 
-2. No caso de contratos de valor superior ao limiar referido no n.º 2 do artigo 129.º, o gestor orçamental competente designará, para o efeito, uma comissão de abertura das propostas.
+2. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) No caso de contratos de valor superior ao limiar referido no n.º 1 do artigo 129.º, o gestor orçamental competente designará, para o efeito, uma comissão de abertura das propostas.**◄**
 
 A comissão de abertura será composta, no mínimo, por três pessoas que representem, pelo menos, duas entidades orgânicas da Instituição em causa sem qualquer relação hierárquica entre si, das quais pela menos uma não depende do gestor orçamental competente. No intuito de prevenir qualquer situação de conflito de interesses, estas pessoas estarão sujeitas às obrigações referidas no artigo 52.º do Regulamento Financeiro.
 

@@ -1,5 +1,7 @@
-###### Artigo 179.º — Informações aos requerentes
+###### Artigo 179.º
 
-(Artigo 116.o do Regulamento Financeiro)
+Informações aos requerentes
 
-Os requerentes devem ser informados destas decisões nos quinze dias de calendário subsequentes ao envio da decisão de concessão aos beneficiários.
+(Artigo 116.º do Regulamento Financeiro)
+
+Os requerentes devem ser informados da decisão de concessão logo que possível e o mais tardar nos quinze dias de calendário subsequentes ao seu envio aos beneficiários.

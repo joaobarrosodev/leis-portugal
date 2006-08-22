@@ -4,7 +4,7 @@ Modalidades e critérios de adjudicação
 
 (N.º 2 do artigo 97.º do Regulamento Financeiro)
 
-1. Os contratos podem ser adjudicados de acordo com as duas modalidades seguintes:
+1. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) Sem prejuízo do artigo 94.º do Regulamento Financeiro, os contratos podem ser adjudicados de acordo com as duas modalidades seguintes:**◄**
 
 a) Adjudicação à proposta que apresentar o preço mais baixo entre as propostas regulares e conformes;
 

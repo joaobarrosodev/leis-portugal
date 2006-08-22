@@ -14,7 +14,7 @@ c) O modelo do contrato.
 
 Os documentos do convite a concorrer incluirão uma referência às medidas em matéria de publicidade adoptadas em conformidade com os artigos 118.º a 121.º
 
-O convite à apresentação de propostas ou para negociar ou para participar num diálogo especificará pelo menos:
+2. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) O convite à apresentação de propostas ou para negociar ou para participar num diálogo especificará pelo menos:
 
 a) As modalidades de entrega e apresentação das propostas, nomeadamente a data e hora limites, a eventual exigência de preencher um formulário-tipo de resposta, os documentos a incluir, incluindo os elementos comprovativos da capacidade financeira, económica, técnica e profissional referidos no artigo 135.º se não forem especificados no anúncio de concurso, bem como o endereço para o qual devem ser enviadas as propostas;
 

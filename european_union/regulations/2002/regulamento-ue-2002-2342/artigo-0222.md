@@ -1,5 +1,7 @@
-###### Artigo 222.º — Inscrição dos bens no inventário
+###### Artigo 222.º
 
-(Artigo 138.o do Regulamento Financeiro)
+Inscrição dos bens no inventário
 
-Serão objecto de inscrição no inventário e de registo nas contas de imobilizações todas as aquisições de bens cujo o preço de aquisição ou custo seja igual ou superior a 420 euros, cuja duração de utilização seja superior um ano e que não tenham carácter de bem consumo.
+(Artigo 138.º do Regulamento Financeiro)
+
+Serão objecto de inscrição no inventário e de registo nas contas de imobilizações todas as aquisições de bens cujo preço de aquisição ou custo de produção seja igual ou superior ao indicado nas regras contabilísticas adoptadas ao abrigo do artigo 133.º do Regulamento Financeiro, cuja duração de utilização seja superior a um ano e que não tenham o carácter de bens consumíveis.

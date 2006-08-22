@@ -4,11 +4,15 @@ Garantias prévias
 
 (Artigo 118.º do Regulamento Financeiro)
 
-1. O gestor orçamental competente pode exigir ao beneficiário uma garantia prévia a fim de limitar os riscos financeiros associados ao pagamento dos pré-financiamentos.
+1. A fim de limitar os riscos financeiros ligados aos pagamentos de pré-financiamentos, o gestor orçamental competente pode, em função da sua análise dos riscos, exigir que o beneficiário apresente previamente uma garantia, até ao montante do pré-financiamento, ou fraccionar os pagamentos em várias prestações.
 
-A referida garantia pode igualmente ser exigida pelo gestor orçamental competente, segundo a sua análise dos riscos, tendo em conta o modo de financiamento escolhido na convenção de subvenção.
+Contudo, para subvenções com um valor inferior ou igual a 10 000 EUR, o gestor orçamental competente só pode exigir que o beneficiário apresente previamente uma garantia em casos devidamente justificados.
 
-2. Sempre que o pré-financiamento representar mais de 80 % do montante total da subvenção, o pagamento só pode ser efectuado se o beneficiário apresentar previamente uma garantia sujeita à apreciação e aprovação do gestor orçamental competente.
+A referida garantia pode ser igualmente exigida pelo gestor orçamental competente, segundo a sua análise dos riscos, tendo em conta o modo de financiamento previsto na convenção de subvenção.
+
+Sempre que for exigida uma garantia, esta fica sujeita à avaliação e aceitação por parte do gestor orçamental competente.
+
+2. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) Sempre que o pré-financiamento representar mais de 80 % do montante total da subvenção e desde que exceda 60 000 EUR, será exigida uma garantia.**◄**
 
 No atinente às ONG com actividades no domínio das acções externas, é exigida esta garantia para pré-financiamentos superiores a 1 milhão de euros ou desde que representem mais de 90 % do montante total da subvenção.
 

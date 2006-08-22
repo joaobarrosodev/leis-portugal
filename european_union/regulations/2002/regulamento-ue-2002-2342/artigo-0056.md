@@ -1,13 +1,15 @@
-###### Artigo 56.º — Cessação de funções do contabilista
+###### Artigo 56.º
 
-(Artigo 61.o do Regulamento Financeiro)
+Cessação de funções do contabilista
 
-1. No caso de cessação das funções do contabilista, será elaborado um apuramento provisório da situação contabilística, com a brevidade possível.
+(Artigo 61.º do Regulamento Financeiro)
 
-Este apuramento é constituído pelas contas previstas no título VII da parte I do Regulamento Financeiro, adoptadas na data correspondente ao fim do mês no qual ocorreu a cessação de funções do contabilista.
+1. No caso de cessação das funções do contabilista, será elaborado um balancete das contas, com a brevidade possível.
 
-2. Não deve ser efectuado um apuramento provisório se a cessação de funções do contabilista coincidir com o encerramento de um exercício.
+2. O balancete das contas, acompanhado de um relatório de passagem de funções, será transmitido ao novo contabilista pelo contabilista cessante ou, em caso de impossibilidade, por um funcionário dos seus serviços.
 
-3. O apuramento provisório ou, no caso a que se refere o n.o 2, as contas provisórias referidas no artigo 128.o do Regulamento Financeiro, será transmitido pelo contabilista cessante ou, em caso de impossibilidade, por um funcionário dos seus serviços, ao novo contabilista que, num prazo não superior a um mês a contar desta transmissão, o deverá assinar para aceitação, sendo-lhe todavia facultada a possibilidade de emitir reservas.
+O novo contabilista assinará o balancete das contas para aceitação, num prazo não superior a um mês a contar desta transmissão, podendo emitir reservas.
 
-4. Cada Instituição informará a Autoridade Orçamental em caso de nomeação ou de cessação de funções do seu contabilista.
+O relatório de passagem de funções conterá igualmente o resultado do balancete e as reservas eventualmente emitidas.
+
+3. Cada instituição informará a autoridade orçamental em caso de nomeação ou de cessação de funções do seu contabilista.

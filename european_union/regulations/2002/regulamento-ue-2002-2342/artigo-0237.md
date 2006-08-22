@@ -10,6 +10,6 @@ A aplicação das disposições relativas aos contratos, abrangidas pelo present
 
 2. Em caso de não observância dos procedimentos previstos nas disposições referidas no n.º 1, as despesas relativas às operações em causa não serão elegíveis para financiamento comunitário.
 
-3. Os contratos adjudicados no âmbito da ajuda alimentar regem-se pelas disposições específicas do Regulamento (CE) n.º 2519/97 da Comissão ([^25^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0021)).
+3. Os contratos adjudicados no âmbito da ajuda alimentar regem-se pelas disposições específicas do Regulamento (CE) n.º 2519/97 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/aecb40a8-6b9f-4d17-ae5f-8cd3c03d25aa.0016.03/DOC_1#E0024)).
 
 4. O presente Capítulo não se aplica às entidades adjudicantes referidas no n.º 1, alínea b), do artigo 167.º do Regulamento Financeiro se, na sequência dos controlos referidos no artigo 35.º, a Comissão as tiver autorizado a utilizar os seus próprios procedimentos de adjudicação de contratos no âmbito de uma gestão descentralizada.

@@ -2,7 +2,7 @@
 
 Contratos distintos e por lotes
 
-(Artigo 105.º do Regulamento Financeiro)
+(Artigos 91.º e 105.º do Regulamento Financeiro)
 
 1. O valor estimado de um contrato não pode ser calculado com o intuito de o eximir às obrigações definidas pelo presente regulamento. Nenhum contrato pode ser cindido para os mesmos efeitos.
 

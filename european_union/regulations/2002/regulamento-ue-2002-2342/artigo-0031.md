@@ -4,7 +4,7 @@ Formas que podem revestir os actos de base
 
 (N.º 1 do artigo 49.º do Regulamento Financeiro)
 
-1. A nível comunitário, um acto de base, na acepção do n.º 1 do artigo 49.º do Regulamento Financeiro pode revestir a forma de um regulamento, de uma directiva, de uma decisão, na acepção do artigo 249.º do Tratado CE ou de uma decisão «sui generis» ([^13^](http://publications.europa.eu/resource/cellar/f54f01bd-e99c-49d5-9bc2-2c0c154f2199.0016.03/DOC_1#E0013)).
+1. A nível comunitário, um acto de base, na acepção do n.º 1 do artigo 49.º do Regulamento Financeiro pode revestir a forma de um regulamento, de uma directiva, de uma decisão, na acepção do artigo 249.º do Tratado CE ou de uma decisão «sui generis» ([^12^](http://publications.europa.eu/resource/cellar/aecb40a8-6b9f-4d17-ae5f-8cd3c03d25aa.0016.03/DOC_1#E0012)).
 
 2. No domínio da política externa e de segurança comum, um acto de base pode revestir uma das formas indicadas no n.º 2 do artigo 13.º, no artigo 14.º, no n.º 2 do artigo 23.º e no artigo 24.º do Tratado da União Europeia.
 

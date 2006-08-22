@@ -1,5 +1,7 @@
-###### Artigo 68.º — Selecção dos gestores de fundos para adiantamentos
+###### Artigo 68.º
 
-(Artigo 63.o do Regulamento Financeiro)
+Selecção dos gestores de fundos para adiantamentos
 
-Os gestores de fundos para adiamentos serão seleccionados de entre os funcionários de categoria A, B ou C. Em caso de necessidade, os gestores de fundos para adiantamentos podem ser escolhidos de entre os agentes sujeitos ao regime aplicável aos outros agentes, de um nível correspondente a estas categorias. Os gestores de fundos para adiantamentos serão escolhidos em função dos seus conhecimentos, aptidões e competências específicos, sancionados por diplomas ou por uma experiência profissional adequada ou obtidos na sequência de um programa de formação apropriado.
+(Artigo 63.º do Regulamento Financeiro)
+
+[**►M2**](http://publications.europa.eu/resource/celex/32006R1248) Os gestores de fundos para adiantamentos serão seleccionados de entre os funcionários ou, em caso de necessidade e perante circunstâncias devidamente justificadas, de entre outros membros do pessoal.**◄** Os gestores de fundos para adiantamentos serão escolhidos em função dos seus conhecimentos, aptidões e competências específicos, sancionados por diplomas ou por uma experiência profissional adequada ou obtidos na sequência de um programa de formação apropriado.
