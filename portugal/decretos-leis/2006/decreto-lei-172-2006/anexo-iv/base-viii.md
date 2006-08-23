@@ -1,0 +1,3 @@
+###### Base VIII — Interligações da RND
+
+As interligações da RND são constituídas pelas linhas de AT e MT que estabelecem as ligações na rede interligada.

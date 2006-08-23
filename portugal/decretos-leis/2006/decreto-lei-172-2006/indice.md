@@ -1,0 +1,505 @@
+# Decreto-Lei n.º 172/2006
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
+
+[Artigo 2.º — Definições](artigo-0002.md)
+
+[Artigo 3.º — Princípios gerais](artigo-0003.md)
+
+### Capítulo II — Produção de electricidade em regime ordinário
+
+#### Secção I — Disposição geral
+
+[Artigo 4.º — Condição de exercício](artigo-0004.md)
+
+[Artigo 5.º — Articulação com o licenciamento das instalações eléctricas](artigo-0005.md)
+
+#### Secção II — Critérios de atribuição de licença de produção
+
+[Artigo 6.º — Critérios gerais de atribuição de licença](artigo-0006.md)
+
+[Artigo 7.º — Quota de capacidade de produção de electricidade no âmbito do mercado ibérico](artigo-0007.md)
+
+#### Secção III — Procedimento de atribuição de licença de produção
+
+[Artigo 8.º — Instrução do pedido de atribuição de licença de produção](artigo-0008.md)
+
+[Artigo 9.º — Verificação da conformidade da instrução do pedido](artigo-0009.md)
+
+[Artigo 10.º — Informação do operador da rede pública e de outras entidades](artigo-0010.md)
+
+[Artigo 11.º — Decisão do pedido de atribuição de licença de produção](artigo-0011.md)
+
+[Artigo 12.º — Concorrência de pedidos](artigo-0012.md)
+
+[Artigo 13.º — Selecção por oferta em carta fechada e por sorteio](artigo-0013.md)
+
+[Artigo 14.º — Audição dos requerentes de pedidos concorrentes](artigo-0014.md)
+
+[Artigo 15.º — Conteúdo da licença de produção e publicidade da decisão](artigo-0015.md)
+
+[Artigo 16.º — Encargos com os investimentos](artigo-0016.md)
+
+[Artigo 17.º — Princípios aplicáveis à recepção de electricidade pela rede pública](artigo-0017.md)
+
+#### Secção IV — Regime da licença de produção de electricidade em regime ordinário
+
+[Artigo 18.º — Duração da licença de produção](artigo-0018.md)
+
+[Artigo 19.º — Direitos do titular da licença de produção](artigo-0019.md)
+
+[Artigo 20.º — Deveres do titular da licença de produção](artigo-0020.md)
+
+[Artigo 21.º — Vistorias](artigo-0021.md)
+
+[Artigo 22.º — Transmissão da licença de produção](artigo-0022.md)
+
+[Artigo 23.º — Extinção da licença de produção](artigo-0023.md)
+
+[Artigo 24.º — Caducidade da licença de produção](artigo-0024.md)
+
+[Artigo 25.º — Revogação da licença de produção](artigo-0025.md)
+
+[Artigo 26.º — Recurso hierárquico](artigo-0026.md)
+
+[Artigo 27.º — Arquivo do processo de licenciamento](artigo-0027.md)
+
+#### Secção V — Responsabilidade e fiscalização
+
+[Artigo 28.º — Responsabilidade civil e criminal](artigo-0028.md)
+
+[Artigo 29.º — Seguro](artigo-0029.md)
+
+[Artigo 30.º — Participação de desastres e acidentes](artigo-0030.md)
+
+[Artigo 31.º — Fiscalização técnica](artigo-0031.md)
+
+#### Secção VI — Garantia do abastecimento e situações especiais
+
+[Artigo 32.º — Segurança do abastecimento](artigo-0032.md)
+
+[Artigo 33.º — Concursos públicos em situações especiais](artigo-0033.md)
+
+### Capítulo III — Exploração da RNT
+
+#### Secção I — Regime de exercício
+
+[Artigo 34.º — Regime de exercício da RNT](artigo-0034.md)
+
+[Artigo 35.º — Concurso](artigo-0035.md)
+
+#### Secção II — Planeamento da RNT
+
+[Artigo 36.º — Planeamento da RNT](artigo-0036.md)
+
+[Artigo 37.º — Informação a disponibilizar nos PDIRT e na caracterização da RNT](artigo-0037.md)
+
+#### Secção III — Exploração das redes de distribuição
+
+[Artigo 38.º — Regime de exercício da RND](artigo-0038.md)
+
+[Artigo 39.º — Concurso para atribuição da concessão da RND](artigo-0039.md)
+
+[Artigo 40.º — Planeamento da RND](artigo-0040.md)
+
+[Artigo 41.º — Informação a disponibilizar no PDIRD e na caracterização da RND](artigo-0041.md)
+
+[Artigo 42.º — Regime das concessões de distribuição de electricidade em BT](artigo-0042.md)
+
+[Artigo 43.º — Concurso para atribuição das concessões das redes municipais de distribuição em BT](artigo-0043.md)
+
+[Artigo 44.º — Pagamento aos municípios](artigo-0044.md)
+
+### Capítulo IV — Comercialização de electricidade
+
+#### Secção I — Disposição geral
+
+[Artigo 45.º — Condição de exercício](artigo-0045.md)
+
+#### Secção II — Procedimentos para a atribuição da licença de comercialização
+
+[Artigo 46.º — Conteúdo da licença de comercialização](artigo-0046.md)
+
+[Artigo 47.º — Atribuição da licença de comercialização](artigo-0047.md)
+
+[Artigo 48.º — Direitos e deveres dos comercializadores de electricidade](artigo-0048.md)
+
+[Artigo 49.º — Extinção e transmissão da licença de comercialização](artigo-0049.md)
+
+[Artigo 50.º — Informação sobre preços de comercialização de electricidade](artigo-0050.md)
+
+[Artigo 51.º — Reconhecimento de comercializadores](artigo-0051.md)
+
+#### Secção III — Comercializador de último recurso
+
+[Artigo 52.º — Atribuição de licença de comercialização de último recurso](artigo-0052.md)
+
+[Artigo 53.º — Direitos e deveres do comercializador de último recurso](artigo-0053.md)
+
+[Artigo 54.º — Extinção e transmissão de licença de comercialização de último recurso](artigo-0054.md)
+
+[Artigo 55.º — Aquisição de electricidade pelo comercializador de último recurso](artigo-0055.md)
+
+#### Secção IV — Mercado organizado
+
+[Artigo 56.º — Regime](artigo-0056.md)
+
+[Artigo 57.º — Operadores de mercado](artigo-0057.md)
+
+#### Secção V — Operador logístico de mudança de comercializador
+
+[Artigo 58.º — Definição](artigo-0058.md)
+
+### Capítulo V — Regulamentação
+
+[Artigo 59.º — Regulamentos](artigo-0059.md)
+
+[Artigo 60.º — Regulamento da Rede de Transporte](artigo-0060.md)
+
+[Artigo 61.º — Regulamento da Rede de Distribuição](artigo-0061.md)
+
+[Artigo 62.º — Regulamento de Acesso às Redes e às Interligações](artigo-0062.md)
+
+[Artigo 63.º — Regulamento de Operação das Redes](artigo-0063.md)
+
+[Artigo 64.º — Regulamento de Qualidade de Serviço](artigo-0064.md)
+
+[Artigo 65.º — Regulamento de Relações Comerciais](artigo-0065.md)
+
+[Artigo 66.º — Regulamento Tarifário](artigo-0066.md)
+
+[Artigo 67.º — Competência para a aprovação e a aplicação dos regulamentos](artigo-0067.md)
+
+### Capítulo VI — Disposições finais e transitórias
+
+[Artigo 68.º — Taxas administrativas](artigo-0068.md)
+
+[Artigo 69.º — Rendas aos municípios](artigo-0069.md)
+
+[Artigo 70.º — Situações transitórias decorrentes dos contratos de aquisição de energia](artigo-0070.md)
+
+[Artigo 71.º — Pedidos pendentes para produção de electricidade em regime ordinário](artigo-0071.md)
+
+[Artigo 72.º — Licenças de produção de electricidade concedidas ao abrigo de legislação anterior](artigo-0072.md)
+
+[Artigo 73.º — Atribuição das concessões](artigo-0073.md)
+
+[Artigo 74.º — Participação no capital social do operador da RNT](artigo-0074.md)
+
+[Artigo 75.º — Servidões administrativas de linhas eléctricas](artigo-0075.md)
+
+[Artigo 76.º — Caracterização das redes e do plano de investimentos da RNT](artigo-0076.md)
+
+[Artigo 77.º — Relatório de monitorização da segurança de abastecimento](artigo-0077.md)
+
+[Artigo 78.º — Apresentação do PDIRT e do PDIRD](artigo-0078.md)
+
+[Artigo 79.º — Norma revogatória](artigo-0079.md)
+
+[Artigo 80.º — Entrada em vigor](artigo-0080.md)
+
+[Anexo I — (a que se refere a alínea c) do n.º 3 do artigo 8.º) Elementos do projecto de centro electroprodutor em regime ordinário e outros elementos instrutórios do pedido](anexo-i/anexo.md)
+
+## Anexo II — (a que se refere o n.º 6 do artigo 34.º) Bases da concessão da Rede Nacional de Transporte de Electricidade
+
+### Capítulo I — Disposições e princípios gerais
+
+[Base I — Objecto da concessão](anexo-iii/base-i.md)
+
+[Base II — Âmbito da concessão](anexo-iii/base-ii.md)
+
+[Base III — Gestão técnica global do SEN](anexo-iii/base-iii.md)
+
+[Base IV — Prazo da concessão](anexo-iii/base-iv.md)
+
+[Base V — Serviço público](anexo-iii/base-v.md)
+
+[Base VI — Princípios aplicáveis às relações com os produtores, distribuidores, comercializadores e outros utilizadores das redes](anexo-iii/base-vi.md)
+
+### Capítulo II — Bens e meios afectos à concessão
+
+[Base VII — Bens da concessão](anexo-iii/base-vii.md)
+
+[Base VIII — Instalações da rede de muito alta tensão](anexo-iii/base-viii.md)
+
+[Base IX — Interligações da RNT](anexo-iii/base-ix.md)
+
+[Base X — Instalações do despacho nacional](anexo-iii/base-x.md)
+
+[Base XI — Inventário do património](anexo-iii/base-xi.md)
+
+[Base XII — Manutenção dos bens e meios afectos à concessão](anexo-iii/base-xii.md)
+
+[Base XIII — Propriedade ou posse dos bens](anexo-iii/base-xiii.md)
+
+### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+[Base XIV — Obrigações da concessionária](anexo-iii/base-xiv.md)
+
+[Base XV — Obrigação de recepção e de entrega de electricidade](anexo-iii/base-xv.md)
+
+[Base XVI — Interrupções por razões de interesse público ou de serviço](anexo-iii/base-xvi.md)
+
+[Base XVII — Interrupção por facto imputável ao distribuidor ou ao cliente](anexo-iii/base-xvii.md)
+
+[Base XVIII — Interrupção da recepção de electricidade de centros electroprodutores](anexo-iii/base-xviii.md)
+
+[Base XIX — Projectos](anexo-iii/base-xix.md)
+
+[Base XX — Normas gerais relativas ao atravessamento de terrenos públicos ou de particulares](anexo-iii/base-xx.md)
+
+[Base XXI — Cumprimento dos regulamentos](anexo-iii/base-xxi.md)
+
+[Base XXII — Informações](anexo-iii/base-xxii.md)
+
+[Base XXIII — Fiscalização](anexo-iii/base-xxiii.md)
+
+[Base XXIV — Auditoria](anexo-iii/base-xxiv.md)
+
+[Base XXV — Responsabilidade civil](anexo-iii/base-xxv.md)
+
+[Base XXVI — Medidas de protecção](anexo-iii/base-xxvi.md)
+
+### Capítulo IV — Direitos da concessionária
+
+[Base XXVII — Utilização do domínio público](anexo-iii/base-xxvii.md)
+
+[Base XXVIII — Expropriações e servidões](anexo-iii/base-xxviii.md)
+
+[Base XXIX — Remuneração](anexo-iii/base-xxix.md)
+
+### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+[Base XXX — Caução](anexo-iii/base-xxx.md)
+
+[Base XXXI — Responsabilidade da concessionária por incumprimento](anexo-iii/base-xxxi.md)
+
+[Base XXXII — Multas contratuais](anexo-iii/base-xxxii.md)
+
+[Base XXXIII — Sequestro](anexo-iii/base-xxxiii.md)
+
+### Capítulo VI — Alteração e extinção do contrato de concessão
+
+[Base XXXIV — Alteração do contrato de concessão](anexo-iii/base-xxxiv.md)
+
+[Base XXXV — Extinção da concessão](anexo-iii/base-xxxv.md)
+
+[Base XXXVI — Rescisão do contrato por incumprimento](anexo-iii/base-xxxvi.md)
+
+[Base XXXVII — Resgate da concessão](anexo-iii/base-xxxvii.md)
+
+[Base XXXVIII — Extinção da concessão por decurso do prazo](anexo-iii/base-xxxviii.md)
+
+[Base XXXIX — Procedimento para termo da concessão](anexo-iii/base-xxxix.md)
+
+[Base XL — Transmissão e oneração da concessão](anexo-iii/base-xl.md)
+
+### Capítulo VII — Composição de litígios
+
+[Base XLI — Litígios entre o concedente e a concessionária](anexo-iii/base-xli.md)
+
+[Base XLII — Litígios entre a concessionária e os utilizadores da rede de transporte](anexo-iii/base-xlii.md)
+
+[Base XLIII — Disposição transitória](anexo-iii/base-xliii.md)
+
+## Anexo III — (a que se refere o n.º 6 do artigo 38.º) Bases da concessão da Rede Nacional de Distribuição de Electricidade em Média e Alta Tensão
+
+### Capítulo I — Disposições e princípios gerais
+
+[Base I — Objecto da concessão](anexo-iv/base-i.md)
+
+[Base II — Âmbito da concessão](anexo-iv/base-ii.md)
+
+[Base III — Prazo da concessão](anexo-iv/base-iii.md)
+
+[Base IV — Serviço público](anexo-iv/base-iv.md)
+
+[Base V — Princípios aplicáveis às relações com a concessionária da RNT, produtores, distribuidores em BT, comercializadores e outros utilizadores das redes](anexo-iv/base-v.md)
+
+### Capítulo II — Bens e meios afectos à concessão
+
+[Base VI — Bens da concessão](anexo-iv/base-vi.md)
+
+[Base VII — Instalações da rede de média e alta tensão](anexo-iv/base-vii.md)
+
+[Base VIII — Interligações da RND](anexo-iv/base-viii.md)
+
+[Base IX — Inventário do património](anexo-iv/base-ix.md)
+
+[Base X — Manutenção dos bens e meios afectos à concessão](anexo-iv/base-x.md)
+
+[Base XI — Propriedade ou posse dos bens](anexo-iv/base-xi.md)
+
+### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+[Base XII — Obrigações da concessionária](anexo-iv/base-xii.md)
+
+[Base XIII — Obrigação de recepção e de entrega de electricidade](anexo-iv/base-xiii.md)
+
+[Base XIV — Interrupções por razões de interesse público ou de serviço](anexo-iv/base-xiv.md)
+
+[Base XV — Interrupção por facto imputável ao distribuidor ou ao cliente](anexo-iv/base-xv.md)
+
+[Base XVI — Interrupção da recepção de centros electroprodutores](anexo-iv/base-xvi.md)
+
+[Base XVII — Projectos](anexo-iv/base-xvii.md)
+
+[Base XVIII — Normas gerais relativas ao atravessamento de terrenos públicos ou de particulares](anexo-iv/base-xviii.md)
+
+[Base XIX — Cumprimento dos regulamentos](anexo-iv/base-xix.md)
+
+[Base XX — Informações](anexo-iv/base-xx.md)
+
+[Base XXI — Fiscalização](anexo-iv/base-xxi.md)
+
+[Base XXII — Auditoria](anexo-iv/base-xxii.md)
+
+[Base XXIII — Responsabilidade civil](anexo-iv/base-xxiii.md)
+
+[Base XXIV — Medidas de protecção](anexo-iv/base-xxiv.md)
+
+### Capítulo IV — Direitos da concessionária
+
+[Base XXV — Utilização do domínio público](anexo-iv/base-xxv.md)
+
+[Base XXVI — Expropriações e servidões](anexo-iv/base-xxvi.md)
+
+[Base XXVII — Remuneração](anexo-iv/base-xxvii.md)
+
+### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+[Base XXVIII — Caução](anexo-iv/base-xxviii.md)
+
+[Base XXIX — Responsabilidade da concessionária por incumprimento](anexo-iv/base-xxix.md)
+
+[Base XXX — Multas contratuais](anexo-iv/base-xxx.md)
+
+[Base XXXI — Sequestro](anexo-iv/base-xxxi.md)
+
+### Capítulo VI — Alteração e extinção do contrato de concessão
+
+[Base XXXII — Alteração do contrato de concessão](anexo-iv/base-xxxii.md)
+
+[Base XXXIII — Extinção da concessão](anexo-iv/base-xxxiii.md)
+
+[Base XXXIV — Rescisão do contrato por incumprimento](anexo-iv/base-xxxiv.md)
+
+[Base XXXV — Resgate da concessão](anexo-iv/base-xxxv.md)
+
+[Base XXXVI — Extinção da concessão por decurso do prazo](anexo-iv/base-xxxvi.md)
+
+[Base XXXVII — Procedimento para termo da concessão](anexo-iv/base-xxxvii.md)
+
+[Base XXXVIII — Transmissão e oneração de concessão](anexo-iv/base-xxxviii.md)
+
+### Capítulo VII — Composição de litígios
+
+[Base XXXIX — Litígios entre o concedente e a concessionária](anexo-iv/base-xxxix.md)
+
+[Base XL — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-iv/base-xl.md)
+
+## Anexo IV — (a que se refere o n.º 5 do artigo 42.º) Bases das concessões da rede de distribuição de electricidade em baixa tensão
+
+### Capítulo I — Disposições e princípios gerais
+
+[Base I — Objecto da concessão](anexo-v/base-i.md)
+
+[Base II — Âmbito da concessão](anexo-v/base-ii.md)
+
+[Base III — Prazo da concessão](anexo-v/base-iii.md)
+
+[Base IV — Serviço público](anexo-v/base-iv.md)
+
+[Base V — Princípios aplicáveis às relações com os produtores, o distribuidor em AT e MT, os comercializadores e outros utilizadores das redes](anexo-v/base-v.md)
+
+[Base VI — Contrato de concessão](anexo-v/base-vi.md)
+
+[Base VII — Remuneração das concessões](anexo-v/base-vii.md)
+
+### Capítulo II — Bens e meios afectos à concessão
+
+[Base VIII — Bens da concessão](anexo-v/base-viii.md)
+
+[Base IX — Instalações da rede de baixa tensão](anexo-v/base-ix.md)
+
+[Base X — Inventário do património](anexo-v/base-x.md)
+
+[Base XI — Manutenção dos bens e meios afectos à concessão](anexo-v/base-xi.md)
+
+[Base XII — Propriedade ou posse dos bens](anexo-v/base-xii.md)
+
+### Capítulo III — Obrigações, responsabilidades e fiscalização da concessionária
+
+[Base XIII — Obrigações da concessionária](anexo-v/base-xiii.md)
+
+[Base XIV — Obrigação de recepção e de entrega de electricidade](anexo-v/base-xiv.md)
+
+[Base XV — Interrupções por razões de interesse público ou de serviço](anexo-v/base-xv.md)
+
+[Base XVI — Interrupção por facto imputável ao distribuidor ou ao cliente](anexo-v/base-xvi.md)
+
+[Base XVII — Interrupção da recepção de produtores em BT](anexo-v/base-xvii.md)
+
+[Base XVIII — Planos de desenvolvimento](anexo-v/base-xviii.md)
+
+[Base XIX — Projectos](anexo-v/base-xix.md)
+
+[Base XX — Normas gerais relativas ao atravessamento de terrenos públicos ou de particulares](anexo-v/base-xx.md)
+
+[Base XXI — Cumprimento dos regulamentos](anexo-v/base-xxi.md)
+
+[Base XXII — Informações](anexo-v/base-xxii.md)
+
+[Base XXIII — Fiscalização](anexo-v/base-xxiii.md)
+
+[Base XXIV — Auditoria](anexo-v/base-xxiv.md)
+
+[Base XXV — Responsabilidade civil](anexo-v/base-xxv.md)
+
+[Base XXVI — Medidas de protecção](anexo-v/base-xxvi.md)
+
+### Capítulo IV — Direitos da concessionária
+
+[Base XXVII — Utilização do domínio público](anexo-v/base-xxvii.md)
+
+[Base XXVIII — Expropriações e servidões](anexo-v/base-xxviii.md)
+
+[Base XXIX — Remuneração](anexo-v/base-xxix.md)
+
+### Capítulo V — Garantias do cumprimento do contrato de concessão
+
+[Base XXX — Caução](anexo-v/base-xxx.md)
+
+[Base XXXI — Responsabilidade da concessionária por incumprimento](anexo-v/base-xxxi.md)
+
+[Base XXXII — Multas contratuais](anexo-v/base-xxxii.md)
+
+[Base XXXIII — Sequestro](anexo-v/base-xxxiii.md)
+
+### Capítulo VI — Alteração e extinção do contrato de concessão
+
+[Base XXXIV — Alteração do contrato de concessão](anexo-v/base-xxxiv.md)
+
+[Base XXXV — Extinção da concessão](anexo-v/base-xxxv.md)
+
+[Base XXXVI — Rescisão do contrato por incumprimento](anexo-v/base-xxxvi.md)
+
+[Base XXXVII — Resgate da concessão](anexo-v/base-xxxvii.md)
+
+[Base XXXVIII — Extinção da concessão por decurso do prazo](anexo-v/base-xxxviii.md)
+
+[Base XXXIX — Procedimento para termo da concessão](anexo-v/base-xxxix.md)
+
+[Base XL — Transmissão e oneração de concessão](anexo-v/base-xl.md)
+
+### Capítulo VII — Composição de litígios
+
+[Base XLI — Litígios entre o concedente e a concessionária](anexo-v/base-xli.md)
+
+[Base XLII — Litígios entre a concessionária e os utilizadores da rede de distribuição](anexo-v/base-xlii.md)
+
+[Anexo V — [a que se refere a alínea b) do n.º 2 do artigo 48.º] Medidas de protecção dos consumidores](anexo-vii/anexo.md)
