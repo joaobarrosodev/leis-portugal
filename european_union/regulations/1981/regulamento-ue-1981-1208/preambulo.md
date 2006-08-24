@@ -1,23 +1,9 @@
-de 28 de Abril de 1981
+> 1981R1208 — PT — 24.08.2006 — 002.001
 
-que estabelece a grelha comunitária de classificação das carcaças de bovinos adultos
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31981R1208) [REGULAMENTO (CEE) N.º 1208/81 DO CONSELHO](http://publications.europa.eu/resource/celex/31981R1208) [de 28 de Abril de 1981](http://publications.europa.eu/resource/celex/31981R1208) [que estabelece a grelha comunitária de classificação das carcaças de bovinos adultos](http://publications.europa.eu/resource/celex/31981R1208) (JO L 123, 7.5.1981, p.3)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) n.º 805/68 do Conselho de 27 de Junho de 1968, que estabelece a organização comum de mercado no sector da carne de bovino ([^1^](http://publications.europa.eu/resource/cellar/93689f58-80b1-4b3c-8ac3-5d193303284f.0017.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Acto de Adesão de 1979,
-
-Tendo em conta o Regulamento (CEE) n.º 1358/80 do Conselho, de 5 de Junho de 1980, que fixa, para a campanha de comercialização de 1980/1981, o preço de orientação e o preço de intervenção dos bovinos adultos e relativo ao estabelecimento de uma grelha comunitária de classificação das carcaças de bovinos adultos ([^2^](http://publications.europa.eu/resource/cellar/93689f58-80b1-4b3c-8ac3-5d193303284f.0017.03/DOC_1#E0002)) e, nomeadamente, o n.º 1 do seu artigo 4.º,
-
-Tendo em conta a proposta da Comissão,
-
-Considerando que o Regulamento (CEE) n.º 1358/80 previu que as verificações de cotações e as medidas de intervenção no sector da carne de bovino são efectuadas a partir de uma grelha comunitária de classificação das carcaças dos bovinos adultos;
-
-Considerando que a classificação deve ser efectuada com base na conformação e no estado da gordura; que a utilização combinada destes dois critérios permite dividir as carcaças de bovinos adultos em classes; que as carcaças assim classificadas devem ser objecto de uma identificação;
-
-Considerando que, com vista a garantir que o presente regulamento será homogeneamente aplicado na Comunidade, é necessário prever verificações in *loco por* um comité de controlo comunitário;
-
-Considerando que, dados os problemas práticos suscitados pela concretização nos Estados-membros da grelha comunitária de classificação, é necessário prever que seja aplicada progressivamente,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 1183/2006 do Conselho de 24 de Julho de 2006](http://publications.europa.eu/resource/celex/32006R1183) — L 214 — 1 — 4.8.2006
