@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1962-04-20 | Regulamento nº 26 relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos |
+| 2006-08-24 | leis-portugal (ato por identificar) |
