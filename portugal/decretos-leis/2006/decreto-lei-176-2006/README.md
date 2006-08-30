@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 176/2006
+
+Estabelece o regime jurídico dos medicamentos de uso humano, transpondo a Directiva n.º 2001/83/CE, do Parlamento
+
+- Identificador: `pt:dre:540387:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2006-34530575)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2006/decreto-lei-176-2006.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2006-08-30 | Decreto-Lei n.º 176/2006 |

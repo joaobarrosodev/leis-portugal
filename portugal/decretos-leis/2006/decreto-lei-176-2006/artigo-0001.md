@@ -1,0 +1,19 @@
+###### Artigo 1.º — Objecto
+
+1 - O presente decreto-lei estabelece o regime jurídico a que obedece a autorização de introdução no mercado e suas alterações, o fabrico, a importação, a exportação, a comercialização, a rotulagem e informação, a publicidade, a farmacovigilância e a utilização dos medicamentos para uso humano e respectiva inspecção, incluindo, designadamente, os medicamentos homeopáticos, os medicamentos radiofarmacêuticos e os medicamentos tradicionais à base de plantas.
+
+2 - O presente decreto-lei transpõe:
+
+a) A Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>, do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano, adiante designada por Directiva n.º 2001/83;
+
+b) O artigo 31.º da Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0098" title="Link para Directiva da Comunidade Europeia">2002/98/CE</a>, do Parlamento Europeu e do Conselho, de 27 de Janeiro de 2003, que estabelece normas de qualidade e segurança em relação à colheita, análise, processamento, armazenamento e distribuição de sangue humano e de componentes sanguíneos e que altera a Directiva n.º 2001/83;
+
+c) A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0063" title="Link para Directiva da Comunidade Europeia">2003/63/CE</a>, da Comissão, de 25 de Junho de 2003, que altera a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+
+d) A Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0094" title="Link para Directiva da Comunidade Europeia">2003/94/CE</a>, da Comissão, de 8 de Outubro de 2003, que estabelece princípios e directrizes das boas práticas de fabrico de medicamentos para uso humano e de medicamentos experimentais para uso humano;
+
+e) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0024" title="Link para Directiva da Comunidade Europeia">2004/24/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que altera, em relação aos medicamentos tradicionais à base de plantas, a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>;
+
+f) A Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0027" title="Link para Directiva da Comunidade Europeia">2004/27/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que alterou a Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0083" title="Link para Directiva da Comunidade Europeia">2001/83/CE</a>.
+
+3 - Os anexos ao presente decreto-lei fazem dele parte integrante.
