@@ -6,7 +6,7 @@
 
 Tais medidas podem prever um coberto vegetal. Nesse caso, as medidas devem garantir que o coberto vegetal não possa ser utilizado para a produção de sementes nem, [em caso algum,] para fins agrícolas antes de 31 de Agosto, nem, até ao dia 15 de Janeiro seguinte, dar origem a uma produção vegetal destinada a ser comercializada.
 
-3. O disposto no n.º 2 não é aplicável às superfícies retiradas ou florestadas nos termos dos artigos 22.º, 23.º, 24.º e 31.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/44ec11a5-89e2-440d-b45f-a8da040f26ba.0010.03/DOC_1#E0009)) e contabilizadas para efeitos da obrigação de retirada de terras, quando as medidas referidas no n.º 2 se revelem incompatíveis com as exigências ambientais ou de florestação previstas nesses artigos.
+3. O disposto no n.º 2 não é aplicável às superfícies retiradas ou florestadas nos termos dos artigos 22.º, 23.º, 24.º e 31.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/4170b8b1-3959-4992-8996-891f8945636b.0016.03/DOC_1#E0009)) e contabilizadas para efeitos da obrigação de retirada de terras, quando as medidas referidas no n.º 2 se revelem incompatíveis com as exigências ambientais ou de florestação previstas nesses artigos.
 
 4. Para efeitos do n.º 2 do artigo 54.º e do artigo 61.º do Regulamento (CE) n.º 1782/2003, as terras afectadas a pastagens permanentes em 2003 serão:
 

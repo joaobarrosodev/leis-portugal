@@ -4,9 +4,9 @@ Para efeitos do título III do Regulamento (CE) n.º 1782/2003 e do presente reg
 
 a) «Superfície agrícola»: a superfície total das terras aráveis, pastagens permanentes e culturas permanentes;
 
-b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/44ec11a5-89e2-440d-b45f-a8da040f26ba.0010.03/DOC_1#E0002));
+b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/4170b8b1-3959-4992-8996-891f8945636b.0016.03/DOC_1#E0002));
 
-c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros definidos no Anexo I, ponto G/05, da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/44ec11a5-89e2-440d-b45f-a8da040f26ba.0010.03/DOC_1#E0003)), e a talhadia de rotação curta (código NC Ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
+c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros definidos no Anexo I, ponto G/05, da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4170b8b1-3959-4992-8996-891f8945636b.0016.03/DOC_1#E0003)), e a talhadia de rotação curta (código NC Ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
 
 d) «Culturas plurianuais»: as culturas e viveiros dos seguintes produtos:
 

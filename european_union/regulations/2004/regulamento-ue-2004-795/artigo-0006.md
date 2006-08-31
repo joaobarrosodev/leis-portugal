@@ -8,7 +8,7 @@
 
 O valor unitário de cada direito aos pagamento que já possua pode ser aumentado, no limite da média regional referida no n.º 4.
 
-O n.º 8 do artigo 42.º do Regulamento (CE) n.º 1782/2003 é aplicável aos direitos ao pagamento cujo valor unitário tenha sido aumentado de mais de 20 % em conformidade com o segundo parágrafo do presente número.
+O n.º 8, primeiro parágrafo, do artigo 42.º do Regulamento (CE) n.º 1782/2003 é aplicável aos direitos ao pagamento cujo valor unitário tenha sido aumentado de mais de 20 % em conformidade com o segundo parágrafo do presente número. O n.º 8, segundo parágrafo, do artigo 42.º do referido regulamento é aplicável apenas ao aumento do valor dos direitos ao pagamento cujo valor unitário tenha sido aumentado de mais de 20 %, em conformidade com o segundo parágrafo do presente número.
 
 4. A média regional será estabelecida pelos Estados-Membros ao nível territorial adequado, de acordo com critérios objectivos e de uma forma que assegure a igualdade de tratamento dos agricultores e evite distorções do mercado e da concorrência. Essa média regional será estabelecida numa data a fixar pelos Estados-Membros. Pode ser revista anualmente. Será baseada no valor dos direitos ao pagamento atribuídos aos agricultores na região em causa. Não será diferenciada por sector de produção.
 
