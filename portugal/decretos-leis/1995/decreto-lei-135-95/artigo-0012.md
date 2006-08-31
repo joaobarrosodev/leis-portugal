@@ -30,4 +30,6 @@ d) Denominação social ou nome e identificação da sede social ou residência 
 
 4 - Para os efeitos previstos na alínea f) do n.º 1, os estabelecimentos de distribuição por grosso de medicamentos de uso humano devem dispor de um plano de emergência que permita a imediata e efectiva retirada do mercado de um medicamento.
 
+> Revogado pelo/a Artigo 204.º do/a [Decreto-Lei n.º 176/2006 - Diário da República n.º 167/2006, Série I de 2006-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387), em vigor a partir de 2006-08-31
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 134/2005 - Diário da República n.º 156/2005, Série I-A de 2005-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2005-243692), em vigor a partir de 2005-09-15

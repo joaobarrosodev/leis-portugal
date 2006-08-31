@@ -27,3 +27,5 @@ e) A venda directa ao público de medicamentos de uso humano por estabelecimento
 5 - A aplicação das coimas compete ao conselho de administração do INFARMED.
 
 6 - O produto das coimas reverte em 60% para o Estado e em 40% para o INFARMED.
+
+> Revogado pelo/a Artigo 204.º do/a [Decreto-Lei n.º 176/2006 - Diário da República n.º 167/2006, Série I de 2006-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2006-540387), em vigor a partir de 2006-08-31
