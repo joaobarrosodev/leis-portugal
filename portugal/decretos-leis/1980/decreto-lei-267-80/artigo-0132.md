@@ -1,5 +1,7 @@
-###### Artigo 131.º — (Utilização indevida de denominação, sigla ou símbolo)
+###### Artigo 132.º — (Utilização indevida de denominação, sigla ou símbolo)
 
-Aquele que durante a campanha eleitoral utilizar a denominação, a sigla ou o símbolo do partido ou coligação com o intuito de o prejudicar ou injuriar será punido com prisão até um ano e multa de 1000$00 a 5000$00.
+Aquele que durante a campanha eleitoral utilizar a denominação, a sigla ou o símbolo do partido ou coligação com o intuito de o prejudicar ou injuriar é punido com prisão até 1 ano e multa de (euro) 100 a (euro) 500.
+
+> Republicado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

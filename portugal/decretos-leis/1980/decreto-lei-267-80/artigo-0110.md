@@ -1,4 +1,4 @@
-###### Artigo 109.º — (Assembleia de apuramento geral)
+###### Artigo 110.º — (Assembleia de apuramento geral)
 
 1 - A assembleia de apuramento geral será composta por:
 
@@ -19,5 +19,7 @@ e) O secretário judicial da Secretaria Judicial do Tribunal de Ponta Delgada, q
 4 - Os cidadãos que façam parte da assembleia de apuramento geral são dispensados do dever de comparência ao respectivo emprego ou serviço durante o período de funcionamento daquela, sem prejuízo de todos os seus direitos ou regalias, incluindo o direito à retribuição, desde que provem o exercício de funções através de documento assinado pelo presidente da assembleia.
 
 5 - No caso de realização simultânea de eleição do Presidente da República ou da Assembleia da República, presidirá à assembleia de apuramento geral o juiz da comarca da sede dos serviços do membro do Governo Regional com competência em matéria eleitoral e servirá de secretário o respectivo secretário judicial.
+
+> Republicado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

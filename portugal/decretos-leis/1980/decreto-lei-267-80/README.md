@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-12-01 | Lei n.º 72/93 |
 | 2000-07-15 | Declaração de Rectificação n.º 9/2000 e mais 1 ato |
 | 2001-08-30 | Lei Orgânica n.º 5/2006 e mais 1 ato |
+| 2006-09-01 | Lei Orgânica n.º 5/2006 |

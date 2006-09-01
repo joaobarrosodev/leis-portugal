@@ -2,12 +2,16 @@
 
 1 - Em cada círculo eleitoral serão eleitos dois deputados e mais um por cada 6000 eleitores ou fracção superior a 1000.
 
-2 - A Comissão Nacional de Eleições publica no Diário da República, 1.ª série, entre os 60 e os 55 dias anteriores à data marcada para a realização das eleições, um mapa com o número de deputados e a sua distribuição pelos círculos.
+2 - O círculo regional de compensação elege cinco deputados.
 
-3 - Quando as eleições sejam marcadas com antecedência inferior a 60 dias, a Comissão Nacional de Eleições faz publicar o mapa com o número e a distribuição dos deputados entre os 55 dias e os 53 dias anteriores ao dia marcado para a realização das eleições.
+3 - A Comissão Nacional de Eleições publica no Diário da República, 1.ª série, entre os 60 e os 55 dias anteriores à data marcada para a realização das eleições, um mapa com o número de deputados e a sua distribuição pelos círculos.
 
-4 - O mapa referido nos números anteriores é elaborado com base no número de eleitores segundo a última actualização do recenseamento.
+4 - Quando as eleições sejam marcadas com antecedência inferior a 60 dias, a Comissão Nacional de Eleições faz publicar o mapa com o número e a distribuição dos deputados entre os 55 dias e os 53 dias anteriores ao dia marcado para a realização das eleições.
+
+5 - O mapa referido nos números anteriores é elaborado com base no número de eleitores segundo a última actualização do recenseamento.
 
 > Nota: [Resolução n.º 68/82 - Diário da República n.º 93/1982, Série I de 1982-04-22](https://diariodarepublica.pt/dr/detalhe/resolucao/68-1982-606538) A Resolução n.º 68/82, de 22 de abril, declarou com força obrigatória geral, a inconstitucionalidade do n.º 2 do presente artigo 13.º, por contrariar o princípio da soberania popular, tal como a Constituição o configura na sua particular dimensão regional, o princípio da unidade da cidadania e o princípio da unidade do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

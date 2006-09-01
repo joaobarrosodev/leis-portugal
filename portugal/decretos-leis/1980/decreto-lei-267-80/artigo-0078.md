@@ -1,11 +1,27 @@
-###### Artigo 78.º — (Fiscalização das contas)
+###### Artigo 78.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva
 
-1 - No prazo máximo de sessenta dias a partir da proclamação oficial dos resultados, cada partido político deve prestar contas discriminadas da sua campanha eleitoral à Comissão Nacional de Eleições e fazê-las publicar num dos jornais diários mais lidos na Região.
+1 - Qualquer eleitor que esteja nas condições previstas nas alíneas a), b), c) e g) do n.º 1 do artigo anterior pode dirigir-se ao presidente da câmara do município em cuja área se encontre recenseado, entre o 10.º e o 5.º dias anteriores ao da eleição, manifestando a sua vontade de exercer antecipadamente o direito de sufrágio.
 
-2 - A Comissão Nacional de Eleições deve apreciar, no prazo de sessenta dias, a regularidade das receitas e despesas e fazer publicar a sua apreciação num dos jornais diários mais lidos na Região.
+2 - O eleitor identifica-se por forma idêntica à prevista nos n.os 1 e 2 do artigo 96.º e faz prova do impedimento invocado, apresentando documentos autenticados pelo seu superior hierárquico ou pela entidade patronal, consoante os casos.
 
-3 - Se a Comissão Nacional de Eleições verificar qualquer irregularidade nas contas, deve notificar o partido político para apresentar, no prazo de quinze dias, novas contas regularizadas. Sobre as novas contas deve a Comissão pronunciar-se no prazo de quinze dias.
+3 - O presidente da câmara entrega ao eleitor um boletim de voto e dois sobrescritos.
 
-4 - Se o partido político não prestar contas no prazo fixado no n.º 1, não apresentar novas contas regularizadas nos termos e no prazo do n.º 3 ou se a Comissão Nacional de Eleições concluir que houve infracção ao disposto nos artigos 75.º a 77.º, deverá fazer a respectiva participação à entidade competente.
+4 - Um dos sobrescritos, de cor branca, destina-se a receber o boletim de voto e o outro, de cor azul, a conter o sobrescrito anterior e o documento comprovativo a que se refere o n.º 2.
 
-> Revogado pelo/a Artigo 28.º do/a [Lei n.º 72/93 - Diário da República n.º 280/1993, 1º Suplemento, Série I-A de 1993-11-30](https://diariodarepublica.pt/dr/detalhe/lei/72-1993-428825), em vigor a partir de 1993-12-01
+5 - O eleitor preenche o boletim em condições que garantam o segredo de voto, dobra-o em quatro, introduzindo-o no sobrescrito de cor branca, que fecha adequadamente.
+
+6 - Em seguida, o sobrescrito de cor branca é introduzido no sobrescrito de cor azul fechado, lacrado e assinado no verso, de forma legível, pelo presidente da câmara municipal e pelo eleitor.
+
+7 - O presidente da câmara municipal entrega ao eleitor recibo comprovativo do exercício do direito de voto de modelo anexo a esta lei, do qual constem o seu nome, residência, número do bilhete de identidade e assembleia de voto a que pertence, bem como o respectivo número de inscrição no recenseamento, sendo o documento assinado pelo presidente da câmara e autenticado com o carimbo ou selo branco do município.
+
+8 - O presidente da câmara municipal elabora uma acta das operações efectuadas, nela mencionando expressamente o nome, o número de inscrição e a freguesia onde o eleitor se encontra inscrito, enviando cópia da mesma à assembleia de apuramento geral.
+
+9 - O presidente da câmara municipal envia, pelo seguro do correio, o sobrescrito azul à mesa da assembleia de voto em que o eleitor deveria exercer o direito de sufrágio, ao cuidado da respectiva junta de freguesia, até ao 4.º dia anterior ao da realização da eleição.
+
+10 - A junta de freguesia remete os votos recebidos ao presidente da mesa da assembleia de voto até à hora prevista no artigo 41.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2001-08-30
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 2/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2001-515638), em vigor a partir de 2001-08-30
+
+> Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

@@ -8,7 +8,7 @@
 
 a) Não estão abrangidos por qualquer inelegibilidade;
 
-b) Não se candidatam por qualquer outro círculo eleitoral nem figuram em mais nenhuma lista de candidatura;
+b) Não se candidatam por qualquer outro círculo eleitoral nem figuram em mais nenhuma lista de candidatura, sem prejuízo da candidatura relativa ao círculo regional de compensação;
 
 c) Aceitam a candidatura pelo partido ou coligação eleitoral proponente da lista;
 
@@ -16,12 +16,14 @@ d) Concordam com o mandatário indicado na lista.
 
 4 - Cada lista é instruída com os seguintes documentos:
 
-a) Certidão, ou pública-forma da certidão, do Tribunal Constitucional, comprovativa do registo do partido político e da respectiva data, e ainda, no caso de lista apresentada por coligação, documentos comprovativos dos requisitos exigidos no n.º 1 do artigo 22.º
+a) Certidão, ou pública-forma de certidão, do Tribunal Constitucional comprovativa do registo do partido político e da respectiva data e ainda, no caso de lista apresentada por coligação, documentos comprovativos dos requisitos exigidos no n.º 1 do artigo 22.º;
 
-b) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos, bem como do mandatário, identificando-os em função dos elementos referidos no n.º 2;
+b) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos, bem como do mandatário, identificando-os em função dos elementos referidos no n.º 2.
 
-c) Atestado de residência de cada um dos candidatos comprovativo da residência habitual na Região há mais de dois anos.
+5 - Para além do disposto nos números anteriores, a lista relativa ao círculo regional de compensação é instruída com cópias das listas dos círculos de ilha donde também constem os candidatos ao círculo regional de compensação.
 
 > Nota: [Acórdão n.º 136/90 - Diário da República n.º 126/1990, Série I de 1990-06-01](https://diariodarepublica.pt/dr/detalhe/acordao/136-1990-574876) Declarada a inconstitucionalidade, com força obrigatória geral, da al. c) do nº 4 do presente artigo, pelo Acórdão 136/90.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15
