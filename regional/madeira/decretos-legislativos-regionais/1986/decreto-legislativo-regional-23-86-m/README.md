@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-10-04 | Decreto Legislativo Regional n.º 23/86/M |
+| 2006-09-01 | leis-portugal (ato por identificar) |
