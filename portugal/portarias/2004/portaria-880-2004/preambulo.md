@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal de Reguengos de Monsaraz (processo n.º 3687-DGRF), pelo período de seis anos, e transferida a sua gestão para a Câmara Municipal de Reguengos de Monsaraz, com o número de pessoa colectiva 680003711 e sede na Praça da Liberdade, 7200-370 Reguengos de Monsaraz.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Reguengos de Monsaraz, com a área de 2605 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia e município de Reguengos de Monsaraz, com a área de 2714 ha.
+
+> Alterado pelo/a [Portaria n.º 859/2006](https://diariodarepublica.pt/dr/detalhe/portaria/859-2006-540787), publicado em 2006-08-28.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
