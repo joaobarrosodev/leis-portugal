@@ -2,9 +2,7 @@
 
 1 - Da receita de cada concurso, constituída pelo montante total das apostas admitidas e das apostas anuladas sem direito a restituição, é destinada a prémios a importância correspondente a 50%, conforme previsto no n.º 2 do artigo 8.º do Decreto-Lei n.º 210/2004, de 20 de Agosto.
 
-2 - Da importância prevista no número anterior, 16% destinam-se a um fundo de reserva para incrementar o valor do 1.º prémio.
-
-3 - A importância destinada a prémios, depois de deduzidos os montantes referidos no número anterior, é dividida em 12 partes, da seguinte forma:
+2 - A importância destinada a prémios, calculada nos termos do número anterior, é repartida por um fundo de reserva destinado a incrementar o 1.º prémio e por 12 categorias de prémios, nos termos seguintes:
 
 a) 22% para o 1.º prémio;
 
@@ -28,9 +26,11 @@ j) 4,70% para o 10.º prémio;
 
 l) 10,10% para o 11.º prémio;
 
-m) 24% para o 12.º prémio.
+m) 24% para o 12.º prémio;
 
-4 - Têm direito a prémio as apostas que apresentem os seguintes prognósticos:
+n) 16% para o fundo de reserva destinado a incrementar o 1.º prémio.
+
+3 - Têm direito a prémio as apostas que apresentem os seguintes prognósticos:
 
 a) Ao 1.º, as que tenham prognosticado os cinco números extraídos no 1.º sorteio e os dois números extraídos no 2.º sorteio;
 
@@ -56,12 +56,18 @@ l) Ao 11.º, as que tenham prognosticado um dos cinco números extraídos no 1.�
 
 m) Ao 12.º, as que tenham prognosticado dois dos cinco números extraídos no 1.º sorteio e um dos dois números extraídos no 2.º sorteio.
 
-5 - Os prémios a que têm direito as apostas múltiplas, nas condições do número anterior, constam da tabela do anexo II.
+4 - Os prémios a que têm direito as apostas múltiplas, nas condições do número anterior, constam da tabela do anexo II.
 
-6 - Quando não forem escrutinadas apostas com direito ao 1.º prémio, o montante a ele destinado acresce ao montante do 1.º prémio do concurso da semana imediatamente seguinte.
+5 - Quando não forem escrutinadas apostas com direito ao 1.º prémio, o montante a ele destinado acresce ao montante do 1.º prémio do concurso da semana imediatamente seguinte, até ao máximo de 12 concursos consecutivos.
 
-7 - Quando não forem escrutinadas apostas com direito a qualquer outra categoria de prémios diferente da primeira, o montante a ele destinado acresce ao montante da categoria imediatamente inferior do mesmo concurso.
+6 - Quando não forem escrutinadas apostas com direito a qualquer outra categoria de prémios diferentes da primeira, o montante a ele destinado acresce ao montante de categoria imediatamente inferior do mesmo concurso.
 
-8 - Quando não forem escrutinadas apostas com direito ao 12.º prémio, o montante a ele destinado acresce ao montante do 1.º prémio do concurso da semana imediatamente seguinte.
+7 - Quando não forem escrutinadas apostas com direito ao 12.º prémio, o montante a ele destinado acresce ao montante do 1.º prémio do concurso da semana imediatamente seguinte.
 
-9 - A importância de cada prémio é repartida em quinhões iguais, pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 3, arredondados para a quantia em cêntimos imediatamente inferior.
+8 - A importância de cada prémio é repartida em quinhões iguais pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 2, arredondados para a quantia em cêntimos imediatamente inferior.
+
+9 - No 12.º concurso consecutivo sem que tenha sido atribuído o 1.º prémio, o montante total acumulado durante as 12 semanas acresce ao montante do 2.º prémio ou, caso este não seja atribuído, ao montante do prémio da categoria imediatamente inferior em que haja, pelo menos, uma aposta premiada nesse concurso.
+
+10 - Quando na situação prevista no número anterior não forem escrutinadas apostas premiadas em qualquer categoria de prémios, o montante total correspondente ao 1.º prémio até então acumulado acresce ao montante do 1.º prémio do concurso imediatamente seguinte e assim sucessivamente.
+
+> Alterado pelo/a [Portaria n.º 147/2006 - Diário da República n.º 36/2006, Série I-B de 2006-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/147-2006-676813), em vigor a partir de 2006-09-02, produz efeitos a partir de 2006-02-04
