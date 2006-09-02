@@ -1,7 +1,3 @@
-**2001/812/CE: Decisão da Comissão, de 21 de Novembro de 2001, que estabelece as exigências para a aprovação dos postos de inspecção fronteiriços responsáveis pelo controlo veterinário dos produtos provenientes de países terceiros introduzidos na Comunidade (Texto relevante para efeitos do EEE) [notificada com o número C(2001) 3687]** *Jornal Oficial nº L 306 de 23/11/2001 p. 0028 - 0033*
-
-Decisão da Comissão
-
 de 21 de Novembro de 2001
 
 que estabelece as exigências para a aprovação dos postos de inspecção fronteiriços responsáveis pelo controlo veterinário dos produtos provenientes de países terceiros introduzidos na Comunidade
@@ -16,13 +12,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade(1), e, nomeadamente, o n.o 2 do seu artigo 6.o e o seu artigo 33.o,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/ffa9e458-f4d9-461e-9d12-590802c300f4.0018.03/DOC_1#E0001)), e, nomeadamente, o n.º 2 do seu artigo 6.º e o seu artigo 33.º,
 
 (1) A aprovação e inclusão no Jornal Oficial dos postos de inspecção fronteiriços pelos quais transitem produtos depende da respectiva conformidade com as condições gerais estabelecidas no anexo II da Directiva 97/78/CE.
 
-(2) Atendendo à experiência adquirida no âmbito das inspecções efectuadas pelo Serviço Alimentar e Veterinário, é adequado alterar e actualizar as exigências específicas aplicáveis aos postos de inspecção fronteiriços e centros de inspecção que os integram. A presente decisão define as instalações, equipamentos e procedimentos operacionais a utilizar e revoga a Decisão 92/525/CE da Comissão(2).
+(2) Atendendo à experiência adquirida no âmbito das inspecções efectuadas pelo Serviço Alimentar e Veterinário, é adequado alterar e actualizar as exigências específicas aplicáveis aos postos de inspecção fronteiriços e centros de inspecção que os integram. A presente decisão define as instalações, equipamentos e procedimentos operacionais a utilizar e revoga a Decisão 92/525/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/ffa9e458-f4d9-461e-9d12-590802c300f4.0018.03/DOC_1#E0002)).
 
 (3) As instalações a utilizar como postos de inspecção fronteiriços devem ser colocadas sob o controlo do veterinário oficial e ser acessíveis por este sempre que necessário. Tal obrigação abrange, nomeadamente, os espaços localizados em edifícios utilizados como estabelecimentos comerciais.
 
