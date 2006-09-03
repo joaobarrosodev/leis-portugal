@@ -12,7 +12,7 @@ d) Marcar as sessões ordinárias e convocar as sessões extraordinárias, ouvid
 
 e) Mandar organizar a agenda de trabalhos de cada sessão, tendo em consideração as indicações fornecidas pelos juízes;
 
-f) Votar o parecer sobre a Conta Geral do Estado e ainda sempre que se verifique situação de empate entre juízes;
+f) Votar o parecer sobre a Conta Geral do Estado, os acórdãos de fixação de jurisprudência, os regulamentos internos do Tribunal e sempre que se verifique situação de empate entre juízes;
 
 g) Elaborar o relatório anual do Tribunal;
 
@@ -29,3 +29,5 @@ m) Nomear, por escolha, o pessoal dirigente dos serviços de apoio;
 n) Desempenhar as demais funções previstas na lei.
 
 2 - O Presidente é substituído, nas suas faltas e impedimentos, pelo Vice-Presidente do Tribunal e, na falta deste, pelo juiz mais antigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

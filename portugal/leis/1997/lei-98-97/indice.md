@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Definição e jurisdição](artigo-0001.md)
 
-[Artigo 2.º — Objectivo e âmbito de competência](artigo-0002.md)
+[Artigo 2.º — Âmbito de competência](artigo-0002.md)
 
 [Artigo 3.º — Sede, secções regionais e delegações regionais](artigo-0003.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 14.º — Composição](artigo-0014.md)
 
-[Artigo 15.º — Secções especializadas](artigo-0015.md)
+[Artigo 15.º — Secções ou câmaras especializadas](artigo-0015.md)
 
 #### Secção II — Dos juízes do Tribunal de Contas
 

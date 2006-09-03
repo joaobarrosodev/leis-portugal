@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Publicidade de actos
 
-1 - São publicados na 1.ª série-A do Diário da República os acórdãos que fixem jurisprudência.
+1 - São publicados na 1.ª série do Diário da República os acórdãos que fixem jurisprudência.
 
 2 - São publicados na 2.ª série do Diário da República:
 
@@ -12,10 +12,12 @@ c) O relatório anual de actividades do Tribunal de Contas;
 
 d) As instruções e regulamentos do Tribunal de Contas;
 
-e) Os valores e as relações das entidades a que se referem respectivamente os artigos 38.º, n.º 1, alíneas a) e b), e 40.º, alínea a);
+e) Os valores e a relação das entidades a que se refere a alínea a) do artigo 40.º;
 
 f) Os relatórios e decisões que o Tribunal de Contas entenda deverem ser publicados, após comunicação às entidades interessadas.
 
 3 - Os actos previstos na alínea b), bem como os previstos nas alíneas d), e) e f), do n.º 2 das secções regionais são também publicados nos respectivos jornais oficiais.
 
 4 - O Tribunal de Contas pode ainda decidir a difusão dos seus relatórios através de qualquer meio de comunicação social, após comunicação às entidades interessadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

@@ -2,7 +2,7 @@
 
 1 - Nos casos sujeitos à sua apreciação, o Tribunal de Contas ouve os responsáveis individuais e os serviços, organismos e demais entidades interessadas e sujeitas aos seus poderes de jurisdição e controlo financeiro.
 
-2 - Aos responsáveis nos processos de efectivação de responsabilidades, bem como nos processos de multa, é assegurado o direito de previamente serem ouvidos sobre os factos que lhes são imputados, a respectiva qualificação, o regime legal e os montantes a repor ou a pagar.
+2 - É assegurado aos responsáveis, previamente à instauração dos processos de efectivação de responsabilidades, bem como dos processos de multa, o direito de serem ouvidos sobre os factos que lhes são imputados, a respectiva qualificação, o regime legal e os montantes a repor ou a pagar, tendo, para o efeito, acesso à informação disponível nas entidades ou organismos respectivos.
 
 3 - A audição faz-se antes de o Tribunal formular juízos públicos de simples apreciação, censura ou condenação.
 
@@ -11,3 +11,5 @@
 5 - Quando, nomeadamente nos processos de verificação interna, o Tribunal se limitar a apreciar elementos introduzidos no processo pelos responsáveis e não proferir sobre eles qualquer juízo de crítica, censura ou condenação, a audição tem-se por realizada no momento da apresentação ao Tribunal do processo ou das respectivas alegações.
 
 6 - Os responsáveis podem constituir advogado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

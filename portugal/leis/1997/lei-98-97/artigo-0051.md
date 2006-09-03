@@ -14,7 +14,7 @@ e) Outros órgãos constitucionais;
 
 f) Os serviços do Estado e das Regiões Autónomas, incluindo os localizados no estrangeiro, personalizados ou não, qualquer que seja a sua natureza jurídica, dotados de autonomia administrativa ou de autonomia administrativa e financeira, incluindo os fundos autónomos e organismos em regime de instalação;
 
-g) O Estado-Maior-General das Forças Armadas e respectivos ramos, bem como as unidades militares;
+g) O Estado-Maior-General das Forças Armadas e respectivos ramos;
 
 h) A Santa Casa da Misericórdia e o seu Departamento de Jogos;
 
@@ -45,3 +45,5 @@ c) Os cofres de qualquer natureza de todos os organismos e serviços públicos, 
 4 - O plenário da 2.ª Secção poderá anualmente deliberar a dispensa de remessa de contas por parte de algumas das entidades referidas nos n.os 1 e 2 com fundamento na fiabilidade dos sistemas de decisão e de controlo interno constatado em anteriores auditorias ou de acordo com os critérios de selecção das acções e entidades a incluir no respectivo programa anual.
 
 5 - As contas dispensadas de remessa ao Tribunal nos termos dos n.os 3 e 4 podem ser objecto de verificação e as respectivas entidades sujeitas a auditorias, mediante deliberação do plenário da 2.ª Secção, durante o período de cinco anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

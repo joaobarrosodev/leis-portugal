@@ -6,6 +6,8 @@
 
 3 - Às citações e notificações aplicar-se-ão ainda todas as regras constantes do Código de Processo Civil.
 
-4 - O juiz pode, porém, a requerimento do citando, conceder prorrogação razoável do prazo referido no n.º 1, até ao limite máximo de 30 dias, quando as circunstâncias do caso concreto, nomeadamente a complexidade ou o volume das questões a analisar, o justifiquem.
+4 - O juiz pode, porém, a requerimento do citado, conceder prorrogação razoável do prazo referido no n.º 1, até ao limite máximo de 30 dias, quando as circunstâncias do caso concreto, nomeadamente a complexidade ou o volume das questões a analisar, o justifiquem.
 
 5 - O pagamento voluntário do montante pedido no requerimento do Ministério Público dentro do prazo da contestação é isento de emolumentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

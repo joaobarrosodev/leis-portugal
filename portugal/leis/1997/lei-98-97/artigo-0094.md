@@ -1,6 +1,6 @@
 ###### Artigo 94.º — Sentença
 
-1 - O juiz não está vinculado ao montante indicado no requerimento do Ministério Público, podendo condenar em maior ou menor quantia.
+1 - O juiz não está vinculado ao montante indicado no requerimento, podendo condenar em maior ou menor quantia.
 
 2 - No caso de condenação em reposição de quantias por efectivação de responsabilidade financeira, a sentença condenatória fixará a data a partir da qual são devidos os juros de mora respectivos.
 
@@ -9,3 +9,5 @@
 4 - Nos processos referidos no número anterior, havendo condenação em reposições de verbas, a homologação do saldo de encerramento e a extinção da respectiva responsabilidade só ocorrerão após o seu integral pagamento.
 
 5 - A sentença condenatória em reposição ou multa fixará os emolumentos devidos pelo demandado.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03

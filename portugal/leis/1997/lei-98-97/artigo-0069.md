@@ -10,4 +10,8 @@ b) Pela morte do responsável;
 
 c) Pela amnistia;
 
-d) Pelo pagamento na fase jurisdicional.
+d) Pelo pagamento;
+
+e) Pela relevação da responsabilidade nos termos do n.º 7 do artigo 65.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03
