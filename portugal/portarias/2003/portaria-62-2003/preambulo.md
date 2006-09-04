@@ -14,7 +14,9 @@ Manda o Governo, pelo Ministro das Obras Públicas, Transportes e Habitação, o
 
 2.º É criada a Subcomissão para a Revisão do Regulamento Geral de Edificações Urbanas, composta por representantes das seguintes entidades:
 
-a) Conselho Superior de Obras Públicas e Transportes, a presidir;
+a) Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário, a presidir;
+
+> Alterado pelo/a [Portaria n.º 872-A/2006](https://diariodarepublica.pt/dr/detalhe/portaria/872-a-2006-305399), publicado em 2006-08-30.
 
 b) Laboratório Nacional de Engenharia Civil;
 
