@@ -1,0 +1,9 @@
+###### Artigo 1.º
+
+1. [**►M3**](http://publications.europa.eu/resource/celex/32006L0046) Os artigos 2.º e 3.º, os n.^os^ 1 e 3 a 6 do artigo 4.º, os artigos 6.º, 7.º, 13.º e 14.º, os n. ^os^ 3 e 4 do artigo 15.º, os artigos 16.º a 21.º, 29.º a 35.º e 37.º a 41.º, a primeira frase do artigo 42.º, os artigos 42.º-A a 42.º-F, o ponto 1 do artigo 45.º, os pontos 1 e 2 do artigo 46.º, os artigos 46.º-A, 48.º a 50.º, 50.º-A, 50.º-B e 50.º-C, o ponto 1 do artigo 51.º e os artigos 51.º-A, 56.º a 59.º e 60.º-A, 61.º e 61.º-A da Directiva 78/660/CEE são aplicáveis às instituições referidas no artigo 2.º da presente directiva, salvo disposição em contrário da presente directiva.**◄** Todavia, o n.º 3 do artigo 35.º, os artigos 36.º e 37.º e os n.^os^ 1 a 4 do artigo 39.º da presente directiva não se aplicam no que respeita aos elementos do activo e do passivo avaliados de acordo com a secção 7A da Directiva 78/660/CEE.
+
+2. As referências, nas Directivas 78/660/CEE e 83/349/CEE, aos artigos 9.º, 10.º e 10.ºA (balanço) ou aos artigos 22.º a 26.º (contas de ganhos e perdas) da Directiva 78/660/CEE, devem entender-se como sendo feitas aos artigos 4.º e 4.ºA (balanço) ou aos artigos 26.º, 27.º e 28.º (conta de ganhos e perdas) da presente directiva.
+
+3. As referências feitas nas Directivas 78/660/CEE a 83/349/CEE aos artigos 31.º a 42.º da Directiva 78/660/CEE devem ser consideradas como feitas a estes últimos artigos, tendo em conta os artigos 35.º a 39.º da presente directiva.
+
+4. Quando as disposições da Directiva 78/660/CEE referidas no presente artigo se referirem às rubricas do balanço para os quais a presente directiva não prevê disposições equivalentes, devem considerar-se como relativas às rubricas do artigo 4.º da presente directiva em que são referidos os correspondentes elementos de património.

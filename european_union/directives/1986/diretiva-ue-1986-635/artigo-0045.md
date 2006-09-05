@@ -1,0 +1,3 @@
+###### Artigo 45.º
+
+Um Estado-membro pode não aplicar o n.º 1, alínea b), ponto iii), do artigo 2.º da Directiva 84/253/CEE ([^9^](http://publications.europa.eu/resource/cellar/7f1ba687-0ba2-4d04-b70a-8bb861e9cbbc.0018.03/DOC_1#E0009)), às caixas económicas públicas, quando a fiscalização legal dos documentos dessas instituições, referida no n.º 1) dessa directiva, for reservada a uma entidade de fiscalização existente para essas caixas económicas aquando da entrada em vigor da presente directiva e cujo responsável satisfaça pelo menos as condições fixadas nos artigos 3.º a 9.º da Directiva 84/253/CEE.
