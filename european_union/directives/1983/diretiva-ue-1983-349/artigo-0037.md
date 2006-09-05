@@ -1,6 +1,6 @@
 ###### Artigo 37.º
 
-1. As contas consolidadas das empresas devem ser fiscalizadas por uma ou mais pessoas aprovadas pelo Estado-Membro cuja legislação rege a empresa-mãe para efeitos da realização da revisão legal das contas com base na oitava Directiva 84/253/CEE do Conselho, de 10 de Abril de 1984 relativa à aprovação das pessoas encarregadas da fiscalização legal dos documentos contabilísticos ([^7^](http://publications.europa.eu/resource/cellar/5012d650-2735-4624-bb32-6906ad9b7142.0017.03/DOC_1#E0008)).
+1. As contas consolidadas das empresas devem ser fiscalizadas por uma ou mais pessoas aprovadas pelo Estado-Membro cuja legislação rege a empresa-mãe para efeitos da realização da revisão legal das contas com base na oitava Directiva 84/253/CEE do Conselho, de 10 de Abril de 1984 relativa à aprovação das pessoas encarregadas da fiscalização legal dos documentos contabilísticos ([^9^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0010)).
 
 A pessoa ou pessoas responsáveis pela fiscalização das contas consolidadas (doravante «os revisores oficiais de contas») devem também emitir parecer acerca da concordância, ou não, do relatório consolidado de gestão com as contas consolidadas do mesmo exercício.
 

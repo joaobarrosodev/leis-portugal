@@ -8,13 +8,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o nº 3, alínea g), do seu artigo 54º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/5012d650-2735-4624-bb32-6906ad9b7142.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/5012d650-2735-4624-bb32-6906ad9b7142.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/5012d650-2735-4624-bb32-6906ad9b7142.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0003)),
 
-Considerando que o Conselho adoptou, em 25 de Julho de 1978, a Directiva 78/660/CEE ([^4^](http://publications.europa.eu/resource/cellar/5012d650-2735-4624-bb32-6906ad9b7142.0017.03/DOC_1#E0004)) tendente a coordenar as legislações nacionais sobre as contas anuais de certas formas de sociedades; que um importante número de sociedades fazem parte de conjuntos de empresas; que devem ser elaboradas contas consolidadas para que a informação financeira sobre esses conjuntos de empresas seja levado ao conhecimento dos sócios e de terceiros; que, por conseguinte, se revela necessária uma coordenação das legislações nacionais sobre as contas consolidadas a fim de realizar os objectivos de comparabilidade e de equivalência entre essas informações;
+Considerando que o Conselho adoptou, em 25 de Julho de 1978, a Directiva 78/660/CEE ([^4^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0004)) tendente a coordenar as legislações nacionais sobre as contas anuais de certas formas de sociedades; que um importante número de sociedades fazem parte de conjuntos de empresas; que devem ser elaboradas contas consolidadas para que a informação financeira sobre esses conjuntos de empresas seja levado ao conhecimento dos sócios e de terceiros; que, por conseguinte, se revela necessária uma coordenação das legislações nacionais sobre as contas consolidadas a fim de realizar os objectivos de comparabilidade e de equivalência entre essas informações;
 
 Considerando que, para determinar as condições da consolidação, é preciso considerar não só os casos em que o poder de controlo se baseia numa maioria de direito de voto mas também os casos em que se baseia em acordos, onde tais acordos são admitidos; que é necessário, além disso, permitir aos Estados-membros onde isso aconteça regular os casos em que, em determinadas circunstâncias, o exercício efectivo do controlo foi estabelecido com base numa participação minoritária; que, finalmente, é necessário permitir aos Estados-membros regular o caso dos conjuntos de empresas que se encontram em pé de igualdade entre si;
 

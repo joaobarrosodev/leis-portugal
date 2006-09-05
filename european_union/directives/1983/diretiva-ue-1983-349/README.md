@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1983-07-18 | Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983 |
 | 2006-06-29 | leis-portugal (ato por identificar) |
+| 2006-09-05 | DIRECTIVA 2006/46/CE |
