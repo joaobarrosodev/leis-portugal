@@ -2,178 +2,248 @@
 
 [preambulo](preambulo.md)
 
-#### SECÇÃO 1 Disposições preliminares e âmbito de aplicação
+## SECÇÃO 1
 
-[Artigo 1o.](artigo-0001-o.md)
+### Disposições preliminares e âmbito de aplicação
 
-[Artigo 2o.](artigo-0002-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 3o.](artigo-0003-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 4o.](artigo-0004-o.md)
+[Artigo 3.º](artigo-0003.md)
 
-#### SECÇÃO 2 Disposições gerais relativas ao balanço e à conta de ganhos e perdas
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 5o.](artigo-0005-o.md)
+## SECÇÃO 2
 
-#### SECÇÃO 3 Estrutura do balanço
+### Disposições gerais relativas ao balanço e à conta de ganhos e perdas
 
-[Artigo 6o.](artigo-0006-o.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 7o.](artigo-0007-o.md)
+## SECÇÃO 3
 
-#### SECÇÃO 4 Disposições especiais relativas a certas rubricas do balanço
+### Estrutura do balanço
 
-[Artigo 8o.](artigo-0008-o.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 9o. — Activo: rubrica C III 2](artigo-0009-o.md)
+[A. Capital subscrito não realizado](a-capital-subscrito-nao-realizado.md)
 
-[Artigo 10o. — Activo: rubrica C III 3](artigo-0010-o.md)
+[B. Activos incorpóreos](b-activos-incorporeos.md)
 
-[Artigo 11o. — Activo: rubricas C III 4 e 5](artigo-0011-o.md)
+[C. Investimentos](c-investimentos.md)
 
-[Artigo 12o. — Activo: rubrica C III 6](artigo-0012-o.md)
+### D. Investimentos por conta de tomadores de apólices de seguros de vida e cujo risco seja por eles suportado
 
-[Artigo 13o. — Activo: rubrica C III 7](artigo-0013-o.md)
+[E. Créditos](e-creditos.md)
 
-[Artigo 14o. — Activo: rubrica C IV](artigo-0014-o.md)
+[F. Outros elementos do activo](f-outros-elementos-do-activo.md)
 
-[Artigo 15o. — Activo: rubrica D](artigo-0015-o.md)
+[G. Contas de regularização](g-contas-de-regularizacao.md)
 
-[Artigo 16o. — Activo: rubrica F IV](artigo-0016-o.md)
+[H. Perdas do exercício](h-perdas-do-exercicio.md)
 
-[Artigo 17o. — Activo: rubrica G I](artigo-0017-o.md)
+[E. ►M1 Outras provisões◄](e-m1-outras-provisoes.md)
 
-[Artigo 18o. — Activo: rubrica G II](artigo-0018-o.md)
+### F. Depósitos recebidos de resseguradores
 
-[Artigo 19o. — Passivo: rubrica A I](artigo-0019-o.md)
+[G. Credores](g-credores.md)
 
-[Artigo 20o. — Passivo: rubrica A IV](artigo-0020-o.md)
+### H. Contas de regularização
 
-[Artigo 21o. — Passivo: rubrica B](artigo-0021-o.md)
+[I. Lucro do exercício](i-lucro-do-exercicio.md)
 
-[Artigo 22o.](artigo-0022-o.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 23o. — Passivo: rubrica C](artigo-0023-o.md)
+## SECÇÃO 4
 
-[Artigo 24o. — Passivo: rubricas C 1b, 2b, 3b, 4b e 6b e Db](artigo-0024-o.md)
+### Disposições especiais relativas a certas rubricas do balanço
 
-[Artigo 25o. — Passivo: rubrica C 1](artigo-0025-o.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 26o. — Passivo: rubrica C 6](artigo-0026-o.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 27o. — Passivo: rubrica C 2](artigo-0027-o.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 28o. — Passivo: rubrica C 3](artigo-0028-o.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 29o. — Passivo: rubrica C 4](artigo-0029-o.md)
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 30o. — Passivo: rubrica C 5](artigo-0030-o.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 31o. — Passivo: rubrica D](artigo-0031-o.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 32o. — Passivo: rubrica F](artigo-0032-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-#### SECÇÃO 5 Estrutura da conta de ganhos e perdas
+[Artigo 16.º](artigo-0016.md)
 
-[Artigo 33o.](artigo-0033-o.md)
+[Artigo 17.º](artigo-0017.md)
 
-[Artigo 34o. — Conta de ganhos e perdas](artigo-0034-o.md)
+[Artigo 18.º](artigo-0018.md)
 
-[Parte dos resseguradores ( )](parte-dos-resseguradores.md)
+[Artigo 19.º](artigo-0019.md)
 
-[Parte dos resseguradores ( )](parte-dos-resseguradores-2.md)
+[Artigo 20.º](artigo-0020.md)
 
-[Parte dos resseguradores ( )](parte-dos-resseguradores-3.md)
+[Artigo 21.º](artigo-0021.md)
 
-[Parte dos resseguradores ( )](parte-dos-resseguradores-4.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Parte dos resseguradores ( )](parte-dos-resseguradores-5.md)
+[Artigo 23.º](artigo-0023.md)
 
-[Artigo 35o. — Conta técnica do seguro não vida: rubrica I 1 a)](artigo-0035-o.md)
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 36o. — Conta técnica do seguro não vida: rubrica I 1 b)](artigo-0036-o.md)
+[Artigo 25.º](artigo-0025.md)
 
-[Artigo 37o. — Conta técnica do seguro não vida: rubrica I 1 c) e d)](artigo-0037-o.md)
+[Artigo 26.º](artigo-0026.md)
 
-[Artigo 38o. — Conta técnica do seguro não vida: rubrica I 4](artigo-0038-o.md)
+[Artigo 27.º](artigo-0027.md)
 
-[Artigo 39o. — Conta técnica do seguro não vida: rubrica I 6](artigo-0039-o.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 40o. — Conta técnica do seguro não vida: rubrica I 7 a)](artigo-0040-o.md)
+[Artigo 29.º](artigo-0029.md)
 
-[Artigo 41o. — Conta técnica do seguro não vida: rubrica I 7 c)](artigo-0041-o.md)
+[Artigo 30.º](artigo-0030.md)
 
-[Artigo 42o. — Conta técnica do seguro de vida: rubricas II 2 e 9](artigo-0042-o.md)
+[Artigo 31.º](artigo-0031.md)
 
-[Artigo 43o. — Conta técnica do seguro não vida: rubrica I 2](artigo-0043-o.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 44o. — Conta técnica do seguro de vida: rubricas II 3 e 10](artigo-0044-o.md)
+## SECÇÃO 5
 
-#### SECÇÃO 7 Normas de valorimetria
+### Estrutura da conta de ganhos e perdas
 
-[Artigo 45o.](artigo-0045-o.md)
+[Artigo 33.º](artigo-0033.md)
 
-[Artigo 46o.](artigo-0046-o.md)
+[Artigo 34.º — Conta de ganhos e perdas](artigo-0034.md)
 
-[Artigo 47o.](artigo-0047-o.md)
+## SECÇÁO 6
 
-[Artigo 48o.](artigo-0048-o.md)
+### Disposições especiais relativas a certas rubricas da conta de ganhos e perdas
 
-[Artigo 49o.](artigo-0049-o.md)
+[Artigo 35.º](artigo-0035.md)
 
-[Artigo 50o.](artigo-0050-o.md)
+[Artigo 36.º](artigo-0036.md)
 
-[Artigo 51o.](artigo-0051-o.md)
+[Artigo 37.º](artigo-0037.md)
 
-[Artigo 52o.](artigo-0052-o.md)
+[Artigo 38.º](artigo-0038.md)
 
-[Artigo 53o.](artigo-0053-o.md)
+[Artigo 39.º](artigo-0039.md)
 
-[Artigo 54o.](artigo-0054-o.md)
+[Artigo 40.º](artigo-0040.md)
 
-[Artigo 55o.](artigo-0055-o.md)
+[Artigo 41.º](artigo-0041.md)
 
-[Artigo 56o. — Provisões técnicas](artigo-0056-o.md)
+[Artigo 42.º](artigo-0042.md)
 
-[Artigo 57o. — Provisão para prémios não adquiridos](artigo-0057-o.md)
+[Artigo 43.º](artigo-0043.md)
 
-[Artigo 58o. — Provisão para riscos em curso](artigo-0058-o.md)
+[Artigo 44.º](artigo-0044.md)
 
-[Artigo 59o. — Provisão para seguro de vida](artigo-0059-o.md)
+## SECÇÃO 7
 
-[Artigo 60o. — Cálculo da provisão para sinistros](artigo-0060-o.md)
+### Normas de valorimetria
 
-[Artigo 61o.](artigo-0061-o.md)
+[Artigo 45.º](artigo-0045.md)
 
-[Artigo 62o.](artigo-0062-o.md)
+[Artigo 46.º](artigo-0046.md)
 
-#### SECÇÃO 8 Conteúdo do anexo
+[Artigo 46.ºA](artigo-0046-a.md)
 
-[Artigo 63o.](artigo-0063-o.md)
+[Artigo 47.º](artigo-0047.md)
 
-[Artigo 64o.](artigo-0064-o.md)
+[Artigo 48.º](artigo-0048.md)
 
-#### SECÇÃO 9 Disposições relativas às contas consolidadas
+[Artigo 49.º](artigo-0049.md)
 
-[Artigo 65o.](artigo-0065-o.md)
+[Artigo 50.º](artigo-0050.md)
 
-[Artigo 66o.](artigo-0066-o.md)
+[Artigo 51.º](artigo-0051.md)
 
-[Artigo 67o.](artigo-0067-o.md)
+[Artigo 52.º](artigo-0052.md)
 
-#### SECÇÃO 10 Publicidade
+[Artigo 53.º](artigo-0053.md)
 
-[Artigo 68o.](artigo-0068-o.md)
+[Artigo 54.º](artigo-0054.md)
 
-#### SECÇÃO 11 Disposições finais
+[Artigo 55.º](artigo-0055.md)
 
-[Artigo 69o.](artigo-0069-o.md)
+[Artigo 56.º — Provisões técnicas](artigo-0056.md)
 
-[Artigo 70o.](artigo-0070-o.md)
+[Artigo 57.º — Provisão para prémios não adquiridos](artigo-0057.md)
 
-[Artigo 71o.](artigo-0071-o.md)
+[Artigo 58.º — Provisão para riscos em curso](artigo-0058.md)
 
-[Artigo 72o.](artigo-0072-o.md)
+[Artigo 59.º — Provisão para seguro de vida](artigo-0059.md)
 
-[ANEXO — DISPOSIÇÕES RELATIVAS À LLOYD'S](anexo/anexo.md)
+[Artigo 60.º — Cálculo da provisão para sinistros](artigo-0060.md)
+
+[Artigo 61.º](artigo-0061.md)
+
+[Primeiro método](primeiro-metodo.md)
+
+[Segundo método](segundo-metodo.md)
+
+[Artigo 62.º](artigo-0062.md)
+
+## SECÇÃO 8
+
+### Conteúdo do anexo
+
+[Artigo 63.º](artigo-0063.md)
+
+[Artigo 64.º](artigo-0064.md)
+
+## SECÇÃO 9
+
+### Disposições relativas às contas consolidadas
+
+[Artigo 65.º](artigo-0065.md)
+
+[Artigo 66.º](artigo-0066.md)
+
+[Artigo 67.º](artigo-0067.md)
+
+## SECÇÃO 10
+
+### Publicidade
+
+[Artigo 68.º](artigo-0068.md)
+
+## SECÇÃO 11
+
+### Disposições finais
+
+[Artigo 69.º](artigo-0069.md)
+
+[Artigo 70.º](artigo-0070.md)
+
+[Artigo 71.º](artigo-0071.md)
+
+[Artigo 72.º](artigo-0072.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0001)) JO n.º C 131 de 18. 4. 1987, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0002)) JO n.º C 96 de 17. 4. 1989, p. 93;
+
+> JO n.º C 326 de 16. 12. 1991.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0003)) JO n.º C 319 de 30. 11. 1987, p. 13.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0004)) JO n.º L 222 de 14. 8. 1978, p. 11.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0005)) JO n.º L 317 de 16. 11. 1990, p. 60.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0006)) JO n.º L 193 de 18. 7. 1983, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0007)) JO n.º L 228 de 16. 8. 1973, p. 3.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0008)) JO n.º L 330 de 29. 11. 1990, p. 44.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0009)) JO n.º L 63 de 13. 3. 1979, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0010)) JO n.º L 330 de 29. 11. 1990, p. 50.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/a38d1ed0-818e-487b-a68d-741ee3920a99.0018.03/DOC_1#src.E0011)) JO n.º L 65 de 14. 3. 1968, p. 8.

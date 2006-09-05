@@ -1,0 +1,7 @@
+### Segundo método
+
+Os valores incluídos em toda a conta técnica ou em algumas das suas rubricas reportar-se-ão a um ano que, no todo ou em parte, preceda o exercício financeiro. Esse ano não deverá preceder o exercício financeiro em mais de doze meses. O montante das provisões técnicas inscrito nas contas anuais será, caso necessário, aumentado, a fim de o tornar suficiente para a cobertura de obrigações presentes e futuras.
+
+2. Quando for adoptado um dos métodos referidos no n.º 1, esse método será aplicado sistematicamente no decurso dos exercícios seguintes, excepto se as circunstâncias justificarem uma alteração. A adopção de um destes métodos será assinalada e devidamente fundamentada no anexo; em caso de alteração do método aplicado, será referida no anexo a sua influência sobre o património, a situação financeira e os resultados. Se for utilizado o segundo método, será especificado no anexo o período de tempo que decorre até que uma provisão para sinistros a regularizar seja constituída do modo habitual. Se for utilizado o segundo método, serão indicados no anexo o período de tempo que separa o exercício financeiro e o anterior ao qual se referem os valores, bem como a dimensão das operações em questão.
+
+3. Para efeitos do presente artigo, pela expressão «exercício de subscrição» entende-se o exercício financeiro em que os contratos de seguro do ramo ou do tipo de seguro em questão passem a produzir efeitos.
