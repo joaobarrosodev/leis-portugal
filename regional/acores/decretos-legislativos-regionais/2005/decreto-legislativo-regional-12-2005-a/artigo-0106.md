@@ -17,3 +17,7 @@ a) Clubes culturais escolares;
 b) Clubes desportivos escolares.
 
 7 - Os coordenadores de clubes escolares beneficiam de gratificação equivalente a 10% do índice 108 da escala indiciária da carreira dos educadores de infância e dos professores dos ensinos básico e secundário.
+
+8 - A gratificação a que se refere o número anterior apenas é devida quando o clube escolar na última semana de Janeiro tenha pelo menos 20 alunos inscritos e com participação efectiva nas actividades semanais a desenvolver, cessando no mês imediato àquele em que o número médio semanal desça abaixo dos 15 participantes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

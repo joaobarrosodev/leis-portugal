@@ -1,5 +1,7 @@
 ###### Artigo 52.º — Incompatibilidades
 
-1 - É incompatível o desempenho cumulativo de funções como membro do conselho executivo, do conselho pedagógico ou da assembleia.
+1 - Sem prejuízo do disposto no número seguinte e na alínea a) do n.º 3 do artigo 74.º, é incompatível o desempenho cumulativo de funções no conselho executivo e como membro eleito da assembleia ou do conselho pedagógico.
 
 2 - O disposto no número anterior não se aplica nas unidades orgânicas em que seja inferior a 25 o número total de docentes em exercício de funções lectivas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

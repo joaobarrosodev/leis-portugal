@@ -40,6 +40,8 @@ q) Exercer as demais competências que lhe forem atribuídas por lei ou regulame
 
 4 - As deliberações da comissão nas matérias referidas no número anterior são publicitadas nos termos a definir no regulamento interno, delas cabendo recurso, com efeito suspensivo, a interpor no prazo de cinco dias para o director regional competente em matéria de administração escolar, que decidirá no prazo de cinco dias.
 
-5 - As competências previstas nas alíneas b), c), d) e f) do n.º 1 exercem-se sem prejuízo do disposto no n.º 2 do artigo 71.º do presente regime.
+5 - As competências previstas nas alíneas b), c), d) e f) do n.º 1 exercem-se sem prejuízo do disposto no n.º 2 do artigo 75.º do presente diploma.
 
 6 - Quando a assembleia delibere rejeitar a proposta de qualquer dos documentos previstos nas alíneas b), c), d) e f) do n.º 1, são aqueles devolvidos ao conselho executivo com a devida fundamentação, que reiniciará o processo de aprovação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

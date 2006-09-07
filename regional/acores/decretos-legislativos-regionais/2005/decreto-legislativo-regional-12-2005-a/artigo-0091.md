@@ -18,6 +18,8 @@ e) Assumir todas as competências do director de turma relativamente aos alunos 
 
 4 - A função de professor tutor apenas pode ser exercida por docentes profissionalizados que mantenham contacto lectivo directo e regular com os alunos a acompanhar.
 
-5 - O número de alunos a acompanhar por cada professor tutor não poderá exceder os 30.
+5 - O número de alunos a acompanhar por cada professor tutor não pode exceder os 25.
 
 6 - O exercício das funções de professor tutor não confere direito à redução da componente lectiva, cabendo-lhe, por cada 10 alunos acompanhados ou fracção, uma gratificação, a receber em cada mês em que exerça a actividade lectiva, de 5% do valor correspondente ao índice 108 da escala indiciária da carreira dos educadores de infância e dos professores dos ensinos básico e secundário.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

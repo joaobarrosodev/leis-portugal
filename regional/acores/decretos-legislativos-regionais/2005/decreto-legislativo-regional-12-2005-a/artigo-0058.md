@@ -8,4 +8,6 @@
 
 4 - Sempre que nas escolas onde funcione mais de um ciclo de ensino se, por aplicação do método referido no número anterior, não resultar apurado um docente da educação pré-escolar ou do 1.º ciclo do ensino básico, o último mandato é atribuído ao primeiro candidato da lista mais votada que preencha tal requisito.
 
-5 - Sem prejuízo do que vier a ser estabelecido no regulamento interno, na ausência de lista candidata de pessoal docente ou não docente, os representantes na assembleia serão eleitos em assembleias eleitorais distintas, convocadas para o efeito.
+5 - Sem prejuízo do que vier a ser estabelecido no regulamento interno, na ausência de lista candidata de pessoal docente, não docente ou de alunos, os representantes na assembleia são eleitos em assembleias eleitorais distintas, convocadas para o efeito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

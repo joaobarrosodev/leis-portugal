@@ -12,14 +12,18 @@ b) Pelo menos um representante dos coordenadores de núcleo, eleito em assemblei
 
 c) Um docente da educação pré-escolar ou do 1.º ciclo, eleito pelos respectivos docentes, quando não houver departamentos específicos;
 
-d) O coordenador de núcleo de educação especial, eleito pelos docentes que exerçam funções no mesmo;
+d) O coordenador do núcleo de educação especial;
 
-e) O presidente da comissão pedagógica do ensino artístico prevista no artigo 85.º do presente regime jurídico;
+e) Os coordenadores de departamento curricular;
 
-f) Quando a unidade orgânica inclua ensino secundário, pelo menos um representante dos estudantes, por eles eleito nos termos que forem fixados no regulamento interno, e um representante da associação de estudantes, designado pela respectiva direcção.
+f) O presidente da comissão pedagógica do ensino artístico prevista no artigo 85.º do presente regime jurídico;
+
+g) Quando a unidade orgânica inclua ensino secundário, pelo menos um representante dos estudantes, por eles eleito nos termos que forem fixados no regulamento interno, e um representante da associação de estudantes, designado pela respectiva direcção.
 
 4 - Quando não exista associação de pais e encarregados de educação, o regulamento interno fixa a forma de designação dos representantes dos pais e encarregados de educação.
 
 5 - O regulamento interno poderá ainda determinar a inclusão no conselho pedagógico de outros membros, até ao máximo de dois elementos.
 
 6 - Nas reuniões em que sejam tratados assuntos que envolvam sigilo, no respeitante designadamente a provas de exame ou de avaliação global, apenas participam os membros docentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

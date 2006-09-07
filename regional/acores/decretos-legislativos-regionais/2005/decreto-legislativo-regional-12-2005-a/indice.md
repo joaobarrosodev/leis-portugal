@@ -154,18 +154,6 @@
 
 #### Secção III — Conselho executivo
 
-[Artigo 73.º — Definição](artigo-0061.md)
-
-[Artigo 74.º — Composição](artigo-0062.md)
-
-[Artigo 75.º — Competências](artigo-0063.md)
-
-[Artigo 76.º — Funcionamento](artigo-0074.md)
-
-[Artigo 77.º — Gratificação do presidente](artigo-0065.md)
-
-#### Secção IV — Conselho pedagógico
-
 [Artigo 61.º — Definição](artigo-0066.md)
 
 [Artigo 62.º — Composição](artigo-0067.md)
@@ -189,6 +177,18 @@
 [Artigo 71.º — Regime de exercício de funções](artigo-0076.md)
 
 [Artigo 72.º — Gratificações](artigo-0077.md)
+
+#### Secção IV — Conselho pedagógico
+
+[Artigo 73.º — Definição](artigo-0061.md)
+
+[Artigo 74.º — Composição](artigo-0062.md)
+
+[Artigo 75.º — Competências](artigo-0063.md)
+
+[Artigo 76.º — Funcionamento](artigo-0074.md)
+
+[Artigo 77.º — Gratificação do presidente](artigo-0065.md)
 
 #### Secção V — Conselho administrativo
 
@@ -332,7 +332,7 @@
 
 [Artigo 138.º — Estruturas de apoio ao sistema educativo](artigo-0138.md)
 
-[Artigo 139.º — Crédito global e condições de exercício de funções](artigo-0139.md)
+[Artigo 139.º — Condições de exercício de funções](artigo-0139.md)
 
 [Artigo 140.º — Regime subsidiário](artigo-0140.md)
 
@@ -345,3 +345,5 @@
 [Artigo 144.º — Normas transitórias](artigo-0144.md)
 
 [Artigo 145.º — Norma revogatória](artigo-0145.md)
+
+[Assinatura](assinatura.md)

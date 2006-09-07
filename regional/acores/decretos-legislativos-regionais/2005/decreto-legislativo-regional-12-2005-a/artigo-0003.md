@@ -26,4 +26,4 @@ l) «Plano anual de actividades» o documento de planeamento, elaborado e aprova
 
 m) «Projecto curricular» o documento que estabelece as orientações a seguir pela unidade orgânica em matéria de desenvolvimento curricular, avaliação e gestão pedagógica dos alunos;
 
-n) «Desporto escolar» o conjunto de práticas lúdico-desportivas e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos. Este deve assentar num regime de participação voluntário, integrado no plano de actividades da unidade orgânica e coordenado no âmbito do sistema educativo em articulação com o sistema desportivo.
+n) «Desporto escolar» o conjunto de práticas lúdico-desportivas e de formação desenvolvidas como complemento curricular e ocupação de tempos livres dos alunos, devendo este assentar num regime de participação voluntário, integrado no plano de actividades da unidade orgânica e coordenado no âmbito do sistema educativo em articulação com o sistema desportivo.

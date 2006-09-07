@@ -8,6 +8,8 @@
 
 4 - As áreas escolares criadas na sequência do Decreto Legislativo Regional n.º 2/98/A, de 28 de Janeiro, são, até à sua extinção e para todos os efeitos do presente diploma, consideradas agrupamentos de escolas assumindo as características de unidades orgânicas do sistema educativo.
 
-5 - Até que seja publicado o decreto regulamentar regional a que se refere o artigo 139.º do presente diploma, mantêm-se em vigor as normas referentes a crédito global e condições de exercício de funções constantes nos artigos 16.º a 22.º do Decreto Regulamentar Regional n.º 26/2002/A, de 11 de Setembro.
+5 - (Revogado).
 
 6 - O pagamento dos subsídios de invalidez e velhice que foram assegurados pelo extinto Fundo Regional de Acção Social Escolar são suportados pelo Orçamento regional, através das verbas afectas à direcção regional competente em matéria de administração escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07
