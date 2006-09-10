@@ -6,4 +6,6 @@
 
 3 - As taxas referidas nos números anteriores constituem receita própria do Instituto dos Resíduos e consideram-se actualizadas anualmente por aplicação automática do índice de preços no consumidor fixado pelo Instituto Nacional de Estatística.
 
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30
