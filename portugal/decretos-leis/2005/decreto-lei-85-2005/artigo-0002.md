@@ -20,7 +20,7 @@ v) Resíduos de cortiça;
 
 vi) Resíduos radioactivos;
 
-vii) Carcaças de animais, entendendo-se como tal o corpo ou parte do corpo do animal não destinado ao consumo humano, conforme estabelecido nos artigos 4.º [com excepção das alíneas c), d), e) e f)], 5.º [com excepção das alíneas a), b), c), d), f) e g)] e 6.º [com excepção das alíneas c), d), e), f), g), j) e l)] do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0808" title="Link para Regulamento da Comunidade Europeia">808/2003</a>, da Comissão, de 12 de Maio;
+vii) Carcaças de animais, entendendo-se como tal o corpo ou parte do corpo do animal não destinado ao consumo humano, conforme o estabelecido no n.º 1 do artigo 4.º [com excepção das alíneas c), d, e) e f)], no n.º 1 do artigo 5.º [com excepção das alíneas a), b), c), d), f) e g)] e no n.º 1 do artigo 6.º [com excepção das alíneas c), d), e), f), g), j) e l)] do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2003&id=303R0808" title="Link para Regulamento da Comunidade Europeia">808/2003</a>, da Comissão, de 12 de Maio;
 
 viii) Resíduos resultantes da prospecção e exploração de recursos petrolíferos e de gás a partir de instalações offshore e incinerados a bordo.
 
@@ -35,3 +35,5 @@ ii) Não se tornem perigosos devido à presença de outros elementos, em quantid
 iii) O seu poder calorífico líquido seja de, pelo menos, 30 MJ/kg;
 
 b) Quaisquer resíduos líquidos combustíveis que, nos gases directamente resultantes da sua combustão, não dêem origem a outras emissões que não as resultantes da combustão de gasóleo, tal como definido na Portaria n.º 949/94, de 25 de Outubro, ou emissões com concentrações mais elevadas do que as resultantes da combustão do gasóleo assim definido.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2005 - Diário da República n.º 111/2005, Série I-A de 2005-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2005-227413), em vigor a partir de 2005-04-29

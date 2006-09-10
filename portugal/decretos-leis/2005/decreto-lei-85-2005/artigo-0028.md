@@ -6,4 +6,6 @@
 
 3 - Tendo em vista a determinação da forma mais adequada da sua valorização ou eliminação, os resíduos resultantes das instalações de incineração e de co-incineração devem ser alvo de caracterização adequada, de acordo com o disposto no Decreto-Lei n.º 239/97, de 9 de Setembro, e demais legislação aplicável.
 
-4 - Não obstante o disposto no número anterior, a caracterização dos resíduos inclui necessariamente a determinação da sua fracção solúvel total na fracção solúvel de metais pesados.
+4 - Não obstante o disposto no número anterior, a caracterização dos resíduos inclui necessariamente a determinação da sua fracção solúvel total e a fracção solúvel de metais pesados.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44/2005 - Diário da República n.º 111/2005, Série I-A de 2005-06-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-2005-227413), em vigor a partir de 2005-04-29

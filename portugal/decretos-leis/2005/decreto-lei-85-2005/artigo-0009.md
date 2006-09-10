@@ -2,7 +2,7 @@
 
 1 - A apreciação técnica destina-se a verificar a adequação da instalação de incineração ou co-incineração de resíduos projectada ao uso pretendido, bem como a observância das normas estabelecidas no presente diploma, tendo por finalidade a decisão sobre a concessão da licença.
 
-2 - No âmbito do procedimento de apreciação técnica, a autoridade competente requer a outras entidades e organismos da Administração os pareceres e ou as licenças específicas que estes devam emitir no cumprimento das atribuições que legalmente lhes estão conferidas, nomeadamente a licença de descarga de efluentes, se aplicável, bem como aqueles que entenda necessários para a adequada instrução do processo, os quais devem ser-lhe enviados no prazo de 30 dias úteis, contados da data da solicitação.
+2 - No âmbito do procedimento de apreciação técnica, a autoridade competente requer a outras entidades e organismos da Administração os pareceres e ou as licenças específicos que estes devam emitir no cumprimento das atribuições que lhes estão conferidas, nomeadamente aqueles a que se refere o n.º 1 do artigo 28.º do Decreto-Lei n.º 178/2006, de 5 de Setembro, a licença de descarga de efluentes, se aplicável, bem como aqueles que entenda necessários para a adequada instrução do processo, os quais devem ser-lhe enviados no prazo de 30 dias úteis contados da data da solicitação.
 
 3 - Para os efeitos do número anterior, nos casos previstos nas alíneas a) e b) do artigo 4.º, a concessão da licença de instalação depende de parecer favorável do Instituto dos Resíduos, emitido nos termos do presente diploma.
 
@@ -19,3 +19,5 @@
 9 - A autoridade competente dá conhecimento da decisão final relativa à licença de instalação à Inspecção-Geral do Ambiente e aos demais organismos consultados.
 
 10 - São nulos os actos praticados com desrespeito pelo disposto nos n.os 3 e 4 do presente artigo.
+
+> Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

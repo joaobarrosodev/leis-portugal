@@ -12,15 +12,11 @@ c) Estimativa do investimento a realizar;
 
 2) Elementos que acompanham o requerimento:
 
-a) Certidão de aprovação da localização, emitida pela câmara municipal competente, que ateste a compatibilidade da localização com o respectivo plano municipal de ordenamento do território;
+a) O referido na alínea a) do n.º 1 do artigo 27.º do Decreto-Lei n.º 178/2006, de 5 de Setembro;
 
-b) Parecer favorável à localização, quanto à afectação dos recursos hídricos, emitido pela comissão de coordenação e desenvolvimento regional competente;
+b) Declaração de impacte ambiental, quando exigível;
 
-c) Memória descritiva e peças desenhadas, elaboradas nos termos do disposto no anexo II da Portaria n.º 961/98, de 10 de Novembro;
-
-d) Declaração de impacte ambiental, quando exigível;
-
-e) Licença ambiental, ou o respectivo pedido, quando exigível;
+c) Licença ambiental, ou o respectivo pedido, quando exigível;
 
 3) Sem prejuízo do disposto nos números anteriores, o requerimento deve, ainda, ser acompanhado de uma descrição das medidas previstas para assegurar que:
 
@@ -39,3 +35,5 @@ f) A direcção do funcionamento da instalação seja atribuída a um técnico c
 4) O pedido de licença da instalação deve, ainda, incluir um resumo não técnico dos dados enumerados nos números anteriores, com vista a facilitar a consulta do público;
 
 5) Sempre que o operador disponha de dados ou informações fornecidos à Administração em cumprimento de legislação em vigor no domínio do ambiente, incluindo em matéria de segurança, tais dados ou informações podem ser retomados no pedido de licença da instalação.
+
+> Alterado pelo/a Artigo 79.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

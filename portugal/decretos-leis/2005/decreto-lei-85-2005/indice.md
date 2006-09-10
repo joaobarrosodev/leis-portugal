@@ -130,6 +130,8 @@
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Factores de equivalência para dibenzo-p-dioxinas e dibenzofuranos](anexo-i/anexo.md)
 
 [Anexo II — Determinação dos valores limites de emissão para a co-incineração de resíduos](anexo-ii/anexo.md)

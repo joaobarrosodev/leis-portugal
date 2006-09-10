@@ -19,3 +19,5 @@ a) 50% para a autoridade competente nos termos do presente diploma;
 b) 40% para o Instituto dos Resíduos;
 
 c) 10% para a comissão de coordenação e desenvolvimento regional que assegura a consulta pública nos termos do n.º 2 do artigo 36.º
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10
