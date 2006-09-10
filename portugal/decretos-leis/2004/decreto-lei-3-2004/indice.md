@@ -261,3 +261,5 @@
 [Artigo 97.º — Novos licenciamentos](artigo-0097.md)
 
 [Artigo 98.º — Entrada em vigor](artigo-0098.md)
+
+[Assinatura](assinatura.md)

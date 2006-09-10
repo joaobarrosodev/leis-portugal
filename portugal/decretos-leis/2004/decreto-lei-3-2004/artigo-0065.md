@@ -42,12 +42,16 @@ c) Notificação ou relatório de segurança, de acordo com o disposto no Decret
 
 d) Alvará de licença municipal de edificação.
 
-10 - O alvará de licença de exploração apenas pode ser emitido após a realização de vistoria conjunta de todas as entidades que legalmente nela devam intervir e desde que do respectivo relatório não conste nenhuma condição ou reserva.
+10 - Quando seja emitida uma declaração de impacte ambiental desfavorável, a entidade licenciada pode submeter a avaliação um novo estudo de impacte ambiental, introduzindo alterações ao projecto que, pela sua natureza, não devessem ser apreciadas nos termos do artigo 52.º do presente decreto-lei.
 
-11 - Sem prejuízo do disposto no número anterior, a unidade ou as unidades em causa podem ser autorizadas a funcionar provisoriamente, por prazo a fixar pela entidade licenciadora, desde que as falhas detectadas sejam de pormenor e não ponham em causa a segurança ambiental e dos trabalhadores e não constituam perigo para a saúde pública.
+11 - O alvará de licença de exploração apenas pode ser emitido após a realização de vistoria conjunta de todas as entidades que legalmente nela devam intervir e desde que do respectivo relatório não conste nenhuma condição ou reserva.
 
-12 - Findo o prazo previsto no número anterior, há obrigatoriamente lugar à realização de uma vistoria.
+12 - Sem prejuízo do disposto no número anterior, a unidade ou as unidades em causa podem ser autorizadas a funcionar provisoriamente, por prazo a fixar pela entidade licenciadora, desde que as falhas detectadas sejam de pormenor e não ponham em causa a segurança ambiental e dos trabalhadores e não constituam perigo para a saúde pública.
 
-13 - Podem ser emitidos alvarás parciais quer de instalação quer de exploração relativamente a cada uma das unidades que compõem os CIRVER.
+13 - Findo o prazo previsto no número anterior, há obrigatoriamente lugar à realização de uma vistoria.
 
-14 - Em caso de licenciamento de projecto apresentado por agrupamento de empresas, a constituição da entidade jurídica referida na candidatura é condição da emissão do alvará de licença de instalação.
+14 - Podem ser emitidos alvarás parciais quer de instalação quer de exploração relativamente a cada uma das unidades que compõem os CIRVER.
+
+15 - Em caso de licenciamento de projecto apresentado por agrupamento de empresas, a constituição da entidade jurídica referida na candidatura é condição da emissão do alvará de licença de instalação.
+
+> Alterado pelo/a Artigo 78.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

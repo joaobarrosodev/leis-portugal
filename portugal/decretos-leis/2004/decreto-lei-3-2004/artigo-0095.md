@@ -35,3 +35,5 @@ b) (euro) 0,50 por cada tonelada de resíduo recebido.
 9 - Da liquidação das taxas cabe impugnação graciosa ou judicial, nos termos gerais aplicáveis.
 
 10 - O pagamento das taxas previstas no presente preceito não dispensa o pagamento daquelas que forem legalmente devidas pela intervenção de terceiras entidades.
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10
