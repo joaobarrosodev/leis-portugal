@@ -9,3 +9,5 @@ Considerando também a necessidade de fixar as regras a que fica sujeito o trans
 Ao abrigo do artigo 13.º do Decreto-Lei n.º 310/95, de 20 de Novembro:
 
 Manda o Governo, pelos Ministros da Administração Interna, do Equipamento, do Planeamento e da Administração do Território, da Saúde e do Ambiente, o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 178/2006 - Diário da República n.º 171/2006, Série I de 2006-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-2006-540016), em vigor a partir de 2006-09-10

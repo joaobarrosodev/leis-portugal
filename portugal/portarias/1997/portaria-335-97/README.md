@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-05-16 | Portaria n.º 335/97 |
+| 2006-09-10 | leis-portugal (ato por identificar) |
