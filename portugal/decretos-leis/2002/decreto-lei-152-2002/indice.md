@@ -142,6 +142,8 @@
 
 [Artigo 55.º — Norma revogatória](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Instrução do pedido de licença](anexo-i/anexo.md)
 
 [Anexo II — Condições gerais para todas as classes de aterros](anexo-ii/anexo.md)
