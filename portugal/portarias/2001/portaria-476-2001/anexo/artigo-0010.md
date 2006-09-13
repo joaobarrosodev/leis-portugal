@@ -6,4 +6,6 @@
 
 3 - Após a recepção das candidaturas, podem ser solicitados através da DGPA ou do IFADAP quaisquer esclarecimentos ou documentos que se entendam necessários, devendo o promotor responder no prazo máximo de 15 dias, se outro não for fixado.
 
-4 - O fecho das candidaturas ocorrerá em 30 de Junho de 2006, se data anterior não for determinada pelo gestor.
+4 - O fecho das candidaturas ocorre em 30 de Setembro de 2006.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 939/2006 - Diário da República n.º 174/2006, Série I de 2006-09-08](https://diariodarepublica.pt/dr/detalhe/portaria/939-2006-540047), em vigor a partir de 2006-09-13, produz efeitos a partir de 2006-07-01
