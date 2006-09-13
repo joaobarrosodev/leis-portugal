@@ -6,9 +6,9 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-### CAPÍTULO II — Qualidade e normalização dos produtos da pesca
+### CAPÍTULO II — Qualidade, normalização e promoção dos produtos da pesca
 
-[Artigo 2.º — Âmbito e objectivos](artigo-0002.md)
+[Artigo 2.º — Objectivos](artigo-0002.md)
 
 [Artigo 3.º — Promotores](artigo-0003.md)
 
@@ -22,9 +22,9 @@
 
 [Artigo 8.º — Despesas não elegíveis](artigo-0008.md)
 
-### CAPÍTULO III — Infra-estruturas e equipamentos colectivos de apoio à aquicultura
+### CAPÍTULO III — Equipamentos de portos de pesca e infra-estruturas e equipamentos colectivos de apoio ao desenvolvimento da aquicultura
 
-[Artigo 9.º — Âmbito e objectivos](artigo-0009.md)
+[Artigo 9.º — Objectivos](artigo-0009.md)
 
 [Artigo 10.º — Promotores](artigo-0010.md)
 
