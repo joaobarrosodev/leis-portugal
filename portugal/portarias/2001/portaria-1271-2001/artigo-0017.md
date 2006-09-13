@@ -8,4 +8,6 @@
 
 4 - A ausência de resposta do promotor equivale a desistência da candidatura a que se refere, excepto se o interessado demonstrar que aquela não lhe é imputável.
 
-5 - O fecho das candidaturas ocorrerá em 30 de Junho de 2006, se data anterior não for determinada pelo gestor.
+5 - O fecho das candidaturas ocorrerá em 30 de Novembro de 2006, se outra data não for determinada pelo gestor.
+
+> Alterado pelo/a [Portaria n.º 939/2006](https://diariodarepublica.pt/dr/detalhe/portaria/939-2006-540047), publicado em 2006-09-08.
