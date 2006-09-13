@@ -10,6 +10,8 @@
 
 5 - A primeira prestação dos apoios só será paga após realização de 25% do investimento elegível.
 
-6 - O apoio será pago proporcionalmente à realização do investimento elegível e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 20% desse apoio.
+6 - O apoio será pago proporcionalmente à realização do investimento elegível e nas demais condições contratuais, devendo o montante da última prestação representar, pelo menos, 10% desse apoio.
 
-7 - Poderão ser concedidos adiantamentos do apoio aprovado; no caso de o promotor ser uma entidade privada, estes adiantamentos serão concedidos mediante a constituição de garantias a favor do IFADAP.
+7 - Poderão ser concedidos adiantamentos do apoio aprovado, que, no caso de o promotor ser uma entidade privada, serão concedidos mediante a constituição de garantias a favor do IFADAP.
+
+> Alterado pelo/a [Portaria n.º 934/2003](https://diariodarepublica.pt/dr/detalhe/portaria/934-2003-510434), publicado em 2003-09-04.

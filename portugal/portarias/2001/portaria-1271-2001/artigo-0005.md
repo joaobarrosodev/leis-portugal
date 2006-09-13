@@ -22,6 +22,8 @@ c) Não serem orientados em função de marcas comerciais ou fazerem referência
 
 d) Demonstrarem a existência de oferta significativa dos produtos por eles abrangidos;
 
-e) O valor do investimento ser inferior a (euro) 374098;
+e) O valor do investimento ser inferior a (euro) 375000, à excepção dos relativos à promoção e prospecção de novos mercados e ou produtos, que não devem ultrapassar os (euro) 100000;
 
 f) Estarem localizados nas Regiões Norte, Centro, Alentejo e Algarve, de acordo com a classificação da NUTS II.
+
+> Alterado pelo/a [Portaria n.º 934/2003](https://diariodarepublica.pt/dr/detalhe/portaria/934-2003-510434), publicado em 2003-09-04.
