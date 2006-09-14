@@ -9,3 +9,5 @@ b) Maior percentagem de desempregadas;
 c) Maior percentagem de desempregados de longa duração;
 
 d) Maior percentagem de capitais próprios.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 28/2006/A - Diário da República n.º 177/2006, Série I de 2006-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2006-540036), em vigor a partir de 2006-09-14

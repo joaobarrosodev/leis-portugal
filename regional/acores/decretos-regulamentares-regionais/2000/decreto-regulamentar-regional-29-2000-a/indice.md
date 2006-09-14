@@ -117,3 +117,5 @@
 [Artigo 50.º — Projectos em tramitação e execução](artigo-0050.md)
 
 [Artigo 51.º — Revogação e entrada em vigor](artigo-0051.md)
+
+[Assinatura](assinatura.md)

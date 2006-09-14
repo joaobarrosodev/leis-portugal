@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-13 | Decreto Regulamentar Regional n.º 29/2000/A |
+| 2006-09-14 | Decreto Regulamentar Regional n.º 28/2006/A |

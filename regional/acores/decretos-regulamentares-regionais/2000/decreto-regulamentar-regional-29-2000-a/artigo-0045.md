@@ -23,3 +23,5 @@ c) Capacidade de gerar receitas que, complementadas com os apoios previstos no p
 d) Capacidade para assegurar os encargos sociais com os trabalhadores e cumprir as normas constantes dos instrumentos de regulamentação colectiva de trabalho aplicáveis.
 
 3 - Compete à Direcção Regional da Juventude, Emprego e Formação Profissional, a requerimento da entidade promotora e ouvida a Comissão do Mercado Social de Emprego, reconhecer a uma iniciativa de criação de emprego o estatuto de ILE.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Regulamentar Regional n.º 28/2006/A - Diário da República n.º 177/2006, Série I de 2006-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/28-2006-540036), em vigor a partir de 2006-09-14
