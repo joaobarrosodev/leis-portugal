@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Florestas, o seguinte:
 
 1.º Pela presente portaria é criada a zona de caça municipal de Vila Viçosa (processo n.º 3879-DGRF), pelo período de seis anos, e transferida a sua gestão para a Real Viçosa - Associação de Caçadores de Vila Viçosa, com o número de pessoa colectiva 506937585 e com sede no ex-Asilo Reixa Lobo, Quinta de São Paulo, 7160 Vila Viçosa.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Conceição, município de Vila Viçosa, com a área de 3383 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Conceição, município de Vila Viçosa, com a área de 3147 ha.
+
+> Alterado pelo/a [Portaria n.º 1005/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1005-2006-541625), publicado em 2006-09-19.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
