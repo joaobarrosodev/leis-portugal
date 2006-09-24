@@ -6,7 +6,9 @@ Entretanto, a entidade concessionária veio requerer a sua renovação.
 
 Cumpridos os preceitos legais, com fundamento no disposto no artigo 48.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, em conjugação com o estipulado na alínea a) do artigo 40.º do citado diploma, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça turística da Afeiteira (processo n.º 1494-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Santana do Mato, município de Coruche, com a área de 1252 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça turística da Afeiteira (processo n.º 1494-DGRF), abrangendo vários prédios rústicos, cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Santana do Mato, município de Coruche, com a área de 1219 ha.
+
+> Alterado pelo/a [Portaria n.º 1006/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1006-2006-541634), publicado em 2006-09-19.
 
 2.º A presente portaria produz efeitos a partir do dia 15 de Julho de 2005.
 
