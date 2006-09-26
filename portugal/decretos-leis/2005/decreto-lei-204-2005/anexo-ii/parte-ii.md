@@ -1,99 +1,97 @@
 ## Parte II — Ensaios com modelo
 
-O objectivo das presentes orientações é assegurar a uniformidade dos métodos utilizados na construção e verificação do modelo e na realização e análise dos ensaios, atendendo embora a que os meios disponíveis e os custos poderão de algum modo afectar essa uniformidade.
+O objectivo destas orientações é assegurar a uniformidade dos métodos utilizados na construção e verificação do modelo e na realização e análise dos ensaios.
 
-O teor do ponto 1 do apêndice do anexo I não carece de clarificação.
+O teor dos pontos 1 e 2 do apêndice do anexo I não carece de clarificação.
 
-Ponto 2 - Modelo do navio:
+Ponto 3 — Modelo do navio:
 
-2.1 - O material de que é feito o modelo não é importante, desde que na condição intacta e em avaria o modelo seja suficientemente rígido para assegurar que as suas propriedades hidrostáticas são idênticas às do navio real e que a resposta do casco à flexão sob acção das ondas é desprezável.
+3.1 — O material de que é feito o modelo não é importante, desde que na condição intacta e em avaria o modelo seja suficientemente rígido para assegurar que as suas propriedades hidrostáticas são idênticas
 
-É também importante que os compartimentos em avaria sejam reproduzidos o mais fielmente possível, a fim de assegurar que o volume de água embarcada é o correcto.
+às do navio real e que a resposta do casco à flexão sob acção das ondas é desprezável. É também importante que os compartimentos em avaria sejam reproduzidos o mais fielmente possível, a fim de assegurar que o volume de água embarcada é o correcto. Atendendo a que a entrada de água (mesmo em pequenas quantidades) nas partes intactas do modelo irá afectar o seu comportamento, devem tomar-se medidas para a evitar. Em ensaios com modelo, envolvendo os piores cenários de avaria previstos na Convenção SOLAS perto das extremidades do navio, observou-se que não era possível um alagamento progressivo, devido à tendência da água embarcada no convés para se acumular junto ao rombo e se escoar para o exterior. Dado que esses modelos logravam sobreviver em condições de mar cavado, ao passo que soçobravam em condições de mar menos desfavoráveis com avarias SOLAS menos graves, localizadas longe das extremidades, adoptou-se o limite de ± 35% de modo a evitar esta situação. A investigação exaustiva realizada com o propósito de elaborar critérios adequados para os navios novos mostrou claramente que, para a capacidade de sobrevivência dos navios de passageiros, são importantes, não só os parâmetros altura metacêntrica e bordo livre, como a área abaixo da curva de estabilidade residual. Consequentemente, ao determinar o pior cenário de avaria previsto na Convenção SOLAS para efeitos do cumprimento das prescrições do ponto 3.1, deve considerar-se a avaria que produza a menor área abaixo da curva de estabilidade residual.
 
-Atendendo a que a entrada de água (mesmo em pequenas quantidades) nas partes intactas do modelo irá afectar o seu comportamento, devem tomar-se medidas para a evitar.
+3.2 — Elementos relativos ao modelo:
 
-2.2 - Elementos relativos ao modelo:
+3.2.1 — Reconhecendo que os efeitos de escala influenciam de modo significativo o comportamento do modelo durante os ensaios, é importante minimizar o mais possível tais efeitos. O modelo deve ter o maior tamanho possível, uma vez que em modelos grandes é mais fácil construir em detalhe os compartimentos em avaria e os efeitos de escala se reduzem. Exige-se, portanto, que o comprimento do modelo não seja inferior ao maior dos seguintes valores: 3 m ou o comprimento correspondente à escala de 1:40. Verificou-se, em ensaios dinâmicos, que a dimensão vertical do modelo pode influenciar os resultados. Exige-se, portanto, que a superstrutura do navio seja reproduzida no modelo com pelo menos três vezes a altura normal acima do pavimento das anteparas (do bordo livre), para que as ondas grandes da sequência não submirjam o modelo.
 
-2.2.1 - Reconhecendo que os efeitos de escala influenciam de modo significativo o comportamento do modelo durante os ensaios, é importante assegurar a minimização de tais efeitos no maior grau possível. O modelo deve ter o maior tamanho possível, uma vez que em modelos grandes é mais fácil construir em detalhe os compartimentos em avaria e os efeitos de escala se reduzem. Recomenda-se, portanto, que o comprimento do modelo não seja inferior ao correspondente à escala 1:40. Exige-se, todavia, que o seu comprimento não seja inferior a 3 m na linha de carga de compartimentação.
+3.2.2 — Na zona da avaria, o casco do modelo deve ter a menor espessura possível, a fim de assegurar
 
-2.2.2 - a) Na zona da avaria, o casco do modelo deve ter a menor espessura possível, a fim de assegurar que o volume de água embarcada e o seu centro de gravidade são adequadamente representados. Reconhece-se, todavia, que poderá não ser possível construir com suficiente detalhe o casco e os elementos da compartimentação primária e secundária na zona da avaria e que, devido a estas limitações construtivas, poderá não ser possível calcular com precisão a permeabilidade assumida do espaço.
+que o volume de água embarcada e o seu centro de gravidade são adequadamente representados. A
 
-2.2.2 - b) Verificou-se, em ensaios dinâmicos, que a dimensão vertical do modelo pode influenciar os resultados. Recomenda-se, portanto, que a superstrutura do navio seja reproduzida no modelo com pelo menos três vezes a altura normal acima do pavimento das anteparas (do bordo livre), para que as ondas grandes da sequência não submirjam o modelo.
+espessura do casco não deve exceder 4 mm. Reconhece-se, todavia, que poderá não ser possível construir com suficiente detalhe o casco e os elementos da compartimentação primária e secundária na zona da avaria e que, devido a estas limitações construtivas, poderá não ser possível calcular com precisão a permeabilidade assumida do espaço.
 
-2.2.2 - c) É importante não só verificar os calados do modelo na condição intacta como medir com precisão os calados do modelo na condição de avaria para os correlacionar com os derivados do cálculo da estabilidade em avaria. Após a medição dos calados em avaria, poderá ser necessário proceder a ajustamentos da permeabilidade do compartimento em avaria, introduzindo volumes intactos ou acrescentando peso. No entanto, é também importante assegurar a correcta representação do centro de gravidade da água embarcada. Em tal caso, os ajustamentos deverão ser efectuados do lado da segurança.
+3.2.3 — Importa não só verificar os calados do modelo na condição intacta como medir com precisão
 
-2.2.2 - d) Caso o modelo deva ser equipado com barreiras no convés e estas tenham uma altura inferior à prescrita no ponto 2.3 do anexo I, deve ser instalado um circuito interno de televisão para vigiar qualquer eventual galgar da barreira ou acumulação de água na zona sem avaria do convés. Em tal caso, na documentação dos ensaios deve figurar uma gravação vídeo do evento.
+os calados do modelo na condição de avaria para os correlacionar com os resultantes do cálculo da estabilidade em avaria. Por motivos de ordem prática, aceita-se uma tolerância de + 2 mm em qualquer calado.
 
-2.2.3 - Para assegurar que as características do movimento do modelo reproduzem as do navio real, é importante que o modelo seja sujeito a adornamento e balanço transversal na sua condição intacta a fim de confirmar o valor de GM e a distribuição de massa nessa condição.
+3.2.4 — Após a medição dos calados em avaria, poderá ser necessário proceder a ajustamentos da permeabilidade do compartimento em avaria, introduzindo volumes intactos ou acrescentando peso. No entanto, importa também assegurar a correcta representação do centro de gravidade da água embarcada. Em tal caso, os ajustamentos deverão ser efectuados do lado da segurança. Caso o modelo deva ser equipado com barreiras no convés e estas tenham uma altura inferior à adiante
 
-O raio de giração transversal do navio real não deve ser considerado superior a 0,4 B e o longitudinal não deve ser considerado superior a 0,25 L.
+prescrita para a antepara, deve ser instalado um circuito interno de televisão para vigiar qualquer eventual galgar da barreira ou acumulação de água na zona sem avaria do convés. Em tal caso, na documentação dos ensaios deve figurar uma gravação vídeo do evento. A altura das anteparas transversais ou longitudinais consideradas eficazes para conter a água do mar que se presume acumulada no compartimento considerado do pavimento ro-ro em avaria deverá ser de pelo menos 4 m, a menos que a altura da água seja inferior a 0,5 m. Nesse caso, a altura das anteparas poderá ser calculada pela seguinte fórmula:
 
-O período de balanço transversal do modelo obter-se-á pela seguinte fórmula:
+B(índice h) = 8 x h(índice w)
 
-(ver fórmula no documento original)
+em que:
 
-Nota. - O adornamento e balanço transversal do modelo na condição de avaria pode ser aceite para efeitos da verificação da curva de estabilidade residual, mas tais ensaios não podem substituir os ensaios na condição intacta.
+B(índice h) é a altura da antepara; e
 
-No entanto, o modelo em avaria deve ser sujeito a balanço transversal para se obter o período de balanço exigido para a realização dos ensaios previstos no ponto 3.1.2.
+h(índice w) é a altura da água.
 
-2.2.4 - O teor do presente ponto não carece de clarificação. Assume-se que os ventiladores do compartimento em avaria do navio real não obstam ao alagamento e ao movimento da água embarcada. A redução à escala dos dispositivos de ventilação do navio real poderá todavia criar efeitos de escala indesejáveis. A fim de evitar que estes ocorram, recomenda-se que os dispositivos de ventilação do modelo sejam construídos a uma escala superior à do próprio modelo, assegurando simultaneamente que o fluxo de água no convés dos veículos não seja afectado.
+Em qualquer caso, a altura mínima das anteparas não deverá ser inferior a 2,2 m. No entanto, tratando-se de navios com pavimentos para veículos suspensos, a altura mínima destas anteparas não deverá ser inferior à altura até à parte inferior do pavimento suspenso na sua posição mais baixa.
 
-2.2.5 - O perfil em triângulo isósceles do rombo de configuração prismática é o correspondente à linha de água carregada.
+3.2.5 - Para assegurar que as características do movimento do modelo reproduzem as do navio real, é importante que o modelo seja sujeito a adornamento e balanço transversal na sua condição intacta a fim de confirmar o valor da altura metacêntrica e a distribuição da massa nessa condição. A distribuição da massa deverá ser medida fora de água. O raio de giração transversal do navio real deverá situar-se entre 0,35 B e 0,4 B e o longitudinal entre 0,2 L e 0,25 L.
 
-Adicionalmente, quando existam troncos laterais de largura inferior a B/5, e para evitar eventuais efeitos de escala, a extensão longitudinal de avaria na zona dos troncos não deve ser inferior a 2 m.
+Nota. - O adornamento e o balanço transversal do modelo na condição de avaria podem ser aceites para efeitos da verificação da curva de estabilidade residual, mas tais ensaios não poderão substituir os ensaios na condição intacta.
 
-Ponto 3 - Procedimento de ensaio:
+3.2.6 - Assume-se que os ventiladores do compartimento em avaria do navio real não obstam ao alagamento e ao movimento da água embarcada. A redução à escala dos dispositivos de ventilação do navio real poderá todavia produzir no modelo efeitos de escala indesejáveis. A fim de evitar a ocorrência de tais efeitos, recomenda-se que os dispositivos de ventilação do modelo sejam construídos a uma escala superior à do próprio modelo, assegurando simultaneamente que o fluxo de água no convés dos veículos não seja afectado.
 
-3.1 - Espectro das ondas. - Deve utilizar-se o espectro Jonswap, uma vez que este descreve ondas de alcance e duração limitados, o que corresponde à maioria das condições observadas no mundo. A este respeito, é importante verificar o período de pico da sequência de ondas e também se o período de intersecção zero é o correcto.
+3.2.7 - É aceite como apropriado considerar-se uma avaria cuja configuração seja representativa de uma secção transversal da zona da proa do navio que abalroa. O ângulo de 15º baseia-se num estudo da secção transversal a uma distância de B/5 da proa, para uma selecção representativa de navios de diferentes tipos e tamanhos.
 
-3.1.1 - O período de intersecção zero correspondente a um período de pico de (ver fórmula no documento original), e dado que o factor de intensificação (gama) é de 3,3, não deve ser superior a:
+O perfil em triângulo isóscele do rombo de configuração prismática é o correspondente à linha de água carregada.
 
-{T(índice p)/(1,20 a 1,28)}+/-5%
+Adicionalmente, quando existam troncos laterais de largura inferior a B/5, e para evitar eventuais efeitos de escala, a extensão de avaria na zona dos troncos não deve ser inferior a 25 mm.
 
-3.1.2 - O período de intersecção zero correspondente a um período de pico igual ao período de balanço do modelo em avaria, e dado que o factor (gama) deve ser 1, não deve ser superior a:
+3.3 - No método original de ensaio com modelo descrito na Resolução n.º 14 da Conferência SOLAS de 1995, não foi considerado o efeito inclinante induzido pelo momento máximo resultante da concentração de passageiros, do lançamento de embarcações salva-vidas, do vento ou da giração, muito embora a Convenção SOLAS o considerasse. Os resultados de um estudo indicam, porém, que seria prudente ter esses efeitos em conta e aplicar um adornamento mínimo de 1º para o bordo da avaria, por motivos de ordem prática. De notar que o adornamento devido à giração foi considerado irrelevante.
 
-{Tp/(1,3 a 1,4)}+/-5%
+3.4 - Nos casos em que existe uma margem entre a altura metacêntrica (GM) e a altura metacêntrica em relação à curva limite GM (segundo a SOLAS 90), nas condições reais de carga, o IPTM poderá aceitar que essa margem seja aproveitada no ensaio com o modelo. Em tais casos, a curva limite GM deve ser ajustada. Este ajustamento pode ser efectuado do seguinte modo:
 
-tendo em conta que se o período de balanço do modelo em avaria for superior a (ver fórmula no documento original), o período de pico deve ser limitado a (ver fórmula no documento original).
+(ver documento original)
 
-Nota. - Verificou-se não ser exequível estabelecer limites para os períodos de intersecção zero do espectro das ondas dos ensaios de acordo com os valores nominais das fórmulas matemáticas. É portanto admissível uma margem de erro de 5%.
+d = d(índice S) - 0,6 (d(índice S) - d(índice LS))
 
-Exige-se que o espectro das ondas seja registado e documentado relativamente a cada prova de ensaio. Para efeitos desse registo, as medições deverão ser efectuadas na proximidade imediata do modelo (mas não do lado de sotavento) (v. figura A infra) e também perto da máquina de fazer ondas. Exige-se também que o modelo seja instrumentado de modo que os seus movimentos (balanço transversal, arfagem e balanço de popa proa) e comportamento (adornamento, sobre imersão e caimento) possam ser observados e registados durante todo o ensaio.
+em que d(índice S) é o calado de compartimentação e d(índice LS) é o calado do navio leve.
 
-Figura A
+A curva ajustada é uma linha recta entre a altura metacêntrica correspondente ao calado de compartimentação, utilizada para o ensaio com modelo, e a intersecção da curva original SOLAS 90 com o calado d.
 
-(ver figura no documento original)
+Ponto 4 - Procedimento de ensaio:
 
-A sonda de medição das ondas «junto ao modelo» deve ser posicionada no arco A ou B.
+4.1 - Espectro das ondas - deve utilizar-se o espectro Jonswap, uma vez que descreve ondas de alcance e duração limitados, o que corresponde à maioria das condições observadas no mundo. A este respeito, importa verificar o período de pico da sequência de ondas e também se o período de intersecção zero é o correcto.
 
-Pontos 3.2, 3.3 e 3.4. - O teor destes pontos não carece de clarificação.
+Exige-se que o espectro das ondas seja registado e documentado relativamente a cada prova de ensaio. Para efeitos desse registo, as medições deverão ser efectuadas na sonda mais próxima do aparelho gerador de ondulação.
 
-Ponto 3.5 - Avarias simuladas. - A intensa investigação efectuada com o propósito de desenvolver critérios adequados para os navios novos mostrou claramente que para a capacidade de sobrevivência dos navios de passageiros não só são importantes os factores GM e bordo livre como a área abaixo da curva de estabilidade residual até ao ângulo correspondente ao GZ máximo. Consequentemente, ao determinar o pior cenário de avaria SOLAS para efeitos do cumprimento das prescrições do ponto 3.5.1, deve considerar-se a avaria que produza a menor área abaixo da curva de estabilidade residual até ao ângulo correspondente ao GZ máximo.
+Exige-se também que o modelo seja monitorizado de modo que os seus movimentos (balanço transversal, arfagem e balanço de popa proa) e o seu comportamento (adornamento, sobre imersão e caimento) possam ser observados e registados durante todo o ensaio.
 
-Ponto 4 - Critérios de sobrevivência. - O teor deste ponto não carece de clarificação.
+Concluiu-se não ser prático estabelecer limites absolutos para as alturas significativas de onda, para os períodos de pico e para os períodos de intersecção zero dos espectros das ondas do modelo. Foi então adoptada uma margem aceitável.
 
-Ponto 5 - Aprovação dos ensaios. - Devem integrar o relatório destinado à administração os seguintes documentos:
+4.2 - Para evitar interferências do sistema de amarração com a dinâmica do navio, o dispositivo de reboque (ao qual está fixo o sistema de amarração) deverá acompanhar o modelo na sua velocidade real de deriva. Em mar com ondulação irregular, a velocidade de deriva não será constante; uma velocidade de reboque constante resultaria em oscilações de baixa frequência e grande amplitude, podendo afectar o comportamento do modelo.
 
-a) Os cálculos da estabilidade em avaria para o pior cenário de avaria SOLAS e a meio-navio (se diferentes);
+4.3 - É necessário um número suficiente de ensaios com diferentes sequências de ondas, para assegurar fiabilidade estatística, ou seja, o objectivo é determinar, com grau elevado de confiança, que um navio que não satisfaz os critérios de segurança soçobrará nas condições seleccionadas. Considera-se que um número mínimo de 10 provas confere um nível razoável de fiabilidade.
+
+Ponto 5 - Critérios de sobrevivência. - O teor deste ponto não carece de clarificação.
+
+Ponto 6 - Aprovação dos ensaios. - Devem integrar o relatório destinado ao IPTM os seguintes documentos:
+
+a) Os cálculos da estabilidade em avaria para o pior cenário de avaria SOLAS e a meio navio (se diferentes);
 
 b) O desenho do arranjo geral do modelo e os elementos de construção e instrumentação;
 
-c) Os relatórios das provas de estabilidade e dos ensaios de balanço transversal;
+c) As provas de estabilidade e as medições dos raios de giração;
 
-d) Os cálculos dos períodos de balanço do navio real e do modelo;
+d) Os espectros das ondas, nominais e medidos (nas três diferentes localizações seleccionadas para garantir uma ondulação representativa e, em relação aos ensaios com modelo, na sonda mais próxima do aparelho gerador de ondulação);
 
-e) Os espectros nominais e medidos das ondas (perto da máquina de fazer ondas e nas proximidades do modelo);
+e) Um registo representativo dos movimentos, do comportamento e da deriva do modelo;
 
-f) Um registo representativo dos movimentos, comportamento e deriva do modelo;
-
-g) As gravações vídeo pertinentes.
+f) As gravações vídeo pertinentes.
 
 Nota. - Todos os ensaios devem ser testemunhados pelo IPTM.
 
-FIGURAS
-
-Orientações para as administrações nacionais
-
-Da Figura 1 à Figura 9
-
-(ver figuras no documento original)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 188/2006 - Diário da República n.º 183/2006, Série I de 2006-09-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2006-541783), em vigor a partir de 2006-09-26

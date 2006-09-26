@@ -28,6 +28,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Prescrições específicas de estabilidade para os navios ro-ro de passageiros](anexo-i/anexo.md)
 
 [Anexo II — Orientações para as administrações nacionais](anexo-ii/anexo.md)
