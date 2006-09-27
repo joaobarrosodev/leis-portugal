@@ -28,9 +28,9 @@ ii) É proibida a introdução e circulação nas zonas protegidas correspondent
 
 e) Anexo V:
 
-i) Os vegetais, produtos vegetais e outros objectos constantes da parte A do anexo V só podem circular quando devidamente acompanhados de passaporte fitossanitário ou, quando aplicável, de documento equivalente;
+i) Os vegetais, produtos vegetais e outros objectos constantes da parte A do anexo V só podem circular quando devidamente acompanhados de passaporte fitossanitário ou, quando aplicável, de documento equivalente ou marca internacionalmente reconhecida;
 
-ii) Os vegetais, produtos vegetais e outros objectos constantes da parte B do anexo V só podem ser introduzidos quando devidamente acompanhados de certificado fitossanitário ou, quando aplicável, de documento equivalente ou marca internacionalmente reconhecida e submetidos aos procedimentos previstos no artigo 17.º ou 18.º
+ii) Os vegetais, produtos vegetais e outros objectos constantes da parte B do anexo V só podem ser introduzidos nos países da Comunidade quando devidamente acompanhados de certificado fitossanitário, devendo, sempre que necessário, especificar na rubrica «Declaração adicional» quais as exigências que foram cumpridas de entre as exigências particulares indicadas como alternativa na posição correspondente das diferentes partes do anexo IV, sendo esta especificação dada mediante referência à posição relevante do referido anexo ou, ainda, quando aplicável, acompanhados de documento equivalente ou marca internacionalmente reconhecida e submetidos aos procedimentos previstos nos artigos 17.º ou 18.º
 
 2 - É proibida a introdução ou dispersão no País de qualquer organismo prejudicial, sob a forma isolada ou não, que não conste dos anexos I e II referidos nas alíneas a) e b) do número anterior, que não tenha sido assinalado ou que não se encontre estabelecido no País e seja considerado perigoso para as culturas.
 
@@ -51,3 +51,5 @@ c) Os vegetais, produtos vegetais e outros objectos anteriormente referidos deve
 7 - Desde que não haja risco de propagação de organismos prejudiciais, o disposto na subalínea i) da alínea c), bem como na subalínea ii) da alínea e), ambas do n.º 1, não se aplica à entrada na Comunidade de vegetais, produtos vegetais ou outros objectos que sejam transportados de um ponto para o outro no interior de um ou dois países terceiros, passando pelo território da Comunidade ao abrigo de procedimentos aduaneiros adequados sem alteração do seu estatuto aduaneiro.
 
 8 - Sem prejuízo do disposto na alínea c) do n.º 1, e desde que não haja risco de propagação de organismos prejudiciais, o disposto na subalínea ii) da alínea e) do n.º 1 não se aplica à entrada na Comunidade de pequenas quantidades de vegetais ou produtos vegetais, géneros alimentícios ou alimentos e rações para animais, na medida em que estejam relacionados com vegetais ou produtos vegetais, quando destinados a serem utilizados pelo proprietário ou destinatário para fins não industriais e não comerciais ou para consumo durante o transporte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

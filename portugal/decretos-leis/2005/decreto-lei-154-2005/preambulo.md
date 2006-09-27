@@ -49,7 +49,3 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 5.º, Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094) As referências constantes do Decreto-Lei n.º 154/2005, de 6 de setembro, à «Direção-Geral de Agricultura e Desenvolvimento Rural», à «DGADR», ao «diretor-geral de agricultura e desenvolvimento rural», à «AFN», ao «presidente da Autoridade Florestal Nacional» e ao «Ministro da Agricultura, do Desenvolvimento Rural e das Pescas», consideram-se efetuadas, respetivamente, à «Direção-Geral de Alimentação e Veterinária», à «DGAV», ao «diretor-geral de alimentação e veterinária», ao «ICNF, I. P.», ao «presidente do Instituto da Conservação da Natureza e das Florestas, I. P.», e ao «membro do Governo responsável pela área da agricultura»
-
-> Nota: [Artigo 3.º, Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259) As referências feitas à Direcção-Geral dos Recursos Florestais (DGRF) no presente Decreto-Lei consideram-se feitas à Autoridade Florestal Nacional (AFN), e as referências à circunscrição florestal passam a considerar-se como feitas à direcção regional das florestas.

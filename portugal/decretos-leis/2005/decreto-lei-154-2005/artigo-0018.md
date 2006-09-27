@@ -10,7 +10,7 @@ a) Os serviços de inspecção do ponto de entrada e de destino considerarem que
 
 b) O importador ou outra pessoa responsável pelos locais ou pelas instalações nos quais pretende ver realizados os controlos fitossanitários de uma remessa dispuser de aprovação oficial, previamente solicitada ao serviço de inspecção;
 
-c) Forem apresentadas garantias e documentos específicos respeitantes ao transporte de uma remessa para o local de inspecção aprovado e, se for adequado, quando forem satisfeitas as condições mínimas respeitantes à armazenagem desses produtos nesses locais de inspecção;
+c) Forem apresentadas garantias e documentos específicos, mencionados no n.º 6, respeitantes ao transporte de uma remessa para o local de inspecção aprovado e, se for adequado, quando forem satisfeitas as condições mínimas respeitantes à armazenagem desses produtos nesses locais de inspecção;
 
 d) Esteja garantida a cooperação, sempre que aplicável, entre os serviços de inspecção do ponto de entrada e de destino e entre estes e as estâncias aduaneiras de entrada e de destino, através da troca de informações pertinentes sobre os vegetais, produtos vegetais e outros objectos destinados à importação, as suas embalagens e meios de transporte, por escrito ou em formato electrónico, usando o documento de transporte fitossanitário mencionado na alínea d) do n.º 6.
 
@@ -38,15 +38,15 @@ b) Em casos devidamente fundamentados, os serviços de inspecção podem autoriz
 
 c) A remessa é enviada para o local de inspecção aprovado, não sendo permitido alterar o local de inspecção, excepto pelos respectivos serviços de inspecção do ponto de entrada e de destino, e pelas autoridades aduaneiras que actuam na área em que se situa o local de inspecção solicitado;
 
-d) Sem prejuízo de ser acompanhada dos certificados fitossanitários ou documentos equivalentes exigíveis, a remessa é acompanhada por um documento de transporte fitossanitário, emitido de acordo com o modelo especificado no anexo IX ao presente diploma e do qual faz parte integrante, sendo o documento preenchido à máquina ou à mão, de forma legível e em letras maiúsculas, ou ainda por meios electrónicos, sob orientação dos respectivos serviços de inspecção do ponto de entrada e de destino, e é preenchido em, pelo menos, uma das línguas oficiais da Comunidade;
+d) Sem prejuízo de ser acompanhada dos certificados fitossanitários ou documentos equivalentes exigíveis, a remessa é acompanhada por um documento de transporte fitossanitário, emitido de acordo com o modelo especificado no anexo IX ao presente diploma e do qual faz parte integrante, sendo o documento preenchido à máquina ou à mão, de forma legível e em letras maiúsculas, ou ainda por meios electrónicos, numa das línguas oficiais da Comunidade pelos serviços de inspecção do ponto de entrada e de destino, nas respectivas partes;
 
-e) O documento de transporte fitossanitário é preenchido e assinado pelo importador da remessa, na parte respectiva, com a supervisão do serviço de inspecção do ponto de entrada;
+e) Na parte respectiva, o documento de transporte fitossanitário é preenchido e assinado pelo importador da remessa, sob orientação do serviço de inspecção do ponto de entrada;
 
 f) Nos casos em que se verifica o disposto no n.º 1, a remessa é armazenada no local de inspecção aprovado de forma que esteja separada de vegetais, produtos vegetais e outros objectos comunitários e de remessas infestadas ou que se suspeite estarem infestadas por organismos prejudiciais.
 
-7 - As DRA garantem que as inspecções fitossanitárias realizadas aos vegetais, produtos vegetais e outros objectos, nos locais de inspecção aprovados, satisfazem as condições mínimas, que devem ser, pelo menos, as indicadas no n.º 5 e na alínea a) do n.º 6 do artigo 17.º
+7 - As DRA ou a DGRF, consoante se trate, respectivamente, de matéria agrícola ou florestal, garantem que as inspecções fitossanitárias realizadas aos vegetais, produtos vegetais e outros objectos, nos locais de inspecção aprovados, satisfazem as condições mínimas, as quais devem ser, pelo menos, as indicadas no n.º 5 e na alínea a) do n.º 6 do artigo anterior.
 
-8 - As DRA mantêm informada a DGPC da lista actualizada dos locais de inspecção aprovados e dos casos de incumprimento das condições aplicáveis a esses locais de inspecção, bem como das medidas tomadas caso se verifique que existem elementos que podem ser incompatíveis com o bom funcionamento dos controlos nos referidos locais de inspecção situados nas respectivas áreas de competência administrativa.
+8 - As DRA ou a DGRF, consoante se trate, respectivamente, de matéria agrícola ou florestal, mantêm informada a DGPC da lista actualizada dos locais de inspecção aprovados e dos casos de incumprimento das condições aplicáveis a esses locais de inspecção, bem como das medidas tomadas caso se verifique que existem elementos que podem ser incompatíveis com o bom funcionamento dos controlos nos referidos locais de inspecção situados nas respectivas áreas de competência administrativa.
 
 9 - Se o ponto de entrada na Comunidade dos vegetais, produtos vegetais e outros objectos e o local de inspecção aprovado se situarem em Estados membros diferentes, a remessa pode ser enviada para um local de inspecção aprovado para que os controlos possam aí realizar-se, com base num acordo entre os serviços de inspecção dos Estados membros em questão, devendo ser registada a prova desse acordo no documento de transporte fitossanitário.
 
@@ -55,3 +55,5 @@ f) Nos casos em que se verifica o disposto no n.º 1, a remessa é armazenada no
 11 - Se o resultado dos controlos a que se refere o número anterior for «Libertação», a remessa e o documento de transporte fitossanitário que a acompanha são apresentados às autoridades aduaneiras responsáveis pela área do local de inspecção aprovado, permitindo que a remessa seja colocada sob o regime aduaneiro pertinente, deixando de ser exigido que a remessa se faça acompanhar pelo documento de transporte referido, devendo, no entanto, o mesmo ou uma sua cópia ficar na posse do serviço de inspecção do local de destino durante, pelo menos, um ano.
 
 12 - Se o resultado dos controlos a que se refere o n.º 10 der origem à obrigação de transporte da remessa em causa para um destino fora da Comunidade, a mesma continua sob controlo aduaneiro até que a sua reexportação tenha lugar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

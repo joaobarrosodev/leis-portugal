@@ -86,31 +86,63 @@
 
 [Artigo 36.º — Permanência em vigor](artigo-0036.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
+
+## Parte A — Organismos prejudiciais cuja introdução e dispersão é proibida no interior do País e nos restantes Estados membros
 
 [Secção I — Organismos prejudiciais não existentes na Comunidade e importantes para toda a Comunidade](anexo-i/seccao-i.md)
 
 [Secção II — Organismos prejudiciais existentes na Comunidade e importantes para toda a Comunidade](anexo-i/seccao-ii.md)
 
+[Parte B — Organismos prejudiciais cuja introdução e dispersão é proibida em determinadas zonas protegidas](anexo-i/parte-b.md)
+
 ## Anexo II
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
+
+## Parte A — Organismos prejudiciais cuja introdução e dispersão é proibida no interior do País e nos restantes Estados membros desde que estejam presentes em determinados vegetais ou produtos vegetais
 
 [Secção I — Organismos prejudiciais não existentes na Comunidade e importantes para toda a Comunidade](anexo-ii/seccao-i.md)
 
 [Secção II — Organismos prejudiciais existentes na Comunidade e importantes para toda a Comunidade](anexo-ii/seccao-ii.md)
 
+[Parte B — Organismos prejudiciais cuja introdução e dispersão é proibida em determinadas zonas protegidas desde que presentes em determinados vegetais e produtos vegetais](anexo-ii/parte-b.md)
+
 ## Anexo III
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
+
+[Parte A — Vegetais, produtos vegetais e outros objectos cuja introdução é proibida no País e nos restantes Estados membros](anexo-iii/parte-a.md)
+
+[Parte B — Vegetais, produtos vegetais e outros objectos cuja introdução é proibida em determinadas zonas protegidas](anexo-iii/parte-b.md)
+
 ## Anexo IV
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
+
+## Parte A — Exigências específicas relativas aos vegetais, produtos vegetais e outros objectos e que deverão ser respeitadas para efeitos de introdução e circulação dos mesmos no interior do País e dos restantes Estados membros
 
 [Secção I — Vegetais, produtos vegetais e outros objectos originários de países terceiros](anexo-iv/seccao-i.md)
 
 [Secção II — Vegetais, produtos vegetais e outros objectos originários da Comunidade](anexo-iv/seccao-ii.md)
 
+[Parte B — Exigências específicas relativas aos vegetais, produtos vegetais e outros objectos e que deverão ser respeitadas para efeitos de introdução e circulação dos mesmos no interior de determinadas zonas protegidas](anexo-iv/parte-b.md)
+
 ## Anexo V — Vegetais, produtos vegetais e outros objectos que devem ser submetidos a inspecção fitossanitária no local de produção, se originários da Comunidade, antes de poderem circular na Comunidade ou no país de origem ou no país expedidor, se originários de países terceiros, antes de poderem entrar na Comunidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
+
+## Parte A — Vegetais, produtos vegetais e outros objectos originários da Comunidade
 
 [Secção I — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para toda a Comunidade e que devem ser acompanhados de passaporte fitossanitário.](anexo-v/seccao-i.md)
 
 [Secção II — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para determinadas zonas protegidas e que devem ser acompanhados de passaporte fitossanitário válido para a correspondente zona, quando da sua entrada ou circulação na mesma.](anexo-v/seccao-ii.md)
+
+## Parte B — Vegetais, produtos vegetais e outros objectos, originários de países terceiros, que devem ser acompanhados de certificado fitossanitário e submetidos a inspecção fitossanitária, quando da sua introdução no País.
 
 [Secção I — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para toda a Comunidade](anexo-v/seccao-i-2.md)
 
@@ -120,11 +152,19 @@
 
 ## Anexo VII
 
+[Parte A — Modelo de certificado fitossanitário](anexo-vii/parte-a.md)
+
+[Parte B — Modelo de certificado fitossanitário de reexportação](anexo-vii/parte-b.md)
+
 [Parte C — Modelo de certificado fitossanitário](anexo-vii/parte-c.md)
 
 [Parte D — Modelo de certificado fitossanitário de reexportação](anexo-vii/parte-d.md)
 
 ## Anexo VIII
+
+[Parte A — Modelo de certificado fitossanitário](anexo-viii/parte-a.md)
+
+[Parte B — Modelo de certificado fitossanitário de reexportação](anexo-viii/parte-b.md)
 
 [Anexo IX](anexo-ix/anexo.md)
 

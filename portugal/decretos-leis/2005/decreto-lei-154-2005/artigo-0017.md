@@ -8,7 +8,7 @@
 
 4 - A inspecção fitossanitária referida no número anterior pode ser efectuada no território do país de origem nos termos definidos em convénios celebrados entre a Comissão Europeia e os organismos competentes desse país.
 
-5 - Para a realização no País das inspecções fitossanitárias de vegetais, produtos vegetais e outros objectos enumerados na parte B do anexo V provenientes de países terceiros, em postos de inspecção que não os locais de destino, os serviços de inspecção devem:
+5 - As inspecções fitossanitárias referidas nos n.os 1 e 2 são efectuadas nos postos de inspecção fitossanitária fronteiriços (PIFF), devendo os serviços de inspecção:
 
 a) Ter acesso a material, equipamento e instalações administrativas, de inspecção e de teste adequados, conforme especificado no n.º 6;
 
@@ -16,13 +16,13 @@ b) Ter acesso a instalações adequadas para armazenagem e quarentena das remess
 
 c) Ter uma lista actualizada que inclua os endereços e contactos dos laboratórios especializados aprovados oficialmente para a realização dos testes para a detecção da presença dos organismos prejudiciais ou para a sua identificação, sendo que para o efeito deve ser estabelecido um processo adequado para garantir a integridade e a segurança da amostra ou amostras quando transportadas para o laboratório e durante a realização dos testes;
 
-d) Ter informações actualizadas, desde que relevantes para a realização das inspecções fitossanitárias nos postos de inspecção, sobre remessas de vegetais, produtos vegetais e outros objectos provenientes de países terceiros e que tenham sido submetidos a:
+d) Ter informações actualizadas, desde que relevantes para a realização das inspecções fitossanitárias, sobre remessas de vegetais, produtos vegetais e outros objectos provenientes de países terceiros e que tenham sido submetidos a:
 
 i) Intercepção oficial;
 
 ii) Testes oficiais em laboratórios especializados e respectivos resultados;
 
-e) Proceder à adaptação de programas de inspecção fitossanitária, estabelecidos de modo a satisfazer necessidades reais, à luz de novos riscos fitossanitários ou de quaisquer alterações do volume ou quantidade dos vegetais, produtos vegetais e outros objectos que se destinem a introdução nos postos de inspecção.
+e) Adaptar os procedimentos de inspecção fitossanitária de modo a satisfazer necessidades reais à luz de novos riscos fitossanitários ou de quaisquer alterações do volume ou quantidade dos vegetais, produtos vegetais e outros objectos que se destinem a ser introduzidos no País.
 
 6 - As instalações, o material e o equipamento referidos na alínea a) do número anterior incluem, pelo menos:
 
@@ -36,7 +36,7 @@ b) No que diz respeito às instalações de inspecção:
 
 i) Áreas próprias adequadas para inspecção, iluminação conveniente, uma mesa ou mesas de inspecção;
 
-ii) Equipamento adequado para a realização de controlos visuais, para a desinfecção das instalações e equipamento utilizados nas inspecções fitossanitárias, e para a preparação de amostras para possíveis testes futuros nos laboratórios especializados a que se refere a alínea c) do número anterior;
+ii) Equipamento adequado para a realização de controlos visuais, a preparação de amostras para testes nos laboratórios especializados a que se refere a alínea c) do número anterior e a desinfecção das instalações bem como do material utilizado;
 
 c) Relativamente às instalações para a amostragem de remessas:
 
@@ -45,3 +45,5 @@ i) Material adequado para a embalagem e identificação individual de cada amost
 ii) Iluminação adequada;
 
 iii) Selos e carimbos oficiais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

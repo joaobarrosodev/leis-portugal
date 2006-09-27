@@ -14,13 +14,13 @@ e) Cumprir a legislação fitossanitária em vigor, designadamente no que se ref
 
 f) Sempre que para tal notificados, fornecer informação detalhada e escrita sobre a recepção de remessas, presentes ou futuras, de vegetais ou produtos vegetais;
 
-g) Sempre que para tal notificados, não dispor dos vegetais, produtos vegetais e outros objectos até à obtenção dos resultados dos testes e ensaios laboratoriais objecto de colheita de amostras.
+g) Sempre que para tal notificados, não dispor dos vegetais, produtos vegetais e outros objectos que tenham sido sujeitos a colheita de amostras até à obtenção dos resultados dos testes e ou ensaios laboratoriais.
 
 2 - Os importadores, ou os seus despachantes, de remessas constituídas por, ou que contenham, vegetais, produtos vegetais ou outros objectos enumerados na parte B do anexo V devem referir tal facto, pelo menos, num dos documentos exigidos para a submissão a um regime aduaneiro, através das seguintes informações:
 
 a) Referência ao tipo de vegetais, produtos vegetais ou outros objectos utilizando o código da Pauta Integrada das Comunidades Europeias (TARIC);
 
-b) Declaração nos seguintes moldes: «Esta remessa contém produtos importantes em termos fitossanitários», ou qualquer outra marca alternativa equivalente, acordada entre a estância aduaneira de entrada e o serviço de inspecção do ponto de entrada;
+b) Declaração nos seguintes moldes: «Esta remessa contém produtos importantes em termos fitossanitários», ou qualquer outra marca alternativa equivalente acordada entre os serviços aduaneiros e de inspecção do ponto de entrada;
 
 c) Número ou números de referência do ou dos documentos fitossanitários exigidos;
 
@@ -45,3 +45,5 @@ v) O nome, o endereço e o número de registo oficial do importador;
 vi) O número de referência do certificado fitossanitário e ou do certificado fitossanitário de reexportação ou ainda qualquer outro documento fitossanitário exigido;
 
 b) Comunicar, igualmente, qualquer alteração que venha a verificar-se relativa às informações prestadas nos termos da alínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

@@ -62,7 +62,7 @@ o) «Serviço de inspecção do ponto de entrada» o serviço oficial de um Esta
 
 p) «Serviço de inspecção do local de destino» o serviço oficial de um Estado membro responsável pela realização das inspecções fitossanitárias na zona em que está situada a estância aduaneira de destino;
 
-q) «Estância aduaneira do ponto de entrada» o organismo oficial de um Estado membro responsável pelo ponto de entrada;
+q) «Estância aduaneira do ponto de entrada» o serviço aduaneiro em cuja área de jurisdição se situa o ponto de entrada;
 
 r) «Estância aduaneira de destino» a estância de destino na acepção do n.º 3 do artigo 340.º-B do Regulamento (CE) n.º <a href="eurlex.asp?ano=1993&id=393R2454" title="Link para Regulamento da Comunidade Europeia">2454/93</a>, da Comissão, de 2 de Julho, que fixa determinadas disposições de aplicação do Código Aduaneiro Comunitário;
 
@@ -76,7 +76,7 @@ v) «Trânsito» a circulação de mercadorias sujeitas a fiscalização aduanei
 
 x) «Serviço de inspecção» o serviço oficial de um Estado membro ou de um país terceiro responsável pela realização das inspecções fitossanitárias;
 
-z) «Constatação ou medida oficial» a constatação efectuada ou medida adoptada pelo agente dos serviços de inspecção tendo em vista a emissão de passaporte fitossanitário ou de certificado fitossanitário, nos termos do presente diploma;
+z) «Constatação e medida oficial» a verificação efectuada e medida adoptada pelo agente dos serviços de inspecção, tendo em vista garantir a protecção fitossanitária, nos termos do presente diploma;
 
 aa) «Inspecção fitossanitária» o acto levado a efeito pelo inspector fitossanitário tendo em vista a verificação do cumprimento das normas fitossanitárias e exigências específicas, constantes do presente diploma, e que pode compreender, nomeadamente, o controlo de identidade, documental e físico;
 
@@ -86,4 +86,8 @@ cc) «Estado membro» um Estado membro da Comunidade Europeia, com excepção da
 
 dd) «País terceiro» um país não pertencente à Comunidade Europeia.
 
+ee) «Posto de inspecção» o local físico onde se realiza a inspecção fitossanitária e que, quando situado num ponto de entrada, se designa por posto de inspecção fitossanitária fronteiriço (PIFF).
+
 2 - Salvo disposição em contrário, o presente diploma apenas se aplica à madeira que mantém parte ou a totalidade da sua superfície natural arredondada, com ou sem casca, ou se apresenta sob a forma de estilhas, partículas, serradura, desperdícios de madeira e, ainda, àquela que se apresenta sob a forma de cobros de porão, calços, paletas ou materiais de embalagem utilizados no transporte de qualquer tipo de objectos desde que apresente um risco relevante do ponto de vista fitossanitário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

@@ -36,9 +36,9 @@ b) Corresponda a uma das seguintes designações constantes da segunda parte do 
 
 Sementes e bolbos de Allium ascalonicum L., Allium cepa L. e Allium schoenoprasum L. destinados à plantação e vegetais de Allium porrum L. destinados à plantação;
 
-Sementes de Medicago sativa L. (ver nota ***);
+Sementes de Medicago sativa L. (***);
 
-Sementes certificadas de Helianthus annus L. (ver nota ***), Lycopersicon lycopersicum (L.) Karsten ex Farw. (***) e Phaseolus L. (***).
+Sementes de Helianthus annus L. (***), Lycopersicon lycopersicum (L.) Karsten ex Farw. (***) e Phaseolus L. (***).
 
 3 - Bolbos e rizomas de Camassia Lindl., Chionodoxa Boiss., Crocus flavus Weston «Golden Yellow», Galanthus L., Galtonia candicans (Baker) Decne, cultivares ananicadas e seus híbridos do género Gladiolus Tour. ex L., tais como Gladiolus callianthus Marais, Gladiolus colvillei Sweet, Gladiolus nanus hort., Gladiolus ramosus hort. e Gladiolus tubergenii hort., Hyacinthus L., Iris L., Ismene Herbert, Muscari Miller, Narcissus L., Ornithogalum L., Puschkinia Adams, Scilla L., Tigridia Juss. e Tulipa L. destinados à plantação, produzidos por produtores cuja produção e venda seja autorizada a pessoas profissionalmente envolvidas na produção vegetal, excepto os vegetais, produtos vegetais e outros objectos preparados e prontos para venda ao consumidor final, e em relação aos quais os organismos oficiais responsáveis dos Estados membros garantam que a respectiva produção é claramente separada da dos outros produtos.
 
@@ -47,3 +47,5 @@ Sementes certificadas de Helianthus annus L. (ver nota ***), Lycopersicon lycope
 (nota **) JO, n.º L 256, de 7 de Setembro de 1987, a p. 1, com a última redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1558" title="Link para Regulamento da Comunidade Europeia">1558/2004</a>, da Comissão (JO, n.º L 283, de 2 de Setembro de 2004, a p. 7).
 
 (nota ***) O passaporte fitossanitário pode ser substituído pela etiqueta de certificação, nos termos referidos no n.º 6 do artigo 13.º
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

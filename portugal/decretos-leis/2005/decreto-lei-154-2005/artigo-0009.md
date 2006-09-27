@@ -8,4 +8,6 @@ b) Os operadores económicos que procedam à divisão ou agrupamento de lotes ou
 
 c) Os centros de expedição, os armazéns colectivos ou os produtores de frutos de Citrus L., Fortunella Swingle, Poncirus Raf. e os seus híbridos, bem como de tubérculos de Solanum tuberosum L., com excepção de batata-semente.
 
-2 - Os serviços de inspecção podem isentar da obrigatoriedade de inscrição no registo oficial os pequenos produtores ou transformadores cuja totalidade da produção e da venda de vegetais, produtos vegetais e outros objectos se destine a uma utilização final, a pessoas do mercado local e que não se dediquem profissionalmente à produção de vegetais.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
