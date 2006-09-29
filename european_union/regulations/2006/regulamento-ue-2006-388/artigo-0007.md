@@ -1,0 +1,3 @@
+###### Artigo 7.º — Margem de tolerância
+
+Em derrogação do disposto no n.º 2 do artigo 5.º do Regulamento (CEE) n.º 2807/83 da Comissão, de 22 de Setembro de 1983, que define as regras especiais de registo das informações relativas às capturas de peixe pelos Estados-Membros [([^6])](http://publications.europa.eu/resource/cellar/3db24c14-5983-4ffd-9c65-514f8f604dc2.0016.03/DOC_1#ntr6-L_2006065PT.01000101-E0006), a margem de tolerância autorizada no respeitante à estimativa das quantidades de linguado do Golfo da Biscaia mantidas a bordo dos navios, expressas em quilogramas, é de 8 % do valor inscrito no diário de bordo. É aplicável o factor de conversão adoptado pelo Estado-Membro de pavilhão do navio.
