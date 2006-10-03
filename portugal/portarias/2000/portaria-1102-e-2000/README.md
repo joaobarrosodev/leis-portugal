@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-04-23 | Portaria n.º 419-B/2001 |
 | 2004-01-01 | Portaria n.º 1423-B/2003 |
 | 2006-08-12 | Portaria n.º 769/2006 |
+| 2006-10-03 | Portaria n.º 1067/2006 |

@@ -52,7 +52,7 @@
 
 ### Capítulo III — Arrasto de vara
 
-[Artigo 23.º — Espécies alvo](artigo-0023.md)
+[Artigo 23.º — Âmbito e espécies alvo](artigo-0023.md)
 
 [Artigo 24.º — Caracterização da arte](artigo-0024.md)
 

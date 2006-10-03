@@ -4,11 +4,13 @@
 
 a) Da ganchorra;
 
-b) Do arrasto de vara e das embarcações previstas no artigo 3.º do presente diploma.
+b) Do arrasto de vara e das embarcações previstas no artigo 30.º, n.os 2 e 3, do presente diploma.
 
 2 - A distância de 6 milhas a que se refere o número anterior, entre os cabos Raso, Espichel e Sines, será contada a partir das respectivas linhas de base recta.
 
 3 - Às embarcações que, à data de entrada em vigor do presente diploma, se encontram registadas na Capitania de Cascais e licenciadas para arrasto de fundo com portas não se aplica o disposto no número anterior, podendo operar por fora da linha de base recta entre os cabos Raso e Espichel, mas nunca a menos de 6 milhas de distância à costa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1067/2006 - Diário da República n.º 188/2006, Série I de 2006-09-28](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2006-541607), em vigor a partir de 2006-10-03
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12
 

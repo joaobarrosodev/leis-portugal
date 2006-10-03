@@ -1,6 +1,8 @@
 ## Anexo — Classes de malhagens, espécies alvo e percentagens de captura exigidas
 
-(ver tabela no documento original)
+(ver documento original)
+
+> Alterado pelo/a Anexo do/a [Portaria n.º 1067/2006 - Diário da República n.º 188/2006, Série I de 2006-09-28](https://diariodarepublica.pt/dr/detalhe/portaria/1067-2006-541607), em vigor a partir de 2006-10-03
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 769/2006 - Diário da República n.º 151/2006, Série I de 2006-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/769-2006-538633), em vigor a partir de 2006-08-12
 
