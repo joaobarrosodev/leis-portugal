@@ -4,6 +4,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — REGULAMENTO DE APLICAÇÃO DA INTERVENÇÃO REFORMA ANTECIPADA
+
 [Secção I](anexo/seccao-i.md)
 
 [Artigo 1.º](anexo/artigo-0001.md)
