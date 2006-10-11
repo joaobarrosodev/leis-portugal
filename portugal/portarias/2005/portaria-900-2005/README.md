@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-09-26 | Portaria n.º 900/2005 |
+| 2006-10-11 | leis-portugal (ato por identificar) |
