@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-08-14 | Directiva 78/659/CEE do Conselho, de 18 de Julho de 1978 |
+| 2006-10-15 | leis-portugal (ato por identificar) |
