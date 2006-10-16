@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-07-08 | Regulamento (CE) nº 1663/95 da Comissão, de 7 de Julho de 1995 |
 | 2004-10-16 | Regulamento (CE) n o 896/97 e mais 3 atos |
+| 2006-10-16 | leis-portugal (ato por identificar) |

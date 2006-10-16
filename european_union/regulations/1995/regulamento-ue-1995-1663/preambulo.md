@@ -1,19 +1,9 @@
-de 7 de Julho de 1995
+> 1995R1663 — PT — 16.10.2006 — 005.001
 
-que estabelece as regras de execução do Regulamento (CEE) nº 729/70 no que respeita ao processo de apuramento das contas do FEOGA, secção «Garantia»
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31995R1663) [REGULAMENTO (CE) Nº 1663/95 DA COMISSÃO](http://publications.europa.eu/resource/celex/31995R1663) [de 7 de Julho de 1995](http://publications.europa.eu/resource/celex/31995R1663) [que estabelece as regras de execução do Regulamento (CEE) nº 729/70 no que respeita ao processo de apuramento das contas do FEOGA, secção «Garantia»](http://publications.europa.eu/resource/celex/31995R1663) (JO L 158, 8.7.1995, p.6)
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) nº 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^1^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Regulamento (CE) nº 1287/95 ([^2^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#E0002)), e, nomeadamente, os seus nº 6 do artigo 4º e nº 3 do artigo 5º;
-
-Considerando que a reforma do processo de apuramento das contas, introduzida pelo Regulamento (CE) nº 1287/95 do Conselho, prevê o estabelecimento de regras de execução relativas à certificação e ao apuramento das contas anuais dos organismos pagadores aprovados;
-
-Considerando que o número e a natureza das medidas financiadas pelo FEOGA, secção Garantia, e as técnicas de registo e de transmissão das informações evoluíram de tal modo que se torna necessária uma revisão da natureza e do conteúdo das informações a fornecer à Comissão para efeitos do apuramento das contas;
-
-Considerando que o Regulamento (CEE) nº 1723/72 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#E0003)), com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 295/88 ([^4^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#E0004)) deve ser, consequentemente, revogado;
-
-Considerando que o Comité do FEOGA não emitiu parecer no prazo fixado pelo seu presidente,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 885/2006 da Comissão de 21 de Junho de 2006](http://publications.europa.eu/resource/celex/32006R0885) — L 171 — 90 — 23.6.2006

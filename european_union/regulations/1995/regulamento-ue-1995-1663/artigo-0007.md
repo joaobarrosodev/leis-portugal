@@ -1,9 +1,0 @@
-###### Artigo 7º
-
-1. A decisão de apuramento das contas prevista no nº 2, alínea b), do artigo 5º do Regulamento (CEE) nº 729/70 determinará, sem prejuízo de decisões tomadas posteriormente em conformidade com o nº 2, alínea c), do mesmo artigo, o montante das despesas efectuadas em cada Estado-membro durante o exercício financeiro em questão que devam ser reconhecidas a cargo do FEOGA, com base nas contas referidas no nº 1, alínea b), do artigo 5º daquele regulamento e nas reduções e suspensões de adiantamentos a título do exercício em causa, incluindo as reduções referidas no nº 3, segundo parágrafo, do artigo 4º do Regulamento (CE) nº 296/96 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/3d8862cd-1d7f-48ec-bcba-eb5ef6d7532f.0016.03/DOC_1#E0005)).
-
-Os montantes que, em conformidade com a decisão de apuramento das contas referida na primeira alínea, sejam recuperáveis de cada Estado-membro ou lhe sejam pagáveis serão determinados através da dedução do montante dos adiantamentos pagos a título do exercício financeiro em causa das despesas reconhecidas para o mesmo exercício em conformidade com o primeiro parágrafo. Esses montantes recuperáveis ou pagáveis serão deduzidos ou adicionados aos adiantamentos relativos às despesas do segundo mês seguinte ao mês em que a decisão de apuramento de contas é tomada.
-
-2. A Comissão comunicará ao Estado-membro em causa os resultados das suas verificações, conjuntamente com as alterações que propuser, antes do dia 31 de Março seguinte ao fim do exercício financeiro.
-
-3. Quando, por razões imputáveis ao Estado-membro, a Comissão não puder apurar as contas de um Estado-membro antes de 30 de Abril do ano seguinte, informará o Estado-membro dos inquéritos suplementares que se proponha realizar nos termos do artigo 9º do Regulamento (CEE) nº 729/70.
