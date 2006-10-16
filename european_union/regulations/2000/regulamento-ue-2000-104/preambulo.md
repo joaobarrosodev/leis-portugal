@@ -1,43 +1,22 @@
-2000R0104 — PT — 01.05.2004 — 001.001
-
-Este documento constitui um instrumento de documentação e não vincula as instituições
-
-[►B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R0104:PT:NOT) [REGULAMENTO (CE) N.o 104/2000 DO CONSELHO de 17 de Dezembro de 1999 que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R0104:PT:NOT) (JO L 017, 21.1.2000, p.22)
-
-Alterado por:
-
-|  |  | Jornal Oficial |
-| --- | --- | --- |
-| No | page | date |
-
-Alterado por:
-
-| [A1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:12003T/TXT:PT:NOT) | [Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:12003T/TXT:PT:NOT) | L 236 | 33 | 23.9.2003 |
-| --- | --- | --- | --- | --- |
-
-[▼B](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32000R0104:PT:NOT)
-
-REGULAMENTO (CE) N.o 104/2000 DO CONSELHO
-
 de 17 de Dezembro de 1999
 
 que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 26.o, 36.o e 37.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 26.º, 36.º e 37.º,
 
-Tendo em conta a proposta da Comissão ([1](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([2](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([3](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0004)),
+Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0004)),
 
-(1) As disposições fundamentais relativas à organização dos mercados no sector das pescas devem ser revistas para ter em conta a evolução do mercado, as alterações registadas nos últimos anos nas actividades de pesca e as insuficiências verificadas na aplicação das regras em vigor; dada a quantidade e complexidade das alterações a efectuar, essas disposições, se não forem integralmente reformuladas, carecerão da clareza que deve caracterizar qualquer regulamentação; assim sendo, é conveniente substituir por um novo regulamento o Regulamento (CEE) n.o 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([5](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0005));
+(1) As disposições fundamentais relativas à organização dos mercados no sector das pescas devem ser revistas para ter em conta a evolução do mercado, as alterações registadas nos últimos anos nas actividades de pesca e as insuficiências verificadas na aplicação das regras em vigor; dada a quantidade e complexidade das alterações a efectuar, essas disposições, se não forem integralmente reformuladas, carecerão da clareza que deve caracterizar qualquer regulamentação; assim sendo, é conveniente substituir por um novo regulamento o Regulamento (CEE) n.º 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^5^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0005));
 
-(2) Num intuito de simplificação da regulamentação e a fim de facilitar a sua utilização pelos destinátarios, o novo regulamento deve também incluir, actualizando-as e completando-as, as disposições essenciais do Regulamento (CEE) n.o 105/76 do Conselho, de 19 de Janeiro de 1976, relativo ao reconhecimento das organizações de produtores no sector das pescas ([6](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0006)), e do Regulamento (CEE) n.o 1772/82 do Conselho, de 29 de Junho de 1982, que estabelece regras gerais relativas à extensão de certas regras editadas pelas organizações de produtores no sector dos produtos de pesca ([7](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0007)); os citados regulamentos devem, portanto, ser revogados;
+(2) Num intuito de simplificação da regulamentação e a fim de facilitar a sua utilização pelos destinátarios, o novo regulamento deve também incluir, actualizando-as e completando-as, as disposições essenciais do Regulamento (CEE) n.º 105/76 do Conselho, de 19 de Janeiro de 1976, relativo ao reconhecimento das organizações de produtores no sector das pescas ([^6^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0006)), e do Regulamento (CEE) n.º 1772/82 do Conselho, de 29 de Junho de 1982, que estabelece regras gerais relativas à extensão de certas regras editadas pelas organizações de produtores no sector dos produtos de pesca ([^7^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0007)); os citados regulamentos devem, portanto, ser revogados;
 
 (3) A política agrícola comum deve, em especial, incluir uma organização comum dos mercados agrícolas que pode revestir diversas formas consoante os produtos;
 
@@ -65,11 +44,11 @@ Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa
 
 (15) Atendendo aos custos que oneram as organizações de produtores devido às obrigações descritas acima, é justificado conceder às referidas organizações, em contrapartida, uma indemnização por um período limitado;
 
-(16) Os Estados-Membros devem ser autorizados a conceder ajudas adicionais às organizações de produtores no âmbito dos programas operacionais, de acordo com o Regulamento (CE) n.o 2792/1999 do Conselho, de 17 de Dezembro de 1999, que define os critérios e condições das acções estruturais da Comunidade no sector das pescas ([8](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0008));
+(16) Os Estados-Membros devem ser autorizados a conceder ajudas adicionais às organizações de produtores no âmbito dos programas operacionais, de acordo com o Regulamento (CE) n.º 2792/1999 do Conselho, de 17 de Dezembro de 1999, que define os critérios e condições das acções estruturais da Comunidade no sector das pescas ([^8^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0008));
 
-(17) As organizações interprofissionais constituídas por iniciativa de operadores individuais, ou já reagrupadas, que representem uma parte significativa das várias categorias profissionais do sector dos produtos da pesca, são susceptíveis de contribuir para uma melhor tomada em consideração das realidades do mercado e de facilitar a evolução dos comportamentos económicos com vista a melhorar o conhecimento ou mesmo a organização da produção, a apresentação e a comercialização dos produtos; na medida em que as acções das organizações interprofissionais podem contribuir em geral para a realização dos objectivos do artigo 33.o do Tratado e, em especial, dos do presente regulamento, é conveniente, após ter definido os tipos de acções em causa, conceder aos Estados-Membros a faculdade de reconhecimento das organizações que exerçam acções positivas para atingir os objectivos supramencionados; deve-se, sob determinadas condições, prever disposições respeitantes ao alargamento das regras adoptadas pelas organizações interprofissionais e à partilha das despesas consecutivas a esse alargamento; este processo é submetido ao controlo da Comissão, que pode, em determinadas circunstâncias, pronunciar a nulidade dos alargamentos em causa;
+(17) As organizações interprofissionais constituídas por iniciativa de operadores individuais, ou já reagrupadas, que representem uma parte significativa das várias categorias profissionais do sector dos produtos da pesca, são susceptíveis de contribuir para uma melhor tomada em consideração das realidades do mercado e de facilitar a evolução dos comportamentos económicos com vista a melhorar o conhecimento ou mesmo a organização da produção, a apresentação e a comercialização dos produtos; na medida em que as acções das organizações interprofissionais podem contribuir em geral para a realização dos objectivos do artigo 33.º do Tratado e, em especial, dos do presente regulamento, é conveniente, após ter definido os tipos de acções em causa, conceder aos Estados-Membros a faculdade de reconhecimento das organizações que exerçam acções positivas para atingir os objectivos supramencionados; deve-se, sob determinadas condições, prever disposições respeitantes ao alargamento das regras adoptadas pelas organizações interprofissionais e à partilha das despesas consecutivas a esse alargamento; este processo é submetido ao controlo da Comissão, que pode, em determinadas circunstâncias, pronunciar a nulidade dos alargamentos em causa;
 
-(18) É necessário especificar as condições em que os acordos, decisões ou práticas concertadas das organizações interprofissionais podem derrogar do artigo 1.o do Regulamento n.o 26 do Conselho ([9](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0009));
+(18) É necessário especificar as condições em que os acordos, decisões ou práticas concertadas das organizações interprofissionais podem derrogar do artigo 1.º do Regulamento n.º 26 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0009));
 
 (19) Para certos produtos da pesca que se revestem de especial importância para o rendimento dos produtores, e a fim de fazer face a situações de mercado susceptíveis de conduzirem a preços que provoquem perturbações no mercado comunitário, deve ser fixado, com base nos dados técnicos mais recentes, para cada campanha de pesca, um preço de orientação (ou, para o atum, um preço no produtor comunitário) representativo das zonas de produção da Comunidade, que sirva para determinar o nível dos preços para as intervenções no mercado; nesta perspectiva, o preço de orientação deve ser fixado de modo a reflectir a realidade do mercado e a evitar flutuações de preços demasiado pronunciadas de uma campanha de pesca para outra; o preço de orientação constitui o elemento de base para a definição de um conjunto de outras medidas de intervenção; é, pois, conveniente que o Conselho, sob proposta da Comissão, adopte as medidas para este efeito;
 
@@ -103,7 +82,7 @@ Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa
 
 (34) Todavia, a aplicação dos regimes de suspensão dos direitos acima descritos não deve conduzir a propostas de abastecimento provenientes dos países terceiros a preços anormalmente baixos; deve-se, em consequência, subordinar o benefício das suspensões em causa à observância de um preço de referência, calculado de acordo com regras a determinar;
 
-(35) Sempre que circunstâncias excepcionais devidas a importações ou exportações dêem origem ou ameacem dar origem a perturbações graves susceptíveis comprometer os objectivos do artigo 33.o do Tratado, devem poder ser aplicadas medidas adequadas ao comércio com países terceiros, no respeito dos compromissos internacionais da Comunidade;
+(35) Sempre que circunstâncias excepcionais devidas a importações ou exportações dêem origem ou ameacem dar origem a perturbações graves susceptíveis comprometer os objectivos do artigo 33.º do Tratado, devem poder ser aplicadas medidas adequadas ao comércio com países terceiros, no respeito dos compromissos internacionais da Comunidade;
 
 (36) A experiência mostrou que se pode revelar necessário tomar medidas muito rapidamente, a fim de assegurar o abastecimento do mercado comunitário e o respeito dos compromissos internacionais da Comunidade; para permitir à Comunidade fazer face a essas situações com toda a diligência necessária, convém prever um processo que permita tomar rapidamente as medidas que se impõem;
 
@@ -111,7 +90,7 @@ Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa
 
 (38) A aplicação do presente regulamento requer a criação e a manutenção de sistemas de comunicação de informações entre a Comissão e os Estados-Membros; é necessário especificar os respectivos custos, que são parcialmente suportados pelo orçamento comunitário;
 
-(39) As despesas suportadas pelos Estados-Membros em resultado das obrigações decorrentes da aplicação do presente regulamento incumbem à Comunidade, nos termos do Regulamento (CE) n.o 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([10](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0010));
+(39) As despesas suportadas pelos Estados-Membros em resultado das obrigações decorrentes da aplicação do presente regulamento incumbem à Comunidade, nos termos do Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^10^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0010));
 
 (40) A aplicação da presente organização comum deve também ter em conta o interesse comunitário de preservação, na medida do possível, dos pesqueiros; não será pois permitido o financiamento de medidas que incidam em quantidades que excedam as que podem ser atribuídas aos Estados-Membros;
 
@@ -119,8 +98,8 @@ Tendo em conta o parecer do Comité das Regiões ([4](http://publications.europa
 
 (42) Para facilitar a aplicação entre os Estados-Membros e a Comissão, no âmbito de um comité de gestão;
 
-(43) As medidas necessárias à execução do presente acto serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([11](http://publications.europa.eu/resource/cellar/98ae778c-fb44-4179-934b-7221aea0b9c8.0018.02/DOC_1#E0011));
+(43) As medidas necessárias à execução do presente acto serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^11^](http://publications.europa.eu/resource/cellar/8153d51f-6aaa-4eb7-8be9-9530270372db.0018.03/DOC_1#E0011));
 
-(44) A organização comum de mercado no sector das pescas deve ter em conta, simultânea e adequadamente, os objectivos constantes dos artigos 33.o e 131.o do Tratado,
+(44) A organização comum de mercado no sector das pescas deve ter em conta, simultânea e adequadamente, os objectivos constantes dos artigos 33.º e 131.º do Tratado,
 
 ADOPTOU O PRESENTE REGULAMENTO:
