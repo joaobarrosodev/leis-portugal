@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Subsidariedade e acumulação](artigo-0006.md)
 
-[Artigo 7.º — Administração do Fundo](artigo-0007.md)
+[Artigo 7.º — Entidades gestoras e regulamento de gestão](artigo-0007.md)
 
 [Artigo 8.º — Mandato e senhas de presença](artigo-0008.md)
 

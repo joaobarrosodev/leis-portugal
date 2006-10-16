@@ -4,9 +4,11 @@
 
 2 - O pagamento da compensação salarial fica limitado a um máximo de 60 dias por ano e às disponibilidades orçamentais do Fundo.
 
-3 - O pagamento da compensação salarial só é devido a partir do 9.º dia de imobilização total das embarcações.
+3 - O pagamento da compensação salarial só é devido a partir do 9.º dia de imobilização total das embarcações ou da decisão de interdição de pescar proferida pela entidade competente, ao abrigo do disposto na alínea b) do n.º 1 do artigo 4.º
 
 4 - O pagamento da compensação salarial só é devido a partir do 11.º ou 31.º dia de imobilização total das embarcações, de acordo com as alíneas a) e b) do n.º 1 do artigo 4.º, respectivamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 197/2006 - Diário da República n.º 196/2006, Série I de 2006-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2006-541226), em vigor a partir de 2006-10-16
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 54/2004 - Diário da República n.º 283/2004, Série I-A de 2004-12-03](https://diariodarepublica.pt/dr/detalhe/lei/54-2004-209634), em vigor a partir de 2005-01-01
 
