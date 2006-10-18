@@ -2,29 +2,29 @@
 
 1. A Comissão pode, mediante decisão, aplicar às empresas e associações de empresas coimas até 1 % do volume de negócios total realizado durante o exercício precedente, sempre que, deliberadamente ou por negligência:
 
-a) Forneçam informações inexactas ou deturpadas em resposta a um pedido apresentado nos termos do artigo 17.o ou do n° 2 do artigo 18.o;
+a) Forneçam informações inexactas ou deturpadas em resposta a um pedido apresentado nos termos do artigo 17.º ou do nº 2 do artigo 18.º;
 
-b) Forneçam informações inexactas, incompletas ou deturpadas ou não forneçam uma informação no prazo exigido em resposta a um pedido que lhes tenha sido dirigido por decisão tomada nos termos do artigo 17.o ou do n.o 3 do artigo 18.o;
+b) Forneçam informações inexactas, incompletas ou deturpadas ou não forneçam uma informação no prazo exigido em resposta a um pedido que lhes tenha sido dirigido por decisão tomada nos termos do artigo 17.º ou do n.º 3 do artigo 18.º;
 
-c) Apresentem de forma incompleta os livros ou outros registos relativos à empresa, aquando das inspecções efectuadas nos termos do artigo 20.o, ou não se sujeitem às inspecções ordenadas mediante decisão tomada nos termos do n.o 4 do artigo 20.o;
+c) Apresentem de forma incompleta os livros ou outros registos relativos à empresa, aquando das inspecções efectuadas nos termos do artigo 20.º, ou não se sujeitem às inspecções ordenadas mediante decisão tomada nos termos do n.º 4 do artigo 20.º;
 
-d) Em resposta a um pedido de explicação feito nos termos da alínea e) do n.o 2 do artigo 20.o:
+d) Em resposta a um pedido de explicação feito nos termos da alínea e) do n.º 2 do artigo 20.º:
 
-- respondam de forma inexacta ou deturpada,
+— respondam de forma inexacta ou deturpada,
 
-- não rectifiquem, no prazo estabelecido pela Comissão, uma resposta inexacta, incompleta ou deturpada dada por um membro do pessoal, ou
+— não rectifiquem, no prazo estabelecido pela Comissão, uma resposta inexacta, incompleta ou deturpada dada por um membro do pessoal, ou
 
-- não dêem ou se recusem a dar uma resposta cabal sobre factos que se prendam com o objecto e a finalidade de uma inspecção ordenada mediante decisão tomada nos termos do n.o 4 do artigo 20.o;
+— não dêem ou se recusem a dar uma resposta cabal sobre factos que se prendam com o objecto e a finalidade de uma inspecção ordenada mediante decisão tomada nos termos do n.º 4 do artigo 20.º;
 
-e) Forem quebrados os selos apostos, nos termos da alínea d) do n.o 2 do artigo 20.o, pelos funcionários ou outros acompanhantes mandatados pela Comissão.
+e) Forem quebrados os selos apostos, nos termos da alínea d) do n.º 2 do artigo 20.º, pelos funcionários ou outros acompanhantes mandatados pela Comissão.
 
 2. A Comissão pode, mediante decisão, aplicar coimas às empresas e associações de empresas sempre que, deliberadamente ou por negligência:
 
-a) Cometam uma infracção ao disposto nos artigos 81.o ou 82.o do Tratado; ou
+a) Cometam uma infracção ao disposto nos artigos 81.º ou 82.º do Tratado; ou
 
-b) Não respeitem uma decisão tomada nos termos do artigo 8.o que ordene medidas provisórias; ou
+b) Não respeitem uma decisão tomada nos termos do artigo 8.º que ordene medidas provisórias; ou
 
-c) Não respeitem um compromisso tornado obrigatório por decisão tomada nos termos do artigo 9.o
+c) Não respeitem um compromisso tornado obrigatório por decisão tomada nos termos do artigo 9.º
 
 A coima aplicada a cada uma das empresas ou associações de empresas que tenha participado na infracção não deve exceder 10 % do respectivo volume de negócios total realizado durante o exercício precedente.
 
@@ -42,4 +42,4 @@ Todavia, a Comissão não exigirá o pagamento nos termos do segundo ou terceiro
 
 A responsabilidade financeira de cada empresa no tocante ao pagamento da coima não pode exceder 10 % do respectivo volume de negócios total realizado durante o exercício precedente.
 
-5. As decisões aprovadas nos termos dos n.os 1 e 2 não têm carácter penal.
+5. As decisões aprovadas nos termos dos n.^os^ 1 e 2 não têm carácter penal.
