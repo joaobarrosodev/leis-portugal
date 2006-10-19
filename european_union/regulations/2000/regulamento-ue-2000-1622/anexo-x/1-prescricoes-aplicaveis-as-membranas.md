@@ -8,7 +8,7 @@
 
 1.4. As membranas não devem alterar substancialmente a composição físico-química e as características organolépticas do vinho e devem satisfazer as seguintes condições:
 
-— devem ser fabricadas, de acordo com as boas práticas de fabricação, a partir de substâncias autorizadas para o fabrico de materiais de matéria plástica destinados a entrar em contacto com géneros alimentícios que figurem no anexo II da Directiva 90/128/CEE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E0024)), de 23 de Fevereiro de 1990;
+— devem ser fabricadas, de acordo com as boas práticas de fabricação, a partir de substâncias autorizadas para o fabrico de materiais de matéria plástica destinados a entrar em contacto com géneros alimentícios que figurem no anexo II da Directiva 90/128/CEE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/2854327b-1885-4001-9c39-c8c1890cbacf.0016.03/DOC_1#E0026)), de 23 de Fevereiro de 1990;
 
 — o utilizador do equipamento de electrodiálise deve demonstrar que as membranas utilizadas possuem as características acima descritas e que as intervenções de substituição foram efectuadas por pessoal especializado;
 

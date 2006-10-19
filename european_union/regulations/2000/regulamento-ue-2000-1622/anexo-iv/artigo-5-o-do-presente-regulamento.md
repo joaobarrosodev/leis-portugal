@@ -11,12 +11,12 @@ Os limites máximos de utilização das substâncias referidas no anexo IV do Re
 | Ácido metatartárico |  | 100 mg/l |
 | Sulfato de cobre |  | 1 g/hl, desde que o teor de cobre do produto tratado não exceda 1 mg/l |
 | Carvões de uso enológico | 100 g de produto seco por hectolitro | 100 g de produto seco por hectolitro |
-| Sais nutritivos: fosfato diamónico ou sulfato de amónio | 1 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E1003) | 0,3 g/l (expresso em sal), na elaboração de vinhos espumantes |
-| Sulfito de amónio ou bissulfito de amónio | 0,2 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E1003) |  |
+| Sais nutritivos: fosfato diamónico ou sulfato de amónio | 1 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/2854327b-1885-4001-9c39-c8c1890cbacf.0016.03/DOC_1#E0024) | 0,3 g/l (expresso em sal), na elaboração de vinhos espumantes |
+| Sulfito de amónio ou bissulfito de amónio | 0,2 g/l (expresso em sal) [(^1^)](http://publications.europa.eu/resource/cellar/2854327b-1885-4001-9c39-c8c1890cbacf.0016.03/DOC_1#E0024) |  |
 | Factores de crescimento: tiamina, na forma de cloridrato | 0,6 mg/l (expresso em tiamina) | 0,6 mg/l (expresso em tiamina), na elaboração de vinhos espumantes |
 | Polivinilpolipirrolidona | 80 g/hl | 80 g/hl |
 | Tartarato de cálcio |  | 200 g/hl |
 | Fitato de cálcio |  | 8 g/hl |
-| Lisozima | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E1004) | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/ec7a757a-8d80-4943-963a-6dd33c9c18bb.0016.04/DOC_1#E1004) |
+| Lisozima | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/2854327b-1885-4001-9c39-c8c1890cbacf.0016.03/DOC_1#E0025) | 500 mg/l [(^2^)](http://publications.europa.eu/resource/cellar/2854327b-1885-4001-9c39-c8c1890cbacf.0016.03/DOC_1#E0025) |
 | Dicarbonato dimetílico |  | 200 mg/l; resíduos não detectáveis no vinho colocado no mercado |
 | (^1^)Estes produtos podem também ser utilizados em conjunto, até ao limite global de 1 g/l, sem prejuízo do limite de 0,2 g/l acima indicado. (^2^)Se a adição for efectuada ao mosto e ao vinho, a quantidade acumulada não pode exceder o limite de 500 mg/l.. |  |  |
