@@ -2,7 +2,9 @@ de 2 de Maio
 
 Com fundamento no disposto no artigo 26.º e no n.º 1 do artigo 118.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro;
 
-Ouvido o Conselho Cinegético Municipal de Abrantes:
+Ouvido o Conselho Cinegético Municipal de Vimioso:
+
+> Alterado pelo/a [Portaria n.º 1109/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1109-2006-545829), publicado em 2006-10-17.
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
