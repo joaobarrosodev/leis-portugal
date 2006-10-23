@@ -10,7 +10,9 @@ Com fundamento no disposto nos artigos 11.º e 26.º do [Decreto-Lei n.º 202/20
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º São anexados à zona de caça municipal criada pela [Portaria n.º 801/2003](https://diariodarepublica.pt/dr/detalhe/portaria/801-2003-660093), de 13 de Agosto, vários prédios rústicos sitos na freguesia de Pechão, município de Faro, com a área de 368 ha, ficando a mesma com a área total de 1562 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça municipal criada pela [Portaria n.º 801/2003](https://diariodarepublica.pt/dr/detalhe/portaria/801-2003-660093), de 13 de Agosto, vários prédios rústicos sitos na freguesia de Estói, município de Faro, com a área de 368 ha, ficando a mesma com a área total de 1562 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1117/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1117-2006-545838), publicado em 2006-10-18.
 
 2.º A presente anexação só produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
