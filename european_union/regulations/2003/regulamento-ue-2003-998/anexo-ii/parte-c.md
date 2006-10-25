@@ -14,7 +14,7 @@ AU Austrália
 
 AW Aruba
 
-BA Bósnia-Herzegovina
+BA Bósnia e Herzegovina
 
 BB Barbados
 
@@ -75,6 +75,8 @@ TW Taiwan
 US Estados Unidos da América (incluindo GU — Guam)
 
 VC São Vicente e Granadinas
+
+VG Ilhas Virgens Britânicas
 
 VU Vanuatu
 

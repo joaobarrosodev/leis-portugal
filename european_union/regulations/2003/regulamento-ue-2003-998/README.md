@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-07-29 | REGULAMENTO (CE) N. o 1193/2005 |
 | 2006-01-27 | REGULAMENTO (CE) N. o 18/2006 |
 | 2006-05-03 | REGULAMENTO (CE) N. o 590/2006 |
+| 2006-10-25 | REGULAMENTO (CE) N. o 1467/2006 |
