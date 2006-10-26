@@ -4,7 +4,7 @@
 
 a) A designação do novo serviço, dos serviços que lhe deram origem ou do serviço extinto, no caso, respectivamente, de criação, reestruturação ou fusão, ou extinção;
 
-b) A definição da sua natureza funcional enquanto serviços executivos ou de controlo e de fiscalização, ou de coordenação;
+b) (Revogada);
 
 c) A respectiva missão;
 
@@ -17,3 +17,5 @@ f) A dotação de lugares de direcção superior e de direcção intermédia de 
 g) O estatuto remuneratório dos chefes de equipa multidisciplinar, se aplicável.
 
 2 - A aprovação e alteração dos quadros de pessoal são feitas por portaria conjunta do ministro da tutela, do Ministro das Finanças e do membro do Governo que tiver a seu cargo a Administração Pública.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 200/2006 - Diário da República n.º 206/2006, Série I de 2006-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), em vigor a partir de 2006-10-26
