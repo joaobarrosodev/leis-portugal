@@ -63,3 +63,5 @@
 [Artigo 30.º — Revogações](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)

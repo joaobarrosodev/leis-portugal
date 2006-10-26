@@ -6,10 +6,6 @@ a) Cessação parcial da actividade da pessoa colectiva pública determinada nos
 
 b) Extinção, fusão ou reestruturação de serviços ou de uma unidade orgânica ou estrutura equivalente que determine a redução de efectivos.
 
-2 - Para efeitos da alínea b) do número anterior, considera-se:
+2 - (Revogado.)
 
-a) Extinção de serviços a cessação da actividade de um serviço, com liquidação ou desafectação do património e desocupação do pessoal que nele desempenhe funções, acompanhada ou não da transferência da totalidade ou de parte das suas atribuições e competências;
-
-b) Fusão de serviços a transformação de dois ou mais serviços num outro distinto ou não, quer este absorva a totalidade ou apenas parte das atribuições e competências daqueles que lhe dão origem, podendo envolver serviços de diferentes departamentos governamentais;
-
-c) Reestruturação de serviços a reorganização de um serviço que tenha por objecto a alteração da sua estrutura orgânica ou do seu quadro de pessoal, acompanhada ou não de redefinição das suas atribuições e competências.
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 200/2006 - Diário da República n.º 206/2006, Série I de 2006-10-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2006-545779), em vigor a partir de 2006-10-26
