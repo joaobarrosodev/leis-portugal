@@ -4,7 +4,7 @@
 
 2. As empresas que tomem a decisão referida no n.º 1:
 
-a) Devem comunicar ao Estado-Membro em causa, antes de uma data a determinar por este: — entre 1 de Fevereiro e 30 de Junho da campanha de comercialização em curso, as quantidades de açúcar de cana objecto de reporte; — entre 1 de Fevereiro e 15 de Abril da campanha de comercialização em curso, as restantes quantidades de açúcar e xarope de inulina objecto de reporte;
+a) Devem comunicar ao Estado-Membro em causa, antes de uma data a determinar por este:
 
 — entre 1 de Fevereiro e 30 de Junho da campanha de comercialização em curso, as quantidades de açúcar de cana objecto de reporte;
 

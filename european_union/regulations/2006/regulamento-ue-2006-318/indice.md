@@ -146,28 +146,112 @@
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
 
+## ANEXO I
+
+### QUALIDADES-TIPO
+
+### PONTO I
+
+[Qualidade-tipo da beterraba açucareira](anexo-i/qualidade-tipo-da-beterraba-acucareira.md)
+
+### PONTO II
+
+[Qualidade-tipo do açúcar branco](anexo-i/qualidade-tipo-do-acucar-branco.md)
+
+### PONTO III
+
+[Qualidade-tipo do açúcar bruto](anexo-i/qualidade-tipo-do-acucar-bruto.md)
+
+## ANEXO II
+
+### CONDIÇÕES DE COMPRA DA BETERRABA
+
+[PONTO I](anexo-ii/ponto-i.md)
+
+[PONTO II](anexo-ii/ponto-ii.md)
+
+[PONTO III](anexo-ii/ponto-iii.md)
+
+[PONTO IV](anexo-ii/ponto-iv.md)
+
+[PONTO V](anexo-ii/ponto-v.md)
+
+[PONTO VI](anexo-ii/ponto-vi.md)
+
+[PONTO VII](anexo-ii/ponto-vii.md)
+
+[PONTO VIII](anexo-ii/ponto-viii.md)
+
+[PONTO IX](anexo-ii/ponto-ix.md)
+
+[PONTO X](anexo-ii/ponto-x.md)
+
+[PONTO XI](anexo-ii/ponto-xi.md)
+
+[PONTO XII](anexo-ii/ponto-xii.md)
+
+[PONTO XIII](anexo-ii/ponto-xiii.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+## ANEXO IV
+
+### PONTO I
+
+[QUOTAS ADICIONAIS DE AÇÚCAR](anexo-iv/quotas-adicionais-de-acucar.md)
+
+### PONTO II
+
+[QUOTAS SUPLEMENTARES DE ISOGLICOSE](anexo-iv/quotas-suplementares-de-isoglicose.md)
+
+## ANEXO V
+
+### REGRAS PARA A TRANSFERÊNCIA DE QUOTAS DE AÇÚCAR OU DE ISOGLICOSE
+
+[PONTO I](anexo-v/ponto-i.md)
+
+[PONTO II](anexo-v/ponto-ii.md)
+
+[PONTO III](anexo-v/ponto-iii.md)
+
+[PONTO IV](anexo-v/ponto-iv.md)
+
+[PONTO V](anexo-v/ponto-v.md)
+
+[PONTO VI](anexo-v/ponto-vi.md)
+
+[PONTO VII](anexo-v/ponto-vii.md)
+
+## ANEXO VI
+
+[ESTADOS REFERIDOS NO PONTO 12 DO ARTIGO 2.º](anexo-vi/estados-referidos-no-ponto-12-do-artigo-2-o.md)
+
+## ANEXO VII
+
+[PRODUTOS TRANSFORMADOS](anexo-vii/produtos-transformados.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc1-L_2006058PT.01000101-E0001) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0001)) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc2-L_2006058PT.01000101-E0002) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc3-L_2006058PT.01000101-E0003) [JO L 178 de 30.6.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_178_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 39/2004 da Comissão ([JO L 6 de 10.1.2004, p. 16](http://publications.europa.eu/resource/oj/JOL_2004_006_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 39/2004 da Comissão (JO L 6 de 10.1.2004, p. 16).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc4-L_2006058PT.01000101-E0004) Ver página 42 deste Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0004)) Ver página 42 deste Jornal Oficial.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc5-L_2006058PT.01000101-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc6-L_2006058PT.01000101-E0006) [JO L 42 de 14.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_042_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0006)) JO L 42 de 14.2.2006, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc7-L_2006058PT.01000101-E0007) [JO L 160 de 26.6.1999, p. 103](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC). Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 ([JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103. Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc8-L_2006058PT.01000101-E0008) [JO L 190 de 23.7.1975, p. 36.](http://publications.europa.eu/resource/oj/JOL_1975_190_R_TOC)
+> ([^8^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0008)) JO L 190 de 23.7.1975, p. 36.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc9-L_2006058PT.01000101-E0009) ([JO L 169 de 30.6.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_169_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0009)) (JO L 169 de 30.6.2005, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc10-L_2006058PT.01000101-E0010) [JO L 349 de 31.12.1994, p. 53](http://publications.europa.eu/resource/oj/JOL_1994_349_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2200/2004 ([JO L 374 de 22.12.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_374_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0010)) JO L 349 de 31.12.1994, p. 53. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2200/2004 (JO L 374 de 22.12.2004, p. 1).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc11-L_2006058PT.01000101-E0011) [JO L 318 de 20.12.1993, p. 18](http://publications.europa.eu/resource/oj/JOL_1993_318_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2580/2000 ([JO L 298 de 25.11.2000, p. 5](http://publications.europa.eu/resource/oj/JOL_2000_298_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0011)) JO L 318 de 20.12.1993, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2580/2000 (JO L 298 de 25.11.2000, p. 5).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntc12-L_2006058PT.01000101-E0012) Ver página 32 deste Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0012)) Ver página 32 deste Jornal Oficial.

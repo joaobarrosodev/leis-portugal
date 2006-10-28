@@ -22,8 +22,8 @@ A pedido de um Estado-Membro ou por sua própria iniciativa, a Comissão pode, s
 
 O montante da restituição à exportação aplicável aos produtos a que se referem os n.^os^ 1 e 2 do artigo 32.º que sejam exportados no estado inalterado é o aplicável no dia do pedido do certificado; em caso de restituição diferenciada, corresponde ao montante aplicável, nesse mesmo dia:
 
-a) Ao destino indicado no certificado; ou
+a) Ao destino indicado no certificado;
 
 b) Se for caso disso, ao destino efectivo, se este for diferente do indicado no certificado; nessa eventualidade, o montante da restituição à exportação não pode exceder o montante aplicável ao destino indicado no certificado.
 
-4. O âmbito de aplicação do n.º 3 pode ser alargado aos produtos em questão que sejam exportados sob a forma de produtos transformados constantes do Anexo VII, nos termos do procedimento a que se refere o n.º 2 do artigo 16.º do Regulamento (CE) n.º 3448/93 do Conselho, de 6 de Dezembro de 1993, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas [([^11])](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntr11-L_2006058PT.01000101-E0011). Serão adoptadas normas de execução pelo mesmo procedimento.
+4. O âmbito de aplicação do n.º 3 pode ser alargado aos produtos em questão que sejam exportados sob a forma de produtos transformados constantes do Anexo VII, nos termos do procedimento a que se refere o n.º 2 do artigo 16.º do Regulamento (CE) n.º 3448/93 do Conselho, de 6 de Dezembro de 1993, que estabelece o regime de trocas aplicável a certas mercadorias resultantes da transformação de produtos agrícolas ([^11^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#E0011)). Serão adoptadas normas de execução pelo mesmo procedimento.

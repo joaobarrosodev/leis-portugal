@@ -14,9 +14,11 @@ Os organismos de intervenção devem efectuar estas compras a um preço igual a 
 
 Todavia, pode ser decidido, de acordo com o procedimento a que se refere o n.º 2 do artigo 39.º, e no respeito dos compromissos decorrentes dos acordos celebrados em conformidade com o artigo 300.º do Tratado, que os organismos de intervenção:
 
-a) Podem vender açúcar a um preço igual ou inferior ao preço de referência referido no primeiro parágrafo, se o açúcar se destinar: — À alimentação de animais, ou — À exportação no seu estado inalterado ou após transformação em produtos enumerados no Anexo I do Tratado ou em mercadorias mencionadas no Anexo VII do presente regulamento;
+a) Podem vender açúcar a um preço igual ou inferior ao preço de referência referido no primeiro parágrafo, se o açúcar se destinar:
 
-— À alimentação de animais, ou
+— À alimentação de animais,
+
+— ou
 
 — À exportação no seu estado inalterado ou após transformação em produtos enumerados no Anexo I do Tratado ou em mercadorias mencionadas no Anexo VII do presente regulamento;
 

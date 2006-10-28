@@ -2,7 +2,7 @@
 
 1. O açúcar industrial, a isoglicose industrial e o xarope de inulina industrial ficam reservados para a produção de um dos produtos referidos no n.º 2 se:
 
-a) Tiverem sido objecto de um contrato de entrega, celebrado antes do final da campanha de comercialização, entre um produtor e um utilizador aprovados em conformidade com o artigo 17.º; e
+a) Tiverem sido objecto de um contrato de entrega, celebrado antes do final da campanha de comercialização, entre um produtor e um utilizador aprovados em conformidade com o artigo 17.º;
 
 b) Forem entregues ao utilizador o mais tardar em 30 de Novembro da campanha de comercialização seguinte.
 

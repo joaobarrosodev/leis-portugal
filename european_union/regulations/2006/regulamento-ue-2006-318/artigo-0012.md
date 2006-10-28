@@ -6,7 +6,7 @@ a) Utilizados na elaboração de determinados produtos, em conformidade com o ar
 
 b) Objecto de reporte para a quota de produção da campanha de comercialização seguinte, em conformidade com o artigo 14.º;
 
-c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, em conformidade com o Título II do Regulamento (CE) n.º 247/2006; ou
+c) Utilizados no âmbito do regime específico de abastecimento das regiões ultraperiféricas, em conformidade com o Título II do Regulamento (CE) n.º 247/2006;
 
 d) Exportados, dentro dos limites quantitativos fixados de acordo com o procedimento a que se refere o n.º 2 do artigo 39.º, no respeito dos compromissos decorrentes dos acordos celebrados ao abrigo do artigo 300.º do Tratado.
 

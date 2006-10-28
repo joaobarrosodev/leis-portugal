@@ -10,13 +10,13 @@ c) Normas de execução dos artigos 12.º, 13.º, 14.º e 15.º, nomeadamente as
 
 d) Normas de execução relativas à fixação e comunicação dos montantes referidos nos artigos 8.º, 9.º, 15.º e 16.º;
 
-e) Normas de execução dos artigos 26.º, 27.º e 28.º. Essas normas podem incluir, nomeadamente: i) As suspensões a que se referem os n.^os^ 2 e 3 do artigo 26.º que possam ser determinadas por concurso; ii) A especificação dos produtos aos quais podem ser aplicados, ao abrigo do artigo 27.º, direitos de importação adicionais; iii) Os contingentes pautais anuais previstos no n.º 1 do artigo 28.º, com um escalonamento adequado ao longo do ano, se necessário, e o método administrativo a utilizar, o qual inclui, se for caso disso: — disposições que garantam a natureza, proveniência e origem do produto, — disposições relativas ao reconhecimento do documento utilizado para verificar as garantias a que se refere o primeiro travessão, — as condições de emissão e o período de eficácia dos certificados de importação;
+e) Normas de execução dos artigos 26.º, 27.º e 28.º. Essas normas podem incluir, nomeadamente:
 
 i) As suspensões a que se referem os n.^os^ 2 e 3 do artigo 26.º que possam ser determinadas por concurso;
 
 ii) A especificação dos produtos aos quais podem ser aplicados, ao abrigo do artigo 27.º, direitos de importação adicionais;
 
-iii) Os contingentes pautais anuais previstos no n.º 1 do artigo 28.º, com um escalonamento adequado ao longo do ano, se necessário, e o método administrativo a utilizar, o qual inclui, se for caso disso: — disposições que garantam a natureza, proveniência e origem do produto, — disposições relativas ao reconhecimento do documento utilizado para verificar as garantias a que se refere o primeiro travessão, — as condições de emissão e o período de eficácia dos certificados de importação;
+iii) Os contingentes pautais anuais previstos no n.º 1 do artigo 28.º, com um escalonamento adequado ao longo do ano, se necessário, e o método administrativo a utilizar, o qual inclui, se for caso disso:
 
 — disposições que garantam a natureza, proveniência e origem do produto,
 
@@ -26,7 +26,7 @@ iii) Os contingentes pautais anuais previstos no n.º 1 do artigo 28.º, com um 
 
 f) Normas de execução dos artigos 36.º e 38.º;
 
-g) Normas de execução das disposições do Capítulo 3 do Título III. Essas normas podem incluir, nomeadamente: i) Normas de execução relativas à redistribuição das quantidades exportáveis que não tenham sido atribuídas ou utilizadas; ii) As medidas apropriadas referidas no artigo 35.º.
+g) Normas de execução das disposições do Capítulo 3 do Título III. Essas normas podem incluir, nomeadamente:
 
 i) Normas de execução relativas à redistribuição das quantidades exportáveis que não tenham sido atribuídas ou utilizadas;
 
@@ -40,7 +40,7 @@ b) Alterações aos Anexos I e II;
 
 c) Derrogação das datas fixadas no n.º 2 do artigo 14.º;
 
-d) Normas de execução dos artigos 16.º e 19.º, nomeadamente: i) As informações suplementares a fornecer pelos operadores aprovados; ii) Critérios relativos a sanções e às suspensões e retirada da aprovação dos operadores; iii) Normas relativas à concessão de ajudas e ao montante das ajudas à armazenagem privada previstas no n.º 1 do artigo 18.º; iv) A qualidade e quantidade mínimas exigíveis, as bonificações e reduções aplicáveis e os processos e condições da tomada a cargo pelos organismos de intervenção, bem como para a compra de intervenção prevista no n.º 2 do artigo 18.º; v) A percentagem de açúcar de quota retirada do mercado, referida no n.º 1 do artigo 19.º; vi) As condições de pagamento do preço mínimo, caso o açúcar retirado do mercado seja vendido no mercado comunitário em conformidade com o n.º 4 do artigo 19.º;
+d) Normas de execução dos artigos 16.º e 19.º, nomeadamente:
 
 i) As informações suplementares a fornecer pelos operadores aprovados;
 
@@ -56,9 +56,9 @@ vi) As condições de pagamento do preço mínimo, caso o açúcar retirado do m
 
 e) Normas de aplicação das derrogações previstas no n.º 1 do artigo 23.º;
 
-f) Normas de execução dos artigos 29.º e 30.º, nomeadamente para dar cumprimento aos acordos internacionais: i) Alterações da definição constante do ponto 11 do artigo 2.º; ii) Alterações ao Anexo VI;
+f) Normas de execução dos artigos 29.º e 30.º, nomeadamente para dar cumprimento aos acordos internacionais:
 
-i) Alterações da definição constante do ponto 11 do artigo 2.º;
+i) Alterações da definição constante do ponto 12 do artigo 2.º;
 
 ii) Alterações ao Anexo VI;
 

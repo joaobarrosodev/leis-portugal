@@ -22,7 +22,7 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 10) «Contrato de entrega»: um contrato celebrado entre um vendedor e uma empresa para a entrega de beterraba destinada ao fabrico de açúcar;
 
-11) «Acordo interprofissional»: a) Um acordo celebrado a nível comunitário entre, por um lado, um agrupamento de organizações nacionais de empresas e, por outro, um agrupamento de organizações nacionais de vendedores, antes da celebração dos contratos de entrega; b) Um acordo celebrado entre, por um lado, empresas ou uma organização de empresas reconhecida pelo Estado-Membro em causa e, por outro, uma associação de vendedores reconhecida pelo Estado-Membro em causa, antes da celebração dos contratos de entrega; c) Na falta de um acordo do tipo referido nas alíneas a) ou b), disposições do direito das sociedades ou do direito das cooperativas que regulem a entrega de beterraba açucareira pelos accionistas ou sócios de uma sociedade ou cooperativa fabricante de açúcar; d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos realizados antes da celebração dos contratos de entrega, desde que os vendedores que aceitam o acordo forneçam pelo menos 60 % da quantidade total de beterraba comprada pela empresa para o fabrico de açúcar numa ou mais fábricas;
+11) «Acordo interprofissional»:
 
 a) Um acordo celebrado a nível comunitário entre, por um lado, um agrupamento de organizações nacionais de empresas e, por outro, um agrupamento de organizações nacionais de vendedores, antes da celebração dos contratos de entrega;
 
@@ -32,14 +32,18 @@ c) Na falta de um acordo do tipo referido nas alíneas a) ou b), disposições d
 
 d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos realizados antes da celebração dos contratos de entrega, desde que os vendedores que aceitam o acordo forneçam pelo menos 60 % da quantidade total de beterraba comprada pela empresa para o fabrico de açúcar numa ou mais fábricas;
 
-12) «Açúcar ACP/da Índia»: açúcar do código NC 1701, originário dos Estados referidos no Anexo VI, importado para a Comunidade ao abrigo: — Do Protocolo n.º 3 do Anexo V do Acordo de Parceria ACP-CE; ou — Do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana [([^8])](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntr8-L_2006058PT.01000101-E0008);
+12) «Açúcar ACP/da Índia»: açúcar do código NC 1701, originário dos Estados referidos no Anexo VI, importado para a Comunidade ao abrigo:
 
-— Do Protocolo n.º 3 do Anexo V do Acordo de Parceria ACP-CE; ou
+— Do Protocolo n.º 3 do Anexo V do Acordo de Parceria ACP-CE;
 
-— Do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana [([^8])](http://publications.europa.eu/resource/cellar/dc291249-59ed-4628-ab6a-065770a2f23c.0016.03/DOC_1#ntr8-L_2006058PT.01000101-E0008);
+— ou
 
-13) «Refinaria a tempo inteiro»: uma unidade de produção: — Cuja única actividade consiste em refinar açúcar bruto de cana importado, ou — Que refinou na campanha de comercialização de 2004/2005 uma quantidade igual ou superior a 15 000 toneladas de açúcar bruto de cana importado.
+— Do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^8^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#E0008));
 
-— Cuja única actividade consiste em refinar açúcar bruto de cana importado, ou
+13) «Refinaria a tempo inteiro»: uma unidade de produção:
+
+— Cuja única actividade consiste em refinar açúcar bruto de cana importado,
+
+— ou
 
 — Que refinou na campanha de comercialização de 2004/2005 uma quantidade igual ou superior a 15 000 toneladas de açúcar bruto de cana importado.
