@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-04-28 | Directiva 77/313/CEE do Conselho, de 5 de Abril de 1977 |
+| 2006-10-30 | leis-portugal (ato por identificar) |
