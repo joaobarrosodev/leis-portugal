@@ -16,17 +16,13 @@ f) Tenham reconhecida aptidão física e psíquica e cumprido as leis de vacina�
 
 g) Tenham como habilitações literárias mínimas o 9.º ano de escolaridade ou equivalente;
 
-h) Não estejam abrangidos pelo estatuto de objector de consciência;
+h) Não estejam inibidos do exercício de funções públicas ou interditos para o exercício das funções a que se candidatam.
 
-i) Tenham cumprido, no mínimo, dois anos de serviço efectivo militar, e desde que:
+i) No caso de se encontrarem a prestar ou terem prestado serviço militar efectivo, estejam na 1.ª classe de comportamento militar ou na 2.ª classe sem castigo, tendo sido punidos com pena inferior a 10 dias de detenção, desde que a natureza das faltas não colida com as características de 'soldado da lei' definidas no artigo 2.º;
 
-i) Prestem ou tenham prestado serviço militar em regime de contrato nas categorias de praças ou de sargentos; e
+j) Sendo militares em regime de contrato, sejam autorizados a concorrer e a ser admitidos na Guarda pelo respectivo chefe do Estado-Maior.
 
-ii) Estejam na 1.ª classe de comportamento militar ou na 2.ª classe sem castigo, tendo sido punidos com pena inferior a 10 dias de detenção, desde que a natureza da(s) falta(s) não colida(m) com as características de 'soldado da lei' definidas no artigo 2.º;
-
-j) Sendo militares em regime de contrato e sem prejuízo do tempo mínimo referido na alínea i), sejam autorizados a concorrer e a ser admitidos na Guarda pelo respectivo chefe do Estado-Maior;
-
-l) Não estejam inibidos do exercício de funções públicas ou interditos para o exercício das funções a que se candidatam.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 216/2006 - Diário da República n.º 209/2006, Série I de 2006-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2006-545633), em vigor a partir de 2006-10-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2004-270807), em vigor a partir de 2004-06-01
 

@@ -12,10 +12,14 @@ c) Coronel, a comandante de unidade de escalão regimento, a 2.º comandante de 
 
 d) Tenente-coronel, a 2.º comandante de unidade de escalão regimento, a comandante de agrupamento e de grupo, a comandante de centro de instrução, a chefe do estado-maior de escalão brigada ou regimento, a chefe ou adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções docentes e a outros de natureza equivalente;
 
-e) Major, a comandante de batalhão, ou equivalente, a comandante de grupo, a 2.º comandante de grupo de comando de tenente-coronel, a oficial de estado-maior, a adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções nos órgãos dos respectivos serviços técnicos, ao desempenho de funções de docência e a outros de natureza equivalente;
+e) Major, a comandante de batalhão, ou equivalente, a comandante de grupo, a 2.º comandante de grupo de comando de tenente-coronel, a comandante de destacamento, a oficial de estado-maior, a adjunto de chefe de serviço ou de órgão equivalente, ao exercício de funções nos órgãos dos respectivos serviços técnicos, ao desempenho de funções de docência e a outros de natureza equivalente;
 
 f) Capitão, a comandante de companhia ou unidade equivalente, a comandante de destacamento, a adjunto de comandante de grupo, ao exercício de funções nos órgãos de estado-maior e nos órgãos dos respectivos serviços técnicos, a instrutor e a outros de natureza equivalente;
 
 g) Tenente ou alferes, a comandante de pelotão, a adjunto de comandante de subunidade de escalão companhia, a instrutor e a outros de natureza equivalente.
+
+3 - Os destacamentos a que corresponde o comando de major são definidos por despacho do comandante-geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 216/2006 - Diário da República n.º 209/2006, Série I de 2006-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2006-545633), em vigor a partir de 2006-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/99 - Diário da República n.º 128/1999, Série I-A de 1999-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1999-316373), em vigor a partir de 1999-06-07
