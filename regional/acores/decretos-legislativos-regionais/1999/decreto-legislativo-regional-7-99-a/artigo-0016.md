@@ -5,3 +5,9 @@
 2 - A inobservância do dever especial previsto no número anterior implica responsabilidade disciplinar nos termos da lei.
 
 3 - O regime de prevenção que implique disponibilidade permanente do pessoal do SRPCBA é definido no diploma regulamentar que aprove a orgânica e o quadro de pessoal deste Serviço.
+
+4 - Os operadores de telecomunicações encontram-se em regime de disponibilidade permanente, sendo-lhes atribuído um suplemento remuneratório mensal de 10%.
+
+5 - O suplemento a que se refere o número anterior só é devido relativamente aos dias em que se verifique prestação efectiva de trabalho ou nas situações legalmente equiparadas, não sendo considerado para efeitos de cálculo dos subsídios de férias e de Natal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2006/A - Diário da República n.º 210/2006, Série I de 2006-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2006-546002), em vigor a partir de 2006-11-01.

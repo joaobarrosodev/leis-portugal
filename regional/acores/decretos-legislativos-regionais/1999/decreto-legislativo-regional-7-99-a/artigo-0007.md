@@ -12,12 +12,8 @@ d) Dois vogais, a nomear pelo secretário regional competente, sob proposta do p
 
 2 - O presidente pode convidar outros funcionários do SRPCBA para, sem direito a voto, participarem nas reuniões do conselho administrativo.
 
-3 - O conselho administrativo reúne-se semanalmente, em sessão ordinária, e, extraordinariamente, sempre que convocado pelo presidente ou pelo seu substituto legal, por sua iniciativa ou a solicitação de qualquer dos seus membros.
+3 - As regras relativas ao funcionamento do conselho administrativo serão fixadas no diploma regulamentar que aprovar a orgânica do SRPCBA.
 
-4 - O conselho administrativo elabora o seu regulamento interno, dele constando, obrigatoriamente, os mecanismos de substituição dos respectivos membros, em caso de ausência, impedimento ou vacatura de lugar.
-
-5 - As deliberações do conselho administrativo tornam-se válidas logo que se encontrem regularmente aprovadas as respectivas actas.
-
-6 - Excepcionalmente, quando a emergência das situações o imponha, as deliberações do conselho administrativo tornam-se válidas logo que aprovada a minuta da acta da respectiva reunião, documento esse que, para além das menções exigidas por lei, deve conter a assinatura de todos os participantes com direito de voto.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2006/A - Diário da República n.º 210/2006, Série I de 2006-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2006-546002), em vigor a partir de 2006-11-01.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 15/2002/A - Diário da República n.º 100/2002, Série I-A de 2002-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2002-364331), em vigor a partir de 2002-05-01.
