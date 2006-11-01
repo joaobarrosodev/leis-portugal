@@ -40,6 +40,8 @@
 
 [Artigo 19.º — Majoração para deficientes](artigo-0019.md)
 
+[Artigo 19.º-A — Majoração especial](artigo-0019-a.md)
+
 [Artigo 20.º — Intransmissibilidade mortis causa](artigo-0020.md)
 
 [Artigo 21.º — Regulamentação](artigo-0021.md)
