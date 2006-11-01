@@ -8,4 +8,6 @@
 
 4 - Confirmada a correcção da deficiência pelos serviços referidos no número anterior, estes anotá-la-ão na ficha de inspecção do veículo, devendo tal facto ser comunicado ao centro de inspecção respectivo.
 
-5 - Se à data de reabertura do centro móvel o veículo não for apresentado a reinspecção ou sendo-o se mantiverem algumas das deficiências detectadas no âmbito de verificação anterior, será o mesmo reprovado, devendo tal facto ser comunicado à direcção regional competente em matéria de transportes terrestres para efeitos do disposto na alínea g) do n.º 1 do artigo 167.º do Código da Estrada.
+5 - Se nos três dias úteis seguintes à data de reabertura do centro móvel o veículo não for apresentado a reinspecção ou, sendo-o, se se mantiverem algumas das deficiências detectadas no âmbito de verificação anterior, será o mesmo reprovado, devendo tal facto ser comunicado à direcção regional competente em matéria de transportes terrestres para efeitos do disposto na alínea g) do n.º 1 do artigo 167.º do Código da Estrada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 40/2006/A - Diário da República n.º 210/2006, Série I de 2006-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/40-2006-546001), em vigor a partir de 2006-11-01

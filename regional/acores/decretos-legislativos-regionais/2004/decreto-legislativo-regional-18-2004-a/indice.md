@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Veículos sujeitos a inspecção](artigo-0006.md)
 
+[Artigo 6.º-A — Periodicidade da inspecção dos veículos constantes do anexo I do Decreto-Lei n.º 554/99, de 16 de Dezembro](artigo-0006-a.md)
+
 [Artigo 7.º — Procedimentos de inspecção](artigo-0007.md)
 
 [Artigo 8.º — Periodicidade das inspecções realizadas exclusivamente em centros móveis](artigo-0008.md)
@@ -33,6 +35,8 @@
 [Artigo 15.º — Normas transitórias](artigo-0015.md)
 
 [Artigo 16.º — Disposição final](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Veículos sujeitos a inspecção](anexo-i/anexo.md)
 
