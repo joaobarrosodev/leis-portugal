@@ -10,7 +10,9 @@ Com fundamento no disposto no artigo 11.º, na alínea a) do artigo 40.º, no n.
 
 Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º São anexados à zona de caça associativa concessionada pela [Portaria n.º 501/2002](https://diariodarepublica.pt/dr/detalhe/portaria/501-2002-288206), de 27 de Abril, vários prédios rústicos situados nas freguesias de Bensafrim e Boliqueime, município de Loulé, com a área de 14 ha, ficando a mesma com a área total de 1267 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça associativa concessionada pela [Portaria n.º 501/2002](https://diariodarepublica.pt/dr/detalhe/portaria/501-2002-288206), de 27 de Abril, vários prédios rústicos situados nas freguesias de Benafim e Boliqueime, município de Loulé, com a área de 14 ha, ficando a mesma com a área total de 1267 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1154/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1154-2006-546004), publicado em 2006-10-31.
 
 2.º A presente anexação só produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
