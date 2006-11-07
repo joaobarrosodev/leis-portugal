@@ -4,7 +4,7 @@
 
 a) As ofertas públicas de distribuição de valores mobiliários não representativos de capital social emitidos por um Estado membro ou por uma das suas autoridades regionais ou locais e as ofertas públicas de distribuição de valores mobiliários que gozem de garantia incondicional e irrevogável por um daqueles Estados ou por uma destas autoridades regionais ou locais;
 
-b) As ofertas públicas de distribuição de valores mobiliários emitidos pelo Banco Central Europeu ou pelo banco central de um dos Estados membros da Comunidade Europeia;
+b) As ofertas públicas de valores mobiliários emitidos pelo Banco Central Europeu ou pelo banco central de um dos Estados membros;
 
 c) As ofertas relativas a valores mobiliários emitidos por uma instituição de investimento colectivo de tipo aberto realizadas pelo emitente ou por sua conta;
 
@@ -36,11 +36,13 @@ ii) Não confiram o direito de aquisção de outros tipos de valores mobiliário
 
 l) As ofertas públicas de subscrição de acções emitidas em substituição de acções já emitidas da mesma categoria, se a emissão dessas novas acções não implicar um aumento do capital emitido.
 
+m) As ofertas públicas de aquisição de valores mobiliários emitidos por organismos de investimento colectivo sob a forma societária.
+
 2 - Para efeitos das alíneas h) e j) do número anterior, entende-se por emissão de maneira contínua ou repetida o conjunto de emissões que envolva pelo menos duas emissões distintas de valores mobiliários de tipo e ou categoria semelhante ao longo de um período de 12 meses.
 
 3 - Nos casos das alíneas a), b), i) e j) do n.º 1, o emitente tem o direito de elaborar um prospecto, ficando este sujeito às regras do presente Código e dos diplomas que o complementem.
 
-4 - As ofertas referidas nas alíneas e), i) e l) do n.º 1 ficam sujeitas a comunicação subsequente à CMVM para efeitos estatísticos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16
 

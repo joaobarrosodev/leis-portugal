@@ -8,6 +8,12 @@ b) Devem informar diariamente a CMVM sobre as transacções realizadas por cada 
 
 2 - As aquisições de valores mobiliários da categoria daqueles que são objecto da oferta ou dos que integram a contrapartida, feitas depois da publicação do anúncio preliminar, são imputadas no cálculo da quantidade mínima que o adquirente se propõe adquirir.
 
-3 - A CMVM pode determinar a revisão da contrapartida se, por efeito das aquisições referidas no número anterior, a contrapartida inicial não se mostrar equitativa.
+3 - Caso ocorram as aquisições referidas no número anterior:
+
+a) No âmbito de ofertas públicas de aquisição voluntárias, a CMVM pode determinar a revisão da contrapartida se, por efeito dessas aquisições, a contrapartida não se mostrar equitativa;
+
+b) No âmbito de ofertas públicas de aquisição obrigatórias, o oferente é obrigado a aumentar a contrapartida para um preço não inferior ao preço mais alto pago pelos valores mobiliários assim adquiridos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-16

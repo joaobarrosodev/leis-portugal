@@ -100,6 +100,8 @@
 
 [Artigo 20.º — Imputação de direitos de voto](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Imputação de direitos de voto relativos a acções integrantes de organismos de investimento colectivo, de fundos de pensões ou de carteiras](anexo/artigo-0020-a.md)
+
 [Artigo 21.º — Relações de domínio e de grupo](anexo/artigo-0021.md)
 
 #### Secção III — Deliberações sociais
@@ -432,9 +434,13 @@
 
 [Artigo 145.º — Autoridade competente](anexo/artigo-0145.md)
 
+[Artigo 145.º-A — Autoridade competente em ofertas públicas de aquisição](anexo/artigo-0145-a.md)
+
 [Artigo 146.º — Âmbito comunitário do prospecto](anexo/artigo-0146.md)
 
 [Artigo 147.º — Emitentes não comunitários](anexo/artigo-0147.md)
+
+[Artigo 147.º-A — Reconhecimento mútuo](anexo/artigo-0147-a.md)
 
 [Artigo 148.º — Cooperação](anexo/artigo-0148.md)
 
@@ -526,6 +532,8 @@
 
 [Artigo 182.º — Limitação dos poderes da sociedade visada](anexo/artigo-0182.md)
 
+[Artigo 182.º-A — Suspensão voluntária de eficácia de restrições transmissivas e de direito de voto](anexo/artigo-0182-a.md)
+
 [Artigo 183.º — Prazo da oferta](anexo/artigo-0183.md)
 
 [Artigo 183.º-A — Anúncio de lançamento](anexo/artigo-0183-a.md)
@@ -533,6 +541,10 @@
 [Artigo 184.º — Revisão da oferta](anexo/artigo-0184.md)
 
 [Artigo 185.º — Oferta concorrente](anexo/artigo-0185.md)
+
+[Artigo 185.º-A — Processo das ofertas concorrentes](anexo/artigo-0185-a.md)
+
+[Artigo 185.º-B — Direitos dos oferentes anteriores](anexo/artigo-0185-b.md)
 
 [Artigo 186.º — Sucessão de ofertas](anexo/artigo-0186.md)
 
@@ -689,6 +701,8 @@
 [Artigo 244.º — Regras gerais](anexo/artigo-0244.md)
 
 [Artigo 245.º — Relatório e contas anuais](anexo/artigo-0245.md)
+
+[Artigo 245.º-A — Informação anual sobre governo das sociedades](anexo/artigo-0245-a.md)
 
 [Artigo 246.º — Informação semestral](anexo/artigo-0246.md)
 
