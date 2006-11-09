@@ -1,0 +1,3 @@
+###### Artigo 25.º — Relatório anual
+
+A Comissão analisa os progressos realizados na execução das medidas tomadas ao abrigo do presente regulamento e apresenta ao Parlamento Europeu e ao Conselho um relatório anual sobre a aplicação da assistência comunitária. O relatório deve ser igualmente apresentado ao Comité Económico e Social Europeu e ao Comité das Regiões. Esse relatório deve apresentar, relativamente ao ano anterior, informações sobre as medidas financiadas, sobre os resultados das actividades de controlo e avaliação e sobre a execução orçamental em termos de autorizações e de pagamentos, por países e regiões e por domínios de cooperação.

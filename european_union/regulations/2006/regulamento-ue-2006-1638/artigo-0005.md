@@ -1,0 +1,9 @@
+###### Artigo 5.º — Coerência, compatibilidade e coordenação
+
+1. Os programas e projectos financiados no âmbito do presente regulamento devem ser compatíveis com as políticas da União Europeia. Devem igualmente ser conformes aos acordos que a Comunidade e os Estados-Membros celebraram com os países parceiros e respeitar os compromissos decorrentes dos acordos multilaterais e das convenções internacionais em que sejam partes contratantes, incluindo os compromissos em matéria de respeito dos direitos do Homem, da democracia e da boa governação.
+
+2. A Comissão e os Estados-Membros devem assegurar a coerência entre a assistência comunitária no âmbito do presente regulamento e a assistência financeira prestada pela Comunidade e pelos Estados-Membros através de outros instrumentos financeiros internos e externos, e pelo Banco Europeu de Investimento (BEI).
+
+3. A Comissão e os Estados-Membros devem assegurar a coordenação dos respectivos programas de assistência, de modo a aumentarem a eficácia e a eficiência da concessão da assistência, de acordo com as orientações estabelecidas para o reforço da coordenação operacional no domínio da assistência externa, e para a harmonização das diversas políticas e procedimentos. Essa coordenação requer consultas regulares e intercâmbios frequentes das informações pertinentes durante as várias fases do ciclo de assistência, nomeadamente no terreno, e deve constituir um elemento determinante dos processos de programação dos Estados-Membros e da Comunidade.
+
+4. Em articulação com os Estados-Membros, a Comissão toma as medidas necessárias para assegurar a eficácia da coordenação e da cooperação com as organizações e as entidades multilaterais e regionais, tais como as instituições financeiras internacionais, as agências, fundos e programas das Nações Unidas, e os doadores não comunitários.
