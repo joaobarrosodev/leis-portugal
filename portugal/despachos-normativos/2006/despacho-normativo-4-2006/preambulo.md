@@ -12,7 +12,9 @@ Ao abrigo do disposto no artigo 9.º da [Lei n.º 46/86](https://diariodarepubli
 
 2 - A aprovação e a classificação nas disciplinas referidas no número anterior efectuam-se de acordo com as disposições constantes dos n.os 39 e 40 do regime de avaliação dos alunos do ensino secundário anexo ao [Despacho Normativo n.º 338/93](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/338-1993-668953), de 21 de Outubro, com as alterações introduzidas pelos Despachos Normativos n.os [45/96](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/45-1996-179543), de 31 de Outubro, e [11/2003](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/11-2003-220344), de 3 de Março.
 
-3 - A aprovação e a classificação final de disciplinas dos cursos referidos no n.º 1 podem ainda obter-se por recurso à realização exclusiva de provas de exame nacional, sempre que o mesmo exista, ou pela realização de exames de equivalência à frequência, nos restantes casos.
+3 - (Revogado.)
+
+> Alterado pelo/a [Despacho Normativo n.º 15/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/15-2006-3426349), publicado em 2006-11-13.
 
 4 - A certificação dos cursos do ensino secundário não dispensa o aluno, para efeitos de candidatura ao ensino superior, do cumprimento dos restantes requisitos a que estiver sujeito.
 
