@@ -16,7 +16,9 @@ Beneficiários
 
 Podem beneficiar dos apoios referidos no número anterior:
 
-a) No caso da alínea a), as organizações de produtores florestais, os órgãos de administração de baldios e os organismos da administração central e local;
+a) No caso da alínea a), os produtores florestais, as organizações de produtores florestais, os órgãos de administração de baldios e os organismos da administração central e local;
+
+> Alterado pelo/a [Despacho Normativo n.º 29/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2006-659156), publicado em 2006-05-08.
 
 b) Quando se trate da alínea b), a DGRF.
 
