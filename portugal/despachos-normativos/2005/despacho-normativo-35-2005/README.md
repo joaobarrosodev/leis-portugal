@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-07-25 | Despacho Normativo n.º 35/2005 |
+| 2006-11-17 | Despacho Normativo n.º 49/2005 e mais 2 atos |

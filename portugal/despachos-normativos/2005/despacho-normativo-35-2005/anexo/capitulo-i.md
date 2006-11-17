@@ -52,13 +52,23 @@ Despesas elegíveis
 
 1 - Sem prejuízo do disposto nos capítulos seguintes, são elegíveis as despesas necessárias ao cabal desenvolvimento das acções propostas e de acordo com as determinações relativas aos tipos de despesas elegíveis definidas e divulgadas pelo Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP).
 
-2 - Não são elegíveis as despesas susceptíveis de apoio por qualquer outro instrumento de política, nomeadamente no âmbito das acções n.os 3.1, 3.2 e 3.6 da medida n.º 3 do Programa AGRO, da subacção n.º 3.4 da medida AGRIS e das subacções a), b), f) e j) da acção integrada de base territorial do pinhal interior, salvo o autofinanciamento previsto na alínea f) do n.º 1 do n.º 12.º
+2 - Não são elegíveis as despesas susceptíveis de apoio por qualquer outro instrumento de política, nomeadamente no âmbito das acções n.os 3.1, 3.2 e 3.6 da medida n.º 3 do Programa AGRO, da subacção n.º 3.4 da medida AGRIS e das subacções a), b), f) e j) da Acção Integrada de Base Territorial do Pinhal Interior, sem prejuízo do disposto na alínea f) do n.º 1 do n.º 12.º
+
+> Alterado pelo/a [Despacho Normativo n.º 17/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2006-2791126), publicado em 2006-11-17.
 
 7.º
 
 Apresentação das candidaturas
 
-As candidaturas formalizam-se junto do IFADAP até 30 de Setembro de 2005 e entre 1 de Fevereiro e 30 de Abril de 2006.
+1 - As candidaturas formalizam-se junto do IFADAP até 30 de Setembro de 2005 no caso dos apoios previstos nas alíneas a), c), d) e e) do n.º 1 do n.º 2.º
+
+2 - As candidaturas referentes à alínea b) do n.º 1 do n.º 2.º formalizam-se até 30 de Novembro de 2005.
+
+> Alterado pelo/a [Despacho Normativo n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-2005-596347), publicado em 2005-10-26.
+
+3 - Em 2006, as candidaturas devem ser apresentadas entre 1 de Fevereiro de 2006 e 30 de Abril do mesmo ano, com excepção das referentes aos apoios previstos nas alíneas b) e d) do n.º 1 do n.º 2.º, que devem ser apresentadas entre 1 de Fevereiro de 2006 e 30 de Maio do mesmo ano.
+
+> Aditado pelo/a [Despacho Normativo n.º 29/2006](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2006-659156), publicado em 2006-05-08.
 
 8.º
 
@@ -94,7 +104,11 @@ Decisão das candidaturas
 
 1 - A decisão das candidaturas decorre em 2005 até 31 de Dezembro e em 2006 em duas épocas, a 1.ª até 30 de Setembro de 2006, em que são objecto de decisão as candidaturas das áreas prioritárias indicadas no n.º 2 do n.º 2.º, e a 2.ª até 31 de Dezembro de 2006, em que serão objecto de decisão as candidaturas das restantes áreas.
 
-2 - São recusadas as candidaturas que não cumpram as condições estabelecidas no presente Regulamento, as determinações relativas aos tipos de despesas elegíveis divulgas pelo IFADAP e demais legislação aplicável ou não tenham cobertura orçamental assegurada.
+2 - Relativamente às candidaturas apresentadas em 2005, referidas no n.º 2 do n.º 7.º, o prazo de decisão decorre até 31 de Janeiro de 2006.
+
+3 - São recusadas as candidaturas que não cumpram as condições estabelecidas no presente Regulamento, as determinações relativas aos tipos de despesas elegíveis divulgas pelo IFADAP e demais legislação aplicável ou não tenham cobertura orçamental assegurada.
+
+> Alterado pelo/a [Despacho Normativo n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-2005-596347), publicado em 2005-10-26.
 
 11.º
 
