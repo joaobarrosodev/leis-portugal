@@ -32,7 +32,11 @@ d) A descrição técnica do projecto de cadastro a desenvolver, nos termos a de
 
 3 - A acção referida na alínea e) do n.º 1 aplica-se às áreas ZIF, às explorações florestais ou conjunto de explorações que possuam uma área igual ou superior à área exigível para a existência de PGF no âmbito do PROF respectivo ou, na ausência temporária deste instrumento sectorial de gestão territorial, em áreas que viabilizem uma gestão florestal sustentável.
 
-4 - As candidaturas aos apoios referidos nas alíneas a) a d) podem ser apresentadas em simultâneo.
+4 - As candidaturas aos apoios referidos nas alíneas b) a d) do n.º 1 só podem ser apresentadas após a publicação da portaria que aprovar as ZIF respectivas.
+
+5 - As candidaturas aos apoios referidos na alínea a) do n.º 1 devem incluir a elaboração do plano de defesa da floresta contra incêndios, cujos apoios estão previstos na alínea e) do n.º 1.
+
+> Alterado pelo/a [Despacho Normativo n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-2005-596347), publicado em 2005-10-26.
 
 16.º
 
@@ -40,13 +44,17 @@ Beneficiários
 
 Podem beneficiar dos apoios referidos no n.º 1 do número anterior:
 
-a) No caso das alíneas a) a d), a organização associativa sem fins lucrativos de proprietários e produtores florestais ou outra pessoa colectiva aprovada pelos proprietários e produtores florestais que se proponha apresentar uma proposta de criação de ZIF;
+a) No caso da alínea a), o núcleo fundador, definido na alínea e) do artigo 3.º do [Decreto-Lei n.º 127/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2005-241857), de 5 de Agosto, representado por pessoa colectiva ou entidade da administração central ou local que assuma solidariamente com os proprietários e produtores florestais que constituem o núcleo fundador as obrigações decorrentes do contrato de apoio;
 
-b) Relativamente à alínea e), as entidades gestoras das ZIF, os titulares ou entidades responsáveis pela administração de explorações ou conjuntos de explorações florestais de dimensão elegível;
+b) Nas alíneas b) a d), as entidades gestoras das ZIF, tal como identificadas na alínea b) do artigo 3.º do referido decreto-lei;
 
-c) Relativamente à alínea f), a DGRF;
+c) Relativamente à alínea e), as entidades gestoras das ZIF, os titulares ou entidades responsáveis pela administração de explorações ou conjuntos de explorações florestais de dimensão elegível;
 
-d) No caso da alínea g), os produtores florestais, as organizações de produtores florestais, os órgãos da administração de baldios e as autarquias detentoras de áreas florestais.
+d) Relativamente à alínea f), a Direcção-Geral dos Recursos Florestais;
+
+e) No caso da alínea g), os produtores florestais, as organizações de produtores florestais, os órgãos de administração de baldios e as autarquias detentoras de áreas florestais.
+
+> Alterado pelo/a [Despacho Normativo n.º 49/2005](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/49-2005-596347), publicado em 2005-10-26.
 
 17.º
 
