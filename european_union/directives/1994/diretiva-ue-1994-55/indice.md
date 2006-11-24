@@ -48,16 +48,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0001)) JO n.º C 17 de 20. 1. 1994, p. 6.
+> ([^1^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0001)) JO n.º C 17 de 20. 1. 1994, p. 6.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0002)) JO n.º C 195 de 18. 7. 1994, p. 15.
+> ([^2^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0002)) JO n.º C 195 de 18. 7. 1994, p. 15.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Maio de 1994 (JO n.º C 205 de 25. 7. 1994, p. 54), posição comum do Conselho de 19 de Setembro de 1994 (JO n.º C 301 de 27. 10. 1994, p. 25) e decisão do Parlamento Europeu de 17 de Novembro de 1994 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Maio de 1994 (JO n.º C 205 de 25. 7. 1994, p. 54), posição comum do Conselho de 19 de Setembro de 1994 (JO n.º C 301 de 27. 10. 1994, p. 25) e decisão do Parlamento Europeu de 17 de Novembro de 1994 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0004)) JO n.º L 117 de 8. 5. 1990, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0004)) JO n.º L 117 de 8. 5. 1990, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0005)) JO n.º L 117 de 8. 5. 1990, p. 15.
+> ([^5^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0005)) JO n.º L 117 de 8. 5. 1990, p. 15.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0006)) JO n.º L 374 de 31. 12. 1990, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0006)) JO n.º L 374 de 31. 12. 1990, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/0712a57f-f67e-41ea-be5b-84ff8a6aeecb.0016.03/DOC_1#src.E0007)) JO n.º L 398 de 30. 12. 1989, p. 33.
+> ([^7^](http://publications.europa.eu/resource/cellar/7f0136e6-c772-41a7-8b0b-d8fd5d6d3485.0017.03/DOC_1#src.E0007)) JO n.º L 398 de 30. 12. 1989, p. 33.
