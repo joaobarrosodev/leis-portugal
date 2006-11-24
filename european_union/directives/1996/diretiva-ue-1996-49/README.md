@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-04-09 | M1 e mais 6 atos |
 | 2004-10-06 | DIRECTIVA 2004/89/CE DA COMISSÃO de 13 de Setembro de 2004 |
 | 2004-12-30 | DIRECTIVA 2004/110/CE |
+| 2006-11-24 | DIRECTIVA 2006/90/CE |
