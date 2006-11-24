@@ -1,0 +1,5 @@
+###### Artigo 20.º — Libertação de animais aquáticos selvagens em Estados-Membros, zonas ou compartimentos declarados indemnes
+
+1. Os animais aquáticos selvagens das espécies sensíveis a uma ou mais doenças incluídas na lista da parte II do anexo IV capturados num Estado-Membro, numa zona ou num compartimento não declarados indemnes nos termos dos artigos 49.º ou 50.º são mantidos em quarentena, em instalações apropriadas, sob a fiscalização da autoridade competente, durante um período de tempo suficiente para reduzir para um nível aceitável o risco de transmissão da doença, antes de poderem ser libertados numa exploração ou numa zona de exploração de moluscos situada num Estado-Membro, numa zona ou num compartimento declarados indemnes dessa doença nos termos dos artigos 49.º ou 50.º
+
+2. Os Estados-Membros podem permitir a prática tradicional de aquicultura extensiva em laguna sem a quarentena prevista no n.º 1, mediante a realização de uma avaliação dos riscos que indique que o risco não é mais elevado do que o previsto na sequência da aplicação do n.º 1.
