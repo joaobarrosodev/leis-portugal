@@ -6,62 +6,178 @@
 
 ### DISPOSIÇÃO GERAL
 
-[Artigo 1.º — Definição](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
 ## CAPÍTULO II
 
 ### OBRIGAÇÕES DAS AUTORIDADES COMPETENTES E DOS OPERADORES DE EMPRESAS DO SECTOR ALIMENTAR
 
-[Artigo 2.º — Amostragem de carcaças](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º — Derrogações](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 4.º — Exame para detecção de triquinas e aplicação da marca de salubridade](artigo-0004.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 5.º — Formação](artigo-0005.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 6.º — Métodos de detecção](artigo-0006.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 7.º — Planos de emergência](artigo-0007.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 8.º — Reconhecimento de explorações oficialmente indemnes de triquinas](artigo-0008.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 9.º — Obrigação de informação por parte dos operadores de empresas do sector alimentar](artigo-0009.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 10.º — Inspecção de explorações indemnes de triquinas](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 11.º — Programas de vigilância](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 12.º — Retirada do reconhecimento oficial de explorações indemnes de triquinas ou de regiões com risco negligenciável](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
 ## CAPÍTULO III
 
 ### IMPORTAÇÕES
 
-[Artigo 13.º — Requisitos sanitários para a importação](artigo-0013.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 14.º — Derrogações ao artigo 13.º](artigo-0014.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 15.º — Documentação](artigo-0015.md)
+[Artigo 15.º](artigo-0015.md)
 
 ## CAPÍTULO IV
 
 ### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
-[Artigo 16.º — Disposições transitórias](artigo-0016.md)
+[Artigo 16.º](artigo-0016.md)
 
-[Artigo 17.º — Entrada em vigor](artigo-0017.md)
+[Artigo 17.º](artigo-0017.md)
+
+## ANEXO I
+
+### Métodos de detecção
+
+### CAPÍTULO I
+
+### MÉTODO DE DETECÇÃO DE REFERÊNCIA
+
+#### Método da digestão de amostras combinadas utilizando um agitador magnético
+
+[1. Aparelhos, utensílios e reagentes](anexo-i/1-aparelhos-utensilios-e-reagentes.md)
+
+[2. Colheita das amostras e quantidade a ser digerida](anexo-i/2-colheita-das-amostras-e-quantidade-a-ser-digerida.md)
+
+### 3. Procedimento
+
+[I. Grupos completos de amostras (100 g de amostras de cada vez)](anexo-i/i-grupos-completos-de-amostras-100-g-de-amostras-de-cada-vez.md)
+
+[II. Grupos com menos de 100 g](anexo-i/ii-grupos-com-menos-de-100-g.md)
+
+[III. Resultados positivos ou duvidosos](anexo-i/iii-resultados-positivos-ou-duvidosos.md)
+
+### CAPÍTULO II
+
+### MÉTODOS EQUIVALENTES
+
+### A. Método da digestão de amostras combinadas com assistência mecânica/técnica da sedimentação
+
+[1. Aparelhos, utensílios e reagentes](anexo-i/1-aparelhos-utensilios-e-reagentes-2.md)
+
+[2. Colheita das amostras e quantidade a ser digerida](anexo-i/2-colheita-das-amostras-e-quantidade-a-ser-digerida-2.md)
+
+### 3. Procedimento
+
+[I. Trituração](anexo-i/i-trituracao.md)
+
+[II. Processo de digestão](anexo-i/ii-processo-de-digestao.md)
+
+[III. Isolamento das larvas por sedimentação](anexo-i/iii-isolamento-das-larvas-por-sedimentacao.md)
+
+[IV. Resultados positivos ou duvidosos](anexo-i/iv-resultados-positivos-ou-duvidosos.md)
+
+### B. Método da digestão de amostras combinadas com assistência mecânica/técnica do isolamento por filtragem
+
+[1. Aparelhos, utensílios e reagentes:](anexo-i/1-aparelhos-utensilios-e-reagentes-3.md)
+
+[2. Colheita de amostras:](anexo-i/2-colheita-de-amostras.md)
+
+### 3. Procedimento
+
+[I. Trituração](anexo-i/i-trituracao-2.md)
+
+[II. Processo de digestão](anexo-i/ii-processo-de-digestao-2.md)
+
+[III. Recuperação de larvas por filtração](anexo-i/iii-recuperacao-de-larvas-por-filtracao.md)
+
+[IV. Resultados positivos ou duvidosos](anexo-i/iv-resultados-positivos-ou-duvidosos-2.md)
+
+### C. Método de digestão automática de amostras combinadas até 35 gramas
+
+[1. Aparelhos, utensílios e reagentes](anexo-i/1-aparelhos-utensilios-e-reagentes-4.md)
+
+[2. Colheita de amostras](anexo-i/2-colheita-de-amostras-2.md)
+
+### 3. Procedimento
+
+[I. Processo de digestão](anexo-i/i-processo-de-digestao.md)
+
+[II. Recuperação de larvas](anexo-i/ii-recuperacao-de-larvas.md)
+
+[III. Equipamento de limpeza](anexo-i/iii-equipamento-de-limpeza.md)
+
+[IV. Utilização de filtros de membrana](anexo-i/iv-utilizacao-de-filtros-de-membrana.md)
+
+[V. Método a aplicar quando a digestão é incompleta e a filtração não pode ser realizada](anexo-i/v-metodo-a-aplicar-quando-a-digestao-e-incompleta-e-a-filtra.md)
+
+[VI. Resultados positivos ou duvidosos](anexo-i/vi-resultados-positivos-ou-duvidosos.md)
+
+### CAPÍTULO III
+
+### EXAME TRIQUINOSCÓPICO
+
+[1. Aparelhos, utensílios e reagentes](anexo-i/1-aparelhos-utensilios-e-reagentes-5.md)
+
+[2. Colheita de amostras](anexo-i/2-colheita-de-amostras-3.md)
+
+[3. Procedimento](anexo-i/3-procedimento.md)
+
+## ANEXO II
+
+### TRATAMENTOS POR CONGELAÇÃO
+
+[A. Método de congelação 1](anexo-ii/a-metodo-de-congelacao-1.md)
+
+[B. Método de congelação 2](anexo-ii/b-metodo-de-congelacao-2.md)
+
+[C. Método de congelação 3](anexo-ii/c-metodo-de-congelacao-3.md)
+
+## ANEXO III
+
+[Exame de outros animais que não os suínos](anexo-iii/exame-de-outros-animais-que-nao-os-suinos.md)
+
+## ANEXO IV
+
+[Condições pormenorizadas para explorações indemnes de triquinas e regiões com um risco negligenciável de ocorrência de triquinas](anexo-iv/condicoes-pormenorizadas-para-exploracoes-indemnes-de-triqui.md)
+
+### CAPÍTULO I
+
+[OBRIGAÇÕES DOS OPERADORES DE EMPRESAS DO SECTOR ALIMENTAR](anexo-iv/obrigacoes-dos-operadores-de-empresas-do-sector-alimentar.md)
+
+### CAPÍTULO II
+
+[OBRIGAÇÕES DAS AUTORIDADES COMPETENTES](anexo-iv/obrigacoes-das-autoridades-competentes.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc1-L_2005338PT.01006001-E0001) [JO L 139 de 30.4.2004, p. 206](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC) (rectificação: [JO L 226 de 25.6.2004, p. 83](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc2-L_2005338PT.01006001-E0002) [JO L 139 de 30.4.2004, p. 55](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC) (rectificação: [JO L 226 de 25.6.2004, p. 22](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc3-L_2005338PT.01006001-E0003) [JO L 165 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_165_R_TOC) (rectificação: [JO L 191 de 28.5.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_191_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc4-L_2005338PT.01006001-E0004) [JO L 26 de 31.1.1977, p. 67](http://publications.europa.eu/resource/oj/JOL_1977_026_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc5-L_2005338PT.01006001-E0005) [JO L 157 de 30.4.2004, p. 33](http://publications.europa.eu/resource/oj/JOL_2004_157_R_TOC) (rectificação: [JO L 195 de 2.6.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_195_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/51dd3607-81e5-41da-9f9a-7e74023d21bc.0016.03/DOC_1#ntc6-L_2005338PT.01006001-E0006) [JO L 325 de 12.12.2003, p. 31](http://publications.europa.eu/resource/oj/JOL_2003_325_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.

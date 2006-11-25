@@ -1,4 +1,6 @@
-###### Artigo 2.º — Amostragem de carcaças
+###### Artigo 2.º
+
+Amostragem de carcaças
 
 1. As carcaças de suínos domésticos devem ser sistematicamente sujeitas a amostragem nos matadouros, como parte do exame *post mortem*.
 
@@ -12,7 +14,7 @@ b) Um método de detecção equivalente definido no capítulo II do anexo I.
 
 a) Tais carcaças podem ser cortadas num máximo de seis partes num matadouro ou numa unidade de desmancha situada nas mesmas instalações que o matadouro («as instalações»);
 
-b) Em derrogação à alínea a) e após aprovação da autoridade competente, tais carcaças podem ser cortadas numa unidade de desmancha anexa ao matadouro ou dele separada, desde que: i) o processo seja efectuado sob a supervisão da autoridade competente, ii) a carcaça ou as suas partes tenham apenas como destino uma unidade de desmancha, iii) a unidade de desmancha seja situada no território do Estado‐Membro, e iv) no caso de um resultado positivo, todas as partes sejam declaradas impróprias para consumo humano.
+b) Em derrogação à alínea a) e após aprovação da autoridade competente, tais carcaças podem ser cortadas numa unidade de desmancha anexa ao matadouro ou dele separada, desde que:
 
 i) o processo seja efectuado sob a supervisão da autoridade competente,
 

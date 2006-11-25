@@ -1,4 +1,6 @@
-###### Artigo 12.º — Retirada do reconhecimento oficial de explorações indemnes de triquinas ou de regiões com risco negligenciável
+###### Artigo 12.º
+
+Retirada do reconhecimento oficial de explorações indemnes de triquinas ou de regiões com risco negligenciável
 
 1. Sempre que os suínos domésticos, ou outras espécies animais susceptíveis a uma infestação por triquinas, de uma exploração reconhecida oficialmente como indemne de triquinas apresentem um resultado positivo nos testes de detecção de triquinas, a autoridade competente deve, sem demora:
 
@@ -16,7 +18,7 @@ f) Dar início a uma investigação epidemiológica para elucidar quanto à caus
 
 g) Aumentar a frequência dos testes realizados ao abrigo do programa de vigilância, previsto no artigo 11.º, bem como o âmbito do mesmo;
 
-h) Tomar as medidas adequadas sempre que qualquer carcaça infestada não possa ser identificada no matadouro, incluindo: i) aumentar o tamanho de cada amostra de carne colhida para testar as carcaças suspeitas, ou ii) declarar as carcaças impróprias para consumo humano, e iii) tomar as medidas adequadas para a eliminação das carcaças suspeitas, ou respectivas partes, bem como das que apresentem resultados positivos no teste.
+h) Tomar as medidas adequadas sempre que qualquer carcaça infestada não possa ser identificada no matadouro, incluindo:
 
 i) aumentar o tamanho de cada amostra de carne colhida para testar as carcaças suspeitas, ou
 

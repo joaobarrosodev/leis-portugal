@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-12-22 | Regulamento (CE) n. o 2075/2005 da Comissão de 5 de Dezembro de 2005 |
+| 2006-11-25 | REGULAMENTO (CE) N. o 1665/2006 |

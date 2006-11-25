@@ -1,6 +1,6 @@
-###### Artigo 5.º — Formação
+###### Artigo 5.º
 
-A autoridade competente deve garantir que todo o pessoal envolvido no exame das amostras para detecção de triquinas deve ser adequadamente formado e participar:
+Formação
 
 a) Num programa de controlo da qualidade dos testes utilizados para detecção de triquinas; e
 
