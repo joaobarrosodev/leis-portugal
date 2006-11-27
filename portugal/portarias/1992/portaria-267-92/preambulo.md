@@ -10,15 +10,25 @@ Manda o Governo, pelos Ministros da Educação e do Emprego e da Segurança Soci
 
 1.º São criados os cursos de:
 
-a) Técnico de mecânica/manutenção industrial;
+a) (Revogada.)
 
-b) Técnico de controlo de qualidade alimentar;
+> Alterado pelo/a [Portaria n.º 889/2004](https://diariodarepublica.pt/dr/detalhe/portaria/889-2004-505655), publicado em 2004-07-21.
 
-c) Técnico de comunicação/edição gráfica;
+b) (Revogada.)
 
-d) Técnico de comunicação/técnicas jornalísticas;
+> Alterado pelo/a [Portaria n.º 891/2004](https://diariodarepublica.pt/dr/detalhe/portaria/891-2004-505657), publicado em 2004-07-21.
 
-e) Técnico de comunicação/técnicas áudio-visuais;
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1282/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1282-2006-544841), publicado em 2006-11-21.
+
+d) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1286/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1286-2006-544835), publicado em 2006-11-21.
+
+e) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1299/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1299-2006-544862), publicado em 2006-11-22.
 
 cujos planos de estudo se anexam.
 
