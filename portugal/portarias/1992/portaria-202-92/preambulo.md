@@ -10,23 +10,41 @@ Manda o Governo, pelos Ministros da Educação e do Emprego e da Segurança Soci
 
 1.º São criados os cursos de:
 
-a) Técnico de indústrias agro-alimentares;
+a) (Revogada.)
 
-b) Técnico de hotelaria/restauração - organização e controlo;
+> Alterado pelo/a [Portaria n.º 891/2004](https://diariodarepublica.pt/dr/detalhe/portaria/891-2004-505657), publicado em 2004-07-21.
 
-c) Técnico de museologia e património cultural;
+b) (Revogada.)
 
-d) Técnico de informação - BAD/biblioteca e serviços de documentação;
+> Alterado pelo/a [Portaria n.º 1319/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1319-2006-545044), publicado em 2006-11-23.
 
-e) Técnico multimédia;
+c) (Revogada.)
 
-f) Técnico de hotelaria/recepção-atendimento;
+> Alterado pelo/a [Portaria n.º 1270/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1270-2006-544843), publicado em 2006-11-21.
 
-g) Técnico de comunicação/comunicação social;
+d) (Revogada.)
 
-h) Técnico de pedra/restauro e conservação;
+> Alterado pelo/a [Portaria n.º 1305/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1305-2006-545021), publicado em 2006-11-23.
 
-i) Técnico de informática/gestão;
+e) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1315/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1315-2006-545037), publicado em 2006-11-23.
+
+f) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1316/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1316-2006-545038), publicado em 2006-11-23.
+
+g) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1286/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1286-2006-544835), publicado em 2006-11-21.
+
+h) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 1278/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1278-2006-544837), publicado em 2006-11-21.
+
+i) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 913/2005](https://diariodarepublica.pt/dr/detalhe/portaria/913-2005-147640), publicado em 2005-09-26.
 
 j) Mesa/bar;
 
