@@ -31,3 +31,7 @@
 [Artigo 14.º — Norma de habilitação](artigo-0014.md)
 
 [Artigo 15.º — Código das Expropriações](artigo-0015.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA](mapa/anexo.md)
