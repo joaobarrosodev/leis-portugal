@@ -8,15 +8,15 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0003)),
 
-(1) A Directiva 96/92/CE do Parlamento Europeu e do Conselho, de 19 de Dezembro de 1996, relativa a regras comuns para o mercado interno da electricidade ([^4^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0004)), constituiu um passo importante para a realização do mercado interno da electricidade.
+(1) A Directiva 96/92/CE do Parlamento Europeu e do Conselho, de 19 de Dezembro de 1996, relativa a regras comuns para o mercado interno da electricidade ([^4^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0004)), constituiu um passo importante para a realização do mercado interno da electricidade.
 
 (2) O Conselho Europeu, reunido em Lisboa, em 23 e 24 de Março de 2000, apelou a uma acção rápida tendo em vista concretizar totalmente o mercado interno nos sectores da electricidade e do gás e acelerar a liberalização nesses sectores, com o objectivo de conseguir um mercado interno plenamente operacional.
 
@@ -60,6 +60,6 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (22) Atendendo a que o objectivo da acção encarada, nomeadamente o estabelecimento de um quadro harmonizado para o comércio transfronteiriço de electricidade, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão e aos efeitos da acção prevista, ser melhor alcançado ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
 
-(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E0005)),
+(23) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0005)),
 
 APROVARAM O PRESENTE REGULAMENTO:

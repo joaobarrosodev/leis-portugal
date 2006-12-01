@@ -34,28 +34,32 @@
 
 ## ANEXO
 
-### Orientações para a gestão e a atribuição da capacidade de transporte disponível das interligações entre redes nacionais
+### Orientações sobre a gestão e a atribuição da capacidade de transporte disponível nas linhas de interligação entre redes nacionais
 
-[Geral](anexo/geral.md)
+[1. Disposições gerais](anexo/1-disposicoes-gerais.md)
 
-[Caso dos contratos a longo prazo](anexo/caso-dos-contratos-a-longo-prazo.md)
+[2. Métodos de gestão dos congestionamentos](anexo/2-metodos-de-gestao-dos-congestionamentos.md)
 
-[Fornecimento de informações](anexo/fornecimento-de-informacoes.md)
+[3. Coordenação](anexo/3-coordenacao.md)
 
-[Princípios que regem os métodos de gestão dos congestionamentos](anexo/principios-que-regem-os-metodos-de-gestao-dos-congestionamen.md)
+[4. Horário das operações do mercado](anexo/4-horario-das-operacoes-do-mercado.md)
 
-[Orientações para leilões explícitos](anexo/orientacoes-para-leiloes-explicitos.md)
+[5. Transparência](anexo/5-transparencia.md)
+
+[6. Utilização das receitas provenientes dos procedimentos de gestão de congestionamentos](anexo/6-utilizacao-das-receitas-provenientes-dos-procedimentos-de.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E0001)) JO C 240 E de 28.8.2001, p. 72 e JO C 227 E de 24.9.2002, p. 440.
+> ([^1^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0001)) JO C 240 E de 28.8.2001, p. 72 e JO C 227 E de 24.9.2002, p. 440.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E0002)) JO C 36 de 8.2.2002, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0002)) JO C 36 de 8.2.2002, p. 10.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Março de 2002 (JO C 47 E de 27.2.2003, p. 379), posição comum do Conselho de 3 de Fevereiro de 2003 (JO C 50 E de 4.3.2003, p. 1) e decisão do Parlamento Europeu de 4 de Junho de 2003 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Março de 2002 (JO C 47 E de 27.2.2003, p. 379), posição comum do Conselho de 3 de Fevereiro de 2003 (JO C 50 E de 4.3.2003, p. 1) e decisão do Parlamento Europeu de 4 de Junho de 2003 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E0004)) JO L 27 de 30.1.1997, p. 20.
+> ([^4^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0004)) JO L 27 de 30.1.1997, p. 20.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^5^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#src.E1001)) Ver página 37 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0006)) Ver página 37 do presente Jornal Oficial.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#src.E0007)) Por segurança operacional entende-se «manter o sistema de transporte dentro de limites de segurança acordados».

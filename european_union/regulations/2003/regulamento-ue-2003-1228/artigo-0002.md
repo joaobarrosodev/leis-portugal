@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, aplicam se as definições constantes do artigo 2.º da Directiva 2003/54/CE do Parlamento e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade e que revoga a Directiva 96/92/CE ([^6^](http://publications.europa.eu/resource/cellar/b74ff632-cfed-471d-bfe1-28bc3f591a45.0017.03/DOC_1#E1001)), excepto no que diz respeito à definição de «interligação», a qual se entende do seguinte modo:
+1. Para efeitos do presente regulamento, aplicam se as definições constantes do artigo 2.º da Directiva 2003/54/CE do Parlamento e do Conselho, de 26 de Junho de 2003, que estabelece regras comuns para o mercado interno da electricidade e que revoga a Directiva 96/92/CE ([^6^](http://publications.europa.eu/resource/cellar/f4711e26-17d9-4621-8fc3-9d71d9bf68bd.0018.03/DOC_1#E0006)), excepto no que diz respeito à definição de «interligação», a qual se entende do seguinte modo:
 
 «Interligação»,uma linha de transporte que atravessa ou transpõe uma fronteira entre Estados-Membros e que liga as redes de transporte nacionais desses Estados-Membros;
 

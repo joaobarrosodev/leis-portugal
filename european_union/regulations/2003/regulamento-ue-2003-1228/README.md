@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-07-15 | Regulamento (CE) n.° 1228/2003 do Parlamento Europeu e do Conselho, de 26 de Junho de 2003 |
 | 2004-07-01 | REGULAMENTO (CE) N. o 1223/2004 |
+| 2006-12-01 | DECISÃO DA COMISSÃO de 9 de Novembro de 2006 |
