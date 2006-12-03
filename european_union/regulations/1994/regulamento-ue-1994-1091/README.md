@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-05-18 | Regulamento (CE) nº 1091/94 da Comissão, de 29 de Abril de 1994 |
+| 2006-12-03 | leis-portugal (ato por identificar) |
