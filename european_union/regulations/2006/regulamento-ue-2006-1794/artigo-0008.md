@@ -1,0 +1,5 @@
+###### Artigo 8.º — Transparência da base de custos
+
+1. Sem prejuízo do disposto no artigo 18.º do regulamento relativo à prestação de serviços, os Estados-Membros e/ou os prestadores de serviços de navegação aérea devem organizar um intercâmbio de informações sobre bases de custos, investimentos programados e tráfego previsto com os representantes dos utilizadores do espaço aéreo, se estes o solicitarem. Subsequentemente, os custos respectivos estabelecidos em conformidade com o disposto no artigo 5.º devem ser apresentados de forma transparente a representantes dos utilizadores do espaço aéreo, à Comissão e, quando aplicável, ao Eurocontrol pelo menos com uma periodicidade anual.
+
+2. A informação referida no n.º 1 deve basear-se nos quadros de informação e nas regras de execução constantes do anexo II ou, caso um Estado-Membro tenha tomado a decisão ou tenha informado a Comissão de que está a considerar a possibilidade de tomar a decisão referida no n.º 6 do artigo 1.º, na parte 1 do anexo III.
