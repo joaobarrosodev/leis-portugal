@@ -11,3 +11,5 @@ a) Que o conteúdo funcional das respectivas funções seja idêntico ou afim;
 b) Que sejam respeitados os requisitos habilitacionais de cada carreira;
 
 c) Que os índices correspondentes ao escalão 1 de cada categoria sejam iguais.
+
+> Revogado pelo/a Artigo 49.º do/a [Lei n.º 53/2006 - Diário da República n.º 235/2006, Série I de 2006-12-07](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), em vigor a partir de 2006-12-08

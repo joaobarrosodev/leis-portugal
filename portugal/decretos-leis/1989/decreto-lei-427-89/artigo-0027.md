@@ -11,3 +11,5 @@
 5 - A requisição e o destacamento não têm limite de duração nos casos em que, de acordo com a lei, as funções só possam ser exercidas naqueles regimes.
 
 6 - À requisição e ao destacamento é aplicável o disposto nos n.os 2 e 3 do artigo 25.º
+
+> Revogado pelo/a Artigo 49.º do/a [Lei n.º 53/2006 - Diário da República n.º 235/2006, Série I de 2006-12-07](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), em vigor a partir de 2006-12-08
