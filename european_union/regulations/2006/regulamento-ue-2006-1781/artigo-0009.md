@@ -1,0 +1,7 @@
+###### Artigo 9.º — Transferências de fundos em que as informações sobre o ordenante estão omissas ou incompletas
+
+1. Caso tenha conhecimento, aquando da recepção de transferências de fundos, de que estão omissas ou incompletas as informações sobre o ordenante exigidas por força do presente regulamento, o prestador de serviços de pagamento do beneficiário rejeita a transferência ou solicita informações completas sobre o ordenante. Em qualquer caso, o prestador de serviços de pagamento do beneficiário observa a legislação aplicável ou quaisquer disposições administrativas relativas ao branqueamento de capitais e ao financiamento do terrorismo, em especial, os Regulamentos (CE) n.º 2580/2001 e (CE) n.º 881/2002 e a Directiva 2005/60/CE, bem como quaisquer disposições nacionais de execução.
+
+2. Caso o prestador de serviços de pagamento não forneça regularmente as informações exigidas sobre os ordenantes, o prestador de serviços de pagamento do beneficiário toma medidas que podem incluir, inicialmente, a emissão de avisos e a fixação de prazos, antes de rejeitar quaisquer futuras transferências de fundos desse prestador de serviços de pagamento ou de decidir restringir ou cessar, ou não, as suas relações comerciais com o referido prestador de serviços de pagamento.
+
+O prestador de serviços de pagamento do beneficiário comunica esse facto às autoridades responsáveis pelo combate ao branqueamento de capitais ou ao financiamento do terrorismo.
