@@ -1,0 +1,1387 @@
+# Directiva 2006/112/CE do Conselho, de 28 de Novembro de 2006
+
+[preambulo](preambulo.md)
+
+## TÍTULO I
+
+### OBJECTO E ÂMBITO DE APLICAÇÃO
+
+[Artigo 1.º](artigo-0001.md)
+
+[Artigo 2.º](artigo-0002.md)
+
+[Artigo 3.º](artigo-0003.md)
+
+[Artigo 4.º](artigo-0004.md)
+
+## TÍTULO II
+
+### ÂMBITO DE APLICAÇÃO TERRITORIAL
+
+[Artigo 5.º](artigo-0005.md)
+
+[Artigo 6.º](artigo-0006.md)
+
+[Artigo 7.º](artigo-0007.md)
+
+[Artigo 8.º](artigo-0008.md)
+
+## TÍTULO III
+
+### SUJEITOS PASSIVOS
+
+[Artigo 9.º](artigo-0009.md)
+
+[Artigo 10.º](artigo-0010.md)
+
+[Artigo 11.º](artigo-0011.md)
+
+[Artigo 12.º](artigo-0012.md)
+
+[Artigo 13.º](artigo-0013.md)
+
+## TÍTULO IV
+
+### OPERAÇÕES TRIBUTÁVEIS
+
+## CAPÍTULO 1
+
+### Entregas de bens
+
+[Artigo 14.º](artigo-0014.md)
+
+[Artigo 15.º](artigo-0015.md)
+
+[Artigo 16.º](artigo-0016.md)
+
+[Artigo 17.º](artigo-0017.md)
+
+[Artigo 18.º](artigo-0018.md)
+
+[Artigo 19.º](artigo-0019.md)
+
+## CAPÍTULO 2
+
+### Aquisições intracomunitárias de bens
+
+[Artigo 20.º](artigo-0020.md)
+
+[Artigo 21.º](artigo-0021.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+[Artigo 23.º](artigo-0023.md)
+
+## CAPÍTULO 3
+
+### Prestações de serviços
+
+[Artigo 24.º](artigo-0024.md)
+
+[Artigo 25.º](artigo-0025.md)
+
+[Artigo 26.º](artigo-0026.md)
+
+[Artigo 27.º](artigo-0027.md)
+
+[Artigo 28.º](artigo-0028.md)
+
+[Artigo 29.º](artigo-0029.md)
+
+## CAPÍTULO 4
+
+### Importações de bens
+
+[Artigo 30.º](artigo-0030.md)
+
+## TÍTULO V
+
+### LUGAR DAS OPERAÇÕES TRIBUTÁVEIS
+
+## CAPÍTULO 1
+
+### Lugar das entregas de bens
+
+## Secção 1
+
+### Entregas de bens sem transporte
+
+[Artigo 31.º](artigo-0031.md)
+
+## Secção 2
+
+### Entregas de bens com transporte
+
+[Artigo 32.º](artigo-0032.md)
+
+[Artigo 33.º](artigo-0033.md)
+
+[Artigo 34.º](artigo-0034.md)
+
+[Artigo 35.º](artigo-0035.md)
+
+[Artigo 36.º](artigo-0036.md)
+
+## Secção 3
+
+### Entregas de bens a bordo de uma embarcação, de uma aeronave ou de um comboio
+
+[Artigo 37.º](artigo-0037.md)
+
+## Secção 4
+
+### Entregas de bens através dos sistemas de distribuição
+
+[Artigo 38.º](artigo-0038.md)
+
+[Artigo 39.º](artigo-0039.md)
+
+## CAPÍTULO 2
+
+### Lugar das aquisições intracomunitárias de bens
+
+[Artigo 40.º](artigo-0040.md)
+
+[Artigo 41.º](artigo-0041.md)
+
+[Artigo 42.º](artigo-0042.md)
+
+## CAPÍTULO 3
+
+### Lugar das prestações de serviços
+
+## Secção 1
+
+### Regra geral
+
+[Artigo 43.º](artigo-0043.md)
+
+## Secção 2
+
+### Disposições específicas
+
+## Subsecção 1
+
+### Prestações de serviços dos intermediários
+
+[Artigo 44.º](artigo-0044.md)
+
+## Subsecção 2
+
+### Prestações de serviços relacionadas com bens imóveis
+
+[Artigo 45.º](artigo-0045.md)
+
+## Subsecção 3
+
+### Prestações de serviços de transporte
+
+[Artigo 46.º](artigo-0046.md)
+
+[Artigo 47.º](artigo-0047.md)
+
+[Artigo 48.º](artigo-0048.md)
+
+[Artigo 49.º](artigo-0049.md)
+
+[Artigo 50.º](artigo-0050.md)
+
+[Artigo 51.º](artigo-0051.md)
+
+## Subsecção 4
+
+### Prestações de serviços culturais e similares, prestações de serviços acessórias dos transportes ou relativas a bens móveis corpóreos
+
+[Artigo 52.º](artigo-0052.md)
+
+[Artigo 53.º](artigo-0053.md)
+
+[Artigo 54.º](artigo-0054.md)
+
+[Artigo 55.º](artigo-0055.md)
+
+## Subsecção 5
+
+### Prestações de serviços diversas
+
+[Artigo 56.º](artigo-0056.md)
+
+[Artigo 57.º](artigo-0057.md)
+
+## Subsecção 6
+
+### Critério da utilização ou da exploração efectivas
+
+[Artigo 58.º](artigo-0058.md)
+
+[Artigo 59.º](artigo-0059.md)
+
+## CAPÍTULO 4
+
+### Lugar das importações de bens
+
+[Artigo 60.º](artigo-0060.md)
+
+[Artigo 61.º](artigo-0061.md)
+
+## TÍTULO VI
+
+### FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO
+
+## CAPÍTULO 1
+
+### Disposições gerais
+
+[Artigo 62.º](artigo-0062.md)
+
+## CAPÍTULO 2
+
+### Entregas de bens e prestações de serviços
+
+[Artigo 63.º](artigo-0063.md)
+
+[Artigo 64.º](artigo-0064.md)
+
+[Artigo 65.º](artigo-0065.md)
+
+[Artigo 66.º](artigo-0066.md)
+
+[Artigo 67.º](artigo-0067.md)
+
+## CAPÍTULO 3
+
+### Aquisições intracomunitárias de bens
+
+[Artigo 68.º](artigo-0068.md)
+
+[Artigo 69.º](artigo-0069.md)
+
+## CAPÍTULO 4
+
+### Importações de bens
+
+[Artigo 70.º](artigo-0070.md)
+
+[Artigo 71.º](artigo-0071.md)
+
+## TÍTULO VII
+
+### VALOR TRIBUTÁVEL
+
+## CAPÍTULO 1
+
+### Definição
+
+[Artigo 72.º](artigo-0072.md)
+
+## CAPÍTULO 2
+
+### Entregas de bens e prestações de serviços
+
+[Artigo 73.º](artigo-0073.md)
+
+[Artigo 74.º](artigo-0074.md)
+
+[Artigo 75.º](artigo-0075.md)
+
+[Artigo 76.º](artigo-0076.md)
+
+[Artigo 77.º](artigo-0077.md)
+
+[Artigo 78.º](artigo-0078.md)
+
+[Artigo 79.º](artigo-0079.md)
+
+[Artigo 80.º](artigo-0080.md)
+
+[Artigo 81.º](artigo-0081.md)
+
+[Artigo 82.º](artigo-0082.md)
+
+## CAPÍTULO 3
+
+### Aquisições intracomunitárias de bens
+
+[Artigo 83.º](artigo-0083.md)
+
+[Artigo 84.º](artigo-0084.md)
+
+## CAPÍTULO 4
+
+### Importações de bens
+
+[Artigo 85.º](artigo-0085.md)
+
+[Artigo 86.º](artigo-0086.md)
+
+[Artigo 87.º](artigo-0087.md)
+
+[Artigo 88.º](artigo-0088.md)
+
+[Artigo 89.º](artigo-0089.md)
+
+## CAPÍTULO 5
+
+### Disposições diversas
+
+[Artigo 90.º](artigo-0090.md)
+
+[Artigo 91.º](artigo-0091.md)
+
+[Artigo 92.º](artigo-0092.md)
+
+## TÍTULO VIII
+
+### TAXAS
+
+## CAPÍTULO 1
+
+### Aplicação das taxas
+
+[Artigo 93.º](artigo-0093.md)
+
+[Artigo 94.º](artigo-0094.md)
+
+[Artigo 95.º](artigo-0095.md)
+
+## CAPÍTULO 2
+
+### Estrutura e níveis das taxas
+
+## Secção 1
+
+### Taxa normal
+
+[Artigo 96.º](artigo-0096.md)
+
+[Artigo 97.º](artigo-0097.md)
+
+## Secção 2
+
+### Taxas reduzidas
+
+[Artigo 98.º](artigo-0098.md)
+
+[Artigo 99.º](artigo-0099.md)
+
+[Artigo 100.º](artigo-0100.md)
+
+[Artigo 101.º](artigo-0101.md)
+
+## Secção 3
+
+### Disposições específicas
+
+[Artigo 102.º](artigo-0102.md)
+
+[Artigo 103.º](artigo-0103.md)
+
+[Artigo 104.º](artigo-0104.md)
+
+[Artigo 105.º](artigo-0105.md)
+
+## CAPÍTULO 3
+
+### Disposições temporárias relativas a determinados serviços com grande intensidade do factor trabalho
+
+[Artigo 106.º](artigo-0106.md)
+
+[Artigo 107.º](artigo-0107.md)
+
+[Artigo 108.º](artigo-0108.md)
+
+## CAPÍTULO 4
+
+### Disposições específicas aplicáveis até à introdução do regime definitivo
+
+[Artigo 109.º](artigo-0109.md)
+
+[Artigo 110.º](artigo-0110.md)
+
+[Artigo 111.º](artigo-0111.md)
+
+[Artigo 112.º](artigo-0112.md)
+
+[Artigo 113.º](artigo-0113.md)
+
+[Artigo 114.º](artigo-0114.md)
+
+[Artigo 115.º](artigo-0115.md)
+
+[Artigo 116.º](artigo-0116.md)
+
+[Artigo 117.º](artigo-0117.md)
+
+[Artigo 118.º](artigo-0118.md)
+
+[Artigo 119.º](artigo-0119.md)
+
+[Artigo 120.º](artigo-0120.md)
+
+[Artigo 121.º](artigo-0121.md)
+
+[Artigo 122.º](artigo-0122.md)
+
+## CAPÍTULO 5
+
+### Disposições temporárias
+
+[Artigo 123.º](artigo-0123.md)
+
+[Artigo 124.º](artigo-0124.md)
+
+[Artigo 125.º](artigo-0125.md)
+
+[Artigo 126.º](artigo-0126.md)
+
+[Artigo 127.º](artigo-0127.md)
+
+[Artigo 128.º](artigo-0128.md)
+
+[Artigo 129.º](artigo-0129.md)
+
+[Artigo 130.º](artigo-0130.md)
+
+## TÍTULO IX
+
+### ISENÇÕES
+
+## CAPÍTULO 1
+
+### Disposições gerais
+
+[Artigo 131.º](artigo-0131.md)
+
+## CAPÍTULO 2
+
+### Isenções em benefício de certas actividades de interesse geral
+
+[Artigo 132.º](artigo-0132.md)
+
+[Artigo 133.º](artigo-0133.md)
+
+[Artigo 134.º](artigo-0134.md)
+
+## CAPÍTULO 3
+
+### Isenções em benefício de outras actividades
+
+[Artigo 135.º](artigo-0135.md)
+
+[Artigo 136.º](artigo-0136.md)
+
+[Artigo 137.º](artigo-0137.md)
+
+## CAPÍTULO 4
+
+### Isenções relacionadas com as operações intracomunitárias
+
+## Secção 1
+
+### Isenções das entregas de bens
+
+[Artigo 138.º](artigo-0138.md)
+
+[Artigo 139.º](artigo-0139.md)
+
+## Secção 2
+
+### Isenções das aquisições intracomunitárias de bens
+
+[Artigo 140.º](artigo-0140.md)
+
+[Artigo 141.º](artigo-0141.md)
+
+## Secção 3
+
+### Isenções de determinadas prestações de serviços de transporte
+
+[Artigo 142.º](artigo-0142.md)
+
+## CAPÍTULO 5
+
+### Isenções na importação
+
+[Artigo 143.º](artigo-0143.md)
+
+[Artigo 144.º](artigo-0144.md)
+
+[Artigo 145.º](artigo-0145.md)
+
+## CAPÍTULO 6
+
+### Isenções na exportação
+
+[Artigo 146.º](artigo-0146.md)
+
+[Artigo 147.º](artigo-0147.md)
+
+## CAPÍTULO 7
+
+### Isenções aplicáveis aos transportes internacionais
+
+[Artigo 148.º](artigo-0148.md)
+
+[Artigo 149.º](artigo-0149.md)
+
+[Artigo 150.º](artigo-0150.md)
+
+## CAPÍTULO 8
+
+### Isenções aplicáveis a determinadas operações assimiladas a exportações
+
+[Artigo 151.º](artigo-0151.md)
+
+[Artigo 152.º](artigo-0152.md)
+
+## CAPÍTULO 9
+
+### Isenções aplicáveis a prestações de serviços efectuadas por intermediários
+
+[Artigo 153.º](artigo-0153.md)
+
+## CAPÍTULO 10
+
+### Isenções aplicáveis a operações relacionadas com o tráfego internacional de bens
+
+## Secção 1
+
+### Entrepostos aduaneiros, entrepostos não aduaneiros e regimes similares
+
+[Artigo 154.º](artigo-0154.md)
+
+[Artigo 155.º](artigo-0155.md)
+
+[Artigo 156.º](artigo-0156.md)
+
+[Artigo 157.º](artigo-0157.md)
+
+[Artigo 158.º](artigo-0158.md)
+
+[Artigo 159.º](artigo-0159.md)
+
+[Artigo 160.º](artigo-0160.md)
+
+[Artigo 161.º](artigo-0161.md)
+
+[Artigo 162.º](artigo-0162.md)
+
+[Artigo 163.º](artigo-0163.md)
+
+## Secção 2
+
+### Operações isentas para fins de exportação e no âmbito das trocas comerciais entre Estados-Membros
+
+[Artigo 164.º](artigo-0164.md)
+
+[Artigo 165.º](artigo-0165.md)
+
+## Secção 3
+
+### Disposições comuns às Secções 1 e 2
+
+[Artigo 166.º](artigo-0166.md)
+
+## TÍTULO X
+
+### DEDUÇÕES
+
+## CAPÍTULO 1
+
+### Origem e âmbito do direito à dedução
+
+[Artigo 167.º](artigo-0167.md)
+
+[Artigo 168.º](artigo-0168.md)
+
+[Artigo 169.º](artigo-0169.md)
+
+[Artigo 170.º](artigo-0170.md)
+
+[Artigo 171.º](artigo-0171.md)
+
+[Artigo 172.º](artigo-0172.md)
+
+## CAPÍTULO 2
+
+### Pro rata de dedução
+
+[Artigo 173.º](artigo-0173.md)
+
+[Artigo 174.º](artigo-0174.md)
+
+[Artigo 175.º](artigo-0175.md)
+
+## CAPÍTULO 3
+
+### Limitações do direito à dedução
+
+[Artigo 176.º](artigo-0176.md)
+
+[Artigo 177.º](artigo-0177.md)
+
+## CAPÍTULO 4
+
+### Disposições relativas ao exercício do direito à dedução
+
+[Artigo 178.º](artigo-0178.md)
+
+[Artigo 179.º](artigo-0179.md)
+
+[Artigo 180.º](artigo-0180.md)
+
+[Artigo 181.º](artigo-0181.md)
+
+[Artigo 182.º](artigo-0182.md)
+
+[Artigo 183.º](artigo-0183.md)
+
+## CAPÍTULO 5
+
+### Regularização das deduções
+
+[Artigo 184.º](artigo-0184.md)
+
+[Artigo 185.º](artigo-0185.md)
+
+[Artigo 186.º](artigo-0186.md)
+
+[Artigo 187.º](artigo-0187.md)
+
+[Artigo 188.º](artigo-0188.md)
+
+[Artigo 189.º](artigo-0189.md)
+
+[Artigo 190.º](artigo-0190.md)
+
+[Artigo 191.º](artigo-0191.md)
+
+[Artigo 192.º](artigo-0192.md)
+
+## TÍTULO XI
+
+### OBRIGAÇÕES DOS SUJEITOS PASSIVOS E DE DETERMINADAS PESSOAS QUE NÃO SEJAM SUJEITOS PASSIVOS
+
+## CAPÍTULO 1
+
+### Obrigação de pagamento
+
+## Secção 1
+
+### Devedores do imposto perante o Fisco
+
+[Artigo 193.º](artigo-0193.md)
+
+[Artigo 194.º](artigo-0194.md)
+
+[Artigo 195.º](artigo-0195.md)
+
+[Artigo 196.º](artigo-0196.md)
+
+[Artigo 197.º](artigo-0197.md)
+
+[Artigo 198.º](artigo-0198.md)
+
+[Artigo 199.º](artigo-0199.md)
+
+[Artigo 200.º](artigo-0200.md)
+
+[Artigo 201.º](artigo-0201.md)
+
+[Artigo 202.º](artigo-0202.md)
+
+[Artigo 203.º](artigo-0203.md)
+
+[Artigo 204.º](artigo-0204.md)
+
+[Artigo 205.º](artigo-0205.md)
+
+## Secção 2
+
+### Modalidades de pagamento
+
+[Artigo 206.º](artigo-0206.md)
+
+[Artigo 207.º](artigo-0207.md)
+
+[Artigo 208.º](artigo-0208.md)
+
+[Artigo 209.º](artigo-0209.md)
+
+[Artigo 210.º](artigo-0210.md)
+
+[Artigo 211.º](artigo-0211.md)
+
+[Artigo 212.º](artigo-0212.md)
+
+## CAPÍTULO 2
+
+### Identificação
+
+[Artigo 213.º](artigo-0213.md)
+
+[Artigo 214.º](artigo-0214.md)
+
+[Artigo 215.º](artigo-0215.md)
+
+[Artigo 216.º](artigo-0216.md)
+
+## CAPÍTULO 3
+
+### Facturação
+
+## Secção 1
+
+### Definição
+
+[Artigo 217.º](artigo-0217.md)
+
+## Secção 2
+
+### Noção de factura
+
+[Artigo 218.º](artigo-0218.md)
+
+[Artigo 219.º](artigo-0219.md)
+
+## Secção 3
+
+### Emissão de facturas
+
+[Artigo 220.º](artigo-0220.md)
+
+[Artigo 221.º](artigo-0221.md)
+
+[Artigo 222.º](artigo-0222.md)
+
+[Artigo 223.º](artigo-0223.md)
+
+[Artigo 224.º](artigo-0224.md)
+
+[Artigo 225.º](artigo-0225.md)
+
+## Secção 4
+
+### Conteúdo das facturas
+
+[Artigo 226.º](artigo-0226.md)
+
+[Artigo 227.º](artigo-0227.md)
+
+[Artigo 228.º](artigo-0228.md)
+
+[Artigo 229.º](artigo-0229.md)
+
+[Artigo 230.º](artigo-0230.md)
+
+[Artigo 231.º](artigo-0231.md)
+
+## Secção 5
+
+### Transmissão das facturas por via electrónica
+
+[Artigo 232.º](artigo-0232.md)
+
+[Artigo 233.º](artigo-0233.md)
+
+[Artigo 234.º](artigo-0234.md)
+
+[Artigo 235.º](artigo-0235.md)
+
+[Artigo 236.º](artigo-0236.md)
+
+[Artigo 237.º](artigo-0237.md)
+
+## Secção 6
+
+### Medidas de simplificação
+
+[Artigo 238.º](artigo-0238.md)
+
+[Artigo 239.º](artigo-0239.md)
+
+[Artigo 240.º](artigo-0240.md)
+
+## CAPÍTULO 4
+
+### Contabilidade
+
+## Secção 1
+
+### Definição
+
+[Artigo 241.º](artigo-0241.md)
+
+## Secção 2
+
+### Obrigações gerais
+
+[Artigo 242.º](artigo-0242.md)
+
+[Artigo 243.º](artigo-0243.md)
+
+## Secção 3
+
+### Obrigações específicas relativas à armazenagem de todas as facturas
+
+[Artigo 244.º](artigo-0244.md)
+
+[Artigo 245.º](artigo-0245.md)
+
+[Artigo 246.º](artigo-0246.md)
+
+[Artigo 247.º](artigo-0247.md)
+
+[Artigo 248.º](artigo-0248.md)
+
+## Secção 4
+
+### Direito de acesso às facturas armazenadas por via electrónica noutro Estado-Membro
+
+[Artigo 249.º](artigo-0249.md)
+
+## CAPÍTULO 5
+
+### Declarações
+
+[Artigo 250.º](artigo-0250.md)
+
+[Artigo 251.º](artigo-0251.md)
+
+[Artigo 252.º](artigo-0252.md)
+
+[Artigo 253.º](artigo-0253.md)
+
+[Artigo 254.º](artigo-0254.md)
+
+[Artigo 255.º](artigo-0255.md)
+
+[Artigo 256.º](artigo-0256.md)
+
+[Artigo 257.º](artigo-0257.md)
+
+[Artigo 258.º](artigo-0258.md)
+
+[Artigo 259.º](artigo-0259.md)
+
+[Artigo 260.º](artigo-0260.md)
+
+[Artigo 261.º](artigo-0261.md)
+
+## CAPÍTULO 6
+
+### Mapas recapitulativos
+
+[Artigo 262.º](artigo-0262.md)
+
+[Artigo 263.º](artigo-0263.md)
+
+[Artigo 264.º](artigo-0264.md)
+
+[Artigo 265.º](artigo-0265.md)
+
+[Artigo 266.º](artigo-0266.md)
+
+[Artigo 267.º](artigo-0267.md)
+
+[Artigo 268.º](artigo-0268.md)
+
+[Artigo 269.º](artigo-0269.md)
+
+[Artigo 270.º](artigo-0270.md)
+
+[Artigo 271.º](artigo-0271.md)
+
+## CAPÍTULO 7
+
+### Disposições diversas
+
+[Artigo 272.º](artigo-0272.md)
+
+[Artigo 273.º](artigo-0273.md)
+
+## CAPÍTULO 8
+
+### Obrigações relativas a determinadas operações de importação e de exportação
+
+## Secção 1
+
+### Operações de importação
+
+[Artigo 274.º](artigo-0274.md)
+
+[Artigo 275.º](artigo-0275.md)
+
+[Artigo 276.º](artigo-0276.md)
+
+[Artigo 277.º](artigo-0277.md)
+
+## Secção 2
+
+### Operações de exportação
+
+[Artigo 278.º](artigo-0278.md)
+
+[Artigo 279.º](artigo-0279.md)
+
+[Artigo 280.º](artigo-0280.md)
+
+## TÍTULO XII
+
+### REGIMES ESPECIAIS
+
+## CAPÍTULO 1
+
+### Regime especial das pequenas empresas
+
+## Secção 1
+
+### Regras simplificadas de tributação e de cobrança
+
+[Artigo 281.º](artigo-0281.md)
+
+## Secção 2
+
+### Isenções ou reduções degressivas
+
+[Artigo 282.º](artigo-0282.md)
+
+[Artigo 283.º](artigo-0283.md)
+
+[Artigo 284.º](artigo-0284.md)
+
+[Artigo 285.º](artigo-0285.md)
+
+[Artigo 286.º](artigo-0286.md)
+
+[Artigo 287.º](artigo-0287.md)
+
+[Artigo 288.º](artigo-0288.md)
+
+[Artigo 289.º](artigo-0289.md)
+
+[Artigo 290.º](artigo-0290.md)
+
+[Artigo 291.º](artigo-0291.md)
+
+[Artigo 292.º](artigo-0292.md)
+
+## Secção 3
+
+### Apresentação de relatórios e reexame
+
+[Artigo 293.º](artigo-0293.md)
+
+[Artigo 294.º](artigo-0294.md)
+
+## CAPÍTULO 2
+
+### Regime comum forfetário dos produtores agrícolas
+
+[Artigo 295.º](artigo-0295.md)
+
+[Artigo 296.º](artigo-0296.md)
+
+[Artigo 297.º](artigo-0297.md)
+
+[Artigo 298.º](artigo-0298.md)
+
+[Artigo 299.º](artigo-0299.md)
+
+[Artigo 300.º](artigo-0300.md)
+
+[Artigo 301.º](artigo-0301.md)
+
+[Artigo 302.º](artigo-0302.md)
+
+[Artigo 303.º](artigo-0303.md)
+
+[Artigo 304.º](artigo-0304.md)
+
+[Artigo 305.º](artigo-0305.md)
+
+## CAPÍTULO 3
+
+### Regime especial das agências de viagens
+
+[Artigo 306.º](artigo-0306.md)
+
+[Artigo 307.º](artigo-0307.md)
+
+[Artigo 308.º](artigo-0308.md)
+
+[Artigo 309.º](artigo-0309.md)
+
+[Artigo 310.º](artigo-0310.md)
+
+## CAPÍTULO 4
+
+### Regimes especiais aplicáveis aos bens em segunda mão, aos objectos de arte e de colecção e às antiguidades
+
+## Secção 1
+
+### Definições
+
+[Artigo 311.º](artigo-0311.md)
+
+## Secção 2
+
+### Regime especial dos sujeitos passivos revendedores
+
+## Subsecção 1
+
+### Regime da margem de lucro
+
+[Artigo 312.º](artigo-0312.md)
+
+[Artigo 313.º](artigo-0313.md)
+
+[Artigo 314.º](artigo-0314.md)
+
+[Artigo 315.º](artigo-0315.md)
+
+[Artigo 316.º](artigo-0316.md)
+
+[Artigo 317.º](artigo-0317.md)
+
+[Artigo 318.º](artigo-0318.md)
+
+[Artigo 319.º](artigo-0319.md)
+
+[Artigo 320.º](artigo-0320.md)
+
+[Artigo 321.º](artigo-0321.md)
+
+[Artigo 322.º](artigo-0322.md)
+
+[Artigo 323.º](artigo-0323.md)
+
+[Artigo 324.º](artigo-0324.md)
+
+[Artigo 325.º](artigo-0325.md)
+
+## Subsecção 2
+
+### Regime de transição aplicável aos meios de transporte em segunda mão
+
+[Artigo 326.º](artigo-0326.md)
+
+[Artigo 327.º](artigo-0327.md)
+
+[Artigo 328.º](artigo-0328.md)
+
+[Artigo 329.º](artigo-0329.md)
+
+[Artigo 330.º](artigo-0330.md)
+
+[Artigo 331.º](artigo-0331.md)
+
+[Artigo 332.º](artigo-0332.md)
+
+## Secção 3
+
+### Regime especial das vendas em leilão
+
+[Artigo 333.º](artigo-0333.md)
+
+[Artigo 334.º](artigo-0334.md)
+
+[Artigo 335.º](artigo-0335.md)
+
+[Artigo 336.º](artigo-0336.md)
+
+[Artigo 337.º](artigo-0337.md)
+
+[Artigo 338.º](artigo-0338.md)
+
+[Artigo 339.º](artigo-0339.md)
+
+[Artigo 340.º](artigo-0340.md)
+
+[Artigo 341.º](artigo-0341.md)
+
+## Secção 4
+
+### Medidas destinadas a prevenir as distorções de concorrência e a fraude fiscal
+
+[Artigo 342.º](artigo-0342.md)
+
+[Artigo 343.º](artigo-0343.md)
+
+## CAPÍTULO 5
+
+### Regime especial aplicável ao ouro para investimento
+
+## Secção 1
+
+### Disposições gerais
+
+[Artigo 344.º](artigo-0344.md)
+
+[Artigo 345.º](artigo-0345.md)
+
+## Secção 2
+
+### Isenção do imposto
+
+[Artigo 346.º](artigo-0346.md)
+
+[Artigo 347.º](artigo-0347.md)
+
+## Secção 3
+
+### Opção pela tributação
+
+[Artigo 348.º](artigo-0348.md)
+
+[Artigo 349.º](artigo-0349.md)
+
+[Artigo 350.º](artigo-0350.md)
+
+[Artigo 351.º](artigo-0351.md)
+
+## Secção 4
+
+### Operações em mercados de ouro regulamentados
+
+[Artigo 352.º](artigo-0352.md)
+
+[Artigo 353.º](artigo-0353.md)
+
+## Secção 5
+
+### Direitos e obrigações especiais dos negociantes em ouro para investimento
+
+[Artigo 354.º](artigo-0354.md)
+
+[Artigo 355.º](artigo-0355.md)
+
+[Artigo 356.º](artigo-0356.md)
+
+## CAPÍTULO 6
+
+### Regime especial aplicável aos sujeitos passivos não estabelecidos que prestem serviços electrónicos a pessoas que não sejam sujeitos passivos
+
+## Secção 1
+
+### Disposições gerais
+
+[Artigo 357.º](artigo-0357.md)
+
+[Artigo 358.º](artigo-0358.md)
+
+## Secção 2
+
+### Regime especial dos serviços prestados por via electrónica
+
+[Artigo 359.º](artigo-0359.md)
+
+[Artigo 360.º](artigo-0360.md)
+
+[Artigo 361.º](artigo-0361.md)
+
+[Artigo 362.º](artigo-0362.md)
+
+[Artigo 363.º](artigo-0363.md)
+
+[Artigo 364.º](artigo-0364.md)
+
+[Artigo 365.º](artigo-0365.md)
+
+[Artigo 366.º](artigo-0366.md)
+
+[Artigo 367.º](artigo-0367.md)
+
+[Artigo 368.º](artigo-0368.md)
+
+[Artigo 369.º](artigo-0369.md)
+
+## TÍTULO XIII
+
+### DERROGAÇÕES
+
+## CAPÍTULO 1
+
+### Derrogações aplicáveis até à introdução do regime definitivo
+
+## Secção 1
+
+### Derrogações aplicáveis aos Estados que já faziam parte da Comunidade em 1 de Janeiro de 1978
+
+[Artigo 370.º](artigo-0370.md)
+
+[Artigo 371.º](artigo-0371.md)
+
+[Artigo 372.º](artigo-0372.md)
+
+[Artigo 373.º](artigo-0373.md)
+
+[Artigo 374.º](artigo-0374.md)
+
+## Secção 2
+
+### Derrogações aplicáveis aos Estados que aderiram à Comunidade após 1 de Janeiro de 1978
+
+[Artigo 375.º](artigo-0375.md)
+
+[Artigo 376.º](artigo-0376.md)
+
+[Artigo 377.º](artigo-0377.md)
+
+[Artigo 378.º](artigo-0378.md)
+
+[Artigo 379.º](artigo-0379.md)
+
+[Artigo 380.º](artigo-0380.md)
+
+[Artigo 381.º](artigo-0381.md)
+
+[Artigo 382.º](artigo-0382.md)
+
+[Artigo 383.º](artigo-0383.md)
+
+[Artigo 384.º](artigo-0384.md)
+
+[Artigo 385.º](artigo-0385.md)
+
+[Artigo 386.º](artigo-0386.md)
+
+[Artigo 387.º](artigo-0387.md)
+
+[Artigo 388.º](artigo-0388.md)
+
+[Artigo 389.º](artigo-0389.md)
+
+[Artigo 390.º](artigo-0390.md)
+
+## Secção 3
+
+### Disposições comuns às Secções 1 e 2
+
+[Artigo 391.º](artigo-0391.md)
+
+[Artigo 392.º](artigo-0392.md)
+
+[Artigo 393.º](artigo-0393.md)
+
+## CAPÍTULO 2
+
+### Derrogações concedidas por autorização
+
+## Secção 1
+
+### Medidas de simplificação e de prevenção da fraude ou evasão fiscais
+
+[Artigo 394.º](artigo-0394.md)
+
+[Artigo 395.º](artigo-0395.md)
+
+## Secção 2
+
+### Acordos internacionais
+
+[Artigo 396.º](artigo-0396.md)
+
+## TÍTULO XIV
+
+### DISPOSIÇÕES DIVERSAS
+
+## CAPÍTULO 1
+
+### Medidas de aplicação
+
+[Artigo 397.º](artigo-0397.md)
+
+## CAPÍTULO 2
+
+### Comité do IVA
+
+[Artigo 398.º](artigo-0398.md)
+
+## CAPÍTULO 3
+
+### Taxas de conversão
+
+[Artigo 399.º](artigo-0399.md)
+
+[Artigo 400.º](artigo-0400.md)
+
+## CAPÍTULO 4
+
+### Outras taxas, direitos e impostos
+
+[Artigo 401.º](artigo-0401.md)
+
+## TÍTULO XV
+
+### DISPOSIÇÕES FINAIS
+
+## CAPÍTULO 1
+
+### Regime transitório de tributação das trocas comerciais entre Estados-Membros
+
+[Artigo 402.º](artigo-0402.md)
+
+[Artigo 403.º](artigo-0403.md)
+
+[Artigo 404.º](artigo-0404.md)
+
+## CAPÍTULO 2
+
+### Medidas de transição aplicáveis no âmbito da adesão à União Europeia
+
+[Artigo 405.º](artigo-0405.md)
+
+[Artigo 406.º](artigo-0406.md)
+
+[Artigo 407.º](artigo-0407.md)
+
+[Artigo 408.º](artigo-0408.md)
+
+[Artigo 409.º](artigo-0409.md)
+
+[Artigo 410.º](artigo-0410.md)
+
+## CAPÍTULO 3
+
+### Transposição e entrada em vigor
+
+[Artigo 411.º](artigo-0411.md)
+
+[Artigo 412.º](artigo-0412.md)
+
+[Artigo 413.º](artigo-0413.md)
+
+[Artigo 414.º](artigo-0414.md)
+
+## Notas
+
+> [(^1^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc1-L_2006347PT.01000101-E0001) [JO L 145 de 13.6.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_145_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/98/CE ([JO L 221 de 12.8.2006, p. 9](http://publications.europa.eu/resource/oj/JOL_2006_221_R_TOC)).
+
+> [(^2^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc2-L_2006347PT.01000101-E0002) [JO 71 de 14.4.1967, p. 1301](http://publications.europa.eu/resource/oj/JOP_1967_071_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 69/463/CEE ([JO L 320 de 20.12.1969, p.34](http://publications.europa.eu/resource/oj/JOL_1969_320_R_TOC)).
+
+> [(^3^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc3-L_2006347PT.01000101-E0003) [JO L 253 de 7.10.2000, p. 42](http://publications.europa.eu/resource/oj/JOL_2000_253_R_TOC).
+
+> [(^4^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc4-L_2006347PT.01000101-E0004) [JO L 76 de 23.3.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_076_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2004/359/CE ([JO L 359 de 4.12.2004, p. 30](http://publications.europa.eu/resource/oj/JOL_2004_359_R_TOC)).
+
+> [(^5^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc5-L_2006347PT.01000101-E0005) Directiva 69/169/CEE do Conselho, de 28 de Maio de 1969, relativa à harmonização das disposições legislativas, regulamentares e administrativas respeitantes às franquias dos impostos sobre consumos específicos cobrados na importação no tráfego internacional de viajantes ([JO L 133 de 4.6.1969, p. 6](http://publications.europa.eu/resource/oj/JOL_1969_133_R_TOC)). Directiva com a última redacção que lhe foi dada pela Directiva 2005/93/CE ([JO L 346 de 29.12.2005, p. 16](http://publications.europa.eu/resource/oj/JOL_2005_346_R_TOC)).
+
+> [(^6^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc6-L_2006347PT.01000101-E0006) Directiva 83/181/CEE do Conselho, de 28 de Março de 1983, que determina o âmbito de aplicação do n.º 1, alínea d), do artigo 14.º da Directiva 77/388/CEE, no que diz respeito à isenção do imposto sobre o valor acrescentado de certas importações definitivas de bens ([JO L 105 de 23.4.1983, p. 38](http://publications.europa.eu/resource/oj/JOL_1983_105_R_TOC)). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> [(^7^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc7-L_2006347PT.01000101-E0007) Directiva 2006/79/CE do Conselho, de 5 de Outubro de 2006, relativa às isenções fiscais aplicáveis na importação de mercadorias objecto de pequenas remessas sem carácter comercial provenientes de países terceiros (versão codificada) ([JO L 286 de 17.10.2006, p. 15](http://publications.europa.eu/resource/oj/JOL_2006_286_R_TOC)).
+
+> [(^8^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc8-L_2006347PT.01000101-E0008) Oitava Directiva 79/1072/CEE do Conselho, de 6 de Dezembro de 1979, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — regras sobre o reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território do país ([JO L 331 de 27.12.1979, p. 11](http://publications.europa.eu/resource/oj/JOL_1979_331_R_TOC)). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+
+> [(^9^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc9-L_2006347PT.01000101-E0009) Décima Terceira Directiva 86/560/CEE do Conselho, de 17 de Novembro de 1986, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — modalidades de reembolso do imposto sobre o valor acrescentado aos sujeitos passivos não estabelecidos no território da Comunidade ([JO L 326 de 21.11.1986, p. 40](http://publications.europa.eu/resource/oj/JOL_1986_326_R_TOC)).
+
+> [(^10^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc10-L_2006347PT.01000101-E0010) Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos respeitantes a certas quotizações, direitos, impostos e outras medidas ([JO L 73 de 19.3.1976, p. 18](http://publications.europa.eu/resource/oj/JOL_1976_073_R_TOC)). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+
+> [(^11^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc11-L_2006347PT.01000101-E0011) Regulamento (CE) n.º 1798/2003 do Conselho, de 7 de Outubro de 2003, relativo à cooperação administrativa no domínio do imposto sobre o valor acrescentado ([JO L 264 de 15.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_264_R_TOC)). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 885/2004 ([JO L 168 de 1.5.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_168_R_TOC)).
+
+> [(^12^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc12-L_2006347PT.01000101-E0012) [JO L 13 de 19.1.2000, p. 12](http://publications.europa.eu/resource/oj/JOL_2000_013_R_TOC).
+
+> [(^13^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc13-L_2006347PT.01000101-E0013) [JO L 338 de 28.12.1994, p. 98](http://publications.europa.eu/resource/oj/JOL_1994_338_R_TOC).
+
+> [(^14^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc14-L_2006347PT.01000101-E0014) [JO 71 de 14.4.1967, p. 1303/67](http://publications.europa.eu/resource/oj/JOP_1967_071_R_TOC). Directiva revogada pela Directiva 77/388/CEE.
+
+> [(^15^)](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntc15-L_2006347PT.01000101-E0015) [JO L 309 de 25.11.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC).

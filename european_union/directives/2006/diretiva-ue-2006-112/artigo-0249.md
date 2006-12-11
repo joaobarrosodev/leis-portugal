@@ -1,0 +1,3 @@
+###### Artigo 249.º
+
+Quando um sujeito passivo armazene as facturas emitidas ou recebidas por uma via electrónica que garanta o acesso em linha aos dados e o local de armazenagem das facturas esteja situado num Estado-Membro diferente daquele em que está estabelecido, as entidades competentes do Estado-Membro em que o sujeito passivo está estabelecido têm, para efeitos da presente directiva, o direito de aceder a essas facturas por via electrónica, de as carregar e de as utilizar, dentro dos limites fixados pela regulamentação do Estado-Membro de estabelecimento do sujeito passivo e na medida em que necessitem de o fazer para efeitos de controlo.

@@ -1,0 +1,3 @@
+###### Artigo 346.º
+
+Os Estados-Membros isentam do IVA as entregas, aquisições intracomunitárias e importações de ouro para investimento, incluindo ouro para investimento representado por certificados para ouro, afectado ou não afectado, ou negociado em contas-ouro e incluindo, nomeadamente, os empréstimos e *swaps* de ouro que comportem um direito de propriedade ou de crédito sobre ouro para investimento, bem como as operações sobre ouro para investimento que envolvam contratos de futuros ou contratos *forward* que conduzam à transmissão do direito de propriedade ou de crédito sobre o ouro para investimento.

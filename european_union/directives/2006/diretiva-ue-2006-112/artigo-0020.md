@@ -1,0 +1,5 @@
+###### Artigo 20.º
+
+Entende-se por «aquisição intracomunitária de bens» a obtenção do poder de dispor, como proprietário, de um bem móvel corpóreo expedido ou transportado com destino ao adquirente, pelo vendedor, pelo adquirente ou por conta destes, para um Estado-Membro diferente do Estado de partida da expedição ou do transporte do bem.
+
+Quando os bens adquiridos por uma pessoa colectiva que não seja sujeito passivo são expedidos ou transportados a partir de um território terceiro ou de um país terceiro e importados, por essa pessoa colectiva que não é sujeito passivo, num Estado-Membro diferente do Estado de chegada da expedição ou do transporte, os bens são considerados expedidos ou transportados a partir do Estado-Membro de importação. Esse Estado-Membro concede ao importador designado ou reconhecido como devedor do imposto por força do disposto no artigo 201.º o reembolso do IVA pago pela importação, desde que o importador demonstre que a sua aquisição foi sujeita ao IVA no Estado-Membro de chegada da expedição ou do transporte dos bens.

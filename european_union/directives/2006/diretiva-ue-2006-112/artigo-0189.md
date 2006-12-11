@@ -1,0 +1,11 @@
+###### Artigo 189.º
+
+Para efeitos da aplicação dos artigos 187.º e 188.º, os Estados-Membros podem adoptar as seguintes medidas:
+
+a) Definir a noção de bens de investimento;
+
+b) Precisar qual o montante do IVA que deve ser tomado em consideração para a regularização;
+
+c) Adoptar as disposições necessárias para evitar que as regularizações impliquem qualquer vantagem injustificada;
+
+d) Autorizar simplificações de ordem administrativa.

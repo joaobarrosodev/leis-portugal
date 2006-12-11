@@ -1,0 +1,17 @@
+###### Artigo 151.º
+
+1. Os Estados–Membros isentam as seguintes operações:
+
+a) As entregas de bens e as prestações de serviços efectuadas no âmbito das relações diplomáticas e consulares;
+
+b) As entregas de bens e as prestações de serviços destinadas a organismos internacionais reconhecidos como tal pelas autoridades públicas do Estado-Membro de acolhimento, e bem assim aos membros desses organismos, nos limites e nas condições fixadas nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
+
+c) As entregas de bens e as prestações de serviços efectuadas nos Estados-Membros partes no Tratado do Atlântico Norte e destinadas às forças armadas dos outros Estados partes no referido Tratado, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afectas ao esforço comum de defesa;
+
+d) As entregas de bens e as prestações de serviços efectuadas com destino a outro Estado-Membro e destinadas às forças armadas de qualquer Estado parte no Tratado do Atlântico Norte, que não seja o próprio Estado–Membro destinatário, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afectas ao esforço comum de defesa;
+
+e) As entregas de bens e as prestações de serviços destinados às forças armadas do Reino Unido estacionadas na Ilha de Chipre, nos termos do Tratado de 16 de Agosto de 1960 que cria a República de Chipre, para uso dessas forças armadas ou do elemento civil que as acompanha ou para aprovisionamento das suas messes ou cantinas.
+
+As isenções previstas neste número são aplicáveis dentro dos limites fixados por cada Estado-Membro de acolhimento até à aprovação de regulamentação fiscal uniforme.
+
+2. No caso dos bens não enviados nem transportados para fora do Estado-Membro em que é efectuada a entrega desses bens, bem como no caso das prestações de serviços, o benefício da isenção pode ser concedido mediante um procedimento de reembolso do IVA.
