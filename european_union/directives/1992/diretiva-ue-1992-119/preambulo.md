@@ -1,16 +1,16 @@
-**Directiva 92/119/CEE do Conselho, de 17 de Dezembro de 1992, que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno** *Jornal Oficial nº L 062 de 15/03/1993 p. 0069 - 0085 Edição especial finlandesa: Capítulo 3 Fascículo 48 p. 0213 Edição especial sueca: Capítulo 3 Fascículo 48 p. 0213*
+de 17 de Dezembro de 1992
 
-DIRECTIVA 92/119/CEE DO CONSELHO de 17 de Dezembro de 1992 que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno
+que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9dd89a05-227e-4971-8f36-251232fa5195.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/9dd89a05-227e-4971-8f36-251232fa5195.0016.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/9dd89a05-227e-4971-8f36-251232fa5195.0016.03/DOC_1#E0003)),
 
 Considerando que os animais vivos figuram na lista constante do anexo II do Tratado; que a comercialização de animais vivos constitui uma fonte de rendimento considerável para a população agrícola;
 
@@ -30,7 +30,7 @@ Considerando que é indispensável um inquérito epidemiológico aprofundado par
 
 Considerando que, para garantir a eficácia do sistema de controlo, o diagnóstico das doenças deve ser harmonizado e posto em prática sob os auspícios de laboratórios responsáveis, cuja coordenação possa ser assegurada por um laboratório de referência designado pela Comunidade;
 
-Considerando que as disposições do artigo 3o da Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário (4), se aplicam sempre que se verifique um surto das doenças referidas no anexo I;
+Considerando que as disposições do artigo 3.º da Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^4^](http://publications.europa.eu/resource/cellar/9dd89a05-227e-4971-8f36-251232fa5195.0016.03/DOC_1#E0004)), se aplicam sempre que se verifique um surto das doenças referidas no anexo I;
 
 Considerando que as medidas comuns de luta contra estas doenças constituem a base da manutenção de um nível de saúde animal uniforme;
 

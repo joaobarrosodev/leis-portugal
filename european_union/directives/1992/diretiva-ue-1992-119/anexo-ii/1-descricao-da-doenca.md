@@ -1,0 +1,3 @@
+### 1. Descrição da doença
+
+Doença do suíno, clinicamente impossível de distinguir da febre aftosa. Provoca vesículas nos órgãos genitais, nos lábios, na língua e no espaço interdigital. A gravidade da doença é muito variável; pode infectar um efectivo de suínos sem se manifestar através de lesões clínicas. O vírus é capaz de sobreviver durante longos períodos fora do corpo, mesmo nas carnes frescas, é extremamente resistente aos desinfectantes normais e tem a propriedade de ser persistente; é estável numa zona de PH compreendida entre 2,5 e 12, o que torna necessária uma limpeza e uma desinfecção muito intensas.

@@ -1,0 +1,9 @@
+###### Artigo 9.º
+
+1. Quando o veterinário oficial verificar ou considerar, segundo informações confirmadas, que a doença pode ter sido introduzida a partir de outras explorações na exploração referida no artigo 4.º, ou a partir desta última noutras explorações, na sequência de movimentos de pessoas, de animais, de veículos ou por qualquer outra forma, essas outras explorações serão colocadas sob vigilância oficial, nos termos do artigo 4.º; essa vigilância não será levantada enquanto não for oficialmente refutada a suspeita da presença da doença na exploração.
+
+2. Quando o veterinário oficial verificar ou considerar, segundo informações confirmadas, que a doença pode ter sido introduzida a partir de outras explorações na exploração referida no artigo 5.º, ou a partir desta última noutras explorações, na sequência de movimentos de pessoas, de animais, de veículos ou por qualquer outra forma, essas outras explorações serão colocadas sob vigilância oficial, nos termos do artigo 4.º; essa vigilância não será levantada enquanto não for oficialmente refutada a suspeita da presença da doença na exploração.
+
+3. Quando uma exploração tiver estado sujeita às disposições do n.º 2, a autoridade competente manterá as disposições do artigo 4.º em vigor na exploração durante um período pelo menos igual ao período de incubação próprio de cada doença a contar da data provável da introdução da infecção, estabelecida no âmbito do inquérito epidemiológico efectuado nos termos do artigo 8.º
+
+4. Quando considerar que as condições o permitem, a autoridade competente pode limitar as medidas previstas nos n.^os^ 1 e 2 a uma parte da exploração e aos animais que aí se encontrem, desde que a exploração possa preencher as condições enunciadas no artigo 7.º, ou apenas aos animais das espécies sensíveis.
