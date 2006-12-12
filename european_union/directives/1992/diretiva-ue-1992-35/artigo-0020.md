@@ -1,4 +1,4 @@
-###### Artigo 20o.
+###### Artigo 20.º
 
 Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento às disposições da presente directiva, o mais tardar até 31 de Dezembro de 1992. Desse facto informarão imediatamente a Comissão.
 

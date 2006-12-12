@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-06-10 | Directiva 92/35/CEE do Conselho, de 29 de Abril de 1992 |
+| 2006-12-12 | REGULAMENTO (CE) N. o 806/2003 e mais 3 atos |

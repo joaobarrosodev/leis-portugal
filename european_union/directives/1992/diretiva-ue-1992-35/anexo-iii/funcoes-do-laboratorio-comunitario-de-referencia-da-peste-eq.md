@@ -1,6 +1,6 @@
-## ANEXO III
+### FUNÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA DA PESTE EQUINA
 
-FUNÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA DA PESTE EQUINA São as seguintes as funções do laboratório comunitário de referência:
+São as seguintes as funções do laboratório comunitário de referência:
 
 1. Coordenar, em consulta com a Comissão, os métodos de diagnóstico da peste equina nos Estados-membros, nomeadamente, mediante:
 
