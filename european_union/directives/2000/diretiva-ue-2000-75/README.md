@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-22 | Directiva 2000/75/CE do Conselho, de 20 de Novembro de 2000 |
+| 2006-12-12 | DECISÃO DA COMISSÃO de 5 de Dezembro de 2006 e mais 1 ato |

@@ -1,91 +1,53 @@
 ## ANEXO I
 
-A. LISTA DE LOS LABORATORIOS NACIONALES DE LA FIEBRE CATARRAL OVINA/LISTE OVER NATIONALE LABORATORIER FOR BLUETONGUE/LISTE DER FÜR DIE BLAUZUNGENKRANKHEIT ZUSTÄNDIGEN NATIONALEN LABORATORIEN/ΚΑΤΑΛΟΓΟΣ ΕΘΝΙΚΩΝ ΕΡΓΑΣΤΗΡΙΩΝ ΓΙΑ ΤΟΝ ΚΑΤΑΡΡΟΪΚΟ ΠΥΡΕΤΟ ΤΟΥ ΠΡΟΒΑΤΟΥ/LIST OF THE NATIONAL BLUETONGUE LABORATORIES/LISTE DES LABORATOIRES NATIONAUX POUR LA FIÈVRE CATARRHALE DU MOUTON/ELENCO DEI LABORATORI NAZIONALI PER LA FEBBRE CATARRALE DEGLI OVINI/LIJST VAN DE NATIONALE LABORATORIA VOOR BLUETONGUE/LISTA DOS LABORATÓRIOS NACIONAIS EM RELAÇÃO À FEBRE CATARRAL OVINA/LUETTELO KANSALLISISTA LAMPAAN BLUETONGUE-TAUTIA VARTEN NIMETYISTÄ LABORATORIOISTA/FÖRTECKNING ÖVER NATIONELLA LABORATORIER FÖR BLUETONGUE
+A. LISTA DE LABORATÓRIOS NACIONAIS PARA A FEBRE CATARRAL OVINA
 
-Bélgica:
+AT AGES: Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH — Institut für veterinärmedizinische Untersuchungen Mödling (Austrian Agency for Health and Consumer Protection-Institute for veterinary investigations Mödling)Robert Koch-Gasse 17A-2340 MödlingTel.: +43 (0) 505 55-38112Fax: +43 (0) 505 55-38108E-mail: vetmed.moedling@ages.a t
 
-Centrum voor Onderzoek in Diergeneeskunde en Agrochemie (CODA)//Centre d'études et de recherches vétérinaires et agrochimiques (CERVA) Groeselenbergstraat 99//Rue Groeselenberg 99 B - 1180 Brussel//Bruxelles Tel. (32-2) 375 44 55 Fax (32-2) 375 09 79 E-mail: piker@var.fgov.be
+BE CODA — CERVA — VARVeterinary and Agrochemical Research CentreGroeselenberg 99B-1180 Brussels
 
-Dinamarca:
+CY State Veterinary LaboratoryVeterinary Services1417 AthalassaNicosia
 
-Statens Veterinære Institut for Virusforskning Lindholm DK - 4771 Kalvehave Tlf. (45) 55 86 02 00 Fax (45) 55 86 03 00 E-post: sviv@vetvirus.dk
+CZ —
 
-Alemanha:
+DE Friedrich-Loeffler-InstitutBundesforschungsinstitut für TiergesundheitBoddenblick 5a17493 Greifswald-Insel RiemsTel.: +49 383 51-7-0Fax: +49 383 51-7-151
 
-Bundesforschungsanstalt für Viruskrankheiten der Tiere Anstaltsteil Tübingen Postfach 11 49 D - 72001 Tübingen Tel. (49) 70 71 96 72 55 Fax (49) 70 71 96 73 03
+DK Danish Institute for Food and Veterinary Research,Dpt. of Virology,Lindholm,DK-4771 Kalvehave
 
-Grécia:
+EE —
 
-Ministry of Agriculture
+ES Centro de Investigación en Sanidad Animal INIA-CISACarretera de Algete-El Casar, km 8,Valdeolmos E-28130 (Madrid)Tel.: +34 916 202 216/202 300Fax: +34 916 202 247E-mail: arias@inia.es
 
-Centre of Athens Veterinary Institutions
+FI Danish Institute for Food and Veterinary Research,Dpt. of Virology,Lindholm,DK-4771 Kalvehave
 
-Virus Department Neapoleos Str. 25 GR - 15310 Ag. Paraskevi Athens Tel. (30-1) 601 14 99/601 09 03 Fax (30-1) 639 94 77
+FR Centre de coopération internationale en recherche agronomique pour le développementCIRAD-EMVTCampus international de BaillarguetBP 503534032 Montpellier Cedex 1
 
-Espanha:
+GB Institute for Animal HealthPirbright LaboratoryAsh RoadPirbright, WokingSurrey GU12 6DGE-mail: pirbright.reception@bbsrc.ac.uk
 
-Centro de Investigación en Sanidad Animal INIA-CISA D. José Manuel Sánchez Vizcaíno Carretera de Algete-El Casar, km 8, Valdeolmos E - 20180 Madrid Tel. (34) 916 20 22 16 Fax (34) 916 20 22 47 E-mail: vizcaino@inia.es
+GR Centre of Athens Veterinary Institutes25 Neapoleos Street,GR-153 10 Agia Paraskevi AttikiTel.: +30.2106010903
 
-França:
+HU Országos Állategészségügyi Intézet(Central Veterinary Institute)H-1581 Budapest146., Pf. 2.Tel.: +36-1-460-6300, +36-1-460-6317Fax: +36-1-222-6070
 
-CIRAD-EMVT Campus international de Baillarguet BP 5035 F - 34032 Montpellier Cedex 1 Tel. (33-4) 67 59 37 24 Fax (33-4) 67 59 37 98 E-mail: bastron@cirad.fr
+IE Virology DivisionCentral Veterinary Research LaboratoryDepartment of Agriculture and Food LaboratoriesBackweston CampusStacumny LaneCelbridge
 
-Irlanda:
+IT Centro Nazionale di Referenza per lo studio e l’accertamento delle malattie esotiche degli animali c/o Istituto Zooprofilattico Sperimentale dell’Abruzzo e MoliseVia Campo BoarioI-64100 Teramo
 
-Central Veterinary Research Laboratory Abbotstown
+LT National Veterinary Laboratory(Nacionalinė veterinarijos laboratorija)J. Kairiūkščio 10LT-08409 Vilnius, Lietuva
 
-Castleknock
+LU CODA — CERVA — VARVeterinary and Agrochemical Research CentreGroeselenberg 99B-1180 Brussels
 
-Dublin 15 Ireland Tel. (353-1) 607 26 79 Fax (353-1) 822 03 63 E-mail: reillypj@indigo.ie
+LV —
 
-Itália:
+MT Istituto Zooprofilatico dell'Abruzzo e MoliseVia Campo BoarioIT-64100 Teramo
 
-CESME presso IZS Via Campo Boario I - 64100 Teramo Tel. (39) 0861 33 22 16 Fax (39) 0861 33 22 51 E-mail: Cesme@IZS.it
+NL Centraal Instituut voor DierziekteControleCIDC-LelystadHoofdvestiging: Houtribweg 39Nevenvestiging: Edelhertweg 15Postbus 20048203 AA Lelystad
 
-Luxemburgo:
+PL Laboratory Departement of VirologyPaństwowy Instytut Weterynaryjny – Państwowy Instytut BadawczyAl. Partyzantów 57, 24-100 PuławyTel.: +48.81.886 30 51Fax: +48.81.886 25 95E-mail: sekretariat@piwet.pulawy.pl
 
-Centre d'études et de recherches vétérinaires et agrochimiques (CERVA) Rue Groeselenberg 99 B - 1180 Bruxelles Tel. (32-2) 375 44 55 Fax (32-2) 375 09 79 E-mail: piker@var.fgov.be
+PT Laboratório Nacional de Investigação Veterinária (LNIV)Estrada de Benfica, 701P-1549-011 Lisboa
 
-Países Baixos:
+SE Statens Veterinärmedicinska AnstaltDepartment of VirologySE-751 89 UppsalaTel (46-18) 674000Fax (46-18) 674467
 
-ID-DLO Edelhertweg 15 8219 PH Lelystad Nederland Tel. (0031-0320) 23 82 38 Fax (0031-0320) 23 80 50 E-mail: postkamer@id.dlo.nl
+SI Univerza v LjubljaniVeterinarska fakultetaNacionalni veterinarski inštitutGerbičeva 60,SI-1000 Ljubljana
 
-Áustria:
-
-Bundesanstalt für Virusseuchenbekämpfung bei Haustieren Robert Kochgasse 17 A - 2340 Mödling Tel. (43-2) 236 466 40-0 Fax (43-2) 236 466 40-941 E-mail: BATSB VetMoedling@compuserve.com
-
-Portugal:
-
-Laboratório Nacional de Investigação Veterinária Estrada de Benfica, 701 P - 1549-011 Lisboa Tel. (351) 21 711 52 00 Fax (351) 21 711 53 836 E-mail: dir.Inlv@mail.telepac.pt
-
-Finlândia:
-
-Danish Institute for Virus Research Lindholm DK - 4771 Kalvehave Tlf. (45) 55 86 02 00 Fax (45) 55 86 03 00 E-mail: sviv@vetvirus.dk
-
-Suécia:
-
-Statens veterinärmedicinska anstalt, SVA S - 751 89 Uppsala Tfn (00-46) 18 67 40 00 Fax (00-46) 18 30 91 62 E-post: sva@sva.se
-
-Reino Unido:
-
-Institute for Animal Health Pirbright Laboratory Ash Road
-
-Pirbright
-
-Woking
-
-Surrey GU24 ONF United Kingdom Tel. (44-1483) 23 24 41 Fax (44-1483) 23 24 48 E-mail: philip-mellor@bbsrc.ac.uk
-
-B. FUNÇÕES DOS LABORATÓRIOS NACIONAIS DA FEBRE CATARRAL OVINA
-
-Os laboratórios nacionais da febre catarral ovina serão responsáveis pela coordenação das normas e dos métodos de diagnóstico estabelecidos por cada laboratório de diagnóstico do Estado-Membro, pela utilização de reagentes e pelo teste de vacinas. Para esse efeito, os laboratórios nacionais:
-
-a) Poderão fornecer reagentes de diagnóstico aos laboratórios de diagnóstico que o solicitarem;
-
-b) Controlarão a qualidade de todos os reagentes de diagnóstico utilizados nesse Estado-Membro;
-
-c) Organizarão periodicamente testes comparativos;
-
-d) Conservarão isolados do vírus da febre catarral ovina a partir de casos confirmados nesse Estado-Membro;
-
-e) Assegurarão a confirmação dos resultados positivos obtidos nos laboratórios de diagnóstico regionais.
+SK Štátny veterinárny ústav,Pod dráhami 918,960 86 Zvolen

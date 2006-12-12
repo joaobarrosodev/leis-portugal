@@ -22,7 +22,7 @@
 
 [Artigo 10.º](artigo-0010.md)
 
-[Artigo 11.º — As medidas tomadas em virtude dos artigos 6.o, 8.o, 9.o e 10.o serão alteradas ou revogadas nos termos do n.o 2 do artigo 20.o](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
 
 [Artigo 12.º](artigo-0012.md)
 
@@ -50,6 +50,26 @@
 
 [ANEXO I](anexo-i/anexo.md)
 
-[ANEXO II](anexo-ii/anexo.md)
+[B. FUNÇÕES DOS LABORATÓRIOS NACIONAIS DA FEBRE CATARRAL OVINA](anexo-i/b-funcoes-dos-laboratorios-nacionais-da-febre-catarral-ovina.md)
 
-[ANEXO III — CRITÉRIOS MÍNIMOS PARA A ELABORAÇÃO DOS PLANOS DE INTERVENÇÃO](anexo-iii/anexo.md)
+## ANEXO II
+
+[A. LABORATORIO COMUNITARIO DE REFERENCIA DE LA FIEBRE CATARRAL OVINAEF-REFERENCELABORATORIUM FOR BLUETONGUEGEMEINSCHAFTLICHES REFERENZLABORATORIUM FÜR DIE BLAUZUNGENKRANKHEITΚΟΙΝΟΤΙΚΟ ΕΡΓΑΣΤΗΡΙΟ ΑΝΑΦΟΡΑΣ ΓΙΑ ΤΟΝ ΚΑΤΑΡΡΟΪΚΟ ΠΥΡΕΤΟ ΤΟΥ ΠΡΟΒΑΤΟΥCOMMUNITY REFERENCE LABORATORY FOR BLUETONGUELABORATOIRE COMMUNAUTAIRE DE RÉFÉRENCE POUR LA FIÈVRE CATARRHALE DU MOUTONLABORATORIO COMUNITARIO DI RIFERIMENTO PER LA FEBBRE CATARRALE DEGLI OVINICOMMUNAUTAIR REFERENTIELABORATORIUM VOOR BLUETONGUELABORATÓRIO COMUNITÁRIO DE REFERÊNCIA EM RELAÇÃO À FEBRE CATARRAL OVINALAMPAAN BLUETONGUE-TAUTIA VARTEN NIMETTY YHTEISÖN VERTAILULABORATORIOGEMENSKAPENS REFERENSLABORATORIUM FÖR BLUETONGUE](anexo-ii/a-laboratorio-comunitario-de-referencia-de-la-fiebre-catarra.md)
+
+[B. FUNÇÕES DO LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA DA FEBRE CATARRAL OVINA](anexo-ii/b-funcoes-do-laboratorio-comunitario-de-referencia-da-febre.md)
+
+## ANEXO III
+
+[CRITÉRIOS MÍNIMOS PARA A ELABORAÇÃO DOS PLANOS DE INTERVENÇÃO](anexo-iii/criterios-minimos-para-a-elaboracao-dos-planos-de-intervenca.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/9b2b587e-f209-4436-8637-9b224ff00e72.0016.03/DOC_1#src.E0001)) JO L 62 de 15.3.1993, p. 69. Directiva alterada pelo Acto de Adesão de 1994.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/9b2b587e-f209-4436-8637-9b224ff00e72.0016.03/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 19. Directiva alterada pelo Acto de Adesão de 1994.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/9b2b587e-f209-4436-8637-9b224ff00e72.0016.03/DOC_1#src.E0003)) JO L 224 de 18.8.1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1258/1999 (JO L 160 de 26.6.1999, p. 103).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/9b2b587e-f209-4436-8637-9b224ff00e72.0016.03/DOC_1#src.E0004)) JO L 363 de 27.12.1990, p. 51. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/9b2b587e-f209-4436-8637-9b224ff00e72.0016.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 2.
