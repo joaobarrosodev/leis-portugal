@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-12-30 | Directiva 95/70/CE do Conselho, de 22 de Dezembro de 1995 |
+| 2006-12-12 | M1 e mais 5 atos |
