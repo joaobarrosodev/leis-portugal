@@ -2,7 +2,7 @@
 
 1. Se, numa exploração, existirem um ou vários suínos suspeitos de estarem infectados com o vírus da peste suína africana, os Estados-Membros devem assegurar que a autoridade competente desencadeie imediatamente os meios de investigação oficiais para confirmar ou excluir a presença desta doença, em conformidade com os procedimentos estabelecidos no manual de diagnóstico.
 
-Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.o e 5.o da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais(8).
+Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.º e 5.º da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais ([^8^](http://publications.europa.eu/resource/cellar/346802c9-a514-444b-ae7b-2282f8f12a53.0016.03/DOC_1#E0008)).
 
 2. Se considerar que, numa exploração, não pode ser excluída a existência de peste suína africana, a autoridade competente deve colocar essa exploração de imediato sob vigilância oficial e requerer, nomeadamente, que:
 
@@ -22,12 +22,12 @@ g) A entrada ou saída de veículos na exploração esteja sujeita a autorizaç�
 
 h) Sejam utilizados meios adequados de desinfecção nas entradas e saídas dos edifícios de alojamento de suínos e da própria exploração; qualquer pessoa que entre ou saia das explorações suinícolas deve observar as medidas de higiene adequadas necessárias para limitar o risco de propagação do vírus da peste suína africana. Além disso, todos os meios de transporte devem ser cuidadosamente desinfectados antes de saírem da exploração;
 
-i) Seja efectuado um inquérito epidemiológico, em conformidade com o disposto no artigo 8.o
+i) Seja efectuado um inquérito epidemiológico, em conformidade com o disposto no artigo 8.º
 
 3. Se a situação epidemiológica o exigir, a autoridade competente pode:
 
-a) Aplicar o disposto no n.o 1 do artigo 5.o na exploração referida no n.o 2 do presente artigo; no entanto, se considerar que as condições o permitem, a autoridade competente pode limitar a aplicação destas medidas aos suínos suspeitos de estarem infectados ou contaminados pelo vírus da peste suína africana e à parte da exploração em que eram mantidos, desde que tais suínos tenham sido alojados, mantidos e alimentados totalmente separados dos restantes suínos da exploração. Em todo o caso, aquando da occisão, será retirado destes suínos um número de amostras suficiente para confirmar ou excluir a presença do vírus da peste suína africana, em conformidade com o disposto no manual de diagnóstico;
+a) Aplicar o disposto no n.º 1 do artigo 5.º na exploração referida no n.º 2 do presente artigo; no entanto, se considerar que as condições o permitem, a autoridade competente pode limitar a aplicação destas medidas aos suínos suspeitos de estarem infectados ou contaminados pelo vírus da peste suína africana e à parte da exploração em que eram mantidos, desde que tais suínos tenham sido alojados, mantidos e alimentados totalmente separados dos restantes suínos da exploração. Em todo o caso, aquando da occisão, será retirado destes suínos um número de amostras suficiente para confirmar ou excluir a presença do vírus da peste suína africana, em conformidade com o disposto no manual de diagnóstico;
 
-b) Criar uma zona temporária de controlo em torno da exploração referida no n.o 2; as medidas referidas nos n.os 1 ou 2 serão total ou parcialmente aplicadas nas explorações suinícolas situadas nessa zona.
+b) Criar uma zona temporária de controlo em torno da exploração referida no n.º 2; as medidas referidas nos n.^os^ 1 ou 2 serão total ou parcialmente aplicadas nas explorações suinícolas situadas nessa zona.
 
-4. Uma vez adoptadas, as medidas referidas no n.o 2 só podem ser levantadas quando a existência de peste suína africana tiver sido oficialmente excluída.
+4. Uma vez adoptadas, as medidas referidas no n.º 2 só podem ser levantadas quando a existência de peste suína africana tiver sido oficialmente excluída.

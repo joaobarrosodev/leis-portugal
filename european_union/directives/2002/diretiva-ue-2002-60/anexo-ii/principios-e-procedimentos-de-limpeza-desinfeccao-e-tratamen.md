@@ -1,4 +1,4 @@
-## ANEXO II — Princípios e procedimentos de limpeza, desinfecção e tratamento por meio de insecticidas
+### Princípios e procedimentos de limpeza, desinfecção e tratamento por meio de insecticidas
 
 1. Princípios de carácter geral e procedimentos:
 
@@ -14,13 +14,13 @@ e) As condições de utilização dos agentes desengordurantes, dos desinfectant
 
 f) Independentemente do desinfectante utilizado, devem ser aplicadas as seguintes regras gerais:
 
-- aspergir completamente o material de cama e as matérias fecais com o desinfectante,
+— aspergir completamente o material de cama e as matérias fecais com o desinfectante,
 
-- lavar e limpar, esfregando cuidadosamente com escova e material abrasivo o solo, o pavimento, as rampas e as paredes, se possível após remoção ou desmontagem do equipamento ou das instalações que comprometam as operações de limpeza e desinfecção,
+— lavar e limpar, esfregando cuidadosamente com escova e material abrasivo o solo, o pavimento, as rampas e as paredes, se possível após remoção ou desmontagem do equipamento ou das instalações que comprometam as operações de limpeza e desinfecção,
 
-- aplicar seguidamente outra vez o desinfectante durante o tempo mínimo de contacto indicado nas recomendações do fabricante,
+— aplicar seguidamente outra vez o desinfectante durante o tempo mínimo de contacto indicado nas recomendações do fabricante,
 
-- a água utilizada nas operações de limpeza deve ser eliminada de maneira a evitar quaisquer riscos de propagação do vírus, em conformidade com as instruções do veterinário oficial;
+— a água utilizada nas operações de limpeza deve ser eliminada de maneira a evitar quaisquer riscos de propagação do vírus, em conformidade com as instruções do veterinário oficial;
 
 g) Se a limpeza for feita através de produtos líquidos aplicados sob pressão, há que evitar a recontaminação dos locais já limpos;
 
@@ -34,27 +34,27 @@ j) As operações de limpeza, desinfecção e desinsectização requeridas no â
 
 a) Limpeza e desinfecção preliminares:
 
-- durante a occisão dos animais, devem ser tomadas todas as medidas necessárias para evitar, ou minimizar, a propagação do vírus da peste suína africana. Estas devem incluir, designadamente, a instalação de equipamento temporário de desinfecção, o fornecimento de vestuário de protecção e chuveiros, a descontaminação do equipamento, instrumentos e instalações utilizados e a interrupção da ventilação,
+— durante a occisão dos animais, devem ser tomadas todas as medidas necessárias para evitar, ou minimizar, a propagação do vírus da peste suína africana. Estas devem incluir, designadamente, a instalação de equipamento temporário de desinfecção, o fornecimento de vestuário de protecção e chuveiros, a descontaminação do equipamento, instrumentos e instalações utilizados e a interrupção da ventilação,
 
-- as carcaças dos animais abatidos devem ser aspergidas com desinfectante,
+— as carcaças dos animais abatidos devem ser aspergidas com desinfectante,
 
-- se as carcaças deverem ser retiradas da exploração com vista à sua transformação, devem ser utilizados contentores cobertos e estanques,
+— se as carcaças deverem ser retiradas da exploração com vista à sua transformação, devem ser utilizados contentores cobertos e estanques,
 
-- logo após a retirada das carcaças dos suínos com vista à sua transformação, as partes da exploração em que estes animais estavam alojados, assim como quaisquer outras partes dos outros edifícios, áreas ao ar livre, etc., contaminadas durante a occisão ou o exame post mortem, devem ser aspergidas com desinfectantes aprovados em conformidade com o disposto no artigo 12.o,
+— logo após a retirada das carcaças dos suínos com vista à sua transformação, as partes da exploração em que estes animais estavam alojados, assim como quaisquer outras partes dos outros edifícios, áreas ao ar livre, etc., contaminadas durante a occisão ou o exame *post mortem*, devem ser aspergidas com desinfectantes aprovados em conformidade com o disposto no artigo 12.º,
 
-- quaisquer tecidos ou sangue derramados durante o abate ou o exame post mortem e os contaminantes grosseiros dos edifícios, áreas ao ar livre, utensílios, etc., devem ser cuidadosamente recolhidos e transformados juntamente com as carcaças,
+— quaisquer tecidos ou sangue derramados durante o abate ou o exame *post mortem* e os contaminantes grosseiros dos edifícios, áreas ao ar livre, utensílios, etc., devem ser cuidadosamente recolhidos e transformados juntamente com as carcaças,
 
-- o desinfectante utilizado deve permanecer na superfície durante pelo menos 24 horas;
+— o desinfectante utilizado deve permanecer na superfície durante pelo menos 24 horas;
 
 b) Limpeza e desinfecção finais:
 
-- o estrume e o material de cama devem ser removidos e tratados tal como descrito na alínea a) do n.o 3,
+— o estrume e o material de cama devem ser removidos e tratados tal como descrito na alínea a) do n.º 3,
 
-- a gordura e a sujidade devem ser removidas de todas as superfícies através da aplicação de um agente desengordurante e as superfícies devem ser lavadas com água,
+— a gordura e a sujidade devem ser removidas de todas as superfícies através da aplicação de um agente desengordurante e as superfícies devem ser lavadas com água,
 
-- após a lavagem com água fria, deve proceder-se a uma nova aspersão com desinfectante,
+— após a lavagem com água fria, deve proceder-se a uma nova aspersão com desinfectante,
 
-- após sete dias, as instalações devem ser tratadas com um agente desengordurante, lavadas com água fria, aspergidas com desinfectante e lavadas de novo com água.
+— após sete dias, as instalações devem ser tratadas com um agente desengordurante, lavadas com água fria, aspergidas com desinfectante e lavadas de novo com água.
 
 3. Desinfecção do material de cama, do estrume e do chorume contaminados:
 
