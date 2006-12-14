@@ -2,9 +2,9 @@
 
 1. Um Estado-Membro é declarado indemne de uma ou mais doenças não exóticas incluídas na lista da parte II do anexo IV pelo procedimento a que se refere o n.º 2 do artigo 62.º, se for cumprido o n.º 2 do presente artigo e se:
 
-a) Nenhuma das espécies sensíveis à doença ou doenças em causa estiver presente no seu território; ou
+a) Nenhuma das espécies sensíveis à doença ou doenças em causa estiver presente no seu território;
 
-b) Se souber que o agente patogénico não consegue sobreviver no Estado-Membro nem nas suas fontes de água; ou
+b) Se souber que o agente patogénico não consegue sobreviver no Estado-Membro nem nas suas fontes de água;
 
 c) O Estado-Membro reunir as condições fixadas na parte I do anexo V.
 

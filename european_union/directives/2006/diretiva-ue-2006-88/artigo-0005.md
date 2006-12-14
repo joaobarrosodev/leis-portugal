@@ -4,7 +4,7 @@
 
 a) Cumprir os requisitos pertinentes dos artigos 8.º, 9.º e 10.º;
 
-b) Tiver instituído um sistema que lhe permita demonstrar à autoridade competente que estão a ser cumpridos esses requisitos; e
+b) Tiver instituído um sistema que lhe permita demonstrar à autoridade competente que estão a ser cumpridos esses requisitos;
 
 c) Permanecer sob a fiscalização da autoridade competente, que cumpre os deveres previstos no n.º 1 do artigo 54.º
 

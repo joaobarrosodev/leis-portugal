@@ -2,9 +2,9 @@
 
 1. Um Estado-Membro pode declarar uma zona ou um compartimento no seu território indemne de uma ou mais doenças não exóticas incluídas na lista da parte II do anexo IV, se:
 
-a) Nenhuma das espécies sensíveis à doença ou doenças em causa estiver presente na zona ou no compartimento nem, se for caso disso, nas suas fontes de água; ou
+a) Nenhuma das espécies sensíveis à doença ou doenças em causa estiver presente na zona ou no compartimento nem, se for caso disso, nas suas fontes de água;
 
-b) Se souber que o agente patogénico não consegue sobreviver na zona ou no compartimento nem, se for caso disso, nas suas fontes de água; ou
+b) Se souber que o agente patogénico não consegue sobreviver na zona ou no compartimento nem, se for caso disso, nas suas fontes de água;
 
 c) A zona ou o compartimento cumprir as condições fixadas na parte II do anexo V.
 

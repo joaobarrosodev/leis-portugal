@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que:
 
-a) Sejam adoptadas as medidas de prevenção de doenças necessárias durante o transporte de animais de aquicultura, de modo a não alterar o estatuto sanitário dos animais durante o transporte e a reduzir o risco de propagação das doenças; e
+a) Sejam adoptadas as medidas de prevenção de doenças necessárias durante o transporte de animais de aquicultura, de modo a não alterar o estatuto sanitário dos animais durante o transporte e a reduzir o risco de propagação das doenças;
 
 b) Os animais de aquicultura sejam transportados em condições que não alterem o seu estatuto sanitário nem comprometam o estatuto sanitário do local de destino e, se for caso disso, dos locais de trânsito.
 
@@ -12,6 +12,6 @@ O presente número é igualmente aplicável às doenças e às espécies sensív
 
 a) Dos animais de aquicultura transportados;
 
-b) De quaisquer animais aquáticos no local de troca de água; e
+b) De quaisquer animais aquáticos no local de troca de água;
 
 c) Dos animais aquáticos no local de destino.

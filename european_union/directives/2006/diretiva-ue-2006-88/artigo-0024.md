@@ -4,7 +4,7 @@
 
 2. O certificado zoossanitário certifica que a remessa satisfaz:
 
-a) Os requisitos fixados relativamente a essas mercadorias nos termos da presente directiva; e
+a) Os requisitos fixados relativamente a essas mercadorias nos termos da presente directiva;
 
 b) Quaisquer condições de importação especiais estabelecidas nos termos da alínea a) do artigo 25.º
 

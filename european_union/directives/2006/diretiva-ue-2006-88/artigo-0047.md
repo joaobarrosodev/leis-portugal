@@ -6,7 +6,7 @@
 
 a) Atribuir à autoridade competente a autoridade e os meios para recorrer à totalidade das instalações, do equipamento, dos recursos humanos e a outros materiais adequados, necessários à erradicação rápida e eficiente de um surto;
 
-b) Assegurar a coordenação e a compatibilidade com os Estados-Membros limítrofes, e incentivar a cooperação com os países terceiros limítrofes; e
+b) Assegurar a coordenação e a compatibilidade com os Estados-Membros limítrofes, e incentivar a cooperação com os países terceiros limítrofes;
 
 c) Se necessário, dar uma indicação exacta dos requisitos em matéria de vacinas e das condições de vacinação considerados necessários em caso de vacinação de emergência.
 

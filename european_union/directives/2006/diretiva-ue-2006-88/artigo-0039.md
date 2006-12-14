@@ -8,9 +8,9 @@ a) Declarar infectada a exploração ou a zona de exploração de moluscos;
 
 b) Estabelecer uma zona de confinamento adequada à doença em questão, incluindo uma zona de protecção e uma zona de vigilância envolventes à exploração ou à zona de exploração de moluscos declarada infectada;
 
-c) Limitar as deslocações dos animais de aquicultura para fora da zona de confinamento, de modo a que esses animais apenas possam ser: i) Introduzidos em explorações ou zonas de exploração de moluscos nos termos do n.º 2 do artigo 12.º; ou ii) Colhidos e abatidos para consumo humano nos termos do n.º 1 do artigo 33.º;
+c) Limitar as deslocações dos animais de aquicultura para fora da zona de confinamento, de modo a que esses animais apenas possam ser:
 
-i) Introduzidos em explorações ou zonas de exploração de moluscos nos termos do n.º 2 do artigo 12.º; ou
+i) Introduzidos em explorações ou zonas de exploração de moluscos nos termos do n.º 2 do artigo 12.º;
 
 ii) Colhidos e abatidos para consumo humano nos termos do n.º 1 do artigo 33.º;
 

@@ -10,7 +10,7 @@ c) Animais aquáticos capturados para fins de produção de farinha de peixe, al
 
 2. O capítulo II, as secções 1 a 4 do capítulo III e o capítulo VII não são aplicáveis sempre que os animais aquáticos ornamentais sejam mantidos em estabelecimentos de venda de animais de companhia, centros de jardinagem, tanques de jardim, aquários comerciais, ou na posse de grossistas:
 
-a) Sem qualquer contacto directo com as águas naturais da Comunidade; ou
+a) Sem qualquer contacto directo com as águas naturais da Comunidade;
 
 b) Que estejam equipados com um sistema de tratamento de efluentes que reduza para um nível aceitável o risco de transmissão de doenças às águas naturais.
 

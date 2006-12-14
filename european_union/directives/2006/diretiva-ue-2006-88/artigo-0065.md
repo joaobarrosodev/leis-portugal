@@ -1,6 +1,6 @@
 ###### Artigo 65.º — Transposição
 
-1. Os Estados-Membros devem aprovar e publicar, até 1 de Maio de 2008, as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva antes de 14 de Dezembro de 2008 e informar imediatamente a Comissão desse facto.
+1. Os Estados-Membros devem aprovar e publicar, até 1 de Maio de 2008, as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva e informar imediatamente a Comissão desse facto.
 
 Os Estados-Membros devem aplicar essas disposições a partir de 1 de Agosto de 2008.
 

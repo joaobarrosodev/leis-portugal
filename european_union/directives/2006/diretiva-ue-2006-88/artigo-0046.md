@@ -2,7 +2,7 @@
 
 1. Os programas continuam a ser aplicados até:
 
-a) Terem sido cumpridos os requisitos fixados no anexo V e o Estado-Membro, a zona ou o compartimento ser declarado indemne da doença; ou
+a) Terem sido cumpridos os requisitos fixados no anexo V e o Estado-Membro, a zona ou o compartimento ser declarado indemne da doença;
 
 b) O programa ser retirado, nomeadamente quando deixar de cumprir o seu objectivo, pela autoridade competente do Estado-Membro em causa ou pela Comissão.
 

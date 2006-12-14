@@ -2,7 +2,7 @@
 
 1. No caso de confirmação de uma doença não exótica incluída na lista da parte II do anexo IV num Estado-Membro, numa zona ou num compartimento declarados indemnes dessa doença, o Estado-Membro em causa:
 
-a) Aplica as medidas previstas na secção 3, a fim de recuperar o referido estatuto de indemnidade; ou
+a) Aplica as medidas previstas na secção 3, a fim de recuperar o referido estatuto de indemnidade;
 
 b) Elabora um programa de erradicação nos termos do n.º 2 do artigo 44.º
 

@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que a investigação epizoótica iniciada nos termos da subalínea iii) da alínea b) do artigo 28.º seja levada a cabo caso a análise prevista na alínea a) do artigo 28.º revele a presença de:
 
-a) Uma doença exótica incluída na lista da parte II do anexo IV, em qualquer um dos Estados-Membros; ou
+a) Uma doença exótica incluída na lista da parte II do anexo IV, em qualquer um dos Estados-Membros;
 
 b) Uma doença não exótica incluída na lista da parte II do anexo IV, em Estados-Membros, zonas ou compartimentos com um estatuto sanitário da categoria I ou da categoria III, como referidas na parte A do anexo III, para a doença em questão.
 

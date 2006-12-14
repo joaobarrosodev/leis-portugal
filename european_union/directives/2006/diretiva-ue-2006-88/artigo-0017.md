@@ -2,7 +2,7 @@
 
 1. Quando os dados científicos ou a experiência prática comprovarem que outras espécies para além das referidas na parte II do anexo IV podem ser responsáveis pela transmissão de uma doença específica por agirem como espécies vectoras, os Estados-Membros asseguram que, sempre que sejam introduzidas para fins de criação em exploração ou de repovoamento num Estado-Membro, numa zona ou num compartimento declarados indemnes dessa doença específica nos termos dos artigos 49.º ou 50.º, essas espécies vectoras sejam:
 
-a) Originárias de outro Estado-Membro, outra zona ou outro compartimento declarados indemnes dessa doença específica; ou
+a) Originárias de outro Estado-Membro, outra zona ou outro compartimento declarados indemnes dessa doença específica;
 
 b) Mantidas em instalações de quarentena, em água indemne do agente patogénico em questão, durante um período de tempo adequado, sempre que, à luz dos dados científicos ou da experiência prática, tal se comprove suficiente para reduzir o risco de transmissão da doença específica para um nível aceitável para impedir a transmissão dessa doença.
 

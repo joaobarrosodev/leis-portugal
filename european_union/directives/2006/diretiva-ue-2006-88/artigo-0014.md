@@ -2,9 +2,9 @@
 
 1. Os Estados-Membros asseguram que a colocação de animais de aquicultura no mercado seja sujeita a certificação zoossanitária sempre que os animais sejam introduzidos num Estado-Membro, numa zona ou num compartimento declarado indemne nos termos dos artigos 49.º ou 50.º ou sujeita a um programa de vigilância ou de erradicação nos termos do n.º 1 ou do n.º 2 do artigo 44.º, para fins de:
 
-a) Criação em exploração e repovoamento; e
+a) Criação em exploração e repovoamento;
 
-b) Transformação subsequente antes do consumo humano, a menos que: i) No que diz respeito aos peixes, sejam abatidos e eviscerados antes da expedição; ii) No que diz respeito aos moluscos e crustáceos, sejam expedidos como produtos não transformados ou transformados.
+b) Transformação subsequente antes do consumo humano, a menos que:
 
 i) No que diz respeito aos peixes, sejam abatidos e eviscerados antes da expedição;
 
@@ -16,7 +16,7 @@ O presente número é igualmente aplicável às doenças e às espécies que lhe
 
 3. Ficam sujeitas a notificação no âmbito do sistema informatizado previsto no n.º 1 do artigo 20.º da Directiva 90/425/CEE as seguintes deslocações:
 
-a) Deslocações de animais de aquicultura entre Estados-Membros onde seja exigida certificação zoossanitária nos termos do n.º 1 ou do n.º 2 do presente artigo; e
+a) Deslocações de animais de aquicultura entre Estados-Membros onde seja exigida certificação zoossanitária nos termos do n.º 1 ou do n.º 2 do presente artigo;
 
 b) Todas as outras deslocações de animais de aquicultura vivos para fins de criação em exploração ou repovoamento entre Estados-Membros onde não seja exigida certificação zoossanitária nos termos da presente directiva.
 

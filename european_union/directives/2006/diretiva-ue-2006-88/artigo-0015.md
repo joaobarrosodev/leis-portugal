@@ -2,7 +2,7 @@
 
 1. Sem prejuízo do disposto no capítulo V, os Estados-Membros asseguram que os animais de aquicultura colocados no mercado para fins de criação em exploração:
 
-a) Estejam clinicamente saudáveis; e
+a) Estejam clinicamente saudáveis;
 
 b) Não sejam provenientes de uma exploração ou de uma zona de exploração de moluscos em que exista um aumento da mortalidade não resolvido.
 
@@ -14,7 +14,7 @@ O presente número é aplicável igualmente às doenças e às espécies que lhe
 
 4. Os animais de aquicultura só podem ser postos em liberdade para fins de repovoamento ou em pesqueiros de largada e captura se:
 
-a) Cumprirem os requisitos previstos no n.º 1; e
+a) Cumprirem os requisitos previstos no n.º 1;
 
 b) Forem provenientes de uma exploração ou de uma zona de exploração de moluscos com um estatuto sanitário, como referido na parte A do anexo III, pelo menos equivalente ao estatuto sanitário das águas nas quais devam ser libertados.
 

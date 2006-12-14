@@ -8,6 +8,6 @@ b) Aos critérios de classificação dos países terceiros e das partes de país
 
 c) À utilização de documentos electrónicos;
 
-d) A modelos de certificados zoossanitários e outros documentos; e
+d) A modelos de certificados zoossanitários e outros documentos;
 
 e) A procedimentos e regras de certificação aplicáveis ao trânsito.

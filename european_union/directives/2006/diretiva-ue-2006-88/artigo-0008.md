@@ -4,7 +4,7 @@
 
 a) De todas as deslocações de animais de aquicultura e produtos derivados, para dentro e fora da exploração ou zona de exploração de moluscos;
 
-b) Da mortalidade em cada unidade epidemiológica, relativamente ao tipo de produção; e
+b) Da mortalidade em cada unidade epidemiológica, relativamente ao tipo de produção;
 
 c) Dos resultados do regime de vigilância zoossanitária definido em função dos riscos, previsto no artigo 10.º
 
@@ -14,7 +14,7 @@ c) Dos resultados do regime de vigilância zoossanitária definido em função d
 
 a) Da mortalidade durante o transporte, na medida do possível tendo em conta o tipo de transporte e as espécies transportadas;
 
-b) Das explorações, zonas de exploração de moluscos e estabelecimentos de transformação visitados pelo meio de transporte; e
+b) Das explorações, zonas de exploração de moluscos e estabelecimentos de transformação visitados pelo meio de transporte;
 
 c) De qualquer troca de água durante o transporte, em particular da origem da água nova e do local de evacuação de água.
 

@@ -4,7 +4,7 @@
 
 2. O regime de vigilância zoossanitária definido em função dos riscos referido no n.º 1 deve visar a detecção de:
 
-a) Qualquer aumento da mortalidade em todas as explorações e zonas de exploração de moluscos, em função do tipo de produção; e
+a) Qualquer aumento da mortalidade em todas as explorações e zonas de exploração de moluscos, em função do tipo de produção;
 
 b) Doenças incluídas na lista da parte II do anexo IV, em explorações e zonas de exploração de moluscos em que existam espécies sensíveis a essas doenças.
 

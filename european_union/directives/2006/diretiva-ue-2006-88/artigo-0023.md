@@ -20,7 +20,7 @@ f) Os resultados da avaliação comunitária, em particular os resultados da ava
 
 g) O estatuto sanitário dos animais aquáticos de criação e selvagens no país terceiro, atendendo sobretudo às doenças exóticas dos animais e a todos os aspectos relativos à situação sanitária geral dos animais aquáticos no país, passíveis de constituir um risco para a saúde dos animais aquáticos na Comunidade;
 
-h) A regularidade, a rapidez e a exactidão com que o país terceiro fornece informações sobre a existência de doenças infecciosas ou contagiosas dos animais aquáticos no seu território, particularmente as doenças notificáveis incluídas na lista da Organização Internacional das Epizootias (OIE); e
+h) A regularidade, a rapidez e a exactidão com que o país terceiro fornece informações sobre a existência de doenças infecciosas ou contagiosas dos animais aquáticos no seu território, particularmente as doenças notificáveis incluídas na lista da Organização Internacional das Epizootias (OIE);
 
 i) As regras de prevenção e luta contra as doenças dos animais aquáticos em vigor no país terceiro e respectiva aplicação, incluindo as regras aplicáveis às importações de outros países.
 
