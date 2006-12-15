@@ -14,7 +14,7 @@
 
 [Artigo 2.º — (Aquisição por filhos menores ou incapazes)](artigo-0002.md)
 
-[Artigo 3.º — (Aquisição em caso de casamento)](artigo-0003.md)
+[Artigo 3.º — Aquisição em caso de casamento ou união de facto](artigo-0003.md)
 
 [Artigo 4.º — (Declaração após aquisição de capacidade)](artigo-0004.md)
 
@@ -44,13 +44,13 @@
 
 [Artigo 12.º — (Efeitos das alterações de nacionalidade)](artigo-0012.md)
 
-[Artigo 13.º — (Efeitos da naturalização)](artigo-0013.md)
-
 ### Capítulo VI — Disposições gerais
+
+[Artigo 13.º — Suspensão de procedimentos](artigo-0013.md)
 
 [Artigo 14.º — (Efeitos do estabelecimento da filiação)](artigo-0014.md)
 
-[Artigo 15.º — (Inscrição ou matrícula nos consulados portugueses)](artigo-0015.md)
+[Artigo 15.º — Residência legal](artigo-0015.md)
 
 ## Título II — Registo, prova e contencioso da nacionalidade
 
@@ -62,7 +62,7 @@
 
 [Artigo 18.º — (Actos sujeitos a registo obrigatório)](artigo-0018.md)
 
-[Artigo 19.º — (Averbamento ao assento de nascimento)](artigo-0019.md)
+[Artigo 19.º — Registo da nacionalidade](artigo-0019.md)
 
 [Artigo 20.º — (Registos gratuitos)](artigo-0020.md)
 
@@ -80,7 +80,7 @@
 
 [Artigo 25.º — (Legitimidade)](artigo-0025.md)
 
-[Artigo 26.º — (Tribunal competente)](artigo-0026.md)
+[Artigo 26.º — Legislação aplicável](artigo-0026.md)
 
 ## Título III — Conflitos de leis sobre a nacionalidade
 
