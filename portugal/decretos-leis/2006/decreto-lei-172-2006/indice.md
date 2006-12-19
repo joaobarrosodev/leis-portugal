@@ -202,6 +202,8 @@
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere a alínea c) do n.º 3 do artigo 8.º) Elementos do projecto de centro electroprodutor em regime ordinário e outros elementos instrutórios do pedido](anexo-i/anexo.md)
 
 ## Anexo II — (a que se refere o n.º 6 do artigo 34.º) Bases da concessão da Rede Nacional de Transporte de Electricidade

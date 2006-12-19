@@ -12,7 +12,7 @@ Ainda no desenvolvimento dos princípios do Decreto-Lei n.º 29/2006, de 15 de F
 
 No âmbito da mudança de comercializador, estabelece-se o regime do exercício da actividade de operação logística da mudança do comercializador, sendo remetida para legislação complementar a concretização das regras e dos procedimentos que são aplicáveis à entidade que vai exercer esta actividade.
 
-São também definidas disposições gerais que fixam o objecto, o sentido e o alcance de um conjunto de regulamentos essenciais para o exercício das actividades compreendidas no Sistema Eléctrico Nacional, bem como a repartição entre a DGEG e a ERSE das competências para a sua aprovação e aplicação.
+São também definidas disposições gerais que fixam o objecto, o sentido e o alcance de um conjunto de regulamentos essenciais para o exercício das actividades compreendidas no Sistema Eléctrico Nacional, bem como a repartição entre a DGGE e a ERSE das competências para a sua aprovação e aplicação.
 
 As disposições aplicáveis ao exercício das actividades contempladas neste decreto-lei e aos procedimentos nele previstos enquadram-se no âmbito do processo de liberalização do sector, resultante da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0054" title="Link para Directiva da Comunidade Europeia">2003/54/CE</a>, do Parlamento Europeu e do Conselho, de 26 de Junho, que estabelece regras comuns para o mercado interno da electricidade e que revoga a Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0092" title="Link para Directiva da Comunidade Europeia">96/92/CE</a>, e no funcionamento do mercado ibérico de electricidade, resultante do acordo celebrado entre Portugal e Espanha em 1 de Outubro de 2004, relativo à constituição de um mercado ibérico da energia eléctrica.
 
@@ -28,4 +28,4 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861) As referências feitas no Decreto-Lei n.º 172/2006, de 23 de agosto, a «Direção-Geral de Geologia e Energia», a «DGGE», a «diretor-geral de geologia e energia», a «portaria conjunta», a «ministro responsável por», a «Ministro da Economia e da Inovação» e a «rescisão» são substituídas, respetivamente, por «Direção-Geral de Energia e Geologia», por «DGEG», por «diretor-geral de energia e eologia», por «portaria», por «membro do Governo responsável pela área», por «membro do Governo responsável pela área da energia» e por «resolução».
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 237-B/2006 - Diário da República n.º 241/2006, Suplemento n.º 1, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-b-2006-499179), em vigor a partir de 2006-12-19
