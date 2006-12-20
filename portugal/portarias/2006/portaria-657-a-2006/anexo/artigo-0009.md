@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Menções gerais das inscrições
 
-Do extracto da inscrição deve constar:
+1 - Do extracto da inscrição deve constar:
 
 a) O número de ordem correspondente e o número e a data da apresentação;
 
@@ -9,3 +9,7 @@ b) Sendo a inscrição provisória, a menção de que o é, por natureza ou por 
 c) O facto registado;
 
 d) O nome completo, a residência habitual ou domicílio profissional e o número de identificação fiscal (NIF) ou a firma, a sede e o número de identificação de pessoa colectiva (NIPC) dos sujeitos que figurem activamente no facto.
+
+2 - Sem prejuízo do disposto no número anterior, deve constar, igualmente, do extracto da inscrição o estado civil dos sócios e, sendo casados, o nome do cônjuge e o respectivo regime de bens.
+
+> Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20

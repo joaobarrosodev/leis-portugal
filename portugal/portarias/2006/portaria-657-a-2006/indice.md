@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor e produção de efeitos](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO REGISTO COMERCIAL
 
 ### Capítulo I — Suporte e processo de registo
@@ -23,6 +25,8 @@
 #### Secção II — Processo de registo
 
 [Artigo 4.º — Pedido de registo](anexo/artigo-0004.md)
+
+[Artigo 4.º-A — Número de identificação da segurança social](anexo/artigo-0004-a.md)
 
 [Artigo 5.º — Apresentação de pedidos de registo](anexo/artigo-0005.md)
 
@@ -55,3 +59,5 @@
 ### Capítulo III — Disposições finais
 
 [Artigo 16.º — Notificações](anexo/artigo-0016.md)
+
+[Artigo 17.º — Emolumentos](anexo/artigo-0017.md)

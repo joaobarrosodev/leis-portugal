@@ -12,4 +12,8 @@ d) A firma ou denominação, o número de identificação de pessoa colectiva e 
 
 e) A firma da representação permanente de pessoa colectiva, bem como o número de identificação de pessoa colectiva e o local da representação.
 
-2 - O registo de declaração de perda do direito ao uso de firma ou denominação determina a correspondente menção na matrícula.
+2 - A matrícula das representações permanentes das sociedades com sede principal e efectiva no estrangeiro deve incluir a referência a 'representação permanente', 'sucursal' ou outra equivalente, à escolha do interessado.
+
+3 - O registo de declaração de perda do direito ao uso de firma ou denominação determina a correspondente menção na matrícula.
+
+> Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20

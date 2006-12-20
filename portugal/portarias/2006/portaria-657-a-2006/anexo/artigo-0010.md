@@ -2,19 +2,19 @@
 
 O extracto da inscrição deve ainda conter as seguintes menções especiais:
 
-a) Na de início de actividade do comerciante individual, a data, a nacionalidade, o estado civil e, sendo casado, o nome do cônjuge e o regime de bens, o ramo de actividade e a localização do estabelecimento principal;
+a) Na de início de actividade do comerciante individual, o nome completo e a firma, se diferente daquele, a data do início de actividade, a nacionalidade, o estado civil e, sendo casado, o nome do cônjuge e o regime de bens, o ramo de actividade e a localização do estabelecimento principal;
 
-b) Na de constituição de sociedade, a sede, o prazo de duração, quando determinado, o objecto, o capital e, não estando realizado, o montante em que ficou, as quotas ou partes sociais, ou o valor nominal e a natureza das acções, a data do encerramento do exercício social, quando este último for diferente do correspondente ao ano civil, a administração, a fiscalização e a forma de obrigar a sociedade e, tratando-se de constituição de sociedade anónima europeia, para além das menções anteriores, a modalidade de constituição;
+b) Na de constituição de sociedade, a firma, a sede, o prazo de duração, quando determinado, o objecto, o capital e, não estando realizado, o montante em que ficou, as quotas ou partes sociais, ou o valor nominal e a natureza das acções, a data do encerramento do exercício social, a administração, a fiscalização e a forma de obrigar a sociedade e, tratando-se de constituição de sociedade anónima europeia, para além das menções anteriores, a modalidade de constituição;
 
-c) Na de constituição de cooperativa, a sede, o prazo de duração, quando determinado, o objecto, o capital mínimo, a direcção, a fiscalização e a forma de obrigar a cooperativa;
+c) Na de constituição de cooperativa, a firma, a sede, o prazo de duração, quando determinado, o objecto, o capital mínimo, a direcção, a fiscalização e a forma de obrigar a cooperativa;
 
-d) Na de constituição de empresa pública, a sede, o prazo de duração, quando determinado, o objecto, o capital, a administração, a fiscalização e a forma de obrigar a empresa;
+d) Na de constituição de empresa pública, a firma, a sede, o prazo de duração, quando determinado, o objecto, o capital, a administração, a fiscalização e a forma de obrigar a empresa;
 
-e) Na de contrato de agrupamento complementar de empresas e na de agrupamento europeu de interesse económico, a sede, o prazo de duração, quando determinado, o objecto, o nome ou a firma dos membros, as contribuições genéricas dos agrupados para os encargos e a constituição do capital, havendo-o, a administração e a forma de obrigar o agrupamento;
+e) Na de contrato de agrupamento complementar de empresas e na de agrupamento europeu de interesse económico, a firma, a sede, o prazo de duração, quando determinado, o objecto, o nome ou a firma dos membros, as contribuições genéricas dos agrupados para os encargos e a constituição do capital, havendo-o, a administração e a forma de obrigar o agrupamento;
 
 f) Na de constituição de estabelecimento individual de responsabilidade limitada, o nome, a residência e a nacionalidade do titular, a sede, a data do início da actividade, o prazo de duração, quando determinado, o objecto e o capital;
 
-g) Na de criação de representação permanente, a identificação da pessoa colectiva representada, por referência à firma, nacionalidade, sede, objecto e capital, e ainda o local da representação e o capital afecto, quando exigível;
+g) Na de criação de representação permanente, a identificação da pessoa colectiva representada, por referência à firma, nacionalidade, sede, objecto e capital, e ainda a firma e o local da representação e o capital afecto, quando exigível;
 
 h) Na de entrada de novos membros do agrupamento complementar de empresas, a data da deliberação;
 
@@ -61,3 +61,5 @@ ae) Na que publicita o despacho inicial no procedimento de exoneração do passi
 af) Na de exoneração do passivo restante do comerciante individual, a data do trânsito em julgado do despacho que a determina;
 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
+
+> Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20
