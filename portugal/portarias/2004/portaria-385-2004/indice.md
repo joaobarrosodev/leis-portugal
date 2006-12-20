@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Anexo — Tabela de honorários e encargos notariais
+
 ### Capítulo I — Regras de interpretação
 
 [Artigo 1.º — Honorários](anexo/artigo-0001.md)
