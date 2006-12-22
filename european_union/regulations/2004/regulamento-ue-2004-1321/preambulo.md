@@ -8,9 +8,7 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/79cede46-1031-410b-b01f-4b4078fb4a86.0016.03/DOC_1#ntr1-L_2004246PT.01000101-E0001),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/4eb60291-04ce-4d5f-9d08-0cf6db4e974f.0018.03/DOC_1#E0001)),
 
 (1) A política europeia de radionavegação por satélite é actualmente implementada pelos programas EGNOS e GALILEO.
 
@@ -20,7 +18,7 @@ Considerando o seguinte:
 
 (4) As conclusões dos Conselhos Europeus de Colónia (3 e 4 de Junho de 1999), de Santa Maria da Feira (19 e 20 de Junho de 2000), de Nice (7 a 11 de Dezembro de 2000), de Estocolmo (23 e 24 de Março de 2001), de Laeken (14 e 15 de Dezembro de 2001), de Barcelona (15 e 16 de Março de 2002) e de Bruxelas (20 e 21 de Março de 2003) sublinharam o carácter estratégico do programa GALILEO.
 
-(5) Devido ao carácter estratégico do sistema europeu de radionavegação por satélite e à necessidade de garantir que os interesses públicos sejam adequadamente defendidos e representados, é imperativo enquadrar as próximas fases do sistema e a utilização dos fundos comunitários atribuídos aos programas, de acordo com as orientações políticas pertinentes do Conselho e as decisões das autoridades orçamentais em matéria financeira. Deverá, por conseguinte, ser criada uma Autoridade Europeia Supervisora do Sistema Global de Navegação por Satélite (GNSS) (a seguir designada «Autoridade»).
+(5) Devido ao carácter estratégico do sistema europeu de radionavegação por satélite e à necessidade de garantir que os interesses públicos sejam adequadamente defendidos e representados, é imperativo enquadrar as próximas fases do sistema e a utilização dos fundos comunitários atribuídos aos programas, de acordo com as orientações políticas pertinentes do Conselho e as decisões das autoridades orçamentais em matéria financeira. [**►C1**](http://publications.europa.eu/resource/celex/32004R1321R%2801%29) Deverá, por conseguinte, ser criada uma Autoridade Supervisora do Sistema Global de Navegação por Satélite (GNSS) europeu (a seguir designada «Autoridade»).**◄**
 
 (6) Em diversas ocasiões, nomeadamente, nas conclusões de 5 de Abril de 2001 e de 26 de Março de 2002, o Conselho sublinhou que a participação substancial do sector privado constitui um elemento fundamental para o êxito do programa GALILEO nas suas fases de implantação e de exploração.
 
@@ -34,7 +32,7 @@ Considerando o seguinte:
 
 (11) A Autoridade deverá poder prestar assistência à Comissão nos domínios respeitantes à radionavegação por satélite, nomeadamente se houver necessidade de adoptar medidas legislativas ou regulamentares.
 
-(12) A Autoridade deverá utilizar a investigação em curso e as actividades de avaliação em matéria de desenvolvimento e tecnologia, nomeadamente as realizadas pela Agência Espacial Europeia. Tendo em conta a resolução do Conselho de 16 de Novembro de 2000 sobre a estratégia espacial europeia [([^2])](http://publications.europa.eu/resource/cellar/79cede46-1031-410b-b01f-4b4078fb4a86.0016.03/DOC_1#ntr2-L_2004246PT.01000101-E0002), a cooperação com a ESA deverá, quando tal seja pertinente, explorar plenamente as possibilidades proporcionadas pelo acordo-quadro entre a Comunidade Europeia e a Agência Espacial Europeia.
+(12) A Autoridade deverá utilizar a investigação em curso e as actividades de avaliação em matéria de desenvolvimento e tecnologia, nomeadamente as realizadas pela Agência Espacial Europeia. Tendo em conta a resolução do Conselho de 16 de Novembro de 2000 sobre a estratégia espacial europeia ([^2^](http://publications.europa.eu/resource/cellar/4eb60291-04ce-4d5f-9d08-0cf6db4e974f.0018.03/DOC_1#E0002)), a cooperação com a ESA deverá, quando tal seja pertinente, explorar plenamente as possibilidades proporcionadas pelo acordo-quadro entre a Comunidade Europeia e a Agência Espacial Europeia.
 
 (13) A Autoridade deverá proteger e valorizar o investimento comunitário já realizado em tecnologias e infra-estruturas espaciais.
 
@@ -64,7 +62,7 @@ Considerando o seguinte:
 
 (26) Deve-se elaborar medidas que garantam a protecção e a fiabilidade do sistema contra ataques (mal intencionados ou não) e impeçam a sua utilização para fins susceptíveis de afectar a segurança da União Europeia e dos seus Estados-Membros.
 
-(27) O procedimento previsto na Acção Comum 2004/552/PESC do Conselho, de 12 de Julho de 2004, relativa a aspectos do funcionamento do sistema europeu de radionavegação por satélite que afectam a segurança da União Europeia [([^3])](http://publications.europa.eu/resource/cellar/79cede46-1031-410b-b01f-4b4078fb4a86.0016.03/DOC_1#ntr3-L_2004246PT.01000101-E0003), será aplicável nos casos em que um Estado-Membro considere a sua segurança nacional ameaçada.
+(27) O procedimento previsto na Acção Comum 2004/552/PESC do Conselho, de 12 de Julho de 2004, relativa a aspectos do funcionamento do sistema europeu de radionavegação por satélite que afectam a segurança da União Europeia ([^3^](http://publications.europa.eu/resource/cellar/4eb60291-04ce-4d5f-9d08-0cf6db4e974f.0018.03/DOC_1#E0003)), será aplicável nos casos em que um Estado-Membro considere a sua segurança nacional ameaçada.
 
 (28) O Tratado não prevê outros poderes, para além dos do seu artigo 308.º, para a aprovação do presente regulamento,
 

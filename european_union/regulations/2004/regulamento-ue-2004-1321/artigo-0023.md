@@ -4,12 +4,4 @@ O presente regulamento entra em vigor no décimo dia subsequente ao da sua publi
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 12 de Julho de 2004.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**B. BOT**
-
 ---

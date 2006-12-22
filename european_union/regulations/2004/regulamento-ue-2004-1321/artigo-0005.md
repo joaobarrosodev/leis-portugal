@@ -4,6 +4,8 @@
 
 2. O Conselho de Administração é composto por um representante designado por cada Estado-Membro e por um representante designado pela Comissão. A duração do mandato dos membros do Conselho de Administração é de cinco anos. Este mandato é renovável uma vez.
 
+Assistirão às reuniões do Conselho de Administração um representante do SG/AR e um representante da ESA, na qualidade de observadores.
+
 3. Se for caso disso, a participação de representantes de países terceiros, e as respectivas condições, serão estabelecidas nos convénios a que se refere o artigo 21.º
 
 4. O Conselho de Administração elege de entre os seus membros um presidente e um vice-presidente. O vice-presidente substitui automaticamente o presidente em caso de impedimento. A duração do mandato do presidente e do vice-presidente é de dois anos e meio e termina no momento em que deixarem de ser membros do conselho de administração. Este mandato é renovável uma vez.
