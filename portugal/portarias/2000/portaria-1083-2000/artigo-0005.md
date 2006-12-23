@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Condições específicas de acesso
 
-São condições específicas de acesso a este regime:
+1 - São condições específicas de acesso a este regime:
 
 a) Relativamente ao estabelecimento:
 
@@ -19,6 +19,10 @@ d) Investimento de valor global superior a 25000 euros, excepto no caso de proje
 e) Investimento de valor global superior a 375000 euros, no caso de investimentos colectivos, à excepção dos localizados na Região de Lisboa e Vale do Tejo;
 
 f) A execução do projecto não ter sido iniciada antes da apresentação da candidatura, à excepção da construção de novos estabelecimentos que não se encontrem concluídos e dos estudos previstos na alínea p) do artigo 7.º, desde que iniciados até 180 dias antes da data da apresentação da candidatura.
+
+2 - Aos projectos reconhecidos como de potencial interesse nacional (PIN), nos termos da legislação aplicável, não se aplicam as condições previstas nas alíneas a), subalínea i), e c) do número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1413/2006 - Diário da República n.º 241/2006, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/1413-2006-552352), em vigor a partir de 2006-12-23
 
 > Alterado pelo/a [Portaria n.º 156/2003 - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/portaria/156-2003-197552), em vigor a partir de 2003-02-16
 

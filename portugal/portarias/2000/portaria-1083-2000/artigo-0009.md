@@ -26,7 +26,7 @@ d) O apoio é atribuído sob a forma de subsídio a fundo perdido e de subsídio
 
 e) No caso de projectos apresentados por PME, como tal caracterizadas no anexo III, a comparticipação do IFOP é majorada em 10% através de subsídio reembolsável.
 
-1.3 - Projectos de tipo 3 - projectos com investimento elegível superior a 2500000 euros:
+1.3 - Projectos do tipo 3 - projectos com investimento elegível superior a (euro) 2500000:
 
 a) O Estado Português comparticipa nos montantes de investimento elegível em 5% e o IFOP em 35%;
 
@@ -38,11 +38,13 @@ d) O apoio é atribuído sob a forma de subsídio a fundo perdido e de subsídio
 
 e) No caso de projectos apresentados por PME, como tal caracterizadas no anexo III, a comparticipação do IFOP é majorada em 10% através de subsídio reembolsável;
 
-f) O limite máximo do subsídio a fundo perdido é de 1500000 euros e o total das comparticipações é de 3000000 de euros.
+f) O limite máximo do subsídio a fundo perdido é de (euro) 1500000 e o total das comparticipações é de (euro) 3000000, excepto no caso dos projectos de potencial interesse nacional (PIN), que não estão sujeitos aos limites anteriormente referidos, os quais serão fixados no despacho a que se refere o n.º 2 do artigo 11.º
 
 2 - O subsídio reembolsável assume a forma de empréstimo à taxa 0, amortizável no prazo máximo de seis anos, sendo de três anos o período de carência e de três anos o período de reembolso, para os projectos de investimento de montante superior a (euro) 50000. Para os projectos de investimento de montante igual ou inferior a (euro) 50000, o prazo é de quatro anos, sendo de dois anos o período de carência e de dois anos o período de reembolso.
 
 3 - A comparticipação financeira do Estado Português e do IFOP, por efeito de acumulação das diferentes majorações atribuídas a cada projecto, não pode ser superior a 60%.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1413/2006 - Diário da República n.º 241/2006, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/1413-2006-552352), em vigor a partir de 2006-12-23
 
 > Alterado pelo/a [Portaria n.º 394/2006 - Diário da República n.º 80/2006, Série I-B de 2006-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/394-2006-661558), em vigor a partir de 2006-04-29
 
