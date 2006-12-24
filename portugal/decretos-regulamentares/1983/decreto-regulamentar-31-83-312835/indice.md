@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DO TÉCNICO RESPONSÁVEL POR INSTALAÇÕES ELÉCTRICAS DE SERVIÇO PARTICULAR
 
 ### Capítulo I — Disposições gerais
@@ -30,7 +32,7 @@
 
 ### Capítulo III — Inscrição dos técnicos responsáveis
 
-[Artigo 7.º — (Pedido de inscrição)](anexo/artigo-0007.md)
+[Artigo 7.º — Inscrição](anexo/artigo-0007.md)
 
 [Artigo 8.º — (Comissão de análise e classificação)](anexo/artigo-0008.md)
 
@@ -76,7 +78,7 @@
 
 ### Capítulo VI — Relações entre o técnico responsável e a Direcção-Geral de Energia
 
-[Artigo 25.º — (Obrigatoriedade de inscrição)](anexo/artigo-0025.md)
+[Artigo 25.º — Obrigatoriedade de inscrição dos electricistas](anexo/artigo-0025.md)
 
 [Artigo 26.º — (Relatório anual)](anexo/artigo-0026.md)
 
