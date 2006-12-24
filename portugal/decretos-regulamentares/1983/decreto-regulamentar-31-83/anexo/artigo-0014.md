@@ -28,7 +28,7 @@ c) Enfiamento dos condutores.
 
 7 - No local da obra, e durante a sua execução, é obrigatória a existência da ficha de execução da instalação (anexo III-2), onde serão anotadas todas as inspecções referidas nos números anteriores, bem como quaisquer outras que o técnico considere úteis.
 
-8 - A ficha a que se refere o número anterior deverá acompanhar o pedido de vistoria da instalação eléctrica.
+8 - A ficha de execução deve acompanhar o pedido de vistoria da instalação eléctrica, excepto quando se trate de uma inspecção da competência de uma associação inspectora de instalações eléctricas.
 
 9 - A responsabilidade do técnico pela execução da instalação eléctrica durará até à sua aprovação definitiva, sem prejuízo das disposições legais aplicáveis, nomeadamente as do Código Civil sobre empreitadas e as do Código Penal sobre acidentes por negligência.
 
@@ -37,3 +37,5 @@ c) Enfiamento dos condutores.
 a) O técnico responsável pelo projecto, se se tratar de uma instalação nova;
 
 b) O técnico responsável pela exploração, se se tratar da modificação de uma instalação eléctrica já em exploração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 229/2006 - Diário da República n.º 227/2006, Série I de 2006-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2006-545060), em vigor a partir de 2006-12-24
