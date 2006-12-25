@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Vale de Sobreiras (processo n.º 4153-DGRF), pelo período de seis anos, e transferida a sua gestão para o Clube de Caçadores da Açorda, com o número de pessoa colectiva 504072951 e sede no Apartado 40, 2104-908 Couço.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Couço, município de Coruche, com a área de 1336 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia do Couço, município de Coruche, com a área de 691 ha.
+
+> Alterado pelo/a [Portaria n.º 1417/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1417-2006-552373), publicado em 2006-12-20.
 
 3.º De acordo com o estabelecido no artigo 15.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
