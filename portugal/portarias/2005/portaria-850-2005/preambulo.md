@@ -1,6 +1,8 @@
 de 20 de Setembro
 
-Pela [Portaria n.º 1471/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1471-2002-451585), de 19 de Novembro, foi criada a zona de caça municipal de Veiga de Lila (processo n.º 3214-DGRF), situada no município de Valpaços, e transferida a sua gestão para a Associação de Caçadores de Deimãos, São Pedro de Veiga de Lila, Canaveses e Cadouço.
+Pela [Portaria n.º 1471/2002](https://diariodarepublica.pt/dr/detalhe/portaria/1471-2002-451585), de 19 de Novembro, foi criada a zona de caça municipal de Veiga de Lila (processo n.º 3214-DGRF), situada no município de Valpaços, e transferida a sua gestão para o Clube de Caça e Pesca de Veiga de Lila.
+
+> Alterado pelo/a [Portaria n.º 1418/2006](https://diariodarepublica.pt/dr/detalhe/portaria/1418-2006-552374), publicado em 2006-12-20.
 
 A concessionária requereu agora a anexação à referida zona de caça de outros prédios rústicos com a área de 503 ha.
 
