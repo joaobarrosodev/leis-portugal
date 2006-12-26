@@ -4,87 +4,46 @@
 
 a) Comercialização: a venda, a detenção com vista à venda, a oferta para venda e qualquer cessão, fornecimento ou transferência de sementes a terceiros, a título oneroso ou não, para fins de exploração comercial. Não será considerado comercialização o intercâmbio de sementes sem objectivos comerciais, de que são exemplo as seguintes operações: — o fornecimento de sementes a instituições oficiais de ensaio e inspecção, — o fornecimento de sementes a prestadores de serviços, para processamento e embalagem, desde que estes não adquiram direitos sobre as sementes fornecidas. Não será considerado comercialização o fornecimento de sementes, sob determinadas condições, a prestadores de serviços, com vista à produção de determinadas matérias-primas agrícolas destinadas a fins industriais, ou à multiplicação de sementes para esse efeito, desde que estes não adquiram direitos, quer sobre as sementes, quer sobre o produto da colheita. O fornecedor de sementes facultará à autoridade de certificação uma cópia das partes correspondentes do contrato celebrado com o prestador de serviços, devendo este contrato incluir as normas e condições a que obedecem as sementes fornecidas. As condições de aplicação das presentes disposições serão determinadas de acordo com o procedimento referido no n.º 2 do artigo 46.º;
 
-b) Produtos hortícolas: as plantas das seguintes espécies destinadas à produção agrícola ou hortícola, excluindo-se as de usos ornamentais: *Allium cepa* L. Cebola *Allium porrum* L. Alho porro *Anthriscus cerefolium (L.) Hoffm. 1.4* Cerefólio *Apium graveolens* L. Aipo *Asparagus officinalis* L. Espargo *Beta vulgaris L. var. vulgaris* Acelga *Beta vulgaris L. var. conditiva Alef.* Beterraba encarnada *Brassica oleracea L. convar. acephala (DC) Alef. var. sabellica* L. Couve crespa *Brassica oleracea L. convar. botrytis (L.) Alef. var. botrytis* L. Couve-flor *Brassica oleracea L. convar. botrytis (L.) Alef. var. cymosa*Duch. Brócolos *Brassica oleracea L. convar, oleracea var. gemmifera*DC. Couve de Bruxelas *Brassica oleracea L. convar. capitata (L.) Alet. var. sabauda*L. Couve de Milão *Brassica oleracea L. convar. capitata (L.) Alef. var. alba*DC. Repolho *Brassica oleracea L. convar. capitata (L.) Alet. var. rubra*DC. Couve encarnada *Brassica oleracea L. convar. acephala (DC.) Alef. var. gongylodes* L. Couve-rábano *Brassica pekinensis*(Lour.) Rupr. Couve de China *Brassica rapa L. var. rapa* Nabo da primavera Nabo de outono *Capsicum annuum* L. Pimentão — pimento *Cichorium endivia*L. Chicória crespa — chicória escarola *Cichorium intybus L. (partim)* Chicória Witloof (endívia), chicória com folhas largas (chicória italiana), chicória para café *Citrullus lanatus*(Thunb.) Matsum. e Nakai Melancia *Cucumis melo*L. Melão *Cucumis sativus*L. Pepino *Cucurbita maxima*Duchesne Abóbora *Cucurbita pepo* L. Aboborinha *Cynara cardunculus* L. Cardo *Daucus carota*L. Cenoura *Foeniculum vulgare*Miller Funcho *Lactuca sativa*L. Alface *Lycopersicon lycopersicum* (L.) Karsten ex Farw. Tomate *Petroselinum crispum* (Miller) Nyman ex A. W. Hill Salsa *Phaseolus coccineus*L. Feijões de Espanha *Phaseolus vulgaris*L. Feijões *Pisum sativum L. (partim)* Evilheira, com exclusão da ervilha forrageira *Raphanus sativus*L. Rabanetes *Scorzonera hispanica*L. Escorcioneira *Solanum melongena*L. Berinjela *Spinacia oleracea*L. Espinafre *Valerianella locusta*(L.) Laterr. Alface de Cordeiro *Vicia faba L. (partim)* Fava;
-
-*Allium cepa* L. Cebola
-
-*Allium porrum* L. Alho porro
-
-*Anthriscus cerefolium (L.) Hoffm. 1.4* Cerefólio
-
-*Apium graveolens* L. Aipo
-
-*Asparagus officinalis* L. Espargo
-
-*Beta vulgaris L. var. vulgaris* Acelga
-
-*Beta vulgaris L. var. conditiva Alef.* Beterraba encarnada
-
-*Brassica oleracea L. convar. acephala (DC) Alef. var. sabellica* L. Couve crespa
-
-*Brassica oleracea L. convar. botrytis (L.) Alef. var. botrytis* L. Couve-flor
-
-*Brassica oleracea L. convar. botrytis (L.) Alef. var. cymosa*Duch. Brócolos
-
-*Brassica oleracea L. convar, oleracea var. gemmifera*DC. Couve de Bruxelas
-
-*Brassica oleracea L. convar. capitata (L.) Alet. var. sabauda*L. Couve de Milão
-
-*Brassica oleracea L. convar. capitata (L.) Alef. var. alba*DC. Repolho
-
-*Brassica oleracea L. convar. capitata (L.) Alet. var. rubra*DC. Couve encarnada
-
-*Brassica oleracea L. convar. acephala (DC.) Alef. var. gongylodes* L. Couve-rábano
-
-*Brassica pekinensis*(Lour.) Rupr. Couve de China
-
-*Brassica rapa L. var. rapa* Nabo da primavera Nabo de outono
-
-*Capsicum annuum* L. Pimentão — pimento
-
-*Cichorium endivia*L. Chicória crespa — chicória escarola
-
-*Cichorium intybus L. (partim)* Chicória Witloof (endívia), chicória com folhas largas (chicória italiana), chicória para café
-
-*Citrullus lanatus*(Thunb.) Matsum. e Nakai Melancia
-
-*Cucumis melo*L. Melão
-
-*Cucumis sativus*L. Pepino
-
-*Cucurbita maxima*Duchesne Abóbora
-
-*Cucurbita pepo* L. Aboborinha
-
-*Cynara cardunculus* L. Cardo
-
-*Daucus carota*L. Cenoura
-
-*Foeniculum vulgare*Miller Funcho
-
-*Lactuca sativa*L. Alface
-
-*Lycopersicon lycopersicum* (L.) Karsten ex Farw. Tomate
-
-*Petroselinum crispum* (Miller) Nyman ex A. W. Hill Salsa
-
-*Phaseolus coccineus*L. Feijões de Espanha
-
-*Phaseolus vulgaris*L. Feijões
-
-*Pisum sativum L. (partim)* Evilheira, com exclusão da ervilha forrageira
-
-*Raphanus sativus*L. Rabanetes
-
-*Scorzonera hispanica*L. Escorcioneira
-
-*Solanum melongena*L. Berinjela
-
-*Spinacia oleracea*L. Espinafre
-
-*Valerianella locusta*(L.) Laterr. Alface de Cordeiro
-
-*Vicia faba L. (partim)* Fava;
+| b) | Produtos hortícolas: as plantas das seguintes espécies destinadas à produção agrícola ou hortícola, excluindo-se as de usos ornamentais: [▼M4](http://publications.europa.eu/resource/celex/32006L0124) *Allium cepa* L. — grupo *cepa* Cebola «Echalion» — grupo *aggregatum* Chalota *Allium fistulosum* L. Cebolinha-comum *Allium porrum* L. Alho-porro *Allium sativum* L. Alho *Allium schoenoprasum* L. Cebolinho *Anthriscus cerefolium* (L.) Hoffm. Cerefólio *Apium graveolens* L. Aipo Aipo-rábano *Asparagus officinalis* L. Espargo *Beta vulgaris* L. Beterraba, incluindo «Cheltenham beet» Acelga *Brassica oleracea* L. Couve-frisada Couve-flor Couve-brócolo Couve-de-bruxelas Couve-lombarda Couve-repolho Couve-roxa Couve-rábano *Brassica rapa* L. Couve-chinesa Nabo *Capsicum annuum* L. Pimento *Cichorium endivia* L. Chicória frisada Escarola *Cichorium intybus* L. Chicória «witloof» Chicória com folhas largas ou chicória italiana Chicória para café *Citrullus lanatus* (Thunb.) Matsum. et Nakai Melancia *Cucumis melo* L. Melão *Cucumis sativus* L. Pepinos *Cucurbita maxima* Duchesne Abóbora-menina *Cucurbita pepo* L. Abóbora-porqueira e aboborinha *Cynara cardunculus* L. Alcachofra Cardo *Daucus carota* L. Cenoura Cenoura forrageira *Foeniculum vulgare* Mill. Funcho *Lactuca sativa* L. Alface *Lycopersicon esculentum* Mill. Tomate *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill Salsa *Phaseolus coccineus* L. Feijão-escarlate *Phaseolus vulgaris* L. Feijões *Pisum sativum* L. (partim) Ervilha rugosa Ervilha lisa Ervilha torta *Raphanus sativus* L. Rabanete Rábano *Rheum rhabarbarum* L. Ruibarbo *Scorzonera hispanica* L. Escorcioneira *Solanum melongena* L. Beringela *Spinacia oleracea* L. Espinafre *Valerianella locusta* (L.) Laterr. Alface-de-cordeiro *Vicia faba* L. (partim) Fava *Zea mays* L. (partim) Milho doce Milho pipoca [▼B](http://publications.europa.eu/resource/celex/32002L0055) |
+| --- | --- |
+| *Allium cepa* L. |  |
+| — grupo *cepa* | Cebola «Echalion» |
+| — grupo *aggregatum* | Chalota |
+| *Allium fistulosum* L. | Cebolinha-comum |
+| *Allium porrum* L. | Alho-porro |
+| *Allium sativum* L. | Alho |
+| *Allium schoenoprasum* L. | Cebolinho |
+| *Anthriscus cerefolium* (L.) Hoffm. | Cerefólio |
+| *Apium graveolens* L. | Aipo Aipo-rábano |
+| *Asparagus officinalis* L. | Espargo |
+| *Beta vulgaris* L. | Beterraba, incluindo «Cheltenham beet» Acelga |
+| *Brassica oleracea* L. | Couve-frisada Couve-flor Couve-brócolo Couve-de-bruxelas Couve-lombarda Couve-repolho Couve-roxa Couve-rábano |
+| *Brassica rapa* L. | Couve-chinesa Nabo |
+| *Capsicum annuum* L. | Pimento |
+| *Cichorium endivia* L. | Chicória frisada Escarola |
+| *Cichorium intybus* L. | Chicória «witloof» Chicória com folhas largas ou chicória italiana Chicória para café |
+| *Citrullus lanatus* (Thunb.) Matsum. et Nakai | Melancia |
+| *Cucumis melo* L. | Melão |
+| *Cucumis sativus* L. | Pepinos |
+| *Cucurbita maxima* Duchesne | Abóbora-menina |
+| *Cucurbita pepo* L. | Abóbora-porqueira e aboborinha |
+| *Cynara cardunculus* L. | Alcachofra Cardo |
+| *Daucus carota* L. | Cenoura Cenoura forrageira |
+| *Foeniculum vulgare* Mill. | Funcho |
+| *Lactuca sativa* L. | Alface |
+| *Lycopersicon esculentum* Mill. | Tomate |
+| *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill | Salsa |
+| *Phaseolus coccineus* L. | Feijão-escarlate |
+| *Phaseolus vulgaris* L. | Feijões |
+| *Pisum sativum* L. (partim) | Ervilha rugosa Ervilha lisa Ervilha torta |
+| *Raphanus sativus* L. | Rabanete Rábano |
+| *Rheum rhabarbarum* L. | Ruibarbo |
+| *Scorzonera hispanica* L. | Escorcioneira |
+| *Solanum melongena* L. | Beringela |
+| *Spinacia oleracea* L. | Espinafre |
+| *Valerianella locusta* (L.) Laterr. | Alface-de-cordeiro |
+| *Vicia faba* L. (partim) | Fava |
+| *Zea mays* L. (partim) | Milho doce Milho pipoca |
 
 c) Sementes de base: as sementes: i) que foram produzidas sob a responsabilidade do obtentor ou do seleccionador de acordo com as regras de selecção conservadora no que diz respeito à variedade, ii) que estão previstas para a produção de sementes da categoria «sementes certificadas», iii) que correspondem, sem prejuízo do disposto no artigo 22.º, às condições previstas nos anexos I e II para as sementes de base, e [▼M3](http://publications.europa.eu/resource/celex/32004L0117) iv) em relação às quais se tenha verificado, através de exame oficial ou, no caso das condições estipuladas no anexo II, através de exame oficial ou de um exame realizado sob supervisão oficial, que satisfazem as condições estipuladas na subalíneas i), ii) e iii); [▼B](http://publications.europa.eu/resource/celex/32002L0055)
 

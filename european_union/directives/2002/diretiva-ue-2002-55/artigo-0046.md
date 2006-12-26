@@ -1,6 +1,6 @@
 ###### Artigo 46.º
 
-1. A Comissão é assistida pelo Comité Permanente de Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pela Decisão 66/399/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/272310c1-9c2c-41a0-a99d-fbfef8b885ba.0017.03/DOC_1#E0011)).
+1. A Comissão é assistida pelo Comité Permanente de Sementes e Propágulos Agrícolas, Hortícolas e Florestais, instituído pela Decisão 66/399/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0011)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º
 
