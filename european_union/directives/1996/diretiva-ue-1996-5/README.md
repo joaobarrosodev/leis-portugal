@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-02-28 | Directiva 96/5/CE, Euratom da Comissão, de 16 de Fevereiro de 1996 |
+| 2006-12-26 | leis-portugal (ato por identificar) |
