@@ -1,0 +1,3 @@
+###### Artigo 41.º — Cláusula de reexame
+
+Até 28 de Dezembro de 2011, e posteriormente de três em três anos, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório global sobre a aplicação da presente directiva. Nos termos do n.º 4 do artigo 16.º, o relatório debruça-se, em especial, sobre a aplicação do artigo 16.º. Analisa igualmente a necessidade de se tomarem medidas complementares sobre matérias excluídas do âmbito de aplicação da presente directiva. Esse relatório é acompanhado, se for caso disso, de propostas de alteração da presente directiva a fim de realizar integralmente o mercado interno dos serviços.

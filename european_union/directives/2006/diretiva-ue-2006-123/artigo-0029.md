@@ -1,0 +1,7 @@
+###### Artigo 29.º — Assistência mútua – obrigações gerais do Estado-Membro de estabelecimento
+
+1. No que respeita aos prestadores que desempenham actividades de serviços noutro Estado-Membro, o Estado-Membro de estabelecimento fornece, a pedido de outro, informações sobre os prestadores que estejam estabelecidos no seu território, designadamente a confirmação de que o prestador se encontra estabelecido no seu território e, na medida em que de tal tenha conhecimento, do facto de aí não exercer as suas actividades de forma ilícita.
+
+2. O Estado-Membro de estabelecimento procede às verificações, inspecções e inquéritos solicitados por outro Estado-Membro, informando-o dos resultados e, se for caso disso, das medidas tomadas. Para o efeito, as autoridades competentes intervêm nos limites das competências que lhes são atribuídas no respectivo Estado-Membro. As autoridades competentes podem decidir sobre as medidas mais adequadas a tomar em cada caso específico, a fim de dar resposta ao pedido de outro Estado-Membro.
+
+3. Quando tiverem conhecimento efectivo de qualquer conduta ou de actos concretos de um prestador estabelecido no seu território que presta serviços noutros Estados-Membros e que, em seu entender, sejam susceptíveis de prejudicar gravemente a saúde ou a segurança das pessoas ou o ambiente, o Estado-Membro de estabelecimento informa o mais rapidamente possível todos os outros Estados-Membros e a Comissão.
