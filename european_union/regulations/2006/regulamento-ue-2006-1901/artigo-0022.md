@@ -1,0 +1,3 @@
+###### Artigo 22.º
+
+Se, na sequência da decisão de aprovação do plano de investigação pediátrica, o requerente se deparar com dificuldades de aplicação que inviabilizem a realização do plano ou o tornem inadequado, pode propor alterações ou solicitar um diferimento ou uma isenção ao Comité Pediátrico, fundamentando pormenorizadamente o seu pedido. No prazo de sessenta dias, o Comité Pediátrico examina as alterações ou o pedido de isenção ou de diferimento, após o que emite parecer propondo a respectiva recusa ou aceitação. Após a emissão do parecer, favorável ou desfavorável, pelo Comité Pediátrico, é aplicável o procedimento previsto no artigo 25.º.

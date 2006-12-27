@@ -1,0 +1,225 @@
+# Regulamento (CE) n. o 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006
+
+[preambulo](preambulo.md)
+
+## TÍTULO I
+
+### DISPOSIÇÕES INTRODUTÓRIAS
+
+## CAPÍTULO 1
+
+### Objecto e definições
+
+[Artigo 1.º](artigo-0001.md)
+
+[Artigo 2.º](artigo-0002.md)
+
+## CAPÍTULO 2
+
+### Comité Pediátrico
+
+[Artigo 3.º](artigo-0003.md)
+
+[Artigo 4.º](artigo-0004.md)
+
+[Artigo 5.º](artigo-0005.md)
+
+[Artigo 6.º](artigo-0006.md)
+
+## TÍTULO II
+
+### REQUISITOS RELATIVOS À AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO
+
+## CAPÍTULO 1
+
+### Requisitos gerais de autorização
+
+[Artigo 7.º](artigo-0007.md)
+
+[Artigo 8.º](artigo-0008.md)
+
+[Artigo 9.º](artigo-0009.md)
+
+[Artigo 10.º](artigo-0010.md)
+
+## CAPÍTULO 2
+
+### Isenções
+
+[Artigo 11.º](artigo-0011.md)
+
+[Artigo 12.º](artigo-0012.md)
+
+[Artigo 13.º](artigo-0013.md)
+
+[Artigo 14.º](artigo-0014.md)
+
+## CAPÍTULO 3
+
+### Plano de investigação pediátrica
+
+## Secção 1
+
+### Pedido de aprovação
+
+[Artigo 15.º](artigo-0015.md)
+
+[Artigo 16.º](artigo-0016.md)
+
+[Artigo 17.º](artigo-0017.md)
+
+[Artigo 18.º](artigo-0018.md)
+
+[Artigo 19.º](artigo-0019.md)
+
+## Secção 2
+
+### Diferimentos
+
+[Artigo 20.º](artigo-0020.md)
+
+[Artigo 21.º](artigo-0021.md)
+
+## Secção 3
+
+### Alteração de um plano de investigação pediátrica
+
+[Artigo 22.º](artigo-0022.md)
+
+## Secção 4
+
+### Conformidade com o plano de investigação pediátrica
+
+[Artigo 23.º](artigo-0023.md)
+
+[Artigo 24.º](artigo-0024.md)
+
+## CAPÍTULO 4
+
+### Procedimento
+
+[Artigo 25.º](artigo-0025.md)
+
+## CAPÍTULO 5
+
+### Disposições diversas
+
+[Artigo 26.º](artigo-0026.md)
+
+## TÍTULO III
+
+### PROCEDIMENTOS DE AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO
+
+[Artigo 27.º](artigo-0027.md)
+
+## CAPÍTULO 1
+
+### Procedimentos de autorização de introdução no mercado relativos a pedidos abrangidos pelos artigos 7.º E 8.º
+
+[Artigo 28.º](artigo-0028.md)
+
+[Artigo 29.º](artigo-0029.md)
+
+## CAPÍTULO 2
+
+### Autorização de introdução no mercado para uso pediátrico
+
+[Artigo 30.º](artigo-0030.md)
+
+[Artigo 31.º](artigo-0031.md)
+
+## CAPÍTULO 3
+
+### Identificação
+
+[Artigo 32.º](artigo-0032.md)
+
+## TÍTULO IV
+
+### REQUISITOS POSTERIORES À AUTORIZAÇÃO
+
+[Artigo 33.º](artigo-0033.md)
+
+[Artigo 34.º](artigo-0034.md)
+
+[Artigo 35.º](artigo-0035.md)
+
+## TÍTULO V
+
+### RECOMPENSAS E INCENTIVOS
+
+[Artigo 36.º](artigo-0036.md)
+
+[Artigo 37.º](artigo-0037.md)
+
+[Artigo 38.º](artigo-0038.md)
+
+[Artigo 39.º](artigo-0039.md)
+
+[Artigo 40.º](artigo-0040.md)
+
+## TÍTULO VI
+
+### COMUNICAÇÃO E COORDENAÇÃO
+
+[Artigo 41.º](artigo-0041.md)
+
+[Artigo 42.º](artigo-0042.md)
+
+[Artigo 43.º](artigo-0043.md)
+
+[Artigo 44.º](artigo-0044.md)
+
+[Artigo 45.º](artigo-0045.md)
+
+[Artigo 46.º](artigo-0046.md)
+
+## TÍTULO VII
+
+### DISPOSIÇÕES GERAIS E FINAIS
+
+## CAPÍTULO 1
+
+### Disposições gerais
+
+## Secção 1
+
+### Taxas, financiamento comunitário, sanções e relatórios
+
+[Artigo 47.º](artigo-0047.md)
+
+[Artigo 48.º](artigo-0048.md)
+
+[Artigo 49.º](artigo-0049.md)
+
+[Artigo 50.º](artigo-0050.md)
+
+## Secção 2
+
+### Comité permanente
+
+[Artigo 51.º](artigo-0051.md)
+
+## CAPÍTULO 2
+
+### Alterações
+
+[Artigo 52.º](artigo-0052.md)
+
+[Artigo 53.º](artigo-0053.md)
+
+## Notas
+
+> [(^*2^)](http://publications.europa.eu/resource/cellar/2b688364-769b-4529-ab41-ba530e266466.0017.03/DOC_1#ntc*2-L_2006378PT.01000101-E0011) [JO L 378 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_378_R_TOC) » "
+
+[Artigo 54.º](artigo-0054.md)
+
+[Artigo 55.º](artigo-0055.md)
+
+## CAPÍTULO 3
+
+### Disposições finais
+
+[Artigo 56.º](artigo-0056.md)
+
+[Artigo 57.º](artigo-0057.md)
