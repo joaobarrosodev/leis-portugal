@@ -1,0 +1,3 @@
+###### Artigo 19.º — Campanha de informação
+
+A Comissão deve, em cooperação com as autoridade nacionais de supervisão e com a Autoridade Europeia para a Protecção de Dados, acompanhar o lançamento do SIS II com uma campanha de informação dirigida ao público sobre os objectivos, os dados introduzidos, as autoridades com acesso ao sistema e os direitos das pessoas. Depois de criada, a autoridade de gestão, em cooperação com as autoridades nacionais de supervisão e com a Autoridade Europeia para a Protecção de Dados, repete estas campanhas periodicamente. Os Estados-Membros, em cooperação com as suas autoridades nacionais de supervisão, estabelecem e aplicam as políticas necessárias para dar informação sobre o SIS II aos seus cidadãos em geral.
