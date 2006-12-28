@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-10-08 | Directiva 2003/91/CE da Comissão, de 6 de Outubro de 2003 |
+| 2006-12-28 | DIRECTIVA 2006/127/CE |
