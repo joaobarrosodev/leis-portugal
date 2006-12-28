@@ -1,4 +1,4 @@
-### LISTA DAS DIRECTIVAS REFERIDAS NO ARTIGO 1.º ([^4^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0004))
+### LISTA DAS DIRECTIVAS REFERIDAS NO ARTIGO 1.º ([^4^](http://publications.europa.eu/resource/cellar/e236eccd-cb0f-441c-8873-ff2e77ce9bb1.0018.03/DOC_1#E0004))
 
 1. Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno (JO L 149 de 11.6.2005, p. 22).
 
@@ -22,6 +22,8 @@
 
 11. Directiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos legais dos serviços da sociedade da informação, em especial do comércio electrónico, no mercado interno («Directiva sobre o comércio electrónico») (JO L 178 de 17. 7. 2000, p. 1).
 
-12. Directiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de Setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores, e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE ([^5^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0005)).
+12. Directiva 2002/65/CE do Parlamento Europeu e do Conselho, de 23 de Setembro de 2002, relativa à comercialização à distância de serviços financeiros prestados a consumidores, e que altera as Directivas 90/619/CEE do Conselho, 97/7/CE e 98/27/CE ([^5^](http://publications.europa.eu/resource/cellar/e236eccd-cb0f-441c-8873-ff2e77ce9bb1.0018.03/DOC_1#E0005)).
+
+13. Directiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
 
 ---

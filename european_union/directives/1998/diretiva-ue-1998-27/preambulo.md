@@ -6,11 +6,11 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 100.º-A,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e236eccd-cb0f-441c-8873-ff2e77ce9bb1.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/e236eccd-cb0f-441c-8873-ff2e77ce9bb1.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189.º-B do Tratado ([^3^](http://publications.europa.eu/resource/cellar/136d9a07-4050-4318-ada4-4dccc6213d8b.0017.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 189.º-B do Tratado ([^3^](http://publications.europa.eu/resource/cellar/e236eccd-cb0f-441c-8873-ff2e77ce9bb1.0018.03/DOC_1#E0003)),
 
 (1) Considerando que certas directivas, referidas na lista anexa à presente directiva, estabelecem normas de protecção dos interesses dos consumidores;
 
