@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-07-28 | Regulamento (CEE) nº 2037/93 da Comissão, de 27 de Julho de 1993 |
+| 2006-12-30 | leis-portugal (ato por identificar) |
