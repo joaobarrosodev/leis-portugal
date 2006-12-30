@@ -1,0 +1,5 @@
+###### Artigo 12.º — Residência habitual
+
+Para efeitos da presente directiva, entende-se por «residência habitual» o local onde uma pessoa vive habitualmente, isto é, durante pelo menos 185 dias por ano civil, em consequência de vínculos pessoais e profissionais ou, no caso de uma pessoa sem vínculos profissionais, em consequência de vínculos pessoais, indiciadores de relações estreitas entre essa pessoa e o local onde vive.
+
+No entanto, no caso de uma pessoa cujos vínculos profissionais se situem num local diferente daquele em que tem os seus vínculos pessoais e que, por esse motivo, é levada a residir alternadamente em diferentes locais situados em dois ou mais Estados-Membros, considera-se que a residência habitual se situa no local onde tem os seus vínculos pessoais, com a condição de a referida pessoa aí regressar regularmente. Esta última condição não é exigida quando a pessoa em questão efectua uma estadia num Estado-Membro para cumprimento de uma missão de duração determinada. A frequência de uma universidade ou escola não implica a transferência da residência habitual.
