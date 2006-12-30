@@ -1,0 +1,3 @@
+###### Artigo 16.º — Avaliação
+
+Até de 1 de Julho de 2013, a Comissão deve apresentar ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do presente regulamento, nomeadamente sobre a evolução do mercado dos alimentos aos quais se adicionaram vitaminas e minerais, o seu consumo, os aportes de nutrientes para a população, as alterações dos hábitos alimentares e a adição de determinadas substâncias, acompanhado de eventuais propostas de alteração do regulamento que a Comissão considere necessárias. Neste contexto, os Estados-Membros devem fornecer à Comissão as informações requeridas até 1 de Julho de 2012. As normas de execução do presente artigo podem ser especificadas nos termos do n.º 2 do artigo 14.º.
