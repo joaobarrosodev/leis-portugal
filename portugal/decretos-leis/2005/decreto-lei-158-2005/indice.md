@@ -18,6 +18,8 @@
 
 [Artigo 5.º — Beneficiários familiares ou equiparados](artigo-0005.md)
 
+[Artigo 5.º-A — Beneficiários extraordinários](artigo-0005-a.md)
+
 #### Secção II — Cartão de beneficiário
 
 [Artigo 6.º — Cartão de beneficiário](artigo-0006.md)
@@ -95,3 +97,5 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)

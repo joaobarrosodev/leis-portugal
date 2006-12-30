@@ -6,4 +6,6 @@
 
 3 - Quando do incumprimento do dever referido no n.º 1 resulte o pagamento indevido pelos SAD, deve o beneficiário reembolsar o serviço de todos os montantes já dispendidos, sem prejuízo do direito de regresso em relação ao responsável.
 
-4 - Quando do incumprimento do dever de comunicação previsto no n.º 1 resulte a impossibilidade de exercício do direito de regresso contra o responsável, cessa o direito ao pagamento provisório previsto no n.º 2 do artigo 13.º, devendo o beneficiário reembolsar o serviço de todos os montantes já despendidos.
+4 - Quando do incumprimento do dever de comunicação previsto no n.º 1 resulte a impossibilidade de exercício do direito de regresso contra o responsável, cessa o direito ao pagamento provisório previsto no n.º 3 do artigo 13.º, devendo o beneficiário reembolsar o serviço de todos os montantes já despendidos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 80/2005 - Diário da República n.º 213/2005, Série I-A de 2005-11-07](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/80-2005-583428)
