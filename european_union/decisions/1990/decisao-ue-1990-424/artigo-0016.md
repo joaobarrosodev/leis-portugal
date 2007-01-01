@@ -1,9 +1,11 @@
 ###### Artigo 16.º
 
-A Comunidade participará na execução de uma política de informação no domínio da protecção dos animais, fornecendo uma contribuição financeira para:
+A Comunidade participará na execução de uma política de informação no domínio da saúde animal, do bem-estar dos animais e da segurança dos alimentos de origem animal, fornecendo uma participação financeira para:
 
-— o estabelecimento e o desenvolvimento de um sistema que inclua uma base de dados apropriada, destinada a reunir e a conservar todas as informações relativas à legislação comunitária respeitante à protecção dos animais de criação, à protecção dos animais durante o transporte e à protecção dos animais de abate, bem como a difundir essas informações às autoridades competentes, aos produtores e aos consumidores,
+a) A criação e o desenvolvimento de instrumentos de informação, incluindo uma base de dados adequada para efeitos de:
 
-— a realização de estudos necessários à preparação e desenvolvimento da legislação no domínio da protecção dos animais.
+i) Recolha e armazenagem de todas as informações relativas à legislação comunitária em matéria de saúde animal, bem-estar dos animais e segurança dos alimentos de origem animal;
 
-Essa participação não pode incidir sobre informações divulgadas por outras organizações internacionais, nem sobrepor-se a essas informações.
+ii) Divulgação das informações mencionadas na subalínea i) às autoridades competentes, aos produtores e aos consumidores, tendo em conta as interfaces com as bases de dados nacionais, se for caso disso;
+
+b) A realização de estudos necessários à elaboração e ao desenvolvimento da legislação no domínio do bem-estar dos animais

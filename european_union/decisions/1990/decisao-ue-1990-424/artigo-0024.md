@@ -1,43 +1,77 @@
 ###### Artigo 24.º
 
-1. É instituída uma acção financeira da Comunidade para a erradicação e a vigilância das doenças indicadas na lista que consta do anexo. Esta lista poderá ser completada ou alterada em função da evolução da situação sanitária na Comunidade, por uma decisão do Conselho, deliberando por maioria qualificada sob proposta da Comissão[**►M2**](http://publications.europa.eu/resource/celex/31991R3763) ou pela Comissão, de acordo com o procedimento previsto no artigo 41.º, no que respeita à erradicação de determinadas doenças específicas dos departamentos franceses ultramarinos**◄**.
+1. É instituída uma acção financeira da Comunidade para efeitos de reembolso das despesas efectuadas pelos Estados-Membros com o financiamento dos programas nacionais de luta, erradicação e vigilância das doenças animais e zoonoses constantes do anexo (a seguir designados por «programas»).
 
-2. Antes de 1 de Outubro de 1990, o Conselho, deliberando por maioria qualificada, sob proposta da Comissão, fixará os critérios comunitários aplicáveis à acção prevista no n.º 1. No entanto, relativamente às doenças para que a Comunidade tenha já fixado os critérios comunitários aplicáveis à acção a tomar, os Estados-membros podem submeter à Comissão um programa nos termos do n.º 3, logo após a notificação da presente decisão.
+A lista constante do anexo pode ser alterada pelo procedimento a que se refere o artigo 41.º, em especial no que diz respeito a doenças animais emergentes que representem um risco para a saúde animal e, indirectamente, para a saúde pública, ou à luz de novos conhecimentos epidemiológicos ou científicos.
 
-3. Anualmente, o mais tardar em 1 de Junho e, pela primeira vez, o mais tardar em 1 de Agosto de 1994, os Estados-membros apresentarão à Comissão os programas para os quais pretendem beneficiar de uma participação financeira da Comunidade.
+2. Anualmente, até 30 de Abril, o mais tardar, os Estados-Membros apresentam à Comissão os programas anuais ou plurianuais que terão início no ano seguinte e para os quais pretendem beneficiar de uma participação financeira da Comunidade.
 
-Nessa ocasião, os Estados-membros:
+Os programas apresentados após 30 de Abril não são elegíveis para financiamento no ano seguinte.
 
-i) Fornecerão todas as informações financeiras adequadas;
+Os programas apresentados pelos Estados-Membros devem incluir, pelo menos:
 
-ii) Indicarão o custo previsional de cada programa apresentado;
+a) Uma descrição da situação epidemiológica da doença antes da data de início do programa;
 
-iii) Especificarão, no caso de um programa plurianual, a duração do programa e as estimativas financeiras anuais.
+b) A descrição e a delimitação da zona geográfica e administrativa em que o programa irá ser aplicado;
 
-Os programas apresentados depois de 1 de Junho ou, pela primeira vez, depois de 1 de Agosto de 1994, não podem ser tidos em consideração para um financiamento a título do ano seguinte.
+c) A duração prevista do programa, as medidas a aplicar e o objectivo a atingir no seu termo;
 
-Se um Estado-membro apresentar um programa que abranja vários anos (programa plurianual), as informações acima referidas devem ser fornecidas para o primeiro ano e, eventualmente, para cada ano subsequente.
+d) Uma análise dos custos estimados e dos benefícios esperados do programa.
 
-4. A Comissão procederá à análise dos programas apresentados, tanto do ponto de vista veterinário como do ponto de vista financeiro. Os Estados-membros comunicarão à Comissão todas as informações complementares que esta considerar necessárias para a apreciação do programa. O período de análise dos programas terminará anualmente no dia 1 de Setembro.
+Os critérios pormenorizados, incluindo os que envolvem mais do que um Estado-Membro, serão adoptados pelo procedimento a que se refere o artigo 41.º.
 
-Estas informações complementares serão pedidas pela Comissão o mais tardar em 15 de Julho de cada ano.
+Em cada programa plurianual apresentado pelo Estado-Membro, a informação exigida em conformidade com os critérios mencionados no presente número deve ser fornecida para cada ano de duração do programa.
 
-5. Anualmente, antes de 15 de Outubro e nos termos do procedimento previsto no artigo 42.º, será elaborada uma lista dos programas que podem beneficiar de uma participação financeira da Comunidade a título do ano seguinte, com indicação da taxa e do montante propostos dessa participação em relação a cada programa. Essa decisão terá igualmente em conta as perspectivas de financiamento dos programas em curso a abranger a título de programas plurianuais.
+3. A Comissão pode convidar um Estado-Membro a apresentar um programa plurianual ou, se for caso disso, a prorrogar a duração de um programa anual já apresentado, caso entenda que a realização de um programa plurianual é necessária para garantir uma maior eficácia e eficiência a nível da luta, da erradicação e da vigilância de uma determinada doença, em especial no que diz respeito a possíveis ameaças para saúde animal e, indirectamente, para a saúde pública.
 
-6. Os programas constantes da lista prevista no n.º 5, eventualmente alterados após a análise referida nos n.^os^ 4 e 5, serão aprovados individualmente nos termos do procedimento previsto no artigo 42.º, antes de 1 de Dezembro. Em relação a cada programa, e nos termos do mesmo procedimento, serão determinados o nível da participação financeira da Comunidade, as eventuais condições a que essa participação pode estar sujeita e o seu montante máximo.
+A Comissão poderá coordenar os programas regionais que envolvam mais do que um Estado-Membro, em cooperação com os Estados-Membros em causa.
 
-7. Os programas serão aprovados por períodos de um ano e aplicados entre 1 de Janeiro e 31 de Dezembro de cada ano. Em relação aos programas em curso, os Estados-membros apresentarão à Comissão, antes de 1 de Junho, uma primeira avaliação técnica e financeira de cada um deles. Essa avaliação pode ser acompanhada de um pedido de prosseguimento da acção nos termos do n.º 3. A Comissão informará os Estados-membros da situação no âmbito da adopção da decisão prevista no n.º 5.
+4. A Comissão procederá à análise dos programas apresentados pelos Estados-Membros, tanto do ponto de vista veterinário como do ponto de vista financeiro.
 
-8. Os pedidos de pagamento relativos a despesas efectuadas por um Estado-membro para um programa determinado serão apresentados à Comissão antes de 1 de Junho do ano seguinte àquele em que o programa termina. Em caso de não cumprimento do prazo previsto, a participação financeira da Comunidade será reduzida de 25 % em 1 de Julho, 50 % em 1 de Setembro, 75 % em 1 de Outubro e 100 % em 1 de Novembro do referido ano.
+Os Estados-Membros comunicarão à Comissão as informações complementares pertinentes que esta considerar necessárias para a sua avaliação do programa.
 
-9. A Comissão deliberará sobre a ajuda antes de 15 de Outubro e informará, antes de 1 de Novembro, os Estados-membros reunidos no Comité veterinário permanente da decisão tomada para efeitos de avaliação.
+O prazo de recolha de toda a informação relativa aos programas termina em 15 de Setembro de cada ano.
 
-10. A Comissão, em colaboração com as autoridades nacionais competentes, pode efectuar controlos no local para se certificar da aplicação dos programas que beneficiam de uma participação financeira da Comunidade. Para o efeito, os serviços da Comissão podem verificar, através do controlo de uma percentagem representativa de explorações, se as autoridades competentes controlam o cumprimento da aplicação dos programas.
+5. Anualmente, até 30 de Novembro, o mais tardar, são aprovados pelo procedimento a que se refere o artigo 42.º:
 
-Os controlos acima referidos podem ser realizados em simultâneo com outros controlos a efectuar por peritos da Comissão, em aplicação da legislação veterinária.
+a) Os programas, alterados, se for caso disso, para ter em conta a avaliação prevista no n.º 4;
 
-A Comissão informará os Estados-membros dos resultados dos controlos efectuados.
+b) O nível da participação financeira da Comunidade;
 
-11. As regras de aplicação do presente artigo, nomeadamente as relativas à aplicação do n.º 8, serão adoptadas nos termos do procedimento previsto no artigo 41.º
+c) O limite máximo da participação financeira da Comunidade;
 
-12. Os programas já aprovados pela Comissão ou que sejam aprovados pelo período de 1 de Julho de 1994 a 31 de Dezembro de 1994 continuarão sujeitos ao disposto no artigo 24.º aplicável antes da alteração resultante da Decisão 94/370/CE do Conselho, de 21 de Junho de 1994, que altera a Decisão 90/424/CEE, relativa a determinadas despesas no domínio veterinário ([^22^](http://publications.europa.eu/resource/cellar/a1e09707-b023-49b1-a405-3ede45c7f223.0016.03/DOC_1#E0021)). Todavia, esses programas devem terminar, o mais tardar, em 31 de Dezembro de 1994.
+d) As eventuais condições a que pode estar sujeita a participação financeira da Comunidade.
+
+Os programas são aprovados por um período máximo de seis anos.
+
+6. As alterações aos programas são adoptadas pelo procedimento a que se refere o artigo 42.º.
+
+7. Relativamente a cada programa aprovado, os Estados-Membros apresentam à Comissão os seguintes relatórios:
+
+a) Relatórios técnicos e financeiros intercalares;
+
+b) Anualmente até 30 de Abril, o mais tardar, um relatório técnico pormenorizado que inclua a avaliação dos resultados obtidos e uma descrição pormenorizada das despesas efectuadas no ano anterior.
+
+8. Os pedidos de pagamento relativos às despesas efectuadas por um Estado-Membro a título de um determinado programa no ano anterior devem ser apresentados à Comissão até 30 de Abril, o mais tardar.
+
+Em caso de atraso na apresentação dos pedidos de pagamento, a participação financeira da Comunidade é reduzida em 25 % em 1 de Junho, 50 % em 1 de Agosto, 75 % em 1 de Setembro e 100 % em 1 de Outubro do ano em questão.
+
+Anualmente, até 30 de Outubro, o mais tardar, a Comissão toma uma decisão relativa ao pagamento da participação comunitária, tendo em conta os relatórios técnicos e financeiros apresentados pelo Estado-Membro em conformidade com o n.º 7 do presente artigo.
+
+9. Os peritos da Comissão podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decisão, em conformidade com o artigo 45.º do Regulamento (CE) N.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^22^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0022)).
+
+Na realização desses controlos, os peritos da Comissão podem ser assistidos por um grupo de peritos instituído pelo procedimento a que se refere o artigo 41.º.
+
+10. As normas de execução do presente artigo são aprovadas pelo procedimento a que se refere o artigo 41.º.
+
+11. Os Estados-Membros podem atribuir fundos, no âmbito dos programas operacionais elaborados de acordo com o artigo 17.º do Regulamento (CE) n.º 1198/2006 ([^23^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0023)), para a erradicação das doenças em animais de aquicultura referidas no Anexo.
+
+Os fundos devem ser atribuídos de acordo com os procedimentos previstos no presente artigo, com as seguintes adaptações:
+
+a) A taxa de ajuda deve ser conforme com a taxa estabelecida no Regulamento (CE) n.º 1198/2006;
+
+b) Não é aplicável o n.º 8 do presente artigo.
+
+A erradicação deve ser realizada nos termos do n.º 1 do artigo 38.º da Directiva 2006/88/CE do Conselho, de 24 de Outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos ([^24^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0024)) ou ao abrigo de um programa de erradicação elaborado, aprovado e executado nos termos do n.º 2 do artigo 44.º da referida directiva.
+
+13. No caso dos programas a executar pela Bulgária e pela Roménia em 2007 não são aplicáveis as datas de 1 de Junho, mencionada no n.º 3, de 15 de Julho e 1 de Setembro, mencionadas no n.º 4, e de 15 de Outubro, mencionada no n.º 5.

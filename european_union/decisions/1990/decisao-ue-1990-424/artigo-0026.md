@@ -1,3 +1,3 @@
 ###### Artigo 26.º
 
-Em relação às acções previstas no presente título, o montante das dotações necessárias é determinado anualmente no âmbito do processo orçamental.
+As autorizações orçamentais comunitárias relativas ao co-financiamento dos programas serão efectuadas anualmente. As dotações de autorização das despesas a título dos programas plurianuais serão aprovadas em conformidade com o n.º 3 do artigo 76.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0025)). No que diz respeito aos programas plurianuais, a primeira autorização orçamental terá lugar após a respectiva aprovação. A Comissão atribuirá cada autorização subsequente com base na decisão de concessão de uma participação prevista no n.º 5 do artigo 24.º
