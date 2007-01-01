@@ -10,8 +10,10 @@
 
 5 - Se os bens oferecidos em dação não forem suficientes para o pagamento da dívida exequenda, pode o excedente beneficiar do pagamento em prestações nos termos do presente título.
 
-6 - No caso do indeferimento do pedido ou vencimento das prestações pelo não pagamento de qualquer delas, será o executado notificado de que prosseguirá o processo de execução.
+6 - Caso se vençam as prestações pelo não pagamento de qualquer delas ou logo que notificado o indeferimento do pedido do pagamento em prestações ou da dação em pagamento, prossegue de imediato o processo de execução.
 
 7 - Se o executado só for citado posteriormente, o prazo referido no n.º 2 conta-se a partir da citação.
 
 8 - Nos casos de suspensão da instância, pela pendência de reclamação graciosa, impugnação, recurso judicial ou oposição sobre o objecto da dívida exequenda, pode o executado, no prazo de 15 dias após a notificação da decisão neles proferida, requerer o pagamento em prestações ou solicitar a dação em pagamento.
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
