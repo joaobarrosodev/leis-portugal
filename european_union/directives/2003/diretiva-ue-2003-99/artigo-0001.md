@@ -1,6 +1,4 @@
-### CAPÍTULO I DISPOSIÇÕES INTRODUTÓRIAS — Artigo 1.o
-
-Objecto e âmbito de aplicação
+###### Artigo 1.º — Objecto e âmbito de aplicação
 
 1. O objecto da presente directiva consiste em assegurar a vigilância adequada das zoonoses, dos agentes zoonóticos e das resistências antimicrobianas conexas, bem como uma adequada investigação epidemiológica dos focos patogénicos de origem alimentar, de forma a que possam ser recolhidas na Comunidade as informações necessárias para permitir avaliar as tendências e origens pertinentes.
 
