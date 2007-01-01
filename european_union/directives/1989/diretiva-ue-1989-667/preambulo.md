@@ -1,42 +1,26 @@
-**Décima segunda Directiva 89/667/CEE do Conselho, de 21 de Dezembro de 1989, em matéria de direito das sociedades relativa às sociedades de responsabilidade limitada com um único sócio** *Jornal Oficial nº L 395 de 30/12/1989 p. 0040 - 0042 Edição especial finlandesa: Capítulo 17 Fascículo 1 p. 0103 Edição especial sueca: Capítulo 17 Fascículo 1 p. 0103*
+de 21 de Dezembro de 1989
 
-DÉCIMA SEGUNDA DIRECTIVA DO CONSELHO de 21 de Dezembro de 1989 em matéria de direito das sociedades relativa às sociedades de responsabilidade limitada com um único sócio (89/667/CEE)
+em matéria de direito das sociedades relativa às sociedades de responsabilidade limitada com um único sócio
+
+(89/667/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 54º,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 54.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0003)),
 
-Considerando que é necessário coordenar, de modo a torná-las equivalentes, determinadas garantias que são exigidas, nos Estados-membros, às sociedades, na acepção do segundo parágrafo do artigo 58º do Tratado, a fim de proteger os interesses tanto dos sócios como de terceiros;
+Considerando que é necessário coordenar, de modo a torná-las equivalentes, determinadas garantias que são exigidas, nos Estados-membros, às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de proteger os interesses tanto dos sócios como de terceiros;
 
-Considerando que, neste domínio, por um lado, as Directivas 68/151/CEE (4) e 78/660/CEE (5), com a última redacção que lhes foi dada pelo Acto de Adesão de Espanha e de Portugal, e a Directiva 83/349/CEE (6), com a última redacção que lhe foi dada pelo Acto de Adesão de Espanha e de Portugal, relativas à publicidade, validade das obrigações e invalidade da sociedade, bem como às contas anuais e às contas consolidadas, são aplicáveis ao conjunto das sociedades de capitais; que, por outro, as Directivas 77/91//CEE (7) e 78/855/CEE (8), com a última redacção que lhes foi dada pelo Acto de Adesão de Espanha e de Portugal, e a Directiva 82/891/CEE (9), relativas à constituição e ao capital, bem como às fusões e às cisões, só são aplicáveis às sociedades anónimas;
+Considerando que, neste domínio, por um lado, as Directivas 68/151/CEE ([^4^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0004)) e 78/660/CEE ([^5^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0005)), com a última redacção que lhes foi dada pelo Acto de Adesão de Espanha e de Portugal, e a Directiva 83/349/CEE ([^6^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0006)), com a última redacção que lhe foi dada pelo Acto de Adesão de Espanha e de Portugal, relativas à publicidade, validade das obrigações e invalidade da sociedade, bem como às contas anuais e às contas consolidadas, são aplicáveis ao conjunto das sociedades de capitais; que, por outro, as Directivas 77/91/CEE ([^7^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0007)) e 78/855/CEE ([^8^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0008)), com a última redacção que lhes foi dada pelo Acto de Adesão de Espanha e de Portugal, e a Directiva 82/891/CEE ([^9^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0009)), relativas à constituição e ao capital, bem como às fusões e às cisões, só são aplicáveis às sociedades anónimas;
 
-Considerando que, pela sua resolução de 3 de Novembro de 1986, o Conselho adoptou, em 3 de Novembro de 1986, o programa de acção para as pequenas e médias empresas (PME) (10);
+Considerando que, pela sua resolução de 3 de Novembro de 1986, o Conselho adoptou, em 3 de Novembro de 1986, o programa de acção para as pequenas e médias empresas (PME) ([^10^](http://publications.europa.eu/resource/cellar/91221671-6801-44a0-8695-3ff5ff03041f.0018.03/DOC_1#E0010));
 
 Considerando que as reformas introduzidas em algumas legislações nacionais, no decurso dos últimos anos, com o objectivo de permitir a existência de sociedades de responsabilidade limitada com um único sócio, deram origem a disparidades entre as legislações dos Estados-membros;
-
-¹
-
-¹
-
-¹
-
-¹
-
-¹
-
-¹
-
-¹
-
-¹
-
-¹
 
 Considerando que é conveniente prever a criação de um instrumento jurídico que permita a limitação da responsabilidade do empresário individual, em toda a Comunidade, sem prejuízo das legislações dos Estados-membros que, em casos excepcionais, impõem a responsabilidade desse empresário relativamente às obrigações da empresa;
 
