@@ -4,7 +4,9 @@
 
 — 2 % do prémio para a colheita de 2002,
 
-— 3 % do prémio para as colheitas de 2003 e 2004.
+— 3 % do prémio para as colheitas de 2003 e 2004,
+
+— 3 % do prémio para a colheita de 2005.
 
 2. O Fundo financia acções nos seguintes domínios:
 

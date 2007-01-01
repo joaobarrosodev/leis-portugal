@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 42.º e 43.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#E0003)),
 
 Considerando que o funcionamento e o desenvolvimento do mercado comum para os produtos agrícolas devem ser acompanhados pelo estabelecimento de uma política agrícola comum, e que esta deve, nomeadamente, incluir uma organização comum de mercado que pode tomar diversas formas conforme os produtos;
 
@@ -42,12 +42,12 @@ Considerando que as circunstâncias imprevistas do mercado podem tornar necessá
 
 Considerando que a realização do mercado único seria comprometida pela concessão de certas ajudas; que, em consequência, convém que as disposições do Tratado que permitem apreciar os auxílios concedidos pelos Estados-membros e proibir aqueles que são incompatíveis com o mercado comum sejam aplicáveis no sector do tabaco;
 
-Considerando que é necessário prever a responsabilidade financeira da Comunidade em relação às despesas efectuadas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento, nos termos do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^4^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0004));
+Considerando que é necessário prever a responsabilidade financeira da Comunidade em relação às despesas efectuadas pelos Estados-membros em consequência das obrigações resultantes da aplicação do presente regulamento, nos termos do Regulamento (CEE) n.º 729/70 do Conselho, de 21 de Abril de 1970, relativo ao financiamento da política agrícola comum ([^4^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#E0004));
 
 Considerando que a experiência adquirida revelou ser indispensável um reforço do controlo no sector do tabaco, e que, eventualmente, certos poderes de controlo poderiam ser atribuídos a uma agência de controlo autónoma, para fazer face às exigências específicas deste mercado;
 
 Considerando que a organização comum de mercado no sector do tabaco deve ter em conta, paralelamente e de maneira adequada, os objectivos previstos nos artigos 39.º e 110.º do Tratado;
 
-Considerando que a transição do regime instituído pelo Regulamento (CEE) n.º 727/70 do Conselho, de 21 de Abril de 1970, que estabelece uma organização comum de mercado no sector do tabaco em rama ([^5^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#E0005)), para o regime previsto no presente regulamento, deve efectuar-se nas melhores condições; que, para tal, podem revelar-se necessárias medidas transitórias; que, além disso, convém que o novo regime só seja aplicável a partir da colheita de 1993,
+Considerando que a transição do regime instituído pelo Regulamento (CEE) n.º 727/70 do Conselho, de 21 de Abril de 1970, que estabelece uma organização comum de mercado no sector do tabaco em rama ([^5^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#E0005)), para o regime previsto no presente regulamento, deve efectuar-se nas melhores condições; que, para tal, podem revelar-se necessárias medidas transitórias; que, além disso, convém que o novo regime só seja aplicável a partir da colheita de 1993,
 
 ADOPTOU O PRESENTE REGULAMENTO:

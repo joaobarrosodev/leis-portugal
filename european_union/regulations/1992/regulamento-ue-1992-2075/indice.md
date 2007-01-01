@@ -78,14 +78,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0001)) JO n.º C 295 de 14. 11. 1991, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0001)) JO n.º C 295 de 14. 11. 1991, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0002)) JO n.º C 94 de 13. 4. 1992.
+> ([^2^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0002)) JO n.º C 94 de 13. 4. 1992.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0003)) JO n.º C 98 de 21. 4. 1992, p. 18.
+> ([^3^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0003)) JO n.º C 98 de 21. 4. 1992, p. 18.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0004)) JO n.º L 94 de 28. 4. 1970, p. 13. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2048/88 (JO n.º L 185 de 15. 7. 1988, p. 1.).
+> ([^4^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0004)) JO n.º L 94 de 28. 4. 1970, p. 13. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2048/88 (JO n.º L 185 de 15. 7. 1988, p. 1.).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0005)) JO n.º L 94 de 28. 4. 1970, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 860/92 (JO n.º L 91 de 7. 4. 1992, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0005)) JO n.º L 94 de 28. 4. 1970, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 860/92 (JO n.º L 91 de 7. 4. 1992, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/18b707d2-be91-4de4-a34c-188a0049b0a1.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^6^](http://publications.europa.eu/resource/cellar/8044d9b0-55ea-4be7-bfa4-1abfc4d24e41.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
