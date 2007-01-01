@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3.º
 
 1. Cada Estado-membro reconhecerá a validade dos certificados de condução em vigor do grupo A do anexo I para a navegação nas vias navegáveis de carácter marítimo mencionadas no anexo II como se ele próprio os tivesse emitido.
 

@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 Para efeitos da presente directiva, os certificados de condução nacionais para o transporte de mercadorias e de passageiros por navegação interior, tal como mencionados no anexo I, são classificados da seguinte forma:
 
