@@ -8,7 +8,7 @@
 
 4. Sempre que verificar, com base, quer nos relatórios referidos no n.º 2 quer noutras informações, que as empresas de seguros comunitárias não beneficiam num país terceiro de um tratamento nacional que proporcione possibilidades de concorrência idênticas às das empresas de seguros nacionais e que as condições de acesso efectivo ao mercado não se encontram preenchidas, a Comissão pode entabular negociações destinadas a obviar a essa situação.
 
-No caso descrito no primeiro parágrafo, pode igualmente ser decidido, em qualquer altura e em paralelo com a realização de negociações, nos termos do artigo 5.º da Decisão 1999/468/CE ([^14^](http://publications.europa.eu/resource/cellar/f5052d7c-583b-45b4-9d2f-eec7ecb548b8.0017.03/DOC_1#E0016)), tendo em conta o n.º 3 do artigo 7.º e o artigo 8.º, que as autoridades competentes dos Estados-Membros devam limitar ou suspender as suas decisões sobre:
+No caso descrito no primeiro parágrafo, pode igualmente ser decidido, em qualquer altura e em paralelo com a realização de negociações, nos termos do artigo 5.º da Decisão 1999/468/CE ([^14^](http://publications.europa.eu/resource/cellar/53a5d822-2607-44e2-ae50-784faae72922.0018.03/DOC_1#E0014)), tendo em conta o n.º 3 do artigo 7.º e o artigo 8.º, que as autoridades competentes dos Estados-Membros devam limitar ou suspender as suas decisões sobre:
 
 a) Pedidos de autorização pendentes no momento da decisão ou apresentados posteriormente;
 

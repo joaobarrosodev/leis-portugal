@@ -52,7 +52,11 @@ a) Adoptem uma das seguintes formas:
 
 — no que diz respeito à República da Eslovénia:«*delniška družba*», «*družba za vzajemno zavarovanje*»;
 
-— no que diz respeito à República Eslovaca:«*akciová spoločnosť*».
+— no que diz respeito à República Eslovaca:«*akciová spoločnosť*»;
+
+— no que diz respeito à Bulgária: «*акционерно дружество*»;
+
+— no que diz respeito à Roménia: «*societăți pe acțiuni*», «*societăți mutuale*».
 
 b) Limitem o seu objecto social à actividade seguradora e às operações que dela directamente decorrem, com exclusão de qualquer outra actividade comercial;
 
