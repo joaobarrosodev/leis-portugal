@@ -2,7 +2,7 @@
 
 1. O único processo de insolvência em que uma marca comunitária pode ser incluída é aquele que tenha sido iniciado no Estado-Membro em cujo território se situa o principal centro de interesses do devedor.
 
-No entanto, quando o devedor for uma empresa de seguros ou uma instituição de crédito na acepção das Directivas 2001/17/CE ([^7^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#E0011)) e 2001/24/CE ([^8^](http://publications.europa.eu/resource/cellar/44c415a0-cb1a-49b7-ba96-b68f6fd03163.0017.03/DOC_1#E0012)), respectivamente, uma marca comunitária só pode ser incluída num processo de insolvência instaurado no Estado-Membro em que a empresa ou instituição tiver sido autorizada.
+No entanto, quando o devedor for uma empresa de seguros ou uma instituição de crédito na acepção das Directivas 2001/17/CE ([^7^](http://publications.europa.eu/resource/cellar/cb864571-9ac5-41ac-8f5d-391d2f0870f6.0018.03/DOC_1#E0007)) e 2001/24/CE ([^8^](http://publications.europa.eu/resource/cellar/cb864571-9ac5-41ac-8f5d-391d2f0870f6.0018.03/DOC_1#E0008)), respectivamente, uma marca comunitária só pode ser incluída num processo de insolvência instaurado no Estado-Membro em que a empresa ou instituição tiver sido autorizada.
 
 2. Em caso de co-titularidade de uma marca comunitária, o n.º 1 é aplicável à parte do co-proprietário.
 

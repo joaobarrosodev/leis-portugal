@@ -1,6 +1,6 @@
 ###### Artigo [►M5](http://publications.europa.eu/resource/celex/32004R0422) 159.ºA◄ — Disposições relativas ao alargamento da Comunidade
 
-1. A partir da data da adesão da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Eslovénia e da Eslováquia, adiante designados «novos Estados-Membros», as marcas comunitárias registadas ou requeridas nos termos do presente regulamento antes da data da adesão devem ser tornadas extensivas ao território desses Estados-Membros, a fim de produzir os mesmos efeitos em toda a Comunidade.
+1. A partir da data da adesão da Bulgária, da República Checa, da Estónia, de Chipre, da Letónia, da Lituânia, da Hungria, de Malta, da Polónia, da Roménia, da Eslovénia e da Eslováquia, adiante designados «novos Estados‐Membros», as marcas comunitárias registadas ou requeridas nos termos do presente regulamento antes da respectiva data de adesão devem ser tornadas extensivas ao território desses Estados‐Membros, a fim de produzir os mesmos efeitos em toda a Comunidade.
 
 2. O registo de uma marca comunitária cujo pedido tenha sido apresentado antes da data da adesão não pode ser recusado com base em nenhum dos motivos absolutos de recusa enumerados no n.º 1 do artigo 7.º, se esses motivos apenas se tiverem tornado aplicáveis devido à adesão de um novo Estado-Membro.
 
