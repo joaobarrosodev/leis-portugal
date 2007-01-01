@@ -225,3 +225,5 @@
 [Artigo 87.º — Remissão](artigo-0087.md)
 
 [Artigo 88.º — Entrada em vigor e produção de efeitos](artigo-0088.md)
+
+[Assinatura](assinatura.md)
