@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-06-26 | Regulamento (CE) n° 1264/1999 do Conselho de 21 de Junho de 1999 |
 | 2000-01-01 | leis-portugal (ato por identificar) |
+| 2007-01-01 | leis-portugal (ato por identificar) |
