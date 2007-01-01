@@ -4,9 +4,9 @@
 
 — O quadro seguinte estabelece uma série de coeficientes de equivalência indicativos. Sempre que um Estado-Membro utilize coeficientes de equivalência com rácios diferentes dos constantes do quadro, tais coeficientes devem basear-se em critérios objectivamente justificáveis e ser tornados públicos.
 
-| Classe do veículo [(^1^)](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0021) | Coeficientes de equivalência |  |  |
+| Classe do veículo [(^1^)](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0021) | Coeficientes de equivalência |  |  |
 | --- | --- | --- | --- |
-| Reparação estrutural [(^2^)](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0022) | Investimentos | Manutenção anual |  |
+| Reparação estrutural [(^2^)](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0022) | Investimentos | Manutenção anual |  |
 | entre 3,5 t e 7,5 t, Classe 0 | 1 | 1 | 1 |
 | > 7,5 t, Classe I | 1,96 | 1 | 1 |
 | > 7,5 t, Classe II | 3,47 | 1 | 1 |

@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-a) «Rede rodoviária transeuropeia», a rede rodoviária definida na Secção 2 do anexo I da Decisão n.º 1692/96/CE do Parlamento Europeu e do Conselho, de 23 de Julho de 1996, relativa às orientações comunitárias para o desenvolvimento da rede transeuropeia de transportes ([^10^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0010)), tal como ilustrada nos mapas. Os mapas remetem para as secções correspondentes mencionadas no dispositivo e/ou no anexo II a essa decisão;
+a) «Rede rodoviária transeuropeia», a rede rodoviária definida na Secção 2 do anexo I da Decisão n.º 1692/96/CE do Parlamento Europeu e do Conselho, de 23 de Julho de 1996, relativa às orientações comunitárias para o desenvolvimento da rede transeuropeia de transportes ([^10^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0010)), tal como ilustrada nos mapas. Os mapas remetem para as secções correspondentes mencionadas no dispositivo e/ou no anexo II a essa decisão;
 
 a-A) «Custos de construção», os custos relacionados com a construção, incluindo, se for caso disso, os custos de financiamento de:
 
@@ -30,6 +30,6 @@ e) Veículo da categoria «EURO 0», «EURO I», «EURO II», «EURO III», «EU
 
 f) «Categoria de veículo», a categoria na qual um veículo é classificado segundo o número de eixos, as dimensões ou o peso, ou qualquer outro factor de classificação dos veículos consoante os danos causados às estradas, designadamente o sistema de classificação por danos causados às estradas estabelecido no anexo IV, desde que o sistema de classificação utilizado se baseie nas características dos veículos que figuram na documentação do veículo utilizada em todos os Estados-Membros ou que são claramente visíveis;
 
-g) «Contrato de concessão», uma concessão de obras públicas ou uma concessão de serviços, conforme definidas no artigo 1.º da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^11^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#E0011));
+g) «Contrato de concessão», uma concessão de obras públicas ou uma concessão de serviços, conforme definidas no artigo 1.º da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^11^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0011));
 
 h) «Portagem concessionada», uma portagem cobrada por um concessionário ao abrigo de um contrato de concessão.

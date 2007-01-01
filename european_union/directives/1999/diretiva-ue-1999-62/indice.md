@@ -100,32 +100,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0001)) JO C 59 de 26.2.1997, p. 9.
+> ([^1^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0001)) JO C 59 de 26.2.1997, p. 9.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0002)) JO C 206 de 7.7.1997, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0002)) JO C 206 de 7.7.1997, p. 17.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0003)) Parecer emitido em 3 de Junho de 1999 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0003)) Parecer emitido em 3 de Junho de 1999 (ainda não publicado no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Julho de 1997 (JO C 286 de 22.9.1997, p. 217), posição comum do Conselho de 18 de Janeiro de 1999 (JO C 58 de 1.3.1999, p. 1) e decisão do Parlamento Europeu de 7 de Maio de 1999 (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Julho de 1997 (JO C 286 de 22.9.1997, p. 217), posição comum do Conselho de 18 de Janeiro de 1999 (JO C 58 de 1.3.1999, p. 1) e decisão do Parlamento Europeu de 7 de Maio de 1999 (ainda não publicada no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0005)) JO L 316 de 31.10.1992, p. 12. Directiva com a última redacção que lhe foi dada pela Directiva 94/74/CE (JO L 365 de 31.12.1994, p. 46).
+> ([^5^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0005)) JO L 316 de 31.10.1992, p. 12. Directiva com a última redacção que lhe foi dada pela Directiva 94/74/CE (JO L 365 de 31.12.1994, p. 46).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0006)) JO L 316 de 31.10.1992, p. 19. Directiva alterada pela Directiva 94/74/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0006)) JO L 316 de 31.10.1992, p. 19. Directiva alterada pela Directiva 94/74/CE.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0007)) Colectânea 1995, p. I-1827.
+> ([^7^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0007)) Colectânea 1995, p. I-1827.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0008)) JO L 279 de 12.11.1993, p. 32.
+> ([^8^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0008)) JO L 279 de 12.11.1993, p. 32.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0009)) JO L 359 de 31.12.1998, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0009)) JO L 359 de 31.12.1998, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0010)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão n.º 884/2004/CE (JO L 167 de 30.4.2004, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0010)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão n.º 884/2004/CE (JO L 167 de 30.4.2004, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
+> ([^11^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0012)) JO L 368 de 17.12.1992, p. 38.
+> ([^12^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0012)) JO L 368 de 17.12.1992, p. 38.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0013)) JO L 370 de 31.12.1985, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 432/2004 da Comissão (JO L 71 de 10.3.2004, p. 3).
+> ([^13^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0013)) JO L 370 de 31.12.1985, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 432/2004 da Comissão (JO L 71 de 10.3.2004, p. 3).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0019)) Estas disposições, juntamente com a flexibilidade permitida quanto à forma como os custos são amortizados no tempo (ver terceiro travessão do ponto 2.1), proporcionam uma margem considerável de fixação das portagens a níveis aceitáveis para os utilizadores e adaptados aos objectivos específicos da política de transportes de cada Estado-Membro.
+> ([^14^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0019)) Estas disposições, juntamente com a flexibilidade permitida quanto à forma como os custos são amortizados no tempo (ver terceiro travessão do ponto 2.1), proporcionam uma margem considerável de fixação das portagens a níveis aceitáveis para os utilizadores e adaptados aos objectivos específicos da política de transportes de cada Estado-Membro.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5cbf78f8-3cd1-42d1-905b-9bf85b53dedb.0017.03/DOC_1#src.E0020)) A aplicação de coeficientes de equivalência pelos Estados-Membros pode ter em conta a construção de eixos rodoviários realizada em diversas fases ou segundo uma abordagem de «longo ciclo de vida».
+> ([^15^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0020)) A aplicação de coeficientes de equivalência pelos Estados-Membros pode ter em conta a construção de eixos rodoviários realizada em diversas fases ou segundo uma abordagem de «longo ciclo de vida».

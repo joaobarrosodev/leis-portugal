@@ -6,6 +6,10 @@
 
 taxe de circulation sur les véhicules automobiles/verkeers- belasting op de autovoertuigen,
 
+— *Bulgária*:
+
+данък върху превозните средства,
+
 — *República Checa*:
 
 silniční daň,
@@ -24,7 +28,7 @@ raskeveokimaks,
 
 — *Grécia*:
 
-Τέλη κυκλοφορίας
+Τέλη κυκλοφορίας,
 
 — *Espanha*:
 
@@ -34,7 +38,7 @@ b) *impuesto sobre actividades económicas* (apenas no que diz respeito aos mont
 
 — *França*:
 
-a) taxe spéciale sur certains véhicules routiers
+a) taxe spéciale sur certains véhicules routiers,
 
 b) taxe différentielle sur les véhicules à moteur,
 
@@ -44,7 +48,7 @@ vehicle excise duty,
 
 — *Itália*:
 
-a) tassa automobilistica
+a) tassa automobilistica,
 
 b) addizionale del 5 % sulla tassa automobilistica,
 
@@ -58,7 +62,7 @@ transportlīdzekļa ikgadējā nodeva,
 
 — *Lituânia*:
 
-a) Transporto priemonių savininkų ar valdytojų naudotojo mokestis;
+a) Transporto priemonių savininkų ar valdytojų naudotojo mokestis,
 
 b) Mokestis už Lietuvoje įregistruotas krovinines transporto priemones,
 
@@ -91,6 +95,10 @@ podatek od środków transportowych,
 a) imposto de camionagem,
 
 b) imposto de circulação,
+
+— *Roménia*:
+
+Taxa asupra mijloacelor de transport,
 
 — *Eslovénia*:
 
