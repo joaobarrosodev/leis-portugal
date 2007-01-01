@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-10-28 | Regulamento (CE) n.° 1860/2004 da Comissão, de 6 de Outubro de 2004 |
+| 2007-01-01 | REGULAMENTO (CE) N. o 1998/2006 |
