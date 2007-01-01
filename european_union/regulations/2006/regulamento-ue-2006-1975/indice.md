@@ -144,16 +144,20 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+## ANEXO
+
+[DESCRIÇÃO INDICATIVA DAS INFORMAÇÕES NECESSÁRIAS PARA UMA PISTA DE CONTROLO SUFICIENTE](anexo/descricao-indicativa-das-informacoes-necessarias-para-uma-pi.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc1-L_2006368PT.01007401-E0001) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0001)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc2-L_2006368PT.01007401-E0002) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1405/2006 ([JO L 265 de 26.9.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_265_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1405/2006 (JO L 265 de 26.9.2006, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc3-L_2006368PT.01007401-E0003) [JO L 141 de 30.4.2004, p. 18](http://publications.europa.eu/resource/oj/JOL_2004_141_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 659/2006 ([JO L 116 de 29.4.2006, p. 20](http://publications.europa.eu/resource/oj/JOL_2006_116_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 659/2006 (JO L 116 de 29.4.2006, p. 20).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc4-L_2006368PT.01007401-E0004) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 320/2006 ([JO L 58 de 28.2.2006, p. 42](http://publications.europa.eu/resource/oj/JOL_2006_058_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0004)) JO L 209 de 11.8.2005, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 320/2006 (JO L 58 de 28.2.2006, p. 42).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc5-L_2006368PT.01007401-E0005) Ver página 15 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0005)) Ver página 15 do presente Jornal Oficial.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntc6-L_2006368PT.01007401-E0006) [JO L 345 de 20.11.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_345_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#src.E0006)) JO L 345 de 20.11.2004, p. 1.

@@ -10,7 +10,7 @@ Se a diferença for superior a 20 % da superfície determinada, não será conce
 
 Se a diferença for superior a 50 %, o beneficiário será adicionalmente excluído da ajuda no montante correspondente à diferença entre a superfície declarada e a superfície determinada em conformidade com o n.º 3 do artigo 50.º do Regulamento (CE) n.º 796/2004.
 
-4. Em derrogação ao n.º 2 e ao primeiro parágrafo do n.º 3, no que respeita aos beneficiários em Estados-Membros que apliquem o regime de pagamento único por superfície previsto no artigo 143.º-B do Regulamento (CE) n.º 1782/2003, as reduções e exclusões a aplicar serão calculadas em conformidade com o n.º 1, primeiro e segundo parágrafos, do artigo 138.º do Regulamento (CE) n.º 1973/2004 [([^6])](http://publications.europa.eu/resource/cellar/fda85791-2736-409a-afd3-1406e30cfca1.0016.03/DOC_1#ntr6-L_2006368PT.01007401-E0006).
+4. Em derrogação ao n.º 2 e ao primeiro parágrafo do n.º 3, no que respeita aos beneficiários em Estados-Membros que apliquem o regime de pagamento único por superfície previsto no artigo 143.º-B do Regulamento (CE) n.º 1782/2003, as reduções e exclusões a aplicar serão calculadas em conformidade com o n.º 1, primeiro e segundo parágrafos, do artigo 138.º do Regulamento (CE) n.º 1973/2004 ([^6^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#E0006)).
 
 5. Se a diferença entre a superfície declarada e a superfície determinada em conformidade com o n.º 3 do artigo 50.º do Regulamento (CE) n.º 796/2004 resultar de irregularidades cometidas deliberadamente, o beneficiário não receberá ajuda a que teria direito de acordo com esse artigo no que respeita ao exercício FEADER em questão relativamente à medida «superfície» em causa.
 
