@@ -1,4 +1,4 @@
-###### Artigo 10o
+###### Artigo 10.º
 
 O prazo de validade das autorizações de admissão com franquia é de seis meses.
 

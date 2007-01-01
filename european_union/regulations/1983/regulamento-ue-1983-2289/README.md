@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-08-11 | Regulamento (CEE) nº 2289/83 da Comissão, de 29 de Julho de 1983 |
+| 2007-01-01 | REGULAMENTO (CEE) N.O 1746/85 e mais 6 atos |

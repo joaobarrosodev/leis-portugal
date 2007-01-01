@@ -2,58 +2,76 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o](artigo-0001-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-### CAPÍTULO I — DISPOSIÇÕES APLICÁVEIS ÀS IMPORTAÇÕES EFECTUADAS POR INSTITUIÇÕES OU ORGANIZAÇÕES
+## CAPÍTULO I
 
-[TÍTULO I — DISPOSIÇÕES GERAIS](titulo-i.md)
+### DISPOSIÇÕES APLICÁVEIS ÀS IMPORTAÇÕES EFECTUADAS POR INSTITUIÇÕES OU ORGANIZAÇÕES
 
-[Artigo 2o](artigo-0002-o.md)
+## TÍTULO I
 
-[Artigo 3o](artigo-0003-o.md)
+### DISPOSIÇÕES GERAIS
 
-## TÍTULO II — DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO FRANQUIA DE OBJECTOS AO ABRIGO DO PRIMEIRO PARÁGRAFO DO ARTIGO 71o DO REGULAMENTO DE BASE
+## A.
 
-[Artigo 4o](artigo-0004-o.md)
+### Obrigações da instituição ou organização destinatária
 
-## TÍTULO III — DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE OBJECTOS AO ABRIGO DO No 1 DO ARTIGO 72o DO REGULAMENTO DE BASE
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 5o](artigo-0005-o.md)
+## B.
 
-[Artigo 6o](artigo-0006-o.md)
+### Disposições aplicáveis no caso de empréstimo, aluguer ou cessão.
 
-[Artigo 7o](artigo-0007-o.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 8o](artigo-0008-o.md)
+## TÍTULO II
 
-[Artigo 9o](artigo-0009-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO FRANQUIA DE OBJECTOS AO ABRIGO DO PRIMEIRO PARÁGRAFO DO ARTIGO 71.º DO REGULAMENTO DE BASE
 
-[Artigo 10o](artigo-0010-o.md)
+[Artigo 4.º](artigo-0004.md)
 
-## TÍTULO IV — DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE OBJECTOS AO ABRIGO DO ARTIGO 74o DO REGULAMENTO DE BASE
+## TÍTULO III
 
-[Artigo 11o](artigo-0011-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE OBJECTOS AO ABRIGO DO N.º 1 DO ARTIGO 72.º DO REGULAMENTO DE BASE
 
-[Artigo 12o](artigo-0012-o.md)
+[Artigo 6.º](artigo-0006.md)
 
-[TÍTULO V](titulo-v.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 13o](artigo-0013-o.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 14o](artigo-0014-o.md)
+## TÍTULO V
 
-[Artigo 15o](artigo-0015-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE PEÇAS SOBRESSELENTES, DE ELEMENTOS OU DE ACESSÓRIOS ESPECÍFICOS E DE FERRAMENTAS AO ABRIGO DO SEGUNDO PARÁGRAFO DO ARTIGO 71.º E DO N.º 2 DO ARTIGO 72.º DO REGULAMENTO DE BASE
 
-### CAPÍTULO II — IMPORTAÇÕES EFECTUADAS POR CEGOS E OUTRAS DISPOSIÇÕES APLICÁVEIS A PESSOAS DEFICIENTES
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 18o](artigo-0018-o.md)
+## CAPÍTULO II
 
-### CAPÍTULO III — DISPOSIÇÕES FINAIS
+### IMPORTAÇÕES EFECTUADAS POR CEGOS E OUTRAS DISPOSIÇÕES APLICÁVEIS A PESSOAS DEFICIENTES
 
-[Artigo 19o](artigo-0019-o.md)
+[Artigo 16.º](artigo-0016.md)
 
-[Artigo 20o](artigo-0020-o.md)
+[Artigo 17.º](artigo-0017.md)
+
+[Artigo 18.º](artigo-0018.md)
+
+## CAPÍTULO III
+
+### DISPOSIÇÕES FINAIS
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#src.E0001)) JO n.º L 105 de 23. 4. 1983, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#src.E0002)) JO n.º L 134 de 31. 5. 1979, p. 8.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/6e6d27e1-7012-417b-8dd9-f49805bd1b54.0017.03/DOC_1#src.E0003)) JO n.º L 318 de 13. 12. 1979, p. 27.
