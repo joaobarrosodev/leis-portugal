@@ -1,0 +1,17 @@
+###### Artigo 4.º
+
+1. Com base nos critérios estabelecidos no anexo III (fase 1) e nas informações científicas pertinentes, cada Estado-membro proporá uma lista dos sítios, indicando os tipos de *habitats* naturais do anexo I e as espécies do anexo II (nativas do seu território) que tais sítios alojam. No caso das espécies animais que ocupam vastas zonas, esses sítios corresponderão a locais dentro da área de repartição natural das referidas espécies que representem os elementos físicos ou biológicos essenciais à sua vida ou reprodução. No caso das espécies aquáticas que ocupam vastas zonas, esses sítios apenas serão propostos quando for possível identificar com clareza uma zona que apresente os elementos físicos e biológicos essenciais à sua vida ou reprodução. Os Estados-membros proporão, se necessário, adaptações à referida lista em função dos resultados da vigilância a que se refere o artigo 11.º
+
+A lista será enviada à Comissão nos três anos subsequentes à notificação da directiva, ao mesmo tempo que as informações relativas a cada sítio. Tais informações compreenderão um mapa do sítio, a sua denominação, localização e extensão, bem como os dados resultantes da aplicação dos critérios especificados no anexo III (fase 1), e serão fornecidas com base num formulário elaborado pela Comissão segundo o procedimento a que se refere o artigo 21.º
+
+2. Com base nos critérios constantes do anexo III (fase 2) e no âmbito de cada uma das [**►M3**](http://publications.europa.eu/resource/celex/306L0105) nove**◄** regiões biogeográficas a que se refere a alínea c), subalínea iii), do artigo 1.º e do conjunto do território a que se refere o n.º 1 do artigo 2.º, a Comissão elaborará, em concertção com cada Estado-membro, e a partir das listas dos Estados-membros, um projecto de lista dos sítios de importância comunitária do qual constarão os que integrem um ou mais tipos de *habitats* naturais prioritários ou uma ou mais espécies prioritárias.
+
+Os Estados-membros cujos sítios que integrem tipos de *habitats* naturais e espécies prioritários representem mais de 5 % do território nacional podem, mediante acordo da Comissão, solicitar que os critérios referidos no anexo III (fase 2) sejam aplicados com mais flexibilidade na selecção do conjunto dos sítios de importância comunitária existentes no seu território.
+
+A lista dos sítios seleccionados como de importância comunitária, que indique os que integram um ou mais tipos de *habitats* naturais prioritários ou uma ou mais espécies prioritárias, será elaborada pela Comissão segundo o procedimento a que se refere o artigo 21.º
+
+3. A lista referida no número anterior será elaborada num prazo máximo de seis anos a contar da notificação da presente directiva.
+
+4. A partir do momento em que um sítio de importância comunitária tenha sido reconhecido nos termos do procedimento previsto no n.º 2, o Estado-membro em causa designará esse sítio como zona especial de conservação, o mais rapidamente possível e num prazo de seis anos, estabelecendo prioridades em função da importância dos sítios para a manutenção ou o restabelecimento do estado de conservação favorável de um tipo ou mais de *habitats* naturais a que se refere o anexo I ou de uma ou mais espécies a que se refere o anexo II e para a coerência da rede Natura 2000, por um lado, e em função das ameaças de degradação e de destruição que pesam sobre esses sítios, por outro.
+
+5. Logo que um sítio seja inscrito na lista prevista no terceiro parágrafo do n.º 2 ficará sujeito ao disposto nos n.^os^ 2, 3 e 4 do artigo 6.º

@@ -1,0 +1,7 @@
+###### Artigo 17.º
+
+1. De seis em seis anos, a contar do termo do prazo previsto no artigo 23.º, os Estados-membros elaborarão um relatório sobre a aplicação das disposições tomadas no âmbito da presente directiva. Este relatório compreenderá nomeadamente informações relativas às medidas de conservação referidas no n.º 1 do artigo 6.º, bem como a avaliação da incidência dessas medidas sobre o estado de conservação dos tipos de *habitat* do anexo I e das espécies do anexo II e os principais resultados da vigilância referida no artigo 11.º Este relatório, conforme ao modelo do relatório elaborado pelo comité, será enviado à Comissão e posto à disposição do público.
+
+2. A Comissão elaborará um relatório de síntese com base nos relatórios referidos no n.º 1. Este relatório comportará uma avaliação adequada dos progressos realizados e, em especial, do contributo da rede Natura 2000 para a realização dos objectivos especificados no artigo 3.º A parte do projecto de relatório relativa às informações fornecidas por um Estado-membro será apresentada para verificação às autoridades competentes do Estado-membro em causa. A versão definitiva do relatório será publicada pela Comissão, após ter sido submetida ao comité e o mais tardar dois anos após a recepção dos relatórios referidos no n.º 1, e enviada aos Estados-membros, ao Parlamento, ao Conselho e ao Comité Económico e Social.
+
+3. Os Estados-membros poderão assinalar as zonas designadas ao abrigo desta directiva com painéis comunitários elaborados para o efeito pelo comité.
