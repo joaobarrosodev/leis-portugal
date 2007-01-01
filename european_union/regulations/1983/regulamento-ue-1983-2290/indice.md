@@ -2,56 +2,96 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o](artigo-0001-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[TÍTULO I — DISPOSIÇÕES GERAIS](titulo-i.md)
+## TÍTULO I
 
-[Artigo 2o](artigo-0002-o.md)
+### DISPOSIÇÕES GERAIS
 
-[Artigo 3o](artigo-0003-o.md)
+## A.
 
-[TÍTULO II](titulo-ii.md)
+### Obrigações do estabelecimento ou organismo destinatário
 
-[Artigo 4o](artigo-0004-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[TÍTULO III](titulo-iii.md)
+## B.
 
-[Artigo 5o](artigo-0005-o.md)
+### Disposições aplicáveis no caso de empréstimo, aluguer ou cessão
 
-[Artigo 6o](artigo-0006-o.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 7o](artigo-0007-o.md)
+## TÍTULO II
 
-[Artigo 8o](artigo-0008-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE UM OBJECTO COM CARÁCTER EDUCATIVO; CIENTIFICO OU CULTURAL AO ABRIGO DO ARTIGO 51.º DO REGULAMENTO DE BASE
 
-## TÍTULO IV — DISPOSIÇOES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE INSTRUMENTOS OU APARELHOS CIENTÍFICOS AO ABRIGO DO ARTIGO 56o DO REGULAMENTO DE BASE
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 9o](artigo-0009-o.md)
+## TÍTULO III
 
-[Artigo 10o](artigo-0010-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À IMPORTAÇÃO COM FRANQUIA DE DIREITOS DE INSTRUMENTOS E APARELHOS AO ABRIGO DOS ARTIGOS 52.º E 54.º DO REGULAMENTO DE BASE
 
-[Artigo 11o](artigo-0011-o.md)
+[Artigo 5.º](artigo-0005.md)
 
-[TÍTULO V](titulo-v.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 12o](artigo-0012-o.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 13o](artigo-0013-o.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 14o](artigo-0014-o.md)
+## TÍTULO V
 
-[Artigo 15o](artigo-0015-o.md)
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE PEÇAS SOBRESSELENTES, ELEMENTOS OU ACESSÓRIOS ESPECÍFICOS OU DE FERRAMENTAS AO ABRIGO DO ARTIGO 53.º DO REGULAMENTO DE BASE
 
-## TÍTULO VI — DISPOSIÇÕES RELATIVAS À INFORMAÇÃO DA COMISSÃO E DOS ESTADOS-MEMBROS
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 18o](artigo-0018-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-## TÍTULO VII — DISPOSIÇOES FINAIS
+## TÍTULO V A
 
-[Artigo 19o](artigo-0019-o.md)
+### NORMAS ESPECIAIS RELATIVAS À ADMISSÃO COM FRANQUIA DE INSTRUMENTOS OU APARELHOS MÉDICOS AO ABRIGO DOS ARTIGOS 63.ºA E 63.ºB DO REGULAMENTO DE BASE
 
-[Artigo 20o](artigo-0020-o.md)
+[Artigo 15.ºA](artigo-0015-a.md)
+
+[Artigo 15.ºC](artigo-0015-c.md)
+
+[Artigo 15.ºD](artigo-0015-d.md)
+
+[Artigo 15.ºE](artigo-0015-e.md)
+
+## TÍTULO VI
+
+### DISPOSIÇÕES RELATIVAS À INFORMAÇÃO DA COMISSÃO E DOS ESTADOS-MEMBROS
+
+[Artigo 16.º](artigo-0016.md)
+
+[Artigo 18.º](artigo-0018.md)
+
+## TÍTULO VI A
+
+### DISPOSIÇÕES ESPECIAIS RELATIVAS À IMPORTAÇÃO COM FRANQUIA DE EQUIPAMENTOS EM CONFORMIDADE COM OS ARTIGOS 59.º A E 59.º B DO REGULAMENTO DE BASE
+
+[Artigo 18.º A](artigo-0018-a.md)
+
+[Artigo 18.º B](artigo-0018-b.md)
+
+[Artigo 18.ºC](artigo-0018-c.md)
+
+## TÍTULO VII
+
+### DISPOSIÇOES FINAIS
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/5b6cc1ed-ff69-425e-bf9b-2d17d7532c80.0017.03/DOC_1#src.E0001)) JO n.º L 105 de 23. 4. 1983, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/5b6cc1ed-ff69-425e-bf9b-2d17d7532c80.0017.03/DOC_1#src.E0002)) JO n.º L 184 de 15. 7. 1975, p. 1.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/5b6cc1ed-ff69-425e-bf9b-2d17d7532c80.0017.03/DOC_1#src.E0003)) JO n.º L 318 de 13. 12. 1979, p. 32.

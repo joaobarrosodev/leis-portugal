@@ -1,0 +1,5 @@
+###### Artigo 5.º
+
+Para efeitos de aplicação do primeiro travessão do artigo 54.º do regulamento de base, consideram-se «características técnicas objectivas» de um instrumento ou aparelho científico as características resultantes da construção do referido instrumento ou aparelho ou das adaptações a que foi submetido um instrumento ou aparelho de tipo corrente, que lhe permitem obter um rendimento de alto nível superior ao que é requerido normalmente para a execução de trabalhos de carácter industrial ou comercial.
+
+Quando, com base nas suas características técnicas objectivas, não for possível determinar sem ambiguidade se o instrumento ou aparelho deve ser considerado um aparelho ou um instrumento científico proceder-se-á ao exame da utilização a que se destina o instrumento ou aparelho para o qual foi pedida a importação com franquia. Se este exame revelar que esse instrumento ou aparelho é utilizado na realização de actividades científicas, será considerado como tendo um carácter científico.
