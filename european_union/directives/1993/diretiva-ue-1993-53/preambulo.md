@@ -1,4 +1,4 @@
-> 1993L0053 — PT — 12.12.2006 — 005.001
+> 1993L0053 — PT — 01.01.2007 — 006.001
 
 > Este documento constitui um instrumento de documentação e não vincula as instituições
 
