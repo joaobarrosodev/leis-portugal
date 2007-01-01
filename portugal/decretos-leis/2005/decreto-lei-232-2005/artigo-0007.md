@@ -24,12 +24,14 @@ j) Uma percentagem do valor do património mobiliário e imobiliário;
 
 l) Transferências monetárias ou bancárias de pessoas singulares ou colectivas, públicas ou privadas, a favor dos elementos do agregado familiar do requerente.
 
-2 - Consideram-se, ainda, para efeitos do disposto no número anterior, os rendimentos dos agregados fiscais dos filhos do requerente mencionados nas alíneas a) a g) do número anterior.
+2 - Consideram-se, ainda, para efeitos do disposto no número anterior, os rendimentos dos agregados fiscais dos filhos do requerente mencionados nas alíneas a) a g) do número anterior, ou outros, desde que considerados rendimento para efeitos de base de incidência de IRS.
 
 3 - Os rendimentos a que se referem os números anteriores reportam-se ao ano civil anterior ao da data da apresentação do requerimento, desde que os meios de prova se encontrem disponíveis, e, quando tal se não verifique, reportam-se ao ano imediatamente anterior àquele, sem prejuízo, designadamente, do disposto no número seguinte.
 
-4 - Sempre que existam os rendimentos referidos nas alíneas h) e i) do n.º 1, os mesmos reportar-se-ão a um dos anos civis determinados de acordo com o critério estabelecido no número anterior, nos termos a regulamentar.
+4 - Sempre que existam os rendimentos referidos nas alíneas g), h) e i) do n.º 1, os mesmos podem reportar-se aos anos civis determinados no número anterior e ao ano da apresentação do requerimento, nos termos a regulamentar.
 
-5 - Os rendimentos previstos no n.º 3 são objecto de actualização, nos termos a regulamentar.
+5 - Os rendimentos previstos nos n.os 1 e 2 são objecto de actualização nos termos a regulamentar.
 
 6 - Para efeitos do disposto nos n.os 1 e 2, consideram-se os rendimentos anuais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 236/2006 - Diário da República n.º 236/2006, Série I de 2006-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2006-545580), em vigor a partir de 2007-01-01

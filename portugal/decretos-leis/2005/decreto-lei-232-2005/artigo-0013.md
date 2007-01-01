@@ -6,7 +6,7 @@ a) Comunicar qualquer alteração de residência e de composição do seu agrega
 
 b) Apresentar todos os meios probatórios que sejam solicitados pela instituição gestora, nomeadamente para avaliação da situação patrimonial, financeira e económica dos membros do seu agregado familiar e dos agregados fiscais dos seus filhos;
 
-c) Comunicar a atribuição de qualquer novo apoio público, designadamente prestações sociais, a qualquer dos membros do seu agregado familiar.
+c)  (Revogada.)
 
 2 - As obrigações previstas no número anterior têm de ser cumpridas no prazo de 15 dias úteis a contar da data da ocorrência dos factos ou da notificação pela instituição gestora
 
@@ -15,3 +15,5 @@ c) Comunicar a atribuição de qualquer novo apoio público, designadamente pres
 a) Da aplicação do regime da responsabilidade emergente do recebimento de prestações indevidas;
 
 b) Do apuramento de responsabilidade penal ou contra-ordenacional regulada em legislação especial.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 236/2006 - Diário da República n.º 236/2006, Série I de 2006-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2006-545580), em vigor a partir de 2007-01-01

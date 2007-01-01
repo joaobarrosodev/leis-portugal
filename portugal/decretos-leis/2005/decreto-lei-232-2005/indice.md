@@ -40,7 +40,7 @@
 
 [Artigo 19.º — Pagamento da prestação](artigo-0019.md)
 
-[Artigo 20.º — Renovação da prova de rendimentos](artigo-0020.md)
+[Artigo 20.º — Renovação da prova de recursos](artigo-0020.md)
 
 [Artigo 21.º — Articulação com outros serviços](artigo-0021.md)
 
@@ -51,3 +51,5 @@
 [Artigo 24.º — Aplicação progressiva](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
