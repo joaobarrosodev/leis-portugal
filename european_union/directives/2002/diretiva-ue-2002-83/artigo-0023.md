@@ -40,7 +40,7 @@ o) Juros e rendas corridos não vencidos e outras contas de regularização;
 
 p) Juros reversíveis.
 
-2. No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 2000/12/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0017)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
+2. No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 2000/12/CE do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/e33cffed-917d-493f-96f1-77b534736a47.0017.03/DOC_1#E0018)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
 
 3. A inclusão de um activo ou de uma categoria de activos na lista constante do n.º 1 não implica que todos esses activos devam ser automaticamente admitidos em representação das provisões técnicas. Os Estados-Membros de origem devem estabelecer regras mais detalhadas, fixando as condições de utilização dos activos admissíveis.
 

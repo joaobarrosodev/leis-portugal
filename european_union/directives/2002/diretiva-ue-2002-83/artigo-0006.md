@@ -6,6 +6,8 @@ a) Adoptem uma das seguintes formas:
 
 — no que diz respeito ao Reino da Bélgica: «société anonyme/naamloze vennootschap», «société en commandite par actions/commanditaire vennootschap op aandelen», «association d'assurance mutuelle/onderlinge verzekeringsvereniging», «société coopérative/coöperatieve vennootschap»,
 
+— no que diz respeito à Bulgária: «акционерно дружество», «взаимозастрахователна кооперация»,
+
 — no que diz respeito à República Checa: «akciová společnost», «družstvo»,
 
 — no que diz respeito ao Reino da Dinamarca: «aktieselskaber», «gensidige selskaber», «pensionskasser omfattet af lov om forsikringsvirksomhed (tværgäende pensionskasser)»,
@@ -41,6 +43,8 @@ a) Adoptem uma das seguintes formas:
 — no que diz respeito ao Reino de Espanha: «sociedad anónima», «sociedad mutua», «sociedad cooperativa»,
 
 — no que diz respeito à República Portuguesa: «sociedade anónima», «mútua de seguros»,
+
+— no que diz respeito à Roménia: «societăți pe acțiuni», «societăți mutuale»,
 
 — no que diz respeito à República da Polónia: «spółka akcyjna», «towarzystwo ubezpieczeń wzajemnych»,
 

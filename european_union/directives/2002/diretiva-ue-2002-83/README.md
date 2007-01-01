@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-05-01 | DIRECTIVA 2004/66/CE DO CONSELHO de 26 de Abril de 2004 |
 | 2005-04-13 | DIRECTIVA 2005/1/CE |
 | 2005-12-10 | DIRECTIVA 2005/68/CE |
+| 2007-01-01 | DIRECTIVA 2006/101/CE DO CONSELHO de 20 de Novembro de 2006 |

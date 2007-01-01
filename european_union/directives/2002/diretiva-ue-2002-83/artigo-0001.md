@@ -18,7 +18,7 @@ g) Estado-Membro do compromisso, o Estado-Membro em que o tomador reside habitua
 
 h) Estado-Membro de prestação de serviços, o Estado-Membro do compromisso, se o compromisso for assumido por um estabelecimento ou uma sucursal situados noutro Estado-Membro;
 
-i) Controlo, a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0012)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+i) Controlo, a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e33cffed-917d-493f-96f1-77b534736a47.0017.03/DOC_1#E0012)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 j) Participação qualificada, a detenção, numa empresa, de forma directa ou indirecta, de pelo menos 10 % do capital ou dos direitos de voto, ou qualquer outra possibilidade de exercer uma influência significativa na gestão da empresa participada.
 
@@ -46,6 +46,6 @@ i) Participação, a posse, directa ou através de uma relação de controlo, de
 
 ii) Relação de controlo, a relação entre uma empresa-mãe e uma filial em todos os casos referidos nos n.^os^ 1 e 2 do artigo 1.º da Directiva 83/349/CEE, ou uma relação semelhante entre uma pessoa singular ou colectiva e uma empresa; qualquer filial de uma filial é igualmente considerada filial da empresa-mãe de que essas empresas dependem.
 
-s) Empresa de resseguros, uma empresa de resseguros na acepção da alínea c) do artigo 2.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^14^](http://publications.europa.eu/resource/cellar/abf825a9-e3c2-47d5-bacc-eb72ba3e30d7.0017.03/DOC_1#E0034)).
+s) Empresa de resseguros, uma empresa de resseguros na acepção da alínea c) do artigo 2.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^14^](http://publications.europa.eu/resource/cellar/e33cffed-917d-493f-96f1-77b534736a47.0017.03/DOC_1#E0014)).
 
 2. Sempre que a presente directiva fizer referência ao euro, o contra-valor em moeda nacional a tomar em consideração, a partir de 31 de Dezembro de cada ano, é o do último dia do mês de Outubro precedente para o qual se encontram disponíveis os contra-valores do euro em todas as moedas pertinentes da Comunidade.
