@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-01-28 | eu:celex:31982D0043:por |
+| 2007-01-01 | DECISÃO DA COMISSÃO de 19 de Julho de 1995 e mais 4 atos |
