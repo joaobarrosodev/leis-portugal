@@ -2,6 +2,10 @@
 
 1. A indicação do método de produção, nos termos do n.º 1, alínea b), do artigo 4.º do Regulamento (CE) n.º 104/2000, deve incluir, conforme se trate de pesca no mar ou em águas interiores, ou de aquicultura uma das seguintes menções:
 
+— na língua búlgara:
+
+«… уловени …» ou «… уловени в сладки води …» ou «… отгледани …»,
+
 — em língua espanhola:
 
 «… pescado …» ou «… pescado en aguas dulces …» ou «… criado …»,
@@ -66,6 +70,10 @@
 
 «… capturado …» ou «… capturado em água doce …» ou «… de aquicultura …»,
 
+— na língua romena:
+
+«… pescuit …» ou «… pescuit în ape dulci …» ou «… produs de acvacultură …»,
+
 — na língua eslovaca:
 
 «… *produkt morského rybolovu* …» ou «… *produkt zo sladkovodného rybárstva* …» ou «… *produkt farmového chovu rýb* …»,
@@ -84,4 +92,4 @@
 
 2. Relativamente às espécies pescadas no mar, o Estado-Membro pode permitir a omissão do método de produção na venda ao consumidor final, desde que resulte claramente da denominação comercial, assim como da zona de captura, que se trata de uma espécie pescada no mar. Tal permissão não pode ser concedida em caso de dúvida sobre o método de produção.
 
-3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.º 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.º 2792/1999 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/aa3caa2a-90f8-4e0a-abb2-0778df24e45e.0017.03/DOC_1#E0004))
+3. Para efeitos de indicação do método de produção, os produtos da aquicultura são os resultantes da actividade aquícola prevista no n.º 2, alínea a), do ponto 2 do anexo III do Regulamento (CE) n.º 2792/1999 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f1d1777f-d345-4609-ba26-9bc070114a72.0017.03/DOC_1#E0004))

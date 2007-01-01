@@ -1,9 +1,9 @@
 ## ANEXO
 
-| Zonas de captura | Definição da zona [(^1^)](http://publications.europa.eu/resource/cellar/aa3caa2a-90f8-4e0a-abb2-0778df24e45e.0017.03/DOC_1#E0005) |
+| Zonas de captura | Definição da zona [(^1^)](http://publications.europa.eu/resource/cellar/f1d1777f-d345-4609-ba26-9bc070114a72.0017.03/DOC_1#E0005) |
 | --- | --- |
 | Atlântico Noroeste | Zona FAO n.º 21 |
-| Atlântico Nordeste [(^2^)](http://publications.europa.eu/resource/cellar/aa3caa2a-90f8-4e0a-abb2-0778df24e45e.0017.03/DOC_1#E0006) | Zona FAO n.º 27 |
+| Atlântico Nordeste [(^2^)](http://publications.europa.eu/resource/cellar/f1d1777f-d345-4609-ba26-9bc070114a72.0017.03/DOC_1#E0006) | Zona FAO n.º 27 |
 | Mar Báltico | Zona FAO n.º 27.IIId |
 | [**►C2**](http://publications.europa.eu/resource/celex/32001R2065R%2803%29) Atlântico Centro-Oeste**◄** | Zona FAO n.º 31 |
 | Atlântico Centro-Este | Zona FAO n.º 34 |
