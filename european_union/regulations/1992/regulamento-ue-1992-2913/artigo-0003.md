@@ -50,8 +50,16 @@
 
 — o território da República da Eslovénia,
 
-— o território da República Eslovaca.
+— o território da República Eslovaca,
 
-2. Tendo em conta a convenção que lhe é aplicável, considera-se igualmente parte do território aduaneiro da Comunidade, apesar de situado fora do território da República Francesa, o território do Principado do Mónaco, conforme definido na Convenção aduaneira assinada em Paris em 18 de Maio de 1963 (*Jornal Oficial da República Francesa de 27 de Setembro de 1963, p. 8679*).
+— o território da República da Bulgária,
+
+— o território da Roménia.
+
+2. Tendo em conta as Convenções e Tratados que lhes são aplicáveis, considera-se igualmente que fazem parte do território aduaneiro da Comunidade, apesar de situados fora do território dos Estados-Membros, os seguintes territórios:
+
+a) FRANÇA
+
+b) CHIPRE
 
 3. Incluem-se no território aduaneiro da Comunidade as águas territoriais, as águas marítimas interiores e o espaço aéreo dos Estados-membros e territórios referidos no nº 2, com excepção das águas territoriais, das águas marítimas interiores e do espaço aéreo pertencentes aos territórios que não fazem parte do território aduaneiro da Comunidade, nos termos do nº 1.

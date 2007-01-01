@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os artigos 28º, 100ºA e 113º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/b1fc058c-74fd-493f-8694-001f4afe74ea.0018.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0002)),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/b1fc058c-74fd-493f-8694-001f4afe74ea.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/893e7ad6-c1f0-465d-bbe4-ad0b5ba95ecd.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/b1fc058c-74fd-493f-8694-001f4afe74ea.0018.03/DOC_1#E0003)),
 
 Considerando que a Comunidade se baseia numa união aduaneira; que, no interesse tanto dos operadores económicos da Comunidade como no das administrações aduaneiras, se devem reunir num código as disposições de direito aduaneiro actualmente dispersas por inúmeros regulamentos e directivas comunitárias; que esta tarefa se reveste de primordial importância na perspectiva do mercado interno;
 
