@@ -1,4 +1,4 @@
-### CAPÍTULO I Generalidades — Artigo 1º
+###### Artigo 1º
 
 1. A presente directiva estabelece as regras de exercício do direito de voto e de elegibilidade nas eleições autárquicas dos cidadãos da União residentes num Estado-membro de que não tenham a nacionalidade.
 

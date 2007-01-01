@@ -1,6 +1,6 @@
-**Directiva 94/80/CE do Conselho, de 19 de Dezembro de 1994, que estabelece as regras de exercício do direito de voto e de elegibilidade nas eleições autárquicas dos cidadãos da União residentes num Estado-membro de que não tenham a nacionalidade** *Jornal Oficial nº L 368 de 31/12/1994 p. 0038 - 0047 Edição especial finlandesa: Capítulo 1 Fascículo 4 p. 0080 Edição especial sueca: Capítulo 1 Fascículo 4 p. 0080*
+de 19 de Dezembro de 1994
 
-DIRECTIVA 94/80/CE DO CONSELHO de 19 de Dezembro de 1994 que estabelece as regras de exercício do direito de voto e de elegibilidade nas eleições autárquicas dos cidadãos da União residentes num Estado-membro de que não tenham a nacionalidade
+que establece as regras de exercício do direito de voto e de eligibilidade nas eleições autárquicas dos cidadãos da União residentes num Estado-membro de que não tenham a nacionalidade
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
@@ -8,11 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu (1),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões (3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/145f4dba-4b7e-43bc-81a5-54e1d143fc72.0018.03/DOC_1#E0003)),
 
 Considerando que o Tratado da União Europeia constitui uma nova etapa no processo de criação de uma união cada vez mais estreita entre os povos da Europa; que a União tem, nomeadamente, como missão organizar coerente e solidariamente as relações entre os povos dos Estados-membros e que um dos seus objectivos fundamentais é o reforço da defesa dos direitos e dos interesses dos nacionais dos seus Estados-membros mediante a instituição de uma cidadania da União;
 
@@ -38,11 +38,11 @@ Considerando que, sempre que as legislações dos Estados-membros prevejam incom
 
 Considerando que as derrogações às regras gerais da presente directiva devem ser justificadas, nos termos do nº 1 do artigo 8ºB do Tratado, por problemas específicos de um Estado-membro, e que estas disposições derrogatórias, pela sua natureza, devem ser sujeitas a reexame;
 
-Considerando que esses problemas específicos se podem colocar, nomeadamente, num Estado-membro em que a proporção de cidadãos da União que nele residem sem que tenham a sua nacionalidade e tenham atingido a idade de voto é muito significativamente superior à média; que uma proporção de 20 % desses cidadãos relativamente ao conjunto do eleitorado justifica disposições derrogatórias que se baseiem no critério do período de residência;
+Considerando que esses problemas específicos se podem colocar, nomeadamente, num Estado-membro em que a proporção de cidadãos da União que nele residem sem que tenham a sua nacionalidade e tenham atingido a idade de voto é muito significativamente superior à média; que uma proporção de 20% desses cidadãos relativamente ao conjunto do eleitorado justifica disposições derrogatórias que se baseiem no critério do período de residência;
 
 Considerando que a cidadania da União se destina a uma melhor integração dos cidadãos da União no seu país de acolhimento e que, neste contexto, é coerente com as intenções dos autores do Tratado evitar qualquer polarização entre listas de candidatos nacionais e não nacionais;
 
-Considerando que o risco de polarização diz especialmente respeito a um Estado-membro em que a proporção de cidadãos da União não nacionais que atingiram a idade de voto excede 20 % do conjunto dos cidadãos da União em idade de voto aí residentes e que, por conseguinte, esse Estado-membro deve poder prever disposições específicas, no respeito do artigo 8ºB do Tratado, relativas à composição das listas de candidatos;
+Considerando que o risco de polarização diz especialmente respeito a um Estado-membro em que a proporção de cidadãos da União não nacionais que atingiram a idade de voto excede 20% do conjunto dos cidadãos da União em idade de voto aí residentes e que, por conseguinte, esse Estado-membro deve poder prever disposições específicas, no respeito do artigo 8ºB do Tratado, relativas à composição das listas de candidatos;
 
 Considerando que é necessário tomar em consideração o facto de em determinados Estados-membros os nacionais de outros Estados-membros aí residentes disporem do direito de voto para o parlamento nacional, pelo que as formalidades previstas pela presente directiva poderão ser simplificadas;
 
