@@ -60,8 +60,6 @@
 
 [Artigo 21.º — Montante final da ajuda](artigo-0021.md)
 
-[Artigo 22.º — Taxa de câmbio](artigo-0022.md)
-
 ## CAPÍTULO 5
 
 ### CONTROLOS
@@ -122,20 +120,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 114. Regulamento alterado pelo Regulamento (CE) n.º 583/2004 (JO L 91 de 30.3.2004, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 114. Regulamento alterado pelo Regulamento (CE) n.º 583/2004 (JO L 91 de 30.3.2004, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
+> ([^2^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0003)) JO L 63 de 21.3.1995, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0003)) JO L 63 de 21.3.1995, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0004)) JO L 79 de 7.4.1995, p. 5. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1413/2001 (JO L 191 de 13.7.2001, p. 8).
+> ([^4^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0004)) JO L 79 de 7.4.1995, p. 5. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1413/2001 (JO L 191 de 13.7.2001, p. 8).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 18.
+> ([^5^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 18.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0006)) JO L 102 de 15.4.1976, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0006)) JO L 102 de 15.4.1976, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0007)) JO L 279 de 20.12.1971, p. 7.
+> ([^7^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0007)) JO L 279 de 20.12.1971, p. 7.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0008)) JO L 123 de 29.5.1972, p. 6.
+> ([^8^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0008)) JO L 123 de 29.5.1972, p. 6.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/70eb7f42-11d7-4a3e-8502-2900d0267411.0016.03/DOC_1#src.E0015)) JO L 24 de 27.1.2005, p. 15.
+> ([^9^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#src.E0009)) JO L 24 de 27.1.2005, p. 15.
