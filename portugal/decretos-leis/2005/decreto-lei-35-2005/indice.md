@@ -34,4 +34,6 @@
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Alterações ao Decreto-Lei n.º 410/89, de 21 de Novembro, que aprova o Plano Oficial de Contabilidade (POC)](anexo/anexo.md)
