@@ -84,6 +84,8 @@ Investimento em títulos do Estado Português
 
 5 - O incumprimento do período mínimo de detenção previsto no número anterior implica o pagamento da diferença face ao valor que resultaria da aplicação da taxa referida na alínea b) do n.º 2 do artigo 2.º, acrescida dos correspondentes juros compensatórios majorados em 5 pontos percentuais.
 
+6 - É competente para proceder à liquidação do imposto e juros compensatórios devidos nos termos do número anterior, notificação ao declarante e, sendo caso disso, posterior cobrança coerciva nos termos do Código de Procedimento e de Processo Tributário a Direcção-Geral dos Impostos, devendo para o efeito o Banco de Portugal comunicar-lhe, uma vez verificado o incumprimento do dever de comprovação do período mínimo de detenção, a identificação fiscal do declarante, a base tributável e a data em que ocorreu o termo do prazo para comprovação.
+
 Artigo 7.º
 
 Falta, omissões e inexactidões da declaração
@@ -91,3 +93,5 @@ Falta, omissões e inexactidões da declaração
 Sem prejuízo das demais sanções que ao caso sejam aplicáveis, a falta de entrega da declaração de regularização tributária de elementos patrimoniais referidos no artigo 1.º bem como as omissões ou inexactidões da mesma implicam em relação aos elementos patrimoniais não declarados, omitidos ou inexactos, a majoração em 50% do imposto que seria devido pelos rendimentos correspondentes aos elementos patrimoniais não declarados, omitidos ou inexactos.»
 
 2 - São excluídos da aplicação do regime excepcional aprovado pelo número anterior os elementos patrimoniais situados em países ou territórios considerados não cooperantes pelo Grupo de Acção Financeira (GAFI).
+
+> Alterado pelo/a [Lei n.º 53-A/2006](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), publicado em 2006-12-29.
