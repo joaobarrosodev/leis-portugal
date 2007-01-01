@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-05-01 | eu:celex:31976D0431:por |
+| 2007-01-01 | REGULAMENTO (CE) N. o 1792/2006 e mais 3 atos |

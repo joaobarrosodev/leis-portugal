@@ -1,4 +1,4 @@
-###### Artigo 11o
+###### Artigo 11.º
 
 As deliberações do Comité não são seguidas de qualquer votação.
 

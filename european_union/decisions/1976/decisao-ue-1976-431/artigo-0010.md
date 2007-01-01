@@ -1,4 +1,4 @@
-###### Artigo 10o
+###### Artigo 10.º
 
 1. O Comité e os grupos de trabalho reúnem-se na sede da Comissão por convocação do presidente do Comité.
 
