@@ -2,7 +2,7 @@
 
 1. Se, numa exploração, existirem um ou vários suínos suspeitos de estarem infectados com o vírus da peste suína africana, os Estados-Membros devem assegurar que a autoridade competente desencadeie imediatamente os meios de investigação oficiais para confirmar ou excluir a presença desta doença, em conformidade com os procedimentos estabelecidos no manual de diagnóstico.
 
-Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.º e 5.º da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais ([^8^](http://publications.europa.eu/resource/cellar/346802c9-a514-444b-ae7b-2282f8f12a53.0016.03/DOC_1#E0008)).
+Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.º e 5.º da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais ([^8^](http://publications.europa.eu/resource/cellar/4d3abb4d-95cc-45c0-81b6-2112bc7e6016.0016.03/DOC_1#E0008)).
 
 2. Se considerar que, numa exploração, não pode ser excluída a existência de peste suína africana, a autoridade competente deve colocar essa exploração de imediato sob vigilância oficial e requerer, nomeadamente, que:
 

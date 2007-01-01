@@ -6,7 +6,7 @@ a) Os procedimentos de diagnóstico, a amostragem e os testes laboratoriais dest
 
 b) Um laboratório nacional seja responsável pela coordenação das normas e métodos de diagnóstico em cada Estado-Membro, em conformidade com o disposto no anexo IV.
 
-2. Os laboratórios nacionais referidos no anexo IV devem cooperar com o laboratório comunitário de referência, tal como referido no anexo V. Sem prejuízo do disposto na Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativas a determinadas despesas no domínio veterinário ([^12^](http://publications.europa.eu/resource/cellar/346802c9-a514-444b-ae7b-2282f8f12a53.0016.03/DOC_1#E0012)), nomeadamente no artigo 28.º, as funções e tarefas do laboratório são as descritas no referido anexo.
+2. Os laboratórios nacionais referidos no anexo IV devem cooperar com o laboratório comunitário de referência, tal como referido no anexo V. Sem prejuízo do disposto na Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativas a determinadas despesas no domínio veterinário ([^12^](http://publications.europa.eu/resource/cellar/4d3abb4d-95cc-45c0-81b6-2112bc7e6016.0016.03/DOC_1#E0012)), nomeadamente no artigo 28.º, as funções e tarefas do laboratório são as descritas no referido anexo.
 
 3. A fim de assegurar a uniformidade dos procedimentos de diagnóstico da peste suína africana e o diagnóstico diferencial adequado com a peste suína clássica, no prazo de seis meses a contar da data de entrada em vigor da presente directiva e nos termos do n.º 2 do artigo 23.º, é adoptado um manual de diagnóstico da peste suína africana tendo em vista estabelecer, no mínimo:
 
