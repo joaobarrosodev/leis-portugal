@@ -1,16 +1,16 @@
-**Regulamento (CEE) nº 339/93 do Conselho, de 8 de Fevereiro de 1993, relativo aos controlos da conformidade dos produtos importados de países terceiros com as regras aplicáveis em matéria de segurança dos produtos** *Jornal Oficial nº L 040 de 17/02/1993 p. 0001 - 0004 Edição especial finlandesa: Capítulo 15 Fascículo 12 p. 0081 Edição especial sueca: Capítulo 15 Fascículo 12 p. 0081*
+de 8 de Fevereiro de 1993
 
-REGULAMENTO (CEE) No 339/93 DO CONSELHO de 8 de Fevereiro de 1993 relativo aos controlos da conformidade dos produtos importados de países terceiros com as regras aplicáveis em matéria de segurança dos produtos
+relativo aos controlos da conformidade dos produtos importados de países terceiros com as regras aplicáveis em matéria de segurança dos produtos
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 113o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 113.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1c7e8697-a852-4468-909b-6674f85e4ef2.0018.03/DOC_1#E0001)),
 
 Considerando que um produto não pode ser colocado no mercado comunitário se não for conforme com a regulamentação que lhe é aplicável e que os Estados-membros têm a responsabilidade de proceder ao controlo da conformidade dos produtos;
 
-Considerando que convém assegurar, dada a supressão dos controlos nas fronteiras internas da Comunidade, nos termos do artigo 8oA do Tratado, que cada Estado-membro actue, no exercício dos referidos controlos nas fronteiras externas, de acordo com critérios semelhantes, de modo a evitar qualquer distorção prejudicial à segurança e à saúde;
+Considerando que convém assegurar, dada a supressão dos controlos nas fronteiras internas da Comunidade, nos termos do artigo 8.ºA do Tratado, que cada Estado-membro actue, no exercício dos referidos controlos nas fronteiras externas, de acordo com critérios semelhantes, de modo a evitar qualquer distorção prejudicial à segurança e à saúde;
 
 Considerando que, respeitando as competências e meios respectivos das autoridades administrativas nacionais competentes, as autoridades aduaneiras devem ser estreitamente associadas às operações de fiscalização do mercado e aos sistemas de informação previstos pelas regras comunitárias e nacionais, sempre que se trate de produtos provenientes de países terceiros;
 
@@ -28,7 +28,7 @@ Considerando ainda que, na ausência de medidas, incluindo de medidas cautelares
 
 Considerando, no entanto, num intuito de coerência, que o presente regulamento só deve aplicar-se na medida em que não existam, no âmbito das regulamentações comunitárias em matéria de saúde e de segurança, disposições específicas relativas à organização de controlos de determinados produtos específicos nas fronteiras;
 
-Considerando que o exercício de tais controlos deve obedecer, por um lado, ao princípio da proporcionalidade, e ser portanto estritamente adequado às necessidades, e, por outro, às obrigações impostas pela convenção internacional sobre a harmonização dos controlos das mercadorias nas fronteiras, aprovada em nome da Comunidade pelo Regulamento (CEE) no 1262/84 (2);
+Considerando que o exercício de tais controlos deve obedecer, por um lado, ao princípio da proporcionalidade, e ser portanto estritamente adequado às necessidades, e, por outro, às obrigações impostas pela convenção internacional sobre a harmonização dos controlos das mercadorias nas fronteiras, aprovada em nome da Comunidade pelo Regulamento (CEE) n.º 1262/84 ([^2^](http://publications.europa.eu/resource/cellar/1c7e8697-a852-4468-909b-6674f85e4ef2.0018.03/DOC_1#E0002));
 
 Considerando que, para assegurar um alto nível de segurança das operações de importação, compete à Comissão e a cada Estado-membro garantir a transparência das medidas de aplicação do presente regulamento e ao conjunto dos Estados-membros a prestar mutuamente toda a assistência necessária;
 

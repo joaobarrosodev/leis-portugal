@@ -1,4 +1,4 @@
-###### Artigo 7o
+###### Artigo 7.º
 
 O presente regulamento é aplicável na medida em que não existam, no âmbito das regulamentações comunitárias, disposições específicas à organização de controlos de determinados produtos específicos nas fronteiras.
 
