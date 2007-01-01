@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Obrigações de cooperação dos notários e de outras entidades
 
-1 - Quando for devido IMT, os notários e outros funcionários ou entidades que desempenhem funções notariais não podem lavrar as escrituras, quaisquer outros instrumentos notariais ou documentos particulares que operem transmissões de bens imóveis, nem proceder ao reconhecimento de assinaturas nos contratos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, sem que lhe seja apresentada a declaração referida no artigo 19.º acompanhada do correspondente comprovativo da cobrança, que arquivarão, disso fazendo menção no documento a que respeitam, sempre que a liquidação deva preceder a transmissão.
+1 - Quando seja devido IMT, os notários e outros funcionários ou entidades que desempenhem funções notariais não podem lavrar as escrituras, quaisquer outros instrumentos notariais ou documentos particulares que operem transmissões de bens imóveis nem proceder ao reconhecimento de assinaturas nos contratos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, sem que lhes seja apresentado o extracto da declaração referida no artigo 19.º acompanhada do correspondente comprovativo da cobrança, que arquivarão, disso fazendo menção no documento a que respeitam, sempre que a liquidação deva preceder a transmissão.
 
 2 - Caso se alegue extravio, os referidos documentos podem ser substituídos, conforme os casos, por certidão ou fotocópia autenticada, passada pelos serviços emitentes dos documentos originais.
 
@@ -13,3 +13,5 @@ a) Uma relação dos actos ou contratos sujeitos a IMT, ou dele isentos, exarado
 b) Cópia das procurações que confiram poderes de alienação de bens imóveis em que por renúncia ao direito de revogação ou cláusula de natureza semelhante o representado deixe de poder revogar a procuração, bem como dos respectivos substabelecimentos, referentes ao mês anterior;
 
 c) Cópia das escrituras de divisões de coisa comum e de partilhas de que façam parte bens imóveis.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 238/2006 - Diário da República n.º 243/2006, Série I de 2006-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372), em vigor a partir de 2007-01-01
