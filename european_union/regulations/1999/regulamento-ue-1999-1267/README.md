@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-06-26 | Regulamento (CE) n° 1267/1999 do Conselho de 21 de Junho de 1999 |
 | 2005-01-02 | REGULAMENTO (CE) N. o 2382/2001 e mais 3 atos |
 | 2005-12-28 | REGULAMENTO (CE) N. o 2112/2005 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
