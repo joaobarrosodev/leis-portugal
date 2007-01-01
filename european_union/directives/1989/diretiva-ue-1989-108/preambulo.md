@@ -1,20 +1,18 @@
-**Directiva 89/108/CEE do Conselho de 21 de Dezembro de 1988 relativa à aproximação das legislações dos Estados-membros respeitantes aos alimentos ultracongelados destinados à alimentação humana** *Jornal Oficial nº L 040 de 11/02/1989 p. 0034 - 0037 Edição especial finlandesa: Capítulo 15 Fascículo 9 p. 0049 Edição especial sueca: Capítulo 15 Fascículo 9 p. 0049*
+de 21 de Dezembro 1988
 
-DIRECTIVA DO CONSELHO de 21 de Dezembro 1988 relativa à aproximação das legislações dos Estados-membros respeitantes aos alimentos ultracongelados destinados à alimentação humana (89/108/CEE)
+relativa à aproximação das legislações dos Estados-membros respeitantes aos alimentos ultracongelados destinados à alimentação humana
+
+(89/108/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100°.A,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.ºA,
 
 Tendo em conta a proposta da Comissão,
 
-Em cooperação com o Parlamento Europeu [1],
+Em cooperação com o Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0001)),
 
-[1] JO n° C 175 de 15. 7. 1985, p. 296 e JO n° C 12 de 16. 1. 1989.
-
-Tendo em conta o parecer do Comité Económico e Social [2],
-
-[2] JO n° C 104 de 25. 4. 1983, p. 17.
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0002)),
 
 Considerando que o fabrico e o comércio de alimentos ultracongelados destinados à alimentação humana, adiante designados «alimentos ultracongelados», ocupam um lugar cada vez mais importante na Comunidade;
 
@@ -30,11 +28,11 @@ Considerando que convém em todo o caso estabelecer os princípios gerais a que 
 
 Considerando que, posteriormente, se poderão adoptar, se necessário, disposições específicas em complemento dos princípios gerais para determinados grupos de alimentos ultracongelados, nos termos do procedimento aplicável a cada um desses grupos;
 
-Considerando que a ultracongelação tem por finalidade conservar as características intrínsecas dos alimentos mediante um processo de congelação rápida e que é necessário atingir em todos os pontos do produto uma temperatura igual ou inferior a - 18° C;
+Considerando que a ultracongelação tem por finalidade conservar as características intrínsecas dos alimentos mediante um processo de congelação rápida e que é necessário atingir em todos os pontos do produto uma temperatura igual ou inferior a -18° C;
 
-Considerando que a uma temperatura de - 18° C cessa qualquer actividade microbiológica susceptível de alterar a qualidade dos géneros alimentícios e que desse facto advém a necessidade de essa temperatura ser mantida, pelo menos a esse nível, com uma certa tolerância tecnicamente inevitável, durante o armazenamento e a distribuição dos alimentos ultracongelados antes da venda ao consumidor final;
+Considerando que a uma temperatura de -18° C cessa qualquer actividade microbiológica susceptível de alterar a qualidade dos géneros alimentícios e que desse facto advém a necessidade de essa temperatura ser mantida, pelo menos a esse nível, com uma certa tolerância tecnicamente inevitável, durante o armazenamento e a distribuição dos alimentos ultracongelados antes da venda ao consumidor final;
 
-Considerando que, por razões técnicas, são inevitáveis certas subidas de temperatura, que podem por isso ser toleradas desde que não prejudiquem a qualidade dos produtos, o que pode ser garantido pela observância das boas práticas de conservação e dedistribuição, tendo em conta, em especial, o nível de rotação das existências;
+Considerando que, por razões técnicas, são inevitáveis certas subidas de temperatura, que podem por isso ser toleradas desde que não prejudiquem a qualidade dos produtos, o que pode ser garantido pela observância das boas práticas de conservação e de distribuição, tendo em conta, em especial, o nível de rotação das existências;
 
 Considerando que as características de certos equipamentos técnicos actualmente utilizados na venda a retalho de alimentos ultracongelados não são de molde a garantir em todos os casos o respeito integral dos limites de temperatura impostos pela presente directiva e que convém por isso prever um regime transitório que permita amortizar normalmente o material existente;
 
@@ -48,18 +46,12 @@ Considerando que convém prever a possibilidade de utilização de fluidos frigo
 
 Considerando que, para atingir este objectivo, há que adoptar a lista das substâncias em causa e determinar os respectivos critérios de pureza e condições de utilização;
 
-Considerando que os alimentos ultracongelados destinados ao consumidor final bem como aos restaurantes, hospitais, cantinas e outras colectividades similares estão sujeitos, no que diz respeito à rotulagem, às normas estipuladas pela Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final bem como à publicidade feita a seu respeito [3], com a ultima redacção que lhe foi dada pela Directiva 86/197/CEE [4]; que a presente directiva pode por isso limitar-se a prever as referências específicas no caso de alimentos ultracongelados;
-
-[3] JO n° L 33 de 8. 2. 1979, p. 1.
-
-[4] JO n° L 144 de 29. 5. 1986, p. 38.
+Considerando que os alimentos ultracongelados destinados ao consumidor final bem como aos restaurantes, hospitais, cantinas e outras colectividades similares estão sujeitos, no que diz respeito à rotulagem, às normas estipuladas pela Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final bem como à publicidade feita a seu respeito ([^3^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0003)), com a última redacção que lhe foi dada pela Directiva 86/197/CEE ([^4^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0004)); que a presente directiva pode por isso limitar-se a prever as referências específicas no caso de alimentos ultracongelados;
 
 Considerando que, a fim de facilitar as trocas comerciais, convém igualmente adoptar regras de rotulagem dos alimentos ultracongelados não destinados a serem entregues no estado em que se encontram ao consumidor final nem aos restaurantes, hospitais, cantinas e outras colectividades similares;
 
 Considerando que, para facilitar e acelerar o processo, a adopção dessas medidas técnicas de execução deve ser confiada à Comissão;
 
-Considerando que, em todos os casos em que o Conselho confere à Comissão competências para a execução de normas estipuladas no domínio dos géneros alimentícios, convém prever um processo que institua uma cooperação estreita entre os Estados-membros e a Comissão no seio do Comité Permanente dos Géneros Alimentícios instituído pela Decisão 69/414/CEE do Conselho [5],
-
-[5] JO n° L 291 de 19. 11. 1969, p. 9.
+Considerando que, em todos os casos em que o Conselho confere à Comissão competências para a execução de normas estipuladas no domínio dos géneros alimentícios, convém prever um processo que institua uma cooperação estreita entre os Estados-membros e a Comissão no seio do Comité Permanente dos Géneros Alimentícios instituído pela Decisão 69/414/CEE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0005)),
 
 ADOPTOU A PRESENTE DIRECTIVA:

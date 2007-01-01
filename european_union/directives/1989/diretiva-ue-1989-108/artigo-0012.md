@@ -1,11 +1,9 @@
-###### Artigo 12°
+###### Artigo 12.º
 
-1. Quando seja feita referência ao processo definido no presente artigo, o Comité Permanente dos Géneros Alimentícios será convocado pelo seu presidente, quer por iniciativa própria quer a pedido do representante de um Estado-membro.
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ([^6^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0006)), a seguir designado por «Comité».
 
-2. O representante da Comissão apresentará ao Comité um projecto de medidas a tomar. O Comité emitirá o respectivo parecer sobre esse projecto num prazo que o presidente poderá fixar em função da urgência da questão. O Comité pronuncia-se pela maioria qualificada prevista no n° 2 do artigo 148° do Tratado. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^7^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0007)), tendo-se em conta o disposto no seu artigo 8.º
 
-3. a) A Comissão adoptará as medidas previstas, desde que estejam em conformidade com o parecer do Comité;
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-b) Caso as medidas previstas não estejam em conformidade com o parecer do Comité, ou na falta de parecer, a Comissão apresentará sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada;
-
-c) Se, decorrido um prazo de três meses a contar da data em que o assunto lhe foi apresentado, o Conselho não tiver adoptado medidas, a Comissão adoptará as medidas propostas.
+3. O Comité aprovará o seu regulamento interno.
