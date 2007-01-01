@@ -50,7 +50,7 @@
 
 [Artigo 13.º — Aplicação da lei tributária no espaço](anexo/artigo-0013.md)
 
-[Artigo 14.º — Benefícios fiscais](anexo/artigo-0014.md)
+[Artigo 14.º — Benefícios fiscais e outras vantagens de natureza social](anexo/artigo-0014.md)
 
 ## Título II — Da relação jurídica tributária
 
