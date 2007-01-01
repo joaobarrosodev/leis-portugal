@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Disposições gerais
 
-1. As autoridades competentes dos Estados-Membros trocarão entre si, nos termos da presente directiva, todas as informações susceptíveis de lhes permitir determinar correctamente os impostos sobre o rendimento e o património, bem como todas as informações relativas à determinação dos impostos sobre os prémios de seguro, referidos no sexto travessão do artigo 3.º da Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos resultantes de operações que fazem parte do sistema de financiamento do Fundo Europeu de Orientação e Garantia Agrícola, bem como de direitos niveladores agrícolas e de direitos aduaneiros ([^4^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#E0005)).
+1. As autoridades competentes dos Estados-Membros trocarão entre si, nos termos da presente directiva, todas as informações susceptíveis de lhes permitir determinar correctamente os impostos sobre o rendimento e o património, bem como todas as informações relativas à determinação dos impostos sobre os prémios de seguro, referidos no sexto travessão do artigo 3.º da Directiva 76/308/CEE do Conselho, de 15 de Março de 1976, relativa à assistência mútua em matéria de cobrança de créditos resultantes de operações que fazem parte do sistema de financiamento do Fundo Europeu de Orientação e Garantia Agrícola, bem como de direitos niveladores agrícolas e de direitos aduaneiros ([^4^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#E0004)).
 
 2. São considerados impostos sobre o rendimento e o património, independentemente do sistema de cobrança, os impostos que incidem sobre o rendimento global, sobre o património total ou sobre elementos do rendimento ou do património, incluindo os impostos sobre os lucros provenientes da alienação de bens móveis ou imóveis, os impostos sobre o montante dos salários pagos pelas empresas, bem como os impostos sobre as mais-valias.
 
@@ -312,6 +312,32 @@ daň z pridanej hodnoty
 
 spotrebné dane.
 
+*na Bulgária:*
+
+данък върху доходите на физическите лица
+
+корпоративен данък
+
+данъци, удържани при източника
+
+алтернативни данъци на корпоративния данък
+
+окончателен годишен (патентен) данък
+
+*na Roménia:*
+
+impozitul pe venit
+
+impozitul pe profit
+
+impozitul pe veniturile obținute din România de nerezidenți
+
+impozitul pe veniturile microîntreprinderilor
+
+impozitul pe clădiri
+
+impozitul pe teren.
+
 4. O disposto no n.º 1 é igualmente aplicável aos impostos de natureza idêntica ou análoga que venham a acrescer aos impostos referidos no n.º 3 ou a substituí-los. As autoridades competentes dos Estados-membros comunicarão entre si e à Comissão as datas da entrada em vigor de tais impostos.
 
 5. A expressão «autoridade competente» designa:
@@ -421,3 +447,11 @@ Minister Finansów or an authorised representative
 *na Eslováquia:*
 
 Minister za finance or an authorised representative.
+
+*na Bulgária:*
+
+Изпълнителният директор на Националната агенция за приходите
+
+*na Roménia:*
+
+Ministerul Finanțelor Publice or an authorised representative.

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1977-12-27 | Directiva 77/799/CEE do Conselho, de 19 de Dezembro de 1977 |
 | 2004-12-24 | M1 e mais 8 atos |
+| 2007-01-01 | DIRECTIVA 2006/98/CE DO CONSELHO de 20 de Novembro de 2006 |

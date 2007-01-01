@@ -10,13 +10,13 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#E0002)),
 
 Considerando que a prática da fraude e da evasão fiscais para além das fronteiras dos Estados-membros conduz a perdas orçamentais e a violações do princípio da justiça fiscal e é susceptível de provocar distorções nos movimentos de capitais e nas condições de concorrência, afectando consequentemente o funcionamento do mercado comun;
 
-Considerando que, por essas razões, o Conselho adoptou, em 10 de Fevereiro de 1975, uma resolução relativa às medidas a tomar pela Comunidade no domínio da luta contra a fraude e a evasão fiscais internacionais ([^3^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#E0003));
+Considerando que, por essas razões, o Conselho adoptou, em 10 de Fevereiro de 1975, uma resolução relativa às medidas a tomar pela Comunidade no domínio da luta contra a fraude e a evasão fiscais internacionais ([^3^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#E0003));
 
 Considerando que, tendo em conta a natureza internacional do problema, as medidas nacionais cujos efeitos não se repercutam para além das fronteiras de um Estado, são insuficientes e que a colaboração entre as administrações, com base em acordos bilaterais, é igualmente incapaz de fazer face às novas formas de fraude e de evasão fiscais, que assumem cada vez mais carácter multinacional;
 

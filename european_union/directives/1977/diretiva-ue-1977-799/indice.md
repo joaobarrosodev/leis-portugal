@@ -34,12 +34,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#src.E0001)) JO n.º C 293 de 13. 12. 1976, p. 34.
+> ([^1^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#src.E0001)) JO n.º C 293 de 13. 12. 1976, p. 34.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#src.E0002)) JO n.º C 56 de 7. 3. 1977, p. 66.
+> ([^2^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#src.E0002)) JO n.º C 56 de 7. 3. 1977, p. 66.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#src.E0003)) JO n.º C 35 de 14. 2. 1975, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#src.E0003)) JO n.º C 35 de 14. 2. 1975, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#src.E0005)) JO L 73 de 19.3.1976, p. 18. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#src.E0004)) JO L 73 de 19.3.1976, p. 18. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/03c6cfab-b6f2-4c28-b2e8-ed1f0e056c91.0016.03/DOC_1#src.E0004)) JO L 73 de 19.3.1976, p. 18.
+> ([^5^](http://publications.europa.eu/resource/cellar/4f94c75b-7250-4d6b-b8a0-a360986b8c8b.0017.03/DOC_1#src.E0005)) JO L 73 de 19.3.1976, p. 18.
