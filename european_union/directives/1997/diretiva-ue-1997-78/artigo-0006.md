@@ -10,7 +10,7 @@ b) Estar sob a autoridade de um veterinário oficial que assuma efectivamente a 
 
 a) Pelo aditamento de um novo posto de inspecção fronteiriço:
 
-— proposto pelo Estado-membro, depois de a autoridade competente se ter assegurado do cumprimento das exigências do anexo II da presente directiva e da Decisão 92/525/CEE da Comissão, de 3 de Novembro de 1992, que estabelece condições de aprovação dos postos de inspecção fronteiriços da Comunidade responsáveis pelos controlos veterinários aquando da introdução de produtos provenientes de países terceiros ([^15^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0011)),
+— proposto pelo Estado-membro, depois de a autoridade competente se ter assegurado do cumprimento das exigências do anexo II da presente directiva e da Decisão 92/525/CEE da Comissão, de 3 de Novembro de 1992, que estabelece condições de aprovação dos postos de inspecção fronteiriços da Comunidade responsáveis pelos controlos veterinários aquando da introdução de produtos provenientes de países terceiros ([^15^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0015)),
 
 — inspeccionado pela Comissão em colaboração com a autoridade competente do Estado-membro;
 

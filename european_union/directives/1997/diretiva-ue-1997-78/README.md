@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-01-30 | Directiva 97/78/CE do Conselho de 18 de Dezembro de 1997 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 882/2004 e mais 1 ato |
+| 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |

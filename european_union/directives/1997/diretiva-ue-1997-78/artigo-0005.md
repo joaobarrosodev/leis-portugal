@@ -1,6 +1,6 @@
 ###### Artigo 5.º
 
-1. Após a realização dos controlos veterinários necessários, o veterinário oficial emitirá, para a remessa de produtos em causa, um certificado atestando os resultados dos referidos controlos segundo o modelo previsto no anexo B da Decisão 93/13/CEE ([^14^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0010)), adaptado, se necessário, nos termos do n.º 4 do presente artigo.
+1. Após a realização dos controlos veterinários necessários, o veterinário oficial emitirá, para a remessa de produtos em causa, um certificado atestando os resultados dos referidos controlos segundo o modelo previsto no anexo B da Decisão 93/13/CEE ([^14^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0014)), adaptado, se necessário, nos termos do n.º 4 do presente artigo.
 
 2. O certificado referido no n.º 1 deve acompanhar a remessa:
 

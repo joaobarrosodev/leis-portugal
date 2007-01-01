@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0003)),
 
 (1) Considerando que os produtos animais ou de origem animal e os produtos vegetais sujeitos a um controlo destinado a evitar a propagação de doenças contagiosas nos animais constam da lista do anexo II do Tratado;
 
@@ -18,7 +18,7 @@ Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publicatio
 
 (3) Considerando que a criação do Mercado Interno veio reforçar a necessidade do estabelecimento de princípios comuns para os controlos veterinários, dado que os controlos nas fronteiras internas foram abolidos;
 
-(4) Considerando que, desde o momento da adopção da Directiva 90/675/CEE do Conselho, de 10 de Dezembro de 1990, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/9aef66fc-384c-4800-9b5d-2d422cdb4ce5.0017.03/DOC_1#E0004)), se registou uma evolução da aplicação da mesma e se adquiriram novas experiências; que, num intuito de transparência, é necessário alterar aquela directiva;
+(4) Considerando que, desde o momento da adopção da Directiva 90/675/CEE do Conselho, de 10 de Dezembro de 1990, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/656b9609-d15a-46dc-8fbc-aa96210e59e1.0017.03/DOC_1#E0004)), se registou uma evolução da aplicação da mesma e se adquiriram novas experiências; que, num intuito de transparência, é necessário alterar aquela directiva;
 
 (5) Considerando que devem ser estabelecidas condições harmonizadas de importação na Comunidade relativamente a todos os produtos de origem animal provenientes de países terceiros; que, por esse motivo, deve ser aplicado um regime de controlo único desses produtos e devem ser introduzidas as adaptações correspondentes;
 

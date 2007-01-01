@@ -6,7 +6,7 @@
 
 — os Estados-membros reforçarão os controlos sobre todas as remessas de produtos com a mesma origem. Em especial, as dez remessas sucessivas provenientes da mesma origem deverão ser apreendidas, mediante depósito de uma provisão para despesas de controlo, no posto de inspecção fronteiriço para aí serem submetidas a um controlo físico que incluirá as colheitas de amostras e os ensaios de laboratório previstos no anexo III.
 
-— Quando estes novos controlos permitirem confirmar o não cumprimento da legislação comunitária, as remessas ou partes de remessas postas em causa devem receber o destino [**►M1**](http://publications.europa.eu/resource/celex/32004R0882) previsto no artigo 17.º **◄**,
+— Quando estes novos controlos permitirem confirmar o não cumprimento da legislação comunitária, as remessas ou partes de remessas postas em causa devem receber o destino [**►M1**](http://publications.europa.eu/resource/celex/32004R0882) [**►C1**](http://publications.europa.eu/resource/celex/32004R0882R%2801%29) previsto no artigo 17.º **◄** **◄**,
 
 — a Comissão será informada do resultado dos controlos reforçados e, atendendo a essas informações, efectuará todas as investigações necessárias para determinar os motivos e a origem das infracções verificadas.
 
