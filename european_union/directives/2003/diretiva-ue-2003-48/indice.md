@@ -64,16 +64,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0001)) JO C 270 E de 25.9.2001, p. 259.
+> ([^1^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0001)) JO C 270 E de 25.9.2001, p. 259.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0002)) JO C 47 E de 27.2.2003, p. 553.
+> ([^2^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0002)) JO C 47 E de 27.2.2003, p. 553.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0003)) JO C 48 de 21.2.2002, p. 55.
+> ([^3^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0003)) JO C 48 de 21.2.2002, p. 55.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0004)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2001/108/CE do Parlamento Europeu e do Conselho (JO L 41 de 13.2.2002, p. 35).
+> ([^4^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0004)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2001/108/CE do Parlamento Europeu e do Conselho (JO L 41 de 13.2.2002, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0005)) JO L 336 de 27.12.1977, p. 15. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0005)) JO L 336 de 27.12.1977, p. 15. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0006)) JO L 166 de 28.6.1991, p. 77. Directiva com a última redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
+> ([^6^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0006)) JO L 166 de 28.6.1991, p. 77. Directiva com a última redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/95308168-357c-44ff-af9e-6bf0ca426a7a.0017.03/DOC_1#src.E0007)) JO L 100 de 17.4.1980, p. 1. Directiva revogada pela Directiva 2001/34/CE do Parlamento Europeu e do Conselho (JO L 184 de 6.7.2001, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/698eca25-0585-4755-ac4b-eb9ced07ded4.0018.03/DOC_1#src.E0007)) JO L 100 de 17.4.1980, p. 1. Directiva revogada pela Directiva 2001/34/CE do Parlamento Europeu e do Conselho (JO L 184 de 6.7.2001, p. 1).
