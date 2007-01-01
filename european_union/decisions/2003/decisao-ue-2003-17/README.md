@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-10-01 | leis-portugal (ato por identificar) |
+| 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 |
