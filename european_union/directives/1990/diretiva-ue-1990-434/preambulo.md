@@ -8,11 +8,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0fa45eed-6489-4c45-b328-485f3da340e8.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a6e1a911-06e9-4e6f-a655-c112b66df7a5.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/0fa45eed-6489-4c45-b328-485f3da340e8.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/a6e1a911-06e9-4e6f-a655-c112b66df7a5.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/0fa45eed-6489-4c45-b328-485f3da340e8.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/a6e1a911-06e9-4e6f-a655-c112b66df7a5.0018.03/DOC_1#E0003)),
 
 Considerando que as fusões, as cisões, as entradas de activos e as permutas de acções entre sociedades de Estados-membros diferentes podem ser necessárias para criar, na Comunidade, condições análogas às de um mercado interno e assegurar deste modo a realização e o bom funcionamento do mercado comum; que essas operações não devem ser entravadas por restrições, desvantagens ou distorções especiais resultantes das disposições fiscais dos Estados-membros; que importa, por conseguinte, instaurar, para essas operações, regras fiscais neutras relativamente à concorrência, a fim de permitir que as empresas se adaptem às exigências do mercado comum, aumentem a sua produtividade e reforcem a sua posição concorrencial no plano internacional;
 

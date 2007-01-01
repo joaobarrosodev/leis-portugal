@@ -57,3 +57,7 @@ c) Que, além disso, esteja sujeita, sem possibilidade de opção e sem deles se
 — Davek od dobička pravnih osebna Eslovénia,
 
 — Daň z príjmov právnických osôbin Slovakia,
+
+— корпоративен данък na Bulgária,
+
+— impozit pe profit na Roménia,

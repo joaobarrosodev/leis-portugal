@@ -2,6 +2,10 @@
 
 a) As sociedades constituídas em conformidade com o Regulamento (CE) n.º 2157/2001 do Conselho, de 8 de Outubro de 2001, relativo ao Estatuto da Sociedade Europeia (SE) e a Directiva 2001/86/CE do Conselho, de 8 de Outubro de 2001, que completa o Estatuto da Sociedade Europeia no que respeita ao envolvimento dos trabalhadores, e as sociedades cooperativas constituídas em conformidade com o Regulamento (CE) n.º 1435/2003 do Conselho, de 22 de Julho de 2003, relativo ao Estatuto da Sociedade Cooperativa Europeia (SCE), e a Directiva 2003/72/CE do Conselho, de 22 de Julho de 2003, que completa o Estatuto da Sociedade Cooperativa Europeia no que respeita ao envolvimento dos trabalhadores;
 
+aa) As sociedades de direito búlgaro conhecidas por «събирателното дружество», «командитното дружество», «дружеството с ограничена отговорност», «акционерното дружество», «командитното дружество с акции», «åооперации», «кооперативни съюзи», «държавни предприятия» constituídas no âmbito do direito búlgaro e que exerçam actividades comerciais;
+
+ab) As sociedades de direito romeno conhecidas por: «societăți pe acțiuni», «societăți în comandită pe acțiuni»«societăți cu răspundere limitată»;
+
 b) As sociedades de direito belga denominadas «société anonyme»/«naamloze vennootschap», «société en commandite par actions»/«commanditaire vennootschap op aandelen», «société privée à responsabilité limitée»/«besloten vennootschap met beperkte aansprakelijkheid»«société coopérative à responsabilité limitée»/«coöperatieve vennootschap met beperkte aansprakelijkheid», «société coopérative à responsabilité illimitée»/«coöperatieve vennootschap met onbeperkte aansprakelijkheid», «société en nom collectif»/«vennootschap onder firma», «société en commandite simple»/ «gewone commanditaire vennootschap», empresas públicas que tenham adoptado uma das formas jurídicas acima referidas, bem como outras sociedades de direito belga sujeitas ao imposto sobre as sociedades belga;
 
 c) As sociedades de direito checo denominadas «akciová společnost», «společnost s ručením omezeným»;
