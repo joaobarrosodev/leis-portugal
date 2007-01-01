@@ -58,32 +58,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0001)) JO C 56 E de 29.2.2000, p. 19.
+> ([^1^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0001)) JO C 56 E de 29.2.2000, p. 19.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0002)) Parecer emitido em 6 de Julho de 2000 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0002)) Parecer emitido em 6 de Julho de 2000 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0003)) JO C 140 de 18.5.2000, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0003)) JO C 140 de 18.5.2000, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0004)) Parecer emitido em 14 de Junho de 2000 (ainda não publicado no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0004)) Parecer emitido em 14 de Junho de 2000 (ainda não publicado no Jornal Oficial).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1672/2000 (ver página 13 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1672/2000 (ver página 13 do presente Jornal Oficial).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0006)) JO L 146 de 4.7.1970, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2702/1999 (JO L 327 de 14.12.1999, p. 7).
+> ([^6^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0006)) JO L 146 de 4.7.1970, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2702/1999 (JO L 327 de 14.12.1999, p. 7).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0007)) JO L 336 de 23.12.1994, p. 22.
+> ([^7^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0007)) JO L 336 de 23.12.1994, p. 22.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 103.
+> ([^9^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0010)) JO L 72 de 26.3.1971, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1420/98 (JO L 19 de 4.7.1998, p. 7).
+> ([^10^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0010)) JO L 72 de 26.3.1971, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1420/98 (JO L 19 de 4.7.1998, p. 7).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0011)) JO L 72 de 26.3.1971, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 713/95 (JO L 73 de 1.4.1995, p. 16).
+> ([^11^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0011)) JO L 72 de 26.3.1971, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 713/95 (JO L 73 de 1.4.1995, p. 16).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0012)) JO L 123 de 5.6.1971, p. 7.
+> ([^12^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0012)) JO L 123 de 5.6.1971, p. 7.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0013)) JO L 162 de 12.6.1982, p. 27. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3290/94 (JO L 349 de 31.12.1994, p. 105).
+> ([^13^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0013)) JO L 162 de 12.6.1982, p. 27. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3290/94 (JO L 349 de 31.12.1994, p. 105).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0014)) JO L 191 de 19.7.1984, p. 6. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3290/94.
+> ([^14^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0014)) JO L 191 de 19.7.1984, p. 6. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3290/94.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#src.E0015)) JO L 270 de 21.10.2003, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#src.E0015)) JO L 270 de 21.10.2003, p. 1.

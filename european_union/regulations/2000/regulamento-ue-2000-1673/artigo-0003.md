@@ -1,10 +1,12 @@
 ###### Artigo 3.º
 
-1. É estabelecida para as fibras longas de linho uma quantidade máxima garantida 80 823 toneladas por campanha de comercialização, repartida entre todos os Estados-Membros sob a forma de quantidades nacionais garantidas. A repartição dessa quantidade é a seguinte:
+1. É estabelecida para as fibras longas de linho uma quantidade máxima garantida 80 878 toneladas por campanha de comercialização, repartida entre todos os Estados‐Membros sob a forma de quantidades nacionais garantidas. A repartição dessa quantidade é a seguinte:
 
 — 13 800 toneladas para a Bélgica,
 
-— 1 923 para a República Checa,
+— 13 toneladas para a Bulgária,
+
+— 1923 para a República Checa,
 
 — 300 toneladas para a Alemanha,
 
@@ -26,6 +28,8 @@
 
 — 50 toneladas para Portugal,
 
+— 42 toneladas para a Roménia,
+
 — 73 toneladas para a Eslováquia,
 
 — 200 toneladas para a Finlândia,
@@ -34,11 +38,13 @@
 
 — 50 toneladas para o Reino Unido.
 
-É estabelecida uma quantidade máxima garantida de 146 296 toneladas por campanha de comercialização para as fibras curtas de linho e as fibras de cânhamo às quais pode ser concedida a ajuda. Esta quantidade é repartida sob a forma:
+2. É estabelecida uma quantidade máxima garantida de 147 265 toneladas por campanha de comercialização para as fibras curtas de linho e as fibras de cânhamo às quais pode ser concedida a ajuda. Esta quantidade é repartida sob a forma:
 
-a) De quantidades nacionais garantidas para os seguintes Estados-Membros:
+a) De quantidades nacionais garantidas para os seguintes Estados‐Membros:
 
 — 10 350 toneladas para a Bélgica,
+
+— 48 toneladas para a Bulgária,
 
 — 2 866 para a República Checa,
 
@@ -63,6 +69,8 @@ a) De quantidades nacionais garantidas para os seguintes Estados-Membros:
 — 462 toneladas para a Polónia,
 
 — 1 750 toneladas para Portugal,
+
+— 921 toneladas para a Lituânia,
 
 — 189 toneladas para a Eslováquia,
 

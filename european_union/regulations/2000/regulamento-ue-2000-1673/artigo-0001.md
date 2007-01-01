@@ -10,7 +10,7 @@ Código NC Designação das mercadorias
 
 2. Para efeitos do presente regulamento, entende-se por:
 
-a) «Agricultor»: o agricultor tal como definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^15^](http://publications.europa.eu/resource/cellar/2476ded5-8ef2-464e-a508-5548205b0814.0016.03/DOC_1#E0015));
+a) «Agricultor»: o agricultor tal como definido na alínea a) do artigo 2.º do Regulamento (CE) n.º 1782/2003, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^15^](http://publications.europa.eu/resource/cellar/5958d5fd-8f20-4956-9bcb-f0d4d3515fba.0018.03/DOC_1#E0015));
 
 b) «Primeiro transformador aprovado»: a pessoa individual ou colectiva, ou o agrupamento de pessoas individuais ou colectivas, independentemente do estatuto jurídico conferido pela legislação nacional ao agrupamento bem como aos seus membros, aprovada pela autoridade competente do Estado-Membro em cujo território estão situadas as suas instalações destinadas à produção de fibras de linho e de cânhamo.
 
