@@ -94,9 +94,9 @@
 
 ### Capítulo I — Garantias do exercício da função inspectiva
 
-[Artigo 28.º — Garantias da administração](anexo/artigo-0028.md)
+[Artigo 28.º — Garantias de eficácia](anexo/artigo-0028.md)
 
-[Artigo 29.º — Actos materiais](anexo/artigo-0029.md)
+[Artigo 29.º — Prerrogativas da inspecção tributária](anexo/artigo-0029.md)
 
 [Artigo 30.º — Medidas cautelares](anexo/artigo-0030.md)
 
@@ -148,11 +148,11 @@
 
 [Artigo 48.º — Cooperação entre a administração e a entidade inspeccionada](anexo/artigo-0048.md)
 
-[Artigo 49.º — Notificação para início do procedimento de inspecção](anexo/artigo-0049.md)
+[Artigo 49.º — Notificação prévia para procedimento de inspecção](anexo/artigo-0049.md)
 
 [Artigo 50.º — Dispensa de notificação prévia](anexo/artigo-0050.md)
 
-[Artigo 51.º — Forma da notificação](anexo/artigo-0051.md)
+[Artigo 51.º — Data do início do procedimento de inspecção](anexo/artigo-0051.md)
 
 [Artigo 52.º — Representante para as relações com a administração tributária](anexo/artigo-0052.md)
 
@@ -180,7 +180,7 @@
 
 [Artigo 61.º — Conclusão dos actos](anexo/artigo-0061.md)
 
-[Artigo 62.º — Relatório de inspecção](anexo/artigo-0062.md)
+[Artigo 62.º — Conclusão do procedimento de inspecção](anexo/artigo-0062.md)
 
 [Artigo 63.º — Fundamentação da decisão](anexo/artigo-0063.md)
 

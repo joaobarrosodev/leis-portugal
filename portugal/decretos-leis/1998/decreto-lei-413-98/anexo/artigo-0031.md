@@ -1,6 +1,6 @@
 ###### Artigo 31.º — Providências cautelares de natureza judicial
 
-1 - Em caso de justo receio de frustração dos créditos fiscais, de extravio ou deterioração de documentos conexos com obrigações tributárias, a administração deve propor as providências cautelares de arresto ou arrolamento previstas no Código de Processo Tributário.
+1 - Em caso de justo receio de frustração dos créditos fiscais, de extravio ou deterioração de documentos conexos com obrigações tributárias, a administração tributária deve propor as providências cautelares de arresto ou arrolamento previstas no Código de Procedimento e de Processo Tributário.
 
 2 - A propositura das providências cautelares previstas no número anterior tem por base informação contendo:
 
@@ -15,3 +15,5 @@ c) A relação de bens suficientes para garantir a cobrança da dívida e acresc
 a) Prova sumária do direito relativo aos bens ou documentos que se pretendem arrolar;
 
 b) Factos que fundamentem o receio de extravio ou destruição.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)
