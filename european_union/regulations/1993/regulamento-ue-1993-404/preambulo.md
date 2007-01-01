@@ -1,18 +1,18 @@
-**Regulamento (CEE) nº 404/93 do Conselho, de 13 de Fevereiro de 1993, que estabelece a organização comum de mercado no sector das bananas** *Jornal Oficial nº L 047 de 25/02/1993 p. 0001 - 0011 Edição especial finlandesa: Capítulo 3 Fascículo 48 p. 0129 Edição especial sueca: Capítulo 3 Fascículo 48 p. 0129*
+de 13 de Fevereiro de 1993
 
-REGULAMENTO (CEE) No 404/93 DO CONSELHO de 13 de Fevereiro de 1993 que estabelece a organização comum de mercado no sector das bananas
+que estabelece a organização comum de mercado no sector das bananas
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 42o e 43o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, os seus artigos 42.º e 43.º,
 
-Tendo em conta o protocolo relativo ao contingente pautal para as importações de bananas anexo à convenção de aplicação relativa à associação dos países e territórios ultramarinos à Comunidade, prevista no artigo 136o do Tratado e, nomeadamente, o seu no 4,
+Tendo em conta o protocolo relativo ao contingente pautal para as importações de bananas anexo à convenção de aplicação relativa à associação dos países e territórios ultramarinos à Comunidade, prevista no artigo 136.º do Tratado e, nomeadamente, o seu n.º 4,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#E0003)),
 
 Considerando que o funcionamento e o desenvolvimento do mercado comum dos produtos agrícolas devem ser acompanhados do estabelecimento de uma política agrícola comum; que esta deve comportar, nomeadamente, uma organização comum dos mercados agrícolas susceptível de assumir formas, consoante os produtos;
 
@@ -48,17 +48,17 @@ Considerando que, tendo em conta as estruturas de comercialização, o recenseam
 
 Considerando que o acompanhamento das importações, nomeadamente no âmbito do contingente pautal tem necessidade de um regime de certificados de importação, acompanhados de garantia;
 
-Considerando que é conveniente prever a possibilidade de a Comissão tomar as medidas adequadas para fazer face a perturbações ou ameaças de perturbação graves susceptíveis de pôr em perigo objectivos previstos no artigo 39o do Tratado;
+Considerando que é conveniente prever a possibilidade de a Comissão tomar as medidas adequadas para fazer face a perturbações ou ameaças de perturbação graves susceptíveis de pôr em perigo objectivos previstos no artigo 39.º do Tratado;
 
 Considerando que o funcionamento da organização comum dos mercados ficaria comprometido pela concessão de determinados auxílios; que, por conseguinte, é conveniente aplicar no sector das bananas as disposições do Tratado que permitem examinar os auxílios nacionais concedidos pelos Estados-membros e proibir os auxílios incompatíveis com o mercado comum;
 
 Considerando que, a fim de facilitar a aplicação das disposições previstas, é conveniente prever um processo de estreita cooperação entre os Estados-membros e a Comissão no âmbito de um comité de gestão;
 
-Considerando que a organização comum de mercado no sector das bananas deve tomar em consideração, simultaneamente e de modo adequado, os objectivos previstos nos artigos 39o e 110o do Tratado;
+Considerando que a organização comum de mercado no sector das bananas deve tomar em consideração, simultaneamente e de modo adequado, os objectivos previstos nos artigos 39.º e 110.º do Tratado;
 
 Considerando que a substituição dos diferentes regimes nacionais pela organização comum de mercado, aquando da entrada em vigor do presente regulamento, pode causar perturbações no mercado interno; que é conveniente, por conseguinte, prever, a partir de 1 de Julho de 1993, a possibilidade de a Comissão tomar as medidas de transição necessárias para ultrapassar as dificuldades resultantes da aplicação do novo regime;
 
-Considerando que é conveniente alargar o âmbito de aplicação do Regulamento (CEE) no 1319/85 do Conselho, de 23 de Maio de 1985, relativo ao reforço dos meios de controlo da aplicação da regulamentação comunitária no sector das frutas e produtos hortícolas (4), de modo a permitir controlar a observância das normas instituídas para o sector das bananas, no âmbito do referido regulamento;
+Considerando que é conveniente alargar o âmbito de aplicação do Regulamento (CEE) n.º 1319/85 do Conselho, de 23 de Maio de 1985, relativo ao reforço dos meios de controlo da aplicação da regulamentação comunitária no sector das frutas e produtos hortícolas ([^4^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#E0004)), de modo a permitir controlar a observância das normas instituídas para o sector das bananas, no âmbito do referido regulamento;
 
 Considerando que a importância social, económica, cultural e ambiental que tem o cultivo de banana nas regiões comunitárias dos departamentos franceses ultramarinos, da Madeira, dos Açores, do Algarve, de Creta, da Lacónia e das ilhas Canárias, regiões caracterizadas pela sua insularidade, afastamento e atraso estrutural, agravado nalguns casos pela dependência económica desta cultura.
 

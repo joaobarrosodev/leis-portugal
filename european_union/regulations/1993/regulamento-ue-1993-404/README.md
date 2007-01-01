@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-02-25 | Regulamento (CEE) nº 404/93 do Conselho, de 13 de Fevereiro de 1993 |
+| 2007-01-01 | M1 e mais 7 atos |

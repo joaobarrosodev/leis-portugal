@@ -2,70 +2,52 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o](artigo-0001-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[TÍTULO I Das normas comuns de qualidade e de comercialização — Artigo 2o](titulo-i-das-normas-comuns-de-qualidade-e-de-comercializacao.md)
+## TÍTULO I
 
-[Artigo 3o](artigo-0003-o.md)
+### Das normas comuns de qualidade e de comercialização
 
-[Artigo 4o](artigo-0004-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[TÍTULO II Das organizações de produtores e dos mecanismos de concertação — Artigo 5o](titulo-ii-das-organizacoes-de-produtores-e-dos-mecanismos-de.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 6o](artigo-0006-o.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 7o](artigo-0007-o.md)
+## TÍTULO IV
 
-[Artigo 8o](artigo-0008-o.md)
+### Do regime comercial com países terceiros
 
-[Artigo 9o — As normas de execução do presente título serão adoptadas de acordo com o processo previsto no artigo 27o](artigo-0009-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-[TÍTULO III Do regime das ajudas — Artigo 10o](titulo-iii-do-regime-das-ajudas.md)
+## TÍTULO V
 
-[Artigo 11o](artigo-0011-o.md)
+### Das disposições gerais
 
-[Artigo 12o](artigo-0012-o.md)
+[Artigo 21.º](artigo-0021.md)
 
-[Artigo 13o](artigo-0013-o.md)
+[Artigo 22.º](artigo-0022.md)
 
-[Artigo 14o — As modalidades de aplicação do presente título serão adoptadas de acordo com o procedimento previsto no artigo 27o](artigo-0014-o.md)
+[Artigo 23.º](artigo-0023.md)
 
-[TÍTULO IV Do regime comercial com países terceiros — Artigo 15o](titulo-iv-do-regime-comercial-com-paises-terceiros.md)
+[Artigo 24.º](artigo-0024.md)
 
-[Artigo 16o](artigo-0016-o.md)
+[Artigo 27.º](artigo-0027.md)
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 18o](artigo-0018-o.md)
+[Artigo 29.º](artigo-0029.md)
 
-[Artigo 19o](artigo-0019-o.md)
+[Artigo 29.º-A](artigo-0029-a.md)
 
-[Artigo 20o — A Comissão adopta e revê a estimativa referida no artigo 16o, em conformidade com o procedimento previsto no artigo 27o](artigo-0020-o.md)
+[Artigo 33.º](artigo-0033.md)
 
-[TÍTULO V Das disposições gerais — Artigo 21o](titulo-v-das-disposicoes-gerais.md)
+## Notas
 
-[Artigo 22o](artigo-0022-o.md)
+> ([^1^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#src.E0001)) JO n.º C 232 de 10. 9. 1992, p. 3.
 
-[Artigo 23o](artigo-0023-o.md)
+> ([^2^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#src.E0002)) JO n.º C 21 de 25. 1. 1993.
 
-[Artigo 24o](artigo-0024-o.md)
+> ([^3^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#src.E0003)) JO n.º C 19 de 25. 1. 1993, p. 99.
 
-[Artigo 25o](artigo-0025-o.md)
-
-[Artigo 26o](artigo-0026-o.md)
-
-[Artigo 27o](artigo-0027-o.md)
-
-[Artigo 28o](artigo-0028-o.md)
-
-[Artigo 29o](artigo-0029-o.md)
-
-[Artigo 30o](artigo-0030-o.md)
-
-[Artigo 31o](artigo-0031-o.md)
-
-[Artigo 32o](artigo-0032-o.md)
-
-[Artigo 33o](artigo-0033-o.md)
-
-[ANEXO — Quantidades tradicionais de bananas dos Estados ACP Toneladas/peso líquido Costa do Marfim 155 000](anexo/anexo.md)
+> ([^4^](http://publications.europa.eu/resource/cellar/4eff32e8-9861-424a-a82b-baa09bb7b8e7.0016.03/DOC_1#src.E0004)) JO n.º L 137 de 27. 5. 1985, p. 39.
