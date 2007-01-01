@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-09-30 | Directiva 94/45/CE do Conselho, de 22 de Setembro de 1994 |
+| 2007-01-01 | M1 e mais 1 ato |

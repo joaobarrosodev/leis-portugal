@@ -1,6 +1,6 @@
-#### SECÇÃO III DISPOSIÇÕES DIVERSAS — Artigo 8º
+###### Artigo 8º — Informações confidenciais
 
-Informações confidenciais 1. Os Estados-membros devem dispor que os membros do grupo especial de negociação e do conselho de empresa europeu, bem como os peritos que eventualmente os assistam, não são autorizados a revelar a terceiros as informações que lhes tenham sido expressamente comunicadas a título confidencial.
+1. Os Estados-membros devem dispor que os membros do grupo especial de negociação e do conselho de empresa europeu, bem como os peritos que eventualmente os assistam, não são autorizados a revelar a terceiros as informações que lhes tenham sido expressamente comunicadas a título confidencial.
 
 O mesmo se aplica aos representantes dos trabalhadores no âmbito de um procedimento de informação e consulta.
 

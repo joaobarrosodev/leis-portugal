@@ -1,26 +1,26 @@
-**Directiva 94/45/CE do Conselho, de 22 de Setembro de 1994, relativa à instituição de um conselho de empresa europeu ou de um procedimento de informação e consulta dos trabalhadores nas empresas ou grupos de empresas de dimensão comunitária** *Jornal Oficial nº L 254 de 30/09/1994 p. 0064 - 0072 Edição especial finlandesa: Capítulo 5 Fascículo 6 p. 0160 Edição especial sueca: Capítulo 5 Fascículo 6 p. 0160*
+de 22 de Setembro de 1994
 
-DIRECTIVA 94/45/CE DO CONSELHO de 22 de Setembro de 1994 relativa à instituição de um conselho de empresa europeu ou de um procedimento de informação e consulta dos trabalhadores nas empresas ou grupos de empresas de dimensão comunitária
+relativa à instituição de um conselho de empresa europeu ou de um procedimento de informação e consulta dos trabalhadores nas empresas ou grupos de empresas de dimensão comunitária
 
-O CONSELHO DA UNIAO EUROPEIA,
+O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Acordo relativo à política social anexo ao protocolo nº 14, relativo à política social, anexo ao Tratado que institui a Comunidade Europeia e, nomeadamente, o nº 2 do seu artigo 2º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/80afdbf3-0532-4934-a20a-b6e0c9d07206.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/80afdbf3-0532-4934-a20a-b6e0c9d07206.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
+Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/80afdbf3-0532-4934-a20a-b6e0c9d07206.0018.03/DOC_1#E0003)),
 
-Considerando que, com base no protocolo relativo à política social, anexo ao Tratado que institui a Comunidade Europeia, o Reino da Bélgica, o Reino da Dinamarca, a República Federal da Alemanha, a República Helénica, o Reino de Espanha, a República Francesa, a Irlanda, a República Italiana, o Grão-Ducado do Luxemburgo, o Reino dos Países Baixos e a República Portuguesa, a seguir designados « Estados-membros », desejando aplicar a Carta social de 1989, adoptaram entre si um acordo relativo à política social;
+Considerando que, com base no protocolo relativo à política social, anexo ao Tratado que institui a Comunidade Europeia, o Reino da Bélgica, o Reino da Dinamarca, a República Federal da Alemanha, a República Helénica, o Reino de Espanha, a República Francesa, a Irlanda, a República Italiana, o Grão-Ducado do Luxemburgo, o Reino dos Países Baixos e a República Portuguesa, a seguir designados «Estados-membros», desejando aplicar a Carta social de 1989, adoptaram entre si um acordo relativo à política social;
 
 Considerando que o nº 2 do artigo 2º do citado acordo autoriza o Conselho a adoptar, por meio de directivas, prescrições mínimas;
 
 Considerando que, nos termos do artigo 1º do acordo, a Comunidade e os Estados-membros têm nomeadamente por objectivo a promoção do diálogo entre parceiros sociais;
 
-Considerando que o ponto 17 da Carta comunitária dos direitos sociais fundamentais dos trabalhadores prevê, nomeadamente, que « a informação, a consulta e a participação dos trabalhadores devem ser desenvolvidas segundo regras adequadas e tendo em conta as práticas em vigor nos diferentes Estados-membros »; que « tal é válido nomeadamente nas empresas ou grupos com estabelecimentos ou empresas situados em vários Estados-membros »;
+Considerando que o ponto 17 da Carta comunitária dos direitos sociais fundamentais dos trabalhadores prevê, nomeadamente, que «a informação, a consulta e a participação dos trabalhadores devem ser desenvolvidas segundo regras adequadas e tendo em conta as práticas em vigor nos diferentes Estados-membros»; que «tal é válido nomeadamente nas empresas ou grupos com estabelecimentos ou empresas situados em vários Estados-membros»;
 
-Considerando que, não obstante a existência de um amplo consenso entre a maioria dos Estados-membros, não foi possível ao Conselho tomar uma decisão sobre a proposta de directiva relativa à criação de um conselho de empresa europeu nas empresas ou grupos de empresas de dimensão comunitária, tendo em vista a informação e a consulta dos trabalhadores (4), com as alterações que lhe foram introduzidas em 3 de Dezembro de 1991 (5);
+Considerando que, não obstante a existência de um amplo consenso entre a maioria dos Estados-membros, não foi possível ao Conselho tomar uma decisão sobre a proposta de directiva relativa à criação de um conselho de empresa europeu nas empresas ou grupos de empresas de dimensão comunitária, tendo em vista a informação e a consulta dos trabalhadores ([^4^](http://publications.europa.eu/resource/cellar/80afdbf3-0532-4934-a20a-b6e0c9d07206.0018.03/DOC_1#E0004)), com as alterações que lhe foram introduzidas em 3 de Dezembro de 1991 ([^5^](http://publications.europa.eu/resource/cellar/80afdbf3-0532-4934-a20a-b6e0c9d07206.0018.03/DOC_1#E0005));
 
 Considerando que, nos termos do nº 2 do artigo 3º do Acordo relativo à política social, a Comissão consultou os parceiros sociais a nível comunitário sobre a possível orientação de uma acção comunitária no domínio da informação e da consulta dos trabalhadores nas empresas ou grupos de empresas de dimensão comunitária;
 
