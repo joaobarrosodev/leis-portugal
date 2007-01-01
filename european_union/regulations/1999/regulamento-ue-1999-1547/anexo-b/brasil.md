@@ -1,6 +1,6 @@
 ### BRASIL
 
-1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão» ([^10^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0020))]
+1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão» ([^10^](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0020))]
 
 a) Os seguintes desperdícios, resíduos e sucata de metais não ferrosos e das respectivas ligas:
 
@@ -9,7 +9,7 @@ a) Os seguintes desperdícios, resíduos e sucata de metais não ferrosos e das 
 | GA 130 | 7503 00 | Desperdícios, resíduos e sucata de níquel |
 | GA 160 | 7902 00 | Desperdícios, resíduos e sucata de zinco |
 | GA 170 | 8002 00 | Desperdícios, resíduos e sucata de estanho |
-| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (com excepção dos enumerados em AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0021) |
+| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (com excepção dos enumerados em AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0021) |
 | GA 220 | ex81 05 10 | Desperdícios, resíduos e sucata de cobalto |
 | GA 230 | ex81 06 00 | Desperdícios, resíduos e sucata de bismuto |
 | GA 250 | ex81 08 10 | Desperdícios, resíduos e sucata de titânio |
@@ -26,7 +26,7 @@ a) Os seguintes desperdícios, resíduos e sucata de metais não ferrosos e das 
 
 3. Na secção GC («Outros resíduos que contenham metais»):
 
-| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0022) |
+| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0022) |
 | --- | --- | --- |
 | Os seguintes resíduos de metais e suas ligas sob forma metálica susceptível de dispersão: |  |  |
 | GC 090 |  | Molibdénio |

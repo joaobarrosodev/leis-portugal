@@ -1,6 +1,6 @@
 ### RÚSSIA
 
-1. Na secção GA («Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^17^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0037))»):
+1. Na secção GA («Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão [(16)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0036) »):
 
 a) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das respectivas ligas:
 
@@ -11,7 +11,7 @@ a) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das
 | GA 180 | ex81 01 91 | Desperdícios, resíduos e sucata de tungsténio |
 | GA 190 | ex81 02 91 | Desperdícios, resíduos e sucata molibdénio |
 | GA 200 | ex81 03 10 | Desperdícios, resíduos e sucata de tântalo |
-| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (excepto os resíduos incluídos na lista AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0038) |
+| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (excepto os resíduos incluídos na lista AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0037) |
 | GA 220 | ex81 05 10 | Desperdícios, resíduos e sucata de cobalto |
 | GA 230 | ex81 06 00 | Desperdícios, resíduos e sucata de bismuto |
 | GA 240 | ex81 07 10 | Desperdícios, resíduos e sucata de cádmio |
@@ -41,7 +41,7 @@ a) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das
 
 | GC 030 | ex89 08 00 | Navios e outras estruturas flutuantes a desmantelar, devidamente esvaziados de quaisquer cargas e materiais utilizados para o seu funcionamento que possam ter sido classificadas perigosas |
 | --- | --- | --- |
-| GC 070 | ex26 19 00 | Escórias provenientes da produção de ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0039). |
+| GC 070 | ex26 19 00 | Escórias provenientes da produção de ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0038). |
 | (^1^)Esta posição inclui as escórias utilizadas na obtenção de dióxido de titânio e de vanádio. |  |  |
 
 4. Na secção GD («Resíduos provenientes de explorações mineiras que não se encontrem na forma dispersiva»):

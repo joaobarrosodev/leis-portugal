@@ -1,6 +1,6 @@
 ### NIGÉRIA
 
-1. Todos os tipos na secção GA [«Outros resíduos que contenham metais resultantes da fundição, da fusão e do acabamento de metais» ([^15^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0035))].
+1. Todos os tipos na secção GA [«Outros resíduos que contenham metais resultantes da fundição, da fusão e do acabamento de metais» ([^15^](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0035))].
 
 2. Todos os tipos na secção GB («Outros resíduos que contenham metais resultantes da fundição, da fusão e do acabamento de metais»).
 

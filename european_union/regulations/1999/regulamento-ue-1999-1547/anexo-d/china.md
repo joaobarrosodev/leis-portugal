@@ -2,7 +2,7 @@
 
 As autoridades chinesas exigem uma inspecção dos resíduos antes da respectiva expedição
 
-1. Na secção GA (Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão) ([^28^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0068))
+1. Na secção GA (Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão) ([^24^](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0048))
 
 | GA 120 | 7404 00 | Desperdícios, resíduos e sucata de cobre |
 | --- | --- | --- |
@@ -17,7 +17,7 @@ As autoridades chinesas exigem uma inspecção dos resíduos antes da respectiva
 
 | GC 030 | ex89 08 00 | Navios e outras estruturas flutuantes a desmantelar, devidamente esvaziados de quaisquer cargas e matérias que possam ser classificadas de perigosas |
 | --- | --- | --- |
-| GC 070 | ex26 19 00 | Escórias provenientes da produção de ferro e de aço carbono (incluindo o aço francamente ligado), à excepção das escórias produzidas especificamente para satisfazer exigências e normas nacionais e internacionais de relevo [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0069) |
+| GC 070 | ex26 19 00 | Escórias provenientes da produção de ferro e de aço carbono (incluindo o aço francamente ligado), à excepção das escórias produzidas especificamente para satisfazer exigências e normas nacionais e internacionais de relevo [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0049) |
 | (^1^)Esta posição inclui as escórias utilizadas na obtenção de dióxido de titânio e vanádio. |  |  |
 
 3. Na secção GH (Resíduos de materiais plásticos sob a forma sólida):

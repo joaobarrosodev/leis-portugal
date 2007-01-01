@@ -1,6 +1,6 @@
 ### TAILÂNDIA
 
-1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^9^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0018))»]:
+1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^9^](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0018))»]:
 
 a) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das respectivas ligas:
 
@@ -32,7 +32,7 @@ a) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das
 | GC 050 |  | Catalizadores de *cracking* catalítico em meio fluído (por exemplo, óxido de alumínio, zeólitos) |
 | --- | --- | --- |
 | GC 060 |  | Catalizadores usados que contenham metais, nomeadamente: — Metais preciosos, por exemplo: ouro, prata — Metais incluídos no grupo da platina: ruténio, ródio paládio, ósmio, irídio, platina — Metais de transição: escândio, vanádio, manganês, cobalto, cobre, ítrio, nióbio, háfnio, tungsténio, titânio, crómio, ferro, níquel, zinco, zircônio molibdénio, tântalo, rénio — Lantânidos (metais de terras raras): lantânio, praseodímio, samário, gadolínio, disprósio, érbio, itérbio, cério, neodímio, európio térbio, hólmio, túlio, lutécio |
-| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0019). |
+| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0019). |
 | (^1^)Esta posição inclui escórias utilizadas na obtenção de dióxido de titânio e de vanádio. |  |  |
 
 4. Na secção GD («Resíduos provenientes de explorações mineiras que não se encontrem na forma dispersiva»):

@@ -2,7 +2,7 @@
 
 Todos os tipos do anexo II, excepto:
 
-1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^11^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0023))»]:
+1. Na secção GA [«Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^11^](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0023))»]:
 
 | GA 120 | 7404 00 | Desperdícios, resíduos e sucata de cobre |
 | --- | --- | --- |
@@ -43,7 +43,7 @@ Todos os tipos do anexo II, excepto:
 
 3. Na secção GC («Outros resíduos que contenham metais»):
 
-| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0024). |
+| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0024). |
 | --- | --- | --- |
 | (^1^)Esta posição inclui as escórias utilizadas na obtenção de dióxido de titânio e de vanádio. |  |  |
 

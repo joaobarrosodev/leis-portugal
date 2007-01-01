@@ -32,7 +32,7 @@ b) Os seguintes desperdícios, resíduos e sucatas de metais não ferrosos e das
 | --- | --- | --- |
 | GC 020 |  | Resíduos electrónicos (por exemplo, circuitos impressos, componentes elctrónicos, fios, etc.) e componentes electrónicos reciclados para a recuperação de metais comuns e preciosos |
 | [▼B](http://publications.europa.eu/resource/celex/31999R1547) |  |  |
-| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0017). |
+| GC 070 | ex26 19 00 | Escórias provenientes da fabricação do ferro ou de aço-carbono (incluindo aço fracamente ligado) excluindo as escórias produzidas especificamente para satisfazer os requisitos e normas nacionais e internacionais pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0017). |
 | (^1^)Esta posição inclui as escórias utilizadas na obtenção do dióxido de titânio e de vanádio. |  |  |
 
 3. Na secção GD («Resíduos provenientes de explorações mineiras que não se encontrem na forma dispersiva»):

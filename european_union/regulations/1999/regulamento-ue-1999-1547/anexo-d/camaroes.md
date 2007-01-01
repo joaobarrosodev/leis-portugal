@@ -1,6 +1,6 @@
 ### CAMARÕES
 
-1. Na secção GA («Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão ([^27^](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0049))»):
+1. Na secção GA («Resíduos de metais e suas ligas sob forma metálica não susceptível de dispersão [(23)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0046) »):
 
 a) Os resíduos e desperdícios dos seguintes metais preciosos e suas ligas:
 
@@ -32,7 +32,7 @@ c) os seguintes desperdícios, resíduos e sucata de metais não ferrosos e das 
 | GA 150 | 7802 00 | Desperdícios, resíduos e sucata de chumbo |
 | GA 160 | 7902 00 | Desperdícios, resíduos e sucata de zinco |
 | GA 170 | 8002 00 | Desperdícios, resíduos e sucata de estanho |
-| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (excepto os resíduos incluídos na lista AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/b0dd66ff-e6b3-4b64-b184-b73f3f5c41f6.0016.03/DOC_1#E0050) |
+| GA 210 | 8104 20 | Desperdícios, resíduos e sucata de magnésio (excepto os resíduos incluídos na lista AA 190) [(^1^)](http://publications.europa.eu/resource/cellar/ee28432a-fef9-4cac-a0e5-ce575639fb39.0016.03/DOC_1#E0047) |
 | GA 220 | ex81 05 10 | Desperdícios, resíduos e sucata de cobalto |
 | GA 280 | ex81 11 00 | Desperdícios, resíduos e sucata de manganês |
 | GA 300 | ex81 12 20 | Desperdícios, resíduos e sucata de crómio. |
