@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-20 | Directiva 2006/105/CE do Conselho, de 20 de Novembro de 2006 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
