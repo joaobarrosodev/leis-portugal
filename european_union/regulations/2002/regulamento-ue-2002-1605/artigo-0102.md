@@ -1,6 +1,8 @@
 ###### Artigo 102.º
 
-A entidade adjudicante pode e, em certos casos previstos nas normas de execução, deve exigir uma garantia prévia da parte dos contratantes a fim de:
+1. A entidade adjudicante deve exigir da parte dos contratantes uma garantia prévia nos casos indicados nas normas de execução.
+
+2. A entidade adjudicante pode, se considerar adequado e proporcionado, exigir essa garantia da parte dos contratantes a fim de:
 
 a) Assegurar a boa execução do contrato;
 

@@ -1,9 +1,11 @@
 ###### Artigo 105.º
 
-Sem prejuízo do disposto no título IV da parte II do presente regulamento, as directivas do Parlamento Europeu e do Conselho relativas à coordenação dos processos de adjudicação dos contratos públicos de serviços, de fornecimentos e de obras estabelecem os limiares que determinam:
+1. Sob reserva do disposto no Título IV da Parte II do presente regulamento, a Directiva 2004/18/CE estabelece os limiares que determinam:
 
-a) As modalidades de execução referidas no artigo 90.o;
+a) As modalidades de publicação referidas no artigo 90.º;
 
-b) A escolha dos procedimentos referidos no artigo 91.o;
+b) A escolha dos procedimentos referidos no n.º 1 do artigo 91.º;
 
 c) Os prazos correspondentes.
+
+2. Sob reserva das excepções e condições previstas nas modalidades de execução, nos casos de contratos abrangidos pela Directiva 2004/18/CE, a entidade adjudicante só assinará o contrato ou contrato-quadro com o adjudicatário no termo de um período de reflexão.

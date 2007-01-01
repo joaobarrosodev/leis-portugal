@@ -2,25 +2,37 @@
 
 [preambulo](preambulo.md)
 
-## PARTE I — DISPOSIÇÕES COMUNS
+## PARTE I
 
-## TÍTULO I — OBJECTO
+### DISPOSIÇÕES COMUNS
+
+## TÍTULO I
+
+### OBJECTO
 
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
 
-## TÍTULO II — PRINCÍPIOS ORÇAMENTAIS
+## TÍTULO II
+
+### PRINCÍPIOS ORÇAMENTAIS
 
 [Artigo 3.º](artigo-0003.md)
 
-### CAPÍTULO 1 — Princípios da unicidade e da verdade orçamental
+## CAPÍTULO 1
+
+### Princípios da unicidade e da verdade orçamental
 
 [Artigo 4.º](artigo-0004.md)
 
 [Artigo 5.º](artigo-0005.md)
 
-### CAPÍTULO 2 — Princípio da anualidade
+[Artigo 5.º-A](artigo-0005-a.md)
+
+## CAPÍTULO 2
+
+### Princípio da anualidade
 
 [Artigo 6.º](artigo-0006.md)
 
@@ -38,17 +50,23 @@
 
 [Artigo 13.º](artigo-0013.md)
 
-### CAPÍTULO 3 — Princípio do equilíbrio
+## CAPÍTULO 3
+
+### Princípio do equilíbrio
 
 [Artigo 14.º](artigo-0014.md)
 
 [Artigo 15.º](artigo-0015.md)
 
-### CAPÍTULO 4 — Princípio da unidade de conta
+## CAPÍTULO 4
+
+### Princípio da unidade de conta
 
 [Artigo 16.º](artigo-0016.md)
 
-### CAPÍTULO 5 — Princípio da universalidade
+## CAPÍTULO 5
+
+### Princípio da universalidade
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -58,7 +76,9 @@
 
 [Artigo 20.º](artigo-0020.md)
 
-### CAPÍTULO 6 — Princípio da especificação
+## CAPÍTULO 6
+
+### Princípio da especificação
 
 [Artigo 21.º](artigo-0021.md)
 
@@ -72,21 +92,31 @@
 
 [Artigo 26.º](artigo-0026.md)
 
-### CAPÍTULO 7 — Princípio da boa gestão financeira
+## CAPÍTULO 7
+
+### Princípio da boa gestão financeira
 
 [Artigo 27.º](artigo-0027.md)
 
 [Artigo 28.º](artigo-0028.md)
 
-### CAPÍTULO 8 — Princípio da transparência
+[Artigo 28.º-A](artigo-0028-a.md)
+
+## CAPÍTULO 8
+
+### Princípio da transparência
 
 [Artigo 29.º](artigo-0029.md)
 
 [Artigo 30.º](artigo-0030.md)
 
-## TÍTULO III — ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO
+## TÍTULO III
 
-### CAPÍTULO 1 — Elaboração do orçamento
+### ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO
+
+## CAPÍTULO 1
+
+### Elaboração do orçamento
 
 [Artigo 31.º](artigo-0031.md)
 
@@ -106,7 +136,9 @@
 
 [Artigo 39.º](artigo-0039.md)
 
-### CAPÍTULO 2 — Estrutura e apresentação do orçamento
+## CAPÍTULO 2
+
+### Estrutura e apresentação do orçamento
 
 [Artigo 40.º](artigo-0040.md)
 
@@ -124,9 +156,13 @@
 
 [Artigo 47.º](artigo-0047.md)
 
-## TÍTULO IV — EXECUÇÃO DO ORÇAMENTO
+## TÍTULO IV
 
-### CAPÍTULO 1 — Disposições gerais
+### EXECUÇÃO DO ORÇAMENTO
+
+## CAPÍTULO 1
+
+### Disposições gerais
 
 [Artigo 48.º](artigo-0048.md)
 
@@ -138,9 +174,19 @@
 
 [Artigo 52.º](artigo-0052.md)
 
-### CAPÍTULO 2 — Modalidades de execução
+## CAPÍTULO 2
+
+### Modalidades de execução
 
 [Artigo 53.º](artigo-0053.md)
+
+[Artigo 53.º-A](artigo-0053-a.md)
+
+[Artigo 53.º-B](artigo-0053-b.md)
+
+[Artigo 53.º-C](artigo-0053-c.md)
+
+[Artigo 53.º-D](artigo-0053-d.md)
 
 [Artigo 54.º](artigo-0054.md)
 
@@ -150,75 +196,111 @@
 
 [Artigo 57.º](artigo-0057.md)
 
-### CAPÍTULO 3 — Intervenientes financeiros
+## CAPÍTULO 3
 
-#### Secção 1 — Princípio da separação de funções
+### Intervenientes financeiros
+
+## Secção 1
+
+### Princípio da separação de funções
 
 [Artigo 58.º](artigo-0058.md)
 
-#### Secção 2 — O gestor orçamental
+## Secção 2
+
+### O gestor orçamental
 
 [Artigo 59.º](artigo-0059.md)
 
 [Artigo 60.º](artigo-0060.md)
 
-#### Secção 3 — O contabilista
+## Secção 3
+
+### O contabilista
 
 [Artigo 61.º](artigo-0061.md)
 
 [Artigo 62.º](artigo-0062.md)
 
-#### Secção 4 — O gestor de fundos para adiantamentos
+## Secção 4
+
+### O gestor de fundos para adiantamentos
 
 [Artigo 63.º](artigo-0063.md)
 
-### CAPÍTULO 4 — Responsabilidade dos intervenientes financeiros
+## CAPÍTULO 4
 
-#### Secção 1 — Regras gerais
+### Responsabilidade dos intervenientes financeiros
+
+## Secção 1
+
+### Regras gerais
 
 [Artigo 64.º](artigo-0064.md)
 
 [Artigo 65.º](artigo-0065.md)
 
-#### Secção 2 — Regras aplicáveis aos gestores orçamentais delegados e subdelegados
+## Secção 2
+
+### Regras aplicáveis aos gestores orçamentais delegados e subdelegados
 
 [Artigo 66.º](artigo-0066.md)
 
-#### Secção 3 — Regras aplicáveis aos contabilistas e gestores de fundos para adiantamentos
+## Secção 3
+
+### Regras aplicáveis aos contabilistas e gestores de fundos para adiantamentos
 
 [Artigo 67.º](artigo-0067.md)
 
 [Artigo 68.º](artigo-0068.md)
 
-### CAPÍTULO 5 — Operações associadas às receitas
+## CAPÍTULO 5
 
-#### Secção 1 — Colocação à disposição de recursos próprios
+### Operações associadas às receitas
+
+## Secção 1
+
+### Colocação à disposição de recursos próprios
 
 [Artigo 69.º](artigo-0069.md)
 
-#### Secção 2 — Previsão de créditos
+## Secção 2
+
+### Previsão de créditos
 
 [Artigo 70.º](artigo-0070.md)
 
-#### Secção 3 — Apuramento de créditos
+## Secção 3
+
+### Apuramento de créditos
 
 [Artigo 71.º](artigo-0071.md)
 
-#### Secção 4 — Emissão das ordens de cobrança
+## Secção 4
+
+### Emissão das ordens de cobrança
 
 [Artigo 72.º](artigo-0072.md)
 
-#### Secção 5 — Cobrança
+## Secção 5
+
+### Cobrança
 
 [Artigo 73.º](artigo-0073.md)
 
+[Artigo 73.º-A](artigo-0073-a.md)
+
 [Artigo 74.º](artigo-0074.md)
 
-### CAPÍTULO 6 — Operações associadas às despesas
+## CAPÍTULO 6
+
+### Operações associadas às despesas
 
 [Artigo 75.º](artigo-0075.md)
 
-#### Secção 1 — Autorização das despesas
+## Secção 1
+
+### Autorização das despesas
 
 [Artigo 76.º](artigo-0076.md)
 
@@ -226,29 +308,41 @@
 
 [Artigo 78.º](artigo-0078.md)
 
-#### Secção 2 — Liquidação das despesas
+## Secção 2
+
+### Liquidação das despesas
 
 [Artigo 79.º](artigo-0079.md)
 
-#### Secção 3 — Emissão de ordens de pagamento
+## Secção 3
+
+### Emissão de ordens de pagamento
 
 [Artigo 80.º](artigo-0080.md)
 
-#### Secção 4 — Pagamento das despesas
+## Secção 4
+
+### Pagamento das despesas
 
 [Artigo 81.º](artigo-0081.md)
 
 [Artigo 82.º](artigo-0082.md)
 
-#### Secção 5 — Prazos das operações associadas às despesas
+## Secção 5
+
+### Prazos das operações associadas às despesas
 
 [Artigo 83.º](artigo-0083.md)
 
-### CAPÍTULO 7 — Sistemas informáticos
+## CAPÍTULO 7
+
+### Sistemas informáticos
 
 [Artigo 84.º](artigo-0084.md)
 
-### CAPÍTULO 8 — O auditor interno
+## CAPÍTULO 8
+
+### O auditor interno
 
 [Artigo 85.º](artigo-0085.md)
 
@@ -256,21 +350,31 @@
 
 [Artigo 87.º](artigo-0087.md)
 
-## TÍTULO V — ADJUDICAÇÃO DE CONTRATOS PÚBLICOS
+## TÍTULO V
 
-### CAPÍTULO 1 — Disposições gerais
+### ADJUDICAÇÃO DE CONTRATOS PÚBLICOS
 
-#### Secção 1 — Âmbito de aplicação e princípios de atribuição
+## CAPÍTULO 1
+
+### Disposições gerais
+
+## Secção 1
+
+### Âmbito de aplicação e princípios de atribuição
 
 [Artigo 88.º](artigo-0088.md)
 
 [Artigo 89.º](artigo-0089.md)
 
-#### Secção 2 — Publicação
+## Secção 2
+
+### Publicação
 
 [Artigo 90.º](artigo-0090.md)
 
-#### Secção 3 — Procedimentos de adjudicação de contratos
+## Secção 3
+
+### Procedimentos de adjudicação de contratos
 
 [Artigo 91.º](artigo-0091.md)
 
@@ -294,13 +398,17 @@
 
 [Artigo 101.º](artigo-0101.md)
 
-#### Secção 4 — Garantias e controlo
+## Secção 4
+
+### Garantias e controlo
 
 [Artigo 102.º](artigo-0102.md)
 
 [Artigo 103.º](artigo-0103.md)
 
-### CAPÍTULO 2 — Disposições aplicáveis aos contratos celebrados pelas instituições comunitárias por sua própria conta
+## CAPÍTULO 2
+
+### Disposições aplicáveis aos contratos celebrados pelas instituições comunitárias por sua própria conta
 
 [Artigo 104.º](artigo-0104.md)
 
@@ -310,13 +418,21 @@
 
 [Artigo 107.º](artigo-0107.md)
 
-## TÍTULO VI — SUBVENÇÕES
+## TÍTULO VI
 
-### CAPÍTULO 1 — Âmbito de aplicação
+### SUBVENÇÕES
+
+## CAPÍTULO 1
+
+### Âmbito e modalidades das subvenções
 
 [Artigo 108.º](artigo-0108.md)
 
-### CAPÍTULO 2 — Princípios de atribuição
+[Artigo 108.º-A](artigo-0108-a.md)
+
+## CAPÍTULO 2
+
+### Princípios
 
 [Artigo 109.º](artigo-0109.md)
 
@@ -328,7 +444,9 @@
 
 [Artigo 113.º](artigo-0113.md)
 
-### CAPÍTULO 3 — Procedimento de atribuição
+## CAPÍTULO 3
+
+### Procedimento de atribuição
 
 [Artigo 114.º](artigo-0114.md)
 
@@ -336,7 +454,9 @@
 
 [Artigo 116.º](artigo-0116.md)
 
-### CAPÍTULO 4 — Pagamento e controlo
+## CAPÍTULO 4
+
+### Pagamento e controlo
 
 [Artigo 117.º](artigo-0117.md)
 
@@ -344,13 +464,19 @@
 
 [Artigo 119.º](artigo-0119.md)
 
-### CAPÍTULO 5 — Execução
+## CAPÍTULO 5
+
+### Execução
 
 [Artigo 120.º](artigo-0120.md)
 
-## TÍTULO VII — PRESTAÇÃO DE CONTAS E CONTABILIDADE
+## TÍTULO VII
 
-### CAPÍTULO 1 — Prestação de contas
+### PRESTAÇÃO DE CONTAS E CONTABILIDADE
+
+## CAPÍTULO 1
+
+### Prestação de contas
 
 [Artigo 121.º](artigo-0121.md)
 
@@ -370,21 +496,29 @@
 
 [Artigo 129.º](artigo-0129.md)
 
-### CAPÍTULO 2 — Informação orçamental durante a execução
+## CAPÍTULO 2
+
+### Informação orçamental durante a execução
 
 [Artigo 130.º](artigo-0130.md)
 
 [Artigo 131.º](artigo-0131.md)
 
-### CAPÍTULO 3 — Contabilidade
+## CAPÍTULO 3
 
-#### Secção 1 — Disposições comuns
+### Contabilidade
+
+## Secção 1
+
+### Disposições comuns
 
 [Artigo 132.º](artigo-0132.md)
 
 [Artigo 133.º](artigo-0133.md)
 
-#### Secção 2 — Contabilidade geral
+## Secção 2
+
+### Contabilidade geral
 
 [Artigo 134.º](artigo-0134.md)
 
@@ -392,17 +526,25 @@
 
 [Artigo 136.º](artigo-0136.md)
 
-#### Secção 3 — Contabilidade orçamental
+## Secção 3
+
+### Contabilidade orçamental
 
 [Artigo 137.º](artigo-0137.md)
 
-### CAPÍTULO 4 — Inventário do imobilizado
+## CAPÍTULO 4
+
+### Inventário do imobilizado
 
 [Artigo 138.º](artigo-0138.md)
 
-## TÍTULO VIII — CONTROLO EXTERNO E QUITAÇÃO
+## TÍTULO VIII
 
-### CAPÍTULO 1 — Controlo externo
+### CONTROLO EXTERNO E QUITAÇÃO
+
+## CAPÍTULO 1
+
+### Controlo externo
 
 [Artigo 139.º](artigo-0139.md)
 
@@ -416,7 +558,9 @@
 
 [Artigo 144.º](artigo-0144.md)
 
-### CAPÍTULO 2 — Quitação
+## CAPÍTULO 2
+
+### Quitação
 
 [Artigo 145.º](artigo-0145.md)
 
@@ -424,9 +568,13 @@
 
 [Artigo 147.º](artigo-0147.md)
 
-## PARTE II — DISPOSIÇÕES ESPECÍFICAS
+## PARTE II
 
-## TÍTULO I — FUNDO EUROPEU DE ORIENTAÇÃO E GARANTIA AGRÍCOLA, SECÇÃO GARANTIA
+### DISPOSIÇÕES ESPECÍFICAS
+
+## TÍTULO I
+
+### FUNDO EUROPEU AGRÍCOLA DE GARANTIA
 
 [Artigo 148.º](artigo-0148.md)
 
@@ -442,7 +590,9 @@
 
 [Artigo 154.º](artigo-0154.md)
 
-## TÍTULO II — FUNDOS ESTRUTURAIS
+## TÍTULO II
+
+### FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU PARA AS PESCAS E FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL
 
 [Artigo 155.º](artigo-0155.md)
 
@@ -452,45 +602,63 @@
 
 [Artigo 158.º](artigo-0158.md)
 
-[Artigo 159.º — Os aspectos relativos à gestão e à selecção dos projectos, bem como ao seu controlo, são regidos pela regulamentação referida no artigo 155.o](artigo-0159.md)
+[Artigo 159.º](artigo-0159.md)
 
-## TÍTULO III — INVESTIGAÇÃO
+## TÍTULO III
+
+### INVESTIGAÇÃO
 
 [Artigo 160.º](artigo-0160.md)
 
+[Artigo 160.º-A](artigo-0160-a.md)
+
 [Artigo 161.º](artigo-0161.md)
 
-## TÍTULO IV — ACÇÕES EXTERNAS
+## TÍTULO IV
 
-### CAPÍTULO 1 — Disposições gerais
+### ACÇÕES EXTERNAS
+
+## CAPÍTULO 1
+
+### Disposições gerais
 
 [Artigo 162.º](artigo-0162.md)
 
-### CAPÍTULO 2 — Execução das acções
+## CAPÍTULO 2
+
+### Execução das acções
 
 [Artigo 163.º](artigo-0163.md)
-
-[Artigo 164.º](artigo-0164.md)
 
 [Artigo 165.º](artigo-0165.md)
 
 [Artigo 166.º](artigo-0166.md)
 
-### CAPÍTULO 3 — Adjudicação de contratos
+## CAPÍTULO 3
+
+### Adjudicação de contratos
 
 [Artigo 167.º](artigo-0167.md)
 
 [Artigo 168.º](artigo-0168.md)
 
-### CAPÍTULO 4 — Concessão das subvenções
+## CAPÍTULO 4
+
+### Subvenções
 
 [Artigo 169.º](artigo-0169.md)
 
-### CAPÍTULO 5 — Verificação das contas
+[Artigo 169.º-A](artigo-0169-a.md)
+
+## CAPÍTULO 5
+
+### Verificação das contas
 
 [Artigo 170.º](artigo-0170.md)
 
-## TÍTULO V — SERVIÇOS E ORGANISMOS EUROPEUS
+## TÍTULO V
+
+### SERVIÇOS E ORGANISMOS EUROPEUS
 
 [Artigo 171.º](artigo-0171.md)
 
@@ -500,11 +668,13 @@
 
 [Artigo 174.º](artigo-0174.md)
 
-[Artigo 175.º](artigo-0175.md)
+[Artigo 174.º-A](artigo-0174-a.md)
 
-[Artigo 176.º](artigo-0176.md)
+[Artigo 175º](artigo-0175.md)
 
-## TÍTULO VI — DOTAÇÕES ADMINISTRATIVAS
+## TÍTULO VI
+
+### DOTAÇÕES ADMINISTRATIVAS
 
 [Artigo 177.º](artigo-0177.md)
 
@@ -512,15 +682,25 @@
 
 [Artigo 179.º](artigo-0179.md)
 
-## PARTE III — DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+## TÍTULO VII
 
-## TÍTULO I — DISPOSIÇÕES TRANSITÓRIAS
+### PERITOS
 
-[Artigo 180.º](artigo-0180.md)
+[Artigo 179.º-A](artigo-0179-a.md)
+
+## PARTE III
+
+### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
+
+## TÍTULO I
+
+### DISPOSIÇÕES TRANSITÓRIAS
 
 [Artigo 181.º](artigo-0181.md)
 
-## TÍTULO II — DISPOSIÇÕES FINAIS
+## TÍTULO II
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 182.º](artigo-0182.md)
 
@@ -534,4 +714,50 @@
 
 [Artigo 187.º](artigo-0187.md)
 
-[ANEXO — QUADRO DE CORRESPONDÊNCIA](anexo/anexo.md)
+## ANEXO
+
+### QUADRO DE CORRESPONDÊNCIA
+
+[a que se refere o artigo 186.º](anexo/a-que-se-refere-o-artigo-186-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0001)) JO C 96 E de 27.3.2001, p. 1, e JO C 103 E de 30.4.2002, p. 292.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0002)) JO C 153 E de 27.6.2002, p. 236.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0003)) JO C 162 de 5.6.2001, p. 1, e JO C 92 de 17.4.2002, p. 1.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0004)) JO C 260 de 17.9.2001, p. 42.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0005)) JO L 356 de 31.12.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, CECA, Euratom) n.º 762/2001 (JO L 111 de 20.4.2001, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0007)) JO L 198 de 21.7.2001, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0008)) JO L 281 de 23.11.1995, p. 31. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) nº 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0009)) JO L 8 de 12.1.2001, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0010)) JO L 11 de 16.1.2003, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
+
+> ([^12^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0012)) JO L 209 de 11.8.2005, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) nº 320/2006 (JO L 58 de 28.2.2006, p. 42).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0013)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) nº 1405/2006 (JO C 265 de 26.9.2006, p. 1).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0015)) Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional (JO L 210 de 31.7.2006, p. 1).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0016)) Regulamento (CE) n.º 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Social Europeu (JO L 210 de 31.7.2006, p. 12).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0017)) Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, que institui o Fundo de Coesão (JO L 210 de 31.7.2006, p. 79).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0018)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0019)) JO L 210 de 31.7.2006, p. 82.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0020)) JO L 310 de 9.11.2006, p. 1.

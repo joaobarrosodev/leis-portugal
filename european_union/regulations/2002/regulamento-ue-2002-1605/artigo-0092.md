@@ -1,3 +1,3 @@
 ###### Artigo 92.º
 
-O objecto do contrato deve ser definido de forma completa, clara e precisa nos documentos do convite a concorrer.
+Os documentos do aviso de concurso devem fornecer uma descrição completa, clara e precisa do objecto do contrato e especificar os critérios de exclusão, selecção e adjudicação aplicáveis ao contrato.

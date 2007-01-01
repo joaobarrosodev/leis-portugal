@@ -1,5 +1,3 @@
-###### Artigo 175.º
+###### Artigo 175º
 
-1. Os comités de direcção dos serviços ou organismos europeus determinarão as modalidades de aplicação das disposições do presente título.
-
-2. Caso o mandato de um serviço ou organismo europeu implique a prestação de serviços a terceiros a título oneroso, o comité de direcção adoptará as disposições específicas respeitantes às condições em que estas prestações serão realizadas, bem como à contabilização correspondente.
+Caso o mandato de um serviço ou organismo europeu implique a prestação de serviços a terceiros a título oneroso, o seu director adoptará, após aprovação pelo comité de direcção, as disposições específicas respeitantes às condições em que estas prestações serão realizadas, bem como à contabilização correspondente.

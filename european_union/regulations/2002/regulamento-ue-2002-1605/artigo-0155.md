@@ -1,7 +1,5 @@
 ###### Artigo 155.º
 
-1. As disposições das partes I e III são aplicáveis às despesas efectuadas pelos serviços e organismos referidos na regulamentação relativa aos fundos estruturais, ao Fundo de Coesão e às medidas estruturais e agrícolas de pré-adesão, bem como às suas receitas, sob reserva das derrogações previstas no presente título.
+1. As disposições das Partes I e III do presente regulamento são aplicáveis às despesas efectuadas pelos serviços e organismos referidos na regulamentação relativa ao Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([^14^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0014)), ao Fundo Europeu de Desenvolvimento Regional (FEDER) ([^15^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0015)), ao Fundo Social Europeu (FSE) ([^16^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0016)), ao Fundo de Coesão ([^17^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0017)), e ao Fundo Europeu das Pescas (FEP) ([^18^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0018)) (a seguir denominados «os Fundos»), bem como às suas receitas, sob reserva das derrogações previstas no presente título.
 
 2. As operações geridas directamente pela Comissão serão igualmente executadas de acordo com as regras fixadas nas partes I e III do presente regulamento.
-
-3. As medidas estruturais e agrícolas de pré-adesão podem ser geridas de forma descentralizada, nas condições previstas no artigo 164.o

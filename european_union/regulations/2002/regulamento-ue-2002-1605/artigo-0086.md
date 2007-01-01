@@ -6,7 +6,7 @@ O auditor interno será responsável, nomeadamente:
 
 a) Pela apreciação da adequação e da eficácia dos sistemas de gestão interna, bem como da eficácia dos serviços na condução das políticas e na realização dos programas e acções, tendo em conta os riscos a eles associados;
 
-b) Pela apreciação da adequação e da qualidade dos sistemas de controlo e auditoria internos aplicáveis a qualquer operação de execução do orçamento.
+b) Pela apreciação da eficiência e eficácia dos sistemas de controlo interno e auditoria aplicáveis a qualquer operação de execução do orçamento.
 
 2. O auditor interno exercerá as suas funções relativamente a todas as actividades e serviços da instituição. Disporá de um acesso completo e ilimitado às informações necessárias para o exercício das suas funções, se necessário, no local, incluindo nos Estados-Membros e nos países terceiros.
 
