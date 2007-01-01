@@ -10,6 +10,10 @@ la société privée à responsabilité limitée
 
 besloten vennoostschap met beperkte aansprakelĳkheid
 
+BULGÁRIA:
+
+акционерно дружество, дружество с ограничена отговорност
+
 REPÚBLICA CHECA:
 
 akciová společnost
@@ -127,6 +131,10 @@ PORTUGAL:
 sociedade anónima de responsabilidade limitada
 
 sociedade por quotas de responsabilidade limitada.
+
+ROMÉNIA:
+
+societate pe acțiuni, societate cu răspundere limitată
 
 ESLOVÉNIA:
 

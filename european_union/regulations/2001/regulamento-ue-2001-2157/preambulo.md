@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o artigo 308.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#E0003)),
 
 (1) A realização do mercado interno e a consequente melhoria da situação económica e social no conjunto da Comunidade, implicam, além da eliminação dos entraves às trocas comerciais, uma adaptação das estruturas de produção à escala da Comunidade. Para esse efeito, é indispensável que as empresas cuja actividade não se limite à satisfação de necessidades puramente locais possam conceber e promover a reorganização das suas actividades a nível comunitário.
 
@@ -48,7 +48,7 @@ Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publicatio
 
 (18) Cada Estado-Membro é obrigado a aplicar às infracções ao disposto no presente regulamento as sanções relativas às sociedades anónimas sujeitas à sua legislação.
 
-(19) As regras relativas ao envolvimento dos trabalhadores na SE constam da Directiva 2001/86/CE do Conselho, de 8 de Outubro de 2001, que completa o estatuto da Sociedade Europeia no que respeita ao envolvimento dos trabalhadores ([^4^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0004)). Essas disposições constituem consequentemente um complemento indissociável do presente regulamento e devem poder ser aplicadas concomitantemente.
+(19) As regras relativas ao envolvimento dos trabalhadores na SE constam da Directiva 2001/86/CE do Conselho, de 8 de Outubro de 2001, que completa o estatuto da Sociedade Europeia no que respeita ao envolvimento dos trabalhadores ([^4^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#E0004)). Essas disposições constituem consequentemente um complemento indissociável do presente regulamento e devem poder ser aplicadas concomitantemente.
 
 (20) O presente regulamento não abrange outras áreas do direito, como a fiscalidade, a concorrência, a propriedade intelectual e a insolvência. Por conseguinte, as disposições do direito dos Estados-Membros e do direito comunitário são aplicáveis nessas áreas bem como noutras não abrangidas pelo presente regulamento.
 

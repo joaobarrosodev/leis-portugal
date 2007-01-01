@@ -216,24 +216,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0001)) JO C 263 de 16.10.1989, p. 41 e JO C 176 de 8.7.1991, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0001)) JO C 263 de 16.10.1989, p. 41 e JO C 176 de 8.7.1991, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0002)) Parecer de 4 de Setembro de 2001 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0002)) Parecer de 4 de Setembro de 2001 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0003)) JO C 124 de 21.5.1990, p. 34.
+> ([^3^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0003)) JO C 124 de 21.5.1990, p. 34.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0004)) Ver p. 22 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0004)) Ver p. 22 do presente Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0005)) JO L 395 de 30.12.1989, p. 40. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0005)) JO L 395 de 30.12.1989, p. 40. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0006)) JO L 65 de 14.3.1968, p. 8. Directiva com a última redacção que lhe foi dada pela Acto de Adesão de 1994.
+> ([^6^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0006)) JO L 65 de 14.3.1968, p. 8. Directiva com a última redacção que lhe foi dada pela Acto de Adesão de 1994.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0007)) Terceira Directiva 78/855/CEE do Conselho, de 9 de Outubro de 1978, fundada na alínea g) do n.º 3, do artigo 54.º, do Tratado e relativa à fusão das sociedades anónimas. (JO L 295 de 20.10.1978, p. 36). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^7^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0007)) Terceira Directiva 78/855/CEE do Conselho, de 9 de Outubro de 1978, fundada na alínea g) do n.º 3, do artigo 54.º, do Tratado e relativa à fusão das sociedades anónimas. (JO L 295 de 20.10.1978, p. 36). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0008)) Directiva 77/91/CEE do Conselho, de 13 de Dezembro de 1976, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 26 de 31.1.1977, p. 1). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^8^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0008)) Directiva 77/91/CEE do Conselho, de 13 de Dezembro de 1976, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 26 de 31.1.1977, p. 1). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0009)) JO L 126 de 26.5.2000, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0009)) JO L 126 de 26.5.2000, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0010)) JO L 374 de 31.12.1991, p. 7.
+> ([^10^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0010)) JO L 374 de 31.12.1991, p. 7.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#src.E0011)) Directiva 90/604/CEE do Conselho, de 8 de Novembro de 1990, que altera a Directiva 78/660/CEE, relativa às contas anuais, e a Directiva 83/349/CEE, relativa às contas consolidadas, no que se refere às derrogações a favor das pequenas e médias sociedades, bem como à publicação das contas em ecus (JO L 317 de 16.11.1990, p. 57).
+> ([^11^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#src.E0011)) Directiva 90/604/CEE do Conselho, de 8 de Novembro de 1990, que altera a Directiva 78/660/CEE, relativa às contas anuais, e a Directiva 83/349/CEE, relativa às contas consolidadas, no que se refere às derrogações a favor das pequenas e médias sociedades, bem como à publicação das contas em ecus (JO L 317 de 16.11.1990, p. 57).

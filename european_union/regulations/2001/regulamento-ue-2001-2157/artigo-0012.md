@@ -1,6 +1,6 @@
 ###### Artigo 12.º
 
-1. A SE está sujeita a inscrição no Estado-Membro onde tem a sua sede, num Registo designado pela lei desse Estado-Membro, nos termos do artigo 3.º da Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceitos, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([^6^](http://publications.europa.eu/resource/cellar/82f31b26-d09d-4a34-9254-febeaf39da78.0017.03/DOC_1#E0006)).
+1. A SE está sujeita a inscrição no Estado-Membro onde tem a sua sede, num Registo designado pela lei desse Estado-Membro, nos termos do artigo 3.º da Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceitos, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([^6^](http://publications.europa.eu/resource/cellar/4ef7ebec-7c64-4794-ab55-a686b85939df.0019.03/DOC_1#E0006)).
 
 2. Uma SE só pode ser registada se se tiver chegado a um acordo sobre o regime de envolvimento dos trabalhadores nos termos do artigo 4.º da Directiva 2001/86/CE, se tiver sido tomada uma decisão nos termos do n.º 6 do artigo 3.º da mesma directiva ou se o período de negociações previsto no artigo 5.º da directiva tiver decorrido sem se ter chegado a um acordo.
 

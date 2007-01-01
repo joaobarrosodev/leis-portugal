@@ -6,6 +6,10 @@ la société anonyme
 
 de naamloze vennootschap.
 
+BULGÁRIA:
+
+акционерно дружество
+
 REPÚBLICA CHECA:
 
 akciová společnost.
@@ -83,6 +87,10 @@ spółka akcyjna.
 PORTUGAL:
 
 sociedade anónima de responsabilidade limitada.
+
+ROMÉNIA:
+
+societate pe acțiuni
 
 ESLOVÉNIA:
 
