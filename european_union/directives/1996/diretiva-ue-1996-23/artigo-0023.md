@@ -2,7 +2,7 @@
 
 1. Durante o período de apreensão dos animais previsto no artigo 17.º, os animais da exploração posta em causa não podem deixar a exploração de origem nem ser cedidos a qualquer outra pessoa, a não ser sob controlo oficial. A autoridade competente tomará as medidas cautelares adequadas em função da natureza da ou das substâncias identificadas.
 
-2. Na sequência da colheita de amostras efectuada nos termos do artigo 17.º, e se se confirmar um tratamento ilegal, o ou os animais considerados positivos serão imediatamente abatidos no local ou conduzidos directamente ou matadouro designado ou ao esquartejadouro, ao abrigo de um certificado veterinário oficial a fim de aí serem abatidos. Os animais abatidos desta forma serão entregues a uma fábrica de transformação de alto risco na acepção da Directiva 90/667/CEE ([^22^](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0021)).
+2. Na sequência da colheita de amostras efectuada nos termos do artigo 17.º, e se se confirmar um tratamento ilegal, o ou os animais considerados positivos serão imediatamente abatidos no local ou conduzidos directamente ou matadouro designado ou ao esquartejadouro, ao abrigo de um certificado veterinário oficial a fim de aí serem abatidos. Os animais abatidos desta forma serão entregues a uma fábrica de transformação de alto risco na acepção da Directiva 90/667/CEE ([^22^](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0022)).
 
 Além disso, deve-se efectuar nessa ocasião uma colheita de amostras, a expensas da exploração, na totalidade dos lotes de animais que pertençam à exploração controlada e susceptíveis de serem suspeitos.
 

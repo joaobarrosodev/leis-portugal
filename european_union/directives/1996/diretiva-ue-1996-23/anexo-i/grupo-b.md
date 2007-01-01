@@ -1,4 +1,4 @@
-### GRUPO B — Medicamentos veterinários ([^30^](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0029)) e contaminantes
+### GRUPO B — Medicamentos veterinários ([^30^](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0030)) e contaminantes
 
 1. Substâncias antibacterianas, incluindo sulfamidas e quinolones
 

@@ -10,7 +10,7 @@ As substâncias pesquisadas e as amostras seleccionadas para análise deverão s
 
 Deve ser respeitada a seguinte divisão:
 
-| *Grupo A:* | um terço da totalidade das amostras: todas as amostras devem ser colhidas no viveiro, em peixes em todas as fases da criação [(^1^)](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0031), incluindo peixes prontos a ser colocados no mercado para consumo. |
+| *Grupo A:* | um terço da totalidade das amostras: todas as amostras devem ser colhidas no viveiro, em peixes em todas as fases da criação [(^1^)](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0032), incluindo peixes prontos a ser colocados no mercado para consumo. |
 | --- | --- |
 | *Grupo B:* | dois terços da totalidade das amostras: a colheita de amostras deve ser feita: a) De preferência no viveiro, nos peixes prontos a ser colocados no mercado para consumo; b) No estabelecimento de transformação ou a nível da venda por grosso, no peixe fresco, desde que se possa, caso o resultado seja positivo, detectar o viveiro de origem dos peixes «tracing back». |
 | (^1^)No caso de criação no mar, onde as condições de colheita podem ser especialmente difíceis, a colheita de amostras pode ser efectuada nos alimentos em vez dos peixes. |  |

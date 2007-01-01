@@ -22,6 +22,8 @@ As disposições previstas nos n.^os^ 3 e 4 serão aplicáveis aos planos actual
 
 A República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia comunicarão à Comissão, pela primeira vez até 31 de Março de 2005, os resultados do plano de pesquisa de resíduos e substâncias e das suas acções de controlo.
 
+A Bulgária e a Roménia comunicarão à Comissão, pela primeira vez até 31 de Março de 2008, os resultados do plano de pesquisa de resíduos e substâncias e das suas acções de controlo.
+
 Os Estados-membros tornarão público o resultado da execução dos planos.
 
 A Comissão informará os Estados-membros, no âmbito do Comité veterinário permanente, da evolução da situação nas diversas regiões da Comunidade.

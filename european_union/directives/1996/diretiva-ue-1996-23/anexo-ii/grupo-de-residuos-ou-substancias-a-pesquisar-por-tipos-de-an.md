@@ -1,6 +1,6 @@
 ### GRUPO DE RESÍDUOS OU SUBSTÂNCIAS A PESQUISAR POR TIPOS DE ANIMAIS, ALIMENTOS E ÁGUAS DE ABEBERAMENTO E POR TIPO DE PRODUTOS ANIMAIS DE ORIGEM PRIMÁRIA
 
-| Tipos de animais Produtos animais Grupo de substâncias | Bovinos, ovinos, caprinos, suínos e equídeos | Aves de capoeira | Animais de aquicultura | Leite | Ovos | Carne de coelho e carne de caça de criação caça selvagem [(^1^)](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0030) | Mel |
+| Tipos de animais Produtos animais Grupo de substâncias | Bovinos, ovinos, caprinos, suínos e equídeos | Aves de capoeira | Animais de aquicultura | Leite | Ovos | Carne de coelho e carne de caça de criação caça selvagem [(^1^)](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0031) | Mel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A 1 | X | X | X |  |  | X |  |
 | 2 | X | X |  |  |  | X |  |

@@ -4,7 +4,7 @@
 
 As regras de colheita de amostras oficiais, bem como os métodos de rotina e de referência para a análise dessas amostras, serão especificadas nos termos do procedimento previsto no artigo 33.º
 
-Ao emitir uma autorização de colocação no mercado (ACM) para um medicamento veterinário a administrar a uma espécie cuja carne ou produto se destine ao consumo humano, as autoridades competentes transmitirão aos laboratórios comunitários de referência e aos laboratórios nacionais de referência para a pesquisa de resíduos os métodos de análise de rotina previstos no n.º 8 do artigo 5.º da Directiva 81/581/CEE ([^19^](http://publications.europa.eu/resource/cellar/520e98ea-ea3e-4eb7-b7a4-de974b0ae47a.0017.03/DOC_1#E0018)) e no artigo 7.º do Regulamento (CEE) n.º 2377/90.
+Ao emitir uma autorização de colocação no mercado (ACM) para um medicamento veterinário a administrar a uma espécie cuja carne ou produto se destine ao consumo humano, as autoridades competentes transmitirão aos laboratórios comunitários de referência e aos laboratórios nacionais de referência para a pesquisa de resíduos os métodos de análise de rotina previstos no n.º 8 do artigo 5.º da Directiva 81/581/CEE ([^19^](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0019)) e no artigo 7.º do Regulamento (CEE) n.º 2377/90.
 
 2. Para as substâncias do grupo A, todos os resultados positivos verificados em caso de aplicação de um método de rotina em vez de um método de referência devem ser confirmados através de métodos de referência estabelecidos nos termos do procedimento previsto no n.º 1, por um laboratório aprovado.
 

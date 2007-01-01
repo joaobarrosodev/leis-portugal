@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-05-23 | Directiva 96/23/CE do Conselho, de 29 de Abril de 1996 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 806/2003 e mais 2 atos |
+| 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |
