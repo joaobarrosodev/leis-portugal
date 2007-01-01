@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Beneficiários familiares ou equiparados](artigo-0005.md)
 
+[Artigo 5.º-A — Beneficiários extraordinários](artigo-0005-a.md)
+
 [Artigo 6.º — Direitos dos beneficiários](artigo-0006.md)
 
 [Artigo 7.º — Deveres dos beneficiários](artigo-0007.md)
@@ -53,3 +55,5 @@
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

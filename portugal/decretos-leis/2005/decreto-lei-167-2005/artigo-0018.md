@@ -20,4 +20,6 @@ c) Se encontrem em situação de incapacidade permanente.
 
 7 - Os cartões de beneficiário da ADME, da ADMA e da ADMFA podem ser utilizados pelos beneficiários da ADM até à emissão do respectivo cartão.
 
-8 - No ano de 2006, o desconto obrigatório previsto no artigo 13.º é de 0,8%, sendo este valor automaticamente actualizado em 0,1% no primeiro dia de cada ano subsequente, até se atingir o valor previsto no n.º 1 do artigo 13.º
+8 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
