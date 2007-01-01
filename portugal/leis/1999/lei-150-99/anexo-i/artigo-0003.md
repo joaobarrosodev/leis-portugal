@@ -42,6 +42,10 @@ r) Na transferência de sede estatutária ou de direcção efectiva de uma socie
 
 s) Em quaisquer outros actos, contratos e operações, o requerente, o requisitante, o primeiro signatário, o beneficiário e o destinatário dos mesmos, bem como o prestador ou fornecedor de bens e serviços.
 
+4 - Nos contratos de trabalho, o encargo do imposto é pago pelo empregador.
+
+> Alterado pelo/a Artigo 64.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 322-B/2001 - Diário da República n.º 288/2001, 1º Suplemento, Série I-A de 2001-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/322-b-2001-330633), em vigor a partir de 2002-01-01
