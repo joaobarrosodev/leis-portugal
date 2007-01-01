@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-07-01 | Lei n.º 50/99 |
 | 2001-08-11 | Lei n.º 86/2001 |
 | 2004-06-18 | Lei n.º 52-A/2005 e mais 1 ato |
+| 2007-01-01 | Lei n.º 53-F/2006 |

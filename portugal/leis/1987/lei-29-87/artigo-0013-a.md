@@ -14,4 +14,6 @@
 
 7 - A transferência de valores a que se referem os números anteriores determina a alteração dos correspondentes registos nas instituições de segurança social.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 11/91 - Diário da República n.º 113/1991, Série I-A de 1991-05-17](https://diariodarepublica.pt/dr/detalhe/lei/11-1991-639483), em vigor a partir de 1991-05-22

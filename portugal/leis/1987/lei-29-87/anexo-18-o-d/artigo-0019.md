@@ -5,3 +5,5 @@
 2 - O subsídio referido no número anterior é equivalente ao valor de um mês por cada semestre de exercício efectivo de funções, até ao limite de onze meses.
 
 3 - Os beneficiários do subsídio de reintegração que assumam qualquer das funções previstas nas alíneas previstas no n.º 2 do artigo 26.º da Lei n.º 4/85, de 9 de Abril, antes de decorrido o dobro do período de reintegração devem devolver metade dos subsídios que tiverem percebido entre a cessação das anteriores e o início das novas funções.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01

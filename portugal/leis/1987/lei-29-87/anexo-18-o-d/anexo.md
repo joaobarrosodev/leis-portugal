@@ -4,4 +4,6 @@
 
 2 - Os termos e condições necessários para a concretização do benefício referido no número anterior, nomeadamente no que respeita ao pagamento das contribuições correspondentes, são definidos por portaria conjunta dos Ministros do Ambiente e do Ordenamento do Território e do Trabalho e da Solidariedade.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 86/2001 - Diário da República n.º 185/2001, Série I-A de 2001-08-10](https://diariodarepublica.pt/dr/detalhe/lei/86-2001-522220), em vigor a partir de 2001-08-11

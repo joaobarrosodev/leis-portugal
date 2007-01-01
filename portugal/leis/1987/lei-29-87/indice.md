@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Regime do desempenho de funções](artigo-0002.md)
 
-[Artigo 3.º — Incompatibilidades](artigo-0003.md)
+[Artigo 3.º — Exclusividade e incompatibilidades](artigo-0003.md)
 
 [Artigo 4.º — Deveres](artigo-0004.md)
 

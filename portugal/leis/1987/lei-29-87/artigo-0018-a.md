@@ -42,4 +42,6 @@ r) Gestor público, membro do conselho de administração de sociedade anónima 
 
 4 - A pensão provisória será processada pela entidade onde eram exercidas funções à data da aposentação, desde que se trate de subscritores da Caixa Geral de Aposentações.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01
+
 > Aditado pelo/a Artigo 1.º do/a [Lei n.º 1/91 - Diário da República n.º 8/1991, Série I-A de 1991-01-10](https://diariodarepublica.pt/dr/detalhe/lei/1-1991-694043), em vigor a partir de 1991-01-11

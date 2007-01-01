@@ -4,4 +4,6 @@
 
 2 - A majoração a que se refere o número anterior não dispensa os interessados do pagamento, nos termos legais, das correspondentes quotas, as quais serão apuradas em função da remuneração auferida no exercício da sua actividade profissional.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 86/2001 - Diário da República n.º 185/2001, Série I-A de 2001-08-10](https://diariodarepublica.pt/dr/detalhe/lei/86-2001-522220), em vigor a partir de 2001-08-11

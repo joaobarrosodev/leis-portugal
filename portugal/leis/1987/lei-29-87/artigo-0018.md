@@ -14,6 +14,8 @@ b) Reúnam 30 anos de serviço, independentemente da respectiva idade.
 
 5 - Para efeitos de cumprimento das condições previstas no número anterior, ter-se-á igualmente em conta o exercício de actividades profissionais posteriores à cessação do mandato dos eleitos locais, reportando-se o cálculo da aposentação aos descontos feitos à data do facto determinante da aposentação ou da reforma.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 86/2001 - Diário da República n.º 185/2001, Série I-A de 2001-08-10](https://diariodarepublica.pt/dr/detalhe/lei/86-2001-522220), em vigor a partir de 2001-08-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 97/89 - Diário da República n.º 287/1989, Série I de 1989-12-15](https://diariodarepublica.pt/dr/detalhe/lei/97-1989-550392), em vigor a partir de 1989-12-16
