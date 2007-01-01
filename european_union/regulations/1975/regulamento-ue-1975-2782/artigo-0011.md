@@ -1,4 +1,4 @@
-###### Artigo 11o
+###### Artigo 11º
 
 1. Os pintos são embalados por espécies, tipos e categorias de aves.
 

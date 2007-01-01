@@ -1,4 +1,4 @@
-###### Artigo 13o
+###### Artigo 13º
 
 1. Será preenchida uma guia para cada lote de ovos para incubação ou de pintos expedidos, incluindo pelo menos as seguintes indicações:
 

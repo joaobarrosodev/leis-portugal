@@ -1,20 +1,20 @@
-**Regulamento (CEE) nº 2782/75 do Conselho, de 29 de Outubro de 1975, relativo à produção e comercialização de ovos para incubação e de pintos de aves de capoeira** *Jornal Oficial nº L 282 de 01/11/1975 p. 0100 - 0103 Edição especial finlandesa: Capítulo 3 Fascículo 6 p. 0232 Edição especial grega: Capítulo 03 Fascículo 14 p. 0090 Edição especial sueca: Capítulo 3 Fascículo 6 p. 0232 Edição especial espanhola: Capítulo 03 Fascículo 9 p. 0170 Edição especial portuguesa: Capítulo 03 Fascículo 9 p. 0170*
+de 29 de Outubro de 1975
 
-REGULAMENTO (CEE) No 2782/75 DO CONSELHO de 29 de Outubro de 1975 relativo à produção e comercialização de ovos para incubação e de pintos de aves de capoeira
+relativo à produção e comercialização de ovos para incubação e de pintos de aves de capoeira
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43°,
 
-Tendo em conta o Regulamento (CEE) no 2771/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector dos ovos (1) e, nomeadamente, o seu artigo 2o,
+Tendo em conta o Regulamento (CEE) nº 2771/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector dos ovos ([^1^](http://publications.europa.eu/resource/cellar/a8b90421-3b11-44d9-872a-de2ca5d9473d.0017.03/DOC_1#E0001)) e, nomeadamente, o seu artigo 2°,
 
-Tendo em conta o Regulamento (CEE) no 2777/75 do Conselho, de 29 de Outubro de 1975 que estabelece a organização comum de mercado no sector da carne de aves de capoeira (2), e nomeadamente o seu artigo 2o,
+Tendo em conta o Regulamento (CEE) nº 2777/75 do Conselho, de 29 de Outubro de 1975 que estabelece a organização comum de mercado no sector da carne de aves de capoeira ([^2^](http://publications.europa.eu/resource/cellar/a8b90421-3b11-44d9-872a-de2ca5d9473d.0017.03/DOC_1#E0002)), e nomeadamente o seu artigo 2°,
 
 Tendo em conta à proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu (3),
+Tendo em conta o parecer do Parlamento Europeu ([^3^](http://publications.europa.eu/resource/cellar/a8b90421-3b11-44d9-872a-de2ca5d9473d.0017.03/DOC_1#E0003)),
 
-Considerando que, para realizar os objectivos referidos no artigo 39o do tratado no sector da avicultura, os Regulamentos (CEE) no 2771/75 e (CEE) no 2777/75, prevêem medidas para facilitar a adaptação da oferta às exigências do mercado;
+Considerando que, para realizar os objectivos referidos no artigo 39º do tratado no sector da avicultura, os Regulamentos (CEE) nº 2771/75 e (CEE) nº 2777/75, prevêem medidas para facilitar a adaptação da oferta às exigências do mercado;
 
 Considerando que fazem principalmente parte destas medidas, as que devem facilitar o estabelecimento de previsões a curto e a longo prazo baseadas no conhecimento dos meios de produção utilizados, e também as normas de comercialização que podem incidir principalmente sobre a embalagem, o transporte e a marcação;
 
@@ -22,7 +22,7 @@ Considerando que um conhecimento exacto do número de ovos em efectiva incubaç�
 
 Considerando que, a fim de prever a evolução do mercado com a maior exactidão possível e nos melhores prazos, convém colher, com intervalos regulares, os dados relativos aos ovos em incubação e aos pintos do dia nascidos e comercializados;
 
-Considerando ainda que é necessário identificar os ovos para incubação, produzidos na Comunidade, para permitir distingui-los dos ovos sujeitos ao Regulamento (CEE) no 2772/75 do Conselho, de 29 de Outubro de 1975, tendo em conta certas normas de comercialização aplicáveis aos ovos (4); que para o efeito, esta identificação deve efectuar-se na Comunidade pela marcação individual dos ovos para incubação, mas que convém no entanto prever que, nos Estados-membros que a autorizam, esta identificação possa ser realizada de acordo com disposições específicas de embalagem; que esta última possibilidade não deve no entanto conduzir a que os ovos retirados da incubadora possam ser comercializados sem sinal distintivo particular;
+Considerando ainda que é necessário identificar os ovos para incubação, produzidos na Comunidade, para permitir distingui-los dos ovos sujeitos ao Regulamento (CEE) nº 2772/75 do Conselho, de 29 de Outubro de 1975, tendo em conta certas normas de comercialização aplicáveis aos ovos ([^4^](http://publications.europa.eu/resource/cellar/a8b90421-3b11-44d9-872a-de2ca5d9473d.0017.03/DOC_1#E0004)); que para o efeito, esta identificação deve efectuar-se na Comunidade pela marcação individual dos ovos para incubação, mas que convém no entanto prever que, nos Estados-membros que a autorizam, esta identificação possa ser realizada de acordo com disposições específicas de embalagem; que esta última possibilidade não deve no entanto conduzir a que os ovos retirados da incubadora possam ser comercializados sem sinal distintivo particular;
 
 Considerando que os preços limite e os direitos niveladores são diferentes para os ovos de incubação e para os outros ovos; que interessa tornar possível, por uma marcação dos ovos para incubação, uma nítida distinção entre estes produtos;
 

@@ -1,4 +1,4 @@
-###### Artigo 14o
+###### Artigo 14º
 
 As indicações previstas pelo presente regulamento devem ser inscritas de maneira bem legível.
 

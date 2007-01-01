@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-11-01 | Regulamento (CEE) nº 2782/75 do Conselho, de 29 de Outubro de 1975 |
+| 2007-01-01 | M1 e mais 8 atos |

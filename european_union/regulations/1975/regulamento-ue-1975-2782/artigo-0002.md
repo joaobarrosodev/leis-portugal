@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2º
 
 1. A comercialização e transporte de ovos para incubação e de pintos, bem como a colocação em incubação de ovos, não são admitidos no território da Comunidade com fins profissionais ou comerciais sem que as condições do presente regulamento sejam respeitadas.
 

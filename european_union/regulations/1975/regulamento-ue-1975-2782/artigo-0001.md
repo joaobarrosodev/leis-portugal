@@ -1,10 +1,10 @@
-###### Artigo 1o
+###### Artigo 1º
 
 Na acepção do presente regulamento entende-se por:
 
-1. Ovos para incubação: os ovos de aves de capoeira da posição 04.05 A I a) da pauta aduaneira comum destinados à produção de pintos diferenciados segundo a espécie, a categoria e o tipo e identificados nos termos do presente regulamento.
+1. Ovos para incubação: os ovos de aves de capoeira das subposições 0407 00 11 e 0407 00 19 da Nomenclatura Combinada destinados à produção de pintos diferenciados segundo a espécie, a categoria e o tipo, e identificados nos termos do presente regulamento.
 
-2. Pintos: as aves de capoeira vivas cujo peso não exceda os 185 gramas da posição 01.05 A da pauta aduaneira comum, das categorias seguintes:
+2. Pintos: as aves de capoeira vivas cujo peso não exceda os 185 gramas das subposições 0105 11, [**►M6**](http://publications.europa.eu/resource/celex/31995R2916) 0105 12**◄** e 0105 19 da Nomenclatura Combinada das categorias seguintes:
 
 a) pintos de produção: os pintos de um dos seguintes tipos:
 

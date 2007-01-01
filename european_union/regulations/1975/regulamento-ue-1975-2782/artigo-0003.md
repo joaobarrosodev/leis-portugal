@@ -1,4 +1,4 @@
-###### Artigo 3o
+###### Artigo 3º
 
 Cada estabelecimento é registado, a seu pedido, no organismo competente designado pelo Estado-membro e recebe um número distintivo.
 
