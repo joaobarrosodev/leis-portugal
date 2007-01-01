@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-08-03 | Regulamento (CEE) nº 2220/85 da Comissão, de 22 de Julho de 1985 |
+| 2007-01-01 | Regulamento (CEE) n o 1181/87 e mais 6 atos |
