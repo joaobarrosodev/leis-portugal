@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-03-14 | Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
