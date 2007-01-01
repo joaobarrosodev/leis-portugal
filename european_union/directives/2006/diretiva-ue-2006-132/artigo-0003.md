@@ -1,0 +1,7 @@
+###### Artigo 3.º
+
+1. Em conformidade com a Directiva 91/414/CEE, os Estados-Membros devem alterar ou retirar, se necessário, até 30 de Junho de 2007, as autorizações existentes de produtos fitofarmacêuticos que contenham a substância activa procimidona. Até essa data, devem verificar, em especial, se são cumpridas as condições do anexo I dessa directiva relacionadas com a procimidona, com excepção das identificadas na parte B da entrada relativa a essa substância activa, e se o titular da autorização detém ou tem acesso a um processo que cumpre as exigências do anexo II da directiva, em conformidade com as condições do artigo 13.º
+
+2. Em derrogação ao n.º 1, relativamente a cada produto fitofarmacêutico autorizado que contenha procimidona, os Estados-Membros devem reavaliar o produto em conformidade com os princípios uniformes fixados no anexo VI da Directiva 91/414/CEE, com base num processo que cumpra os requisitos do anexo III da referida directiva e tendo em consideração a parte B da entrada do anexo I da mesma directiva referente à procimidona. Com base nessa avaliação, os Estados-Membros devem determinar se o produto satisfaz as condições estabelecidas no n.º 1, alíneas b), c), d) e e), do artigo 4.º da Directiva 91/414/CEE.
+
+Na sequência desta determinação, os Estados-Membros devem, se for o caso, alterar ou retirar as autorizações relativas a produtos que contenham procimidona até 30 de Junho de 2008.
