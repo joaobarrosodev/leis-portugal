@@ -27,3 +27,5 @@ c) Transformação e preparação de géneros alimentícios de origem animal.
 6. Os requisitos e as regras mínimas de amostragem constantes do anexo II podem ser alterados, adaptados ou completados, de acordo com o procedimento previsto no n.º 2 do artigo 14.º, depois de terem sido tomados em consideração, principalmente, os critérios constantes do n.º 6, alínea c), do artigo 4.º
 
 7. No prazo de seis meses a contar do estabelecimento dos objectivos comunitários previstos no artigo 4.º, os Estados-Membros apresentarão à Comissão os respectivos programas nacionais de controlo e definirão as medidas a aplicar.
+
+No que se refere à Bulgária e à Roménia, caso já tenha passado a data fixada para a apresentação dos programas nacionais de controlo pelos outros Estados-Membros, a data de apresentação será a data de adesão.
