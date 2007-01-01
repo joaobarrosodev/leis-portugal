@@ -50,7 +50,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 — «sistemas reversíveis de ar condicionado/bomba de calor»: uma combinação de peças interligadas que contenham refrigerantes e que constituam um circuito fechado de refrigeração e em que o agente refrigerante circule com o objectivo de extrair ou emitir calor (ou seja, arrefecer ou aquecer), sendo reversíveis pelo facto de os evaporadores e condensadores estarem concebidos para poderem ser intermutáveis no seu funcionamento.
 
-— «aperfeiçoamento activo»: o processo previsto no n.º 1, alínea a), do artigo 114.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/04afea84-5ce0-4099-90cb-0bb545aa04cd.0016.03/DOC_1#E0007)),
+— «aperfeiçoamento activo»: o processo previsto no n.º 1, alínea a), do artigo 114.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/b8f4d1c3-a606-4282-aaaa-8d08c2fd4e4e.0016.03/DOC_1#E0007)),
 
 — «recuperação»: a recolha e armazenagem de substâncias regulamentadas provenientes, nomeadamente, de máquinas, equipamento e contentores durante a sua manutenção ou antes da sua eliminação,
 

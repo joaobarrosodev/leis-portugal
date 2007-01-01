@@ -58,7 +58,9 @@ f) o nível calculado de hidroclorofluorocarbonos que os produtores e importador
 
 g) a partir de 31 de Dezembro de 2009, os produtores e importadores deixarão de colocar hidroclorofluorocarbonos no mercado e de os utilizar para consumo próprio,
 
-h) cada produtor e importador deve garantir que o nível calculado de hidroclorofluorocarbonos que coloque no mercado ou utilize para consumo próprio no período compreendido entre 1 de Janeiro e 31 de Dezembro de 2001 e no período de 12 meses subsequente não exceda, em termos de percentagem dos níveis estabelecidos nas alíneas a) a c), [**►M2**](http://publications.europa.eu/resource/celex/32000R2039) a parte percentual que lhe foi atribuída em 1999**◄**;
+h) cada produtor e importador deve garantir que o nível calculado de hidroclorofluorocarbonos que coloque no mercado ou utilize para consumo próprio no período compreendido entre 1 de Janeiro e 31 de Dezembro de 2001 e no período de 12 meses subsequente não exceda, em termos de percentagem dos níveis estabelecidos nas alíneas a) a c), [**►M2**](http://publications.europa.eu/resource/celex/32000R2039) a parte percentual que lhe foi atribuída em 1999**◄**,
+
+i) Em derrogação da alínea h), cada produtor e importador da República Checa, Estónia, Chipre, Letónia, Lituânia, Hungria, Malta, Polónia, Eslovénia e Eslováquia deve garantir que o nível calculado de hidroclorofluorocarbonos que coloque no mercado ou utilize para consumo próprio não exceda, em percentagem dos níveis estabelecidos nas alíneas b), d), e) e f), a média das suas percentagens de quota de mercado em 2002 e 2003;
 
 ii) Antes de 1 de Janeiro de 2001, a Comissão definirá, nos termos do n.º 2 do artigo 18.º, um mecanismo para a atribuição de quotas a cada produtor e importador, em função dos níveis calculados nos termos das alíneas d) a f), que será aplicável no período de 1 de Janeiro a 31 de Dezembro de 2003 e em cada período de 12 meses subsequente.
 
