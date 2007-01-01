@@ -1,6 +1,6 @@
-###### Artigo 29.° — Consulta ao comité
+###### Artigo 29.º — Consulta ao comité
 
-1. A Comissão consultará o comité antes de adoptar qualquer medida de execução nos termos do artigo 27.°
+1. A Comissão consultará o comité antes de adoptar qualquer medida de execução nos termos do artigo 27.º
 
 2. A consulta ao Comité far-se-á em reunião convocada pela Comissão. Os projectos e documentos a analisar serão anexos à convocatória. A reunião realizar-se-á num prazo não inferior a dois meses a contar da data de envio da convocatória. Este prazo poderá ser reduzido em caso de urgência.
 

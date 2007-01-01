@@ -1,4 +1,4 @@
-###### Artigo 6.° — Procedimento formal de investigação
+###### Artigo 6.º — Procedimento formal de investigação
 
 1. A decisão de dar início a um procedimento formal de investigação resumirá os elementos pertinentes em matéria de facto e de direito, incluirá uma apreciação preliminar da Comissão quanto à natureza de auxílio da medida proposta e indicará os elementos que suscitam dúvidas quanto à sua compatibilidade com o mercado comum. A decisão incluirá um convite ao Estado-membro em causa e a outras partes interessadas para apresentarem as suas observações num prazo fixado, normalmente não superior a um mês. A Comissão pode prorrogar esse prazo em casos devidamente justificados.
 

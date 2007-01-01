@@ -1,4 +1,4 @@
-###### Artigo 15.° — Prazo de prescrição
+###### Artigo 15.º — Prazo de prescrição
 
 1. Os poderes da Comissão para recuperar o auxílio ficam sujeitos a um prazo de prescrição de dez anos.
 
