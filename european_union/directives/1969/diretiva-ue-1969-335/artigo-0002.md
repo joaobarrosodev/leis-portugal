@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2º
 
 1. As operações sujeitas ao imposto sobre as entradas de capital serão tributadas unicamente no Estado-membro em cujo território se encontra situada a sede de direcção efectiva da sociedade de capitais, no momento em que se efectuem essas operações.
 
