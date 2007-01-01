@@ -184,6 +184,8 @@
 
 [Artigo 40.º — Tipos de áreas dos prédios edificados](anexo-i/artigo-0040.md)
 
+[Artigo 40.º-A — Coeficiente de ajustamento de áreas](anexo-i/artigo-0040-a.md)
+
 [Artigo 41.º — Coeficiente de afectação](anexo-i/artigo-0041.md)
 
 [Artigo 42.º — Coeficiente de localização](anexo-i/artigo-0042.md)
