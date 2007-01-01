@@ -4,9 +4,9 @@
 
 2. O montante da restituição relativa ao produtos referidos no n.º 1, alínea b), do artigo 63.º será igual:
 
-a) Para o açúcar em bruto e o açúcar branco, ao montante da restituição à exportação destes produtos não transformados, fixado nos termos do artigo 17.º do Regulamento (CEE) n.º 1785/81 do Conselho, de 30 de Junho de 1981, que estabelece a organização comum de mercado no sector do açúcar, e as disposições adoptadas em sua execução ([^37^](http://publications.europa.eu/resource/cellar/2e6bc227-08c5-4935-a913-662241379ad8.0016.03/DOC_1#E0037));
+a) Para o açúcar em bruto e o açúcar branco, ao montante da restituição à exportação destes produtos não transformados, fixado nos termos do artigo 17.º do Regulamento (CEE) n.º 1785/81 do Conselho, de 30 de Junho de 1981, que estabelece a organização comum de mercado no sector do açúcar, e as disposições adoptadas em sua execução ([^37^](http://publications.europa.eu/resource/cellar/4013a97b-dead-4f6f-8cff-362535560f18.0016.03/DOC_1#E0037));
 
-b) Para a glicose e o xarope de glicose, ao montante da restituição à exportação destes produtos não transformados, fixado nos termos do artigo 13.º do Regulamento (CEE) n.º 1766/92 do Conselho, de 30 de Junho de 1992, que estabelece a organização comum de mercado no sector dos cereais, e das disposições adoptadas em sua execução ([^38^](http://publications.europa.eu/resource/cellar/2e6bc227-08c5-4935-a913-662241379ad8.0016.03/DOC_1#E0038)).
+b) Para a glicose e o xarope de glicose, ao montante da restituição à exportação destes produtos não transformados, fixado nos termos do artigo 13.º do Regulamento (CEE) n.º 1766/92 do Conselho, de 30 de Junho de 1992, que estabelece a organização comum de mercado no sector dos cereais, e das disposições adoptadas em sua execução ([^38^](http://publications.europa.eu/resource/cellar/4013a97b-dead-4f6f-8cff-362535560f18.0016.03/DOC_1#E0038)).
 
 Para poderem beneficiar da restituição, os produtos transformados devem, aquando da exportação, ser acompanhados de uma declaração do requerente que indique as quantidades de açúcar em bruto, açúcar branco, glicose e xarope de glicose utilizadas na sua elaboração.
 

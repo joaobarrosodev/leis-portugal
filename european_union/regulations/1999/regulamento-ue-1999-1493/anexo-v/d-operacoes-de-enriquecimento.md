@@ -4,7 +4,7 @@
 
 2. Cada uma das operações referidas no n.º 1 exclui o recurso às outras.
 
-3. A adição de sacarose referida nas alíneas a) e b) do n.º 1, só pode ser efectuada a seco e somente nas regiões vitícolas em que é tradicional ou excepcionalmente praticada, nos termos da legislação em vigor em 8 de Maio de 1970:[**►A1**](http://publications.europa.eu/resource/celex/12003T) e nas regiões vitícolas da Hungria e da Eslovénia.**◄**
+3. A adição de sacarose referida nas alíneas a) e b) do n.º 1, só pode ser efectuada a seco e somente nas regiões vitícolas em que é tradicional ou excepcionalmente praticada, nos termos da legislação em vigor em 8 de Maio de 1970:[**►A1**](http://publications.europa.eu/resource/celex/12003T) e nas regiões vitícolas da Hungria e da Eslovénia [**►A2**](http://publications.europa.eu/resource/celex/12005S) e na Roménia.**◄** **◄**
 
 4. A adição de mosto de uvas concentrado ou de mosto de uvas concentrado rectificado não pode ter por efeito aumentar o volume inicial das uvas frescas esmagadas, do mosto de uvas, do mosto de uvas parcialmente fermentado ou do vinho novo ainda em fermentação, em mais de 11 % na zona vitícola A, 8 % na zona vitícola B e 6,5 % nas zonas vitícolas C.
 

@@ -35,3 +35,5 @@ b) Reserva comunitária: 17 000 ha.
 4. Relativamente à República Checa, serão atribuídos novos direitos de plantação para a produção de vqprd num total de 2 % da zona vitícola utilizada na República Checa em 1 de Maio de 2004. Esses direitos serão atribuídos a uma reserva nacional à qual será aplicável o artigo 5.º.
 
 Relativamente a Malta, serão atribuídos novos direitos de plantação para a produção de vqprd num total de 1 000 ha de área vitícola. Esses novos direitos de plantação serão utilizados até à campanha de 2005/2006, o mais tardar. Se não forem utilizados até à campanha de 2005/2006, esses direitos serão atribuídos à reserva à qual será aplicável o artigo 5.º.
+
+5. Relativamente à Bulgária e à Roménia, serão atribuídos novos direitos de plantação para a produção de vqprd num total de 1,5% da zona vitícola, sendo 2 302,5 hectares para a Bulgária e 2 830,5 hectares para a Roménia à data da adesão. Esses direitos serão atribuídos a uma reserva nacional à qual será aplicável o artigo 5º.
