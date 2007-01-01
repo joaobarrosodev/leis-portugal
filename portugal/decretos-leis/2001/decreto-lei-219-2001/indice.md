@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Imposto do selo](artigo-0006.md)
 
+[Artigo 6.º-A — Obrigações hipotecárias](artigo-0006-a.md)
+
 ### Capítulo IV — Disposições finais
 
 [Artigo 7.º — Obrigações acessórias](artigo-0007.md)
