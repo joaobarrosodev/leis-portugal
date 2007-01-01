@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 1. Os Estados-membros podem aplicar taxas reduzidas, que poderão ser inferiores à taxa mínima, à cerveja com um teor alcoólico adquirido máximo de 2,8 % vol.
 

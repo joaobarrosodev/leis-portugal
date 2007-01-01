@@ -1,4 +1,4 @@
-###### Artigo 19o
+###### Artigo 19.º
 
 1. Os Estados-membros aplicarão ao álcool etílico um imposto especial de consumo de acordo com as disposições da presente directiva.
 

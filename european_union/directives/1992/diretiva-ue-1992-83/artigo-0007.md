@@ -1,4 +1,4 @@
-###### Artigo 7o
+###### Artigo 7.º
 
 1. Os Estados-membros aplicarão ao vinho um imposto especial de consumo de acordo com as disposições da presente directiva.
 

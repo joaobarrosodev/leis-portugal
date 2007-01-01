@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 1. Os Estados-membros aplicarão à cerveja um imposto especial de consumo de acordo com as disposições da presente directiva.
 

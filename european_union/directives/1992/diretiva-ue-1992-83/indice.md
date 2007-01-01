@@ -2,62 +2,126 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1o](artigo-0001-o.md)
+## SECÇÃO I
 
-[Artigo 2o](artigo-0002-o.md)
+### CERVEJA
 
-[Artigo 3o](artigo-0003-o.md)
+## Âmbito de aplicação
 
-[Artigo 4o](artigo-0004-o.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 5o](artigo-0005-o.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 6o](artigo-0006-o.md)
+## Determinação do montante do imposto
 
-[Artigo 7o](artigo-0007-o.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 8o](artigo-0008-o.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 9o](artigo-0009-o.md)
+[Artigo 5.º](artigo-0005.md)
 
-[Artigo 10o](artigo-0010-o.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 11o](artigo-0011-o.md)
+## SECÇÃO II
 
-[Artigo 12o](artigo-0012-o.md)
+### VINHOS
 
-[Artigo 13o](artigo-0013-o.md)
+## Âmbito de aplicação
 
-[Artigo 14o](artigo-0014-o.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 15o](artigo-0015-o.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 16o](artigo-0016-o.md)
+## Determinação do montante do imposto
 
-[Artigo 17o](artigo-0017-o.md)
+[Artigo 9.º](artigo-0009.md)
 
-[Artigo 18o](artigo-0018-o.md)
+[Artigo 10.º](artigo-0010.md)
 
-[Artigo 19o](artigo-0019-o.md)
+## SECÇÃO III
 
-[Artigo 20o](artigo-0020-o.md)
+### BEBIDAS FERMENTADAS COM EXCEPÇÃO DO VINHO OU DA CERVEJA
 
-[Artigo 21o](artigo-0021-o.md)
+## Âmbito de aplicação
 
-[Artigo 22o](artigo-0022-o.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 23o](artigo-0023-o.md)
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 24o](artigo-0024-o.md)
+## Determinação do montante do imposto
 
-[Artigo 25o](artigo-0025-o.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 26o](artigo-0026-o.md)
+[Artigo 14.º](artigo-0014.md)
 
-[Artigo 27o](artigo-0027-o.md)
+[Artigo 15.º](artigo-0015.md)
 
-[Artigo 28o](artigo-0028-o.md)
+## SECÇÃO IV
 
-[Artigo 29o](artigo-0029-o.md)
+### PRODUTOS INTERMÉDIOS
 
-[Artigo 30o — Os Estados-membros são os destinatários da presente directiva. Feito no Luxemburgo, em 19 de Outubro de 1992. Pelo Conselho](artigo-0030-o.md)
+## Âmbito de aplicação
+
+[Artigo 16.º](artigo-0016.md)
+
+[Artigo 17.º](artigo-0017.md)
+
+## Determinação do montante do imposto
+
+[Artigo 18.º](artigo-0018.md)
+
+## SECÇÃO V
+
+### ÁLCOOL ETÍLICO
+
+## Âmbito de aplicação
+
+[Artigo 19.º](artigo-0019.md)
+
+[Artigo 20.º](artigo-0020.md)
+
+## Determinação do montante do imposto
+
+[Artigo 21.º](artigo-0021.md)
+
+[Artigo 22.º](artigo-0022.md)
+
+[Artigo 23.º](artigo-0023.md)
+
+## SECÇÃO VI
+
+### DIVERSOS
+
+[Artigo 24.º](artigo-0024.md)
+
+[Artigo 25.º](artigo-0025.md)
+
+[Artigo 26.º](artigo-0026.md)
+
+## SECÇÃO VII
+
+### ISENÇÕES
+
+[Artigo 27.º](artigo-0027.md)
+
+[Artigo 28.º](artigo-0028.md)
+
+## SECÇÃO VIII
+
+### DISPOSIÇÕES FINAIS
+
+[Artigo 29.º](artigo-0029.md)
+
+[Artigo 30.º](artigo-0030.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#src.E0001)) JO n.º C 322 de 21. 12. 1990, p. 11.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#src.E0002)) JO n.º C 67 de 16. 3. 1992, p. 165.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#src.E0003)) JO n.º C 96 de 18. 3. 1991, p. 25.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#src.E0004)) JO n.º L 76 de 23. 3. 1992, p. 1.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#src.E0005)) Ver página 29 do presente Jornal Oficial.

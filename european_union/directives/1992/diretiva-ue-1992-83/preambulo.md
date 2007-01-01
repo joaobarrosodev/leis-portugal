@@ -1,20 +1,20 @@
-**Directiva 92/83/CEE do Conselho, de 19 de Outubro de 1992, relativa à harmoinzação da estrutura dos impostos especiais sobre o conumo de álcool e bebidas alcoólicas** *Jornal Oficial nº L 316 de 31/10/1992 p. 0021 - 0027 Edição especial finlandesa: Capítulo 9 Fascículo 2 p. 0100 Edição especial sueca: Capítulo 9 Fascículo 2 p. 0100*
+de 19 de Outubro de 1992
 
-DIRECTIVA 92/83/CEE DO CONSELHO de 19 de Outubro de 1992 relativa à harmoinzação da estrutura dos impostos especiais sobre o conumo de álcool e bebidas alcoólicas
+relativa à harmoinzação da estrutura dos impostos especiais sobre o conumo de álcool e bebidas alcoólicas
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 99o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 99.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#E0003)),
 
-Considerando que a Directiva 92/12/CEE (4) fixa as normas do regime geral dos produtos sujeitos a impostos especiais de consumo;
+Considerando que a Directiva 92/12/CEE ([^4^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#E0004)) fixa as normas do regime geral dos produtos sujeitos a impostos especiais de consumo;
 
-Considerando que a Directiva 92/84/CEE (5) estabelece as taxas mínimas dos impostos especiais de consumo a aplicar nos Estados-membros ao álcool e às bebidas alcoólicas;
+Considerando que a Directiva 92/84/CEE ([^5^](http://publications.europa.eu/resource/cellar/bbdb969c-c65d-4279-990f-99a0bade9420.0018.03/DOC_1#E0005)) estabelece as taxas mínimas dos impostos especiais de consumo a aplicar nos Estados-membros ao álcool e às bebidas alcoólicas;
 
 Considerando que, para o bom funcionamento do mercado interno, é necessário fixar definições comuns para todos os produtos em causa;
 
@@ -58,6 +58,6 @@ Considerando que os Estados-membros não devem ser privados dos meios de combate
 
 Considerando que os Estados-membros deveriam ser autorizados a aplicar as isenções previstas na presente directiva através de reembolso;
 
-Considerando que os Estados-membros que aplicam às « outras bebidas espumantes fermentadas » uma taxa de imposto superior à aplicada aos produtos intermédios devem ser autorizados a aplicar essa taxa superior aos produtos intermédios com as características das « outras bebidas espumantes fermentadas »,
+Considerando que os Estados-membros que aplicam às «outras bebidas espumantes fermentadas» uma taxa de imposto superior à aplicada aos produtos intermédios devem ser autorizados a aplicar essa taxa superior aos produtos intermédios com as características das «outras bebidas espumantes fermentadas»,
 
-ADOPTOU A PRESENTE DIRECTIVA: SECÇÃO I CERVEJA Âmbito de aplicação
+ADOPTOU A PRESENTE DIRECTIVA:
