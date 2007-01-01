@@ -122,13 +122,15 @@
 
 [BELGIË/BELGIQUE](anexo-a/belgie-belgique.md)
 
+[БЪЛГАРИЯ](anexo-a/texto.md)
+
 [ČESKÁ REPUBLIKA](anexo-a/ceska-republika.md)
 
 [DEUTSCHLAND](anexo-a/deutschland.md)
 
 [EESTI](anexo-a/eesti.md)
 
-[ΕΛΛΑΔΑ](anexo-a/texto.md)
+[ΕΛΛΑΔΑ](anexo-a/texto-2.md)
 
 [ESPAÑA](anexo-a/espana.md)
 
@@ -138,7 +140,7 @@
 
 [ITALIA](anexo-a/italia.md)
 
-[ΚΥΠΡΟΣ](anexo-a/texto-2.md)
+[ΚΥΠΡΟΣ](anexo-a/texto-3.md)
 
 [LATVIJA](anexo-a/latvija.md)
 
@@ -158,6 +160,8 @@
 
 [PORTUGAL](anexo-a/portugal.md)
 
+[ROMÂNIA](anexo-a/romania.md)
+
 [SLOVENIJA](anexo-a/slovenija.md)
 
 [SLOVENSKO](anexo-a/slovensko.md)
@@ -174,13 +178,15 @@
 
 [BELGIË/BELGIQUE](anexo-b/belgie-belgique.md)
 
+[БЪЛГАРИЯ](anexo-b/texto.md)
+
 [ČESKÁ REPUBLIKA](anexo-b/ceska-republika.md)
 
 [DEUTSCHLAND](anexo-b/deutschland.md)
 
 [EESTI](anexo-b/eesti.md)
 
-[ΕΛΛΑΔΑ](anexo-b/texto.md)
+[ΕΛΛΑΔΑ](anexo-b/texto-2.md)
 
 [ESPAÑA](anexo-b/espana.md)
 
@@ -190,7 +196,7 @@
 
 [ITALIA](anexo-b/italia.md)
 
-[ΚΥΠΡΟΣ](anexo-b/texto-2.md)
+[ΚΥΠΡΟΣ](anexo-b/texto-3.md)
 
 [LATVIJA](anexo-b/latvija.md)
 
@@ -210,6 +216,8 @@
 
 [PORTUGAL](anexo-b/portugal.md)
 
+[ROMÂNIA](anexo-b/romania.md)
+
 [SLOVENIJA](anexo-b/slovenija.md)
 
 [SLOVENSKO](anexo-b/slovensko.md)
@@ -226,13 +234,15 @@
 
 [BELGIË/BELGIQUE](anexo-c/belgie-belgique.md)
 
+[БЪЛГАРИЯ](anexo-c/texto.md)
+
 [ČESKÁ REPUBLIKA](anexo-c/ceska-republika.md)
 
 [DEUTSCHLAND](anexo-c/deutschland.md)
 
 [EESTI](anexo-c/eesti.md)
 
-[ΕΛΛΑΔΑ](anexo-c/texto.md)
+[ΕΛΛΑΔΑ](anexo-c/texto-2.md)
 
 [ESPAÑA](anexo-c/espana.md)
 
@@ -242,7 +252,7 @@
 
 [ITALIA](anexo-c/italia.md)
 
-[ΚΥΠΡΟΣ](anexo-c/texto-2.md)
+[ΚΥΠΡΟΣ](anexo-c/texto-3.md)
 
 [LATVIJA](anexo-c/latvija.md)
 
@@ -262,6 +272,8 @@
 
 [PORTUGAL](anexo-c/portugal.md)
 
+[ROMÂNIA](anexo-c/romania.md)
+
 [SLOVENIJA](anexo-c/slovenija.md)
 
 [SLOVENSKO](anexo-c/slovensko.md)
@@ -274,13 +286,13 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0001)) Parecer emitido em 2 de Março de 2000 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0001)) Parecer emitido em 2 de Março de 2000 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Janeiro de 2000 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Janeiro de 2000 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0003)) JO L 299 de 31.12.1972, p. 32.
+> ([^3^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0003)) JO L 299 de 31.12.1972, p. 32.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0004)) JO L 204 de 2.8.1975, p. 28.
+> ([^4^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0004)) JO L 204 de 2.8.1975, p. 28.
 
 > JO L 304 de 30.10.1978, p. 1.
 
@@ -290,8 +302,8 @@
 
 > JO C 15 de 15.1.1997, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0005)) JO L 166 de 11.6.1998, p. 45.
+> ([^5^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0005)) JO L 166 de 11.6.1998, p. 45.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0006)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0006)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/283c1218-ea07-472e-a232-a87bf3844f9c.0016.03/DOC_1#src.E0007)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/f3f78100-4832-4fea-b429-a2d2b06011ab.0016.03/DOC_1#src.E0007)) Note-se a declaração de Portugal relativa à aplicação dos artigos 26.º e 37.º (JO C 183 de 30.6.2000, p. 1).

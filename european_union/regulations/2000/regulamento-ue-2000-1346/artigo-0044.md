@@ -46,7 +46,21 @@ u) O Acordo entre a República da Letónia, a República da Estónia e a Repúbl
 
 v) O Acordo entre a Estónia e a Polónia sobre Auxílio e Relações Judiciárias em Matéria Civil, Penal e Laboral, assinado em Tallin em 27 de Novembro de 1998;
 
-w) O Acordo entre a República da Lituânia e a República da Polónia relativo ao Auxílio e às Relações Judiciárias em Matéria Civil, de Famílias, Laboral e Penal, assinado em Varsóvia, em 26 de Janeiro de 1993.
+w) O Acordo entre a República da Lituânia e a República da Polónia relativo ao Auxílio e às Relações Judiciárias em Matéria Civil, de Famílias, Laboral e Penal, assinado em Varsóvia, em 26 de Janeiro de 1993;
+
+x) A Convenção entre a República Socialista da Roménia e a República Helénica relativa ao Auxílio Judiciário em Matéria Civil e Penal e respectivo Protocolo, assinada em Bucareste em 19 de Outubro de 1972;
+
+y) A Convenção entre a República Socialista da Roménia e a República Francesa relativa ao Auxílio Judiciário em Matéria Civil e Comercial, assinada em Paris em 5 de Novembro de 1974;
+
+z) O Acordo entre a República Popular da Bulgária e a República Helénica relativo à Cooperação Judiciária em Matéria Civil e Penal, assinado em Atenas em 10 de Abril de 1976;
+
+aa) O Acordo entre a República Popular da Bulgária e a República de Chipre relativo à Cooperação Judiciária em Matéria Civil e Penal, assinado em Nicósia em 29 de Abril de 1983;
+
+ab) O Acordo entre o Governo da República Popular da Bulgária e o Governo da República Francesa relativo à Cooperação Judiciária em Matéria Civil, assinado em Sófia em 18 de Janeiro de 1989;
+
+ac) O Tratado entre a Roménia e a República Checa relativo ao Auxílio Judiciário em Matéria Civil, assinado em Bucareste em 11 de Julho de 1994;
+
+ad) O Tratado entre a Roménia e a Polónia relativo ao Auxílio Judiciário e às Relações Judiciais em Matéria Civil, assinado em Bucareste em 15 de Maio de 1999.
 
 2. As convenções referidas no n.º 1 continuarão a produzir efeitos no que respeita aos processos que tenham sido abertos antes da entrada em vigor do presente regulamento.
 
