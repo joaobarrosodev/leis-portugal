@@ -42,6 +42,8 @@
 
 [Artigo 2.º — Conceito de benefício fiscal e de despesa fiscal e respectivo controlo](anexo/artigo-0002.md)
 
+[Artigo 2.º-A — Caducidade dos benefícios fiscais](anexo/artigo-0002-a.md)
+
 [Artigo 3.º — Desagravamentos fiscais que não são benefícios fiscais](anexo/artigo-0003.md)
 
 [Artigo 4.º — Benefícios fiscais automáticos e dependentes de reconhecimento](anexo/artigo-0004.md)
@@ -82,7 +84,7 @@
 
 [Artigo 16.º — Deficientes](anexo/artigo-0016.md)
 
-[Artigo 17.º — Criação de empregos para jovens](anexo/artigo-0017.md)
+[Artigo 17.º — Criação de emprego](anexo/artigo-0017.md)
 
 ### Capítulo II — Benefícios à poupança
 
@@ -94,7 +96,7 @@
 
 [Artigo 20.º — Conta-emigrante](anexo/artigo-0020.md)
 
-[Artigo 21.º — Fundos de poupança-reforma, poupança-educação e poupança-reforma/educação](anexo/artigo-0021.md)
+[Artigo 21.º — Fundos de poupança-reforma e planos poupança-reforma](anexo/artigo-0021.md)
 
 ### Capítulo III — Benefícios ao sistema financeiro e mercado de capitais
 
@@ -103,6 +105,8 @@
 [Artigo 22.º — Fundos de investimento](anexo/artigo-0022.md)
 
 [Artigo 22.º-A — Fundos de capital de risco](anexo/artigo-0022-a.md)
+
+[Artigo 22.º-B — Fundos de investimento imobiliário em recursos florestais](anexo/artigo-0022-b.md)
 
 [Artigo 23.º — Aplicações a prazo](anexo/artigo-0023.md)
 
@@ -152,23 +156,29 @@
 
 [Artigo 39.º — Benefícios fiscais ao investimento de natureza contratual](anexo/artigo-0039.md)
 
+[Artigo 39.º-A — Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos países africanos de língua oficial portuguesa](anexo/artigo-0039-a.md)
+
+[Artigo 39.º-B — Benefícios relativos à interioridade](anexo/artigo-0039-b.md)
+
 ### Capítulo VII — Benefícios fiscais relativos a imóveis
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 [Artigo 40.º — Isenções](anexo/artigo-0040.md)
 
+[Artigo 40.º-A — Prédios urbanos objecto de reabilitação](anexo/artigo-0040-a.md)
+
 [Artigo 41.º — Casas de renda condicionada](anexo/artigo-0041.md)
 
-[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0042.md)
-
 [Artigo 43.º — Prédios integrados em empreendimentos a que tenha sido atribuída a utilidade turística](anexo/artigo-0043.md)
+
+[Artigo 42.º — Prédios urbanos construídos, ampliados, melhorados ou adquiridos a título oneroso destinados a habitação](anexo/artigo-0042.md)
 
 [Artigo 44.º — Prédios adquiridos ou construídos através do sistema «poupança-emigrante»](anexo/artigo-0044.md)
 
 [Artigo 45.º — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos](anexo/artigo-0045.md)
 
-[Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma](anexo/artigo-0046.md)
+[Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e fundos de poupança-reforma](anexo/artigo-0046.md)
 
 [Artigo 47.º — Parques de estacionamento subterrâneos](anexo/artigo-0047.md)
 
@@ -195,6 +205,28 @@
 [Artigo 56.º — Propriedade intelectual](anexo/artigo-0056.md)
 
 [Artigo 56.º-A — Baldios e comunidades locais](anexo/artigo-0056-a.md)
+
+### Capítulo IX — Benefícios à reestruturação empresarial
+
+> Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
+[Artigo 56.º-B — Reorganização de empresas em resultado de actos de concentração ou de acordos de cooperação](anexo/artigo-0056-b.md)
+
+### Capítulo X — Benefícios relativos ao mecenato
+
+> Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
+[Artigo 56.º-C — Noção de donativo](anexo/artigo-0056-c.md)
+
+[Artigo 56.º-D — Dedução para efeitos da determinação do lucro tributável das empresas](anexo/artigo-0056-d.md)
+
+[Artigo 56.º-E — Deduções à colecta do IRS](anexo/artigo-0056-e.md)
+
+[Artigo 56.º-F — IVA - Transmissões de bens e prestações de serviços a título gratuito](anexo/artigo-0056-f.md)
+
+[Artigo 56.º-G — Mecenato para a sociedade de informação](anexo/artigo-0056-g.md)
+
+[Artigo 56.º-H — Obrigações acessórias das entidades beneficiárias](anexo/artigo-0056-h.md)
 
 ## Parte III — Benefícios fiscais com carácter temporário
 

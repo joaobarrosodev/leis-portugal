@@ -6,6 +6,8 @@
 
 3 - Nas situações abrangidas pela segunda parte do número anterior, se o pedido for apresentado para além do prazo referido, a isenção inicia-se a partir do ano imediato, inclusive, ao da sua apresentação, cessando, todavia, no ano em que findaria caso o pedido tivesse sido apresentado em tempo.
 
+> Revogado pelo/a Artigo 87.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 
 > Alterado pelo/a Artigo 48.º do/a [Lei n.º 30-C/2000 - Diário da República n.º 299/2000, Suplemento n.º 2, Série I-A de 2000-12-29](https://diariodarepublica.pt/dr/detalhe/lei/30-c-2000-212013), em vigor a partir de 2001-01-01

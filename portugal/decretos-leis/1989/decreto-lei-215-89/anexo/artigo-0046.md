@@ -1,6 +1,10 @@
-###### Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e equiparáveis e fundos de poupança-reforma
+###### Artigo 46.º — Fundos de investimento imobiliário, fundos de pensões e fundos de poupança-reforma
 
-Ficam isentos de contribuição autárquica os prédios integrados em fundos de investimento imobiliário e equiparáveis, em fundos de pensões e em fundos de poupança-reforma, que se constituam e operem de acordo com a legislação nacional.
+1 - Ficam isentos de imposto municipal sobre imóveis (IMI) e de imposto municipal sobre as transmissões onerosas de imóveis (IMT) os prédios integrados em fundos de investimento imobiliário, em fundos de pensões e em fundos de poupança-reforma que se constituam e operem de acordo com a legislação nacional.
+
+2 - Os imóveis integrados em fundos de investimento imobiliário mistos ou fechados de subscrição particular por investidores não qualificados ou por instituições financeiras por conta daqueles não beneficiam das isenções referidas no número anterior, sendo as taxas de IMI e de IMT reduzidas para metade.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 

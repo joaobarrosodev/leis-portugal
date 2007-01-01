@@ -20,6 +20,8 @@ b) Em 30%, os rendimentos da categoria H, com os seguintes limites:
 
 6 - Por portaria conjunta dos Ministros das Finanças e do Trabalho e da Solidariedade são estabelecidos os procedimentos tendentes a garantir a eficaz verificação dos pressupostos de que dependem os benefícios aplicáveis a titulares deficientes.
 
+> Revogado pelo/a Artigo 87.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 
 > Alterado pelo/a Artigo 45.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, Suplemento n.º 2, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01

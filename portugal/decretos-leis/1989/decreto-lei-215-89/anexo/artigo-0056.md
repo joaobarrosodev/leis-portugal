@@ -4,9 +4,11 @@
 
 2 - Excluem-se do disposto no número anterior os rendimentos provenientes de obras escritas sem carácter literário, artístico ou científico, obras de arquitectura e obras publicitárias.
 
-3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 27194.
+3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 30000.
 
-4 - Os rendimentos a que se refere o n.º 1 podem ser distribuídos por um período máximo de três anos.
+4 - Quando os rendimentos a que se refere o n.º 1 excedam (euro) 60000, a diferença entre os rendimentos líquidos do benefício e aquele montante é dividida por três, aplicando-se à totalidade dos rendimentos englobáveis a taxa correspondente à soma deste quociente, adicionado da importância referida no número anterior, com os restantes rendimentos produzidos no ano.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 39.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
