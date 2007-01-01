@@ -1,14 +1,6 @@
 ### C. Quadro sobre os aeroportos (pelo menos, dados anuais)
 
-Os dados comunicados neste quadro só dizem respeito a serviços comerciais aéreos, com excepção do
-
-«total dos movimentos de aeronaves comerciais»
-
-que também diz respeito a todas as operações comerciais gerais da aviação e do
-
-«total dos movimentos de aeronaves»
-
-que se refere a todos os movimentos de aeronaves civis (com excepção dos voos estatais).
+Os dados comunicados neste quadro só dizem respeito a serviços comerciais aéreos, com excepção do «total dos movimentos de aeronaves comerciais» que também diz respeito a todas as operações comerciais gerais da aviação e do «total dos movimentos de aeronaves» que se refere a todos os movimentos de aeronaves civis (com excepção dos voos estatais).
 
 | Elementos | Codificação | Nomenclatura | Unidade |
 | --- | --- | --- | --- |
@@ -17,7 +9,7 @@ que se refere a todos os movimentos de aeronaves civis (com excepção dos voos 
 | Ano de referência | 2 dígitos | Tipo «yy» |  |
 | Período de referência | 2 letras | (2) Explícito (ou Statra) |  |
 | Aeroporto declarante | 4 letras | (3) OACI |  |
-| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/fd0625b4-e984-406f-be12-208cc7490d88.0016.03/DOC_1#E0020) | 3 letras | (4) Informações sobre a transportadora aérea |  |
+| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/51ffb849-4855-4baf-8b30-fbe495f3ddca.0017.03/DOC_1#E0010) | 3 letras | (4) Informações sobre a transportadora aérea |  |
 | Total dos passageiros transportados | 12 dígitos |  | Passageiro |
 | Total dos passageiros em trânsito directo. | 12 dígitos |  | Passageiro |
 | Total da carga e do correio carregados/descarregados | 12 dígitos |  | Tonelada |

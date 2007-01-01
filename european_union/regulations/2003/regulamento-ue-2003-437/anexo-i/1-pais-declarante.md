@@ -51,3 +51,7 @@ Polónia EP
 Eslovénia LJ
 
 Eslováquia LZ
+
+Bulgária LB
+
+Roménia LR
