@@ -2,7 +2,7 @@
 
 1. Sem prejuízo das regras em matéria de auxílios estatais estabelecidas no artigo 87.º do Tratado, a autoridade de gestão assegura que sejam mantidos à disposição da Comissão e do Tribunal de Contas todos os documentos comprovativos das despesas e das auditorias relativas ao programa operacional em questão durante:
 
-a) Um período de três anos após o encerramento do programa operacional tal como definido no n.º 3 do artigo 89.º;
+a) Um período de três anos após o encerramento do programa operacional tal como definido no n.º 5 do artigo 89.º;
 
 b) Um período de três anos após o ano do encerramento parcial, no caso dos documentos relativos às despesas e auditorias das operações referidas no n.º 2.
 

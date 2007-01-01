@@ -1,0 +1,9 @@
+### Método de afectação para os Estados-Membros e regiões elegíveis a título do apoio transitório a que se refere o artigo 8.º
+
+6. As dotações a atribuir no âmbito do apoio transitório a que se refere o artigo 8.º resultarão da aplicação dos seguintes parâmetros:
+
+a) Em relação às regiões definidas no n.º 1 do artigo 8.º: em 2007, 80 % do seu nível individual de 2006 de intensidade da ajuda *per capita*; posteriormente, uma redução linear até atingir em 2013 o nível médio nacional de intensidade da ajuda *per capita* para o Objectivo da Competitividade Regional e do Emprego. À dotação assim obtida é adicionado, se for caso disso, o montante resultante da concessão de um prémio de 600 EUR por desempregado, aplicado ao número de desempregados dessa região que exceda o número de desempregados que existiria se fosse aplicada a taxa média de desemprego de todas as regiões da Convergência da UE;
+
+b) Em relação às regiões definidas no n.º 2 do artigo 8.º: em 2007, 75 % do seu nível individual de 2006 de intensidade da ajuda *per capita*; posteriormente, uma redução linear de forma a atingir até 2011 o nível médio nacional de intensidade da ajuda *per capita* para o Objectivo da Competitividade Regional e do Emprego. À dotação assim obtida é adicionado, se for caso disso, o montante resultante da concessão de um prémio de 600 EUR por desempregado, aplicado ao número de desempregados dessa região que exceda o número de desempregados que existiria se fosse aplicável a taxa média de desemprego de todas as regiões da Convergência da UE;
+
+c) Em relação aos Estados-Membros definidos no n.º 3 do artigo 8.º: a dotação será degressiva durante um período de sete anos, sendo o montante, em 2007, de 1 200 milhões de euros, em 2008, de 850 milhões de euros, em 2009, de 500 milhões de euros, em 2010, de 250 milhões de euros, em 2011, de 200 milhões de euros, em 2012, de 150 milhões de euros e, em 2013, de 100 milhões de euros.

@@ -14,4 +14,4 @@ a) A lista dos programas operacionais referida na alínea c) do n.º 4 do artigo
 
 b) A dotação anual indicativa por programa a título de cada fundo, referida na alínea e) do n.º 4 do artigo 27.º;
 
-c) Em relação unicamente ao Objectivo da Convergência, o nível de despesas que garante a observância do princípio de adicionalidade referido no artigo 15.º e as medidas previstas para reforçar a eficiência administrativa referida na subalínea i) da alínea f) do n.º 4 do artigo 25.º.
+c) Em relação unicamente ao Objectivo da Convergência, o nível de despesas que garante a observância do princípio de adicionalidade referido no artigo 15.º e as medidas previstas para reforçar a eficiência administrativa referida no artigo 27.º, n.º 4, alínea f), subalínea i).

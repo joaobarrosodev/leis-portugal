@@ -22,7 +22,7 @@ a) Data em que aceita o relatório final em conformidade com o n.º 4 do artigo 
 
 b) Data em que aceita a declaração de encerramento a que se refere a subalínea iii) da alínea a) do n.º 1.
 
-5. Sem prejuízo do n.º 5, o saldo da autorização orçamental é anulado doze meses após o pagamento. O programa operacional é encerrado na data de um dos seguintes três casos, consoante o que ocorrer em primeiro lugar:
+5. [**►C4**](http://publications.europa.eu/resource/celex/32006R1083R%2804%29) Sem prejuízo do n.º 6, o saldo da autorização orçamental é anulado doze meses após o pagamento.**◄** O programa operacional é encerrado na data de um dos seguintes três casos, consoante o que ocorrer em primeiro lugar:
 
 a) Pagamento do saldo final determinado pela Comissão com base nos documentos referidos no n.º 1;
 
