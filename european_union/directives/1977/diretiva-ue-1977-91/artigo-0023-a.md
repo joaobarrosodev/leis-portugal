@@ -1,0 +1,3 @@
+###### Artigo 23.º-A
+
+Quando membros individuais do órgão de administração ou de direcção da sociedade que seja parte numa operação prevista no n.º 1 do artigo 23.º, ou do órgão de administração ou de direcção de uma empresa-mãe na acepção do artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^8^](http://publications.europa.eu/resource/cellar/338d8fab-36de-487e-8e33-e1416fcc4005.0018.03/DOC_1#E0008)), ou a própria empresa-mãe, ou pessoas agindo em nome próprio, mas por conta dos membros desses órgãos ou dessa empresa, forem contrapartes numa tal operação, os Estados-Membros devem assegurar, através de garantias adequadas, que essa operação não é contrária aos interesses da sociedade.
