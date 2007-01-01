@@ -1,3 +1,0 @@
-### 80. ALEMANHA-HUNGRIA
-
-Nenhuma.

@@ -1,3 +1,0 @@
-### U. ESLOVÉNIA
-
-Pagamento directo.

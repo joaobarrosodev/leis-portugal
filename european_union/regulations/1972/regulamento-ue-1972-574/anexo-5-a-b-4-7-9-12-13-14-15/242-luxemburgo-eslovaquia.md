@@ -1,3 +1,0 @@
-### 242. LUXEMBURGO-ESLOVÁQUIA
-
-Sem objecto.

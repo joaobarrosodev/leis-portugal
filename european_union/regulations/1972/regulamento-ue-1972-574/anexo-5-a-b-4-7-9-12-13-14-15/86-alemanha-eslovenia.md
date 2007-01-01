@@ -1,3 +1,0 @@
-### 86. ALEMANHA-ESLOVÉNIA
-
-Nenhuma.

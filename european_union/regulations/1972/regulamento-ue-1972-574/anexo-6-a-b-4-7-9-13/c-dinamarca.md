@@ -1,3 +1,0 @@
-### C. DINAMARCA
-
-Pagamento directo.

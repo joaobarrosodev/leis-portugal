@@ -1,0 +1,32 @@
+### R. PAÍSES BAIXOS
+
+| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| --- | --- |
+| 1. Doença e maternidade: |  |
+| a) Prestações em espécie: | — para as pessoas que, nos termos do artigo 2.º da Lei Relativa aos Seguros de Cuidados de Saúde, devem subscrever um seguro junto de um organismo segurador de cuidados de saúde: o segurador de cuidados de saúde junto do qual o interessado subscreveu um seguro de cuidados de saúde na acepção da Lei Relativa aos Seguros de Cuidados de Saúde — ou pessoas não incluídas na categoria do travessão anterior que sejam residentes no estrangeiro e que, por força do regulamento ou nos termos do Acordo EEE ou do Acordo com a Suíça em matéria de livre de circulação de pessoas, tenham direito a cuidados de saúde no país de residência nos termos da legislação dos Países Baixos;— 1. ou o registo e cobrança das contribuições obrigatórias: College voor zorgverzekeringen (Conselho dos Seguros de Doença), em Diemen; 2. ou cuidados de saúde: A CZ em Tilburg; |
+| b) Prestações pecuniárias: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amesterdão |
+| c) Subsídios relativos aos cuidados de saúde: | Belastingdienst Toeslagen, Utreque |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| 2. Invalidez |  |
+| a) Quando o interessado tiver igualmente um direito a prestações apenas por força da legislação neerlandesa independentemente da aplicação do Regulamento: |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
+| i) Assalariados: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
+| ii) Trabalhadores não assalariados: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
+| b) Outros casos: |  |
+| Trabalhadores assalariados e não assalariados: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| 3. Velhice, morte (pensões): |  |
+| a) Regime geral: | Sociale Verzekeringsbank (Banco dos Seguros Sociais), Postbus 1100, 1180 BH Amstelveen |
+| b) Regime mineiro: | Algemeen Mijnwerkersfonds (Caixa Geral dos Mineiros), Heerlen |
+| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
+| 4. **Desemprego:** | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| 5. Prestações familiares |  |
+| a) Quando o beneficiário residir nos Países Baixos: | Districtskantoor van de Social Verzekeringsbank (Delegação distrital do Banco dos Seguros Sociais) |
+| b) Quando o beneficiário residir fora dos Países Baixos, mas a sua entidade patronal reside ou estiver estabelecida nos Países Baixos: | Districtskantoor van de Social Verzekeringsbank (Delegação distrital do Banco dos Seguros Sociais) |
+| c) Nos outros casos: | Sociale Verzekeringsbank (Banco dos Seguros Sociais), Postbus 1100, 1180 BH Amstelveen |
+| 6. Doenças profissionais a que se aplica o disposto no n.º 5 do artigo 57.º do Regulamento: |  |
+| Para aplicação do n.º 5 do artigo 57.º do Regulamento: |  |
+| a) Quando a prestação tiver sido concedida a partir de uma data anterior a 1 de Julho de 1967: | Sociale Verzekeringsbank (Banco dos Seguros Sociais), Postbus 1100, 1180 BH Amstelveen |
+| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
+| b) Quando a prestação concedida tiver começado a produzir efeitos numa data posterior a 30 de Junho de 1967: | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |

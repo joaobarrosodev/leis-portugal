@@ -1,3 +1,0 @@
-### 26. REPÚBLICA CHECA-ALEMANHA
-
-Sem objecto.

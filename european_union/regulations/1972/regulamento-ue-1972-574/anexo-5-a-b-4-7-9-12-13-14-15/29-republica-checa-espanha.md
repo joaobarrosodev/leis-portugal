@@ -1,3 +1,0 @@
-### 29. REPÚBLICA CHECA-ESPANHA
-
-Nenhuma.

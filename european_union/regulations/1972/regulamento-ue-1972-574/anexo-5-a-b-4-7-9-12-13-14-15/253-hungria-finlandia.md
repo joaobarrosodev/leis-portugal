@@ -1,3 +1,0 @@
-### 253. HUNGRIA-FINLÂNDIA
-
-Nenhuma.

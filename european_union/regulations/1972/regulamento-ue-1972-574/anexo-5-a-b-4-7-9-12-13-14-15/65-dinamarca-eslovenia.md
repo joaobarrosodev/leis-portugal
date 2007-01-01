@@ -1,3 +1,0 @@
-### 65. DINAMARCA-ESLOVÉNIA
-
-Nenhuma.

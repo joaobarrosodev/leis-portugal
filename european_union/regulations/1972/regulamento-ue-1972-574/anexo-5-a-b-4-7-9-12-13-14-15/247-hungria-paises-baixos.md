@@ -1,3 +1,0 @@
-### 247. HUNGRIA-PAÍSES BAIXOS
-
-Nenhuma.

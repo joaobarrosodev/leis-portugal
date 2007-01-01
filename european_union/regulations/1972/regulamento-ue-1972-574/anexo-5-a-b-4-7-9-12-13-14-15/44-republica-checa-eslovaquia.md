@@ -1,3 +1,0 @@
-### 44. REPÚBLICA CHECA-ESLOVÁQUIA
-
-Nenhuma.

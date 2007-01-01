@@ -1,3 +1,0 @@
-### 39. REPÚBLICA CHECA-PAÍSES BAIXOS
-
-Sem objecto.

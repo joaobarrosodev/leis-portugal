@@ -2,45 +2,49 @@
 
 | A. BÉLGICA: | Nenhum |  |
 | --- | --- | --- |
+| [▼M15](http://publications.europa.eu/resource/celex/32006R1791) |  |  |
+| B. BULGÁRIA: | Булбанк (Bulbank), София |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| B. REPÚBLICA CHECA: | Česká národní banka (Banco Nacional Checo), Praga |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) C. REPÚBLICA CHECA: **◄** | Česká národní banka (Banco Nacional Checo), Praga |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) C. DINAMARCA: **◄** | Danmarks Nationalbank (Banco Nacional da Dinamarca), Copenhaga |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) D. ALEMANHA: **◄** | Deutsche Bundesbank (Banco Federal da Alemanha), Frankfurt am Main |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) D. DINAMARCA: **◄** | Danmarks Nationalbank (Banco Nacional da Dinamarca), Copenhaga |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) E. ALEMANHA: **◄** | Deutsche Bundesbank (Banco Federal da Alemanha), Frankfurt am Main |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| E. ESTÓNIA: | Hansapank (Hansabank), Tallin |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) F. ESTÓNIA: **◄** | Hansapank (Hansabank), Tallin |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| F. GRÉCIA: | Τράπευα της Ελλάδας, Αθήνα(Banco da Grécia), Atenas |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) G. GRÉCIA: **◄** | Τράπευα της Ελλάδας, Αθήνα(Banco da Grécia), Atenas |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
-| G. ESPANHA: | Banco Popular, Madrid |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) H. ESPANHA: **◄** | Banco Popular, Madrid |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) H. FRANÇA: **◄** | Banque de France (Banco de França), Paris |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) I. IRLANDA: **◄** | Central Bank of Ireland (Banco Central da Irlanda), Dublin |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) J. ITÁLIA: **◄** | Banca Nazionale del Lavoro (Banco Nacional do Trabalho), Roma |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) I. FRANÇA: **◄** | Banque de France (Banco de França), Paris |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) J. IRLANDA: **◄** | Central Bank of Ireland (Banco Central da Irlanda), Dublin |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) K. ITÁLIA: **◄** | Banca Nazionale del Lavoro (Banco Nacional do Trabalho), Roma |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| K. CHIPRE: | Kεντρική Τράπεζα της Κύπρου (Banco Central de Chipre) Λευκωσία |  |
-| L. LETÓNIA: | Nenhum |  |
-| M. LITUÂNIA: | Hansa — LTB (Hansa — LTB), Vilnius |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) L. CHIPRE: **◄** | Kεντρική Τράπεζα της Κύπρου (Banco Central de Chipre) Λευκωσία |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) M. LETÓNIA: **◄** | Nenhum |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) N. LITUÂNIA: **◄** | Hansa — LTB (Hansa — LTB), Vilnius |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) N. LUXEMBURGO: **◄** | Caisse d'épargne (Caixa Económica), Luxemburgo |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) O. LUXEMBURGO: **◄** | Caisse d'épargne (Caixa Económica), Luxemburgo |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| O. HUNGRIA: | Nenhum |  |
-| P. MALTA: | Bank Ċentrali ta, Malta (Banco Central de Malta), La Valeta |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) P. HUNGRIA: **◄** | Nenhum |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Q. MALTA: **◄** | Bank Ċentrali ta, Malta (Banco Central de Malta), La Valeta |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) Q. PAÍSES BAIXOS: **◄** | Nenhum |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) R. ÁUSTRIA: **◄** | Österreichische Nationalbank (Banco Nacional da Áustria), Viena |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) R. PAÍSES BAIXOS: **◄** | Nenhum |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) S. ÁUSTRIA: **◄** | Österreichische Nationalbank (Banco Nacional da Áustria), Viena |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| S. POLÓNIA: | Narodowy Bank Polski (Banco Nacional da Polónia), Varsóvia |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) T. POLÓNIA: **◄** | Narodowy Bank Polski (Banco Nacional da Polónia), Varsóvia |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) T. PORTUGAL: **◄** | Banco de Portugal, Lisboa |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) U. PORTUGAL: **◄** | Banco de Portugal, Lisboa |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32006R1791) |  |  |
+| V. ROMÉNIA: | Banca Națională a României (Banco Nacional da Roménia), București |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
-| U. ESLOVÉNIA: | Banka Slovenije (Banco da Eslovénia), Liubliana |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) W. ESLOVÉNIA: **◄** | Banka Slovenije (Banco da Eslovénia), Liubliana |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |  |
-| V. ESLOVÁQUIA: | Národná banka Slovenska (Banco Nacional da Eslováquia) Bratislava. Štátna pokladnica (Tesouro Público), Bratislava |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) X. ESLOVÁQUIA: **◄** | Národná banka Slovenska (Banco Nacional da Eslováquia) Bratislava. Štátna pokladnica (Tesouro Público), Bratislava |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
-| W. FINLÂNDIA | Nenhum |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Y. FINLÂNDIA **◄** | Nenhum |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) X. SUÉCIA: **◄** | Nenhum |  |
-| [**►A1**](http://publications.europa.eu/resource/celex/12003T) Y. REINO UNIDO: **◄** | *Grã-Bretanha:* | Bank of England (Banco de Inglaterra), Londres |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Z. SUÉCIA: **◄** | Nenhum |  |
+| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) AA. REINO UNIDO: **◄** | *Grã-Bretanha:* | Bank of England (Banco de Inglaterra), Londres |
 | *Irlanda do Norte:* | Northern Bank Limited (Banco do Norte Lda), Belfast |  |
 | *Gibraltar:* | Barclays Bank (Banco Barclays), Gibraltar |  |

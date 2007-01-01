@@ -1,3 +1,0 @@
-### 209. CHIPRE-REINO UNIDO
-
-Nenhuma.

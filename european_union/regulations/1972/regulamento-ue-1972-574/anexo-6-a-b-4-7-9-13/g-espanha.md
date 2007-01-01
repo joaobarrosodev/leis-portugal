@@ -1,3 +1,0 @@
-### G. ESPANHA
-
-Pagamento directo.

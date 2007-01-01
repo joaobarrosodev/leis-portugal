@@ -1,3 +1,0 @@
-### 239. LUXEMBURGO-POLÓNIA
-
-Nenhuma.

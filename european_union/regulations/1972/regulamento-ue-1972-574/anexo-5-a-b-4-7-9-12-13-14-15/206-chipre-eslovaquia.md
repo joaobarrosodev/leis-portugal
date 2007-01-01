@@ -1,3 +1,0 @@
-### 206. CHIPRE-ESLOVÁQUIA
-
-Nenhuma.

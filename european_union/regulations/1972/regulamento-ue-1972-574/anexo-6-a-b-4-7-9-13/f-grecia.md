@@ -1,3 +1,0 @@
-### F. GRÉCIA
-
-Pagamento directo.

@@ -1,0 +1,3 @@
+### U. PORTUGAL
+
+Pagamento directo.

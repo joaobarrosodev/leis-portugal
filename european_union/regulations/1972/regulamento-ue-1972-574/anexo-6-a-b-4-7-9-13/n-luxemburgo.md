@@ -1,3 +1,0 @@
-### N. LUXEMBURGO
-
-Pagamento directo.

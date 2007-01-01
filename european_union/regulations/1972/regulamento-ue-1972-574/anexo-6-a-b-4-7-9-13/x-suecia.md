@@ -1,3 +1,0 @@
-### X. SUÉCIA
-
-Pagamento directo.

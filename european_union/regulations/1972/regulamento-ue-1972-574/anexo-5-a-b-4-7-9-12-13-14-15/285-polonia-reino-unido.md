@@ -1,3 +1,0 @@
-### 285. POLÓNIA-REINO UNIDO
-
-Nenhuma.

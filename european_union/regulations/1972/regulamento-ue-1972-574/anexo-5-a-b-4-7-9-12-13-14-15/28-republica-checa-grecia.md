@@ -1,3 +1,0 @@
-### 28. REPÚBLICA CHECA-GRÉCIA
-
-Nenhuma.

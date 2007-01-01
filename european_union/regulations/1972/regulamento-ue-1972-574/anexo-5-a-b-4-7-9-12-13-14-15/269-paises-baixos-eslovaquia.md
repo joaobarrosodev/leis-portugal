@@ -1,3 +1,0 @@
-### 269. PAÍSES BAIXOS-ESLOVÁQUIA
-
-Nenhuma.

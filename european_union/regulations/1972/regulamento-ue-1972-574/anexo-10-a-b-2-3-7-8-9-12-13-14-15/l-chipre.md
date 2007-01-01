@@ -1,0 +1,7 @@
+### L. CHIPRE
+
+1. Para efeitos da aplicação do artigo 14.º-C, n.º 3 do artigo 14.º-D e artigo 17.º do regulamento e n.º 1 do artigo 6.º, artigo 10.º-B, n.º 1 do artigo 11.º, n.º 1 do artigo 11.º-A, artigo 12.º-A, n.^os^ 2 e 3 do artigo 13.º, n.^os^ 1, 2 e 3 do artigo 14.º, n.º 1 do artigo 38.º, n.º 1 do artigo 70.º, n.º 2 do artigo 80.º, artigo 81.º, n.º 2 do artigo 82.º, n.º 2 do artigo 85.º, n.º 2 do artigo 86.º, n.º 2 do artigo 91.º e artigo 109.º do regulamento de execução: — Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων, Λευκωσία (Departamento de Seguro Social, Ministério do Trabalho e do Seguro Social, Nicosia). — Υπηρεσία Χορηγιών και Επιδομάτων, Υπουργείο Οικονομικών, Λευκωσία (Serviço de Subsídios e Prestações, Ministério das Finanças, Nicosia).
+
+2. Para efeitos da aplicação do artigo 8.º, n.º 2 do artigo 102.º e artigo 110.º do regulamento de execução (prestações pecuniárias): — Τμήμα Κοινωνικών Ασφαλίσεων, Υπουργείο Εργασίας και Κοινωνικών Ασφαλίσεων, Λευκωσία (Departamento de Seguro Social, Ministério do Trabalho e do Seguro Social, Nicosia). — Υπηρεσία Χορηγιών και Επιδομάτων, Υπουργείο Οικονομικών, Λευκωσία (Serviço de Subsídios e Prestações, Ministério das Finanças, Nicosia).
+
+3. Para efeitos da aplicação do artigo 8.º, n.º 2 do artigo 102.º, artigo 110.º e n.º 2 do artigo 113.º do regulamento (prestações em espécie) e artigos 36.º e 63.º do regulamento: — Υπουργείο Υγείας, Λευκωσία (Ministério da Saúde, Nicosia).
