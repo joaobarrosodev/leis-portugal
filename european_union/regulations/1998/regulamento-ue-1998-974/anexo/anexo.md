@@ -13,6 +13,9 @@
 | Países Baixos | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | Áustria | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 | Portugal | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
+| [▼M3](http://publications.europa.eu/resource/celex/32006R1647) |  |  |  |
+| Eslovénia | 1 de Janeiro de 2007 | 1 de Janeiro de 2007 | Não |
+| [▼M2](http://publications.europa.eu/resource/celex/32005R2169) |  |  |  |
 | Finlândia | 1 de Janeiro de 1999 | 1 de Janeiro de 2002 | n/a |
 
 ---

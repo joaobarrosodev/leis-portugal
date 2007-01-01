@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-05-11 | Regulamento (CE) nº 974/98 do Conselho de 3 de Maio de 1998 |
 | 2006-01-18 | M1 e mais 1 ato |
+| 2007-01-01 | REGULAMENTO (CE) N. o 1647/2006 |
