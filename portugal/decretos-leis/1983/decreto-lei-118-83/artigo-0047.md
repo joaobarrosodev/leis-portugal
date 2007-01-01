@@ -1,8 +1,10 @@
-###### Artigo 47.º — Constituição
+###### Artigo 47.º — Descontos nas pensões
 
-1 - A direcção da ADSE é constituída por um director-geral, coadjuvado por três subdirectores-gerais.
+1 - As pensões de aposentação e de reforma dos beneficiários titulares, quando o seu montante for igual ou superior ao valor correspondente a uma vez e meia a retribuição mínima mensal garantida, ficam imediatamente sujeitas ao desconto de 1%, sendo objecto de actualização anual até ao montante máximo previsto no artigo anterior.
 
-2 - Nas suas faltas e impedimentos, o director-geral é substituído pelo subdirector-geral que para o efeito for designado.
+2 - Quando da aplicação da percentagem prevista no número anterior resultar pensão de valor inferior a uma vez e meia a retribuição mínima mensal garantida, esta fica isenta de desconto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
 
 > Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 279/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/279-1999-353343), em vigor a partir de 1999-07-27
 

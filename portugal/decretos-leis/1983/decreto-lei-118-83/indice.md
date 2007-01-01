@@ -128,19 +128,15 @@
 
 [Artigo 45.º — (Responsabilidade)](artigo-0045.md)
 
-### Capítulo V — Da administração
+### Capítulo V — Financiamento e responsabilidade pelo pagamento
 
-[Secção I — Direcção e conselho administrativo](seccao-i.md)
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 53-D/2006 - Diário da República n.º 249/2006, 4º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-d-2006-197491), em vigor a partir de 2007-01-01
 
-[Artigo 46.º — Princípio geral](artigo-0046.md)
+[Artigo 46.º — Descontos nas remunerações](artigo-0046.md)
 
-##### Subsecção I — Direcção
+[Artigo 47.º — Descontos nas pensões](artigo-0047.md)
 
-[Artigo 47.º — Constituição](artigo-0047.md)
-
-[Artigo 48.º — (Competências)](artigo-0048.md)
-
-##### Subsecção II — Conselho administrativo
+[Artigo 48.º — Destino das importâncias descontadas](artigo-0048.md)
 
 [Artigo 49.º — Constituição](artigo-0049.md)
 
