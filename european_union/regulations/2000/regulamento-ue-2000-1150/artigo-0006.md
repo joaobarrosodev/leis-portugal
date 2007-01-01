@@ -8,11 +8,11 @@ a) Sem prejuízo do disposto na alínea b) do presente número, os direitos apur
 
 b) Os direitos apurados e não inscritos na contabilidade referida na alínea a) por ainda não terem sido cobrados, nem ter sido fornecida qualquer caução, serão lançados numa contabilidade separada, no prazo previsto na alínea a). Os Estados-Membros podem proceder do mesmo modo aos casos em que os direitos apurados e cobertos por garantias sejam objecto de contestação e possam vir a sofrer variações na sequência de eventuais diferendos;
 
-c) Os recursos IVA e o recurso complementar, tendo em conta o efeito nesses recursos da correcção concedida ao Reino Unido a título dos desequilíbrios orçamentais, serão no entanto lançados na contabilidade referida na alínea a):
+c) Os recursos IVA e o recurso complementar, tendo em conta o efeito nesses recursos da correcção concedida ao Reino Unido a título dos desequilíbrios orçamentais e da redução bruta concedida aos Países Baixos e à Suécia, serão no entanto lançados na contabilidade referida na alínea a):
 
 — no primeiro dia útil de cada mês, à razão do duodécimo referido no n.º 3 do artigo 10.º,
 
-— anualmente, no que se refere aos saldos previstos nos n.^os^ 4 e 7 do artigo 10.º e aos ajustamentos previstos nos n.^os^ 6 e 8 do artigo 10.º, com excepção dos ajustamentos especiais previstos no n.º 6, primeiro travessão, do artigo 10.º que serão lançados na contabilidade no primeiro dia útil do mês seguinte ao acordo entre o Estado-Membro em causa e a Comissão.
+— anualmente, no que se refere aos saldos previstos nos n.^os^ 4 e 6 do artigo 10.º e aos ajustamentos previstos nos n.^os^ 5 e 7 do artigo 10.º, com excepção dos ajustamentos especiais previstos no primeiro travessão do n.º 5 do artigo 10.º, que serão lançados na contabilidade no primeiro dia útil do mês seguinte ao acordo entre o Estado-Membro em causa e a Comissão.
 
 d) Os direitos apurados relativos às quotizações e outros direitos previstos no âmbito da organização comum de mercado no sector do açúcar serão inscritos na contabilidade referida na alínea a). Se, posteriormente, esses direitos não forem cobrados nos prazos fixados, os Estados-Membros podem efectuar rectificações nos lançamentos iniciais e proceder, a título excepcional, à inscrição dos direitos na contabilidade separada.
 
@@ -42,7 +42,7 @@ Para o efeito, os Estados-Membros especificarão na medida do possível:
 
 — a fase do processo, incluindo a fase de cobrança, com menção do apuramento se este já tiver sido efectuado,
 
-— a menção da eventual comunicação do caso ao abrigo do Regulamento (CE) n.º 515/97 ([^12^](http://publications.europa.eu/resource/cellar/32192757-458d-410d-b983-37babcc8393a.0018.03/DOC_1#E0012)),
+— a menção da eventual comunicação do caso ao abrigo do Regulamento (CE) n.º 515/97 ([^14^](http://publications.europa.eu/resource/cellar/38476283-61c2-4870-9160-ff8d3855d12f.0018.03/DOC_1#E0014)),
 
 — eventualmente, os Estados-Membros em causa,
 

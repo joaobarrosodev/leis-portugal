@@ -1,6 +1,6 @@
 ###### Artigo 15.º
 
-Para efeitos da aplicação do artigo 7.º da Decisão 2000/597/CE, Euratom, o saldo de um exercício será constituído pela diferença entre:
+Para efeitos da aplicação do artigo 7.º da [**►M2**](http://publications.europa.eu/resource/celex/309R0105) Decisão 2007/436/CE, Euratom**◄**, o saldo de um exercício será constituído pela diferença entre:
 
 — o total das receitas cobradas nesse exercício,
 

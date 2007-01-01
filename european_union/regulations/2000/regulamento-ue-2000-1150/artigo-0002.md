@@ -1,6 +1,6 @@
 ###### Artigo 2.º
 
-1. Para efeitos da aplicação do presente regulamento, um direito das Comunidades sobre os recursos próprios referidos no n.º 1, alíneas a) e b), do artigo 2.º da [**►M1**](http://publications.europa.eu/resource/celex/304R2028) Decisão 2000/597/CE, Euratom**◄**, considera-se apurado assim que se encontrem preenchidas as condições previstas na regulamentação aduaneira no que se refere ao registo de liquidação do montante do direito e à sua comunicação ao devedor.
+1. Para efeitos da aplicação do presente regulamento, um direito das Comunidades sobre os recursos próprios referidos [**►M2**](http://publications.europa.eu/resource/celex/309R0105) na alínea a) do n.º 1 do artigo 2.º da Decisão 2007/436/CE, Euratom**◄**, considera-se apurado assim que se encontrem preenchidas as condições previstas na regulamentação aduaneira no que se refere ao registo de liquidação do montante do direito e à sua comunicação ao devedor.
 
 2. A data a considerar para o apuramento referido no n.º 1 é a data do registo de liquidação previsto na regulamentação aduaneira.
 

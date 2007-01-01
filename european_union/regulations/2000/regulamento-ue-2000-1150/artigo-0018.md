@@ -1,6 +1,6 @@
 ###### Artigo 18.º
 
-1. Os Estados-Membros procederão às verificações e inquéritos relativos ao apuramento e à colocação à disposição dos recursos próprios referidos no n.º 1, alíneas a) e b), do artigo 2.º da [**►M1**](http://publications.europa.eu/resource/celex/304R2028) Decisão 2000/597/CE, Euratom**◄**. A Comissão exercerá a sua competência nas condições previstas no presente artigo.
+[**►M2**](http://publications.europa.eu/resource/celex/309R0105) 1. Os Estados-Membros procedem às verificações e inquéritos relativos ao apuramento e à colocação à disposição dos recursos próprios referidos na alínea a) do n.º 1 do artigo 2.º da Decisão 2007/436/CE, Euratom.**◄** A Comissão exercerá a sua competência nas condições previstas no presente artigo.
 
 2. No quadro do n.º 1, os Estados-Membros:
 
@@ -24,6 +24,6 @@ a) Os controlos efectuados pelos Estados-Membros de acordo com as suas disposiç
 
 b) As medidas previstas nos artigos 246.º, 247.º, 248.º e 276.º do Tratado CE e nos artigos 160.ºA, 160.ºB, 160.ºC e 180.ºB do Tratado CEEA;
 
-c) Os controlos organizados por força da alínea c) do artigo 279.º do Tratado CE e da alínea c) do artigo 183.º do Tratado CEEA.
+c) Os controlos organizados por força da alínea b) do n.º 1 do artigo 279.º do Tratado CE e da alínea b) do n.º 1 do artigo 183.º do Tratado CEEA.
 
 5. De três em três anos, a Comissão transmitirá um relatório ao Parlamento Europeu e ao Conselho sobre o funcionamento do sistema de controlo.

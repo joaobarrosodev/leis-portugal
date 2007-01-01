@@ -4,6 +4,10 @@
 
 A manutenção desta conta esta isenta de encargos.
 
-1a. Os Estados-Membros ou os organismos por estes designados devem transmitir à Comissão, por qualquer via apropriada, de preferência electrónica, regra geral no próprio dia do lançamento e, o mais tardar, no prazo de três dias úteis, um extracto de conta que evidencie os lançamentos dos recursos próprios.
+1a. Os Estados-Membros ou os organismos por estes designados devem transmitir à Comissão, por via electrónica:
 
-2. Os montantes inscritos serão contabilizados em euros nos termos do Regulamento Financeiro ([^13^](http://publications.europa.eu/resource/cellar/32192757-458d-410d-b983-37babcc8393a.0018.03/DOC_1#E0013)) aplicável ao orçamento geral das Comunidades Europeias e das suas normas de execução.
+a) No dia útil em que os recursos próprios são creditados a favor da Comissão, um extracto de conta ou um aviso de crédito que evidencie o lançamento dos recursos próprios;
+
+b) Sem prejuízo da alínea a), o mais tardar no segundo dia útil subsequente ao crédito da conta, um extracto de conta que evidencie o lançamento dos recursos próprios.
+
+2. Os montantes inscritos serão contabilizados em euros nos termos do Regulamento Financeiro ([^15^](http://publications.europa.eu/resource/cellar/38476283-61c2-4870-9160-ff8d3855d12f.0018.03/DOC_1#E0015)) aplicável ao orçamento geral das Comunidades Europeias e das suas normas de execução.

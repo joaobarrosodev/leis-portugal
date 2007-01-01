@@ -8,4 +8,6 @@
 
 4. A diferença entre os activos globais e as necessidades de tesouraria será repartida pelos Estados-Membros e, na medida do possível, proporcionalmente à previsão das receitas do orçamento provenientes de cada um deles.
 
-5. Os Estados-Membros, ou o organismo que tenham designado nos termos do n.º 1 do artigo 9.º, devem executar as ordens de pagamento da Comissão com a maior brevidade, o mais tardar no prazo de cinco dias úteis a contar da recepção dessas ordens, e enviar à Comissão pela via apropriada, de preferência electrónica, um extracto de conta, o mais tardar três dias úteis após a data de cada operação. Todavia, no que se refere às operações relativas aos movimentos de tesouraria, os Estados-Membros devem executar as ordens nos prazos solicitados pela Comissão.
+5. [**►M2**](http://publications.europa.eu/resource/celex/309R0105) Os Estados-Membros, ou os organismos que tenham designado, devem executar as ordens de pagamento da Comissão de acordo com as suas instruções, o mais tardar no prazo de três dias úteis a contar da recepção dessas ordens.**◄** Todavia, no que se refere às operações relativas aos movimentos de tesouraria, os Estados-Membros devem executar as ordens nos prazos solicitados pela Comissão.
+
+Os Estados-Membros ou os organismos por estes designados devem transmitir à Comissão, por via electrónica, e, o mais tardar, no segundo dia útil subsequente à realização de cada operação, um extracto de conta que evidencie os movimentos correspondentes.
