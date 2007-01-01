@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-10-29 | Decreto-Lei n.º 335/90 |
+| 2007-01-01 | Decreto-Lei n.º 45/93 e mais 2 atos |
