@@ -1,18 +1,18 @@
-**Directiva 98/34/CE do Parlamento Europeu e do Conselho de 22 de Junho de 1998 relativa a um procedimento de informação no domínio das normas e regulamentações técnicas** *Jornal Oficial nº L 204 de 21/07/1998 p. 0037 - 0048*
+de 22 de Junho de 1998
 
-DIRECTIVA 98/34/CE DO PARLAMENTO EUROPEU E DO CONSELHO de 22 de Junho de 1998 relativa a um procedimento de informação no domínio das normas e regulamentações técnicas
+[**►M1**](http://publications.europa.eu/resource/celex/31998L0048) relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação**◄**
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, os seus artigos 100ºA, 213º e 43º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189ºB do Tratado (3),
+Deliberando nos termos do artigo 189ºB do Tratado ([^3^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0003)),
 
-(1) Considerando que a Directiva 83/189/CEE do Conselho, de 28 de Março de 1983, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas (4), foi várias vezes substancialmente alterada; que, por conseguinte, é conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva;
+(1) Considerando que a Directiva 83/189/CEE do Conselho, de 28 de Março de 1983, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^4^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0004)), foi várias vezes substancialmente alterada; que, por conseguinte, é conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva;
 
 (2) Considerando que o mercado interno abrange um espaço sem fronteiras internas no qual se encontra garantida a livre circulação de mercadorias, pessoas, serviços e capitais; que, por conseguinte, a proibição das restrições quantitativas bem como das medidas de efeito equivalente a restrições quantitativas ao comércio de mercadorias é um dos fundamentos da Comunidade;
 
@@ -42,7 +42,7 @@ Deliberando nos termos do artigo 189ºB do Tratado (3),
 
 (15) Considerando que o mercado interno implica, nomeadamente na impossibilidade de aplicação do princípio do reconhecimento mútuo pelos Estados-membros, que a Comissão adopte ou proponha a adopção de actos comunitários vinculativos; que foi estabelecido um statu quo temporário específico para evitar que a adopção de medidas nacionais comprometa a adopção pelo Conselho ou pela Comissão das propostas de actos comunitários vinculativos, no mesmo domínio;
 
-(16) Considerando que o Estado-membro em causa deve, por força das obrigações gerais resultantes do artigo 5º do Tratado, suspender a entrada em vigor da medida prevista durante um prazo suficiente que permita, quer o exame em comum das alterações propostas quer a elaboração da proposta de um acto comunitário vinculativo do Conselho ou a adopção de um acto comunitário vinculativo da Comissão; que os prazos previstos no Acordo dos representantes dos Estados-membros, reunidos no seio do Conselho de 28 de Maio de 1969, relativo ao statu quo e à informação da Comissão (5), alterado pelo acordo de 5 de Março de 1973 (6), se revelaram insuficientes nos casos referidos e que devem, portanto, ser previstos prazos mais longos;
+(16) Considerando que o Estado-membro em causa deve, por força das obrigações gerais resultantes do artigo 5º do Tratado, suspender a entrada em vigor da medida prevista durante um prazo suficiente que permita, quer o exame em comum das alterações propostas quer a elaboração da proposta de um acto comunitário vinculativo do Conselho ou a adopção de um acto comunitário vinculativo da Comissão; que os prazos previstos no Acordo dos representantes dos Estados-membros, reunidos no seio do Conselho de 28 de Maio de 1969, relativo ao statu quo e à informação da Comissão ([^5^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0005)), alterado pelo acordo de 5 de Março de 1973 ([^6^](http://publications.europa.eu/resource/cellar/225f4a1b-17fb-4771-adf1-a21ef34016c7.0018.03/DOC_1#E0006)), se revelaram insuficientes nos casos referidos e que devem, portanto, ser previstos prazos mais longos;
 
 (17) Considerando que o procedimento de statu quo e de informação da Comissão contido no acordo de 28 de Maio de 1969 continua aplicável aos produtos por ele abrangidos que não sejam objecto da presente directiva;
 

@@ -1,4 +1,4 @@
-## ANEXO III — PARTE A Directivas e decisões revogadas (referidas no artigo 13º)
+### (referidas no artigo 13º)
 
 Directiva 83/189/CEE do Conselho e alterações sucessivas
 
