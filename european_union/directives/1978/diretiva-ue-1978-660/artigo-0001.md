@@ -102,7 +102,15 @@ delniška družba, družba z omejeno odgovornostjo, komanditna delniška družba
 
 — na Eslováquia:
 
-akciová spoločnosť, spoločnosť s ručením obmedzeným.
+akciová spoločnosť, spoločnosť s ručením obmedzeným,
+
+— na Bulgária:
+
+акционерно дружество, дружество с ограничена отговорност, командитно дружество с акции;
+
+— na Roménia:
+
+societate pe acțiuni, societate cu răspundere limitată, societate în comandită pe acțiuni.
 
 As medidas de coordenação prescritas pela presente directiva aplicam-se igualmente às disposições legislativas, regulamentares e administrativas dos Estados-membros relativas às seguintes formas de sociedades:
 
@@ -204,7 +212,15 @@ družba z neomejeno odgovornostjo, komanditna družba;
 
 y) Na Eslováquia:
 
-verejná obchodná spoločnosť, komanditná spoločnosť.
+verejná obchodná spoločnosť, komanditná spoločnosť;
+
+z) Na Bulgária:
+
+събирателно дружество, командитно дружество;
+
+aa) Na Roménia:
+
+asocietate în nume colectiv, societate în comandită simplă.
 
 sempre que todos os sócios de responsabilidade ilimitada sejam sociedades sob uma das formas indicadas no primeiro parágrafo ou sociedades não sujeitas à legislação de um Estado-membro, mas cuja forma jurídica seja comparável às referidas na Directiva 68/151/CEE.
 

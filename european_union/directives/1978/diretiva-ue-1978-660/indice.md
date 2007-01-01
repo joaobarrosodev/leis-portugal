@@ -148,6 +148,8 @@
 
 [Artigo 46º](artigo-0046.md)
 
+[Artigo 46.º-A](artigo-0046-a.md)
+
 ## SECÇÃO 10
 
 ### Publicidade
@@ -161,6 +163,14 @@
 [Artigo 50º](artigo-0050.md)
 
 [Artigo 50ºA](artigo-0050-a.md)
+
+## SECÇÃO 10-A
+
+### Obrigações e responsabilidades pela elaboração e publicação das contas anuais e do relatório anual
+
+[Artigo 50.º-B](artigo-0050-b.md)
+
+[Artigo 50.º-C](artigo-0050-c.md)
 
 ## SECÇÃO 11
 
@@ -178,7 +188,7 @@
 
 [Artigo 53º](artigo-0053.md)
 
-[Artigo 53.ºA](artigo-0053-a.md)
+[Artigo 53.º-A](artigo-0053-a.md)
 
 [Artigo 55º](artigo-0055.md)
 
@@ -194,26 +204,34 @@
 
 [Artigo 60º](artigo-0060.md)
 
+[Artigo 60.º-A](artigo-0060-a.md)
+
 [Artigo 61º](artigo-0061.md)
 
-[Artigo 61.ºA](artigo-0061-a.md)
+[Artigo 61.º-A](artigo-0061-a.md)
 
 [Artigo 62º](artigo-0062.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0001)) JO nº C 129 de 11. 12. 1972, p. 38.
+> ([^1^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0001)) JO nº C 129 de 11. 12. 1972, p. 38.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0002)) JO nº C 39 de 7. 6. 1973, p. 31.
+> ([^2^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0002)) JO nº C 39 de 7. 6. 1973, p. 31.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0003)) JO nº L 65 de 14. 3. 1968, p. 8.
+> ([^3^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0003)) JO nº L 65 de 14. 3. 1968, p. 8.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0004)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
+> ([^4^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0004)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0005)) JO nº L 26 de 31. 1. 1977, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0005)) JO nº L 26 de 31. 1. 1977, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0023)) JO L 157 de 9.6.2006, p. 87.
+> ([^6^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0006)) JO L 261 de 13.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 108/2006 (JO L 24 de 27.1.2006, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0006)) JO L 126 de 12.5.1984, p. 20.
+> ([^7^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0007)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/078e0975-85cf-4bf2-9d0b-db25a0dc5aa7.0017.03/DOC_1#src.E0010)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE do Parlamento Europeu e do Conselho (JO L 35 de 11.2.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0008)) JO L 157 de 9.6.2006, p. 87.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0009)) JO L 145 de 30.4.2004, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0010)) JO L 142 de 30.4.2004, p. 12.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#src.E0011)) JO L 126 de 12.5.1984, p. 20.

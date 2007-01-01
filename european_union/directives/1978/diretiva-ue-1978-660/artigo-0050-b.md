@@ -1,0 +1,3 @@
+###### Artigo 50.º-B
+
+Os Estados-Membros devem assegurar que os membros dos órgãos de administração, de direcção e de fiscalização tenham colectivamente a obrigação de assegurar a elaboração e publicação das contas anuais, do relatório anual e, quando elaborada separadamente, da declaração sobre a governação da sociedade exigida pelo artigo 46.º-A de acordo com os requisitos constantes da presente directiva e, se for caso disso, com as normas internacionais de contabilidade adoptadas nos termos do Regulamento (CE) n.º 1606/2002. Estes órgãos agem no âmbito das competências que lhes são conferidas pela lei nacional.

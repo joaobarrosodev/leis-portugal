@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-08-14 | Quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978 |
 | 2006-06-29 | leis-portugal (ato por identificar) |
+| 2007-01-01 | DIRECTIVA 2006/46/CE e mais 1 ato |

@@ -16,6 +16,14 @@
 
 7) O montante global dos comprimissos (SIC! compromissos) financeiros que não figuram no balanço, na medida em que a sua indicação seja útil para apreciação da situação financeira. Os compromissos existentes em matéria de pensões, assim como os compromissos face a empresas ligadas, devem ser evidenciados de forma distinta;
 
+7-A) O carácter e o objectivo comercial das operações da sociedade não incluídas no balanço e o respectivo impacto financeiro sobre a sociedade, desde que os riscos ou os benefícios resultantes de tais operações sejam relevantes e na medida em que a divulgação de tais riscos ou benefícios seja necessária para efeitos de avaliação da situação financeira da sociedade.
+
+7-B) As operações realizadas pela sociedade com partes relacionadas, incluindo os montantes dessas operações, a natureza da relação com a parte relacionada e quaisquer outras informações sobre as transacções que se revelem necessárias para efeitos de avaliação da situação financeira da sociedade, desde que essas operações sejam relevantes e não tenham sido realizadas em condições normais de mercado. As informações sobre as diferentes operações podem ser agregadas em função da sua natureza, excepto quando sejam necessárias informações distintas para compreender os efeitos das operações com partes relacionadas sobre a situação financeira da sociedade.
+
+i) A sociedade e os seus accionistas maioritários;
+
+ii) A sociedade e os membros dos órgãos de administração, de direcção e de fiscalização.
+
 8) A ventilação do montante líquido das vendas e prestações de serviços no sentido do artigo 28º por categorias de actividade, assim como por mercado geográfico, na medida em que, do ponto de vista da organização da venda dos produtos e da prestação de serviços correspondendo às actividades normais da sociedade, estas categorias e mercados difiram entre si de forma considerável;
 
 9) O número de membros do pessoal empregue em média durante o exercício, ventilado por categorias, assim como, se não forem mencionadas separadamente na conta de ganhos e perdas, as despesas com o pessoal referentes ao exercício e ventiladas conforme o artigo 23º, ponto 6;
