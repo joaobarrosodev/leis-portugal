@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-06-23 | Directiva 95/17/CE da Comissão, de 19 de Junho de 1995 |
+| 2007-01-01 | DIRECTIVA 2006/81/CE DA COMISSÃO de 23 de Outubro de 2006 e mais 1 ato |
