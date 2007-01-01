@@ -2,8 +2,12 @@
 
 1 - A citação, a reclamação, o recurso hierárquico, a impugnação e o pedido de revisão oficiosa da liquidação do tributo interrompem a prescrição.
 
-2 - A paragem do processo por período superior a um ano por facto não imputável ao sujeito passivo faz cessar o efeito previsto no número anterior, somando-se, neste caso, o tempo que decorrer após esse período ao que tiver decorrido até à data da autuação.
+2 - (Revogado.)
 
-3 - O prazo de prescrição legal suspende-se por motivo de paragem do processo de execução fiscal em virtude de pagamento de prestações legalmente autorizadas, ou de reclamação, impugnação ou recurso.
+3 - Sem prejuízo do disposto no número seguinte, a interrupção tem lugar uma única vez, com o facto que se verificar em primeiro lugar.
+
+4 - O prazo de prescrição legal suspende-se em virtude de pagamento de prestações legalmente autorizadas, ou enquanto não houver decisão definitiva ou passada em julgado, que puser termo ao processo, nos casos de reclamação, impugnação, recurso ou oposição, quando determinem a suspensão da cobrança da dívida.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo único do/a [Lei n.º 100/99 - Diário da República n.º 172/1999, Série I-A de 1999-07-26](https://diariodarepublica.pt/dr/detalhe/lei/100-1999-353353), em vigor a partir de 1999-07-31

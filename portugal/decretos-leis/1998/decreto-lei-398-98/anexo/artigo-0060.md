@@ -12,7 +12,11 @@ d) Direito de audição antes da decisão de aplicação de métodos indirectos,
 
 e) Direito de audição antes da conclusão do relatório da inspecção tributária.
 
-2 - É dispensada a audição no caso de a liquidação se efectuar com base na declaração do contribuinte ou a decisão do pedido, reclamação, recurso ou petição lhe for favorável.
+2 - É dispensada a audição:
+
+a) No caso de a liquidação se efectuar com base na declaração do contribuinte ou a decisão do pedido, reclamação, recurso ou petição lhe seja favorável;
+
+b) No caso de a liquidação se efectuar oficiosamente, com base em valores objectivos previstos na lei, desde que o contribuinte tenha sido notificado para apresentação da declaração em falta, sem que o tenha feito.
 
 3 - Tendo o contribuinte sido anteriormente ouvido em qualquer das fases do procedimento a que se referem as alíneas b) a e) do n.º 1, é dispensada a sua audição antes da liquidação, salvo em caso de invocação de factos novos sobre os quais ainda se não tenha pronunciado.
 
@@ -23,6 +27,8 @@ e) Direito de audição antes da conclusão do relatório da inspecção tribut�
 6 - O prazo do exercício oralmente ou por escrito do direito de audição, não pode ser inferior a 8 nem superior a 15 dias.
 
 7 - Os elementos novos suscitados na audição dos contribuintes são tidos obrigatoriamente em conta na fundamentação da decisão.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 

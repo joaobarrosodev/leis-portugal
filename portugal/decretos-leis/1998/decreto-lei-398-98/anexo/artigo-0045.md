@@ -10,6 +10,10 @@
 
 5 - Sempre que o direito à liquidação respeite a factos relativamente aos quais foi instaurado inquérito criminal, o prazo a que se refere o n.º 1 é alargado até ao arquivamento ou trânsito em julgado da sentença, acrescido de um ano.
 
+6 - Para efeitos de contagem do prazo referido no n.º 1, as notificações sob registo consideram-se validamente efectuadas no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando esse dia não seja útil.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
+
 > Alterado pelo/a Artigo 57.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
