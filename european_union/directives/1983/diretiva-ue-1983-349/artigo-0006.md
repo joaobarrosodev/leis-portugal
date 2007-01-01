@@ -6,4 +6,4 @@
 
 3. Aplica-se o artigo 12º da Directiva 78/660/CEE aos critérios acima referidos.
 
-4. O presente artigo não é aplicável quando uma das empresas compreendidas na consolidação for uma sociedade cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro na acepção do n.º 13 do artigo 1.º da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^5^](http://publications.europa.eu/resource/cellar/cf67742c-56b4-49b4-bae3-82985af49844.0017.03/DOC_1#E0005)).
+4. O presente artigo não é aplicável quando uma das empresas compreendidas na consolidação for uma sociedade cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro na acepção do n.º 13 do artigo 1.º da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^5^](http://publications.europa.eu/resource/cellar/f1cae352-5bdc-43eb-bf91-1231ba488500.0018.03/DOC_1#E0005)).
