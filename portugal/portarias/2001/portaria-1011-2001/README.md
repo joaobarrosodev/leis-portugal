@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-08-21 | Portaria n.º 1011/2001 |
 | 2004-03-14 | Portaria n.º 256/2004 |
+| 2007-01-01 | Lei n.º 53-A/2006 |

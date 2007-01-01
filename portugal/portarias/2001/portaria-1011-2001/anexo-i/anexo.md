@@ -192,7 +192,9 @@ Tabela de actividades do artigo 151.º do CIRS
 
 1334 Tradutores;
 
-1335 Farmacêuticos.
+1335 Farmacêuticos:
+
+1336 Designers.
 
 14 - Veterinários:
 
@@ -201,5 +203,7 @@ Tabela de actividades do artigo 151.º do CIRS
 15 - Outras actividades exclusivamente de prestação de serviços:
 
 1519 Outros prestadores de serviços.
+
+> Alterado pelo/a Artigo 48.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a [Portaria n.º 256/2004 - Diário da República n.º 58/2004, Série I-B de 2004-03-09](https://diariodarepublica.pt/dr/detalhe/portaria/256-2004-554401), em vigor a partir de 2004-03-14
