@@ -1,12 +1,16 @@
-**98/179/CE: Decisão da Comissão de 23 de Fevereiro de 1998 que estabelece regras para a colheita das amostras oficiais a utilizar na pesquisa de determinadas substâncias e seus resíduos nos animais vivos e respectivos produtos (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 065 de 05/03/1998 p. 0031 - 0034*
+de 23 de Fevereiro de 1998
 
-DECISÃO DA COMISSÃO de 23 de Fevereiro de 1998 que estabelece regras para a colheita das amostras oficiais a utilizar na pesquisa de determinadas substâncias e seus resíduos nos animais vivos e respectivos produtos (Texto relevante para efeitos do EEE) (98/179/CE)
+que estabelece regras para a colheita das amostras oficiais a utilizar na pesquisa de determinadas substâncias e seus resíduos nos animais vivos e respectivos produtos
+
+(Texto relevante para efeitos do EEE)
+
+(98/179/CE)
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE (1), e, nomeadamente, o nº 1, segundo parágrafo, do seu artigo 15º,
+Tendo em conta a Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE ([^1^](http://publications.europa.eu/resource/cellar/976b0e99-f79e-4c32-b7e8-a5e36c957b9c.0017.03/DOC_1#E0001)), e, nomeadamente, o n.º 1, segundo parágrafo, do seu artigo 15.º,
 
 Considerando que os procedimentos definidos pelas autoridades competentes dos Estados-membros responsáveis pela colheita das amostras e pelo tratamento das mesmas até à sua chegada ao laboratório responsável pelas análises têm uma influência directa e imediata nas substâncias ilegais eventualmente presentes nas amostras e na possibilidade de detecção dos resíduos de determinadas substâncias; que esses procedimentos constituem, portanto, um elementos importante do plano de vigilância dos resíduos;
 
