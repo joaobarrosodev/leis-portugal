@@ -1,32 +1,26 @@
-**Directiva 2001/77/CE do Parlamento Europeu e do Conselho, de 27 de Setembro de 2001, relativa à promoção da electricidade produzida a partir de fontes de energia renováveis no mercado interno da electricidade** *Jornal Oficial nº L 283 de 27/10/2001 p. 0033 - 0040*
-
-Directiva 2001/77/CE do Parlamento Europeu e do Conselho
-
 de 27 de Setembro de 2001
 
 relativa à promoção da electricidade produzida a partir de fontes de energia renováveis no mercado interno da electricidade
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 1 do seu artigo 175.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 1 do seu artigo 175.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado(4),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0004)),
 
 (1) O potencial de exploração de fontes de energia renováveis está presentemente subaproveitado na Comunidade. A Comunidade reconhece a necessidade de promover, como medida prioritária, as fontes de energia renováveis, dado que a sua exploração contribui para a protecção do ambiente e o desenvolvimento sustentável. Além disso, essa exploração poderá também criar postos de trabalho a nível local, ter um impacto positivo na coesão social, contribuir para a segurança do abastecimento e tornar possível acelerar a consecução dos objectivos estabelecidos em Quioto. É necessário assegurar que este potencial seja mais bem explorado no quadro do mercado interno da electricidade.
 
-(2) A promoção da electricidade produzida a partir de fontes de energia renováveis é uma alta prioridade comunitária, tal como foi destacado no livro branco sobre fontes de energia renováveis ("livro branco"), por razões de segurança e diversificação do abastecimento de energia, de protecção ambiental, bem como de coesão social e económica. O Conselho, na resolução, de 8 de Junho de 1998, sobre fontes de energia renováveis(5), e o Parlamento Europeu, na resolução sobre o livro branco(6), aprovaram o referido propósito.
+(2) A promoção da electricidade produzida a partir de fontes de energia renováveis é uma alta prioridade comunitária, tal como foi destacado no livro branco sobre fontes de energia renováveis («livro branco»), por razões de segurança e diversificação do abastecimento de energia, de protecção ambiental, bem como de coesão social e económica. O Conselho, na resolução, de 8 de Junho de 1998, sobre fontes de energia renováveis ([^5^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0005)), e o Parlamento Europeu, na resolução sobre o livro branco ([^6^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0006)), aprovaram o referido propósito.
 
 (3) O aumento da utilização de electricidade produzida a partir de fontes de energia renováveis constitui uma parte substancial do pacote de medidas necessário ao cumprimento do Protocolo de Quioto à Convenção-Quadro das Nações Unidas relativa às alterações climáticas e de qualquer pacote de medidas destinadas ao cumprimento de compromissos ulteriores.
 
-(4) O Conselho, nas conclusões de 11 de Maio de 1999, e o Parlamento Europeu, na resolução, de 17 de Junho de 1998, relativa à electricidade produzida a partir de fontes de energia renováveis(7), convidaram a Comissão a apresentar uma proposta concreta para um quadro comunitário sobre o acesso ao mercado interno da electricidade produzida a partir de fontes de energia renováveis. O Parlamento Europeu sublinhou ainda, na resolução, de 30 de Março de 2000, sobre a electricidade produzida a partir de fontes de energia renováveis e o mercado interno da electricidade(8), que é essencial fixar metas vinculativas e ambiciosas para as fontes renováveis a nível nacional, para se obterem resultados e alcançarem as metas fixadas pela Comunidade.
+(4) O Conselho, nas conclusões de 11 de Maio de 1999, e o Parlamento Europeu, na resolução, de 17 de Junho de 1998, relativa à electricidade produzida a partir de fontes de energia renováveis ([^7^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0007)), convidaram a Comissão a apresentar uma proposta concreta para um quadro comunitário sobre o acesso ao mercado interno da electricidade produzida a partir de fontes de energia renováveis. O Parlamento Europeu sublinhou ainda, na resolução, de 30 de Março de 2000, sobre a electricidade produzida a partir de fontes de energia renováveis e o mercado interno da electricidade ([^8^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0008)), que é essencial fixar metas vinculativas e ambiciosas para as fontes renováveis a nível nacional, para se obterem resultados e alcançarem as metas fixadas pela Comunidade.
 
 (5) Para assegurar a médio prazo uma maior penetração no mercado por parte da electricidade produzida a partir de fontes de energia renováveis, é necessário exigir a todos os Estados-Membros que estabeleçam metas indicativas nacionais para o consumo de electricidade produzida a partir de fontes de energia renováveis.
 
@@ -34,7 +28,7 @@ Considerando o seguinte:
 
 (7) A Comissão deverá avaliar em que medida os Estados-Membros realizaram progressos no sentido de alcançarem as suas metas indicativas nacionais e em que medida essas metas são compatíveis com a meta indicativa global de 12 % do consumo interno bruto de energia em 2010, considerando que a meta indicativa do livro branco de 12 % para o conjunto da Comunidade em 2010 fornece orientações úteis para esforços reforçados, tanto a nível comunitário como nos Estados-Membros, tendo em mente a necessidade de reflectir as diferentes circunstâncias nacionais. Caso se revele necessário para que as metas sejam alcançadas, a Comissão deverá apresentar ao Parlamento Europeu e ao Conselho propostas que poderão incluir metas obrigatórias.
 
-(8) Sempre que utilizem resíduos como fontes de energia, os Estados-Membros deverão observar a legislação comunitária em vigor em matéria de gestão de resíduos. A aplicação da presente directiva não prejudica as definições constantes dos anexos IIA e IIB do anexo da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos(9). O apoio às fontes de energia renováveis deve ser coerente com outros objectivos comunitários, nomeadamente o respeito da hierarquia de tratamento dos resíduos. Por conseguinte, a incineração de resíduos urbanos não separados não deve ser promovida no âmbito de um futuro sistema de apoio às fontes de energia renováveis, se essa promoção puser em causa a referida hierarquia.
+(8) Sempre que utilizem resíduos como fontes de energia, os Estados-Membros deverão observar a legislação comunitária em vigor em matéria de gestão de resíduos. A aplicação da presente directiva não prejudica as definições constantes dos anexos IIA e IIB do anexo da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^9^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0009)). O apoio às fontes de energia renováveis deve ser coerente com outros objectivos comunitários, nomeadamente o respeito da hierarquia de tratamento dos resíduos. Por conseguinte, a incineração de resíduos urbanos não separados não deve ser promovida no âmbito de um futuro sistema de apoio às fontes de energia renováveis, se essa promoção puser em causa a referida hierarquia.
 
 (9) A definição de biomassa utilizada na presente directiva não prejudica a utilização de uma definição diferente nas legislações nacionais para objectivos que não sejam os da presente directiva.
 
@@ -42,7 +36,7 @@ Considerando o seguinte:
 
 (11) Importa estabelecer uma distinção clara entre as garantias de origem e os certificados verdes permutáveis.
 
-(12) A necessidade do apoio público às fontes de energia renováveis é reconhecida nas orientações comunitárias em matéria de auxílios estatais à protecção do ambiente(10), que, entre outras opções, têm em conta a necessidade de internalizar os custos externos da produção de electricidade. Todavia, as regras do Tratado, nomeadamente os artigos 87.o e 88.o, continuam a aplicar-se no que respeita ao referido apoio público.
+(12) A necessidade do apoio público às fontes de energia renováveis é reconhecida nas orientações comunitárias em matéria de auxílios estatais à protecção do ambiente ([^10^](http://publications.europa.eu/resource/cellar/f4babcd4-724d-453c-9d7c-60108fbf7979.0018.03/DOC_1#E0010)), que, entre outras opções, têm em conta a necessidade de internalizar os custos externos da produção de electricidade. Todavia, as regras do Tratado, nomeadamente os artigos 87.º e 88.º, continuam a aplicar-se no que respeita ao referido apoio público.
 
 (13) É necessário criar um quadro legislativo para o mercado de fontes de energia renováveis.
 
@@ -64,6 +58,6 @@ Considerando o seguinte:
 
 (22) Os custos de ligação dos novos produtores de electricidade a partir de fontes de energia renováveis devem ser objectivos, transparentes e não discriminatórios, e importa tomar devidamente em consideração os benefícios que os produtores integrados trazem à rede.
 
-(23) Atendendo a que os objectivos gerais da acção encarada não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão ou aos efeitos da acção, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. As suas regras de execução devem, contudo, ser deixadas ao critério dos Estados-Membros, permitindo a cada um deles optar pelo regime que melhor se adequar à sua situação específica. Em conformidade com o princípio da proporcionalidade conforme previsto no mesmo artigo, a presente directiva não excede o necessário para atingir aqueles objectivos,
+(23) Atendendo a que os objectivos gerais da acção encarada não podem ser suficientemente realizados pelos Estados-Membros e podem, pois, devido à dimensão ou aos efeitos da acção, ser melhor alcançados ao nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. As suas regras de execução devem, contudo, ser deixadas ao critério dos Estados-Membros, permitindo a cada um deles optar pelo regime que melhor se adequar à sua situação específica. Em conformidade com o princípio da proporcionalidade conforme previsto no mesmo artigo, a presente directiva não excede o necessário para atingir aqueles objectivos,
 
 ADOPTARAM A PRESENTE DIRECTIVA:
