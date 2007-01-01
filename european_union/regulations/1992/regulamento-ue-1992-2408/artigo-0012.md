@@ -1,4 +1,4 @@
-###### Artigo 12o
+###### Artigo 12.º
 
 1. A fim de desempenhar as atribuições que lhe incumbem por força do presente regulamento, a Comissão pode recolher todas as informações necessárias dos Estados-membros interessados, que, por seu turno, assegurarão igualmente que as transportadoras aéreas por si licenciadas forneçam informações.
 

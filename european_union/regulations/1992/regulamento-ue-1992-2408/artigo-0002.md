@@ -1,10 +1,10 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 Para efeitos do presente regulamento, entende-se por:
 
 a) «Transportadora aérea»: uma empresa de transporte aéreo titular de uma licença de exploração válida;
 
-b) «Transportadora aérea comunitária»: uma transportadora aérea titular de uma licença de exploração válida emitida por um Estado-membro em conformidade com o disposto no Regulamento (CEE) no 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas(7);
+b) «Transportadora aérea comunitária»: uma transportadora aérea titular de uma licença de exploração válida emitida por um Estado-membro em conformidade com o disposto no Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^7^](http://publications.europa.eu/resource/cellar/3277fd2d-7b1e-498c-b209-ec91de5051db.0017.03/DOC_1#E0007));
 
 c) «Serviço aéreo»: um voo ou uma série de voos transportando passageiros, carga e/ou correio, a título oneroso;
 
@@ -26,7 +26,7 @@ g) «Vendas unicamente de lugares»: venda de lugares sem qualquer outro serviç
 
 h) «Estado(s)-membro(s) interessado(s)»: o(s) Estado(s)-membro(s) entre o(s) qual(ais) ou dentro do(s) qual(ais) é efectuado um serviço aéreo;
 
-i) «Estado(s)-membro(s) implicado(s)»: o(s) Estado(s)-membro(s) interessado(s) e o(s) Estado(s)-membro(s) onde a(s) transportadora(s) que explora(m) o serviço aéreo está(ao) licenciada(s);
+i) «Estado(s)-membro(s) implicado(s)»: o(s) Estado(s)-membro(s) interessado(s) e o(s) Estado(s)-membro(s) onde a(s) transportadora(s) que explora(m) o serviço aéreo está(ão) licenciada(s);
 
 j) «Estado de registo»: o Estado-membro onde é emitida a licença referida na alínea b);
 

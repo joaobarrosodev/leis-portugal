@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 1. O presente regulamento diz respeito ao acesso dos serviços aéreos regulares e não regulares às rotas dentro da Comunidade.
 

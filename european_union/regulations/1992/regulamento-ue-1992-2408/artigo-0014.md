@@ -1,4 +1,4 @@
-###### Artigo 14o
+###### Artigo 14.º
 
 1. Os Estados-membros e a Comissão cooperarão na execução do presente regulamento.
 
