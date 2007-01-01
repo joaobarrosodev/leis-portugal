@@ -7,7 +7,7 @@
 | Movimentos de suínos do foco para explorações de contacto após a data provável de introdução do vírus na exploração infectada | Sim | Não |
 | Localização das explorações de contacto numa zona com elevada densidade de suínos | Sim | Não |
 | Probabilidade de disseminação do vírus a partir do foco antes da aplicação de medidas de erradicação | Muito elevada/desconhecida | Limitada |
-| Localização de explorações de contacto num raio de 500 metros [(^1^)](http://publications.europa.eu/resource/cellar/12f834ef-1aad-41ec-888b-488dc6aff909.0016.03/DOC_1#E0018) em torno do foco | Sim | Não |
+| Localização de explorações de contacto num raio de 500 metros [(^1^)](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#E0018) em torno do foco | Sim | Não |
 | Explorações de contacto na proximidade de vários focos | Sim | Não |
 | Número de suínos no foco e/ou nas explorações de contacto | Elevado | Reduzido |
 | (^1^)Nas zonas com elevada densidade de suínos, deve ser considerada uma distância maior. |  |  |

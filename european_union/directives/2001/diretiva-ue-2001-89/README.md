@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-12 | leis-portugal (ato por identificar) |
+| 2007-01-01 | DECISÃO DA COMISSÃO 2006/911/CE de 5 de Dezembro de 2006 |
