@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-03-07 | Regulamento (CEE) nº 565/80 do Conselho, de 4 de Março de 1980 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
