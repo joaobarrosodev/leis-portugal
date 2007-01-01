@@ -58,7 +58,11 @@ iii) que esteja sujeita a um dos impostos a seguir enumerados, sem beneficiar de
 
 — Davek od dobička pravnih oseb na Eslovénia,
 
-— Daň z príjmov právnických osôb na Eslováquia;
+— Daň z príjmov právnických osôb na Eslováquia,
+
+— корпоративен данък na Bulgária,
+
+— impozit pe profit, impozitul pe veniturile obținute din România de nerezidenți na Roménia;
 
 b) Uma sociedade constitui uma «sociedade associada» de outra sociedade caso se verifique, no mínimo, uma das seguintes condições:
 

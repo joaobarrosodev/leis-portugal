@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 94.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/337c2d83-3d5c-465e-88c7-2f3538accfbd.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9f4174f3-db96-4507-9468-351b33dd00e9.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/337c2d83-3d5c-465e-88c7-2f3538accfbd.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/9f4174f3-db96-4507-9468-351b33dd00e9.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^3^](http://publications.europa.eu/resource/cellar/337c2d83-3d5c-465e-88c7-2f3538accfbd.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^3^](http://publications.europa.eu/resource/cellar/9f4174f3-db96-4507-9468-351b33dd00e9.0018.03/DOC_1#E0003)),
 
 (1) Num mercado único com as características de um mercado interno, as transacções entre sociedades de Estados-Membros diferentes não deveriam estar sujeitas a condições fiscais menos favoráveis que as condições que se aplicam às mesmas transacções quando efectuadas entre sociedades do mesmo Estado-Membro.
 

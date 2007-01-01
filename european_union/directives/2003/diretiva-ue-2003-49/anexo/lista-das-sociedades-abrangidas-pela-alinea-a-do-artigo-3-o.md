@@ -2,6 +2,10 @@
 
 a) Sociedades de direito belga conhecidas por «naamloze vennootschap»/«société anonyme», «commanditaire vennootschap op aandelen»/«société en commandite par actions», «besloten vennootschap met beperkte aansprakelijkheid»/«société privée à responsabilité limitée», bem como os organismos de direito público que operam em regime de direito privado;
 
+aa) As sociedades de direito búlgaro conhecidas por «събирателното дружество», «командитното дружество», «дружеството с ограничена отговорност», «акционерното дружество», «командитното дружество с акции», «кооперации», «кооперативни съюзи», «държавни предприятия» constituídas no âmbito do direito búlgaro e que exerçam actividades comerciais;
+
+ab) As sociedades de direito romeno conhecidas por «societăți pe acțiuni», «societăți în comandită pe acțiuni», «societăți cu răspundere limitată»;
+
 b) Sociedades de direito dinamarquês conhecidas por «aktieselskab» e «anpartsselskab»;
 
 c) Sociedades de direito alemão conhecidas por «Aktiengesellschaft», «Kommanditgesellschaft auf Aktien», «Gesellschaft mit beschränkter Haftung» e «bergrechtliche Gewerkschaft»;
