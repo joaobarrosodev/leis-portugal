@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-01-01 | REGULAMENTO (CE) N.O 1451/2001 e mais 2 atos |
 | 2004-08-26 | REGULAMENTO (CE) N. o 1421/2004 |
 | 2005-04-02 | REGULAMENTO (CE) N. o 485/2005 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
