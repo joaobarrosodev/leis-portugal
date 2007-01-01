@@ -206,7 +206,7 @@
 
 [Artigo 69.º — Regras fundamentais](anexo/artigo-0069.md)
 
-[Artigo 70.º — Fundamentos e prazo da reclamação graciosa](anexo/artigo-0070.md)
+[Artigo 70.º — Apresentação, fundamentos e prazo da reclamação graciosa](anexo/artigo-0070.md)
 
 [Artigo 71.º — Cumulação de pedidos](anexo/artigo-0071.md)
 
@@ -646,7 +646,7 @@
 
 [Artigo 234.º — Penhora de direitos](anexo/artigo-0234.md)
 
-[Artigo 235.º — Levantamento da penhora](anexo/artigo-0235.md)
+[Artigo 235 — Levantamento da penhora](anexo/artigo-0235.md)
 
 [Artigo 236.º — Inexistência de bens penhoráveis](anexo/artigo-0236.md)
 
@@ -684,7 +684,7 @@
 
 [Artigo 250.º — Valor base dos bens para a venda](anexo/artigo-0250.md)
 
-[Artigo 251.º — Local de entrega das propostas e de realização da venda - Equiparação da concessão mineira a imóvel](anexo/artigo-0251.md)
+[Artigo 251.º — Local de entrega das propostas e de realização da venda Equiparação da concessão mineira a imóvel](anexo/artigo-0251.md)
 
 [Artigo 252.º — Outras modalidades de venda](anexo/artigo-0252.md)
 
