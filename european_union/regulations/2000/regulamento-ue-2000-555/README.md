@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-03-16 | Regulamento (CE) n.o 555/2000 do Conselho, de 13 de Março de 2000 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
