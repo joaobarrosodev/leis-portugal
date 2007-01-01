@@ -14,4 +14,4 @@ e) «Pagamentos num dado ano civil» ou «pagamentos no período de referência�
 
 f) «Produtos agrícolas», os produtos enumerados no Anexo I do Tratado, incluindo o algodão, mas excluindo os produtos da pesca;
 
-g) «Novos Estados-Membros»: a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia.
+g) «novos Estados-Membros» a Bulgária, a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia.

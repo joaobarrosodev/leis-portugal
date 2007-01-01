@@ -6,7 +6,7 @@ Se o Estado-Membro em questão decidir aplicar o regime de pagamento único ante
 
 No que respeita o lúpulo, o período transitório referido no primeiro parágrafo expira em 31 de Dezembro de 2005. O período transitório referido no primeiro parágrafo não é aplicável relativamente ao algodão, ao azeite e azeitonas de mesa e ao tabaco.
 
-2. Sem prejuízo do n.º 2 do artigo 70.º do presente regulamento, durante o período transitório, o Estado-Membro em questão deve efectuar cada um dos pagamentos directos referidos no anexo VI nas condições estabelecidas, respectivamente, nos capítulos 3, 6 e 7 a 13 do título IV do presente regulamento e no artigo 6.º do Regulamento (CEE) n.º 2019/93, dentro dos limites máximos orçamentais correspondentes à componente desses pagamentos directos no limite máximo nacional referido no artigo 41.º do presente regulamento, a fixar nos termos do n.º 2 do artigo 144.º do presente regulamento.
+2. Sem prejuízo do n.º 2 do artigo 70.º, durante o período transitório o Estado-Membro em questão deve efectuar cada um dos pagamentos directos referidos no anexo VI nas condições dos capítulos 3, 6 e 7 a 13 do título IV, dentro dos limites máximos orçamentais correspondentes às componentes desses pagamentos directos no limite máximo nacional referido no artigo 41.º, a fixar nos termos do n.º 2 do artigo 144.º.
 
 No caso do pagamento para as forragens secas, os Estados-Membros devem conceder uma ajuda em condições a definir nos termos do n.º 2 do artigo 144.º, dentro dos limites orçamentais acima referidos.
 

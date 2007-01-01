@@ -4,7 +4,7 @@
 
 — todas as parcelas agrícolas da exploração,
 
-— o número de oliveiras e a sua posição na parcela,
+— em caso de pedido de uma ajuda para os olivais prevista no capítulo 10-B do título IV, ou quando o Estado-Membro aplique a opção a que se refere o n.º 3 do artigo 2.º, o número de oliveiras e a sua posição na parcela,
 
 — o número de direitos aos pagamentos, e o respectivo montante,
 

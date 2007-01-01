@@ -24,28 +24,30 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 
 | Bélgica | 394 253 |
 | --- | --- |
-| República Checa [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 90 300 |
+| Bulgária | 16 019 |
+| República Checa | 90 300 |
 | Dinamarca | 112 932 |
 | Alemanha | 639 535 |
-| Estónia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 13 416 |
+| Estónia | 13 416 |
 | Grécia | 138 005 |
-| Espanha [(^2^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0047) | 1 441 539 |
-| França [(^3^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0048) | 3 779 866 |
+| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0049) | 1 441 539 |
+| França [(^2^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0050) | 3 779 866 |
 | Irlanda | 1 102 620 |
 | Itália | 621 611 |
-| Chipre [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 500 |
-| Letónia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 19 368 |
-| Lituânia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 47 232 |
+| Chipre | 500 |
+| Letónia | 19 368 |
+| Lituânia | 47 232 |
 | Luxemburgo | 18 537 |
-| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 117 000 |
-| Malta [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 454 |
+| Hungria | 117 000 |
+| Malta | 454 |
 | Países Baixos | 63 236 |
 | Áustria | 375 000 |
-| Polónia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 325 581 |
-| Portugal [(^4^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0049) [(^5^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0050) | 416 539 |
-| Eslovénia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 86 384 |
-| Eslováquia [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0046) | 28 080 |
+| Polónia | 325 581 |
+| Portugal [(^3^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0051) | 416 539 |
+| Roménia | 150 000 |
+| Eslovénia | 86 384 |
+| Eslováquia | 28 080 |
 | Finlândia | 55 000 |
 | Suécia | 155 000 |
 | Reino Unido | 1 699 511 |
-| (^1^)Aplicável a partir da data da adesão. (^2^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1454/2001. (^3^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1452/2001. (^4^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1453/2001. (^5^)A aumentar no valor dos prémios resultantes da aplicação desse regulamento em 2003 e 2004, quando o Regulamento (CE) n.º 1017/94 deixar de vigorar. |  |
+| (^1^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1454/2001. (^2^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1452/2001. (^3^)Sem prejuízo das regras específicas previstas no Regulamento (CE) n.º 1453/2001. |  |

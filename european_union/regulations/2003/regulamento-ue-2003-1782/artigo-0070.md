@@ -8,8 +8,8 @@ a) Um ou vários dos pagamentos directos concedidos no período de referência n
 
 — artigo 3.º do Regulamento (CEE) n.º 2358/71.
 
-b) Todos os outros pagamentos directos enumerados no anexo VI, concedidos, no período de referência, a agricultores dos departamentos franceses ultramarinos, dos Açores, da Madeira, das ilhas Canárias e das ilhas do mar Egeu, assim como os pagamentos directos concedidos no período de referência nos termos do artigo 6.º do Regulamento (CEE) n.º 2019/93.
+b) Todos os outros pagamentos directos enumerados no anexo VI, concedidos, no período de referência, a agricultores dos departamentos franceses ultramarinos, dos Açores, da Madeira, das ilhas Canárias e das ilhas do mar Egeu.
 
-2. Sem prejuízo do n.º 2 do artigo 6.º do Regulamento (CEE) n.º 2019/93, os Estados-Membros concederão os pagamentos directos referidos no n.º 1 do presente artigo, dentro dos limites máximos fixados nos termos do n.º 2 do artigo 64.º do presente regulamento, nas condições estabelecidas, respectivamente, nos capítulos 3, 6 e 7 a 13 do título IV do presente regulamento e no artigo 6.º do Regulamento (CEE) n.º 2019/93.
+2. Os Estados-Membros concedem os pagamentos directos referidos no n.º 1 do presente artigo, dentro dos limites máximos fixados nos termos do n.º 2 do artigo 64.º, nas condições dos capítulos 3, 6 e 7 a 13 do título IV.
 
 O montante total dos limites máximos fixados é deduzido dos limites máximos nacionais referidos no artigo 41.º nos termos do n.º 2 do artigo 144.º

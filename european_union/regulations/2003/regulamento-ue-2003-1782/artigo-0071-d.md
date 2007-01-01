@@ -10,7 +10,7 @@
 
 5. Os novos Estados-Membros devem proceder a reduções lineares dos direitos se a sua reserva nacional não for suficiente para cobrir os casos referidos nos n.^os^ 2 e 3.
 
-6. Excepto em caso de transferência por herança ou herança antecipada e de aplicação do n.º 3, e em derrogação do artigo 46.º, os direitos estabelecidos por utilização da reserva nacional não podem ser transferidos durante um período de cinco anos a contar da sua atribuição.
+6. Excepto em caso de transferência por herança ou herança antecipada, de fusão ou cisão e de aplicação do n.º 3, e em derrogação do artigo 46.º, os direitos estabelecidos por utilização da reserva nacional não podem ser transferidos durante um período de cinco anos a contar da sua atribuição. Em caso de fusão ou cisão, o(s) agricultor(es) que gere(m) a ou as novas explorações conserva(m) os direitos inicialmente atribuídos a partir da reserva nacional na parte restante do período de cinco anos.
 
 Em derrogação do n.º 1 do artigo 45.º, qualquer direito que não tenha sido utilizado durante cada ano do período de cinco anos reverte imediatamente para a reserva nacional.
 

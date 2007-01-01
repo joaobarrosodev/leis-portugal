@@ -8,11 +8,11 @@ Contudo, no caso previsto no n.º 2 do artigo 37.º, o número total de direitos
 
 2. O número de hectares referido no n.º 1 inclui, além disso:
 
-a) Em relação às ajudas à fécula de batata, às forragens secas, às sementes, aos olivais e ao tabaco enumeradas no Anexo VII, o número de hectares cuja produção tenha beneficiado de ajudas do montante do apoio no período de referência, calculado nos termos dos pontos B, D, F, H, I e K do Anexo VII e, no caso da beterraba açucareira, cana-de-açúcar ou chicória, o número de hectares calculado nos termos do n.º 4 do ponto K desse Anexo;
+a) Em relação às ajudas à fécula de batata, às forragens secas, às sementes, aos olivais e ao tabaco enumeradas no anexo VII, o número de hectares cuja produção tenha beneficiado de ajudas no período de referência, calculado nos termos dos pontos B, D, F, H e I do anexo VII; no caso da beterraba açucareira, cana-de-açúcar ou chicória, o número de hectares calculado nos termos do n.º 4 do ponto K desse anexo; no caso das bananas, o número de hectares calculado nos termos do ponto L do mesmo anexo;
 
 b) A totalidade da superfície forrageira durante o período de referência.
 
-3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0025)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
+3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0026)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
 
 — os edifícios, os bosques, os lagos e os caminhos;
 

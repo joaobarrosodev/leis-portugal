@@ -20,8 +20,9 @@ b) 50 euros por animal elegível nos termos da alínea b) do n.º 1.
 
 No que respeita aos novos Estados-Membros, os limites nacionais são os indicados no quadro seguinte:
 
-|  | Touros, bois, vacas e novilhas | Vitelos entre 1 e 8 meses e com um peso de carcaça até 185 kg |
+|  | Touros, bois, vacas e novilhas | Vitelos entre 1 e 8 meses e com um peso de carcaça inferior a 185 kg |
 | --- | --- | --- |
+| Bulgária | 22 191 | 101 542 |
 | República Checa | 483 382 | 27 380 |
 | Estónia | 107 813 | 30 000 |
 | Chipre | 21 000 | — |
@@ -30,6 +31,7 @@ No que respeita aos novos Estados-Membros, os limites nacionais são os indicado
 | Hungria | 141 559 | 94 439 |
 | Malta | 6 002 | 17 |
 | Polónia | 1 815 430 | 839 518 |
+| Roménia | 1 148 000 | 85 000 |
 | Eslovénia | 161 137 | 35 852 |
 | Eslováquia | 204 062 | 62 841 |
 

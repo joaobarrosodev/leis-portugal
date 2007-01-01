@@ -2,19 +2,23 @@
 
 1. São estabelecidas as seguintes superfícies de base nacionais:
 
-— Grécia: 370 000 ha,
+— Bulgária: 10 237 ha
 
-— Espanha: 70 000 ha,
+— Grécia: 370 000 ha
+
+— Espanha: 70 000 ha
 
 — Portugal: 360 ha.
 
 2. Por cada hectare elegível, o montante da ajuda é fixado em:
 
-— Grécia: 594 euros para 300 000 hectares e 342,85 euros para os restantes 70 000 hectares,
+— Bulgária: EUR 263
 
-— Espanha: 1 039 euros,
+— Grécia: EUR 594 para 300 000 hectares e EUR 342,85 para os restantes 70 000 hectares
 
-— Portugal: 556 euros.
+— Espanha: EUR 1 039
+
+— Portugal: EUR 556.
 
 3. Se a superfície elegível de algodão num dado Estado-Membro e num dado ano exceder a superfície de base estabelecida no n.º 1, a ajuda referida no n.º 2 para esse Estado-Membro será reduzida proporcionalmente à superação da superfície de base.
 

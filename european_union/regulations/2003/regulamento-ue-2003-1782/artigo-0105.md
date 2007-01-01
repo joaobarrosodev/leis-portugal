@@ -2,27 +2,23 @@
 
 1. É pago um complemento ao pagamento por superfície de:
 
-— 291 euros por hectare para a campanha de comercialização de 2005/2006,
+— EUR 291/ha para a campanha de comercialização de 2005/2006,
 
-— 285 euros por hectare a partir da campanha de comercialização de 2006/2007,
+— EUR 285/ha para a campanha de comercialização de 2006/2007 e seguintes,
 
-para as superfícies semeadas com trigo duro nas zonas tradicionais de produção enumeradas no anexo X, dentro dos limites a seguir indicados:
+para as superfícies semeadas com trigo duro nas zonas tradicionais de produção enumeradas no Anexo X, dentro dos limites a seguir indicados:
 
-Grécia 617 000 ha
-
-Espanha 594 000 ha
-
-França 208 000 ha
-
-Itália 1 646 000 ha
-
-Chipre 6 183 ha
-
-Hungria 2 500 ha
-
-Áustria 7 000 ha
-
-Portugal 118 000 ha.
+| (hectares) |  |
+| --- | --- |
+| Bulgária | 21 800 |
+| Grécia | 617 000 |
+| Espanha | 594 000 |
+| França | 208 000 |
+| Itália | 1 646 000 |
+| Chipre | 6 183 |
+| Hungria | 2 500 |
+| Áustria | 7 000 |
+| Portugal | 118 000 |
 
 2. Se, no decurso de uma dada campanha, o total das superfícies para as quais é pedido um complemento ao pagamento por superfície for superior ao limite acima indicado, deve-se reduzir proporcionalmente a superfície por agricultor relativamente à qual o complemento pode ser pago.
 

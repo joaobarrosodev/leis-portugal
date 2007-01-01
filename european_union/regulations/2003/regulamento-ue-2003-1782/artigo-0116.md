@@ -12,32 +12,60 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 
 4. São aplicáveis os limites máximos a seguir indicados:
 
-| Estado-Membro | Direitos (x 1 000) |
-| --- | --- |
-| Bélgica | 70 |
-| República Checa | 66,733 |
-| Dinamarca | 104 |
-| Alemanha | 2 432 |
-| Estónia | 48 |
-| Grécia | 11 023 |
-| Espanha | 19 580 |
-| França | 7 842 |
-| Irlanda | 4 956 |
-| Itália | 9 575 |
-| Chipre | 472,401 |
-| Letónia | 18,437 |
-| Lituânia | 17,304 |
-| Luxemburgo | 4 |
-| Hungria | 1 146 |
-| Malta | 8,485 |
-| Países Baixos | 930 |
-| Áustria | 206 |
-| Polónia | 335,88 |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/80aa52eb-747d-4d96-8a4a-639bb874402d.0016.03/DOC_1#E0038) | 2 690 |
-| Eslovénia | 84,909 |
-| Eslováquia | 305,756 |
-| Finlândia | 80 |
-| Suécia | 180 |
-| Reino Unido | 19 492 |
-| Total | 81 667,905 |
-| (^1^)A ajustar quando o Regulamento (CE) n.º 1017/94 deixar de vigorar. |  |
+Estado‐Membro Direitos (x 1 000)
+
+Bélgica 70
+
+Bulgária 2 058,483
+
+República Checa 66,733
+
+Dinamarca 104
+
+Alemanha 2 432
+
+Estónia 48
+
+Grécia 11 023
+
+Espanha 19 580
+
+França 7 842
+
+Irlanda 4 956
+
+Itália 9 575
+
+Chipre 472,401
+
+Letónia 18,437
+
+Lituânia 17,304
+
+Luxemburgo 4
+
+Hungria 1 146
+
+Malta 8,485
+
+Países Baixos 930
+
+Áustria 206
+
+Polónia 335,88
+
+Portugal 2 690
+
+Roménia 5 880,620
+
+Eslovénia 84,909
+
+Eslováquia 305,756
+
+Finlândia 80
+
+Suécia 180
+
+Reino Unido 19 492
+
+Total 89 607,008
