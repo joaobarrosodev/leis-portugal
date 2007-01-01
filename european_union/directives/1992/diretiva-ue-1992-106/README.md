@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-17 | Directiva 92/106/CEE do Conselho, de 7 de Dezembro de 1992 |
+| 2007-01-01 | DIRECTIVA 2006/103/CE DO CONSELHO de 20 de Novembro de 2006 e mais 2 atos |

@@ -1,3 +1,31 @@
-## PARTE B — Quadro de correspondência
+### PARTE B
 
-Presente directiva Directiva 75/130/CEE Artigo 1o Artigo 1o Artigo 2o Artigo 2o Artigo 3o Artigo 3o Artigo 4o Artigo 6o Artigo 5o Artigo 7o Artigo 6o Artigo 8o Artigo 7o Artigo 9o Artigo 8o Artigo 11o Artigo 9o Artigo 12o
+Presente Directiva Directiva 75/130/CEE
+
+Artigo 1.º Artigo 1.º
+
+Artigo 2.º Artigo 2.º
+
+Artigo 3.º Artigo 3.º
+
+Artigo 4.º Artigo 6.º
+
+Artigo 5.º Artigo 7.º
+
+Artigo 6.º Artigo 8.º
+
+Artigo 7.º Artigo 9.º
+
+Artigo 8.º Artigo 11.º
+
+Artigo 9.º Artigo 12.º
+
+Artigo 10.º —
+
+Artigo 11.º —
+
+Artigo 12.º Artigo 13.º
+
+Anexo —
+
+---

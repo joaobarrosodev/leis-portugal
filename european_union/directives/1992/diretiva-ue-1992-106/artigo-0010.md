@@ -1,4 +1,4 @@
-###### Artigo 10o
+###### Artigo 10.º
 
 1. Os Estados-membros porão em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva antes de 1 de Julho de 1993. Do facto informarão imediatamente a Comissão.
 
