@@ -1,9 +1,11 @@
 ###### Artigo 4.º
 
-1 - O pedido de restituição, dirigido ao director-geral das Contribuições e Impostos, será efectuado em impresso próprio, do modelo anexo ao presente diploma, isento de selo, e será remetido pelo correio ao Serviço de Administração do IVA, acompanhado dos originais das respectivas facturas ou documentos equivalentes que, para o efeito, serão passados nos termos dos artigos 35.º e 38.º do Código do Imposto sobre o Valor Acrescentado.
+1 - Os pedidos de restituição, acompanhados de relação de modelo oficial da qual constem os elementos identificativos das facturas ou documentos equivalentes, processados nos termos dos artigos 35.º e 38.º do Código do Imposto sobre o Valor Acrescentado, são remetidos à Direcção-Geral dos Impostos por transmissão electrónica de dados.
 
 2 - O pedido de restituição só poderá ser efectuado dentro do prazo de um ano a contar da data da factura ou documento equivalente que documenta a aquisição dos bens ou serviços.
 
-3 - Se efectuado por membros ou funcionários das representações diplomáticas ou consulares, o pedido de restituição será visado e autenticado pelo chefe da respectiva representação.
+3 - Quando o pedido de restituição seja relativo a membros ou funcionários das representações diplomáticas ou consulares, apenas é considerado válido se submetido pela respectiva representação.
 
-4 - No pedido de restituição, as representações diplomáticas ou consulares ou os seus funcionários deverão indicar o seu número de identificação fiscal quando legalmente exigível e os dados da sua conta bancária destinada ao crédito dos montantes restituídos, cujo número e demais elementos de identificação serão confirmados pela respectiva instituição de crédito no primeiro pedido em que forem indicados.
+4 - No pedido de restituição, as representações diplomáticas ou consulares ou os seus funcionários devem indicar o seu número de identificação fiscal quando legalmente exigível e os dados da sua conta bancária destinada ao crédito dos montantes restituídos, cujo número e demais elementos de identificação são confirmados pela respectiva instituição de crédito no primeiro pedido em que sejam indicados.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 238/2006 - Diário da República n.º 243/2006, Série I de 2006-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372), em vigor a partir de 2007-01-01, produz efeitos a partir de 2007-07-01
