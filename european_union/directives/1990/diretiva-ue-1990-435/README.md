@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-08-20 | Directiva 90/435/CEE do Conselho, de 23 de Julho de 1990 |
+| 2007-01-01 | DIRECTIVA 2003/123/CE DO CONSELHO de 22 de Dezembro de 2003 e mais 3 atos |

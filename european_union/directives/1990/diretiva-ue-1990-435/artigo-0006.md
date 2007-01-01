@@ -1,3 +1,3 @@
-###### Artigo 6º
+###### Artigo 6.º
 
-O Estado-membro de que depende a sociedade-mae não pode aplicar uma retenção na fonte sobre os lucros que esta sociedade recebe da sua afiliada.
+O Estado-membro de que depende a sociedade-mãe não pode aplicar uma retenção na fonte sobre os lucros que esta sociedade recebe da sua afiliada.

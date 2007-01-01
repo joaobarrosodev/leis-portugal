@@ -1,39 +1,65 @@
-###### Artigo 2º
+###### Artigo 2.º
 
-Para efeitos de aplicação da presente directiva, a expressão «sociedade de um Estado-membro» designa qualquer sociedade:
+[**►M1**](http://publications.europa.eu/resource/celex/32003L0123) 1.**◄** Para efeitos de aplicação da presente directiva, a expressão «sociedade de um Estado-membro» designa qualquer sociedade:
 
 a) Que revista uma das formas enumeradas no anexo;
 
-b)
+b) Que, de acordo com a legislação fiscal de um Estado-membro, seja considerada como tendo nele o seu domicílio fiscal e que, nos termos de uma convenção em matéria de dupla tributação celebrada com um Estado terceiro, não seja considerada como tendo domicílio fora da Comunidade;
 
-Que, de acordo com a legislação fiscal de um Estado-membro, seja considerada como tendo nele o seu domicílio fiscal e que, nos termos de uma convenção em matéria de dupla tributação celebrada com um Estado terceiro, não seja considerada como tendo domicílio fora da Comunidade;
+c) Que, além disso, esteja sujeita, sem possibilidade de opção e sem deles se encontrar isenta, a um dos seguintes impostos:
 
-c)
+— impôt des sociétés/vennootschapsbelasting, na Bélgica,
 
-Que, além disso, esteja sujeita, sem possibilidade de opção e sem deles se encontrar isenta, a um dos seguintes impostos:
+— selskabsskat, na Dinamarca,
 
-- impôt des sociétés/vennootschapsbelasting, na Bélgica,
+— Körperschaftsteuer, na Alemanha,
 
-- selskabsskat, na Dinamarca,
+— φόρος εισοδήματος νομικών προσώπων κερδοσκοπικού χαρακτήρα na Grécia,
 
-- Koerperschaftsteuer, na Alemanha,
+— impuesto sobre sociedades, em Espanha,
 
-- foros eisodimatos nomikon prosopon kerdoskopikoy charaktira na Grécia,
+— impôt sur les sociétés, em França,
 
-- impuesto sobre sociedades, em Espanha,
+— corporation tax, na Irlanda,
 
-- impôt sur les sociétés, em França,
+— imposta sul reddito delle persone giuridiche, em Itália,
 
-- corporation tax, na Irlanda,
+— impôt sur le revenu des collectivités, no Luxemburgo,
 
-- imposta sul reddito delle persone giuridiche, em Itália,
+— vennootschapsbelasting, nos Países Baixos,
 
-- impôt sur le revenu des collectivités, no Luxemburgo,
+— imposto sobre o rendimento das pessoas colectivas, em Portugal,
 
-- vennootschapsbelasting, nos Países Baixos,
+— corporation tax, no Reino Unido,
 
-- imposto sobre o rendimento das pessoas colectivas, em Portugal,
+— Körperschaftsteuer, na Áustria,
 
-- corporation tax, no Reino Unido,
+— Yhteisöjen tulovero/inkomstskatten för samfund, na Finlândia,
 
-ou a qualquer outro imposto que possa vir a substituir um destes impostos.
+— Statlig inkomstskatt, na Suécia,
+
+— *Daň z příjmů právnických*, na República Checa,
+
+— *Tulumaks*, na Estónia,
+
+— *Φόρος Εισοδήματος*em Chipre,
+
+— *uzņēmumu ienākuma nodoklis*, na Letónia,
+
+— *Pelno mokestis*, na Lituânia,
+
+— *Társasági adó, osztalékadó*, na Hungria,
+
+— *Taxxa fuq l-income*, em Malta,
+
+— *Podatek dochodowy od osób prawnych*, na Polónia,
+
+— *Davek od dobička pravnih oseb*, na Eslovénia,
+
+— *daň z príjmov právnických osôb*in Slovakia,
+
+— *корпоративен данък*, na Bulgária,
+
+— *impozit pe profit*, na Roménia,
+
+2. Para efeitos da presente directiva, entende-se por «estabelecimento estável» qualquer instalação fixa, situada num Estado-Membro, através da qual uma sociedade de outro Estado-Membro exerce, no todo ou em parte, a sua actividade, na medida em que os lucros dessa instalação fixa sejam sujeitos a imposto no Estado-Membro em que estiver situada, ao abrigo do Tratado Fiscal bilateral aplicável ou, na ausência do mesmo, ao abrigo do direito nacional.
