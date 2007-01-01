@@ -1,4 +1,4 @@
-### QUADRO DE CORRESPONDÊNCIA ([^33^](http://publications.europa.eu/resource/cellar/6e51251f-9f88-493f-aebb-0626813f8280.0017.03/DOC_1#E3008))
+### QUADRO DE CORRESPONDÊNCIA ([^33^](http://publications.europa.eu/resource/cellar/133389f9-4f0c-4016-9d54-d2e8a3e566e6.0017.03/DOC_1#E0047))
 
 | Presente directiva | Directiva 93/37/CEE | Directiva 93/36/CEE | Directiva 92/50/CEE | Outros actos |  |
 | --- | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@
 | Art. 1.º, n.º 7 | — | — | — |  | Novo |
 | Art. 1.º, n.º 8, 1.º parágrafo | — | — | Art. 1.º, alínea c), primeira frase adaptado |  |  |
 | Art. 1.º, n.º 8, 2.º parágrafo | — | — | — |  | Novo |
-| Art. 1.º, n.º 8, 3.º parágrafo | Art. 1.º, alínea h) | Art. 1.º, alínea c) | Art. 1.º, alínea c), 2.ª frase |  | Alterado |
+| Art. 1.º, n.º 8, 3.º parágrafo | Art. 1.º, alínea h) | Art. 1.º, alínea c) | Art. 1.º, alínea c), 2. frase |  | Alterado |
 | Art. 1.º, n.º 9 | Art. 1.º, alínea b), adaptado | Art. 1.º, alínea b), adaptado | Art. 1.º, alínea b), adaptado |  |  |
 | Art. 1.º, n.º10 | — | — | — |  | Novo |
 | Art. 1.º, n.º 11, 1.º parágrafo | Art. 1.º, alínea e), adaptado | Art. 1.º, alínea d), adaptado | Art. 1.º, alínea d), adaptado |  |  |
@@ -103,17 +103,17 @@
 | Art. 35.º, n.º 1, 4.º, 5.º e 6.º parágrafos | — | — | — |  | Novos |
 | Art. 35.º, n.º 2 | Art. 11.º, n.º 2 | Art. 9.º, n.º 2 | Art. 15.º, n.º 2 |  | Alterado |
 | Art. 35.º, n.º 3 | — | — | — |  | Novo |
-| Art. 35.º, n.º 4, primeiro parágrafo | Art. 11.º, n.º 5, 1.ª frase | Art. 9.º, n.º 3, 1.ª frase | Art. 16.º, n.º 1 |  | Alterado |
+| Art. 35.º, n.º 4, primeiro parágrafo | Art. 11.º, n.º 5, 1. frase | Art. 9.º, n.º 3, 1. frase | Art. 16.º, n.º 1 |  | Alterado |
 | Art. 35.º, n.º 4, 2.º e 3.º parágrafos | — | — | — |  | Novos |
 | Art. 35.º, n.º 4, 4.º parágrafo |  |  | Art. 16.º, n.º 3 e 4 |  |  |
-| Art. 35.º, n.º 4, 5.º parágrafo | Art. 11.º, n.º 5, 2.ª frase | Art. 9.º, n.º 3, 2.ª frase | Art. 16.º, n.º 5 |  | Alterado |
-| Art. 36.º, n.º 1 | Art. 11.º, n.º 6, 1.º parágrafo, adaptado | Art. 9.º, n.º 4, 1.ª frase, adaptado | Art. 17.º, n.º 1, 1.ª frase, adaptado |  |  |
-| Art. 36.º, n.º 2, 1.º parágrafo | Art. 11.º, n.º 7, 1.ª frase | Art. 9.º, n.º 5, 1.º parágrafo | Art. 17.º, n.º 2, 1.º parágrafo |  | Alterado |
+| Art. 35.º, n.º 4, 5.º parágrafo | Art. 11.º, n.º 5, 2. frase | Art. 9.º, n.º 3, 2. frase | Art. 16.º, n.º 5 |  | Alterado |
+| Art. 36.º, n.º 1 | Art. 11.º, n.º 6, 1.º parágrafo, adaptado | Art. 9.º, n.º 4, 1. frase, adaptado | Art. 17.º, n.º 1, 1. frase, adaptado |  |  |
+| Art. 36.º, n.º 2, 1.º parágrafo | Art. 11.º, n.º 7, 1. frase | Art. 9.º, n.º 5, 1.º parágrafo | Art. 17.º, n.º 2, 1.º parágrafo |  | Alterado |
 | Art. 36.º, n.º 2, 2.º parágrafo | — | — | — |  | Novo |
 | Art. 36.º, n.º 3 | Art. 11.º, n.º 10 | Art. 9.º, n.º 8 | Art. 17.º, n.º 5 |  | Alterado |
 | Art. 36.º, n.º 4 | Art. 11.º, n.^os^ 8 e 13 | Art. 9.º, n.^os^ 6 e 11 | Art. 17.º, n.^os^ 4 e 8 |  | Alterado |
 | Art. 36.º, n.º 5 | Art. 11.º, n.º 11, adaptado | Art. 9.º, n.º 9, adaptado | Art. 17.º, n.º 6, adaptado |  |  |
-| Art. 36.º, n.º 6 | Art. 11.º, n.º 13, 2.ª frase | Art. 9.º, n.º 11, 2.ª frase | Art. 17.º, n.º 8, 2.ª frase |  | Alterado |
+| Art. 36.º, n.º 6 | Art. 11.º, n.º 13, 2. frase | Art. 9.º, n.º 11, 2. frase | Art. 17.º, n.º 8, 2. frase |  | Alterado |
 | Art. 36.º, n.º 7, 1.º parágrafo | Art. 11.º, n.º 12 | Art. 9.º, n.º 10 | Art. 17.º, n.º 7 |  |  |
 | Art. 36.º, n.º 7, 2.º parágrafo | — | — | — |  | Novo |
 | Art. 37.º | Art. 17.º | Art. 13.º | Art. 21.º |  | Alterado |
@@ -126,7 +126,7 @@
 | Art. 38.º, n.º 8 | Art. 14.º, n.º 1 | Art. 12.º, n.º 1 | Art. 20.º, n.º 1 |  | Alterado |
 | Art. 39.º | Art. 12.º, n.^os^ 3 e 4, art. 13.º, n.º 6, e art. 14.º, n.º 2 adaptados | Art. 10.º, n.^os^ 2 e 3, art. 11.º, n.º 5, e art. 12.º, n.º 2 adaptados | Art. 18.º, n.^os^ 3 e 4, art. 19.º, n.º 6 e art. 20.º, n.º 2 adaptados |  |  |
 | Art. 40.º | Art. 13.º, n.º 2, e art. 14.º, n.º 3 | Art. 11.º, n.º 2, e art. 12.º, n.º 3 | Art. 19.º, n.º 2, e art. 20.º, n.º 3 |  | Alterado |
-| Art. 41.º, n.º 1 | Art. 8.º, n.º 2, 1.ª frase, adaptado | Art. 7.º, n.º 2, 1.ª frase, adaptado | Art. 12.º, n.º 2, 1.ª frase, adaptado |  |  |
+| Art. 41.º, n.º 1 | Art. 8.º, n.º 2, 1. frase, adaptado | Art. 7.º, n.º 2, 1. frase, adaptado | Art. 12.º, n.º 2, 1. frase, adaptado |  |  |
 | Art. 41.º, n.º 2 | Art. 8.º, n.º 1, 1.º parágrafo, adaptado | Art. 7.º, n.º 1, 1.º parágrafo, adaptado | Art. 12.º, n.º 1, 1.º parágrafo, adaptado |  |  |
 | Art. 41.º, n.º 3 | Art. 8.º, n.º 1, 2.º parágrafo, adaptado | Art. 7.º, n.º 1, 2.º parágrafo, adaptado | Art. 12.º, n.º 1, 2.º parágrafo, adaptado |  |  |
 | Art. 8.º, n.º 2, última frase | Art. 7.º, n.º 2, última frase | Art. 12.º, n.º 2, última frase |  | Suprimido |  |
@@ -142,7 +142,7 @@
 | Art. 45.º, n.º 2, 2.º parágrafo | — | — | — |  | Novo |
 | Art. 45.º, n.º 3 | Art. 24.º, 2.º e 3.º parágrafos, adaptado | Art. 20.º, n.^os^ 2 e 3, adaptado | Art. 29.º, 2.º e 3.º parágrafos, adaptado |  |  |
 | Art. 45.º, n.º 4 | Art. 24.º, 4.º parágrafo | Art. 20.º, n.º 4 | Art. 29.º, 4.º parágrafo |  | Alterado |
-| Art. 46.º, 1.º parágrafo | Art. 25.º, 1.ª frase alterado | Art. 21.º, n.º 1 e n.º 2, 1.ª frase, adaptado | Art. 30.º, n.^os^ 1 e 3, 1.ª frase, adaptado |  |  |
+| Art. 46.º, 1.º parágrafo | Art. 25.º, 1. frase alterado | Art. 21.º, n.º 1 e n.º 2, 1. frase, adaptado | Art. 30.º, n.^os^ 1 e 3, 1. frase, adaptado |  |  |
 | Art. 46.º, 2.º parágrafo | — | — | Art. 30.º, n.º 2 |  |  |
 | Art. 47.º, n.º 1, alíneas a) e b) | Art. 26.º, n.º 1, alíneas a) e b), adaptado | Art. 22.º, n.º 1, alíneas a) e b), adaptado | Art. 31.º, n.º 1, alíneas a) e b), adaptado |  |  |
 | Art. 47.º, n.º 1, alínea c) | Art. 26.º, n.º 1, alínea c) | Art. 22.º, n.º 1, alínea c) | Art. 31.º, n.º 1, alínea c) |  | Alterado |

@@ -4,6 +4,8 @@ São os seguintes os registos profissionais e as declarações e certificados em
 
 — na Bélgica, o «Registre du Commerce», «Handelsregister»,
 
+— na Bulgária, o «Търговски регистър»,
+
 — na Dinamarca, o «Erhvervs- og Selskabsstyrelsen»,
 
 — na Alemanha, o «Handelsregister» e o «Handwerksrolle»,
@@ -25,6 +27,8 @@ São os seguintes os registos profissionais e as declarações e certificados em
 — na Áustria, o «Firmenbuch», o «Gewerberegister», os «Mitgliederverzeichnisse der Landeskammern»,
 
 — em Portugal, o Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário (IMOPPI),
+
+— na Roménia, o «Registrul Comerțului»,
 
 — na Finlândia, o «Kaupparekisteri»/ «Handelsregistret»,
 

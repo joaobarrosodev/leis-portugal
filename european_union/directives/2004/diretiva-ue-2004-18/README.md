@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-11-01 | REGULAMENTO (CE) N. o 1874/2004 |
 | 2005-10-21 | DIRECTIVA 2005/51/CE |
 | 2006-01-01 | DIRECTIVA 2005/75/CE e mais 1 ato |
+| 2007-01-01 | DIRECTIVA 2006/97/CE DO CONSELHO de 20 de Novembro de 2006 |

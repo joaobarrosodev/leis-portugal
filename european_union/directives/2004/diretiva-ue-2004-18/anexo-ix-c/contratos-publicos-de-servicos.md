@@ -4,6 +4,8 @@ São os seguintes os registos profissionais ou comerciais e as declarações e c
 
 — na Bélgica, o «Registre du commerce – Handelsregister» e as «Ordres professionnels – Beroepsorden»,
 
+— na Bulgária: o «Търговски регистър»,
+
 — na Dinamarca, o «Erhvervs- og selskabsstyrelsen»,
 
 — na Alemanha, o «Handelsregister», o «Handwerksrolle» o «Vereinsregister», o «Partnerschaftsregister» e o «Mitgliedsverzeichnisse der Berufskammern der Länder»,
@@ -25,6 +27,8 @@ São os seguintes os registos profissionais ou comerciais e as declarações e c
 — na Áustria, o «Firmenbuch», o «Gewerberegister», os «Mitgliederverzeichnisse der Landeskammern»,
 
 — em Portugal, o Registo Nacional das Pessoas Colectivas,
+
+— na Roménia: o «Registrul Comerțului»,
 
 — na Finlândia, o «Kaupparekisteri»/ «Handelsregistret»,
 
