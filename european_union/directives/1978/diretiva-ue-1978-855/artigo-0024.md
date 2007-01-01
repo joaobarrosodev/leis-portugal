@@ -1,0 +1,3 @@
+###### Artigo 24º
+
+Os Estados-membros regularão, para as sociedades sujeitas á (SIC! à) sua legislação, a operação pela qual uma ou várias sociedades se dissolvem sem liquidação e transferem o conjunto do seu património activo e passivo para uma outra sociedade que é titular de todas as respectivas acções e dos títulos que confiram direito de voto na assembleia geral. Esta operação está suieita (SIC! sujeita) às disposições do capítulo II, com excepção do disposto nas alíneas b), c) e d) do nº 2 do artigo 5º; dos artigos 9º e 10º; das alíneas d) e e) do nº 1 do artigo 11º; da alínea b) do nº 1 do artigo 19º, bem como dos artigos 20º e 21º.
