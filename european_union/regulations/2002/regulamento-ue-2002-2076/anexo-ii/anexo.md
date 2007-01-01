@@ -20,7 +20,7 @@
 | Bromopropilato | Bélgica | Feijão |
 | Itália | Pomóideas, vinhas |  |
 | Espanha | Limões, tomates, pomóideas, vinhas |  |
-| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001)] | Países Baixos | Frutos |
+| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009)] | Países Baixos | Frutos |
 | Cartape | Itália | Pomóideas, prunóideas, tomates, beringelas, pimentos, melões, aboborinhas, plantas ornamentais |
 | Quinometionato | Grécia | Melão, melancia |
 | Espanha | Cucurbitáceas |  |
@@ -87,6 +87,9 @@
 | Pebulato | Grécia | Tabaco |
 | Pentanocloro | Reino Unido | Umbelíferas, ervas aromáticas, plantas ornamentais |
 | Prometrina | Reino Unido | Umbelíferas, culturas do género *Allium*, ervas aromáticas |
+| [▼M5](http://publications.europa.eu/resource/celex/32006R1980) |  |  |
+| Bulgária | Girassóis, algodão e umbelíferas |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32003R1336) |  |  |
 | Espanha | Cenouras, aipo, algodão, grão-de-bico, ervilhas, lentilhas |  |
 | Grécia | Algodão |  |
 | Irlanda | Cenouras, salsa, aipo, pastinagas |  |
@@ -94,7 +97,7 @@
 | França | Aipos, lentilhas, alhos franceses |  |
 | Piridafentião | Espanha | Vinhas, prados, limões |
 | Resmetrina | Reino Unido | Cogumelos |
-| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001) | Áustria | Silvicultura |
+| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009) | Áustria | Silvicultura |
 | Setoxidime | Áustria | Morangos |
 | Bélgica | Alhos franceses, feijão, couves |  |
 | Itália | Produtos hortícolas |  |
@@ -103,7 +106,7 @@
 | Irlanda | Couves, couves-de-bruxelas, couves-galegas |  |
 | Tiossulfato de sódio e prata | Dinamarca | Flores de corte, plantas em vasos |
 | Sulfotepe | Alemanha | Plantas ornamentais e produtos hortícolas em estufa |
-| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/bcde9a75-c56b-484b-b9c0-795dc325f2f5.0017.03/DOC_1#E1001) | Irlanda | Como desinfectante |
+| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009) | Irlanda | Como desinfectante |
 | Reino Unido | Como desinfectante |  |
 | Temefos | Espanha | Arroz |
 | Terbacil | Espanha | Hortelãs |
@@ -111,6 +114,9 @@
 | Grécia | Plantas aromáticas |  |
 | Reino Unido | Plantas aromáticas e medicinais |  |
 | Terbufos | Grécia | Beterraba sacarina |
+| [▼M5](http://publications.europa.eu/resource/celex/32006R1980) |  |  |
+| Bulgária | Limitada a utilizadores profissionais com equipamento de protecção adequado. Tratamento de solos de batatas, tabaco e beterrabas |  |
+| [▼M1](http://publications.europa.eu/resource/celex/32003R1336) |  |  |
 | Terbutrina | Reino Unido | Ervilhas, feijão, tremoços |
 | Espanha | Citrinos |  |
 | Irlanda | Ervilhas, feijões |  |
@@ -126,6 +132,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
 | Azaconazole | Polónia | Tomates, tratamento de lesões em árvores |
 | Bensultape | Hungria | Batatas, beterraba sacarina, cereais, morangos, papoila, feijões, bagas |
+| [▼M5](http://publications.europa.eu/resource/celex/32006R1980) |  |  |
+| Bulgária | Girassóis, beterrabas, batatas e alfafa |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
 | Polónia | Batatas |  |
 | Bromopropilato | Chipre | Citrinos |
 | Clorfenvinfos | Polónia | Cogumelos |
@@ -154,6 +163,9 @@
 | Oxina-cobre | Hungria | Cereais (tratamento de sementes) |
 | Oxicarboxina | Chipre | Plantas ornamentais, flores e relvados, feijões |
 | Prometrina | Hungria | Girassóis, batatas, cenouras, lentilhas, ervas aromáticas, girassóis |
+| [▼M5](http://publications.europa.eu/resource/celex/32006R1980) |  |  |
+| Bulgária | Girassóis, algodão e umbelíferas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
 | Eslováquia | Trigo mourisco, morangos, endro, lentilhas |  |
 | Letónia | Cenoura, aipo, salsa, alho francês, alho, cebola, cominho |  |
 | Chipre | Cenoura, aipo, ervilha, cebola, alho, salsa, coentros, alho francês, lentilhas e ervas umbelíferas |  |
@@ -163,6 +175,9 @@
 | Terbacil | Polónia | Hortelã-pimenta |
 | [▼M4](http://publications.europa.eu/resource/celex/32005R1335) |  |  |
 | Terbufos | França | Bananas |
+| [▼M5](http://publications.europa.eu/resource/celex/32006R1980) |  |  |
+| Bulgária | Limitada a utilizadores profissionais com equipamento de protecção adequado. Tratamento de solos de batatas, tabaco e beterrabas |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32005R1335) |  |  |
 | Grécia | Beterraba sacarina |  |
 | Hungria | Milho, beterraba sacarina, cereais, girassol, soja |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32004R0835) |  |  |
