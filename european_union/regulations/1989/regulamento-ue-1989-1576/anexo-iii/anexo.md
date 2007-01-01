@@ -2,12 +2,14 @@
 
 Excepções às regras gerais:
 
-1. N°. 2 do artigo 1°.:
+1. N.º 2 do artigo 1.º:
 
-licor à base de ovos/advocaat/avocat/Advokat: título alcoométrico mínimo: 14 % vol;
+licor à base de ovos/ *advocaat/avocat/Advokat:* título alcoométrico mínimo: 14 % vol;
 
-2. N°. 3 do artigo 5°. (denominações geográficas não conformes):
+2. N.º 3 do artigo 5.º (denominações geográficas não conformes):
 
-Koenigsberger Baerenfang,
+Königsberger Bärenfang,
 
-Ostpreussischer Baerenfang.
+Ostpreußischer Bärenfang.
+
+---

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-06-12 | Regulamento (CEE) nº 1576/89 do Conselho, de 29 de Maio de 1989 |
+| 2007-01-01 | REGULAMENTO (CEE) N.O 3280/92 e mais 5 atos |
