@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | M1 e mais 3 atos |
 | 2005-01-02 | REGULAMENTO (CE) N. o 2257/2004 |
 | 2005-12-28 | REGULAMENTO (CE) N. o 2112/2005 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
