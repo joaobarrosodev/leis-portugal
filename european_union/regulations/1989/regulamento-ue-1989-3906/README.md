@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-12-23 | Regulamento (CEE) nº 3906/89 do Conselho, de 18 de Dezembro de 1989 |
 | 2005-01-02 | REGULAMENTO (CEE) N. o 2698/90 e mais 12 atos |
+| 2007-01-01 | leis-portugal (ato por identificar) |

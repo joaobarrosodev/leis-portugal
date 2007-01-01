@@ -1,9 +1,0 @@
-## ANEXO
-
-Bulgária
-
-Croácia
-
-Roménia
-
----

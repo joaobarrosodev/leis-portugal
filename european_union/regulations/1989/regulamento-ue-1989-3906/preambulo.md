@@ -1,25 +1,9 @@
-de 18 de Dezembro de 1989
+> 1989R3906 — PT — 01.01.2007 — 014.001
 
-relativo à ajuda económica a favor de certos países da Europa Central e Oriental
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31989R3906) [REGULAMENTO (CEE) N.º 3906/89 DO CONSELHO](http://publications.europa.eu/resource/celex/31989R3906) [de 18 de Dezembro de 1989](http://publications.europa.eu/resource/celex/31989R3906) [relativo à ajuda económica a favor de certos países da Europa Central e Oriental](http://publications.europa.eu/resource/celex/31989R3906) (JO L 375, 23.12.1989, p.11)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 235.º,
+**revogado por:**
 
-Tendo em conta a proposta da Comissão,
-
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/de201832-8b63-4a86-9b35-3b2d011d77e6.0017.03/DOC_1#E0001)),
-
-Considerando que a Comunidade e os seus Estados-membros decidiram empreender um esforço concertado com certos países terceiros, a fim de conduzir acções destinadas a apoiar o processo de reforma económica e social em curso na Hungria e na Polónia;
-
-Considerando que a Comunidade celebrou acordos de comércio e de cooperação comercial e económica com a República da Hungria e com a República Popular da Polónia;
-
-Considerando que é necessário que a Comunidade disponha dos meios necessários à condução das referidas acções;
-
-Considerando que é necessário definir os domínios em que devem ser empreendidas acções;
-
-Considerando que é necessário proceder a uma estimativa do montante dos meios financeiros comunitários necessários à realização desta acção para o ano de 1990;
-
-Considerando que a realização de tais acções é de natureza a contribuir para a realização dos objectivos da Comunidade e que, para a acção em questão, o Tratado não prevê outros poderes para além dos do artigo 235.º,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 1085/2006 do Conselho de 17 de Julho de 2006](http://publications.europa.eu/resource/celex/32006R1085) — L 210 — 82 — 31.7.2006
