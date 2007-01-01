@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-11 | Regulamento (CE) n.o 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000 |
+| 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 e mais 1 ato |

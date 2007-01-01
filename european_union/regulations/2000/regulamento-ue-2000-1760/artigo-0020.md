@@ -1,3 +1,3 @@
 ###### Artigo 20.º — Designação das autoridades competentes
 
-Os Estados-Membros devem designar a autoridade ou as autoridades competentes responsáveis pela aplicação do presente título até 14 de Outubro de 2000.
+Os Estados-Membros devem designar a autoridade ou as autoridades competentes responsáveis pela aplicação do presente título até 14 de Outubro de 2000.[**►A1**](http://publications.europa.eu/resource/celex/12003T) A República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia designarão essa autoridade o mais tardar 3 meses após a data da adesão.**◄** [**►M1**](http://publications.europa.eu/resource/celex/32006R1791) A Bulgária e a Roménia designarão essa autoridade o mais tardar 3 meses após a data da adesão.**◄**
