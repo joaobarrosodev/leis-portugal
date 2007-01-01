@@ -1,8 +1,10 @@
 ### TEOR DE REFERÊNCIA EM MATÉRIA GORDA
 
-Estado-Membro Teor de referência em matéria gorda (g/kg)
+Estado‐Membro Teor de referência em matéria gorda (g/kg)
 
 Bélgica 36,91
+
+Bulgária 39,10
 
 República Checa 42,10
 
@@ -39,6 +41,8 @@ Países Baixos 42,36
 Polónia 39,00
 
 Portugal 37,30
+
+Roménia 35,93
 
 Eslovénia 41,30
 

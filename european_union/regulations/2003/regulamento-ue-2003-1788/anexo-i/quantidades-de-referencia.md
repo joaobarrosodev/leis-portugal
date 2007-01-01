@@ -77,7 +77,7 @@ b) Período de 2005/2006
 | Países Baixos | 11 074 692,000 |
 | Áustria | 2 749 401,000 |
 | Polónia | 8 964 017,000 |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/5903ba41-21d4-40ac-b108-de366b4f3637.0016.03/DOC_1#E0012) | 1 920 461,000 |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/0e3f00e4-ca5a-4621-95da-fc95183aaeed.0016.03/DOC_1#E0011) | 1 920 461,000 |
 | Eslovénia | 560 424,000 |
 | Eslováquia | 1 013 316,000 |
 | Finlândia | 2 407 003,324 |
@@ -141,9 +141,11 @@ Reino Unido 14 682 697,000
 
 d) Período de 2007/2008
 
-Estado-Membro Quantidades, toneladas
+Estado‐Membro Quantidades, toneladas
 
 Bélgica 3 343 535,000
+
+Bulgária 979 000,000
 
 República Checa 2 682 143,000
 
@@ -183,6 +185,8 @@ Polónia 8 964 017,000
 
 Portugal 1 939 187,000
 
+Roménia 3 057 000,000
+
 Eslovénia 560 424,000
 
 Eslováquia 1 013 316,000
@@ -195,9 +199,11 @@ Reino Unido 14 755 647,000
 
 e) Períodos de 2008/09 a 2014/2015
 
-Estado-Membro Quantidades, toneladas
+Estado‐Membro Quantidades, toneladas
 
 Bélgica 3 360 087,000
+
+Bulgária 979 000,000
 
 República Checa 2 682 143,000
 
@@ -237,6 +243,8 @@ Polónia 8 964 017,000
 
 Portugal 1 948 550,000
 
+Roménia 3 057 000,000
+
 Eslovénia 560 424,000
 
 Eslováquia 1 013 316,000
@@ -249,8 +257,9 @@ Reino Unido 14 828 597,000
 
 f) Quantidades de referência para entregas e vendas directas a que se refere o segundo parágrafo do n.º 1 do artigo 6.º
 
-| Estado-Membro | Quantidades de referência para entregas, toneladas | Quantidades de referência para vendas directas, toneladas |
+| Estado‐Membro | Quantidades de referência para entregas, toneladas | Quantidades de referência para vendas directas, toneladas |
 | --- | --- | --- |
+| Bulgária | 722 000 | 257 000 |
 | República Checa | 2 613 239 | 68 904 |
 | Estónia | 537 188 | 87 365 |
 | Chipre | 141 337 | 3 863 |
@@ -259,12 +268,15 @@ f) Quantidades de referência para entregas e vendas directas a que se refere o 
 | Hungria | 1 782 650 | 164 630 |
 | Malta | 48 698 | — |
 | Polónia | 8 500 000 | 464 017 |
+| Roménia | 1 093 000 | 1 964 000 |
 | Eslovénia | 467 063 | 93 361 |
 | Eslováquia | 990 810 | 22 506 |
 
 g) Quantidades da reserva especial de reestruturação a que se refere o n.º 4 do artigo 1.º
 
-Estado-Membro Quantidades da reserva especial de reestruturação, toneladas
+Estado‐Membro Quantidades da reserva especial de reestruturação, toneladas
+
+Bulgária 39 180
 
 República Checa 55 788
 
@@ -277,6 +289,8 @@ Lituânia 57 900
 Hungria 42 780
 
 Polónia 416 126
+
+Roménia 188 400
 
 Eslovénia 16 214
 
