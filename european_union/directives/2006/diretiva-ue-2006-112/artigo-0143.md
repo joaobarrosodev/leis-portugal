@@ -4,7 +4,7 @@ Os Estados–Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE [([^5])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr5-L_2006347PT.01000101-E0005), 83/181/CEE [([^6])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr6-L_2006347PT.01000101-E0006) e 2006/79/CE [([^7])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr7-L_2006347PT.01000101-E0007) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 

@@ -28,4 +28,4 @@ l) Prestações de serviços efectuadas por intermediários agindo em nome e por
 
 2. O facto de um prestador de serviços e o destinatário comunicarem por correio electrónico não significa por si só que o serviço prestado seja um serviço electrónico na acepção da alínea k) do n.º 1.
 
-3. O disposto nas alíneas j) e k) do n.º 1 e no n.º 2 é aplicável até 31 de Dezembro de 2006.
+3. O disposto nas alíneas j) e k) do n.º 1 e no n.º 2 é aplicável até 31 de Dezembro de 2008.

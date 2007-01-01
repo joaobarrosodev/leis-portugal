@@ -12,11 +12,9 @@ Tendo em conta o parecer do Parlamento Europeu,
 
 Tendo em conta o parecer do Comité Económico e Social Europeu,
 
-Considerando o seguinte:
+(1) A Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^1^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0001)), foi por diversas vezes alterada de forma substancial. Efectuando-se agora novas alterações à referida directiva, deverá proceder-se, por razões de clareza e de racionalidade, à reformulação da referida directiva.
 
-(1) A Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme [([^1])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr1-L_2006347PT.01000101-E0001), foi por diversas vezes alterada de forma substancial. Efectuando-se agora novas alterações à referida directiva, deverá proceder-se, por razões de clareza e de racionalidade, à reformulação da referida directiva.
-
-(2) No âmbito dessa reformulação, deverá retomar-se as disposições ainda em vigor da Directiva 67/227/CEE do Conselho, de 11 de Abril de 1967, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios [([^2])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr2-L_2006347PT.01000101-E0002). Por conseguinte, deverá revogar-se a referida directiva.
+(2) No âmbito dessa reformulação, deverá retomar-se as disposições ainda em vigor da Directiva 67/227/CEE do Conselho, de 11 de Abril de 1967, relativa à harmonização das legislações dos Estados-Membros respeitantes aos impostos sobre o volume de negócios ([^2^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0002)). Por conseguinte, deverá revogar-se a referida directiva.
 
 (3) A fim de assegurar que as disposições sejam apresentadas de forma clara e racional, em consonância com o princípio de legislar melhor, é conveniente reformular a estrutura e a redacção da directiva, sem que daí resultem em princípio alterações substanciais da legislação existente. Deverá ser todavia efectuado um número reduzido de alterações substantivas, inerentes ao exercício de reformulação. As alterações desse tipo que venham a ser efectuadas são enumeradas exaustivamente nas disposições que regem a transposição e a entrada em vigor da directiva.
 
@@ -28,7 +26,7 @@ Considerando o seguinte:
 
 (7) O sistema comum do IVA deverá, ainda que as taxas e isenções não sejam completamente harmonizadas, conduzir a uma neutralidade concorrencial, no sentido de que, no território de cada Estado-Membro, os bens e os serviços do mesmo tipo estejam sujeitos à mesma carga fiscal, independentemente da extensão do circuito de produção e de distribuição.
 
-(8) Nos termos da Decisão 2000/597/CE, Euratom do Conselho, de 29 de Setembro de 2000, relativa ao sistema de recursos próprios das Comunidades Europeias [([^3])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr3-L_2006347PT.01000101-E0003), o orçamento das Comunidades é, sem prejuízo das outras receitas, financiado integralmente por recursos próprios das Comunidades. Tais recursos incluem, entre outros, os recursos provenientes do IVA, obtidos mediante a aplicação de uma taxa comum a um valor tributável determinado de modo uniforme, de acordo com as normas comunitárias.
+(8) Nos termos da Decisão 2000/597/CE, Euratom do Conselho, de 29 de Setembro de 2000, relativa ao sistema de recursos próprios das Comunidades Europeias ([^3^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0003)), o orçamento das Comunidades é, sem prejuízo das outras receitas, financiado integralmente por recursos próprios das Comunidades. Tais recursos incluem, entre outros, os recursos provenientes do IVA, obtidos mediante a aplicação de uma taxa comum a um valor tributável determinado de modo uniforme, de acordo com as normas comunitárias.
 
 (9) É indispensável prever um período de transição que permita uma adaptação progressiva das legislações nacionais em determinados domínios.
 
@@ -84,7 +82,7 @@ Considerando o seguinte:
 
 (35) É conveniente elaborar uma lista comum de isenções, por forma a que os recursos próprios da Comunidade possam ser cobrados de modo uniforme em todos os Estados-Membros.
 
-(36) Em benefício dos devedores do imposto, bem como das administrações competentes, as modalidades de sujeição ao IVA de determinadas entregas e aquisições intracomunitárias de produtos sujeitos a impostos especiais de consumo deverão ser alinhadas pelos procedimentos e obrigações declarativas no caso de expedição de tais produtos com destino a outro Estado-Membro, estabelecidos na Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo [([^4])](http://publications.europa.eu/resource/cellar/ded2ee9c-f30e-4ed1-ab74-b2b7d7a7a6b6.0017.03/DOC_1#ntr4-L_2006347PT.01000101-E0004).
+(36) Em benefício dos devedores do imposto, bem como das administrações competentes, as modalidades de sujeição ao IVA de determinadas entregas e aquisições intracomunitárias de produtos sujeitos a impostos especiais de consumo deverão ser alinhadas pelos procedimentos e obrigações declarativas no caso de expedição de tais produtos com destino a outro Estado-Membro, estabelecidos na Directiva 92/12/CEE do Conselho, de 25 de Fevereiro de 1992, relativa ao regime geral, à detenção, à circulação e aos controlos dos produtos sujeitos a impostos especiais de consumo ([^4^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0004)).
 
 (37) O fornecimento de gás, através do sistema de distribuição de gás natural, e de electricidade é tributado no lugar do adquirente. A fim de evitar a dupla tributação, a importação desses produtos deverá por conseguinte ser isenta de IVA.
 
@@ -150,452 +148,155 @@ Considerando o seguinte:
 
 APROVOU A PRESENTE DIRECTIVA:
 
-| TÍTULO I - | OBJECTO E ÂMBITO DE APLICAÇÃO | 9 |
-| --- | --- | --- |
-
-| TÍTULO II - | ÂMBITO DE APLICAÇÃO TERRITORIAL | 10 |
-| --- | --- | --- |
-
-| TÍTULO III - | SUJEITOS PASSIVOS | 11 |
-| --- | --- | --- |
-
-| TÍTULO IV - | OPERAÇÕES TRIBUTÁVEIS | 12 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Entregas de bens | 12 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Aquisições intracomunitárias de bens | 13 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Prestações de serviços | 14 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Importações de bens | 14 |
-| --- | --- | --- |
-
-| TÍTULO V - | LUGAR DAS OPERAÇÕES TRIBUTÁVEIS | 14 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Lugar das entregas de bens | 14 |
-| --- | --- | --- |
-
-| Secção 1 - | Entregas de bens sem transporte | 14 |
-| --- | --- | --- |
-
-| Secção 2 - | Entregas de bens com transporte | 14 |
-| --- | --- | --- |
-
-| Secção 3 - | Entregas de bens a bordo de uma embarcação, de uma aeronave ou de um comboio | 15 |
-| --- | --- | --- |
-
-| Secção 4 - | Entregas de bens através dos sistemas de distribuição | 16 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Lugar das aquisições intracomunitárias de bens | 16 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Lugar das prestações de serviços | 16 |
-| --- | --- | --- |
-
-| Secção 1 - | Regra geral | 16 |
-| --- | --- | --- |
-
-| Secção 2 - | Disposições específicas | 17 |
-| --- | --- | --- |
-
-| Subsecção 1 - | Prestações de serviços dos intermediários | 17 |
-| --- | --- | --- |
-
-| Subsecção 2 - | Prestações de serviços relacionadas com bens imóveis | 17 |
-| --- | --- | --- |
-
-| Subsecção 3 - | Prestações de serviços de transporte | 17 |
-| --- | --- | --- |
-
-| Subsecção 4 - | Prestações de serviços culturais e similares, prestações de serviços acessórias dos transportes ou relativas a bens móveis corpóreos | 17 |
-| --- | --- | --- |
-
-| Subsecção 5 - | Prestações de serviços diversas | 18 |
-| --- | --- | --- |
-
-| Subsecção 6 - | Critério da utilização ou da exploração efectivas | 19 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Lugar das importações de bens | 19 |
-| --- | --- | --- |
-
-| TÍTULO - | VI FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO | 19 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Disposições gerais | 19 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Entregas de bens e prestações de serviços | 19 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Aquisições intracomunitárias de bens | 20 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Importações de bens | 20 |
-| --- | --- | --- |
-
-| TÍTULO VII - | VALOR TRIBUTÁVEL | 20 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Definição | 20 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Entregas de bens e prestações de serviços | 20 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Aquisições intracomunitárias de bens | 22 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Importações de bens | 22 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Disposições diversas | 23 |
-| --- | --- | --- |
-
-| TÍTULO - | VIII TAXAS | 23 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Aplicação das taxas | 23 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Estrutura e níveis das taxas | 23 |
-| --- | --- | --- |
-
-| Secção 1 - | Taxa normal | 23 |
-| --- | --- | --- |
-
-| Secção 2 - | Taxas reduzidas | 23 |
-| --- | --- | --- |
-
-| Secção 3 - | Disposições específicas | 24 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Disposições temporárias relativas a determinados serviços com grande intensidade do factor trabalho | 24 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Disposições específicas aplicáveis até à introdução do regime definitivo | 25 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Disposições temporárias | 26 |
-| --- | --- | --- |
-
-| TÍTULO - | IX ISENÇÕES | 27 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Disposições gerais | 27 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Isenções em benefício de certas actividades de interesse geral | 27 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Isenções em benefício de outras actividades | 28 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Isenções relacionadas com as operações intracomunitárias | 29 |
-| --- | --- | --- |
-
-| Secção 1 - | Isenções das entregas de bens | 29 |
-| --- | --- | --- |
-
-| Secção 2 - | Isenções das aquisições intracomunitárias de bens | 30 |
-| --- | --- | --- |
-
-| Secção 3 - | Isenções de determinadas prestações de serviços de transporte | 30 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Isenções na importação | 31 |
-| --- | --- | --- |
-
-| Capítulo 6 - | Isenções na exportação | 32 |
-| --- | --- | --- |
-
-| Capítulo 7 - | Isenções aplicáveis aos transportes internacionais | 32 |
-| --- | --- | --- |
-
-| Capítulo 8 - | Isenções aplicáveis a determinadas operações assimiladas a exportações | 33 |
-| --- | --- | --- |
-
-| Capítulo 9 - | Isenções aplicáveis a prestações de serviços efectuadas por intermediários | 33 |
-| --- | --- | --- |
-
-| Capítulo 10 - | Isenções aplicáveis a operações relacionadas com o tráfego internacional de bens | 33 |
-| --- | --- | --- |
-
-| Secção 1 - | Entrepostos aduaneiros, entrepostos não aduaneiros e regimes similares | 33 |
-| --- | --- | --- |
-
-| Secção 2 - | Operações isentas para fins de exportação e no âmbito das trocas comerciais entre Estados-Membros | 35 |
-| --- | --- | --- |
-
-| Secção 3 - | Disposições comuns às Secções 1 e 2 | 35 |
-| --- | --- | --- |
-
-| TÍTULO X - | DEDUÇÕES | 35 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Origem e âmbito do direito à dedução | 35 |
-| --- | --- | --- |
-
-| Capítulo 2 - | *Pro rata* de dedução | 35 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Limitações do direito à dedução | 37 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Disposições relativas ao exercício do direito à dedução | 37 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Regularização das deduções | 38 |
-| --- | --- | --- |
-
-| TÍTULO XI - | OBRIGAÇÕES DOS SUJEITOS PASSIVOS E DE DETERMINADAS PESSOAS QUE NÃO SEJAM SUJEITOS PASSIVOS | 39 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Obrigação de pagamento | 39 |
-| --- | --- | --- |
-
-| Secção 1 - | Devedores do imposto ao fisco | 39 |
-| --- | --- | --- |
-
-| Secção 2 - | Modalidades de pagamento | 41 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Identificação | 41 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Facturação | 42 |
-| --- | --- | --- |
-
-| Secção 1 - | Definição | 42 |
-| --- | --- | --- |
-
-| Secção 2 - | Noção de factura | 42 |
-| --- | --- | --- |
-
-| Secção 3 - | Emissão de facturas | 42 |
-| --- | --- | --- |
-
-| Secção 4 - | Conteúdo das facturas | 43 |
-| --- | --- | --- |
-
-| Secção 5 - | Transmissão das facturas por via electrónica | 44 |
-| --- | --- | --- |
-
-| Secção 6 - | Medidas de simplificação | 45 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Contabilidade | 45 |
-| --- | --- | --- |
-
-| Secção 1 - | Definição | 45 |
-| --- | --- | --- |
-
-| Secção 2 - | Obrigações gerais | 45 |
-| --- | --- | --- |
-
-| Secção 3 - | Obrigações específicas relativas à armazenagem de todas as facturas | 45 |
-| --- | --- | --- |
-
-| Secção 4 - | Direito de acesso às facturas armazenadas por via electrónica noutro Estado-Membro | 46 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Declarações | 46 |
-| --- | --- | --- |
-
-| Capítulo 6 - | Mapas recapitulativos | 47 |
-| --- | --- | --- |
-
-| Capítulo 7 - | Disposições diversas | 49 |
-| --- | --- | --- |
-
-| Capítulo 8 - | Obrigações relativas a determinadas operações de importação e de exportação | 49 |
-| --- | --- | --- |
-
-| Secção 1 - | Operações de importação | 49 |
-| --- | --- | --- |
-
-| Secção 2 - | Operações de exportação | 50 |
-| --- | --- | --- |
-
-| TÍTULO XII - | REGIMES ESPECIAIS | 50 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Regime especial das pequenas empresas | 50 |
-| --- | --- | --- |
-
-| Secção 1 - | Regras simplificadas de tributação e de cobrança | 50 |
-| --- | --- | --- |
-
-| Secção 2 - | Isenções ou reduções degressivas | 50 |
-| --- | --- | --- |
-
-| Secção 3 - | Apresentação de relatórios e reexame | 52 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Regime comum forfetário dos produtores agrícolas | 52 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Regime especial das agências de viagens | 53 |
-| --- | --- | --- |
-
-| Capítulo 4 - | Regimes especiais aplicáveis aos bens em segunda mão, aos objectos de arte e de colecção e às antiguidades | 54 |
-| --- | --- | --- |
-
-| Secção 1 - | Definições | 54 |
-| --- | --- | --- |
-
-| Secção 2 - | Regime especial dos sujeitos passivos revendedores | 55 |
-| --- | --- | --- |
-
-| Subsecção 1 - | Regime da margem de lucro | 55 |
-| --- | --- | --- |
-
-| Subsecção 2 - | Regime de transição aplicável aos meios de transporte em segunda mão | 56 |
-| --- | --- | --- |
-
-| Secção 3 - | Regime especial das vendas em leilão | 57 |
-| --- | --- | --- |
-
-| Secção 4 - | Medidas destinadas a prevenir distorções de concorrência e a fraude fiscal | 58 |
-| --- | --- | --- |
-
-| Capítulo 5 - | Regime especial aplicável ao ouro para investimento | 58 |
-| --- | --- | --- |
-
-| Secção 1 - | Disposições gerais | 58 |
-| --- | --- | --- |
-
-| Secção 2 - | Isenção do imposto | 59 |
-| --- | --- | --- |
-
-| Secção 3 - | Opção pela tributação | 59 |
-| --- | --- | --- |
-
-| Secção 4 - | Operações em mercados de ouro regulamentados | 59 |
-| --- | --- | --- |
-
-| Secção 5 - | Direitos e obrigações especiais dos negociantes em ouro para investimento | 59 |
-| --- | --- | --- |
-
-| Capítulo 6 - | Regime especial aplicável aos sujeitos passivos não estabelecidos que prestem serviços electrónicos a pessoas que não sejam sujeitos passivos | 60 |
-| --- | --- | --- |
-
-| Secção 1 - | Disposições gerais | 60 |
-| --- | --- | --- |
-
-| Secção 2 - | Regime especial dos serviços prestados por via electrónica | 60 |
-| --- | --- | --- |
-
-| TÍTULO XIII - | DERROGAÇÕES | 61 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Derrogações aplicáveis até à introdução do regime definitivo | 61 |
-| --- | --- | --- |
-
-| Secção 1 - | Derrogações aplicáveis aos Estados que já faziam parte da Comunidade em 1 de Janeiro de 1978 | 61 |
-| --- | --- | --- |
-
-| Secção 2 - | Derrogações aplicáveis aos Estados que aderiram à Comunidade após 1 de Janeiro de 1978 | 62 |
-| --- | --- | --- |
-
-| Secção 3 - | Disposições comuns às Secções 1 e 2 | 63 |
-| --- | --- | --- |
-
-| Capítulo 2 | Derrogações concedidas por autorização | 63 |
-| --- | --- | --- |
-
-| Secção 1 - | Medidas de simplificação e de prevenção da fraude e da evasão fiscais | 63 |
-| --- | --- | --- |
-
-| Secção 2 - | Acordos internacionais | 64 |
-| --- | --- | --- |
-
-| TÍTULO XIV - | DISPOSIÇÕES DIVERSAS | 64 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Medidas de aplicação | 64 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Comité do IVA | 64 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Taxas de conversão | 64 |
-| --- | --- | --- |
-
-| Capítulo 4 | Outras taxas, direitos e impostos | 65 |
-| --- | --- | --- |
-
-| TÍTULO XV - | DISPOSIÇÕES FINAIS | 65 |
-| --- | --- | --- |
-
-| Capítulo 1 - | Regime transitório de tributação das trocas comerciais entre Estados-Membros | 65 |
-| --- | --- | --- |
-
-| Capítulo 2 - | Medidas de transição aplicáveis no âmbito da adesão à União Europeia | 65 |
-| --- | --- | --- |
-
-| Capítulo 3 - | Transposição e entrada em vigor | 66 |
-| --- | --- | --- |
-
-| ANEXO I - | LISTA DAS ACTIVIDADES A QUE SE REFERE O TERCEIRO PARÁGRAFO DO N.º 1 DO ARTIGO 13.º | 67 |
-| --- | --- | --- |
-
-| ANEXO II - | LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE A ALÍNEA K) DO N.º 1 DO ARTIGO 56.º | 68 |
-| --- | --- | --- |
-
-| ANEXO III - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE PODEM APLICAR AS TAXAS REDUZIDAS PREVISTAS NO ARTIGO 98.º | 69 |
-| --- | --- | --- |
-
-| ANEXO IV - | LISTA DOS SERVIÇOS A QUE SE REFERE O ARTIGO 106.º | 70 |
-| --- | --- | --- |
-
-| ANEXO V - | CATEGORIAS DE BENS ABRANGIDAS PELOS REGIMES DE ENTREPOSTOS NÃO ADUANEIROS PREVISTOS NO N.º 2 DO ARTIGO 160.º | 71 |
-| --- | --- | --- |
-
-| ANEXO VI - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE REFERE A ALÍNEA D) DO N.º 1 DO ARTIGO 199.º | 72 |
-| --- | --- | --- |
-
-| ANEXO VII - | LISTA DAS ACTIVIDADES DE PRODUÇÃO AGRÍCOLA A QUE SE REFERE O PONTO 4) DO N.º 1 DO ARTIGO 295.º | 73 |
-| --- | --- | --- |
-
-| ANEXO VIII - | LISTA INDICATIVA DAS PRESTAÇÕES DE SERVIÇOS AGRÍCOLAS A QUE SE REFERE O PONTO 5) DO N.º 1 DO ARTIGO 295.º | 74 |
-| --- | --- | --- |
-
-| ANEXO IX | OBJECTOS DE ARTE E DE COLECÇÃO OU ANTIGUIDADES A QUE SE REFEREM OS PONTOS 2), 3) E 4) DO N.º 1 DO ARTIGO 311.º | 75 |
-| --- | --- | --- |
-
-| Parte A - | Objectos de arte | 75 |
-| --- | --- | --- |
-
-| Parte B - | Objectos de colecção | 75 |
-| --- | --- | --- |
-
-| Parte C - | Antiguidades | 75 |
-| --- | --- | --- |
-
-| ANEXO X - | LISTA DAS OPERAÇÕES OBJECTO DAS DERROGAÇÕES PREVISTAS NOS ARTIGOS 370.º e 371.º E NOS ARTIGOS 375.º a 390.º | 76 |
-| --- | --- | --- |
-
-| Parte A - | Operações que os Estados-Membros podem continuar a tributar | 76 |
-| --- | --- | --- |
-
-| Parte B - | Operações que os Estados-Membros podem continuar a isentar | 76 |
-| --- | --- | --- |
-
-| ANEXO XI - |  | 78 |
-| --- | --- | --- |
-
-| Parte A - | Directivas revogadas e respectivas alterações | 78 |
-| --- | --- | --- |
-
-| Parte B - | Prazos de transposição para o direito interno | 79 |
-| --- | --- | --- |
-
-| ANEXO XII - | QUADRO DE CORRESPONDÊNCIA | 81 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| TÍTULO I - | OBJECTO E ÂMBITO DE APLICAÇÃO |
+| TÍTULO II - | ÂMBITO DE APLICAÇÃO TERRITORIAL |
+| TÍTULO III - | SUJEITOS PASSIVOS |
+| TÍTULO IV - | OPERAÇÕES TRIBUTÁVEIS |
+| Capítulo 1 - | Entregas de bens |
+| Capítulo 2 - | Aquisições intracomunitárias de bens |
+| Capítulo 3 - | Prestações de serviços |
+| Capítulo 4 - | Importações de bens |
+| TÍTULO V - | LUGAR DAS OPERAÇÕES TRIBUTÁVEIS |
+| Capítulo 1 - | Lugar das entregas de bens |
+| Secção 1 - | Entregas de bens sem transporte |
+| Secção 2 - | Entregas de bens com transporte |
+| Secção 3 - | Entregas de bens a bordo de uma embarcação, de uma aeronave ou de um comboio |
+| Secção 4 - | Entregas de bens através dos sistemas de distribuição |
+| Capítulo 2 - | Lugar das aquisições intracomunitárias de bens |
+| Capítulo 3 - | Lugar das prestações de serviços |
+| Secção 1 - | Regra geral |
+| Secção 2 - | Disposições específicas |
+| Subsecção 1 - | Prestações de serviços dos intermediários |
+| Subsecção 2 - | Prestações de serviços relacionadas com bens imóveis |
+| Subsecção 3 - | Prestações de serviços de transporte |
+| Subsecção 4 - | Prestações de serviços culturais e similares, prestações de serviços acessórias dos transportes ou relativas a bens móveis corpóreos |
+| Subsecção 5 - | Prestações de serviços diversas |
+| Subsecção 6 - | Critério da utilização ou da exploração efectivas |
+| Capítulo 4 - | Lugar das importações de bens |
+| TÍTULO - | VI FACTO GERADOR E EXIGIBILIDADE DO IMPOSTO |
+| Capítulo 1 - | Disposições gerais |
+| Capítulo 2 - | Entregas de bens e prestações de serviços |
+| Capítulo 3 - | Aquisições intracomunitárias de bens |
+| Capítulo 4 - | Importações de bens |
+| TÍTULO VII - | VALOR TRIBUTÁVEL |
+| Capítulo 1 - | Definição |
+| Capítulo 2 - | Entregas de bens e prestações de serviços |
+| Capítulo 3 - | Aquisições intracomunitárias de bens |
+| Capítulo 4 - | Importações de bens |
+| Capítulo 5 - | Disposições diversas |
+| TÍTULO - | VIII TAXAS |
+| Capítulo 1 - | Aplicação das taxas |
+| Capítulo 2 - | Estrutura e níveis das taxas |
+| Secção 1 - | Taxa normal |
+| Secção 2 - | Taxas reduzidas |
+| Secção 3 - | Disposições específicas |
+| Capítulo 3 - | Disposições temporárias relativas a determinados serviços com grande intensidade do factor trabalho |
+| Capítulo 4 - | Disposições específicas aplicáveis até à introdução do regime definitivo |
+| Capítulo 5 - | Disposições temporárias |
+| TÍTULO - | IX ISENÇÕES |
+| Capítulo 1 - | Disposições gerais |
+| Capítulo 2 - | Isenções em benefício de certas actividades de interesse geral |
+| Capítulo 3 - | Isenções em benefício de outras actividades |
+| Capítulo 4 - | Isenções relacionadas com as operações intracomunitárias |
+| Secção 1 - | Isenções das entregas de bens |
+| Secção 2 - | Isenções das aquisições intracomunitárias de bens |
+| Secção 3 - | Isenções de determinadas prestações de serviços de transporte |
+| Capítulo 5 - | Isenções na importação |
+| Capítulo 6 - | Isenções na exportação |
+| Capítulo 7 - | Isenções aplicáveis aos transportes internacionais |
+| Capítulo 8 - | Isenções aplicáveis a determinadas operações assimiladas a exportações |
+| Capítulo 9 - | Isenções aplicáveis a prestações de serviços efectuadas por intermediários |
+| Capítulo 10 - | Isenções aplicáveis a operações relacionadas com o tráfego internacional de bens |
+| Secção 1 - | Entrepostos aduaneiros, entrepostos não aduaneiros e regimes similares |
+| Secção 2 - | Operações isentas para fins de exportação e no âmbito das trocas comerciais entre Estados-Membros |
+| Secção 3 - | Disposições comuns às Secções 1 e 2 |
+| TÍTULO X - | DEDUÇÕES |
+| Capítulo 1 - | Origem e âmbito do direito à dedução |
+| Capítulo 2 - | *Pro rata* de dedução |
+| Capítulo 3 - | Limitações do direito à dedução |
+| Capítulo 4 - | Disposições relativas ao exercício do direito à dedução |
+| Capítulo 5 - | Regularização das deduções |
+| TÍTULO XI - | OBRIGAÇÕES DOS SUJEITOS PASSIVOS E DE DETERMINADAS PESSOAS QUE NÃO SEJAM SUJEITOS PASSIVOS |
+| Capítulo 1 - | Obrigação de pagamento |
+| Secção 1 - | Devedores do imposto ao fisco |
+| Secção 2 - | Modalidades de pagamento |
+| Capítulo 2 - | Identificação |
+| Capítulo 3 - | Facturação |
+| Secção 1 - | Definição |
+| Secção 2 - | Noção de factura |
+| Secção 3 - | Emissão de facturas |
+| Secção 4 - | Conteúdo das facturas |
+| Secção 5 - | Transmissão das facturas por via electrónica |
+| Secção 6 - | Medidas de simplificação |
+| Capítulo 4 - | Contabilidade |
+| Secção 1 - | Definição |
+| Secção 2 - | Obrigações gerais |
+| Secção 3 - | Obrigações específicas relativas à armazenagem de todas as facturas |
+| Secção 4 - | Direito de acesso às facturas armazenadas por via electrónica noutro Estado-Membro |
+| Capítulo 5 - | Declarações |
+| Capítulo 6 - | Mapas recapitulativos |
+| Capítulo 7 - | Disposições diversas |
+| Capítulo 8 - | Obrigações relativas a determinadas operações de importação e de exportação |
+| Secção 1 - | Operações de importação |
+| Secção 2 - | Operações de exportação |
+| TÍTULO XII - | REGIMES ESPECIAIS |
+| Capítulo 1 - | Regime especial das pequenas empresas |
+| Secção 1 - | Regras simplificadas de tributação e de cobrança |
+| Secção 2 - | Isenções ou reduções degressivas |
+| Secção 3 - | Apresentação de relatórios e reexame |
+| Capítulo 2 - | Regime comum forfetário dos produtores agrícolas |
+| Capítulo 3 - | Regime especial das agências de viagens |
+| Capítulo 4 - | Regimes especiais aplicáveis aos bens em segunda mão, aos objectos de arte e de colecção e às antiguidades |
+| Secção 1 - | Definições |
+| Secção 2 - | Regime especial dos sujeitos passivos revendedores |
+| Subsecção 1 - | Regime da margem de lucro |
+| Subsecção 2 - | Regime de transição aplicável aos meios de transporte em segunda mão |
+| Secção 3 - | Regime especial das vendas em leilão |
+| Secção 4 - | Medidas destinadas a prevenir distorções de concorrência e a fraude fiscal |
+| Capítulo 5 - | Regime especial aplicável ao ouro para investimento |
+| Secção 1 - | Disposições gerais |
+| Secção 2 - | Isenção do imposto |
+| Secção 3 - | Opção pela tributação |
+| Secção 4 - | Operações em mercados de ouro regulamentados |
+| Secção 5 - | Direitos e obrigações especiais dos negociantes em ouro para investimento |
+| Capítulo 6 - | Regime especial aplicável aos sujeitos passivos não estabelecidos que prestem serviços electrónicos a pessoas que não sejam sujeitos passivos |
+| Secção 1 - | Disposições gerais |
+| Secção 2 - | Regime especial dos serviços prestados por via electrónica |
+| TÍTULO XIII - | DERROGAÇÕES |
+| Capítulo 1 - | Derrogações aplicáveis até à introdução do regime definitivo |
+| Secção 1 - | Derrogações aplicáveis aos Estados que já faziam parte da Comunidade em 1 de Janeiro de 1978 |
+| Secção 2 - | Derrogações aplicáveis aos Estados que aderiram à Comunidade após 1 de Janeiro de 1978 |
+| Secção 3 - | Disposições comuns às Secções 1 e 2 |
+| Capítulo 2 | Derrogações concedidas por autorização |
+| Secção 1 - | Medidas de simplificação e de prevenção da fraude e da evasão fiscais |
+| Secção 2 - | Acordos internacionais |
+| TÍTULO XIV - | DISPOSIÇÕES DIVERSAS |
+| Capítulo 1 - | Medidas de aplicação |
+| Capítulo 2 - | Comité do IVA |
+| Capítulo 3 - | Taxas de conversão |
+| Capítulo 4 | Outras taxas, direitos e impostos |
+| TÍTULO XV - | DISPOSIÇÕES FINAIS |
+| Capítulo 1 - | Regime transitório de tributação das trocas comerciais entre Estados-Membros |
+| Capítulo 2 - | Medidas de transição aplicáveis no âmbito da adesão à União Europeia |
+| Capítulo 3 - | Transposição e entrada em vigor |
+| ANEXO I - | LISTA DAS ACTIVIDADES A QUE SE REFERE O TERCEIRO PARÁGRAFO DO N.º 1 DO ARTIGO 13.º |
+| ANEXO II - | LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE A ALÍNEA K) DO N.º 1 DO ARTIGO 56.º |
+| ANEXO III - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE PODEM APLICAR AS TAXAS REDUZIDAS PREVISTAS NO ARTIGO 98.º |
+| ANEXO IV - | LISTA DOS SERVIÇOS A QUE SE REFERE O ARTIGO 106.º |
+| ANEXO V - | CATEGORIAS DE BENS ABRANGIDAS PELOS REGIMES DE ENTREPOSTOS NÃO ADUANEIROS PREVISTOS NO N.º 2 DO ARTIGO 160.º |
+| ANEXO VI - | LISTA DAS ENTREGAS DE BENS E DAS PRESTAÇÕES DE SERVIÇOS A QUE SE REFERE A ALÍNEA D) DO N.º 1 DO ARTIGO 199.º |
+| ANEXO VII - | LISTA DAS ACTIVIDADES DE PRODUÇÃO AGRÍCOLA A QUE SE REFERE O PONTO 4) DO N.º 1 DO ARTIGO 295.º |
+| ANEXO VIII - | LISTA INDICATIVA DAS PRESTAÇÕES DE SERVIÇOS AGRÍCOLAS A QUE SE REFERE O PONTO 5) DO N.º 1 DO ARTIGO 295.º |
+| ANEXO IX | OBJECTOS DE ARTE E DE COLECÇÃO OU ANTIGUIDADES A QUE SE REFEREM OS PONTOS 2), 3) E 4) DO N.º 1 DO ARTIGO 311.º |
+| Parte A - | Objectos de arte |
+| Parte B - | Objectos de colecção |
+| Parte C - | Antiguidades |
+| ANEXO X - | LISTA DAS OPERAÇÕES OBJECTO DAS DERROGAÇÕES PREVISTAS NOS ARTIGOS 370.º e 371.º E NOS ARTIGOS 375.º a 390.º |
+| Parte A - | Operações que os Estados-Membros podem continuar a tributar |
+| Parte B - | Operações que os Estados-Membros podem continuar a isentar |
+| ANEXO XI - |  |
+| Parte A - | Directivas revogadas e respectivas alterações |
+| Parte B - | Prazos de transposição para o direito interno |
+| ANEXO XII - | QUADRO DE CORRESPONDÊNCIA |
