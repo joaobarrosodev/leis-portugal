@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-12-15 | Directiva 80/1119/CEE do Conselho, de 17 de Novembro de 1980 |
+| 2007-01-01 | leis-portugal (ato por identificar) |
