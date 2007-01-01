@@ -1,6 +1,6 @@
 ###### Artigo 37.º — Direitos adquiridos específicos dos dentistas
 
-1. Os Estados-Membros reconhecerão, para efeitos do exercício das actividades profissionais de dentista sob os títulos enumerados no ponto 5.3.2 do anexo V, os títulos de formação de médico emitidos em Itália, Espanha, Áustria, República Checa e Eslováquia às pessoas que tenham iniciado a sua formação de médico até à data de referência indicada no referido anexo para o Estado-Membro em causa, se esses títulos vierem acompanhados de um certificado emitido pelas autoridades competentes deste Estado.
+1. Os Estados-Membros reconhecerão, para efeitos do exercício das actividades profissionais de dentista sob os títulos enumerados no ponto 5.3.2 do anexo V, os títulos de formação de médico [**►M1**](http://publications.europa.eu/resource/celex/32006L0100) emitidos em Itália, Espanha, Áustria, República Checa, Eslováquia e Roménia**◄** às pessoas que tenham iniciado a sua formação de médico até à data de referência indicada no referido anexo para o Estado-Membro em causa, se esses títulos vierem acompanhados de um certificado emitido pelas autoridades competentes deste Estado.
 
 Esse certificado deverá comprovar que se encontram preenchidas as duas condições seguintes:
 

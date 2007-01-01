@@ -76,6 +76,8 @@
 
 [Artigo 23.º — Direitos adquiridos](artigo-0023.md)
 
+[Artigo 23.º-A — Circunstâncias específicas](artigo-0023-a.md)
+
 ## Secção 2
 
 ### Médico
@@ -103,6 +105,8 @@
 [Artigo 32.º — Exercício das actividades profissionais de enfermeiro responsável por cuidados gerais](artigo-0032.md)
 
 [Artigo 33.º — Direitos adquiridos específicos dos enfermeiros responsáveis por cuidados gerais](artigo-0033.md)
+
+[Artigo 33.º-A](artigo-0033-a.md)
 
 ## Secção 4
 
@@ -135,6 +139,8 @@
 [Artigo 42.º — Exercício das actividades profissionais de parteira](artigo-0042.md)
 
 [Artigo 43.º — Direitos adquiridos específicos das parteiras](artigo-0043.md)
+
+[Artigo 43.º-A](artigo-0043-a.md)
 
 ## Secção 7
 
@@ -204,54 +210,212 @@
 
 [Artigo 65.º — Destinatários](artigo-0065.md)
 
+## ANEXO I
+
+### Lista de associações ou organizações profissionais que preenchem as condições do n.º 2 do artigo 3.º
+
+[IRLANDA (^26^)](anexo-i/irlanda-26.md)
+
+[REINO UNIDO](anexo-i/reino-unido.md)
+
+## ANEXO II
+
+### Lista dos ciclos de formação de estrutura específica a que se refere a subalínea ii) da alínea c) artigo 11.º
+
+[1. Domínio paramédico e dos cuidados infantis](anexo-ii/1-dominio-paramedico-e-dos-cuidados-infantis.md)
+
+[2. Sector dos mestres-artesãos («Mester/Meister/Maître»), que corresponde a ciclos de estudos e de formação relativos às actividades artesanais não abrangidas pelo capítulo II do título III da presente directiva](anexo-ii/2-sector-dos-mestres-artesaos-mester-meister-maitre-que-corr.md)
+
+[3. Domínio marítimo](anexo-ii/3-dominio-maritimo.md)
+
+[4. Domínio técnico](anexo-ii/4-dominio-tecnico.md)
+
+[5. Formações no Reino Unido reconhecidas como National Vocational Qualifications ou como Scottish Vocational Qualifications:](anexo-ii/5-formacoes-no-reino-unido-reconhecidas-como-national-vocati.md)
+
+## ANEXO III
+
+[Lista dos ciclos de formação regulamentados referidos no terceiro parágrafo do n.º 2 do artigo 13.º](anexo-iii/lista-dos-ciclos-de-formacao-regulamentados-referidos-no-ter.md)
+
+## ANEXO IV
+
+### Actividades ligadas às categorias de experiência profissional referidas nos artigos 17.º, 18.º e 19.º
+
+### Lista I
+
+### Classes abrangidas pela Directiva 64/427/CEE, alterada pela Directiva 69/77/CEE, e pelas Directivas 68/366/CEE e 82/489/CEE
+
+[1 Directiva 64/427/CEE](anexo-iv/1-directiva-64-427-cee.md)
+
+[2 Directiva 68/366/CEE](anexo-iv/2-directiva-68-366-cee.md)
+
+[3 Directiva 82/489/CEE](anexo-iv/3-directiva-82-489-cee.md)
+
+### Lista II
+
+### Classes das Directivas 75/368/CEE, 75/369/CEE e 82/470/CEE
+
+[1 Directiva 75/368/CEE (actividades referidas no n.º 1 do artigo 5.º)](anexo-iv/1-directiva-75-368-cee-actividades-referidas-no-n-o-1-do-art.md)
+
+[2 Directiva 75/369/CEE (artigo 6.º: quando a actividade for considerada industrial ou artesanal)](anexo-iv/2-directiva-75-369-cee-artigo-6-o-quando-a-actividade-for-co.md)
+
+[3 Directiva 82/470/CEE (n.^os^ 1 e 3 do artigo 6.º)](anexo-iv/3-directiva-82-470-cee-n-os-1-e-3-do-artigo-6-o.md)
+
+### Lista III
+
+### Directivas 64/222/CEE, 68/364/CEE, 68/368/CEE, 75/368/CEE, 75/369/CEE, 70/523/CEE e 82/470/CEE
+
+[1 Directiva 64/222/CEE](anexo-iv/1-directiva-64-222-cee.md)
+
+[2 Directiva 68/364/CEE](anexo-iv/2-directiva-68-364-cee.md)
+
+[3 Directiva 68/368/CEE](anexo-iv/3-directiva-68-368-cee.md)
+
+[4 Directiva 75/368/CEE (artigo 7.º)](anexo-iv/4-directiva-75-368-cee-artigo-7-o.md)
+
+[5 Directiva 75/369/CEE (artigo 5.º)](anexo-iv/5-directiva-75-369-cee-artigo-5-o.md)
+
+[6 Directiva 70/523/CEE](anexo-iv/6-directiva-70-523-cee.md)
+
+[7 Directiva 82/470/CEE (n.º 2 do artigo 6.º)](anexo-iv/7-directiva-82-470-cee-n-o-2-do-artigo-6-o.md)
+
+## ANEXO V
+
+### Reconhecimento com base na coordenação das condições mínimas de formação
+
+### V.1. MÉDICO
+
+[5.1.1. Títulos de formação médica de base](anexo-v/5-1-1-titulos-de-formacao-medica-de-base.md)
+
+[5.1.2. Títulos de formação de médico especialista](anexo-v/5-1-2-titulos-de-formacao-de-medico-especialista.md)
+
+[5.1.3. Títulos de formação de médico especialista](anexo-v/5-1-3-titulos-de-formacao-de-medico-especialista.md)
+
+[5.1.4. Títulos de formação de médico generalista (clínica geral)](anexo-v/5-1-4-titulos-de-formacao-de-medico-generalista-clinica-gera.md)
+
+### V.2. ENFERMEIRO RESPONSÁVEL POR CUIDADOS GERAIS
+
+[5.2.1. Programa de estudos para os enfermeiros responsáveis por cuidados gerais](anexo-v/5-2-1-programa-de-estudos-para-os-enfermeiros-responsaveis-p.md)
+
+[5.2.2. Títulos de formação de enfermeiro responsável por cuidados gerais](anexo-v/5-2-2-titulos-de-formacao-de-enfermeiro-responsavel-por-cuid.md)
+
+### V.3. DENTISTA
+
+[5.3.1. Programa de estudos para os dentistas](anexo-v/5-3-1-programa-de-estudos-para-os-dentistas.md)
+
+[5.3.2. Títulos de formação básica de dentista](anexo-v/5-3-2-titulos-de-formacao-basica-de-dentista.md)
+
+[5.3.3. Títulos de formação de dentistas especialistas](anexo-v/5-3-3-titulos-de-formacao-de-dentistas-especialistas.md)
+
+### V. 4. VETERINÁRIO
+
+[5.4.1. Programa de estudos para os veterinários](anexo-v/5-4-1-programa-de-estudos-para-os-veterinarios.md)
+
+[5.4.2. Títulos de formação de veterinário](anexo-v/5-4-2-titulos-de-formacao-de-veterinario.md)
+
+### V.5. PARTEIRA
+
+[5.5.1. Programa de estudos para as parteiras (Vias de formação I e II)](anexo-v/5-5-1-programa-de-estudos-para-as-parteiras-vias-de-formacao.md)
+
+[5.5.2. Títulos de formação de parteira](anexo-v/5-5-2-titulos-de-formacao-de-parteira.md)
+
+### V.6. FARMACÊUTICO
+
+[5.6.1. Programa de estudos para os farmacêuticos](anexo-v/5-6-1-programa-de-estudos-para-os-farmaceuticos.md)
+
+[5.6.2. ítulos de formação de farmacêutico](anexo-v/5-6-2-itulos-de-formacao-de-farmaceutico.md)
+
+### V.7. ARQUITECTO
+
+[5.7.1. Títulos de formação de arquitecto reconhecidos de acordo com o artigo 46.º](anexo-v/5-7-1-titulos-de-formacao-de-arquitecto-reconhecidos-de-acor.md)
+
+## ANEXO VI
+
+### Direitos adquiridos aplicáveis às profissões que são objecto de reconhecimento com base na coordenação das condições mínimas de formação
+
+[6. Títulos de formação de arquitecto que beneficiam dos direitos adquiridos ao abrigo do n.º 1 do artigo 49.º](anexo-vi/6-titulos-de-formacao-de-arquitecto-que-beneficiam-dos-direi.md)
+
+## ANEXO VII
+
+### Documentos e certificados exigidos nos termos do n.º 1 do artigo 50.º
+
+[1. Documentos](anexo-vii/1-documentos.md)
+
+[2. Certificados](anexo-vii/2-certificados.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc1-L_2005255PT.01002201-E0001) [JO C 181 E de 30.7.2002, p. 183](http://publications.europa.eu/resource/oj/JOC_2002_181_E_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0001)) JO C 181 E de 30.7.2002, p. 183.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc2-L_2005255PT.01002201-E0002) [JO C 61 de 14.3.2003, p. 67](http://publications.europa.eu/resource/oj/JOC_2003_061_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0002)) JO C 61 de 14.3.2003, p. 67.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc3-L_2005255PT.01002201-E0003) Parecer do Parlamento Europeu de 11 de Fevereiro de 2004 ([JO C 97 E de 22.4.2004, p. 230](http://publications.europa.eu/resource/oj/JOC_2004_097_E_TOC)), posição comum do Conselho de 21 de Dezembro de 2004 ([JO C 58 E de 8.3.2005, p. 1](http://publications.europa.eu/resource/oj/JOC_2005_058_E_TOC)) e posição do Parlamento Europeu de 11 de Maio de 2005 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 6 de Junho de 2005.
+> ([^3^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 11 de Fevereiro de 2004 (JO C 97 E de 22.4.2004, p. 230), posição comum do Conselho de 21 de Dezembro de 2004 (JO C 58 E de 8.3.2005, p. 1) e posição do Parlamento Europeu de 11 de Maio de 2005 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 6 de Junho de 2005.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc4-L_2005255PT.01002201-E0004) [JO L 178 de 17.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_178_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0004)) JO L 178 de 17.7.2000, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc5-L_2005255PT.01002201-E0005) [JO L 19 de 24.1.1989, p. 16](http://publications.europa.eu/resource/oj/JOL_1989_019_R_TOC). Directiva alterada pela Directiva 2001/19/CE do Parlamento Europeu e do Conselho ([JO L 206 de 31.7.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_206_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0005)) JO L 19 de 24.1.1989, p. 16. Directiva alterada pela Directiva 2001/19/CE do Parlamento Europeu e do Conselho (JO L 206 de 31.7.2001, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc6-L_2005255PT.01002201-E0006) [JO L 209 de 24.7.1992, p. 25](http://publications.europa.eu/resource/oj/JOL_1992_209_R_TOC). Directiva com a última redacção que lhe foi dada pela Decisão 2004/108/CE da Comissão ([JO L 32 de 5.2.2004, p. 15](http://publications.europa.eu/resource/oj/JOL_2004_032_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0006)) JO L 209 de 24.7.1992, p. 25. Directiva com a última redacção que lhe foi dada pela Decisão 2004/108/CE da Comissão (JO L 32 de 5.2.2004, p. 15).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc7-L_2005255PT.01002201-E0007) [JO L 201 de 31.7.1999, p. 77](http://publications.europa.eu/resource/oj/JOL_1999_201_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0007)) JO L 201 de 31.7.1999, p. 77.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc8-L_2005255PT.01002201-E0008) [JO L 176 de 15.7.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_176_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^8^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0008)) JO L 176 de 15.7.1977, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc9-L_2005255PT.01002201-E0009) [JO L 176 de 15.7.1977, p. 8](http://publications.europa.eu/resource/oj/JOL_1977_176_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^9^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0009)) JO L 176 de 15.7.1977, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc10-L_2005255PT.01002201-E0010) [JO L 233 de 24.8.1978, p. 1](http://publications.europa.eu/resource/oj/JOL_1978_233_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^10^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0010)) JO L 233 de 24.8.1978, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc11-L_2005255PT.01002201-E0011) [JO L 233 de 24.8.1978, p. 10](http://publications.europa.eu/resource/oj/JOL_1978_233_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^11^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0011)) JO L 233 de 24.8.1978, p. 10. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc12-L_2005255PT.01002201-E0012) [JO L 362 de 23.12.1978, p. 1](http://publications.europa.eu/resource/oj/JOL_1978_362_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^12^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0012)) JO L 362 de 23.12.1978, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc13-L_2005255PT.01002201-E0013) [JO L 362 de 23.12.1978, p. 7](http://publications.europa.eu/resource/oj/JOL_1978_362_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^13^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0013)) JO L 362 de 23.12.1978, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc14-L_2005255PT.01002201-E0014) [JO L 33 de 11.2.1980, p. 1](http://publications.europa.eu/resource/oj/JOL_1980_033_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^14^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0014)) JO L 33 de 11.2.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc15-L_2005255PT.01002201-E0015) [JO L 33 de 11.2.1980, p. 8](http://publications.europa.eu/resource/oj/JOL_1980_033_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^15^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0015)) JO L 33 de 11.2.1980, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc16-L_2005255PT.01002201-E0016) [JO L 223 de 21.8.1985, p. 15](http://publications.europa.eu/resource/oj/JOL_1985_223_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^16^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0016)) JO L 223 de 21.8.1985, p. 15. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc17-L_2005255PT.01002201-E0017) [JO L 253 de 24.9.1985, p. 34](http://publications.europa.eu/resource/oj/JOL_1985_253_R_TOC). Directiva com a redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^17^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0017)) JO L 253 de 24.9.1985, p. 34. Directiva com a redacção que lhe foi dada pela Directiva 2001/19/CE.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc18-L_2005255PT.01002201-E0018) [JO L 253 de 24.9.1985, p. 37](http://publications.europa.eu/resource/oj/JOL_1985_253_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^18^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0018)) JO L 253 de 24.9.1985, p. 37. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc19-L_2005255PT.01002201-E0019) [JO L 165 de 7.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_165_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) N.º 1882/2003 do Parlamento Europeu e do Conselho ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^19^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0019)) JO L 165 de 7.7.1993, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) N.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc20-L_2005255PT.01002201-E0020) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (rectificação: [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^20^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0020)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc21-L_2005255PT.01002201-E0021) [JO L 78 de 26.3.1977, p. 17](http://publications.europa.eu/resource/oj/JOL_1977_078_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^21^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0021)) JO L 78 de 26.3.1977, p. 17. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc22-L_2005255PT.01002201-E0022) [JO L 77 de 14.3.1998, p. 36](http://publications.europa.eu/resource/oj/JOL_1998_077_R_TOC). Directiva alterada pelo Acto de Adesão de 2003.
+> ([^22^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0022)) JO L 77 de 14.3.1998, p. 36. Directiva alterada pelo Acto de Adesão de 2003.
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc23-L_2005255PT.01002201-E0023) [JO L 145 de 13.6.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_145_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE ([JO L 168 de 1.5.2004, p. 35](http://publications.europa.eu/resource/oj/JOL_2004_168_R_TOC)).
+> ([^23^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0023)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc24-L_2005255PT.01002201-E0024) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
+> ([^24^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0024)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/0902feb0-533e-4c11-8de9-98a68757f4ff.0017.03/DOC_1#ntc25-L_2005255PT.01002201-E0025) [JO L 201 de 31.7.2002, p. 37](http://publications.europa.eu/resource/oj/JOL_2002_201_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0025)) JO L 201 de 31.7.2002, p. 37.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0026)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
+
+> Institute of Chartered Accountants in England and Wales
+
+> Institute of Chartered Accountants of Scotland
+
+> Institute of Actuaries
+
+> Faculty of Actuaries
+
+> The Chartered Institute of Management Accountants
+
+> Institute of Chartered Secretaries and Administrators
+
+> Royal Town Planning Institute
+
+> Royal Institution of Chartered Surveyors
+
+> Chartered Institute of Building.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0027)) Somente para efeitos da actividade de verificação de contas.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0028)) A partir de 1 de Junho de 1994, o título de «Krankengymnast(in)» foi substituído pelo de «Physiotherapeut(in)». Não obstante, os membros da profissão que tenham obtido os seus diplomas antes desta data poderão, se pretenderem, continuar a utilizar o título de «Krankengymnast(in)».
+
+> ([^29^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#src.E0029)) A duração mínima de três anos poderá ser reduzida para dois anos caso o interessado possua as habilitações necessárias para acesso à universidade («Abitur»), ou seja, 13 anos de formação e estudos prévios, ou as habilitações necessárias para acesso às «Fachhochschule» («Fachhochschulreife»), ou seja, 12 anos de formação e estudos prévios.

@@ -2,7 +2,7 @@
 
 1. Os títulos de formação de parteira enumerados no ponto 5.5.2 do anexo V beneficiam do reconhecimento automático ao abrigo do artigo 21.º, se corresponderem a um dos critérios seguintes:
 
-a) Formação a tempo inteiro de parteira de, pelo menos, três anos: i) subordinada à posse de um diploma, certificado ou outro título que confira acesso aos estabelecimentos universitários ou de ensino superior, ou, se assim não for, que garanta um nível equivalente de conhecimentos, ou ii) seguida de uma prática profissional de dois anos, pela qual será emitido um certificado nos termos do n.º 2;
+a) Formação a tempo inteiro de parteira de, pelo menos, três anos:
 
 i) subordinada à posse de um diploma, certificado ou outro título que confira acesso aos estabelecimentos universitários ou de ensino superior, ou, se assim não for, que garanta um nível equivalente de conhecimentos, ou
 

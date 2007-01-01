@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-09-30 | Directiva 2005/36/CE do Parlamento Europeu e do Conselho, de 7 de Setembro de 2005 |
+| 2007-01-01 | DIRECTIVA 2006/100/CE DO CONSELHO de 20 de Novembro de 2006 |

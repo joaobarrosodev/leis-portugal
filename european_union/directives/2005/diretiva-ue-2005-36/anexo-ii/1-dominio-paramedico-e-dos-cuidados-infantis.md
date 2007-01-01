@@ -1,0 +1,163 @@
+### 1. Domínio paramédico e dos cuidados infantis
+
+As formações de:
+
+na Alemanha:
+
+— enfermeiro(a) puericultor(a) («Kinderkrankenschwester/Kinderkrankenpfleger»)
+
+— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#E0028))
+
+— terapeuta do trabalho/ergoterapeuta («Beschäftigungs- und Arbeitstherapeut/Ergotherapeut»)
+
+— ortofonista («Logopäde/Logopädin»)
+
+— ortoptista («Orthoptist(in)»)
+
+— educador(a) reconhecido(a) pelo Estado [«Staatlich anerkannte(r) Erzieher(in)»]
+
+— educador(a) terapeuta reconhecido(a) pelo Estado [«Staatlich anerkannte(r) Heilpädagoge(-in)»]
+
+— técnico(a) de laboratório [«medizinisch-technische(r) Laboratoriums-Assistent(in)»]
+
+— técnico(a) de radiologia [«medizinisch-technische(r) Radiologie-Assistent(in)»]
+
+— técnico(a) de diagnóstico funcional [«medizinisch-technische(r) Assistent(in) fuer Funktionsdiagnostik»]
+
+— técnico(a) de medicina veterinária [«veterinärmedizinisch-technische(r) Assistent(in)»]
+
+— dietista [«Diätassistent(in)»]
+
+— técnico de farmácia («Pharmazieingenieur»), com formação adquirida antes de 31 de Março de 1994 na antiga República Democrática Alemã ou no território dos novos Länder
+
+— enfermeiro(a) psiquiátrico(a) [«Psychiatrische(r) Krankenschwester/Krankenpfleger»]
+
+— terapeuta da fala [«Sprachtherapeut(in)»]
+
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de treze anos, dos quais:
+
+— pelo menos três anos de formação profissional numa escola especializada, sancionada por um exame, eventualmente completada por um ciclo de especialização de um ou dois anos sancionado por um exame
+
+— ou pelo menos dois anos e meio numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos seis meses ou por um estágio profissional de pelo menos seis meses num estabelecimento reconhecido
+
+— ou pelo menos dois anos numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos um ano ou por um estágio profissional de pelo menos um ano num estabelecimento reconhecido.
+
+na República Checa:
+
+— assistente de cuidados de saúde («Zdravotnický asistent»)
+
+que corresponde a uma formação com uma duração total de pelo menos 13 anos, incluindo pelo menos oito anos de ensino básico e quatro anos de ensino profissional numa escola médica de nível secundário, sancionados pelo exame «maturitní zkouška»
+
+— assistente de nutricionismo («Nutriční asistent»)
+
+que corresponde a uma formação com uma duração total de pelo menos 13 anos, incluindo pelo menos oito anos de ensino básico e quatro anos de ensino profissional numa escola médica de nível secundário, completados pelo exame «Nutriční zkouška»
+
+em Itália:
+
+— mecânico dentário («odontotecnico»)
+
+— óptico-optometrista («ottico»)
+
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de treze anos, dos quais:
+
+— pelo menos três anos de formação profissional numa escola especializada, sancionada por um exame e eventualmente completados por um ciclo de especialização de um ou dois anos sancionado por um exame
+
+— ou pelo menos dois anos e meio numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos seis meses ou por um estágio profissional de pelo menos seis meses num estabelecimento reconhecido
+
+— ou pelo menos dois anos numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos um ano ou por um estágio profissional de pelo menos um ano num estabelecimento reconhecido.
+
+em Chipre:
+
+— mecânico dentário («Οδοντοτεχνίτης»)
+
+que corresponde a uma formação com uma duração total de pelo menos 14 anos, incluindo pelo menos seis anos de ensino básico, seis anos de ensino secundário e dois anos de ensino superior profissional, seguidos de um ano de experiência profissional
+
+— óptico-optometrista («tεχνικός Οπτικός»)
+
+que corresponde a uma formação com uma duração total de pelo menos 14 anos, incluindo pelo menos seis anos de ensino básico, seis anos de ensino secundário e dois anos de ensino superior, seguidos de um ano de experiência profissional
+
+na Letónia:
+
+— ajudante de dentista («zobārstniecības māsa»)
+
+que corresponde a uma formação com uma duração total de pelo menos 13 anos, incluindo pelo menos 10 anos de ensino geral e dois anos de ensino profissional numa escola médica, seguidos de três anos de experiência profissional, sancionados por um exame para a obtenção do diploma de especialidade
+
+— assistente de laboratório biomédico («biomedicīnas laborants»)
+
+que corresponde a uma formação com uma duração total de pelo menos 12 anos, incluindo pelo menos 10 anos de ensino geral e dois anos de ensino profissional numa escola médica, seguidos de dois anos de experiência profissional, sancionados por um exame para obtenção do diploma de especialidade
+
+— mecânico dentário («zobu tehniķis»)
+
+que corresponde a uma formação com uma duração total de pelo menos 12 anos, incluindo pelo menos 10 anos de ensino geral e dois anos de ensino profissional numa escola médica, seguidos de dois anos de experiência profissional, sancionados por um exame para a obtenção do diploma de especialidade
+
+— assistente fisioterapeuta («fizioterapeita asistents»)
+
+que corresponde a uma formação com uma duração total de pelo menos 13 anos, incluindo pelo menos 10 anos de ensino geral e três anos de ensino profissional numa escola médica, seguidos de dois anos de experiência profissional, sancionados por um exame para a obtenção do diploma de especialidade
+
+no Luxemburgo:
+
+— assistente técnico(a) de radiologia [«assistant(e) technique médical(e) en radiologie»]
+
+— assistente técnico(a) de laboratório [«assistant(e) technique médical(e) de laboratoire»]
+
+— enfermeiro(a) psiquiátrico(a) («infirmier/ière psychiatrique»)
+
+— assistente técnico(a) de cirurgia [«assistant(e) technique médical(e) en chirurgie»]
+
+— enfermeiro(a) puericultor(a) («infirmier/ière puériculteur/trice»)
+
+— enfermeiro(a) anestesista («infirmier/ière anesthésiste»)
+
+— massagista diplomado(a) [«masseur/euse diplômé(e)»]
+
+— educador(a) («éducateur/trice»)
+
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de treze anos, dos quais:
+
+— pelo menos três anos de formação profissional numa escola especializada, sancionada por um exame e eventualmente completados por um ciclo de especialização de um ou dois anos sancionado por um exame
+
+— ou pelo menos dois anos e meio numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos seis meses ou por um estágio profissional de pelo menos seis meses num estabelecimento reconhecido
+
+— ou pelo menos dois anos numa escola especializada, sancionados por um exame e completados por uma prática profissional de pelo menos um ano ou por um estágio profissional de pelo menos um ano num estabelecimento reconhecido.
+
+nos Países Baixos:
+
+— assistente de medicina veterinária («dierenartsassistent»)
+
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de treze anos, dos quais dos quais três anos de formação profissional numa escola especializada (sistema «MBO») ou, em alternativa, três anos de formação profissional segundo o sistema dual de aprendizagem («LLW»), sancionada em ambos os casos por um exame.
+
+na Áustria:
+
+— formação de base específica para enfermeiros puericultores e especializados no tratamento de adolescentes («spezielle Grundausbildung in der Kinder- und Jugendlichenpflege»)
+
+— formação de base específica para enfermeiros psiquiátricos («spezielle Grundausbildung in der psychiatrischen Gesundheits- und Krankenpflege»)
+
+— óptico-optometrista de lentes de contacto («Kontaktlinsenoptiker»)
+
+— pedicuro («Fußpfleger»)
+
+— mecânico de próteses auditivas («Hörgeräteakustiker»)
+
+— droguista («Drogist»)
+
+que correspondem a um ciclo de estudos e de formação com uma duração total mínima de 14 anos, incluindo pelo menos cinco anos de formação num quadro de formação estruturada, divididos por um período de aprendizagem mínimo de três anos, que inclua formação recebida em parte no local de trabalho e em parte num estabelecimento de formação profissional e um período de prática e de formação profissionais, sancionados por um exame profissional que dê direito a exercer a profissão e a formar aprendizes
+
+— massagista («Masseur»)
+
+que corresponde a um ciclo de estudos e de formação com uma duração total de 14 anos, incluindo cinco anos de formação num quadro de formação estruturada, que inclua um período de aprendizagem de dois anos, um período de prática e formação profissionais de dois anos e um curso de formação de um ano, sancionados por um exame profissional que dê direito a exercer a profissão e a formar aprendizes
+
+— educador(a) de infância («Kindergärtner/in»)
+
+— educador(a) («Erzieher»)
+
+que correspondem a um ciclo de esudos e de formação com uma duração total de 13 anos, incluindo cinco anos de formação profissional numa escola especializada, sancionados por um exame
+
+na Eslováquia:
+
+— professor(a) no domínio da dança em escolas de ensino artístico de nível básico («učiteľ v tanečnom odbore na základných umeleckých školách»),
+
+que corresponde a uma formação com uma duração total de pelo menos 14 anos e meio, incluindo oito anos de ensino básico, quatro anos de estudos num estabelecimento de ensino secundário especializado e uma formação de cinco semestres em pedagogia da dança
+
+— educador(a) em estabelecimentos de ensino especial e em centros de serviços sociais («vychovávatel' v špeciálnych výchovných zariadeniach a v zariadeniach sociálnych sluÿieb»)
+
+que corresponde a uma formação com uma duração total de pelo menos 14 anos, incluindo oito a nove anos de ensino básico, quatro anos num estabelecimento de ensino secundário especializado em pedagogia ou noutro estabelecimento de ensino secundário e dois anos de estudos pedagógicos suplementares, a tempo parcial.
