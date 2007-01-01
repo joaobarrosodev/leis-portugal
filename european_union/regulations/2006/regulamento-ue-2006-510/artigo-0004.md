@@ -14,7 +14,7 @@ d) Os elementos que provam que o produto agrícola ou o género alimentício sã
 
 e) A descrição do método de obtenção do produto agrícola ou do género alimentício e, se necessário, os métodos locais, leais e constantes, bem como os elementos referentes ao seu acondicionamento, sempre que o agrupamento requerente, na acepção do n.º 1 do artigo 5.º, determine e justifique que o acondicionamento deve ser realizado na área geográfica delimitada, a fim de salvaguardar a qualidade ou garantir a origem ou assegurar o controlo;
 
-f) Os elementos que justificam: i) a relação entre a qualidade ou as características do produto agrícola ou do género alimentício e o meio geográfico referido na alínea a) do n.º 1 do artigo 2.º; ou, conforme o caso, ii) a relação entre uma qualidade determinada, a reputação ou outra característica do produto agrícola ou do género alimentício e a origem geográfica referida na alínea b) do n.º 1 do artigo 2.º;
+f) Os elementos que justificam:
 
 i) a relação entre a qualidade ou as características do produto agrícola ou do género alimentício e o meio geográfico referido na alínea a) do n.º 1 do artigo 2.º; ou, conforme o caso,
 

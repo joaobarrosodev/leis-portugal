@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente regulamento, entende-se por:
 
-a) «Denominação de origem»: o nome de uma região, de um local determinado ou, em casos excepcionais, de um país, que serve para designar um produto agrícola ou um género alimentício: — originário dessa região, desse local determinado ou desse país, — cuja qualidade ou características se devem essencial ou exclusivamente a um meio geográfico específico, incluindo os factores naturais e humanos, e — cuja produção, transformação e elaboração ocorrem na área geográfica delimitada;
+a) «Denominação de origem»: o nome de uma região, de um local determinado ou, em casos excepcionais, de um país, que serve para designar um produto agrícola ou um género alimentício:
 
 — originário dessa região, desse local determinado ou desse país,
 
@@ -10,7 +10,7 @@ a) «Denominação de origem»: o nome de uma região, de um local determinado o
 
 — cuja produção, transformação e elaboração ocorrem na área geográfica delimitada;
 
-b) «Indicação geográfica»: o nome de uma região, de um local determinado ou, em casos excepcionais, de um país, que serve para designar um produto agrícola ou um género alimentício: — originário dessa região, desse local determinado ou desse país, e — que possui determinada qualidade, reputação ou outras características que podem ser atribuídas a essa origem geográfica, e — cuja produção e/ou transformação e/ou elaboração ocorrem na área geográfica delimitada.
+b) «Indicação geográfica»: o nome de uma região, de um local determinado ou, em casos excepcionais, de um país, que serve para designar um produto agrícola ou um género alimentício:
 
 — originário dessa região, desse local determinado ou desse país, e
 

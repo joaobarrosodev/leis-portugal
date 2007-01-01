@@ -14,7 +14,7 @@ a) O nome e o endereço do agrupamento requerente;
 
 b) O caderno de especificações previsto no artigo 4.º;
 
-c) Um documento único que inclua: i) os elementos principais do caderno de especificações: a denominação, a descrição do produto, incluindo, se necessário, as regras específicas aplicáveis ao seu acondicionamento e rotulagem, e a descrição sucinta da delimitação da área geográfica, ii) a descrição da relação do produto com o meio geográfico ou com a origem geográfica referidos nas alíneas a) ou b) do n.º 1 do artigo 2.º, conforme o caso, incluindo, se for caso disso, os elementos específicos da descrição do produto ou do método de produção que justificam a relação.
+c) Um documento único que inclua:
 
 i) os elementos principais do caderno de especificações: a denominação, a descrição do produto, incluindo, se necessário, as regras específicas aplicáveis ao seu acondicionamento e rotulagem, e a descrição sucinta da delimitação da área geográfica,
 
@@ -56,8 +56,16 @@ d) A referência da publicação do caderno de especificações referida no quin
 
 8. Os Estados-Membros porão em vigor as disposições legislativas, regulamentares ou administrativas necessárias para dar cumprimento ao disposto nos n.^os^ 4 a 7 o mais tardar em 31 de Março de 2007.
 
+A Bulgária e a Roménia introduzirão essas disposições legislativas, regulamentares e administrativas o mais tardar um ano após a data da adesão.
+
 9. Sempre que diga respeito a uma área geográfica situada num país terceiro, o pedido de registo é constituído pelos elementos previstos no n.º 3 e pelos elementos que provem que a denominação em questão é protegida no seu país de origem.
 
 O pedido é dirigido à Comissão, quer directamente, quer através das autoridades do país terceiro em causa.
 
 10. Os documentos referidos no presente artigo transmitidos à Comissão são redigidos numa das línguas oficiais das instituições da União Europeia, ou acompanhados de uma tradução autenticada numa dessas línguas.
+
+11. Para a Bulgária e a Roménia a protecção nacional das indicações geográficas e das denominações de origem existente à data da adesão pode continuar durante doze meses a contar da data da adesão.
+
+Se for apresentado à Comissão um pedido de registo ao abrigo do presente regulamento até ao final do período supra mencionado, essa protecção cessa na data em que for tomada uma decisão sobre o registo nos termos do presente regulamento.
+
+As consequências da protecção nacional transitória, no caso de a denominação não ser registada em conformidade com o presente regulamento, são da exclusiva responsabilidade do Estado-Membro em questão.
