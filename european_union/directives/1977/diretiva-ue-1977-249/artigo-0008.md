@@ -1,4 +1,4 @@
-###### Artigo 8o
+###### Artigo 8.º
 
 1. Os Estados-membros tomarão as medidas necessárias para darem cumprimento à presente directiva no prazo de dois anos a contar da sua notificação. Desse facto informarão imediatamente a Comissão.
 

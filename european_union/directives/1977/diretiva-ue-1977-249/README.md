@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-03-26 | Directiva 77/249/CEE do Conselho, de 22 de Março de 1977 |
+| 2007-01-01 | DIRECTIVA 2006/100/CE DO CONSELHO de 20 de Novembro de 2006 e mais 4 atos |
