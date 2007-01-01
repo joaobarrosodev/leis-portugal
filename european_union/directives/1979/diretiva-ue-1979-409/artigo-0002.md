@@ -1,0 +1,3 @@
+###### Artigo 2º
+
+Os Estados-membros tomarão todas as medidas necessárias para manter ou adaptar a população de todas as espécies de aves referidas no artigo 1º a um nível que corresponda nomeadamente às exigências ecológicas, científicas e culturais, tendo em conta as experiências económicas e de recreio.

@@ -1,38 +1,38 @@
-**Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens** *Jornal Oficial nº L 103 de 25/04/1979 p. 0001 - 0018 Edição especial grega: Capítulo 15 Fascículo 1 p. 0202 Edição especial espanhola: Capítulo 15 Fascículo 2 p. 0125 Edição especial portuguesa: Capítulo 15 Fascículo 2 p. 0125 Edição especial finlandesa: Capítulo 15 Fascículo 2 p. 0161 Edição especial sueca: Capítulo 15 Fascículo 2 p. 0161*
+de 2 de Abril de 1979
 
-DIRECTIVA DO CONSELHO de 2 de Abril de 1979 relativa à conservação das aves selvagens
+relativa à conservação das aves selvagens
 
 (79/409/CEE)
 
 O Conselho das Comunidades Europeias,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 235o,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 235º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0003)),
 
-Considerando que a Declaração do Conselho, de 22 de Novembro de 1973, relativa a um programa de acção das Comunidades Europeias em matéria de ambiente (4), prevê acções específicas destinadas a garantir a protecção das aves, completadas pela Resolução do Conselho das Comunidades Europeias e dos representantes dos governos dos Estados-membros, reunidos no Conselho, de 17 de Maio de 1977, respeitante à prossecução e à realização de uma política e de um programa de acção das Comunidades Europeias em matéria de ambiente (5);
+Considerando que a Declaração do Conselho, de 22 de Novembro de 1973, relativa a um programa de acção das Comunidades Europeias em matéria de ambiente ([^4^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0004)), prevê acções específicas destinadas a garantir a protecção das aves, completadas pela Resolução do Conselho das Comunidadas Europeias e dos representantes dos governos dos Estados-membros, reunidos no Conselho, de 17 de Maio de 1977, respeitante à prossecução e à realização de uma política e de um programa de acção das Comunidades Europeias em matéria de ambiente ([^5^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0005));
 
 Considerando que, no território europeu dos Estados-membros, um grande número de espécies de aves que vivem naturalmente no estado selvagem sofre uma regressão populacional muito rápida em alguns casos, e que essa regressão constitui um risco sério para a conservação do meio natural, nomeadamente devido às ameaças que faz pesar sobre os equilíbrios biológicos;
 
 Considerando que as espécies de aves que vivem naturalmente no estado selvagem no território europeu dos Estados-membros são em grande parte espécies migratórias; que tais espécies constituem um património comum e que a protecção eficaz das aves representa um problema de ambiente tipicamente transfronteiro, implicando responsabilidades comuns;
 
-Considerando que as condições de vida das aves na Gronelândia diferem fundamentalmente das que se deparam às aves nas outras regiões do território europeu dos Estados-membros devido a circunstâncias gerais e, nomeadamente, ao clima, à fraca densidade populacional, bem como à extensão e à situação geográfica excepcionais desta ilha;
+Considerando que as condições de vida das aves na Gronelândia diferem fundamentalrnente das que se deparam às aves nas outras regiões do território europeu dos Estados-membros devido a circunstâncias gerais e, nomeadamente, ao clima, à fraca densidade populacional, bem como à extensão e à situação geográfica excepcionais desta ilha;
 
 Considerando que, desde logo, a presente directiva não se deve aplicar à Gronelândia;
 
-Considerando que a conservação das espécies de aves que vivem naturalmente no estado selvagem no território europeu dos Estados-membros é necessária à realização, no âmbito de funcionamento do Mercado Comum, dos objectivos da Comunidade nos domínios da melhoria das condições de vida, de um desenvolvimento harmonioso das actividades económicas no conjunto da Comunidade e de uma expansão contínua e equilibrada, mas que os poderes de acção específicos necessários nesta matéria não foram previstos no Tratado;
+Considerando que a conservação das espécies de aves que vivem naturalmente no estado selvagern no território europeu dos Estados-membros é necessária à realização, no âmbito de funcionamento do Mercado Comum, dos objectivos da Comunidade nos domínios da melhoria das condições de vida, de um desenvolvimento harmonioso das actividades económicas no conjunto da Comunidade e de uma expansão contínua e equilibrada, mas que os poderes de acção específicos necessários nesta matéria não foram previstos no Tratado;
 
-Considerando que as medidas a tomar se devem aplicar aos diferentes factores que podem agir sobre o nível populacional das aves, a saber, as repercursões das actividades humanas e, nomeadamente, a destruição e a poluição dos seus habitats, a captura e a destruição pelo homem assim como o comércio a que estas práticas dão origem e que se torna necessário adaptar o grau destas medidas à situação das diferentes espécies no âmbito de uma politica de conservação;
+Considerando que as medidas a tomar se devem aplicar aos diferentes factores que podem agir sobre o nível populacional das aves, a saber, as repercursões das actividades humanas e, nomeadamente, a destruição e a poluição dos seus habitats, a captura e a destruição pelo homem assim como o comércio a que estas práticas dão origem e que se torna necessário adaptar o grau destas medidas à situação das diferentes espécies no âmbito de uma política de conservação;
 
 Considerando que a conservação tem por objectivo a protecção a longo prazo e a gestão dos recursos naturais enquanto parte integrante do património dos povos europeus; que ela permite a regulação desses recursos e regularmente a sua exploração na base de medidas necessárias à manutenção e à adaptação dos equilibrios naturais das espécies dentro dos limites do possível e razoável;
 
-Considerando que a preservação, a manutenção ou o restabelecimento de uma diversidade e de uma extensão suficientes de habitats são indispensáveis para a conservação de todas as espécies de aves; que certas espécies de aves devem ser alvo de medidas de conservação especial relativas ao seu habitat, de modo a garantir a sua sobrevivência e a sua reprodução na sua área de distribuição; que essas medidas devem igualmente ter em conta as espécies migratórias a ser coordenadas com vista à constituição de uma rede coerente;
+Considerando que a preservação, a manutenção ou o restabelecimento de uma diversidade e de uma extensão suficientes de habitats são indispensáveis para a conservação de todas as espécies de aves; que certas espécies de aves devem ser alvo de medidas de conservação especial relativas ao seu habitat, de modo a garantir a sua sobrevivência e a sua reprodução na sua área de distribuição; que essas medidas devem igualmente ter em conta as espécies migratórias e ser coordenadas com vista à constituição de uma rede coerente;
 
-Considerando que, para evitar que os interesses comerciais possam vir a exercer uma eventual influência nociva sobre os níveis de exploração, é necessário instaurar uma proibição geral de comercialização e limitar quaisquer derrogações apenas às espécies cujo estatuto biológico assim o permita, tendo em conta as condições específicas que prevalecem nas diferentes regiões;
+Considerando que, para evitar que os interesses comerciais possam vir a exercer urna eventual influência nociva sobre os níveis de exploração, é necessário instaurar uma proibição geral de comercialização e limitar quaisquer derrogações apenas às espécies cujo estatuto biológico assim o permita, tendo em conta as condições específicas que prevalecem nas diferentes regiões;
 
 Considerando que, devido ao seu nível populacional, à sua distribuição geográfica e à sua taxa de reprodução no conjunto da Comunidade certas espécies podem ser objecto de actos de caça, o que constitui uma exploração admissível, devendo esses actos de caça ser compatíveis com a manutenção da população dessas espécies a um nível satisfatório;
 

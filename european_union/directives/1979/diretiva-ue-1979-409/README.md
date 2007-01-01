@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-04-25 | Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979 |
+| 2007-01-01 | M1 e mais 11 atos |
