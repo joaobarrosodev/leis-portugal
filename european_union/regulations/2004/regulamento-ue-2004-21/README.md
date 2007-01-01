@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-01-09 | Regulamento (CE) n.° 21/2004 do Conselho, de 17 de Dezembro de 2003 |
+| 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 |

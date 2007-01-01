@@ -36,4 +36,14 @@
 
 [Artigo 17.º](artigo-0017.md)
 
-[ANEXO — A. Meios de identificação](anexo/anexo.md)
+## ANEXO
+
+[A. Meios de identificação](anexo/a-meios-de-identificacao.md)
+
+[B. Registo da exploração](anexo/b-registo-da-exploracao.md)
+
+[C. Documento de circulação](anexo/c-documento-de-circulacao.md)
+
+[D. Base de dados informatizada](anexo/d-base-de-dados-informatizada.md)
+
+[Notas](anexo/notas.md)
