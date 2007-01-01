@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-28 | Regulamento (CEE) nº 1192/69 do Conselho, de 26 de Junho de 1969 |
+| 2007-01-01 | REGULAMENTO (CEE) N.O 3572/90 e mais 6 atos |

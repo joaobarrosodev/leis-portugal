@@ -1,4 +1,4 @@
-###### Artigo 7o
+###### Artigo 7.º
 
 1. As empresas de caminho de ferro apresentarão anualmente às autoridades competentes um pedido de normalização, em aplicação das disposições do presente regulamento.
 
@@ -14,4 +14,4 @@ a) Encargos ou benefícios para cada categoria de normalização;
 
 b) Método de cálculo aplicado para cada categoria considerada;
 
-c) Montantes brutos e líquidos referidos no no 1 do artigo 6o, para cada categoria considerada. No que diz respeito ao estabelecimento das previsões referidas na alínea a) do no 2, esses montantes serão calculados com base nos dados contabilísticos do último exercício cujos resultados sejam definitivos e tendo em conta as modificações verificadas em cada categoria de normalização até à apresentação do pedido.
+c) Montantes brutos e líquidos referidos no n.º 1 do artigo 6.º, para cada categoria considerada. No que diz respeito ao estabelecimento das previsões referidas na alínea a) do n.º 2, esses montantes serão calculados com base nos dados contabilísticos do último exercício cujos resultados sejam definitivos e tendo em conta as modificações verificadas em cada categoria de normalização até à apresentação do pedido.

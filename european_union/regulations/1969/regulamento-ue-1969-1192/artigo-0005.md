@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 1. Os encargos ou benefícios das empresas de caminho de ferro que devem ou podem constituir objecto da normalização das contas serão determinados com base nas disposições dos anexos, os quais fazem parte integrante do presente regulamento.
 

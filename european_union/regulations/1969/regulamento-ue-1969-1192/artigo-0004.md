@@ -1,4 +1,4 @@
-###### Artigo 4o
+###### Artigo 4.º
 
 1. Constituem objecto da normalização das contas prevista no presente regulamento as seguintes categorias de encargos ou benefícios:
 
@@ -42,4 +42,4 @@ A seguinte categoria de encargos ou benefícios pode igualmente constituir objec
 
 encargos financeiros resultantes da falta de normalização no passado (categoria XV).
 
-Uma solução definitiva, no que diz respeito às categorias IX a XV, será adoptada pelo Conselho, o mais tardar aquando da adopção das medidas de execução do artigo 8o da Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável. Entretanto, os Estados-membros esforçar-se-ao por eliminar as causas desses encargos ou benefícios.
+Uma solução definitiva, no que diz respeito às categorias IX a XV, será adoptada pelo Conselho, o mais tardar aquando da adopção das medidas de execução do artigo 8.º da Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável. Entretanto, os Estados-membros esforçar-se-ão por eliminar as causas desses encargos ou benefícios.

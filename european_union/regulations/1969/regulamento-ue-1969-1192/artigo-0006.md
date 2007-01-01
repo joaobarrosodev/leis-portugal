@@ -1,4 +1,4 @@
-###### Artigo 6o
+###### Artigo 6.º
 
 1. O montante bruto das compensações será determinado, para cada categoria de normalização, aplicando os princípios de cálculo indicados no anexo correspondente à categoria em causa.
 
