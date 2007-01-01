@@ -45,3 +45,5 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas.
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido na Lei n.º 32/2002, de 20 de Dezembro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a [Declaração de Rectificação n.º 85/2006 - Diário da República n.º 249/2006, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/85-2006-552335), em vigor a partir de 2007-01-01
