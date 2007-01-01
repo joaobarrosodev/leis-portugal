@@ -52,14 +52,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0001)) JO n.º C 390 de 31. 12. 1994, p. 21, e JO n.º C 335 de 13. 12. 1995, p. 15.
+> ([^1^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0001)) JO n.º C 390 de 31. 12. 1994, p. 21, e JO n.º C 335 de 13. 12. 1995, p. 15.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0002)) JO n.º C 155 de 21. 6. 1995, p. 14.
+> ([^2^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0002)) JO n.º C 155 de 21. 6. 1995, p. 14.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Junho de 1995 (JO n.º C 166 de 3. 7. 1995, p. 89), posição comum do Conselho de 27 de Novembro de 1995 (JO n.º C 353 de 30. 12. 1995, p. 36) e decisão do Parlamento Europeu de 12 de Março de 1996 (JO n.º C 96 de 1. 4. 1996, 30).
+> ([^3^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Junho de 1995 (JO n.º C 166 de 3. 7. 1995, p. 89), posição comum do Conselho de 27 de Novembro de 1995 (JO n.º C 353 de 30. 12. 1995, p. 36) e decisão do Parlamento Europeu de 12 de Março de 1996 (JO n.º C 96 de 1. 4. 1996, 30).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0004)) JO n.º L 182 de 2. 7. 1992, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0004)) JO n.º L 182 de 2. 7. 1992, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0005)) JO n.º C 138 de 17. 5. 1993, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0005)) JO n.º C 138 de 17. 5. 1993, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#src.E0006)) JO n.º L 230 de 19. 8. 1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 95/36/CE (JO n.º L 172 de 22. 7. 1995, p. 8).
+> ([^6^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#src.E0006)) JO n.º L 230 de 19. 8. 1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 95/36/CE (JO n.º L 172 de 22. 7. 1995, p. 8).

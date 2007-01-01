@@ -6,11 +6,11 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 100.ºA,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189.ºB do Tratado ([^3^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#E0003)),
+Deliberando nos termos do procedimento previsto no artigo 189.ºB do Tratado ([^3^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#E0003)),
 
 (1) Considerando que a investigação em matéria de produtos fitofarmacêuticos contribui para a melhoria contínua da produção e consecução de alimentos em grandes quantidades, a preços acessíveis e de boa qualidade;
 
@@ -18,7 +18,7 @@ Deliberando nos termos do procedimento previsto no artigo 189.ºB do Tratado ([^
 
 (3) Consideranto que os produtos fitofarmacêuticos, nomeadamente os resultantes de uma investigação longa e onerosa, poderão continuar a ser desenvolvidos na Comunidade e na Europa se beneficiarem de uma regulamentação favorável que preveja uma protecção suficiente para incentivar tal investigação;
 
-(4) Considerando que a competitividade do sector dos produtos fitofarmacêuticos, pelas suas próprias características, requer a mesma protecção da inovação que a concedida aos medicamentos por força do Regulamento (CEE) n.º 1768/92 do Conselho, de 18 de Junho de 1992, relativo à criação de um certificado complementar de protecção para os medicamentos ([^4^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#E0004));
+(4) Considerando que a competitividade do sector dos produtos fitofarmacêuticos, pelas suas próprias características, requer a mesma protecção da inovação que a concedida aos medicamentos por força do Regulamento (CEE) n.º 1768/92 do Conselho, de 18 de Junho de 1992, relativo à criação de um certificado complementar de protecção para os medicamentos ([^4^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#E0004));
 
 (5) Considerando que, actualmente, o período que decorre entre a apresentação de um pedido de patente para um novo produto fitofarmacêutico e a autorização de colocação no mercado do referido produto fitofarmacêutico reduz a protecção efectiva conferida pela patente a um período insuficiente para amortizar os investimentos efectuados na investigação e para gerar os recursos necessários à prossecução de uma investigação eficaz;
 
@@ -26,7 +26,7 @@ Deliberando nos termos do procedimento previsto no artigo 189.ºB do Tratado ([^
 
 (7) Considerando que um dos verdadeiros objectivos do certificado complementar é o de situar a indústria europeia nas mesmas condições de competitividade que as indústrias norte-americana e japonesa;
 
-(8) Considerando que, na sua resolução de 1 de Fevereiro de 1993 ([^5^](http://publications.europa.eu/resource/cellar/30b6f853-23c7-4fb8-bb6e-dbbd9fecb129.0017.03/DOC_1#E0005)), relativa a um programa comunitário de política e acção relacionado com o ambiente e o desenvolvimento sustentável, o Conselho adoptou a abordagem geral e a estratégia do programa apresentado pela Comissão, que sublinham a interdependência do crescimento económico e da qualidade do ambiente; que o reforço da protecção do ambiente implica desde logo a manutenção da competitividade económica da indústria; que, por esse motivo, a concessão de um certificado complementar pode ser considerada uma medida positiva a favor da protecção do ambiente;
+(8) Considerando que, na sua resolução de 1 de Fevereiro de 1993 ([^5^](http://publications.europa.eu/resource/cellar/41421e61-e4c5-472b-b867-39848900c119.0018.03/DOC_1#E0005)), relativa a um programa comunitário de política e acção relacionado com o ambiente e o desenvolvimento sustentável, o Conselho adoptou a abordagem geral e a estratégia do programa apresentado pela Comissão, que sublinham a interdependência do crescimento económico e da qualidade do ambiente; que o reforço da protecção do ambiente implica desde logo a manutenção da competitividade económica da indústria; que, por esse motivo, a concessão de um certificado complementar pode ser considerada uma medida positiva a favor da protecção do ambiente;
 
 (9) Considerando que é conveniente prever uma solução uniforme a nível comunitário, evitando assim uma evolução divergente das legislações nacionais que origine novas disparidades susceptíveis de entravar a livre circulação dos produtos fitofarmacêuticos na Comunidade e de, por esse motivo, afectar directamente o funcionamento do mercado interno; que este objectivo está em conformidade com o princípio da subsidiariedade, tal como definido no artigo 3.ºB do Tratado;
 
