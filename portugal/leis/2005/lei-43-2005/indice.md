@@ -8,4 +8,4 @@
 
 [Artigo 3.º — Juízes e magistrados do Ministério Público](artigo-0003.md)
 
-[Artigo 4.º — Entrada em vigor](artigo-0004.md)
+[Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
