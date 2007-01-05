@@ -1,17 +1,21 @@
-###### Artigo 3º
+###### Artigo 3.º
 
-1. Os Estados-membros devem zelar por que os pontos de paragem sejam aprovados pela autoridade competente do Estado-membro em cujo território se situem.
+1. A autoridade competente deve aprovar e atribuir um número de aprovação a cada posto de controlo. Essa aprovação pode ser limitada a uma determinada espécie ou a determinadas categorias de animais e de estatutos sanitários. Os Estados-Membros devem notificar a Comissão da lista de postos de controlo aprovados, bem como das eventuais actualizações dessa lista.
 
-2. Para efeitos da concessão dessa aprovação, a autoridade competente, na acepção do nº 6 do artigo 2º da Directiva 90/425/CEE, deve zelar por que os pontos de paragem satisfaçam os requisitos constantes do anexo I do presente regulamento; estes pontos de paragem devem além disso:
+Os Estados-Membros devem também notificar a Comissão das regras de execução do n.º 2 do artigo 4.º, em especial do período de utilização como postos de controlo e da dupla utilização das instalações aprovadas.
 
-a) Estar situados numa zona não sujeita a proibição ou restrição nos termos da legislação comunitária pertinente;
+2. Nos termos do n.º 2 do artigo 31.º do Regulamento (CE) n.º 1/2005, a Comissão estabelecerá uma lista dos postos de controlo, sob proposta das autoridades competentes dos Estados-Membros.
 
-b) Estar sob controlo de um veterinário oficial que zele, em particular, pelo respeito pelas disposições do presente regulamento;
+3. Os Estados-Membros só poderão propor postos de controlo para inclusão na lista depois de as autoridades competentes terem verificado que estes cumprem os devidos requisitos e os terem aprovado. Para efeitos dessa aprovação, a autoridade competente definida no n.º 6 do artigo 2.º da Directiva 90/425/CEE deve assegurar que os postos de controlo cumpram todos os requisitos constantes do anexo I do presente regulamento; além disso, os postos de controlo devem:
 
-c) Operar em conformidade com todas as disposições comunitárias pertinentes relativas ao cumprimento das regras de polícia sanitária, ao movimento de animais e à protecção dos animais no momento do abate;
+a) Estar situados numa zona que não esteja sujeita a proibições nem restrições nos termos da legislação comunitária pertinente;
 
-d) Ser objecto de inspecções regulares com vista a assegurar que as condições de aprovação continuem a ser satisfeitas.
+b) Estar sob controlo de um veterinário oficial que assegurará, *inter alia*, o cumprimento do disposto no presente regulamento;
 
-3. A autoridade competente atribui um número de aprovação a cada ponto de paragem aprovado. A referida aprovação pode ser limitada a uma ou mais espécies particulares ou a determinadas categorias de animais e estatuto sanitário. A autoridade competente notifica à Comissão a lista de pontos de paragem aprovados, bem como as eventuais actualizações dessa lista. A Comissão comunica estes dados aos Estados-membros no quadro do Comité veterinário permanente.
+c) Funcionar de acordo com todas as normas comunitárias aplicáveis no que respeita à saúde animal, à circulação dos animais e à sua protecção aquando do abate;
 
-4. A autoridade competente pode suspender ou revogar a aprovação do ponto de paragem em causa em caso de incumprimento do presente artigo ou outras disposições pertinentes do presente regulamento, bem como em caso de alteração do estatuto sanitário da zona de localização ou de infracção às regras de bem-estar dos animais. A aprovação pode ser de novo atribuída depois de a autoridade competente se certificar de que o ponto de paragem respeita de novo todas as disposições do presente regulamento.
+d) Ser sujeitos a inspecções periódicas, pelo menos bianualmente, para verificação de que continuam a ser preenchidos os requisitos da aprovação.
+
+4. Quando motivos graves, em especial de saúde ou de bem-estar dos animais, o exigirem, qualquer Estado-Membro deve suspender a utilização de um posto de controlo localizado no seu território e informar a Comissão e os outros Estados-Membros da referida suspensão e dos seus motivos. A suspensão da utilização do posto de controlo só pode ser anulada depois de a Comissão e os outros Estados-Membros terem sido informados dos respectivos motivos.
+
+5. Nos termos do n.º 2 do artigo 31.º do Regulamento (CE) n.º 1/2005, a Comissão pode suspender a utilização de um posto de controlo ou retirá-lo da lista se os controlos no local efectuados pelos seus peritos nos termos do artigo 28.º daquele regulamento revelarem qualquer incumprimento da legislação comunitária aplicável.
