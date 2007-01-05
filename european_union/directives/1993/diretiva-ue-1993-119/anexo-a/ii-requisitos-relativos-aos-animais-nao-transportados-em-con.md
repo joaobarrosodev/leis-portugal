@@ -1,0 +1,21 @@
+### II. Requisitos relativos aos animais não transportados em contentores
+
+1. Sempre que os matadouros possuam equipamento destinado à descarga dos animais, esse equipamento deve ter um piso não escorregadio e, se necessário, protecções laterais. As pontes, rampas e corredores devem ter paredes laterais, resguardos ou outros meios de protecção destinados a evitar a queda dos animais. As rampas de saída ou de acesso devem ter a menor inclinação possível.
+
+2. Durante a descarga, deve assegurar-se que os animais não sejam amedrontados, excitados, maltratados ou derrubados. É proibido erguer os animais pela cabeça, chifres, orelhas, patas, cauda ou pêlo, ocasionando dores ou sofrimentos inúteis. Se necessário, os animais devem ser conduzidos um a um.
+
+3. Os animais devem ser deslocados com cuidado. As passagens por onde os animais são encaminhados devem ser concebidas de modo a reduzir ao mínimo os riscos de ferimentos dos animais e dispostas de modo a tirar partido da sua natureza gregária. Os instrumentos destinados a conduzir os animais devem ser utilizados apenas para esse fim e unicamente por instantes. O uso de instrumentos destinados a administrar descargas eléctricas deve ser evitado na medida do possível. Em todo o caso, esses instrumentos só podem ser utilizados em bovinos e suínos adultos que recusem mover-se e apenas se estes dispuserem de espaço suficiente para avançar. As descargas não devem durar mais do que um segundo, devendo ser devidamente espaçadas e aplicadas apenas nos músculos dos membros posteriores. As descargas não podem ser utilizadas de forma repetida se o animal não reagir.
+
+4. É proibido espancar os animais ou empurrá-los em partes especialmente sensíveis do corpo. É nomeadamente proibido esmagar, torcer ou quebrar a cauda dos animais ou agarrá-los pelos olhos. São proibidas as pancadas aplicadas com brutalidade, designadamente os pontapés.
+
+5. Os animais devem ser conduzidos às celas de abate apenas quando puderem ser imediatamente abatidos. Caso não sejam abatidos imediatamente após a chegada, os animais devem ser estabulados.
+
+6. Sem prejuízo das derrogações concedidas ao abrigo do disposto nos artigos 4.º e 13.º da Directiva 64/433/CEE, os matadouros devem estar equipados com um número suficiente de locais de estabulação e parques para alojar adequadamente os animais, protegendo-os das intempéries.
+
+7. Além de satisfazerem as exigências já estabelecidas na legislação comunitária, os locais de estabulação devem dispor de: — pisos não escorregadios e que não causem lesões aos animais que com eles entrem em contacto, — arejamento adequado, tendo em conta as condições extremas de temperatura e humidade previsíveis; quando sejam necessários meios de ventilação mecânicos, devem ser previstos sistemas de emergência que entrem imediatamente em funcionamento em caso de avaria, — iluminação suficiente para permitir a inspecção de todos os animais em qualquer altura; em caso de necessidade, deverá existir uma iluminação artificial de recurso adequada, — quando necessário, equipamento para prender os animais, — quando necessário, camas suficientes para os animais que devam passar a noite nos referidos locais.
+
+8. Quando, além dos locais de estabulação acima referidos, os matadouros dispuserem também de campos sem sombra ou abrigos naturais, deve ser prevista uma forma de protecção apropriada contra as intempéries. Os campos devem ser mantidos por forma a garantir que a saúde dos animais não esteja sujeita a ameaças físicas, químicas ou de outra natureza.
+
+9. Os animais que, à chegada, não sejam conduzidos directamente para o local de abate devem poder dispor em qualquer momento de água potável distribuída através de dispositivos adequados. Os animais que não tenham sido abatidos nas 12 horas seguintes à sua chegada devem ser alimentados e, subsequentemente, receber alimentos em quantidades moderadas e a intervalos adequados.
+
+10. Os animais mantidos num matadouro durante 12 horas ou mais devem ser estabulados e, se for caso disso, presos de modo a que possam deitar-se sem qualquer dificuldade. Caso os animais não estejam presos, devem ser-lhes proporcionados alimentos de um modo que lhes permita alimentarem-se sem dificuldade.

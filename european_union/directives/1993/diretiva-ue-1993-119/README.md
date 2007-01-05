@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-12-31 | Directiva 93/119/CE do Conselho, de 22 de Dezembro de 1993 |
+| 2007-01-05 | REGULAMENTO (CE) N. o 806/2003 e mais 1 ato |
