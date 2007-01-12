@@ -4,58 +4,58 @@
 
 2. A data deve ser precedida da menção:
 
-- em espanhol:
+— em búlgaro: «използвай преди»,
 
-"fecha de caducidad",
+— em espanhol: «fecha de caducidad»,
 
-- em dinamarquês:
+— em checo: «spotřebujte do»,
 
-"sidste anvendelsesdato",
+— em dinamarquês: «sidste anvendelsesdato»,
 
-- em alemão:
+— em alemão: «verbrauchen bis»,
 
-"verbrauchen bis",
+— em estónio: «kõlblik kuni»,
 
-- em grego:
+— em grego: «ανάλωση μέχρι»,
 
-"ανάλωση μέχρι",
+— em inglês: «use by»,
 
-- em inglês:
+— em francês: «à consommer jusqu'au»,
 
-"Use by",
+— em italiano: «da consumare entro»,
 
-- em francês:
+— em letão: «izlietot līdz»,
 
-"à consommer jusqu'au",
+— em lituano: «tinka vartoti iki»,
 
-- em italiano:
+— em húngaro: «fogyasztható»,
 
-"da consumarsi entro",
+— em maltês: «uża sa»,
 
-- em neerlandês:
+— em neerlandês: «te gebruiken tot»,
 
-"te gebruiken tot",
+— em polaco: «należy spożyć do»,
 
-- em português:
+— em português: «a consumir até»,
 
-"a consumir até",
+— em romeno: «expiră la data de»,
 
-- em finlandês:
+— em eslovaco: «spotrebujte do»,
 
-"viimeinen käyttöajankohta",
+— em esloveno: «porabiti do»,
 
-- em sueco:
+— em finlandês: «viimeinen käyttöajankohta»,
 
-"sista förbrukningsdag".
+— em sueco: «sista förbrukningsdag».
 
 Esta menção deve ser acompanhada:
 
-- quer da própria data,
+— quer da própria data,
 
-- quer duma referência ao local onde a data é indicada no rótulo.
+— quer duma referência ao local onde a data é indicada no rótulo.
 
 Estas informações serão completadas pela indicação das condições de conservação a respeitar.
 
 3. A data será composta pela indicação do dia, do mês e eventualmente do ano, por essa ordem e sob forma não codificada.
 
-4. De acordo com o processo previsto no n.o 2 do artigo 20.o, pode decidir-se, em certos casos, se estão preenchidas as condições previstas no n.o 1.
+4. De acordo com o processo previsto no n.º 2 do artigo 20.º, pode decidir-se, em certos casos, se estão preenchidas as condições previstas no n.º 1.

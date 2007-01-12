@@ -1,24 +1,18 @@
-**Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios** *Jornal Oficial nº L 109 de 06/05/2000 p. 0029 - 0042*
-
-Directiva 2000/13/CE do Parlamento Europeu e do Conselho
-
 de 20 de Março de 2000
 
 relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social(1),
+Tendo em conta o parecer do Comité Económico e Social ([^1^](http://publications.europa.eu/resource/cellar/9263d890-0083-44e8-b9f0-9adbd79e1c0a.0016.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.o do Tratado(2),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/9263d890-0083-44e8-b9f0-9adbd79e1c0a.0016.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final(3), foi por diversas vezes alterada de modo substancial(4). É conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva.
+(1) A Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final ([^3^](http://publications.europa.eu/resource/cellar/9263d890-0083-44e8-b9f0-9adbd79e1c0a.0016.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/9263d890-0083-44e8-b9f0-9adbd79e1c0a.0016.03/DOC_1#E0004)). É conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva.
 
 (2) As diferenças entre as disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à rotulagem, dos géneros alimentícios são suceptíveis de entravar a livre circulação desses produtos e podem criar condições de concorrência desigual.
 
@@ -52,7 +46,7 @@ Considerando o seguinte:
 
 (17) Com o objectivo de simplificar e acelerar o procedimento, é conveniente conferir à Comissão competência para adoptar medidas de execução de natureza técnica.
 
-(18) É conveniente que as medidas necessárias à execução do presente acto sejam aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(5).
+(18) É conveniente que as medidas necessárias à execução do presente acto sejam aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/9263d890-0083-44e8-b9f0-9adbd79e1c0a.0016.03/DOC_1#E0005)).
 
 (19) A presente directiva não prejudica os deveres dos Estados-Membros relativos aos prazos de transposição das directivas indicadas no anexo IV, parte B,
 

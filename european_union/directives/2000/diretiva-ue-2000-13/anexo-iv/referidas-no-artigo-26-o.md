@@ -1,12 +1,8 @@
-## ANEXO IV — PARTE A
-
-DIRECTIVA REVOGADA E SUAS ALTERAÇÕES SUCESSIVAS
-
-(referidas no artigo 26.o)
+### (referidas no artigo 26.º)
 
 Directiva 79/112/CEE do Conselho (JO L 33 de 8.2.1979, p. 1)
 
-Directiva 85/7/CEE do Conselho (JO L 2 de 3.1.1985, p. 22) - unicamente o ponto 9 do artigo 1.o
+Directiva 85/7/CEE do Conselho (JO L 2 de 3.1.1985, p. 22) — unicamente o ponto 9 do artigo 1.º
 
 Directiva 86/197/CEE do Conselho (JO L 144 de 29.5.1986, p. 38)
 
