@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-10-18 | Regulamento (CE) n.° 1829/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003 |
+| 2007-01-12 | REGULAMENTO (CE) N. o 1981/2006 |
