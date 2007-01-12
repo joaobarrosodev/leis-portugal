@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objecto e âmbito
+
+1 - O presente decreto-lei define os apoios especializados a prestar na educação pré-escolar e nos ensinos básico e secundário dos sectores público, particular e cooperativo, visando a criação de condições para a adequação do processo educativo às necessidades educativas especiais dos alunos com limitações significativas ao nível da actividade e da participação num ou vários domínios de vida, decorrentes de alterações funcionais e estruturais, de carácter permanente, resultando em dificuldades continuadas ao nível da comunicação, da aprendizagem, da mobilidade, da autonomia, do relacionamento interpessoal e da participação social.
+
+2 - A educação especial tem por objectivos a inclusão educativa e social, o acesso e o sucesso educativo, a autonomia, a estabilidade emocional, bem como a promoção da igualdade de oportunidades, a preparação para o prosseguimento de estudos ou para uma adequada preparação para a vida profissional e para uma transição da escola para o emprego das crianças e dos jovens com necessidades educativas especiais nas condições acima descritas.
