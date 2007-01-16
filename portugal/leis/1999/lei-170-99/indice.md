@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Medidas de prevenção](artigo-0005.md)
 
+[Artigo 5.º-A — Programa Específico de Troca de Seringas](artigo-0005-a.md)
+
 [Artigo 6.º — Princípio da não discriminação](artigo-0006.md)
 
 [Artigo 7.º — Relatório](artigo-0007.md)
