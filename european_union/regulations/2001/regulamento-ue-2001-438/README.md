@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-03-03 | Regulamento (CE) n.° 438/2001 da Comissão, de 2 de Março de 2001 |
+| 2007-01-16 | leis-portugal (ato por identificar) |
