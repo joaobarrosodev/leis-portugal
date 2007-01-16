@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-07-29 | Regulamento (CE) n° 1685/2000 da Comissão, de 28 de Julho de 2000 |
+| 2007-01-16 | leis-portugal (ato por identificar) |
