@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-04-07 | Directiva 98/20/CE do Conselho de 30 de Março de 1998 |
 | 1998-04-27 | leis-portugal (ato por identificar) |
+| 2007-01-16 | leis-portugal (ato por identificar) |
