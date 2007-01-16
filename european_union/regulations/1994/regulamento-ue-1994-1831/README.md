@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-07-27 | Regulamento (CE) nº 1831/94 da Comissão, de 26 de Julho de 1994 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 2168/2005 |
+| 2007-01-16 | leis-portugal (ato por identificar) |
