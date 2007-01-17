@@ -2,7 +2,7 @@
 
 1. No que respeita aos domínios que se inscrevem no âmbito de aplicação do Tratado, o presente regulamento substitui, na data referida no n.º 2 do artigo 55.º, o disposto nos artigos 92.º a 119.º da Convenção de Schengen, com excepção do artigo 102.º-A.
 
-2. O presente regulamento substitui igualmente, na data referida no n.º 2 do artigo 55.º, as seguintes disposições do acervo de Schengen que dão execução aos referidos artigos [([^20])](http://publications.europa.eu/resource/cellar/a0b0cd96-6a38-46d3-a0ad-2a5d6b04bc69.0017.03/DOC_1#ntr20-L_2006381PT.01000401-E0020):
+2. O presente regulamento substitui igualmente, na data referida no n.º 2 do artigo 55.º, as seguintes disposições do acervo de Schengen que dão execução aos referidos artigos ([^20^](http://publications.europa.eu/resource/cellar/e6f0efe1-fce7-4886-b3a7-aebe7a13476a.0015.02/DOC_1#E0020)):
 
 a) Decisão do Comité Executivo, de 14 de Dezembro de 1993, relativa ao Regulamento Financeiro referente às despesas relativas à instalação e à função de apoio técnico do C. SIS [SCH/Com-ex (93) 16];
 

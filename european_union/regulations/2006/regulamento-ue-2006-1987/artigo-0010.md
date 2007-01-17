@@ -14,7 +14,7 @@ e) Impedir que sistemas automatizados de tratamento de dados possam ser utilizad
 
 f) Garantir que as pessoas autorizadas a utilizar um sistema automatizado de tratamento de dados só tenham acesso aos dados abrangidos pela sua autorização de acesso através de identidades de utilizador pessoais e únicas e de modos de acesso confidenciais (controlo do acesso aos dados);
 
-g) Garantir que todas as autoridades com direito de acesso ao SIS II ou às instalações de tratamento de dados criem perfis que descrevam as funções e responsabilidades das pessoas autorizadas a ter acesso, introduzir, actualizar, suprimir e consultar os dados, e ponham esses perfis à disposição das autoridades nacionais de supervisão a que se refere o n.º 1 do artigo 4° sem demora e a pedido destas (perfis do pessoal);
+g) Garantir que todas as autoridades com direito de acesso ao SIS II ou às instalações de tratamento de dados criem perfis que descrevam as funções e responsabilidades das pessoas autorizadas a ter acesso, introduzir, actualizar, suprimir e consultar os dados, e ponham esses perfis à disposição das autoridades nacionais de supervisão a que se refere [**►C1**](http://publications.europa.eu/resource/celex/32006R1987R%2802%29) o n.º 1 do artigo 44.º sem demora**◄** e a pedido destas (perfis do pessoal);
 
 h) Garantir a possibilidade de verificar e determinar a que entidades podem ser transmitidos os dados pessoais por meio de equipamento de transmissão de dados (controlo da transmissão);
 

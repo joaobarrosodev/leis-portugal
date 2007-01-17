@@ -4,4 +4,4 @@
 
 2. Os Estados-Membros comprometem-se mutuamente a executar as decisões definitivas proferidas pelos tribunais ou pelas autoridades a que se refere o n.º 1, sem prejuízo do disposto no artigo 48.º.
 
-3. As regras em matéria de recursos previstas no presente artigo são avaliadas pela Comissão até 17 de Januar de 2009.
+3. As regras em matéria de recursos previstas no presente artigo são avaliadas pela Comissão [**►C1**](http://publications.europa.eu/resource/celex/32006R1987R%2802%29) até 17 de janeiro de 2009.**◄**

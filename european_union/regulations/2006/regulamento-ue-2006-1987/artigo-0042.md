@@ -4,9 +4,9 @@
 
 2. Essa informação não é disponibilizada:
 
-a) Caso: i) Os dados pessoais não tenham sido obtidos do nacional do país terceiro em questão; e ii) Se comprove a impossibilidade de disponibilizar a informação ou o esforço envolvido seja desproporcionado;
+a) Caso:
 
-i) Os dados pessoais não tenham sido obtidos do nacional do país terceiro em questão; e
+i) Os dados pessoais não tenham sido obtidos do nacional do país terceiro em questão;
 
 ii) Se comprove a impossibilidade de disponibilizar a informação ou o esforço envolvido seja desproporcionado;
 

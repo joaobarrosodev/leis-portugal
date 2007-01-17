@@ -14,7 +14,7 @@ Os Estados-Membros mantêm um inventário actualizado das referidas cópias, fac
 
 5. Os dados não podem ser utilizados para fins administrativos. Por derrogação, os dados introduzidos nos termos do presente regulamento podem ser utilizados, nos termos da legislação de cada Estado-Membro, pelas autoridades referidas no n.º 3 do artigo 27.º no desempenho das suas atribuições.
 
-6. Os dados introduzidos nos termos do artigo 24.º do presente regulamento e os dados relativos a documentos referentes a pessoas introduzidos nos termos das alíneas d) e e) do n.º 2 do artigo 38.º da Decisão 2006/…/JAI podem ser utilizados, nos termos da legislação de cada Estado-Membro, para os efeitos previstos no n.º 3 do artigo 27.º do presente regulamento.
+6. Os dados introduzidos nos termos do artigo 24.º do presente regulamento e os dados relativos a documentos referentes a pessoas introduzidos nos termos das alíneas d) e e) do n.º 2 do artigo 38.º da [**►C1**](http://publications.europa.eu/resource/celex/32006R1987R%2802%29) Decisão 2007/533/JAI**◄** podem ser utilizados, nos termos da legislação de cada Estado-Membro, para os efeitos previstos no n.º 3 do artigo 27.º do presente regulamento.
 
 7. Qualquer utilização de dados não conforme com os n.ºs 1 a 6 é considerada utilização indevida ao abrigo da legislação de cada Estado-Membro.
 

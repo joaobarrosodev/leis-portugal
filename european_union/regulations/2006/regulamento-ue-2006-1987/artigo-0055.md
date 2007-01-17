@@ -20,18 +20,4 @@ d) A Comissão ter tomado as medidas técnicas necessárias que permitam a conex
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável nos Estados-Membros em conformidade com o Tratado que institui a Comunidade Europeia.
 
-Feito em Bruxelas, de 20 de Dezembro de 2006
-
-***Pelo Parlamento Europeu,***
-
-***O Presidente***
-
-**J. BORRELL FONTELLES**
-
-***Pelo Conselho,***
-
-***O Presidente***
-
-**J. KORKEAOJA**
-
 ---

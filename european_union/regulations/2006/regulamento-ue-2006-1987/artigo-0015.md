@@ -18,7 +18,7 @@ b) Aquisição e renovação;
 
 c) Questões contratuais.
 
-4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^17])](http://publications.europa.eu/resource/cellar/a0b0cd96-6a38-46d3-a0ad-2a5d6b04bc69.0017.03/DOC_1#ntr17-L_2006381PT.01000401-E0017), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
+4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^17^](http://publications.europa.eu/resource/cellar/e6f0efe1-fce7-4886-b3a7-aebe7a13476a.0015.02/DOC_1#E0017)), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
 
 5. Os organismos públicos nacionais referidos no n.º 4 devem obedecer aos seguintes critérios de selecção:
 
@@ -28,7 +28,7 @@ b) Possuir conhecimentos especializados consideráveis do funcionamento e dos re
 
 c) Dispor de pessoal suficiente e experimentado, que reúna as habilitações profissionais e linguísticas adequadas ao trabalho num ambiente de cooperação internacional como o SIS II;
 
-d) Dispor de uma infra-estrutura de instalações seguras e feitas por medida, capaz de salvaguardar e garantir o funcionamento contínuo de sistemas informáticos de grande escala; e
+d) Dispor de uma infra-estrutura de instalações seguras e feitas por medida, capaz de salvaguardar e garantir o funcionamento contínuo de sistemas informáticos de grande escala;
 
 e) O seu ambiente administrativo deve permitir-lhes desempenhar as suas atribuições de forma adequada e evitar qualquer conflito de interesses.
 
