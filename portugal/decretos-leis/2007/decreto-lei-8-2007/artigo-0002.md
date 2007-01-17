@@ -1,0 +1,25 @@
+###### Artigo 2.º — Âmbito de aplicação
+
+1 - A IES compreende as seguintes obrigações legais:
+
+a) A entrega da declaração anual de informação contabilística e fiscal prevista no n.º 1 do artigo 113.º do Código do Imposto sobre o Rendimento das Pessoas Singulares (CIRS), quando respeite a pessoas singulares titulares de estabelecimentos individuais de responsabilidade limitada;
+
+b) A entrega da declaração anual de informação contabilística e fiscal prevista na alínea c) do n.º 1 do artigo 109.º do Código do Imposto sobre o Rendimento das Pessoas Colectivas;
+
+c) O registo da prestação de contas, nos termos previstos na legislação do registo comercial;
+
+d) A prestação de informação de natureza estatística ao Instituto Nacional de Estatística (INE), nos termos previstos na Lei do Sistema Estatístico Nacional e em outras normas, designadamente emanadas de instituições da União Europeia;
+
+e) A prestação de informação relativa a dados contabilísticos anuais para fins estatísticos ao Banco de Portugal, de acordo com o estabelecido na respectiva lei orgânica, incluindo a que decorre da participação do Banco de Portugal no Sistema Europeu de Bancos Centrais.
+
+2 - Com a entrega da IES, devem ser igualmente apresentadas as seguintes declarações:
+
+a) A declaração anual de informação contabilística e fiscal prevista no n.º 1 do artigo 113.º do CIRS, quando respeite a pessoas singulares que não sejam titulares de estabelecimentos individuais de responsabilidade limitada;
+
+b) A declaração anual de informação contabilística e fiscal e os mapas recapitulativos previstos nas alíneas d) a f) do n.º 1 do artigo 28.º do Código do Imposto sobre o Valor Acrescentado;
+
+c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Imposto do Selo.
+
+3 - As obrigações legais previstas no n.º 1 do artigo 2.º são exclusivamente cumpridas através da entrega da IES.
+
+4 - As entidades obrigadas ao cumprimento das obrigações legais referidas nos números anteriores são determinadas pela legislação respectiva.
