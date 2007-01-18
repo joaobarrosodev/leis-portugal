@@ -12,4 +12,8 @@ b) Do projecto do contrato pelo qual a sociedade passará a reger-se.
 
 3 - Aplica-se, com as necessárias adaptações, o disposto nos artigos 99.º e 101.º, devendo os documentos estar à disposição dos sócios a partir da data de convocação da assembleia geral.
 
+4 - O disposto nos números anteriores não obsta à aprovação da transformação nos termos previstos no artigo 54.º, devendo neste caso os documentos estar à disposição dos sócios com a antecedência prevista para a convocação da assembleia.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

@@ -186,7 +186,7 @@
 
 [Artigo 69.º — Regime especial de invalidade das deliberações](anexo/artigo-0069.md)
 
-[Artigo 70.º — (Depósitos)](anexo/artigo-0070.md)
+[Artigo 70.º — Prestação de contas](anexo/artigo-0070.md)
 
 [Artigo 70.º-A — Depósitos para as sociedades em nome colectivo e em comandita simples](anexo/artigo-0070-a.md)
 
@@ -248,9 +248,9 @@
 
 [Artigo 94.º — (Convocatória da assembleia)](anexo/artigo-0094.md)
 
-[Artigo 95.º — (Autorização judicial)](anexo/artigo-0095.md)
+[Artigo 95.º — Deliberação de redução do capital](anexo/artigo-0095.md)
 
-[Artigo 96.º — (Ressalva do capital mínimo)](anexo/artigo-0096.md)
+[Artigo 96.º — Tutela dos credores](anexo/artigo-0096.md)
 
 ### Capítulo IX — Fusão de sociedades
 
@@ -1368,7 +1368,7 @@
 
 [Artigo 508.º-D — Fiscalização das contas consolidadas](anexo/artigo-0508-d.md)
 
-[Artigo 508.º-E — Depósitos](anexo/artigo-0508-e.md)
+[Artigo 508.º-E — Prestação de contas consolidadas](anexo/artigo-0508-e.md)
 
 ## Título VII — Disposições penais e de mera ordenação social
 
