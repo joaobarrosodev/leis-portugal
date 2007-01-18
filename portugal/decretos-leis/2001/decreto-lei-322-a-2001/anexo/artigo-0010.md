@@ -20,7 +20,7 @@ h) Assento de nascimento ocorrido no estrangeiro, atributivo da nacionalidade po
 
 i) Declaração para aquisição da nacionalidade, nos termos dos artigos 30.º e 31.º da Lei n.º 37/81, de 3 de Outubro;
 
-j) Registo da declaração para a aquisição da nacionalidade, nos termos dos artigos referidos na alínea anterior, e registos oficiosos lavrados nos termos do artigo 33.º da Lei n.º 37/81, de 3 de Outubro, bem como os documentos necessários para uns e outros;
+j) Registo da declaração para aquisição da nacionalidade, nos termos dos artigos referidos na alínea anterior, e registos oficiosos lavrados nos termos do artigo 33.º da Lei n.º 37/81, de 3 de Outubro, bem como os procedimentos e documentos necessários para uns e outros;
 
 l) Assento de transcrição de declaração de maternidade, de perfilhação ou de óbito lavrado no estrangeiro, perante autoridade estrangeira, respeitante a nacional português;
 
@@ -38,7 +38,7 @@ r) Processo de sanação da anulabilidade do casamento por falta de testemunhas;
 
 s) Processo de autorização para inscrição tardia de nascimento;
 
-t) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações previstas no Código do Registo Civil e que não devam entrar em regra de custas, incluindo a emissão do boletim original de nascimento, casamento, óbito ou morte fetal;
+t) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações previstas no Código do Registo Civil e no Regulamento da Nacionalidade Portuguesa e que não devam entrar em regra de custas, incluindo a emissão do boletim original de nascimento, casamento, óbito ou morte fetal;
 
 u) Certidões requeridas para fins de assistência ou beneficência, incluindo a obtenção de pensões do Estado ou das autarquias locais;
 
@@ -61,5 +61,7 @@ a) Documento emitido pela competente autoridade administrativa;
 b) Declaração passada por instituição pública de assistência social onde o indivíduo se encontre internado.
 
 4 - Para efeitos do disposto no número anterior, nos processos de casamento e correspondentes assentos e, bem assim, nos processos de divórcio e de separação de pessoas e bens, quando as situações económicas dos intervenientes sejam diferentes, é devido o pagamento de emolumentos se um deles não beneficiar de gratuitidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 237-A/2006 - Diário da República n.º 239/2006, 1º Suplemento, Série I de 2006-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-a-2006-216911), em vigor a partir de 2006-12-13
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22

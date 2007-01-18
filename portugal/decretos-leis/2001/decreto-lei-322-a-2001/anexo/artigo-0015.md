@@ -12,6 +12,12 @@ d) Inscrição de cancelamento da matrícula;
 
 e) Averbamento de declaração de perda do direito ao uso de firma ou denominação.
 
+f) Averbamentos de actualização da sede, de situação de estabelecimento principal e de outras inscrições, quanto à residência ou sede dos sujeitos que nelas figuram, quando a actualização respeite a alterações toponímicas não dependentes da vontade dos interessados;
+
+g) Os registos realizados oficiosamente nos termos do artigo 67.º-A do Código do Registo Comercial;
+
+h) O reconhecimento presencial das assinaturas no contrato de sociedade efectuado no momento do pedido de registo.
+
 2 - São ainda gratuitos os seguintes actos:
 
 a) Rectificação de actos de registo ou documentos, resultante de erro ou inexactidão proveniente de deficiência dos títulos emitidos pelos serviços dos registos e do notariado;
@@ -25,6 +31,8 @@ d) As certidões a entregar aos interessados na sequência da conclusão do proc
 e) As certidões emitidas nos termos do n.º 6 do artigo 75.º do Código do Registo Comercial;
 
 f) A certidão a entregar aos interessados na sequência da conclusão do procedimento especial de extinção imediata de entidades comerciais.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

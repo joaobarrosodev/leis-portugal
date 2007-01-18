@@ -98,7 +98,7 @@
 
 [Artigo 18.º — Emolumentos do registo civil e de nacionalidade](anexo/artigo-0018.md)
 
-[Artigo 19.º — Regras de distribuição de emolumentos](anexo/artigo-0019.md)
+[Artigo 19.º — Destino da receita emolumentar](anexo/artigo-0019.md)
 
 #### Secção II — Notariado
 

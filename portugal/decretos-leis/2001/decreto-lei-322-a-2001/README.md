@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-10-31 | Declaração de Rectificação n.º 89/2005 e mais 1 ato |
 | 2006-05-24 | Decreto-Lei n.º 85/2006 |
 | 2006-06-30 | Decreto-Lei n.º 125/2006 e mais 1 ato |
+| 2007-01-18 | Decreto-Lei n.º 8/2007 |

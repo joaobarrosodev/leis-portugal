@@ -70,6 +70,14 @@
 
 7.2 - Pela tradução de documentos, por cada página - (euro) 15.
 
+8 - Fotocópias e respectiva conferência, públicas-formas e certificação da conformidade de documentos electrónicos com os documentos originais:
+
+8.1 - Por cada pública-forma, conferência de fotocópia ou fotocópia e respectiva conferência (euro) 14;
+
+8.2 - Por cada certificação da conformidade de documentos electrónicos com os documentos originais e respectiva digitalização (euro) 9,50.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-06-30
 
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
