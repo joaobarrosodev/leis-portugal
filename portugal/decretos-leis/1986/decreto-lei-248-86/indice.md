@@ -50,7 +50,7 @@
 
 #### Secção II — Redução do capital
 
-[Artigo 19.º — (Redução do capital com autorização judicial)](artigo-0019.md)
+[Artigo 19.º — (Redução do capital)](artigo-0019.md)
 
 [Artigo 20.º — (Redução do capital para compensar perdas)](artigo-0020.md)
 
