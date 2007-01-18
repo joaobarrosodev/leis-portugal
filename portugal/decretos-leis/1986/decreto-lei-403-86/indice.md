@@ -182,6 +182,8 @@
 
 [Artigo 67.º — Factos constituídos com outros sujeitos a registo](anexo/artigo-0067.md)
 
+[Artigo 67.º-A — Registo da fusão](anexo/artigo-0067-a.md)
+
 [Artigo 68.º — Alteração das inscrições](anexo/artigo-0068.md)
 
 [Artigo 69.º — Factos a averbar](anexo/artigo-0069.md)

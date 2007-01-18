@@ -6,13 +6,15 @@
 
 3 - Os documentos de prestação de contas das sociedades abertas que não tenham valores mobiliários admitidos à negociação em mercado regulamentado e a acta de encerramento da liquidação destas sociedades são publicados integralmente.
 
-4 - A publicação dos documentos de prestação de contas de outras sociedades que não as referidas no número anterior não inclui a certificação legal das contas, mas é nela divulgado:
+4 - A publicação da informação constante dos documentos de prestação de contas de outras sociedades que não as referidas no número anterior não inclui a certificação legal das contas, mas é nelas divulgado:
 
 a) Se o parecer de revisão traduz uma opinião sem reservas ou com reservas, se é emitida uma opinião adversa ou se o revisor oficial de contas não está em condições de exprimir uma opinião de revisão;
 
 b) Se no documento de certificação legal das contas é feita referência a qualquer questão para a qual o revisor oficial de contas tenha chamado a atenção com ênfase, sem qualificar a opinião de revisão.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 

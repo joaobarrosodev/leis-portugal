@@ -14,7 +14,9 @@ b) Imediatamente antes da primeira apresentação pessoal do dia seguinte, quand
 
 5 - A ordem de anotação dos documentos apresentados por via electrónica é fixada pela portaria referida no n.º 1.
 
-6 - O pedido de registo por depósito não está sujeito a anotação de apresentação.
+6 - O pedido de registo por depósito não está sujeito a anotação de apresentação, sem prejuízo da aplicação das regras constantes nos números anteriores à ordenação dos pedidos.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 

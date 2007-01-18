@@ -10,8 +10,10 @@
 
 5 - Faz igualmente prova para todos os efeitos legais e perante qualquer autoridade pública ou entidade privada a disponibilização da informação constante da certidão em sítio da Internet, em temos a definir por portaria do Ministro da Justiça.
 
-6 - Por cada processo de registo é entregue ou enviada ao apresentante uma certidão gratuita de todos os registos em vigor respeitantes à entidade em causa, salvo se o apresentante optar pela disponibilização gratuita, pelo período de um ano, do serviço referido no número anterior.
+6 - Por cada processo de registo é entregue ou enviada ao requerente uma certidão gratuita de todos os registos em vigor respeitantes à entidade em causa, salvo se o requerente optar pela disponibilização gratuita, pelo período de um ano, do serviço referido no número anterior.
 
 7 - Sem prejuízo do disposto na parte final do número anterior, por cada processo de registo é disponibilizado, gratuitamente e pelo período de três meses, o serviço referido no n.º 5.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01

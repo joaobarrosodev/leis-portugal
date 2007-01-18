@@ -8,7 +8,9 @@
 
 3 - Presume-se assegurado o pagamento dos direitos correspondentes a qualquer transmissão desde que tenham decorrido os prazos de caducidade da liquidação ou de prescrição previstos nas leis fiscais.
 
-4 - Presume-se assegurado o pagamento dos direitos correspondentes às transmissões operadas em inventário judicial e em escrituras de doação, bem como às que tenham ocorrido há mais de vinte anos.
+4 - A verificação do cumprimento de obrigações fiscais relativamente a factos que devam ser registados por depósito não compete às conservatórias.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
