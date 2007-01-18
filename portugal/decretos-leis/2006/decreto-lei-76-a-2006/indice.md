@@ -88,7 +88,7 @@
 
 ### Capítulo III — Reconhecimentos de assinaturas e autenticação e tradução de documentos
 
-[Artigo 38.º — Extensão do regime dos reconhecimentos de assinaturas e da autenticação e tradução de documentos](artigo-0038.md)
+[Artigo 38.º — Competência para os reconhecimentos de assinaturas, autenticação e tradução de documentos e conferência de cópias](artigo-0038.md)
 
 ### Capítulo IV — Disposições finais e transitórias
 
