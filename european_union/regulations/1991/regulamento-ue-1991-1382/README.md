@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-05-28 | Regulamento (CEE) nº 1382/91 do Conselho, de 21 de Maio de 1991 |
+| 2007-01-19 | leis-portugal (ato por identificar) |
