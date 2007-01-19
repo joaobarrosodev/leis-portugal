@@ -1,52 +1,96 @@
 ###### Artigo 4.º
 
-1. Os produtos abrangidos pelo n.o 2, alínea b), do artigo 1.o serão comercializados sob as seguintes designações:
+1. Os produtos abrangidos pelo n.º 2, alínea b), do artigo 1.º serão comercializados sob as seguintes designações:
 
-- em espanhol:
+— em búlgaro:
 
-"Alimento dietético a usos médicos especiales"
+— «Диетични храни за специални медицински цели»
 
-- em dinamarquês:
+— em espanhol:
 
-"Levnedsmiddel/Levnedsmidler til saærlige medicinske formål"
+— «Alimento dietético para usos médicos especiales»
 
-- em alemão:
+— em checo:
 
-"Diätetisches/Diätetische Lebensmittel für besondere medizinische Zwecke (Bilanzierte Diäten)"
+— «Dietní potravina určená pro zvláštní lékařské účely»
 
-- em grego:
+— em dinamarquês:
 
-"Διαιτητιλά τρόφιμα για ειδικούς ιατρικούς σκοπούς"
+— «Levnedsmiddel/Levnedsmidler til særlige medicinske formål»
 
-- em inglês:
+— em alemão:
 
-"Food(s) for Special Medical Purposes"
+— «Diätetisches/Diätetische Lebensmittel für besondere medizinische Zwecke (Bilanzierte Diäten)»
 
-- em francês:
+— em estónio:
 
-"Aliment(s) diététique(s) destiné(s) à des fins médicales spéciales"
+— «Toit meditsiinilisel näidustusel kasutamiseks»
 
-- em italiano:
+— em grego:
 
-"Alimento dietetico destinato a fini medici speciali"
+— «Διαιτητικά τρόφιμα για ειδικούς ιατρικούς σκοπούς»
 
-- em neerlandês:
+— em inglês:
 
-"Dieetvoeding voor medisch gebruik"
+— «Food(s) for special medical purposes»
 
-- em português:
+— em francês:
 
-"Produto dietético de uso clínico"
+— «Aliment(s) diététique(s) destiné(s) a des fins médicales spéciales»
 
-- em finlandês:
+— em italiano:
 
-"Kliiniset ravintovalmiste/Kliimissiä ravintovat misteita"
+— «Alimento dietetico destinato a fini medici speciali»
 
-- em sueco:
+— em letão:
 
-"Livsmedel för speciella medicinska ändamål"
+— «Diētiskā pārtika cilvēkiem ar veselības traucējumiem»
 
-2. Para além dos referidos no artigo 3.o da Directiva 79/112/CEE, a rotulagem indicará os seguintes elementos obrigatórios:
+— em lituano:
+
+— «Specialios medicininės paskirties maisto produktai»
+
+— em húngaro:
+
+— «Speciális-gyógyászati célra szánt-tápszer»
+
+— em maltês:
+
+— «Ikel dijetetiku għal skopijiet mediċi speċifiċi»
+
+— em neerlandês:
+
+— «Dieetvoeding voor medisch gebruik»
+
+— em polaco:
+
+— «Dietetyczne środki spożywcze specjalnego przeznaczenia medycznego»
+
+— em português:
+
+— «Produto dietético de uso clínico»
+
+— em romeno:
+
+— «Alimente dietetice pentru scopuri medicale speciale»
+
+— em eslovaco:
+
+— «dietetická potravina na osobitné lekárske účely»
+
+— em esloveno:
+
+— «Dietno (dietetično) živilo za posebne zdravstvene namene»
+
+— em finlandês:
+
+— «Kliininen ravintovalmiste/kliinisiä ravintovalmisteita»
+
+— em sueco:
+
+— «Livsmedel för speciella medicinska ändamål».
+
+2. Para além dos referidos no artigo 3.º da Directiva 79/112/CEE, a rotulagem indicará os seguintes elementos obrigatórios:
 
 a) Valor energético disponível, expresso em kJ e kcal, e teor em proteínas, hidratos de carbono e lípidos, expresso sob forma numérica, por 100 g ou 100 ml do produto tal como é vendido e, conforme aplicável, por 100 g ou 100 ml do produto pronto a ser consumido em conformidade com as instruções do fabricante. Esta informação pode também ser fornecida em função da dose quantificada no rótulo ou por porção, desde que se especifique o número de porções contidas na embalagem;
 
@@ -58,7 +102,7 @@ d) Informação sobre a osmolalidade ou a osmolaridade do produto, conforme apli
 
 e) Informação sobre a origem e a natureza das proteínas e/ou dos hidrolisados proteicos contidos no produto.
 
-3. A rotulagem deve ainda comportar as seguintes menções obrigatórias, precedidas das palavras "nota importante" ou de menção equivalente:
+3. A rotulagem deve ainda comportar as seguintes menções obrigatórias, precedidas das palavras «nota importante» ou de menção equivalente:
 
 a) Menção em como o produto deve ser consumido sob supervisão médica;
 
@@ -70,7 +114,7 @@ d) Quando apropriado, menção em como o produto representa um risco sanitário 
 
 4. A rotulagem deve também incluir:
 
-a) A menção "Para satisfação das necessidades nutricionais de...", sendo o espaço em branco preenchido com a(s) doença(s), anomalia(s) ou situação(ões) sanitária(s) a que o produto se destina;
+a) A menção «Para satisfação das necessidades nutricionais de…», sendo o espaço em branco preenchido com a(s) doença(s), anomalia(s) ou situação(ões) sanitária(s) a que o produto se destina;
 
 b) Quando apropriado, uma menção relativa às adequadas precauções e contra-indicações;
 
