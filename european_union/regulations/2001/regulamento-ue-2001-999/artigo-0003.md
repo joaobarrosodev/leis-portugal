@@ -6,7 +6,7 @@ a) EET: todas as encefalopatias espongiformes transmissíveis, com excepção da
 
 b) Introdução no mercado: qualquer operação cujo objectivo seja fornecer a terceiros, na Comunidade, animais vivos ou produtos de origem animal abrangidos pelo presente regulamento para efeitos de venda ou de qualquer outra forma de transferência para terceiros, a título gratuito ou oneroso, ou de armazenagem com vista ao fornecimento a terceiros;
 
-c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE ([^5^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0005)) ou 90/425/CEE ([^6^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0006)), ou que contenha tal produto derivado;
+c) Produtos de origem animal: qualquer produto derivado de um produto que por sua vez derive de um animal abrangido pelo disposto nas Directivas 89/662/CEE ([^7^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0007)) ou 90/425/CEE ([^8^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0008)), ou que contenha tal produto derivado;
 
 d) Produtos de base: matérias-primas e quaisquer outros produtos de origem animal a partir dos quais, ou através dos quais, são produzidos os produtos referidos no n.º 2, alíneas a) e b), do artigo 1.º;
 
@@ -24,10 +24,16 @@ j) Amostragem: a colheita de amostras, garantindo uma representação estatísti
 
 k) Fertilizantes: substâncias que contenham produtos de origem animal, aplicadas nos solos para favorecer o crescimento da vegetação, incluindo eventualmente resíduos digestivos provenientes de instalações de produção de bio-gás ou de compostagem;
 
-l) Testes rápidos: os testes referidos no anexo X, capítulo C, ponto 4, cujos resultados sejam conhecidos no prazo de 24 horas;
+l) Testes rápidos: os métodos de despistagem enumerados no Anexo X, cujos resultados sejam conhecidos no prazo de 24 horas;
 
-m) Testes alternativos: os testes referidos no n.º 2 do artigo 8.º, utilizados em substituição da retirada das matérias de risco especificadas.
+m) Testes alternativos: os testes referidos no n.º 2 do artigo 8.º, utilizados em substituição da retirada das matérias de risco especificadas;
+
+n) Carne separada mecanicamente ou «CSM»: o produto obtido através da remoção da carne dos ossos carnudos depois da desmancha, utilizando meios mecânicos que provoquem a perda ou a alteração da estrutura das fibras musculares;
+
+o) Vigilância passiva: a comunicação de todos os casos de animais suspeitos de estarem infectados com EET e, caso a EET não possa ser excluída por meio de investigação clínica, a realização de testes laboratoriais a todos esses animais;
+
+p) Vigilância activa: a realização de testes a animais não referidos como suspeitos de estarem infectados com EET, tais como animais abatidos por motivo de emergência, animais aos quais tenham sido feitas observações aquando de inspecções *ante mortem*, animais encontrados mortos, animais saudáveis abatidos e animais abatidos no contexto de um caso de EEB, em particular para determinar a evolução e prevalência de EET num país ou numa região de um país.
 
 2. As definições específicas previstas no anexo I são igualmente aplicáveis.
 
-3. Quando os termos do presente regulamento não se encontrem definidos no n.º 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.º 1760/2000 ([^7^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0007)) e das Directivas 64/432/CEE ([^8^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0008)), 89/662/CEE, 90/425/CEE e 91/68/CEE ([^9^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0009)) ou elaboradas nos termos destas.
+3. Quando os termos do presente regulamento não se encontrem definidos no n.º 1 ou no anexo I, são aplicáveis, na medida em que sejam referidas no presente texto, as definições do Regulamento (CE) n.º 1760/2000 ([^9^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0009)) e das Directivas 64/432/CEE ([^10^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0010)), 89/662/CEE, 90/425/CEE e 91/68/CEE ([^11^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0011)) ou elaboradas nos termos destas.

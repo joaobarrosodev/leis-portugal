@@ -4,7 +4,7 @@ A. As importações de embriões/óvulos de bovinos provenientes de países ou r
 
 1. foi proibida a alimentação de ruminantes com proteínas provenientes de mamíferos, e a proibição efectivamente aplicada;
 
-2. os embriões/óvulos foram colhidos, processados e armazenados em conformidade com o disposto nos anexos A e B da Directiva 89/556/CEE ([^28^](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0032)).
+2. os embriões/óvulos foram colhidos, processados e armazenados em conformidade com o disposto nos anexos A e B da Directiva 89/556/CEE ([^28^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0032)).
 
 B. As importações de embriões/óvulos de bovinos provenientes de países ou regiões classificados na categoria 3 ficarão sujeitas à apresentação de um certificado zoossanitário internacional que ateste que:
 

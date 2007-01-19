@@ -2,7 +2,7 @@
 
 Os Estados-Membros testarão ovinos saudáveis abatidos, em conformidade com as dimensões mínimas das amostras enumeradas no quadro A do presente ponto e das regras de amostragem definidas no ponto 4.
 
-| Estado-Membro | Dimensão mínima da amostra de ovinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0051) |
+| Estado-Membro | Dimensão mínima da amostra de ovinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0021) |
 | --- | --- |
 | Alemanha | 37 500 |
 | Grécia | 23 000 |

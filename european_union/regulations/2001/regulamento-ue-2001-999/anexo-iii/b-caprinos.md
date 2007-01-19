@@ -2,7 +2,7 @@
 
 Os Estados-Membros testarão caprinos saudáveis abatidos, em conformidade com as dimensões mínimas das amostras enumeradas no quadro B do presente ponto e das regras de amostragem definidas no ponto 4.
 
-| Estado-Membro | Dimensão mínima da amostra de caprinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/87242cf8-5caa-4fa2-a40a-1313586bdcb6.0016.03/DOC_1#E0052) |
+| Estado-Membro | Dimensão mínima da amostra de caprinos saudáveis abatidos [(^1^)](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0022) |
 | --- | --- |
 | Grécia | 20 000 |
 | Espanha | 125 500 |
