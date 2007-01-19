@@ -4,17 +4,19 @@
 
 Andorra
 
+Antígua e Barbuda ([^9^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009))
+
 Argentina
 
 Austrália
 
-Bolívia
+Bahamas [(9)](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009)
+
+Barbados [(9)](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009)
 
 Brasil
 
-Brunei
-
-Bulgária
+Brunei Darussalam
 
 Canadá
 
@@ -38,6 +40,8 @@ Japão
 
 Malásia
 
+Maurícia [(9)](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009)
+
 México
 
 Mónaco
@@ -50,11 +54,13 @@ Panamá
 
 Paraguai
 
-Roménia[**►M1**](http://publications.europa.eu/resource/celex/32001R2414) **◄**
-
 Salvador
 
+São Cristóvão e Nevis [(9)](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009)
+
 São Marinho
+
+Seicheles [(9)](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0009)
 
 Singapura
 
@@ -66,8 +72,10 @@ Venezuela
 
 2. REGIÕES ADMINISTRATIVAS ESPECIAIS DA REPÚBLICA POPULAR DA CHINA
 
-Região Administrativa Especial de Hong Kong ([^6^](http://publications.europa.eu/resource/cellar/a57a74a6-a23f-41bf-9e70-f53dc3e08d07.0017.03/DOC_1#E0007))
+Região Administrativa Especial de Hong Kong ([^10^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0011))
 
-Região Administrativa Especial de Macau ([^7^](http://publications.europa.eu/resource/cellar/a57a74a6-a23f-41bf-9e70-f53dc3e08d07.0017.03/DOC_1#E0008))
+Região Administrativa Especial de Macau ([^11^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0012))
+
+3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
 
 ---

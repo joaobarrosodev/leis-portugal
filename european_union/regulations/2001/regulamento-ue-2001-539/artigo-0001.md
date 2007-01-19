@@ -2,7 +2,15 @@
 
 1. Os nacionais dos países terceiros enumerados no anexo I devem ser detentores de um visto para transporem as fronteiras externas dos Estados-Membros.
 
+em prejuízo das obrigações que decorrem do Acordo Europeu relativo à Supressão de Vistos para os Refugiados, assinado em Estrasburgo em 20 de Abril de 1959, os refugiados com estatuto reconhecido e os apátridas devem estar munidos de um visto aquando da passagem das fronteiras externas dos Estados-Membros, se o país terceiro onde residem e que lhes emitiu o documento de viagem for um país terceiro que conste da lista do anexo I do presente regulamento.
+
 2. [**►M1**](http://publications.europa.eu/resource/celex/32001R2414) Os nacionais dos países terceiros enumerados na lista do anexo II estão isentos da obrigação prevista no n.º 1 para estadias cuja duração total não exceda três meses.**◄**
+
+— os nacionais de um país terceiro que conste da lista do anexo I do presente regulamento que sejam titulares da autorização de pequeno tráfego fronteiriço emitida pelos Estados-Membros em conformidade com o Regulamento (CE) n.º 1931/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, que estabelece regras para o pequeno tráfego fronteiriço nas fronteiras terrestres externas dos Estados-Membros e que altera a Convenção de Schengen ([^5^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0005)), sempre que os titulares de tal autorização exerçam o seu direito no âmbito do regime de pequeno tráfego fronteiriço,
+
+— os estudantes nacionais de um país terceiro que conste da lista do anexo I e residentes num Estado-Membro que aplique a Decisão 94/795/JAI do Conselho, de 30 de Novembro de 1994, relativa a uma acção comum, adoptada pelo Conselho, com base na alínea b) do n.º 2 do artigo K.3 do Tratado da União Europeia, respeitante à concessão de facilidades de viagem a estudantes de países terceiros residentes num Estado-Membro ([^6^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0006)), quando participem numa viagem organizada no âmbito de um grupo escolar acompanhado por um professor do estabelecimento,
+
+— os refugiados com estatuto reconhecido, os apátridas e outras pessoas que não tenham a nacionalidade de nenhum país, que residam num Estado-Membro e sejam titulares de um documento de viagem emitido por esse Estado-Membro.
 
 3. Os nacionais de novos países terceiros que anteriormente faziam parte de países que figuram nas listas dos anexos I e II estão sujeitos, respectivamente, ao disposto nos n.^os^ 1 e 2, até que o Conselho tome uma decisão em contrário, segundo o procedimento previsto na disposição pertinente do Tratado.
 

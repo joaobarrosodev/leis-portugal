@@ -12,8 +12,6 @@ Angola
 
 Antiga República jugoslava da Macedónia
 
-Antígua e Barbuda
-
 Arábia Saudita
 
 Argélia
@@ -22,11 +20,7 @@ Arménia
 
 Azerbaijão
 
-Baamas
-
 Bangladeche
-
-Barbados
 
 Barém
 
@@ -37,6 +31,8 @@ Benim
 Bielorrússia
 
 Birmânia/Myanmar
+
+Bolívia
 
 Bósnia-Herzegovina
 
@@ -154,8 +150,6 @@ Marrocos
 
 Marshall (Ilhas)
 
-Maurícia
-
 Mauritânia
 
 Micronésia
@@ -165,6 +159,8 @@ Moçambique
 Moldávia
 
 Mongólia
+
+Montenegro
 
 Namíbia
 
@@ -196,8 +192,6 @@ República Centro Africana
 
 República Dominicana
 
-República Federativa da Jugoslávia (Sérvia e Montenegro)
-
 Ruanda
 
 Rússia
@@ -208,15 +202,13 @@ Samoa Ocidental
 
 Santa Lúcia
 
-São Cristóvão e Neves
-
 São Tomé e Príncipe
 
 São Vicente e Granadinas
 
-Seicheles
-
 Senegal
+
+Sérvia
 
 Serra Leoa
 
@@ -273,3 +265,13 @@ Zimbabué
 Autoridade Palestiniana
 
 Taiwan
+
+3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
+
+Cidadãos dos territórios britânicos ultramarinos que não tenham direito de residência no Reino Unido
+
+Cidadãos britânicos dos territórios ultramarinos
+
+Súbditos britânicos que não tenham direito de residência no Reino Unido
+
+Pessoas protegidas pelo Reino Unido.
