@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Entrada em vigor
 
-O presente diploma reporta os seus efeitos a 1 de Setembro de 1993.
+(Revogado.)
 
 Visto e aprovado em Conselho de Ministros de 14 de Outubro de 1993. - Aníbal António Cavaco Silva - Jorge Braga de Macedo - António Fernando Couto dos Santos.
 
