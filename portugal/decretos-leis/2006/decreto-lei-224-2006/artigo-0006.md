@@ -13,3 +13,5 @@
 6 - Quando a junta médica se pronunciar pela incapacidade para o exercício de funções docentes deve obrigatoriamente declarar se o docente se encontra apto a desempenhar outras funções ou não.
 
 7 - A decisão da junta médica a que se referem os números anteriores é comunicada, por escrito, ao docente, que dela pode recorrer para o Ministro da Educação no prazo de 10 dias úteis a contar do conhecimento da decisão.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 15/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2007-522638), em vigor a partir de 2007-01-20
