@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-07-06 | Directiva 2001/34/CE do Parlamento Europeu e do Conselho, de 28 de Maio de 2001 |
+| 2007-01-20 | M1 e mais 3 atos |

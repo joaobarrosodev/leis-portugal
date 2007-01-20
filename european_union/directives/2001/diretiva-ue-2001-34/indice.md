@@ -2,23 +2,29 @@
 
 [preambulo](preambulo.md)
 
-## TÍTULO I — DEFINIÇÕES E ÂMBITO DE APLICAÇÃO
+## TÍTULO I
 
-### CAPÍTULO I — Definições
+### DEFINIÇÕES E ÂMBITO DE APLICAÇÃO
+
+## CAPÍTULO I
+
+### Definições
 
 [Artigo 1.º](artigo-0001.md)
 
-### CAPÍTULO II — Âmbito de aplicação
+## CAPÍTULO II
+
+### Âmbito de aplicação
 
 [Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+## TÍTULO II
 
-[Artigo 4.º](artigo-0004.md)
+### DISPOSIÇÕES GERAIS RELATIVAS À COTAÇÃO OFICIAL DE VALORES MOBILIÁRIOS
 
-## TÍTULO II — DISPOSIÇÕES GERAIS RELATIVAS À COTAÇÃO OFICIAL DE VALORES MOBILIÁRIOS
+## CAPÍTULO I
 
-### CAPÍTULO I — Condições gerais de admissão
+### Condições gerais de admissão
 
 [Artigo 5.º](artigo-0005.md)
 
@@ -26,19 +32,27 @@
 
 [Artigo 7.º](artigo-0007.md)
 
-### CAPÍTULO II — Condições e obrigações mais rigorosas ou suplementares
+## CAPÍTULO II
+
+### Condições e obrigações mais rigorosas ou suplementares
 
 [Artigo 8.º](artigo-0008.md)
 
-### CAPÍTULO III — Derrogações
+## CAPÍTULO III
+
+### Derrogações
 
 [Artigo 9.º](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
 
-### CAPÍTULO IV — Poderes das autoridades nacionais competentes
+## CAPÍTULO IV
 
-#### Secção I — Decisão de admissão
+### Poderes das autoridades nacionais competentes
+
+## Secção I
+
+### Decisão de admissão
 
 [Artigo 11.º](artigo-0011.md)
 
@@ -50,89 +64,77 @@
 
 [Artigo 15.º](artigo-0015.md)
 
-#### Secção II — Informações requeridas pelas autoridades competentes
+## Secção II
+
+### Informações requeridas pelas autoridades competentes
 
 [Artigo 16.º](artigo-0016.md)
 
-#### Secção III — Medidas aplicáveis no caso de não cumprimento pelo emitente das obrigações decorrentes da admissão
+## Secção III
+
+### Medidas aplicáveis no caso de não cumprimento pelo emitente das obrigações decorrentes da admissão
 
 [Artigo 17.º](artigo-0017.md)
 
-#### Secção IV — Suspensão e exclusão
+## Secção IV
+
+### Suspensão e exclusão
 
 [Artigo 18.º](artigo-0018.md)
 
-#### Secção V — Recurso judicial em caso de recusa de admissão ou de exclusão
+## Secção V
+
+### Recurso judicial em caso de recusa de admissão ou de exclusão
 
 [Artigo 19.º](artigo-0019.md)
 
-## TÍTULO III — CONDIÇÕES ESPECIAIS RELATIVAS À COTAÇÃO OFICIAL DE VALORES MOBILIÁRIOS
+## TÍTULO III
 
-### CAPÍTULO I — Publicação do prospecto de admissão
+### CONDIÇÕES ESPECIAIS RELATIVAS À COTAÇÃO OFICIAL DE VALORES MOBILIÁRIOS
 
-#### Secção I — Disposições gerais
+## CAPÍTULO I
 
-[Artigo 20.º](artigo-0020.md)
+### Publicação do prospecto de admissão
 
-[Artigo 21.º](artigo-0021.md)
+## Secção I
 
-[Artigo 22.º](artigo-0022.md)
+### Disposições gerais
 
-#### Secção II — Dispensa parcial ou total da obrigação de publicar o prospecto
+## Secção II
 
-[Artigo 23.º](artigo-0023.md)
+### Dispensa parcial ou total da obrigação de publicar o prospecto
 
-#### Secção III — Dispensa de inclusão de certas informações no prospecto
+## Secção III
 
-[Artigo 24.º](artigo-0024.md)
+### Dispensa de inclusão de certas informações no prospecto
 
-#### Secção IV — Conteúdo do prospecto em casos especiais
+## Secção IV
 
-[Artigo 25.º](artigo-0025.md)
+### Conteúdo do prospecto em casos especiais
 
-[Artigo 26.º](artigo-0026.md)
+## Secção V
 
-[Artigo 27.º](artigo-0027.md)
+### Modalidades de controlo e difusão do prospecto
 
-[Artigo 28.º](artigo-0028.md)
+## Secção VI
 
-[Artigo 29.º](artigo-0029.md)
+### Determinação da autoridade competente
 
-[Artigo 30.º](artigo-0030.md)
+## Secção VII
 
-[Artigo 31.º](artigo-0031.md)
+### Reconhecimento mútuo
 
-[Artigo 32.º](artigo-0032.md)
+## Secção VIII
 
-[Artigo 33.º](artigo-0033.md)
+### Acordos com países terceiros
 
-[Artigo 34.º](artigo-0034.md)
+## CAPÍTULO II
 
-#### Secção V — Modalidades de controlo e difusão do prospecto
+### Condições especiais relativas à admissão de acções
 
-[Artigo 35.º](artigo-0035.md)
+## Secção I
 
-[Artigo 36.º](artigo-0036.md)
-
-#### Secção VI — Determinação da autoridade competente
-
-[Artigo 37.º](artigo-0037.md)
-
-#### Secção VII — Reconhecimento mútuo
-
-[Artigo 38.º](artigo-0038.md)
-
-[Artigo 39.º](artigo-0039.md)
-
-[Artigo 40.º](artigo-0040.md)
-
-#### Secção VIII — Acordos com países terceiros
-
-[Artigo 41.º](artigo-0041.md)
-
-### CAPÍTULO II — Condições especiais relativas à admissão de acções
-
-#### Secção I — Condições relacionadas com a sociedade cujas acções são objecto de um pedido de admissão à cotação oficial
+### Condições relacionadas com a sociedade cujas acções são objecto de um pedido de admissão à cotação oficial
 
 [Artigo 42.º](artigo-0042.md)
 
@@ -140,7 +142,9 @@
 
 [Artigo 44.º](artigo-0044.md)
 
-#### Secção II — Condições relacionadas com as acções que são objecto de um pedido de admissão à cotação oficial
+## Secção II
+
+### Condições relacionadas com as acções que são objecto de um pedido de admissão à cotação oficial
 
 [Artigo 45.º](artigo-0045.md)
 
@@ -156,13 +160,19 @@
 
 [Artigo 51.º](artigo-0051.md)
 
-### CAPÍTULO III — Condições especiais relativas à admissão das obrigações emitidas por uma empresa
+## CAPÍTULO III
 
-#### Secção I — Condições relacionadas com a empresa cujas obrigações são objecto de um pedido de admissão à cotação oficial
+### Condições especiais relativas à admissão das obrigações emitidas por uma empresa
+
+## Secção I
+
+### Condições relacionadas com a empresa cujas obrigações são objecto de um pedido de admissão à cotação oficial
 
 [Artigo 52.º](artigo-0052.md)
 
-#### Secção II — Condições relacionadas com as obrigações que são objecto de um pedido de admissão à cotação oficial
+## Secção II
+
+### Condições relacionadas com as obrigações que são objecto de um pedido de admissão à cotação oficial
 
 [Artigo 53.º](artigo-0053.md)
 
@@ -174,13 +184,17 @@
 
 [Artigo 57.º](artigo-0057.md)
 
-#### Secção III — Outras condições
+## Secção III
+
+### Outras condições
 
 [Artigo 58.º](artigo-0058.md)
 
 [Artigo 59.º](artigo-0059.md)
 
-[CAPÍTULO IV](capitulo-iv.md)
+## CAPÍTULO IV
+
+### Condições especiais relativas à admissão de obrigações emitidas por um Estado ou pelas suas pessoas colectivas públicas territoriais ou por um organismo internacional de carácter público
 
 [Artigo 60.º](artigo-0060.md)
 
@@ -190,141 +204,115 @@
 
 [Artigo 63.º](artigo-0063.md)
 
-## TÍTULO IV — OBRIGAÇÕES PERMANENTES RELATIVAS AOS VALORES MOBILIÁRIOS ADMITIDOS À COTAÇÃO OFICIAL
+## TÍTULO IV
 
-### CAPÍTULO I — Obrigações da sociedade cujas acções são admitidas à cotação oficial numa bolsa de valores
+### OBRIGAÇÕES PERMANENTES RELATIVAS AOS VALORES MOBILIÁRIOS ADMITIDOS À COTAÇÃO OFICIAL
 
-#### Secção I — Cotação de acções de uma mesma categoria novamente emitidas
+## CAPÍTULO I
+
+### Obrigações da sociedade cujas acções são admitidas à cotação oficial numa bolsa de valores
+
+## Secção I
+
+### Cotação de acções de uma mesma categoria novamente emitidas
 
 [Artigo 64.º](artigo-0064.md)
 
-#### Secção II — Tratamento dos accionistas
+## Secção II
 
-[Artigo 65.º](artigo-0065.md)
+### Tratamento dos accionistas
 
-#### Secção III — Modificação do acto constitutivo ou dos estatutos
+## Secção III
 
-[Artigo 66.º](artigo-0066.md)
+### Modificação do acto constitutivo ou dos estatutos
 
-#### Secção IV — Contas anuais e relatório de gestão
+## Secção IV
 
-[Artigo 67.º](artigo-0067.md)
+### Contas anuais e relatório de gestão
 
-#### Secção V — Informações suplementares
+## Secção V
 
-[Artigo 68.º](artigo-0068.md)
+### Informações suplementares
 
-#### Secção VI — Equivalência de informações
+## Secção VI
 
-[Artigo 69.º](artigo-0069.md)
+### Equivalência de informações
 
-#### Secção VII — Informações periódicas a publicar
+## Secção VII
 
-[Artigo 70.º](artigo-0070.md)
+### Informações periódicas a publicar
 
-[Artigo 71.º](artigo-0071.md)
+## Secção VIII
 
-#### Secção VIII — Publicação e conteúdo do relatório semestral
+### Publicação e conteúdo do relatório semestral
 
-[Artigo 72.º](artigo-0072.md)
+## CAPÍTULO II
 
-[Artigo 73.º](artigo-0073.md)
+### Obrigações do emitente cujas obrigações são admitidas à cotação oficial numa bolsa de valores
 
-[Artigo 74.º](artigo-0074.md)
+## Secção I
 
-[Artigo 75.º](artigo-0075.md)
+### Obrigações emitidas por uma empresa
 
-[Artigo 76.º](artigo-0076.md)
+## Secção II
 
-[Artigo 77.º](artigo-0077.md)
+### Obrigações emitidas por um Estado ou pelas suas pessoas colectivas públicas territoriais ou por um organismo internacional de carácter público
 
-### CAPÍTULO II — Obrigações do emitente cujas obrigações são admitidas à cotação oficial numa bolsa de valores
+## CAPÍTULO III
 
-#### Secção I — Obrigações emitidas por uma empresa
+### Obrigação de informação por ocasião da aquisição ou alienação de uma participação importante numa sociedade cotada na bolsa
 
-[Artigo 78.º](artigo-0078.md)
+## Secção I
 
-[Artigo 79.º](artigo-0079.md)
+### Disposições gerais
 
-[Artigo 80.º](artigo-0080.md)
+## Secção II
 
-[Artigo 81.º](artigo-0081.md)
+### Informação por ocasião da aquisição ou alienação de uma participação importante
 
-[Artigo 82.º](artigo-0082.md)
+## Secção III
 
-#### Secção II — Obrigações emitidas por um Estado ou pelas suas pessoas colectivas públicas territoriais ou por um organismo internacional de carácter público
+### Determinação dos direitos de voto
 
-[Artigo 83.º](artigo-0083.md)
+## Secção IV
 
-[Artigo 84.º](artigo-0084.md)
+### Isenções e dispensas
 
-### CAPÍTULO III — Obrigação de informação por ocasião da aquisição ou alienação de uma participação importante numa sociedade cotada na bolsa
+## Secção V
 
-#### Secção I — Disposições gerais
+### Autoridades competentes
 
-[Artigo 85.º](artigo-0085.md)
+## Secção VI
 
-[Artigo 86.º](artigo-0086.md)
+### Sanções
 
-[Artigo 87.º](artigo-0087.md)
+## TÍTULO V
 
-[Artigo 88.º](artigo-0088.md)
+### PUBLICAÇÃO E COMUNICAÇÃO DE INFORMAÇÕES
 
-#### Secção II — Informação por ocasião da aquisição ou alienação de uma participação importante
+## CAPÍTULO I
 
-[Artigo 89.º](artigo-0089.md)
+### Publicação e comunicação do prospecto para a admissão de valores mobiliários à cotação oficial de uma bolsa de valores
 
-[Artigo 90.º](artigo-0090.md)
+## Secção I
 
-[Artigo 91.º](artigo-0091.md)
+### Modalidades e prazos de publicação do prospecto e dos seus suplementos
 
-#### Secção III — Determinação dos direitos de voto
+## Secção II
 
-[Artigo 92.º](artigo-0092.md)
+### Comunicação prévia às autoridades competentes dos meios publicitários
 
-#### Secção IV — Isenções e dispensas
+## CAPÍTULO II
 
-[Artigo 93.º](artigo-0093.md)
+### Publicação e comunicação de informações depois da cotação
 
-[Artigo 94.º](artigo-0094.md)
+## CAPÍTULO III
 
-[Artigo 95.º](artigo-0095.md)
+### Línguas
 
-#### Secção V — Autoridades competentes
+## TÍTULO VI
 
-[Artigo 96.º](artigo-0096.md)
-
-#### Secção VI — Sanções
-
-[Artigo 97.º](artigo-0097.md)
-
-## TÍTULO V — PUBLICAÇÃO E COMUNICAÇÃO DE INFORMAÇÕES
-
-### CAPÍTULO I — Publicação e comunicação do prospecto para a admissão de valores mobiliários à cotação oficial de uma bolsa de valores
-
-#### Secção I — Modalidades e prazos de publicação do prospecto e dos seus suplementos
-
-[Artigo 98.º](artigo-0098.md)
-
-[Artigo 99.º](artigo-0099.md)
-
-[Artigo 100.º](artigo-0100.md)
-
-#### Secção II — Comunicação prévia às autoridades competentes dos meios publicitários
-
-[Artigo 101.º](artigo-0101.md)
-
-### CAPÍTULO II — Publicação e comunicação de informações depois da cotação
-
-[Artigo 102.º](artigo-0102.md)
-
-### CAPÍTULO III — Línguas
-
-[Artigo 103.º](artigo-0103.md)
-
-[Artigo 104.º](artigo-0104.md)
-
-## TÍTULO VI — AUTORIDADES COMPETENTES E COOPERAÇÃO ENTRE OS ESTADOS-MEMBROS
+### AUTORIDADES COMPETENTES E COOPERAÇÃO ENTRE OS ESTADOS-MEMBROS
 
 [Artigo 105.º](artigo-0105.md)
 
@@ -332,17 +320,23 @@
 
 [Artigo 107.º](artigo-0107.md)
 
-## TÍTULO VII — COMITÉ DE CONTACTO
+## TÍTULO VII
 
-### CAPÍTULO I — Composição, funcionamento e atribuições do Comité
+### COMITÉ DE CONTACTO
 
-[Artigo 108.º](artigo-0108.md)
+## CAPÍTULO I
 
-### CAPÍTULO II — Adaptação do montante de capitalização em bolsa
+### Composição, funcionamento e atribuições do Comité
+
+## CAPÍTULO II
+
+### Adaptação do montante de capitalização em bolsa
 
 [Artigo 109.º](artigo-0109.md)
 
-## TÍTULO VIII — DISPOSIÇÕES FINAIS
+## TÍTULO VIII
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 110.º](artigo-0110.md)
 
@@ -352,44 +346,40 @@
 
 [Artigo 113.º](artigo-0113.md)
 
-[ANEXO I — ESQUEMAS DO PROSPECTO PARA A ADMISSÃO DE VALORES MOBILIÁRIOS À COTAÇÃO OFICIAL DE UMA BOLSA DE VALORES](anexo-i/anexo.md)
+## ANEXO II
 
-[Capítulo 1 — Informações relativas aos responsáveis do prospecto e à revisão de contas](anexo-i/capitulo-1.md)
+## PARTE A
 
-[Capítulo 2 — Informações relativas à admissão à cotação oficial e às acções que são objecto do pedido de admissão](anexo-i/capitulo-2.md)
+[Directivas revogadas e alterações sucessivas (referidas no artigo 111.º)](anexo-ii/directivas-revogadas-e-alteracoes-sucessivas-referidas-no-ar.md)
 
-[Capítulo 3 — Informações de carácter geral relativas ao emitente e ao seu capital](anexo-i/capitulo-3.md)
+## ANEXO II
 
-[Capítulo 4 — Informações relativas à actividade do emitente](anexo-i/capitulo-4.md)
+## PARTE B
 
-[Capítulo 5 — Informações relativas ao património, situação financeira e resultados do emitente](anexo-i/capitulo-5.md)
+[Prazos de transposição para o direito nacional (referidos no artigo 111.º)](anexo-ii-2/prazos-de-transposicao-para-o-direito-nacional-referidos-no.md)
 
-[Capítulo 6 — Informações relativas à administração, direcção e fiscalização](anexo-i/capitulo-6.md)
+## ANEXO III
 
-[Capítulo 7 — Informações relativas à evolução recente e às perspectivas do emitente](anexo-i/capitulo-7.md)
+[QUADRO DE CORRESPONDÊNCIA](anexo-iii/quadro-de-correspondencia.md)
 
-[Capítulo 1 — Informações relativas aos responsáveis do prospecto e à revisão de contas](anexo-i/capitulo-1-2.md)
+## Notas
 
-[Capítulo 2 — Informações relativas ao empréstimo e à admissão de obrigações à cotação oficial](anexo-i/capitulo-2-2.md)
+> ([^1^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0001)) JO C 116 de 20.4.2001, p. 69.
 
-[Capítulo 3 — Informações de carácter geral relativas ao emitente e ao seu capital](anexo-i/capitulo-3-2.md)
+> ([^2^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2001 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Maio de 2001.
 
-[Capítulo 4 — Informações relativas à actividade do emitente](anexo-i/capitulo-4-2.md)
+> ([^3^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0003)) JO L 66 de 16.3.1979, p. 21. Directiva com a última redacção que lhe foi dada pela Directiva 88/627/CEE (JO L 348 de 17.12.1988, p. 62).
 
-[Capítulo 5 — Informações relativas ao património, situação financeira e resultados do emitente](anexo-i/capitulo-5-2.md)
+> ([^4^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0004)) JO L 100 de 17.4.1980, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/18/CE do Parlamento Europeu e do Conselho (JO L 135 de 31.5.1994, p. 1).
 
-[Capítulo 6 — Informações relativas à administração, direcção e fiscalização](anexo-i/capitulo-6-2.md)
+> ([^5^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0005)) JO L 48 de 20.2.1982, p. 26.
 
-[Capítulo 7 — Informações relativas à evolução recente e às perspectivas do emitente](anexo-i/capitulo-7-2.md)
+> ([^6^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0006)) JO L 348 de 17.12.1988, p. 62.
 
-[Capítulo 1 — Informações relativas ao emitente](anexo-i/capitulo-1-3.md)
+> ([^7^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0007)) JO L 124 de 5.5.1989, p. 8.
 
-[Capítulo 2 — Informações relativas aos certificados](anexo-i/capitulo-2-3.md)
+> ([^8^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0008)) JO L 222 de 14.8.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 1999/60/CE (JO L 162 de 26.6.1999, p. 65).
 
-[ANEXO II — PARTE A](anexo-ii/anexo.md)
+> ([^9^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0010)) JO L 191 de 13.7.2001, p. 45. Decisão alterada pela Decisão 2004/8/CE (JO L 3 de 7.1.2004, p. 33).
 
-[ANEXO II — PARTE B](anexo-ii-2/anexo.md)
-
-## ANEXO III — QUADRO DE CORRESPONDÊNCIA
-
->POSIÇÃO NUMA TABELA>
+> ([^10^](http://publications.europa.eu/resource/cellar/88d8ce3b-dfae-4ef8-9205-4723ec7a2b8b.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
