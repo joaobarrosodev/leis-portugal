@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-10-18 | REGULAMENTO (CE) N. o 1299/2005 e mais 1 ato |
 | 2005-11-19 | REGULAMENTO (CE) N. o 1518/2005 |
 | 2006-04-08 | REGULAMENTO (CE) N. o 1911/2005 e mais 2 atos |
+| 2007-01-21 | REGULAMENTO (CE) N. o 1055/2006 e mais 3 atos |

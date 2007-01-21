@@ -64,6 +64,8 @@
 | Glicerofostado de sódio | Todas as espécies destinadas a produção de alimentos |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
 | Hipofosfito de sódio | Todas as espécies destinadas à produção de alimentos |  |
+| [▼M129](http://publications.europa.eu/resource/celex/32006R1451) |  |  |
+| Nitrito de sódio | Bovinos | Exclusivamente para uso tópico |
 | [▼M77](http://publications.europa.eu/resource/celex/32000R2338) |  |  |
 | Propionato de sódio | Todas as espécies destinadas a produção de alimentos |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
@@ -111,7 +113,7 @@
 | Clorudrato de denaverina | Bovinos |  |
 | Detomidina | Bovinos, equídeos | Para utilizações terapêuticas apenas |
 | [▼M112](http://publications.europa.eu/resource/celex/32004R1101) |  |  |
-| Diclazuril | Todos os ruminantes [(^2^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1027) Suínos [(^2^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1027) |  |
+| Diclazuril | Todos os ruminantes [(^2^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0042) Suínos [(^2^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0042) |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
 | Dietilftalato | Todas as espécies destinadas à produção de alimentos |  |
 | Éter monoetílico de dietilenoglicol | Bovinos, suínos |  |
@@ -265,9 +267,9 @@
 | Paracetamol | Suínos | Apenas para utilização oral |
 | Sódio tosilcloramida | Pescado | Uso exclusivamente em meio aquático |
 | [▼M88](http://publications.europa.eu/resource/celex/32001R1680) |  |  |
-| Bovinos | Exclusivamente para uso tópico |  |
+|  | Bovinos | Exclusivamente para uso tópico |
 | [▼M125](http://publications.europa.eu/resource/celex/32006R0006) |  |  |
-| Equídeos | Exclusivamente para uso tópico |  |
+|  | Equídeos | Exclusivamente para uso tópico |
 | [▼M70](http://publications.europa.eu/resource/celex/31999R2593) |  |  |
 | 1-metil-2-pirrolidona | Todas as espécies destinadas a produção de alimentos |  |
 | Maleato de ergometrina | Todos os mamíferos produtores de alimentos | Exclusivamente para uso em animais parturientes |
@@ -293,7 +295,7 @@
 | Salicilato de metilo | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | Exclusivamente para uso tópico |
 | Acido salicílico | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | Exclusivamente para uso tópico |
 | [▼M115](http://publications.europa.eu/resource/celex/32004R1875) |  |  |
-| Salicilato de sódio | Bovinos, suínos [(^3^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1034) |  |
+| Salicilato de sódio | Bovinos, suínos [(^3^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0043) |  |
 | [▼M74](http://publications.europa.eu/resource/celex/32000R1286) |  |  |
 | Aspartato de zinco | Todas as espécies destinadas à produção de alimentos |  |
 | [▼M75](http://publications.europa.eu/resource/celex/32000R1295) |  |  |
@@ -312,7 +314,7 @@
 | [▼M83](http://publications.europa.eu/resource/celex/32001R0807) |  |  |
 | Ácidos alquil benzenossulfónicos lineares com cadeia alquilica compreendida entre C9 e C13, contendo menos do que 2,5 % de cadeias maiores do que C13 | Bovinos | Esclusivamente para uso tópico |
 | [▼M117](http://publications.europa.eu/resource/celex/32005R0075) |  |  |
-| Ovinos [(^5^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1039) |  |  |
+| Ovinos [(^5^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0045) |  |  |
 | [▼M86](http://publications.europa.eu/resource/celex/32001R1478) |  |  |
 | Amprólio | Aves de capoeira | Apenas para utlização oral |
 | Ácido tiludrónico, sal disódico | Equídeos | Exclusivametne por via endovenosa |
@@ -340,14 +342,16 @@
 | [▼M100](http://publications.europa.eu/resource/celex/32003R0061) |  |  |
 | Triclormetiazida | Todos os mamíferos produtores de alimentos |  |
 | [▼M107](http://publications.europa.eu/resource/celex/32003R1873) |  |  |
-| Progesterona [(^1^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1017) | Bovina, ovina, caprina, equina (fêmeas) |  |
+| Progesterona [(^1^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0041) | Bovina, ovina, caprina, equina (fêmeas) |  |
 | [▼M116](http://publications.europa.eu/resource/celex/32004R2232) |  |  |
-| Dipropionato de beclometasona | Equídeos [(^4^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E1037) |  |
+| Dipropionato de beclometasona | Equídeos [(^4^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0044) |  |
 | Cloprostenol | Caprinos |  |
 | R-Cloprostenol | Caprinos |  |
 | Sesquioleato de sorbitano | Todas as espécies destinadas à produção de alimentos |  |
 | [▼M126](http://publications.europa.eu/resource/celex/32006R0205) |  |  |
 | Éter monoetílico de dietilenoglicol | Todos os ruminantes e suínos |  |
+| [▼M129](http://publications.europa.eu/resource/celex/32006R1451) |  |  |
+| Peforrelina | Suínos |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
 | (^1^)Exclusivamente para utilização intravaginal terapêutica ou zootécnica e nos termos do disposto na Directiva 96/22/CE. (^2^)Apenas para utilização oral. (^3^)Para utilização por via oral; não utilizar em animais produtores de leite para consumo humano. (^4^)Apenas para utilização por inalação. (^5^)Exclusivamente para uso tópico. |  |  |
 
@@ -453,6 +457,8 @@
 | Valina | Todas as espécies destinadas à produção de alimentos |  |
 | [▼M126](http://publications.europa.eu/resource/celex/32006R0205) |  |  |
 | Monooleato de polioxietileno sorbitano | Todas as espécies destinadas à produção de alimentos |  |
+| [▼M128](http://publications.europa.eu/resource/celex/32006R1231) |  |  |
+| Monooleato e trioleato de polioxietileno sorbitano | Todas as espécies destinadas à produção de alimentos |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
 
 4. Substâncias utilizadas em medicamentos homeopáticos veterinários
@@ -645,5 +651,5 @@
 
 | Substância(s) farmacologicamente activa(s) | Espécie animal | Observações |
 | --- | --- | --- |
-| Carprofeno | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/207904cf-1c73-4ac3-9a32-8af11352d2d3.0016.03/DOC_1#E2222) |  |
+| Carprofeno | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/369e80d5-0d6b-457f-89bd-d391aad36301.0016.03/DOC_1#E0046) |  |
 | (^1^)Apenas para leite de bovino. |  |  |
