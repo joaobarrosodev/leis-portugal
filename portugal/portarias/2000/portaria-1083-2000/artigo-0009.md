@@ -38,11 +38,15 @@ d) O apoio é atribuído sob a forma de subsídio a fundo perdido e de subsídio
 
 e) No caso de projectos apresentados por PME, como tal caracterizadas no anexo III, a comparticipação do IFOP é majorada em 10% através de subsídio reembolsável;
 
-f) O limite máximo do subsídio a fundo perdido é de (euro) 1500000 e o total das comparticipações é de (euro) 3000000, excepto no caso dos projectos de potencial interesse nacional (PIN), que não estão sujeitos aos limites anteriormente referidos, os quais serão fixados no despacho a que se refere o n.º 2 do artigo 11.º
+f) O limite máximo do subsídio a fundo perdido é de (euro) 1500000 e o total das comparticipações é de (euro) 3000000.
 
 2 - O subsídio reembolsável assume a forma de empréstimo à taxa 0, amortizável no prazo máximo de seis anos, sendo de três anos o período de carência e de três anos o período de reembolso, para os projectos de investimento de montante superior a (euro) 50000. Para os projectos de investimento de montante igual ou inferior a (euro) 50000, o prazo é de quatro anos, sendo de dois anos o período de carência e de dois anos o período de reembolso.
 
 3 - A comparticipação financeira do Estado Português e do IFOP, por efeito de acumulação das diferentes majorações atribuídas a cada projecto, não pode ser superior a 60%.
+
+4 - Quando se trate de projectos de potencial interesse nacional (PIN), não se aplica o disposto no n.º 1, sendo fixados no despacho a que se refere o n.º 2 do artigo 11.º a natureza e o montante dos apoios a conceder.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 89/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/89-2007-522644), em vigor a partir de 2007-01-24
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1413/2006 - Diário da República n.º 241/2006, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/1413-2006-552352), em vigor a partir de 2006-12-23
 

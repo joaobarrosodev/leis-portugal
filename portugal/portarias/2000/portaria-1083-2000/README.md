@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-02-16 | Portaria n.º 156/2003 |
 | 2006-04-29 | Portaria n.º 394/2006 |
 | 2006-12-23 | Portaria n.º 1413/2006 |
+| 2007-01-24 | Portaria n.º 89/2007 |

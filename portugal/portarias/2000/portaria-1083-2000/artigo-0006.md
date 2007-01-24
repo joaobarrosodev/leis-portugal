@@ -4,7 +4,7 @@
 
 AF = 0,3 AE + 0,3 AT + 0,4 AS
 
-2 - O cálculo de AF é definido no anexo II e resulta da ponderação das seguintes valências:
+2 - Cálculo da apreciação técnica (AT):
 
 AE - apreciação económica e financeira;
 
@@ -12,7 +12,7 @@ AT - apreciação técnica;
 
 AS - avaliação sectorial.
 
-3 - A apreciação económica e financeira não é exigível no caso de candidaturas cujo investimento elegível seja inferior a 50000 euros, caso em que AF será resultante da seguinte fórmula:
+3 - Cálculo da avaliação sectorial (AS) - o cálculo da avaliação sectorial é efectuado com base na seguinte tabela:
 
 AF = 0,4 AT + 0,6 AS
 
@@ -23,3 +23,5 @@ AF = 0,4 AT + 0,6 AS
 a) Projectos localizados na Região de Lisboa e Vale do Tejo;
 
 b) Projectos localizados nas restantes regiões do continente.
+
+> Alterado pelo/a Anexo II do/a [Portaria n.º 89/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/89-2007-522644), em vigor a partir de 2007-01-24
