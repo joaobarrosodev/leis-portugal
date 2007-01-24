@@ -2,11 +2,11 @@
 
 1 - Podem integrar a carteira dos FSCR os seguintes activos:
 
-a) Partes representativas do capital social de sociedades comerciais integradas no conceito de PME, nomeadamente em acções e quotas;
+a) Partes representativas do capital social de sociedades comerciais, nomeadamente em acções e quotas, em particular das integradas no conceito de PME;
 
-b) Obrigações emitidas por sociedades comerciais integradas no conceito de PME;
+b) Obrigações emitidas por sociedades comerciais, designadamente pelas integradas no conceito de PME;
 
-c) Obrigações emitidas por sociedades de capital de risco, sociedades de investimento e sociedades de desenvolvimento regional;
+c) Créditos concedidos a entidades especializadas de capital de risco, em que se incluem, nomeadamente, as sociedades de capital de risco, as sociedades de investimento, as sociedades de desenvolvimento regional e os fundos de capital de risco;
 
 d) Unidades de participação de fundos de investimento de capital de risco;
 
@@ -14,4 +14,18 @@ e) Títulos de dívida pública;
 
 f) Liquidez, a título acessório.
 
-2 - São abrangidos pelo conceito de liquidez mencionado na alínea f) do número anterior valores mobiliários cujo prazo de vencimento não exceda 12 meses, depósitos em instituições de créditos e certificados de depósitos.
+2 - Para efeito do previsto nas alíneas c) e d) do número anterior, são consideradas entidades especializadas de capital de risco, para além das referidas na mesma alínea c), as reconhecidas pelo conselho geral dos FSCR, desde que demonstrem preencher cumulativamente os seguintes requisitos:
+
+a) Exerçam como actividade principal a do capital de risco, certificada pela associação nacional representativa do sector;
+
+b) Possuam meios humanos com comprovada experiência no sector e detenham meios materiais adequados ao fim que prosseguem;
+
+c) Possuam um valor mínimo de capitais próprios consolidados idêntico ao que é legalmente exigido para o capital social mínimo das sociedades de capital de risco;
+
+d) Possuam contabilidade organizada nos termos da lei e as demonstrações financeiras que lhes sejam exigidas se apresentem certificadas e auditadas por revisor oficial de contas ou por este e por auditor externo.
+
+3 - São abrangidos pelo conceito de liquidez mencionado na alínea f) do número anterior valores mobiliários cujo prazo de vencimento não exceda 12 meses, depósitos em instituições de créditos e certificados de depósitos.
+
+4 - Podem ainda integrar a carteira dos FSCR, na partilha dos riscos inerentes a operações de capital de risco, garantias por estes prestadas, sob qualquer forma ou modalidade, e contratos de opções.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2007 - Diário da República n.º 14/2007, Série I de 2007-01-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2007-522640), em vigor a partir de 2007-01-24

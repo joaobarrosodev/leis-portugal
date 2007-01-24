@@ -41,3 +41,5 @@
 ### Capítulo IV — Disposições finais
 
 [Artigo 16.º — Extinção](artigo-0016.md)
+
+[Assinatura](assinatura.md)
