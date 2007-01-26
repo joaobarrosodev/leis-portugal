@@ -1,5 +1,11 @@
 ###### Artigo 122.º
 
-Os Estados-Membros tomarão todas as medidas necessárias para que as autoridades competentes em causa transmitam entre si as informações apropriadas para garantir o respeito pelas exigências fixadas para a autorização de fabrico ou para a autorização de introdução no mercado.
+1. Os Estados-Membros tomam todas as medidas adequadas para que as autoridades competentes em causa transmitam entre si as informações apropriadas para garantir o respeito pelas exigências fixadas para as autorizações referidas nos artigos 40.º e 77.º, para os certificados referidos no n.º 5 do artigo 111.º ou para a autorização de introdução no mercado.
 
-Mediante pedido fundamentado, os Estados-Membros comunicarão imediatamente os relatórios referidos no n.o 3 do artigo 111.o às autoridades competentes de outro Estado-Membro. Se, após análise dos relatórios, o Estado-Membro que os tiver recebido considerar que não pode aceitar as conclusões da autoridade competente do Estado-Membro em que o relatório foi elaborado, deve informar a autoridade competente em questão das suas razões e pode exigir informações suplementares. Os Estados-Membros em causa envidarão esforços para chegarem a acordo. Se necessário, em caso de divergências graves, a Comissão será informada por um dos Estados-Membros em causa.
+2. Mediante pedido fundamentado, os Estados-Membros comunicam imediatamente os relatórios referidos no n.º 3 do artigo 111.º às autoridades competentes de outro Estado-Membro.
+
+3. As conclusões obtidas nos termos do n.º 1 do artigo 111.º são válidas em toda a Comunidade.
+
+Contudo, em circunstâncias excepcionais, se um Estado-Membro não puder, por razões ligadas à saúde pública, aceitar as conclusões de uma inspecção ao abrigo do n.º 1 do artigo 111.º, informará de imediato a Comissão e a Agência. A Agência deve informar os Estados-Membros envolvidos.
+
+Quanto tomar conhecimento dessas divergências de opinião, a Comissão pode, após consulta aos Estados-Membros envolvidos, solicitar ao inspector que tiver procedido à primeira inspecção que efectue uma nova inspecção; o inspector pode ser acompanhado por dois outros inspectores de Estados-Membros que não sejam parte no diferendo.

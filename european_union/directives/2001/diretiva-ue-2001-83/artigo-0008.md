@@ -1,6 +1,6 @@
 ###### Artigo 8.º
 
-1. Tendo em vista a concessão da autorização de introdução de um medicamento no mercado que não seja objecto de processo previsto pelo Regulamento (CEE) n.o 2309/93, deve ser apresentado um pedido à autoridade competente do Estado-Membro em causa.
+1. Tendo em vista a concessão da autorização de introdução de um medicamento no mercado que não seja objecto de processo previsto pelo Regulamento (CEE) n.º 2309/93, deve ser apresentado um pedido à autoridade competente do Estado-Membro em causa.
 
 2. A autorização de introdução no mercado só pode ser concedida a requerente estabelecido na Comunidade.
 
@@ -8,9 +8,11 @@
 
 a) Nome ou firma e domicílio ou sede social do requerente e, eventualmente, do fabricante;
 
-b) Denominação do medicamento;
+b) Nome do medicamento;
 
-c) Composição qualitativa e quantitativa de todos os componentes do medicamento, em termos usuais, com exclusão das fórmulas químicas brutas, e com a denominação comum internacional recomendada pela Organização Mundial de Saúde, no caso de existir tal denominação;
+c) Composição qualitativa e quantitativa de todos os componentes do medicamento, compreendendo a menção da sua denominação comum internacional (DCI) recomendada pela OMS, caso exista uma DCI para o medicamento, ou a menção da denominação química relevante;
+
+c-A) Avaliação dos riscos que o medicamento poderia apresentar para o ambiente. Esse impacto deve ser estudado e, caso a caso, devem ser previstas disposições particulares que visem limitá-lo.
 
 d) Descrição do modo de fabrico;
 
@@ -18,22 +20,30 @@ e) Indicações terapêuticas, contra-indicações e reacções adversas;
 
 f) Posologia, forma farmacêutica, modo e via de administração e prazo de validade;
 
-g) Se aplicável, fundamentos na base de quaisquer medidas preventivas e de segurança a adoptar no armazenamento do medicamento, na sua administração a doentes e na eliminação de resíduos, bem como indicação de quaisquer riscos potenciais do medicamento para o ambiente;
+g) Fundamentos na base de quaisquer medidas preventivas e de segurança a adoptar no armazenamento do medicamento, na sua administração a doentes e na eliminação de resíduos, bem como indicações dos riscos potenciais do medicamento para o ambiente;
 
-h) Métodos de controlo utilizados pelo fabricante (análise qualitativa e quantitativa dos componentes e do produto acabado, ensaios particulares, por exemplo, ensaios de esterilidade, ensaios para pesquisa de substâncias pirotécnicas, pesquisa de metais pesados, ensaios de estabilidade, ensaios biológicos e de toxicidade; controlos sobre os produtos intermédios do fabrico);
+h) Descrição do métodos de controlo utilizados pelo fabricante;
 
-i) Resultado dos ensaios:
+i) Resultados dos ensaios:
 
-- físico-químicos, biológicos ou microbiológicos,
+— farmacêuticos (físico-químicos, biológicos ou microbiológicos),
 
-- toxicológicos e farmacológicos,
+— pré-clínicos (toxicológicos e farmacológicos),
 
-- clínicos;
+— clínicos;
 
-j) Um resumo das características do produto, de acordo com o artigo 11.o, uma ou várias amostras ou reproduções da embalagem externa e do acondicionamento primário do medicamento, assim como a bula;
+i-A) Descrição circunstanciada do sistema de farmacovigilância e, se for caso disso, do sistema de gestão de riscos que o requerente vai aplicar;
+
+i-B) Comprovativo de que os ensaios clínicos realizados fora da União Europeia respeitam os requisitos éticos da Directiva 2001/20/CE;
+
+j) Um resumo das características do medicamento, em conformidade com o artigo 11.º, uma reprodução da embalagem exterior com as menções estabelecidas no artigo 54.º e do acondicionamento primário do medicamento com as menções estabelecidas no artigo 55.º, bem como o folheto informativo em conformidade com o artigo 59.º;
 
 k) Um documento que demonstre que o fabricante está autorizado a produzir medicamentos no seu país;
 
-l) Cópias de toda e qualquer autorização de introdução no mercado do medicamento em questão emitida por outro Estado-Membro ou país terceiro, bem como uma lista dos Estados-Membros em que se estiver a proceder à análise de pedidos de autorização apresentados nos termos da presente directiva; cópias do resumo das características do produto proposto pelo requerente em conformidade com o artigo 11.o, ou aprovado pela autoridade competente do Estado-Membro em conformidade com o artigo 21.o; cópias do folheto informativo proposto nos termos do artigo 59.o ou aprovado pela autoridade competente do Estado-Membro nos termos do artigo 61.o; informações pormenorizadas sobre toda e qualquer decisão de recusa de autorização, quer na Comunidade quer num país terceiro, e respectiva fundamentação.
+l) Cópias de toda e qualquer autorização de introdução no mercado do medicamento em questão emitida por outro Estado-Membro ou país terceiro, bem como uma lista dos Estados-Membros em que se estiver a proceder à análise de pedidos de autorização apresentados nos termos da presente directiva; cópias do resumo das características do produto proposto pelo requerente em conformidade com o artigo 11.º, ou aprovado pela autoridade competente do Estado-Membro em conformidade com o artigo 21.º; cópias do folheto informativo proposto nos termos do artigo 59.º ou aprovado pela autoridade competente do Estado-Membro nos termos do artigo 61.º; informações pormenorizadas sobre toda e qualquer decisão de recusa de autorização, quer na Comunidade quer num país terceiro, e respectiva fundamentação.
 
-Estas informações devem ser actualizadas com regularidade.
+m) Uma cópia de qualquer designação do medicamento como medicamento órfão ao abrigo do Regulamento (CE) n.º 141/2000 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1999, relativo aos medicamentos órfãos ([^25^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#E0025)), acompanhada de uma cópia do respectivo parecer da Agência;
+
+n) Prova de que o requerente dispõe dos serviços de uma pessoa qualificada responsável pela farmacovigilância e dos meios necessários para notificar qualquer suspeita de reacção adversa que ocorra, quer na Comunidade, quer num país terceiro.
+
+Os documentos e as informações relativos aos resultados dos ensaios farmacêuticos, pré-clínicos e clínicos referidos na alínea i) do primeiro parágrafo devem ser acompanhados de resumos pormenorizados elaborados em conformidade com o disposto no artigo 12.º

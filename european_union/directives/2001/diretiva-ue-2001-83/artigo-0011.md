@@ -1,51 +1,65 @@
 ###### Artigo 11.º
 
-O resumo das características do produto incluirá as seguintes informações:
+O resumo das características do medicamento deve incluir, pela ordem que se segue, as seguintes informações:
 
-1. Denominação do medicamento.
+1. Nome do medicamento, seguido da dosagem e da forma farmacêutica.
 
-2. Composição qualitativa e quantitativa em substâncias activas, em componentes do excipiente cujo conhecimento é necessário para uma boa administração do medicamento; são utilizadas as denominações comuns ou as denominações químicas.
+2. Composição qualitativa e quantitativa em substâncias activas e em componentes do excipiente cujo conhecimento é essencial para uma correcta administração do medicamento. Serão utilizadas as habituais denominações comuns ou denominações químicas.
 
 3. Forma farmacêutica.
 
-4. Propriedades farmacológicas e, na medida em que estas informações sejam úteis para a utilização terapêutica, elementos de farmacocinética.
+4. Informações clínicas:
 
-5. Informações clínicas:
+4.1. Indicações terapêuticas;
 
-5.1. Indicações terapêuticas;
+4.2. Posologia e modo de administração para os adultos e, quando necessário, para as crianças;
 
-5.2. Contra-indicações;
+4.3. Contra-indicações;
 
-5.3. Reacções adversas (frequência e gravidade);
+4.4. Advertências e precauções especiais de utilização e, no caso de medicamentos imunológicos, quaisquer precauções especiais que devam ser tomadas pelas pessoas que manuseiam esses medicamentos e os administram aos doentes, bem como quaisquer precauções que devam eventualmente ser tomadas pelo doente;
 
-5.4. Precauções especiais de utilização (nomeadamente informações relativas a quaisquer precauções especiais que devam ser tomadas pelas pessoas que manuseiam o medicamento imunológico e o administram aos pacientes, bem como quaisquer precauções que devem eventualmente ser tomadas pelo paciente);
+4.5. Interacções medicamentosas e outras formas de interacção;
 
-5.5. Utilização em caso de gravidez e de lactação;
+4.6. Utilização durante a gravidez e a lactação;
 
-5.6. Interacções medicamentosas e outras;
+4.7. Efeitos sobre a capacidade de condução e de utilização de máquinas;
 
-5.7. Posologia e modo de administração para os adultos e, na medida em que tal for necessário, para as crianças;
+4.8. Efeitos indesejáveis;
 
-5.8. Dosagem excessiva (sintomas, medidas de urgência, antídotos);
+4.9. Sobredosagem (sintomas, medidas de emergência, antídotos).
 
-5.9. Precauções especiais;
+5. Propriedades farmacológicas:
 
-5.10. Efeitos sobre a capacidade de condução e a utilização de máquinas.
+5.1. Propriedades farmacodinâmicas;
+
+5.2. Propriedades farmacocinéticas;
+
+5.3. Dados de segurança pré-clínica.
 
 6. Informações farmacêuticas:
 
-6.1. Incompatibilidades (maiores);
+6.1. Lista de excipientes;
 
-6.2. Duração da estabilidade, se necessário após reconstituição do medicamento ou quando o acondicionamento primário é aberto pela primeira vez;
+6.2. Incompatibilidades graves;
 
-6.3. Precauções particulares de conservação;
+6.3. Prazo de validade, se necessário após reconstituição do medicamento ou quando o acondicionamento primário é aberto pela primeira vez;
 
-6.4. Natureza e conteúdo do acondicionamento primário;
+6.4. Precauções especiais de conservação;
 
-6.5. Precauções especiais para a eliminação dos medicamentos não utilizados ou dos resíduos derivados desses medicamentos, caso existam.
+6.5. Natureza e composição do recipiente;
 
-7. Nome ou firma e domicílio ou sede social do titular da autorização de introdução no mercado.
+6.6. Precauções especiais para a eliminação de medicamentos utilizados ou de resíduos derivados desses medicamentos, caso existam.
 
-8. Para os medicamentos radiofarmacêuticos, pormenores completos sobre a dosimetria interna das radiações.
+7. Titular da autorização de introdução no mercado.
 
-9. Para os medicamentos radiofarmacêuticos, instruções complementares pormenorizadas para a preparação extemporânea e o controlo de qualidade desta preparação e, se for caso disso, o período máximo de armazenamento durante o qual qualquer preparação intermédia, tal como uma substância eluída ou sublimada ou o medicamento radiofarmacêutico pronto para ser utilizado, corresponde às especificações previstas.
+8. Número ou números da autorização de introdução no mercado.
+
+9. Data da primeira autorização ou renovação da autorização.
+
+10. Data da revisão do texto.
+
+11. Para os medicamentos radiofarmacêuticos, pormenores completos sobre a dosimetria interna das radiações.
+
+12. Para os medicamentos radiofarmacêuticos, instruções complementares pormenorizadas para a reconstituição e o controlo de qualidade desta preparação e, se for caso disso, o período máximo de armazenamento durante o qual qualquer preparação intermédia, tal como uma substância eluída ou sublimada ou o medicamento radiofarmacêutico pronto para ser utilizado, corresponde às especificações previstas.
+
+Para obter uma autorização ao abrigo do artigo 10.º, não é necessário incluir as partes do resumo das características do medicamento de referência que se referem às indicações ou à dosagem que estavam abrangidas pelo direito da patente na altura da comercialização do medicamento genérico.

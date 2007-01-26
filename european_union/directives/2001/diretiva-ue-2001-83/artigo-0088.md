@@ -1,33 +1,17 @@
 ###### Artigo 88.º
 
-1. Os Estados-Membros devem proibir a publicidade junto do público em geral dos medicamentos que:
+1. Os Estados-Membros proíbem a publicidade junto do público em geral dos medicamentos que:
 
-- só possam ser fornecidos mediante receita médica, nos termos do título VI,
+a) Só possam ser obtidos mediante receita médica, nos termos do Título VI,
 
-- contenham psicotrópicos ou estupefacientes, nos termos das convenções internacionais como a Convenção das Nações Unidas de 1961 e 1971,
-
-- não possam ser objecto de publicidade junto do público em geral, nos termos do n.o 2, segundo parágrafo.
+b) Contenham substâncias definidas como psicotrópicas ou estupefacientes por convenções internacionais, como as Convenções das Nações Unidas de 1961 e de 1971.
 
 2. Podem ser objecto de publicidade junto do público em geral os medicamentos que, dada a sua composição e finalidade, sejam previstos e concebidos para serem utilizados sem intervenção médica para efeitos de diagnóstico, prescrição ou vigilância do tratamento, e se necessário com o conselho do farmacêutico.
 
-Os Estados-Membros proibirão, na publicidade junto do público, a menção de indicações terapêuticas, tais como:
+3. Os Estados-Membros podem proibir no seu território a publicidade junto do público em geral dos medicamentos que possam ser comparticipados.
 
-- tuberculose,
+4. A proibição referida no n.º 1 não se aplica às campanhas de vacinação efectuadas pela indústria e aprovadas pelas autoridades competentes dos Estados-Membros.
 
-- doenças venéreas,
+5. A proibição referida no n.º 1 aplica-se sem prejuízo do disposto no artigo 14.º da Directiva 89/552/CEE.
 
-- outras doenças infecciosas graves,
-
-- cancro e outras doenças tumorais,
-
-- insónia crónica,
-
-- diabetes e outras doenças do metabolismo.
-
-3. Os Estados-Membros podem proibir no seu território a publicidade junto do público em geral dos medicamentos reembolsáveis.
-
-4. A proibição referida no n.o 1 não se aplica às campanhas de vacinação efectuadas pela indústria aprovadas pelas autoridades competentes dos Estados-Membros.
-
-5. A proibição a que se refere o n.o 1 aplica-se sem prejuízo do disposto no artigo 14.o da Directiva 89/552/CEE.
-
-6. Os Estados-Membros devem proibir a distribuição directa de medicamentos ao público, para efeitos de promoção pela indústria; podem, contudo, em casos excepcionais, autorizar essa distribuição para outros fins.
+6. Os Estados-Membros proíbem a distribuição directa de medicamentos ao público pela indústria, para efeitos de promoção.

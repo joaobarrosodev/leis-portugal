@@ -1,0 +1,9 @@
+### 4.2.1. Farmacologia
+
+O estudo de farmacologia deve seguir duas abordagens distintas.
+
+— Em primeiro lugar, devem investigar-se e descrever-se adequadamente as acções relacionadas com a utilização terapêutica prevista. Quando possível, serão utilizados ensaios reconhecidos e validados, quer in vivo, quer in vitro. Devem descrever-se pormenorizadamente as técnicas experimentais novas por forma a que possam ser reproduzidas. Os resultados devem ser expressos em termos quantitativos, através do recurso a, por exemplo, curvas dose-efeito, tempo-efeito, etc. Sempre que possível serão feitas comparações com os dados relativos a substâncias com uma acção terapêutica semelhante.
+
+— Em segundo lugar, o requerente deve investigar os potenciais efeitos farmacodinâmicos indesejáveis da substância sobre as funções fisiológicas. Estas investigações devem ser realizadas na gama de exposição terapêutica prevista e além dela. Devem descrever-se pormenorizadamente as técnicas experimentais, excepto caso se trate de processos normalizados, por forma a que possam ser reproduzidas, devendo o investigador comprovar a sua validade. Deve ser investigada qualquer suspeita de alteração das reacções resultantes da administração repetida da substância.
+
+No que respeita à interacção farmacodinâmica do medicamento, os ensaios de associações de substâncias activas podem efectuar-se com base, quer em premissas farmacológicas, quer em indicações de efeitos terapêuticos. No primeiro caso, o estudo farmacodinâmico deve revelar as interacções susceptíveis de contribuir para o valor terapêutico da associação. No segundo caso, em que se pretende uma justificação científica para a associação através de experimentação terapêutica, a investigação deve determinar se é ou não possível comprovar no animal os efeitos previstos da associação, devendo ser no mínimo investigada a importância dos efeitos colaterais.

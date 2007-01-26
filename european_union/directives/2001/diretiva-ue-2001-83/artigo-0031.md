@@ -1,7 +1,11 @@
 ###### Artigo 31.º
 
-Em casos específicos em que esteja envolvido o interesse comunitário, os Estados-Membros, a Comissão, o requerente ou o titular da autorização podem submeter a questão ao Comité, com vista à aplicação do processo previsto no artigo 32.o, antes de ser tomada qualquer decisão sobre o pedido, a suspensão ou a revogação da autorização de introdução no mercado ou sobre qualquer outra alteração, eventualmente necessária, dos termos da referida autorização, nomeadamente para atender às informações obtidas em conformidade com o título IX.
+1. Em casos específicos em que esteja envolvido o interesse comunitário, os Estados-Membros, a Comissão, ou o requerente ou o titular da autorização de introdução no mercado submetem a questão ao Comité, com vista à aplicação do procedimento previsto nos artigos 32.º, 33.º e 34.º, antes de ser tomada qualquer decisão sobre o pedido, a suspensão ou a revogação da autorização de introdução no mercado, ou sobre qualquer outra alteração, eventualmente necessária, dos termos da referida autorização, nomeadamente para atender à informação obtida em conformidade com o Título IX.
 
-O Estado-Membro em causa ou a Comissão devem definir claramente a questão submetida à consideração do Comité e informar o titular da autorização de introdução no mercado.
+O Estado-Membro em causa ou a Comissão deve definir claramente a questão submetida à consideração do Comité e informar o requerente ou o titular da autorização de introdução no mercado.
 
-Os Estados-Membros e o titular da autorização de introdução no mercado enviarão ao Comité todas as informações disponíveis sobre o assunto em questão.
+Os Estados-Membros e o requerente ou o titular da autorização de introdução no mercado devem enviar ao Comité toda a informação disponível relativa ao assunto em questão.
+
+2. Se a questão submetida ao Comité disser respeito a uma série de medicamentos ou a um grupo fármaco-terapêutico, a Agência poderá limitar o procedimento a certas partes específicas da autorização.
+
+Neste caso, o artigo 35.º só será aplicável aos medicamentos em questão se estes forem abrangidos pelos procedimentos de autorização de introdução no mercado referidos no presente Capítulo.

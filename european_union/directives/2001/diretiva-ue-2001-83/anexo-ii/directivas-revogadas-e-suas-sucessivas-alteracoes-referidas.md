@@ -1,6 +1,4 @@
-## ANEXO II — PARTE A
-
-Directivas revogadas e suas sucessivas alterações (referidas no artigo 128.o)
+### Directivas revogadas e suas sucessivas alterações (referidas no artigo 128.º)
 
 Directiva 65/65/CEE do Conselho (JO 22 de 9. 2. 1965, p. 369/65)
 

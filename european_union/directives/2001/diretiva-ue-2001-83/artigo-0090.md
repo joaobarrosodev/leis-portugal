@@ -8,7 +8,7 @@ b) Sugira uma garantia da acção do medicamento, sem reacções adversas, com r
 
 c) Sugira que o estado normal de saúde da pessoa pode ser melhorado através da utilização do medicamento;
 
-d) Sugira que o estado normal de saúde da pessoa pode ser prejudicado caso o medicamento não seja utilizado; esta proibição não se aplica às campanhas de vacinação referidas no n.o 4 do artigo 88.o;
+d) Sugira que o estado normal de saúde da pessoa pode ser prejudicado caso o medicamento não seja utilizado; esta proibição não se aplica às campanhas de vacinação referidas no n.º 4 do artigo 88.º;
 
 e) Se destine exclusiva ou principalmente a crianças;
 
@@ -22,6 +22,4 @@ i) Possa induzir, por uma descrição ou representação detalhada da anamnese, 
 
 j) Se refira de forma abusiva, assustadora ou enganosa a atestações de cura;
 
-k) Utilize de forma abusiva, assustadora ou enganosa representações visuais das alterações do corpo humano causadas por doenças ou lesões, ou da acção de um medicamento no corpo humano ou em partes do corpo humano;
-
-l) Refira que o medicamento recebeu uma autorização de introdução no mercado.
+k) Utilize de forma abusiva, assustadora ou enganosa representações visuais das alterações do corpo humano causadas por doenças ou lesões, ou da acção de um medicamento no corpo humano ou em partes do corpo humano.

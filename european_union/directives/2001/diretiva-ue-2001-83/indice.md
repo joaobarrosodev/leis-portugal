@@ -2,11 +2,15 @@
 
 [preambulo](preambulo.md)
 
-## TÍTULO I — DEFINIÇÕES
+## TÍTULO I
+
+### DEFINIÇÕES
 
 [Artigo 1.º](artigo-0001.md)
 
-## TÍTULO II — ÂMBITO DE APLICAÇÃO
+## TÍTULO II
+
+### ÂMBITO DE APLICAÇÃO
 
 [Artigo 2.º](artigo-0002.md)
 
@@ -16,9 +20,13 @@
 
 [Artigo 5.º](artigo-0005.md)
 
-## TÍTULO III — INTRODUÇÃO NO MERCADO
+## TÍTULO III
 
-### CAPÍTULO 1 — Autorização de introdução no mercado
+### INTRODUÇÃO NO MERCADO
+
+## CAPÍTULO 1
+
+### Autorização de introdução no mercado
 
 [Artigo 6.º](artigo-0006.md)
 
@@ -30,11 +38,19 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[Artigo 10.º-A](artigo-0010-a.md)
+
+[Artigo 10.º-B](artigo-0010-b.md)
+
+[Artigo 10.º-C](artigo-0010-c.md)
+
 [Artigo 11.º](artigo-0011.md)
 
 [Artigo 12.º](artigo-0012.md)
 
-### CAPÍTULO 2 — Disposições específicas aplicáveis aos medicamentos homeopáticos
+## CAPÍTULO 2
+
+### Disposições específicas aplicáveis aos medicamentos homeopáticos
 
 [Artigo 13.º](artigo-0013.md)
 
@@ -44,7 +60,31 @@
 
 [Artigo 16.º](artigo-0016.md)
 
-### CAPÍTULO 3 — Processo relativo à autorização de introdução no mercado
+## CAPÍTULO 2A
+
+### Disposições específicas aplicáveis aos medicamentos tradicionais à base de plantas
+
+[Artigo 16.ºA](artigo-0016-a.md)
+
+[Artigo 16.ºB](artigo-0016-b.md)
+
+[Artigo 16.ºC](artigo-0016-c.md)
+
+[Artigo 16.ºD](artigo-0016-d.md)
+
+[Artigo 16.ºE](artigo-0016-e.md)
+
+[Artigo 16.ºF](artigo-0016-f.md)
+
+[Artigo 16.ºG](artigo-0016-g.md)
+
+[Artigo 16.ºH](artigo-0016-h.md)
+
+[Artigo 16.ºI](artigo-0016-i.md)
+
+## CAPÍTULO 3
+
+### Processo relativo à autorização de introdução no mercado
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -60,13 +100,17 @@
 
 [Artigo 23.º](artigo-0023.md)
 
+[Artigo 23.º-A](artigo-0023-a.md)
+
 [Artigo 24.º](artigo-0024.md)
 
 [Artigo 25.º](artigo-0025.md)
 
 [Artigo 26.º](artigo-0026.md)
 
-### CAPÍTULO 4 — Reconhecimento mútuo das autorizações
+## CAPÍTULO 4
+
+### Procedimento de reconhecimento mútuo e procedimento descentralizado
 
 [Artigo 27.º](artigo-0027.md)
 
@@ -92,9 +136,11 @@
 
 [Artigo 38.º](artigo-0038.md)
 
-[Artigo 39.º — As disposições dos artigos 27.o a 34.o não são aplicáveis aos medicamentos homeopáticos referidos no n.o 2 do artigo 16.o](artigo-0039.md)
+[Artigo 39.º](artigo-0039.md)
 
-## TÍTULO IV — FABRICO E IMPORTAÇÃO
+## TÍTULO IV
+
+### FABRICO E IMPORTAÇÃO
 
 [Artigo 40.º](artigo-0040.md)
 
@@ -110,6 +156,8 @@
 
 [Artigo 46.º](artigo-0046.md)
 
+[Artigo 46.º-A](artigo-0046-a.md)
+
 [Artigo 47.º](artigo-0047.md)
 
 [Artigo 48.º](artigo-0048.md)
@@ -124,13 +172,17 @@
 
 [Artigo 53.º](artigo-0053.md)
 
-## TÍTULO V — ROTULAGEM E BULA
+## TÍTULO V
+
+### ROTULAGEM E BULA
 
 [Artigo 54.º](artigo-0054.md)
 
 [Artigo 55.º](artigo-0055.md)
 
 [Artigo 56.º](artigo-0056.md)
+
+[Artigo 56.º-A](artigo-0056-a.md)
 
 [Artigo 57.º](artigo-0057.md)
 
@@ -158,21 +210,27 @@
 
 [Artigo 69.º](artigo-0069.md)
 
-## TÍTULO VI — CLASSIFICAÇÃO DOS MEDICAMENTOS
+## TÍTULO VI
+
+### CLASSIFICAÇÃO DOS MEDICAMENTOS
 
 [Artigo 70.º](artigo-0070.md)
 
 [Artigo 71.º](artigo-0071.md)
 
-[Artigo 72.º — Os medicamentos não sujeitos a receita médica são os que não correspondem aos critérios enunciados no artigo 71.o](artigo-0072.md)
+[Artigo 72.º](artigo-0072.md)
 
 [Artigo 73.º](artigo-0073.md)
 
 [Artigo 74.º](artigo-0074.md)
 
+[Artigo 74.º-A](artigo-0074-a.md)
+
 [Artigo 75.º](artigo-0075.md)
 
-## TÍTULO VII — DISTRIBUIÇÃO POR GROSSO DE MEDICAMENTOS
+## TÍTULO VII
+
+### DISTRIBUIÇÃO POR GROSSO DE MEDICAMENTOS
 
 [Artigo 76.º](artigo-0076.md)
 
@@ -192,15 +250,23 @@
 
 [Artigo 84.º](artigo-0084.md)
 
-[Artigo 85.º — As disposições do presente título são aplicáveis aos medicamentos homeopáticos, à excepção dos referidos no n.o 1 do artigo 14.o](artigo-0085.md)
+[Artigo 85.º](artigo-0085.md)
 
-## TÍTULO VIII — PUBLICIDADE
+## TÍTULO VIII
+
+### PUBLICIDADE
 
 [Artigo 86.º](artigo-0086.md)
 
 [Artigo 87.º](artigo-0087.md)
 
 [Artigo 88.º](artigo-0088.md)
+
+## TÍTULO VIII-A
+
+### INFORMAÇÃO E PUBLICIDADE
+
+[Artigo 88.º-A](artigo-0088-a.md)
 
 [Artigo 89.º](artigo-0089.md)
 
@@ -226,11 +292,15 @@
 
 [Artigo 100.º](artigo-0100.md)
 
-## TÍTULO IX — FARMACOVILIGÂNCIA
+## TÍTULO IX
+
+### FARMACOVILIGÂNCIA
 
 [Artigo 101.º](artigo-0101.md)
 
 [Artigo 102.º](artigo-0102.md)
+
+[Artigo 102.º-A](artigo-0102-a.md)
 
 [Artigo 103.º](artigo-0103.md)
 
@@ -244,13 +314,17 @@
 
 [Artigo 108.º](artigo-0108.md)
 
-## TÍTULO X — NORMAS ESPECIAIS RELATIVAS A MEDICAMENTOS DERIVADOS DO SANGUE E DO PLASMA HUMANOS
+## TÍTULO X
+
+### NORMAS ESPECIAIS RELATIVAS A MEDICAMENTOS DERIVADOS DO SANGUE E DO PLASMA HUMANOS
 
 [Artigo 109.º](artigo-0109.md)
 
 [Artigo 110.º](artigo-0110.md)
 
-## TÍTULO XI — FISCALIZAÇÃO E SANÇÕES
+## TÍTULO XI
+
+### FISCALIZAÇÃO E SANÇÕES
 
 [Artigo 111.º](artigo-0111.md)
 
@@ -268,15 +342,19 @@
 
 [Artigo 118.º](artigo-0118.md)
 
-[Artigo 119.º — São aplicáveis aos medicamentos homeopáticos as disposições previstas no presente título, sob reserva das disposições do n.o 3 do artigo 14.o](artigo-0119.md)
+[Artigo 119.º](artigo-0119.md)
 
-## TÍTULO XII — COMITÉ PERMANENTE
+## TÍTULO XII
 
-[Artigo 120.º — As alterações necessárias para adaptar o anexo I ao progresso científico e técnico serão adoptadas nos termos do no n.o 2 do artigo 121.o](artigo-0120.md)
+### COMITÉ PERMANENTE
+
+[Artigo 120.º](artigo-0120.md)
 
 [Artigo 121.º](artigo-0121.md)
 
-## TÍTULO XIII — DISPOSIÇÕES GERAIS
+## TÍTULO XIII
+
+### DISPOSIÇÕES GERAIS
 
 [Artigo 122.º](artigo-0122.md)
 
@@ -288,9 +366,19 @@
 
 [Artigo 126.º](artigo-0126.md)
 
+[Artigo 126.º-A](artigo-0126-a.md)
+
+[Artigo 126.º-B](artigo-0126-b.md)
+
 [Artigo 127.º](artigo-0127.md)
 
-## TÍTULO XIV — DISPOSIÇÕES FINAIS
+[Artigo 127.º-A](artigo-0127-a.md)
+
+[Artigo 127.º-B](artigo-0127-b.md)
+
+## TÍTULO XIV
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 128.º](artigo-0128.md)
 
@@ -298,22 +386,298 @@
 
 [Artigo 130.º](artigo-0130.md)
 
-[ANEXO I — NORMAS E PROTOCOLOS ANALÍTICOS, TÓXICO-FARMACOLÓGICOS E CLÍNICOS EM MATÉRIA DE ENSAIOS DE MEDICAMENTOS](anexo-i/anexo.md)
+## ANEXO I
 
-[PARTE 1 — RESUMO DO PROCESSO](anexo-i/parte-1.md)
+[NORMAS E PROTOCOLOS ANALÍTICOS, FARMACOTÓXICOLÓGICOS E CLÍNICOS EM MATÉRIA DE ENSAIOS DE MEDICAMENTOS](anexo-i/normas-e-protocolos-analiticos-farmacotoxicologicos-e-clinic.md)
 
-[PARTE 2 — TESTES QUÍMICOS, FARMACÊUTICOS E BIOLÓGICOS DE MEDICAMENTOS](anexo-i/parte-2.md)
+[Introdução e princípios gerais](anexo-i/introducao-e-principios-gerais.md)
 
-[PARTE 3 — TESTES TOXICOLÓGICOS E FARMACOLÓGICOS](anexo-i/parte-3.md)
+### PARTE I
 
-[PARTE 4 — DOCUMENTAÇÃO CLÍNICA](anexo-i/parte-4.md)
+### REQUISITOS NORMALIZADOS PARA OS DOSSIERS DE AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO
 
-[ANEXO II — PARTE A](anexo-ii/anexo.md)
+### 1. MÓDULO 1: INFORMAÇÕES ADMINISTRATIVAS
 
-## PARTE B — Lista dos prazos de transposição para o direito nacional (referidos no artigo 128.o)
+[1.1. Índice](anexo-i/1-1-indice.md)
 
->POSIÇÃO NUMA TABELA>
+[1.2. Formulário do pedido](anexo-i/1-2-formulario-do-pedido.md)
 
-## ANEXO III — QUADRO DE CORRESPONDÊNCIA
+### 1.3. Resumo das características do medicamento, rotulagem e folheto informativo
 
->POSIÇÃO NUMA TABELA>
+[1.3.1. Resumo das características do medicamento](anexo-i/1-3-1-resumo-das-caracteristicas-do-medicamento.md)
+
+[1.3.2. Rotulagem e folheto informativo](anexo-i/1-3-2-rotulagem-e-folheto-informativo.md)
+
+[1.3.3. Projectos de embalgem e amostras](anexo-i/1-3-3-projectos-de-embalgem-e-amostras.md)
+
+[1.3.4. Resumos das características do medicamento já aprovados nos Estados-Membros](anexo-i/1-3-4-resumos-das-caracteristicas-do-medicamento-ja-aprovado.md)
+
+[1.4. Informações sobre os peritos](anexo-i/1-4-informacoes-sobre-os-peritos.md)
+
+[1.5. Requisitos específicos para diferentes tipos de pedidos](anexo-i/1-5-requisitos-especificos-para-diferentes-tipos-de-pedidos.md)
+
+[1.6. Avaliação do risco ambiental](anexo-i/1-6-avaliacao-do-risco-ambiental.md)
+
+[2. MÓDULO 2: RESUMOS](anexo-i/2-modulo-2-resumos.md)
+
+[2.1. Índice geral](anexo-i/2-1-indice-geral.md)
+
+[2.2. Introdução](anexo-i/2-2-introducao.md)
+
+[2.3. Resumo geral da qualidade](anexo-i/2-3-resumo-geral-da-qualidade.md)
+
+[2.4. Síntese não clínica](anexo-i/2-4-sintese-nao-clinica.md)
+
+[2.5. Síntese clínica](anexo-i/2-5-sintese-clinica.md)
+
+[2.6. Resumo não clínico](anexo-i/2-6-resumo-nao-clinico.md)
+
+[2.7. Resumo clínico](anexo-i/2-7-resumo-clinico.md)
+
+### 3. MÓDULO 3: INFORMAÇÕES QUÍMICA, FARMACÊUTICA E BIOLÓGICA RELATIVAS AOS MEDICAMENTOS QUE CONTÊM SUBSTÂNCIAS ACTIVAS QUÍMICAS E/OU BIOLÓGICAS
+
+[3.1. Formato e apresentação](anexo-i/3-1-formato-e-apresentacao.md)
+
+[3.2. Conteúdo: princípios e requisitos básicos](anexo-i/3-2-conteudo-principios-e-requisitos-basicos.md)
+
+### 4. MÓDULO 4: RELATÓRIOS NÃO CLÍNICOS
+
+[4.1. Formato e apresentação](anexo-i/4-1-formato-e-apresentacao.md)
+
+[4.2. Conteúdo: princípios e requisitos básicos](anexo-i/4-2-conteudo-principios-e-requisitos-basicos.md)
+
+[4.2.1. Farmacologia](anexo-i/4-2-1-farmacologia.md)
+
+[4.2.2. Farmacocinética](anexo-i/4-2-2-farmacocinetica.md)
+
+[4.2.3. Toxicologia](anexo-i/4-2-3-toxicologia.md)
+
+### 5. MÓDULO 5: RELATÓRIOS DE ESTUDOS CLÍNICOS
+
+[5.1. Formato e apresentação](anexo-i/5-1-formato-e-apresentacao.md)
+
+[5.2. Conteúdo: princípios e requisitos básicos](anexo-i/5-2-conteudo-principios-e-requisitos-basicos.md)
+
+[5.2.1. Relatórios de estudos biológicos e farmacêuticos](anexo-i/5-2-1-relatorios-de-estudos-biologicos-e-farmaceuticos.md)
+
+[5.2.2. Relatórios de estudos relevantes para a farmacocinética utilizando substâncias biológicas de origem humana](anexo-i/5-2-2-relatorios-de-estudos-relevantes-para-a-farmacocinetic.md)
+
+[5.2.3. Relatórios de estudos farmacocinéticos no ser humano](anexo-i/5-2-3-relatorios-de-estudos-farmacocineticos-no-ser-humano.md)
+
+[5.2.4. Relatórios de estudos farmacodinâmicos no ser humano](anexo-i/5-2-4-relatorios-de-estudos-farmacodinamicos-no-ser-humano.md)
+
+### 5.2.5. Relatórios de estudos de eficácia e segurança
+
+[5.2.5.1. Relatórios de estudos clínicos controlados relevantes para a indicação requerida](anexo-i/5-2-5-1-relatorios-de-estudos-clinicos-controlados-relevante.md)
+
+[5.2.5.2. Relatórios de estudos clínicos não controlados, relatórios de análises de dados provenientes de mais de um estudo e outros relatórios de estudos clínicos](anexo-i/5-2-5-2-relatorios-de-estudos-clinicos-nao-controlados-relat.md)
+
+[5.2.6. Relatórios de experiência pós-comercialização](anexo-i/5-2-6-relatorios-de-experiencia-pos-comercializacao.md)
+
+[5.2.7. Formulários de notificação de casos e registos individuais dos doentes](anexo-i/5-2-7-formularios-de-notificacao-de-casos-e-registos-individ.md)
+
+### PARTE II
+
+[DOSSIERS E REQUISITOS ESPECÍFICOS DE AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO](anexo-i/dossiers-e-requisitos-especificos-de-autorizacao-de-introduc.md)
+
+[1. USO TERAPÊUTICO BEM ESTABELECIDO](anexo-i/1-uso-terapeutico-bem-estabelecido.md)
+
+[2. MEDICAMENTOS ESSENCIALMENTE SIMILARES](anexo-i/2-medicamentos-essencialmente-similares.md)
+
+[3. DADOS SUPLEMENTARES NECESSÁRIOS EM SITUAÇÕES ESPECÍFICAS](anexo-i/3-dados-suplementares-necessarios-em-situacoes-especificas.md)
+
+[4. MEDICAMENTOS BIOLÓGICOS SIMILARES](anexo-i/4-medicamentos-biologicos-similares.md)
+
+[5. ASSOCIAÇÃOFIXA DE MEDICAMENTOS](anexo-i/5-associacaofixa-de-medicamentos.md)
+
+[6. DOCUMENTAÇÃO PARA PEDIDOS EM CIRCUNSTÂNCIAS EXCEPCIONAIS](anexo-i/6-documentacao-para-pedidos-em-circunstancias-excepcionais.md)
+
+[7. PEDIDOS MISTOS DE AUTORIZAÇÃO DE INTRODUÇÃO NO MERCADO](anexo-i/7-pedidos-mistos-de-autorizacao-de-introducao-no-mercado.md)
+
+### PARTE III
+
+[MEDICAMENTOS ESPECIAIS](anexo-i/medicamentos-especiais.md)
+
+### 1. MEDICAMENTOS BIOLÓGICOS
+
+[1.1. Medicamentos derivados do plasma](anexo-i/1-1-medicamentos-derivados-do-plasma.md)
+
+[a) Princípios](anexo-i/a-principios.md)
+
+[b) Conteúdo](anexo-i/b-conteudo.md)
+
+[c) Avaliação e certificação](anexo-i/c-avaliacao-e-certificacao.md)
+
+[1.2. Vacinas](anexo-i/1-2-vacinas.md)
+
+[a) Princípios](anexo-i/a-principios-2.md)
+
+[b) Conteúdo](anexo-i/b-conteudo-2.md)
+
+[c) Avaliação e certificação](anexo-i/c-avaliacao-e-certificacao-2.md)
+
+### 2. MEDICAMENTOS E PRECURSORES RADIOFARMACÊUTICOS
+
+[2.1. Medicamentos radiofarmacêuticos](anexo-i/2-1-medicamentos-radiofarmaceuticos.md)
+
+[2.2. Precursores radiofarmacêuticos para efeitos de marcação](anexo-i/2-2-precursores-radiofarmaceuticos-para-efeitos-de-marcacao.md)
+
+[3. MEDICAMENTOS HOMEOPÁTICOS](anexo-i/3-medicamentos-homeopaticos.md)
+
+[4. MEDICAMENTOS À BASE DE PLANTAS](anexo-i/4-medicamentos-a-base-de-plantas.md)
+
+[(1) Substâncias e preparações à base de plantas](anexo-i/1-substancias-e-preparacoes-a-base-de-plantas.md)
+
+[(2) Medicamentos à base de plantas](anexo-i/2-medicamentos-a-base-de-plantas.md)
+
+[5. MEDICAMENTOS ÓRFÃOS](anexo-i/5-medicamentos-orfaos.md)
+
+### PARTE IV
+
+[MEDICAMENTOS DE TERAPIA AVANÇADA](anexo-i/medicamentos-de-terapia-avancada.md)
+
+[1. MEDICAMENTOS DE TERAPIA GENÉTICA (DE ORIGEM HUMANA E XENOGÉNICA)](anexo-i/1-medicamentos-de-terapia-genetica-de-origem-humana-e-xenoge.md)
+
+### 1.1. Diversidade dos medicamentos de terapia genética
+
+[a) Medicamentos de terapia genética baseados em células alogénicas ou xenogénicas](anexo-i/a-medicamentos-de-terapia-genetica-baseados-em-celulas-aloge.md)
+
+[b) Medicamentos de terapia genética utilizando células autólogas humanas](anexo-i/b-medicamentos-de-terapia-genetica-utilizando-celulas-autolo.md)
+
+[c) Administração de vectores previamente preparados com material genético inserido (profilático, de diagnóstico ou terapêutico)](anexo-i/c-administracao-de-vectores-previamente-preparados-com-mater.md)
+
+[1.2. Requisitos específicos no que respeita ao módulo 3](anexo-i/1-2-requisitos-especificos-no-que-respeita-ao-modulo-3.md)
+
+[2. MEDICAMENTOS DE TERAPIA COM CÉLULAS SOMÁTICAS (DE ORIGEM HUMANA E XENOGÉNICA)](anexo-i/2-medicamentos-de-terapia-com-celulas-somaticas-de-origem-hu.md)
+
+[1. Células somáticas humanas](anexo-i/1-celulas-somaticas-humanas.md)
+
+[(1) Órgãos, tecidos, fluidos corporais e células de origem humana](anexo-i/1-orgaos-tecidos-fluidos-corporais-e-celulas-de-origem-human.md)
+
+[(2) Sistemas de bancos de células](anexo-i/2-sistemas-de-bancos-de-celulas.md)
+
+[(3) Substâncias auxiliares ou dispositivos médicos auxiliares](anexo-i/3-substancias-auxiliares-ou-dispositivos-medicos-auxiliares.md)
+
+[2. Células somáticas animais (xenogénicas)](anexo-i/2-celulas-somaticas-animais-xenogenicas.md)
+
+[a) Informações sobre o processo de fabrico da(s) substância(s) activa(s) e do produto acabado](anexo-i/a-informacoes-sobre-o-processo-de-fabrico-da-s-substancia-s.md)
+
+[b) Caracterização da(s) substância(s) activa(s)](anexo-i/b-caracterizacao-da-s-substancia-s-activa-s.md)
+
+[c) Desenvolvimento farmacêutico do produto acabado](anexo-i/c-desenvolvimento-farmaceutico-do-produto-acabado.md)
+
+[d) Rastreabilidade](anexo-i/d-rastreabilidade.md)
+
+### 3. REQUISITOS ESPECÍFICOS PARA OS MEDICAMENTOS DE TERAPIA GENÉTICA E TERAPIA COM CÉLULAS SOMÁTICAS (DE ORIGEM HUMANA E XENOGÉNICA) NO QUE RESPEITA AOS MÓDULOS 4 E 5
+
+[3.1. Módulo 4](anexo-i/3-1-modulo-4.md)
+
+[3.2. Módulo 5](anexo-i/3-2-modulo-5.md)
+
+[3.2.1. Estudos de farmacologia humana e de eficácia](anexo-i/3-2-1-estudos-de-farmacologia-humana-e-de-eficacia.md)
+
+[3.2.2. Segurança](anexo-i/3-2-2-seguranca.md)
+
+[4. DECLARAÇÃO ESPECÍFICA SOBRE MEDICAMENTOS DE XENOTRANSPLANTAÇÃO](anexo-i/4-declaracao-especifica-sobre-medicamentos-de-xenotransplant.md)
+
+## ANEXO II
+
+### PARTE A
+
+[Directivas revogadas e suas sucessivas alterações (referidas no artigo 128.º)](anexo-ii/directivas-revogadas-e-suas-sucessivas-alteracoes-referidas.md)
+
+### PARTE B
+
+[Lista dos prazos de transposição para o direito nacional (referidos no artigo 128.º)](anexo-ii/lista-dos-prazos-de-transposicao-para-o-direito-nacional-ref.md)
+
+## ANEXO III
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-iii/quadro-de-correspondencia.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0001)) JO C 368 de 20.12.1999, p. 3.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 3 de Julho de 2001 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Setembro de 2001.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0003)) JO 22 de 9.2.1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0004)) JO L 147 de 9.6.1975, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/83/CE da Comissão (JO L 243 de 15.9.1999, p. 9).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0005)) JO L 147 de 9.6.1975, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 2000/38/CE da Comissão (JO L 139 de 10.6.2000, p. 28).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0006)) JO L 142 de 25.5.1989, p. 14.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0007)) JO L 142 de 25.5.1989, p. 16.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 44.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0009)) JO L 113 de 30.4.1992, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0010)) JO L 113 de 30.4.1992, p. 5.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0011)) JO L 113 de 30.4.1992, p. 8.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0012)) JO L 113 de 30.4.1992, p. 13.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0013)) JO L 297 de 13.10.1992, p. 8.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0014)) JO L 214 de 24.8.1993, p. 1. Regulamento com a redacão que lhe foi dada pelo Regulamento (CE) n.º 649/98 da Comissão (JO L 88 de 24.3.1998, p. 7).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0015)) JO L 265 de 5.10.1984, p. 1. Directiva revogada com efeitos a partir de 13 de Maio de 2000, pela Directiva 97/43/Euratom (JO L 180 de 9.7.1997, p. 22).
+
+> ([^16^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0016)) JO L 246 de 17.9.1980, p. 1. Directiva com a redacção que lhe foi dada pela Directiva 84/467/Euratom (JO L 265 de 5.10.1984, p. 1) e revogada com efeitos a partir de 13 de Maio de 2000 pela Directiva 96/29/Euratom (JO L 314 de 4.12.1996, p. 20).
+
+> ([^17^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0017)) JO L 250 de 19.9.1984, p. 17. Directiva com a redacção que lhe foi dada pela Directiva 97/55/CE (JO L 290 de 23.10.1997, p. 18).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0018)) JO L 298 de 17.10.1989, p. 23. Directiva com a redacção que lhe foi dada pela Directiva 97/36/CE (JO L 202 de 30.7.1997, p. 60).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23 (rectificação JO L 269 de 19.10.1999, p. 45).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0020)) JO L 136 de 30.4.2004, p. 1.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0021)) JO L 121 de 1.5.2001, p. 34.
+
+> ([^22^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0022)) JO L 207 de 30.7.1986, p. 1.
+
+> ([^23^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0023)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
+
+> ([^24^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0024)) JO L 378 de 27.12.2006, p. 1.
+
+> ([^25^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0025)) JO L 18 de 22.1.2000, p. 1.
+
+> ([^26^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0026)) JO L 193 de 17.7.1991, p. 30.
+
+> ([^27^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0027)) JO L 147 de 9.6.1975, p. 23.
+
+> ([^28^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0028)) JO L 159 de 27.6.2003, p. 1.;
+
+> ([^29^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0029)) JO L 33 de 8.2.2003, p. 30.
+
+> ([^30^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0030)) JO L 158 de 25.6.1994, p. 19.;
+
+> ([^31^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0031)) International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use.
+
+> ([^32^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0032)) JO L 193 de 17.7.1991, p. 30.
+
+> ([^33^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0033)) JO L 121 de 1.5.2001, p. 34.
+
+> ([^34^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0034)) JO L 15 de 17.1.1987, p. 29.
+
+> ([^35^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0035)) JO L 145 de 11.6.1988, p. 35.
+
+> ([^36^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0036)) Ver página 1 do presente Jornal Oficial.
+
+> ([^37^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0037)) Ver página 24 do presente Jornal Oficial.
+
+> ([^38^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0038)) JO L 106 de 17.4.2001, p. 1.
+
+> ([^39^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0039)) JO L 11 de 14.1.1978, p. 18.
+
+> ([^40^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0040)) JO L 237 de 10.9.1994, p. 13.
+
+> ([^41^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0041)) JO L 313 de 13.12.2000, p. 22.
+
+> ([^42^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0042)) JO L 33 de 8.2.2003, p. 30.
+
+> ([^43^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#src.E0043)) JO L 214 de 24.8.1993, p. 1.

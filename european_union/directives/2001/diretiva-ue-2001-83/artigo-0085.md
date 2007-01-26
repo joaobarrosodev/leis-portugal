@@ -1,1 +1,3 @@
-###### Artigo 85.º — As disposições do presente título são aplicáveis aos medicamentos homeopáticos, à excepção dos referidos no n.o 1 do artigo 14.o
+###### Artigo 85.º
+
+O presente Título aplica-se aos medicamentos homeopáticos.

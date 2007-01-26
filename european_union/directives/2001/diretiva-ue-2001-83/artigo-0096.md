@@ -8,9 +8,9 @@ b) Cada fornecimento de amostras deve ter por base um pedido escrito, datado e a
 
 c) As entidades que fornecem as amostras devem criar um sistema adequado de controlo e de responsabilização;
 
-d) As amostras devem ser idênticas à mais pequena das embalagens comercializadas;
+d) As amostras não devem ser maiores que a mais pequena das embalagens comercializadas;
 
-e) As amostras devem conter a menção "amostra médica gratuita - venda proibida" ou qualquer outra indicação de significado análogo;
+e) As amostras devem conter a menção «amostra médica gratuita — venda proibida» ou qualquer outra indicação de significado análogo;
 
 f) As amostras devem ser acompanhadas de um exemplar do resumo das características do produto;
 

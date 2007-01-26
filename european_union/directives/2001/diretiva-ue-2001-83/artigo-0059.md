@@ -1,67 +1,71 @@
 ###### Artigo 59.º
 
-1. A bula é elaborada em conformidade com o resumo das características do produto. Deve incluir, por esta ordem:
+1. O folheto informativo é elaborado em conformidade com o resumo das características do medicamento. Deve incluir, por esta ordem:
 
 a) No que respeita à identificação do medicamento:
 
-- a designação do medicamento seguida da designação comum, caso o medicamento contenha apenas uma substância activa e a sua designação seja um nome de fantasia. Caso existam para um medicamento várias apresentações e/ou dosagens distintas, a apresentação e/ou dosagem (por exemplo, lactentes, crianças, adultos) devem constar da designação do medicamento,
+i) O nome do medicamento, seguido das suas dosagem e forma farmacêutica e, se for caso disso, a menção para lactentes, crianças ou adultos; A denominação comum deve ser incluída se o medicamento contiver apenas uma única substância activa e o seu nome for um nome de fantasia;
 
-- a composição qualitativa completa (em substâncias activas e excipientes), bem como a composição quantitativa em substâncias activas, utilizando as designações comuns, para cada apresentação do medicamento,
-
-- a apresentação e o conteúdo em peso, volume ou unidade de administração para cada apresentação do medicamento,
-
-- a categoria fármaco-terapêutica ou o tipo de actividade, em termos facilmente compreensíveis para o doente,
-
-- o nome e o endereço do titular da autorização de introdução no mercado e do fabricante;
+ii) A categoria fármaco-terapêutica ou o tipo de actividade, em termos facilmente compreensíveis para o doente;
 
 b) As indicações terapêuticas;
 
 c) A enumeração das informações necessárias antes da tomada do medicamento:
 
-- contra-indicações,
+i) contra-indicações,
 
-- precauções de utilização adequadas,
+ii) precauções de utilização adequadas,
 
-- interacções medicamentosas e outras (por exemplo: álcool, tabaco, alimentos) susceptíveis de afectar a acção do medicamento,
+iii) interacções medicamentosas e outras (por exemplo: álcool, tabaco, alimentos) susceptíveis de afectar a acção do medicamento,
 
-- advertências especiais;
-
-Esta enumeração deve:
-
-- ter em conta a situação especial de certas categorias de utilizadores (crianças, mulheres grávidas ou que estejam a amamentar, idosos, pessoas com determinadas patologias específicas),
-
-- mencionar, se for caso disso, os possíveis efeitos do tratamento na capacidade de conduzir veículos ou de manipular determinadas máquinas,
-
-- incluir uma lista dos excipientes cujo conhecimento seja importante para uma utilização eficaz e segura do medicamento e que esteja prevista nas directrizes publicadas por força do artigo 65.o;
+iv) advertências especiais.
 
 d) As habituais instruções necessárias à sua boa utilização, especialmente:
 
-- a posologia,
+i) a posologia,
 
-- o modo e, se necessário, a via de administração,
+ii) o modo e, se necessário, a via de administração,
 
-- a frequência de administração, especificando, se necessário, o momento em que o medicamento pode ou deve ser administrado,
+iii) a frequência de administração, especificando, se necessário, o momento em que o medicamento pode ou deve ser administrado,
 
-e, se for caso disso, em função da natureza do produto:
+iv) a duração do tratamento, quando deva ser limitada,
 
-- a duração do tratamento, quando deva ser limitada,
+v) as medidas a tomar em caso de sobredosagem (por exemplo, sintomas, tratamento de urgência),
 
-- as medidas a tomar em caso de hiperdosagem (por exemplo, sintomas, tratamento de urgência),
+vi) a atitude a adoptar, caso não tenham sido administradas uma ou mais doses,
 
-- a atitude a adoptar, caso não tenham sido administradas uma ou mais doses,
+vii) a indicação, se necessário, de que existe o risco de um síndroma de privação;
 
-- a indicação, se necessário, de que existe o risco de um síndroma de privação;
+viii) uma recomendação específica para consultar o médico ou o farmacêutico para qualquer esclarecimento sobre a utilização do medicamento;
 
-e) Uma descrição das reacções adversas que podem manifestar-se aquando da utilização normal do medicamento e, se necessário, as medidas a tomar. O doente deve ser expressamente convidado a comunicar ao seu médico ou farmacêutico qualquer reacção adversa não descrita na bula;
+e) Uma descrição das reacções adversas que podem manifestar-se aquando da utilização normal do medicamento e, se necessário, as medidas a tomar. O doente deve ser expressamente convidado a comunicar ao seu médico ou farmacêutico qualquer reacção adversa não descrita no folheto informativo;
 
-f) Uma chamada de atenção para o prazo de validade inscrito na embalagem, que inclua:
+f) Uma chamada de atenção para o prazo de validade inscrito no rótulo, que inclua:
 
-- uma advertência quanto aos perigos de não ser respeitado esse prazo,
+i) uma advertência quanto aos perigos de não ser respeitado esse prazo,
 
-- se for caso disso, precauções específicas relativas à conservação,
+ii) se for caso disso, precauções específicas relativas à conservação,
 
-- se for caso disso, uma advertência contra certos sinais visíveis de deterioração;
+iii) se for caso disso, uma advertência sobre certos sinais visíveis de deterioração;
 
-g) A data em que a bula foi revista pela última vez.
+iv) a composição qualitativa completa (em substâncias activas e excipientes), bem como a composição quantitativa em substâncias activas, utilizando as denominações comuns, para cada apresentação do medicamento,
 
-2. Em derrogação da alínea b) do n.o 1, a autoridade competente pode decidir que determinadas indicações terapêuticas não sejam referidas na bula quando a divulgação dessas informações possa acarretar graves inconvenientes para o doente.
+v) a forma farmacêutica e o conteúdo em peso, volume ou unidade de administração, para cada apresentação do medicamento,
+
+vi) o nome e endereço do titular da autorização de introdução no mercado e, se for o caso, o nome dos seus representantes designados nos Estados-Membros,
+
+vii) o nome e o endereço do fabricante.
+
+g) Se o medicamento tiver sido autorizado ao abrigo dos artigos 28.º a 39.º, sob diferentes nomes nos Estados-Membros envolvidos, uma lista do nome autorizado em cada Estado-Membro;
+
+h) A data em que o folheto informativo foi revisto pela última vez.
+
+2. A enumeração prevista na alínea c) do n.º 1 deve:
+
+a) Ter em conta a situação especial de certas categorias de utilizadores (crianças, mulheres grávidas ou que estejam a amamentar, idosos, pessoas com determinadas patologias específicas);
+
+b) Mencionar, se for caso disso, os possíveis efeitos do tratamento na capacidade de conduzir veículos ou de manipular determinadas máquinas;
+
+c) Incluir uma lista dos excipientes cujo conhecimento seja importante para uma utilização eficaz e segura do medicamento e que esteja prevista nas indicações pormenorizadas publicadas por força do artigo 65.º
+
+3. O folheto informativo deve reflectir as consultas com grupos-alvo de doentes de forma a assegurar a sua legibilidade, clareza e facilidade de utilização.

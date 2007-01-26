@@ -2,14 +2,14 @@
 
 A presente directiva não se aplica:
 
-1) Aos medicamentos preparados numa farmácia segundo receita médica destinada a um doente específico (denominados em geral "fórmula magistral").
+1) Aos medicamentos preparados numa farmácia segundo receita médica destinada a um doente específico (denominados em geral «fórmula magistral»).
 
-2) Aos medicamentos preparados numa farmácia segundo as indicações de uma farmacopeia e destinados a serem directamente entregues aos pacientes abastecidos por essa farmácia (denominados em geral "fórmula oficinal").
+2) Aos medicamentos preparados numa farmácia segundo as indicações de uma farmacopeia e destinados a serem directamente entregues aos pacientes abastecidos por essa farmácia (denominados em geral «fórmula oficinal»).
 
-3) Aos medicamentos destinados a experiências de investigação e de desenvolvimento.
+3) Aos medicamentos destinados a ensaios de investigação e de desenvolvimento, sem prejuízo do disposto na Directiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^21^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#E0021)).
 
 4) Aos produtos intermédios destinados a uma transformação posterior por um fabricante autorizado.
 
 5) Aos radionuclídeos utilizados sob forma de fontes seladas.
 
-6) Ao sangue total, ao plasma e às células sanguíneas de origem humana.
+6) Ao sangue total, ao plasma e às células sanguíneas de origem humana à excepção do plasma em cuja produção intervenha um processo industrial.

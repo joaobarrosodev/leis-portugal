@@ -1,15 +1,15 @@
 ###### Artigo 65.º
 
-Se necessário, a Comissão publicará directrizes relativas, nomeadamente:
+A Comissão, após consulta aos Estados-Membros e às partes interessadas, formula e publica indicações pormenorizadas relativas, nomeadamente:
 
-- à formulação de certas advertências especiais, no que respeita a determinadas categorias de medicamentos,
+a) À formulação de certas advertências especiais, no que respeita a determinadas categorias de medicamentos;
 
-- às necessidades específicas de informações relativas à automedicação,
+b) Às necessidades específicas de informações relativas aos medicamentos não sujeitos a receita médica;
 
-- à legibilidade das menções inscritas na rotulagem ou na bula,
+c) À legibilidade das menções inscritas na rotulagem ou no folheto informativo;
 
-- aos métodos de identificação e autenticação dos medicamentos,
+d) Aos métodos de identificação e autenticação dos medicamentos;
 
-- à lista dos excipientes que devem constar da rotulagem dos medicamentos, bem como ao modo de indicação dos referidos excipientes.
+e) À lista dos excipientes que devem constar da rotulagem dos medicamentos, bem como ao modo de indicação dos referidos excipientes;
 
-As directrizes serão adoptadas sob a forma de uma directiva, nos termos do n.o 2 do artigo 121.o
+f) Às modalidades harmonizadas de aplicação do artigo 57.º

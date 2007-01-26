@@ -1,33 +1,33 @@
 ###### Artigo 69.º
 
-1. A rotulagem e, eventualmente, a bula dos medicamentos referidos no n.o 1 do artigo 14.o devem conter obrigatória e exclusivamente as seguintes menções, para além da indicação "medicamento homeopático" aposta de forma bem visível:
+1. A rotulagem e, eventualmente, a bula dos medicamentos referidos no n.º 1 do artigo 14.º devem conter obrigatória e exclusivamente as seguintes menções, para além da indicação «medicamento homeopático» aposta de forma bem visível:
 
-- denominação científica da(s) matéria(s)-prima(s), seguida do grau de diluição, utilizando os símbolos da farmacopeia adoptada, de acordo com o n.o 5 do artigo 1.o,
+— denominação científica do ou dos *stocks*, seguida do grau de diluição, utilizando os símbolos da farmacopeia adoptada, de acordo com o n.º 5 do artigo 1.º; se o medicamento homeopático for composto de vários *stocks*, a denominação científica desses *stocks* na rotulagem pode ser completada por um nome de fantasia,
 
-- nome e endereço do titular do registo e, se for caso disso, do fabricante,
+— nome e endereço do titular do registo e, se for caso disso, do fabricante,
 
-- modo de administração e, se necessário, via de administração,
+— modo de administração e, se necessário, via de administração,
 
-- prazo de validade explícito (mês, ano),
+— prazo de validade explícito (mês, ano),
 
-- forma farmacêutica,
+— forma farmacêutica,
 
-- capacidade do modelo para venda,
+— capacidade do modelo para venda,
 
-- precauções específicas de conservação, se for caso disso,
+— precauções específicas de conservação, se for caso disso,
 
-- advertência especial no caso de o medicamento assim o exigir,
+— advertência especial no caso de o medicamento assim o exigir,
 
-- número do lote de fabrico,
+— número do lote de fabrico,
 
-- número de registo,
+— número de registo,
 
-- "medicamento homeopático sem indicações terapêuticas aprovadas",
+— «medicamento homeopático sem indicações terapêuticas aprovadas»,
 
-- aviso aconselhando o paciente a consultar o médico se persistirem os sintomas durante a utilização do medicamento.
+— aviso aconselhando o doente a consultar o médico se os sintomas persistirem.
 
-2. Em derrogação ao n.o 1, os Estados-Membros podem exigir o recurso a certas modalidades de rotulagem que permitam a indicação:
+2. Em derrogação ao n.º 1, os Estados-Membros podem exigir o recurso a certas modalidades de rotulagem que permitam a indicação:
 
-- do preço do medicamento,
+— do preço do medicamento,
 
-- das condições de reembolso pelos organismos de segurança social.
+— das condições de reembolso pelos organismos de segurança social.

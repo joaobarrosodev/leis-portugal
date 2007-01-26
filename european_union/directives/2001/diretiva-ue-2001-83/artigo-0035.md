@@ -4,8 +4,6 @@
 
 Depois de consultar a Agência, a Comissão tomará as disposições necessárias para a análise de modificações aos termos da autorização de introdução no mercado.
 
-Tais disposições devem incluir um sistema de notificação ou processos administrativos para modificações menores e definir claramente o conceito de "modificação menor".
+As mesmas disposições serão aprovadas pela Comissão através de um regulamento de execução, nos termos do n.º 2 do artigo 121.º
 
-As mesmas disposições serão aprovadas pela Comissão através de um regulamento de execução, nos termos do n.o 2 do artigo 121.o
-
-2. No caso de arbitragem submetida à Comissão, as medidas previstas nos artigos 32.o, 33.o e 34.o aplicam-se mutatis mutandis às alterações introduzidas na autorização de introdução no mercado.
+2. No caso de arbitragem submetida à Comissão, as medidas previstas nos artigos 32.º, 33.º e 34.º aplicam-se *mutatis mutandis* às alterações introduzidas na autorização de introdução no mercado.
