@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 100.ºA,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0002)),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#E0003)),
 
 Considerando que a investigação no domínio farmacêutico contribui de forma decisiva para a melhoria contínua da saúde pública;
 

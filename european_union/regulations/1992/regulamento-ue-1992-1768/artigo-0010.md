@@ -9,3 +9,5 @@
 4. Se, dentro do prazo concedido, não se proceder à correcção das irregularidades ou ao pagamento da taxa, feita a notificação prevista no n.º 3, o pedido será recusado.
 
 5. Os Estados-membros podem prever que a concessão do certificado pela autoridade prevista no n.º 1 do artigo 9.º se efectue sem exame das condições previstas nas alíneas c) e d) do artigo 3.º
+
+6. Os n.^os^ 1 a 4 aplicam-se *mutatis mutandis* aos pedidos de prorrogação da validade.

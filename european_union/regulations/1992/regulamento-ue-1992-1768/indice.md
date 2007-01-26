@@ -32,9 +32,11 @@
 
 [Artigo 15.º — Nulidade do certificado](artigo-0015.md)
 
+[Artigo 15.º-A — Revogação da prorrogação de validade](artigo-0015-a.md)
+
 [Artigo 16.º — Divulgação da caducidade ou nulidade](artigo-0016.md)
 
-[Artigo 17.º — Recurso](artigo-0017.md)
+[Artigo 17.º — Recursos](artigo-0017.md)
 
 [Artigo 18.º — Processo](artigo-0018.md)
 
@@ -56,14 +58,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0001)) JO n.º C 114 de 8. 5. 1990, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0001)) JO n.º C 114 de 8.5.1990, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0002)) JO n.º C 19 de 28. 1. 1991, p. 94 e
+> ([^2^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0002)) JO n.º C 19 de 28.1.1991, p. 94 e JO n.º C 150 de 15.6.1992.
 
-> JO n.º C 150 de 15. 6. 1992.
+> ([^3^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0003)) JO n.º C 69 de 18.3.1991, p. 22.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0003)) JO n.º C 69 de 18. 3. 1991, p. 22.
+> ([^4^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0004)) JO L 378 de 27.12.2006, p. 1
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0004)) JO n.º 22 de 9. 12. 1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 89/341/CEE (JO n.º L 142 de 25. 5. 1989, p. 11).
+> ([^5^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0005)) JO n.º 22 de 9.12.1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 89/341/CEE (JO n.º L 142 de 25.5.1989, p. 11).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a9d8aa6b-1f1f-4014-a582-4907e2fc2d35.0017.03/DOC_1#src.E0005)) JO n.º L 317 de 6. 11. 1981, p. 1. Directiva alterada pela Directiva 90/676/CEE (JO n.º L 373 de 31. 12. 1990, p. 15).
+> ([^6^](http://publications.europa.eu/resource/cellar/80c8cd8d-bf38-4f2a-90af-d515b28ea763.0018.03/DOC_1#src.E0006)) JO n.º L 317 de 6.11.1981, p. 1. Directiva alterada pela Directiva 90/676/CEE (JO n.º L 373 de 31.12.1990, p. 15).
