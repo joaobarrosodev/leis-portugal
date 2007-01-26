@@ -16,7 +16,7 @@ e) Assistir os Estados-Membros na rápida comunicação da informação respeita
 
 f) Divulgar adequadamente ao público as informações em matéria de farmacovigilância;
 
-g) Dar parecer sobre os limites máximos aceitáveis de resíduos de medicamentos veterinários nos alimentos de origem animal, em conformidade com o Regulamento (CEE) n.o 2377/90;
+g) Dar parecer sobre os limites máximos aceitáveis de resíduos de medicamentos veterinários nos alimentos de origem animal, em conformidade com o Regulamento (CEE) n.º 2377/90;
 
 h) Prestar aconselhamento científico sobre a utilização de antibióticos em animais criados para produção de alimentos, a fim de minimizar a ocorrência de resistência bacteriana na Comunidade; este aconselhamento será actualizado quando for necessário;
 
@@ -40,8 +40,10 @@ q) Com vista à protecção da saúde pública, recolher informações científi
 
 r) Coordenar a fiscalização da qualidade dos medicamentos introduzidos no mercado exigindo que a sua conformidade com as especificações autorizadas seja verificada por um Laboratório Oficial de Controlo dos Medicamentos ou por um laboratório designado por um Estado-Membro para o efeito;
 
-s) Transmitir anualmente à autoridade orçamental todas as informações pertinentes sobre o resultado dos procedimentos de avaliação.
+s) Transmitir anualmente à autoridade orçamental todas as informações pertinentes sobre o resultado dos procedimentos de avaliação;
 
-2. A base de dados prevista na alínea l) do n.o 1 contém, nomeadamente, o resumo das características do medicamento, o folheto informativo destinado ao doente ou ao utilizador e as informações contidas na rotulagem. Deve ser desenvolvida por etapas, tendo prioritariamente em vista os medicamentos autorizados ao abrigo do presente regulamento, bem como os medicamentos autorizados ao abrigo do Capítulo 4 do Título III da Directiva 2001/83/CE e do Capítulo 4 do Título III da Directiva 2001/82/CE. Esta base de dados deve ser alargada, em seguida, a qualquer medicamento introduzido no mercado comunitário.
+t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^19^](http://publications.europa.eu/resource/cellar/3c515faa-db67-4b7e-abce-8dbf3311b4bb.0018.03/DOC_1#E0019)).
 
-A base de dados conterá, se for caso disso, referências a informações sobre os ensaios clínicos em curso ou já concluídos existentes na base de dados clínicos prevista no artigo 11.o da Directiva 2001/20/CE. A Comissão, em concertação com os Estados-Membros, elaborará orientações sobre os dados que poderão ser incluídos e os que serão disponibilizados ao público.
+2. A base de dados prevista na alínea l) do n.º 1 contém, nomeadamente, o resumo das características do medicamento, o folheto informativo destinado ao doente ou ao utilizador e as informações contidas na rotulagem. Deve ser desenvolvida por etapas, tendo prioritariamente em vista os medicamentos autorizados ao abrigo do presente regulamento, bem como os medicamentos autorizados ao abrigo do Capítulo 4 do Título III da Directiva 2001/83/CE e do Capítulo 4 do Título III da Directiva 2001/82/CE. Esta base de dados deve ser alargada, em seguida, a qualquer medicamento introduzido no mercado comunitário.
+
+A base de dados conterá, se for caso disso, referências a informações sobre os ensaios clínicos em curso ou já concluídos existentes na base de dados clínicos prevista no artigo 11.º da Directiva 2001/20/CE. A Comissão, em concertação com os Estados-Membros, elaborará orientações sobre os dados que poderão ser incluídos e os que serão disponibilizados ao público.

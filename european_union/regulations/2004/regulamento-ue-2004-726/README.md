@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-30 | Regulamento (CE) n.° 726/2004 do Parlamento Europeu e do Conselho de 31 de Março de 2004 |
+| 2007-01-26 | REGULAMENTO (CE) N.O 1901/2006 |

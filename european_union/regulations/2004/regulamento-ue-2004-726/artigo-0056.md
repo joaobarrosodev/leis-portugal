@@ -2,29 +2,31 @@
 
 1. A Agência tem a seguinte estrutura:
 
-a) Um Comité dos Medicamentos para Uso Humano, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos para uso humano;
+a) O Comité dos Medicamentos para Uso Humano, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos para uso humano;
 
-b) Um Comité dos Medicamentos para Uso Veterinário, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos veterinários;
+b) O Comité dos Medicamentos para Uso Veterinário, responsável pela elaboração do parecer da Agência sobre qualquer questão relativa à avaliação dos medicamentos veterinários;
 
-c) Um Comité dos Medicamentos Órfãos;
+c) O Comité dos Medicamentos Órfãos;
 
-d) Um Comité dos Medicamentos à Base de Plantas;
+d) O Comité dos Medicamentos à Base de Plantas;
 
-e) Um Secretariado, destinado a fornecer apoio técnico, científico e administrativo aos comités e a assegurar uma coordenação adequada entre eles;
+e) O Comité Pediátrico;
 
-f) Um director executivo, que exerce as responsabilidades estabelecidas no artigo 64.o;
+f) Um Secretariado destinado a fornecer apoio técnico, científico e administrativo aos comités e assegurar uma coordenação adequada entre eles;
 
-g) Um Conselho de Administração, que exerce as responsabilidades estabelecidas nos artigos 65.o, 66.o e 67.o;
+g) Um director executivo, que exerce as responsabilidades estabelecidas no artigo 64.º;
 
-2. Os comités referidos nas alíneas a) a d) do n.o 1 podem criar grupos de trabalho permanentes e temporários. Os comités a que se referem as alíneas a) e b) do n.o 1 podem criar grupos de aconselhamento científico para efeitos de avaliação de tipos específicos de medicamentos ou terapias nos quais o Comité pode delegar determinadas tarefas relacionadas com a elaboração dos pareceres científicos a que se referem os artigos 5.o e 30.o
+h) Um Conselho de Administração, que exerce as responsabilidades estabelecidas nos artigos 65.º, 66.º e 67.º.
 
-Ao proceder à criação de grupos de trabalho e grupos de aconselhamento científico, os comités devem prever no regulamento interno a que se refere o n.o 8 do artigo 61.o:
+2. Os comités referidos nas alíneas a) a d) do n.º 1 podem criar grupos de trabalho permanentes e temporários. Os comités a que se referem as alíneas a) e b) do n.º 1 podem criar grupos de aconselhamento científico para efeitos de avaliação de tipos específicos de medicamentos ou terapias nos quais o Comité pode delegar determinadas tarefas relacionadas com a elaboração dos pareceres científicos a que se referem os artigos 5.º e 30.º
 
-a) Que a nomeação dos membros desses grupos de trabalho e grupos de aconselhamento científico se baseie na lista de peritos a que se refere o segundo parágrafo do n.o 2 do artigo 62.o; e
+Ao proceder à criação de grupos de trabalho e grupos de aconselhamento científico, os comités devem prever no regulamento interno a que se refere o n.º 8 do artigo 61.º:
+
+a) Que a nomeação dos membros desses grupos de trabalho e grupos de aconselhamento científico se baseie na lista de peritos a que se refere o segundo parágrafo do n.º 2 do artigo 62.º; e
 
 b) Que sejam consultados esses grupos de trabalho e grupos de aconselhamento científico.
 
-3. O director executivo, em estreita consulta com o Comité dos Medicamentos para Uso Humano e o Comité dos Medicamentos para Uso Veterinário, institui as estruturas administrativas e os procedimentos que permitam o desenvolvimento da prestação de aconselhamento às empresas referida na alínea n) do n.o 1 do artigo 57.o, nomeadamente no que se refere ao desenvolvimento de novas terapias.
+3. O director executivo, em estreita consulta com o Comité dos Medicamentos para Uso Humano e o Comité dos Medicamentos para Uso Veterinário, institui as estruturas administrativas e os procedimentos que permitam o desenvolvimento da prestação de aconselhamento às empresas referida na alínea n) do n.º 1 do artigo 57.º, nomeadamente no que se refere ao desenvolvimento de novas terapias.
 
 Cada comité cria um grupo de trabalho permanente, totalmente dedicado à prestação desse aconselhamento científico às empresas.
 
