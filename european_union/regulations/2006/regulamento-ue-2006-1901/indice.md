@@ -208,10 +208,6 @@
 
 [Artigo 53.º](artigo-0053.md)
 
-## Notas
-
-> [(^*2^)](http://publications.europa.eu/resource/cellar/2b688364-769b-4529-ab41-ba530e266466.0017.03/DOC_1#ntc*2-L_2006378PT.01000101-E0011) [JO L 378 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_378_R_TOC) » "
-
 [Artigo 54.º](artigo-0054.md)
 
 [Artigo 55.º](artigo-0055.md)
@@ -223,3 +219,33 @@
 [Artigo 56.º](artigo-0056.md)
 
 [Artigo 57.º](artigo-0057.md)
+
+[DECLARAÇÃO DA COMISSÃO](declaracao-da-comissao.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0001)) JO C 267 de 27.10.2005, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 7 de Setembro de 2005 (JO C 193 E de 17.8.2006, p. 225), posição comum do Conselho de 10 de Março de 2006 (JO C 132 E de 7.6.2006, p. 1), posição do Parlamento Europeu de 1 de Junho de 2006 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 23 de Outubro de 2006.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0003)) JO L 121 de 1.5.2001, p. 34.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0004)) Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos (JO L 136 de 30.4.2004, p. 1).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0005)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE (JO L 136 de 30.4.2004, p. 34).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0006)) JO L 182 de 2.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0007)) JO L 18 de 22.1.2000, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23 (Rectificação no JO L 269 de 19.10.1999, p. 45). Decisão com a redacção que lhe foi dada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0009)) JO L 35 de 15.2.1995, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1905/2005 (JO L 304 de 23.11.2005, p. 1).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0010)) JO L 378 de 27.12.2006, p. 1»
+
+> ([^11^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0011)) JO L 378 de 27.12.2006, p. 1»
+
+> ([^12^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0012)) JO L 378 de 27.12.2006, p. 1»
+
+> ([^13^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#src.E0013)) JO L 378 de 27.12.2006, p. 1»

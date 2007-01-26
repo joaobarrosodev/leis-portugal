@@ -4,4 +4,4 @@
 
 Em qualquer caso, o diferimento é concedido quando for adequado realizar estudos com adultos antes de iniciar estudos com a população pediátrica, ou quando os estudos com a população pediátrica se prolongarem por mais tempo do que os estudos com adultos.
 
-2. Com base na experiência adquirida com a aplicação do disposto no presente artigo, a Comissão pode adoptar disposições nos termos do n.º 2 do artigo 51.º para precisar melhor os fundamentos da concessão de um diferimento.
+2. Com base na experiência adquirida na sequência da aplicação do presente artigo, a Comissão pode, nos termos do procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 51.º, aprovar disposições que tenham por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, tendo em vista precisar os fundamentos da concessão de diferimentos.;

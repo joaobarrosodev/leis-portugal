@@ -6,6 +6,6 @@ Os Estados-Membros devem informar a Comissão das disposições em causa até 26
 
 2. Os Estados-Membros informam imediatamente a Comissão de qualquer litígio por infracção ao presente regulamento.
 
-3. A pedido da Agência, a Comissão pode impor coimas por infracção ao presente regulamento ou às suas normas de execução no que diz respeito aos medicamentos autorizados nos termos do Regulamento (CE) n.º 726/2004. Os montantes máximos, bem como os termos e modo de cobrança das coimas, são fixados pela Comissão nos termos do n.º 2 do artigo 51.º do presente regulamento.
+3. A pedido da Agência, a Comissão pode aplicar sanções pecuniárias em caso de inobservância do disposto no presente regulamento ou das medidas de execução aprovadas por força deste, no que diz respeito aos medicamentos autorizados nos termos do procedimento previsto no Regulamento (CE) n.º 726/2004. As medidas que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, relativas aos montantes máximos e às condições e regras de cobrança dessas sanções, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 51.º.
 
 4. A Comissão torna públicos os nomes de quem infrinja as disposições do presente regulamento ou das suas normas de execução, bem como o montante e o motivo da aplicação das coimas aplicadas.
