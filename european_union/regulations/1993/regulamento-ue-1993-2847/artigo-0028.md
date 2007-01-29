@@ -1,6 +1,6 @@
 ###### Artigo 28º
 
-1. A fim de assegurar o respeito dos aspectos técnicos da regulamentação das medidas previstas no Regulamento (CEE) nº 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^13^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0014)), cada Estado-membro procederá, no seu território, a controlos regulares em relação aos operadores abrangidos pelas medidas em causa.
+1. A fim de assegurar o respeito dos aspectos técnicos da regulamentação das medidas previstas no Regulamento (CEE) nº 3759/92 do Conselho, de 17 de Dezembro de 1992, que estabelece a organização comum de mercado no sector dos produtos da pesca e da aquicultura ([^13^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#E0013)), cada Estado-membro procederá, no seu território, a controlos regulares em relação aos operadores abrangidos pelas medidas em causa.
 
 2. Os controlos devem dizer respeito aos aspectos técnicos da aplicação:
 

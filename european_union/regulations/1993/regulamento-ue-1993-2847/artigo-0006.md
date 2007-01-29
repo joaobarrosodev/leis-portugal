@@ -2,7 +2,9 @@
 
 1. Os capitães dos navios de pesca comunitários que pesquem espécies de uma unidade populacional ou grupo de unidades populacionais manterão um diário de bordo com indicação das quantidades de cada espécie capturadas e mantidas a bordo, da data e do local (rectângulo estatístico CIEM) dessas capturas e do tipo de artes utilizadas.
 
-2. A partir de 1 de Janeiro de 2000, em áreas que não o Mediterrâneo, devem ser registadas no diário de bordo todas as quantidades de qualquer espécie mantida a bordo que sejam superiores a 50 quilogramas de peso vivo equivalente. Para as operações de pesca no Mediterrâneo, devem ser registadas no diário de bordo todas as quantidades que sejam superiores a 50 quilogramas de peso vivo equivalente de qualquer espécie mantida a bordo, indicada numa lista adoptada nos termos do presente artigo.
+2. A partir de 1 de Janeiro de 2000, em áreas que não o Mediterrâneo, devem ser registadas no diário de bordo todas as quantidades de qualquer espécie mantida a bordo que sejam superiores a 50 quilogramas de peso vivo equivalente. [**►M11**](http://publications.europa.eu/resource/celex/32006R1967) [**►C3**](http://publications.europa.eu/resource/celex/32006R1967R%2801%29) Para as operações de pesca no mar Mediterrâneo, devem ser registadas no diário de bordo todas as quantidades superiores a 15 kg de equivalente peso vivo de qualquer espécie mantida a bordo, indicada numa lista aprovada em conformidade com o n.º 8.**◄** **◄**
+
+Contudo, no caso das espécies altamente migradoras e das pequenas espécies pelágicas, devem ser registadas no diário de bordo todas as quantidades superiores a 50 kg de equivalente peso vivo.
 
 3. Os capitães dos navios de pesca comunitários devem inscrever no seu diário de bordo as quantidades capturadas no mar, a data e o local das capturas e as espécies referidas no nº 2. As quantidades devolvidas ao mar podem ser registadas para efeitos de avaliação.
 

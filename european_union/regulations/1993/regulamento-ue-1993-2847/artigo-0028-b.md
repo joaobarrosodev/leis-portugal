@@ -1,6 +1,6 @@
 ###### Artigo 28.ºB
 
-1. Os navios de pesca de países terceiros só serão autorizados a capturar, manter a bordo ou transformar produtos da pesca na zona de pesca comunitária, se lhes tiverem sido concedidas uma licença de pesca e uma autorização de pesca especial em conformidade com o artigo 9.º do Regulamento (CE) n.º 1627/94 ([^14^](http://publications.europa.eu/resource/cellar/d8300505-2f1b-4976-9feb-c192a710ef82.0017.03/DOC_1#E0015)).
+1. Os navios de pesca de países terceiros só serão autorizados a capturar, manter a bordo ou transformar produtos da pesca na zona de pesca comunitária, se lhes tiverem sido concedidas uma licença de pesca e uma autorização de pesca especial em conformidade com o artigo 9.º do Regulamento (CE) n.º 1627/94 ([^14^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#E0014)).
 
 2. Além disso, os navios de pesca de países terceiros só poderão efectuar operações de transbordo ou de transformação se, previamente, o Estado-membro em cujas águas decorre a operação lhes tiver concedido uma autorização. Os navios de pesca de países terceiros só poderão efectuar operações de transbordo ou operações de pesca que impliquem a operação conjunta de dois ou mais navios se tiverem obtido uma licença prévia de transbordo ou de transformação do Estado-membro em causa e se preencherem as condições definidas no artigo 11.º do presente regulamento.
 
