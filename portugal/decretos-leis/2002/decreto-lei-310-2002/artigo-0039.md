@@ -4,4 +4,6 @@
 
 2 - Pode a câmara municipal licenciar as tradicionais fogueiras de Natal e dos santos populares, estabelecendo as condições para a sua efectivação e tendo em conta as precauções necessárias à segurança das pessoas e bens.
 
-3 - São permitidos os lumes que os trabalhadores acendam para fazerem os seus cozinhados e se aquecerem, desde que sejam tomadas as convenientes precauções contra a propagação do fogo.
+3 - Revogado.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 156/2004 - Diário da República n.º 152/2004, Série I-A de 2004-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/156-2004-517473), em vigor a partir de 2002-12-23

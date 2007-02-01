@@ -141,3 +141,5 @@
 [Artigo 55.º — Aplicação às Regiões Autónomas](artigo-0055.md)
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
+
+[Assinatura](assinatura.md)
