@@ -18,10 +18,10 @@ Devem ser pesquisados os possíveis efeitos nas abelhas, excepto se o produto se
 
 Os quocientes de perigo para a exposição oral e por contacto (Qpo e Qpc) devem ser relatados, sendo:
 
-| Qpo | = | Dose/DL50 oral (µg s.a. por abelha) |
+| Qpo | = | Dose/DL50 oral (μg s.a. por abelha) |
 | --- | --- | --- |
 
-| Qpc | = | Dose/DL50 por contacto (µg s.a. por abelha) |
+| Qpc | = | Dose/DL50 por contacto (μg s.a. por abelha) |
 | --- | --- | --- |
 
 em que

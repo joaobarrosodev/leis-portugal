@@ -14,12 +14,12 @@ O ensaio deve ser efectuado nos casos em que o produto fitofarmacêutico:
 
 — seja um aerosol,
 
-— seja um pó que contenha uma proporção significativa de partículas de diâmetro < 50 µm (> 1 % em peso),
+— seja um pó que contenha uma proporção significativa de partículas de diâmetro < 50 μm (> 1 % em peso),
 
 — seja destinado a aplicações aéreas, se a exposição por inalação for pertinente,
 
-— contenha uma substância activa com uma pressão de vapor superior a 1 × 10^−2^ Pa e seja destinada a ser utilizada em espaços fechados, tais como armazéns ou estufas,
+— contenha uma substância activa com uma pressão de vapor superior a 1 × 10^-2^ Pa e seja destinada a ser utilizada em espaços fechados, tais como armazéns ou estufas,
 
-— seja destinada a ser aplicada de forma a gerar uma proporção significativa de partículas ou gotículas de diâmetro inferior a 50 µm (> 1 % em peso).
+— seja destinada a ser aplicada de forma a gerar uma proporção significativa de partículas ou gotículas de diâmetro inferior a 50 μm (> 1 % em peso).
 
 O teste deve ser efectuado em conformidade com o método B2 da Directiva 92/69/CEE.

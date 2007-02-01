@@ -1,5 +1,8 @@
 ### 2.2. Precauções a tomar em relação ao ambiente (SPe)
 
+| BG | : | **С цел опазване на подпочвените води/почвообитаващите организми, да не се прилага този или друг продукт, съдържащ *(да се посочи активното вещество или групата активни вещества според случая)* повече от *(да се посочи срока или честотата)*.** |
+| --- | --- | --- |
+
 | ES | : | **Para proteger [las aguas subterráneas/los organismos del suelo], no aplicar este producto ni ningún otro que contenga *(precísese la sustancia o la familia de sustancias, según corresponda)* más de *(indíquese el tiempo o la frecuencia)*.** |
 | --- | --- | --- |
 
@@ -48,6 +51,9 @@
 | PT | : | **Para protecção [das águas subterrâneas/dos organismos do solo], não aplicar este produto ou qualquer outro que contenha *(indicar, consoante o caso, a substância activa ou a família de substâncias activas)* durante mais de *(período a precisar)* ou mais do que *(frequência a precisar)*.** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția apei freatice/organismelor din sol, nu aplicați acest produs sau alt produs care conține (identificați substanța activă sau clasa corespunzătoare, după caz) mai mult de (să se specifice perioada de timp sau frecvența tratamentelor)!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany podzemnej vody nepoužívajte tento alebo iný prípravok obsahujúci *(uveďte účinnú látku alebo skupinu účinných látok)* dlhšie ako *(upresnite obdobie alebo frekvenciu)*.** |
 | --- | --- | --- |
 
@@ -58,6 +64,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (grundvatten/marklevande organismer), använd inte denna produkt eller andra produkter innehållande *(ange verksamt ämne eller grupp av ämnen)* mer än *(ange tidsperiod eller antal behandlingar)*.** |
+| --- | --- | --- |
+
+| BG | : | **Да не са прилага при *(да се посочи типа почва или ситуацията)* почви, с цел опазване на подпочвените води/водните организми.** |
 | --- | --- | --- |
 
 | ES | : | **Para proteger [las aguas subterráneas/los organismos acuáticos], no aplicar en suelos *(precísese la situación o el tipo de suelos)*.** |
@@ -108,6 +117,9 @@
 | PT | : | **Para protecção [das águas subterrâneas/dos organismos aquáticos], não aplicar este produto em solos *(precisar a situação ou o tipo de solo)*.** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția apei freatice/organismelor acvatice, nu aplicați pe sol (să se specifice tipul de sol sau situația în cauză)!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany podzemnej vody/vodných organizmov neaplikujte na *(upresnite typ pôdy alebo situáciu)* pôdu.** |
 | --- | --- | --- |
 
@@ -118,6 +130,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (grundvatten/vattenlevande organismer), använd inte denna produkt på *(ange jordtyp eller markförhållande)*.** |
+| --- | --- | --- |
+
+| BG | : | **Да се осигури нетретирана буферна зона от *(да се посочи разстоянието)* до неземеделски земи/повърхностни води, с цел опазване на водните организми/растенията, които не са обект на третиране/членестоногите, които не са обект на третиране/насекомите.** |
 | --- | --- | --- |
 
 | ES | : | **Para proteger [los organismos acuáticos/las plantas no objetivo/los artrópodos no objetivo/los insectos], respétese sin tratar una banda de seguridad de *(indíquese la distancia)* hasta [la zona no cultivada/las masas de agua superficial].** |
@@ -168,6 +183,9 @@
 | PT | : | **Para protecção [dos organismos aquáticos/das plantas não visadas/dos insectos/artrópodes não visados], respeitar uma zona não pulverizada de *(distância a precisar)* em relação [às zonas não cultivadas/às águas de superfície].** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția organismelor acvatice/plantelor ne-țintă/artropodelor/insectelor ne-țintă respectați o zonă tampon netratată de (să se specifice distanța) până la terenul necultivat/apa de suprafață!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany vodných organizmov/necielených rastlín/necielených článkonožcov/hmyzu udržiavajte medzi ošetrovanou plochou a neobhospodarovanou zónou/povrchovými vodnými plochami ochranný pás zeme v dĺžke *(upresnite dĺžku)*.** |
 | --- | --- | --- |
 
@@ -178,6 +196,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (vattenlevande organismer/andra växter än de man avser att bekämpa/andra leddjur än de man avser att bekämpa/insekter), lämna en sprutfri zon på *(ange avstånd)* till (icke-jordbruksmark/vattendrag).** |
+| --- | --- | --- |
+
+| BG | : | **Да не се прилага върху непропускливи повърхности като асфалт, бетон, паваж, железопътни линии и други такива с висок риск за оттичане, с цел опазване на водните организми/растенията, които не са обект на третиране.** |
 | --- | --- | --- |
 
 | ES | : | **Para proteger [los organismos acuáticos/las plantas no objetivo], no aplicar sobre superficies impermeables como el asfalto, el cemento, los adoquines, [las vías del ferrocarril] ni en otras situaciones con elevado riesgo de escorrentía.** |
@@ -228,6 +249,9 @@
 | PT | : | **Para protecção [dos organismos aquáticos/das plantas não visadas], não aplicar este produto em superfícies impermeáveis, como asfalto, betão, empedrados [ou linhas de caminho-de-ferro], nem em qualquer outra situação em que o risco de escorrimentos seja elevado.** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția organismelor acvatice/plantelor ne-țintă nu aplicați pe suprafețe impermeabile precum asfalt, ciment, pavaj, cale ferată sau în alte situații în care există risc mare de scurgere!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany vodných organizmov/necielených rastlín neaplikujte na nepriepustné povrchy, ako je asfalt, betón, dlažobné kocky, koľajnice a iné povrchy, pri ktorých je zvýšené riziko stekania vody.** |
 | --- | --- | --- |
 
@@ -238,6 +262,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (vattenlevande organismer/andra växter än de man avser att bekämpa), använd inte denna produkt på hårdgjorda ytor såsom asfalt, betong, kullersten, (järnvägsspår) och andra ytor med hög risk för avrinning.** |
+| --- | --- | --- |
+
+| BG | : | **Продуктът трябва да е напълно инкорпориран в почвата, с цел опазване на птиците/дивите бозайници. Уверете се, че продуктът е напълно инкорпориран и в края на редовете.** |
 | --- | --- | --- |
 
 | ES | : | **Para proteger [las aves/los mamíferos silvestres], el producto debe incorporarse completamente al suelo; asegurarse de que se incorpora al suelo totalmente al final de los surcos.** |
@@ -288,6 +315,9 @@
 | PT | : | **Para protecção [das aves/dos mamíferos selvagens], incorporar totalmente o produto no solo, incluindo no final dos sulcos.** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția păsărilor/mamiferelor sălbatice, produsul trebuie încorporat în totalitate în sol! A se asigura că produsul este încorporat în totalitate la sfârșitul rândurilor!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany vtákov/divo žijúcich cicavcov sa musí všetok prípravok zakryť pôdou. Presvedčte sa, či je prípravok dobre zakrytý pôdou aj na konci brázdy.** |
 | --- | --- | --- |
 
@@ -298,6 +328,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (fåglar/vilda däggdjur) måste produkten nedmyllas helt och hållet i jorden; se till att produkten även nedmyllas helt i slutet av raderna.** |
+| --- | --- | --- |
+
+| BG | : | **Да се отстранят разлетите/разпилените количества, с цел опазване на птиците/дивите бозайници.** |
 | --- | --- | --- |
 
 | ES | : | **Para proteger [las aves/los mamíferos silvestres], recójase todo derrame accidental.** |
@@ -348,6 +381,9 @@
 | PT | : | **Para protecção [das aves/dos mamíferos selvagens], recolher todo o produto derramado.** |
 | --- | --- | --- |
 
+| RO | : | **Pentru protecția păsărilor/mamiferelor sălbatice îndepărtați urmele de produs!** |
+| --- | --- | --- |
+
 | SK | : | **Z dôvodu ochrany vtákov/divo žijúcich cicavcov odstráňte náhodne rozsypaný prípravok.** |
 | --- | --- | --- |
 
@@ -358,6 +394,9 @@
 | --- | --- | --- |
 
 | SV | : | **För att skydda (fåglar/vilda däggdjur), avlägsna spill.** |
+| --- | --- | --- |
+
+| BG | : | **Да не се прилага по време на размножителния период на птиците.** |
 | --- | --- | --- |
 
 | ES | : | **No aplicar durante el período de reproducción de las aves.** |
@@ -408,6 +447,9 @@
 | PT | : | **Não aplicar este produto durante o período de reprodução das aves.** |
 | --- | --- | --- |
 
+| RO | : | **A nu se aplica produsul în perioada de împerechere a păsărilor!** |
+| --- | --- | --- |
+
 | SK | : | **Neaplikujte v čase rozmnožovania vtákov.** |
 | --- | --- | --- |
 
@@ -418,6 +460,9 @@
 | --- | --- | --- |
 
 | SV | : | **Använd inte denna produkt under fåglarnas häckningsperiod.** |
+| --- | --- | --- |
+
+| BG | : | **Опасен за пчелите/Да не се прилага при култури по време на цъфтеж, с цел опазване на пчелите и други насекоми-опрашители/Да не се използва на места, където има активна паша на пчели/Преместете или покрийте пчелните кошери по време на третирането и за *(да се посочи срок)* след третиране/Да не се прилага при наличие на цъфтяща плевелна растителност/Плевелите да се унищожат преди цъфтежа им/Да не се прилага преди *(да се посочи срок)*.** |
 | --- | --- | --- |
 
 | ES | : | **Peligroso para las abejas./Para proteger las abejas y otros insectos polinizadores, no aplicar durante la floración de los cultivos./No utilizar donde haya abejas en pecoreo activo./Retírense o cúbranse las colmenas durante el tratamiento y durante *(indíquese el tiempo)* después del mismo./No aplicar cuando las malas hierbas estén en floración./Elimínense las malas hierbas antes de su floración./No aplicar antes de *(indíquese el tiempo)*.** |
@@ -466,6 +511,9 @@
 | --- | --- | --- |
 
 | PT | : | **Perigoso para as abelhas./Para protecção das abelhas e de outros insectos polinizadores, não aplicar este produto durante a floração das culturas./Não utilizar este produto durante o período de presença das abelhas nos campos./Remover ou cobrir as colmeias durante a aplicação do produto e durante *(indicar o período)* após o tratamento./Não aplicar este produto na presença de infestantes em floração./Remover as infestantes antes da floração./Não aplicar antes de *(critério temporal a precisar)*.** |
+| --- | --- | --- |
+
+| RO | : | **Periculos pentru albine!/Pentru a proteja albinele și alte insecte polenizatoare nu aplicați pe plante în timpul înfloritului!/Nu utilizați produsul în timpul sezonului activ al albinelor!/Îndepărtați sau acoperiți stupii în timpul aplicării și (să se specifice perioada de timp) după tratament!/Nu aplicați produsul în perioada de înflorire a buruienilor!/Distrugeți buruienile înainte de înflorire!/Nu aplicați înainte de (să se specifice perioada de timp)!** |
 | --- | --- | --- |
 
 | SK | : | **Nebezpečný pre včely/Z dôvodu ochrany včiel a iného opeľujúceho hmyzu neaplikujte na plodiny v čase kvetu/Nepoužívajte, keď sa v okolí nachádzajú včely/Počas aplikácie a *(uveďte čas)* po aplikácii úle prikryte alebo presuňte na iné miesto/Neaplikujte, keď sa v okolí nachádzajú kvitnúce buriny/Odstráňte buriny pred kvitnutím/Neaplikujte pred *(uveďte čas)*.** |

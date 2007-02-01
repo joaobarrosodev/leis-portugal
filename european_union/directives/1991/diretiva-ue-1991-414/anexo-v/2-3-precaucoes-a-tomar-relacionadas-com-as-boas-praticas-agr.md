@@ -1,5 +1,8 @@
 ### 2.3. Precauções a tomar relacionadas com as boas práticas agrícolas
 
+| BG | : | **Да не се прилага този или друг продукт, съдържащ *(да се посочи активното вещество или групата активни вещества според случая)* повече от *(да се посочи броя на приложенията или срока)*, за да се избегне развитието на резистентност.** |
+| --- | --- | --- |
+
 | ES | : | **Para evitar la aparición de resistencias, no aplicar este producto ni ningún otro que contenga *(indíquese la sustancia activa o la clase de sustancias, según corresponda)* más de *(indíquese el número de aplicaciones o el plazo)*.** |
 | --- | --- | --- |
 
@@ -46,6 +49,9 @@
 | --- | --- | --- |
 
 | PT | : | **Para evitar o desenvolvimento de resistências, não aplicar este produto ou qualquer outro que contenha *(indicar, consoante o caso, a substância activa ou a família de substâncias activas)* mais de *(número ou período de aplicações a precisar)*.** |
+| --- | --- | --- |
+
+| RO | : | **Pentru a evita apariția rezistenței nu aplicați acest produs sau orice alt produs conținând (*să se specifice substanța activă sau clasa de substanțe, după caz*) mai mult de (*să se specifice numărul de tratamente sau perioada de timp*)!** |
 | --- | --- | --- |
 
 | SK | : | **Na zabránenie vzniku rezistencie neaplikujte tento alebo iný prípravok obsahujúci *(uveďte účinnú látku alebo skupinu látok)* dlhšie ako *(upresnite počet aplikácií alebo časový úsek)*.** |

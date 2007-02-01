@@ -12,6 +12,9 @@
 
 — O equipamento de protecção pessoal pode ser substituído por meios técnicos de controlo que garantam, pelo menos, o mesmo ou maior nível de protecção.
 
+| BG | : | **При контакт с кожата, първо да се отстрани продукта със суха кърпа и след това кожата да се измие обилно с вода.** |
+| --- | --- | --- |
+
 | ES | : | **En caso de contacto con la piel, elimínese primero el producto con un paño seco y después lávese la piel con agua abundante.** |
 | --- | --- | --- |
 
@@ -60,6 +63,9 @@
 | PT | : | **Em caso de contacto com a pele, remover primeiro o produto com um pano seco e, em seguida, lavar a pele com muita água.** |
 | --- | --- | --- |
 
+| RO | : | **Dacă produsul vine în contact cu pielea, îndepărtați produsul cu un material uscat și apoi spălați cu multă apă!** |
+| --- | --- | --- |
+
 | SK | : | **Po kontakte s pokožkou najskôr odstráňte prípravok suchou tkaninou a potom opláchnite veľkým množstvom vody.** |
 | --- | --- | --- |
 
@@ -70,6 +76,9 @@
 | --- | --- | --- |
 
 | SV | : | **Efter kontakt med huden, avlägsna först produkten med en torr trasa och tvätta sedan med mycket vatten.** |
+| --- | --- | --- |
+
+| BG | : | **Цялото защитно облекло да се изпере след употреба.** |
 | --- | --- | --- |
 
 | ES | : | **Lávese toda la ropa de protección después de usarla.** |
@@ -120,6 +129,9 @@
 | PT | : | **Depois da utilização do produto, lavar todo o vestuário de protecção.** |
 | --- | --- | --- |
 
+| RO | : | **A se spăla toate echipamentele de protecție după utilizare!** |
+| --- | --- | --- |
+
 | SK | : | **Ochranný odev po aplikácii očistite.** |
 | --- | --- | --- |
 
@@ -130,6 +142,9 @@
 | --- | --- | --- |
 
 | SV | : | **Tvätta alla skyddskläder efter användning.** |
+| --- | --- | --- |
+
+| BG | : | **След запалване на продукта да не се вдишва дима и третираната зона да се напусне незабавно.** |
 | --- | --- | --- |
 
 | ES | : | **Tras el inicio de la combustión del producto, abandónese inmediatamente la zona tratada sin inhalar el humo.** |
@@ -180,6 +195,9 @@
 | PT | : | **Depois de iniciada a fumigação do produto, não inalar os fumos e sair imediatamente da zona em tratamento.** |
 | --- | --- | --- |
 
+| RO | : | **După fumigarea produsului, nu inhalați fumul și părăsiți imediat zona tratată!** |
+| --- | --- | --- |
+
 | SK | : | **Po zapálení prípravku, nevdychujte dym a okamžite opustite ošetrovaný priestor.** |
 | --- | --- | --- |
 
@@ -190,6 +208,9 @@
 | --- | --- | --- |
 
 | SV | : | **När produkten antänts, andas inte in röken och lämna det behandlade området genast.** |
+| --- | --- | --- |
+
+| BG | : | **Опаковката да се отвори на открито и при сухо време.** |
 | --- | --- | --- |
 
 | ES | : | **El recipiente debe abrirse al aire libre y en tiempo seco.** |
@@ -240,6 +261,9 @@
 | PT | : | **Abrir a embalagem ao ar livre e com tempo seco.** |
 | --- | --- | --- |
 
+| RO | : | **Ambalajul trebuie deschis în aer liber și pe vreme uscată!** |
+| --- | --- | --- |
+
 | SK | : | **Nádobu otvárajte vonku a za suchého počasia.** |
 | --- | --- | --- |
 
@@ -250,6 +274,9 @@
 | --- | --- | --- |
 
 | SV | : | **Behållaren måste öppnas utomhus och under torra förhållanden.** |
+| --- | --- | --- |
+
+| BG | : | **Да се проветрят основно/да се посочи време/третираните площи/оранжериите до изсъхване на разтвора, преди отново да се влезе в тях.** |
 | --- | --- | --- |
 
 | ES | : | **Ventilar las zonas/los invernaderos tratados [bien/*durante un tiempo especificado*/hasta que se haya secado la pulverización] antes de volver a entrar.** |
@@ -298,6 +325,9 @@
 | --- | --- | --- |
 
 | PT | : | **Arejar [bem] os locais/estufas tratados [durante (*neste caso, precisar o período*)/até à secagem do pulverizado] antes de neles voltar a entrar.** |
+| --- | --- | --- |
+
+| RO | : | **A se ventila zonele/serele tratate, în întregime/(să se specifice timpul necesar)/până la uscarea produsului pulverizat, înainte de a reintra!** |
 | --- | --- | --- |
 
 | SK | : | **Pred ďalším vstupom dôkladne vyvetrajte ošetrovaný priestor/*skleník tak*, aby rozprášený roztok prípravku zaschol/uveďte potrebný čas/.** |

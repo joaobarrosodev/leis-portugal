@@ -1,5 +1,8 @@
 #### SP 1
 
+| BG | : | **Да не се замърсяват водите с този продукт или с неговата опаковка. *(Да не се почиства използваната техника в близост до повърхностни води/Да се избягва замърсяване чрез отточни канали на ферми или пътища.).*** |
+| --- | --- | --- |
+
 | ES | : | **No contaminar el agua con el producto ni con su envase. [No limpiar el equipo de aplicación del producto cerca de aguas superficiales/Evítese la contaminación a través de los sistemas de evacuación de aguas de las explotaciones o de los caminos.]** |
 | --- | --- | --- |
 
@@ -46,6 +49,9 @@
 | --- | --- | --- |
 
 | PT | : | **Não poluir a água com este produto ou com a sua embalagem. [Não limpar o equipamento de aplicação perto de águas de superfície./Evitar contaminações pelos sistemas de evacuação de águas das explorações agrícolas e estradas.]** |
+| --- | --- | --- |
+
+| RO | : | **A nu se contamina apa cu produsul sau cu ambalajul său *(a nu se curăța echipamentele de aplicare în apropierea apelor de suprafață/a se evita contaminarea prin sistemele de evacuare a apelor din ferme sau drumuri)!*** |
 | --- | --- | --- |
 
 | SK | : | **Neznečisťujte vodu prípravkom alebo jeho obalom (Nečistite aplikačné zariadenie v blízkosti povrchových vôd/Zabráňte kontaminácii prostredníctvom odtokových kanálov z poľnohospodárskych dvorov a vozoviek).** |

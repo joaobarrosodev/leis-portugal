@@ -8,11 +8,11 @@ O ensaio deve ser efectuado nos casos em que o produto fitofarmacêutico:
 
 — seja um aerossol,
 
-— seja um pó que contenha uma percentagem significativa de partículas de diâmetro < 50 µm (> 1 % em peso),
+— seja um pó que contenha uma percentagem significativa de partículas de diâmetro < 50 μm (> 1 % em peso),
 
 — se destine a ser aplicado através de aeronaves, caso a exposição por via inalatória seja relevante,
 
-— se destine a ser aplicado de forma a gerar uma percentagem significativa de partículas ou gotículas de diâmetro inferior a 50 µm (> 1 % em peso),
+— se destine a ser aplicado de forma a gerar uma percentagem significativa de partículas ou gotículas de diâmetro inferior a 50 μm (> 1 % em peso),
 
 — contenha um componente volátil (mais de 10 %).
 

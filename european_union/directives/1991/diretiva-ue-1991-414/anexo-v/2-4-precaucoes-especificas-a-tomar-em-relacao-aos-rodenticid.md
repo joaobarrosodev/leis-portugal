@@ -1,5 +1,8 @@
 ### 2.4. Precauções específicas a tomar em relação aos rodenticidas (SPr)
 
+| BG | : | **Примамките да се поставят така, че да бъде сведен до минимум риска от консумация от други животни. Блоковите примамки да се поставят така, че да не могат да бъдат разнесени от гризачи.** |
+| --- | --- | --- |
+
 | ES | : | **Los cebos deben colocarse de forma que se evite el riesgo de ingestión por otros animales. Asegurar los cebos de manera que los roedores no puedan llevárselos.** |
 | --- | --- | --- |
 
@@ -48,6 +51,9 @@
 | PT | : | **Colocar os iscos de modo a minimizar o risco de ingestão por outros animais. Fixar os iscos, para que não possam ser arrastados pelos roedores.** |
 | --- | --- | --- |
 
+| RO | : | **Momeala trebuie depozitată în condiții de securitate astfel încât să se micșoreze riscul de a fi consumată de către alte animale! A se asigura momeala astfel încât să nu poată fi mutată de către rozătoare!** |
+| --- | --- | --- |
+
 | SK | : | **Návnady sa musia umiestniť tak, aby sa k nim nedostali iné zvieratá. Zabezpečte návnady tak, aby ich hlodavce nemohli odtiahnuť.** |
 | --- | --- | --- |
 
@@ -58,6 +64,9 @@
 | --- | --- | --- |
 
 | SV | : | **Betena måste placeras så att andra djur inte kan förtära dem. Förankra betena såatt de inte kan släpas iväg av gnagare.** |
+| --- | --- | --- |
+
+| BG | : | **Третираните площи трябва да бъдат обозначени в периода на третиране. Да се посочи опасността от отравяне (първично или вторично) с антикоагуланта и да се укаже неговата противоотрова.** |
 | --- | --- | --- |
 
 | ES | : | **La zona tratada debe señalizarse durante el tratamiento. Debe advertirse del riesgo de intoxicación (primaria o secundaria) por el anticoagulante así como del antídoto correspondiente.** |
@@ -108,6 +117,9 @@
 | PT | : | **Durante o período de tratamento, marcar a zona, com menção ao perigo de envenenamento (primário ou secundário) pelo anticoagulante e indicação do antídoto deste último.** |
 | --- | --- | --- |
 
+| RO | : | **Zona de tratament trebuie marcată în timpul perioadei de aplicare! A se menționa riscul de otrăvire (principal și secundar) cu anticoagulant și antitodul specific!** |
+| --- | --- | --- |
+
 | SK | : | **Ošetrovaná plocha sa počas ošetrenia musí označiť. Musí sa uviesť nebezpečenstvo možnej otravy (primárnej alebo sekundárnej) antikoagulantami a protilátky.** |
 | --- | --- | --- |
 
@@ -118,6 +130,9 @@
 | --- | --- | --- |
 
 | SV | : | **Det behandlade området skall markeras under behandlingsperioden. Faran för förgiftning (primär eller sekundär) av antikoagulanten samt motgift skall anges.** |
+| --- | --- | --- |
+
+| BG | : | **Мъртвите гризачи да се отстраняват от третираната площ всеки ден през целия период на третиране. Да не се изхвърлят в кофи за боклук или на сметища.** |
 | --- | --- | --- |
 
 | ES | : | **Durante el tratamiento, los roedores muertos deben retirarse diariamente de la zona tratada. No tirarlos en cubos de basura ni en vertederos.** |
@@ -166,6 +181,9 @@
 | --- | --- | --- |
 
 | PT | : | **Durante o período de tratamento, remover diariamente os roedores mortos da zona de tratamento, mas sem os deitar ao lixo ou depositar em lixeiras.** |
+| --- | --- | --- |
+
+| RO | : | **Rozătoarele moarte trebuie să fie îndepărate din zona tratată în fiecare zi în timpul tratamentului! A nu se arunca în recipientele pentru gunoi sau la gropile de gunoi!** |
 | --- | --- | --- |
 
 | SK | : | **Mŕtve hlodavce treba z ošetrovanej plochy každý deň odstrániť. Nehádžte ich do odpadových nádob alebo na smetisko.** |

@@ -1,5 +1,8 @@
 ### 1.1. Riscos especiais para os seres humanos (RSh)
 
+| BG | : | **Токсичен при контакт с очите.** |
+| --- | --- | --- |
+
 | ES | : | **Tóxico en contacto con los ojos.** |
 | --- | --- | --- |
 
@@ -48,6 +51,9 @@
 | PT | : | **Tóxico por contacto com os olhos.** |
 | --- | --- | --- |
 
+| RO | : | **Toxic în contact cu ochii!** |
+| --- | --- | --- |
+
 | SK | : | **Jedovatý pri kontakte s očami.** |
 | --- | --- | --- |
 
@@ -58,6 +64,9 @@
 | --- | --- | --- |
 
 | SV | : | **Giftigt vid kontakt med ögonen.** |
+| --- | --- | --- |
+
+| BG | : | **Може да причини фотосенсибилизация.** |
 | --- | --- | --- |
 
 | ES | : | **Puede causar fotosensibilización.** |
@@ -108,6 +117,9 @@
 | PT | : | **Pode causar fotossensibilização.** |
 | --- | --- | --- |
 
+| RO | : | **Poate cauza fotosensibilitate!** |
+| --- | --- | --- |
+
 | SK | : | **Môže spôsobiť fotosenzibilizáciu.** |
 | --- | --- | --- |
 
@@ -118,6 +130,9 @@
 | --- | --- | --- |
 
 | SV | : | **Kan orsaka överkänslighet för solljus/UV-strålning.** |
+| --- | --- | --- |
+
+| BG | : | **Контактът с парите причинява изгаряния на кожата и очите, контактът с течността причинява измръзвания.** |
 | --- | --- | --- |
 
 | ES | : | **El contacto con los vapores provoca quemaduras de la piel y de los ojos; el contacto con el producto líquido provoca congelación.** |
@@ -166,6 +181,9 @@
 | --- | --- | --- |
 
 | PT | : | **O contacto com vapores do produto provoca queimaduras na pele e nos olhos; o contacto com o produto líquido provoca congelação.** |
+| --- | --- | --- |
+
+| RO | : | **Contactul cu vaporii cauzează arsuri ale pielii și ochilor, iar contactul cu lichidul cauzează degerături!** |
 | --- | --- | --- |
 
 | SK | : | **Pri kontakte s parou spôsobuje popáleniny pokožky a očí a kontakt s kvapalinou spôsobuje omrzliny.** |
