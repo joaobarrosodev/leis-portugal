@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-11-29 | Regulamento (CE) n.° 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002 |
+| 2007-02-01 | REGULAMENTO (CE) N. o 415/2004 e mais 1 ato |
