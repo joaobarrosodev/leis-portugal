@@ -1,0 +1,3 @@
+#### SECÇÃO 39
+
+As disposições da presente Convenção não comportarão qualquer limitação e em nada prejudicarão os privilégios e imunidades que já tenham sido ou possam ser concedidos por um Estado a uma organização especializada em virtude de esta ter estabelecido a sua sede ou os seus escritórios regionais no território desse Estado. A presente Convenção não poderá ser interpretada como impeditiva da celebração de acordos adicionais entre um Estado que seja Parte e uma organização especializada com vista ao ajustamento das disposições da presente Convenção, à extensão ou à limitação dos privilégios e imunidades por ela concedidos.

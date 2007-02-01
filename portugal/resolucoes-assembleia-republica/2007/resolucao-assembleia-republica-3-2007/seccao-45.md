@@ -1,0 +1,3 @@
+#### SECÇÃO 45
+
+O Secretário-Geral das Nações Unidas informará todos os Estados membros das Nações Unidas, bem como todos os Estados membros das organizações especializadas e os directores-gerais das organizações especializadas, do depósito de cada instrumento de adesão recebido nos termos do disposto na secção 41 e de todas as notificações posteriores recebidas nos termos do disposto na secção 43. O director-geral de cada organização especializada informará o Secretário-Geral das Nações Unidas e os membros da organização envolvida do depósito de qualquer instrumento de adesão depositado junto dele nos termos do disposto na secção 42.

@@ -1,0 +1,7 @@
+#### SECÇÃO 25
+
+1 - Os representantes dos membros nas reuniões convocadas pelas organizações especializadas, durante o exercício das suas funções e no decurso das suas viagens para o e do local de reunião, bem como os funcionários a que se refere a secção 18, não serão obrigados pelas autoridades territoriais a abandonar o país em que exercem as suas funções em consequência de actividades por eles exercidas na sua qualidade oficial. Porém, no caso de uma pessoa abusar do privilégio de residência, exercendo no referido país actividades sem relação com as suas funções oficiais, poderá ser obrigada pelo governo do país a abandoná-lo, sob reserva das disposições seguintes.
+
+2 - I) Os representantes dos membros ou as pessoas que gozem de imunidade diplomática nos termos da secção 21 só serão obrigados a abandonar o país desde que sejam observados os procedimentos diplomáticos aplicáveis aos enviados diplomáticos acreditados nesse país;
+
+II) No caso de um funcionário a que não se aplique o disposto na secção 21, nenhuma decisão de expulsão será tomada sem a aprovação do Ministro dos Negócios Estrangeiros do país em questão, aprovação essa que só será dada após consulta com o director-geral da organização especializada envolvida; se for aberto um processo de expulsão contra um funcionário, o director-geral da organização especializada terá o direito de intervir nesse processo em defesa da pessoa contra a qual é intentado o processo.

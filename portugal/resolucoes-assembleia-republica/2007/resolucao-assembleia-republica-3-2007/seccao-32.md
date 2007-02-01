@@ -1,0 +1,3 @@
+#### SECÇÃO 32
+
+Qualquer contestação suscitada pela interpretação ou aplicação da presente Convenção será levada perante o Tribunal Internacional de Justiça, excepto nos casos em que as partes acordem em recorrer a outro meio de resolução. Se surgir um diferendo entre uma das organizações especializadas, por um lado, e um Estado membro, por outro, será pedido parecer consultivo sobre qualquer questão de direito suscitada, em conformidade com o artigo 96.º da Carta e com o artigo 65.º do Estatuto do Tribunal e ainda com as disposições aplicáveis dos acordos celebrados entre as Nações Unidas e a organização especializada envolvida. O parecer do Tribunal será aceite pelas partes como decisivo.

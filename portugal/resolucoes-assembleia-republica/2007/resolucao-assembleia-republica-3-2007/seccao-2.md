@@ -1,0 +1,3 @@
+#### SECÇÃO 2
+
+Qualquer Estado que seja Parte na presente Convenção, no que respeita a qualquer organização especializada no âmbito da sua adesão e em relação à qual se tenha tornado aplicável a presente Convenção em virtude do disposto na secção 37, concederá àquela organização os privilégios e imunidades previstos pelas cláusulas padrão nas condições nelas especificadas, sob reserva de quaisquer modificações introduzidas nas referidas cláusulas pelas disposições do texto final (ou revisto) do anexo relativo a essa organização e transmitido em conformidade com o disposto nas secções 36 ou 38.

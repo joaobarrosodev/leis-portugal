@@ -1,0 +1,3 @@
+#### SECÇÃO 11
+
+Cada uma das organizações especializadas beneficiará, para as suas comunicações oficiais, no território de qualquer Estado que seja Parte na presente Convenção no que diga respeito a essa organização, de um tratamento não menos favorável do que aquele que é concedido pelo governo desse Estado a qualquer outro governo, incluindo a respectiva representação diplomática, em matéria de prioridades, tarifas e taxas sobre o correio, cabogramas, telegramas, radiotelegramas, telefotos, comunicações telefónicas e outras comunicações e em matéria de tarifas de imprensa para as informações à imprensa e à rádio.
