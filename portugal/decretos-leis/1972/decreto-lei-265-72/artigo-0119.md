@@ -12,8 +12,10 @@ b) Os papéis de bordo.
 
 a) Título de propriedade;
 
-b) Passaporte de embarcação, quando exigido pelo direito internacional;
+b) (Revogada.)
 
 c) Rol de matrícula.
 
 4. As embarcações de recreio ficam sujeitas ao disposto neste capítulo, sem prejuízo do que constar da respectiva legislação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2007 - Diário da República n.º 23/2007, Série I de 2007-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2007-518258), em vigor a partir de 2007-02-02
