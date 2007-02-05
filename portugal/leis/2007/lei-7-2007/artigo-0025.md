@@ -1,0 +1,15 @@
+###### Artigo 25.º — Elementos que acompanham o pedido
+
+1 - O pedido é instruído com os seguintes elementos de identificação do respectivo titular:
+
+a) Imagem facial;
+
+b) Impressões digitais;
+
+c) Assinatura;
+
+d) Altura.
+
+2 - Na captação da imagem facial e das impressões digitais do titular do pedido devem ser observados os requisitos técnicos e de segurança fixados por portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa e da justiça.
+
+3 - A recolha e a verificação de dados relativos à imagem facial, às impressões digitais, à assinatura e à altura só podem ser feitas no serviço de recepção e por funcionário ou agente devidamente credenciado pela DGRN ou, no caso de o serviço de recepção funcionar em posto ou secção consular, por funcionário ou agente devidamente credenciado pela Direcção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.

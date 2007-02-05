@@ -1,0 +1,15 @@
+###### Artigo 33.º — Cancelamento
+
+1 - O pedido de cancelamento do cartão de cidadão deve ser efectuado no prazo de 10 dias após o conhecimento da perda, destruição, furto ou roubo e implica o cancelamento dos mecanismos de autenticação associados ao cartão de cidadão, bem como a revogação dos certificados digitais.
+
+2 - O pedido de cancelamento pode ser feito presencialmente ou por via telefónica junto de qualquer serviço de recepção ou junto do serviço de apoio ao cidadão, bem como por via electrónica, nos termos a regulamentar por portaria do membro responsável pela área da justiça.
+
+3 - Em caso de dúvida sobre a identidade do requerente, o pedido de cancelamento pode ser recusado ou deferido após prestação de prova complementar.
+
+4 - Sem prejuízo da possibilidade de revogação, os mecanismos de autenticação associados ao cartão de cidadão e os certificados digitais são oficiosamente cancelados no fim do prazo de validade do cartão.
+
+5 - O cartão de cidadão, os certificados digitais e os mecanismos de autenticação associados ao cartão de cidadão são cancelados nos casos de perda de nacionalidade e de morte do titular.
+
+6 - Se o titular é menor, interdito ou inabilitado por anomalia psíquica, o prazo referido no n.º 1 conta-se a partir da data em que a pessoa que exerce o poder paternal, a tutela ou a curatela teve conhecimento da perda, destruição, furto ou roubo.
+
+7 - Nas situações de incapacidade ou justificado impedimento do titular do cartão de cidadão, o pedido de cancelamento pode ser feito por terceiro, nos termos a regulamentar na portaria prevista no n.º 2.
