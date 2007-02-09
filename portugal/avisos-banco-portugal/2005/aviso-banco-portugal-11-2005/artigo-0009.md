@@ -8,19 +8,19 @@ a) Nome completo e assinatura;
 
 b) Data de nascimento;
 
-c) Naturalidade;
+c) Nacionalidade;
 
-d) Nacionalidade;
+d) Morada completa;
 
-e) Filiação;
+e) Profissão e entidade patronal, quando existam;
 
-f) Morada completa;
+f) Cargos públicos que exerçam;
 
-g) Profissão e entidade patronal;
+g) Tipo, número, data e entidade emitente do documento de identificação;
 
-h) Cargos públicos que exerçam;
+h) (Eliminada.)
 
-i) Tipo, número, data e entidade emitente do documento de identificação;
+i) (Eliminada.)
 
 2) No caso de pessoas colectivas:
 
@@ -40,4 +40,6 @@ f) Identidade dos titulares dos órgãos de gestão da pessoa colectiva;
 
 4) No caso de contas tituladas por estabelecimentos individuais de responsabilidade limitada ou por centros de interesses colectivos sem personalidade jurídica, designadamente condomínios de imóveis em regime de propriedade horizontal e patrimónios autónomos, contratadas nos termos da lei geral, é aplicável o regime previsto no n.º 2), com as necessárias adaptações;
 
-5) Para efeitos do presente aviso, são considerados titulares de cargos públicos, designadamente, os membros dos órgãos de soberania, os membros dos órgãos de natureza executiva da administração central, regional e local e os membros dos órgãos de gestão de entidades integradas na administração indirecta do Estado.
+5)  Para efeitos do presente aviso são considerados titulares de cargos públicos, designadamente, os membros dos órgãos de soberania e os membros dos órgãos de natureza executiva da administração central, regional e local e de entidades integradas na administração indirecta do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Aviso do Banco de Portugal n.º 2/2007 - Diário da República n.º 28/2007, Série I de 2007-02-08](https://diariodarepublica.pt/dr/detalhe/aviso-banco-portugal/2-2007-518200), em vigor a partir de 2007-02-09

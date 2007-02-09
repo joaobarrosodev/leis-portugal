@@ -14,7 +14,7 @@
 
 #### Secção I — Princípios gerais
 
-[Artigo 4.º — Requisitos dos documentos comprovativos](artigo-0004.md)
+[Artigo 4.º — Requisitos e utilização dos comprovativos](artigo-0004.md)
 
 [Artigo 5.º — Recolha e conservação de documentos](artigo-0005.md)
 
