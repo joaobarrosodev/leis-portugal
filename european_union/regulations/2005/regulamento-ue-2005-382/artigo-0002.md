@@ -38,7 +38,7 @@ c) O fabrico de concentrados de proteínas.
 
 5. «Mistura», um produto destinado ao consumo animal que contenha forragens secas, que tenham sido secas e/ou trituradas pela empresa de transformação, e suplementos.
 
-6. «Parcelas agrícolas», as parcelas identificadas em conformidade com o sistema de identificação das parcelas agrícolas do sistema integrado de gestão e de controlo, referido nos artigos 18.º e 20.º do Regulamento (CE) n.º 1782/2003 e no artigo 6.º do Regulamento (CE) n.º 796/2004 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/99f3d49c-e15a-4491-94fb-732c12f486c4.0016.03/DOC_1#E0005)).
+6. «Parcelas agrícolas», as parcelas identificadas em conformidade com o sistema de identificação das parcelas agrícolas do sistema integrado de gestão e de controlo, referido nos artigos 18.º e 20.º do Regulamento (CE) n.º 1782/2003 e no artigo 6.º do Regulamento (CE) n.º 796/2004 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#E0005)).
 
 7. «Pedido de ajuda único», o pedido de ajuda referido no artigo 22.º do Regulamento (CE) n.º 1782/2003 e nos artigos 12.º e 14.º do Regulamento (CE) n.º 796/2004.
 
