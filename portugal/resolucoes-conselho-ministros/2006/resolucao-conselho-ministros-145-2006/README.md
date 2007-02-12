@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-10-31 | Resolução do Conselho de Ministros n.º 145/2006 |
+| 2007-02-12 | Resolução do Conselho de Ministros n.º 18/2007 |
