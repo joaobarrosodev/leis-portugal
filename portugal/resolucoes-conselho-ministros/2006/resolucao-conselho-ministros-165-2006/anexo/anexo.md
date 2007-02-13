@@ -10,9 +10,11 @@ Entre o primeiro outorgante, Estado Português, neste acto representado pelo [Mi
 
 (D) Através do [Decreto-Lei n.º 152/2006](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2006-539251), de 3 de Agosto, foram aprovadas as Bases da Concessão;
 
-(E) O Governo Português aprovou a minuta do Contrato de Concessão, através da Resolução do Conselho de Ministros n.º [ ] de [ ];
+(E) O Despacho Conjunto dos Senhores Ministros de Estado e das Finanças, das Obras Públicas, Transportes e Comunicações e do Trabalho e da Solidariedade Social, de [ ], proferido na sequência do recurso hierárquico interposto pela adjudicatária, determinou a inclusão de uma cláusula destinada a regular os efeitos do deslocamento das lajes de cobertura dos silos ocorrido em 18 e 19 de Maio de 2006;
 
-(F) O [ ], Senhor [ ], o [ ], Senhor [ ] e o [ ], Senhor, foram designados representantes do Concedente nos termos do artigo [ ] do Decreto Lei n.º [ ] de [ ], e o Senhor [ ] é representante da Concessionária, na sua qualidade de [ ];
+(F) O Governo Português aprovou a minuta do Contrato de Concessão, através da Resolução do Conselho de Ministros n.º [ ] de [ ];
+
+> Alterado pelo/a [Declaração de Rectificação n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/12-2007-517666), publicado em 2007-02-13.
 
 (G) O [ ], Senhor [ ], o [ ], Senhor [ ] e o Senhor [ ], foram designados representantes do Concedente nos termos do artigo [ ] do Decreto-Lei n.º [ ] de [ ], e o Senhor [ ] é representante da Concessionária, na sua qualidade de [ ];
 
