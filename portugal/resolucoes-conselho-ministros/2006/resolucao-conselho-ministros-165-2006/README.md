@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-15 | Resolução do Conselho de Ministros n.º 165/2006 |
+| 2007-02-13 | Declaração de Rectificação n.º 12/2007 e mais 1 ato |
