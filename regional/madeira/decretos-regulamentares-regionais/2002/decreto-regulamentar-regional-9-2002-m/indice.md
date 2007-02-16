@@ -24,11 +24,11 @@
 
 [Artigo 9.º — Gabinete de Estudos e Planeamento](artigo-0009.md)
 
-[Artigo 10.º — Divisão de Serviços Jurídicos e Administrativos](artigo-0010.md)
+[Artigo 10.º — Divisão de Serviços Administrativos](artigo-0010.md)
 
-[Artigo 11.º — Secção de Pessoal, Economato e Contabilidade](artigo-0011.md)
+[Artigo 11.º — Secção de Assuntos Gerais e Pessoal](artigo-0011.md)
 
-[Artigo 12.º — Secção de Expediente e Assuntos Gerais](artigo-0012.md)
+[Artigo 12.º — Secção de Contabilidade e Aprovisionamento](artigo-0012.md)
 
 ### Capítulo III — Do pessoal
 
@@ -41,5 +41,7 @@
 [Artigo 15.º — Disposição transitória](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 2 do artigo 13.º)](anexo/anexo.md)

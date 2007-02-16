@@ -14,4 +14,6 @@ d) Proceder à avaliação de acções requeridas;
 
 e) Assegurar a interligação com o Observatório Europeu da Droga.
 
-3 - O GEP é dirigido por um chefe de divisão.
+3 - O GEP é dirigido por um chefe de divisão, cargo de direcção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2007/M - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2007-518019), em vigor a partir de 2007-02-16

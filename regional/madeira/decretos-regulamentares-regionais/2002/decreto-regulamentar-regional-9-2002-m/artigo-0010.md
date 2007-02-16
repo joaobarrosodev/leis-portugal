@@ -1,15 +1,29 @@
-###### Artigo 10.º — Divisão de Serviços Jurídicos e Administrativos
+###### Artigo 10.º — Divisão de Serviços Administrativos
 
-1 - A Divisão de Serviços Jurídicos e Administrativos, abreviadamente designada por DSJA, é o órgão ao qual compete prestar o apoio jurídico e executar as actividades relativas à gestão corrente dos recursos humanos, materiais e financeiros afectos ao SRPT.
+1 - A Divisão de Serviços Administrativos, abreviadamente designada por DSA, é o órgão ao qual compete executar as actividades relativas à gestão dos recursos financeiros, humanos e materiais afectos ao SRPT.
 
-2 - Cabe em especial à DSJA:
+2 - Compete, em especial, à DSA:
 
-a) Prestar apoio jurídico, designadamente emissão de pareceres e estudos jurídicos;
+a) Assegurar a coordenação do expediente e arquivo gerais;
 
-b) Assegurar a coordenação do expediente e arquivo gerais;
+b) Assegurar os serviços de atendimento ao público;
 
-c) Colaborar na elaboração do orçamento da SRAS na parte respeitante ao SRPT e proceder à respectiva execução, assegurando os procedimentos contabilísticos;
+c) Colaborar na elaboração do orçamento da SRAS, na parte respeitante ao SRPT, e proceder à respectiva execução e controlo orçamental;
 
-d) Acompanhar e proceder à execução dos processos de aquisição de bens e serviços e efectuar o respectivo cadastro patrimonial;
+d) Promover o acompanhamento, execução e controlo dos investimentos do Plano, na parte respeitante ao SRPT;
 
-e) Assegurar a execução dos procedimentos de gestão de pessoal afecto ao SRPT.
+e) Acompanhar e promover os procedimentos de aquisição de bens e serviços necessários ao funcionamento do SRPT e efectuar o respectivo cadastro patrimonial;
+
+f) Promover a gestão dos recursos materiais, logísticos e informáticos afectos ao SRPT;
+
+g) Assegurar a execução dos procedimentos de gestão de pessoal afecto ao SRPT, designadamente recrutamento e selecção, mobilidade e aposentação, promovendo a actualização do registo biográfico dos funcionários e agentes.
+
+3 - A DSA é dirigida por um chefe de divisão, cargo de direcção intermédia de 2.º grau.
+
+4 - A DSA integra:
+
+a) A Secção de Assuntos Gerais e Pessoal;
+
+b) A Secção de Contabilidade e Aprovisionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2007/M - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2007-518019), em vigor a partir de 2007-02-16

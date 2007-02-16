@@ -12,8 +12,10 @@ d) A Direcção de Serviços de Prevenção;
 
 e) O Gabinete de Estudos e Planeamento;
 
-f) A Divisão de Serviços Jurídicos e Administrativos.
+f) A Divisão de Serviços Administrativos.
 
 2 - A Direcção de Serviços de Prevenção integra a Divisão de Prevenção e o Gabinete de Informação e Prevenção.
 
-3 - A Divisão de Serviços Jurídicos e Administrativos integra a Secção de Pessoal, Economato e Contabilidade e a Secção de Expediente e Assuntos Gerais.
+3 - A Divisão de Serviços Administrativos integra a Secção de Assuntos Gerais e Pessoal e a Secção de Contabilidade e Aprovisionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2007/M - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2007-518019), em vigor a partir de 2007-02-16

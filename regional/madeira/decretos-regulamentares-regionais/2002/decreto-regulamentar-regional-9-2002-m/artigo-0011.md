@@ -1,13 +1,15 @@
-###### Artigo 11.º — Secção de Pessoal, Economato e Contabilidade
+###### Artigo 11.º — Secção de Assuntos Gerais e Pessoal
 
-A Secção de Pessoal, Economato e Contabilidade é o serviço da DSJA para as áreas de pessoal, economato e contabilidade ao qual compete:
+1 - A Secção de Assuntos Gerais e Pessoal, abreviadamente designada por SAP, é o serviço de execução administrativa da DSA para as áreas de expediente, arquivo geral e recursos humanos.
 
-a) Organizar e executar todos os procedimentos relativos à gestão do pessoal, designadamente os processos de recrutamento, promoção, mobilidade e aposentação, mantendo o adequado registo biográfico e respectiva actualização;
+2 - Cabe, em especial, à SAP:
 
-b) Efectuar o processamento dos vencimentos e outras remunerações e abonos;
+a) Organizar e executar os procedimentos de gestão de recursos humanos, designadamente recrutamento e selecção, mobilidade e aposentação, promovendo a actualização do registo biográfico dos funcionários e agentes;
 
-c) Organizar e executar os procedimentos de aquisição de bens e serviços e manter o cadastro patrimonial dos bens móveis afectos ao SRPT;
+b) Assegurar a execução do expediente e arquivo gerais;
 
-d) Organizar e executar os procedimentos administrativos e contabilísticos de processamento de despesas de aquisição de bens e serviços;
+c) Assegurar os serviços de atendimento ao público e de reprografia;
 
-e) Acompanhar a elaboração da proposta de orçamento anual da SRAS na parte que respeita ao SRPT e proceder à execução das respectivas alterações orçamentais.
+d) Coordenar a actividade do pessoal auxiliar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2007/M - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2007-518019), em vigor a partir de 2007-02-16

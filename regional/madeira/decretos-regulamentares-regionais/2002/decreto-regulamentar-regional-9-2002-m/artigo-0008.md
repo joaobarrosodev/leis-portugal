@@ -14,4 +14,6 @@ d) Criar e dinamizar o Centro de Recursos, nomeadamente biblioteca, mediateca e 
 
 e) Proceder à concepção técnica e gráfica de materiais, projectos e campanhas.
 
-3 - O GIP é dirigido por um chefe de divisão.
+3 - O GIP é dirigido por um chefe de divisão, cargo de direcção intermédia de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2007/M - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2007-518019), em vigor a partir de 2007-02-16
