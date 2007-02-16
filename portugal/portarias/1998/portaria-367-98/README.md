@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-08-21 | leis-portugal (ato por identificar) |
 | 2005-10-22 | Portaria n.º 1097/2005 |
+| 2007-02-16 | Decreto-Lei n.º 35/2007 |
