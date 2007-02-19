@@ -12,10 +12,12 @@
 
 [Artigo 5.º — Factos geradores de sinistro](artigo-0005.md)
 
-[Artigo 6.º — Contrato de seguro](artigo-0006.md)
+[Artigo 6.º — Garantia do Estado](artigo-0006.md)
 
-[Artigo 7.º — Garantia do Estado](artigo-0007.md)
+[Artigo 7.º — Apólices e prémios](artigo-0007.md)
 
 [Artigo 8.º — Indemnizações e recuperações](artigo-0008.md)
 
 [Artigo 9.º — Disposição final](artigo-0009.md)
+
+[Assinatura](assinatura.md)

@@ -1,9 +1,19 @@
-###### Artigo 6.º — Contrato de seguro
+###### Artigo 6.º — Garantia do Estado
 
-1 - Os contratos de seguro de investimento são celebrados pela COSEC, em nome e por conta e ordem do Estado.
+1 - Pode beneficiar da garantia do Estado para o seguro dos riscos de investimento português no estrangeiro, nos termos estabelecidos neste decreto-lei, qualquer seguradora autorizada a exercer a actividade em Portugal nos ramos 'Crédito' e 'Caução', estando o acesso dependente de um procedimento prévio de selecção e de contratualização com o Estado.
 
-2 - A promessa do seguro previsto neste diploma pode ser emitida por prazo não superior a um ano e só será válida depois de obtida a promessa de garantia do Estado.
+2 - A autorização de garantias e promessas de garantia do Estado é da competência do Ministro das Finanças.
 
-3 - As condições gerais e especiais das apólices dos contratos de seguro de investimento bem como o respectivo tarifário são aprovados por despacho conjunto dos Ministros dos Negócios Estrangeiros, das Finanças e da Economia, mediante proposta da COSEC - Companhia de Seguro de Créditos, S. A., e parecer do Conselho de Garantias Financeiras.
+3 - As garantias e promessas de garantia do Estado são apresentadas pela seguradora ao Conselho de Garantias Financeiras à Exportação e ao Investimento para análise e proposta de decisão a submeter ao Ministro das Finanças.
 
-4 - No que respeita às propostas de política de cobertura por país, aplicar-se-á ao seguro de investimento o disposto no Decreto-Lei n.º 126/91, de 22 de Março, sendo as deliberações do Conselho de Garantias Financeiras remetidas também ao Ministro dos Negócios Estrangeiros.
+4 - A emissão de garantias e promessas de garantia é da competência da Direcção-Geral do Tesouro, que, para o efeito, emite o respectivo documento, no qual constam, designadamente, a entidade que autorizou a garantia ou a promessa, o número da garantia ou a promessa, a identificação da seguradora, do segurado, da empresa estrangeira a que se destina o investimento, do país de destino onde se realiza o investimento, o montante garantido em termos de investimento inicial e o tipo de seguro garantido.
+
+5 - A promessa de seguro que beneficie de garantia do Estado não pode ser emitida por prazo superior a um ano.
+
+6 - Compete à Direcção-Geral do Tesouro informar previamente sobre o cabimento de cada operação de garantia e promessa de garantia no limite máximo fixado, para cada ano, na lei do orçamento.
+
+7 - Compete a cada seguradora remeter à Direcção-Geral do Tesouro, a pedido desta última, a previsão, para o ano seguinte, das garantias do Estado a conceder e dos montantes das indemnizações decorrentes das operações garantidas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 31/2007 - Diário da República n.º 32/2007, Série I de 2007-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2007-517996), em vigor a partir de 2007-02-19
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 51/2006 - Diário da República n.º 52/2006, Série I-A de 2006-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2006-667484)
