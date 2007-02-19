@@ -1,0 +1,7 @@
+###### Artigo 3.º — Âmbito subjectivo
+
+1 - O sistema nacional de compras públicas (SNCP), além da ANCP e das unidades ministeriais de compras (UMC), integra entidades compradoras vinculadas e entidades compradoras voluntárias.
+
+2 - Integram o SNCP, na qualidade de entidades compradoras vinculadas, os serviços da administração directa do Estado e os institutos públicos.
+
+3 - Podem integrar o SNCP, na qualidade de entidades compradoras voluntárias, entidades da administração autónoma e do sector empresarial público, mediante a celebração de contrato de adesão com a ANCP.
