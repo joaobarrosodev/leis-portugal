@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Salvaterra de Magos (processo n.º 4285-DGRF), pelo período de seis anos, e transferida a sua gestão para a Associação de Caçadores e Pescadores de Salvaterra de Magos, com o número de pessoa colectiva 506988619, com sede no Bairro Chesal, lote 53, 2120-052 Salvaterra de Magos.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Salvaterra de magos, Muje, Foros de Salvaterra de Magos, Granho, Glória do Ribatejo e Marinhais, município de Salvaterra de Magos, com a área de 3299 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Salvaterra de Magos, Muje, Foros de Salvaterra de Magos, Granho, Glória do Ribatejo e Marinhais, município de Salvaterra de Magos, com a área de 3240 ha.
+
+> Alterado pelo/a [Portaria n.º 204/2007](https://diariodarepublica.pt/dr/detalhe/portaria/204-2007-517994), publicado em 2007-02-14.
 
 3.º De acordo com o estabelecido no artigo 15.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
