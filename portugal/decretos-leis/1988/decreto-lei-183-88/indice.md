@@ -46,7 +46,7 @@
 
 [Artigo 17.º — Indemnizações e recuperações](artigo-0017.md)
 
-[Artigo 18.º — Comissão Nacional das Garantias de Créditos](artigo-0018.md)
+[Artigo 18.º — Conselho de Garantias Financeiras à Exportação e ao Investimento](artigo-0018.md)
 
 [Artigo 19.º — Mediação](artigo-0019.md)
 

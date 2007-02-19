@@ -1,14 +1,22 @@
 ###### Artigo 16.º — Apólices e prémios
 
-1 - As condições gerais e especiais, bem como as tarifas de prémios dos contratos de seguro a celebrar com prévia garantia do Estado, são aprovadas por despacho conjunto dos Ministros das Finanças e da Economia, mediante proposta da COSEC e parecer do Conselho de Garantias Financeiras.
+1 - As condições gerais e especiais das apólices, bem como as tarifas de prémios dos contratos de seguro, a celebrar com a garantia do Estado, são aprovadas por despacho conjunto dos ministros responsáveis pela área das finanças e da economia, mediante proposta da seguradora e parecer do Conselho de Garantias Financeiras à Exportação e ao Investimento.
 
-2 - Os prémios dos contratos de seguro a celebrar com garantia do Estado deverão ser calculados com base no capital seguro e terão em consideração o prazo total em risco, a avaliação do risco coberto, quanto ao devedor e ao respectivo país, e a qualidade da cobertura.
+2 - Os prémios dos contratos de seguro a celebrar com a garantia do Estado, de acordo com as regras internacionais sobre a matéria, quando aplicáveis, devem ser calculados, designadamente, com base no capital seguro e ter em consideração o prazo total em risco, a avaliação do risco coberto, quanto ao devedor e ao respectivo país, e a qualidade da cobertura.
 
-3 - Nos seguros a celebrar pela COSEC com a garantia do Estado, os prémios cobrados revertem a favor do Estado, na proporção da garantia concedida.
+3 - Nos termos do artigo 7.º do Decreto-Lei n.º 51/2006, de 14 de Março, a Direcção-Geral do Tesouro cobra à seguradora uma percentagem do prémio definido nos termos do número anterior.
 
-4 - A COSEC receberá uma comissão de gestão dos riscos garantidos pelo Estado, a fixar por despacho conjunto dos Ministros das Finanças e da Economia.
+4 - Mediante contrato a celebrar entre o Estado, através da Direcção-Geral do Tesouro, e a seguradora, após consulta ao Conselho de Garantias Financeiras à Exportação e ao Investimento, são definidos, designadamente:
 
-5 - A comissão de gestão definida no número anterior poderá ser calculada sobre o prémio simples, ou, em alternativa, poderá ser composta por uma parcela fixa, destinada a cobrir os encargos de estrutura e de funcionamento corrente, e por uma parcela variável, calculada sobre os prémios aplicáveis de acordo com o tarifário em vigor.
+a) A percentagem do prémio a cobrar pela Direcção-Geral do Tesouro à seguradora;
+
+b) Os termos e condições da recuperação de créditos garantidos;
+
+c) Os termos e condições do acompanhamento das matérias internacionais, incluindo as notificações às operações de crédito à exportação.
+
+5 - Os eventuais encargos que resultem do contrato celebrado ao abrigo do número anterior são suportados pela Direcção-Geral do Tesouro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31/2007 - Diário da República n.º 32/2007, Série I de 2007-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2007-517996), em vigor a partir de 2007-02-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/99 - Diário da República n.º 137/1999, Série I-A de 1999-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1999-309002), em vigor a partir de 1999-06-20
 
