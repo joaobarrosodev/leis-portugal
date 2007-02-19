@@ -4,10 +4,10 @@
 
 a) Ocupar a totalidade de um ou mais edifícios de reconhecido valor arquitectónico, histórico ou artístico, ou com características próprias do meio rural onde se insere;
 
-b) Não possuir menos de 10 nem mais de 30 quartos ou suítes;
+b) Não possuir menos de 10 quartos;
 
 c) Dispor de instalações, equipamento e mobiliário de boa qualidade e característico da região, oferecendo aspecto geral e ambiente agradáveis.
 
-2 - As suítes dos hotéis rurais não podem dispor de mais de um quarto de dormir.
+2 - As unidades de alojamento dos hotéis rurais devem dispor de uma casa de banho simples privativa, salvo se se tratar de edifícios antigos de valor arquitectónico que não permitam a realização das obras necessárias sem pôr em risco a sua segurança ou cujas obras tenham um custo economicamente incomportável em consequência das características do edifício.
 
-3 - As unidades de alojamento dos hotéis rurais devem dispor de uma casa de banho simples privativa, salvo se se tratar de edifícios antigos de valor arquitectónico que não permitam a realização das obras necessárias sem pôr em risco a sua segurança ou cujas obras tenham um custo economicamente incomportável em consequência das características do edifício.
+> Alterado pelo/a [Decreto Regulamentar n.º 5/2007 - Diário da República n.º 32/2007, Série I de 2007-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2007-517997), em vigor a partir de 2007-02-19

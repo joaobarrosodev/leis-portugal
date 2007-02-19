@@ -118,4 +118,6 @@
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 3 do artigo 1.º)](anexo/anexo.md)
