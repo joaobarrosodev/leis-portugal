@@ -20,7 +20,7 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 
 5.º (Revogado.)
 
-6.º A taxa do ISP aplicável ao gasóleo de aquecimento, classificado pelo código NC 2710 19 45, é igual a (euro) 91,44 por 1000 l.
+6.º (Revogado.)
 
 7.º A taxa do ISP aplicável ao gasóleo colorido e marcado, classificado pelos códigos NC 2710 19 41 a 2710 19 49, é igual a (euro) 77,51 por 1000 l.
 
@@ -39,3 +39,5 @@ Manda o Governo, pelos Ministros de Estado e das Finanças e da Economia e da In
 Em 31 de Maio de 2005.
 
 > Alterado pelo/a [Portaria n.º 75-A/2006 - Diário da República n.º 13/2006, 1º Suplemento, Série I-B de 2006-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/75-a-2006-475904), em vigor a partir de 2006-01-19
+
+> Alterado pelo/a [Portaria n.º 211/2007 - Diário da República n.º 38/2007, Série I de 2007-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/211-2007-517825), em vigor a partir de 2007-02-23
