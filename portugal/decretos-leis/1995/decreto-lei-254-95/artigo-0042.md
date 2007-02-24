@@ -13,3 +13,5 @@
 6 - O recrutamento do pessoal técnico de segurança e auxiliar é feito de entre indivíduos habilitados com a escolaridade obrigatória e que demonstrem possuir especiais aptidões para o exercício de funções no SIEDM.
 
 7 - Sem prejuízo do disposto nos números anteriores e a título excepcional, podem prestar serviço no SIEDM indivíduos que se encontrem na situação de reserva, reforma ou aposentação.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

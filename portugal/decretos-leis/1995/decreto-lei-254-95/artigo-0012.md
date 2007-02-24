@@ -19,3 +19,5 @@ d) O director-geral e os directores-gerais-adjuntos do SIEDM.
 5 - Ao Ministro da Defesa Nacional compete aprovar, por despacho, as normas de funcionamento do conselho, ouvidos os seus membros.
 
 6 - O secretariado do conselho é assegurado por um elemento do Gabinete do Ministro da Defesa Nacional, para esse efeito designado.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

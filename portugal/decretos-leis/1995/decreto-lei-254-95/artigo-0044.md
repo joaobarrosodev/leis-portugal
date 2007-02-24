@@ -17,3 +17,5 @@ f) É aplicável aos estagiários já vinculados ao Estado a opção remunerató
 2 - Atenta a natureza e especificidade das funções a desempenhar, poderá o Ministro da Defesa Nacional sob proposta do director-geral, dispensar total ou parcialmente a frequência do estágio para ingresso nas carreiras referidas no número anterior.
 
 3 - Os funcionários e agentes que injustificadamente requeiram a cessação de funções, a qualquer título, antes de decorridos dois anos do provimento referido na alínea d) do n.º 1, devem indemnizar o SIEDM pelos encargos ocasionados pela sua frequência do estágio.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

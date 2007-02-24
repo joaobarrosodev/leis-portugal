@@ -25,3 +25,5 @@ j) Exercer o poder disciplinar, dentro dos limites que a lei determinar;
 k) Orientar a elaboração do orçamento do SIEDM;
 
 l) Elaborar o relatório anual de actividades do SIEDM.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

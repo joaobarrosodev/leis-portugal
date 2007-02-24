@@ -9,3 +9,5 @@
 4 - O acordo a que se refere o número anterior carece de aprovação do Ministro da Defesa Nacional e do membro do Governo que superintender nos serviços sociais.
 
 5 - O SIEDM não é abrangido pelo disposto no artigo 4.º do Decreto-Lei n.º 118/83, de 25 de Fevereiro, ficando sujeito ao regime aplicável aos serviços dotados de, apenas, autonomia administrativa.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

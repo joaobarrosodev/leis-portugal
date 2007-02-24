@@ -7,3 +7,5 @@
 3 - Serão criados no quadro de pessoal da Secretaria-Geral do Ministério da Defesa Nacional os lugares necessários para execução do estabelecido no número anterior, os quais serão extintos à medida que vagarem.
 
 4 - A criação dos lugares referida no número anterior será feita por portaria conjunta dos Ministros da Defesa Nacional e das Finanças, produzindo efeitos a partir das datas em que os agentes para quem são destinados os lugares cessem funções no SIEDM.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

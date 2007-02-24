@@ -19,3 +19,5 @@ g) Apresentar declaração do património e dos rendimentos, nos termos previsto
 2 - O requisito especial de provimento previsto na alínea b) do número anterior não se aplica ao recrutamento dos lugares de pessoal dirigente.
 
 3 - As declarações a que se refere a alínea g) do n.º 1 são apresentadas antes do início das funções e fazem parte do processo individual de cada funcionário ou agente, que fica sujeito ao regime de confidencialidade previsto no artigo 9.º
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

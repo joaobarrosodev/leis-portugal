@@ -13,3 +13,5 @@ d) Estudar e propor a adopção de mecanismos de colaboração com o Serviço de
 e) Comunicar às entidades competentes para a investigação criminal e para o exercício da acção penal os factos configuráveis como ilícitos criminais, salvaguardado o que na lei se dispõe sobre segredo de Estado;
 
 f) Comunicar às entidades competentes, nos termos da lei, as notícias e informações de que tenha conhecimento e respeitantes à segurança do Estado e à prevenção e repressão da criminalidade.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24

@@ -13,3 +13,5 @@
 6 - O provimento por contrato é da competência do director-geral do SIEDM.
 
 7 - Quando a designação recair em deficiente das Forças Armadas, serão aplicáveis as disposições legais relativas à acumulação das remunerações com as pensões, tal como previsto no artigo 13.º do Decreto-Lei n.º 43/76, de 20 de Janeiro, na redacção que lhe foi conferida pelo Decreto-Lei n.º 203/87, de 16 de Maio.
+
+> Revogado pelo/a Artigo 72.º do/a [Lei n.º 9/2007 - Diário da República n.º 35/2007, Série I de 2007-02-19](https://diariodarepublica.pt/dr/detalhe/lei/9-2007-517985), em vigor a partir de 2007-02-24
