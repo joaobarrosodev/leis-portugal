@@ -54,6 +54,8 @@
 
 [Artigo 20.º-A — Substituição das provas](artigo-0020-a.md)
 
+[Artigo 20.º-B — Acesso ao curso de Medicina](artigo-0020-b.md)
+
 [Artigo 21.º — Competências da CNAES em matéria de provas de ingresso](artigo-0021.md)
 
 #### Secção III — Pré-requisitos
@@ -98,7 +100,7 @@
 
 [Artigo 37.º — Guia do ensino superior](artigo-0037.md)
 
-[Artigo 38.º — Guias para o acesso ao ensino superior](artigo-0038.md)
+[Artigo 38.º — Informação sobre o acesso ao ensino superior](artigo-0038.md)
 
 [Artigo 39.º — Internet](artigo-0039.md)
 

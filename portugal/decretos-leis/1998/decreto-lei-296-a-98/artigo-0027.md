@@ -18,4 +18,8 @@ b) Os pares estabelecimento/curso cujas especiais características justifiquem a
 
 4 - A portaria a que se refere o número anterior fixa as normas gerais a que deve obedecer o processo de avaliação de capacidade para a frequência, selecção e de seriação dos candidatos.
 
+5 - A apresentação da candidatura ao concurso nacional pode ser realizada através da Internet.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 45/2007 - Diário da República n.º 39/2007, Série I de 2007-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2007-517833), em vigor a partir de 2007-02-28
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2003 - Diário da República n.º 32/2003, Série I-A de 2003-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), em vigor a partir de 2003-02-12
