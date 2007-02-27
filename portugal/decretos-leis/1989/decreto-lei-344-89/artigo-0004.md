@@ -8,18 +8,22 @@ b) Professores do ensino básico;
 
 c) Professores do ensino secundário.
 
-2 - A formação dos professores do ensino básico diversifica-se nas seguintes modalidades e em correspondência com o grau de polivalência docente definida na [Lei n.º 46/86](https://diariodarepublica.pt/dr/detalhe/lei/46-1986-222418), de 14 de Outubro:
+2 - (Revogado.)
 
-a) Professores para o 1.º ciclo do ensino básico;
+3 - (Revogado.)
 
-b) Professores para o 2.º ciclo do ensino básico;
+4 - (Revogado.)
 
-c) Professores para o 3.º ciclo do ensino básico.
+5 - (Revogado.)
 
-3 - Os professores que adquirirem formação para a docência no 2.º ciclo do ensino básico ficam também profissionalmente qualificados para a docência no 1.º ciclo do ensino básico.
+6 - (Revogado.)
 
-4 - Os professores que adquirirem formação para a docência no 3.º ciclo do ensino básico ficam também profissionalmente qualificados para a docência no 2.º ciclo do ensino básico.
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.
 
-5 - Os professores do ensino secundário poderão também ficar profissionalmente qualificados para a docência do 3.º ciclo do ensino básico.
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.
 
-6 - A possibilidade de mobilidade dos docentes referida nos números anteriores exercer-se-á à medida que os respectivos cursos estejam organizados e aprovados com essa finalidade.
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.

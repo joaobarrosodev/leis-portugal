@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Formação de professores do 1.º ciclo do ensino básico
 
-A formação inicial de professores do 1.º ciclo do ensino básico é realizada em escolas superiores de educação ou em universidades com unidades de formação próprias, que, para o efeito, conferem o grau de bacharel em Ensino.
+(Revogado.)
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.

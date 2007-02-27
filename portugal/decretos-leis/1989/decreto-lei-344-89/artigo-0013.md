@@ -1,3 +1,5 @@
 ###### Artigo 13.º — Formação de professores do 3.º ciclo do ensino básico
 
-A formação inicial dos professores do 3.º ciclo do ensino básico é realizada em universidades com unidades de formação próprias, que, para o efeito, conferem o grau de licenciado em Ensino, com a indicação da disciplina ou grupo de disciplinas de docência.
+(Revogado.)
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.

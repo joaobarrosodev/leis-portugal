@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Formação de professores do ensino secundário
 
-A formação inicial dos professores do ensino secundário é realizada em universidades com unidades próprias de formação, que, para o efeito, conferem o grau de licenciado em Ensino, com a indicação da disciplina ou disciplinas de docência.
+(Revogado.)
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 43/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2007-517819), publicado em 2007-02-22.
