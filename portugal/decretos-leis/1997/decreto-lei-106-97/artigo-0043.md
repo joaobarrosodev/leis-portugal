@@ -1,3 +1,5 @@
 ###### Artigo 43.º — Estágios
 
-O pessoal que actualmente, nos termos da lei, se encontre em regime de estágio no ex-IPPAA, em áreas integradas na DGV, prossegue o estágio neste organismo.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

@@ -1,7 +1,5 @@
 ###### Artigo 35.º — Corpo Nacional de Inspecção Sanitária
 
-1 - É criado o Corpo Nacional de Inspecção Sanitária, constituído pelos médicos veterinários e auxiliares de inspecção sanitária vinculados à função pública e pelos acreditados pela DGV.
+(Revogado.)
 
-2 - As suas competências são as constantes dos artigos 29.º e 30.º do presente diploma legal.
-
-3 - O pessoal que integra o Corpo Nacional de Inspecção Sanitária encontra-se distribuído pelas diferentes direcções regionais de agricultura, nas respectivas direcções de serviço de veterinária, dependendo funcionalmente da DGV.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

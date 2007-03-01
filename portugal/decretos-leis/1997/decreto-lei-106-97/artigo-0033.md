@@ -1,1 +1,5 @@
-###### Artigo 33.º
+###### Artigo 33.º — Divisão de Mercado Interno
+
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

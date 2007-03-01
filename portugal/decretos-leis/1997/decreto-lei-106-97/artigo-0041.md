@@ -1,5 +1,5 @@
 ###### Artigo 41.º — Quadro de pessoal
 
-1 - A DGV dispõe do quadro de pessoal aprovado por portaria conjunta dos Ministros das Finanças e da Agricultura, do Desenvolvimento Rural e das Pescas e do membro do Governo responsável pela função pública.
+(Revogado.)
 
-2 - Os lugares do pessoal dirigente da DGV são os constantes do mapa anexo ao presente diploma.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

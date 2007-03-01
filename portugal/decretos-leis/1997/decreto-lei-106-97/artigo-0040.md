@@ -1,5 +1,5 @@
 ###### Artigo 40.º — Cobrança coerciva de dívidas
 
-1 - A cobrança coerciva das dívidas à DGV é efectuada nos termos previstos na lei, através do processo de execução fiscal.
+(Revogado.)
 
-2 - O processo referido no número anterior tem por base certidão emitida pela Direcção de Serviços de Gestão e Administração, com valor de título executivo, de acordo com o disposto no artigo 249.º do Código de Processo Tributário.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

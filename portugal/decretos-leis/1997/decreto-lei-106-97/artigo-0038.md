@@ -1,3 +1,5 @@
 ###### Artigo 38.º — Despesas
 
-Constituem despesas da DGV as que resultam de encargos e responsabilidades decorrentes da prossecução e exercício das suas atribuições, as respeitantes ao pessoal e os custos de aquisição e conservação dos bens, equipamentos e serviços que tenha de utilizar ou contratar.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

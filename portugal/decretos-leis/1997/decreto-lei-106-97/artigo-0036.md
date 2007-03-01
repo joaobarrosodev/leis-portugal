@@ -1,21 +1,5 @@
 ###### Artigo 36.º — Princípios e instrumentos de gestão
 
-1 - A DGV deve observar na sua gestão os seguintes princípios:
+(Revogado.)
 
-a) Gestão por objectivos;
-
-b) Controlo interno de gestão;
-
-c) Informação permanente da evolução financeira.
-
-2 - Na previsão e controlo utilizar-se-ão os seguintes instrumentos:
-
-a) Plano de actividade plurianual;
-
-b) Programa anual de actividades;
-
-c) Orçamento anual;
-
-d) Relatório anual de actividades;
-
-e) Conta e relatório financeiro.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

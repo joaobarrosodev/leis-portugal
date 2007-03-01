@@ -1,13 +1,5 @@
 ###### Artigo 3.º — Órgãos
 
-São órgãos da DGV:
+(Revogado.)
 
-a) O director-geral;
-
-b) O conselho técnico;
-
-c) O conselho consultivo veterinário;
-
-d) O conselho administrativo;
-
-e) O Corpo Nacional de Inspecção Sanitária.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.

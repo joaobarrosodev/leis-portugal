@@ -1,1 +1,5 @@
-###### Artigo 25.º
+###### Artigo 25.º — Divisão de Bem-Estar Animal
+
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.
