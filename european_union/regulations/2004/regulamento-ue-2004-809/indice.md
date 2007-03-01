@@ -18,6 +18,8 @@
 
 [Artigo 4.º — Modelo de documento do registo de acções](artigo-0004.md)
 
+[Artigo 4.º-A — Modelo de documento do registo de acções em casos de historial financeiro complexo ou de compromisso financeiro significativo](artigo-0004-a.md)
+
 [Artigo 5.º — Módulo relativo às informações financeiras pro forma](artigo-0005.md)
 
 [Artigo 6.º — Modelo de nota sobre as acções](artigo-0006.md)
@@ -716,14 +718,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
+> ([^1^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
+> ([^2^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
+> ([^3^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3c46757a-38fe-4033-9dac-3bd897808adf.0016.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
+> ([^6^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
