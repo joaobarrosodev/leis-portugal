@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-04-03 | Regulamento (CE) n.° 563/2002 da Comissão, de 2 de Abril de 2002 |
+| 2007-03-01 | leis-portugal (ato por identificar) |
