@@ -17,3 +17,5 @@ f) Efectuar o acompanhamento e avaliar a manutenção das condições que justif
 g) Recolher e tratar a informação económica contida nos instrumentos declarativos, de natureza obrigatória e facultativa, previstos na organização do mercado vitivinícola, tendo em vista a avaliação do mercado;
 
 h) Assegurar a participação do IVV nas actividades colaborativas desenvolvidas com o Instituto Nacional de Estatística.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

@@ -29,3 +29,5 @@ l) Quaisquer outras receitas que por lei, contrato ou qualquer outra forma lhe s
 3 - Os saldos apurados no final de cada gerência transitam para o ano seguinte, seja qual for a origem das receitas correspondentes.
 
 4 - As importâncias arrecadadas são movimentadas por meio de cheque ou transferência bancária, mediante assinatura de dois membros do conselho administrativo, um dos quais será obrigatoriamente o director de Serviços de Administração ou o seu substituto legal.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

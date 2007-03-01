@@ -28,4 +28,6 @@ d) Efectuar a certificação de vinhos de mesa e de outros produtos vínicos at�
 
 6 - As divisões de fiscalização vitivinícola poderão ser organizadas em núcleos a definir pelo presidente do IVV.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 > Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 237/2005 - Diário da República n.º 250/2005, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-2005-473500), em vigor a partir de 2006-01-01

@@ -23,3 +23,5 @@ i) Coordenar e assegurar a recepção, armazenamento e saída de álcool, no âm
 j) Promover e assegurar a adopção de um sistema de prevenção e segurança dos locais de armazenamento do álcool.
 
 2 - Adstrita à Divisão de Gestão Financeira e Patrimonial funciona uma tesouraria, à qual compete assegurar as tarefas inerentes a todo o movimento de receitas e despesas e respectiva escrituração.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

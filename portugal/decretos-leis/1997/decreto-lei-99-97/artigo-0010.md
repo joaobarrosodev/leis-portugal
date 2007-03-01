@@ -21,3 +21,5 @@ h) Desencadear e assegurar o processo de notação periódica do pessoal objecto
 i) Instruir os processos relativos a acidentes em serviço e aposentação dos funcionários;
 
 j) Assegurar a análise e processamento dos elementos relativos aos vencimentos, salários e outros abonos de todo o pessoal, bem como elaborar os documentos que sirvam de suporte ao tratamento informático daquelas remunerações e abonos e respectivos descontos e garantir os procedimentos inerentes.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

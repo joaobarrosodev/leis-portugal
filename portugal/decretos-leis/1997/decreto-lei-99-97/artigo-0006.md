@@ -39,3 +39,5 @@ l) Elaborar a conta e o relatório financeiro e submetê-los ao Tribunal de Cont
 5 - O conselho administrativo estabelecerá as normas internas do seu funcionamento.
 
 6 - O conselho administrativo poderá delegar no presidente a competência para a prática de actos relativos à administração corrente.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

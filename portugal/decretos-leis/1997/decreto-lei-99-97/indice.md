@@ -4,13 +4,19 @@
 
 ### Capítulo I — Denominação, natureza, atribuições e competências
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 [Artigo 1.º — Denominação, natureza e atribuições](artigo-0001.md)
 
 [Artigo 2.º — Competências](artigo-0002.md)
 
 ### Capítulo II — Órgãos e serviços
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 #### Secção I — Órgãos
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
 
 [Artigo 3.º — Órgãos](artigo-0003.md)
 
@@ -21,6 +27,8 @@
 [Artigo 6.º — Do conselho administrativo](artigo-0006.md)
 
 #### Secção II — Serviços
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
 
 [Artigo 7.º — Serviços](artigo-0007.md)
 
@@ -62,6 +70,8 @@
 
 ### Capítulo III — Funcionamento
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 [Artigo 26.º — Desconcentração e descentralização](artigo-0026.md)
 
 [Artigo 27.º — Funcionamento](artigo-0027.md)
@@ -71,6 +81,8 @@
 [Artigo 29.º — Vendas e prestação de serviços](artigo-0029.md)
 
 ### Capítulo IV — Gestão financeira e patrimonial
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
 
 [Artigo 30.º — Gestão financeira](artigo-0030.md)
 
@@ -84,15 +96,21 @@
 
 ### Capítulo V — Património
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 [Artigo 35.º — Património do Instituto da Vinha e do Vinho](artigo-0035.md)
 
 ### Capítulo VI — Pessoal
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
 
 [Artigo 36.º — Quadro de pessoal](artigo-0036.md)
 
 [Artigo 37.º — Pessoal](artigo-0037.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
 
 [Artigo 38.º — Fundos sociais](artigo-0038.md)
 

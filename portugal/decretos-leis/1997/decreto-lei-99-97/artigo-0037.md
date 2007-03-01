@@ -13,3 +13,5 @@ b) Colocação em quaisquer outros serviços, através da utilização dos instr
 4 - Os funcionários que se encontram a prestar serviço no organismo em regime de requisição, destacamento ou comissão de serviço e que não ingressem no novo quadro regressarão aos seus lugares de origem, salvo se for renovada a situação.
 
 5 - Os funcionários do organismo que se encontram a prestar serviço em regime de requisição, destacamento ou comissão de serviço em outros serviços continuarão na mesma situação até ao termo normal do respectivo instrumento de mobilidade.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01

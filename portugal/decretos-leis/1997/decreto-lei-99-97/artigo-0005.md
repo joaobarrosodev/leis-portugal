@@ -16,4 +16,6 @@ d) Quaisquer outros assuntos que lhe sejam submetidos pelo presidente.
 
 4 - O conselho consultivo funciona em reuniões plenárias, ou por comissões especializadas, designadamente a Comissão de Acompanhamento do Mercado Vitivinícola, ou outras, de acordo com o respectivo regulamento interno.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 46/2007 - Diário da República n.º 41/2007, Série I de 2007-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2007-518856), em vigor a partir de 2007-03-01
+
 > Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 166/2000 - Diário da República n.º 180/2000, Série I-A de 2000-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2000-335901), em vigor a partir de 2000-08-10
