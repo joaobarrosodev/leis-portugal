@@ -6,7 +6,7 @@
 
 a) Ética;
 
-b) Humanização e qualidade de serviços;
+b) Qualidade e segurança do doente;
 
 c) Controlo da infecção hospitalar;
 
@@ -15,3 +15,5 @@ d) Farmácia e terapêutica.
 3 - Sem prejuízo do disposto no número anterior, podem ser criadas pelo conselho de administração outras comissões de apoio técnico que, nos termos da lei, da actividade do hospital e da legis artis, se justifiquem, devendo a sua estrutura, composição e funcionamento constar do regulamento interno.
 
 4 - Compete ao conselho de administração, sob proposta do director clínico, a designação do presidente e dos membros das comissões de apoio técnico.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 50-A/2007 - Diário da República n.º 42/2007, 2º Suplemento, Série I de 2007-02-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-a-2007-470071), em vigor a partir de 2007-03-01

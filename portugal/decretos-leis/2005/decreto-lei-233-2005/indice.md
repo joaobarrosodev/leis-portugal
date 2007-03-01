@@ -50,7 +50,7 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 20.º — Hospitais universitários](artigo-0020.md)
+[Artigo 20.º — Hospitais com ensino universitário](artigo-0020.md)
 
 [Artigo 21.º — Cessação dos mandatos e das comissões de serviço](artigo-0021.md)
 
@@ -125,3 +125,5 @@
 [Artigo 24.º — Contabilidade](anexo-ii/artigo-0024.md)
 
 [Artigo 25.º — Documentos de prestação de contas](anexo-ii/artigo-0025.md)
+
+[Assinatura](anexo-iii/assinatura.md)
