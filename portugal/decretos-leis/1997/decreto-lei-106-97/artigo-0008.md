@@ -1,25 +1,7 @@
 ###### Artigo 8.º — Serviços
 
-A DGV dispõe dos seguintes serviços:
+(Revogado.)
 
-1 - Serviços de apoio técnico e administrativo:
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 526/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/526-1999-632398), publicado em 1999-12-10.
 
-a) Direcção de Serviços de Gestão e Administração;
-
-b) Direcção de Serviços de Planeamento;
-
-c) Gabinete de Garantia da Qualidade dos Serviços;
-
-d) Gabinete Jurídico.
-
-2 - Serviços operativos:
-
-a) Direcção de Serviços de Saúde Animal;
-
-b) Direcção de Serviços de Meios de Defesa da Saúde, Bem-Estar e Alimentação Animal;
-
-c) Direcção de Serviços de Higiene Pública Veterinária;
-
-d) Direcção de Serviços dos Controlos Veterinários;
-
-e) Corpo Nacional de Inspecção Sanitária.
+> Revogado pelo/a [Decreto Regulamentar n.º 11/2007](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/11-2007-518855), publicado em 2007-02-27.
