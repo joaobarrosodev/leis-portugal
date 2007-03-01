@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-16 | Regulamento (CE) n.° 472/2002 da Comissão, de 12 de Março de 2002 |
+| 2007-03-01 | leis-portugal (ato por identificar) |
