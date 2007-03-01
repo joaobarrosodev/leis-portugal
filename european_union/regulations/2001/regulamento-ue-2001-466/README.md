@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-04-01 | REGULAMENTO (CE) N. o 78/2005 e mais 2 atos |
 | 2005-11-29 | REGULAMENTO (CE) N. o 1822/2005 |
 | 2006-07-01 | REGULAMENTO (CE) N. o 856/2005 |
+| 2007-03-01 | leis-portugal (ato por identificar) |
