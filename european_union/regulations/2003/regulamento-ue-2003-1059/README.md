@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-06-21 | Regulamento (CE) n.° 1059/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003 |
 | 2005-11-26 | REGULAMENTO (CE) N. o 1888/2005 |
+| 2007-03-02 | REGULAMENTO (CE) N. o 105/2007 |
