@@ -12,9 +12,13 @@ Manda o Governo, pelos Ministros da Educação e do Emprego e da Segurança Soci
 
 a) Canto;
 
-b) Instrumento harmónico;
+b) (Revogada.)
 
-c) Instrumento melódico;
+> Alterado pelo/a [Portaria n.º 220/2007](https://diariodarepublica.pt/dr/detalhe/portaria/220-2007-518983), publicado em 2007-03-01.
+
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 221/2007](https://diariodarepublica.pt/dr/detalhe/portaria/221-2007-518871), publicado em 2007-03-01.
 
 cujos planos de estudo se anexam.
 
