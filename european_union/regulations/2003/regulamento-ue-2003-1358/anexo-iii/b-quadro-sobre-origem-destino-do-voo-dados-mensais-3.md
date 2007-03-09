@@ -1,4 +1,4 @@
-### B. Quadro sobre origem/destino do voo [dados mensais ([^4^](http://publications.europa.eu/resource/cellar/58209406-1461-44f7-b6d7-a1be286a13ac.0016.03/DOC_1#E0004))]
+### B. Quadro sobre origem/destino do voo [dados mensais [(3)](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#E0003) ]
 
 Os dados comunicados neste quadro só dizem respeito a serviços comerciais aéreos.
 

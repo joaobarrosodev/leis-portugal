@@ -40,7 +40,7 @@
 
 [A. Quadro sobre as etapas de voo dados mensais ([^3^)]](anexo-iii/a-quadro-sobre-as-etapas-de-voo-dados-mensais-3.md)
 
-[B. Quadro sobre origem/destino do voo dados mensais ([^4^)]](anexo-iii/b-quadro-sobre-origem-destino-do-voo-dados-mensais-4.md)
+[B. Quadro sobre origem/destino do voo dados mensais [(3) ]](anexo-iii/b-quadro-sobre-origem-destino-do-voo-dados-mensais-3.md)
 
 [C. Quadro sobre os aeroportos (pelo menos, dados anuais)](anexo-iii/c-quadro-sobre-os-aeroportos-pelo-menos-dados-anuais.md)
 
@@ -108,10 +108,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/58209406-1461-44f7-b6d7-a1be286a13ac.0016.03/DOC_1#src.E0001)) JO L 66 de 11.3.2003, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0001)) JO L 66 de 11.3.2003, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/58209406-1461-44f7-b6d7-a1be286a13ac.0016.03/DOC_1#src.E0002)) JO L 181 de 28.6.1989, p. 47.
+> ([^2^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0002)) JO L 181 de 28.6.1989, p. 47.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/58209406-1461-44f7-b6d7-a1be286a13ac.0016.03/DOC_1#src.E0003)) Em 2003, aceitam-se “pelo menos, dados trimestrais”.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/58209406-1461-44f7-b6d7-a1be286a13ac.0016.03/DOC_1#src.E0004)) Em 2003, aceitam-se “dados trimestrais”.
+> ([^3^](http://publications.europa.eu/resource/cellar/666f45b5-c2e2-4f8b-bac2-1e191bf31467.0017.03/DOC_1#src.E0003)) Em 2003, aceitam-se “pelo menos, dados trimestrais”.
