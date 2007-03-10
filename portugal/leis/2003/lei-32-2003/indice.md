@@ -219,3 +219,5 @@
 [Artigo 91.º — Nona alteração do Código da Publicidade](artigo-0091.md)
 
 [Artigo 92.º — Norma revogatória](artigo-0092.md)
+
+[Assinatura](assinatura.md)
