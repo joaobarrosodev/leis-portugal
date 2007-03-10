@@ -105,3 +105,5 @@
 ### Capítulo III — Disposições finais
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
+
+[Assinatura](assinatura.md)
