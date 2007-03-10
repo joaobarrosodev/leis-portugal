@@ -28,4 +28,6 @@ ii) Elaborar e entregar obrigatoriamente um relatório final, em formato a dispo
 
 7 - O previsto no número anterior não se aplica às aquisições de prédios rústicos e urbanos, bem como cedência de direito de superfície.
 
-8 - Não é de aplicar o disposto no número anterior nos casos em que o valor a cativar seja inferior a (euro) 100.
+8 - Não é de aplicar o disposto no n.º 6 nos casos em que o valor a cativar seja inferior a (euro) 100.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 3/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2007-262285), em vigor a partir de 2006-11-16

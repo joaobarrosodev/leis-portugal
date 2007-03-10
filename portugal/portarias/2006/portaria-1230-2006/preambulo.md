@@ -8,4 +8,6 @@ Ouvido o Conselho Consultivo da Juventude:
 
 Manda o Governo, pelo Secretário de Estado da Juventude e do Desporto, em cumprimento do disposto no n.º 1 do artigo 40.º da Lei n.º 23/2006, de 23 de Junho, e ao abrigo do n.º 2 do artigo 2.º do Decreto-Lei n.º 70/96, de 4 de Janeiro, o seguinte:
 
-> Nota: [Artigo 10.º, Portaria n.º 286/2020 - Diário da República n.º 241/2020, Série I de 2020-12-14](https://diariodarepublica.pt/dr/detalhe/portaria/286-2020-151036061) As referências constantes na Portaria n.º 1230/2006, ao «Instituto Português da Juventude» ou «IPJ, I. P.» e à «comissão executiva do IPJ, I. P.» devem considerar-se feitas, respetivamente, ao «Instituto Português do Desporto e Juventude, I. P.», ao «IPDJ, I. P.» e ao «conselho diretivo do IPDJ, I. P.».
+> Alterado pelo/a [Declaração de Rectificação n.º 3/2007 - Diário da República n.º 1/2007, Série I de 2007-01-02](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-2007-262285), em vigor a partir de 2006-11-16
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 239/2007 - Diário da República n.º 49/2007, Série I de 2007-03-09](https://diariodarepublica.pt/dr/detalhe/portaria/239-2007-519236), em vigor a partir de 2007-03-10
