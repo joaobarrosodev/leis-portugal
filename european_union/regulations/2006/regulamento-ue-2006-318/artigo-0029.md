@@ -1,16 +1,20 @@
 ###### Artigo 29.º — Necessidades de abastecimento tradicionais para refinação
 
-1. Não obstante o n.º 1 do artigo 19.º, as necessidades de abastecimento tradicionais de açúcar para refinação na Comunidade são fixadas em 1 796 351 toneladas por campanha de comercialização, expressas em açúcar branco.
+1. Não obstante o n.º 1 do artigo 19.º, as necessidades de abastecimento tradicionais de açúcar para refinação na Comunidade são fixadas em 2 324 735 toneladas por campanha de comercialização, expressas em açúcar branco.
 
 Durante as campanhas de comercialização de 2006/2007, 2007/2008 e 2008/2009, as necessidades de abastecimento tradicionais são repartidas do seguinte modo:
 
-— 296 627 toneladas para a França;
+— 198 748 toneladas para a Bulgária,
 
-— 291 633 toneladas para Portugal;
+— 296 627 toneladas para a França,
 
-— 19 585 toneladas para a Eslovénia;
+— 291 633 toneladas para Portugal,
 
-— 59 925 toneladas para a Finlândia;
+— 329 636 toneladas para a Roménia,
+
+— 19 585 toneladas para a Eslovénia,
+
+— 59 925 toneladas para a Finlândia,
 
 — 1 128 581 toneladas para o Reino Unido.
 

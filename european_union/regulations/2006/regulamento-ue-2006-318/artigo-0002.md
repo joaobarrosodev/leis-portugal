@@ -38,7 +38,7 @@ d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos real
 
 — ou
 
-— Do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^8^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#E0008));
+— Do Acordo entre a Comunidade Europeia e a República da Índia sobre o Açúcar de Cana ([^8^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#E0008));
 
 13) «Refinaria a tempo inteiro»: uma unidade de produção:
 

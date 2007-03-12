@@ -232,26 +232,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0001)) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0001)) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 39/2004 da Comissão (JO L 6 de 10.1.2004, p. 16).
+> ([^3^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 39/2004 da Comissão (JO L 6 de 10.1.2004, p. 16).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0004)) Ver página 42 deste Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0004)) Ver página 42 deste Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^5^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0006)) JO L 42 de 14.2.2006, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0006)) JO L 42 de 14.2.2006, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103. Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103. Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0008)) JO L 190 de 23.7.1975, p. 36.
+> ([^8^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0008)) JO L 190 de 23.7.1975, p. 36.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0009)) (JO L 169 de 30.6.2005, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0009)) (JO L 169 de 30.6.2005, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0010)) JO L 349 de 31.12.1994, p. 53. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2200/2004 (JO L 374 de 22.12.2004, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0010)) JO L 349 de 31.12.1994, p. 53. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2200/2004 (JO L 374 de 22.12.2004, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0011)) JO L 318 de 20.12.1993, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2580/2000 (JO L 298 de 25.11.2000, p. 5).
+> ([^11^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0011)) JO L 318 de 20.12.1993, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2580/2000 (JO L 298 de 25.11.2000, p. 5).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/839c9dd1-f030-4387-9c8d-9e6b50fd166f.0016.03/DOC_1#src.E0012)) Ver página 32 deste Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/c73be658-beaa-49be-a0c2-bb7506adbf6d.0016.03/DOC_1#src.E0012)) Ver página 32 deste Jornal Oficial.
