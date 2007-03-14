@@ -48,12 +48,14 @@ g) Exercer qualquer actividade de pesca com fins lucrativos, bem como ter a bord
 
 h) Exercer a pesca lúdica sem respeitar as distâncias mínimas entre praticantes, nos termos definidos na regulamentação do presente diploma.
 
-3 - Tratando-se de pessoas colectivas, os limites máximos das coimas constantes dos n.os 1 e 2 elevam-se, respectivamente, para 5000000$00 e 3000000$00.
+3 - As artes, os instrumentos de pesca e os equipamentos ilegais são sempre cautelarmente apreendidos.
 
-4 - As artes, os instrumentos de pesca e os equipamentos ilegais são sempre cautelarmente apreendidos.
+4 - Os bens apreendidos nos termos do número anterior são considerados perdidos a favor do Estado quando não seja possível identificar o seu proprietário.
 
-5 - Os bens apreendidos nos termos do número anterior são considerados perdidos a favor do Estado, quando não seja possível identificar o seu proprietário.
+5 - A negligência e a tentativa são puníveis, sendo os montantes mínimos e máximos das coimas reduzidos para metade.
 
 6 - A negligência e a tentativa são sempre puníveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2007-518464), em vigor a partir de 2007-03-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 112/2005 - Diário da República n.º 130/2005, Série I-A de 2005-07-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2005-235911), em vigor a partir de 2005-07-09
