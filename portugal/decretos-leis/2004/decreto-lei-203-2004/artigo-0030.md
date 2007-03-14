@@ -16,4 +16,6 @@ b) O ingresso no internato médico se realizar no 3.º trimestre de 2005.
 
 6 - Para os médicos que iniciem o internato médico em Janeiro de 2005, o exame a que se refere o n.º 1 do artigo 12.º realizar-se-á, excepcionalmente, no 4.º trimestre desse ano.
 
-7 - O ano comum a que se refere o n.º 2 do artigo 4.º cessa em 1 de Janeiro de 2007.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2007-518466), em vigor a partir de 2004-09-01

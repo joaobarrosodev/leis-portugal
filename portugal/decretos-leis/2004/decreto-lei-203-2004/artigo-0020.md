@@ -10,6 +10,8 @@
 
 5 - Sem prejuízo do disposto no n.º 1, durante a frequência do ano comum, os internos são remunerados pelo valor correspondente ao índice 73.
 
-6 - A aplicação do número anterior cessa de harmonia com o disposto no n.º 7 do artigo 30.º
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2007-518466), em vigor a partir de 2004-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 11/2005 - Diário da República n.º 4/2005, Série I-A de 2005-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2005-457003), em vigor a partir de 2005-01-11, produz efeitos a partir de 2005-01-01

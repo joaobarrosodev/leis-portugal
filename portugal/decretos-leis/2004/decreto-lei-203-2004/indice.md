@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Responsabilidade pela formação médica](artigo-0006.md)
 
-[Artigo 7.º — Participação das administrações regionais de saúde](artigo-0007.md)
+[Artigo 7.º — Participação das Regiões Autónomas e das administrações regionais de saúde](artigo-0007.md)
 
 [Artigo 8.º — Órgãos do internato médico](artigo-0008.md)
 
@@ -32,7 +32,7 @@
 
 ### Capítulo IV — Admissão e forma de vinculação no internato médico
 
-[Artigo 12.º — Admissão ao internato médico e mapa de vagas](artigo-0012.md)
+[Artigo 12.º — Admissão ao internato médico](artigo-0012.md)
 
 [Artigo 13.º — Vinculação dos internos](artigo-0013.md)
 
@@ -46,9 +46,9 @@
 
 [Artigo 17.º — Regime jurídico](artigo-0017.md)
 
-[Artigo 18.º — Transferências e mudanças de área de internato médico](artigo-0018.md)
+[Artigo 18.º — Transferências](artigo-0018.md)
 
-[Artigo 19.º — Mudança de ramo de diferenciação e de área profissional de especialização](artigo-0019.md)
+[Artigo 19.º — Mudança de área profissional](artigo-0019.md)
 
 [Artigo 20.º — Remuneração](artigo-0020.md)
 

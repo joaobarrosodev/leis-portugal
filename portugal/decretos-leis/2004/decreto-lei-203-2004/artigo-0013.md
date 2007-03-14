@@ -4,7 +4,7 @@
 
 2 - Os contratos administrativos de provimento são celebrados com os estabelecimentos e serviços de colocação dos internos, independentemente da sua natureza jurídica, com excepção do disposto no número seguinte.
 
-3 - Os internos que sejam colocados em lugares de estabelecimentos de saúde do sector social, privados, estabelecimentos de saúde públicos com contratos de gestão, em regime de convenção, ou em hospitais sociedades anónimas de capitais exclusivamente públicos, são contratados pela ARS da área do estabelecimento de colocação, nos termos definidos no respectivo acordo ou convenção.
+3 - Os internos colocados em estabelecimentos de saúde do sector social, privados, estabelecimentos de saúde públicos com natureza empresarial, com contratos de gestão, em regime de convenção, ou em hospitais sociedades anónimas de capitais exclusivamente públicos, são contratados pela ARS da área do estabelecimento de colocação e pelos órgãos competentes das Regiões Autónomas, nos termos referidos no respectivo acordo, convenção ou contrato-programa.
 
 4 - A colocação a que se refere o número anterior rege-se pelos seguintes princípios:
 
@@ -19,3 +19,5 @@ d) O trabalho prestado nos estabelecimentos de saúde referidos no n.º 3 conta 
 5 - Aos internos nomeados em regime de comissão de serviço extraordinária aplicam-se as regras previstas no presente diploma para os internos providos por contrato administrativo de provimento, com as necessárias adaptações.
 
 6 - Aos licenciados em Medicina oriundos dos ramos das Forças Armadas aplica-se o Estatuto dos Militares das Forças Armadas, nomeadamente, no que respeita ao presente artigo, os artigos 17.º e 20.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2007-518466), em vigor a partir de 2007-03-14

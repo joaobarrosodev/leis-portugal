@@ -8,6 +8,8 @@ b) As comissões regionais do internato médico, adiante designadas por comissõ
 
 c) As direcções do internato médico, adiante designadas por direcções de internato.
 
+d) As coordenações do internato médico, adiante designadas por coordenações.
+
 2 - Os órgãos do internato médico exercem funções de estudo e de consulta nos domínios da concepção, organização e planeamento do internato médico, bem como de orientação, coordenação e avaliação do seu desenvolvimento e funcionamento.
 
 3 - As comissões regionais exercem as suas funções nas zonas Norte, Centro e Sul e nas Regiões Autónomas dos Açores e da Madeira.
@@ -23,3 +25,5 @@ c) As direcções do internato médico, adiante designadas por direcções de in
 8 - A orientação directa e permanente dos internos é feita por orientadores de formação.
 
 9 - O exercício das funções de orientador de formação a que se refere o n.º 8 releva para efeitos curriculares, nos termos dos regulamentos enquadradores dos concursos das carreiras médicas, em termos a definir por portaria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2007 - Diário da República n.º 51/2007, Série I de 2007-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2007-518466), em vigor a partir de 2007-03-14
