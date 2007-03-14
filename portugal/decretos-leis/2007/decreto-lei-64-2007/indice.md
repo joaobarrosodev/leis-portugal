@@ -1,0 +1,115 @@
+# Decreto-Lei n.º 64/2007
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito](artigo-0002.md)
+
+[Artigo 3.º — Estabelecimentos de apoio social](artigo-0003.md)
+
+[Artigo 4.º — Respostas sociais](artigo-0004.md)
+
+[Artigo 5.º — Regulamentação específica](artigo-0005.md)
+
+### Capítulo II — Licenciamento ou autorização da construção
+
+[Artigo 6.º — Condições de instalação dos estabelecimentos](artigo-0006.md)
+
+[Artigo 7.º — Requerimento e instrução](artigo-0007.md)
+
+[Artigo 8.º — Pareceres obrigatórios](artigo-0008.md)
+
+[Artigo 9.º — Vistoria conjunta](artigo-0009.md)
+
+[Artigo 10.º — Licença ou autorização de utilização](artigo-0010.md)
+
+### Capítulo III — Licenciamento da actividade
+
+[Artigo 11.º — Âmbito](artigo-0011.md)
+
+[Artigo 12.º — Concessão da licença](artigo-0012.md)
+
+[Artigo 13.º — Legitimidade para requerer o licenciamento](artigo-0013.md)
+
+[Artigo 14.º — Impedimentos](artigo-0014.md)
+
+[Artigo 15.º — Requerimento](artigo-0015.md)
+
+[Artigo 16.º — Documentos anexos ao requerimento](artigo-0016.md)
+
+[Artigo 17.º — Decisão sobre o pedido de licenciamento](artigo-0017.md)
+
+[Artigo 18.º — Licença de funcionamento](artigo-0018.md)
+
+[Artigo 19.º — Autorização provisória de funcionamento](artigo-0019.md)
+
+[Artigo 20.º — Suspensão da licença](artigo-0020.md)
+
+[Artigo 21.º — Caducidade da licença](artigo-0021.md)
+
+[Artigo 22.º — Substituição da licença](artigo-0022.md)
+
+[Artigo 23.º — Utilidade social](artigo-0023.md)
+
+### Capítulo IV — Das obrigações das entidades gestoras
+
+[Artigo 24.º — Denominação dos estabelecimentos](artigo-0024.md)
+
+[Artigo 25.º — Contratos de alojamento e prestação de serviços](artigo-0025.md)
+
+[Artigo 26.º — Regulamento interno](artigo-0026.md)
+
+[Artigo 27.º — Afixação de documentos](artigo-0027.md)
+
+[Artigo 28.º — Livro de reclamações](artigo-0028.md)
+
+[Artigo 29.º — Taxas](artigo-0029.md)
+
+[Artigo 30.º — Outras obrigações das entidades gestoras](artigo-0030.md)
+
+### Capítulo V — Avaliação e fiscalização
+
+[Artigo 31.º — Avaliação e vistorias técnicas](artigo-0031.md)
+
+[Artigo 32.º — Acções de fiscalização dos estabelecimentos](artigo-0032.md)
+
+[Artigo 33.º — Colaboração de outras entidades](artigo-0033.md)
+
+[Artigo 34.º — Comunicação às entidades interessadas](artigo-0034.md)
+
+### Capítulo VI — Encerramento administrativo dos estabelecimentos
+
+[Artigo 35.º — Condições e consequências do encerramento administrativo](artigo-0035.md)
+
+[Artigo 36.º — Competência e procedimentos](artigo-0036.md)
+
+### Capítulo VII — Disposições especiais para os estabelecimentos desenvolvidos no âmbito da cooperação
+
+[Artigo 37.º — Pareceres prévios](artigo-0037.md)
+
+[Artigo 38.º — Regime aplicável](artigo-0038.md)
+
+[Artigo 39.º — Condições da celebração de acordos de cooperação](artigo-0039.md)
+
+### Capítulo VIII — Disposições finais e transitórias
+
+[Artigo 40.º — Publicidade dos actos](artigo-0040.md)
+
+[Artigo 41.º — Formulários](artigo-0041.md)
+
+[Artigo 42.º — Estabelecimentos em funcionamento](artigo-0042.md)
+
+[Artigo 43.º — Processos em curso](artigo-0043.md)
+
+[Artigo 44.º — Condições de segurança contra incêndios](artigo-0044.md)
+
+[Artigo 45.º — Regime sancionatório](artigo-0045.md)
+
+[Artigo 46.º — Aplicação às Regiões Autónomas](artigo-0046.md)
+
+[Artigo 47.º — Norma revogatória](artigo-0047.md)
+
+[Artigo 48.º — Entrada em vigor](artigo-0048.md)
