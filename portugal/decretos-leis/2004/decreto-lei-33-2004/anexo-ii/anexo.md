@@ -20,6 +20,8 @@ Preparação da amostra e requisitos respeitantes aos métodos de análise utili
 
 2.4 - O conceito de «limites médios» exige a utilização de metade do limite de quantificação para calcular o contributo de cada congénere não quantificado para o TEQ.
 
+2.5 - Exclusivamente para efeitos do presente decreto-lei, o limite específico aceite de quantificação de um congénere individual será a concentração de uma analito no extracto de uma amostra que produza uma resposta instrumental correspondente a dois iões diferentes, a qual será monitorizada com uma razão sinal/ruído (SR) de 3:1 para o sinal menos sensível e o cumprimento de requisitos básicos, tais como, por exemplo, o tempo de retenção e a razão isotópica, de acordo com o procedimento de determinação descrito no método EPA 1613, revisão B.
+
 3 - Requisitos de garantia da qualidade a cumprir na preparação da amostra. - Aplicam-se as disposições gerais relativas à preparação de amostras para análise tal como estabelecidas na norma portuguesa n.º 3256 (1988), homologada nos termos do Diário da República, 2.ª série, n.º 23, de 28 de Janeiro de 1988, os métodos de análise comunitários para o controlo oficial dos alimentos para animais definidos na Portaria n.º 816/89, de 14 de Setembro, bem como as disposições constantes da norma portuguesa n.º 2030 (1996), com o termo de homologação n.º 183/96, de 11 de Novembro, também ela relativa aos métodos de análise dos alimentos para animais.
 
 3.1 - Devem ainda ser cumpridos os seguintes requisitos:
@@ -139,3 +141,5 @@ Preparação da amostra e requisitos respeitantes aos métodos de análise utili
 8.3 - As recuperações de cada padrão interno devem ser disponibilizadas no caso de as recuperações estarem fora da gama mencionada no n.º 6, no caso de o limite máximo ser excedido e noutros casos mediante pedido.
 
 (nota 1) Não foram ainda apresentadas quaisquer provas de kits comercialmente disponíveis com base em bioensaios suficientemente sensíveis e fidedignos para serem utilizados na pré-selecção da presença de dioxinas aos níveis exigidos em amostras de géneros alimentícios e de alimentos para animais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2007-518429), em vigor a partir de 2007-03-15
