@@ -31,3 +31,5 @@
 [Artigo 14.º — Exclusão de responsabilidade](artigo-0014.md)
 
 [Artigo 15.º — Recurso arbitragem](artigo-0015.md)
+
+[Assinatura](assinatura.md)
