@@ -18,8 +18,6 @@ BA Bósnia e Herzegovina
 
 BB Barbados
 
-BG Bulgária
-
 BH Barém
 
 BM Bermudas
@@ -52,6 +50,8 @@ MU Maurícia
 
 MX México
 
+MY Malásia
+
 NC Nova Caledónia
 
 NZ Nova Zelândia
@@ -59,8 +59,6 @@ NZ Nova Zelândia
 PF Polinésia Francesa
 
 PM São Pedro e Miquelon
-
-RO Roménia
 
 RU Federação da Rússia
 

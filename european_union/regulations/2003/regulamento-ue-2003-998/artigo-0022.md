@@ -8,7 +8,7 @@ a) No n.º 1 é suprimida a palavra «furões»;
 
 b) Os n.^o s^ 2 e 3 passam a ter a seguinte redacção:
 
-«2. Para serem objecto de comércio, os gatos, os cães e os furões devem obedecer às condições previstas nos artigos 5.º e 16.º do Regulamento (CE) n.º 998/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo às condições de polícia sanitária aplicáveis à circulação sem carácter comercial de animais de companhia ([^11^](http://publications.europa.eu/resource/cellar/36da7b30-d5f3-4508-8161-2567888f6e5d.0016.03/DOC_1#E0011)).
+«2. Para serem objecto de comércio, os gatos, os cães e os furões devem obedecer às condições previstas nos artigos 5.º e 16.º do Regulamento (CE) n.º 998/2003 do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativo às condições de polícia sanitária aplicáveis à circulação sem carácter comercial de animais de companhia ([^11^](http://publications.europa.eu/resource/cellar/fb190b42-b9a1-49ca-81c0-c69144960902.0017.03/DOC_1#E0011)).
 
 O certificado que acompanha os animais deve ainda comprovar a realização, 24 horas antes da expedição, por um veterinário habilitado pela autoridade competente, de um exame clínico cuja conclusão indica que os animais são saudáveis e estão aptos a suportar o transporte até ao local de destino.
 
