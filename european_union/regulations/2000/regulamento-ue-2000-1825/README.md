@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-26 | Regulamento (CE) n° 1825/2000 da Comissão, de 25 de Agosto de 2000 |
+| 2007-03-23 | REGULAMENTO (CE) N. o 275/2007 |
