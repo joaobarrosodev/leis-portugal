@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Valor de realização de bens móveis e imóveis
 
-1 - Para efeitos de atribuição do complemento, considera-se valor de realização de bens móveis e imóveis o resultado da alienação de bens e direitos no ano civil em causa, designadamente:
+1 - Para efeitos de atribuição do complemento, considera-se valor de realização de bens móveis e imóveis, o resultado da alienação de bens e direitos dos elementos do agregado familiar do requerente, no ano civil em causa, designadamente:
 
 a) Venda de imóveis ou de direitos e de cessões de posições contratuais sobre imóveis;
 
@@ -23,3 +23,5 @@ a) Escrituras de compra e venda;
 b) Contratos de compra e venda;
 
 c) Documento comprovativo da liquidação de empréstimo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01

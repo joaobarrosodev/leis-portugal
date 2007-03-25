@@ -60,10 +60,12 @@
 
 [Artigo 29.º — Declaração dos rendimentos do agregado fiscal dos filhos](artigo-0029.md)
 
-[Artigo 30.º — Actualização dos rendimentos](artigo-0030.md)
+[Artigo 30.º — Actualização dos recursos](artigo-0030.md)
 
 [Artigo 31.º — Pagamento do complemento](artigo-0031.md)
 
-[Artigo 32.º — Renovação da prova de rendimentos](artigo-0032.md)
+[Artigo 32.º — Renovação da prova de recursos](artigo-0032.md)
 
 [Artigo 33.º — Produção de efeitos](artigo-0033.md)
+
+[Assinatura](assinatura.md)

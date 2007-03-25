@@ -32,6 +32,8 @@ a) Número do documento de identificação da segurança social;
 
 b) Fotocópia da declaração de IRS e respectiva nota de liquidação ou declaração alternativa de rendimentos.
 
-5 - No caso de os filhos do requerente se encontrarem obrigados a apresentar declaração de rendimentos em país estrangeiro quanto a estes rendimentos, o requerimento é instruído exclusivamente através da declaração alternativa de rendimentos mencionada na alínea b) do número anterior, podendo ainda ser dispensados da apresentação da informação prevista na alínea a) do mesmo número.
+5 - No caso de os filhos do requerente se encontrarem obrigados a apresentar declaração de rendimentos em país estrangeiro, quanto a estes rendimentos, o requerimento é instruído exclusivamente através da declaração alternativa de rendimentos mencionada na alínea b) do número anterior, sendo ainda dispensados da apresentação da informação prevista na alínea a) do mesmo número.
 
 6 - Os requerentes podem ser dispensados da apresentação de alguns dos documentos previstos nos n.os 1, 2 e 3 do presente artigo, caso esteja salvaguardado o acesso à informação em causa por parte da segurança social, designadamente por efeito de processos de interconexão de dados com outros organismos da Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01

@@ -10,6 +10,8 @@ a) Somatório dos rendimentos individualizados do requerente, acrescido da compo
 
 b) Somatório dos rendimentos do agregado familiar do requerente, acrescido da componente de solidariedade familiar.
 
-4 - Nas situações em que ambos os membros do agregado familiar são requerentes ou sendo um deles titular do complemento e o outro requerente, os recursos de cada um deles são apurados através do somatório dos seus rendimentos individualizados, acrescido das respectivas componentes de solidariedade familiar, sem prejuízo do disposto no número seguinte.
+4 - Nas situações em que ambos os membros do agregado familiar são requerentes ou sendo um deles titular do complemento e o outro requerente, os recursos de cada um deles são apurados através do somatório dos rendimentos de ambos, acrescido das respectivas componentes da solidariedade familiar, sem prejuízo do disposto no número seguinte.
 
-5 - Sempre que, nas situações previstas no número anterior, em relação a um dos elementos do agregado familiar não seja verificada a condição de recursos prevista na alínea c) do artigo 10.º este deixa de ser considerado como requerente, passando, a partir desse momento, a ser tratado como cônjuge, sendo o montante dos recursos do requerente determinado de acordo com o disposto no n.º 3.
+5 - Na situação prevista no número anterior, sempre que o elemento do agregado familiar, com maior valor de rendimentos individualizados acrescido da componente de solidariedade familiar que não verifique apenas uma das condições de recursos previstas na alínea c) do artigo 10.º, deixa de ser considerado como requerente, passando, a partir desse momento, a ser tratado como cônjuge, sendo o montante dos recursos do requerente determinado de acordo com o disposto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01

@@ -8,6 +8,8 @@ b) Rendas temporárias ou vitalícias;
 
 c) Prestações a cargo de companhias de seguros ou de fundos de pensões.
 
-2 - Para além da declaração de IRS, podem ser solicitados outros documentos comprovativos do valor dos rendimentos de pensões, designadamente documentos emitidos pelo organismo pagador da pensão ou renda do valor das pensões.
+2 - Para além da declaração de IRS podem ser solicitados ao requerente outros documentos comprovativos do valor dos rendimentos de pensões, designadamente documentos emitidos pelo organismo pagador da pensão ou renda.
 
-3 - Os meios de prova referidos no número anterior podem ser dispensados nos casos de pensões pagas pelo Instituto da Segurança Social, I. P.
+3 - Sempre que se trate de pensões pagas pela entidade gestora da prestação, os meios de prova referidos no número anterior não são entregues, a não ser em situações excepcionais e quando, fundamentadamente, forem solicitados por aquele organismo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 14/2007 - Diário da República n.º 56/2007, Série I de 2007-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/14-2007-518588), em vigor a partir de 2007-03-25, produz efeitos a partir de 2007-01-01
