@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 71/2007
+
+Aprova o novo estatuto do gestor público e revoga o Decreto-Lei n.º 464/82, de 9 de Dezembro
+
+- Identificador: `pt:dre:520259:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-67390970)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2007/decreto-lei-71-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-03-27 | Decreto-Lei n.º 71/2007 |
