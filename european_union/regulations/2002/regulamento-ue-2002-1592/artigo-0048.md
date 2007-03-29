@@ -2,7 +2,7 @@
 
 1. As receitas da Agência provêm de:
 
-a) Contribuições comunitárias, bem como de contribuições de países terceiros europeus com os quais a Comunidade tenha celebrado os acordos a que se refere o artigo 55.o;
+a) Contribuições comunitárias, bem como de contribuições de países terceiros europeus com os quais a Comunidade tenha celebrado os acordos a que se refere o artigo 55.º;
 
 b) Taxas pagas por requerentes e detentores de certificados e homologações emitidos pela Agência; e
 
@@ -10,16 +10,22 @@ c) Taxas cobradas por serviços de publicação, formação profissional e por o
 
 2. As despesas da Agência incluem os encargos com o pessoal, as despesas administrativas, as despesas com as infra-estruturas e as despesas de funcionamento.
 
-3. O director executivo elaborará uma previsão das receitas e das despesas da Agência para o exercício orçamental seguinte, apresentando-a ao Conselho de Administração acompanhada de um quadro de pessoal.
+3. As receitas e as despesas devem ser equilibradas.
 
-4. O orçamento deve ser equilibrado em receitas e despesas.
+4. O Conselho de Administração elaborará anualmente, com base num projecto de mapa previsional das receitas e despesas, o mapa previsional das receitas e despesas da Agência para o exercício seguinte.
 
-5. Cabe ao Conselho de Administração aprovar, o mais tardar, até 31 de Março, o projecto das previsões, que inclui o organigrama provisório e o programa de trabalho preliminar, submetendo-o à Comissão e aos Estados com os quais a Comunidade tenha celebrado os acordos a que se refere o artigo 55.o
+5. Este mapa previsional, que inclui um projecto de quadro de pessoal e é acompanhado do programa de trabalho provisório, será transmitido pelo Conselho de Administração à Comissão, até 31 de Março, bem como aos Estados com os quais a Comunidade celebrou acordos nos termos do disposto no artigo 55.º
 
-Com base nesse projecto de orçamento, a Comissão efectuará as estimativas pertinentes no anteprojecto de Orçamento Geral da União Europeia, que submeterá ao Conselho, de acordo com o artigo 272.o do Tratado. Deve ser respeitado o âmbito das perspectivas financeiras da Comunidade aprovadas para os anos seguintes.
+6. A Comissão transmitirá o mapa previsional ao Parlamento Europeu e ao Conselho (a seguir designados «autoridade orçamental»), juntamente com o anteprojecto de orçamento geral da União Europeia.
 
-Após recepção do projecto de orçamento, os Estados referidos no primeiro parágrafo elaborarão os seus próprios anteprojectos de orçamento.
+7. Com base no mapa previsional, a Comissão procederá à inscrição, no anteprojecto de orçamento geral da União Europeia, das previsões que considere necessárias no que respeita ao quadro de pessoal e ao montante da subvenção a cargo do orçamento geral, que submeterá à apreciação da autoridade orçamental nos termos do disposto no artigo 272.º do Tratado.
 
-6. Após a aprovação do orçamento geral pela autoridade orçamental, o Conselho de Administração aprovará o orçamento e o programa de trabalho definitivos da Agência, ajustando-os, se necessários, em função das contribuições da Comunidade. Transmiti-los-á sem demora à Comissão e à autoridade orçamental.
+8. A autoridade orçamental autorizará as dotações a título da subvenção destinada à Agência.
 
-7. Toda e qualquer alteração ao orçamento, incluindo o organigrama, se rege pelo procedimento previsto no n.o 5.
+A autoridade orçamental aprovará o quadro de pessoal da Agência.
+
+9. O orçamento será aprovado pelo Conselho de Administração, tornando-se definitivo após a aprovação definitiva do orçamento geral da União Europeia. O orçamento será adaptado em conformidade, se for caso disso.
+
+10. O Conselho de Administração notificará, com a maior brevidade, a autoridade orçamental da sua intenção de realizar qualquer projecto susceptível de ter incidências financeiras significativas sobre o financiamento do orçamento, nomeadamente os projectos de natureza imobiliária, tais como o arrendamento ou a aquisição de imóveis. Do facto informará a Comissão.
+
+Sempre que um ramo da autoridade orçamental tiver comunicado a sua intenção de emitir um parecer, transmiti-lo-á ao Conselho de Administração no prazo de seis semanas a contar da notificação do projecto.

@@ -1,7 +1,3 @@
-**Regulamento (CE) n.° 1592/2002 do Parlamento Europeu e do Conselho, de 15 de Julho de 2002, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 240 de 07/09/2002 p. 0001 - 0021*
-
-Regulamento (CE) n.o 1592/2002 do Parlamento Europeu e do Conselho
-
 de 15 de Julho de 2002
 
 relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação
@@ -10,17 +6,15 @@ relativo a regras comuns no domínio da aviação civil e que cria a Agência Eu
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 80.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0002)),
 
 Tendo consultado o Comité das Regiões,
 
-Nos termos do procedimento previsto no artigo 251.o do Tratado(3),
-
-Considerando o seguinte:
+Nos termos do procedimento previsto no artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0003)),
 
 (1) É necessário garantir em permanência, na aviação civil, um nível de protecção elevado e uniforme dos cidadãos europeus, através da adopção de normas de segurança comuns e de medidas que assegurem que os produtos, as pessoas e as entidades na Comunidade obedecem a essas normas e às normas de protecção ambiental. Tal contribuirá para facilitar a livre circulação das mercadorias, das pessoas e das entidades no mercado interno.
 
@@ -30,7 +24,7 @@ Considerando o seguinte:
 
 (4) É conveniente tomar com urgência medidas baseadas nos resultados das investigações sobre os acidentes aéreos, em especial quando apurem defeitos de concepção e/ou aspectos operacionais das aeronaves, por forma a garantir a confiança dos consumidores no transporte aéreo.
 
-(5) A Convenção sobre a Aviação Civil Internacional, assinada em Chicago, em 7 de Dezembro de 1944 ("Convenção de Chicago"), estabelece já requisitos mínimos de segurança, bem como de protecção ambiental para a aviação civil. Os requisitos essenciais comunitários e as normas aprovadas para a sua execução devem garantir o cumprimento pelos Estados-Membros das obrigações decorrentes da Convenção de Chicago, incluindo as obrigações para com países terceiros.
+(5) A Convenção sobre a Aviação Civil Internacional, assinada em Chicago, em 7 de Dezembro de 1944 («Convenção de Chicago»), estabelece já requisitos mínimos de segurança, bem como de protecção ambiental para a aviação civil. Os requisitos essenciais comunitários e as normas aprovadas para a sua execução devem garantir o cumprimento pelos Estados-Membros das obrigações decorrentes da Convenção de Chicago, incluindo as obrigações para com países terceiros.
 
 (6) Os produtos, peças e equipamentos aeronáuticos devem ser certificados, se cumprirem os requisitos essenciais de aeronavegabilidade e de protecção ambiental vigentes na Comunidade, em conformidade com as normas estabelecidas, em linha com os padrões estabelecidos pela Convenção de Chicago. A Comissão deve ser habilitada a elaborar as normas de execução necessárias.
 
@@ -40,7 +34,7 @@ Considerando o seguinte:
 
 (9) Os objectivos do presente regulamento podem ser eficazmente alcançados pela cooperação com os países terceiros. Nesse caso, as disposições do presente regulamento e das suas normas de execução podem ser adaptadas através de acordos celebrados entre a Comunidade e esses países. Na ausência de tais acordos, os Estados-Membros devem, no entanto, ter a possibilidade de reconhecer as homologações emitidas pelas autoridades de países terceiros a produtos, peças e equipamentos, pessoas e entidades estrangeiros, sujeitos a um controlo apropriado por parte da Comunidade.
 
-(10) É necessário tomar medidas adequadas para garantir, por um lado, a necessária protecção dos dados de segurança sensíveis e, por outro, facultar ao público a informação adequada sobre o nível de segurança e de protecção ambiental do transporte aéreo, tendo em conta tanto o Regulamento (CE) 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão(4), como a legislação nacional pertinente.
+(10) É necessário tomar medidas adequadas para garantir, por um lado, a necessária protecção dos dados de segurança sensíveis e, por outro, facultar ao público a informação adequada sobre o nível de segurança e de protecção ambiental do transporte aéreo, tendo em conta tanto o Regulamento (CE) 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^4^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0004)), como a legislação nacional pertinente.
 
 (11) É necessário reorganizar melhor todos os domínios abrangidos pelo presente regulamento, por forma a que certas tarefas, actualmente desempenhadas ao nível da Comunidade ou a nível nacional, passem a ser executadas por um único organismo especializado. É, por conseguinte, indispensável, dentro da estrutura institucional da Comunidade e com o equilíbrio de poderes existente, criar uma Agência Europeia para a Segurança da Aviação, independente no plano técnico e dotada de autonomia jurídica, administrativa e financeira. Para o efeito, é necessário e adequado dar-lhe a forma de organismo comunitário, com personalidade jurídica e apto a exercer os poderes de execução que lhe são conferidos pelo presente regulamento.
 
@@ -54,9 +48,9 @@ Considerando o seguinte:
 
 (16) Para assegurar a plena autonomia e independência da Agência, esta deve ser dotada de um orçamento próprio, cujas receitas sejam essencialmente constituídas pela contribuição da Comunidade e pelo produto das taxas pagas pelos utilizadores do sistema. O processo orçamental comunitário deverá porém ser aplicável no que se refere à contribuição comunitária e a quaisquer outros subsídios a cargo do Orçamento Geral da União Europeia. A fiscalização das contas deverá ser efectuada pelo Tribunal de Contas.
 
-(17) As medidas de execução do presente regulamento deverão ser adoptadas, conforme for o caso, nos termos do artigo 2.o da Decisão n.o 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(5).
+(17) As medidas de execução do presente regulamento deverão ser adoptadas, conforme for o caso, nos termos do artigo 2.º da Decisão n.º 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0005)).
 
-(18) Atendendo a que o objectivo da acção encarada, nomeadamente a criação e aplicação uniforme de normas comuns em matéria de segurança da aviação civil e de protecção ambiental, não pode ser suficientemente realizado pelos Estados-Membros, e pode, pois, devido à dimensão ou aos efeitos da acção prevista, ser melhor alcançado a nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
+(18) Atendendo a que o objectivo da acção encarada, nomeadamente a criação e aplicação uniforme de normas comuns em matéria de segurança da aviação civil e de protecção ambiental, não pode ser suficientemente realizado pelos Estados-Membros, e pode, pois, devido à dimensão ou aos efeitos da acção prevista, ser melhor alcançado a nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, a presente directiva não excede o necessário para atingir aquele objectivo.
 
 (19) Antes da criação das delegações nacionais da Agência, importa definir, através de uma regulamentação de carácter geral, os requisitos que devem ser cumpridos e a contribuição que o Estado-Membro em causa deve dar.
 
@@ -64,7 +58,7 @@ Considerando o seguinte:
 
 (21) O objectivo geral a atingir é o de que a transferência de funções e tarefas dos Estados-Membros, incluindo os resultados da cooperação destes através das Autoridades Aeronáuticas Comuns para a Agência, se processe de forma eficaz, sem qualquer redução dos elevados níveis de segurança que actualmente se verificam, e sem qualquer impacto negativo nos calendários de certificação. É necessário tomar medidas adequadas para preparar a necessária transição.
 
-(22) O presente regulamento estabelece um quadro amplo e adequado para a certificação ambiental dos produtos aeronáuticos, bem como para a definição e concretização de requisitos técnicos comuns e de procedimentos administrativos no domínio da aviação civil. Convirá, pois, revogar oportunamente a Directiva 80/51/CEE do Conselho, de 20 de Dezembro de 1979, relativa à limitação de emissões sonoras de aeronaves subsónicas(6) e o anexo II do Regulamento (CEE) n.o 3922/91 do Conselho, de 16 de Dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no sector da aviação civil(7), sem prejuízo da certificação de produtos, pessoas e entidades já efectuada nos termos desses diplomas legislativos.
+(22) O presente regulamento estabelece um quadro amplo e adequado para a certificação ambiental dos produtos aeronáuticos, bem como para a definição e concretização de requisitos técnicos comuns e de procedimentos administrativos no domínio da aviação civil. Convirá, pois, revogar oportunamente a Directiva 80/51/CEE do Conselho, de 20 de Dezembro de 1979, relativa à limitação de emissões sonoras de aeronaves subsónicas ([^6^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0006)) e o anexo II do Regulamento (CEE) n.º 3922/91 do Conselho, de 16 de Dezembro de 1991, relativo à harmonização de normas técnicas e dos procedimentos administrativos no sector da aviação civil ([^7^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0007)), sem prejuízo da certificação de produtos, pessoas e entidades já efectuada nos termos desses diplomas legislativos.
 
 (23) O presente regulamento será aplicável a qualquer outra área relacionada com a segurança da aviação civil, com base numa futura proposta da Comissão em conformidade com o Tratado,
 

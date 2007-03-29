@@ -2,7 +2,9 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO I — PRINCÍPIOS
+## CAPÍTULO I
+
+### PRINCÍPIOS
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
@@ -10,7 +12,9 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-### CAPÍTULO II — REQUISITOS ESSENCIAIS
+## CAPÍTULO II
+
+### REQUISITOS ESSENCIAIS
 
 [Artigo 4.º — Princípios básicos e aplicabilidade](artigo-0004.md)
 
@@ -28,9 +32,13 @@
 
 [Artigo 11.º — Rede de informação](artigo-0011.md)
 
-### CAPÍTULO III — AGÊNCIA EUROPEIA PARA A SEGURANÇA DA AVIAÇÃO
+## CAPÍTULO III
 
-#### SECÇÃO I — ATRIBUIÇÕES
+### AGÊNCIA EUROPEIA PARA A SEGURANÇA DA AVIAÇÃO
+
+## SECÇÃO I
+
+### ATRIBUIÇÕES
 
 [Artigo 12.º — Criação e atribuições da Agência](artigo-0012.md)
 
@@ -46,7 +54,9 @@
 
 [Artigo 18.º — Relações internacionais](artigo-0018.md)
 
-#### SECÇÃO II — ESTRUTURA INTERNA
+## SECÇÃO II
+
+### ESTRUTURA INTERNA
 
 [Artigo 19.º — Estatuto jurídico, sede, delegações](artigo-0019.md)
 
@@ -96,7 +106,9 @@
 
 [Artigo 42.º — Recurso directo](artigo-0042.md)
 
-#### SECÇÃO III — MÉTODOS DE TRABALHO
+## SECÇÃO III
+
+### MÉTODOS DE TRABALHO
 
 [Artigo 43.º — Processo para a elaboração de pareceres, de especificações de certificação e de documentos de orientação](artigo-0043.md)
 
@@ -108,11 +120,13 @@
 
 [Artigo 47.º — Transparência e comunicação](artigo-0047.md)
 
-#### SECÇÃO IV — DISPOSIÇÕES FINANCEIRAS
+## SECÇÃO IV
+
+### DISPOSIÇÕES FINANCEIRAS
 
 [Artigo 48.º — Orçamento](artigo-0048.md)
 
-[Artigo 49.º — Execução e controlo orçamental](artigo-0049.md)
+[Artigo 49.º — Execução e controlo do orçamento](artigo-0049.md)
 
 [Artigo 50.º — Luta contra a fraude](artigo-0050.md)
 
@@ -122,7 +136,9 @@
 
 [Artigo 53.º — Regulamento relativo às taxas](artigo-0053.md)
 
-### CAPÍTULO IV — DISPOSIÇÕES FINAIS
+## CAPÍTULO IV
+
+### DISPOSIÇÕES FINAIS
 
 [Artigo 54.º — Comité](artigo-0054.md)
 
@@ -134,6 +150,36 @@
 
 [Artigo 58.º — Entrada em vigor](artigo-0058.md)
 
-[ANEXO I — Requisitos essenciais de aeronavegabilidade (previstos no artigo 5.o)](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — Aeronaves, a que se refere o n.o 2 do artigo 4.o](anexo-ii/anexo.md)
+[Requisitos essenciais de aeronavegabilidade (previstos no artigo 5.º)](anexo-i/requisitos-essenciais-de-aeronavegabilidade-previstos-no-art.md)
+
+## ANEXO II
+
+[Aeronaves, a que se refere o n.º 2 do artigo 4.º](anexo-ii/aeronaves-a-que-se-refere-o-n-o-2-do-artigo-4-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0001)) JO C 154 E de 29.5.2001, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0002)) JO C 221 de 7.8.2001, p. 38.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 5 de Setembro de 2001 (JO C 72 E de 21.3.2002, p. 146), posição comum do Conselho de 19 de Dezembro de 2001 (JO C 58 E de 5.3.2002, p. 44) e decisão do Parlamento Europeu de 9 de Abril de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 18 de Junho de 2002.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0006)) JO L 18 de 24.1.1980, p. 26. Directiva com a última redacção que lhe foi dada pela Directiva 83/206/CEE (JO L 117 de 4.5.1983, p. 15).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0007)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2871/2000 (JO L 333 de 29.12.2000, p. 47).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0008)) JO L 145 de 31.5.2001, p. 43.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0009)) JO L 245 de 29.9.2003, p. 7.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0010)) JO L 136 de 31.5.1999, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0011)) JO L 136 de 31.5.1999, p. 15.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#src.E0012)) JO L 357 de 31.12.2002, p. 72 (rectificação no JO L 2 de 7.1.2003, p. 39).
