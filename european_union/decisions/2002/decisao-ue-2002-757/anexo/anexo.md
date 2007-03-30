@@ -22,25 +22,29 @@ iii) foi desinfectada por meio de um tratamento adequado por ar quente ou água 
 
 c) No caso da madeira serrada com ou sem casca residual aderente, se for visível a marca «*Kiln-dried*» (seca em estufa), «KD» ou outra marca reconhecida internacionalmente, aposta na madeira ou na sua embalagem em conformidade com as práticas comerciais correntes, comprovativa de que a que a madeira foi seca em estufa até atingir um teor de humidade, expresso em percentagem da matéria seca aquando da transformação, inferior a 20 %, obtido através de um programa tempo/temperatura adequado.
 
-3. Os vegetais destinados à plantação de *Viburnum* spp., *Camellia* spp. e *Rhododendro*n spp., excepto os de *Rhododendron simsii* Planch, com excepção das sementes, originários da Comunidade só podem ser retirados do seu local de produção se estiverem acompanhados de um passaporte fitossanitário e:
+3. Os vegetais destinados à plantação de *Viburnum* spp., *Camellia* spp. e *Rhododendro*n spp., excepto os de *Rhododendron simsii* Planch, com excepção das sementes, originários da Comunidade só podem [**►M2**](http://publications.europa.eu/resource/celex/32007D0201) circular na Comunidade**◄** se estiverem acompanhados de um passaporte fitossanitário e:
 
 a) Os vegetais forem originários de zonas onde, reconhecidamente, não se registe a ocorrência do organismo prejudicial; ou
 
-b) Não tiverem sido observados, no local de produção, sinais da presença do organismo prejudicial nesses vegetais desde o início do último ciclo vegetativo completo durante inspecções oficiais, que incluíram testes laboratoriais relativos a quaisquer sintomas suspeitos, efectuados pelo menos uma vez em momentos adequados durante o período de crescimento activo dos vegetais; ou
+b) Não tiverem sido observados, no local de produção, sinais da presença do organismo prejudicial nesses vegetais desde o início do último ciclo vegetativo completo durante inspecções oficiais, que incluíram testes laboratoriais relativos a quaisquer sintomas suspeitos, efectuados pelo menos uma vez em momentos adequados durante o período de crescimento activo dos vegetais [**►M2**](http://publications.europa.eu/resource/celex/32007D0201) e, a partir de 1 de Maio de 2007, efectuados pelo menos duas vezes durante a época vegetativa, em momentos adequados durante o período de crescimento activo dos vegetais; a intensidade dessas inspecções terá em conta o sistema particular de produção dos vegetais**◄**; ou
 
-c) Nos casos em que tiverem sido observados, no local de produção, sinais da presença do organismo prejudicial nesses vegetais, tiverem sido tomadas medidas adequadas para erradicar o organismo prejudicial, consistindo essas medidas, pelo menos, na destruição dos vegetais infectados e de todos os vegetais susceptíveis num raio de 2 metros dos vegetais infectados, e:
+c) Nos casos em que tiverem sido observados, no local de produção, sinais da presença do organismo prejudicial nesses vegetais, foram tomadas medidas adequadas para erradicar o organismo prejudicial, consistindo essas medidas, pelo menos, no seguinte:
 
-i) relativamente a todos os vegetais susceptíveis num raio de 10 metros dos vegetais infectados, e relativamente a todos os vegetais restantes do lote afectado:
+i) destruição dos vegetais infectados e de todos os vegetais susceptíveis num raio de 2 metros dos vegetais infectados, incluindo os suportes de cultura que lhes estão associados e os resíduos vegetais,
 
-— os vegetais tiverem sido retidos no local de produção, e
+ii) relativamente a todos os vegetais susceptíveis num raio de 10 metros dos vegetais infectados, e relativamente a todos os vegetais restantes do lote afectado:
 
-— tiverem sido submetidos a inspecções adicionais pelo menos duas vezes nos três meses seguintes à tomada das medidas de erradicação, durante o período de crescimento activo dos vegetais, e
+— os vegetais foram retidos no local de produção,
 
-— durante esse período de três meses não tiverem sido efectuados quaisquer tratamentos que possam ter suprimido os sintomas do organismo prejudicial, e
+— os vegetais foram submetidos a inspecções oficiais adicionais pelo menos duas vezes nos três meses seguintes à tomada das medidas de erradicação, durante o seu período de crescimento activo,
 
-— na sequência dessas inspecções oficiais, os vegetais tiverem sido considerados isentos do organismo prejudicial;
+— durante esse período de três meses não foram efectuados quaisquer tratamentos que possam ter suprimido os sintomas do organismo prejudicial,
 
-ii) relativamente a todos os outros vegetais susceptíveis no local de produção, os vegetais tiverem sido submetidos a uma reinspecção oficial intensiva, na sequência da descoberta, e tiverem sido considerados isentos do organismo prejudicial nessas inspecções.
+— na sequência dessas inspecções oficiais, os vegetais foram considerados isentos do organismo prejudicial,
+
+iii) relativamente a todos os outros vegetais susceptíveis no local de produção, os vegetais foram submetidos a uma reinspecção oficial intensiva, na sequência da descoberta, e foram considerados isentos do organismo prejudicial nessas inspecções,
+
+iv) foram tomadas medidas fitossanitárias adequadas na superfície de cultura, num raio de 2 metros dos vegetais infectados.
 
 4. Nos casos em que tiverem sido detectados sinais do organismo prejudicial em quaisquer vegetais em locais da Comunidade, com excepção dos locais de produção, os Estados-Membros tomarão as medidas apropriadas para, pelo menos, circunscrever o organismo prejudicial. Tais medidas podem incluir a determinação da zona em causa em que as medidas devem ser aplicadas.
 

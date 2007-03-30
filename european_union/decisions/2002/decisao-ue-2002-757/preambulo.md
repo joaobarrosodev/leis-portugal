@@ -10,7 +10,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua dispersão no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/71bb73cf-0abe-4670-8285-9823c6e0bf62.0017.03/DOC_1#E0001)), com a última redacção que lhe foi dada pela Directiva 2002/36/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/71bb73cf-0abe-4670-8285-9823c6e0bf62.0017.03/DOC_1#E0002)), e, nomeadamente, o n.º 3, terceira frase, do seu artigo 16.º,
+Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua dispersão no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/c2919396-942a-4ee1-97fc-e6d38d56a6ad.0018.03/DOC_1#E0001)), com a última redacção que lhe foi dada pela Directiva 2002/36/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/c2919396-942a-4ee1-97fc-e6d38d56a6ad.0018.03/DOC_1#E0002)), e, nomeadamente, o n.º 3, terceira frase, do seu artigo 16.º,
 
 (1) Sempre que um Estado-Membro estime que há um perigo de introdução ou propagação no seu território de um organismo prejudicial não constante do anexo I ou do anexo II da Directiva 2000/29/CE, pode adoptar provisoriamente todas as medidas adicionais necessárias para se proteger desse perigo.
 

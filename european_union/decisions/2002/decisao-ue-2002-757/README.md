@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-09-20 | eu:celex:32002D0757:por |
 | 2004-04-30 | DECISÃO DA COMISSÃO de 29 de Abril de 2004 |
+| 2007-03-30 | DECISÃO DA COMISSÃO de 27 de Março de 2007 |
