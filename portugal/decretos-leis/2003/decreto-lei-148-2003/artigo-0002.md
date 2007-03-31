@@ -6,4 +6,6 @@
 
 a) Beneficiem de um direito especial ou exclusivo, concedido por um Estado membro ao abrigo do n.º 1 do artigo 86.º do Tratado das Comunidades Europeias;
 
-b) Tenham sido classificadas como encarregadas da gestão de um serviço de interesse económico geral, ao abrigo do n.º 2 do artigo 86.º do Tratado das Comunidades Europeias e nos termos do disposto no artigo 19.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e que recebam quaisquer auxílios, seja qual for a forma que os mesmos revistam, incluindo subvenção, apoio ou compensação, atribuídos em conexão com o exercício desse serviço e que prossigam outras actividades.
+b) Tenham sido classificadas como encarregadas da gestão de um serviço de interesse económico geral, ao abrigo do n.º 2 do artigo 86.º do Tratado das Comunidades Europeias e nos termos do disposto no artigo 19.º do Decreto-Lei n.º 558/99, de 17 de Dezembro, e que recebam uma compensação em relação ao serviço público prestado, qualquer que seja a forma que a mesma assuma, e que prossigam outras actividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2007-520473), em vigor a partir de 2007-03-31
