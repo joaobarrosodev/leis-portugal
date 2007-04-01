@@ -77,7 +77,7 @@ b) Período de 2005/2006
 | Países Baixos | 11 074 692,000 |
 | Áustria | 2 749 401,000 |
 | Polónia | 8 964 017,000 |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/0e3f00e4-ca5a-4621-95da-fc95183aaeed.0016.03/DOC_1#E0011) | 1 920 461,000 |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/d27206ee-2758-4d84-8ec8-60007b8bb60b.0017.03/DOC_1#E0011) | 1 920 461,000 |
 | Eslovénia | 560 424,000 |
 | Eslováquia | 1 013 316,000 |
 | Finlândia | 2 407 003,324 |

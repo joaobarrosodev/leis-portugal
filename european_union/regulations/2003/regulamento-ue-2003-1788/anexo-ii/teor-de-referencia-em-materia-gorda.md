@@ -42,7 +42,7 @@ Polónia 39,00
 
 Portugal 37,30
 
-Roménia 35,93
+Roménia [**►M4**](http://publications.europa.eu/resource/celex/32007R0336) 38,5**◄**
 
 Eslovénia 41,30
 
