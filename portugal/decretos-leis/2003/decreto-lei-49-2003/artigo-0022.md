@@ -27,3 +27,5 @@ l) Definir os requisitos de ligação que garantam a optimização das acções 
 m) Exercer as funções de administração das bases de dados e das redes de comunicações;
 
 n) Apoiar a criação de bases de dados de apoio à decisão e colaborar no estabelecimento de compatibilização e comunicação com os demais ficheiros e bases de dados de outras entidades relacionadas com a protecção civil.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 75/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2007-520461), em vigor a partir de 2007-04-01

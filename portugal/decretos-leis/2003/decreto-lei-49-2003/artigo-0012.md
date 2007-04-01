@@ -23,3 +23,5 @@ g) Apoiar as iniciativas e os esforços que visem a prevenção e o combate a in
 4 - O NPF será apoiado na sua acção por uma comissão que integrará representantes designados pelos membros do Governo responsáveis pelas áreas da defesa, agricultura, administração local, ordenamento do território e ambiente.
 
 > Nota: [Artigo 11.º, Decreto Regulamentar n.º 5/2004 - Diário da República n.º 94/2004, Série I-B de 2004-04-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/5-2004-223378) É extinto, a partir de 26 de abril de 2004, o Núcleo de Protecção da Floresta, serviço central do Serviço Nacional de Bombeiros e Protecção Civil, previsto no presente artigo.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 75/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2007-520461), em vigor a partir de 2007-04-01

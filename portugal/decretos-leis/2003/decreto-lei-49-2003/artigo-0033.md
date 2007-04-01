@@ -15,3 +15,5 @@ e) Apreciar, em termos pedagógicos e preventivos, a actividade dos serviços do
 f) Estudar e propor medidas destinadas a melhorar o funcionamento dos serviços.
 
 2 - O Gabinete Jurídico e de Auditoria é coordenado por um técnico superior licenciado em Direito.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 75/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2007-520461), em vigor a partir de 2007-04-01

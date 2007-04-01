@@ -53,3 +53,5 @@ g) Exercer a acção tutelar sobre os corpos de bombeiros, nomeadamente zelando 
 h) Promover e incentivar todas as formas de auxílio ao cabal exercício da missão dos corpos de bombeiros;
 
 i) Promover a vigilância sanitária, higiene e segurança do pessoal e a investigação de acidentes nos corpos de bombeiros.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 75/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2007-520461), em vigor a partir de 2007-04-01
