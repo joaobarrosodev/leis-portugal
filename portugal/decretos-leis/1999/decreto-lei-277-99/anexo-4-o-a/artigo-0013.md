@@ -1,9 +1,7 @@
-###### Artigo 13.º — Sanções acessórias
+###### Artigo 13.º — Apreensão cautelar e sanções acessórias
 
-Às contra-ordenações previstas mencionadas no artigo anterior podem, em simultâneo com a coima e nos termos da lei geral, ser aplicadas as seguintes sanções acessórias:
+1 - As entidades a que se refere o artigo 11.º do presente decreto-lei podem proceder a apreensões cautelares, nos termos do disposto no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto.
 
-a) Privação do direito a subsídios ou benefício outorgado por entidades ou serviços públicos;
+2 - A entidade competente para aplicar a coima tem igualmente competência para a aplicação das sanções acessórias que se mostrem adequadas, nos termos do disposto na Lei n.º 50/2006, de 29 de Agosto.
 
-b) Privação do direito de participação em concursos públicos que tenham como objecto a empreitada ou a concessão de obras, o fornecimento de bens e serviços, a concessão de serviços públicos e a atribuição de licenças e alvarás;
-
-c) Suspensão de autorizações, licenças e alvarás.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 72/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2007-520260), em vigor a partir de 2007-04-01

@@ -1,7 +1,35 @@
-###### Artigo 12.º — Contra-ordenações
+###### Artigo 12.º — Classificação das contra-ordenações
 
-1 - Constitui contra-ordenação punível com coima de 100000$00 a 3000000$00, no caso de pessoas colectivas e de 50000$00 a 500000$00, no caso de pessoas singulares, a infracção ao disposto nos n.os 1 e 3 do artigo 3.º e nos n.os 1, 2, 3, 4 e 5 do artigo 5.º
+1 - Constitui contra-ordenação ambiental leve:
 
-2 - Constitui contra-ordenação punível com coima de 500000$00 a 9000000$00, no caso das pessoas colectivas, e 100000$00 a 750000$00, no caso das pessoas singulares, a infracção ao disposto no n.º 2 do artigo 3.º, nos n.os 1, 3 e 6 do artigo 4.º, nos n.os 1 e 2 do artigo 6.º e nos n.os 1 e 3 do artigo 7.º
+a) O incumprimento pelo detentor da obrigação prevista no n.º 3 do artigo 3.º;
 
-3 - A tentativa e a negligência são sempre puníveis.
+b) O incumprimento pelo detentor da obrigação de comunicar a informação a que se referem os n.os 1, 2 e 4 do artigo 4.º;
+
+c) O incumprimento pelo detentor da obrigação de rotular os equipamentos nos termos previstos no n.º 3 do artigo 4.º;
+
+d) A falta da inscrição a que se refere o n.º 7 do artigo 4.º;
+
+e) O incumprimento pelas empresas a quem cabe essa responsabilidade das obrigações estabelecidas nos n.os 2 e 3 do artigo 5.º
+
+2 - Constitui contra-ordenação ambiental grave:
+
+a) O incumprimento da obrigação de submeter os equipamentos potencialmente contaminados com PCB a análises químicas, prevista no n.º 3 do artigo 4.º-A;
+
+b) A violação do disposto nos n.os 1, 4, 5 e 7 do artigo 5.º;
+
+c) O exercício não autorizado das operações a que se refere o artigo 8.º
+
+3 - Constitui contra-ordenação ambiental muito grave:
+
+a) O incumprimento das obrigações de descontaminação e eliminação previstas no artigo 4.º-A;
+
+b) A inobservância das condições de descontaminação previstas nos n.os 1 e 2 do artigo 6.º;
+
+c) A violação das proibições estabelecidas nos n.os 1 e 3 do artigo 7.º
+
+4 - A tentativa e a negligência são sempre puníveis.
+
+5 - A condenação pela prática das infracções graves e muito graves previstas respectivamente nos n.os 2 e 3 do presente artigo pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima em abstracto aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 72/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2007-520260), em vigor a partir de 2007-04-01

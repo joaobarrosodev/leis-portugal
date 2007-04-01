@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Inventário](artigo-0004.md)
 
+[Anexo 4.º-A — Obrigações específicas dos detentores de PCB e equipamentos que os contenham](anexo-4-o-a/anexo.md)
+
 [Artigo 5.º — Descontaminação, armazenagem, eliminação e transporte](anexo-4-o-a/artigo-0005.md)
 
 [Artigo 6.º — Condições de descontaminação](anexo-4-o-a/artigo-0006.md)
@@ -24,9 +26,9 @@
 
 [Artigo 11.º — Fiscalização](anexo-4-o-a/artigo-0011.md)
 
-[Artigo 12.º — Contra-ordenações](anexo-4-o-a/artigo-0012.md)
+[Artigo 12.º — Classificação das contra-ordenações](anexo-4-o-a/artigo-0012.md)
 
-[Artigo 13.º — Sanções acessórias](anexo-4-o-a/artigo-0013.md)
+[Artigo 13.º — Apreensão cautelar e sanções acessórias](anexo-4-o-a/artigo-0013.md)
 
 [Artigo 14.º — Instrução de processos e aplicação de sanções](anexo-4-o-a/artigo-0014.md)
 
@@ -36,8 +38,12 @@
 
 [Artigo 17.º — Revogação](anexo-4-o-a/artigo-0017.md)
 
+[Assinatura](anexo-4-o-a/assinatura.md)
+
 [Anexo I — Inventário de PCB](anexo-i/anexo.md)
 
 [Anexo II — Indicações para a rotulagem dos equipamentos que contêm PCB](anexo-ii/anexo.md)
 
 [Anexo III — Marcação dos equipamentos descontaminados que tenham contido PCB](anexo-iii/anexo.md)
+
+[Anexo IV — Calendarização prevista no n.º 1 do artigo 4.º-A](anexo-iv/anexo.md)

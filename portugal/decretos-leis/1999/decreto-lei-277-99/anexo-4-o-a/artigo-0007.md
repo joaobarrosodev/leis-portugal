@@ -14,6 +14,8 @@ d) O enchimento dos transformadores com PCB.
 
 a) Para eliminação;
 
-b) Para completar níveis em equipamentos já em serviço à data de entrada em vigor do presente diploma, desde que não seja possível, por razões técnicas, o uso de produtos de substituição e nas condições estipuladas no n.º 6.
+b) Para completar níveis em equipamentos já em serviço à data de entrada em vigor do presente diploma, desde que não seja possível, por razões técnicas, o uso de produtos de substituição e nas condições estipuladas no n.º 3.
 
 3 - Até à sua descontaminação, desactivação e ou eliminação, nos termos do presente diploma, a manutenção dos transformadores que contenham PCB apenas pode continuar se tiver como objectivo assegurar que os PCB neles contidos satisfazem as regras ou especificações técnicas relativas à qualidade dieléctrica e desde que os transformadores se encontrem em bom estado e não apresentem fugas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13-D/99 - Diário da República n.º 203/1999, 2º Suplemento, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-d-1999-141846), produz efeitos a partir de 1999-07-28
