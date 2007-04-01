@@ -21,3 +21,5 @@ g) Ordenar a realização das acções da competência própria da IGF ou superi
 3 - O inspector-geral de finanças pode delegar nos subinspectores-gerais de finanças a prática de actos da sua competência própria com faculdade de subdelegação.
 
 4 - O inspector-geral de finanças é substituído, nas suas ausências, faltas ou impedimentos, pelo subinspector-geral de finanças a designar para o efeito.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 79/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2007-520464), em vigor a partir de 2007-04-01

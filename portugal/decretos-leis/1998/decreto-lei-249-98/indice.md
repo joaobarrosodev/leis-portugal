@@ -4,11 +4,15 @@
 
 ### Capítulo I — Natureza, missão e âmbito de intervenção
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 79/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2007-520464), em vigor a partir de 2007-04-01
+
 [Artigo 1.º — Natureza e missão](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de intervenção](artigo-0002.md)
 
 ### Capítulo II — Organização e gestão
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 79/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2007-520464), em vigor a partir de 2007-04-01
 
 [Artigo 3.º — Princípios](artigo-0003.md)
 
@@ -89,5 +93,7 @@
 [Artigo 36.º — Concursos pendentes](artigo-0036.md)
 
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal](anexo/anexo.md)

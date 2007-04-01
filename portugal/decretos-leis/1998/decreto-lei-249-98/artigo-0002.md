@@ -29,3 +29,5 @@ e) Desempenhar quaisquer outras tarefas de apoio técnico especializado para que
 3 - A intervenção da IGF abrange as entidades do sector público administrativo e empresarial, bem como dos sectores privado e cooperativo, quando sejam sujeitos de relações financeiras ou tributárias com o Estado ou com a União Europeia ou quando se mostre indispensável ao controlo indirecto de quaisquer entidades abrangidas pela sua acção, sem prejuízo das competências específicas de supervisão do Banco de Portugal, do Instituto de Seguros de Portugal e da Comissão do Mercado de Valores Mobiliários.
 
 4 - A IGF tem sede em Lisboa e centros de apoio regional no Porto e em Coimbra, abrangendo o âmbito da sua actuação todo o território nacional.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 79/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2007-520464), em vigor a partir de 2007-04-01
