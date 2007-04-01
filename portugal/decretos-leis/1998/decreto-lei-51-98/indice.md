@@ -12,6 +12,8 @@
 
 ### Capítulo II — Órgãos, estrutura e competências
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
+
 [Artigo 4.º — Director-geral](artigo-0004.md)
 
 [Artigo 5.º — Conselho coordenador](artigo-0005.md)
@@ -43,6 +45,8 @@
 [Artigo 18.º — Delimitação geográfica](artigo-0018.md)
 
 ### Capítulo III — Funcionamento dos serviços
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
 [Artigo 19.º — Equipas de projecto](artigo-0019.md)
 
@@ -80,11 +84,15 @@
 
 ### Capítulo V — Património e dotações
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
+
 [Artigo 35.º — Transferencia de património](artigo-0035.md)
 
 [Artigo 36.º — Efectivação das transferências](artigo-0036.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
 
 [Artigo 37.º — Centro de informática de grande dimensão](artigo-0037.md)
 
