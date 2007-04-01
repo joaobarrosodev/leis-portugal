@@ -4,11 +4,15 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 33/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-2007-520448), em vigor a partir de 2007-04-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Atribuições](artigo-0002.md)
 
 ### Capítulo II — Órgãos e serviços
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 33/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-2007-520448), em vigor a partir de 2007-04-01
 
 [Artigo 3.º — Órgãos e serviços](artigo-0003.md)
 
@@ -26,11 +30,15 @@
 
 ### Capítulo III — Administração financeira e patrimonial
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 33/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-2007-520448), em vigor a partir de 2007-04-01
+
 [Artigo 10.º — Instrumentos de gestão](artigo-0010.md)
 
 [Artigo 11.º — Receitas](artigo-0011.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 33/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-2007-520448), em vigor a partir de 2007-04-01
 
 [Artigo 12.º — Quadros de pessoal](artigo-0012.md)
 
@@ -39,6 +47,8 @@
 [Artigo 14.º — Distribuição de pessoal pelos serviços](artigo-0014.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 33/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/33-2007-520448), em vigor a partir de 2007-04-01
 
 [Artigo 15.º — Cessação das comissões de serviço](artigo-0015.md)
 
