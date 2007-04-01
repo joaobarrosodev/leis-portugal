@@ -9,3 +9,5 @@ b) As importâncias provenientes da prestação de serviços de informática nas
 c) Quaisquer outras receitas permitidas por lei e, bem assim, os subsídios concedidos por entidades públicas ou privadas.
 
 2 - Os critérios e tabelas respeitantes à obtenção das receitas previstas na alínea b) do número anterior são estabelecidos por despacho do Ministro das Finanças.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01

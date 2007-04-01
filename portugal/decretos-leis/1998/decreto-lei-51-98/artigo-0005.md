@@ -21,3 +21,5 @@ g) Emitir os pareceres solicitados pelo director-geral da DGITA ou pelo conselho
 3 - O conselho coordenador é constituído por sete membros, sendo seis em representação da DGCI, DGAIEC e DGITA, dois por cada uma das referidas direcções-gerais, designados pelos respectivos directores-gerais, e um designado pelo Ministro das Finanças.
 
 4 - O regulamento do conselho é aprovado pelo Ministro das Finanças, mediante proposta dos respectivos membros.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01

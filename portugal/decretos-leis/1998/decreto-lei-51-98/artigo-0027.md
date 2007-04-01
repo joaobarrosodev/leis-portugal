@@ -5,3 +5,5 @@
 2 - O pessoal que se encontre em regime de destacamento, requisição, comissão de serviço ou outras situações precárias previstas na lei manter-se-á em idêntico regime.
 
 3 - O pessoal das carreiras específicas da DGCI e da DGAIEC, em exercício de funções nos serviços de informática que transitem para a DGITA continuará a exercer as mesmas funções, em regime de destacamento, pelo período de um ano, renovável, no caso de serem necessários ao normal funcionamento da unidade orgânica a que estão afectos, salvo requerimento em contrário.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01

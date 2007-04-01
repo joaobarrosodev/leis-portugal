@@ -19,3 +19,5 @@ f) Gerir e manter permanentemente actualizadas as enciclopédias globais de dado
 a) Divisão de Planeamento e Controlo, à qual incumbe a realização das competências referidas nas alíneas a) a c) do número anterior;
 
 b) Divisão de Gestão de Informação, à qual incumbem as tarefas referidas nas alíneas d) a f) do número anterior.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01

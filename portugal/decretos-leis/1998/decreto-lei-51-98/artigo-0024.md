@@ -5,3 +5,5 @@
 2 - O lugar de chefe da Divisão de Produção será provido nos termos da lei geral e, bem assim, de entre indivíduos pertencentes à carreira de programador há pelo menos quatro anos, ainda que não habilitados com curso superior, conforme o previsto no normativo referido no número anterior, e, ainda, de entre peritos tributários de 2.ª classe habilitados com licenciatura adequada, em exercício de funções na área da informática há mais de quatro anos.
 
 3 - Até à conclusão dos concursos para os primeiros provimentos dos cargos dirigentes da DGITA, os respectivos lugares podem ser exercidos em regime de substituição, nos termos da lei geral.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01

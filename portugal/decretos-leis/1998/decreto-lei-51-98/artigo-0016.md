@@ -17,3 +17,5 @@ d) Acompanhamento dos sistemas informáticos em produção.
 4 - As áreas e os núcleos de sistemas são dirigidos por coordenadores, equiparados, para todos os efeitos legais, excepto o disposto nos n.os 10 a 12 do artigo 18.º do Decreto-Lei n.º 323/89, de 26 de Setembro, na redacção conferida pelo artigo 1.º do Decreto-Lei n.º 34/93, de 13 de Fevereiro, a director de serviços e a chefe de divisão, respectivamente.
 
 5 - Os coordenadores mencionados no número anterior são nomeados de acordo com os limites estabelecidos pela dotação do quadro de pessoal da DGITA.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar n.º 24/2007 - Diário da República n.º 63/2007, Série I de 2007-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2007-520465), em vigor a partir de 2007-04-01
