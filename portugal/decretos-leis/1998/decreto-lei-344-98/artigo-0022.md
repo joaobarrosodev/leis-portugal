@@ -1,5 +1,5 @@
 ###### Artigo 22.º — Exercício conjunto de funções
 
-1 - Os directores de contabilidade podem exercer conjuntamente as suas funções em mais de um dos serviços centrais ou delegações de contabilidade, mediante determinação do director-geral e quando as necessidades de serviço o imponham.
+(Revogado.)
 
-2 - Os chefes de divisão de contabilidade podem exercer conjuntamente as suas funções em mais de uma divisão dentro de cada serviço central ou delegação, mediante determinação do respectivo director e quando as necessidades de serviço o imponham.
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

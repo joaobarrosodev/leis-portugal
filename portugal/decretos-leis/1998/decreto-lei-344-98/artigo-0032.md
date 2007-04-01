@@ -1,6 +1,8 @@
 ###### Artigo 32.º — Revogação de legislação anterior
 
-São revogados pelo presente decreto-lei os artigos 1.º a 8.º, 10.º a 12.º, 14.º, 15.º e 19.º a 27.º do [Decreto-Lei n.º 499/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/499-1979-365889), de 22 de Dezembro.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.
 
 Visto e aprovado em Conselho de Ministros de 24 de Setembro de 1998. - José Veiga Simão - António Luciano Pacheco de Sousa Franco - Jorge Paulo Sacadura Almeida Coelho.
 

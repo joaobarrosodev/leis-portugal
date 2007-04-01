@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Carreiras específicas
 
-A estrutura e regime das carreiras específicas existentes ou a criar na DGO, bem como as regras de transição de pessoal para as mesmas, serão objecto de diploma próprio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

@@ -1,3 +1,5 @@
 ###### Artigo 16.º — Direcção dos serviços centrais
 
-Os serviços centrais previstos no artigo 6.º são dirigidos pelo pessoal dirigente a que se refere o artigo 20.º
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

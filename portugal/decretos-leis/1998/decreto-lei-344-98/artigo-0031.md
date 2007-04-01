@@ -1,7 +1,5 @@
 ###### Artigo 31.º — Publicações
 
-1 - Cabe à DGO promover a publicação, mediante a utilização de meios próprios na respectiva impressão, dos volumes do Orçamento do Estado, da Conta Geral do Estado, bem como de quaisquer separatas de receita ou despesa, revistas, boletins e outros trabalhos relacionados com a divulgação da sua actividade.
+(Revogado.)
 
-2 - Constitui receita própria da DGO o produto da venda de publicações cuja edição lhe pertence mediante tabela de preços aprovada pelo Ministro das Finanças.
-
-3 - A receita referida no número anterior será aplicada nas despesas de funcionamento da DGO.
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

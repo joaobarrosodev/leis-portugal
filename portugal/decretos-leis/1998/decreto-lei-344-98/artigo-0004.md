@@ -1,9 +1,5 @@
 ###### Artigo 4.º — Órgãos e serviços
 
-A DGO dispõe dos seguintes órgãos e serviços:
+(Revogado.)
 
-a) Órgãos de direcção;
-
-b) Serviços centrais;
-
-c) Delegações.
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

@@ -1,13 +1,5 @@
 ###### Artigo 9.º — Direcção de Serviços de Auditoria
 
-À Direcção de Serviços de Auditoria incumbe:
+(Revogado.)
 
-a) Propor o plano anual das auditorias a realizar;
-
-b) Promover e coordenar a realização de acções das auditorias que sejam determinadas;
-
-c) Assegurar, em colaboração com outros organismos do Ministério, a eficiência e complementaridade dos controlos da administração financeira do Estado;
-
-d) Propor as orientações necessárias nas matérias das suas competências;
-
-e) Elaborar instruções tendentes à adopção de critérios uniformes do cumprimento das disposições legais sobre despesas públicas, a incluir em circulares normativas, e elaborar um manual de auditoria.
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.

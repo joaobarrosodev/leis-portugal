@@ -1,3 +1,5 @@
 ###### Artigo 30.º — Providências orçamentais
 
-No corrente ano, os encargos resultantes da aplicação do presente diploma serão satisfeitos pelas disponibilidades existentes nas verbas adequadas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 80/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2007-520433), publicado em 2007-03-29.
