@@ -20,9 +20,9 @@ b) Outra parcela que consubstancia a diferença entre a remuneração calculada 
 
 8 - São afectas ao pagamento do suplemento e do abono previstos no mapa II as seguintes receitas:
 
-a) Cobradas nos termos das observações 6.ª e 7.ª e 3.ª e 4.ª, respectivamente, das tabelas I e II anexas à Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 46311, de 27 de Abril de 1965;
+a) As cobradas nos termos do artigo 14.º da tabela anexa à Reforma Aduaneira, aprovada pelo Decreto-Lei n.º 46311, de 27 de Abril de 1965;
 
-b) 15% dos emolumentos pessoais, cobrados nos termos dos artigos 2.º, 3.º, 4.º, 5.º e 6.º da tabela II anexa à Reforma Aduaneira;
+b) 15% das taxas cobradas nos termos dos artigos 6.º, 7.º, 8.º, 9.º, 10.º e 13.º da tabela anexa à Reforma Aduaneira;
 
 c) 50% do valor das multas ou coimas cobradas em processos de infracção fiscal, nos termos do artigo 61.º do Decreto-Lei n.º 376-A/89, de 25 de Outubro;
 
@@ -31,5 +31,7 @@ d) 4% dos montantes retidos nos termos do n.º 3 do artigo 2.º da Decisão do C
 9 - Sempre que, em qualquer ano, as receitas previstas nas alíneas b) e d) do número anterior sejam inferiores a 35% dos custos do suplemento, serão transferidas verbas para o fundo de estabilização até repor aquela percentagem, podendo, designadamente, para o efeito ser elevadas as percentagens previstas nas alíneas b) e d).
 
 10 - A percentagem prevista na alínea b) do n.º 8 pode ser elevada na medida em que se revelar indispensável para cobrir os custos dos subsídios de deslocação a incorporar no Orçamento do Estado a partir de 1991.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 68/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2007-520470), em vigor a partir de 2007-04-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2003 - Diário da República n.º 29/2003, Série I-A de 2003-02-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2003-209587), em vigor a partir de 2003-02-09
