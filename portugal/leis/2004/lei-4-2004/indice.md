@@ -90,6 +90,8 @@
 
 [Artigo 32.º — Transição de regimes](artigo-0032.md)
 
+[Artigo 32.º-A — Alteração de regimes de pessoal](artigo-0032-a.md)
+
 [Artigo 33.º — Revogação](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
