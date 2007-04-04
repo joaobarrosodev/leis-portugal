@@ -28,7 +28,7 @@ c) Para efeitos da aplicação dos números I) e IV) da alínea a), deverão ser
 
 3.º Sociedades em relação de grupo: sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respectivas sedes se situarem em Portugal ou no estrangeiro;
 
-4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro país da Comunidade Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0646" title="Link para Directiva da Comunidade Europeia">89/646/CEE</a> do Conselho, de 15 de Dezembro de 1989, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
+4.º Instituição financeira: empresa que, não sendo uma instituição de crédito, e encontrando-se sediada fora do território nacional mas noutro Estado membro da União Europeia, tenha como actividade principal tomar participações ou exercer uma ou mais das actividades referidas nos n.os 2 a 12 da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, ou, tendo a sede em país terceiro, exerça, a título principal, uma ou mais das actividades equivalentes às referidas no artigo 5.º;
 
 5.º Sucursal: estabelecimento de uma empresa desprovido de personalidade jurídica e que efectue directamente, no todo ou em parte, operações inerentes à actividade da empresa;
 
@@ -75,6 +75,8 @@ a1) De uma participação, entendida como a detenção, directa ou indirecta, de
 a2) De uma relação de domínio; ou
 
 b) Ligadas a uma terceira pessoa através de uma relação de domínio.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 104/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2007-520193), em vigor a partir de 2007-04-04
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 

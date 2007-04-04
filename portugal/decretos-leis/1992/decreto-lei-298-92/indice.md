@@ -88,9 +88,9 @@
 
 [Artigo 29.º — Caixas económicas e caixas de crédito agrícola mútuo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029.md)
 
-[Artigo 29.º-B — Intervenção do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
-
 [Artigo 29.º-A — Intervenção da Comissão do Mercado de Valores Mobiliários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-a.md)
+
+[Artigo 29.º-B — Intervenção do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0029-b.md)
 
 ### Capítulo III — Administração e fiscalização
 
@@ -274,6 +274,8 @@
 
 [Artigo 93.º — Supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0093.md)
 
+[Artigo 93.º-A — Informação a divulgar](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0093-a.md)
+
 ### Capítulo II — Normas prudenciais
 
 [Artigo 94.º — Princípio geral](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0094.md)
@@ -328,6 +330,12 @@
 
 [Artigo 116.º — Procedimentos de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116.md)
 
+[Artigo 116.º-A — Processo de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-a.md)
+
+[Artigo 116.º-B — Critérios técnicos relativos à análise e avaliação pelo Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-b.md)
+
+[Artigo 116.º-C — Medidas correctivas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0116-c.md)
+
 [Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
 [Artigo 117.º-A — Sociedades relevantes para sistemas de pagamentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
@@ -368,15 +376,29 @@
 
 [Artigo 132.º-B — Operações intragrupo com as companhias mistas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-b.md)
 
+[Artigo 132.º-C — Acordo sobre o âmbito de competência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0132-c.md)
+
 [Artigo 133.º — Outras regras](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0133.md)
 
 [Artigo 134.º — Prestação de informações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0134.md)
 
 [Artigo 135.º — Colaboração de autoridades de supervisão de outros países comunitários com o Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135.md)
 
+[Artigo 135.º-A — Competências do Banco de Portugal a nível da União Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0135-a.md)
+
 [Artigo 136.º — Colaboração do Instituto de Seguros de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0136.md)
 
 [Artigo 137.º — Colaboração com outras autoridades de supervisão de países comunitários](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137.md)
+
+[Artigo 137.º-A — Cooperação em situação de emergência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-a.md)
+
+[Artigo 137.º-B — Acordos escritos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-b.md)
+
+[Artigo 137.º-C — Troca de informação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-c.md)
+
+[Artigo 137.º-D — Informações essenciais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-d.md)
+
+[Artigo 137.º-E — Consultas mútuas](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0137-e.md)
 
 [Artigo 138.º — Colaboração com autoridades de supervisão de países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0138.md)
 

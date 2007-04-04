@@ -10,7 +10,9 @@ c) Identificação dos accionistas fundadores, com especificação do capital po
 
 d) Exposição fundamentada sobre a adequação da estrutura accionista à estabilidade da instituição;
 
-e) Declaração de compromisso de que no acto da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei.
+e) Declaração de compromisso de que no acto da constituição, e como condição dela, se mostrará depositado numa instituição de crédito o montante do capital social exigido por lei;
+
+f) Dispositivos sólidos em matéria de governo da sociedade, incluindo uma estrutura organizativa clara, com linhas de responsabilidade bem definidas, transparentes e coerentes, processos eficazes de identificação, gestão, controlo e comunicação dos riscos a que está ou possa vir a estar exposta e mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos, sendo que os dispositivos, procedimentos e mecanismos referidos devem ser completos e proporcionais à natureza, nível e complexidade das actividades de cada instituição de crédito.
 
 2 - Devem ainda ser apresentadas as seguintes informações relativas a accionistas fundadores que sejam pessoas colectivas detentoras de participações qualificadas na instituição a constituir:
 
@@ -25,3 +27,5 @@ d) Relação das sociedades em cujo capital a pessoa colectiva participante dete
 3 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
 
 4 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 104/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2007-520193), em vigor a partir de 2007-04-04

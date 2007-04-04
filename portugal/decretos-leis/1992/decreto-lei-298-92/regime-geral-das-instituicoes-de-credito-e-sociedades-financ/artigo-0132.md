@@ -2,14 +2,12 @@
 
 1 - O Banco de Portugal exercerá a supervisão em base consolidada se uma companhia financeira tiver sede em Portugal e for empresa-mãe de instituições de crédito com sede em Portugal e noutro ou noutros Estados membros da comunidade Europeia.
 
-2 - Se uma companhia financeira possuir em Portugal filial que seja instituição de crédito, e tiver sede em Estado membro da Comunidade Europeia, onde não se encontre sediada nenhuma das instituições de crédito suas filiais, será da competência do Banco de Portugal o exercício da supervisão nos seguintes casos:
+2 - As instituições de crédito com sede em Portugal que tenham como empresa-mãe uma companhia financeira com sede noutro Estado membro onde também se encontre sediada outra instituição de crédito sua filial ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão desse Estado membro.
 
-a) Quando as autoridades de supervisão das referidas filiais e a autoridade de supervisão das instituições de crédito do Estado membro onde tiver sede a companhia financeira acordarem na atribuição ao Banco de Portugal de tal competência e, bem assim, convierem em medidas concretas de cooperação e de transmissão de informações que permitam realizar a supervisão em base consolidada;
+3 - As instituição de crédito com sede em Portugal cuja companhia financeira tenha sede num Estado membro, integrada num grupo em que as restantes instituições de crédito têm sede em diferentes Estados membros e têm como empresas-mãe uma companhia financeira também com sede em diferentes Estados membros, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão da instituição de crédito cujo total do balanço apresente o valor mais elevado.
 
-b) Se não existir o acordo mencionado na alínea anterior, quando a instituição de crédito com sede em Portugal possuir o total de balanço mais elevado em relação aos das outras instituições de crédito filiais ou, se houver igualdade dos totais dos balanços, quando a autorização da filial com sede em Portugal tiver sido a primeira a ser concedida.
+4 - As instituições de crédito com sede em Portugal, cuja empresa-mãe seja uma companhia financeira com sede noutro Estado membro, e que tenha outras instituição de crédito filiais em Estados membros diferentes do da sua sede, ficam sujeitas à supervisão em base consolidada exercida pela autoridade de supervisão que autorizou a instituição de crédito cujo total do balanço seja o mais elevado.
 
-3 - O Banco de Portugal poderá acordar com as entidades de supervisão das instituições de crédito dos outros Estados interessados a redistribuição das responsabilidades pela supervisão em base consolidada.
-
-4 - Sem prejuízo da aplicação das disposições relativas à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro, nos casos em que a empresa-mãe de uma instituição de crédito for uma companhia financeira mista, o Banco de Portugal pode aplicar as disposições relativas à supervisão em base consolidada, na mesma medida em que tais disposições seriam aplicadas caso não existisse a referida supervisão complementar.
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 104/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2007-520193), em vigor a partir de 2007-04-04
 
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

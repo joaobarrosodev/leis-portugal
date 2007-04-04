@@ -4,6 +4,6 @@
 
 2 - O disposto no número anterior é igualmente aplicável quando a instituição de crédito a constituir seja dominada pelas mesmas pessoas singulares ou colectivas que dominem uma empresa de seguros nas condições indicadas no número anterior.
 
-3 - Se for caso disso, a Autoridade de Supervisão de Seguros e Fundos de Pensões presta as informações no prazo de dois meses.
+3 - Se for caso disso, o Instituto de Seguros de Portugal presta as informações no prazo de dois meses.
 
 > Aditado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
