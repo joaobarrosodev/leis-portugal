@@ -44,7 +44,7 @@
 
 #### Secção I — Órgãos
 
-[Artigo 17.º — Órgãos necessários](artigo-0017.md)
+[Artigo 17.º — Órgãos](artigo-0017.md)
 
 #### Secção II — Conselho directivo
 
@@ -63,6 +63,14 @@
 [Artigo 24.º — Responsabilidade dos membros](artigo-0024.md)
 
 [Artigo 25.º — Estatuto dos membros](artigo-0025.md)
+
+#### Secção II-A — Presidente
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2007-520191), em vigor a partir de 2007-04-04
+
+[Artigo](artigo.md)
+
+[Artigo 25.º-A — Estatuto e competências do presidente](artigo-0025-a.md)
 
 #### Secção III — Órgão de fiscalização
 
@@ -87,6 +95,8 @@
 [Artigo 33.º — Serviços](artigo-0033.md)
 
 [Artigo 34.º — Pessoal](artigo-0034.md)
+
+[Artigo 34.º-A — Alteração de regimes de pessoal](artigo-0034-a.md)
 
 ### Capítulo III — Gestão económico-financeira e patrimonial
 
