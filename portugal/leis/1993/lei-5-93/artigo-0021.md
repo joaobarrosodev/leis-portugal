@@ -1,15 +1,19 @@
 ###### Artigo 21.º — Debate e resolução
 
-1 - Até 30 dias após a publicação do relatório o Presidente da Assembleia da República inclui a sua apreciação na ordem do dia.
+1 - Até 30 dias após a publicação do relatório e das declarações de voto, o Presidente da Assembleia da República inclui a sua apreciação na ordem do dia.
 
 2 - Juntamente com o relatório, a comissão parlamentar de inquérito pode apresentar um projecto de resolução.
 
-3 - Apresentado ao Plenário o relatório, será aberto um debate.
+3 - Apresentado ao Plenário o relatório, é aberto um debate.
 
-4 - O debate é introduzido por uma breve exposição do presidente da comissão e do relator ou relatores designados e será regulado nos termos do Regimento.
+4 - O debate é introduzido por uma breve exposição do presidente da comissão e do relator designado e obedece a uma grelha de tempo própria fixada pelo Presidente da Assembleia da República, ouvida a Conferência dos Representantes dos Grupos Parlamentares.
 
-5 - O Plenário pode deliberar sobre a publicação integral ou parcial das actas da comissão.
+5 - Sem prejuízo dos tempos globais de discussão, cada grupo parlamentar dispõe de três minutos para a apresentação das suas declarações de voto.
 
-6 - Juntamente com o relatório, o Plenário aprecia os projectos de resolução que lhe sejam apresentados.
+6 - O Plenário pode deliberar sobre a publicação integral ou parcial das actas da comissão, observado o disposto no artigo 15.º
 
-7 - O relatório não será objecto de votação no Plenário.
+7 - Juntamente com o relatório, o Plenário aprecia os projectos de resolução que lhe sejam apresentados.
+
+8 - O relatório não é objecto de votação no Plenário.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 15/2007 - Diário da República n.º 66/2007, Série I de 2007-04-03](https://diariodarepublica.pt/dr/detalhe/lei/15-2007-520192), em vigor a partir de 2007-04-04

@@ -4,4 +4,4 @@
 
 2 - Os inquéritos parlamentares podem ter por objecto qualquer matéria de interesse público relevante para o exercício das atribuições da Assembleia da República.
 
-3 - Os inquéritos parlamentares serão realizados através de comissões eventuais da Assembleia especialmente constituídas para cada caso, nos termos do Regimento.
+3 - Os inquéritos parlamentares são realizados através de comissões eventuais da Assembleia especialmente constituídas para cada caso, nos termos do Regimento.

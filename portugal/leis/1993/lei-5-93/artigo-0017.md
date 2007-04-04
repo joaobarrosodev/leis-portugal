@@ -1,6 +1,6 @@
 ###### Artigo 17.º — Depoimentos
 
-1 - A falta de comparência ou a recusa de depoimento perante a comissão parlamentar de inquérito só se terão por justificadas nos termos gerais da lei processual penal.
+1 - A falta de comparência ou a recusa de depoimento perante a comissão parlamentar de inquérito só se tem por justificada nos termos gerais da lei processual penal.
 
 2 - A obrigação de comparecer perante a comissão tem precedência sobre qualquer acto ou diligência oficial.
 

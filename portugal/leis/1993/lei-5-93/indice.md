@@ -16,15 +16,15 @@
 
 [Artigo 7.º — Publicação](artigo-0007.md)
 
-[Artigo 8.º — Repetição de objecto](artigo-0008.md)
+[Artigo 8.º — Do objecto das comissões de inquérito](artigo-0008.md)
 
 [Artigo 9.º — Reuniões das comissões](artigo-0009.md)
 
-[Artigo 10.º — Constituição do grupo de trabalho e designação de relatores](artigo-0010.md)
+[Artigo 10.º — Designação de relator e constituição de grupo de trabalho](artigo-0010.md)
 
 [Artigo 11.º — Duração do inquérito](artigo-0011.md)
 
-[Artigo 12.º — Dos Deputados](artigo-0012.md)
+[Artigo 12.º — Dos deputados](artigo-0012.md)
 
 [Artigo 13.º — Poderes das comissões](artigo-0013.md)
 
@@ -38,7 +38,7 @@
 
 [Artigo 18.º — Encargos](artigo-0018.md)
 
-[Artigo 19.º — Sanções criminais](artigo-0019.md)
+[Artigo 19.º — Desobediência qualificada](artigo-0019.md)
 
 [Artigo 20.º — Relatório](artigo-0020.md)
 
