@@ -14,4 +14,12 @@
 
 [Artigo 6.º — Cauções anteriores](artigo-0006.md)
 
+[Artigo 6.º-A — Deveres especiais dos prestadores de serviços](artigo-0006-a.md)
+
+[Artigo 6.º-B — Destino das cauções não restituídas](artigo-0006-b.md)
+
+[Artigo 6.º-C — Responsabilidade do Instituto do Consumidor, I. P.](artigo-0006-c.md)
+
 [Artigo 7.º — Entrada em vigor e disposições finais](artigo-0007.md)
+
+[Assinatura](assinatura.md)
