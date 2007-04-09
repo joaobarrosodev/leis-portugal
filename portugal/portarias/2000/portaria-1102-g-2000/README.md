@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-11-22 | Portaria n.º 1102-G/2000 |
 | 2002-04-07 | Portaria n.º 346/2002 |
+| 2007-04-09 | Portaria n.º 397/2007 |
