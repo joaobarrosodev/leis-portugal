@@ -54,7 +54,9 @@ Instituto Politécnico do Cávado e do Ave
 
 Escola Superior de Gestão
 
-Contabilidade e Finanças Públicas ... 5
+Contabilidade e Finanças Públicas ... 6
+
+> Alterado pelo/a [Portaria n.º 406/2007](https://diariodarepublica.pt/dr/detalhe/portaria/406-2007-519980), publicado em 2007-04-10.
 
 Contabilidade Empresarial ... 10
 
@@ -284,7 +286,9 @@ Análises Clínicas e de Saúde Pública ... 5
 
 Dietética ... 3
 
-Radiologia ... 10
+Radiologia ... 20
+
+> Alterado pelo/a [Portaria n.º 406/2007](https://diariodarepublica.pt/dr/detalhe/portaria/406-2007-519980), publicado em 2007-04-10.
 
 Farmácia ... 5
 
@@ -586,7 +590,11 @@ Escola Superior de Tecnologia de Tomar
 
 Artes Plásticas - Pintura ... 2
 
-Conservação e Restauro ... 8
+Conservação e Restauro ... 2
+
+Gestão do Território e do Património Cultural ... 6
+
+> Alterado pelo/a [Portaria n.º 406/2007](https://diariodarepublica.pt/dr/detalhe/portaria/406-2007-519980), publicado em 2007-04-10.
 
 Design e Tecnologia das Artes Gráficas ... 3
 
@@ -626,6 +634,49 @@ Turismo ... 5
 
 Instituto Politécnico de Viseu
 
+Escola Superior Agrária de Viseu
+
+Engenharia Agrária ... 10
+
+Engenharia Agrícola ...10
+
+Engenharia das Ciências Vitivinícolas ... 10
+
+Engenharia das Indústrias Agro-Alimentares ... 10
+
+Engenharia Zootécnica ... 10
+
+> Aditado pelo/a [Portaria n.º 406/2007](https://diariodarepublica.pt/dr/detalhe/portaria/406-2007-519980), publicado em 2007-04-10.
+
 Escola Superior de Educação de Viseu
 
 Comunicação Social ... 5
+
+
+Escola Superior de Tecnologia e Gestão de Lamego
+
+Engenharia Informática e Telecomunicações ... 3
+
+Gestão e Informática ... 3
+
+Gestão Turística, Cultural e Patrimonial ... 3
+
+Escola Superior de Tecnologia de Viseu
+
+Contabilidade e Administração ... 10
+
+Engenharia do Ambiente ... 15
+
+Engenharia Civil ... 10
+
+Engenharia Electrotécnica ... 15
+
+Engenharia Mecânica e Gestão Industrial ... 15
+
+Engenharia de Sistemas e Informática ... 15
+
+Gestão Comercial e da Produção ... 2
+
+Turismo ... 5
+
+> Aditado pelo/a [Portaria n.º 406/2007](https://diariodarepublica.pt/dr/detalhe/portaria/406-2007-519980), publicado em 2007-04-10.
