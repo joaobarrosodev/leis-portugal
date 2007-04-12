@@ -58,7 +58,7 @@
 | v) Para guardas prisionais: | Biuro Emerytalne Służby Więziennej w Warszawie (Serviço de Pensões dos Serviços Prisionais em Varsóvia) se for a instituição competente mencionada no anexo 2, n.º 2 alínea e) |
 | vi) Para juízes e Delegados do Ministério Público: | entidades especializadas do Ministério da Justiça |
 | 11. Para efeitos de aplicação dos artigos 36.º e 63.º do regulamento e do artigo 102.º, n.º 2, do Regulamento de execução: | Narodowy Fundusz Zdrowia (Instituto de Segurança Social), Varsóvia |
-| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
-| 12. Para a aplicação do n.º 2 do artigo 102.º do Regulamento de execução, em conjugação com o artigo 70.º do Regulamento: | Ministerstwo Gospodarki, Pracy i Polityki Społecznej (Ministério da Economia, do Trabalho e da Política Social — MGPiPS), Varsóvia |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
+| 12. **Para efeitos de aplicação do n.º 2 do artigo 102.º do regulamento de execução, em conjugação com o artigo 70.º do regulamento:** | Ministerstwo Pracy i Polityki Społecznej (Ministério do Trabalho e da Política Social), Varsóvia. |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 13. Para efeitos do artigo 109.º do regulamento de execução: | agências locais do Zakład Ubezpieczeń Społecznych (Instituto do Seguro Social — ZUS) com jurisdição territorial sobre o lugar de residência do trabalhador assalariado |

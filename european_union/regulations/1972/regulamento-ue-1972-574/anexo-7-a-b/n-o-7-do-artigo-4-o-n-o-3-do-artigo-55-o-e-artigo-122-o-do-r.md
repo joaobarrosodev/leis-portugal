@@ -15,8 +15,9 @@
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) G. GRÉCIA: **◄** | Τράπευα της Ελλάδας, Αθήνα(Banco da Grécia), Atenas |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) H. ESPANHA: **◄** | Banco Popular, Madrid |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |  |
+| I. FRANÇA: | Nenhum. |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) I. FRANÇA: **◄** | Banque de France (Banco de França), Paris |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) J. IRLANDA: **◄** | Central Bank of Ireland (Banco Central da Irlanda), Dublin |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) K. ITÁLIA: **◄** | Banca Nazionale del Lavoro (Banco Nacional do Trabalho), Roma |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
@@ -39,8 +40,8 @@
 | V. ROMÉNIA: | Banca Națională a României (Banco Nacional da Roménia), București |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) W. ESLOVÉNIA: **◄** | Banka Slovenije (Banco da Eslovénia), Liubliana |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |  |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) X. ESLOVÁQUIA: **◄** | Národná banka Slovenska (Banco Nacional da Eslováquia) Bratislava. Štátna pokladnica (Tesouro Público), Bratislava |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |  |
+| X. ESLOVÁQUIA: | Nenhum. |  |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Y. FINLÂNDIA **◄** | Nenhum |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |

@@ -1,6 +1,6 @@
 que estabelece as modalidades de aplicação do Regulamento (CEE) n.º 1408/71, relativo à aplicação dos regimes de segurança social aos trabalhadores assalariados, aos trabalhadores não assalariados e aos membros da sua família que se deslocam no interior da Comunidade
 
-(Versão consolidada — JO n.º L 28 de 30. 1. 1997, p. 1 ([^2^](http://publications.europa.eu/resource/cellar/b48d273e-62dc-46cf-8ec9-457f30bbc1c9.0016.03/DOC_1#E0002)))
+(Versão consolidada — JO n.º L 28 de 30. 1. 1997, p. 1 ([^2^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#E0002)))
 
 O CONSELHO DA UNIÃO EUROPEIA,
 

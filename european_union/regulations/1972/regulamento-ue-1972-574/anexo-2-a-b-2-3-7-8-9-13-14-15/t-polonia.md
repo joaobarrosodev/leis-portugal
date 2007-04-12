@@ -56,6 +56,6 @@
 | 5. Desemprego: |  |
 | a) Prestações em espécie: | kasa chorych (Fundo de Doença) em que o interessado está segurado |
 | b) Prestações pecuniárias: | *wojewódzkie urzędy pracy* (Serviços de Emprego das regiões administrativas (voivod)) com jurisdição territorial sobre o local de residência ou de estadia |
-| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | 6. Prestações familiares: |  |
-| Centro regional de assistência social com jurisdição territorial no que respeita ao lugar de residência ou de estada para pessoas com direito às prestações |  |
+| Centros regionais de política social competentes no que respeita ao local de residência ou de estadia para pessoas com direito às prestações. |  |

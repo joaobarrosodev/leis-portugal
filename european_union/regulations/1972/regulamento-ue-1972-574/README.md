@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-02-28 | REGULAMENTO (CE) N. o 207/2006 |
 | 2006-04-28 | REGULAMENTO (CE) N. o 629/2006 |
 | 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 |
+| 2007-04-12 | REGULAMENTO (CE) N. o 311/2007 |

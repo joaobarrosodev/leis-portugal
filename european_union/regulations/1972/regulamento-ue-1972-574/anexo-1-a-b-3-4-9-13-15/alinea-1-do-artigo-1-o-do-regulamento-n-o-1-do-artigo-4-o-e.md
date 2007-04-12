@@ -16,12 +16,13 @@
 | 4. Ministerstvo vnitra (Ministério do Interior), Praga. |  |
 | 5. Ministerstvo spravedlnosti (Ministério da Justiça), Praga. |  |
 | 6. Ministerstvo financí (Ministério das Finanças), Praga. |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
+| D. DINAMARCA: | 1. Socialministeren (Ministro dos Assuntos Sociais), Copenhaga. |
+| 2. Beskæftigelseministeriet (Ministério do Emprego), Copenhaga. |  |
+| 3. Indenrigs- og Sundhedsministeriet (Ministério dos Assuntos Internos e Saúde), Copenhaga. |  |
+| 4. Finansministeren (Ministro das Finanças), Copenhaga. |  |
+| 5. Ministeren for Familie- og Forbrugeranliggender (Ministro da Família e da Protecção do Consumidor), Copenhaga. |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) D. DINAMARCA: **◄** | 1. Socialministeren (Ministro dos Assuntos Sociais), Copenhaga |
-| [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 2. Beskæftigelsesministeriet (Ministério do Emprego), København. **◄** |  |
-| [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 3. Indenrigs- og Sundhedsministeriet (Ministério dos Assuntos Internos e Saúde), København. **◄** |  |
-| [**►M3**](http://publications.europa.eu/resource/celex/31998R1606) 4. Finansministeren København (Ministério das Finanças, Copenhaga) **◄** |  |
-| … |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) E. ALEMANHA: **◄** | [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) Bundesministerium für Gesundheit und Soziale Sicherung (Ministério Federal da Saúde e Segurança Social), Bonn.**◄** |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) F. ESTÓNIA: **◄** | Sotsiaalministeerium (Ministério dos Assuntos Sociais), Tallin. |
@@ -72,9 +73,9 @@
 | 2. Bundesminister für Wirtschaft und Arbeit (ministro federal da Economia e do Trabalho), Viena |  |
 | 3. Bundesministerium für Gesundheit und Frauen (ministro federal da Saúde e das Mulheres), Viena |  |
 | 4. Regimes especiais de funcionários públicos: Bundeskanzler (chanceler federal), Viena, ou Governo competente do Estado federado |  |
-| [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) T. POLÓNIA: **◄** | [**►M11**](http://publications.europa.eu/resource/celex/32005R0077) 1. Minister Polityki Spolecznej (Ministério da Política Social), Varsóvia. **◄** |
-| 2. Minister Zdrowia (Ministério da Saúde), Varsóvia. |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
+| T. POLÓNIA: | 1. Minister Pracy i Polityki Społecznej (Ministro do Trabalho e da Política Social), Varsóvia. |
+| 2. Minister Zdrowia (Ministro da Saúde), Varsóvia. |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) U. PORTUGAL: **◄** | [**►M8**](http://publications.europa.eu/resource/celex/32002R0410) 1. Ministro do Trabalho e da Solidariedade, Lisboa **◄** |
 | 2. Ministro da Saúde, Lisboa |  |
@@ -93,11 +94,13 @@
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Y. FINLÂNDIA: **◄** | Sosiaali- ja terveysministeriö —Social- och hälsovårdsministeriet (Ministério dos Assuntos Sociais e da Saúde), Helsínquia. |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) Z. SUÉCIA: **◄** | Regeringen (Socialdepartementet) [O Governo (Ministério da Saúde e dos Assuntos Sociais)], Estocolmo. |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) AA. REINO UNIDO: **◄** | [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 1. Secretary of State for Work and Pensions (ministro do Trabalho e das Pensões), London. **◄** |
-| 1A. Secretary of State for Health (Ministro da Saúde), Londres |  |
-| [**►M6**](http://publications.europa.eu/resource/celex/32001R0089) 1B. Commissioners of the Inland Revenue (agents da Administração Fiscal) ou o seu representante autorizado, Londres. **◄** |  |
-| 2. Secretary of State for Scotland (Ministro para a Escócia), Edimburgo |  |
-| 3. Secretary of State for Wales (Ministro para o País de Gales), Cardiff |  |
-| [**►M9**](http://publications.europa.eu/resource/celex/32003R1851) 4. Department for Social Development (Ministério do Desenvolvimento Social), Belfast; Department of Health, Social Services and Public Safety (Serviço da Saúde, Serviços Sociais e Segurança Pública), Belfast. **◄** |  |
-| [**►M6**](http://publications.europa.eu/resource/celex/32001R0089) 5. Principal Secretary (primeiro secretário), Social Affairs (Assuntos Sociais), Gibraltar. **◄** |  |
-| [**►M6**](http://publications.europa.eu/resource/celex/32001R0089) 6. Chief Executive of the Gibraltar Health Authority (director da Gibraltar Health Authority). **◄** |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
+| AA. REINO UNIDO: | 1. Secretary of State for Work and Pensions (Ministro do Trabalho e das Pensões), Londres. |
+| 1a. Secretary of State for Health (Ministro da Saúde), Londres. |  |
+| 1b. Commissioners of HM Revenue and Customs or their official representative (agentes da Administração Fiscal ou os seus representantes autorizados), Londres. |  |
+| 2. Secretary of State for Scotland (Ministro para a Escócia), Edimburgo. |  |
+| 3. Secretary of State for Wales (Ministro para o País de Gales), Cardiff. |  |
+| 4. Department for Social Development (Ministério do Desenvolvimento Social), Belfast. Department of Health, Social Services and Public Safety (Ministério da Saúde, Serviços Sociais e Segurança Pública), Belfast. |  |
+| 5. Principal Secretary (Primeiro Secretário), Social Affairs (Assuntos Sociais), Gibraltar. |  |
+| 6. Chief Executive of the Gibraltar Health Authority (Director do Serviço de Saúde de Gibraltar). |  |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |

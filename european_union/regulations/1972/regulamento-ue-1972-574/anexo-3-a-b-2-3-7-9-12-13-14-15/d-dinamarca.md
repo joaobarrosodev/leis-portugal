@@ -16,18 +16,16 @@
 | ii) Para efeitos de aplicação do artigo 61.º do regulamento de execução: | Administração da comuna de residência do beneficiário. |
 | e) Subsídios por morte: |  |
 | Para efeitos de aplicação do artigo 78.º do regulamento de execução: | Indenrigs- og Sundhedsministeriet (Ministério dos Assuntos Internos e Saúde), København. |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | 2. INSTITUIÇÕES DO LUGAR DE ESTADA |  |
 | [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
 | a) Doença e maternidade: |  |
-| i) Para efeitos de aplicação dos artigo 19.ºA, 20.º, 21.º e 31.º do regulamento de execução: | A amtskommune (administração do bairro) competente. Em København: Borgerrepræsentationen (autoridade municipal). Em Frederiksberg: Kommunalbestyrelsen (autoridade local). Tratamentos hospitalares em København ou Frederiksberg: Hovedstadens Sygehusfællesskab (associação dos estabelecimentos hospitalares). |
-| ii) Para efeitos de aplicação do artigo 24.º do regulamento de execução: | Administração da comuna de permanência do beneficiário. |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| i) para efeitos de aplicação dos artigos 19.º-A, 20.º, 21.º e 31.º do regulamento de execução: | A região competente, |
+| ii) para efeitos de aplicação do artigo 24.º do regulamento de execução: | Administração da comuna de permanência do beneficiário; |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | b) Acidentes de trabalho e doenças profissionais: |  |
-| i) Para aplicação do Título IV, Capítulo IV, com exclusão do artigo 64.º do Regulamento de execução: | Arbejdskadestyrelsen (Serviço Nacional de Acidentes de Trabalho e Doenças Profissionais), Copenhaga |
-| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
-| ii) Para efeitos de aplicação do artigo 64.º do regulamento de execução: | Administração da comuna de permanência do beneficiário. |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| i) para efeitos de aplicação do título IV, capítulo IV, com exclusão do artigo 64.º do regulamento de execução: | Arbejdskadestyrelsen (Serviço Nacional de Acidentes de Trabalho e Doenças Profissionais), Copenhaga, |
+| ii) para efeitos de aplicação do artigo 64.º do regulamento de execução: | Administração da comuna de permanência do beneficiário; |
 | c) Desemprego: |  |
-| i) Para aplicação do Título IV, Capítulo VI, com exclusão do artigo 83.º do Regulamento deexecução: | Caixa de desemprego competente |
-| ii) Para aplicação do artigo 83.º do Regulamento de execução: | Repartição local de colocação |
+| i) para efeitos de aplicação do título VI, capítulo VI, com exclusão do artigo 83.º do regulamento de execução: | O fundo de desemprego competente, |
+| ii) para efeitos de aplicação do artigo 83.º do regulamento de execução: | Centro de emprego do Estado situado no município de permanência do beneficiário. |

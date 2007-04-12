@@ -664,7 +664,7 @@
 
 [►M15 16.◄ BÉLGICA-MALTA](anexo-5-a-b-4-7-9-12-13-14-15/m15-16-belgica-malta.md)
 
-[►M15 17.◄ BÉLGICA-PAÍSES BAIXOS](anexo-5-a-b-4-7-9-12-13-14-15/m15-17-belgica-paises-baixos.md)
+[17. BÉLGICA-PAÍSES BAIXOS](anexo-5-a-b-4-7-9-12-13-14-15/17-belgica-paises-baixos.md)
 
 [►M15 18.◄ BÉLGICA-ÁUSTRIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-18-belgica-austria.md)
 
@@ -788,13 +788,13 @@
 
 [►M15 78.◄ DINAMARCA-GRÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-78-dinamarca-grecia.md)
 
-[►M15 79.◄ DINAMARCA-ESPANHA](anexo-5-a-b-4-7-9-12-13-14-15/m15-79-dinamarca-espanha.md)
+[79. DINAMARCA-ESPANHA](anexo-5-a-b-4-7-9-12-13-14-15/79-dinamarca-espanha.md)
 
 [►M15 80.◄ DINAMARCA-FRANÇA](anexo-5-a-b-4-7-9-12-13-14-15/m15-80-dinamarca-franca.md)
 
 [►M15 81.◄ DINAMARCA-IRLANDA](anexo-5-a-b-4-7-9-12-13-14-15/m15-81-dinamarca-irlanda.md)
 
-[►M15 82.◄ DINAMARCA-ITÁLIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-82-dinamarca-italia.md)
+[82. DINAMARCA-ITÁLIA](anexo-5-a-b-4-7-9-12-13-14-15/82-dinamarca-italia.md)
 
 [►M15 83.◄ DINAMARCA-CHIPRE](anexo-5-a-b-4-7-9-12-13-14-15/m15-83-dinamarca-chipre.md)
 
@@ -912,7 +912,7 @@
 
 [►M15 140.◄ ESTÓNIA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-140-estonia-suecia.md)
 
-[►M15 141.◄ ESTÓNIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/m15-141-estonia-reino-unido.md)
+[141. ESTÓNIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/141-estonia-reino-unido.md)
 
 [►M15 142.◄ GRÉCIA-ESPANHA](anexo-5-a-b-4-7-9-12-13-14-15/m15-142-grecia-espanha.md)
 
@@ -1092,7 +1092,7 @@
 
 [►M15 230.◄ ITÁLIA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-230-italia-suecia.md)
 
-[►M15 231.◄ ITÁLIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/m15-231-italia-reino-unido.md)
+[231. ITÁLIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/231-italia-reino-unido.md)
 
 [►M15 232.◄ CHIPRE-LETÓNIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-232-chipre-letonia.md)
 
@@ -1438,7 +1438,7 @@
 
 [I. FRANÇA](anexo-9-a-b-2-12-14/i-franca.md)
 
-[J. IRLANDA](anexo-9-a-b-2-12-14/j-irlanda.md)
+[I. IRLANDA](anexo-9-a-b-2-12-14/i-irlanda.md)
 
 [K. ITÁLIA](anexo-9-a-b-2-12-14/k-italia.md)
 
@@ -1458,7 +1458,7 @@
 
 [S. ÁUSTRIA](anexo-9-a-b-2-12-14/s-austria.md)
 
-[T. POLÓNIA](anexo-9-a-b-2-12-14/t-polonia.md)
+[S. POLÓNIA](anexo-9-a-b-2-12-14/s-polonia.md)
 
 [U. PORTUGAL](anexo-9-a-b-2-12-14/u-portugal.md)
 
@@ -1540,10 +1540,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b48d273e-62dc-46cf-8ec9-457f30bbc1c9.0016.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b48d273e-62dc-46cf-8ec9-457f30bbc1c9.0016.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b48d273e-62dc-46cf-8ec9-457f30bbc1c9.0016.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b48d273e-62dc-46cf-8ec9-457f30bbc1c9.0016.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

@@ -1,7 +1,9 @@
 ### H. ESPANHA
 
-| [**►M3**](http://publications.europa.eu/resource/celex/31998R1606) 1. Todos os regimes, com excepção do regime dos trabalhadores marítimos e doregime dos funcionários públicos, das forças armadas e dos funcionários judiciais **◄** |  |
+| [▼M3](http://publications.europa.eu/resource/celex/31998R1606) |  |
 | --- | --- |
+| 1. Todos os regimes, com excepção do regime dos trabalhadores marítimos e doregime dos funcionários públicos, das forças armadas e dos funcionários judiciais |  |
+| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | a) Para todas as eventualidades, com excepção do desemprego: | Direcciones Provinciales del Instituto Nacional de la Seguridad Social (Direcções Provinciais do Instituto Nacional de Segurança Social) |
 | [▼M11](http://publications.europa.eu/resource/celex/32005R0077) |  |
 | b) Para o desemprego: | Direcciones Provinciales del Servicio Público de Empleo Estatal INEM (Direcções Provinciais do Serviço Público de Emprego Estatal INEM) |

@@ -1,7 +1,9 @@
 ### J. IRLANDA
 
-| 1. **Prestações em espécie:** | Department of Health and Children (Ministério da Saúde e da Infância) |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | --- | --- |
+| 1. **Prestações em espécie:** | Health Service Executive (Serviço de Saúde), Naas, Co. Kildare. |
+| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
 | 2. Prestações pecuniárias: |  |
 | a) Velhice e morte (pensões): | Department of Social and Family Affairs (Ministério dos Assuntos Sociais e da Família) |
 | b) Prestações familiares: | Department of Social and Family Affairs (Ministério dos Assuntos Sociais e da Família) |

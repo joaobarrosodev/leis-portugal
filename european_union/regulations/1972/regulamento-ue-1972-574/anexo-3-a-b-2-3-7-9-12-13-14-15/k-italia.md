@@ -27,21 +27,28 @@
 | a) em geral: | Istituto nazionale della previdenza sociale (Instituto Nacional da Previdência Social), sedes provinciais |
 | b) Em relação aos trabalhadores do espectáculo: | Ente nazionale di previdenza e assistenza per i lavoratori dello spettacolo (Serviço Nacional de Previdência e Assistência dos Trabalhadores do Espectáculo), Roma |
 | c) Em relação aos jornalistas: | Istituto nazionale di previdenza dei giornalisti italiani «G. Amendola» (Instituto Nacional de Previdência para os jornalistas italianos «G. Amendola»), Roma |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | B. Trabalhadores não assalariados: |  |
-| a) Em relação aos médicos: | Ente nazionale di previdenza ed assistenza medici (Serviço Nacional de Previdência e Assistência dos Médicos) |
-| b) Em relação aos farmacêuticos: | Ente nazionale di previdenza ed assistenza farmacisti (Serviço Nacional de Previdência e Assistência dos Farmacêuticos) |
-| c) Em relação aos veterinários: | Ente nazionale di previdenza ed assistenza veterinari (Serviço Nacional de Previdência e Assistência dos Veterinários) |
-| [▼M2](http://publications.europa.eu/resource/celex/31998R1223) ————— |  |
-| [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| e) Em relação aos engenheiros e arquitectos: | Cassa nazionale di previdenza per gli ingegneri ed architetti (Caixa Nacional de Previdência dos Engenheiros e Arquitectos) |
-| f) Em relação aos geómetras: | Cassa nazionale di previdenza ed assistenza a favore dei geometri (Caixa Nacional de Providência dos Géometros) |
-| g) Em relação aos advogados e solicitadores: | Cassa nazionale di previdenza ed assistenza a favore degli avvocati e dei procuratori (Caixa Nacional de Previdência e Assistência dos Advogados e Solicitadores) |
-| h) Em relação aos diplomados em ciências económicas: | Cassa nazionale di previdenza ed assistenza a favore dei dottori commercialisti (Caixa Nacional de Previdência e de Assistência dos Diplomados em Ciências Económicas) |
-| i) Em relação aos contabilistas e agentes comerciais: | Cassa nazionale di previdenza ed assistenza a favore dei ragionieri e periti commerciali (Caixa Nacional de Previdência e Assistência dos Contabilistas e Engenheiros Comerciais) |
-| j) Em relação aos conselheiros do trabalho: | Ente nazionale di previdenza ed assistenza per i consulenti del lavoro (Serviço Nacional de Previdência e Assistência dos Conselheiros do Trabalho) |
-| k) Em relação aos notários: | Cassa nazionale notariato (CaixaNacional dos Notários) |
-| l) Em relação aos agentes da alfândega: | Fondo di previdenza a favore degli spedizionieri doganali (Fundo de Previdência dos Agentes da Alfândega) |
+| a) Médicos: | Ente nazionale di previdenza ed assistenza medici (Serviço Nacional de Previdência e Assistência dos Médicos); |
+| b) Farmacêuticos: | Ente nazionale di previdenza ed assistenza farmacisti (Serviço Nacional de Previdência e Assistência dos Farmacêuticos); |
+| c) Veterinários: | Ente nazionale di previdenza ed assistenza veterinari (Serviço Nacional de Previdência e Assistência dos Veterinários); |
+| d) Enfermeiros, auxiliares de acção médica e enfermeiras pediátricas: | Ente nazionale di previdenza ed assistenza della professione infermieristica (ENPAPI) (Serviço Nacional de Previdência e Assistência das profissões de Enfermagem); |
+| e) Engenheiros e arquitectos: | Cassa nazionale di previdenza ed assistenza per gli ingegneri ed architetti liberi professionisti (Caixa Nacional de Previdência e Assistência dos Engenheiros e Arquitectos Independentes); |
+| f) Geómetras: | Cassa italiana di previdenza dei geometri liberi professionisti (Caixa Italiana de Previdência dos Geómetras Independentes); |
+| g) Advogados e solicitadores: | Cassa nazionale di previdenza ed assistenza forense (Caixa Nacional de Previdência e Assistência Forense); |
+| h) Diplomados em ciências económicas: | Cassa nazionale di previdenza ed assistenza a favore dei dottori commercialisti (Caixa Nacional de Previdência e de Assistência dos Diplomados em Ciências Económicas); |
+| i) Contabilistas: | Cassa nazionale di previdenza ed assistenza a favore dei ragionieri e periti commerciali (Caixa Nacional de Previdência e Assistência dos Contabilistas e Peritos Comerciais); |
+| j) Conselheiros do trabalho: | Ente nazionale di previdenza ed assistenza dei consulenti del lavoro (Serviço Nacional de Previdência e Assistência dos Conselheiros do Trabalho); |
+| k) Notários: | Cassa nazionale notariato (Caixa Nacional dos Notários); |
+| l) Despachantes alfandegários: | Fondo nazionale di previdenza per gli impiegati delle imprese di spedizione e delle agenzie (FASC) (Fundo Nacional de Previdência dos Trabalhadores das Empresas de Correio Expresso e das Agências); |
+| m) Biólogos: | Ente nazionale di previdenza ed assistenza a favore dei biologi (Serviço Nacional de Previdência e de Assistência dos Biólogos); |
+| n) Agrónomos e peritos agrícolas: | Ente nazionale di previdenza per gli addetti e per gli impiegati in agricoltura (Serviço Nacional de Previdência dos Trabalhadores Agrícolas); |
+| o) Agentes e representantes comerciais: | Ente nazionale di assistenza per gli agenti e rappresentanti di commercio (Serviço Nacional de Assistência dos Agentes e Representantes Comerciais); |
+| p) Peritos industriais: | Ente nazionale di previdenza dei periti industriali (Serviço Nacional de Previdência e Assistência dos Peritos Industriais); |
+| q) Actuários, químicos, agrónomos, silvicultores e geólogos: | Ente nazionale di previdenza ed assistenza pluricategoriale degli agronomi e forestali, degli attuari, dei chimici e dei geologi (Serviço Nacional de Previdência e de Assistência dos Agrónomos, Silvicultores, Actuários, Químicos e Geólogos); |
+| r) Psicólogos: | Ente nazionale di previdenza ed assistenza per gli psicologi (Serviço Nacional de Previdência e Assistência dos Psicólogos); |
+| s) Jornalistas: | Istituto nazionale di previdenza dei giornalisti italiani (Instituto Nacional de Previdência dos Jornalistas Italianos); |
+| t) Trabalhadores não assalariados que exerçam uma actividade profissional na agricultura, no artesanato e no comércio: | Istituto nazionale della previdenza sociale – sedi provinciali (Instituto Nacional de Segurança Social, INPS — sedes provinciais). |
 | [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
 | 4. Subsídios por morte: | Istituto nazionale della previdenza sociale (Instituto Nacional da Previdência Social), sedes provinciais Istituto nazionale per l’assicurazione contro gli infortuni sul lavoro (Instituto Nacional de Seguro contra os Acidentes de Trabalho), sedes provinciais IPSEMA |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |

@@ -1,12 +1,12 @@
 ### D. DINAMARCA
 
-| [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | --- | --- |
 | 1. Doença e maternidade: |  |
 | a) Prestações em espécie: |  |
-| 1. Em geral: | A amtskommune (administração do bairro) competente. Em København: Borgerrepræsentationen (autoridade municipal). Em Frederiksberg: Kommunalbestyrelsen (autoridade local). Tratamentos hospitalares em København ou Frederiksberg: Hovedstadens Sygehusfællesskab (associação dos estabelecimentos hospitalares); |
-| 2. Para requerentes de pensões e pensionistas e membros das suas famílias residentes noutro Estado-Membro, ver título III, capítulo 1, secções 4 e 5 do regulamento e artigos 28.º a 30.º do regulamento de execução: | Den Sociale Sikringsstyrelse (administração da Segurança Social), København. |
-| b) Prestações pecuniárias: | Administração da comuna de residência do beneficiário. |
+| 1. Regra geral: | A região competente. |
+| 2. No caso dos requerentes de pensões e pensionistas e de membros das suas famílias residentes noutro Estado-Membro, ver disposições das secções 4 e 5 do capítulo I do título III do regulamento, bem como os artigos 28.º a 30.º do regulamento de execução: | Den Sociale Sikringsstyrelse (administração da Segurança Social), Copenhaga. |
+| b) Prestações pecuniárias: | Autoridade local da comuna de residência do beneficiário. |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | 2. Invalidez |  |
 | a) Prestações concedidas ao abrigo da legislação relativa às pensões sociais: | [**►M2**](http://publications.europa.eu/resource/celex/31998R1223) Den Sociale Sikringsstyrelse (Administração da Segurança Social), Copenhaga**◄** |
