@@ -6,7 +6,9 @@ Tradução
 
 Nos termos do n.º 3 do artigo 28.º da Convenção, a Áustria notifica que, desde 1 de Maio de 2004, aplica a legislação nacional que implementou a Decisão Quadro do Conselho da União Europeia de 13 de Junho de 2002, relativa ao mandado de detenção europeu e aos processos de entrega entre os Estados membros (2002/584/JAI) no que respeita às Partes Contratantes que sejam Estados membros da União Europeia e que já aplicavam a Decisão Quadro da UE em 1 de Maio de 2004, com excepção dos pedidos relativos a factos puníveis cometidos, no todo ou em parte, antes de 7 de Agosto de 2002.
 
-Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 22/89](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/22-1989-618746), publicada no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, e ratificada pelo [Decreto do Presidente da República n.º 51/89](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/51-1989-618747), publicado no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, tendo depositado o seu instrumento de ratificação em 25 de Janeiro de 1990, conforme o Aviso publicado no Diário da República, 1.ª série-A, n.º 76, de 31 de Março de 1990.
+Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 23/89](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/23-1989-618545), publicada no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, e ratificada pelo [Decreto do Presidente da República n.º 57/89](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/57-1989-618542), publicado no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, tendo depositado o seu instrumento de ratificação conforme o Aviso publicado no Diário da República, 1.ª série-A, n.º 76, de 31 de Março de 1990.
+
+> Alterado pelo/a [Aviso n.º 203/2007](https://diariodarepublica.pt/dr/detalhe/aviso/203-2007-519651), publicado em 2007-04-12.
 
 A declaração produziu efeitos para a República da Áustria em 18 de Março de 2005.
 
