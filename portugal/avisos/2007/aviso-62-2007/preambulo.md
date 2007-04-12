@@ -34,7 +34,9 @@ Aproveito a ocasião para renovar a V. Ex.ª os protestos da minha elevada consi
 
 Pamela D. Mitchison, Encarregada de Negócios.
 
-Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 4/90](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/4-1990-335410), publicada no Diário da República, 1.ª série, n.º 26, de 31 de Janeiro de 1990, ratificada pelo [Decreto do Presidente da República n.º 7/90](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/7-1990-332905), publicado no Diário da República, 1.ª série, n.º 26, de 31 de Janeiro de 1990, tendo depositado o seu instrumento de ratificação em 23 de Abril de 1990, conforme aviso publicado no Diário da República, 1.ª série, n.º 124, de 30 de Maio de 1990.
+Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 4/90](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/4-1990-335410), publicada no Diário da República, 1.ª série, n.º 26, de 31 de Janeiro de 1990, ratificada pelo [Decreto do Presidente da República n.º 7/90](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/7-1990-332905), publicado no Diário da República, 1.ª série, n.º 43, de 20 de Fevereiro de 1990, tendo depositado o seu instrumento de ratificação em 23 de Abril de 1990, conforme o Aviso publicado no Diário da República, 1.ª série, n.º 124, de 30 de Maio de 1990.
+
+> Alterado pelo/a [Aviso n.º 211/2007](https://diariodarepublica.pt/dr/detalhe/aviso/211-2007-519667), publicado em 2007-04-12.
 
 A denúncia começou a produzir efeitos para o Reino Unido da Grã-Bretanha e da Irlanda do Norte em 21 de Junho de 2005.
 
