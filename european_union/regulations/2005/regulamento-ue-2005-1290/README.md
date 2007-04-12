@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-08-11 | Regulamento (CE) n.° 1290/2005 do Conselho, de 21 de Junho de 2005 |
 | 2006-07-01 | REGULAMENTO (CE) N. o 320/2006 |
+| 2007-04-12 | REGULAMENTO (CE) N. o 378/2007 |

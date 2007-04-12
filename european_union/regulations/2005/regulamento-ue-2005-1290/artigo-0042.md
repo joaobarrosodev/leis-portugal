@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Regras de execução
 
-As regras de execução do presente regulamento são adoptadas pela Comissão nos termos do n.º 2 do artigo 41.º. Em execução do presente regulamento, nomeadamente dos artigos 6.º, 7.º, 8.º, 9.º, 16.º, 26.º, 28.º, 31.º, 32.º, 33.º, 34.º, 37.º e 48.º, a Comissão adopta:
+As regras de execução do presente regulamento são adoptadas pela Comissão nos termos do n.º 2 do artigo 41.º. [**►M2**](http://publications.europa.eu/resource/celex/32007R0378) Estas regras compreendem, em especial:**◄**
 
 1. As condições aplicáveis à acreditação dos organismos pagadores e dos organismos de certificação, bem como à acreditação específica dos organismos de coordenação, às respectivas funções, às informações requeridas e às regras de transmissão à Comissão ou de colocação à sua disposição,
 

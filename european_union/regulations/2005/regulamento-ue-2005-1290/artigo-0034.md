@@ -4,7 +4,7 @@
 
 a) Os montantes que, nos termos dos artigos 31.º, 32.º e 33.º do presente regulamento, devem ser transferidos para o orçamento comunitário, incluindo os respectivos juros;
 
-b) Os montantes recebidos ou recuperados nos termos do Regulamento (CE) n.º 1788/2003 do Conselho, de 29 de Setembro de 2003, que institui uma imposição no sector do leite e dos produtos lácteos ([^16^](http://publications.europa.eu/resource/cellar/644f89a6-f923-4796-8d3d-ae98f50f8ea7.0016.03/DOC_1#E0015));
+b) Os montantes recebidos ou recuperados nos termos do Regulamento (CE) n.º 1788/2003 do Conselho, de 29 de Setembro de 2003, que institui uma imposição no sector do leite e dos produtos lácteos ([^17^](http://publications.europa.eu/resource/cellar/988aee0d-74bc-4f24-ada2-67ccf284e1c2.0017.03/DOC_1#E0017));
 
 c) Os montantes temporários a título da reestruturação cobrados no âmbito do Regulamento (CE) n.º 320/2006.
 
