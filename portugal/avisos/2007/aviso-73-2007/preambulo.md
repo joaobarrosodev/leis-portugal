@@ -10,7 +10,9 @@ Em conformidade com o n.º 3 do artigo 28.º da Convenção, a República da Pol
 
 As disposições constantes da Decisão Quadro acima referida foram implementadas na legislação polaca através da lei que alterou o Código Penal, o Código de Processo Penal e o Código das Contravenções, datada de 18 de Março de 2004.
 
-Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 22/89](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/22-1989-618746), publicada no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, e ratificada pelo [Decreto do Presidente da República n.º 51/89](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/51-1989-618747), publicado no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, tendo depositado o seu instrumento de ratificação em 25 de Janeiro de 1990, conforme o Aviso publicado no Diário da República, 1.ª série-A, n.º 76, de 31 de Março de 1990.
+Portugal é Parte desta Convenção, aprovada, para ratificação, pela [Resolução da Assembleia da República n.º 23/89](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/23-1989-618545), publicada no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, e ratificada pelo [Decreto do Presidente da República n.º 57/89](https://diariodarepublica.pt/dr/detalhe/decreto-presidente-republica/57-1989-618542), publicado no Diário da República, 1.ª série-A, n.º 191, de 21 de Agosto de 1989, tendo depositado o seu instrumento de ratificação conforme aviso publicado no Diário da República, 1.ª série-A, n.º 76, de 31 de Março de 1990.
+
+> Alterado pelo/a [Aviso n.º 208/2007](https://diariodarepublica.pt/dr/detalhe/aviso/208-2007-519649), publicado em 2007-04-12.
 
 A declaração produziu efeitos para a República da Polónia em 24 de Fevereiro de 2005.
 
