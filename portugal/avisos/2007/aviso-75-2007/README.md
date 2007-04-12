@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-03-07 | Aviso n.º 75/2007 |
+| 2007-04-12 | Aviso n.º 204/2007 |
