@@ -2,7 +2,9 @@ Por ordem superior se torna público ter a República da Croácia formulado junt
 
 Portugal foi Parte desta Convenção, aprovada, para ratificação, pelo Decreto n.º 39/82, publicado no Diário da República, 1.ª série-A, n.º 77, de 2 de Maio de 1982, tendo depositado o seu instrumento de ratificação em 6 de Julho de 1982, conforme o Aviso publicado no Diário da República, 1.ª série-A, n.º 180, de 6 de Agosto de 1982.
 
-Portugal denunciou esta Convenção em 8 de Maio de 1998, tendo a denúncia produzido efeitos em 2 de Junho de 1999.
+Portugal denunciou esta Convenção em 5 de Agosto de 1998, tendo a denúncia produzido efeitos em 6 de Fevereiro de 1999.
+
+> Alterado pelo/a [Aviso n.º 209/2007](https://diariodarepublica.pt/dr/detalhe/aviso/209-2007-519655), publicado em 2007-04-12.
 
 A denúncia começou a produzir efeitos para a Repúlica da Croácia em 7 de Fevereiro de 2005.
 
