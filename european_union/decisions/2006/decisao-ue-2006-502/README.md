@@ -1,0 +1,14 @@
+# eu:celex:32006D0502:por
+
+- Identificador: `eu:celex:32006D0502:por`
+- Texto consolidado: [EUR-Lex](https://eur-lex.europa.eu/legal-content/PT/TXT/?uri=CELEX%3A02006D0502-20160414)
+- Registo no leis-portugal: `data/european_union/decisions/2006/decisao-ue-2006-502.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Jornal Oficial da União Europeia.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-04-14 | leis-portugal (ato por identificar) |
