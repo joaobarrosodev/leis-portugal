@@ -26,9 +26,11 @@ Manda o Governo, pela Ministra da Educação, o seguinte:
 
 3.º A experiência pedagógica a desenvolver junto das escolas seleccionadas é acompanhada pela formação dos docentes das escolas em causa e da produção de materiais pedagógicos de apoio, estes últimos acompanhados e avaliados pela DGIDC.
 
-4.º No ano lectivo de 2006-2007, a aplicação da experiência pedagógica da TLEBS é generalizada ao universo das escolas do ensino básico, de acordo com as alterações que o processo de acompanhamento e de avaliação da experiência recomendem.
+4.º - (Revogado.)
 
-5.º É fixado em três anos lectivos, com início no presente ano lectivo, o prazo de duração da experiência pedagógica referida no n.º 1.º
+5.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 476/2007](https://diariodarepublica.pt/dr/detalhe/portaria/476-2007-519418), publicado em 2007-04-18.
 
 6.º No âmbito dos ensinos básico e secundário, serão desenvolvidas pela DGIDC iniciativas em 2005 e 2006 que permitam esclarecer e apoiar a aplicação da TLEBS, nomeadamente formação de professores e publicação de documentos teóricos e práticos que a informem científica e pedagogicamente.
 
