@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-03-17 | Portaria n.º 267/2005 |
+| 2007-04-18 | Portaria n.º 409/2007 |
