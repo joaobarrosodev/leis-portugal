@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal da Zebreira (processo n.º 2717-DGF), pelo período de seis anos, e transferida a sua gestão para o Clube Recreativo de Caça e Pesca Zebras, com o número de pessoa colectiva 501835229 e sede em Zebreira, 6060 Zebreira.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Zebreira, município de Idanha-a-Nova, com a área de 2454,59 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos na freguesia de Zebreira, município de Idanha-a-Nova, com a área de 2304 ha.
+
+> Alterado pelo/a [Portaria n.º 465/2007](https://diariodarepublica.pt/dr/detalhe/portaria/465-2007-519428), publicado em 2007-04-18.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
