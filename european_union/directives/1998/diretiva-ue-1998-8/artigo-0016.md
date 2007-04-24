@@ -10,4 +10,4 @@ Durante este período de 10 anos, e a partir da data prevista no n.º 1 do artig
 
 4. Se, na sequência da análise de uma substância activa, se concluir que a mesma não cumpre os requisitos do artigo 10.º e, por conseguinte, não pode ser incluída nos anexos I, I A ou I B, a Comissão apresentará propostas de restrição da comercialização e utilização da substância, em conformidade com o disposto na Directiva 76/769/CEE.
 
-5. Continuará a aplicar-se durante o período transitório referido no n.º 2 o disposto na Directiva 83/189/CEE do Conselho, de 28 de Março de 1983, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^45^](http://publications.europa.eu/resource/cellar/cb5e2cf4-1bae-4cb9-901e-2fb1350c2dbc.0016.03/DOC_1#E0045)).
+5. Continuará a aplicar-se durante o período transitório referido no n.º 2 o disposto na Directiva 83/189/CEE do Conselho, de 28 de Março de 1983, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^45^](http://publications.europa.eu/resource/cellar/cb3cbde7-8725-4957-9533-39b52ccbd25d.0016.03/DOC_1#E0045)).
