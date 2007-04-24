@@ -12,20 +12,18 @@ d) Verificar a legalidade das despesas;
 
 e) Fiscalizar a contabilidade e proceder à verificação regular dos valores em cofre e em depósito;
 
-f) Autorizar a realização de despesas e escolher procedimentos aquisitivos, dentro dos limites legalmente estabelecidos;
+f) Aprovar as minutas dos contratos em que o SRPCBA seja parte;
 
-g) Aprovar as minutas dos contratos em que o SRPCBA seja parte;
+g) Administrar o património;
 
-h) Administrar o património;
+h) Elaborar o relatório anual de gestão e de exercício orçamental, bem como a conta de gerência do respectivo exercício e demais instrumentos de prestação de contas previstos na lei, a submeter anualmente ao parecer da comissão de fiscalização, à aprovação da tutela e a jurisdição do Tribunal de Contas;
 
-i) Elaborar o relatório anual de gestão e de exercício orçamental, bem como a conta de gerência do respectivo exercício e demais instrumentos de prestação de contas previstos na lei, a submeter anualmente ao parecer da comissão de fiscalização, à aprovação da tutela e a jurisdição do Tribunal de Contas;
+i) Promover, nos termos legais, a alienação do material dispensável;
 
-j) Promover, nos termos legais, a alienação do material dispensável;
+j) Celebrar acordos de cooperação com outras entidades, públicas ou privadas, no âmbito das atribuições do serviço;
 
-k) Aprovar os estudos, pareceres e propostas a apresentar à tutela;
-
-l) Celebrar acordos de cooperação com outras entidades, públicas ou privadas, no âmbito das atribuições do serviço;
-
-m) Pronunciar-se sobre a aceitação de heranças, legados ou doações.
+k) Pronunciar-se sobre a aceitação de heranças, legados ou doações.
 
 2 - O conselho administrativo pode delegar algumas das suas competências no seu presidente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.

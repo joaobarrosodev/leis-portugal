@@ -23,3 +23,7 @@ i) Outro pessoal de chefia;
 j) Pessoal de emergência.
 
 2 - A transição do pessoal do SRPCBA para o quadro anexo ao presente diploma far-se-á automática e independentemente de quaisquer formalidades.
+
+3 - O técnico profissional especialista principal, escalão 5, índice 360, que exerce funções no SRPCBA desde o início da sua constituição, transita para a carreira de operador de telecomunicações, categoria de especialista principal, escalão 5, índice 360.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.

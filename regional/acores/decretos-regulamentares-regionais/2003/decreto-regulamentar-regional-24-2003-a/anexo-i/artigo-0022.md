@@ -10,7 +10,7 @@ c) Elaborar a proposta do plano anual de formação, ouvidos os demais dirigente
 
 d) Promover e apoiar a formação, em matéria de protecção civil;
 
-e) Assegurar ou promover, directamente ou através de acordos de cooperação com entidades acreditadas, a formação dos elementos dos corpos de bombeiros e dos tripulantes de ambulância;
+e) Assegurar ou promover, directamente ou através de acordos de cooperação com entidades acreditadas, a formação dos elementos dos corpos de bombeiros e dos tripulantes de ambulância, bem como proceder à sua credenciação;
 
 f) Promover formas de articulação com os serviços de saúde;
 
@@ -25,3 +25,5 @@ j) Coordenar e gerir o material de áudio-visual do SRPCBA;
 k) Assegurar o funcionamento de um centro de documentação responsável pela organização, actualização e conservação do património documental e bibliográfico do SRPCBA, nas áreas das suas competências;
 
 l) Colaborar na execução das suas competências com os outros serviços do SRPCBA.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.

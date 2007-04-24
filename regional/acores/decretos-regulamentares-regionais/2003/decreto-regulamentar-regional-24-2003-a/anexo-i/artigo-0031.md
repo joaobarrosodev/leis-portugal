@@ -1,7 +1,5 @@
 ###### Artigo 31.º — Articulação funcional
 
-1 - O CF articula-se funcionalmente com os demais serviços do SRPCBA, em geral, e com a DPFS em especial.
+O CF articula-se funcionalmente com os demais serviços do SRPCBA, em geral, e com a DPFS, em especial.
 
-2 - O programa dos cursos de formação a ministrar no CF será objecto de portaria conjunta do membro do Governo Regional que tutele o serviço e do que tenha a seu cargo a área da formação profissional.
-
-3 - Sempre que as matérias leccionadas exorbitem das áreas técnicas constantes das competências do SRPCBA, a portaria referida no número anterior incluirá também a assinatura dos membros do Governo Regional que tutelem essas áreas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.

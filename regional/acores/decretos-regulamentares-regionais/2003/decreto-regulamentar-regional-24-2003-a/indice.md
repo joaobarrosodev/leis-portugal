@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Orgânica do Serviço Regional de Protecção Civil e Bombeiros dos Açores
 
 ### Capítulo I — Natureza e atribuições

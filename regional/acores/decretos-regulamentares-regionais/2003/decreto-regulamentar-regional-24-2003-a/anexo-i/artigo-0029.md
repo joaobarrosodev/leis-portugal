@@ -18,4 +18,4 @@ f) Emitir os pareceres e efectuar as vistorias previstas nos regulamentos de seg
 
 g) Propor a realização de inquéritos.
 
-3 - A remuneração de base do cargo de coordenador de bombeiros será a correspondente a 45% do vencimento de base de um director-geral, acrescendo-lhe o subsídio de refeição e as demais regalias gerais em vigor para o funcionalismo público.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.

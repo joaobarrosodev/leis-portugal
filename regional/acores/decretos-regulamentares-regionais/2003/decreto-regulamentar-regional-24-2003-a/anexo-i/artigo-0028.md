@@ -1,7 +1,15 @@
 ###### Artigo 28.º — Coordenadores
 
-1 - Os coordenadores de bombeiros são nomeados por despacho do membro do Governo Regional que tutele o SRPCBA, sob proposta do presidente deste, por escolha de entre indivíduos que exerçam ou tenham exercido funções de comando nos corpos de bombeiros, de acordo com o disposto no artigo 15.º do Decreto Legislativo Regional n.º 7/99/A, de 19 de Março, providos em comissão de serviço, por períodos de três anos.
+1 - Os coordenadores de bombeiros são nomeados por despacho do membro do Governo Regional que tutele o SRPCBA, sob proposta do presidente deste, por escolha de entre indivíduos que exerçam ou tenham exercido funções de comando nos corpos de bombeiros, sendo providos em comissão de serviço, pelo período de três anos, renovável por iguais períodos de tempo.
 
-2 - À nomeação referida no número anterior aplicam-se os n.os 1, 2, 3, 4, 5, este último com excepção da sua ressalva final, e 7 do artigo 18.º, o n.º 1 e as alíneas b) e c) do n.º 2 do artigo 20.º, o artigo 24.º e o n.º 1 do artigo 32.º, todos da Lei n.º 49/99, de 22 de Junho.
+2 - O provimento no cargo de coordenador de bombeiros produz efeitos à data do despacho de nomeação, salvo se outra data for expressamente fixada.
 
-3 - O exercício do cargo de coordenador de bombeiros pode fazer-se em regime de acumulação com outras funções públicas ou privadas, caso em que será exercido a tempo parcial, nos termos da legislação em vigor.
+3 - O despacho de nomeação é publicado no Jornal Oficial.
+
+4 - Aos titulares do cargo de coordenador de bombeiros é-lhes aplicado, com as necessárias adaptações, o disposto nos artigos 13.º, 15.º, 23.º, n.º 1, 24.º, n.ºs 1, primeira parte, 3 e 4, 25.º, n.º 1, alíneas e), f) e i), e 29.º, n.º 1, do estatuto do pessoal dirigente.
+
+5 - O exercício do cargo de coordenador de bombeiros pode fazer-se em regime de acumulação com outras funções públicas ou privadas, caso em que será exercido a tempo parcial, nos termos da legislação em vigor.
+
+6 - A remuneração de base do cargo de coordenador de bombeiros será a correspondente a 55% do vencimento de base de um director regional, acrescendo-lhe o subsídio de refeição e as demais regalias gerais em vigor para o funcionalismo público.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 11/2007/A - Diário da República n.º 79/2007, Série I de 2007-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2007-519267), em vigor a partir de 2007-04-24.
