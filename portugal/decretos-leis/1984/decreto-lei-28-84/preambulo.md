@@ -108,6 +108,8 @@ Assim:
 
 No uso da autorização legislativa conferida pelos artigos 1.º, alínea a), 2.º e 4.º, alínea a), da Lei n.º 12/83, de 24 de Agosto, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 70/2007 - Diário da República n.º 60/2007, Série I de 2007-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2007-520472), em vigor a partir de 2007-04-25
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 81/2002 - Diário da República n.º 79/2002, Série I-A de 2002-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2002-301260), em vigor a partir de 2002-04-05
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 108/2001 - Diário da República n.º 276/2001, Série I-A de 2001-11-28](https://diariodarepublica.pt/dr/detalhe/lei/108-2001-568551), em vigor a partir de 2002-01-01
