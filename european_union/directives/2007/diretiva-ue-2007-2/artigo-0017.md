@@ -1,0 +1,17 @@
+###### Artigo 17.º
+
+1. Os Estados-Membros devem adoptar medidas com vista à partilha de conjuntos e serviços de dados geográficos entre as autoridades públicas referidas nas alíneas a) e b) do n.º 9 do artigo 3.º Tais medidas devem possibilitar às referidas autoridades públicas o acesso aos conjuntos e serviços de dados geográficos, e o intercâmbio e a utilização desses conjuntos e serviços, para efeitos dos serviços públicos susceptíveis de terem impacto ambiental.
+
+2. As medidas previstas no n.º 1 devem excluir quaisquer restrições susceptíveis de criar obstáculos práticos, no ponto de utilização, à partilha de conjuntos e serviços de dados geográficos.
+
+3. Os Estados-Membros podem permitir que as autoridades públicas que fornecem conjuntos e serviços de dados geográficos concedam licenças de exploração dos mesmos, e/ou exijam o pagamento correspondente, às autoridades públicas ou instituições ou órgãos da Comunidade que utilizem tais conjuntos e serviços. As referidas taxas ou licenças devem ser inteiramente compatíveis com o objectivo geral de facilitar a partilha de conjuntos e serviços de dados geográficos entre autoridades públicas. Nos casos em que sejam cobradas taxas, estas devem corresponder ao mínimo necessário para assegurar a qualidade e o fornecimento de conjuntos e serviços de dados geográficos com uma rentabilidade razoável, respeitando embora, se for caso disso, as necessidades de auto-financiamento das autoridades públicas que os fornecem. Os conjuntos e serviços de dados geográficos fornecidos pelos Estados-Membros a instituições ou órgãos comunitários para cumprimento de obrigações de informação impostas pela legislação ambiental comunitária não estão sujeitos a pagamento.
+
+4. As modalidades de partilha de conjuntos e serviços de dados geográficos, previstas nos n.^os^ 1, 2 e 3, devem estar abertas às autoridades públicas a que se referem as alíneas a) e b) do n.º 9 do artigo 3.º dos outros Estados-Membros e às instituições e órgãos da Comunidade, para efeitos dos serviços públicos susceptíveis de terem impacto ambiental.
+
+5. As modalidades de partilha de conjuntos e serviços de dados geográficos, previstas nos n.^os^ 1, 2 e 3, devem estar abertas, numa base de reciprocidade e equivalência, aos organismos instituídos por acordos internacionais em que sejam partes a Comunidade e os Estados-Membros, para os efeitos de tarefas susceptíveis de terem impacto ambiental.
+
+6. Caso as modalidades de partilha de conjuntos e serviços de dados geográficos previstas nos n.^os^ 1, 2 e 3 sejam disponibilizadas nos termos dos n.^os^ 4 e 5, podem ser sujeitas a requisitos previstos nas legislações nacionais que condicionem a sua utilização.
+
+7. Em derrogação do presente artigo, os Estados-Membros podem limitar a partilha quando tal possa comprometer o funcionamento da justiça, a segurança pública, a defesa nacional ou as relações internacionais.
+
+8. Os Estados-Membros devem facultar às instituições e órgãos da Comunidade o acesso aos conjuntos e serviços de dados geográficos em condições harmonizadas. As disposições de execução dessas condições, destinadas a alterar elementos não essenciais da presente directiva, completando-a, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 22.º Estas disposições de execução devem respeitar inteiramente os princípios estabelecidos nos n.^os^ 1 a 3.
