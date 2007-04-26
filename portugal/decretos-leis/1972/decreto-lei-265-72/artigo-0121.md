@@ -18,7 +18,7 @@ g) Impresso para informação das condições em que foi feito o carregamento;
 
 h) (Revogada.)
 
-i) Certificados e outros documentos do Regulamento do Serviço Radioeléctrico das Embarcações (R. S. R. E.);
+i) (Revogada.)
 
 j) Certificados e outros documentos do R. I. M.;
 
@@ -85,6 +85,8 @@ c) Rebocadores e embarcações auxiliares locais e costeiros, todos, com excepç
 a) Estabelecer a obrigatoriedade da existência a bordo de outros documentos ou eliminar algum ou alguns dos indicados neste capítulo para todas as embarcações ou para determinados tipos, desde que não sejam exigidos por acordos internacionais a que Portugal tenha aderido ou por legislação própria;
 
 b) Isentar as embarcações do Estado de possuírem algum ou alguns dos documentos referidos no n.º 5.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2007 - Diário da República n.º 23/2007, Série I de 2007-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2007-518258), em vigor a partir de 2007-02-02
 
