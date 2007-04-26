@@ -20,4 +20,6 @@ e) Especificações técnicas elaboradas pela DGPNTM.
 
 5 - A DGPNTM publicará, por aviso, na 3.ª série do Diário da República as referências às normas e especificações utilizadas na aprovação do equipamento radioeléctrico.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26
+
 > Retificado pelo/a [Declaração de Rectificação n.º 13-H/98 - Diário da República n.º 200/1998, 2º Suplemento, Série I-A de 1998-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-h-1998-574715), em vigor a partir de 1998-08-31

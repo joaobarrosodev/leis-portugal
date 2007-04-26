@@ -6,4 +6,4 @@
 
 3 - O equipamento radioeléctrico deficiente pode ser substituído temporariamente por equipamento equivalente, desde que devidamente aprovado.
 
-4 - O pedido de substituição temporária é requerido à DGPNTM e deve indicar o tipo de avaria, o prazo previsível da reparação e as características sinaléticas do equipamento a instalar.
+4 - O pedido de substituição temporária é requerido ao IPTM e deve indicar o tipo de avaria, o prazo previsível da reparação e as características sinaléticas do equipamento a instalar.

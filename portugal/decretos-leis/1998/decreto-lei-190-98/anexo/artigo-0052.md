@@ -1,5 +1,7 @@
 ###### Artigo 52.º — Das infracções graves ou muito graves cometidas pelos armadores
 
-1 - Constitui infracção contra-ordenacional grave, punível com coima de 10000$00 a 100000$00, aplicável ao armador, a violação das disposições seguintes deste Regulamento: artigos 4.º, 6.º, 17.º, 23.º, 25.º, n.º 2, 28.º, n.os 3 e 4, 31.º, n.º 5, 33.º, n.º 3, e 37.º, n.º 1.
+1 - Constitui infracção contra-ordenacional grave, punível com coima de (euro) 50 a (euro) 500, aplicável ao armador, a violação do disposto nos artigos 4.º, 6.º, 17.º e 23.º, no n.º 2 do artigo 25.º, nos n.os 3 e 4 do artigo 28.º, no n.º 5 do artigo 31.º, no n.º 3 do artigo 33.º e no n.º 1 do artigo 37.º
 
-2 - Constitui infracção contra-ordenacional muito grave, punível com coima de 25000$00 a 250000$00, aplicável ao armador, a violação do disposto no artigo 7.º, n.º 1, deste Regulamento.
+2 - Constitui infracção contra-ordenacional muito grave, punível com coima de (euro) 125 a (euro) 1250, aplicável ao armador, a violação do disposto no n.º 1 do artigo 7.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26

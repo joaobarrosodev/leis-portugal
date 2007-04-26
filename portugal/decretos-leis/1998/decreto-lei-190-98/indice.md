@@ -34,6 +34,8 @@
 
 ### Capítulo II — Aprovação e certificação dos equipamentos radioeléctricos
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26
+
 [Artigo 8.º — Competência para aprovar e certificar equipamentos](anexo/artigo-0008.md)
 
 [Artigo 9.º — Processo de aprovação](anexo/artigo-0009.md)
@@ -46,13 +48,13 @@
 
 ### Capítulo III — Instalação ou colocação a bordo, alteração e desmontagem do equipamento radioeléctrico
 
-[Artigo 13.º — Processo autorizativo](anexo/artigo-0013.md)
+[Artigo 13.º — Processo de autorização](anexo/artigo-0013.md)
 
-[Artigo 14.º — Pedido de instalação, de colocação, de alteração ou de desmontagem de equipamento radioeléctrico](anexo/artigo-0014.md)
+[Artigo 14.º — Aprovação dos arranjos](anexo/artigo-0014.md)
 
-[Artigo 15.º — Validade das autorizações](anexo/artigo-0015.md)
+[Artigo 15.º — Registo de radiobalizas](anexo/artigo-0015.md)
 
-[Artigo 16.º — Equipamento radioeléctrico instalado ou alterado sem autorização](anexo/artigo-0016.md)
+[Artigo 16.º — Equipamento radioeléctrico instalado pelo anterior armador](anexo/artigo-0016.md)
 
 [Artigo 17.º — Funcionamento do equipamento radioeléctrico](anexo/artigo-0017.md)
 
@@ -104,7 +106,7 @@
 
 ### Capítulo V — Licenças de estação de embarcação
 
-[Artigo 40.º — Licença de estação de embarcação](anexo/artigo-0040.md)
+[Artigo 40.º — Licença de estação de embarcação e validade](anexo/artigo-0040.md)
 
 [Artigo 41.º — Validade da licença de estação de embarcação](anexo/artigo-0041.md)
 
@@ -126,7 +128,7 @@
 
 [Artigo 48.º — Regime contra-ordenacional](anexo/artigo-0048.md)
 
-[Artigo 49.º — Competência sancionatória](anexo/artigo-0049.md)
+[Artigo 49.º — Competência instrutória e decisória](anexo/artigo-0049.md)
 
 [Artigo 50.º — Fiscalização](anexo/artigo-0050.md)
 
@@ -141,6 +143,8 @@
 [Artigo 55.º — Sanções acessórias](anexo/artigo-0055.md)
 
 [Artigo 56.º — Comunicação das decisões](anexo/artigo-0056.md)
+
+[Anexo — Licença de estação de embarcação](anexo-2/anexo.md)
 
 [Anexo I — Certificado de aprovação de equipamento](anexo-i/anexo.md)
 

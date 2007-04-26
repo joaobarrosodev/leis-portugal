@@ -1,9 +1,23 @@
 ###### Artigo 44.º — Vistorias e inspecções ao equipamento radioeléctrico
 
-1 - O equipamento radioeléctrico das embarcações é vistoriado após a sua montagem ou quando for necessário revalidar a licença de estação de embarcação.
+1 - As vistorias ao equipamento radioeléctrico das embarcações têm por objectivo verificar:
 
-2 - A pedido dos armadores ou por iniciativa da DGPNTM, também podem ser efectuadas inspecções aos equipamentos radioeléctricos das embarcações.
+a) A correspondência do equipamento instalado com os meios fixados por este Regulamento e legislação complementar para a categoria de embarcação em causa;
 
-3 - O inspector que vistoriar ou inspeccionar o equipamento radioeléctrico de uma embarcação deve elaborar o respectivo relatório, entregando o original na DGPNTM e uma cópia ao comandante, ao mestre ou ao responsável pela embarcação.
+b) A correspondência entre a execução ou manutenção dos arranjos e os respectivos termos de aprovação;
 
-4 - Se o relatório concluir pela aprovação do equipamento radioeléctrico da embarcação, a cópia entregue ao comandante, ao mestre ou ao responsável pela embarcação substituirá a licença de estação, por um período de 90 dias contados a partir daquele em que ocorreu a referida vistoria ou inspecção.
+c) Os documentos de conformidade e a marcação dos equipamentos;
+
+d) As condições de conservação e de funcionamento de acordo com o Regulamento das Radiocomunicações no que respeita a classes de emissão, frequências e respectivas tolerâncias;
+
+e) A correcta programação das identificações consignadas à estação de radiocomunicações, quer nos equipamentos que a integram, quer nas radiobalizas de localização de sinistros bem como nos equipamentos do sistema de identificação automática;
+
+f) A documentação de bordo prevista neste Regulamento e a validade dos certificados de operador de radiocomunicações.
+
+2 - As vistorias referidas no número anterior integram o conjunto de vistorias que concorrem para a emissão, renovação ou manutenção da certificação de segurança.
+
+3 - Por iniciativa do IPTM, podem ser efectuadas inspecções aos equipamentos radioeléctricos das embarcações.
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26

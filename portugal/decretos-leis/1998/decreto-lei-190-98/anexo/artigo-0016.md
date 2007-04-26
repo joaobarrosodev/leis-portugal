@@ -1,9 +1,11 @@
-###### Artigo 16.º — Equipamento radioeléctrico instalado ou alterado sem autorização
+###### Artigo 16.º — Equipamento radioeléctrico instalado pelo anterior armador
 
-1 - Os armadores que adquiram embarcações com equipamento radioeléctrico instalado ou alterado sem autorização da DGPNTM devem regularizar a situação relativa a esse equipamento no prazo de 30 dias contados a partir da data de aquisição da embarcação.
+1 - Os armadores que adquiram embarcações com equipamento radioeléctrico já instalado ou alterado, fora dos regimes estabelecidos no artigo 13.º, devem regularizar a situação relativa a esse equipamento no prazo de 30 dias contados a partir da data do registo da embarcação em seu nome.
 
 2 - Para efeitos do disposto no número anterior, ter-se-ão em conta as situações seguintes:
 
-a) Nos casos de aquisição de embarcações nacionais, os armadores devem proceder à regularização da situação relativa ao equipamento radioeléctrico, observando o disposto no artigo 14.º deste diploma;
+a) Nos casos de mudança de armador de embarcações nacionais, os novos armadores podem utilizar equipamentos com instalação anterior às datas referidas no n.º 2 do artigo 13.º, desde que esse equipamento tenha sido aprovado e instalado nos termos do presente Regulamento;
 
-b) Nos casos de aquisição de embarcações estrangeiras, os armadores devem proceder à apresentação da ficha de autorização radioeléctrica, devidamente preenchida, acompanhada da licença de estação (ou documentação equivalente) e dos manuais do equipamento radioeléctrico que não possua certificado de aprovação nacional.
+b) Nos casos de transferência de registo de embarcações estrangeiras para registo nacional, os novos armadores podem utilizar equipamentos com instalação anterior às datas referidas no n.º 2 do artigo 13.º, desde que esse equipamento tenha certificado de aprovação nos termos do presente Regulamento, ou que tenha sido licenciado ou autorizado por alguma das anteriores administrações de bandeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26

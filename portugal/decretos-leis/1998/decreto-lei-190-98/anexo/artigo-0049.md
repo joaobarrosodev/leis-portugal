@@ -1,11 +1,15 @@
-###### Artigo 49.º — Competência sancionatória
+###### Artigo 49.º — Competência instrutória e decisória
 
-1 - Compete à DGPNTM e aos órgãos do Sistema de Autoridade Marítima (SAM) assegurar o cumprimento do disposto neste diploma, bem como a instrução dos processos de contra-ordenação.
+1 - Compete ao IPTM e ao órgão local da autoridade marítima em cujo espaço de jurisdição tenha sido detectado o ilícito ou ao do porto de registo da embarcação proceder à instrução processual dos processos de contra-ordenação por ilícitos tipificados pelo presente diploma.
 
-2 - A aplicação das coimas compete ao director-geral de Portos, Navegação e Transportes Marítimos, bem como aos capitães dos portos relativamente às infracções que detectem nas respectivas áreas de jurisdição.
+2 - Compete ao presidente do conselho de administração do IPTM e ao capitão do porto respectivo a aplicação das coimas e bem assim das medidas cautelares e das sanções acessórias aplicadas no âmbito do presente diploma.
 
-3 - O montante das coimas cobradas em execução do presente Regulamento reverte:
+3 - O montante das coimas cobradas reverte em:
 
-a) Em 60% para o Estado;
+a) 60% para os cofres do Estado;
 
-b) Em 40% para as entidades autuantes.
+b) 15% para a entidade autuante;
+
+c) 25% para a entidade a quem for cometida a instrução e decisão processuais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26

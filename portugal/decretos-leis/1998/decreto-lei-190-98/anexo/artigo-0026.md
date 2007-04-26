@@ -4,4 +4,4 @@
 
 2 - As caixas das baterias dos acumuladores devem ser providas de abertura na parte superior e de um sistema adequado de ventilação.
 
-3 - Se a embarcação possuir um compartimento exclusivamente reservado a baterias, o mesmo deve ser devidamente ventilado, não podendo nele ser instalada qualquer aparelhagem eléctrica de manobra e de seccionamento, quer independente, quer em quadro eléctrico, a não ser que a aparelhagem seja blindada à prova de explosão, bem visível, indicando «T. S. F.» ou «Rádio».
+3 - Se a embarcação possuir um compartimento exclusivamente reservado a baterias, o mesmo deve ser devidamente ventilado, não podendo nele ser instalada qualquer aparelhagem eléctrica de manobra e de seccionamento, quer independente, quer em quadro eléctrico, a não ser que a aparelhagem seja blindada à prova de explosão, bem visível, indicando «TSF» ou «Rádio».

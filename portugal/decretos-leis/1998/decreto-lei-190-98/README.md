@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-07-10 | Decreto-Lei n.º 190/98 |
 | 1998-08-31 | Declaração de Rectificação n.º 13-H/98 |
+| 2007-04-26 | Decreto-Lei n.º 73/2007 |

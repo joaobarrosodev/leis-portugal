@@ -1,9 +1,17 @@
-###### Artigo 40.º — Licença de estação de embarcação
+###### Artigo 40.º — Licença de estação de embarcação e validade
 
-1 - A licença de estação de embarcação é o documento comprovativo de que o equipamento radioeléctrico da embarcação foi autorizado, instalado e funciona de acordo com os requisitos deste Regulamento e do Regulamento das Radiocomunicações.
+1 - A licença de estação de embarcação é o documento que habilita uma estação de radiocomunicações de embarcação a utilizar o espectro radioeléctrico, nas faixas de frequência nela indicadas, desde que cumpridos os requisitos estabelecidos neste Regulamento e no Regulamento das Radiocomunicações.
 
-2 - A licença de estação de embarcação deve estar disponível na estação de radiocomunicações da embarcação e em condições de ser exibida às autoridades competentes que o solicitem.
+2 - A licença de estação é emitida pelo IPTM a pedido dos armadores ou dos seus representantes legais, feito através de formulário, cujo modelo é elaborado e divulgado pelo IPTM.
 
-3 - A licença de estação de embarcação corresponde ao modelo constante do anexo III deste Regulamento.
+3 - A licença de estação de embarcação corresponde ao modelo constante do anexo do presente Regulamento, que dele faz parte integrante.
 
-4 - Quando seja emitida uma licença de estação referente a um equipamento de radiocomunicações portátil destinado a ser utilizado em mais de uma embarcação, a licença de estação não conterá nome de embarcação nem indicativo de chamada.
+4 - A licença de estação de embarcação tem a validade de cinco anos.
+
+5 - A licença de estação de embarcação deve estar disponível na estação de radiocomunicações da embarcação e integrar o conjunto dos papéis de bordo.
+
+6 - A utilização de um equipamento de radiocomunicações portátil, a bordo de um conjunto de embarcações, que não possuam outros equipamentos, implica a consignação de um único indicativo de chamada.
+
+7 - A licença de estação emitida nos termos do número anterior deve indicar o nome de todas as embarcações em que o equipamento pode ser utilizado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 73/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2007-520263), em vigor a partir de 2007-04-26
