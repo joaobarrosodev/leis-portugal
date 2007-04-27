@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 159/2007
+
+Cria e aprova os Estatutos do Teatro Nacional de São João, E. P. E.
+
+- Identificador: `pt:dre:521023:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-223079606)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2007/decreto-lei-159-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-04-27 | Decreto-Lei n.º 159/2007 |
