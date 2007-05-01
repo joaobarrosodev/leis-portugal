@@ -1,7 +1,5 @@
 ###### Artigo 22.º — Mandatos
 
-1 - O mandato dos membros dos órgãos do IFT tem a duração de três anos, renováveis.
+(Revogado.)
 
-2 - Após terminarem os respectivos mandatos, os membros dos órgãos mantêm-se no exercício das suas funções até à efectiva substituição ou declaração de cessação de funções.
-
-3 - Os órgãos do IFT consideram-se constituídos desde que se encontre nomeada a maioria dos seus membros.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

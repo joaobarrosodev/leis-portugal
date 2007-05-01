@@ -1,5 +1,5 @@
 ###### Artigo 3.º — Sede
 
-1 - O IFT tem a sua sede em Lisboa, podendo dispor de delegações e outras formas de representação em qualquer local do território nacional.
+(Revogado.)
 
-2 - As delegações ou outras formas de representação são criadas por despacho do Ministro da Economia, mediante proposta do conselho de administração do IFT.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

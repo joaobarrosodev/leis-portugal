@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Funcionamento
 
-A comissão de fiscalização reúne ordinariamente uma vez por mês e extraordinariamente sempre que for convocada pelo respectivo presidente, por iniciativa própria ou a pedido de qualquer vogal.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

@@ -1,5 +1,5 @@
 ###### Artigo 27.º — Património
 
-1 - O património do IFT é constituído pela universalidade dos seus bens, direitos e obrigações.
+(Revogado.)
 
-2 - Os bens imóveis titulados pelo IFT e que integrem o respectivo domínio privado podem ser alienados por qualquer forma admitida em direito.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

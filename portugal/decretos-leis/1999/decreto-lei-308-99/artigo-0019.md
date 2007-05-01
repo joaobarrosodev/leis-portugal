@@ -1,7 +1,5 @@
 ###### Artigo 19.º — Deveres
 
-Constituem deveres dos membros da comissão de fiscalização:
+(Revogado.)
 
-a) Exercer fiscalização em conformidade com a lei, os Estatutos e os regulamentos internos do IFT;
-
-b) Guardar sigilo dos factos de que tiverem conhecimento em razão das suas funções ou por causa delas.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

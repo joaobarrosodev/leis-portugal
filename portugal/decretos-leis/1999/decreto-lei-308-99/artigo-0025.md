@@ -1,3 +1,5 @@
 ###### Artigo 25.º — Deslocações
 
-Os membros dos órgãos têm direito, nas suas deslocações em serviço, aos abonos fixados nos regulamentos internos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

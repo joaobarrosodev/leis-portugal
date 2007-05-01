@@ -1,3 +1,5 @@
 ###### Artigo 2.º — Regime
 
-O IFT rege-se pelo presente diploma e seus regulamentos internos e, subsidiariamente, pelo ordenamento jurídico das empresas públicas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

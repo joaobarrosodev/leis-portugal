@@ -1,3 +1,5 @@
 ###### Artigo 32.º — Encargos
 
-O IFT está isento do pagamento de taxas, emolumentos, custas e demais encargos da mesma natureza nos processos, contratos, actos notariais e registrais ou quaisquer outros em que intervenha.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

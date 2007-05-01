@@ -1,3 +1,5 @@
 ###### Artigo 7.º
 
-Sem prejuízo do estabelecido no artigo 31.º dos Estatutos aprovados pelo presente diploma, continuam apenas a reger-se pelo disposto no Código de Processo Tributário os processos que, transitoriamente, por disposição especial, ficaram a ele submetidos e que ainda se encontrem pendentes.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

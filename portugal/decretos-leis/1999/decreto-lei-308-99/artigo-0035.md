@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Quadros e remunerações
 
-O quadro de pessoal do IFT e a tabela de remuneração dos seus trabalhadores são objecto de instrumento de regulamentação colectiva.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

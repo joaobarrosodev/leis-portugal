@@ -1,3 +1,5 @@
 ###### Artigo 2.º
 
-São dadas por findas as funções dos membros da comissão administrativa e da comissão de fiscalização, mantendo-se, contudo, em funções de gestão até à tomada de posse dos novos órgãos do IFT.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

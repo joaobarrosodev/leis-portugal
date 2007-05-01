@@ -1,11 +1,5 @@
 ###### Artigo 7.º — Órgãos
 
-São os seguintes os órgãos do IFT:
+(Revogado.)
 
-a) O conselho de administração;
-
-b) O conselho geral;
-
-c) A comissão de fiscalização;
-
-d) O conselho de crédito.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

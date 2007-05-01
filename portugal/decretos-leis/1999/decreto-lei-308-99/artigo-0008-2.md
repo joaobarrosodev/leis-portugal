@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Composição
 
-O conselho de administração é o órgão dirigente do lFT, composto por um presidente e dois vogais, nomeados por resolução do Conselho de Ministros, sob proposta do Ministro da Economia.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

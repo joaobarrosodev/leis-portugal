@@ -1,9 +1,5 @@
 ###### Artigo 29.º — Despesas
 
-São despesas do IFT:
+(Revogado.)
 
-a) Os encargos com o respectivo funcionamento e com o cumprimento das atribuições e competências que lhe estão confiadas;
-
-b) Os encargos emergentes da contracção de financiamentos junto das instituições de crédito;
-
-c) Os custos de aquisição, manutenção e conservação dos bens, equipamentos ou serviços que tenha de utilizar.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

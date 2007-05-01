@@ -1,3 +1,5 @@
 ###### Artigo 13.º — Remuneração e regime
 
-Os membros do conselho de administração ficam sujeitos ao estatuto do gestor público, sendo as suas remunerações fixadas por despacho conjunto dos Ministros das Finanças e da Economia.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

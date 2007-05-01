@@ -1,3 +1,5 @@
 ###### Artigo 16.º — Reuniões
 
-O conselho geral reúne ordinariamente uma vez por trimestre e extraordinariamente sempre que for convocado pelo presidente, por sua iniciativa ou por solicitação de, pelo menos, três membros.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

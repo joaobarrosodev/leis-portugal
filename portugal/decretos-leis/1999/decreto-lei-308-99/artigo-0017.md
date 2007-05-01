@@ -1,5 +1,5 @@
 ###### Artigo 17.º — Composição
 
-1 - A comissão de fiscalização do IFT é composta por três membros, um presidente e dois vogais, sendo um destes, obrigatoriamente, revisor oficial de contas.
+(Revogado.)
 
-2 - Os membros da comissão de fiscalização são nomeados por despacho conjunto dos Ministros das Finanças e da Economia.
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.

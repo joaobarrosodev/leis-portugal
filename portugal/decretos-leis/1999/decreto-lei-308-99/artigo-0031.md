@@ -1,3 +1,5 @@
 ###### Artigo 31.º — Títulos executivos
 
-As certidões negativas de pagamento emitidas pelo IFT constituem título executivo bastante, nos termos previstos na alínea d) do artigo 46.º do Código de Processo Civil.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.
