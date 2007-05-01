@@ -15,3 +15,5 @@ c) Promover e apoiar a permanente articulação com as entidades do sistema de a
 d) Participar na elaboração de orientações técnicas sobre a actividade operativa e de instruções de carácter genérico sobre o funcionamento dos serviços desconcentrados.
 
 4 - As direcções regionais desenvolvem as suas actividades em estreita ligação com os serviços centrais do Instituto.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

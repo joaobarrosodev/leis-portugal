@@ -23,3 +23,5 @@ d) Os centros educativos.
 7 - Para todos os efeitos legais, o cargo de director regional é equiparado a subdirector-geral e os cargos de director de núcleo de extensão, de director dos serviços de reinserção social nos Açores e na Madeira e de director de centro educativo são equiparados a director de serviços.
 
 8 - Os cargos referidos no número anterior, no interesse da Administração, poderão ser exercidos por outro dirigente do Instituto em acumulação não remunerada e com carácter transitório.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

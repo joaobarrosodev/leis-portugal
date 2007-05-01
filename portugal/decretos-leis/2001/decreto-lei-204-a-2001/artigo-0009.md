@@ -41,3 +41,5 @@ k) Dois a quatro dirigentes do Instituto, a serem designados pelo respectivo pre
 5 - O conselho reúne semestralmente, reunindo extraordinariamente quando convocado pelo presidente, por sua iniciativa ou a solicitação de dois terços dos seus membros.
 
 6 - Com excepção dos funcionários do Instituto, a participação nas reuniões do conselho é retribuída através de senha de presença, de valor fixado por despacho conjunto dos Ministros da Justiça e das Finanças e do membro do Governo responsável pela área da Administração Pública.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

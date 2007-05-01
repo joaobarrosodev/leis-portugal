@@ -17,3 +17,5 @@ e) Articulação e cooperação interinstitucional e comunitária em projectos e
 3 - O Instituto compreende nove núcleos de extensão cuja localização, âmbito e início de funcionamento são fixados por despacho do Ministro da Justiça, mediante proposta do presidente.
 
 4 - A criação de novos núcleos de extensão é feita por portaria dos Ministros das Finanças e da Justiça e do membro do Governo responsável pela área da Administração Pública.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

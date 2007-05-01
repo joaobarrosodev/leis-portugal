@@ -15,3 +15,5 @@
 7 - No âmbito da concessão de apoio sócio-económico, as aquisições, registo, gestão e alienação de quaisquer bens móveis ou imóveis, a título temporário ou definitivo, serão regulados por despacho dos Ministros das Finanças e da Justiça.
 
 8 - O apoio referido no presente artigo pode ser organizado através de programas e projectos a desenvolver pelo Instituto ou em cooperação com outras entidades públicas e particulares.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

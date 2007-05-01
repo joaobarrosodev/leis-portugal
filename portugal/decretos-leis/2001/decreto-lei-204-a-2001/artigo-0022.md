@@ -15,3 +15,5 @@ e) Assegurar a execução de trabalhos de desenho necessários ao funcionamento 
 f) Assegurar os procedimentos inerentes à edição e distribuição de publicações da responsabilidade do Instituto;
 
 g) Promover a organização do ficheiro de legislação, jurisprudência, convenções, recomendações e de toda a documentação normativa com interesse para o Instituto e o acesso à consulta de ficheiros de outras entidades.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

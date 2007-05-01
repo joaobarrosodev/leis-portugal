@@ -45,3 +45,5 @@ u) Aprovar a realização de obras.
 2 - O conselho de gestão pode delegar no presidente ou noutros dirigentes, bem como nos coordenadores de equipas e chefias, algumas das suas competências, fixando-lhes os respectivos limites.
 
 3 - O conselho de gestão obriga-se mediante a assinatura de dois dos seus membros.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

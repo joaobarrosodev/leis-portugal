@@ -7,3 +7,5 @@
 3 - O pessoal do IRS que actualmente presta serviços de apoio a estabelecimentos prisionais mantém-se em funções até à publicação do despacho previsto no artigo 32.º do Decreto-Lei n.º 146/2000, de 18 de Julho.
 
 4 - O pessoal proveniente da DGSP mantém o direito a auferir subsídio de risco nos termos em que actualmente lhe vem sendo atribuído, excepto se optar pelo regime previsto no n.º 6 do artigo 67.º
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

@@ -19,3 +19,5 @@ g) Assegurar a sistematização actualizada dos recursos existentes na comunidad
 h) Desenvolver as actividades necessárias ao suporte de projectos de prevenção criminal e de reinserção social de delinquentes, com recurso a novas fontes de financiamento, designadamente no âmbito da União Europeia.
 
 2 - A DPE organiza-se, em regra, por projectos ou unidades funcionais e desenvolve a sua actividade em estreita articulação com o DCATO e com o DCSEMTI.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

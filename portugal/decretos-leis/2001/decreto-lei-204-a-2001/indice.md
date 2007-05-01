@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Objectivos](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Atribuições](artigo-0003.md)
 
 ### Capítulo II — Órgãos
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 4.º — Órgãos](artigo-0004.md)
 
@@ -30,9 +34,13 @@
 
 ### Capítulo III — Serviços
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
+
 [Artigo 12.º — Serviços centrais e desconcentrados](artigo-0012.md)
 
 #### Secção I — Dos serviços centrais
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 13.º — Serviços centrais](artigo-0013.md)
 
@@ -58,9 +66,13 @@
 
 #### Secção II — Dos serviços desconcentrados
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
+
 [Artigo 24.º — Serviços desconcentrados](artigo-0024.md)
 
 ##### Subsecção I — Das direcções regionais
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 25.º — Direcções regionais](artigo-0025.md)
 
@@ -74,6 +86,8 @@
 
 ##### Subsecção II — Dos núcleos de extensão
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
+
 [Artigo 30.º — Núcleos de extensão](artigo-0030.md)
 
 [Artigo 31.º — Competência do director do núcleo de extensão](artigo-0031.md)
@@ -81,6 +95,8 @@
 [Artigo 32.º — Serviços dos núcleos de extensão](artigo-0032.md)
 
 ##### Subsecção III — Serviços de reinserção social nos Açores e na Madeira
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 33.º — Direcções dos serviços de reinserção social nos Açores e na Madeira](artigo-0033.md)
 
@@ -90,11 +106,15 @@
 
 ##### Subsecção IV — Dos centros educativos
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
+
 [Artigo 36.º — Centros educativos](artigo-0036.md)
 
 [Artigo 37.º — Fins, organização e competências](artigo-0037.md)
 
 ##### Subsecção V — Das equipas de reinserção social
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 38.º — Equipas de reinserção social](artigo-0038.md)
 
@@ -103,6 +123,8 @@
 [Artigo 40.º — Apoio às equipas](artigo-0040.md)
 
 ### Capítulo IV — Gestão financeira e patrimonial
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
 
 [Artigo 41.º — Princípios de gestão](artigo-0041.md)
 

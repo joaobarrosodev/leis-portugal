@@ -13,3 +13,5 @@ d) Apoio a menores, jovens e adultos que cumprem medidas penais e tutelares educ
 e) Articulação e cooperação interinstitucional e comunitária em projectos e acções de prevenção criminal e reinserção social.
 
 2 - As direcções dos serviços de reinserção social nos Açores e na Madeira dependem do presidente, ou de vice-presidente ou director regional em quem for delegada essa competência.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

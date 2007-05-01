@@ -17,3 +17,5 @@ f) Apresentar propostas sobre gestão e formação do pessoal e informação e a
 g) Exercer os demais poderes que, por delegação ou subdelegação, lhe sejam atribuídos.
 
 2 - O coordenador da equipa é substituído, nas suas faltas e impedimentos, pelo técnico designado para o efeito, sendo aplicável o disposto no artigo 23.º do Decreto-Lei n.º 427/89, de 7 de Dezembro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

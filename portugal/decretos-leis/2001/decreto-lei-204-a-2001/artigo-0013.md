@@ -27,3 +27,5 @@ f) A Divisão de Documentação e Informação Científica e Técnica;
 g) A Divisão de Apoio à Gestão.
 
 4 - Os serviços referidos nas alíneas a) e b) do n.º 2 e nas alíneas a) a c) do n.º 3 são dirigidos por directores equiparados, para todos os efeitos legais, a directores de serviço.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

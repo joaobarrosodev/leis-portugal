@@ -17,3 +17,5 @@
 8 - As verbas postas à disposição dos serviços referidos no n.º 1 e equipas são depositadas em instituição bancária e movimentadas por meio de transferências bancárias ou de cheques, assinados nos termos estabelecidos no artigo 47.º
 
 9 - O conselho de gestão pode atribuir um fundo de maneio a cada serviço dos referidos no n.º 1 com o objectivo de satisfazer o pagamento de despesas que devam ser feitas em dinheiro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

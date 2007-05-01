@@ -3,3 +3,5 @@
 1 - Os bens imóveis do Estado onde funcionaram o ex-Colégio da Infanta, em Lisboa, e os ex-Lares de São José, em Viseu, de Castelo Branco e da Madre Teresa de Saldanha, em Lisboa, bem como os bens móveis neles existentes, são afectos ao Ministério do Trabalho e da Solidariedade.
 
 2 - As referências feitas aos serviços referidos no número anterior ou ao IRS, mas relativos aos mesmos serviços, em acordos que se mantenham em vigor, contratos ou outros instrumentos jurídicos, passam a entender-se feitas ao Ministério do Trabalho e da Solidariedade, precedida da necessária apreciação e concordância dos serviços deste Ministério com competência em matéria de gestão de equipamentos de acolhimento de crianças e jovens.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

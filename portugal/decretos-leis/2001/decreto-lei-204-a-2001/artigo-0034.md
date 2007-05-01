@@ -21,3 +21,5 @@ h) Assegurar a articulação dos serviços de reinserção social com os serviç
 i) Exercer os demais poderes que, por delegação ou subdelegação, lhe sejam conferidos.
 
 2 - Nas suas faltas e impedimentos, o director dos serviços de reinserção social é substituído pelo chefe da Divisão de Coordenação e Apoio Técnico ou, quando não existe, por funcionário designado pelo presidente.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

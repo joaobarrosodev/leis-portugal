@@ -25,3 +25,5 @@ j) Cooperar nas operações técnicas do sistema de colocação de menores em ce
 l) Executar as acções que lhe forem cometidas no sistema de ficheiro e circuitos de mobilidade de processos individuais dos destinatários da acção do Instituto.
 
 2 - O DCAT organiza-se, em regra, por projectos ou unidades funcionais e desenvolve a sua actividade em articulação com os competentes serviços centrais, núcleos de extensão e centros educativos.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

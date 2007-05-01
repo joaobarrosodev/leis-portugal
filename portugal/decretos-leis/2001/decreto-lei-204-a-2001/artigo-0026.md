@@ -25,3 +25,5 @@ i) Exercer os poderes que, por delegação do presidente do Instituto ou do cons
 j) Acompanhar a execução dos planos de actividades e dos orçamentos dos vários serviços dependentes da direcção regional.
 
 3 - Nas suas ausências e impedimentos, o director regional é substituído pelo director do Departamento de Coordenação e Apoio Técnico ou, não existindo, por dirigente ou funcionário designado pelo presidente.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

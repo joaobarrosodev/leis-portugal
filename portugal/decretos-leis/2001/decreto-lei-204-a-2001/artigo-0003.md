@@ -43,3 +43,5 @@ d) A integração em projectos de inserção sócio-profissional e aumento da em
 e) A integração em programas de prevenção da reincidência, designadamente baseados na identificação de factores criminógenos e a avaliação de necessidades e riscos;
 
 f) A cobertura de riscos e danos no âmbito dos serviços de acolhimento, da execução de medidas de trabalho e tarefas a favor da comunidade e da integração em projectos e acções referidos nas alíneas anteriores, através da celebração de contratos de seguro.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

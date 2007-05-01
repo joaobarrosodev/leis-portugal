@@ -107,3 +107,5 @@ d) Secção de Reconciliação de Contas, à qual incumbe exercer as competênci
 7 - A DIGAP compreende a Secção de Economato e Inventário, à qual incumbe exercer as competências previstas nas alíneas i) a o) do n.º 4.
 
 8 - O DGFP desenvolve a sua actividade assegurando estreita articulação com os serviços da Secretaria-Geral e do Instituto de Gestão Financeira e Patrimonial do Ministério da Justiça.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

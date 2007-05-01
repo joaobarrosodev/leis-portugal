@@ -23,3 +23,5 @@ i) Promover a aplicação de metodologias de formação a distância;
 j) Preparar a celebração com entidades públicas e particulares, nacionais ou estrangeiras, de acordos de cooperação ou contratos para a realização de programas, projectos e acções de formação.
 
 2 - A DF organiza-se, em regra, por projectos ou unidades funcionais e desenvolve a sua actividade em articulação com os demais serviços centrais, direcções regionais e com os serviços da Secretaria-Geral e outros serviços de formação do Ministério da Justiça.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

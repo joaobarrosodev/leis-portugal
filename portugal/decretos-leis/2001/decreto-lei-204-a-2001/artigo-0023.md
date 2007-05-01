@@ -31,3 +31,5 @@ f) A recolha, análise e difusão pelos serviços do Instituto da informação n
 g) Manter os funcionários informados sobre a vida e actividade do Instituto;
 
 h) As actividades relacionadas com a recepção e encaminhamento de utentes e visitantes de serviços do Instituto.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

@@ -53,3 +53,5 @@ l) Conceber, acompanhar e avaliar a execução de programas em centros educativo
 m) Acompanhar a situação dos centros educativos, em matéria de higiene e segurança no trabalho e propor medidas que assegurem o cumprimento da legislação em vigor sobre a matéria;
 
 n) Assegurar a cooperação com entidades públicas e privadas que contribuam para a execução dos programas em centros educativos, em especial com os serviços competentes dos Ministérios da Educação e da Saúde e com o Centro Protocolar de Formação Profissional para o Sector da Justiça, em estreita articulação com a Divisão de Prevenção, Programas e Equipamentos.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

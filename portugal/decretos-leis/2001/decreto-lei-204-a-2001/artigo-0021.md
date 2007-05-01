@@ -27,3 +27,5 @@ i) Assegurar as acções de auditoria e inspecção, segundo a planificação an
 4 - As auditorias e inspecções são realizadas por equipas de funcionários com formação e experiência adequadas a cada acção de auditoria e inspecção e coordenada por quem for designado pelo presidente.
 
 5 - O plano anual de auditorias e inspecções e a realização das respectivas acções são comunicados à Inspecção Geral dos Serviços de Justiça, sendo-lhe ainda assegurado e ao Gabinete de Auditoria e Modernização o apoio necessário nas acções que desenvolvam nos serviços do Instituto.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

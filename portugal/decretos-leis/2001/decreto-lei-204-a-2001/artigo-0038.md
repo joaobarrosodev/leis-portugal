@@ -13,3 +13,5 @@
 6 - Podem igualmente ser constituídas equipas para a gestão de equipamentos sociais e execução de programas ou projectos, designadamente de prevenção criminal e de inserção sócio-profissional.
 
 7 - A composição, localização, âmbito e entrada em funcionamento de cada equipa são fixados por despacho do presidente do Instituto, ouvido o respectivo director regional ou director de serviços de reinserção social.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

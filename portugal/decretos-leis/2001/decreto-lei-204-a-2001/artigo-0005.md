@@ -33,3 +33,5 @@ l) Exercer os demais poderes que, por lei ou por delegação, lhe sejam conferid
 5 - Considera-se desde já delegada nos directores regionais a competência para aplicação das penas disciplinares até à de inactividade, inclusive.
 
 6 - Os cargos de presidente e de vice-presidente são, para todos os efeitos, equiparados aos de director-geral e subdirector-geral, respectivamente.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

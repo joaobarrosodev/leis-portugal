@@ -17,3 +17,5 @@ d) O balanço previsional.
 4 - Os instrumentos referidos no n.º 1 são elaborados, apreciados e aprovados nos termos do presente diploma, sem prejuízo da demais legislação aplicável.
 
 5 - Tendo em vista a racionalização das opções orçamentais, os orçamentos do Instituto orientar-se-ão, tanto quanto possível, por programas.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

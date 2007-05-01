@@ -25,3 +25,5 @@ c) O parecer do fiscal único.
 3 - Os documentos de prestação de contas são remetidos ao Tribunal de Contas para julgamento e ao Ministério das Finanças, dentro dos prazos legais.
 
 4 - Os documentos de prestação de contas do Instituto integram as contas das direcções regionais, dos núcleos de extensão, das direcções dos serviços de reinserção social nos Açores e na Madeira e dos centros educativos.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

@@ -11,3 +11,5 @@
 5 - Os centros educativos são dirigidos por um director, coadjuvado por um subdirector, equiparado a chefe de divisão, para todos os efeitos legais.
 
 6 - Quando o centro educativo se destina a acolher menores com problemas específicos de saúde, o director é coadjuvado por dois subdirectores, sendo um deles especificamente destinado a dirigir as questões técnicas de saúde.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01

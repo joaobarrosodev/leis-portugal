@@ -43,3 +43,5 @@ g) Criar condições para a elaboração de relatórios por entidades particular
 h) Desenvolver estudos que habilitem o Instituto a contribuir para a elaboração e avaliação de instrumentos de cooperação judiciária internacional, em assuntos de família e menores;
 
 i) Assegurar os procedimentos resultantes de convenções internacionais em que o Instituto seja autoridade central.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 126/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2007-521026), em vigor a partir de 2007-05-01
