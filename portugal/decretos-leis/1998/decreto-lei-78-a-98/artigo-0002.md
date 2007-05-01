@@ -11,3 +11,5 @@
 5 - A prestação dos serviços pelas entidades a que se referem os números anteriores constará de protocolos, em que intervirá, em representação do Estado, o Ministro da Economia.
 
 6 - Os protocolos serão assinados, no prazo de 10 dias após a comunicação da decisão referida no número anterior, publicados na 2.ª série do Diário da República e divulgados nos órgãos de comunicação social com maior expansão nacional e regional.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 116/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), em vigor a partir de 2007-05-01

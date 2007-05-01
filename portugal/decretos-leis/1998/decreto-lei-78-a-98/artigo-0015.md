@@ -11,3 +11,5 @@ b) Acompanhar a instalação e o funcionamento dos CFE e propor medidas que perm
 c) Dar parecer sobre o relatório semestral de actividades dos CFE;
 
 d) Dar parecer sobre as propostas de extinção dos CFE.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 116/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), em vigor a partir de 2007-05-01

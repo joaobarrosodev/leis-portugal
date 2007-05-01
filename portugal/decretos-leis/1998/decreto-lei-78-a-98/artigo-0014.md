@@ -21,3 +21,5 @@ a) A fixação do horário de atendimento do CFE, de acordo com as necessidades 
 b) A aplicação e supervisão dos procedimentos operacionais internos do CFE, conforme definidos pelo gestor da rede nacional dos CFE, de modo a responderem eficaz e rapidamente aos utentes;
 
 c) A elaboração do relatório semestral de avaliação do desempenho do CFE.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 116/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2007-521024), em vigor a partir de 2007-05-01
