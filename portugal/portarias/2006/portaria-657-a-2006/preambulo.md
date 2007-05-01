@@ -9,3 +9,5 @@ Assim:
 Manda o Governo, pelo Ministro da Justiça, tendo em conta, designadamente, o disposto no n.º 2 do artigo 28.º e no n.º 1 do artigo 77.º do Código do Registo Comercial, o seguinte:
 
 > Alterado pelo/a Artigo 25.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 562/2007 - Diário da República n.º 83/2007, Série I de 2007-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/562-2007-521224), em vigor a partir de 2007-05-01

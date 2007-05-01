@@ -8,7 +8,7 @@ b) No de deliberação de amortização, conversão e remissão de acções, a d
 
 c) No de emissão de obrigações, o montante da emissão, o valor nominal das obrigações e a data da deliberação;
 
-d) No de prestação de contas, o ano do exercício;
+d) No de prestação de contas, o ano do exercício e os elementos referidos no n.º 4 do artigo 72.º do Código do Registo Comercial;
 
 e) No de deliberação de redução do capital social, o montante e a data da deliberação;
 
@@ -41,5 +41,7 @@ e) Tratando-se de registo de penhora ou arresto, para além das menções previs
 f) Tratando-se de registo de amortização de quota, extinção de parte social, exoneração ou exclusão de sócio, para além das menções das alíneas a) e b), a data do facto.
 
 3 - O disposto no n.º 2 do artigo anterior é aplicável às menções previstas neste artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 562/2007 - Diário da República n.º 83/2007, Série I de 2007-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/562-2007-521224), em vigor a partir de 2007-05-01
 
 > Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20
