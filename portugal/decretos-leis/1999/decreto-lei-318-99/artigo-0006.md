@@ -21,3 +21,5 @@ e) Assegurar a elaboração dos relatórios de investigação, de acordo com os 
 5 - Compete aos técnicos do GPIAA colaborar nas investigações para que sejam nomeados e executar todas as tarefas técnicas que lhes sejam afectadas, em prossecução dos objectivos e de acordo com as atribuições do GPIAA.
 
 6 - Compete ao secretariado assegurar o apoio ao GPIAA, nomeadamente em matérias de expediente, tradução, arquivo, documentação, pessoal, contabilidade, património e economato.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 149/2007 - Diário da República n.º 82/2007, Série I de 2007-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2007-520874), em vigor a partir de 2007-05-01

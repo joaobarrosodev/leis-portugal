@@ -83,3 +83,5 @@
 [Artigo 35.º — Disposições transitórias](artigo-0035.md)
 
 [Artigo 36.º — Disposições finais](artigo-0036.md)
+
+[Assinatura](assinatura.md)
