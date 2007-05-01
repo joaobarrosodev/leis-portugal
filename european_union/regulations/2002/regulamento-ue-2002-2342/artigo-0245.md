@@ -16,7 +16,7 @@ b) Contratos de valor superior ou igual a 300 000 EUR mas inferior a 5 000 000 d
 
 c) Contratos de valor inferior a 300 000 euros: procedimento por negociação na acepção do n.º 2.
 
-Os contratos de valor inferior ou igual a 5 000 EUR podem ser adjudicados com base numa só proposta.
+Os contratos com um valor inferior ou igual a 10 000 EUR podem ser adjudicados com base numa só proposta.
 
 2. No caso do procedimento referido na alínea c) do n.º 1, a entidade adjudicante elaborará uma lista de, no mínimo, três contratantes da sua escolha. O procedimento implica um convite a concorrer restrito, sem ser objecto de publicação, e é designado procedimento por negociação concorrencial, não sendo abrangido pelo artigo 124.º
 

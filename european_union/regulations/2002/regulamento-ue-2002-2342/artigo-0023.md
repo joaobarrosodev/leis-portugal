@@ -1,5 +1,7 @@
-###### Artigo 23.º — Publicação provisória da síntese do orçamento
+###### Artigo 23.º
 
-(Artigo 29.o do Regulamento Financeiro)
+Publicação provisória do orçamento
 
-Logo que possível, após a adopção definitiva do orçamento e o mais tardar no prazo de quatro semanas, será publicada no sítio Internet das Instituições, por iniciativa da Comissão, uma síntese dos dados contidos no orçamento, na expectativa da publicação oficial no Jornal Oficial das Comunidades Europeias.
+(Artigo 29.º do Regulamento Financeiro)
+
+Logo que possível e, o mais tardar, no prazo de quatro semanas após a adopção definitiva do orçamento, serão publicados por iniciativa da Comissão em todas as línguas no sítio internet das instituições os dados pormenorizados e definitivos do orçamento, enquanto se aguarda a sua publicação oficial no *Jornal Oficial da União Europeia*.

@@ -10,6 +10,8 @@ Critérios de selecção
 
 3. A verificação da capacidade financeira e operacional basear-se-á, nomeadamente, na análise dos documentos comprovativos referidos no artigo 173.º e que foram solicitados pelo gestor orçamental competente no convite à apresentação propostas.
 
-4. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) A verificação da capacidade financeira nos termos do n.º 3 não se aplicará às pessoas singulares beneficiárias de bolsas, aos organismos públicos, nem às organizações internacionais referidas no n.º 2 do artigo 43.º.**◄**
+Se no convite à apresentação propostas não for exigida a apresentação de documentos comprovativos e se o gestor orçamental competente tiver dúvidas sobre a capacidade financeira ou operacional dos requerentes, pode solicitar a apresentação de quaisquer documentos adequados.
+
+4. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) A verificação da capacidade financeira nos termos do n.º 3 não se aplicará às pessoas singulares beneficiárias de bolsas, aos organismos públicos, nem às organizações internacionais referidas no n.º 2 do artigo 43.º **◄**
 
 No caso das parcerias a que se refere o artigo 163.º, esta verificação terá lugar antes da conclusão da convenção-quadro.

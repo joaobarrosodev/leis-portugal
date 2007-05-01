@@ -1,15 +1,11 @@
-###### Artigo 3.º — Âmbito dos pré-financiamentos propriedade das Comunidades
+###### Artigo 3.º
 
-(N.o 4 do artigo 5.o do Regulamento Financeiro)
+Âmbito dos pré-financiamentos
 
-1. Os pré-financiamentos, na acepção do artigo 105.o, continuam propriedade das Comunidades, a menos que previsto em contrário no acto de base nos termos do n.o 1 do artigo 49.o do Regulamento Financeiro. Os pré-financiamentos pagos em execução de um contrato, na acepção do artigo 88.o do Regulamento Financeiro, aos Estados-Membros ou a título de ajudas de pré-adesão e os adiantamentos referidos no artigo 265.o não são abrangidos pela presente disposição. A presente disposição não é aplicável à gestão conjunta na acepção do artigo 53.o do Regulamento Financeiro.
+(Artigo 5.º-A do Regulamento Financeiro)
 
-2. Nos casos de gestão centralizada directa na acepção do artigo 53.o do Regulamento Financeiro, na qual participem vários parceiros, a regra referida no n.o 1 do presente artigo aplica-se apenas ao contratante principal.
+1. Nos casos de gestão centralizada directa na qual participem vários parceiros, de gestão centralizada indirecta e de gestão descentralizada na acepção do artigo 53.º do Regulamento Financeiro, as regras previstas no artigo 5.º-A do Regulamento Financeiro aplicar-se-ão unicamente à entidade que recebe o pré-financiamento directamente da Comissão.
 
-3. Nos casos de gestão descentralizada e no caso de gestão centralizada indirecta na acepção do artigo 53.o do Regulamento Financeiro, a regra referida no n.o 1 do presente artigo aplica-se apenas à entidade que recebe directamente os pré-financiamentos pagos pela Comissão.
+2. Considera-se que o pré-financiamento representa um montante significativo, na acepção do n.º 2, alínea a), do artigo 5.º-A do Regulamento Financeiro, se tiver um valor superior a 50 000 EUR.
 
-4. A regra referida no n.o 1 aplica-se aos pré-financiamentos pagos a título dos contratos ou convenções celebrados depois da entrada em vigor do presente regulamento.
-
-5. As disposições dos números 1 a 4 não prejudicam o registo dos pré-financiamentos no activo das demonstrações financeiras, que será regulado pelas regras contabilísticas referidas no artigo 133.o do Regulamento Financeiro.
-
-Os gestores orçamentais fornecerão ao contabilista as informações que lhe permitam identificar os pré-financiamentos que continuam a ser da propriedade das Comunidades.
+Contudo, no domínio das acções externas considera-se que o pré-financiamento representa um montante significativo se tiver um valor superior a 250 000 EUR. Considera-se que o pré-financiamento de auxílios que visam dar resposta a situações de crise e destinados a operações de ajuda humanitária representa um montante significativo se tiver, por cada convenção, um valor superior a 750 000 EUR no final de cada exercício e se destinar a projectos com uma duração superior a 12 meses.

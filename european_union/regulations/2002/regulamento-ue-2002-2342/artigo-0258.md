@@ -1,5 +1,7 @@
-###### Artigo 258.º — Disposições específicas para o SPOCE
+###### Artigo 258.º
 
-(Artigo 171.o do Regulamento Financeiro)
+Delegações de poderes das instituições nos serviços interinstitucionais
 
-No que diz respeito ao SPOCE, cada Instituição assume as funções de gestor orçamental das despesas imputadas às dotações para publicação de todos os trabalhos que, através do Serviço, sejam confiados ao exterior. Em conformidade com o artigo 18.o do Regulamento Financeiro, a receita líquida da venda das publicações será utilizada como receita afectada pela Instituição autora destas publicações.
+(Artigos 171.º e 174.º-A do Regulamento Financeiro)
+
+Cada instituição é responsável pelas suas autorizações orçamentais. As instituições podem delegar no director do serviço interinstitucional europeu em questão todos os actos subsequentes, nomeadamente a assunção de compromissos jurídicos, o apuramento das despesas, a autorização de pagamentos e a cobrança de receitas, e fixarão os limites e condições de tal delegação de poderes.

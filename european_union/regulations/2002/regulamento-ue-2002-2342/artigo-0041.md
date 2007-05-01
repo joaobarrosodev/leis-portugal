@@ -1,10 +1,12 @@
-###### Artigo 41.º — Modalidades de implementação da gestão centralizada indirecta
+###### Artigo 41.º
 
-[N.o 2, alíneas b) e c), do artigo 54.o do Regulamento Financeiro]
+Modalidades de execução da gestão centralizada indirecta
 
-1. Nos casos em que a Comissão confiar tarefas de execução a agências, organismos, ou entidades em aplicação do disposto no n.o 2, alíneas b) e c), do artigo 54.o do Regulamento Financeiro, deve celebrar uma convenção com essas agências, organismos, ou entidades.
+[N.º 2, alíneas b), c) e d), do artigo 54.º do Regulamento Financeiro]
 
-2. A convenção referida no n.o 1 incluirá, designadamente, as seguintes disposições:
+1. Nos casos em que a Comissão confiar tarefas de execução a organismos, entidades ou pessoas nos termos do disposto no n.º 2, alíneas b), c) e d) do artigo 54.º do Regulamento Financeiro, celebrará com estes uma convenção que fixará pormenorizadamente as modalidades de gestão e controlo de fundos e de protecção dos interesses financeiros das comunidades.
+
+2. A convenção referida no n.º 1 incluirá, designadamente, as seguintes disposições:
 
 a) A definição das tarefas confiadas;
 
@@ -20,6 +22,6 @@ f) As condições de utilização de contas bancárias distintas e o destino e u
 
 g) As disposições que garantam a visibilidade da acção comunitária, em particular face às demais actividades do organismo;
 
-h) O compromisso de se abster de qualquer acto susceptível de originar um conflito de interesses, tal como definido no n.o 2 do artigo 52.o do Regulamento Financeiro.
+h) O compromisso de se abster de qualquer acto susceptível de originar um conflito de interesses, tal como definido no n.º 2 do artigo 52.º do Regulamento Financeiro.
 
-3. As agências, organismos ou entidades referidos no n.o 1 não terão o estatuto de gestor orçamental delegado.
+3. Os organismos, entidades ou pessoas referidos no n.º 1 não terão o estatuto de gestor orçamental delegado.

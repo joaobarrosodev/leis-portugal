@@ -1,8 +1,10 @@
-###### Artigo 22.º — Ficha financeira
+###### Artigo 22.º
 
-(Artigo 28.o do Regulamento Financeiro)
+Ficha financeira
 
-1. Qualquer proposta de acto apresentada ao legislador e susceptível de ter incidência orçamental, nomeadamente sobre o número de postos de trabalho, deve incluir uma ficha financeira.
+(Artigo 28.º do Regulamento Financeiro)
+
+1. [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) —————**◄**
 
 A ficha financeira incluirá os elementos financeiros e económicos, com o propósito de permitir ao legislador apreciar a necessidade de uma intervenção da Comunidade. A ficha financeira deve incluir informações úteis relativas à coerência e à eventual sinergia com outros instrumentos financeiros.
 

@@ -17,3 +17,5 @@ Serão excluídas do cálculo do montante de co-financiamento as contribuições
 3. Relativamente a subvenções com um valor total inferior ou igual a 25 000 EUR, o gestor orçamental competente pode, em função da sua análise dos riscos, conceder uma dispensa da obrigação de apresentação das provas do co-financiamento referidas no n.º 1.
 
 Se forem atribuídas várias subvenções a um único beneficiário durante o mesmo exercício orçamental, o limiar de 25 000 EUR aplica-se ao total desses subsídios.
+
+4. Considera-se que o princípio do co-financiamento é respeitado sempre que a contribuição comunitária se destine a cobrir certos custos administrativos de uma instituição financeira, incluindo, se for caso disso, uma comissão variável em função dos resultados, ligada à gestão de um projecto ou programa que formem um todo indissociável.

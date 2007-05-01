@@ -1,6 +1,8 @@
-###### Artigo 48.º — Procedimentos de gestão e de controlo interno
+###### Artigo 48.º
 
-(N.o 4 do artigo 60.o do Regulamento Financeiro)
+Procedimentos de gestão e de controlo interno
+
+(N.º 4 do artigo 60.º do Regulamento Financeiro)
 
 Os sistemas e procedimentos de gestão e de controlo interno visam permitir:
 
@@ -12,7 +14,7 @@ c) A preservação dos activos da Instituição e da informação;
 
 d) A prevenção e detecção de irregularidades, erros e fraudes;
 
-e) A identificação e prevenção dos riscos de gestão;
+e) A identificação e prevenção dos riscos de gestão e a sua gestão eficaz;
 
 f) A elaboração de informações financeiras e de gestão fiáveis;
 

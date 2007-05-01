@@ -4,15 +4,13 @@ Contratos-quadro e contratos específicos
 
 (Artigo 88.º do Regulamento Financeiro)
 
-1. Um contrato-quadro é um acordo celebrado entre uma ou várias entidades adjudicantes e um ou vários agentes económicos para estabelecer as condições essenciais que regem uma série de contratos que podem ser adjudicados durante um determinado período, nomeadamente no que diz respeito aos preços e, eventualmente, às quantidades previstas. Quando um contrato-quadro for celebrado com vários agentes económicos, o número dos agentes económicos deve ser pelo menos de três, na medida em que haja um número suficiente de agentes económicos que preencham os critérios de selecção e/ou de propostas admissíveis que preencham os critérios de adjudicação.
+1. Sempre que um contrato-quadro for celebrado com vários agentes económicos, o número destes últimos deve ser pelo menos de três, na medida em que exista um número suficiente de agentes económicos que preencham os critérios de selecção e/ou de propostas admissíveis que satisfaçam os critérios de adjudicação.
 
-Um contrato-quadro celebrado com vários agentes económicos pode assumir a forma de contratos separados mas celebrados em condições idênticas.
+Um contrato-quadro celebrado com vários agentes económicos pode assumir a forma de contratos distintos mas celebrados em condições idênticas.
 
 A duração dos contratos-quadro não pode ser superior a quatro anos, salvo em casos excepcionais devidamente justificados, designadamente, pelo objecto do contrato-quadro.
 
-As entidades adjudicantes não poderão recorrer a contratos-quadro de forma abusiva nem de uma forma que tenha por objecto ou efeito impedir, restringir ou falsear a concorrência.
-
-Os contratos-quadro serão equiparados a contratos em matéria de procedimento de adjudicação, incluindo a publicidade.
+Nos sectores sujeitos a uma rápida evolução dos preços e das tecnologias, os contratos-quadro devem prever uma avaliação intercalar ou um sistema de avaliação com base em padrões de referência, sem ter de se reiniciar os procedimentos. Se a avaliação intercalar concluir que as condições inicialmente estabelecidas deixaram de estar alinhadas com a evolução dos preços ou da tecnologia, a entidade adjudicante deve renunciar à utilização do contrato-quadro em questão e tomará as medidas adequadas para o rescindir.
 
 2. Os contratos específicos baseados nos contratos-quadro serão adjudicados segundo as modalidades fixadas nestes últimos, unicamente entre as entidades adjudicantes e os agentes económicos originariamente partes no contrato-quadro.
 

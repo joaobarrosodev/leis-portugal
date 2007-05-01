@@ -4,7 +4,11 @@ Resultado da avaliação
 
 (Artigo 99.º do Regulamento Financeiro)
 
-1. A comissão de avaliação elaborará uma acta da avaliação e da classificação das propostas e pedidos de participação declarados conformes. Esta carta será datada e assinada por todos os membros da comissão de avaliação. Esta acta será conservada para efeitos de referência posterior.
+1. Será elaborada uma acta devidamente datada da avaliação e classificação das propostas e pedidos de participação declarados conformes.
+
+Esta acta será datada e assinada por todos os membros da comissão de avaliação.
+
+Caso a comissão de avaliação não seja responsável pela avaliação e classificação dos candidatos com base nos critérios de exclusão e selecção, a acta deve ser igualmente assinada pelas pessoas a quem essa responsabilidade foi atribuída pelo gestor orçamental competente. Esta acta será conservada para efeitos de referência posterior.
 
 A acta referida no n.º 1 deve incluir pelo menos:
 
@@ -33,3 +37,5 @@ e) O nome dos candidatos ou contratante seleccionados e a justificação desta e
 f) No que se refere aos procedimentos por negociação e ao diálogo concorrencial, as circunstâncias referidas nos artigos 125.º-B, 126.º, 127.º, 242.º, 244.º, 246.º e 247.º que justifiquem o recurso aos mesmos;
 
 g) Se for caso disso, as razões pelas quais a entidade adjudicante renunciou à celebração de um contrato.
+
+No caso de um procedimento de adjudicação de contrato interinstitucional, a decisão referida no primeiro parágrafo será tomada pela entidade adjudicante responsável pelo procedimento de adjudicação do contrato.

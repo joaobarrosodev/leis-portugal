@@ -10,7 +10,7 @@ a) Contratos de valor igual ou superior a 200 000 EUR: concurso limitado interna
 
 b) Contratos de valor inferior a 200 000 euros: procedimento por negociação na acepção do n.º 3, desde que o recurso a um contrato-quadro existente seja impossível ou infrutífero.
 
-Os contratos de valor inferior ou igual a 5 000 EUR podem ser adjudicados com base numa só proposta.
+Os contratos com um valor inferior ou igual a 10 000 EUR podem ser adjudicados com base numa só proposta.
 
 2. No caso de um concurso limitado internacional referido na alínea a) do n.º 1, o anúncio de contrato indicará o número de candidatos convidados a apresentar uma proposta. Para os contratos de serviços, o número de candidatos situar-se-á entre 4 e 8. O número de candidatos admitidos a apresentar uma proposta deve ser suficiente para assegurar uma concorrência real.
 

@@ -1,6 +1,8 @@
-###### Artigo 219.º — Conteúdo e movimentação da contabilidade orçamental
+###### Artigo 219.º
 
-(Artigo 137.o do Regulamento Financeiro)
+Conteúdo e movimentação da contabilidade orçamental
+
+(Artigo 137.º do Regulamento Financeiro)
 
 1. A contabilidade orçamental registará, para cada subdivisão do orçamento:
 
@@ -20,9 +22,9 @@ c) As autorizações por liquidar e as receitas por cobrar de exercícios anteri
 
 As dotações de autorização e as dotações de pagamento referidas no primeiro parágrafo da alínea a) serão objecto de um registo e acompanhamento distintos;
 
-Serão igualmente registadas na contabilidade orçamental as autorizações provisionais globais relativas ao Fundo Europeu de Orientação e Garantia Agrícola (FEOGA), Secção "Garantia", e os pagamentos correspondentes.
+Serão igualmente registadas na contabilidade orçamental as autorizações provisionais globais relativas ao Fundo Europeu de Orientação e Garantia Agrícola [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) FEAGA,**◄** e os pagamentos correspondentes.
 
-Estas autorizações serão apresentadas relativamente ao conjunto das dotações do FEOGA, Secção "Garantia".
+Estas autorizações serão apresentadas relativamente ao conjunto das dotações do [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) FEAGA.**◄**
 
 2. A contabilidade orçamental deve permitir um acompanhamento distinto:
 

@@ -4,7 +4,7 @@ Pedido de financiamento
 
 (Artigo 114.º do Regulamento Financeiro)
 
-1. Os pedidos serão apresentados com recurso ao formulário divulgado para o efeito pelos gestores orçamentais e segundo os critérios definidos no acto de base e no convite à apresentação de propostas.
+1. Os pedidos são efectuados com recurso ao formulário elaborado de acordo com as regras comuns referidas na alínea a) do artigo 169.º-A e disponibilizado para o efeito pelos gestores orçamentais competentes, e de acordo com os critérios definidos no acto de base e no convite à apresentação de propostas.
 
 2. Os pedidos permitirão comprovar o estatuto jurídico, assim como a capacidade financeira e operacional do requerente para realizar a acção ou programa de trabalhos proposto, sob reserva do disposto no n.º 4 do artigo 176.º
 
@@ -12,7 +12,7 @@ Com essa finalidade, o candidato apresentará uma declaração solene e, no caso
 
 Os documentos comprovativos podem incluir, nomeadamente, a demonstração de resultados e o balanço do último exercício encerrado.
 
-3. O orçamento da acção ou de funcionamento em anexo ao pedido deverá ser equilibrado no que respeita a receitas e despesas e deve indicar claramente os custos elegíveis para financiamento pelo orçamento comunitário, salvo no caso dos montantes fixos a que se refere o n.º 1 do artigo 181.º
+3. O orçamento da acção ou o orçamento operacional apresentado em anexo ao pedido deve estar em equilíbrio no que respeita a receitas e despesas, sem prejuízo das provisões para possíveis variações das taxas de câmbio, e deve indicar claramente os custos elegíveis para financiamento pelo orçamento comunitário.
 
 4. [**►M2**](http://publications.europa.eu/resource/celex/32006R1248) Caso o pedido diga respeito a subvenções para uma acção cujo montante ultrapasse 500 000 EUR ou a subvenções de funcionamento superiores a 100 000 EUR, deve ser apresentado um relatório de auditoria externa elaborado por um revisor oficial de contas. Esse relatório certificará as contas do último exercício disponível.**◄**
 
@@ -24,6 +24,6 @@ No caso das parcerias a que se refere o artigo 163.º, deve ser apresentado o re
 
 O gestor orçamental competente pode, em função da sua análise dos riscos, isentar da obrigação de auditoria externa referida no primeiro parágrafo os estabelecimentos de ensino secundário e superior e, no caso de convenções com mais de um beneficiário, os beneficiários ligados entre si por uma responsabilidade solidária e conjunta.
 
-O primeiro parágrafo não se aplicará a organismos públicos e às organizações internacionais referidas no n.º 2 do artigo 43.º.
+O primeiro parágrafo não se aplicará a organismos públicos e às organizações internacionais referidas no n.º 2 do artigo 43.º
 
 5. O requerente deve indicar outras fontes de financiamento e respectivos montantes de que beneficie ou tenha solicitado durante o mesmo exercício para a mesma acção ou outras acções ou a título das suas actividades correntes.

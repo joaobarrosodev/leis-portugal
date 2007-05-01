@@ -10,7 +10,7 @@ A entidade adjudicante pode, além disso, prever um número máximo de 20 candid
 
 De qualquer modo, o número de candidatos admitidos a apresentar uma proposta deve ser suficiente para assegurar uma concorrência real.
 
-2. No procedimento por negociação e no concurso limitado após diálogo concorrencial, o número de candidatos convidados a negociar ou a apresentar uma proposta não pode ser inferior a três, desde que exista um número suficiente de candidatos que satisfaçam os critérios de selecção.
+2. [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) Nos procedimentos por negociação e após um diálogo concorrencial, o número de candidatos convidados a negociar ou a apresentar uma proposta não pode ser inferior a três, desde que exista um número suficiente de candidatos que satisfaça os critérios de selecção.**◄**
 
 O número de candidatos admitidos a apresentar uma proposta deve ser suficiente para assegurar uma concorrência real.
 

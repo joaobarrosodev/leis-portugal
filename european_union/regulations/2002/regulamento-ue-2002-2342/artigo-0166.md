@@ -4,7 +4,7 @@ Programação anual
 
 (N.º 1 do artigo 110.º do Regulamento Financeiro)
 
-1. Os gestores orçamentais competentes elaborarão um programa de trabalho anual em matéria de subvenções, que será adoptado pela Comissão. Este programa será publicado no sítio Internet desta Instituição consagrado às subvenções, o mais cedo possível no início do exercício e o mais tardar até 31 de Março de cada exercício.
+1. [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) Cada gestor orçamental competente elaborará um programa de trabalho anual para as subvenções. Este programa de trabalho será adoptado pela instituição e publicado no sítio internet da instituição consagrado às subvenções logo que possível, se necessário no ano precedente, e, de qualquer forma, até 31 de Março de cada exercício.**◄**
 
 O programa de trabalhos especificará o acto de base, os objectivos, o calendário dos convites à apresentação de propostas, com o respectivo montante indicativo, e os resultados esperados.
 

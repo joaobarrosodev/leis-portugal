@@ -12,6 +12,8 @@ A comissão de abertura será composta, no mínimo, por três pessoas que repres
 
 Nas representações e unidades locais a que se refere o artigo 254.º ou isoladas num Estado-Membro e na ausência de entidades distintas, não se aplicará a obrigação relativa às entidades orgânicas sem relação hierárquica entre si.
 
+No caso de um procedimento de adjudicação lançado numa base interinstitucional, a comissão de abertura é nomeada pelo gestor orçamental competente da instituição responsável pelo procedimento. A composição da comissão de abertura deve, na medida do possível, reflectir o carácter interinstitucional do procedimento de adjudicação.
+
 3. [**►M1**](http://publications.europa.eu/resource/celex/32005R1261) Em caso de envio das propostas por carta, um ou mais membros da comissão de abertura devem rubricar os documentos comprovativos da data e hora de envio de cada proposta.**◄**
 
 Devem, além disso, rubricar:

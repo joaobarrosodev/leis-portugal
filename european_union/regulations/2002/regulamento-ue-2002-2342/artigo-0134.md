@@ -8,6 +8,8 @@ Meios de prova
 
 Contudo, em caso de procedimento de concurso limitado, de diálogo concorrencial ou de procedimento por negociação com publicação prévia de um anúncio, em que a entidade adjudicante limita o número de candidatos convidados a negociar ou a apresentar uma proposta, todos os candidatos devem fornecer os certificados referidos no n.º 3.
 
+A entidade adjudicante pode, em função da sua análise dos riscos, abster-se de exigir a declaração referida no primeiro parágrafo relativamente a contratos com um valor inferior ou igual a 5 000 EUR. Todavia, relativamente aos contratos referidos no n.º 1 do artigo 241.º, no n.º 1 do artigo 243.º e no n.º 1 do artigo 245.º, a entidade adjudicante pode abster-se de exigir a referida declaração relativamente a contratos com um valor inferior ou igual a 10 000 EUR.
+
 2. O proponente a quem o contrato deva ser adjudicado deve fornecer, dentro do prazo definido pela entidade adjudicante e antes da assinatura do contrato, a prova referida no n.º 3, que confirme a declaração referida no n.º 1, nos seguintes casos:
 
 a) Relativamente a contratos adjudicados pelas instituições por sua própria conta, com um valor igual ou superior aos limiares referidos no artigo 158.º;
@@ -27,3 +29,7 @@ Quando o documento ou o certificado referido no primeiro parágrafo não é emit
 6. A entidade adjudicante pode dispensar um candidato ou proponente da obrigação de apresentar as provas documentais referidas no n.º 3 se as referidas provas já lhe tiverem sido apresentadas noutro procedimento de adjudicação de contrato e desde que a data de emissão dos documentos não exceda um ano e estes se mantenham válidos.
 
 Em tal caso, o candidato ou proponente declarará por sua honra que as provas documentais já foram apresentadas num procedimento anterior de adjudicação de contrato e confirmará que não ocorreram alterações na sua situação.
+
+7. Sempre que tal seja solicitado pela entidade adjudicante, o candidato ou proponente apresentará uma declaração solene do subcontratante previsto em que este certifica que não se encontra numa das situações referidas nos artigos 93.º e 94.º do Regulamento Financeiro.
+
+Em caso de dúvida sobre esta declaração solene, a entidade adjudicante pode solicitar as provas referidas nos n.^os^ 3 e 4. Quando necessário, aplica-se o n.º 5.

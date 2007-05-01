@@ -10,6 +10,6 @@ Se, após consulta dos candidatos, a entidade adjudicante receber apenas uma pro
 
 2. Os contratos de valor inferior ou igual a 25 000 EUR podem ser objecto do procedimento referido no n.º 1 com consulta de, pelo menos, três candidatos.
 
-3. Os contratos de valor inferior ou igual a 3 500 EUR podem ser adjudicados com base numa só proposta.
+3. Os contratos de valor inferior ou igual a 5 000 EUR podem ser adjudicados com base numa só proposta.
 
-4. Os pagamentos relativos a despesas de valor inferior ou igual a 200 EUR podem consistir simplesmente em pagamentos contra factura, sem aceitação prévia de uma proposta.
+4. Os pagamentos relativos a despesas de valor inferior ou igual a 500 EUR podem consistir simplesmente em pagamentos contra factura, sem aceitação prévia de uma proposta.

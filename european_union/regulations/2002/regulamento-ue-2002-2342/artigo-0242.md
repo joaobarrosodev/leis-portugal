@@ -18,7 +18,9 @@ e) Quando o contrato em causa surge na sequência de um concurso para obras de c
 
 f) No caso dos serviços cuja execução, por razões técnicas ou atinentes à protecção de direitos de exclusividade, só pode ser confiada a um determinado prestador;
 
-g) No caso de ter falhado uma tentativa de recurso ao procedimento por negociação concorrencial após o recurso infrutífero a um contrato-quadro. Neste caso, após anulação do procedimento por negociação concorrencial, a entidade adjudicante pode iniciar negociações com um ou mais candidatos de sua escolha, que tenham participado no concurso, desde que as condições iniciais do contrato não sejam substancialmente alteradas.
+g) No caso de ter falhado uma tentativa de recurso ao procedimento por negociação concorrencial após o recurso infrutífero a um contrato-quadro. Neste caso, após anulação do procedimento por negociação concorrencial, a entidade adjudicante pode iniciar negociações com um ou mais candidatos de sua escolha, que tenham participado no concurso, desde que as condições iniciais do contrato não sejam substancialmente alteradas;
+
+h) Quando os contratos forem declarados secretos, nos casos em que a sua execução deva ser acompanhada de medidas especiais de segurança ou quando a protecção dos interesses essenciais da União Europeia ou do beneficiário assim o exigir.
 
 Para efeitos da alínea a) do primeiro parágrafo, as intervenções no âmbito das situações de crise referidas no n.º 2 do artigo 168.º são equiparadas a situações de urgência imperiosa. O gestor orçamental delegado, se for caso disso em concertação com os restantes gestores orçamentais delegados implicados, constatará a situação de urgência imperiosa e reexaminará regularmente a sua decisão, à luz do princípio da boa gestão financeira;
 

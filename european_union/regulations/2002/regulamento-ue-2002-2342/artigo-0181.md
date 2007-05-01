@@ -1,15 +1,21 @@
 ###### Artigo 181.º
 
-Financiamentos fixos
+Montantes fixos e financiamento a taxa fixa
 
-(Artigo 117.º do Regulamento Financeiro)
+(Artigo 108.º-A do Regulamento Financeiro)
 
-1. Para além do caso das bolsas e prémios, a Comissão pode autorizar o recurso a contribuições de montante fixo inferior ou igual a 10 000 euros e a tabelas de custos unitários, bem como, com base na tabela anexa ao Estatuto ou tal como aprovado anualmente pela Comissão, as ajudas de custo diárias para as despesas com deslocações em serviço.
+1. Mediante decisão, a Comissão pode autorizar o recurso a:
 
-2. Podem ser cumuladas, a favor de um mesmo beneficiário para cobrir diferentes categorias de custos elegíveis, várias formas de financiamento referidas no n.º 1.
+a) Um ou mais montantes fixos com um valor unitário inferior ou igual a 25 000 EUR, para cobrir uma ou mais categorias diferentes de custos elegíveis;
 
-A decisão da Comissão referida no n.º 1 determina o montante máximo referente ao total destes financiamentos autorizado por subvenção ou tipo de subvenção.
+b) Financiamentos a taxa fixa, nomeadamente com base na tabela anexa ao Estatuto ou tal como aprovado anualmente pela Comissão para as despesas de alojamento e as ajudas de custo diárias das deslocações em serviço.
 
-3. A convenção de subvenção pode autorizar o financiamento a taxa fixa dos custos indirectos do beneficiário, até um máximo do 7 % dos custos directos elegíveis da acção, excepto se o beneficiário receber já uma subvenção ao funcionamento financiada pelo orçamento comunitário. O limite máximo de 7 % pode ser ultrapassado por decisão fundamentada da Comissão.
+Essa decisão determinará o montante máximo autorizado para o total desses financiamentos, por subvenção ou por tipo de subvenção.
 
-4. No intuito de assegurar o respeito pelos princípios do co-financiamento, do não-lucro e da boa gestão financeira, as formas de financiamento referidas no n.º 1, bem como as condições de sua eventual combinação, serão avaliadas e determinadas pela Comissão. Serão reexaminadas pelo gestor orçamental competente, pelo menos de dois em dois anos. A Comissão confirmará ou alterará consequentemente a sua decisão inicial referida no n.º 1.
+2. Sempre que pertinente, os montantes fixos de valor unitário superior a 25 000 EUR serão previstos no acto de base, que determinará as condições da sua concessão e os montantes máximos.
+
+Esses montantes serão ajustados de dois em dois anos pela Comissão com base em dados estatísticos ou outros meios objectivos semelhantes, conforme o previsto no n.º 2 do artigo 165.º
+
+3. A decisão ou convenção de subvenção pode autorizar, sob a forma de taxas fixas, o financiamento dos custos indirectos do beneficiário até um máximo de 7 % dos custos directos elegíveis totais da acção, excepto quando o beneficiário receba uma subvenção ao funcionamento financiada pelo orçamento comunitário. O limite de 7 % pode ser ultrapassado mediante decisão fundamentada da Comissão.
+
+4. A convenção ou decisão de subvenção incluirá todas as disposições necessárias para a verificação de que as condições de concessão dos montantes fixos ou dos financiamentos a taxa fixa foram respeitadas.

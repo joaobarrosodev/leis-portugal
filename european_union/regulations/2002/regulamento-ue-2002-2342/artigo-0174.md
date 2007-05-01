@@ -1,5 +1,7 @@
-###### Artigo 174.º — Provas de elegibilidade dos requerentes
+###### Artigo 174.º
 
-(Artigo 114.o do Regulamento Financeiro)
+Prova de inexistência de motivos de exclusão dos requerentes
 
-Os requerentes atestarão solenemente que não se encontram numa das situações previstas no artigo 93.o do Regulamento Financeiro. O gestor orçamental competente pode, em função da sua análise dos riscos de gestão, solicitar também os elementos de prova referidos no artigo 134.o Os requerentes devem apresentar estas provas, salvo impossibilidade material reconhecida pelo gestor orçamental competente.
+(Artigo 114.º do Regulamento Financeiro)
+
+Os requerentes atestarão solenemente que não se encontram numa das situações previstas no n.º 1 do artigo 93.º e no artigo 94.º do Regulamento Financeiro. O gestor orçamental competente pode, em função da sua análise do risco, requerer as provas previstas no artigo 134.º. Os requerentes devem apresentar essas provas, salvo em caso de impossibilidade material reconhecida pelo gestor orçamental competente.

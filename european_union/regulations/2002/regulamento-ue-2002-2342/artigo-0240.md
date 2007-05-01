@@ -14,4 +14,4 @@ b) Pelo menos no Jornal Oficial do Estado beneficiário ou em qualquer meio de c
 
 No caso de o anúncio de contrato ser também objecto de publicação local, deve ser idêntico ao publicado no *Jornal Oficial das Comunidades Europeias* e na Internet e deve ser publicado simultaneamente. A Comissão assegurará a publicação no *Jornal Oficial das Comunidades Europeias* e na Internet. A eventual publicação local será assegurada pelo beneficiário.
 
-3. O anúncio de adjudicação será enviado após a assinatura do contrato.
+3. O anúncio de adjudicação será enviado após a assinatura do contrato, quando tal continuar a ser necessário, excepto em relação aos contratos declarados secretos, ou quando a sua execução deva ser acompanhada de medidas especiais de segurança, quando a protecção dos interesses essenciais da União Europeia ou do beneficiário assim o exigirem, ou quando a publicação desse anúncio seja considerada inadequada.

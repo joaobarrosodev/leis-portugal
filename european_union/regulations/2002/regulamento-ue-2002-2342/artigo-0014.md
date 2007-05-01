@@ -1,11 +1,13 @@
-###### Artigo 14.º — Emissão de ordens de pagamento pelo valor líquido
+###### Artigo 14.º
 
-(N.o 1 do artigo 20.o do Regulamento Financeiro)
+Emissão de ordens de pagamento pelo valor líquido
 
-Em aplicação do n.o 1 do artigo 20.o do Regulamento Financeiro, podem ser deduzidas do montante dos pedidos de pagamento, facturas ou notas de despesa, que, neste caso, serão objecto de uma ordem de pagamento pelo seu valor líquido:
+(N.º 1 do artigo 20.º do Regulamento Financeiro)
 
-a) As sanções aplicadas aos titulares de contratos;
+Para efeitos do n.º 1 do artigo 20.º do Regulamento Financeiro, podem ser deduzidas do montante dos pedidos de pagamento facturas ou notas de despesa, que serão, neste caso, objecto de uma ordem de pagamento pelo seu valor líquido:
 
-b) As regularizações de montantes indevidamente pagos, que podem ser efectuadas por compensação por ocasião de uma nova liquidação da mesma natureza a favor do mesmo beneficiário, efectuada a título do capítulo, do artigo e do exercício que tenham suportado o montante pago em excesso, e que dão lugar pagamentos intermédios ou de saldos.
+a) As sanções aplicadas às partes em contratos públicos ou aos beneficiários de uma subvenção;
 
-Não devem ser contabilizados como receitas das Comunidades os bónus, descontos e abatimentos obtidos sobre o valor das facturas e pedidos de pagamento.
+b) Descontos, reembolsos e reduções sobre o valor das facturas ou pedidos de pagamento;
+
+c) Juros gerados pelo pagamento de pré-financiamentos, conforme previsto no n.º 1, primeiro parágrafo, do artigo 5.º-A do Regulamento Financeiro.

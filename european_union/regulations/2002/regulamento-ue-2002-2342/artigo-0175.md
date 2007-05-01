@@ -1,9 +1,9 @@
-###### Artigo 175.º — Sanções financeiras e administrativas
+###### Artigo 175.º
 
-(Artigo 114.o do Regulamento Financeiro)
+Sanções financeiras e administrativas
 
-1. Os requerentes que sejam culpados de falsas declarações podem ser objecto de sanções financeiras nas condições previstas no artigo 133.o, determinadas em proporção do montante das subvenções em causa.
+(Artigo 114.º do Regulamento Financeiro)
 
-Os beneficiários declarados culpados de falta grave de execução das suas obrigações contratuais podem ser objecto de sanções financeiras nas mesmas condições.
+Os requerentes que sejam culpados de falsas declarações, erros substanciais ou que tenham cometido irregularidades ou fraude podem ser objecto de sanções financeiras e/ou administrativas, nos termos do artigo 134.º-B e proporcionalmente ao montante das subvenções em causa.
 
-2. Os requerentes e os beneficiários que estejam numa das situações referidas nos artigos 93.o a 96.o do Regulamento Financeiro podem também ser excluídos das subvenções e contratos comunitários, nas condições previstas no artigo 133.o
+Tais sanções financeiras ou administrativas podem igualmente ser impostas aos beneficiários que tenham incorrido num incumprimento grave das suas obrigações contratuais.

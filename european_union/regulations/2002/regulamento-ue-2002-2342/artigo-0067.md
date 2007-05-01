@@ -36,6 +36,6 @@ a) Das dotações orçamentais e compromissos jurídicos prévios, assinados pel
 
 b) Do saldo positivo residual do fundo existente em caixa ou em depósitos bancários.
 
-4. Os pagamentos de fundos para adiamentos podem ser efectuados por transferência, cheque ou outros meios de pagamento.
+4. Os pagamentos de fundos para adiantamentos podem ser efectuados por transferência bancária, incluindo o sistema de débito directo referido no segundo parágrafo do artigo 80.º do Regulamento Financeiro, por cheque ou por outros meios de pagamento, nos termos das instruções emitidas pelo contabilista.
 
 5. Os pagamentos devem ser seguidos de decisões formais de liquidação final e/ou de ordens de pagamento de regularização assinadas pelo gestor orçamental competente.

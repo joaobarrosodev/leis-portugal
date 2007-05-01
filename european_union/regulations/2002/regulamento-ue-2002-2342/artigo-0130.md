@@ -28,7 +28,7 @@ e) No caso do diálogo concorrencial, a data fixada e o endereço para o início
 
 3. O caderno de encargos precisará, pelo menos:
 
-a) Os critérios de selecção e exclusão aplicáveis ao contrato, salvo se se tratar de um concurso limitado, inclusivamente após o diálogo concorrencial, ou de um procedimento por negociação com publicação prévia de um anúncio, tal como referido no artigo 127.º; nestes casos, os critérios são indicados exclusivamente no anúncio de contrato ou no convite à manifestação de interesse;
+a) Especificar os critérios de selecção e exclusão aplicáveis ao contrato excepto se se tratar de um diálogo concorrencial, de um concurso limitado ou de um procedimento por negociação com publicação prévia de um anúncio, tal como referido no artigo 127.º; nestes casos, os critérios são indicados exclusivamente no anúncio de contrato ou no convite à manifestação de interesse;
 
 b) Os critérios de adjudicação de um contrato e a sua ponderação relativa ou, se for caso disso, a ordem decrescente de importância destes critérios caso não constem do anúncio de contrato;
 
@@ -48,6 +48,8 @@ a) As penalidades previstas a título de sanção pelo incumprimento das cláusu
 
 b) As indicações que devem constar das facturas ou dos respectivos documentos comprovativos, em conformidade com o disposto no artigo 98.º;
 
-c) A legislação aplicável ao contrato e a jurisdição competente em caso de contencioso.
+c) Indicar que, quando as instituições são a entidade adjudicante, o direito comunitário é a lei aplicável ao contrato, complementado, se necessário, pelo direito nacional especificado no contrato;
 
-5. As entidades adjudicantes podem exigir informações sobre a parte do contrato que o proponente se propõe subcontratar, assim como sobre a identidade dos subcontratantes.
+d) Especificar a jurisdição competente em caso de contencioso.
+
+5. As entidades adjudicantes podem exigir informações sobre a parte do contrato que o proponente se propõe subcontratar, assim como sobre a identidade dos subcontratantes. [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) Para além da informação referida no artigo 134.º, a entidade adjudicante pode igualmente solicitar ao candidato ou proponente quaisquer informações sobre a capacidade financeira, económica, técnica e profissional do subcontratante previsto, conforme o disposto nos artigos 135.º, 136.º e 137.º, em especial quando a subcontratação representar uma parte significativa do contrato.**◄**

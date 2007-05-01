@@ -8,7 +8,7 @@ Prazos de recepção das propostas e dos pedidos de participação
 
 2. No caso dos concursos públicos relativos aos contratos de valor igual ou superior aos limiares referidos no artigo 158.º, o prazo mínimo para a recepção das propostas é de cinquenta e dois dias a contar da data de envio do anúncio de concurso.
 
-3. Nos concursos limitados, incluindo os casos de recurso ao diálogo concorrencial referidos no artigo 125.º-B, e nos procedimentos por negociação com publicação de anúncio para os contratos de valor igual ou superior aos limiares referidos no artigo 158.º, o prazo mínimo de recepção dos pedidos de participação é de trinta e sete dias a contar da data de envio do anúncio de concurso.
+3. [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) No caso de concursos limitados, quando haja recurso ao diálogo concorrencial referido no artigo 125.º-B e nos procedimentos por negociação com a publicação prévia de um anúncio para contratos de valor superior aos limiares fixados no artigo 158.º, o prazo máximo para a recepção dos pedidos de participação não será inferior a 37 dias a contar da data de envio do anúncio de contrato.**◄**
 
 No caso dos concursos limitados relativos a contratos de valor igual ou superior aos limiares fixados no artigo 158.º, o prazo mínimo para a recepção das propostas é de quarenta dias a contar da data de envio do convite.
 

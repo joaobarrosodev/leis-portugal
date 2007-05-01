@@ -14,7 +14,13 @@ c) No caso de entregas complementares efectuadas pelo fornecedor inicial e desti
 
 d) Nos casos em que um concurso se revelou infrutífero, ou seja, não surgiu qualquer proposta suficientemente meritória a nível qualitativo e/ou financeiro para poder ser aprovada, a entidade abjudicante pode, depois de anular o contrato, encetar negociações com o ou os proponentes da sua escolha que nele participaram, desde que as condições iniciais do contrato não sejam substancialmente alteradas;
 
-e) Nos casos em que o procedimento por negociação se tenha revelado infrutífero após duas tentativas, ou seja, não tenha surgido qualquer proposta válida de um ponto de vista administrativo e/ou técnico ou suficientemente meritória a nível qualitativo e/ou financeiro para ser aprovada. Nestes casos, a entidade adjudicante pode, depois de anular o procedimento por negociação concorrencial, encetar negociações com um ou mais proponentes da sua escolha que participaram no concurso, desde que as condições iniciais do contrato não sejam substancialmente alteradas.
+e) Nos casos em que o procedimento por negociação se tenha revelado infrutífero após duas tentativas, ou seja, não tenha surgido qualquer proposta válida de um ponto de vista administrativo e/ou técnico ou suficientemente meritória a nível qualitativo e/ou financeiro para ser aprovada. Nestes casos, a entidade adjudicante pode, depois de anular o procedimento por negociação concorrencial, encetar negociações com um ou mais proponentes da sua escolha que participaram no concurso, desde que as condições iniciais do contrato não sejam substancialmente alteradas;
+
+f) Quando os contratos forem declarados secretos, nos casos em que a sua execução deva ser acompanhada de medidas especiais de segurança ou quando a protecção dos interesses essenciais da União Europeia ou do beneficiário assim o exigir;
+
+g) Relativamente a fornecimentos cotados e a compras efectuadas num mercado de matérias-primas;
+
+h) Relativamente a compras em condições especialmente vantajosas, quer junto de um fornecedor que cesse definitivamente as suas actividades comerciais, quer junto de liquidatários ou administradores de uma falência, de uma concordata de credores ou de um processo da mesma natureza segundo o direito nacional.
 
 Caso a Comissão não seja a entidade adjudicante, o recurso ao procedimento por negociação será objecto do acordo prévio do gestor orçamental competente.
 

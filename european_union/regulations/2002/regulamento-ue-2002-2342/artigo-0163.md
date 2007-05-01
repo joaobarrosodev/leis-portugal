@@ -1,21 +1,21 @@
-###### Artigo 163.º — Parceiros
+###### Artigo 163.º
 
-(Artigo 108.o do Regulamento Financeiro)
+Parcerias
 
-1. As convenções específicas de subvenções poderão ser enquadradas por convenções-quadro de parceria.
+(Artigo 108.º do Regulamento Financeiro)
 
-2. Poderá ser concluída uma convenção-quadro de parceria com beneficiários com vista a estabelecer uma relação de cooperação a longo prazo com a Comissão.
+1. As subvenções específicas podem fazer parte de uma convenção-quadro de parceria.
 
-Esta convenção-quadro precisará os objectivos comuns, a natureza das acções previstas pontualmente ou no âmbito de um programa de trabalho anual acordado, o procedimento de concessão de subvenções específicas, no respeito dos princípios e regras de procedimento estabelecidos no presente Título, bem como os direitos e obrigações gerais de cada parte no âmbito de convenções específicas.
+2. Pode ser estabelecida uma convenção-quadro de parceria como base para um mecanismo de cooperação a longo prazo entre a Comissão e beneficiários de subvenções. Pode assumir a forma de uma convenção-quadro de parceria ou de uma decisão-quadro de parceria.
 
-A duração destes acordos não pode ser superior a quatro anos, salvo em casos excepcionais devidamente justificados, designadamente, pelo objecto da convenção-quadro.
+As convenções-quadro ou decisões-quadro especificarão os objectivos comuns, a natureza das acções previstas, pontuais ou integradas num programa de trabalho anual aprovado, o procedimento de concessão de subvenções específicas, devendo respeitar os princípios e regras de procedimento estabelecidos no presente título, bem como os direitos e obrigações gerais de cada parte no âmbito das convenções ou decisões específicas.
 
-Os gestores orçamentais competentes não podem recorrer a convenções-quadro de forma abusiva nem de uma forma que tenha por objecto ou efeito violar os princípios da transparência e da igualdade de tratamento entre os requerentes.
+A duração das parcerias não pode ser superior a quatro anos, salvo em casos excepcionais devidamente justificados, designadamente, pelo objecto da convenção-quadro.
 
-3. As convenções-quadro de parceria são equiparadas a subvenções no que respeita ao procedimento de atribuição; estarão sujeitas aos procedimentos em matéria de publicidade ex ante referidos no artigo 167.o
+Os gestores orçamentais não podem recorrer a convenções-quadro ou decisões-quadro de parceria de forma abusiva, nem de forma que o objectivo ou o efeito seja contrário aos princípios da transparência e da igualdade de tratamento entre os candidatos.
 
-4. As subvenções específicas baseadas em convenções-quadro de parceria serão concedidas em conformidade com os procedimentos nelas previstos, no respeito dos princípios consagrados no presente título.
+3. As convenções-quadro ou decisões-quadro de parceria são equiparadas a subvenções, para efeitos do procedimento de concessão e estão sujeitas aos procedimentos em matéria de publicidade *ex ante* referidos no artigo 167.º
 
-Estas subvenções serão objecto da publicidade ex post prevista no artigo 169.o
+4. As subvenções específicas baseadas em convenções-quadro ou decisões-quadro de parceria são concedidas em conformidade com os procedimentos nelas previstos, devendo respeitar o disposto no presente título.
 
-5. Só as convenções específicas baseadas em convenções-quadro serão precedidas de autorização orçamental.
+Estas subvenções serão objecto da publicidade *ex post* prevista no artigo 169.º.

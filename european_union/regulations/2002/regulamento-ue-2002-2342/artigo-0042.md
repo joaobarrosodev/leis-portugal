@@ -1,8 +1,10 @@
-###### Artigo 42.º — Procedimentos de apuramento de contas em gestão partilhada ou descentralizada
+###### Artigo 42.º
 
-(N.o 5 do artigo 53.o do Regulamento Financeiro)
+Procedimentos de apuramento de contas em gestão partilhada ou descentralizada
 
-1. O procedimento de apuramento das contas referido no n.o 5 do artigo 53.o do Regulamento Financeiro visa assegurar a regularidade e a conformidade com a regulamentação comunitária aplicável das despesas efectuadas pelos Estados-Membros, no âmbito da gestão partilhada, ou por Estados terceiros, no âmbito da gestão descentralizada, e que sejam susceptíveis de ser imputadas ao orçamento comunitário.
+([**►M3**](http://publications.europa.eu/resource/celex/32007R0478) Artigos 53.º-B e 53.º-C**◄** do Regulamento Financeiro)
+
+1. O procedimento de apuramento das contas referido no [**►M3**](http://publications.europa.eu/resource/celex/32007R0478) artigos 53.º-B e 53.º-C**◄** do Regulamento Financeiro visa assegurar a regularidade e a conformidade com a regulamentação comunitária aplicável das despesas efectuadas pelos Estados-Membros, no âmbito da gestão partilhada, ou por Estados terceiros, no âmbito da gestão descentralizada, e que sejam susceptíveis de ser imputadas ao orçamento comunitário.
 
 2. Sem prejuízo das disposições específicas consagradas em regulamentos sectoriais, o procedimento de apuramento das contas compreenderá:
 
@@ -14,6 +16,6 @@ c) A determinação pela Comissão, no âmbito de procedimentos contraditórios 
 
 d) O cálculo da correcção financeira que resulta da diferença entre despesas declaradas e despesas reconhecidas como estando a cargo do orçamento;
 
-e) A cobrança ou o reembolso do saldo resultante da diferença entre despesas reconhecidas e os montantes financeiros já pagos aos Estados-Membros ou a países terceiros; a cobrança terá lugar por compensação nas condições fixadas no artigo 83.o
+e) A cobrança ou o reembolso do saldo resultante da diferença entre despesas reconhecidas e os montantes financeiros já pagos aos Estados-Membros ou a países terceiros; a cobrança terá lugar por compensação nas condições fixadas no artigo 83.º
 
-3. No quadro da gestão descentralizada, o procedimento de apuramento de contas descrito nos n.os 1 e 2 aplicar-se-á em função do grau de descentralização acordado.
+3. No quadro da gestão descentralizada, o procedimento de apuramento de contas descrito nos n.^os^ 1 e 2 aplicar-se-á em função do grau de descentralização acordado.
