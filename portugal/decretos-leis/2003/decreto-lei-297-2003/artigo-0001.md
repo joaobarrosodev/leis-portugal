@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-O Instituto de Investigação Científica Tropical, designado abreviadamente por IICT, é um laboratório do Estado, sendo dotado de personalidade jurídica e autonomia administrativa.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

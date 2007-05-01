@@ -1,3 +1,5 @@
 ###### Artigo 34.º — Disposições sobre património
 
-Ficam sob a titularidade do IICT todos os bens e direitos de natureza patrimonial, mobiliária e imobiliária, que na data da entrada em vigor do presente diploma constituem o seu património próprio.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Composição
 
-A unidade de acompanhamento é constituída por cinco especialistas e individualidades exteriores ao IICT, designadamente os que constam do artigo 10.º, a quem seja reconhecida competência na área da sua actividade, devendo, sempre que possível, pelo menos dois deles exercer a sua actividade em instituições não nacionais, nomeados pelo Ministro da Ciência e do Ensino Superior, sob proposta do presidente.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

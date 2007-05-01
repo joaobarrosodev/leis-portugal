@@ -1,9 +1,5 @@
 ###### Artigo 16.º — Composição
 
-O conselho administrativo tem a seguinte composição:
+(Revogado.)
 
-a) O presidente, que preside;
-
-b) O vice-presidente;
-
-c) O director de serviços de apoio.
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

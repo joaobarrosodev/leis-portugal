@@ -1,11 +1,5 @@
 ###### Artigo 22.º — Composição
 
-1 - A comissão paritária tem a seguinte composição:
+(Revogado.)
 
-a) Um representante do pessoal do IICT;
-
-b) Um representante do pessoal da carreira de investigação científica;
-
-c) Dois membros designados pelo presidente.
-
-2 - Os membros da comissão paritária são designados por um ano.
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

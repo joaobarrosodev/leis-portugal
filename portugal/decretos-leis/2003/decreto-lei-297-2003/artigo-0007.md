@@ -1,15 +1,5 @@
 ###### Artigo 7.º — Órgãos
 
-São órgãos do IICT:
+(Revogado.)
 
-a) O presidente;
-
-b) O conselho de orientação;
-
-c) O conselho científico;
-
-d) O conselho administrativo;
-
-e) A unidade de acompanhamento;
-
-f) A comissão paritária.
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

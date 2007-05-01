@@ -1,7 +1,5 @@
 ###### Artigo 28.º — Despesas
 
-Constituem despesas do IICT:
+(Revogado.)
 
-a) Os encargos com o respectivo funcionamento;
-
-b) Os custos de aquisição, manutenção e conservação de bens ou serviços que tenha de utilizar.
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.

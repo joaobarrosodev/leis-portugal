@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Património
 
-O património do IICT é constituído pela universalidade dos seus bens, direitos e obrigações.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 155/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2007-521019), publicado em 2007-04-27.
