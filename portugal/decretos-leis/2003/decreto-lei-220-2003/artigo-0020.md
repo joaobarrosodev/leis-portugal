@@ -1,9 +1,5 @@
 ###### Artigo 20.º — Competências
 
-1 - A comissão paritária é órgão consultivo do Instituto de Meteorologia.
+(Revogado.)
 
-2 - Compete à comissão paritária:
-
-a) Pronunciar-se sobre o plano e o relatório anuais e plurianuais de actividades do Instituto de Meteorologia;
-
-b) Pronunciar-se sobre questões laborais, nomeadamente de organização de trabalho e de formação profissional.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Estrutura geral e funcionamento
 
-Para a prossecução das suas atribuições, o Instituto de Meteorologia dispõe de serviços centrais e de serviços desconcentrados.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

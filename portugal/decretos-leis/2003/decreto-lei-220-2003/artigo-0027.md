@@ -1,3 +1,5 @@
 ###### Artigo 27.º — Estatuto dos dirigentes
 
-Os directores dos departamentos e os chefes de centro são equiparados, respectivamente, a director de serviços e a chefe de divisão.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

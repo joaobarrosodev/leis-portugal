@@ -1,3 +1,5 @@
 ###### Artigo 37.º — Confidencialidade
 
-Os membros e as individualidades não pertencentes ao Instituto de Meteorologia que participem nos seus órgãos estão sujeitos a compromisso de confidencialidade e dever de reserva no que respeita às informações que lhes sejam prestadas ou a que tenham acesso no âmbito dessa participação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

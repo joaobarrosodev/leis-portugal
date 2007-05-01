@@ -1,5 +1,5 @@
 ###### Artigo 18.º — Funcionamento
 
-1 - Os mandatos dos membros da unidade de acompanhamento têm a duração de três anos, renováveis por iguais períodos.
+(Revogado.)
 
-2 - A participação nas reuniões da unidade de acompanhamento confere aos seus membros o direito ao abono das despesas de transporte e ajudas de custo correspondentes ao escalão mais elevado da tabela fixada para o funcionalismo público.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

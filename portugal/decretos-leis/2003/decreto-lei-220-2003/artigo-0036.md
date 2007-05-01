@@ -1,5 +1,5 @@
 ###### Artigo 36.º — Quadro de pessoal
 
-1 - O quadro de pessoal dirigente do Instituto de Meteorologia é o constante do mapa anexo ao presente diploma, do qual faz parte integrante.
+(Revogado.)
 
-2 - O quadro de pessoal do Instituto de Meteorologia, incluindo o do pessoal da carreira de investigação científica, é aprovado por portaria conjunta dos Ministros das Finanças e da Ciência e do Ensino Superior.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

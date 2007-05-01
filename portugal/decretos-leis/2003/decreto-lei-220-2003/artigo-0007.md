@@ -1,15 +1,5 @@
 ###### Artigo 7.º — Órgãos
 
-São órgãos do Instituto de Meteorologia:
+(Revogado.)
 
-a) O presidente;
-
-b) O conselho de orientação;
-
-c) O conselho científico;
-
-d) A unidade de acompanhamento;
-
-e) A comissão paritária;
-
-f) O conselho administrativo.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

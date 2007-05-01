@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Competências e funcionamento
 
-As competências e funcionamento dos departamentos, dos serviços e das delegações regionais do Instituto de Meteorologia serão aprovados por decreto regulamentar, no prazo de 120 dias após a entrada em vigor do presente diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

@@ -1,7 +1,5 @@
 ###### Artigo 34.º — Despesas
 
-Constituem despesas do Instituto de Meteorologia:
+(Revogado.)
 
-a) Os encargos com o respectivo funcionamento;
-
-b) Os custos de aquisição, manutenção e conservação de bens ou serviços que tenha que utilizar.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

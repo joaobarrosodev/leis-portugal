@@ -1,5 +1,5 @@
 ###### Artigo 5.º — Âmbito territorial
 
-1 - O Instituto de Meteorologia exerce as suas competências em todo o território nacional e no espaço aéreo e marítimo sujeito à jurisdição do Estado Português.
+(Revogado.)
 
-2 - O Instituto de Meteorologia tem a sua sede em Lisboa, podendo instalar delegações ou serviços em qualquer parte do território nacional.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

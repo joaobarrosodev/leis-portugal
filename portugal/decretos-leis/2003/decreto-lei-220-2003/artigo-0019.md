@@ -1,11 +1,5 @@
 ###### Artigo 19.º — Composição
 
-1 - A comissão paritária tem a seguinte composição:
+(Revogado.)
 
-a) Um representante dos trabalhadores do Instituto de Meteorologia;
-
-b) Um representante do pessoal da carreira de investigação científica;
-
-c) Dois membros designados pelo presidente.
-
-2 - Os membros da comissão paritária são designados por um ano.
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.

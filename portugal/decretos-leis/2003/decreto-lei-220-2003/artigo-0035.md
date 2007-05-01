@@ -1,3 +1,5 @@
 ###### Artigo 35.º — Património
 
-O património do Instituto de Meteorologia é constituído pela universalidade dos seus bens, direitos e obrigações.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 157/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2007-520992), publicado em 2007-04-27.
