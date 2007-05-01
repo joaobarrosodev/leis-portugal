@@ -24,12 +24,16 @@ j) A partir de terra firme só podem ser utilizadas as artes designadas por cana
 
 l) Não é permitido bater nas águas («batuque»), «valar águas», «socar», lançar pedras, percutir ou usar sistemas semelhantes.
 
+m) Não é permitido o uso de tresmalho no período de 1 de Abril a 30 de Maio.
+
 2 - O exercício da pesca na zona está também sujeito, por razões de segurança, aos seguintes condicionamentos:
 
 a) As redes de tresmalho não podem ser caladas em canais ou canaletas;
 
 b) É proibida a pesca com redes para o oeste do enfiamento Cais da Atracação-Poça do Calisto, desde que a lagoa se encontre em ligação com o mar;
 
-c) O chinchorro só pode ser alado de terra firme;
+c) Revogada;
 
 d) Em zonas balneares, durante a respectiva época, não é permitido pescar a menos de 300 m da linha da praia.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 483/2007 - Diário da República n.º 77/2007, Série I de 2007-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/483-2007-519400), em vigor a partir de 2007-05-01
