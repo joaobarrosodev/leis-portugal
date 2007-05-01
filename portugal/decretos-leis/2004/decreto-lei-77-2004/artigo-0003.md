@@ -1,3 +1,5 @@
 ###### Artigo 3.º — Transferências do ICEP
 
-O ITP sucede ao ICEP na titularidade de todos os direitos e obrigações correspondentes às atribuições e competências que, em matéria de turismo, são objecto de transferência através do presente decreto-lei.
+(Revogado.)
+
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 141/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2007-520987), publicado em 2007-04-27.
