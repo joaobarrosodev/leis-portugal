@@ -22,7 +22,7 @@ i) «Interferência prejudicial» qualquer interferência que comprometa o funci
 
 j) «Interligação» a ligação física e lógica de redes de comunicações públicas utilizadas por uma mesma empresa ou por empresas diferentes, de modo a permitir a utilizadores de uma empresa comunicarem com utilizadores desta ou de outras empresas ou acederem a serviços oferecidos por outra empresa. Os serviços podem ser oferecidos pelas partes envolvidas ou por terceiros que tenham acesso à rede. A interligação é um tipo específico de acesso implementado entre operadores de redes públicas;
 
-l) «IPA (interface de programas de aplicação)» o software de interface entre aplicações, disponibilizado por difusores ou fornecedores de serviços e os recursos no equipamento avançado de televisão digital para serviços de rádio e televisão digitais;
+l) «IPA (interface de programas de aplicação)» o software de interface entre aplicações, disponibilizado por difusores ou fornecedores de serviços, e os recursos no equipamento avançado de televisão digital para serviços de rádio e televisão digitais;
 
 m) «Lacete local» o circuito físico que liga o ponto terminal da rede nas instalações do assinante ao repartidor principal ou ao recurso equivalente na rede telefónica pública fixa;
 
@@ -40,7 +40,7 @@ s) «Operador» uma empresa que oferece ou está autorizada a oferecer uma rede 
 
 t) «Posto público» telefone acessível ao público em geral, cuja utilização pode ser paga com moedas e ou cartões de crédito/débito e ou cartões de pré-pagamento, incluindo cartões a utilizar com códigos de marcação;
 
-u) «PTR» ponto físico em que é fornecido ao assinante acesso à rede pública de comunicações; no caso das redes que envolvem comutação ou encaminhamento, o ponto de terminação de rede é identificado através de um endereço de rede específico, que pode estar associado ao número ou nome de um assinante;
+u) «'PTR (ponto de terminação de rede)', ponto físico» em que é fornecido ao assinante acesso à rede pública de comunicações; no caso das redes que envolvem comutação ou encaminhamento, o ponto de terminação de rede é identificado através de um endereço de rede específico, que pode estar associado ao número ou nome de um assinante;
 
 v) «Recursos conexos» os recursos associados a uma rede de comunicações electrónicas e ou a um serviço de comunicações electrónicas que permitem e ou suportam a prestação de serviços através dessa rede e ou serviço, incluindo sistemas de acesso condicional e guias electrónicos de programas;
 
@@ -67,3 +67,5 @@ hh) «Sublacete local» um lacete local parcial que liga o ponto terminal da red
 ii) «Utilizador» a pessoa singular ou colectiva que utiliza ou solicita um serviço de comunicações electrónicas acessível ao público;
 
 jj) «Utilizador final» o utilizador que não oferece redes de comunicações públicas, ou serviços de comunicações electrónicas acessíveis ao público.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2004 - Diário da República n.º 85/2004, 1º Suplemento, Série I-A de 2004-04-10](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2004-477295)

@@ -96,6 +96,8 @@
 
 ### Capítulo IV — Regras de exploração
 
+#### Secção I — Empresas que oferecem redes e serviços acessíveis ao público
+
 [Artigo 39.º — Defesa dos utilizadores e assinantes](artigo-0039.md)
 
 [Artigo 40.º — Qualidade de serviço](artigo-0040.md)
@@ -111,6 +113,8 @@
 [Artigo 45.º — Barramento dos serviços de áudio-texto](artigo-0045.md)
 
 [Artigo 46.º — Mecanismos de prevenção de contratação](artigo-0046.md)
+
+#### Secção II — Empresas que oferecem redes e serviços telefónicos acessíveis ao público
 
 [Artigo 47.º — Obrigação de publicar informações](artigo-0047.md)
 
@@ -317,5 +321,7 @@
 [Artigo 127.º — Norma revogatória](artigo-0127.md)
 
 [Artigo 128.º — Entrada em vigor](artigo-0128.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Parâmetros de qualidade do serviço](anexo/anexo.md)

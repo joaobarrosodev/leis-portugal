@@ -128,18 +128,24 @@ qqq) A violação das obrigações previstas nos n.os 1 a 4 do artigo 103.º;
 
 rrr) A prática das actividades previstas nas alíneas b) e c) do n.º 1 do artigo 104.º;
 
-sss) A violação das obrigações de prestação de informações ao abrigo dos n.os 1 e 3 do artigo 108.º;
+sss) A prática das actividades previstas na alínea d) do n.º 1 do artigo 104.º;
 
-ttt) O desrespeito por decisões que decretem medidas provisórias nos termos do n.º 1 do artigo 111.º;
+ttt) A violação das obrigações de prestação de informações ao abrigo dos n.os 1 e 3 do artigo 108.º;
 
-uuu) O incumprimento da obrigação prevista no n.º 2 do artigo 121.º;
+uuu) O desrespeito por decisões que decretem medidas provisórias nos termos do n.º 1 do artigo 111.º;
 
-vvv) O incumprimento de ordens ou mandados legítimos da ARN regularmente comunicados aos seus destinatários.
+vvv) O incumprimento da obrigação prevista no n.º 2 do artigo 121.º;
 
-2 - As contra-ordenações previstas na presente lei são puníveis com coima de (euro) 500 a (euro) 3740 e de (euro) 5000 a (euro) 5000000, consoante sejam praticadas por pessoas singulares ou colectivas, respectivamente.
+xxx) O incumprimento de ordens ou mandados legítimos da ARN regularmente comunicados aos seus destinatários.
 
-3 - Sempre que a contra-ordenação resulte da omissão do cumprimento de um dever jurídico ou de uma ordem emanada da ARN, a aplicação das sanções ou o seu cumprimento não dispensam o infractor do cumprimento do dever ou da ordem, se este ainda for possível.
+2 - As contra-ordenações previstas nas alíneas a) a rrr) e ttt) a xxx) do número anterior são puníveis com coima de (euro) 500 a (euro) 3740 e de (euro) 5000 a (euro) 5000000, consoante sejam praticadas por pessoas singulares ou colectivas, respectivamente.
 
-4 - Nos casos referidos no número anterior, o infractor pode ser sujeito pela ARN à injunção de cumprir o dever ou a ordem em causa, cujo incumprimento no prazo fixado pode determinar a aplicação de uma sanção pecuniária compulsória nos termos do artigo 116.º
+3 - A contra-ordenação prevista na alínea sss) do n.º 1 é punível com coima de (euro) 500 a (euro) 3740 e de (euro) 5000 a (euro) 44891,81, consoante seja praticada por pessoas singulares ou colectivas, respectivamente.
 
-5 - Nas contra-ordenações previstas na presente lei são puníveis a tentativa e a negligência.
+4 - Sempre que a contra-ordenação resulte da omissão do cumprimento de um dever jurídico ou de uma ordem emanada da ARN, a aplicação das sanções ou o seu cumprimento não dispensam o infractor do cumprimento do dever ou da ordem, se este ainda for possível.
+
+5 - Nos casos referidos no número anterior, o infractor pode ser sujeito pela ARN à injunção de cumprir o dever ou a ordem em causa, cujo incumprimento no prazo fixado pode determinar a aplicação de uma sanção pecuniária compulsória nos termos do artigo 116.º
+
+6 - Nas contra-ordenações previstas na presente lei são puníveis a tentativa e a negligência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 176/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2007-520839), em vigor a partir de 2007-05-09

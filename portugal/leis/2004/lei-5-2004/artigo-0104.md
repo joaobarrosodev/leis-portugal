@@ -6,7 +6,9 @@ a) Fabrico, importação, distribuição, venda, locação ou detenção, para f
 
 b) Instalação, manutenção ou substituição, para fins comerciais, de dispositivos ilícitos;
 
-c) Utilização de comunicações comerciais para a promoção de dispositivos ilícitos.
+c) Utilização de comunicações comerciais para a promoção de dispositivos ilícitos;
+
+d) Aquisição, utilização, propriedade ou mera detenção, a qualquer título, de dispositivos ilícitos para fins privados do adquirente, do utilizador, do proprietário ou do detentor, bem como de terceiro.
 
 2 - Para efeitos do disposto no número anterior, entende-se por:
 
@@ -21,3 +23,5 @@ c) «Serviço protegido» qualquer serviço de televisão, de radiodifusão sono
 4 - A tentativa é punível.
 
 5 - O procedimento criminal depende de queixa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 176/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2007-520839), em vigor a partir de 2007-05-09
