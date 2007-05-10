@@ -43,3 +43,7 @@
 [Artigo 17.º — Critérios de preenchimento dos quadros de funcionários de justiça](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — MAPA ANEXO](anexo/anexo.md)
