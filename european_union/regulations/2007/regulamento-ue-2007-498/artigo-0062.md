@@ -1,0 +1,3 @@
+###### Artigo 62.º — Disponibilização de informações aos Comités
+
+A Comissão informará regularmente os Estados-Membros, no quadro do comité consultivo de coordenação da luta contra a fraude, criado pela Decisão 94/140/CE da Comissão [([^25])](http://publications.europa.eu/resource/cellar/78fa7f56-b971-455c-8a99-66f5022528ae.0018.03/DOC_1#ntr25-L_2007120PT.01000101-E0025), da ordem de grandeza das importâncias referentes às irregularidades e delitos descobertos e das suas diversas categorias, repartidas por tipo e número. O comité referido no artigo 101.º do regulamento de base será também informado.

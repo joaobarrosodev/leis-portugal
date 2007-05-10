@@ -1,0 +1,3 @@
+###### Artigo 37.º — Condições especiais aplicáveis aos fundos de capital de risco, fundos de garantia e fundos para empréstimos
+
+Os instrumentos de engenharia financeira que não sejam os fundos de participação realizarão investimentos em empresas, em especial PME. Estes investimentos só podem ser realizados na empresa no momento da sua constituição, nas primeiras fases do seu funcionamento, designadamente sob a forma de capitais de lançamento, ou aquando da sua expansão e apenas em actividades que os gestores dos instrumentos de engenharia financeira considerarem potencialmente viáveis do ponto de vista económico.

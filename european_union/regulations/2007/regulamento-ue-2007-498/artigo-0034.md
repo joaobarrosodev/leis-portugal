@@ -1,0 +1,11 @@
+###### Artigo 34.º — Disposições gerais aplicáveis a todos os instrumentos de engenharia financeira
+
+1. Em conformidade com o n.º 8 do artigo 55.º do regulamento de base, o FEP pode, no âmbito de um programa operacional, co-financiar despesas relacionadas com uma operação que inclua contribuições para dar apoio a instrumentos de engenharia financeira destinados a empresas, em especial pequenas e médias empresas (PME), incluindo microempresas, na acepção da Recomendação 2003/361/CE da Comissão [([^21])](http://publications.europa.eu/resource/cellar/78fa7f56-b971-455c-8a99-66f5022528ae.0018.03/DOC_1#ntr21-L_2007120PT.01000101-E0021), a partir de 1 de Janeiro de 2005, tais como fundos de capital de risco, fundos de garantia e fundos para empréstimos, designadamente por intermédio de fundos de participação.
+
+Os instrumentos de engenharia financeira revestirão a forma de acções que dão lugar a investimentos reembolsáveis e/ou fornecem garantias para investimentos reembolsáveis. São aplicáveis a esses instrumentos as condições estabelecidas nos artigos 35.º, 36.º e 37.º
+
+2. No que respeita aos instrumentos de engenharia financeira, a declaração de despesas incluirá as despesas totais pagas que digam respeito à constituição dos fundos ou para eles contribuam. Contudo, no momento do encerramento parcial ou final do programa operacional, as despesas elegíveis serão o total de quaisquer pagamentos para o investimento em empresas a partir de cada um dos instrumentos de engenharia financeira referidos no n.º 1 ou quaisquer garantias prestadas, incluindo montantes autorizados como garantias por fundos de garantia e custos de gestão elegíveis. A declaração de despesas correspondente deve ser rectificada em conformidade.
+
+3. Os juros gerados pelos pagamentos dos programas operacionais a instrumentos de engenharia financeira serão utilizados para financiar instrumentos de engenharia financeira para pequenas e médias empresas, incluindo microempresas, nos restantes casos.
+
+4. Os recursos restituídos à operação, provenientes de investimentos realizados por instrumentos de engenharia financeira remanescentes depois de terem sido honradas todas as garantias, serão reutilizados pelas autoridades competentes dos Estados-Membros em causa em benefício de pequenas e médias empresas, incluindo microempresas.
