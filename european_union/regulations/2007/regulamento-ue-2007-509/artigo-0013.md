@@ -1,0 +1,3 @@
+###### Artigo 13.º — Fundo Europeu das Pescas
+
+Em conformidade com o n.º 1 do artigo 3.º, o plano plurianual é considerado um plano de recuperação na acepção do artigo 5.º do Regulamento (CE) n.º 2371/2002 nos anos de 2007, 2008 e 2009 e para efeitos da subalínea i) da alínea a) do artigo 21.º do Regulamento (CE) n.º 1198/2006 do Conselho [([^6])](http://publications.europa.eu/resource/cellar/98578ae6-e92e-4d5d-8d29-e64ff9403269.0018.02/DOC_1#ntr6-L_2007122PT.01000701-E0006). Ulteriormente, o plano plurianual é considerado um plano de gestão na acepção do artigo 6.º do Regulamento (CE) n.º 2371/2002 e para efeitos da subalínea iv) da alínea a) do artigo 21.º do Regulamento (CE) n.º 1198/2006.
