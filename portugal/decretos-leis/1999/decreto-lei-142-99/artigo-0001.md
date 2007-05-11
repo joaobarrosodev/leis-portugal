@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Criação e competências do Fundo de Acidentes de Trabalho
 
-1 - É criado o Fundo de Acidentes de Trabalho, dotado de autonomia administrativa e financeira, adiante designado abreviadamente por FAT, a quem compete:
+1 - É criado o Fundo de Acidentes de Trabalho, dotado de personalidade judiciária e de autonomia administrativa e financeira, adiante designado abreviadamente por FAT, ao qual compete:
 
 a) Garantir o pagamento das prestações que forem devidas por acidentes de trabalho sempre que, por motivo de incapacidade económica objectivamente caracterizada em processo judicial de falência ou processo equivalente, ou processo de recuperação de empresa, ou por motivo de ausência, desaparecimento ou impossibilidade de identificação, não possam ser pagas pela entidade responsável;
 
@@ -8,7 +8,7 @@ b) Pagar os prémios do seguro de acidentes de trabalho das empresas que, no âm
 
 c) Reembolsar as empresas de seguros dos montantes relativos:
 
-i) Às actualizações das pensões devidas por incapacidade permanente igual ou superior a 30% ou por morte derivadas de acidente de trabalho;
+i) Às actualizações das pensões devidas por incapacidade permanente igual ou superior a 30% ou por morte, bem como às actualizações da prestação suplementar por assistência de terceira pessoa, derivadas de acidentes de trabalho ou de acidentes em serviço;
 
 ii) Aos duodécimos adicionais criados pelo n.º 1 do artigo 2.º do Decreto-Lei n.º 466/85, de 5 de Novembro;
 
@@ -20,4 +20,12 @@ d) Ressegurar e retroceder os riscos recusados.
 
 3 - O FAT não é responsável pela reparação ou substituição de aparelhos quando consequência de acidente, salvo nos casos previstos na alínea a) do n.º 1.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 173/2014 - Diário da República n.º 50/2014, Série I de 2014-03-12](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/173-2014-571900) declara a inconstitucionalidade, com força obrigatória geral, da norma contida no artigo 82.º, n.º 2, da Lei n.º 98/2009, de 4 de setembro, em articulação com o disposto na subalínea i), alínea c), do n.º 1, do presente artigo, na parte em que impede a atualização de pensões por incapacidades inferiores a 30%, não remíveis obrigatoriamente nos termos do artigo 75.º, n.º 1, da citada Lei n.º 98/2009 por serem superiores a seis vezes a retribuição mínima mensal garantida, em vigor no dia seguinte à data da alta, por violação dos artigos 13.º, n.º 1, e 59.º, n.º 1, alínea f), ambos da Constituição.
+4 - As prestações referidas na alínea a) do n.º 1 correspondem exclusivamente às previstas no artigo 296.º do Código do Trabalho, aprovado pela Lei n.º 99/2003, de 27 de Agosto, não contemplando, nomeadamente, indemnizações por danos não patrimoniais.
+
+5 - Verificando-se alguma das situações referidas no n.º 1 do artigo 295.º, e sem prejuízo do n.º 3 do artigo 303.º, todos da Lei n.º 99/2003, de 27 de Agosto, o FAT responde apenas pelas prestações que seriam devidas caso não tivesse havido actuação culposa.
+
+6 - O FAT não garante o pagamento de juros de mora das prestações pecuniárias em atraso devidos pela entidade responsável.
+
+7 - Não se encontram abrangidas na alínea c) do n.º 1 os juros de mora quando relacionados com o atraso no pagamento de pensões, nem as actualizações das pensões transferidas para as empresas de seguros no âmbito da obrigação de caucionamento das pensões pelo empregador.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2007-520664), em vigor a partir de 2007-05-11

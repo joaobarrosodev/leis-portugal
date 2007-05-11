@@ -14,6 +14,10 @@
 
 [Artigo 5.º — Insuficiência financeira do FAT](artigo-0005.md)
 
+[Artigo 5.º-A — Acidentes em serviço](artigo-0005-a.md)
+
+[Artigo 5.º-B — Sub-rogação e privilégios creditórios](artigo-0005-b.md)
+
 ### Capítulo II — Actualização das pensões
 
 [Artigo 6.º — Actualização anual](artigo-0006.md)
@@ -41,3 +45,5 @@
 [Artigo 15.º — Extinção do FUNDAP e do FGAP](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
