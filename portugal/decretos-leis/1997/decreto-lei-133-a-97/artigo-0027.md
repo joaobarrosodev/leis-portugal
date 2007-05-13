@@ -16,4 +16,6 @@ e) Manter nos respectivos estabelecimentos um livro de reclamações dos utentes
 
 3 - É obrigatória a divulgação da existência do livro de reclamações a todos os utentes, designadamente pela afixação dessa informação em local bem visível.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 268/99 - Diário da República n.º 163/1999, Série I-A de 1999-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-1999-358169), em vigor a partir de 1999-08-15

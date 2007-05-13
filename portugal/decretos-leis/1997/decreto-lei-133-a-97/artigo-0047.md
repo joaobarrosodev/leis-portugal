@@ -13,3 +13,5 @@ a) As entidades proprietárias cujos estabelecimentos não se adeqúem às condi
 b) As entidades proprietárias dos estabelecimentos que não sejam detentoras do alvará e que não o requeiram ou não instruam devidamente o pedido.
 
 5 - Ficam igualmente sujeitas à aplicação das sanções ou da medida de encerramento previstas neste diploma as entidades proprietárias cujo plano de adequação não seja aprovado ou não seja executado nas condições e prazos estabelecidos.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Âmbito e objectivos
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
+
 [Artigo 1.º — Objectivo](artigo-0001.md)
 
 [Artigo 2.º — Estabelecimentos](artigo-0002.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Fiscalização](artigo-0005.md)
 
 ### Capítulo II — Do licenciamento dos estabelecimentos
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
 
 [Artigo 6.º — Licenciamento dos estabelecimentos](artigo-0006.md)
 
@@ -54,6 +58,8 @@
 
 ### Capítulo III — Das obrigações das entidades requerentes
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
+
 [Artigo 24.º — Trespasse ou cessão de exploração do estabelecimento](artigo-0024.md)
 
 [Artigo 25.º — Substituição do alvará](artigo-0025.md)
@@ -88,11 +94,15 @@
 
 ### Capítulo V — Do encerramento administrativo dos estabelecimentos
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
+
 [Artigo 39.º — Encerramento imediato](artigo-0039.md)
 
 [Artigo 40.º — Competência para a determinação do encerramento](artigo-0040.md)
 
 ### Capítulo VI — Do acompanhamento e da fiscalização
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
 
 [Artigo 41.º — Acompanhamento técnico-social](artigo-0041.md)
 
@@ -103,6 +113,8 @@
 [Artigo 44.º — Serviços de fiscalização](artigo-0044.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 64/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2007-518425), em vigor a partir de 2007-05-13
 
 [Artigo 45.º — Publicidade de actos](artigo-0045.md)
 
