@@ -4,4 +4,6 @@
 
 2 - A parcela de terreno referida no número anterior localiza-se na vila de Mourão e destina-se à construção do novo Centro de Saúde de Mourão, bem como à melhoria do espaço envolvente, de modo a eliminar as lixeiras aí existentes.
 
-3 - Caso não venha a concretizar-se o uso referido no n.º 2 no prazo de três anos a partir da data da publicação do presente decreto, a área em causa será novamente integrada no perímetro florestal de Mourão.
+3 - Caso não se venha a concretizar o uso referido no n.º 2 até ao final do ano de 2008, a área em causa será novamente incluída no Perímetro Florestal de Mourão e como tal submetida a regime florestal parcial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto n.º 8/2007](https://diariodarepublica.pt/dr/detalhe/decreto/8-2007-520661), publicado em 2007-05-11.
