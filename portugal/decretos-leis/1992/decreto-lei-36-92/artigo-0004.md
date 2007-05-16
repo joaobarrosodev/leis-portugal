@@ -20,4 +20,6 @@ d) As contas consolidadas e o relatório consolidado de gestão, bem como a cert
 
 e) O anexo das contas anuais da instituição dispensada deve incluir a indicação da denominação e da sede da empresa-mãe que elabora as contas consolidadas e a menção da dispensa a que se refere o n.º 1.
 
-4 - O presente artigo não é aplicável a instituições que tenham emitido valores mobiliários em circulação admitidos à cotação oficial de uma bolsa de valores estabelecida num Estado membro das Comunidades Europeias.
+4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º 93/22/CEE.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 35/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330), produz efeitos a partir de 2005-01-01
