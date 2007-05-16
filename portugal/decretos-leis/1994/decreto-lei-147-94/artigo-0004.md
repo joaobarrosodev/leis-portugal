@@ -28,4 +28,6 @@ ii) Resultado do exercício e total do capital próprio;
 
 iii) Número de trabalhadores utilizados, em média, durante o exercício.
 
-4 - O presente artigo não é aplicável a empresas que tenham emitido valores mobiliários em circulação admitidos à cotação oficial de uma bolsa de valores estabelecida num Estado membro da Comunidade Europeia.
+4 - O presente artigo não é aplicável a sociedades cujos valores mobiliários sejam admitidos, ou estejam em processo de vir a ser admitidos, à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º 93/22/CEE.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330), produz efeitos a partir de 2005-01-01

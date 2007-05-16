@@ -20,6 +20,10 @@ d) Ser titular de capital de uma empresa cuja maioria dos membros dos órgãos d
 
 e) Controlar por si só, por força de um acordo celebrado com outros titulares da empresa filial, a maioria dos direitos de voto dos titulares do capital da mesma;
 
+f) Puder exercer, ou exercer efectivamente, influência dominante ou controlo sobre essa empresa;
+
+g) Gerir essa empresa como se ambas constituíssem uma única entidade.
+
 3 - Verifica-se uma situação de controlo conjunto quando o controlo efectivo de uma empresa é exercido por um número limitado de titulares do capital e as decisões a ela relativas resultam de comum acordo entre estes.
 
 4 - Para efeitos da aplicação das alíneas a), b), d) e e) do n.º 2 devem ser observadas as seguintes regras:
@@ -27,3 +31,5 @@ e) Controlar por si só, por força de um acordo celebrado com outros titulares 
 a) Aos direitos de voto, de designação e de destituição de que a empresa-mãe seja titular devem ser adicionados os direitos de qualquer outra empresa sua filial e os das filiais desta, bem como os de qualquer pessoa que actue em seu próprio nome, mas por conta da empresa-mãe ou de qualquer outra empresa filial;
 
 b) À totalidade dos direitos de voto dos titulares de capital da empresa filial devem deduzir-se os direitos de voto relativos às acções ou quotas próprias detidas por esta empresa, por uma empresa filial desta ou por uma pessoa que actue no seu próprio nome, mas por conta destas empresas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330), produz efeitos a partir de 2005-01-01

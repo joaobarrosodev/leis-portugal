@@ -12,8 +12,10 @@ c) Os resultados provenientes das operações entre as empresas compreendidas na
 
 3 - Quando uma operação tenha sido concluída de acordo com as condições normais do mercado e tiver instituído direitos a favor dos segurados, não dá lugar à eliminação prevista na alínea c) do número anterior.
 
-4 - Quando uma operação tenha sido concluída de acordo com as condições normais do mercado e a eliminação dos respectivos resultados acarrete custos desproporcionaos, pode-se, excepcionalmente, não proceder às eliminações previstas na alínea c) do n.º 2.
+4 - (Revogado.)
 
 5 - As eliminações previstas nas alíneas a), b) e c) do n.º 2 podem não ser efectuadas quando envolvam montantes materialmente irrelevantes para o objectivo mencionado no n.º 1.
 
 6 - Deverão ser fornecidas no anexo todas as informações complementares que se revelarem necessárias à apresentação da imagem fiel referida no n.º 1.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2005 - Diário da República n.º 34/2005, Série I-A de 2005-02-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2005-605330), produz efeitos a partir de 2005-01-01
