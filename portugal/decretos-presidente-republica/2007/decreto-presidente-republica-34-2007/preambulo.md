@@ -1,0 +1,3 @@
+O Presidente da República decreta, nos termos do n.º 3 do artigo 28.º da Lei n.º 29/82, de 11 de Dezembro, na redacção que lhe foi dada pela Lei Orgânica n.º 2/2007, de 16 de Abril, o seguinte:
+
+É confirmada a promoção ao posto de Vice-Almirante do Contra-Almirante da classe de Marinha Eurico Fernando Correia Gonçalves, efectuada por deliberação de 21 de Fevereiro de 2007 do Conselho de Chefes de Estado-Maior e aprovada por despacho do Ministro da Defesa Nacional de 23 de Abril seguinte.
