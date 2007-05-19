@@ -6,4 +6,6 @@
 
 3 - O acerto entre os encargos totais a pagar pela entidade concessionária da RNT, ou pela entidade referida no número anterior, aos centros electroprodutores detentores de CAE e a receita proveniente da venda da totalidade da electricidade é efectuado nos termos previstos em decreto-lei específico.
 
-4 - A cessação dos CAE e a sua substituição por custos de manutenção de equilíbrio contratual (CMEC) inicialmente previstos no Decreto-Lei n.º 240/2004, de 27 de Dezembro, só ocorre quando entrar em vigor o decreto-lei referido no número anterior.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2007 - Diário da República n.º 96/2007, Série I de 2007-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2007-520784), em vigor a partir de 2007-05-19
