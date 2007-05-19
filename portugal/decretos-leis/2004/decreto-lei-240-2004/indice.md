@@ -44,6 +44,26 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo I — Metodologia de cálculo aplicável à cessação antecipada dos CAE
+
+[Artigo 1.º — Cálculo do valor da compensação devido pela cessação antecipada dos CAE](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Cálculo do valor anual da parcela fixa da tarifa UGS](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Cálculo do valor mensal da parcela fixa da tarifa UGS](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Cálculo do montante de revisibilidade anual afecto à compensação devida pela cessação antecipada dos CAE](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Forma de acerto de contas relativo à revisibilidade anual das compensações devidas pela cessação antecipada dos CAE](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Cálculo do valor mensal da parcela de acerto da tarifa UGS](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Cálculo do valor do ajustamento final](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Cálculo do valor anual do ajustamento final a integrar na parcela de acerto da tarifa UGS](anexo-i/artigo-0008.md)
+
 [Anexo II — Entidades produtoras de energia eléctrica integradas no SEP e centros electroprodutores beneficiários de compensações pela cessação antecipada dos CAE](anexo-ii/anexo.md)
 
 [Anexo III — Preços de referência de mercado para determinação das receitas expectáveis](anexo-iii/anexo.md)

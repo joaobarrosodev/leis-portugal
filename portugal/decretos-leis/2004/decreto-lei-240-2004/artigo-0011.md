@@ -8,7 +8,7 @@
 
 4 - Para efeitos do número anterior, devem ser considerados como termo de comparação todos os centros electroprodutores a operar em regime de mercado e cujo licenciamento seja anterior à data de entrada em vigor do presente diploma, exceptuando-se para o efeito os centros electroprodutores hídricos, de produção em regime especial ou quaisquer outras unidades de produção de energia renovável.
 
-5 - Caso o resultado da comparação prevista no n.º 3 do presente artigo a DGGE apure uma diferença positiva que não seja devidamente justificada pelo produtor, o valor do ajustamento do montante de compensações deve ser deduzido da totalidade da diferença entre os proveitos e custos totais afectos ao centro electroprodutor tomado como referência.
+5 - Caso em resultado da comparação prevista no n.º 3 do presente artigo a DGGE apure uma diferença positiva que não seja devidamente justificada pelo produtor, o valor do ajustamento do montante de compensações deve ser deduzido da totalidade da diferença entre os proveitos e custos totais afectos ao centro electroprodutor tomado como referência.
 
 6 - O produtor deve prestar toda a informação solicitada pela DGGE para os efeitos previstos no presente artigo, no prazo de 10 dias após a recepção de pedido escrito de informação apresentado pela DGGE.
 
@@ -18,7 +18,7 @@
 
 9 - A homologação prevista no n.º 7 do presente artigo considera-se tacitamente deferida após o decurso do prazo de 15 dias para a respectiva emissão.
 
-10 - Quando os cálculos a que respeita o n.º 2 do presente artigo conduzirem a um ajustamento negativo, o produtor respectivo deve proceder, no prazo máximo de 90 dias úteis após a homologação pelo membro do Governo responsável pela área de energia, ao pagamento, nos termos do n.º 9 do artigo 6.º, à entidade concessionária da RNT do montante do ajustamento, de forma que a ERSE efectue a respectiva reversão na tarifa UGS, durante um período que se inicia no 7.º mês do ano subsequente ao ano a que se refere o ajustamento.
+10 - Quando os cálculos a que respeita o n.º 2 do presente artigo conduzirem a um ajustamento negativo, o produtor respectivo deve proceder, no prazo máximo de 90 dias úteis após a homologação pelo membro do Governo responsável pela área de energia, ao pagamento, nos termos do n.º 9 do artigo 6.º, à entidade concessionária da RNT do montante do ajustamento, de forma a que a ERSE efectue a respectiva reversão na tarifa UGS, durante um período que se inicia no 7.º mês do ano subsequente ao ano a que se refere o ajustamento.
 
 11 - A repercussão dos ajustamentos referidos no número anterior na tarifa UGS não deve, contudo, permitir a qualquer das entidades da cadeia de cobrança da tarifa UGS, incluindo o consumidor final, proceder à compensação entre dívidas respeitantes à tarifa UGS e ao montante do ajustamento anual negativo.
 
@@ -29,3 +29,5 @@ a) O montante do ajustamento final é determinado em conformidade com o artigo 7
 b) O ajustamento final é único nos termos do n.º 7 do artigo 3.º;
 
 c) O ajustamento final positivo é repercutido na parcela de acerto durante um período diferenciado por produtor, vigente desde o 90.º dia posterior ao termo do 10.º ano subsequente à data da cessação antecipada do CAE até à data de cessação prevista no CAE com o prazo mais longo de entre os contratos celebrados pelo produtor, sem prejuízo do disposto no n.º 9 do artigo 5.º
+
+> Alterado pelo/a [Declaração de Rectificação n.º 1-A/2005 - Diário da República n.º 11/2005, 2º Suplemento, Série I-A de 2005-01-17](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2005-362157), em vigor a partir de 2004-12-28, produz efeitos a partir de 2004-12-28

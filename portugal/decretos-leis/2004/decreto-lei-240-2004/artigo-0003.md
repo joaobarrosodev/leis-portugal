@@ -22,10 +22,12 @@ d) Os ajustamentos são efectuados durante um prazo correspondente ao período d
 
 e) A desclassificação antecipada do centro electroprodutor referida na alínea anterior carece de autorização prévia da DGGE, ouvida a ERSE e a entidade concessionária da RNT.
 
-7 - Quando, nos termos do CAE aplicável, o termo do período de actividade do centro electroprodutor nele estabelecido ultrapasse um período correspondente aos 10 anos posteriores à cessação antecipada desse contrato, sendo esse intervalo temporal adiante designado «período II», o montante dos CMEC remanescentes é objecto de um ajustamento final sem efeitos retroactivos, com observância das seguintes regras:
+7 - Quando, nos termos do CAE aplicável, o termo do período de actividade do centro electroprodutor nele estabelecido ultrapasse um período correspondente aos 10 anos posteriores à cessação antecipada desse contrato, sendo esse intervalo temporal adiante designado por 'período II', o montante dos CMEC remanescentes é objecto de um ajustamento final sem efeitos retroactivos, com observância das seguintes regras:
 
 a) O valor do ajustamento final é determinado em função da diferença verificada entre o montante da compensação relativa ao período II, calculado à data da cessação antecipada do respectivo CAE, e o valor da compensação relativa ao mesmo período, calculado no final do 10.º ano subsequente à data da cessação desse contrato;
 
 b) Para efeitos da alínea anterior, o valor da compensação calculado no final do 10.º ano deve ser determinado mediante a utilização da metodologia de cálculo prevista na alínea seguinte;
 
 c) O cálculo do valor do ajustamento final é efectuado nos termos do n.º 12 do artigo 11.º, com base na formulação constante dos artigos 7.º e 8.º do anexo I do presente diploma, aplicando-se também, com as devidas adaptações, o regime previsto nas alíneas b) e c) do número anterior.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 1-A/2005 - Diário da República n.º 11/2005, 2º Suplemento, Série I-A de 2005-01-17](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2005-362157), produz efeitos a partir de 2004-12-28
