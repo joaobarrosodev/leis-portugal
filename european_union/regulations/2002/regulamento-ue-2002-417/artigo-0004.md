@@ -30,7 +30,9 @@ b) Para os petroleiros das categorias 2 e 3:
 
 2. Sem prejuízo da alínea a) do n.º 1, os petroleiros das categorias 2 ou 3, equipados apenas com fundos duplos ou de forros duplos não utilizados para o transporte de petróleo e que se estendam por todo o comprimento da cisterna de carga, ou que disponham de espaços de casco duplo não utilizados para o transporte de petróleo e que se estendam por todo o comprimento da cisterna de carga, mas que não satisfaçam as condições que dispensam da aplicação da alínea c) do n.º 1 da regra 13G revista do anexo I da Convenção MARPOL 73/78, podem continuar a operar após a data referida na alínea a) do n.º 1, desde que não seja ultrapassada, em 2015, a data do aniversário da entrega do navio ou o dia, calculado a partir da data da sua entrega, em que o navio atinja os 25 anos de idade, consoante a data que ocorrer primeiro.
 
-3. Nenhum navio petroleiro que transporte petróleos ou fracções petrolíferas pesados, independentemente do seu pavilhão, pode ser autorizado a demandar os portos ou os terminais no mar sob a jurisdição de um Estado-Membro, a abandandoná-los ou a fundear em zonas sob a jurisdição de um Estado-Membro, excepto se for de casco duplo.
+3. Nenhum navio petroleiro que transporte petróleos ou fracções petrolíferas pesados pode ser autorizado a arvorar pavilhão de um Estado-Membro, excepto se for de casco duplo.
+
+Nenhum navio petroleiro que transporte petróleos ou fracções petrolíferas pesados, independentemente do seu pavilhão, pode ser autorizado a demandar os portos ou os terminais no mar sob a jurisdição de um Estado-Membro, a abandoná-los ou a fundear em zonas sob a jurisdição de um Estado-Membro, excepto se for de casco duplo..
 
 4. Os petroleiros utilizados exclusivamente nos portos e na navegação interior podem ser dispensados da obrigação prevista no n.º 3, se estiverem devidamente autorizados nos termos da legislação aplicável em matéria de navegação interior.
 

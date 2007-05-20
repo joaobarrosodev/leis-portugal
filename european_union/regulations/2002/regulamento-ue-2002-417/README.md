@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-03-07 | Regulamento (CE) n.° 417/2002 do Parlamento Europeu e do Conselho, de 18 de Fevereiro de 2002 |
 | 2005-01-07 | REGULAMENTO (CE) N. o 2099/2002 e mais 2 atos |
+| 2007-05-20 | REGULAMENTO (CE) N. o 457/2007 |
