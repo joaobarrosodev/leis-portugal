@@ -16,7 +16,9 @@ Manda o Governo, pelo Secretário de Estado da Educação, o seguinte:
 
 1.º É criado o curso profissional de técnico de design de moda, visando a saída profissional de técnico de design de moda.
 
-2.º O curso criado no número anterior enquadra-se na família profissional de têxtil, vestuário e calçado e integra-se na área de educação e formação de indústrias do têxtil, vestuário, calçado e couro (542), de acordo com a classificação aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março.
+2.º O curso criado no número anterior enquadra-se na família profissional de têxtil, vestuário e calçado e integra-se na área de educação e formação de design (214), de acordo com a classificação aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março.
+
+> Alterado pelo/a [Portaria n.º 601/2007](https://diariodarepublica.pt/dr/detalhe/portaria/601-2007-520786), publicado em 2007-05-18.
 
 3.º O plano de estudos do curso agora criado é o constante do anexo à presente portaria, da qual faz parte integrante, e que resulta da reestruturação dos cursos profissionais aprovados pelos diplomas a que se refere o n.º 5.º da presente portaria.
 
