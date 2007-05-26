@@ -4,6 +4,8 @@
 
 2 - As actividades de docência no ensino superior e de investigação não são incompatíveis com a titularidade de altos cargos públicos, bem como as inerências a título gratuito.
 
-3 - Os titulares de altos cargos públicos em sociedades anónimas de capitais maioritária ou exclusivamente públicos podem requerer que lhes seja levantada a incompatibilidade, solicitando autorização para o exercício de actividades especificamente discriminadas, às entidades que os designaram.
+3 - (Revogado).
 
-4 - As situações previstas no número anterior devem ser fundamentadamente autorizadas pela assembleia geral da empresa, devendo a acta, nessa parte, ser publicada na 2.ª série do Diário da República.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 71/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), em vigor a partir de 2007-05-26

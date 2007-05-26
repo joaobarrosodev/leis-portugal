@@ -2,13 +2,15 @@
 
 1 - Para efeitos da presente lei, são considerados titulares de altos cargos públicos ou equiparados:
 
-a) O presidente do conselho de administração de empresa pública e de sociedade anónima de capitais exclusiva ou maioritariamente públicos, qualquer que seja o modo da sua designação;
+a) (Revogada).
 
-b) Gestor público e membro do conselho de administração de sociedade anónima de capitais exclusiva ou maioritariamente públicos, designada por entidade pública, desde que exerçam funções executivas;
+b) (Revogada).
 
 c) O membro em regime de permanência e a tempo inteiro da entidade pública independente prevista na Constituição ou na lei.
 
 2 - (Revogado).
+
+> Alterado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 71/2007 - Diário da República n.º 61/2007, Série I de 2007-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2007-520259), em vigor a partir de 2007-05-26
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 12/96 - Diário da República n.º 92/1996, Série I-A de 1996-04-18](https://diariodarepublica.pt/dr/detalhe/lei/12-1996-571650)
 

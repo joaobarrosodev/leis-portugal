@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-08-26 | Lei n.º 64/93 |
 | 1995-08-19 | Lei n.º 28/95 |
 | 1996-09-05 | Lei n.º 42/96 |
+| 2007-05-26 | Decreto-Lei n.º 71/2007 |
