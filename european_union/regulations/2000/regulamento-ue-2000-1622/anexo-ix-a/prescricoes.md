@@ -1,6 +1,6 @@
 ### PRESCRIÇÕES
 
-— A adição deve ser efectuada pouco antes do engarrafamento.
+— A adição deve ser efectuada pouco antes do engarrafamento, definido como a introdução do produto em causa, para fins comerciais, em recipientes com um conteúdo de 60 litros ou menos.
 
 — O tratamento pode apenas ser aplicado a vinhos com teor de açúcares não inferior a 5 g/l.
 

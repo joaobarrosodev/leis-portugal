@@ -252,4 +252,10 @@ n) *No que diz respeito aos vinhos luxemburgueses:*
 
 — em 25 mili-equivalentes por litro para os vqprd luxemburgueses que reúnam as condições para poderem ser designados pela menção «vendanges tardives»,
 
-— em 30 mili-equivalentes por litro para os vqprd luxemburgueses que reúnam as condições para poderem ser designados pelas menções «vin de paille» e «vin de glace».
+— em 30 mili-equivalentes por litro para os vqprd luxemburgueses que reúnam as condições para poderem ser designados pelas menções «vin de paille» e «vin de glace»;
+
+o) No que diz respeito aos vinhos romenos:
+
+— em 25 miliequivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pela menção «DOC–CT»;
+
+— em 30 miliequivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pela menção «DOC–CIB».
