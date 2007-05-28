@@ -15,3 +15,5 @@ c) Existência do equipamento especializado considerado necessário.
 4 - Os preços a pagar pelos processos de emissão de alvarás são fixados por despacho do Ministro do Planeamento e da Administração do Território, variando em função das actividades que se pretende exercer.
 
 5 - Os preços a que se refere o número anterior são devidos no momento da apresentação dos pedidos e independentemente do respectivo deferimento.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28

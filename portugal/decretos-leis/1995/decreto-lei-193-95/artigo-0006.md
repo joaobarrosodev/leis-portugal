@@ -2,36 +2,44 @@
 
 1 - O Conselho Coordenador de Cartografia tem a seguinte composição:
 
-a) Presidente do Instituto Geográfico Português;
-
-a) Presidente do IPCC;
+a) Director-geral do IGP;
 
 b) Director do Instituto Geográfico do Exército;
 
 c) Director-geral do Instituto Hidrográfico;
 
-d) Presidente do Instituto de Investigação Científica Tropical;
+d) Presidente da direcção do Instituto Nacional de Estatística;
 
-e) Presidente do Instituto de Estruturas Agrárias e Desenvolvimento Rural;
+e) Director-geral da Agência Portuguesa do Ambiente;
 
-f) Presidente do Instituto Florestal;
+f) Director-geral do Ordenamento do Território e Desenvolvimento Urbano;
 
-g) Presidente do Instituto Geológico e Mineiro;
+g) Presidente do Instituto da Água, I. P.;
 
-h) Presidente do Instituto Português de Investigação Marítima;
+h) Presidente do Instituto da Conservação da Natureza e da Biodiversidade, I. P.;
 
-i) Presidente do Instituto da Água;
+i) Presidente do Laboratório Nacional de Energia e Geologia;
 
-j) Presidente do Instituto do Ambiente;
+j) Director-geral da Agricultura e Desenvolvimento Rural;
 
-l) Vice-presidentes do Instituto Geográfico Português;
+l) Director-geral dos Recursos Florestais;
 
-m) Dirigentes máximos de outros organismos e serviços públicos habilitados por lei a produzir cartografia.
+m) Presidente do Instituto Nacional de Recursos Biológicos;
 
-n) Um representante da Associação Nacional de Municípios Portugueses.
+n) Presidente do conselho directivo do Instituto de Investigação Científica Tropical, I. P.;
 
-2 - Os membros a que se refere a alínea m) do número anterior são designados por despacho do Ministro do Ambiente e do Ordenamento do Território, sob proposta do presidente do Conselho Coordenador de Cartografia.
+o) Subdirectores-gerais do IGP;
 
-3 - Cada membro do Conselho designa, de entre os responsáveis do organismo ou serviço que dirige, um suplente que o substitui nas suas faltas e impedimentos.
+p) Director regional de Geografia e Cadastro da Região Autónoma da Madeira;
+
+q) Dirigente máximo do serviço regional responsável pelas actividades de cartografia na Região Autónoma dos Açores;
+
+r) Um representante da Associação Nacional de Municípios Portugueses.
+
+2 - Cada membro do Conselho designa, de entre os responsáveis do organismo ou serviço que dirige, um suplente que o substitui nas suas faltas e impedimentos.
+
+3 - Por convite do presidente do Conselho Coordenador de Cartografia e sempre que tal se justifique em função da agenda de trabalhos, podem ainda participar no Conselho, sem direito a voto, as entidades referidas no n.º 2 do artigo 5.º ou outras entidades de reconhecido mérit
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 59/2002 - Diário da República n.º 63/2002, Série I-A de 2002-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2002-264572), em vigor a partir de 2002-04-01

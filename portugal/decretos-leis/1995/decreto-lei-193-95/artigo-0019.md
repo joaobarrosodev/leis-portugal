@@ -9,3 +9,5 @@
 4 - Os duplicados dos requerimentos, nas condições descritas no número anterior, mantêm-se válidos, para efeitos de substituição de alvarás, por 90 dias, contados a partir da data da recepção neles aposta pelo IPCC.
 
 5 - Quando a emissão de alvará estiver dependente de condições cuja satisfação não possa ser realizada de imediato pelo requerente e existam razões, nomeadamente de natureza contratual, que desaconselhem a paralização das actividades de produção cartográfica, pode o IPCC, a requerimento do interessado, emitir um alvará provisório, válido por um período não superior a um ano.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28

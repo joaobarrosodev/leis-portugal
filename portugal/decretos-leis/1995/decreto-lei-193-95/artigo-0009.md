@@ -17,3 +17,5 @@ c) Currículo da entidade requerente, com expressa indicação da sua experiênc
 a) Apresentados em língua portuguesa ou, quando for utilizado outro idioma, acompanhados de tradução legalizada, ou em relação à qual o requerente declare aceitar a sua prevalência, para todos e quaisquer efeitos, sobre os respectivos originais;
 
 b) Considerados reservados, sem prejuízo da possibilidade do IPCC solicitar parecer sobre os mesmos a outros organismos públicos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28

@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Finalidade e âmbito](artigo-0001.md)
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Produção cartográfica](artigo-0002.md)
 
@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Funcionamento](artigo-0007.md)
 
-[Artigo 8.º — Licença](artigo-0008.md)
+[Artigo 8.º — Regime de declaração prévia](artigo-0008.md)
 
 [Artigo 9.º — Requerimento](artigo-0009.md)
 

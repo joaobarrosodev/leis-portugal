@@ -21,3 +21,5 @@ d) Cassado.
 6 - No prazo de três meses a contar da data de fornecimento, pela entidade interessada, de toda a informação requerida ou solicitada nos termos do n.º 3 do artigo 9.º, deve o IPCC decidir sobre o requerimento de renovação.
 
 7 - Findo o prazo referido no número anterior sem que o IPCC tome decisão acerca da renovação, a validade do alvará prorroga-se automaticamente por mais um ano.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 202/2007 - Diário da República n.º 101/2007, Série I de 2007-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2007-638574), em vigor a partir de 2007-05-28
