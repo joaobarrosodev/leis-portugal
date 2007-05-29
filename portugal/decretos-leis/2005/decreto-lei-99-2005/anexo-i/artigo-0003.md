@@ -20,13 +20,21 @@ g) Conjunto veículo a motor-reboque: 18,75 m;
 
 h) Comboios turísticos: 18,75 m.
 
+i) Máquinas com motor de propulsão ou rebocáveis - 20 m.
+
 3 - Largura máxima dos veículos:
 
 a) Qualquer veículo: 2,55 m;
 
 b) Veículos de transporte condicionado: 2,6 m.
 
-4 - A altura máxima para qualquer veículo é de 4 m.
+c) Máquinas com motor de propulsão ou rebocáveis - 3 m.
+
+4 - Altura máxima dos veículos:
+
+a) Veículos a motor e seus reboques - 4 m;
+
+b) Máquinas com motor ou rebocáveis - 4,5 m.
 
 5 - Nas dimensões fixadas estão compreendidas as superstruturas amovíveis e os dispositivos de carga normalizados, como contentores.
 
@@ -43,3 +51,15 @@ a) A distância máxima medida paralelamente ao eixo longitudinal do conjunto ve
 b) A distância máxima medida paralelamente ao eixo longitudinal do conjunto veículo-reboque entre os pontos exteriores mais avançados da área de carga atrás da cabina e o ponto mais recuado do reboque do conjunto é de 16,4 m.
 
 8 - Se um automóvel pesado de passageiros tiver instalados quaisquer acessórios amovíveis, o comprimento do veículo, incluindo aqueles acessórios, não deve exceder o comprimento máximo fixado no n.º 2.
+
+9 - É admitida a circulação de conjuntos formados por um automóvel de mercadorias e um semi-reboque, adaptado por construção ao transporte de material lenhoso, ligados através de um elemento rebocado (dolly), devendo respeitar-se o seguinte:
+
+a) Comprimento máximo do conjunto - 25,25 m;
+
+b) As dimensões máximas do veículo a motor e do semi-reboque considerados individualmente não podem exceder o fixado no presente artigo.
+
+10 - Os conjuntos a que se refere o número anterior devem obrigatoriamente dispor de sistemas de travagem ABS, conforme o disposto no Regulamento da Homologação do Sistema de Travagem dos Automóveis e Seus Reboques, aprovado pelo Decreto-Lei n.º 195/2000, de 22 de Agosto, com a alteração conferida pelo Decreto-Lei n.º 72-E/2003, de 14 de Abril.
+
+11 - Por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e dos transportes pode ser restringida a circulação dos conjuntos a que se refere o número anterior nas vias em que devido ao seu traçado a circulação destes conjuntos não se mostre adequada, bem como nos períodos de maior intensidade de trânsito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29

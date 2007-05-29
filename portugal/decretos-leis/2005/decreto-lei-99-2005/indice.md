@@ -44,6 +44,8 @@
 
 [Artigo 8.º-A — Transporte de material lenhoso](anexo-i/artigo-0008-a.md)
 
+[Artigo 8.º-B — Peso bruto máximo das máquinas](anexo-i/artigo-0008-b.md)
+
 [Artigo 9.º — Peso bruto máximo por eixo](anexo-i/artigo-0009.md)
 
 [Artigo 10.º — Peso bruto rebocável](anexo-i/artigo-0010.md)

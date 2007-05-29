@@ -6,4 +6,6 @@
 
 3 - Os lugares dos passageiros devem distribuir-se no interior dos veículos de forma a assegurar a maior estabilidade e de modo que a resultante das forças representadas pelo peso dos passageiros fique situada à frente do eixo da retaguarda e a uma distância deste não inferior a 5% da distância entre eixos.
 
-4 - Sem prejuízo das disposições específicas aplicáveis a veículos pesados de passageiros, é atribuído a cada lugar o peso de 75 kg.
+4 - Sem prejuízo das disposições específicas aplicáveis a veículos pesados de passageiros, é atribuído a cada lugar o peso de 75 kg no caso do condutor e de 68 kg no caso dos passageiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29

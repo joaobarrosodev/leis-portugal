@@ -12,8 +12,12 @@ b) Nos automóveis ligeiros, basta que a linha referida na alínea anterior não
 
 4 - Nos automóveis equipados com caixas especiais, nenhuma parte do veículo pode passar além de um plano vertical paralelo à face lateral do mesmo e distando desta 1200 mm quando o veículo descreve uma curva com o ângulo de viragem máximo das rodas directrizes.
 
-5 - Por despacho do director-geral de Viação são fixados os valores máximos que as caixas podem exceder relativamente à largura dos rodados mais largos.
+5 - Nos veículos de mercadorias com caixa aberta, no caso de existirem taipais, os mesmos não podem ter altura inferior a 200 mm, devendo ficar perpendiculares ao solo quando abertos.
 
-6 - Todos os acessórios móveis devem ser fixados de forma a evitar que, em caso de oscilação, passem além do contorno envolvente dos veículos.
+6 - Por despacho do director-geral de Viação são fixados os valores máximos que as caixas podem exceder relativamente à largura dos rodados mais largos.
 
-7 - Os cubos das rodas e as lanternas dos veículos de tracção animal podem sobressair até ao limite de 200 mm sobre cada uma das faces laterais.
+7 - Todos os acessórios móveis devem ser fixados de forma a evitar que, em caso de oscilação, passem além do contorno envolvente dos veículos.
+
+8 - Os cubos das rodas e as lanternas dos veículos de tracção animal podem sobressair até ao limite de 200 mm sobre cada uma das faces laterais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29
