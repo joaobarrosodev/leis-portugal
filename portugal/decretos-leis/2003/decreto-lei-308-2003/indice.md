@@ -31,3 +31,5 @@
 [Artigo 11.º — Sessões](artigo-0011.md)
 
 [Artigo 12.º — Quórum e deliberações](artigo-0012.md)
+
+[Assinatura](assinatura.md)
