@@ -1,6 +1,6 @@
 ### G. Algodão
 
-Sempre que um agricultor tenha declarado superfícies semeadas com algodão, os Estados-Membros calcularão o montante a incluir no montante de referência multiplicando o número de hectares, até à segunda casa decimal, em que foi produzido o algodão que beneficiou de ajuda nos termos do n.º 3 do Protocolo n.º 4 relativo ao algodão ([^75^](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0091)) em cada ano do período de referência, pelos seguintes montantes por hectare:
+Sempre que um agricultor tenha declarado superfícies semeadas com algodão, os Estados-Membros calcularão o montante a incluir no montante de referência multiplicando o número de hectares, até à segunda casa decimal, em que foi produzido o algodão que beneficiou de ajuda nos termos do n.º 3 do Protocolo n.º 4 relativo ao algodão ([^75^](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0091)) em cada ano do período de referência, pelos seguintes montantes por hectare:
 
 — 966 euros para a Grécia,
 

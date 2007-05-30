@@ -30,8 +30,8 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 | Alemanha | 639 535 |
 | Estónia | 13 416 |
 | Grécia | 138 005 |
-| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0049) | 1 441 539 |
-| França [(^2^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0050) | 3 779 866 |
+| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0049) | 1 441 539 |
+| França [(^2^)](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0050) | 3 779 866 |
 | Irlanda | 1 102 620 |
 | Itália | 621 611 |
 | Chipre | 500 |
@@ -43,7 +43,7 @@ Depois do termo do período de aplicação do regime de pagamento único por sup
 | Países Baixos | 63 236 |
 | Áustria | 375 000 |
 | Polónia | 325 581 |
-| Portugal [(^3^)](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0051) | 416 539 |
+| Portugal [(^3^)](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0051) | 416 539 |
 | Roménia | 150 000 |
 | Eslovénia | 86 384 |
 | Eslováquia | 28 080 |

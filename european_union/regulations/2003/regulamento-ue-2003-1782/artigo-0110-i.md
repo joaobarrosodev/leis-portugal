@@ -8,12 +8,10 @@ Essas categorias devem ser estabelecidas em conformidade com um quadro comum de 
 
 3. Caso se aplique o coeficiente de 0,4, resultante da aplicação do coeficiente de 0,6 previsto no ponto H do anexo VII, os montantes máximos da ajuda referida no n.º 2 são os seguintes:
 
-| (milhões de EUR) |  |
+| milhões EUR |  |
 | --- | --- |
 | Espanha | 103,14 |
 | Chipre | 2,93 |
-| Malta | 0,07 |
-| Eslovénia | 0,17 |
 
 Os Estados-Membros repartirão o montante máximo entre as diferentes categorias em conformidade com critérios objectivos e de forma não discriminatória. Para cada categoria, a ajuda por hectare «SIG oleícola» pode ser igual, mas não superior, ao nível dos custos de manutenção, excluindo os custos de colheita.
 
@@ -21,6 +19,6 @@ Se os Estados–Membros decidirem reduzir o coeficiente de 0,4, o montante máxi
 
 Os montantes máximos da ajuda fixados para Chipre e Malta são provisórios. Podem ser revistos em 2005, após a introdução do sistema de informação geográfica referido no n.º 2 do artigo 20.º, nos termos do n.º 2 do artigo 144.º, a fim de ajustar em conformidade o montante máximo da ajuda fixado para Chipre e Malta.
 
-4. Os Estados-Membros podem reter até 10 % dos montantes referidos no n.º 3 para assegurar um financiamento comunitário para os programas de trabalho estabelecidos por organizações de operadores aprovadas nos termos do artigo 8.º do Regulamento (CE) n.º 865/2004, de 29 de Abril de 2004, relativo à organização comum de mercado no sector do azeite e da azeitona de mesa ([^37^](http://publications.europa.eu/resource/cellar/e0485f1a-67f6-476c-b8c9-c5363a149f42.0016.03/DOC_1#E0038)).
+4. Os Estados-Membros podem reter até 10 % dos montantes referidos no n.º 3 para assegurar um financiamento comunitário para os programas de trabalho estabelecidos por organizações de operadores aprovadas nos termos do artigo 8.º do Regulamento (CE) n.º 865/2004, de 29 de Abril de 2004, relativo à organização comum de mercado no sector do azeite e da azeitona de mesa ([^37^](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0038)).
 
 Todavia, se um Estado-Membro decidir aplicar um coeficiente superior a 0,6, estabelecido no ponto H do anexo VII, pode reter um máximo de 10 % da parte relativa ao azeite no limite máximo nacional a que se refere o artigo 41.º, para assegurar o financiamento comunitário dos programas de trabalho referidos no primeiro parágrafo. Esse montante máximo será fixado de acordo com o procedimento referido no n.º 2 do artigo 144.º
