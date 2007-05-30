@@ -24,7 +24,7 @@ b) Humidade máxima: 0,06 %;
 
 c) Teor máximo de açúcar invertido: 0,04 %;
 
-d) O número de pontos não ultrapassa 8 no total, nem: — 6, para o teor de cinzas, — 4, para o tipo de cor, determinado pelo método do Instituto de Tecnologia Agrícola e da Indústria Açucareira de Brunswick (Braunschweig), adiante denominado «método Brunswick», — 3, para a coloração da solução, determinada pelo método ICUMSA.
+d) O número de pontos não ultrapassa 8 no total, nem:
 
 — 6, para o teor de cinzas,
 

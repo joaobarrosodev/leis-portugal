@@ -2,7 +2,7 @@
 
 1. Salvo em casos de força maior, a garantia de concurso só é liberada relativamente à quantidade para a qual:
 
-a) Ou o adjudicatário: — pediu, após preenchimento das condições requeridas, um título de prémio de desnaturação ou um certificado de exportação, — constituiu a garantia referida no n.º 2 do artigo 51.º ou entregou o título de pagamento referido no n.º 2 do artigo 51.º, — levantou o açúcar no prazo estabelecido;
+a) Ou o adjudicatário:
 
 — pediu, após preenchimento das condições requeridas, um título de prémio de desnaturação ou um certificado de exportação,
 

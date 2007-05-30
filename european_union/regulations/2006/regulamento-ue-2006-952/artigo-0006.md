@@ -12,7 +12,7 @@
 
 a) A produção total de açúcar do transformador é inferior à sua quota;
 
-b) A produção total de açúcar do transformador e do comitente é superior à soma das suas quotas.
+b) A produção total de açúcar do transformador e do comitente é superior à soma das suas quotas ou, relativamente à campanha de comercialização de 2006/2007, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 493/2006 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#E0006)).
 
 A produção total de açúcar, referida na alínea b) do primeiro parágrafo, de uma empresa é a produção referida no n.º 1, à qual são acrescentadas a quantidade objecto de reporte da campanha anterior e a quantidade produzida por transformadores por conta da mesma empresa, no âmbito de contratos de trabalho por encomenda, e da qual é deduzida a quantidade produzida pela empresa por conta de comitentes, no âmbito de contratos de trabalho por encomenda.
 

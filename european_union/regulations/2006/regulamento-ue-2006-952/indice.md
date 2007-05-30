@@ -54,13 +54,15 @@
 
 ## CAPÍTULO V
 
-### QUOTAS
+### QUOTAS E ENCARGO DE PRODUÇÃO
 
 [Artigo 18.º — Quotas adicionais de açúcar](artigo-0018.md)
 
 [Artigo 19.º — Quotas suplementares de isoglicose](artigo-0019.md)
 
 [Artigo 20.º — Imputação das colheitas de beterraba](artigo-0020.md)
+
+[Artigo 20.º-A — Encargo de produção](artigo-0020-a.md)
 
 [Artigo 21.º — Comunicações relativas à produção e às existências](artigo-0021.md)
 
@@ -170,16 +172,22 @@
 
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
 
+## ANEXO
+
+[QUANTIDADES POR ESTADO-MEMBRO REFERIDAS NO N.º 3 DO ARTIGO 23.º](anexo/quantidades-por-estado-membro-referidas-no-n-o-3-do-artigo-2.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc1-L_2006178PT.01003901-E0001) [JO L 58 de 28.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_058_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0001)) JO L 58 de 28.2.2006, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc2-L_2006178PT.01003901-E0002) [JO L 178 de 30.6.2001, p. 46](http://publications.europa.eu/resource/oj/JOL_2001_178_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0002)) JO L 178 de 30.6.2001, p. 46.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc3-L_2006178PT.01003901-E0003) [JO L 178 de 30.6.2001, p. 48](http://publications.europa.eu/resource/oj/JOL_2001_178_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 ([JO L 38 de 9.2.2006, p. 19](http://publications.europa.eu/resource/oj/JOL_2006_038_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 (JO L 38 de 9.2.2006, p. 19).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc4-L_2006178PT.01003901-E0004) [JO L 50 de 21.1.2002, p. 40](http://publications.europa.eu/resource/oj/JOL_2002_050_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 ([JO L 89 de 28.3.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_089_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0004)) JO L 50 de 21.1.2002, p. 40. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 (JO L 89 de 28.3.2006, p. 11).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc5-L_2006178PT.01003901-E0005) [JO L 214 de 8.9.1995, p. 16](http://publications.europa.eu/resource/oj/JOL_1995_214_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0005)) JO L 214 de 8.9.1995, p. 16.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntc6-L_2006178PT.01003901-E0006) [JO L 288 de 9.11.1996, p. 6](http://publications.europa.eu/resource/oj/JOL_1996_288_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0006)) JO L 89 de 28.3.2006, p. 11.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0007)) JO L 288 de 9.11.1996, p. 6.

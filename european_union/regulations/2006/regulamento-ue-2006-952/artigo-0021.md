@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Comunicações relativas à produção e às existências
 
-1. Antes do dia 20 de cada mês, cada fabricante de açúcar ou refinaria aprovado comunica ao organismo competente do Estado-Membro em que é efectuada a produção ou a refinação o total, expresso em açúcar branco, das quantidades de açúcares e xaropes referidos no n.º 1, alíneas a) a d), do artigo 2.º:
+1. [**►M1**](http://publications.europa.eu/resource/celex/32007R0551) Antes do dia 20 de cada mês, cada fabricante de açúcar ou refinaria aprovado comunica ao organismo competente do Estado-Membro em que é efectuada a produção ou a refinação o total, expresso em açúcar branco, das quantidades de açúcares e xaropes referidos no n.º 1, alíneas a) a d), do artigo 3.º **◄**.
 
 — de que é proprietário ou que sejam objecto de um *warrant*,
 

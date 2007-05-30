@@ -8,7 +8,7 @@ b) Açúcar bruto;
 
 c) Açúcar invertido;
 
-d) Xaropes de cada uma das categorias que se seguem, adiante denominados «xaropes»: i) xaropes de sacarose ou de açúcar invertido, com uma pureza de pelo menos 70 % e produzidos a partir de beterraba açucareira, ii) xaropes de sacarose ou de açúcar invertido, com uma pureza de pelo menos 75 % e produzidos a partir de cana-de-açúcar.
+d) Xaropes de cada uma das categorias que se seguem, adiante denominados «xaropes»:
 
 i) xaropes de sacarose ou de açúcar invertido, com uma pureza de pelo menos 70 % e produzidos a partir de beterraba açucareira,
 
@@ -44,7 +44,7 @@ c) No que respeita ao açúcar invertido, afectando a sua produção do coeficie
 
 d) No que respeita aos xaropes que devam ser considerados produtos intermédios, em função do teor de açúcar extraível, determinado em conformidade com o n.º 5 do presente artigo;
 
-e) No que respeita aos xaropes que não devam ser considerados produtos intermédios, em função do teor de açúcar, expresso em sacarose em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 2135/95 da Comissão [([^5])](http://publications.europa.eu/resource/cellar/ca2b025d-fc25-4c30-8273-01e951b46f0c.0016.03/DOC_1#ntr5-L_2006178PT.01003901-E0005).
+e) No que respeita aos xaropes que não devam ser considerados produtos intermédios, em função do teor de açúcar, expresso em sacarose em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 2135/95 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#E0005)).
 
 4. As varreduras de açúcar provenientes de uma campanha de comercialização anterior são expressas em açúcar branco, em função do seu teor de sacarose.
 

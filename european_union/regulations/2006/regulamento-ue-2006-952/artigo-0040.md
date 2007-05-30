@@ -14,7 +14,7 @@ b) As condições do concurso;
 
 c) O prazo para a apresentação das propostas;
 
-d) Os lotes de açúcar a concurso e, para cada lote: — a referência, — a quantidade, — a denominação qualitativa do açúcar em causa, — o modo de apresentação, — o local em que o açúcar em questão está armazenado, — o estádio de entrega, — se for caso disso, a existência da possibilidade de carregamento em meios de transporte fluviais, marítimos ou ferroviários.
+d) Os lotes de açúcar a concurso e, para cada lote:
 
 — a referência,
 

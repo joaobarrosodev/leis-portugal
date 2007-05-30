@@ -2,7 +2,7 @@
 
 1. Para efeitos da aplicação das bonificações e reduções previstas no n.º 3 do artigo 5.º do Regulamento (CE) n.º 318/2006, o preço mínimo da beterraba de quota referido no n.º 1 do mesmo artigo é, por 0,1 % de teor de sacarose:
 
-a) Aumentado, no mínimo, de: i) 0,9 %, para os teores superiores a 16 % e inferiores ou iguais a 18 %, ii) 0,7 %, para os teores superiores a 18 % e inferiores ou iguais a 19 %, iii) 0,5 %, para os teores superiores a 19 % e inferiores ou iguais a 20 %;
+a) Aumentado, no mínimo, de:
 
 i) 0,9 %, para os teores superiores a 16 % e inferiores ou iguais a 18 %,
 
@@ -10,7 +10,7 @@ ii) 0,7 %, para os teores superiores a 18 % e inferiores ou iguais a 19 %,
 
 iii) 0,5 %, para os teores superiores a 19 % e inferiores ou iguais a 20 %;
 
-b) Diminuído, no máximo, de: i) 0,9 %, para os teores inferiores a 16 % e iguais ou superiores a 15,5 %, ii) 1 %, para os teores inferiores a 15,5 % e iguais ou superiores a 14,5 %.
+b) Diminuído, no máximo, de:
 
 i) 0,9 %, para os teores inferiores a 16 % e iguais ou superiores a 15,5 %,
 

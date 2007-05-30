@@ -12,7 +12,7 @@ c) A referência do lote;
 
 d) A quantidade em que incide a proposta;
 
-e) Por tonelada, em euros, com duas casas decimais, consoante o caso: — o preço proposto, sem imposições internas, — o montante do prémio de desnaturação proposto, — o montante da restituição à exportação proposto.
+e) Por tonelada, em euros, com duas casas decimais, consoante o caso:
 
 — o preço proposto, sem imposições internas,
 
@@ -28,7 +28,7 @@ O organismo de intervenção pode exigir indicações suplementares.
 
 a) Antes do termo do prazo para a apresentação das propostas, for apresentada prova de que foi constituída uma garantia de concurso, de 200 EUR por tonelada de açúcar;
 
-b) Incluir uma declaração do proponente pela qual este se comprometa, no referente à quantidade de açúcar de que, se for caso disso, se tornará adjudicatário de um prémio de desnaturação ou de uma restituição à exportação: — a pedir um título de prémio de desnaturação e a constituir a garantia requerida para este, se se tratar de um concurso relativo a açúcar destinado à alimentação animal, — a pedir um certificado de exportação e a constituir a garantia requerida para este, se se tratar de um concurso relativo a açúcar destinado à exportação.
+b) Incluir uma declaração do proponente pela qual este se comprometa, no referente à quantidade de açúcar de que, se for caso disso, se tornará adjudicatário de um prémio de desnaturação ou de uma restituição à exportação:
 
 — a pedir um título de prémio de desnaturação e a constituir a garantia requerida para este, se se tratar de um concurso relativo a açúcar destinado à alimentação animal,
 
