@@ -1,0 +1,17 @@
+###### Artigo 24.º — Atribuição de concessão
+
+1 - A concessão é atribuída através de procedimento concursal, nos termos do presente artigo, podendo ainda ser directamente atribuída por decreto-lei às entidades públicas empresariais e às demais empresas públicas a quem deva caber a exploração de empreendimentos de fins múltiplos.
+
+2 - Sem prejuízo do disposto no número anterior, a escolha do concessionário é realizada através de procedimento pré-contratual de concurso público sempre que a atribuição da concessão resultar de iniciativa pública.
+
+3 - O Governo pode promover a implementação de infra-estruturas hidráulicas públicas destinadas à produção de energia hidroeléctrica superior a 100 MW, sendo nesses casos a concessão atribuída mediante procedimento concursal a decorrer nos termos fixados, para cada concessão, por resolução do conselho de Ministros.
+
+4 - O concurso público referido no n.º 2 é realizado, com as necessárias adaptações, de acordo com as normas relativas à celebração de contratos de empreitadas de obras públicas ou de fornecimentos e aquisição de bens e serviços, consoante a concessão implique ou não a realização de obras, podendo o anterior titular exercer o direito de preferência nos termos previstos no n.º 7 do artigo 21.º do presente decreto-lei.
+
+5 - Quando a atribuição da concessão resultar de pedido apresentado pelo particular junto da autoridade competente, a escolha do concessionário é realizada de acordo com o disposto nos n.os 4 a 7 do artigo 21.º, com as necessárias adaptações.
+
+6 - Sem prejuízo do disposto no número anterior e quando o número de pretensões apresentadas o justifique, a autoridade competente pode decidir que a escolha do concessionário seja realizada mediante concurso público, nos termos do n.º 4 do presente artigo, mantendo-se os direitos de preferência mencionados nos n.os 5, 6 e 7 do artigo 21.º
+
+7 - Se o antigo titular manifestar à autoridade competente o interesse na continuação da utilização, o prazo do título de utilização pode ser excepcionalmente prorrogado até à decisão final do procedimento concursal, não podendo, em qualquer caso, a referida prorrogação exceder o prazo máximo de cinco anos.
+
+> Nota: [Artigo 6.º, Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133) A redação do presente artigo, produz efeitos no dia 10.10.2024.
