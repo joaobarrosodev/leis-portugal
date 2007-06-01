@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-03-22 | Directiva 91/155/CEE da Comissão, de 5 de Março de 1991 |
+| 2007-06-01 | leis-portugal (ato por identificar) |
