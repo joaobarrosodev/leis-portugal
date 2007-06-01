@@ -93,3 +93,5 @@ h) Promover a divulgação das suas actividades, bem como de todo o tipo de obje
 8 - O IDP goza do direito de preferência, em caso de venda, designadamente em leilões, das espécies que se destinam a integrar as colecções do Museu.
 
 9 - Por despacho conjunto dos competentes membros do Governo poderão ser incorporadas no Museu as colecções do Estado que, pela sua natureza, características e valor específico, se revistam de excepcional interesse para a história da evolução do desporto nacional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

@@ -34,9 +34,15 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Estatutos do Instituto do Desporto de Portugal
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
+
 ### Capítulo I — Natureza, regime e atribuições
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
 
 [Artigo 1.º — Natureza](anexo/artigo-0001.md)
 
@@ -46,7 +52,11 @@
 
 ### Capítulo II — Estrutura orgânica e competências
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
+
 #### Secção I — Órgãos e suas competências
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
 
 [Artigo 4.º — Órgãos](anexo/artigo-0004.md)
 
@@ -64,7 +74,13 @@
 
 #### Secção II — Serviços do IDP
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
+
+[Artigo 11.º — Serviços](anexo/artigo-0011.md)
+
 ##### Subsecção I — Serviços centrais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
 
 [Artigo 12.º — Direcção de Serviços de Formação e Desenvolvimento de Recursos Humanos](anexo/artigo-0012.md)
 
@@ -84,9 +100,13 @@
 
 ##### Subsecção II — Serviços desconcentrados
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
+
 [Artigo 20.º — Delegações distritais](anexo/artigo-0020.md)
 
 ### Capítulo III — Regime patrimonial e financeiro
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
 
 [Artigo 21.º — Património](anexo/artigo-0021.md)
 
@@ -101,6 +121,8 @@
 [Artigo 26.º — Equiparação ao Estado](anexo/artigo-0026.md)
 
 ### Capítulo IV — Recursos humanos
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
 
 [Artigo 27.º — Pessoal dirigente](anexo/artigo-0027.md)
 

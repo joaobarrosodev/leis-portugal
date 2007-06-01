@@ -25,3 +25,5 @@ j) Quaisquer outras receitas não compreendidas nas alíneas anteriores e que po
 2 - As taxas e preços da venda de bens e serviços a que se refere o número anterior serão aprovados, sob proposta do IDP, pelo membro do Governo que tutela a área do desporto.
 
 3 - Os saldos verificados no final de cada ano relativamente às receitas que não sejam provenientes de transferência do Orçamento do Estado e que se destinam, em especial, à prossecução das atribuições de apoio à actividade desportiva transitam automaticamente para o ano seguinte, independentemente de quaisquer formalidades.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

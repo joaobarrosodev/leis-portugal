@@ -11,3 +11,5 @@
 5 - O IDP dispõe de um quadro com as carreiras do pessoal em regime de contrato individual de trabalho.
 
 6 - O quadro de pessoal referido no número anterior e respectiva tabela de remunerações serão aprovados por portaria conjunta do Ministro das Finanças e do membro do Governo que tutela a área do desporto.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

@@ -9,3 +9,5 @@
 4 - A celebração do contrato individual de trabalho implica a exoneração do lugar de origem e a cessação do vínculo à função pública.
 
 5 - A cessação do vínculo à função pública a que se refere o número anterior torna-se efectiva na data da publicação do correspondente aviso no Diário da República.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

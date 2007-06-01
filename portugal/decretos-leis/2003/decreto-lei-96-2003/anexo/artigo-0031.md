@@ -7,3 +7,5 @@
 3 - É vedado ao pessoal dirigente do IDP fazer parte dos corpos gerentes das federações, associações ou clubes desportivos, bem como da Confederação do Desporto de Portugal ou do Comité Olímpico de Portugal.
 
 4 - O pessoal não compreendido no número anterior, sempre que fizer parte dos corpos gerentes das entidades no mesmo referidas, fica obrigado a declarar essa condição, por escrito, à direcção do IDP.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

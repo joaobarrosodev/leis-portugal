@@ -37,3 +37,5 @@ b) Acompanhar a execução dos contratos-programa de desenvolvimento de infra-es
 c) Assegurar uma permanente e articulada ligação com os serviços desconcentrados do IDP, autarquias locais e demais entidades com intervenção na execução da política de infra-estruturas desportivas, tendo em vista o seu coerente desenvolvimento;
 
 d) Acompanhar a elaboração e execução de projectos com incidência nas instalações próprias do IDP.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01

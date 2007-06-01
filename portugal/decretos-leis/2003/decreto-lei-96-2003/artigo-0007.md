@@ -11,3 +11,5 @@
 5 - Mantêm-se em vigor os concursos cujos avisos de abertura se encontrem publicados à data da entrada em vigor do presente diploma.
 
 6 - Aos funcionários que sejam providos na sequência dos concursos previstos no número anterior é aplicável o disposto no n.º 1 do artigo 4.º do presente diploma.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 169/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2007-521258), em vigor a partir de 2007-06-01
