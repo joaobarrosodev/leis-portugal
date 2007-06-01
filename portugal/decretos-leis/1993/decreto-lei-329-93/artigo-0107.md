@@ -17,3 +17,5 @@ f) O Decreto Regulamentar n.º 9/83, de 7 de Fevereiro;
 g) O Decreto-Lei n.º 41/89, de 2 de Fevereiro;
 
 h) A Portaria n.º 470/90, de 28 de Junho.
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01

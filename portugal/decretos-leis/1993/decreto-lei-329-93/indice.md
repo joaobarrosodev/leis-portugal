@@ -4,7 +4,11 @@
 
 ### Capítulo I — Princípios fundamentais
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 #### Secção I — Natureza e objectivos das prestações
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 1.º — Protecção na invalidez e na velhice](artigo-0001.md)
 
@@ -20,11 +24,15 @@
 
 #### Secção II — Titularidade das prestações
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 7.º — Disposição geral](artigo-0007.md)
 
 [Artigo 8.º — Não reconhecimento do direito à pensão de invalidez](artigo-0008.md)
 
 #### Secção III — Regime da responsabilidade civil de terceiro
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 9.º — Responsabilidade civil de terceiro](artigo-0009.md)
 
@@ -40,11 +48,15 @@
 
 #### Secção I — Condições gerais de atribuição das pensões
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 14.º — Prazo de garantia](artigo-0014.md)
 
 [Artigo 15.º — Densidade contributiva](artigo-0015.md)
 
 #### Secção II — Condições de atribuição das pensões de invalidez
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 16.º — Prazo de garantia](artigo-0016.md)
 
@@ -55,6 +67,8 @@
 [Artigo 19.º — Caracterização da invalidez em caso de vinculação sucessiva a outros sistemas](artigo-0019.md)
 
 #### Secção III — Condições de atribuição das pensões de velhice
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 20.º — Princípio geral](artigo-0020.md)
 
@@ -86,7 +100,11 @@
 
 #### Secção I — Montante das pensões
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 ##### Subsecção I — Montante da pensão estatutária
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 31.º — Cálculo da pensão estatutária](artigo-0031.md)
 
@@ -112,6 +130,8 @@
 
 ##### Subsecção II — Montante da pensão regulamentar
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 40.º — Pensão regulamentar](artigo-0040.md)
 
 [Artigo 41.º — Montantes adicionais das pensões](artigo-0041.md)
@@ -120,9 +140,11 @@
 
 ##### Subsecção III — Montante mínimo garantido aos pensionistas
 
-[Artigo 43.º — Garantia de valor mínimo](artigo-0043.md)
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
-[Artigo 44.º — Atribuição de complemento social](artigo-0044.md)
+[Artigo 43.º — Garantia do valor mínimo](artigo-0043.md)
+
+[Artigo 44.º — Atribuição do complemento social](artigo-0044.md)
 
 [Artigo 45.º — Natureza do complemento social](artigo-0045.md)
 
@@ -136,11 +158,15 @@
 
 #### Secção III — Actualização das prestações
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 48.º — Periodicidade e critérios de actualização](artigo-0048.md)
 
 [Artigo 49.º — Termos da actualização das pensões regulamentares](artigo-0049.md)
 
 ### Capítulo IV — Início e duração das prestações
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 50.º — Início da pensão de invalidez](artigo-0050.md)
 
@@ -156,11 +182,15 @@
 
 #### Secção I — Acumulação de pensões com pensões
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 55.º — Princípio geral de acumulação](artigo-0055.md)
 
 [Artigo 56.º — Acumulação com pensões de regimes facultativos](artigo-0056.md)
 
 #### Secção II — Acumulação de pensões com rendimentos do trabalho
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 57.º — Princípio da acumulação](artigo-0057.md)
 
@@ -178,6 +208,8 @@
 
 #### Secção IV — Coordenação das pensões do regime geral e da função pública
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 62.º — Pensão unificada](artigo-0062.md)
 
 [Artigo 63.º — Regime jurídico da pensão unificada](artigo-0063.md)
@@ -194,6 +226,8 @@
 
 #### Secção I — Condições de atribuição das pensões provisórias
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 67.º — Pensões provisórias](artigo-0067.md)
 
 [Artigo 68.º — Atribuição da pensão provisória de invalidez](artigo-0068.md)
@@ -203,6 +237,8 @@
 [Artigo 70.º — Atribuição da pensão provisória de velhice](artigo-0070.md)
 
 #### Secção II — Duração das pensões provisórias
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 71.º — Início da pensão provisória de invalidez](artigo-0071.md)
 
@@ -214,6 +250,8 @@
 
 #### Secção I — Instituições competentes
 
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
+
 [Artigo 74.º — Gestão das prestações](artigo-0074.md)
 
 [Artigo 75.º — Competências do Centro Nacional de Pensões](artigo-0075.md)
@@ -223,6 +261,8 @@
 #### Secção II — Organização dos processos
 
 ##### Subsecção I — Requerimento
+
+> Revogado pelo/a Artigo 113.º do/a [Decreto-Lei n.º 187/2007 - Diário da República n.º 90/2007, Série I de 2007-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/187-2007-520669), em vigor a partir de 2007-06-01
 
 [Artigo 77.º — Requerimento das prestações](artigo-0077.md)
 
