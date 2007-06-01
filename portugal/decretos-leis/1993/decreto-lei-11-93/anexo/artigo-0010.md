@@ -21,3 +21,5 @@ d) Representantes das entidades privadas e de profissionais em regime liberal, i
 4 - O número de membros de cada uma das entidades referidas no número anterior é fixado em portaria do Ministro da Saúde.
 
 5 - Os presidentes dos conselhos regionais são eleitos de entre os seus membros.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 222/2007 - Diário da República n.º 103/2007, Série I de 2007-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), em vigor a partir de 2007-06-01

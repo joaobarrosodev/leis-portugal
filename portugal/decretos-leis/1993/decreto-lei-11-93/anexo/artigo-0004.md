@@ -1,13 +1,17 @@
 ###### Artigo 4.º — Regiões de saúde
 
-As regiões de saúde são as seguintes:
+1 - As regiões de saúde são as seguintes:
 
-a) Norte, com sede no Porto e com área coincidente com a dos distritos de Braga, Bragança, Porto, Viana do Castelo e Vila Real;
+a) Do Norte, com sede no Porto;
 
-b) Centro, com sede em Coimbra e com área coincidente com a dos distritos de Aveiro, Castelo Branco, Coimbra, Guarda, Leiria e Viseu;
+b) Do Centro, com sede em Coimbra;
 
-c) Lisboa e Vale do Tejo, com sede em Lisboa e com área coincidente com a dos distritos de Lisboa, Santarém e Setúbal;
+c) De Lisboa e Vale do Tejo, com sede em Lisboa;
 
-d) Alentejo, com sede em Évora e com área coincidente com a dos distritos de Beja, Évora e Portalegre;
+d) Do Alentejo, com sede em Évora;
 
-e) Algarve, com sede em Faro e com área coincidente com a do distrito de Faro.
+e) Do Algarve, com sede em Faro.
+
+2 - Cada uma das regiões de saúde tem correspondência ao nível II da Nomenclatura de Unidades Territoriais para Fins Estatísticos (NUTS).
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 222/2007 - Diário da República n.º 103/2007, Série I de 2007-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), em vigor a partir de 2007-06-01

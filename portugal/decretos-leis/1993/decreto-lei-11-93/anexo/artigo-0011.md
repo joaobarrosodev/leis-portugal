@@ -19,3 +19,5 @@ f) Um representante dos interesses dos utentes, eleito pela assembleia municipal
 3 - Das comissões concelhias das sedes das regiões também fazem parte representantes de outras entidades com actividade relevante na área da saúde, nos termos a definir em regulamento, aprovado por portaria do Ministro da Saúde.
 
 4 - O presidente é eleito pelos membros da comissão, nos termos do respectivo regulamento.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 222/2007 - Diário da República n.º 103/2007, Série I de 2007-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2007-638525), em vigor a partir de 2007-06-01
