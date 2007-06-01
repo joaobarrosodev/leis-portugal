@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Regiões Autónomas](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Definição dos perímetros de protecção](anexo/anexo.md)

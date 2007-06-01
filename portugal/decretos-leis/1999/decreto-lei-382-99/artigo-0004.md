@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Delimitação dos perímetros de protecção
 
-1 - Compete ao Governo, através de resolução do Conselho de Ministros, aprovar a delimitação dos perímetros de protecção, identificando as instalações e actividades, de entre as mencionadas nos n.os 2, 4 e 7 do artigo 6.º, que ficam sujeitas a interdições ou a condicionamentos e definindo o tipo de condicionamentos.
+1 - Compete ao membro do Governo responsável pela área do ambiente, através de portaria, aprovar a delimitação dos perímetros de protecção, identificando as instalações e actividades, de entre as mencionadas nos n.ºs 2, 4 e 7 do artigo 6.º, que ficam sujeitas a interdições ou a condicionamentos e definir o tipo de condicionamentos.
 
 2 - As propostas de delimitação e respectivos condicionamentos são elaboradas pela direcção regional do ambiente territorialmente competente com base nas propostas e estudos próprios que lhe sejam apresentados pela entidade requerente da licença de captação de águas subterrâneas destinadas ao consumo humano, de acordo com o disposto no presente diploma, no disposto no Decreto-Lei n.º 236/98, de 1 de Agosto, e demais legislação aplicável.
 
@@ -9,3 +9,5 @@
 4 - Os perímetros de protecção das captações de água subterrânea para abastecimento público de água para consumo humano são revistos, sempre que se justifique, por iniciativa da direcção regional do ambiente territorialmente competente ou da entidade responsável pela captação.
 
 5 - A autorização para a captação destinada ao consumo humano, prevista no Decreto-Lei n.º 46/94, de 22 de Fevereiro, que se insira no âmbito de aplicação do presente diploma pressupõe a prévia delimitação do respectivo perímetro de protecção.
+
+> Alterado pelo/a Artigo 88.º do/a [Decreto-Lei n.º 226-A/2007 - Diário da República n.º 105/2007, 2º Suplemento, Série I de 2007-05-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2007-340237), em vigor a partir de 2007-06-01
