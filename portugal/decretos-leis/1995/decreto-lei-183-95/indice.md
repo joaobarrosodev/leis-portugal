@@ -80,9 +80,9 @@
 
 [Artigo 30.º — Início e instrução do procedimento](artigo-0030.md)
 
-[Artigo 31.º — Consulta à Entidade de Planeamento](artigo-0031.md)
+[Artigo 31.º — Processo de atribuição do título de utilização do domínio hídrico](artigo-0031.md)
 
-[Artigo 32.º — Fundamentos de recusa](artigo-0032.md)
+[Artigo 32.º — Critérios para atribuição da licença](artigo-0032.md)
 
 [Artigo 33.º — Inquérito público](artigo-0033.md)
 
