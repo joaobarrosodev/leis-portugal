@@ -25,3 +25,5 @@ j) Fornecer toda a informação necessária e proceder à instrução dos proces
 l) Emitir o cartão de identificação e a caderneta civil de objector de consciência.
 
 2 - As normas de funcionamento do GSCOC constarão de regulamento interno, a homologar pelo membro do Governo responsável pelo Gabinete.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 168/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2007-521250), em vigor a partir de 2007-06-01
