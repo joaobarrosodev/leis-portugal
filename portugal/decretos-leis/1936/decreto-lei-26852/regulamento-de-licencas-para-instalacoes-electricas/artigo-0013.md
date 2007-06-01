@@ -1,14 +1,12 @@
 ###### Artigo 13.º
 
-1 - As instalações eléctricas de 5.ª categoria não necessitam de licença para o estabelecimento, mas estão permanentemente sujeitas à fiscalização das delegações regionais do Ministério da Indústria e Energia e à inspecção exercida pelas associações inspectoras de instalações eléctricas antes da sua entrada em exploração.
+1 - As instalações eléctricas do tipo C não dependem de licença para o estabelecimento, ficando sujeitas à fiscalização da direcção regional da economia territorialmente competente, bem como à inspecção das associações inspectoras de instalações eléctricas.
 
-2. Os elevadores eléctricos, escadas e tapetes rolantes destinados ao transporte de pessoas, ou semelhantes, não poderão entrar em exploração antes de terem sido vistoriados pela respectiva direcção de fiscalização eléctrica.
+2 - Excluem-se da inspecção das associações inspectoras de instalações eléctricas referidas no número anterior as instalações eléctricas não localizadas em edifícios cuja potência a alimentar pela rede não exceda 1,15 kVA e a empresa instaladora esteja devidamente inscrita no Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário (IMOPPI).
 
-§ 1.º As instalações desta categoria, que consistam em reclamos luminosos estabelecidos nas fachadas ou nos telhados de quaisquer edifícios com fins de propaganda comercial e cuja potência instalada seja igual ou superior a 1 kW, ou que compreendam ascensores ou monta cargas, e aquelas que forem estabelecidas temporàriamente em locais frequentados pelo público por motivo de festejos, divertimentos, ou outro semelhante, só poderão ser ligadas à rêde que as alimenta com autorização da respectiva secção de fiscalização eléctrica, a qual será dada por ofício e deverá ser solicitada pelo concessionário da mesma rêde; em regra, esta autorização só será dada depois de efectuada a vistoria e se a instalação tiver sido encontrada em boas condições de segurança, mas o chefe da secção de fiscalização poderá permitir a ligação sem vistoria prévia, a título provisório, se o local da instalação fôr afastado da sede da secção e a urgência da ligação não fôr compatível com a demora a que, pelas necessidades do serviço, der origem a realização da vistoria, devendo nesse caso o concessionário da rêde assegurar-se prèviamente de que a instalação satisfaz às normas de segurança regulamentares.
+3 - A entrada em exploração das instalações referidas nos números anteriores fica condicionada ao cumprimento do disposto no artigo 6.º do Decreto-Lei n.º 272/92, de 3 de Dezembro.
 
-§ 2.º Todas as instalações desta categoria não abrangidas pelo parágrafo anterior poderão ser ligadas sem necessidade de qualquer autorização prévia desde que satisfaçam às normas de segurança fixadas nos regulamentos em vigor.
-
-§ 3.º O estabelecimento das instalações de 5.ª categoria no interior dos prédios poderá ser feito pelos proprietários dêstes ou pelos seus inquilinos; nesta última hipótese o senhorio não poderá opor-se ao estabelecimento nem à exploração da instalação, desde que esta satisfaça às condições de segurança regulamentares e não danifique a construção.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 101/2007 - Diário da República n.º 65/2007, Série I de 2007-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2007-520208), em vigor a partir de 2007-06-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 272/92 - Diário da República n.º 279/1992, Série I-A de 1992-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-1992-597570), em vigor a partir de 1993-02-01
 

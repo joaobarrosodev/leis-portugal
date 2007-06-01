@@ -1,6 +1,6 @@
 ###### Artigo 41.º
 
-1. Findos os trabalhos de estabelecimento de uma instalação eléctrica de serviço público, exceptuando as abrangidas pelo n.º 4 do artigo 27.º e artigo 28.º, de uma instalação eléctrica de serviço particular de 1.ª e 2.ª categorias ou ainda de uma instalação de 5.ª categoria abrangida pelo n.º 2 do artigo 13.º, deverá o seu proprietário solicitar a sua vistoria mediante requerimento dirigido à respectiva direcção de fiscalização eléctrica.
+1 - Com excepção dos casos abrangidos pelo n.º 4 do artigo 27.º e pelo artigo 28.º, o proprietário de instalação eléctrica de serviço público ou de serviço particular dos tipos A e B deve solicitar a sua vistoria mediante requerimento dirigido à Direcção-Geral de Geologia e Energia ou à direcção regional da economia, de acordo com a respectiva competência.
 
 2. Quando a instalação eléctrica puder entrar parcialmente em exploração, poderão aceitar-se pedidos de vistoria parcelares, quando devidamente justificados.
 
@@ -14,9 +14,13 @@
 
 7. (Revogado).
 
-8. Os pedidos de vistoria relativos a instalações de tubos de descarga de tensão em vazio superior a 1 kV deverão ser dirigidos pelos proprietários aos distribuidores públicos de energia em baixa tensão juntamente com os desenhos, em duplicado, mostrando a disposição e ligação dos tubos, acompanhados de uma declaração de responsabilidade pela execução dos trabalhos passada pelo técnico responsável da entidade instaladora.
+8.  (Revogado).
 
-9. Recebidos os pedidos mencionados no número anterior, os distribuidores públicos de energia enviarão um exemplar dos desenhos à Direcção dos Serviços Radioeléctricos dos Correios e Telecomunicações de Portugal, que oportunamente procederá à vistoria, verificando se as instalações em causa produzem interferências na recepção radiotelegráfica, radiotelefónica ou de radiodifusão, procedendo de acordo com as disposições do Decreto n.º 35447, de 8 de Janeiro de 1946. A Direcção dos Serviços Radioeléctricos imporá ao instalador as cláusulas que julgue convenientes com conhecimento ao distribuidor e aplicará as penalidades correspondentes. No caso de não ser possível tecnicamente eliminar as interferências, ou se tal eliminação se tornar demasiado demorada com prejuízo da recepção radioeléctrica, a Direcção dos Serviços Radioeléctricos informará o distribuidor para mandar desligar a instalação perturbadora até ao cumprimento das cláusulas, dando do facto conhecimento à respectiva direcção de fiscalização eléctrica.
+9 - (Revogado.)
+
+10 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 101/2007 - Diário da República n.º 65/2007, Série I de 2007-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2007-520208), em vigor a partir de 2007-06-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 131/87 - Diário da República n.º 63/1987, Série I de 1987-03-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-1987-662150), em vigor a partir de 1987-05-18
 

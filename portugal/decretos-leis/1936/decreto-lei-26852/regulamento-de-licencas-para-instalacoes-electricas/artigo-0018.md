@@ -22,4 +22,8 @@ A Direcção-Geral dos Serviços Eléctricos poderá mandar introduzir no projec
 
 10. Os prazos referidos nos números anteriores não se aplicam às obras comparticipadas pelo Estado, atendendo ao planeamento a que as mesmas estão sujeitas.
 
+11. Os pedidos de licença instruídos com as autorizações dos proprietários dos terrenos atravessados, bem como de todas as outras entidades territorialmente competentes, ficam dispensados das consultas ou publicação de éditos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 101/2007 - Diário da República n.º 65/2007, Série I de 2007-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2007-520208), em vigor a partir de 2007-06-01
+
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 446/76 - Diário da República n.º 132/1976, Série I de 1976-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/446-1976-427162), em vigor a partir de 1976-06-10

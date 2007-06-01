@@ -1,27 +1,13 @@
 ###### Artigo 7.º
 
-As instalações eléctricas de serviço particular classificam-se, para efeito do seu licenciamento, em cinco categorias distintas:
+As instalações eléctricas de serviço particular, para efeitos do seu licenciamento ou aprovação, classificam-se nos três tipos seguintes:
 
-1.ª categoria:
+Tipo A - instalações de carácter permanente com produção própria, não incluídas no tipo C;
 
-Instalações de carácter permanente com produção própria.
+Tipo B - instalações que sejam alimentadas por instalações de serviço público em média, alta ou muito alta tensão;
 
-2.ª categoria:
+Tipo C - instalações alimentadas por uma rede de distribuição de serviço público em baixa tensão ou instalações de carácter permanente com produção própria em baixa tensão até 100 kVA, se de segurança ou de socorro.
 
-Instalações que sejam alimentadas por uma rede pública em alta tensão, com exclusão das indicadas na alínea b) da 4.ª categoria
-
-3.ª categoria:
-
-Instalações de baixa tensão que não pertençam à 1.ª categoria e situadas em recintos públicos ou privados destinados a espectáculos ou outras diversões, incluindo-se especificamente nesta categoria as instalações eléctricas de teatros, cinemas, praças de touros, casinos, circos, clubes, associações recreativas ou desportivas, campos de desporto, casas de jogo, autódromos e outros recintos de diversão.
-
-4.ª categoria:
-
-a) Instalações de carácter permanente que ultrapassem os limites de uma propriedade particular;
-
-b) Instalações que incluam linhas aéreas de alta tensão de extensão superior a 500 m ou que cruzem linhas de telecomunicação.
-
-5.ª categoria:
-
-Instalações que não pertençam a nenhuma das categorias anteriores e sejam alimentadas, em baixa tensão, por uma rede de distribuição.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 101/2007 - Diário da República n.º 65/2007, Série I de 2007-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2007-520208), em vigor a partir de 2007-06-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 517/80 - Diário da República n.º 253/1980, Série I de 1980-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/517-1980-457674), em vigor a partir de 1981-01-29
