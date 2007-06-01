@@ -1,9 +1,5 @@
-###### Artigo 32.º — Fundamentos de recusa
+###### Artigo 32.º — Critérios para atribuição da licença
 
-Constituem fundamentos de recusa da atribuição da licença a incompatibilidade do centro electroprodutor proposto com:
+(Revogado.)
 
-a) A utilização do sítio pretendido, nos termos do artigo anterior;
-
-b) Os requisitos de natureza ambiental estabelecidos na lei;
-
-c) A política energética nacional.
+> Alterado pelo/a [Decreto-Lei n.º 56/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1997-517247), publicado em 1997-03-14.

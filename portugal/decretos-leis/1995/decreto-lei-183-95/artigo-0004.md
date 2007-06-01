@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Escolha do sítio
 
-1 - Definidas as necessidades de expansão do sistema electroprodutor do SEP, a entidade concessionária da Rede Nacional de Transporte de Energia Eléctrica (RNT) procede à escolha do sítio para implantação do centro electroprodutor, tendo em atenção as suas características e as condições genéricas a que deve obedecer a sua localização, estabelecidas pela Entidade de Planeamento.
+(Revogado.)
 
-2 - A entidade concessionária da RNT deve constituir uma carteira de sítios, em termos a acordar com a Entidade de Planeamento, tendo em vista simplificar o processo de disponibilização do sítio, no momento em que for decidida a necessidade de expansão do sistema electroprodutor.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/97](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-1997-517247), publicado em 1997-03-14.
