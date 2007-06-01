@@ -86,8 +86,6 @@
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 168/99 - Diário da República n.º 115/1999, Série I-A de 1999-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-1999-323075), em vigor a partir de 1999-05-23
 
-[Anexo II](anexo-ii/anexo.md)
-
 [Artigo 1.º — Autorização da instalação](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Elaboração do projecto da instalação](anexo-i/artigo-0002.md)
@@ -103,3 +101,5 @@
 [Artigo 7.º — Caducidade](anexo-i/artigo-0007.md)
 
 [Artigo 8.º — Potência de ligação à rede do SEP](anexo-i/artigo-0008.md)
+
+[Anexo II](anexo-ii/anexo.md)
