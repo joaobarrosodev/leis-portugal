@@ -2,11 +2,11 @@
 
 1 - Compete à Comissão para a Igualdade no Trabalho e no Emprego:
 
-a) Recomendar ao ministro responsável pela área laboral e ao ministro responsável pela Administração Pública a adopção de providências legislativas e administrativas tendentes a aperfeiçoar a aplicação das normas sobre igualdade e não discriminação entre homens e mulheres no trabalho, no emprego e na formação profissional, a protecção da maternidade e da paternidade e a conciliação da actividade profissional com a vida familiar;
+a) (Revogada).
 
-b) Promover a realização de estudos e investigações, com o objectivo de eliminar a discriminação das mulheres no trabalho e no emprego;
+b) (Revogada).
 
-c) Incentivar e dinamizar acções tendentes a divulgar a legislação sobre a igualdade e não discriminação, protecção da maternidade e da paternidade e a conciliação da actividade profissional com a vida familiar;
+c) (Revogada).
 
 d) Emitir pareceres, em matéria de igualdade no trabalho e no emprego, sempre que solicitados pela Inspecção-Geral do Trabalho, pelo tribunal, pelos ministérios, pelas associações sindicais e de empregadores, ou por qualquer interessado;
 
@@ -25,3 +25,5 @@ j) Analisar as comunicações dos empregadores sobre a não renovação de contr
 2 - No exercício da sua competência a Comissão para a Igualdade no Trabalho e no Emprego pode solicitar informações e pareceres a qualquer entidade pública ou privada, bem como a colaboração de assessores de que careça.
 
 3 - As informações e os pareceres referidos no número anterior devem ser fornecidos com a maior brevidade e de forma tão completa quanto possível.
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 164/2007 - Diário da República n.º 85/2007, Série I de 2007-05-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/164-2007-521260), em vigor a partir de 2007-06-01

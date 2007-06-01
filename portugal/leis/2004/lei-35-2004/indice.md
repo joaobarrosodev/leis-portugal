@@ -1090,9 +1090,9 @@
 
 [Artigo 412.º — Listas de árbitros](artigo-0412.md)
 
-[Artigo 413.º — Substituição de árbitros na composição do tribunal arbitral](artigo-0413.md)
-
 [Artigo 412.º-A — Constituição do tribunal arbitral](artigo-0412-a.md)
+
+[Artigo 413.º — Substituição de árbitros na composição do tribunal arbitral](artigo-0413.md)
 
 [Artigo 414.º — Substituição na lista de árbitros](artigo-0414.md)
 
