@@ -1,6 +1,6 @@
 ### 1. INFRA-ESTRUTURAS
 
-As infra-estruturas do sistema ferroviário transeuropeu de alta velocidade são as das linhas da rede transeuropeia de transportes identificadas na Decisão n.º 1692/96/CE do Parlamento Europeu e do Conselho, de 23 de Julho de 1996, sobre as orientações comunitárias para o desenvolvimento da rede transeuropeia de transportes ([^17^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#E0020)), ou incluídas nas eventuais actualizações dessa decisão resultantes da revisão prevista no seu artigo 21.º
+As infra-estruturas do sistema ferroviário transeuropeu de alta velocidade são as das linhas da rede transeuropeia de transportes identificadas na Decisão n.º 1692/96/CE do Parlamento Europeu e do Conselho, de 23 de Julho de 1996, sobre as orientações comunitárias para o desenvolvimento da rede transeuropeia de transportes ([^17^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#E0017)), ou incluídas nas eventuais actualizações dessa decisão resultantes da revisão prevista no seu artigo 21.º
 
 As linhas de alta velocidade compreendem:
 

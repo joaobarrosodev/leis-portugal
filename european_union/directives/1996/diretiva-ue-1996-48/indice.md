@@ -196,11 +196,23 @@
 
 ## ANEXO VI
 
-### SUBSISTEMAS
+### PROCEDIMENTO DE VERIFICAÇÃO DOS SUBSISTEMAS
 
-[VERIFICAÇÃO «CE»](anexo-vi/verificacao-ce.md)
+[1. INTRODUÇÃO](anexo-vi/1-introducao.md)
 
-[5. Vigilância](anexo-vi/5-vigilancia.md)
+[2. FASES](anexo-vi/2-fases.md)
+
+[3. CERTIFICADO](anexo-vi/3-certificado.md)
+
+[4. PROCESSO TÉCNICO](anexo-vi/4-processo-tecnico.md)
+
+[5. VIGILÂNCIA](anexo-vi/5-vigilancia.md)
+
+[6. DEPÓSITO](anexo-vi/6-deposito.md)
+
+[7. PUBLICAÇÃO](anexo-vi/7-publicacao.md)
+
+[8. LÍNGUA](anexo-vi/8-lingua.md)
 
 ## ANEXO VII
 
@@ -208,38 +220,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0001)) JO n.º C 134 de 17. 5. 1994, p. 6.
+> ([^1^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0001)) JO n.º C 134 de 17. 5. 1994, p. 6.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0002)) JO n.º C 397 de 31. 12. 1994, p. 8.
+> ([^2^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0002)) JO n.º C 397 de 31. 12. 1994, p. 8.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0003)) JO n.º C 210 de 14. 8. 1995, p. 38.
+> ([^3^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0003)) JO n.º C 210 de 14. 8. 1995, p. 38.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 19 de Janeiro de 1995 (JO n.º C 43 de 20. 2. 1995, p. 60), posição comum do Conselho de 8 de Dezembro de 1995 (JO n.º C 356 de 30. 12. 1995, p. 43) e decisão do Parlamento Europeu de 16 de Abril de 1996 (JO n.º C 141 de 13. 5. 1996, p. 48).
+> ([^4^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 19 de Janeiro de 1995 (JO n.º C 43 de 20. 2. 1995, p. 60), posição comum do Conselho de 8 de Dezembro de 1995 (JO n.º C 356 de 30. 12. 1995, p. 43) e decisão do Parlamento Europeu de 16 de Abril de 1996 (JO n.º C 141 de 13. 5. 1996, p. 48).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0005)) JO n.º C 33 de 8. 2. 1991, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0005)) JO n.º C 33 de 8. 2. 1991, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0006)) JO n.º L 237 de 24. 8. 1991, p. 25.
+> ([^6^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0006)) JO n.º L 237 de 24. 8. 1991, p. 25.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0007)) JO n.º L 175 de 5. 7. 1985, p. 40.
+> ([^7^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0007)) JO n.º L 175 de 5. 7. 1985, p. 40.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0008)) Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação de procedimentos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações (JO n.º L 199 de 9. 8. 1993, p. 84), com a redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^8^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0008)) Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação de procedimentos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações (JO n.º L 199 de 9. 8. 1993, p. 84), com a redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0009)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO n.º L 220 de 30. 8. 1993, p. 23).
+> ([^9^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0009)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO n.º L 220 de 30. 8. 1993, p. 23).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0013)) JO L 164 de 30.4.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0010)) JO L 164 de 30.4.2004, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0014)) JO L 225 de 12.8.1998, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0011)) JO L 225 de 12.8.1998, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0015)) JO L 204 de 21.7.1998, p. 37. Directiva alterada pela Directiva 98/48/CE (JO L 217 de 5.8.1998, p. 18).
+> ([^12^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0012)) JO L 204 de 21.7.1998, p. 37. Directiva alterada pela Directiva 98/48/CE (JO L 217 de 5.8.1998, p. 18).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0016)) JO L 164 de 30.4.2004, p. 44.
+> ([^13^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0013)) JO L 164 de 30.4.2004, p. 44.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0017)) JO L 75 de 15.3.2001, p. 29. Directiva alterada pela Decisão 2002/844/CE da Comissão (JO L 289 de 26.10.2002, p. 30).
+> ([^14^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0014)) JO L 75 de 15.3.2001, p. 29. Directiva alterada pela Decisão 2002/844/CE da Comissão (JO L 289 de 26.10.2002, p. 30).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^15^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0015)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0019)) JO L 110 de 20.4.2001, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0016)) JO L 110 de 20.4.2001, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0020)) JO L 228 de 9.9.1996, p. 1. Decisão alterada pela Decisão n.º 1346/2001/CE (JO L 185 de 6.7.2001, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0017)) JO L 228 de 9.9.1996, p. 1. Decisão alterada pela Decisão n.º 1346/2001/CE (JO L 185 de 6.7.2001, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#src.E0021)) JO L 143 de 27.6.1995, p. 70. Directiva alterada pela Directiva 2001/13/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 26).
+> ([^18^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#src.E0018)) JO L 143 de 27.6.1995, p. 70. Directiva alterada pela Directiva 2001/13/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 26).

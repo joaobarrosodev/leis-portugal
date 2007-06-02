@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. Os projectos de ETI e as alterações posteriores das ETI devem ser elaborados mediante mandato da Comissão, nos termos do n.º 2 do artigo 21.º A sua elaboração deve ser feita sob a responsabilidade da Agência, em conformidade com os artigos 3.º e 12.º do Regulamento (CE) n.º 881/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que institui a Agência Ferroviária Europeia («regulamento relativo à Agência») ([^10^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#E0013)), e em cooperação com os grupos de trabalho mencionados nesses artigos.
+1. Os projectos de ETI e as alterações posteriores das ETI devem ser elaborados mediante mandato da Comissão, nos termos do n.º 2 do artigo 21.º A sua elaboração deve ser feita sob a responsabilidade da Agência, em conformidade com os artigos 3.º e 12.º do Regulamento (CE) n.º 881/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que institui a Agência Ferroviária Europeia («regulamento relativo à Agência») ([^10^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#E0010)), e em cooperação com os grupos de trabalho mencionados nesses artigos.
 
 As ETI serão adoptadas e revistas nos termos do n.º 2 do artigo 21.º As ETI são publicadas pela Comissão no *Jornal Oficial da União Europeia*.
 
@@ -26,4 +26,4 @@ A lista das associações e organizações a consultar será elaborada pelo comi
 
 Para o efeito, os parceiros sociais devem ser consultados antes de o projecto de ETI ser submetido, para aprovação ou revisão, à apreciação do comité referido no artigo 21.º
 
-Os parceiros sociais serão consultados no âmbito do Comité de Diálogo Sectorial instituído em conformidade com a Decisão 98/500/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/e3ae1daa-5b01-4f13-b8fd-3ebdad10f5cb.0017.03/DOC_1#E0014)), e devem dar parecer no prazo de três meses.
+Os parceiros sociais serão consultados no âmbito do Comité de Diálogo Sectorial instituído em conformidade com a Decisão 98/500/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/a139f8c7-c262-4c1b-9e6e-06d468ff305b.0018.03/DOC_1#E0011)), e devem dar parecer no prazo de três meses.
