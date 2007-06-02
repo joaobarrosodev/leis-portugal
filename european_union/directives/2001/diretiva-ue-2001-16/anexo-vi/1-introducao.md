@@ -1,7 +1,7 @@
 ### 1. INTRODUÇÃO
 
-A verificação «CE» é o processo através do qual um organismo notificado verifica e atesta, a pedido da entidade adjudicante ou do seu mandatário estabelecido na Comunidade, que um subsistema está conforme:
+A verificação «CE» é o processo pelo qual um organismo notificado verifica e atesta que um subsistema:
 
-— com as disposições da directiva,
+— satisfaz as disposições da directiva;
 
-— com as outras disposições regulamentares aplicáveis no respeito do Tratado e pode ser colocado em serviço.
+— satisfaz as outras disposições regulamentares decorrentes do Tratado e pode ser colocado em serviço.

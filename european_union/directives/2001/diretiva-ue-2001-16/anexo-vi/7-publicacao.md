@@ -2,8 +2,8 @@
 
 Cada organismo notificado deve publicar periodicamente as informações pertinentes relativas a:
 
-— pedidos de verificação «CE» recebidos,
+— pedidos de verificação «CE» recebidos;
 
-— certificados de conformidade emitidos,
+— declarações de verificação intermédia (DVI) emitidas ou recusadas;
 
-— certificados de conformidade recusados.
+— certificados de verificação emitidos ou recusados.

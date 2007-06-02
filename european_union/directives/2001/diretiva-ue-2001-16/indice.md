@@ -258,34 +258,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0001)) JO C 89E de 28.3.2000, p. 11.
+> ([^1^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0001)) JO C 89E de 28.3.2000, p. 11.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0002)) JO C 204 de 18.7.2000, p. 13.
+> ([^2^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0002)) JO C 204 de 18.7.2000, p. 13.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0003)) JO C 317 de 6.11.2000, p. 22.
+> ([^3^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0003)) JO C 317 de 6.11.2000, p. 22.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 106), posição comum do Conselho de 10 de Novembro de 2000 (JO C 23 de 24.1.2001, p. 15) e decisão do Parlamento Europeu de 13 de Fevereiro de 2001.
+> ([^4^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 106), posição comum do Conselho de 10 de Novembro de 2000 (JO C 23 de 24.1.2001, p. 15) e decisão do Parlamento Europeu de 13 de Fevereiro de 2001.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0005)) JO L 235 de 17.9.1996, p. 6.
+> ([^5^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0005)) JO L 235 de 17.9.1996, p. 6.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0006)) JO L 237 de 24.8.1991, p. 25.
+> ([^6^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0006)) JO L 237 de 24.8.1991, p. 25.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0007)) Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações (JO L 199 de 9.8.1993, p. 84). Directiva com a última redacção que lhe foi dada pela Directiva 98/4/CE do Parlamento Europeu e do Conselho (JO L 101 de 1.4.1998, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0007)) Directiva 93/38/CEE do Conselho, de 14 de Junho de 1993, relativa à coordenação dos processos de celebração de contratos nos sectores da água, da energia, dos transportes e das telecomunicações (JO L 199 de 9.8.1993, p. 84). Directiva com a última redacção que lhe foi dada pela Directiva 98/4/CE do Parlamento Europeu e do Conselho (JO L 101 de 1.4.1998, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0008)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO L 220 de 30.8.1993, p. 23).
+> ([^8^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0008)) Decisão 93/465/CEE do Conselho, de 22 de Julho de 1993, relativa aos módulos referentes às diversas fases dos procedimentos de avaliação da conformidade e às regras de aposição e de utilização da marcação «CE» de conformidade, destinados a ser utilizados nas directivas de harmonização técnica (JO L 220 de 30.8.1993, p. 23).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^9^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0013)) JO L 164 de 30.4.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0010)) JO L 164 de 30.4.2004, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0014)) JO L 225 de 12.8.1998, p. 27.
+> ([^11^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0011)) JO L 225 de 12.8.1998, p. 27.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0015)) JO L 164 de 30.4.2004, p. 44.
+> ([^12^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0012)) JO L 164 de 30.4.2004, p. 44.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0016)) JO L 75 de 15.3.2001, p. 29. Directiva alterada pela Decisão 2002/844/CE da Comissão (JO L 289 de 26.10.2002, p. 30).
+> ([^13^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0013)) JO L 75 de 15.3.2001, p. 29. Directiva alterada pela Decisão 2002/844/CE da Comissão (JO L 289 de 26.10.2002, p. 30).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0017)) JO L 164 de 30.4.2004, p. 114.
+> ([^14^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0014)) JO L 164 de 30.4.2004, p. 114.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0018)) JO L 228 de 9.9.1996, p. 1. Decisão alterada pela Decisão n.º 1346/2001/CE (JO L 85 de 24.3.2001, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0015)) JO L 228 de 9.9.1996, p. 1. Decisão alterada pela Decisão n.º 1346/2001/CE (JO L 85 de 24.3.2001, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b525d69e-0b99-4660-8250-d9eeb74f7467.0017.03/DOC_1#src.E0019)) JO L 143 de 27.6.1995, p. 70. Directiva alterada pela Directiva 2001/13/CE (JO L 75 de 15.3.2001, p. 26).
+> ([^16^](http://publications.europa.eu/resource/cellar/eedc1226-2e9c-47dd-9692-3d67fd0e345c.0018.03/DOC_1#src.E0016)) JO L 143 de 27.6.1995, p. 70. Directiva alterada pela Directiva 2001/13/CE (JO L 75 de 15.3.2001, p. 26).
