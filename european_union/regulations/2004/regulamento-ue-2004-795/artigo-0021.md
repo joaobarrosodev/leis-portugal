@@ -6,6 +6,8 @@ No entanto, no caso de investimentos que consistam na plantação de oliveiras n
 
 Relativamente aos investimentos no sector do açúcar, a data referida no primeiro parágrafo é 3 de Março de 2006.
 
+Relativamente aos investimentos no sector das bananas, a data referida no primeiro parágrafo é 1 de Janeiro de 2007.
+
 2. Os investimentos devem estar previstos num plano ou num programa que tenha sido iniciado até [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 15 de Maio de 2004**◄**. O plano ou programa será comunicado pelo agricultor à autoridade competente do Estado-Membro.
 
 Quando não existam um plano ou programas escritos, os Estados-Membros podem ter em conta outras provas objectivas dos investimentos.
@@ -13,6 +15,8 @@ Quando não existam um plano ou programas escritos, os Estados-Membros podem ter
 No entanto, relativamente aos investimentos referidos no n.º 1, segundo parágrafo, a execução do plano ou programa deve terminar até 31 de Dezembro de 2006.
 
 Relativamente aos investimentos no sector do açúcar, a data referida no primeiro parágrafo é 3 de Março de 2006.
+
+Relativamente aos investimentos no sector das bananas, a data referida no primeiro parágrafo é 1 de Janeiro de 2007.
 
 3. O aumento da capacidade de produção dirá apenas respeito aos sectores para os quais um pagamento directo constante do anexo VI do Regulamento (CE) n.º 1782/2003 teria sido concedido durante o período de referência, tendo em conta a aplicação das possibilidades previstas nos artigos 66.º a 70.º desse regulamento.
 
@@ -23,6 +27,8 @@ Para efeitos da aplicação do presente artigo, não será tida em conta, em cas
 4. Para efeitos da aplicação do n.º 1, um arrendamento a longo prazo por seis ou mais anos iniciado até 15 de Maio de 2004 será considerado uma compra de terras ou um investimento na capacidade de produção.
 
 Relativamente aos investimentos no sector do açúcar, a data referida no primeiro parágrafo é 3 de Março de 2006.
+
+Relativamente aos arrendamentos a longo prazo no sector das bananas, a data referida no primeiro parágrafo é 1 de Janeiro de 2007.
 
 5. Sempre que um agricultor já possua direitos ao pagamento, em caso de compra ou de arrendamento a longo prazo, o número de direitos ao pagamento será calculado com base nos hectares comprados ou arrendados e, no caso de outros investimentos, o valor total dos direitos ao pagamento existentes pode ser aumentado, no limite do montante de referência mencionado no n.º 1.
 

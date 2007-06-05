@@ -4,25 +4,22 @@ Para efeitos do título III do Regulamento (CE) n.º 1782/2003 e do presente reg
 
 a) «Superfície agrícola»: a superfície total das terras aráveis, pastagens permanentes e culturas permanentes;
 
-b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/4170b8b1-3959-4992-8996-891f8945636b.0016.03/DOC_1#E0002));
+b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#E0002));
 
-c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros definidos no Anexo I, ponto G/05, da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/4170b8b1-3959-4992-8996-891f8945636b.0016.03/DOC_1#E0003)), e a talhadia de rotação curta (código NC Ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
+c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros definidos no Anexo I, ponto G/05, da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#E0003)), e a talhadia de rotação curta (código NC Ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
 
 d) «Culturas plurianuais»: as culturas e viveiros dos seguintes produtos:
 
-Código NC
-
-0709 10 00 Alcachofras
-
-0709 20 00 Espargos
-
-0709 90 90 Ruibarbos
-
-0810 20 Framboesas, amoras, incluídas as silvestres, e amoras-framboesas
-
-0810 30 Groselhas, incluindo o *cassis*
-
-0810 40 Airelas, mirtilos e outras frutas do género *Vaccinium*
+| Código NC |  |
+| --- | --- |
+| 0709 10 00 | Alcachofras |
+| 0709 20 00 | Espargos |
+| 0709 90 90 | Ruibarbos |
+| 0810 20 | Framboesas, amoras, incluídas as silvestres, e amoras-framboesas |
+| 0810 30 | Groselhas, incluindo o *cassis* |
+| 0810 40 | Airelas, mirtilos e outras frutas do género *Vaccinium* |
+| [▼M11](http://publications.europa.eu/resource/celex/32007R0373) |  |
+| 1212 99 20 | Cana-de-açúcar |
 
 e) «Pastagens permanentes»: as «pastagens permanentes» na acepção do ponto 2 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄**;
 
