@@ -1,0 +1,7 @@
+###### Artigo 7.º — Complementaridade, coerência e conformidade
+
+1. O Fundo intervém em complemento das acções nacionais, regionais e locais, nelas integrando as prioridades da Comunidade.
+
+2. A Comissão e os Estados-Membros garantem a coerência da assistência do Fundo e dos Estados-Membros com as actividades, as políticas e as prioridades da Comunidade. Esta coerência deve ser indicada, em especial, no programa plurianual referido no artigo 18.º
+
+3. As operações financiadas pelo Fundo devem ser conformes com as disposições do Tratado e dos actos aprovados ao abrigo deste último.
