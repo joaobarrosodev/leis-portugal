@@ -16,16 +16,18 @@ d) À sua capacidade para utilizar os dados relativos às realizações zootécn
 
 3. Ter estabelecido as disposições relativas:
 
-a) À definição das características da raça (ou raças),
+a) À definição das características da raça, incluindo o nome da raça;
 
-b) Ao sistema de identificação dos animais,
+b) À identificação e ao registo dos animais, em conformidade com o sistema e o conteúdo da base de dados requerida nos termos do Regulamento (CE) n.º 1760/2000 ([^2^](http://publications.europa.eu/resource/cellar/7b2ecc9d-177c-46ef-b0bc-3ad1a7de4b3b.0018.03/DOC_1#E0002)) e das regras adoptadas para a sua execução;
 
-c) Ao sistema de registo das genalogias,
+c) Ao sistema de registo das genealogias;
 
-d) À definição dos seus objectivos de criação,
+d) À definição dos seus objectivos de criação os quais, no caso da constituição de um livro genealógico para uma nova raça, incluem as circunstâncias pormenorizadas da criação da nova raça;
 
-e) Ao sistema de utilização dos dados zootécnicos,
+e) Aos sistemas de utilização dos dados relativos ao desempenho dos animais;
 
-f) À divisão do livro genealógico, se houver várias modalidades de inscrição dos animais no livro, ou várias modalidades de classificação dos animais inscritos no livro;
+f) À divisão do livro genealógico, caso haja diversas condições de inscrição dos animais no livro ou diversos procedimentos de classificação dos animais nele inscritos.
 
 4. Dispor de um regulamento interno adoptado em conformidade com os respectivos estatutos, e que preveja, nomeadamente, a ausência de discriminação entre os seus aderentes.
+
+---

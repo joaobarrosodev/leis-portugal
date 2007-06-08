@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 As autoridades do Estado-membro em causa devem reconhecer oficialmente toda e qualquer organização ou associação de criadores que mantenha ou crie livros genealógicas, se essa organização ou associação corresponder às condições previstas no anexo.
 

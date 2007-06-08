@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-05-12 | eu:celex:31984D0247:por |
+| 2007-06-08 | DECISÃO DA COMISSÃO de 29 de Maio de 2007 |

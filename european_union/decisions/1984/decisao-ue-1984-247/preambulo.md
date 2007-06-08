@@ -1,6 +1,6 @@
-**84/247/CEE: Decisão da Comissão, de 27 de Abril de 1984, que determina os critérios de reconhecimento das organizações e associações de criadores que criem ou mantenham livros genealógicos para bovinos reprodutores de raça pura** *Jornal Oficial nº L 125 de 12/05/1984 p. 0058 - 0059 Edição especial finlandesa: Capítulo 3 Fascículo 17 p. 0126 Edição especial espanhola: Capítulo 03 Fascículo 30 p. 0167 Edição especial sueca: Capítulo 3 Fascículo 17 p. 0126 Edição especial portuguesa: Capítulo 03 Fascículo 30 p. 0167*
+de 27 de Abril de 1984
 
-DECISÃO DA COMISSÃO de 27 de Abril de 1984 que determina os critérios de reconhecimento das organizações e associações de criadores que criem ou mantenham livros genealógicos para bovinos reprodutores de raça pura
+que determina os critérios de reconhecimento das organizações e associações de criadores que criem ou mantenham livros genealógicos para bovinos reprodutores de raça pura
 
 (84/247/CEE)
 
@@ -8,9 +8,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
 
-Tendo em conta a Directiva 77/504/CEE do Conselho, de 25 de Julho de 1977, relativa a animais da espécie bovina reprodutores de raça pura (1), com a última redacção que lhe foi dada pelo Acto de Adesão da Grécia e, nomeadamente, o no 1, segundo e terceiro travessões do seu artigo 6o,
+Tendo em conta a Directiva 77/504/CEE do Conselho, de 25 de Julho de 1977, relativa a animais da espécie bovina reprodutores de raça pura ([^1^](http://publications.europa.eu/resource/cellar/7b2ecc9d-177c-46ef-b0bc-3ad1a7de4b3b.0018.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Acto de Adesão da Grécia e, nomeadamente, o n.º 1, segundo e terceiro travessões do seu artigo 6.º,
 
-Considerando que, por força do no 1, segundo e terceiro travessões, do artigo 6o da Directiva 77/504/CEE, compete à Comissão, de acordo com o procedimento previsto no artigo 8o da referida directiva, determinar os critérios de reconhecimento das organizações e das associações de criadores, bem como os critérios para a criação de livros genealógicos;
+Considerando que, por força do n.º 1, segundo e terceiro travessões, do artigo 6.º da Directiva 77/504/CEE, compete à Comissão, de acordo com o procedimento previsto no artigo 8.º da referida directiva, determinar os critérios de reconhecimento das organizações e das associações de criadores, bem como os critérios para a criação de livros genealógicos;
 
 Considerando que em todos os Estados-membros, actualmente com excepção da Grécia, os livros genealógicos são mantidos ou criados por organizações e associações de criadores; que, por consequência, importa determinar os critérios de reconhecimento das organizações e associações de criadores que mantenham ou criem livros genealógicos;
 
