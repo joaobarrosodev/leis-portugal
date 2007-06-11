@@ -76,7 +76,9 @@ a) Seja proprietária da parcela a plantar com vinha ou possua título válido p
 
 b) Respeite as disposições de incidência ambiental previstas na legislação em vigor, no que se refere a áreas protegidas e Rede Natura;
 
-c) Não tenha apresentado pedido de desistência de qualquer candidatura aprovada relativa à campanha de 2005-2006.
+c) (Revogada.)
+
+> Revogado pelo/a [Portaria n.º 735/2006](https://diariodarepublica.pt/dr/detalhe/portaria/735-2006-539217), publicado em 2006-07-25, com efeitos a partir de 2006-05-11.
 
 9.º Podem também candidatar-se ao regime de apoio as entidades proponentes de projectos de emparcelamento, no âmbito do Decreto-Lei n.º 103/90, de 22 de Março.
 
@@ -128,9 +130,11 @@ c) Por ordem cronológica da data de recepção da candidatura.
 
 19.º As candidaturas contratadas em cada campanha vitivinícola devem:
 
-a) Encontrar-se integralmente executadas até 30 de Abril da campanha em causa e serem objecto do correspondente pedido de pagamento das ajudas até àquela data; ou
+a) Encontrar-se integralmente executadas até 31 de Maio de 2007 e serem objecto do correspondente pedido de pagamento das ajudas e da compensação financeira por perda de receita, sendo o caso, até àquela data; ou
 
-b) Ser objecto, após o início da sua execução, de um pedido de pagamento antecipado das ajudas até 30 de Abril da campanha em causa, mediante a prestação de uma garantia bancária, sem prazo, a favor do IFADAP, de montante igual a 120% do valor das ajudas previstas para a medida específica em causa, devendo esta encontrar-se integralmente executada até ao final da segunda campanha seguinte à da aprovação da candidatura;
+b) Ser objecto, após o início da sua execução, de um pedido de pagamento antecipado das ajudas e da compensação financeira por perda de receita, sendo o caso, a efectuar até 15 de Junho de 2007, mediante a prestação de uma garantia bancária, sem prazo, a favor do IFAP, de montante igual a 120% do valor das ajudas previstas para a medida específica em causa, devendo esta encontrar-se integralmente executada até 31 de Julho de 2009;
+
+> Alterado pelo/a [Portaria n.º 691/2007](https://diariodarepublica.pt/dr/detalhe/portaria/691-2007-638147), publicado em 2007-06-06.
 
 c) Cumprir o disposto na alínea b), no caso das candidaturas que contemplem a utilização de porta-enxertos.
 
