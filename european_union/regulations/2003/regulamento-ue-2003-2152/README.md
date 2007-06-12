@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-12-11 | Regulamento (CE) n.° 2152/2003 do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003 |
+| 2007-06-12 | leis-portugal (ato por identificar) |
