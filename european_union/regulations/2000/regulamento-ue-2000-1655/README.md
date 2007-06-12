@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-07-28 | Regulamento (CE) n° 1655/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000 |
 | 2004-10-08 | REGULAMENTO (CE) N. o 788/2004 e mais 1 ato |
+| 2007-06-12 | leis-portugal (ato por identificar) |
