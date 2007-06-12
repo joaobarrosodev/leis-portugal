@@ -1,13 +1,15 @@
 ###### Artigo 54.º — Orçamento
 
-1 - O orçamento da CDO será consolidado e conterá três capítulos referentes, respectivamente, ao conselho directivo, à Secção de Lisboa e à Secção do Porto.
+1 - (Revogado.)
 
-2 - A configuração do orçamento da CDO permitirá verificar, em cada rubrica e em cada total ou subtotal das receitas e das despesas, a divisão orçamental onde são geradas as receitas e aplicadas as despesas.
+2 - A configuração do orçamento da CDO permite verificar, em cada rubrica e em cada total ou subtotal das receitas e das despesas, a divisão orçamental onde são geradas as receitas e aplicadas as despesas.
 
-3 - A proposta de orçamento consolidado a submeter à aprovação da assembleia geral resultará da integração do projecto de orçamento dos órgãos nacionais, a elaborar pelo conselho directivo, e dos projectos de orçamento dos órgãos regionais, a elaborar pelas direcções de secção.
+3 - (Revogado.)
 
-4 - O conselho deontológico e fiscalizador nacional deve juntar o seu parecer ao projecto de orçamento dos órgãos nacionais e à proposta de orçamento consolidado da CDO, e os conselhos deontológicos e fiscalizadores das secções devem juntar os seus pareceres aos projectos de orçamento das respectivas secções.
+4 - O conselho deontológico e fiscalizador deve juntar o seu parecer ao projecto de orçamento da CDO.
 
-5 - O conselho directivo e as direcções de secção podem apresentar à assembleia geral extraordinária e às assembleias de secção extraordinárias os orçamentos suplementares que julguem convenientes.
+5 - O conselho directivo pode apresentar à assembleia geral os orçamentos suplementares que julgue convenientes.
 
-6 - O conselho directivo e as direcções de secção elaboram o regulamento anual de execução financeira.
+6 - O conselho directivo elabora anualmente o regulamento de execução financeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

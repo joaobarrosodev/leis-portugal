@@ -1,19 +1,23 @@
-###### Artigo 21.º — Composição
+###### Artigo 21.º — Composição do conselho directivo
 
 1 - O conselho directivo é composto por:
 
-a) Um presidente;
+a) Presidente da CDO;
 
-b) Dois secretários;
+b) Um vice-presidente da área da secção de Lisboa;
 
-c) O presidente da direcção da Secção de Lisboa;
+c) Um vice-presidente da área da secção do Porto;
 
-d) O presidente da direcção da Secção do Porto.
+d) Um vogal da área da secção de Lisboa;
 
-2 - O presidente e os secretários são eleitos em assembleia geral, sendo os restantes lugares do conselho directivo preenchidos por inerência pelas direcções das Secções de Lisboa e do Porto.
+e) Um vogal da área da secção do Porto.
 
-3 - O cargo de tesoureiro é exercido por um membro do conselho directivo para o efeito designado.
+2 - Na sua primeira reunião, o conselho directivo elege, de entre os vogais, um tesoureiro.
 
-4 - No caso de impedimento ou vacatura do lugar de presidente, este é substituído pelo presidente da direcção da secção que o conselho directivo para o efeito designar.
+3 - Pode ainda participar nas reuniões do conselho directivo, sem direito a voto e quando para o efeito for convocado, o último presidente do conselho directivo ou da CDO.
 
-5 - O presidente tem voto de qualidade e representa a CDO em juízo e fora dele.
+4 - (Revogado.)
+
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

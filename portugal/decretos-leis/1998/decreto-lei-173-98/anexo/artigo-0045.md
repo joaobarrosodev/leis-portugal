@@ -4,4 +4,6 @@
 
 2 - As questões devem ser formuladas com clareza e para respostas de sim ou não.
 
-3 - As questões referentes a matérias que o presente Estatuto cometa à competência deliberativa de qualquer órgão nacional só podem ser submetidas a referendo mediante autorização desse órgão.
+3 - (Revogado)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)

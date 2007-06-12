@@ -1,25 +1,33 @@
 ###### Artigo 26.º — Competências
 
-1 - Ao conselho deontológico e fiscalizador nacional compete:
+1 - Ao conselho deontológico e fiscalizador compete:
 
-a) Orientar, fiscalizar e disciplinar a actividade profissional dos despachantes oficiais;
+a) Orientar, fiscalizar e disciplinar, no âmbito deontológico, a actividade profissional dos despachantes oficiais;
 
 b) Fiscalizar e dar parecer sobre as contas do conselho directivo, em especial, e as contas da CDO, em geral;
 
-c) Mandar publicar todos os documentos que julgue necessário divulgar pelos despachantes oficiais para o exercício da sua actividade profissional;
+c) Publicar todos os documentos respeitantes à deontologia profissional;
 
 d) Promover e difundir o respeito pelas normas éticas da profissão;
 
-e) Analisar os problemas decorrentes do exercício da actividade profissional;
+e) Analisar os problemas deontológicos decorrentes da actividade profissional;
 
 f) Fiscalizar o comportamento deontológico dos órgãos da CDO e dos respectivos titulares;
 
 g) Exercer o poder disciplinar sobre os titulares dos órgãos da CDO;
 
-h) Decidir os recursos interpostos das deliberações do conselho deontológico e fiscalizador de secção;
+h) (Revogada.)
 
-i) Conhecer dos recursos relativos às decisões da assembleia de secção e da direcção regional.
+i) (Revogada.)
 
-2 - O conselho deontológico e fiscalizador nacional pode contratar profissionais para o auxiliarem no exercício das suas funções fiscalizadoras, não podendo os contratos exceder o prazo restante do mandato dos titulares do conselho.
+j) Mandar proceder aos inquéritos que entenda por convenientes;
 
-3 - O conselho deontológico e fiscalizador nacional pode fazer-se representar por um dos seus membros nas reuniões do conselho directivo, sem direito a voto.
+l) Fiscalizar a utilização das contas modelo;
+
+m) Elaborar o seu regulamento interno.
+
+2 - O conselho deontológico e fiscalizador pode contratar profissionais para o auxiliarem no exercício das suas funções, não podendo os contratos exceder o prazo restante do mandato dos respectivos membros.
+
+3 - O conselho deontológico e fiscalizador pode fazer-se representar por um dos seus membros nas reuniões do conselho directivo, sem direito a voto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

@@ -16,7 +16,7 @@
 
 [Artigo 1.º — Natureza e sede](anexo/artigo-0001.md)
 
-[Artigo 2.º — Secções regionais e delegações](anexo/artigo-0002.md)
+[Artigo 2.º — Secções e delegações](anexo/artigo-0002.md)
 
 [Artigo 3.º — Atribuições](anexo/artigo-0003.md)
 
@@ -60,17 +60,23 @@
 
 [Artigo 20.º — Apoio administrativo](anexo/artigo-0020.md)
 
-#### Secção III — Conselho directivo
+[Artigo 20.º-A — Presidente da CDO](anexo/artigo-0020-a.md)
 
-[Artigo 21.º — Composição](anexo/artigo-0021.md)
+#### Secção III — Presidente da CDO e conselho directivo
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
+
+[Artigo 21.º — Composição do conselho directivo](anexo/artigo-0021.md)
 
 [Artigo 22.º — Sede](anexo/artigo-0022.md)
 
-[Artigo 23.º — Competências](anexo/artigo-0023.md)
+[Artigo 23.º — Competências do conselho directivo](anexo/artigo-0023.md)
 
 [Artigo 24.º — Reuniões e deliberações](anexo/artigo-0024.md)
 
-#### Secção IV — Conselho deontológico e fiscalizador nacional
+#### Secção IV — Conselho deontológico e fiscalizador
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
 
 [Artigo 25.º — Composição](anexo/artigo-0025.md)
 
@@ -79,6 +85,8 @@
 [Artigo 27.º — Reuniões e deliberações](anexo/artigo-0027.md)
 
 #### Secção V — Assembleias de secção
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
 
 [Artigo 28.º — Composição](anexo/artigo-0028.md)
 
@@ -92,6 +100,8 @@
 
 #### Secção VI — Direcções de secção
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
+
 [Artigo 33.º — Composição](anexo/artigo-0033.md)
 
 [Artigo 34.º — Sede](anexo/artigo-0034.md)
@@ -102,13 +112,29 @@
 
 #### Secção VII — Conselhos deontológicos e fiscalizadores das secções
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
+
 [Artigo 37.º — Composição](anexo/artigo-0037.md)
 
 [Artigo 38.º — Competências](anexo/artigo-0038.md)
 
 [Artigo 39.º — Reuniões e deliberações](anexo/artigo-0039.md)
 
-### Capítulo III — Eleições
+### Capítulo III — Secções e estruturas de apoio
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12
+
+[Artigo 39.º-A — Gestão das secções](anexo/artigo-0039-a.md)
+
+[Artigo 39.º-B — Instalações](anexo/artigo-0039-b.md)
+
+[Artigo 39.º-C — Funções](anexo/artigo-0039-c.md)
+
+[Artigo 39.º-D — Director executivo](anexo/artigo-0039-d.md)
+
+### Capítulo IV — Eleições
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 [Artigo 40.º — Eleições](anexo/artigo-0040.md)
 
@@ -120,7 +146,9 @@
 
 [Artigo 44.º — Votação](anexo/artigo-0044.md)
 
-### Capítulo IV — Referendos internos
+### Capítulo V — Referendos internos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 [Artigo 45.º — Objecto](anexo/artigo-0045.md)
 
@@ -128,7 +156,9 @@
 
 [Artigo 47.º — Efeitos](anexo/artigo-0047.md)
 
-### Capítulo V — Regime financeiro
+### Capítulo VI — Regime financeiro
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 #### Secção I — Disposições gerais
 
@@ -144,7 +174,7 @@
 
 #### Secção II — Orçamento e contas
 
-[Artigo 53.º — Anualidade e aprovação](anexo/artigo-0053.md)
+[Artigo 53.º — Anualidade](anexo/artigo-0053.md)
 
 [Artigo 54.º — Orçamento](anexo/artigo-0054.md)
 
@@ -156,7 +186,9 @@
 
 [Artigo 58.º — Divulgação](anexo/artigo-0058.md)
 
-### Capítulo VI — Direitos, deveres e incompatibilidades dos despachantes oficiais
+### Capítulo VII — Direitos, deveres e incompatibilidades dos despachantes oficiais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 #### Secção I — Direitos e deveres
 
@@ -172,11 +204,15 @@
 
 [Artigo 63.º — Impedimentos de elegibilidade](anexo/artigo-0063.md)
 
-### Capítulo VII — Requisitos para inscrição na CDO
+### Capítulo VIII — Requisitos para inscrição na CDO
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 [Artigo 64.º — Inscrição na CDO](anexo/artigo-0064.md)
 
-### Capítulo VIII — Acção disciplinar
+### Capítulo IX — Acção disciplinar
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
 
 [Artigo 65.º — Responsabilidade disciplinar](anexo/artigo-0065.md)
 

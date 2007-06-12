@@ -17,3 +17,5 @@ f) Submeter à assembleia de secção o orçamento e as contas da secção refer
 g) Executar as deliberações do conselho deontológico e fiscalizador da secção, em matéria disciplinar;
 
 h) Nomear despachantes oficiais para a realização de actividades sociais ou profissionais, de acordo com uma escala previamente elaborada.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

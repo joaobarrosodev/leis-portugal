@@ -1,21 +1,19 @@
 ###### Artigo 4.º — Órgãos
 
-1 - São órgãos nacionais da CDO:
+1 - São órgãos da CDO:
 
 a) A assembleia geral;
 
-b) O conselho directivo;
+b) O presidente da CDO;
 
-c) O conselho deontológico e fiscalizador nacional.
+c) O conselho directivo;
 
-2 - São órgãos regionais da CDO:
+d) O conselho deontológico e fiscalizador.
 
-a) As assembleias de secção;
+2 - (Revogado.)
 
-b) As direcções de secção;
+3 - (Revogado.)
 
-c) Os conselhos deontológicos e fiscalizadores de secção.
+4 - (Revogado.)
 
-3 - Aos órgãos nacionais compete estabelecer e desenvolver as relações internacionais e com o poder central, e com os serviços centrais da Direcção-Geral das Alfândegas e dos Impostos sobre o Consumo (DGAIEC), bem como tratar das demais matérias respeitantes aos despachantes oficiais.
-
-4 - Aos órgãos regionais compete estabelecer e desenvolver as relações com o poder regional e local e com os serviços periféricos da DGAIEC, bem como tratar das demais matérias respeitantes aos despachantes da secção respectiva.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

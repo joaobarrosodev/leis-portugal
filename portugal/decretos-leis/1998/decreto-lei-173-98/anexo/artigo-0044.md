@@ -1,11 +1,17 @@
 ###### Artigo 44.º — Votação
 
-1 - O voto pode ser exercido pessoalmente ou por correspondência.
+1 - O voto pode ser exercido presencialmente, por correspondência ou por via electrónica.
 
-2 - A votação é feita, quer para os órgãos nacionais, quer para os órgãos regionais, na sede da secção a que o despachante oficial pertence.
+2 - O voto presencial é feito na sede da CDO e nas instalações das secções a que o despachante oficial pertencer.
 
-3 - Os eleitores cujo domicílio profissional não esteja situado no local onde se efectua a votação podem votar por correspondência.
+3 - (Revogado.)
 
-4 - Para efeito do disposto no número anterior, o voto é encerrado num sobrescrito em branco e incluído noutro dirigido ao presidente da assembleia geral e enviado para o local onde a mesma decorrer, através de correio registado ou por intermédio de outro despachante oficial que vá participar na assembleia.
+4 - O acto de votação presencial na secção do Porto é fiscalizado pelo membro da mesa da assembleia geral e pelos dois membros do conselho deontológico e fiscalizador da área daquela secção.
 
-5 - Apenas são considerados os votos por correspondência que chegaram ao presidente, nas condições atrás referidas e até ao início dos trabalhos de apuramento da votação.
+5 - Para efeito do voto por correspondência, o voto é encerrado num sobrescrito em branco e incluído noutro dirigido ao presidente da mesa da assembleia geral e enviado para o local onde a mesma decorrer através de correio registado ou por intermédio de outro despachante oficial que vá participar na assembleia.
+
+6 - Apenas são considerados os votos por correspondência que chegaram ao presidente, nas condições atrás referidas e até ao início dos trabalhos de apuramento da votação.
+
+7 - O voto pode ainda ser exercido por via electrónica nas condições que a assembleia geral definir.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101), em vigor a partir de 2007-06-12

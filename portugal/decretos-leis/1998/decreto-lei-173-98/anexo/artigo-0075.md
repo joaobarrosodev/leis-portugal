@@ -2,6 +2,8 @@
 
 1 - Finda a instrução, o processo é presente ao conselho deontológico e fiscalizador nacional ou de secção, consoante o caso, para julgamento, sendo lavrado e assinado o respectivo acórdão.
 
-2 - As penas de suspensão de 2 a 10 anos só podem ser aplicadas mediante decisão que obtenha dois terços dos votos de todos os membros do conselho deontológico e fiscalizador nacional ou de secção, consoante o caso.
+2 - (Revogado)
 
-3 - Das deliberações do conselho deontológico e fiscalizador de secção cabe recurso para o conselho deontológico e fiscalizador nacional.
+3 - (Revogado)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 228/2007 - Diário da República n.º 111/2007, Série I de 2007-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2007-639101)
