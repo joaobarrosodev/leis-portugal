@@ -1,9 +1,7 @@
 ###### Artigo 11.º — Capacidade técnica
 
-O requisito de capacidade técnica considera-se preenchido desde que:
+1 - O requisito de capacidade técnica considera-se preenchido desde que a empresa tenha uma organização de gestão com a experiência ou os conhecimentos necessários para exercer, de modo seguro e eficaz, o controlo de exploração e a supervisão do tipo de operações abrangido pela licença.
 
-a) A empresa possua uma organização de gestão e experiência e ou os conhecimentos necessários para exercer um controlo de exploração e supervisão seguros e eficazes, no que se refere ao tipo de serviços a prestar;
+2 - Quando a empresa não tenha ainda iniciado actividade, deve demonstrar que tem condições de vir a dispor de uma organização de gestão nos termos referidos no número anterior.
 
-b) O pessoal responsável pela segurança ou com funções relevantes para a segurança, designadamente os maquinistas, esteja devidamente habilitado para o exercício das suas funções;
-
-c) O pessoal, o material circulante e a organização da empresa transportadora sejam de natureza a conferir aos serviços prestados um elevado nível de segurança.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

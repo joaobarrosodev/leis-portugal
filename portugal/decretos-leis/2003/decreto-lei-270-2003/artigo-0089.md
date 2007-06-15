@@ -5,3 +5,5 @@
 2 - Na imputação de custos a que se refere o número anterior, a REFER, E. P., deve ter, nomeadamente, presente as diferentes tipologias de serviço e as características das diferentes partes da rede em que os serviços se desenvolvem.
 
 3 - O INTF pode determinar a exclusão de quaisquer custos que não sejam directamente imputáveis às actividades relacionadas com os serviços essenciais.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

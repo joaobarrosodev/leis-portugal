@@ -32,7 +32,7 @@ o) O incumprimento, por parte do gestor da infra-estrutura ou de empresas que pr
 
 p) O incumprimento das obrigações decorrentes do regime de melhoria de desempenho nos termos do artigo 60.º do presente diploma;
 
-q) O incumprimento, por parte do gestor da infra-estrutura, da obrigação de remessa ao INTF dos pedidos relativos a certificados de segurança e do parecer referido no n.º 4 do artigo 64.º do presente diploma;
+q) O incumprimento por parte do gestor da infra-estrutura e das empresas de transporte ferroviário das obrigações previstas no n.º 1 do artigo 64.º, nos n.os 1, 3 e 4 do artigo 65.º, no artigo 66.º-A, no artigo 66.º-C e no n.º 1 do artigo 66.º-G;
 
 r) O incumprimento, por parte de entidades sujeitas aos poderes de fiscalização do INTF, da obrigação de apresentação ao INTF de toda a documentação exigível, sempre que solicitada, ou a oposição, directa ou indirecta, ao exercício daquela fiscalização;
 
@@ -49,3 +49,5 @@ v) O incumprimento de instruções vinculativas emitidas pelo INTF.
 3 - A negligência é punível.
 
 4 - A abertura e instrução de processos por contra-ordenações previstas no presente artigo não depende de reclamação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

@@ -11,3 +11,5 @@ a) A capacidade utilizável para o período;
 b) A capacidade programada para o período;
 
 c) A capacidade efectivamente utilizada nos três últimos anos.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

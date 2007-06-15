@@ -1,0 +1,7 @@
+###### Artigo 66.º-P — Obrigações de notificação e comunicação
+
+1 - A emissão e alteração de normas técnicas de segurança, bem como o respectivo processo de elaboração e publicitação, são notificados pelo IMTT à Comissão Europeia e à Agência Ferroviária Europeia.
+
+2 - Quando a norma técnica de segurança exija um nível de segurança superior ao dos OCS ou possa afectar a actividade de empresas de transporte ferroviário de outros Estados membros em território nacional, deve o IMTT proceder a consulta às partes interessadas e remeter a norma de segurança para apreciação da Comissão Europeia.
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

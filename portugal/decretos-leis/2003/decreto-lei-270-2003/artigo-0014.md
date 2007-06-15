@@ -24,9 +24,9 @@ i) Demonstração de que a empresa possui estruturas de organização e gestão 
 
 j) Os procedimentos, sistemas e equipamentos afectos em permanência para a realização, a monitorização e o controlo da execução da actividade de prestação de serviços de transporte ferroviário;
 
-l) Demonstração da forma como a empresa efectua a gestão do material circulante que integre os seus comboios, no que respeita, nomeadamente, à monitorização do desempenho, à identificação das entidades prestadoras de serviços de manutenção ou vigilância, ao controlo e supervisão da realização da manutenção e vigilância em serviço e às autorizações de circulação;
+l)  (Revogada);
 
-m) Demonstração da forma como a empresa selecciona, recruta, forma, credencia e gere o pessoal necessário para a realização de comboios e, designadamente, o pessoal responsável pela condução, pelo acompanhamento da condução, pela inspecção do material circulante em trânsito, pela preparação e ensaio de composições e pela manobra;
+m) (Revogada);
 
 n) Demonstração da forma como a empresa executa e mantém o sistema de gestão da segurança;
 
@@ -41,5 +41,7 @@ o) Demonstração da forma como a empresa controla a aplicação de regras técn
 6 - Os custos decorrentes da aplicação do número anterior correm por conta do requerente.
 
 7 - Caso o pedido não seja instruído com todas as informações e documentos necessários, o INTF notificará o requerente para suprir a deficiência em prazo não superior a 30 dias úteis.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2003-11-02
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 26/2003 - Diário da República n.º 298/2003, Série I-A de 2003-12-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/26-2003-424104), em vigor a partir de 2003-11-02

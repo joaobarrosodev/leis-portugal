@@ -1,6 +1,6 @@
 ###### Artigo 32.º — Publicação e informação
 
-1 - O gestor da infra-estrutura edita o directório da rede até quatro meses antes do termo do prazo de apresentação dos pedidos de canais horários.
+1 - O gestor da infra-estrutura edita o directório da rede até 12 meses antes da entrada em vigor do horário respectivo.
 
 2 - No mesmo prazo, o gestor da infra-estrutura faz publicar, na 2.ª série do Diário da República, anúncio de que o directório da rede está editado e de que será disponibilizado aos interessados nos termos do n.º 4.
 
@@ -11,3 +11,5 @@
 5 - Podem ser solicitadas informações suplementares para elaboração de pedido de canal horário ao gestor da infra-estrutura em requerimento fundamentado.
 
 6 - Se o pedido referido no número anterior for exequível, o gestor da infra-estrutura deve disponibilizar a informação solicitada no prazo de cinco dias úteis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15

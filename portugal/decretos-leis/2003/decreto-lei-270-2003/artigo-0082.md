@@ -16,4 +16,6 @@
 
 8 - No prazo a que se refere o número anterior, as empresas podem continuar a prestar serviços de transporte ferroviário salvo quando, mediante decisão fundamentada do INTF, tal consubstancie um perigo para a segurança.
 
-9 - O prazo de 12 meses referido no n.º 7 conta-se a partir da data de entrada em vigor das disposições regulamentares nele previstas.
+9 - O prazo de 12 meses referido no n.º 7 conta-se a partir da data de entrada em vigor do regulamento previsto no artigo 66.º-I.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
