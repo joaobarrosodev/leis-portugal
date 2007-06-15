@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-06 | Directiva 2002/2/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002 |
+| 2007-06-15 | DECISÃON. o 623/2007/CE |
