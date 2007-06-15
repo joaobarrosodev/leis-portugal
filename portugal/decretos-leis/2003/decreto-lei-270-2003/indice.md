@@ -186,11 +186,69 @@
 
 ### Capítulo VI — Segurança
 
-[Artigo 64.º — Certificados de segurança](artigo-0064.md)
+#### Secção I — Dos sistemas de gestão de segurança
 
-[Artigo 65.º — Alteração, suspensão e revogação de certificados de segurança](artigo-0065.md)
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
-[Artigo 66.º — Taxas](artigo-0066.md)
+[Artigo 64.º — Responsabilidade em matéria de segurança](artigo-0064.md)
+
+[Artigo 65.º — Sistemas de gestão de segurança](artigo-0065.md)
+
+[Artigo 66.º — Procedimentos comuns de emergência](artigo-0066.md)
+
+[Artigo 66.º-A — Sistema de gestão de segurança dos gestores das infra-estruturas](artigo-0066-a.md)
+
+[Artigo 66.º-B — Aprovação dos sistemas de gestão da segurança](artigo-0066-b.md)
+
+[Artigo 66.º-C — Relatório de aplicação do sistema de gestão da segurança](artigo-0066-c.md)
+
+#### Secção II — Da certificação e autorização de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+##### Subsecção I — Certificação de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 66.º-D — Certificado de segurança](artigo-0066-d.md)
+
+[Artigo 66.º-E — Emissão, renovação, alteração, revisão, suspensão, revogação e cassação do certificado de segurança](artigo-0066-e.md)
+
+[Artigo 66.º-F — Material circulante em utilização](artigo-0066-f.md)
+
+##### Subsecção II — Autorização de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 66.º-G — Autorização de segurança](artigo-0066-g.md)
+
+[Artigo 66.º-H — Emissão, renovação, alteração, revisão, suspensão e revogação da autorização de segurança](artigo-0066-h.md)
+
+##### Subsecção III — Da emissão de certificados e autorizações de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 66.º-I — Procedimento de emissão](artigo-0066-i.md)
+
+[Artigo 66.º-J — Taxas](artigo-0066-j.md)
+
+##### Subsecção IV — Da formação do pessoal com funções relevantes para a segurança da exploração
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 66.º-L — Formação do pessoal com funções relevantes para a segurança da exploração](artigo-0066-l.md)
+
+[Artigo 66.º-M — Acesso a estruturas de formação](artigo-0066-m.md)
+
+##### Subsecção V — Das normas técnicas de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
+
+[Artigo 66.º-N — Normas técnicas de segurança](artigo-0066-n.md)
+
+[Artigo 66.º-O — Relatório anual de segurança](artigo-0066-o.md)
+
+[Artigo 66.º-P — Obrigações de notificação e comunicação](artigo-0066-p.md)
 
 ### Capítulo VII — Entidade reguladora
 
@@ -240,9 +298,11 @@
 
 [Artigo 85.º — Directório da rede para 2005](artigo-0085.md)
 
-[Artigo 86.º — Recomendações e instruções](artigo-0086.md)
+[Artigo 86.º — Taxa de regulação](artigo-0086.md)
 
 #### Secção III — Regime transitório de tarifação pela utilização da infra-estrutura
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
 
 [Artigo 87.º — Duração](artigo-0087.md)
 
@@ -263,3 +323,9 @@
 [Anexo I — [a que se refere o artigo 2.º, n.º 1, alínea b)]](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
+
+[Anexo III — Sistemas de gestão de segurança](anexo-iii/anexo.md)
+
+[Anexo IV — Autorização de colocação em serviço de material circulante em utilização](anexo-iv/anexo.md)
+
+[Anexo V — Indicadores comuns de segurança](anexo-v/anexo.md)
