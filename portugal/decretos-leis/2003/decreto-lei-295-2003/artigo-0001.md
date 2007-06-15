@@ -10,4 +10,6 @@ b) Notas ou moedas metálicas em circulação, com curso legal nos respectivos p
 
 c) Valores mobiliários titulados, na acepção do Código dos Valores Mobiliários, bem como outros títulos de natureza análoga, emitidos por entidades nacionais ou estrangeiras;
 
-d) Notas e moedas portuguesas fora de circulação, enquanto não estiver extinta a responsabilidade do Banco de Portugal pelo seu pagamento.
+d) Notas e moedas fora de circulação, enquanto não esteja extinta a responsabilidade dos respectivos bancos centrais nacionais pelo seu pagamento.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 61/2007 - Diário da República n.º 52/2007, Série I de 2007-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-2007-518430), em vigor a partir de 2007-06-15

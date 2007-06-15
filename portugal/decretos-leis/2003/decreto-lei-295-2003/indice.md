@@ -119,3 +119,5 @@
 [Artigo 45.º — Autorização para o exercício do comércio de câmbios](artigo-0045.md)
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
+
+[Assinatura](assinatura.md)

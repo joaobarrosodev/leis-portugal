@@ -10,10 +10,12 @@ c) Inibição do exercício de cargos sociais e funções de administração, fi
 
 d) Interdição da realização de quaisquer operações cambiais, com ou sem suspensão da actividade económica exercida por período que não exceda o da interdição.
 
-2 - A sanção acessória de perda a favor do Estado dos bens utilizados ou obtidos com actividade ilícita é aplicada no caso de contra-ordenação prevista no artigo 34.º
+2 - A sanção acessória de perda a favor do Estado dos bens utilizados ou obtidos «com actividade ilícita é sempre aplicada no caso de contra-ordenação prevista no artigo 33.º
 
 3 - As sanções referidas nas alíneas c) e d) do n.º 1 são aplicadas por um período de seis meses a três anos, contados a partir da decisão condenatória definitiva.
 
 4 - A sanção acessória de inibição do exercício de cargos e funções pode ser aplicada aos membros dos órgãos de gestão e fiscalização, àqueles que exerçam funções equivalentes e aos empregados com funções de direcção ou chefia das entidades autorizadas a exercer o comércio de câmbios que ordenem, pratiquem ou colaborem na prática dos actos constitutivos das contra-ordenações que a estas sejam imputáveis.
 
 5 - A sanção acessória de interdição da realização de operações cambiais pode ser aplicada a entidades não autorizadas a exercer o comércio de câmbios.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 9/2004 - Diário da República n.º 11/2004, Série I-A de 2004-01-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2004-603047), produz efeitos a partir de 2004-01-20
