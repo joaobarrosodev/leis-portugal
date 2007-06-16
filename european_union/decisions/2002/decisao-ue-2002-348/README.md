@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-05-08 | eu:celex:32002D0348:por |
+| 2007-06-16 | DECISÃO 2007/412/JAI DO CONSELHO de 12 de Junho de 2007 |
