@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-03-06 | Directiva 96/8/CE da Comissão, de 26 de Fevereiro de 1996 |
+| 2007-06-20 | DIRECTIVA 2007/29/CE |
