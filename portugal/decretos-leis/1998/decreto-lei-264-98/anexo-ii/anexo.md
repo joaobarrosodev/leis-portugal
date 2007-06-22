@@ -94,6 +94,34 @@ Lista de corantes azóicos:
 
 (ver tabela no documento original)
 
+19 - Tolueno:
+
+(ver documento original)
+
+20 - Triclorobenzeno:
+
+(ver documento original)
+
+21 - Hidrocarbonetos aromáticos policíclicos (HAP):
+
+(ver documento original)
+
+22 - Ftalato de di(2-etil-hexilo) (DEHP), ftalato de dibutilo (DBP) e ftalato de benzilbutilo (BBP) (ou outros n.os CAS e EINECS que incluam estas substâncias):
+
+(ver documento original)
+
+23 - Ftalato de di-isononilo (DINP), ftalato de di-isodecilo (DIDP) e ftalato de di-n-octilo (DNOP) (ou outros n.os CAS e EINECS que incluam estas substâncias):
+
+(ver documento original)
+
+24 - Perfluoroctanossulfonatos (PFOS):
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 243/2007 - Diário da República n.º 118/2007, Série I de 2007-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2007-639316), em vigor a partir de 2007-06-22
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2007 - Diário da República n.º 13/2007, Série I de 2007-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2007-522805), produz efeitos a partir de 2007-08-24
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2005 - Diário da República n.º 119/2005, Série I-A de 2005-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2005-226187), em vigor a partir de 2005-06-24
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2005 - Diário da República n.º 55/2005, Série I-A de 2005-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2005-573912), em vigor a partir de 2005-03-19
