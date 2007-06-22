@@ -1,9 +1,5 @@
 ###### Artigo 9.º — Financiamento
 
-1. Os conselhos consultivos regionais que tiverem adquirido personalidade jurídica poderão solicitar uma ajuda financeira comunitária.
+1. Os conselhos consultivos regionais que tiverem adquirido personalidade jurídica podem solicitar uma ajuda financeira comunitária na qualidade de organismos que prosseguem um fim de interesse geral europeu, na acepção da alínea b) do artigo 162.º do Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^6^](http://publications.europa.eu/resource/cellar/42c766af-8fea-4a9f-b825-485ea35e9a19.0018.03/DOC_1#E0006)).
 
-2. Pode ser concedida uma ajuda comunitária ao arranque para as despesas de funcionamento dos conselhos consultivos regionais durante os seus primeiros cinco anos, de acordo com as condições fixadas na parte 1 do anexo II.
-
-3. Pode ser concedida uma ajuda comunitária para as despesas de interpretação e tradução das reuniões dos conselhos consultivos regionais, tal como consta da parte 2 do anexo II.
-
-4. O montante de referência financeira para a execução da presente acção para o período de 2004-2011 é de 7 596 000 euros. Relativamente ao período que tem início em 1 de Janeiro de 2007, o montante será considerado confirmado se for compatível, para essa fase, com as perspectivas financeiras em vigor durante esse período. As dotações anuais serão autorizadas pela autoridade orçamental dentro dos limites das perspectivas financeiras.
+2. A Comissão assina com cada conselho consultivo regional uma convenção de subvenção para cobrir os respectivos custos de funcionamento, incluindo os custos de interpretação e de tradução, em conformidade com o anexo II.
