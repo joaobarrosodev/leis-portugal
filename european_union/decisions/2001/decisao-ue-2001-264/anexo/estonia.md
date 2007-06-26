@@ -1,15 +1,15 @@
 #### ESTÓNIA
 
-Eesti Vabariigi Kaitseministeerium
+Estonian National Security Authority
 
-(Ministry of Defence, Republic of Estonia, Department of Security National Security Authority)
+Security Department
+
+Ministry of Defence of the Republic of Estonia
 
 Sakala 1
 
 EE-15094 Tallinn
 
-| Telephone | : | + 372/717 00 30 + 372/717 00 31 + 372/717 00 77 |
-| --- | --- | --- |
+Tel: + 372/7170 077, + 372/7170 030
 
-| Fax | : | + 372/717 00 01 |
-| --- | --- | --- |
+Faks: + 372/7170 213

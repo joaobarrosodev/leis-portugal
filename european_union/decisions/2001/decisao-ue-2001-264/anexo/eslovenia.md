@@ -1,13 +1,11 @@
 #### ESLOVÉNIA
 
-Office of the Government of the Republic of Slovenia
+Urad Vlade RS za varovanje tajnih podatkov
 
-For the Protection of Classified Information – NSA
-
-Slovenska cesta 5
+Gregorčičeva 27
 
 SI-1000 Ljubljana
 
-Tel.: (386-1) 426 91 20
+Tel. (386-1) 478 13 90
 
-Faks: (386-1) 426 91 21
+Faks (386-1) 478 13 99

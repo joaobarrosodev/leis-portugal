@@ -1,29 +1,29 @@
 #### POLÓNIA
 
-Wojskowe Służby Informacyjne (Military Information Services
+Agencja Bezpieczeństwa Wewnętrznego – ABW
 
-National Security Authority – Military Sphere)
+Departament Ochrony Informacji Niejawnych
 
-PL-00-909 Warszawa 60
+ul. Rakowiecka 2 A
 
-| Telephone | : | + 48/22/684 13 62 |
-| --- | --- | --- |
+00-993 Warszawa
 
-| Fax | : | + 48/22/684 10 76 |
-| --- | --- | --- |
+Polska
 
-Agencja Bezpieczeństwa Wewnętrznego – ABW (Internal Security Agency
+Tel.: (48-22) 585 73 60
 
-National Security Authority – Civilian Sphere
+Faks: (48-22) 585 85 09
 
-Department for the Protection of Classified Information)
+Służba Kontrwywiadu Wojskowego
 
-ul. Rakowiecka 2A
+Biuro Ochrony Informacji Niejawnych
 
-PL-00-993 Warszawa
+ul. Oczki 1
 
-| Telephone | : | + 48/22/585 73 60 |
-| --- | --- | --- |
+02-007 Warszawa
 
-| Fax | : | + 48/22/585 85 09 |
-| --- | --- | --- |
+Polska
+
+Tel.: (48-22) 684 12 47
+
+Faks: (48-22) 684 10 76

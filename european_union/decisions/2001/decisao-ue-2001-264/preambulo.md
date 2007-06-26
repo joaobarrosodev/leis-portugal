@@ -8,7 +8,7 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 3 do seu do artigo 207.º,
 
-Tendo em conta a Decisão 2000/396/CE, CECA, Euratom do Conselho, de 5 de Junho de 2000, que aprova o Regulamento Interno do Conselho ([^1^](http://publications.europa.eu/resource/cellar/45e0fc9f-b1ee-4f26-8ce4-3a714e89b2a4.0017.03/DOC_1#E0001)) e, nomeadamente, o seu artigo 24.º,
+Tendo em conta a Decisão 2000/396/CE, CECA, Euratom do Conselho, de 5 de Junho de 2000, que aprova o Regulamento Interno do Conselho ([^1^](http://publications.europa.eu/resource/cellar/7e2f41d1-ad66-4d21-a24d-5c97991540a7.0018.03/DOC_1#E0001)) e, nomeadamente, o seu artigo 24.º,
 
 (1) A fim de desenvolver as actividades do Conselho em áreas que exigem confidencialidade, é necessário estabelecer um regime geral de segurança que abranja o Conselho, o seu Secretariado-Geral e os Estados-Membros.
 

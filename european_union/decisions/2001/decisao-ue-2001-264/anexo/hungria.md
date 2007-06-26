@@ -1,15 +1,11 @@
 #### HUNGRIA
 
-National Security Authority Republic of Hungary
-
 Nemzeti Biztonsági Felügyelet
 
 Pf.: 2
 
-HU-1352 Budapest
+H-1357 Budapest
 
-| Telephone | : | + 361/346 96 52 |
-| --- | --- | --- |
+Telefon: (36-1) 346 96 52
 
-| Fax | : | + 361/346 96 58 |
-| --- | --- | --- |
+Fax: (36-1) 346 96 58

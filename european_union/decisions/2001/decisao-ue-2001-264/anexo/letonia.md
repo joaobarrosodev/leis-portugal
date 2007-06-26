@@ -6,10 +6,8 @@ Bureau of the Republic of Latvia
 
 Miera iela 85 A
 
-LV-1013 Riga
+LV-1001 Rīga
 
-| Telephone | : | + 371/702 54 18 |
-| --- | --- | --- |
+Tālrunis: (371) 702 54 18
 
-| Fax | : | + 371/702 54 54 |
-| --- | --- | --- |
+Fakss: (371) 702 54 54

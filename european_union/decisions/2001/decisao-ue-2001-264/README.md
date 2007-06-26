@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-04-11 | 2001/264/CE: Decisão do Conselho, de 19 de Março de 2001 |
 | 2005-07-23 | M1 e mais 1 ato |
 | 2005-12-29 | DECISÃO DO CONSELHO de 20 de Dezembro de 2005 |
+| 2007-06-26 | DECISÃO DO CONSELHO de 18 de Junho de 2007 |

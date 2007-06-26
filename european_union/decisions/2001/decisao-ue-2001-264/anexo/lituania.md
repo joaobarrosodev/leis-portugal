@@ -1,13 +1,9 @@
 #### LITUÂNIA
 
-Lithuanian National Security Authority
+National Security Authority of the Republic of Lithuania
 
-Gedimino ave. 40/1
+Gedimino pr. 40/1 LTL-2600 Vilnius
 
-LT-01110 Vilnius
+Telefonas: (370) 5 266 32 05
 
-| Telephone | : | + 370/5/266 32 01 |
-| --- | --- | --- |
-
-| Fax | : | + 370/5/266 32 00 |
-| --- | --- | --- |
+Faksas: (370) 5 266 32 00

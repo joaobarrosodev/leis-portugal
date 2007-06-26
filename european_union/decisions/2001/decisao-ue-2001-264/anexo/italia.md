@@ -8,10 +8,8 @@ Cesis III Reparto (UCSi)
 
 Via di Santa Susanna, 15
 
-I-00187 Roma
+I-1187 Roma
 
-| Telephone | : | + 39/06/611 742 66 |
-| --- | --- | --- |
+Tel. (39) 06 61 17 42 66
 
-| Fax | : | + 39/06/488 52 73 |
-| --- | --- | --- |
+Fax (39) 06 488 52 73

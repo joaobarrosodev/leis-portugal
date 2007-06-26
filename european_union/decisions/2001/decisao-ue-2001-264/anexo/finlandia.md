@@ -1,17 +1,15 @@
 #### FINLÂNDIA
 
-Ulkoasiainministeriö/Utrikesministeriet
+Kansallinen turvallisuusviranomainen
 
-Alivaltiosihteeri (Hallinto)/Understatssekreteraren (Administration)
+Ulkoasiainministeriö/Turvallisuusyksikkö
 
-Laivastokatu 22/Maringatan 22
+Kanavakatu 3 A
 
-PL/PB 176
+PL 176
 
-FIN-00161 Helsinki/Helsingfors
+FI-00161 Helsinki
 
-| Telephone | : | (358-9) 16 05 53 38 |
-| --- | --- | --- |
+P. (358-9) 16 05 55 10
 
-| Fax | : | (358-9) 16 05 53 03 |
-| --- | --- | --- |
+F. (358-9) 16 05 55 16
