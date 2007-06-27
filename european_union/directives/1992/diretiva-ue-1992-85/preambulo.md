@@ -1,24 +1,24 @@
-**Directiva 92/85/CEE do Conselho, de 19 de Outubro de 1992, relativa à implementação de medidas destinadas a promover a melhoria da segurança e da saúde das trabalhadoras grávidas, puérperas ou lactantes no trabalho (décima directiva especial na acepção do nº 1 do artigo 16º da Directiva 89/391/CEE)** *Jornal Oficial nº L 348 de 28/11/1992 p. 0001 - 0008 Edição especial finlandesa: Capítulo 5 Fascículo 6 p. 0003 Edição especial sueca: Capítulo 5 Fascículo 6 p. 0003*
+de 19 de Outubro de 1992
 
-DIRECTIVA 92/85/CEE DO CONSELHO de 19 de Outubro de 1992 relativa à implementação de medidas destinadas a promover a melhoria da segurança e da saúde das trabalhadoras grávidas, puérperas ou lactantes no trabalho (décima directiva especial na acepção do no. 1 do artigo 16o. da Directiva 89/391/CEE)
+relativa à implementação de medidas destinadas a promover a melhoria da segurança e da saúde das trabalhadoras grávidas, puérperas ou lactantes no trabalho (décima directiva especial na acepção do n.º 1 do artigo 16.º da Directiva 89/391/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 118o.A,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 118.º A,
 
-Tendo em conta a proposta da Comissão (1), elaborada após consulta ao Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho,
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8a7c642f-911c-4231-8917-66930f638e02.0019.03/DOC_1#E0001)), elaborada após consulta ao Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho,
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8a7c642f-911c-4231-8917-66930f638e02.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8a7c642f-911c-4231-8917-66930f638e02.0019.03/DOC_1#E0003)),
 
-Considerando que o artigo 118o.A do Tratado prevê que o Conselho adopte por meio de directiva as prescrições mínimas destinadas a promover a melhoria, nomeadamente, das condições de trabalho, para proteger a segurança e a saúde dos trabalhadores;
+Considerando que o artigo 118.ºA do Tratado prevê que o Conselho adopte por meio de directiva as prescrições mínimas destinadas a promover a melhoria, nomeadamente, das condições de trabalho, para proteger a segurança e a saúde dos trabalhadores;
 
 Considerando que a presente directiva não pode justificar uma eventual diminuição dos níveis de protecção já atingidos em cada Estado-membro, estando os Estados-membros empenhados, por força do Tratado, em promover a melhoria das condições existentes neste domínio e tendo como objectivo a sua harmonização no progresso;
 
-Considerando que, nos termos do artigo 118o.A, as directivas devem evitar impor disciplinas administrativas, financeiras e jurídicas tais, que sejam contrárias à criação e desenvolvimento de pequenas e médias empresas;
+Considerando que, nos termos do artigo 118.ºA, as directivas devem evitar impor disciplinas administrativas, financeiras e jurídicas tais, que sejam contrárias à criação e desenvolvimento de pequenas e médias empresas;
 
-Considerando que, por força da Decisão 74/325/CEE (4), com a última redacção que lhe foi dada pelo Acto de Adesão de 1985, o Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho é consultado pela Comissão com o objectivo de elaborar propostas neste domínio;
+Considerando que, por força da Decisão 74/325/CEE ([^4^](http://publications.europa.eu/resource/cellar/8a7c642f-911c-4231-8917-66930f638e02.0019.03/DOC_1#E0004)), com a última redacção que lhe foi dada pelo Acto de Adesão de 1985, o Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho é consultado pela Comissão com o objectivo de elaborar propostas neste domínio;
 
 Considerando que a Carta Comunitária dos Direitos Sociais Fundamentais dos Trabalhadores, adoptada no Conselho Europeu de Estraburgo de 9 de Dezembro de 1989 pelos chefes de Estado ou de Governo de 11 Estados-membros da Comunidade Europeia, declara nomeadamente no seu ponto 19:
 
@@ -26,7 +26,7 @@ Considerando que a Carta Comunitária dos Direitos Sociais Fundamentais dos Trab
 
 Considerando que a Comissão, no seu programa de acção relativo à aplicação da Carta Comunitária dos Direitos Sociais Fundamentais dos Trabalhadores, estabeleceu, entre outros objectivos, a adopção pelo Conselho de uma directiva relativa à protecção da mulher grávida no trabalho;
 
-Considerando que a Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho (5), prevê, no seu artigo 15o., que os grupos sujeitos a riscos especialmente sensíveis devem ser protegidos contra os perigos que os afectam especificamente;
+Considerando que a Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^5^](http://publications.europa.eu/resource/cellar/8a7c642f-911c-4231-8917-66930f638e02.0019.03/DOC_1#E0005)), prevê, no seu artigo 15.º, que os grupos sujeitos a riscos especialmente sensíveis devem ser protegidos contra os perigos que os afectam especificamente;
 
 Considerando que as trabalhadoras grávidas, puérperas ou lactantes devem ser consideradas, sob diversos pontos de vista, como um grupo sujeito a riscos específicos e que devem ser tomadas medidas no que respeita à sua saúde e segurança;
 
