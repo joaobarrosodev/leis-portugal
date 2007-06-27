@@ -1,4 +1,4 @@
-###### Artigo 3° — Obrigações gerais
+###### Artigo 3.º — Obrigações gerais
 
 1. Para garantir a segurança e a saúde dos trabalhadores, a entidade patronal tomará as medidas necessárias para que:
 
@@ -14,15 +14,15 @@ e) Sejam criadas instalações adequadas de primeiros socorros;
 
 f) Se proceda a todos os exercícios de segurança com intervalos regulares.
 
-2. A entidade patronal garantirá a elaboração e utilização de um documento em matéria de segurança e de saúde, adiante designado «documento de segurança e saúde» que preencha os requisitos pertinentes dos artigos 6°, 9° e 10° da Directiva 89/391/CEE.
+2. A entidade patronal garantirá a elaboração e utilização de um documento em matéria de segurança e de saúde, adiante designado «documento de segurança e saúde» que preencha os requisitos pertinentes dos artigos 6.º, 9.º e 10.º da Directiva 89/391/CEE.
 
 O documento de segurança e saúde demonstrará, nomeadamente, que:
 
-- os riscos a que estão expostos os trabalhadores no local de trabalhos foram determinados e avaliados;
+— os riscos a que estão expostos os trabalhadores no local de trabalhos foram determinados e avaliados;
 
-- serão tomadas as medidas adequadas para cumprir os objectivos estipulados na presente directiva;
+— serão tomadas as medidas adequadas para cumprir os objectivos estipulados na presente directiva;
 
-- a concepção, utilização e manutenção do local de trabalho e dos equipamentos são seguros.
+— a concepção, utilização e manutenção do local de trabalho e dos equipamentos são seguros.
 
 O documento de segurança e saúde deve ser preparado antes do início do trabalho e revisto sempre que o local de trabalho sofrer alterações, ampliações e transformações importantes.
 
