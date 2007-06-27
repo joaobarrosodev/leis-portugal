@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-12-30 | Directiva 89/655/CEE do Conselho, de 30 de Novembro de 1989 |
+| 2007-06-27 | DIRECTIVA 95/63/CE DO CONSELHO de 5 de Dezembro de 1995 e mais 2 atos |

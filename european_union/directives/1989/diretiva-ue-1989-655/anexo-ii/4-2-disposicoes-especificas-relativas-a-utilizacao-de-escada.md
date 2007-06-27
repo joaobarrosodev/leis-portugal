@@ -1,0 +1,7 @@
+### 4.2. Disposições específicas relativas à utilização de escadas
+
+4.2.1. As escadas serão colocadas de forma a garantir a sua estabilidade durante a utilização. Os apoios das escadas portáteis devem assentar num suporte estável, resistente, de dimensões adequadas e imóvel, de modo a que os degraus se mantenham na posição horizontal. As escadas suspensas deverão ser amarradas de maneira segura e, exceptuando as escadas de corda, de forma a evitar que se desloquem ou balancem.
+
+4.2.2. O deslizamento do apoio inferior das escadas portáteis deverá ser impedido durante a sua utilização, quer pela fixação da parte superior ou inferior dos montantes, quer por um dispositivo antiderrapante ou por qualquer outra solução de eficácia equivalente. As escadas utilizadas como meio de acesso devem ter o comprimento necessário para ultrapassar suficientemente o nível de acesso, a menos que outros dispositivos permitam um apoio seguro. As escadas de enganchar com vários segmentos e as escadas telescópicas serão utilizadas de forma a garantir a imobilização dos vários segmentos. As escadas móveis deverão ser imobilizadas antes da sua utilização.
+
+4.2.3. As escadas devem ser utilizadas de modo a permitir aos trabalhadores dispor a todo o momento de um apoio e de uma pega seguros. Nomeadamente, em caso de necessidade de carregar um peso à mão sobre uma escada, tal não deverá impedir a manutenção de um apoio seguro.
