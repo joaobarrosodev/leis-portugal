@@ -1,6 +1,4 @@
-#### SECÇÃO I — Artigo 1º
-
-Objecto
+###### Artigo 1.º — Objecto
 
 1. Os Estados-membros tomarão todas as medidas necessárias para proibir o trabalho infantil.
 

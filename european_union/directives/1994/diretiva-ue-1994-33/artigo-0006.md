@@ -1,10 +1,8 @@
-#### SECÇÃO II — Artigo 6º
+###### Artigo 6.º — Obrigações gerais das entidades patronais
 
-Obrigações gerais das entidades patronais
+1. Sem prejuízo do disposto no n.º 1 do artigo 4.º, as entidades patronais devem tomar as medidas necessárias para proteger a segurança e a saúde dos jovens, tendo especialmente em consideração os riscos específicos referidos no n.º 1 do artigo 7.º
 
-1. Sem prejuízo do disposto no nº 1 do artigo 4º, as entidades patronais devem tomar as medidas necessárias para proteger a segurança e a saúde dos jovens, tendo especialmente em consideração os riscos específicos referidos no nº 1 do artigo 7º
-
-2. As entidades patronais aplicarão as medidas previstas no nº 1 com base numa avaliação dos riscos relacionados com o trabalho e a que os jovens podem estar expostos.
+2. As entidades patronais aplicarão as medidas previstas no n.º 1 com base numa avaliação dos riscos relacionados com o trabalho e a que os jovens podem estar expostos.
 
 A avaliação deverá ser efectuada antes de os jovens começarem a trabalhar sempre que se verifique qualquer alteração importante das condições de trabalho, devendo incidir, nomeadamente, sobre os seguintes pontos:
 
@@ -26,4 +24,4 @@ A avaliação e o controlo gratuitos do estado de saúde poderão fazer parte de
 
 Além disso, devem informar os representantes legais das crianças dos eventuais riscos e de todas as medidas tomadas no tocante à sua segurança e saúde.
 
-4. As entidades patronais devem associar os serviços de protecção e prevenção referidos no artigo 7º da Directiva 89/391/CEE à planificação, aplicação e controlo das condições de segurança e saúde aplicáveis ao trabalho dos jovens.
+4. As entidades patronais devem associar os serviços de protecção e prevenção referidos no artigo 7.º da Directiva 89/391/CEE à planificação, aplicação e controlo das condições de segurança e saúde aplicáveis ao trabalho dos jovens.
