@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-09-24 | Directiva 83/477/CEE do Conselho, de 19 de Setembro de 1983 |
+| 2007-06-28 | DIRECTIVA DO CONSELHO 91/382/CEE de 25 de Junho de 1991 e mais 3 atos |
