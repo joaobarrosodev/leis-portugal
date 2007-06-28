@@ -1,4 +1,6 @@
-Por ordem superior se torna público que, por notificação de 11 de Setembro de 2006, o Ministério dos Negócios Estrangeiros do Reino dos Países Baixos notificou ter a Geórgia, em 21 de Agosto de 2006, aderido à Convenção Relativa à Supressão da Exigência da Legalidade dos Actos Públicos Estrangeiros, adoptada na Haia em 5 de Outubro de 1961.
+Por ordem superior se torna público que, por notificação de 11 de Setembro de 2006, o Ministério dos Negócios Estrangeiros do Reino dos Países Baixos notificou ter a Geórgia, em 21 de Agosto de 2006, aderido à Convenção Relativa à Supressão da Exigência da Legalização dos Actos Públicos Estrangeiros, adoptada na Haia em 5 de Outubro de 1961.
+
+> Alterado pelo/a [Aviso n.º 367/2007](https://diariodarepublica.pt/dr/detalhe/aviso/367-2007-635831), publicado em 2007-06-28.
 
 De acordo com o artigo 12.º, n.º 3, a Convenção entrará em vigor para a Geórgia em 14 de Maio de 2007.
 
