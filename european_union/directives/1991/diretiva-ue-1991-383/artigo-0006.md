@@ -1,0 +1,3 @@
+###### Artigo 6.º — Serviços de protecção e de prevenção
+
+Os Estados-membros tomarão as medidas necessárias para que os trabalhadores, serviços ou pessoas designados, nos termos do artigo 7.º da Directiva 89/391/CEE, para se ocuparem das actividades de protecção e de prevenção dos riscos profissionais, sejam informados da admissão de trabalhadores que possuam uma relação de trabalho referida no artigo 1.º, de modo a que esses trabalhadores, serviços ou pessoas possam desempenhar de forma adequada as suas actividades de prevenção e de protecção em relação a todos os trabalhadores em serviço na empresa e/ou estabelecimento.

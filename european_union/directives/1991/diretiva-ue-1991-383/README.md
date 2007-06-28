@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-07-29 | Directiva 91/383/CEE do Conselho, de 25 de Junho de 1991 |
+| 2007-06-28 | DIRECTIVA 2007/30/CE |

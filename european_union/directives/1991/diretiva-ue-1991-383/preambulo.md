@@ -1,18 +1,20 @@
-**Directiva 91/383/CEE do Conselho, de 25 de Junho de 1991, que completa a aplicação de medidas tendentes a promover a melhoria da segurança e da saúde dos trabalhadores que têm uma relação de trabalho a termo ou uma relação de trabalho temporário** *Jornal Oficial nº L 206 de 29/07/1991 p. 0019 - 0021 Edição especial finlandesa: Capítulo 5 Fascículo 5 p. 0063 Edição especial sueca: Capítulo 5 Fascículo 5 p. 0063*
+de 25 de Junho de 1991
 
-DIRECTIVA DO CONSELHO de 25 de Junho de 1991 que completa a aplicação de medidas tendentes a promover a melhoria da segurança e da saúde dos trabalhadores que têm uma relação de trabalho a termo ou uma relação de trabalho temporário (91/383/CEE)
+que completa a aplicação de medidas tendentes a promover a melhoria da segurança e da saúde dos trabalhadores que têm uma relação de trabalho a termo ou uma relação de trabalho temporário
+
+(91/383/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 118oA,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 118.ºA,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f3b7f019-57e0-41c7-9c4f-4ee66958e32e.0019.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu(2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/f3b7f019-57e0-41c7-9c4f-4ee66958e32e.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social(3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/f3b7f019-57e0-41c7-9c4f-4ee66958e32e.0019.03/DOC_1#E0003)),
 
-Considerando que o artigo 118oA do Tratado prevê a adopção pelo Conselho, por meio de directiva, de prescrições mínimas destinadas a promover a melhoria, nomeadamente, das condições de trabalho, a fim de assegurar um melhor nível de protecção da segurança e da saúde dos trabalhadores;
+Considerando que o artigo 118.ºA do Tratado prevê a adopção pelo Conselho, por meio de directiva, de prescrições mínimas destinadas a promover a melhoria, nomeadamente, das condições de trabalho, a fim de assegurar um melhor nível de protecção da segurança e da saúde dos trabalhadores;
 
 Considerando que, nos termos do referido artigo, estas directivas evitarão impor restrições administrativas, financeiras e jurídicas susceptíveis de contrariar a criação e o desenvolvimento de pequenas e médias empresas;
 
@@ -22,9 +24,7 @@ Considerando que, de acordo com investigações feitas, se conclui que, de um mo
 
 Considerando que esses riscos suplementares existentes em certos sectores estão, em parte, relacionados com determinadas formas específicas de inserção nas empresas; que esses riscos podem ser diminuídos por uma informação e uma formação adequadas logo no início da relação de trabalho;
 
-Considerando que as directivas em matéria de segurança e saúde no trabalho e, nomeadamente, a Directiva 89/
-
-/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria de segurança e de saúde dos trabalhadores no trabalho(4), contêm disposições que se distinam a melhorar a segurança e saúde dos trabalhadores em geral;
+Considerando que as directivas em matéria de segurança e saúde no trabalho e, nomeadamente, a Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria de segurança e de saúde dos trabalhadores no trabalho ([^4^](http://publications.europa.eu/resource/cellar/f3b7f019-57e0-41c7-9c4f-4ee66958e32e.0019.03/DOC_1#E0004)), contêm disposições que se distinam a melhorar a segurança e saúde dos trabalhadores em geral;
 
 Considerando que a situação específica dos trabalhadores que têm uma relação de trabalho a termo ou uma relação de trabalho temporário bem como a especificidade dos riscos a que esses trabalhadores estão expostos em certos sectores tornam necessária uma regulamentação complementar especial, nomeadamente no que se refere à informação, e à vigilância médica dos trabalhadores em causa;
 
