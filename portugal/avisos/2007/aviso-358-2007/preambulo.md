@@ -1,4 +1,6 @@
-Por ordem superior se torna público que, por notificação de 11 de Setembro de 2006, o Ministério dos Negócios Estrangeiros do Reino dos Países Baixos notificou terem os Países Baixos (para as Antilhas Holandesas: Curaçao) comunicado a sua autoridade competente para efeitos da Convenção Relativa à Supressão da Exigência da Legalidade dos Actos Públicos Estrangeiros, adoptada na Haia em 5 de Outubro de 1961.
+Por ordem superior se torna público que, por notificação de 11 de Setembro de 2006, o Ministério dos Negócios Estrangeiros do Reino dos Países Baixos notificou ter os Países Baixos (para as Antilhas Holandesas: Curaçao) comunicado a sua autoridade competente para efeitos da Convenção Relativa à Supressão da Exigência da Legalização dos Actos Públicos Estrangeiros, adoptada na Haia em 5 de Outubro de 1961.
+
+> Alterado pelo/a [Aviso n.º 366/2007](https://diariodarepublica.pt/dr/detalhe/aviso/366-2007-635835), publicado em 2007-06-28.
 
 Autoridade - Países-Baixos (para as Antilhas Holandesas: Curaçao), 11 de Julho de 2006 (informação adicional).
 
