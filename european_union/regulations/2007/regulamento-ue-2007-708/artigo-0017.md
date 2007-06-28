@@ -1,0 +1,3 @@
+###### Artigo 17.º — Planos de emergência
+
+Relativamente a todas as introduções não rotineiras e libertações-piloto, o requerente deve elaborar um plano de emergência, a aprovar pela autoridade competente, que deve incluir, designadamente, a retirada do meio das espécies introduzidas ou uma redução da sua densidade, caso se verifiquem acontecimentos imprevistos com efeitos negativos para o ambiente ou para as populações nativas. Se tal acontecimento se verificar, os planos de emergência devem ser aplicados imediatamente e a licença retirada, a título temporário ou definitivo, de acordo com o artigo 12.º

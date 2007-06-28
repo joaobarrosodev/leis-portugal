@@ -1,0 +1,3 @@
+###### Artigo 5.º — Órgãos decisórios e consultivos
+
+Os Estados-Membros designam a autoridade ou as autoridades competentes responsáveis por assegurar o cumprimento das disposições do presente regulamento (a seguir denominada «autoridade(s) competente(s)»). Cada autoridade competente pode nomear um comité consultivo para a assistir, que deve incluir peritos com a especialização científica adequada (a seguir denominado «comité consultivo»). Caso um Estado-Membro não nomeie um comité consultivo, a «autoridade competente» ou as «autoridades competentes» devem assumir as tarefas que presente regulamento atribui ao comité consultivo.
