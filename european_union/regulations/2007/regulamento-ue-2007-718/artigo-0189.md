@@ -1,0 +1,3 @@
+###### Artigo 189.º — Apuramento das contas
+
+As disposições pormenorizadas relativas ao apuramento das contas são estabelecidas nos acordos sectoriais e nas convenções de financiamento referidos, respectivamente, nos artigos 7.º e 8.º Estas devem ser compatíveis com as regras pertinentes aplicáveis ao Fundo Europeu Agrícola de Desenvolvimento Rural, estabelecido no Regulamento (CE) n.º 1290/2005 do Conselho [([^16])](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntr16-L_2007170PT.01000101-E0016) e nos regulamentos que estabelecem as regras de execução pormenorizadas do mesmo. Podem, em especial, ser previstas consultas do Comité dos Fundos Agrícolas.
