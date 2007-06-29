@@ -1,9 +1,7 @@
-###### Artigo 7º
+###### Artigo 7.º
 
-No que se refere às alterações a que se refere o artigo 6o., a Comissão será assistida por um comité consultivo composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+1. A Comissão é assistida por um comité na adopção das alterações previstas no artigo 6.º
 
-O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa, se necessário procedendo a uma votação.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE ([^4^](http://publications.europa.eu/resource/cellar/fae0393b-831b-49ec-b9fd-2a13ecc8cd0e.0017.03/DOC_1#E0004)), tendo-se em conta o disposto no seu artigo 8.º
 
-Esse parecer deve ser exarado em acta; além disso, cada Estado-membro tem o direito de solicitar que a sua posição conste da acta.
-
-A Comissão tomará na melhor conta o parecer emitido pelo comité. O comité será por ela informado do modo como tomou em consideração o seu parecer.
+3. O Comité aprovará o seu regulamento interno.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-07-17 | Directiva 90/377/CEE do Conselho, de 29 de Junho de 1990 |
+| 2007-06-29 | M1 e mais 5 atos |

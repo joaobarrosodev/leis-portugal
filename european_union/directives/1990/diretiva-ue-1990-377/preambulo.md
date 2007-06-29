@@ -1,22 +1,20 @@
-**Directiva 90/377/CEE do Conselho, de 29 de Junho de 1990, que estabelece um processo comunitário que assegure a transparência dos preços no consumidor final industrial de gás e electricidade** *Jornal Oficial nº L 185 de 17/07/1990 p. 0016 - 0024 Edição especial finlandesa: Capítulo 15 Fascículo 9 p. 0236 Edição especial sueca: Capítulo 15 Fascículo 9 p. 0236*
+de 29 de Junho de 1990
 
-DIRECTIVA DO CONSELHO de 29 de Junho de 1990 que estabelece um processo comunitário que assegure a transparência dos preços no consumidor final industrial de gás e electricidade (90/377/CEE)
+que estabelece um processo comunitário que assegure a transparência dos preços no consumidor final industrial de gás e electricidade
+
+(90/377/CEE)
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 213o.,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 213.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fae0393b-831b-49ec-b9fd-2a13ecc8cd0e.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/fae0393b-831b-49ec-b9fd-2a13ecc8cd0e.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/fae0393b-831b-49ec-b9fd-2a13ecc8cd0e.0017.03/DOC_1#E0003)),
 
-Considerando que a transparência dos preços da energia,
-
-na medida em que reforça as condições que garantem que
-
-a concorrência não seja falseada no mercado comum, é essencial para a realização e o bom funcionamento do mercado interno da energia;
+Considerando que a transparência dos preços da energia, na medida em que reforça as condições que garantem que a concorrência não seja falseada no mercado comum, é essencial para a realização e o bom funcionamento do mercado interno da energia;
 
 Considerando que esta transparência pode contribuir para eliminar as discriminações aplicadas em relação aos consumidores, facilitando-lhes a livre escolha entre fontes de energia e entre fornecedores;
 
