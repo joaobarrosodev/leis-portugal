@@ -7,3 +7,5 @@
 3. A presente directiva e as directivas específicas não afectam as medidas tomadas a nível comunitário ou nacional, no respeito do direito comunitário, com vista a prosseguir objectivos de interesse geral, em especial relacionados com a regulamentação de conteúdos e a política audiovisual.
 
 4. A presente directiva e as directivas específicas não afectam o disposto na Directiva 1999/5/CE.
+
+5. A presente directiva e as directivas específicas não prejudicam as eventuais medidas específicas aprovadas para fins de regulamentação da itinerância internacional nas redes telefónicas móveis públicas da Comunidade.
