@@ -1,5 +1,5 @@
 ###### Artigo 8.º — Condições específicas
 
-1. Só são permitidas as alegações nutricionais que constem do anexo e preencham as condições estabelecidas no presente regulamento.
+1. Só são permitidas as alegações nutricionais que constem do Anexo e que preencham as condições estabelecidas no presente regulamento.
 
-2. As alterações do anexo são aprovadas nos termos do n.º 2 do artigo 24.º e, sempre que necessário, após consulta à Autoridade.
+2. As alterações do Anexo são aprovadas nos termos do n.º 2 do artigo 25.º e, sempre que necessário, após consulta à Autoridade. Quando necessário, a Comissão associa as partes interessadas, nomeadamente os operadores das empresas do sector alimentar e as associações de consumidores, à avaliação da percepção e compreensão das alegações em questão.

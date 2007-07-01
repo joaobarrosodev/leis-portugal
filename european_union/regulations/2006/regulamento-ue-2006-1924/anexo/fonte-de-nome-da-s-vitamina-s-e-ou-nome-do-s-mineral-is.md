@@ -1,0 +1,3 @@
+### FONTE DE [NOME DA(S) VITAMINA(S)] E/OU [NOME DO(S) MINERAL(IS)]
+
+Uma alegação de que um alimento é uma fonte de vitaminas e/ou de minerais, ou qualquer alegação que possa ter o mesmo significado para o consumidor, só pode ser feita quando o produto contiver, pelo menos, a quantidade significativa definida no Anexo da Directiva 90/496/CEE ou uma quantidade prevista por derrogações concedidas nos termos do artigo 6.º do Regulamento (CE) n.º 1925/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006, relativo à adição aos alimentos de vitaminas, minerais e determinadas outras substâncias ([^16^](http://publications.europa.eu/resource/cellar/eef80b18-409e-457c-bdfc-b76aa18b1957.0017.03/DOC_1#E0016)).

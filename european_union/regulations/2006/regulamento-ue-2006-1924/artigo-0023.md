@@ -1,11 +1,9 @@
-###### Artigo 23.º — Medidas de salvaguarda
+###### Artigo 23.º — Procedimento de notificação
 
-1. Sempre que um Estado-Membro tenha motivos sérios para considerar que uma alegação não cumpre o disposto no presente regulamento ou que o fundamento científico previsto no artigo 6.º é insuficiente, pode suspender temporariamente a utilização dessa alegação no seu território.
+1. Caso um Estado-Membro considere necessário aprovar nova legislação, deve comunicar à Comissão e aos restantes Estados-Membros as medidas previstas, especificando os motivos que as justificam.
 
-Desse facto deve informar os restantes Estados-Membros e a Comissão, apresentando os motivos da suspensão.
+2. A Comissão deve consultar o Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo n.º 1 do artigo 58.º do Regulamento (CE) n.º 178/2002 (a seguir designado por «Comité»), caso considere útil tal consulta ou caso um Estado-Membro o solicite, e deve dar parecer sobre as medidas previstas.
 
-2. É tomada uma decisão nos termos do n.º 2 do artigo 24.º, se for caso disso depois de obtido o parecer da Autoridade.
+3. O Estado-Membro em causa pode adoptar as medidas previstas seis meses após a notificação referida no n.º 1, desde que o parecer da Comissão não seja negativo.
 
-A Comissão pode dar início a este procedimento por iniciativa própria.
-
-3. O Estado-Membro referido no n.º 1 pode manter a suspensão até que lhe seja notificada a decisão mencionada no n.º 2.
+Caso o seu parecer seja negativo, a Comissão deve determinar, nos termos do n.º 2 do artigo 25.º e antes do termo do prazo referido no primeiro parágrafo do presente número, se as medidas previstas podem ser aplicadas. A Comissão pode solicitar que sejam introduzidas determinadas alterações nas medidas previstas.

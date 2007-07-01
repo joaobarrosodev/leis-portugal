@@ -1,23 +1,11 @@
-###### Artigo 19.º — Registo comunitário
+###### Artigo 19.º — Alteração, suspensão e revogação de autorizações
 
-1. A Comissão deve criar e manter um registo comunitário das alegações nutricionais e de saúde sobre os alimentos, adiante designado «Registo».
+1. O requerente/utilizador de uma alegação incluída numa das listas previstas nos artigos 13.º e 14.º pode solicitar uma alteração da lista em causa. São aplicáveis, com as necessárias adaptações, os procedimentos estabelecidos nos artigos 15.º a 18.º.
 
-2. O Registo deve incluir os seguintes elementos:
+2. Por iniciativa própria ou a pedido de um Estado-Membro ou da Comissão, a Autoridade deve dar parecer sobre a questão de saber se uma alegação de saúde incluída nas listas previstas nos artigos 13.º e 14.º continua a preencher as condições estabelecidas no presente regulamento.
 
-a) As alegações nutricionais e as condições que se lhes aplicam, tal como estabelecidas no anexo;
+A Autoridade deve transmitir imediatamente o seu parecer à Comissão, aos Estados-Membros e, se for caso disso, ao primeiro requerente da alegação em questão. Nos termos do n.º 1 do artigo 38.º do Regulamento (CE) n.º 178/2002, a Autoridade deve tornar público o seu parecer.
 
-b) As restrições aprovadas nos termos do n.º 5 do artigo 4.º;
+Tanto o requerente/utilizador como qualquer outra pessoa podem enviar observações à Comissão no prazo de trinta dias a contar da data da referida publicação.
 
-c) As alegações de saúde autorizadas e as condições que se lhes aplicam previstas no n.º 3 do artigo 13.º, no n.º 1 do artigo 14.º, no n.º 2 do artigo 18.º, no artigo 20.º, no n.º 2 do artigo 23.º e no n.º 6 do artigo 27.º, e as medidas nacionais a que se refere o n.º 3 do artigo 22.º;
-
-d) Uma lista das alegações de saúde rejeitadas e os motivos da rejeição.
-
-As alegações de saúde autorizadas com base em dados de propriedade industrial devem ser registadas num anexo separado do Registo com as seguintes informações:
-
-1) Data em que a Comissão autorizou a alegação de saúde e nome do requerente inicial a quem foi concedida a autorização;
-
-2) Indicação de que a Comissão autorizou a alegação de saúde com base em dados de propriedade industrial;
-
-3) Indicação de que a utilização da alegação de saúde é restrita, a menos que um requerente posterior obtenha autorização para a alegação sem referência aos dados de propriedade industrial do requerente inicial.
-
-3. O Registo deve ser posto à disposição do público.
+A Comissão deve examinar o parecer da Autoridade e quaisquer observações recebidas, o mais rapidamente possível. Se necessário, a autorização será alterada, suspensa ou revogada, nos termos dos artigos 17.º e 18.º.

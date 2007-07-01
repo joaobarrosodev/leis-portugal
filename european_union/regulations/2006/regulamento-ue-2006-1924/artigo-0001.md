@@ -2,16 +2,22 @@
 
 1. O presente regulamento harmoniza as disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de alegações nutricionais e de saúde, a fim de garantir o funcionamento eficaz do mercado interno, assegurando ao mesmo tempo um elevado nível de protecção dos consumidores.
 
-2. O presente regulamento é aplicável às alegações nutricionais e de saúde feitas em comunicações comerciais, quer na rotulagem, quer na apresentação ou na publicidade dos alimentos a fornecer como tais ao consumidor final, incluindo dos alimentos colocados no mercado sem serem embalados ou fornecidos a granel.
+2. O presente regulamento é aplicável às alegações nutricionais e de saúde feitas em comunicações comerciais, quer na rotulagem, quer na apresentação ou na publicidade dos alimentos a fornecer como tais ao consumidor final.
 
-É igualmente aplicável no que respeita aos alimentos destinados ao abastecimento de restaurantes, hospitais, escolas, refeitórios e outros estabelecimentos de restauração colectiva.
+No caso de alimentos não embalados previamente (incluindo produtos frescos, tais como a fruta, os legumes ou o pão) colocados à venda para o consumidor final ou para estabelecimentos de restauração colectiva, de alimentos embalados nos pontos de venda a pedido do comprador ou de alimentos pré-embalados com vista à sua venda imediata, não se aplicam o artigo 7.º nem as alíneas a) e b) do n.º 2 do artigo 10.º. Podem aplicar-se disposições nacionais até à aprovação de disposições comunitárias nos termos do n.º 2 do artigo 25.º.
 
-3. Uma marca de fabrico ou comercial ou uma denominação de fantasia que figure na rotulagem, apresentação ou publicidade de um alimento e que possa ser considerada uma alegação nutricional ou de saúde pode ser utilizada sem ser sujeita ao procedimento de autorização previsto no presente regulamento, desde que seja acompanhada de uma alegação nutricional ou de saúde que lhe esteja associada na rotulagem, apresentação ou publicidade que cumpra o disposto no presente regulamento.
+O presente regulamento é igualmente aplicável no que respeita aos alimentos destinados ao abastecimento de restaurantes, hospitais, escolas, refeitórios e outros estabelecimentos de restauração colectiva.
 
-4. O presente regulamento é aplicável sem prejuízo das seguintes disposições comunitárias:
+3. Uma marca de fabrico ou comercial ou uma denominação de fantasia que figure na rotulagem, na apresentação ou na publicidade de um alimento e que possa ser considerada uma alegação nutricional ou de saúde pode ser utilizada sem ser sujeita ao procedimento de autorização previsto no presente regulamento, desde que seja acompanhada de uma alegação nutricional ou de saúde associada na rotulagem, na apresentação ou na publicidade que cumpra o disposto no presente regulamento.
 
-a) Directiva 89/398/CEE e directivas aprovadas em sua execução;
+4. Para os descritores genéricos (denominações), tradicionalmente utilizados para indicar uma particularidade de uma categoria de alimentos ou bebidas susceptível de ter efeitos na saúde humana, pode ser aprovada, nos termos do n.º 2 do artigo 25.º, uma derrogação ao n.º 3, a pedido dos operadores de empresas do sector alimentar em causa. O pedido de derrogação deve ser enviado à autoridade nacional competente do Estado-Membro em causa, que deve transmiti-lo sem demora à Comissão. A Comissão aprova e publica as regras a que os operadores das empresas do sector alimentar devem obedecer na apresentação de tais pedidos, a fim de assegurar o seu tratamento com transparência e num prazo razoável.
 
-b) Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à exploração e à comercialização de águas minerais naturais [([^12])](http://publications.europa.eu/resource/cellar/e6b6f775-c3c7-48b8-a079-eb55cbc7a766.0017.03/DOC_1#ntr12-L_2006404PT.01000901-E0012);
+5. O presente regulamento é aplicável sem prejuízo das seguintes disposições comunitárias:
 
-c) Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano [([^13])](http://publications.europa.eu/resource/cellar/e6b6f775-c3c7-48b8-a079-eb55cbc7a766.0017.03/DOC_1#ntr13-L_2006404PT.01000901-E0013).
+a) Directiva 89/398/CEE e directivas aprovadas relativas a alimentos para utilizações nutricionais específicas;
+
+b) Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à exploração e à comercialização de águas minerais naturais ([^12^](http://publications.europa.eu/resource/cellar/eef80b18-409e-457c-bdfc-b76aa18b1957.0017.03/DOC_1#E0012));
+
+c) Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^13^](http://publications.europa.eu/resource/cellar/eef80b18-409e-457c-bdfc-b76aa18b1957.0017.03/DOC_1#E0013));
+
+d) Directiva 2002/46/CE.

@@ -1,3 +1,3 @@
-###### Artigo 26.º — Avaliação
+###### Artigo 26.º — Controlo
 
-Até 19 de Janeiro de 2013, a Comissão deve apresentar ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do presente regulamento, nomeadamente sobre a evolução do mercado dos alimentos acerca dos quais são feitas alegações nutricionais ou de saúde e sobre a forma como os consumidores entendem as alegações, acompanhado, se necessário, de uma proposta de alterações.
+Para permitir um controlo eficaz dos alimentos que ostentem alegações nutricionais ou de saúde, os Estados-Membros podem exigir que o fabricante ou o responsável pela colocação desses alimentos no mercado do seu território informe a autoridade competente dessa colocação no mercado, enviando-lhe um modelo do rótulo utilizado para o produto em questão.
