@@ -14,6 +14,10 @@
 
 7 - O interessado pode requerer ao tribunal tributário competente a revogação da decisão que determinou a apreensão de bens com fundamento em ilegalidade.
 
+8 - Autuadas as infracções previstas no presente diploma em matéria de imposto sobre os veículos e de imposto único de circulação, há lugar à apreensão ou imobilização imediata do veículo, bem como à apreensão dos documentos que titulem a respectiva circulação, até ao cumprimento das obrigações tributárias em falta.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 22-A/2007 - Diário da República n.º 124/2007, Suplemento n.º 1, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204), em vigor a partir de 2007-07-01
+
 > Alterado pelo/a Artigo 95.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 60.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, Suplemento n.º 1, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
