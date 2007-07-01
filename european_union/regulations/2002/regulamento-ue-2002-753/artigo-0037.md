@@ -8,7 +8,7 @@ b) Nome de uma ou várias castas de videira. As castas em questão são utilizad
 
 i) as condições de utilização sejam conformes às regras aplicáveis aos produtores de vinho do país terceiro em causa, incluindo as emanadas de organizações profissionais representativas,
 
-ii) os nomes e sinónimos de castas estejam em conformidade com o n.º 3, alíneas a), b) e c), do artigo 20.º do Regulamento (CE) n.º 1227/2000 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0023)) e
+ii) os nomes e sinónimos de castas estejam em conformidade com o n.º 3, alíneas a), b) e c), do artigo 20.º do Regulamento (CE) n.º 1227/2000 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0023)) e
 
 iii) as condições referidas no n.º 1, alíneas c), d), e), e f), do artigo 19.º sejam cumpridas. As disposições do n.º 2 do artigo 19.º aplicam-se *mutatis mutandis*;
 

@@ -150,7 +150,7 @@
 
 ## ANEXO II
 
-[Nomes das castas de videira e seus sinónimos que incluem uma indicação geográfica (^30^) e que podem figurar na rotulagem dos vinhos nos termos do n.º 2 do artigo 19.º](anexo-ii/nomes-das-castas-de-videira-e-seus-sinonimos-que-incluem-uma.md)
+[Nomes das castas de videira ou dos seus sinónimos que incluem uma indicação geográfica (^30^) e que podem figurar na rotulagem dos vinhos nos termos do n.º 2 do artigo 19.º](anexo-ii/nomes-das-castas-de-videira-ou-dos-seus-sinonimos-que-inclue.md)
 
 [ANEXO III](anexo-iii/anexo.md)
 
@@ -180,62 +180,62 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0001)) JO L 179 de 14.7.1999, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0001)) JO L 179 de 14.7.1999, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0002)) JO L 345 de 29.12.2001, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0002)) JO L 345 de 29.12.2001, p. 10.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0003)) JO L 309 de 8.11.1990, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0003)) JO L 309 de 8.11.1990, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0004)) JO L 128 de 10.5.2001, p. 54.
+> ([^4^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0004)) JO L 128 de 10.5.2001, p. 54.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0005)) JO L 368 de 31.12.1991, p. 15.
+> ([^5^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0005)) JO L 368 de 31.12.1991, p. 15.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0006)) JO L 56 de 14.3.1995, p. 3.
+> ([^6^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0006)) JO L 56 de 14.3.1995, p. 3.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0007)) JO L 252 de 4.10.1996, p. 10.
+> ([^7^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0007)) JO L 252 de 4.10.1996, p. 10.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0008)) JO L 124 de 25.4.1998, p. 22.
+> ([^8^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0008)) JO L 124 de 25.4.1998, p. 22.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0009)) JO L 185 de 25.7.2000, p. 24.
+> ([^9^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0009)) JO L 185 de 25.7.2000, p. 24.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0010)) JO L 42 de 15.2.1975, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0010)) JO L 42 de 15.2.1975, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0011)) JO L 398 de 30.12.1989, p. 18.
+> ([^11^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0011)) JO L 398 de 30.12.1989, p. 18.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0012)) JO L 186 de 30.6.1989, p. 21.
+> ([^12^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0012)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0013)) JO L 65 de 11.3.1992, p. 32.
+> ([^13^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0013)) JO L 65 de 11.3.1992, p. 32.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0014)) JO L 109 de 6.5.2000, p. 29.
+> ([^14^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0014)) JO L 109 de 6.5.2000, p. 29.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0015)) JO L 310 de 28.11.2001, p. 19.
+> ([^15^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0015)) JO L 310 de 28.11.2001, p. 19.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0016)) JO L 128 de 10.5.2001, p. 32.
+> ([^16^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0016)) JO L 128 de 10.5.2001, p. 32.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0017)) JO L 198 de 22.7.1991, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0017)) JO L 198 de 22.7.1991, p. 1.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0018)) JO L 75 de 16.3.2002, p. 21.
+> ([^18^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0018)) JO L 75 de 16.3.2002, p. 21.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0019)) JO L 109 de 25.4.2002, p. 20.
+> ([^19^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0019)) JO L 109 de 25.4.2002, p. 20.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0020)) JO L 365 de 31.12.1994, p. 10.
+> ([^20^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0020)) JO L 365 de 31.12.1994, p. 10.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0021)) JO L 302 de 19.10.1992, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0021)) JO L 302 de 19.10.1992, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0022)) JO L 185 de 25.7.2000, p. 17.
+> ([^22^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0022)) JO L 185 de 25.7.2000, p. 17.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0023)) JO L 143 de 16.6.2000, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0023)) JO L 143 de 16.6.2000, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0024)) JO L 128 de 10.5.2001, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0024)) JO L 128 de 10.5.2001, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0026)) JO L 84 de 27.3.1987, p. 59.
+> ([^25^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0026)) JO L 84 de 27.3.1987, p. 59.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0027)) JO L 232 de 9.8.1989, p. 13.
+> ([^26^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0027)) JO L 232 de 9.8.1989, p. 13.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0028)) JO L 368 de 31.12.1991, p. 1
+> ([^27^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0028)) JO L 368 de 31.12.1991, p. 1
 
-> ([^28^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0029)) JO L 231 de 13.8.1992, p. 9.
+> ([^28^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0029)) JO L 231 de 13.8.1992, p. 9.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0030)) JO L 84 de 27.3.1987, p. 1.
+> ([^29^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0030)) JO L 84 de 27.3.1987, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#src.E0031)) Estes nomes de castas ou seus sinónimos correspondem, parcial ou totalmente, em tradução ou sob uma forma adjectiva, a indicações geográficas utilizadas para designar um vinho.
+> ([^30^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#src.E0031)) Estes nomes de castas ou seus sinónimos correspondem, parcial ou totalmente, em tradução ou sob uma forma adjectiva, a indicações geográficas utilizadas para designar um vinho.

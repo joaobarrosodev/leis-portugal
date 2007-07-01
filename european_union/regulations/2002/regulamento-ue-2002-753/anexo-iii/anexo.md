@@ -68,7 +68,7 @@
 | Αμπέλι (Ampeli) | Todos | Vqprd e VDM com IG | Grego |  |  |
 | Αμπελώνας(ες) (Ampelonas ès) | Todos | Vqprd e VDM com IG | Grego |  |  |
 | Aρχοντικό (Archontiko) | Todos | Vqprd e VDM com IG | Grego |  |  |
-| Κάβα [(^1^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0033) (Cava) | Todos | VDM com IG | Grego |  |  |
+| Κάβα [(^1^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0033) (Cava) | Todos | VDM com IG | Grego |  |  |
 | Από διαλεκτούς αμπελώνες (Grand Cru) | Μoσχάτος Κεφαλληνίας (Moscatel de Cefalónia), Μοσχάτος Πατρών (Moscatel de Patras), Μοσχάτος Ρίου-Πατρών (Moscatel Rion de Patras), Μοσχάτος Λήμνου (Moscatel de Lemnos), Μοσχάτος Ρόδου (Moscatel de Rhodos), Σάμος (Samos) | Vlqprd | Grego |  |  |
 | Ειδικά Επιλεγμένος (Grand réserve) | Todos | Vqprd e Vlqprd | Grego |  |  |
 | Κάστρο (Kastro) | Todos | Vqprd e VDM com IG | Grego |  |  |
@@ -90,8 +90,8 @@
 | Denominacion de origen (DO) | Todos | Vqprd, Veqprd, Vfqprd e Vlqprd | Espanhol | 2003 | Chile |
 | Denominacion de origen calificada (DOCa) | Todos | Vqprd, Veqprd, Vfqprd e Vlqprd | Espanhol |  |  |
 | Vino dulce natural | Todos | Vlqprd | Espanhol |  |  |
-| Vino generoso | [(^2^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0034) | Vlqprd | Espanhol | 2003 | Chile |
-| Vino generoso de licor | [(^3^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0035) | Vlqprd | Espanhol |  |  |
+| Vino generoso | [(^2^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0034) | Vlqprd | Espanhol | 2003 | Chile |
+| Vino generoso de licor | [(^3^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0035) | Vlqprd | Espanhol |  |  |
 | Menções previstas no artigo 28.º |  |  |  |  |  |
 | Vino de la Tierra | Todos | VDM com IG | [**►C3**](http://publications.europa.eu/resource/celex/32005R1512R%2801%29) Espanhol**◄** |  |  |
 | Menções tradicionais complementares previstas no artigo 23.º |  |  |  |  |  |
@@ -343,13 +343,13 @@
 | Nobre | DO Dão | Vqprd | Português |  |  |
 | Reserva | Todos | Vqprd, Vlqprd, Veqprd e VDM com IG | Português |  |  |
 | Reserva velha (ou grande reserva) | DO Madeira | Veqprd e Vlqprd | Português |  |  |
-| Ruby | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0036) |
+| Ruby | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
 | Solera | DO Madeira | Vlqprd | Português |  |  |
 | Super reserva | Todos | Vmqprd | Português |  |  |
 | Superior | Todos | Vqprd, Vlqprd e VDM com IG | Português |  |  |
-| Tawny | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0036) |
+| Tawny | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
 | Vintage completado ou não por Late Bottle (LBV) ou Character | DO Porto | Vlqprd | Inglês |  |  |
-| Vintage | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/e79732e7-648d-4f83-987e-5cafbc886a77.0016.04/DOC_1#E0036) |
+| Vintage | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
 | [▼M12](http://publications.europa.eu/resource/celex/32007R0382) |  |  |  |  |  |
 | ROMÉNIA |  |  |  |  |  |
 | Menções específicas tradicionais previstas no artigo 29.º |  |  |  |  |  |
