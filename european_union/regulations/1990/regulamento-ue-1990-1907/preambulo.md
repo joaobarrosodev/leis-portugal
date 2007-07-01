@@ -1,65 +1,9 @@
-de 26 de Junho de 1990
+> 1990R1907 — PT — 01.07.2007 — 007.001
 
-relativo a certas normas de comercialização aplicáveis aos ovos
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31990R1907) [REGULAMENTO (CEE) N.º 1907/90 DO CONSELHO](http://publications.europa.eu/resource/celex/31990R1907) [de 26 de Junho de 1990](http://publications.europa.eu/resource/celex/31990R1907) [relativo a certas normas de comercialização aplicáveis aos ovos](http://publications.europa.eu/resource/celex/31990R1907) (JO L 173, 6.7.1990, p.5)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Regulamento (CEE) n.º 2771/75 do Conselho, de 29 de Outubro de 1975, que estabelece a organização comum de mercado no sector dos ovos ([^1^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#E0001)), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1235/89 ([^2^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#E0002)), e, nomeadamente, o n.º 2 do seu artigo 2.º,
-
-Tendo em conta a proposta da Comissão,
-
-Considerando que o Regulamento (CEE) n.º 2771/75 prevê a fixação de normas de comercialização que podem incidir, nomeadamente, sobre a classificação por categoria de qualidade e classe de peso, a embalagem, a armazenagem, o transporte, a apresentação e a marcação dos ovos;
-
-Considerando que tais normas são susceptíveis de contribuir para a melhoria da qualidade dos ovos e facilitar, por esse facto, o seu escoamento; que, por conseguinte, é do interesse dos produtores, dos comerciantes e dos consumidores que sejam aplicadas normas de comercialização no que respeita aos ovos de galinha próprios para o consumo humano;
-
-Considerando que o Regulamento (CEE) n.º 2772/75 ([^3^](http://publications.europa.eu/resource/cellar/820cd4ef-0ab2-4bbe-b83e-2a27d712cf2e.0016.03/DOC_1#E0003))fixa certas normas de comercialização aplicáveis aos ovos, que devem ser reexaminadas regularmente de forma a proporcionar melhores garantias e uma informação mais precisa ao consumidor final dos ovos, nomeadamente à luz da evolução das práticas comerciais;
-
-Considerando que a experiência adquirida com as normas existentes e as consultas a organizações representativas do comércio e dos consumidores mostraram a necessidade de proceder a novas adaptações e de prever a adopção de regras específicas, de acordo com o processo previsto no artigo 17.º do Regulamento (CEE) n.º 2771/75, de modo a facilitar ulteriores adaptações;
-
-Considerando que o estabelecimento de tais normas exige que se estabeleça uma distinção clara entre ovos próprios e impróprios para o consumo humano, nomeadamente os ovos partidos ou incubados, destinando-se estes últimos, em princípio, a ser utilizados por indústrias que não a da alimentação humana; que essa regulamentação exige, além disso, que os ovos de outras espécies não possam ser misturados com ovos de galinha;
-
-Considerando que as normas devem ser aplicáveis a todos os ovos de galinha comercializados no território da Comunidade; que, todavia, se afigura necessário excluir do seu campo de aplicação certas formas de venda do produtor ao consumidor, na medida em que se trate de pequenas quantidades; que convém, por outro lado, dispensar da classificação e da marcação os ovos transportados do local de produção para um centro de inspecção e classificação ou para. certos mercados grossistas e os ovos destinados à indústria alimentar;
-
-Considerando que importa, por isso, estabelecer a lista de fornecedores das empresas habilitadas a classificar os ovos por categoria de qualidade e classe de peso;
-
-Considerando que é conveniente reservar a classificação dos ovos às empresas suficientemente equipadas para esse efeito;
-
-Considerando que as normas de qualidade respeitantes aos ovos devem ser facilmente compreensíveis para o consumidor e ir ao encontro dos esforços de racionalização desenvolvidos em todos os estádios da distribuição; que, por conseguinte, convém prever um número limitado mas suficiente de categorias de qualidade e classes de peso;
-
-Considerando que o consumidor deve ter a possibilidade de distinguir os ovos de diferentes categorias de qualidade e classes de peso; que essa exigência pode ser satisfeita pela aposição de marcas nos ovos e nas embalagens;
-
-Considerando que é necessário determinar as indicações que podem ser utilizadas nas embalagens e as que o devem ser; que a utilização de determinadas indicações facultativas deve ser objecto de regras pormenorizadas a adoptar de acordo com o processo previsto no artigo 17.º do Regulamento (CEE) n.º 2771/75;
-
-Considerando que a marcação dos «ovos frescos» pode ser facultativa, dado que a marcação obrigatória dos restantes ovos assegura uma fácil distinção;
-
-Considerando que deve ser permitido a qualquer pessoa que comercialize «ovos frescos» apor nesses ovos outras menções com fins publicitários;
-
-Considerando que é desejável permitir aos operadores apor directamente nos ovos determinadas menções até agora reservadas às pequenas embalagens; que a utilização dessas menções deve ser sujeita a condições idênticas às previstas para as embalagens e a uma vigilância rigorosa; que, no caso de ovos destinados à venda a granel, a data da classificação deve substituir a data da embalagem;
-
-Considerando que qualquer outra marcação poderia modificar as condições do comércio no interior da Comunidade;
-
-Considerando que as definições previstas nos anteriores regulamentos comunitários relativas à embalagem e à apresentação dos ovos para venda devem ser estabelecidas de forma mais precisa; que se tornou necessário prever determinadas garantias para a venda a retalho de ovos sem embalagem especial;
-
-Considerando que a experiência demonstrou que as normas actualmente em vigor, que prevêem a possibilidade de utilizar somente a data de venda recomendada nos ovos ou nas suas embalagens, para além da obrigatória data de embalagem, são demasiado rígidas; que, portanto, deve ser prevista a possibilidade de utilização de outras datas, em condições adequadas; que a prática actual mostra que a indicação do período de embalagem pode ser dispensada;
-
-Considerando que devem ser adoptadas disposições comuns de embalagem que assegurem a manutenção da qualidade dos ovos e que facilitem as trocas e o controlo da conformidade com as normas;
-
-Considerando que, a fim de permitir uma escolha livre ao consumidor e de assegurar que lhe são apresentados produtos em conformidade com as normas de qualidade e de peso, os retalhistas devem fornecer informações adequadas quer nas próprias mercadorias apresentadas quer junto às mesmas;
-
-Considerando que é indispensável, no interesse do produtor e do consumidor, que os ovos importados de países terceiros estejam em conformidade com as normas comunitárias;
-
-Considerando que as disposições especiais em vigor em certos países terceiros podem justificar derrogações com vista a permitir, nesses casos, exportações para fora da Comunidade; que se mostra oportuno excluir do âmbito de aplicação das normas comunitárias os ovos importados de países terceiros ou exportados para países terceiros, em pequenas quantidades, pelo consumidor para sua utilização pessoal;
-
-Considerando que compete a cada Estado-membro designar o ou os organismos responsáveis pelo controlo; que as regras desse controlo devem ser uniformes;
-
-Considerando que compete igualmente a cada Estado-membro prever as sanções aplicáveis aos transgressores;
-
-Considerando que as disposições do presente regulamento não afectam as disposições comunitárias que possam vir a ser adoptadas com vista à harmonização das disposições em matéria de legislação veterinária e de legislação sobre géneros alimentícios e que se destinem a proteger a saúde das pessoas e dos animais e a evitar falsificações e fraudes;
-
-Considerando que, dadas as alterações substanciais acima mencionadas e a necessidade de introduzir um determinado número de alterações de carácter meramente redaccional no Regulamento (CEE) n.º 2772/75, é aconselhável, por razões de clareza, reformular a legislação aplicável ao sector;
-
-Considerando que, por conseguinte, o Regulamento (CEE) n.º 2772/75 pode ser revogado,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 1028/2006 do Conselho de 19 de Junho de 2006](http://publications.europa.eu/resource/celex/32006R1028) — L 186 — 1 — 7.7.2006
