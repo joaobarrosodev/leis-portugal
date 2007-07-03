@@ -2,7 +2,7 @@
 
 1. As zonas de protecção do olho-de-vidro laranja são as zonas marinhas seguintes:
 
-a) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: 57° 00′ N, 11° 00′ W 57° 00′ N, 8° 30′ W 56° 23′ N, 8° 30′ W 55° 00′ N, 9° 38′ W 55° 00′ N, 11° 00′ W 57° 00′ N, 11° 00′ W
+a) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
 57° 00′ N, 11° 00′ W
 
@@ -16,7 +16,7 @@ a) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as se
 
 57° 00′ N, 11° 00′ W
 
-b) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: 55° 30′ N, 15° 49′ W 53° 30′ N, 14° 11′ W 50° 30′ N, 14° 11′ W 50° 30′ N, 15° 49′ W
+b) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
 55° 30′ N, 15° 49′ W
 
@@ -26,7 +26,7 @@ b) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as se
 
 50° 30′ N, 15° 49′ W
 
-c) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas: 55° 00′ N, 13° 51′ W 55° 00′ N, 10° 37′ W 54° 15′ N, 10° 37′ W 53° 30′ N, 11° 50′ W 53° 30′ N, 13° 51′ W
+c) A zona marinha delimitada pelas linhas de rumo que unem sequencialmente as seguintes coordenadas:
 
 55° 00′ N, 13° 51′ W
 

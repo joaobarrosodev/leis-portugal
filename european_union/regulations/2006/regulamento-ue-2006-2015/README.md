@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-29 | Regulamento (CE) n. o 2015/2006 do Conselho, de 19 de Dezembro de 2006 |
+| 2007-07-03 | REGULAMENTO (CE) N. o 609/2007 e mais 1 ato |
