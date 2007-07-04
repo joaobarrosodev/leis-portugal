@@ -1,0 +1,16 @@
+# Lei n.º 23/2007
+
+Aprova o regime jurídico de entrada, permanência, saída e afastamento de estrangeiros do território nacional
+
+- Identificador: `pt:dre:635814:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2007-67564445)
+- Registo no leis-portugal: `data/portugal/leis/2007/lei-23-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-07-04 | Lei n.º 23/2007 |

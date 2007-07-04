@@ -1,0 +1,27 @@
+###### Artigo 85.º — Cancelamento da autorização de residência
+
+1 - A autorização de residência é cancelada sempre que:
+
+a) O seu titular tenha sido objecto de uma decisão de expulsão do território nacional; ou
+
+b) A autorização de residência tenha sido concedida com base em declarações falsas ou enganosas, documentos falsos ou falsificados, ou através da utilização de meios fraudulentos; ou
+
+c) Em relação ao seu titular existam razões sérias para crer que cometeu actos criminosos graves ou existam indícios reais de que tenciona cometer actos dessa natureza, designadamente no território da União Europeia; ou
+
+d) Por razões de ordem ou segurança públicas.
+
+2 - Sem prejuízo da aplicação de disposições especiais, a autorização de residência pode igualmente ser cancelada quando o interessado, sem razões atendíveis, se ausente do País:
+
+a) Sendo titular de uma autorização de residência temporária, seis meses consecutivos ou oito meses interpolados, no período total de validade da autorização;
+
+b) Sendo titular de uma autorização de residência permanente, 24 meses seguidos ou, num período de três anos, 30 meses interpolados.
+
+3 - A ausência para além dos limites previstos no número anterior deve ser justificada mediante pedido apresentado no SEF antes da saída do residente do território nacional ou, em casos excepcionais, após a sua saída.
+
+4 - Não é cancelada a autorização de residência aos cidadãos que estejam ausentes por períodos superiores aos previstos no n.º 2, quando comprovem que durante a sua ausência do território nacional estiveram no país de origem e que no mesmo desenvolveram uma actividade profissional ou empresarial ou de natureza cultural ou social.
+
+5 - O cancelamento da autorização de residência deve ser notificado ao interessado e comunicado, por via electrónica, ao ACIDI, I. P., e ao Conselho Consultivo com indicação dos fundamentos da decisão e implica a apreensão do correspondente título.
+
+6 - É competente para o cancelamento o Ministro da Administração Interna, com a faculdade de delegação no director-geral do SEF.
+
+7 - A decisão de cancelamento é susceptível de impugnação judicial, com efeito meramente devolutivo, perante os tribunais administrativos.
