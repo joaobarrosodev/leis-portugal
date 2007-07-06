@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-06-22 | REGULAMENTO (CE) N. o 910/2006 |
 | 2006-10-15 | REGULAMENTO (CE) N. o 1543/2006 |
 | 2007-03-07 | REGULAMENTO (CE) N. o 235/2007 |
+| 2007-07-06 | REGULAMENTO (CE) N. o 787/2007 |
