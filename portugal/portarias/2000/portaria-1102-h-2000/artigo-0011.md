@@ -20,10 +20,12 @@ f) A utilização destas redes apenas é permitida entre 1 de Outubro e 30 de Ab
 
 g) O número máximo de licenças é estabelecido em 100, podendo ser alterado por despacho do membro do Governo responsável pelo sector das pescas;
 
-h) Os pescadores apenas poderão operar na área de jurisdição da capitania onde residem, excepto quando residam na praia de Mira, em que podem operar nas capitanias de Aveiro e da Figueira da Foz, mas sempre nas zonas para o efeito demarcadas pela autoridade marítima.
+h) Os pescadores apenas poderão operar nas áreas de jurisdição da capitania onde residem e das capitanias limítrofes, nas zonas para o efeito demarcadas pela autoridade marítima.
 
 2 - Apenas serão licenciados para o uso desta arte os pescadores que façam parte das companhas da xávega.
 
 3 - O pedido de licença, a ser apresentado à Direcção-Geral das Pescas e Aquicultura, deverá ser acompanhado de atestado de residência, documento emitido pela capitania certificando que o requerente faz parte de uma companha de xávega e de cópia da respectiva cédula marítima, para comprovação dos critérios de prioridade previstos no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 759/2007 - Diário da República n.º 126/2007, Série I de 2007-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/759-2007-635816), em vigor a partir de 2007-07-08
 
 > Alterado pelo/a [Portaria n.º 386/2001 - Diário da República n.º 88/2001, Série I-B de 2001-04-14](https://diariodarepublica.pt/dr/detalhe/portaria/386-2001-356770), em vigor a partir de 2001-04-19
