@@ -261,3 +261,5 @@
 [Artigo 99.º — Disposições transitórias](artigo-0099.md)
 
 [Artigo 100.º — Entrada em vigor](artigo-0100.md)
+
+[Assinatura](assinatura.md)

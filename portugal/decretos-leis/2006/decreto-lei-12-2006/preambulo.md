@@ -29,3 +29,5 @@ Foram ouvidos o Instituto de Seguros de Portugal, as associações representativ
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 180/2007 - Diário da República n.º 89/2007, Série I de 2007-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2007-520853), em vigor a partir de 2007-07-08
