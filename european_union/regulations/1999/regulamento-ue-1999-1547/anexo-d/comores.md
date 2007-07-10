@@ -1,6 +1,0 @@
-### COMORES
-
-Na secção GJ («Resíduos de materiais têxteis»):
-
-| GJ 120 | 6309 00 | Artefactos de matérias têxteis, e artefactos de uso semelhante, usados. |
-| --- | --- | --- |
