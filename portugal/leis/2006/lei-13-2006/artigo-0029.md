@@ -6,10 +6,12 @@
 
 a) Seis meses para a generalidade das entidades transportadoras;
 
-b) Um ano para as câmaras municipais;
+b) Dezasseis meses para os municípios;
 
 c) Dois anos para as juntas de freguesia, instituições particulares de solidariedade social e outras pessoas colectivas sem fins lucrativos;
 
 d) Três anos para as pessoas colectivas sem fins lucrativos cujo objecto social seja a promoção de actividades culturais, recreativas e desportivas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 255/2007 - Diário da República n.º 134/2007, Série I de 2007-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2007-636068), em vigor a partir de 2007-07-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17-A/2006 - Diário da República n.º 102/2006, 2º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/lei/17-a-2006-663689), em vigor a partir de 2006-05-27
