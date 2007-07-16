@@ -1,0 +1,3 @@
+###### Artigo 24.º — Falta de certificado de motorista nacional de país terceiro
+
+A realização de transportes internacionais a coberto de uma licença comunitária, em que o veículo seja conduzido por motorista nacional de um país terceiro, sem o certificado exigido pelo artigo 3.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R0881" title="Link para Regulamento da Comunidade Europeia">881/92</a>, do Parlamento Europeu e do Conselho, de 26 de Março, com a redacção que lhe foi dada pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0484" title="Link para Regulamento da Comunidade Europeia">484/2002</a>, do Parlamento Europeu e do Conselho, de 19 de Março, é punível com coima de (euro) 750 a (euro) 2250.
