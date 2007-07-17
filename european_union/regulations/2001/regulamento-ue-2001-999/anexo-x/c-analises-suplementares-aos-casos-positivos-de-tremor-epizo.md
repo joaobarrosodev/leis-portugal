@@ -20,4 +20,4 @@ ii) Prova do anel com métodos adicionais de análise molecular
 
 Os resultados serão interpretados pelo laboratório comunitário de referência, assistido por um painel de peritos, que incluirá um representante do laboratório nacional de referência relevante. A Comissão será imediatamente informada acerca das conclusões dessa interpretação. As amostras que indiquem a presença da EEB por três diferentes métodos e aquelas que tenham tido resultados inconclusivos na prova do anel serão analisadas novamente através de um bioensaio em ratos, para confirmação final.
 
-A realização de mais testes sobre amostras colhidas de efectivos infectados na mesma exploração, em conformidade com o disposto no capítulo A, ponto 5 da parte II, do anexo III, obedecerá às orientações emitidas pelo laboratório comunitário de referência, após consulta do laboratório nacional de referência relevante.
+Serão realizados mais testes sobre amostras positivas a EET detectadas em efectivos infectados na mesma exploração, pelo menos sobre os dois primeiros casos positivos de EET detectados todos os anos após o caso índice.

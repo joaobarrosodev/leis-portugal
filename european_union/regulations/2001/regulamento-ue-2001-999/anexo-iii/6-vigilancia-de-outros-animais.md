@@ -4,7 +4,7 @@ Para além dos programas de vigilância descritos nos pontos 2, 3 e 4, os Estado
 
 — animais utilizados para a produção leiteira,
 
-— animais provenientes de países com casos autóctones de EET,
+— animais provenientes de países com casos nativos de EET,
 
 — animais que tenham consumido alimentos potencialmente contaminados,
 

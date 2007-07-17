@@ -1,5 +1,0 @@
-### CAPÍTULO G
-
-No que respeita às importações de produtos de origem animal de países terceiros, ou suas regiões, não classificados na categoria 1, os certificados adequados requeridos pela legislação comunitária devem ser complementados por uma declaração assinada pela autoridade competente do país de produção com a seguinte redacção:
-
-«Este produto de origem animal não contém, nem é derivado, de matérias de risco especificadas definidas no anexo V do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho de 22 de Maio de 2001, que estabelece regras para a prevenção, o controlo e a erradicação de determinadas encefalopatias espongiformes transmissíveis nem de carnes separadas mecanicamente obtidas a partir de ossos da cabeça ou da coluna vertebral de bovinos. Os animais não foram abatidos após atordoamento através da injecção de um gás na cavidade craniana, nem mortos instantaneamente pelo mesmo método, e não foram abatidos por laceração do tecido do sistema nervoso central após atordoamento através de um instrumento comprido de forma cilíndrica introduzido na cavidade craniana.»

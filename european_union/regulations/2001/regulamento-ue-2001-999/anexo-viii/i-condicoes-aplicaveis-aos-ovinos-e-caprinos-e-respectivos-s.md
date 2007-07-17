@@ -1,8 +1,8 @@
-### I. CONDIÇÕES APLICÁVEIS INDEPENDENTEMENTE DA CATEGORIA DO ESTADO-MEMBRO OU DO PAÍS TERCEIRO DE ORIGEM OU DE RESIDÊNCIA DO ANIMAL
+### I. CONDIÇÕES APLICÁVEIS AOS OVINOS E CAPRINOS E RESPECTIVOS SÉMEN E EMBRIÕES
 
 As seguintes condições aplicam-se às trocas de ovinos e caprinos:
 
-a) Os ovinos e caprinos de reprodução e de criação deverão possuir o genótipo de proteína do Prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^26^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0030)), ou ter permanecido continuamente, desde o nascimento ou nos últimos três anos, numa exploração ou explorações que, há pelo menos três anos, preencham os seguintes requisitos:
+a) Os ovinos e caprinos de reprodução e de criação deverão possuir o genótipo de proteína do Prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/219b2908-3891-4f10-b964-2014c4d5cc05.0016.03/DOC_1#E0030)), ou ter permanecido continuamente, desde o nascimento ou nos últimos três anos, numa exploração ou explorações que, há pelo menos três anos, preencham os seguintes requisitos:
 
 i) até 30 de Junho de 2007:
 
@@ -76,6 +76,6 @@ d) A partir de 1 de Janeiro de 2005 o sémen e os embriões de ovinos e caprinos
 
 i) serão recolhidos de animais que tenham permanecido sem interrupção, desde o nascimento ou nos últimos três anos de vida, numa exploração ou explorações que cumpram os requisitos da alínea a), subalínea i) ou, se adequado, da alínea a), subalínea ii) durante três anos; ou
 
-ii) no caso de sémen de ovinos, será recolhido de machos com o genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^27^](http://publications.europa.eu/resource/cellar/94a971d0-7790-4012-907d-ecd8ff34da77.0016.03/DOC_1#E0031)); ou
+ii) no caso de sémen de ovinos, será recolhido de machos com o genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/219b2908-3891-4f10-b964-2014c4d5cc05.0016.03/DOC_1#E0031)); ou
 
 iii) no caso de embriões de ovinos, serão do genótipo de proteína de prião ARR/ARR, conforme definido no anexo I da Decisão 2002/1003/CE da Comissão.
