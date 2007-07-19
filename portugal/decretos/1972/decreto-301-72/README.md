@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1972-08-14 | Decreto n.º 301/72 |
+| 2007-07-19 | leis-portugal (ato por identificar) |
