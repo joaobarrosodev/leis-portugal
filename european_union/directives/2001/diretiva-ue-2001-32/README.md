@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-05-01 | DIRECTIVA 2002/29/CE DA COMISSÃO de 19 de Março de 2002 e mais 5 atos |
 | 2005-03-06 | DIRECTIVA 2005/18/CE DA COMISSÃO de 2 de Março de 2005 |
 | 2006-04-14 | DIRECTIVA 2006/36/CE DA COMISSÃO de 24 de Março de 2006 |
+| 2007-07-19 | DIRECTIVA 2007/40/CE DA COMISSÃO de 28 de Junho de 2007 |

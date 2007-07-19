@@ -6,11 +6,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#E0001)), e, nomeadamente, o n.º 1, primeiro parágrafo da alínea h), do seu artigo 2.º,
+Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/c4038905-39e0-47e2-bb6b-2da131366a24.0018.03/DOC_1#E0001)), e, nomeadamente, o n.º 1, primeiro parágrafo da alínea h), do seu artigo 2.º,
 
 Tendo em conta os pedidos apresentados pela Dinamarca, Grécia, Espanha, França, Irlanda, Itália, Áustria, Portugal, Finlândia, Suécia e Reino Unido,
 
-(1) Em conformidade com a Directiva 2000/29/CE, podem ser definidas «zonas protegidas» expostas a riscos fitossanitários específicos, que podem beneficiar de protecção especial, em condições compatíveis com o mercado interno. Essas zonas foram definidas pela Directiva 92/76/CEE da Comissão, de 6 de Outubro de 1992, que reconhece zonas protegidas na Comunidade, expostas a riscos fitossanitários específicos ([^2^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#E0002)), com a última redacção que lhe foi dada pela Directiva 2000/23/CE ([^3^](http://publications.europa.eu/resource/cellar/ceac9f95-d5ad-4676-a3f1-5f57c20831a8.0016.03/DOC_1#E0003)).
+(1) Em conformidade com a Directiva 2000/29/CE, podem ser definidas «zonas protegidas» expostas a riscos fitossanitários específicos, que podem beneficiar de protecção especial, em condições compatíveis com o mercado interno. Essas zonas foram definidas pela Directiva 92/76/CEE da Comissão, de 6 de Outubro de 1992, que reconhece zonas protegidas na Comunidade, expostas a riscos fitossanitários específicos ([^2^](http://publications.europa.eu/resource/cellar/c4038905-39e0-47e2-bb6b-2da131366a24.0018.03/DOC_1#E0002)), com a última redacção que lhe foi dada pela Directiva 2000/23/CE ([^3^](http://publications.europa.eu/resource/cellar/c4038905-39e0-47e2-bb6b-2da131366a24.0018.03/DOC_1#E0003)).
 
 (2) Desde então, verificaram-se evoluções significativas no estatuto fitossanitário de algumas dessas zonas inicialmente reconhecidas como zonas protegidas no que diz respeito aos organismos prejudiciais relevantes.
 

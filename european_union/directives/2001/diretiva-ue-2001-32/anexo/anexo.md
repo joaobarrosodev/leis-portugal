@@ -37,7 +37,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32001L0032) |  |
 | c) Fungos |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32005L0018) |  |
-| 01. *Cryphonectria parasitica* (Murrill) Barr | República Checa, Dinamarca, Grécia (Creta e Lesbos), Irlanda, Suécia e Reino Unido (excepto Ilha de Man) |
+| 01. *Cryphonectria parasitica* (Murrill) Barr | República Checa,[**►M8**](http://publications.europa.eu/resource/celex/32007L0040) Dinamarca,**◄** Grécia (Creta e Lesbos), Irlanda, Suécia e Reino Unido (excepto Ilha de Man) |
 | [▼B](http://publications.europa.eu/resource/celex/32001L0032) |  |
 | 1. *Glomerella gossypii* Edgerton | Grécia |
 | 2. *Gremmeniella abietina* (Lag.) Morelet | Irlanda, Reino Unido (Irlanda do Norte) |
@@ -49,5 +49,7 @@
 | 2. *Tomato spotted wilt virus* | Finlândia, Suécia |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | 3. *Citrus tristeza virus* (estirpes europeias) | Grécia, França (Córsega), [**►M6**](http://publications.europa.eu/resource/celex/32005L0018) Itália, **◄**Malta[**►M7**](http://publications.europa.eu/resource/celex/32006L0036) (até 31 de Março de 2008)**◄**, Portugal |
+| [▼M8](http://publications.europa.eu/resource/celex/32007L0040) |  |
+| 4. Grapevine flavescence dorée MLO | República Checa (até 31 de Março de 2009), regiões de Champanhe-Ardenas, Lorena e Alsácia em França (até 31 de Março de 2009), região de Basilicata em Itália (até 31 de Março de 2009) |
 
 ---
