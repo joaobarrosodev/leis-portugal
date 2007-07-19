@@ -9,3 +9,5 @@ O Presidente da República, JORGE SAMPAIO.
 Referendado em 12 de Junho de 1997.
 
 O Primeiro-Ministro, António Manuel de Oliveira Guterres.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19

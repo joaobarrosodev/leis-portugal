@@ -17,3 +17,5 @@ d) Um representante da FERECA - Federação da Restauração, Cafés, Pastelaria
 4 - Compete ao presidente da comissão convocar os restantes membros com uma antecedência mínima de oito dias, devendo para tal solicitar previamente às diversas entidades a indicação dos seus representantes.
 
 5 - A ausência dos representantes das entidades referidas nas alíneas b) a d) do n.º 2, desde que regularmente convocados, não é impeditiva nem constitui justificação do não funcionamento da comissão nem da emissão do parecer.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19

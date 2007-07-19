@@ -22,4 +22,6 @@ d) Um representante de outra associação patronal do sector, no caso de o reque
 
 7 - Depois de proceder à vistoria, a comissão referida no número anterior elabora o respectivo auto, devendo entregar uma cópia ao requerente.
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 139/99 - Diário da República n.º 96/1999, Série I-A de 1999-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-1999-531827), em vigor a partir de 1999-04-25

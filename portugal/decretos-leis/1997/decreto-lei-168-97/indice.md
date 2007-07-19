@@ -4,11 +4,17 @@
 
 ### Capítulo I — Âmbito
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
 [Artigo 1.º — Estabelecimentos de restauração ou de bebidas](artigo-0001.md)
 
 ### Capítulo II — Instalação
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
 #### Secção I — Regime aplicável
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 [Artigo 2.º — Instalação](artigo-0002.md)
 
@@ -18,11 +24,15 @@
 
 #### Secção II — Pedido de informação prévia
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
 [Artigo 4.º — Consulta ao governador civil](artigo-0004.md)
 
 [Artigo 5.º — Prazo para a deliberação](artigo-0005.md)
 
 #### Secção III — Licenciamento ou autorização de operações urbanísticas
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
 
@@ -35,6 +45,8 @@
 [Artigo 9.º — Parecer das autoridades de saúde](artigo-0009.md)
 
 #### Secção IV — Licenciamento ou autorização da utilização
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 57/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2002-250611), em vigor a partir de 2002-03-12
 
@@ -60,6 +72,8 @@
 
 #### Secção V — Classificação
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
+
 [Artigo 20.º — Requerimento](artigo-0020.md)
 
 [Artigo 21.º — Vistoria para efeitos de classificação](artigo-0021.md)
@@ -73,6 +87,8 @@
 [Artigo 25.º — Dispensa de requisitos](artigo-0025.md)
 
 ### Capítulo III — Exploração e funcionamento
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 [Artigo 26.º — Nomes dos estabelecimentos](artigo-0026.md)
 
@@ -93,6 +109,8 @@
 [Artigo 34.º — Responsável pelos estabelecimentos](artigo-0034.md)
 
 ### Capítulo IV — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 [Artigo 35.º — Competência de fiscalização](artigo-0035.md)
 
@@ -115,6 +133,8 @@
 [Artigo 44.º — Interdição de utilização](artigo-0044.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 234/2007 - Diário da República n.º 116/2007, Série I de 2007-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2007-639279), em vigor a partir de 2007-07-19
 
 [Artigo 45.º — Taxas](artigo-0045.md)
 
