@@ -140,6 +140,8 @@
 
 [Artigo 58.º — Norma revogatória](artigo-0058.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

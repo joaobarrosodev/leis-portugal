@@ -10,4 +10,6 @@
 
 5 - Às funções desempenhadas em regime de substituição cabe o vencimento correspondente ao escalão 1 da categoria do substituído.
 
-6 - A experiência profissional adquirida no exercício de funções em regime de substituição é obrigatoriamente ponderada nos métodos de selecção relativos aos concursos para a categoria de chefe de serviços de administração escolar.
+6 - O regime previsto nos n.os 1 a 4 aplica-se, com as necessárias adaptações, ao exercício das funções de encarregado de coordenação do pessoal auxiliar de acção educativa quando o órgão executivo do agrupamento de escolas ou escola não agrupada considerar necessário, cabendo-lhe, durante o período de substituição, o adicional remuneratório a que se refere o n.º 3 do artigo 16.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 262/2007 - Diário da República n.º 138/2007, Série I de 2007-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/262-2007-636047), em vigor a partir de 2007-07-20
