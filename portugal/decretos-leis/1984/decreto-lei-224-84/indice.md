@@ -216,7 +216,7 @@
 
 [Artigo 72.º — (Obrigações fiscais)](codigo-do-registo-predial/artigo-0072.md)
 
-[Artigo 73.º — (Suprimento das deficiências)](codigo-do-registo-predial/artigo-0073.md)
+[Artigo 73.º — (Suprimento de deficiências)](codigo-do-registo-predial/artigo-0073.md)
 
 [Artigo 74.º — (Desistências)](codigo-do-registo-predial/artigo-0074.md)
 
