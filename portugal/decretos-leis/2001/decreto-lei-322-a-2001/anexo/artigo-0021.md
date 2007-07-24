@@ -94,6 +94,10 @@
 
 9.10 - Para fazer face ao encargo referido no número anterior, constitui receita da DGRN o montante de (euro) 1,50, a deduzir aos emolumentos previstos nos n.os 9.2 e 9.3, por cada certidão ou fotocópia emitida.
 
+10 - Pelo suprimento de deficiências previsto no artigo 73.º do Código do Registo Predial - (euro) 35.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 263-A/2007 - Diário da República n.º 140/2007, 1º Suplemento, Série I de 2007-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/263-a-2007-499204), em vigor a partir de 2007-07-24
+
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22

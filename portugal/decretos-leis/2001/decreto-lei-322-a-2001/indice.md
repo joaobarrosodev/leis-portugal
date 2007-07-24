@@ -132,6 +132,8 @@
 
 [Artigo 27.º — Emolumentos comuns](anexo/artigo-0027.md)
 
+[Artigo 27.º-A — Procedimento especial de transmissão, oneração e registo de imóveis](anexo/artigo-0027-a.md)
+
 #### Secção X — Isenções ou reduções emolumentares
 
 [Artigo 28.º — Isenções ou reduções emolumentares](anexo/artigo-0028.md)
