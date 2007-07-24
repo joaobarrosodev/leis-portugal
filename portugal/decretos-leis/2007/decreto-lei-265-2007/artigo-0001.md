@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objecto
+
+1 - O presente decreto-lei visa assegurar a execução e garantir o cumprimento, no ordenamento jurídico nacional, das obrigações decorrentes do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R0001" title="Link para Regulamento da Comunidade Europeia">1/2005</a>, do Conselho, de 22 de Dezembro de 2004, relativo à protecção dos animais em transporte e operações afins, que altera as Directivas n.os <a href="eurlex.asp?ano=1964&id=364L0432" title="Link para Directiva da Comunidade Europeia">64/432/CEE</a> e <a href="eurlex.asp?ano=1993&id=393L0119" title="Link para Directiva da Comunidade Europeia">93/119/CE</a>, bem como o Regulamento (CE) n.º <a href="eurlex.asp?ano=1997&id=397R1255" title="Link para Regulamento da Comunidade Europeia">1255/97</a>, do Conselho, de 25 de Junho, adiante designado por regulamento.
+
+2 - O presente decreto-lei estabelece ainda as normas a aplicar ao transporte rodoviário efectuado em território nacional, bem como ao transporte marítimo entre os Açores, a Madeira e o continente, e ao transporte entre ilhas.
