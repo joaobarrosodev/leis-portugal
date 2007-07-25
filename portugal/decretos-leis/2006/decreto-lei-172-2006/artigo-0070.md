@@ -2,10 +2,16 @@
 
 1 - Até que o processo de extinção dos contratos de aquisição de energia (CAE) esteja concluído, os centros electroprodutores, relativamente aos quais os contratos vinculados ainda se mantenham a produzir efeitos, continuam a operar de acordo com o estabelecido no respectivo contrato e com o disposto no Decreto-Lei n.º 183/95, de 27 de Julho, na redacção que lhe foi dada pelos Decretos-Leis n.os 56/97, de 14 de Março, e 198/2000, de 24 de Agosto.
 
-2 - Nos casos previstos no número anterior, a entidade concessionária da RNT, ou a entidade que a substituir para este efeito, deve efectuar a venda de toda a electricidade adquirida no âmbito dos CAE, prioritariamente ao comercializador de último recurso através de contratos bilaterais aprovados pela entidade reguladora, devendo recorrer aos mercados organizados sempre que tal se justifique para a optimização da gestão da energia dos contratos.
+2 - Nos casos previstos no número anterior, a entidade concessionária da RNT, ou a entidade que a substituir para o efeito, deve efectuar a venda da energia eléctrica adquirida no âmbito dos CAE que se mantenham em vigor através de leilões de capacidade virtual de produção de energia eléctrica, nos termos e quantidades estabelecidos nos n.os 5 e 6, devendo, para as restantes quantidades, recorrer aos mercados organizados ou à celebração de contratos bilaterais, nos termos estabelecidos no Regulamento de Relações Comerciais, sempre que tal se justifique para a optimização da gestão da energia desses contratos.
 
-3 - O acerto entre os encargos totais a pagar pela entidade concessionária da RNT, ou pela entidade referida no número anterior, aos centros electroprodutores detentores de CAE e a receita proveniente da venda da totalidade da electricidade é efectuado nos termos previstos em decreto-lei específico.
+3 - Compete à ERSE estabelecer as regras necessárias, no âmbito do Regulamento Tarifário, para repercutir na tarifa de uso global do sistema ou noutra aplicável a todos os consumidores de energia eléctrica, a diferença entre os encargos totais a pagar pela entidade concessionária da RNT, ou a entidade que a substituir para o efeito, e a receita proveniente da venda da totalidade da energia eléctrica adquirida no âmbito dos CAE em vigor, bem como os mecanismos de incentivos a aplicar a esta entidade para a eficiente optimização da gestão e dos custos associados a estes contratos.
 
-4 - (Revogado).
+4 - Para a eficiente optimização da gestão da energia desses contratos, a entidade concessionária da RNT, ou a entidade que a substituir para o efeito, pode comprar e vender electricidade nos mercados organizados ou através de contratos bilaterais, sendo os benefícios obtidos com a referida optimização partilhados entre esta entidade e os consumidores, nos termos a estabelecer no Regulamento Tarifário.
+
+5 - Os leilões de capacidade virtual de produção de energia eléctrica referidos no n.º 2 consistem em processos concorrenciais de licitação de opções de compra de uma determinada capacidade de produção de energia eléctrica que podem ser exercidas ao longo de um período de entrega definido.
+
+6 - Compete ao membro do Governo responsável pela área da energia estabelecer, mediante portaria, as regras relativas à licitação das opções de compra e respectivos preços de exercício, à capacidade objecto de leilão, aos participantes autorizados, bem como as demais regras de organização e funcionamento dos leilões referidos no número anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 264/2007 - Diário da República n.º 141/2007, Série I de 2007-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2007-636739), em vigor a partir de 2007-07-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2007 - Diário da República n.º 96/2007, Série I de 2007-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2007-520784), em vigor a partir de 2007-05-19

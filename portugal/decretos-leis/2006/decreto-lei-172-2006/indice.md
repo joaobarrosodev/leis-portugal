@@ -84,6 +84,8 @@
 
 [Artigo 33.º — Concursos públicos em situações especiais](artigo-0033.md)
 
+[Artigo 33.º-A — Garantia de potência](artigo-0033-a.md)
+
 ### Capítulo III — Exploração da RNT
 
 #### Secção I — Regime de exercício
