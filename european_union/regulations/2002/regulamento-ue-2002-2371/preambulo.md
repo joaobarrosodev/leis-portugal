@@ -6,11 +6,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 37.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0002)),
 
-(1) O Regulamento (CEE) n.º 3760/92 ([^3^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0003)) do Conselho instituiu um regime comunitário da pesca e da aquicultura. Nos termos do referido regulamento, o Conselho deve decidir dos eventuais ajustamentos a introduzir até 31 de Dezembro de 2002.
+(1) O Regulamento (CEE) n.º 3760/92 ([^3^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0003)) do Conselho instituiu um regime comunitário da pesca e da aquicultura. Nos termos do referido regulamento, o Conselho deve decidir dos eventuais ajustamentos a introduzir até 31 de Dezembro de 2002.
 
 (2) A Política Comum das Pescas abrange a conservação, a gestão e a exploração dos recursos aquáticos vivos e da aquicultura, bem como a transformação e comercialização dos produtos da pesca e da aquicultura, sempre que essas actividades sejam exercidas no território dos Estados-Membros ou nas águas comunitárias ou por navios de pesca comunitários ou nacionais dos Estados-Membros, tendo em conta o disposto no artigo 117.º da Convenção das Nações Unidas sobre o Direito do Mar, e sem prejuízo da responsabilidade primária do Estado de bandeira.
 
@@ -42,17 +42,17 @@ Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa
 
 (16) Atendendo à situação económica precária em que se encontra o sector das pescas e à dependência de certas populações costeiras em relação à pesca, é necessário garantir a estabilidade relativa das actividades de pesca através da repartição das possibilidades de pesca pelos Estados-Membros, com base numa estimativa da parte das unidades populacionais que cabe a cada Estado-Membro.
 
-(17) Quanto a outros aspectos e dada a situação biológica temporária das unidades populacionais, essa estabilidade deve salvaguardar as necessidades específicas das regiões em que as populações locais estão particularmente dependentes da pesca e actividades conexas, tal como decidido pelo Conselho na Resolução de 3 de Novembro de 1976 respeitante a alguns aspectos externos da criação na Comunidade, a partir de 1 de Janeiro de 1977, de uma zona de pesca que se estende até 200 milhas ([^4^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0004)), nomeadamente o anexo VII.
+(17) Quanto a outros aspectos e dada a situação biológica temporária das unidades populacionais, essa estabilidade deve salvaguardar as necessidades específicas das regiões em que as populações locais estão particularmente dependentes da pesca e actividades conexas, tal como decidido pelo Conselho na Resolução de 3 de Novembro de 1976 respeitante a alguns aspectos externos da criação na Comunidade, a partir de 1 de Janeiro de 1977, de uma zona de pesca que se estende até 200 milhas ([^4^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0004)), nomeadamente o anexo VII.
 
 (18) É, portanto, neste sentido que a noção de estabilidade relativa visada deve ser entendida.
 
-(19) Para assegurar a execução eficaz da Política Comum das Pescas, é conveniente reforçar o regime comunitário de controlo e de execução no domínio da pesca e definir melhor a repartição das responsabilidades entre as autoridades dos Estados-Membros e a Comissão. Para o efeito, é conveniente inserir no presente regulamento as principais disposições que regulam o controlo, a inspecção e a execução das regras da Política Comum das Pescas, que constam já em parte do Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à Política Comum das Pescas ([^5^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0005)). O referido regulamento deve permanecer em vigor até que todas as regras de execução necessárias tenham sido adoptadas.
+(19) Para assegurar a execução eficaz da Política Comum das Pescas, é conveniente reforçar o regime comunitário de controlo e de execução no domínio da pesca e definir melhor a repartição das responsabilidades entre as autoridades dos Estados-Membros e a Comissão. Para o efeito, é conveniente inserir no presente regulamento as principais disposições que regulam o controlo, a inspecção e a execução das regras da Política Comum das Pescas, que constam já em parte do Regulamento (CEE) n.º 2847/93 do Conselho, de 12 de Outubro de 1993, que institui um regime de controlo aplicável à Política Comum das Pescas ([^5^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0005)). O referido regulamento deve permanecer em vigor até que todas as regras de execução necessárias tenham sido adoptadas.
 
 (20) As disposições relativas ao controlo, à inspecção e à execução dizem respeito, por um lado, às obrigações dos capitães dos navios e dos operadores da cadeia de comercialização e, por outro, enunciam as diferentes responsabilidades dos Estados-Membros e da Comissão.
 
 (21) A Comunidade deverá poder proceder a reduções das possibilidades de pesca sempre que um Estado-Membro tenha excedido as possibilidades de pesca que lhe tenham sido atribuídas. Nos casos em que se estabeleça que um Estado-Membro foi prejudicado pelo facto de outro ter excedido as suas possibilidades de pesca, deverá ser atribuída a esse Estado-Membro uma parte ou a totalidade da redução.
 
-(22) Os Estados-Membros deverão ser obrigados a adoptar medidas imediatas para evitar que continuem a ser praticadas as infracções graves, previstas no Regulamento (CE) n.º 1447/1999 do Conselho, de 24 de Junho de 1999, que fixa uma lista dos tipos de comportamento que infringem gravemente as regras da Política Comum da Pesca ([^6^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0006)).
+(22) Os Estados-Membros deverão ser obrigados a adoptar medidas imediatas para evitar que continuem a ser praticadas as infracções graves, previstas no Regulamento (CE) n.º 1447/1999 do Conselho, de 24 de Junho de 1999, que fixa uma lista dos tipos de comportamento que infringem gravemente as regras da Política Comum da Pesca ([^6^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0006)).
 
 (23) A Comissão deverá poder adoptar medidas de prevenção imediatas se se provar a existência do risco de as actividades de pesca conduzirem a uma séria ameaça para a conservação dos recursos aquáticos vivos.
 
@@ -60,7 +60,7 @@ Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa
 
 (25) É necessário intensificar a cooperação e a coordenação entre todas as autoridades competentes, por forma a garantir o cumprimento das regras da Política Comum das Pescas, designadamente através do intercâmbio de inspectores nacionais e exigindo que, para o apuramento dos factos, os Estados-Membros confiram aos relatórios de inspecção elaborados pelos inspectores da Comunidade, de um outro Estado-Membro ou da Comissão, um tratamento idêntico ao que é dado aos seus próprios relatórios de inspecção.
 
-(26) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0007)).
+(26) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0007)).
 
 (27) A fim de contribuir para a realização dos objectivos da Política Comum das Pescas, é conveniente criar conselhos consultivos regionais, por forma a permitir que a Política Comum das Pescas beneficie dos conhecimentos e da experiência dos pescadores envolvidos e dos outros interessados do sector e a atender às diversas situações nas águas comunitárias.
 
@@ -68,6 +68,6 @@ Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa
 
 (29) Para cumprir o objectivo fundamental da exploração sustentável dos recursos aquáticos vivos, é necessário e conveniente estabelecer regras relativas à conservação e exploração dos referidos recursos. Segundo o princípio da proporcionalidade, previsto no artigo 5.º do Tratado, o presente regulamento não excede o necessário para atingir esse objectivo.
 
-(30) Dado o número e a importância das alterações a efectuar, o Regulamento (CEE) n.º 3760/92, deve ser revogado, o mesmo se verificando em relação ao Regulamento (CEE) n.º 101/76 do Conselho, de 19 de Janeiro de 1976, que estabelece uma política comum de estruturas no sector da pesca ([^8^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0008)), esvaziado de todas as suas disposições substantivas,
+(30) Dado o número e a importância das alterações a efectuar, o Regulamento (CEE) n.º 3760/92, deve ser revogado, o mesmo se verificando em relação ao Regulamento (CEE) n.º 101/76 do Conselho, de 19 de Janeiro de 1976, que estabelece uma política comum de estruturas no sector da pesca ([^8^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0008)), esvaziado de todas as suas disposições substantivas,
 
 ADOPTOU O PRESENTE REGULAMENTO:

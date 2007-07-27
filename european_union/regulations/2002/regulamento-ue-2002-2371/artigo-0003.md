@@ -28,7 +28,7 @@ l) «Limites biológicos seguros», indicadores do estado de uma unidade populac
 
 m) «Limitação das capturas», a limitação quantitativa dos desembarques de uma unidade populacional ou de um grupo de unidades populacionais num dado período, salvo indicação em contrário prevista no direito comunitário;
 
-n) «Capacidade de pesca», a arqueação de um navio em GT e a sua potência em kW, como definido nos artigos 4.º e 5.º do Regulamento (CEE) n.º 2930/86 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/6eeb4b2b-9e49-4a90-afc0-725e1537f55c.0007.03/DOC_1#E0009)). Relativamente a determinados tipos de actividade de pesca, a capacidade pode ser definida pelo Conselho em termos de número e/ou de dimensões das artes de pesca do navio;
+n) «Capacidade de pesca», a arqueação de um navio em GT e a sua potência em kW, como definido nos artigos 4.º e 5.º do Regulamento (CEE) n.º 2930/86 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0009)). Relativamente a determinados tipos de actividade de pesca, a capacidade pode ser definida pelo Conselho em termos de número e/ou de dimensões das artes de pesca do navio;
 
 o) «Saída da frota», a retirada de um navio de pesca do ficheiro da frota de pesca de um Estado-Membro, desde que cumpra o disposto no n.º 1 do artigo 15.º;
 
