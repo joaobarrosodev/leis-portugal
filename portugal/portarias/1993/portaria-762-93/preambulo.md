@@ -10,11 +10,15 @@ Manda o Governo, pelo Ministro das Obras Públicas, Transportes e Comunicações
 
 1.º Sempre que as taxas de portagem sejam determinadas pela leitura magnética de títulos de trânsito, os utentes das auto-estradas que integram a concessão outorgada pela BRISA - Auto-Estradas de Portugal, S. A., e constantes da base I anexa ao [Decreto-Lei n.º 315/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-1991-402880), de 20 de Agosto, devem:
 
-a) Recolher o título de trânsito na barreira de portagem em que entrarem na auto-estrada;
+a) Recolher o título de trânsito sempre que tal lhes seja exigido numa barreira de portagem;
+
+> Alterado pelo/a [Portaria n.º 793/2007](https://diariodarepublica.pt/dr/detalhe/portaria/793-2007-636770), publicado em 2007-07-23.
 
 b) Conservar o título de trânsito, em boas condições, durante a viagem;
 
-c) Apresentar o título de trânsito, para determinação da taxa de portagem a cobrar, aos portageiros, na barreira de portagem por onde pretenderem sair da auto-estrada.
+c) Apresentar o título de trânsito, para determinação da taxa de portagem a cobrar, nas barreiras de portagem onde o pagamento lhes for exigido.
+
+> Alterado pelo/a [Portaria n.º 793/2007](https://diariodarepublica.pt/dr/detalhe/portaria/793-2007-636770), publicado em 2007-07-23.
 
 2.º Considera-se verificar ausência de título de trânsito sempre que o utente não apresente o título de trânsito ou quando o título apresentado não seja válido.
 
