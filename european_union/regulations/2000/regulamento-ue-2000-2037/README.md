@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-12-24 | REGULAMENTO (CE) N. o 2038/2000 e mais 6 atos |
 | 2006-01-31 | REGULAMENTO (CE) N. o 29/2006 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1366/2006 e mais 2 atos |
+| 2007-07-31 | REGULAMENTO (CE) N. o 899/2007 e mais 1 ato |

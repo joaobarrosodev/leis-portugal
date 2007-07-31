@@ -44,4 +44,10 @@ Utilização de halon 2402 em Chipre, na República Checa, na Estónia, na Hungr
 
 — em extintores utilizados pelas forças militares e policiais em pessoas.
 
+Utilização de halon 2402 exclusivamente na Bulgária:
+
+— nas aeronaves, para protecção dos compartimentos da tripulação e dos motores, dos porões de carga e dos porões secos e para tornar inertes os reservatórios de combustível,
+
+— nos veículos militares terrestres e marítimos, para protecção dos espaços ocupados pelo pessoal e pelos compartimentos dos motores..
+
 ---
