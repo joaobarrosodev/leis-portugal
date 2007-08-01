@@ -23,3 +23,5 @@ h) Proceder, por si ou por recurso a autoridade administrativa ou policial compe
 3 - Os funcionários da IGF que sejam arguidos em processo judicial, por actos cometidos ou ocorridos no exercício e por causa das suas funções, têm direito a ser assistidos por advogado, indicado pelo inspector-geral de finanças, ouvido o interessado, retribuído a expensas do Estado, bem como a transporte e ajudas de custo quando a localização do tribunal ou das entidades policiais o justifique.
 
 4 - As importâncias eventualmente despendidas nos termos e para os efeitos referidos no número anterior devem ser reembolsadas pelo funcionário que lhes deu causa, no caso de condenação judicial.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 276/2007 - Diário da República n.º 146/2007, Série I de 2007-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), em vigor a partir de 2007-08-01

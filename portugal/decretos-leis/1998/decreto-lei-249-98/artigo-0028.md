@@ -15,3 +15,5 @@ d) Exercer quaisquer outras actividades, públicas ou privadas, alheias ao servi
 3 - O exercício de actividades mencionadas nas alíneas c) e d) poderá ser autorizado casuisticamente por despacho do Ministro das Finanças, sob parecer do inspector-geral de finanças, desde que não afecte o prestígio da função, não contribua para enfraquecer a respectiva autoridade e não ponha em causa a isenção profissional do funcionário.
 
 4 - O despacho de autorização fixará, para cada caso, as condições em que se permite o exercício de actividade estranha à IGF, podendo a todo o tempo ser revogado com fundamento na inobservância ou desrespeito dessas condições.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 276/2007 - Diário da República n.º 146/2007, Série I de 2007-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), em vigor a partir de 2007-08-01

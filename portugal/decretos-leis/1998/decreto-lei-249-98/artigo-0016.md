@@ -7,3 +7,5 @@
 3 - A recusa da colaboração devida e a oposição à actuação da IGF podem fazer incorrer o infractor em responsabilidade disciplinar e criminal, nos termos da legislação que ao caso couber.
 
 4 - A IGF deve fazer constar no seu relatório anual de actividades os obstáculos colocados ao normal exercício da sua acção.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 276/2007 - Diário da República n.º 146/2007, Série I de 2007-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/276-2007-636396), em vigor a partir de 2007-08-01
