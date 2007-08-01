@@ -1,7 +1,5 @@
 ###### Artigo 9.º — Composição
 
-1 - O conselho de administração é composto por um presidente, dois vice-presidentes e dois vogais.
+(Revogado.)
 
-2 - Os membros do conselho de administração são nomeados por despacho conjunto do Primeiro-Ministro e do Ministro da Saúde.
-
-3 - A cessação do mandato do presidente implica a cessação simultânea dos mandatos dos restantes membros do conselho de administração.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

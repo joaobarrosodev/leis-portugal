@@ -1,5 +1,5 @@
 ###### Artigo 33.º — Regime e quadro de pessoal
 
-1 - O pessoal do INFARMED rege-se pelas normas aplicáveis ao contrato individual de trabalho e pelo regulamento interno, sem prejuízo das condições de trabalho fixadas em regulamentação colectiva.
+(Revogado.)
 
-2 - Os limites à contratação global do pessoal do INFARMED constarão do plano de actividades e orçamento anuais.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

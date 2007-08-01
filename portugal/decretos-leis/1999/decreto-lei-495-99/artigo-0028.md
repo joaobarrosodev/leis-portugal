@@ -1,5 +1,5 @@
 ###### Artigo 28.º — Plano de contabilidade
 
-1 - As receitas e as despesas do INFARMED são classificadas segundo o Plano Oficial de Contabilidade Pública (POCP).
+(Revogado.)
 
-2 - Os orçamentos e as contas são apresentados de acordo com o plano referido no número anterior.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

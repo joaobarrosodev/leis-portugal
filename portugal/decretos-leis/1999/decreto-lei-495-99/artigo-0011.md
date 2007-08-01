@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Reuniões
 
-O conselho de administração do INFARMED reúne ordinariamente uma vez por semana e extraordinariamente sempre que for convocado pelo presidente ou a solicitação de, pelo menos, dois dos seus membros ou da comissão de fiscalização.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Património
 
-O património do INFARMED é constituído pela universalidade dos seus bens, direitos e obrigações por si adquiridos a qualquer título, bem como pelos bens do Estado que lhe estão afectos com vista à prossecução das suas actividades.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

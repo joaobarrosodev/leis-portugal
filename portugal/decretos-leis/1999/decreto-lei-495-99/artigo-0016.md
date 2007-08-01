@@ -1,5 +1,5 @@
 ###### Artigo 16.º — Composição
 
-1 - A comissão de fiscalização é composta por três membros, nomeados por despacho conjunto dos Ministros das Finanças e da Saúde, sendo um, obrigatoriamente, revisor oficial de contas.
+(Revogado.)
 
-2 - Do acto de nomeação constará a designação do presidente da comissão de fiscalização.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

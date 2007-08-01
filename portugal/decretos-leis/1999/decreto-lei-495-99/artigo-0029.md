@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Especialização por exercícios
 
-No INFARMED as contas obedecem ao princípio da especialização por exercícios.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

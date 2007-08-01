@@ -1,3 +1,5 @@
 ###### Artigo 32.º — Aquisição de bens e serviços
 
-A aquisição de bens e serviços rege-se pelo [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

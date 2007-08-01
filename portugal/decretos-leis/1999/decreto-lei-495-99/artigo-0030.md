@@ -1,7 +1,5 @@
 ###### Artigo 30.º — Valorização do inventário
 
-1 - O INFARMED deve possuir inventário de todo o património segundo critérios de valorimetria adequados, obedecendo aos princípios do POCP.
+(Revogado.)
 
-2 - O património imobilizado é obrigatoriamente reintegrado nos termos a fixar no POCP.
-
-3 - O património imobilizado é reavaliado com a periodicidade adequada, segundo as taxas fixadas pelo Ministro das Finanças.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

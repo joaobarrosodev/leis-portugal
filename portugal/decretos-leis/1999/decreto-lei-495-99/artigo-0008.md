@@ -1,11 +1,5 @@
 ###### Artigo 8.º — Órgãos
 
-São órgãos do INFARMED:
+(Revogado.)
 
-a) O conselho de administração;
-
-b) A comissão de fiscalização;
-
-c) As comissões técnicas especializadas;
-
-d) O conselho consultivo.
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.

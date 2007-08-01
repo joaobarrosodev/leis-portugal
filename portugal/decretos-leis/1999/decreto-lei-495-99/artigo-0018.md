@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Reuniões
 
-A comissão de fiscalização reúne ordinariamente uma vez por mês e extraordinariamente sempre que for convocada pelo seu presidente ou a solicitação de qualquer dos outros membros.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 269/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/269-2007-636710), publicado em 2007-07-26.
