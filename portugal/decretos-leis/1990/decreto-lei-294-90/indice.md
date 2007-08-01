@@ -12,6 +12,8 @@
 
 #### Secção I — Disposições gerais
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
+
 [Artigo 3.º — Natureza](artigo-0003.md)
 
 [Artigo 4.º — Atribuições](artigo-0004.md)
@@ -20,11 +22,15 @@
 
 ##### Subsecção I — Estrutura geral
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
+
 [Artigo 5.º — Órgãos](artigo-0005.md)
 
 [Artigo 6.º — Serviços](artigo-0006.md)
 
 ##### Subsecção II — Órgãos e serviços centrais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
 
 [Artigo 7.º — Director](artigo-0007.md)
 
@@ -39,6 +45,8 @@
 [Artigo 12.º — Repartição Administrativa](artigo-0012.md)
 
 ##### Subsecção III — Órgãos e serviços regionais
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
 
 [Artigo 13.º — Centros regionais](artigo-0013.md)
 
@@ -56,11 +64,15 @@
 
 #### Secção III — Património e meios financeiros
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
+
 [Artigo 20.º — Gestão financeira](artigo-0020.md)
 
 [Artigo 21.º — Receitas e despesas](artigo-0021.md)
 
 #### Secção IV — Pessoal
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
 
 [Artigo 22.º — Quadro](artigo-0022.md)
 
@@ -81,6 +93,8 @@
 [Artigo 29.º — Seguro do dador](artigo-0029.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
 
 [Artigo 30.º — Extinção do Instituto Nacional de Sangue](artigo-0030.md)
 

@@ -43,3 +43,5 @@ t) Fazer observar o condicionamento e licenciamento de estabelecimentos privados
 u) Elaborar o plano anual e plurianual de actividades da rede nacional de transfusão de sangue.
 
 2 - No âmbito das atribuições referidas no número anterior, poderão ser chamados a colaborar com o IPS outros serviços e instituições públicas ou privadas, particularmente em situações de emergência ou calamidade nacional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01

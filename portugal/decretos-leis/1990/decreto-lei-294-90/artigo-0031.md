@@ -19,3 +19,5 @@ c) As correspondências de categoria fazem-se em função do índice remunerató
 6 - Os actuais titulares da categoria de servente que venham efectivamente exercendo funções na área do pessoal de serviços gerais transitam para esta carreira de acordo com as regras previstas no Decreto n.º 109/80, de 20 de Outubro.
 
 7 - O tempo de serviço prestado na categoria que deu origem à transição conta como prestado na categoria para que se operou a mesma, desde que no exercício efectivo de funções correspondentes.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01

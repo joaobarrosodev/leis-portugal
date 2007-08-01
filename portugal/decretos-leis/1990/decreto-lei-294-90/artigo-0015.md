@@ -27,3 +27,5 @@ a) Dar parecer sobre o plano anual do centro regional;
 b) Pronunciar-se, por iniciativa própria ou a pedido do director do centro regional, sobre os assuntos relacionados com as atribuições e competências do IPS.
 
 4 - Os conselhos regionais reúnem ordinariamente de seis em seis meses e extraordinariamente quando convocados pelo respectivo presidente, por sua iniciativa ou a solicitação de um terço dos seus membros.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 270/2007 - Diário da República n.º 143/2007, Série I de 2007-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/270-2007-636709), em vigor a partir de 2007-08-01
