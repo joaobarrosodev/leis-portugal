@@ -1,7 +1,7 @@
-###### Artigo 16.º — Registo da distribuição
+###### Artigo 16.º — Edição
 
-1 - A versão electrónica do Jornal Oficial inclui um registo de acesso livre e gratuito, em termos a regulamentar.
+1 - O Jornal Oficial da Região é editado em suporte electrónico em sítio adequado, de acesso livre e gratuito, disponibilizado pelo Governo Regional.
 
-2 - O registo faz prova para todos os efeitos legais e deve abranger as edições do Jornal Oficial desde a sua criação.
+2 - A responsabilidade pela edição do Jornal Oficial é do Governo Regional.
 
-3 - Para além do disposto no n.º 1, compete ao Governo Regional regulamentar os termos da assinatura, acesso às bases de dados e respectivo pagamento do sítio electrónico do Jornal Oficial, no prazo de 180 dias após a entrada em vigor do presente diploma.
+> Republicado pelo/a Artigo 16.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

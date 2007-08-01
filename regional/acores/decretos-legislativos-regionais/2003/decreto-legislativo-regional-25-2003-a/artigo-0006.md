@@ -1,7 +1,7 @@
-###### Artigo 6.º — Identificação
+###### Artigo 6.º — Alterações e republicação
 
-1 - Todos os actos normativos são identificados por um número e pela data da respectiva publicação no Diário da República ou no Jornal Oficial, conforme a sua natureza, seguidos da respectiva «/» e da maiúscula «A».
+1 - Os diplomas que alterem outros devem indicar o número de ordem da alteração introduzida e, caso tenha havido alterações anteriores, identificar aqueles diplomas que procederam a essas alterações, ainda que incidam sobre outras normas.
 
-2 - Todos os actos normativos têm um título que traduz sinteticamente o seu objecto.
+2 - Independentemente da natureza ou a extensão da alteração deve proceder-se à republicação integral do diploma, em anexo.
 
-3 - Os diplomas que tenham a mesma designação genérica devem ser identificados pela indicação do departamento emitente.
+> Republicado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

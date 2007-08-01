@@ -1,13 +1,23 @@
-###### Artigo 8.º — Disposições gerais
+###### Artigo 8.º — Numeração
 
-1 - No início de cada diploma da Assembleia Legislativa Regional ou do Governo Regional indica-se, para além do órgão donde emana e da disposição constitucional ao abrigo da qual é aprovado, a correspondente disposição do Estatuto Político-Administrativo e, se for caso disso, o acto legislativo a regulamentar.
+Há numeração distinta para cada uma das seguintes categorias de actos:
 
-2 - Os decretos legislativos regionais que procedam a adaptações de normas de leis gerais da República indicam expressamente o diploma legal e os preceitos objecto de adaptação.
+a) Decretos legislativos regionais;
 
-3 - Os decretos legislativos regionais aprovados ao abrigo de uma autorização legislativa ou que desenvolvam leis de bases da Assembleia da República indicam expressamente as respectivas leis de autorização ou leis de bases.
+b) Resoluções da Assembleia Legislativa;
 
-4 - Nos decretos legislativos regionais e nos decretos regulamentares regionais da competência da Assembleia Legislativa Regional, após o texto segue-se, sucessivamente, a data da aprovação, a assinatura do seu Presidente, a data da assinatura pelo Ministro da República, a ordem de publicação e a assinatura deste.
+c) Decretos regulamentares regionais;
 
-5 - Nos decretos regulamentares regionais da competência do Governo Regional, após o texto segue-se, sucessivamente, a menção da aprovação pelo Governo Regional e respectiva data, a assinatura do seu Presidente, a data da assinatura pelo Ministro da República, a ordem de publicação e a assinatura deste.
+d) Decretos do Representante da República para a Região;
 
-6 - Os diplomas regulamentares devem indicar expressamente os actos legislativos que visam regulamentar ou que definem a competência subjectiva e objectiva para a sua emissão.
+e) Resoluções do conselho do Governo Regional;
+
+f) Portarias;
+
+g) Despachos normativos;
+
+h) Avisos;
+
+i) Declarações de rectificação.
+
+> Republicado pelo/a Artigo 8.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

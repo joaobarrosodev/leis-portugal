@@ -1,3 +1,13 @@
-###### Artigo 9.º — Consultas
+###### Artigo 9.º — Disposições gerais
 
-Quando na elaboração dos actos normativos da Região tiverem participado, a título consultivo ou deliberativo, por força do Estatuto Político-Administrativo ou de resolução da Assembleia Legislativa Regional, outro ou outros órgãos além do órgão de aprovação final, ou tenha decorrido uma consulta aos cidadãos eleitores, faz-se referência expressa a tal facto, sem prejuízo do disposto no n.º 2 do artigo 9.º da Lei n.º 74/98, de 11 de Novembro.
+1 - No início de cada diploma da Assembleia Legislativa ou do Governo Regional indica-se, para além do órgão donde emana e da disposição constitucional ao abrigo da qual é aprovado, a correspondente disposição do Estatuto Político-Administrativo e, se for caso disso, o acto legislativo a regulamentar.
+
+2 - Os decretos legislativos regionais aprovados ao abrigo de uma autorização legislativa, ou que desenvolvam para o âmbito regional princípios ou bases gerais de regimes jurídicos contidos em leis que a eles se circunscrevam, devem invocar expressamente as respectivas leis de autorização ou as leis cujos princípios ou bases desenvolvam.
+
+3 - Nos decretos legislativos regionais e nos decretos regulamentares regionais da competência da Assembleia Legislativa, após o texto segue-se, sucessivamente, a data da aprovação, a assinatura do seu presidente, a data da assinatura pelo Representante da República, a ordem de publicação e a assinatura deste.
+
+4 - Nos decretos regulamentares regionais da competência do Governo Regional, após o texto segue-se, sucessivamente, a menção da aprovação pelo Governo Regional e respectiva data, a assinatura do seu presidente, a data da assinatura pelo Representante da República, a ordem de publicação e a assinatura deste.
+
+5 - Os diplomas regulamentares devem indicar expressamente os actos legislativos que visam regulamentar ou que definem a competência subjectiva e objectiva para a sua emissão.
+
+> Republicado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01

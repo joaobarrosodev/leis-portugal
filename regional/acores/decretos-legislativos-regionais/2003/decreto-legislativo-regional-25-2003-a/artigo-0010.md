@@ -1,15 +1,5 @@
-###### Artigo 10.º — Diplomas da Assembleia Legislativa Regional
+###### Artigo 10.º — Consultas
 
-1 - Os decretos legislativos regionais obedecem ao formulário seguinte:
+Quando na elaboração dos actos normativos da Região tiverem participado, a título consultivo ou deliberativo, por força do Estatuto Político-Administrativo ou de resolução da Assembleia Legislativa, outro ou outros órgãos além do órgão de aprovação final, ou tenha decorrido uma consulta aos cidadãos eleitores, faz-se referência expressa a tal facto, sem prejuízo do disposto no n.º 2 do artigo 9.º da Lei n.º 74/98, de 11 de Novembro.
 
-«A Assembleia Legislativa Regional decreta, nos termos da alínea ... do artigo ... da Constituição, do artigo ... do Estatuto Político-Administrativo (e, se for caso disso, o acto legislativo a regulamentar, a lei autorizante ou a lei de bases a desenvolver), o seguinte:
-
-(Segue-se o texto.)»
-
-2 - As resoluções da Assembleia Legislativa Regional obedecem ao formulário seguinte:
-
-«A Assembleia Legislativa Regional resolve, nos termos da alínea ... do artigo ... da Constituição e do artigo ... do Estatuto Político-Administrativo, o seguinte:
-
-(Segue-se o texto.)»
-
-3 - Após o texto das resoluções seguem-se, sucessivamente, a data da aprovação e a assinatura do Presidente da Assembleia.
+> Republicado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 14/2007/A - Diário da República n.º 120/2007, Série I de 2007-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2007-635872), em vigor a partir de 2007-08-01
