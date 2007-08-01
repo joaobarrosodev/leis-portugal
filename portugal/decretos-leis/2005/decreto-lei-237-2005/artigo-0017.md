@@ -23,3 +23,5 @@ i) Emanar as directivas funcionais necessárias à uniformização de métodos e
 j) Executar as análises solicitadas por entidades públicas no domínio da sua especialidade e exercer quaisquer outras acções ou funções que lhe sejam superiormente determinadas.
 
 2 - O LCQA é dirigido por um director de serviços.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

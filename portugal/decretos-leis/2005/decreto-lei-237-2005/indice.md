@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Natureza jurídica e missão](artigo-0002.md)
@@ -21,6 +23,8 @@
 [Artigo 8.º — Rede de informação](artigo-0008.md)
 
 ### Capítulo II — Organização, serviços e competências
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01
 
 [Artigo 9.º — Órgãos e serviços](artigo-0009.md)
 
@@ -54,6 +58,8 @@
 
 ### Capítulo III — Organização e funcionamento
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01
+
 [Artigo 24.º — Flexibilidade estrutural](artigo-0024.md)
 
 [Artigo 25.º — Princípios de gestão](artigo-0025.md)
@@ -85,6 +91,8 @@
 [Artigo 37.º — Patrocínio judiciário](artigo-0037.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01
 
 [Artigo 38.º — Transferência de competências](artigo-0038.md)
 
@@ -119,5 +127,7 @@
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
 [Artigo 54.º — Entrada em vigor](artigo-0054.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro a que se refere o artigo 31.º](anexo/anexo.md)

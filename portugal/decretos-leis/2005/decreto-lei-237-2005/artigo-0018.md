@@ -13,3 +13,5 @@ d) Colaborar com os serviços ou organismos do Ministério na elaboração de pr
 e) Elaborar os conteúdos programáticos, preparar os respectivos manuais e assegurar a realização das acções de formação interna e específica destinada ao pessoal das carreiras de inspecção;
 
 f) Assegurar a articulação com outros organismos nacionais e promover relações de cooperação com organismos homólogos internacionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

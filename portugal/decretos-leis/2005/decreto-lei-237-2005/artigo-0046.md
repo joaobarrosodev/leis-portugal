@@ -21,3 +21,5 @@ h) Da Direcção-Geral das Pescas e Aquicultura (DGPA) que desempenhem funções
 i) Da Agência de Controlo das Ajudas Comunitárias ao Sector do Azeite (ACACSA) que desempenhem funções de fiscalização no âmbito das atribuições a que se refere a alínea t) do artigo 5.º
 
 2 - Exceptua-se do disposto no número anterior o pessoal a transferir para os quadros de supranumerários dos respectivos ministérios, nos termos do Decreto-Lei n.º 193/2002, de 25 de Setembro, a definir por despacho conjunto dos Ministros de Estado e das Finanças, da Economia e da Inovação e da Agricultura, do Desenvolvimento Rural e das Pescas.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

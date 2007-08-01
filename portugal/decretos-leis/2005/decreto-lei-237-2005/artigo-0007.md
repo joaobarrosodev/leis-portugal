@@ -7,3 +7,5 @@
 3 - Os organismos públicos devem prestar à ASAE a colaboração que lhes for solicitada, designadamente na área técnico-pericial.
 
 4 - Em articulação com o Ministério dos Negócios Estrangeiros, a ASAE pode estabelecer relações de cooperação com organismos similares de outros países ou com organizações internacionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

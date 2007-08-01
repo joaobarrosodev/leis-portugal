@@ -11,3 +11,5 @@
 5 - Os sectores técnico-periciais são coordenados, preferencialmente, por funcionários das carreiras de inspecção superior ou técnica superior, designados por despacho do presidente, sob proposta dos respectivos directores regionais, de quem dependem directamente.
 
 6 - Quando os sectores técnico-periciais tiverem um mínimo de seis funcionários das carreiras de inspecção ou técnicas, os respectivos coordenadores são remunerados pelo índice correspondente à respectiva carreira e escalão, majorado de um impulso de 55 pontos, tendo como limite a remuneração base de um dirigente intermédio do 2.º grau.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

@@ -45,3 +45,5 @@ iv) Os técnicos profissionais de 1.ª e 2.ª classes para a categoria de inspec
 7 - Aos funcionários das direcções regionais da economia que à data da entrada em vigor do Decreto-Lei n.º 46/2004, de 3 de Março, desempenhavam funções de fiscalização aplica-se igualmente o disposto nos n.os 3 e 4.
 
 8 - Para efeitos do estabelecido no n.º 3, consideram-se suficientes os cursos destinados às carreiras de inspecção da IGAE que se encontram aprovados à data da entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

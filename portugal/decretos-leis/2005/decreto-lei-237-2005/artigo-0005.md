@@ -57,3 +57,5 @@ cc) Promover a divulgação dos resultados da actividade operacional de fiscaliz
 dd) Arquivar os processos de contra-ordenação cuja competência instrutória lhe esteja legalmente atribuída, sempre que se verificar que os factos que constam dos autos não constituem infracção ou não existam elementos de prova susceptíveis de imputar a prática da infracção a um determinado agente;
 
 ee) Prosseguir quaisquer outras atribuições que lhe sejam cometidas por lei.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01

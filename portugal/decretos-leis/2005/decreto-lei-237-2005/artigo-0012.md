@@ -39,3 +39,5 @@ h) Elaborar o projecto de regulamento interno e submetê-lo ao director científ
 8 - Os membros do conselho científico, salvo aqueles que são trabalhadores da ASAE, têm direito ao abono de senhas de presença no valor de 55% do índice 100 da escala salarial do regime geral da função pública por cada reunião em que efectivamente participem.
 
 9 - Independentemente do número de reuniões em que participem, os membros do conselho científico com direito ao abono de senhas de presença não podem auferir por cada mês mais do dobro do valor referido no número anterior, salvo proposta fundamentada do presidente do conselho científico e mediante autorização do Ministro de Estado e das Finanças.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 274/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/274-2007-636410), em vigor a partir de 2007-08-01
