@@ -10,11 +10,9 @@ b) 5 % por espécie, para as sementes relativamente às quais são pedidas ajuda
 
 c) 5 % dos agricultores que apresentem pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003;
 
-d) 5 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003;
+d) 5 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003.
 
-e) 5 % dos agricultores que apresentem pedidos a título da ajuda aos produtores de beterraba açucareira e de cana-de-açúcar prevista no capítulo 10-F do título IV do Regulamento (CE) n.º 1782/2003.
-
-Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a e) do segundo parágrafo, esses requerentes podem ser considerados no cálculo das taxas de controlo fixadas nessas alíneas.
+Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a d) do segundo parágrafo, esses requerentes podem ser tidos em conta no cálculo das taxas de controlo fixadas nessas alíneas.
 
 2. Anualmente, os controlos *in loco* incidirão, além disso, pelo menos:
 

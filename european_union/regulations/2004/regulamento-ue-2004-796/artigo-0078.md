@@ -6,8 +6,8 @@ A proporção de cada Estado-Membro em termos de superfície e emprego será aju
 
 Para esse efeito, serão utilizados os seguintes dados de base, proveniente dos dados publicados pelo Eurostat em Agosto de 2003:
 
-a) Relativamente às superfícies agrícolas, o inquérito de 2000 sobre as estruturas das explorações agrícolas, em conformidade com o Regulamento (CE) n.º 571/88 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0022));
+a) Relativamente às superfícies agrícolas, o inquérito de 2000 sobre as estruturas das explorações agrícolas, em conformidade com o Regulamento (CE) n.º 571/88 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0028));
 
-b) Relativamente ao emprego agrícola, a série anual do inquérito às forças de trabalho de 2001 sobre o emprego na agricultura, caça e pesca, em conformidade com o Regulamento (CE) n.º 577/98 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0023));
+b) Relativamente ao emprego agrícola, a série anual do inquérito às forças de trabalho de 2001 sobre o emprego na agricultura, caça e pesca, em conformidade com o Regulamento (CE) n.º 577/98 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0029));
 
 c) Relativamente ao PIB *per capita* expresso em paridades de poder de compra, a média de três anos (1999 a 2001) com base nos dados das contas nacionais.

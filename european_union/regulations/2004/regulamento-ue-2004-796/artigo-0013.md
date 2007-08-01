@@ -1,20 +1,16 @@
 ###### Artigo 13º — Requisitos especificamente aplicáveis ao pedido único
 
-1. Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º do mesmo regulamento, serão apresentados os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE ([^20^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0016)), nomeadamente o seu artigo 12.º, ou, no que respeita ao linho destinado à produção de fibras, qualquer outro documento reconhecido como equivalente pelo Estado-Membro em causa, incluindo os certificados previstos no artigo 19.º da directiva acima mencionada.
+1. No caso de o agricultor pretender produzir cânhamo em conformidade com o artigo 52.º do Regulamento (CE) n.º 1782/2003 ou cânhamo destinado à produção de fibras como referido no artigo 106.º desse regulamento, o pedido único deve incluir:
 
-Caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os referidos rótulos ou documentos devem ser apresentados até 30 de Junho.
+a) Todas as informações necessárias para identificar as parcelas semeadas com cânhamo, com indicação das variedades de sementes utilizadas;
 
-Os Estados-Membros podem determinar que os rótulos de sementes de cânhamo destinado à produção de fibras sejam devolvidos ao agricultor, após terem sido apresentados, caso devam ser também apresentados a outras autoridades nacionais.
+b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-No caso de cânhamo destinado à produção de fibras, devem ser fornecidas para cada variedade semeada todas as informações necessárias para identificar as parcelas semeadas com cânhamo.
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0020)), nomeadamente com o artigo 12.º.
 
-Nesse caso, e no caso de o agricultor pretender produzir cânhamo em conformidade com o artigo 52.º do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir:
+Em derrogação à alínea c) do primeiro parágrafo, caso a sementeira tenha lugar após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho. Caso os rótulos devam também ser apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos conterão uma menção de que foram utilizados para um pedido.
 
-a) Uma cópia do contrato ou compromisso referido nos artigos 52.º e 106.º daquele regulamento, excepto se o Estado-Membro tiver previsto a apresentação de uma cópia em data ulterior, que não poderá ser posterior a 15 de Setembro;
-
-b) No caso referido no artigo 52.º daquele regulamento, a indicação das quantidades de sementes utilizadas (kg por hectare);
-
-c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE, nomeadamente o seu artigo 12.º; contudo, caso a sementeira tenha sido feita após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho; caso os rótulos devam ser também apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados nos termos do presente número.
+Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º desse regulamento, o pedido único incluirá uma cópia do contrato ou compromisso referido nesse artigo, excepto se o Estado-Membro tiver previsto a apresentação de uma cópia em data ulterior, que não poderá ser posterior a 15 de Setembro.
 
 2. Caso as terras retiradas da produção sejam utilizadas em conformidade com a alínea b) do artigo 55.º do Regulamento (CE) n.º 1782/2003 ou com o n.º 3, primeiro travessão, do artigo 107.º do mesmo regulamento, o pedido único deve incluir as provas necessárias, exigidas na regulamentação sectorial aplicável.
 
@@ -63,5 +59,3 @@ b) A indicação da variedade de tabaco cultivada em cada parcela agrícola;
 c) Uma cópia do atestado de controlo emitido pela autoridade competente, comprovativo da quantidade, em quilogramas, de folhas de tabaco secas entregue à empresa de primeira transformação.
 
 Os Estados-Membros podem estabelecer que as informações referidas na alínea c) possam ser apresentadas separadamente até uma data ulterior, mas o mais tardar no dia 15 de Maio do ano subsequente à colheita.
-
-13. No caso dos pedidos a título da ajuda aos produtores de beterraba açucareira e de cana-de-açúcar prevista no capítulo 10-F do título IV do Regulamento (CE) n.º 1782/2003, o pedido único incluirá uma cópia do contrato de entrega referido no artigo 110.º-R desse regulamento.

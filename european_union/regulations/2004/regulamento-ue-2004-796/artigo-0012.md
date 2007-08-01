@@ -20,7 +20,7 @@ O agricultor declarará separadamente a superfície correspondente a direitos po
 
 3. Para efeitos da identificação de todas as parcelas agrícolas da exploração referidas na alínea d) do n.º 1, os formulários pré-preenchidos distribuídos ao agricultor nos termos do n.º 2 do artigo 22.º do Regulamento (CE) n.º 1782/2003 devem mencionar a superfície máxima elegível, por parcela de referência, para efeitos do regime de pagamento único. Além disso, o material gráfico fornecido ao agricultor nos termos da referida disposição deve indicar os limites das parcelas de referência e a sua identificação única, devendo o agricultor indicar a localização de cada parcela agrícola.
 
-No que respeita às parcelas oleícolas, o material gráfico fornecido ao agricultor incluirá, em relação a cada parcela oleícola, o número, e a localização na parcela, das oliveiras elegíveis, bem como a superfície oleícola expressa em hectares «SIG oleícola», em conformidade com o ponto 3 do anexo XXIV do Regulamento (CE) n.º 1973/2004.
+Nos Estados-Membros que incluam o sistema de informação geográfica oleícola no sistema de identificação das parcelas agrícolas referido no artigo 20.º do Regulamento (CE) n.º 1782/2003, o material gráfico fornecido ao agricultor no que respeita às parcelas oleícolas incluirá, em relação a cada parcela oleícola, o número, e a localização na parcela, das oliveiras elegíveis, bem como a superfície oleícola expressa em hectares «SIG oleícola», em conformidade com o ponto 3 do anexo XXIV do Regulamento (CE) n.º 1973/2004.
 
 No caso do pedido de ajuda para os olivais previsto no capítulo 10B do título IV do Regulamento (CE) n.º 1782/2003, o material gráfico fornecido ao agricultor incluirá, relativamente a cada parcela oleícola:
 
@@ -30,7 +30,7 @@ b) A superfície oleícola, expressa em hectares «SIG oleícola», em conformid
 
 c) A categoria no âmbito da qual a ajuda é solicitada, em conformidade com o n.º 2 do artigo 110.ºI do Regulamento (CE) n.º 1782/2003;
 
-d) Se for caso disso, a indicação de que a parcela é abrangida por um programa aprovado pela Comissão, referido no artigo 4.º do Regulamento (CE) n.º 1638/98 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0038)), bem como o número de oliveiras em causa e a localização das mesmas na parcela.
+d) Se for caso disso, a indicação de que a parcela é abrangida por um programa aprovado pela Comissão, referido no artigo 4.º do Regulamento (CE) n.º 1638/98 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0019)), bem como o número de oliveiras em causa e a localização das mesmas na parcela.
 
 4. Ao apresentar um formulário de pedido, o agricultor corrigirá o formulário pré preenchido referido nos n.^os^ 2 e 3, caso tenham ocorrido alterações, nomeadamente transferências de direitos de pagamento, em conformidade com o artigo 46.º do Regulamento (CE) n.º 1782/2003, ou se alguma informação constante do formulário estiver incorrecta.
 

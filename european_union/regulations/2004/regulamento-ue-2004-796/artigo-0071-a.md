@@ -1,4 +1,4 @@
-###### Artigo 71.º-A — Aplicação de reduções
+###### Artigo 71.ºA — Aplicação de reduções
 
 1. O montante do pagamento a conceder a um agricultor a título de um regime de apoio indicado no anexo I do Regulamento (CE) n.º 1782/2003 será calculado pelos Estados-Membros com base nas condições estabelecidas no âmbito do regime de apoio em causa, tendo em conta, se necessário, a superação da superfície de base, da superfície máxima garantida, ou do número de animais elegíveis para o benefício dos prémios.
 
@@ -12,6 +12,6 @@ c) O montante resultante da aplicação da alínea b) servirá de base para o c�
 
 d) [**►M7**](http://publications.europa.eu/resource/celex/32006R0659) No que respeita aos regimes de apoio enumerados no anexo I do Regulamento (CE) n.º 1782/2003 para os quais esteja fixado um limite máximo orçamental em conformidade com o n.º 2 do artigo 64.º, o n.º 2 do artigo 70.º, o n.º 2 do artigo 71.º, o n.º 1 do artigo 110.º-P, o n.º 7 do artigo 143.º-B e o n.º 2 do artigo 143.º-B-A desse regulamento, o Estado-Membro somará os montantes resultantes da aplicação das alíneas a), b) e c).**◄**
 
-e) As reduções a aplicar no âmbito da modulação, previstas no artigo 10.º do Regulamento (CE) n.º 1782/2003 e, se for caso disso, em conformidade com o Regulamento (CE) n.º 1655/2004 ([^27^](http://publications.europa.eu/resource/cellar/47cf70af-09ef-4f1c-8918-b49108f2d216.0016.03/DOC_1#E0045)), bem como a redução devida à disciplina financeira prevista no artigo 11.º do Regulamento (CE) n.º 1782/2003, serão aplicadas ao montante do pagamento resultante da aplicação das alíneas a), b), c) e d);
+e) As reduções a aplicar no âmbito da modulação, previstas no artigo 10.º do Regulamento (CE) n.º 1782/2003 e, se for caso disso, em conformidade com o Regulamento (CE) n.º 1655/2004 ([^27^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0027)), bem como a redução devida à disciplina financeira prevista no artigo 11.º do Regulamento (CE) n.º 1782/2003, serão aplicadas ao montante do pagamento resultante da aplicação das alíneas a), b), c) e d);
 
 f) O montante do pagamento resultante da aplicação da alínea e) servirá de base para o cálculo de eventuais reduções a aplicar devido ao incumprimento das obrigações decorrentes da condicionalidade, em conformidade com o capítulo II do título IV.
