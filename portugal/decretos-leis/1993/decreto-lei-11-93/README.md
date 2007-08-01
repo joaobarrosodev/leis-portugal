@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-08-25 | Decreto-Lei n.º 185/2002 |
 | 2004-12-08 | Decreto-Lei n.º 223/2004 |
 | 2007-06-01 | Decreto-Lei n.º 222/2007 |
+| 2007-08-01 | Decreto-Lei n.º 276-A/2007 |
