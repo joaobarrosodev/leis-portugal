@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Âmbito de aplicação
 
-O presente regulamento é aplicável aos auxílios concedidos a empresas dos sectores da agricultura ou das pescas, com excepção:
+O presente regulamento é aplicável aos auxílios concedidos a empresas [**►M2**](http://publications.europa.eu/resource/celex/32007R0875) do sector da agricultura**◄**, com excepção:
 
 a) Dos auxílios cujo montante é fixado com base no preço ou na quantidade dos produtos colocados no mercado;
 
