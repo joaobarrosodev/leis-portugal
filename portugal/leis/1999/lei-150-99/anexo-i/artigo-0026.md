@@ -44,6 +44,10 @@ m) Documentos necessários para comprovar o passivo referido no artigo 20.º.
 
 10 - Os documentos referidos nas alíneas f), g) e j) do n.º 6 devem conter a assinatura de quem represente a sociedade no momento da sua emissão, a qual deve ser comprovada através do reconhecimento, podendo este ser efectuado pelo serviço de finanças competente.
 
+11 - Ficam dispensados da obrigação de participação prevista no n.º 1 os beneficiários de doações isentos não abrangidos pela obrigação do n.º 1 do artigo 28.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 277/2007 - Diário da República n.º 147/2007, Série I de 2007-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2007-636388), em vigor a partir de 2007-08-02
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211/2005 - Diário da República n.º 234/2005, Série I-A de 2005-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-2005-490257), em vigor a partir de 2005-10-11
 
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
