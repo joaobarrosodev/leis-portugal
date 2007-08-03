@@ -15,3 +15,5 @@
 [Artigo 6.º — Iniciativa de criação](artigo-0006.md)
 
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)
+
+[Assinatura](assinatura.md)
