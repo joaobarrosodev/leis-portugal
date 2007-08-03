@@ -20,11 +20,11 @@
 
 ## ANEXO I
 
-[Lista de espécies que devem obedecer aos princípios directores do ICVV](anexo-i/lista-de-especies-que-devem-obedecer-aos-principios-director.md)
+[Lista de espécies, referidas no n.º 2, alínea a), do artigo 1.º, que devem obedecer aos protocolos de ensaio do ICVV](anexo-i/lista-de-especies-referidas-no-n-o-2-alinea-a-do-artigo-1-o.md)
 
 ## ANEXO II
 
-[Lista de espécies que devem obedecer aos princípios directores do UPOV](anexo-ii/lista-de-especies-que-devem-obedecer-aos-principios-director.md)
+[Lista de espécies, referidas no n.º 2, alínea b), do artigo 1.º, que devem obedecer aos princípios directores da UPOV](anexo-ii/lista-de-especies-referidas-no-n-o-2-alinea-b-do-artigo-1-o.md)
 
 ## ANEXO III
 
@@ -32,12 +32,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0001)) JO L 193 de 20.7.2002, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/de2fa5c1-3304-4b22-b21e-e568a8125556.0018.03/DOC_1#src.E0001)) JO L 193 de 20.7.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0002)) JO L 108 de 8.5.1972, p. 8.
+> ([^2^](http://publications.europa.eu/resource/cellar/de2fa5c1-3304-4b22-b21e-e568a8125556.0018.03/DOC_1#src.E0002)) JO L 108 de 8.5.1972, p. 8.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0003)) JO L 37 de 7.2.2002, p. 7.
+> ([^3^](http://publications.europa.eu/resource/cellar/de2fa5c1-3304-4b22-b21e-e568a8125556.0018.03/DOC_1#src.E0003)) JO L 37 de 7.2.2002, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0004)) JO L 227 de 1.9.1994, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/de2fa5c1-3304-4b22-b21e-e568a8125556.0018.03/DOC_1#src.E0004)) JO L 227 de 1.9.1994, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/773618fd-be58-474d-b40c-1717b4e74a8a.0017.03/DOC_1#src.E0005)) JO L 245 de 29.9.2003, p. 28.
+> ([^5^](http://publications.europa.eu/resource/cellar/de2fa5c1-3304-4b22-b21e-e568a8125556.0018.03/DOC_1#src.E0005)) JO L 245 de 29.9.2003, p. 28.

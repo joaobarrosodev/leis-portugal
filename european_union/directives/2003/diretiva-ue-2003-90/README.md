@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-10-08 | Directiva 2003/90/CE da Comissão, de 6 de Outubro de 2003 |
 | 2005-12-24 | DIRECTIVA 2005/91/CE |
+| 2007-08-03 | DIRECTIVA 2007/48/CE |

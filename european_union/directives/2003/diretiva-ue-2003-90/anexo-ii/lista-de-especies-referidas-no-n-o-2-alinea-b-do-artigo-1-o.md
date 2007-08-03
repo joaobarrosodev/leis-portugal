@@ -1,8 +1,8 @@
-### Lista de espécies que devem obedecer aos princípios directores do UPOV
+### Lista de espécies, referidas no n.º 2, alínea b), do artigo 1.º, que devem obedecer aos princípios directores da UPOV
 
 Espécies enumeradas no catálogo comum Princípios directores UPOV
 
-Beterrabas forrageiras Beterraba forrageira, princípio director TG/150/3 de 4.11.1994
+Beterraba forrageira Beterraba forrageira, princípio director TG/150/3 de 4.11.1994
 
 Agrostis canina Agrostis, princípio director TG/30/6 de 12.10.1990
 
@@ -20,17 +20,17 @@ Panasco Panasco, princípio director TG/31/8 de 17.4.2002
 
 Festuca alta Festuca alta, princípio director TG/39/8 de 17.4.2002
 
-Festuca ovina Festuca ovina, princípio director TG/67/4 de 12.11.1980
+Festuca ovina Festuca ovina, princípio director TG/67/5 de 5.4.2006
 
 Festuca dos prados Festuca dos prados, princípio director TG/39/8 de 17.4.2002
 
-Festuca vermelha Festuca vermelha, princípio director TG/67/4 de 12.11.1980
+Festuca vermelha Festuca vermelha, princípio director TG/67/5 de 5.4.2006
 
-Azevém anual Azevém, princípio director TG/4/7 de 12.10.1990
+Azevém anual Azevém, princípio director TG/4/8 de 5.4.2006
 
-Azevém perene Azevém, princípio director TG/4/7 de 12.10.1990
+Azevém perene Azevém, princípio director TG/4/8 de 5.4.2006
 
-Azevém híbrido Azevém, princípio director TG/4/7 de 12.10.1990
+Azevém híbrido Azevém, princípio director TG/4/8 de 5.4.2006
 
 Rabo-de-gato Rabo-de-gato, princípio director TG/34/6 de 7.11.1984
 
@@ -40,7 +40,7 @@ Tremoceiro branco Tremoceiro branco, princípio director TG/66/4 de 31.3.2004
 
 Tremoceiro de folhas estreitas Tremoceiro de folhas estreitas, princípio director TG/66/4 de 31.3.2004
 
-Tremocilha Tremocilha, princípio director TG/66/4 de 31.3.2004
+Tremocilha Tremocilha, princípio director TG/66/4 de31.3.2004
 
 Luzerna Luzerna, princípio director TG/6/5 de 6.4.2005
 
@@ -52,7 +52,7 @@ Fava Fava, princípio director TG/8/6 de 17.4.2002
 
 Ervilhaca vulgar Ervilhaca vulgar, princípio director TG/32/6 de 21.10.1988
 
-Rutabaga Rutabaga, princípio director TG/89/6 de 4.4.2001
+Rutabaga Rutabaga, princípio director 89/6 de 4.4.2001
 
 Rábano Rábano, princípio director TG/178/3 de 4.4.2001
 
@@ -64,8 +64,6 @@ Cártamo Cártamo, princípio director TG/134/3 de 12.10.1990
 
 Algodão Algodão, princípio director TG/88/6 de 4.4.2001
 
-Linho Linho, princípio director TG/57/6 de 20.10.1995
-
 Papoula Papoula, princípio director TG/166/3 de 24.3.1999
 
 Mostarda branca Mostarda branca, princípio director TG/179/3 de 4.4.2001
@@ -74,4 +72,4 @@ Soja Soja, princípio director TG/80/6 de 1.4.1998
 
 Sorgo Sorgo, princípio director TG/122/3 de 6.10.1989
 
-O texto destes princípios orientadores encontra-se no sítio internet do UPOV (www.upov.int).
+O texto destes princípios directores encontra-se no sítio *web* da UPOV (www.upov.int).
