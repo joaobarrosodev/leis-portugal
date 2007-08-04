@@ -30,6 +30,8 @@
 
 ### Capítulo II — Acesso à actividade
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 13.º — Requisitos dos operadores](artigo-0013.md)
 
 [Artigo 14.º — Restrições](artigo-0014.md)
@@ -52,7 +54,11 @@
 
 ### Capítulo III — Programação e informação
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 #### Secção I — Liberdade de programação e de informação
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 23.º — Autonomia dos operadores](artigo-0023.md)
 
@@ -69,6 +75,8 @@
 [Artigo 29.º — Direito a extractos informativos](artigo-0029.md)
 
 #### Secção II — Obrigações dos operadores
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 30.º — Obrigações gerais dos operadores de televisão](artigo-0030.md)
 
@@ -92,6 +100,8 @@
 
 #### Secção III — Difusão de obras áudio-visuais
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 40.º — Defesa da língua portuguesa](artigo-0040.md)
 
 [Artigo 41.º — Produção europeia](artigo-0041.md)
@@ -105,6 +115,8 @@
 [Artigo 45.º — Dever de informação](artigo-0045.md)
 
 ### Capítulo IV — Serviço público de televisão
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 46.º — Princípios a observar](artigo-0046.md)
 
@@ -122,7 +134,11 @@
 
 ### Capítulo V — Direitos de antena, de resposta e de réplica política
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 #### Secção I — Direito de antena
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 53.º — Acesso ao direito de antena](artigo-0053.md)
 
@@ -136,9 +152,13 @@
 
 #### Secção II — Direito de réplica política
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 58.º — Direito de réplica política dos partidos da oposição](artigo-0058.md)
 
 #### Secção III — Direitos de resposta e de rectificação
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 59.º — Pressupostos dos direitos de resposta e de rectificação](artigo-0059.md)
 
@@ -152,11 +172,17 @@
 
 ### Capítulo VI — Responsabilidade
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 #### Secção I — Responsabilidade civil
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 64.º — Responsabilidade civil](artigo-0064.md)
 
 #### Secção II — Regime sancionatório
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 65.º — Crimes cometidos por meio de televisão](artigo-0065.md)
 
@@ -192,6 +218,8 @@
 
 #### Secção III — Disposições especiais de processo
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 81.º — Forma do processo](artigo-0081.md)
 
 [Artigo 82.º — Competência territorial](artigo-0082.md)
@@ -204,9 +232,13 @@
 
 ### Capítulo VII — Conservação do património televisivo
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 86.º — Depósito legal](artigo-0086.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 87.º — Contagem dos tempos de emissão](artigo-0087.md)
 

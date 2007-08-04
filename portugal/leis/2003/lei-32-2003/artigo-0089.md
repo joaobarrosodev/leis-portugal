@@ -15,3 +15,5 @@ b) Do artigo 24.º, quando cometida através de emissões publicitárias, e dos 
 5 - O processamento das contra-ordenações compete à entidade responsável pela aplicação das coimas correspondentes, excepto as relativas à violação do artigo 24.º, quando cometida através de emissões publicitárias, e dos artigos 36.º e 37.º, que incumbe ao Instituto do Consumidor.
 
 6 - A receita das coimas reverte em 60% para o Estado e em 40% para o Instituto da Comunicação Social, quando competente para a sua aplicação, ou em 60% para o Estado, 20% para a entidade fiscalizadora e 20% para a entidade responsável pelo processamento das contra-ordenações respeitantes à violação do artigo 24.º, quando cometida através de emissões publicitárias, e dos artigos 36.º e 37.º
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

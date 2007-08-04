@@ -21,3 +21,5 @@ e) Quinze minutos para outras entidades que tenham direito de antena atribuído 
 5 - Os responsáveis pela programação devem organizar, com a colaboração dos titulares do direito de antena e de acordo com a presente lei, planos gerais da respectiva utilização.
 
 6 - A falta de acordo sobre os planos referidos no número anterior dará lugar a arbitragem pela entidade reguladora.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

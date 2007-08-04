@@ -11,3 +11,5 @@
 5 - Só é admitida prova documental, sendo todos os documentos juntos com o requerimento inicial e com a contestação.
 
 6 - No caso de procedência do pedido, o operador emite a resposta ou a rectificação no prazo fixado no n.º 1 do artigo seguinte, acompanhado da menção de que aquela é efectuada por decisão judicial ou da entidade reguladora.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

@@ -29,3 +29,5 @@ j) Ceder tempo de emissão à Administração Pública, com vista à divulgaçã
 a) Promover a emissão de programas em língua portuguesa e reservar à produção portuguesa uma percentagem considerável do seu tempo de emissão, dentro dos horários de maior audiência;
 
 b) Garantir a transmissão de programas de carácter cultural, educativo e informativo para públicos específicos.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

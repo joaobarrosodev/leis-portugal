@@ -19,3 +19,5 @@ b) A divulgação de temas com interesse para regiões e comunidades locais espe
 5 - O contrato de concessão a que alude o n.º 1 estabelece os direitos e obrigações de cada uma das partes, tendo em conta os objectivos respeitantes aos serviços de programas mencionados nos n.os 2, 3 e 4, devendo os actos ou contratos através dos quais se atribua a terceiros a exploração dos referidos serviços de programas, nos termos dos artigos seguintes, prever a necessidade de assegurar o cumprimento desses mesmos objectivos.
 
 6 - O conteúdo do contrato de concessão e dos actos ou contratos referidos no número anterior deve ser objecto de parecer da entidade reguladora.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

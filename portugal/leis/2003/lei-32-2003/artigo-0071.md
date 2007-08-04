@@ -9,3 +9,5 @@ b) A violação, por qualquer operador, do disposto no n.º 2 do artigo 26.º e 
 c) A exploração de canais televisivos por entidade diversa do titular da licença ou da autorização.
 
 2 - A negligência é punível.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

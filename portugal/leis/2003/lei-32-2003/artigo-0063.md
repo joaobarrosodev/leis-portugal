@@ -9,3 +9,5 @@
 4 - A resposta ou a rectificação são lidas por um locutor da entidade emissora em moldes que assegurem a sua fácil percepção e pode incluir componentes áudio-visuais sempre que a referência que as motivaram tiver utilizado técnica semelhante.
 
 5 - A transmissão da resposta ou da rectificação não pode ser precedida nem seguida de quaisquer comentários, à excepção dos necessários para apontar qualquer inexactidão ou erro de facto, os quais podem originar nova resposta ou rectificação, nos termos dos n.os 1 e 2 do artigo 59.º
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

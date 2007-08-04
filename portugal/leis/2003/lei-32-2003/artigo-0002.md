@@ -17,3 +17,5 @@ e) «Televenda», a difusão de ofertas directas ao público, tendo como objecti
 a) A transmissão pontual de eventos, através de dispositivos técnicos instalados nas imediações dos respectivos locais de ocorrência e tendo por alvo o público aí concentrado;
 
 b) A mera retransmissão de emissões alheias.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

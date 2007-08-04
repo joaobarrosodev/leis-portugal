@@ -19,3 +19,5 @@ g) Estatuto editorial.
 2 - Os operadores de televisão estão obrigados a comunicar, no 1.º trimestre de cada ano, à entidade reguladora os elementos referidos no número anterior, para efeitos de registo, bem como a proceder à sua actualização nos 30 dias subsequentes à ocorrência que lhe deu origem.
 
 3 - A entidade reguladora pode, a qualquer momento, efectuar auditorias para fiscalização e controlo dos elementos fornecidos pelos operadores de televisão.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

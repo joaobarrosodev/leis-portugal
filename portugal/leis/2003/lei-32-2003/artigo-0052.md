@@ -9,3 +9,5 @@
 4 - Com o objectivo de permitir uma adequada e eficaz gestão de recursos, de acordo com a evolução previsível da conjuntura económica e social, os encargos decorrentes do financiamento do serviço público de rádio e de televisão serão previstos num horizonte plurianual, com a duração de quatro anos.
 
 5 - A previsão referida no número anterior deve identificar, além dos custos totais para o período de quatro anos, a parcela anual desses encargos.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

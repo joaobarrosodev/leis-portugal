@@ -9,3 +9,5 @@
 4 - O tempo de emissão destinado às mensagens publicitárias e de televenda, em cada período compreendido entre duas unidades de hora, não pode exceder 10% ou 20%, consoante se trate ou não de serviços de programas televisivos de acesso condicionado.
 
 5 - Excluem-se dos limites fixados no presente artigo as mensagens difundidas pelos operadores de televisão relacionadas com os seus próprios programas e produtos directamente deles derivados, os patrocínios, os blocos de televenda a que se refere o artigo seguinte, bem como as que digam respeito a serviços públicos ou fins de interesse público e apelos de teor humanitário, transmitidas gratuitamente.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

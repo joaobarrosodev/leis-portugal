@@ -9,3 +9,5 @@
 4 - As percentagens previstas nos n.os 2 e 3 podem ser preenchidas, até um máximo de 25%, por programas originários de outros países lusófonos para além de Portugal.
 
 5 - Os operadores de televisão devem garantir que o cumprimento das percentagens referidas nos n.os 2 e 3 não se efectue em períodos de audiência reduzida.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

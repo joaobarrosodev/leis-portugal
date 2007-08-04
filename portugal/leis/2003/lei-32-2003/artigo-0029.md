@@ -11,3 +11,5 @@ a) Limitar-se à duração estritamente indispensável à percepção do conteú
 b) Ser difundidos exclusivamente em programas regulares de natureza informativa geral, e em momento posterior à cessação do evento, salvo acordo para utilização diversa, a estabelecer entre as partes;
 
 c) Identificar a fonte das imagens, caso sejam difundidas a partir do sinal transmitido pelo titular do exclusivo.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

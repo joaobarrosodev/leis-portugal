@@ -9,3 +9,5 @@
 4 - O conteúdo da resposta ou da rectificação é limitado pela relação directa e útil com as referências que as tiverem provocado, não podendo exceder o número de palavras do texto que lhes deu origem.
 
 5 - A resposta ou a rectificação não podem conter expressões desproporcionadamente desprimorosas ou que envolvam responsabilidade criminal ou civil, a qual, neste caso, só ao autor da resposta ou rectificação pode ser exigida.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

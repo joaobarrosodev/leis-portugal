@@ -13,3 +13,5 @@
 6 - As imagens com características a que se refere o n.º 2 podem ser transmitidas em serviços noticiosos quando, revestindo importância jornalística, sejam apresentadas com respeito pelas normas éticas da profissão e antecedidas de uma advertência sobre a sua natureza.
 
 7 - O disposto no n.º 1 é aplicável à retransmissão de serviços de programas, designadamente por meio de rede de distribuição por cabo.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

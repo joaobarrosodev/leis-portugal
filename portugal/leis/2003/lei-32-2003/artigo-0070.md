@@ -9,3 +9,5 @@ b) A omissão da informação a que se refere o n.º 1 do artigo 62.º;
 c) A violação do disposto na segunda parte do n.º 1 do artigo 54.º e dos prazos fixados no n.º 1 do artigo 60.º, no n.º 6 do artigo 62.º e no n.º 1 do artigo 63.º
 
 2 - A negligência é punível.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

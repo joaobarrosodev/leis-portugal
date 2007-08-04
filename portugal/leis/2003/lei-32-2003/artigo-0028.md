@@ -15,3 +15,5 @@
 7 - A inobservância do disposto nos n.os 2 ou 6 não dará lugar à aplicação das respectivas sanções sempre que o titular do exclusivo demonstre a impossibilidade de cumprimento das obrigações neles previstas.
 
 8 - Para efeito do disposto no n.º 6, a lista definitiva das medidas tomadas pelos Estados membros, tal como divulgada no Jornal Oficial da União Europeia, será objecto de publicação na 2.ª série do Diário da República por iniciativa do membro do Governo responsável pela área da comunicação social.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

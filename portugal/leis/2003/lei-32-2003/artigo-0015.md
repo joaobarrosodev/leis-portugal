@@ -7,3 +7,5 @@
 3 - As licenças ou autorizações são individualizadas de acordo com o número de serviços de programas televisivos a fornecer por cada operador candidato.
 
 4 - Exceptua-se do disposto no n.º 1 o serviço público de televisão, nos termos previstos no capítulo IV.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

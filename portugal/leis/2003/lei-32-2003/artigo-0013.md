@@ -7,3 +7,5 @@
 3 - Exceptuam-se do disposto no n.º 1 os operadores televisivos que apenas explorem, sem fins lucrativos, serviços de programas destinados à divulgação científica e cultural, os quais podem revestir a forma de associação ou fundação.
 
 4 - O capital dos operadores de televisão deve ser realizado integralmente nos oito dias após a notificação das decisões referidas nos artigos 15.º e seguintes, sob pena de caducidade da licença ou autorização.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

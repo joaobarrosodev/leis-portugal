@@ -11,3 +11,5 @@ b) Emitir as mensagens referidas na alínea i) do n.º 2 do artigo 47.º, em cas
 c) Garantir o exercício dos direitos de resposta e de rectificação, nos termos constitucional e legalmente previstos;
 
 d) Garantir o rigor, a objectividade e a independência da informação.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

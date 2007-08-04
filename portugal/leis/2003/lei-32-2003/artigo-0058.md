@@ -9,3 +9,5 @@
 4 - Ao direito de réplica política são aplicáveis, com as devidas adaptações, os procedimentos previstos na presente lei para o exercício do direito de resposta.
 
 5 - Para efeitos do presente artigo, só se consideram as declarações de política geral ou sectorial feitas pelo Governo em seu nome e como tal identificáveis, não relevando, nomeadamente, as declarações de membros do Governo sobre assuntos relativos à gestão dos respectivos departamentos.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

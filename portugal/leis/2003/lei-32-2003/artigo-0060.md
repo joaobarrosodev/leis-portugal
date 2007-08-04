@@ -5,3 +5,5 @@
 2 - O pedido de visionamento suspende o prazo para o exercício do direito de resposta ou de rectificação, que volta a correr vinte e quatro horas após o momento em que a entidade emissora o tiver facultado.
 
 3 - O direito ao visionamento envolve igualmente a obtenção de um registo da emissão em causa, mediante pagamento do custo do suporte que for utilizado.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

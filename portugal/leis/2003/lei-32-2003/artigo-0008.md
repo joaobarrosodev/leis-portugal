@@ -13,3 +13,5 @@
 6 - As condições específicas do regime da actividade de televisão com cobertura regional ou local serão definidas por decreto-lei.
 
 7 - As classificações a que se refere o presente artigo competem à entidade reguladora e são atribuídas no acto da licença ou autorização.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04

@@ -8,4 +8,6 @@
 
 4 - Aos titulares do direito de antena são assegurados os indispensáveis meios técnicos para a realização dos respectivos programas em condições de absoluta igualdade.
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 14/2007 - Diário da República n.º 49/2007, Série I de 2007-03-09](https://diariodarepublica.pt/dr/detalhe/lei/14-2007-519248), em vigor a partir de 2007-03-10
