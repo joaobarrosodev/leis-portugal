@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Apresentação de candidaturas
 
-1 - O requerimento para a atribuição das licenças é dirigido à AACS e entregue, para a instrução do respectivo processo, no Instituto da Comunicação Social (ICS).
+1 - O requerimento para a atribuição das licenças é dirigido à AACS e entregue, para a instrução do respectivo processo, no ICS.
 
 2 - O prazo para apresentação de candidaturas cessa três meses após a publicação do regulamento do respectivo concurso.
 
@@ -23,3 +23,7 @@ g) Documento comprovativo de que dispõem de contabilidade organizada de acordo 
 h) Declaração comprovativa de não serem devedores ao Estado ou à segurança social de quaisquer impostos, quotizações ou contribuições, bem como de quaisquer outras importâncias, ou que o seu pagamento está assegurado mediante o cumprimento de condições de regularização que para o efeito tenham sido autorizadas nos termos da lei.
 
 4 - Para além dos documentos indicados no número anterior, constitui condição de admissão a concurso público a prestação de uma caução no montante de 200000000$00, no caso de canais generalistas, e de 100000000$00, tratando-se de canais temáticos.
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13-B/98 - Diário da República n.º 200/1998, 2º Suplemento, Série I-A de 1998-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-b-1998-574717), produz efeitos a partir de 1998-08-10

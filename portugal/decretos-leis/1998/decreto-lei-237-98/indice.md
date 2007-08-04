@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 1.º — Exercício da actividade](artigo-0001.md)
 
 [Artigo 2.º — Competência](artigo-0002.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Igualdade de acesso](artigo-0005.md)
 
 ### Capítulo II — Licenciamento
+
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
 
 [Artigo 6.º — Concurso público](artigo-0006.md)
 
@@ -30,6 +34,8 @@
 
 ### Capítulo III — Autorização
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 12.º — Requisitos](artigo-0012.md)
 
 [Artigo 13.º — Instrução do pedido](artigo-0013.md)
@@ -42,6 +48,10 @@
 
 ### Capítulo IV — Disposições finais
 
+> Revogado pelo/a Artigo 98.º do/a [Lei n.º 27/2007 - Diário da República n.º 145/2007, Série I de 2007-07-30](https://diariodarepublica.pt/dr/detalhe/lei/27-2007-636409), em vigor a partir de 2007-08-04
+
 [Artigo 17.º — Normas técnicas](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)
