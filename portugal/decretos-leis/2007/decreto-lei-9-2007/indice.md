@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO GERAL DO RUÍDO
 
 ### Capítulo I — Disposições gerais

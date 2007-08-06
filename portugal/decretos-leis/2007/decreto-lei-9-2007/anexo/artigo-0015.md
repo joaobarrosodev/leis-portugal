@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Licença especial de ruído
 
-1 - O exercício de actividades ruidosas temporárias pode ser autorizado, em casos excepcionais e devidamente justificados, mediante emissão de licença especial de ruído pelo respectivo município, que fixa as condições de exercício da actividade relativas aos aspectos referidos no número seguinte.
+1 - O exercício de actividades ruidosas temporárias previsto no artigo anterior pode ser autorizado, em casos excepcionais e devidamente justificados, mediante emissão de licença especial de ruído pelo respectivo município, que fixa as condições de exercício da actividade relativas aos aspectos referidos no número seguinte.
 
 2 - A licença especial de ruído é requerida pelo interessado com a antecedência mínima de 15 dias úteis relativamente à data de início da actividade, indicando:
 
@@ -33,3 +33,5 @@ b) As actividades de conservação e manutenção ferroviária, salvo se as refe
 8 - A exigência do cumprimento dos valores limite previstos no n.º 5 do presente artigo pode ser dispensada pelos municípios no caso de obras em infra-estruturas de transporte, quando seja necessário manter em exploração a infra-estrutura ou quando, por razões de segurança ou de carácter técnico, não seja possível interromper os trabalhos.
 
 9 - A exigência do cumprimento dos valores limite previstos no n.º 5 do presente artigo pode ser ainda excepcionalmente dispensada, por despacho dos membros do Governo responsáveis pela área do ambiente e dos transportes, no caso de obras em infra-estruturas de transporte cuja realização se revista de reconhecido interesse público.
+
+> Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 278/2007 - Diário da República n.º 147/2007, Série I de 2007-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2007-636389), em vigor a partir de 2007-08-06
