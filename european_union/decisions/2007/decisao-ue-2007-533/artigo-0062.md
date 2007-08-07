@@ -1,0 +1,7 @@
+###### Artigo 62.º — Cooperação entre as autoridades nacionais de supervisão e a Autoridade Europeia para a Protecção de Dados
+
+1. As autoridades nacionais de supervisão e a Autoridade Europeia para a Protecção de Dados, agindo no âmbito das respectivas competências, cooperam activamente no âmbito das suas responsabilidades e asseguram a supervisão coordenada do SIS II.
+
+2. Agindo no âmbito das respectivas competências, estas autoridades trocam informações relevantes, assistem-se mutuamente na realização de auditorias e inspecções, analisam as dificuldades de interpretação ou aplicação da presente decisão, estudam os problemas que possam colocar-se aquando do exercício da supervisão independente ou por ocasião do exercício dos direitos da pessoa com dados, elaboram propostas harmonizadas tendo em vista encontrar soluções comuns para quaisquer eventuais problemas e promovem a consciencialização para os direitos em matéria de protecção de dados, na medida do necessário.
+
+3. As autoridades nacionais de supervisão e a Autoridade Europeia para a Protecção de Dados reúnem-se, para o efeito, pelo menos duas vezes por ano. As despesas e os serviços de apoio relativos a essas reuniões ficam a cargo da Autoridade Europeia para a Protecção de Dados. O regulamento interno é aprovado na primeira reunião. Os métodos de trabalho são definidos conjuntamente, em função das necessidades. De dois em dois anos, é enviado ao Parlamento Europeu, ao Conselho, à Comissão e à autoridade de gestão um relatório conjunto de actividades.
