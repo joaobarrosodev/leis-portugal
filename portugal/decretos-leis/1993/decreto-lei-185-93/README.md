@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-08-22 | Declaração de Rectificação n.º 103/93 |
 | 1998-06-08 | Decreto-Lei n.º 120/98 |
 | 2003-09-22 | Lei n.º 31/2003 |
+| 2007-08-07 | Lei n.º 28/2007 |
