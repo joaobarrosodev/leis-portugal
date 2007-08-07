@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 280/2007
+
+No uso da autorização legislativa concedida pela Lei n.º 10/2007, de 6 de Março, estabelece o regime jurídico do
+
+- Identificador: `pt:dre:637402:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2007-34562075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2007/decreto-lei-280-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-08-07 | Decreto-Lei n.º 280/2007 |
