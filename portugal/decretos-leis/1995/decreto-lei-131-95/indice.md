@@ -256,6 +256,8 @@
 
 [Artigo 96.º — Prazo e lugar](anexo/artigo-0096.md)
 
+[Artigo 96.º-A — Declarações de nascimento em unidades de saúde](anexo/artigo-0096-a.md)
+
 [Artigo 97.º — A quem compete](anexo/artigo-0097.md)
 
 [Artigo 98.º — Falta de declaração de nascimento](anexo/artigo-0098.md)
@@ -267,6 +269,14 @@
 ##### Subsecção II — Registo de nascimento
 
 [Artigo 101.º — Competência](anexo/artigo-0101.md)
+
+[Artigo 101.º-A — Registo de nascimento ocorrido em unidades de saúde](anexo/artigo-0101-a.md)
+
+[Artigo 101.º-B — Diligências posteriores](anexo/artigo-0101-b.md)
+
+[Artigo 101.º-C — Comunicação e parecer prévio da Comissão Nacional de Protecção de Dados](anexo/artigo-0101-c.md)
+
+[Artigo 101.º-D — Diligências oficiosas para prevenção de exclusão social](anexo/artigo-0101-d.md)
 
 [Artigo 102.º — Requisitos especiais](anexo/artigo-0102.md)
 

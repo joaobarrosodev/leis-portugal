@@ -2,7 +2,7 @@
 
 1 - Compete à Conservatória dos Registos Centrais lavrar os registos:
 
-a) De nascimento, de declaração de maternidade e de perfilhação, respeitantes a portugueses, quando ocorridos no estrangeiro;
+a) De nascimento, de declaração de maternidade e de perfilhação, respeitantes a portugueses, quando ocorridos no estrangeiro, com excepção dos nascimentos ocorridos em unidades de saúde no estrangeiro, ao abrigo de protocolo celebrado com o Estado Português;
 
 b) De nascimento e de óbito ocorridos em viagem, a bordo de navio ou aeronave portugueses;
 
@@ -23,6 +23,8 @@ i) Em geral, de todos os factos sujeitos a registo para o qual não seja compete
 2 - Compete também à Conservatória dos Registos Centrais a integração dos assentos correspondentes aos factos previstos nas alíneas a), c) e f) do número anterior, se estes tiverem sido lavrados pelos agentes diplomáticos ou consulares portugueses.
 
 3 - Compete ainda à Conservatória dos Registos Centrais o registo, por meio de assento, das decisões judiciais que devam ser averbadas a assento de nascimento cujo registo não seja obrigatório.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 29/2007 - Diário da República n.º 148/2007, Série I de 2007-08-02](https://diariodarepublica.pt/dr/detalhe/lei/29-2007-636447), em vigor a partir de 2007-08-07
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 6-C/97 - Diário da República n.º 75/1997, 1º Suplemento, Série I-A de 1997-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-c-1997-306911), em vigor a partir de 1997-03-31
 

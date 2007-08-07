@@ -50,26 +50,6 @@ Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 3/95, de 20 de Fevereiro, e nos termos das alíneas a) e b) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
-> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 53/2004 - Diário da República n.º 66/2004, Série I-A de 2004-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/53-2004-538423), em vigor a partir de 2004-09-14
+> Nota: [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737) As alterações introduzidas pela Lei n.º 103/2009, por força do dispoto no n.º 2 do artigo 33.º, entram em vigor no dia seguinte à publicação do Decreto-Lei n.º 121/2010 que procede à regulamentação do regime jurídico do apadrinhamento civil.
 
-> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 194/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2003-655966), em vigor a partir de 2003-09-22
-
-> Alterado pelo/a [Decreto-Lei n.º 113/2002 - Diário da República n.º 93/2002, Série I-A de 2002-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2002-288448), em vigor a partir de 2002-04-25
-
-> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 323/2001 - Diário da República n.º 290/2001, Série I-A de 2001-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/323-2001-540216), em vigor a partir de 2002-01-01
-
-> Alterado pelo/a [Declaração de Rectificação n.º 20-AS/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-as-2001-203233), em vigor a partir de 1995-09-15
-
-> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
-
-> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 228/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2001-516053), em vigor a partir de 2001-09-19
-
-> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 375-A/99 - Diário da República n.º 220/1999, 1º Suplemento, Série I-A de 1999-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/375-a-1999-508858), em vigor a partir de 1999-10-20
-
-> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 120/98 - Diário da República n.º 106/1998, Série I-A de 1998-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-1998-517214), em vigor a partir de 1998-05-09
-
-> Alterado pelo/a [Declaração de Rectificação n.º 6-C/97 - Diário da República n.º 75/1997, 1º Suplemento, Série I-A de 1997-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-c-1997-306911), em vigor a partir de 1997-03-31
-
-> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01
-
-> Alterado pelo/a [Declaração de Rectificação n.º 96/95 - Diário da República n.º 175/1995, 2º Suplemento, Série I-A de 1995-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-1995-259770), em vigor a partir de 1995-07-31
+> Nota: [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936) A entrada em vigor da Lei n.º 29/2009 de 29 de Junho é alterada para o dia 18 de julho de 2010 pela Lei n.º 1/2010.

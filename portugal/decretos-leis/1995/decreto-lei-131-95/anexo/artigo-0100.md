@@ -4,4 +4,6 @@
 
 2 - Se a conservatória for competente apenas para o registo de óbito, o conservador reduz a auto a declaração de nascimento, nele mencionando a data do falecimento do registando, e remete-o à conservatória competente para que se lavre o respectivo assento.
 
-3 - À declaração e ao assento de nascimento a que se refere este artigo não é aplicável o disposto no artigo anterior.
+3 - O disposto no n.º 1 é aplicável aos casos de decla ração de nascimento ocorrido em unidade de saúde, devendo os assentos de nascimento e de óbito ser lavrados na unidade de saúde onde os respectivos factos ocorreram.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 29/2007 - Diário da República n.º 148/2007, Série I de 2007-08-02](https://diariodarepublica.pt/dr/detalhe/lei/29-2007-636447), em vigor a partir de 2007-08-07
