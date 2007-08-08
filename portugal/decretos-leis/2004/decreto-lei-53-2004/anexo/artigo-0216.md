@@ -2,7 +2,7 @@
 
 1 - O juiz recusa ainda a homologação se tal lhe for solicitado pelo devedor, caso este não seja o proponente e tiver manifestado nos autos a sua oposição, anteriormente à aprovação do plano de insolvência, ou por algum credor ou sócio, associado ou membro do devedor cuja oposição haja sido comunicada nos mesmos termos, contanto que o requerente demonstre em termos plausíveis, em alternativa, que:
 
-a) A sua situação ao abrigo do plano é previsivelmente menos favorável do que a que interviria na ausência de qualquer plano;
+a) A sua situação ao abrigo do plano é previsivelmente menos favorável do que a que interviria na ausência de qualquer plano, designadamente face à situação resultante de acordo já celebrado em procedimento extrajudicial de regularização de dívidas;
 
 b) O plano proporciona a algum credor um valor económico superior ao montante nominal dos seus créditos sobre a insolvência, acrescido do valor das eventuais contribuições que ele deva prestar.
 
@@ -17,3 +17,5 @@ b) A extinção de todos os demais créditos por contrapartida da atribuição d
 c) A concessão ao devedor ou, se for o caso, aos respectivos sócios, associados ou membros, na proporção das respectivas participações, de opções de compra da totalidade das acções emitidas, contanto que o seu exercício determine a caducidade das opções atribuídas aos credores e pressuponha o pagamento do valor nominal dos créditos extintos por contrapartida da atribuição das opções caducadas.
 
 4 - Se, respeitando-se quanto ao mais o previsto no número anterior, a conversão dos créditos em capital da sociedade devedora ou de uma nova sociedade ou sociedades não abranger apenas algum ou alguns dos créditos garantidos e privilegiados, ou for antes relativa à integralidade dos créditos comuns e somente a estes, o pedido de não homologação apresentado pelo devedor, pelos seus sócios, associados ou membros, ou por um credor comum ou subordinado, somente se pode basear na circunstância de o plano de insolvência proporcionar aos titulares dos créditos garantidos ou privilegiados excluídos da conversão, por contrapartida dos mesmos, um valor económico superior ao respectivo montante nominal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

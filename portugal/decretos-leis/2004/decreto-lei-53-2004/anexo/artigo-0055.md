@@ -14,4 +14,6 @@ b) Prover, no entretanto, à conservação e frutificação dos direitos do inso
 
 5 - Ao administrador da insolvência compete ainda prestar oportunamente à comissão de credores e ao tribunal todas as informações necessárias sobre a administração e a liquidação da massa insolvente.
 
-6 - A requerimento do administrador da insolvência, o juiz oficia quaisquer entidades públicas e instituições de crédito para, com base nos respectivos registos, prestarem informações consideradas necessárias ou úteis para os fins do processo, nomeadamente sobre a existência de bens integrantes da massa insolvente.
+6 - A requerimento do administrador da insolvência e sempre que este não tenha acesso directo às informações pretendidas, o juiz oficia quaisquer entidades públicas e instituições de crédito para, com base nos respectivos registos, prestarem informações consideradas necessárias ou úteis para os fins do processo, nomeadamente sobre a existência de bens integrantes da massa insolvente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

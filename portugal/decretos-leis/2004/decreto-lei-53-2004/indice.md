@@ -420,7 +420,7 @@
 
 [Artigo 163.º — Eficácia dos actos](anexo/artigo-0163.md)
 
-[Artigo 164.º — Modalidades da alienação e publicidade](anexo/artigo-0164.md)
+[Artigo 164.º — Modalidades da alienação](anexo/artigo-0164.md)
 
 [Artigo 165.º — Credores garantidos e preferentes](anexo/artigo-0165.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Publicidade e registo
 
-1 - É ainda dada publicidade à sentença de declaração de insolvência por meio de publicação de anúncio no Diário da República de que constem os elementos enunciados nas alíneas a), b), d) e m) do artigo 36.º, bem como por afixação de edital, com as mesmas informações, à porta da sede e das sucursais do insolvente ou do local da sua actividade, consoante os casos, e ainda no lugar próprio do tribunal; o juiz pode, oficiosamente ou a requerimento de algum interessado, determinar as formas de publicidade adicional que considere indicadas.
+1 - (Revogado).
 
 2 - A declaração de insolvência e a nomeação de um administrador da insolvência são registadas oficiosamente, com base na respectiva certidão, para o efeito remetida pela secretaria:
 
@@ -21,3 +21,7 @@ c) Comunica a declaração de insolvência ao Banco de Portugal para que este pr
 4 - Dos registos da nomeação do administrador da insolvência deve constar o seu domicílio profissional.
 
 5 - Todas as diligências destinadas à publicidade e registo da sentença devem ser realizadas no prazo de cinco dias.
+
+6 - O juiz pode, oficiosamente ou a requerimento de algum interessado, determinar as formas de publicidade adicional que considere indicadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

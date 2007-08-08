@@ -1,4 +1,4 @@
-###### Artigo 164.º — Modalidades da alienação e publicidade
+###### Artigo 164.º — Modalidades da alienação
 
 1 - O administrador da insolvência escolhe a modalidade da alienação dos bens, podendo optar por qualquer das que são admitidas em processo executivo ou por alguma outra que tenha por mais conveniente.
 
@@ -11,5 +11,7 @@
 5 - Se o bem tiver sido dado em garantia de dívida de terceiro ainda não exigível pela qual o insolvente não responda pessoalmente, a alienação pode ter lugar com essa oneração, excepto se tal prejudicar a satisfação de crédito, com garantia prevalecente, já exigível ou relativamente ao qual se verifique aquela responsabilidade pessoal.
 
 6 - À venda de imóvel, ou de fracção de imóvel, em que tenha sido feita, ou esteja em curso de edificação, uma construção urbana, é aplicável o disposto no n.º 6 do artigo 905.º do Código de Processo Civil, não só quando tenha lugar por negociação particular como quando assuma a forma de venda directa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 200/2004 - Diário da República n.º 194/2004, Série I-A de 2004-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/200-2004-480702), em vigor a partir de 2004-09-15

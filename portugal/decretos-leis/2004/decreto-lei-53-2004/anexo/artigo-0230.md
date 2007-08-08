@@ -10,4 +10,6 @@ c) A pedido do devedor, quando este deixe de se encontrar em situação de insol
 
 d) Quando o administrador da insolvência constate a insuficiência da massa insolvente para satisfazer as custas do processo e as restantes dívidas da massa insolvente.
 
-2 - A decisão de encerramento do processo é notificada aos credores e objecto da publicidade e do registo previstos no artigo 38.º, com indicação da razão determinante.
+2 - A decisão de encerramento do processo é notificada aos credores e objecto da publicidade e do registo previstos nos artigos 37.º e 38.º, com indicação da razão determinante.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

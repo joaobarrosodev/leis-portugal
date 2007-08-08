@@ -15,3 +15,5 @@ b) O nome e a sede ou residência do devedor, se for conhecida;
 c) A advertência aos titulares de créditos que os não tenham reclamado da necessidade de o fazerem, se ainda estiver em curso o prazo fixado na sentença para as reclamações de créditos, informando-os de que a reclamação para mero efeito da participação na reunião pode ser feita na própria assembleia, se também na data desta tal prazo não estiver já esgotado;
 
 d) Indicação dos eventuais limites à participação estabelecidos nos termos do n.º 4 do artigo 72.º, com informação da possibilidade de agrupamento ou de representação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08
