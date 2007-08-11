@@ -44,18 +44,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0001)) JO L 125 de 28.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/7236f972-1d34-47df-b50a-58a40779b356.0017.03/DOC_2#src.E0001)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0002)) JO L 173 de 1.7.1997, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/7236f972-1d34-47df-b50a-58a40779b356.0017.03/DOC_2#src.E0002)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0003)) JO L 319 de 21.11.1997, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1387/2003 (JO L 196 de 2.8.2003, p. 22).
+> ([^3^](http://publications.europa.eu/resource/cellar/7236f972-1d34-47df-b50a-58a40779b356.0017.03/DOC_2#src.E0003)) JO L 365 de 21.12.2006, p. 52.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/7236f972-1d34-47df-b50a-58a40779b356.0017.03/DOC_2#src.E0004)) JO L 208 de 24.7.1992, p. 9.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 80.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0006)) JO L 365 de 21.12.2006, p. 52.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0007)) JO L 208 de 24.7.1992, p. 9.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/b45473ce-2800-4778-8f51-d34090659eb0.0018.03/DOC_1#src.E0008)) JO L 208 de 24.7.1992, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/7236f972-1d34-47df-b50a-58a40779b356.0017.03/DOC_2#src.E0005)) JO L 208 de 24.7.1992, p. 1.
