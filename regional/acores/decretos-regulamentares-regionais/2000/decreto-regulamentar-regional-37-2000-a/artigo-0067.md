@@ -1,3 +1,5 @@
 ###### Artigo 67.º — Espaços agrícolas
 
-Os espaços agrícolas são aqueles onde a actividade predominante é a agricultura, ou que possuem potencialidades para tal, constituindo solos não urbanizáveis.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.

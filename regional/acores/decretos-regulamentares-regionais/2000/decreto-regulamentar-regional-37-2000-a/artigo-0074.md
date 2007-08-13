@@ -2,13 +2,7 @@
 
 Identificam-se as seguintes categorias:
 
-1 - Infra-estruturas aeronáuticas e portuárias. - São dadas pelas principais infra-estruturas marítimas e aéreas de transporte e comunicação no território:
-
-a) O Aeroporto de Ponta Delgada;
-
-b) O actual porto comercial;
-
-c) O futuro porto de pesca.
+1 - (Revogado.)
 
 2 - Infra-estruturas rodoviárias. - São constituídas pela rede rodoviária existente e proposta. Atendendo às suas características, subdividem-se em:
 
@@ -23,3 +17,5 @@ b) Vias com função municipal identificadas no cartograma n.º 33 como vias urb
 c) Principais cruzamentos, inserções viárias e nós viários propostos;
 
 d) Parques de estacionamento.
+
+> Alterado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.

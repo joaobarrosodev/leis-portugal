@@ -1,15 +1,5 @@
 ###### Artigo 65.º — Zona de armazéns e contentores
 
-1 - Nesta zona admite-se:
+(Revogado.)
 
-a) A instalação de contentores do porto de Ponta Delgada e do aeroporto;
-
-b) A instalação de armazéns das classes B e C.
-
-2 - A ocupação desta zona deverá ser precedida de um estudo de pormenor que determine a área a afectar para a instalação de contentores das infra-estruturas referidas no n.º 1, alínea a).
-
-3 - O licenciamento de qualquer construção destinada a armazenagem fica sujeito a:
-
-a) Cumprimento do referido no artigo 64.º;
-
-b) Parecer da Direcção Regional do Comércio, Indústria e Energia, do Aeroporto de Ponta Delgada e da Junta Autónoma dos Portos.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.

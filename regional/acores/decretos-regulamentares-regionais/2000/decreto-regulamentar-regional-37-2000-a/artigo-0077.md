@@ -1,3 +1,5 @@
 ###### Artigo 77.º — Unidades operativas de planeamento
 
-São unidades onde se prevê o desenvolvimento das propostas e medidas regulamentares do Plano através de estudos de planeamento e de gestão urbanística contendo soluções mais pormenorizadas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.

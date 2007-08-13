@@ -1,7 +1,5 @@
 ###### Artigo 68.º — Categorias dos espaços agrícolas
 
-Os espaços agrícolas subdividem-se em duas categorias:
+(Revogado.)
 
-1) Zona agrícola de protecção - sujeitos ao regime legal de RAR;
-
-2) Zona agrícola - espaços com características adequadas à actividade agrícola e ou agro-pecuária.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.

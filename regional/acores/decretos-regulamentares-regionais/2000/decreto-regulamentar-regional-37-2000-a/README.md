@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-12-14 | Decreto Regulamentar Regional n.º 37/2000/A |
+| 2007-08-13 | Decreto Regulamentar Regional n.º 16/2007/A |

@@ -1,5 +1,5 @@
 ###### Artigo 75.º — Infra-estruturas aeronáuticas e portuárias
 
-1 - Aplicam-se as condicionantes expressas nos artigos 14.º e 15.º da secção V do capítulo II do presente Regulamento.
+(Revogado.)
 
-2 - Qualquer obra a realizar nestes espaços fica condicionada a aprovação segundo a legislação em vigor.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 16/2007/A](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/16-2007-636958), publicado em 2007-08-13.
