@@ -18,6 +18,8 @@ c) Aprovação em verificação de proficiência feita por um examinador autoriz
 
 6 - As regras para as verificações de proficiência referidas nos números anteriores são objecto de regulamentação específica a emitir pelo INAC.
 
-7 - A renovação de qualificações caducadas há menos de seis meses obriga à obtenção de aprovação em verificação de proficiência feita por um instrutor autorizado pelo INAC.
+7 - A renovação de qualificações caducadas há menos de seis meses obriga à obtenção de aprovação em verificação de proficiência feita por um examinador autorizado pelo INAC.
 
-8 - A renovação de licenças ou de qualificações caducadas há mais de seis meses obriga à obtenção de um certificado de aptidão de voo emitido por uma organização de formação autorizada pelo INAC para o efeito.
+8 - A renovação de licenças ou de qualificações caducadas há mais de seis meses obriga à obtenção de uma declaração de aptidão de voo emitida por uma organização de formação autorizada pelo INAC, para o efeito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957)

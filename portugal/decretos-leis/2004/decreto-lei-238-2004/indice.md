@@ -6,7 +6,11 @@
 
 [Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º — Definição](artigo-0002.md)
+[Artigo 1.º-A — Abreviaturas](artigo-0001-a.md)
+
+[Artigo 2.º — Definições](artigo-0002.md)
+
+[Artigo 2.º-A — Tipos e classes de aeronaves](artigo-0002-a.md)
 
 [Artigo 3.º — Condições gerais de utilização](artigo-0003.md)
 
@@ -34,6 +38,8 @@
 
 [Artigo 12.º — Requisitos para a obtenção de licenças de pilotagem de voo livre](artigo-0012.md)
 
+[Artigo 12.º-A — Aptidão física e mental](artigo-0012-a.md)
+
 [Artigo 13.º — Autorização de organizações de formação](artigo-0013.md)
 
 [Artigo 14.º — Instrução](artigo-0014.md)
@@ -50,9 +56,11 @@
 
 ### Capítulo III — Dos ultraleves
 
-#### Secção I — Requisitos técnicos
+#### Secção I — Registo, matrícula e requisitos técnicos
 
-[Artigo 19.º — Comprovação dos requisitos técnicos](artigo-0019.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957), em vigor a partir de 2007-08-14
+
+[Artigo 19.º — Registo e matrícula](artigo-0019.md)
 
 [Artigo 20.º — Certificado de voo](artigo-0020.md)
 
@@ -80,6 +88,8 @@
 
 [Artigo 31.º — Qualificações de instrutor](artigo-0031.md)
 
+[Artigo 31.º-A — Instrutores de matérias teóricas](artigo-0031-a.md)
+
 [Artigo 32.º — Qualificações de radiotelefonia](artigo-0032.md)
 
 [Artigo 33.º — Validade das licenças, das qualificações e do certificado de aptidão médica](artigo-0033.md)
@@ -91,6 +101,8 @@
 #### Secção III — Da operação dos ultraleves
 
 [Artigo 36.º — Condições de operação](artigo-0036.md)
+
+[Artigo 36.º-A — Circulação de aeronaves comunitárias e estrangeiras](artigo-0036-a.md)
 
 ### Capítulo IV — Do fabrico nacional e importação de aeronaves ultraleves
 
@@ -135,3 +147,7 @@
 [Artigo 51.º — Disposições transitórias](artigo-0051.md)
 
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
+
+[Anexo — Regras de voo visual](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)

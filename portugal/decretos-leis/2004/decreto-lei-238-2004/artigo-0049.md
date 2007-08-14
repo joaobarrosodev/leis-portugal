@@ -4,13 +4,13 @@ São devidas taxas, de montantes a fixar por portaria do ministro responsável p
 
 a) Pela autorização de organizações de formação;
 
-b) Pela autorização de voos a solo a alunos-pilotos;
+b) (Revogada);
 
 c) Pela realização de exames teóricos e práticos previstos no presente diploma;
 
-d) Pelas autorizações de examinador;
+d) (Revogada);
 
-e) Pelas verificações anuais da aptidão física e mental dos pilotos de voo livre, previstas no n.º 2 do artigo 12.º;
+e) Pelas verificações anuais de aptidão física e mental dos pilotos de voo livre, previstas no artigo 12.º-A;
 
 f) Pela emissão, reemissão, renovação e revalidação das licenças de pilotagem e respectivas qualificações;
 
@@ -24,10 +24,12 @@ j) Pela emissão e revalidação do certificado de voo;
 
 l) Pela realização de provas de proficiência;
 
-m) Pela emissão da autorização de organizações de fabrico nacional de aeronaves;
+m) Pela emissão de autorização de operação de aeronave ultraleve de matrícula estrangeira;
 
-n) Pela aprovação do modelo de aeronave;
+o) Pela aprovação do modelo de aeronave;
 
-o) Pela homologação do modelo de aeronave;
+p) Pela homologação do modelo de aeronave;
 
-p) Pelo termo de abertura e autenticação da caderneta de voo individual de registo de experiência, diário de navegação e caderneta de motor.
+q) Pelo termo de abertura e autenticação da caderneta de voo individual de registo de experiência, diário de navegação e caderneta de motor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957), em vigor a partir de 2007-08-14

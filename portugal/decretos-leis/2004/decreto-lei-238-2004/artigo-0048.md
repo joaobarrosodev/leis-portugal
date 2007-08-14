@@ -1,3 +1,7 @@
 ###### Artigo 48.º — Sanções acessórias
 
-Nos casos previstos nos n.os 1 e 2 do artigo 46.º, o INAC pode, nos termos previstos na secção II do capítulo II do Decreto-Lei n.º 10/2004, de 9 de Janeiro, e no artigo 21.º do Regime Geral das Contra-Ordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de Outubro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 244/95, de 1 de Setembro, e pela Lei n.º 109/2001, de 24 de Dezembro, determinar, como sanção acessória, a suspensão da licença ou qualificação de pilotagem ou da qualificação de instrutor, por período não superior a dois anos, e ainda a publicidade da punição por contra-ordenação, nos termos do artigo 13.º do Regime das Contra-Ordenações Aeronáuticas Civis.
+1 - O INAC pode, de acordo com a secção ii do capítulo ii do Decreto-Lei n.º 10/2004, de 9 de Janeiro, e com o artigo 21.º do regime geral das contra-ordenações, aprovado pelo Decreto-Lei n.º 433/82, de 27 de Outubro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 244/95, de 1 de Setembro, e pela Lei n.º 109/2001, de 24 de Dezembro, determinar a aplicação da sanção acessória de suspensão da licença de pilotagem, das respectivas qualificações ou da qualificação de instrutor, por um período não superior a dois anos, em simultâneo com a aplicação da coima correspondente às contra-ordenações previstas no n.º 1 do artigo 46.º
+
+2 - A punição por contra-ordenação pode ser publicitada, nos termos previstos no artigo 13.º do Decreto-Lei n.º 10/2004, de 9 de Janeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957), em vigor a partir de 2007-08-14

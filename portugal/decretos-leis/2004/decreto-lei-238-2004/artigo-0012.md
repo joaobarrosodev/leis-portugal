@@ -6,7 +6,7 @@ a) Ter completado 18 anos de idade à data de emissão da licença;
 
 b) Ter completado a escolaridade mínima obrigatória;
 
-c) Ter frequentado e obtido aproveitamento num curso de formação de acesso à licença aprovado ou reconhecido pelo INAC numa organização de formação autorizada por este Instituto;
+c) Ter frequentado e obtido aproveitamento num curso de formação de acesso à licença aprovado ou reconhecido pelo INAC, numa organização de formação autorizada por este Instituto, mediante a aprovação em exames teóricos realizados pelo INAC, ou por quem esteja devidamente habilitado pelo mesmo para o efeito;
 
 d) Ter completado o número de horas de voo em instrução exigido para cada tipo ou classe de aeronave, a definir em regulamentação complementar;
 
@@ -16,4 +16,6 @@ f) Possuir aptidão física e mental;
 
 g) Fazer prova de ter celebrado o contrato de seguro previsto no artigo 41.º
 
-2 - Os titulares de licença de pilotagem de voo livre são sujeitos a verificações anuais da aptidão física e mental referida na alínea f) do número anterior, nos termos a definir em regulamentação complementar.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957), em vigor a partir de 2007-08-14

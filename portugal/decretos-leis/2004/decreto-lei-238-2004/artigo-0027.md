@@ -8,7 +8,7 @@
 
 4 - Compete ao INAC:
 
-a) Autorizar o voo a solo de um aluno de um curso de pilotagem;
+a) (Revogada);
 
 b) Autorizar os examinadores a realizar exames práticos e verificações de proficiência para emissão de licenças e de qualificações ou para assegurar a sua revalidação ou renovação;
 
@@ -25,3 +25,5 @@ d) Realizar os exames teóricos para a emissão de licenças e respectiva revali
 a) Ser titular de uma licença de âmbito igual ou superior à que o examinando pretende obter;
 
 b) Ser titular de uma qualificação de instrutor para a formação de qualificação igual à que o examinando pretende obter.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 283/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/283-2007-636957), em vigor a partir de 2007-08-14
