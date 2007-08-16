@@ -1,4 +1,4 @@
-## ANEXO II
+### Lista de espécies, referidas no n.º 2, alínea b), do artigo 1.º, que devem respeitar os princípios directores emitidos pela UPOV
 
 | Nome científico | Designação comum | Princípio director UPOV |
 | --- | --- | --- |
@@ -12,15 +12,12 @@
 | *Brassica rapa* L. | Couve-chinesa | TG/105/4 de 9.4.2003 |
 | *Brassica rapa* L. | Nabo | TG/37/10 de 4.4.2001 |
 | *Cichorium intybus* L. | Chicória com folhas largas ou chicória italiana | TG/154/3 de 18.10.1996 |
-| *Citrullus lanatus* (Thunb.) Matsum. et Nakai | Melancia | TG/142/4 de 31.3.2004 |
-| *Cucurbita maxima* Duchesne | Abóbora-menina | TG/155/3 de 18.10.1996 |
-| *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill | Salsa | TG/136/5 de 6.4.2005 |
-| *Phaseolus coccineus* L. | Feijão-escarlate | TG/9/5 de 9.4.2003 |
+| *Cucurbita maxima* Duchesne | Abóbora-menina | TG/155/4 de 14.3.2007 |
 | *Raphanus sativus* L. | Rábano | TG/63/6 de 24.3.1999 |
 | *Rheum rhabarbarum* L. | Ruibarbo | TG/62/6 de 24.3.1999 |
 | *Scorzonera hispanica* L. | Escorcioneira | TG/116/3 de 21.10.1988 |
 | *Solanum melongena* L. | Beringela | TG/117/4 de 17.4.2002 |
 
-O texto destes princípios orientadores encontra-se no sítio *web* da UPOV (www.upov.int).
+O texto destes princípios directores encontra-se no sítio web da UPOV (www.upov.int).
 
 ---
