@@ -84,7 +84,7 @@
 
 ### CAPÍTULO V — Unidades orgânicas
 
-[Artigo 32.º — Escolas superiores](anexo/artigo-0032.md)
+[Artigo 32.º — Unidades orgânicas](anexo/artigo-0032.md)
 
 [Artigo 33.º — Autonomias](anexo/artigo-0033.md)
 
