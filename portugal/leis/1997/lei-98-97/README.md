@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-09 | Lei n.º 1/2001 |
 | 2005-01-01 | Lei n.º 55-B/2004 |
 | 2006-09-03 | Lei n.º 48/2006 |
+| 2007-08-18 | Lei n.º 35/2007 |

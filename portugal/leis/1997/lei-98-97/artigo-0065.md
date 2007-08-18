@@ -26,20 +26,24 @@ l) Pela violação de normas legais ou regulamentares relativas à admissão de 
 
 2 - As multas referidas no número anterior têm como limite mínimo o montante correspondente a 15 UC e como limite máximo o correspondente a 150 UC.
 
-3 - Se a infracção for cometida com dolo, o limite mínimo da multa é igual a um terço do limite máximo.
+3 - Se o responsável proceder ao pagamento da multa em fase anterior à de julgamento, o montante a liquidar é o mínimo.
 
-4 - Se a infracção for cometida por negligência, o limite máximo da multa será reduzido a metade.
+4 - Se a infracção for cometida com dolo, o limite mínimo da multa é igual a um terço do limite máximo.
 
-5 - A aplicação de multas não prejudica a efectivação da responsabilidade pelas reposições devidas, se for caso disso.
+5 - Se a infracção for cometida por negligência, o limite máximo da multa será reduzido a metade.
 
-6 - O Tribunal de Contas pode, quando não haja dolo dos responsáveis, converter a reposição em pagamento de multa de montante pecuniário inferior, dentro dos limites dos n.os 2 e 3.
+6 - A aplicação de multas não prejudica a efectivação da responsabilidade pelas reposições devidas, se for caso disso.
 
-7 - As 1.ª e 2.ª Secções do Tribunal de Contas poderão, desde logo, relevar a responsabilidade por infracção financeira apenas passível de multa quando esta tiver sido paga voluntariamente e:
+7 - O Tribunal de Contas pode, quando não haja dolo dos responsáveis, converter a reposição em pagamento de multa de montante pecuniário inferior, dentro dos limites dos n.os 2 e 3.
+
+8 - A 1.ª e 2.ª Secções do Tribunal de Contas poderão, desde logo, relevar a responsabilidade por infracção financeira apenas passível de multa quando:
 
 a) Se evidenciar suficientemente que a falta só pode ser imputada ao seu autor a título de negligência;
 
 b) Não tiver havido antes recomendação do Tribunal de Contas ou de qualquer órgão de controlo interno ao serviço auditado para correcção da irregularidade do procedimento adoptado;
 
 c) Tiver sido a primeira vez que o Tribunal de Contas ou um órgão de controlo interno tenham censurado o seu autor pela sua prática.
+
+> Alterado pelo/a [Lei n.º 35/2007 - Diário da República n.º 155/2007, Série I de 2007-08-13](https://diariodarepublica.pt/dr/detalhe/lei/35-2007-636951), em vigor a partir de 2007-08-18
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03
