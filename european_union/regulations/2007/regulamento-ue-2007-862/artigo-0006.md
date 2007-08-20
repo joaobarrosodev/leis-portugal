@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre:
 
-a) O número de autorizações de residência concedidas a nacionais de países terceiros, de acordo com as seguintes desagregações: i) autorizações emitidas durante o período de referência, concedendo ao indivíduo em causa uma autorização de residência pela primeira vez, desagregadas por nacionalidade, por motivo de emissão da autorização e por prazo de validade desta, ii) autorizações emitidas durante o período de referência, concedidas aquando da alteração do estatuto de imigrante ou da razão da estadia do indivíduo em causa, desagregadas por nacionalidade, por motivo de emissão da autorização e por prazo de validade desta, iii) autorizações válidas no termo do período de referência (número de autorizações emitidas, não revogadas nem caducadas), desagregadas por nacionalidade, por motivo de emissão da autorização e por prazo de validade desta;
+a) O número de autorizações de residência concedidas a nacionais de países terceiros, de acordo com as seguintes desagregações:
 
 i) autorizações emitidas durante o período de referência, concedendo ao indivíduo em causa uma autorização de residência pela primeira vez, desagregadas por nacionalidade, por motivo de emissão da autorização e por prazo de validade desta,
 

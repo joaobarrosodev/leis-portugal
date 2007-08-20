@@ -32,28 +32,28 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc1-L_2007199PT.01002301-E0001) [JO C 185 de 8.8.2006, p. 31](http://publications.europa.eu/resource/oj/JOC_2006_185_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 31.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc2-L_2007199PT.01002301-E0002) Parecer do Parlamento Europeu de 14 de Março de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Junho de 2007.
+> ([^2^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Junho de 2007.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc3-L_2007199PT.01002301-E0003) [JO C 83 E de 2.4.2004, p. 94](http://publications.europa.eu/resource/oj/JOC_2004_083_E_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0003)) JO C 83 E de 2.4.2004, p. 94.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc4-L_2007199PT.01002301-E0004) [JO L 39 de 14.2.1976, p. 1](http://publications.europa.eu/resource/oj/JOL_1976_039_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0004)) JO L 39 de 14.2.1976, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc5-L_2007199PT.01002301-E0005) [JO L 52 de 22.2.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_052_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0005)) JO L 52 de 22.2.1997, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc6-L_2007199PT.01002301-E0006) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc7-L_2007199PT.01002301-E0007) [JO L 181 de 28.6.1989, p. 47](http://publications.europa.eu/resource/oj/JOL_1989_181_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0007)) JO L 181 de 28.6.1989, p. 47.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc8-L_2007199PT.01002301-E0008) [JO L 16 de 23.1.2004, p. 44](http://publications.europa.eu/resource/oj/JOL_2004_016_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0008)) JO L 16 de 23.1.2004, p. 44.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc9-L_2007199PT.01002301-E0009) [JO L 304 de 30.9.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_304_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0009)) JO L 304 de 30.9.2004, p. 12.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc10-L_2007199PT.01002301-E0010) [JO L 50 de 25.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_050_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0010)) JO L 50 de 25.2.2003, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc11-L_2007199PT.01002301-E0011) [JO L 212 de 7.8.2001, p. 12](http://publications.europa.eu/resource/oj/JOL_2001_212_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0011)) JO L 212 de 7.8.2001, p. 12.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc12-L_2007199PT.01002301-E0012) [JO L 105 de 13.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_105_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0012)) JO L 105 de 13.4.2006, p. 1.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/cbb653bc-d54d-410c-9757-5f2408eb5a38.0019.02/DOC_1#ntc13-L_2007199PT.01002301-E0013) [JO L 222 de 5.9.2003, p. 3](http://publications.europa.eu/resource/oj/JOL_2003_222_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0013)) JO L 222 de 5.9.2003, p. 3.

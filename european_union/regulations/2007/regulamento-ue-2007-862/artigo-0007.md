@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre:
 
-a) O número de nacionais de países terceiros que se encontram ilegalmente no território do Estado-Membro e que são objecto de decisões administrativas ou judiciais ou de actos que constatem ou declarem a ilegalidade da estada e lhes imponham a obrigação de abandonar o território do Estado-Membro, desagregados por nacionalidade dos indivíduos em questão;
+a) O número de nacionais de países terceiros detetados em situação ilegal no território do Estado-Membro e que são objeto de decisões administrativas ou judiciais ou de atos que constatem ou declarem a ilegalidade da estada e lhes imponham a obrigação de abandonar o território do Estado-Membro, desagregados por nacionalidade dos indivíduos em questão;
 
 b) O número de nacionais de países terceiros que tenham efectivamente abandonado o território do Estado-Membro na sequência de decisão administrativa ou judicial ou de qualquer acto referido na alínea anterior, desagregado por nacionalidade dos indivíduos afastados.
 

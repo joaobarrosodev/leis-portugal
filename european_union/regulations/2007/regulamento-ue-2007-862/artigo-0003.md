@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem transmitir à Comissão (Eurostat) estatísticas sobre o número de:
 
-a) Imigrantes que entram no território de um Estado-Membro, de acordo com as seguintes desagregações: i) grupos de nacionalidades, por idade e sexo, ii) grupos de países de nascimento, por idade e sexo, iii) grupos de países da anterior residência habitual, por idade e sexo;
+a) Imigrantes que entram no território de um Estado-Membro, de acordo com as seguintes desagregações:
 
 i) grupos de nacionalidades, por idade e sexo,
 
@@ -10,7 +10,7 @@ ii) grupos de países de nascimento, por idade e sexo,
 
 iii) grupos de países da anterior residência habitual, por idade e sexo;
 
-b) Emigrantes que saem do território do Estado-Membro, de acordo com as seguintes desagregações: i) grupos de nacionalidades, ii) por idade, iii) por sexo, iv) grupos de países da futura residência habitual;
+b) Emigrantes que saem do território do Estado-Membro, de acordo com as seguintes desagregações:
 
 i) grupos de nacionalidades,
 
@@ -20,7 +20,7 @@ iii) por sexo,
 
 iv) grupos de países da futura residência habitual;
 
-c) Indivíduos que possuem a sua residência habitual no território do Estado-Membro, no termo do período de referência de acordo com as seguintes desagregações: i) grupos de nacionalidades, por idade e sexo, ii) grupos de países de nascimento, por idade e sexo;
+c) Indivíduos que possuem a sua residência habitual no território do Estado-Membro, no termo do período de referência de acordo com as seguintes desagregações:
 
 i) grupos de nacionalidades, por idade e sexo,
 
