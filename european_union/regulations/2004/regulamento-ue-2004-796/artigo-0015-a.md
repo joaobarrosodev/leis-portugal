@@ -1,6 +1,6 @@
 ###### Artigo 15.ºA — Pedidos de ajuda
 
-Os pedidos de ajuda apresentados por agrupamentos de produtores que se candidatem a ajudas em conformidade com o artigo 171.º do Regulamento (CE) n.º 1973/2004 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0021)) devem incluir todas as informações necessárias para determinar a elegibilidade da ajuda, nomeadamente:
+Os pedidos de ajuda apresentados por agrupamentos de produtores que se candidatem a ajudas em conformidade com o artigo 171.º do Regulamento (CE) n.º 1973/2004 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0022)) devem incluir todas as informações necessárias para determinar a elegibilidade da ajuda, nomeadamente:
 
 a) A identidade do agrupamento de produtores;
 

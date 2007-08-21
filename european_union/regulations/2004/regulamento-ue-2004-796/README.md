@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-01-06 | REGULAMENTO (CE) N. o 1954/2005 e mais 1 ato |
 | 2006-08-01 | REGULAMENTO (CE) N. o 263/2006 e mais 2 atos |
 | 2007-08-01 | REGULAMENTO (CE) N. o 2025/2006 e mais 1 ato |
+| 2007-08-21 | REGULAMENTO (CE) N. o 972/2007 |

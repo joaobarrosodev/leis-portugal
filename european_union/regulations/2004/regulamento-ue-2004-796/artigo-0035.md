@@ -8,9 +8,9 @@ a) A verificação de que o número de animais presentes na exploração relativ
 
 b) Quanto aos regimes de ajudas «bovinos», verificações:
 
-— da correcção das inscrições no registo e das comunicações à base de dados informatizada referente aos bovinos, com base numa amostra de documentos comprovativos, tais como facturas de compras e de vendas, certificados de abate, certificados veterinários e, se for o caso, passaportes dos animais, respeitantes aos animais relativamente aos quais tenham sido apresentados pedidos de ajudas nos 12 meses anteriores ao controlo *in loco*,
+— da correcção das inscrições no registo e das comunicações à base de dados informatizada referente aos bovinos, com base numa amostra de documentos comprovativos, tais como facturas de compras e de vendas, certificados de abate, certificados veterinários e, se for o caso, passaportes dos animais, respeitantes aos animais relativamente aos quais tenham sido apresentados pedidos de ajudas nos 6 meses anteriores ao controlo *in loco*; contudo, se forem detectadas anomalias, o controlo será estendido aos 12 meses anteriores ao controlo *in loco*,
 
-— de que as informações contidas na base de dados informatizada referente aos bovinos correspondem às informações constantes do registo, com base numa amostra de animais relativamente aos quais tenham sido apresentados pedidos de ajudas nos 12 meses anteriores ao controlo *in loco*,
+— de que as informações contidas na base de dados informatizada referente aos bovinos correspondem às informações constantes do registo, com base numa amostra de animais relativamente aos quais tenham sido apresentados pedidos de ajudas nos 6 meses anteriores ao controlo in loco; contudo, se forem detectadas anomalias, o controlo será estendido aos 12 meses anteriores ao controlo *in loco*,
 
 — de que todos os animais presentes na exploração e ainda mantidos a título da obrigação de retenção são elegíveis para a ajuda pedida,
 
@@ -18,6 +18,6 @@ b) Quanto aos regimes de ajudas «bovinos», verificações:
 
 c) Quanto ao regime de ajudas «ovinos/caprinos»:
 
-i) A verificação, com base no registo, de que todos os animais relativamente aos quais tenham sido apresentados pedidos nos doze meses anteriores ao controlo *in loco* permaneceram na exploração durante todo o período de retenção;
+— a verificação, com base no registo, de que todos os animais relativamente aos quais tenham sido apresentados pedidos de ajuda permaneceram na exploração durante todo o período de retenção,
 
-ii) A verificação da correcção das inscrições no registo, com base numa amostra de documentos comprovativos, tais como facturas de compras e de vendas e certificados veterinários.
+— a verificação da correcção das inscrições no registo nos 6 meses anteriores ao controlo *in loco*, com base numa amostra de documentos comprovativos, tais como facturas de compras e de vendas e certificados veterinários, que abranjam os 6 meses anteriores ao controlo *in loco*; contudo, se forem detectadas anomalias, o controlo será estendido aos 12 meses anteriores ao controlo *in loco*.

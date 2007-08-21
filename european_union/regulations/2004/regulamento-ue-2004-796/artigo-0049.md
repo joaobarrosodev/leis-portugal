@@ -8,12 +8,6 @@ b) Superfícies relativamente às quais é aplicável uma taxa de ajuda diferent
 
 c) Superfícies retiradas da produção no âmbito dos regimes de ajudas estabelecidos no título IV do Regulamento (CE) n.º 1782/2003 e, se for caso disso, superfícies retiradas da produção às quais é aplicável uma taxa de ajuda diferente;
 
-d) Superfícies forrageiras declaradas para os efeitos do artigo 131.º do Regulamento (CE) n.º 1782/2003;
-
-e) Superfícies forrageiras, com excepção dos terrenos de pastagens e das superfícies utilizadas para a produção de culturas arvenses, na acepção do n.º 3, alínea b), do artigo 132.º do Regulamento (CE) n.º 1782/2003, declaradas para os efeitos desse artigo;
-
-f) Terrenos de pastagem, nos termos do n.º 3, alínea c), do artigo 132.º do Regulamento (CE) n.º 1782/2003, declaradas para os efeitos desse artigo;
-
 g) Superfícies para efeitos do regime de pagamento único por superfície em conformidade com o artigo 143.ºB do Regulamento (CE) n.º 1782/2003;
 
 h) Superfícies declaradas por agrupamentos de produtores em conformidade com o artigo 15.ºA do presente regulamento.

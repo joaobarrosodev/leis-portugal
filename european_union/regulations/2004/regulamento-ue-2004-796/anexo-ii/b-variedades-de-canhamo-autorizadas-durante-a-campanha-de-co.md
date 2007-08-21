@@ -2,13 +2,13 @@
 
 Bialobrzeskie
 
-Chamaeleon ([^30^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0030))
+Chamaeleon ([^31^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0031))
 
 Cannakomp
 
-Denise ([^31^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0031))
+Denise ([^32^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0032))
 
-Diana [(31)](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0031)
+Diana [(32)](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0032)
 
 Fasamo
 
@@ -18,8 +18,8 @@ Kompolti hibrid TC
 
 Lipko
 
-Tiborszállási [(31)](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0030)
+Tiborszállási [(32)](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0031)
 
 UNIKO-B
 
-Zenit [(31)](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0031)
+Zenit [(32)](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0032)

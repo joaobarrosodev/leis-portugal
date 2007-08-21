@@ -6,7 +6,7 @@ a) Todas as informações necessárias para identificar as parcelas semeadas com
 
 b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/5fb699ea-8fa5-4ec4-b4db-519b91d65e72.0016.03/DOC_1#E0020)), nomeadamente com o artigo 12.º.
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0020)), nomeadamente com o artigo 12.º.
 
 Em derrogação à alínea c) do primeiro parágrafo, caso a sementeira tenha lugar após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho. Caso os rótulos devam também ser apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos conterão uma menção de que foram utilizados para um pedido.
 
@@ -20,7 +20,7 @@ Caso um pedido de pagamento por superfície para as culturas arvenses nos termos
 
 5. Caso se refira ao pagamento por superfície para os frutos de casca rija previsto no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir o número de árvores, discriminado por espécie.
 
-6. Caso se refira à ajuda às culturas energéticas prevista no capítulo 5 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma cópia do contrato celebrado entre o requerente e um colector ou um primeiro transformador nos termos do artigo 26.º do Regulamento (CE) n.º 1973/2004.
+6. Caso se refira à ajuda às culturas energéticas prevista no capítulo 5 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma cópia do contrato celebrado entre o requerente e um colector ou primeiro transformador nos termos do artigo 25º do Regulamento (CE) n.º 1973/2004 ou, caso se aplique o n.º 2 do artigo 33.º daquele regulamento, uma declaração escrita em conformidade com aquele artigo.
 
 7. Caso se refira à ajuda à batata para fécula prevista no capítulo 6 do título IV do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir uma cópia do contrato de cultura; os Estados-Membros podem, contudo, prever que a referida cópia possa ser apresentada até uma data ulterior, que não deverá ser posterior a 30 de Junho.
 
@@ -59,3 +59,5 @@ b) A indicação da variedade de tabaco cultivada em cada parcela agrícola;
 c) Uma cópia do atestado de controlo emitido pela autoridade competente, comprovativo da quantidade, em quilogramas, de folhas de tabaco secas entregue à empresa de primeira transformação.
 
 Os Estados-Membros podem estabelecer que as informações referidas na alínea c) possam ser apresentadas separadamente até uma data ulterior, mas o mais tardar no dia 15 de Maio do ano subsequente à colheita.
+
+14. As informações que devem constar dos documentos comprovativos referidos no presente artigo podem, se exequível, ser pedidas pela autoridade competente directamente à fonte das informações.

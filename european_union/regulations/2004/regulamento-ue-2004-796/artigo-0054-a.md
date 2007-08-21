@@ -1,6 +1,6 @@
 ###### Artigo 54.ºA — Reduções e exclusões relativas aos pedidos de ajuda ao tabaco
 
-Sem prejuízo das reduções ou exclusões que devam ser aplicadas em conformidade com os artigos 51.º ou 53.º, se se verificar que, até 20 de Junho do ano da colheita, não foi replantado tabaco na parcela indicada no contrato de cultura:
+Se se verificar que, até 20 de Junho do ano da colheita, não foi replantado tabaco na parcela indicada no contrato de cultura:
 
 a) Serão recusados 50 % da ajuda a título da colheita em curso, se a replantação for efectuada o mais tardar em 30 de Junho;
 

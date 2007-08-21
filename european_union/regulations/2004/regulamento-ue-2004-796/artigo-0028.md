@@ -8,7 +8,7 @@ b) As pessoas presentes;
 
 c) As parcelas agrícolas controladas, as parcelas agrícolas medidas — incluindo, se for caso disso, o número de oliveiras e a localização das mesmas nas parcelas —, os resultados das medições por parcela agrícola medida e os métodos de medição utilizados;
 
-d) O número e o tipo de animais verificados e, se for o caso, os números das marcas auriculares, as inscrições no registo e na base de dados informatizada referente aos bovinos e quaisquer documentos comprovativos controlados, os resultados dos controlos e, se for o caso, observações específicas relativas a determinados animais e/ou aos seus códigos de identificação;
+d) O número e o tipo de animais verificados e, se for o caso, os números das marcas auriculares, as inscrições no registo e na base de dados informatizada referente aos bovinos e/ou ovinos/caprinos e quaisquer documentos comprovativos controlados, os resultados dos controlos e, se for o caso, observações específicas relativas a determinados animais e/ou aos seus códigos de identificação;
 
 e) Se a visita foi anunciada ao agricultor e, em caso afirmativo, o período decorrido entre o anúncio e o controlo;
 

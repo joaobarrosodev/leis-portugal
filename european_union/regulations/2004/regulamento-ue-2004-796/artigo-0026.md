@@ -1,18 +1,8 @@
 ###### Artigo 26º — Taxa de controlo
 
-1. O número total de controlos *in loco* abrangerá, anualmente, pelo menos 5 % dos agricultores que apresentem um pedido único.
+1. O número total de controlos *in loco* abrangerá, anualmente, pelo menos 5 % dos agricultores que apresentem pedidos no âmbito do regime de pagamento único ou do regime de pagamento único por superfície.
 
-Sob reserva do terceiro parágrafo, nos casos a seguir indicados os Estados-Membros constituirão amostras de controlo suplementares abrangendo, pelo menos:
-
-a) 5 % de todos os agricultores que apresentem pedidos a título da ajuda à batata para fécula prevista no capítulo 6 do título IV do Regulamento (CE) n.º 1782/2003;
-
-b) 5 % por espécie, para as sementes relativamente às quais são pedidas ajudas nos termos do artigo 99.º do Regulamento (CE) n.º 1782/2003;
-
-c) 5 % dos agricultores que apresentem pedidos a título da ajuda ao tabaco, prevista no capítulo 10C do título IV do Regulamento (CE) n.º 1782/2003;
-
-d) 5 % dos agricultores que apresentem pedidos a título da ajuda aos frutos de casca rija prevista no capítulo 4 do título IV do Regulamento (CE) n.º 1782/2003.
-
-Caso as amostras de controlo constituídas nos termos do primeiro parágrafo já incluam requerentes das ajudas referidas nas alíneas a) a d) do segundo parágrafo, esses requerentes podem ser tidos em conta no cálculo das taxas de controlo fixadas nessas alíneas.
+Os Estados-Membros assegurarão que os controlos *in loco* abranjam, pelo menos, 3 % dos agricultores que apresentem pedidos de ajuda ao abrigo de cada um dos outros regimes de ajuda por superfície previstos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003.
 
 2. Anualmente, os controlos *in loco* incidirão, além disso, pelo menos:
 
@@ -20,11 +10,11 @@ a) Na taxa mínima de controlo de 30 % ou 20 % das superfícies de cânhamo dest
 
 b) Em 5 % de todos os agricultores que apresentem pedidos a título dos regimes de ajudas «bovinos». Contudo, caso a base de dados informatizada referente aos bovinos não proporcione os níveis de garantia e de execução necessários para a correcta gestão dos regimes de ajudas em causa, a referida percentagem será aumentada para 10 %. Os controlos *in loco* abrangerão igualmente, pelo menos, 5 % de todos os animais, por regime de ajudas, relativamente aos quais tenham sido apresentados pedidos.
 
-c) Em 10 % de todos os agricultores que apresentem pedidos a título do regime de ajudas «ovinos/caprinos», independentemente de os pedidos serem apresentados como parte do pedido único ou independentemente deste;
+c) Em 5 % de todos os agricultores que apresentem pedidos a título do regime de ajudas «ovinos/caprinos», independentemente de os pedidos serem apresentados como parte do pedido único ou independentemente deste; esses controlos *in loco* abrangerão igualmente 5 %, pelo menos, de todos os animais para os quais é pedida ajuda; contudo, caso a base de dados informatizada referente aos ovinos/caprinos prevista no artigo 8.º do Regulamento (CE) n.º 21/2004 não proporcione os níveis de garantia e de execução necessários para a correcta gestão dos regimes de ajudas em causa, a referida percentagem será aumentada para 10 % dos agricultores.
 
 d) Em 2 % de todos os produtores de leite que apresentem pedidos de prémio aos produtos lácteos ou de pagamentos complementares;
 
-e) Sobre 5 % dos agricultores cujas parcelas agrícolas sejam declaradas por um agrupamento de produtores que apresente um pedido de pagamentos para o lúpulo nos termos do artigo 15.ºA;
+e) Em 3 % dos agricultores cujas parcelas agrícolas sejam declaradas por um agrupamento de produtores que apresentem pedidos de pagamento para o lúpulo nos termos do artigo 15.º-A.
 
 f) No que respeita aos pedidos de ajuda a título do pagamento específico para o algodão em conformidade com o capítulo 10A do título IV do Regulamento (CE) n.º 1782/2003, em 20 % das organizações interprofissionais aprovadas em conformidade com o artigo 110.ºD do mesmo regulamento, das quais os agricultores se tenham declarado membros nos seus pedidos únicos;
 
