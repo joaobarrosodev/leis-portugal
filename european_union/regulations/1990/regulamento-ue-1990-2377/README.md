@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-21 | REGULAMENTO (CE) N. o 1055/2006 e mais 3 atos |
 | 2007-02-12 | REGULAMENTO (CE) N. o 1805/2006 e mais 1 ato |
 | 2007-05-16 | REGULAMENTO (CE) N. o 287/2007 |
+| 2007-08-21 | REGULAMENTO (CE) N. o 703/2007 |
