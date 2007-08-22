@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-05-05 | Regulamento (CE) n.o 930/2000 da Comissão, de 4 de Maio de 2000 |
 | 2004-11-11 | REGULAMENTO (CE) N. o 1831/2004 |
+| 2007-08-22 | REGULAMENTO (CE) N. o 920/2007 |
