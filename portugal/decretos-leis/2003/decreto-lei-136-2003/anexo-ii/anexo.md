@@ -74,7 +74,7 @@ a) Ácido pteroilmonoglutâmico.
 
 a) Cianocobalamina.
 
-b) Hidroxocobalamina.
+b) L - metilfolato de cálcio.
 
 12 - Biotina
 
@@ -252,4 +252,10 @@ Hidrogenosselenito de sódio.
 
 Selenito de sódio.
 
-Cloreto de crómio (III).
+Cloreto de crómio (III)
+
+Bisglicinato ferroso.
+
+Carbonato cúprico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 296/2007 - Diário da República n.º 161/2007, Série I de 2007-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2007-640663), em vigor a partir de 2007-08-23

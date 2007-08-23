@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Vitaminas e minerais que podem ser utilizados no fabrico de suplementos alimentares](anexo-i/anexo.md)
 
 [Anexo II — Substâncias vitamínicas e minerais que podem ser utilizadas no fabrico de suplementos alimentares](anexo-ii/anexo.md)

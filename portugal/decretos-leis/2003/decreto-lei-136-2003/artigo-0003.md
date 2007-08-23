@@ -6,4 +6,6 @@ a) «Suplementos alimentares», os géneros alimentícios que se destinam a comp
 
 b) «Substâncias nutrientes ou nutrimentos», as vitaminas e os minerais;
 
-c) «Autoridade competente», a Agência para a Qualidade e Segurança Alimentar, organismo responsável pela avaliação dos riscos dos géneros alimentícios e que, nessa matéria, colabora com a Autoridade Europeia para a Segurança dos Alimentos.
+c)  'Autoridade competente' o Gabinete de Planeamento e Políticas, organismo responsável pelas medidas de política relativas à qualidade e segurança alimentar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 296/2007 - Diário da República n.º 161/2007, Série I de 2007-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/296-2007-640663), em vigor a partir de 2007-08-23
