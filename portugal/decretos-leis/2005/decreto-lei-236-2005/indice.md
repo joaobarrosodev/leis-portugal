@@ -60,6 +60,8 @@
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Ficha de informações n.º ...](anexo-ii/anexo.md)

@@ -34,6 +34,8 @@ Secção 1 - A letra minúscula «e», seguida das letras ou números distintivo
 
 18 para a Dinamarca;
 
+19 para a Roménia;
+
 20 para a Polónia;
 
 21 para Portugal;
@@ -49,6 +51,8 @@ Secção 1 - A letra minúscula «e», seguida das letras ou números distintivo
 29 para a Estónia;
 
 32 para a Letónia;
+
+34 para a Bulgária;
 
 36 para a Lituânia;
 
@@ -73,3 +77,5 @@ e 11*97/68 AA*00/000XX*0003*00
 e 1* 97/68 EA*00/000XX*0004*02
 
 (nota 1) V. Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 302/2007 - Diário da República n.º 162/2007, Série I de 2007-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-2007-640893), em vigor a partir de 2007-08-24
