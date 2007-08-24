@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Aplicação de coimas](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Ficha de informações n.º](anexo-ii/anexo.md)

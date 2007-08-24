@@ -34,6 +34,24 @@ Secção 1 - a letra minúscula «e», seguida das letras ou números distintivo
 
 23 para a Grécia;
 
+24 para a Irlanda;
+
+26 para a Eslovénia;
+
+27 para a Eslováquia;
+
+29 para a Estónia;
+
+32 para a Letónia;
+
+34 para a Bulgária;
+
+36 para a Lituânia;
+
+CY para o Chipre;
+
+MT para Malta.
+
 IRL para a Irlanda;
 
 Secção 2 - o número da primeira directiva (97/68). Como contém diferentes datas de aplicação e diferentes normas técnicas, acrescentam-se dois caracteres alfabéticos. Esses caracteres referem-se às diferentes datas de aplicação das fases de rigor e à aplicação do motor às diferentes especificações de máquinas móveis, com base nas quais a homologação foi concedida. O primeiro carácter é definido pela classe de motor referida no artigo 7.º O segundo carácter é definido pelo n.º 1 do anexo I tendo em conta o modo de ensaio definido no n.º 3.5 do anexo III;
@@ -53,3 +71,5 @@ e 11*97/68 AA*00/000XX*0003*00
 e 1* 97/68 EA*00/000XX*0004*02
 
 (nota 1) Deve ser tida em conta a Directiva n.º <a href="eurlex.asp?ano=1997&id=397L0068" title="Link para Directiva da Comunidade Europeia">97/68/CE</a>.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 302/2007 - Diário da República n.º 162/2007, Série I de 2007-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-2007-640893), em vigor a partir de 2007-08-24
