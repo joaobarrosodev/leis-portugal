@@ -18,12 +18,4 @@ d) A Comissão ter tomado as medidas técnicas necessárias que permitam a conex
 
 5. As decisões do Conselho tomadas ao abrigo do n.º 2 são publicadas no *Jornal Oficial da União Europeia*.
 
-Feito no Luxemburgo, em 12 de Junho de 2007.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**W. SCHÄUBLE**
-
 ---

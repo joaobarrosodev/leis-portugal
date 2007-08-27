@@ -18,7 +18,7 @@ b) Aquisição e renovação;
 
 c) Questões contratuais.
 
-4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^18])](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntr18-L_2007205PT.01006301-E0018), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
+4. Durante o período transitório antes de a autoridade de gestão assumir funções, a Comissão é responsável pela gestão operacional do SIS II Central. Nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^18^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#E0018)), a Comissão pode delegar essa gestão, assim como as competências relacionadas com a execução do orçamento, em organismos públicos nacionais de dois países diferentes.
 
 5. Os organismos públicos nacionais referidos no n.º 4 devem obedecer, em especial, aos seguintes critérios de selecção:
 

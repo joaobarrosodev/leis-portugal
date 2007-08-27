@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Objectivos das indicações e condições de inserção
 
-1. Os dados relativos a pessoas ou veículos, embarcações, aeronaves e contentores são introduzidos em conformidade com a legislação nacional do Estado-Membro que insere a indicação, para efeitos de vigilância discreta ou de controlo específico, nos termos do n.º 4 do artigo 37.º
+1. Os dados relativos a pessoas ou veículos, embarcações, aeronaves e contentores são introduzidos em conformidade com a legislação nacional do Estado-Membro que insere a indicação, [**►C1**](http://publications.europa.eu/resource/celex/32007D0533R%2801%29) para efeitos de controlo discreto ou de controlo específico,**◄** nos termos do n.º 4 do artigo 37.º
 
 2. Esta indicação pode ser inserida para proceder judicialmente contra infracções penais e para prevenir ameaças à segurança pública:
 

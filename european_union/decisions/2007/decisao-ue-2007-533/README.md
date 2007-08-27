@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-08-07 | Decisão 2007/533/JAI do Conselho, de 12 de Junho de 2007 |
+| 2007-08-27 | leis-portugal (ato por identificar) |

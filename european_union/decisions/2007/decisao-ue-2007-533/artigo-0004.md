@@ -2,7 +2,7 @@
 
 1. O SIS II é composto por:
 
-a) Um sistema central («SIS II Central») composto por: — uma função de apoio técnico («CS-SIS») que contém uma base de dados («base de dados SIS II»), — uma interface nacional uniforme («NI-SIS»);
+a) Um sistema central («SIS II Central») composto por:
 
 — uma função de apoio técnico («CS-SIS») que contém uma base de dados («base de dados SIS II»),
 

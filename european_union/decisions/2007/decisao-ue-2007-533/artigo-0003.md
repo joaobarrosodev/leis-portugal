@@ -4,7 +4,7 @@
 
 a) «Indicação», um conjunto de dados inseridos no SIS II para permitir que as autoridades competentes procedam à identificação de uma pessoa com vista à tomada de medidas específicas;
 
-b) «Informações suplementares», as informações não armazenadas no SIS II, mas ligadas a indicações introduzidas no SIS II, cujo intercâmbio é efectuado: i) para permitir que os Estados-Membros se consultem ou informem mutuamente por ocasião da introdução de uma indicação, ii) na sequência de uma resposta positiva, tendo em vista tomar as medidas adequadas, iii) quando não for possível tomar as medidas necessárias, iv) para efeitos da qualidade dos dados do SIS II, v) para efeitos da compatibilidade e prioridade das indicações, vi) para efeitos dos direitos de acesso;
+b) «Informações suplementares», as informações não armazenadas no SIS II, mas ligadas a indicações introduzidas no SIS II, cujo intercâmbio é efectuado:
 
 i) para permitir que os Estados-Membros se consultem ou informem mutuamente por ocasião da introdução de uma indicação,
 

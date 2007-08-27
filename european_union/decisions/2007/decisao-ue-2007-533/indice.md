@@ -102,7 +102,7 @@
 
 ## CAPÍTULO VIII
 
-### INDICAÇÕES DE PESSOAS E OBJECTOS PARA EFEITOS DE VIGILÂNCIA DISCRETA OU DE CONTROLO ESPECÍFICO
+### [►C1](http://publications.europa.eu/resource/celex/32007D0533R%2801%29) INDICAÇÕES DE PESSOAS E OBJECTOS PARA EFEITOS DE CONTROLO DISCRETO OU DE CONTROLO ESPECÍFICO◄
 
 [Artigo 36.º — Objectivos das indicações e condições de inserção](artigo-0036.md)
 
@@ -202,42 +202,42 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc1-L_2007205PT.01006301-E0001) Parecer emitido em 25 de Outubro de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0001)) Parecer emitido em 25 de Outubro de 2006 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc2-L_2007205PT.01006301-E0002) [JO L 239 de 22.9.2000, p. 19](http://publications.europa.eu/resource/oj/JOL_2000_239_R_TOC). Convenção alterada pelo Regulamento (CE) n.º 1160/2005 do Parlamento Europeu e do Conselho ([JO L 191 de 22.7.2005, p. 18](http://publications.europa.eu/resource/oj/JOL_2005_191_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0002)) JO L 239 de 22.9.2000, p. 19. Convenção alterada pelo Regulamento (CE) n.º 1160/2005 do Parlamento Europeu e do Conselho (JO L 191 de 22.7.2005, p. 18).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc3-L_2007205PT.01006301-E0003) [JO L 328 de 13.12.2001, p. 4](http://publications.europa.eu/resource/oj/JOL_2001_328_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0003)) JO L 328 de 13.12.2001, p. 4.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc4-L_2007205PT.01006301-E0004) [JO L 328 de 13.12.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_328_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0004)) JO L 328 de 13.12.2001, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc5-L_2007205PT.01006301-E0005) [JO L 381 de 28.12.2006, p. 4](http://publications.europa.eu/resource/oj/JOL_2006_381_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0005)) JO L 381 de 28.12.2006, p. 4.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc6-L_2007205PT.01006301-E0006) [JO L 190 de 18.7.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_190_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0006)) JO L 190 de 18.7.2002, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc7-L_2007205PT.01006301-E0007) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0007)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc8-L_2007205PT.01006301-E0008) [JO L 12 de 17.1.2004, p. 47](http://publications.europa.eu/resource/oj/JOL_2004_012_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0008)) JO L 12 de 17.1.2004, p. 47.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc9-L_2007205PT.01006301-E0009) [JO C 316 de 27.11.1995, p. 2](http://publications.europa.eu/resource/oj/JOC_1995_316_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0009)) JO C 316 de 27.11.1995, p. 2.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc10-L_2007205PT.01006301-E0010) [JO L 63 de 6.3.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_063_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0010)) JO L 63 de 6.3.2002, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc11-L_2007205PT.01006301-E0011) [JO L 131 de 1.6.2000, p. 43](http://publications.europa.eu/resource/oj/JOL_2000_131_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0011)) JO L 131 de 1.6.2000, p. 43.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc12-L_2007205PT.01006301-E0012) [JO L 64 de 7.3.2002, p. 20](http://publications.europa.eu/resource/oj/JOL_2002_064_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0012)) JO L 64 de 7.3.2002, p. 20.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc13-L_2007205PT.01006301-E0013) [JO L 176 de 10.7.1999, p. 36](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0013)) JO L 176 de 10.7.1999, p. 36.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc14-L_2007205PT.01006301-E0014) [JO L 176 de 10.7.1999, p. 31](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0014)) JO L 176 de 10.7.1999, p. 31.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc15-L_2007205PT.01006301-E0015) [JO L 176 de 10.7.1999, p. 53](http://publications.europa.eu/resource/oj/JOL_1999_176_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0015)) JO L 176 de 10.7.1999, p. 53.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc16-L_2007205PT.01006301-E0016) Decisão 2004/849/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da União Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen ([JO L 368 de 15.12.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_368_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0016)) Decisão 2004/849/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da União Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen (JO L 368 de 15.12.2004, p. 26).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc17-L_2007205PT.01006301-E0017) Decisão 2004/860/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da Comunidade Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen ([JO L 370 de 17.12.2004, p. 78](http://publications.europa.eu/resource/oj/JOL_2004_370_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0017)) Decisão 2004/860/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da Comunidade Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen (JO L 370 de 17.12.2004, p. 78).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc18-L_2007205PT.01006301-E0018) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0018)) JO L 248 de 16.9.2002, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc19-L_2007205PT.01006301-E0019) [JO L 105 de 13.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_105_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0019)) JO L 105 de 13.4.2006, p. 1.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/64814c7c-de12-4d72-a6c2-b0c8e3c53bb4.0018.02/DOC_1#ntc20-L_2007205PT.01006301-E0020) [JO L 239 de 22.9.2000, p. 439](http://publications.europa.eu/resource/oj/JOL_2000_239_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0020)) JO L 239 de 22.9.2000, p. 439.

@@ -4,7 +4,7 @@
 
 2. Podem ser inseridas as seguintes categorias de pessoas desaparecidas:
 
-a) Pessoas desaparecidas que precisam de ser colocadas sob protecção: i) para sua própria protecção, ii) para prevenir ameaças;
+a) Pessoas desaparecidas que precisam de ser colocadas sob protecção:
 
 i) para sua própria protecção,
 
