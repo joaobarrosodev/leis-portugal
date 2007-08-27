@@ -13,3 +13,5 @@ b) O número de pessoas com 65 ou mais anos de idade será multiplicado pelo fac
 4 - Ao aumento da dimensão da lista de utentes deve obrigatoriamente corresponder o aumento de actividades e respectiva tradução em horas de trabalho, nos termos que forem estabelecidos pela portaria prevista no artigo 13.º
 
 5 - A lista de utentes será actualizada em 30 de Junho e 31 de Dezembro de cada ano.
+
+> Revogado pelo/a Artigo 45.º do/a [Decreto-Lei n.º 298/2007 - Diário da República n.º 161/2007, Série I de 2007-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2007-640665), em vigor a partir de 2007-08-27
