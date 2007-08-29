@@ -1,14 +1,16 @@
-###### Artigo 17.º — Poderes da comissão
+###### Artigo 20.º — Poderes da comissão
 
-1 - A comissão pode ouvir os peticionantes, solicitar depoimentos de quaisquer cidadãos e requerer e obter informações e documentos de outros órgãos de soberania ou de quaisquer entidades públicas ou privadas, sem prejuízo do disposto na lei sobre segredo de Estado, segredo de justiça ou sigilo profissional, podendo solicitar à Administração Pública as diligências que se mostrem necessárias.
+1 - A comissão parlamentar, durante o exame e instrução, pode ouvir os peticionários, solicitar depoimentos de quaisquer cidadãos e requerer e obter informações e documentos de outros órgãos de soberania ou de quaisquer entidades públicas ou privadas, sem prejuízo do disposto na lei sobre segredo de Estado, segredo de justiça ou sigilo profissional, podendo solicitar à Administração Pública as diligências que se mostrem necessárias.
 
-2 - A audição dos peticionantes é obrigatória sempre que a petição seja subscrita por mais de 2000 cidadãos.
+2 - A comissão parlamentar pode deliberar ouvir em audição o responsável pelo serviço da Administração visado na petição.
 
-3 - Após exame da questão suscitada pelo peticionante, a comissão poderá solicitar, sob proposta do relator, que as entidades competentes tomem posição sobre a matéria.
+3 - Após exame da questão suscitada pelo peticionário, a comissão poderá solicitar, sob proposta do relator, que as entidades competentes tomem posição sobre a matéria.
 
-4 - O cumprimento do solicitado tem prioridade sobre quaisquer outros serviços da Administração Pública, devendo ser efectuado no prazo máximo de 20 dias.
+4 - O cumprimento do solicitado pela comissão parlamentar, nos termos do presente artigo, tem prioridade sobre quaisquer outros serviços da Administração Pública, devendo ser efectuado no prazo máximo de 20 dias.
 
-5 - As solicitações previstas neste artigo devem referir a presente lei e transcrever o número anterior, bem como o artigo 19.º
+5 - As solicitações previstas neste artigo devem referir a presente lei e transcrever o número anterior, bem como o artigo 23.º
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 45/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/45-2007-640910), em vigor a partir de 2007-08-29.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 15/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/lei/15-2003-553422), em vigor a partir de 2003-06-09
 

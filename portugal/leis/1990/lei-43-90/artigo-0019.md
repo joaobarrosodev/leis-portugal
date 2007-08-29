@@ -1,4 +1,4 @@
-###### Artigo 16.º — Efeitos
+###### Artigo 19.º — Efeitos
 
 1 - Do exame das petições e dos respectivos elementos de instrução feito pela comissão pode, nomeadamente, resultar:
 
@@ -27,5 +27,7 @@ l) O esclarecimento dos peticionantes, ou do público em geral, sobre qualquer a
 m) O seu arquivamento, com conhecimento ao peticionante ou peticionantes.
 
 2 - As diligências previstas nas alíneas b), d), e), f), g), h), j) e l) do número anterior são efectuadas pelo Presidente da Assembleia da República, a solicitação e sob proposta da comissão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 45/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/45-2007-640910), em vigor a partir de 2007-08-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 6/93 - Diário da República n.º 50/1993, Série I-A de 1993-03-01](https://diariodarepublica.pt/dr/detalhe/lei/6-1993-626810), em vigor a partir de 1993-03-21

@@ -1,14 +1,16 @@
-###### Artigo 21.º — Publicação
+###### Artigo 26.º — Publicação
 
 1 - São publicadas na íntegra no Diário da Assembleia da República as petições:
 
-a) Assinadas por um mínimo de 2000 cidadãos;
+a) Assinadas por um mínimo de 1000 cidadãos;
 
-b) As que o Presidente da Assembleia da República, sob proposta da comissão, entender que devem ser publicadas.
+b) Que o Presidente da Assembleia da República mandar publicar em conformidade com a deliberação da comissão.
 
-2 - São igualmente publicados os relatórios relativos às petições referidas no número anterior ou que o Presidente da Assembleia da República, sob proposta da comissão, entenda que devem ser publicados.
+2 - São igualmente publicados os relatórios relativos às petições referidas no número anterior.
 
 3 - O Plenário será informado do sentido essencial das petições recebidas e das medidas sobre elas tomadas pelo menos duas vezes por sessão legislativa.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 45/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/45-2007-640910), em vigor a partir de 2007-08-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 15/2003 - Diário da República n.º 129/2003, Série I-A de 2003-06-04](https://diariodarepublica.pt/dr/detalhe/lei/15-2003-553422), em vigor a partir de 2003-06-09
 
