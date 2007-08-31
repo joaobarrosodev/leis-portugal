@@ -5,3 +5,5 @@ A aplicação à Região Autónoma dos Açores do Regime Jurídico da Formação
 a) As competências e atribuições do Ministério da Educação e do Ministro da Educação são exercidas pelo departamento da administração regional autónoma competente em matéria de educação e pelo respectivo membro do Governo Regional;
 
 b) Não são aplicáveis na Região Autónoma dos Açores os artigos 18.º a 27.º-B daquele regime jurídico.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto Legislativo Regional n.º 21/2007/A - Diário da República n.º 167/2007, Série I de 2007-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-2007-641102), em vigor a partir de 2007-08-31
