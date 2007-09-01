@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Sede e âmbito](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Órgãos e serviços
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 #### Secção I — Estrutura
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
 
 [Artigo 5.º — Órgão](artigo-0005.md)
 
@@ -22,11 +28,15 @@
 
 #### Secção II — Inspector-geral
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 [Artigo 7.º — Inspector-geral](artigo-0007.md)
 
 [Artigo 8.º — Competências do inspector-geral](artigo-0008.md)
 
 #### Secção III — Serviços
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
 
 [Artigo 9.º — Direcção de Serviços Técnicos](artigo-0009.md)
 
@@ -34,17 +44,23 @@
 
 #### Secção IV — Unidades funcionais
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 [Artigo 11.º — Áreas territoriais de inspecção](artigo-0011.md)
 
 [Artigo 12.º — Equipas inspectivas](artigo-0012.md)
 
 ### Capítulo III — Funcionamento
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 [Artigo 13.º — Planos de actividades](artigo-0013.md)
 
 [Artigo 14.º — Inspecções e auditorias](artigo-0014.md)
 
 ### Capítulo IV — Princípios deontológicos
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
 
 [Artigo 15.º — Impedimentos e incompatibilidades](artigo-0015.md)
 
@@ -55,6 +71,8 @@
 [Artigo 18.º — Dever de lealdade](artigo-0018.md)
 
 ### Capítulo V — Regime financeiro
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
 
 [Artigo 19.º — Princípios de gestão financeira e instrumentos de avaliação e controlo](artigo-0019.md)
 
@@ -80,6 +98,8 @@
 
 ### Capítulo VII — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto Regulamentar n.º 81-C/2007 - Diário da República n.º 168/2007, 2º Suplemento, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/81-c-2007-230944), em vigor a partir de 2007-09-01
+
 [Artigo 29.º — Transição de pessoal](artigo-0029.md)
 
 [Artigo 30.º — Pessoal de inspecção](artigo-0030.md)
@@ -89,5 +109,7 @@
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal dirigente](anexo/anexo.md)
