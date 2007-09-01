@@ -32,7 +32,7 @@ n) Introduzir no consumo ou comercializar produtos tributáveis a preço diferen
 
 o) Recusar, obstruir ou impedir a fiscalização das condições do exercício da sua actividade, nomeadamente a não prestação de informação legalmente prevista ao serviço fiscalizador;
 
-p) Introduzir no consumo ou comercializar produtos com violação das regras de selagem, embalagem ou comercialização estabelecidas pelo Código dos Impostos Especiais sobre o Consumo e em legislação complementar;
+p) Introduzir no consumo ou comercializar produtos com violação das regras de selagem, embalagem ou comercialização, designadamente os limites quantitativos, estabelecidas pelo Código dos Impostos Especiais sobre o Consumo e em legislação complementar;
 
 q) Adquirir ou consumir gasóleo colorido e marcado sem ser titular de cartão com microcircuito.
 
@@ -53,6 +53,8 @@ e) Obtiver benefício ou vantagem fiscal em veículos tributáveis por meio de f
 5 - O montante da coima é reduzido a metade no caso de os produtos objecto da infracção serem tributados à taxa zero.
 
 6 - O montante máximo da coima é agravado para o dobro nos casos previstos na alínea p) do n.º 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 307-A/2007 - Diário da República n.º 168/2007, Suplemento n.º 3, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-a-2007-230939), em vigor a partir de 2007-09-01
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 22-A/2007 - Diário da República n.º 124/2007, Suplemento n.º 1, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204), em vigor a partir de 2007-07-01
 
