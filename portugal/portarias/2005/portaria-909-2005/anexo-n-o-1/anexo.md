@@ -2,4 +2,6 @@
 
 Plano de estudos
 
-[(ver quadro no documento original)](https://files.diariodarepublica.pt/1s/2005/09/185b00/57995801.pdf)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2007/08/16500/0583505835.pdf)
+
+> Alterado pelo/a [Portaria n.º 996/2007](https://diariodarepublica.pt/dr/detalhe/portaria/996-2007-640972), publicado em 2007-08-28.
