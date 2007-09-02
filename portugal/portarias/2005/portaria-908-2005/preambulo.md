@@ -16,11 +16,15 @@ Manda o Governo, pela Ministra da Educação, o seguinte:
 
 1.º É criado o curso profissional de Técnico de Vitrinismo, visando a saída profissional de técnico de vitrinismo.
 
-2.º O curso criado no número anterior enquadra-se na família profissional de comércio e integra-se na área de educação e formação de Design (214), de acordo com a classificação aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março.
+2.º O curso criado no número anterior enquadra-se na família profissional de comércio e integra-se na área de educação e formação de comércio (341), de acordo com a classificação aprovada pela [Portaria n.º 256/2005](https://diariodarepublica.pt/dr/detalhe/portaria/256-2005-572672), de 16 de Março.
+
+> Alterado pelo/a [Portaria n.º 997/2007](https://diariodarepublica.pt/dr/detalhe/portaria/997-2007-640973), publicado em 2007-08-28.
 
 3.º O plano de estudos do curso agora criado é o constante do anexo n.º 1 da presente portaria, da qual faz parte integrante, e que resulta da reestruturação do curso profissional aprovado pelo diploma a que se refere o n.º 6.º
 
-4.º A componente de formação científica do referido curso é constituída pelas disciplinas de História da Cultura e das Artes, Geometria Descritiva e Matemática, das quais as duas primeiras, conjuntamente com a disciplina de Português, serão sujeitas a avaliação sumativa externa concretizada na realização de exames nacionais, nos termos e para os efeitos estabelecidos no artigo 11.º do [Decreto-Lei n.º 74/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2004-210801), de 26 de Março, conjugado com os artigos 26.º, 27.º e 30.º a 33.º da [Portaria n.º 550-C/2004](https://diariodarepublica.pt/dr/detalhe/portaria/550-c-2004-238849), de 21 de Maio.
+4.º - (Revogado.)
+
+> Alterado pelo/a [Portaria n.º 997/2007](https://diariodarepublica.pt/dr/detalhe/portaria/997-2007-640973), publicado em 2007-08-28.
 
 5.º O perfil de desempenho à saída do curso é o constante do anexo n.º 2 do presente diploma.
 
