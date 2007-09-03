@@ -1,0 +1,7 @@
+###### Artigo 23.º — Verificação e fiscalização
+
+1 - Os beneficiários do Porta 65 - Jovem estão sujeitos à verificação pelo IHRU do cumprimento das condições e dos deveres a que se vinculam para efeito de atribuição do apoio financeiro, designadamente quanto à entrega de elementos ou documentos e ao respeito pelas condições de acesso e de permanência no programa.
+
+2 - Para o estrito efeito de confirmação dos dados relativos aos rendimentos, os beneficiários tributados na categoria A ficam obrigados a declarar qualquer alteração do valor dos rendimentos auferidos durante o período de atribuição do apoio.
+
+3 - Compete ao IHRU efectuar as acções de fiscalização que considere necessárias para avaliar o cumprimento das obrigações pelos beneficiários, podendo, para efeito de apuramento dos factos, solicitar elementos directamente àqueles ou utilizar o procedimento previsto no artigo 20.º

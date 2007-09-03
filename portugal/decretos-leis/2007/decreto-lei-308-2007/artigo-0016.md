@@ -1,0 +1,3 @@
+###### Artigo 16.º — Mudança de escalão
+
+Sempre que, no âmbito do processo de renovação do apoio financeiro, se verifique existir alteração do RM dos beneficiários que determine a aplicação de escalão diferente do anterior, a subvenção mensal a pagar no período da renovação é calculada com base na percentagem correspondente ao novo escalão.
