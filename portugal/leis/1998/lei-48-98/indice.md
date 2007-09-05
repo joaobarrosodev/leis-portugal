@@ -85,3 +85,5 @@
 [Artigo 35.º — Legislação complementar](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
