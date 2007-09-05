@@ -10,18 +10,26 @@ c) A circulação de animais perigosos ou potencialmente perigosos na via públi
 
 d) A falta de seguro de responsabilidade civil previsto no artigo 13.º
 
-2 - Constituem contra-ordenações puníveis pelo director-geral de Veterinária, com coima cujo montante mínimo é de (euro) 500 e máximo de (euro) 3740 ou (euro) 44890, consoante se trate de pessoas singulares ou colectivas:
+2 - Constituem contra-ordenações puníveis pelo director-geral de Veterinária com coima cujo montante mínimo é de (euro) 500 e máximo de (euro) 3740 ou (euro) 44 890, consoante se trate de pessoas singulares ou colectivas:
 
 a) A não manutenção pelos operadores/receptores e estabelecimentos de venda de animais potencialmente perigosos dos registos a que se refere o n.º 1 do artigo 9.º e pelo período de tempo nele indicado;
 
-b) A comercialização de animais perigosos em desrespeito pelo disposto no n.º 2 do artigo 9.º;
+b) A comercialização de animais perigosos ou potencialmente perigosos em desrespeito pelo disposto nos n.os 2 e 3 do artigo 9.º;
 
-c) O treino de animais perigosos ou potencialmente perigosos tendo em vista a sua participação em lutas ou o aumento ou reforço da agressividade para pessoas, outros animais ou bens, nos termos do n.º 1 do artigo 12.º;
+c) A publicidade à comercialização de animais perigosos ou potencialmente perigosos, em desrespeito pelo disposto no n.º 5 do artigo 9.º;
 
-d) A falta de treino de animais perigosos ou potencialmente perigosos, nos termos do n.º 1 do artigo 12.º, ou o seu treino por treinador não certificado, nos termos do n.º 2 do mesmo artigo;
+d) O treino de animais perigosos ou potencialmente perigosos tendo em vista a sua participação em lutas ou o aumento ou reforço da agressividade para pessoas, outros animais ou bens, nos termos do n.º 1 do artigo 12.º;
 
-e) A não esterilização dos animais ou o não cumprimento de outras obrigações quando impostas nos termos do artigo 14.º;
+e) A falta de treino de animais perigosos ou potencialmente perigosos, nos termos do n.º 1 do artigo 12.º, ou o seu treino por treinador não certificado, nos termos do n.º 2 do mesmo artigo;
 
-f) A detenção de animais de companhia violando o disposto no artigo 15.º
+f) A não esterilização dos animais ou o não cumprimento de outras obrigações quando impostas nos termos do artigo 14.º;
+
+g) A falta da licença ou o não cumprimento das obrigações previstas no n.º 2 do artigo 14.º;
+
+h) A detenção de animais de companhia violando o disposto no artigo 15.º
 
 3 - A tentativa e a negligência são sempre punidas.
+
+4 - A reincidência implica o agravamento em um terço dos limites mínimos e máximos das coimas previstas no presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05

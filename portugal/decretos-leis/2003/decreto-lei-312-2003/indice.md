@@ -8,7 +8,9 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-### Capítulo II — Normas para a detenção de animais perigosos ou potencialmente perigosos
+### Capítulo II — Normas para a detenção, criação e treino de animais perigosos ou potencialmente perigosos
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05
 
 [Artigo 3.º — Licença de detenção de cães perigosos ou potencialmente perigosos](artigo-0003.md)
 
@@ -22,7 +24,7 @@
 
 [Artigo 8.º — Medidas de segurança especiais na circulação](artigo-0008.md)
 
-[Artigo 9.º — Comercialização de animais](artigo-0009.md)
+[Artigo 9.º — Comercialização de animais e publicidade](artigo-0009.md)
 
 [Artigo 10.º — Procedimento em caso de agressão](artigo-0010.md)
 
@@ -47,5 +49,7 @@
 [Artigo 19.º — Processamento das contra-ordenações e destino das coimas](artigo-0019.md)
 
 [Artigo 20.º — Competências das Regiões Autónomas dos Açores e da Madeira](artigo-0020.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Termo de responsabilidade para licença de detenção de animais perigosos e potencialmente perigosos](anexo/anexo.md)
