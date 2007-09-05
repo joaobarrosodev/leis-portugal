@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [referido no n.º 1 do artigo 3.º, no n.º 2 do artigo 4.º e na alínea b) dos n.os 2 e 4 do artigo 7.º]](anexo-i/anexo.md)
 
 [Anexo II — [referido nos n.os 1 e 2 do artigo 4.º, nas alíneas a) e b) do n.º 1 do artigo 5.º e na alínea b) do n.º 4 do artigo 7.º]](anexo-ii/anexo.md)
