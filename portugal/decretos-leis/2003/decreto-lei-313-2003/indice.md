@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Fiscalização](artigo-0018.md)
 
+[Artigo 18.º-A — Identificação do agente](artigo-0018-a.md)
+
 [Artigo 19.º — Contra-ordenações](artigo-0019.md)
 
 [Artigo 20.º — Sanções acessórias](artigo-0020.md)
@@ -45,3 +47,7 @@
 [Artigo 21.º — Instrução, aplicação e destino das coimas](artigo-0021.md)
 
 [Artigo 22.º — Regiões Autónomas](artigo-0022.md)
+
+[Assinatura](assinatura.md)
+
+[ANEXO](anexo/anexo.md)
