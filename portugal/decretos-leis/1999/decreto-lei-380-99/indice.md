@@ -200,6 +200,10 @@
 
 [Artigo 83.º — Vigência](artigo-0083.md)
 
+[Artigo 83.º-A — Disponibilização da informação na Internet](artigo-0083-a.md)
+
+[Artigo 83.º-B — Actualização do conteúdo da informação](artigo-0083-b.md)
+
 ##### Divisão II — Plano director municipal
 
 [Artigo 84.º — Objecto](artigo-0084.md)
