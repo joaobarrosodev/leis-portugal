@@ -20,11 +20,11 @@
 
 [Artigo 6.º — Incidência da quota](estatuto-da-aposentacao/artigo-0006.md)
 
-[Artigo 7.º — Desconto da quota](estatuto-da-aposentacao/artigo-0007.md)
+[Artigo 7.º — Relação contributiva](estatuto-da-aposentacao/artigo-0007.md)
 
-[Artigo 8.º — Entrega directa do desconto](estatuto-da-aposentacao/artigo-0008.md)
+[Artigo 8.º — Entrega de valores](estatuto-da-aposentacao/artigo-0008.md)
 
-[Artigo 9.º — Relação de descontos](estatuto-da-aposentacao/artigo-0009.md)
+[Artigo 9.º — Funcionamento](estatuto-da-aposentacao/artigo-0009.md)
 
 [Artigo 10.º — (Pagamento directo da quota)](estatuto-da-aposentacao/artigo-0010.md)
 
@@ -98,7 +98,7 @@
 
 [Artigo 42.º — (Aposentação compulsiva)](estatuto-da-aposentacao/artigo-0042.md)
 
-[Artigo 43.º — (Regime da aposentação)](estatuto-da-aposentacao/artigo-0043.md)
+[Artigo 43.º — Regime da aposentação](estatuto-da-aposentacao/artigo-0043.md)
 
 [Artigo 44.º — (Cargo pelo qual se verifica a aposentação)](estatuto-da-aposentacao/artigo-0044.md)
 
@@ -218,9 +218,9 @@
 
 [Artigo 98.º — (Sustação da resolução)](estatuto-da-aposentacao/artigo-0098.md)
 
-[Artigo 99.º — (Termo do serviço)](estatuto-da-aposentacao/artigo-0099.md)
+[Artigo 99.º — Termo do serviço](estatuto-da-aposentacao/artigo-0099.md)
 
-[Artigo 100.º — (Publicação da aposentação)](estatuto-da-aposentacao/artigo-0100.md)
+[Artigo 100.º — Divulgação da aposentação](estatuto-da-aposentacao/artigo-0100.md)
 
 [Artigo 101.º — Revisão das resoluções](estatuto-da-aposentacao/artigo-0101.md)
 
