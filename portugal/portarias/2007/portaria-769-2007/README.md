@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-07-09 | Portaria n.º 769/2007 |
+| 2007-09-11 | Portaria n.º 1088/2007 |
