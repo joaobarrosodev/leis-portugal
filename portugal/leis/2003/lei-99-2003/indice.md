@@ -1574,7 +1574,7 @@
 
 #### Secção I — Disposição geral
 
-[Artigo 607.º — Responsabilidade das pessoas colectivas](anexo/artigo-0607.md)
+[Artigo 607.º — Responsabilidade penal das pessoas colectivas e equiparadas](anexo/artigo-0607.md)
 
 #### Secção II — Crimes
 
