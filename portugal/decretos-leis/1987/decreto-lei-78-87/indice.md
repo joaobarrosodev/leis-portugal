@@ -346,13 +346,13 @@
 
 [Artigo 131.º — (Capacidade e dever de testemunhar)](codigo-de-processo-penal/artigo-0131.md)
 
-[Artigo 132.º — (Deveres gerais da testemunha)](codigo-de-processo-penal/artigo-0132.md)
+[Artigo 132.º — Direitos e deveres da testemunha](codigo-de-processo-penal/artigo-0132.md)
 
 [Artigo 133.º — (Impedimentos)](codigo-de-processo-penal/artigo-0133.md)
 
-[Artigo 134.º — (Recusa de parentes e afins)](codigo-de-processo-penal/artigo-0134.md)
+[Artigo 134.º — Recusa de depoimento](codigo-de-processo-penal/artigo-0134.md)
 
-[Artigo 135.º — (Segredo profissional)](codigo-de-processo-penal/artigo-0135.md)
+[Artigo 135.º — Segredo profissional](codigo-de-processo-penal/artigo-0135.md)
 
 [Artigo 136.º — (Segredo de funcionários)](codigo-de-processo-penal/artigo-0136.md)
 
@@ -410,11 +410,11 @@
 
 [Artigo 158.º — (Esclarecimentos e nova perícia)](codigo-de-processo-penal/artigo-0158.md)
 
-[Artigo 159.º — (Perícia médico-legal e psiquiátrica)](codigo-de-processo-penal/artigo-0159.md)
+[Artigo 159.º — Perícias médico-legais e forenses](codigo-de-processo-penal/artigo-0159.md)
 
 [Artigo 160.º — (Perícia sobre a personalidade)](codigo-de-processo-penal/artigo-0160.md)
 
-[Artigo 160.º-A](codigo-de-processo-penal/artigo-0160-a.md)
+[Artigo 160.º-A — Realização de perícias](codigo-de-processo-penal/artigo-0160-a.md)
 
 [Artigo 161.º — (Destruição de objectos)](codigo-de-processo-penal/artigo-0161.md)
 
@@ -474,7 +474,7 @@
 
 [Artigo 184.º — (Aposição e levantamento de selos)](codigo-de-processo-penal/artigo-0184.md)
 
-[Artigo 185.º — Apreensão de coisas perecíveis, perigosas ou deterioráveis](codigo-de-processo-penal/artigo-0185.md)
+[Artigo 185.º — Apreensão de coisas sem valor, perecíveis, perigosas ou deterioráveis](codigo-de-processo-penal/artigo-0185.md)
 
 [Artigo 186.º — (Restituição dos objectos apreendidos)](codigo-de-processo-penal/artigo-0186.md)
 
@@ -484,9 +484,9 @@
 
 [Artigo 188.º — (Formalidades das operações)](codigo-de-processo-penal/artigo-0188.md)
 
-[Artigo 189.º — (Nulidade)](codigo-de-processo-penal/artigo-0189.md)
+[Artigo 189.º — Extensão](codigo-de-processo-penal/artigo-0189.md)
 
-[Artigo 190.º — (Extensão)](codigo-de-processo-penal/artigo-0190.md)
+[Artigo 190.º — Nulidade](codigo-de-processo-penal/artigo-0190.md)
 
 ## Livro IV — Das medidas de coacção e de garantia patrimonial
 
@@ -496,7 +496,7 @@
 
 [Artigo 192.º — (Condições gerais de aplicação)](codigo-de-processo-penal/artigo-0192.md)
 
-[Artigo 193.º — (Princípio de adequação e proporcionalidade)](codigo-de-processo-penal/artigo-0193.md)
+[Artigo 193.º — Princípios da necessidade, adequação e proporcionalidade](codigo-de-processo-penal/artigo-0193.md)
 
 [Artigo 194.º — (Despacho de aplicação e sua notificação)](codigo-de-processo-penal/artigo-0194.md)
 
@@ -510,11 +510,11 @@
 
 [Artigo 197.º — (Caução)](codigo-de-processo-penal/artigo-0197.md)
 
-[Artigo 198.º — (Obrigação de apresentação periódica)](codigo-de-processo-penal/artigo-0198.md)
+[Artigo 198 — (Obrigação de apresentação periódica)](codigo-de-processo-penal/artigo-0198.md)
 
-[Artigo 199.º — (Suspensão do exercício de funções, de profissão e de direitos)](codigo-de-processo-penal/artigo-0199.md)
+[Artigo 199.º — Suspensão do exercício de profissão, de função, de actividade e de direitos](codigo-de-processo-penal/artigo-0199.md)
 
-[Artigo 200.º — (Proibição de permanência, de ausência e de contactos)](codigo-de-processo-penal/artigo-0200.md)
+[Artigo 200.º — Proibição e imposição de condutas](codigo-de-processo-penal/artigo-0200.md)
 
 [Artigo 201.º — (Obrigação de permanência na habitação)](codigo-de-processo-penal/artigo-0201.md)
 
@@ -544,7 +544,7 @@
 
 [Artigo 212.º — (Revogação e substituição das medidas)](codigo-de-processo-penal/artigo-0212.md)
 
-[Artigo 213.º — (Reexame dos pressupostos da prisão preventiva)](codigo-de-processo-penal/artigo-0213.md)
+[Artigo 213.º — Reexame dos pressupostos da prisão preventiva e da obrigação de permanência na habitação](codigo-de-processo-penal/artigo-0213.md)
 
 [Artigo 214.º — (Extinção das medidas)](codigo-de-processo-penal/artigo-0214.md)
 
@@ -632,9 +632,9 @@
 
 [Artigo 245.º — (Denúncia a entidade incompetente para o procedimento)](codigo-de-processo-penal/artigo-0245.md)
 
-[Artigo 246.º — (Forma e conteúdo da denúncia)](codigo-de-processo-penal/artigo-0246.md)
+[Artigo 246.º — Forma, conteúdo e espécies de denúncias](codigo-de-processo-penal/artigo-0246.md)
 
-[Artigo 247.º — (Registo e certificado da denúncia)](codigo-de-processo-penal/artigo-0247.md)
+[Artigo 247.º — Comunicação, registo e certificado da denúncia](codigo-de-processo-penal/artigo-0247.md)
 
 ### Capítulo II — Das medidas cautelares e de polícia
 
@@ -647,6 +647,8 @@
 [Artigo 251.º — (Revistas e buscas)](codigo-de-processo-penal/artigo-0251.md)
 
 [Artigo 252.º — (Apreensão de correspondência)](codigo-de-processo-penal/artigo-0252.md)
+
+[Artigo 252.º-A — Localização celular](codigo-de-processo-penal/artigo-0252-a.md)
 
 [Artigo 253.º — (Relatório)](codigo-de-processo-penal/artigo-0253.md)
 
@@ -732,7 +734,7 @@
 
 [Artigo 287.º — (Requerimento para abertura da instrução)](codigo-de-processo-penal/artigo-0287.md)
 
-[Artigo 288.º — (Direcção e natureza da instrução)](codigo-de-processo-penal/artigo-0288.md)
+[Artigo 288.º — Direcção da instrução](codigo-de-processo-penal/artigo-0288.md)
 
 [Artigo 289.º — (Conteúdo da instrução)](codigo-de-processo-penal/artigo-0289.md)
 
@@ -902,9 +904,9 @@
 
 [Artigo 362.º — (Acta)](codigo-de-processo-penal/artigo-0362.md)
 
-[Artigo 363.º — (Documentação de declarações orais - Princípio geral)](codigo-de-processo-penal/artigo-0363.md)
+[Artigo 363.º — Documentação de declarações orais](codigo-de-processo-penal/artigo-0363.md)
 
-[Artigo 364.º — Audiência perante tribunal singular ou na ausência do arguido](codigo-de-processo-penal/artigo-0364.md)
+[Artigo 364.º — Forma da documentação](codigo-de-processo-penal/artigo-0364.md)
 
 ## Título III — Da sentença
 
@@ -921,6 +923,8 @@
 [Artigo 370.º — (Relatório social)](codigo-de-processo-penal/artigo-0370.md)
 
 [Artigo 371.º — (Reabertura da audiência para a determinação da sanção)](codigo-de-processo-penal/artigo-0371.md)
+
+[Artigo 371.º-A — Abertura da audiência para aplicação retroactiva de lei penal mais favorável](codigo-de-processo-penal/artigo-0371-a.md)
 
 [Artigo 372.º — (Elaboração e assinatura da sentença)](codigo-de-processo-penal/artigo-0372.md)
 
@@ -954,17 +958,17 @@
 
 [Artigo 384.º — (Arquivamento ou suspensão do processo)](codigo-de-processo-penal/artigo-0384.md)
 
-[Artigo 385.º — (Princípios gerais do julgamento)](codigo-de-processo-penal/artigo-0385.md)
+[Artigo 385.º — Libertação do arguido](codigo-de-processo-penal/artigo-0385.md)
 
-[Artigo 386.º — (Adiamento da audiência)](codigo-de-processo-penal/artigo-0386.md)
+[Artigo 386.º — Princípios gerais do julgamento](codigo-de-processo-penal/artigo-0386.md)
 
-[Artigo 387.º — (Impossibilidade de audiência imediata)](codigo-de-processo-penal/artigo-0387.md)
+[Artigo 387.º — Audiência](codigo-de-processo-penal/artigo-0387.md)
 
 [Artigo 388.º — (Assistente e partes civis)](codigo-de-processo-penal/artigo-0388.md)
 
 [Artigo 389.º — (Tramitação)](codigo-de-processo-penal/artigo-0389.md)
 
-[Artigo 390.º — (Reenvio do processo para a forma comum)](codigo-de-processo-penal/artigo-0390.md)
+[Artigo 390.º — Reenvio para outra forma de processo](codigo-de-processo-penal/artigo-0390.md)
 
 [Artigo 391.º — (Recorribilidade)](codigo-de-processo-penal/artigo-0391.md)
 
@@ -974,13 +978,15 @@
 
 [Artigo 391.º-A — Quando tem lugar](codigo-de-processo-penal/artigo-0391-a.md)
 
-[Artigo 391.º-B — Acusação](codigo-de-processo-penal/artigo-0391-b.md)
+[Artigo 391.º-B — Acusação, arquivamento e suspensão do processo](codigo-de-processo-penal/artigo-0391-b.md)
 
-[Artigo 391.º-C — Debate instrutório](codigo-de-processo-penal/artigo-0391-c.md)
+[Artigo 391.º-C — Saneamento do processo](codigo-de-processo-penal/artigo-0391-c.md)
 
-[Artigo 391.º-D — Saneamento do processo](codigo-de-processo-penal/artigo-0391-d.md)
+[Artigo 391.º-D — Audiência](codigo-de-processo-penal/artigo-0391-d.md)
 
 [Artigo 391.º-E — Julgamento](codigo-de-processo-penal/artigo-0391-e.md)
+
+[Artigo 391.º-F — Recorribilidade](codigo-de-processo-penal/artigo-0391-f.md)
 
 ## Título III — Do processo sumaríssimo
 
@@ -1194,7 +1200,7 @@
 
 [Artigo 481.º — Momento da libertação](codigo-de-processo-penal/artigo-0481.md)
 
-[Artigo 482.º — Comunicações dos directores de estabelecimentos prisionais](codigo-de-processo-penal/artigo-0482.md)
+[Artigo 482.º — Comunicações](codigo-de-processo-penal/artigo-0482.md)
 
 [Artigo 483.º — Anomalia psíquica posterior](codigo-de-processo-penal/artigo-0483.md)
 
@@ -1228,11 +1234,13 @@
 
 [Artigo 493.º — Apresentação periódica e sujeição a tratamento médico ou a cura](codigo-de-processo-penal/artigo-0493.md)
 
-[Artigo 494.º — Plano individual de readaptação social](codigo-de-processo-penal/artigo-0494.md)
+[Artigo 494.º — Plano de reinserção social](codigo-de-processo-penal/artigo-0494.md)
 
 [Artigo 495.º — Falta de cumprimento das condições de suspensão](codigo-de-processo-penal/artigo-0495.md)
 
-### Capítulo III — Da execução da prestação de trabalho a favor da comunidade e da admoestação
+### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção ou de permanência na habitação
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 

@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-01 | Lei n.º 30-E/2000 e mais 1 ato |
 | 2003-08-27 | Lei n.º 52/2003 |
 | 2004-01-01 | Decreto-Lei n.º 324/2003 |
+| 2007-09-15 | Declaração de Rectificação n.º 100-A/2007 e mais 1 ato |
