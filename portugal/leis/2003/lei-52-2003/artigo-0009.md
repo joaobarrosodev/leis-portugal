@@ -10,6 +10,8 @@ O artigo 1.º do Código de Processo Penal, aprovado pelo Decreto-Lei n.º 78/87
 
 2 - ...
 
-a) Integrarem os crimes previstos no artigo 299.º do Código Penal e nos artigos 2.º e 3.º da Lei n.º .../2003, de ...;
+a) Integrarem os crimes previstos no artigo 299.º do Código Penal e nos artigos 2.º e 3.º da Lei n.º 52/2003, de 22 de Agosto;
 
 b) ...»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 16/2003 - Diário da República n.º 251/2003, Série I-A de 2003-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-2003-466179), em vigor a partir de 2003-08-27

@@ -12,7 +12,7 @@
 
 [Artigo 5.º — Terrorismo internacional](artigo-0005.md)
 
-[Artigo 6.º — Responsabilidade criminal das pessoas colectivas e equiparadas e penas aplicáveis](artigo-0006.md)
+[Artigo 6.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0006.md)
 
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)
 
@@ -23,3 +23,5 @@
 [Artigo 10.º — Alterações ao Código Penal](artigo-0010.md)
 
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
+
+[Assinatura](assinatura.md)

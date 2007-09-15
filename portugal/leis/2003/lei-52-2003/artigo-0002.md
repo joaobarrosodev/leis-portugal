@@ -12,7 +12,9 @@ d) Actos que destruam ou que impossibilitem o funcionamento ou desviem dos seus 
 
 e) Investigação e desenvolvimento de armas biológicas ou químicas;
 
-f) Crimes que impliquem o emprego de energia nuclear, armas de fogo, biológicas ou químicas, substâncias ou engenhos explosivos, meios incendiários de qualquer natureza, encomendas ou cartas armadilhadas, sempre que, pela sua natureza ou pelo contexto em que são cometidos, estes crimes sejam susceptíveis de afectar gravemente o Estado ou a população que se visa intimidar.
+f) Crimes que impliquem o emprego de energia nuclear, armas de fogo, biológicas ou químicas, substâncias ou engenhos explosivos, meios incendiários de qualquer natureza, encomendas ou cartas armadilhadas;
+
+sempre que, pela sua natureza ou pelo contexto em que são cometidos, estes crimes sejam susceptíveis de afectar gravemente o Estado ou a população que se visa intimidar.
 
 2 - Quem promover ou fundar grupo, organização ou associação terrorista, a eles aderir ou os apoiar, nomeadamente através do fornecimento de informações ou meios materiais, ou através de qualquer forma de financiamento das suas actividades, é punido com pena de prisão de 8 a 15 anos.
 
@@ -21,3 +23,5 @@ f) Crimes que impliquem o emprego de energia nuclear, armas de fogo, biológicas
 4 - Quem praticar actos preparatórios da constituição de grupo, organização ou associação terrorista é punido com pena de prisão de 1 a 8 anos.
 
 5 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua actividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 16/2003 - Diário da República n.º 251/2003, Série I-A de 2003-10-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-2003-466179), em vigor a partir de 2003-08-27
