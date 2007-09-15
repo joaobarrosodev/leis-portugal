@@ -14,10 +14,12 @@ d) Tiver como resultado suicídio ou ofensa à integridade física grave da vít
 
 e) For praticada contra pessoa particularmente indefesa, em razão de idade, deficiência, doença ou gravidez;
 
-f) For praticada contra uma das pessoas referidas na alínea j) do n.º 2 do artigo 132.º, no exercício das suas funções ou por causa delas;
+f) For praticada contra uma das pessoas referidas na alínea l) do n.º 2 do artigo 132.º, no exercício das suas funções ou por causa delas;
 
 g) For praticada mediante simulação de autoridade pública ou por funcionário com grave abuso de autoridade.
 
 3 - Se da privação da liberdade resultar a morte da vítima o agente é punido com pena de prisão de 3 a 15 anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 65/98 - Diário da República n.º 202/1998, Série I-A de 1998-09-02](https://diariodarepublica.pt/dr/detalhe/lei/65-1998-566854), em vigor a partir de 1998-09-07

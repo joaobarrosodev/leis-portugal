@@ -12,4 +12,6 @@
 
 a) O agente que, com o facto, procurar ao mesmo tempo evitar que contra si seja aplicada ou executada pena ou medida de segurança;
 
-b) O cônjuge, os adoptantes ou adoptados, os parentes ou afins até ao segundo grau da pessoa em benefício da qual se actuou ou quem com esta viva em situação análoga à dos cônjuges.
+b) O cônjuge, os adoptantes ou adoptados, os parentes ou afins até ao 2.º grau ou a pessoa, de outro ou do mesmo sexo, que viva em situação análoga à dos cônjuges com aquela em benefício da qual se actuou.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

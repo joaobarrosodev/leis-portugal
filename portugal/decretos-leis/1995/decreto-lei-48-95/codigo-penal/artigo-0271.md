@@ -1,10 +1,10 @@
 ###### Artigo 271.º — Actos preparatórios
 
-1 - Quem preparar a execução dos actos referidos nos artigos 262.º, 263.º, 268.º, n.º 1, 269.º, n.º 1, ou 270.º, fabricando, importando, adquirindo para si ou para outra pessoa, fornecendo, expondo à venda ou retendo:
+1 - Quem preparar a execução dos actos referidos nos artigos 256.º, 262.º, 263.º, no n.º 1 do artigo 268.º, no n.º 1 do artigo 269.º, ou no artigo 270.º, fabricando, importando, adquirindo para si ou para outra pessoa, fornecendo, expondo à venda ou retendo:
 
 a) Formas, cunhos, clichés, prensas de cunhar, punções, negativos, fotografias ou outros instrumentos que, pela sua natureza, são utilizáveis para realizar crimes; ou
 
-b) Papel que é igual ou susceptível de se confundir com aquele tipo que é particularmente fabricado para evitar imitações ou utilizado no fabrico de moeda, título de crédito ou valor selado;
+b) Papel, holograma ou outro elemento igual ou susceptível de se confundir com os que são particularmente fabricados para evitar imitações ou utilizados no fabrico de documento autêntico ou de igual valor, moeda, título de crédito ou valor selado;
 
 é punido com pena de prisão até 1 ano ou com pena de multa até 120 dias.
 
@@ -15,3 +15,5 @@ b) Papel que é igual ou susceptível de se confundir com aquele tipo que é par
 a) Abandonar a execução do acto preparado e prevenir o perigo, por ele causado, de que outra pessoa continue a preparar o acto ou o execute, ou se esforçar seriamente nesse sentido, ou impedir a consumação; e
 
 b) Destruir ou inutilizar os meios ou objectos referidos nos números anteriores, ou der à autoridade pública conhecimento deles ou a ela os entregar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

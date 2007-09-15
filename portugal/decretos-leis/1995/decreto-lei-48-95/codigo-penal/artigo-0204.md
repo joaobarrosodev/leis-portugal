@@ -4,7 +4,7 @@
 
 a) De valor elevado;
 
-b) Transportada em veículo ou colocada em lugar destinado ao depósito de objectos ou transportada por passageiros utentes de transporte colectivo, mesmo que a subtracção tenha lugar na estação, gare ou cais;
+b) Colocada ou transportada em veículo ou colocada em lugar destinado ao depósito de objectos ou transportada por passageiros utentes de transporte colectivo, mesmo que a subtracção tenha lugar na estação, gare ou cais;
 
 c) Afecta ao culto religioso ou à veneração da memória dos mortos e que se encontre em lugar destinado ao culto ou em cemitério;
 
@@ -43,3 +43,5 @@ g) Como membro de bando destinado à prática reiterada de crimes contra o patri
 3 - Se na mesma conduta concorrerem mais do que um dos requisitos referidos nos números anteriores, só é considerado para efeito de determinação da pena aplicável o que tiver efeito agravante mais forte, sendo o outro ou outros valorados na medida da pena.
 
 4 - Não há lugar à qualificação se a coisa furtada for de diminuto valor.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

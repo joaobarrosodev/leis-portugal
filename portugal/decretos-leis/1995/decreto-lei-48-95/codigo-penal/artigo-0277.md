@@ -2,7 +2,7 @@
 
 1 - Quem:
 
-a) No âmbito da sua actividade profissional infringir regras legais, regulamentares ou técnicas que devam ser observadas no planeamento, direcção ou execução de construção, demolição ou instalação, ou na sua modificação;
+a) No âmbito da sua actividade profissional infringir regras legais, regulamentares ou técnicas que devam ser observadas no planeamento, direcção ou execução de construção, demolição ou instalação, ou na sua modificação ou conservação;
 
 b) Destruir, danificar ou tornar não utilizável, total ou parcialmente, aparelhagem ou outros meios existentes em local de trabalho e destinados a prevenir acidentes, ou, infringindo regras legais, regulamentares ou técnicas, omitir a instalação de tais meios ou aparelhagem;
 
@@ -15,3 +15,5 @@ e criar deste modo perigo para a vida ou para a integridade física de outrem, o
 2 - Se o perigo referido no número anterior for criado por negligência, o agente é punido com pena de prisão até 5 anos.
 
 3 - Se a conduta referida no n.º 1 for praticada por negligência, o agente é punido com pena de prisão até 3 anos ou com pena de multa.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

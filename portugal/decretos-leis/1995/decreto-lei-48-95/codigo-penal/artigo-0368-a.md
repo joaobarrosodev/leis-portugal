@@ -8,7 +8,7 @@
 
 4 - A punição pelos crimes previstos nos n.os 2 e 3 tem lugar ainda que os factos que integram a infracção subjacente tenham sido praticados fora do território nacional, ou ainda que se ignore o local da prática do facto ou a identidade dos seus autores.
 
-5 - O facto não é punível quando o procedimento criminal relativo aos factos ilícitos típicos de onde provêm as vantagens depender de queixa e a queixa não tenha sido tempestivamente apresentada, salvo se as vantagens forem provenientes dos factos ilícitos típicos previstos nos artigos 172.º e 173.º
+5 - O facto não é punível quando o procedimento criminal relativo aos factos ilícitos típicos de onde provêm as vantagens depender de queixa e a queixa não tenha sido tempestivamente apresentada.
 
 6 - A pena prevista nos n.os 2 e 3 é agravada de um terço se o agente praticar as condutas de forma habitual.
 
@@ -19,6 +19,8 @@
 9 - A pena pode ser especialmente atenuada se o agente auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura dos responsáveis pela prática dos factos ilícitos típicos de onde provêm as vantagens.
 
 10 - A pena aplicada nos termos dos números anteriores não pode ser superior ao limite máximo da pena mais elevada de entre as previstas para os factos ilícitos típicos de onde provêm as vantagens.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 45/2004 - Diário da República n.º 132/2004, Série I-A de 2004-06-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/45-2004-277845), em vigor a partir de 2004-04-01
 

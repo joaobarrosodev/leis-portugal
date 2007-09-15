@@ -1,24 +1,12 @@
-###### Artigo 172.º — Abuso sexual de crianças
+###### Artigo 172.º — Abuso sexual de menores dependentes
 
-1 - Quem praticar acto sexual de relevo com ou em menor de 14 anos, ou o levar a praticá-lo consigo ou com outra pessoa, é punido com pena de prisão de 1 a 8 anos.
+1 - Quem praticar ou levar a praticar acto descrito nos n.os 1 ou 2 do artigo anterior, relativamente a menor entre 14 e 18 anos que lhe tenha sido confiado para educação ou assistência, é punido com pena de prisão de um a oito anos.
 
-2 - Se o agente tiver cópula, coito anal ou coito oral com menor de 14 anos é punido com pena de prisão de 3 a 10 anos.
+2 - Quem praticar acto descrito nas alíneas do n.º 3 do artigo anterior, relativamente a menor compreendido no número anterior deste artigo e nas condições aí descritas, é punido com pena de prisão até um ano.
 
-3 - Quem:
+3 - Quem praticar os actos descritos no número anterior com intenção lucrativa é punido com pena de prisão até três anos ou pena de multa.
 
-a) Praticar acto de carácter exibicionista perante menor de 14 anos; ou
-
-b) Actuar sobre menor de 14 anos, por meio de conversa obscena ou de escrito, espectáculo ou objecto pornográficos;
-
-c) Utilizar menor de 14 anos em fotografia, filme ou gravação pornográficos; ou
-
-d) Exibir ou ceder a qualquer título ou por qualquer meio os materiais previstos na alínea anterior;ou
-
-e) Detiver materiais previstos na alínea c), com o propósito de os exibir ou ceder;
-
-é punido com pena de prisão até 3 anos.
-
-4 - Quem praticar os actos descritos nas alíneas a), b), c) e d) do número anterior com intenção lucrativa é punido com pena de prisão de 6 meses a 5 anos.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a [Lei n.º 99/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2001-515635), em vigor a partir de 2001-08-30
 

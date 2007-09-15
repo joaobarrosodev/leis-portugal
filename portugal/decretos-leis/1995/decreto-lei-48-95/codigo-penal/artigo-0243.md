@@ -15,3 +15,5 @@ c) A intimidar ou para intimidar outra pessoa;
 3 - Considera-se tortura, tratamento cruel, degradante ou desumano, o acto que consista em infligir sofrimento físico ou psicológico agudo, cansaço físico ou psicológico grave ou no emprego de produtos químicos, drogas ou outros meios, naturais ou artificiais, com intenção de perturbar a capacidade de determinação ou a livre manifestação de vontade da vítima.
 
 4 - O disposto no número anterior não abrange os sofrimentos inerentes à execução das sanções previstas no n.º 1 ou por ela ocasionados, nem as medidas legais privativas ou restritivas da liberdade.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

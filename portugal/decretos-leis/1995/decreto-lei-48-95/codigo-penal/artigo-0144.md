@@ -4,10 +4,12 @@ Quem ofender o corpo ou a saúde de outra pessoa de forma a:
 
 a) Privá-lo de importante órgão ou membro, ou a desfigurá-lo grave e permanentemente;
 
-b) Tirar-lhe ou afectar-lhe, de maneira grave, a capacidade de trabalho, as capacidades intelectuais ou de procriação, ou a possibilidade de utilizar o corpo, os sentidos ou a linguagem;
+b) Tirar-lhe ou afectar-lhe, de maneira grave, a capacidade de trabalho, as capacidades intelectuais, de procriação ou de fruição sexual, ou a possibilidade de utilizar o corpo, os sentidos ou a linguagem;
 
 c) Provocar-lhe doença particularmente dolorosa ou permanente, ou anomalia psíquica grave ou incurável; ou
 
 d) Provocar-lhe perigo para a vida;
 
-é punido com pena de prisão de 2 a 10 anos.
+é punido com pena de prisão de dois a dez anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

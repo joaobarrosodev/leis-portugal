@@ -6,8 +6,10 @@ a) Documento: a declaração corporizada em escrito, ou registada em disco, fita
 
 b) Notação técnica: a notação de um valor, de um peso ou de uma medida, de um estado ou do decurso de um acontecimento, feita através de aparelho técnico que actua, total ou parcialmente, de forma automática, que permite reconhecer à generalidade das pessoas ou a um certo círculo de pessoas os seus resultados e se destina à prova de facto juridicamente relevante, quer tal destino lhe seja dado no momento da sua realização quer posteriormente;
 
-c) Documento de identificação: o bilhete de identidade, o passaporte, a cédula ou outros certificados ou atestados a que a lei atribui força de identificação das pessoas, ou do seu estado ou situação profissional, donde possam resultar direitos ou vantagens, designadamente no que toca a subsistência, aboletamento, deslocação, assistência, saúde ou meios de ganhar a vida ou de melhorar o seu nível;
+c) Documento de identificação ou de viagem: o cartão de cidadão, o bilhete de identidade, o passaporte, o visto, a autorização ou título de residência, a carta de condução, o boletim de nascimento, a cédula ou outros certificados ou atestados a que a lei atribui força de identificação das pessoas, ou do seu estado ou situação profissional, donde possam resultar direitos ou vantagens, designadamente no que toca a subsistência, aboletamento, deslocação, assistência, saúde ou meios de ganhar a vida ou de melhorar o seu nível;
 
 d) Moeda: o papel moeda, compreendendo as notas de banco, e a moeda metálica, que tenham, esteja legalmente previsto que venham a ter ou tenham tido nos últimos 20 anos curso legal em Portugal ou no estrangeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a [Lei n.º 97/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei/97-2001-515631), em vigor a partir de 2001-08-30

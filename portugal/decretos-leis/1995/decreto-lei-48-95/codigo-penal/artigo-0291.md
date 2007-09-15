@@ -8,8 +8,12 @@ b) Violando grosseiramente as regras da circulação rodoviária relativas à pr
 
 e criar deste modo perigo para a vida ou para a integridade física de outrem, ou para bens patrimoniais alheios de valor elevado, é punido com pena de prisão até 3 anos ou com pena de multa.
 
-2 - Se o perigo referido no número anterior for criado por negligência, o agente é punido com pena de prisão até 2 anos ou com pena de multa até 240 dias.
+2 - Quem conduzir veículo, com ou sem motor, em via pública ou equiparada e nela realizar actividades não autorizadas, de natureza desportiva ou análoga, que violem as regras previstas na alínea b) do número anterior, é punido com pena de prisão até três anos ou com pena de multa.
 
-3 - Se a conduta referida no n.º 1 for praticada por negligência, o agente é punido com pena de prisão até 1 ano ou com pena de multa até 120 dias.
+3 - Se o perigo referido no n.º 1 for criado por negligência, o agente é punido com pena de prisão até dois anos ou com pena de multa até 240 dias.
+
+4 - Se a conduta referida no n.º 1 for praticada por negligência, o agente é punido com pena de prisão até 1 ano ou com pena de multa até 120 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a [Lei n.º 77/2001 - Diário da República n.º 161/2001, Série I-A de 2001-07-13](https://diariodarepublica.pt/dr/detalhe/lei/77-2001-388221), em vigor a partir de 2001-07-18
