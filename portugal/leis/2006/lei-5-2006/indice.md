@@ -188,9 +188,9 @@
 
 [Artigo 68.º — Transferência dos Estados membros para Portugal](artigo-0068.md)
 
-#### Secção III — Cartão europeu de arma de fogo
-
 [Artigo 69.º — Comunicações](artigo-0069.md)
+
+#### Secção III — Cartão europeu de arma de fogo
 
 [Artigo 70.º — Cartão europeu de arma de fogo](artigo-0070.md)
 
@@ -254,7 +254,7 @@
 
 [Artigo 94.º — Perda da arma](artigo-0094.md)
 
-[Artigo 95.º — Responsabilidade criminal das entidades colectivas e equiparadas](artigo-0095.md)
+[Artigo 95.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0095.md)
 
 [Artigo 96.º — Punição das entidades colectivas e equiparadas](artigo-0096.md)
 
@@ -319,5 +319,7 @@
 [Artigo 119.º — Legislação especial](artigo-0119.md)
 
 [Artigo 120.º — Início de vigência](artigo-0120.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Lista de munições obsoletas](anexo/anexo.md)

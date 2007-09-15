@@ -29,3 +29,5 @@ d) Encerramento temporário de estabelecimento;
 e) Publicidade da decisão condenatória.
 
 8 - É correspondentemente aplicável o disposto nos artigos 11.º, 12.º, 14.º, 17.º e 19.º do Decreto-Lei n.º 28/84, de 20 de Janeiro.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

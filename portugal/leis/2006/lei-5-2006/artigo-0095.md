@@ -1,5 +1,5 @@
-###### Artigo 95.º — Responsabilidade criminal das entidades colectivas e equiparadas
+###### Artigo 95.º — Responsabilidade penal das pessoas colectivas e equiparadas
 
-1 - As entidades colectivas, qualquer que seja a sua forma jurídica, são responsáveis pelos crimes previstos nos artigos 86.º e 87.º, quando cometidos em seu nome ou no interesse da entidade pelos titulares dos seus órgãos no exercício de funções ou seus representantes, bem como por uma pessoa sob a autoridade destes, em seu nome e no interesse colectivo, ou quando o crime se tenha tornado possível em virtude da violação de deveres de cuidado e vigilância que lhes incumbem.
+As pessoas colectivas e entidades equiparadas são responsáveis, nos termos gerais, pelos crimes previstos nos artigos 86.º e 87.º
 
-2 - A responsabilidade das entidades colectivas não exclui a responsabilidade individual dos respectivos agentes.
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
