@@ -388,6 +388,8 @@
 
 [Artigo 154.º — Notificação para comparência](artigo-0154.md)
 
+[Artigo 154.º-A — Transmissão e recepção de denúncias e queixas](artigo-0154-a.md)
+
 [Artigo 155.º — Entrega temporária de detidos ou presos](artigo-0155.md)
 
 [Artigo 156.º — Transferência temporária de detidos ou presos para efeitos de investigação](artigo-0156.md)
