@@ -104,6 +104,8 @@
 
 [Artigo 43.º — Violação do dever de sigilo ou de confidencialidade](artigo-0043.md)
 
+[Artigo 43.º-A — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0043-a.md)
+
 #### Secção II — Ilícito contra-ordenacional
 
 [Artigo 44.º — Contra-ordenações](artigo-0044.md)
@@ -121,3 +123,5 @@
 [Artigo 47.º — Outras técnicas de PMA](artigo-0047.md)
 
 [Artigo 48.º — Regulamentação](artigo-0048.md)
+
+[Assinatura](assinatura.md)
