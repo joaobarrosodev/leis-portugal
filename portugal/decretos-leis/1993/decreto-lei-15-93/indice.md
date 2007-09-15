@@ -74,6 +74,8 @@
 
 [Artigo 33.º — Desobediência qualificada](artigo-0033.md)
 
+[Artigo 33.º-A — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0033-a.md)
+
 [Artigo 34.º — Expulsão de estrangeiros e encerramento de estabelecimento](artigo-0034.md)
 
 [Artigo 35.º — Perda de objectos](artigo-0035.md)
