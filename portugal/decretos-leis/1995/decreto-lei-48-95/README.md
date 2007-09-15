@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-08-21 | Lei n.º 31/2004 |
 | 2006-08-22 | Lei n.º 5/2006 |
 | 2007-04-22 | Lei n.º 16/2007 |
+| 2007-09-15 | Declaração de Rectificação n.º 102/2007 e mais 1 ato |

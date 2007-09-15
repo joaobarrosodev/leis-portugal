@@ -68,7 +68,7 @@
 
 [Artigo 10.º — Comissão por acção e por omissão](codigo-penal/artigo-0010.md)
 
-[Artigo 11.º — Carácter pessoal da responsabilidade](codigo-penal/artigo-0011.md)
+[Artigo 11.º — Responsabilidade das pessoas singulares e colectivas](codigo-penal/artigo-0011.md)
 
 [Artigo 12.º — Actuação em nome de outrem](codigo-penal/artigo-0012.md)
 
@@ -140,13 +140,13 @@
 
 #### Secção I — Penas de prisão e de multa
 
-[Artigo 41.º — Duração da pena de prisão](codigo-penal/artigo-0041.md)
+[Artigo 41.º — Duração e contagem dos prazos da pena de prisão](codigo-penal/artigo-0041.md)
 
-[Artigo 42.º — Contagem dos prazos da pena de prisão](codigo-penal/artigo-0042.md)
+[Artigo 42.º — Execução da pena de prisão](codigo-penal/artigo-0042.md)
 
-[Artigo 43.º — Execução da pena de prisão](codigo-penal/artigo-0043.md)
+[Artigo 43.º — Substituição da pena de prisão](codigo-penal/artigo-0043.md)
 
-[Artigo 44.º — Substituição da pena curta de prisão](codigo-penal/artigo-0044.md)
+[Artigo 44.º — Regime de permanência na habitação](codigo-penal/artigo-0044.md)
 
 [Artigo 45.º — Prisão por dias livres](codigo-penal/artigo-0045.md)
 
@@ -168,7 +168,7 @@
 
 [Artigo 53.º — Suspensão com regime de prova](codigo-penal/artigo-0053.md)
 
-[Artigo 54.º — Plano individual de readaptação social](codigo-penal/artigo-0054.md)
+[Artigo 54.º — Plano de reinserção social](codigo-penal/artigo-0054.md)
 
 [Artigo 55.º — Falta de cumprimento das condições da suspensão](codigo-penal/artigo-0055.md)
 
@@ -188,11 +188,11 @@
 
 [Artigo 61.º — Pressupostos e duração](codigo-penal/artigo-0061.md)
 
-[Artigo 62.º — Liberdade condicional em caso de execução sucessiva de várias penas](codigo-penal/artigo-0062.md)
+[Artigo 62.º — Adaptação à liberdade condicional](codigo-penal/artigo-0062.md)
 
-[Artigo 63.º — Regime](codigo-penal/artigo-0063.md)
+[Artigo 63.º — Liberdade condicional em caso de execução sucessiva de várias penas](codigo-penal/artigo-0063.md)
 
-[Artigo 64.º — Revogação da liberdade condicional e extinção da pena](codigo-penal/artigo-0064.md)
+[Artigo 64.º — Regime da liberdade condicional](codigo-penal/artigo-0064.md)
 
 ### Capítulo III — Penas acessórias e efeitos das penas
 
@@ -266,7 +266,35 @@
 
 [Artigo 90.º — Liberdade condicional e liberdade para prova](codigo-penal/artigo-0090.md)
 
-### Capítulo VI — Medidas de segurança
+### Capítulo VI — Pessoas Colectivas
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
+
+[Artigo 90.º-A — Penas aplicáveis às pessoas colectivas](codigo-penal/artigo-0090-a.md)
+
+[Artigo 90.º-B — Pena de multa](codigo-penal/artigo-0090-b.md)
+
+[Artigo 90.º-C — Admoestação](codigo-penal/artigo-0090-c.md)
+
+[Artigo 90.º-D — Caução de boa conduta](codigo-penal/artigo-0090-d.md)
+
+[Artigo 90.º-E — Vigilância judiciária](codigo-penal/artigo-0090-e.md)
+
+[Artigo 90.º-F — Pena de dissolução](codigo-penal/artigo-0090-f.md)
+
+[Artigo 90.º-G — Injunção judiciária](codigo-penal/artigo-0090-g.md)
+
+[Artigo 90.º-H — Proibição de celebrar contratos](codigo-penal/artigo-0090-h.md)
+
+[Artigo 90.º-I — Privação do direito a subsídios, subvenções ou incentivos](codigo-penal/artigo-0090-i.md)
+
+[Artigo 90.º-J — Interdição do exercício de actividade](codigo-penal/artigo-0090-j.md)
+
+[Artigo 90.º-L — Encerramento de estabelecimento](codigo-penal/artigo-0090-l.md)
+
+[Artigo 90.º-M — Publicidade da decisão condenatória](codigo-penal/artigo-0090-m.md)
+
+### Capítulo VII — Medidas de segurança
 
 #### Secção I — Internamento de inimputáveis
 
@@ -302,7 +330,7 @@
 
 [Artigo 103.º — Extinção das medidas](codigo-penal/artigo-0103.md)
 
-### Capítulo VII — Internamento de imputáveis portadores de anomalia psíquica
+### Capítulo VIII — Internamento de imputáveis portadores de anomalia psíquica
 
 [Artigo 104.º — Anomalia psíquica anterior](codigo-penal/artigo-0104.md)
 
@@ -314,7 +342,7 @@
 
 [Artigo 108.º — Simulação de anomalia psíquica](codigo-penal/artigo-0108.md)
 
-### Capítulo VIII — Perda de instrumentos, produtos e vantagens
+### Capítulo IX — Perda de instrumentos, produtos e vantagens
 
 [Artigo 109.º — Perda de instrumentos e produtos](codigo-penal/artigo-0109.md)
 
@@ -362,7 +390,7 @@
 
 ### Capítulo III — Outras causas de extinção
 
-[Artigo 127.º — Morte, amnistia, perdão genérico e indulto](codigo-penal/artigo-0127.md)
+[Artigo 127.º — Morte, amnistia, perdão genérico, indulto e extinção](codigo-penal/artigo-0127.md)
 
 [Artigo 128.º — Efeitos](codigo-penal/artigo-0128.md)
 
@@ -410,11 +438,11 @@
 
 [Artigo 144.º — Ofensa à integridade física grave](codigo-penal/artigo-0144.md)
 
-[Artigo 145.º — Agravação pelo resultado](codigo-penal/artigo-0145.md)
+[Artigo 145.º — Ofensa à integridade física qualificada](codigo-penal/artigo-0145.md)
 
-[Artigo 146.º — Ofensa à integridade física qualificada](codigo-penal/artigo-0146.md)
+[Artigo 146.º — Ofensa à integridade física privilegiada](codigo-penal/artigo-0146.md)
 
-[Artigo 147.º — Ofensa à integridade física privilegiada](codigo-penal/artigo-0147.md)
+[Artigo 147.º — Agravação pelo resultado](codigo-penal/artigo-0147.md)
 
 [Artigo 148.º — Ofensa à integridade física por negligência](codigo-penal/artigo-0148.md)
 
@@ -424,7 +452,11 @@
 
 [Artigo 151.º — Participação em rixa](codigo-penal/artigo-0151.md)
 
-[Artigo 152.º — Maus tratos e infracção de regras de segurança](codigo-penal/artigo-0152.md)
+[Artigo 152.º — Violência doméstica](codigo-penal/artigo-0152.md)
+
+[Artigo 152.º-A — Maus tratos](codigo-penal/artigo-0152-a.md)
+
+[Artigo 152.º-B — Violação de regras de segurança](codigo-penal/artigo-0152-b.md)
 
 ### Capítulo IV — Dos crimes contra a liberdade pessoal
 
@@ -432,7 +464,7 @@
 
 [Artigo 154.º — Coacção](codigo-penal/artigo-0154.md)
 
-[Artigo 155.º — Coacção grave](codigo-penal/artigo-0155.md)
+[Artigo 155.º — Agravação](codigo-penal/artigo-0155.md)
 
 [Artigo 156.º — Intervenções e tratamentos médico-cirúrgicos arbitrários](codigo-penal/artigo-0156.md)
 
@@ -442,11 +474,11 @@
 
 [Artigo 159.º — Escravidão](codigo-penal/artigo-0159.md)
 
-[Artigo 160.º — Rapto](codigo-penal/artigo-0160.md)
+[Artigo 160.º — Tráfico de pessoas](codigo-penal/artigo-0160.md)
 
-[Artigo 161.º — Tomada de reféns](codigo-penal/artigo-0161.md)
+[Artigo 161.º — Rapto](codigo-penal/artigo-0161.md)
 
-[Artigo 162.º — Privilegiamento](codigo-penal/artigo-0162.md)
+[Artigo 162.º — Tomada de reféns](codigo-penal/artigo-0162.md)
 
 ### Capítulo V — Dos crimes contra a liberdade e autodeterminação sexual
 
@@ -464,31 +496,29 @@
 
 [Artigo 168.º — Procriação artificial não consentida](codigo-penal/artigo-0168.md)
 
-[Artigo 169.º — Tráfico de pessoas](codigo-penal/artigo-0169.md)
+[Artigo 169.º — Lenocínio](codigo-penal/artigo-0169.md)
 
-[Artigo 170.º — Lenocínio](codigo-penal/artigo-0170.md)
-
-[Artigo 171.º — Actos exibicionistas](codigo-penal/artigo-0171.md)
+[Artigo 170.º — Importunação sexual](codigo-penal/artigo-0170.md)
 
 #### Secção II — Crimes contra a autodeterminação sexual
 
-[Artigo 172.º — Abuso sexual de crianças](codigo-penal/artigo-0172.md)
+[Artigo 171.º — Abuso sexual de crianças](codigo-penal/artigo-0171.md)
 
-[Artigo 173.º — Abuso sexual de menores dependentes](codigo-penal/artigo-0173.md)
+[Artigo 172.º — Abuso sexual de menores dependentes](codigo-penal/artigo-0172.md)
 
-[Artigo 174.º — Actos sexuais com adolescentes](codigo-penal/artigo-0174.md)
+[Artigo 173.º — Actos sexuais com adolescentes](codigo-penal/artigo-0173.md)
 
-[Artigo 175.º — Actos homossexuais com adolescentes](codigo-penal/artigo-0175.md)
+[Artigo 174.º — Recurso à prostituição de menores](codigo-penal/artigo-0174.md)
 
-[Artigo 176.º — Lenocínio e tráfico de menores](codigo-penal/artigo-0176.md)
+[Artigo 175.º — Lenocínio de menores](codigo-penal/artigo-0175.md)
 
-#### Secção III — Disposições comuns
+[Artigo 176.º — Pornografia de menores](codigo-penal/artigo-0176.md)
 
 [Artigo 177.º — Agravação](codigo-penal/artigo-0177.md)
 
 [Artigo 178.º — Queixa](codigo-penal/artigo-0178.md)
 
-[Artigo 179.º — Inibição do poder paternal](codigo-penal/artigo-0179.md)
+[Artigo 179.º — Inibição do poder paternal e proibição do exercício de funções](codigo-penal/artigo-0179.md)
 
 ### Capítulo VI — Dos crimes contra a honra
 
@@ -506,7 +536,7 @@
 
 [Artigo 186.º — Dispensa de pena](codigo-penal/artigo-0186.md)
 
-[Artigo 187.º — Ofensa a pessoa colectiva, organismo ou serviço](codigo-penal/artigo-0187.md)
+[Artigo 187.º — Ofensa a organismo, serviço ou pessoa colectiva](codigo-penal/artigo-0187.md)
 
 [Artigo 188.º — Procedimento criminal](codigo-penal/artigo-0188.md)
 
@@ -514,7 +544,7 @@
 
 ### Capítulo VII — Dos crimes contra a reserva da vida privada
 
-[Artigo 190.º — Violação de domicílio](codigo-penal/artigo-0190.md)
+[Artigo 190.º — Violação de domicílio ou perturbação da vida privada](codigo-penal/artigo-0190.md)
 
 [Artigo 191.º — Introdução em lugar vedado ao público](codigo-penal/artigo-0191.md)
 
@@ -624,9 +654,9 @@
 
 [Artigo 235.º — Administração danosa](codigo-penal/artigo-0235.md)
 
-## Título III — Dos crimes contra a paz e a humanidade
+## Título III — Dos crimes contra a identidade cultural e integridade pessoal
 
-### Capítulo I — Dos crimes contra a paz
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
 [Artigo 236.º — Incitamento à guerra](codigo-penal/artigo-0236.md)
 
@@ -634,11 +664,9 @@
 
 [Artigo 238.º — Recrutamento de mercenários](codigo-penal/artigo-0238.md)
 
-### Capítulo II — Dos crimes contra a humanidade
-
 [Artigo 239.º — Genocídio](codigo-penal/artigo-0239.md)
 
-[Artigo 240.º — Discriminação racial ou religiosa](codigo-penal/artigo-0240.md)
+[Artigo 240.º — Discriminação racial, religiosa ou sexual](codigo-penal/artigo-0240.md)
 
 [Artigo 241.º — Crimes de guerra contra civis](codigo-penal/artigo-0241.md)
 
@@ -649,8 +677,6 @@
 [Artigo 244.º — Tortura e outros tratamentos cruéis, degradantes ou desumanos graves](codigo-penal/artigo-0244.md)
 
 [Artigo 245.º — Omissão de denúncia](codigo-penal/artigo-0245.md)
-
-### Capítulo III — Disposição comum
 
 [Artigo 246.º — Incapacidades](codigo-penal/artigo-0246.md)
 
@@ -688,7 +714,7 @@
 
 #### Secção II — Falsificação de documentos
 
-[Artigo 256.º — Falsificação de documento](codigo-penal/artigo-0256.md)
+[Artigo 256.º — Falsificação ou contrafacção de documento](codigo-penal/artigo-0256.md)
 
 [Artigo 257.º — Falsificação praticada por funcionário](codigo-penal/artigo-0257.md)
 
@@ -698,7 +724,7 @@
 
 [Artigo 260.º — Atestado falso](codigo-penal/artigo-0260.md)
 
-[Artigo 261.º — Uso de documento de identificação alheio](codigo-penal/artigo-0261.md)
+[Artigo 261.º — Uso de documento de identificação ou de viagem alheio](codigo-penal/artigo-0261.md)
 
 #### Secção III — Falsificação de moeda, título de crédito e valor selado
 
@@ -732,9 +758,9 @@
 
 [Artigo 273.º — Energia nuclear](codigo-penal/artigo-0273.md)
 
-[Artigo 274.º — Actos preparatórios](codigo-penal/artigo-0274.md)
+[Artigo 274.º — Incêndio florestal](codigo-penal/artigo-0274.md)
 
-[Artigo 275.º — Substâncias explosivas ou análogas e armas](codigo-penal/artigo-0275.md)
+[Artigo 275.º — Actos preparatórios](codigo-penal/artigo-0275.md)
 
 [Artigo 276.º — Instrumentos de escuta telefónica](codigo-penal/artigo-0276.md)
 
@@ -782,7 +808,7 @@
 
 [Artigo 295.º — Embriaguez e intoxicação](codigo-penal/artigo-0295.md)
 
-[Artigo 296.º — Exploração de menor na mendicidade](codigo-penal/artigo-0296.md)
+[Artigo 296.º — Utilização de menor na mendicidade](codigo-penal/artigo-0296.md)
 
 #### Secção II — Dos crimes contra a paz pública
 
@@ -924,7 +950,7 @@
 
 [Artigo 352.º — Evasão](codigo-penal/artigo-0352.md)
 
-[Artigo 353.º — Violação de proibições ou interdições](codigo-penal/artigo-0353.md)
+[Artigo 353.º — Violação de imposições, proibições ou interdições](codigo-penal/artigo-0353.md)
 
 [Artigo 354.º — Motim de presos](codigo-penal/artigo-0354.md)
 
