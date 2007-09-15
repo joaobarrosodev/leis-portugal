@@ -1,8 +1,10 @@
 ###### Artigo 342.º — (Identificação do arguido)
 
-1 - O presidente começa por perguntar ao arguido pelo seu nome, filiação, freguesia e concelho de naturalidade, data de nascimento, estado civil, profissão, local de trabalho e residência e, se necessário, pede-lhe a exibição de documento oficial bastante de identificação.
+1 - O presidente começa por perguntar ao arguido pelo seu nome, filiação, freguesia e concelho de naturalidade, data de nascimento, estado civil, profissão, local de trabalho e residência, sobre a existência de processos pendentes e, se necessário, pede-lhe a exibição de documento oficial bastante de identificação.
 
 2 - O presidente adverte o arguido de que a falta de resposta às perguntas feitas ou a falsidade da mesma o pode fazer incorrer em responsabilidade penal.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 

@@ -1,16 +1,20 @@
 ###### Artigo 425.º — (Acórdão)
 
-1 - Concluída a deliberação e votação, é elaborado o acórdão pelo relator ou, se este tiver ficado vencido, pelo primeiro adjunto que tiver feito vencimento.
+1 - Concluída a deliberação e votação, é elaborado acórdão pelo relator ou, se este tiver ficado vencido, pelo juiz-adjunto.
 
-2 - É admissível declaração de voto quanto à matéria de direito, redigida pelo vencido, ou pelo primeiro dos vencidos, se a posição destes for concordante.
+2 - São admissíveis declarações de voto.
 
-3 - Se não for possível lavrar imediatamente o acórdão, é publicada a decisão, depois de registada num livro de lembranças, que os juízes assinam.
+3 - Se não for possível lavrar imediatamente o acórdão, o presidente fixa publicamente a data, dentro dos 15 dias seguintes, para a publicação da decisão, após o respectivo registo em livro de lembranças assinado pelos juízes.
 
 4 - É correspondentemente aplicável aos acórdãos proferidos em recurso o disposto nos artigos 379.º e 380.º, sendo o acórdão ainda nulo quando for lavrado contra o vencido, ou sem o necessário vencimento.
 
 5 - Os acórdãos absolutórios enunciados no artigo 400.º, n.º 1, alínea d), que confirmem decisão de 1.ª instância sem qualquer declaração de voto podem limitar-se a negar provimento ao recurso, remetendo para os fundamentos da decisão impugnada.
 
 6 - O acórdão é notificado aos recorrentes, aos recorridos e ao Ministério Público.
+
+7 - O prazo para a interposição de recurso conta-se a partir da notificação do acórdão.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 

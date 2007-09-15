@@ -1,11 +1,9 @@
-###### Artigo 391.º-C — Debate instrutório
+###### Artigo 391.º-C — Saneamento do processo
 
-1 - No prazo de 10 dias a contar da notificação da acusação, o arguido pode requerer ao juiz de instrução a realização de debate instrutório, com as finalidades a que se refere o artigo 298.º
+1 - Recebidos os autos, o juiz conhece das questões a que se refere o artigo 311.º
 
-2 - O juiz de instrução encerra o debate instrutório no prazo máximo de 30 dias a contar do requerimento a que se refere o número anterior.
+2 - Se não rejeitar a acusação, o juiz designa dia para audiência, com precedência sobre os julgamentos em processo comum, sem prejuízo da prioridade a conferir aos processos urgentes.
 
-3 - O despacho de pronúncia pode ser efectuado por remissão para a acusação.
-
-4 - É correspondentemente aplicável o disposto nos artigos 287.º, n.os 2 e 3, 297.º, 299.º, 300.º a 305.º, 307.º, n.os 1 e 2, e 308.º a 310.º, podendo o arguido requerer a prática dos actos que entender necessários.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

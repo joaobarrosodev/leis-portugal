@@ -1,9 +1,5 @@
 ###### Artigo 216.º — (Suspensão do decurso dos prazos de duração máxima da prisão preventiva)
 
-1 - O decurso dos prazos previstos no artigo anterior suspende-se:
+O decurso dos prazos previstos no artigo anterior suspende-se em caso de doença do arguido que imponha internamento hospitalar, se a sua presença for indispensável à continuação das investigações.
 
-a) Quando tiver sido ordenada perícia cujo resultado possa ser determinante para a decisão de acusação, de pronúncia ou final, desde o momento da ordem de efectivação da perícia até ao da apresentação do relatório; ou
-
-b) Em caso de doença do arguido que imponha internamento hospitalar, se a presença daquele for indispensável à continuação das investigações.
-
-2 - A suspensão a que se refere a alínea a) do número anterior não pode, em caso algum, ser superior a três meses.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

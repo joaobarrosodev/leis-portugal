@@ -8,4 +8,8 @@
 
 4 - As apresentações tardias, com demora não excedente a três horas, podem ser consideradas justificadas pelo director do estabelecimento prisional, depois de ouvido o condenado.
 
+5 - A execução da adaptação à liberdade condicional em regime de permanência na habitação, com fiscalização por meios técnicos de controlo à distância, é efectuada nos termos previstos na lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

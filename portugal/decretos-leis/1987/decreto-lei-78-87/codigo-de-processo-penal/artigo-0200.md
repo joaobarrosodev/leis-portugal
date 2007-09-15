@@ -1,19 +1,23 @@
-###### Artigo 200.º — (Proibição de permanência, de ausência e de contactos)
+###### Artigo 200.º — Proibição e imposição de condutas
 
-1 - Se houver fortes indícios de prática de crime doloso punível com pena de prisão de máximo superior a três anos, o juiz pode impor ao arguido, cumulativa ou separadamente, as obrigações de:
+1 - Se houver fortes indícios de prática de crime doloso punível com pena de prisão de máximo superior a 3 anos, o juiz pode impor ao arguido, cumulativa ou separadamente, as obrigações de:
 
-a) Não permanecer, ou não permanecer sem autorização, na área de uma determinada povoação, freguesia ou concelho ou na residência onde o crime tenha sido cometido ou onde habitem os ofendidos seus familiares ou outras pessoas sobre as quais possam ser cometidos novos crimes;
+a) Não permanecer, ou não permanecer sem autorização, na área de uma determinada povoação, freguesia ou concelho ou na residência onde o crime tenha sido cometido ou onde habitem os ofendidos, seus familiares ou outras pessoas sobre as quais possam ser cometidos novos crimes;
 
 b) Não se ausentar para o estrangeiro, ou não se ausentar sem autorização;
 
 c) Não se ausentar da povoação, freguesia ou concelho do seu domicílio, ou não se ausentar sem autorização, salvo para lugares predeterminados, nomeadamente para o lugar do trabalho;
 
-d) Não contactar com determinadas pessoas ou não frequentar certos lugares ou certos meios.
+d) Não contactar, por qualquer meio, com determinadas pessoas ou não frequentar certos lugares ou certos meios;
+
+e) Não adquirir, não usar ou, no prazo que lhe for fixado, entregar armas ou outros objectos e utensílios que detiver, capazes de facilitar a prática de outro crime;
+
+f) Se sujeitar, mediante prévio consentimento, a tratamento de dependência de que padeça e haja favorecido a prática do crime, em instituição adequada.
 
 2 - As autorizações referidas no número anterior podem, em caso de urgência, ser requeridas e concedidas verbalmente, lavrando-se cota no processo.
 
 3 - A proibição de o arguido se ausentar para o estrangeiro implica a entrega à guarda do tribunal do passaporte que possuir e a comunicação às autoridades competentes, com vista à não concessão ou não renovação de passaporte e ao controle das fronteiras.
 
-4 - A aplicação das medidas previstas neste artigo é cumulável com a da medida contida no artigo 198.º
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

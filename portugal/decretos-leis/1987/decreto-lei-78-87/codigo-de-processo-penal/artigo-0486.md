@@ -2,6 +2,12 @@
 
 1 - Quando a liberdade condicional for revogada e a prisão houver ainda de prosseguir por mais de um ano, são remetidos novos relatórios e parecer, nos termos do artigo 484.º, até dois meses antes de decorrido o período de que depende a concessão.
 
-2 - O despacho que negar ou revogar a liberdade condicional é notificado ao recluso e são remetidas cópias ao director do estabelecimento e aos serviços de reinserção social.
+2 - O despacho que revogar a liberdade condicional ou a adaptação à liberdade condicional é notificado ao recluso.
+
+3 - Do despacho que revogar a liberdade condicional ou a adaptação à liberdade condicional é remetida cópia ao director do estabelecimento e aos serviços de reinserção social.
+
+4 - O despacho que revogar a liberdade condicional é susceptível de recurso.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

@@ -2,7 +2,7 @@
 
 1 - Qualquer nulidade diversa das referidas no artigo anterior deve ser arguida pelos interessados e fica sujeita à disciplina prevista neste artigo e no artigo seguinte.
 
-2 - Constituem nulidades pendentes de arguição, além das que forem cominadas noutras disposições legais:
+2 - Constituem nulidades dependentes de arguição, além das que forem cominadas noutras disposições legais:
 
 a) O emprego de uma forma de processo quando a lei determinar a utilização de outra, sem prejuízo do disposto na alínea f) do artigo anterior;
 
@@ -10,7 +10,7 @@ b) A ausência, por falta de notificação, do assistente e das partes civis, no
 
 c) A falta de nomeação de intérprete, nos casos em que a lei a considerar obrigatória;
 
-d) A insuficiência do inquérito ou da instrução e a omissão posterior de diligências que pudessem reputar-se essenciais para a descoberta da verdade.
+d) A insuficiência do inquérito ou da instrução, por não terem sido praticados actos legalmente obrigatórios, e a omissão posterior de diligências que pudessem reputar-se essenciais para a descoberta da verdade.
 
 3 - As nulidades referidas nos números anteriores devem ser arguidas:
 
@@ -21,3 +21,5 @@ b) Tratando-se da nulidade referida na alínea b) do número anterior, até cinc
 c) Tratando-se de nulidade respeitante ao inquérito ou à instrução, até ao encerramento do debate instrutório ou, não havendo lugar a instrução, até cinco dias após a notificação do despacho que tiver encerrado o inquérito;
 
 d) Logo no início da audiência nas formas de processo especiais.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

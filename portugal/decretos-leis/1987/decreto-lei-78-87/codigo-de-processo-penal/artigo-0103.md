@@ -8,8 +8,24 @@ a) Os actos processuais relativos a arguidos detidos ou presos, ou indispensáve
 
 b) Os actos de inquérito e de instrução, bem como os debates instrutórios e audiências relativamente aos quais for reconhecida, por despacho de quem a elas presidir, vantagem em que o seu início, prosseguimento ou conclusão ocorra sem aquelas limitações.
 
-c) Os actos de mero expediente, bem como as decisões das autoridades judiciárias, sempre que necessário.
+c) Os actos relativos a processos sumários e abreviados;
 
-3 - O interrogatório do arguido não pode, sob pena de nulidade, ser efectuado entre as 0 e as 6 horas, salvo em acto seguido à detenção.
+d) Os actos processuais relativos aos conflitos de competência, requerimentos de recusa e pedidos de escusa;
+
+e) Os actos relativos à concessão da liberdade condicional, quando se encontrar cumprida a parte da pena necessária à sua aplicação;
+
+f) Os actos de mero expediente, bem como as decisões das autoridades judiciárias, sempre que necessário.
+
+3 - O interrogatório do arguido não pode ser efectuado entre as 0 e as 7 horas, salvo em acto seguido à detenção:
+
+a) Nos casos da alínea a) do n.º 5 do artigo 174.º; ou
+
+b) Quando o próprio arguido o solicite.
+
+4 - O interrogatório do arguido tem a duração máxima de quatro horas, podendo ser retomado, em cada dia, por uma só vez e idêntico prazo máximo, após um intervalo mínimo de sessenta minutos.
+
+5 - São nulas, não podendo ser utilizadas como prova, as declarações prestadas para além dos limites previstos nos n.os 3 e 4.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

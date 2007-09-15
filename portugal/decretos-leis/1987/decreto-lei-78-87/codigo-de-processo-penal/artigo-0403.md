@@ -2,18 +2,22 @@
 
 1 - É admissível a limitação do recurso a uma parte da decisão quando a parte recorrida puder ser separada da parte não recorrida, por forma a tornar possível uma apreciação e uma decisão autónomas.
 
-2 - Para efeito do disposto no número anterior, é nomeadamente autónoma a parte da decisão que se referir:
+2 - Para efeito do disposto no número anterior, é autónoma, nomeadamente, a parte da decisão que se referir:
 
-a) A matéria penal, relativamente àquela que se referir a matéria civil;
+a) A matéria penal;
 
-b) Em caso de concurso de crimes, a cada um dos crimes;
+b) A matéria civil;
 
-c) Em caso de unidade criminosa, à questão da culpabilidade, relativamente àquela que se referir à questão da determinação da sanção;
+c) Em caso de concurso de crimes, a cada um dos crimes;
 
-d) Em caso de comparticipação criminosa, a cada um dos arguidos, sem prejuízo do disposto no artigo 402.º, n.º 2, alíneas a) e c);
+d) Em caso de unidade criminosa, à questão da culpabilidade, relativamente àquela que se referir à questão da determinação da sanção;
 
-e) Dentro da questão da determinação da sanção, a cada uma das penas ou medidas de segurança.
+e) Em caso de comparticipação criminosa, a cada um dos arguidos, sem prejuízo do disposto no artigo 402.º, n.º 2, alíneas a) e c);
+
+f) Dentro da questão da determinação da sanção, a cada uma das penas ou medidas de segurança.
 
 3 - A limitação do recurso a uma parte da decisão não prejudica o dever de retirar da procedência daquele as consequências legalmente impostas relativamente a toda a decisão recorrida.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

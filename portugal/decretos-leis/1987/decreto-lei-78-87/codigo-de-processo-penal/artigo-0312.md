@@ -6,7 +6,9 @@
 
 3 - Sempre que o arguido se encontrar em prisão preventiva ou com obrigação de permanência na habitação, a data da audiência é fixada com precedência sobre qualquer outro julgamento.
 
-4 - Se no processo existir advogado constituído, o tribunal deve diligenciar pela concertação da data para audiência, de modo a evitar o conflito com a marcação de audiência, por acordo feito ao abrigo do artigo 155.º do Código de Processo Civil.
+4 - O tribunal deve marcar a data da audiência de modo a evitar a sobreposição com outros actos judiciais a que os advogados ou defensores tenham a obrigação de comparecer, aplicando-se o disposto no artigo 155.º do Código de Processo Civil.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 

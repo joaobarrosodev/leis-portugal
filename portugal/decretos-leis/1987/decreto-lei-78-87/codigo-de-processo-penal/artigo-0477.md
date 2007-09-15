@@ -6,6 +6,10 @@
 
 3 - Tratando-se de pena relativamente indeterminada, o Ministério Público indica ainda a data calculada para o efeito previsto no artigo 90.º, n.º 3, do Código Penal.
 
-4 - Em caso de recurso da decisão que aplicar pena privativa da liberdade e de o arguido se encontrar privado da liberdade, o Ministério Público envia aos serviços prisionais cópia da decisão, com a indicação de que dela foi interposto recurso.
+4 - As indicações previstas nos n.os 2 e 3 são comunicadas ao condenado.
+
+5 - Em caso de recurso da decisão que aplicar pena privativa da liberdade e de o arguido se encontrar privado da liberdade, o Ministério Público envia aos serviços prisionais cópia da decisão, com a indicação de que dela foi interposto recurso.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03

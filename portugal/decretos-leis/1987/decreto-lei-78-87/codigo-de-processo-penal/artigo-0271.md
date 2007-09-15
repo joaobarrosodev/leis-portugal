@@ -1,13 +1,21 @@
 ###### Artigo 271.º — (Declarações para memória futura)
 
-1 - Em caso de doença grave ou de deslocação para o estrangeiro de uma testemunha, que previsivelmente a impeça de ser ouvida em julgamento, bem como nos casos de vítimas de crimes sexuais, o juiz de instrução, a requerimento do Ministério Público, do arguido, do assistente ou das partes civis, pode proceder à sua inquirição no decurso do inquérito, a fim de que o depoimento possa, se necessário, ser tomado em conta no julgamento.
+1 - Em caso de doença grave ou de deslocação para o estrangeiro de uma testemunha, que previsivelmente a impeça de ser ouvida em julgamento, bem como nos casos de vítima de crime de tráfico de pessoas ou contra a liberdade e autodeterminação sexual, o juiz de instrução, a requerimento do Ministério Público, do arguido, do assistente ou das partes civis, pode proceder à sua inquirição no decurso do inquérito, a fim de que o depoimento possa, se necessário, ser tomado em conta no julgamento.
 
-2 - Ao Ministério Público, ao arguido, ao defensor e aos advogados do assistente e das partes civis são comunicados o dia, a hora e o local da prestação do depoimento, para que possam estar presentes se o desejarem.
+2 - No caso de processo por crime contra a liberdade e autodeterminação sexual de menor, procede-se sempre à inquirição do ofendido no decurso do inquérito, desde que a vítima não seja ainda maior.
 
-3 - A inquirição é feita pelo juiz, podendo em seguida as pessoas referidas no número anterior solicitar ao juiz a formulação de perguntas adicionais e podendo ele autorizar que sejam aquelas mesmas a fazê-las.
+3 - Ao Ministério Público, ao arguido, ao defensor e aos advogados do assistente e das partes civis são comunicados o dia, a hora e o local da prestação do depoimento para que possam estar presentes, sendo obrigatória a comparência do Ministério Público e do defensor.
 
-4 - O disposto nos números anteriores é correspondentemente aplicável a declarações do assistente e das partes civis, de peritos e de consultores técnicos e a acareações.
+4 - Nos casos previstos no n.º 2, a tomada de declarações é realizada em ambiente informal e reservado, com vista a garantir, nomeadamente, a espontaneidade e a sinceridade das respostas, devendo o menor ser assistido no decurso do acto processual por um técnico especialmente habilitado para o seu acompanhamento, previamente designado para o efeito.
 
-5 - O conteúdo das declarações é reduzido a auto, sendo aquelas reproduzidas integralmente ou por súmula, conforme o juiz determinar, tendo em atenção os meios disponíveis de registo e transcrição, nos termos do artigo 101.º
+5 - A inquirição é feita pelo juiz, podendo em seguida o Ministério Público, os advogados do assistente e das partes civis e o defensor, por esta ordem, formular perguntas adicionais.
+
+6 - É correspondentemente aplicável o disposto nos artigos 352.º, 356.º, 363.º e 364.º
+
+7 - O disposto nos números anteriores é correspondentemente aplicável a declarações do assistente e das partes civis, de peritos e de consultores técnicos e a acareações.
+
+8 - A tomada de declarações nos termos dos números anteriores não prejudica a prestação de depoimento em audiência de julgamento, sempre que ela for possível e não puser em causa a saúde física ou psíquica de pessoa que o deva prestar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

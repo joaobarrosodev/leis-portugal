@@ -1,15 +1,17 @@
 ###### Artigo 432.º — Recurso para o Supremo Tribunal de Justiça
 
-Recorre-se para o Supremo Tribunal de Justiça:
+1 - Recorre-se para o Supremo Tribunal de Justiça:
 
 a) De decisões das relações proferidas em 1.ª instância;
 
 b) De decisões que não sejam irrecorríveis proferidas pelas relações, em recurso, nos termos do artigo 400.º;
 
-c) De acórdãos finais proferidos pelo tribunal do júri;
+c) De acórdãos finais proferidos pelo tribunal do júri ou pelo tribunal colectivo que apliquem pena de prisão superior a 5 anos, visando exclusivamente o reexame de matéria de direito;
 
-d) De acórdãos finais proferidos pelo tribunal colectivo, visando exclusivamente o reexame de matéria de direito;
+d) De decisões interlocutórias que devam subir com os recursos referidos nas alíneas anteriores.
 
-e) De decisões interlocutórias que devam subir com os recursos referidos nas alíneas anteriores.
+2 - Nos casos da alínea c) do número anterior não é admissível recurso prévio para a relação, sem prejuízo do disposto no n.º 8 do artigo 414.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

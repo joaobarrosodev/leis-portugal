@@ -7,3 +7,7 @@
 3 - Segue-se a produção da prova sob a directa orientação do juiz, o qual decide, sem formalidades, quaisquer questões que a propósito se suscitarem. O juiz pode dirigir-se directamente aos presentes, formulando-lhes as perguntas que entender necessárias à realização das finalidades do debate.
 
 4 - Antes de encerrar o debate, o juiz concede de novo a palavra ao Ministério Público, ao advogado do assistente e ao defensor para que estes, querendo, formulem em síntese as suas conclusões sobre a suficiência ou insuficiência dos indícios recolhidos e sobre questões de direito de que dependa o sentido da decisão instrutória.
+
+5 - É admissível réplica sucinta, a exercer uma só vez, sendo, porém, sempre o defensor, se pedir a palavra, o último a falar.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

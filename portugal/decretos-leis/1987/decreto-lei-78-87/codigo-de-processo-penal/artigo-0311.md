@@ -6,7 +6,7 @@
 
 a) De rejeitar a acusação, se a considerar manifestamente infundada;
 
-b) De não aceitar a acusação do assistente ou do Ministério Público na parte em que ela representa uma alteração substancial dos factos, nos termos dos artigos 284.º, n.º 1, e 285.º, n.º 3, respectivamente.
+b) De não aceitar a acusação do assistente ou do Ministério Público na parte em que ela representa uma alteração substancial dos factos, nos termos do n.º 1 do artigo 284.º e do n.º 4 do artigo 285.º, respectivamente.
 
 3 - Para efeitos do disposto no número anterior, a acusação considera-se manifestamente infundada:
 
@@ -17,5 +17,7 @@ b) Quando não contenha a narração dos factos;
 c) Se não indicar as disposições legais aplicáveis ou as provas que a fundamentam; ou
 
 d) Se os factos não constituírem crime.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

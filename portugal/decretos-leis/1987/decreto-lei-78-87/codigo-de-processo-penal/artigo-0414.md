@@ -1,6 +1,6 @@
 ###### Artigo 414.º — Admissão do recurso
 
-1 - Interposto o recurso e junta a motivação ou expirado o prazo para o efeito, o juiz profere despacho e, em caso de admissão, fixa o seu efeito e regime de subida.
+1 - Recebida a resposta dos sujeitos processuais afectados pela interposição do recurso ou expirado o prazo para o efeito, o juiz profere despacho e, em caso de admissão, fixa o seu efeito e regime de subida.
 
 2 - O recurso não é admitido quando a decisão for irrecorrível, quando for interposto fora de tempo, quando o recorrente não tiver as condições necessárias para recorrer ou quando faltar a motivação.
 
@@ -12,6 +12,10 @@
 
 6 - Subindo o recurso em separado, o juiz deve averiguar se o mesmo se mostra instruído com todos os elementos necessários à boa decisão da causa, determinando, se for caso disso, a extracção e junção de certidão das pertinentes peças processuais.
 
-7 - Havendo vários recursos da mesma decisão, dos quais alguns versem sobre matéria de facto e outros exclusivamente sobre matéria de direito, são todos julgados conjuntamente.
+7 - Se o recurso subir nos próprios autos e houver arguidos privados da liberdade, o tribunal, antes da remessa do processo para o tribunal superior, ordena a extracção de certidão das peças processuais necessárias ao seu reexame.
+
+8 - Havendo vários recursos da mesma decisão, dos quais alguns versem sobre matéria de facto e outros exclusivamente sobre matéria de direito, são todos julgados conjuntamente pelo tribunal competente para conhecer da matéria de facto.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

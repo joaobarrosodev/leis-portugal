@@ -10,4 +10,6 @@ b) Terem deixado de subsistir as circunstâncias que justificaram a sua aplicaç
 
 3 - Quando se verificar uma atenuação das exigências cautelares que determinaram a aplicação de uma medida de coacção, o juiz substitui-a por outra menos grave ou determina uma forma menos gravosa da sua execução.
 
-4 - A revogação e a substituição previstas neste artigo têm lugar oficiosamente ou a requerimento do Ministério Público ou do arguido, devendo estes, sempre que necessário, ser ouvidos. Se, porém, o juiz julgar o requerimento do arguido manifestamente infundado, condena-o ao pagamento de uma soma entre seis e vinte UCs.
+4 - A revogação e a substituição previstas neste artigo têm lugar oficiosamente ou a requerimento do Ministério Público ou do arguido, devendo estes ser ouvidos, salvo nos casos de impossibilidade devidamente fundamentada. Se, porém, o juiz julgar o requerimento do arguido manifestamente infundado, condena-o ao pagamento de uma soma entre 6 UC e 20 UC.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

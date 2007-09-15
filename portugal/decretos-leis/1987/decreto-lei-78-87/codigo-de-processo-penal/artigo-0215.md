@@ -2,15 +2,15 @@
 
 1 - A prisão preventiva extingue-se quando, desde o seu início, tiverem decorrido:
 
-a) Seis meses sem que tenha sido deduzida acusação;
+a) Quatro meses sem que tenha sido deduzida acusação;
 
-b) Dez meses sem que, havendo lugar a instrução, tenha sido proferida decisão instrutória;
+b) Oito meses sem que, havendo lugar a instrução, tenha sido proferida decisão instrutória;
 
-c) Dezoito meses sem que tenha havido condenação em primeira instância;
+c) Um ano e dois meses sem que tenha havido condenação em 1.ª instância;
 
-d) Dois anos sem que tenha havido condenação com trânsito em julgado.
+d) Um ano e seis meses sem que tenha havido condenação com trânsito em julgado.
 
-2 - Os prazos referidos no número anterior são elevados, respectivamente, para 8 meses, 1 ano, 2 anos e 30 meses, em casos de terrorismo, criminalidade violenta ou altamente organizada, ou quando se proceder por crime punível com pena de prisão de máximo superior a oito anos, ou por crime:
+2 - Os prazos referidos no número anterior são elevados, respectivamente, para 6 meses, 10 meses, 1 ano e 6 meses e 2 anos, em casos de terrorismo, criminalidade violenta ou altamente organizada, ou quando se proceder por crime punível com pena de prisão de máximo superior a 8 anos, ou por crime:
 
 a) Previsto nos artigos 299.º, 312.º, n.º 1, 315.º, n.º 2, 318.º, n.º 1, 319.º, 326.º, 331.º ou 333.º, n.º 1, do Código Penal;
 
@@ -20,14 +20,24 @@ c) De falsificação de moeda, títulos de crédito, valores selados, selos e eq
 
 d) De burla, insolvência dolosa, administração danosa do sector público ou cooperativo, falsificação, corrupção, peculato ou de participação económica em negócio;
 
-e) De branqueamento de capitais, bens ou produtos provenientes do crime;
+e) De branqueamento de vantagens de proveniência ilícita;
 
 f) De fraude na obtenção ou desvio de subsídio, subvenção ou crédito;
 
 g) Abrangido por convenção sobre segurança da navegação aérea ou marítima.
 
-3 - Os prazos referidos no n.º 1 são elevados, respectivamente, para 12 meses, 16 meses, 3 anos e 4 anos, quando o procedimento for por um dos crimes referidos no número anterior e se revelar de excepcional complexidade, devido, nomeadamente, ao número de arguidos ou de ofendidos ou ao carácter altamente organizado do crime.
+3 - Os prazos referidos no n.º 1 são elevados, respectivamente, para um ano, um ano e quatro meses, dois anos e seis meses e três anos e 4 meses, quando o procedimento for por um dos crimes referidos no número anterior e se revelar de excepcional complexidade, devido, nomeadamente, ao número de arguidos ou de ofendidos ou ao carácter altamente organizado do crime.
 
-4 - Os prazos referidos nas alíneas c) e d) do n.º 1, bem como os correspondentemente referidos nos n.os 2 e 3, são acrescentados de seis meses se tiver havido recurso para o Tribunal Constitucional ou se o processo penal tiver sido suspenso para julgamento em outro tribunal de questão prejudicial.
+4 - A excepcional complexidade a que se refere o presente artigo apenas pode ser declarada durante a 1.ª instância, por despacho fundamentado, oficiosamente ou a requerimento do Ministério Público, ouvidos o arguido e o assistente.
+
+5 - Os prazos referidos nas alíneas c) e d) do n.º 1, bem como os correspondentemente referidos nos n.os 2 e 3, são acrescentados de seis meses se tiver havido recurso para o Tribunal Constitucional ou se o processo penal tiver sido suspenso para julgamento em outro tribunal de questão prejudicial.
+
+6 - No caso de o arguido ter sido condenado a pena de prisão em 1.ª instância e a sentença condenatória ter sido confirmada em sede de recurso ordinário, o prazo máximo da prisão preventiva eleva-se para metade da pena que tiver sido fixada.
+
+7 - A existência de vários processos contra o arguido por crimes praticados antes de lhe ter sido aplicada a prisão preventiva não permite exceder os prazos previstos nos números anteriores.
+
+8 - Na contagem dos prazos de duração máxima da prisão preventiva são incluídos os períodos em que o arguido tiver estado sujeito a obrigação de permanência na habitação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

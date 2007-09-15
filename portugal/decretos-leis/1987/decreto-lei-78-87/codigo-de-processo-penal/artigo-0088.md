@@ -8,8 +8,12 @@ a) A reprodução de peças processuais ou de documentos incorporados no process
 
 b) A transmissão ou registo de imagens ou de tomadas de som relativas à prática de qualquer acto processual, nomeadamente da audiência, salvo se a autoridade judiciária referida na alínea anterior, por despacho, a autorizar; não pode, porém, ser autorizada a transmissão ou registo de imagens ou tomada de som relativas a pessoa que a tal se opuser;
 
-c) A publicação, por qualquer meio, da identidade de vítimas de crimes sexuais, contra a honra ou contra a reserva da vida privada, antes da audiência, ou mesmo depois, se o ofendido for menor de 16 anos.
+c) A publicação, por qualquer meio, da identidade de vítimas de crimes de tráfico de pessoas, contra a liberdade e autodeterminação sexual, a honra ou a reserva da vida privada, excepto se a vítima consentir expressamente na revelação da sua identidade ou se o crime for praticado através de órgão de comunicação social.
 
 3 - Até à decisão sobre a publicidade da audiência não é ainda autorizada, sob pena de desobediência simples, a narração de actos processuais anteriores àquela quando o juiz, oficiosamente ou a requerimento, a tiver proibido com fundamento nos factos ou circunstâncias referidos no n.º 2 do artigo anterior.
+
+4 - Não é permitida, sob pena de desobediência simples, a publicação, por qualquer meio, de conversações ou comunicações interceptadas no âmbito de um processo, salvo se não estiverem sujeitas a segredo de justiça e os intervenientes expressamente consentirem na publicação.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 157.º — (Relatório pericial)
 
-1 - Finda a perícia, os peritos procedem à elaboração de um relatório, no qual mencionam e descrevem as suas respostas e conclusões devidamente fundamentadas e que não podem ser contraditadas. Aos peritos podem, porém, ser pedidos esclarecimentos pela autoridade judiciária, pelo arguido, pelo assistente, pelas partes civis e pelos consultores técnicos.
+1 - Finda a perícia, os peritos procedem à elaboração de um relatório, no qual mencionam e descrevem as suas respostas e conclusões devidamente fundamentadas. Aos peritos podem ser pedidos esclarecimentos pela autoridade judiciária, pelo arguido, pelo assistente, pelas partes civis e pelos consultores técnicos.
 
 2 - O relatório, elaborado logo em seguida à realização da perícia, pode ser ditado para o auto.
 
@@ -9,3 +9,5 @@
 4 - Se o conhecimento dos resultados da perícia não for indispensável para o juízo sobre a acusação ou sobre a pronúncia, pode a autoridade judiciária competente autorizar que o relatório seja apresentado até à abertura da audiência.
 
 5 - Se a perícia for realizada por mais de um perito e houver discordância entre eles, apresenta cada um o seu relatório, o mesmo sucedendo na perícia interdisciplinar. Tratando-se de perícia colegial, pode haver lugar a opinião vencedora e opinião vencida.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

@@ -5,3 +5,7 @@
 2 - O Ministério Público, o advogado do assistente e o defensor podem solicitar ao presidente que formule ao arguido perguntas, nos termos do número anterior.
 
 3 - Podem ser mostrados ao arguido quaisquer pessoas, documentos ou objectos relacionados com o tema da prova, bem como peças anteriores do processo, sem prejuízo do disposto nos artigos 356.º e 357.º
+
+4 - Não podem valer como meio de prova as declarações de um co-arguido em prejuízo de outro co-arguido quando o declarante se recusar a responder às perguntas formuladas nos termos dos n.os 1 e 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

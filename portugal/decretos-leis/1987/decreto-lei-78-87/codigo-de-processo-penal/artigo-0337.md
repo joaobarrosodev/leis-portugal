@@ -10,6 +10,8 @@
 
 5 - O despacho que declarar a contumácia é anunciado nos termos do artigo 113.º, n.º 9, parte final, e notificado, com indicação dos efeitos previstos no n.º 1, ao defensor e a parente ou a pessoa da confiança do arguido.
 
-6 - O despacho que declarar a contumácia, com especificação dos respectivos efeitos, e aquele que declarar a sua cessação são publicados no Diário da República.
+6 - O despacho que declarar a contumácia, com especificação dos respectivos efeitos, e aquele que declarar a sua cessação são registados no registo de contumácia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

@@ -2,18 +2,24 @@
 
 1 - Sem prejuízo do disposto no artigo anterior, é obrigatória a constituição de arguido logo que:
 
-a) Correndo inquérito contra pessoa determinada, esta prestar declarações perante qualquer autoridade judiciária ou órgão de polícia criminal;
+a) Correndo inquérito contra pessoa determinada em relação à qual haja suspeita fundada da prática de crime, esta prestar declarações perante qualquer autoridade judiciária ou órgão de polícia criminal;
 
 b) Tenha de ser aplicada a qualquer pessoa uma medida de coacção ou de garantia patrimonial;
 
 c) Um suspeito for detido, nos termos e para os efeitos previstos nos artigos 254.º a 261.º; ou
 
-d) For levantado auto de notícia que dê uma pessoa como agente de um crime e aquele lhe for comunicado.
+d) For levantado auto de notícia que dê uma pessoa como agente de um crime e aquele lhe for comunicado, salvo se a notícia for manifestamente infundada.
 
 2 - A constituição de arguido opera-se através da comunicação, oral ou por escrito, feita ao visado por uma autoridade judiciária ou um órgão de polícia criminal, de que a partir desse momento aquele deve considerar-se arguido num processo penal e da indicação e, se necessário, explicação dos direitos e deveres processuais referidos no artigo 61.º que por essa razão passam a caber-lhe.
 
-3 - A constituição de arguido implica a entrega, sempre que possível no próprio acto, de documento de que constem a identificação do processo e do defensor, se este tiver sido nomeado, e os direitos e deveres processuais referidos no artigo 61.º
+3 - A constituição de arguido feita por órgão de polícia criminal é comunicada à autoridade judiciária no prazo de 10 dias e por esta apreciada, em ordem à sua validação, no prazo de 10 dias.
 
-4 - A omissão ou violação das formalidades previstas nos números anteriores implica que as declarações prestadas pela pessoa visada não podem ser utilizadas como prova contra ela.
+4 - A constituição de arguido implica a entrega, sempre que possível no próprio acto, de documento de que constem a identificação do processo e do defensor, se este tiver sido nomeado, e os direitos e deveres processuais referidos no artigo 61.º
+
+5 - A omissão ou violação das formalidades previstas nos números anteriores implica que as declarações prestadas pela pessoa visada não podem ser utilizadas como prova.
+
+6 - A não validação da constituição de arguido pela autoridade judiciária não prejudica as provas anteriormente obtidas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1998-09-15

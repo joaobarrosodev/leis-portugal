@@ -18,11 +18,15 @@ g) Relatório social: informação sobre a inserção familiar e sócio-profissi
 
 h) Informação dos serviços de reinserção social: resposta a solicitações concretas sobre a situação pessoal, familiar, escolar, laboral ou social do arguido e, eventualmente, da vítima, elaborada por serviços de reinserção social, com o objectivo referido na alínea anterior, para os efeitos e nos casos previstos neste diploma.
 
-2 - Para efeitos do disposto no presente Código, apenas podem considerar-se como casos de terrorismo, criminalidade violenta ou altamente organizada as condutas que:
+i) 'Terrorismo' as condutas que integrarem os crimes de organização terrorista, terrorismo e terrorismo internacional;
 
-a) a) Integrarem os crimes previstos no artigo 299.º do Código Penal e nos artigos 2.º e 3.º da Lei n.º 52/2003, de 22 de agosto, ou
+j) 'Criminalidade violenta' as condutas que dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a 5 anos;
 
-b) Dolosamente se dirigirem contra a vida, a integridade física ou a liberdade das pessoas e forem puníveis com pena de prisão de máximo igual ou superior a cinco anos.
+l) 'Criminalidade especialmente violenta' as condutas previstas na alínea anterior puníveis com pena de prisão de máximo igual ou superior a 8 anos;
+
+m) 'Criminalidade altamente organizada' as condutas que integrarem crimes de associação criminosa, tráfico de pessoas, tráfico de armas, tráfico de estupefacientes ou de substâncias psicotrópicas, corrupção, tráfico de influência ou branqueamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 52/2003 - Diário da República n.º 193/2003, Série I-A de 2003-08-22](https://diariodarepublica.pt/dr/detalhe/lei/52-2003-656128), em vigor a partir de 2003-08-27
 

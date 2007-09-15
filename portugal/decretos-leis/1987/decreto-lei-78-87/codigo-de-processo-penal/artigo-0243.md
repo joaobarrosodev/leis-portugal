@@ -10,6 +10,8 @@ c) Tudo o que puderem averiguar acerca da identificação dos agentes e dos ofen
 
 2 - O auto de notícia é assinado pela entidade que o levantou e pela que o mandou levantar.
 
-3 - O auto de notícia é obrigatoriamente remetido ao Ministério Público no mais curto prazo e vale como denúncia.
+3 - O auto de notícia é obrigatoriamente remetido ao Ministério Público no mais curto prazo, que não pode exceder 10 dias, e vale como denúncia.
 
 4 - Nos casos de conexão, nos termos dos artigos 24.º e seguintes, pode levantar-se um único auto de notícia.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
