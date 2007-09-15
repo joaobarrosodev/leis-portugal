@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Lei penal relativa às violações do direito internacional humanitário
 
 ### Capítulo I — Disposições gerais
@@ -61,3 +63,9 @@
 [Artigo 17.º — Incitamento à guerra](anexo/artigo-0017.md)
 
 [Artigo 18.º — Recrutamento de mercenários](anexo/artigo-0018.md)
+
+### Capítulo III — Disposição comum
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
+
+[Artigo 19.º — Incapacidades](anexo/artigo-0019.md)
