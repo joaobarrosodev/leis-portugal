@@ -5,3 +5,5 @@
 2 - Antes de se pronunciar sobre a subsistência dos pressupostos da prisão preventiva de acordo com o artigo 213.º do Código de Processo Penal, o Ministério Público colherá do departamento competente da Polícia Judiciária a informação actualizada que possa interessar ao reexame daqueles pressupostos.
 
 3 - Quando o procedimento se reporte a um dos crimes referidos no n.º 1, é aplicável o disposto no n.º 3 do artigo 215.º do Código de Processo Penal.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
