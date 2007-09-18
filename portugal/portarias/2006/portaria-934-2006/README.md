@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-09-08 | Portaria n.º 934/2006 |
 | 2007-03-13 | leis-portugal (ato por identificar) |
+| 2007-09-18 | Portaria n.º 1165/2007 |
