@@ -6,7 +6,13 @@ Ouvido o Conselho Cinegético Municipal de Silves:
 
 Manda o Governo, pelos Ministros da Agricultura, do Desenvolvimento Rural e das Pescas e do Ambiente e do Ordenamento do Território, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de seis anos, renovável automaticamente por um único e igual período, à Associação de Caçadores do Monte da Oliveira, com o número de pessoa colectiva 505274132 e sede no cruzamento de São Marcos da Serra, Silves, a zona de caça associativa do Monte Branco (processo n.º 2754-DGF), englobando vários prédios rústicos sitos na freguesia de São Marcos da Serra, município de Silves, com a área de 418 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, à Associação de Caçadores do Monte da Oliveira, com o número de pessoa colectiva 505274132 e sede no cruzamento de São Marcos da Serra, Silves, a zona de caça associativa do Monte Branco (processo n.º 2754-DGF), englobando vários prédios rústicos sitos na freguesia de São Marcos da Serra, município de Silves, com a área de 418 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 1166/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1166-2007-640576), publicado em 2007-09-13.
+
+1.º-A A concessão de terrenos incluídos em áreas classificadas poderá terminar, sem direito a indemnização, sempre que sejam introduzidas novas condicionantes por planos especiais de ordenamento do território ou obtidos dados científicos que comprovem a incompatibilidade da actividade cinegética com a conservação da natureza até ao máximo de 10 % da área total da zona de caça.
+
+> Aditado pelo/a [Portaria n.º 1166/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1166-2007-640576), publicado em 2007-09-13.
 
 2.º A zona de caça associativa será obrigatoriamente sinalizada com tabuletas do modelo n.º 4 e sinal do modelo n.º 10, definidos na [Portaria n.º 1103/2000](https://diariodarepublica.pt/dr/detalhe/portaria/1103-2000-594974), de 23 de Novembro.
 
