@@ -1,0 +1,7 @@
+###### Artigo 37.º — Conteúdo documental
+
+1 - Os planos sectoriais estabelecem e justificam as opções e os objectivos sectoriais com incidência territorial e definem normas de execução, integrando as peças gráficas necessárias à representação da respectiva expressão territorial.
+
+2 - O plano sectorial referido no número anterior é acompanhado por um relatório que procede ao diagnóstico da situação territorial sobre a qual o instrumento de política sectorial intervém e à fundamentação técnica das opções e objectivos estabelecidos.
+
+3 - Sempre que seja necessário proceder à avaliação ambiental nos termos do artigo 3.º do Decreto-Lei n.º 232/2007, de 15 de Junho, o plano sectorial é acompanhado por um relatório ambiental, no qual se identificam, descrevem e avaliam os eventuais efeitos significativos no ambiente resultantes da aplicação do plano e as suas alternativas razoáveis que tenham em conta os objectivos e o âmbito de aplicação territorial respectivos.

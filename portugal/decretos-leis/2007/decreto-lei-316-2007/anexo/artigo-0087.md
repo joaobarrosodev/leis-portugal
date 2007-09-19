@@ -1,0 +1,11 @@
+###### Artigo 87.º — Objecto
+
+1 - O plano de urbanização concretiza, para uma determinada área do território municipal, a política de ordenamento do território e de urbanismo, fornecendo o quadro de referência para a aplicação das políticas urbanas e definindo a estrutura urbana, o regime de uso do solo e os critérios de transformação do território.
+
+2 - O plano de urbanização pode abranger:
+
+a) Qualquer área do território do município incluída em perímetro urbano por plano director municipal eficaz e ainda o solo rural complementar de um ou mais perímetros urbanos, que se revele necessário para estabelecer uma intervenção integrada de planeamento;
+
+b) Outras áreas do território municipal que, de acordo com os objectivos e prioridades estabelecidas no plano director municipal, possam ser destinadas a usos e funções urbanas, designadamente à localização de instalações ou parques industriais, logísticos ou de serviços ou à localização de empreendimentos turísticos e equipamentos e infra-estruturas associadas.
+
+3 - Sem prejuízo do disposto na alínea d) do artigo 88.º, o solo rural complementar referido na alínea a) do número anterior não pode ser objecto de reclassificação.

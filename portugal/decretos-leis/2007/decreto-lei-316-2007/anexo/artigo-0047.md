@@ -1,0 +1,15 @@
+###### Artigo 47.º — Acompanhamento e concertação
+
+1 - A elaboração técnica dos planos especiais de ordenamento do território é acompanhada por uma comissão de acompanhamento cuja composição deve traduzir a natureza dos interesses a salvaguardar e a relevância das implicações técnicas a considerar, integrando representantes de serviços e entidades da administração directa ou indirecta do Estado, das Regiões Autónomas, dos municípios e de outras entidades públicas cuja participação seja aconselhável no âmbito do acompanhamento da elaboração do plano.
+
+2 - Na elaboração dos planos especiais de ordenamento do território deve ser garantida a integração na comissão de acompanhamento das entidades às quais, em virtude das suas responsabilidades ambientais específicas, possam interessar os efeitos ambientais resultantes da aplicação do plano, as quais exercem na comissão as competências consultivas atribuídas pelos artigos 5.º e 7.º do Decreto-Lei n.º 232/2007, de 15 de Junho, e acompanham a elaboração do relatório ambiental.
+
+3 - O acompanhamento mencionado nos números anteriores será assíduo e continuado, devendo, no final dos trabalhos de elaboração, formalizar-se num parecer escrito assinado pelos representantes das entidades envolvidas com menção expressa da orientação defendida.
+
+4 - O parecer final da comissão integra a apreciação da proposta de plano e do relatório ambiental, considerando especificadamente a posição das entidades referidas no n.º 2.
+
+5 - No âmbito do parecer final, a posição da comissão de coordenação e desenvolvimento regional inclui obrigatoriamente a apreciação da articulação e coerência da proposta com os objectivos, princípios e regras aplicáveis ao território em causa, definidos por quaisquer outros instrumentos de gestão territorial eficazes.
+
+6 - É aplicável à comissão de acompanhamento dos planos especiais de ordenamento do território o disposto no artigo 75.º-B do presente diploma com as devidas adaptações.
+
+7 - São adoptados na elaboração dos planos especiais de ordenamento do território, com as necessárias adaptações, os mecanismos de concertação previstos no artigo 32.º

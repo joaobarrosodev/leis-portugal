@@ -1,0 +1,13 @@
+###### Artigo 56.º — Acompanhamento
+
+1 - A elaboração dos planos regionais de ordenamento do território é acompanhada por uma comissão consultiva, integrada por representantes das entidades e serviços da administração directa e indirecta do Estado que assegurem a prossecução dos interesses públicos relevantes, designadamente, em matéria de ordenamento do território, ambiente, conservação da natureza, habitação, economia, agricultura, florestas, obras públicas, transportes, comunicações, educação, saúde, segurança, protecção civil, desporto, cultura, dos municípios abrangidos, bem como de representantes dos interesses económicos, sociais, culturais e ambientais.
+
+2 - Na elaboração dos planos regionais de ordenamento do território deve ser garantida a integração na comissão consultiva das entidades às quais, em virtude das suas responsabilidades ambientais específicas, possam interessar os efeitos ambientais resultantes da aplicação do plano, as quais exercem na comissão as competências consultivas atribuídas pelos artigos 5.º e 7.º do Decreto-Lei n.º 232/2007, de 15 de Junho, e acompanham a elaboração do relatório ambiental.
+
+3 - A comissão fica obrigada a um acompanhamento assíduo e continuado dos trabalhos de elaboração do futuro plano, devendo, no final, apresentar um parecer escrito, assinado por todos os seus membros com menção expressa da orientação defendida, que se pronuncie sobre o cumprimento das normas legais e regulamentares aplicáveis e, ainda, sobre a adequação e conveniência das soluções propostas pela comissão de coordenação e desenvolvimento regional.
+
+4 - O parecer da comissão exprime a apreciação realizada pelas diversas entidades e integra a análise sobre o relatório ambiental, considerando especificadamente a posição das entidades referidas no n.º 2.
+
+5 - O parecer final da comissão acompanha a proposta de plano apresentada para aprovação ao Governo.
+
+6 - A composição e o funcionamento da comissão são regulados pela resolução do Conselho de Ministros que determina a elaboração do plano regional de ordenamento do território.
