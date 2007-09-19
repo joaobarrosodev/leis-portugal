@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ee6aa07e-ceed-4cce-9ecf-824a7a8d89d7.0018.02/DOC_1#ntc1-L_2007226PT.01001901-E0001) [JO L 262 de 27.9.1976, p. 169](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/22/CE da Comissão ([JO L 101 de 18.4.2007, p. 11](http://publications.europa.eu/resource/oj/JOL_2007_101_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/5cd05dfd-db96-4646-9c0d-7c7fc5c98281.0018.03/DOC_1#src.E0001)) JO L 262 de 27.9.1976, p. 169. Directiva com a última redacção que lhe foi dada pela Directiva 2007/22/CE da Comissão (JO L 101 de 18.4.2007, p. 11).
