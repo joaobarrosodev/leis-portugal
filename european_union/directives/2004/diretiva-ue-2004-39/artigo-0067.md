@@ -4,7 +4,7 @@ A Directiva 93/6/CEE é alterada do seguinte modo:
 
 1) O n.º 2 do artigo 2.º passa a ter a seguinte redacção:
 
-«2. Empresa de investimento: todas as instituições na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho[**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29), de 21 de Abril de 2004,**◄** relativa aos mercados de instrumentos financeiros ([^28^](http://publications.europa.eu/resource/cellar/54d04735-0181-43d5-abc1-124d7b6ed225.0017.03/DOC_1#E0033)), que estejam sujeitas aos requisitos estabelecidos na mesma directiva, com excepção das:
+«2. Empresa de investimento: todas as instituições na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho[**►C1**](http://publications.europa.eu/resource/celex/304L0039R%2802%29), de 21 de Abril de 2004,**◄** relativa aos mercados de instrumentos financeiros ([^35^](http://publications.europa.eu/resource/cellar/2317c986-6b3d-425f-9270-dec01d6b989d.0018.03/DOC_1#E0035)), que estejam sujeitas aos requisitos estabelecidos na mesma directiva, com excepção das:
 
 a) Instituições de crédito;
 
@@ -26,7 +26,7 @@ b) Um seguro de responsabilidade civil profissional que abranja todo o territór
 
 c) Uma combinação de capital inicial e de seguro de responsabilidade civil profissional numa forma que resulte num grau de cobertura equivalente ao previsto nas alíneas a) ou b).
 
-Os montantes referidos no presente número devem ser revistos periodicamente pela Comissão por forma a ter em conta a evolução do Índice Europeu de Preços no Consumidor, tal como publicado pelo Eurostat, de acordo e em simultâneo com os ajustamentos introduzidos por força do n.o 7 do artigo 4.o da Directiva 2002/92/CE do Parlamento Europeu e do Conselho, de 9 de Dezembro de 2002, relativa à mediação de seguros ([^29^](http://publications.europa.eu/resource/cellar/54d04735-0181-43d5-abc1-124d7b6ed225.0017.03/DOC_1#E0034)).
+Os montantes referidos no presente número devem ser revistos periodicamente pela Comissão por forma a ter em conta a evolução do Índice Europeu de Preços no Consumidor, tal como publicado pelo Eurostat, de acordo e em simultâneo com os ajustamentos introduzidos por força do n.o 7 do artigo 4.o da Directiva 2002/92/CE do Parlamento Europeu e do Conselho, de 9 de Dezembro de 2002, relativa à mediação de seguros ([^36^](http://publications.europa.eu/resource/cellar/2317c986-6b3d-425f-9270-dec01d6b989d.0018.03/DOC_1#E0036)).
 
 4–B. Quando uma empresa de investimento referida na alínea c) do ponto 2) do artigo 2.º também estiver registada nos termos da Directiva 2002/92/CE, terá de cumprir os requisitos previstos no n.º 3 do artigo 4.º dessa directiva, devendo além disso ter:
 
