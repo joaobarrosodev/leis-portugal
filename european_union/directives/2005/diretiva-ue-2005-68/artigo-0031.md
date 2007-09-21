@@ -1,6 +1,8 @@
-###### Artigo 31.º — Funções dos auditores
+###### Artigo 31.º
 
-1. Os Estados-Membros devem prever pelo menos que qualquer pessoa autorizada nos termos da Directiva 84/253/CEE [([^19])](http://publications.europa.eu/resource/cellar/48ca8dc6-482d-4b8c-a36c-27d43a78cb12.0017.03/DOC_1#ntr19-L_2005323PT.01000101-E0019) que exerça numa empresa de resseguros as funções descritas no artigo 51.º da Directiva 78/660/CEE [([^20])](http://publications.europa.eu/resource/cellar/48ca8dc6-482d-4b8c-a36c-27d43a78cb12.0017.03/DOC_1#ntr20-L_2005323PT.01000101-E0020), no artigo 37.º da Directiva 83/349/CEE ou no artigo 31.º da Directiva 85/611/CEE [([^21])](http://publications.europa.eu/resource/cellar/48ca8dc6-482d-4b8c-a36c-27d43a78cb12.0017.03/DOC_1#ntr21-L_2005323PT.01000101-E0021), ou quaisquer outras funções legais, tem a obrigação de comunicar sem demora às autoridades competentes qualquer facto ou decisão respeitante a essa empresa de que tenha tido conhecimento no desempenho das suas funções e que seja susceptível de:
+Funções dos auditores
+
+1. Os Estados-Membros devem prever pelo menos que qualquer pessoa autorizada nos termos da Directiva 84/253/CEE ([^23^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0023)) que exerça numa empresa de resseguros as funções descritas no artigo 51.º da Directiva 78/660/CEE ([^24^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0024)), no artigo 37.º da Directiva 83/349/CEE ou no artigo 31.º da Directiva 85/611/CEE ([^25^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0025)), ou quaisquer outras funções legais, tem a obrigação de comunicar sem demora às autoridades competentes qualquer facto ou decisão respeitante a essa empresa de que tenha tido conhecimento no desempenho das suas funções e que seja susceptível de:
 
 a) Constituir uma violação material das disposições legislativas, regulamentares e administrativas que estabelecem as condições de autorização ou regem especificamente o exercício da actividade das empresas de seguros e de resseguros;
 

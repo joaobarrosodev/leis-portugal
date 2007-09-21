@@ -1,4 +1,6 @@
-###### Artigo 56.º — Medidas de execução
+###### Artigo 56.º
+
+Medidas de execução
 
 Serão aprovadas, nos termos do n.º 2 do artigo 55.º, as seguintes medidas de execução da presente directiva:
 
@@ -10,4 +12,6 @@ c) Reforço até 50% dos montantes de prémios ou de sinistros utilizados para o
 
 d) Alteração do montante mínimo do fundo de garantia previsto no n.º 2 do artigo 40.º, a fim de ter em conta a evolução económica e financeira;
 
-e) Clarificação das definições constantes do artigo 2.º, a fim de garantir a aplicação uniforme da presente directiva em toda a Comunidade.
+e) Clarificação das definições constantes do artigo 2.º, a fim de garantir a aplicação uniforme da presente directiva em toda a Comunidade;
+
+f) Ajustamentos dos critérios enunciados no n.º 1 do artigo 19.º-A, a fim de ter em conta a evolução futura e assegurar uma aplicação uniforme da presente directiva.
