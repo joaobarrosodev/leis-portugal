@@ -1,6 +1,6 @@
 ###### Artigo 13.º
 
-1. O artigo 20.º da Directiva 73/239/CEE passa a ter a seguinte redacção:
+O artigo 20.º da Directiva 73/239/CEE passa a ter a seguinte redacção:
 
 1. Se uma empresa não cumprir o disposto no artigo 15.º, a autoridade competente do Estado-membro de origem da empresa pode, após ter informado da sua intenção as autoridades competentes dos Estados-membros onde se situam os riscos, proibir a livre cessão dos activos.
 

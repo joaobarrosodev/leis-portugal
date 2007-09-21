@@ -2,7 +2,7 @@
 
 1. É revogado o artigo 22.º da Directiva 88/357/CEE.
 
-Cada empresa de seguros deve comunicar à autoridade competente do Estado-membro de origem, separadamente para as operações efectuadas em regime de estabelecimento e para as operações efectuadas em regime de livre prestação de serviços, o montante dos prémios, dos sinistros e das comissões, sem dedução do resseguro, por Estado-membro e por grupo de ramos, bem como, no caso do ramo 10 do ponto A do anexo à Directiva 73/239/CEE, com exclusão da responsabilidade do transportador, a frequência e custo médio dos sinistros.
+2. Cada empresa de seguros deve comunicar à autoridade competente do Estado-membro de origem, separadamente para as operações efectuadas em regime de estabelecimento e para as operações efectuadas em regime de livre prestação de serviços, o montante dos prémios, dos sinistros e das comissões, sem dedução do resseguro, por Estado-membro e por grupo de ramos, bem como, no caso do ramo 10 do ponto A do anexo à Directiva 73/239/CEE, com exclusão da responsabilidade do transportador, a frequência e custo médio dos sinistros.
 
 Os grupos de ramos são definidos do seguinte modo:
 

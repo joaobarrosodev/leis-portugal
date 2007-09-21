@@ -14,4 +14,6 @@ As adaptações técnicas seguintes, a introduzir às directivas 73/239/CEE e 88
 
 — alteração da flexibilização das regras da congruência, previstas no anexo I da Directiva 88/357/CEE, de modo a tomar em conta o desenvolvimento de novos instrumentos de cobertura do risco de câmbio ou dos progressos no sentido da União Económica e Monetária,
 
-— clarificação das definições, no sentido de garantir a aplicação uniforme das directivas 73/239/CEE e 88/357/CEE, bem como da presente directiva, em toda a Comunidade.
+— clarificação das definições, no sentido de garantir a aplicação uniforme das directivas 73/239/CEE e 88/357/CEE, bem como da presente directiva, em toda a Comunidade,
+
+— ajustamentos dos critérios enunciados no n.º 1 do artigo 15.º-B, a fim de tomar em conta a evolução futura e assegurar uma aplicação uniforme da presente directiva.
