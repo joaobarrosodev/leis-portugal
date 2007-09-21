@@ -10,10 +10,6 @@ Se, em circunstâncias excepcionais, a autoridade competente considerar que a po
 
 A autoridade competente pode, além disso, restringir ou proibir a livre cessão dos activos da empresa de seguros. Informará desse facto as autoridades dos Estados-Membros em cujo território a empresa de seguros exerce a sua actividade, as quais, a seu pedido, tomarão idênticas disposições.
 
-4. Os Estados-Membros devem assegurar-se de que as respectivas autoridades competentes tenham poderes para impor uma diminuição da redução, baseada em resseguros, da margem de solvência determinada de acordo com o artigo 28.º sempre que:
-
-a) A natureza ou a qualidade dos contratos de resseguro tenham sofrido alterações significativas desde o último exercício financeiro;
-
-b) For inexistente ou limitada a transferência de riscos decorrente dos contratos de resseguro.
+4. Nos casos previstos nos n.os 1, 2 e 3, as autoridades competentes podem tomar quaisquer outras medidas adequadas à salvaguarda dos interesses dos segurados.
 
 5. A pedido do Estado-Membro de origem da empresa, nos casos previstos nos n.^os^ 1, 2 e 3, cada Estado-Membro adoptará as disposições necessárias para poder proibir, segundo a sua legislação nacional, a livre cessão dos activos localizados no seu território, cabendo ao Estado-Membro de origem da empresa de seguros indicar os activos que devem ser objecto de tais medidas.

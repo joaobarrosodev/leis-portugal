@@ -1,6 +1,6 @@
 ###### Artigo 65.º — Procedimento do Comité
 
-1. A Comissão é assistida pelo Comité Europeu dos Seguros e Pensões Complementares de Reforma criado pela Decisão 2004/9/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/e33cffed-917d-493f-96f1-77b534736a47.0017.03/DOC_1#E0024)).
+1. A Comissão é assistida pelo Comité Europeu dos Seguros e Pensões Complementares de Reforma criado pela Decisão 2004/9/CE da Comissão ([^31^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#E0031)).
 
 2. Sempre que se faça referência ao presente número são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 

@@ -12,14 +12,14 @@ d) Previsões relativas aos meios financeiros destinados a garantir os compromis
 
 e) A política geral de resseguro.
 
-2. Sempre que os direitos dos tomadores de seguros estiverem em risco em virtude da deterioração da posição financeira da empresa, os Estados-Membros asseguram que as autoridades competentes tenham poderes para obrigar as empresas de seguros a ter uma margem de solvência exigida superior, a fim de assegurar o respeito dos requisitos em matéria de solvência por parte da empresa de seguros num futuro próximo. O nível mais elevado desta margem de solvência exigida basear-se-á no plano de reequilíbrio da situação financeira previsto no n.o 1.
+2. Sempre que os direitos dos tomadores de seguros estiverem em risco em virtude da deterioração da posição financeira da empresa, os Estados-Membros asseguram que as autoridades competentes tenham poderes para obrigar as empresas de seguros a ter uma margem de solvência exigida superior, a fim de assegurar o respeito dos requisitos em matéria de solvência por parte da empresa de seguros num futuro próximo. O nível mais elevado desta margem de solvência exigida basear-se-á no plano de reequilíbrio da situação financeira previsto no n.º 1.
 
 3. Os Estados-Membros asseguram que as autoridades competentes tenham poderes para reavaliar para valores inferiores todos os elementos elegíveis para efeitos da margem de solvência disponível, em especial, se se verificar uma alteração significativa do valor de mercado destes elementos desde o final do último exercício.
 
-4. Os Estados-Membros asseguram que as autoridades competentes tenham poderes para impor uma diminuição da redução, baseada em resseguros, da margem de solvência determinada de acordo com o artigo 28.o, sempre que:
+4. Os Estados-Membros devem assegurar-se de que as respectivas autoridades competentes tenham poderes para impor uma diminuição da redução, baseada em resseguros, da margem de solvência determinada de acordo com o artigo 28.º sempre que:
 
-a) A natureza dos contratos de resseguro ou respectiva fiabilidade tiverem sido alterados de modo significativo desde o último exercício;
+a) A natureza ou a qualidade dos contratos de resseguro tenham sofrido alterações significativas desde o último exercício financeiro;
 
-b) For inexistente ou insignificante a transferência de risco no quadro do contrato de resseguro.
+b) For inexistente ou limitada a transferência de riscos decorrente dos contratos de resseguro.
 
-5. Quando as autoridades competentes tenham requerido um plano de saneamento financeiro da empresa de seguros, nos termos do n.o 1, devem abster-se de conceder a autorização, nos termos do n.o 1 do artigo 14.o, do segundo parágrafo do n.o 3 do artigo 40.o e da alínea a) do n.o 1 do artigo 42.o, enquanto entenderem que os direitos dos tomadores de seguros se encontram em risco, na acepção do n.o 1.
+5. Quando as autoridades competentes tenham requerido um plano de saneamento financeiro da empresa de seguros, nos termos do n.º 1, devem abster-se de conceder a autorização, nos termos do n.º 1 do artigo 14.º, do segundo parágrafo do n.º 3 do artigo 40.º e da alínea a) do n.º 1 do artigo 42.º, enquanto entenderem que os direitos dos tomadores de seguros se encontram em risco, na acepção do n.º 1.
