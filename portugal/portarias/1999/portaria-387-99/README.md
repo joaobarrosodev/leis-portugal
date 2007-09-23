@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-09-22 | leis-portugal (ato por identificar) |
+| 2007-09-23 | Portaria n.º 472/2007 - 2.ª Série |

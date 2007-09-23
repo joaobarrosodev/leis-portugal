@@ -31,3 +31,5 @@ d) EN 118, entre a intersecção com a EN 2 e a intersecção com o IP 2;
 e) EN 121, entre Ferreira do Alentejo e Beja;
 
 f) EN 260, entre Beja e Vila Verde de Ficalho.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

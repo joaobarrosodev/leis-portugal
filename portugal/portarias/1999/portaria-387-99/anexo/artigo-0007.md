@@ -13,3 +13,5 @@ a) Uma luz rotativa de cor amarela colocada no tejadilho, com as característica
 b) Um painel com a inscrição «Transporte de grandes dimensões» colocado no tejadilho, visível em ambos os sentidos de trânsito, com dimensões mínimas de 1000 mm x 300 mm, devendo possuir sistema de iluminação, a ser utilizado sempre que, nos termos do artigo 59.º do Código da Estrada, seja obrigatório o uso de dispositivos de sinalização luminosa e de iluminação.
 
 3 - Nos casos previstos na alínea a) do n.º 2 do artigo 5.º não é obrigatório o acompanhamento por carro piloto se o pronto-socorro estiver equipado com a luz a que se refere a alínea a) do número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

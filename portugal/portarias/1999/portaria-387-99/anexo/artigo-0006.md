@@ -15,3 +15,5 @@ b) A altura do veículo ou conjunto, ou do veículo ou conjunto com carga, ultra
 c) O peso bruto do veículo ou conjunto, ou do veículo ou conjunto com carga, ultrapasse o peso bruto fixado na Portaria n.º 1092/97, de 3 de Novembro, ou o peso bruto constante do livrete, se este for inferior.
 
 3 - Na situação referida na alínea c) do número anterior, o limite máximo permitido é o que consta no livrete do veículo.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

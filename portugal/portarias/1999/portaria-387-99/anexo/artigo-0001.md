@@ -9,3 +9,5 @@ b) Que transportem objectos indivisíveis que excedam os limites da respectiva c
 c) Que transportem objectos indivisíveis cujo peso bruto exceda os limites fixados na portaria a que se refere a alínea a).
 
 2 - O disposto no presente diploma é também aplicável à circulação de máquinas agrícolas e industriais e de comboios turísticos.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

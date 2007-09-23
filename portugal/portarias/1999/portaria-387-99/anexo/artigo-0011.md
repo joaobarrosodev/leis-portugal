@@ -15,3 +15,5 @@ c) Com luzes delimitadoras, sempre que seja obrigatória a utilização de dispo
 4 - O painel P1, cujo modelo consta do anexo I ao presente Regulamento, é constituído por três faixas longitudinais de igual largura, as duas extremas de cor amarela e a central de cor prateada, em material retrorreflector.
 
 5 - O painel P2, cujo modelo consta do anexo II ao presente Regulamento, é constituído por um fundo de cor branca e faixas de cor vermelha, em material retrorreflector.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

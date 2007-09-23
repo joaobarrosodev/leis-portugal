@@ -59,3 +59,5 @@ v) EN 222, entre Vila Nova de Gaia e a barragem de Crestuma-Lever;
 x) EN 247, entre Cascais e Carvoeira;
 
 z) EN 366, entre o nó de Aveiras de Cima e Alcoentre, e variante àquela estrada, entre Alcoentre e Quebradas (ligação com o IC 2).
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

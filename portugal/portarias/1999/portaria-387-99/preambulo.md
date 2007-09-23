@@ -11,3 +11,5 @@ Manda o Governo, pelo Ministro da Administração Interna, o seguinte:
 2.º São revogadas as Portarias n.os 1025/89, de 24 de Novembro, e 980/91, de 24 de Setembro.
 
 3.º A presente portaria entra em vigor 30 dias após a sua publicação.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.

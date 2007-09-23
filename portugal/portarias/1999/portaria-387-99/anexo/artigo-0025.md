@@ -23,3 +23,5 @@ Em altura, 4,5 m a contar do solo.
 2 - Os veículos a que se refere a alínea b) do número anterior estão dispensados do uso do painel P2, devendo os limites da carga ser sinalizados com o painel P1 ou com luzes delimitadoras.
 
 3 - Nos casos previstos no n.º 1 do artigo 5.º, sempre que o conjunto circule sem carga ou esta se possa conter nos limites da caixa do veículo, o conjunto não pode exceder os limites fixados na Portaria n.º 1092/97, de 3 de Novembro.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 472/2007 - Diário da República n.º 119/2007, Série II de 2007-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/472-2007-1751988), em vigor a partir de 2007-09-23.
