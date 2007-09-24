@@ -7,3 +7,5 @@
 3 - A ratificação pode ser parcial, aproveitando apenas à parte conforme com as normas legais e regulamentares vigentes e com os instrumentos de gestão territorial.
 
 4 - A ratificação dos planos intermunicipais de ordenamento do território é feita por resolução do Conselho de Ministros.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24

@@ -4,10 +4,16 @@
 
 2 - Exceptuam-se do disposto no número anterior:
 
-a) As alterações previstas no artigo 97.º;
+a) As alterações por adaptação previstas no artigo 97.º e as rectificações previstas no artigo 97.º-A;
 
-b) A possibilidade de alteração resultante de circunstâncias excepcionais, designadamente em situações de calamidade pública ou de alteração substancial das condições económicas, sociais, culturais e ambientais que fundamentaram as opções definidas no plano;
+b) As alterações simplificadas previstas no artigo 97.º-B;
 
-c) As alterações resultantes de situações de interesse público não previstas nas opções do plano, reconhecidas por despacho do Ministro das Cidades, Ordenamento do Território e Ambiente e do ministro competente em razão da matéria, designadamente decorrentes da necessidade de instalação de infra-estruturas de produção e transporte de energias renováveis, de infra-estruturas rodoviárias, de redes de saneamento básico e de abastecimento de água, do Programa Especial de Realojamento, da reconversão das áreas urbanas de génese ilegal e em matéria de Reserva Ecológica Nacional e de Reserva Agrícola Nacional.
+c) A possibilidade de alteração resultante de circunstâncias excepcionais, designadamente em situações de calamidade pública ou de alteração substancial das condições económicas, sociais, culturais e ambientais que fundamentaram as opções definidas no plano;
+
+d) As alterações resultantes de situações de interesse público não previstas nas opções do plano reconhecidas por despacho do membro do Governo responsável pelo ordenamento do território e do ministro competente em razão da matéria, designadamente decorrentes da necessidade de instalação de infra-estruturas de produção e transporte de energias renováveis, de infra-estruturas rodoviárias, de redes de saneamento básico e de abastecimento de água, de acções de realojamento, da reconversão de áreas urbanas de génese ilegal e as relativas à reserva ecológica e reserva agrícola nacionais, bem como da classificação de monumentos, conjuntos e sítios;
+
+e) As alterações aos planos de ordenamento de áreas protegidas decorrentes de alterações dos limites da área protegida respectiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

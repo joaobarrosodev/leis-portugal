@@ -18,6 +18,10 @@
 
 [Artigo 6.º — Direito de participação](artigo-0006.md)
 
+[Artigo 6.º-A — Contratualização](artigo-0006-a.md)
+
+[Artigo 6.º-B — Procedimento concursal](artigo-0006-b.md)
+
 [Artigo 7.º — Garantias dos particulares](artigo-0007.md)
 
 #### Secção II — Interesses públicos com expressão territorial
@@ -98,7 +102,7 @@
 
 [Artigo 38.º — Elaboração](artigo-0038.md)
 
-[Artigo 39.º — Acompanhamento e concertação](artigo-0039.md)
+[Artigo 39.º — Acompanhamento](artigo-0039.md)
 
 [Artigo 40.º — Participação](artigo-0040.md)
 
@@ -184,6 +188,12 @@
 
 [Artigo 75.º — Acompanhamento](artigo-0075.md)
 
+[Artigo 75.º-A — Acompanhamento dos planos directores municipais](artigo-0075-a.md)
+
+[Artigo 75.º-B — Comissão de acompanhamento](artigo-0075-b.md)
+
+[Artigo 75.º-C — Acompanhamento dos planos de urbanização e dos planos de pormenor](artigo-0075-c.md)
+
 [Artigo 76.º — Concertação](artigo-0076.md)
 
 [Artigo 77.º — Participação](artigo-0077.md)
@@ -226,7 +236,13 @@
 
 [Artigo 91.º — Conteúdo material](artigo-0091.md)
 
+[Artigo 91.º-A — Modalidades específicas](artigo-0091-a.md)
+
 [Artigo 92.º — Conteúdo documental](artigo-0092.md)
+
+[Artigo 92.º-A — Efeitos registais](artigo-0092-a.md)
+
+[Artigo 92.º-B — Taxas e obras de urbanização](artigo-0092-b.md)
 
 #### Secção V — Dinâmica
 
@@ -238,7 +254,11 @@
 
 [Artigo 96.º — Procedimento](artigo-0096.md)
 
-[Artigo 97.º — Alterações sujeitas a regime simplificado](artigo-0097.md)
+[Artigo 97.º — Alteração por adaptação](artigo-0097.md)
+
+[Artigo 97.º-A — Rectificação](artigo-0097-a.md)
+
+[Artigo 97.º-B — Alteração simplificada](artigo-0097-b.md)
 
 [Artigo 98.º — Revisão dos instrumentos de planeamento territorial e dos instrumentos de natureza especial](artigo-0098.md)
 
@@ -286,7 +306,7 @@
 
 #### Secção II — Suspensão de concessão de licenças
 
-[Artigo 117.º](artigo-0117.md)
+[Artigo 117.º — Suspensão de procedimentos](artigo-0117.md)
 
 ### Capítulo V — Execução, compensação e indemnização
 
@@ -372,9 +392,11 @@
 
 [Artigo 149.º — Outros meios de publicidade](artigo-0149.md)
 
-[Artigo 150.º — Registo e consulta](artigo-0150.md)
+[Artigo 150.º — Depósito e consulta](artigo-0150.md)
 
-[Artigo 151.º — Instrução dos pedidos de publicação e registo](artigo-0151.md)
+[Artigo 151.º — Instrução dos pedidos de depósito](artigo-0151.md)
+
+[Artigo 151.º-A — Informação e divulgação](artigo-0151-a.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
 

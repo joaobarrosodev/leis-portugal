@@ -1,7 +1,11 @@
 ###### Artigo 84.º — Objecto
 
-1 - O plano director municipal estabelece o modelo de estrutura espacial do território municipal, constituindo uma síntese da estratégia de desenvolvimento e ordenamento local prosseguida, integrando as opções de âmbito nacional e regional com incidência na respectiva área de intervenção.
+1 - O plano director municipal estabelece a estratégia de desenvolvimento territorial, a política municipal de ordenamento do território e de urbanismo e as demais políticas urbanas, integra e articula as orientações estabelecidas pelos instrumentos de gestão territorial de âmbito nacional e regional e estabelece o modelo de organização espacial do território municipal.
 
-2 - O modelo de estrutura espacial do território municipal assenta na classificação do solo e desenvolve-se através da qualificação do mesmo.
+2 - O plano director municipal é um instrumento de referência para a elaboração dos demais planos municipais de ordenamento do território e para o estabelecimento de programas de acção territorial, bem como para o desenvolvimento das intervenções sectoriais da administração do Estado no território do município, em concretização do princípio da coordenação das respectivas estratégias de ordenamento territorial.
 
-3 - O plano director municipal é de elaboração obrigatória.
+3 - O modelo de organização espacial do território municipal tem por base a classificação e a qualificação do solo.
+
+4 - O plano director municipal é de elaboração obrigatória.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24

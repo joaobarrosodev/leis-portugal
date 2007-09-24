@@ -1,10 +1,10 @@
 ###### Artigo 85.º — Conteúdo material
 
-O plano director municipal define um modelo de organização municipal do território nomeadamente estabelecendo:
+1 - O plano director municipal define um modelo de organização municipal do território nomeadamente estabelecendo:
 
 a) A caracterização económica, social e biofísica, incluindo da estrutura fundiária da área de intervenção;
 
-b) A definição e caracterização da área de intervenção identificando as redes urbana, viária, de transportes e de equipamentos de educação, de saúde, de abastecimento público e de segurança, bem como os sistemas de telecomunicações, de abastecimento de energia, de captação, de tratamento e abastecimento de água, de drenagem e tratamento de efluentes e de recolha, depósito e tratamento de resíduos;
+b) A definição e caracterização da área de intervenção, identificando as redes urbana, viária, de transportes e de equipamentos de educação, de saúde, de abastecimento público e de segurança, bem como os sistemas de telecomunicações, de abastecimento de energia, de captação, de tratamento e abastecimento de água, de drenagem e tratamento de efluentes e de recolha, depósito e tratamento de resíduos;
 
 c) A definição dos sistemas de protecção dos valores e recursos naturais, culturais, agrícolas e florestais, identificando a estrutura ecológica municipal;
 
@@ -41,5 +41,13 @@ s) Os critérios de perequação compensatória de benefícios e encargos decorr
 t) A articulação do modelo de organização municipal do território com a disciplina consagrada nos demais instrumentos de gestão territorial aplicáveis;
 
 u) O prazo de vigência e as condições de revisão.
+
+2 - Na ausência dos índices, parâmetros e indicadores de natureza supletiva a que alude a alínea j) do número anterior para áreas sujeitas à elaboração de plano de urbanização ou de plano de pormenor, são aplicáveis às operações urbanísticas a realizar em zona urbana consolidada, como tal identificada no plano, os índices, parâmetros e indicadores de referência, nas seguintes condições:
+
+a) Tenha decorrido o prazo de cinco anos sobre a data de entrada em vigor do plano director municipal, sem que haja sido aprovado o plano de urbanização ou o plano de pormenor;
+
+b) Os índices e parâmetros de referência estabelecidos no plano director municipal definam os usos e a cércea máxima a observar, bem como os indicadores relativos à definição da rede viária e do estacionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

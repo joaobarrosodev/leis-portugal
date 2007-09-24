@@ -1,7 +1,9 @@
 ###### Artigo 78.º — Parecer final da comissão de coordenação e desenvolvimento regional
 
-1 - Concluída a versão final, a proposta dos planos municipais de ordenamento do território é objecto de parecer da comissão de coordenação e desenvolvimento regional.
+1 - Concluído o projecto de versão final do plano director municipal, este é enviado à comissão de coordenação e desenvolvimento regional territorialmente competente, a qual pode emitir parecer no prazo de 10 dias, improrrogáveis, a notificar, sendo o caso, à câmara municipal e à assembleia municipal.
 
-2 - O parecer da comissão de coordenação e desenvolvimento regional incide sobre a conformidade com as disposições legais e regulamentares vigentes, bem como sobre a articulação e coerência da proposta com os objectivos, princípios e regras aplicáveis no município, definidos por quaisquer outros instrumentos de gestão territorial eficazes.
+2 - O parecer referido no número anterior, quando emitido, não possui carácter vinculativo e incide apenas sobre a conformidade com as disposições legais e regulamentares vigentes e a compatibilidade ou conformidade com os instrumentos de gestão territorial eficazes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

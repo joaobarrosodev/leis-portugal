@@ -4,7 +4,7 @@
 
 2 - Em área para a qual tenha sido decidida, por deliberação da assembleia municipal, a suspensão de um plano municipal de ordenamento do território são estabelecidas medidas preventivas nos termos do n.º 4 do artigo 100.º
 
-3 - O estabelecimento de medidas preventivas por motivo de revisão e alteração de um plano determina a suspensão da eficácia deste, na área abrangida por aquelas medidas.
+3 - O estabelecimento de medidas preventivas por motivo de revisão ou alteração de um plano determina a suspensão da eficácia deste na área abrangida por aquelas medidas e, ainda, sob proposta da câmara municipal à assembleia municipal, a suspensão dos demais planos municipais de ordenamento do território em vigor na mesma área, nos casos em que assim se justifique.
 
 4 - As medidas preventivas podem consistir na proibição, na limitação ou na sujeição a parecer vinculativo das seguintes acções:
 
@@ -27,5 +27,7 @@ e) Derrube de árvores em maciço ou destruição do solo vivo e do coberto vege
 8 - Quando as medidas preventivas envolvam a sujeição a parecer vinculativo, o órgão competente para o seu estabelecimento determinará quais as entidades a consultar.
 
 9 - Para salvaguardar situações excepcionais de reconhecido interesse nacional ou regional e garantir a elaboração dos planos especiais de ordenamento do território, o Governo pode estabelecer medidas preventivas e zonas de defesa e controlo urbano nos termos definidos na Lei dos Solos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11

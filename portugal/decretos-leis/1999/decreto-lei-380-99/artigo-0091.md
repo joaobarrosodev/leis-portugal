@@ -1,10 +1,10 @@
 ###### Artigo 91.º — Conteúdo material
 
-1 - Sem prejuízo da necessária adaptação à especificidade da modalidade adoptada, o plano de pormenor estabelece, nomeadamente:
+1 - O plano de pormenor deve adoptar o conteúdo material apropriado às condições da área territorial a que respeita e aos objectivos previstos nos termos de referência e na deliberação municipal que determinou a sua elaboração, estabelecendo nomeadamente:
 
 a) A definição e caracterização da área de intervenção identificando, quando se justifique, os valores culturais e naturais a proteger;
 
-b) A situação fundiária da área de intervenção procedendo, quando necessário, à sua transformação;
+b) As operações de transformação fundiária necessárias e a definição das regras relativas às obras de urbanização;
 
 c) O desenho urbano, exprimindo a definição dos espaços públicos, de circulação viária e pedonal, de estacionamento bem como do respectivo tratamento, alinhamentos, implantações, modelação do terreno, distribuição volumétrica, bem como a localização dos equipamentos e zonas verdes;
 
@@ -14,22 +14,22 @@ e) Indicadores relativos às cores e materiais a utilizar;
 
 f) As operações de demolição, conservação e reabilitação das construções existentes;
 
-g) A estruturação das acções de perequação compensatória a desenvolver na área de intervenção;
+g) As regras para a ocupação e gestão dos espaços públicos;
 
-h) A identificação do sistema de execução a utilizar na área de intervenção.
+h) A implantação das redes de infra-estruturas, com delimitação objectiva das áreas a elas afectas;
 
-2 - O plano de pormenor pode ainda, por deliberação da câmara municipal, adoptar uma das seguintes modalidades simplificadas:
+i) Os critérios de inserção urbanística e o dimensionamento dos equipamentos de utilização colectiva e a respectiva localização no caso dos equipamentos públicos;
 
-a) Projecto de intervenção em espaço rural;
+j) A identificação dos sistemas de execução do plano e a programação dos investimentos públicos associados, bem como a sua articulação com os investimentos privados;
 
-b) Plano de edificação em área dotada de rede viária, caracterizando os volumes a edificar com definição dos indicadores e parâmetros urbanísticos a utilizar;
+l) A estruturação das acções de perequação compensatória.
 
-c) Plano de conservação, reconstrução e reabilitação urbana, designadamente de zonas históricas ou de áreas críticas de recuperação e reconversão urbanística;
-
-d) Plano de alinhamento e cércea, definindo a implantação da fachada face à via pública;
-
-e) Projecto urbano, definindo a forma e o conteúdo arquitectónico a adoptar em área urbana delimitada, estabelecendo a relação com o espaço envolvente.
+2 - (Revogado.)
 
 3 - O plano de pormenor relativo a área não abrangida por plano de urbanização, incluindo as intervenções em solo rural, procede à prévia explicitação do zonamento com base na disciplina consagrada no plano director municipal.
+
+> Nota: [Artigo 4.º, Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219) O presente artigo mantém-se em vigor quanto às modalidades simplificadas de plano de pormenor previstas no seu n.º 2, em relação aos planos cuja elaboração haja sido deliberada pela câmara municipal até 24 de setembro de 2007.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 310/2003 - Diário da República n.º 284/2003, Série I-A de 2003-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2003-429407), em vigor a partir de 2003-12-11
