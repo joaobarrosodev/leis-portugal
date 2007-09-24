@@ -8,7 +8,9 @@ Manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do
 
 1.º Pela presente portaria é criada a zona de caça municipal de Ferrarias (processo n.º 4054-DGRF), pelo período de seis anos, e transferida a sua gestão para a Associação Valezinense de Caça e Pesca, com o número de pessoa colectiva 506769615 e com sede em 6270-621 Valezim.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante sitos nas freguesias de Alvoco da Serra, Cabeça, Loriga, Teixeira e Vide, município de Seia, com a área de 5167 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos nas freguesias de Alvoco da Serra, Cabeça, Loriga, Teixeira e Vide, município de Seia, com a área de 5148 ha.
+
+> Alterado pelo/a [Portaria n.º 1204/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1204-2007-642208), publicado em 2007-09-19.
 
 3.º De acordo com o estabelecido no artigo 15.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
