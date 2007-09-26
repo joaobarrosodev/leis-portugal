@@ -1,5 +1,7 @@
-###### Artigo 23.º — Modificação oficiosa da decisão
+###### Artigo 23.º — Modificação da decisão
 
-1 - Se, antes da publicação de um despacho, se reconhecer que este deve ser modificado, o processo é submetido a despacho superior, com informação dos factos de que tenha havido conhecimento e que aconselhem a revogação da decisão proferida.
+1 - 1 - Se no prazo de dois meses após a publicação de um despacho se reconhecer que este deve ser modificado, o processo é submetido a despacho superior, com informação dos factos de que tenha havido conhecimento e que aconselhem a revogação da decisão proferida.
 
 2 - Entende-se por despacho superior aquele que é proferido por superior hierárquico de quem, efectivamente, assinou a decisão a modificar.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051)

@@ -23,3 +23,5 @@ Finalmente, refira-se que a nova dinâmica administrativa que este Código veicu
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 17/2002, de 15 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27

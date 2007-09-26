@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DA PROPRIEDADE INDUSTRIAL
 
 ## Título I — Parte geral
@@ -86,7 +88,7 @@
 
 [Artigo 22.º — Formalidades subsequentes](anexo/artigo-0022.md)
 
-[Artigo 23.º — Modificação oficiosa da decisão](anexo/artigo-0023.md)
+[Artigo 23.º — Modificação da decisão](anexo/artigo-0023.md)
 
 [Artigo 24.º — Fundamentos gerais de recusa](anexo/artigo-0024.md)
 
@@ -124,6 +126,8 @@
 
 ### Capítulo V — Recurso
 
+## SUBCAPÍTULO I — Recurso judicial
+
 [Artigo 39.º — Decisões que admitem recurso](anexo/artigo-0039.md)
 
 [Artigo 40.º — Tribunal competente](anexo/artigo-0040.md)
@@ -142,6 +146,8 @@
 
 [Artigo 47.º — Publicação da decisão definitiva](anexo/artigo-0047.md)
 
+## SUBCAPÍTULO II — Recurso arbitral
+
 [Artigo 48.º — Tribunal arbitral](anexo/artigo-0048.md)
 
 [Artigo 49.º — Compromisso arbitral](anexo/artigo-0049.md)
@@ -151,6 +157,8 @@
 ## Título II — Regimes jurídicos da propriedade industrial
 
 ### Capítulo I — Invenções
+
+## SUBCAPÍTULO I — Patentes
 
 #### Secção I — Disposições gerais
 
@@ -301,6 +309,8 @@
 [Artigo 115.º — Pedido de certificado](anexo/artigo-0115.md)
 
 [Artigo 116.º — Exame e publicação do pedido](anexo/artigo-0116.md)
+
+## SUBCAPÍTULO II — Modelos de utilidade
 
 #### Secção I — Disposições gerais
 
