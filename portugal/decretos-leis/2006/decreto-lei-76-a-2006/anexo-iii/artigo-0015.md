@@ -1,4 +1,4 @@
-###### Artigo 15.º — Início do procedimento e competência
+###### Artigo 15 — Início do procedimento e competência
 
 1 - O procedimento administrativo de liquidação inicia-se mediante requerimento da entidade comercial, dos seus membros, dos respectivos sucessores, dos credores das entidades comerciais ou dos credores de sócios e cooperadores de responsabilidade ilimitada quando resulte da lei que a liquidação deva ser feita por via administrativa.
 
@@ -22,10 +22,16 @@ e) A administração tributária tenha comunicado ao serviço de registo compete
 
 f) Se verifique que o titular do estabelecimento individual de responsabilidade limitada não procedeu ao aumento de capital do estabelecimento, nos termos do artigo 35.º-A do Decreto-Lei n.º 248/86, de 25 de Agosto;
 
-g) O tribunal que decidiu o encerramento de um processo de insolvência por insuficiência da massa insolvente tenha comunicado esse encerramento ao serviço de registo competente, nos termos do n.º 4 do artigo 234.º do Código da Insolvência e da Recuperação de Empresas.
+g) O estabelecimento individual de responsabilidade limitada não tenha sido objecto de actos de registo comercial obrigatórios durante mais de 20 anos;
+
+h) Tenha ocorrido o óbito do titular do estabelecimento individual de responsabilidade limitada, comprovado por consulta a base de dados de serviço da Administração Pública;
+
+i) O tribunal que decidiu o encerramento de um processo de insolvência por insuficiência da massa insolvente tenha comunicado esse encerramento ao serviço de registo competente, nos termos do n.º 4 do artigo 234.º do Código da Insolvência e da Recuperação de Empresas.
 
 6 - Os n.os 5 e 6 do artigo 4.º são aplicáveis ao procedimento administrativo de liquidação.
 
 7 - O procedimento corre os seus termos em serviço de registo competente para o registo da liquidação.
 
 8 - No caso previsto na alínea a) do n.º 5, é competente para o procedimento o serviço de registo competente que procedeu ao registo da dissolução.
+
+> Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27.

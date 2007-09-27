@@ -1894,23 +1894,25 @@
 
 [Artigo 3.º — Pedido de declaração de insolvência da entidade comercial](anexo-iii/artigo-0003.md)
 
+[Artigo 3.º-A — Modelos de autos e notificações](anexo-iii/artigo-0003-a.md)
+
 #### Secção II — Procedimento administrativo de dissolução
 
 [Artigo 4.º — Início voluntário do procedimento](anexo-iii/artigo-0004.md)
 
-[Artigo 5.º — Início oficioso do procedimento](anexo-iii/artigo-0005.md)
+[Artigo 5 — Início oficioso do procedimento](anexo-iii/artigo-0005.md)
 
 [Artigo 6.º — Averbamento de pendência da dissolução](anexo-iii/artigo-0006.md)
 
 [Artigo 7.º — Indeferimento liminar](anexo-iii/artigo-0007.md)
 
-[Artigo 8.º — Notificação e participação da entidade e dos interessados](anexo-iii/artigo-0008.md)
+[Artigo 8 — Notificação e participação da entidade e dos interessados](anexo-iii/artigo-0008.md)
 
-[Artigo 9.º — Especificidades da notificação, participação dos interessados e solicitação de informações em procedimento oficioso](anexo-iii/artigo-0009.md)
+[Artigo 9 — Especificidades da notificação, participação dos interessados e solicitação de informações em procedimento oficioso](anexo-iii/artigo-0009.md)
 
 [Artigo 10.º — Indicação de liquidatários em procedimento voluntário](anexo-iii/artigo-0010.md)
 
-[Artigo 11.º — Decisão](anexo-iii/artigo-0011.md)
+[Artigo 11 — Decisão](anexo-iii/artigo-0011.md)
 
 [Artigo 12.º — Impugnação judicial](anexo-iii/artigo-0012.md)
 
@@ -1920,7 +1922,7 @@
 
 #### Secção III — Procedimento administrativo de liquidação
 
-[Artigo 15.º — Início do procedimento e competência](anexo-iii/artigo-0015.md)
+[Artigo 15 — Início do procedimento e competência](anexo-iii/artigo-0015.md)
 
 [Artigo 16.º — Registo de entrada em liquidação](anexo-iii/artigo-0016.md)
 
@@ -1930,7 +1932,7 @@
 
 [Artigo 19.º — Operações de liquidação](anexo-iii/artigo-0019.md)
 
-[Artigo 20.º — Operações posteriores à liquidação](anexo-iii/artigo-0020.md)
+[Artigo 20 — Operações posteriores à liquidação](anexo-iii/artigo-0020.md)
 
 [Artigo 21.º — Liquidação parcial e partilha em espécie](anexo-iii/artigo-0021.md)
 
@@ -1938,9 +1940,9 @@
 
 [Artigo 23.º — Publicitação de actos referentes aos liquidatários](anexo-iii/artigo-0023.md)
 
-[Artigo 24.º — Regime especial de liquidação oficiosa](anexo-iii/artigo-0024.md)
+[Artigo 24 — Regime especial de liquidação oficiosa](anexo-iii/artigo-0024.md)
 
-[Artigo 25.º — Decisão e registo de encerramento da liquidação](anexo-iii/artigo-0025.md)
+[Artigo 25 — Decisão e registo de encerramento da liquidação](anexo-iii/artigo-0025.md)
 
 [Artigo 26.º — Comunicações subsequentes ao registo do encerramento da liquidação](anexo-iii/artigo-0026.md)
 
