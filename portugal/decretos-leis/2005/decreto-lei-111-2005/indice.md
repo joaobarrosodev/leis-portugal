@@ -34,6 +34,8 @@
 
 [Artigo 15.º — Bolsas de firmas e de marcas](artigo-0015.md)
 
+[Artigo 15.º-A — Declaração de intenção de uso](artigo-0015-a.md)
+
 [Artigo 16.º — Protocolos](artigo-0016.md)
 
 ### Capítulo II — Alterações legislativas
