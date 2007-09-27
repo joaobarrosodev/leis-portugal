@@ -26,6 +26,12 @@ d) Parecer do órgão de fiscalização, quando exista.
 
 5 - (Revogado.)
 
+6 - Relativamente às representações permanentes em Portugal de sociedades com sede no estrangeiro, a acta de aprovação é substituída por declaração da entidade representada, de onde conste que os documentos referidos no n.º 1 lhe foram apresentados.
+
+7 - O acesso por meios electrónicos, nos termos legalmente previstos, à informação constante dos documentos referidos nos n.os 1 e 2, substitui, para todos os efeitos legais, os correspondentes documentos em suporte de papel.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 61.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
