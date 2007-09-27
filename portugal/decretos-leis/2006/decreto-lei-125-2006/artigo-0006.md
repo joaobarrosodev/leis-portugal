@@ -1,8 +1,8 @@
 ###### Artigo 6.º — Pedido on-line
 
-1 - Os interessados na constituição da sociedade formulam o seu pedido on-line praticando, entre outros que se mostrem necessários, os seguintes actos:
+1 - Os interessados na constituição da sociedade formulam o seu pedido online, praticando, entre outros que se mostrem necessários, os seguintes actos:
 
-a) Opção por firma constituída por expressão de fantasia previamente criada e reservada a favor do Estado ou pela verificação da admissibilidade e obtenção da firma, nos termos do n.º 3 do artigo 45.º do regime do RNPC;
+a) Opção por firma constituída por expressão de fantasia previamente criada e reservada a favor do Estado, associada ou não à aquisição de uma marca previamente registada a favor do Estado, ou pela verificação da admissibilidade e obtenção de firma, nos termos do n.º 3 do artigo 45.º do regime do RNPC;
 
 b) Não se optando por nenhuma das possibilidades previstas na alínea anterior, indicação da firma constante de certificado de admissibilidade de firma emitido pelo RNPC, previamente obtido, ficando os interessados obrigados à inutilização do mesmo;
 
@@ -29,3 +29,5 @@ c) No caso de se tratar de sociedade cujo capital seja realizado com recurso a e
 5 - Uma vez iniciado o procedimento, o pedido on-line deve ser submetido pelos interessados no prazo máximo de vinte e quatro horas.
 
 6 - Todos os documentos entregues através de sítio na Internet, desde que tenham sido correctamente digitalizados e sejam integralmente apreensíveis, têm o mesmo valor probatório dos originais.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27

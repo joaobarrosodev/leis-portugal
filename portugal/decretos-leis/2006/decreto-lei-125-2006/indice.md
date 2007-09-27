@@ -30,7 +30,9 @@
 
 [Artigo 13.º — Encargos](artigo-0013.md)
 
-[Artigo 14.º — Bolsa de firmas](artigo-0014.md)
+[Artigo 14.º — Bolsas de firmas e de marcas](artigo-0014.md)
+
+[Artigo 14.º-A — Declaração de intenção de uso](artigo-0014-a.md)
 
 [Artigo 15.º — Aplicação subsidiária](artigo-0015.md)
 
@@ -53,3 +55,5 @@
 [Artigo 22.º — Período experimental](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
