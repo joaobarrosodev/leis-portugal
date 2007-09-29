@@ -4,7 +4,7 @@
 
 2 - A participação a que se refere o número anterior é de modelo oficial, identifica o autor da sucessão ou da liberalidade, as respectivas datas e locais, bem como os sucessores, donatários, usucapientes ou beneficiários, as relações de parentesco e respectiva prova, devendo, sendo caso disso, conter a relação dos bens transmitidos, com a indicação dos valores que devam ser declarados pelo apresentante.
 
-3 - A participação deve ser apresentada no serviço de finanças competente para promover a liquidação, até final do 3.º mês seguinte ao do nascimento da obrigação tributária.
+3 - A participação deve ser apresentada no serviço de finanças competente para promover a liquidação, ou noutro local previsto em lei especial, até ao final do 3.º mês seguinte ao do nascimento da obrigação tributária.
 
 4 - O cabeça-de-casal deve identificar todos os beneficiários, se possuir os elementos para esse efeito, caso em que os mesmos ficam desonerados da participação que lhes competir.
 
@@ -45,6 +45,8 @@ m) Documentos necessários para comprovar o passivo referido no artigo 20.º.
 10 - Os documentos referidos nas alíneas f), g) e j) do n.º 6 devem conter a assinatura de quem represente a sociedade no momento da sua emissão, a qual deve ser comprovada através do reconhecimento, podendo este ser efectuado pelo serviço de finanças competente.
 
 11 - Ficam dispensados da obrigação de participação prevista no n.º 1 os beneficiários de doações isentos não abrangidos pela obrigação do n.º 1 do artigo 28.º
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 277/2007 - Diário da República n.º 147/2007, Série I de 2007-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/277-2007-636388), em vigor a partir de 2007-08-02
 
