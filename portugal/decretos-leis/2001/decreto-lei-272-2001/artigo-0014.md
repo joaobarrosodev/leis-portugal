@@ -2,7 +2,7 @@
 
 1 - O processo de separação de pessoas e bens ou de divórcio por mútuo consentimento é instaurado mediante requerimento assinado pelos cônjuges ou seus procuradores na conservatória do registo civil.
 
-2 - O pedido é instruído com o conjunto de documentos referido no artigo 272.º do Código de Registo Civil, a que é acrescentado acordo sobre o exercício do poder paternal quando existam filhos menores e não tenha previamente havido regulação judicial.
+2 - O pedido é instruído com os documentos referidos no n.º 1 do artigo 272.º do Código do Registo Civil, a que é acrescentado acordo sobre o exercício do poder paternal quando existam filhos menores e não tenha previamente havido regulação judicial.
 
 3 - Recebido o requerimento, o conservador convoca os cônjuges para uma conferência em que tenta conciliá-los; mantendo os cônjuges o propósito de se divorciar, e observado o disposto no n.º 5 do artigo 12.º, é o divórcio decretado, procedendo-se ao correspondente registo.
 
@@ -15,5 +15,7 @@
 7 - Nas situações em que os requerentes não se conformem com as alterações indicadas pelo Ministério Público e mantenham o propósito de se divorciar, o processo é remetido ao tribunal da comarca a que pertença a conservatória.
 
 8 - É aplicável o disposto no n.º 2 do artigo 272.º do Código de Registo Civil e nos artigos 1420.º, 1421.º, 1422.º e 1424.º do Código de Processo Civil, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Retificado pelo/a [Declaração de Rectificação n.º 20-AR/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-ar-2001-203232), em vigor a partir de 2002-01-01
