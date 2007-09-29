@@ -44,21 +44,29 @@
 
 [Artigo 11.º — Conservatória dos Registos Centrais](anexo/artigo-0011.md)
 
-[Artigo 12.º — Competência territorial das conservatórias](anexo/artigo-0012.md)
+[Artigo 12.º — Competência das conservatórias](anexo/artigo-0012.md)
 
-[Artigo 13.º — Conservatórias intermediárias](anexo/artigo-0013.md)
+[Artigo 13.º — Intermediação com a Conservatória dos Registos Centrais](anexo/artigo-0013.md)
 
-### Capítulo IV — Livros e arquivos
+### Capítulo IV — Suportes dos actos e sua reconstituição
 
-#### Secção I — Livros de registo civil
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
-[Artigo 14.º — Livros de assentos das conservatórias](anexo/artigo-0014.md)
+#### Secção I — Suportes e reconstituição de actos e processos de registo
 
-[Artigo 15.º — Livros de assentos da Conservatória dos Registos Centrais](anexo/artigo-0015.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
-[Artigo 16.º — Livros diversos](anexo/artigo-0016.md)
+[Artigo 14.º — Suportes dos actos das conservatórias](anexo/artigo-0014.md)
 
-[Artigo 17.º — Forma dos livros de assentos](anexo/artigo-0017.md)
+[Artigo 15.º — Reconstituição de actos e processos de registo](anexo/artigo-0015.md)
+
+#### Secção II — Arquivo de documentos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 16.º — Arquivo de documentos](anexo/artigo-0016.md)
+
+[Artigo 17.º — Destruição de documentos](anexo/artigo-0017.md)
 
 [Artigo 18.º — Legalização dos livros de assentos](anexo/artigo-0018.md)
 
@@ -73,8 +81,6 @@
 [Artigo 23.º — Aprovação de modelos](anexo/artigo-0023.md)
 
 [Artigo 24.º — Livros de registo paroquial e da administração do concelho](anexo/artigo-0024.md)
-
-#### Secção II — Reforma dos livros
 
 [Artigo 25.º — Fundamento](anexo/artigo-0025.md)
 
@@ -94,8 +100,6 @@
 
 [Artigo 33.º — Suprimento das omissões não reclamadas](anexo/artigo-0033.md)
 
-#### Secção III — Arquivos
-
 [Artigo 34.º — Guarda do arquivo](anexo/artigo-0034.md)
 
 [Artigo 35.º — Processos, boletins e documentos](anexo/artigo-0035.md)
@@ -114,7 +118,7 @@
 
 [Artigo 39.º — Quem é parte](anexo/artigo-0039.md)
 
-[Artigo 40.º — Identificação do declarante; referências honoríficas ou nobiliárquicas](anexo/artigo-0040.md)
+[Artigo 40.º — Identificação do declarante](anexo/artigo-0040.md)
 
 [Artigo 41.º — Intervenção de pessoas surdas, mudas ou surdas-mudas](anexo/artigo-0041.md)
 
@@ -130,9 +134,11 @@
 
 [Artigo 47.º — Impedimento do funcionário](anexo/artigo-0047.md)
 
-#### Secção II — Documentos para actos de registo
+#### Secção II — Documentos para actos e processos de registo
 
-[Artigo 48.º — Seu destino](anexo/artigo-0048.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 48.º — Instrução de actos e processos de registo](anexo/artigo-0048.md)
 
 [Artigo 49.º — Documentos passados em país estrangeiro](anexo/artigo-0049.md)
 
@@ -162,13 +168,11 @@
 
 [Artigo 60.º — Ordem de prioridade e numeração](anexo/artigo-0060.md)
 
-[Artigo 61.º — Feitura dos assentos e assinatura](anexo/artigo-0061.md)
+[Artigo 61.º — Elaboração dos assentos e aposição do nome do funcionário](anexo/artigo-0061.md)
 
 [Artigo 62.º — Inalterabilidade e menções indevidas dos registos](anexo/artigo-0062.md)
 
 [Artigo 63.º — Cotas de referência](anexo/artigo-0063.md)
-
-##### Subsecção II — Declarações para assentos prestadas em conservatórias intermediárias
 
 [Artigo 64.º — Redução a auto](anexo/artigo-0064.md)
 
@@ -178,7 +182,9 @@
 
 [Artigo 67.º — Repetição](anexo/artigo-0067.md)
 
-##### Subsecção III — Averbamentos
+##### Subsecção II — Averbamentos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527)
 
 [Artigo 68.º — Averbamentos em geral](anexo/artigo-0068.md)
 
@@ -192,7 +198,7 @@
 
 [Artigo 73.º — Lançamento dos averbamentos](anexo/artigo-0073.md)
 
-[Artigo 74.º — Assinatura](anexo/artigo-0074.md)
+[Artigo 74.º — Aposição do nome do funcionário](anexo/artigo-0074.md)
 
 [Artigo 75.º — Averbamento em conservatória distinta da que lavrou o registo](anexo/artigo-0075.md)
 
@@ -207,6 +213,8 @@
 [Artigo 80.º — Comunicações de averbamentos feitos com base em decisões judiciais](anexo/artigo-0080.md)
 
 [Artigo 81.º — Averbamentos omissos](anexo/artigo-0081.md)
+
+[Artigo 81.º-A — Eliminação de averbamentos de factos respeitantes ao processo de insolvência](anexo/artigo-0081-a.md)
 
 [Artigo 82.º — Transcrição de assentos](anexo/artigo-0082.md)
 
@@ -279,6 +287,8 @@
 [Artigo 101.º-D — Diligências oficiosas para prevenção de exclusão social](anexo/artigo-0101-d.md)
 
 [Artigo 102.º — Requisitos especiais](anexo/artigo-0102.md)
+
+[Artigo 102.º-A — Comunicações obrigatórias](anexo/artigo-0102-a.md)
 
 [Artigo 103.º — Composição do nome](anexo/artigo-0103.md)
 
@@ -356,7 +366,9 @@
 
 #### Secção III — Casamento
 
-##### Subsecção I — Processo preliminar de publicações
+##### Subsecção I — Processo preliminar de casamento
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 134.º — Competência para a organização](anexo/artigo-0134.md)
 
@@ -370,7 +382,7 @@
 
 [Artigo 139.º — Novas núpcias](anexo/artigo-0139.md)
 
-[Artigo 140.º — Afixação de editais](anexo/artigo-0140.md)
+[Artigo 140.º — Publicidade do processo](anexo/artigo-0140.md)
 
 [Artigo 141.º — Substituição da afixação do edital no local da residência](anexo/artigo-0141.md)
 
@@ -404,7 +416,7 @@
 
 ##### Subsecção V — Celebração do casamento civil
 
-[Artigo 153.º — Dia e hora](anexo/artigo-0153.md)
+[Artigo 153.º — Dia e hora e local](anexo/artigo-0153.md)
 
 [Artigo 154.º — Intervenientes](anexo/artigo-0154.md)
 
@@ -426,7 +438,7 @@
 
 [Artigo 161.º — Forma do casamento celebrado no estrangeiro](anexo/artigo-0161.md)
 
-[Artigo 162.º — Processo de publicações](anexo/artigo-0162.md)
+[Artigo 162.º — Processo preliminar de casamento](anexo/artigo-0162.md)
 
 [Artigo 163.º — Verificação da capacidade matrimonial de português](anexo/artigo-0163.md)
 
@@ -452,7 +464,7 @@
 
 [Artigo 172.º — Prazo para a transcrição](anexo/artigo-0172.md)
 
-[Artigo 173.º — Transcrição não havendo processo de publicações](anexo/artigo-0173.md)
+[Artigo 173.º — Transcrição na ausência de processo preliminar de casamento](anexo/artigo-0173.md)
 
 [Artigo 174.º — Recusa da transcrição](anexo/artigo-0174.md)
 
@@ -478,7 +490,7 @@
 
 ##### Subsecção V — Assento de casamento civil urgente
 
-[Artigo 182.º — Assento definitivo](anexo/artigo-0182.md)
+[Artigo 182.º — Assento de casamento](anexo/artigo-0182.md)
 
 [Artigo 183.º — Cancelamento da transcrição](anexo/artigo-0183.md)
 
@@ -486,19 +498,31 @@
 
 [Artigo 184.º — Registo consular](anexo/artigo-0184.md)
 
-[Artigo 185.º — Processo de publicações](anexo/artigo-0185.md)
+[Artigo 185.º — Processo preliminar de casamento](anexo/artigo-0185.md)
 
 [Artigo 186.º — Remessa do duplicado](anexo/artigo-0186.md)
 
 [Artigo 187.º — Transcrição](anexo/artigo-0187.md)
 
-##### Subsecção VII — Efeitos do registo de casamento
+##### Subsecção VII — Assento de casamento civil sob forma religiosa
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527)
+
+[Artigo 187.º-A — Assento de casamento civil sob forma religiosa](anexo/artigo-0187-a.md)
+
+[Artigo 187.º-B — Remessa do duplicado](anexo/artigo-0187-b.md)
+
+[Artigo 187.º-C — Transcrição do assento de casamento civil sob forma religiosa](anexo/artigo-0187-c.md)
+
+##### Subsecção VIII — Efeitos do registo de casamento
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527)
 
 [Artigo 188.º — Retroactividade](anexo/artigo-0188.md)
 
 #### Secção V — Convenções antenupciais e alterações do regime de bens
 
-[Artigo 189.º — Convenção antenupcial lavrada por auto](anexo/artigo-0189.md)
+[Artigo 189.º — Convenção antenupcial](anexo/artigo-0189.md)
 
 [Artigo 190.º — Registo](anexo/artigo-0190.md)
 
@@ -532,6 +556,10 @@
 
 [Artigo 202.º — Óbito de pessoa desconhecida](anexo/artigo-0202.md)
 
+[Artigo 202.º-A — Menção da habilitação de herdeiros e do processo de inventário](anexo/artigo-0202-a.md)
+
+[Artigo 202.º-B — Comunicações a efectuar pelos tribunais e notários](anexo/artigo-0202-b.md)
+
 ##### Subsecção III — Óbitos ocorridos em hospitais, cadeias e estabelecimentos equivalentes
 
 [Artigo 203.º — Comunicação da ocorrência](anexo/artigo-0203.md)
@@ -558,9 +586,63 @@
 
 [Artigo 210.º — Comunicações a efectuar pelo conservador](anexo/artigo-0210.md)
 
-## Título III — Meios de prova e processos
+##### Subsecção VII — Procedimentos simplificados de sucessão hereditária
 
-### Capítulo I — Meios de prova dos factos sujeitos a registo
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+##### Divisão I — Disposições gerais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 210.º-A — Objecto, procedimentos e competência](anexo/artigo-0210-a.md)
+
+[Artigo 210.º-B — Legitimidade](anexo/artigo-0210-b.md)
+
+[Artigo 210.º-C — Prazo e cumprimento de obrigações tributárias](anexo/artigo-0210-c.md)
+
+[Artigo 210.º-D — Atendimento presencial único e meios electrónicos](anexo/artigo-0210-d.md)
+
+[Artigo 210.º-E — Formalidades prévias](anexo/artigo-0210-e.md)
+
+[Artigo 210.º-F — Procedimento de habilitação de herdeiros, partilha e registos](anexo/artigo-0210-f.md)
+
+[Artigo 210.º-G — Procedimento de habilitação de herdeiros e registos](anexo/artigo-0210-g.md)
+
+[Artigo 210.º-H — Procedimento de partilha e registos](anexo/artigo-0210-h.md)
+
+[Artigo 210.º-I — Pedidos complementares](anexo/artigo-0210-i.md)
+
+[Artigo 210.º-J — Diligências subsequentes](anexo/artigo-0210-j.md)
+
+[Artigo 210.º-L — Indeferimento](anexo/artigo-0210-l.md)
+
+[Artigo 210.º-M — Desistência](anexo/artigo-0210-m.md)
+
+[Artigo 210.º-N — Aplicação subsidiária](anexo/artigo-0210-n.md)
+
+##### Divisão II — Habilitação de herdeiros
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 210.º-O — Objecto e efeitos da habilitação de herdeiros](anexo/artigo-0210-o.md)
+
+[Artigo 210.º-P — Habilitação de legatários e diligências subsequentes](anexo/artigo-0210-p.md)
+
+[Artigo 210.º-Q — Impugnação da habilitação](anexo/artigo-0210-q.md)
+
+##### Divisão III — Partilha
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 210.º-R — Efeitos da partilha](anexo/artigo-0210-r.md)
+
+## Título III — Publicidade, meios de prova e processos
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+### Capítulo I — Publicidade e prova dos factos sujeitos a registo
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 211.º — Meios de prova](anexo/artigo-0211.md)
 
@@ -572,7 +654,7 @@
 
 [Artigo 214.º — Quem pode pedir certidões](anexo/artigo-0214.md)
 
-[Artigo 215.º — Requerimento e prazo de passagem das certidões](anexo/artigo-0215.md)
+[Artigo 215.º — Requisição e emissão das certidões](anexo/artigo-0215.md)
 
 [Artigo 216.º — Forma externa](anexo/artigo-0216.md)
 
@@ -580,11 +662,29 @@
 
 #### Secção II — Boletins
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
 [Artigo 218.º — Emissão](anexo/artigo-0218.md)
 
 [Artigo 219.º — Forma e conteúdo](anexo/artigo-0219.md)
 
 [Artigo 220.º — Selo branco](anexo/artigo-0220.md)
+
+#### Secção III — Base de dados do registo civil
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 220.º-A — Finalidade da base de dados](anexo/artigo-0220-a.md)
+
+[Artigo 220.º-B — Entidade responsável pelo tratamento da base de dados](anexo/artigo-0220-b.md)
+
+[Artigo 220.º-C — Dados recolhidos](anexo/artigo-0220-c.md)
+
+[Artigo 220.º-D — Direito à informação](anexo/artigo-0220-d.md)
+
+[Artigo 220.º-E — Segurança da informação](anexo/artigo-0220-e.md)
+
+[Artigo 220.º-F — Sigilo](anexo/artigo-0220-f.md)
 
 ### Capítulo II — Processos privativos do registo civil
 
@@ -680,13 +780,15 @@
 
 ##### Subsecção IV — Processo de sanação da anulabilidade do casamento por falta de testemunhas
 
-[Artigo 258.º — Petição](anexo/artigo-0258.md)
+[Artigo 258.º — Instrução e decisão](anexo/artigo-0258.md)
 
-[Artigo 259.º — Remessa](anexo/artigo-0259.md)
+[Artigo 259.º — Instrução e decisão](anexo/artigo-0259.md)
 
 [Artigo 260.º — Termos posteriores](anexo/artigo-0260.md)
 
 ##### Subsecção V — Processo de verificação de capacidade matrimonial de estrangeiros
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 261.º — Domínio de aplicação](anexo/artigo-0261.md)
 
@@ -704,9 +806,9 @@
 
 [Artigo 267.º — Petição](anexo/artigo-0267.md)
 
-[Artigo 268.º — Termos ulteriores](anexo/artigo-0268.md)
+[Artigo 268.º — Diligências subsequentes](anexo/artigo-0268.md)
 
-[Artigo 269.º — Valor do certificado](anexo/artigo-0269.md)
+[Artigo 269.º — Emissão e valor do certificado](anexo/artigo-0269.md)
 
 [Artigo 270.º — Outros casos de passagem de certificado](anexo/artigo-0270.md)
 
@@ -715,6 +817,12 @@
 [Artigo 271.º — Requerimento](anexo/artigo-0271.md)
 
 [Artigo 272.º — Instrução e decisão](anexo/artigo-0272.md)
+
+[Artigo 272.º-A — Partilha do património conjugal](anexo/artigo-0272-a.md)
+
+[Artigo 272.º-B — Sequência de actos](anexo/artigo-0272-b.md)
+
+[Artigo 272.º-C — Remissão](anexo/artigo-0272-c.md)
 
 [Artigo 273.º — Registo da decisão](anexo/artigo-0273.md)
 
@@ -732,15 +840,17 @@
 
 [Artigo 278.º — Petição](anexo/artigo-0278.md)
 
-[Artigo 279.º — Instrução e remessa](anexo/artigo-0279.md)
+[Artigo 279.º — Instrução](anexo/artigo-0279.md)
 
 [Artigo 280.º — Diligências complementares e despacho](anexo/artigo-0280.md)
 
 [Artigo 281.º — Publicação de anúncios](anexo/artigo-0281.md)
 
-[Artigo 282.º — Decisão](anexo/artigo-0282.md)
+[Artigo 282.º — Recurso](anexo/artigo-0282.md)
 
 ##### Subsecção X — Processo de autorização para inscrição tardia de nascimento
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 283.º — Petição](anexo/artigo-0283.md)
 
@@ -764,7 +874,7 @@
 
 [Artigo 291.º — Recorribilidade da decisão](anexo/artigo-0291.md)
 
-[Artigo 292.º — Recurso do despacho contrário à realização ou homologação do casamento](anexo/artigo-0292.md)
+[Artigo 292.º — Recurso da decisão de recusa de celebração ou registo de casamento e de atendibilidadede documento estrangeiro](anexo/artigo-0292.md)
 
 [Artigo 293.º — Condenação do funcionário](anexo/artigo-0293.md)
 

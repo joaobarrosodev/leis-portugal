@@ -2,15 +2,17 @@
 
 1 - As certidões extraídas dos actos de registo podem ser de narrativa ou de cópia integral.
 
-2 - As certidões de narrativa obedecem aos modelos aprovados por portaria do Ministro da Justiça ou aos estabelecidos em convenção, conforme os actos a que respeitem.
+2 - (Revogado).
 
 3 - Nas certidões de cópia integral deve transcrever-se todo o texto dos assentos a que respeitam e os seus averbamentos, sem prejuízo do disposto no número seguinte.
 
-4 - As certidões de registos que contenham menções discriminatórias de filiação são obrigatoriamente dactilografadas, com eliminação das referidas menções, seja qual for a espécie e o fim a que se destinem, excepto se o registado, quem o representar, ou seu ascendente ou descendente requerer por escrito certidão por fotocópia do respectivo assento.
+4 - As certidões de registos que contenham menções discriminatórias de filiação são, sempre que possível, obrigatoriamente emitidas por meios informáticos com eliminação das referidas menções, seja qual for a espécie e o fim a que se destinem, excepto se o registado, quem o representar, ou seu ascendente ou descendente requererem por escrito certidão por fotocópia do respectivo assento.
 
-5 - As certidões requeridas pelas entidades referidas no n.º 5 do artigo 214.º são sempre emitidas por fotocópia.
+5 - As certidões requeridas pelas entidades referidas no n.º 5 do artigo 214.º são sempre de cópia integral e enviadas por via electrónica.
 
-6 - As certidões destinadas ao estrangeiro são sempre dactilografadas, salvo se o respectivo assento ou documento estiver dactilografado e puder ser fotocopiado.
+6 - As certidões destinadas ao estrangeiro são sempre emitidas por meios informáticos, salvo se o respectivo assento ou documento estiver dactilografado e puder ser fotocopiado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2001-516053), em vigor a partir de 2001-09-19
 

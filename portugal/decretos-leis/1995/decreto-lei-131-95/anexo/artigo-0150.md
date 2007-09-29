@@ -2,7 +2,7 @@
 
 1 - O consentimento, prestado pessoalmente ou por procurador, pode revestir uma das formas seguintes:
 
-a) Auto lavrado por conservador ou ajudante;
+a) Auto lavrado por conservador ou oficial de registos;
 
 b) Auto lavrado por pároco, na presença de duas testemunhas;
 
@@ -13,3 +13,5 @@ d) Documento autêntico ou autenticado lavrado no estrangeiro pelas entidades lo
 2 - Nos documentos referidos no número anterior, deve ser identificado o outro nubente e indicada a modalidade do casamento.
 
 3 - O consentimento pode ainda ser prestado no acto da celebração do casamento, caso em que apenas deve ser mencionado no assento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

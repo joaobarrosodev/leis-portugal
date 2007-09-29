@@ -5,3 +5,5 @@
 2 - O cônjuge não impossibilitado ou as testemunhas do casamento que não requererem a realização do registo provisório ficam solidariamente responsáveis pelos prejuízos resultantes da omissão.
 
 3 - O conservador do registo civil deve notificar as testemunhas que devam intervir no assento para comparecer na conservatória e aí o assinarem, sob a cominação da pena aplicável ao crime de desobediência.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

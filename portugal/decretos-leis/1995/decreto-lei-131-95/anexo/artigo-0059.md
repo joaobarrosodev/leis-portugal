@@ -4,12 +4,14 @@
 
 2 - É permitido o uso de abreviaturas de significado inequívoco e a escrita das datas e dos números por algarismos.
 
-3 - As emendas, rasuras, entrelinhas ou outras alterações feitas no texto dos assentos devem ser expressamente ressalvadas, antes das assinaturas, pelo funcionário que os lavrar ou assinar, devendo os números a ressalvar ser escritos por extenso.
+3 - (Revogado.)
 
-4 - Os espaços em branco, no texto e depois das assinaturas, bem como os dizeres impressos que sejam desnecessários, são inutilizados por meio de traços horizontais.
+4 - (Revogado.)
 
-5 - Nos assentos dactilografados, o espaço em branco, no termo de cada menção, pode ser inutilizado com a aposição de três asteriscos.
+5 - (Revogado.)
 
-6 - Consideram-se como não escritas as palavras que, devendo ser ressalvadas, o não foram, salvo o disposto no n.º 2 do artigo 371.º do Código Civil.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 36/97 - Diário da República n.º 26/1997, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/36-1997-571071), em vigor a partir de 1997-04-01

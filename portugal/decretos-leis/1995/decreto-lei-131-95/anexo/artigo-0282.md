@@ -1,5 +1,7 @@
-###### Artigo 282.º — Decisão
+###### Artigo 282.º — Recurso
 
-1 - Havendo lugar à publicação de anúncios e junto ao processo um exemplar de cada um deles, após o decurso do prazo da oposição, é aquele apresentado a despacho ministerial com o parecer do conservador dos Registos Centrais sobre o pedido e a oposição que houver sido deduzida.
+1 - A decisão do conservador dos Registos Centrais é susceptível de impugnação judicial.
 
-2 - Da decisão cabe recurso para o Supremo Tribunal de Justiça.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

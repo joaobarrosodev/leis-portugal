@@ -22,9 +22,11 @@ f) Nos demais casos especificados na lei.
 
 5 - O cancelamento nos termos da alínea e) do n.º 1 pode ser efectuado pelo conservador, que previamente deve mencionar no assento a razão por que ficou incompleto.
 
-6 - O cancelamento dos registos juridicamente inexistentes, por falta de assinatura das partes ou do funcionário, pode ser efectuado, nos termos do número anterior, independentemente da declaração da inexistência, se a omissão de registo do facto que deles conste já se encontrar regularmente suprida.
+6 - O cancelamento dos registos juridicamente inexistentes, por falta de aposição do nome do funcionário, pode ser efectuado, nos termos do número anterior, independentemente da declaração da inexistência, se a omissão de registo do facto que deles conste já se encontrar regularmente suprida.
 
 7 - O cancelamento dos registos juridicamente inexistentes, nos termos dos artigos 61.º, n.º 3, e 74.º, n.º 3, é efectuado pelo conservador, acto contínuo à feitura da menção exigida pelos referidos preceitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 273/2001 - Diário da República n.º 238/2001, Série I-A de 2001-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/273-2001-621554), em vigor a partir de 2002-01-01
 

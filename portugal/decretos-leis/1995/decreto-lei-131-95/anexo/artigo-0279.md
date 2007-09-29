@@ -1,3 +1,5 @@
-###### Artigo 279.º — Instrução e remessa
+###### Artigo 279.º — Instrução
 
-Organizado e instruído o processo na conservatória onde o requerimento foi apresentado, deve o conservador dar parecer sobre o pedido, remetendo em seguida o processo à Conservatória dos Registos Centrais.
+Após o exame do processo, o conservador dos Registos Centrais pode ordenar as diligências que considere necessárias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

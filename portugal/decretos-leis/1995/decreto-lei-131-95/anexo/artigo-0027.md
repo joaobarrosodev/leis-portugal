@@ -9,3 +9,5 @@
 4 - Realizadas as diligências previstas nos n.os 1 e 2, e na falta de elementos suficientes para a reforma, deve o conservador proceder à publicação de anúncios para o mesmo fim, em dois números seguidos de um dos jornais mais lidos na área da conservatória.
 
 5 - Decorrido o prazo, procede-se à reforma com base nos elementos oficiosamente obtidos ou fornecidos pelos interessados.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

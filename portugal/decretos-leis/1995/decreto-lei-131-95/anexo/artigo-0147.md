@@ -12,12 +12,16 @@ d) As indicações referentes à existência de consentimento prévio dos pais o
 
 e) O nome completo do procurador de algum dos nubentes, se o houver;
 
-f) O prazo dentro do qual o casamento deve ser celebrado;
+f) No caso de ter sido escolhida a forma de casamento civil sob forma religiosa, a menção da verificação pelo conservador de que os nubentes têm conhecimento do disposto nos artigos 1577.º, 1600.º, 1671.º e 1672.º do Código Civil, bem como a menção do nome e da credenciação do ministro do culto;
 
-g) O número, ano e conservatória detentora do assento de nascimento dos nubentes e o número, data e entidade emissora do respectivo bilhete de identidade.
+g) O prazo dentro do qual o casamento deve ser celebrado;
+
+h) O número, ano e conservatória detentora dos assentos de nascimento dos nubentes e os elementos de referenciação dos respectivos documentos de identificação.
 
 2 - Se os nubentes tiverem declarado haver convenção antenupcial, mas não apresentarem o documento comprovativo até à passagem do certificado, deve mencionar-se que pode ser apresentado até ao acto da celebração do casamento.
 
 3 - Se ocorrerem circunstâncias que, nos termos da lei civil, determinem a obrigatoriedade do regime de separação de bens, deve mencionar-se no certificado o regime de bens sob o qual o casamento é contraído.
 
 4 - Se os nubentes estiverem sujeitos às limitações estabelecidas no artigo 1699.º, n.º 2, do Código Civil, deve mencionar-se esta circunstância.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

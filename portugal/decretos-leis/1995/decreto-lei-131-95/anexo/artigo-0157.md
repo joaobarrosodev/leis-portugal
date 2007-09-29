@@ -7,3 +7,5 @@
 3 - É competente para lavrar o assento provisório a conservatória em cuja área foi celebrado o casamento.
 
 4 - Se o casamento se houver celebrado em campanha ou em viagem por mar ou pelo ar, ou a bordo de navio ancorado em algum porto mas sem comunicação com terra, o prazo para requerer o registo provisório é de 10 dias, a contar daquele em que se torne possível comunicar com o funcionário competente.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

@@ -22,9 +22,11 @@ g) As menções exigidas por lei em casos especiais.
 
 5 - Sempre que o nascimento ocorra em território português em unidade de saúde onde não seja possível declarar o nascimento, deve ser exibido documento emitido pela unidade de saúde que comprove a ocorrência do parto e indique o nome da parturiente.
 
-6 - Se o nascimento ocorrer em território português fora das unidades de saúde mas com acompanhamento posterior em unidade de saúde, deve ser exibido documento emitido nos mesmos termos do número anterior.
+6 - Se o nascimento ocorrer em território português fora das unidades de saúde deve ser exibido documento emitido nos mesmos termos do número anterior.
 
 7 - A realização das averiguações necessárias não deve impedir que o assento seja lavrado em acto seguido à declaração.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 29/2007 - Diário da República n.º 148/2007, Série I de 2007-08-02](https://diariodarepublica.pt/dr/detalhe/lei/29-2007-636447)
 

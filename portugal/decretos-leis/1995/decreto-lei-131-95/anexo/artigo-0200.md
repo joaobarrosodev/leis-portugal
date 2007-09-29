@@ -1,16 +1,18 @@
 ###### Artigo 200.º — Competência
 
-1 - É competente para lavrar o registo a conservatória em cuja área tiver ocorrido o óbito ou, desconhecida esta, a conservatória em cuja área estiver o cadáver.
+1 - É competente para lavrar o registo de óbito qualquer conservatória do registo civil.
 
-2 - Se o óbito tiver ocorrido em estabelecimento hospitalar de sede de concelho em que haja mais de uma conservatória, é competente para lavrar o registo a conservatória da área da última residência habitual do falecido, quando situada no mesmo concelho.
+2 - O óbito ocorrido no estrangeiro cujo assento não tenha sido lavrado pelo agente diplomático ou consular pode ser directamente transcrito em qualquer conservatória do registo civil.
 
-3 - Os registos referentes a indivíduos cujos cadáveres se encontrem depositados em delegação do Instituto Nacional de Medicina Legal são da competência da conservatória do registo civil da área em que aquela se situar, independentemente do lugar do óbito.
+3 - (Revogado).
 
-4 - Se o óbito ocorrer no estrangeiro deve ser remetido à conservatória detentora do assento de nascimento do falecido o duplicado do assento consular.
+4 - (Revogado).
 
-5 - O óbito cujo assento não tenha sido lavrado pelo agente diplomático ou consular pode ser directamente transcrito na conservatória competente, nos termos do número anterior.
+5 - (Revogado).
 
-6 - Sempre que o assento de nascimento tenha sido transferido para arquivo central ou remetido a arquivo nacional é aplicável o disposto no n.º 6 do artigo 186.º
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2001 - Diário da República n.º 192/2001, Série I-A de 2001-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2001-516053), em vigor a partir de 2001-09-19
 

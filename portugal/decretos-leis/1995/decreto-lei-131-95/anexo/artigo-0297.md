@@ -4,8 +4,10 @@ Na sanção prevista no artigo anterior incorre o funcionário do registo civil 
 
 a) Der causa a que o casamento não se celebre ou a que o casamento católico não seja transcrito dentro do prazo legal, quando para isso não exista motivo justificado;
 
-b) Celebrar o casamento ou passar o certificado para a celebração do casamento católico sem prévia organização do processo de publicações, salvo se a lei o permitir;
+b) Celebrar o casamento ou passar o certificado para a celebração do casamento católico sem prévia organização do processo de casamento;
 
 c) Celebrar o casamento ou passar o certificado para a celebração do casamento católico depois de haver sido denunciado algum impedimento, enquanto a declaração não for considerada sem efeito, ou o impedimento não for julgado improcedente;
 
 d) Realizar o casamento quando algum dos nubentes reconhecidamente se encontre em estado de não poder manifestar livre e esclarecidamente a sua vontade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
