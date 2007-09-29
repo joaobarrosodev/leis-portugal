@@ -8,4 +8,6 @@
 
 4. Aos herdeiros do instituidor não é permitido revogar a instituição, sem prejuízo do disposto acerca da sucessão legitimária.
 
-5. Ao acto de instituição da fundação, quando conste de escritura pública, bem como, em qualquer caso, aos estatutos e suas alterações, é aplicável o disposto na parte final do artigo 168.º
+5 - Ao acto de instituição da fundação, quando conste de escritura pública, bem como, em qualquer caso, aos estatutos e suas alterações, é aplicável o disposto no n.os 2 e 3 do artigo 168.º
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 40/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/40-2007-640908), em vigor a partir de 2007-10-31

@@ -2,7 +2,7 @@
 
 1. O casamento não pode ser homologado:
 
-a) Se não se verificarem os requisitos exigidos por lei, ou não tiverem sido observadas as formalidades prescritas para a celebração do casamento urgente e para a realização do respectivo registo provisório;
+a) Se não se verificarem os requisitos exigidos por lei, ou não tiverem sido observadas as formalidades prescritas para a celebração do casamento urgente;
 
 b) Se houver indícios sérios de serem supostos ou falsos esses requisitos ou formalidades;
 
@@ -10,6 +10,8 @@ c) Se existir algum impedimento dirimente;
 
 d) Se o casamento tiver sido considerado como católico pelas autoridades eclesiásticas e, como tal, se encontrar transcrito.
 
-2. Se o casamento não for homologado, o assento provisório será cancelado.
+2- (Revogado).
 
 3. Do despacho que recusar a homologação podem os cônjuges ou seus herdeiros, bem como o Ministério Público, recorrer para o tribunal, a fim de ser declarada a validade do casamento.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

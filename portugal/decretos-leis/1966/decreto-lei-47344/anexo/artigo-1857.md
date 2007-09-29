@@ -10,8 +10,10 @@ b) Por documento autêntico ou autenticado;
 
 c) Por termo lavrado em juízo no processo em que haja sido feita a perfilhação.
 
-3. O registo da perfilhação é considerado secreto até ser prestado o assentimento necessário e, sem prejuízo do disposto no número seguinte, só pode ser invocado para instrução do processo preliminar de publicações ou em acção de nulidade ou anulação de casamento.
+3 - O registo da perfilhação é considerado secreto até ser prestado o assentimento necessário e, sem prejuízo do disposto no número seguinte, só pode ser invocado para instrução do processo preliminar de casamento ou em acção de nulidade ou anulação de casamento.
 
 4. Qualquer interessado tem o direito de requerer judicialmente a notificação pessoal do perfilhando, dos seus descendentes ou dos seus representantes legais, para declararem, no prazo de trinta dias, se dão o seu assentimento à perfilhação, considerando-se esta aceite no caso de falta de resposta e sendo cancelado o registo no caso de recusa.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 > Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01

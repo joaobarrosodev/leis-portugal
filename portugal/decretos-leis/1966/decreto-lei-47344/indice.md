@@ -526,6 +526,8 @@
 
 [Artigo 201.º — (Aplicação dos bens a outro fim)](anexo/artigo-0201.md)
 
+[Artigo 201.º-A — Publicidade](anexo/artigo-0201-a.md)
+
 ## Subtítulo II — Das coisas
 
 [Artigo 202.º — (Noção)](anexo/artigo-0202.md)
@@ -4048,11 +4050,11 @@
 
 [Artigo 1596.º — (Capacidade civil)](anexo/artigo-1596.md)
 
-[Artigo 1597.º — (Processo preliminar)](anexo/artigo-1597.md)
+[Artigo 1597.º — Processo preliminar de casamento](anexo/artigo-1597.md)
 
 [Artigo 1598.º — (Certificado da capacidade matrimonial)](anexo/artigo-1598.md)
 
-[Artigo 1599.º — (Dispensa do processo preliminar)](anexo/artigo-1599.md)
+[Artigo 1599.º — Dispensa do processo preliminar de casamento](anexo/artigo-1599.md)
 
 #### Secção II — Casamento civil
 
@@ -4078,9 +4080,11 @@
 
 [Artigo 1609.º — (Dispensa)](anexo/artigo-1609.md)
 
-##### Subsecção II — Processo preliminar de publicações
+##### Subsecção II — Processo preliminar de casamento
 
-[Artigo 1610.º — (Necessidade e fim do processo de publicações)](anexo/artigo-1610.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
+[Artigo 1610.º — Necessidade e fim do processo preliminar de casamento](anexo/artigo-1610.md)
 
 [Artigo 1611.º — (Declaração de impedimentos)](anexo/artigo-1611.md)
 
@@ -4204,11 +4208,17 @@
 
 #### Secção II — Registo por transcrição
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
 ##### Subsecção I — Disposição geral
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 1654.º — (Casos de transcrição)](anexo/artigo-1654.md)
 
 ##### Subsecção II — Transcrição dos casamentos católicos celebrados em Portugal
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 1655.º — (Remessa do duplicado ou certidão do assento)](anexo/artigo-1655.md)
 
@@ -4226,11 +4236,15 @@
 
 ##### Subsecção III — Transcrição dos casamentos civis urgentes
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
+
 [Artigo 1662.º — (Conteúdo do assento)](anexo/artigo-1662.md)
 
 [Artigo 1663.º — (Transcrição)](anexo/artigo-1663.md)
 
 ##### Subsecção IV — Transcrição dos casamentos de portugueses no estrangeiro
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 1664.º — (Registo consular)](anexo/artigo-1664.md)
 
@@ -4241,6 +4255,8 @@
 [Artigo 1667.º — (Recusa da transcrição)](anexo/artigo-1667.md)
 
 ##### Subsecção V — Transcrição dos casamentos admitidos a registo
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
 [Artigo 1668.º — (Processo de transcrição)](anexo/artigo-1668.md)
 
