@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-01-01 | Decreto-Lei n.º 287/2003 |
 | 2005-01-05 | Decreto-Lei n.º 2/2005 |
 | 2006-06-30 | Declaração de Rectificação n.º 28-A/2006 e mais 1 ato |
+| 2007-09-29 | Decreto-Lei n.º 324/2007 |

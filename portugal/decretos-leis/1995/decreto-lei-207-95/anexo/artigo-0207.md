@@ -2,6 +2,8 @@
 
 1 - A Conservatória dos Registos Centrais deve prestar as informações que lhe forem solicitadas pelos interessados sobre a existência dos testamentos e das escrituras registadas no índice geral e sobre a data e repartição em que esses documentos foram lavrados.
 
-2 - As informações referentes a testamentos só podem ser prestadas mediante requerimento acompanhado da certidão de óbito do testador ou a pedido do próprio testador ou do seu procurador com poderes especiais.
+2 - As informações referentes a testamentos só podem ser prestadas após a verificação do falecimento do testador ou, em vida deste, a seu pedido ou do seu procurador com poderes especiais.
 
 3 - As informações são prestadas por escrito, em impresso de modelo especial, ou por certidão.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
