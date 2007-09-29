@@ -6,9 +6,15 @@
 
 2 - Certificados de admissibilidade de firma ou denominação e certificados negativos:
 
-2.1 - Emissão, renovação e segunda via do certificado ... 56
+2.1 - ...
 
-2.2 - Pela urgência na emissão, renovação e segunda via do certificado são acrescidos em 50% os respectivos emolumentos.
+2.2 - ...
+
+2.3 - Invalidação da emissão, renovação e segunda via do certificado - (euro) 8.
+
+2.4 - Desistência do pedido de emissão, renovação e segunda via do certificado - (euro) 6.
+
+2.5 - Recusa de emissão, renovação e segunda via do certificado - (euro) 8.
 
 3 - Inscrição no ficheiro central de pessoas colectivas ... 20
 
@@ -79,6 +85,8 @@ A partir de 201 ... 2
 8.4.1 - A nível nacional ... 500
 
 8.4.2 - A nível concelhio ... 150
+
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 40/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/40-2007-640908), em vigor a partir de 2007-10-31
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 11-I/2003 - Diário da República n.º 226/2003, Suplemento n.º 1, Série I-A de 2003-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-i-2003-647729), em vigor a partir de 2003-09-22
 
