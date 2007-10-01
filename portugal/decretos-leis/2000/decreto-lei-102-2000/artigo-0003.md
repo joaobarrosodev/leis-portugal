@@ -23,3 +23,5 @@ f) Organizar o registo individual dos sujeitos responsáveis pelas infracções 
 g) Elaborar um relatório anual sobre a actividade inspectiva, até ao fim do mês de Abril do ano seguinte àquele a que respeita.
 
 3 - Nos serviços regionais, deve funcionar um serviço informativo incumbido de prestar esclarecimentos e receber pedidos de intervenção, no âmbito das suas competências.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 326-B/2007 - Diário da República n.º 188/2007, 1º Suplemento, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/326-b-2007-398496), em vigor a partir de 2007-10-01

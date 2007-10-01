@@ -6,10 +6,12 @@
 
 3 - Depois de confirmado pelo dirigente com competência inspectiva e de notificado ao infractor, o auto de notícia não pode ser sustado.
 
-4 - Se a infracção consistir na falta de pagamento de quantias devidas a trabalhadores, será apurado o respectivo montante, podendo, para esse efeito, o inspector do trabalho notificar o empregador nos termos do artigo 11.º, n.º 1, alínea m).
+4 - Se a infracção consistir na falta de pagamento de quantias devidas a trabalhadores, será apurado o respectivo montante, podendo, para esse efeito, o inspector do trabalho notificar o empregador nos termos do artigo 11.º, n.º 1, alínea l).
 
 5 - Se a infracção consistir na falta de pagamento de quantias devidas à segurança social, será dado conhecimento à respectiva instituição, podendo ser apurado o seu montante, o qual constitui título executivo.
 
-6 - Sem prejuízo da colaboração com os serviços competentes da segurança social, o apuramento referido no número anterior é obrigatório se a infracção resultar de situações de falso trabalho independente, de falta de comunicação obrigatória à segurança social ou de prestação de trabalho não declarado, podendo, para esse efeito, o inspector do trabalho notificar o empregador nos termos do artigo 11.º, n.º 1, alínea m).
+6 - Sem prejuízo da colaboração com os serviços competentes da segurança social, o apuramento referido no número anterior é obrigatório se a infracção resultar de situações de falso trabalho independente, de falta de comunicação obrigatória à segurança social ou de prestação de trabalho não declarado, podendo, para esse efeito, o inspector do trabalho notificar o empregador nos termos do artigo 11.º, n.º 1, alínea l).
 
 7 - O disposto nos números anteriores é aplicável ao inquérito prévio previsto no regime geral de processamento das contravenções.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 7-M/2000 - Diário da República n.º 175/2000, 4º Suplemento, Série I-A de 2000-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/7-m-2000-642224), em vigor a partir de 2000-06-07

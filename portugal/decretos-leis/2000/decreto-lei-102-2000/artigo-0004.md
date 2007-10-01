@@ -31,3 +31,5 @@ k) Assegurar a representação e o relacionamento institucionais da Inspecção-
 4 - Estão na dependência do inspector-geral os serviços da Inspecção-Geral do Trabalho existentes nos serviços regionais.
 
 5 - Na dependência do inspector-geral existirá um gabinete de apoio técnico à gestão.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 326-B/2007 - Diário da República n.º 188/2007, 1º Suplemento, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/326-b-2007-398496), em vigor a partir de 2007-10-01

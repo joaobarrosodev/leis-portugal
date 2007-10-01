@@ -71,3 +71,5 @@
 [Artigo 26.º — Destino das coimas e multas](artigo-0026.md)
 
 [Artigo 27.º — Normas revogadas](artigo-0027.md)
+
+[Assinatura](assinatura.md)
