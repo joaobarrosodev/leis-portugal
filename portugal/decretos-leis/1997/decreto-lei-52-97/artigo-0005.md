@@ -23,3 +23,5 @@ i) Exercer as competências que lhe são atribuídas por lei.
 2 - Os pareceres, propostas e recomendações emitidos pelo Conselho no exercício das suas competências são remetidos ao membro do Governo responsável pela área do desporto.
 
 3 - O Conselho elabora um relatório anual de actividades, que apresenta ao membro do Governo referido no número anterior.
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 315/2007 - Diário da República n.º 180/2007, Série I de 2007-09-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2007-642197), em vigor a partir de 2007-10-01
