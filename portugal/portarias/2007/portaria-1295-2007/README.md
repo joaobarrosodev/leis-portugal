@@ -1,0 +1,16 @@
+# Portaria n.º 1295/2007
+
+Aprova o novo modelo e as especificações técnicas da estampilha fiscal aplicável aos produtos de tabaco manufacturado
+
+- Identificador: `pt:dre:642532:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2007-114569161)
+- Registo no leis-portugal: `data/portugal/portarias/2007/portaria-1295-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-10-01 | Portaria n.º 1295/2007 |

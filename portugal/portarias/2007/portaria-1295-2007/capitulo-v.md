@@ -1,0 +1,33 @@
+### Capítulo V — Inutilização e extravio
+
+21.º A inutilização de estampilhas deve ser solicitada às autoridades aduaneiras, com indicação do local, data e motivos justificativos, sendo obrigatoriamente efectuada sob controlo presencial daquelas, lavrando-se o respectivo auto, que identificará, designadamente, o tipo de produto, o espaço fiscal e o ano económico a que respeitam as estampilhas, procedendo-se, ainda, ao registo na conta corrente.
+
+22.º No caso de a inutilização ocorrer fora do território nacional, a falta de apresentação das estampilhas especiais deve ser justificada mediante declaração adequada, emitida pelas autoridades competentes do país para onde as estampilhas foram remetidas, que identificará o tipo de produto e o ano económico a que respeitam as estampilhas.
+
+23.º As inutilizações de estampilhas, ocorridas durante o processo de fabrico nos entrepostos de produção situados no território nacional, podem ser objecto de procedimento simplificado de justificação.
+
+24.º Para efeitos do número anterior, consideram-se automaticamente justificadas as inutilizações de estampilhas até ao limite de 2 % das estampilhas consumidas anualmente, no decorrer do processo produtivo.
+
+25.º As estampilhas especiais não utilizadas até 31 de Dezembro do ano a que respeitem devem ser destruídas sob controlo presencial das autoridades aduaneiras, nos termos do n.º 21.º
+
+26.º A inutilização ou o extravio de estampilhas, devidos a caso fortuito ou de força maior, só podem ser justificados em face de prova reconhecida em despacho ministerial proferido em processo administrativo, devendo ser comunicados à estância aduaneira competente, para efeitos de confirmação, até ao 2.º dia útil imediato ao da sua ocorrência.
+
+27.º Para efeitos do n.º 7 do artigo 93.º do Código dos Impostos Especiais de Consumo, os produtos de tabaco manufacturado podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
+
+a) Maços de cigarros - até ao final do 2.º mês do ano seguinte ao que corresponde a estampilha aposta;
+
+b) Restantes produtos de tabaco - até ao final do ano seguinte ao que corresponde a estampilha aposta.
+
+28.º Sem prejuízo do disposto na alínea a) do número anterior, os maços de cigarros que tenham apostas as estampilhas especiais abaixo indicadas podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
+
+a) Estampilha especial em uso no ano de 2007 - até ao final do 4.º mês do ano de 2008;
+
+b) Estampilha especial, aprovada pela presente portaria, respeitante ao ano económico de 2008 - até ao final do 3.º mês do ano de 2009.
+
+29.º As existências das estampilhas referidas na alínea a) do número anterior, não utilizadas até 31 de Dezembro de 2007, deverão ser destruídas nos termos do n.º 21.
+
+30.º A presente portaria entra em vigor a partir do dia 1 de Janeiro de 2008, com excepção dos n.os 1 a 5, que entram imediatamente em vigor, para efeitos de produção e venda do novo modelo de estampilha.
+
+31.º As Portarias n.os 443/90, de 16 de Junho, e 67/94, de 31 de Janeiro, vigoram até 31 de Dezembro de 2007, sendo revogadas com a entrada em vigor da presente portaria.
+
+32.º O modelo de estampilha referido no n.º 2 da presente portaria só poderá ser utilizado nas embalagens de produtos de tabaco manufacturado introduzidas no consumo a partir de 1 de Janeiro de 2008.
