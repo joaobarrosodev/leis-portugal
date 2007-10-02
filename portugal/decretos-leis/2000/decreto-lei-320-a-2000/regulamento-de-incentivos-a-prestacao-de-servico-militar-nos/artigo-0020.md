@@ -2,6 +2,8 @@
 
 1 - A remuneração dos militares em RC e RV será equiparada aos níveis retributivos dos postos correspondentes dos quadros permanentes (QP), incluindo os abonos, diferenciais, suplementos e subsídios.
 
-2 - A adaptação das remunerações dos militares referidos no número anterior é faseada no tempo, de acordo com o calendário a definir por despacho conjunto dos Ministros da Defesa Nacional e das Finanças, cujo período de adaptação não poderá exceder 24 meses após a publicação do presente diploma.
+2 - (Revogado.)
 
 3 - O valor das remunerações referidas no n.º 1 é fixado por portaria conjunta dos Ministros da Defesa Nacional e das Finanças.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 320/2007 - Diário da República n.º 187/2007, Série I de 2007-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2007-642062), em vigor a partir de 2007-10-02
