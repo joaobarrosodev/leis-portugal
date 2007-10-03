@@ -25,3 +25,5 @@ Nas secretarias e conservatórias divididas em secções, o montante a despender
 4 - No fim de cada trimestre o saldo positivo que vier a ser apurado é depositado a favor dos Serviços Sociais do Ministério da Justiça e o saldo negativo é suportado pelo Cofre dos Conservadores, Notários e Funcionários de Justiça.
 
 5 - O saldo das taxas de reembolso constitui receita dos Serviços Sociais do Ministério da Justiça.
+
+> Alterado pelo/a Artigo 155.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2017-01-01

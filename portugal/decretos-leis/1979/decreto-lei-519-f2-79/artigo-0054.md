@@ -20,6 +20,8 @@ e) Em qualquer das situações, ficam assegurados aos conservadores e notários 
 
 5 - A participação emolumentar corresponde ao vencimento de exercício e só é de abonar nos casos em que a este haja direito.
 
-6 - As participações emolumentares previstas no n.º 1 do presente artigo serão actualizadas periodicamente por portaria do Ministro da Justiça.
+6 - As participações emolumentares previstas nos números anteriores são abonadas pela Direcção-Geral dos Registos e do Notariado.
+
+> Alterado pelo/a Artigo 155.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 71/80 - Diário da República n.º 88/1980, Série I de 1980-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-1980-681996), em vigor a partir de 1980-04-20
