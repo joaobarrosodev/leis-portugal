@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-09-17 | leis-portugal (ato por identificar) |
+| 2007-10-09 | Lei n.º 62/2007 |
