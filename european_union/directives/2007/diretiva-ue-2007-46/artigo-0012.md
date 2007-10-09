@@ -1,0 +1,9 @@
+###### Artigo 12.º — Disposições relativas à conformidade da produção
+
+1. Um Estado-Membro que conceda uma homologação CE deve tomar as medidas necessárias, previstas no anexo X, para verificar, eventualmente em cooperação com as entidades homologadoras de outros Estados-Membros, se foram tomadas as medidas adequadas para assegurar que os veículos, sistemas, componentes ou unidades técnicas, consoante o caso, produzidos estão em conformidade com o modelo ou tipo homologado.
+
+2. Um Estado-Membro que tenha concedido uma homologação CE deve tomar as medidas necessárias, previstas no anexo X, relativas a essa homologação para verificar, eventualmente em cooperação com as entidades homologadoras de outros Estados-Membros, se as medidas constantes do n.º 1 continuam a ser adequadas e se os veículos, sistemas, componentes ou unidades técnicas, consoante o caso, produzidos continuam a estar em conformidade com o modelo ou tipo homologado.
+
+A verificação para assegurar que os produtos estão em conformidade com o modelo ou tipo homologado é limitada aos procedimentos previstos no anexo X e nos actos regulamentares que contêm requisitos específicos. Para o efeito, a entidade homologadora do Estado-Membro que concedeu a homologação CE pode realizar qualquer das verificações ou ensaios previstos nos actos regulamentares enumerados nos anexos IV ou XI em amostras recolhidas nas instalações do fabricante, nomeadamente nas instalações de produção.
+
+3. Caso um Estado-Membro que tenha concedido uma homologação CE apure que as medidas constantes do n.º 1 não são aplicadas, se afastam significativamente das disposições e planos de controlo aprovados ou deixaram de ser aplicadas, embora a produção não tenha sido interrompida, deve tomar as medidas necessárias, incluindo a revogação da homologação, para garantir que o procedimento relativo à conformidade da produção seja aplicado de forma correcta.
