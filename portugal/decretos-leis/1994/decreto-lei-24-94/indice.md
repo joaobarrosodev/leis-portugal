@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Tutela](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Duração](artigo-0003.md)
 
 ### Capítulo II — Regime de instalação dos institutos politécnicos
+
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
 
 [Artigo 4.º — Autonomia](artigo-0004.md)
 
@@ -29,6 +33,8 @@
 [Artigo 11.º — Comissão de fiscalização](artigo-0011.md)
 
 ### Capítulo III — Regime de instalação das escolas superiores
+
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
 
 [Artigo 12.º — Autonomia](artigo-0012.md)
 
@@ -50,6 +56,8 @@
 
 ### Capítulo IV — Regime de instalação das escolas superiores não integradas em institutos politécnicos
 
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
+
 [Artigo 21.º — Autonomia](artigo-0021.md)
 
 [Artigo 22.º — Director](artigo-0022.md)
@@ -66,6 +74,8 @@
 
 ### Capítulo V — Disposições finais
 
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
+
 [Artigo 28.º — Escolas sob dupla tutela](artigo-0028.md)
 
 [Artigo 29.º — Administradores e secretários](artigo-0029.md)
@@ -75,6 +85,8 @@
 [Artigo 31.º — Estatuto remuneratório](artigo-0031.md)
 
 ### Capítulo VI — Disposições transitórias
+
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
 
 [Artigo 32.º — Cessação de mandatos](artigo-0032.md)
 

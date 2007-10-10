@@ -6,4 +6,6 @@
 
 3 - O subdirector é nomeado em regime de comissão de serviço.
 
+> Revogado pelo/a Artigo 182.º do/a [Lei n.º 62/2007 - Diário da República n.º 174/2007, Série I de 2007-09-10](https://diariodarepublica.pt/dr/detalhe/lei/62-2007-640339), em vigor a partir de 2007-10-10
+
 > Retificado pelo/a [Declaração de Rectificação n.º 38/94 - Diário da República n.º 76/1994, 2º Suplemento, Série I-A de 1994-03-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/38-1994-197278), em vigor a partir de 1994-03-31
