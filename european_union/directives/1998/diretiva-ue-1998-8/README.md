@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-06-19 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |
 | 2007-01-19 | DIRECTIVA 2006/140/CE |
 | 2007-04-24 | DIRECTIVA 2007/20/CE |
+| 2007-10-11 | DIRECTIVA 2007/47/CE |
