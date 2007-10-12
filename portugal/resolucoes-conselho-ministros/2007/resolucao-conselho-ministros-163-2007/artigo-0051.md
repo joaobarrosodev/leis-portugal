@@ -1,0 +1,11 @@
+###### Artigo 51.º — Bens patrimoniais imóveis
+
+1 - Os bens patrimoniais imóveis correspondem a áreas de interesse arqueológico e a edifícios que, pelo seu interesse histórico, arquitectónico, etnográfico ou ambiental, devem ser alvo de medidas de protecção e promoção, estando devidamente identificadas na planta do património.
+
+2 - A estes imóveis corresponde a área de protecção legalmente estabelecida para os imóveis classificados ou em vias de classificação, definindo-se para o restante património áreas de salvaguarda específicas ou de 50 m, de acordo com a planta de ordenamento.
+
+3 - Nestes imóveis e nas áreas de protecção respectivas, sem prejuízo do licenciamento ou autorização que por lei compete à Câmara Municipal, a aprovação de obras de construção e de quaisquer trabalhos que alterem a topografia, os alinhamentos e as cérceas e, em geral, a distribuição de volumes e coberturas ou o revestimento exterior dos edifícios fica sujeita ao parecer prévio da comissão municipal do património cultural e paisagístico, criada por despacho da Câmara Municipal, sem prejuízo do parecer prévio do organismo de tutela do património, no caso dos imóveis classificados e em vias de classificação.
+
+4 - A demolição de imóveis de interesse patrimonial só é permitida, sem prejuízo do disposto na lei geral para imóveis classificados ou em vias de classificação, quando seja considerada como necessária à execução de equipamentos ou infra-estruturas da competência da autarquia ou da administração central, casos em que a demolição é objecto de discussão pública promovida nos termos dos n.os 3 e 4 do artigo 22.º do [Decreto-Lei n.º 555/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/555-1999-655682), de 16 de Dezembro, com a nova redacção dada pelo [Decreto-Lei n.º 177/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), de 4 de Junho.
+
+5 - A instrução de processos de operações urbanísticas a sujeitar a licença ou autorização que respeitem a imóveis de interesse patrimonial devem, sem prejuízo do disposto na lei no que respeita aos imóveis classificados ou em vias de classificação, conter a descrição histórica e arqueológica do imóvel em causa e propor as respectivas medidas cautelares e de minimização da intervenção.
