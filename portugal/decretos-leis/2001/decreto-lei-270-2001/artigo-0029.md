@@ -1,11 +1,13 @@
 ###### Artigo 29.º — Atribuição da licença
 
-1 - Decidida a atribuição da licença, a entidade licenciadora notificará o requerente para, no prazo de 20 dias, aceitar por escrito as condições da mesma e, designadamente, a caução e o seu montante, que deve ser prestada no prazo fixado na notificação, o qual não pode ser inferior a 60 dias nem superior a seis meses.
+1 - Reunidas as condições para a atribuição da licença, a entidade licenciadora notifica o requerente para, no prazo de 20 dias, aceitar por escrito as condições da mesma e, designadamente, a caução e o respectivo montante, que deve ser prestada dentro do prazo fixado na notificação, o qual não pode ser superior a seis meses.
 
-2 - Após o requerente ter aceite os termos e condições constantes da notificação e preste a caução nos termos do número anterior, a entidade licenciadora atribuirá a licença.
+2 - O requerente comprova perante a entidade licenciadora que a caução foi prestada, e em que termos, de acordo com o disposto no artigo 52.º
 
-3 - A atribuição da licença será notificada ao requerente acompanhada de um exemplar do plano de pedreira aprovado, com conhecimento à câmara municipal e entidades competentes pela aprovação do plano de pedreira.
+3 - A entidade licenciadora notifica o requerente da atribuição da licença, acompanhada de um exemplar do plano de pedreira aprovado, e da solicitação para entrega, no prazo de 180 dias, do respectivo programa trienal, com conhecimento à câmara municipal ou à DRE, consoante o caso, e à entidade competente pela aprovação do PARP.
 
 4 - A falta de aceitação ou a falta de prestação da caução em tempo equivalem à recusa da licença por parte do requerente.
 
 5 - Sem prejuízo do disposto no número anterior, um pedido devidamente instruído de licença de exploração formulado ao abrigo de licença de pesquisa só pode ser indeferido no caso de não ser aprovado o plano de pedreira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13

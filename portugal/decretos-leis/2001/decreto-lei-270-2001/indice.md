@@ -30,6 +30,8 @@
 
 [Artigo 11.º — Entidades competentes para a atribuição de licença de pesquisa ou de exploração](artigo-0011.md)
 
+[Artigo 10.º-A — Classes de pedreiras](artigo-0010-a.md)
+
 ### Capítulo IV — Do contrato de pesquisa e exploração ou só de exploração
 
 [Artigo 12.º — Tipos de contrato e forma](artigo-0012.md)
@@ -76,13 +78,13 @@
 
 [Artigo 31.º — Vistoria à exploração](artigo-0031.md)
 
-[Artigo 32.º — Informações recíprocas e cadastro](artigo-0032.md)
+[Artigo 32.º — Cadastro](artigo-0032.md)
 
 [Artigo 33.º — Anexos de pedreira](artigo-0033.md)
 
-[Artigo 34.º — Alteração do regime de licenciamento](artigo-0034.md)
+[Artigo 34.º — Ampliação e alteração do regime de licenciamento](artigo-0034.md)
 
-[Artigo 35.º — Coordenação de operações de pedreiras contíguas ou vizinhas](artigo-0035.md)
+[Artigo 35.º — Projecto integrado](artigo-0035.md)
 
 [Artigo 36.º — Fusão de pedreiras contíguas ou confinantes](artigo-0036.md)
 
@@ -116,7 +118,7 @@
 
 [Artigo 50.º — Abandono](artigo-0050.md)
 
-[Artigo 51.º — Dados estatísticos e relatórios técnicos relativos ao plano de pedreira](artigo-0051.md)
+[Artigo 51.º — Dados estatísticos e relatórios técnicos relativos ao plano de pedreira e pesquisa](artigo-0051.md)
 
 [Artigo 52.º — Caução](artigo-0052.md)
 
@@ -136,7 +138,7 @@
 
 ### Capítulo IX — Das sanções
 
-[Artigo 59.º — Contra-ordenações](artigo-0059.md)
+[Artigo 59.º — Contra-ordenações e coimas](artigo-0059.md)
 
 [Artigo 60.º — Sanções acessórias](artigo-0060.md)
 
@@ -144,21 +146,27 @@
 
 [Artigo 62.º — Reposição da situação anterior à infracção](artigo-0062.md)
 
+[Artigo 61.º-A — Afectação do produto das coimas](artigo-0061-a.md)
+
 ### Capítulo X — Disposições transitórias
 
-[Artigo 63.º — Pedreiras existentes](artigo-0063.md)
+[Artigo 63.º — Explorações existentes](artigo-0063.md)
 
-[Artigo 64.º — Pedidos de licenciamento pendentes](artigo-0064.md)
+[Artigo 64.º — Pedidos de licenciamento ou de adaptação pendentes](artigo-0064.md)
 
 ### Capítulo XI — Disposições finais
 
 [Artigo 65.º — Medidas cautelares](artigo-0065.md)
 
-[Artigo 66.º — Actuação dos agentes e funcionários da Administração](artigo-0066.md)
+[Artigo 66.º — Normalização de procedimentos e obrigações dos profissionais da Administração Pública](artigo-0066.md)
 
 [Artigo 67.º — Taxas](artigo-0067.md)
 
 [Artigo 68.º — Norma revogatória](artigo-0068.md)
+
+[Artigo 67.º-A — Regiões Autónomas](artigo-0067-a.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Trabalhos de campo nas pesquisas](anexo-i/anexo.md)
 
@@ -166,8 +174,10 @@
 
 [Anexo III — Pedido de parecer de localização](anexo-iii/anexo.md)
 
-[Anexo IV — Requerimento](anexo-iv/anexo.md)
+[Anexo IV — Minuta de requerimento para atribuição de licença de exploração](anexo-iv/anexo.md)
 
 [Anexo V — Termo de responsabilidade do responsável técnico do plano de pedreira](anexo-v/anexo.md)
 
 [Anexo VI — Plano de pedreira](anexo-vi/anexo.md)
+
+[Artigo VII — Condições técnicas a impor na ausência de parecer](anexo-vi/artigo-vii.md)

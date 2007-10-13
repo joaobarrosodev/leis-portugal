@@ -8,6 +8,10 @@ a) Se recusarem a explorá-la por sua conta ou não mostrem poder fazê-lo em co
 
 b) Neguem a concessão do consentimento para a sua exploração por outrem ou exijam condições inaceitáveis, de acordo com os critérios fixados no artigo 8.º
 
-3 - No caso de expropriação dos terrenos a favor de terceiros, deve o Ministro de Economia determinar a abertura de concurso para outorga do respectivo direito, salvo o disposto no número seguinte.
+3 - No caso de expropriação dos terrenos a favor de terceiros, deve o ministro que tutela a área da economia determinar a abertura de concurso para outorga do respectivo direito, salvo o disposto no número seguinte.
+
+4 - Cessa o previsto no número anterior sempre que se trate de um explorador licenciado já existente em área adjacente, devendo neste caso a expropriação ser operada a seu favor.
 
 4 - Cessa o previsto no número anterior sempre que se trate de um explorador licenciado já existente, devendo neste caso a expropriação ser operada a seu favor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13

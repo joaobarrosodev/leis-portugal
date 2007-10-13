@@ -1,29 +1,33 @@
 ###### Artigo 27.º — Do pedido de licença de exploração
 
-1 - O requerente de uma licença de exploração deve apresentar à entidade licenciadora, em sextuplicado, os seguintes documentos:
+1 - O requerente de uma licença de exploração deve apresentar à entidade licenciadora, em duplicado e igualmente em suporte digital, os seguintes documentos:
 
 a) Documentos administrativos:
 
-i) Requerimento de acordo com as minutas do anexo IV deste diploma;
+i) Requerimento de acordo com a minuta do anexo IV deste diploma;
 
 ii) Certidão do parecer favorável de localização quando exigível nos termos previstos no artigo 9.º deste diploma;
 
 iii) Titulo comprovativo da propriedade do prédio ou certidão do contrato quando o explorador não for o proprietário;
 
-iv) Termo de responsabilidade do responsável técnico pelo plano de pedreira de acordo com as minutas do anexo V deste diploma;
+iv) Termo de responsabilidade do responsável técnico pelo plano de pedreira de acordo com a minuta do anexo v do presente decreto-lei, do qual faz parte integrante;
 
 v) Estudo de impacte ambiental no caso de explorações sujeitas a avaliação de impacte ambiental;
 
-vi) Planta de localização à escala de 1:25000 com indicação dos acessos ao local, abrangendo um raio de 4 km;
+vi) Planta de localização à escala de 1:25 000 com indicação dos acessos ao local, abrangendo um raio de 2 km;
 
-vii) Planta cadastral à escala de 1:2000, com implantação da pedreira e indicação dos limites da propriedade, dos confinantes e dos acessos ao local;
+vii) Planta cadastral à escala de 1:2000, ou outra eventualmente existente, à escala adequada, com implantação da pedreira e indicação dos limites da propriedade, dos confinantes e dos acessos ao local, bem como das servidões existentes;
 
-viii) Planta topográfica à escala de 1:500 ou de 1:1000, indicando a localização dos anexos de pedreira quando eles estejam previstos;
+viii) Planta topográfica com escala adequada à dimensão da pedreira, preferencialmente de 1:500 ou de 1:1000, indicando a localização dos anexos de pedreira quando eles estejam previstos;
 
-b) Estudo de viabilidade económica;
+b) Justificação sumária de viabilidade económica;
 
-c) Documentos técnicos relativos ao plano de pedreira previstos no anexo VI deste diploma.
+c) Documentos técnicos relativos ao plano de pedreira previstos no anexo vi do presente decreto-lei, do qual faz parte integrante.
 
-2 - O requerente poderá não apresentar um ou mais dos documentos técnicos referidos no anexo VI quando, baseando-se nas características da pedreira que pretende licenciar, justifique devidamente que tais documentos não são necessários para a execução do plano de pedreira.
+2 - O requerente poderá não apresentar, com sujeição à aceitação das entidades competentes para a aprovação do plano de lavra e do PARP, um ou mais dos elementos técnicos referidos no anexo vi, baseando-se nas características da pedreira que pretende licenciar e desde que justifique devidamente que tais elementos não são necessários para a execução do plano de pedreira.
 
-3 - Quando na instrução do processo se verificar que este não se encontra em conformidade com o disposto nos artigos anteriores, a entidade licenciadora solicitará ao requerente, no prazo de 10 dias, os elementos em falta, suspendendo-se os prazos do procedimento até à apresentação destes.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13
+
+> Retificado pelo/a [Declaração de Rectificação n.º 20-AP/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-ap-2001-203230), em vigor a partir de 2001-10-11

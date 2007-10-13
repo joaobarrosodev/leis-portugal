@@ -2,7 +2,7 @@
 
 A pesquisa abrange o conjunto de estudos e trabalhos, anteriores à fase de exploração, que têm por fim o dimensionamento, a determinação das características e a avaliação do interesse económico do aproveitamento de massas minerais.
 
-As actividades de pesquisa serão realizadas tendo em consideração o princípio das melhores tecnologias disponíveis (MTD), sendo que, perante a possibilidade de optar por várias metodologias para obter os resultados pretendidos com a pesquisa, usar-se-á aquela que, de acordo com as MTD, minimize os impactes ambientais.
+As actividades de pesquisa serão realizadas tendo em consideração o princípio das melhores técnicas disponíveis (MTD), sendo que, perante a possibilidade de optar por várias metodologias para obter os resultados pretendidos com a pesquisa, usar-se-á aquela que, de acordo com as MTD, minimize os impactes ambientais.
 
 Salvo disposição específica em portaria de cativação, os trabalhos de campo na pesquisa compreendem:
 
@@ -16,4 +16,6 @@ c) Realização de sondagens mecânicas ou sanjas (com dimensão até 30 m de co
 
 d) Colheita de amostras para ensaios laboratoriais ou semi-industriais (volume de amostra até 10 t);
 
-II) Actividade de carácter excepcional, apenas aplicáveis caso as previamente enumeradas sejam tecnicamente inviáveis para obter os resultados pretendidos com a pesquisa e quando esteja em causa a pesquisa de rochas ornamentais ou industriais, abertura de uma frente de desmonte (ou de duas frentes perpendiculares) com a dimensão máxima de 5 m de altura, 10 m de comprimento e 10 m de largura.
+II) Actividades de carácter excepcional, apenas aplicáveis caso as previamente enumeradas sejam tecnicamente inviáveis para obter os resultados pretendidos com a pesquisa e quando esteja em causa a pesquisa de rochas ornamentais ou industriais, abertura de uma frente de desmonte (ou de duas frentes perpendiculares) com a dimensão máxima de 5 m de altura, 10 m de comprimento e 10 m de largura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13

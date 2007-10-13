@@ -2,26 +2,18 @@
 
 Elementos constituintes
 
-(ver quadro no documento original)
+A) Pedreiras da classe 1
 
-O conteúdo técnico das peças desenhadas relativas ao plano ambiental de recuperação paisagística (PARP) deve referir, pelo menos, os elementos limítrofes a proteger, a implementação da vegetação e protecção e enquadramento e a configuração da pedreira no decurso e no final dos trabalhos.
+(ver documento original)
 
-O PARP deverá sempre contemplar as seguintes situações:
+B) Pedreiras das classes 2 e 3
 
-Contabilidade da proposta com os planos municipais ratificados para o concelho;
+(ver documento original)
 
-Caso existam na exploração infra-estruturas de apoio (oficinas, armazéns, escritórios, refeitórios, etc.), indicar a sua implantação correcta e precisa;
+C) Pedreiras da classe 4
 
-No caso de a área ser atravessada por linha de água deverá a mesma ser objecto de tratamento e integração paisagística;
+(ver documento original)
 
-Qualquer alteração da linha de água deverá ser sujeita a licenciamento da DRAOT, de acordo com a legislação em vigor;
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13
 
-Deverão ser definidos os acessos e circulação à exploração e sua ligação à rede viária envolvente;
-
-Delimitação de áreas para parques de veículos e sua manutenção, de modo a minimizar os níveis de ruído e evitar contaminação dos aquíferos;
-
-Tratamento das águas envolventes às construções de apoio à actividade e, caso existam estruturas objecto de licenciamento industrial ou outro tipo de licenciamento de acordo com a legislação vigente, deverão as mesmas ser consideradas no projecto;
-
-Legislação em vigor, nomeadamente a referente ao condicionamento da arborização com espécies florestais de rápido crescimento e à introdução de espécies exóticas;
-
-Finda a exploração e desde que tecnicamente possível, o PARP deve visar a reconstituição dos terrenos para utilização segundo as finalidades a que estavam adstritos antes do início da mesma, salvo se de outro modo tiver sido estabelecido pelas entidades competentes.
+> Retificado pelo/a [Declaração de Rectificação n.º 20-AP/2001 - Diário da República n.º 278/2001, 3º Suplemento, Série I-A de 2001-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-ap-2001-203230), em vigor a partir de 2001-10-11

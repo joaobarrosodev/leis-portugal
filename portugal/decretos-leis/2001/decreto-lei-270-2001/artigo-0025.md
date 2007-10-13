@@ -8,4 +8,6 @@ b) Por renúncia, se o respectivo titular comunicar à entidade licenciadora a s
 
 c) Por revogação da entidade licenciadora, se o titular não observar a presente lei ou os termos e condições da licença.
 
-2 - A cessação da licença deve ser comunicada, de imediato, ao IGM, para efeitos de cadastro.
+2 - A cessação da licença deve ser comunicada, de imediato, à DGEG, para efeitos de cadastro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13

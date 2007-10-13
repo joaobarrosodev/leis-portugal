@@ -6,4 +6,6 @@
 
 3 - A emissão de licença ou aprovação substitutiva das anteriores, nos termos deste artigo, não consubstancia novo licenciamento, nem a pedreira incorporante nova pedreira, sendo dispensada prévia autorização de localização ou acordo do proprietário dos prédios em que se inserem as pedreiras preexistentes e incorporadas, sucedendo o titular da pedreira incorporante nas posições jurídicas detidas pelos anteriores exploradores nos precisos termos dos respectivos contratos de exploração e licenças.
 
-4 - Sem prejuízo do disposto nos números anteriores, quando da fusão de pedreiras resulte incorporação de novas áreas não licenciadas, deve ser observado o regime jurídico de avaliação de impacte ambiental, assim como o disposto no artigo 34.º, se aplicáveis.
+4 - Quando da fusão não se verifique ampliação superior a 30 % relativamente ao conjunto das áreas licenciadas, ou uma área final de ampliação superior a 25 ha, ficam os exploradores obrigados a mera comunicação prévia à câmara municipal e à entidade competente pela aprovação do PARP, as quais, caso não se pronunciem no prazo de 20 dias, se considera nada terem a opor à localização, sem prejuízo do cumprimento do regime jurídico de AIA, se aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 340/2007 - Diário da República n.º 197/2007, Série I de 2007-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/340-2007-641403), em vigor a partir de 2007-10-13
