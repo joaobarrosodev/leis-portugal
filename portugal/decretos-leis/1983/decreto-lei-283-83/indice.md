@@ -84,6 +84,8 @@
 
 [Artigo 34.º — (Termos e certificados)](artigo-0034.md)
 
+[Artigo 34.º-A — Emolumentos](artigo-0034-a.md)
+
 [Artigo 35.º — (Controlo e estatística)](artigo-0035.md)
 
 [Artigo 36.º — (Direcção-Geral do Ensino Superior)](artigo-0036.md)
@@ -93,3 +95,5 @@
 [Artigo 37.º — (Disposição revogatória)](artigo-0037.md)
 
 [Artigo 38.º — (Disposições transitórias)](artigo-0038.md)
+
+[Assinatura](assinatura.md)
