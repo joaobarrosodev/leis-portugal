@@ -206,30 +206,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0001)) JO C 14 de 16.1.2001, p. 41.
+> ([^1^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0001)) JO C 14 de 16.1.2001, p. 41.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 12 de Dezembro de 2000 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Março de 2001.
+> ([^2^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 12 de Dezembro de 2000 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Março de 2001.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0003)) JO L 319 de 12.12.1994, p. 28. Directiva alterada pela Directiva 98/35/CE (JO L 172 de 17.6.1998, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0003)) JO L 319 de 12.12.1994, p. 28. Directiva alterada pela Directiva 98/35/CE (JO L 172 de 17.6.1998, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0004)) Ver parte B do anexo III.
+> ([^4^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0004)) Ver parte B do anexo III.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0005)) JO C 271 de 7.10.1993, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0005)) JO C 271 de 7.10.1993, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0006)) JO C 109 de 8.4.1997, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0006)) JO C 109 de 8.4.1997, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0007)) JO L 19 de 24.1.1989, p. 16.
+> ([^7^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0007)) JO L 19 de 24.1.1989, p. 16.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0008)) JO L 209 de 24.7.1992, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2000/5/CE da Comissão (JO L 54 de 26.2.2000, p. 42).
+> ([^8^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0008)) JO L 209 de 24.7.1992, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2000/5/CE da Comissão (JO L 54 de 26.2.2000, p. 42).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0009)) JO L 167 de 2.7.1999, p. 33.
+> ([^9^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0009)) JO L 167 de 2.7.1999, p. 33.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0010)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/97/CE da Comissão (JO L 331 de 23.12.1999, p. 67).
+> ([^10^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0010)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/97/CE da Comissão (JO L 331 de 23.12.1999, p. 67).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
+> ([^11^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0012)) 18 meses a contar da data de entrada em vigor da presente directiva.
+> ([^12^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0012)) 18 meses a contar da data de entrada em vigor da presente directiva.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0015)) Regulamento (CE) ºn. 1406/2002 do Parlamento Europeu e do Conselho, de 27 de Junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 724/2004 (JO L 129 de 29.4.2004, p. 1)..
+> ([^13^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0013)) Regulamento (CE) ºn. 1406/2002 do Parlamento Europeu e do Conselho, de 27 de Junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 724/2004 (JO L 129 de 29.4.2004, p. 1)..
 
-> ([^14^](http://publications.europa.eu/resource/cellar/1e187366-a00d-42f5-8165-c84d29774e3d.0018.03/DOC_1#src.E0013)) JO L 324 de 29.11.2002, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/acb785d0-d84a-4c2d-b047-c6c0f972c3b7.0018.03/DOC_1#src.E0014)) JO L 324 de 29.11.2002, p. 1.
