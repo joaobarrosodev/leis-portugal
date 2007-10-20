@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-12-23 | Directiva 78/1026/CEE do Conselho, de 18 de Dezembro de 1978 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2007-10-20 | leis-portugal (ato por identificar) |
