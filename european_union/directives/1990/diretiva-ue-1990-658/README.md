@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-12-17 | Directiva 90/658/CEE do Conselho, de 4 de Dezembro de 1990 |
 | 1993-04-15 | leis-portugal (ato por identificar) |
+| 2007-10-20 | leis-portugal (ato por identificar) |
