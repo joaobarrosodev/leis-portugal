@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-07-07 | Directiva 93/16/CEE do Conselho, de 5 de Abril de 1993 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2007-10-20 | leis-portugal (ato por identificar) |
