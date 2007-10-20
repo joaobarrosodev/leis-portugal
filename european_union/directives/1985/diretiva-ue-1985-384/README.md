@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-08-21 | Directiva 85/384/CEE do Conselho, de 10 de Junho de 1985 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2007-10-20 | leis-portugal (ato por identificar) |
