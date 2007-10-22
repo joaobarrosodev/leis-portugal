@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Curso profissional de técnico de recuperação do património](anexo/anexo.md)
+[ANEXO — Curso profissional de técnico de recuperação do património edificado](anexo/anexo.md)
