@@ -20,6 +20,8 @@
 
 [Artigo 7.º — Gestão da dívida pública](artigo-0007.md)
 
+[Artigo 7.º-A — Regularização de responsabilidades do Serviço Regional de Saúde](artigo-0007-a.md)
+
 ### CAPÍTULO III — Despesas e alterações orçamentais
 
 [Artigo 8.º — Controlo das despesas](artigo-0008.md)

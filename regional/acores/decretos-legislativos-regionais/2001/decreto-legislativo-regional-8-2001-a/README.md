@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-05-21 | Decreto Legislativo Regional n.º 8/2001/A |
+| 2007-10-23 | Decreto Legislativo Regional n.º 16-A/2001/A e mais 1 ato |
