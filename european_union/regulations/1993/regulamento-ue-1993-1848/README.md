@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-07-10 | Regulamento (CEE) nº 1848/93 da Comissão, de 9 de Julho de 1993 |
 | 2004-12-19 | REGULAMENTO (CE) N. o 2515/94 e mais 3 atos |
+| 2007-10-26 | leis-portugal (ato por identificar) |
