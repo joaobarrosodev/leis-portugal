@@ -41,3 +41,5 @@
 [Artigo 14.º — Legislação revogada](artigo-0014.md)
 
 [Artigo 15.º — Produção de efeitos](artigo-0015.md)
+
+[Assinatura](anexo-i/assinatura.md)
