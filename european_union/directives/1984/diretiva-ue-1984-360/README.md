@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-07-16 | Directiva 84/360/CEE do Conselho, de 28 de Junho de 1984 |
+| 2007-10-30 | leis-portugal (ato por identificar) |
