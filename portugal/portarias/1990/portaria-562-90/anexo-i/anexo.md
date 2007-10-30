@@ -84,4 +84,10 @@ Malhagem mínima do pano central (no miúdo) - 80 mm.
 
 Descrição: peso de chumbo de forma fusiforme, tendo na extremidade superior um furo para amarrar a linha e na parte inferior uma coroa de anzóis.
 
+9 - Piteira
+
+Descrição: pequena haste de madeira, geralmente com a espessura de 1 cm e comprimento de 25 cm, tendo na extremidade inferior até um máximo de sete anzóis, com barbela, e que na extremidade superior está ligada a uma linha, destinando-se à captura de polvo.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1398/2007 - Diário da República n.º 206/2007, Série I de 2007-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/1398-2007-629087), em vigor a partir de 2007-10-30.
+
 > Alterado pelo/a Anexo I do/a [Portaria n.º 514/96 - Diário da República n.º 224/1996, Série I-B de 1996-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/514-1996-214544), em vigor a partir de 1996-10-01.

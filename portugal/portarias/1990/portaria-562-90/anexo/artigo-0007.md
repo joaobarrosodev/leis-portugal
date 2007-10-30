@@ -1,4 +1,4 @@
-###### Artigo 7 — Condicionamentos ao exercício da pesca
+###### Artigo 7.º — Condicionamentos ao exercício da pesca
 
 1 - O exercício da pesca na zona está sujeito aos seguintes condicionamentos:
 
@@ -26,7 +26,9 @@ l) Não é permitida a construção de pesqueiras e a colocação dentro de águ
 
 m) Não é permitido o exercício da pesca em áreas consideradas como abrigos, desovadeiras, viveiros de criação, zonas de estabulação e zonas de reprodução, como tal classificadas e identificadas pela autoridade marítima, de acordo com os dados científicos disponíveis;
 
-n) Não é permitido o exercício da pesca em áreas cujo nível das águas possa pôr em perigo a conservação da fauna aquícola salvo em casos excepcionais autorizados pela Direcção-Geral das Pescas (DGP), sob parecer do Instituto Nacional de Investigação das Pescas (INIP) e ouvida a Capitania do Porto.
+n) Não é permitido o exercício da pesca em áreas cujo nível das águas possa pôr em perigo a conservação da fauna aquícola salvo em casos excepcionais autorizados pela Direcção-Geral das Pescas (DGP), sob parecer do Instituto Nacional de Investigação das Pescas (INIP) e ouvida a Capitania do Porto;
+
+o) Não é permitida, porém, a utilização da piteira dentro da Reserva Natural do Estuário do Sado.
 
 2 - O exercício da pesca na zona está também sujeito, por razões de segurança, aos seguintes condicionamentos:
 
@@ -49,5 +51,7 @@ a) É proibida a pesca nos seguintes locais:
 8) Em zonas balneares, durante a respectiva época, a menos de 200 m da linha da praia.
 
 3 - Em caso de avaria, sinistro ou qualquer outra razão de força maior que impeça o cumprimento do disposto na alínea h) do n.º 1, bem como no caso de abandono de artes na água, deverá, desses factos, ser dado conhecimento imediato à Capitania do Porto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1398/2007 - Diário da República n.º 206/2007, Série I de 2007-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/1398-2007-629087), em vigor a partir de 2007-10-30.
 
 > Retificado pelo/a [Declaração - Diário da República n.º 201/1990, 3º Suplemento, Série I de 1990-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao/1990-546242), com efeitos a partir de 1990-09-17.

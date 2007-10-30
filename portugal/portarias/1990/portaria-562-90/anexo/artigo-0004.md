@@ -14,7 +14,7 @@ Branqueira;
 
 Solheira (para a captura de solha e linguado e choco);
 
-c) Toneiras ou taloeiras;
+c) Toneira ou taloeira e piteira;
 
 d) Covos;
 
@@ -25,3 +25,5 @@ f) Amostra, corrico ou corripo;
 g) Cana de pesca e linha de mão.
 
 3 - A descrição e características das artes referidas no n.º 2 constam do anexo I.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1398/2007 - Diário da República n.º 206/2007, Série I de 2007-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/1398-2007-629087), em vigor a partir de 2007-10-30.
