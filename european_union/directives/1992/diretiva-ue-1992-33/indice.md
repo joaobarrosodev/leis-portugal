@@ -68,18 +68,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0001)) JO n.º C 46 de 27. 2. 1990, p. 4. e
+> ([^1^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0001)) JO n.º C 46 de 27. 2. 1990, p. 4. e
 
 > JO n.º C 296 de 15. 11. 1991, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0002)) JO n.º C 240 de 16. 9. 1991, p. 193.
+> ([^2^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0002)) JO n.º C 240 de 16. 9. 1991, p. 193.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0003)) JO n.º C 182 de 23. 7. 1990, p. 19.
+> ([^3^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0003)) JO n.º C 182 de 23. 7. 1990, p. 19.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0004)) JO n.º L 225 de 12. 10. 1970, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 90/654/CEE (JO n.º L 353 de 17. 12. 1990, p. 48).
+> ([^4^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0004)) JO n.º L 225 de 12. 10. 1970, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 90/654/CEE (JO n.º L 353 de 17. 12. 1990, p. 48).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0005)) JO n.º L 26 de 31. 1. 1977, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 92/10/CEE (JO n.º L 70 de 17. 3. 1992, p. 27).
+> ([^5^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0005)) JO n.º L 26 de 31. 1. 1977, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 92/10/CEE (JO n.º L 70 de 17. 3. 1992, p. 27).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^6^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c2f472b3-bbfc-4147-a142-7c4073307fc8.0016.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/96798313-b61f-4806-b036-bbbffb56adf5.0017.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
