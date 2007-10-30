@@ -18,7 +18,7 @@
 
 Os Estados-Membros devem fixar critérios que permitam distinguir as medidas para as quais pode ser concedida uma ajuda à diversificação daquelas que podem beneficiar de apoio comunitário ao abrigo do Regulamento (CE) n.º 1698/2005.
 
-A ajuda a que se refere o n.º 1 não deve ser superior aos limites máximos relativos à contribuição do FEADER previstos na alínea a) do n.º 3 do artigo 70.º do Regulamento (CE) n.º 1698/2005.
+A ajuda prevista no n.º 1 do presente artigo não deve ser superior aos montantes e taxas de apoio estabelecidos no anexo do Regulamento (CE) n.º 1698/2005.
 
 5. As medidas de diversificação que sejam diferentes das medidas consideradas no âmbito dos Eixos 1 e 3 do Regulamento (CE) n.º 1698/20005 são elegíveis para a ajuda a que se refere o n.º 1 desde que sejam conformes aos critérios fixados no n.º 3 do artigo 87.º do Tratado, nomeadamente com as intensidades da ajuda e os critérios de elegibilidade previstos nas orientações da Comissão relativas às ajudas estatais no sector agrícola.
 

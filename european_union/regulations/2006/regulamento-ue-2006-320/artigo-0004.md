@@ -4,6 +4,14 @@
 
 Todavia, os pedidos relativos à campanha de comercialização de 2006/2007 devem ser apresentados até 31 de Julho de 2006.
 
+1-A. Até 31 de Março de 2008, as empresas podem apresentar um pedido adicional de ajuda à reestruturação para renunciarem, a partir da campanha de comercialização de 2008/2009, a uma parte ou à totalidade da quota que lhes tiver sido atribuída, caso:
+
+— tenham sido deferidos os pedidos de renúncia à quota, a partir da campanha de comercialização de 2008/2009, apresentados por iniciativa dos produtores, ao abrigo do artigo 4.º-A, ou por uma empresa, de acordo com o n.º 1 do presente artigo, e
+
+— a quota objecto de renúncia corresponda, pelo menos, à percentagem de retirada fixada em 16 de Março de 2007 pelos n.º 1 ou 2 do artigo 1.º do Regulamento (CE) n.º 290/2007 da Comissão, de 16 de Março de 2007, que fixa, para a campanha de comercialização de 2007/2008, a percentagem referida no artigo 19.º do Regulamento (CE) n.º 318/2006 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#E0009)).
+
+Todavia, as empresas situadas nos Estados-Membros em que a percentagem de retirada fixada na data especificada no segundo travessão do primeiro parágrafo seja 0 podem recorrer à possibilidade prevista nesse parágrafo, independentemente de terem sido previamente apresentados pedidos por iniciativa dos produtores ou por elas próprias.
+
 2. Os pedidos de ajuda à reestruturação devem incluir:
 
 a) Um plano de reestruturação;

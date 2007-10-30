@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros devem decidir da concessão da ajuda à reestruturação até ao final do mês de Fevereiro anterior à campanha de comercialização referida no n.º 2 do artigo 3.º. No entanto, a decisão relativa à campanha de comercialização de 2006/2007 deve ser aprovada até 30 de Setembro de 2006.
 
+Caso sejam apresentados pedidos adicionais de ajuda à reestruturação, ao abrigo do n.º 1-A do artigo 4.º, os Estados-Membros, após a verificação prevista no quarto travessão do n.º 2 do artigo 5.º, decidem sobre a concessão da ajuda relativa a esses pedidos até ao final de Abril de 2008.
+
 2. A ajuda à reestruturação deve ser concedida se o Estado-Membro tiver estabelecido, após cuidadosa verificação, que:
 
 — O pedido contém os elementos referidos no n.º 2 do artigo 4.º,

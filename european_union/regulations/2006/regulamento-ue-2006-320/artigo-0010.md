@@ -22,4 +22,4 @@ Todavia, a Comissão pode decidir dividir a fracção referida no segundo dos tr
 
 — Um segundo pagamento em data posterior, quando os recursos financeiros necessários tiverem sido pagos ao fundo de reestruturação.
 
-5. A Comissão pode decidir adiar o pagamento das ajudas referidas nos artigos 6.º, 7.º, 8.º e 9.º até que os recursos financeiros necessários tenham sido pagos ao fundo de reestruturação.
+5. A Comissão pode decidir adiar o pagamento da ajuda referida nos artigos 6.º, 7.º, 8.º e 9.º até que os recursos financeiros necessários tenham sido pagos ao fundo de reestruturação ou antecipar as datas para o pagamento das ajudas, se esse fundo dispuser dos recursos financeiros necessários.

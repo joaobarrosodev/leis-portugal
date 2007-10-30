@@ -6,7 +6,7 @@ a) Renunciem à quota que tiverem atribuído a uma ou mais das respectivas fábr
 
 b) Renunciem à quota que tiverem atribuído a uma ou mais das respectivas fábricas, procedam ao desmantelamento parcial das instalações de produção das fábricas em causa e não utilizem as restantes instalações de produção das fábricas em causa para o fabrico de produtos abrangidos pela organização comum de mercado no sector do açúcar;
 
-c) Renunciem a uma parte da quota que tiverem atribuído a uma ou mais das respectivas fábricas e não utilizem as instalações de produção das fábricas em causa para a refinação de açúcar bruto.
+c) Renunciem a uma parte ou à totalidade da quota que tiverem atribuído a uma ou mais das respectivas fábricas e não utilizem as instalações de produção das fábricas em causa para a refinação de açúcar bruto de cana.
 
 — à única fábrica de transformação da Eslovénia,
 
@@ -66,16 +66,28 @@ c) Nos casos a que se refere a alínea c) do n.º 1:
 
 — EUR 182,00 para a campanha de comercialização de 2009/2010.
 
-6. Um montante igual ou superior a 10 % da ajuda à reestruturação aplicável prevista no n.º 5 é reservado para:
+6. [**►M2**](http://publications.europa.eu/resource/celex/32007R1261) Um montante igual a 10 % da ajuda à reestruturação aplicável prevista no n.º 5 é reservado para:
 
-— Os produtores de beterraba açucareira, de cana-de-açúcar e de chicória que tiverem entregue estes produtos durante o período anterior à campanha de comercialização referida no n.º 2 para a produção de açúcar ou xarope de inulina ao abrigo da quota objecto de renúncia pertinente
+a) Os produtores de beterraba açucareira e de cana-de-açúcar que tiverem celebrado um contrato de entrega com a empresa em causa durante o período anterior à campanha de comercialização referida no n.º 2 para a produção de açúcar ao abrigo da quota pertinente objecto de renúncia;
 
-— e
+b) Os fornecedores de maquinaria, quer sejam particulares, quer empresas, que tiverem utilizado a sua maquinaria agrícola no âmbito de um contrato com os produtores, para os produtos e durante o período referidos na alínea a).
 
-— Os fornecedores de maquinaria, quer sejam particulares, quer empresas, que utilizaram a sua maquinaria agrícola no âmbito de um contrato com os produtores, para os produtos e durante o período referidos no primeiro travessão.
-
-Após consulta às partes interessadas, os Estados-Membros determinam a percentagem aplicável e o período a que se refere o primeiro parágrafo, desde que fique garantido um correcto equilíbrio económico entre os elementos do plano de reestruturação referidos no n.º 3 do artigo 4.º.
+Após consulta das partes interessadas, os Estados-Membros determinam o período a que se refere o primeiro parágrafo.**◄**
 
 Os Estados-Membros concedem a ajuda com base em critérios objectivos e não-discriminatórios, tendo em conta as perdas resultantes do processo de reestruturação.
 
 O montante que resulta da aplicação dos primeiro e segundo parágrafos deve ser deduzido do montante aplicável a que se refere o n.º 5.
+
+7. Em relação à campanha de comercialização de 2008/2009, os produtores a que se refere a alínea a) do n.º 6 recebem um pagamento suplementar de 237,5 EUR por tonelada de quota de açúcar objecto de renúncia.
+
+Este pagamento suplementar também deve ser efectuado em relação à campanha de comercialização de 2009/2010, se a empresa em causa renunciar a uma parte ou à totalidade da quota de açúcar que lhe tiver sido atribuída a partir dessa campanha de comercialização, desde que o pedido seja apresentado até 31 de Janeiro de 2008.
+
+8. O presente número aplica-se a:
+
+a) Empresas que tenham renunciado ao abrigo do regime de reestruturação, na campanha de comercialização de 2006/2007 ou de 2007/2008, a uma parte ou à totalidade da quota que lhes tenha sido atribuída; e
+
+b) Produtores afectados pela renúncia a quotas referida na alínea a).
+
+Sempre que os montantes concedidos às empresas e aos produtores, nas campanhas de comercialização de 2006/2007 e 2007/2008, tenham sido inferiores aos montantes que receberiam se tivessem procedido à reestruturação nas condições aplicáveis na campanha de comercialização de 2008/2009, a diferença é-lhes concedida retroactivamente.
+
+O mesmo se aplica em relação aos produtores de xarope de inulina e aos produtores de chicória. Para esse efeito, estes últimos devem ser considerados elegíveis para o pagamento suplementar a que se refere o n.º 7.

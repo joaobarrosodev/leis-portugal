@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Pedido de ajuda à reestruturação](artigo-0004.md)
 
+[Artigo 4.º-A — Pedido de ajuda à reestruturação apresentado por produtores](artigo-0004-a.md)
+
 [Artigo 5.º — Decisão sobre a ajuda à reestruturação e os controlos](artigo-0005.md)
 
 [Artigo 6.º — Ajuda à diversificação](artigo-0006.md)
@@ -34,22 +36,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0001)) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0001)) Parecer emitido em 19 de Janeiro de 2006 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0002)) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0002)) Parecer emitido em 26 de Outubro de 2005 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0003)) JO L 160 de 26.6.1999, p. 103. Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0003)) JO L 160 de 26.6.1999, p. 103. Regulamento revogado pelo Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0004)) JO L 209 de 11.8.2005, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0004)) JO L 209 de 11.8.2005, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0005)) JO L 248 de 16.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0005)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0006)) JO L 277 de 21.10.2005, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0006)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^7^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0008)) Ver p 1.do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0008)) Ver p 1.do presente Jornal Oficial.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0009)) JO L 244 de 29.9.2000, p. 27.
+> ([^9^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0009)) JO L 78 de 17.3.2007, p. 20.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3ca49356-affb-45f6-8c6f-43faace5f0f1.0016.03/DOC_1#src.E0010)) JO L 58 de 28.2.2006, p. 42.»
+> ([^10^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0010)) JO L 244 de 29.9.2000, p. 27.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#src.E0011)) JO L 58 de 28.2.2006, p. 42.»
