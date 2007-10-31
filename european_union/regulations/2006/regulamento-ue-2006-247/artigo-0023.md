@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Dotação financeira
 
-1. As medidas previstas no presente regulamento, com excepção das referidas no artigo 16.º, constituem intervenções destinadas à estabilização dos mercados agrícolas, na acepção do n.º 2 do artigo 2.º do Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^27^](http://publications.europa.eu/resource/cellar/186d1597-455b-4b06-9179-cd295826661c.0016.03/DOC_1#E0027)) até 31 de Dezembro de 2006. A partir de 1 de Janeiro de 2007, as mesmas medidas constituirão intervenções destinadas à regularização dos mercados agrícolas, na acepção da alínea b) do n.º 1 do artigo 3.º, ou pagamentos directos aos agricultores, na acepção da alínea c) do n.º 1 do mesmo artigo, do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^28^](http://publications.europa.eu/resource/cellar/186d1597-455b-4b06-9179-cd295826661c.0016.03/DOC_1#E0028)).
+1. As medidas previstas no presente regulamento, com excepção das referidas no artigo 16.º, constituem intervenções destinadas à estabilização dos mercados agrícolas, na acepção do n.º 2 do artigo 2.º do Regulamento (CE) n.º 1258/1999 do Conselho, de 17 de Maio de 1999, relativo ao financiamento da política agrícola comum ([^27^](http://publications.europa.eu/resource/cellar/e338b4fd-1440-418c-b3e0-e9b003db359c.0016.03/DOC_1#E0027)) até 31 de Dezembro de 2006. A partir de 1 de Janeiro de 2007, as mesmas medidas constituirão intervenções destinadas à regularização dos mercados agrícolas, na acepção da alínea b) do n.º 1 do artigo 3.º, ou pagamentos directos aos agricultores, na acepção da alínea c) do n.º 1 do mesmo artigo, do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^28^](http://publications.europa.eu/resource/cellar/e338b4fd-1440-418c-b3e0-e9b003db359c.0016.03/DOC_1#E0028)).
 
 2. A Comunidade financiará as medidas previstas nos títulos II e III do presente regulamento até aos montantes máximos anuais a seguir fixados:
 
@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- |
 |  | Exercício financeiro de 2007 | Exercício financeiro de 2008 | Exercício financeiro de 2009 | Exercícios financeiros de 2010 e seguintes |
 | Departamentos ultramarinos franceses | 126,6 | 262,6 | 269,4 | 273 |
-| Açores e Madeira | 77,9 | 86,6 | 86,7 | 86,8 |
+| Açores e Madeira | 77,9 | [**►M3**](http://publications.europa.eu/resource/celex/32007R1276) 86,98**◄** | 86,7 | 86,8 |
 | Ilhas Canárias | 127,3 | 268,4 | 268,4 | 268,4 |
 
 3. Os montantes atribuídos anualmente aos programas previstos no título II não poderão exceder os seguintes valores:
