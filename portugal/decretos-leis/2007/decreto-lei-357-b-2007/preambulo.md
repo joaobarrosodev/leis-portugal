@@ -1,0 +1,23 @@
+Decreto-Lei n.º 357-B/2007
+
+de 31 de Outubro
+
+O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, que altera as Directivas n.os <a href="eurlex.asp?ano=1985&id=385L0611" title="Link para Directiva da Comunidade Europeia">85/611/CEE</a>, do Conselho, de 20 de Dezembro, e <a href="eurlex.asp?ano=1993&id=393L0006" title="Link para Directiva da Comunidade Europeia">93/6/CEE</a>, do Conselho, de 15 de Março, e a Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0012" title="Link para Directiva da Comunidade Europeia">2000/12/CE</a>, do Parlamento Europeu e do Conselho, de 20 de Março, e que revoga a Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio, estabelecendo o regime jurídico aplicável às sociedades que têm por objecto exclusivo a prestação do serviço de consultoria para investimento em instrumentos financeiros e a recepção e transmissão de ordens por conta de outrem relativas àqueles.
+
+O regime agora consagrado não prejudica a manutenção de uma figura inteiramente regulada pelo direito interno - os consultores para investimento dedicados à consultoria para investimento em valores mobiliários.
+
+Considerando que, de um lado, a consultoria para investimento em instrumentos financeiros, por força da directiva relativa aos mercados de instrumentos financeiros, passa a ser uma das actividades de intermediação financeira que integram o conjunto dos serviços e actividades principais de investimento e, do outro, que só empresas de investimento ou instituições de crédito devidamente autorizadas podem desenvolver, numa base transfronteiriça, tais serviços e actividades, importa garantir que as entidades que pretendam exercer aquela actividade reúnem os requisitos necessários que lhes permitam qualificar-se como empresas de investimento e beneficiar do designado passaporte comunitário. Permite-se, assim, às empresas de investimento operar em todo o espaço da União Europeia com base na autorização que lhes é concedida pelo Estado membro em que se situa a sua sede.
+
+Neste quadro, institui-se como nova figura a «sociedade de consultoria para investimento», e regula-se, em diploma autónomo, o respectivo regime jurídico.
+
+Estas sociedades podem adoptar a forma de sociedade anónima ou de sociedade por quotas. A circunstância de os interessados poderem optar por um dos referidos tipos de sociedades radica no facto de se procurar que a maior ou menor complexidade da estrutura empresarial se possa reflectir no tipo societário adoptado.
+
+No tocante às empresas que adoptem o tipo de sociedade anónima, salienta-se que o respectivo capital deve ser obrigatoriamente representado por acções nominativas, para que se possa determinar facilmente quem são os seus accionistas, tendo em vista controlar se estes reúnem as condições necessárias para garantir a gestão sã e prudente destas sociedades, em especial, os titulares de participação qualificada.
+
+É também de destacar que, enquanto empresas de investimento, as sociedades de consultoria para investimento ficam sujeitas a um regime de autorização prévia, sem o qual não podem exercer a sua actividade. Tal regime autorizativo consubstancia-se num único acto da Comissão do Mercado de Valores Mobiliários, à qual é, assim, atribuída competência para supervisionar tais sociedades também sob o ponto de vista prudencial. A directiva faculta aos Estados membros que reconheçam às sociedades que pretendam dedicar-se à prestação de consultoria para investimento em instrumentos financeiros a possibilidade de beneficiarem de um regime mais flexível em termos de supervisão prudencial. No uso desta prerrogativa, estabelecem-se requisitos prudenciais mais ligeiros do que os aplicáveis às demais empresas de investimento, mas, ainda assim, aptos a satisfazer as necessidades de prudência, por forma a garantir o bom funcionamento de tais empresas.
+
+Destaca-se, ainda, que, a fim de se garantir que a actividade de consultoria para investimento é desenvolvida respeitando os melhores cânones existentes na matéria, exige-se que os membros dos órgãos de administração e de fiscalização e as demais pessoas que dirigem efectivamente a actividade sejam pessoas idóneas e profissionalmente aptas a desempenhar as respectivas funções.
+
+Assim:
+
+No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
