@@ -2,4 +2,6 @@
 
 1 - As instituições de crédito não podem iniciar a sua actividade enquanto não se encontrarem inscritas em registo especial no Banco de Portugal.
 
-2 - O disposto no número anterior não obsta à sujeição a registo nos termos previstos no Código dos Valores Mobiliários.
+2 - No caso de o objecto das instituições de crédito incluir o exercício de actividades de intermediação de instrumentos financeiros, o Banco de Portugal comunica e disponibiliza à Comissão do Mercado de Valores Mobiliários o registo referido no número anterior e os respectivos averbamentos, alterações ou cancelamentos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

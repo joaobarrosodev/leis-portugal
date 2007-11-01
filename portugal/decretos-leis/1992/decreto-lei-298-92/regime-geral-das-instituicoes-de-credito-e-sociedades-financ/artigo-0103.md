@@ -28,9 +28,9 @@ g) Tratando-se de pessoa singular, se se verificar relativamente a ela algum dos
 
 7 - O Banco de Portugal determinará, por aviso, os elementos de informação que os interessados devem apresentar com o fim de instruir o procedimento regulado no presente artigo, sem prejuízo de, em qualquer momento, poder exigir quaisquer outros que considere necessários à sua apreciação.
 
-8 - Sempre que o objecto da instituição de crédito compreender alguma actividade de intermediação de valores mobiliários, o Banco de Portugal, antes de se pronunciar nos termos do n.º 1, solicitará informações à Comissão do Mercado de Valores Mobiliários sobre a idoneidade dos detentores de participações qualificadas, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de um mês.
+8 - Sempre que o objecto da instituição de crédito compreender alguma actividade de intermediação de instrumentos financeiros, o Banco de Portugal, antes de se pronunciar nos termos do n.º 1, solicita informações à Comissão do Mercado de Valores Mobiliários sobre a idoneidade dos detentores de participações qualificadas, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de um mês.
 
-9 - Sempre que as condições referidas no n.º 4 se verifiquem relativamente a uma empresa de seguros sujeita à supervisão do Instituto de Seguros de Portugal, o Banco de Portugal solicita informações àquela autoridade de supervisão, a qual, se for caso disso, presta as referidas informações no prazo de um mês.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 

@@ -1,8 +1,14 @@
-###### Artigo 199.º-H
+###### Artigo 199.º-H — Recusa de cooperação
 
-1 - O disposto nos artigos 122.º a 124.º é aplicável a todas as empresas de investimento autorizadas em outros Estados membros da Comunidade Europeia, sendo outorgada à Comissão do Mercado de Valores Mobiliários a competência neles conferida ao Banco de Portugal, e entendido o âmbito de competências definido pelo n.º 2 do artigo 122.º como relativo às matérias constantes da alínea e) do artigo 199.º-E.
+1 - O Banco de Portugal pode recusar a uma autoridade competente de outro Estado membro a transmissão de informações ou a colaboração em inspecções a sucursais se:
 
-2 - O Banco de Portugal pode exigir às empresas de investimento autorizadas em outros Estados membros da Comunidade Europeia que tenham estabelecida sucursal em Portugal, para efeitos estatísticos, a apresentação periódica de relatórios sobre as operações efectuadas em território português, bem como, no âmbito das suas atribuições e competências em matéria de política monetária, as informações que para os mesmos efeitos pode exigir às empresas de investimento com sede em Portugal.
+a) Essa inspecção ou transmissão de informação for susceptível de prejudicar a soberania, a segurança ou a ordem pública nacionais;
+
+b) Estiver em curso acção judicial ou existir uma decisão transitada em julgado relativamente aos mesmos actos e às mesmas pessoas perante os tribunais portugueses.
+
+2 - Em caso de recusa, o Banco de Portugal notifica desse facto a autoridade competente requerente, fornecendo-lhe informação tão pormenorizada quanto possível.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 4-E/97 - Diário da República n.º 26/1997, 2º Suplemento, Série I-A de 1997-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/4-e-1997-261287), em vigor a partir de 1997-01-31
 

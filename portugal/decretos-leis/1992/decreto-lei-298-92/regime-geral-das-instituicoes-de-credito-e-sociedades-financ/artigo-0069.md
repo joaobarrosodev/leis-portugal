@@ -16,7 +16,9 @@
 
 8 - O disposto nos números anteriores aplica-se, com as necessárias adaptações, aos gerentes das sucursais e dos escritórios de representação referidos no artigo 45.º
 
-9 - Sempre que o objecto da instituição de crédito compreender alguma actividade de intermediação em valores mobiliários, o Banco de Portugal, antes de decidir, solicitará informações à Comissão do Mercado de Valores Mobiliários, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de 15 dias.
+9 - Sempre que o objectivo da instituição de crédito compreender alguma actividade de intermediação em instrumentos financeiros, o Banco de Portugal, antes de decidir, solicita informações à Comissão do Mercado de Valores Mobiliários, devendo a Comissão, se for caso disso, prestar as referidas informações no prazo de 15 dias.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01
 

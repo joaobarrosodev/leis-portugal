@@ -14,4 +14,14 @@ c) Banco Europeu de Investimento e outros organismos internacionais de que Portu
 
 d) Empresas de seguros, no respeitante a operações de capitalização.
 
+4 - O disposto no n.º 2 não obsta ao exercício, a título profissional:
+
+a) Da recepção e transmissão de ordens e da consultoria para investimento em valores mobiliários, por consultores para investimento;
+
+b) Da recepção e transmissão de ordens e da consultoria para investimento em instrumentos financeiros, por sociedades de consultoria para investimento;
+
+c) Da gestão de sistemas de negociação multilateral, por sociedades gestoras de sistema de negociação multilateral, bem como por sociedades gestoras de mercado regulamentado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

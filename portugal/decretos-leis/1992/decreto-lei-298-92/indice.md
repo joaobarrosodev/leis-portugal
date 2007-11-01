@@ -288,7 +288,7 @@
 
 [Artigo 98.º — Segurança das aplicações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0098.md)
 
-[Artigo 99.º — Relações e limites prudenciais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0099.md)
+[Artigo 99.º — Competência regulamentar](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0099.md)
 
 [Artigo 100.º — Relação das participações com os fundos próprios](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0100.md)
 
@@ -540,7 +540,9 @@
 
 [Artigo 199.º — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199.md)
 
-## Título X-A — Serviços de investimento, empresas de investimento e sociedades gestoras de fundos de investimento mobiliário
+## Título X-A — Serviços e Actividades de Investimento, Empresas de Investimento e Sociedades Gestoras de Investimento Mobiliário
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 252/2003 - Diário da República n.º 241/2003, Série I-A de 2003-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), em vigor a partir de 2004-01-01
 
@@ -572,17 +574,27 @@
 
 [Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-e.md)
 
-### Capítulo V — Outras disposições
+[Artigo 199.º-F — Irregularidades quando esteja em causa a prestação de serviços e actividades de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
+
+### Capítulo V — Cooperação com outras entidades
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
-[Artigo 199.º-F — Registo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
+[Artigo 199.º-G — Cooperação com outras entidades](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-g.md)
 
-[Artigo 199.º-G — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-g.md)
+[Artigo 199.º-H — Recusa de cooperação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-h.md)
 
-[Artigo 199.º-H](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-h.md)
+### Capítulo VI — Outras disposições
 
-[Artigo 199.º-I — Regime das sociedades gestoras de fundos de investimento mobiliário](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-i.md)
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
+[Artigo 199.º-I — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-i.md)
+
+[Artigo 199.º-J — Outras competências das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-j.md)
+
+[Artigo 199.º-L — Regime das sociedades gestoras de fundos de investimento mobiliário](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-l.md)
 
 ## Título XI — Sanções
 

@@ -1,6 +1,6 @@
-###### Artigo 99.º — Relações e limites prudenciais
+###### Artigo 99.º — Competência regulamentar
 
-Compete ao Banco de Portugal definir, por aviso, as relações a observar entre rubricas patrimoniais e estabelecer limites prudenciais à realização de operações que as instituições de crédito estejam autorizadas a praticar, em ambos os casos quer em termos individuais, quer em termos consolidados, e nomeadamente:
+1 - Compete ao Banco de Portugal definir, por aviso, as relações a observar entre rubricas patrimoniais e estabelecer limites prudenciais à realização de operações que as instituições de crédito estejam autorizadas a praticar, em ambos os casos quer em termos individuais, quer em termos consolidados, e nomeadamente:
 
 a) Relação entre os fundos próprios e o total dos activos e das contas extrapatrimoniais, ponderados ou não por coeficientes de risco;
 
@@ -13,3 +13,7 @@ d) Limites à concentração de riscos;
 e) Limites mínimos para as provisões destinadas à cobertura de riscos de crédito ou de quaisquer outros riscos ou encargos;
 
 f) Prazos e métodos da amortização das instalações e do equipamento, das despesas de instalação, de trespasse e outras de natureza similar.
+
+2 - Compete ainda ao Banco de Portugal regulamentar as matérias a que alude a alínea f) do n.º 1 do artigo 17.º, devendo, neste caso, consultar a Comissão do Mercado de Valores Mobiliários, sempre que o objecto das instituições visadas compreenda alguma actividade ou serviço de investimento.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

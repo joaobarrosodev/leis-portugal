@@ -1,20 +1,30 @@
 ###### Artigo 199.º-E — Actividade, em Portugal, de empresas de investimento com sede em outros Estados membros da Comunidade Europeia
 
-O estabelecimento de sucursais e a prestação de serviços, em Portugal, por empresas de investimento com sede em outros Estados membros da Comunidade Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º, 46.º a 56.º, 60.º e 61.º, com as seguintes modificações:
+1 - O estabelecimento de sucursais e a prestação de serviços, em Portugal, por empresas de investimento com sede em outros Estados membros da Comunidade Europeia rege-se, com as necessárias adaptações, pelo disposto nos artigos 44.º, 46.º a 49.º, 50.º, n.º 2, 52.º, 54.º a 56.º, 60.º e 61.º, n.os 1 e 2, com as seguintes modificações:
 
-a) A competência conferida ao Banco de Portugal nos artigos 46.º, 47.º, 49.º, 50.º, 51.º, 53.º e 61.º é atribuída à Comissão do Mercado de Valores Mobiliários;
+a) A competência conferida ao Banco de Portugal nos artigos 46.º, 47.º, 49.º, 50.º, n.º 2, e 61.º, n.os 1 e 2, é atribuída à Comissão do Mercado de Valores Mobiliários;
 
 b) Não são aplicáveis as alíneas d), e) e f) do n.º 1 do artigo 49.º;
 
 c) [Revogada.]
 
-d) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 89/646/CEE, do Conselho, de 15 de Dezembro de 1989, é substituída pela referência aos serviços de investimento e aos demais serviços auxiliares constantes da secção A e da secção C do anexo à Directiva n.º 93/22/CEE, do Conselho, de 10 de Maio de 1993;
+d) Nos artigos 52.º e 60.º, a referência às operações constantes da lista anexa à Directiva n.º 2006/48/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, é substituída pela referência aos serviços e actividades de investimento e aos serviços auxiliares constantes das secções A e B do anexo I à Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, sendo que os serviços auxiliares só podem ser prestados conjuntamente com um serviço e ou actividade de investimento;
 
-e) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta, as que regem a forma e o conteúdo das acções publicitárias, as que regulam a realização de operações em mercados regulamentados, as que definem as condições de acesso a estes mercados e o estatuto dos seus membros, bem como as relativas às obrigações de informação, de declaração e de publicação;
+e) [Revogada.]
 
-f) Na medida em que tal se mostre necessário para o exercício das competências das autoridades de supervisão dos Estados membros de origem, e a pedido destas, a Comissão do Mercado de Valores Mobiliários informá-las-á de todas as providências que tenham sido adoptadas nos termos do n.º 6 do artigo 53.º;
+f) [Revogada.]
 
-g) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a empresa de investimento comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
+g) [Revogada.]
+
+h) As comunicações previstas no n.º 1 do artigo 49.º e no n.º 1 do artigo 61.º devem incluir indicação sobre a intenção da empresa de investimento recorrer a agentes vinculados em Portugal;
+
+i) Se do conteúdo da comunicações referida no n.º 1 do artigo 61.º resultar que a empresa de investimento tenciona recorrer a agentes vinculados em território português, a Comissão do Mercado de Valores Mobiliários solicita à autoridade de supervisão do Estado membro de origem a indicação da identidade dos mesmos.
+
+2 - O recurso a um agente vinculado estabelecido em Portugal é equiparado, para todos os efeitos, ao estabelecimento de uma sucursal da empresa de investimento em território português.
+
+3 - Para efeitos do presente artigo, entende-se como autoridade de supervisão do Estado membro de origem aquela que, no Estado membro da Comunidade Europeia em causa, tenha sido designada como ponto de contacto nos termos do artigo 56.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 222/99 - Diário da República n.º 143/1999, Série I-A de 1999-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-1999-391581), em vigor a partir de 1999-06-27
 

@@ -6,19 +6,21 @@ a) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou 
 
 b) Entidades intervenientes em processos de liquidação de instituições de crédito, de sociedades financeiras, de instituições financeiras e autoridades com competência de supervisão sobre aquelas entidades;
 
-c) Pessoas encarregadas do controlo legal das contas de instituições de crédito, de sociedades financeiras, de empresas de seguros, de instituições financeiras, e autoridades com competência de supervisão sobre aquelas pessoas;
+c) Pessoas encarregadas do controlo legal das contas e auditores externos de instituições de crédito, de sociedades financeiras, de empresas de seguros, de instituições financeiras, e autoridades com competência de supervisão sobre aquelas pessoas;
 
 d) Autoridades de supervisão dos Estados membros da Comunidade Europeia, quanto às informações previstas nas directivas comunitárias aplicáveis às instituições de crédito e instituições financeiras;
 
-e) No âmbito de acordos de cooperação que o Banco haja celebrado, autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados;
+e) (Revogada.)
 
 f) Bancos centrais e outros organismos de vocação similar, enquanto autoridades monetárias, e outras autoridades com competência para a supervisão dos sistemas de pagamento.
 
-2 - O Banco de Portugal poderá também trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das entidades mencionadas no corpo do número anterior e nas alíneas a) a d) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto na alínea e) do mesmo número.
+2 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da Comunidade Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
 
-3 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
+3 - O Banco de Portugal pode ainda trocar informações com autoridades, organismos e pessoas que exerçam funções equivalentes às das autoridades mencionadas no corpo do n.º 1 e nas alíneas a) a c) e f) do mesmo número em países não membros da Comunidade Europeia, devendo observar-se o disposto no número anterior.
 
-4 - As informações recebidas pelo Banco de Portugal nos termos do presente artigo só podem ser utilizadas:
+4 - Ficam sujeitas a dever de segredo todas as autoridades, organismos e pessoas que participem nas trocas de informações referidas nos números anteriores.
+
+5 - As informações recebidas pelo Banco de Portugal nos termos do presente artigo só podem ser utilizadas:
 
 a) Para exame das condições de acesso à actividade das instituições de crédito e das sociedades financeiras;
 
@@ -30,7 +32,9 @@ d) No âmbito de recursos interpostos de decisões do Ministro das Finanças ou 
 
 e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento.
 
-5 - O Banco de Portugal só poderá comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia com o consentimento expresso dessas entidades.
+6 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado membro da Comunidade Europeia ou de países não membros com o consentimento expresso dessas entidades.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 250/2000 - Diário da República n.º 237/2000, Série I-A de 2000-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/250-2000-540866), em vigor a partir de 2000-10-18
 
