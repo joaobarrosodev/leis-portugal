@@ -1,27 +1,37 @@
 ###### Artigo 66.º — Alterações aos documentos constitutivos
 
-1 - As alterações aos documentos constitutivos estão sujeitas a aprovação prévia da CMVM, considerando-se aprovadas se esta não se lhes opuser no prazo de 15 dias a contar da recepção do respectivo pedido ou do envio de elementos complementares, entrando em vigor até 5 dias úteis após a aprovação da CMVM ou o decurso do prazo referido.
+1 - As alterações aos documentos constitutivos são comunicadas previamente à CMVM, podendo esta deduzir oposição no prazo de 15 dias a contar desta comunicação e, salvo o disposto no n.º 5, tornam-se eficazes após o decurso daquele prazo.
 
-2 - As alterações constantes no n.º 4 consideram-se tacitamente indeferidas, se a CMVM não notificar a decisão à entidade gestora no prazo referido no número anterior.
+2 - Excluem-se do disposto no número anterior, efectuando-se por mera comunicação à CMVM, e tornam-se eficazes no momento desta comunicação, as alterações relativas às seguintes matérias:
 
-3 - Excluem-se do disposto no n.º 1, efectuando-se por mera comunicação à CMVM, e entrando em vigor no momento da comunicação, as alterações relativas às seguintes matérias:
+a) Denominação e sede da entidade gestora, do depositário ou das entidades comercializadoras;
 
-a) Alteração da denominação e sede da entidade gestora, do depositário ou das entidades comercializadoras;
+b) Órgãos sociais da entidade gestora;
 
-b) Redução dos montantes globais cobrados a título de comissões de gestão, depósito, subscrição, resgate e transferência ou fixação de outras condições mais favoráveis;
+c) Inclusão de novas entidades comercializadoras;
 
-c) Meras adaptações a alterações legislativas ou regulamentares.
+d) Redução dos montantes globais cobrados a título de comissões de gestão, depósito, subscrição, resgate e transferência;
 
-4 - Os participantes são informados, no prazo máximo de 30 dias a contar da notificação à entidade gestora, da aprovação da CMVM, nos termos definidos em regulamento, das alterações de que resulte:
+e) Actualizações de elementos sujeitos a comunicação prévia à CMVM;
 
-a) Aumento global das comissões de gestão e de depósito suportadas pelo OICVM;
+f) Actualização de dados quantitativos;
 
-b) Modificação significativa da política de investimentos, como tal considerada pela CMVM;
+g) Meras adaptações a alterações legislativas ou regulamentares.
 
-c) Modificação da política de rendimentos;
+3 - Os participantes são informados até 10 dias a contar do termo do prazo para a CMVM deduzir oposição, das alterações de que resulte:
 
-d) Substituição da entidade gestora, depositário ou alteração dos titulares da maioria do capital social da entidade gestora.
+a) Modificação significativa da política de investimentos, como tal considerada pela CMVM;
 
-5 - As alterações referidas no número anterior entram em vigor 45 dias após a aprovação pela CMVM.
+b) Modificação da política de rendimentos;
+
+c) Substituição da entidade gestora, depositário ou alteração dos titulares da maioria do capital social da entidade gestora;
+
+d) Alterações de que resulte aumento global das comissões de gestão e de depósito suportadas pelo OICVM.
+
+4 - As alterações referidas no número anterior tornam-se eficazes 45 dias após o termo do prazo para a CMVM deduzir oposição às mesmas.
+
+5 - (Revogado.)
 
 6 - Nos casos em que se verifique um aumento global das comissões de gestão e de depósito a suportar pelo OICVM ou uma modificação substancial da política de investimentos, os participantes podem proceder ao resgate das unidades de participação sem pagar a respectiva comissão, até um mês após a entrada em vigor das alterações.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

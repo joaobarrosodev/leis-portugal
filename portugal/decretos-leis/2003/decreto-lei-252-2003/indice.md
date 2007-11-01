@@ -152,7 +152,7 @@
 
 [Artigo 46.º — Técnicas e instrumentos de gestão](anexo/artigo-0046.md)
 
-[Artigo 47.º — Operações fora de mercado regulamentado](anexo/artigo-0047.md)
+[Artigo 47.º — Operações fora de mercado regulamentado e de sistema de negociação multilateral](anexo/artigo-0047.md)
 
 [Artigo 48.º — Endividamento](anexo/artigo-0048.md)
 

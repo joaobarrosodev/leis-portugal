@@ -1,7 +1,9 @@
-###### Artigo 47.º — Operações fora de mercado regulamentado
+###### Artigo 47.º — Operações fora de mercado regulamentado e de sistema de negociação multilateral
 
-1 - As operações sobre activos admitidos à negociação em mercado regulamentado realizadas por conta dos OICVM só podem ser efectuadas fora desse mercado nos casos em que daí resulte uma inequívoca vantagem para os participantes, designadamente quando os preços de compra ou de venda sejam mais favoráveis do que a respectiva cotação, ou noutras situações definidas em regulamento.
+1 - São objecto de registo especial organizado pela entidade gestora as operações sobre activos admitidos à negociação em mercado regulamentado realizadas fora de mercado regulamentado e de sistema de negociação multilateral.
 
-2 - As operações referidas no número anterior são objecto de registo especial organizado pela entidade gestora.
+2 - (Revogado.)
 
-3 - A entidade gestora não pode efectuar as operações referidas no n.º 1 quando envolvam valores integrados em carteiras sob a sua gestão.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

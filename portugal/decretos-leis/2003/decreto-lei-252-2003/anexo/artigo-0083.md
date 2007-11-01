@@ -20,7 +20,7 @@ h) Subcontratação de funções compreendidas na actividade de gestão de OIC;
 
 i) Operações de empréstimo e reporte de valores mobiliários e utilização de instrumentos financeiros derivados na gestão dos activos dos OIC;
 
-j) Operações, por conta dos OIC, sobre activos admitidos à negociação em mercados regulamentados realizadas fora desse mercado, e respectivo registo;
+j) Registo de operações, por conta dos OIC, sobre activos admitidos à negociação em mercado regulamentado realizadas fora de mercado regulamentado ou de sistema de negociação multilateral;
 
 l) Receitas e encargos dos OIC;
 
@@ -47,3 +47,5 @@ v) Comercialização em Portugal de unidades de participação de OIC domiciliad
 x) Agrupamentos de OIC;
 
 z) OIC com património ou rendimentos garantidos e regime da garantia.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

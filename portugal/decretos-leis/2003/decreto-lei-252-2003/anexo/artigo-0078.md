@@ -18,6 +18,10 @@ e) Informação sobre as modalidades previstas para a comercialização das unid
 
 4 - As entidades gestoras dos OICVM facultam em língua portuguesa os documentos e as informações que devam ser publicitados no Estado do seu domicílio e procedem à sua divulgação nos termos aplicáveis aos OICVM nacionais.
 
-5 - A publicidade dos OICVM obedece às disposições nacionais sobre a matéria, designadamente as que constam do Código dos Valores Mobiliários.
+5 - As alterações aos elementos referidos nas alíneas b) e c) do n.º 1 são comunicadas à CMVM, com a antecedência mínima de um mês face à data do início da sua produção de efeitos.
 
-6 - A comercialização em Portugal de unidades de participação de OIC domiciliados no estrangeiro que não obedeçam aos requisitos do n.º 1 está sujeita a autorização da CMVM, nos termos definidos em regulamento.
+6 - A publicidade dos OICVM obedece às disposições nacionais sobre a matéria, designadamente as que constam do Código dos Valores Mobiliários.
+
+7 - A comercialização em Portugal de unidades de participação de OIC domiciliados no estrangeiro que não obedeçam aos requisitos do n.º 1 está sujeita a autorização da CMVM, nos termos definidos em regulamento.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

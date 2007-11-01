@@ -38,7 +38,7 @@ c) Comercializar as unidades de participação dos OIC que gere.
 
 4 - Em cumulação com a actividade de gestão de OICVM harmonizados, as sociedades gestoras de fundos de investimento mobiliário podem ser autorizadas a exercer as seguintes actividades:
 
-a) Gestão discricionária e individualizada de carteiras por conta de outrem, incluindo as correspondentes a fundos de pensões, com base em mandato conferido pelos investidores, a exercer nos termos do Decreto-Lei n.º 163/94, de 4 de Junho, desde que as carteiras incluam instrumentos enumerados na secção B do anexo da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio;
+a) Gestão discricionária e individualizada de carteiras por conta de outrem, incluindo as correspondentes a fundos de pensões, com base em mandato conferido pelos investidores, a exercer nos termos do Decreto-lei n.º 163/94, de 4 de Junho, desde que as carteiras incluam instrumentos financeiros enumerados na Secção C do anexo da Directiva n.º 2004/39/CE, do Parlamento Europeu e do conselho, de 21 de Abril de 2004;
 
 b) Consultoria para investimento relativa a activos a que se refere a alínea anterior.
 
@@ -49,3 +49,5 @@ b) Consultoria para investimento relativa a activos a que se refere a alínea an
 a) Gestão de fundos de capital de risco, nos termos do Decreto-Lei n.º 319/2002, de 28 de Dezembro; e
 
 b) Gestão de fundos de investimento imobiliário, nos termos do Decreto-Lei n.º 60/2002, de 20 de Março.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
