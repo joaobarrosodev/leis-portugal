@@ -20,6 +20,10 @@ b) O n.º 2 do artigo 31.º, na parte respeitante ao relatório semestral;
 
 c) O n.º 2 do artigo 27.º e os n.os 3 e 6 do artigo 28.º, desde que obtido o acordo de, no mínimo, 75% dos participantes relativamente a cada operação.
 
+d) A sujeição a autorização da CMVM prevista no n.º 1 do artigo 44.º, sendo o aumento ou a redução do capital do fundo de investimento comunicado à CMVM.
+
 4 - A CMVM pode estabelecer, por regulamento, as condições e procedimentos mediante os quais um fundo de investimento objecto de oferta pública de distribuição pode ficar sujeito ao disposto no presente artigo.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 13/2005 - Diário da República n.º 5/2005, Série I-A de 2005-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2005-456834), em vigor a partir de 2005-01-12

@@ -12,4 +12,6 @@ d) Com uma periodicidade mínima de dois anos.
 
 2 - São definidos por regulamento da CMVM os requisitos de competência e independência dos peritos avaliadores no âmbito da actividade desenvolvida para efeitos do presente diploma, os critérios e normas técnicas de avaliação dos imóveis, o conteúdo dos relatórios de avaliação e as condições de divulgação destes relatórios ou das informações neles contidas, bem como do seu envio à CMVM.
 
-3 - A CMVM pode definir, por regulamento, outros requisitos a cumprir pelos peritos avaliadores independentes, designadamente quanto ao seu registo junto da CMVM.
+3 - A CMVM pode definir, por regulamento, outros requisitos a cumprir pelos peritos avaliadores independentes.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -32,18 +32,22 @@ o) Outros elementos exigidos pela CMVM que, tendo em conta as especificidades ap
 
 2 - O regulamento de gestão deve ser colocado à disposição dos interessados nas instalações da sociedade gestora e do depositário e em todos os locais e através dos meios previstos para a comercialização das unidades de participação do fundo de investimento.
 
-3 - As alterações ao regulamento de gestão estão sujeitas a aprovação prévia da CMVM, considerando-se aprovadas se esta não se lhes opuser no prazo de 15 dias a contar da data da recepção do respectivo pedido ou, se for caso disso, a contar da data da recepção das informações complementares ou das alterações sugeridas pela CMVM, exceptuando-se, no entanto, as alterações ao regulamento de gestão previstas no artigo 39.º, as quais se consideram tacitamente indeferidas caso a CMVM, neste prazo, não notifique a decisão de aprovação.
+3 - As alterações ao regulamento de gestão são comunicadas previamente à CMVM, podendo esta deduzir oposição no prazo de 15 dias a contar desta comunicação e, salvo as referidas no n.º 2 do artigo 39.º, tornam-se eficazes após o decurso daquele prazo.
 
-4 - Excluem-se do disposto do número anterior, efectuando-se por mera comunicação à CMVM, as alterações relativas às seguintes matérias:
+4 - Excluem-se do disposto no número anterior, efectuando-se por mera comunicação à CMVM, e tornando-se eficazes no momento da comunicação, as alterações relativas às seguintes matérias:
 
-a) Denominação e sede da sociedade gestora;
+a) Denominação e sede da entidade gestora, do depositário ou das entidades comercializadoras;
 
-b) Denominação e sede do depositário;
+b) Órgãos sociais da entidade gestora;
 
-c) Denominação e sede das entidades colocadoras;
+c) Inclusão de novas entidades comercializadoras;
 
-d) Redução das comissões a suportar pelo fundo de investimento ou pelos participantes, devendo ser indicada pela sociedade gestora a data da entrada em vigor destas alterações;
+d) Redução dos montantes globais cobrados a título de comissões de gestão, depósito, subscrição, resgate e transferência;
 
-e) Mera adaptação a alterações legislativas ou regulamentares.
+e) Actualizações de elementos sujeitos a comunicação prévia à CMVM;
 
-5 - O regulamento de gestão e as alterações correspondentes são objecto de publicação, nos termos previstos no presente diploma.
+f) Actualização de dados quantitativos;
+
+g) Meras adaptações a alterações legislativas ou regulamentares.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

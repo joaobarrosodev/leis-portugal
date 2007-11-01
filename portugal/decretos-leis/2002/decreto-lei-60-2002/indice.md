@@ -80,6 +80,8 @@
 
 #### Secção II — Do exercício da actividade em geral
 
+[Artigo 21.º-A — Eficácia das alterações aos contratos](anexo/artigo-0021-a.md)
+
 [Artigo 22.º — Regulamento de gestão](anexo/artigo-0022.md)
 
 [Artigo 23.º — Prospecto](anexo/artigo-0023.md)
