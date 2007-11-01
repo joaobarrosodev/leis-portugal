@@ -17,3 +17,7 @@
 8 - Sem prejuízo da autorização prévia do Instituto de Seguros de Portugal, quando se verificar uma insuficiência de financiamento do plano de pensões face às regras estabelecidas e se se concluir, com base em elementos documentais, que não foi possível obter acordo do associado, ou nos casos previstos no n.º 5, a entidade gestora deve resolver unilateralmente o contrato constitutivo ou de adesão colectiva.
 
 9 - O negócio jurídico de extinção de um fundo de pensões fechado, ou de uma quota-parte deste, ou de um fundo de pensões aberto, bem como a resolução unilateral ficam sujeitos a publicação obrigatória.
+
+10 - Sempre que o pedido de autorização prévia de extinção for relativo a um fundo de pensões aberto com adesão individual, o Instituto de Seguros de Portugal, antes de decidir, ouve a Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

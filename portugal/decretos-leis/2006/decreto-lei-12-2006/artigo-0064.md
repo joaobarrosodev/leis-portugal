@@ -8,4 +8,6 @@
 
 4 - Os relatórios e contas e demais elementos de informação elaborados pelas entidades gestoras de fundos de pensões devem reflectir de forma verdadeira e apropriada o activo, as responsabilidades e a situação financeira, seja do fundo, seja da sociedade gestora, devendo o respectivo conteúdo ser coerente, global e apresentado de forma imparcial.
 
-5 - Os relatórios e contas referentes aos fundos de pensões abertos e às sociedades gestoras são disponibilizados ao público de forma contínua e por meio que possibilite o acesso fácil e gratuito à informação, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal.
+5 - Os relatórios e contas referentes aos fundos de pensões abertos e às sociedades gestoras são disponibilizados ao público de forma contínua e por meio que possibilite o acesso fácil e gratuito à informação, nos termos a definir por norma regulamentar do Instituto de Seguros de Portugal, ouvida, no caso de fundos de pensões abertos com adesão individual, a Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

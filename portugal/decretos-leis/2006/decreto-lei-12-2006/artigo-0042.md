@@ -19,3 +19,7 @@ g) Deixar de se verificar alguma das condições de acesso e de exercício da ac
 h) A sociedade violar as leis ou os regulamentos que disciplinam a sua actividade, de modo a pôr em risco os interesses dos participantes ou beneficiários ou as condições normais de funcionamento do mercado.
 
 2 - Os factos previstos na alínea d) do número anterior não constituem fundamento de revogação se, no prazo estabelecido pelo Instituto de Seguros de Portugal, a sociedade tiver procedido à comunicação ou à designação de outro administrador que seja aceite.
+
+3 - Quando a sociedade gestora se dedique à comercialização de contratos de adesão individual a fundos de pensões abertos, a decisão de revogação é precedida de parecer da Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

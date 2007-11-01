@@ -8,40 +8,48 @@ a) Denominação do fundo de pensões;
 
 b) Denominação, capital social e sede da entidade gestora;
 
-c) Nome e sede dos depositários;
+c) Tipo de adesão admitida;
 
-d) Definição dos conceitos necessários ao conveniente esclarecimento das condições contratuais;
+d) Nome e sede dos depositários;
 
-e) Valor da unidade de participação na data de início do fundo;
+e) Denominação e sede das entidades comercializadoras;
 
-f) Forma de cálculo do valor da unidade de participação;
+f) Definição dos conceitos necessários ao conveniente esclarecimento das condições contratuais;
 
-g) Dias fixados para o cálculo do valor da unidade de participação;
+g) Valor da unidade de participação na data de início do fundo;
 
-h) Política de investimento do fundo;
+h) Forma de cálculo do valor da unidade de participação;
 
-i) Remuneração máxima da entidade gestora;
+i) Dias fixados para o cálculo do valor da unidade de participação;
 
-j) Limites máximo e mínimo das comissões de emissão e de reembolso das unidades de participação, explicitando-se claramente a sua forma de incidência;
+j) Política de investimento do fundo;
 
-l) Remuneração máxima dos depositários;
+l) Remuneração máxima da entidade gestora;
 
-m) Condições em que se opera a transferência da gestão do fundo para outra entidade gestora ou do depósito dos títulos e outros documentos do fundo para outro depositário;
+m) Limites máximo e mínimo das comissões de emissão e de reembolso das unidades de participação, explicitando-se claramente a sua forma de incidência;
 
-n) Estabelecimento do rendimento mínimo garantido e duração desta garantia, explicitando-se a forma como a política de investimento prossegue este objectivo, caso a entidade gestora assuma o risco de investimento;
+n) Remuneração máxima dos depositários;
 
-o) Condições em que a entidade gestora se reserva o direito de modificar as cláusulas do regulamento de gestão;
+o) Condições em que se opera a transferência da gestão do fundo para outra entidade gestora ou do depósito dos títulos e outros documentos do fundo para outro depositário;
 
-p) Causas de extinção do fundo, sem prejuízo do disposto no artigo 30.º;
+p) Estabelecimento do rendimento mínimo garantido e duração desta garantia, explicitando-se a forma como a política de investimento prossegue este objectivo, caso a entidade gestora assuma o risco de investimento;
 
-q) Processo a adoptar no caso de extinção do fundo;
+q) Condições em que a entidade gestora se reserva o direito de modificar as cláusulas do regulamento de gestão;
 
-r) Direitos, obrigações e funções da entidade gestora, nos termos das normas legais e regulamentares;
+r) Causas de extinção do fundo, sem prejuízo do disposto no artigo 30.º;
 
-s) Indicação do eventual estabelecimento de contratos de mandato da gestão de investimentos, actuarial ou administrativa;
+s) Processo a adoptar no caso de extinção do fundo;
 
-t) Sumária caracterização funcional do provedor dos participantes e beneficiários para as adesões individuais e referência ao respectivo regulamento de procedimentos.
+t) Direitos, obrigações e funções da entidade gestora, nos termos das normas legais e regulamentares;
 
-3 - Sem prejuízo do disposto no número seguinte, o valor das unidades de participação, a composição discriminada das aplicações do fundo e o número de unidades de participação em circulação devem ser publicados com periodicidade mínima mensal em meio adequado de divulgação, nos termos estabelecidos por norma regulamentar do Instituto de Seguros de Portugal.
+u) Indicação do eventual estabelecimento de contratos de mandato da gestão de investimentos, actuarial ou administrativa;
+
+v) Sumária caracterização funcional do provedor dos participantes e beneficiários para as adesões individuais e referência ao respectivo regulamento de procedimentos.
+
+3 - Sem prejuízo do disposto no número seguinte, o valor das unidades de participação, a composição discriminada das aplicações do fundo e o número de unidades de participação devem ser publicados com periodicidade mínima mensal em meio adequado de divulgação, nos termos estabelecidos por norma regulamentar do Instituto de Seguros de Portugal, ouvida, no caso de fundos de pensões abertos com adesão individual, a Comissão do Mercado de Valores Mobiliários.
 
 4 - O valor das unidades de participação dos fundos de pensões abertos é divulgado diariamente nos locais e meios de comercialização das mesmas, excepto no caso de fundos que apenas admitam adesões colectivas, em que é divulgado com periodicidade mínima mensal.
+
+5 - O regime de responsabilidade por erros de valorização é estabelecido por norma regulamentar do Instituto de Seguros de Portugal, ouvida a Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
