@@ -1,10 +1,10 @@
 ###### Artigo 376.º — Cooperação com instituições congéneres estrangeiras
 
-1 - A CMVM coopera com as instituições congéneres ou equiparadas de outros Estados, quando tal seja exigido pelo desenvolvimento de actividades transnacionais que tenham conexão relevante com o território nacional.
+1 - No exercício das suas atribuições, a CMVM coopera com as instituições congéneres ou equiparadas de outros Estados.
 
 2 - A CMVM pode celebrar com as referidas instituições acordos bilaterais ou multilaterais de cooperação, tendo nomeadamente em vista:
 
-a) Recolha de elementos relativos a infracções contra o mercado de valores mobiliários e de outras cuja investigação caiba no âmbito das atribuições da CMVM;
+a) Recolha de elementos relativos a infracções contra o mercado de instrumentos financeiros e de outras cuja investigação caiba no âmbito das atribuições da CMVM;
 
 b) Troca das informações necessárias ao exercício das respectivas funções de supervisão ou de regulação;
 
@@ -17,5 +17,7 @@ d) Formação de quadros e troca de experiências no âmbito das respectivas atr
 4 - A cooperação a que se refere o presente artigo deve ser desenvolvida nos termos da lei, do direito comunitário e das convenções internacionais que vinculam o Estado Português.
 
 5 - O disposto no presente artigo é aplicável, com as necessárias adaptações, às relações decorrentes da participação da CMVM em organizações internacionais.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

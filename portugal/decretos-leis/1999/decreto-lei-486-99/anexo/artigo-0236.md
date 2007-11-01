@@ -8,7 +8,7 @@ b) Pela autoridade competente, por aplicação dos critérios mencionados nos n.
 
 2 - O prospecto não é exigido para a admissão de:
 
-a) Valores mobiliários referidos nas alíneas a), b), c), d), f), g), h), i), j) e l) do n.º 1 do artigo 111.º e na alínea a) do n.º 2 do artigo 134.º, nas condições ali previstas;
+a) Valores mobiliários referidos nas alíneas a), b), c), d), f), g), h), i), j), l) e n) do n.º 1 do artigo 111.º e na alínea a) do n.º 2 do artigo 134.º, nas condições ali previstas;
 
 b) Acções oferecidas, atribuídas ou a atribuir gratuitamente a accionistas existentes e dividendos pagos sob a forma de acções da mesma categoria das acções em relação às quais são pagos os dividendos, desde que as referidas acções sejam da mesma categoria que as acções já admitidas à negociação no mesmo mercado regulamentado e esteja disponível um documento com informações sobre o número e a natureza das acções, bem como sobre as razões e características da oferta;
 
@@ -35,5 +35,7 @@ vi) O sumário referido na subalínea anterior seja disponibilizado ao público;
 vii) O conteúdo do sumário cumpra o disposto no artigo 135.º-A e que, bem assim, refira onde pode ser obtido o prospecto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as suas obrigações de divulgação.
 
 3 - Nos casos das alíneas a), b), i) e j) do artigo 111.º, o requerente de pedido de admissão tem o direito de elaborar um prospecto, ficando este sujeito às regras do presente Código e dos diplomas que o complementem.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

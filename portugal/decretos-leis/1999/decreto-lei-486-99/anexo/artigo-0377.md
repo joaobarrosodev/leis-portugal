@@ -1,6 +1,6 @@
 ###### Artigo 377.º — Cooperação e assistência no quadro da União Europeia
 
-1 - Sem prejuízo da aplicação do disposto no artigo anterior, a CMVM coopera ainda com as instituições congéneres dos Estados membros da União Europeia no quadro das actividades de investigação do abuso de informação, da manipulação de mercado e da violação do dever de defesa do mercado.
+1 - Sem prejuízo da aplicação do disposto no artigo anterior, a CMVM coopera ainda com as instituições congéneres dos Estados membros da União Europeia e presta-lhes assistência para o efeito do exercício das respectivas funções de supervisão e investigação.
 
 2 - A pedido da instituição congénere, a CMVM comunica imediatamente qualquer informação solicitada para efeito do disposto no número anterior e, caso tal não seja possível, comunica os motivos desse facto, adoptando, se necessário, as medidas adequadas para recolher as informações solicitadas.
 
@@ -8,7 +8,7 @@
 
 4 - No caso da recusa prevista no número anterior, a CMVM notifica a instituição requerente, fornecendo-lhe informações tão pormenorizadas quanto possível sobre os referidos processos ou sentenças.
 
-5 - A solicitação de instituição congénere prevista no n.º 1, a CMVM promove no território nacional e sob sua direcção as averiguações e diligências necessárias para apurar factos que constituam os ilícitos aí referidos, podendo fazer-se acompanhar por representantes da instituição requerente no decurso da diligência.
+5 - A solicitação da instituição congénere prevista no n.º 1 e no âmbito das funções aí previstas, a CMVM promove no território nacional e sob a sua direcção as averiguações e diligências necessárias para apurar factos que constituam um ilícito nesse Estado membro, podendo autorizar representantes da instituição requerente, auditores ou outros peritos a acompanhar ou a efectuar as diligências.
 
 6 - A CMVM pode recusar dar seguimento a um pedido de realização de uma diligência ou do seu acompanhamento por representantes da instituição requerente nos casos previstos no n.º 3.
 
@@ -19,5 +19,7 @@
 9 - Nos casos previstos nos n.os 7 e 8, a CMVM e as instituições congéneres que sejam competentes para a investigação e perseguição dos ilícitos em causa consultam-se mutuamente acerca das medidas a adoptar.
 
 10 - A CMVM estabelece com as entidades congéneres os mecanismos de consulta e de articulação necessários ao cumprimento do disposto na alínea i) do n.º 1 e no n.º 3 do artigo 360.º
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

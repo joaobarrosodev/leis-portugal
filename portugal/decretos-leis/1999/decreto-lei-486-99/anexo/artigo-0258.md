@@ -1,5 +1,9 @@
-###### Artigo 258.º — Objecto
+###### Artigo 258.º — Âmbito
 
-1 - O objecto dos futuros e das opções é construído nos termos das respectivas cláusulas contratuais gerais e pode ter como activo subjacente valores mobiliários, de natureza real ou nocional, posições contratuais a prazo, instrumentos do mercado monetário, taxas de juro, divisas ou índices sobre valores mobiliários, sobre taxas de juro ou sobre divisas.
+1 - O disposto no presente capítulo é aplicável a todas as operações em que uma entidade tenha assumido a posição de contraparte central.
 
-2 - A realização de operações a prazo sobre mercadorias e serviços pode ser autorizada nos termos a fixar em portaria conjunta do Ministro das Finanças e do ministro do respectivo sector, precedendo parecer da CMVM e do Banco de Portugal.
+2 - Quando uma entidade assuma a posição de contraparte central nas operações, estas só são eficazes perante aquela após o seu registo.
+
+3 - A realização de operações em mercado regulamentado ou em sistema de negociação multilateral sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º exige a interposição de contraparte central.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

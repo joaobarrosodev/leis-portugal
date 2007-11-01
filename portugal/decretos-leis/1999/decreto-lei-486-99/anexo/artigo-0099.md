@@ -14,6 +14,8 @@ b) Em intermediário financeiro ou em sistema centralizado, quando toda a emiss�
 
 3 - A entidade depositária deve manter contas de registo separadas por titular.
 
-4 - Os títulos depositados em intermediário financeiro mantêm o número de ordem.
+4 - Os títulos nominativos depositados em intermediário financeiro mantêm o seu número de ordem.
 
 5 - Aos valores mobiliários a que se refere a alínea b) do n.º 2, quando não estejam integrados em sistema centralizado, aplica-se o regime dos valores mobiliários escriturais registados num único intermediário financeiro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

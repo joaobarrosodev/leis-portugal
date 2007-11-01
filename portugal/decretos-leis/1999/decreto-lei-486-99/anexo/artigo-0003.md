@@ -4,8 +4,10 @@
 
 2 - Considera-se que têm conexão relevante com o território português, designadamente:
 
-a) As ordens dirigidas a membros de mercados registados na CMVM e as operações realizadas nesses mercados;
+a) As ordens dirigidas a membros de mercados regulamentados ou de sistemas de negociação multilateral registados na CMVM e as operações realizadas nesses mercados ou sistemas;
 
 b) As actividades desenvolvidas e os actos realizados em Portugal;
 
 c) A difusão de informações acessíveis em Portugal que digam respeito a situações, a actividades ou a actos regulados pelo direito português.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

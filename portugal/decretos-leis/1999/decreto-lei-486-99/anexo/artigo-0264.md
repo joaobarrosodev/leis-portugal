@@ -1,5 +1,7 @@
-###### Artigo 264.º — Caução dos membros do mercado
+###### Artigo 264.º — Participantes
 
-1 - A entidade gestora do mercado pode exigir, além das garantias a que se refere o artigo 260.º, que os membros do mercado prestem caução para garantia dos deveres a que estão sujeitos e das operações em que intervenham, nos termos de regulamento da CMVM.
+1 - A contraparte central deve definir as condições de acesso dos membros compensadores e as obrigações que sobre eles impendem, de modo a garantir níveis elevados de solvabilidade e limitação dos riscos, nomeadamente impondo-lhes que reúnam recursos financeiros suficientes e que sejam dotados de uma capacidade operacional robusta.
 
-2 - Às cauções prestadas nos termos do número anterior é aplicável o disposto nos n.os 3 a 7 do artigo 260.º
+2 - A contraparte central fiscaliza, numa base regular, o cumprimento dos requisitos de acesso dos membros, adoptando os procedimentos necessários para o efeito.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -1,9 +1,11 @@
 ###### Artigo 343.º — Conteúdo
 
-1 - Os contratos para registo ou depósito de valores mobiliários devem incluir a menção das obrigações que para o intermediário financeiro resultam da lei e de normas regulamentares.
+1 - O contrato deve determinar o regime relativo ao exercício de direitos inerentes aos instrumentos financeiros registados ou depositados.
 
-2 - O contrato obriga o intermediário financeiro a prestar os serviços relativos aos direitos que são inerentes aos valores mobiliários registados ou depositados.
+2 - (Revogado).
 
-3 - O intermediário financeiro pode encarregar outrem de prestar algum ou alguns dos serviços que resultam do contrato.
+3 - (Revogado).
 
-4 - Com ressalva do n.º 1 do artigo 324.º, é permitida cláusula contratual que disponha de modo diferente dos n.os 2 e 3 do presente artigo.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

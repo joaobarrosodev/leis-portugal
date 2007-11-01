@@ -30,4 +30,6 @@ m) Sistemas de controlo interno e de risco de gestão implementados na sociedade
 
 3 - O órgão de administração de sociedades emitentes de acções admitidas à negociação em mercado regulamentado sujeitas a lei pessoal portuguesa apresenta anualmente à assembleia geral um relatório explicativo das matérias a que se refere o n.º 1.
 
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07

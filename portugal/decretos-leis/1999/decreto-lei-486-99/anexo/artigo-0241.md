@@ -1,23 +1,7 @@
 ###### Artigo 241.º — Dispensa parcial de prospecto
 
-A CMVM pode dispensar a inclusão de algumas matérias no prospecto de admissão, além dos casos previstos no artigo anterior, quando esteja em causa a admissão:
+(Revogado).
 
-a) De acções emitidas com direito de preferência para os accionistas da sociedade emitente, desde que as restantes acções já estejam admitidas à negociação na mesma bolsa;
-
-b) De acções resultantes da conversão de obrigações ou do exercício de direito de subscrição ou de aquisição, desde que as restantes acções já estejam admitidas à negociação na mesma bolsa;
-
-c) De obrigações e de outros valores mobiliários representativos de dívida garantidos, solidária e incondicionalmente, pelo Estado Português ou por Estado estrangeiro;
-
-d) De obrigações e de outros valores mobiliários representativos de dívida emitidos por pessoas colectivas internacionais de carácter público e por instituições financeiras internacionais;
-
-e) De valores mobiliários que confiram o direito de subscrição ou de aquisição de acções que sejam emitidos com direito de preferência para os accionistas, desde que acções da sociedade já estejam admitidas à negociação no mesmo mercado;
-
-f) De obrigações ou de outros valores mobiliários representativos de dívida que, em razão das suas características, sejam normal e quase exclusivamente adquiridos e transaccionados por um número limitado de investidores institucionais ou de investidores a que se refere o n.º 2 do artigo 30.º;
-
-g) De obrigações que sejam emitidas, de modo contínuo ou frequente, por instituições de crédito ou outras instituições financeiras;
-
-h) De acções atribuídas aos trabalhadores da sociedade emitente, se acções da mesma categoria já estiverem admitidas à negociação na mesma bolsa;
-
-i) De valores mobiliários emitidos por instituições financeiras, por instituições de investimento colectivo cujas unidades de participação sejam negociáveis em bolsa ou por sociedades que tenham como actividade exclusiva a gestão de valores mobiliários.
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

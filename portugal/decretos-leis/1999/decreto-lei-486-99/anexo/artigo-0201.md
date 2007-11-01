@@ -1,11 +1,13 @@
-###### Artigo 201.º — Regras do mercado e códigos deontológicos
+###### Artigo 201.º — Internalização sistemática
 
-1 - Para cada mercado a entidade gestora elabora e publica as regras relativas a requisitos de admissão à negociação de valores mobiliários e respectivo processo, bem como outras necessárias ao bom funcionamento do mercado.
+1 - É internalização sistemática a negociação, por intermediário financeiro, de instrumentos financeiros por conta própria em execução de ordens de clientes fora de mercado regulamentado e de sistema de negociação multilateral, de modo organizado, frequente e sistemático.
 
-2 - As regras do mercado vigoram a partir do seu registo na CMVM e são aplicáveis à própria entidade gestora, aos membros desse mercado, aos emitentes de valores mobiliários admitidos à negociação e aos investidores.
+2 - A internalização sistemática em acções admitidas à negociação em mercado regulamentado obedece aos requisitos fixados no capítulo iii do presente título.
 
-3 - A CMVM recusa o registo das regras do mercado ou impõe modificações sempre que as considere insuficientes ou contrárias a disposição legal ou regulamentar.
+3 - (Revogado).
 
-4 - Os códigos deontológicos que venham a ser aprovados pela entidade gestora do mercado aplicam-se aos titulares dos órgãos e aos trabalhadores da entidade gestora e dos membros do mercado.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

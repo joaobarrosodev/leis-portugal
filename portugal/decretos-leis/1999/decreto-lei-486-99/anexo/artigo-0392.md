@@ -30,6 +30,8 @@ a) O registo de valores mobiliários escriturais ou o depósito de valores mobil
 
 b) A recusa de informação por entidade registadora ou depositária ou por entidade gestora de sistema centralizado às pessoas com legitimidade para a solicitar ou a omissão de envio de informações dentro dos prazos exigidos por lei ou acordados com o interessado.
 
-5 - Constituem contra-ordenação menos grave os factos referidos nos números anteriores quando relativos a valores mobiliários emitidos por sociedades fechadas ou não admitidos à negociação em mercado registado.
+5 - Constituem contra-ordenação menos grave os factos referidos nos número anteriores quando relativos a valores mobiliários emitidos por sociedades fechadas ou não admitidos à negociação em mercado regulamentado.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 66/2004 - Diário da República n.º 71/2004, Série I-A de 2004-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2004-209605), em vigor a partir de 2004-03-25

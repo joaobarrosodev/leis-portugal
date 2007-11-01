@@ -2,8 +2,10 @@
 
 1 - Os participantes colocam à disposição do sistema de liquidação, no prazo indicado nas regras do sistema, os valores mobiliários ou o dinheiro necessários à boa liquidação das operações.
 
-2 - A obrigação a que se refere o número anterior incumbe ao participante que introduziu no sistema a ordem de transferência ou que tenha sido indicado pela entidade gestora do mercado onde se efectuaram as operações a liquidar.
+2 - A obrigação a que se refere o número anterior incumbe ao participante que introduziu no sistema a ordem de transferência ou que tenha sido indicado pela entidade gestora do mercado regulamentado ou do sistema de negociação multilateral onde se efectuaram as operações a liquidar ou pela entidade que assuma as funções de câmara de compensação e contraparte central relativamente a essas operações.
 
 3 - O participante indicado para liquidação de uma operação pode, por sua vez, indicar outro participante no sistema para a efectuar, mas não se libera se este recusar a indicação.
 
 4 - A recusa de indicação é ineficaz se estiver excluída por contrato celebrado entre os participantes e revelado perante o sistema.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

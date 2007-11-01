@@ -1,15 +1,19 @@
 ###### Artigo 281.º — Conexão com outros sistemas e instituições
 
-1 - Os sistemas utilizados na liquidação de operações de mercado regulamentado devem estabelecer as ligações necessárias à boa liquidação das operações, constituindo uma rede de conexões, nomeadamente com:
+1 - Os sistemas utilizados na liquidação de operações de mercado regulamentado ou de sistema de negociação multilateral devem estabelecer as ligações necessárias à boa liquidação das operações, constituindo uma rede de conexões, nomeadamente com:
 
-a) Entidades gestoras dos mercados regulamentados onde se realizem as operações a liquidar;
+a) Entidades gestoras dos mercados regulamentados ou dos sistemas de negociação multilateral onde se realizem as operações a liquidar;
 
-b) Sistemas centralizados de valores mobiliários;
+b) Entidades que assumam as funções de câmara de compensação e contraparte central;
 
-c) O Banco de Portugal ou instituições de crédito, se a entidade gestora do sistema não estiver autorizada a receber depósitos em dinheiro;
+c) Entidades gestoras de sistemas centralizados de valores mobiliários;
 
-d) Outros sistemas de liquidação.
+d) O Banco de Portugal ou instituições de crédito, se a entidade gestora do sistema não estiver autorizada a receber depósitos em dinheiro;
 
-2 - Os acordos de conexão são registados na CMVM.
+e) Outros sistemas de liquidação.
+
+2 - Os acordos de conexão devem ser previamente comunicados à CMVM.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

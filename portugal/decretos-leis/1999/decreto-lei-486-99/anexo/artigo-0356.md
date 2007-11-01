@@ -4,7 +4,7 @@
 
 a) Para exame das condições de acesso à actividade dos intermediários financeiros;
 
-b) Para supervisão, em base individual ou consolidada, da actividade dos intermediários financeiros e para supervisão dos mercados de valores mobiliários;
+b) Para supervisão, em base individual ou consolidada, da actividade dos intermediários financeiros e para supervisão dos mercados de instrumentos financeiros;
 
 c) Para instrução de processos e para aplicação de sanções;
 
@@ -12,6 +12,12 @@ d) No âmbito de recursos interpostos de decisões do Ministro das Finanças, da
 
 e) Para dar cumprimento a deveres legais de colaboração com outras entidades ou para o desenvolvimento de acções de cooperação.
 
+f) No âmbito do procedimento de mediação de conflitos previsto nos artigos 33.º e 34.º
+
 2 - A CMVM só pode comunicar a outras entidades informações que tenha recebido das entidades referidas no n.º 2 do artigo anterior com o consentimento expresso dessas entidades.
 
-3 - É lícita a divulgação de informações em forma sumária ou agregada que não permita identificação individual.
+3 - As entidades que nos termos do número anterior recebam informações da CMVM ficam sujeitas a dever de segredo com o conteúdo previsto no artigo 354.º
+
+4 - É lícita a divulgação de informações em forma sumária ou agregada que não permita identificação individual.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

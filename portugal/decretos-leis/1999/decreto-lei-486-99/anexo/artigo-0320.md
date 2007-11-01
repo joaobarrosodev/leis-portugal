@@ -1,9 +1,11 @@
-###### Artigo 320.º — Consultoria autónoma
+###### Artigo 320.º — Consultores para investimento
 
-A CMVM elabora os regulamentos necessários à concretização do disposto no presente título sobre o exercício da actividade autónoma de consultoria para investimento, nomeadamente quanto às seguintes matérias:
+A CMVM elabora os regulamentos necessários à concretização do disposto no presente título sobre o exercício da actividade dos consultores para investimento, nomeadamente quanto às seguintes matérias:
 
-a) Elementos exigíveis para a prova dos requisitos necessários à autorização do exercício da actividade;
+a) Elementos exigíveis para a prova dos requisitos necessários ao registo para o exercício da actividade;
 
-b) Elementos sujeitos a registo;
+b) Organização interna;
 
-c) Periodicidade e conteúdo da informação a prestar pelos consultores autónomos à CMVM sobre os valores mobiliários por eles adquiridos.
+c) Periodicidade e conteúdo da informação a prestar pelos consultores para investimento à CMVM.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -8,7 +8,7 @@ b) As ofertas públicas de valores mobiliários emitidos pelo Banco Central Euro
 
 c) As ofertas relativas a valores mobiliários emitidos por uma instituição de investimento colectivo de tipo aberto realizadas pelo emitente ou por sua conta;
 
-d) As ofertas em mercado registado na CMVM que sejam apresentadas exclusivamente através dos meios de comunicação próprios desse mercado e que não sejam precedidas ou acompanhadas de prospecção ou de recolha de intenções de investimento junto de destinatários indeterminados ou de promoção publicitária.
+d) As ofertas em mercado regulamentado ou sistema de negociação multilateral registado na CMVM que sejam apresentadas exclusivamente através dos meios de comunicação próprios desse mercado ou sistema e que não sejam precedidas ou acompanhadas de prospecção ou de recolha de intenções de investimento junto de destinatários indeterminados ou de promoção publicitária;
 
 e) As ofertas públicas de distribuição de valores mobiliários cujo valor nominal unitário seja igual ou superior a (euro) 50000 ou cujo preço de subscrição ou de venda por destinatário seja igual ou superior àquele montante;
 
@@ -38,9 +38,13 @@ l) As ofertas públicas de subscrição de acções emitidas em substituição d
 
 m) As ofertas públicas de aquisição de valores mobiliários emitidos por organismos de investimento colectivo sob a forma societária.
 
+n) As ofertas públicas de valores mobiliários representativos de dívida emitidos por prazo inferior a um ano.
+
 2 - Para efeitos das alíneas h) e j) do número anterior, entende-se por emissão de maneira contínua ou repetida o conjunto de emissões que envolva pelo menos duas emissões distintas de valores mobiliários de tipo e ou categoria semelhante ao longo de um período de 12 meses.
 
 3 - Nos casos das alíneas a), b), i) e j) do n.º 1, o emitente tem o direito de elaborar um prospecto, ficando este sujeito às regras do presente Código e dos diplomas que o complementem.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 219/2006 - Diário da República n.º 211/2006, Série I de 2006-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2006-546195), em vigor a partir de 2006-11-07
 

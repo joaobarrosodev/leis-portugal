@@ -14,6 +14,8 @@ c) Pelos emitentes, em relação a elementos constantes das contas de valores mo
 
 4 - A entidade registadora deve tomar a iniciativa de enviar a cada um dos titulares de valores mobiliários registados:
 
-a) Em cada período de três meses, ou outro menor que seja contratualmente acordado, extractos das contas abertas em seu nome, com indicação dos movimentos efectuados e do saldo apurado no final do período;
+a) O extracto previsto no artigo 323.º-C;
 
 b) Os elementos necessários para o atempado cumprimento das obrigações fiscais.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

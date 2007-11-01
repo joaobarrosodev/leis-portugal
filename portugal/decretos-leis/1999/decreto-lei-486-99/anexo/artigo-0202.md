@@ -1,13 +1,9 @@
-###### Artigo 202.º — Informação ao público
+###### Artigo 202.º — Registo na CMVM
 
-1 - A entidade gestora de um mercado presta ao público informação sobre:
+1 - Os mercados regulamentados e os sistemas de negociação multilateral estão sujeitos a registo na CMVM, bem assim como as regras aos mesmos subjacentes.
 
-a) Os valores mobiliários admitidos à negociação;
+2 - (Revogado).
 
-b) As operações realizadas e respectivos preços;
+3 - (Revogado).
 
-c) As tabelas das comissões por si cobradas.
-
-2 - O conteúdo, os meios e a periodicidade da informação a prestar ao público devem ser os adequados às características de cada mercado, ao nível de conhecimentos dos investidores e à composição dos vários interesses envolvidos.
-
-3 - A CMVM pode exigir a alteração das regras relativas à informação quando verifique que não são suficientes para a protecção dos investidores.
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

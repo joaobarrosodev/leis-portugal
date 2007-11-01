@@ -18,4 +18,6 @@ b) Qualquer alteração à informação tornada pública nos termos da alínea a
 
 7 - A lista prevista no número anterior contém a identidade das pessoas, os motivos pelos quais constam da lista, a data da mesma e qualquer actualização relevante, sendo conservada em arquivo pelos emitentes pelo prazo de cinco anos desde a última actualização e imediatamente remetida à CMVM, sempre que esta o solicitar.
 
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

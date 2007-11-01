@@ -2,7 +2,7 @@
 
 1 - No âmbito das suas atribuições de supervisão, a CMVM pode adoptar, além de outros previstos na lei, os seguintes procedimentos:
 
-a) Acompanhar a actividade das entidades sujeitas à sua supervisão e o funcionamento dos mercados de valores mobiliários, dos sistemas de liquidação de valores mobiliários e dos sistemas centralizados de valores mobiliários;
+a) Acompanhar a actividade das entidades sujeitas à sua supervisão e o funcionamento dos mercados de instrumentos financeiros, dos sistemas de liquidação de instrumentos financeiros e dos sistemas centralizados de valores mobiliários;
 
 b) Fiscalizar o cumprimento da lei e dos regulamentos;
 
@@ -23,5 +23,7 @@ i) Avaliar e divulgar regularmente, após consulta aos interessados, as prática
 2 - Os poderes referidos na alínea e) do n.º 1 são exercidos em relação a quaisquer pessoas, ainda que não incluídas no âmbito do n.º 1 do artigo 359.º
 
 3 - Para efeito do disposto na alínea i) do n.º 1, a CMVM deve ter em conta, nomeadamente, os princípios constantes do artigo 358.º, os possíveis efeitos das práticas em causa sobre a liquidez e eficiência do mercado, a sua transparência e adequação à natureza dos mercados e aos processos de negociação adoptados, a interacção entre diferentes mercados, a nível nacional e internacional, e os diversos riscos que podem estar associados às mesmas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

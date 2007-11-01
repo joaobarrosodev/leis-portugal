@@ -32,7 +32,23 @@ ii) Activo total superior a 43 milhões de euros;
 
 iii) Volume de negócios líquido superior a 50 milhões de euros.
 
-3 - A CMVM pode, por regulamento, qualificar como investidores qualificados outras entidades dotadas de uma especial competência e experiência relativas a valores mobiliários, nomeadamente emitentes, definindo os indicadores económico-financeiros que permitem essa qualificação.
+3 - Para efeitos do título vi, são também considerados investidores qualificados:
+
+a) As pessoas referidas na alínea f) do n.º 3 do artigo 289.º;
+
+b) As pessoas colectivas, cuja dimensão, de acordo com as suas últimas contas individuais, satisfaça dois dos seguintes critérios:
+
+i) Situação líquida de (euro) 2 milhões;
+
+ii) Activo total de (euro) 20 milhões;
+
+iii) Volume de negócios líquido de (euro) 40 milhões.
+
+c) As pessoas que tenham solicitado o tratamento como tal, nos termos previstos na secção iv do capítulo i daquele título.
+
+4 - A CMVM pode, por regulamento, qualificar como investidores qualificados outras entidades dotadas de uma especial competência e experiência relativas a instrumentos financeiros, nomeadamente emitentes de valores mobiliários, definindo os indicadores económico-financeiros que permitem essa qualificação.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 
