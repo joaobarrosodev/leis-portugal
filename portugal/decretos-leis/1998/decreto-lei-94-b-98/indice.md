@@ -382,7 +382,7 @@
 
 [Artigo 131.º-A — Publicidade](artigo-0131-a.md)
 
-[Artigo 131.º-B — Intervenção do Instituto de Seguros de Portugal](artigo-0131-b.md)
+[Artigo 131.º-B — Intervenção do Instituto de Seguros de Portugal e da Comissão do Mercado de Valores Mobiliários](artigo-0131-b.md)
 
 ### Capítulo III — Co-seguro
 
