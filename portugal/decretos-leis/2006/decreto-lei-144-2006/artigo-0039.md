@@ -4,4 +4,8 @@
 
 2 - Os agentes que promovam a celebração de contratos por intermédio de outros mediadores de seguros devem fazê-lo nos termos de contrato escrito previamente celebrado, regulando a intervenção de ambos.
 
-3 - Nos contratos de seguro em que intervenha um mediador de seguros ligado não pode intervir qualquer outro mediador de seguros.
+3 - Salvo nos casos de co-seguro, nos contratos de seguro em que intervenha um mediador de seguros ligado não pode intervir qualquer outro mediador de seguros.
+
+4 - Por acordo com o tomador do seguro, o disposto no n.º 1 pode ser afastado nos casos de co-seguro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03

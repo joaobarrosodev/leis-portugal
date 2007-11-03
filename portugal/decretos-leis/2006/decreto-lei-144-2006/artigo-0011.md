@@ -10,4 +10,6 @@ c) Os membros do órgão de administração responsáveis pela actividade de med
 
 d) Os restantes membros do órgão de administração apresentem reconhecida idoneidade para o exercício da actividade de mediação e não se encontrarem numa das situações de incompatibilidade previstas no artigo 14.º
 
-2 - Sem prejuízo do disposto nas alíneas b) a d) do número anterior, os mediadores de seguros ou de resseguros pessoas colectivas podem assumir a forma de cooperativa ou de agrupamento complementar de empresas.
+2 - Sem prejuízo do disposto nas alíneas b) a d) do número anterior, os mediadores de seguros ou de resseguros pessoas colectivas podem adoptar a forma de sociedade europeia, de cooperativa, de agrupamento complementar de empresas ou outra forma jurídica compatível com o exercício de actividades sujeitas à supervisão prudencial do Banco de Portugal, do Instituto de Seguros de Portugal ou da Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03

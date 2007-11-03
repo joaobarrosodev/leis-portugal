@@ -20,6 +20,10 @@ e) Exercerem funções como auditor de uma empresa de seguros ou de resseguros.
 
 3 - A inscrição como mediador de resseguros é incompatível com a inscrição como mediador de seguros, excepto na categoria de corretor de seguros.
 
-4 - Os membros do órgão de administração designados responsáveis pela actividade de mediação de seguros ou de resseguros e as pessoas directamente envolvidas na actividade de mediação não podem exercer essas funções em mais de um mediador de seguros ou de resseguros, salvo se pertencentes ao mesmo grupo societário e com o limite máximo de três.
+4 - Os membros do órgão de administração designados responsáveis pela actividade de mediação de seguros ou de resseguros e as pessoas directamente envolvidas na actividade de mediação não podem exercer essas funções em mais de um mediador de seguros ou de resseguros.
 
-5 - Os membros do órgão de administração designados responsáveis pela actividade de mediação de seguros ou de resseguros e as pessoas directamente envolvidas na actividade de mediação, enquanto exercerem essas funções, não podem exercer, em simultâneo, actividade como mediadores a título individual.
+5 - Exceptua-se do disposto no número anterior o exercício de funções em mediadores pertencentes ao mesmo grupo societário ou em mediadores registados na mesma categoria que não promovam produtos concorrentes, em ambos os casos com o limite de três.
+
+6 - Os membros do órgão de administração designados responsáveis pela actividade de mediação de seguros ou de resseguros e as pessoas directamente envolvidas na actividade de mediação, enquanto exercerem essas funções, não podem exercer, em simultâneo, actividade como mediadores a título individual.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03

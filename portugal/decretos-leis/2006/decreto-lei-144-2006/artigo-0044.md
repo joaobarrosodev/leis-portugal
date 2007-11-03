@@ -16,4 +16,6 @@ b) Aos tomadores de seguros, dos elementos referidos no n.º 1 do artigo 32.º q
 
 6 - A transmissão de carteira de seguros a favor de empresa de seguros deve ser precedida da comunicação ao tomador do seguro pela empresa de seguros por carta registada ou outro meio do qual fique registo escrito e com a antecedência mínima de 60 dias relativamente à data da transmissão de que deixa de existir mediador no contrato de seguro, mas que mantém o direito de escolher e nomear, nos termos legais, mediador de seguros para os seus contratos.
 
-7 - Os efeitos da transmissão de contratos que integrem uma carteira de seguros só se produzem, relativamente a cada um deles, na sua data aniversária ou, nos contratos renováveis, na data da sua renovação.
+7 - Na falta de fixação pelas partes, no contrato que titula a transmissão da carteira, de outra data para a respectiva produção de efeitos, estes produzem-se, relativamente a cada contrato que integre a carteira, na sua data aniversária ou, nos contratos renováveis, na data da sua renovação, devendo, em qualquer dos casos, essa data ser incluída nas comunicações previstas nos n.os 2 e 6.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03
