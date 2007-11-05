@@ -820,7 +820,7 @@
 
 [Artigo 318.º — Protecção de informações não divulgadas](anexo/artigo-0318.md)
 
-[Artigo 319.º — Apreensão pelas alfândegas](anexo/artigo-0319.md)
+[Artigo 319.º — Intervenção aduaneira](anexo/artigo-0319.md)
 
 ### Capítulo II — Ilícitos criminais e contra-ordenacionais
 
