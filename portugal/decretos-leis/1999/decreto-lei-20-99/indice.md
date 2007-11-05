@@ -15,3 +15,5 @@
 [Artigo 6.º — Decreto-Lei n.º 28/84, de 20 de Janeiro](artigo-0006.md)
 
 [Artigo 7.º — Legislação revogada](artigo-0007.md)
+
+[Assinatura](assinatura.md)

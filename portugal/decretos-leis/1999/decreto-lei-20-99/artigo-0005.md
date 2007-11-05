@@ -15,3 +15,5 @@ Por cada pedido:
 Válido por um mês - 10000$00;
 
 Cada mês ou fracção, além do primeiro - 5000$00.»
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 360/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-2007-629414), em vigor a partir de 2007-11-05
