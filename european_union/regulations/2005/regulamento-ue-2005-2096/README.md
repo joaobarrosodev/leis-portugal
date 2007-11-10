@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-12-21 | Regulamento (CE) n. o 2096/2005 da Comissão, de 20 de Dezembro de 2005 |
+| 2007-11-10 | REGULAMENTO (CE) N. o 1315/2007 |

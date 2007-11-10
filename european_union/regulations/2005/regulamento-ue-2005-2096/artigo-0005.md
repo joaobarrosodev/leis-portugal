@@ -4,8 +4,6 @@
 
 2. Os prestadores de serviços de navegação aérea certificados devem comunicar às respectivas autoridades supervisoras nacionais quaisquer alterações previstas na sua prestação de serviços susceptíveis de afectarem o cumprimento dos requisitos comuns aplicáveis ou das condições associadas ao certificado.
 
-3. Os prestadores de serviços de tráfego aéreo certificados devem comunicar às respectivas autoridades supervisoras nacionais quaisquer alterações, em matéria de segurança, previstas para a prestação de serviços de tráfego aéreo.
-
 4. Caso um prestador de serviços de navegação aérea certificado deixe de cumprir os requisitos comuns aplicáveis ou as condições associadas ao certificado, a autoridade supervisora nacional competente deve tomar uma decisão no prazo de um mês. Nessa decisão, a autoridade supervisora nacional deve exigir ao prestador de serviços de navegação aérea que tome acções correctivas.
 
 O prestador de serviços de navegação aérea em questão deve ser imediatamente notificado da decisão.
