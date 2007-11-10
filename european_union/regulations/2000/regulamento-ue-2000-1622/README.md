@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-05-05 | REGULAMENTO (CE) N. o 643/2006 |
 | 2006-10-19 | REGULAMENTO (CE) N. o 1507/2006 |
 | 2007-05-27 | REGULAMENTO (CE) N. o 2030/2006 e mais 3 atos |
+| 2007-11-10 | REGULAMENTO (CE) N. o 1300/2007 |

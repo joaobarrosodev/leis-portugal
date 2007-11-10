@@ -138,17 +138,21 @@ b) *No que diz respeito aos vinhos franceses:*
 
 c) *No que diz respeito aos vinhos italianos:*
 
-— os vlqprd «Marsala»,
+i) em 25 miliequivalentes por litro para:
+
+— os vlqprd Marsala,
 
 — os vqprd Moscato di Pantelleria naturale, Moscato di Pantelleria e Malvasia delle Lipari,
 
-— os vqprd «Colli orientali del Friuli» acompanhados da indicação «Picolit»,
+— os vqprd Colli orientali del Friuli acompanhados da indicação «Picolit»,
 
-— os vqprd e os vlqprd que reúnam as condições para poderem ser designados pela menção ou por uma das menções «vin santo», «passito», «liquoroso» ou «vendemmia tardiva», e
+— os vqprd e os vlqprd que reúnam as condições para poderem ser designados pelas menções ou uma das menções «vin santo», «passito», «liquoroso» ou «vendemmia tardiva», à excepção dos vqprd com direito à denominação de origem Alto Adige designados pelas menções ou uma das menções «passito» e «vendemmia tardiva»,
 
-— os vinhos de mesa com direito a indicação geográfica que reúnam as condições para poderem ser designados pela menção ou por uma das menções «vin santo», «passito», «liquoroso» ou «vendemmia tardiva»,
+— os vinhos de mesa com direito a indicação geográfica que reúnam as condições para poderem ser designados pelas menções ou uma das menções «vin santo», «passito», «liquoroso» ou «vendemmia tardiva»,
 
 — os vinhos de mesa obtidos a partir da casta «Vernaccia di Oristano B», colhida na Sardenha, que reúnam as condições para poderem ser designados por «Vernaccia di Sardegna»;
+
+ii) em 40 miliequivalentes por litro para os vqprd com direito à denominação de origem Alto Adige designados pelas menções ou uma das menções «passito» ou «vendemmia tardiva»;
 
 d) *No que diz respeito aos vinhos austríacos:*
 
@@ -160,9 +164,13 @@ e) *No que diz respeito aos vinhos originários do Reino Unido:*
 
 f) *No que diz respeito aos vinhos originários de Espanha:*
 
-— em 25 mili-equivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pela menção «vendimia tardía»,
+i) em 25 miliequivalentes por litro para os vqprd que reúnam as condições para poderem ser designados pela menção «vendimia tardía»,
 
-— em 35 mili-equivalentes por litro para os vqprd de uvas sobre amadurecidas com direito à denominação de origem «Ribeiro»;
+ii) em 35 miliequivalentes por litro para:
+
+— os vqprd de uvas sobreamadurecidas com direito à denominação de origem «Ribeiro»,
+
+— os vlqprd designados pela menção «generoso» ou «generoso de licor» e com direito às denominações de origem Condado de Huelva, Jerez-Xerez-Sherry, Manzanilla-Sanlúcar de Barrameda, Málaga e Montilla-Moriles;
 
 g) *No que diz respeito aos vinhos originários do Canadá:*
 
