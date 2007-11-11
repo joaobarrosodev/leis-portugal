@@ -24,4 +24,6 @@ c) Rebocadores e embarcações auxiliares locais ou costeiros.
 
 4. Quando qualquer auto por infracção a este Regulamento ou outros regulamentos aplicáveis na área de jurisdição marítima estiver pendente de fixação de multa, o capitão do porto, oficiosamente ou a solicitação de outra autoridade, poderá não permitir o desembaraço da embarcação de cuja tripulação faça parte o presumível infractor sem que seja prestada garantia bancária ou qualquer outra garantia ou caução julgada idónea pelo pagamento do máximo da multa, adicionais e prováveis indemnizações, que possam ser considerados créditos do Estado.
 
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 370/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/370-2007-629451), em vigor a partir de 2007-11-11
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19

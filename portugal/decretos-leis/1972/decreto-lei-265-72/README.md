@@ -37,3 +37,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-03-20 | Decreto-Lei n.º 64/2005 |
 | 2007-02-02 | Decreto-Lei n.º 23/2007 |
 | 2007-04-26 | Decreto-Lei n.º 73/2007 |
+| 2007-11-11 | Decreto-Lei n.º 370/2007 |
