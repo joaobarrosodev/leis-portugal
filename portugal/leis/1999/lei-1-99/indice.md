@@ -18,7 +18,13 @@
 
 [Artigo 6.º — Direitos](artigo-0006.md)
 
-[Artigo 7.º — Liberdade de expressão e de criação](artigo-0007.md)
+[Artigo 7.º — Liberdade de expressão e criação](artigo-0007.md)
+
+[Artigo 7.º-A — Liberdade de criação e direito de autor](artigo-0007-a.md)
+
+[Artigo 7.º-B — Direito de autor dos jornalistas assalariados](artigo-0007-b.md)
+
+[Artigo 7.º-C — Comissão de arbitragem](artigo-0007-c.md)
 
 [Artigo 8.º — Direito de acesso a fontes oficiais de informação](artigo-0008.md)
 
@@ -44,10 +50,22 @@
 
 [Artigo 18.º — Colaboradores nas comunidades portuguesas](artigo-0018.md)
 
+### Capítulo III-A — Comissão da Carteira Profissional de Jornalista
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 64/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452), em vigor a partir de 2007-11-11
+
+[Artigo 18.º-A — Natureza e composição](artigo-0018-a.md)
+
+[Artigo 18.º-B — Legitimidade processual](artigo-0018-b.md)
+
 ### Capítulo IV — Formas de responsabilidade
 
 [Artigo 19.º — Atentado à liberdade de informação](artigo-0019.md)
 
 [Artigo 20.º — Contra-ordenações](artigo-0020.md)
 
-[Artigo 21.º — Disposição final e transitória](artigo-0021.md)
+[Artigo 21.º — Sanções disciplinares profissionais](artigo-0021.md)
+
+[Artigo 22.º — Sanção pecuniária](artigo-0022.md)
+
+[Assinatura](assinatura.md)

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-01-13 | Lei n.º 1/99 |
+| 2007-11-11 | Declaração de Rectificação n.º 114/2007 e mais 1 ato |
