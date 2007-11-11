@@ -1,7 +1,5 @@
-###### Artigo 7.º — Liberdade de expressão e de criação
+###### Artigo 7.º — Liberdade de expressão e criação
 
-1 - A liberdade de expressão e de criação dos jornalistas não está sujeita a impedimentos ou discriminações nem subordinada a qualquer forma de censura.
+A liberdade de expressão e criação dos jornalistas não está sujeita a impedimentos ou discriminações nem subordinada a qualquer tipo ou forma de censura.
 
-2 - Os jornalistas têm o direito de assinar, ou fazer identificar com o respectivo nome profissional registado na Comissão da Carteira Profissional de Jornalista, os trabalhos da sua criação individual ou em que tenham colaborado.
-
-3 - Os jornalistas têm o direito à protecção dos textos, imagens, sons ou desenhos resultantes do exercício da liberdade de expressão e criação, nos termos das disposições legais aplicáveis.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452), em vigor a partir de 2007-11-11

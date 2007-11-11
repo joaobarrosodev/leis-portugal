@@ -6,6 +6,8 @@
 
 3 - Nos espectáculos com entradas pagas, em que os locais destinados à comunicação social sejam insuficientes, será dada prioridade aos órgãos de comunicação de âmbito nacional e aos de âmbito local do concelho onde se realiza o evento.
 
-4 - Em caso de desacordo entre os organizadores do espectáculo e os órgãos de comunicação social, na efectivação dos direitos previstos nos números anteriores, qualquer dos interessados pode requerer a intervenção da Alta Autoridade para a Comunicação Social, tendo a deliberação deste órgão natureza vinculativa e incorrendo em crime de desobediência quem não a acatar.
+4 - Em caso de desacordo entre os organizadores do espectáculo e os órgãos de comunicação social, na efectivação dos direitos previstos nos números anteriores, qualquer dos interessados pode requerer a intervenção da Entidade Reguladora para a Comunicação Social, tendo a deliberação deste órgão natureza vinculativa e incorrendo em crime de desobediência quem não a acatar.
 
 5 - Os jornalistas têm direito a um regime especial que permita a circulação e estacionamento de viaturas utilizadas no exercício das respectivas funções, nos termos a estabelecer por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e da comunicação social.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/lei/64-2007-629452), em vigor a partir de 2007-11-11, produz efeitos a partir de 2007-11-11
