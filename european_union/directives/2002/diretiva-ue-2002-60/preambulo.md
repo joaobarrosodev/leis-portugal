@@ -8,7 +8,7 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 92/119/CEE do Conselho, de 17 de Dezembro de 1992, que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno ([^1^](http://publications.europa.eu/resource/cellar/4d3abb4d-95cc-45c0-81b6-2112bc7e6016.0016.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 15.º e o n.º 1 do seu artigo 24.º,
+Tendo em conta a Directiva 92/119/CEE do Conselho, de 17 de Dezembro de 1992, que estabelece medidas comunitárias gerais de luta contra certas doenças animais, bem como medidas específicas respeitantes à doença vesiculosa do suíno ([^1^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0001)), e, nomeadamente, o seu artigo 15.º e o n.º 1 do seu artigo 24.º,
 
 Tendo em conta a proposta da Comissão,
 
@@ -26,8 +26,8 @@ Tendo em conta a proposta da Comissão,
 
 (7) Devem ser adoptadas medidas relativas ao controlo dos movimentos de suínos e dos respectivos produtos provenientes de zonas sujeitas a restrições decorrentes de surtos de peste suína africana. Tais medidas devem ser análogas às estabelecidas a nível comunitário para a luta contra outras doenças dos suínos, como a doença vesiculosa do suíno e a peste suína clássica.
 
-(8) A Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([^2^](http://publications.europa.eu/resource/cellar/4d3abb4d-95cc-45c0-81b6-2112bc7e6016.0016.03/DOC_1#E0002)), deve, nomeadamente, ser utilizada como modelo para o estabelecimento de medidas específicas de luta contra a peste suína africana. No entanto, há que introduzir as alterações necessárias, em virtude, designadamente, das diferenças entre estas duas doenças, da inexistência de vacinas na fase actual e, em especial, do período de incubação da peste suína africana e da possibilidade de esta doença ser transmitida por vectores.
+(8) A Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([^2^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0002)), deve, nomeadamente, ser utilizada como modelo para o estabelecimento de medidas específicas de luta contra a peste suína africana. No entanto, há que introduzir as alterações necessárias, em virtude, designadamente, das diferenças entre estas duas doenças, da inexistência de vacinas na fase actual e, em especial, do período de incubação da peste suína africana e da possibilidade de esta doença ser transmitida por vectores.
 
-(9) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^3^](http://publications.europa.eu/resource/cellar/4d3abb4d-95cc-45c0-81b6-2112bc7e6016.0016.03/DOC_1#E0003)),
+(9) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^3^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0003)),
 
 ADOPTOU A PRESENTE DIRECTIVA:

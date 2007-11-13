@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-07-20 | Directiva 2002/60/CE do Conselho, de 27 de Junho de 2002 |
 | 2006-12-12 | DECISÃO DA COMISSÃO de 5 de Dezembro de 2006 e mais 1 ato |
 | 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |
+| 2007-11-13 | DECISÃO DA COMISSÃO de 7 de Novembro de 2007 |
