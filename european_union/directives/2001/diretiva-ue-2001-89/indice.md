@@ -110,36 +110,36 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 199.
+> ([^1^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 199.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0002)) Parecer emitido em 14 de Junho de 2001 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0002)) Parecer emitido em 14 de Junho de 2001 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0003)) JO C 123 de 25.4.2001, p. 69.
+> ([^3^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0003)) JO C 123 de 25.4.2001, p. 69.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0004)) JO C 148 de 18.5.2001, p. 21.
+> ([^4^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0004)) JO C 148 de 18.5.2001, p. 21.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0005)) JO L 47 de 21.2.1980, p. 11. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0005)) JO L 47 de 21.2.1980, p. 11. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0006)) JO L 319 de 7.11.1981, p. 20. Decisão com a redacção que lhe foi dada pela Decisão 87/65/CEE (JO L 34 de 5.2.1987, p. 54).
+> ([^6^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0006)) JO L 319 de 7.11.1981, p. 20. Decisão com a redacção que lhe foi dada pela Decisão 87/65/CEE (JO L 34 de 5.2.1987, p. 54).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0008)) JO L 378 de 31.12.1982, p. 58. Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE (JO L 235 de 19.9.2000, p. 27).
+> ([^8^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0008)) JO L 378 de 31.12.1982, p. 58. Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE (JO L 235 de 19.9.2000, p. 27).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE (JO L 62 de 15.3.1993, p. 49).
+> ([^9^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE (JO L 62 de 15.3.1993, p. 49).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0010)) Directiva 90/667/CEE do Conselho, de 27 de Novembro de 1990, que estabelece as normas sanitárias para a eliminação e a transformação de resíduos animais, para a sua colocação no mercado e para a prevenção da presença de agentes patogénicos nos alimentos para animais de origem animal ou à base de peixe e que altera a Directiva 90/425/CEE (JO L 363 de 27.12.1990, p. 51).
+> ([^10^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0010)) Directiva 90/667/CEE do Conselho, de 27 de Novembro de 1990, que estabelece as normas sanitárias para a eliminação e a transformação de resíduos animais, para a sua colocação no mercado e para a prevenção da presença de agentes patogénicos nos alimentos para animais de origem animal ou à base de peixe e que altera a Directiva 90/425/CEE (JO L 363 de 27.12.1990, p. 51).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0011)) JO L 340 de 31.12.1993, p. 21.
+> ([^11^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0011)) JO L 340 de 31.12.1993, p. 21.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0012)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO L 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Decisão 2001/298/CE da Comissão (JO L 102 de 12.4.2001, p. 63).
+> ([^12^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0012)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO L 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Decisão 2001/298/CE da Comissão (JO L 102 de 12.4.2001, p. 63).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0013)) JO L 355 de 5.12.1992, p. 32. Directiva com a redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^13^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0013)) JO L 355 de 5.12.1992, p. 32. Directiva com a redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0014)) Directiva 72/461/CEE, de 12 de Dezembro de 1972, relativa aos problemas de polícia sanitária respeitantes a trocas intracomunitárias de carnes frescas (JO L 302 de 31.12.1972. p. 24). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^14^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0014)) Directiva 72/461/CEE, de 12 de Dezembro de 1972, relativa aos problemas de polícia sanitária respeitantes a trocas intracomunitárias de carnes frescas (JO L 302 de 31.12.1972. p. 24). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0015)) Directiva 80/215/CEE do Conselho, de 22 de Janeiro de 1980, relativa aos problemas de polícia sanitária respeitantes a trocas intracomunitárias de produtos à base de carne (JO L 47 de 21.2.1980, p. 4). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^15^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0015)) Directiva 80/215/CEE do Conselho, de 22 de Janeiro de 1980, relativa aos problemas de polícia sanitária respeitantes a trocas intracomunitárias de produtos à base de carne (JO L 47 de 21.2.1980, p. 4). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0016)) Directiva 92/45/CEE do Conselho, de 16 de Junho de 1992, relativa aos problemas sanitários e de polícia sanitária referentes ao abate de caça selvagem e à colocação no mercado das respectivas carnes (JO L 268 de 14.9.1992, p. 35). Directiva com a última redacção que lhe foi dada pela Directiva 97/79/CE (JO L 24 de 30.1.1998, p. 31).
+> ([^16^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0016)) Directiva 92/45/CEE do Conselho, de 16 de Junho de 1992, relativa aos problemas sanitários e de polícia sanitária referentes ao abate de caça selvagem e à colocação no mercado das respectivas carnes (JO L 268 de 14.9.1992, p. 35). Directiva com a última redacção que lhe foi dada pela Directiva 97/79/CE (JO L 24 de 30.1.1998, p. 31).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#src.E0017)) JO L 255 de 18.10.1968, p. 23.
+> ([^17^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#src.E0017)) JO L 255 de 18.10.1968, p. 23.

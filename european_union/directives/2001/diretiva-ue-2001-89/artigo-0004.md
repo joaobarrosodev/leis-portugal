@@ -2,7 +2,7 @@
 
 1. Se, numa exploração, existirem um ou vários suínos suspeitos de estarem infectados com o vírus da peste suína clássica, os Estados-Membros asseguram que a autoridade competente desencadeie imediatamente os meios de investigação oficiais para confirmar ou excluir a presença desta doença, segundo os procedimentos previstos no manual de diagnóstico.
 
-Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.º e 5.º da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais ([^13^](http://publications.europa.eu/resource/cellar/ca18c1b4-06af-4ac3-960c-fd16d6b18d34.0016.03/DOC_1#E0013)).
+Se a exploração for visitada por um veterinário oficial, será igualmente efectuada a verificação do registo e das marcas de identificação dos suínos referidos nos artigos 4.º e 5.º da Directiva 92/102/CEE do Conselho, de 27 de Novembro de 1992, relativa à identificação e ao registo de animais ([^13^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0013)).
 
 2. Se considerar que não pode ser excluída a suspeita de peste suína clássica numa exploração, a autoridade competente coloca essa exploração sob controlo oficial e requer, nomeadamente, que:
 
