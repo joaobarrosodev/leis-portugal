@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Competência da Autoridade de Segurança Alimentar e Económica](artigo-0002.md)
+[Artigo 2.º — Autoridades competentes](artigo-0002.md)
 
 ### Capítulo II — Regime sancionatório
 
@@ -25,3 +25,5 @@
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
