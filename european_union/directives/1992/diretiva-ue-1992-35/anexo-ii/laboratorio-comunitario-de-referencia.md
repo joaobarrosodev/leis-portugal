@@ -1,7 +1,13 @@
 ### LABORATÓRIO COMUNITÁRIO DE REFERÊNCIA
 
-Laboratorio de sanidad y producción animal
+Laboratorio Central de Sanidad Animal de Algete
 
-Ministerio de Agricultura, Pesca y Alimentación
+Carretera de Algete, km 8
 
-28110 Algete, Madrid — España.
+E-28110 Algete (Madrid)
+
+Tel. (34) 916 29 03 00
+
+Fax (34) 916 29 05 98
+
+Correo electrónico: lcv@mapya.es

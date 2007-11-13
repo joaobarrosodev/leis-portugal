@@ -66,18 +66,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0001)) JO n.º C 312 de 3. 12. 1991, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0001)) JO n.º C 312 de 3. 12. 1991, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0002)) Parecer emitido em 10 de Abril de 1992 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0002)) Parecer emitido em 10 de Abril de 1992 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0003)) Parecer emitido em 29 de Abril de 1992 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0003)) Parecer emitido em 29 de Abril de 1992 (ainda não publicado no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0004)) JO n.º L 224 de 18. 8. 1990, p. 42. Directiva com a última redacção que lhe foi dada pela Decisão 92/130/CEE da Comissão (JO n.º L 47 de 22. 2. 1992, p. 26).
+> ([^4^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0004)) JO n.º L 224 de 18. 8. 1990, p. 42. Directiva com a última redacção que lhe foi dada pela Decisão 92/130/CEE da Comissão (JO n.º L 47 de 22. 2. 1992, p. 26).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0005)) JO n.º L 224 de 18. 8. 1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3763/91 (JO n.º L 356 de 24. 12. 1991, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0005)) JO n.º L 224 de 18. 8. 1990, p. 19. Decisão com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 3763/91 (JO n.º L 356 de 24. 12. 1991, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0006)) JO n.º L 363 de 27. 12. 1990, p. 51.
+> ([^6^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0006)) JO n.º L 363 de 27. 12. 1990, p. 51.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0007)) JO L 31 de 1.2.2002, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0007)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/789d5341-f125-4772-b4ad-a10324965328.0016.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^8^](http://publications.europa.eu/resource/cellar/d8060ed1-c6f5-43ff-9411-835dae81adfd.0017.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
