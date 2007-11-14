@@ -1,0 +1,29 @@
+### SECÇÃO III: CARNE DE CAÇA DE CRIAÇÃO
+
+1. As disposições da secção I aplicam-se à produção e colocação no mercado de carne de caça de criação de mamíferos biungulados (*Cervidae* e *Suida*e), a menos que a autoridade competente as considere inadequadas.
+
+2. As disposições da secção II aplicam-se à produção e colocação no mercado de carne de ratites. No entanto, as disposições da secção I aplicam-se quando a autoridade competente as considerar adequadas. Devem ser previstas instalações adequadas, adaptadas ao tamanho dos animais.
+
+3. Não obstante o disposto nos pontos 1 e 2, os operadores das empresas do sector alimentar podem proceder ao abate das ratites e dos ungulados de criação a que é feita referência no ponto 1 no local de origem, mediante autorização da autoridade competente, se:
+
+a) Os animais não puderem ser transportados, a fim de evitar qualquer risco para o manuseador ou proteger o bem-estar dos animais;
+
+b) O efectivo for submetido a inspecções veterinárias regulares;
+
+c) O proprietário dos animais apresentar um pedido;
+
+d) A autoridade competente tiver sido antecipadamente informada da data e hora de abate dos animais;
+
+e) A exploração dispuser de procedimentos para a concentração dos animais que permitam efectuar uma inspecção *ante mortem* do grupo;
+
+f) A exploração dispuser de instalações adequadas para o abate, a sangria e, quando sejam depenadas ratites, a depena dos animais;
+
+g) Forem cumpridos os requisitos em matéria de bem-estar dos animais;
+
+h) Os animais abatidos e sangrados forem transportados para o matadouro em condições higiénicas e sem atraso indevido. Se o transporte demorar mais de duas horas, os animais devem, se necessário, ser refrigerados. A evisceração pode realizar-se no local, sob supervisão do veterinário;
+
+i) Os animais abatidos forem enviados para o matadouro juntamente com uma declaração do operador da empresa do sector alimentar que os criou, de onde conste a identidade do animal e a indicação de quaisquer medicamentos veterinários ou outros tratamentos administrados, datas de administração e intervalos de segurança;
+
+j) Durante o transporte para o estabelecimento aprovado, os animais abatidos forem acompanhados de um atestado emitido e assinado pelo veterinário oficial ou pelo veterinário autorizado que ateste o resultado favorável da inspecção *ante mortem*, o abate e sangria correctos e a data e hora do abate.
+
+4. Em circunstâncias excepcionais, os operadores das empresas do sector alimentar podem igualmente abater bisontes na exploração, em conformidade com o ponto 3.

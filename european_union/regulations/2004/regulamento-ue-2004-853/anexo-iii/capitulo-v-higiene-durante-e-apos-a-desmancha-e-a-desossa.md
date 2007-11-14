@@ -1,0 +1,21 @@
+#### CAPÍTULO V: HIGIENE DURANTE E APÓS A DESMANCHA E A DESOSSA
+
+Os operadores das empresas do sector alimentar devem garantir que a desmancha e a desossa de carne de aves de capoeira e de lagomorfos sejam efectuadas em conformidade com os seguintes requisitos.
+
+1. A laboração da carne deve ser organizada de forma a evitar ou minimizar a contaminação. Para tal, os operadores das empresas do sector alimentar devem assegurar, em particular, que:
+
+a) A carne para desmancha seja introduzida nas salas de trabalho à medida que for sendo necessário;
+
+b) Durante a desmancha, a desossa, a aparagem, o corte em fatias, o corte em cubos, o acondicionamento e a embalagem, a temperatura da carne seja mantida a uma temperatura não superior a 4 °C mediante uma temperatura ambiente de 12 °C ou um sistema alternativo de efeito equivalente;
+
+c) Sempre que as instalações tenham sido aprovadas para a desmancha de carne de diferentes espécies animais, sejam tomadas precauções para evitar a contaminação cruzada, se necessário por separação, no espaço ou no tempo, das operações relativas às diferentes espécies.
+
+2. No entanto, no caso de a sala de desmancha estar situada no mesmo local que as instalações de abate, a carne pode ser desossada e desmanchada antes de atingir a temperatura referida na alínea b) do ponto 1, desde que seja transferida para a sala de desmancha:
+
+a) Directamente das instalações de abate;
+
+b) Após um período de espera numa câmara de refrigeração.
+
+3. Assim que estiver desmanchada e, se for caso disso, embalada, a carne deve ser refrigerada até atingir a temperatura referida na alínea b) do ponto 1.
+
+4. A carne exposta deve ser armazenada e transportada separadamente da carne embalada, a menos que seja armazenada ou transportada em alturas diferentes ou de forma a que o material de embalagem e o modo de armazenagem ou de transporte não possam ser fonte de contaminação para a carne.

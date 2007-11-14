@@ -1,0 +1,13 @@
+### SECÇÃO VII: MOLUSCOS BIVALVES VIVOS
+
+1. A presente secção é aplicável aos moluscos bivalves vivos. Com excepção das disposições em matéria de depuração, aplica-se, igualmente, aos equinodermes, tunicados e gastrópodes marinhos vivos.
+
+2. Os capítulos I a VIII são aplicáveis aos animais apanhados nas zonas de produção que a autoridade competente tenha classificado em conformidade com o Regulamento (CE) n.º 854/2004. O capítulo IX aplica-se aos pectinídeos apanhados fora destas zonas.
+
+3. Os capítulos V, VI, VIII e IX e o ponto 3 do capítulo VII são aplicáveis ao comércio retalhista.
+
+4. Os requisitos da presente secção complementam os estabelecidos no Regulamento (CE) n.º 852/2004.
+
+a) No caso das operações realizadas antes de os moluscos bivalves vivos chegarem a um centro de expedição ou de depuração, os requisitos da presente secção complementam os requisitos do anexo I do referido regulamento.
+
+b) No caso das outras operações, complementam os requisitos do anexo II desse regulamento.
