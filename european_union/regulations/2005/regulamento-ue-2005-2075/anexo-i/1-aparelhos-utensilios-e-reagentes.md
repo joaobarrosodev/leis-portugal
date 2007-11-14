@@ -36,7 +36,7 @@ n) Folha de alumínio.
 
 o) Ácido clorídrico a 25 %.
 
-p) Pepsina em concentração: 1: 10 000 NF (US National Formulary) correspondendo a 1: 12 500 BP (British Pharmacopoea), correspondendo a 2 000 FIF (Federação Internacional de Farmácia).
+p) Pepsina, em concentração 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml.
 
 q) Água da torneira aquecida a uma temperatura entre 46 e 48 ºC.
 

@@ -168,16 +168,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
+> ([^1^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 206 (rectificação: JO L 226 de 25.6.2004, p. 83).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
+> ([^2^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0002)) JO L 139 de 30.4.2004, p. 55 (rectificação: JO L 226 de 25.6.2004, p. 22).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1 (rectificação: JO L 191 de 28.5.2004, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
+> ([^4^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0004)) JO L 26 de 31.1.1977, p. 67.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
+> ([^5^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0005)) JO L 157 de 30.4.2004, p. 33 (rectificação: JO L 195 de 2.6.2004, p. 12).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
+> ([^6^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0006)) JO L 325 de 12.12.2003, p. 31.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6af6b3bc-de18-453e-bb36-8b9b9df97aff.0016.03/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/615ea5a6-8bea-45c4-ba3f-59e631bf33fd.0018.03/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.

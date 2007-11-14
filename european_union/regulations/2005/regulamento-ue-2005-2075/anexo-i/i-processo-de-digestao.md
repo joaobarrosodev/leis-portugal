@@ -14,7 +14,7 @@ f) Verter cerca de 30 ml de ácido clorídrico (8,5 %) até à extremidade da c�
 
 g) Colocar um filtro de membrana sob o filtro grosseiro no suporte do filtro do dispositivo de filtração;
 
-h) Por fim, adicionar 7 g de pepsina. Esta ordem deve ser seguida rigorosamente para evitar a decomposição da pepsina;
+h) Por fim, adicionar 7 g de pepsina ou 21 ml de pepsina líquida. Esta ordem deve ser seguida rigorosamente para evitar a decomposição da pepsina;
 
 i) Fechar as tampas das câmaras de reacção e de líquido;
 

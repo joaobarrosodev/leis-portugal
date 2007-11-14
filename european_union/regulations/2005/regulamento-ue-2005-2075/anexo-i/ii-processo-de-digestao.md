@@ -12,7 +12,7 @@ iii) Acrescentar à água contida no saco 25 ml da solução de ácido clorídri
 
 iv) Juntar 100 amostras de aproximadamente 1 grama cada (de 25 a 30 ºC) colhidas de cada uma das amostras individuais, de acordo com o processo referido no n.º 2;
 
-v) Por fim, adicionar 6 g de pepsina. Esta ordem deve ser seguida rigorosamente para evitar a decomposição da pepsina;
+v) Por fim, adicionar 6 g de pepsina ou 18 ml de pepsina líquida. Esta ordem deve ser seguida rigorosamente para evitar a decomposição da pepsina;
 
 vi) Triturar o conteúdo do saco no Stomacher durante 25 minutos;
 

@@ -2,7 +2,7 @@
 
 a) Adicionar 16 ± 0,5 ml de ácido clorídrico para dentro de um copo de 3 litros contendo 2,0 litros de água da torneira, pré-aquecida a 46-48 ºC; colocar uma vareta agitadora no copo, colocar o copo na placa pré-aquecida e iniciar o processo de agitação.
 
-b) Adicionar 10 ± 0,2 g de pepsina.
+b) Adicionar 10 ± 0,2 g de pepsina ou 30 ± 0,5 ml de pepsina líquida.
 
 c) Triturar no misturador 100 g de amostras colhidas de acordo com as indicações previstas no ponto 2.
 

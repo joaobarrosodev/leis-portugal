@@ -32,7 +32,7 @@ o) uma bacia para a contagem das larvas e uma série de placa de Petri de 9 cm d
 
 p) ácido clorídrico a 17,5 %,
 
-q) pepsina em concentração: 1: 10 000 NF (US National Formulary) correspondendo a 1: 12 500 BP (British Pharmacopoea), correspondendo a 2 000 FIF (Federação Internacional de Farmácia),
+q) Pepsina, em concentração 1:10 000 NF (*US National Formulary*) correspondendo a 1:12 500 BP (*British Pharmacopoeia*) e a 2 000 FIP (*Fédération internationale de pharmacie*), ou pepsina líquida estabilizada com, pelo menos, 660 unidades da Farmacopeia Europeia/ml,
 
 r) vários recipientes de 10 litros a utilizar para a descontaminação dos aparelhos e utensílios com, por exemplo, formol e para o restante fluido de digestão, sempre que as amostras apresentem um resultado positivo,
 
