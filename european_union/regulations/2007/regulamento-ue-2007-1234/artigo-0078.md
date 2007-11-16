@@ -1,0 +1,11 @@
+###### Artigo 78.º — Imposição sobre os excedentes
+
+1. É devida uma imposição sobre os excedentes de leite e outros produtos lácteos comercializados que excedam as quotas nacionais fixadas em conformidade com a Subsecção II.
+
+A imposição é fixada, por 100 quilogramas de leite, em EUR 27,83.
+
+2. Os Estados-Membros são responsáveis perante a Comunidade pela imposição sobre os excedentes resultante da superação da quota nacional, determinada a nível nacional e separadamente para as entregas e as vendas directas, e devem pagar 99% do montante devido, ao FEAGA, entre os dias 16 de Outubro e 30 de Novembro que se seguem ao período de doze meses em causa.
+
+3. Caso o pagamento previsto no n.º 1 não seja efectuado nas datas devidas, e após consulta do Comité dos Fundos Agrícolas, a Comissão deduz dos pagamentos mensais, na acepção do artigo 14.º e do n.º 2 do artigo 15.º do Regulamento (CE) n.º 1290/2005, um montante equivalente à imposição sobre os excedentes não paga. Antes de tomar a sua decisão, a Comissão adverte o Estado-Membro em causa, que deve dar a conhecer a sua opinião no prazo de uma semana. Não é aplicável o artigo 14.º do Regulamento (CE) n.º 2040/2000 do Conselho [([^61])](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntr61-L_2007299PT.01000101-E0061).
+
+4. A Comissão estabelece as regras de execução do presente artigo.
