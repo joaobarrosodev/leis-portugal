@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Pescas e Florestas, o seguinte:
 
 1.º Pela presente portaria é criada a zona de caça municipal de Longomel (processo n.º 3957-DGRF), pelo período de seis anos, e transferida a sua gestão para a Longomel Caça e Pesca Associados L. C. P. A., com o número de pessoa colectiva 506322114, com sede na Travessa de 5 de Outubro, 103, 7400-454 Longomel.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Longomel, município de Ponte de Sor, com uma área de 875 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Longomel, município de Ponte de Sor, com uma área de 735 ha.
+
+> Alterado pelo/a [Portaria n.º 1477/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1477-2007-628366), publicado em 2007-11-16.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
