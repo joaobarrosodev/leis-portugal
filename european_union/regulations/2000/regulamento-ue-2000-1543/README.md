@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-07-15 | Regulamento (CE) n.o 1543/2000 do Conselho, de 29 de Junho de 2000 |
+| 2007-11-24 | REGULAMENTO (CE) N. o 1343/2007 |
