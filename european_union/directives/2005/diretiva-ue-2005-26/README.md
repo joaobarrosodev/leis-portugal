@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-03-22 | Directiva 2005/26/CE da Comissão, de 21 de Março de 2005 |
 | 2005-10-05 | DIRECTIVA 2005/63/CE |
+| 2007-11-26 | leis-portugal (ato por identificar) |
