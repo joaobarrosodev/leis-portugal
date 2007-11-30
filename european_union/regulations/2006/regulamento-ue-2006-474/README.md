@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-03-07 | REGULAMENTO (CE) N. o 235/2007 |
 | 2007-07-06 | REGULAMENTO (CE) N. o 787/2007 |
 | 2007-09-13 | REGULAMENTO (CE) N. o 1043/2007 |
+| 2007-11-30 | REGULAMENTO (CE) N. o 1400/2007 |
