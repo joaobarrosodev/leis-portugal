@@ -64,18 +64,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0001)) JO n.º C 52 de 3. 3. 1990, p. 16 e
+> ([^1^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0001)) JO n.º C 52 de 3. 3. 1990, p. 16 e
 
 > JO n.º C 307 de 27. 11. 1991, p. 15.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0002)) JO n.º C 240 de 16. 9. 1991, p. 197.
+> ([^2^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0002)) JO n.º C 240 de 16. 9. 1991, p. 197.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0003)) JO n.º C 182 de 23. 7. 1990, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0003)) JO n.º C 182 de 23. 7. 1990, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0004)) JO n.º L 26 de 31. 1. 1977, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 92/10/CEE (JO n.º L 70 de 17. 3. 1992, p. 27).
+> ([^4^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0004)) JO n.º L 26 de 31. 1. 1977, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 92/10/CEE (JO n.º L 70 de 17. 3. 1992, p. 27).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^5^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> .
-
-> ([^6^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.

@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia, e nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#E0003)),
 
 Considerando que a produção de fruteiras ocupa um lugar importante na agricultura da Comunidade;
 
@@ -20,7 +20,7 @@ Considerando que as diferenças de tratamento dispensado aos materiais de propag
 
 Considerando que o estabelecimento de condições harmonizadas a nível comunitário irá garantir que os compradores recebam, em toda a Comunidade, materiais de propagação e fruteiras em bom estado fitossanitário e de boa qualidade;
 
-Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes com a Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa às medidas de protecção contra a introdução nos Estados-membros de organismos prejudiciais às plantas e produtos vegetais ([^4^](http://publications.europa.eu/resource/cellar/5529f9da-3dba-418a-a8e6-1a8fe7fb7de9.0018.03/DOC_1#E0004));
+Considerando que, na medida em que digam respeito aos aspectos fitossanitários, as referidas condições harmonizadas devem ser conformes com a Directiva 77/93/CEE do Conselho, de 21 de Dezembro de 1976, relativa às medidas de protecção contra a introdução nos Estados-membros de organismos prejudiciais às plantas e produtos vegetais ([^4^](http://publications.europa.eu/resource/cellar/8a13ab9a-850c-4386-bb65-5aa9487cb33c.0018.03/DOC_1#E0004));
 
 Considerando que, num primeiro tempo, é conveniente estabelecer normas comunitárias para as espécies de fruteiras que se revistam de especial importância económica na Comunidade, prevendo um procedimento comunitário que permita posteriormente aplicar essas normas a outros géneros e espécies;
 
