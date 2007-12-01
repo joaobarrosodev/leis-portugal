@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-10-01 | leis-portugal (ato por identificar) |
 | 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 |
+| 2007-12-01 | DECISÃO DO CONSELHO de 26 de Novembro de 2007 |
