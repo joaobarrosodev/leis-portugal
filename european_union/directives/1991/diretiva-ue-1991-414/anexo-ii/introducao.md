@@ -14,7 +14,7 @@ A informação exigida deve:
 
 1.6. Quando relevante, ter sido obtida em conformidade com as exigências da Directiva 86/609/CEE.
 
-2.1. Os ensaios e análises devem ser realizados em conformidade com os princípios definidos na Directiva 87/18/CEE ([^18^](http://publications.europa.eu/resource/cellar/fe1f1045-c8e6-4abc-94d0-a6794d54d639.0016.03/DOC_1#E0023)), quando sejam realizados ensaios e estudos para obter dados relativos às propriedades e/ou segurança para a saúde pública, a saúde animal e o ambiente.
+2.1. Os ensaios e análises devem ser realizados em conformidade com os princípios definidos na Directiva 87/18/CEE ([^18^](http://publications.europa.eu/resource/cellar/f3701682-b523-4055-9443-8ca9a0717588.0017.03/DOC_1#E0023)), quando sejam realizados ensaios e estudos para obter dados relativos às propriedades e/ou segurança para a saúde pública, a saúde animal e o ambiente.
 
 2.2. Em derrogação do ponto 2.1, os Estados-membros podem determinar que ensaios e análises realizados nos seus territórios para a obtenção de dados sobre as características e/ou segurança das substâncias relativamente às abelhas e outros artrópodes auxiliares sejam realizados por organizações ou laboratórios oficiais ou oficialmente reconhecidos que satisfaçam pelo menos as exigências previstas nos pontos 2.2 e 2.3 da introdução do anexo III. A presente derrogação é aplicável aos ensaios efectivamente iniciados, o mais tardar, até 31 de Dezembro de 1999.
 
