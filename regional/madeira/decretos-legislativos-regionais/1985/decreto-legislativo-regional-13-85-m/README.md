@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-06-18 | Decreto Legislativo Regional n.º 13/85/M |
+| 2007-12-01 | Decreto Legislativo Regional n.º 17/2007/M e mais 3 atos |
