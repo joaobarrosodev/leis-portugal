@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 2.º São anexados à presente zona de caça vários prédios rústicos sitos na freguesia do Couço, município de Coruche, com a área de 30 ha.
 
-3.º Esta zona de caça após a sua renovação e anexação dos terrenos acima referidos ficará com a área total de 387 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+3.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia do Couço, município de Coruche, com a área de 263 ha.
+
+> Alterado pelo/a [Portaria n.º 1507/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1507-2007-628480), publicado em 2007-11-26.
 
 4.º A presente portaria produz efeitos a partir do dia 26 de Julho de 2007.
 
