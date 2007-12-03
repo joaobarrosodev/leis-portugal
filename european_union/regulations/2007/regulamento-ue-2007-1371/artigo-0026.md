@@ -1,0 +1,3 @@
+###### Artigo 26.º — Segurança pessoal dos passageiros
+
+De acordo com as autoridades públicas, as empresas ferroviárias, os gestores de infra-estruturas e os gestores de estações devem tomar as medidas adequadas, dentro das respectivas esferas de competência, adaptando-as ao nível de segurança definido pelas autoridades públicas, para garantir a segurança pessoal dos passageiros nas estações ferroviárias e nos comboios e para gerir as situações de risco. Devem cooperar e trocar informações sobre as melhores práticas no que respeita à prevenção de actos susceptíveis de deteriorar o nível de segurança.
