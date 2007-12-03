@@ -1,0 +1,23 @@
+###### Artigo 2.º
+
+A Directiva 2001/14/CE é alterada do seguinte modo:
+
+1. Ao n.º 3 do artigo 1.º, é aditada a seguinte alínea: «e) As operações de transporte sob a forma de serviços ferroviários efectuadas em trânsito através da Comunidade.».
+
+«e) As operações de transporte sob a forma de serviços ferroviários efectuadas em trânsito através da Comunidade.».
+
+2. Ao artigo 2.º, é aditada a seguinte alínea: «n) “Trânsito”, a travessia do território comunitário sem embarque nem desembarque de mercadorias e/ou sem embarque nem desembarque de passageiros nesse território.».
+
+«n) “Trânsito”, a travessia do território comunitário sem embarque nem desembarque de mercadorias e/ou sem embarque nem desembarque de passageiros nesse território.».
+
+3. Ao artigo 13.º, é aditado o seguinte número: «4. Sempre que um candidato tenha a intenção de solicitar capacidades de infra-estrutura com vista à exploração de um serviço internacional de passageiros na acepção do artigo 3.º da Directiva 91/440/CEE, deve informar os gestores da infra-estrutura e as entidades reguladoras competentes. A fim de poderem avaliar se o objectivo de um serviço internacional é o transporte de passageiros entre estações situadas em Estados-Membros diferentes, bem como o eventual impacto económico nos contratos de serviço público existentes, as entidades reguladoras devem assegurar a informação de todas as autoridades competentes que tenham adjudicado um serviço de transporte ferroviário de passageiros definido num contrato de serviço público, de todas as outras autoridades competentes interessadas que tenham o direito de limitar o acesso ao abrigo do n.º 3-B do artigo 10.º da Directiva 91/440/CEE e de todas as empresas ferroviárias que executam o contrato de serviço público no trajecto desse serviço de transporte internacional de passageiros.».
+
+4. O n.º 5 do artigo 17.º é substituído pelo seguinte texto: «5. Os acordos-quadro devem, em princípio, ter uma duração de cinco anos, renovável por períodos iguais à duração inicial. Em casos específicos, o gestor da infra-estrutura pode aceitar um período de duração inferior ou superior. Qualquer período superior a cinco anos deve ser justificado pela existência de contratos comerciais ou investimentos ou riscos específicos. 5-A. No caso de serviços que utilizem uma infra-estrutura especializada referida no artigo 24.º e que requeiram investimentos substanciais de longo prazo, devidamente fundamentados pelo candidato, podem ser celebrados acordos-quadro com uma duração de quinze anos. Só em casos excepcionais é possível um período de duração superior a quinze anos, nomeadamente no caso de investimentos substanciais de longo prazo, e especialmente quando estes sejam objecto de compromissos contratuais que incluam um plano de amortização plurianual. Neste caso, o candidato pode solicitar uma definição pormenorizada das características das capacidades — nomeadamente a frequência, o volume e a qualidade dos traçados — que lhe serão fornecidas durante o período de duração do acordo-quadro. O gestor da infra-estrutura pode reduzir a capacidade reservada que, durante um período mínimo de um mês, tenha sido menos utilizada do que a quota-limiar prevista no artigo 27.º A partir de 1 de Janeiro de 2010, pode ser elaborado um acordo-quadro inicial com uma duração de cinco anos, renovável uma vez, com base nas características da capacidade utilizada pelos candidatos que exploravam os serviços antes de 1 de Janeiro de 2010, a fim de ter em conta investimentos especializados ou a existência de contratos comerciais. A entidade reguladora a que se refere o artigo 30.º é responsável por autorizar a entrada em vigor de tal acordo.».
+
+5. No n.º 1 do artigo 30.º, é inserida a seguinte frase antes do último período: «Será também funcionalmente independente de qualquer autoridade competente envolvida na adjudicação de um contrato de serviço público.».
+
+6. O n.º 3 do artigo 34.º passa a ter a seguinte redacção: «3. As medidas que têm por objecto alterar elementos não essenciais da presente directiva relativas à adaptação dos seus anexos são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 35.º».
+
+7. O n.º 3 do artigo 35.º passa a ter a seguinte redacção: «3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º».
+
+8. Ao artigo 38.º, é aditado o seguinte parágrafo: «As obrigações de transposição e aplicação da presente directiva não se aplicam a Chipre e a Malta enquanto estes países não dispuserem de um sistema ferroviário no seu território.».
