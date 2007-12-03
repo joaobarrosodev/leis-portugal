@@ -1,0 +1,5 @@
+###### Artigo 6.º — Propriedade, língua e entidades emitentes
+
+1. As cartas de maquinista são propriedade dos titulares e são emitidas pela autoridade competente definida na alínea a) do artigo 3.º Ao emitirem uma carta de maquinista numa língua nacional que não seja uma língua da Comunidade, a autoridade competente ou o seu agente devem redigir uma versão bilingue dessa carta, utilizando uma das línguas da Comunidade.
+
+2. Os certificados são emitidos pelas empresas ferroviárias ou pelos gestores de infra-estruturas que empregam ou contratam os maquinistas. Os certificados são propriedade das empresas ou gestores emitentes. Todavia, nos termos do n.º 3 do artigo 13.º da Directiva 2004/49/CE, os maquinistas têm direito a receber uma cópia autenticada. Ao emitirem um certificado numa língua nacional que não seja uma língua da Comunidade, as empresas ferroviárias ou os gestores de infra-estruturas devem redigir uma versão bilingue desse certificado, utilizando uma das línguas da Comunidade.

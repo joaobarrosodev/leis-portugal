@@ -1,0 +1,3 @@
+###### Artigo 30.º — Sanções
+
+Sem prejuízo de outras sanções ou procedimentos estabelecidos pela presente directiva, os Estados-Membros estabelecem as regras relativas às sanções a aplicar em caso de infracção às disposições nacionais de execução da presente directiva e tomam todas as medidas necessárias para assegurar a sua aplicação. As sanções assim previstas devem ser efectivas, proporcionadas, não discriminatórias e dissuasivas. Os Estados-Membros notificam tais disposições à Comissão, o mais tardar até à data prevista no primeiro parágrafo do n.º 1 do artigo 36.º, bem como quaisquer alterações subsequentes às mesmas no prazo mais breve possível.
