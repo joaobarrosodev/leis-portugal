@@ -4,7 +4,7 @@ Para efeitos da presente directiva, entende-se por:
 
 a) «Repartição», a afectação da capacidade da infra-estrutura ferroviária por um gestor de infra-estrutura;
 
-b) «Candidato», uma empresa de transporte ferroviário detentora de licença e/ou um agrupamento internacional de empresas de transporte ferroviário e, nos Estados-Membros em que se preveja essa possibilidade, quaisquer outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º 1191/69 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/e634d39a-163b-43e8-9599-c3c4f6f83e50.0018.03/DOC_1#E0012)), bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
+b) «Candidato», uma empresa de transporte ferroviário detentora de licença e/ou um agrupamento internacional de empresas de transporte ferroviário e, nos Estados-Membros em que se preveja essa possibilidade, quaisquer outras pessoas singulares ou colectivas com um interesse de serviço público ou comercial na aquisição de capacidade de infra-estrutura, tais como autoridades públicas ao abrigo do Regulamento (CEE) n.º 1191/69 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/7f1821da-b206-4215-8569-1fe74547faec.0019.03/DOC_1#E0012)), bem como carregadores marítimos, transitários e operadores de transportes combinados, para exploração de um serviço ferroviário nos respectivos territórios;
 
 c) «Infra-estrutura congestionada», uma secção da infra-estrutura relativamente à qual a procura de capacidade de infra-estrutura não pode ser integralmente satisfeita durante determinados períodos, mesmo após a coordenação dos vários pedidos de reserva de capacidade;
 
@@ -26,4 +26,6 @@ k) «Empresa de transporte ferroviário», qualquer empresa de estatuto privado 
 
 l) «Traçado», a capacidade de infra-estrutura necessária para a circulação de um comboio entre dois pontos em determinado momento;
 
-m) «Horário de serviço», o conjunto de dados que definem todos os movimentos programados de comboios e demais material circulante numa determinada infra-estrutura durante o seu período de vigência.
+m) «Horário de serviço», o conjunto de dados que definem todos os movimentos programados de comboios e demais material circulante numa determinada infra-estrutura durante o seu período de vigência;
+
+n) «Trânsito», a travessia do território comunitário sem embarque nem desembarque de mercadorias e/ou sem embarque nem desembarque de passageiros nesse território.

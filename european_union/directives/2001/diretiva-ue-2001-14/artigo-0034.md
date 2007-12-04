@@ -6,4 +6,4 @@
 
 Sem prejuízo do artigo 226.º do Tratado, qualquer Estado-Membro pode submeter a decisão da Comissão à apreciação do Conselho no prazo de um mês. O Conselho, deliberando por maioria qualificada, pode, em circunstâncias excepcionais, tomar uma decisão diferente no prazo de um mês.
 
-3. As alterações necessárias para adaptar os anexos devem ser adoptadas pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 35.º
+3. As medidas que têm por objecto alterar elementos não essenciais da presente directiva relativas à adaptação dos seus anexos são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 35.º.

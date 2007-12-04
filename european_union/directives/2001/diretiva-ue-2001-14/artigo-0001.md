@@ -14,6 +14,8 @@ b) As redes reservadas exclusivamente à exploração de serviços urbanos ou su
 
 c) As redes regionais utilizadas para serviços regionais de transporte de mercadorias apenas por uma empresa ferroviária que não esteja abrangida pela Directiva 91/440/CEE, até que seja solicitada capacidade nessa rede por outro candidato;
 
-d) As infra-estruturas ferroviárias privadas cuja utilização está reservada ao proprietário da infra-estrutura para as suas próprias actividades de transporte de mercadorias.
+d) As infra-estruturas ferroviárias privadas cuja utilização está reservada ao proprietário da infra-estrutura para as suas próprias actividades de transporte de mercadorias;
+
+e) As operações de transporte sob a forma de serviços ferroviários efectuadas em trânsito através da Comunidade.
 
 4. Ficam excluídas do âmbito de aplicação da presente directiva as operações de transporte por vaivém de veículos rodoviários pelo túnel da Mancha.
