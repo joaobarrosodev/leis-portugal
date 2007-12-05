@@ -1,0 +1,3 @@
+###### Artigo 71.º — Depósitos em numerário numa conta de pagamento
+
+Caso um consumidor efectue um depósito em numerário numa conta de pagamento junto do prestador desse serviço de pagamento e na moeda dessa conta de pagamento, o prestador de serviços de pagamento deve assegurar que o montante seja disponibilizado imediatamente após o momento de recepção dos fundos e com data-valor coincidente com esse momento. Caso o utilizador do serviço de pagamento não seja um consumidor, o montante deve ser disponibilizado e ser-lhe atribuída data-valor o mais tardar no dia útil subsequente ao da recepção dos fundos.

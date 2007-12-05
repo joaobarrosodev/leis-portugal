@@ -1,0 +1,3 @@
+###### Artigo 58.º — Comunicação de operações de pagamento não autorizadas ou incorrectamente executadas
+
+O utilizador do serviço de pagamento só pode obter rectificação por parte do prestador do serviço de pagamento se, após ter tomado conhecimento de uma operação de pagamento não autorizada ou incorrectamente executada que dê origem a uma reclamação, nomeadamente ao abrigo do artigo 75.º, comunicar o facto ao respectivo prestador do serviço de pagamento sem atraso injustificado e dentro de um prazo nunca superior a 13 meses a contar da data do débito, a menos que, se for o caso, o prestador do serviço de pagamento não tenha prestado ou disponibilizado as informações sobre essa operação de pagamento nos termos do título III.

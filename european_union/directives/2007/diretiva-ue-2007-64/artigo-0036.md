@@ -1,0 +1,7 @@
+###### Artigo 36.º — Informações gerais prévias
+
+1. Os Estados-Membros devem exigir que, antes de o utilizador do serviço de pagamento ficar vinculado por um contrato ou proposta de serviço de pagamento de carácter isolado, o prestador do serviço de pagamento ponha à disposição do utilizador, de uma forma facilmente acessível, as informações e condições especificadas no artigo 37.º A pedido do utilizador do serviço de pagamento, o prestador do serviço de pagamento deve disponibilizar as referidas informações e condições em suporte de papel ou em qualquer outro suporte duradouro. Estas informações e condições devem ser enunciadas em termos facilmente compreensíveis e de forma clara e inteligível, numa língua oficial do Estado-Membro em que o serviço de pagamento é oferecido ou em qualquer outra língua acordada entre as partes.
+
+2. Se o contrato de serviço de pagamento de carácter isolado tiver sido celebrado, a pedido do utilizador do serviço de pagamento, através de um meio de comunicação à distância que não permita ao prestador do serviço de pagamento respeitar o disposto no n.º 1, este último deve cumprir as obrigações estabelecidas no n.º 1 imediatamente após a execução da operação de pagamento.
+
+3. As obrigações estabelecidas no n.º 1 podem também ser cumpridas mediante a entrega de uma cópia do projecto de contrato de serviço de pagamento de carácter isolado ou do projecto de ordem de pagamento que inclua as informações e condições especificadas no artigo 37.º

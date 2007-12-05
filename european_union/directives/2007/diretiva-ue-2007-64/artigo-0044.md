@@ -1,0 +1,9 @@
+###### Artigo 44.º — Alteração das condições do contrato-quadro
+
+1. Qualquer alteração do contrato-quadro ou das informações e condições especificadas no artigo 42.º deve ser proposta pelo prestador do serviço de pagamento nos termos previstos no n.º 1 do artigo 41.º o mais tardar dois meses antes da data proposta para a sua aplicação.
+
+Se tal for aplicável nos termos da alínea a) do ponto 6 do artigo 42.º, o prestador do serviço de pagamento deve informar o utilizador do serviço de pagamento de que considera que este último aceitou essas alterações se não tiver notificado o prestador do serviço de pagamento de que não as aceita antes da data proposta para a entrada em vigor das mesmas. Nesse caso, o prestador do serviço de pagamento deve também especificar que o utilizador do serviço de pagamento tem o direito de resolver o contrato-quadro imediatamente e sem encargos antes da data proposta para a aplicação das alterações.
+
+2. As alterações das taxas de juro ou de câmbio podem ser aplicadas imediatamente e sem pré-aviso, desde que esse direito tenha sido acordado no contrato-quadro e as alterações se baseiem nas taxas de juro ou de câmbio de referência acordadas nos termos das alíneas b) e c) do ponto 3 do artigo 42.º O utilizador dos serviços de pagamento deve ser informado o mais rapidamente possível de qualquer alteração da taxa de juro nos termos previstos no n.º 1 do artigo 41.º, salvo se as partes tiverem acordado numa periodicidade ou em formas específicas para a prestação ou disponibilização da informação. No entanto, as alterações das taxas de juro ou de câmbio que sejam mais favoráveis aos utilizadores do serviço de pagamento podem ser aplicadas sem pré-aviso.
+
+3. As alterações das taxas de juro ou de câmbio utilizadas em operações de pagamento devem ser aplicadas e calculadas de forma neutra, a fim de não estabelecer discriminações entre os utilizadores do serviço de pagamento.

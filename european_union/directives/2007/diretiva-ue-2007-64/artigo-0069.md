@@ -1,0 +1,7 @@
+###### Artigo 69.º — Operações de pagamento para uma conta de pagamento
+
+1. Os Estados-Membros devem exigir que o prestador de serviços de pagamento do ordenante garanta que, após o momento da recepção nos termos do artigo 64.º, o montante objecto da operação de pagamento seja creditado na conta do prestador de serviços de pagamento do beneficiário até ao final do primeiro dia útil seguinte. Até 1 de Janeiro de 2012, o ordenante e o respectivo prestador de serviços de pagamento podem convencionar um prazo mais longo, que não pode exceder três dias úteis. Estes prazos podem ser prorrogados por mais um dia útil no caso das operações de pagamento emitidas em suporte de papel.
+
+2. Os Estados-Membros devem exigir que o prestador de serviços de pagamento do beneficiário estabeleça a data-valor e disponibilize o montante da operação de pagamento na conta de pagamento do beneficiário após a recepção dos fundos pelo prestador de serviços de pagamento nos termos do artigo 73.º
+
+3. Os Estados-Membros devem exigir que o prestador de serviços de pagamento do beneficiário transmita as ordens de pagamento emitidas pelo beneficiário ou através deste ao prestador de serviços de pagamento do ordenante dentro dos prazos acordados entre o beneficiário e o respectivo prestador de serviços de pagamento, por forma a permitir a liquidação, em relação aos débitos directos, na data de execução acordada.
