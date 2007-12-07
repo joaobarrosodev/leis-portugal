@@ -11,3 +11,5 @@ b) Indicar se tal ou tais métodos são adequados ao caso concreto e mencionar o
 O relatório indicará, além disso, as dificuldades especiais de avaliação, caso existam.
 
 3. Cada perito tem o direito de obter das sociedades participantes na fusão todas as informações e documentos de que careça e de proceder a todas as verificações necessárias.
+
+4. Não é exigida a análise do projecto de fusão nem é exigido um relatório de peritos se todos os accionistas e os portadores de outros títulos que confiram direito de voto das sociedades que participam na fusão a isso tiverem renunciado.

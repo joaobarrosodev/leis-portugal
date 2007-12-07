@@ -10,7 +10,7 @@ c) Um balanço contabilístico reportado a uma data que não deve ser anterior a
 
 d) Os relatórios dos órgãos de administração ou de direcção das sociedades participantes na fusão, mencionados no artigo 9º;
 
-e) Os relatórios mencionados no artigo 10º.
+e) Quando aplicável, os relatórios mencionados no artigo 10.º.
 
 2. O balanço contabilístico previsto no nº 1, alínea c), será elaborado segundo os mesmos métodos e seguindo a mesma apresentação do último balanço anual.
 
