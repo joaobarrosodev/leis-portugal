@@ -1,3 +1,5 @@
-###### Artigo 10º
+###### Artigo 10.º
 
-Os Estados-membros podem permitir que o disposto no artigo 7º, nos nºs 1 e 2 do artigo 8º e no nº 1, alíneas c), d) e e), do artigo 9º não se apliquem se todos os accionistas e os portadores de outros títulos que confiram direito de voto das sociedades que participam na cisão a isso tiverem renunciado.
+1. Não é exigida a análise do projecto de cisão nem é exigido o relatório de peritos previsto no n.º 1 do artigo 8.º se todos os accionistas e os portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na cisão a isso tiverem renunciado.
+
+2. Os Estados-Membros podem permitir que não se aplique o disposto no artigo 7.º e nas alíneas c) e d) do n.º 1 do artigo 9.º se todos os accionistas e os portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na cisão a isso tiverem renunciado.
