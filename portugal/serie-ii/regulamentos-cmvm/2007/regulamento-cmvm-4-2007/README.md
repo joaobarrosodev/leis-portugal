@@ -1,0 +1,16 @@
+# Regulamento da CMVM n.º 4/2007
+
+Entidades gestoras de mercados, sistemas e serviços
+
+- Identificador: `pt:dre:848731:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/regulamento-cmvm/2007-216569765)
+- Registo no leis-portugal: `data/portugal/serie-ii/regulamentos-cmvm/2007/regulamento-cmvm-4-2007.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2007-12-11 | Regulamento da CMVM n.º 4/2007 |
