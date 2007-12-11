@@ -14,11 +14,11 @@ e) Outras informações respeitantes a processos de recrutamento ou de mobilidad
 
 2 - A BEP - Açores contém também o registo e divulgação de:
 
-a) Despachos conjuntos de afectação de funcionários integrados nos quadros regionais de ilha;
+a) Despachos conjuntos de afectação de funcionários e trabalhadores em regime de contrato de trabalho por tempo indeterminado, integrados nos quadros regionais de ilha;
 
 b) Despachos de afectação do respectivo membro do Governo Regional quando a afectação se efectivar dentro do mesmo departamento do Governo e no mesmo quadro regional de ilha;
 
-c) Lista de afectação de funcionários integrados em quadros regionais de ilha.
+c) Lista de afectação de funcionários e trabalhadores em regime de contrato de trabalho por tempo indeterminado, integrados nos quadros regionais de ilha.
 
 3 - O registo da informação na BEP - Açores compete:
 
@@ -27,3 +27,5 @@ a) A cada serviço utilizador, nos casos das alíneas a), b) e c) do n.º 1 e b)
 b) Ao membro do Governo Regional com competência nas matérias da administração pública, no caso das alíneas e) do n.º 1 e a) e c) do n.º 2;
 
 c) Aos interessados, nos casos previstos na alínea d) do n.º 1.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 27/2007/A - Diário da República n.º 237/2007, Série I de 2007-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2007-628777), em vigor a partir de 2007-12-11
