@@ -6,4 +6,6 @@
 
 3 - O recrutamento e selecção para o ingresso e o acesso nos quadros regionais de ilha, bem como a utilização das demais figuras de mobilidade profissional para aqueles, carecem de prévia autorização dos membros do Governo Regional que têm a seu cargo as finanças e a Administração Pública.
 
-4 - Ficam excluídos dos quadros regionais de ilha o pessoal integrado nas carreiras do pessoal docente e não docente dos estabelecimentos de ensino não superior, que continuam a integrar os respectivos quadros de pessoal, ou outras que, por despacho conjunto do Presidente do Governo Regional e dos membros do Governo Regional que tenham a seu cargo as áreas das finanças e da Administração Pública, venham a ser excepcionadas.
+4 - A exclusão de carreiras profissionais dos quadros regionais de ilha faz-se por despacho conjunto do Presidente do Governo Regional e dos membros do Governo Regional responsáveis pelas áreas das finanças e da Administração Pública.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 27/2007/A - Diário da República n.º 237/2007, Série I de 2007-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2007-628777), em vigor a partir de 2007-12-11

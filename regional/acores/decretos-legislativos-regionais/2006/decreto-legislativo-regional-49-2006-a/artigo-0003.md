@@ -10,6 +10,8 @@
 
 5 - Os departamentos do Governo assim como os serviços e organismos a que se encontram afectos os funcionários detêm todos os direitos e deveres emergentes da relação jurídica de emprego público, designadamente quanto ao poder de direcção, à relação hierárquico-funcional e disciplinar, assim como os assuntos relativos ao recrutamento e acesso nas carreiras, o processamento das remunerações e prestações sociais, nos termos da legislação em vigor.
 
-6 - Quando se verifique a afectação de pessoal nos termos deste diploma, as dotações orçamentais inscritas nos orçamentos dos serviços de origem poderão ser transferidos para os serviços que procede à afectação, se tal se justificar.
+6 - Quando se verifique a afectação de pessoal nos termos deste diploma, as dotações orçamentais inscritas nos orçamentos dos serviços de origem poderão ser transferidos para os serviços que procederam à afectação, se tal se justificar.
 
 7 - O ficheiro central de pessoal, a funcionar junto do departamento do Governo com competência na área da Administração Pública, elabora mensalmente uma lista nominativa de afectação do pessoal do quadro de ilha a afectar a cada serviço e organismo, que remeterá para a BEP-Açores a fim de ser publicitada, podendo ser livremente consultada pelos interessados.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 11/2007 - Diário da República n.º 20/2007, Série I de 2007-01-29](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-2007-518045), produz efeitos a partir de 2006-12-12
