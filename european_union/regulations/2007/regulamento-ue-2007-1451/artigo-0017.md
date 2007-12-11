@@ -1,0 +1,3 @@
+###### Artigo 17.º — Suspensão de procedimentos
+
+Se a Comissão apresentar, relativamente a uma substância activa constante do anexo II, uma proposta de alteração da Directiva 76/769/CEE ou, com efeitos a partir de 1 de Junho de 2009, do anexo XVII do Regulamento (CE) n.º 1907/2006 com vista à proibição da colocação no mercado ou da utilização, incluindo na qualidade de biocida, dessa substância activa em alguns ou todos os tipos de produto, podem suspender-se os procedimentos previstos no presente regulamento no que respeita à utilização da substância em causa nos tipos de produto em questão, enquanto se aguarde uma decisão sobre a referida proposta.
