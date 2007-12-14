@@ -6,6 +6,6 @@ No que diz respeito às indicações referidas no primeiro parágrafo, aos produ
 
 Aplica-se, *mutatis mutandis*, o disposto no n.º 2 do artigo 38.º
 
-2. Em derrogação à parte C, ponto 3, do anexo VII do Regulamento (CE) n.º 1493/1999, os vinhos provenientes dos países terceiros podem conter as menções «vinho licoroso», «vinho frisante» e «vinho frisante gaseificado» sempre que os produtos satisfaçam as condições referidas, respectivamente, nas alíneas d), g) e h) do anexo XI do Regulamento (CE) n.º 883/2001 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0024)).
+2. Em derrogação à parte C, ponto 3, do anexo VII do Regulamento (CE) n.º 1493/1999, os vinhos provenientes dos países terceiros podem conter as menções «vinho licoroso», «vinho frisante» e «vinho frisante gaseificado» sempre que os produtos satisfaçam as condições referidas, respectivamente, nas alíneas d), g) e h) do anexo XI do Regulamento (CE) n.º 883/2001 da Comissão ([^24^](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0024)).
 
 3. Os vinhos espumantes originários de um país terceiro referidos na parte E, terceiro travessão do ponto 1, do anexo VIII do Regulamento (CE) n.º 1493/1999 constam da lista do anexo VIII do presente regulamento.

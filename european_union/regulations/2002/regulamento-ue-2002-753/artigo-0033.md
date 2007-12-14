@@ -4,4 +4,4 @@
 
 2. Os Estados-Membros comunicarão à Comissão as medidas que tiverem tomado para efeitos do n.º 1. A Comissão assegurará, por todos os meios adequados, a publicidade dessas medidas.
 
-3. As menções referidas no n.º 1 só podem ser indicadas se o engarrafamento tiver tido lugar na região determinada em questão ou em estabelecimentos situados nas imediações dessa região nos termos do artigo 2.º do Regulamento (CE) n.º 1607/2000 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0022)).
+3. As menções referidas no n.º 1 só podem ser indicadas se o engarrafamento tiver tido lugar na região determinada em questão ou em estabelecimentos situados nas imediações dessa região nos termos do artigo 2.º do Regulamento (CE) n.º 1607/2000 da Comissão ([^22^](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0022)).

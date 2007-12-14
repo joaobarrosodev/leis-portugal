@@ -2,7 +2,7 @@
 
 Não fazem parte da rotulagem, tal como definida na parte introdutória do anexo VII, bem como na parte A, ponto 2, do anexo VIII do Regulamento (CE) n.º 1493/1999, as menções, sinais e outras marcas:
 
-a) Previstos pelas disposições dos Estados-Membros no âmbito da aplicação da Directiva 94/62/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0020));
+a) Previstos pelas disposições dos Estados-Membros no âmbito da aplicação da Directiva 94/62/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0020));
 
 b) Que façam referência ao fabricante ou ao volume do recipiente e que estejam directamente inscritos neste de forma indelével;
 

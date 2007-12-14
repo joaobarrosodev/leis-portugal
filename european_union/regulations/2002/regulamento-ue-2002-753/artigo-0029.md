@@ -10,9 +10,11 @@ a) Para a Bélgica:
 
 b) Para a Alemanha:
 
-— «Qualitätswein», «Qualitätswein garantierten Ursprungs»,
+— «Qualitätswein»,
 
-— «Qualitätswein mit Prädikat», em ligação com uma das menções «Kabinett», «Spätlese», «Auslese», «Beerenauslese», «Trockenbeerenauslese» ou «Eiswein»;
+— «Prädikatswein», complementada por «Kabinett», «Spätlese», «Auslese», «Beerenauslese», «Trockenbeerenauslese» ou «Eiswein»,
+
+— «Qualitätswein mit Prädikat», complementada por «Kabinett», «Spätlese», «Auslese», «Beerenauslese», «Trockenbeerenauslese» ou «Eiswein», até 1 de Agosto de 2009;
 
 c) Para a Grécia:
 
@@ -122,23 +124,23 @@ m) Para a Hungria:
 
 n) Para Malta:
 
-— «Denominazzjoni ta Origini Kontrollata (“D.O.K.”)»;
+— «Denominazzjoni ta Origini Kontrollata («D.O.K.»)»;
 
 o) Para a Eslovénia:
 
-— «kakovostno vino z zaščitenim geografskim poreklom» ou «kakovostno vino ZGP»; estas menções podem ser seguidas da expressão «mlado vino»,
+— «kakovostno vino z zaščitenim geografskim poreklom» ou «kakovostno vino ZGP»; estas menções podem ser complementadas pela expressão «mlado vino»,
 
-— «priznano tradicionalno poimenovanje», «vino PTP»,
+— «vino s priznanim tradicionalnim poimenovanjem», «vino PTP» ou «renome»,
 
-— «vrhunsko vino z zaščitenim geografskim poreklom» ou «vrhunsko vino ZGP»; esta menção pode ser acompanhada de «pozna trgatev», «izbor», «jagodni izbor», «suhi jagodni izbor», «ledeno vino», «arhivsko vino», «arhiva» o «starano vino», «slamno vino»;
+— «vrhunsko vino z zaščitenim geografskim poreklom», «vrhunsko vino ZGP» ou «eminentno»; estas menções podem ser acompanhadas de «pozna trgatev», «izbor», «jagodni izbor», «suhi jagodni izbor», «ledeno vino», «vino iz sušenega grozdja», «arhivsko vino», «arhiva», «starano vino» ou «slamno vino»;
 
 p) Para a Eslováquia:
 
-As denominações seguintes que acompanham as indicações de proveniência dos vinhos:
+as denominações seguintes, que acompanham as indicações de proveniência dos vinhos:
 
 — «akostné víno»,
 
-— «víno s prívlastkom» mais «kabinetné», «neskorý zber», «výber z hrozna», «bobuľový výber», «hrozienkový výber», «ľadový zber».
+— «akostné víno s prívlastkom» mais «kabinetné», «neskorý zber», «výber z hrozna», «bobuľový výber», «hrozienkový výber», «cibébový výber», «slamové víno», «ľadový zber»,
 
 bem como as seguintes expressões:
 
@@ -150,7 +152,7 @@ bem como as seguintes expressões:
 
 — «samorodné»,
 
-— «výberová esencia»
+— «výberová esencia»,
 
 — «výber … putňový», completada pelos algarismos 3-6;
 
@@ -173,10 +175,6 @@ r) Para a Roménia:
 — «Cules la înnobilarea boabelor – C.I.B.».
 
 2. As menções específicas tradicionais referidas no ponto 2, segundo travessão da alínea c), da parte D do anexo VIII do Regulamento (CE) n.º 1493/1999 que devem ser utilizadas enquanto denominações de venda de um veqprd são:
-
-a) Para a Alemanha:
-
-— «Qualitätsschaumwein garantierten Ursprungs»;
 
 b) Para a Grécia:
 
@@ -216,7 +214,13 @@ h) Para a República Checa:
 
 i) Para Malta:
 
-— «Denominazzjoni ta’ Origini Kontrollata (“D.O.K.”)»;
+— «Denominazzjoni ta’ Origini Kontrollata («D.O.K.»)»;
+
+j) Para a Eslováquia:
+
+— «sekt vinohradníckej oblasti»,
+
+— «pestovateľský sekt»;
 
 j) Para a Eslovénia:
 

@@ -1,6 +1,6 @@
-### Nomes das castas de videira ou dos seus sinónimos que incluem uma indicação geográfica ([^30^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0031)) e que podem figurar na rotulagem dos vinhos nos termos do n.º 2 do artigo 19.º
+### Nomes das castas de videira ou dos seus sinónimos que incluem uma indicação geográfica ([^30^](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0031)) e que podem figurar na rotulagem dos vinhos nos termos do n.º 2 do artigo 19.º
 
-|  | Nome da casta ou seus sinónimos | Países que podem utilizar o nome da casta ou um dos seus sinónimos [(^1^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0032) |
+|  | Nome da casta ou seus sinónimos | Países que podem utilizar o nome da casta ou um dos seus sinónimos [(^1^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0032) |
 | --- | --- | --- |
 | 1 | **Agiorgitiko** | **Grécia**° |
 | 2 | **Aglianico** | **Itália**°, **Grécia**°, **Malta**° |

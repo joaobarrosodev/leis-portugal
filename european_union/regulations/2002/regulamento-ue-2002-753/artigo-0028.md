@@ -24,13 +24,15 @@ No que diz respeito aos vinhos de mesa designados como:
 
 — «tájbor», para os vinhos de mesa originários da Hungria,
 
-— «Inbid ta lokalita tradizzjonali (“I.L.T.”)», para os vinhos de mesa originários de Malta, e
+— «Inbid ta lokalita tradizzjonali («I.L.T.»)», para os vinhos de mesa originários de Malta, e
 
 — «deželno vino s priznano geografsko oznako» ou «deželno vino PGO», para os vinhos de mesa originários da Eslovénia,
 
 — «регионално вино», para os vinhos de mesa originários da Bulgária,
 
 — «Vin cu indicație geografică», para os vinhos de mesa originários da Roménia,
+
+— «regional vin», para os vinhos de mesa originários da Dinamarca,
 
 cada Estado-Membro produtor comunicará à Comissão, em conformidade com o ponto 2, terceiro travessão da alínea b), da parte A do anexo VII do Regulamento (CE) n.º 1493/1999:
 

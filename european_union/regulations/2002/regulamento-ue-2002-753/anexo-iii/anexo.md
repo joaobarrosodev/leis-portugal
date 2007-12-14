@@ -28,12 +28,11 @@
 | Menções tradicionais complementares previstas no artigo 23.º |  |  |  |  |  |
 | archivní víno | Todos | Vqprd | Checo |  |  |
 | panenské víno | Todos | Vqprd | Checo |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32007R1471) |  |  |  |  |  |
 | ALEMANHA |  |  |  |  |  |
 | Menções específicas tradicionais previstas no artigo 29.º |  |  |  |  |  |
 | Qualitätswein | Todos | Vqprd | Alemão |  |  |
-| Qualitätswein garantierten Ursprungs/Q.g.U | Todos | Vqprd | Alemão |  |  |
-| Qualitätswein mit Prädikät/at/Q.b.A.m.Pr/Prädikatswein | Todos | Vqprd | Alemão |  |  |
-| Qualitätsschaumwein garantierten Ursprungs/Q.g.U | Todos | Veqprd | Alemão |  |  |
+| Qualitätswein mit Prädikat [(^5^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0037)/Q.b.A. m. Pr./Prädikatswein | Todos | Vqprd | Alemão |  |  |
 | Auslese | Todos | Vqprd | Alemão | — | Suíça |
 | Beerenauslese | Todos | Vqprd | Alemão |  |  |
 | Eiswein | Todos | Vqprd | Alemão |  |  |
@@ -41,19 +40,19 @@
 | Spätlese | Todos | Vqprd | Alemão | — | Suíça |
 | Trockenbeerenauslese | Todos | Vqprd | Alemão |  |  |
 | Menções previstas no artigo 28.º |  |  |  |  |  |
-| Landwein | Todos | VDM com IG |  |  |  |
+| Landwein | Todos | VDM com IG | Alemão |  |  |
 | Menções tradicionais complementares previstas no artigo 23.º |  |  |  |  |  |
 | Affentaler | Altschweier, Bühl, Eisental, Neusatz/Bühl, Bühlertal, Neuweier/Baden-Baden | Vqprd | Alemão |  |  |
 | Badisch Rotgold | Baden | Vqprd | Alemão |  |  |
 | Ehrentrudis | Baden | Vqprd | Alemão |  |  |
-| Hock | Rhein, Ahr, Hessische Bergstraße, Mittelrhein, Nahe, Rheinhessen, Pfalz, Rheingau | VDM com IG Vqprd | Alemão |  |  |
-| Klassik/Classic | Todos | Vqprd | Alemão |  |  |
+| Hock | Rhein, Ahr, Hessische Bergstraβe, Mittelrhein, Nahe, Rheinhessen, Pfalz, Rheingau | VDM com IG Vqprd | Alemão |  |  |
+| Klassik *ou* Classic |  | Vqprd | Alemão |  |  |
 | Liebfrau(en)milch | Nahe, Rheinhessen, Pfalz, Rheingau | Vqprd | Alemão |  |  |
-| Moseltaler | Mosel-Saar-Ruwer | Vqprd | Alemão |  |  |
 | Riesling-Hochgewächs | Todos | Vqprd | Alemão |  |  |
 | Schillerwein | Württemberg | Vqprd | Alemão |  |  |
 | Weißherbst | Todos | Vqprd | Alemão |  |  |
 | Winzersekt | Todos | Veqprd | Alemão |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32005R1512) |  |  |  |  |  |
 | GRÉCIA |  |  |  |  |  |
 | Menções específicas tradicionais previstas no artigo 29.º |  |  |  |  |  |
 | Ονομασια Προελεύσεως Ελεγχόμενη (ΟΠΕ) (Denominação de origem controlada) | Todos | Vqprd | Grego |  |  |
@@ -68,7 +67,7 @@
 | Αμπέλι (Ampeli) | Todos | Vqprd e VDM com IG | Grego |  |  |
 | Αμπελώνας(ες) (Ampelonas ès) | Todos | Vqprd e VDM com IG | Grego |  |  |
 | Aρχοντικό (Archontiko) | Todos | Vqprd e VDM com IG | Grego |  |  |
-| Κάβα [(^1^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0033) (Cava) | Todos | VDM com IG | Grego |  |  |
+| Κάβα [(^1^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0033) (Cava) | Todos | VDM com IG | Grego |  |  |
 | Από διαλεκτούς αμπελώνες (Grand Cru) | Μoσχάτος Κεφαλληνίας (Moscatel de Cefalónia), Μοσχάτος Πατρών (Moscatel de Patras), Μοσχάτος Ρίου-Πατρών (Moscatel Rion de Patras), Μοσχάτος Λήμνου (Moscatel de Lemnos), Μοσχάτος Ρόδου (Moscatel de Rhodos), Σάμος (Samos) | Vlqprd | Grego |  |  |
 | Ειδικά Επιλεγμένος (Grand réserve) | Todos | Vqprd e Vlqprd | Grego |  |  |
 | Κάστρο (Kastro) | Todos | Vqprd e VDM com IG | Grego |  |  |
@@ -90,8 +89,8 @@
 | Denominacion de origen (DO) | Todos | Vqprd, Veqprd, Vfqprd e Vlqprd | Espanhol | 2003 | Chile |
 | Denominacion de origen calificada (DOCa) | Todos | Vqprd, Veqprd, Vfqprd e Vlqprd | Espanhol |  |  |
 | Vino dulce natural | Todos | Vlqprd | Espanhol |  |  |
-| Vino generoso | [(^2^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0034) | Vlqprd | Espanhol | 2003 | Chile |
-| Vino generoso de licor | [(^3^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0035) | Vlqprd | Espanhol |  |  |
+| Vino generoso | [(^2^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0034) | Vlqprd | Espanhol | 2003 | Chile |
+| Vino generoso de licor | [(^3^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0035) | Vlqprd | Espanhol |  |  |
 | Menções previstas no artigo 28.º |  |  |  |  |  |
 | Vino de la Tierra | Todos | VDM com IG | [**►C3**](http://publications.europa.eu/resource/celex/32005R1512R%2801%29) Espanhol**◄** |  |  |
 | Menções tradicionais complementares previstas no artigo 23.º |  |  |  |  |  |
@@ -343,13 +342,13 @@
 | Nobre | DO Dão | Vqprd | Português |  |  |
 | Reserva | Todos | Vqprd, Vlqprd, Veqprd e VDM com IG | Português |  |  |
 | Reserva velha (ou grande reserva) | DO Madeira | Veqprd e Vlqprd | Português |  |  |
-| Ruby | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
+| Ruby | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0036) |
 | Solera | DO Madeira | Vlqprd | Português |  |  |
 | Super reserva | Todos | Vmqprd | Português |  |  |
 | Superior | Todos | Vqprd, Vlqprd e VDM com IG | Português |  |  |
-| Tawny | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
+| Tawny | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0036) |
 | Vintage completado ou não por Late Bottle (LBV) ou Character | DO Porto | Vlqprd | Inglês |  |  |
-| Vintage | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0036) |
+| Vintage | DO Porto | Vlqprd | Inglês | 2006 | África do Sul [(^4^)](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0036) |
 | [▼M12](http://publications.europa.eu/resource/celex/32007R0382) |  |  |  |  |  |
 | ROMÉNIA |  |  |  |  |  |
 | Menções específicas tradicionais previstas no artigo 29.º |  |  |  |  |  |
@@ -384,4 +383,4 @@
 | výber … putňový, ado pelos números 3-6 | Tokaj/-ská/-ský/-ské | Vqprd | Eslovaco |  |  |
 | výberová esencia | Tokaj/-ská/-ský/-ské | Vqprd | Eslovaco |  |  |
 | esencia | Tokaj/-ská/-ský/-ské | Vqprd | Eslovaco |  |  |
-| (^1^)A protecção da menção «cava »prevista no Regulamento (CE) n.º 1493/1999 do Conselho não prejudica a protecção da indicação geográfica aplicável ao veqprd «Cava». (^2^)Os vinhos em causa são os vlqprd visados na parte L, ponto 8, do anexo VI do Regulamento (CE) n.º 1493/1999 do Conselho. (^3^)Os vinhos em causa são os vlqprd visados na parte L, ponto 11, do anexo VI do Regulamento (CE) n.º 1493/1999 do Conselho. (^4^)«Ruby», «Tawny» e «Vintage» são utilizadas em associação com a indicação geográfica sul-africana «CAPE». |  |  |  |  |  |
+| (^1^)A protecção da menção «cava »prevista no Regulamento (CE) n.º 1493/1999 do Conselho não prejudica a protecção da indicação geográfica aplicável ao veqprd «Cava». (^2^)Os vinhos em causa são os vlqprd visados na parte L, ponto 8, do anexo VI do Regulamento (CE) n.º 1493/1999 do Conselho. (^3^)Os vinhos em causa são os vlqprd visados na parte L, ponto 11, do anexo VI do Regulamento (CE) n.º 1493/1999 do Conselho. (^4^)«Ruby», «Tawny» e «Vintage» são utilizadas em associação com a indicação geográfica sul-africana «CAPE». (^5^)Esta menção específica tradicional pode ser utilizada no caso de vinho engarrafado antes de 1 de Agosto de 2009. |  |  |  |  |  |

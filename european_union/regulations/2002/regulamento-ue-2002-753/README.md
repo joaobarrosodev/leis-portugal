@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-05-04 | Regulamento (CE) n.° 753/2002 da Comissão, de 29 de Abril de 2002 |
 | 2007-04-01 | REGULAMENTO (CE) N. o 2086/2002 e mais 12 atos |
 | 2007-07-01 | REGULAMENTO (CE) N. o 1207/2007 |
+| 2007-12-14 | REGULAMENTO (CE) N. o 1471/2007 |

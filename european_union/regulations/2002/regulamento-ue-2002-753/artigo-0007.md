@@ -6,4 +6,4 @@ a) «Engarrafador», a pessoa singular ou colectiva, ou o agrupamento de tais pe
 
 b) «Engarrafamento», a introdução do produto em causa, para fins comerciais, em recipientes com um conteúdo de 60 litros ou menos;
 
-c) «Importador», a pessoa singular ou colectiva, ou o agrupamento de tais pessoas, estabelecida na Comunidade, que assuma a responsabilidade da colocação em livre prática de mercadorias não comunitárias, nos termos do ponto 8 do artigo 4.º do Regulamento (CE) n.º 2913/92 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2d9b4f0f-a90e-48f7-950e-4f7f3b124ad7.0016.04/DOC_1#E0021)).
+c) «Importador», a pessoa singular ou colectiva, ou o agrupamento de tais pessoas, estabelecida na Comunidade, que assuma a responsabilidade da colocação em livre prática de mercadorias não comunitárias, nos termos do ponto 8 do artigo 4.º do Regulamento (CE) n.º 2913/92 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/5970817e-aefc-4b40-9a3b-c9e4d304d06e.0017.04/DOC_1#E0021)).
