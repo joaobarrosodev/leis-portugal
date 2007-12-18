@@ -8,7 +8,7 @@
 
 [Artigo 3.º — (Competência para a declaração de utilidade pública)](artigo-0003.md)
 
-[Artigo 4.º — (Movimento da declaração de utilidade pública)](artigo-0004.md)
+[Artigo 4.º — Momento da declaração de utilidade pública](artigo-0004.md)
 
 [Artigo 5.º — (Processo de declaração de utilidade pública)](artigo-0005.md)
 
@@ -30,7 +30,7 @@
 
 [Artigo 14.º — (Pessoas já reconhecidas de utilidade pública)](artigo-0014.md)
 
-[Artigo 15.º — (Requerimento em impresso tipo)](artigo-0015.md)
+[Artigo 15.º — Regulamentação](artigo-0015.md)
 
 [Artigo 16.º — (Dúvidas de interpretação e aplicação)](artigo-0016.md)
 

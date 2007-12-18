@@ -1,5 +1,5 @@
-###### Artigo 15.º — (Requerimento em impresso tipo)
+###### Artigo 15.º — Regulamentação
 
-1 - O modelo de impresso previsto no n.º 1 do artigo 5.º será definido por despacho do Primeiro-Ministro.
+As normas relativas aos procedimentos a observar pelas entidades requerentes e pelos serviços competentes na execução do presente decreto-lei, designadamente os relativos à instrução dos pedidos de declaração de utilidade pública e da sua cessação, bem como ao cumprimento dos deveres a que estão sujeitas as entidades declaradas de utilidade pública são aprovadas por portaria do membro do governo competente.
 
-2 - Os impressos do modelo referido no n.º 1 constituirão exclusivo da Imprensa Nacional-Casa da Moeda.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 391/2007 - Diário da República n.º 240/2007, Série I de 2007-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-2007-627799), em vigor a partir de 2007-12-18

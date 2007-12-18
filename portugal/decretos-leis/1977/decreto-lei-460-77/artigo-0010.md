@@ -6,12 +6,14 @@ a) Isenção de taxas de televisão e de rádio;
 
 b) Sujeição à tarifa aplicável aos consumos domésticos de energia eléctrica;
 
-c) Escalão especial no consumo de água, nos termos que vierem a ser definidos por portaria do Secretário de Estado dos Recursos Hídricos e Saneamento Básico;
+c) (Revogada);
 
-d) Tarifa de grupo ou semelhante, quando exista, no modo de transporte público estatizado;
+d) (Revogada);
 
 e) Isenção das taxas previstas na legislação sobre espectáculos e divertimentos públicos;
 
-f) Publicação gratuita das alterações dos estatutos nos termos legalmente previstos para os actos das sociedades comerciais.
+f) Publicação gratuita no Diário da República das alterações dos estatutos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 391/2007 - Diário da República n.º 240/2007, Série I de 2007-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-2007-627799), em vigor a partir de 2007-12-18
 
 > Alterado pelo/a Artigo 19.º do/a [Lei n.º 40/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/40-2007-640908), em vigor a partir de 2007-10-31

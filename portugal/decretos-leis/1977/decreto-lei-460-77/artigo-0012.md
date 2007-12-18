@@ -1,9 +1,17 @@
 ###### Artigo 12.º — (Deveres)
 
-São deveres das pessoas colectivas de utilidade pública, entre outros que constem dos respectivos estatutos ou da lei:
+1 - São deveres das pessoas colectivas de utilidade pública, entre outros que constem dos respectivos estatutos ou da lei:
 
-a) Enviar anualmente à Presidência do Conselho de Ministros o relatório e as contas dos exercícios findos;
+a) Enviar por meio de transmissão electrónica à Secretaria-Geral da Presidência do Conselho de Ministros o relatório de actividades e as contas do exercício relativo ao ano anterior, no prazo de seis meses após a sua aprovação;
 
 b) Prestar as informações solicitadas por quaisquer entidades oficiais ou pelos organismos que nelas hierarquicamente superintendam;
 
-c) Colaborar com o Estado e autarquias locais na prestação de serviços ao seu alcance e na cedência das suas instalações para a realização de actividades afins.
+c) Comunicar à Secretaria-Geral da Presidência do Conselho de Ministros qualquer alteração dos respectivos estatutos, no prazo de três meses após a sua efectivação.
+
+2 - Nos casos em que as entidades declaradas de utilidade pública desenvolvam, a título secundário, outras actividades para além das de interesse geral, designadamente de natureza económica, as mesmas devem:
+
+a) Abster-se de fazer uso do seu estatuto de utilidade pública para exercer actividades susceptíveis de reduzir a capacidade competitiva dos demais agentes económicos;
+
+b) Assegurar que, nos documentos de prestação de contas a remeter à Secretaria-Geral da Presidência do Conselho de Ministros e sempre que tal se aplique, se encontrem devidamente autonomizados os custos e receitas relativos às actividades que não podem ser abrangidas pelos benefícios que o estatuto de utilidade pública comporta sem que se verifique a violação das regras da concorrência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 391/2007 - Diário da República n.º 240/2007, Série I de 2007-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/391-2007-627799), em vigor a partir de 2007-12-18
