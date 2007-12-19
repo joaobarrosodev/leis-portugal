@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-12-09 | Regulamento (CE) N.° 2006/2004 do parlamento Europeu e do Conselho, de 27 de Outubro de 2004 |
 | 2005-06-12 | DIRECTIVA 2005/29/CE |
+| 2007-12-19 | DIRECTIVA 2007/65/CE |
