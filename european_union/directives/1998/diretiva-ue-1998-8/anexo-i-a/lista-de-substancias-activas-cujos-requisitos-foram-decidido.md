@@ -1,0 +1,6 @@
+### LISTA DE SUBSTÂNCIAS ACTIVAS CUJOS REQUISITOS FORAM DECIDIDOS A NÍVEL COMUNITÁRIO PARA INCLUSÃO EM PRODUTOS BIOCIDAS DE BAIXO RISCO
+
+| N.º | Denominação comum | Denominação IUPAC Números de identificação | Pureza mínima da substância activa no produto biocida colocado no mercado | Data de inclusão | Prazo para o cumprimento do n.º 3 do artigo 16.º (excepto no caso dos produtos que contenham mais de uma substância activa, relativamente aos quais o prazo para o cumprimento do n.º 3 do artigo 16.º é o prazo estabelecido na última das decisões de inclusão respeitantes às suas substâncias activas) | Data de termo da inclusão | Tipo de produto | Disposições específicas |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Dióxido de carbono | Dióxido de carbono N.º CE: 204-696-9 N.º CAS: 124-38-9 | 990 ml/l | 1 de Novembro de 2009 | 31 de Outubro de 2011 | 31 de Outubro de 2019 | 14 | Apenas para utilização em garrafas de gás prontas a usar, que funcionem conjuntamente com um dispositivo de armadilhagem. |
+| *Nota:* Para a aplicação dos princípios comuns do anexo VI, o teor e as conclusões dos relatórios de avaliação encontram se disponíveis no sítio web da Comissão: http://ec.europa.eu/comm/environment/biocides/index.htm. |  |  |  |  |  |  |  |  |
