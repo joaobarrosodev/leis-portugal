@@ -1,38 +1,38 @@
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0001)) Parecer emitido em 17 de Novembro de 2003 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0001)) Parecer emitido em 17 de Novembro de 2003 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 32.
+> ([^2^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 32.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0003)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2002/33/CE do Parlamento Europeu e do Conselho (JO L 315 de 19.11.2002, p. 14).
+> ([^3^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0003)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2002/33/CE do Parlamento Europeu e do Conselho (JO L 315 de 19.11.2002, p. 14).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0004)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 16 de 22.1.1996, p. 3).
+> ([^4^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0004)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 16 de 22.1.1996, p. 3).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0005)) JO L 355 de 5.12.1992, p. 32. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^5^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0005)) JO L 355 de 5.12.1992, p. 32. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0006)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0007)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1226/2002 da Comissão (JO L 172 de 9.7.2002, p. 13).
+> ([^7^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0007)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1226/2002 da Comissão (JO L 172 de 9.7.2002, p. 13).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0008)) JO L 82 de 22.3.1997, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0008)) JO L 82 de 22.3.1997, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0009)) JO L 351 de 2.12.1989, p. 34.
+> ([^9^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0009)) JO L 351 de 2.12.1989, p. 34.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0010)) JO L 312 de 23.12.1995, p. 23.
+> ([^10^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0010)) JO L 312 de 23.12.1995, p. 23.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0013)) JO L 46 de 19.2.1991, p. 19.
+> ([^13^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0013)) JO L 46 de 19.2.1991, p. 19.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0014)) JO L 31 de 1.2.2002, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0014)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0015)) JO L 204 de 11.8.2000, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0015)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0016)) JO L 5 de 9.1.2004, p. 8.».
+> ([^16^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0016)) JO L 5 de 9.1.2004, p. 8.».
 
-> ([^17^](http://publications.europa.eu/resource/cellar/9ef0c4b6-b974-4f80-a16b-506ce18ffb04.0016.03/DOC_1#src.E0017)) JO L 121 de 29.7.1964, p. 1977/64).».
+> ([^17^](http://publications.europa.eu/resource/cellar/facae8aa-730e-4c9d-80e9-f3d2332fa7f4.0017.03/DOC_1#src.E0017)) JO L 121 de 29.7.1964, p. 1977/64).».
 
 | Alemanha | DE | 276 |
 | --- | --- | --- |
