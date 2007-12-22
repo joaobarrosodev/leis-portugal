@@ -252,6 +252,8 @@
 
 [Artigo 98.º — Entrada em vigor](artigo-0098.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cauções](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 35.º)](anexo-ii/anexo.md)
