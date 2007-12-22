@@ -1,0 +1,3 @@
+###### Artigo 2.º — Equivalência
+
+Os princípios contabilísticos geralmente aceites de um país terceiro podem ser considerados equivalentes a IFRS adoptadas nos termos do Regulamento (CE) n.º 1606/2002 se as demonstrações financeiras elaboradas em conformidade com os princípios contabilísticos geralmente aceites desse país terceiro permitirem que os investidores procedam a uma avaliação do activo e do passivo, da situação financeira, dos lucros e perdas e das perspectivas do emitente semelhante à que é possibilitada pelas demonstrações financeiras elaboradas em conformidade com as IFRS, sendo portanto provável que os investidores tomem as mesmas decisões em relação à aquisição, conservação ou venda dos valores mobiliários de um emitente.
