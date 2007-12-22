@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-10-29 | Directiva 79/869/CEE do Conselho, de 9 de Outubro de 1979 |
+| 2007-12-22 | leis-portugal (ato por identificar) |
