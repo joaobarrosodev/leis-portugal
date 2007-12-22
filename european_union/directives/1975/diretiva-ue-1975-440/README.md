@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-07-25 | Directiva 75/440/CEE do Conselho, de 16 de Junho de 1975 |
+| 2007-12-22 | leis-portugal (ato por identificar) |
