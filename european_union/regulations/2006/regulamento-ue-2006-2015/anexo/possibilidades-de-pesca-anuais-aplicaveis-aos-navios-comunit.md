@@ -4,7 +4,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 
 | Espécie: Tubarões de profundidade | Zona: V, VI, VII, VIII e IX (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
-| Ano | 2007 [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0012) | 2008 [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0012) |  |
+| Ano | 2007 [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0012) | 2008 [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0012) |  |
 | Alemanha | 59 | 39 |  |
 | Espanha | 280 | 187 |  |
 | Estónia | 4 | 2 |  |
@@ -52,7 +52,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 1 | 1 |  |
 | Polónia | 1 | 1 |  |
 | Reino Unido | 173 | 173 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0013) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0013) | 9 | 9 |  |
 | CE | 3 051 | 3 042 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -89,13 +89,14 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Reino Unido | 2 | 2 |  |
 | CE | 20 | 20 |  |
 
-| Espécie: Lagartixa da rocha *Coryphaenoides rupestris* | Zona: IIIa e IIIbcd (águas comunitárias) |  |  |
+| Espécie: Lagartixa-da-rocha *Coryphaenoides rupestris* | Zona: IIIa e águas CE de IIIbcd |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Dinamarca | 1 002 | 946 |  |
-| Alemanha | 6 | 5 |  |
+| Alemanha | 6 | 5 [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0014) |  |
 | Suécia | 52 | 49 |  |
 | CE | 1 060 | 1 000 |  |
+| (^1^)As quotas só podem ser pescadas nas águas da CE das zonas CIEM IIIa, IIIb, IIIc e IIId. |  |  |  |
 
 | Espécie: Lagartixa da rocha *Coryphaenoides rupestris* | Zona: Vb, VI e VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
@@ -108,7 +109,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 87 | 87 |  |
 | Polónia | 44 | 44 |  |
 | Reino Unido | 222 | 222 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0014) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0015) | 9 | 9 |  |
 | CE | 4 624 | 4 600 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota |  |  |  |
 
@@ -125,27 +126,27 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Polónia | 1 374 | 1 374 |  |
 | CE | 6 114 | 6 114 |  |
 
-| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: VI (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
+| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: VI (águas comunitárias) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Espanha | 6 | 4 |  |
 | França | 33 | 22 |  |
-| Irlanda | [**►M1**](http://publications.europa.eu/resource/celex/32007R0609) 7**◄** | 4 |  |
+| Irlanda | 6 | 4 |  |
 | Reino Unido | 6 | 4 |  |
-| CE | 52 | 34 |  |
+| CE | 51 | 34 |  |
 
-| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
+| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: VII (águas comunitárias) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Espanha | 1 | 1 |  |
 | França | 147 | 98 |  |
-| Irlanda | [**►M1**](http://publications.europa.eu/resource/celex/32007R0609) 68**◄** | 29 |  |
+| Irlanda | 43 | 29 |  |
 | Reino Unido | 1 | 1 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0015) | 1 | 1 |  |
-| CE | 218 | 130 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0016) | 1 | 1 |  |
+| CE | 193 | 130 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
-| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: I, II, III, IV, V, VIII, IX, X, XII e XIV (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
+| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: I, II, III, IV, V, VIII, IX, X, XI, XII e XIV (águas comunitárias) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Espanha | 4 | 3 |  |
@@ -163,7 +164,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | França | 42 | 34 |  |
 | Irlanda | 7 | 6 |  |
 | Reino Unido | 25 | 20 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0016) | 7 | 6 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0017) | 7 | 6 |  |
 | CE | 96 | 78 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -175,7 +176,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Suécia | 8 | 6 |  |
 | CE | 21 | 15 |  |
 
-| Espécie: Maruca azul *Molva dypterygia* | Zona: VI e VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) [(^2^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0018) |  |  |
+| Espécie: Maruca azul *Molva dypterygia* | Zona: VI e VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) [(^2^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0019) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Alemanha | 26 | 21 |  |
@@ -186,7 +187,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 2 | 1 |  |
 | Polónia | 1 | 1 |  |
 | Reino Unido | 482 | 386 |  |
-| Outras [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0017) | 7 | 6 |  |
+| Outras [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0018) | 7 | 6 |  |
 | CE | 2 510 | 2 009 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. (^2^)Os Estados-Membros devem assegurar que a pesca da maruca azul seja monitorizada cientificamente, em particular as actividades dos navios de pesca que tenham desembarcado mais de 30 toneladas de maruca azul em 2005. Todos os navios devem proceder a uma notificação prévia do desembarque de mais de 5 toneladas e não devem desembarcar mais de 25 toneladas de maruca azul no termo de cada saída de pesca. |  |  |  |
 
@@ -197,7 +198,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | França | 12 | 12 |  |
 | Irlanda | [**►M1**](http://publications.europa.eu/resource/celex/32007R0609) 10**◄** | 9 |  |
 | Reino Unido | 30 | 30 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0019) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0020) | 9 | 9 |  |
 | CE | 299 | 298 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -211,10 +212,10 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Espécie: Goraz *Pagellus bogaraveo* | Zona: X (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
-| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0020) | 10 | 10 |  |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0020) | 1 116 | 1 116 |  |
-| Reino Unido [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0020) | 10 | 10 |  |
-| CE [(^1^)](http://publications.europa.eu/resource/cellar/bc61cd77-0a89-487a-938b-624592c97d0c.0016.03/DOC_1#E0020) | 1 136 | 1 136 |  |
+| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0021) | 10 | 10 |  |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0021) | 1 116 | 1 116 |  |
+| Reino Unido [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0021) | 10 | 10 |  |
+| CE [(^1^)](http://publications.europa.eu/resource/cellar/3fbe53e3-297f-4e9f-8da5-c081b7fb83da.0016.03/DOC_1#E0021) | 1 136 | 1 136 |  |
 | (^1^)Até 10 % das quotas de 2008 podem ser pescadas em Dezembro de 2007. |  |  |  |
 
 | Espécie: Abróteas *Phycis blennoides* | Zona: I, II, III e IV (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
