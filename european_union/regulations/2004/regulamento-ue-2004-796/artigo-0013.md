@@ -6,7 +6,7 @@ a) Todas as informações necessárias para identificar as parcelas semeadas com
 
 b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0020)), nomeadamente com o artigo 12.º.
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^20^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0020)), nomeadamente com o artigo 12.º.
 
 Em derrogação à alínea c) do primeiro parágrafo, caso a sementeira tenha lugar após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho. Caso os rótulos devam também ser apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos conterão uma menção de que foram utilizados para um pedido.
 
@@ -59,5 +59,9 @@ b) A indicação da variedade de tabaco cultivada em cada parcela agrícola;
 c) Uma cópia do atestado de controlo emitido pela autoridade competente, comprovativo da quantidade, em quilogramas, de folhas de tabaco secas entregue à empresa de primeira transformação.
 
 Os Estados-Membros podem estabelecer que as informações referidas na alínea c) possam ser apresentadas separadamente até uma data ulterior, mas o mais tardar no dia 15 de Maio do ano subsequente à colheita.
+
+13A. No caso dos pedidos do pagamento transitório para as frutas e produtos hortícolas previsto no capítulo 10G do título IV do Regulamento (CE) n.º 1782/2003 ou do pagamento transitório para os frutos de bagas previsto no capítulo 10H desse título, o pedido único incluirá uma cópia do contrato de transformação ou do compromisso de entrega, nos termos do artigo 171.ºDA do Regulamento (CE) n.º 1973/2004.
+
+Os Estados-Membros podem estabelecer que as informações referidas no primeiro parágrafo possam ser apresentadas separadamente até uma data ulterior, mas o mais tardar no dia 1 de Dezembro do ano do pedido.
 
 14. As informações que devem constar dos documentos comprovativos referidos no presente artigo podem, se exequível, ser pedidas pela autoridade competente directamente à fonte das informações.

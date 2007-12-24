@@ -24,7 +24,7 @@ iv) Os actos e normas relativamente aos quais foram detectados incumprimentos;
 
 c) Uma parte que contenha uma avaliação da importância do incumprimento relativamente a cada acto e/ou norma, com base nos critérios «gravidade», «extensão», «permanência» e «reiteração», em conformidade com o n.º 1 do artigo 7.º do Regulamento (CE) n.º 1782/2003, com uma indicação de quaisquer factores que possam levar a um aumento ou diminuição da redução a aplicar.
 
-2. O agricultor será informado dos incumprimentos detectados.
+2. O agricultor será informado de qualquer incumprimento determinado nos 3 meses seguintes à data do controlo *in loco*.
 
 3. Sem prejuízo de quaisquer disposições específicas constantes da legislação aplicável aos requisitos e normas, o relatório do controlo será concluído no prazo de um mês a contar da data do controlo *in loco*. No entanto, em circunstâncias devidamente justificadas, esse período pode ser prorrogado por três meses, nomeadamente se tal for necessário para a realização de análises químicas ou físicas.
 

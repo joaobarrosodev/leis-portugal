@@ -1,6 +1,6 @@
-###### Artigo 17.ºA — Requisitos relativos aos pedidos de ajudas a título do pagamento para o açúcar, da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar e do pagamento específico para o açúcar
+###### Artigo 17.ºA — [►M11](http://publications.europa.eu/resource/celex/32007R1550) Requisitos relativos aos pedidos da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar, do pagamento específico para o açúcar e do pagamento específico para as frutas e produtos hortícolas◄
 
-1. Os agricultores que apresentem um pedido de pagamento para o açúcar previsto no capítulo 10-E do título IV do Regulamento (CE) n.º 1782/2003, os agricultores que apresentem um pedido da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar previsto no capítulo 10-F do título IV desse regulamento e os agricultores que apresentem um pedido de pagamento específico para o açúcar previsto no artigo 143.º-B-A do mesmo regulamento incluirão no pedido todas as informações necessárias para estabelecer a elegibilidade para a ajuda, nomeadamente:
+1. [**►M11**](http://publications.europa.eu/resource/celex/32007R1550) Os agricultores que apresentarem um pedido da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar previsto no capítulo 10F do título IV do Regulamento (CE) n.º 1782/2003, os agricultores que apresentarem um pedido de pagamento específico para o açúcar previsto no artigo 143.ºBA desse regulamento e os agricultores que apresentarem um pedido de pagamento específico para as frutas e produtos hortícolas previsto no artigo 143.ºBB do mesmo regulamento incluirão no pedido todas as informações necessárias para estabelecer a elegibilidade para a ajuda, nomeadamente:**◄**
 
 a) A identidade do agricultor;
 
@@ -8,4 +8,4 @@ b) Uma declaração do agricultor em que reconheça ter conhecimento das condiç
 
 O pedido da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar deve igualmente incluir uma cópia do contrato de entrega referido no artigo 110.º-R do Regulamento (CE) n.º 1782/2003.
 
-2. O pedido de ajuda relativo, respectivamente, ao pagamento para o açúcar, à ajuda para os produtores de beterraba açucareira e de cana-de-açúcar ou ao pagamento específico para o açúcar deve ser apresentado até uma data a determinar pelos Estados-Membros, que não deve ser posterior a 15 de Maio, ou a 15 de Junho no caso da Estónia, da Letónia, da Lituânia, da Finlândia e da Suécia.
+2. O pedido de ajuda relativo, respectivamente, à ajuda para os produtores de beterraba açucareira e de cana-de-açúcar, ao pagamento específico para o açúcar ou ao pagamento específico para as frutas e produtos hortícolas será apresentado até uma data a determinar pelos Estados-Membros, que não deve ser posterior a 15 de Maio, ou a 15 de Junho no caso da Estónia, da Letónia e da Lituânia.

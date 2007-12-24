@@ -6,13 +6,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 1A) «Parcela agrícola»: uma superfície contínua de terras na qual um único agricultor cultiva um único grupo de culturas; contudo, quando, no âmbito do presente regulamento, seja exigida uma declaração separada da utilização de uma superfície num grupo de culturas, essa utilização específica limitará a parcela agrícola;
 
-1B) «Parcela oleícola»: uma parcela agrícola com oliveiras, de acordo com a definição do ponto 1, alínea a), do anexo XXIV do Regulamento (CE) n.º 1973/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0006));
+1B) «Parcela oleícola»: uma parcela agrícola com oliveiras, de acordo com a definição do ponto 1, alínea a), do anexo XXIV do Regulamento (CE) n.º 1973/2004 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0006));
 
-2) «Pastagens permanentes»: as terras ocupadas com erva ou outras forrageiras herbáceas, quer cultivadas (semeadas) quer naturais (espontâneas), que não tenham sido incluídas no sistema de rotação da exploração por um período igual ou superior a cinco anos, com excepção das terras sujeitas a regimes de retirada da produção nos termos do artigo 6.º do Regulamento (CE) n.º 1251/1999 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0007)), das terras sujeitas a regimes de retirada da produção nos termos do n.º 2 do artigo 54.º e do artigo 107.º do Regulamento (CE) n.º 1782/2003, das superfícies retiradas da produção em conformidade com o Regulamento (CEE) n.º 2078/92 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0008)) e das superfícies retiradas da produção em conformidade com os artigos 22.º, 23.º e 24.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0009));
+2) «Pastagens permanentes»: as terras ocupadas com erva ou outras forrageiras herbáceas, quer cultivadas (semeadas) quer naturais (espontâneas), que não tenham sido incluídas no sistema de rotação da exploração por um período igual ou superior a cinco anos, com excepção das terras sujeitas a regimes de retirada da produção nos termos do artigo 6.º do Regulamento (CE) n.º 1251/1999 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0007)), das terras sujeitas a regimes de retirada da produção nos termos do n.º 2 do artigo 54.º e do artigo 107.º do Regulamento (CE) n.º 1782/2003, das superfícies retiradas da produção em conformidade com o Regulamento (CEE) n.º 2078/92 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0008)) e das superfícies retiradas da produção em conformidade com os artigos 22.º, 23.º e 24.º do Regulamento (CE) n.º 1257/1999 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0009));
 
 2A) «Erva ou outras forrageiras herbáceas»: todas as plantas herbáceas tradicionalmente presentes nas pastagens naturais ou normalmente incluídas nas misturas de sementes para pastagens ou prados no Estado-Membro em causa (sejam ou não utilizados para apascentar animais). Os Estados-Membros podem incluir plantas indicadas no Anexo IX do Regulamento (CE) n.º 1782/2003;
 
-3) «Regime de identificação e registo de bovinos»: o regime de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0010));
+3) «Regime de identificação e registo de bovinos»: o regime de identificação e registo de bovinos estabelecido pelo Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0010));
 
 4) «Marca auricular»: a marca auricular utilizada para identificar individualmente os animais referida na alínea a) do artigo 3.º e no artigo 4.º do Regulamento (CE) n.º 1760/2000;
 
@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6) «Passaporte do animal»: o passaporte do animal emitido em conformidade com a alínea c) do artigo 3.º e com o artigo 6.º do Regulamento (CE) n.º 1760/2000;
 
-7) «Registo»: o registo mantido pelos detentores de animais em conformidade com o artigo 4.º da Directiva 92/102/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0011)), com o artigo 5.º do Regulamento (CE) n.º 21/2004 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0012)), ou com a alínea d) do artigo 3.º e com o artigo 7.º do Regulamento (CE) n.º 1760/2000, respectivamente;
+7) «Registo»: o registo mantido pelos detentores de animais em conformidade com o artigo 4.º da Directiva 92/102/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0011)), com o artigo 5.º do Regulamento (CE) n.º 21/2004 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0012)), ou com a alínea d) do artigo 3.º e com o artigo 7.º do Regulamento (CE) n.º 1760/2000, respectivamente;
 
 8) «Elementos do regime de identificação e registo de bovinos»: os elementos referidos no artigo 3.º do Regulamento (CE) n.º 1760/2000;
 
@@ -30,7 +30,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 11) «Pedido único»: o pedido de pagamentos directos no âmbito do regime de pagamento único e de outros regimes de ajudas «superfícies», com excepção dos pedidos de pagamento para o lúpulo apresentados pelos agrupamentos de produtores reconhecidos a que se refere o segundo parágrafo do artigo 68.ºA do Regulamento (CE) n.º 1782/2003;
 
-12) «Regimes de ajuda “superfícies”»: o regime de pagamento único, o pagamento para o lúpulo às organizações de produtores reconhecidas a que se refere o segundo parágrafo do artigo 68.º-A do Regulamento (CE) n.º 1782/2003 e todos os regimes de ajudas estabelecidos nos termos dos títulos IV e IV-A desse regulamento, com excepção dos capítulos 7, 10-E, 10-F, 11 e 12 do título IV e do pagamento específico para o açúcar estabelecido no artigo 143.º-B-A do mesmo regulamento;
+12) «Regimes de ajuda superfícies »: o regime de pagamento único, o pagamento para o lúpulo às organizações de produtores reconhecidas a que se refere o segundo parágrafo do artigo 68.ºA do Regulamento (CE) n.º 1782/2003 e todos os regimes de ajudas estabelecidos nos termos dos títulos IV e IVA desse regulamento, com excepção dos estabelecidos nos capítulos 7, 10F, 11 e 12 do título IV, do pagamento específico para o açúcar estabelecido no artigo 143.ºBA e do pagamento específico para as frutas e produtos hortícolas estabelecido no artigo 143.ºBB;
 
 13) «Pedidos de ajudas» animais«»: os pedidos de pagamento de ajudas a título do regime de prémios aos ovinos e caprinos e do regime de pagamentos para a carne de bovino previstos respectivamente nos capítulos 11 e 12 do título IV do Regulamento (CE) n.º 1782/2003;
 
@@ -72,13 +72,13 @@ d) N.º 3 do artigo 70.º do Regulamento (CE) n.º 1973/2004, no respeitante às
 
 28) «Sistema geodésico nacional»: um sistema de coordenadas de referência que permite a medição normalizada e a identificação única das parcelas agrícolas em todo o Estado-Membro; no caso de serem utilizados diferentes sistemas de coordenadas, todos os sistemas de um mesmo Estado-Membro devem ser compatíveis;
 
-29) «Organismo pagador»: os serviços e organismos referidos no artigo 4.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0013));
+29) «Organismo pagador»: os serviços e organismos referidos no artigo 4.º do Regulamento (CE) n.º 1258/1999 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0013));
 
 30) «Condicionalidade»: os requisitos legais de gestão e as boas condições agrícolas e ambientais, em conformidade com os artigos 4.º e 5.º do Regulamento (CE) n.º 1782/2003;
 
 31) «Domínios abrangidos pela condicionalidade»: os diferentes domínios em que se inserem os requisitos legais de gestão, na acepção do n.º 1 do artigo 4.º do Regulamento (CE) n.º 1782/2003, e as boas condições agrícolas e ambientais, em conformidade com o artigo 5.º do mesmo regulamento;
 
-32) «Acto»: cada uma das directivas e regulamentos referidos no anexo III do Regulamento (CE) n.º 1782/2003; contudo, a directiva e os regulamentos referidos nos pontos 6, 7, 8 e 8A do anexo III do referido regulamento constituirão um único acto;
+32) «Acto»: cada uma das directivas e regulamentos referidos no anexo III do Regulamento (CE) n.º 1782/2003; contudo, a directiva e os regulamentos referidos nos pontos 7 e 8 do anexo III desse regulamento constituirão um único acto;
 
 33) «Norma»: qualquer norma definida pelos Estados-Membros nos termos do artigo 5.º do Regulamento (CE) n.º 1782/2003 e do anexo IV do mesmo, bem como as obrigações respeitantes às pastagens permanentes, estabelecidas no artigo 4.º do presente regulamento;
 

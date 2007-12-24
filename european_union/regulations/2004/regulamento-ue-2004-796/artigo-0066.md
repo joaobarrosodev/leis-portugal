@@ -12,7 +12,7 @@ Todavia, o incumprimento de uma norma que seja igualmente um requisito será con
 
 As percentagens de redução resultantes serão adicionadas. Todavia, a redução máxima não excederá, porém, 5 % do montante global referido no n.º 1.
 
-4. Sem prejuízo dos casos de incumprimento deliberado em conformidade com o artigo 67.º, quando tiverem sido determinados incumprimentos reiterados, a percentagem fixada em conformidade com o n.º 1 no que diz respeito ao primeiro incumprimento será, em relação à primeira reiteração, multiplicada por três. Para esse efeito, o organismo pagador determinará, no caso de essa percentagem ter sido fixada em conformidade com o n.º 2, qual a percentagem que teria sido aplicada ao primeiro incumprimento do requisito ou norma em questão.
+4. Sem prejuízo dos casos de incumprimento deliberado em conformidade com o artigo 67.º, quando tiverem sido determinados incumprimentos reiterados, a percentagem fixada em conformidade com o n.º 1 no que diz respeito ao incumprimento reiterado será, em relação à primeira reiteração, multiplicada por três. Para esse efeito, o organismo pagador determinará, no caso de essa percentagem ter sido fixada em conformidade com o n.º 2, qual a percentagem que teria sido aplicada ao incumprimento reiterado do requisito ou norma em questão.
 
 Caso se verifiquem subsequentemente reiterações, o resultado da redução calculada para a reiteração precedente será, em cada uma das vezes, multiplicado por três. A redução máxima não excederá, porém, 15 % do montante global referido no n.º 1.
 

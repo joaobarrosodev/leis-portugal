@@ -1,6 +1,6 @@
 ###### Artigo 3º — Manutenção das terras ocupadas por pastagens permanentes à escala do Estado-Membro
 
-1. [**►C1**](http://publications.europa.eu/resource/celex/32004R0796R%2802%29) Sem prejuízo das excepções previstas no n.º 2, terceiro parágrafo, do artigo 5.º do Regulamento (CE) n.º 1782/2003, os Estados-Membros devem, nos termos do primeiro parágrafo do mesmo número, assegurar que seja mantida a relação entre as terras ocupadas com pastagens permanentes e a totalidade da superfície agrícola definida na alínea a) do artigo 2.º do Regulamento (CE) n.º 795/2004 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0014)) Esta obrigação só é aplicável a nível nacional ou regional.**◄**
+1. [**►C1**](http://publications.europa.eu/resource/celex/32004R0796R%2802%29) Sem prejuízo das excepções previstas no n.º 2, terceiro parágrafo, do artigo 5.º do Regulamento (CE) n.º 1782/2003, os Estados-Membros devem, nos termos do primeiro parágrafo do mesmo número, assegurar que seja mantida a relação entre as terras ocupadas com pastagens permanentes e a totalidade da superfície agrícola definida na alínea a) do artigo 2.º do Regulamento (CE) n.º 795/2004 da Comissão ([^14^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0014)) Esta obrigação só é aplicável a nível nacional ou regional.**◄**
 
 A obrigação definida no nº 2, primeiro parágrafo, do artigo 5º do Regulamento (CE) nº 1782/2003 será, contudo, considerada cumprida se for mantida, em termos absolutos, a quantidade de terras ocupadas com pastagens permanentes, determinada nos termos da alínea a) do nº 4.
 
@@ -25,3 +25,9 @@ b) A superfície agrícola total é a superfície agrícola total declarada pelo
 a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2005 nos termos do n.º 1 do artigo 14.º do presente regulamento;
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2005.
+
+7. No que respeita à Bulgária e à Roménia, a relação de referência é estabelecida do seguinte modo:
+
+a) As terras ocupadas com pastagens permanentes serão as terras declaradas como tal pelos agricultores em 2007 nos termos do n.º 1 do artigo 14.º do presente regulamento;
+
+b) A superfície agrícola total será a superfície agrícola total declarada pelos agricultores em 2007.

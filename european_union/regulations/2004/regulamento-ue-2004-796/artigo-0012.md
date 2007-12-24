@@ -30,7 +30,7 @@ b) A superfície oleícola, expressa em hectares «SIG oleícola», em conformid
 
 c) A categoria no âmbito da qual a ajuda é solicitada, em conformidade com o n.º 2 do artigo 110.ºI do Regulamento (CE) n.º 1782/2003;
 
-d) Se for caso disso, a indicação de que a parcela é abrangida por um programa aprovado pela Comissão, referido no artigo 4.º do Regulamento (CE) n.º 1638/98 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/a6641907-ecc3-4b89-aadb-929d3f4f1391.0016.03/DOC_1#E0019)), bem como o número de oliveiras em causa e a localização das mesmas na parcela.
+d) Se for caso disso, a indicação de que a parcela é abrangida por um programa aprovado pela Comissão, referido no artigo 4.º do Regulamento (CE) n.º 1638/98 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0019)), bem como o número de oliveiras em causa e a localização das mesmas na parcela.
 
 4. Ao apresentar um formulário de pedido, o agricultor corrigirá o formulário pré preenchido referido nos n.^os^ 2 e 3, caso tenham ocorrido alterações, nomeadamente transferências de direitos de pagamento, em conformidade com o artigo 46.º do Regulamento (CE) n.º 1782/2003, ou se alguma informação constante do formulário estiver incorrecta.
 
