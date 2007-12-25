@@ -16,8 +16,6 @@
 
 [Artigo 7.º — Execução](artigo-0007.md)
 
-[Artigo 8.º — Pagamento por cartão](artigo-0008.md)
-
 [Artigo 9.º — Fornecimento não solicitado](artigo-0009.md)
 
 [Artigo 10.º — Restrições à utilização de determinadas técnicas de comunicação à distância](artigo-0010.md)
@@ -46,26 +44,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0001)) JO n.º C 156 de 23. 6. 1992, p. 14, e JO n.º C 308 de 15. 11. 1993, p. 18.
+> ([^1^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0001)) JO n.º C 156 de 23.6.1992, p. 14, e JO n.º C 308 de 15.11.1993, p. 18.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0002)) JO n.º C 19 de 25. 1. 1993, p. 111.
+> ([^2^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0002)) JO n.º C 19 de 25.1.1993, p. 111.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 26 de Maio de 1993 (JO n.º C 176 de 28. 6. 1993, p. 95), posição comum do Conselho de 29 de Junho de 1995 (JO n.º C 288 de 30. 10. 1995, p. 1) e decisão do Parlamento Europeu de 13 de Dezembro de 1995 (JO n.º C 17 de 22. 1. 1996, p. 51). Decisão do Parlamento Europeu de 16. 1. 1997 e Decisão do Conselho de 20. 1. 1997.
+> ([^3^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 26 de Maio de 1993 (JO n.º C 176 de 28.6.1993, p. 95), posição comum do Conselho de 29 de Junho de 1995 (JO n.º C 288 de 30.10.1995, p. 1) e decisão do Parlamento Europeu de 13 de Dezembro de 1995 (JO n.º C 17 de 22.1.1996, p. 51). Decisão do Parlamento Europeu de 16. 1. 1997 e Decisão do Conselho de 20. 1. 1997.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0004)) JO n.º C 92 de 25. 4. 1975, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0004)) JO n.º C 92 de 25.4.1975, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0005)) JO n.º C 167 de 5. 7. 1986, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0005)) JO n.º C 167 de 5.7.1986, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0006)) JO n.º C 294 de 22. 11. 1989, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0006)) JO n.º C 294 de 22.11.1989, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0007)) JO n.º L 250 de 19. 9. 1984, p. 17.
+> ([^7^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0007)) JO n.º L 250 de 19.9.1984, p. 17.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0008)) JO n.º L 156 de 10. 6. 1992, p. 21.
+> ([^8^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0008)) JO n.º L 156 de 10.6.1992, p. 21.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0009)) JO n.º L 298 de 17. 10. 1989, p. 23.
+> ([^9^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0009)) JO n.º L 298 de 17.10.1989, p. 23.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0010)) JO n.º L 113 de 30. 4. 1992, p. 13.
+> ([^10^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0010)) JO n.º L 113 de 30.4.1992, p. 13.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0011)) JO L 271 de 9.10.2002, p. 16.
+> ([^11^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0011)) JO L 271 de 9.10.2002, p. 16.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/9f66e5ae-490d-4e8d-be4b-3adfcbbca485.0018.03/DOC_1#src.E0019)) JO L 149 de 11.6.2005, p. 22.
+> ([^12^](http://publications.europa.eu/resource/cellar/94f19d94-7611-480a-954d-e4c36e759c1b.0018.03/DOC_1#src.E0012)) JO L 149 de 11.6.2005, p. 22.

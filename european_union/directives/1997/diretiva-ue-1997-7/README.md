@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-06-04 | Directiva 97/7/CE do Parlamento Europeu e do Conselho de 20 de Maio de 1997 |
 | 2005-06-12 | DIRECTIVA 2002/65/CE e mais 1 ato |
+| 2007-12-25 | DIRECTIVA 2007/64/CE |
