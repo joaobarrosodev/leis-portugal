@@ -16,7 +16,7 @@ a) Sistemas de pagamento designados ao abrigo da Directiva 98/26/CE;
 
 b) Sistemas de pagamento constituídos exclusivamente por prestadores de serviços de pagamento pertencentes a um grupo constituído por entidades que possuam ligações de capital que confiram a uma das entidades ligadas um controlo efectivo sobre as restantes;
 
-c) Sistemas de pagamento em que um único prestador de serviços de pagamento (seja ele uma entidade singular ou um grupo): — age ou pode agir na qualidade de prestador de serviços de pagamento tanto para o ordenante como para o beneficiário e detém a responsabilidade exclusiva pela gestão do sistema; e — licencia outros prestadores de serviços de pagamento para participarem no sistema, não tendo estes últimos direito a negociar comissões entre si relativamente ao sistema de pagamento, embora possam estabelecer os respectivos preços relativamente a ordenantes e beneficiários.
+c) Sistemas de pagamento em que um único prestador de serviços de pagamento (seja ele uma entidade singular ou um grupo):
 
 — age ou pode agir na qualidade de prestador de serviços de pagamento tanto para o ordenante como para o beneficiário e detém a responsabilidade exclusiva pela gestão do sistema; e
 

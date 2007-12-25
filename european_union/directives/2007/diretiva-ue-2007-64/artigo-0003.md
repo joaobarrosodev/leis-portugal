@@ -14,7 +14,7 @@ e) Aos serviços de fornecimento de numerário pelo beneficiário ao ordenante c
 
 f) Aos serviços de câmbio de moeda, isto é, operações de numerário contra numerário («*cash to cash*»), quando os fundos não sejam detidos numa conta de pagamento;
 
-g) Às operações de pagamento baseadas em qualquer um dos seguintes documentos sacados sobre um prestador de serviços de pagamento, com vista a colocar fundos à disposição do beneficiário: i) Cheques em suporte de papel, regidos pela Convenção de Genebra de 19 de Março de 1931, que institui a Lei Uniforme relativa ao Cheque; ii) Cheques em suporte de papel análogos aos referidos na subalínea i) e regidos pelas leis dos Estados-Membros que não sejam partes na Convenção de Genebra de 19 de Março de 1931, que institui a Lei Uniforme relativa ao Cheque; iii) Saques em suporte de papel regidos pela Convenção de Genebra de 7 de Junho de 1930, que estabelece uma Lei Uniforme relativa às Letras e Livranças; iv) Saques em suporte de papel análogos aos referidos na subalínea iii) e regidos pelas leis dos Estados-Membros que não sejam partes na Convenção de Genebra de 7 de Junho de 1930, que estabelece uma Lei Uniforme relativa às Letras e Livranças; v) Talões em suporte de papel; vi) Cheques de viagem em suporte de papel; ou vii) Ordens postais de pagamento em suporte de papel, conforme definidas pela União Postal Universal;
+g) Às operações de pagamento baseadas em qualquer um dos seguintes documentos sacados sobre um prestador de serviços de pagamento, com vista a colocar fundos à disposição do beneficiário:
 
 i) Cheques em suporte de papel, regidos pela Convenção de Genebra de 19 de Março de 1931, que institui a Lei Uniforme relativa ao Cheque;
 

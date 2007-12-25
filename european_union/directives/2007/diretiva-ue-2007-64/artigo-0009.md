@@ -6,7 +6,7 @@ Quer
 
 a) Providenciando no sentido de que não sejam em momento algum agregados com os fundos de qualquer pessoa singular ou colectiva distinta dos utilizadores dos serviços de pagamento por conta dos quais os fundos são detidos e, quando os fundos se encontrem ainda detidos pela instituição de pagamento sem terem sido entregues ao beneficiário ou transferidos para outro prestador de serviços de pagamento até ao final do dia útil seguinte àquele em que tenham sido recebidos, depositando-os numa conta separada numa instituição de crédito ou investindo-os em activos seguros, líquidos e de baixo risco, tal como definidos pelas autoridades competentes do Estado-Membro de origem; e
 
-b) Providenciando no sentido de que sejam isolados, nos termos da lei nacional dos Estados-Membros, no interesse dos utilizadores do serviço de pagamento em causa, dos créditos de outros credores da instituição de pagamento, em especial em caso de insolvência; Quer
+b) Providenciando no sentido de que sejam isolados, nos termos da lei nacional dos Estados-Membros, no interesse dos utilizadores do serviço de pagamento em causa, dos créditos de outros credores da instituição de pagamento, em especial em caso de insolvência;
 
 c) Providenciando no sentido de que sejam cobertos por uma apólice de seguro ou outra garantia equiparada prestada por uma companhia de seguros ou instituição de crédito que não pertença ao mesmo grupo da própria instituição de pagamento, num montante equivalente ao que teria sido separado na falta da referida apólice de seguro ou outra garantia equiparada, a pagar no caso de a instituição de pagamento não poder cumprir as suas obrigações financeiras.
 

@@ -12,7 +12,7 @@ d) Para as instituições a que se refere o n.º 1 do artigo 9.º, uma descriç�
 
 e) Uma descrição dos dispositivos de governo e dos mecanismos de controlo interno da instituição requerente, designadamente dos procedimentos administrativos, de gestão de riscos e contabilísticos, que demonstre que esses dispositivos de governo, mecanismos de controlo e procedimentos são proporcionados, apropriados, sólidos e suficientes;
 
-f) Uma descrição dos mecanismos de controlo interno que a instituição requerente criou para dar cumprimento às obrigações em matéria de luta contra o branqueamento de capitais e o financiamento do terrorismo previstas na Directiva 2005/60/CE e no Regulamento (CE) n.º 1781/2006 do Parlamento Europeu e do Conselho, de 15 de Novembro de 2006, relativo às informações sobre o ordenante que acompanham as transferências de fundos [([^25])](http://publications.europa.eu/resource/cellar/2644663d-dfa1-41e2-8737-08f1e06511da.0018.02/DOC_1#ntr25-L_2007319PT.01000101-E0025);
+f) Uma descrição dos mecanismos de controlo interno que a instituição requerente criou para dar cumprimento às obrigações em matéria de luta contra o branqueamento de capitais e o financiamento do terrorismo previstas na Directiva 2005/60/CE e no Regulamento (CE) n.º 1781/2006 do Parlamento Europeu e do Conselho, de 15 de Novembro de 2006, relativo às informações sobre o ordenante que acompanham as transferências de fundos ([^25^](http://publications.europa.eu/resource/cellar/8bf5a924-a173-45d9-b163-1df12d73924f.0018.03/DOC_1#E0025));
 
 g) Uma descrição da forma como estão organizadas as estruturas da instituição requerente, designadamente, se for caso disso, uma descrição da utilização prevista dos agentes e das sucursais e uma descrição das disposições em matéria de externalização, bem como da respectiva participação num sistema de pagamentos nacional ou internacional;
 
@@ -20,7 +20,7 @@ h) A identidade das pessoas que detenham, directa ou indirectamente, participaç
 
 i) A identidade dos directores e das pessoas responsáveis pela gestão da instituição de pagamento e, se for caso disso, das pessoas responsáveis pela gestão das actividades de serviços de pagamento da instituição requerente, bem como prova de que são pessoas idóneas e possuem os conhecimentos e a experiência adequados exigidos pelo Estado-Membro de origem da instituição requerente para executar serviços de pagamento;
 
-j) Se for caso disso, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na acepção da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão oficial das contas anuais e consolidadas [([^26])](http://publications.europa.eu/resource/cellar/2644663d-dfa1-41e2-8737-08f1e06511da.0018.02/DOC_1#ntr26-L_2007319PT.01000101-E0026);
+j) Se for caso disso, a identidade dos revisores oficiais de contas e das sociedades de revisores oficiais de contas, na acepção da Directiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa à revisão oficial das contas anuais e consolidadas ([^26^](http://publications.europa.eu/resource/cellar/8bf5a924-a173-45d9-b163-1df12d73924f.0018.03/DOC_1#E0026));
 
 k) A forma jurídica e os estatutos da instituição requerente;
 

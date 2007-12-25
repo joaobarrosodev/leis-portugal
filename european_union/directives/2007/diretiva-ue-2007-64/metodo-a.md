@@ -1,0 +1,3 @@
+### Método A
+
+Os fundos próprios das instituições de pagamento devem ser de montante pelo menos equivalente a 10 % das suas despesas gerais fixas do ano anterior. As autoridades competentes podem ajustar este requisito caso tenha ocorrido uma alteração significativa na actividade da instituição de pagamento desde o ano anterior. Caso a instituição de pagamento não tenha completado um ano de actividade na data do cálculo, o requisito deve ser de 10 % das despesas gerais fixas correspondentes previstas no seu plano de exploração previsional, a menos que as autoridades competentes exijam um ajustamento desse plano.

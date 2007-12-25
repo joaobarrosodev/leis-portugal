@@ -6,7 +6,7 @@ a) Em derrogação do disposto nos artigos 41.º, 42.º e 46.º, o prestador do 
 
 b) Pode ser acordado que, em derrogação do disposto no artigo 44.º, o prestador de serviços de pagamento não tenha de propor alterações das condições do contrato-quadro do modo previsto no n.º 1 do artigo 41.º;
 
-c) Pode ser acordado que, em derrogação do disposto nos artigos 47.º e 48.º, após a execução de uma operação de pagamento: i) O prestador do serviço de pagamento forneça ou disponibilize apenas uma referência que permita ao utilizador do serviço identificar a operação de pagamento, o seu montante e os respectivos encargos e/ou, no caso de várias operações de pagamento do mesmo género efectuadas ao mesmo beneficiário, apenas as informações sobre o montante total e os encargos dessas operações; ii) O prestador do serviço de pagamento não seja obrigado a prestar ou disponibilizar as informações referidas na subalínea i) se o instrumento de pagamento for utilizado de forma anónima ou se, por qualquer outro motivo, o prestador do serviço de pagamento não estiver tecnicamente em condições de o fazer. Porém, o prestador do serviço de pagamento deve dar ao ordenante a possibilidade de verificar o montante dos fundos acumulados.
+c) Pode ser acordado que, em derrogação do disposto nos artigos 47.º e 48.º, após a execução de uma operação de pagamento:
 
 i) O prestador do serviço de pagamento forneça ou disponibilize apenas uma referência que permita ao utilizador do serviço identificar a operação de pagamento, o seu montante e os respectivos encargos e/ou, no caso de várias operações de pagamento do mesmo género efectuadas ao mesmo beneficiário, apenas as informações sobre o montante total e os encargos dessas operações;
 

@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Estado-Membro de origem», um dos seguintes Estados: i) o Estado-Membro em que está situada a sede social do prestador do serviço de pagamento; ou ii) se o prestador do serviço de pagamento não tiver, ao abrigo da sua lei nacional, qualquer sede social, o Estado-Membro em que se situa a sua administração central;
+1. «Estado-Membro de origem», um dos seguintes Estados:
 
 i) o Estado-Membro em que está situada a sede social do prestador do serviço de pagamento; ou
 

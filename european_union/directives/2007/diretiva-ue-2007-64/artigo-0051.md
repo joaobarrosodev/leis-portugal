@@ -1,6 +1,6 @@
 ###### Artigo 51.º — Âmbito de aplicação
 
-1. Caso o utilizador do serviço de pagamento não seja um consumidor, as partes podem acordar em que não se aplique, no todo ou em parte, o disposto no n.º 1 do artigo 52.º, no segundo parágrafo do n.º 2 do artigo 54.º e nos artigos 59.º, 61.º, 62.º, 63.º, 66.º e 75.º As partes podem igualmente acordar num prazo diferente do fixado no artigo 58.º
+1. [**►C1**](http://publications.europa.eu/resource/celex/32007L0064R%2801%29) Caso o utilizador do serviço de pagamento não seja um consumidor, as partes podem acordar em que não se aplique, no todo ou em parte, o disposto no n.º 1 do artigo 52.º, no n.º 3 do artigo 54.º e nos artigos 59.º, 61.º, 62.º, 63.º, 66.º e 75.º **◄** As partes podem igualmente acordar num prazo diferente do fixado no artigo 58.º
 
 2. Os Estados-Membros podem prever que o artigo 83.º não se aplique caso o utilizador do serviço de pagamento não seja um consumidor.
 
