@@ -30,7 +30,7 @@ a) Aos serviços financeiros cujo preço dependa de flutuações do mercado fina
 
 — opções de compra ou de venda de qualquer dos instrumentos referidos na presente alínea, incluindo os instrumentos equivalentes que dêem origem a uma liquidação em dinheiro. Estão designadamente incluídas nesta categoria as opções sobre divisas e sobre taxas de juro.
 
-b) Às apólices de seguros de viagem e de bagagem ou apólices equivalentes de seguros a curto prazo, de duração inferior a um mês;
+b) Às apólices de seguros de viagem e de bagagem ou apólices equivalentes de seguros a curto prazo, de duração inferior a um mês.
 
 c) Aos contratos integralmente cumpridos por ambas as partes a pedido expresso do consumidor antes de este exercer o direito de rescisão.
 
@@ -50,7 +50,7 @@ O presente número não prejudica o direito a um período de reflexão em benef�
 
 6. Se o consumidor exercer o direito de rescisão, deverá notificá-lo, antes do termo do prazo, seguindo as instruções práticas que lhe tenham sido dadas nos termos do n.º 1, ponto 3), alínea d), do artigo 3.º, por meios de que possa fazer prova nos termos da legislação nacional. Considera-se que o prazo foi observado se a notificação, desde que tenha sido feita em suporte de papel ou por outro meio duradouro disponível e acessível ao destinatário, tiver sido enviada antes de terminado o prazo.
 
-7. O disposto no presente artigo não é aplicável aos contratos de crédito objecto de resolução nos termos do n.º 4 do artigo 6.º da Directiva 97/7/CE ou do artigo 7.º da Directiva 94/47/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 1994, relativa à protecção dos adquirentes quanto a certos aspectos dos contratos de aquisição de um direito de utilização a tempo parcial de bens imóveis ([^11^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0011)).
+7. O disposto no presente artigo não é aplicável aos contratos de crédito objecto de resolução nos termos do n.º 4 do artigo 6.º da Directiva 97/7/CE ou do artigo 7.º da Directiva 94/47/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 1994, relativa à protecção dos adquirentes quanto a certos aspectos dos contratos de aquisição de um direito de utilização a tempo parcial de bens imóveis ([^12^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#E0012)).
 
 Se a um contrato à distância relativo a um determinado serviço financeiro tiver sido anexado outro contrato à distância relativo a serviços financeiros prestados por um prestador ou por um terceiro com base num acordo entre o terceiro e o prestador, haverá resolução deste contrato adicional, sem qualquer penalização, desde que o consumidor exerça o direito de rescisão nos termos previstos no n.º 1 do artigo 6.º
 

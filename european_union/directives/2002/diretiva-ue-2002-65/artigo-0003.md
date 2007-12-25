@@ -50,7 +50,7 @@ g) Língua ou línguas em que são comunicados os termos do contrato, bem como a
 
 a) A existência ou inexistência de processos extrajudiciais de reclamação e de recurso acessíveis ao consumidor que é parte no contrato e, quando aqueles existam, o respectivo modo de acesso;
 
-b) A existência de fundos de garantia ou de outros sistemas de indemnização, não abrangidos pela Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^9^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0009)), nem pela Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^10^](http://publications.europa.eu/resource/cellar/dd9f898c-3da6-44c8-8f22-a1e8ec0a4802.0018.03/DOC_1#E0010)).
+b) A existência de fundos de garantia ou de outros sistemas de indemnização, não abrangidos pela Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^9^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#E0009)), nem pela Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^10^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#E0010)).
 
 2. As informações referidas no n.º 1, cujo objectivo comercial deva ser evidenciado de modo inequívoco, devem ser prestadas de maneira clara e compreensível, por qualquer forma adaptada ao meio de comunicação à distância utilizado, nomeadamente, na observância dos princípios de boa fé nas transacções comerciais e da protecção das pessoas que, como os menores, são consideradas incapazes nos termos da legislação dos Estados-Membros.
 
@@ -68,7 +68,7 @@ b) Sob reserva do acordo formal do consumidor, só têm de ser prestadas as segu
 
 — informação sobre a eventual existência de outros impostos e/ou custos que não sejam pagos através do prestador ou por ele facturados,
 
-— existência ou inexistência do direito de rescisão previsto no artigo 6.º e, quando este exista, a sua duração e condições de exercício, incluindo informações sobre o montante que o consumidor poderá ser obrigado a pagar nos termos do n.º 1 do artigo 7.º,
+— existência ou inexistência do direito de rescisão previsto no artigo 6.º e, quando este exista, a sua duração e condições de exercício, incluindo informações sobre o montante que o consumidor poderá ser obrigado a pagar nos termos do n.º 1 do artigo 7.º.
 
 O prestador deve, por um lado, informar o consumidor da possibilidade de prestação de outras informações, mediante pedido e, por outro, indicar a natureza dessas informações. Em qualquer caso, o prestador deve prestar informações completas quando cumprir as suas obrigações nos termos do artigo 5.º,
 
