@@ -58,20 +58,6 @@ experiência profissional igual ou superior a seis meses em matéria de planeame
 
 um ciclo de 32 horas de formação teórica e prática, seguido de um exame perante a Autoridade de Minas da República Checa
 
-em Itália:
-
-— geómetra («geómetra»)
-
-— técnico agrário («perito agrário»)
-
-que correspondem a ciclos de estudos técnicos secundários com uma duração total mínima de 13 anos, incluindo oito anos de escolaridade obrigatória seguidos de cinco anos de estudos secundários, dos quais três anos tenham sido orientados para a profissão, sancionados pelo respectivo exame e completados:
-
-i) no caso do geómetra, por um estágio prático de pelo menos dois anos num instituto profissional, ou por uma experiência profissional de cinco anos
-
-ii) no caso dos técnicos agrários, pela realização de um estágio prático de pelo menos dois anos,
-
-seguidos de um exame estatal
-
 na Letónia:
 
 — auxiliar de condutor de locomotivas do sector ferroviário [«vilces līdzekļa vadītāja (mašīnista) palīgs»]

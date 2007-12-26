@@ -22,11 +22,9 @@ na Alemanha:
 
 — mecânico dentário («Zahntechniker»)
 
-— técnico de ligaduras («Bandagist»)
+— técnico ortopédico («Orthopädietechniker»)
 
 — mecânico de próteses auditivas («Hörgeräte-Akustiker»)
-
-— mecânico ortopédico («Orthopädiemechaniker»)
 
 — sapateiro ortopédico («Orthopädieschuhmacher»)
 

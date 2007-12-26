@@ -19,7 +19,7 @@
 | Latvija | Farmaceita diploms | Universitātes tipa augstskola |  | 1 de Maio de 2004 |
 | Lietuva | Aukštojo mokslo diplomas, nurodantis suteiktą vaistininko profesinę kvalifikaciją | Universitetas |  | 1 de Maio de 2004 |
 | Luxembourg | Diplôme d'Etat de pharmacien | Jury d'examen d'Etat + visa du ministre de l'éducation nationale |  | 1 de Outubro de 1987 |
-| Magyarország | Okleveles gyógyszerész oklevél (magister pharmaciae, röv: mag. Pharm) | EG Egyetem |  | 1 de Maio de 2004 |
+| Magyarország | Okleveles gyógyszerész oklevél (magister pharmaciae, röv: mag. Pharm) | [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) Egyetem**◄** |  | 1 de Maio de 2004 |
 | Malta | Lawrja fil-farmaċija | Universita’ ta' Malta |  | 1 de Maio de 2004 |
 | Nederland | Getuigschrift van met goed gevolg afgelegd apothekersexamen | Faculteit Farmacie |  | 1 de Outubro de 1987 |
 | Österreich | Staatliches Apothekerdiplom | Bundesministerium für Arbeit, Gesundheit und Soziales |  | 1 de Outubro de 1994 |

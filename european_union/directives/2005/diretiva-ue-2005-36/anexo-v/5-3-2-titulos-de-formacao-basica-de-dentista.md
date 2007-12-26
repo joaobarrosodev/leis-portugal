@@ -6,7 +6,7 @@
 | [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |  |  |  |
 | България | Диплома за висше образование на образователно-квалификационна степен «Магистър» по «Дентална медицина» с професионална квалификация «Магистър-лекар по дентална медицина» | Факултет по дентална медицина към Медицински университет |  | Лекар по дентална медицина | 1 de Janeiro de 2007 |
 | [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |  |
-| Česká republika | Diplom o ukončení studia ve studijním programu zubní lékařství (doktor) | Lékařská fakulta univerzity v České republice | Vysvědčení o státní rigorózní zkoušce | Zubní lékař | 1 de Maio de 2004 |
+| Česká republika | Diplom o ukončení studia ve studijním programu zubní lékařství [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) (doktor zubního lékařství, MDDr.)**◄** | Lékařská fakulta univerzity v České republice | Vysvědčení o státní rigorózní zkoušce | Zubní lékař | 1 de Maio de 2004 |
 | Danmark | Bevis for tandlægeeksamen (odontologisk kandidateksamen) | Tandlægehøjskolerne, Sundhedsvidenskabeligt universitetsfakultet | Autorisation som tandlæge, udstedt af Sundhedsstyrelsen | Tandlæge | 28 de Janeiro de 1980 |
 | Deutschland | Zeugnis über die Zahnärztliche Prüfung | Zuständige Behörden |  | Zahnarzt | 28 de Janeiro de 1980 |
 | Eesti | Diplom hambaarstiteaduse õppekava läbimise kohta | Tartu Ülikool |  | Hambaarst | 1 de Maio de 2004 |

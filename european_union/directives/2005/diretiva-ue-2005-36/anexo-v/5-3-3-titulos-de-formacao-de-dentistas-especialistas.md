@@ -26,7 +26,7 @@
 | Sverige | Bevis om specialistkompetens i tandreglering | Socialstyrelsen | 1 de Janeiro de 1994 |
 | United Kingdom | Certificate of Completion of specialist training in orthodontics | Competent authority recognised for this purpose | 28 de Janeiro de 1980 |
 
-| Cirurgia oral |  |  |  |
+| [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) Cirurgia da boca**◄** |  |  |  |
 | --- | --- | --- | --- |
 | País | Título de formação | Organismo que concede o título de formação | Data de referência |
 | [▼M1](http://publications.europa.eu/resource/celex/32006L0100) |  |  |  |

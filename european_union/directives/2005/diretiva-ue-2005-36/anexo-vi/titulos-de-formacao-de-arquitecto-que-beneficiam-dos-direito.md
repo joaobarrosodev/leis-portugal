@@ -1,4 +1,4 @@
-### 6. Títulos de formação de arquitecto que beneficiam dos direitos adquiridos ao abrigo do n.º 1 do artigo 49.º
+### Títulos de formação de arquitecto que beneficiam dos direitos adquiridos ao abrigo do n.º 1 do artigo 49.º
 
 | País | Título de formação | Ano académico de referência |
 | --- | --- | --- |

@@ -16,7 +16,7 @@ As seguintes formações regulamentadas:
 
 — As formações regulamentadas orientadas para o exercício das profissões de assistente técnico [«technische(r) Assistent(in)»] e assistente comercial [«kaufmännische(r) Assistent(in)»] e das profissões de carácter social («soziale Berufe»), bem como da profissão de professor diplomado de respiração, fala e voz [«staatlich geprüfte(r) Atem-, Sprech- und Stimmlehrer(in)»], com uma duração total mínima de 13 anos, que pressupõem a conclusão do primeiro nível de estudos secundários («mittlerer Bildungsabschluss») e que incluem:
 
-i) pelo menos, três anos ([^29^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#E0029)) de formação profissional numa escola especializada («Fachschule»), sancionada por um exame, eventualmente complementada por um ciclo de especialização de um ou dois anos, sancionado por um exame, ou
+i) pelo menos, três anos ([^29^](http://publications.europa.eu/resource/cellar/f695d3f9-8fb9-499f-8fba-d8ae353efa3a.0017.03/DOC_1#E0029)) de formação profissional numa escola especializada («Fachschule»), sancionada por um exame, eventualmente complementada por um ciclo de especialização de um ou dois anos, sancionado por um exame, ou
 
 ii) pelo menos, dois anos e meio de formação numa escola especializada («Fachschule»), sancionada por um exame e complementada por uma prática profissional de, pelo menos, seis meses ou por um estágio profissional de, pelo menos, seis meses num estabelecimento reconhecido, ou
 
@@ -30,11 +30,17 @@ As autoridades alemãs comunicarão à Comissão e aos outros Estados-Membros a 
 
 Nos Países Baixos:
 
-— Ciclos de formação regulamentados com uma duração total mínima de 15 anos, ou seja, conclusão com êxito de oito anos de ensino primário, seguidos de quatro anos de ensino secundário geral médio («MAVO»), de ensino profissional preparatório («VBO») ou de ensino geral secundário de nível superior, completados por três ou quatro anos de formação num estabelecimento de ensino secundário profissional («MBO»), sancionados por um exame.
+As formações regulamentadas que correspondem ao nível de qualificação 3 ou 4 do registo central nacional de formação profissional estabelecido pela lei sobre a educação e o ensino profissional ou das formações mais antigas cujo nível é equiparado a esses níveis de qualificação.
 
-— Ciclos de formação regulamentados com uma duração total mínima de 16 anos, ou seja, conclusão com êxito de oito anos de ensino primário, seguidos, pelo menos, de quatro anos de ensino profissional preparatório («VBO») ou de ensino geral secundário de nível superior, completados por, pelo menos, quatro anos de formação profissional segundo o sistema de aprendizagem, incluindo, pelo menos, um dia por semana de ensino teórico num estabelecimento de ensino e, no resto da semana, uma formação prática num centro de formação prática ou numa empresa, sancionados por um exame final de segundo ou terceiro nível.
+Os níveis 3 e 4 da estrutura de qualificação correspondem às descrições seguintes:
 
-As autoridades neerlandesas comunicarão à Comissão e aos outros Estados-Membros a lista dos ciclos de formação abrangidos pelo presente anexo.
+— Nível 3: Responsabilidade pela aplicação e a combinação de procedimentos normalizados. Combinação ou concepção de procedimentos em função das actividades de organização ou de preparação do trabalho. Aptidão para justificar essas actividades perante os colegas (sem elo hierárquico). Responsabilidade hierárquica pelo controlo e pelo acompanhamento da aplicação por terceiros de procedimentos normalizados ou automatizados de rotina. Trata-se, na maioria dos casos, de competências e conhecimentos profissionais.
+
+— Nível 4: Responsabilidade pela execução das tarefas atribuídas, bem como pela combinação ou concepção de novos procedimentos. Aptidão para justificar essas actividades perante os colegas (sem elo hierárquico). Responsabilidade hierárquica explícita pelo planeamento e/ou a administração e/ou a organização e/ou o desenvolvimento do ciclo de produção. Trata-se de competências e conhecimentos especializados e/ou independentes da profissão.
+
+Os dois níveis correspondem a ciclos de estudos regulamentados com uma duração total mínima de 15 anos, ou seja, conclusão com êxito de oito anos de ensino básico, seguidos de quatro anos de ensino profissional preparatório médio («VMBO»), completados pelo menos por três anos de formação de nível 3 ou 4 num estabelecimento de ensino médio profissional («MBO»), sancionados por um exame. [A duração da formação profissional média pode ser reduzida de três para dois anos, se o interessado dispuser de qualificações que dêem acesso à universidade (14 anos de formação prévia) ou ao ensino profissional superior (13 anos de formação prévia).]
+
+As autoridades neerlandesas comunicarão à Comissão e aos outros Estados-Membros a lista das formações abrangidas pelo presente anexo.
 
 Na Áustria:
 

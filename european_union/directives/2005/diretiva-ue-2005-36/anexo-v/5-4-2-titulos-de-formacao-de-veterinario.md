@@ -8,7 +8,7 @@
 | [▼B](http://publications.europa.eu/resource/celex/32005L0036) |  |  |  |  |
 | Česká republika | — Diplom o ukončení studia ve studijním programu veterinární lékařství (doktor veterinární medicíny, MVDr.) — Diplom o ukončení studia ve studijním programu veterinární hygiena a ekologie (doktor veterinární medicíny, MVDr.) | Veterinární fakulta univerzity v České republice |  | 1 de Maio de 2004 |
 | Danmark | Bevis for bestået kandidateksamen i veterinærvidenskab | Kongelige Veterinær- og Landbohøjskole |  | 21 de Dezembro de 1980 |
-| Deutschland | Zeugnis über das Ergebnis des Dritten Abscnitts der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung | Der Vorsitzende des Prüfungsausschusses für die Tierärztliche Prüfung einer Universität oder Hochschule |  | 21 de Dezembro de 1980 |
+| Deutschland | Zeugnis über das Ergebnis [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29) des Dritten Abschnitts**◄** der Tierärztlichen Prüfung und das Gesamtergebnis der Tierärztlichen Prüfung | Der Vorsitzende des Prüfungsausschusses für die Tierärztliche Prüfung einer Universität oder Hochschule |  | 21 de Dezembro de 1980 |
 | Eesti | Diplom: täitnud veterinaarmeditsiini õppekava | Eesti Põllumajandusülikool |  | 1 de Maio de 2004 |
 | Ελλάς | Πτυχίo Κτηvιατρικής | Πανεπιστήμιο Θεσσαλονίκης και Θεσσαλίας |  | 1 de Janeiro de 1981 |
 | España | Título de Licenciado en Veterinaria | — Ministerio de Educación y Cultura — El rector de una universidad |  | 1 de Janeiro de 1986 |

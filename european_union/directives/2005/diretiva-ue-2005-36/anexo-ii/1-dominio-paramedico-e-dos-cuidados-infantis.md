@@ -4,9 +4,9 @@ As formações de:
 
 na Alemanha:
 
-— enfermeiro(a) puericultor(a) («Kinderkrankenschwester/Kinderkrankenpfleger»)
+— enfermeiro/a puericultor/a e em saúde infantil e pediátrica («Gesundheits- und Kinderkrankenpfleger/in»)
 
-— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/073cdea4-7056-4a11-be6d-fdeea2993006.0016.03/DOC_1#E0028))
+— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/f695d3f9-8fb9-499f-8fba-d8ae353efa3a.0017.03/DOC_1#E0028))
 
 — terapeuta do trabalho/ergoterapeuta («Beschäftigungs- und Arbeitstherapeut/Ergotherapeut»)
 
@@ -30,9 +30,9 @@ na Alemanha:
 
 — técnico de farmácia («Pharmazieingenieur»), com formação adquirida antes de 31 de Março de 1994 na antiga República Democrática Alemã ou no território dos novos Länder
 
-— enfermeiro(a) psiquiátrico(a) [«Psychiatrische(r) Krankenschwester/Krankenpfleger»]
-
 — terapeuta da fala [«Sprachtherapeut(in)»]
+
+— enfermeiro de cuidados geriátricos («Altenpflegerin und Altenpfleger»
 
 que corresponde a um ciclo de estudos e de formação com uma duração total mínima de treze anos, dos quais:
 
@@ -104,11 +104,11 @@ no Luxemburgo:
 
 — assistente técnico(a) de cirurgia [«assistant(e) technique médical(e) en chirurgie»]
 
-— enfermeiro(a) puericultor(a) («infirmier/ière puériculteur/trice»)
+— enfermeiro/a de pediatria («infirmier/ère en pédiatrie»)
 
-— enfermeiro(a) anestesista («infirmier/ière anesthésiste»)
+— enfermeiro/a de anestesia e reanimação («infirmier/ère en anesthésie et en réanimation»)
 
-— massagista diplomado(a) [«masseur/euse diplômé(e)»]
+— massagista («masseur»)
 
 — educador(a) («éducateur/trice»)
 
@@ -130,7 +130,11 @@ na Áustria:
 
 — formação de base específica para enfermeiros puericultores e especializados no tratamento de adolescentes («spezielle Grundausbildung in der Kinder- und Jugendlichenpflege»)
 
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de 13 anos, incluindo pelo menos 10 anos de ensino escolar geral e três anos de ensino profissional numa escola de enfermagem, sancionado pela aprovação num exame para a obtenção do diploma
+
 — formação de base específica para enfermeiros psiquiátricos («spezielle Grundausbildung in der psychiatrischen Gesundheits- und Krankenpflege»)
+
+que corresponde a um ciclo de estudos e de formação com uma duração total mínima de 13 anos, incluindo pelo menos 10 anos de ensino escolar geral e três anos de ensino profissional numa escola de enfermagem, sancionado pela aprovação num exame para a obtenção do diploma
 
 — óptico-optometrista de lentes de contacto («Kontaktlinsenoptiker»)
 
