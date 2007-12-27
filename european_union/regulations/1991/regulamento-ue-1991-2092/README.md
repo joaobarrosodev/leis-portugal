@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-07-22 | Regulamento (CEE) nº 2092/91 do Conselho, de 24 de Junho de 1991 |
 | 2007-12-01 | leis-portugal (ato por identificar) |
+| 2007-12-27 | leis-portugal (ato por identificar) |
