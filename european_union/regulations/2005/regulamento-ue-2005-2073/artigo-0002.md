@@ -18,9 +18,9 @@ f) «Período de vida útil»: o período correspondente ao intervalo de tempo q
 
 g) «Alimentos prontos para consumo»: alimentos destinados pelo produtor ou fabricante ao consumo humano directo, sem necessidade de cozedura ou outra transformação, eficazes para eliminar ou reduzir para um nível aceitável os microrganismos perigosos;
 
-h) «Alimentos destinados a lactentes»: alimentos especificamente destinados a lactentes, conforme definidos na Directiva 91/321/CEE da Comissão ([^14^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#E0014));
+h) «Alimentos destinados a lactentes»: alimentos especificamente destinados a lactentes, conforme definidos na Directiva 91/321/CEE da Comissão ([^14^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0014));
 
-i) «Alimentos destinados a fins medicinais específicos»: alimentos dietéticos destinados a fins medicinais específicos, conforme definidos na Directiva 1999/21/CE da Comissão ([^15^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#E0015));
+i) «Alimentos destinados a fins medicinais específicos»: alimentos dietéticos destinados a fins medicinais específicos, conforme definidos na Directiva 1999/21/CE da Comissão ([^15^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#E0015));
 
 j) «Amostra»: conjunto constituído por uma ou várias unidades ou por uma porção de matéria seleccionadas por diversos meios numa população ou numa grande quantidade de matéria, destinado a proporcionar informação sobre uma dada característica da população ou matéria estudada e a constituir a base de uma decisão relativa à população ou matéria em questão ou ao processo que lhe deu origem;
 

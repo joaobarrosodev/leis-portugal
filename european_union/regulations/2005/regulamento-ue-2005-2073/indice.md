@@ -56,34 +56,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 1. (Rectificação: JO L 226 de 25.6.2004, p. 3).
+> ([^1^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0001)) JO L 139 de 30.4.2004, p. 1. (Rectificação: JO L 226 de 25.6.2004, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0002)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^2^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0002)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0003)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0004)) SANCO/1252/2001 *Discussion paper on strategy for setting microbiological criteria for foodstuffs in Community legislation*, p. 34.
+> ([^4^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0004)) SANCO/1252/2001 *Discussion paper on strategy for setting microbiological criteria for foodstuffs in Community legislation*, p. 34.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0005)) JO L 62 de 15.3.1993, p. 49. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 445/2004 da Comissão (JO L 72 de 11.3.2004, p. 60).
+> ([^5^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0005)) JO L 62 de 15.3.1993, p. 49. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 445/2004 da Comissão (JO L 72 de 11.3.2004, p. 60).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0006)) JO L 157 de 30.4.2004, p. 33. Rectificação no JO L 195 de 2.6.2004, p. 12.
+> ([^6^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0006)) JO L 157 de 30.4.2004, p. 33. Rectificação no JO L 195 de 2.6.2004, p. 12.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0007)) JO L 13 de 21.1.1993, p. 11.
+> ([^7^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0007)) JO L 13 de 21.1.1993, p. 11.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0008)) JO L 165 de 21.6.2001, p. 48. Decisão alterada pela Decisão 2004/379/CE (JO L 144 de 30.4.2004, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0008)) JO L 165 de 21.6.2001, p. 48. Decisão alterada pela Decisão 2004/379/CE (JO L 144 de 30.4.2004, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0009)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
+> ([^9^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0009)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0010)) JO L 325 de 12.12.2003, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0010)) JO L 325 de 12.12.2003, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0011)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
+> ([^11^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0011)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0012)) JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83.
+> ([^12^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0012)) JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0013)) JO L 229 de 30.8.1980, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0013)) JO L 229 de 30.8.1980, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0014)) JO L 175 de 4.7.1991, p. 35.
+> ([^14^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0014)) JO L 175 de 4.7.1991, p. 35.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0015)) JO L 91 de 7.4.1999, p. 29.
+> ([^15^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0015)) JO L 91 de 7.4.1999, p. 29.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/d6c6d19c-8a55-46f3-9c98-f03ff2ba013a.0017.03/DOC_1#src.E0034)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos procedimentos do HACCP ou das boas práticas de higiene no processamento.
+> ([^16^](http://publications.europa.eu/resource/cellar/41ae5245-3124-4cc1-9239-c740bc24c32a.0017.03/DOC_1#src.E0035)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
