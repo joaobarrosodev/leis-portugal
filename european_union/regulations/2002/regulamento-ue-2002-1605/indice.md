@@ -722,42 +722,42 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0001)) JO C 96 E de 27.3.2001, p. 1, e JO C 103 E de 30.4.2002, p. 292.
+> ([^1^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0001)) JO C 96 E de 27.3.2001, p. 1, e JO C 103 E de 30.4.2002, p. 292.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0002)) JO C 153 E de 27.6.2002, p. 236.
+> ([^2^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0002)) JO C 153 E de 27.6.2002, p. 236.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0003)) JO C 162 de 5.6.2001, p. 1, e JO C 92 de 17.4.2002, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0003)) JO C 162 de 5.6.2001, p. 1, e JO C 92 de 17.4.2002, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0004)) JO C 260 de 17.9.2001, p. 42.
+> ([^4^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0004)) JO C 260 de 17.9.2001, p. 42.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0005)) JO L 356 de 31.12.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, CECA, Euratom) n.º 762/2001 (JO L 111 de 20.4.2001, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0005)) JO L 356 de 31.12.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, CECA, Euratom) n.º 762/2001 (JO L 111 de 20.4.2001, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0006)) JO L 161 de 26.6.1999, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0006)) JO L 161 de 26.6.1999, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0007)) JO L 198 de 21.7.2001, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0007)) JO L 198 de 21.7.2001, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0008)) JO L 281 de 23.11.1995, p. 31. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) nº 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0008)) JO L 281 de 23.11.1995, p. 31. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) nº 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0009)) JO L 8 de 12.1.2001, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0009)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0010)) JO L 11 de 16.1.2003, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0010)) JO L 11 de 16.1.2003, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
+> ([^11^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0012)) JO L 209 de 11.8.2005, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) nº 320/2006 (JO L 58 de 28.2.2006, p. 42).
+> ([^12^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0012)) JO L 209 de 11.8.2005, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) nº 320/2006 (JO L 58 de 28.2.2006, p. 42).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0013)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) nº 1405/2006 (JO C 265 de 26.9.2006, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0013)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) nº 1405/2006 (JO C 265 de 26.9.2006, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0014)) Regulamento (CE) n.º 1290/2005 (JO L 209 de 11.8.2005, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0015)) Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional (JO L 210 de 31.7.2006, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0015)) Regulamento (CE) n.º 1080/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Europeu de Desenvolvimento Regional (JO L 210 de 31.7.2006, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0016)) Regulamento (CE) n.º 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Social Europeu (JO L 210 de 31.7.2006, p. 12).
+> ([^16^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0016)) Regulamento (CE) n.º 1081/2006 do Parlamento Europeu e do Conselho, de 5 de Julho de 2006, relativo ao Fundo Social Europeu (JO L 210 de 31.7.2006, p. 12).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0017)) Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, que institui o Fundo de Coesão (JO L 210 de 31.7.2006, p. 79).
+> ([^17^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0017)) Regulamento (CE) n.º 1084/2006 do Conselho, de 11 de Julho de 2006, que institui o Fundo de Coesão (JO L 210 de 31.7.2006, p. 79).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0018)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
+> ([^18^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0018)) Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas (JO L 223 de 15.8.2006, p. 1).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0019)) JO L 210 de 31.7.2006, p. 82.
+> ([^19^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0019)) JO L 210 de 31.7.2006, p. 82.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#src.E0020)) JO L 310 de 9.11.2006, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#src.E0020)) JO L 310 de 9.11.2006, p. 1.

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-09-16 | Regulamento (CE, Euratom) N.° 1605/2002 do Conselho, de 25 de Junho de 2002 |
 | 2007-01-01 | REGULAMENTO (CE, EURATOM) N. o 1995/2006 |
+| 2007-12-27 | REGULAMENTO (CE) N. o 1525/2007 |

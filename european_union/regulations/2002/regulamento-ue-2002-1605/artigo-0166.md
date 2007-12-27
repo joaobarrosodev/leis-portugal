@@ -16,9 +16,9 @@ Os contratos e convenções específicos relativos à auditoria e à avaliação
 
 3. O disposto no n.º 2 não é aplicável aos programas plurianuais no que se refere:
 
-— aos elementos de cooperação transfronteiras, desenvolvimento regional, desenvolvimento dos recursos humanos e desenvolvimento rural do Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) ([^19^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0019));
+— aos elementos de cooperação transfronteiras, desenvolvimento regional, desenvolvimento dos recursos humanos e desenvolvimento rural do Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) ([^19^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0019));
 
-— aos elementos de cooperação transfronteiras do Regulamento (CE) n.º 1638/2006 do Parlamento Europeu e do Conselho de 24 de Outubro de 2006, que estabelece disposições gerais relativas à criação do Instrumento Europeu de Vizinhança e Parceria ([^20^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0020));
+— aos elementos de cooperação transfronteiras do Regulamento (CE) n.º 1638/2006 do Parlamento Europeu e do Conselho de 24 de Outubro de 2006, que estabelece disposições gerais relativas à criação do Instrumento Europeu de Vizinhança e Parceria ([^20^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0020));
 
 Nestes casos, são aplicáveis as seguintes regras:
 

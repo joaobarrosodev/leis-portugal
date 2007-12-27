@@ -2,165 +2,88 @@ de 25 de Junho de 2002
 
 que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias
 
-PARTE I DISPOSIÇÕES COMUNS …
-
-TÍTULO I OBJECTO …
-
-TÍTULO II PRINCÍPIOS ORÇAMENTAIS …
-
-*Capítulo 1* *Princípios da unicidade e da verdade orçamental* …
-
-*Capítulo 2* *Princípio da anualidade* …
-
-*Capítulo 3* *Princípio do equilíbrio* …
-
-*Capítulo 4* *Princípio da unidade de conta* …
-
-*Capítulo 5* *Princípio da universalidade* …
-
-*Capítulo 6* *Princípio da especificação* …
-
-*Capítulo 7* *Princípio da boa gestão financeira* …
-
-*Capítulo 8* *Princípio da transparência* …
-
-TÍTULO III ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO …
-
-*Capítulo 1* *Elaboração do orçamento* …
-
-*Capítulo 2* *Estrutura e apresentação do orçamento* …
-
-TÍTULO IV EXECUÇÃO DO ORÇAMENTO …
-
-*Capítulo 1* *Disposições gerais* …
-
-*Capítulo 2* *Modalidades de execução* …
-
-*Capítulo 3* *Intervenientes financeiros* …
-
-Secção 1 Princípio da separação de funções …
-
-Secção 2 O gestor orçamental …
-
-Secção 3 O contabilista …
-
-Secção 4 O gestor de fundos para adiantamentos …
-
-*Capítulo 4* *Responsabilidade dos intervenientes financeiros* …
-
-Secção 1 Regras gerais …
-
-Secção 2 Regras aplicáveis aos gestores orçamentais delegados e subdelegados …
-
-Secção 3 Regras aplicáveis aos contabilistas e gestores de fundos para adiantamentos …
-
-*Capítulo 5* *Operações associadas às receitas* …
-
-Secção 1 Colocação à disposição de recursos próprios…
-
-Secção 2 Previsão de créditos …
-
-Secção 3 Apuramento de créditos …
-
-Secção 4 Emissão das ordens de cobrança …
-
-Secção 5 Cobrança …
-
-*Capítulo 6* *Operações associadas às despesas* …
-
-Secção 1 Autorização das despesas …
-
-Secção 2 Liquidação das despesas …
-
-Secção 3 Emissão de ordens de pagamento …
-
-Secção 4 Pagamento das despesas …
-
-Secção 5 Prazos das operações associadas às despesas …
-
-*Capítulo 7* *Sistemas informáticos* …
-
-*Capítulo 8* *O auditor interno* …
-
-TÍTULO V ADJUDICAÇÃO DE CONTRATOS PÚBLICOS …
-
-*Capítulo 1* *Disposições gerais* …
-
-Secção 1 Âmbito de aplicação e princípios de atribuição …
-
-Secção 2 Publicação …
-
-Secção 3 Procedimentos de adjudicação dos contratos …
-
-Secção 4 Garantias e controlo …
-
-*Capítulo 2* *Disposições aplicáveis aos contratos celebrados pelas instituições comunitárias por sua própria conta* …
-
-TÍTULO VI SUBVENÇÕES …
-
-*Capítulo 1* *Âmbito e modalidades das subvenções* …
-
-*Capítulo 2* *Princípios* …
-
-*Capítulo 3* *Procedimento de atribuição* …
-
-*Capítulo 4* *Pagamento e controlo* …
-
-*Capítulo 5* *Execução* …
-
-TÍTULO VII PRESTAÇÃO DE CONTAS E CONTABILIDADE …
-
-*Capítulo 1* *Prestação de contas* …
-
-*Capítulo 2* *Informação orçamental durante a execução*
-
-*Capítulo 3* *Contabilidade* …
-
-Secção 1 Disposições comuns …
-
-Secção 2 Contabilidade geral …
-
-Secção 3 Contabilidade orçamental …
-
-*Capítulo 4* *Inventário do imobilizado* …
-
-TÍTULO VIII CONTROLO EXTERNO E QUITAÇÃO …
-
-*Capítulo 1* *Controlo externo* …
-
-*Capítulo 2* *Quitação* …
-
-PARTE II DISPOSIÇÕES ESPECÍFICAS …
-
-TÍTULO I FUNDO EUROPEU AGRÍCOLA DE GARANTIA …
-
-TÍTULO II FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU PARA AS PESCAS E FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL …
-
-TÍTULO III INVESTIGAÇÃO …
-
-TÍTULO IV ACÇÕES EXTERNAS …
-
-*Capítulo 1* *Disposições gerais* …
-
-*Capítulo 2* *Execução das acções* …
-
-*Capítulo 3* *Adjudicação de contratos* …
-
-*Capítulo 4* *Subvenções* …
-
-*Capítulo 5* *Verificação das contas* …
-
-TÍTULO V SERVIÇOS E ORGANISMOS EUROPEUS …
-
-TÍTULO VI DOTAÇÕES ADMINISTRATIVAS …
-
-TÍTULO VII PERITOS …
-
-PARTE III DISPOSIÇÕES TRANSITÓRIAS E FINAIS …
-
-TÍTULO I DISPOSIÇÕES TRANSITÓRIAS …
-
-TÍTULO II DISPOSIÇÕES FINAIS …
+| ÍNDICE |  |
+| --- | --- |
+| PARTE I | DISPOSIÇÕES COMUNS … |
+| TÍTULO I | OBJECTO … |
+| TÍTULO II | PRINCÍPIOS ORÇAMENTAIS … |
+| *Capítulo 1* | *Princípios da unicidade e da verdade orçamental* … |
+| *Capítulo 2* | *Princípio da anualidade* … |
+| *Capítulo 3* | *Princípio do equilíbrio* … |
+| *Capítulo 4* | *Princípio da unidade de conta* … |
+| *Capítulo 5* | *Princípio da universalidade* … |
+| *Capítulo 6* | *Princípio da especificação* … |
+| *Capítulo 7* | *Princípio da boa gestão financeira* … |
+| *Capítulo 8* | *Princípio da transparência* … |
+| TÍTULO III | ELABORAÇÃO E ESTRUTURA DO ORÇAMENTO … |
+| *Capítulo 1* | *Elaboração do orçamento* … |
+| *Capítulo 2* | *Estrutura e apresentação do orçamento* … |
+| TÍTULO IV | EXECUÇÃO DO ORÇAMENTO … |
+| *Capítulo 1* | *Disposições gerais* … |
+| *Capítulo 2* | *Modalidades de execução* … |
+| *Capítulo 3* | *Intervenientes financeiros* … |
+| Secção 1 | Princípio da separação de funções … |
+| Secção 2 | O gestor orçamental … |
+| Secção 3 | O contabilista … |
+| Secção 4 | O gestor de fundos para adiantamentos … |
+| *Capítulo 4* | *Responsabilidade dos intervenientes financeiros* … |
+| Secção 1 | Regras gerais … |
+| Secção 2 | Regras aplicáveis aos gestores orçamentais delegados e subdelegados … |
+| Secção 3 | Regras aplicáveis aos contabilistas e gestores de fundos para adiantamentos … |
+| *Capítulo 5* | *Operações associadas às receitas* … |
+| Secção 1 | Colocação à disposição de recursos próprios… |
+| Secção 2 | Previsão de créditos … |
+| Secção 3 | Apuramento de créditos … |
+| Secção 4 | Emissão das ordens de cobrança … |
+| Secção 5 | Cobrança … |
+| *Capítulo 6* | *Operações associadas às despesas* … |
+| Secção 1 | Autorização das despesas … |
+| Secção 2 | Liquidação das despesas … |
+| Secção 3 | Emissão de ordens de pagamento … |
+| Secção 4 | Pagamento das despesas … |
+| Secção 5 | Prazos das operações associadas às despesas … |
+| *Capítulo 7* | *Sistemas informáticos* … |
+| *Capítulo 8* | *O auditor interno* … |
+| TÍTULO V | ADJUDICAÇÃO DE CONTRATOS PÚBLICOS … |
+| *Capítulo 1* | *Disposições gerais* … |
+| Secção 1 | Âmbito de aplicação e princípios de atribuição … |
+| Secção 2 | Publicação … |
+| Secção 3 | Procedimentos de adjudicação dos contratos … |
+| Secção 4 | Garantias e controlo … |
+| *Capítulo 2* | *Disposições aplicáveis aos contratos celebrados pelas instituições comunitárias por sua própria conta* … |
+| TÍTULO VI | SUBVENÇÕES … |
+| *Capítulo 1* | *Âmbito e modalidades das subvenções* … |
+| *Capítulo 2* | *Princípios* … |
+| *Capítulo 3* | *Procedimento de atribuição* … |
+| *Capítulo 4* | *Pagamento e controlo* … |
+| *Capítulo 5* | *Execução* … |
+| TÍTULO VII | PRESTAÇÃO DE CONTAS E CONTABILIDADE … |
+| *Capítulo 1* | *Prestação de contas* … |
+| *Capítulo 2* | *Informação orçamental durante a execução* |
+| *Capítulo 3* | *Contabilidade* … |
+| Secção 1 | Disposições comuns … |
+| Secção 2 | Contabilidade geral … |
+| Secção 3 | Contabilidade orçamental … |
+| *Capítulo 4* | *Inventário do imobilizado* … |
+| TÍTULO VIII | CONTROLO EXTERNO E QUITAÇÃO … |
+| *Capítulo 1* | *Controlo externo* … |
+| *Capítulo 2* | *Quitação* … |
+| PARTE II | DISPOSIÇÕES ESPECÍFICAS … |
+| TÍTULO I | FUNDO EUROPEU AGRÍCOLA DE GARANTIA … |
+| TÍTULO II | FUNDOS ESTRUTURAIS, FUNDO DE COESÃO, FUNDO EUROPEU PARA AS PESCAS E FUNDO EUROPEU AGRÍCOLA DE DESENVOLVIMENTO RURAL … |
+| TÍTULO III | INVESTIGAÇÃO … |
+| TÍTULO IV | ACÇÕES EXTERNAS … |
+| *Capítulo 1* | *Disposições gerais* … |
+| *Capítulo 2* | *Execução das acções* … |
+| *Capítulo 3* | *Adjudicação de contratos* … |
+| *Capítulo 4* | *Subvenções* … |
+| *Capítulo 5* | *Verificação das contas* … |
+| TÍTULO V | SERVIÇOS E ORGANISMOS EUROPEUS … |
+| TÍTULO VI | DOTAÇÕES ADMINISTRATIVAS … |
+| TÍTULO VII | PERITOS … |
+| PARTE III | DISPOSIÇÕES TRANSITÓRIAS E FINAIS … |
+| TÍTULO I | DISPOSIÇÕES TRANSITÓRIAS … |
+| TÍTULO II | DISPOSIÇÕES FINAIS … |
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
@@ -168,15 +91,15 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta o Tratado que institui a Comunidade Europeia da Energia Atómica e, nomeadamente, o seu artigo 183.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0002)),
 
-Tendo em conta o parecer do Tribunal de Contas ([^3^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Tribunal de Contas ([^3^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0004)),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0004)),
 
-(1) Uma vez que o contexto em que foi aprovado o Regulamento Financeiro, de 21 de Dezembro de 1977, aplicável ao orçamento geral das Comunidades Europeias ([^5^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0005)) sofreu consideráveis alterações, nomeadamente na sequência do enquadramento do orçamento pelas perspectivas financeiras e da evolução institucional, bem como dos sucessivos alargamentos, o referido regulamento foi por diversas vezes substancialmente alterado. A fim de ter em conta, em especial, as exigências de simplificação legislativa e administrativa, bem como um maior rigor na gestão das finanças comunitárias, torna-se necessário, por uma questão de clareza, proceder a uma reformulação do Regulamento Financeiro de 21 de Dezembro de 1977.
+(1) Uma vez que o contexto em que foi aprovado o Regulamento Financeiro, de 21 de Dezembro de 1977, aplicável ao orçamento geral das Comunidades Europeias ([^5^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0005)) sofreu consideráveis alterações, nomeadamente na sequência do enquadramento do orçamento pelas perspectivas financeiras e da evolução institucional, bem como dos sucessivos alargamentos, o referido regulamento foi por diversas vezes substancialmente alterado. A fim de ter em conta, em especial, as exigências de simplificação legislativa e administrativa, bem como um maior rigor na gestão das finanças comunitárias, torna-se necessário, por uma questão de clareza, proceder a uma reformulação do Regulamento Financeiro de 21 de Dezembro de 1977.
 
 (2) O presente regulamento deve limitar-se a enunciar os grandes princípios e regras de base que regem o conjunto do domínio orçamental abrangido pelo Tratado, devendo as disposições de aplicação ser remetidas para um regulamento que instituirá as normas de execução, por forma a assegurar uma melhor hierarquia das normas e a melhorar a legibilidade do Regulamento Financeiro. Por conseguinte, importa habilitar a Comissão a aprovar as normas de execução.
 
@@ -258,7 +181,7 @@ Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publicatio
 
 (41) No que diz respeito às dotações do FEOGA e às dotações administrativas, afigura-se necessário prever a possibilidade de autorizações antecipadas a partir de 15 de Novembro do ano que precede o exercício em causa.
 
-(42) No que diz respeito aos fundos estruturais, é conveniente manter o reembolso de pagamentos por conta e a reconstituição de dotações nas condições previstas na declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0006)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1447/2001 ([^7^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0007)).
+(42) No que diz respeito aos fundos estruturais, é conveniente manter o reembolso de pagamentos por conta e a reconstituição de dotações nas condições previstas na declaração da Comissão anexa ao Regulamento (CE) n.º 1260/1999 do Conselho, de 21 de Junho de 1999, que estabelece disposições gerais sobre os fundos estruturais ([^6^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0006)), com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1447/2001 ([^7^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0007)).
 
 (43) No que diz respeito à investigação, há que harmonizar a apresentação do orçamento com as disposições relativas à elaboração do orçamento por actividades, preservando simultaneamente a flexibilidade de gestão reconhecida actualmente ao Centro Comum de Investigação (CCI).
 

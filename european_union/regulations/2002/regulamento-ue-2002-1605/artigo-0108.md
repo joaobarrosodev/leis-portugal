@@ -22,7 +22,7 @@ e) As despesas efectuadas no âmbito da gestão partilhada, descentralizada ou c
 
 f) Os pagamentos efectuados aos organismos nos quais são delegadas tarefas de execução em conformidade com o n.º 2 do artigo 54.º e os pagamentos efectuados ao abrigo do respectivo acto de base constitutivo a organismos criados pela autoridade legislativa;
 
-g) As despesas inerentes aos mercados das pescas referidas na alínea f) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^12^](http://publications.europa.eu/resource/cellar/e0a4ebb1-4db3-4707-89e3-dfeca45babc8.0017.03/DOC_1#E0012));
+g) As despesas inerentes aos mercados das pescas referidas na alínea f) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^12^](http://publications.europa.eu/resource/cellar/881749e1-55fd-43a7-acfc-f6dbae95f69a.0018.03/DOC_2#E0012));
 
 h) O reembolso de despesas de viagem e de estadia, suportadas por pessoas convidadas ou mandatadas pelas instituições ou outros subsídios eventualmente pagos a essas pessoas.
 
