@@ -4,7 +4,7 @@ Conclusão e certificação do ensino secundário pela via escolar com afectaç�
 
 TABELA I
 
-(ver documento original)
+[(ver documento original)](https://files.diariodarepublica.pt/1s/2007/12/25000/0911009111.pdf)
 
 TABELA II
 
@@ -17,3 +17,5 @@ TABELA III
 Classificação nacional das áreas de educação e formação
 
 (ver documento original)
+
+> Alterado pelo/a [Declaração de Rectificação n.º 117/2007](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-2007-628024), publicado em 2007-12-28.
