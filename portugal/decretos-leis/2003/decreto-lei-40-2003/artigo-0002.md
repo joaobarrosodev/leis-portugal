@@ -9,3 +9,5 @@
 4 - À contra-ordenação prevista no n.º 2 são aplicáveis as disposições do Código da Estrada para o processamento das infracções rodoviárias.
 
 5 - A aplicação da coima compete ao director-geral de Viação.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 392/2007 - Diário da República n.º 249/2007, Série I de 2007-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/392-2007-627802), em vigor a partir de 2007-12-28
