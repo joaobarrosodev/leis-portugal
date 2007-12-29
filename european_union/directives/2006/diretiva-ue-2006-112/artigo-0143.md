@@ -4,7 +4,7 @@ Os Estados–Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/286283a8-04ed-46b2-ad3a-4b97d58d6a59.0016.03/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/6b9a135f-efaa-4add-867d-f5733572b588.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/6b9a135f-efaa-4add-867d-f5733572b588.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/6b9a135f-efaa-4add-867d-f5733572b588.0018.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -24,4 +24,4 @@ j) As importações nos portos, efectuadas por empresas de pesca marítima, de p
 
 k) As importações de ouro efectuadas pelos bancos centrais;
 
-l) As importações de gás, através do sistema de distribuição de gás natural, ou de electricidade.
+l) As importações de gás, através da rede de distribuição de gás natural, ou de electricidade.

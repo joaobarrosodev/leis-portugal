@@ -10,4 +10,4 @@ c) Esses organismos devem praticar preços homologados pelas autoridades públic
 
 d) As isenções não podem ser susceptíveis de provocar distorções de concorrência em detrimento de empresas comerciais sujeitas ao IVA.
 
-Os Estados–Membros que, por força do disposto no Anexo E da Directiva 77/388/CEE, aplicavam em 1 de Janeiro de 1989 o IVA às operações referidas nas alíneas m) e n) do n.º 1 do artigo 132.º podem igualmente aplicar as condições previstas na alínea d) do primeiro parágrafo quando as referidas entregas de bens ou prestações de serviços efectuadas por organismos de direito público estejam isentas.
+Os Estados–Membros que, por força do disposto no Anexo E da Directiva 77/388/CEE, aplicavam em 1 de Janeiro de 1989 o IVA às operações referidas nas alíneas m) e n) do n.º 1 do artigo 132.º [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) podem igualmente aplicar as condições previstas na alínea d) do primeiro parágrafo do presente artigo**◄** quando as referidas entregas de bens ou prestações de serviços efectuadas por organismos de direito público estejam isentas.

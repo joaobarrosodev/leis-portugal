@@ -34,4 +34,4 @@ iii) Relativamente às aeronaves, quando a entrega for efectuada no prazo de tr�
 
 c) Os Estados-Membros estabelecem as condições em que podem considerar-se verificados os dados referidos na alínea b).
 
-3. Entende-se por «produtos sujeitos a impostos especiais de consumo» os produtos energéticos, o álcool e as bebidas alcoólicas e o tabaco manufacturado, tal como definidos pelas disposições comunitárias em vigor, com excepção do gás fornecido pelo sistema de distribuição de gás natural e da electricidade.
+3. Entende-se por «produtos sujeitos a impostos especiais de consumo» os produtos energéticos, o álcool e as bebidas alcoólicas e o tabaco manufacturado, tal como definidos pelas disposições comunitárias em vigor[**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29), com excepção do gás fornecido pela rede de distribuição de gás natural e da electricidade.**◄**

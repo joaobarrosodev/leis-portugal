@@ -12,6 +12,6 @@ d) As entregas de bens e as prestações de serviços efectuadas com destino a o
 
 e) As entregas de bens e as prestações de serviços destinados às forças armadas do Reino Unido estacionadas na Ilha de Chipre, nos termos do Tratado de 16 de Agosto de 1960 que cria a República de Chipre, para uso dessas forças armadas ou do elemento civil que as acompanha ou para aprovisionamento das suas messes ou cantinas.
 
-As isenções previstas neste número são aplicáveis dentro dos limites fixados por cada Estado-Membro de acolhimento até à aprovação de regulamentação fiscal uniforme.
+[**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) As isenções previstas no primeiro parágrafo são aplicáveis dentro dos limites fixados por cada Estado-Membro de acolhimento**◄** até à aprovação de regulamentação fiscal uniforme.
 
 2. No caso dos bens não enviados nem transportados para fora do Estado-Membro em que é efectuada a entrega desses bens, bem como no caso das prestações de serviços, o benefício da isenção pode ser concedido mediante um procedimento de reembolso do IVA.

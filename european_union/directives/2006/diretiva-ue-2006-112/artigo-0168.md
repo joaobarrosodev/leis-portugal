@@ -6,7 +6,7 @@ a) O IVA devido ou pago nesse Estado-Membro em relação aos bens que lhe tenham
 
 b) O IVA devido em relação a operações assimiladas a entregas de bens e a prestações de serviços, em conformidade com a alínea a) do artigo 18.º e o artigo 27.º;
 
-c) O IVA devido em relação às aquisições intracomunitárias de bens, em conformidade como artigo 2.º, n.º 1, alínea b), subalínea i);
+c) O IVA devido em relação às aquisições intracomunitárias de bens[**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29), em conformidade com o artigo 2.º, n.º 1, alínea b), subalínea i);**◄**
 
 d) O IVA devido em relação a operações assimiladas a aquisições intracomunitárias, em conformidade com os artigos 21.º e 22.º;
 

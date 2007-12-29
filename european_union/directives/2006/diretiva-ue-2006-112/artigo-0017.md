@@ -12,7 +12,7 @@ b) A entrega de bens que devam ser objecto de instalação ou montagem pelo forn
 
 c) A entrega de bens efectuada pelo sujeito passivo, a bordo de uma embarcação, de uma aeronave ou de um comboio no decurso de um transporte de passageiros, nas condições previstas no artigo 37.º;
 
-d) O fornecimento de gás, através do sistema de distribuição de gás natural, ou de electricidade, nas condições previstas nos artigos 38.º e 39.º;
+d) O fornecimento de gás, através da rede de distribuição de gás natural, ou de electricidade, nas condições previstas nos artigos 38.º e 39.º;
 
 e) A entrega de bens efectuada pelo sujeito passivo no território do Estado-Membro nas condições previstas nos artigos 138.º, 146.º, 147.º, 148.º, 151.º e 152.º;
 

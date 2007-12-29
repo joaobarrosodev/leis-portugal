@@ -36,8 +36,8 @@
 |  | Artigo 5.º, n.º 1 |  |  | Artigo 14.º, n.º 1 |
 |  | Artigo 5.º, n.º 2 |  |  | Artigo 15.º, n.º 1 |
 |  | Artigo 5.º, n.º 3, alíneas a), b) e c) |  |  | Artigo 15.º, n.º 2, alíneas a), b) e c) |
-|  | Artigo 5.º, n.º 4, alíneas a), b) e c) |  |  | Artigo 16.º, n.º 2, alíneas a), b) e c) |
-|  | Artigo 5.º, n.º 5 |  |  | Artigo 16.º, n.º 3 |
+|  | Artigo 5.º, n.º 4, alíneas a), b) e c) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 14.º, n.º 2, alíneas a), b) e c)**◄** |
+|  | Artigo 5.º, n.º 5 |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 14.º, n.º 3**◄** |
 |  | Artigo 5.º, n.º 6, primeiro e segundo períodos |  |  | Artigo 16.º, primeiro e segundo parágrafos |
 |  | Artigo 5.º, n.º 7, alíneas a), b) e c) |  |  | Artigo 18.º, alíneas a), b) e c) |
 |  | Artigo 5.º, n.º 8, primeiro período |  |  | Artigo 19.º, primeiro parágrafo |
@@ -55,7 +55,7 @@
 |  | Artigo 8.º, n.º 1, alínea a), primeiro período |  |  | Artigo 32.º, primeiro parágrafo |
 |  | Artigo 8.º, n.º 1, alínea a), segundo e terceiro períodos |  |  | Artigo 36.º, primeiro e segundo parágrafos |
 |  | Artigo 8, n.º 1, alínea b) |  |  | Artigo 31.º |
-|  | Artigo 8.º, n.º 1, alínea c), primeiro parágrafo |  |  | Artigo 378.º, n.º 1 |
+|  | Artigo 8.º, n.º 1, alínea c), primeiro parágrafo |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 37.º, n.º 1**◄** |
 |  | Artigo 8.º, n.º 1, alínea c), segundo parágrafo, primeiro travessão |  |  | Artigo 37.º, n.º 2, primeiro parágrafo |
 |  | Artigo 8.º, n.º 1, alínea c), segundo parágrafo, segundo e terceiro travessões |  |  | Artigo 37.º, n.º 2, segundo e terceiro parágrafos |
 |  | Artigo 8.º, n.º 1, alínea c), terceiro parágrafo |  |  | Artigo 37.º, n.º 2, quarto parágrafo |
@@ -96,7 +96,7 @@
 |  | Artigo 11.º, ponto A), n.º 1, alínea a) |  |  | Artigo 73.º |
 |  | Artigo 11.º, ponto A), n.º 1, alínea b) |  |  | Artigo 74.º |
 |  | Artigo 11.º, ponto A), n.º 1, alínea c) |  |  | Artigo 75.º |
-|  | Artigo 11.º, ponto A), n.º 1, alínea d) |  |  | Artigo 776.º |
+|  | Artigo 11.º, ponto A), n.º 1, alínea d) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 77.º **◄** |
 |  | Artigo 11.º, ponto A), n.º 2, alínea a) |  |  | Artigo 78.º, primeiro parágrafo, alínea a) |
 |  | Artigo 11.º, ponto A), n.º 2, alínea b), primeiro período |  |  | Artigo 78.º, primeiro parágrafo, alínea b) |
 |  | Artigo 11.º, ponto A), n.º 2, alínea b), segundo período |  |  | Artigo 78.º, segundo parágrafo |
@@ -110,7 +110,7 @@
 |  | Artigo 11.º, ponto A), n.º 6, segundo parágrafo |  |  | Artigo 80.º, n.º 1, primeiro parágrafo |
 |  | Artigo 11.º, ponto A), n.º 6, terceiro parágrafo |  |  | Artigo 80.º, n.º 2 |
 |  | Artigo 11.º, ponto A) n.º 6, quarto parágrafo |  |  | Artigo 80.º, n.º 3 |
-|  | Artigo 11.º, ponto A), n.º 7, primeiro e segundo parágrafos |  |  | Artigo 72.ºA, primeiro e segundo parágrafos |
+|  | Artigo 11.º, ponto A), n.º 7, primeiro e segundo parágrafos |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 72.º, primeiro e segundo parágrafos**◄** |
 |  | Artigo 11.º, ponto B), n.º 1 |  |  | Artigo 85.º |
 |  | Artigo 11.º, ponto B), n.º 3, alínea a) |  |  | Artigo 86.º, n.º 1, alínea a) |
 |  | Artigo 11.º, ponto B), n.º 3, alínea b), primeiro parágrafo |  |  | Artigo 86.º, n.º 1, alínea b) |
@@ -134,7 +134,7 @@
 |  | Artigo 12.º, n.º 3, alínea a), terceiro parágrafo, segundo período |  |  | Artigo 98.º, n.º 2, primeiro parágrafo Artigo 99.º, n.º 1 |
 |  | Artigo 12.º, n.º 3, alínea a), quarto parágrafo |  |  | Artigo 98.º, n.º 2, segundo parágrafo |
 |  | Artigo 12.º, n.º 3, alínea b), primeiro período |  |  | Artigo 102.º, primeiro parágrafo |
-|  | Artigo 12.º, n.º 3, alínea b), segundo e terceiro períodos |  |  | Artigo 102.º, segundo parágrafo |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 12.º, n.º 3, alínea b), segundo, terceiro e quarto períodos**◄** |  |  | Artigo 102.º, segundo parágrafo |
 |  | Artigo 12.º, n.º 3, alínea c), primeiro parágrafo |  |  | Artigo 103.º, n.º 1 |
 |  | Artigo 12.º, n.º 3, alínea c), segundo parágrafo, primeiro e segundo travessões |  |  | Artigo 103.º, n.º 2, alíneas a) e b) |
 |  | Artigo 12.º, n.º 4, primeiro parágrafo |  |  | Artigo 99.º, n.º 2 |
@@ -147,7 +147,7 @@
 |  | Artigo 13.º, ponto A), n.º 1, alínea o), primeiro período |  |  | Artigo 132.º, n.º 1, alínea o) |
 |  | Artigo 13.º, ponto A), n.º 1, alínea o), segundo período |  |  | Artigo 132.º, n.º 2 |
 |  | Artigo 13.º, ponto A), n.º 1, alíneas p) e q) |  |  | Artigo 132.º, n.º 1, alíneas p) e q) |
-|  | Artigo 13.º, ponto A), n.º 2, alínea a), primeiro a quarto travessões |  |  | Artigo 133.º, alíneas a) a d) |
+|  | Artigo 13.º, ponto A), n.º 2, alínea a), primeiro a quarto travessões |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 133.º, primeiro parágrafo, alíneas a) a d)**◄** |
 |  | Artigo 13.º, ponto A), n.º 2, alínea b), primeiro e segundo travessões |  |  | Artigo 134.º, alíneas a) e b) |
 |  | Artigo 13.º, ponto B), proémio |  |  | Artigo 131.º |
 |  | Artigo 13.º, ponto B), alínea a) |  |  | Artigo 135.º, n.º 1, alínea a) |
@@ -156,15 +156,15 @@
 |  | Artigo 13.º, ponto B), alínea b), segundo parágrafo |  |  | Artigo 135.º, n.º 2, segundo parágrafo |
 |  | Artigo 13.º, ponto B), alínea c) |  |  | Artigo 133.º, alíneas a) e b) |
 |  | Artigo 13.º, ponto B), alínea d) |  |  | — |
-|  | Artigo 13.º, ponto B), alínea d), n.ºs 1 a 5 |  |  | Artigo 135.º, n.º 1, alíneas b) a f) |
-|  | Artigo 13.º, ponto B), alínea d), n.ºs 1 a 5, primeiro e segundo travessões |  |  | Artigo 135.º, n.º 1, alínea f) |
-|  | Artigo 13.º, ponto B), alínea d), n.º 6 |  |  | Artigo 135.º, n.º 1, alínea g) |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 13.º, ponto B), alínea d), pontos 1) a 5)**◄** |  |  | Artigo 135.º, n.º 1, alíneas b) a f) |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 13.º, ponto B), alínea d), ponto 5), primeiro e segundo travessões**◄** |  |  | Artigo 135.º, n.º 1, alínea f) |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 13.º, ponto B), alínea d), ponto 6)**◄** |  |  | Artigo 135.º, n.º 1, alínea g) |
 |  | Artigo 13.º, ponto B), alíneas e) a h) |  |  | Artigo 135.º, n.º 1, alíneas h) a k) |
 |  | Artigo 13.º, ponto C), primeiro parágrafo, alínea a) |  |  | Artigo 137.º, n.º 1, alínea d) |
 |  | Artigo 13.º, ponto C), primeiro parágrafo, alínea b) |  |  | Artigo 137.º, n.º 1, alíneas a), b) e c) |
 |  | Artigo 13.º, ponto C), segundo parágrafo |  |  | Artigo 137.º, n.º 2, primeiro e segundo parágrafos |
 |  | Artigo 14.º, n.º 1, proémio |  |  | Artigo 131.º |
-|  | Artigo 14.º, n.º 1, alínea a) |  |  | Artigo 140.º, alínea a) |
+|  | Artigo 14.º, n.º 1, alínea a) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 143.º, alínea a)**◄** |
 |  | Artigo 14.º, n.º 1, alínea d), primeiro e segundo parágrafos |  |  | Artigo 143.º, alíneas b) e c) |
 |  | Artigo 14.º, n.º 1, alínea e) |  |  | Artigo 143.º, alínea e) |
 |  | Artigo 14.º, n.º 1, alínea g), primeiro a quarto travessões |  |  | Artigo 143.º, alíneas f) a i) |
@@ -186,7 +186,7 @@
 |  | Artigo 15.º, ponto 3 |  |  | Artigo 146.º, n.º 1, alínea d) |
 |  | Artigo 15.º, ponto 4, primeiro parágrafo, alíneas a) e b) |  |  | Artigo 148.º, alínea a) |
 |  | Artigo 15.º, ponto 4, primeiro parágrafo, alínea c) |  |  | Artigo 148.º, alínea b) |
-|  | Artigo 15.º, ponto 4, segundo parágrafo, primeiro e segundo períodos |  |  | Artigo 146.º, n.ºs 1 e 2 |
+|  | Artigo 15.º, ponto 4, segundo parágrafo, primeiro e segundo períodos |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 150.º, n.^os^ 1 e 2**◄** |
 |  | Artigo 15.º, ponto 5 |  |  | Artigo 148.º, alínea c) |
 |  | Artigo 15.º, ponto 6 |  |  | Artigo 148.º, alínea f) |
 |  | Artigo 15.º, ponto 7 |  |  | Artigo 148.º, alínea e) |
@@ -219,7 +219,7 @@
 |  | Artigo 19.º, n.º 1, primeiro parágrafo, segundo travessão, segundo período |  |  | Artigo 174.º, n.º 1, segundo parágrafo |
 |  | Artigo 19.º, n.º 1, segundo parágrafo |  |  | Artigo 175.º, n.º 1 |
 |  | Artigo 19.º, n.º 2, primeiro período |  |  | Artigo 174.º, n.º 2, alínea a) |
-|  | Artigo 19.º, n.º 2, segundo período |  |  | Artigo 174.º, n.º 2, alíneas a) e b) |
+|  | Artigo 19.º, n.º 2, segundo período |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 174.º, n.º 2, alíneas b) e c)**◄** |
 |  | Artigo 19.º, n.º 2, terceiro período |  |  | Artigo 174.º, n.º 3 |
 |  | Artigo 19.º, n.º 3, primeiro parágrafo, primeiro e segundo períodos |  |  | Artigo 175.º, n.º 2, primeiro parágrafo |
 |  | Artigo 19.º, n.º 3, primeiro parágrafo, terceiro período |  |  | Artigo 175.º, n.º 2, segundo parágrafo |
@@ -243,10 +243,10 @@
 |  | Artigo 21.º |  |  | — |
 |  | Artigo 22.º |  |  | — |
 |  | Artigo 22.º-A |  |  | Artigo 249.º |
-|  | Artigo 23.º, primeiro parágrafo |  |  | Artigo 211.º, primeiro parágrafo Artigo 252.º |
+|  | Artigo 23.º, primeiro parágrafo |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 211.º, primeiro parágrafo Artigo 260.º **◄** |
 |  | Artigo 23.º, segundo parágrafo |  |  | Artigo 211.º, segundo parágrafo |
 |  | Artigo 24.º, n.º 1 |  |  | Artigo 281.º |
-|  | Artigo 24.º, n.º 2 |  |  | Artigo 292.º |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 24.º, n.º 2, proémio**◄** |  |  | Artigo 292.º |
 |  | Artigo 24.º, n.º 2, alínea a), primeiro parágrafo |  |  | Artigo 284.º, n.º 1 |
 |  | Artigo 24.º, n.º 2, alínea a), segundo e terceiro parágrafos |  |  | Artigo 284.º, n.º 2, primeiro e segundo parágrafos |
 |  | Artigo 24.º, n.º 2, alínea b), primeiro e segundo períodos |  |  | Artigo 285.º, primeiro e segundo parágrafos |
@@ -262,6 +262,9 @@
 |  | Artigo 24.º, n.º 8, alíneas a), b) e c) |  |  | Artigo 293.º, pontos 1), 2) e 3) |
 |  | Artigo 24.º, n.º 9 |  |  | Artigo 294.º |
 |  | Artigo 24.º–A, primeiro parágrafo, primeiro a décimo travessões |  |  | Artigo 287.º, pontos 7) a 16) |
+| [▼C1](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) |  |  |  |  |
+|  | Artigo 24.º-A, segundo parágrafo |  |  | – |
+| [▼B](http://publications.europa.eu/resource/celex/32006L0112) |  |  |  |  |
 |  | Artigo 25.º, n.º 1 |  |  | Artigo 296.º, n.º 1 |
 |  | Artigo 25.º, n.º 2, primeiro a oitavo travessões |  |  | Artigo 295.º, n.º 1, pontos 1) a 8) |
 |  | Artigo 25.º, n.º 3, primeiro parágrafo, primeiro período |  |  | Artigo 297.º, primeiro parágrafo, primeiro período, e segundo parágrafo |
@@ -322,9 +325,9 @@
 |  | Artigo 26.º A, ponto C, n.º 5, terceiro parágrafo |  |  | Artigo 340.º, n.º 2 |
 |  | Artigo 26.º A, ponto C, n.º 6, primeiro parágrafo, primeiro e segundo travessões |  |  | Artigo 338.º, primeiro parágrafo, alíneas a) e b) |
 |  | Artigo 26.º A, ponto C, n.º 6, segundo parágrafo |  |  | Artigo 338.º, segundo parágrafo |
-|  | Artigo 26.º A, ponto C, n.º 7 |  |  | Artigo 327.º |
+|  | Artigo 26.º A, ponto C, n.º 7 |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 335.º **◄** |
 |  | Artigo 26.º A, ponto D, proémio |  |  | — |
-|  | Artigo 26.º A, ponto D, alínea a) |  |  | Artigo 313.º, n.º 2 Artigo 325.º, n.º 2 |
+|  | Artigo 26.º A, ponto D, alínea a) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 313.º, n.º 2 Artigo 333.º, n.º 2 **◄** |
 |  | Artigo 26.º A, ponto D, alínea b) |  |  | Artigo 4.º, alíneas a) e c) |
 |  | Artigo 26.º A, ponto D, alínea c) |  |  | Artigo 35.º Artigo 139.º, n.º 3, primeiro parágrafo |
 |  | Artigo 26.º B, ponto A, primeiro parágrafo, subalínea i), primeiro período |  |  | Artigo 344.º, n.º 1, ponto 1) |
@@ -341,7 +344,7 @@
 |  | Artigo 26.º B, ponto D, n.º 1, alíneas a), b) e c) |  |  | Artigo 354.º, alíneas a), b) e c) |
 |  | Artigo 26.º B, ponto D, n.º 2 |  |  | Artigo 355.º |
 |  | Artigo 26.º B, ponto E, primeiro e segundo parágrafos |  |  | Artigo 356.º, n.º 1, primeiro e segundo parágrafos |
-|  | Artigo 26.º B, ponto E, terceiro e quarto parágrafos |  |  | Artigo 356.º, n.ºs 1 e 2 |
+|  | Artigo 26.º B, ponto E, terceiro e quarto parágrafos |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 356.º, n.^os^ 2 e 3**◄** |
 |  | Artigo 26.º B, ponto F, primeiro período |  |  | Artigo 198.º, n.ºs 2 e 3 |
 |  | Artigo 26.º B, ponto F, segundo período |  |  | Artigos 208.º e 255.º |
 |  | Artigo 26.º B, ponto G, n.º 1, primeiro parágrafo |  |  | Artigo 352.º |
@@ -406,11 +409,11 @@
 |  | Artigo 28.º, n.º 6, quarto parágrafo, alíneas a), b) e c) |  |  | Artigo 108.º, alíneas a), b) e c) |
 |  | Artigo 28.º, n.º 6, quinto e sexto parágrafos |  |  | — |
 |  | Artigo 28.º A, n.º 1, proémio |  |  | Artigo 2.º, n.º 1 |
-|  | Artigo 28.º A, n.º 1, alínea a), primeiro parágrafo |  |  | Artigo 2.º, n.º 1, alínea b) i) |
+|  | Artigo 28.º A, n.º 1, alínea a), primeiro parágrafo |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 2.º, n.º 1, alínea b) subalínea i)**◄** |
 |  | Artigo 28.º A, n.º 1, alínea a), segundo parágrafo |  |  | Artigo 3.º, n.º 1 |
 |  | Artigo 28.º A, n.º 1, alínea a), terceiro parágrafo |  |  | Artigo 3.º, n.º 3 |
-|  | Artigo 28.º A, n.º 1, alínea b) |  |  | Artigo 2.º, n.º 1, alínea b) ii) |
-|  | Artigo 28.º A, n.º 1, alínea c) |  |  | Artigo 2.º, n.º 1, alínea b) iii) |
+|  | Artigo 28.º A, n.º 1, alínea b) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 2.º, n.º 1, alínea b) subalínea ii)**◄** |
+|  | Artigo 28.º A, n.º 1, alínea c) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 2.º, n.º 1, alínea b) subalínea iii)**◄** |
 |  | Artigo 28.º A, n.º 1A, alínea a) |  |  | Artigo 3.º, n.º 1, alínea a) |
 |  | Artigo 28.º A, n.º 1A, alínea b), primeiro parágrafo, primeiro travessão |  |  | Artigo 3, n.º 1, alínea b) |
 |  | Artigo 28.º A, n.º 1A, alínea b), primeiro parágrafo, segundo e terceiro travessões |  |  | Artigo 3.º, n.º 2, primeiro parágrafo, alíneas a) e b) |
@@ -472,8 +475,8 @@
 |  | Artigo 28.º C, ponto E, n.º 1), primeiro travessão, que substitui o artigo 16.º, n.º 1 |  |  |  |
 |  | — n.º 1, primeiro parágrafo |  |  | Artigo 155.º |
 |  | — n.º 1, primeiro parágrafo, ponto A |  |  | Artigo 157.º, n.º 1, alínea a) |
-|  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alíneas a), b) e c) |  |  | Artigo 151.º, n.º 1, alíneas a), b) e c) |
-|  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alínea d), primeiro e segundo travessões |  |  | Artigo 151.º, n.º 1, alíneas d) e e) |
+|  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alíneas a), b) e c) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 156.º, n.º 1, alíneas a), b) e c)**◄** |
+|  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alínea d), primeiro e segundo travessões |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 156.º, n.º 1, alíneas d) e e)**◄** |
 |  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alínea e), primeiro parágrafo |  |  | Artigo 157.º, n.º 1, alínea b) |
 |  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alínea e), segundo parágrafo, primeiro travessão |  |  | Artigo 154.º |
 |  | — n.º 1, primeiro parágrafo, ponto B, primeiro parágrafo, alínea e), segundo parágrafo, segundo travessão, primeiro período |  |  | Artigo 154.º |
@@ -500,10 +503,10 @@
 |  | Artigo 28.º D, n.º 4, primeiro e segundo parágrafos |  |  | Artigo 67.º, n.ºs 1 e 2 |
 |  | Artigo 28.º E, n.º 1, primeiro parágrafo |  |  | Artigo 83.º |
 |  | Artigo 28.º E, n.º 1, segundo parágrafo, primeiro e segundo períodos |  |  | Artigo 84.º, n.ºs 1 e 2 |
-|  | Artigo 28.º E, n.º 2 |  |  | Artigo 765.º |
+|  | Artigo 28.º E, n.º 2 |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 76.º **◄** |
 |  | Artigo 28.º E, n.º 3 |  |  | Artigo 93.º, segundo parágrafo, alínea b) |
 |  | Artigo 28.º E, n.º 4 |  |  | Artigo 94.º, n.º 1 |
-|  | Artigo 28.º F, n.º 1, que substitui o artigo 17.º, n.ºs 2, 3 e 4 |  |  |  |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-F, ponto 1), que substitui o artigo 17.º, n.^os^ 2, 3 e 4**◄** |  |  |  |
 |  | — n.º 2, alínea a) |  |  | Artigo 168.º, alínea a) |
 |  | — n.º 2, alínea b) |  |  | Artigo 168.º, alínea e) |
 |  | — n.º 2, alínea c) |  |  | Artigo 168.º, alíneas b) e d) |
@@ -524,8 +527,8 @@
 |  | — n.º 3A, primeira parte do período |  |  | Artigo 181.º |
 |  | — n.º 3A, segunda parte do período |  |  | Artigo 182.º |
 |  | Artigo 28.ºG que substitui o artigo 21.º |  |  |  |
-|  | — n.º 1, alínea a), primeiro período |  |  | Artigo 193.º |
-|  | — n.º 1, alínea a), segundo período |  |  | Artigo 194.º, n.ºs 1 e 2 |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) — n.º 1, alínea a), primeiro parágrafo**◄** |  |  | Artigo 193.º |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) — n.º 1, alínea a), segundo parágrafo**◄** |  |  | Artigo 194.º, n.ºs 1 e 2 |
 |  | — n.º 1, alínea b) |  |  | Artigo 196.º |
 |  | — n.º 1, alínea c), primeiro parágrafo, primeiro, segundo e terceiro travessões |  |  | Artigo 197.º, n.º 1, alíneas a), b) e c) |
 |  | — n.º 1, alínea c), segundo parágrafo |  |  | Artigo 197.º, n.º 2 |
@@ -616,8 +619,8 @@
 |  | — n.º 6, alínea d) |  |  | Artigo 254.º |
 |  | — n.º 6, alínea e), primeiro parágrafo |  |  | Artigo 268.º |
 |  | — n.º 6, alínea e), segundo parágrafo |  |  | Artigo 259.º |
-|  | — n.º 7, primeiro período |  |  | Artigo 207.º, primeiro parágrafo Artigo 256.º Artigo 267.º |
-|  | — n.º 7, segundo período |  |  | Artigo 207.º, segundo parágrafo |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) — n.º 7, primeira parte do período**◄** |  |  | Artigo 207.º, primeiro parágrafo Artigo 256.º Artigo 267.º |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) — n.º 7, segunda parte do período**◄** |  |  | Artigo 207.º, segundo parágrafo |
 |  | — n.º 8, primeiro e segundo parágrafos |  |  | Artigo 273.º, primeiro e segundo parágrafos |
 |  | — n.º 9, alínea a), primeiro parágrafo, primeiro travessão |  |  | Artigo 272.º, n.º 1, primeiro parágrafo, alínea c) |
 |  | — n.º 9, alínea a), primeiro parágrafo, segundo travessão |  |  | Artigo 272.º, n.º 1, primeiro parágrafo, alíneas a) e d) |
@@ -629,7 +632,7 @@
 |  | — n.º 9, alínea d), segundo parágrafo, primeiro a quarto travessões |  |  | Artigo 238.º, n.º 2, alíneas a) a d) |
 |  | — n.º 9, alínea d), terceiro parágrafo |  |  | Artigo 238.º, n.º 3 |
 |  | — n.º 9, alínea e), primeiro parágrafo |  |  | Artigo 239.º |
-|  | — n.º 9, alínea e), segundo parágrafo, primeiro e segundo travessões |  |  | Artigo 240.º, n.ºs 1 e 2 |
+|  | — n.º 9, alínea e), segundo parágrafo, primeiro e segundo travessões |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 240.º, pontos 1) e 2)**◄** |
 |  | — n.º 10 |  |  | Artigos 209.º e 257.º |
 |  | — n.º 11 |  |  | Artigos 210.º e 258.º |
 |  | — n.º 12, proémio |  |  | Artigo 269.º |
@@ -637,29 +640,29 @@
 |  | — n.º 12, alínea b), primeiro, segundo e terceiro travessões |  |  | Artigo 271.º, alíneas a), b) e c) |
 |  | Artigo 28.ºI que adita um terceiro parágrafo ao n.º 3 do artigo 24.º |  |  |  |
 |  | — n.º 3, terceiro parágrafo |  |  | Artigo 283.º, n.º 1, alíneas b) e c) |
-|  | Artigo 28.ºJ, n.º 1, que adita um segundo parágrafo ao n.º 4 do artigo 25.º |  |  |  |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-J, ponto 1), que adita um segundo parágrafo ao n.º 4 do artigo 25.º **◄** |  |  |  |
 |  | — n.º 4, segundo parágrafo |  |  | Artigo 272.º, n.º 2 |
 |  | Artigo 28.ºJ, n.º 2, que substitui o artigo 25.º, n.ºs 5 e 6 |  |  |  |
-|  | — n.º 5, primeiro parágrafo, alíneas a), b) e c) |  |  | Artigo 300.º, n.ºs 1, 2 e 3 |
+|  | — n.º 5, primeiro parágrafo, alíneas a), b) e c) |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 300.º, pontos 1), 2) e 3)**◄** |
 |  | — n.º 5, segundo parágrafo |  |  | Artigo 302.º |
 |  | — n.º 6, alínea a), primeiro parágrafo, primeiro período |  |  | Artigo 301.º, n.º 1 |
 |  | — n.º 6, alínea a), primeiro parágrafo, segundo período |  |  | Artigo 303.º, n.º 1 |
 |  | — n.º 6, alínea a), segundo parágrafo, primeiro, segundo e terceiro travessões |  |  | Artigo 303.º, n.º 2, alíneas a), b) e c) |
 |  | — n.º 6, alínea a), terceiro parágrafo |  |  | Artigo 303.º, n.º 3 |
 |  | — n.º 6, alínea b) |  |  | Artigo 301.º, n.º 1 |
-|  | Artigo 28.ºJ, n.º 3, que adita um segundo parágrafo ao n.º 9 do artigo 25.º, |  |  |  |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-J, ponto 3), que adita um segundo parágrafo ao n.º 9 do artigo 25.º,**◄** |  |  |  |
 |  | — n.º 9, segundo parágrafo |  |  | Artigo 305.º |
-|  | Artigo 28.ºK, n.º 1, primeiro parágrafo |  |  |  |
-|  | Artigo 28.ºK, n.º 1, segundo parágrafo, alínea a) |  |  | Artigo 158.º, n.º 3 |
-|  | Artigo 28.ºK, n.º 1, segundo parágrafo, alíneas b) e c) |  |  | — |
-|  | Artigo 28.ºK, n.ºs 2, 3 e 4 |  |  | — |
-|  | Artigo 28.ºK, n.º 5 |  |  | Artigo 158.º, n.º 2 |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-K, ponto 1), primeiro parágrafo**◄** |  |  |  |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-K, ponto 1), segundo parágrafo, alínea a)**◄** |  |  | Artigo 158.º, n.º 3 |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-K, ponto 1), segundo parágrafo, alíneas b) e c)**◄** |  |  | — |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-K, pontos 2), 3) e 4)**◄** |  |  | — |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 28.º-K, ponto 5)**◄** |  |  | Artigo 158.º, n.º 2 |
 |  | Artigo 28.ºL, primeiro parágrafo |  |  | — |
 |  | Artigo 28.ºL, segundo e terceiro parágrafos |  |  | Artigo 402.º, n.ºs 1 e 2 |
 |  | Artigo 28.ºL, quarto parágrafo |  |  | — |
 |  | Artigo 28.ºM |  |  | Artigo 399.º, primeiro parágrafo |
 |  | Artigo 28.ºN |  |  | — |
-|  | Artigo 28.ºO, n.º 1, proémio |  |  | Artigo 326 primeiro parágrafo |
+|  | Artigo 28.ºO, n.º 1, proémio |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 326.º, primeiro parágrafo**◄** |
 |  | Artigo 28.ºO, n.º 1, alínea a), primeiro período |  |  | Artigo 327.º, n.ºs 1 e 3 |
 |  | Artigo 28.ºO, n.º 1, alínea a), segundo período |  |  | Artigo 327.º, n.º 2 |
 |  | Artigo 28.ºO, n.º 1, alínea b) |  |  | Artigo 328.º |
@@ -672,7 +675,7 @@
 |  | Artigo 28.ºO, n.º 2 |  |  | Artigo 326.º, segundo parágrafo |
 |  | Artigo 28.ºO, n.º 3 |  |  | Artigo 341.º |
 |  | Artigo 28.ºO, n.º 4 |  |  | — |
-|  | Artigo 28.ºP, n.º 1, primeiro, segundo e terceiro travessões |  |  | Artigo 405.º, pontos 1) e 2) |
+|  | Artigo 28.ºP, n.º 1, primeiro, segundo e terceiro travessões |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 405.º, pontos 1), 2) e 3)**◄** |
 |  | Artigo 28.ºP, n.º 2 |  |  | Artigo 406.º |
 |  | Artigo 28.ºP, n.º 3, primeiro parágrafo, primeiro e segundo travessões |  |  | Artigo 407.º, alíneas a) e b) |
 |  | Artigo 28.ºP, n.º 3, segundo parágrafo |  |  | — |
@@ -703,12 +706,12 @@
 |  | Artigo 35.º |  |  | Artigo 403.º |
 |  | Artigos 36.º e 37.º |  |  | — |
 |  | Artigo 38.º |  |  | Artigo 414.º |
-|  | Anexo A, parte I, pontos 1 e 3 |  |  | Anexo VII, ponto 1), alíneas a) e b) |
+|  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo A, parte I, pontos 1 e 2**◄** |  |  | Anexo VII, ponto 1), alíneas a) e b) |
 |  | Anexo A, parte I, ponto 3 |  |  | Anexo VII, ponto 1), alíneas c) e d) |
 |  | Anexo A, parte II, pontos 1 a 6 |  |  | Anexo VII, ponto 2), alíneas a) a f) |
 |  | Anexo A, partes III e IV |  |  | Anexo VII, pontos 3) e 4) |
 |  | Anexo A, parte IV, pontos 1 a 4 |  |  | Anexo VII, ponto 4), alíneas a) a d) |
-|  | Anexo A, parte V |  |  | Artigo 295, n.º 2 |
+|  | Anexo A, parte V |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 295.º, n.º 2**◄** |
 |  | Anexo B, proémio |  |  | Artigo 295.º, n.º 1, ponto 5) |
 |  | Anexo B, primeiro a nono travessões |  |  | Anexo VIII, pontos 1) a 9) |
 |  | Anexo C |  |  | — |
@@ -735,7 +738,8 @@
 |  | Anexo H, segundo parágrafo, pontos 8 a 17 |  |  | Anexo III, pontos 9) a 18) |
 |  | Anexo I, proémio |  |  | — |
 |  | Anexo I, alínea a), primeiro a sétimo travessões |  |  | Anexo IX, Parte A, pontos 1) a 7) |
-|  | Anexo I, alínea b) |  |  | Anexo IX, Parte B |
+| [▼C1](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32006L0112) |  |  |  |  |
 |  | Anexo I, alínea b), primeiro e segundo travessões |  |  | Anexo IX, Parte B, pontos 1) e 2) |
 |  | Anexo I, alínea c) |  |  | Anexo IX, Parte C |
 |  | Anexo J, proémio |  |  | Anexo V, proémio |
@@ -745,14 +749,14 @@
 |  | Anexo L, primeiro parágrafo, pontos 1 a 5 |  |  | Anexo II, pontos 1) a 5) |
 |  | Anexo L, segundo parágrafo |  |  | Artigo 56.º, n.º 2 |
 |  | Anexo M, alíneas a) a f) |  |  | Anexo VI, pontos 1) a 6) |
-|  |  | Artigo 1.º, n.º 1, segundo parágrafo, da Directiva 89/465/CEE |  | Artigo 133.º, segundo parágrafo |
+|  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Artigo 1.º, ponto 1), segundo parágrafo, da Directiva 89/465/CEE**◄** |  | Artigo 133.º, segundo parágrafo |
 |  |  | Artigo 2.º da Directiva 94/5/CE |  | Artigo 342.º |
 |  |  | Artigo 3.º, primeiro e segundo períodos, da Directiva 94/5/CE |  | Artigo 343.º, primeiro e segundo parágrafos |
 |  |  | Artigo 4.º da Directiva 2002/38/CE |  | Artigo 56.º, n.º 3 Artigo 57.º, n.º 2 Artigo 357.º |
 |  |  | Artigo 5.º da Directiva 2002/38/CE |  |  |
 |  |  |  | Anexo VIII, Parte II, ponto 2, alínea a), do Acto de Adesão da Grécia | Artigo 287.º, ponto 1) |
 |  |  |  | Anexo VIII, Parte II, ponto 2, alínea b), do Acto de Adesão da Grécia | Artigo 375.º |
-|  |  |  | Anexo XXXII, Parte IV, ponto 3, alínea a), primeiro travessão e primeiro período do segundo travessão, do Acto de Adesão da Espanha e de Portugal | Artigo 287.º, pontos 2) e 3) |
+|  |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo XXXII, Parte IV, ponto 3, alínea a), primeiro e segundo travessões, do Acto de Adesão da Espanha e de Portugal**◄** | Artigo 287.º, pontos 2) e 3) |
 |  |  |  | Anexo XXXII, Parte IV, ponto 3, alínea b), primeiro parágrafo, do Acto de Adesão da Espanha e de Portugal | Artigo 377.º |
 |  |  |  | Anexo XV, Parte IX, ponto 2, alínea b), primeiro parágrafo, do Acto de Adesão da Áustria, da Finlândia e da Suécia | Artigo 104.º |
 |  |  |  | Anexo XV, Parte IX, ponto 2, alínea c), primeiro parágrafo, do Acto de Adesão da Áustria, da Finlândia e da Suécia | Artigo 287.º, ponto 4) |
@@ -781,9 +785,9 @@
 |  |  |  | Anexo VII, n.º 7, ponto 1, sexto parágrafo, do Acto de Adesão de 2003 | Artigo 383.º, alínea b) |
 |  |  |  | Anexo VIII, n.º 7, ponto 1, alínea a), do Acto de Adesão de 2003 | — |
 |  |  |  | Anexo VIII, n.º 7, ponto 1, alínea b), segundo parágrafo, do Acto de Adesão de 2003 | Artigo 384.º, alínea a) |
-|  |  |  | Anexo VIII, n.º 7, ponto 1, terceiro parágrafo, do Acto de Adesão de 2003 | Artigo 384.º, alínea b) |
+|  |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo VIII, n.º 7, ponto 1), alínea b), terceiro parágrafo, do Acto de Adesão de 2003**◄** | Artigo 384.º, alínea b) |
 |  |  |  | Anexo IX, n.º 8, ponto 1, do Acto de Adesão de 2003 | Artigo 385.º |
-|  |  |  | Anexo X, n.º 7, ponto 1, alínea a), pontos i) e ii), do Acto de Adesão de 2003 | Artigo 126.º, alíneas a) e b) |
+|  |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo X, n.º 7, ponto 1), alínea a), subalíneas i) e ii), do Acto de Adesão de 2003**◄** | Artigo 126.º, alíneas a) e b) |
 |  |  |  | Anexo X, n.º 7, ponto 1, alínea c), do Acto de Adesão de 2003 | Artigo 386.º |
 |  |  |  | Anexo XI, n.º 7, ponto 1, do Acto de Adesão de 2003 | Artigo 127.º |
 |  |  |  | Anexo XI, n.º 7, ponto 2, alínea a), do Acto de Adesão de 2003 | Artigo 387.º, alínea c) |
@@ -792,8 +796,8 @@
 |  |  |  | Anexo XII, n.º 9, ponto 1, alínea a), do Acto de Adesão de 2003 | Artigo 128.º, n.ºs 1 e 2 |
 |  |  |  | Anexo XII, n.º 9, ponto 1, alínea b), do Acto de Adesão de 2003 | Artigo 128.º, n.ºs 3, 4 e 5 |
 |  |  |  | Anexo XII, n.º 9, ponto 2, do Acto de Adesão de 2003 | Artigo 388.º |
-|  |  |  | Anexo XIII, n.º 6, ponto 1, alínea a), do Acto de Adesão de 2003 | Artigo 129.º, n.ºs 1 e 2 |
-|  |  |  | Anexo XIII, n.º 6, ponto 1, alínea b), do Acto de Adesão de 2003 | Artigo 389.º |
+|  |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo XIII, n.º 9, ponto 1), alínea a), do Acto de Adesão de 2003**◄** | Artigo 129.º, n.ºs 1 e 2 |
+|  |  |  | [**►C1**](http://publications.europa.eu/resource/celex/32006L0112R%2806%29) Anexo XIII, n.º 9, ponto 1), alínea b), do Acto de Adesão de 2003**◄** | Artigo 389.º |
 |  |  |  | Anexo XIV, n.º 7, ponto 1, primeiro parágrafo, do Acto de Adesão de 2003 | Artigo 130.º, alíneas a) e b) |
 |  |  |  | Anexo XIV, n.º 7, ponto 1, segundo parágrafo, do Acto de Adesão de 2003 | — |
 |  |  |  | Anexo XIV, n.º 7, ponto 1, terceiro parágrafo, do Acto de Adesão de 2003 | Artigo 390.º |

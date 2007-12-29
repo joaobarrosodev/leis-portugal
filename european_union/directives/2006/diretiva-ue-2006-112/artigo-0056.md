@@ -16,7 +16,7 @@ f) Colocação de pessoal à disposição;
 
 g) Locação de bens móveis corpóreos, com excepção de todos os meios de transporte;
 
-h) Acesso aos sistemas de distribuição de gás natural e de electricidade, bem como prestações de serviços de transporte ou transmissão através desses sistemas, e prestação de outros serviços directamente relacionados;
+h) Acesso às redes de distribuição de gás natural e de electricidade,**◄** bem como prestações de serviços de transporte ou transmissão através desses sistemas, e prestação de outros serviços directamente relacionados;
 
 i) Serviços de telecomunicações;
 
