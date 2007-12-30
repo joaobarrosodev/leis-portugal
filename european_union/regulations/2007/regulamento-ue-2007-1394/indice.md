@@ -94,32 +94,56 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+## ANEXO I
+
+[Manipulações referidas no artigo 2.º, n.º 1, alínea c), primeiro travessão](anexo-i/manipulacoes-referidas-no-artigo-2-o-n-o-1-alinea-c-primeiro.md)
+
+## ANEXO II
+
+[Resumo das características do produto referido no artigo 10.º](anexo-ii/resumo-das-caracteristicas-do-produto-referido-no-artigo-10.md)
+
+## ANEXO III
+
+[Rotulagem da embalagem exterior/acondicionamento primário referida no artigo 11.º](anexo-iii/rotulagem-da-embalagem-exterior-acondicionamento-primario-re.md)
+
+## ANEXO IV
+
+[Folheto informativo referido no artigo 13.º](anexo-iv/folheto-informativo-referido-no-artigo-13-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc1-L_2007324PT.01012101-E0001) [JO C 309 de 16.12.2006, p. 15](http://publications.europa.eu/resource/oj/JOC_2006_309_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0001)) JO C 309 de 16.12.2006, p. 15.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc2-L_2007324PT.01012101-E0002) Parecer do Parlamento Europeu de 25 de Abril de 2007 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 30 de Outubro de 2007.
+> ([^2^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 25 de Abril de 2007 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 30 de Outubro de 2007.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc3-L_2007324PT.01012101-E0003) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1901/2006 ([JO L 378 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_378_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0003)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc4-L_2007324PT.01012101-E0004) [JO L 136 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_136_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1901/2006.
+> ([^4^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0004)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc5-L_2007324PT.01012101-E0005) [JO L 102 de 7.4.2004, p. 48](http://publications.europa.eu/resource/oj/JOL_2004_102_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0005)) JO L 102 de 7.4.2004, p. 48.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc6-L_2007324PT.01012101-E0006) [JO L 121 de 1.5.2001, p. 34](http://publications.europa.eu/resource/oj/JOL_2001_121_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 1901/2006.
+> ([^6^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0006)) JO L 121 de 1.5.2001, p. 34. Directiva alterada pelo Regulamento (CE) n.º 1901/2006.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc7-L_2007324PT.01012101-E0007) [JO L 91 de 9.4.2005, p. 13](http://publications.europa.eu/resource/oj/JOL_2005_091_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0007)) JO L 91 de 9.4.2005, p. 13.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc8-L_2007324PT.01012101-E0008) [JO L 262 de 14.10.2003, p. 22](http://publications.europa.eu/resource/oj/JOL_2003_262_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0008)) JO L 262 de 14.10.2003, p. 22.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc9-L_2007324PT.01012101-E0009) [JO L 169 de 12.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_169_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE do Parlamento Europeu e do Conselho ([JO L 247 de 21.9.2007, p. 21](http://publications.europa.eu/resource/oj/JOL_2007_247_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0009)) JO L 169 de 12.7.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE do Parlamento Europeu e do Conselho (JO L 247 de 21.9.2007, p. 21).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc10-L_2007324PT.01012101-E0010) [JO L 189 de 20.7.1990, p. 17](http://publications.europa.eu/resource/oj/JOL_1990_189_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE.
+> ([^10^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0010)) JO L 189 de 20.7.1990, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc11-L_2007324PT.01012101-E0011) [JO L 33 de 8.2.2003, p. 30](http://publications.europa.eu/resource/oj/JOL_2003_033_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0011)) JO L 33 de 8.2.2003, p. 30.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc12-L_2007324PT.01012101-E0012) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva alterada pelo Regulamento n.º 1882/2003 ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0012)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc13-L_2007324PT.01012101-E0013) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0013)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/2826dd58-85c2-497a-8674-9e104cf51293.0019.02/DOC_1#ntc14-L_2007324PT.01012101-E0014) [JO L 35 de 15.2.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_035_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1905/2005 ([JO L 304 de 23.11.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_304_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0014)) JO L 35 de 15.2.1995, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1905/2005 (JO L 304 de 23.11.2005, p. 1).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0015)) JO L 324 de 10.12.2007, p. 121.»
+
+> ([^16^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0016)) JO L 324 de 10.12.2007, p. 121.»
+
+> ([^17^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0017)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).»
+
+> ([^18^](http://publications.europa.eu/resource/cellar/b726538b-4753-4600-8497-44deb4569696.0019.03/DOC_1#src.E0018)) JO L 378 de 27.12.2006, p. 1.».
