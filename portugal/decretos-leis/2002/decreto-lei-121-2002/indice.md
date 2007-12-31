@@ -96,6 +96,8 @@
 
 [Artigo 39.º — Norma revogatória](artigo-0039.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista de substâncias activas e seus requisitos decididos a nível comunitário para inclusão em produtos biocidas](anexo-i/anexo.md)
 
 [Anexo I-A](anexo-i-a/anexo.md)
@@ -109,6 +111,10 @@
 [Anexo III-A — Dados complementares relativos às substâncias químicas e substâncias activas](anexo-iii-a/anexo.md)
 
 [Anexo III-B — Dados complementares relativos aos produtos biocidas](anexo-iii-b/anexo.md)
+
+[Anexo IV-A — Conjunto de dados relativos às substâncias activas](anexo-iv-a/anexo.md)
+
+[Anexo IV-B — Conjunto de dados relativos aos produtos biocidas](anexo-iv-b/anexo.md)
 
 [Anexo IV-A — Conjunto de dados relativos às substâncias activas](anexo-iv-a-2/anexo.md)
 

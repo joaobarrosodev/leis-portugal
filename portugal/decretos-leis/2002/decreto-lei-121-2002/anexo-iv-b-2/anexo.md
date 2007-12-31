@@ -173,3 +173,5 @@ II) No que respeita aos organismos activos, rotulagem com menção do grupo de r
 9.3 - Amostras da embalagem proposta.
 
 X - Resumo de II a IX.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 332/2007 - Diário da República n.º 194/2007, Série I de 2007-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2007-641717), em vigor a partir de 2007-12-31

@@ -215,3 +215,5 @@ IX - Medidas necessárias com vista à protecção do ser humano, dos organismos
 X - Classificação. - Propostas de atribuição de um dos grupos de risco previstos no artigo 4.º do Decreto-Lei n.º 84/97, de 16 de Abril, e respectiva justificação, acompanhadas de indicações da necessidade de os produtos conterem o sinal de risco biológico especificado no anexo II daquele decreto-lei.
 
 XI - Resumo e avaliação de II a X.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 332/2007 - Diário da República n.º 194/2007, Série I de 2007-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2007-641717), em vigor a partir de 2007-12-31
