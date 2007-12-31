@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-12-12 | Regulamento (CE) nº 2978/94 do Conselho, de 21 de Novembro de 1994 |
+| 2007-12-31 | leis-portugal (ato por identificar) |
