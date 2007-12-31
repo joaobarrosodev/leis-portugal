@@ -1,0 +1,3 @@
+###### Artigo 23.º — Número mínimo de membros
+
+Ao determinarem o número mínimo de membros de uma organização de produtores em aplicação do n.º 1, alínea b), do artigo 4.º do Regulamento (CE) n.º 1182/2007, os Estados-Membros podem prever, caso o requerente do reconhecimento seja constituído, na totalidade ou em parte, por membros que, por sua vez, sejam pessoas colectivas ou partes claramente definidas de pessoas colectivas compostas por produtores, que o número mínimo de produtores possa ser calculado com base no número de produtores associados de cada uma das pessoas colectivas ou partes claramente definidas de pessoas colectivas.

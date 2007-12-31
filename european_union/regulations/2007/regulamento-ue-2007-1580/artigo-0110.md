@@ -1,0 +1,7 @@
+###### Artigo 110.º — Controlos de primeiro nível das operações de retirada
+
+1. Os Estados-Membros efectuam, em cada organização de produtores, controlos de primeiro nível das operações de retirada, que consistem num controlo documental e de identidade, bem como num controlo físico, eventualmente por amostragem, do peso dos produtos retirados do mercado e num controlo de conformidade com as disposições do artigo 77.º, de acordo com os procedimentos estabelecidos no capítulo II do título II. O controlo terá lugar depois da recepção da comunicação prevista no n.º 1 do artigo 79.º, em observância dos prazos previstos no n.º 2 do mesmo artigo.
+
+2. Os controlos de primeiro nível previstos no n.º 1 abrangem 100 % da quantidade de produtos retirados do mercado. Na sequência desse controlo, os produtos retirados, com excepção dos destinados à distribuição gratuita, são desnaturados ou entregues à indústria de transformação, na presença das autoridades competentes, nas condições previstas pelo Estado-Membro em aplicação do artigo 81.º
+
+Contudo, caso os produtos se destinem a operações de distribuição gratuita, os Estados-Membros podem limitar-se a controlar uma proporção menor que a prevista no n.º 2, mas não inferior a 10 %, das quantidades correspondentes durante a campanha de comercialização. O controlo pode ser efectuado na organização de produtores e/ou nas instalações dos destinatários dos produtos. Se os controlos revelarem irregularidades significativas, as autoridades competentes efectuam controlos suplementares.

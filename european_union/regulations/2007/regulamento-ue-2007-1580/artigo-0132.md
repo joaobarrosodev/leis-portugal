@@ -1,0 +1,3 @@
+###### Artigo 132.º — Extensões superiores a uma campanha de comercialização
+
+Sempre que for adoptada uma extensão para um período que exceda uma campanha de comercialização, os Estados-Membros verificam, em relação a cada campanha, que as condições de representatividade previstas no n.º 3 do artigo 14.º do Regulamento (CE) n.º 1182/2007 continuam a ser observadas durante todo o período de aplicação da referida extensão. Se verificarem que estas condições deixaram de estar preenchidas, os Estados-Membros anulam imediatamente a extensão, com efeitos a partir do início da campanha de comercialização seguinte. Devem informar imediatamente de qualquer anulação a Comissão, que torna essa informação pública pelos métodos que considere adequados.

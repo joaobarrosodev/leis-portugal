@@ -1,0 +1,5 @@
+###### Artigo 17.º — Comunicações obrigatórias
+
+1. A autoridade de coordenação comunica à Comissão, para cada trimestre, o mais tardar no final do trimestre seguinte ao trimestre em questão, por país terceiro e por produto, o número de lotes e as quantidades que foram importadas nas condições previstas no artigo 13.º, o número de lotes e as quantidades que foram objecto do controlo de conformidade mencionado no n.º 1 do artigo 16.º e, dentre esses lotes, os constituídos por mercadorias que, segundo as conclusões dos organismos de controlo, não se encontravam em conformidade com os dados inscritos nos certificados de conformidade emitidos pelo organismo de controlo do país terceiro, especificando, para cada um desses lotes, a quantidade em causa, bem como a natureza dos defeitos constatados.
+
+2. As autoridades aduaneiras colaboram estreitamente com a autoridade de coordenação e/ou com os organismos de controlo, nomeadamente no respeitante à aplicação do disposto nos n.^os^ 1 e 2 do artigo 16.º, e transmitem-lhes todas as informações necessárias.

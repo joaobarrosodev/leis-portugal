@@ -1,0 +1,11 @@
+###### Artigo 19.º — Produtos destinados à transformação industrial
+
+1. Para efeitos do presente regulamento, entende-se por «produtos destinados à transformação industrial» as frutas e produtos hortícolas que são objecto de normas de comercialização e que são encaminhados para as unidades de transformação para nelas serem transformados em produtos cuja posição na nomenclatura combinada é diferente da do produto fresco inicial.
+
+2. Os organismos de controlo competentes emitem o certificado de destino industrial previsto no anexo V para os produtos, destinados à exportação para países terceiros ou importados para a Comunidade, que se destinem à transformação industrial e não estejam, portanto, submetidos, em conformidade com o n.º 1, alínea a), do artigo 3.º, à obrigação de conformidade com as normas de comercialização. Os organismos de controlo devem assegurar-se de que as disposições específicas de rotulagem previstas no n.º 4 são respeitadas.
+
+3. No estádio da importação, após emissão de qualquer dos certificados referidos no n.º 2, o organismo de controlo competente transmite sem demora à autoridade de coordenação do Estado-Membro em que será efectuada a transformação industrial uma cópia do certificado referido, bem como todas as informações necessárias para um eventual controlo das operações de transformação. Após a transformação, a empresa de transformação envia de novo o certificado ao organismo de controlo competente, que se assegura de que os produtos foram efectivamente objecto de uma transformação industrial.
+
+4. As embalagens de produtos destinados à transformação industrial devem ser rotuladas de forma visível pelo embalador com a menção «destino industrial» ou qualquer outra menção sinónima. No caso de mercadorias expedidas a granel, carregadas directamente num meio de transporte, essa indicação deve constar de um documento que acompanhe a mercadoria ou de uma ficha colocada de modo visível no interior do meio de transporte.
+
+5. Os Estados-Membros tomam todas as medidas adequadas, nomeadamente em matéria de colaboração com os outros Estados-Membros em causa, a fim de evitar que mercadorias destinadas ao mercado dos produtos frescos sejam expedidas para fora da zona de produção como mercadorias destinadas à transformação industrial.
