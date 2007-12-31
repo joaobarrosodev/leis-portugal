@@ -20,41 +20,11 @@ Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 22.º do [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), de 8 de Junho, manda o Governo, pelos Ministros de Estado e das Finanças e da Justiça, o seguinte:
 
-1 - Fica autorizado o agrupamento de entidades adjudicantes constituído pelo Instituto das Tecnologias de Informação na Justiça (ITIJ), na qualidade de representante do agrupamento, a Secretaria-Geral do Ministério da Justiça (SGMJ), a Inspecção-Geral dos Serviços de Justiça (IGSJ), o Gabinete de Política Legislativa e Planeamento (GPLP), o Gabinete de Relações Internacionais, Europeias e de Cooperação (GRIEC), a Direcção-Geral da Administração da Justiça (DGAJ), a Direcção-Geral da Administração Extrajudicial (DGAE), a Direcção-Geral dos Serviços Prisionais (DGSP), a Direcção-Geral dos Registos e do Notariado (DGRN), o Instituto de Gestão Financeira e Patrimonial da Justiça (IGFPJ), o Instituto de Reinserção Social (IRS), o Instituto Nacional de Medicina Legal (INML), os Serviços Sociais do Ministério da Justiça (SSMJ), a Polícia Judiciária (PJ) e o Centro de Estudos Judiciários (CEJ) a iniciar um procedimento prévio à contratação, de concurso público para a aquisição de serviços de comunicações electrónicas de transmissão de dados e acesso à Internet, até ao montante de Euro 15 366 942, a que acresce o IVA à taxa legal em vigor, que envolve despesa em anos económicos diferentes, repartida pelos diversos organismos, e de acordo com a seguinte distribuição e escalonamento:
+1 - Fica autorizado o agrupamento de entidades adjudicantes constituído pelo Instituto das Tecnologias de Informação na Justiça, I.P. (ITIJ), na qualidade de representante do agrupamento, a Secretaria-Geral do Ministério da Justiça (SGMJ), a Inspecção-Geral dos Serviços de Justiça (IGSJ), a Direcção-Geral de Política da Justiça (DGPJ), a Direcção-Geral da Administração da Justiça (DGAJ), o Gabinete para a Resolução Alternativa de Litígios (GRAL), a Direcção-Geral dos Serviços Prisionais (DGSP), a Direcção-Geral da Reinserção Social (DGRS), o Instituto dos Registos e do Notariado, I.P. (IRN), o Instituto de Gestão Financeira e de Infra-estruturas na Justiça, I.P. (IGFIJ), o Instituto Nacional de Medicina Legal, I.P. (INML), a Polícia Judiciária (PJ) e o Centro de Estudos Judiciários (CEJ), à aquisição de serviços de comunicações electrónicas de transmissão de dados e acesso à Internet, pelo período de três anos (36 meses), que envolve despesa nos anos económicos de 2007, 2008, 2009 e 2010, repartida pelos diversos organismos, de acordo com os seguintes limites máximos, distribuição e escalonamento, a que acresce o IVA à taxa legal em vigor:
 
-Entidade ... 2006 ... 2007 ... 2008
+[(ver documento original)](https://files.diariodarepublica.pt/2s/2007/12/251000000/3817638177.pdf)
 
-Instituto das Tecnologias de Informação na Justiça ... 3 801 653 ... 3 801 653 ... 3 801 653
-
-Secretaria-Geral do Ministério da Justiça ... 4 959 ... 4 959 ... 4 959
-
-Inspecção-Geral dos Serviços de Justiça ... 4 132 ... 4 132 ... 4 132
-
-Gabinete de Política Legislativa e Planeamento ... 9 091 ... 9 091 ... 9 091
-
-Gabinete de Relações Internacionais, Europeias e de Cooperação ... 3 306 ... 3 306 ... 3 306
-
-Direcção-Geral da Administração da Justiça ... 82 645 ... 82 645 ... 82 645
-
-Direcção-Geral da Administração Extrajudicial ... 57 851 ... 57 851 ... 57 851
-
-Direcção-Geral dos Serviços Prisionais ... 165 289 ... 165 289 ... 165 289
-
-Direcção-Geral dos Registos e do Notariado ... 619 835 ... 619 835 ... 619 835
-
-Instituto de Gestão Financeira e Patrimonial da Justiça ... 8 264 ... 8 264 ... 8 264
-
-Instituto de Reinserção Social ... 148 760 ... 148 760 ... 148 760
-
-Instituto Nacional de Medicina Legal ... 16 529 ... 16 529 ... 16 529
-
-Serviços Sociais do Ministério da Justiça ... 8 264 ... 8 264 ... 8 264
-
-Polícia Judiciária ... 181 818 ... 181 818 ... 181 818
-
-Centro de Estudos Judiciários ... 9 917 ... 9 917 ... 9 917
-
-Total ... 5 122 313 ... 5 122 313 ... 5 122 313
+> Alterado pelo/a [Portaria n.º 1216/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1216-2007-3632756), publicado em 2007-12-31.
 
 2 - A importância fixada para cada ano pode ser acrescida do saldo apurado no ano que antecede.
 
