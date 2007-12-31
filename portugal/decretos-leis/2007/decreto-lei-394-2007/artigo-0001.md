@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0049" title="Link para Directiva da Comunidade Europeia">2004/49/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0018" title="Link para Directiva da Comunidade Europeia">95/18/CE</a>, do Conselho, de 29 de Julho, relativa à repartição de capacidade da infra-estrutura ferroviária, à aplicação de taxas de utilização da infra-estrutura ferroviária e à certificação de segurança.
