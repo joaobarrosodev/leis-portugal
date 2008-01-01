@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2008-01-01 | REGULAMENTO (CE) N. o 1182/2007 e mais 2 atos |
