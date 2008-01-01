@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-01-12 | Directiva 2001/113/CE do Conselho, de 20 de Dezembro de 2001 |
 | 2004-07-12 | M1 |
+| 2008-01-01 | REGULAMENTO (CE) n. o 1182/2007 |
