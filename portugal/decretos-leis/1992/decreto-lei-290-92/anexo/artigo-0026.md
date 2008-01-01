@@ -2,7 +2,7 @@
 
 1 - As pessoas singulares ou colectivas que efectuem transmissões de bens nas condições previstas nos n.os 1 e 2 do artigo 11.º deverão entregar a declaração a que se refere o artigo 30.º do Código do IVA.
 
-2 - A declaração a que se refere o número anterior deverá ser apresentada na repartição de finanças competente até ao fim do mês seguinte àquele em que tenha sido excedido o montante previsto na alínea c) do n.º 1 do artigo 11.º, produzindo efeitos a partir da data da sua apresentação.
+2 - A declaração a que se refere o número anterior deve ser apresentada em qualquer serviço de finanças até ao fim do mês seguinte àquele em que tenha sido excedido o montante previsto na alínea c) do n.º 1 do artigo 11.º, a qual produz efeitos desde a data, inclusive, da transmissão de bens em que aquele montante tenha sido excedido.
 
 3 - As pessoas singulares ou colectivas que tenham exercido a opção a que se refere a alínea b) do n.º 2 do artigo 11.º ou que transmitam bens sujeitos, no território nacional, a impostos especiais de consumo, nos termos da alínea a) do mesmo número, deverão entregar a declaração referida no artigo 30.º do Código do IVA.
 
@@ -15,5 +15,7 @@
 7 - A declaração referida nos n.os 5 e 6 deverá ser apresentada na repartição de finanças competente durante o mês de Janeiro de um dos anos seguintes àquele em que se tiver completado o prazo aí mencionado, produzindo efeitos a partir de 1 de Janeiro do ano da sua apresentação.
 
 8 - As pessoas singulares ou colectivas que pretendam exercer a opção a que se refere o n.º 3 do artigo 10.º deverão apresentar a declaração prevista no artigo 31.º do Código do IVA, devendo igualmente apresentar a referida declaração caso pretendam renunciar ao regime por que optaram.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 393/2007 - Diário da República n.º 251/2007, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-2007-628016), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 30.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
