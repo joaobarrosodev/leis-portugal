@@ -6,7 +6,7 @@ Derrogações em matéria de convites à apresentação de propostas
 
 1. Podem ser concedidas subvenções sem convite à apresentação de propostas exclusivamente nos seguintes casos:
 
-a) No âmbito da ajuda humanitária, na acepção do Regulamento (CE) n.º 1257/96 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/10395f00-ab1b-4c85-9f17-abcc740fcabb.0017.03/DOC_1#E0022)), e das ajudas que visam dar resposta a situações de crise como definidas no n.º 2;
+a) No âmbito da ajuda humanitária, na acepção do Regulamento (CE) n.º 1257/96 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/f17fe2a2-3b99-49ca-a9fd-74ebb86f3467.0018.03/DOC_1#E0022)), e das ajudas que visam dar resposta a situações de crise como definidas no n.º 2;
 
 b) Noutros casos urgentes excepcionais e devidamente justificados;
 
@@ -24,4 +24,4 @@ Os casos referidos na alínea f) do primeiro parágrafo serão devidamente justi
 
 a) A salvaguarda de valores comuns, de interesses fundamentais, da independência e integridade da União Europeia;
 
-b) A segurança da União Europeia, a manutenção da paz e a segurança internacional, a promoção da cooperação internacional ou o desenvolvimento e reforço da democracia, do Estado de direito, do respeito dos direitos do Homem e das liberdades fundamentais, em conformidade com o artigo 11.º do Tratado da União Europeia e com o artigo 3.º do Regulamento (CE) n.º 381/2001 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/10395f00-ab1b-4c85-9f17-abcc740fcabb.0017.03/DOC_1#E0023)).
+b) A segurança da União Europeia, a manutenção da paz e a segurança internacional, a promoção da cooperação internacional ou o desenvolvimento e reforço da democracia, do Estado de direito, do respeito dos direitos do Homem e das liberdades fundamentais, em conformidade com o artigo 11.º do Tratado da União Europeia e com o artigo 3.º do Regulamento (CE) n.º 381/2001 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/f17fe2a2-3b99-49ca-a9fd-74ebb86f3467.0018.03/DOC_1#E0023)).

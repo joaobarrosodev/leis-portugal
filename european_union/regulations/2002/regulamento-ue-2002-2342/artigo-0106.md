@@ -32,12 +32,14 @@ O gestor orçamental competente pode decidir pela aplicação de um prazo único
 
 O prazo de pagamento por transcorrer recomeça a contar na data em que o pedido de pagamento formulado correctamente for registado pela primeira vez.
 
-5. No termo dos prazos referidos nos n.^os^ 1 e 2, o credor pode, nos dois meses subsequentes à recepção do pagamento em atraso, reclamar juros nos termos das seguintes disposições:
+5. No termo dos prazos referidos nos n.^os^ 1, 2 e 3, o credor tem direito a juros nos termos das seguintes disposições:
 
-a) A taxa de juro é a taxa referida no primeiro parágrafo da alínea 2 do artigo 86.º;
+a) As taxas de juro são as referidas no primeiro parágrafo do n.º 2 do artigo 86.º;
 
 b) São devidos juros relativos ao período decorrido entre o dia de calendário seguinte ao do termo do prazo de pagamento e a data do pagamento.
 
-O disposto no primeiro parágrafo não se aplica aos Estados-Membros.
+Excepcionalmente, quando os juros calculados nos termos do disposto no primeiro parágrafo forem iguais ou inferiores a 200 EUR, estes só serão pagos a pedido do credor, pedido que deve ser efectuado no prazo de dois meses a contar do recebimento do pagamento em atraso.
+
+O disposto no primeiro e segundo parágrafos não se aplica aos Estados-Membros.
 
 6. Cada instituição apresentará à autoridade orçamental um relatório sobre o cumprimento dos prazos e sobre a suspensão dos prazos previstos nos n.^os^ 1 a 5. O relatório da Comissão será anexado à síntese dos relatórios anuais de actividade a que se refere o n.º 7 do artigo 60.º do Regulamento Financeiro.

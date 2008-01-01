@@ -22,7 +22,7 @@ a) Subvenções para uma acção de valor igual ou superior a 750 000 EUR, quand
 
 b) Subvenções de funcionamento de 100 000 euros ou mais.**◄**
 
-[**►M2**](http://publications.europa.eu/resource/celex/32006R1248) Em função da sua análise dos riscos, o gestor orçamental competente pode igualmente conceder uma dispensa da obrigação de apresentação da certificação das demonstrações financeiras e das contas subjacentes:**◄**
+Em função da sua análise dos riscos, o gestor orçamental competente pode igualmente conceder uma dispensa da obrigação de apresentação da certificação das demonstrações financeiras e das contas subjacentes:
 
 a) Os organismos públicos e as organizações internacionais referidas no artigo 43.º
 

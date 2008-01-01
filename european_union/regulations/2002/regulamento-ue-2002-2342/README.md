@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-08-05 | REGULAMENTO (CE, EURATOM) N. o 1261/2005 |
 | 2006-08-22 | REGULAMENTO (CE, EURATOM) N. o 1248/2006 |
 | 2007-05-01 | REGULAMENTO (CE, EURATOM) N. o 478/2007 |
+| 2008-01-01 | leis-portugal (ato por identificar) |
