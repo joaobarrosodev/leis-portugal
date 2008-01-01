@@ -8,6 +8,8 @@
 
 4 - Para fundamentar a decisão, na acção a que se refere o n.º 1, o tribunal deve pedir parecer à segurança social.
 
-5 - As importâncias cobradas revertem para o Cofre Geral dos Tribunais, sem prejuízo de serem pagos despesas e honorários nos termos de nota apresentada pelo patrono, deduzidos os montantes devidos a título de remuneração de patrono nos termos da presente lei.
+5 - As importâncias cobradas revertem para o Instituto de Gestão Financeira e de Infra-Estruturas de Justiça, I. P.
 
 6 - O disposto nos números anteriores não prejudica a instauração de procedimento criminal se, para beneficiar da protecção jurídica, o requerente cometer crime.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01

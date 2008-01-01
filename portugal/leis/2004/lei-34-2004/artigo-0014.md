@@ -1,9 +1,11 @@
 ###### Artigo 14.º — Âmbito
 
-1 - A consulta jurídica abrange a apreciação liminar da inexistência de fundamento legal da pretensão, para efeito de nomeação de patrono oficioso.
+1 - A consulta jurídica consiste no esclarecimento técnico sobre o direito aplicável a questões ou casos concretos nos quais avultem interesses pessoais legítimos ou direitos próprios lesados ou ameaçados de lesão.
 
-2 - A consulta jurídica pode compreender a realização de diligências extrajudiciais ou comportar mecanismos informais de mediação e conciliação, conforme constar do regulamento dos gabinetes de consulta jurídica.
+2 - No âmbito da consulta jurídica cabem ainda as diligências extrajudiciais que decorram directamente do conselho jurídico prestado ou que se mostrem essenciais para o esclarecimento da questão colocada.
 
-3 - Da apreciação que conclua pela inexistência de fundamento legal de pretensão cabe reclamação para o conselho distrital da Ordem dos Advogados, que assegura sempre a reapreciação, nos termos do regulamento dos gabinetes de consulta jurídica.
+3 - (Revogado).
 
-4 - O regulamento referido nos números anteriores é proposto pela Ordem dos Advogados e aprovado por portaria do Ministro da Justiça.
+4 - (Revogado) .
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01

@@ -4,10 +4,14 @@
 
 2 - Decorrido o prazo referido no número anterior sem que tenha sido proferida uma decisão, considera-se tacitamente deferido e concedido o pedido de protecção jurídica.
 
-3 - No caso previsto no número anterior é suficiente a menção em tribunal da formação do acto tácito e, quando estiver em causa um pedido de nomeação de patrono, a tramitação subsequente à formação do acto tácito obedecerá às seguintes regras:
+3 - No caso previsto no número anterior, é suficiente a menção em tribunal da formação do acto tácito e, quando estiver em causa um pedido de nomeação de patrono, a tramitação subsequente à formação do acto tácito obedecerá às seguintes regras:
 
-a) Nos casos em que o pedido tiver sido apresentado na pendência de acção judicial, o tribunal em que a causa está pendente notifica a Ordem dos Advogados para proceder à nomeação do mandatário forense;
+a) Quando o pedido tiver sido apresentado na pendência de acção judicial, o tribunal em que a causa está pendente solicita à Ordem dos Advogados que proceda à nomeação do patrono, nos termos da portaria referida no n.º 2 do artigo 45.º;
 
-b) Nos casos em que o pedido não tiver sido apresentado na pendência de acção judicial, incumbe ao interessado solicitar à Ordem dos Advogados a nomeação do mandatário forense, mediante exibição do documento comprovativo da apresentação do requerimento de protecção jurídica.
+b) Quando o pedido não tiver sido apresentado na pendência de acção judicial, incumbe ao interessado solicitar a nomeação do patrono, nos termos da portaria referida no n.º 2 do artigo 45.º
 
-4 - Os serviços da segurança social enviam mensalmente relação dos pedidos de protecção jurídica tacitamente deferidos à comissão prevista no n.º 2 do artigo 20.º, à Direcção-Geral da Administração da Justiça, à Ordem dos Advogados, se o pedido envolver a nomeação de patrono, e, se o requerimento tiver sido apresentado na pendência de acção judicial, ao tribunal em que esta se encontra pendente.
+4 - O tribunal ou, no caso referido na alínea b) do número anterior, a Ordem dos Advogados devem confirmar junto dos serviços da segurança social a formação do acto tácito, devendo estes serviços responder no prazo máximo de dois dias úteis.
+
+5 - Enquanto não for possível disponibilizar a informação de forma desmaterializada e em tempo real, os serviços da segurança social enviam mensalmente a informação relativa aos pedidos de protecção jurídica tacitamente deferidos ao Gabinete para a Resolução Alternativa de Litígios, à Ordem dos Advogados, se o pedido envolver a nomeação de patrono, e ao tribunal em que a acção se encontra, se o requerimento tiver sido apresentado na pendência de acção judicial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01

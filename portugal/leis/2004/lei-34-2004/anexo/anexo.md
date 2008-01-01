@@ -1,23 +1,67 @@
-## Anexo — I - Apreciação da insuficiência económica
+## Anexo — Cálculo do rendimento relevante para efeitos de protecção jurídica
 
-1 - A insuficiência económica é apreciada da seguinte forma:
+I - Rendimento relevante para efeitos de protecção jurídica
 
-a) O requerente cujo agregado familiar tem um rendimento relevante para efeitos de protecção jurídica igual ou menor do que um quinto do salário mínimo nacional não tem condições objectivas para suportar qualquer quantia relacionada com os custos de um processo;
+1 - O rendimento relevante para efeitos de protecção jurídica (Y(índice AP)) é o montante que resulta da diferença entre o valor do rendimento líquido completo do agregado familiar (Y(índice C)) e o valor da dedução relevante para efeitos de protecção jurídica (A), ou seja, Y(índice AP) = Y(índice C) - A.
 
-b) O requerente cujo agregado familiar tem um rendimento relevante para efeitos de protecção jurídica superior a um quinto e igual ou menor do que metade do valor do salário mínimo nacional considera-se que tem condições objectivas para suportar os custos da consulta jurídica e por conseguinte não deve beneficiar de consulta jurídica gratuita, devendo, todavia, usufruir do benefício de apoio judiciário;
+2 - O rendimento relevante para efeitos de protecção jurídica (Y(índice AP)) é expresso em múltiplos do indexante de apoios sociais.
 
-c) O requerente cujo agregado familiar tem um rendimento relevante para efeitos de protecção jurídica superior a metade e igual ou menor do que duas vezes o valor do salário mínimo nacional tem condições objectivas para suportar os custos da consulta jurídica, mas não tem condições objectivas para suportar pontualmente os custos de um processo e, por esse motivo, deve beneficiar do apoio judiciário na modalidade de pagamento faseado, previsto na alínea d) do n.º 1 do artigo 16.º da presente lei;
+II - Rendimento líquido completo do agregado familiar
 
-d) Não se encontra em situação de insuficiência económica o requerente cujo agregado familiar tem um rendimento relevante para efeitos de protecção jurídica superior a duas vezes o valor do salário mínimo nacional.
+1 - O valor do rendimento líquido completo do agregado familiar (Y(índice C)) resulta da soma do valor da receita líquida do agregado familiar (Y) com o montante da renda financeira implícita calculada com base nos activos patrimoniais do agregado familiar (Y(índice R)), ou seja, Y(índice C) = Y + Y(índice R).
 
-2 - Se o valor dos créditos depositados em contas bancárias e o montante de valores mobiliários admitidos à negociação em mercado regulamentado de que o requerente ou qualquer membro do seu agregado familiar sejam titulares forem superiores a 40 vezes o valor do salário mínimo nacional, considera-se que o requerente de protecção jurídica não se encontra em situação de insuficiência económica, independentemente do valor do rendimento do agregado familiar.
+2 - Por receita líquida do agregado familiar (Y) entende-se o rendimento depois da dedução do imposto sobre o rendimento e das contribuições obrigatórias para regimes de protecção social.
 
-3 - Para os efeitos desta lei, considera-se que pertencem ao mesmo agregado familiar as pessoas que vivam em economia comum com o requerente de protecção jurídica.
+3 - O cálculo da renda financeira implícita é efectuado nos termos previstos no n.º v.
 
-II - Cálculo do montante da prestação mensal na modalidade de pagamento faseado
+III - Dedução relevante para efeitos de protecção jurídica
 
-Nos termos da alínea c) do n.º 1 do n.º I, o valor da prestação mensal do pagamento faseado de taxa de justiça e demais encargos com o processo, de honorários de patrono nomeado e de remuneração do solicitador de execução designado é o seguinte:
+1 - O valor da dedução relevante para efeitos de protecção jurídica (A) resulta da soma do valor da dedução de encargos com necessidades básicas do agregado familiar (D) com o montante da dedução de encargos com a habitação do agregado familiar (H), ou seja, A = D + H.
 
-a) 1/72 do valor anual do rendimento relevante para efeitos de protecção jurídica, se este for igual ou inferior ao valor do salário mínimo nacional;
+2 - O valor da dedução de encargos com necessidades básicas do agregado familiar (D) resulta da aplicação da seguinte fórmula:
 
-b) 1/36 do valor anual do rendimento relevante para efeitos de protecção jurídica, se este for superior ao valor do salário mínimo nacional.
+(ver documento original)
+
+em que n é o número de elementos do agregado familiar e d é o coeficiente de dedução de despesas com necessidades básicas do agregado familiar, determinado em função dos diversos escalões de rendimento, de acordo com o previsto na tabela do n.º vi.
+
+3 - O montante da dedução de encargos com a habitação do agregado familiar (H) resulta da aplicação do coeficiente (h) ao valor do rendimento líquido completo do agregado familiar (Y(índice C)),
+
+ou seja, H = h + Y(índice C), em que h é determinado em função dos diversos escalões de rendimento, de acordo com o previsto na tabela do n.º vii.
+
+IV - Fórmula de cálculo do valor do rendimento relevante para efeitos de protecção jurídica
+
+O valor do rendimento relevante para efeitos de protecção jurídica, especificado nos n.os i a iii, é calculado através da seguinte fórmula:
+
+(ver documento original)
+
+A fórmula de cálculo resulta das seguintes identidades algébricas:
+
+(ver documento original)
+
+Portanto, por operações aritméticas elementares:
+
+(ver documento original)
+
+V - Cálculo da renda financeira implícita
+
+1 - O montante da renda financeira implícita a que se refere o n.º 1 do n.º ii é calculado mediante a aplicação de uma taxa de juro de referência ao valor dos activos patrimoniais do agregado familiar.
+
+2 - A taxa de juro de referência é a taxa EURIBOR a seis meses correspondente ao valor médio verificado nos meses de Dezembro ou de Junho últimos, consoante o requerimento de protecção jurídica seja apresentado, respectivamente, no 1.º ou no 2.º semestres do ano civil em curso.
+
+3 - Entende-se por valor dos bens imóveis aquele que for mais elevado entre o declarado pelo requerente no pedido de protecção jurídica, o inscrito na matriz predial e o constante do documento que haja titulado a respectiva aquisição.
+
+4 - Quando se trate da casa de morada de família, no cálculo referido no n.º 1 apenas se contabiliza o valor daquela se for superior a (euro) 100 000 e na estrita medida desse excesso.
+
+5 - O valor das participações sociais e dos valores mobiliários é aquele que resultar da cotação observada em bolsa no dia anterior ao da apresentação do requerimento de protecção jurídica ou, na falta deste, o seu valor nominal.
+
+6 - Entende-se por valor dos bens móveis sujeitos a registo o respectivo valor de mercado.
+
+VI - Tabela a que se refere o n.º 2 do n.º iii
+
+(ver documento original)
+
+VII - Tabela a que se refere o n.º 3 do n.º iii
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01

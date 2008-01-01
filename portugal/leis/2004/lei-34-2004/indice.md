@@ -26,6 +26,10 @@
 
 [Artigo 8.º — Insuficiência económica](artigo-0008.md)
 
+[Artigo 8.º-A — Apreciação da insuficiência económica](artigo-0008-a.md)
+
+[Artigo 8.º-B — Prova da insuficiência económica](artigo-0008-b.md)
+
 [Artigo 9.º — Isenções](artigo-0009.md)
 
 [Artigo 10.º — Cancelamento da protecção jurídica](artigo-0010.md)
@@ -40,7 +44,7 @@
 
 [Artigo 14.º — Âmbito](artigo-0014.md)
 
-[Artigo 15.º — Gabinetes de consulta jurídica](artigo-0015.md)
+[Artigo 15.º — Prestação da consulta jurídica](artigo-0015.md)
 
 #### Secção III — Apoio judiciário
 
@@ -48,7 +52,7 @@
 
 [Artigo 17.º — Âmbito de aplicação](artigo-0017.md)
 
-[Artigo 18.º — Oportunidade do pedido de apoio judiciário](artigo-0018.md)
+[Artigo 18.º — Pedido de apoio judiciário](artigo-0018.md)
 
 #### Secção IV — Procedimento
 
@@ -86,6 +90,8 @@
 
 [Artigo 35.º — Substituição em diligência processual](artigo-0035.md)
 
+[Artigo 35.º-A — Atribuição de agente de execução](artigo-0035-a.md)
+
 [Artigo 36.º — Encargos](artigo-0036.md)
 
 [Artigo 37.º — Regime subsidiário](artigo-0037.md)
@@ -98,7 +104,7 @@
 
 [Artigo 40.º — Escolha de advogado](artigo-0040.md)
 
-[Artigo 41.º — Escalas](artigo-0041.md)
+[Artigo 41.º — Escalas de prevenção](artigo-0041.md)
 
 [Artigo 42.º — Dispensa de patrocínio](artigo-0042.md)
 
@@ -108,7 +114,7 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 45.º — Competências da Ordem dos Advogados](artigo-0045.md)
+[Artigo 45.º — Participação dos profissionais forenses no acesso ao direito](artigo-0045.md)
 
 [Artigo 46.º — Colaboração de outras instituições com a Ordem dos Advogados](artigo-0046.md)
 
@@ -126,4 +132,6 @@
 
 [Artigo 53.º — Entrada em vigor](artigo-0053.md)
 
-[Anexo — I - Apreciação da insuficiência económica](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — Cálculo do rendimento relevante para efeitos de protecção jurídica](anexo/anexo.md)

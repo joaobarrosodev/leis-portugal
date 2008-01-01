@@ -8,7 +8,7 @@
 
 4 - O pedido deve especificar a modalidade de protecção jurídica pretendida, nos termos dos artigos 6.º e 16.º, e, sendo caso disso, quais as modalidades que pretende cumular.
 
-5 - O pedido deve ser feito em duplicado se for apresentado por uma sociedade, estabelecimento individual de responsabilidade limitada ou comerciante em nome individual e a causa for relativa ao exercício do comércio, sendo uma das cópias remetida, pelos serviços de segurança social, ao Ministério Público da comarca da residência ou sede do requerente, a fim de, verificados os pressupostos legais, ser instaurado processo de insolvência ou de recuperação da empresa.
+5 -(Revogado).
 
 6 - A prova da entrega do requerimento de protecção jurídica pode ser feita:
 
@@ -18,4 +18,4 @@ b) Por qualquer meio idóneo de certificação mecânica ou electrónica da rece
 
 7 - É da competência dos serviços da segurança social a identificação rigorosa dos elementos referentes aos beneficiários, bem como a identificação precisa do fim a que se destina o apoio judiciário, para os efeitos previstos no n.º 5 do artigo 24.º e nos artigos 30.º e 31.º
 
-> Nota: [Artigo 21.º, Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936) A alteração introduzida ao presente artigo produz efeitos a partir da data da entrada em vigor do decreto regulamentar nele previsto.
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01

@@ -1,5 +1,13 @@
-###### Artigo 15.º — Gabinetes de consulta jurídica
+###### Artigo 15.º — Prestação da consulta jurídica
 
-1 - Em cooperação com a Ordem dos Advogados e com as autarquias locais interessadas, o Ministério da Justiça garante a existência de gabinetes de consulta jurídica, com vista à gradual cobertura territorial do País.
+1 - A consulta jurídica pode ser prestada em gabinetes de consulta jurídica ou nos escritórios dos advogados que adiram ao sistema de acesso ao direito.
 
-2 - Os gabinetes de consulta jurídica referidos no número anterior podem abranger a prestação de serviços por solicitadores, em moldes a convencionar entre a respectiva Câmara e a Ordem dos Advogados.
+2 - A prestação de consulta jurídica deve, tendencialmente, cobrir todo o território nacional.
+
+3 - A criação de gabinetes de consulta jurídica, bem como as suas regras de funcionamento, são aprovadas por portaria do membro do Governo responsável pela área da justiça, ouvida a Ordem dos Advogados.
+
+4 - Os gabinetes de consulta jurídica podem abranger a prestação de serviços por solicitadores, em moldes a convencionar entre a Câmara dos Solicitadores, a Ordem dos Advogados e o Ministério da Justiça.
+
+5 - O disposto nos números anteriores não obsta à prestação de consulta jurídica por outras entidades públicas ou privadas sem fins lucrativos, nos termos da lei ou a definir por protocolo celebrado entre estas entidades e a Ordem dos Advogados e sujeito a homologação pelo Ministério da Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01
