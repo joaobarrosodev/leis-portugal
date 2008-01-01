@@ -116,20 +116,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0001)) JO n.º C 214 de 4. 8. 1994, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0001)) JO n.º C 214 de 4. 8. 1994, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0002)) JO n.º C 15 de 19. 6. 1995, p. 493.
+> ([^2^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0002)) JO n.º C 15 de 19. 6. 1995, p. 493.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0003)) JO n.º C 397 de 31. 12. 1994, p. 6.
+> ([^3^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0003)) JO n.º C 397 de 31. 12. 1994, p. 6.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0004)) JO n.º L 219 de 28. 8. 1993, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0004)) JO n.º L 219 de 28. 8. 1993, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0005)) JO n.º L 181 de 28. 6. 1989, p. 47.
+> ([^5^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0005)) JO n.º L 181 de 28. 6. 1989, p. 47.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0006)) JO n.º L 151 de 15. 6. 1990, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0006)) JO n.º L 151 de 15. 6. 1990, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0007)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^7^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0007)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0018)) JO L 183 de 14.7.1975, p. 3.
+> ([^8^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0011)) JO L 183 de 14.7.1975, p. 3.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e23ef389-1f8e-46e3-960e-b7259ae5701a.0017.03/DOC_1#src.E0019)) JO L 183 de 14.7.1975, p. 3.
+> ([^9^](http://publications.europa.eu/resource/cellar/753e747f-9575-40cb-80bb-946e65e9b1f1.0018.03/DOC_1#src.E0012)) JO L 183 de 14.7.1975, p. 3.
