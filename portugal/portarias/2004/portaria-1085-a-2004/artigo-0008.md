@@ -10,4 +10,8 @@
 
 4 - (Revogado.)
 
+> Nota: [Artigo 6.º, Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076) As alterações introduzidas pela Lei n.º 47/2007 aplicam-se apenas aos pedidos de protecção jurídica apresentados após 1 de janeiro de 2008.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01
+
 > Alterado pelo/a 2.º do/a [Portaria n.º 288/2005 - Diário da República n.º 56/2005, Série I-B de 2005-03-21](https://diariodarepublica.pt/dr/detalhe/portaria/288-2005-578540), em vigor a partir de 2005-03-22

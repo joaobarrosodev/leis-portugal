@@ -20,6 +20,8 @@
 
 #### Secção II — Apreciação do requerimento
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01
+
 [Artigo 6.º — Rendimento relevante para efeitos de protecção jurídica](artigo-0006.md)
 
 [Artigo 7.º — Rendimento líquido completo do agregado familiar](artigo-0007.md)
@@ -45,6 +47,8 @@
 [Artigo 15.º — Documentos relativos ao activo e passivo](artigo-0015.md)
 
 ### Capítulo IV — Comissão de apreciação
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 47/2007 - Diário da República n.º 165/2007, Série I de 2007-08-28](https://diariodarepublica.pt/dr/detalhe/lei/47-2007-641076), em vigor a partir de 2008-01-01
 
 [Artigo 16.º — Mandato](artigo-0016.md)
 
