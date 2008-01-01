@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Valor dos donativos em espécie](artigo-0011.md)
 
+[Artigo 11.º-A — Obrigações acessórias das entidades beneficiárias](artigo-0011-a.md)
+
 ### Capítulo III — Incentivos não fiscais
 
 [Artigo 12.º — Rede Nacional do Mecenato Científico](artigo-0012.md)
