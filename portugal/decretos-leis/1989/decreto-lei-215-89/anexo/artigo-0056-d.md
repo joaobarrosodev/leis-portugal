@@ -62,11 +62,19 @@ e) Associações promotoras do desporto e associações dotadas do estatuto de u
 
 f) Centros de cultura e desporto organizados nos termos dos Estatutos do INATEL, com excepção dos donativos abrangidos pela alínea c) do n.º 3;
 
-g) Estabelecimentos de ensino, escolas profissionais, escolas artísticas e jardins-de-infância legalmente reconhecidos pelo Ministério da Educação;
+g) Estabelecimentos de ensino, escolas profissionais, escolas artísticas, creches, lactários e jardins-de-infância legalmente reconhecidos pelo ministério competente;
 
 h) Instituições responsáveis pela organização de feiras universais ou mundiais, nos termos a definir por resolução do Conselho de Ministros.
 
-7 - Os donativos previstos no número anterior são levados a custos em valor correspondente a 120% do respectivo total ou a 130% quando atribuídos ao abrigo de contratos plurianuais celebrados para fins específicos que fixem os objectivos a prosseguir pelas entidades beneficiárias e os montantes a atribuir pelos sujeitos passivos.
+i) Organismos públicos de produção artística responsáveis pela promoção de projectos relevantes de serviço público nas áreas do teatro, música, ópera e bailado.
+
+7 - Os donativos previstos no número anterior são levados a custos, em valor correspondente a:
+
+a) 120 % do respectivo total;
+
+b) 130 %, quando atribuídos ao abrigo de contratos plurianuais celebrados para fins específicos que fixem os objectivos a prosseguir pelas entidades beneficiárias e os montantes a atribuir pelos sujeitos passivos;
+
+c) 140 %, quando atribuídos às creches, lactários e jardins-de-infância previstos na alínea g) e para as entidades referidas na alínea i) do número anterior.
 
 8 - São considerados custos ou perdas do exercício, até ao limite de 1/1000 do volume de vendas ou dos serviços prestados no exercício da actividade comercial, industrial ou agrícola, as importâncias atribuídas pelos associados aos respectivos organismos associativos a que pertençam, com vista à satisfação dos seus fins estatutários.
 
@@ -77,5 +85,7 @@ h) Instituições responsáveis pela organização de feiras universais ou mundi
 11 - No caso de donativos em espécie, o valor a considerar para efeitos do cálculo da dedução ao lucro tributável é o valor fiscal que os bens tiverem no exercício em que forem doados, deduzido, quando for caso disso, das reintegrações ou provisões efectivamente praticadas e aceites como custo fiscal ao abrigo da legislação aplicável.
 
 12 - A dedução a efectuar nos termos dos n.os 3 a 8, bem como do artigo 56.º-G, não pode ultrapassar na sua globalidade 8/1000 do volume de vendas ou dos serviços prestados realizados pela empresa no exercício.
+
+> Alterado pelo/a Artigo 73.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01

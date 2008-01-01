@@ -80,6 +80,8 @@
 
 [Artigo 14.º — Fundos de pensões e equiparáveis](anexo/artigo-0014.md)
 
+[Artigo 14.º-A — Regime público de capitalização](anexo/artigo-0014-a.md)
+
 [Artigo 15.º — Contribuições das entidades patronais para regimes de segurança social](anexo/artigo-0015.md)
 
 [Artigo 16.º — Deficientes](anexo/artigo-0016.md)
@@ -124,7 +126,7 @@
 
 [Artigo 30.º — Depósitos de instituições de crédito não residentes](anexo/artigo-0030.md)
 
-[Artigo 31.º — Sociedades gestoras de participações sociais (SGPS) e sociedades de capital de risco (SCR)](anexo/artigo-0031.md)
+[Artigo 31.º — Sociedades gestoras de participações sociais (SGPS), sociedades de capital de risco (SCR) e investidores de capital de risco (ICR)](anexo/artigo-0031.md)
 
 [Artigo 32.º — Clubes de investidores](anexo/artigo-0032.md)
 
@@ -156,7 +158,7 @@
 
 [Artigo 39.º — Benefícios fiscais ao investimento de natureza contratual](anexo/artigo-0039.md)
 
-[Artigo 39.º-A — Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos países africanos de língua oficial portuguesa](anexo/artigo-0039-a.md)
+[Artigo 39.º-A — Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos países africanos de língua oficial portuguesa e na República Democrática de Timor-Leste.](anexo/artigo-0039-a.md)
 
 [Artigo 39.º-B — Benefícios relativos à interioridade](anexo/artigo-0039-b.md)
 

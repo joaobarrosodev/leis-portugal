@@ -2,13 +2,15 @@
 
 1 - Às empresas que exerçam, directamente e a título principal, uma actividade económica de natureza agrícola, comercial, industrial ou de prestação de serviços nas áreas do interior, adiante designadas «áreas beneficiárias», são concedidos os benefícios fiscais seguintes:
 
-a) É reduzida a 20% a taxa do imposto sobre o rendimento das pessoas colectivas (IRC), prevista no n.º 1 do artigo 80.º do respectivo Código, para as entidades cuja actividade principal se situe nas áreas beneficiárias;
+a) É reduzida a 15 % a taxa do imposto sobre o rendimento das pessoas colectivas (IRC), prevista no n.º 1 do artigo 80.º do respectivo Código, para as entidades cuja actividade principal se situe nas áreas beneficiárias;
 
-b) No caso de instalação de novas entidades, cuja actividade principal se situe nas áreas beneficiárias, a taxa referida no número anterior é reduzida a 15% durante os primeiros cinco exercícios de actividade;
+b) No caso de instalação de novas entidades, cuja actividade principal se situe nas áreas beneficiárias, a taxa referida no número anterior é reduzida a 10 % durante os primeiros cinco exercícios de actividade;
 
 c) As reintegrações e amortizações relativas a despesas de investimentos até (euro) 500000, com exclusão das respeitantes à aquisição de terrenos e de veículos ligeiros de passageiros, dos sujeitos passivos de IRC que exerçam a sua actividade principal nas áreas beneficiárias podem ser deduzidas, para efeitos da determinação do lucro tributável, com a majoração de 30%;
 
 d) Os encargos sociais obrigatórios suportados pela entidade empregadora relativos à criação líquida de postos de trabalho por tempo indeterminado nas áreas beneficiárias são deduzidos, para efeitos da determinação do lucro tributável, com uma majoração de 50%, uma única vez por trabalhador admitido nessa entidade ou outra entidade com a qual existam relações especiais nos termos do artigo 58.º do Código do IRC.
+
+e) Os prejuízos fiscais apurados em determinado exercício nos termos do Código do IRC são deduzidos aos lucros tributáveis, havendo-os, de um ou mais dos sete exercícios posteriores.
 
 2 - São condições para usufruir dos benefícios previstos no número anterior:
 
@@ -35,5 +37,7 @@ b) De prédios ou fracções autónomas de prédios urbanos, desde que situados 
 7 - A definição dos critérios e a delimitação das áreas territoriais beneficiárias, nos termos do número anterior, bem como todas as normas regulamentares necessárias à boa execução do presente artigo, são estabelecidas por portaria do Ministro das Finanças.
 
 8 - Os benefícios fiscais previstos no presente artigo não são cumuláveis com outros benefícios de idêntica natureza, não prejudicando a opção por outro mais favorável.
+
+> Alterado pelo/a Artigo 73.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
