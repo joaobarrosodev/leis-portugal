@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1968-06-30 | Regulamento (CEE) nº 827/68 do Conselho, de 28 de Junho de 1968 |
 | 2005-07-01 | M1 e mais 20 atos |
+| 2008-01-01 | leis-portugal (ato por identificar) |
