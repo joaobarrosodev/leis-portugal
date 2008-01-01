@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-07-04 | Directiva 91/321/CEE da Comissão, de 14 de Maio de 1991 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2008-01-01 | leis-portugal (ato por identificar) |
