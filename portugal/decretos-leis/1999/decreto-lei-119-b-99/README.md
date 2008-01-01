@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-04-14 | Decreto-Lei n.º 119-B/99 |
+| 2008-01-01 | Decreto-Lei n.º 220-A/99 e mais 9 atos |
