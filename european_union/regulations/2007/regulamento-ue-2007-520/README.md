@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-05-12 | Regulamento (CE) n. o 520/2007 do Conselho, de 7 de Maio de 2007 |
+| 2008-01-01 | REGULAMENTO (CE) N. o 1559/2007 |

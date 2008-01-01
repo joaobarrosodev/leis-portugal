@@ -24,8 +24,6 @@
 
 [Artigo 5.º — Protecção do atum patudo em certas águas tropicais](artigo-0005.md)
 
-[Artigo 6.º — Pesca do atum rabilho no Mediterrâneo](artigo-0006.md)
-
 [Artigo 7.º — Pesca do gaiado, do atum patudo e do albacora em determinadas águas portuguesas](artigo-0007.md)
 
 ## CAPÍTULO 2
@@ -37,8 +35,6 @@
 [Artigo 9.º — Proibições](artigo-0009.md)
 
 [Artigo 10.º — Medição do tamanho](artigo-0010.md)
-
-[Artigo 11.º — Procedimento de amostragem nas jaulas de atum rabilho](artigo-0011.md)
 
 ## CAPÍTULO 3
 
@@ -118,26 +114,40 @@
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
 
+## ANEXO I
+
+[Lista das espécies altamente migradoras](anexo-i/lista-das-especies-altamente-migradoras.md)
+
+## ANEXO II
+
+[Lista dos tunídeos e espécies afins da ICCAT](anexo-ii/lista-dos-tunideos-e-especies-afins-da-iccat.md)
+
+## ANEXO III
+
+[Comprimento dos navios (n.º 2 do artigo 6.º)](anexo-iii/comprimento-dos-navios-n-o-2-do-artigo-6-o.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc1-L_2007123PT.01000301-E0001) [JO L 179 de 23.6.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_179_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0001)) JO L 179 de 23.6.1998, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc2-L_2007123PT.01000301-E0002) [JO L 162 de 18.6.1986, p. 33](http://publications.europa.eu/resource/oj/JOL_1986_162_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0002)) JO L 162 de 18.6.1986, p. 33.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc3-L_2007123PT.01000301-E0003) [JO L 236 de 5.10.1995, p. 24](http://publications.europa.eu/resource/oj/JOL_1995_236_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0003)) JO L 236 de 5.10.1995, p. 24.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc4-L_2007123PT.01000301-E0004) [JO L 348 de 30.12.2005, p. 26](http://publications.europa.eu/resource/oj/JOL_2005_348_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0004)) JO L 348 de 30.12.2005, p. 26.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc5-L_2007123PT.01000301-E0005) [JO L 15 de 19.1.2005, p. 9](http://publications.europa.eu/resource/oj/JOL_2005_015_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0005)) JO L 15 de 19.1.2005, p. 9.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc6-L_2007123PT.01000301-E0006) [JO L 32 de 4.2.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_032_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0006)) JO L 32 de 4.2.2005, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc7-L_2007123PT.01000301-E0007) [JO L 137 de 19.5.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_137_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 831/2004 ([JO L 127 de 29.4.2004, p. 33](http://publications.europa.eu/resource/oj/JOL_2004_127_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0007)) JO L 137 de 19.5.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 831/2004 (JO L 127 de 29.4.2004, p. 33).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc8-L_2007123PT.01000301-E0008) [JO L 358 de 31.12.2002, p. 59](http://publications.europa.eu/resource/oj/JOL_2002_358_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0008)) JO L 358 de 31.12.2002, p. 59.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc9-L_2007123PT.01000301-E0009) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão com a última redacção que lhe foi dada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão com a última redacção que lhe foi dada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc10-L_2007123PT.01000301-E0010) [JO L 348 de 30.12.2005, p. 28](http://publications.europa.eu/resource/oj/JOL_2005_348_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0010)) JO L 348 de 30.12.2005, p. 28.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntc11-L_2007123PT.01000301-E0011) [JO L 5 de 9.1.2004, p. 25](http://publications.europa.eu/resource/oj/JOL_2004_005_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 ([JO L 341 de 7.12.2006, p. 26](http://publications.europa.eu/resource/oj/JOL_2006_341_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0011)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).

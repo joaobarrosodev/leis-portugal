@@ -6,7 +6,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 2) «Tunídeos e espécies afins da competência da ICCAT»: as espécies constantes do anexo II;
 
-3) «Limite de mortalidade dos golfinhos»: limite definido no artigo V do Acordo sobre o Programa Internacional de Conservação dos Golfinhos [([^10])](http://publications.europa.eu/resource/cellar/b9e29b79-f9b3-4513-b4f7-0488fbe99976.0018.02/DOC_1#ntr10-L_2007123PT.01000301-E0010);
+3) «Limite de mortalidade dos golfinhos»: limite definido no artigo V do Acordo sobre o Programa Internacional de Conservação dos Golfinhos ([^10^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#E0010));
 
 4) «Pesca de lazer»: as actividades de pesca que exploram os recursos aquáticos vivos para fins recreativos ou desportivos;
 
