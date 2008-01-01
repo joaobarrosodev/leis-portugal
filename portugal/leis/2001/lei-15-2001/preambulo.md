@@ -1,5 +1,7 @@
 A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, para valer como lei geral da República, o seguinte:
 
+> Alterado pelo/a Artigo 142.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 307-A/2007 - Diário da República n.º 168/2007, Suplemento n.º 3, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-a-2007-230939), em vigor a partir de 2007-09-01
 
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 22-A/2007 - Diário da República n.º 124/2007, Suplemento n.º 1, Série I de 2007-06-29](https://diariodarepublica.pt/dr/detalhe/lei/22-a-2007-226204), em vigor a partir de 2007-07-01

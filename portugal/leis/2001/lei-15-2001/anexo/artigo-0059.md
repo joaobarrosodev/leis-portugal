@@ -10,7 +10,7 @@ c) Directores de finanças;
 
 d) Directores de finanças-adjuntos;
 
-e) Directores das Direcções Regionais de Contencioso e Controlo Aduaneiro;
+e) (Revogada);
 
 f) Directores de Alfândega;
 
@@ -23,3 +23,5 @@ i) Chefes de finanças;
 j) Pessoal técnico superior e pessoal técnico da área da inspecção tributária da Direcção-Geral dos Impostos e da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo;
 
 l) Outros funcionários da Direcção-Geral dos Impostos e da Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo que exerçam funções de inspecção, quer atribuídas por lei quer por determinação de superiores hierárquicos mencionados nas alíneas anteriores.
+
+> Alterado pelo/a Artigo 88.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -298,7 +298,11 @@
 
 [Artigo 110.º — Recusa de entrega, exibição ou apresentação de documentos e mercadorias](anexo/artigo-0110.md)
 
+[Artigo 110.º-A — Falta ou atraso de entrega, exibição ou apresentação de documentos ou de declarações](anexo/artigo-0110-a.md)
+
 [Artigo 111.º — Violação do dever de cooperação](anexo/artigo-0111.md)
+
+[Artigo 111.º-A — Omissões e inexactidões nas declarações ou em outros documentos tributariamente relevantes](anexo/artigo-0111-a.md)
 
 [Artigo 112.º — Aquisição de mercadorias objecto de infracção aduaneira](anexo/artigo-0112.md)
 

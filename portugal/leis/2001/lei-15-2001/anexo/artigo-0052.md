@@ -2,9 +2,11 @@
 
 A aplicação das coimas e sanções acessórias, ressalvadas as especialidades previstas na lei, compete às seguintes autoridades tributárias:
 
-a) Tratando-se de contra-ordenação aduaneira, ao director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo, aos directores das Direcções Regionais de Contencioso e Controlo Aduaneiro, aos directores das alfândegas e aos chefes das delegações aduaneiras;
+a) Tratando-se de contra-ordenação aduaneira ao director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo, aos directores das alfândegas e aos chefes das delegações aduaneiras;
 
-b) Tratando-se de contra-ordenação fiscal, a aplicação das coimas previstas nos artigos 114.º e 116.º a 126.º, bem como das contra-ordenações autónomas, ao dirigente do serviço tributário local da área onde a infracção teve lugar e a aplicação das coimas previstas nos artigos 114.º, 118.º, 119.º e 126.º, quando o imposto em falta seja superior a (euro) 25000, e nos artigos 113.º, 115.º, 127.º e 128.º ao director de finanças da área onde a infracção teve lugar, a quem compete ainda a aplicação de sanções acessórias.
+b) Tratando-se de contra-ordenação fiscal, a aplicação das coimas previstas nos artigos 114.º e 116.º a 126.º, bem como das contra-ordenações autónomas, ao dirigente do serviço tributário local da área onde a infracção teve lugar e a aplicação das coimas previstas nos artigos 114.º, 118.º, 119.º e 126.º, quando o imposto em falta seja superior a (euro) 25 000, e nos artigos 113.º, 115.º, 127.º, 128.º e 129.º ao director de finanças da área onde a infracção teve lugar, a quem compete ainda a aplicação de sanções acessórias.
+
+> Alterado pelo/a Artigo 86.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 95.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, Suplemento n.º 1, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

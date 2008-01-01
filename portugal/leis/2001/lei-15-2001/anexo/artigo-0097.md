@@ -4,7 +4,7 @@ Os crimes previstos nos artigos anteriores são punidos com pena de prisão até
 
 a) A mercadoria objecto da infracção for de importação ou de exportação proibida;
 
-b) A mercadoria objecto da infracção tiver valor superior a (euro) 50000;
+b) A mercadoria objecto da infracção tiver valor superior a (euro) 100 000;
 
 c) Tiverem sido cometidos com uso de armas, ou com o emprego de violência, ou por duas ou mais pessoas;
 
@@ -15,3 +15,5 @@ e) O autor ou cúmplice do crime for funcionário da administração tributária
 f) Quando em águas territoriais tiver havido transbordo de mercadorias contrabandeadas;
 
 g) Quando a mercadoria objecto da infracção estiver tipificada no anexo à I Convenção sobre o Comércio Internacional das Espécies da Fauna e da Flora Selvagens Ameaçadas de Extinção.
+
+> Alterado pelo/a Artigo 86.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
