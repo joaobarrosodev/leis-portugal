@@ -40,9 +40,9 @@
 
 [Artigo 16.º — Dispensa de inspecção](artigo-0016.md)
 
-[Artigo 18.º — Controlo de equipamentos](artigo-0018.md)
-
 [Artigo 17.º — Contagem de electricidade](artigo-0017.md)
+
+[Artigo 18.º — Controlo de equipamentos](artigo-0018.md)
 
 [Artigo 19.º — Contrato de compra e venda de electricidade e ligação à rede](artigo-0019.md)
 
@@ -63,3 +63,5 @@
 [Artigo 26.º — Legislação aplicável](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)
