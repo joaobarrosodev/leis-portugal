@@ -1,0 +1,3 @@
+###### Artigo 4.º
+
+A rotulagem do sumo de frutos concentrado definido na Parte I, ponto 2, do Anexo I, não destinado ao consumidor final, deve mencionar a presença e quantidade de açúcares adicionados ou de sumo de limão ou agentes acidificantes adicionados, em conformidade com a Directiva 95/2/CE do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 1995, relativa aos aditivos alimentares com excepção dos corantes e dos edulcorantes ([^9^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#E0009)). Esta indicação será aposta na embalagem, num rótulo aplicado à embalagem ou num documento de acompanhamento.
