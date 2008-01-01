@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-04 | Directiva 69/169/CEE do Co nselho, de 28 de Maio de 1969 |
+| 2008-01-01 | leis-portugal (ato por identificar) |
