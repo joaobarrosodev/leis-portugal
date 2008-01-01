@@ -1,15 +1,15 @@
-###### Artigo 2°.
+###### Artigo 2º
 
 1. É instaurada uma base comum para as nomenclaturas estatísticas das actividades económicas na Comunidade Europeia, seguidamente denominada NACE (Rev. 1), que compreende:
 
-- um primeiro nível que consiste em rubricas identificadas por um código alfabético (secções),
+— um primeiro nível que consiste em rubricas identificadas por um código alfabético (secções),
 
-- um nível intermédio que consiste em rubricas identificadas por um código alfabético com dois caracteres (subsecções),
+— um nível intermédio que consiste em rubricas identificadas por um código alfabético com dois caracteres (sub-secções),
 
-- um segundo nível que consiste em rubricas identificadas por um código numérico com dois dígitos (divisões),
+— um segundo nível que consiste em rubricas identificadas por um código numérico com dois dígitos (divisões),
 
-- um terceiro nível que consiste em rubricas identificadas por um código numérico com três dígitos (grupos),
+— um terceiro nível que consiste em rubricas identificadas por um código numérico com três dígitos (grupos),
 
-- um quarto nível que consiste em rubricas identificadas por um código numérico com quatro dígitos (classes).
+— um quarto nível que consiste em rubricas identificadas por um código numérico com quatro dígitos (classes).
 
 2. A NACE (Rev. 1) é anexada ao presente regulamento.

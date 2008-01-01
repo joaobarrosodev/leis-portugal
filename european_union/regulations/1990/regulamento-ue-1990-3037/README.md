@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-10-24 | Regulamento (CEE) nº 3037/90 do Conselho, de 9 de Outubro de 1990 |
+| 2008-01-01 | M1 e mais 3 atos |

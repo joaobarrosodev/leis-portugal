@@ -1,4 +1,4 @@
-###### Artigo 1°.
+###### Artigo 1º
 
 1. O objectivo do presente regulamento é estabelecer uma nomenclatura estatística comum das actividades económicas na Comunidade Europeia para garantir a comparabilidade entre as nomenclaturas nacionais e comunitárias e, consequentemente, entre as estatísticas nacionais e comunitárias.
 
