@@ -20,4 +20,6 @@ d) De informações de viabilidade, licenças ou autorizações administrativas 
 
 6 - O Estado garante o pagamento da justa indemnização, nos termos previstos no presente Código.
 
-7 - O Estado, quando satisfaça a indemnização, tem direito de regresso sobre a entidade expropriante, podendo, para o efeito, proceder à cativação de transferências orçamentais, independentemente de quaisquer formalidades.
+7 - O Estado, quando satisfaça a indemnização, tem direito de regresso sobre a entidade expropriante, podendo, independentemente de quaisquer formalidades, proceder à cativação de transferências orçamentais até ao valor total da dívida, incluindo os juros de mora que se mostrem devidos desde a data do pagamento da indemnização.
+
+> Alterado pelo/a Artigo 136.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
