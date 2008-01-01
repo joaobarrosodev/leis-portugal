@@ -40,6 +40,10 @@
 
 [Artigo 16.º — Cumprimento da decisão](artigo-0016.md)
 
+[Artigo 16.º-A — Prescrição do procedimento](artigo-0016-a.md)
+
+[Artigo 16.º-B — Prescrição das coimas e das sanções acessórias](artigo-0016-b.md)
+
 [Artigo 17.º — Distribuição do produto das coimas](artigo-0017.md)
 
 [Artigo 18.º — Direito subsidiário](artigo-0018.md)
@@ -53,3 +57,5 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

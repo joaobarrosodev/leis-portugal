@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-06-30 | Lei n.º 25/2006 |
+| 2008-01-01 | Lei n.º 67-A/2007 |

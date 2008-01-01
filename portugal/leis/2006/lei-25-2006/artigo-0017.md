@@ -14,10 +14,12 @@ c) 20% para a empresa exploradora do serviço em questão.
 
 a) 20% para a empresa exploradora do serviço em questão;
 
-b) 20% para a Direcção-Geral de Viação;
+b) 20 % para o Instituto de Infra-Estruturas Rodoviárias, I. P.;
 
 c) 20% para a EP - Estradas de Portugal, E. P. E.;
 
 d) 40% para o Estado.
 
 4 - A Direcção-Geral de Viação deve proceder à entrega trimestral às concessionárias das importâncias relativas às taxas de portagem cobradas, bem como dos quantitativos que, das coimas cobradas no âmbito dos processos de contra-ordenação, nos termos da presente lei, àquelas pertencem.
+
+> Alterado pelo/a Artigo 139.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
