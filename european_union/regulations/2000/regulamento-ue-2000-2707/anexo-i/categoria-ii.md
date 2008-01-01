@@ -1,7 +1,3 @@
 ### Categoria II
 
-a) Leite tratado termicamente, com teor de matéria gorda não inferior a 3 %.
-
-b) Leite achocolatado ou aromatizado tratado termicamente, com teor ponderal de leite referido na alínea a) não inferior a 90 %.
-
-c) *Piimä/filmjölk* ou iogurte obtido por transformação do leite referido na alínea a).
+Queijo fresco e queijo fundido não-aromatizados ([^11^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#E0011)), com teor ponderal de matéria gorda, em relação à matéria seca, não inferior a 40 %.

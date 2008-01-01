@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Beneficiários da ajuda](artigo-0002.md)
 
-[Artigo 3.º — Produtos lácteos elegíveis para a concessão da ajuda](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
 
 [Artigo 4.º — Montante da ajuda](artigo-0004.md)
 
@@ -52,52 +52,30 @@
 
 [Categoria VI](anexo-i/categoria-vi.md)
 
-[Categoria VII](anexo-i/categoria-vii.md)
-
-[Categoria VIII](anexo-i/categoria-viii.md)
-
-[Categoria IX](anexo-i/categoria-ix.md)
-
-[Categoria X](anexo-i/categoria-x.md)
-
-[Categoria XI](anexo-i/categoria-xi.md)
-
-[Categoria XII](anexo-i/categoria-xii.md)
-
 ## ANEXO II
 
-[A. Montantes da ajuda para o período de 1 de Maio de 2004 a 30 de Junho de 2004:](anexo-ii/a-montantes-da-ajuda-para-o-periodo-de-1-de-maio-de-2004-a-3.md)
-
-[B. Montantes da ajuda para o período de 1 de Julho de 2004 a 30 de Junho de 2005:](anexo-ii/b-montantes-da-ajuda-para-o-periodo-de-1-de-julho-de-2004-a.md)
-
-[C. Montantes da ajuda para o período de 1 de Julho de 2005 a 30 de Junho de 2006:](anexo-ii/c-montantes-da-ajuda-para-o-periodo-de-1-de-julho-de-2005-a.md)
-
-[D. Montantes da ajuda para o período de 1 de Julho de 2006 a 30 de Junho de 2007:](anexo-ii/d-montantes-da-ajuda-para-o-periodo-de-1-de-julho-de-2006-a.md)
-
-[E. Montantes da ajuda a partir de 1 de Julho de 2007:](anexo-ii/e-montantes-da-ajuda-a-partir-de-1-de-julho-de-2007.md)
+[Montantes da ajuda](anexo-ii/montantes-da-ajuda.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0001)) JO L 160 de 26.6.1999, p. 48.
+> ([^1^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0001)) JO L 160 de 26.6.1999, p. 48.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0002)) JO L 193 de 29.7.2000, p. 10.
+> ([^2^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0002)) JO L 193 de 29.7.2000, p. 10.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0003)) JO L 148 de 28.6.1968, p. 13.
+> ([^3^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0003)) JO L 148 de 28.6.1968, p. 13.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0004)) JO L 206 de 16.8.1996, p. 21.
+> ([^4^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0004)) JO L 206 de 16.8.1996, p. 21.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0005)) JO L 183 de 7.7.1983, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0005)) JO L 183 de 7.7.1983, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0006)) JO L 277 de 10.10.1997, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0006)) JO L 277 de 10.10.1997, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0007)) JO L 306 de 11.12.1993, p. 27.
+> ([^7^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0007)) JO L 306 de 11.12.1993, p. 27.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0008)) JO L 306 de 11.11.1997, p. 11.
+> ([^8^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0008)) JO L 306 de 11.11.1997, p. 11.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0009)) JO L 351 de 23.12.1997, p. 13.
+> ([^9^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0009)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0010)) JO L 139 de 30.4.2004, p. 1. Versão rectificada no JO L 226 de 25.6.2004, p. 3.
+> ([^10^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0010)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0011)) JO L 139 de 30.4.2004, p. 55. Versão rectificada no JO L 226 de 25.6.2004, p. 22.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/045749c1-e0b0-48f7-9773-34247177d1b1.0017.03/DOC_1#src.E0012)) 1 Para efeitos da presente categoria, entende-se por queijo não aromatizado o queijo derivado exclusivamente do leite, podendo ser adicionadas substâncias necessárias ao seu fabrico, desde que essas substâncias não sejam utilizadas para substituir, no todo ou em parte, qualquer um dos constituintes do leite.
+> ([^11^](http://publications.europa.eu/resource/cellar/960669b7-7410-4981-b9bf-d31a8b3072ea.0017.03/DOC_1#src.E0011)) Para efeitos desta categoria, entende-se por queijo não-aromatizado o queijo derivado exclusivamente de leite, podendo ser adicionadas substâncias necessárias ao seu fabrico, desde que essas substâncias não sejam utilizadas para substituir, no todo ou em parte, qualquer dos constituintes do leite.

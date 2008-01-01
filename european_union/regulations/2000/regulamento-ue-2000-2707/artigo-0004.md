@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Montante da ajuda
 
-1. Os montantes da ajuda comunitária para os períodos de 1 de Maio de 2004 a 30 de Junho de 2004, de 1 de Julho de 2004 a 30 de Junho de 2005, de 1 de Julho de 2005 a 30 de Junho de 2006, de 1 de Julho de 2006 a 30 de Junho de 2007 e a partir de 1 de Julho de 2007 constam do anexo II do presente regulamento.
+1. Os montantes da ajuda constam do anexo II.
 
 2. Em derrogação ao n.º 1, no caso de a ajuda exceder o preço de venda praticado pelo fornecedor antes da dedução da ajuda, a mesma é reduzida de modo a não exceder o preço do produto em causa.
 

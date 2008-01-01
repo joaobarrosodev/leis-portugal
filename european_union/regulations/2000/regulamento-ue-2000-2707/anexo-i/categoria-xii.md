@@ -1,3 +1,0 @@
-### Categoria XII
-
-Queijo «Halloumi».

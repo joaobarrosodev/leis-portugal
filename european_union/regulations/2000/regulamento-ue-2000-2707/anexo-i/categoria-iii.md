@@ -1,7 +1,3 @@
 ### Categoria III
 
-a) Leite tratado termicamente, com teor de matéria gorda não inferior a 2,5 %.
-
-b) Leite achocolatado ou aromatizado tratado termicamente, com teor ponderal de leite referido na alínea a) não inferior a 90 %.
-
-c) Iogurte obtido por transformação do leite referido na alínea a).
+Outros queijos (diversos do queijo fresco e do queijo fundido), com teor ponderal de matéria gorda, em relação à matéria seca, não inferior a 45 %.
