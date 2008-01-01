@@ -208,7 +208,7 @@
 
 26.2 - Transformação em sociedade de capitais de uma sociedade, associação ou pessoa colectiva que não seja sociedade de capitais - sobre o valor real dos bens de qualquer natureza pertencentes à sociedade à data da transformação, após dedução das obrigações e dos encargos que a onerem nesse momento ... 0,4%
 
-26.3 - Aumento do capital social de uma sociedade de capitais mediante a entrada de bens de qualquer espécie - sobre o valor real dos bens de qualquer natureza entregues ou a entregar pelos sócios, após dedução das obrigações assumidas e dos encargos suportados pela sociedade em consequência de cada entrada ... 0,4%
+26.3 - Aumento do capital social de uma sociedade de capitais mediante a entrada de bens de qualquer espécie, excepto numerário, sobre o valor real dos bens de qualquer natureza, entregues ou a entregar pelos sócios, após dedução das obrigações assumidas e dos encargos suportados pela sociedade em consequência de cada entrada - 0,4 %.
 
 26.4 - Aumento do activo de uma sociedade de capitais mediante a entrada de bens de qualquer espécie remunerada não por partes representativas do capital social ou do activo mas por direitos da mesma natureza que os dos sócios, tais como direito de voto e participação nos lucros ou no saldo de liquidação - sobre o valor real dos bens de qualquer natureza entregues ou a entregar pelos sócios, após dedução das obrigações assumidas e dos encargos suportados pela sociedade em consequência de cada entrada ... 0,4%
 
@@ -225,6 +225,8 @@
 27.1 - Trespasses de estabelecimento comercial, industrial ou agrícola - sobre o seu valor ... 5%
 
 27.2 - Subconcessões e trespasses de concessões feitos pelo Estado, pelas Regiões Autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração sobre o seu valor ... 5%
+
+> Alterado pelo/a Artigo 60.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 32.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
