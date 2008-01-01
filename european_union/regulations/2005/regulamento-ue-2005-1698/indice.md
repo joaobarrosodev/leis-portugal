@@ -360,56 +360,56 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0001)) Parecer emitido em 7 de Junho de 2005 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0001)) Parecer emitido em 7 de Junho de 2005 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
+> ([^2^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0003)) JO L 160 de 26.6.1999, p. 80. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2223/2004 (JO L 379 de 24.12.2004, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0003)) JO L 160 de 26.6.1999, p. 80. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2223/2004 (JO L 379 de 24.12.2004, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0004)) JO L 103 de 25.4.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
+> ([^4^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0004)) JO L 103 de 25.4.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0005)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0005)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0006)) JO L 327 de 22.12.2000, p. 1. Directiva alterada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0006)) JO L 327 de 22.12.2000, p. 1. Directiva alterada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0007)) JO L 142 de 2.6.1997, p. 1. Regulamento revogado pelo Regulamento (CE) n.º 1257/1999.
+> ([^7^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0007)) JO L 142 de 2.6.1997, p. 1. Regulamento revogado pelo Regulamento (CE) n.º 1257/1999.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0008)) JO L 209 de 11.8.2005, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0008)) JO L 209 de 11.8.2005, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1263/1999 do Conselho, de 21 de Junho de 1999, relativo ao Instrumento Financeiro de Orientação da Pesca (JO L 161 de 26.6.1999, p. 54).
+> ([^9^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1263/1999 do Conselho, de 21 de Junho de 1999, relativo ao Instrumento Financeiro de Orientação da Pesca (JO L 161 de 26.6.1999, p. 54).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0010)) JO L 184 de 27.7.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1782/2003.
+> ([^10^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0010)) JO L 184 de 27.7.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1782/2003.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^11^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0012)) Parecer emitido em 9 de Março de 2005 (ainda não publicado no Jornal Oficial).
+> ([^12^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0012)) Parecer emitido em 9 de Março de 2005 (ainda não publicado no Jornal Oficial).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0013)) Parecer emitido em 23 de Fevereiro de 2005 (ainda não publicado no Jornal Oficial).
+> ([^13^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0013)) Parecer emitido em 23 de Fevereiro de 2005 (ainda não publicado no Jornal Oficial).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0014)) JO L 154 de 21.6.2003, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0014)) JO L 154 de 21.6.2003, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0015)) JO L 134 de 30.4.2004, p. 114.
+> ([^15^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0015)) JO L 134 de 30.4.2004, p. 114.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0016)) JO L 124 de 20.5.2003, p. 36.
+> ([^16^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0016)) JO L 124 de 20.5.2003, p. 36.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0017)) JO C 244 de 1.10.2004, p. 2.
+> ([^17^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0017)) JO C 244 de 1.10.2004, p. 2.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0018)) JO L 38 de 12.2.2000, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2139/2004 (JO L 369 de 16.12.2004, p. 26).
+> ([^18^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0018)) JO L 38 de 12.2.2000, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2139/2004 (JO L 369 de 16.12.2004, p. 26).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0019)) Comunicação da Comissão aos Estados-Membros fixando as orientações para subvenções globais ou programas operacionais integrados a que os Estados-Membros são convidados a submeter pedidos de co-financiamento no âmbito de uma iniciativa comunitária sobre o desenvolvimento rural (Leader II) (JO C 180 de 1.7.1994, p. 48).
+> ([^19^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0019)) Comunicação da Comissão aos Estados-Membros fixando as orientações para subvenções globais ou programas operacionais integrados a que os Estados-Membros são convidados a submeter pedidos de co-financiamento no âmbito de uma iniciativa comunitária sobre o desenvolvimento rural (Leader II) (JO C 180 de 1.7.1994, p. 48).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0020)) Comunicação da Comissão aos Estados-Membros de 14 de Abril de 2000 que estabelece as orientações relativas à iniciativa comunitária de desenvolvimento rural (Leader+) (JO C 139 de 18.5.2000, p. 5). Comunicação com a última redacção que lhe foi dada pela comunicação da Comissão relativa à alteração da comunicação aos Estados-Membros de 14 de Abril de 2000 que estabelece as orientações relativas à iniciativa comunitária de desenvolvimento rural (Leader+) (JO C 294 de 4.12.2003, p. 11).
+> ([^20^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0020)) Comunicação da Comissão aos Estados-Membros de 14 de Abril de 2000 que estabelece as orientações relativas à iniciativa comunitária de desenvolvimento rural (Leader+) (JO C 139 de 18.5.2000, p. 5). Comunicação com a última redacção que lhe foi dada pela comunicação da Comissão relativa à alteração da comunicação aos Estados-Membros de 14 de Abril de 2000 que estabelece as orientações relativas à iniciativa comunitária de desenvolvimento rural (Leader+) (JO C 294 de 4.12.2003, p. 11).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0021)) JO L 248 de 16.9.2002, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0021)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0022)) JO L 210 de 31.7.2006, p. 25.
+> ([^22^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0022)) JO L 210 de 31.7.2006, p. 25.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0023)) JO L 310 de 9.11.2006, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0023)) JO L 310 de 9.11.2006, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0024)) JO L 210 de 31.7.2006, p. 82.
+> ([^24^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0024)) JO L 210 de 31.7.2006, p. 82.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0025)) JO L 223 de 15.8.2006, p. 1.
+> ([^25^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0025)) JO L 223 de 15.8.2006, p. 1.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0026)) JO L 145 de 13.6.1997, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
+> ([^26^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0026)) JO L 145 de 13.6.1997, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/aae991d3-3628-465b-94d1-7aab7ce4066e.0016.03/DOC_1#src.E0027)) JO L 145 de 31.5.2001, p. 43.
+> ([^27^](http://publications.europa.eu/resource/cellar/edf797b7-46ce-4ed1-a4ca-f2c7e9d3c2d0.0017.03/DOC_1#src.E0027)) JO L 145 de 31.5.2001, p. 43.
