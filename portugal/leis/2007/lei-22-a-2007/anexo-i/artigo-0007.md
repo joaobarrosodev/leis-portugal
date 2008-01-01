@@ -20,7 +20,7 @@ Componente cilindrada
 
 (ver documento original)
 
-3 - Os veículos ligeiros de passageiros e de utilização mista referidos no n.º 1, equipados com sistema de propulsão a gasóleo, que apresentem níveis de emissões de partículas inferiores a 0,005 g/km, constantes dos respectivos certificados de conformidade, beneficiam de uma redução de (euro) 500 no total do montante de imposto a pagar, depois de aplicadas as reduções a que houver lugar.
+3 - Os veículos ligeiros equipados com sistema de propulsão a gasóleo, que apresentem níveis de emissões de partículas inferiores a 0,005 g/km, constantes dos respectivos certificados de conformidade, ou na sua inexistência, nas respectivas homologações técnicas, beneficiam de uma redução de (euro) 500 no total do montante de imposto a pagar, depois de aplicadas as reduções a que houver lugar.
 
 4 - Quando da aplicação das tabelas de taxas a que se referem os n.os 1 e 2 resultar o apuramento de imposto inferior a (euro) 100, há lugar ao pagamento desta importância.
 
@@ -31,3 +31,5 @@ Componente cilindrada
 7 - Os veículos fabricados antes de 1970, independentemente da sua proveniência ou origem, são tributados pela tabela B a que se refere o n.º 2, considerando as reduções decorrentes dos anos de uso mencionadas na tabela D a que se refere o n.º 1 do artigo 11.º
 
 8 - Os veículos que se apresentem equipados com motores preparados para o consumo, no seu sistema de propulsão, exclusivamente de gás de petróleo liquefeito (GPL) ou gás natural são tributados, na componente ambiental, pelas taxas correspondentes aos veículos a gasolina, previstas na tabela a que se refere o n.º 1.
+
+> Alterado pelo/a Artigo 66.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

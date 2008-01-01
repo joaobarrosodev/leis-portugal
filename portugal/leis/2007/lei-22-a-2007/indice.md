@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Código do Imposto sobre Veículos (a que se refere o n.º 1 do artigo 1.º)
 
 ### Capítulo I — Princípios e regras gerais
@@ -162,7 +164,7 @@
 
 [Artigo 52.º — Pessoas colectivas de utilidade pública e instituições particulares de solidariedade social](anexo-i/artigo-0052.md)
 
-[Artigo 53.º — Táxis](anexo-i/artigo-0053.md)
+[Artigo 53.º — Táxis e veículos afectos à actividade de aluguer](anexo-i/artigo-0053.md)
 
 ##### Subsecção II — Pessoas com deficiência
 

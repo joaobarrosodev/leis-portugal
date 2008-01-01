@@ -8,10 +8,12 @@ b) Automóveis ligeiros de passageiros que utilizem exclusivamente como combust�
 
 c) Automóveis ligeiros de passageiros que se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de gás de petróleo liquefeito (GPL), gás natural, energia eléctrica ou solar, quer de gasolina ou gasóleo.
 
-2 - É aplicável uma taxa intermédia, correspondente a 50% do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos seguintes veículos:
+2 - É aplicável uma taxa intermédia, correspondente a 55 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos seguintes veículos:
 
 a) Automóveis ligeiros de mercadorias, de caixa fechada, com lotação máxima de três lugares, incluindo o do condutor, e altura interior da caixa de carga, inferior a 120 cm;
 
 b) Automóveis ligeiros de mercadorias, de caixa fechada, com lotação máxima de três lugares, incluindo o do condutor, e tracção às quatro rodas, permanente ou adaptável.
 
 3 - É aplicável uma taxa intermédia, correspondente a 30% do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
+
+> Alterado pelo/a Artigo 66.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

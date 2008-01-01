@@ -6,7 +6,7 @@ a) Os veículos adquiridos para funções operacionais pela Autoridade Nacional 
 
 b) Os veículos adquiridos em estado novo, destinados às forças militares, militarizadas e de segurança, incluindo as polícias municipais, quando afectos exclusivamente ao exercício de funções de autoridade, considerando-se como tais as funções de vigilância, patrulhamento, policiamento, apoio ao serviço de inspecção e investigação e fiscalização de pessoas e bens;
 
-c) Os veículos declarados perdidos ou abandonados a favor do Estado e adquiridos pela Direcção-Geral do Tesouro e Finanças;
+c) Os veículos declarados perdidos ou abandonados a favor do Estado ou adquiridos pela Agência Nacional de Compras Públicas, E. P. E.;
 
 d) Os veículos automóveis, com lotação igual ou superior a sete lugares, incluindo o do condutor, adquiridos pelos municípios e freguesias, mesmo que em sistema de leasing, para transporte de crianças em idade escolar do ensino básico.
 
@@ -16,8 +16,10 @@ a) Declaração emitida pela Autoridade Nacional de Protecção Civil da qual co
 
 b) Declaração emitida pelos serviços respectivos que ateste o destino a que o veículo será afecto, no caso referido na alínea b) do número anterior;
 
-c) Cópia da sentença ou decisão que determinou a perda ou abandono da viatura, bem como declaração da sua atribuição ou aquisição pela Direcção-Geral do Tesouro e Finanças, no caso referido na alínea c) do número anterior;
+c) Cópia da sentença ou decisão que determinou a perda ou abandono da viatura, bem como a declaração da sua atribuição ou aquisição pela Agência Nacional de Compras Públicas, E. P. E., no caso referido na alínea c) do número anterior;
 
 d) Declaração emitida pelo serviço competente do município ou freguesia acompanhada de factura pró-forma identificativa da marca, modelo e versão do veículo a adquirir, no caso referido na alínea d) do número anterior.
 
 3 - Os veículos referidos nas alíneas a) e d) do n.º 1 devem ostentar dizeres identificadores da entidade beneficiária, inscritos de forma permanente nas partes laterais e posterior, em dimensão não inferior à da matrícula, considerando-se de outro modo haver introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 66.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

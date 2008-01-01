@@ -8,7 +8,7 @@ b) Quanto aos veículos da categoria B, a cilindrada e o nível de emissão de d
 
 c) Quanto aos veículos das categorias C e D, o peso bruto, o número de eixos, o tipo de suspensão dos eixos motores e antiguidade da primeira matrícula do veículo motor;
 
-d) Quanto aos veículos da categoria E, a cilindrada;
+d) Quanto aos veículos da categoria E, a cilindrada e a antiguidade da matrícula;
 
 e) Quanto aos veículos da categoria F, a potência motriz, tal como constante do respectivo livrete;
 
@@ -35,3 +35,5 @@ c) O tipo de suspensão corresponde ao dos eixos motores.
 1 HP = 0,7457 kW
 
 6 - Nas Regiões Autónomas dos Açores e da Madeira os valores das emissões de dióxido de carbono a considerar para efeitos de determinação do IUC, são os mesmos que foram utilizados para efeitos do cálculo do ISV.
+
+> Alterado pelo/a Artigo 68.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
