@@ -28,40 +28,48 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
-## ANEXO A — ESTATÍSTICAS ANUAIS SOBRE TRANSPORTES DE MERCADORIAS - DECLARAÇÃO DETALHADA
+[ANEXO A](anexo-a/anexo.md)
 
->POSIÇÃO NUMA TABELA>
+[ANEXO B](anexo-b/anexo.md)
 
-## ANEXO B — ESTATÍSTICAS ANUAIS SOBRE TRANSPORTES DE MERCADORIAS - DECLARAÇÃO SIMPLIFICADA
+[ANEXO C](anexo-c/anexo.md)
 
->POSIÇÃO NUMA TABELA>
+[ANEXO D](anexo-d/anexo.md)
 
-## ANEXO C — ESTATÍSTICAS ANUAIS SPBRE TRANSPORTE DE PASSEIROS - DECLARAÇÃO DECLARADA
+[ANEXO E](anexo-e/anexo.md)
 
->POSIÇÃO NUMA TABELA>
+[ANEXO F](anexo-f/anexo.md)
 
-## ANEXO D — ESTATÍSTICAS ANUAIS SOBRE TRANSPORTE DE PASSAGEIRO - DECLARAÇÃO SIMPLIFICADA
+[ANEXO G](anexo-g/anexo.md)
 
->POSIÇÃO NUMA TABELA>
+[ANEXO H](anexo-h/anexo.md)
 
-## ANEXO E — ESTATÍSTICAS TRIMESTRAIS SOBRE TRANSPORTE DE MERCADORIAS E DE PASSAGEIROS
+[ANEXO I](anexo-i/anexo.md)
 
->POSIÇÃO NUMA TABELA>
+## ANEXO J
 
-## ANEXO F — ESTATÍSTICAS REGIONAIS SOBRE TRANSPORTE DE MERCADORIAS E DE PASSAGEIROS
+[NST 2007](anexo-j/nst-2007.md)
 
->POSIÇÃO NUMA TABELA>
+## ANEXO K
 
-## ANEXO G — ESTATÍSTICAS SOBRE FLUXOS DE TRÁFEGO NA REDE FERROVIÁRIA
+[CLASSIFICAÇÃO DAS MERCADORIAS PERIGOSAS](anexo-k/classificacao-das-mercadorias-perigosas.md)
 
->POSIÇÃO NUMA TABELA>
+## Notas
 
-## ANEXO H — ESTATÍSTICAS SOBRE ACIDENTES
+> ([^1^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0001)) JO C 180 E de 26.6.2001, p. 94.
 
->POSIÇÃO NUMA TABELA>
+> ([^2^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0002)) JO C 221 de 30.5.2001, p. 63.
 
-[ANEXO I — LISTA DE EMPRESAS DE TRANSPORTE FERROVIÁRIO](anexo-i/anexo.md)
+> ([^3^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 4 de Setembro de 2001 (JO C 72 E de 21.3.2002, p. 58), posição comum do Conselho de 27 de Junho de 2002 (ainda não publicada no Jornal Oficial) e decisão do Parlamento Europeu de 24 de Outubro de 2002 (ainda não publicada no Jornal Oficial).
 
-[ANEXO J — NOMENCLATURA DE MERCADORIAS](anexo-j/anexo.md)
+> ([^4^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0004)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2001/12/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 1).
 
-[ANEXO K — CLASSIFICAÇÃO DAS MERCADORIAS PERIGOSAS](anexo-k/anexo.md)
+> ([^5^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0005)) JO L 350 de 23.12.1980, p. 23. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0006)) JO L 52 de 22.2.1997, p. 1.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 47.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/e22bba37-9bc6-4569-bf03-11d5d64cb3cd.0018.03/DOC_1#src.E0009)) JO L 235 de 17.9.1996, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2001/6/CE (JO L 30 de 1.2.2001, p. 42).

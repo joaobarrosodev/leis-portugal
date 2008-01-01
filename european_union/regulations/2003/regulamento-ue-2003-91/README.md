@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-01-21 | Regulamento (CE) n.° 91/2003 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002 |
+| 2008-01-01 | REGULAMENTO (CE) N. o 1192/2003 e mais 1 ato |
