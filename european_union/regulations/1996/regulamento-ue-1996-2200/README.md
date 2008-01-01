@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-11-21 | Regulamento (CE) nº 2200/96 do Conselho de 28 de Outubro de 1996 |
 | 2005-01-06 | Regulamento (CE) n o 2520/97 e mais 9 atos |
+| 2008-01-01 | REGULAMENTO (CE) N. o 1182/2007 e mais 1 ato |

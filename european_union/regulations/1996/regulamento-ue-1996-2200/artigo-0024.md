@@ -1,3 +1,0 @@
-###### Artigo 24.º
-
-Em relação aos produtos referidos no anexo II, as organizações de produtores farão beneficiar do disposto no artigo 23.º os empresários não filiados em nenhuma das estruturas colectivas previstas pelo presente regulamento, a pedido destes. No entanto, a indemnização comunitária de retirada é diminuída de 10 %. Além disso, o montante pago tem em conta, mediante justificação, as despesas globais de retirada suportadas pelos associados. A indemnização supracitada não pode ser concedida para além das percentagens da produção comercializada do empresário referidas no n.º 3 do artigo 23.º.
