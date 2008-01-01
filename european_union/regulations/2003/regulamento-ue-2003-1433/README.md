@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-10-23 | REGULAMENTO (CE) N. o 1813/2004 |
 | 2004-12-24 | REGULAMENTO(CE) N. o 2190/2004 |
 | 2006-04-11 | REGULAMENTO (CE) N. o 576/2006 |
+| 2008-01-01 | leis-portugal (ato por identificar) |
