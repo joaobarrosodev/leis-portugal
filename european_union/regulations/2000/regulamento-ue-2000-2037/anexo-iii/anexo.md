@@ -6,7 +6,7 @@ Limites quantitativos totais de colocação de substâncias regulamentadas no me
 
 | (níveis calculados, expressos em toneladas PDO) |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Substância Períodos de doze meses, entre 1 de Janeiro e 31 de Dezembro | Grupo I | Grupo II | Grupo III | Grupo IV | Grupo V | Group VI [(^1^)](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0012) Para utilizações diferentes das aplicações de quarentena e pré-expedição | Group VI [(^1^)](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0012) Para aplicações de quarentena e pré-expedição | Grupo VII | Grupo VIII |
+| Substância Períodos de doze meses, entre 1 de Janeiro e 31 de Dezembro | Grupo I | Grupo II | Grupo III | Grupo IV | Grupo V | Group VI [(^1^)](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0012) Para utilizações diferentes das aplicações de quarentena e pré-expedição | Group VI [(^1^)](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0012) Para aplicações de quarentena e pré-expedição | Grupo VII | Grupo VIII |
 | 1999 (EU-15) | 0 | 0 | 0 | 0 | 0 | 8 665 |  | 0 | 8 079 |
 | 2000 (EU-15) |  |  |  |  |  | 8 665 |  |  | 8 079 |
 | 2001 (EU-15) |  |  |  |  |  | 4 621 | 607 |  | 6 678 |

@@ -6,23 +6,23 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, e nomeadamente, n.º 1 do seu artigo 175.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0003)), em função do projecto comum aprovado pelo Comité de Conciliação em 5 de Maio de 2000,
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0003)), em função do projecto comum aprovado pelo Comité de Conciliação em 5 de Maio de 2000,
 
 (1) Está provado que a manutenção das emissões de substâncias que empobrecem a camada de ozono aos níveis actuais continua a provocar danos importantes à camada de ozono. Em 1998, o empobrecimento da camada de ozono atingiu níveis sem precedentes no hemisfério sul; em três das quatro últimas Primaveras registou-se um empobrecimento grave da camada de ozono na região árctica. O aumento das radiações UV-B resultantes do empobrecimento da camada de ozono constitui uma ameaça grave para a saúde e o ambiente. É, portanto, necessário adoptar mais medidas eficazes para garantir a protecção da saúde humana e do ambiente contra os efeitos adversos dessas emissões.
 
-(2) Dadas as suas responsabilidades em matéria de ambiente e de relações comerciais, a Comunidade, nos termos da Decisão 88/540/CEE ([^4^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0004)), tornou-se parte na Convenção de Viena para a protecção da camada de ozono e no Protocolo de Montreal relativo às substâncias que empobrecem a camada de ozono, alteradas pelas partes na sua segunda reunião, em Londres, e na sua quarta reunião, em Copenhaga.
+(2) Dadas as suas responsabilidades em matéria de ambiente e de relações comerciais, a Comunidade, nos termos da Decisão 88/540/CEE ([^4^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0004)), tornou-se parte na Convenção de Viena para a protecção da camada de ozono e no Protocolo de Montreal relativo às substâncias que empobrecem a camada de ozono, alteradas pelas partes na sua segunda reunião, em Londres, e na sua quarta reunião, em Copenhaga.
 
 (3) As partes no Protocolo de Montreal adoptaram medidas suplementares de protecção da camada de ozono na sua sétima reunião, realizada em Viena em Dezembro de 1995, e na sua nona reunião, realizada em Montreal em Setembro de 1997, nas quais a Comunidade participou.
 
 (4) É necessário adoptar medidas a nível comunitário para dar cumprimento às obrigações da Comunidade decorrentes da Convenção de Viena e das mais recentes alterações e ajustamentos do Protocolo de Montreal, nomeadamente para eliminar progressivamente a produção e colocação no mercado de brometo de metilo e para definir um sistema de licenciamento não só das importações como também das exportações de substâncias que empobrecem a camada de ozono.
 
-(5) As tecnologias de substituição das substâncias que empobrecem a camada de ozono se encontram disponíveis antes do prazo previsto, pelo que, em certos casos, é conveniente prever medidas de controlo mais estritas do que as previstas no Regulamento (CE) n.º 3093/94 do Conselho, de 15 de Dezembro de 1994, relativo às substâncias que empobrecem a camada de ozono ([^5^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0005)) e no Protocolo de Montreal.
+(5) As tecnologias de substituição das substâncias que empobrecem a camada de ozono se encontram disponíveis antes do prazo previsto, pelo que, em certos casos, é conveniente prever medidas de controlo mais estritas do que as previstas no Regulamento (CE) n.º 3093/94 do Conselho, de 15 de Dezembro de 1994, relativo às substâncias que empobrecem a camada de ozono ([^5^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0005)) e no Protocolo de Montreal.
 
 (6) O Regulamento (CE) n.º 3093/94, deve ser substancialmente alterado. Por razões de certeza jurídica e de transparência, o referido regulamento deve ser revisto na íntegra.
 
@@ -44,7 +44,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (15) O Protocolo de Montreal exige a comunicação das trocas comerciais de substâncias que empobrecem a camada de ozono. Por conseguinte, deve-se exigir um relatório anual sobre esse assunto aos produtores, importadores e exportadores de substâncias regulamentadas.
 
-(16) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/13561da4-d68c-451d-adf0-d357caae65d9.0017.03/DOC_1#E0006)).
+(16) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0006)).
 
 (17) A Decisão X/8 da décima reunião das partes no Protocolo de Montreal incentiva as partes a tomarem quando adequado, medidas activas que desencorajem a produção e comercialização de novas substâncias que empobreçam a camada de ozono, especialmente o bromoclorometano. Para o efeito, deve-se estabelecer um mecanismo que preveja novas substâncias a regular pelo presente regulamento; a produção, importação, colocação no mercado e utilização do bromoclorometano deve ser proibida.
 

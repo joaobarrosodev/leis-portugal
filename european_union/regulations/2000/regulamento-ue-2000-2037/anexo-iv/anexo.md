@@ -24,7 +24,9 @@
 | Grupo V | 2903 19 10 | 1,1,1-Tricloroetano (metilclorofórmio) |
 | Grupo VI | 2903 39 11 | Bromometano (brometo de metilo) |
 | Grupo VII | 2903 49 30 | Hidrobromofluorometanos, -etanos ou -propanos |
-| Grupo VIII | 2903 49 10 | Hidroclorofluorometanos, -etanos ou -propanos |
+| Grupo VIII | 2903 49 11 | Clorodifluorometano (HCFC-22) |
+| 2903 49 15 | 1,1-Dicloro-1-fluoroetano (HCFC-141b) |  |
+| 2903 49 19 | Outros hidroclorofluorometanos, -etanos ou -propanos (HCFC) |  |
 | Grupo IX | ex290349 80 | Bromoclorometano |
 | Misturas | 3824 71 00 | Misturas que contenham clorofluorocarbonetos (CFC), mesmo que contenham hidroclorofluorocarbonetos (HCFC), perfluorocarbonetos (PFC) ou hidrofluorocarbonetos (HFC) |
 | 3824 72 00 | Misturas que contenham bromoclorodifluorometano, bromotrifluorometano ou dibromotetrafluoroetanos |  |
@@ -33,4 +35,4 @@
 | 3824 75 00 | Misturas que contenham tetracloreto de carbono |  |
 | 3824 76 00 | Misturas que contenham 1,1,1-tricloroetano (metilclorofórmio) |  |
 | 3824 77 00 | Misturas que contenham bromometano (brometo de metilo) ou bromoclorometano |  |
-| (^1^)A referência «ex» antes de um código significa que a subposição em causa pode abranger outras substâncias, além das indicadas na coluna «Descrição». |  |  |
+| (^1^)A referência «ex» antes de um código significa que a subposição em causa pode abranger outras substâncias além das indicadas na coluna «Descrição». |  |  |
