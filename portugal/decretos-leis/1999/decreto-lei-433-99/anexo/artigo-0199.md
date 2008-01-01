@@ -6,7 +6,7 @@
 
 3 - Se o executado considerar existirem os pressupostos da isenção da prestação de garantia, deverá invocá-los e prová-los na petição.
 
-4 - Valerá como garantia para os efeitos do número anterior a penhora já feita sobre os bens necessários para assegurar o pagamento da dívida exequenda e acrescido ou a efectuar em bens nomeados para o efeito pelo executado no prazo referido no n.º 6.
+4 - Vale como garantia para os efeitos do n.º 1 a penhora já feita sobre os bens necessários para assegurar o pagamento da dívida exequenda e acrescido ou a efectuar em bens nomeados para o efeito pelo executado no prazo referido no n.º 6.
 
 5 - A garantia será prestada pelo valor da dívida exequenda, juros de mora até ao termo do prazo de pagamento limite de 5 anos e custas a contar até à data do pedido, acrescida de 25% da soma daqueles valores.
 
@@ -20,4 +20,4 @@
 
 10 - A garantia poderá ser reduzida, oficiosamente ou a requerimento dos contribuintes, à medida que os pagamentos forem efectuados e se tornar manifesta a desproporção entre o montante daquela e a dívida restante.
 
-> Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 192.º — Citações pessoal e edital
 
-1 - As citações pessoais serão efectuadas nos termos do Código de Processo Civil.
+1 - As citações pessoais são efectuadas nos termos do Código de Processo Civil, sem prejuízo, no que respeita à citação por transmissão electrónica de dados, do disposto nos n.os 4 e 5 do artigo anterior.
 
 2 - Sendo desconhecida a residência, prestada a informação de que o interessado reside em parte incerta ou devolvida a carta ou postal com a nota de não encontrado, será solicitada, caso o órgão da execução fiscal assim o entender, confirmação das autoridades policiais ou municipais e efectuada a citação ou notificação por meio de éditos, nos termos do disposto neste artigo.
 
@@ -13,3 +13,5 @@
 6 - Sendo as citações feitas nos termos e local do número anterior, constarão dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designados para a venda, sendo os mesmos afixados à porta da última residência ou sede do citando e publicados em dois números seguidos de um dos jornais mais lidos nesse local ou no da sede ou da localização dos bens.
 
 7 - Só haverá lugar a citação edital quando for efectuada a penhora dos bens do executado e continuar a não ser conhecida a sua residência, nos termos dos artigos 193.º e 194.º
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

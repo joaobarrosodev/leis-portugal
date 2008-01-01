@@ -12,7 +12,9 @@ c) Os móveis, pelo valor que lhes tenha sido atribuído no auto de penhora, sal
 
 3 - A avaliação efectuada nos termos do número anterior produz efeitos imediatos em sede do IMI.
 
-4 - O valor base a anunciar para a venda é igual a 70% do determinado nos termos do número anterior.
+4 - O valor base a anunciar para venda é igual a 70 % do determinado nos termos do n.º 1.
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

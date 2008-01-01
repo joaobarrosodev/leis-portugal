@@ -22,10 +22,12 @@ b) Prestem garantia através de um dos meios previstos no n.º 1 do artigo 199.�
 
 9 - A assunção da dívida nos termos do número anterior não exonera o antigo devedor, respondendo este solidariamente com o novo devedor, e, em caso de incumprimento, o processo de execução fiscal prosseguirá os seus termos contra o novo devedor.
 
-10 - O despacho de aceitação de assunção de dívida e das garantias previstas na alínea b) do n.º 7 poderá determinar a extinção das garantias constituídas e ou apresentadas pelo antigo devedor.
+10 - O despacho de aceitação de assunção de dívida e das garantias previstas na alínea b) do n.º 8 pode determinar a extinção das garantias constituídas e ou apresentadas pelo antigo devedor.
 
 11 - O novo devedor ficará sub-rogado nos direitos referidos no n.º 1 do artigo 92.º após a regularização da dívida, nos termos e condições previstos no presente artigo.
 
 12 - O disposto neste artigo não poderá aplicar-se a nenhum caso de pagamento por sub-rogação.
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01

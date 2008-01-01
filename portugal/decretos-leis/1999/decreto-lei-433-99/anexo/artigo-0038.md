@@ -14,6 +14,12 @@
 
 7 - O funcionário que emitir qualquer aviso ou notificação indicará o seu nome e mencionará a identificação do procedimento ou processo e o resumo dos seus objectivos.
 
-8 - As notificações referidas nos n.os 3 e 4 do presente artigo poderão ser efectuadas, nos termos do número anterior, por telefax ou via Internet, quando a administração tributária tenha conhecimento da caixa de correio electrónico ou número de telefax do notificando e possa posteriormente confirmar o conteúdo da mensagem e o momento em que foi enviada.
+8 - As notificações referidas nos n.os 3 e 4 do presente artigo podem ser efectuadas, nos termos do número anterior, por telefax quando a administração tributária tenha conhecimento do número de telefax do notificando e possa posteriormente confirmar o conteúdo da mensagem e o momento em que foi enviada.
+
+9 - As notificações referidas no presente artigo podem, ainda, ser efectuadas por transmissão electrónica de dados, nos termos a definir por portaria do Ministro das Finanças.
+
+10 - As notificações efectuadas nos termos do número anterior equivalem, consoante os casos, à remessa por via postal registada ou por via postal registada com aviso de recepção, de acordo com o disposto no n.º 3 do artigo 6.º do Decreto-Lei n.º 290-D/99, de 2 de Agosto.
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01

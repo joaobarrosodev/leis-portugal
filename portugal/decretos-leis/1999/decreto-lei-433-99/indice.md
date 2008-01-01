@@ -606,7 +606,7 @@
 
 ##### Subsecção II — Da penhora
 
-[Artigo 215.º — Mandado para a penhora. Ocorrências anómalas Nomeação de bens à penhora](anexo/artigo-0215.md)
+[Artigo 215.º — Mandado para a penhora. Ocorrências anómalas - Nomeação de bens à penhora](anexo/artigo-0215.md)
 
 [Artigo 216.º — Execução contra autarquia local ou outra pessoa de direito público](anexo/artigo-0216.md)
 

@@ -1,18 +1,22 @@
 ###### Artigo 231.º — Formalidades de penhora de imóveis
 
-1 - Na penhora de imóveis lavrar-se-á um auto em relação a cada prédio e observar-se-á o seguinte:
+1 - A penhora de imóveis ou de figuras parcelares do respectivo direito de propriedade é efectuada por comunicação emitida pelo órgão da execução fiscal à conservatória do registo predial competente, emitindo-se uma comunicação por cada prédio, na qual se reproduzem todos os elementos da caderneta predial, bem como a identificação do devedor, o valor da dívida, o número do processo e o número da penhora, observando-se ainda o seguinte:
 
-a) Os bens penhorados serão entregues a um depositário escolhido pelo funcionário competente, sob sua responsabilidade, podendo a escolha recair no executado;
+a) A penhora deve ser registada no prazo máximo de cinco dias;
 
-b) No auto, o funcionário competente deve, além dos requisitos gerais, identificar o prédio, designando a sua natureza rústica, urbana ou mista, a área aproximada, coberta e livre, a situação, confrontações, número de polícia e denominação, havendo-os;
+b) Efectuado o registo, a conservatória comunica ao órgão da execução o número da apresentação, os elementos identificativos do registo e a identificação do ónus ou encargos que recaem sobre o bem penhorado, identificando os respectivos beneficiários, bem como o valor dos emolumentos e a conta;
 
-c) O auto será assinado pelo depositário ou por duas testemunhas, quando este não souber ou não puder assinar, sendo-lhe entregue uma relação dos bens penhorados, se a pedir;
+c) Seguidamente, o órgão da execução fiscal nomeia depositário mediante notificação por carta registada com aviso de recepção, podendo ser escolhido um funcionário da administração tributária, o próprio executado, seja pessoa singular ou colectiva, ou outro, a quem os bens penhorados são entregues;
 
-d) Feita no auto a anotação do artigo da matriz e do valor patrimonial, será o mesmo apresentado na conservatória do registo predial para, no prazo de quarenta e oito horas, nele se indicar o número da descrição predial ou se declarar que não está descrito;
+d) Revogada;
 
-e) Cumpridas as regras anteriores, observar-se-á o disposto no artigo 230.º
+e) Revogada.
 
-2 - A penhora de imóveis também pode ser realizada por comunicação electrónica à conservatória do registo predial, nos termos previstos no Código de Processo Civil.
+2 - Os actos e comunicações referidos no número anterior são efectuados, sempre que possível, por via electrónica, podendo os elementos da caderneta predial ser substituídos por consulta directa à matriz predial informatizada.
+
+3 - A comunicação da penhora contém a assinatura electrónica qualificada do titular do órgão da execução, valendo como autenticação a certificação de acesso das conservatórias aos serviços electrónicos da administração tributária.
+
+> Alterado pelo/a Artigo 84.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 41.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 
