@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-07-26 | REGULAMENTO (CE) N. o 1134/2006 |
 | 2006-08-31 | REGULAMENTO (CE) N. o 1291/2006 |
 | 2007-06-05 | REGULAMENTO (CE) N. o 2002/2006 e mais 3 atos |
+| 2008-01-01 | REGULAMENTO (CE) N. o 1522/2007 |

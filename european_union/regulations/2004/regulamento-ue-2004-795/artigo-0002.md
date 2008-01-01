@@ -4,9 +4,9 @@ Para efeitos do título III do Regulamento (CE) n.º 1782/2003 e do presente reg
 
 a) «Superfície agrícola»: a superfície total das terras aráveis, pastagens permanentes e culturas permanentes;
 
-b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#E0002));
+b) «Terras aráveis»: as «terras aráveis» na acepção do ponto 1 do artigo 2.º do Regulamento (CE) n.º [**►M1**](http://publications.europa.eu/resource/celex/32004R1974) 796/2004**◄** ([^2^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#E0002));
 
-c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros definidos no Anexo I, ponto G/05, da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#E0003)), e a talhadia de rotação curta (código NC Ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
+c) «Culturas permanentes»: as culturas não rotativas, com exclusão das pastagens permanentes, que ocupam as terras por cinco anos ou mais e dão origem a várias colheitas, incluindo os viveiros e a talhadia de rotação curta (código NC ex060290 41), com exclusão das culturas plurianuais e dos viveiros dessas culturas plurianuais;
 
 d) «Culturas plurianuais»: as culturas e viveiros dos seguintes produtos:
 
@@ -34,3 +34,5 @@ i) «Transferência ou venda ou arrendamento de direitos ao pagamento com terras
 j) «Unidade de produção»: pelo menos uma superfície que dê direito a pagamentos directos durante o período de referência, incluindo as superfícies forrageiras na acepção do n.º 3 do artigo 43.º do Regulamento (CE) n.º 1782/2003, ou um animal que teria dado direito a pagamentos directos durante o período de referência, acompanhados, se for caso disso, de um direito ao prémio correspondente;
 
 k) Para efeitos do n.º 2 do artigo 37.º e do n.º 3 do artigo 42.º do Regulamento (CE) n.º 1782/2003, «agricultores que iniciam uma actividade agrícola»: uma pessoa singular ou colectiva que não tenha desenvolvido qualquer actividade agrícola em seu próprio nome e por sua conta nem tenha exercido o controlo de uma pessoa colectiva dedicada a uma actividade agrícola nos cinco anos anteriores ao início da nova actividade agrícola.
+
+l) Os «viveiros» são os definidos no ponto G/5 do anexo I da Decisão 2000/115/CE da Comissão ([^3^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#E0003)) relativa às definições das características, à lista dos produtos agrícolas, às excepções às definições e às regiões e circunscrições, tendo em vista os inquéritos sobre a estrutura das explorações agrícolas.

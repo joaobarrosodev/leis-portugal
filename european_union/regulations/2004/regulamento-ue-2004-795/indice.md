@@ -196,6 +196,16 @@
 
 [Artigo 48.-E — Implementação regional](artigo-0048-e.md)
 
+## CAPÍTULO 6C
+
+### INTEGRAÇÃO DO SECTOR DAS FRUTAS E PRODUTOS HORTÍCOLAS NO REGIME DE PAGAMENTO ÚNICO
+
+[Artigo 48.ºF — Regras gerais](artigo-0048-f.md)
+
+[Artigo 48.ºG — Regras específicas](artigo-0048-g.md)
+
+[Artigo 48.ºH — Aplicação regional](artigo-0048-h.md)
+
 ## CAPÍTULO 7
 
 ### COMUNICAÇÕES
@@ -203,6 +213,8 @@
 [Artigo 49.º — Regionalização](artigo-0049.md)
 
 [Artigo 49.º-A — Integração do tabaco, do algodão, do azeite, do lúpulo, da beterraba sacarina, da cana-de-açúcar e da chicória](artigo-0049-a.md)
+
+[Artigo 49.º-B — Integração do sector das frutas e produtos hortícolas](artigo-0049-b.md)
 
 [Artigo 50.º](artigo-0050.md)
 
@@ -222,28 +234,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nș 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nș 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
+> ([^2^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0003)) JO L 38 de 12.2.2000, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0003)) JO L 38, 12.2.2000, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0004)) JO L 160 du 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0004)) JO L 160 du 26.6.1999, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0005)) JO L 193 de 20.7.2002, p. 74.
+> ([^5^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0005)) JO L 193 de 20.7.2002, p. 74.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0006)) Ver página 1 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0006)) Ver página 1 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0007)) JO L 355 de 5.12.1992, p. 32
+> ([^7^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0007)) JO L 355 de 5.12.1992, p. 32
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0008)) JO L 204 de 11.8.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0008)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
+> ([^9^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0010)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
+> ([^10^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0010)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
+> ([^11^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0012)) JO L 175 de 4.8.1971, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0012)) JO L 175 de 4.8.1971, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c5ba4880-7089-49c1-9469-b83ee5376fa6.0016.03/DOC_1#src.E0013)) JO L 157 de 30.5.1998, p. 7.
+> ([^13^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0013)) JO L 157 de 30.5.1998, p. 7.
