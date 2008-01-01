@@ -1,6 +1,6 @@
 ###### Artigo 63.º — Regras de publicidade: limiar e excepções
 
-1. Os Estados-Membros tomarão as medidas necessárias para que os concessionários de obras públicas que não sejam entidades adjudicantes apliquem as regras de publicidade definidas no artigo 64.º ao celebrarem contratos de empreitada de obras com terceiros, sempre que o valor desses contratos seja igual ou superior a [**►M4**](http://publications.europa.eu/resource/celex/32005R2083) 5 278 000 euros**◄**.
+1. Os Estados-Membros tomarão as medidas necessárias para que os concessionários de obras públicas que não sejam entidades adjudicantes apliquem as regras de publicidade definidas no artigo 64.º ao celebrarem contratos de empreitada de obras com terceiros, sempre que o valor desses contratos seja igual ou superior a [**►M6**](http://publications.europa.eu/resource/celex/32007R1422) 5 150 000 euros**◄**.
 
 No entanto, não será necessária publicidade quando um contrato de empreitada de obras preencher as condições enumeradas no artigo 31.º
 
