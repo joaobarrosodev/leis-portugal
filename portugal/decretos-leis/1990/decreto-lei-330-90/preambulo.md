@@ -16,6 +16,8 @@ Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
 
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 37/2007 - Diário da República n.º 156/2007, Série I de 2007-08-14](https://diariodarepublica.pt/dr/detalhe/lei/37-2007-636938), em vigor a partir de 2008-01-01
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 81/2002 - Diário da República n.º 79/2002, Série I-A de 2002-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2002-301260), em vigor a partir de 2002-04-05
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 332/2001 - Diário da República n.º 296/2001, Série I-A de 2001-12-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2001-536644), em vigor a partir de 2002-01-01
