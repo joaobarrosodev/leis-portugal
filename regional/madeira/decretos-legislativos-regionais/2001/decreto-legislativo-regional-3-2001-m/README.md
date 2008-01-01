@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-01-01 | Decreto Legislativo Regional n.º 30-A/2003/M |
 | 2005-02-19 | Decreto Legislativo Regional n.º 1/2005/M |
 | 2006-01-01 | Decreto Legislativo Regional n.º 21-A/2005/M |
+| 2008-01-01 | Decreto Legislativo Regional n.º 2-A/2008/M |

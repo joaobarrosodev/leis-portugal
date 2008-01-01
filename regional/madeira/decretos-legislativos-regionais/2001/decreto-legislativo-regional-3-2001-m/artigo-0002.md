@@ -2,13 +2,15 @@
 
 1 - É a seguinte a tabela de taxas do imposto aplicável aos sujeitos passivos de IRS residentes na Região Autónoma da Madeira, em substituição da tabela de taxas gerais previstas no artigo 68.º do CIRS:
 
-(ver tabela no documento original)
+(ver documento original)
 
-2 - O quantitativo do rendimento colectável, quando superior a (euro) 4451, é dividido em duas partes: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão; outra, igual ao excedente, à qual se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
+2 - O quantitativo do rendimento colectável, quando superior a (euro) 4544, é dividido em duas partes: uma, igual ao limite do maior dos escalões que nele couber, à qual se aplica a taxa da coluna (B) correspondente a esse escalão, e outra, igual ao excedente, à qual se aplica a taxa da coluna (A) respeitante ao escalão imediatamente superior.
 
 3 - A tabela de taxas prevista no n.º 1 é aplicável aos rendimentos obtidos pelos sujeitos passivos de IRS residentes na Região Autónoma da Madeira referidos na alínea a) do artigo 12.º da Lei n.º 13/98, de 24 de Fevereiro.
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 3/2007/M - Diário da República n.º 6/2007, Série I de 2007-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2007-262120), em vigor a partir de 2007-01-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 21-A/2005/M - Diário da República n.º 250/2005, 2º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/21-a-2005-376218), em vigor a partir de 2006-01-01
 
