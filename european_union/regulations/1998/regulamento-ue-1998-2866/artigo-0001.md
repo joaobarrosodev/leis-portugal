@@ -12,7 +12,13 @@ As taxas de conversão irrevogavelmente fixadas entre o euro e as moedas dos Est
 | = | 6,55957 | francos franceses |  |
 | = | 0,787564 | libras irlandesas |  |
 | = | 1 936,27 | liras italianas |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32007R1135) |  |  |  |
+| = | 0,585274 | libras cipriotas |  |
+| [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |
 | = | 40,3399 | francos luxemburgueses |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32007R1134) |  |  |  |
+| = | 0,429300 | libras maltesas |  |
+| [▼B](http://publications.europa.eu/resource/celex/31998R2866) |  |  |  |
 | = | 2,20371 | florins neerlandeses |  |
 | = | 13,7603 | xelins austríacos |  |
 | = | 200,482 | escudos portugueses |  |
