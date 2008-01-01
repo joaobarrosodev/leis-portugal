@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-01-15 | Lei n.º 2/2007 |
 | 2007-07-01 | Lei n.º 22-A/2007 |
+| 2008-01-01 | Lei n.º 67-A/2007 |

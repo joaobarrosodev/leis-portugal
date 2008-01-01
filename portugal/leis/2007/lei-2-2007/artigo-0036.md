@@ -6,8 +6,10 @@
 
 a) O endividamento líquido e os empréstimos das associações de municípios, proporcional à participação do município no seu capital social;
 
-b) O endividamento líquido e os empréstimos das entidades que integram o sector empresarial local, proporcional à participação do município no seu capital social, em caso de incumprimento das regras de equilíbrio de contas previstas no regime jurídico do sector empresarial local.
+b) O endividamento líquido e os empréstimos das entidades que integram o sector empresarial local e das entidades a que se refere o n.º 4 do artigo 32.º do regime jurídico do sector empresarial local, proporcional à participação do município no seu capital social, em caso de incumprimento das regras de equilíbrio de contas previstas no regime jurídico do sector empresarial local.
 
 3 - Para efeitos do disposto no n.º 1, não são considerados créditos sobre terceiros os créditos que não sejam reconhecidos por ambas as partes e os créditos sobre serviços municipalizados e entidades que integrem o sector empresarial local.
 
 4 - O montante de empréstimos das associações de freguesias releva igualmente para os limites estabelecidos na presente lei para os empréstimos das respectivas freguesias.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
