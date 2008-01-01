@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1968-03-02 | Regulamento (CEE) nº 234/68 do Conselho, de 27 de Fevereiro de 1968 |
+| 2008-01-01 | leis-portugal (ato por identificar) |
