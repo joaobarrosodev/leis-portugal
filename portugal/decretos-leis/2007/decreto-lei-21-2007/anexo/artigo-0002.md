@@ -10,7 +10,7 @@ c) O contrato tenha por objecto a transmissão do direito de propriedade do imó
 
 d) O imóvel seja afecto a actividades que confiram direito à dedução do IVA suportado nas aquisições;
 
-e) No caso de locação, o valor da renda anual seja igual ou superior a quinze avos do valor de aquisição ou construção do imóvel.
+e) No caso de locação, o valor da renda anual seja igual ou superior a 25 avos do valor de aquisição ou construção do imóvel.
 
 2 - Verificadas as condições previstas no número anterior, a renúncia só é permitida quando o bem imóvel se encontre numa das seguintes circunstâncias:
 
@@ -23,3 +23,5 @@ c) Na transmissão ou locação do imóvel subsequente a uma operação efectuad
 3 - No caso de contratos realizados em simultâneo, em que haja lugar à renúncia à isenção, a condição prevista na alínea b) do n.º 1, relativamente à inscrição em nome do proprietário, deve verificar-se em relação ao sujeito passivo que realiza a transmissão do imóvel no primeiro dos contratos.
 
 4 - Não é permitida a renúncia à isenção na sublocação de bens imóveis.
+
+> Alterado pelo/a Artigo 58.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01, produz efeitos a partir de 2008-01-01

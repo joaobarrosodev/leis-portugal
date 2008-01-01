@@ -13,3 +13,5 @@ Fora do âmbito das operações previstas nos n.os 30 e 31 do artigo 9.º do Có
 Assim:
 
 No uso da autorização legislativa concedida pelo n.º 3 do artigo 45.º da Lei n.º 60-A/2005, de 30 de Dezembro, e nos termos da alínea b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 142.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, Suplemento n.º 1, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

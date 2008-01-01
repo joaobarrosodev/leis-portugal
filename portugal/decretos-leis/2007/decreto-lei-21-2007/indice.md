@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime da renúncia à isenção do IVA nas operações relativas a bens imóveis
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
