@@ -182,40 +182,38 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0001)) JO nº C 280 de 29.10.1992, p. 5.
+> ([^1^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0001)) JO nº C 280 de 29.10.1992, p. 5.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0002)) JO nº C 21 de 25.1.1993, p. 55.
+> ([^2^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0002)) JO nº C 21 de 25.1.1993, p. 55.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0003)) JO nº C 108 de 19.4.1993, p. 36.
+> ([^3^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0003)) JO nº C 108 de 19.4.1993, p. 36.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0004)) JO nº L 389 de 31.12.1992, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0004)) JO nº L 389 de 31.12.1992, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0005)) JO nº L 207 de 29.7.1987, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 3483/88 (JO nº L 306 de 11.11.1988, p. 2).
+> ([^5^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0005)) JO nº L 207 de 29.7.1987, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 3483/88 (JO nº L 306 de 11.11.1988, p. 2).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0006)) Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-membros respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme (JO L 145 de 13.6.1977, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0006)) Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações dos Estados-membros respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme (JO L 145 de 13.6.1977, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0007)) JO L 389 de 31.12.1992, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0007)) JO L 389 de 31.12.1992, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0008)) JO L 113 de 30.4.1997, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0009)) JO nº L 19 de 22.1.1994, p. 5.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0009)) JO nº L 19 de 22.1.1994, p. 5.
+> ([^9^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0010)) JO L 289 de 7.11.2003, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0010)) JO L 289 de 7.11.2003, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0011)) JO nº L 228 de 11.10.1986, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 3034/92 (JO nº L 307 de 23.10.1992, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0011)) JO nº L 228 de 11.10.1986, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 3034/92 (JO nº L 307 de 23.10.1992, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0012)) JO nº L 20 de 25.1.1989, p. 5.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0012)) JO nº L 20 de 25.1.1989, p. 5.
+> ([^12^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0013)) O nº L 388 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 1891/93 (JO nº L 172 de 15.7.1993, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0013)) O nº L 388 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) nº 1891/93 (JO nº L 172 de 15.7.1993, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1627/94 do Conselho, de 27 de Junho de 1994, que estabelece as disposições gerais relativas às autorizações de pesca especiais (JO L 171 de 6.7.1994, p. 7).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0014)) Regulamento (CE) n.º 1627/94 do Conselho, de 27 de Junho de 1994, que estabelece as disposições gerais relativas às autorizações de pesca especiais (JO L 171 de 6.7.1994, p. 7).
+> ([^14^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0015)) JO L 358 de 21.12.2002, p. 59.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0015)) JO L 358 de 21.12.2002, p. 59.
+> ([^15^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0016)) JO L 128 de 21.5.2005, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0016)) JO L 128 de 21.5.2005, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0017)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^16^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0017)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
 
 > .
 
-> ([^18^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#src.E0018)) JO nº L 20 de 28.1.1976, p. 19.
+> ([^17^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#src.E0018)) JO nº L 20 de 28.1.1976, p. 19.

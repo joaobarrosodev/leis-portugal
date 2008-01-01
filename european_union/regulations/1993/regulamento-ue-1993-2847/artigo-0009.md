@@ -42,7 +42,7 @@ O titular da declaração de tomada a cargo responderá pela apresentação dess
 
 — se for caso disso, a referência de um dos documentos previstos nos n.^os^ 1 e 4, alínea b), do artigo 13.º
 
-4.a) Sempre que a nota de venda não corresponda à factura ou a um documento que a substitua, como referido no n.º 3 do artigo 22.º da sexta Directiva 77/388/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#E0006)), o Estado-membro adoptará as disposições necessárias para que as informações relativas aos preços sem imposto aplicados às entregas de bens ao comprador sejam idênticas às constantes da factura.
+4.a) Sempre que a nota de venda não corresponda à factura ou a um documento que a substitua, como referido no n.º 3 do artigo 22.º da sexta Directiva 77/388/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#E0006)), o Estado-membro adoptará as disposições necessárias para que as informações relativas aos preços sem imposto aplicados às entregas de bens ao comprador sejam idênticas às constantes da factura.
 
 4.b) A declaração de tomada a cargo, referida no n.º 2, estabelecida pelo proprietário dos produtos da pesca desembarcados, ou pelo seu mandatário, deverá conter, pelo menos, os seguintes dados:
 

@@ -6,7 +6,7 @@
 
 — na declaração de desembarque a que se refere o artigo 8º,
 
-— no ficheiro dos navios de pesca da Comunidade a que se refere o Regulamento (CEE) nº 163/89 da Comissão ([^12^](http://publications.europa.eu/resource/cellar/b3ebbf6d-2c14-4f2c-9433-733b329a91ee.0017.03/DOC_1#E0012)).
+— no ficheiro dos navios de pesca da Comunidade a que se refere o Regulamento (CEE) nº 163/89 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#E0012)).
 
 2. Para esse efeito, os Estados-membros criarão bases de dados informatizadas ou completarão as existentes contendo as informações pertinentes acerca da capacidade de pesca das frotas e da actividade de pesca.
 
