@@ -60,6 +60,8 @@ b) No caso de aquisições sucessivas, o imposto respeitante à nova transmissã
 
 c) Se a sociedade vier a dissolver-se e todos ou alguns dos seus imóveis ficarem a pertencer ao sócio ou sócios que já tiverem sido tributados, o imposto respeitante à nova transmissão incidirá sobre a diferença entre o valor dos bens agora adquiridos e o valor por que anteriormente o imposto foi liquidado.
 
+20.ª O valor dos bens imóveis adquiridos ao abrigo de regimes legais de apoio financeiro à habitação, quando se trate da primeira transmissão, é o valor ou o preço fixado pelo Instituto da Habitação e da Reabilitação Urbana, I. P., nos termos estabelecidos nesses regimes.
+
 5 - Para efeitos dos números anteriores, considera-se, designadamente, valor constante do acto ou do contrato, isolada ou cumulativamente:
 
 a) A importância em dinheiro paga a título de preço pelo adquirente;
@@ -77,3 +79,5 @@ f) A importância de rendas que o adquirente tiver pago adiantadamente, enquanto
 g) A importância das rendas acordadas, no caso da alínea b) do n.º 2 do artigo 2.º;
 
 h) Em geral, quaisquer encargos a que o comprador ficar legal ou contratualmente obrigado.
+
+> Alterado pelo/a Artigo 72.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -6,8 +6,10 @@
 
 3 - O preenchimento das cadernetas ou fotocópia compete ao serviço que organizar as respectivas matrizes.
 
-4 - Os notários, sempre que intervenham em actos ou contratos que exijam a apresentação da caderneta predial relativa aos prédios urbanos ou fracções autónomas objecto desses actos ou contratos, podem obtê-la por via electrónica e entregá-la, gratuitamente, ao sujeito passivo.
+4 - Os notários e os conservadores do registo predial, sempre que intervenham em actos ou contratos que exijam a apresentação da caderneta predial referida no n.º 1 relativa a prédios objecto desses actos, contratos ou factos, podem obtê-la por via electrónica e entregá-la, gratuitamente, ao sujeito passivo.
 
-5 - Nos casos em que a declaração modelo n.º 1 do IMI é entregue para efeitos de inscrição de prédio urbano ou fracção autónoma na matriz, os notários sempre que intervenham em actos ou contratos que exijam a sua apresentação, podem obtê-la por via electrónica.
+5 - Nos casos em que a declaração modelo n.º 1 do IMI é entregue para efeitos de inscrição de prédio urbano ou fracção autónoma na matriz, os notários e os conservadores do registo predial que intervenham em actos ou contratos que exijam a sua apresentação podem obtê-la por via electrónica.
+
+> Alterado pelo/a Artigo 69.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 238/2006 - Diário da República n.º 243/2006, Série I de 2006-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372), em vigor a partir de 2007-01-01
