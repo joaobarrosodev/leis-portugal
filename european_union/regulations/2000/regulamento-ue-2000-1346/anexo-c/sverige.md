@@ -2,6 +2,4 @@
 
 — Förvaltare
 
-— God man
-
 — Rekonstruktör

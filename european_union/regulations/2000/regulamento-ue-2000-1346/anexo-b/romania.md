@@ -1,3 +1,3 @@
 #### ROMÂNIA
 
-— Faliment
+— procedura falimentului

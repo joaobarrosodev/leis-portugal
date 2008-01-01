@@ -1,11 +1,11 @@
 #### ČESKÁ REPUBLIKA
 
-— Správce podstaty
+— Insolvenční správce
 
-— Předběžný správce
+— Předběžný insolvenční správce
 
-— Vyrovnací správce
+— Oddělený insolvenční správce
 
-— Zvláštní správce
+— Zvláštní insolvenční správce
 
-— Zástupce správce
+— Zástupce insolvenčního správce

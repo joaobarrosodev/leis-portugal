@@ -2,6 +2,6 @@
 
 — Konkurs
 
-— Nucené vyrovnání
+— Reorganizace
 
-— Vyrovnání
+— Oddlužení

@@ -1,3 +1,7 @@
 #### ROMÂNIA
 
-— Procedura reorganizării judiciare și a falimentului
+— procedura insolvenței
+
+— reorganizarea judiciară
+
+— procedura falimentului

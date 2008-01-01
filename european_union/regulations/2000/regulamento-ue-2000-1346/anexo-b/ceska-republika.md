@@ -1,5 +1,3 @@
 #### ČESKÁ REPUBLIKA
 
-–– Konkurs
-
-–– Nucené vyrovnání
+— Konkurs

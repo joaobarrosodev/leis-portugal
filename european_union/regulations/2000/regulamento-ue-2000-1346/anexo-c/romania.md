@@ -1,5 +1,7 @@
 #### ROMÂNIA
 
-— Administrator (judiciar)
+— practician în insolvență
 
-— Lichidator (judiciar)
+— administrator judiciar
+
+— lichidator

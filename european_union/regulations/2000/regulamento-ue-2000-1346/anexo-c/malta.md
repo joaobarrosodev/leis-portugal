@@ -6,6 +6,6 @@
 
 — Stralċjarju
 
-— Manager Speċjali
+— Maniġer Speċjali
 
 — Kuraturi f’każ ta’ proċeduri ta’ falliment
