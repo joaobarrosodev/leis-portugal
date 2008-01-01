@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-12-31 | Regulamento (CEE) nº 3696/93 do Conselho, de 29 de Outubro de 1993 |
+| 2008-01-01 | leis-portugal (ato por identificar) |
