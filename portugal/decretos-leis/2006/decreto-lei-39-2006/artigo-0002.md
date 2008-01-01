@@ -1,3 +1,9 @@
 ###### Artigo 2.º — Natureza e atribuições
 
-O Conselho é um órgão de consulta do Governo no âmbito da concepção, formulação e acompanhamento da execução das políticas de formação profissional, inseridas quer no sistema educativo quer no mercado de emprego.
+1 - O Conselho é um órgão de consulta do Governo no âmbito da concepção, formulação e acompanhamento das políticas de qualificação da população portuguesa no quadro do Sistema Nacional de Qualificações.
+
+2 - O Conselho avalia e aprova globalmente os elementos que integram o Catálogo Nacional de Qualificações, pelo menos de dois em dois anos.
+
+3 - Os elementos referidos no número anterior consideram-se aprovados, no caso de o Conselho não deliberar sobre os mesmos, no prazo de 90 dias consecutivos a contar da data da primeira reunião em que sejam debatidos, podendo esse prazo ser antecipado, mediante convocação de reunião extraordinária para o efeito.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 396/2007 - Diário da República n.º 251/2007, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-2007-628017), em vigor a partir de 2008-01-01
