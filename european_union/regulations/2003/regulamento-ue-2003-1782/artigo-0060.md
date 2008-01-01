@@ -20,4 +20,4 @@ Em caso de aplicação do artigo 71.º, os anos de 2004 e 2005 serão substituí
 
 7. A autorização é utilizada, dentro da região em causa, com o correspondente direito de pagamento.
 
-8. O mais tardar em 2007, a Comissão deve apresentar ao Conselho um relatório, eventualmente acompanhado de propostas adequadas, sobre as eventuais consequências, em termos de evolução estrutural e dos mercados, da execução do presente artigo pelos Estados-Membros.
+8. Sempre que um Estado-Membro decidir recorrer à derrogação prevista no segundo parágrafo do artigo 51.º, pode também decidir, até 1 de Novembro de 2007, aplicar, durante o mesmo período, os n.^os^ 1 a 7 do presente artigo. Os n.^os^ 1 a 7 do presente artigo não são aplicáveis em nenhum outro caso.

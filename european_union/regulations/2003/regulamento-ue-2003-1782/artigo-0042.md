@@ -18,4 +18,6 @@
 
 Em derrogação do n.º 1 do artigo 45.º, qualquer direito que não tenha sido utilizado durante cada ano do período de cinco anos reverterá imediatamente para a reserva nacional.
 
+Todavia, em caso de aplicação do n.º 5, os Estados-Membros podem decidir que, relativamente a 2007, os direitos de pagamentos não utilizados correspondentes a um número equivalente de hectares declarados pelo agricultor e utilizados para batatas de conservação ou frutas e produtos hortícolas não revertem para a reserva nacional.
+
 9. Em derrogação dos artigos 33.º e 43.º e em caso de venda ou de arrendamento durante seis ou mais anos da exploração ou de parte desta ou de cessão de direitos a prémio no período de referência ou, o mais tardar[**►C1**](http://publications.europa.eu/resource/celex/32003R1782R%2801%29), em [**►M4**](http://publications.europa.eu/resource/celex/32004R0864) 15 de Maio de 2004**◄**, parte dos direitos a atribuir ao vendedor ou ao arrendador pode reverter para a reserva nacional,**◄** em condições a definir pela Comissão nos termos do n.º 2 do artigo 144.º

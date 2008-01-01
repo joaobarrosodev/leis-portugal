@@ -8,13 +8,15 @@ b) Regras relativas à definição dos critérios de atribuição dos montantes 
 
 c) Regras relativas à concessão das ajudas previstas no presente regulamento, incluindo condições de elegibilidade, datas de apresentação dos pedidos e de pagamento e disposições relativas ao controlo, bem como regras relativas à verificação e à atribuição dos direitos às ajudas, incluindo, eventualmente, o intercâmbio de dados com os Estados-Membros, assim como à determinação da superação das superfícies de base ou das superfícies máximas garantidas, e ainda regras relativas à retirada e à reatribuição dos direitos a prémio não utilizados estabelecidos nos termos dos Capítulos 11 e 12;
 
-d) Quanto ao regime de pagamento único, regras relativas, nomeadamente, ao estabelecimento da reserva nacional, à transferência de direitos, à definição de culturas permanentes, pastagens permanentes, terrenos agrícolas e prados, às opções previstas nos capítulos 5 e 6 do título III e à lista de culturas autorizadas nas terras retiradas da produção, bem como regras pormenorizadas relativas à observância do Memorando de Acordo relativo a certas sementes oleaginosas celebrado entre a Comunidade Económica Europeia e os Estados Unidos da América no âmbito do GATT, aprovado pela Decisão 93/355/CEE ([^52^](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0060));
+d) Quanto ao regime de pagamento único, regras relativas, nomeadamente, ao estabelecimento da reserva nacional, à transferência de direitos, à definição de culturas permanentes, pastagens permanentes, terrenos agrícolas e prados, às opções previstas nos capítulos 5 e 6 do título III e à lista de culturas autorizadas nas terras retiradas da produção, bem como regras pormenorizadas relativas à observância do Memorando de Acordo relativo a certas sementes oleaginosas celebrado entre a Comunidade Económica Europeia e os Estados Unidos da América no âmbito do GATT, aprovado pela Decisão 93/355/CEE ([^51^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0059));
 
 dA) Regras relativas à execução do disposto no título IVA;
 
 dB) Modalidades aplicáveis à inclusão do apoio à beterraba açucareira, à cana-de-açúcar e à chicória no regime de pagamento único, e aos pagamentos referidos nos Capítulos 10–E e 10–F;
 
-dC) regras relativas à inclusão do apoio às bananas no regime de pagamento único.
+dC) regras relativas à inclusão do apoio às bananas no regime de pagamento único;
+
+d-D) Regras de execução relativas à inclusão do apoio às frutas e produtos hortícolas, às batatas de conservação e aos viveiros no regime de pagamento único e regras relativas aos pagamentos referidos no capítulo 10-G e no capítulo 10-H do título IV;
 
 e) Quanto ao trigo duro, regras relativas às quantidades de sementes certificadas e às variedades reconhecidas;
 
@@ -24,7 +26,7 @@ g) Quanto ao cânhamo destinado à produção de fibras, regras relativas às me
 
 h) Eventuais alterações do Anexo I, atendendo aos critérios definidos no artigo 1.º;
 
-i) Eventuais alterações dos anexos II, VI, VII, IX, X e XI atendendo, nomeadamente, à nova legislação comunitária e, no que diz respeito aos anexos VIII e VIII A, em caso de aplicação do artigo 62.º e do artigo 71.ºI, respectivamente, e, se for caso disso, em função das informações comunicadas pelos Estados-Membros relativamente à parte dos montantes de referência correspondente aos pagamentos para as culturas arvenses, assim como aos montantes dos próprios limites máximos, a aumentar em função da diferença entre a superfície efectivamente determinada e a superfície para a qual foram pagos prémios às culturas arvenses em 2000 e 2001, em aplicação dos n.^os^ 2 e 3 do artigo 9.º do Regulamento (CEE) n.º 3887/92 ([^53^](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0061)), dentro do limite das superfícies de base (ou da superfície máxima garantida para o trigo duro) e tendo em conta o rendimento médio nacional utilizado para o cálculo do anexo VIII;
+i) Eventuais alterações dos anexos II, VI, VII, IX, X e XI atendendo, nomeadamente, à nova legislação comunitária e, no que diz respeito aos anexos VIII e VIII A, em caso de aplicação do artigo 62.º e do artigo 71.ºI, respectivamente, e, se for caso disso, em função das informações comunicadas pelos Estados-Membros relativamente à parte dos montantes de referência correspondente aos pagamentos para as culturas arvenses, assim como aos montantes dos próprios limites máximos, a aumentar em função da diferença entre a superfície efectivamente determinada e a superfície para a qual foram pagos prémios às culturas arvenses em 2000 e 2001, em aplicação dos n.^os^ 2 e 3 do artigo 9.º do Regulamento (CEE) n.º 3887/92 ([^52^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0060)), dentro do limite das superfícies de base (ou da superfície máxima garantida para o trigo duro) e tendo em conta o rendimento médio nacional utilizado para o cálculo do anexo VIII;
 
 j) Os elementos de base do sistema de identificação das parcelas agrícolas e a respectiva definição;
 

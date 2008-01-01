@@ -2,7 +2,7 @@
 
 A ajuda será concedida aos agricultores que receberam um prémio para o tabaco ao abrigo do Regulamento (CEE) n.º 2075/92, nos anos civis de 2000, 2001 e 2002, bem como aos agricultores que adquiriram quotas de produção de tabaco entre 1 de Janeiro de 2002 e 31 de Dezembro de 2005. A concessão da ajuda está sujeita às seguintes condições:
 
-a) O tabaco deve ser proveniente de uma zona de produção referida no anexo II do Regulamento (CE) n.º 2848/98 da Comissão ([^38^](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0039));
+a) O tabaco deve ser proveniente de uma zona de produção referida no anexo II do Regulamento (CE) n.º 2848/98 da Comissão ([^36^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0037));
 
 b) As exigências qualitativas definidas no Regulamento (CE) n.º 2848/98 devem estar preenchidas;
 

@@ -5,13 +5,13 @@
 | Código NC | Designação | Montante da ajuda |
 | 1. *Ceres* |  |  |
 | 1001 90 10 | *Triticum spelta* L. | 14,37 |
-| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0100) |  |
+| 1006 10 10 | *Oryza sativa* L. [(^1^)](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0098) |  |
 | — Variedades de grãos longos, cujos grãos tenham um comprimento superior a 6,0 mm e uma relação comprimento/largura igual ou superior a 3 | 17,27 |  |
 | — Outras variedades, cujos grãos tenham um comprimento superior, igual ou inferior a 6,0 mm e uma relação comprimento/largura inferior a 3 | 14,85 |  |
 | 2. *Oleagineae* |  |  |
 | ex120400 10 | *Linum usitatissimum* L. (linho têxtil) | 28,38 |
 | ex120400 10 | *Linum usitatissimum L.* (linho oleaginoso) | 22,46 |
-| ex120799 10 | *Cannabis sativa L.* [(^2^)](http://publications.europa.eu/resource/cellar/453660ec-0868-49a9-be1b-6ae2bac679c5.0016.03/DOC_1#E0101) (variedades com um teor de tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
+| ex120799 10 | *Cannabis sativa L.* [(^2^)](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0099) (variedades com um teor de tetrahidrocanabinol não superior a 0,2 %) | 20,53 |
 | 3. *Gramineae* |  |  |
 | ex120929 10 | *Agrostis canina* L. | 75,95 |
 | ex120929 10 | *Agrostis gigantea* Roth. | 75,95 |
