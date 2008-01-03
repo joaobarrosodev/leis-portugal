@@ -50,6 +50,9 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 |  | *Festuca* spp. x *Lolium* spp. | Híbridos resultantes do cruzamento de uma espécie do género *Festuca* com uma espécie do género *Lolium* (x *Festulolium*) |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
 | *b)* | *Leguminosae* | Leguminosas |
+| [▼M34](http://publications.europa.eu/resource/celex/32007L0072) |  |  |
+|  | *Galega orientalis* Lam. | Galega oriental |
+| [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
 |  | *Hedysarum coronarium L.* | [**►C2**](http://publications.europa.eu/resource/celex/31969L0063R%2804%29) Sula**◄** |
 |  | *Lotus corniculatus L.* | Cornichão |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
@@ -156,7 +159,7 @@ c) Em relação a actividades auxiliares igualmente sob controlo de um Estado, p
 
 F. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A: as embalagens que contenham uma mistura de sementes que no sejam destinadas a ser utilizadas como plantas forrageiras, que no excedam um peso líquido de 2 kg com a exclusão, se for cado disso, dos pesticidas granuldos, das substâncias de revestimento ou de outros aditivos sólidos.
 
-G. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B: as embalagens que contenham[**►M29**](http://publications.europa.eu/resource/celex/31998L0095) sementes de base,**◄** sementes certificadas, sementes comercializadas ou — desde que se trate de pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A — uma mistura de sementes que no excedam um peso liquido de 10 kg com a exclusão, se for caso disso, dos pesticidas granulados, das substâncias de revestimento ou de outros adivitos sólidos.
+G. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B: as embalagens que contenham[**►M28**](http://publications.europa.eu/resource/celex/31998L0095) sementes de base,**◄** sementes certificadas, sementes comercializadas ou — desde que se trate de pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A — uma mistura de sementes que no excedam um peso liquido de 10 kg com a exclusão, se for caso disso, dos pesticidas granulados, das substâncias de revestimento ou de outros adivitos sólidos.
 
 1A. As alterações a introduzir na lista das espécies referidas na parte A do n.º 1, serão adoptadas em conformidade com o processo previsto no artigo 21.º
 

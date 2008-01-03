@@ -16,7 +16,7 @@ a) Para as sementes certificadas:
 
 7. Variedade [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
 
-8. [**►M29**](http://publications.europa.eu/resource/celex/31998L0095) «Categoria»**◄**
+8. [**►M28**](http://publications.europa.eu/resource/celex/31998L0095) «Categoria»**◄**
 
 9. Peso bruto ou líquido ou quantidade de sementes puras.
 
@@ -36,7 +36,7 @@ b) Para as sementes comerciais:
 
 5. Nº de referência, caso o número de ordem oficial não permita identificar o lote controlado.
 
-6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#E0006))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
+6. Espécie ([^6^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#E0006))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos em caracteres latinos**◄**
 
 7. «Sementes comerciais»
 

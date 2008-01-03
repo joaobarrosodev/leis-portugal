@@ -39,6 +39,9 @@
 | *Poa trivialis* | 10 | 50 | 5 |
 | *Trisetum flavescens* | 10 | 50 | 5 |
 | LEGUMINOSAE |  |  |  |
+| [▼M34](http://publications.europa.eu/resource/celex/32007L0072) |  |  |  |
+| *Galega orientalis* Lam. | 10 | 250 | 200 |
+| [▼M8](http://publications.europa.eu/resource/celex/31978L0386) |  |  |  |
 | Hedysarum coronarium |  |  |  |
 | — *fruto* | 10 | 1 000 | 300 |
 | — *semilla* | 10 | 400 | 120 |

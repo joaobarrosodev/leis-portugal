@@ -24,7 +24,7 @@ a) Para as sementes de base e as sementes certificadas:
 
 10. Para as sementes certificadas da segunda reprodução e das reproduções seguintes a partir de sementes de base: número de gerações a partir das sementes de base.
 
-11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^4^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#E0004)): «hão (SIC! são) destinadas a ser utilizadas como plantas forrageiras».
+11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^4^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#E0004)): «hão (SIC! são) destinadas a ser utilizadas como plantas forrageiras».
 
 12. Nos casos em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através duma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
@@ -40,7 +40,7 @@ b) Para as sementes comerciais:
 
 4 A. Mês e ano de empacotamento expressos pela indicação: «empacotamento …» (mês e ano)
 
-5. Espécie ([^5^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#E0005))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
+5. Espécie ([^5^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#E0005))[**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
 
 6. Região de produção.
 

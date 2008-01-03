@@ -112,18 +112,24 @@
 
 ## ANEXO V
 
-[Rótolo e Documento previstos no caso de sementes não certificadas definitivamente e colhidas noutro Estado-membro](anexo-v/rotolo-e-documento-previstos-no-caso-de-sementes-nao-certifi.md)
+### Rótolo e Documento previstos no caso de sementes não certificadas definitivamente e colhidas noutro Estado-membro
+
+[A. Informações que devem constar do rótulo](anexo-v/a-informacoes-que-devem-constar-do-rotulo.md)
+
+[B. Cor do rótolo](anexo-v/b-cor-do-rotolo.md)
+
+[C. Informações que devem constar do documento](anexo-v/c-informacoes-que-devem-constar-do-documento.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1751.
+> ([^1^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1751.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
+> ([^2^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/cb4a7e11-33f5-45f1-83b3-c69e0fcddba6.0018.03/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
+> ([^6^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
