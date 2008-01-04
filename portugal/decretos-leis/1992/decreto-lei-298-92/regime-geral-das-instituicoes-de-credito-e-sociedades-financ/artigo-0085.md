@@ -16,4 +16,6 @@
 
 8 - Os membros do órgão de administração ou fiscalização de uma instituição de crédito não podem participar na apreciação e decisão de operações de concessão de crédito a sociedades ou outros entes colectivos não incluídos no n.º 1 de que sejam gestores ou em que detenham participações qualificadas, bem como na apreciação e decisão dos casos abrangidos pelos n.ºs 5 e 7, exigindo-se em todas estas situações a aprovação por maioria de pelo menos dois terços dos restantes membros do órgão de administração e o parecer favorável do órgão de fiscalização.
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799)
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2002 - Diário da República n.º 223/2002, Série I-A de 2002-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2002-646111), em vigor a partir de 2002-10-01

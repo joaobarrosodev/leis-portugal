@@ -1,3 +1,9 @@
-###### Artigo 76.º — Critério de diligência
+###### Artigo 76.º — Poderes do Banco de Portugal
 
-Os membros dos órgãos de administração das instituições de crédito, bem como as pessoas que nelas exerçam cargos de direcção, gerência, chefia ou similares, devem proceder nas suas funções com a diligência de um gestor criterioso e ordenado, de acordo com o princípio da repartição de riscos e da segurança das aplicações, e tendo em conta o interesse dos depositantes, dos investidores e dos demais credores.
+1 - O Banco de Portugal pode estabelecer, por aviso, regras de conduta que considere necessárias para complementar e desenvolver as fixadas neste Regime Geral.
+
+2 - Com vista a assegurar o cumprimento das regras de conduta previstas neste Regime Geral e em diplomas complementares, o Banco de Portugal pode, nomeadamente, emitir recomendações e determinações específicas, bem como aplicar coimas e respectivas sanções acessórias, no quadro geral dos procedimentos previstos no artigo 116.º
+
+3 - As disposições do presente título não prejudicam os poderes atribuídos à Comissão do Mercado de Valores Mobiliários pelo Código dos Valores Mobiliários.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04

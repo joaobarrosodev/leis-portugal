@@ -10,7 +10,7 @@ b) O disposto no artigo 18.º é também aplicável quando a sociedade gestora a
 
 i) Filial de uma sociedade gestora, empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país; ou
 
-ii) Filial de empresa-mãe de sociedade gestora, empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país; ou
+ii) Filial de empresa mãe de sociedade gestora, empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país; ou
 
 iii) Dominada pelas mesmas pessoas singulares ou colectivas que dominem uma sociedade gestora, empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país;
 
@@ -50,6 +50,6 @@ d) As normas a que se refere o n.º 1 do artigo 53.º são as normas de conduta,
 
 e) Na medida em que tal se mostre necessário para o exercício das competências das autoridades de supervisão dos Estados membros de origem, e a pedido destas, a Comissão do Mercado de Valores Mobiliários informá-las-á de todas as providências que tenham sido adoptadas nos termos do n.º 6 do artigo 53.º;
 
-g) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a sociedade gestora comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
+f) Em caso de modificação do plano de actividades a que se refere o n.º 1 do artigo 61.º, a sociedade gestora comunicá-lo-á previamente à Comissão do Mercado de Valores Mobiliários, podendo esta, sendo caso disso, indicar à empresa qualquer alteração ou complemento em relação às informações que tiverem sido comunicadas nos termos do n.º 1 do artigo 50.º
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

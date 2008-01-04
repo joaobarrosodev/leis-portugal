@@ -14,10 +14,12 @@ e) A omissão, nos prazos legais, de publicações obrigatórias;
 
 f) A inobservância das normas e procedimentos contabilísticos determinados por lei ou pelo Banco de Portugal, quando dela não resulte prejuízo grave para o conhecimento da situação patrimonial e financeira da entidade em causa;
 
-g) A violação das normas sobre publicidade e a desobediência a determinações específicas emitidas pelo Banco de Portugal nos termos do n.º 1 do artigo 90.º;
+g) A violação de regras e deveres de conduta previstos neste Regime Geral ou em diplomas complementares que remetam para o seu regime sancionatório, bem como o não acatamento de determinações específicas emitidas pelo Banco de Portugal para assegurar o respectivo cumprimento;
 
-h) A omissão de informações e comunicações devidas ao Banco de Portugal, nos prazos estabelecidos, e a prestação de informações incompletas;
+h) A violação dos deveres de informação previstos no artigo 77.º;
 
-i) As violações dos preceitos imperativos deste diploma e da legislação específica que rege a actividade das instituições de crédito e das sociedades financeiras, não previstas nas alíneas anteriores e no artigo seguinte, bem como dos regulamentos emitidos pelo Ministro das Finanças ou pelo Banco de Portugal, em cumprimento ou para execução dos referidos preceitos.
+i) A omissão de informações e comunicações devidas ao Banco de Portugal, nos prazos estabelecidos, e a prestação de informações incompletas;
 
-> Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+j) As violações dos preceitos imperativos deste diploma e da legislação específica que rege a actividade das instituições de crédito e das sociedades financeiras, não previstas nas alíneas anteriores e no artigo seguinte, bem como dos regulamentos emitidos pelo Ministro das Finanças ou pelo Banco de Portugal, em cumprimento ou para execução dos referidos preceitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04

@@ -218,21 +218,39 @@
 
 [Artigo 72.º — Recusa de registo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0072.md)
 
-## Título VI — Regras de conduta
+## Título VI — Supervisão comportamental
 
-### Capítulo I — Deveres gerais
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
+
+### Capítulo I — Regras de conduta
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 [Artigo 73.º — Competência técnica](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0073.md)
 
-[Artigo 74.º — Relações com os clientes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0074.md)
+[Artigo 74.º — Outros deveres de conduta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0074.md)
 
-[Artigo 75.º — Dever de informação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0075.md)
+[Artigo 75.º — Critério de diligência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0075.md)
 
-[Artigo 76.º — Critério de diligência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0076.md)
+[Artigo 76.º — Poderes do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0076.md)
 
-[Artigo 77.º — Códigos de conduta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077.md)
+### Capítulo II — Relações com os clientes
 
-### Capítulo II — Segredo profissional
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
+
+[Artigo 77.º — Dever de informação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077.md)
+
+[Artigo 77.º-A — Reclamações dos clientes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-a.md)
+
+[Artigo 77.º-B — Códigos de conduta](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-b.md)
+
+[Artigo 77.º-C — Publicidade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-c.md)
+
+[Artigo 77.º-D — Intervenção do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-d.md)
+
+### Capítulo III — Segredo profissional
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 [Artigo 78.º — Dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0078.md)
 
@@ -248,13 +266,17 @@
 
 [Artigo 84.º — Violação do dever de segredo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0084.md)
 
-### Capítulo III — Conflitos de interesses
+### Capítulo IV — Conflitos de interesses
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 [Artigo 85.º — Crédito a membros dos órgãos sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0085.md)
 
 [Artigo 86.º — Outras operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086.md)
 
-### Capítulo IV — Defesa da concorrência e publicidade
+### Capítulo V — Defesa da concorrência
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 [Artigo 87.º — Defesa da concorrência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0087.md)
 
@@ -264,7 +286,9 @@
 
 [Artigo 90.º — Intervenção do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090.md)
 
-## Título VII — Normas prudenciais e supervisão
+## Título VII — Supervisão prudencial
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 ### Capítulo I — Princípios gerais
 
@@ -548,7 +572,9 @@
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 
-### Capítulo I — Disposição geral
+### Capítulo I — Disposições gerais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546), em vigor a partir de 1997-02-03
 

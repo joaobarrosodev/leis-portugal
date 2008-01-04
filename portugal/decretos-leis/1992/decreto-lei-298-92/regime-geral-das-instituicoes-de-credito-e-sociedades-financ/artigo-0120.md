@@ -18,7 +18,7 @@ g) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º 
 
 2 - As instituições de crédito facultarão ao Banco de Portugal a inspecção dos seus estabelecimentos e o exame da escrita no local, assim como todos os outros elementos que o Banco considere relevantes para a verificação dos aspectos mencionados no número anterior.
 
-3 - O Banco de Portugal poderá extrair cópias e translados de toda a documentação pertinente.
+3 - O Banco de Portugal pode extrair cópias e traslados de toda a documentação pertinente.
 
 4 - As entidades não abrangidas pelos números precedentes e que detenham participações qualificadas no capital de instituições de crédito são obrigadas a fornecer ao Banco de Portugal todos os elementos ou informações que o mesmo Banco considere relevantes para a supervisão da instituição em que participam.
 
@@ -27,6 +27,8 @@ g) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º 
 6 - O Banco de Portugal pode exigir que as instituições de crédito lhe apresentem relatórios de trabalhos relacionados com matérias de supervisão prudencial, realizados por uma entidade devidamente habilitada e para o efeito aceite pelo mesmo Banco.
 
 7 - O Banco de Portugal pode ainda solicitar a qualquer pessoa as informações de que necessite para o exercício das suas funções e, se necessário, convocar essa pessoa e ouvi-la a fim de obter essas informações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

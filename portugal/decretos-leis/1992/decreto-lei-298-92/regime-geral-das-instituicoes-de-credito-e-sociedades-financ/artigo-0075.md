@@ -1,5 +1,5 @@
-###### Artigo 75.º — Dever de informação
+###### Artigo 75.º — Critério de diligência
 
-1 - As instituições de crédito devem informar os clientes sobre a remuneração que oferecem pelos fundos recebidos e sobre o preço dos serviços prestados e outros encargos suportados por aqueles.
+Os membros dos órgãos de administração das instituições de crédito, bem como as pessoas que nelas exerçam cargos de direcção, gerência, chefia ou similares, devem proceder nas suas funções com a diligência de um gestor criterioso e ordenado, de acordo com o princípio da repartição de riscos e da segurança das aplicações e ter em conta o interesse dos depositantes, dos investidores, dos demais credores e de todos os clientes em geral.
 
-2 - O Banco de Portugal regulamentará, por aviso, os requisitos mínimos que as instituições de crédito devem satisfazer na divulgação ao público das condições em que prestam os seus serviços.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
