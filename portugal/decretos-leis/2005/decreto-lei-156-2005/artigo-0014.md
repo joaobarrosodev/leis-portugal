@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Avaliação da execução do diploma
 
-No final do 3.º ano a contar da data da entrada em vigor do presente diploma, o Instituto do Consumidor elabora um relatório de avaliação sobre a aplicação e execução do mesmo, devendo remetê-lo ao membro do Governo que tutela a defesa do consumidor.
+No final do 1.º ano a contar da data de entrada em vigor do presente decreto-lei, e bianualmente nos anos subsequentes, a Direcção-Geral do Consumidor elabora um relatório de avaliação sobre a aplicação e execução do mesmo, devendo remetê-lo ao membro do Governo responsável pela área da defesa do consumidor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445), em vigor a partir de 2008-01-05

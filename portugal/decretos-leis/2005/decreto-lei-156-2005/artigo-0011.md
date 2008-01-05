@@ -1,25 +1,43 @@
 ###### Artigo 11.º — Fiscalização e instrução dos processos por contra-ordenação
 
-1 - A fiscalização e a instrução dos processos de contra-ordenação previstos no artigo anterior compete:
+1 - A fiscalização e a instrução dos processos relativos às contra-ordenações previstas no n.º 1 do artigo 9.º compete:
 
-a) À Inspecção-Geral das Actividades Económicas, quando praticadas em estabelecimentos de venda ao público e de prestação de serviços mencionados nas subalíneas i), ii), iii), iv), v), vi) e ix) da alínea a) do anexo I;
+a) À Autoridade de Segurança Alimentar e Económica, quando praticadas em estabelecimentos de fornecimento de bens e de prestação de serviços mencionados nas alíneas a), b), c), d), e), f), i), l), m) e t) do n.º 1 do anexo i;
 
-b) Ao Instituto do Desporto de Portugal, quando praticadas em estabelecimentos mencionados na subalínea vii) da alínea a) do anexo I;
+b) Ao Instituto do Desporto de Portugal, I. P., quando praticadas em estabelecimentos mencionados na alínea g) do n.º 1 do anexo i;
 
-c) À Inspecção-Geral das Actividades Culturais, quando praticadas em estabelecimentos mencionados na subalínea viii) da alínea a) do anexo I;
+c) À Inspecção-Geral das Actividades Culturais, quando praticadas em estabelecimentos mencionados nas alíneas h) e n) do n.º 1 do anexo i;
 
-d) Ao Instituto Nacional da Farmácia e do Medicamento, quando praticadas em estabelecimentos mencionados na subalínea x) da alínea a) do anexo I;
+d) Ao INFARMED - Autoridade Nacional do Medicamento e dos Produtos de Saúde, I. P., quando praticadas em estabelecimentos mencionados na alínea j) do n.º 1 do anexo i;
 
-e) Às respectivas entidades reguladoras, quando praticadas em estabelecimentos dos prestadores de serviços mencionados na alínea b) do anexo I;
+e) Ao Instituto dos Registos e do Notariado, I. P., quando praticadas em estabelecimentos mencionados na alínea o) do n.º 1 do anexo i;
 
-f) Aos respectivos centros distritais da segurança social, quando praticadas em estabelecimentos mencionados na alínea c) do anexo I;
+f) Ao Instituto da Construção e do Imobiliário, I. P., quando praticadas em estabelecimentos mencionados nas alíneas p), q), r) e s) do n.º 1 do anexo i;
 
-g) Ao Instituto de Seguros de Portugal, quando praticadas em estabelecimentos mencionados na alínea d) do anexo I;
+g) Ao Instituto da Segurança Social, I. P., quando praticadas em estabelecimentos mencionados na alínea n) do n.º 3 do anexo i;
 
-h) Ao Banco de Portugal, quando praticadas nos estabelecimentos previstos na alínea e) do anexo I;
+h) Às respectivas entidades reguladoras, quando praticadas em estabelecimentos dos prestadores de serviços mencionados no n.º 2 do anexo i;
 
-i) Ao Ministério da Educação, quando praticadas em estabelecimentos previstos na alínea f) do anexo I.
+i) Aos respectivos centros distritais da segurança social, quando praticadas em estabelecimentos mencionados nas alíneas a) a m) do n.º 3 do anexo i;
+
+j) Ao Banco de Portugal, quando praticadas nos estabelecimentos mencionados no n.º 4 do anexo i;
+
+l) Ao Instituto de Seguros de Portugal, quando praticadas em estabelecimentos mencionados no n.º 5 do anexo i;
+
+m) Às respectivas capitanias, quando praticadas em estabelecimentos mencionados no n.º 6 do anexo i;
+
+n) À Ordem dos Médicos Veterinários, quando praticadas em estabelecimentos mencionados no n.º 7 do anexo i;
+
+o) À Inspecção-Geral da Educação, quando praticadas em estabelecimentos mencionados no n.º 8 do anexo i;
+
+p) À Secretaria-Geral do Ministério da Ciência, Tecnologia e Ensino Superior, quando praticadas em estabelecimentos mencionados no n.º 9 do anexo i.
 
 2 - A aplicação das coimas e sanções acessórias compete às entidades que, nos termos da lei, são responsáveis pela respectiva aplicação.
 
-3 - A receita das coimas reverte em 60% para o Estado e em 40% para a entidade que instrui o processo contra-ordenacional.
+3 - Compete à Autoridade de Segurança Alimentar e Económica a fiscalização e a instrução dos processos relativos às contra-ordenações previstas no n.º 1 do artigo 9.º quando praticadas em estabelecimentos de fornecimento de bens e de prestação de serviços não mencionados no anexo i a este decreto-lei e quando não exista entidade de controlo de mercado competente e entidade reguladora do sector.
+
+4 - A receita das coimas reverte em 60 % para o Estado, em 30 % para a entidade que instrui o processo contra-ordenacional e em 10 % para a entidade que aplica a coima quando esta não coincida com a entidade que faz a instrução.
+
+5 - Coincidindo na mesma entidade a instrução e a aplicação das coimas, a distribuição da receita é de 60 % para o Estado e de 40 % para a entidade que instrui o processo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445)

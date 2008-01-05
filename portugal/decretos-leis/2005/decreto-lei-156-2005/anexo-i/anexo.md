@@ -59,3 +59,5 @@ d) Sucursais das empresas de seguros, bem como os estabelecimentos de mediadores
 e) Instituições de crédito;
 
 f) Estabelecimentos dos ensinos básico, secundário e superior particular e cooperativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445), em vigor a partir de 2008-01-05

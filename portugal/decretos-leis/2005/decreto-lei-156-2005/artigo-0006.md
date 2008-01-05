@@ -1,11 +1,15 @@
-###### Artigo 6.º — Procedimento da entidade reguladora e da entidade de controlo de mercado competente
+###### Artigo 6.º — Procedimento da entidade de controlo de mercado competente e da entidade reguladora do sector
 
-1 - Para efeitos de aplicação do presente diploma, cabe à entidade de controlo de mercado competente ou à entidade reguladora, nos termos do artigo 11.º:
+1 - Para efeitos de aplicação do presente decreto-lei, cabe à entidade de controlo de mercado competente ou à entidade reguladora do sector:
 
-a) Receber as folhas de reclamação que lhe sejam enviadas;
+a) Receber as folhas de reclamação e, se for o caso, as respectivas alegações;
 
 b) Instaurar o procedimento adequado se os factos resultantes da reclamação indiciarem a prática de contra-ordenação prevista em norma específica aplicável.
 
-2 - Fora dos casos a que se refere a alínea b) do número anterior, a entidade de controlo de mercado competente ou a entidade reguladora deve notificar o fornecedor de bens ou o prestador de serviços para que, no prazo de 10 dias úteis, apresente as alegações que entenda por convenientes.
+2 - Fora dos casos a que se refere a alínea b) do número anterior, a entidade de controlo de mercado competente ou a entidade reguladora deve notificar o fornecedor de bens ou prestador de serviços para que, no prazo de 10 dias úteis, apresente as alegações que entenda por convenientes.
 
-3 - A entidade de controlo de mercado competente ou a entidade reguladora pode, em função do conteúdo da reclamação formulada pelo utente e das alegações apresentadas pelo fornecedor de bens ou prestador de serviços, tomar as medidas que entenda adequadas, de acordo com as atribuições que lhe estão conferidas por lei.
+3 - Quando da folha de reclamação resultar a identificação suficiente do reclamante, a entidade de controlo de mercado competente ou a entidade reguladora do sector podem, através de comunicação escrita, informar aquele sobre o procedimento ou as medidas que tenham sido ou venham a ser adoptadas na sequência da reclamação formulada.
+
+4 - Quando da folha de reclamação resultar uma situação de litígio, a entidade de controlo de mercado competente ou a entidade reguladora do sector deve, através de comunicação escrita e após concluídas todas as diligências necessárias à reposição legal da situação, informar o reclamante sobre o procedimento ou as medidas que tenham sido ou venham a ser adoptadas na sequência da reclamação formulada.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445), em vigor a partir de 2008-01-05

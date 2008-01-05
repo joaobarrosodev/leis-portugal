@@ -14,9 +14,9 @@
 
 [Artigo 4.º — Formulação da reclamação](artigo-0004.md)
 
-[Artigo 5.º — Envio da folha de reclamação](artigo-0005.md)
+[Artigo 5.º — Envio da folha de reclamação e alegações](artigo-0005.md)
 
-[Artigo 6.º — Procedimento da entidade reguladora e da entidade de controlo de mercado competente](artigo-0006.md)
+[Artigo 6.º — Procedimento da entidade de controlo de mercado competente e da entidade reguladora do sector](artigo-0006.md)
 
 ### Capítulo III — Da edição e venda do livro de reclamações
 
@@ -32,7 +32,9 @@
 
 [Artigo 11.º — Fiscalização e instrução dos processos por contra-ordenação](artigo-0011.md)
 
-[Artigo 12.º — Informação estatística](artigo-0012.md)
+### Capítulo V — Da informação estatística, da uniformização do regime e da avaliação do diploma
+
+[Artigo 12.º — Informação sobre reclamações recebidas](artigo-0012.md)
 
 [Artigo 13.º — Outros procedimentos](artigo-0013.md)
 
@@ -44,4 +46,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](anexo-i/assinatura.md)
+
 [Anexo I — Entidades que, nos termos do n.º 2 do artigo 1.º, passam a estar sujeitas à obrigatoriedade de existência e disponibilização do livro de reclamações](anexo-i/anexo.md)
+
+[Anexo II — Entidades que já se encontram sujeitas à obrigatoriedade de existência e disponibilização do livro de reclamações, de acordo com a legislação existente à data da entrada em vigor deste diploma, a que se refere o n.º 1 do artigo 15.º](anexo-ii/anexo.md)
