@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor e eficácia](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Profissões e categorias profissionais](anexo-i/anexo.md)
 
 [Anexo II — Retribuições mínimas](anexo-ii/anexo.md)
