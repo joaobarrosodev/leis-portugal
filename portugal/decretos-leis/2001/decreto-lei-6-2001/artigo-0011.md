@@ -4,4 +4,6 @@
 
 2 - Compete às escolas, no desenvolvimento da sua autonomia e no âmbito do seu projecto educativo, conceber, propor e gerir outras medidas específicas de diversificação da oferta curricular.
 
-3 - As orientações relativas à diversificação das ofertas curriculares constam de despacho do Ministro da Educação ou de despacho conjunto dos Ministros da Educação e do Trabalho e da Solidariedade quando, para além da certificação escolar, confiram um certificado de qualificação profissional.
+3 - As orientações relativas à diversificação das ofertas curriculares constam de portaria do ministro responsável pela área da educação ou, quando respeitem a percursos de dupla certificação, escolar e profissional, são reguladas no âmbito do Sistema Nacional de Qualificações.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 396/2007 - Diário da República n.º 251/2007, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/396-2007-628017), em vigor a partir de 2008-01-05
