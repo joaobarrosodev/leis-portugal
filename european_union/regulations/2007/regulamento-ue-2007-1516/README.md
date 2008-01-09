@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-20 | Regulamento (CE) n.° 1516/2007 da Comissão, de 19 de Dezembro de 2007 |
+| 2008-01-09 | leis-portugal (ato por identificar) |

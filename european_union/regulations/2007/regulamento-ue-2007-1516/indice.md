@@ -26,6 +26,6 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/909debf8-702d-45dc-9c52-9f5a5dcc1886.0018.02/DOC_1#ntc1-L_2007335PT.01001001-E0001) [JO L 161 de 14.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/9d946133-0eb1-4095-a065-9197ebd230e4.0001.03/DOC_1#src.E0001)) JO L 161 de 14.6.2006, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/909debf8-702d-45dc-9c52-9f5a5dcc1886.0018.02/DOC_1#ntc2-L_2007335PT.01001001-E0002) [JO L 244 de 29.9.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_244_R_TOC). Regulamento com a última redacção que lhe foi dada pela Decisão 2007/540/CE da Comissão ([JO L 198 de 31.7.2007, p. 35](http://publications.europa.eu/resource/oj/JOL_2007_198_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/9d946133-0eb1-4095-a065-9197ebd230e4.0001.03/DOC_1#src.E0002)) JO L 244 de 29.9.2000, p. 1. Regulamento com a última redacção que lhe foi dada pela Decisão 2007/540/CE da Comissão (JO L 198 de 31.7.2007, p. 35).

@@ -8,9 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa [([^1])](http://publications.europa.eu/resource/cellar/909debf8-702d-45dc-9c52-9f5a5dcc1886.0018.02/DOC_1#ntr1-L_2007335PT.01001001-E0001), nomeadamente o n.º 7 do artigo 3.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa ([^1^](http://publications.europa.eu/resource/cellar/9d946133-0eb1-4095-a065-9197ebd230e4.0001.03/DOC_1#E0001)), nomeadamente o n.º 7 do artigo 3.º,
 
 (1) Nos termos do Regulamento (CE) n.º 842/2006, os registos de equipamentos de refrigeração, ar condicionado e bombas de calor devem conter determinadas informações. Para garantir a boa execução do Regulamento (CE) n.º 842/2006, é conveniente fornecer mais informações nos registos dos equipamentos.
 
@@ -30,6 +28,6 @@ Considerando o seguinte:
 
 (9) A instalação defeituosa de novos sistemas constitui importante risco de fuga. Consequentemente, devem controlar-se as fugas nos sistemas recentemente instalados imediatamente após a sua entrada em funcionamento.
 
-(10) As medidas previstas no presente regulamento estão conformes com o parecer do Comité das Comunicações criado pelo n.º 1 do artigo 18.º do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho [([^2])](http://publications.europa.eu/resource/cellar/909debf8-702d-45dc-9c52-9f5a5dcc1886.0018.02/DOC_1#ntr2-L_2007335PT.01001001-E0002),
+(10) As medidas previstas no presente regulamento estão conformes com o parecer do Comité das Comunicações criado pelo n.º 1 do artigo 18.º do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/9d946133-0eb1-4095-a065-9197ebd230e4.0001.03/DOC_1#E0002)),
 
 ADOPTOU O PRESENTE REGULAMENTO:
