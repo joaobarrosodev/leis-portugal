@@ -1,21 +1,17 @@
-###### Artigo 3º
+###### Artigo 3.º — Mecanismo de correcção
 
-1. A Comissão pode invocar o processo previsto no presente artigo sempre que, antes da celebração de um contrato, considerar que houve infracção clara e manifesta das disposições comunitárias em matéria de contratos de direito público no decorrer de um processo de adjudicação de contrato abrangido pelo campo de aplicação das Directivas 71/305/CEE e 77/62/CEE.
+1. A Comissão pode recorrer ao procedimento previsto nos n.^os^ 2 a 5 caso, antes de um contrato ser celebrado, considere que foi cometida uma violação grave do direito comunitário em matéria de contratos públicos no decurso de um procedimento de adjudicação de contratos abrangido pela Directiva 2004/18/CE.
 
-2. A Comissão notificará ao Estado-membro e à entidade adjudicante em questão as razões pelas quais considera ter sido cometida uma infracção clara e manifesta e solicitará a sua correcção.
+2. A Comissão notifica o Estado-Membro em causa das razões pelas quais considera ter sido cometida uma violação grave e solicita a sua correcção através dos meios adequados.
 
-3. Nos vinte e um dias que se seguem à recepção da notificação referida no nº 2, o Estado-membro em questão comunicará à Comissão:
+3. No prazo de 21 dias consecutivos a contar da recepção da notificação a que se refere o n.º 2, o Estado-Membro em causa deve comunicar à Comissão:
 
-a) A confirmação de que a infracção foi corrigida;
+a) A confirmação de que a violação foi corrigida;
 
-ou
+b) Uma exposição fundamentada, explicando as razões pelas quais não foi efectuada qualquer correcção; ou
 
-b) Uma conclusão fundamentada, explicando as razões por que não foi efectuada qualquer correcção;
+c) Uma notificação indicando a suspensão do procedimento de adjudicação do contrato em causa, quer por iniciativa da entidade adjudicante, quer no âmbito do exercício dos poderes previstos na alínea a) do n.º 1 do artigo 2.º
 
-ou
+4. Uma exposição fundamentada comunicada nos termos da alínea b) do n.º 3 pode basear-se, nomeadamente, no facto de a alegada violação ter sido já objecto de recurso jurisdicional ou de outro recurso ou de um dos recursos a que se refere o n.º 9 do artigo 2.º. Neste caso, o Estado-Membro em causa deve informar a Comissão dos resultados desses processos, logo que sejam conhecidos.
 
-c) Uma notificação indicando que o processo de adjudicação do contrato em causa foi suspenso, seja por iniciativa da entidade adjudicante, seja no âmbito do exercício dos poderes previstos no nº 1, alínea a), do artigo 2º
-
-4. Uma conclusão fundamentada na acepção da alínea b) do nº 3 pode basear-se, nomeadamente, no facto de a alegada infracção ser já objecto de um recurso jurisdicional ou de um recurso do tipo previsto no nº 8 do artigo 2º Nesse caso, o Estado-membro informará a Comissão dos resultados desses processos logo que forem conhecidos.
-
-5. Em caso de notificação que indique que um processo de adjudicação de contrato foi suspenso nas condições previstas na alínea c) do nº 3, o Estado-membro notificará a Comissão do levantamento da suspensão ou do início de um outro processo de adjudicação de contrato ligado, na totalidade ou em parte, ao processo anterior. Essa nova notificação deve confirmar que a alegada infracção foi corrigida ou incluir uma conclusão fundamentada que explique por que razões não foi efectuada qualquer correcção.
+5. Em caso de notificação que indique a suspensão de um procedimento de adjudicação de contrato nos termos da alínea c) do n.º 3, o Estado-Membro deve notificar a Comissão do levantamento da suspensão ou do início de outro procedimento de adjudicação de contrato relacionado, no todo ou em parte, com o mesmo objecto. Esta nova notificação deve confirmar a correcção da alegada violação ou incluir uma exposição fundamentada explicando as razões pelas quais não foi efectuada qualquer correcção.

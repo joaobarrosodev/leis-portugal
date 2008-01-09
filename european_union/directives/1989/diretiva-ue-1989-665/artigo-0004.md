@@ -1,7 +1,5 @@
-###### Artigo 4º
+###### Artigo 4.º — Aplicação
 
-1. Antes do final de um período de quatro anos a contar do início da aplicação da presente directiva, a Comissão, em
+1. A Comissão, em consulta com o Comité, pode solicitar aos Estados-Membros que forneçam informações sobre o funcionamento dos processos nacionais de recurso.
 
-colaboração com o Comité Consultivo para os Contratos de Direito Público, reanalisará a aplicação das disposições da presente directiva e proporá, se for caso disso, as alterações que julgar necessárias.
-
-2. Todos os anos, antes de 1 de Março, os Estados-membros comunicarão à Comissão informações sobre o funcionamento dos processos nacionais de recurso que tiveram lugar durante o ano anterior. A Comissão determinará, em consulta com o Comité Consultivo para os Contratos de Direito Público, a natureza dessas informações.
+2. Os Estados-Membros devem comunicar anualmente à Comissão o texto de todas as decisões, acompanhado da respectiva fundamentação, tomadas pelas respectivas instâncias de recurso, nos termos do n.º 3 do artigo 2.º-D.
