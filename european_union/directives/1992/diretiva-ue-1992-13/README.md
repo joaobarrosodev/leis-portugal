@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-03-23 | Directiva 92/13/CEE do Conselho, de 25 de Fevereiro de 1992 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2008-01-09 | DIRECTIVA 2007/66/CE |

@@ -1,7 +1,5 @@
-###### Artigo 12.º
+###### Artigo 12.º — Aplicação
 
-1. Antes do termo de um prazo de quatro anos seguinte ao início de aplicação da presente directiva, a Comissão, em consulta com o Comité Consultivo para os Contratos de Direito Público, reanalisará a aplicação das disposições da presente directiva e, nomeadamente, a utilização das normas europeias e proporá, se for caso disso, as alterações consideradas necessárias.
+1. A Comissão, em consulta com o Comité, pode solicitar aos Estados-Membros que forneçam informações sobre o funcionamento dos processos nacionais de recurso.
 
-2. Os Estados-membros devem enviar anualmente à Comissão, até ao dia 1 de Março, informações sobre o andamento dos processos nacionais de recurso interpostos durante o ano civil anterior. A Comissão determinará, em consulta com o Comité Consultivo para os Contratos de Direito Público, a natureza dessas informações.
-
-3. Em relação às questões relativas às entidades adjudicantes cujas actividades são definidas no n.º 2, alínea d), do artigo 2.º da Directiva 90/531/CEE, a Comissão consultará igualmente o Comité Consultivo para os Contratos de Telecomunicações.
+2. Os Estados-Membros devem comunicar anualmente à Comissão o texto de todas as decisões, acompanhado da respectiva fundamentação, tomadas pelas respectivas instâncias de recurso, nos termos do n.º 3 do artigo 2.º-D.
