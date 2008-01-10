@@ -1,0 +1,3 @@
+###### Artigo 11.º — Contratos de execução
+
+Sem prejuízo das regras comunitárias e nacionais aplicáveis em matéria de contratos públicos, os acordos de subvenção devem estabelecer que, na execução de projectos, os beneficiários finais e/ou os parceiros do projecto devem adjudicar os contratos, na sequência de um concurso, à proposta que ofereça a melhor relação custo-eficácia e que foram tomadas as medidas necessárias para evitar conflitos de interesses. No entanto, sem prejuízo das regras comunitárias e nacionais aplicáveis em matéria de contratos públicos, os contratos de valor inferior a 5 000 EUR podem ser adjudicados com base numa proposta única, sem a realização de concurso.
