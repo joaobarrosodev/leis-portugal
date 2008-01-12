@@ -10,13 +10,25 @@ a) A avaliação sumativa interna, da responsabilidade dos professores e dos ór
 
 b) A avaliação sumativa externa, da responsabilidade dos competentes serviços centrais do Ministério da Educação, concretizada na realização de exames finais nacionais.
 
-4 - A avaliação sumativa externa realiza-se no ano terminal da respectiva disciplina e aplica-se aos alunos dos cursos científico-humanísticos, excluindo os do ensino recorrente, nos termos seguintes:
+4 - Sem prejuízo do n.º 6, a avaliação sumativa externa realiza-se no ano terminal da respectiva disciplina e aplica-se aos alunos dos cursos científico-humanísticos, nos termos seguintes:
 
 a) Na disciplina de Português da componente de formação geral;
 
 b) Na disciplina trienal e nas duas disciplinas bienais da componente de formação específica.
 
+c) (Revogado.)
+
+d) (Revogado.)
+
+e) (Revogado.)
+
+f) (Revogado.)
+
 5 - (Revogado.)
+
+6 - No caso dos cursos científico-humanísticos do ensino secundário recorrente regulados pelo presente diploma, a modalidade de avaliação a que se refere o n.º 4 aplica-se apenas aos alunos destes cursos que se apresentem à realização de exames finais nacionais na qualidade de candidatos autopropostos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 4/2008 - Diário da República n.º 4/2008, Série I de 2008-01-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2008-386872), em vigor a partir de 2008-01-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 24/2006 - Diário da República n.º 26/2006, Série I-A de 2006-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2006-551873), em vigor a partir de 2006-02-07
 
