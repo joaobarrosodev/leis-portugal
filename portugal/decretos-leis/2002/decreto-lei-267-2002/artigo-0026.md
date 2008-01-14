@@ -1,4 +1,4 @@
-###### Artigo 26.º — Contra-ordenações em âmbito de licenciamento
+###### Artigo 26.º — Contra-ordenações
 
 1 - Constitui contra-ordenação punível com coima de (euro) 250 a (euro) 3740 no caso de pessoas singulares, e de (euro) 3740 a (euro) 44890 no caso de pessoas colectivas:
 
@@ -6,6 +6,10 @@ a) A instalação, alteração, exploração, suspensão da exploração ou ence
 
 b) O impedimento ou obstrução, pelo titular da licença ou por quem actue sob as suas ordens, de acções de fiscalização efectuadas nos termos deste diploma.
 
+c) O não cumprimento da obrigação de informação prevista no n.º 1 do artigo 30.º
+
 2 - A negligência e a tentativa são puníveis.
 
 3 - Em função da gravidade da infracção e da culpa do infractor, podem ser aplicadas as sanções acessórias previstas no n.º 1 do artigo 21.º do Decreto-Lei n.º 433/82, de 27 de Outubro, na redacção que lhe foi conferida pelo Decreto-Lei n.º 244/95, de 14 de Setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

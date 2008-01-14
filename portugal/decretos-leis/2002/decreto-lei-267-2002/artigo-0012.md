@@ -17,3 +17,7 @@
 8 - A falta de comparência do representante de entidades regularmente convocadas não impede a realização da vistoria.
 
 9 - Pode ser efectuada vistoria, mesmo quando não exigida pela portaria prevista no artigo 4.º, caso a entidade licenciadora a considere necessária, tendo em atenção o local, a natureza e a dimensão da instalação.
+
+10 - No processo de renovação do alvará ou da licença de exploração, por motivo de caducidade, pode ser dispensada a vistoria final se, na vistoria inicial, for verificada a permanência da conformidade com o projecto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

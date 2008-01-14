@@ -34,7 +34,7 @@
 
 [Artigo 14.º — Licença de exploração](artigo-0014.md)
 
-[Artigo 15.º — Validade das licenças de exploração](artigo-0015.md)
+[Artigo 15.º — Validade e renovação da licença de exploração](artigo-0015.md)
 
 [Artigo 16.º — Alteração e cessação da exploração](artigo-0016.md)
 
@@ -62,7 +62,7 @@
 
 [Artigo 25.º — Fiscalização](artigo-0025.md)
 
-[Artigo 26.º — Contra-ordenações em âmbito de licenciamento](artigo-0026.md)
+[Artigo 26.º — Contra-ordenações](artigo-0026.md)
 
 [Artigo 27.º — Instrução do processo e aplicação das coimas](artigo-0027.md)
 
@@ -92,6 +92,10 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
-[Anexo II](anexo-ii/anexo.md)
+[Anexo II — Instalações de armazenamento de produtos derivados do petróleo cujo licenciamento é competência das DRE - alínea b) do n.º 2 do artigo 6.º](anexo-ii/anexo.md)
+
+[Anexo III — Instalações com licenciamento simplificado ou não sujeitas a licenciamento](anexo-iii/anexo.md)

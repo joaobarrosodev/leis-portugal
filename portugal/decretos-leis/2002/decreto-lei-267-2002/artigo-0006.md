@@ -8,4 +8,10 @@ a) A Direcção-Geral da Energia (DGE), para as instalações referidas no anexo
 
 b) As direcções regionais do Ministério da Economia (DRE), para as instalações identificadas no anexo II.
 
-3 - É da competência das DRE o licenciamento de postos de abastecimento de combustíveis localizados nas redes viárias regional e nacional.
+3 - É ainda da competência das DRE:
+
+a) O licenciamento de postos de abastecimento de combustíveis localizados nas redes viárias regional e nacional;
+
+b) A autorização para a execução e entrada em funcionamento das redes e ramais de distribuição de gás, objecto do Decreto-Lei n.º 125/97, de 23 de Maio, quando associadas a reservatórios de GPL com capacidade global superior ou igual a 50 m3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14
