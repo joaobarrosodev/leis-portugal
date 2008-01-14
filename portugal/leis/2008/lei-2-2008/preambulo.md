@@ -1,0 +1,3 @@
+A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da Constituição, o seguinte:
+
+> Nota: [Decreto-Lei n.º 168/2012 - Diário da República n.º 148/2012, Série I de 2012-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/168-2012-179070) Relativamente às vias académicas do XXVIII Curso Normal de Formação para as Magistraturas Judicial e do Ministério Público e dos I e II Cursos Normais de Formação para a Magistratura dos Tribunais Administrativos e Fiscais, foi reduzida a duração do período da fase de estágio fixado no n.º 1 do art. 70.º do presente diploma, conforme determina o Dec Lei 168/2012, de 01 de agosto.

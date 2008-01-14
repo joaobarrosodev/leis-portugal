@@ -1,0 +1,3 @@
+###### Artigo 116.º — Contagem de prazos
+
+Salvo disposição em contrário, à contagem dos prazos referidos nesta lei aplica-se o disposto no Código do Procedimento Administrativo.
