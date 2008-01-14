@@ -6,4 +6,6 @@
 
 3 - Sempre que, decorrente de uma fiscalização, se verifiquem indícios de fugas de gás, a DRME competente poderá exigir à entidade exploradora a realização de ensaios para a sua detecção.
 
-4 - Sempre que se verifiquem situações que ponham em causa a segurança de pessoas e bens, a DRME competente poderá determinar a suspensão da autorização de exploração das instalações, bem como a selagem das mesmas.
+4 - Sempre que se verifiquem situações que ponham em causa a segurança de pessoas e bens, a entidade competente para o licenciamento da correspondente instalação de armazenamento de GPL pode determinar a suspensão da autorização de exploração das instalações, bem como a selagem das mesmas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

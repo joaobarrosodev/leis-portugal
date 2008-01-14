@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Pedido de autorização de execução
 
-1 - A autorização de execução referida no artigo anterior deve ser requerida pelo proprietário das redes e ramais de distribuição à DRME competente, devendo constar do requerimento:
+1 - A autorização de execução referida no artigo anterior deve ser requerida pelo proprietário das redes e ramais de distribuição à entidade competente para o licenciamento da correspondente instalação de armazenamento de GPL, devendo constar do requerimento:
 
 a) O nome ou denominação social, o número fiscal de contribuinte e o domicílio ou sede do requerente;
 
@@ -15,3 +15,5 @@ b) Planta topográfica à escala conveniente, designadamente à escala de 1:1000
 c) Planta da rede ou ramal de distribuição à escala conveniente, designadamente às escalas de 1:200, ou 1:100 ou 1:50, que definam completamente os traçados e os pormenores.
 
 3 - A autorização requerida será concedida com a devolução ao requerente do duplicado do projecto, devidamente visado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

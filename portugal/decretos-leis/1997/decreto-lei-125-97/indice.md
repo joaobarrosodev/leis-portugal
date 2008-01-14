@@ -43,3 +43,5 @@
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

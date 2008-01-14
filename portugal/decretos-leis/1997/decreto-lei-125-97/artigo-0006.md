@@ -6,4 +6,6 @@
 
 3 - Concluída a execução das redes e ramais de distribuição, deve a entidade instaladora emitir termo de responsabilidade, em triplicado, de acordo com o modelo a aprovar por despacho do director-geral da Energia.
 
-4 - O original do termo da responsabilidade referido no número anterior deve ser entregue à DRME competente e os duplicados ao proprietário, sendo um destinado à entidade exploradora.
+4 - O original do termo da responsabilidade referido no número anterior deve ser entregue à entidade competente para o licenciamento da correspondente instalação de armazenamento de GPL e os duplicados ao proprietário, sendo um destinado à entidade exploradora.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

@@ -4,8 +4,10 @@
 
 2 - As redes e ramais de distribuição existentes à data da publicação deste diploma devem ser obrigatoriamente ensaiados dentro do prazo de três anos de acordo com um plano previamente apresentado às DRME.
 
-3 - Dos relatórios que contiverem os ensaios referidos nos números anteriores deverão ser enviadas copias às DRME.
+3 - Dos relatórios que contiverem os ensaios referidos nos números anteriores deverão ser enviadas copias à entidade competente para o licenciamento da correspondente instalação de armazenamento de GPL.
 
 4 - A promoção e a realização das inspecções periódicas referidas são da responsabilidade das entidades exploradoras.
 
 5 - A responsabilidade das inspecções referidas no número anterior poderá ser transferida para entidades que venham a ser reconhecidas para o efeito ao abrigo do diploma específico.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

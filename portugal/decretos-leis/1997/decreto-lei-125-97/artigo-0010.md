@@ -14,4 +14,6 @@ a) A anomalia ocorrer na instalação de gás do edifício;
 
 b) O pedido de assistência não tiver fundamento.
 
-3 - A DRME competente pode fixar um prazo à entidade exploradora para a resolução de qualquer anomalia de funcionamento ou pedido de assistência técnica.
+3 - A entidade competente para o licenciamento da correspondente instalação de armazenamento de GPL pode fixar um prazo à entidade exploradora para a resolução de qualquer anomalia de funcionamento ou pedido de assistência técnica.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14
