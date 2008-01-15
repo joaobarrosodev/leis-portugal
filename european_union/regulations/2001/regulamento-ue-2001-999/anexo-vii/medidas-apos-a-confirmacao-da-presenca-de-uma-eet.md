@@ -70,7 +70,9 @@ ii) substituir o abate e a destruição total dos animais referidos na subalíne
 
 — todos os animais que tenham mais de 18 meses ou apresentem mais de dois incisivos permanentes que tenham perfurado a gengiva e sejam abatidos para consumo humano sejam submetidos a testes para detectar a presença de EET em conformidade com os métodos laboratoriais indicados na alínea b) do ponto 3.2 do capítulo C do anexo X;
 
-e) Será determinado o genótipo da proteína do prião dos ovinos, no máximo 50, mortos e destruídos ou abatidos para consumo humano em conformidade com as subalíneas i) e iii) da alínea b).
+e) Será determinado o genótipo da proteína do prião dos ovinos, no máximo 50, mortos e destruídos ou abatidos para consumo humano em conformidade com as subalíneas i) e iii) da alínea b);
+
+f) Quando for baixa a frequência do alelo ARR na raça ou na exploração, ou quando se considerar necessário para evitar a consanguinidade, um Estado-Membro pode decidir adiar a destruição dos animais referida na alínea b), subalíneas i) e ii), do ponto 2.3, até um período máximo de cinco anos de criação.
 
 2.4. Se o animal infectado tiver provindo de outra exploração, um Estado-Membro pode decidir, com base nos antecedentes do caso, aplicar medidas de erradicação na exploração de origem para além, ou em vez, da exploração em que a infecção foi confirmada. No caso da terra usada para pastagem comum por mais de um efectivo, os Estados-Membros podem decidir limitar a aplicação dessas medidas a um único efectivo, com base na ponderação fundamentada de todos os factores epidemiológicos; se numa exploração existir mais do que um efectivo, os Estados-Membros podem decidir limitar a aplicação das medidas ao efectivo em que se confirmou a EET, desde que se tenha verificado que os efectivos permaneceram isolados um do outro e que é improvável a propagação da infecção entre os efectivos, através de contacto directo ou indirecto.
 
