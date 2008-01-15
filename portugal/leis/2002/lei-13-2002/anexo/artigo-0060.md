@@ -9,3 +9,5 @@
 4 - O exercício de funções constitui serviço judicial e o serviço prestado em comissão considera-se prestado no lugar de origem.
 
 5 - A comissão de serviço é dada por finda a requerimento ou por aplicação de pena disciplinar de transferência, suspensão por mais de 60 dias ou pena superior e, ainda, tratando-se de magistrados judiciais, quando forem promovidos a categoria superior à que tenham no tribunal onde exerçam funções.
+
+> Revogado pelo/a Artigo 118.º do/a [Lei n.º 2/2008 - Diário da República n.º 9/2008, Série I de 2008-01-14](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), em vigor a partir de 2008-01-15
