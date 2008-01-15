@@ -1,9 +1,5 @@
 ###### Artigo 16.º — Competência do conselho administrativo
 
-Compete ao conselho administrativo:
+(Revogado.)
 
-a) Elaborar o orçamento;
-
-b) Organizar a contabilidade e fiscalizar a sua escrituração;
-
-c) Apresentar a conta de gerência.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

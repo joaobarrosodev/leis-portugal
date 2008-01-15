@@ -1,5 +1,5 @@
 ###### Artigo 82.º — Designação de formadores
 
-1 - Os formadores são designados pelos Conselhos Superiores da Magistratura ou do Ministério Público, sob proposta do director do CEJ.
+(Revogado.)
 
-2 - A designação a que se refere o número anterior depende da anuência dos respectivos magistrados.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

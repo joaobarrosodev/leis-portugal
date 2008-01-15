@@ -1,10 +1,8 @@
 ###### Artigo 98.º — Regulamento interno
 
-1 - No prazo de 30 dias a contar da data referida no n.º 2 do artigo 94.º, o director deve submeter a aprovação do conselho de gestão um regulamento interno.
+(Revogado.)
 
-2 - O regulamento a que se refere o número anterior, depois de aprovado, é publicado no Diário da República.
-
-3 - Até à data da publicação do novo regulamento, mantém-se em vigor, com as necessárias adaptações, o actual regulamento interno.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.
 
 Aprovada em 19 de Fevereiro de 1998.
 

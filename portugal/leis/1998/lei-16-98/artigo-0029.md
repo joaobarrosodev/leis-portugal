@@ -1,5 +1,5 @@
 ###### Artigo 29.º — Chefes de secção
 
-1 - Os lugares de chefe de secção são providos nos termos da lei geral.
+(Revogado.)
 
-2 - Os lugares a que se refere o número anterior podem ainda ser providos por oficiais de justiça, em comissão de serviço, por períodos renováveis de três anos.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

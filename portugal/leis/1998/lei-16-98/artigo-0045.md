@@ -1,5 +1,5 @@
 ###### Artigo 45.º — Assessores
 
-1 - É aplicável aos assessores a que se refere o n.º 2 do artigo 39.º o disposto nos n.os 1 e 2 do artigo anterior, efectuando-se, porém, a sua graduação em lista autónoma.
+(Revogado.)
 
-2 - Em caso de igualdade, observar-se-á, na parte aplicável, o preceituado no n.º 3 do artigo anterior.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

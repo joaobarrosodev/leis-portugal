@@ -1,3 +1,5 @@
 ###### Artigo 14.º — Competência do conselho de disciplina
 
-Compete ao conselho de disciplina exercer as funções de natureza disciplinar previstas nos artigos 85.º a 88.º
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

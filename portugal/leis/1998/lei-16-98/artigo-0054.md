@@ -1,5 +1,5 @@
 ###### Artigo 54.º — Remuneração e regalias
 
-1 - Os auditores de justiça têm direito a uma bolsa de estudo correspondente a 50% do índice 100 da escala indiciária das magistraturas.
+(Revogado.)
 
-2 - Os auditores de justiça podem inscrever-se nos Serviços Sociais do Ministério da Justiça.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

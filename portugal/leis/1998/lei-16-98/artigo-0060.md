@@ -1,3 +1,5 @@
 ###### Artigo 60.º — Actividades no CEJ
 
-As actividades no CEJ realizam-se em grupos de trabalho e em sessões conjuntas, devendo incluir, além de visitas de estudo, actividades de pesquisa e de investigação, seminários, conferências e colóquios, quer em áreas especializadas, quer em áreas não especializadas de interesse para o exercício da função judiciária.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

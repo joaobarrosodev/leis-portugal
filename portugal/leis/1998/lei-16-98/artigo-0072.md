@@ -1,3 +1,5 @@
 ###### Artigo 72.º — Colocação definitiva
 
-Terminada a fase de estágio, os magistrados são colocados em regime de efectividade; na falta de vagas, e até à sua ocorrência, são colocados como auxiliares.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,5 +1,5 @@
 ###### Artigo 38.º — Fases
 
-1 - Os testes de aptidão integram uma fase escrita, uma fase oral e uma entrevista.
+(Revogado.)
 
-2 - Para cada prova da fase escrita é designado dia próprio, podendo as provas incluídas na fase oral realizar-se num só dia ou repartir-se por dois dias.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

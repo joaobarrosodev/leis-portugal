@@ -1,3 +1,5 @@
 ###### Artigo 52.º — Auditores de justiça
 
-Os candidatos admitidos ingressam no CEJ com o estatuto de auditor de justiça.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

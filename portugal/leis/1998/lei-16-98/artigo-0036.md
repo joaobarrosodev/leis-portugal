@@ -1,7 +1,5 @@
 ###### Artigo 36.º — Listas de candidatos
 
-1 - Encerrado o prazo para apresentação dos requerimentos, é publicada no Diário da República a lista dos candidatos admitidos.
+(Revogado.)
 
-2 - Da lista cabe reclamação para o Ministro da Justiça, no prazo de 10 dias.
-
-3 - Decididas as reclamações, ou não as havendo, é publicada no Diário da República a lista definitiva.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,5 +1,5 @@
 ###### Artigo 46.º — Graduação
 
-1 - A graduação efectua-se em lista final, com base nas listas a que se referem o artigo 44.º e o artigo anterior, nela figurando, alternadamente, os candidatos graduados em cada lista, a começar pela relativa aos assessores, sem prejuízo do disposto no n.º 1 do artigo 39.º
+(Revogado.)
 
-2 - As listas mencionadas no número anterior são afixadas na sede e nas delegações do CEJ, indicando-se, na lista final, os candidatos admitidos em função das vagas disponíveis.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

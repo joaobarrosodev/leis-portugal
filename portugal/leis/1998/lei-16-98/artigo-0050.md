@@ -1,7 +1,5 @@
 ###### Artigo 50.º — Validade das provas
 
-1 - A validade das provas é limitada ao período de formação que imediatamente se lhes seguir.
+(Revogado.)
 
-2 - Por motivos ponderosos, e a requerimento apresentado até à data de início do curso, pode o director autorizar que o candidato frequente o curso seguinte.
-
-3 - Aos candidatos impedidos de frequentar o curso por motivo de cumprimento de serviço militar obrigatório é contado o tempo para efeitos de antiguidade como se tivessem frequentado o período imediato de formação.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

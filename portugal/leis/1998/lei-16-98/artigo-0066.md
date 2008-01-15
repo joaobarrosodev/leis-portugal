@@ -1,7 +1,5 @@
 ###### Artigo 66.º — Opção de magistratura
 
-1 - No prazo de cinco dias contado da afixação a que se refere o n.º 5 do artigo anterior, os auditores de justiça devem apresentar declaração de opção pela magistratura judicial ou pela magistratura do Ministério Público.
+(Revogado.)
 
-2 - Havendo desproporção entre as vagas disponíveis para cada magistratura e as respectivas opções, têm preferência os auditores com melhor graduação.
-
-3 - Os auditores de justiça que, face à opção expressa, não tenham vaga podem, em dois dias, requerer a alteração da sua opção.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

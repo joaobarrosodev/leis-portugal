@@ -1,3 +1,5 @@
 ###### Artigo 76.º — Objectivos
 
-A formação permanente visa promover a actualização da informação jurídica dos magistrados e o debate de novas problemáticas da vida judiciária.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

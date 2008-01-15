@@ -1,9 +1,5 @@
 ###### Artigo 70.º — Regime
 
-1 - Os magistrados em regime de estágio exercem, com a assistência de formadores, mas sob responsabilidade própria, as funções inerentes à respectiva magistratura, com os respectivos direitos, deveres e incompatibilidades.
+(Revogado.)
 
-2 - O exercício de funções a que se refere o número anterior desenvolve-se progressivamente, tendo em conta a complexidade e o volume de serviço.
-
-3 - Os Conselhos Superiores da Magistratura e do Ministério Público devem recolher elementos sobre a idoneidade, o mérito e o desempenho dos magistrados em regime de estágio.
-
-4 - Sempre que os elementos obtidos ponham em dúvida a adequação do estagiário ao exercício de funções, os conselhos superiores determinam, com prioridade e urgência, uma inspecção extraordinária.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

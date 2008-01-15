@@ -1,9 +1,5 @@
 ###### Artigo 88.º — Aplicação das penas
 
-1 - A aplicação das penas compete:
+(Revogado.)
 
-a) Ao director, quanto às penas previstas nas alíneas a) e b) do artigo 86.º;
-
-b) Ao conselho de disciplina, quanto às restantes penas.
-
-2 - Das decisões do director em matéria disciplinar cabe reclamação para o conselho de disciplina.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

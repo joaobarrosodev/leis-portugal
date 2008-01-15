@@ -1,5 +1,5 @@
 ###### Artigo 39.º — Dispensa de testes
 
-1 - Os doutores em Direito estão isentos das fases escrita e oral e têm preferência sobre os restantes candidatos.
+(Revogado.)
 
-2 - Os candidatos a que se refere o n.º 2 do artigo 33.º estão isentos da fase escrita.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

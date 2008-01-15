@@ -1,5 +1,5 @@
 ###### Artigo 3.º — Magistrados de países estrangeiros
 
-1 - Ao CEJ pode ainda ser atribuída a formação profissional de magistrados e candidatos à magistratura de países estrangeiros, designadamente de expressão oficial portuguesa.
+(Revogado.)
 
-2 - As modalidades de ingresso e frequência relativas aos magistrados e candidatos à magistratura de países estrangeiros serão definidas nos acordos de cooperação técnica em matéria judiciária celebrados com os respectivos países.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,3 +1,5 @@
 ###### Artigo 87.º — Suspensão preventiva
 
-O director, ouvido o conselho de disciplina, pode suspender preventivamente, até 15 dias, os auditores de justiça sujeitos a procedimento disciplinar, se a frequência das actividades lectivas e formativas se revelar gravemente atentatória da disciplina devida.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

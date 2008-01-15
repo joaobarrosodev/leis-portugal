@@ -1,3 +1,5 @@
 ###### Artigo 77.º — Organização
 
-O CEJ, em colaboração com os Conselhos Superiores da Magistratura e do Ministério Público, assegura actividades de formação permanente dos magistrados, nos termos definidos no presente capítulo.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,11 +1,5 @@
 ###### Artigo 86.º — Penas
 
-Aos auditores de justiça são aplicáveis as seguintes penas:
+(Revogado.)
 
-a) Advertência;
-
-b) Censura;
-
-c) Suspensão até um mês;
-
-d) Expulsão.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

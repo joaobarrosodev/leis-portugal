@@ -1,3 +1,5 @@
 ###### Artigo 26.º — Quadro
 
-O quadro de pessoal do CEJ é aprovado por portaria conjunta dos Ministros das Finanças e da Justiça e do membro do Governo que tenha a seu cargo a Administração Pública.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,5 +1,5 @@
 ###### Artigo 17.º — Deliberações
 
-1 - Para a validade das deliberações exige-se a presença de, pelo menos, seis membros nos casos do conselho de gestão, do conselho pedagógico e do conselho de disciplina e dois membros no caso do conselho administrativo.
+(Revogado.)
 
-2 - As deliberações dos órgãos referidos no número anterior são tomadas por maioria, cabendo ao presidente voto de qualidade.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

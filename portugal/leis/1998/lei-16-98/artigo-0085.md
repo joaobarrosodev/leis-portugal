@@ -1,3 +1,5 @@
 ###### Artigo 85.º — Procedimento disciplinar
 
-A violação dos deveres do cargo, nomeadamente os que resultem do presente diploma e os previstos no regulamento interno do CEJ, constitui infracção disciplinar.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

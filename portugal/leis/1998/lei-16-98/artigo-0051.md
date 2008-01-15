@@ -1,5 +1,5 @@
 ###### Artigo 51.º — Preenchimento de lugares
 
-1 - Os lugares a que se refere o n.º 2 do artigo 34.º são preenchidos na proporção de um terço para os assessores e de dois terços para os restantes candidatos.
+(Revogado.)
 
-2 - Os lugares não preenchidos por um dos grupos referidos no número anterior acrescem ao outro grupo de candidatos.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

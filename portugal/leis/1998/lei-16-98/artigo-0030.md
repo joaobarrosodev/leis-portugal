@@ -1,5 +1,5 @@
 ###### Artigo 30.º — Formação profissional de magistrados
 
-1 - A formação profissional de magistrados abrange actividades de formação inicial, de formação complementar e de formação permanente.
+(Revogado.)
 
-2 - A formação inicial compreende uma fase teórico-prática e uma fase de estágio.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

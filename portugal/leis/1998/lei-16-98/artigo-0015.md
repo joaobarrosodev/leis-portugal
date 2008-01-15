@@ -1,11 +1,5 @@
 ###### Artigo 15.º — Conselho administrativo
 
-1 - Constituem o conselho administrativo:
+(Revogado.)
 
-a) O director do CEJ, que preside;
-
-b) O secretário;
-
-c) O chefe da secção de administração financeira.
-
-2 - O conselho administrativo reúne, ordinariamente, uma vez por mês e, extraordinariamente, sempre que convocado pelo seu presidente.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

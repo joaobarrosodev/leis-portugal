@@ -1,9 +1,5 @@
 ###### Artigo 12.º — Competência do conselho pedagógico
 
-Compete ao conselho pedagógico:
+(Revogado.)
 
-a) Emitir parecer sobre questões respeitantes ao regime de formação;
-
-b) Pronunciar-se sobre a nomeação de docentes e a renovação das respectivas comissões de serviço;
-
-c) Apreciar a adequação e o aproveitamento dos auditores de justiça e dos candidatos a assessores e proceder à sua graduação final.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,3 +1,5 @@
 ###### Artigo 97.º — Director do gabinete de estudos jurídico-sociais
 
-O director do gabinete de estudos jurídico-sociais transita, sem necessidade de quaisquer formalidades, para o cargo de director-adjunto para a área de estudos e investigação.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

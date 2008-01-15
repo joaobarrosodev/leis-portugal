@@ -1,5 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-1 - O Centro de Estudos Judiciários (CEJ) é um estabelecimento dotado de personalidade jurídica e de autonomia administrativa e financeira, sob tutela do Ministro da Justiça.
+(Revogado.)
 
-2 - O CEJ tem sede em Lisboa.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,9 +1,5 @@
 ###### Artigo 74.º — Objectivos
 
-A formação complementar visa:
+(Revogado.)
 
-a) O intercâmbio das experiências individuais dos magistrados numa perspectiva de valorização profissional;
-
-b) A reflexão sobre os dados recolhidos da prática judiciária, com vista a uma melhor definição, aperfeiçoamento e harmonização de critérios no exercício da função;
-
-c) O estudo de áreas especializadas do direito.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

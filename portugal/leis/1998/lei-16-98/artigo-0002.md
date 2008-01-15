@@ -1,11 +1,5 @@
 ###### Artigo 2.º — Atribuições
 
-São atribuições do CEJ:
+(Revogado.)
 
-a) A formação profissional de magistrados;
-
-b) A formação de assessores dos tribunais;
-
-c) O apoio a acções de formação jurídica e judiciária de advogados, solicitadores e agentes de outros sectores profissionais;
-
-d) O desenvolvimento de actividades de estudo e de investigação jurídica e judiciária.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

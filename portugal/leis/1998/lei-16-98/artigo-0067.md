@@ -1,3 +1,5 @@
 ###### Artigo 67.º — Efeitos da exclusão
 
-Os auditores de justiça excluídos no período de formação teórico-prática não podem concorrer ao ingresso no CEJ antes de decorridos três anos sobre a sua exclusão, salvo se esta tiver ocorrido por falta de vaga na magistratura por que tenham feito opção.
+(Revogado.)
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -1,5 +1,5 @@
 ###### Artigo 78.º — Plano anual
 
-1 - As actividades de formação permanente integram o plano e relatório anual de actividades.
+(Revogado.)
 
-2 - A elaboração do plano a que se refere o número anterior é precedida de audição dos Conselhos Superiores da Magistratura e do Ministério Público.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

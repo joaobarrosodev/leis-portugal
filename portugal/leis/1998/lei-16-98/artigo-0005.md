@@ -1,13 +1,5 @@
 ###### Artigo 5.º — Órgãos
 
-São órgãos do CEJ:
+(Revogado.)
 
-a) O director;
-
-b) O conselho de gestão;
-
-c) O conselho pedagógico;
-
-d) O conselho de disciplina;
-
-e) O conselho administrativo.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.
