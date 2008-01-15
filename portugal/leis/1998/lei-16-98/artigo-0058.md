@@ -1,5 +1,7 @@
 ###### Artigo 58.º — Organização
 
-1 - A fase de actividades teórico-práticas tem duração de 22 meses, com início no dia 15 do mês de Setembro subsequente à data da abertura do concurso de ingresso e termo em 15 de Julho.
+(Revogado.)
 
-2 - A fase a que se refere o número anterior decorre na sede do CEJ, sob a orientação de docentes, e nos tribunais, sob a orientação de formadores.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 11/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2002-239226), publicado em 2002-01-24.
+
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

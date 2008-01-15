@@ -1,9 +1,7 @@
 ###### Artigo 59.º — Ciclos de actividades
 
-As actividades teórico-práticas desenvolvem-se pelos seguintes períodos:
+(Revogado.)
 
-a) De 15 de Setembro a 31 de Março, na sede do CEJ;
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 11/2002](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2002-239226), publicado em 2002-01-24.
 
-b) De 1 de Abril a 31 de Março, nos tribunais;
-
-c) De 1 de Abril a 15 de Julho, na sede do CEJ.
+> Revogado pelo/a [Lei n.º 2/2008](https://diariodarepublica.pt/dr/detalhe/lei/2-2008-386626), publicado em 2008-01-14.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-04-08 | Lei n.º 16/98 |
+| 2008-01-15 | Lei n.º 3/2000 e mais 2 atos |
