@@ -17,3 +17,5 @@ f) Os programas de trabalhos;
 g) Os resultados da observação sucessivamente obtidos e devidamente actualizados e respectivos relatórios.
 
 2 - Após a conclusão da construção, o dono da obra promoverá a elaboração de um relatório com a síntese dos elementos referidos no número anterior.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

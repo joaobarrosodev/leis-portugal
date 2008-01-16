@@ -15,3 +15,5 @@ d) Proposta para o controlo da segurança das estruturas que devam permanecer;
 e) Estudos hidráulicos sobre as consequências de abandono e eventual demolição das estruturas, designadamente sobre a formação do novo leito a montante e sobre o controlo de cheias, o caudal sólido e a exploração de barragens a jusante;
 
 f) Soluções propostas para eliminar ou minimizar as eventuais consequências negativas do abandono do aproveitamento.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

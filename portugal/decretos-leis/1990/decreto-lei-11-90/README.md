@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-02-28 | leis-portugal (ato por identificar) |
+| 2008-01-16 | Decreto-Lei n.º 344/2007 |

@@ -21,3 +21,5 @@ b) Verificação das condições de manutenção e operacionalidade dos equipame
 c) Verificação do sistema de observação.
 
 4 - Será lavrada acta de cada uma das visitas, a qual será assinada pelos intervenientes e lançada no livro técnico da obra.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

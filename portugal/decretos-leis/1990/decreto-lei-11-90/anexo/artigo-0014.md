@@ -23,3 +23,5 @@ b) As comportas devem poder ser manobradas quer localmente, quer à distância, 
 c) No caso de se instalarem comportas automáticas, estas devem ser providas de dispositivos que permitam comprovar o seu automatismo e respectiva fiabilidade, qualquer que seja o nível da albufeira.
 
 4 - As descargas de fundo e de meio fundo devem permitir o esvaziamento da albufeira e ser equipadas com duas comportas de características idênticas às descritas na alínea b) do número anterior, uma funcionando como segurança e a outra destinada ao serviço normal da exploração.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

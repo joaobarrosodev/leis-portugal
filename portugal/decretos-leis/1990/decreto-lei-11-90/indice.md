@@ -10,9 +10,15 @@
 
 ## Anexo — Regulamento de Segurança de Barragens
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 #### Secção I — Objecto, âmbito e definições
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
@@ -21,6 +27,8 @@
 [Artigo 3.º — Definições](anexo/artigo-0003.md)
 
 #### Secção II — Organização do controlo de segurança
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 4.º — Entidades envolvidas](anexo/artigo-0004.md)
 
@@ -38,7 +46,11 @@
 
 ### Capítulo II — Controlo de segurança
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 #### Secção I — Controlo de segurança na fase de projecto
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 11.º — Aspectos gerais](anexo/artigo-0011.md)
 
@@ -54,6 +66,8 @@
 
 #### Secção II — Plano de observação
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 [Artigo 17.º — Aspectos gerais](anexo/artigo-0017.md)
 
 [Artigo 18.º — Constituição do plano de observação](anexo/artigo-0018.md)
@@ -63,6 +77,8 @@
 [Artigo 20.º — Adaptação do plano de observação](anexo/artigo-0020.md)
 
 #### Secção III — Controlo de segurança na fase de construção
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 21.º — Aspectos gerais](anexo/artigo-0021.md)
 
@@ -76,6 +92,8 @@
 
 #### Secção IV — Controlo de segurança durante o primeiro enchimento da albufeira
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 [Artigo 26.º — Aspectos gerais](anexo/artigo-0026.md)
 
 [Artigo 27.º — Inspecção prévia](anexo/artigo-0027.md)
@@ -87,6 +105,8 @@
 [Artigo 30.º — Inspecção após o primeiro enchimento](anexo/artigo-0030.md)
 
 #### Secção V — Controlo de segurança durante a fase de exploração
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 31.º — Aspectos gerais](anexo/artigo-0031.md)
 
@@ -106,6 +126,8 @@
 
 #### Secção VI — Controlo de segurança nos casos de abandono e demolição
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
+
 [Artigo 39.º — Aspectos gerais](anexo/artigo-0039.md)
 
 [Artigo 40.º — Projecto de abandono e demolição](anexo/artigo-0040.md)
@@ -113,6 +135,8 @@
 [Artigo 41.º — Execução dos trabalhos de demolição](anexo/artigo-0041.md)
 
 ### Capítulo III — Medidas de protecção civil
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 42.º — Aspectos gerais](anexo/artigo-0042.md)
 
@@ -123,6 +147,8 @@
 [Artigo 45.º — Sistemas de aviso e alerta](anexo/artigo-0045.md)
 
 ### Capítulo IV — Disposições complementares e transitórias
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
 
 [Artigo 46.º — Normas](anexo/artigo-0046.md)
 

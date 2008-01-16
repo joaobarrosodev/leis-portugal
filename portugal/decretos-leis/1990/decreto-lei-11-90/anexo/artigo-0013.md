@@ -15,3 +15,5 @@ d) As características, as propriedades e a previsão do comportamento das funda
 3 - Deve ser elaborada uma lista de cenários correntes e de ruptura da barragem e suas fundações, previsíveis durante a vida da obra.
 
 4 - As condições de segurança do conjunto estrutura-fundação devem ser justificadas por meio de modelos de acções e de modelos estruturais, que serão analisados por métodos analíticos ou experimentais comprovados pela experiência.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

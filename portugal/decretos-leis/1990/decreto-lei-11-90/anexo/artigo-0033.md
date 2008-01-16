@@ -23,3 +23,5 @@ d) Eventual proposta de adaptação do plano de observação para esse período.
 a) As ocorrências excepcionais e circunstâncias anómalas devem, de acordo com a alínea d) do n.º 2 do artigo 9.º, ser comunicadas à Autoridade e promovido o seu estudo, assim como o das medidas convenientes para as remediar;
 
 b) As adaptações do plano de observação previstas no artigo 20.º serão efectuadas após visitas de inspecção e considerarão, nomeadamente, os aspectos relativos à deterioração dos materiais.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

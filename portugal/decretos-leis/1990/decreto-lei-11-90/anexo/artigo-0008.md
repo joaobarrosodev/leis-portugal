@@ -35,3 +35,5 @@ e) Dar parecer fundamentado, precedendo decisões da Autoridade que impliquem o 
 f) Pronunciar-se obrigatoriamente em todos os casos de recurso do dono da obra quanto a decisões da Autoridade em matéria abrangida pelo presente diploma.
 
 4 - A CSB é secretariada pelo vogal secretário do Conselho Superior de Obras Públicas e Transportes, que assegura o respectivo expediente através dos serviços a seu cargo.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

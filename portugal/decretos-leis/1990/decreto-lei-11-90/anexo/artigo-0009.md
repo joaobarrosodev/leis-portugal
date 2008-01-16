@@ -33,3 +33,5 @@ f) Organizar e manter actualizado o arquivo técnico da exploração.
 3 - Constituem ainda obrigações do dono da obra, em caso de abandono ou demolição, submeter à aprovação da Autoridade o respectivo projecto e proceder à sua execução.
 
 4 - Cabe ao dono da obra suportar as despesas originadas pelo controlo de segurança e por outros estudos considerados indispensáveis pela Autoridade.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

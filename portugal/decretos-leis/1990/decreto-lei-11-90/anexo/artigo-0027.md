@@ -7,3 +7,5 @@
 3 - Com base na inspecção prévia e nas informações já disponíveis sobre o comportamento da obra, a Autoridade autorizará o início do enchimento ou, em alternativa, imporá as medidas correctivas consideradas necessárias.
 
 4 - A inspecção prévia pode ser anterior, simultânea ou posterior à comprovação referida no n.º 3 do artigo 24.º
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

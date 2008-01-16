@@ -43,3 +43,5 @@ h) As qualificações técnicas dos agentes encarregados da instalação e explo
 a) Os modelos de comportamento a utilizar, que terão em conta os principais cenários de risco, associados às características estruturais e às acções e serão actualizados face aos elementos colhidos na observação do comportamento do protótipo;
 
 b) Os relatórios a elaborar, nomeadamente o relatório final do primeiro período de exploração.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.

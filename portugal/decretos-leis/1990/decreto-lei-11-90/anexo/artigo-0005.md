@@ -39,3 +39,5 @@ d) Determinar a elaboração de estudos e ensaios, bem como a realização de tr
 e) Pronunciar-se sobre os projectos de alteração, ampliação, reparação a médio e a longo prazos, abandono ou demolição de obras.
 
 4 - No exercício das suas funções de fiscalização da construção das obras não realizadas pelo Estado, a Autoridade reger-se-á pela legislação aplicável às obras públicas.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 344/2007 - Diário da República n.º 198/2007, Série I de 2007-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/344-2007-641445), em vigor a partir de 2008-01-16.
