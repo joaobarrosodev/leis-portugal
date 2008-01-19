@@ -1,3 +1,3 @@
 ###### Artigo 5.º
 
-A presente decisão produz efeitos a partir de 1 de Maio de 2003 até 30 de Abril de 2007. Se em 30 de Abril de 2007 ainda não tiverem sido adoptados critérios revistos, a presente decisão produzirá efeitos até 30 de Abril de 2008.
+Os critérios ecológicos aplicáveis ao grupo de produtos «serviços de alojamento turístico», bem como os respectivos requisitos de avaliação e verificação, serão válidos até 31 de Outubro de 2009.
