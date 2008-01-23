@@ -140,6 +140,8 @@
 
 [Artigo 34.º — Regime especial aplicável às entidades licenciadas na zona franca da Madeira a partir de 1 de Janeiro de 2003](anexo/artigo-0034.md)
 
+[Artigo 34.º-A — Regime especial aplicável às entidades licenciadas na Zona Franca da Madeira a partir de 1 de Janeiro de 2007](anexo/artigo-0034-a.md)
+
 ### Capítulo V — Benefícios fiscais em razão de relações internacionais
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
