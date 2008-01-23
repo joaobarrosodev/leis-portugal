@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem tomar as medidas necessárias para garantir que a contabilidade das empresas do sector da electricidade seja efectuada de acordo com o disposto nos n.^os^ 2 e 3.
 
-2. Independentemente do seu regime de propriedade e da sua forma jurídica, as empresas de electricidade devem elaborar, apresentar para auditoria e publicar as suas contas anuais, nos termos das normas nacionais relativas às contas anuais das sociedades de responsabilidade limitada aprovadas de acordo com a Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada na alínea g) ([^12^](http://publications.europa.eu/resource/cellar/bfa42860-6bd5-461c-affd-a03f4b1215a7.0018.03/DOC_1#E0009)) do n.º 2 do artigo 44.º do Tratado e relativa às contas anuais de certas formas de sociedades ([^13^](http://publications.europa.eu/resource/cellar/bfa42860-6bd5-461c-affd-a03f4b1215a7.0018.03/DOC_1#E0010)).
+2. Independentemente do seu regime de propriedade e da sua forma jurídica, as empresas de electricidade devem elaborar, apresentar para auditoria e publicar as suas contas anuais, nos termos das normas nacionais relativas às contas anuais das sociedades de responsabilidade limitada aprovadas de acordo com a Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada na alínea g) ([^12^](http://publications.europa.eu/resource/cellar/095b61ef-618c-41b4-8afc-888d611c3478.0018.03/DOC_1#E0012)) do n.º 2 do artigo 44.º do Tratado e relativa às contas anuais de certas formas de sociedades ([^13^](http://publications.europa.eu/resource/cellar/095b61ef-618c-41b4-8afc-888d611c3478.0018.03/DOC_1#E0013)).
 
 As empresas que não sejam legalmente obrigadas a publicar as suas contas anuais devem manter um exemplar dessas contas à disposição do público na sua sede social.
 

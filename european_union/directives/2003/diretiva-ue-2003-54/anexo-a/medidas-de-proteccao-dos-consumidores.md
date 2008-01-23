@@ -1,6 +1,6 @@
 ### Medidas de protecção dos consumidores
 
-Sem prejuízo das regras comunitárias em matéria de protecção dos consumidores, em especial da Directiva 97/7/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/bfa42860-6bd5-461c-affd-a03f4b1215a7.0018.03/DOC_1#E1004)) e da Directiva 93/13/CEE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/bfa42860-6bd5-461c-affd-a03f4b1215a7.0018.03/DOC_1#E1005)), as medidas referidas no artigo 3.º destinam-se a garantir que os clientes:
+Sem prejuízo das regras comunitárias em matéria de protecção dos consumidores, em especial da Directiva 97/7/CE do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/095b61ef-618c-41b4-8afc-888d611c3478.0018.03/DOC_1#E0014)) e da Directiva 93/13/CEE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/095b61ef-618c-41b4-8afc-888d611c3478.0018.03/DOC_1#E0015)), as medidas referidas no artigo 3.º destinam-se a garantir que os clientes:
 
 a) Tenham direito a um contrato com o seu fornecedor de serviços de electricidade que especifique:
 
@@ -26,6 +26,6 @@ d) Disponham de uma ampla escolha quanto aos métodos de pagamento. Qualquer dif
 
 e) Não tenham de efectuar qualquer pagamento por mudarem de fornecedor;
 
-f) Disponham de procedimentos transparentes, simples e baratos para o tratamento das suas queixas. Tais procedimentos devem permitir que os litígios sejam resolvidos de modo justo e rápido, prevendo, quando justificado, um sistema de reembolso e/ou compensação. Os procedimentos devem seguir, sempre que possível, os princípios fixados na Recomendação 98/257/CE da Comissão ([^16^](http://publications.europa.eu/resource/cellar/bfa42860-6bd5-461c-affd-a03f4b1215a7.0018.03/DOC_1#E1006));
+f) Disponham de procedimentos transparentes, simples e baratos para o tratamento das suas queixas. Tais procedimentos devem permitir que os litígios sejam resolvidos de modo justo e rápido, prevendo, quando justificado, um sistema de reembolso e/ou compensação. Os procedimentos devem seguir, sempre que possível, os princípios fixados na Recomendação 98/257/CE da Comissão ([^16^](http://publications.europa.eu/resource/cellar/095b61ef-618c-41b4-8afc-888d611c3478.0018.03/DOC_1#E0016));
 
 g) Ao terem acesso ao serviço universal, ao abrigo das disposições aprovadas pelos Estados-Membros em aplicação do n.º 3 do artigo 3.º, sejam informados dos seus direitos no que se refere ao serviço universal.
