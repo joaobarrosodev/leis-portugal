@@ -8,7 +8,7 @@ Sem prejuízo dos vegetais, produtos vegetais ou outros objectos constantes da s
 
 1.2 - Vegetais destinados à plantação de Populus L. e Beta vulgaris L., excepto sementes;
 
-1.3 - Vegetais, excepto frutos e sementes, de Amelanchier Med., Chaenomeles Lindl., Cotoneaster Ehrh., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Eucalyptus L'Herit., Malus Mill., Mespilus L., Photinia davidiana (Dcne.) Cardot, Pyracantha Roem., Pyrus L. e Sorbus L.;
+1.3 - Vegetais, excepto frutos e sementes, de Amelanchier Med., Chaenomeles Lindl., Cotoneaster Ehrh., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Eucalyptus L'Herit., Malus Mill., Mespilus L., Photinia davidiana (Dcne.) Cardot, Pyracantha Roem., Pyrus L., Sorbus L. e Vitis L.
 
 1.4 - Pólen vivo para polinização de Amelanchier Med., Chaenomeles Lindl., Cotoneaster Ehrh., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Photinia davidiana (Dcne.) Cardot, Pyracantha Roem., Pyrus L. e Sorbus L.;
 
@@ -41,3 +41,5 @@ b) Corresponda a uma das seguintes designações constantes da segunda parte do 
 2.1 - Vegetais de Begonia L. destinados à plantação, excepto estolhos, rizomas, sementes e tubérculos, e vegetais de Euphorbia pulcherrima Willd., Ficus L. e Hibiscus L. destinados à plantação, excepto sementes.
 
 (nota *) O passaporte fitossanitário pode ser substituído pela etiqueta de certificação, nos termos referidos no n.º 6 do artigo 13.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 16/2008 - Diário da República n.º 17/2008, Série I de 2008-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2008-248531), em vigor a partir de 2008-01-25

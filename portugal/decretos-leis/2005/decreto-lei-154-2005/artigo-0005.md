@@ -3,3 +3,9 @@
 1 - Inspector fitossanitário é o agente oficial, possuindo licenciatura ou bacharelato, pertencente aos serviços responsáveis em matéria de protecção fitossanitária, habilitado com formação específica para efectuar as inspecções fitossanitárias e demais medidas previstas no presente diploma.
 
 2 - No desempenho das suas funções, o inspector fitossanitário pode ser acompanhado por outras pessoas, incluindo os peritos designados pela Comissão Europeia, devendo a DGPC, neste último caso, ser informada com a devida antecedência.
+
+3 - Os inspectores fitossanitários estão obrigados a guardar sigilo profissional, não podendo, em caso algum, revelar segredos de fabrico ou de comércio nem, de um modo geral, de quaisquer processos de exploração económica de que porventura tomem conhecimento no exercício das suas funções.
+
+4 - Os inspectores fitossanitários são identificados por cartão de livre trânsito, emitido mediante modelo aprovado pela Direcção-Geral de Agricultura e Desenvolvimento Rural, publicado na 2.ª série do Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2008 - Diário da República n.º 17/2008, Série I de 2008-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2008-248531), em vigor a partir de 2008-01-25
