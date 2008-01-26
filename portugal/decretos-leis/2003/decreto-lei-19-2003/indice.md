@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Nova unidade fabril](artigo-0002.md)
+[Artigo 2.º — Novo investimento industrial](artigo-0002.md)
 
 [Artigo 3.º — Investimento industrial e regional](artigo-0003.md)
 
