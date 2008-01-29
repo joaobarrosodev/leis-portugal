@@ -1,0 +1,5 @@
+###### Artigo 37.º — Decisão de contratar nas parcerias públicas-privadas
+
+Quando o contrato a celebrar por uma das entidades adjudicantes referidas nas alíneas a), b) e d) do n.º 1 do artigo 2.º configure, nos termos de legislação própria, uma parceria pública-privada, a decisão de contratar compete, conjuntamente, ao ministro ou ao membro do Governo Regional responsável pela área das finanças e ao ministro ou ao membro do Governo Regional da tutela sectorial, consoante o caso.
+
+> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à décima primeira alteração ao Código dos Contratos Públicos, aprovado em anexo ao Decreto-Lei n.º 18/2008, de 29 de janeiro, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é repristinado o artigo 37.º na redação do Decreto-Lei n.º 18/2008, de 29 de janeiro.
