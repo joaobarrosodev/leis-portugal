@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-12-22 | REGULAMENTO (CE) N. o 2546/95 e mais 2 atos |
 | 2005-08-14 | REGULAMENTO (CE) N. o 1309/2005 |
 | 2005-12-16 | REGULAMENTO (CE) N. o 2023/2005 |
+| 2008-01-29 | REGULAMENTO (CE) N. o 67/2008 |
