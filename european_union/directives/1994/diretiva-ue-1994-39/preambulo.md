@@ -1,12 +1,12 @@
-**Directiva 94/39/CE da Comissão, de 25 de Julho de 1994, que estabelece uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais** *Jornal Oficial nº L 207 de 10/08/1994 p. 0020 - 0029 Edição especial finlandesa: Capítulo 3 Fascículo 60 p. 0132 Edição especial sueca: Capítulo 3 Fascículo 60 p. 0132*
+de 25 de Julho de 1994
 
-DIRECTIVA 94/39/CE DA COMISSÃO de 25 de Julho de 1994 que estabelece uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais
+que estabelece uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 93/74/CEE do Conselho, de 13 de Setembro de 1993, relativa aos alimentos para animais com objectivos nutricionais específicos (1), e, nomeadamente, a alínea a) do seu artigo 6º,
+Tendo em conta a Directiva 93/74/CEE do Conselho, de 13 de Setembro de 1993, relativa aos alimentos para animais com objectivos nutricionais específicos ([^1^](http://publications.europa.eu/resource/cellar/d8820af0-ae33-4f68-b6d8-eaaeda006196.0018.03/DOC_1#E0001)), e, nomeadamente, a alínea a) do seu artigo 6.º,
 
 Considerando que a Directiva 93/74/CEE prevê a elaboração de uma lista da qual constem as utilizações previstas para os alimentos com objectivos nutricionais específicos destinados aos animais; que essa lista deve indicar a utilização exacta do alimento, ou seja, o objectivo nutricional específico, as características nutricionais essenciais, as declarações de rotulagem e, quando adequado, as exigências especiais em matéria de rotulagem;
 
