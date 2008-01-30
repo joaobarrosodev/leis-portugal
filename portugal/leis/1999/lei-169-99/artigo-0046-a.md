@@ -18,7 +18,7 @@ g) Realizar as acções de que seja incumbida pela assembleia municipal no exerc
 
 h) Encaminhar para a assembleia municipal as petições e queixas dirigidas à mesma;
 
-i) Requerer ao órgão executivo a documentação e informação que considere necessárias ao exercício das competências da assembleia bem como ao desempenho das suas funções, nos moldes, nos suportes e com a periodicidade havida por conveniente;
+i) Requerer ao órgão executivo ou aos seus membros  a documentação e informação que considere necessárias ao exercício das competências da assembleia bem como ao desempenho das suas funções, nos moldes, nos suportes e com a periodicidade havida por conveniente;
 
 j) Proceder à marcação e justificação de faltas dos membros da assembleia municipal;
 
@@ -33,5 +33,7 @@ o) Exercer os demais poderes que lhe sejam cometidos pela assembleia municipal.
 2 - O pedido de justificação de faltas pelo interessado é feito por escrito e dirigido à mesa, no prazo de cinco dias a contar da data da sessão ou reunião em que a falta se tenha verificado, e a decisão é notificada ao interessado, pessoalmente ou por via postal.
 
 3 - Das decisões da mesa da assembleia municipal cabe recurso para o plenário.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 9/2002 - Diário da República n.º 54/2002, Série I-A de 2002-03-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2002-253040), em vigor a partir de 1999-10-18
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16

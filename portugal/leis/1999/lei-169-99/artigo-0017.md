@@ -32,7 +32,7 @@ o) Apreciar, em cada uma das sessões ordinárias, uma informação escrita do p
 
 p) Votar moções de censura à junta de freguesia, em avaliação da acção desenvolvida pela mesma ou por qualquer dos seus membros, no âmbito do exercício das respectivas competências;
 
-q) Aprovar referendos locais, sob proposta, quer de membros da assembleia, quer da junta, quer da câmara municipal, quer dos cidadãos eleitores, nos termos da lei;
+q) Aprovar referendos locais, sob proposta quer de membros da assembleia, quer da junta, quer da câmara municipal, quer dos cidadãos eleitores, nos termos da lei;
 
 r) Pronunciar-se e deliberar sobre todos os assuntos com interesse para a freguesia, por sua iniciativa ou por solicitação da junta;
 
@@ -79,5 +79,7 @@ q) Estabelecer, após parecer da Comissão de Heráldica da Associação dos Arq
 5 - A deliberação prevista na alínea p) do n.º 1 só é eficaz quando tomada por maioria absoluta dos membros em efectividade de funções, não podendo ser apresentada nova proposta sobre a mesma matéria no ano em que a deliberação tenha ocorrido, quando a mesma tenha sido recusada ou não tenha reunido condições de eficácia.
 
 6 - A assembleia de freguesia, no exercício das respectivas competências, é apoiada administrativamente, sempre que necessário, por funcionários dos serviços da autarquia, se existirem, designados pelo respectivo órgão executivo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 9/2002 - Diário da República n.º 54/2002, Série I-A de 2002-03-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/9-2002-253040), em vigor a partir de 1999-10-18
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 5-A/2002 - Diário da República n.º 9/2002, Suplemento n.º 1, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/lei/5-a-2002-570504), em vigor a partir de 2002-01-16
