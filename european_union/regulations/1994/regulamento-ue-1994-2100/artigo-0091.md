@@ -1,0 +1,5 @@
+###### Artigo 91.º — Cooperação administrativa e judiciária
+
+1. Salvo disposição em contrário constante do presente regulamento ou das legislações nacionais, o instituto, os organismos de exame referidos no n.º 1 do artigo 55.º e os Tribunais ou as autoridades dos Estados-membros prestar-se-ão assistência mútua, a pedido, comunicando informações ou ficheiros relativos à variedade e enviando amostras de cultivo para inspecção. Sempre que o instituto e os organismos de exame acima referidos ponham à disposição ficheiros, amostras ou cultivos para inspecção pelos Tribunais ou pelos delegados do Ministério Público, a inspecção não ficará sujeita às restrições previstas no artigo 88.º, e a inspecção efectuada pelos organismos de exame não ficará sujeita a uma decisão do instituto nos termos desse artigo.
+
+2. Após recepção de cartas rogatórias provenientes do instituto, os Tribunais ou outras autoridades competentes dos Estados-membros iniciarão, em nome do instituto e dentro dos limites das respectivas competências, quaisquer inquéritos ou outros actos jurídicos com eles relacionados.

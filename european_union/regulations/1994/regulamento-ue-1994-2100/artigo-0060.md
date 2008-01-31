@@ -1,0 +1,3 @@
+###### Artigo 60.º — Prioridade de um novo pedido em caso de oposição
+
+Quando de uma oposição por motivo de não preenchimento das condições previstas no artigo 11.º resultar a retirada ou a recusa de um pedido de reconhecimento de um direito comunitário de protecção de uma variedade vegetal e se o opositor apresentar um pedido de reconhecimento de um direito comunitário de protecção da variedade vegetal no prazo de um mês a contar da retirada do pedido ou no prazo de um mês a contar da data em que a decisão de recusa se tiver tornado definitiva, essa mesma parte pode solicitar que a data do pedido retirado ou recusado seja considerada como a data de apresentação do seu pedido.

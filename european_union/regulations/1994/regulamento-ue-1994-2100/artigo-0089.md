@@ -1,0 +1,3 @@
+###### Artigo 89.º — Publicações periódicas
+
+O instituto publicará, pelo menos de dois em dois meses, uma publicação, que incluirá as informações inscritas nos registos nos termos do n.º 1 do artigo 84.º e das alíneas a), d), e), f), g), e h) do n.º 2 desse mesmo artigo, e ainda não publicadas. O instituto publicará igualmente um relatório anual, que incluirá as informações consideradas oportunas pelo instituto, e pelo menos uma lista dos direitos comunitários de protecção de variedades vegetais válidos, dos respectivos titulares, das datas de reconhecimento e cessação e das denominações de variedade aprovadas. As modalidades respeitantes a essas publicações serão determinadas pelo Conselho de Administração.

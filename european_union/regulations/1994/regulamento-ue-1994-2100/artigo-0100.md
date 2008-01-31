@@ -1,0 +1,7 @@
+###### Artigo 100.º — Efeitos da mudança de titularidade de um direito comunitário de protecção de uma variedade vegetal
+
+1. Quando intervier uma alteração integral de titularidade de um direito comunitário de protecção de uma variedade vegetal na sequência de uma decisão judicial transitada em julgado proferida ao abrigo dos artigos 101.º ou 102.º numa acção de reivindicação de titularidade nos termos do n.º 1 do artigo 98.º, todas as licenças ou outros direitos caducarão com a inscrição da pessoa habilitada no Registo dos direitos comunitários de protecção das variedades vegetais.
+
+2. Se o titular do direito ou o beneficiário de um direito de exploração tiver praticado um dos actos previstos no n.º 2 do artigo 13.º ou tiver tomado medidas efectivas e sérias para os praticar antes do início do processo previsto nos artigos 101.º ou 102.º, pode continuar a praticar tais actos desde que peça ao novo titular inscrito no Registo dos direitos comunitários de protecção das variedades vegetais uma licença não exclusiva. Tais pedidos devem ser apresentados no prazo estabelecido nas regras de execução. A licença poderá ser concedida pelo instituto, caso não haja acordo entre as partes. Os n.^os^ 3 a 7 do artigo 29.º são aplicáveis mutatis mutandis.
+
+3. O disposto no n.º 2 não é aplicável se o titular do direito ou os beneficiários dos direitos de exploração tiverem agido de má fé ao praticarem os referidos actos ou ao tomarem as referidas medidas.
