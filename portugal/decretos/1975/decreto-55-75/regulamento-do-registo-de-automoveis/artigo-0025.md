@@ -1,6 +1,14 @@
 ###### Artigo 25.º — (Documentos para outros registos de propriedade)
 
-1. O registo posterior de propriedade adquirida por contrato verbal de compra e venda será efectuado em face de requerimento formulado pelo comprador e confirmado pelo vendedor em impresso de modelo próprio.
+1 - O registo posterior de propriedade adquirida por contrato verbal de compra e venda pode ser efectuado em face de:
+
+a) Requerimento subscrito pelo comprador e confirmado pelo vendedor, através de declaração de venda apresentada com o pedido de registo;
+
+b) Requerimento subscrito conjuntamente pelo vendedor e pelo comprador;
+
+c) Requerimento subscrito pelo vendedor, nos casos em que este seja entidade comercial que tenha por actividade principal a compra de veículos para revenda e proceda ao pedido de registo da propriedade adquirida em virtude de alienação de veículo no exercício dessa actividade, nos termos e com as limitações fixadas por portaria do membro do Governo responsável pela área da justiça;
+
+d) Requerimento subscrito pelo vendedor, nos casos em que este seja entidade que, em virtude da sua actividade, proceda com carácter de regularidade à transmissão da propriedade de veículos, nos termos e com as limitações fixadas na portaria referida na alínea anterior.
 
 2 - O registo de propriedade fundado em facto diverso do previsto no número anterior tem por base um dos seguintes documentos:
 
@@ -15,5 +23,7 @@ c) Certidão extraída do processo de liquidação do imposto sobre as sucessõe
 4 - Se todos os herdeiros o requererem, o registo referido no número anterior pode ser efectuado apenas a favor de algum ou alguns deles.
 
 5 - No caso de dispensa do registo de propriedade adquirida por via de sucessão hereditária, o adquirente do veículo deve instruir o respectivo pedido de registo de propriedade com um dos documentos mencionados no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, Suplemento n.º 1, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31

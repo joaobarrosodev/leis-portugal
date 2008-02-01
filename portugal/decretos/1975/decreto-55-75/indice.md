@@ -30,7 +30,7 @@
 
 #### Secção I — Requerentes
 
-[Artigo 9.º — (Representação de pessoas colectivas e sociedades)](regulamento-do-registo-de-automoveis/artigo-0009.md)
+[Artigo 9.º — Representação](regulamento-do-registo-de-automoveis/artigo-0009.md)
 
 [Artigo 10.º — (Dispensa da prova da regular constituição das pessoas colectivas)](regulamento-do-registo-de-automoveis/artigo-0010.md)
 
@@ -106,7 +106,7 @@
 
 [Artigo 39.º — (Anotação da apresentação na conservatória competente para o acto requerido)](regulamento-do-registo-de-automoveis/artigo-0039.md)
 
-[Artigo 40.º — Remessa pelo correio e por via electrónica](regulamento-do-registo-de-automoveis/artigo-0040.md)
+[Artigo 40.º — Apresentação de pedidos de registo por via não presencial](regulamento-do-registo-de-automoveis/artigo-0040.md)
 
 [Artigo 41.º — (Domínio de aplicação das disposições desta secção)](regulamento-do-registo-de-automoveis/artigo-0041.md)
 
@@ -114,7 +114,9 @@
 
 [Artigo 42.º — (Prazo em que devem ser requeridos)](regulamento-do-registo-de-automoveis/artigo-0042.md)
 
-[Artigo 43.º — (Ordem e conteúdo dos registos)](regulamento-do-registo-de-automoveis/artigo-0043.md)
+[Artigo 42.º-A — Suprimento de deficiências](regulamento-do-registo-de-automoveis/artigo-0042-a.md)
+
+[Artigo 43.º — Prazo, ordem e conteúdo dos registos](regulamento-do-registo-de-automoveis/artigo-0043.md)
 
 [Artigo 44.º — Pluralidade do objecto do registo](regulamento-do-registo-de-automoveis/artigo-0044.md)
 
@@ -126,7 +128,7 @@
 
 [Artigo 46.º-B — Registo de ónus de inalienabilidade ou de indisponibilidade](regulamento-do-registo-de-automoveis/artigo-0046-b.md)
 
-[Artigo 47.º — (Reposição ou renovação de matrícula cancelada)](regulamento-do-registo-de-automoveis/artigo-0047.md)
+[Artigo 47.º — Registos sobre matrículas canceladas](regulamento-do-registo-de-automoveis/artigo-0047.md)
 
 ### Capítulo IV — Notas de registo
 
