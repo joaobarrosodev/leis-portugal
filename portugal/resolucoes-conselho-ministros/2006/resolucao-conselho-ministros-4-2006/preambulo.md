@@ -14,7 +14,9 @@ Nos termos da alínea g) do artigo 199.º da Constituição e do artigo 28.º da
 
 2 - Determinar que a Estrutura de Missão visa a preparação e o exercício da presidência portuguesa do Conselho da União Europeia (UE), no 2.º semestre de 2007, garantindo os recursos humanos necessários, designadamente nas áreas diplomática, técnica e especializada, para coordenar e assegurar a referida presidência.
 
-3 - Determinar que o mandato da Estrutura de Missão tem início no dia 1 de Dezembro de 2005 e terminará em 1 de Fevereiro de 2008, competindo-lhe:
+3 - Determinar que o mandato da Estrutura de Missão tem início no dia 1 de Dezembro de 2005 e termina em 30 de Abril de 2008, competindo-lhe:
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 3/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/3-2008-386862), publicado em 2008-01-08.
 
 a) Assegurar que os locais escolhidos para as reuniões a nível político e técnico que se realizem durante a presidência estejam dotados de condições adequadas ao fim em vista, no que respeita, nomeadamente, à dimensão e estrutura dos espaços, aos meios e redes de comunicação, ao mobiliário, ao material de trabalho e secretaria e outro equipamento administrativo, à segurança, à comunicação social e à restauração, garantindo o respectivo funcionamento;
 
@@ -30,11 +32,9 @@ f) Adquirir os bens e serviços necessários à realização dos eventos relacio
 
 4 - Determinar que a Estrutura de Missão é coordenada por um encarregado, nomeado por despacho do Ministro de Estado e dos Negócios Estrangeiros e equiparado, para todos os efeitos legais, a subdirector-geral, salvo para efeitos de autorização de despesas, matéria em que é equiparado a director-geral.
 
-5 - Estipular que, na directa dependência do encarregado de missão, a Estrutura de Missão tem um núcleo permanente e duas unidades de apoio administrativo, sendo aquela constituída por três funcionários provenientes dos quadros da Administração Pública, responsáveis pelo desempenho das seguintes funções:
+5 - Estipular que, na directa dependência do encarregado de missão, a Estrutura de Missão tem um núcleo permanente e duas unidades de apoio administrativo, sendo aquela constituída por um funcionário proveniente dos quadros da Administração Pública responsável pelo desempenho de funções de coordenador de projecto equiparado para efeitos remuneratórios a chefe de divisão.
 
-a) Um adjunto do encarregado de missão, equiparado, para efeitos remuneratórios, a director de serviços;
-
-b) Dois coordenadores de projecto, equiparados, para efeitos remuneratórios, a chefe de divisão.
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 3/2008](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/3-2008-386862), publicado em 2008-01-08.
 
 6 - Determinar que os elementos da Estrutura de Missão são nomeados por despacho do Ministro de Estado e dos Negócios Estrangeiros, caso sejam funcionários ou agentes provenientes dos quadros do Ministério dos Negócios Estrangeiros, ou por despacho conjunto com o membro do Governo de que depende o serviço no qual se integram, caso provenham de outro serviço ou organismo do Estado.
 
