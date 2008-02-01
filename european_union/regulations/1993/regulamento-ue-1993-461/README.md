@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-02-27 | Regulamento (CEE) nº 461/93 da Comissão, de 26 de Fevereiro de 1993 |
+| 2008-02-01 | leis-portugal (ato por identificar) |
