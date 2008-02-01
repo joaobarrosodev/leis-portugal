@@ -4,9 +4,11 @@
 
 a) Cancelamento de ónus ou encargos por efeito de decisão judicial ou administrativa;
 
-b) Actualização dos registos, por efeito da redenominação automática dos valores monetários.
+b) Cancelamento oficioso do registo de propriedade, em virtude de cancelamento da matrícula;
 
-c) Averbamentos de actualização das inscrições, quanto à residência ou sede dos sujeitos que nelas figuram, quando a actualização respeite a alterações toponímicas não dependentes da vontade dos interessados.
+c) Actualização dos registos, por efeito da redenominação automática dos valores monetários.
+
+d) Averbamentos de actualização das inscrições, quanto à residência ou sede dos sujeitos que nelas figuram, quando a actualização respeite a alterações toponímicas não dependentes da vontade dos interessados.
 
 2 - São ainda gratuitos os seguintes actos:
 
@@ -15,6 +17,8 @@ a) Rectificação de actos de registo ou documentos resultante de inexactidão p
 b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de Março;
 
 c) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
