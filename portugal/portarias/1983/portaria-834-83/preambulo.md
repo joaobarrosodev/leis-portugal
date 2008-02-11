@@ -126,13 +126,9 @@ Vila do Porto.
 
 3.ª Repartição - Ameal, Antanhol, Arzila, Almedina, Lamarosa, Ribeira de Frades, Santa Clara, São Martinho de Árvore, São Martinho do Bispo, São Silvestre, Taveiro e Sé Nova.
 
-9.º - 1 - O concelho da Covilhã é dividido em 2 repartições de finanças.
+9.º - (Revogado.)
 
-2 - Cada repartição abrange a área das seguintes freguesias:
-
-1.ª Repartição - Aldeia do Carvalho, Aldeia do Souto, Boidobra, Conceição, São Pedro, Ferro, Orjais, Peraboa, Sarzedo, Teixoso, Vale Formoso e Verdelhos;
-
-2.ª Repartição - Aldeia de São Francisco de Assis, Barco, Casegas, Cortes do Meio, Santa Maria, São Martinho, Dominguizo, Erada, Ourondo, Paul, Peso, São Jorge da Beira, Sobral de São Miguel, Tortosendo, Unhais da Serra e Vales do Rio.
+> Revogado pelo/a [Portaria n.º 1422/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1422-2007-629405), publicado em 2007-10-31, com efeitos a partir de 2007-11-05.
 
 10.º - 1 - O concelho de Évora é dividido em 2 repartições de finanças.
 
@@ -192,19 +188,31 @@ Vila do Porto.
 
 2 - Cada repartição abrange a área das seguintes freguesias:
 
-1.ª Repartição - Alte, Ameixial, São Clemente, São Sebastião, Querença e Salir;
+1.ª Repartição - Almansil, Alte, Ameixial, Boliqueime, São Clemente, São Sebastião, Querença e Salir;
 
-2.ª Repartição - Almansil, Boliqueime e Quarteira.
+2.ª Repartição - Quarteira.
 
-17.º - 1 - O concelho de Loures é dividido em 5 repartições de finanças.
+> Alterado pelo/a [Portaria n.º 41/85](https://diariodarepublica.pt/dr/detalhe/portaria/41-1985-328860), publicado em 1985-01-21.
+
+3 - A sede da 1.ª Repartição é em Loulé e a da 2.ª Repartição é em Quarteira.
+
+> Aditado pelo/a [Portaria n.º 41/85](https://diariodarepublica.pt/dr/detalhe/portaria/41-1985-328860), publicado em 1985-01-21.
+
+17.º - 1 - O concelho de Loures é dividido em cinco repartições de finanças.
+
+> Alterado pelo/a [Portaria n.º 678/88](https://diariodarepublica.pt/dr/detalhe/portaria/678-1988-354722), publicado em 1988-10-11.
 
 2 - Cada repartição abrange a área das seguintes freguesias:
 
-1.ª Repartição - Bucelas, Fanhões, Frielas, Loures, Lousa, Póvoa de Santo Adrião, Santo Antão do Tojal e São Julião do Tojal;
+1.ª Repartição - Bucelas, Fanhões, Frielas, Loures, Lousa, Póvoa de Santo Adrião, Santo António do Tojal e São Julião do Tojal;
+
+> Alterado pelo/a [Portaria n.º 678/88](https://diariodarepublica.pt/dr/detalhe/portaria/678-1988-354722), publicado em 1988-10-11.
 
 2.ª Repartição - Caneças e Odivelas;
 
-3.ª Repartição - Moscavide;
+3.ª Repartição - Moscavide e Portela;
+
+> Alterado pelo/a [Portaria n.º 678/88](https://diariodarepublica.pt/dr/detalhe/portaria/678-1988-354722), publicado em 1988-10-11.
 
 4.ª Repartição - Apelação, Camarate, Sacavém e Unhos;
 
@@ -228,23 +236,13 @@ Vila do Porto.
 
 2.ª Repartição - Baixa da Banheira.
 
-20.º - 1 - O concelho de Oliveira de Azeméis é dividido em 3 repartições de finanças.
+20.º - (Revogado.)
 
-2 - Cada repartição abrange a área das seguintes freguesias:
+> Alterado pelo/a [Portaria n.º 1415/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1415-2007-628846), publicado em 2007-10-30.
 
-1.ª Repartição - Loureiro, Macinhata de Seixa, Oliveira de Azeméis, Ossela, Palmaz, Pindelo, Pinheiro da Bemposta, Santiago de Riba-Ul, São Martinho da Gândara, Travanca, Ul, Vila Chã de São Roque e Madail;
+21.º - (Revogado.)
 
-2.ª Repartição - Vila de Cucujães;
-
-3.ª Repartição - Carregosa, Cesar, Fajões, Macieira de Sarnes e Nogueira do Cravo.
-
-21.º - 1 - O concelho de Ovar é dividido em 2 repartições de finanças.
-
-2 - Cada repartição abrange a área das seguintes freguesias:
-
-1.ª Repartição - Ovar, São Vicente de Pereira Jusã e Válega;
-
-2.ª Repartição - Arada, Cortegaça, Esmoriz e Maceda.
+> Alterado pelo/a [Portaria n.º 1413/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1413-2007-628844), publicado em 2007-10-30.
 
 22.º - 1 - O concelho de Palmela é dividido em 2 repartições de finanças.
 
@@ -262,13 +260,9 @@ Vila do Porto.
 
 2.ª Repartição - Duas Igrejas, Lordelo, Rebordosa e Vilela.
 
-24.º - 1 - O concelho de Pombal é dividido em 2 repartições de finanças.
+24.º - (Revogado.)
 
-2 - Cada repartição abrange a área das seguintes freguesias:
-
-1.ª Repartição - Abiul, Almagreira, Pelariga, Pombal e Redinha;
-
-2.ª Repartição - Albergaria dos Doze, Carnide, Carriço, Louriçal, Mata Mourisca, Santiago de Litém, São Simão de Litém, Vermoil e Vila Chã.
+> Revogado pelo/a [Portaria n.º 1421/2007](https://diariodarepublica.pt/dr/detalhe/portaria/1421-2007-629404), publicado em 2007-10-31, com efeitos a partir de 2007-11-05.
 
 25.º - 1 - O concelho de Ponta Delgada é dividido em 2 repartições de finanças.
 
@@ -314,13 +308,9 @@ Vila do Porto.
 
 3.ª Repartição - Nossa Senhora da Anunciada, São Lourenço e São Simão.
 
-30.º - 1 - O concelho de Torres Vedras é dividido em 2 repartições de finanças.
+30.º - (Revogado.)
 
-2 - Cada repartição abrange a área das seguintes freguesias:
-
-1.ª Repartição - São Pedro e Santiago e Santa Maria do Castelo e São Miguel.
-
-2.ª Repartição - A dos Cunhados, Campelos, Carmões, Carvoeira, Dois Portos, Matacães, Maxial, Monte Redondo, Ponte do Rol, Ramalhal, Runa, Silveira, São Pedro da Cadeira, Turcifal e Ventosa.
+> Revogado pelo/a [Portaria n.º 113/2008](https://diariodarepublica.pt/dr/detalhe/portaria/113-2008-248239), publicado em 2008-02-06, com efeitos a partir de 2008-02-11.
 
 31.º - 1 - O concelho de Viana do Castelo é dividido em 2 repartições de finanças.
 
