@@ -47,3 +47,5 @@ Artigo 46.º
 1 - Os ensaios e quaisquer outros trabalhos de preparação só podem realizar-se dentro do prazo de vigência dos contratos e a remuneração fixada é a mesma para períodos de ensaios, de ensaios e de espectáculos ou apenas de espectáculos.
 
 2 - A violação do disposto no número anterior constitui contra-ordenação grave.»
+
+> Revogado pelo/a Artigo 22.º do/a [Lei n.º 4/2008 - Diário da República n.º 27/2008, Série I de 2008-02-07](https://diariodarepublica.pt/dr/detalhe/lei/4-2008-248247), em vigor a partir de 2008-02-12
