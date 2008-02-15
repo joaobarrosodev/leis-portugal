@@ -10,4 +10,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo](anexo/anexo.md)
+[Anexo — Critérios específicos a que devem obedecer os edulcorantes](anexo/anexo.md)
