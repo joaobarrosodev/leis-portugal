@@ -6,7 +6,9 @@ Entretanto, a entidade concessionária veio requerer a sua renovação e ao mesm
 
 Cumpridos os preceitos legais, com fundamento no disposto nos artigos 11.º e 48.º, em conjugação com o estipulado na alínea a) do artigo 40.º, e no n.º 1 do artigo 118.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e ouvido o Conselho Cinegético Municipal, manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, com efeitos a partir do dia 16 de Julho de 2007, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos na freguesia de Soajo, município de Arcos de Valdevez, com a área de 2832 ha, o que exprime uma redução da área concessionada de 163 ha.
+1.º Pela presente portaria é renovada pelo período de 12 anos e com efeitos a partir do dia 16 de Julho de 2007, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos na freguesia de Soajo, município de Arcos de Valdevez, com a área de 2832 ha, o que exprime uma redução da área concessionada de 163 ha.
+
+> Alterado pelo/a [Portaria n.º 152/2008](https://diariodarepublica.pt/dr/detalhe/portaria/152-2008-247979), publicado em 2008-02-15.
 
 2.º São anexados à presente zona de caça vários prédios rústicos sitos na freguesia do Soajo, município de Arcos de Valdevez, com a área de 436 ha.
 
