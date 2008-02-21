@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [referido na alínea b) do n.º 1 do artigo 3.º]](anexo-i/anexo.md)
 
 [Anexo II — (referido no n.º 1 do artigo 5.º)](anexo-ii/anexo.md)
