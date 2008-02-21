@@ -18,7 +18,9 @@ b) Prova da entrega no serviço de finanças de cópia do alvará de loteamento.
 
 7 - É dispensada a menção dos sujeitos passivos na inscrição da aquisição do lote por divisão de coisa comum.
 
-8 - Nos prédios constituídos em compropriedade, o prazo de apresentação da declaração modelo n.º 129 para efeitos de inscrição do lote na matriz a que se refere o artigo 14.º do Código da Contribuição Autárquica conta-se a partir da data da inscrição da aquisição do lote por divisão de coisa comum.
+8 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 10/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 

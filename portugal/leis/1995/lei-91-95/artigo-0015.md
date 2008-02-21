@@ -14,9 +14,9 @@ e) Submeter os documentos a que se referem as alíneas do n.º 1 do artigo 16.º
 
 f) Constituir e movimentar contas bancárias;
 
-g) Pleitear em juízo, dispondo para tal de legitimidade activa e passiva nas acções emergentes das relações jurídicas em que seja parte;
+g) Representar a administração conjunta em juízo;
 
-h) Emitir declarações, atestando o pagamento das comparticipações devidas pelos proprietários ou comproprietários, para efeito de emissão da licença de construção ou outros actos para os quais as mesmas se mostrem necessárias;
+h) Emitir declarações atestando o pagamento das comparticipações devidas pelos proprietários ou comproprietários para efeito da emissão da licença de construção, ou outros actos para as quais as mesmas se mostrem necessárias, nomeadamente para efeito do disposto no artigo 30.º-A;
 
 i) Representar os titulares dos prédios integrados na AUGI perante os serviços de finanças e conservatórias do registo predial, para promover, designadamente, as necessárias rectificações e alterações ao teor da matriz e da descrição e o registo do alvará de loteamento, podendo fazer declarações complementares;
 
@@ -29,6 +29,8 @@ m) Prestar a colaboração solicitada pela câmara municipal, designadamente ent
 2 - As contas anuais, intercalares e finais, previstas na alínea d) do número anterior, devem ser elaboradas de acordo com o Plano Oficial de Contabilidade, com as necessárias adaptações, e subscritas também por um técnico oficial de contas, a designar pela comissão de administração.
 
 3 - A aprovação das contas anuais, intercalares, cujo movimento do respectivo exercício exceda (euro) 50000 e a aprovação das contas finais da administração dependem da certificação prévia por revisor oficial de contas ou por uma sociedade de revisores, igualmente a designar pela comissão de administração.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 

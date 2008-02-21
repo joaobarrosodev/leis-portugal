@@ -80,6 +80,8 @@
 
 [Artigo 30.º — Actos de registo predial e deveres fiscais](artigo-0030.md)
 
+[Artigo 30.º-A — Normas fiscais](artigo-0030-a.md)
+
 #### Secção II — Reconversão por iniciativa municipal
 
 [Artigo 31.º — Processos de reconversão por iniciativa municipal](artigo-0031.md)

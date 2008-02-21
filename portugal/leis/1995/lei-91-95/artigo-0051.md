@@ -6,9 +6,11 @@ a) O projecto de construção esteja aprovado;
 
 b) As comparticipações devidas imputáveis à parcela se achem integralmente satisfeitas.
 
-2 - O licenciamento a que respeita o presente artigo só pode ter lugar quando o requerente invoque e prove a necessidade urgente de habitação própria e permanente ou de dotar a construção existente de condições de habitabilidade.
+2 - O licenciamento a que respeita o presente artigo só pode ter lugar quando o requerente invoque e prove a necessidade urgente de habitação própria e permanente ou de dotar a construção existente de condições de habitabilidade, ou ainda do exercício de actividade económica de que dependa a subsistência do seu agregado familiar.
 
 3 - A licença de utilização só pode ser emitida após a entrada em vigor do título de reconversão.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 

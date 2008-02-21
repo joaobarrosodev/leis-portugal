@@ -16,7 +16,11 @@ c) A comissão de fiscalização.
 
 5 - Nas AUGI em que, nos termos do artigo seguinte, tenha assento na assembleia um número de interessados igual ou inferior a 15, as competências da comissão de administração podem ser atribuídas a um administrador único, por deliberação da assembleia constitutiva.
 
-6 - A administração conjunta não goza de personalidade jurídica, mas fica obrigatoriamente sujeita a inscrição no Registo Nacional de Pessoas Colectivas, para efeitos de identificação.
+6 - A administração conjunta fica sujeita à inscrição no Registo Nacional de Pessoas Colectivas, para efeitos de identificação.
+
+7 - A administração conjunta detém capacidade judiciária, dispondo de legitimidade activa e passiva nas questões emergentes das relações jurídicas em que seja parte.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/10-2008-247995), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 64/2003 - Diário da República n.º 194/2003, Série I-A de 2003-08-23](https://diariodarepublica.pt/dr/detalhe/lei/64-2003-655965), em vigor a partir de 2003-08-28
 
