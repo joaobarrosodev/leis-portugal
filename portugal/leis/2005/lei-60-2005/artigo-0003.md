@@ -2,6 +2,8 @@
 
 1 - A idade de aposentação estabelecida no n.º 1 do artigo 37.º do Estatuto da Aposentação, aprovado pelo Decreto-Lei n.º 498/72, de 9 de Dezembro, é progressivamente aumentada até atingir 65 anos em 2015, nos termos do anexo I.
 
-2 - O tempo de serviço estabelecido no n.º 1 do artigo 37.º do Estatuto da Aposentação, de 36 anos, mantém-se em vigor até 31 de Dezembro de 2014.
+2 - O tempo de serviço estabelecido no n.º 1 do artigo 37.º do Estatuto da Aposentação, de 36 anos, é progressivamente reduzido até atingir 17 anos em 2014, nos termos do anexo ii.
 
-3 - A partir de 1 de Janeiro de 2015, podem aposentar-se os subscritores que contem, pelo menos, 65 anos de idade e o prazo de garantia em vigor no regime geral da segurança social.
+3 - Podem aposentar-se os subscritores que contem, pelo menos, 65 anos de idade e o prazo de garantia em vigor no regime geral da segurança social.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 11/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
