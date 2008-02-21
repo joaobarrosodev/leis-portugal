@@ -123,3 +123,5 @@
 [Artigo 49.º — Norma revogatória](artigo-0049.md)
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
+
+[Assinatura](assinatura.md)

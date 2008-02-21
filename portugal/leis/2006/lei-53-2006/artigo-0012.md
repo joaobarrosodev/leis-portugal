@@ -16,7 +16,7 @@
 
 8 - Concluído o processo de extinção, o membro do Governo aprova, por despacho publicado no Diário da República, a lista nominativa do pessoal que, não tendo obtido colocação nos termos do n.º 2 nem se encontrando nas situações previstas nos n.os 5 e 6, é colocado em situação de mobilidade especial, a qual produz efeitos, sem prejuízo do disposto no número anterior, à data daquela conclusão.
 
-9 - O exercício de funções a título transitório por parte do pessoal referido no n.º 6, pelo prazo de um ano após a extinção do serviço de origem, determina o provimento automático, por opção do interessado, em lugar vago ou a criar e a extinguir quando vagar do quadro de pessoal do serviço onde exerce funções, com a natureza do vínculo e na carreira, categoria, escalão e índice que o funcionário ou agente detinha no serviço extinto, excepto quando, entretanto, tenha sido integrado por tempo indeterminado em outro serviço.
+9 - O exercício de funções, nos termos do n.º 6, que se tenha iniciado antes da publicação do diploma que tenha determinado a extinção do serviço de origem implica o provimento automático, por opção do interessado, em lugar vago ou a criar e a extinguir quando vagar do quadro de pessoal do serviço onde exerce funções, com a natureza do vínculo e na carreira, categoria, escalão e índice que o funcionário ou agente detinha no serviço extinto, excepto quando, entretanto, tenha sido integrado por tempo indeterminado em outro serviço.
 
 10 - Em caso de impossibilidade legal de aplicação do disposto no número anterior, pode o interessado optar pelo seu provimento automático em idênticas condições às ali previstas no quadro de pessoal da secretaria-geral ou departamento governamental de recursos humanos do ministério em que o serviço extinto se integrava.
 
@@ -24,6 +24,8 @@
 
 12 - Em caso contrário, por opção do interessado, o provimento automático opera-se em lugar vago ou a criar e a extinguir quando vagar de carreira prevista no quadro de pessoal do serviço compatível com as habilitações literárias e profissionais do funcionário ou agente, sendo este posicionado na categoria, escalão e índice determinados nos termos da lei geral.
 
-13 - Quando não seja exercida qualquer das opções previstas nos números anteriores, bem como quando cesse o exercício de funções a título transitório antes de decorrido um ano após a extinção do serviço de origem, o funcionário ou agente é colocado, no termo do exercício transitório de funções, em situação de mobilidade especial.
+13 - Sem prejuízo do disposto na alínea b) do n.º 8 do artigo 6.º, quando não seja exercida qualquer das opções previstas nos números anteriores, bem como quando o exercício de funções nos termos do n.º 6 se tenha iniciado após a publicação do diploma que tenha determinado a extinção do serviço de origem, o funcionário ou agente é colocado, no termo do exercício transitório de funções, em situação de mobilidade especial.
 
 > Nota: [Artigo 2.º, Lei n.º 11/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991) O pessoal referido no n.º 6 do artigo 12.º da presente lei que, à data da entrada em vigor da Lei n.º 11/2008, de 20 de fevereiro, tenha iniciado as funções neles mencionadas após a publicação do diploma que determinou a extinção do serviço de origem pode optar pelo regime que lhe era aplicável face à redacção original da presente lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 11/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991), em vigor a partir de 2008-02-21, produz efeitos a partir de 2008-01-01
