@@ -5,3 +5,5 @@
 2. Além dos elementos referidos no número anterior, a junta tomará em consideração os exames oficiais a que o interessado tenha sido sujeito, as informações ou pareceres complementares julgados necessários e os demais elementos constantes do processo, mas o seu parecer é independente de uns e outros.
 
 3. A despesa a que houver lugar com as requisições previstas no n.º 1 será satisfeita pelo requerente da aposentação no próprio serviço onde se proceder aos exames, ou por intermédio da Caixa, se assim for acordado entre esta e a direcção do mesmo serviço.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 377/2007 - Diário da República n.º 216/2007, Série I de 2007-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-2007-629383)

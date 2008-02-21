@@ -200,9 +200,9 @@
 
 [Artigo 89.º — Exame médico](estatuto-da-aposentacao/artigo-0089.md)
 
-[Artigo 90.º — (Junta médica da Caixa)](estatuto-da-aposentacao/artigo-0090.md)
+[Artigo 90.º — Médico relator](estatuto-da-aposentacao/artigo-0090.md)
 
-[Artigo 91.º — (Juntas ordinárias)](estatuto-da-aposentacao/artigo-0091.md)
+[Artigo 91.º — Junta médica](estatuto-da-aposentacao/artigo-0091.md)
 
 [Artigo 92.º — (Juntas extraordinárias)](estatuto-da-aposentacao/artigo-0092.md)
 
@@ -210,7 +210,7 @@
 
 [Artigo 94.º — (Novo exame)](estatuto-da-aposentacao/artigo-0094.md)
 
-[Artigo 95.º — (Juntas de revisão)](estatuto-da-aposentacao/artigo-0095.md)
+[Artigo 95.º — Junta de recurso](estatuto-da-aposentacao/artigo-0095.md)
 
 [Artigo 96.º — (Elementos médicos complementares)](estatuto-da-aposentacao/artigo-0096.md)
 

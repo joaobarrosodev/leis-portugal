@@ -12,4 +12,6 @@ d) Resolvam sobre a denegação do subsídio por morte.
 
 2 - Este recurso será interposto no prazo de 30 dias a contar do dia da notificação feita ao interessado da resolução recorrida.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 377/2007 - Diário da República n.º 216/2007, Série I de 2007-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-2007-629383)
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214/83 - Diário da República n.º 120/1983, Série I de 1983-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-1983-451809), em vigor a partir de 1983-05-30
