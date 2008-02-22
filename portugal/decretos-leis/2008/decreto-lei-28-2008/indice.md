@@ -1,0 +1,109 @@
+# Decreto-Lei n.º 28/2008
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Caracterização geral e criação dos agrupamentos de centros de saúde
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Natureza jurídica](artigo-0002.md)
+
+[Artigo 3.º — Missão e atribuições](artigo-0003.md)
+
+[Artigo 4.º — Jurisdição](artigo-0004.md)
+
+[Artigo 5.º — Âmbito de intervenção](artigo-0005.md)
+
+[Artigo 6.º — Funcionamento](artigo-0006.md)
+
+### Capítulo II — Unidades funcionais de prestação de cuidados de saúde
+
+[Artigo 7.º — Unidades funcionais](artigo-0007.md)
+
+[Artigo 8.º — Características comuns](artigo-0008.md)
+
+[Artigo 9.º — Unidade de saúde familiar](artigo-0009.md)
+
+[Artigo 10.º — Unidade de cuidados de saúde personalizados](artigo-0010.md)
+
+[Artigo 11.º — Unidade de cuidados na comunidade](artigo-0011.md)
+
+[Artigo 12.º — Unidade de saúde pública](artigo-0012.md)
+
+[Artigo 13.º — Unidade de recursos assistenciais partilhados](artigo-0013.md)
+
+[Artigo 14.º — Coordenação das unidades funcionais](artigo-0014.md)
+
+[Artigo 15.º — Designação dos coordenadores](artigo-0015.md)
+
+[Artigo 16.º — Regime de exercício de funções](artigo-0016.md)
+
+[Artigo 17.º — Cessação de funções](artigo-0017.md)
+
+### Capítulo III — Órgãos do ACES e serviços de apoio
+
+#### Secção I — Órgãos de administração e fiscalização
+
+##### Subsecção I — Director executivo
+
+[Artigo 19.º — Designação](artigo-0019.md)
+
+[Artigo 20.º — Competência](artigo-0020.md)
+
+[Artigo 21.º — Regime de exercício de funções](artigo-0021.md)
+
+[Artigo 22.º — Cessação de funções](artigo-0022.md)
+
+##### Subsecção II — Conselho executivo
+
+[Artigo 23.º — Composição](artigo-0023.md)
+
+[Artigo 24.º — Competência](artigo-0024.md)
+
+##### Subsecção III — Conselho clínico
+
+[Artigo 25.º — Composição e designação](artigo-0025.md)
+
+[Artigo 26.º — Competência](artigo-0026.md)
+
+[Artigo 27.º — Presidente](artigo-0027.md)
+
+[Artigo 28.º — Reuniões](artigo-0028.md)
+
+[Artigo 29.º — Regime de exercício de funções](artigo-0029.md)
+
+[Artigo 30.º — Cessação de funções](artigo-0030.md)
+
+##### Subsecção IV — Conselho da Comunidade
+
+[Artigo 31.º — Composição e designação](artigo-0031.md)
+
+[Artigo 32.º — Competência](artigo-0032.md)
+
+[Artigo 33.º — Presidente](artigo-0033.md)
+
+[Artigo 34.º — Funcionamento](artigo-0034.md)
+
+#### Secção II — Serviços de apoio
+
+[Artigo 35.º — Serviços](artigo-0035.md)
+
+[Artigo 36.º — Unidade de apoio à gestão](artigo-0036.md)
+
+[Artigo 37.º — Gabinete do cidadão](artigo-0037.md)
+
+### Capítulo IV — Instrumentos de gestão
+
+[Artigo 38.º — Instrumentos de gestão](artigo-0038.md)
+
+[Artigo 39.º — Contratos-programa](artigo-0039.md)
+
+### Capítulo V — Disposições finais e transitórias
+
+[Artigo 40.º — Cessação de comissões de serviço](artigo-0040.md)
+
+[Artigo 41.º — Extinção de sub-regiões](artigo-0041.md)
+
+[Artigo 42.º — Vigência transitória do Decreto-Lei n.º 157/99, de 10 de Maio](artigo-0042.md)
+
+[Artigo 43.º — Regulamentação](artigo-0043.md)
