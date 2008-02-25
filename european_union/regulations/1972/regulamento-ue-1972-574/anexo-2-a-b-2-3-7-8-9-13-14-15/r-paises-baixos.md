@@ -20,11 +20,12 @@
 | b) Regime mineiro: | Algemeen Mijnwerkersfonds (Caixa Geral dos Mineiros), Heerlen |
 | [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
 | 4. **Desemprego:** | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
+| [▼M17](http://publications.europa.eu/resource/celex/32008R0101) |  |
+| 5. åPrestações familiares: Lei geral das prestações familiares (Algemene Kinderbijslagwet): |  |
+| a) Quando o beneficiário residir nos Países Baixos: | a agência regional do banco dos seguros sociais (Districtskantoor van de Sociale Verzekeringsbank ) do local de residência |
+| b) quando o beneficiário residir fora dos Países Baixos, mas o seu empregador residir ou estiver estabelecido nos Países Baixos: | a agência regional do banco dos seguros sociais (Districtskantoor van de Sociale Verzekeringsbank ) onde o empregador reside ou está estabelecido |
+| c) Nos outros casos: | Sociale Verzekeringsbank, Postbus 1100, 1180 BH Amstelveen Lei relativa ao acolhimento pré-escolar e extra-escolar (Wet Kinderopvang): Administração fiscal/serviço das prestações (Belastingsdienst/Toeslagen). |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
-| 5. Prestações familiares |  |
-| a) Quando o beneficiário residir nos Países Baixos: | Districtskantoor van de Social Verzekeringsbank (Delegação distrital do Banco dos Seguros Sociais) |
-| b) Quando o beneficiário residir fora dos Países Baixos, mas a sua entidade patronal reside ou estiver estabelecida nos Países Baixos: | Districtskantoor van de Social Verzekeringsbank (Delegação distrital do Banco dos Seguros Sociais) |
-| c) Nos outros casos: | Sociale Verzekeringsbank (Banco dos Seguros Sociais), Postbus 1100, 1180 BH Amstelveen |
 | 6. Doenças profissionais a que se aplica o disposto no n.º 5 do artigo 57.º do Regulamento: |  |
 | Para aplicação do n.º 5 do artigo 57.º do Regulamento: |  |
 | a) Quando a prestação tiver sido concedida a partir de uma data anterior a 1 de Julho de 1967: | Sociale Verzekeringsbank (Banco dos Seguros Sociais), Postbus 1100, 1180 BH Amstelveen |

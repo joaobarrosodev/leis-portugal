@@ -1,0 +1,13 @@
+### 14. BÉLGICA-LUXEMBURGO
+
+a) …
+
+b) …
+
+c) O acordo de 28 de Janeiro de 1961, sobre recuperação das contribuições para a segurança social.
+
+d) …
+
+e) O Acordo de 16 de Abril de 1976 sobre renúncia ao reembolso dos custos dos controlos administrativos e dos exames médicos, adoptado nos termos do n.º 2 do artigo 105.º do regulamento de execução.
+
+f) …

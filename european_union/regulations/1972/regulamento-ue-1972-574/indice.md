@@ -132,7 +132,7 @@
 
 ## Aplicação do artigo 29.º do Regulamento
 
-[Artigo 30.º (14) — Prestações em espécie aos membros da família que residem►M2 fora do Estado-membro competente◄ num Estado-Membro que não seja aquele em que reside o titular de pensão ou de renda](artigo-0030-14.md)
+[Artigo 30.º (14) — Prestações em espécie aos membros da família que reside ►M2 fora do Estado-membro competente◄ num Estado-Membro que não seja aquele em que reside o titular de pensão ou de renda](artigo-0030-14.md)
 
 ## Aplicação do artigo 31.º do Regulamento
 
@@ -658,7 +658,7 @@
 
 [►M15 13.◄ BÉLGICA-LITUÂNIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-13-belgica-lituania.md)
 
-[►M15 14.◄ BÉLGICA-LUXEMBURGO](anexo-5-a-b-4-7-9-12-13-14-15/m15-14-belgica-luxemburgo.md)
+[14. BÉLGICA-LUXEMBURGO](anexo-5-a-b-4-7-9-12-13-14-15/14-belgica-luxemburgo.md)
 
 [►M15 15.◄ BÉLGICA-HUNGRIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-15-belgica-hungria.md)
 
@@ -808,7 +808,7 @@
 
 [►M15 88.◄ DINAMARCA-MALTA](anexo-5-a-b-4-7-9-12-13-14-15/m15-88-dinamarca-malta.md)
 
-[►M15 89.◄ DINAMARCA-PAÍSES BAIXOS](anexo-5-a-b-4-7-9-12-13-14-15/m15-89-dinamarca-paises-baixos.md)
+[89. DINAMARCA-PAÍSES BAIXOS](anexo-5-a-b-4-7-9-12-13-14-15/89-dinamarca-paises-baixos.md)
 
 [►M15 90.◄ DINAMARCA-ÁUSTRIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-90-dinamarca-austria.md)
 
@@ -856,7 +856,7 @@
 
 [►M15 112.◄ ALEMANHA-ÁUSTRIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-112-alemanha-austria.md)
 
-[►M15 113.◄ ALEMANHA-POLÓNIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-113-alemanha-polonia.md)
+[113. ALEMANHA-POLÓNIA](anexo-5-a-b-4-7-9-12-13-14-15/113-alemanha-polonia.md)
 
 [►M15 114.◄ ALEMANHA-PORTUGAL](anexo-5-a-b-4-7-9-12-13-14-15/m15-114-alemanha-portugal.md)
 
@@ -1540,10 +1540,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f73e0b0a-c907-4e7a-ac1b-bcc24d3900bb.0016.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

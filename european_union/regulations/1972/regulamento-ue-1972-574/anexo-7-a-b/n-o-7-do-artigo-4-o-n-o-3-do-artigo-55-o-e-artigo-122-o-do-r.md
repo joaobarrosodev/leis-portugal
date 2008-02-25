@@ -2,8 +2,8 @@
 
 | A. BÉLGICA: | Nenhum |  |
 | --- | --- | --- |
-| [▼M15](http://publications.europa.eu/resource/celex/32006R1791) |  |  |
-| B. BULGÁRIA: | Булбанк (Bulbank), София |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32008R0101) |  |  |
+| B. BULGÁRIA: | Българска Народна Банка (Bulgarian National Bank), Sófia. |  |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) C. REPÚBLICA CHECA: **◄** | Česká národní banka (Banco Nacional Checo), Praga |  |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |  |

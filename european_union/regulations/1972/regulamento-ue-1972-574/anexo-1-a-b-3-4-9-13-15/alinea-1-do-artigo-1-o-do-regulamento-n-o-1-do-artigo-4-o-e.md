@@ -68,11 +68,11 @@
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) R. PAÍSES BAIXOS: **◄** | 1. Minister van Sociale Zaken en Werkgelegenheid, (Ministro dos Assuntos Sociais e do Emprego), Haia |
 | [**►M13**](http://publications.europa.eu/resource/celex/32006R0207) 2. Minister van Volksgezondheid, Welzijn en Sport (ministro da Saúde Pública, do Bem-Estar e do Desporto), Haia **◄** |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32006R0207) |  |
-| [**►M15**](http://publications.europa.eu/resource/celex/32006R1791) S. ÁUSTRIA: **◄** | 1. Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz (ministro federal da Segurança Social, das Gerações e da Defesa do Consumidor), Viena |
-| 2. Bundesminister für Wirtschaft und Arbeit (ministro federal da Economia e do Trabalho), Viena |  |
-| 3. Bundesministerium für Gesundheit und Frauen (ministro federal da Saúde e das Mulheres), Viena |  |
-| 4. Regimes especiais de funcionários públicos: Bundeskanzler (chanceler federal), Viena, ou Governo competente do Estado federado |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32008R0101) |  |
+| S. ÁUSTRIA | 1. Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz (ministro federal da Segurança Social e da Defesa do Consumidor), Viena. |
+| 2. Bundesminister für Wirtschaft und Arbeit (ministro federal da Economia e do Trabalho), Viena. |  |
+| 3. Bundesminister für Gesundheit, Familie und Jugend (ministro federal da Saúde, da Família e da Juventude), Viena. |  |
+| 4. Regimes especiais de funcionários públicos: Bundeskanzler (chanceler federal), Viena, ou Governo competente do Estado federado. |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | T. POLÓNIA: | 1. Minister Pracy i Polityki Społecznej (Ministro do Trabalho e da Política Social), Varsóvia. |
 | 2. Minister Zdrowia (Ministro da Saúde), Varsóvia. |  |
