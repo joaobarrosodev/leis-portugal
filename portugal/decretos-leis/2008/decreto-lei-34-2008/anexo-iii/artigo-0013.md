@@ -1,0 +1,19 @@
+###### Artigo 13.º — Responsáveis passivos
+
+1 - A taxa de justiça é paga nos termos fixados no Código de Processo Civil, aplicando-se as respectivas normas, subsidiariamente, aos processos criminais e contra-ordenacionais, administrativos e fiscais e aos processos que devam correr no Tribunal Constitucional.
+
+2 - A taxa de justiça é paga integralmente e de uma só vez por cada parte ou sujeito processual, salvo disposição em contrário resultante da legislação relativa ao apoio judiciário.
+
+3 - Nas acções propostas por sociedades comerciais que tenham dado entrada em qualquer tribunal, no ano anterior, a 200 ou mais acções, procedimentos ou execuções, a taxa de justiça é fixada, para a sociedade, de acordo com a tabela i-C.
+
+4 - O volume de pendências referido no número anterior é correspondente ao número de acções, procedimentos ou execuções entradas até 31 de Dezembro do ano anterior.
+
+5 - Sempre que o sujeito passivo seja uma sociedade comercial, o funcionário confirma, mediante pesquisa no sistema informático, se é aplicável o disposto no n.º 3, notificando-se o sujeito passivo para, em 10 dias, proceder ao pagamento do remanescente, sob pena de não se considerar paga a taxa de justiça.
+
+6 - A taxa de justiça é fixada nos termos da tabela i-B para:
+
+a) As partes coligadas;
+
+b) O interveniente que faça seus os articulados da parte a que se associe;
+
+c) Os assistentes em processo civil, administrativo e tributário.
