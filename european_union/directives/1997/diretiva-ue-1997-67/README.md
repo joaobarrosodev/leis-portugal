@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-01-21 | Directiva 97/67/CE do Parlamento Europeu e do Conselho de 15 de Dezembro de 1997 |
+| 2008-02-27 | M1 e mais 2 atos |

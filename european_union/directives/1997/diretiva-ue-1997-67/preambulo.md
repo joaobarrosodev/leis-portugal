@@ -1,24 +1,24 @@
-**Directiva 97/67/CE do Parlamento Europeu e do Conselho de 15 de Dezembro de 1997 relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço** *Jornal Oficial nº L 015 de 21/01/1998 p. 0014 - 0025*
+de 15 de Dezembro de 1997
 
-DIRECTIVA 97/67/CE DO PARLAMENTO EUROPEU E DO CONSELHO de 15 de Dezembro de 1997 relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço
+relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o nº 2 do seu artigo 57º e os artigos 66º e 100ºA,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 57.º e os artigos 66.º e 100.ºA,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões (3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0003)),
 
-Tendo em conta a resolução do Parlamento Europeu, de 22 de Janeiro de 1993, relativa ao Livro Verde sobre o desenvolvimento do mercado único dos serviços postais (4),
+Tendo em conta a resolução do Parlamento Europeu, de 22 de Janeiro de 1993, relativa ao Livro Verde sobre o desenvolvimento do mercado único dos serviços postais ([^4^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0004)),
 
-Tendo em conta a resolução do Conselho, de 7 de Fevereiro de 1994, sobre o desenvolvimento dos serviços postais comunitários (5),
+Tendo em conta a resolução do Conselho, de 7 de Fevereiro de 1994, sobre o desenvolvimento dos serviços postais comunitários ([^5^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0005)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºB do Tratado, em função do projecto comum aprovado em 7 de Novembro de 1997 pelo Comité de Conciliação (6),
+Deliberando nos termos do procedimento previsto no artigo 189.ºB do Tratado, em função do projecto comum aprovado em 7 de Novembro de 1997 pelo Comité de Conciliação ([^6^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0006)),
 
-(1) Considerando que nos termos do artigo 7ºA do Tratado devem ser tomadas medidas destinadas a estabelecer o mercado interno; que esse mercado compreende um espaço sem fronteiras internas no qual a livre circulação das mercadorias, das pessoas, dos serviços e dos capitais é assegurada;
+(1) Considerando que nos termos do artigo 7.ºA do Tratado devem ser tomadas medidas destinadas a estabelecer o mercado interno; que esse mercado compreende um espaço sem fronteiras internas no qual a livre circulação das mercadorias, das pessoas, dos serviços e dos capitais é assegurada;
 
 (2) Considerando que o estabelecimento do mercado interno no sector postal é de comprovada importância para a coesão económica e social da Comunidade, uma vez que os serviços postais são um instrumento essencial de comunicação e de comércio;
 
@@ -84,7 +84,7 @@ Deliberando nos termos do procedimento previsto no artigo 189ºB do Tratado, em 
 
 (33) Considerando que o respeito dessas normas deve ser fiscalizado regularmente de forma independente e numa base harmonizada; que os utilizadores deverão ter direito a serem informados dos resultados dessa fiscalização e que os Estados-membros devem assegurar que sejam tomadas medidas de correcção caso esses resultados demonstrem que as normas não estão a ser cumpridas;
 
-(34) Considerando que a Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores (7), se aplica aos operadores postais;
+(34) Considerando que a Directiva 93/13/CEE do Conselho, de 5 de Abril de 1993, relativa às cláusulas abusivas nos contratos celebrados com os consumidores ([^7^](http://publications.europa.eu/resource/cellar/7f2a3ce9-380d-4671-8651-f95695a9ebad.0019.03/DOC_1#E0007)), se aplica aos operadores postais;
 
 (35) Considerando que a necessidade de melhoria da qualidade de serviço exige a resolução rápida e eficaz de litígios; que, como complemento das vias de recurso abertas pelo direito nacional ou comunitário, se deve estabelecer um processo de tratamento de reclamações que seja transparente, simples e pouco dispendioso e que permita fazer intervir todas as partes interessadas;
 

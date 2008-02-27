@@ -1,3 +1,3 @@
-###### Artigo 11º
+###### Artigo 11.º
 
-O Parlamento Europeu e o Conselho, deliberando sob proposta da Comissão e com base no nº 2 do artigo 57º e nos artigos 66º e 100ºA do Tratado, devem adoptar as medidas de harmonização necessárias que assegurem aos utilizadores e ao prestador ou prestadores do serviço universal o acesso à rede postal pública em condições transparentes e não discriminatórias.
+O Parlamento Europeu e o Conselho, deliberando sob proposta da Comissão e com base no n.º 2 do artigo 47.º e nos artigos 55.º e 95.º do Tratado, devem adoptar as medidas de harmonização necessárias para assegurar aos utilizadores e ao prestador ou prestadores do serviço postal o acesso à rede postal em condições transparentes e não discriminatórias.
