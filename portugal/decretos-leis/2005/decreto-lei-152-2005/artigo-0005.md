@@ -1,35 +1,59 @@
 ###### Artigo 5.º — Qualificações mínimas
 
-1 - Os técnicos são qualificados para intervenções em equipamentos de refrigeração e de ar condicionado e bombas de calor consoante as respectivas habilitações académicas e ou profissionais, bem como a experiência profissional demonstrada, nos grupos A ou B nos termos seguintes:
+1 - Os técnicos são qualificados para intervenções de trasfega, reciclagem, valorização e destruição das substâncias que empobrecem a camada de ozono, para as intervenções de recuperação para reciclagem, valorização e destruição, dessas substâncias contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, bem como para as intervenções de manutenção, reparação e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias, nos grupos A, B ou C, nos seguintes termos:
 
-a) O técnico qualificado do grupo A deve possuir uma das seguintes habilitações académicas:
+a) O técnico qualificado do grupo A deve possuir um dos seguintes requisitos:
 
-i) Licenciatura em Engenharia, com especialização em Climatização, reconhecida pela Ordem dos Engenheiros;
+i) Engenheiro, com actividade profissional relevante e continuada em climatização ou refrigeração nos últimos cinco anos reconhecida pela Ordem dos Engenheiros;
 
-ii) Licenciatura em Engenharia, com actividade profissional em climatização ou refrigeração nos últimos cinco anos, reconhecida pela Ordem dos Engenheiros;
+ii) Engenheiro técnico, com actividade profissional relevante e continuada em climatização ou refrigeração nos últimos cinco anos reconhecida pela Associação Nacional dos Engenheiros Técnicos;
 
-iii) Bacharelato em Engenharia, com actividade profissional em climatização ou refrigeração nos últimos cinco anos, reconhecida pela Associação Nacional dos Engenheiros Técnicos;
+b) O técnico qualificado do grupo B deve possuir, no mínimo, dois anos de experiência profissional relevante e continuada em sistemas de climatização ou refrigeração, adquirida nos últimos cinco anos e uma qualificação de nível 3, obtida pela via da formação ou do reconhecimento, validação e certificação de competências (RVCC), relativa a uma das seguintes saídas profissionais:
 
-b) O técnico qualificado do grupo A deve ainda estar inscrito na Ordem dos Engenheiros, no caso das subalíneas i) e ii) da alínea anterior, ou na Associação Nacional dos Engenheiros Técnicos, no caso da subalínea iii) da alínea anterior;
+i) Técnico mecânico de frio e climatização;
 
-c) O técnico qualificado do grupo B deve possuir um dos seguintes cursos profissionais do nível 3:
+ii) Técnico de frio e climatização;
 
-i) Curso profissional de técnico de mecânico de frio e climatização;
+iii) Técnico de refrigeração e climatização;
 
-ii) Curso profissional de técnico de electromecânica de refrigeração/ar condicionado;
+iv) Técnico de climatização;
 
-iii) Curso profissional de técnico de frio e climatização.
+v) Técnico de refrigeração;
 
-2 - São ainda qualificados para intervir em sistemas de protecção contra incêndios e extintores os técnicos que possuam os seguintes requisitos de qualificação cumulativos:
+c) O técnico qualificado do grupo C deve possuir, no mínimo, dois anos de experiência profissional relevante e continuada em sistemas de climatização ou refrigeração, adquirida nos últimos cinco anos e uma qualificação de nível 2, obtida pela via da formação ou do reconhecimento, validação e certificação de competências (RVCC), relativa a uma das seguintes saídas profissionais:
 
-a) Escolaridade mínima obrigatória;
+i) Electromecânico de refrigeração e climatização;
 
-b) Frequência e aproveitamento em curso de formação específica em manutenção de sistemas de protecção contra incêndios e extintores;
+ii) Electromecânico de refrigeração;
 
-c) Experiência de três anos em manutenção de sistemas de protecção contra incêndios e extintores.
+iii) Electromecânico de climatização;
 
-3 - Na falta de curso de formação a que se refere a alínea c) do n.º 1, é admitida a qualificação no grupo B a técnicos com experiência profissional efectiva nos últimos cinco anos, devidamente comprovada com a aprovação em exame teórico-prático, após análise dos seus curricula por uma comissão constituída por um representante do Instituto do Ambiente, que preside, um representante do Instituto do Emprego e Formação Profissional, I. P., e um representante das associações profissionais do sector, a constituir no prazo de dois meses a partir da entrada em vigor do presente diploma.
+iv) Electromecânico de frio industrial;
 
-4 - Na falta do curso de formação referido na alínea b) do n.º 2, é admitida a qualificação a técnicos com experiência profissional efectiva nos últimos cinco anos, devidamente comprovada com a aprovação em exame teórico-prático, após análise dos seus curricula por uma comissão constituída nos termos definidos no número anterior.
+v) Montador de máquinas de refrigeração e climatização.
+
+2 - São ainda qualificados para intervir em sistemas fixos de protecção contra incêndios ou extintores os técnicos, dos grupos D ou E, nos termos seguintes:
+
+a) O técnico qualificado do grupo D deve possuir os seguintes requisitos de qualificação cumulativos:
+
+i) Escolaridade mínima obrigatória;
+
+ii) Frequência e aproveitamento em curso de formação específica em manutenção de sistemas fixos de protecção contra incêndios;
+
+iii) Experiência de três anos relevante e continuada adquirida nos últimos cinco anos em manutenção de sistemas fixos de protecção contra incêndios;
+
+b) O técnico qualificado do grupo E deve possuir os seguintes requisitos de qualificação cumulativos:
+
+i) Escolaridade mínima obrigatória;
+
+ii) Frequência e aproveitamento em curso de formação específica em manutenção de extintores;
+
+iii) Experiência de três anos relevante e continuada adquirida nos últimos cinco anos em manutenção de extintores.
+
+3 - Na falta dos requisitos previstos na alínea a) do n.º 1, ou de curso de formação e condições previstas nas alíneas b) e c) do mesmo número, é admitida a qualificação no grupo A, B ou C, respectivamente, a outros licenciados no caso do grupo A ou a técnicos nos casos dos grupos B ou C, todos com experiência profissional relevante e continuada em sistemas de climatização e refrigeração adquirida nos últimos cinco anos, comprovada com a aprovação em exame teórico-prático e análise dos seus curricula, por uma comissão tripartida constituída por um representante da Agência Portuguesa do Ambiente, adiante abreviadamente designada APA, que preside, um representante do Instituto do Emprego e Formação Profissional (IEFP), I. P., e um representante das Associações Sectoriais de Aquecimento, Ventilação e Ar Condicionado (AVAC), designada por Comissão para o Sector da Refrigeração e Ar Condicionado (CRAC).
+
+4 - Na falta dos cursos de formação referidos nas subalíneas ii) das alíneas a) e b) do n.º 2, é admitida a qualificação a técnicos com experiência profissional relevante e continuada em manutenção de sistemas de protecção contra incêndios e extintores nos últimos cinco anos, comprovada com a aprovação em exame teórico-prático e análise dos seus curricula por uma comissão tripartida constituída por um representante da APA, que preside, um representante do IEFP, I. P., e um representante das associações sectoriais representantes das empresas que intervêm em sistemas de protecção contra incêndios e extintores, adiante designada por Comissão para o Sector da Extinção de Incêndios (CEI).
 
 5 - O disposto nos n.os 3 e 4 é aplicável durante um prazo de três anos após a entrada em vigor do presente diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 35/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445), em vigor a partir de 2008-02-28

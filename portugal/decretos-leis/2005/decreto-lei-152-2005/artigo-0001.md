@@ -2,6 +2,8 @@
 
 1 - O presente diploma visa regulamentar as operações de recuperação para reciclagem, valorização e destruição de substâncias que empobrecem a camada de ozono contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores e equipamentos que contenham solventes, bem como as operações de manutenção e de assistência desses mesmos equipamentos, incluindo a detecção de eventuais fugas das referidas substâncias, nos termos dos artigos 16.º e 17.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R2037" title="Link para Regulamento da Comunidade Europeia">2037/2000</a>, do Parlamento Europeu e do Conselho, de 29 de Junho.
 
-2 - O presente diploma define igualmente os requisitos de qualificações mínimas do pessoal envolvido nas operações referidas no número anterior, bem como nas operações de reciclagem, valorização e destruição das substâncias regulamentadas.
+2 - O presente decreto-lei define igualmente os requisitos de qualificações mínimas do pessoal envolvido nas operações referidas no número anterior, bem como nas operações de trasfega, reciclagem, valorização e destruição das substâncias regulamentadas.
 
 3 - O presente diploma discrimina ainda as obrigações dos proprietários e ou detentores, dos técnicos qualificados e dos operadores de gestão de resíduos intervenientes no ciclo de vida dos equipamentos que contêm as substâncias regulamentadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 35/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445), em vigor a partir de 2008-02-28

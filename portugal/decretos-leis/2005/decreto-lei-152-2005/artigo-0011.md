@@ -1,31 +1,43 @@
 ###### Artigo 11.º — Fiscalização, contra-ordenações e sanções
 
-1 - Sem prejuízo das contra-ordenações previstas no artigo 8.º do Decreto-Lei n.º 119/2002, de 20 de Abril, bem como nos diplomas legais de gestão de resíduos aplicáveis, constitui contra-ordenação punível com coima de (euro) 1250 a (euro) 3740, quando praticada por pessoas singulares, e de (euro) 2500 a (euro) 44890, quando praticada por pessoas colectivas:
+1 - Sem prejuízo das contra-ordenações previstas no artigo 8.º do Decreto-Lei n.º 119/2002, de 20 de Abril, bem como nos diplomas legais de gestão de resíduos aplicáveis, constitui contra-ordenação ambiental grave:
 
 a) A violação da obrigação de recuperação, para efeitos de reciclagem, valorização ou destruição das substâncias regulamentadas contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores, durante as operações de assistência ou manutenção ou antes das operações de desmantelamento ou destruição definitiva do equipamento em fim de vida, através de tecnologias ecologicamente aceitáveis;
 
 b) A realização de operações de recuperação, reciclagem, valorização e destruição das substâncias regulamentadas contidas em equipamentos de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores por técnicos não qualificados;
 
-c) As intervenções em equipamentos de refrigeração e de ar condicionado e bombas de calor realizadas por técnicos sem as qualificações identificados no anexo I do presente diploma;
+c) As intervenções em equipamentos de refrigeração e de ar condicionado e bombas de calor realizadas por técnicos sem as qualificações identificadas na alínea a) do anexo i;
 
 d) As intervenções em equipamentos de refrigeração e de ar condicionado e bombas de calor realizadas sem observância da norma EN 378;
 
-e) As intervenções em sistemas de protecção contra incêndios e extintores efectuadas por técnicos sem a qualificação exigida no n.º 2 do artigo 5.º do presente diploma;
+e) As intervenções em sistemas de protecção contra incêndios e extintores realizadas por técnicos sem as qualificações identificadas na alínea b) do anexo i;
 
 f) As intervenções em sistemas de protecção contra incêndios e extintores efectuadas sem observância das normas NPEN 3-7, NPEN 27201 e NP 4413;
 
-g) O não preenchimento da ficha de intervenção a que se refere o n.º 3 do artigo 8.º;
+g) A não adopção das medidas viáveis para evitar ou minimizar as fugas das substâncias regulamentadas;
 
-h) O não envio das fichas de intervenção ao Instituto do Ambiente, conforme exigível nos termos do n.º 4 do artigo 8.º;
+h) A violação das obrigações impostas pelo n.º 1 do artigo 9.º ao proprietário e ou detentor de um equipamento de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores;
 
-i) A não adopção das medidas viáveis para evitar ou minimizar as fugas das substâncias regulamentadas;
+i) A violação da obrigação imposta pelo n.º 2 do artigo 9.º ao técnico qualificado;
 
-j) A violação das obrigações impostas pelo n.º 1 do artigo 9.º ao proprietário e ou detentor de um equipamento de refrigeração e de ar condicionado, bombas de calor, sistemas de protecção contra incêndios e extintores;
+j) A violação das obrigações impostas pelo n.º 3 do artigo 9.º aos operadores de gestão de resíduos, enquanto detentores de equipamentos em fim de vida que contêm as substâncias regulamentadas;
 
-l) A violação da obrigação imposta pelo n.º 2 do artigo 9.º ao técnico qualificado;
+l) Não observância pelos respectivos intervenientes das soluções técnicas aplicáveis constantes do anexo iv.
 
-m) A violação das obrigações impostas pelo n.º 3 do artigo 9.º aos operadores de gestão de resíduos, enquanto detentores de equipamentos em fim de vida que contêm as substâncias regulamentadas;
+2 - Constitui contra-ordenação ambiental leve:
 
-n) Não observância pelos respectivos intervenientes das soluções técnicas aplicáveis constantes do anexo IV.
+a) O não preenchimento da ficha de intervenção a que se refere o n.º 3 do artigo 8.º;
 
-2 - À fiscalização, processamento, aplicação e afectação do produto das coimas relativas às contra-ordenações previstas no número anterior são aplicáveis os artigos 7.º, 9.º e 10.º do Decreto-Lei n.º 119/2002, de 20 de Abril, respectivamente.
+b) A não entrega das fichas de intervenção conforme exigível nos termos do n.º 4 do artigo 8.º
+
+3 - A tentativa e a negligência são puníveis.
+
+4 - À fiscalização, processamento e aplicação das coimas relativas às contra-ordenações previstas no presente artigo são aplicáveis os artigos 7.º e 9.º do Decreto-Lei n.º 119/2002, de 20 de Abril, respectivamente.
+
+5 - Sempre que a gravidade da infracção o justifique, pode a autoridade competente, simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de Agosto.
+
+6 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática de infracções graves previstas no n.º 1, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+
+7 - A autoridade administrativa pode ainda, sempre que necessário, determinar a apreensão provisória de bens e documentos, nos termos previstos no artigo 42.º da Lei n.º 50/2006, de 29 de Agosto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 35/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445), em vigor a partir de 2008-02-28

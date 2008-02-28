@@ -20,4 +20,6 @@ b) Assegurar a correcta gestão dos resíduos contendo as substâncias regulamen
 
 4 - Todos os intervenientes no circuito de gestão referido nos números anteriores asseguram de forma partilhada a gestão dos resíduos constituídos pelas substâncias regulamentadas e devem adoptar as soluções técnicas que constam do anexo IV do presente diploma, do qual faz parte integrante, aplicáveis ao estádio do seu nível de intervenção e grau de responsabilização.
 
-5 - No âmbito do presente diploma, em matéria de gestão de resíduos é competente o Instituto dos Resíduos.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 35/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445), em vigor a partir de 2008-02-28
