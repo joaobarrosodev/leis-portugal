@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-10-14 | Decreto-Lei n.º 465/80 |
+| 2008-03-01 | Lei n.º 12-A/2008 |
