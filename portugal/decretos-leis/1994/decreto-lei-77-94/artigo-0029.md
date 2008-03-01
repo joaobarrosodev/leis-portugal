@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Transição de pessoal
 
-Para efeitos de aplicação das regras relativas à transição de pessoal, contidas nos diplomas que aprovem a reestruturação orgânica de serviços e organismos do Estado, o provimento do pessoal nos novos quadros faz-se por lista nominativa aprovada pelo membro do Governo competente.
+(Revogado.)
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), publicado em 2008-02-27.
