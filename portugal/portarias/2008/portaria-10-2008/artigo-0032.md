@@ -6,4 +6,6 @@
 
 3 - A comissão tem por competência a apresentação de relatórios anuais de monitorização do sistema de acesso ao direito, bem como apresentar propostas de aperfeiçoamento do sistema.
 
-4 - O primeiro relatório de monitorização, acompanhado de propostas de aperfeiçoamento do sistema, deve ser apresentado ao membro do Governo responsável pela área da justiça até 2 de Março de 2009.
+4 - O primeiro relatório de monitorização, acompanhado de propostas de aperfeiçoamento do sistema, deve ser apresentado ao membro do Governo responsável pela área da justiça até ao dia 1 de Setembro de 2009.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01

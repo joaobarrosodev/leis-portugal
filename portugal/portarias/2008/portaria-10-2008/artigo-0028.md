@@ -4,18 +4,18 @@
 
 2 - Para efeitos do disposto no número anterior, os factos determinantes da compensação são os seguintes:
 
-a) Na compensação com carácter periódico, o decurso dos prazos previstos no n.º 1 do artigo 25.º e no n.º 2 do artigo 26.º;
+a) No caso previsto na alínea a) do n.º 3 do artigo 25.º, a atribuição de um lote de processos;
 
-b) No caso previsto na alínea e) do n.º 1 do artigo 25.º, o trânsito em julgado ou a constituição de mandatário, consoante os casos;
+b) No caso previsto na alínea b) do n.º 3 e no n.º 6 do artigo 25.º, o trânsito em julgado ou a constituição de mandatário;
 
-c) Na situação referida na alínea a) do n.º 3 do artigo 25.º, o trânsito em julgado de cada processo;
+c) No caso previsto na alínea c) do n.º 3 do artigo 25.º, a entrada de um novo processo no lote;
 
-d) Na situação referida na alínea b) do n.º 3 do artigo 25.º, a resolução do litígio;
+d) No caso previsto no n.º 1 do artigo 26.º, a realização da escala de prevenção com efectiva deslocação ao local da diligência;
 
-e) No caso previsto na alínea e) do n.º 1 do artigo 26.º, a realização da escala de prevenção com efectiva deslocação ao local da diligência;
+e) Na consulta jurídica, a sua realização.
 
-f) Na consulta jurídica, a sua realização.
+3 - O pagamento é sempre efectuado por via electrónica, tendo em conta a informação remetida pela Ordem dos Advogados ao IGFIJ, I. P.
 
-3 - O pagamento é sempre efectuado por via electrónica, tendo em conta a informação remetida pela Ordem dos Advogados ao IGFIJ, I. P., e confirmada pelas secretarias dos tribunais ou pelas entidades referidas no n.º 2 do artigo 3.º
+4 - O IGFIJ, I. P., pode realizar auditorias ao sistema de acesso ao direito e aos tribunais, bem como solicitar informação aos tribunais e às entidades referidas no n.º 2 do artigo 3.º, para efeitos de confirmação da informação remetida pela Ordem dos Advogados.
 
-4 - O IGFIJ, I. P., pode realizar auditorias ao sistema de acesso ao direito e aos tribunais.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01

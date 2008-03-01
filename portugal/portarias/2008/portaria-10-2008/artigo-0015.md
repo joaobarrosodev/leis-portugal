@@ -4,6 +4,8 @@
 
 2 - Exceptuam-se do disposto no número anterior as situações em que haja lugar a integral substituição do profissional forense a quem foi atribuído um dos lotes referidos no n.º 2 do artigo 18.º por outro participante do sistema.
 
-3 - Compete à Ordem dos Advogados a determinação dos termos em que se deve processar a integral substituição num lote referida no número anterior.
+3 - Compete à Ordem dos Advogados a determinação dos termos em que se deve processar a integral substituição num lote referida no número anterior, bem como a forma de repartição entre os profissionais forenses das quantias entregues.
 
-4 - A integral substituição do profissional forense a quem foi atribuído um lote de processos implica o reinício da contagem dos prazos relevantes para efeitos de verificação do facto determinante da compensação.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01

@@ -12,4 +12,8 @@
 
 6 - Apenas são contabilizadas para efeitos de preenchimento dos lotes as escalas de prevenção em que tenha ocorrido efectiva deslocação ao local de realização da diligência.
 
-7 - Para todos os efeitos, é contabilizada em duplicado a escala de prevenção que, em virtude do número de diligências ou da particular complexidade de uma ou de algumas delas, implique a permanência no local das diligências por período superior a doze horas.
+7 - Para todos os efeitos, é contabilizada em duplicado a escala de prevenção que, em virtude do número de diligências ou da particular complexidade de uma ou de algumas delas, implique a permanência no local das diligências por período superior a seis horas.
+
+8 - Sem prejuízo do disposto no n.º 3 do artigo 26.º, a nomeação para as restantes diligências do processo, nos termos do n.º 5 do artigo 3.º, não obsta à contabilização dessa diligência para efeitos de preenchimento do lote de escalas de prevenção.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01

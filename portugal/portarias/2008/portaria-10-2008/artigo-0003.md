@@ -8,8 +8,18 @@ a) Pelo Ministério Público, através da secretaria ou dos seus serviços, e pe
 
 b) Pelo Ministério Público, através da secretaria ou dos seus serviços, nos casos previstos no n.º 3 do artigo 64.º e no n.º 2 do artigo 143.º do Código de Processo Penal.
 
-3 - A nomeação, efectuada nos termos deste artigo, deve ser comunicada à Ordem dos Advogados.
+3 - A nomeação, efectuada nos termos deste artigo, é sempre comunicada à Ordem dos Advogados.
 
-4 - A manutenção da nomeação referida nos números anteriores para as restantes diligências do processo depende de confirmação da mesma pela Ordem dos Advogados, tendo em conta a eventual inscrição do defensor em lote de processos, nos termos do artigo 22.º
+4 - (Revogado.)
 
-5 - Havendo mandatário constituído ou defensor nomeado, ou não se encontrando o defensor inscrito em lote de processos, a nomeação efectuada nos termos do n.º 1 é feita apenas para a diligência em causa.
+5 - A nomeação efectuada nos termos dos números anteriores é mantida para as restantes diligências do processo quando:
+
+a) Não exista mandatário constituído ou defensor nomeado, salvo se o arguido afirmar pretender constituir mandatário para as restantes diligências do processo;
+
+b) Exista defensor nomeado e este tenha faltado a diligência em que devesse estar presente.
+
+6 - A nomeação efectuada nas situações referidas na alínea b) do número anterior implica a substituição do defensor anteriormente nomeado, aplicando-se, com as necessárias adaptações, o disposto no n.º 3 do artigo 15.º
+
+7 - Havendo mandatário constituído, a nomeação efectuada nos termos do n.º 1 é feita apenas para a diligência em causa.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 210/2008 - Diário da República n.º 43/2008, Série I de 2008-02-29](https://diariodarepublica.pt/dr/detalhe/portaria/210-2008-247429), em vigor a partir de 2008-03-01, produz efeitos a partir de 2008-03-01
