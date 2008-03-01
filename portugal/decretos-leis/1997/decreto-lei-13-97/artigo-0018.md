@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Divulgação de concursos
 
-Todos os serviços e organismos da administração central deverão dar a conhecer à DGAP os concursos de ingresso e de acesso que pretendem abrir, devendo a DGAP disponibilizar essa informação, designadamente por afixação nos seus serviços, ao pessoal abrangido pelo presente diploma.
+(Revogado.)
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), publicado em 2008-02-27.
