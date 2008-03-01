@@ -10,4 +10,6 @@ b) Quando se trate de pessoal médico em regime de internato geral ou complement
 
 c) Para frequência de estágio de ingresso na carreira, salvo se o interessado já possuir nomeação definitiva.
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 > Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22

@@ -12,6 +12,8 @@
 
 6 - A transferência para outro serviço de funcionários nomeados em lugar a extinguir quando vagar faz-se mediante a criação de lugar, a extinguir quando vagar, no quadro de pessoal do serviço ou organismo do destino.
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 > Revogado pelo/a Artigo 49.º do/a [Lei n.º 53/2006 - Diário da República n.º 235/2006, Série I de 2006-12-07](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), em vigor a partir de 2006-12-08
 
 > Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22

@@ -12,4 +12,6 @@ b) Que sejam respeitados os requisitos habilitacionais de cada carreira;
 
 c) Que os índices correspondentes ao escalão 1 de cada categoria sejam iguais.
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 > Revogado pelo/a Artigo 49.º do/a [Lei n.º 53/2006 - Diário da República n.º 235/2006, Série I de 2006-12-07](https://diariodarepublica.pt/dr/detalhe/lei/53-2006-545575), em vigor a partir de 2006-12-08

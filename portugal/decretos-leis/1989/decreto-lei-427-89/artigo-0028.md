@@ -5,3 +5,5 @@
 2 - A relação jurídica de emprego dos funcionários e agentes pode ainda cessar por mútuo acordo entre o interessado e a Administração, mediante uma indemnização.
 
 3 - O pessoal abrangido pelo número anterior não pode ser admitido, a qualquer título e pelo prazo de dez anos, em serviços abrangidos pelo presente diploma.
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01

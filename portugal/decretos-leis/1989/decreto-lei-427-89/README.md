@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-07-22 | Decreto-Lei n.º 218/98 |
 | 2004-07-22 | Lei n.º 23/2004 |
 | 2006-12-08 | Lei n.º 53/2006 |
+| 2008-03-01 | Lei n.º 12-A/2008 |

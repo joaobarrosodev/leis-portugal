@@ -14,6 +14,8 @@
 
 7 - Para efeito do disposto no número anterior, consideram-se objecto do contrato as funções efectivamente exercidas.
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 > Revogado pelo/a Artigo 30.º do/a [Lei n.º 23/2004 - Diário da República n.º 145/2004, Série I-A de 2004-06-22](https://diariodarepublica.pt/dr/detalhe/lei/23-2004-272037), em vigor a partir de 2004-07-22
 
 > Alterado pelo/a [Decreto-Lei n.º 218/98 - Diário da República n.º 163/1998, Série I-A de 1998-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-1998-424686), em vigor a partir de 1998-07-22

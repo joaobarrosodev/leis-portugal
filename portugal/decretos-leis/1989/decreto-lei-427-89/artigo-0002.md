@@ -7,3 +7,5 @@
 3 - O presente diploma aplica-se à administração regional autónoma, podendo ser-lhe introduzidas adaptações em diploma próprio.
 
 4 - A aplicação do presente diploma à administração local faz-se por diploma próprio.
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01

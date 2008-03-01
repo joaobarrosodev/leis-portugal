@@ -15,3 +15,5 @@ c) Durante o período probatório, quando o funcionário a nomear em lugar de in
 4 - O serviço prestado em comissão de serviço releva no lugar de origem do nomeado, salvo no caso da alínea c) do n.º 1 se a nomeação em comissão de serviço se converter em definitiva, nos termos do n.º 2.
 
 5 - A conversão da nomeação em comissão de serviço em nomeação definitiva determina automaticamente a exoneração do lugar anterior.
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01

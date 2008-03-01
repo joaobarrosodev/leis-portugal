@@ -4,17 +4,25 @@
 
 ### Capítulo I — Objecto e âmbito
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
 
 ### Capítulo II — Constituição da relação jurídica de emprego
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 #### Secção I — Modalidades
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 3.º — Constituição](artigo-0003.md)
 
 #### Secção II — Nomeação
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 4.º — Noção e efeitos](artigo-0004.md)
 
@@ -27,6 +35,8 @@
 [Artigo 8.º — Forma da nomeação](artigo-0008.md)
 
 #### Secção III — Aceitação do nomeado
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 9.º — Aceitação](artigo-0009.md)
 
@@ -42,6 +52,8 @@
 
 ##### Subsecção I — Contrato administrativo de provimento
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 [Artigo 15.º — Noção e admissibilidade](artigo-0015.md)
 
 [Artigo 16.º — Forma e prazo](artigo-0016.md)
@@ -49,6 +61,8 @@
 [Artigo 17.º — Selecção de pessoal](artigo-0017.md)
 
 ##### Subsecção II — Contrato de trabalho a termo certo
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 18.º — Admissibilidade](artigo-0018.md)
 
@@ -59,6 +73,8 @@
 [Artigo 21.º — Limites à celebração](artigo-0021.md)
 
 ### Capítulo III — Modificação da relação jurídica de emprego
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 22.º — Modificação da relação](artigo-0022.md)
 
@@ -74,6 +90,8 @@
 
 ### Capítulo IV — Extinção da relação de emprego
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 [Artigo 28.º — Causas de extinção aplicáveis a funcionários e agentes](artigo-0028.md)
 
 [Artigo 29.º — Causas de extinção aplicáveis a funcionários](artigo-0029.md)
@@ -82,11 +100,15 @@
 
 ### Capítulo V — Acumulação de funções
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 [Artigo 31.º — Acumulação de funções](artigo-0031.md)
 
 [Artigo 32.º — Acumulação de funções privadas](artigo-0032.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
 
 [Artigo 33.º — Actos sujeitos a fiscalização](artigo-0033.md)
 

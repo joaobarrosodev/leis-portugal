@@ -23,3 +23,5 @@ b) A nomeação após frequência de estágio de duração igual ou superior a u
 9 - No caso de a nomeação ocorrer na sequência de recrutamento excepcional, a nomeação é provisória e converte-se em definitiva, independentemente de quaisquer formalidades, após o decurso de um período probatório com a duração de seis meses.
 
 10 - Sem prejuízo do regime de estágio, o funcionário que durante o período probatório não revelar aptidão para o desempenho de funções pode ser exonerado a todo o tempo, por despacho da entidade que o tiver nomeado.
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01

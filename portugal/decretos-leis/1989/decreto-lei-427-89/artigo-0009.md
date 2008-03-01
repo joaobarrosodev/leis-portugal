@@ -11,3 +11,5 @@
 Eu, abaixo assinado, afirmo solenemente pela minha honra que cumprirei com lealdade as funções que me são confiadas.
 
 5 - A aceitação, designadamente na forma de posse, é titulada pelo respectivo termo, de modelo a aprovar por portaria do membro do Governo responsável pela área da modernização administrativa.
+
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01

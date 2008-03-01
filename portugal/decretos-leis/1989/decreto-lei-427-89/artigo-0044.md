@@ -10,4 +10,6 @@
 
 5 - O disposto nos artigos 6.º, 7.º e 35.º não prejudica os períodos probatórios de duração superior a um ano fixados em leis especiais, aplicando-se-lhes a disciplina daqueles preceitos, com as necessárias adaptações.
 
+> Revogado pelo/a Artigo 116.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, 1º Suplemento, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2008-03-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 407/91 - Diário da República n.º 239/1991, Série I-A de 1991-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/407-1991-288873), em vigor a partir de 1991-10-22
