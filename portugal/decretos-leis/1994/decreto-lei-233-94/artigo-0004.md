@@ -16,9 +16,9 @@ a) ...
 
 b) ...
 
-Art. 2.º - 1 - Compete aos dirigentes máximos dos serviços e organismos públicos, no despacho de autorização de abertura do concurso para admissão a estágio para lugares de ingresso nas carreiras técnica superior e técnica, especificar as áreas de formação consideradas adequadas ao exercício das funções correspondentes aos lugares a prover.
+Art. 2.º - (Revogado.)
 
-2 - A especificação referida no número anterior deve constar do aviso de abertura do concurso respectivo.
+> Alterado pelo/a [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), publicado em 2008-02-27.
 
 Visto e aprovado em Conselho de Ministros de 21 de Julho de 1994. - Aníbal António Cavaco Silva - Eduardo de Almeida Catroga.
 
