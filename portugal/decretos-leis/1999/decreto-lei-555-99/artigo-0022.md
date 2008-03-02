@@ -1,19 +1,15 @@
-###### Artigo 22.º — Discussão pública
+###### Artigo 22.º — Consulta pública
 
-1 - A aprovação pela câmara municipal do pedido de licenciamento de operação de loteamento é precedida de um período de discussão pública a efectuar nos termos do disposto no artigo 77.º do Decreto-Lei n.º 380/99, de 22 de Setembro, sem prejuízo do disposto nos números seguintes.
+1 - Os municípios podem determinar, através de regulamento municipal, a prévia sujeição a discussão pública do licenciamento de operações de loteamento com significativa relevância urbanística.
 
-2 - Mediante regulamento municipal podem ser dispensadas de discussão pública as operações de loteamento que não excedam nenhum dos seguintes limites:
+2 - A consulta prevista no número anterior tem sempre lugar quando a operação de loteamento exceda algum dos seguintes limites:
 
 a) 4 ha;
 
 b) 100 fogos;
 
-c) 10% da população do aglomerado urbano em que se insere a pretensão.
+c) 10 % da população do aglomerado urbano em que se insere a pretensão.
 
-3 - A discussão pública é anunciada com uma antecedência mínima de 8 dias a contar da data da recepção do último dos pareceres, autorizações ou aprovações emitidos pelas entidades exteriores ao município ou do termo do prazo para a sua emissão não podendo a sua duração ser inferior a 15 dias.
-
-4 - A discussão pública tem por objecto o projecto de loteamento, que deve ser acompanhado da informação técnica elaborada pelos serviços municipais, bem como dos pareceres, autorizações ou aprovações emitidos pelas entidades exteriores ao município.
-
-5 - Os planos municipais de ordenamento do território podem sujeitar a prévia discussão pública o licenciamento de operações urbanísticas de significativa relevância urbanística.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

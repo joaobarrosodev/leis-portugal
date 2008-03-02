@@ -4,8 +4,10 @@
 
 2 - Decorrido o prazo referido no número anterior sem que aqueles trabalhos se encontrem integralmente realizados, a obra permanece embargada até ser proferida uma decisão que defina a sua situação jurídica com carácter definitivo.
 
-3 - Tratando-se de obras de urbanização ou de outras obras indispensáveis para assegurar a protecção de interesses de terceiros ou o correcto ordenamento urbano, a câmara municipal pode promover a realização dos trabalhos de correcção ou alteração por conta do titular da licença ou autorização, nos termos dos artigos 107.º e 108.º
+3 - Tratando-se de obras de urbanização ou de outras obras indispensáveis para assegurar a protecção de interesses de terceiros ou o correcto ordenamento urbano, a câmara municipal pode promover a realização dos trabalhos de correcção ou alteração por conta do titular da licença ou do apresentante da comunicação prévia, nos termos dos artigos 107.º e 108.º
 
-4 - A ordem de realização de trabalhos de correcção ou alteração suspende o prazo que estiver fixado no respectivo alvará de licença ou autorização pelo período estabelecido nos termos do n.º 1.
+4 - A ordem de realização de trabalhos de correcção ou alteração suspende o prazo que estiver fixado no respectivo alvará de licença ou estabelecido na comunicação prévia pelo período estabelecido nos termos do n.º 1.
 
-5 - O prazo referido no n.º 1 interrompe-se com a apresentação de um pedido de alteração à licença ou autorização, nos termos, respectivamente, dos artigos 27.º e 33.º
+5 - O prazo referido no n.º 1 interrompe-se com a apresentação de pedido de alteração à licença ou comunicação prévia, nos termos, respectivamente, dos artigos 27.º e 35.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

@@ -14,11 +14,13 @@
 
 #### Secção I — Âmbito e competência
 
-[Artigo 4.º — Licenças e autorizações administrativas](artigo-0004.md)
+[Artigo 4.º — Licença](artigo-0004.md)
 
 [Artigo 5.º — Competência](artigo-0005.md)
 
-[Artigo 6.º — Isenção e dispensa de licença ou autorização](artigo-0006.md)
+[Artigo 6.º — Isenção de licença](artigo-0006.md)
+
+[Artigo 6.º-A — Obras de escassa relevância urbanística](artigo-0006-a.md)
 
 [Artigo 7.º — Operações urbanísticas promovidas pela Administração Pública](artigo-0007.md)
 
@@ -28,6 +30,8 @@
 
 [Artigo 8.º — Procedimento](artigo-0008.md)
 
+[Artigo 8.º-A — Sistema informático](artigo-0008-a.md)
+
 [Artigo 9.º — Requerimento e instrução](artigo-0009.md)
 
 [Artigo 10.º — Termo de responsabilidade](artigo-0010.md)
@@ -36,7 +40,13 @@
 
 [Artigo 12.º — Publicidade do pedido](artigo-0012.md)
 
-[Artigo 13.º — Suspensão do procedimento](artigo-0013.md)
+[Artigo 12.º-A — Suspensão do procedimento](artigo-0012-a.md)
+
+[Artigo 13.º — Consulta a entidades externas](artigo-0013.md)
+
+[Artigo 13.º-A — Parecer, aprovação ou autorização de localização](artigo-0013-a.md)
+
+[Artigo 13.º-B — Consultas prévias](artigo-0013-b.md)
 
 ##### Subsecção II — Informação prévia
 
@@ -58,7 +68,7 @@
 
 [Artigo 21.º — Apreciação dos projectos de loteamento, obras de urbanização e trabalhos de remodelação de terrenos](artigo-0021.md)
 
-[Artigo 22.º — Discussão pública](artigo-0022.md)
+[Artigo 22.º — Consulta pública](artigo-0022.md)
 
 [Artigo 23.º — Deliberação final](artigo-0023.md)
 
@@ -71,6 +81,8 @@
 [Artigo 27.º — Alterações à licença](artigo-0027.md)
 
 ##### Subsecção IV — Autorização
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 [Artigo 28.º — Âmbito](artigo-0028.md)
 
@@ -90,7 +102,9 @@
 
 [Artigo 35.º — Comunicação à câmara municipal](artigo-0035.md)
 
-[Artigo 36.º — Apreciação liminar](artigo-0036.md)
+[Artigo 36.º — Rejeição da comunicação prévia](artigo-0036.md)
+
+[Artigo 36.º-A — Acto administrativo](artigo-0036-a.md)
 
 ##### Subsecção VI — Procedimentos especiais
 
@@ -102,13 +116,15 @@
 
 [Artigo 40.º — Licença ou autorização de funcionamento](artigo-0040.md)
 
-#### Secção III — Condições especiais de licenciamento ou autorização
+#### Secção III — Condições especiais de licenciamento ou comunicação prévia
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 ##### Subsecção I — Operações de loteamento
 
 [Artigo 41.º — Localização](artigo-0041.md)
 
-[Artigo 42.º — Parecer da direcção regional do ambiente e do ordenamento do território](artigo-0042.md)
+[Artigo 42.º — Parecer da CCDR](artigo-0042.md)
 
 [Artigo 43.º — Áreas para espaços verdes e de utilização colectiva, infra-estruturas e equipamentos](artigo-0043.md)
 
@@ -122,11 +138,13 @@
 
 [Artigo 48.º — Execução de instrumentos de planeamento territorial e outros instrumentos urbanísticos](artigo-0048.md)
 
+[Artigo 48.º-A — Alterações à operação de loteamento objecto de comunicação prévia](artigo-0048-a.md)
+
 [Artigo 49.º — Negócios jurídicos](artigo-0049.md)
 
 [Artigo 50.º — Fraccionamento de prédios rústicos](artigo-0050.md)
 
-[Artigo 51.º — Estatísticas dos alvarás](artigo-0051.md)
+[Artigo 51.º — Informação registral](artigo-0051.md)
 
 [Artigo 52.º — Publicidade à alienação](artigo-0052.md)
 
@@ -150,7 +168,7 @@
 
 [Artigo 60.º — Edificações existentes](artigo-0060.md)
 
-[Artigo 61.º — Identificação dos técnicos responsáveis](artigo-0061.md)
+[Artigo 61.º — Identificação do director técnico da obra](artigo-0061.md)
 
 ##### Subsecção IV — Utilização de edifícios ou suas fracções
 
@@ -158,13 +176,15 @@
 
 [Artigo 63.º — Instrução do pedido](artigo-0063.md)
 
-[Artigo 64.º — Vistoria](artigo-0064.md)
+[Artigo 64.º — Concessão da autorização de utilização](artigo-0064.md)
 
 [Artigo 65.º — Realização da vistoria](artigo-0065.md)
 
 [Artigo 66.º — Propriedade horizontal](artigo-0066.md)
 
-#### Secção IV — Validade e eficácia dos actos de licenciamento ou autorização
+#### Secção IV — Validade e eficácia dos actos de licenciamento, admissão da comunicação prévia ou autorização de utilização
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 ##### Subsecção I — Validade
 
@@ -172,11 +192,13 @@
 
 [Artigo 68.º — Nulidades](artigo-0068.md)
 
-[Artigo 69.º — Participação e recurso contencioso](artigo-0069.md)
+[Artigo 69.º — Participação, acção administrativa especial e declaração de nulidade](artigo-0069.md)
 
 [Artigo 70.º — Responsabilidade civil da Administração](artigo-0070.md)
 
-##### Subsecção II — Caducidade e revogação da licença ou autorização
+##### Subsecção II — Caducidade e revogação da licença, admissão da comunicação prévia e autorização de utilização
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 [Artigo 71.º — Caducidade](artigo-0071.md)
 
@@ -184,9 +206,11 @@
 
 [Artigo 73.º — Revogação](artigo-0073.md)
 
-##### Subsecção III — Alvará de licença ou autorização
+##### Subsecção III — Títulos das operações urbanísticas
 
-[Artigo 74.º — Título](artigo-0074.md)
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
+
+[Artigo 74.º — Título da licença, da admissão de comunicação prévia e da autorização de utilização](artigo-0074.md)
 
 [Artigo 75.º — Competência](artigo-0075.md)
 
@@ -203,6 +227,8 @@
 #### Secção I — Início dos trabalhos
 
 [Artigo 80.º — Início dos trabalhos](artigo-0080.md)
+
+[Artigo 80.º-A — Informação sobre o início dos trabalhos e o responsável pelos mesmos](artigo-0080-a.md)
 
 [Artigo 81.º — Demolição, escavação e contenção periférica](artigo-0081.md)
 
@@ -227,6 +253,8 @@
 #### Secção IV — Utilização e conservação do edificado
 
 [Artigo 89.º — Dever de conservação](artigo-0089.md)
+
+[Artigo 89.º-A — Proibição de deterioração](artigo-0089-a.md)
 
 [Artigo 90.º — Vistoria prévia](artigo-0090.md)
 
@@ -258,6 +286,8 @@
 
 [Artigo 101.º — Responsabilidade dos funcionários e agentes da Administração Pública](artigo-0101.md)
 
+[Artigo 101.º-A — Legitimidade para a denúncia](artigo-0101-a.md)
+
 ##### Subsecção III — Medidas de tutela da legalidade urbanística
 
 [Artigo 102.º — Embargo](artigo-0102.md)
@@ -274,6 +304,8 @@
 
 [Artigo 108.º — Despesas realizadas com a execução coerciva](artigo-0108.md)
 
+[Artigo 108.º-A — Intervenção da CCDR](artigo-0108-a.md)
+
 [Artigo 109.º — Cessação da utilização](artigo-0109.md)
 
 ### Capítulo IV — Garantias dos particulares
@@ -288,7 +320,7 @@
 
 [Artigo 114.º — Impugnação administrativa](artigo-0114.md)
 
-[Artigo 115.º — Recurso contencioso](artigo-0115.md)
+[Artigo 115.º — Acção administrativa especial](artigo-0115.md)
 
 ### Capítulo V — Taxas inerentes às operações urbanísticas
 
@@ -300,7 +332,7 @@
 
 [Artigo 118.º — Conflitos decorrentes da aplicação dos regulamentos municipais](artigo-0118.md)
 
-[Artigo 119.º — Relação dos instrumentos de gestão territorial e das servidões e restrições de utilidade pública e outros instrumentos relevantes](artigo-0119.md)
+[Artigo 119.º — Relação dos instrumentos de gestão territorial, das servidões e restrições de utilidade pública e de outros instrumentos relevantes](artigo-0119.md)
 
 [Artigo 120.º — Dever de informação](artigo-0120.md)
 

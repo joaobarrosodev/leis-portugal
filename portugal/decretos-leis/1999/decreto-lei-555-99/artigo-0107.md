@@ -16,4 +16,6 @@
 
 8 - Tratando-se de execução coerciva de uma ordem de demolição ou de trabalhos de correcção ou alteração de obras, estas devem ser executadas no mesmo prazo que havia sido concedido para o efeito ao seu destinatário, contando-se aquele prazo a partir da data de início da posse administrativa.
 
-9 - A execução a que se refere o número anterior pode ser feita por administração directa ou em regime de empreitada por ajuste directo, mediante consulta a três empresas titulares de alvará de empreiteiro de obras públicas de classe e categoria adequadas à natureza e valor das obras.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30.

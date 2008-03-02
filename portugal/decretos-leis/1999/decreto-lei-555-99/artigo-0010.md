@@ -1,13 +1,17 @@
 ###### Artigo 10.º — Termo de responsabilidade
 
-1 - O requerimento inicial é sempre instruído com declaração dos autores dos projectos da qual conste que foram observadas na elaboração dos mesmos as normas legais e regulamentares aplicáveis, designadamente as normas técnicas de construção em vigor.
+1 - O requerimento ou comunicação é sempre instruído com declaração dos autores dos projectos, da qual conste que foram observadas na elaboração dos mesmos as normas legais e regulamentares aplicáveis, designadamente as normas técnicas de construção em vigor, e do coordenador dos projectos, que ateste a compatibilidade entre os mesmos.
 
-2 - Da declaração mencionada no número anterior deve ainda constar referência à conformidade do projecto com os planos municipais de ordenamento do território aplicáveis à pretensão, bem como com a licença ou autorização de loteamento, quando exista.
+2 - Das declarações mencionadas no número anterior deve, ainda, constar referência à conformidade do projecto com os planos municipais de ordenamento do território aplicáveis à pretensão, bem como com a licença de loteamento, quando exista.
 
-3 - Só podem subscrever os projectos os técnicos que se encontrem inscritos em associação pública de natureza profissional e que façam prova da validade da sua inscrição aquando da apresentação do requerimento inicial, sem prejuízo do disposto no número seguinte.
+3 - Sem prejuízo do disposto no número seguinte e em legislação especial, só podem subscrever projectos os técnicos legalmente habilitados que se encontrem inscritos em associação pública de natureza profissional e que façam prova da validade da sua inscrição aquando da apresentação do requerimento inicial.
 
-4 - Os técnicos cuja actividade não esteja abrangida por associação pública podem subscrever os projectos para os quais possuam habilitação adequada, nos termos do disposto no regime da qualificação profissional exigível aos autores de projectos de obras ou em legislação especial relativa a organismo público oficialmente reconhecido.
+4 - Os técnicos cuja actividade não esteja abrangida por associação pública podem subscrever os projectos para os quais possuam habilitação adequada, nos termos do disposto no regime da qualificação profissional exigível aos técnicos responsáveis pela elaboração e subscrição de projectos ou em legislação especial relativa a organismo público legalmente reconhecido.
 
-5 - Nas situações previstas no artigo 60.º os técnicos autores dos projectos devem declarar quais as normas técnicas ou regulamentares em vigor que não foram observadas na elaboração dos mesmos, fundamentando as razões da sua não observância.
+5 - Os autores e coordenador dos projectos devem declarar, nomeadamente nas situações previstas no artigo 60.º, quais as normas técnicas ou regulamentares em vigor que não foram observadas na elaboração dos mesmos, fundamentando as razões da sua não observância.
+
+6 - Sempre que forem detectadas irregularidades nos termos de responsabilidade, no que respeita às normas legais e regulamentares aplicáveis e à conformidade do projecto com os planos municipais de ordenamento do território ou licença de loteamento, quando exista, devem as mesmas ser comunicadas à associação pública de natureza profissional onde o técnico está inscrito ou ao organismo público legalmente reconhecido no caso dos técnicos cuja actividade não esteja abrangida por associação pública.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

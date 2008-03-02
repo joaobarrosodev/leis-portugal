@@ -1,7 +1,15 @@
-###### Artigo 64.º — Vistoria
+###### Artigo 64.º — Concessão da autorização de utilização
 
-1 - A concessão da licença ou autorização de utilização não depende de prévia vistoria municipal, salvo o disposto no número seguinte.
+1 - A autorização de utilização é concedida, no prazo de 10 dias a contar do recebimento do requerimento, com base nos termos de responsabilidade referidos no artigo anterior, salvo na situação prevista no número seguinte.
 
-2 - O presidente da câmara municipal pode determinar a realização de vistoria, no prazo de 15 dias a contar da entrega do requerimento referido no artigo anterior, se a obra não tiver sido inspeccionada ou vistoriada no decurso da sua execução ou se dos elementos constantes do processo ou do livro de obra resultarem indícios de que a mesma foi executada em desconformidade com o respectivo projecto e condições da licença, ou com as normas legais e regulamentares que lhe são aplicáveis.
+2 - O presidente da câmara municipal, oficiosamente ou a requerimento do gestor do procedimento e no prazo previsto no número anterior, determina a realização de vistoria, a efectuar nos termos do artigo seguinte, quando se verifique alguma das seguintes situações:
+
+a) O pedido de autorização de utilização não estar instruído com os termos de responsabilidade previsto no artigo anterior;
+
+b) Existirem indícios sérios, nomeadamente com base nos elementos constantes do processo ou do livro de obra, a concretizar no despacho que determina a vistoria, de que a obra se encontra em desconformidade com o respectivo projecto ou condições estabelecidas;
+
+c) Tratando-se da autorização prevista no n.º 2 do artigo 62.º, existam indícios sérios de que o edifício, ou sua fracção autónoma, não é idóneo para o fim pretendido.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 177/2001 - Diário da República n.º 129/2001, Série I-A de 2001-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2001-331257), em vigor a partir de 2001-10-02

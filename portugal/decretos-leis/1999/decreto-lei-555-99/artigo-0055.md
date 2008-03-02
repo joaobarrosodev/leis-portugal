@@ -6,6 +6,8 @@
 
 3 - O contrato de urbanização estabelece as obrigações das partes contratantes relativamente à execução das obras de urbanização e as responsabilidades a que ficam sujeitas, bem como o prazo para cumprimento daquelas.
 
-4 - Quando haja lugar à celebração de contrato de urbanização, a ele se fará menção no alvará.
+4 - Quando haja lugar à celebração de contrato de urbanização, a ele se fará menção no alvará ou comunicação.
 
-5 - Juntamente com o requerimento inicial ou a qualquer momento do procedimento até à aprovação das obras de urbanização, o interessado pode apresentar proposta de contrato de urbanização.
+5 - Juntamente com o requerimento inicial, comunicação e a qualquer momento do procedimento até à aprovação das obras de urbanização, o interessado pode apresentar proposta de contrato de urbanização.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.
