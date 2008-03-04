@@ -16,8 +16,8 @@ As alegações de saúde autorizadas com base em dados de propriedade industrial
 
 1) Data em que a Comissão autorizou a alegação de saúde e nome do requerente inicial a quem foi concedida a autorização;
 
-2) Indicação de que a Comissão autorizou a alegação de saúde com base em dados de propriedade industrial;
+2) O facto de a Comissão ter autorizado a alegação de saúde com base em dados de propriedade industrial e com restrições de utilização;
 
-3) Indicação de que a utilização da alegação de saúde é restrita, a menos que um requerente posterior obtenha autorização para a alegação sem referência aos dados de propriedade industrial do requerente inicial.
+3) Nos casos referidos no segundo parágrafo do n.º 3 do artigo 17.º, e no segundo parágrafo do n.º 5 do artigo 18.º, o facto de a alegação de saúde ser autorizada por um período limitado.
 
 3. O Registo deve ser posto à disposição do público.

@@ -10,4 +10,10 @@
 
 4. Se, após a avaliação cientifica, a Autoridade emitir um parecer favorável à inclusão da alegação na lista prevista no n.º 3 do artigo 13.º, a Comissão decide sobre o pedido tendo em conta o parecer da Autoridade, todas as disposições aplicáveis da legislação comunitária e outros factores legítimos com relevância para o assunto em apreço, após consulta dos Estados-Membros, no prazo de dois meses a contar da recepção do parecer da Autoridade.
 
-Se a Autoridade emitir um parecer desfavorável à inclusão da alegação na lista, a decisão sobre o pedido é tomada nos termos do n.º 2 do artigo 25.º.
+5. Caso a Autoridade emita um parecer desfavorável à inclusão da alegação na lista referida no n.º 4, a decisão sobre o pedido que tenha por objecto alterar elementos não essenciais do presente regulamento, completando-o, deve ser aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º
+
+No entanto, caso a Comissão proponha, na sequência de um pedido do requerente de protecção de dados de propriedade industrial, limitar o uso da alegação a favor do requerente:
+
+a) É tomada uma decisão sobre a autorização da alegação pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 25.º Nesse caso, se for concedida, a autorização caduca após um período de cinco anos;
+
+b) Antes do termo do prazo de cinco anos e se a alegação ainda preencher as condições estabelecidas no presente regulamento, a Comissão apresenta um projecto de medida que tenha por objecto alterar elementos não essenciais do presente regulamento, completando-o, para autorizar a alegação sem restrição de utilização, a qual deve ser aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º.

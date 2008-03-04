@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente regulamento, são aplicáveis:
 
-a) As definições de «género alimentício» (no presente regulamento, «alimento»), «operador de uma empresa do sector alimentar», «colocação no mercado» e «consumidor final» constantes do artigo 2.º e dos pontos 3, 8 e 18 do artigo 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^14^](http://publications.europa.eu/resource/cellar/eef80b18-409e-457c-bdfc-b76aa18b1957.0017.03/DOC_1#E0014));
+a) As definições de «género alimentício» (no presente regulamento, «alimento»), «operador de uma empresa do sector alimentar», «colocação no mercado» e «consumidor final» constantes do artigo 2.º e dos pontos 3, 8 e 18 do artigo 3.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^14^](http://publications.europa.eu/resource/cellar/d11154fb-9884-4a93-bd52-daae1f3333c4.0018.03/DOC_1#E0014));
 
 b) A definição de «suplemento alimentar» constante da Directiva 2002/46/CE;
 

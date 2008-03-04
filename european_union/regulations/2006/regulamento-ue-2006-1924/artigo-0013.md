@@ -16,8 +16,8 @@ ii) Sejam bem compreendidas pelo consumidor médio.
 
 2. Os Estados-Membros devem fornecer à Comissão listas das alegações referidas no n.º 1 até 31 de Janeiro de 2008, acompanhadas das condições que se lhes aplicam e de referências aos dados científicos pertinentes.
 
-3. Após consulta à Autoridade, a Comissão aprova, nos termos do n.º 2 do artigo 25.º, uma lista comunitária das alegações autorizadas referidas no n.º 1, bem como todas as condições necessárias para a utilização dessas alegações, até 31 de Janeiro de 2010.
+3. Após consulta à Autoridade, a Comissão aprova, pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º, uma lista comunitária, que tenha por objecto alterar elementos não essenciais do presente regulamento, completando-o, com alegações autorizadas, tal como referido no n.º 1, e todas as condições necessárias à utilização dessas alegações até 31 de Janeiro de 2010.
 
-4. As alterações à lista prevista no n.º 3, assentes em provas científicas geralmente aceites, devem ser aprovadas nos termos do n.º 2 do artigo 25.º, após consulta à Autoridade, por iniciativa da Comissão ou a pedido de um Estado-Membro.
+4. Quaisquer alterações à lista prevista no n.º 3, assentes em provas científicas geralmente aceites e que tenham por objecto alterar elementos não essenciais do presente regulamento, completando-o, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º, após consulta à Autoridade, por iniciativa da Comissão ou a pedido de um Estado-Membro.
 
 5. Os aditamentos de alegações à lista referida no n.º 3 que assentem em novas provas científicas e/ou que incluam um pedido de protecção de dados de propriedade industrial devem ser aprovados nos termos do artigo 18.º, com excepção das alegações que se refiram ao desenvolvimento e à saúde das crianças, que devem ser autorizadas nos termos dos artigos 15.º, 16.º, 17.º e 19.º.
