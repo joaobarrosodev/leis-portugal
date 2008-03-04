@@ -10,6 +10,8 @@ b) A possibilidade de melhorar a situação nutricional da população ou de gru
 
 c) A evolução dos conhecimentos científicos geralmente aceites no que respeita ao papel das vitaminas e dos minerais na nutrição e aos seus efeitos na saúde.
 
-3. As alterações das listas mencionadas no n.º 1 do presente artigo são aprovadas nos termos do n.º 2 do artigo 14.º, tendo em conta o parecer da Autoridade.
+3. As alterações das listas mencionadas no n.º 1 são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º, tendo em conta o parecer da Autoridade.
+
+Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 4 do artigo 14.º a fim de suprimir uma vitamina ou uma substância mineral das listas referidas no n.º 1.
 
 Antes de proceder à introdução dessas alterações, a Comissão deve consultar as partes interessadas, nomeadamente os operadores do sector alimentar e as associações de consumidores.

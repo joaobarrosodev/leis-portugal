@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Critérios de pureza
 
-1. Os critérios de pureza dos preparados vitamínicos e das substâncias minerais enumerados no Anexo II são adoptados nos termos do n.º 2 do artigo 14.º, excepto quando sejam aplicáveis por força do n.º 2 do presente artigo.
+1. As medidas que estabelecem os critérios de pureza dos preparados vitamínicos e das substâncias minerais enumerados no anexo II e que tenham por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º, excepto quando sejam aplicáveis por força do n.º 2 do presente artigo.
 
 2. São aplicáveis aos preparados vitamínicos e às substâncias minerais enumerados no Anexo II os critérios de pureza estabelecidos na legislação comunitária para a sua utilização no fabrico de alimentos para fins diferentes dos abrangidos pelo presente regulamento.
 
