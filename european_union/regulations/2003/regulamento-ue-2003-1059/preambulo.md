@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 285.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do procedimento previsto no artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0004)),
+Deliberando nos termos do procedimento previsto no artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0004)),
 
 (1) Os utilizadores de estatísticas manifestam uma necessidade crescente de harmonização, de modo a disporem de dados comparáveis a nível de toda a União Europeia. Para que o mercado interno funcione, são necessárias normas estatísticas aplicáveis à recolha, transmissão e publicação de estatísticas nacionais e comunitárias, por forma a que todos os operadores do mercado único possam dispor de dados estatísticos comparáveis. Neste contexto, as nomenclaturas são um instrumento importante para a recolha, elaboração e difusão de estatísticas comparáveis.
 
@@ -36,7 +36,7 @@ Deliberando nos termos do procedimento previsto no artigo 251.º do Tratado ([^4
 
 (11) Deve ser feita referência à definição de «população» em que a classificação se baseia.
 
-(12) A classificação NUTS fica circunscrita ao território económico dos Estados-Membros, não se aplicando, por conseguinte, a todo o território abrangido pelo Tratado que institui a Comunidade Europeia. Assim sendo, a sua utilização para fins comunitários necessitará de ser avaliada caso a caso. O território económico de cada país, tal como definido na Decisão n.º 91/450/CE CEE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0005)), inclui igualmente território extra-regional, constituído por partes do território económico que não podem estar ligadas a determinada região (espaço aéreo nacional, águas territoriais e plataforma continental, enclaves territoriais, especialmente as embaixadas, consulados e bases militares, bem como depósitos de petróleo, gás natural, etc., em águas internacionais, fora da plataforma continental, a funcionar sob a responsabilidade de unidades residentes). Da classificação NUTS deverá igualmente constar a possibilidade de obter dados estatísticos relativos a esse território enclaves.
+(12) A classificação NUTS fica circunscrita ao território económico dos Estados-Membros, não se aplicando, por conseguinte, a todo o território abrangido pelo Tratado que institui a Comunidade Europeia. Assim sendo, a sua utilização para fins comunitários necessitará de ser avaliada caso a caso. O território económico de cada país, tal como definido na Decisão n.º 91/450/CE CEE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0005)), inclui igualmente território extra-regional, constituído por partes do território económico que não podem estar ligadas a determinada região (espaço aéreo nacional, águas territoriais e plataforma continental, enclaves territoriais, especialmente as embaixadas, consulados e bases militares, bem como depósitos de petróleo, gás natural, etc., em águas internacionais, fora da plataforma continental, a funcionar sob a responsabilidade de unidades residentes). Da classificação NUTS deverá igualmente constar a possibilidade de obter dados estatísticos relativos a esse território enclaves.
 
 (13) As alterações à classificação NUTS serão decididas em estreita concertação com os Estados-Membros.
 
@@ -44,10 +44,10 @@ Deliberando nos termos do procedimento previsto no artigo 251.º do Tratado ([^4
 
 (15) A nomenclatura NUTS prevista no presente regulamento substituirá a «Nomenclatura das Unidades Territoriais Estatísticas (NUTS)» estabelecida até à data pelo Serviço de Estatística das Comunidades Europeias em cooperação com os institutos nacionais de estatística. Consequentemente, todas as referências à «Nomenclatura das Unidades Territoriais Estatísticas (NUTS)» em actos comunitários devem entender-se como referências à nomenclatura estabelecida no presente regulamento.
 
-(16) O Regulamento (CE) n.º 322/97 do Conselho, de 17 de Fevereiro de 1997, relativo às estatísticas comunitárias ([^6^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0006)), constitui o quadro de referência das disposições do presente regulamento.
+(16) O Regulamento (CE) n.º 322/97 do Conselho, de 17 de Fevereiro de 1997, relativo às estatísticas comunitárias ([^6^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0006)), constitui o quadro de referência das disposições do presente regulamento.
 
-(17) As medidas necessárias à aplicação do presente regulamento serão adoptadas de acordo com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0007)).
+(17) As medidas necessárias à aplicação do presente regulamento serão adoptadas de acordo com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0007)).
 
-(18) O Comité do Programa Estatístico, instituído pela Decisão 89/382/CEE, Euratom do Conselho ([^8^](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0008)) foi consultado nos termos do seu artigo 3.º,
+(18) O Comité do Programa Estatístico, instituído pela Decisão 89/382/CEE, Euratom do Conselho ([^8^](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0008)) foi consultado nos termos do seu artigo 3.º,
 
 ADOPTARAM O PRESENTE REGULAMENTO:

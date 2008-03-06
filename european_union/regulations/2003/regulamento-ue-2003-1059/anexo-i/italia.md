@@ -33,7 +33,7 @@
 | ITC4A |  |  | Cremona |
 | ITC4B |  |  | Mantova |
 | ITD | NORD-EST |  |  |
-| ITD1 |  | Provincia Autonoma Bolzano/Bozen [()](http://publications.europa.eu/resource/cellar/fafb0886-d505-4f4b-98db-c0f767914a67.0018.03/DOC_1#E0011) |  |
+| ITD1 |  | Provincia Autonoma Bolzano/Bozen [()](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0011) |  |
 | ITD10 |  |  | Bolzano-Bozen |
 | ITD2 |  | Provincia Autonoma Trento |  |
 | ITD20 |  |  | Trento |
