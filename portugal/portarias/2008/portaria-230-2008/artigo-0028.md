@@ -1,0 +1,15 @@
+###### Artigo 28.º — Princípios
+
+A avaliação deve ser:
+
+a) Processual, porquanto assente numa observação contínua e sistemática do processo de formação;
+
+b) Contextualizada, tendo em vista a consistência entre as actividades de avaliação e as actividades de aquisição de saberes e competências;
+
+c) Diversificada, através do recurso a múltiplas técnicas e instrumentos de recolha de informação, de acordo com a natureza da formação e dos contextos em que a mesma ocorre;
+
+d) Transparente, através da explicitação dos critérios adoptados;
+
+e) Orientadora, na medida em que fornece informação sobre a progressão das aprendizagens do adulto, funcionando como factor regulador do processo formativo;
+
+f) Qualitativa, concretizando-se numa apreciação descritiva dos desempenhos que promova a consciencialização por parte do adulto do trabalho desenvolvido, servindo de base à tomada de decisões.
