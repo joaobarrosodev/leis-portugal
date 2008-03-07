@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-04-24 | DIRECTIVA 2007/20/CE |
 | 2007-10-11 | DIRECTIVA 2007/47/CE |
 | 2007-12-20 | DIRECTIVA 2007/69/CE e mais 1 ato |
+| 2008-03-07 | DIRECTIVA 2008/15/CE e mais 1 ato |
