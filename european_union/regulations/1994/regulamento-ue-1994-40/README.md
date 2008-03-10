@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-12-27 | REGULAMENTO (CE) N o 3288/94 e mais 5 atos |
 | 2005-07-25 | leis-portugal (ato por identificar) |
 | 2007-01-01 | REGULAMENTO (CE) n. o 1891/2006 e mais 1 ato |
+| 2008-03-10 | leis-portugal (ato por identificar) |
