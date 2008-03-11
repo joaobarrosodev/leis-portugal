@@ -313,3 +313,5 @@
 [Artigo 122.º — Escola Profissional de Capelas](artigo-0122.md)
 
 [Artigo 123.º — Revogação](artigo-0123.md)
+
+[Assinatura](assinatura.md)
