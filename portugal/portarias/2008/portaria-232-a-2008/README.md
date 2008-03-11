@@ -1,0 +1,16 @@
+# Portaria n.º 232-A/2008
+
+Aprova o Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções
+
+- Identificador: `pt:dre:349146:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-169616804)
+- Registo no leis-portugal: `data/portugal/portarias/2008/portaria-232-a-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-03-11 | Portaria n.º 232-A/2008 |
