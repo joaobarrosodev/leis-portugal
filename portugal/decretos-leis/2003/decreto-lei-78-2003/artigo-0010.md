@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Entidade responsável
 
-1 - À DGAP, enquanto entidade gestora da BEP, compete especialmente:
+1 - À GeRAP, enquanto entidade gestora da BEP, compete especialmente:
 
 a) Disponibilizar os recursos técnicos indispensáveis à estruturação e correcto funcionamento da BEP, satisfazendo os necessários requisitos de actualização, segurança e acessibilidade;
 
@@ -16,7 +16,7 @@ f) Facultar o acesso à BEP aos serviços e entidades referidas no artigo 2.º e
 
 g) Recusar o acesso à BEP a pessoas ou entidades que a ela não devam ter acesso ou que dela façam uso inadequado;
 
-h) Proceder ao tratamento estatístico da informação registada na BEP, incluindo, nomeadamente, o número de ofertas de emprego e de candidatos admitidos e não admitidos, desagregados por sexo;
+h) Proceder ao tratamento estatístico da informação registada na BEP, incluindo, nomeadamente, o número de ofertas de emprego e de candidatos admitidos e não admitidos, desagregados por sexo, ministério, carreira e categoria;
 
 i) Promover a utilização da BEP;
 
@@ -25,3 +25,5 @@ j) Disponibilizar um serviço de apoio aos utilizadores;
 l) Acompanhar o funcionamento da BEP e elaborar relatórios periódicos da sua actividade e resultados.
 
 2 - Os relatórios a que se refere a alínea l) do número anterior são de acesso não condicionado e divulgados no site da BEP.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2008 - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2008-247223), em vigor a partir de 2008-03-11
