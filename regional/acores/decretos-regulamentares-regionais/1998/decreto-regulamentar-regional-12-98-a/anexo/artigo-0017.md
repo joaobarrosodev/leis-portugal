@@ -30,4 +30,6 @@ n) Manter permanente acompanhamento da execução material e financeira dos prog
 
 o) Estabelecer os planos de produção de indicadores estatísticos sectoriais de interesse para a análise e avaliação dos referidos projectos;
 
-p) Coordenar as acções relacionadas com a Comunidade Económica Europeia e assegurar as adequadas ligações de qualquer serviço nas áreas de competência da SRHE.
+p) Coordenar as acções relacionadas com os programas comunitários e assegurar as adequadas ligações de qualquer serviço nas áreas de competência da SRHE.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2008/A - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2008-247225), em vigor a partir de 2008-03-11

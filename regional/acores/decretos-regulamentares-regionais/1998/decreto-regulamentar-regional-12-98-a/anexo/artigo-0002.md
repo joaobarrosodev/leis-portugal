@@ -1,23 +1,21 @@
 ###### Artigo 2.º — Atribuições
 
-Constituem atribuições da SRHE:
+Constituem atribuições da SRHE, designadamente:
 
-a) Definir a política nos domínios da habitação, das obras públicas, dos transportes terrestres, da protecção civil e da inspecção de bombeiros, promovendo e coordenando as acções necessárias à sua execução;
+a) Propor e executar a política nos domínios da habitação, obras públicas, transportes terrestres, viação, comunicações, informação geográfica, cartográfica e cadastral, protecção civil e inspecção de bombeiros, promovendo e coordenando a sua execução;
 
-b) Elaborar o plano de desenvolvimento habitacional, de obras públicas, de transportes terrestres e de protecção civil, a integrar no plano geral de desenvolvimento da Região, de acordo com as grandes linhas de orientação definidas pelo Governo Regional;
+b) Elaborar, no quadro dos planos de desenvolvimento regional e de acordo com as grandes linhas de orientação definidas pelo Governo Regional, os planos sectoriais relativos aos seus domínios de actuação;
 
-c) Participar na elaboração dos programas base da política dos sectores que lhe estão afectos;
+c) Realizar ou promover a realização das acções que, por lei ou regulamento, forem cometidas à Região, no âmbito dos domínios anteriormente referidos;
 
-d) Elaborar projectos de obras públicas e suas modificações ou alterações;
+e) Elaborar e executar, tendencialmente, todos os projectos de obras públicas promovidos pela administração regional;
 
-e) Lançar procedimentos aquisitivos, elaborando ou coordenando a elaboração das respectivas peças de suporte, escritas ou desenhadas, e analisar as propostas para eles recebidas;
+f) Tutelar a rede de marcos geodésicos e gerir a respectiva servidão administrativa;
 
-f) Executar, tendencialmente, todas as obras públicas levadas a efeito na Região;
+g) Superintender e realizar a gestão dos meios humanos e materiais para a efectivação das atribuições que lhe estão confiadas;
 
-g) Realizar ou promover a realização das acções que, por lei ou regulamentação geral, forem cometidas à Região, no âmbito da circulação automóvel e dos transportes terrestres;
+h) Promover formas de cooperação com instituições e entidades locais, regionais, nacionais e internacionais, no âmbito das suas áreas de actuação.
 
-h) Definir, em cooperação com as autarquias locais e dentro dos limites da respectiva competência, os fluxos de tráfego e seu escoamento, bem como zonas de estacionamento e parques de camionagem;
-
-i) Promover formas de cooperação e coordenação de acções com instituições e entidades locais, regionais, nacionais e estrangeiras, no âmbito das suas áreas de actuação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2008/A - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2008-247225), em vigor a partir de 2008-03-11
 
 > Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

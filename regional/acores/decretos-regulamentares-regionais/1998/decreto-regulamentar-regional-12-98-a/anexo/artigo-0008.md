@@ -14,7 +14,7 @@ d) O director regional do Ambiente;
 
 e) O director regional do Comércio, Indústria e Energia;
 
-f) O representante da Região Autónoma dos Açores no Instituto dos Mercados de Obras Públicas e Particulares e do Imobiliário (IMOPPI);
+f) O representante da Região Autónoma dos Açores no Instituto da Construção e do Imobiliário, I. P. (ICI, I. P.);
 
 g) Dois elementos em representação das Mesas de Construção Civil da Câmara de Comércio e Indústria dos Açores;
 
@@ -29,5 +29,7 @@ k) Um elemento em representação da Associação de Municípios da Região Aut�
 3 - A solicitação do presidente, ou por este autorizados, podem ainda tomar parte nas reuniões do CROP técnicos, peritos e representantes de organizações e entidades competentes para a emissão de pareceres em áreas especializadas, bem como quaisquer outros elementos cuja presença seja considerada oportuna.
 
 4 - Salvo indicação em contrário por parte da entidade representada, o mandato dos membros do CROP tem a duração da legislatura em que tomam posse, renovando-se automaticamente por iguais períodos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2008/A - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2008-247225), em vigor a partir de 2008-03-11
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2003/A - Diário da República n.º 39/2003, Série I-B de 2003-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2003-197553), em vigor a partir de 2003-02-16

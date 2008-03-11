@@ -22,12 +22,14 @@ i) Superintender à gestão da colaboração da SRHE, sob orientação directa d
 
 j) Exercer as demais competências que lhe forem cometidas.
 
-2 - O GRP é chefiado por um director, nomeado, por despacho do Secretário Regional, de entre indivíduos de reconhecida e comprovada experiência na área das relações públicas ou da comunicação social.
+2 - O GRP é dirigido por um director.
 
-3 - À nomeação referida no número anterior aplicam-se os n.os 1, 2, 3 e 5 do artigo 5.º, o n.º 1 e as alíneas b) e c) do n.º 2 do artigo 7.º, o artigo 10.º e o n.º 1 do artigo 18.º, todos do Decreto-Lei n.º 323/89, de 26 de Setembro, e alterações subsequentes, adaptado à Região pelo Decreto Legislativo Regional n.º 1/90/A, de 15 de Janeiro.
+3 - O director do GRP é um cargo de direcção específica de 2.º grau, sendo-lhe aplicável o disposto no Decreto Legislativo Regional n.º 2/2005/A, de 9 de Maio, alterado pelo Decreto Legislativo Regional n.º 2/2006/A, de 6 de Janeiro.
 
-4 - A comissão de serviço pode ainda, a todo o tempo, ser dada por finda durante a sua vigência, por despacho fundamentado do Secretário Regional, sempre que esteja em causa a não realização dos objectivos previstos ou a necessidade de implementar nova dinâmica ao desempenho em questão.
+4 - (Revogado.)
 
-5 - O director do GRP aufere uma remuneração correspondente ao valor do índice 500 da tabela salarial do regime geral da função pública.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2008/A - Diário da República n.º 49/2008, Série I de 2008-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2008-247225), em vigor a partir de 2008-03-11
 
 > Retificado pelo/a [Declaração de Rectificação n.º 11-X/98 - Diário da República n.º 175/1998, 6º Suplemento, Série I-B de 1998-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-x-1998-336171), produz efeitos a partir de 1998-05-07

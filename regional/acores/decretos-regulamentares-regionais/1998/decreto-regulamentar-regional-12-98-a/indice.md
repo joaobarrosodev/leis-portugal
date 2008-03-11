@@ -14,7 +14,7 @@
 
 ### Capítulo I — Natureza e atribuições
 
-[Artigo 1.º — Natureza](anexo/artigo-0001.md)
+[Artigo 1.º — Natureza e missão](anexo/artigo-0001.md)
 
 [Artigo 2.º — Atribuições](anexo/artigo-0002.md)
 
@@ -66,7 +66,7 @@
 
 [Artigo 19.º — Secção de Contabilidade e Vencimentos](anexo/artigo-0019.md)
 
-[Artigo 20.º — Repartição dos Serviços Administrativos](anexo/artigo-0020.md)
+[Artigo 20.º — Secção dos Serviços Administrativos](anexo/artigo-0020.md)
 
 [Artigo 21.º — Estrutura](anexo/artigo-0021.md)
 
@@ -158,9 +158,9 @@
 
 [Artigo 59.º — Competências](anexo/artigo-0059.md)
 
-[Artigo 60.º — Divisão de Topografia, Desenho e Cartografia (DTDC)](anexo/artigo-0060.md)
+[Artigo 60.º — Direcção de Serviços de Cartografia e Informação Geográfica (DSCIG)](anexo/artigo-0060.md)
 
-[Artigo 61.º — Competências](anexo/artigo-0061.md)
+[Artigo 61.º — Divisão de Informação Cadastral](anexo/artigo-0061.md)
 
 #### Secção V — Serviços externos
 
@@ -170,21 +170,29 @@
 
 [Artigo 64.º — Estrutura](anexo/artigo-0064.md)
 
-[Artigo 65.º — Delegados](anexo/artigo-0065.md)
+[Artigo 65.º — Delegados de ilha](anexo/artigo-0065.md)
 
-[Artigo 66.º — Competências dos delegados](anexo/artigo-0066.md)
+[Artigo 66.º — Competência dos delegados de ilha](anexo/artigo-0066.md)
 
 ### Capítulo III — Pessoal
 
-[Artigo 67.º — Quadro de pessoal](anexo/artigo-0067.md)
+[Artigo 67.º — Quadros de pessoal](anexo/artigo-0067.md)
 
-[Artigo 68.º — Condições de ingresso e acesso](anexo/artigo-0068.md)
+[Artigo 68.º — Ingresso e acesso](anexo/artigo-0068.md)
 
 [Artigo 69.º — Recrutamento para chefe de sector](anexo/artigo-0069.md)
 
 [Artigo 70.º — Técnicos superiores juristas](anexo/artigo-0070.md)
 
 [Artigo 71.º — Carreira de técnico profissional de viação](anexo/artigo-0071.md)
+
+[Artigo 71.º-A — Carreira de inspecção de viação](anexo/artigo-0071-a.md)
+
+[Artigo 71.º-B — Pessoal de informática](anexo/artigo-0071-b.md)
+
+[Artigo 71.º-C — Pessoal técnico-profissional](anexo/artigo-0071-c.md)
+
+[Artigo 71.º-D — Pessoal de biblioteca e documentação e de arquivo](anexo/artigo-0071-d.md)
 
 [Artigo 72.º — Ingresso em algumas carreiras do grupo de pessoal auxiliar](anexo/artigo-0072.md)
 
