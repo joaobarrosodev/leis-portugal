@@ -10,7 +10,7 @@
 
 a) Caso a avaliação referida no artigo 7.º indique que a execução de um programa nacional não está em conformidade com o presente regulamento; ou
 
-b) Caso a consulta referida na alínea b) do n.º 3 do artigo 7.º revele que os dados não foram comunicados pelos Estados-Membros nos termos do n.º 3 do artigo 16.º e do n.º 1 do artigo 20.º; ou
+b) Caso a consulta referida na alínea b) do n.º 3 do artigo 7.º revele que os dados não foram comunicados pelos Estados-Membros nos termos do n.º 4 do artigo 16.º e do n.º 1 do artigo 20.º; ou
 
 c) Caso o controlo da qualidade dos dados e o tratamento dos dados não tenham sido realizados em conformidade com o n.º 2 do artigo 14.º e com o artigo 17.º
 

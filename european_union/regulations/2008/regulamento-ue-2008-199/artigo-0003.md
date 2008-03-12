@@ -2,7 +2,7 @@
 
 1. É definido nos termos do n.º 2 do artigo 27.º um programa comunitário plurianual para a recolha, gestão e utilização de dados biológicos, técnicos, ambientais e socio-económicos relativos às:
 
-a) Pescarias comerciais efectuadas pelos navios de pesca comunitários: i) nas águas comunitárias, incluindo a pesca comercial de enguias e de salmão nas águas interiores, ii) fora das águas comunitárias;
+a) Pescarias comerciais efectuadas pelos navios de pesca comunitários:
 
 i) nas águas comunitárias, incluindo a pesca comercial de enguias e de salmão nas águas interiores,
 
