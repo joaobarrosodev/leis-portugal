@@ -14,6 +14,8 @@
 
 [Artigo 5.º — Princípio da instância](artigo-0005.md)
 
+[Artigo 5.º-A — Verificação oficiosa](artigo-0005-a.md)
+
 [Artigo 6.º — Legitimidade para o registo](artigo-0006.md)
 
 [Artigo 7.º — Renovação do pedido](artigo-0007.md)
@@ -97,3 +99,5 @@
 [Artigo 40.º — Disposição transitória](artigo-0040.md)
 
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
+
+[Assinatura](assinatura.md)

@@ -8,4 +8,6 @@ b) Cópia actualizada do alvará;
 
 c) Escritura de constituição, certidão do registo comercial actualizada ou estatutos da requerente;
 
-d) Declaração, passada pelo INPI, comprovativa de que a denominação do operador ou do serviço de programa não se encontra aí registada, nessa qualidade, a favor de terceiros.
+d) Revogada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2008-247441), em vigor a partir de 2008-03-13

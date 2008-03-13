@@ -8,10 +8,12 @@ b) Dois exemplares, em tamanho natural, do logótipo do título da publicação,
 
 c) Declaração de aceitação do cargo por parte do director e fotocópia do seu bilhete de identidade;
 
-d) Declaração, passada pelo Instituto Nacional da Propriedade Industrial (INPI), comprovativa de que o título pretendido não se encontra aí registado, na classe correspondente, a favor de terceiros.
+d) Revogada;
 
 2 - O requerimento para inscrição de empresas jornalísticas deve conter os elementos enunciados no n.º 2 do artigo anterior, acompanhado dos seguintes documentos:
 
 a) Instrumento de constituição e certidão de registo comercial actualizada ou estatutos da requerente, consoante se trate de sociedade comercial ou pessoa colectiva sem fins lucrativos;
 
 b) Relação nominativa dos accionistas e número de acções que possuem, quando se trate de sociedade anónima.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 7/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2008-247441), em vigor a partir de 2008-03-13
