@@ -14,7 +14,7 @@ e) Na de contrato de agrupamento complementar de empresas e na de agrupamento eu
 
 f) Na de constituição de estabelecimento individual de responsabilidade limitada, o nome, a residência e a nacionalidade do titular, a sede, a data do início da actividade, o prazo de duração, quando determinado, o objecto e o capital;
 
-g) Na de criação de representação permanente, a identificação da pessoa colectiva representada, por referência à firma, nacionalidade, sede, objecto e capital, e ainda a firma e o local da representação e o capital afecto, quando exigível;
+g) Na de criação de representação permanente, a identificação da pessoa colectiva representada, por referência à firma, nacionalidade, sede, objecto e capital, e ainda a firma, o local de representação, o capital afecto, quando exigível, e a data de encerramento do exercício social;
 
 h) Na de entrada de novos membros do agrupamento complementar de empresas, a data da deliberação;
 
@@ -36,7 +36,7 @@ q) Na de reintegração do capital, o montante e a sua distribuição pelos sóc
 
 r) Na de dissolução, o prazo para a liquidação, quando estipulado;
 
-s) Na de encerramento da liquidação, a data da aprovação das contas;
+s) Na de encerramento da liquidação, a data da aprovação das contas e o nome, residência habitual ou domicílio profissional e o número de identificação fiscal do depositário designado nos termos do n.º 4 do artigo 157.º do Código das Sociedades Comerciais;
 
 t) Na de regresso à actividade da sociedade, quando deliberada pelos sócios, a data da deliberação;
 
@@ -61,5 +61,7 @@ ae) Na que publicita o despacho inicial no procedimento de exoneração do passi
 af) Na de exoneração do passivo restante do comerciante individual, a data do trânsito em julgado do despacho que a determina;
 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 234/2008 - Diário da República n.º 51/2008, Série I de 2008-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/234-2008-247033), em vigor a partir de 2008-03-13
 
 > Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20
