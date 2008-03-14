@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Processamento](artigo-0009.md)
 
+[Artigo 9.º-A — Registo central de certificados de aforro](artigo-0009-a.md)
+
 [Artigo 10.º — Instruções e avisos do IGCP](artigo-0010.md)
 
 [Artigo 11.º — Aplicação às séries A e B](artigo-0011.md)
@@ -29,3 +31,5 @@
 [Artigo 13.º — Alteração ao Decreto n.º 43454, de 30 de Dezembro de 1960](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)

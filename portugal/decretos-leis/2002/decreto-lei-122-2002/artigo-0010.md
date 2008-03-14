@@ -8,4 +8,10 @@ b) Os procedimentos relativos à transmissão de certificados de aforro, a que s
 
 c) O montante das taxas a cobrar aos interessados pela prestação de serviços conexos com a emissão, subscrição, transmissão e reembolso de certificados de aforro, incluindo as relativas à função de fiel depositário em caso de penhora e de outras providências judiciais.
 
+d) Os procedimentos relativos à subscrição e reembolso antecipado de certificados de aforro e à consulta da respectiva posição financeira através da Internet.
+
 2 - O IGCP estabelecerá por aviso, a publicar na 2.ª série do Diário da República, as datas de início e de fecho de subscrição das séries de certificados de aforro.
+
+3 - O IGCP deve organizar os procedimentos adequados a controlar a titularidade dos certificados de aforro e os prazos de prescrição da transmissão da totalidade das unidades que os constituem, ou do respectivo reembolso em caso de morte do titular, nos termos da lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 47/2008 - Diário da República n.º 52/2008, Série I de 2008-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2008-247030), em vigor a partir de 2008-03-14
