@@ -246,64 +246,64 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0002)) JO C 123 de 25.4.2001, p. 24.
+> ([^2^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0002)) JO C 123 de 25.4.2001, p. 24.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Março de 2001 (JO C 343 de 5.12.2001, p. 202), posição comum do Conselho de 27 de Maio de 2002 (JO C 170 E de 16.7.2002, p. 45), e decisão do Parlamento Europeu de 25 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Março de 2001 (JO C 343 de 5.12.2001, p. 202), posição comum do Conselho de 27 de Maio de 2002 (JO C 170 E de 16.7.2002, p. 45), e decisão do Parlamento Europeu de 25 de Setembro de 2002 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0004)) JO L 63 de 13.3.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/12/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 11).
+> ([^4^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0004)) JO L 63 de 13.3.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/12/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 11).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0005)) JO L 330 de 29.11.1990, p. 50. Directiva alterada pela Directiva 92/96/CEE (JO L 360 de 9.12.1992, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0005)) JO L 330 de 29.11.1990, p. 50. Directiva alterada pela Directiva 92/96/CEE (JO L 360 de 9.12.1992, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0006)) JO L 360 de 9.12.1992, p. 1. Directiva alterada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
+> ([^6^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0006)) JO L 360 de 9.12.1992, p. 1. Directiva alterada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho (JO L 290 de 17.11.2000, p. 27).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0007)) JO L 374 de 31.12.1991, p. 7.
+> ([^7^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0007)) JO L 374 de 31.12.1991, p. 7.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0008)) JO L 228 de 16.8.1973, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2002/13/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 17).
+> ([^8^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0008)) JO L 228 de 16.8.1973, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2002/13/CE do Parlamento Europeu e do Conselho (JO L 77 de 20.3.2002, p. 17).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0009)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho.
+> ([^9^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0009)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2000/64/CE do Parlamento Europeu e do Conselho.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23.
+> ([^10^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0011)) JO L 374 de 31.12.1991, p. 32.
+> ([^11^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0011)) JO L 374 de 31.12.1991, p. 32.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0012)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
+> ([^12^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0012)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE do Parlamento Europeu e do Conselho (JO L 283 de 27.10.2001, p. 28).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0013)) Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos adquirentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado (JO L 390 de 31.12.2004, p. 38).
+> ([^13^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0013)) Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos adquirentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado (JO L 390 de 31.12.2004, p. 38).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0014)) Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros (JO L 145 de 30.4.2004, p. 1.) Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE (JO L 247 de 21.9.2007, p. 1).
+> ([^14^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0014)) Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros (JO L 145 de 30.4.2004, p. 1.) Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE (JO L 247 de 21.9.2007, p. 1).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0015)) JO L 323 de 9.12.2005, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0015)) JO L 323 de 9.12.2005, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0016)) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento em valores mobiliários (OICVM) (JO L 375 de 31.12.1985, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE do Parlamento Europeu e do Conselho (JO L 79 de 24.3.2005, p. 9).
+> ([^16^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0016)) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento em valores mobiliários (OICVM) (JO L 375 de 31.12.1985, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE do Parlamento Europeu e do Conselho (JO L 79 de 24.3.2005, p. 9).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0017)) Directiva 92/49/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo não vida (terceira directiva sobre o seguro não vida) (JO L 228 de 11.8.1992, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE.
+> ([^17^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0017)) Directiva 92/49/CEE do Conselho, de 18 de Junho de 1992, relativa à coordenação das disposições legislativas, regulamentares e administrativas respeitantes ao seguro directo não vida (terceira directiva sobre o seguro não vida) (JO L 228 de 11.8.1992, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0018)) Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (reformulação) (JO L 177 de 30.6.2006, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE.
+> ([^18^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0018)) Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício (reformulação) (JO L 177 de 30.6.2006, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2007/44/CE.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0019)) Directiva 98/78/CE do Parlamento Europeu e do Conselho, de 27 de Outubro de 1998, relativa à supervisão complementar das empresas de seguros e de resseguros que fazem parte de um grupo segurador ou de um grupo ressegurador (JO L 330 de 5.12.1998, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2005/68/CE.
+> ([^19^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0019)) Directiva 98/78/CE do Parlamento Europeu e do Conselho, de 27 de Outubro de 1998, relativa à supervisão complementar das empresas de seguros e de resseguros que fazem parte de um grupo segurador ou de um grupo ressegurador (JO L 330 de 5.12.1998, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2005/68/CE.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0020)) Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1). Directiva alterada pela Directiva 2005/1/CE.
+> ([^20^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0020)) Directiva 2002/87/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa à supervisão complementar de instituições de crédito, empresas de seguros e empresas de investimento de um conglomerado financeiro (JO L 35 de 11.2.2003, p. 1). Directiva alterada pela Directiva 2005/1/CE.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0021)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
+> ([^21^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0021)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0022)) JO L 126 de 12.5.1984, p. 20.
+> ([^22^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0022)) JO L 126 de 12.5.1984, p. 20.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0023)) JO L 222 de 14.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE (JO L 283 de 27.10.2001, p. 28).
+> ([^23^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0023)) JO L 222 de 14.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2001/65/CE (JO L 283 de 27.10.2001, p. 28).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0024)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2001/108/CE do Parlamento Europeu e do Conselho (JO L 41 de 13.2.2002, p. 35).
+> ([^24^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0024)) JO L 375 de 31.12.1985, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 2001/108/CE do Parlamento Europeu e do Conselho (JO L 41 de 13.2.2002, p. 35).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0025)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
+> ([^25^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0025)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/28/CE (JO L 275 de 27.10.2000, p. 37).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0026)) JO L 330 de 5.12.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
+> ([^26^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0026)) JO L 330 de 5.12.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE (JO L 79 de 24.3.2005, p. 9).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0027)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
+> ([^27^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0027)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0028)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE (JO L 35 de 11.2.2003, p. 1).
+> ([^28^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0028)) JO L 141 de 11.6.1993, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 2002/87/CE (JO L 35 de 11.2.2003, p. 1).
 
-> ([^29^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0029)) JO L 141 de 11.6.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
+> ([^29^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0029)) JO L 141 de 11.6.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0030)) JO L 35 de 11.2.2003, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
+> ([^30^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0030)) JO L 35 de 11.2.2003, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/f7614f57-5e51-4475-a15f-29c12c9c82a8.0017.03/DOC_1#src.E0031)) JO L 3 de 7.1.2004, p. 34.
+> ([^31^](http://publications.europa.eu/resource/cellar/b504f2cd-dfdd-4a67-be96-3b1f0026584a.0018.03/DOC_1#src.E0031)) JO L 3 de 7.1.2004, p. 34.

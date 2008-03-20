@@ -1,6 +1,6 @@
 ###### Artigo 64.º — Adaptação técnica
 
-As adaptações técnicas da presente directiva, adiante enunciadas, são adoptadas nos termos do n.º 2 do artigo 65.º:
+As adaptações técnicas seguintes, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 65.º:
 
 — alargamento das formas jurídicas previstas no n.º 1, alínea a), do artigo 6.º,
 
