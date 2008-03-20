@@ -4,7 +4,7 @@ O Regulamento (CE) n.º 854/2004 é alterado do seguinte modo:
 
 1. Ao artigo 1.º é aditado o seguinte número:
 
-«1 A. O presente regulamento é aplicável em complemento do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para verificar o cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^44^](http://publications.europa.eu/resource/cellar/77fd466a-44d6-43f7-88e4-ecf7b04084c2.0016.03/DOC_1#E0044)).
+«1 A. O presente regulamento é aplicável em complemento do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para verificar o cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^44^](http://publications.europa.eu/resource/cellar/f64cadfe-b1f2-44f1-98e9-e21f9dee0871.0016.03/DOC_1#E0044)).
 
 2. No artigo 2.º:
 

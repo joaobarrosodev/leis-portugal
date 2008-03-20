@@ -1,3 +1,3 @@
 ### 1. Laboratório comunitário de referência no domínio da peste suína clássica:
 
-O laboratório referido na Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([^48^](http://publications.europa.eu/resource/cellar/77fd466a-44d6-43f7-88e4-ecf7b04084c2.0016.03/DOC_1#E0048)).
+O laboratório referido na Directiva 2001/89/CE do Conselho, de 23 de Outubro de 2001, relativa a medidas comunitárias de luta contra a peste suína clássica ([^48^](http://publications.europa.eu/resource/cellar/f64cadfe-b1f2-44f1-98e9-e21f9dee0871.0016.03/DOC_1#E0048)).

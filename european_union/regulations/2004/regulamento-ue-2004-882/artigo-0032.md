@@ -50,7 +50,7 @@ h) Dispor de pessoal habilitado para fazer face a situações de emergência na 
 
 6. Podem ser atribuídas responsabilidades e tarefas adicionais aos laboratórios comunitários de referência, nos termos do n.º 3 do artigo 62.º
 
-7. Nos termos do artigo 28.º da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^36^](http://publications.europa.eu/resource/cellar/77fd466a-44d6-43f7-88e4-ecf7b04084c2.0016.03/DOC_1#E0036)), pode ser concedida aos laboratórios comunitários de referência uma contribuição financeira comunitária.
+7. Nos termos do artigo 28.º da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^36^](http://publications.europa.eu/resource/cellar/f64cadfe-b1f2-44f1-98e9-e21f9dee0871.0016.03/DOC_1#E0036)), pode ser concedida aos laboratórios comunitários de referência uma contribuição financeira comunitária.
 
 8. Os laboratórios comunitários de referência podem ser sujeitos a controlos comunitários a fim de verificar se estão a ser cumpridos os requisitos estabelecidos no presente regulamento. Se esses controlos comprovarem que um laboratório não está a cumprir esses requisitos ou as tarefas para que foram designados, podem ser tomadas as medidas necessárias nos termos do n.º 3 do artigo 62.º
 
