@@ -40,10 +40,12 @@ No caso de o cliente ou cliente potencial decidir não fornecer as informações
 
 9. No caso de um serviço de investimento ser proposto no quadro de um produto financeiro que já esteja sujeito a outras disposições da legislação comunitária ou a normas europeias comuns relativas às instituições de crédito e aos créditos ao consumidor no que respeita à avaliação de risco dos clientes e/ou aos requisitos de informação, esse serviço não deve ser adicionalmente sujeito às obrigações estabelecidas no presente artigo.
 
-10. A fim de assegurar a necessária protecção dos investidores e uma aplicação uniforme dos n.ºs 1 a 8, a Comissão adoptará, nos termos do n.º 2 do artigo 64.º, medidas de execução destinadas a garantir que as empresas de investimento respeitem os princípios acima enunciados ao prestarem serviços de investimento ou auxiliares aos seus clientes. Essas medidas de execução devem ter em conta:
+10. A fim de assegurar a necessária protecção dos investidores e uma aplicação uniforme dos n.ºs 1 a 8, a Comissão adoptará[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução destinadas a garantir que as empresas de investimento respeitem os princípios acima enunciados ao prestarem serviços de investimento ou auxiliares aos seus clientes. Essas medidas de execução devem ter em conta:
 
 a) A natureza do serviço ou serviços oferecidos ou prestados ao cliente ou cliente potencial, tendo em conta o tipo, objecto, volume e frequência das transacções;
 
 b) A natureza dos instrumentos financeiros oferecidos ou considerados;
 
 c) A natureza do cliente ou cliente potencial (cliente não profissional ou cliente profissional).
+
+As medidas referidas no primeiro parágrafo, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 64.º

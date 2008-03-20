@@ -34,7 +34,7 @@ b) se as empresas de investimento cumprem as condições relativas à melhoria d
 
 6. A fim de limitarem o risco de ficarem expostos a múltiplas transacções do mesmo cliente, os internalizadores sistemáticos serão autorizados a limitar de maneira não discriminatória o número de transacções do mesmo cliente que se comprometem a efectuar nas condições publicadas. Serão também autorizados a limitar, de maneira não discriminatória e nos termos do artigo 22.º, o número total de transacções de clientes diferentes ao mesmo tempo, mas não o podendo fazer senão quando o número e/ou o volume de ordens dos clientes exceda consideravelmente a norma.
 
-7. A fim de assegurar a aplicação uniforme dos n.ºs 1 a 6 de um modo que permita a avaliação eficaz das acções e maximize a possibilidade de as empresas de investimento obterem o melhor resultado possível para os seus clientes, a Comissão adoptará, nos termos do n.º 2 do artigo 64.º, medidas de execução que:
+7. A fim de assegurar a aplicação uniforme dos n.ºs 1 a 6 de um modo que permita a avaliação eficaz das acções e maximize a possibilidade de as empresas de investimento obterem o melhor resultado possível para os seus clientes, a Comissão adoptará,[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, medidas de execução que:
 
 a) Especifiquem os critérios de aplicação dos n.ºs 1 e 2;
 
@@ -55,3 +55,5 @@ e) Especifiquem os critérios para determinar o volume das ordens habitualmente 
 f) Especifiquem os critérios que permitam determinar aquilo que excede consideravelmente a norma, na acepção do n.º 6;
 
 g) Especifiquem os critérios que permitam determinar se os preços se situam dentro de um intervalo de variação, divulgado ao público, próximo das condições do mercado.
+
+As medidas referidas no primeiro parágrafo, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 64.º

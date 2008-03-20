@@ -20,6 +20,6 @@ e) Em processos judiciais intentados ao abrigo do artigo 52.º; ou
 
 f) No mecanismo extrajudicial para as queixas dos investidores previsto no artigo 53.º.
 
-4. A Comissão pode adoptar, nos termos do n.º 2 do artigo 64.º, medidas de execução relativas aos procedimentos para a troca de informações entre autoridades competentes.
+4. A Comissão pode adoptar,[**►M3**](http://publications.europa.eu/resource/celex/308L0010) nos termos do n.º 3 do artigo 64.º **◄**, medidas de execução relativas aos procedimentos para a troca de informações entre autoridades competentes.
 
 5. O presente artigo e os artigos 54.º e 63.º não obstam a que uma autoridade competente transmita aos bancos centrais, ao Sistema Europeu de Bancos Centrais e ao Banco Central Europeu, enquanto autoridades monetárias, e, se for caso disso, a outras autoridades públicas competentes em matéria de superintendência dos sistemas de pagamento e de liquidação, as informações confidenciais destinadas ao desempenho das suas funções; do mesmo modo, as referidas autoridades ou organismos não podem ser impedidas de comunicar às autoridades competentes as informações de que possam necessitar para o desempenho das suas funções previstas na presente directiva.

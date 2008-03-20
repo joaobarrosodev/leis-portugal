@@ -80,15 +80,15 @@ b) No caso dos mercados regulamentados: o Estado-Membro onde se situa a sede est
 
 23) «Instituição de crédito»: uma instituição de crédito tal como definida na Directiva 2000/12/CE;
 
-24) «Sociedade gestora de OICVM»: uma sociedade gestora tal como definida nos termos da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legais, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^18^](http://publications.europa.eu/resource/cellar/2317c986-6b3d-425f-9270-dec01d6b989d.0018.03/DOC_1#E0018));
+24) «Sociedade gestora de OICVM»: uma sociedade gestora tal como definida nos termos da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legais, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^18^](http://publications.europa.eu/resource/cellar/dca8b748-e724-4a52-a3d8-6ff8dcc068e9.0018.03/DOC_1#E0018));
 
 25) «Agente vinculado»: uma pessoa singular ou colectiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome actua, promove serviços de investimento e/ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros e/ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
 26) «Sucursal»: um local de actividade distinto da administração central que faz parte de uma empresa de investimento, desprovido de personalidade jurídica e que presta serviços e/ou actividades de investimento e que pode também executar serviços auxiliares relativamente aos quais a empresa de investimento obteve uma autorização; todos os locais de actividade instalados no mesmo Estado-Membro por uma empresa de investimento com sede noutro Estado-Membro serão considerados como uma única sucursal;
 
-27) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação directa ou indirecta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Directiva 2004/109/CE ([^19^](http://publications.europa.eu/resource/cellar/2317c986-6b3d-425f-9270-dec01d6b989d.0018.03/DOC_1#E0019)), tendo em conta as condições relativas à sua agregação estabelecidas nos n.^os^ 4 e 5 do artigo 12.º dessa directiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objecto da participação;
+27) «Participação qualificada»: a detenção, numa empresa de investimento, de uma participação directa ou indirecta que represente pelo menos 10 % do capital ou dos direitos de voto previstos nos artigos 9.º e 10.º da Directiva 2004/109/CE ([^19^](http://publications.europa.eu/resource/cellar/dca8b748-e724-4a52-a3d8-6ff8dcc068e9.0018.03/DOC_1#E0019)), tendo em conta as condições relativas à sua agregação estabelecidas nos n.^os^ 4 e 5 do artigo 12.º dessa directiva, ou que permita exercer uma influência significativa na gestão da empresa de investimento objecto da participação;
 
-28) «Empresa-mãe»: uma empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^20^](http://publications.europa.eu/resource/cellar/2317c986-6b3d-425f-9270-dec01d6b989d.0018.03/DOC_1#E0020));
+28) «Empresa-mãe»: uma empresa-mãe na acepção dos artigos 1.º e 2.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^20^](http://publications.europa.eu/resource/cellar/dca8b748-e724-4a52-a3d8-6ff8dcc068e9.0018.03/DOC_1#E0020));
 
 29) «Filial»: uma empresa filial na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE, incluindo qualquer empresa filial de uma empresa filial da empresa-mãe de que essas empresas dependem em última instância;
 
@@ -100,4 +100,6 @@ a) Uma participação, ou seja, o facto de deter, directamente ou através de um
 
 b) Uma relação de controlo, ou seja a relação entre uma empresa-mãe e uma filial, tal como referida nos n.ºs 1 e 2 do artigo 1.º da Directiva 83/349/CEE, ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa; uma empresa filial de uma empresa filial é igualmente considerada filial da empresa-mãe de quem dependem estas empresas.
 
-2. A fim de ter em consideração a evolução verificada a nível dos mercados financeiros e assegurar uma aplicação uniforme da presente directiva, a Comissão pode, nos termos do n.º 2 do artigo 64.º, clarificar as definições constantes do n.º 1 do presente artigo.
+2. A fim de ter em consideração a evolução verificada a nível dos mercados financeiros e assegurar uma aplicação uniforme da presente directiva, a Comissão pode[**►M3**](http://publications.europa.eu/resource/celex/308L0010) —————º—————º **◄**, clarificar as definições constantes do n.º 1 do presente artigo.
+
+As medidas referidas no presente artigo, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 64.º
