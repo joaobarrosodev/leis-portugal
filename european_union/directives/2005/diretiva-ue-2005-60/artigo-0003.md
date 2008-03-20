@@ -2,19 +2,19 @@
 
 Para os efeitos da presente directiva, são aplicáveis as seguintes definições:
 
-1. Por «instituição de crédito» entende-se uma instituição de crédito na acepção do primeiro parágrafo do n.º 1 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^10^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0010)), bem como as sucursais, tais como definidas no n.º 3 do artigo 1.º da citada directiva, situadas na Comunidade, de uma instituição de crédito com sede na Comunidade ou fora dela.
+1. Por «instituição de crédito» entende-se uma instituição de crédito na acepção do primeiro parágrafo do n.º 1 do artigo 1.º da Directiva 2000/12/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^10^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0010)), bem como as sucursais, tais como definidas no n.º 3 do artigo 1.º da citada directiva, situadas na Comunidade, de uma instituição de crédito com sede na Comunidade ou fora dela.
 
 2. Por «instituição financeira» entende-se:
 
 a) Uma empresa que, não sendo uma instituição de crédito, exerce uma ou mais das actividades enumeradas nos pontos 2 a 12 e 14 do anexo I da Directiva 2006/48/CE, incluindo as actividades das agências de câmbio;
 
-b) Uma empresa seguradora devidamente autorizada nos termos da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida ([^11^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0011)), na medida em que exerça actividades abrangidas pela referida directiva;
+b) Uma empresa seguradora devidamente autorizada nos termos da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida ([^11^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0011)), na medida em que exerça actividades abrangidas pela referida directiva;
 
-c) Uma empresa de investimento na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^12^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0012));
+c) Uma empresa de investimento na acepção do ponto 1) do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^12^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0012));
 
 d) Uma empresa de investimento colectivo que comercialize as suas unidades de participação ou acções;
 
-e) Um mediador de seguros na acepção do n.º 5 do artigo 2.º da Directiva 2002/92/CE do Parlamento Europeu e do Conselho, de 9 de Dezembro de 2002, relativa à mediação de seguros ([^13^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0013)), com excepção dos mediadores mencionados no n.º 7 do mesmo artigo, quando a sua actividade respeite a seguros de vida e outros serviços relacionados com investimentos;
+e) Um mediador de seguros na acepção do n.º 5 do artigo 2.º da Directiva 2002/92/CE do Parlamento Europeu e do Conselho, de 9 de Dezembro de 2002, relativa à mediação de seguros ([^13^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0013)), com excepção dos mediadores mencionados no n.º 7 do mesmo artigo, quando a sua actividade respeite a seguros de vida e outros serviços relacionados com investimentos;
 
 f) Sucursais, situadas na Comunidade, das instituições financeiras enumeradas nas alíneas a) a e), com sede na Comunidade ou fora dela.
 
@@ -28,9 +28,9 @@ a) Os actos definidos nos artigos 1.º a 4.º da Decisão-Quadro 2002/475/JAI;
 
 b) Qualquer das infracções definidas na alínea a) do n.º 1 do artigo 3.º da Convenção das Nações Unidas contra o tráfico ilícito de estupefacientes e substâncias psicotrópicas, adoptada em 1988;
 
-c) As actividades de organizações criminosas, definidas no artigo 1.º da Acção Comum 98/733/JAI do Conselho, de 21 de Dezembro de 1998, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia ([^14^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0014));
+c) As actividades de organizações criminosas, definidas no artigo 1.º da Acção Comum 98/733/JAI do Conselho, de 21 de Dezembro de 1998, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia ([^14^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0014));
 
-d) A fraude, pelo menos a fraude grave, tal como definida no n.º 1 do artigo 1.º e no artigo 2.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^15^](http://publications.europa.eu/resource/cellar/b11957c9-d81a-4623-bc41-8a8bc6d6f5ab.0018.03/DOC_1#E0015));
+d) A fraude, pelo menos a fraude grave, tal como definida no n.º 1 do artigo 1.º e no artigo 2.º da Convenção relativa à Protecção dos Interesses Financeiros das Comunidades Europeias ([^15^](http://publications.europa.eu/resource/cellar/4d6811f2-c73b-42d2-bf07-11a9c1f0748a.0018.03/DOC_1#E0015));
 
 e) A corrupção;
 
