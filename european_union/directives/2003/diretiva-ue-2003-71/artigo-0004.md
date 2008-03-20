@@ -32,7 +32,7 @@ h) Valores mobiliários já admitidos à negociação noutro mercado regulamenta
 
 i) esses valores mobiliários, ou valores da mesma categoria, terem sido admitidos à negociação nesse outro mercado regulamentado há mais de 18 meses,
 
-ii) para os valores mobiliários admitidos pela primeira vez à negociação num mercado regulamentado após a data de entrada em vigor da presente directiva, a admissão à negociação nesse outro mercado regulamentado ter estado associada a um prospecto aprovado disponibilizado ao público nos termos do artigo 14.o,
+ii) para os valores mobiliários admitidos pela primeira vez à negociação num mercado regulamentado após a data de entrada em vigor da presente directiva, a admissão à negociação nesse outro mercado regulamentado ter estado associada a um prospecto aprovado disponibilizado ao público nos termos do artigo 14.º,
 
 iii) excepto quando seja aplicável a subalínea ii), para os valores mobiliários admitidos pela primeira vez à cotação depois de 30 de Junho de 1983, o prospecto ter sido aprovado em conformidade com os requisitos da Directiva 80/390/CEE ou da Directiva 2001/34/CE,
 
@@ -40,8 +40,8 @@ iv) terem sido preenchidos os requisitos a observar para negociação nesse outr
 
 v) a pessoa que pretende a admissão de um valor mobiliário para o negociar num mercado regulamentado nos termos desta excepção, tenha elaborado um sumário disponibilizado ao público numa língua que seja aceite pela autoridade competente do Estado-Membro do mercado regulamentado em que a admissão é solicitada,
 
-vi) o sumário referido na subalínea v) seja disponibilizado ao público no Estado-Membro do mercado regulamentado em que é solicitada a admissão à negociação nos termos do n.o 2 do artigo 14.o, e
+vi) o sumário referido na subalínea v) seja disponibilizado ao público no Estado-Membro do mercado regulamentado em que é solicitada a admissão à negociação nos termos do n.º 2 do artigo 14.º, e
 
-vii) o conteúdo do sumário cumpra o disposto no n.o 2 do artigo 5.o Esse documento deve ainda referir onde pode ser obtido o prospecto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as suas obrigações de divulgação.
+vii) o conteúdo do sumário cumpra o disposto no n.º 2 do artigo 5.º Esse documento deve ainda referir onde pode ser obtido o prospecto mais recente e onde está disponível a informação financeira publicada pelo emitente de acordo com as suas obrigações de divulgação.
 
-3. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme da presente directiva, a Comissão adoptará, nos termos do n.o 2 do artigo 24.o, medidas de execução relativas às alíneas b) e c) do n.o 1 e às alíneas c) e d) do n.o 2, nomeadamente sobre o significado de equivalência.
+3. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme da presente directiva, a Comissão adoptará, [**►M1**](http://publications.europa.eu/resource/celex/32008L0011) —————º—————º—————**◄** medidas de execução relativas às alíneas b) e c) do n.º 1 e às alíneas c) e d) do n.º 2, nomeadamente sobre o significado de equivalência.[**►M1**](http://publications.europa.eu/resource/celex/32008L0011) Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 24.º.**◄**

@@ -1,6 +1,4 @@
-### CAPÍTULO VI AUTORIDADES COMPETENTES — Artigo 21.o
-
-Poderes
+###### Artigo 21.º — Poderes
 
 1. Cada Estado-Membro deve designar uma autoridade administrativa competente central para exercer as atribuições previstas na presente directiva e velar pela aplicação das disposições aprovadas em conformidade com a presente directiva.
 
@@ -10,9 +8,9 @@ Essas autoridades competentes devem ser completamente independentes de todos os 
 
 Caso se pretenda efectuar uma oferta de valores mobiliários ao público ou solicitar a admissão à negociação num mercado regulamentado num Estado-Membro que não o Estado-Membro de origem, só a autoridade administrativa competente central designada por cada Estado-Membro é competente para aprovar o prospecto.
 
-2. Os Estados-Membros podem autorizar a respectiva autoridade ou autoridades competentes a delegarem funções. Com excepção da delegação para publicação na Internet de prospectos aprovados e a apresentação de prospectos a que se refere o artigo 14.o, qualquer delegação de funções relacionada com as atribuições previstas na presente directiva e nas suas medidas de execução deve ser revista, nos termos do artigo 31.o, até 31 de Dezembro de 2008 e deve cessar em 31 de Dezembro de 2011. Qualquer delegação de funções a outras entidades que não as autoridades referidas no n.o 1 deve ser efectuada de uma forma especificada, devendo ser indicadas as funções a realizar e as respectivas condições de exercício.
+2. Os Estados-Membros podem autorizar a respectiva autoridade ou autoridades competentes a delegarem funções. Com excepção da delegação para publicação na Internet de prospectos aprovados e a apresentação de prospectos a que se refere o artigo 14.º, qualquer delegação de funções relacionada com as atribuições previstas na presente directiva e nas suas medidas de execução deve ser revista, nos termos do artigo 31.º, até 31 de Dezembro de 2008 e deve cessar em 31 de Dezembro de 2011. Qualquer delegação de funções a outras entidades que não as autoridades referidas no n.º 1 deve ser efectuada de uma forma especificada, devendo ser indicadas as funções a realizar e as respectivas condições de exercício.
 
-Estas condições devem incluir uma cláusula que obrigue a entidade em causa a agir e a estar organizada de uma forma que evite quaisquer conflitos de interesses e de molde a que a informação obtida na realização das funções delegadas não seja utilizada de maneira desleal ou para entravar a concorrência. Em todo o caso, a responsabilidade final pela supervisão do cumprimento do disposto na presente directiva e nas suas medidas de execução e pela aprovação do prospecto incumbe à autoridade ou autoridades competentes designadas em conformidade com o n.o 1.
+Estas condições devem incluir uma cláusula que obrigue a entidade em causa a agir e a estar organizada de uma forma que evite quaisquer conflitos de interesses e de molde a que a informação obtida na realização das funções delegadas não seja utilizada de maneira desleal ou para entravar a concorrência. Em todo o caso, a responsabilidade final pela supervisão do cumprimento do disposto na presente directiva e nas suas medidas de execução e pela aprovação do prospecto incumbe à autoridade ou autoridades competentes designadas em conformidade com o n.º 1.
 
 Os Estados-Membros devem informar a Comissão e as autoridades competentes dos demais Estados-Membros dos eventuais acordos celebrados em matéria de delegação de funções, incluindo as condições precisas que regulam essa delegação.
 
@@ -44,8 +42,8 @@ a) Exigir ao emitente a divulgação de todas as informações relevantes suscep
 
 b) Suspender ou solicitar aos mercados regulamentados relevantes que suspendam a negociação dos valores mobiliários se, na sua opinião, a situação do emitente é de molde a que a negociação seja prejudicial para os interesses dos investidores;
 
-c) Velar por que os emitentes cujos valores mobiliários sejam negociados em mercados regulamentados respeitem as obrigações previstas nos artigos 102.o e 103.o da Directiva 2001/34/CE, e por que seja assegurada uma informação equiparável aos investidores, bem como um tratamento equivalente por parte do emitente a todos os titulares de valores mobiliários que se encontrem em circunstâncias idênticas, em todos os Estados-Membros em que tenha lugar a oferta pública ou a negociação dos valores mobiliários;
+c) Velar por que os emitentes cujos valores mobiliários sejam negociados em mercados regulamentados respeitem as obrigações previstas nos artigos 102.º e 103.º da Directiva 2001/34/CE, e por que seja assegurada uma informação equiparável aos investidores, bem como um tratamento equivalente por parte do emitente a todos os titulares de valores mobiliários que se encontrem em circunstâncias idênticas, em todos os Estados-Membros em que tenha lugar a oferta pública ou a negociação dos valores mobiliários;
 
 d) Efectuar inspecções no local no seu território nos termos da legislação nacional, a fim de verificar o cumprimento das disposições da presente directiva e das suas medidas de execução. Quando necessário, nos termos da legislação nacional, a autoridade ou autoridades competentes podem fazer uso deste poder mediante pedido apresentado à autoridade judicial relevante e/ou em cooperação com outras autoridades.
 
-5. O disposto nos n.os 1 a 4 não prejudica a possibilidade de um Estado-Membro prever disposições jurídicas e administrativas distintas para os territórios europeus ultramarinos por cujas relações externas esse Estado-Membro seja responsável.
+5. O disposto nos n.^os^ 1 a 4 não prejudica a possibilidade de um Estado-Membro prever disposições jurídicas e administrativas distintas para os territórios europeus ultramarinos por cujas relações externas esse Estado-Membro seja responsável.
