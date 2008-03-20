@@ -30,6 +30,6 @@ Cada Estado-Membro enviará à Comissão a lista das categorias de obrigações 
 
 Os limites previstos nos n.^os^ 1, 2, 3 e 4 não podem ser acumulados e, por conseguinte, os investimentos em valores mobiliários ou instrumentos do mercado monetário, emitidos pelas mesmas entidades, ou em depósitos ou instrumentos derivados constituídos junto deste nos termos dos n.^os^ 1, 2, 3 e 4, não deverão em caso algum exceder, na sua totalidade, 35 % dos activos de um OICVM.
 
-As sociedades incluídas no mesmo grupo para efeitos de consolidação de contas, na acepção da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/56c129a9-971d-45b0-abf2-19eb0a5f1997.0018.03/DOC_1#E0014)), ou em conformidade com regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos no presente artigo.
+As sociedades incluídas no mesmo grupo para efeitos de consolidação de contas, na acepção da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/8a6d9a9a-c030-4ba2-8a2f-5d82eaafc77b.0018.03/DOC_1#E0013)), ou em conformidade com regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos no presente artigo.
 
 Os Estados-Membros podem autorizar a cumulação do investimento em valores mobiliários e de instrumentos do mercado monetário dentro do mesmo grupo até um limite de 20 %.
