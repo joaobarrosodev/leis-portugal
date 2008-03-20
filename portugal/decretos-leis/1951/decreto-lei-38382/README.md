@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-04-14 | Lei n.º 13/2000 e mais 1 ato |
 | 2001-10-02 | Decreto-Lei n.º 177/2001 |
 | 2007-08-18 | Decreto-Lei n.º 290/2007 |
+| 2008-03-20 | Decreto-Lei n.º 50/2008 |
