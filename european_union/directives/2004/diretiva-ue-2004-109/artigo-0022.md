@@ -4,7 +4,7 @@
 
 Essas orientações têm por objectivo a criação de:
 
-a) Uma rede electrónica a constituir a nível nacional entre reguladores nacionais dos mercados de valores mobiliários, operadores de mercados regulamentados e registos nacionais de sociedades abrangidos pela Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 48.º [([^18])](http://publications.europa.eu/resource/cellar/222f03e7-c991-408f-a0f1-f9b680b6433f.0017.03/DOC_1#ntr18-L_2004390PT.01003801-E0018) do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade [([^19])](http://publications.europa.eu/resource/cellar/222f03e7-c991-408f-a0f1-f9b680b6433f.0017.03/DOC_1#ntr19-L_2004390PT.01003801-E0019); e
+a) Uma rede electrónica a constituir a nível nacional entre reguladores nacionais dos mercados de valores mobiliários, operadores de mercados regulamentados e registos nacionais de sociedades abrangidos pela Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 48.º ([^18^](http://publications.europa.eu/resource/cellar/8fb32379-d09a-4394-adfd-300636d722af.0018.03/DOC_1#E0018)) do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([^19^](http://publications.europa.eu/resource/cellar/8fb32379-d09a-4394-adfd-300636d722af.0018.03/DOC_1#E0019)); e
 
 b) Uma rede electrónica única, ou uma plataforma de redes electrónicas, ligando todos os Estados-Membros.
 

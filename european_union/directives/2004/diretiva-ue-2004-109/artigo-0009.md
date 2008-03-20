@@ -20,12 +20,14 @@ a) Seja autorizado pelo seu Estado-Membro de origem nos termos da Directiva 2004
 
 b) Não intervenha na gestão do emitente em causa nem exerça qualquer influência no sentido de induzir o emitente a adquirir essas acções ou a apoiar o seu preço.
 
-6. O Estado-Membro de origem, definido nos termos da alínea i) do n.º 1 do artigo 2.º, pode determinar que, tal como definido no n.º 6 do artigo 2.º da Directiva 93/6/CEE do Conselho, de 15 de Março de 1993, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito [([^17])](http://publications.europa.eu/resource/cellar/222f03e7-c991-408f-a0f1-f9b680b6433f.0017.03/DOC_1#ntr17-L_2004390PT.01003801-E0017), os direitos de voto detidos na carteira de negociação de instituições de crédito ou empresas de investimento não sejam tidos em consideração para efeitos do presente artigo, desde que:
+6. O Estado-Membro de origem, definido nos termos da alínea i) do n.º 1 do artigo 2.º, pode determinar que, tal como definido no n.º 6 do artigo 2.º da Directiva 93/6/CEE do Conselho, de 15 de Março de 1993, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([^17^](http://publications.europa.eu/resource/cellar/8fb32379-d09a-4394-adfd-300636d722af.0018.03/DOC_1#E0017)), os direitos de voto detidos na carteira de negociação de instituições de crédito ou empresas de investimento não sejam tidos em consideração para efeitos do presente artigo, desde que:
 
 a) Os direitos de voto detidos na carteira de negociação não excedam 5 %; e
 
 b) As instituições de crédito ou as empresas de investimento assegurem que os direitos de voto decorrentes das acções detidas na carteira de negociação não serão exercidos ou de outra forma utilizados para intervir na gestão do emitente.
 
-7. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme dos n.^os^ 2, 4 e 5, a Comissão adoptará medidas de execução nos termos do n. o 2 do artigo 27.º
+7. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme dos n.^os^ 2, 4 e 5, a Comissão aprova medidas de execução. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 27.º
 
-A Comissão deve, nomeadamente, especificar a duração máxima do «ciclo curto de liquidação » referido no n.º 4, bem como os mecanismos de controlo adequados pelas autoridades competentes do Estado-Membro de origem. Além disso, a Comissão pode elaborar uma lista dos acontecimentos a que se refere o n.º 2.
+A Comissão especifica a duração máxima do ciclo curto de liquidação referido no n.º 4 do presente artigo, bem como os mecanismos de controlo adequados pelas autoridades competentes do Estado-Membro de origem. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 27.º
+
+Além disso, a Comissão pode elaborar, nos termos do n.º 2 do artigo 27.º, uma lista dos acontecimentos a que se refere o n.º 2 do presente artigo.

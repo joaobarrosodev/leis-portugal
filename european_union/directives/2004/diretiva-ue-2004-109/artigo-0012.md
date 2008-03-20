@@ -36,7 +36,7 @@ Não obstante, os artigos 9.º e 10.º são aplicáveis sempre que a empresa-mã
 
 7. O Estado-Membro de origem pode isentar os emitentes da obrigação imposta no n.º 6 se as informações incluídas na notificação forem publicadas pela sua autoridade competente, nas condições do artigo 21.º, após recepção da notificação e, no máximo, após três dias de negociação.
 
-8. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme dos n.^os^ 1, 2, 4, 5 e 6, a Comissão adoptará, nos termos do n. o 2 do artigo 27.º, medidas de execução:
+8. A fim de ter em conta a evolução técnica dos mercados financeiros e assegurar a aplicação uniforme dos n.^os^ 1, 2, 4, 5 e 6, a Comissão adoptará, [**►M1**](http://publications.europa.eu/resource/celex/32008L0022) —————º **◄**, medidas de execução:
 
 a) Destinadas a elaborar um formulário normalizado a utilizar em toda a Comunidade, para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 ou para depósito de informações em conformidade com o n.º 3 do artigo 19.º;
 
@@ -47,3 +47,5 @@ c) Destinadas a determinar em que casos o accionista, a pessoa singular ou colec
 d) Destinadas a clarificar em que circunstâncias o accionista ou a pessoa singular ou colectiva referida no artigo 10.º deveriam ter tomado conhecimento da aquisição ou alienação;
 
 e) Destinadas a clarificar as condições de independência a serem respeitadas pelas sociedades de gestão e respectivas empresas-mãe ou pelas empresas de investimento e respectivas empresas-mãe, por forma a beneficiarem das isenções previstas nos n.^os^ 4.º e 5.º
+
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 27.º

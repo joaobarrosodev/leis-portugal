@@ -8,7 +8,9 @@ Com efeitos a partir da data especificada no n.º 1 do artigo 31.º, a Directiva
 
 3) No artigo 6.º, o n.º 2 é revogado;
 
-4) O n.º 2 do artigo 8.º passa a ter a seguinte redacção: «2. Os Estados-Membros podem sujeitar os emitentes de valores mobiliários admitidos à cotação oficial a obrigações suplementares, desde que essas obrigações se apliquem de um modo geral a todos os emitentes ou a categorias individuais de emitentes.»;
+4) O n.º 2 do artigo 8.º passa a ter a seguinte redacção:
+
+«2. Os Estados-Membros podem sujeitar os emitentes de valores mobiliários admitidos à cotação oficial a obrigações suplementares, desde que essas obrigações se apliquem de um modo geral a todos os emitentes ou a categorias individuais de emitentes.»;
 
 5) Os artigos 65.º a 97.º são revogados;
 
@@ -16,7 +18,7 @@ Com efeitos a partir da data especificada no n.º 1 do artigo 31.º, a Directiva
 
 7) No n.º 3 do artigo 107.º, o segundo parágrafo é revogado;
 
-8) O n.º 2 do artigo 108.º é alterado do seguinte modo: a) Na alínea a), a expressão «e da informação periódica a publicar pelas sociedades cujas acções são admitidas» é suprimida; b) A alínea b) é revogada; c) A subalínea iii) da alínea c) é revogada; d) A alínea d) é revogada.
+8) O n.º 2 do artigo 108.º é alterado do seguinte modo:
 
 a) Na alínea a), a expressão «e da informação periódica a publicar pelas sociedades cujas acções são admitidas» é suprimida;
 

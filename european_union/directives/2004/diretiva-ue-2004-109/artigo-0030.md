@@ -12,7 +12,7 @@ a) A autoridade competente do Estado-Membro de origem reconheça que as demonstr
 
 b) O país terceiro em que o emitente está estabelecido não tenha tornado obrigatória a aplicação das normas contabilísticas internacionais referidas no artigo 2.º do Regulamento (CE) n.º 1606/2002; e
 
-c) A Comissão não tenha tomado nenhuma decisão nos termos da alínea ii) do n.º 4 do artigo 23.º sobre a equivalência entre as normas contabilísticas acima referidas e — as normas contabilísticas consignadas nas disposições legislativas, regulamentares ou administrativas do país terceiro em que o emitente está estabelecido, ou — as normas contabilísticas de um país terceiro que esse emitente tenha decidido aplicar.
+c) A Comissão não tenha tomado nenhuma decisão nos termos da alínea ii) do n.º 4 do artigo 23.º sobre a equivalência entre as normas contabilísticas acima referidas e
 
 — as normas contabilísticas consignadas nas disposições legislativas, regulamentares ou administrativas do país terceiro em que o emitente está estabelecido, ou
 

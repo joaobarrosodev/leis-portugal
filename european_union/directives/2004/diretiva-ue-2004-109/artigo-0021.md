@@ -6,7 +6,7 @@
 
 3. Quando os valores mobiliários estejam admitidos à negociação apenas num mercado regulamentado de um Estado-Membro de acolhimento, e não no Estado-Membro de origem, o Estado-Membro de acolhimento deve assegurar a divulgação das informações regulamentares em conformidade com os requisitos referidos no n.º 1.
 
-4. A fim de ter em conta a evolução técnica dos mercados financeiros e o desenvolvimento das tecnologias de informação e de comunicação e assegurar a aplicação uniforme dos n.^os^ 1, 2 e 3, a Comissão adoptará medidas de execução nos termos do n.o 2 do artigo 27.º
+4. A fim de ter em conta a evolução técnica dos mercados financeiros e o desenvolvimento das tecnologias de informação e de comunicação e assegurar a aplicação uniforme dos n.^os^ 1, 2 e 3, a Comissão adoptará medidas de execução [**►M1**](http://publications.europa.eu/resource/celex/32008L0022) —————º **◄**
 
 A Comissão deve, nomeadamente, especificar:
 
@@ -15,3 +15,5 @@ a) Normas mínimas para a divulgação das informações regulamentares a que se
 b) Normas mínimas para o mecanismo de armazenamento central a que se refere o n.º 2.
 
 A Comissão pode igualmente especificar e actualizar uma lista de meios de comunicação a utilizar para a divulgação de informação ao público.
+
+As medidas referidas nos primeiro, segundo e terceiro parágrafos, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 27.º
