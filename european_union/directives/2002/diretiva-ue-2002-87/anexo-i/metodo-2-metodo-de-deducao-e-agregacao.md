@@ -1,4 +1,4 @@
-### Método 2: Método de
+### Método 2: Método de «dedução e agregação»
 
 O cálculo dos requisitos de adequação complementar dos fundos próprios das entidades regulamentadas de um conglomerado financeiro é efectuado a partir das contas de cada uma das entidades do grupo.
 

@@ -1,4 +1,4 @@
-### Método 1: Método da
+### Método 1: Método da «consolidação contabilística»
 
 O cálculo dos requisitos de adequação complementar dos fundos próprios das entidades regulamentadas de um conglomerado financeiro é efectuado a partir das contas consolidadas.
 

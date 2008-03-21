@@ -10,7 +10,7 @@ Para efeitos da presente directiva, entende-se por:
 
 4. «Entidade regulamentada», uma instituição de crédito, uma empresa de seguros ou uma empresa de investimento.
 
-5. «Sociedade de gestão de activos», uma sociedade de gestão na acepção do n.º 2 do artigo 1.ºA da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^14^](http://publications.europa.eu/resource/cellar/cef5bbf6-c60f-47e5-bc20-3784df701667.0018.03/DOC_1#E0014)), bem como uma sociedade cuja sede social se situe fora da Comunidade e que necessitaria de autorização nos termos do n.º 1 do artigo 5.º da mesma directiva, caso a sede social se situasse no território da Comunidade.
+5. «Sociedade de gestão de activos», uma sociedade de gestão na acepção do n.º 2 do artigo 1.ºA da Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([^14^](http://publications.europa.eu/resource/cellar/9ff3e71d-8b86-4c85-8074-0de37b5c67fa.0018.03/DOC_1#E0014)), bem como uma sociedade cuja sede social se situe fora da Comunidade e que necessitaria de autorização nos termos do n.º 1 do artigo 5.º da mesma directiva, caso a sede social se situasse no território da Comunidade.
 
 6. «Empresa de resseguros», uma empresa de resseguros na acepção da alínea c) do artigo 1.º da Directiva 98/78/CE.
 
@@ -26,11 +26,11 @@ c) Empresas de investimento ou instituições financeiras na acepção do ponto 
 
 d) Companhias financeiras mistas.
 
-9. «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^15^](http://publications.europa.eu/resource/cellar/cef5bbf6-c60f-47e5-bc20-3784df701667.0018.03/DOC_1#E0015)), e qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa.
+9. «Empresa-mãe», uma empresa-mãe na acepção do artigo 1.º da sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^15^](http://publications.europa.eu/resource/cellar/9ff3e71d-8b86-4c85-8074-0de37b5c67fa.0018.03/DOC_1#E0015)), e qualquer empresa que, no parecer das autoridades competentes, exerça efectivamente uma influência dominante sobre outra empresa.
 
 10. «Empresa filial», uma empresa filial na acepção do artigo 1.º da Directiva 83/349/CEE e qualquer empresa sobre a qual, no parecer das autoridades competentes, é efectivamente exercida uma influência dominante por uma empresa-mãe; todas as filiais de filiais devem ser igualmente consideradas filiais da empresa-mãe.
 
-11. «Participação», uma participação na acepção do primeiro período do artigo 17.º da quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^16^](http://publications.europa.eu/resource/cellar/cef5bbf6-c60f-47e5-bc20-3784df701667.0018.03/DOC_1#E0016)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa.
+11. «Participação», uma participação na acepção do primeiro período do artigo 17.º da quarta Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, relativa às contas anuais de certas formas de sociedades ([^16^](http://publications.europa.eu/resource/cellar/9ff3e71d-8b86-4c85-8074-0de37b5c67fa.0018.03/DOC_1#E0016)), ou o facto de deter, directa ou indirectamente, 20 % ou mais dos direitos de voto ou do capital de uma empresa.
 
 12. «Grupo», um grupo de empresas constituído por uma empresa-mãe, pelas suas filiais e pelas entidades em que a empresa-mãe e as suas filiais detenham uma participação, bem como pelas empresas ligadas entre si por uma relação na acepção do n.º 1 do artigo 12.º da Directiva 83/349/CEE.
 

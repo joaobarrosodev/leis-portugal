@@ -1,4 +1,4 @@
-### Método 3: Método da
+### Método 3: Método da «dedução do valor contabilístico/de um requisito»
 
 O cálculo dos requisitos de adequação complementar dos fundos próprios das entidades regulamentadas de um conglomerado financeiro é efectuado a partir das contas de cada uma das entidades do grupo.
 
