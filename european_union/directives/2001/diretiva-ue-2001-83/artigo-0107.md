@@ -8,4 +8,4 @@ Uma vez informada a Agência em conformidade com o n.º 1, relativamente a qualq
 
 Com base nesse parecer, a Comissão pode solicitar a todos os Estados-Membros em que o medicamento seja comercializado que tomem imediatamente medidas provisórias.
 
-As medidas definitivas são tomadas nos termos do n.º 3 do artigo 121.º
+A decisão sobre as medidas finais respeitantes ao produto é aprovada nos termos do n.º 3 do artigo 121.º

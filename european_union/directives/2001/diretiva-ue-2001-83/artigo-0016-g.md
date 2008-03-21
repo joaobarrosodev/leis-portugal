@@ -1,6 +1,6 @@
 ###### Artigo 16.ºG
 
-1. Os n.º ^s^ 1 e 2 do artigo 3.º, o n.º 4 do artigo 4.º, o n.º 1 do artigo 6.º, o artigo 12.º, o n.º 1 do artigo 17.º, os artigos 19.º, 20.º, 23.º, 24.º, 25.º, 40.º a 52.º, 70.º a 85.º, 101.º a 108.º, os n.º ^s^ 1 e 3 do artigo 111.º, os artigos 112.º, 116.º a 118.º, 122.º, 123.º e 125.º, o segundo parágrafo do artigo 126.º e o artigo 127.º da presente directiva, e a Directiva 91/356/CEE ([^26^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#E0026)), são aplicáveis, por analogia, ao registo de utilização tradicional concedido ao abrigo do presente capítulo.
+1. Os n.º ^s^ 1 e 2 do artigo 3.º, o n.º 4 do artigo 4.º, o n.º 1 do artigo 6.º, o artigo 12.º, o n.º 1 do artigo 17.º, os artigos 19.º, 20.º, 23.º, 24.º, 25.º, 40.º a 52.º, 70.º a 85.º, 101.º a 108.º, os n.º ^s^ 1 e 3 do artigo 111.º, os artigos 112.º, 116.º a 118.º, 122.º, 123.º e 125.º, o segundo parágrafo do artigo 126.º e o artigo 127.º da presente directiva, e a Directiva 91/356/CEE ([^26^](http://publications.europa.eu/resource/cellar/87162283-1dde-4579-b899-ba0c7644c345.0018.03/DOC_1#E0026)), são aplicáveis, por analogia, ao registo de utilização tradicional concedido ao abrigo do presente capítulo.
 
 2. Além dos requisitos previstos nos artigos 54.º a 65.º, a rotulagem e a bula devem conter uma menção que refira que:
 

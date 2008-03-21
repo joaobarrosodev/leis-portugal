@@ -54,7 +54,7 @@ Para efeitos da presente directiva, entende-se por:
 
 26) «Folheto informativo»: A literatura com informações destinadas ao utilizador, que acompanha o medicamento.
 
-27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^20^](http://publications.europa.eu/resource/cellar/e08f7329-d4f1-4058-b3e3-115054039634.0017.03/DOC_1#E0020)).
+27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^20^](http://publications.europa.eu/resource/cellar/87162283-1dde-4579-b899-ba0c7644c345.0018.03/DOC_1#E0020)).
 
 28) «Risco associado ao uso do medicamento»: — Qualquer risco para a saúde dos doentes ou a saúde pública relacionado com a qualidade, a segurança e a eficácia do medicamento; — Qualquer risco de efeitos indesejados sobre o ambiente.
 
