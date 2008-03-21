@@ -2,7 +2,7 @@
 
 Medidas de execução
 
-Serão aprovadas, nos termos do n.º 2 do artigo 55.º, as seguintes medidas de execução da presente directiva:
+As medidas de execução a seguir indicadas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 55.º:
 
 a) Alargamento das formas jurídicas previstas no anexo I;
 

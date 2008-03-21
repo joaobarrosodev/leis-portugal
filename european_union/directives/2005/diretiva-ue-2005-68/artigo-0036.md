@@ -32,7 +32,7 @@ iii) sociedades gestoras de participações no sector dos seguros na acepção d
 
 iv) instituições de crédito e instituições financeiras na acepção dos n.^os^ 1 e 5 do artigo 1.º da Directiva 2000/12/CE;
 
-v) empresas de investimento e instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE ([^26^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0026)) e dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE ([^27^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0027));
+v) empresas de investimento e instituições financeiras na acepção do n.º 2 do artigo 1.º da Directiva 93/22/CEE ([^26^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0026)) e dos n.^os^ 4 e 7 do artigo 2.º da Directiva 93/6/CEE ([^27^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0027));
 
 b) Os elementos a seguir indicados de que a empresa de resseguros seja titular relativamente às entidades referidas na alínea a) em que detenha uma participação:
 

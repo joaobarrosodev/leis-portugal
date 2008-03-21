@@ -12,7 +12,7 @@ c) Solidez financeira do adquirente potencial, designadamente em função do tip
 
 d) Capacidade da empresa de resseguros para cumprir de forma continuada os requisitos prudenciais baseados na presente directiva e noutras directivas aplicáveis, nomeadamente as Directivas 98/78/CE e 2002/87/CE, e, especialmente, a existência, no grupo que a empresa vai integrar, de uma estrutura que lhe permita exercer uma supervisão efectiva, proceder eficazmente ao intercâmbio de informações entre as autoridades competentes e determinar a repartição de responsabilidades entre as autoridades competentes;
 
-e) Existência de motivos razoáveis para suspeitar que, em ligação com a aquisição proposta, estão a ser ou foram cometidos ou tentados actos de branqueamento de capitais ou de financiamento do terrorismo na acepção do artigo 1.º da Directiva 2005/60/CE ([^22^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0022)) ou que a aquisição proposta poderá aumentar esse risco.
+e) Existência de motivos razoáveis para suspeitar que, em ligação com a aquisição proposta, estão a ser ou foram cometidos ou tentados actos de branqueamento de capitais ou de financiamento do terrorismo na acepção do artigo 1.º da Directiva 2005/60/CE ([^22^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0022)) ou que a aquisição proposta poderá aumentar esse risco.
 
 2. As autoridades competentes só podem opor-se à aquisição proposta se existirem motivos razoáveis para isso, com base nos critérios enunciados no n.º 1, ou se as informações prestadas pelo adquirente potencial forem incompletas.
 

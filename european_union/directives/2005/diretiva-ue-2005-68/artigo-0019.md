@@ -18,7 +18,7 @@ O prazo de avaliação é interrompido no intervalo que medeia entre a data do p
 
 a) Se o adquirente potencial se situar fora da Comunidade ou estiver sujeito a regulamentação não comunitária; ou
 
-b) Se o adquirente potencial for uma pessoa singular ou colectiva e não estiver sujeito a supervisão nos termos da presente directiva ou das Directivas 85/611/CEE ([^20^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0020)), 92/49/CEE, 2002/83/CE, 2004/39/CE e 2006/48/CE ([^21^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0021)).
+b) Se o adquirente potencial for uma pessoa singular ou colectiva e não estiver sujeito a supervisão nos termos da presente directiva ou das Directivas 85/611/CEE ([^20^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0020)), 92/49/CEE, 2002/83/CE, 2004/39/CE e 2006/48/CE ([^21^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0021)).
 
 5. Caso, uma vez concluída a avaliação, decidam opor-se à proposta de aquisição, as autoridades competentes, no prazo de dois dias úteis e sem ultrapassar o prazo de avaliação, devem informar por escrito o adquirente potencial da sua decisão e das razões que a motivaram. Sem prejuízo da lei nacional, pode ser facultada ao público, a pedido do adquirente potencial, uma exposição adequada das razões que motivaram a decisão. Tal não impede que um Estado-Membro autorize a autoridade competente a divulgar essa informação sem que o adquirente potencial o solicite.
 

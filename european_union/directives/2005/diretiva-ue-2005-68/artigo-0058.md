@@ -56,7 +56,7 @@ a) A introdução passa a ter a seguinte redacção:
 
 b) A alínea f) do ponto B passa a ter a seguinte redacção:
 
-«f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas, e sobre entidades instrumentais referidas no artigo 46.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^31^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0031));
+«f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas, e sobre entidades instrumentais referidas no artigo 46.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^31^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0031));
 
 c) O terceiro parágrafo do ponto C passa a ter a seguinte redacção:
 

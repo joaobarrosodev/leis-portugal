@@ -20,7 +20,7 @@ g) «Estado-Membro da sucursal», o Estado-Membro em que se situa a sucursal de 
 
 h) «Estado-Membro de acolhimento», o Estado-Membro em que uma empresa de resseguros tem uma sucursal ou presta serviços;
 
-i) «Relação de controlo», a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+i) «Relação de controlo», a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 j) «Participação qualificada», a detenção numa empresa, de forma directa ou indirecta, de pelo menos 10% do capital ou dos direitos de voto, ou qualquer outra possibilidade de exercer uma influência significativa na gestão da empresa participada;
 
@@ -38,11 +38,11 @@ ii) uma relação de controlo, nos casos previstos nos n.º ^s^ 1 e 2 do artigo 
 
 o) «Instituição financeira», uma das seguintes entidades:
 
-i) uma instituição de crédito, uma instituição financeira ou uma empresa de serviços bancários auxiliares, na acepção dos n.º ^s^ 5 e 23 do artigo 1.º da Directiva 2000/12/CE ([^14^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0014)),
+i) uma instituição de crédito, uma instituição financeira ou uma empresa de serviços bancários auxiliares, na acepção dos n.º ^s^ 5 e 23 do artigo 1.º da Directiva 2000/12/CE ([^14^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0014)),
 
 ii) uma empresa de seguros, uma empresa de resseguros ou uma sociedade gestora de participações no sector dos seguros, na acepção da alínea i) do artigo 1.º da Directiva 98/78/CE,
 
-iii) uma empresa de investimento ou uma instituição financeira, na acepção do ponto 1 do n.º 1 do artigo 4.º da Directiva 2004/39/CE ([^15^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0015)),
+iii) uma empresa de investimento ou uma instituição financeira, na acepção do ponto 1 do n.º 1 do artigo 4.º da Directiva 2004/39/CE ([^15^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0015)),
 
 iv) uma companhia financeira mista, na acepção do n.º 15 do artigo 2.º da Directiva 2002/87/CE;
 
@@ -54,13 +54,13 @@ i) consideração explícita e substancial do valor temporal do dinheiro,
 
 ii) disposições contratuais destinadas a moderar no tempo o equilíbrio da experiência económica entre as partes, a fim de atingir as transferências de risco pretendidas.
 
-2. Para efeitos da alínea a) do n.º 1 do presente artigo, a prestação de cobertura, por uma empresa de resseguros, a uma instituição de realização de planos de pensões profissionais abrangida pela Directiva 2003/41/CE ([^16^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0016)), caso a legislação do Estado-Membro de origem dessa instituição permita tal prestação, será também considerada como actividade abrangida pela presente directiva.
+2. Para efeitos da alínea a) do n.º 1 do presente artigo, a prestação de cobertura, por uma empresa de resseguros, a uma instituição de realização de planos de pensões profissionais abrangida pela Directiva 2003/41/CE ([^16^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0016)), caso a legislação do Estado-Membro de origem dessa instituição permita tal prestação, será também considerada como actividade abrangida pela presente directiva.
 
-Para efeitos da alínea j) do n.º 1, no contexto dos artigos 12.º e 19.º a 23.º e da determinação dos outros níveis de participação previstos nos artigos 19.º a 23.º, são tidos em conta os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE ([^17^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0017)), bem como as condições relativas à sua agregação estabelecidas nos n.^os^ 4 e 5 do artigo 12.º dessa directiva.
+Para efeitos da alínea j) do n.º 1, no contexto dos artigos 12.º e 19.º a 23.º e da determinação dos outros níveis de participação previstos nos artigos 19.º a 23.º, são tidos em conta os direitos de voto a que se referem os artigos 9.º e 10.º da Directiva 2004/109/CE ([^17^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0017)), bem como as condições relativas à sua agregação estabelecidas nos n.^os^ 4 e 5 do artigo 12.º dessa directiva.
 
 Os Estados-Membros não devem ter em conta os direitos de voto ou as acções que empresas de investimento ou instituições de crédito possam deter como resultado da tomada firme de instrumentos financeiros e/ou da colocação de instrumentos financeiros com garantia referidos no ponto 6 da secção A do anexo I da Directiva 2004/39/CE, desde que, por um lado, os direitos de voto não sejam exercidos ou de outra forma utilizados para intervir na gestão do emitente e, por outro, sejam cedidos no prazo de um ano a contar da aquisição.
 
-Para efeitos da alínea j) do n.º 1 do presente artigo, bem como no âmbito dos artigos 12.º e 19.º a 23.º e da determinação dos outros níveis de participação previstos nos artigos 19.º a 23.º, serão tomados em consideração os direitos de voto a que se refere o artigo 92.º da Directiva 2001/34/CE ([^18^](http://publications.europa.eu/resource/cellar/e506f723-56b0-44d3-aee7-d342d515c628.0018.03/DOC_1#E0018)).
+Para efeitos da alínea j) do n.º 1 do presente artigo, bem como no âmbito dos artigos 12.º e 19.º a 23.º e da determinação dos outros níveis de participação previstos nos artigos 19.º a 23.º, serão tomados em consideração os direitos de voto a que se refere o artigo 92.º da Directiva 2001/34/CE ([^18^](http://publications.europa.eu/resource/cellar/51de604a-691f-4276-b095-4d2749e95945.0018.03/DOC_1#E0018)).
 
 Para efeitos da alínea l) do n.º 1, qualquer filial de uma filial é igualmente considerada filial da empresa-mãe de que essas empresas dependem.
 
