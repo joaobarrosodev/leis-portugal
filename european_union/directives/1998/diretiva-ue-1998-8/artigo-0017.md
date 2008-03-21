@@ -14,4 +14,4 @@ Se as experiências ou testes propostos a que se referem os n.^os^ 1 e 2 forem s
 
 4. O disposto no n.º 2 não se aplica se o Estado-membro em questão tiver concedido à pessoa interessada o direito de efectuar determinadas experiências ou testes e tiver apurado as condições em que os mesmos deverão ser efectuados.
 
-5. As condições comuns de aplicação do presente artigo, em especial as quantidades máximas de substâncias activas ou de produtos biocidas que podem ser libertadas durante as experiências e os dados mínimos a apresentar em conformidade com o disposto no n.º 2, serão adoptadas de acordo com o procedimento previsto no n.º 2 do artigo 28.º
+5. Devem ser aprovadas condições comuns de aplicação do presente artigo, em especial as quantidades máximas de substâncias activas ou de produtos biocidas que podem ser libertadas durante as experiências e os dados mínimos a apresentar para fins de avaliação nos termos do n.º 2. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 28.º.

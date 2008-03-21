@@ -70,6 +70,6 @@ ii) A recusa ou a retirada de uma inclusão no anexo I, e, eventualmente, nos an
 
 4. Só devem ser aplicadas depois de permitir, se necessário, a aquisição de experiência de utilização na prática, caso ainda não exista;
 
-5. Os processos com os dados completos da avaliação que servem ou serviram para a inclusão nos anexos I, I A ou I B devem ser postos à disposição do comité referido no n.º 3 do artigo 28.º
+5. Os processos com os dados completos da avaliação que servem ou serviram para a inclusão nos anexos I, I A ou I B devem ser postos à disposição do Comité a que se refere o n.º 1 do artigo 28.º.
 
 iii) A decisão de retirada do anexo I não terá efeito imediato, produzindo efeitos após um prazo que pode ir até um máximo de quatro anos a contar da data da decisão.
