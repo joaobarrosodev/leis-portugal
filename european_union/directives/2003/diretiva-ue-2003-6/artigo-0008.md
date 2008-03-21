@@ -1,0 +1,3 @@
+###### Artigo 8.º
+
+As proibições impostas na presente directiva não se aplicam às operações sobre acções próprias efectuadas no âmbito de programas de «recompra», nem às medidas de estabilização de um instrumento financeiro, desde que essas operações se efectuem em conformidade com as medidas de execução adoptadas[**►M1**](http://publications.europa.eu/resource/celex/32008L0026) —————º—————º **◄** [**►M1**](http://publications.europa.eu/resource/celex/32008L0026). Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 17.º **◄**
