@@ -24,4 +24,4 @@ j) O revisor oficial de contas ou a sociedade de revisores oficiais de contas de
 
 Se não for dado seguimento às recomendações referidas na alínea j), o revisor oficial de contas ou a sociedade de revisores oficiais de contas ficam sujeitos às medidas ou sanções disciplinares previstas no artigo 30.º, se aplicáveis.
 
-2. A Comissão pode aprovar, nos termos do n.º 2 do artigo 48.º, medidas de execução a fim de reforçar a confiança pública na função de revisão legal das contas e de assegurar uma aplicação uniforme das alíneas a), b) e e) a j) do n.º 1.
+2. A Comissão pode aprovar[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** medidas de execução a fim de reforçar a confiança pública na função de revisão legal das contas e de assegurar uma aplicação uniforme das alíneas a), b) e e) a j) do n.º 1.[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**

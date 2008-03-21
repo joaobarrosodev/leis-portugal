@@ -42,4 +42,4 @@ h) Matemática e estatística;
 
 i) Princípios básicos da gestão financeira das empresas.
 
-3. A Comissão pode, nos termos do n.º 2 do artigo 48.º, proceder à adaptação da lista de matérias a incluir na prova de conhecimentos teóricos referida no n.º 1. Quando adoptar essas medidas de execução, a Comissão deve ter em conta a evolução no domínio da auditoria e do exercício profissional da auditoria.
+3. A Comissão pode[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** proceder à adaptação da lista de matérias a incluir na prova de conhecimentos teóricos referida no n.º 1. Quando adoptar essas medidas de execução, a Comissão deve ter em conta a evolução no domínio da auditoria e do exercício profissional da auditoria.[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**

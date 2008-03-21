@@ -162,46 +162,48 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc1-L_2006157PT.01008701-E0001) [JO C 157 de 28.6.2005, p. 115](http://publications.europa.eu/resource/oj/JOC_2005_157_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0001)) JO C 157 de 28.6.2005, p. 115.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc2-L_2006157PT.01008701-E0002) Parecer do Parlamento Europeu de 28 de Setembro de 2005 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 25 de Abril de 2006.
+> ([^2^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 28 de Setembro de 2005 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 25 de Abril de 2006.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc3-L_2006157PT.01008701-E0003) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho ([JO L 178 de 17.7.2003, p. 16](http://publications.europa.eu/resource/oj/JOL_2003_178_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0003)) JO L 222 de 14.8.1978, p. 11. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE do Parlamento Europeu e do Conselho (JO L 178 de 17.7.2003, p. 16).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc4-L_2006157PT.01008701-E0004) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
+> ([^4^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0004)) JO L 193 de 18.7.1983, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc5-L_2006157PT.01008701-E0005) [JO L 372 de 31.12.1986, p. 1](http://publications.europa.eu/resource/oj/JOL_1986_372_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
+> ([^5^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0005)) JO L 372 de 31.12.1986, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2003/51/CE.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc6-L_2006157PT.01008701-E0006) [JO L 374 de 31.12.1991, p. 7](http://publications.europa.eu/resource/oj/JOL_1991_374_R_TOC). Directiva alterada pela Directiva 2003/51/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0006)) JO L 374 de 31.12.1991, p. 7. Directiva alterada pela Directiva 2003/51/CE.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc7-L_2006157PT.01008701-E0007) [JO L 126 de 12.5.1984, p. 20](http://publications.europa.eu/resource/oj/JOL_1984_126_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0007)) JO L 126 de 12.5.1984, p. 20.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc8-L_2006157PT.01008701-E0008) [JO C 143 de 8.5.1998, p. 12](http://publications.europa.eu/resource/oj/JOC_1998_143_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0008)) JO C 143 de 8.5.1998, p. 12.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc9-L_2006157PT.01008701-E0009) [JO L 91 de 31.3.2001, p. 91](http://publications.europa.eu/resource/oj/JOL_2001_091_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0009)) JO L 91 de 31.3.2001, p. 91.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc10-L_2006157PT.01008701-E0010) [JO L 191 de 19.7.2002, p. 22](http://publications.europa.eu/resource/oj/JOL_2002_191_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0010)) JO L 191 de 19.7.2002, p. 22.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc11-L_2006157PT.01008701-E0011) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0011)) JO L 145 de 30.4.2004, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc12-L_2006157PT.01008701-E0012) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc13-L_2006157PT.01008701-E0013) [JO L 52 de 25.2.2005, p. 51](http://publications.europa.eu/resource/oj/JOL_2005_052_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0013)) JO L 52 de 25.2.2005, p. 51.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc14-L_2006157PT.01008701-E0014) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) ([JO L 375 de 31.12.1985, p. 3](http://publications.europa.eu/resource/oj/JOL_1985_375_R_TOC)). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE do Parlamento Europeu e do Conselho ([JO L 79 de 24.3.2005, p. 9](http://publications.europa.eu/resource/oj/JOL_2005_079_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0014)) Directiva 85/611/CEE do Conselho, de 20 de Dezembro de 1985, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento colectivo em valores mobiliários (OICVM) (JO L 375 de 31.12.1985, p. 3). Directiva com a última redacção que lhe foi dada pela Directiva 2005/1/CE do Parlamento Europeu e do Conselho (JO L 79 de 24.3.2005, p. 9).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc15-L_2006157PT.01008701-E0015) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0015)) JO L 281 de 23.11.1995, p. 31. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc16-L_2006157PT.01008701-E0016) [JO L 126 de 26.5.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_126_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/29/CE da Comissão ([JO L 70 de 9.3.2006, p. 50](http://publications.europa.eu/resource/oj/JOL_2006_070_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0016)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2006/29/CE da Comissão (JO L 70 de 9.3.2006, p. 50).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc17-L_2006157PT.01008701-E0017) [JO L 207 de 18.8.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_207_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0017)) JO L 207 de 18.8.2003, p. 1.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc18-L_2006157PT.01008701-E0018) [JO L 19 de 24.1.1989, p. 16](http://publications.europa.eu/resource/oj/JOL_1989_019_R_TOC). Directiva alterada pela Directiva 2001/19/CE do Parlamento Europeu e do Conselho ([JO L 206 de 31.7.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_206_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0018)) JO L 19 de 24.1.1989, p. 16. Directiva alterada pela Directiva 2001/19/CE do Parlamento Europeu e do Conselho (JO L 206 de 31.7.2001, p. 1).
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc19-L_2006157PT.01008701-E0019) [JO L 13 de 19.1.2000, p. 12](http://publications.europa.eu/resource/oj/JOL_2000_013_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0019)) JO L 13 de 19.1.2000, p. 12.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc20-L_2006157PT.01008701-E0020) Directiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de Novembro de 2003, relativa ao prospecto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([JO L 345 de 31.12.2003, p. 64](http://publications.europa.eu/resource/oj/JOL_2003_345_R_TOC)).
+> ([^20^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0020)) Directiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de Novembro de 2003, relativa ao prospecto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação (JO L 345 de 31.12.2003, p. 64).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc21-L_2006157PT.01008701-E0021) [JO L 149 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_149_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0021)) JO L 149 de 30.4.2004, p. 1.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/a8cd02f3-13f5-4235-bb66-2be2a8d42ef5.0017.03/DOC_1#ntc22-L_2006157PT.01008701-E0022) Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários são admitidos à negociação num mercado regulamentado ([JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC)).
+> ([^22^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0022)) Directiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários são admitidos à negociação num mercado regulamentado (JO L 390 de 31.12.2004, p. 38).
+
+> ([^23^](http://publications.europa.eu/resource/cellar/92038b0f-5d87-4de3-840e-e89ce569e85e.0018.03/DOC_1#src.E0023)) JO L 157 de 9.6.2006, p. 87.».

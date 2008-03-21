@@ -6,6 +6,6 @@
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-3. O Comité aprovará o seu regulamento interno.
+2-A. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 
-4. Sem prejuízo das medidas de execução já adoptadas e salvo para as disposições referidas no artigo 26.º, no termo de um período de dois anos a contar da aprovação da presente directiva e, o mais tardar, em 1 de Abril de 2008, deve ser suspensa a aplicação das disposições da presente directiva que estabelecem a adopção de normas técnicas, alterações e decisões nos termos do n.º 2. Deliberando sob proposta da Comissão, o Parlamento Europeu e o Conselho podem renovar as disposições em questão nos termos do artigo 251.º do Tratado e, para este efeito, devem reexaminá-las antes do termo do período ou da data atrás mencionados.
+3. Até 31 de Dezembro de 2010 e, posteriormente, pelo menos de três em três anos, a Comissão procede à revisão das disposições relativas às suas competências de execução e apresenta um relatório ao Parlamento Europeu e ao Conselho sobre o respectivo funcionamento. O relatório aprecia, em especial, a necessidade de a Comissão propor alterações à presente directiva, tendo em vista garantir uma delimitação correcta das competências de execução que lhe estão atribuídas. A conclusão quanto à necessidade ou desnecessidade de proceder a alterações deve ser justificada de forma pormenorizada. Se necessário, o relatório é acompanhado de uma proposta legislativa destinada a alterar as disposições relativas às competências de execução atribuídas à Comissão.

@@ -36,4 +36,4 @@ b) Já tiverem sido iniciados processos judiciais relativamente às mesmas medid
 
 c) Tiver sido proferida sentença transitada em julgado relativamente às mesmas acções e contra as mesmas pessoas pelas autoridades competentes do Estado-Membro requerido.
 
-7. A Comissão pode adoptar, nos termos do n.º 2 do artigo 48.º, medidas de execução destinadas a facilitar a cooperação entre autoridades competentes quanto a procedimentos de troca de informações e às modalidades de investigações transfronteiras previstas nos n.^os^ 2 a 4 do presente artigo.
+7. A Comissão pode adoptar[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) —————º—————º—————**◄** medidas de execução destinadas a facilitar a cooperação entre autoridades competentes quanto a procedimentos de troca de informações e às modalidades de investigações transfronteiras previstas nos n.^os^ 2 a 4 do presente artigo.[**►M1**](http://publications.europa.eu/resource/celex/32008L0030) Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 48.º **◄**
