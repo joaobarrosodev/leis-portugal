@@ -12,7 +12,7 @@ d) *Estado-membro da sucursal*: o Estado-membro no qual se situa a sucursal que 
 
 e) *Estado-membro da prestação de serviços*: o Estado-membro em que se situa o risco, de acordo com a alínea d) do artigo 2.º da Directiva 88/357/CEE, sempre que este seja coberto por uma empresa de seguros ou uma sucursal situada noutro Estado-membro;
 
-f) *Controlo*: a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE ([^9^](http://publications.europa.eu/resource/cellar/c6d37122-c259-4799-bad8-84607d7d5d2e.0018.03/DOC_1#E0009)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
+f) *Controlo*: a relação que existe entre uma empresa-mãe e uma filial, tal como prevista no artigo 1.º da Directiva 83/349/CEE ([^9^](http://publications.europa.eu/resource/cellar/2b55d7d9-96b5-4a77-8a07-76dd81f4c13b.0018.03/DOC_1#E0009)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa;
 
 g) *Participação qualificada*: a detenção, numa empresa, de forma directa ou indirecta, de pelo menos 10 % do capital ou dos direitos de voto ou qualquer outra possibilidade de exercer uma influência significativa na gestão da empresa em que é detida uma participação.
 
@@ -24,7 +24,7 @@ j) *Mercado regulamentado*: um mercado financeiro caracterizado pelo Estado-memb
 
 — um financiamento regular e
 
-— pelo facto de existirem disposições estabelecidas ou aprovadas pelas autoridades apropriadas que definem as condições de funcionamento do mercado, as condições de acesso ao mercado, bem como, sempre que a Directiva 79/279/CEE do Conselho, de 5 de Março de 1979, relativa à coordenação das condições de admissão de valores mobiliários à cotação oficial de uma bolsa de valores ([^12^](http://publications.europa.eu/resource/cellar/c6d37122-c259-4799-bad8-84607d7d5d2e.0018.03/DOC_1#E0012)), se aplique, as condições de admissão à cotação fixadas nessa directiva e, sempre que essa directiva não se aplique, as condições a preencher por esses instrumentos financeiros para poderem ser efectivamente negociados no mercado.
+— pelo facto de existirem disposições estabelecidas ou aprovadas pelas autoridades apropriadas que definem as condições de funcionamento do mercado, as condições de acesso ao mercado, bem como, sempre que a Directiva 79/279/CEE do Conselho, de 5 de Março de 1979, relativa à coordenação das condições de admissão de valores mobiliários à cotação oficial de uma bolsa de valores ([^12^](http://publications.europa.eu/resource/cellar/2b55d7d9-96b5-4a77-8a07-76dd81f4c13b.0018.03/DOC_1#E0012)), se aplique, as condições de admissão à cotação fixadas nessa directiva e, sempre que essa directiva não se aplique, as condições a preencher por esses instrumentos financeiros para poderem ser efectivamente negociados no mercado.
 
 k) *Autoridades competentes*: as autoridades nacionais que exercem, por força de lei ou de regulamentação, a supervisão das empresas de seguros;
 
@@ -32,4 +32,4 @@ l) *Relações estreitas*: uma situação em que duas ou mais pessoas singulares
 
 a) Uma participação, ou seja, o facto de deter, directamente ou através de uma relação de controlo, 20 % ou mais dos direitos de voto ou do capital de uma empresa; ou
 
-b) Uma relação do controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, tal como prevista nos n.^os^ 1 e 2 do artigo 1.º da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/c6d37122-c259-4799-bad8-84607d7d5d2e.0018.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa; uma empresa filial de uma empresa filial é igulamente considerada como filial da empresa-mãe de que essas empresas dependem.
+b) Uma relação do controlo, ou seja, a relação existente entre uma empresa-mãe e uma filial, tal como prevista nos n.^os^ 1 e 2 do artigo 1.º da Directiva 83/349/CEE ([^13^](http://publications.europa.eu/resource/cellar/2b55d7d9-96b5-4a77-8a07-76dd81f4c13b.0018.03/DOC_1#E0013)), ou uma relação da mesma natureza entre qualquer pessoa singular ou colectiva e uma empresa; uma empresa filial de uma empresa filial é igulamente considerada como filial da empresa-mãe de que essas empresas dependem.

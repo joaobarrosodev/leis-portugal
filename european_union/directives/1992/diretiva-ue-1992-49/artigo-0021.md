@@ -16,7 +16,7 @@ e) Terrenos e edifícios, bem como direitos reais imobiliários;
 
 B. **Créditos**
 
-f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas, e sobre entidades instrumentais referidas no artigo 46.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^24^](http://publications.europa.eu/resource/cellar/c6d37122-c259-4799-bad8-84607d7d5d2e.0018.03/DOC_1#E0024));
+f) Créditos sobre resseguradoras, incluindo a parte destas nas provisões técnicas, e sobre entidades instrumentais referidas no artigo 46.º da Directiva 2005/68/CE do Parlamento Europeu e do Conselho, de 16 de Novembro de 2005, relativa ao resseguro ([^24^](http://publications.europa.eu/resource/cellar/2b55d7d9-96b5-4a77-8a07-76dd81f4c13b.0018.03/DOC_1#E0024));
 
 g) Depósitos em empresas cedentes; dívidas destas empresas;
 
@@ -38,7 +38,7 @@ n) Custos de aquisição diferidos;
 
 o) Juros e rendas corridos não vencidos e outras contas de regularização.
 
-No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 77/780/CEE ([^25^](http://publications.europa.eu/resource/cellar/c6d37122-c259-4799-bad8-84607d7d5d2e.0018.03/DOC_1#E0025)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
+No que respeita à associação de subscritores denominada «Lloyd's», as categorias de activos incluem igualmente as garantias e as cartas de crédito emitidas por instituições de crédito na acepção da Directiva 77/780/CEE ([^25^](http://publications.europa.eu/resource/cellar/2b55d7d9-96b5-4a77-8a07-76dd81f4c13b.0018.03/DOC_1#E0025)) ou por empresas de seguros, bem como as quantias verificáveis resultantes das apólices de seguro de vida, na medida em que representem fundos pertencentes aos membros.
 
 A inclusão de um activo ou de uma categoria de activos na lista constante do primeiro parágrafo não implica que todos esses activos devam ser automaticamente admitidos em representação das provisões técnicas. Os Estados-Membros de origem devem estabelecer regras mais detalhadas, fixando as condições de utilização dos activos admissíveis.
 

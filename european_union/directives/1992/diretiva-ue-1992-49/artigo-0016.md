@@ -30,6 +30,24 @@ Quando as informações tiverem origem noutro Estado-Membro, apenas poderão ser
 
 no exercício das suas funções de supervisão, nem a transmissão aos organismos incumbidos da gestão de processos obrigatórios de liquidação ou de fundos de garantia das informações necessárias para o exercício das suas funções. As informações recebidas por essas autoridades, organismos e pessoas ficam sujeitas a sigilo profissional, nos termos do n.º 1.
 
+5a. Sem prejuízo do disposto nos n.^os^ 1 a 4, os Estados-Membros podem autorizar trocas de informações entre, por um lado, as autoridades competentes e, por outro:
+
+— as autoridades responsáveis pela supervisão dos organismos intervenientes na liquidação e nos processos de falência de empresas de seguros ou de resseguros e noutros processos análogos,
+
+— as autoridades responsáveis pela supervisão das pessoas encarregadas da revisão oficial das contas das empresas de seguros, das empresas de resseguros, das instituições de crédito, das empresas de investimento e de outras instituições financeiras,
+
+— os actuários independentes das empresas de seguros ou das empresas de resseguros que exerçam, nos termos da lei, uma função de supervisão sobre estas, bem como os organismos com competência para a supervisão desses actuários.
+
+Os Estados-Membros que façam uso da faculdade prevista no primeiro parágrafo devem exigir que sejam preenchidas pelo menos as seguintes condições:
+
+— as informações devem destinar-se ao exercício do controlo ou da supervisão legal a que se refere o primeiro parágrafo,
+
+— as informações recebidas neste contexto ficarão sujeitas ao sigilo profissional a que se refere o n.º 1,
+
+— se as informações forem originárias de outro Estado-Membro, só podem ser comunicadas com o acordo expresso das autoridades competentes que as tiverem transmitido e, se for caso disso, exclusivamente para os fins para os quais as referidas autoridades tiverem dado o seu acordo.
+
+Os Estados-Membros devem comunicar à Comissão e aos outros Estados-Membros a identidade das autoridades, pessoas ou organismos a quem podem ser comunicadas informações nos termos do presente número.
+
 5b. Sem prejuízo do disposto nos n.^os^ 1 a 4, os Estados-membros, com o objectivo de reforçar a estabilidade do sistema financeiro, incluindo a integridade deste, podem autorizar a troca de informações entre as autoridades competentes ou organismos encarregados por lei da detecção das infracções ao direito das sociedades e das investigações sobre essas infracções.
 
 Os Estados-membros que façam uso da faculdade prevista no primeiro parágrafo exigirão que sejam preenchidas as seguintes condições mínimas:
@@ -56,20 +74,8 @@ A Comissão elaborará, até 31 de Dezembro do ano 2000, um relatório sobre a a
 
 informações destinadas ao exercício das suas funções, nem impede essas autoridades ou organismos de comunicar às autoridades competentes as informações de que necessitem para efeitos de aplicação do n.º 4. As informações recebidas neste contexto ficam sujeitas ao sigilo profissional a que se refere o presente artigo.
 
-6. Sem prejuízo do disposto nos n.^os^ 1 a 4, os Estados-Membros podem autorizar trocas de informações entre, por um lado, as autoridades competentes e, por outro:
+6. Além disso, e não obstante o disposto nos n.^os^ 1 e 4, os Estados-membros podem, por força de disposições legais, autorizar a comunicação de certas informações a outros departamentos das suas administrações centrais responsáveis pela legislação sobre a supervisão das instituições de crédito, das instituições financeiras, dos serviços de investimento e das companhias de seguros, bem como aos inspectores mandatados por esses departamentos.
 
-— as autoridades responsáveis pela supervisão dos organismos intervenientes na liquidação e nos processos de falência de empresas de seguros ou de resseguros e noutros processos análogos,
+Todavia, essas informações só podem ser fornecidas quando tal se revelar necessário por razões de supervisão prudencial.
 
-— as autoridades responsáveis pela supervisão das pessoas encarregadas da revisão oficial das contas das empresas de seguros, das empresas de resseguros, das instituições de crédito, das empresas de investimento e de outras instituições financeiras,
-
-— os actuários independentes das empresas de seguros ou das empresas de resseguros que exerçam, nos termos da lei, uma função de supervisão sobre estas, bem como os organismos com competência para a supervisão desses actuários.
-
-Os Estados-Membros que façam uso da faculdade prevista no primeiro parágrafo devem exigir que sejam preenchidas pelo menos as seguintes condições:
-
-— as informações devem destinar-se ao exercício do controlo ou da supervisão legal a que se refere o primeiro parágrafo,
-
-— as informações recebidas neste contexto ficarão sujeitas ao sigilo profissional a que se refere o n.º 1,
-
-— se as informações forem originárias de outro Estado-Membro, só podem ser comunicadas com o acordo expresso das autoridades competentes que as tiverem transmitido e, se for caso disso, exclusivamente para os fins para os quais as referidas autoridades tiverem dado o seu acordo.
-
-Os Estados-Membros devem comunicar à Comissão e aos outros Estados-Membros a identidade das autoridades, pessoas ou organismos a quem podem ser comunicadas informações nos termos do presente número.
+Contudo, os Estados-membros estipularão que as informações recebidas ao abrigo dos n.^os^ 2 e 5 e as obtidas através das verificações ^in loco^ referidas no artigo 14.º da Directiva 73/239/CEE não possam nunca ser comunicadas nos termos do presente número, salvo acordo explícito da autoridade competente que tenha comunicado as informações ou da autoridade competente do Estado-membro em que tenha sido efectuada a verificação indicações ^in loco^.

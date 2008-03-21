@@ -1,6 +1,6 @@
 ###### Artigo 51.º
 
-As adaptações técnicas seguintes, a introduzir às directivas 73/239/CEE e 88/357/CEE, bem como à presente directiva, serão adoptadas de acordo com o processo previsto na Directiva 91/675/CEE:
+As adaptações técnicas seguintes, que têm por objecto alterar elementos não essenciais das Directivas 73/239/CEE e 88/357/CEE e da presente directiva, nomeadamente completando-as, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 2.º da Directiva 91/675/CEE:
 
 — alargamento das formas jurídicas previstas no n.º 1, alínea a), do artigo 8.º da Directiva 73/239/CEE,
 
