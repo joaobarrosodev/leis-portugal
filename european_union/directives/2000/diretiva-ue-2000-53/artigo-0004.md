@@ -10,7 +10,7 @@ c) Os fabricantes de veículos, em colaboração com os fabricantes de materiais
 
 a) Os Estados-Membros assegurarão que os materiais e componentes dos veículos comercializados a partir de 1 de Julho de 2003 não contenham chumbo, mercúrio, cádmio ou crómio hexavalente, excepto nos casos enunciados no Anexo II e nas condições aí especificadas;
 
-b) A Comissão pode, nos termos do artigo 11.º, regularmente e de acordo com o progresso técnico e científico, alterar o anexo II para:
+b) [**►M5**](http://publications.europa.eu/resource/celex/32008L0033) O anexo II deve ser alterado regularmente e de acordo com o progresso técnico e científico para:**◄**
 
 i) se necessário, estabelecer as concentrações máximas até às quais é tolerada a presença das substâncias referidas na alínea a) em materiais e componentes específicos de veículos,
 

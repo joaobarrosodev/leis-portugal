@@ -10,7 +10,7 @@ b) O mais tardar até 1 de Janeiro de 2015, a reutilização e valorização de 
 
 O mais tardar até 31 de Dezembro de 2005, o Parlamento Europeu e o Conselho devem voltar a analisar os objectivos referidos na alínea b), com base num relatório da Comissão acompanhado de uma proposta. No seu relatório, a Comissão deve ter em conta o desenvolvimento da composição dos veículos em termos de materiais utilizados e quaisquer outros aspectos ambientais importantes relacionados com os veículos.
 
-A Comissão deve estabelecer, nos termos do artigo 11.º, as regras de execução necessárias para o controlo do cumprimento, pelos Estados-Membros, dos objectivos previstos no presente número. Ao fazê-lo, a Comissão terá em consideração todos os elementos pertinentes, nomeadamente a disponibilidade de informações e a evolução das exportações e importações de veículos em fim de vida. A Comissão tomará esta medida o mais tardar até 21 de Outubro de 2002.
+Devem ser estabelecidas as regras de execução necessárias para o controlo do cumprimento pelos Estados-Membros dos objectivos previstos no primeiro parágrafo. Ao propor essas regras, a Comissão deve ter em consideração todos os elementos pertinentes, nomeadamente a disponibilidade de informações e a evolução das exportações e importações de veículos em fim de vida. Essas regras de execução, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º
 
 3. O Parlamento Europeu e o Conselho devem estabelecer, com base em proposta da Comissão, objectivos em matéria de reutilização e valorização e de reutilização e reciclagem relativamente aos anos posteriores a 2015.
 
