@@ -10,7 +10,7 @@ Caso seja necessário, nomeadamente para questões que não se insiram na esfera
 
 4. Os painéis científicos serão constituídos por cientistas independentes. Quando a Autoridade for instituída, serão criados os seguintes painéis científicos:
 
-a) Painel dos aditivos alimentares, aromatizantes, auxiliares tecnológicos e materiais em contacto com os géneros alimentícios;
+a) o Painel dos aditivos alimentares e fontes de nutrientes adicionados a géneros alimentícios;
 
 b) Painel dos aditivos e produtos ou substâncias utilizados nos alimentos para animais;
 
@@ -26,7 +26,9 @@ g) Painel dos contaminantes da cadeia alimentar;
 
 h) Painel da saúde e bem-estar animal;
 
-i) Painel da fitossanidade.
+i) Painel da fitossanidade;
+
+j) o Painel dos materiais em contacto com géneros alimentícios e das enzimas, aromatizantes e auxiliares tecnológicos.
 
 O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade, em conformidade com o procedimento previsto no n.º 2 do artigo 58.º
 
