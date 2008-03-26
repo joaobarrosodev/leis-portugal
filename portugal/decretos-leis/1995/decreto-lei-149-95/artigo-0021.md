@@ -1,8 +1,8 @@
-###### Artigo 21.º — Providência cautelar de entrega judicial e cancelamento de registo
+###### Artigo 21.º — Providência cautelar de entrega judicial
 
-1 - Se, findo o contrato por resolução ou pelo decurso do prazo sem ter sido exercido o direito de compra, o locatário não proceder à restituição do bem ao locador, pode este requerer ao tribunal providência cautelar consistente na sua entrega imediata ao requerente e no cancelamento do respectivo registo de locação financeira, caso se trate de bem sujeito a registo.
+1 - Se, findo o contrato por resolução ou pelo decurso do prazo sem ter sido exercido o direito de compra, o locatário não proceder à restituição do bem ao locador, pode este, após o pedido de cancelamento do registo da locação financeira, a efectuar por via electrónica sempre que as condições técnicas o permitam, requerer ao tribunal providência cautelar consistente na sua entrega imediata ao requerente.
 
-2 - Com o requerimento, o locador oferecerá prova sumária dos requisitos previstos no número anterior.
+2 - Com o requerimento, o locador oferece prova sumária dos requisitos previstos no número anterior, excepto a do pedido de cancelamento do registo, ficando o tribunal obrigado à consulta do registo, a efectuar, sempre que as condições técnicas o permitam, por via electrónica.
 
 3 - O tribunal ouvirá o requerido sempre que a audiência não puser em risco sério o fim ou a eficácia da providência.
 
@@ -12,8 +12,12 @@
 
 6 - Decretada a providência e independentemente da interposição de recurso pelo locatário, o locador pode dispor do bem, nos termos previstos no artigo 7.º
 
-7 - São subsidiariamente aplicáveis a esta providência as disposições gerais sobre providências cautelares, previstas no Código de Processo Civil, em tudo o que não estiver especialmente regulado no presente diploma.
+7 - Decretada a providência cautelar, o tribunal ouve as partes e antecipa o juízo sobre a causa principal, excepto quando não tenham sido trazidos ao procedimento, nos termos do n.º 2, os elementos necessários à resolução definitiva do caso.
 
-8 - O disposto nos números anteriores é aplicável a todos os contratos de locação financeira, qualquer que seja o seu objecto
+8 - São subsidiariamente aplicáveis a esta providência as disposições gerais sobre providências cautelares, previstas no Código de Processo Civil, em tudo o que não estiver especialmente regulado no presente diploma.
+
+9 - O disposto nos números anteriores é aplicável a todos os contratos de locação financeira, qualquer que seja o seu objecto
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 30/2008 - Diário da República n.º 39/2008, Série I de 2008-02-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2008-247722), em vigor a partir de 2008-03-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 265/97 - Diário da República n.º 228/1997, Série I-A de 1997-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/265-1997-661566), em vigor a partir de 1997-10-07

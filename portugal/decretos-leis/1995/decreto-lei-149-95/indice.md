@@ -34,7 +34,7 @@
 
 [Artigo 16.º — Mora no pagamento das rendas](artigo-0016.md)
 
-[Artigo 17.º — Resolução do contrato](artigo-0017.md)
+[Artigo 17.º — Resolução do contrato por incumprimento e cancelamento do registo](artigo-0017.md)
 
 [Artigo 18.º — Casos específicos de resolução do contrato](artigo-0018.md)
 
@@ -42,7 +42,7 @@
 
 [Artigo 20.º — Antecipação das rendas](artigo-0020.md)
 
-[Artigo 21.º — Providência cautelar de entrega judicial e cancelamento de registo](artigo-0021.md)
+[Artigo 21.º — Providência cautelar de entrega judicial](artigo-0021.md)
 
 [Artigo 22.º — Operações anteriores ao contrato](artigo-0022.md)
 
