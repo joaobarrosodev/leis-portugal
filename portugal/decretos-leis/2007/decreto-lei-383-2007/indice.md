@@ -28,4 +28,6 @@
 
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)

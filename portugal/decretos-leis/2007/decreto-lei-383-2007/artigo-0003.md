@@ -12,10 +12,12 @@ d) Membros dos tribunais internacionais e das comissões de inquérito, de media
 
 e) Membros da Casa Civil e Militar do Presidente da República;
 
-f) Pessoas que acompanhem oficialmente as entidades mencionadas nas alíneas a) a m) do n.º 1 do artigo 2.º;
+f) Pessoas que acompanhem oficialmente as entidades mencionadas nas alíneas a) a n) do n.º 1 do artigo 2.º;
 
 g) Secretários-gerais do Ministério dos Negócios Estrangeiros e da Presidência do Conselho de Ministros;
 
 h) Dirigentes máximos dos serviços de cada ministério com atribuições na área das relações internacionais.
 
 2 - Pode ser, igualmente, concedido passaporte diplomático ao cônjuge de entidade referida no número anterior ou pessoa que com aquela viva em união de facto, nos termos da lei, quando possua nacionalidade portuguesa e quando com ela tenha de viajar.
+
+> Alterado pelo/a ARTIGO ÚNICO do/a [Decreto-Lei n.º 52/2008 - Diário da República n.º 58/2008, Série I de 2008-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2008-246793), em vigor a partir de 2008-03-29

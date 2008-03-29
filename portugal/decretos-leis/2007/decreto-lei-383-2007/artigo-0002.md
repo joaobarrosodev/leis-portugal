@@ -22,18 +22,22 @@ i) O Procurador-Geral da República;
 
 j) O Provedor de Justiça;
 
-l) Os Presidentes das Assembleias Legislativas das Regiões Autónomas;
+l) Representantes da República para as Regiões Autónomas dos Açores e da Madeira;
 
-m) Os Presidentes dos Governos Regionais;
+m) Os Presidentes das Assembleias Legislativas das Regiões Autónomas;
 
-n) Os Deputados à Assembleia da República;
+n) Os Presidentes dos Governos Regionais;
 
-o) Os funcionários do serviço diplomático do Ministério dos Negócios Estrangeiros;
+o) Os Deputados à Assembleia da República;
 
-p) Os funcionários do quadro especializado do Ministério dos Negócios Estrangeiros.
+p) Os funcionários do serviço diplomático do Ministério dos Negócios Estrangeiros;
+
+q) Os funcionários do quadro especializado do Ministério dos Negócios Estrangeiros.
 
 2 - São, igualmente, titulares de passaporte diplomático, quando possuam nacionalidade portuguesa:
 
 a) O cônjuge de entidade referida no número anterior ou pessoa que com aquela viva em união de facto, nos termos da lei;
 
-b) Sem prejuízo do disposto na alínea anterior, as pessoas de família das entidades referidas nas alíneas o) e p) do número anterior, quando com elas vivam e com elas tenham de viajar por razões profissionais destas, que não exerçam qualquer profissão e que se encontrem a seu cargo.
+b) Sem prejuízo do disposto na alínea anterior, as pessoas de família das entidades referidas nas alíneas p) e q) do número anterior, quando com elas vivam e com elas tenham de viajar por razões profissionais destas, que não exerçam qualquer profissão e que se encontrem a seu cargo.
+
+> Alterado pelo/a ARTIGO ÚNICO do/a [Decreto-Lei n.º 52/2008 - Diário da República n.º 58/2008, Série I de 2008-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2008-246793), em vigor a partir de 2008-03-29
