@@ -12,4 +12,6 @@
 
 [Capítulo V — Inutilização e extravio](capitulo-v.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Estampilha especial para tabacos manufacturados](anexo/anexo.md)
