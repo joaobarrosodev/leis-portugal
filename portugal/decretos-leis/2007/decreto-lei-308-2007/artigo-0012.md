@@ -2,10 +2,12 @@
 
 1 - O apoio financeiro do Porta 65 - Jovem é concedido sob a forma de subvenção mensal não reembolsável pelo período de um ano, podendo ser renovado por igual período, até ao máximo de duas renovações consecutivas.
 
-2 - A subvenção mensal corresponde a uma percentagem do valor da renda mensal, fixada com base na relação entre o RM dos jovens ou agregados jovens candidatos e a RMA na zona onde reside.
+2 - A subvenção mensal corresponde a uma percentagem do valor da renda mensal.
 
 3 - A subvenção é atribuída de forma decrescente para cada ano de renovação.
 
 4 - O modelo de apoio financeiro estabelecido nos números anteriores é regulado na portaria referida no n.º 3 do artigo 6.º
 
 5 - Cada jovem apenas pode beneficiar uma vez do programa, sem prejuízo da possibilidade de renovação do apoio, nos termos referidos no n.º 1.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 61-A/2008 - Diário da República n.º 62/2008, Suplemento n.º 1, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-a-2008-260917), em vigor a partir de 2008-03-29

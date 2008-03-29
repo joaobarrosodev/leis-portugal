@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Requisitos
 
-1 - Sem prejuízo do disposto no artigo 4.º, o acesso ao Porta 65 - Jovem depende do cumprimento dos seguintes requisitos à data da apresentação da candidatura:
+1 - Sem prejuízo do disposto no artigo 4.º, o acesso ao Porta 65 - Jovem depende do cumprimento dos seguintes requisitos:
 
 a) Todos os jovens ou membros do agregado jovem terem residência permanente na habitação a que se refere a candidatura;
 
@@ -10,7 +10,9 @@ c) Nenhum dos jovens ou membros do agregado jovem ser parente ou afim do senhori
 
 d) O RM do jovem ou do agregado não ser inferior a uma vez, nem superior a quatro vezes, o valor da renda máxima admitida;
 
-e) A soma dos rendimentos brutos auferidos pelo jovem e por todos os membros do agregado jovem ser compatível com uma taxa de esforço máxima de 40  %.
+e) A soma dos rendimentos brutos auferidos pelo jovem e por todos os membros do agregado jovem ser compatível com uma taxa de esforço máxima de 60 %;
+
+f) Em qualquer caso, o RM do jovem ou do agregado, corrigido nos termos do n.º 2 do artigo 5.º, não pode exceder quatro vezes a retribuição mínima mensal garantida (RMMG) na acepção prevista no n.º 1 do artigo 266.º do Código do Trabalho.
 
 2 - São, ainda, requisitos da candidatura:
 
@@ -25,3 +27,5 @@ c) A tipologia da habitação ser adequada à composição do agregado jovem ou 
 4 - A tipologia da habitação para cujo arrendamento é concedida a subvenção pode ser a imediatamente superior à prevista na alínea c) do n.º 2, se algum dos jovens ou dos elementos do agregado jovem for portador de deficiência com grau comprovado de incapacidade igual ou superior a 60  %.
 
 5 - Os valores da RMA para cada zona do país são estabelecidos na portaria a que se refere o n.º 3 do artigo 6.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 61-A/2008 - Diário da República n.º 62/2008, Suplemento n.º 1, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-a-2008-260917), em vigor a partir de 2008-03-29

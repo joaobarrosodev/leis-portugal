@@ -8,6 +8,8 @@
 
 4 - As candidaturas em apreciação que não vierem a ser aprovadas até à data de entrada em vigor do presente decreto-lei são automaticamente incluídas no âmbito da primeira fase de candidaturas do Porta 65 - Jovem, sem prejuízo de os candidatos terem de proceder à instrução da candidatura, complementada com os elementos que decorrem da aplicação deste regime.
 
-5 - Os beneficiários do IAJ à data da publicação do presente decreto-lei podem candidatar-se ao Porta 65 - Jovem no período de candidatura de 2007.
+5 - Os jovens beneficiários do IAJ ao abrigo do Decreto-Lei n.º 162/92, de 5 de Agosto, podem candidatar-se ao Porta 65 - Jovem, sem prejuízo do cumprimento do disposto no artigo 8.º
 
 6 - A aprovação da candidatura prevista no número anterior no âmbito do Porta 65 - Jovem determina a imediata cessação da atribuição do incentivo do IAJ, caso os jovens ou algum elemento do agregado jovem sejam beneficiários do mesmo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 61-A/2008 - Diário da República n.º 62/2008, Suplemento n.º 1, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/61-a-2008-260917), em vigor a partir de 2008-03-29

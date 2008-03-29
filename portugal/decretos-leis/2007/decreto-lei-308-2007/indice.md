@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I — Disposições gerais
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -75,3 +77,5 @@
 [Artigo 30.º — Norma revogatória](artigo-0030.md)
 
 [Artigo 31.º — Entrada em vigor](artigo-0031.md)
+
+[Assinatura](assinatura.md)
