@@ -10,7 +10,7 @@ b) Compare bens ou serviços que respondam às mesmas necessidades ou que tenham
 
 c) Compare objectivamente uma ou mais características essenciais, pertinentes, comprováveis e representativas desses bens ou serviços, entre as quais se pode incluir o preço;
 
-d) Não gere confusão no mercado entre o anunciante e um concorrente ou entre marcas, designações comerciais, outros sinais distintivos, bens ou serviços do anunciante ou de um concorrente;
+d) Não gere confusão no mercado entre os profissionais, entre o anunciante e um concorrente ou entre marcas, designações comerciais, outros sinais distintivos, bens ou serviços do anunciante e os de um concorrente;
 
 e) Não desacredite ou deprecie marcas, designações comerciais, outros sinais distintivos, bens, serviços, actividades ou situação de um concorrente;
 
@@ -25,5 +25,7 @@ h) Não apresente um bem ou serviço como sendo imitação ou reprodução de um
 4 - Quando a oferta especial a que se refere o número anterior ainda não se tenha iniciado deverá indicar-se também a data de início do período durante o qual é aplicável o preço especial ou qualquer outra condição específica.
 
 5 - O ónus da prova da veracidade da publicidade comparativa recai sobre o anunciante.
+
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 57/2008 - Diário da República n.º 60/2008, Série I de 2008-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504), em vigor a partir de 2008-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)

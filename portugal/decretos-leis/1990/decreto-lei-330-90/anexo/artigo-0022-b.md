@@ -10,4 +10,6 @@
 
 5 - A comprovação científica a que se refere o n.º 2 bem como os dados de facto e os benefícios a que se refere o número anterior presumem-se inexistentes ou inexactos se as provas exigidas não forem imediatamente apresentadas ou forem insuficientes.
 
+> Revogado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 57/2008 - Diário da República n.º 60/2008, Série I de 2008-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-2008-246504), em vigor a partir de 2008-04-01
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 275/98 - Diário da República n.º 208/1998, Série I-A de 1998-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/275-1998-243884)

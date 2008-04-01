@@ -125,3 +125,7 @@
 [Artigo 40.º — Regras especiais sobre competências](anexo/artigo-0040.md)
 
 [Artigo 41.º — Medidas cautelares](anexo/artigo-0041.md)
+
+[Artigo 42.º — Legitimidade de profissionais e concorrentes](anexo/artigo-0042.md)
+
+[Artigo 43.º — Comunicação dirigida exclusivamente a profissionais](anexo/artigo-0043.md)
