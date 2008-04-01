@@ -24,17 +24,17 @@ O montante total dos pagamentos directos nacionais complementares que podem ser 
 
 Quadro 2 Chipre: Pagamentos directos nacionais complementares em caso de aplicação do regime de pagamento único por superfície
 
-| Regime de pagamento único por superfície |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| Sector | 2004 | 2005 | 2006 | 2007 | 2008 |
-| Culturas arvenses (com excepção do trigo duro) | 6 182 503 | 3 997 873 | 2 687 095 | 1 303 496 | 0 |
-| Trigo duro | 2 654 980 | 2 469 490 | 2 358 196 | 2 240 719 | 2 018 131 |
-| Leguminosas para grão | 27 346 | 20 566 | 16 498 | 12 204 | 4 068 |
-| Leite e produtos lácteos | 1 153 380 | 2 323 212 | 3 501 948 | 3 492 448 | 3 474 448 |
-| Carne de bovino | 4 608 945 | 4 608 945 | 4 608 945 | 4 608 945 | 4 608 945 |
-| Ovinos e caprinos | 10 932 782 | 10 887 782 | 10 860 782 | 10 832 282 | 10 778 282 |
-| Azeite | 7 215 000 | 6 855 000 | 6 639 000 | 6 411 000 | 5 979 000 |
-| Uvas secas | 182 325 | 176 715 | 173 349 | 169 796 | 163 064 |
-| Bananas | 4 368 300 | 4 358 700 | 4 352 940 | 4 346 860 | 4 335 340 |
-| Tabaco | 1 049 000 | 1 046 750 | 1 045 400 | 1 043 975 | 1 041 275 |
-| Total | 38 374 562 | 36 745 034 | 36 244 154 | 34 461 726 | 32 402 554 |
+| Regime de pagamento único por superfície |  |  |  |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Sector | 2004 | 2005 | 2006 | 2007 | 2008 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 2009**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 2010**◄** |
+| Culturas arvenses (com excepção do trigo duro) | 6 182 503 | 3 997 873 | 2 687 095 | 1 303 496 | 0 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 0**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 0**◄** |
+| Trigo duro | 2 654 980 | 2 469 490 | 2 358 196 | 2 240 719 | 2 018 131 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 1 795 543**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 1 572 955**◄** |
+| Leguminosas para grão | 27 346 | 20 566 | 16 498 | 12 204 | 4 068 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 0**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 0**◄** |
+| Leite e produtos lácteos | 1 153 380 | 2 323 212 | 3 501 948 | 3 492 448 | 3 474 448 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 3 456 448**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 3 438 488**◄** |
+| Carne de bovino | 4 608 945 | 4 608 945 | 4 608 945 | 4 608 945 | 4 608 945 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 4 608 945**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 4 608 945**◄** |
+| Ovinos e caprinos | 10 932 782 | 10 887 782 | 10 860 782 | 10 832 282 | 10 778 282 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 10 724 282**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 10 670 282**◄** |
+| Azeite | 7 215 000 | 6 855 000 | 6 639 000 | 6 411 000 | 5 979 000 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 5 547 000**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 5 115 000**◄** |
+| Uvas secas | 182 325 | 176 715 | 173 349 | 169 796 | 163 064 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 156 332**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 149 600**◄** |
+| Bananas | 4 368 300 | 4 358 700 | 4 352 940 | 4 346 860 | 4 335 340 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 4 323 820**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 4 312 300**◄** |
+| Tabaco | 1 049 000 | 1 046 750 | 1 045 400 | 1 043 975 | 1 041 275 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 1 038 575**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 1 035 875**◄** |
+| Total | 38 374 562 | 36 745 034 | 36 244 154 | 34 461 726 | 32 402 554 | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 31 650 945**◄** | [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) 30 903 405**◄** |

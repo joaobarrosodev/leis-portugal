@@ -250,7 +250,7 @@
 
 [Artigo 71.ºF — Regionalização do regime de pagamento único](artigo-0071-f.md)
 
-[Artigo 71.ºH — Prados](artigo-0071-h.md)
+[Artigo 71.º-H — Pastagens](artigo-0071-h.md)
 
 [Artigo 71.ºI — Prémio aos produtos lácteos e pagamentos complementares](artigo-0071-i.md)
 
@@ -614,7 +614,7 @@
 
 ### Requisitos legais de gestão referidos nos artigos 3.º e 4.º
 
-### A. Aplicável a partir de 1.1.2005[►A2](http://publications.europa.eu/resource/celex/12005S) ([^70^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0084))◄
+### A. Aplicável a partir de 1.1.2005[►A2](http://publications.europa.eu/resource/celex/12005S) ([^70^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#E0084))◄
 
 [Ambiente](anexo-iii/ambiente.md)
 
@@ -622,13 +622,13 @@
 
 [Identificação e registo de animais](anexo-iii/identificacao-e-registo-de-animais.md)
 
-### B. Aplicável a partir de 1.1.2006[►A2](http://publications.europa.eu/resource/celex/12005S) ([^71^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0085))◄
+### B. Aplicável a partir de 1.1.2006[►A2](http://publications.europa.eu/resource/celex/12005S) ([^71^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#E0085))◄
 
 [Saúde pública, saúde animal e fitossanidade](anexo-iii/saude-publica-saude-animal-e-fitossanidade.md)
 
 [Notificação de doenças](anexo-iii/notificacao-de-doencas.md)
 
-### C. Aplicável a partir de 1.1.2007[►A2](http://publications.europa.eu/resource/celex/12005S) ([^72^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#E0086))◄
+### C. Aplicável a partir de 1.1.2007[►A2](http://publications.europa.eu/resource/celex/12005S) ([^72^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#E0086))◄
 
 [Bem-estar dos animais](anexo-iii/bem-estar-dos-animais.md)
 
@@ -742,164 +742,164 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0001)) Parecer emitido em 5 de Junho de 2003 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 64.
+> ([^2^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0002)) JO C 208 de 3.9.2003, p. 64.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0003)) Parecer emitido em 2 de Julho de 2003 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0003)) Parecer emitido em 2 de Julho de 2003 (ainda não publicado no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 113. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1244/2001 (JO L 173 de 27.6.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0004)) JO L 160 de 26.6.1999, p. 113. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1244/2001 (JO L 173 de 27.6.2001, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 103.
+> ([^5^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0006)) JO L 335 de 5.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 495/2001 da Comissão (JO L 72 de 14.3.2001, p. 6).
+> ([^6^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0006)) JO L 335 de 5.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 495/2001 da Comissão (JO L 72 de 14.3.2001, p. 6).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 80.
+> ([^7^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0008)) JO L 193 de 29.7.2000, p. 16. Regulamento alterado pelo Regulamento (CE) n.º 651/2002 da Comissão (JO L 101 de 17.4.2002, p. 3).
+> ([^8^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0008)) JO L 193 de 29.7.2000, p. 16. Regulamento alterado pelo Regulamento (CE) n.º 651/2002 da Comissão (JO L 101 de 17.4.2002, p. 3).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0009)) JO L 197 de 30.7.1994, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 962/2002 (JO L 149 de 7.6.2002, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0009)) JO L 197 de 30.7.1994, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 962/2002 (JO L 149 de 7.6.2002, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0010)) JO L 198 de 21.7.2001, p. 26.
+> ([^10^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0010)) JO L 198 de 21.7.2001, p. 26.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0011)) JO L 112 de 3.5.1994, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2582/2001 (JO L 345 de 29.12.2001, p. 5).
+> ([^11^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0011)) JO L 112 de 3.5.1994, p. 2. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2582/2001 (JO L 345 de 29.12.2001, p. 5).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0012)) JO L 206 de 16.8.1996, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 811/2000 (JO L 100 de 20.4.2000, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0012)) JO L 206 de 16.8.1996, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 811/2000 (JO L 100 de 20.4.2000, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1038/2001 (JO L 145 de 31.5.2001, p. 16).
+> ([^13^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1038/2001 (JO L 145 de 31.5.2001, p. 16).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0014)) JO L 246 de 5.11.1971, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 154/2002 (JO L 25 de 29.1.2002, p. 18).
+> ([^14^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0014)) JO L 246 de 5.11.1971, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 154/2002 (JO L 25 de 29.1.2002, p. 18).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0015)) JO L 184 de 27.7.1993, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 442/2002 (JO L 68 de 12.3.2002, p. 4).
+> ([^15^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0015)) JO L 184 de 27.7.1993, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 442/2002 (JO L 68 de 12.3.2002, p. 4).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0016)) JO L 160 de 26.6.1999, p. 21. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^16^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0016)) JO L 160 de 26.6.1999, p. 21. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0017)) JO L 198 de 21.7.2001, p. 11.
+> ([^17^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0017)) JO L 198 de 21.7.2001, p. 11.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0018)) JO L 198 de 21.7.2001, p. 45. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1922/2002 (JO L 293 de 29.10.2002, p. 11).
+> ([^18^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0018)) JO L 198 de 21.7.2001, p. 45. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1922/2002 (JO L 293 de 29.10.2002, p. 11).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0019)) JO L 341 de 22.12.2001, p. 3.
+> ([^19^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0019)) JO L 341 de 22.12.2001, p. 3.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0020)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^20^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0020)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0021)) JO L 204 de 11.8.2000, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0021)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0022)) JO L 5 de 9.1.2004, p. 8.
+> ([^22^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0022)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0023)) JO 172 de 30.9.1966, p. 3025. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1513/2001 (JO L 201 de 26.7.2001, p. 4).
+> ([^23^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0023)) JO 172 de 30.9.1966, p. 3025. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1513/2001 (JO L 201 de 26.7.2001, p. 4).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0024)) JO L 215 de 30.7.1992, p. 85.
+> ([^24^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0024)) JO L 215 de 30.7.1992, p. 85.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0025)) JO L 157 de 30.5.1998, p. 7.
+> ([^25^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0025)) JO L 157 de 30.5.1998, p. 7.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0026)) Regulamento (CE) n.º 2419/2001 da Comissão, de 11 de Dezembro de 2001, que estabelece normas de execução do sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitárias, estabelecido pelo Regulamento (CE) n.º 3508/1992 (JO L 327 de 12.12.2001, p. 11). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 2550/2001 (JO L 341 de 22.12.2001, p. 105).
+> ([^26^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0026)) Regulamento (CE) n.º 2419/2001 da Comissão, de 11 de Dezembro de 2001, que estabelece normas de execução do sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitárias, estabelecido pelo Regulamento (CE) n.º 3508/1992 (JO L 327 de 12.12.2001, p. 11). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 2550/2001 (JO L 341 de 22.12.2001, p. 105).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0027)) JO L 132 de 23.5.1990, p. 17. Regulamento revogado pelo Regulamento (CE) n.º 2529/2001 (JO 341 de 22.12.2001, p. 3).
+> ([^27^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0027)) JO L 132 de 23.5.1990, p. 17. Regulamento revogado pelo Regulamento (CE) n.º 2529/2001 (JO L 341 de 22.12.2001, p. 3).
 
-> ([^28^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0028)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 da Comissão (JO L 122 de 16.5.2003, p. 1).
+> ([^28^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0028)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 da Comissão (JO L 122 de 16.5.2003, p. 1).
 
-> ([^29^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0029)) JO L 118 de 20.5.1972, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1363/95 da Comissão (JO L 132 de 16.6.1995, p. 8).
+> ([^29^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0029)) JO L 118 de 20.5.1972, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1363/95 da Comissão (JO L 132 de 16.6.1995, p. 8).
 
-> ([^30^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0030)) JO L 123 de 17.5.2003, p. 42.
+> ([^30^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0030)) JO L 123 de 17.5.2003, p. 42.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0031)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 572/2003 da Comissão (JO L 82 de 29.3.2003, p. 20).
+> ([^31^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0031)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 572/2003 da Comissão (JO L 82 de 29.3.2003, p. 20).
 
-> ([^32^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0032)) Ver página 123 do presente Jornal Oficial.
+> ([^32^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0032)) Ver página 123 do presente Jornal Oficial.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0033)) JO L 270 de 21.10.2003, p. 123.
+> ([^33^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0033)) JO L 270 de 21.10.2003, p. 123.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0035)) Regulamento (CE) n.º 2316/1999 da Comissão, de 22 de Outubro de 1999, que estabelece normas de execução do Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 280 de 30.10.1999, p. 43). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1035/2003 (JO L 150 de 18.6.2003, p. 24).
+> ([^34^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0035)) Regulamento (CE) n.º 2316/1999 da Comissão, de 22 de Outubro de 1999, que estabelece normas de execução do Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 280 de 30.10.1999, p. 43). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1035/2003 (JO L 150 de 18.6.2003, p. 24).
 
-> ([^35^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0036)) Ver página 97 do presente Jornal Oficial.
+> ([^35^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0036)) Ver página 97 do presente Jornal Oficial.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0037)) JO L 358 de 31.12.1998, p. 17. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1983/2002 da Comissão (JO L 306 de 8.11.2002, p. 8).
+> ([^36^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0037)) JO L 358 de 31.12.1998, p. 17. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1983/2002 da Comissão (JO L 306 de 8.11.2002, p. 8).
 
-> ([^37^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0038)) JO L 200 de 8.8.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^37^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0038)) JO L 200 de 8.8.1977, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0039)) JO L 58 de 28.2.2006, p. 42.
+> ([^38^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0039)) JO L 58 de 28.2.2006, p. 42.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0040)) JO L 58 de 28.2.2006, p. 1.
+> ([^39^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0040)) JO L 58 de 28.2.2006, p. 1.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0041)) JO L 273 de 17.10.2007, p. 1
+> ([^40^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0041)) JO L 273 de 17.10.2007, p. 1
 
-> ([^41^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0042)) JO L 204 de 11.8.2000, p. 1.
+> ([^41^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0042)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0047)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1105/2003 (JO L 158 de 27.6.2003, p. 3).
+> ([^42^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0047)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1105/2003 (JO L 158 de 27.6.2003, p. 3).
 
-> ([^43^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0051)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE (JO L 125 de 23.5.1996, p. 10). Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^43^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0051)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE (JO L 125 de 23.5.1996, p. 10). Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^44^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0052)) Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias β-agonistas em produção animal e que revoga as Directivas 81/602/CEE, 88/146/CEE e 88/299/CEE (JO L 125 de 23.5.1996, p. 3).
+> ([^44^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0052)) Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias β-agonistas em produção animal e que revoga as Directivas 81/602/CEE, 88/146/CEE e 88/299/CEE (JO L 125 de 23.5.1996, p. 3).
 
-> ([^45^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0053)) Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 160 de 26.6.1999, p. 1).
+> ([^45^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0053)) Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 160 de 26.6.1999, p. 1).
 
-> ([^46^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0054)) Regulamento (CE) n.º 2316/1999 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 280 de 30.10.1999, p. 43).
+> ([^46^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0054)) Regulamento (CE) n.º 2316/1999 da Comissão que estabelece normas de execução do Regulamento (CE) n.º 1251/1999 do Conselho que institui um sistema de apoio aos produtores de determinadas culturas arvenses (JO L 280 de 30.10.1999, p. 43).
 
-> ([^47^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0055)) Regulamento (CEE) n.º 3508/92 do Conselho que estabelece um sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitários (JO L 355 de 5.12.1992, p. 1).
+> ([^47^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0055)) Regulamento (CEE) n.º 3508/92 do Conselho que estabelece um sistema integrado de gestão e de controlo relativo a determinados regimes de ajudas comunitários (JO L 355 de 5.12.1992, p. 1).
 
-> ([^48^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0056)) Directiva 92/102/CEE do Conselho relativa à identificação e ao registo de animais (JO L 355 de 5.12.1992, p. 32).
+> ([^48^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0056)) Directiva 92/102/CEE do Conselho relativa à identificação e ao registo de animais (JO L 355 de 5.12.1992, p. 32).
 
-> ([^49^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0057)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
+> ([^49^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0057)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
 
-> ([^50^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0058)) JO L 236 de 23.9.2003, p. 33.
+> ([^50^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0058)) JO L 236 de 23.9.2003, p. 33.
 
-> ([^51^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0059)) JO L 147 de 18.6.1993, p. 25.
+> ([^51^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0059)) JO L 147 de 18.6.1993, p. 25.
 
-> ([^52^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0060)) JO L 327 de 12.12.2001, p. 11.
+> ([^52^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0060)) JO L 327 de 12.12.2001, p. 11.
 
-> ([^53^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0061)) JO L 270 de 21.10.2003, p. 1.
+> ([^53^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0061)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^54^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0062)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^54^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0062)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^55^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0063)) JO L 341 de 22.12.2001, p. 3.
+> ([^55^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0063)) JO L 341 de 22.12.2001, p. 3.
 
-> ([^56^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0064)) JO L 270 de 21.10.2003, p. 1.
+> ([^56^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0064)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^57^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0065)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º. 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^57^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0065)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º. 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^58^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0066)) JO L 341 de 22.12.2001, p. 3.
+> ([^58^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0066)) JO L 341 de 22.12.2001, p. 3.
 
-> ([^59^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0067)) JO L 270 de 21.10.2003, p. 1.
+> ([^59^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0067)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^60^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0068)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^60^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0068)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^61^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0069)) JO L 341 de 22.12.2001, p. 3.
+> ([^61^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0069)) JO L 341 de 22.12.2001, p. 3.
 
-> ([^62^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0070)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 572/2003 (JO L 82 de 29.3.2003, p. 20).
+> ([^62^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0070)) JO L 405 de 31.12.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 572/2003 (JO L 82 de 29.3.2003, p. 20).
 
-> ([^63^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0071)) JO L 270 de 21.10.2003, p. 1.
+> ([^63^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0071)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^64^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0072)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^64^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0072)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^65^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0073)) JO L 341 de 22.12.2001, p. 3.
+> ([^65^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0073)) JO L 341 de 22.12.2001, p. 3.
 
-> ([^66^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0074)) JO L 270 de 21.10.2003, p. 1.
+> ([^66^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0074)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^67^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0075)) JO L 270 de 21.10.2003, p. 1.
+> ([^67^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0075)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^68^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0076)) JO L 175 de 4.8.1971, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2320/2003 (JO L 345 de 31.12.2003, p. 18).
+> ([^68^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0076)) JO L 175 de 4.8.1971, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2320/2003 (JO L 345 de 31.12.2003, p. 18).
 
-> ([^69^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0077)) JO L 148 de 1.6.2001, p. 3.
+> ([^69^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0077)) JO L 148 de 1.6.2001, p. 3.
 
-> ([^70^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0084)) Para a Bulgária e a Roménia, a referência a 2005 deve entender‐se como referência ao primeiro ano de aplicação do regime de pagamento único.
+> ([^70^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0084)) Para a Bulgária e a Roménia, a referência a 2005 deve entender‐se como referência ao primeiro ano de aplicação do regime de pagamento único.
 
-> ([^71^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0085)) Para a Bulgária e a Roménia, a referência a 2006 deve entender‐se como referência ao segundo ano de aplicação do regime de pagamento único.
+> ([^71^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0085)) Para a Bulgária e a Roménia, a referência a 2006 deve entender‐se como referência ao segundo ano de aplicação do regime de pagamento único.
 
-> ([^72^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0086)) Para a Bulgária e a Roménia, a referência a 2007 deve entender‐se como referência ao terceiro ano de aplicação do regime de pagamento único.
+> ([^72^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0086)) Para a Bulgária e a Roménia, a referência a 2007 deve entender‐se como referência ao terceiro ano de aplicação do regime de pagamento único.
 
-> ([^73^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0089)) JO L 291 de 19.11.1979, p. 174.
+> ([^73^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0089)) JO L 291 de 19.11.1979, p. 174.
 
-> ([^74^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0090)) JO L 191 de 13.7.2001, p. 10.
+> ([^74^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0090)) JO L 191 de 13.7.2001, p. 10.
 
-> ([^75^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0091)) JO L 184 de 13.7.2002, p. 5.
+> ([^75^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0091)) JO L 184 de 13.7.2002, p. 5.
 
-> ([^76^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0092)) JO L 170 de 9.7.2003, p. 8.
+> ([^76^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0092)) JO L 170 de 9.7.2003, p. 8.
 
-> ([^77^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0093)) JO L 244 de 16.7.2004, p. 16.
+> ([^77^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0093)) JO L 244 de 16.7.2004, p. 16.
 
-> ([^78^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0094)) JO L 210 de 28.7.1998, p. 32.
+> ([^78^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0094)) JO L 210 de 28.7.1998, p. 32.
 
-> ([^79^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0095)) JO L 323 de 15.12.1999, p. 4.
+> ([^79^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0095)) JO L 323 de 15.12.1999, p. 4.
 
-> ([^80^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0096)) JO L 252 de 25.9.1999, p. 1. Regulamento revogado pelo Regulamento (CE) n. 1260/2001.
+> ([^80^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0096)) JO L 252 de 25.9.1999, p. 1. Regulamento revogado pelo Regulamento (CE) n. 1260/2001.
 
-> ([^81^](http://publications.europa.eu/resource/cellar/b995c664-8ad1-4fb1-995c-48c0b193bbfa.0016.03/DOC_1#src.E0097)) Cada um destes departamentos pode estar ligado a uma das regiões acima mencionadas.
+> ([^81^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#src.E0097)) Cada um destes departamentos pode estar ligado a uma das regiões acima mencionadas.

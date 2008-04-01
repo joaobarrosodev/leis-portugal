@@ -1,3 +1,5 @@
-###### Artigo 71.ºH — Prados
+###### Artigo 71.º-H — Pastagens
 
-Os novos Estados-Membros podem também, de acordo com critérios objectivos e dentro do limite máximo regional ou parte deste, estabelecer valores unitários diferentes para os direitos a atribuir aos agricultores referidos no n.º 1 do artigo 71.ºF, em relação aos hectares afectados a prados tal como identificados em 30 de Junho de 2003 e a qualquer outro hectare elegível ou, em alternativa, em relação aos hectares ocupados por pastagens permanentes tal como identificados em 30 de Junho de 2003 e a qualquer outro hectare elegível.[**►A2**](http://publications.europa.eu/resource/celex/12005S) Todavia, para a Bulgária e a Roménia, a referência a 30 de Junho de 2003 deve entender‐se como 30 de Junho de 2005.**◄**
+Os novos Estados-Membros podem também, com base em critérios objectivos e dentro do limite máximo regional ou de parte desse limite, estabelecer valores unitários diferentes para os direitos a atribuir aos agricultores referidos no n.º 1 do artigo 71.º-F, em relação aos hectares afectados a pastagens recenseadas em 30 de Junho de 2006 e a qualquer outro hectare elegível ou, em alternativa, em relação aos hectares ocupados por pastagens permanentes recenseadas em 30 de Junho de 2006 e a qualquer outro hectare elegível.
+
+Todavia, em relação à Bulgária e à Roménia a data para identificação das parcelas é 1 de Janeiro de 2008.

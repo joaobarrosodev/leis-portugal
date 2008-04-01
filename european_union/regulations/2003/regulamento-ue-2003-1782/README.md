@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N. o 953/2006 e mais 5 atos |
 | 2007-05-30 | REGULAMENTO (CE) N. o 552/2007 |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1182/2007 e mais 1 ato |
+| 2008-04-01 | REGULAMENTO (CE) N. o 146/2008 |
