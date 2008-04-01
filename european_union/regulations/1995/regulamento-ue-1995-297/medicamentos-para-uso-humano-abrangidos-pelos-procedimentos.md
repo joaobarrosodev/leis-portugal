@@ -1,4 +1,4 @@
-##### Medicamentos para uso humano abrangidos pelos procedimentos previstos no Regulamento (CE) n.º 726/2004 ([^5^](http://publications.europa.eu/resource/cellar/9678295a-7807-44ca-b326-19245e96102e.0018.03/DOC_1#E0006))
+##### Medicamentos para uso humano abrangidos pelos procedimentos previstos no Regulamento (CE) n.º 726/2004 ([^5^](http://publications.europa.eu/resource/cellar/055c21cc-f8f8-46a8-85df-c06660fa9dab.0018.03/DOC_1#E0005))
 
 1. *Autorização de colocação de um medicamento no mercado*
 

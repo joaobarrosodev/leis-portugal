@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-02-15 | Regulamento (CE) nº 297/95 do Conselho, de 10 de Fevereiro de 1995 |
 | 2005-11-20 | REGULAMENTO (CE) N o 2743/98 e mais 2 atos |
+| 2008-04-01 | REGULAMENTO (CE) N. o 312/2008 |
