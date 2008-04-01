@@ -24,8 +24,6 @@
 
 [Artigo 7.º — Atribuição e retirada das aprovações](artigo-0007.md)
 
-[Artigo 8.º — Obrigações relativas ao fabrico das forragens](artigo-0008.md)
-
 [Artigo 9.º — Obrigações relativas à introdução e à saída de produtos](artigo-0009.md)
 
 [Artigo 10.º — Pesagem, colheita de amostras e análise das forragens secas](artigo-0010.md)
@@ -63,6 +61,8 @@
 ## CAPÍTULO 5
 
 ### CONTROLOS
+
+[Artigo 22.º-A — Sistemas de inspecção](artigo-0022-a.md)
 
 [Artigo 23.º — Princípios gerais dos controlos](artigo-0023.md)
 
@@ -120,20 +120,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 114. Regulamento alterado pelo Regulamento (CE) n.º 583/2004 (JO L 91 de 30.3.2004, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 114. Regulamento alterado pelo Regulamento (CE) n.º 583/2004 (JO L 91 de 30.3.2004, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
+> ([^2^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2005 da Comissão (JO L 24 de 27.1.2005, p. 15).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0003)) JO L 63 de 21.3.1995, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0003)) JO L 63 de 21.3.1995, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0004)) JO L 79 de 7.4.1995, p. 5. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1413/2001 (JO L 191 de 13.7.2001, p. 8).
+> ([^4^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0004)) JO L 79 de 7.4.1995, p. 5. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1413/2001 (JO L 191 de 13.7.2001, p. 8).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 18.
+> ([^5^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0005)) JO L 141 de 30.4.2004, p. 18.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0006)) JO L 102 de 15.4.1976, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0006)) JO L 102 de 15.4.1976, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0007)) JO L 279 de 20.12.1971, p. 7.
+> ([^7^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0007)) JO L 279 de 20.12.1971, p. 7.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0008)) JO L 123 de 29.5.1972, p. 6.
+> ([^8^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0008)) JO L 123 de 29.5.1972, p. 6.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/40731479-168a-4120-8fa6-ae44703e6093.0016.03/DOC_1#src.E0009)) JO L 24 de 27.1.2005, p. 15.
+> ([^9^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0009)) JO L 299 de 16.11.2007, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#src.E0010)) JO L 24 de 27.1.2005, p. 15.

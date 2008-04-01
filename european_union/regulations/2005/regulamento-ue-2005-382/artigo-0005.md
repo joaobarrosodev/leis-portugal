@@ -6,7 +6,7 @@ a) Apresentará à autoridade competente um processo que contenha:
 
 i) uma descrição do seu recinto, que indique, nomeadamente, os locais utilizados para a entrada dos produtos a transformar e os destinados à saída das forragens secas, os locais de armazenagem dos produtos utilizados para a transformação e dos produtos acabados e a localização das instalações de transformação,
 
-ii) uma descrição das instalações técnicas, nomeadamente dos fornos de desidratação e das instalações de trituração, com indicação da capacidade de evaporação horária e da temperatura de funcionamento, e das instalações de pesagem, destinadas às operações previstas no ponto 2 do artigo 2.º,
+ii) uma descrição das instalações técnicas, nomeadamente das instalações de secagem artificial ao calor e das instalações de trituração, com indicação da capacidade de evaporação horária e da temperatura de funcionamento, bem como das instalações de pesagem, que permitam obter um produto final que respeite as características de humidade e o teor mínimo de proteínas previstos no artigo 9.º do Regulamento (CE) n.º 1786/2003,
 
 iii) a lista dos suplementos incorporados antes ou durante o processo de desidratação, bem como a lista indicativa dos outros produtos utilizados no fabrico e dos produtos acabados,
 

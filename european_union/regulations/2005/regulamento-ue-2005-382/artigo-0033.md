@@ -16,7 +16,7 @@ c) O mais tardar em 31 de Maio de cada ano, o número de novas aprovações, de 
 
 d) O mais tardar em 31 de Maio de cada ano, as estatísticas relativas aos controlos efectuados ao abrigo dos artigos 23.º a 28.º e as reduções e exclusões aplicadas ao abrigo dos artigos 29.º, 30.º e 31.º na campanha de comercialização anterior, em conformidade com o anexo III;
 
-e) O mais tardar em 31 de Maio de cada ano, um balanço do consumo de energia utilizada para a produção de forragens desidratadas, em conformidade com o anexo I, bem como a evolução das superfícies consagradas às leguminosas e outras forragens verdes, em conformidade com o anexo II, na campanha de comercialização anterior;
+e) O mais tardar em 31 de Maio de cada ano, um balanço do consumo de energia utilizada para a produção de forragens desidratadas, em conformidade com o anexo I do presente regulamento, bem como a evolução das superfícies consagradas às leguminosas e outras forragens verdes transformadas nas condições previstas no n.º 1 do artigo 86.º do Regulamento (CE) n.º 1234/2007, em conformidade com o anexo II do presente regulamento, na campanha de comercialização anterior;
 
 f) No mês seguinte ao final de cada semestre, as humidades médias verificadas durante o semestre anterior nas forragens para desidratar e comunicadas pelas empresas de transformação, em conformidade com o n.º 4 do artigo 11.º;
 

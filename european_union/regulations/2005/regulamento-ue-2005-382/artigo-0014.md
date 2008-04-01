@@ -1,18 +1,24 @@
 ###### Artigo 14.º — Contratos
 
-1. Além das indicações previstas no artigo 12.º do Regulamento (CE) n.º 1786/2003, de cada contrato referido nas subalíneas i) e iii) da alínea c) do artigo 10.º do mesmo regulamento constarão, nomeadamente:
+1. De cada contrato referido no n.º 1, alíneas a) e c), do artigo 86.º do Regulamento (CE) n.º 1234/2007 constarão, nomeadamente:
 
-a) Os apelidos, nomes próprios e endereços das partes contratantes;
+a) O preço a pagar ao produtor das forragens frescas e, se for caso disso, secas ao Sol;
 
-b) A data da sua celebração;
+b) A superfície cuja colheita se destine a ser entregue à empresa de transformação;
 
-c) A campanha de comercialização em causa;
+c) As condições de entrega e de pagamento;
 
-d) A ou as espécies de forragens para transformar e a sua quantidade previsível;
+d) Os nomes e endereços das partes contratantes;
 
-e) A identificação da ou das parcelas agrícolas em que são cultivadas as forragens para transformar, com referência ao pedido de ajuda único em que tenham sido declaradas essas parcelas, em conformidade com o n.º 1 do artigo 14.º do Regulamento (CE) n.º 796/2004 e, no caso de ser celebrado um contrato ou realizada uma declaração de entrega antes da data de apresentação do pedido de ajuda único, o compromisso de declarar as referidas parcelas nesse pedido.
+e) A data da sua celebração;
 
-2. Sempre que uma empresa de transformação executar um contrato de empreitada referido no n.º 2 do artigo 12.º do Regulamento (CE) n.º 1786/2003, celebrado com um produtor agrícola independente ou um ou vários dos seus próprios membros, esse contrato indicará igualmente:
+f) A campanha de comercialização em causa;
+
+g) A ou as espécies de forragens para transformar e a sua quantidade previsível;
+
+h) A identificação da ou das parcelas agrícolas em que são cultivadas as forragens para transformar, com referência ao pedido de ajuda único em que tenham sido declaradas essas parcelas, em conformidade com o n.º 1 do artigo 14.º do Regulamento (CE) n.º 796/2004, e, no caso de um contrato ser celebrado ou uma declaração de entrega ser realizada antes da data de apresentação do pedido de ajuda único, o compromisso de declarar as referidas parcelas nesse pedido.
+
+2. Sempre que uma empresa de transformação executar um contrato de empreitada para a transformação de forragens, referido no n.º 1, alínea a), do artigo 86.º do Regulamento (CE) n.º 1234/2007, celebrado com um produtor agrícola independente ou com um ou vários dos seus próprios membros, esse contrato indicará igualmente:
 
 a) O produto acabado a entregar;
 

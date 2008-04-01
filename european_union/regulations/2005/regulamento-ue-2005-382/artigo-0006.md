@@ -6,6 +6,4 @@ a) Manterá um registo dos produtos em causa, do qual constem pelo menos as comp
 
 b) Colocará à disposição da autoridade competente a sua contabilidade das existências e financeira actualizada;
 
-c) Facilitará as operações de controlo;
-
-d) Respeitará as condições previstas no Regulamento (CE) n.º 1786/2003 e no presente regulamento.
+c) Facilitará as operações de controlo.
