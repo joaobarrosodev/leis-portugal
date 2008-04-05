@@ -4,7 +4,7 @@ Sempre que um agricultor tenha recebido um prémio para o tabaco, o montante a i
 
 A partir de 2010, o coeficiente será de 0,5.
 
-O número de hectares a incluir no cálculo do pagamento único corresponderá à superfície indicada nos contratos de cultura registados para a qual tenha sido concedido o pagamento de um prémio, respectivamente, em cada ano do período de referência, dentro do limite de uma superfície de base a fixar pela Comissão em função da superfície total que lhe tenha sido comunicada em conformidade com o anexo I, ponto 1.3, do Regulamento (CE) n.º 2636/1999 da Comissão ([^79^](http://publications.europa.eu/resource/cellar/2182ec75-c965-4cdc-890d-2ac1985d3097.0016.03/DOC_1#E0095)).
+O número de hectares a incluir no cálculo do pagamento único corresponderá à superfície indicada nos contratos de cultura registados para a qual tenha sido concedido o pagamento de um prémio, respectivamente, em cada ano do período de referência, dentro do limite de uma superfície de base a fixar pela Comissão em função da superfície total que lhe tenha sido comunicada em conformidade com o anexo I, ponto 1.3, do Regulamento (CE) n.º 2636/1999 da Comissão ([^79^](http://publications.europa.eu/resource/cellar/40bcaefa-2cb7-49e9-9e7a-6ebe7cc8f221.0016.03/DOC_1#E0095)).
 
 Sempre que os pagamentos a título de ajuda durante o período de referência tenham sido afectados pela aplicação das medidas estabelecidas no artigo 50.º do Regulamento (CE) n.º 2848/98, o cálculo referido no terceiro parágrafo será ajustado do seguinte modo:
 
