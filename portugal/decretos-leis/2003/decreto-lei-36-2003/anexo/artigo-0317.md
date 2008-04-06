@@ -1,6 +1,6 @@
 ###### Artigo 317.º — Concorrência desleal
 
-Constitui concorrência desleal todo o acto de concorrência contrário às normas e usos honestos de qualquer ramo de actividade económica, nomeadamente:
+1 - Constitui concorrência desleal todo o acto de concorrência contrário às normas e usos honestos de qualquer ramo de actividade económica, nomeadamente:
 
 a) Os actos susceptíveis de criar confusão com a empresa, o estabelecimento, os produtos ou os serviços dos concorrentes, qualquer que seja o meio empregue;
 
@@ -13,3 +13,7 @@ d) As falsas indicações de crédito ou reputação próprios, respeitantes ao 
 e) As falsas descrições ou indicações sobre a natureza, qualidade ou utilidade dos produtos ou serviços, bem como as falsas indicações de proveniência, de localidade, região ou território, de fábrica, oficina, propriedade ou estabelecimento, seja qual for o modo adoptado;
 
 f) A supressão, ocultação ou alteração, por parte do vendedor ou de qualquer intermediário, da denominação de origem ou indicação geográfica dos produtos ou da marca registada do produtor ou fabricante em produtos destinados à venda e que não tenham sofrido modificação no seu acondicionamento.
+
+2 - São aplicáveis, com as necessárias adaptações, as medidas previstas no artigo 338.º-I.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06

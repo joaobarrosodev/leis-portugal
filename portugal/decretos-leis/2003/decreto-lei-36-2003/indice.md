@@ -870,7 +870,71 @@
 
 ### Capítulo III — Processo
 
-#### Secção I — Procedimentos cautelares
+#### Secção I — Medidas e procedimentos que visam garantir o respeito pelos direitos de propriedade industrial
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+##### Subsecção I — Disposições gerais
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-A — Escala comercial](anexo/artigo-0338-a.md)
+
+[Artigo 338.º-B — Legitimidade](anexo/artigo-0338-b.md)
+
+##### Subsecção II — Provas
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-C — Medidas para obtenção da prova](anexo/artigo-0338-c.md)
+
+[Artigo 338.º-D — Medidas de preservação da prova](anexo/artigo-0338-d.md)
+
+[Artigo 338.º-E — Tramitação e contraditório](anexo/artigo-0338-e.md)
+
+[Artigo 338.º-F — Causas de extinção e caducidade](anexo/artigo-0338-f.md)
+
+[Artigo 338.º-G — Responsabilidade do requerente](anexo/artigo-0338-g.md)
+
+##### Subsecção III — Informações
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-H — Obrigação de prestar informações](anexo/artigo-0338-h.md)
+
+##### Subsecção IV — Procedimentos cautelares
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-I — Providências cautelares](anexo/artigo-0338-i.md)
+
+[Artigo 338.º-J — Arresto](anexo/artigo-0338-j.md)
+
+##### Subsecção V — Indemnização
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-L — Indemnização por perdas e danos](anexo/artigo-0338-l.md)
+
+##### Subsecção VI — Medidas decorrentes da decisão de mérito
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-M — Sanções acessórias](anexo/artigo-0338-m.md)
+
+[Artigo 338.º-N — Medidas inibitórias](anexo/artigo-0338-n.md)
+
+##### Subsecção VII — Medidas de publicidade
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-O — Publicação das decisões judiciais](anexo/artigo-0338-o.md)
+
+##### Subsecção VIII — Disposições subsidiárias
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
+
+[Artigo 338.º-P — Direito subsidiário](anexo/artigo-0338-p.md)
 
 [Artigo 339.º — Providências cautelares não especificadas](anexo/artigo-0339.md)
 
