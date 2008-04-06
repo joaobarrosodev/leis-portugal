@@ -9,3 +9,5 @@
 4 - Os requisitos mínimos das instalações, do equipamento e do serviço dos parques de campismo rurais são os previstos no Decreto-Lei n.º 192/82, de 19 de Maio.
 
 5 - Nos edifícios contíguos aos empreendimentos de turismo no espaço rural previstos nas alíneas a) a e) do n.º 3 do artigo 2.º do Decreto-Lei n.º 54/2002, de 11 de Março, não são permitidas quaisquer actividades que perturbem a tranquilidade dos hóspedes, nomeadamente quaisquer outras formas de alojamento turístico e de estabelecimentos de restauração e de bebidas.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

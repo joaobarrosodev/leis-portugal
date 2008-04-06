@@ -31,3 +31,5 @@ f) Festas, feiras, romarias e outros acontecimentos locais de natureza popular;
 g) Meios de transporte público que servem o empreendimento e vias de acesso.
 
 3 - Nas informações de carácter geral relativas ao turismo no espaço rural e aos serviços oferecidos aos hóspedes e visitantes devem ser usados os sinais normalizados constantes da tabela aprovada pela Portaria n.º 1068/97, de 23 de Outubro.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

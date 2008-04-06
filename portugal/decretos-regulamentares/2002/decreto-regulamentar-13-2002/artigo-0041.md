@@ -17,3 +17,5 @@ c) Encerramento do empreendimento de turismo no espaço rural.
 5 - Quando for aplicada a sanção acessória de encerramento prevista no n.º 3, o presidente da câmara municipal, oficiosamente ou a solicitação do director-geral do Turismo, deve apreender o respectivo alvará de licença de utilização turística pelo período de duração daquela sanção.
 
 6 - A negligência é punível.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

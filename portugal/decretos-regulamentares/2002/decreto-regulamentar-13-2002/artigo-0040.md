@@ -13,3 +13,5 @@ d) A inexistência ou a não prestação dos serviços exigidos no n.º 6 do ane
 2 - As contra-ordenações previstas na alínea a) do número anterior são puníveis com coima de (euro) 500 ou 100241$00 a (euro) 3740,90 ou 750000$00, no caso de se tratar de pessoa singular, e de (euro) 2500 ou 501205$00 a (euro) 30000 ou 6001460$00, no caso de se tratar de pessoa colectiva.
 
 3 - As contra-ordenações previstas nas alíneas b) a d) são puníveis com coima de (euro) 125 ou 25060$00 a (euro) 1000 ou 200482$00, no caso de se tratar de pessoa singular, e de (euro) 500 ou 100241$00 a (euro) 5000 ou 1002410$00, no caso de se tratar de pessoa colectiva.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06
