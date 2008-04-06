@@ -11,3 +11,5 @@ c) Realizar ou permitir a realização de actividades susceptíveis de perturbar
 d) Praticar quaisquer actos ou realizar obras que sejam susceptíveis de afectar a continuidade e a unidade urbanística da casa ou prejudicar a implantação dos respectivos acessos;
 
 e) Permitir a hospedagem de um número de pessoas superior à capacidade autorizada para a casa nos termos que vierem a ser estabelecidos nos regulamentos a que se refere o n.º 3 do artigo 2.º
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

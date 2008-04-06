@@ -46,8 +46,10 @@ s) A violação do disposto no n.º 2 do artigo 65.º
 
 5 - As contra-ordenações previstas nas alíneas b), c), e) e h) do n.º 1 são puníveis com coima de (euro) 500 ou 100241$00 a (euro) 3740,90 ou 750000$00 no caso de se tratar de pessoa singular e de (euro) 2500 ou 501205$00 a (euro) 30000 ou 6001460$00 no caso de se tratar de pessoa colectiva.
 
-6 - Nos casos previstos nas alíneas a), d), e), f), g), h), l), m), o), p), q) e r) do n.º 1 a tentativa é punível.
+6 - Nos casos previstos nas alíneas a), c), d), e), f), g), j), l), n), o), p) e q) do n.º 1, a tentativa é punível.
 
 7 - A negligência é punível.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 56/2002 - Diário da República n.º 59/2002, Série I-A de 2002-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2002-250610), em vigor a partir de 2002-03-12

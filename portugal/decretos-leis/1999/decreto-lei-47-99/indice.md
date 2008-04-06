@@ -22,6 +22,8 @@
 
 #### Secção III — Actividades de animação ambiental
 
+[Artigo 8.º — Animação ambiental](artigo-0008.md)
+
 ##### Subsecção I — Modalidades das actividades de animação ambiental
 
 [Artigo 9.º — Modalidades](artigo-0009.md)

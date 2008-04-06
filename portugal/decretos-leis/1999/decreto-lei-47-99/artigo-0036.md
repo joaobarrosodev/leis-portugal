@@ -21,3 +21,5 @@ d) Um representante de outra associação patronal do sector, no caso do requere
 6 - A ausência dos representantes referidos nas alíneas b) a d) do n.º 3 e do requerente, desde que regularmente convocados, não é impeditiva nem constitui justificação da não realização da vistoria.
 
 7 - Depois de proceder à vistoria, a comissão referida no número anterior elabora o respectivo auto, do qual deve constar a capacidade máxima da casa, devendo entregar uma cópia ao requerente.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

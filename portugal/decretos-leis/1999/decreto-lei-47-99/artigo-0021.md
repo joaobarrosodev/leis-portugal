@@ -31,3 +31,5 @@ e) Um representante de outra associação patronal do sector.
 10 - Quando o director-geral do Turismo não determinar a intervenção da comissão, a Direcção-Geral do Turismo enviará o parecer à câmara municipal no prazo de 15 dias a contar da data da recepção da resposta do interessado ou do termo do prazo previsto no n.º 2.
 
 11 - Quando o director-geral do Turismo determinar a intervenção da comissão, nos termos previstos no n.º 3, enviará o parecer à câmara municipal no prazo de 30 dias a contar da data da recepção do parecer da comissão ou do termo do prazo previsto no n.º 5.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06

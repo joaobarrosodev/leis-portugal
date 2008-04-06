@@ -19,3 +19,5 @@ e) Um representante da Confederação do Turismo Português.
 4 - Compete ao presidente da comissão convocar os restantes membros com uma antecedência mínima de oito dias, devendo para tal solicitar previamente às diversas entidades a indicação dos seus representantes.
 
 5 - A ausência dos representantes das entidades referidas nas alíneas b) a e) do n.º 2, desde que regularmente convocados, não é impeditiva nem constitui justificação do não funcionamento da comissão nem da emissão do parecer.
+
+> Revogado pelo/a Artigo 77.º do/a [Decreto-Lei n.º 39/2008 - Diário da República n.º 48/2008, Série I de 2008-03-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2008-247248), em vigor a partir de 2008-04-06
