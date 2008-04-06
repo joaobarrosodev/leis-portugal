@@ -454,7 +454,7 @@
 
 [Artigo 184.º — Autorização do produtor](anexo/artigo-0184.md)
 
-[Artigo 185.º — (Identificação dos fonogramas a videogramas)](anexo/artigo-0185.md)
+[Artigo 185.º — Identificação dos fonogramas a videogramas](anexo/artigo-0185.md)
 
 [Artigo 186.º — Duração](anexo/artigo-0186.md)
 
@@ -488,7 +488,7 @@
 
 [Artigo 200.º — (Procedimento criminal)](anexo/artigo-0200.md)
 
-[Artigo 201.º — (Apreensão e perda de coisas relacionadas com a prática de crime)](anexo/artigo-0201.md)
+[Artigo 201.º — Apreensão e perda de coisas relacionadas com a prática de crime](anexo/artigo-0201.md)
 
 [Artigo 202.º — (Regime especial em caso de violação de direito moral)](anexo/artigo-0202.md)
 
@@ -496,19 +496,45 @@
 
 [Artigo 204.º — (Regime das contra-ordenações)](anexo/artigo-0204.md)
 
-[Artigo 205.º — (Das contra-ordenações)](anexo/artigo-0205.md)
+[Artigo 205.º — Das contra-ordenações](anexo/artigo-0205.md)
 
-[Artigo 206.º — (Competência para o processamento das contra-ordenações e aplicação das coimas)](anexo/artigo-0206.md)
+[Artigo 206.º — Competência para o processamento das contra-ordenações e aplicação das coimas](anexo/artigo-0206.md)
 
 [Artigo 207.º — (Efeito do recurso)](anexo/artigo-0207.md)
 
 [Artigo 208.º — (Destino do produto das coimas)](anexo/artigo-0208.md)
 
-[Artigo 209.º — (Providências cautelares)](anexo/artigo-0209.md)
+[Artigo 209.º — Medidas cautelares administrativas](anexo/artigo-0209.md)
 
 [Artigo 210.º — (Identificação ilegítima)](anexo/artigo-0210.md)
 
-[Artigo 211.º — (Indemnização)](anexo/artigo-0211.md)
+[Artigo 210.º-A — Medidas para obtenção da prova](anexo/artigo-0210-a.md)
+
+[Artigo 210.º-B — Medidas para preservação da prova](anexo/artigo-0210-b.md)
+
+[Artigo 210.º-C — Tramitação e contraditório](anexo/artigo-0210-c.md)
+
+[Artigo 210.º-D — Causas de extinção e caducidade](anexo/artigo-0210-d.md)
+
+[Artigo 210.º-E — Responsabilidade do requerente](anexo/artigo-0210-e.md)
+
+[Artigo 210.º-F — Obrigação de prestar informações](anexo/artigo-0210-f.md)
+
+[Artigo 210.º-G — Providências cautelares](anexo/artigo-0210-g.md)
+
+[Artigo 210.º-H — Arresto](anexo/artigo-0210-h.md)
+
+[Artigo 210.º-I — Sanções acessórias](anexo/artigo-0210-i.md)
+
+[Artigo 210.º-J — Medidas inibitórias](anexo/artigo-0210-j.md)
+
+[Artigo 210.º-L — Escala comercial](anexo/artigo-0210-l.md)
+
+[Artigo 211.º — Indemnização](anexo/artigo-0211.md)
+
+[Artigo 211.º-A — Publicidade das decisões judiciais](anexo/artigo-0211-a.md)
+
+[Artigo 211.º-B — Direito subsidiário](anexo/artigo-0211-b.md)
 
 [Artigo 212.º — (Concorrência desleal)](anexo/artigo-0212.md)
 
