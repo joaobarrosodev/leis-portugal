@@ -4,7 +4,7 @@
 
 2 - Este Regulamento aplica-se às preparações que:
 
-a) Contenham pelo menos uma substância perigosa na acepção do artigo 2.º;
+a) Contenham pelo menos uma substância perigosa na acepção do artigo 2.º; e
 
 b) Sejam consideradas perigosas na acepção dos artigos 5.º, 6.º ou 7.º
 
@@ -33,3 +33,5 @@ g) Dispositivos médicos invasivos ou utilizados em contacto directo com o corpo
 a) Ao transporte ferroviário, rodoviário, por via navegável interior, marítimo e aéreo de preparações perigosas;
 
 b) Às preparações em trânsito submetidas a controlo aduaneiro, desde que não sejam objecto de qualquer tratamento ou transformação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

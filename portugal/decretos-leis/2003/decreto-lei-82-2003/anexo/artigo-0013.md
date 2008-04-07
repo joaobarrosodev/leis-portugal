@@ -2,46 +2,48 @@
 
 1 - As informações fornecidas nas fichas de dados de segurança destinam-se, sobretudo, aos utilizadores profissionais e devem permitir-lhes tomar as medidas necessárias para proteger a saúde e o ambiente e garantir a segurança nos locais de trabalho.
 
-2 - A ficha de dados de segurança referida no n.º 1 deve ser datada e elaborada nos termos do guia de elaboração das fichas de dados de segurança, constante do anexo VIII, e conter as seguintes rubricas obrigatórias:
+2 - A ficha de dados de segurança referida no número anterior deve ser datada e elaborada em conformidade com o guia para a elaboração das fichas de dados de segurança, constante do anexo II do Regulamento (CE) n.º 1907/2006 do Parlamento Europeu e do Conselho, de 18 de Dezembro de 2006:
 
-a) Identificação da preparação e da sociedade/empresa;
+a) (Revogada.)
 
-b) Composição/informação sobre os componentes;
+b) (Revogada.)
 
-c) Identificação de perigos;
+c) (Revogada.)
 
-d) Primeiros socorros;
+d) (Revogada.)
 
-e) Medidas de combate a incêndios;
+e) (Revogada.)
 
-f) Medidas a tomar em caso de fugas acidentais;
+f) (Revogada.)
 
-g) Manuseamento e armazenagem;
+g) (Revogada.)
 
-h) Controlo da exposição/protecção individual;
+h) (Revogada.)
 
-i) Propriedades físicas e químicas;
+i) (Revogada.)
 
-j) Estabilidade e reactividade;
+j) (Revogada.)
 
-l) Informação toxicológica;
+l) (Revogada.)
 
-m) Informação ecológica;
+m) (Revogada.)
 
-n) Considerações relativas à eliminação;
+n) (Revogada.)
 
-o) Informações relativas ao transporte;
+o) (Revogada.)
 
-p) Informação sobre regulamentação;
+p) (Revogada.)
 
-q) Outras informações.
+q) (Revogada.)
 
-3 - O responsável pela colocação no mercado de uma preparação perigosa, nos termos do n.º 2 do artigo 1.º, deve fornecer ao utilizador profissional uma ficha de dados de segurança elaborada de acordo com o número anterior, o mais tardar por ocasião da primeira entrega da preparação, e, posteriormente, após qualquer revisão efectuada na sequência de novas informações significativas relativas à segurança e à protecção da saúde e do ambiente. A nova versão, datada e identificada como «Revisão ... (data)», deve ser distribuída a todos os utilizadores profissionais que tenham recebido a preparação nos 12 meses precedentes.
+3 - (Revogado.)
 
-4 - Se a preparação não estiver classificada como perigosa na acepção dos artigos 5.º, 6.º e 7.º do presente Regulamento, mas se contiver, pelo menos, uma substância perigosa para a saúde ou o ambiente, ou uma substância para a qual a regulamentação comunitária preveja limites de exposição no local de trabalho, numa concentração individual que seja igual ou superior a 1%, em massa, no caso das preparações não gasosas, ou igual ou superior a 0,2%, em volume, no caso das preparações gasosas, o responsável pela colocação no mercado deve fornecer, quando tal lhe for solicitado por um utilizador profissional, uma ficha de dados de segurança com informação proporcionada, elaborada de acordo com o n.º 2 do presente artigo.
+4 - (Revogado.)
 
-5 - O fornecimento da ficha de dados de segurança não é obrigatório quando as preparações sejam oferecidas ou vendidas ao público em geral, acompanhadas de informações suficientes para que os utilizadores possam tomar as medidas necessárias em matéria de segurança e de protecção da saúde, excepto se for solicitada pelo utilizador profissional.
+5 - (Revogado.)
 
-6 - Na comercialização das preparações perigosas no território nacional a ficha de dados de segurança deve ser redigida em língua portuguesa.
+6 - A ficha de dados de segurança das preparações colocadas no mercado do território nacional deve ser redigida em língua portuguesa.
 
-7 - O fornecimento da ficha de dados de segurança é gratuito e poderá ser feito em papel ou electronicamente, desde que o destinatário disponha dos meios necessários para a sua recepção.
+7 - (Revogado.)»
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

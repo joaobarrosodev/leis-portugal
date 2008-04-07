@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Produção de efeitos](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
 
 [Artigo 1.º — Objecto e âmbito de aplicação](anexo/artigo-0001.md)

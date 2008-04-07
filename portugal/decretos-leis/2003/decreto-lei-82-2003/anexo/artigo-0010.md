@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Aplicação dos requisitos de rotulagem
 
-1 - Se as informações previstas no artigo 9.º figurarem num rótulo, este deve estar solidamente afixado numa ou mais faces da embalagem, de tal forma que as informações em questão possam ser lidas na horizontal quando a embalagem estiver colocada na sua posição normal. As dimensões dos rótulos são fixadas no n.º 2 do artigo 20.º da Portaria n.º 732-A/96, de 11 de Dezembro, e estes destinam-se exclusivamente à inscrição das informações previstas no presente Regulamento e, se necessário, de informações complementares em matéria de higiene ou de segurança.
+1 - Se as informações previstas no artigo 9.º figurarem num rótulo, este deve estar solidamente afixado numa ou mais faces da embalagem, de tal forma que as informações em questão possam ser lidas na horizontal quando a embalagem estiver colocada na sua posição normal. As dimensões dos rótulos e símbolos de perigo são fixadas no artigo 20.º da Portaria n.º 732-A/96, de 11 de Dezembro, destinando-se os rótulos exclusivamente à inscrição das informações previstas no presente Regulamento e, se necessário, de informações complementares em matéria de higiene ou de segurança.
 
 2 - O rótulo deixará de ser obrigatório se as informações requeridas figurarem claramente na própria embalagem, conforme previsto no n.º 1.
 
@@ -23,3 +23,5 @@ i) Se a rotulagem dessa embalagem estiver conforme com a regulamentação intern
 ii) Se for caso disso, tratando-se de tipos especiais de embalagens, como as garrafas de gás, se estas estiverem rotuladas em conformidade com os requisitos específicos previstos no anexo VI da Portaria n.º 732-A/96, de 11 de Dezembro.
 
 8 - Se uma preparação perigosa não sair do território nacional, poderá ser autorizada uma rotulagem conforme com o Regulamento Nacional de Transporte de Mercadorias Perigosas, em vez de uma rotulagem conforme com a regulamentação internacional para o transporte de mercadorias perigosas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

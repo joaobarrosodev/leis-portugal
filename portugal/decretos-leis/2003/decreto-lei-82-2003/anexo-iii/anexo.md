@@ -40,9 +40,9 @@ b) Ou à fixada na parte B do presente anexo (quadro n.º 1), se a substância o
 
 (ver fórmula no documento original)
 
-2 - E são qualificadas pelo símbolo N, a indicação de perigo «perigoso para o ambiente» e as frases indicadoras de riscos R51 e R53 (R51-53):
+2 - E são qualificadas pelo símbolo 'N', a indicação de perigo 'perigoso para o ambiente' e as frases indicadoras de riscos R51 e R53 (R51-53), excepto se a preparação já estiver classificada de acordo com o n.º I, n.º 1, supra:
 
-2.1 - As preparações que contenham pelo menos uma substância classificada de perigosa para o ambiente e qualificada pelas frases R5-53 ou R51-53 cuja concentração seja igual ou superior:
+2.1 - As preparações que contenham pelo menos uma substância classificada de perigosa para o ambiente e qualificada pelas frases R50-53 ou R51-53 cuja concentração seja igual ou superior:
 
 a) À fixada no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, para a substância ou substâncias em questão; ou
 
@@ -52,7 +52,7 @@ b) À fixada na parte B do presente anexo (quadro n.º 1), se a substância ou s
 
 (ver fórmula no documento original)
 
-3 - E são qualificadas pelas frases indicadoras de riscos R52 e R53 (R52-53), salvo se a preparação já estiver classificada de acordo com o ponto I, n.os 1 e 2, supra:
+3 - E são qualificadas pelas frases indicadoras de riscos R52 e R53 (R52-53), salvo se a preparação já estiver classificada de acordo com o n.º i, n.os 1 ou 2, supra:
 
 3.1 - As preparações que contenham pelo menos uma substância classificada de perigosa para o ambiente e qualificada pelas frases R50-53, R51-53 ou R52-53, cuja concentração seja igual ou superior:
 
@@ -122,13 +122,7 @@ a) À fixada no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, para a sub
 
 b) À fixada na parte B do presente anexo (quadro n.º 5), se a substância ou substâncias em questão não figurarem no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, ou nele figurarem sem limites de concentração.
 
-2 - E são qualificadas pela frase indicadora de riscos R59:
-
-2.1 - As preparações que contenham pelo menos uma substância classificada de perigosa para o ambiente e qualificada pela frase R59, cuja concentração seja igual ou superior:
-
-a) À fixada no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, para a substância ou substâncias em questão; ou
-
-b) À fixada na parte B do presente anexo (quadro n.º 5), se a substância ou substâncias em questão não figurarem no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, ou nele figurarem sem limites de concentração;
+2 - (Revogado);
 
 2) Ambiente terrestre
 
@@ -150,17 +144,29 @@ Limites de concentração a utilizar na avaliação dos perigos para o ambiente
 
 I - Referentes ao ambiente aquático. - Os limites de concentração, expressos em percentagem mássica, que são estabelecidos nos quadros seguintes determinam a classificação a atribuir às preparações em função da concentração de cada uma das substâncias presentes, cuja classificação também é indicada.
 
-QUADRO N.º 1
+QUADRO N.º 1a
 
 Toxicidade aguda em ambiente aquático e efeitos nefastos a longo prazo
 
-(ver quadro no documento original)
+(ver documento original)
+
+Às preparações que contenham uma substância classificada como N, R50-53, aplicam-se os limites de concentração e a classificação decorrente indicados no quadro n.º 1b.
+
+QUADRO N.º 1b
+
+Toxicidade aguda em ambiente aquático e efeitos nefastos a longo prazo das substâncias muito tóxicas para o ambiente aquático
+
+(ver documento original)
+
+No que se refere às preparações que contenham substâncias com um valor LC(índice 50) ou EC(índice 50) inferior a 0,000 01 mg/l, os limites de concentração correspondentes são calculados em conformidade (a intervalos de factor 10).
 
 QUADRO N.º 2
 
 Toxicidade aguda em ambiente aquático
 
 (ver quadro no documento original)
+
+No que se refere às preparações que contenham substâncias com um valor LC(índice 50) ou EC(índice 50) inferior a 0,000 01 mg/l, os limites de concentração correspondentes são calculados em conformidade (a intervalos de factor 10).
 
 QUADRO N.º 3
 
@@ -181,3 +187,5 @@ QUADRO N.º 5
 Perigoso para a camada de ozono
 
 (ver quadro no documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

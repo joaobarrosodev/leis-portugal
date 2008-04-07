@@ -16,4 +16,6 @@ d) Em derrogação aos artigos 9.º e 10.º, as embalagens de preparações peri
 
 4 - Quando o número anterior for aplicável, não será permitida a utilização de símbolos, de indicações de perigo, de frases R (frases indicadoras de riscos) ou de frases S (recomendações de prudência) diferentes dos previstos no presente Regulamento.
 
-5 - O procedimento alternativo previsto no número anterior deverá ser devidamente fundamentado e comunicado à Direcção-Geral da Indústria, que informará desse facto a Comissão e as autoridades competentes dos restantes Estados membros.
+5 - O procedimento alternativo previsto no n.º 3 deverá ser devidamente fundamentado e comunicado à DGAE, que informará desse facto a Comissão e as autoridades competentes dos restantes Estados membros.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

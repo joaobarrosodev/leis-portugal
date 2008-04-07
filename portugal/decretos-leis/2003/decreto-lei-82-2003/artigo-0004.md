@@ -4,12 +4,14 @@
 
 2 - As informações referidas no número anterior são confidenciais e não podem ser utilizadas para outros fins.
 
-3 - O responsável pela colocação de uma preparação perigosa no mercado deve enviar à Direcção-Geral da Indústria (DGI) cópia da respectiva ficha de dados de segurança e das sucessivas revisões, elaborada em conformidade com o previsto no artigo 13.º do Regulamento para a Classificação, Embalagem, Rotulagem e Fichas de Dados de Segurança de Preparações Perigosas.
+3 - O responsável pela colocação no mercado de uma preparação deve enviar à Direcção-Geral das Actividades Económicas (DGAE) cópia da respectiva ficha de dados de segurança e das sucessivas revisões, elaborada em conformidade com o previsto no artigo 31.º do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de Dezembro.
 
-4 - Os responsáveis pela colocação de uma preparação perigosa no mercado devem manter à disposição das entidades com competência para fiscalizar:
+4 - O responsável pela colocação no mercado de uma preparação deve manter à disposição das entidades com competência para fiscalizar:
 
 a) Os dados utilizados para a classificação e rotulagem da preparação;
 
 b) Quaisquer informações úteis sobre as condições de embalagem, segundo o n.º 3 do artigo 8.º do Regulamento para a Classificação, Embalagem, Rotulagem e Fichas de Dados de Segurança de Preparações Perigosas, incluindo o certificado resultante dos ensaios em conformidade com a parte A do anexo IX da Portaria n.º 732-A/96, de 11 de Dezembro;
 
 c) A ficha de dados de segurança e os dados utilizados na sua elaboração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

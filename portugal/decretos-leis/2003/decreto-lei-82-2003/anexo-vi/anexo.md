@@ -20,9 +20,9 @@ será suficiente um único pedido de confidencialidade.
 
 A denominação alternativa utilizada para dissimular a identidade química de uma substância utilizada em várias preparações deve ser única. Além disso, o pedido de confidencialidade deve conter todas as informações previstas (v. modelo a seguir), incluindo o nome ou a designação comercial de todas as preparações em questão.
 
-C) A denominação alternativa utilizada no rótulo deve ser idêntica à utilizada no ponto 2 («Composição/informação sobre os componentes») do anexo VIII do presente Regulamento.
+C) A denominação alternativa utilizada no rótulo deve ser idêntica à utilizada no ponto 3 («Composição/informação sobre os componentes») do anexo II do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de Dezembro.
 
-É assim obrigatória a utilização de uma denominação alternativa que forneça informação suficiente sobre a substância em causa, para que a preparação em questão possa ser manipulada sem perigo.
+É assim obrigatória a utilização de uma denominação alternativa que forneça informação suficiente sobre a substância em causa para que a preparação em questão possa ser manipulada sem perigo.
 
 D) Ao apresentar o pedido de utilização de uma designação alternativa, o responsável pela colocação no mercado tem de atender à necessidade de prestar informações suficientes para que se tomem as precauções necessárias em matéria de saúde e de segurança no local de trabalho e de garantir a minimização dos riscos decorrentes do manuseamento da preparação.
 
@@ -44,41 +44,65 @@ Nota. - No caso das substâncias classificadas provisoriamente, devem anexar-se 
 
 5 - Este(s) nome(s) ou designação(ões) comercial(ais) é(são) o(s) mesmo(s) em toda a Comunidade?
 
-(ver documento original)
+Sim [ ]...Não [ ]
 
 Em caso de resposta negativa, especificar o(s) nome(s) ou a(s) designação(ões) comercial(ais) utilizado(s) nos vários Estados membros:
 
-Áustria:
+Bélgica: ...
 
-Bélgica:
+Bulgária: ...
 
-Dinamarca:
+República Checa: ...
 
-Alemanha:
+Dinamarca: ...
 
-Grécia:
+Alemanha: ...
 
-Finlândia:
+Estónia: ...
 
-França:
+Grécia: ...
 
-Espanha:
+Espanha: ...
 
-Suécia:
+França: ...
 
-Irlanda:
+Irlanda: ...
 
-Itália:
+Itália: ...
 
-Luxemburgo:
+Chipre: ...
 
-Países Baixos:
+Letónia: ...
 
-Portugal:
+Lituânia: ...
 
-Reino Unido:
+Luxemburgo: ...
 
-6 - Composição de cada uma das preparações com base no ponto 2 do anexo VIII do presente Regulamento.
+Hungria: ...
+
+Malta: ...
+
+Países Baixos: ...
+
+Áustria: ...
+
+Polónia: ...
+
+Portugal: ...
+
+Roménia: ...
+
+Eslovénia: ...
+
+Eslováquia: ...
+
+Finlândia: ...
+
+Suécia: ...
+
+Reino Unido: ...
+
+6 - Composição de cada uma das preparações com base no ponto 3 do anexo II do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de Dezembro.
 
 7 - Classificação da ou das preparações em conformidade com o artigo 6.º do presente Regulamento.
 
@@ -86,7 +110,7 @@ Reino Unido:
 
 9 - Utilizações previstas para a ou as preparações.
 
-10 - Ficha(s) de segurança, nos termos do anexo VIII do presente Regulamento.
+10 - Ficha(s) de dados de segurança, nos termos do anexo II do Regulamento (CE) n.º 1907/2006, do Parlamento Europeu e do Conselho, de 18 de Dezembro.
 
 PARTE B
 
@@ -237,3 +261,5 @@ Família 016: compostos de enxofre;
 Designação genérica: composto inorgânico de enxofre.
 
 Os exemplos anteriores são substâncias que figuram no anexo I da Portaria n.º 732-A/96, de 11 de Dezembro, e podem ser objecto de um pedido de confidencialidade.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

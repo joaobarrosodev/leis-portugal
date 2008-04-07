@@ -210,7 +210,7 @@ b) À fixada no ponto 4 da parte B do presente anexo c(quadros IV ou IV-A), se a
 
 6 - As seguintes preparações são classificadas de sensibilizantes:
 
-6.1 - Por contacto com a pele e são qualificadas pelo símbolo X(índice i) , a indicação de perigo «sensibilizante» e a frase R43:
+6.1 - Por contacto com a pele e são qualificadas pelo símbolo X(índice i), a indicação de perigo 'irritante' e a frase R43:
 
 As preparações que contenham pelo menos uma substância que produza tais efeitos, seja classificada de sensibilizante, seja qualificada pela frase R43 e cuja concentração seja igual ou superior:
 
@@ -445,3 +445,5 @@ Tóxicas para a reprodução da categoria 3, com efeitos no desenvolvimento - X(
 QUADRO VI-A
 
 (ver quadro no documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07

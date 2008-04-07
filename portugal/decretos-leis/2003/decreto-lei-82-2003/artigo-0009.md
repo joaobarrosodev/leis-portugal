@@ -6,6 +6,10 @@
 
 a) 60% para o Estado;
 
-b) 30% para a entidade que procedeu à instrução do processo;
+b) 20 % para a entidade que procedeu à instrução do processo;
 
-c) 10% para a DGI.
+c) 10 % para a Comissão de Aplicação de Coimas em Matéria Económica e de Publicidade (CACMEP);
+
+d) 10 % para a DGAE.»
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2008 - Diário da República n.º 65/2008, Série I de 2008-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2008-246530), em vigor a partir de 2008-04-07
