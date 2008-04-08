@@ -1,3 +1,0 @@
-###### Artigo 52.º — Disposições financeiras
-
-Após consulta à Comissão, o Conselho de Administração aprovará a regulamentação financeira aplicável à Agência. Esta regulamentação só poderá divergir do disposto no Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro Quadro dos organismos referido no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^12^](http://publications.europa.eu/resource/cellar/e2db3ca2-9ed6-4dcc-9570-f606bef77b8f.0017.03/DOC_1#E0012)), se as exigências específicas do funcionamento da Agência o impuserem e desde que a Comissão dê previamente o seu acordo.
