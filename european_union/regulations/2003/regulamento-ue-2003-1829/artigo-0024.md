@@ -6,4 +6,4 @@
 
 3. Para determinar se a presença desse material é acidental ou tecnicamente inevitável, os operadores devem estar em condições de fornecer, de uma forma que as autoridades competentes considerem suficiente, provas de que tomaram as medidas adequadas para evitar a presença de tal material.
 
-4. Podem ser estabelecidos limiares adequados mais baixos nos termos do n.º 2 do artigo 35.º, particularmente em relação a alimentos para animais que contenham ou sejam constituídos por OGM ou para ter em conta os progressos científico e tecnológico.
+4. As medidas que tenham por objecto alterar elementos não essenciais do presente regulamento, completando-o, e estabeleçam limiares adequados mais baixos, particularmente no que respeita a alimentos para animais que contenham ou sejam constituídos por OGM, ou tenham em conta o progresso científico e tecnológico são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 35.º.

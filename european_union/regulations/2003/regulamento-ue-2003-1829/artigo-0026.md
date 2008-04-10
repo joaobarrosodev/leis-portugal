@@ -1,3 +1,11 @@
 ###### Artigo 26.º — Medidas de execução
 
-As regras de execução da presente secção, entre outras as relativas às medidas necessárias para que os operadores cumpram os requisitos de rotulagem, podem ser aprovadas nos termos do n.o 2 do artigo 35.o
+1. Podem ser aprovadas pela Comissão as seguintes medidas:
+
+— medidas necessárias para que os operadores forneçam provas suficientes às autoridades competentes, tal como previsto no n.º 3 do artigo 24.º,
+
+— medidas necessárias para que os operadores cumpram os requisitos de rotulagem estabelecidos no artigo 25.º
+
+Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 35.º
+
+2. Além disso, podem ser aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 35.º regras pormenorizadas destinadas a facilitar a aplicação uniforme do artigo 25.º.

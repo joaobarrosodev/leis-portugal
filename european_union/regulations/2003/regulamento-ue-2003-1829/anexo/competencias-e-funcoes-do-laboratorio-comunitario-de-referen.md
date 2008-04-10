@@ -8,7 +8,7 @@
 
 a) receber, preparar, armazenar, manter e distribuir aos membros da Rede Europeia de Laboratórios para os OGM as amostras de controlo positivas e negativas adequadas, sob reserva da garantia dada por esses membros de que o carácter confidencial dos dados recebidos será respeitado;
 
-b) sem prejuízo das responsabilidades dos laboratórios comunitários de referência estabelecidas no artigo 32.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/1f5df0fa-c7ef-466f-8d08-89f54c08d628.0016.03/DOC_1#E0038)), distribuir aos laboratórios nacionais de referência na acepção do artigo 33.º do mesmo regulamento as amostras de controlo positivas e negativas adequadas, sob reserva da garantia dada por esses laboratórios de que o carácter confidencial dos dados recebidos será respeitado;
+b) sem prejuízo das responsabilidades dos laboratórios comunitários de referência estabelecidas no artigo 32.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/8534d2d1-e28b-42d7-90f7-e295edd2a38c.0018.03/DOC_1#E0038)), distribuir aos laboratórios nacionais de referência na acepção do artigo 33.º do mesmo regulamento as amostras de controlo positivas e negativas adequadas, sob reserva da garantia dada por esses laboratórios de que o carácter confidencial dos dados recebidos será respeitado;
 
 c) avaliar os dados fornecidos pelo requerente da autorização de colocação no mercado do género alimentício ou do alimento para animais, com vista a testar e validar o método de amostragem e de detecção;
 
