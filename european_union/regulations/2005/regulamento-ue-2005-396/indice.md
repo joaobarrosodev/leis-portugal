@@ -60,7 +60,7 @@
 
 ### LMR APLICÁVEIS A PRODUTOS DE ORIGEM VEGETAL E ANIMAL
 
-[Artigo 18.º — Observância dos limites máximos de resíduos](artigo-0018.md)
+[Artigo 18.º — Cumprimento dos LMR](artigo-0018.md)
 
 [Artigo 19.º — Proibição relativa a produtos transformados e/ou compostos](artigo-0019.md)
 
@@ -158,9 +158,9 @@
 
 [Artigo 44.º — Procedimento para adopção dos pareceres da Autoridade](artigo-0044.md)
 
-[Artigo 45.º — Procedimento de Comité](artigo-0045.md)
+[Artigo 45.º — Procedimento de comité](artigo-0045.md)
 
-[Artigo 46.º — Disposições de aplicação](artigo-0046.md)
+[Artigo 46.º — Medidas de execução](artigo-0046.md)
 
 [Artigo 47.º — Relatório de aplicação do presente regulamento](artigo-0047.md)
 
@@ -176,40 +176,42 @@
 
 [ANEXO I](anexo-i/anexo.md)
 
+[ANEXO VII](anexo-vii/anexo.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0001)) JO C 234 de 30.9.2003, p. 33.
+> ([^1^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0001)) JO C 234 de 30.9.2003, p. 33.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial), Posição Comum do Conselho de 19 de Julho de 2004 (JO C 25 E, de 1.2.2005, p. 1) e Posição do Parlamento Europeu de 15 de Dezembro de 2004 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 24 de Janeiro de 2005.
+> ([^2^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Abril de 2004 (ainda não publicado no Jornal Oficial), Posição Comum do Conselho de 19 de Julho de 2004 (JO C 25 E, de 1.2.2005, p. 1) e Posição do Parlamento Europeu de 15 de Dezembro de 2004 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 24 de Janeiro de 2005.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0003)) JO L 340 de 9.12.1976, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
+> ([^3^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0003)) JO L 340 de 9.12.1976, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0004)) JO L 221 de 7.8.1986, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2004/61/CE da Comissão (JO L 127 de 29.4.2004, p. 81).
+> ([^4^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0004)) JO L 221 de 7.8.1986, p. 37. Directiva com a última redacção que lhe foi dada pela Directiva 2004/61/CE da Comissão (JO L 127 de 29.4.2004, p. 81).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0005)) JO L 221 de 7.8.1986, p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 2004/61/CE.
+> ([^5^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0005)) JO L 221 de 7.8.1986, p. 43. Directiva com a última redacção que lhe foi dada pela Directiva 2004/61/CE.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0006)) JO L 350 de 14.12.1990, p. 71. Directiva com a última redacção que lhe foi dada pela Directiva 2004/95/CE da Comissão (JO L 301 de 28.9.2004, p. 42).
+> ([^6^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0006)) JO L 350 de 14.12.1990, p. 71. Directiva com a última redacção que lhe foi dada pela Directiva 2004/95/CE da Comissão (JO L 301 de 28.9.2004, p. 42).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0007)) JO L 230 de 19.8.1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/99/CE da Comissão (JO L 309 de 6.10.2004, p. 6).
+> ([^7^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0007)) JO L 230 de 19.8.1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/99/CE da Comissão (JO L 309 de 6.10.2004, p. 6).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^8^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0009)) JO L 33 de 8.2.1979, p. 36. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho (JO L 158 de 30.4.2004, p. 7. Rectificação no JO L 229 de 29.6.2004, p. 5).
+> ([^9^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0009)) JO L 33 de 8.2.1979, p. 36. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho (JO L 158 de 30.4.2004, p. 7. Rectificação no JO L 229 de 29.6.2004, p. 5).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0010)) JO L 140 de 30.5.2002, p. 10. Directiva com a última redacção que lhe foi dada pela Directiva 2003/100/CE da Comissão (JO L 285 de 1.11.2003, p. 33).
+> ([^10^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0010)) JO L 140 de 30.5.2002, p. 10. Directiva com a última redacção que lhe foi dada pela Directiva 2003/100/CE da Comissão (JO L 285 de 1.11.2003, p. 33).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0011)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191, de 28.5.2004, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0011)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191, de 28.5.2004, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0013)) Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado (JO L 123 de 24.4.1998, p. 1). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0013)) Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado (JO L 123 de 24.4.1998, p. 1). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0014)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1.) Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1875/2004 da Comissão (JO L 326 de 29.10.2004, p. 19).
+> ([^14^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0014)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1.) Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1875/2004 da Comissão (JO L 326 de 29.10.2004, p. 19).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0015)) Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 882/2004.
+> ([^15^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0015)) Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 2007/41/CE da Comissão (JO L 169 de 29.6.2007, p. 51).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0016)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE (JO L 125 de 23.5.1996, p. 10). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 882/2004.
+> ([^16^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0016)) Directiva 96/23/CE do Conselho, de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos e que revoga as Directivas 85/358/CEE e 86/469/CEE e as Decisões 89/187/CEE e 91/664/CEE (JO L 125 de 23.5.1996, p. 10). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 882/2004.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0017)) Directiva 2002/63/CE da Comissão, de 11 de Julho de 2002, que estabelece métodos de amostragem comunitários para o controlo oficial de resíduos de pesticidas no interior e à superfície de produtos de origem vegetal ou animal e revoga a Directiva 79/700/CEE (JO L 187 de 16.7.2002, p. 30).
+> ([^17^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0017)) Directiva 2002/63/CE da Comissão, de 11 de Julho de 2002, que estabelece métodos de amostragem comunitários para o controlo oficial de resíduos de pesticidas no interior e à superfície de produtos de origem vegetal ou animal e revoga a Directiva 79/700/CEE (JO L 187 de 16.7.2002, p. 30).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#src.E0018)) JO L 70 de 16.3.2005, p. 1.»
+> ([^18^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#src.E0018)) JO L 70 de 16.3.2005, p. 1.»

@@ -1,14 +1,14 @@
-###### Artigo 18.º — Observância dos limites máximos de resíduos
+###### Artigo 18.º — Cumprimento dos LMR
 
-1. Os produtos enumerados no anexo I, a partir do momento em que sejam colocados no mercado como géneros alimentícios ou alimentos para animais, ou fornecidos como alimentos para animais, não devem conter qualquer resíduo de pesticida que exceda:
+1. Os produtos enumerados no anexo I, a partir do momento em que sejam colocados no mercado como géneros alimentícios ou alimentos para animais, ou fornecidos como alimentos para animais, não podem conter resíduos de pesticida que excedam:
 
-a) Os LMR para esses produtos, fixados nos anexos II e III;
+a) Os LMR fixados para esses produtos nos anexos II e III;
 
-b) 0,01 mg/kg, no caso dos produtos para os quais não conste dos anexos II ou III um LMR específico, ou no caso das substâncias activas não constantes do anexo IV, a não ser que sejam fixados outros valores por defeito para uma substância activa de acordo com o procedimento previsto no n.º 2 do artigo 45.º, tendo simultaneamente em conta os métodos analíticos de rotina disponíveis. Esses valores por defeito serão enumerados no anexo V.
+b) 0,01 mg/kg, no caso de produtos para os quais não conste dos anexos II ou III um LMR específico, ou no caso de substâncias activas não constantes do anexo IV, a não ser que sejam fixados outros valores por defeito para uma substância activa, tendo simultaneamente em conta os métodos analíticos de rotina disponíveis. Esses valores por defeito são enumerados no anexo V. Esta medida, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 45.º Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 5 do artigo 45.º para garantir um elevado grau de protecção dos consumidores.
 
-2. Os Estados-Membros não podem proibir ou impedir a colocação no mercado ou o fornecimento como alimento para animais destinados ao consumo humano, nos territórios respectivos, dos produtos enumerados no anexo I, com base na presença de resíduos de pesticidas, desde que:
+2. Os Estados-Membros não podem proibir ou impedir a colocação no mercado ou o fornecimento como alimento para animais destinados ao consumo humano, nos territórios respectivos, dos produtos enumerados no anexo I com base na presença de resíduos de pesticidas, desde que:
 
-a) Esses produtos obedeçam ao n.º 1 do artigo 20.º; ou
+a) Esses produtos obedeçam ao n.º 1 e ao artigo 20.º; ou
 
 b) A substância activa conste do anexo IV.
 
@@ -20,6 +20,6 @@ b) Tenham sido instaurados controlos adequados para garantir que o produto em ca
 
 c) Os restantes Estados-Membros e a Comissão tenham sido informados das medidas tomadas.
 
-As combinações substância activa/produto enumeradas no anexo VII serão definidas de acordo com o procedimento previsto no n.º 2 do artigo 45.º
+As medidas que têm por objecto alterar elementos não essenciais do presente regulamento e definem as combinações substância activa/produto enumeradas no Anexo VII são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 45.º
 
-4. Em circunstâncias excepcionais, e em especial após a utilização de produtos fitofarmacêuticos de acordo com o n.º 4 do artigo 8.º da Directiva 91/414/CE ou em cumprimento de obrigações previstas na Directiva 2000/29/CE ([^15^](http://publications.europa.eu/resource/cellar/114d1bec-6ee4-4df8-82f0-332b2aae3f62.0018.03/DOC_1#E0015)), os Estados-Membros podem autorizar a colocação no mercado e/ou a utilização na alimentação de animais, no interior do seu território, de géneros alimentícios ou de alimentos para animais tratados que não obedeçam ao disposto no n.º 1, desde que esses géneros alimentícios ou alimentos para animais não constituam um risco inaceitável. Essas autorizações devem ser notificadas imediatamente aos outros Estados-Membros, à Comissão e à Autoridade, juntamente com uma avaliação de risco adequada, a ser analisada sem demora injustificada, de acordo com o procedimento previsto no n.º 2 do artigo 45.º, com vista à fixação de um LMR temporário por um determinado período, ou à tomada de qualquer outra medida necessária relativamente a esses produtos.
+4. Em circunstâncias excepcionais, em especial após a utilização de produtos fitofarmacêuticos de acordo com o n.º 4 do artigo 8.º da Directiva 91/414/CE ou por força de obrigações estabelecidas na Directiva 2000/29/CE ([^15^](http://publications.europa.eu/resource/cellar/69cdb81d-8d84-4925-bd38-254b58e02f5c.0018.03/DOC_1#E0015)), os Estados-Membros podem autorizar a colocação no mercado e/ou a utilização na alimentação de animais, no interior do seu território, de géneros alimentícios ou de alimentos para animais tratados que não obedeçam ao disposto no n.º 1, desde que esses géneros alimentícios ou alimentos para animais não constituam um risco inaceitável. Essas autorizações devem ser notificadas imediatamente aos outros Estados-Membros, à Comissão e à Autoridade, juntamente com uma avaliação de risco adequada, a analisar sem demora injustificada, com vista à fixação de um LMR temporário por um determinado período ou à tomada de qualquer outra medida necessária relativamente a esses produtos. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 45.º Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 5 do artigo 45.º para garantir um elevado grau de protecção dos consumidores.

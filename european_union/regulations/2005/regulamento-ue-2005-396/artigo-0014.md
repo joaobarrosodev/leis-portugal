@@ -1,6 +1,10 @@
 ###### Artigo 14.º — Decisões sobre pedidos relativos aos LMR
 
-1. Após recepção do parecer da Autoridade e tendo em conta esse parecer, a Comissão elaborará sem demora e o mais tardar no prazo de três meses, um regulamento sobre a fixação, alteração ou supressão do LMR, ou uma decisão rejeitando o pedido, que apresentará para aprovação de acordo com o procedimento previsto no n.º 2 do artigo 45.º
+1. Após recepção do parecer da Autoridade e tendo em conta esse parecer, a Comissão elabora sem demora e, no máximo, no prazo de três meses um dos seguintes actos:
+
+a) Um regulamento relativo à fixação, alteração ou supressão de um LMR. Esse regulamento, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovado pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 45.º Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 5 do artigo 45.º para garantir um elevado grau de protecção dos consumidores;
+
+b) Uma decisão de rejeição do pedido, aprovada pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 45.º.
 
 2. No que diz respeito ao acto a que se refere o n.º 1, serão tomados em conta:
 
