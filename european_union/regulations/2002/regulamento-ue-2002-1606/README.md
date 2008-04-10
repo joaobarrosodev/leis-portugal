@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-09-11 | Regulamento (CE) n.° 1606/2002 do Parlamento Europeu e do Conselho, de 19 de Julho de 2002 |
+| 2008-04-10 | REGULAMENTO (CE) N. o 297/2008 |
