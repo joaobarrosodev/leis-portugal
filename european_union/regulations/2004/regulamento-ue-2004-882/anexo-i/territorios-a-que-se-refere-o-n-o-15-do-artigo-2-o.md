@@ -1,0 +1,55 @@
+### TERRITÓRIOS A QUE SE REFERE O N.º 15 DO ARTIGO 2.º
+
+1. O território do Reino da Bélgica
+
+2. O território da República da Bulgária
+
+3. O território da República Checa
+
+4. O território do Reino da Dinamarca, exceptuando as Ilhas Faroé e a Gronelândia
+
+5. O território da República Federal da Alemanha
+
+6. O território da República da Estónia
+
+7. O território da Irlanda
+
+8. O território da República Helénica
+
+9. O território do Reino de Espanha, exceptuando Ceuta e Melilha
+
+10. O território da República Francesa
+
+11. O território da República Italiana
+
+12. O território da República de Chipre
+
+13. O território da República da Letónia
+
+14. O território da República da Lituânia
+
+15. O território do Grão-Ducado do Luxemburgo
+
+16. O território da República da Hungria
+
+17. O território da República de Malta
+
+18. O território do Reino dos Países Baixos na Europa
+
+19. O território da República da Áustria
+
+20. O território da República da Polónia
+
+21. O território da República Portuguesa
+
+22. O território da Roménia
+
+23. O território da República da Eslovénia
+
+24. O território da República Eslovaca
+
+25. O território da República da Finlândia
+
+26. O território do Reino da Suécia
+
+27. O território do Reino Unido da Grã-Bretanha e da Irlanda do Norte
