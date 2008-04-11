@@ -6,13 +6,13 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 1 do seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/2f58e938-b391-492f-a8aa-00be0c8a9371.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/2f58e938-b391-492f-a8aa-00be0c8a9371.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/2f58e938-b391-492f-a8aa-00be0c8a9371.0017.03/DOC_1#E0003)),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0003)),
 
-(1) Considerando que o Regulamento (CEE) n.º 3626/82 ([^4^](http://publications.europa.eu/resource/cellar/2f58e938-b391-492f-a8aa-00be0c8a9371.0017.03/DOC_1#E0004)) prevê a aplicação na Comunidade, a partir de 1 de Janeiro de 1984, da Convenção sobre o comércio internacional das espécies da fauna e da flora selvagens ameaçadas de extinção; que o objectivo dessa convenção é proteger as espécies ameaçadas da fauna e da flora através do controlo do comércio internacional de espécimes dessas espécies;
+(1) Considerando que o Regulamento (CEE) n.º 3626/82 ([^4^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0004)) prevê a aplicação na Comunidade, a partir de 1 de Janeiro de 1984, da Convenção sobre o comércio internacional das espécies da fauna e da flora selvagens ameaçadas de extinção; que o objectivo dessa convenção é proteger as espécies ameaçadas da fauna e da flora através do controlo do comércio internacional de espécimes dessas espécies;
 
 (2) Considerando que, a fim de melhor proteger as espécies da fauna e da flora selvagens ameaçadas pelo comércio ou susceptíveis de o serem, é necessário substituir o Regulamento (CEE) n.º 3626/82 por um regulamento que tome em consideração os conhecimentos científicos adquiridos desde a adopção daquele e a estrutura actual do comércio; que, por outro lado, a supressão dos controlos nas fronteiras internas resultante do mercado único exige a adopção de medidas de controlo do comércio mais rigorosas nas fronteiras externas da Comunidade, impondo um controlo dos documentos e das mercadorias na estância aduaneira de introdução;
 
@@ -34,7 +34,7 @@ Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^
 
 (11) Considerando que devem ser tomadas medidas a fim de se minimizarem os efeitos negativos provocados nos espécimes vivos pelo seu transporte para o respectivo destino, em proveniência ou dentro da Comunidade;
 
-(12) Considerando que, para garantir controlos eficazes e facilitar as formalidades aduaneiras, há que designar estâncias aduaneiras, com pessoal qualificado encarregado de cumprir as formalidades necessárias e as verificações correspondentes na introdução de espécimes na Comunidade, a fim de lhes dar um destino aduaneiro na acepção do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^5^](http://publications.europa.eu/resource/cellar/2f58e938-b391-492f-a8aa-00be0c8a9371.0017.03/DOC_1#E0005)), e na exportação ou reexportação para fora da mesma; que há também que dispor de instalações que garantam que os espécimes vivos são adequadamente alojados e tratados;
+(12) Considerando que, para garantir controlos eficazes e facilitar as formalidades aduaneiras, há que designar estâncias aduaneiras, com pessoal qualificado encarregado de cumprir as formalidades necessárias e as verificações correspondentes na introdução de espécimes na Comunidade, a fim de lhes dar um destino aduaneiro na acepção do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^5^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0005)), e na exportação ou reexportação para fora da mesma; que há também que dispor de instalações que garantam que os espécimes vivos são adequadamente alojados e tratados;
 
 (13) Considerando que a execução do presente regulamento exige também que sejam designadas pelos Estados-membros autoridades administrativas e científicas;
 

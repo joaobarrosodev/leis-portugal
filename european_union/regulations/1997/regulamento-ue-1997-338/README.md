@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-08-22 | leis-portugal (ato por identificar) |
+| 2008-04-11 | Regulamento (CE) n. o 318/2008 |
