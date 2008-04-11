@@ -124,7 +124,7 @@
 
 [Artigo 31.º — Prémio aos produtos lácteos e pagamentos complementares](artigo-0031.md)
 
-[Artigo 31.ºA — Pagamentos para as carnes de bovino, ovino e caprino](artigo-0031-a.md)
+[Artigo 31.º-A — Pagamentos para as carnes de bovino, ovino e caprino](artigo-0031-a.md)
 
 [Artigo 31.º-B — Determinação e utilização dos direitos no sector do azeite](artigo-0031-b.md)
 
@@ -182,11 +182,11 @@
 
 ### NOVOS ESTADOS-MEMBROS
 
-[Artigo 48.ºA — Aplicação nos novos Estados-Membros](artigo-0048-a.md)
+[Artigo 48.º-A — Aplicação nos novos Estados-Membros](artigo-0048-a.md)
 
-[Artigo 48.ºB — Notificação das decisões](artigo-0048-b.md)
+[Artigo 48.º-B — Notificação das decisões](artigo-0048-b.md)
 
-## CAPÍTULO 6-B
+## CAPÍTULO 6B
 
 ### INTEGRAÇÃO DOS PAGAMENTOS RELATIVOS AO TABACO, AO AZEITE, AO ALGODÃO E AO LÚPULO E DO APOIO À BETERRABA SACARINA, À CANA-DE-AÇÚCAR, À CHICÓRIA E ÀS BANANAS NO REGIME DE PAGAMENTO ÚNICO
 
@@ -194,17 +194,17 @@
 
 [Artigo 48.º-D — Disposições específicas](artigo-0048-d.md)
 
-[Artigo 48.-E — Implementação regional](artigo-0048-e.md)
+[Artigo 48.º-E — Implementação regional](artigo-0048-e.md)
 
 ## CAPÍTULO 6C
 
 ### INTEGRAÇÃO DO SECTOR DAS FRUTAS E PRODUTOS HORTÍCOLAS NO REGIME DE PAGAMENTO ÚNICO
 
-[Artigo 48.ºF — Regras gerais](artigo-0048-f.md)
+[Artigo 48.º-F — Regras gerais](artigo-0048-f.md)
 
-[Artigo 48.ºG — Regras específicas](artigo-0048-g.md)
+[Artigo 48.º-G — Regras específicas](artigo-0048-g.md)
 
-[Artigo 48.ºH — Aplicação regional](artigo-0048-h.md)
+[Artigo 48.º-H — Aplicação regional](artigo-0048-h.md)
 
 ## CAPÍTULO 7
 
@@ -234,28 +234,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nș 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacçăo que lhe foi dada pelo Regulamento (CE) nș 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
+> ([^2^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0002)) OJ L 141, 30.4.2004, p. 18..
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0003)) JO L 38, 12.2.2000, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0003)) JO L 38, 12.2.2000, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0004)) JO L 160 du 26.6.1999, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0004)) JO L 160 du 26.6.1999, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0005)) JO L 193 de 20.7.2002, p. 74.
+> ([^5^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0005)) JO L 193 de 20.7.2002, p. 74.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0006)) Ver página 1 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0006)) Ver página 1 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0007)) JO L 355 de 5.12.1992, p. 32
+> ([^7^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0007)) JO L 355 de 5.12.1992, p. 32
 
-> ([^8^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0008)) JO L 204 de 11.8.2000, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0008)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
+> ([^9^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0010)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
+> ([^10^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0010)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0011)) JO L 270 de 21.10.2003, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 864/2004 (JO L 161 de 30.4.2004, p. 48).
+> ([^11^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0011)) JO L 175 de 4.8.1971, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0012)) JO L 175 de 4.8.1971, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/dc397d59-691d-4836-96e4-3da64ce49641.0016.03/DOC_1#src.E0013)) JO L 157 de 30.5.1998, p. 7.
+> ([^12^](http://publications.europa.eu/resource/cellar/9055b04c-ce4d-4f92-a000-6ac0aae0d28e.0017.03/DOC_1#src.E0012)) JO L 157 de 30.5.1998, p. 7.

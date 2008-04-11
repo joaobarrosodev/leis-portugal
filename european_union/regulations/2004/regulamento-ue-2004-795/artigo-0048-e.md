@@ -1,4 +1,4 @@
-###### Artigo 48.-E — Implementação regional
+###### Artigo 48.º-E — Implementação regional
 
 1. Sempre que um Estado-Membro tenha utilizado a faculdade prevista no n.º 1 do artigo 59.º do Regulamento (CE) n.º 1782/2003, todos os direitos ao pagamento são aumentados de um montante suplementar igual ao resultado da divisão do aumento do limite máximo regional no ano correspondente pelo número total de direitos ao pagamento estabelecidos na região na data para a apresentação dos pedidos a título do regime de pagamento único, o mais tardar.
 
