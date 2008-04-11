@@ -15,3 +15,5 @@ Para o desempenho das suas atribuïções pertence às juntas de turismo a compe
 6.º Contrair empréstimos.
 
 § único. As juntas de turismo poderão comparticipar com os corpos administrativos ou com o Estado na realização de obras e melhoramentos que interessem à respectiva zona.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 67/2008 - Diário da República n.º 71/2008, Série I de 2008-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2008-249827), em vigor a partir de 2008-04-11
