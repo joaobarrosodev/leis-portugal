@@ -2,24 +2,26 @@
 
 1 - A partir de 1 de Janeiro de 2003, não poderão ser utilizados em território nacional fuelóleos pesados cujo teor de enxofre exceda 1% em massa.
 
-2 - Sem prejuízo do disposto no número anterior, por decisão conjunta dos Ministros da Economia e do Ambiente e do Ordenamento do Território pode ser autorizada a utilização de fuelóleos pesados com um teor de enxofre entre 1% e 3% em massa, no todo ou em parte do território nacional, desde que cumulativamente, se verifiquem as seguintes condições:
+2 - (Revogado.)
 
-a) O respeito pelas normas de qualidade do ar para o dióxido de enxofre (SO(índice 2)) impostas na legislação aplicável, designadamente na Portaria n.º 286/93, de 12 de Março;
+3 - (Revogado.)
 
-b) A não ocorrência de poluição transfronteiriça, ou seja, que as emissões de SO(índice 2) não contribuem para que sejam excedidas as cargas críticas noutros Estados membros da União Europeia;
+4 - Sem prejuízo de um controlo adequado das emissões pelas autoridades competentes e do número seguinte, o disposto no n.º 1 não se aplica aos fuelóleos pesados utilizados:
 
-c) Um parecer da Comissão Europeia favorável à decisão referida no n.º 2.
+a) Em instalações de combustão abrangidas pelo Decreto-Lei n.º 178/2003, de 5 de Agosto, relativa à limitação das emissões para a atmosfera de certos poluentes provenientes de grandes instalações de combustão, consideradas instalações novas de acordo com a definição dada na alínea l) do n.º 1 do artigo 2.º do referido decreto-lei, que respeitem os limites de emissão de dióxido de enxofre previstos para essas instalações no seu anexo iv e aplicadas em conformidade com o artigo 4.º do mesmo diploma;
 
-3 - Para os efeitos da alínea c) do número anterior, o pedido de parecer à Comissão Europeia é da iniciativa do Ministro da Economia, com o parecer favorável do Ministro do Ambiente e do Ordenamento do Território quanto à verificação das condições previstas nas alíneas a) e b) do mesmo número, devendo aquele ser publicitado no Diário da República, 2.ª série.
+b) Em instalações de combustão abrangidas pelo Decreto-Lei n.º 178/2003, de 5 de Agosto, consideradas existentes de acordo com a definição dada na alínea j) do n.º 1 do artigo 2.º do referido diploma, se:
 
-4 - Sem prejuízo de um acompanhamento adequado das emissões pelas autoridades competentes e do número seguinte, o disposto nos n.os 1 e 2 não se aplica aos fuelóleos pesados utilizados:
+i) As suas emissões de dióxido de enxofre forem iguais ou inferiores a 1700 mg/Nm3 para um teor volúmico de 3 % de oxigénio nos gases de combustão (base seca);
 
-a) Em instalações de combustão com potência térmica superior a 50 MW, licenciadas a partir de 1987, abrangidas pelo Decreto-Lei n.º 352/90, de 9 de Novembro, na parte em que esse diploma transpõe a Directiva n.º <a href="eurlex.asp?ano=1988&id=388L0609" title="Link para Directiva da Comunidade Europeia">88/609/CEE</a>, e que observem os valores limite de emissão de SO(índice 2) fixados para essas instalações no n.º 9 do anexo VI da Portaria n.º 286/93, de 12 de Março;
+ii) A partir de 1 de Janeiro de 2008, as suas emissões de dióxido de enxofre forem iguais ou inferiores às resultantes da observância dos valores-limite de emissão para instalações novas fixados na parte A do anexo iv do referido decreto-lei, aplicando, quando apropriado, os artigos 8.º, 14.º e a alínea a) da N.b da parte B) do anexo iii do mesmo diploma;
 
-b) Noutras instalações de combustão, às quais não se aplica a alínea a), desde que as emissões de SO(índice 2) dessas instalações não ultrapassem 1700 mg/Nm3 para um teor volúmico, de 3% de oxigénio e gás seco;
+c) Noutras instalações de combustão não abrangidas pelas alíneas anteriores, cujas emissões de dióxido de enxofre não ultrapassem 1700 mg/ Nm3 para um teor volúmico de 3 % de oxigénio nos gases de combustão (base seca);
 
-c) Para combustão em refinarias, na condição de a média mensal das emissões de SO(índice 2) de todas as instalações de combustão das refinarias, com exclusão das instalações de combustão abrangidas pela alínea a) e independentemente do tipo de combustível ou de combinações de combustível utilizados, não ser superior a 1700 mg/Nm3.
+d) Para combustão em refinarias, na condição de a média mensal global das emissões de dióxido de enxofre de todas as instalações da refinaria, independentemente do tipo de combustível ou combinação de combustíveis utilizados, não exceder o limite de 1 700 mg/Nm3, não se aplicando esta disposição às instalações de combustão abrangidas pela alínea a) e, a partir de 1 de Janeiro de 2008, às instalações de combustão abrangidas pela alínea b).
 
 5 - Todas as utilizações previstas nas alíneas do número anterior dependem da concessão de uma licença à instalação de combustão respectiva para a utilização de fuelóleos com um determinado teor de enxofre, a emitir pela DGE, com o parecer prévio e favorável da DGA, e que determine igualmente os limites de emissão para a atmosfera de SO(índice 2) que a unidade em causa deve cumprir.
 
-6 - O disposto no n.º 4 será reapreciado e, se necessário, revisto em função das alterações eventuais que venham a ser introduzidas na legislação nacional, no que respeita às instalações de combustão com potência térmica superior a 50 MW.
+6 - O disposto no n.º 4 é reapreciado e, se necessário, revisto em função das alterações que venham a ser introduzidas na legislação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 69/2008 - Diário da República n.º 73/2008, Série I de 2008-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2008-249816), em vigor a partir de 2008-04-15

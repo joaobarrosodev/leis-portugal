@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
+[Anexo I — Informação a incluir na guia de entrega de combustível referida no artigo 4.º-A](anexo-i/anexo.md)
+
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Limites máximos de teor de enxofre
@@ -13,6 +15,12 @@
 [Artigo 3.º — Teor de enxofre máximo do fuelóleo pesado](artigo-0003.md)
 
 [Artigo 4.º — Teor máximo de enxofre do gasóleo](artigo-0004.md)
+
+[Artigo 4.º-A — Teor de enxofre máximo nos combustíveis navais utilizados em zonas de controlo das emissões de SOx e pelos navios de passageiros que efectuam serviços regulares com partida ou destino em portos da Comunidade.](artigo-0004-a.md)
+
+[Artigo 4.º-B — Teor de enxofre máximo nos combustíveis navais utilizados pelos navios de navegação interior e navios atracados em portos comunitários](artigo-0004-b.md)
+
+[Artigo 4.º-C — Experimentação e utilização de novas tecnologias de redução de emissões](artigo-0004-c.md)
 
 ### Capítulo III — Disposições especiais
 
@@ -41,3 +49,5 @@
 [Artigo 14.º — Revogações](anexo-iii/artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](anexo-iii/artigo-0015.md)
+
+[Assinatura](anexo-ii/assinatura.md)
