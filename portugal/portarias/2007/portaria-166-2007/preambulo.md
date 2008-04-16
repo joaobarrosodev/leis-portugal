@@ -6,7 +6,9 @@ Entretanto, a entidade concessionária veio requerer a sua renovação e ao mesm
 
 Cumpridos os preceitos legais, com fundamento no disposto nos artigos 11.º, 37.º e 48.º, em conjugação com o estipulado na alínea a) do artigo 40.º, do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, e ouvido o Conselho Cinegético Municipal, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, com efeitos a partir do dia 28 de Novembro de 2006, a concessão da zona de caça associativa de Covões (processo n.º 463-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Covões, município de Cantanhede, com a área de 1489 ha, o que exprime uma redução de área de 13 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente e com efeitos a partir do dia 28 de Novembro de 2006, a concessão da zona de caça associativa de Covões (processo n.º 463-DGRF), abrangendo vários prédios rústicos sitos na freguesia de Covões, município de Cantanhede, com a área de 1489 ha, o que exprime uma redução de área de 13 ha.
+
+> Alterado pelo/a [Portaria n.º 288/2008](https://diariodarepublica.pt/dr/detalhe/portaria/288-2008-249832), publicado em 2008-04-11.
 
 2.º São anexados à presente zona de caça vários prédios rústicos sitos na freguesia de Covões, município de Cantanhede, com a área de 211 ha.
 
