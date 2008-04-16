@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Avaliação final dos estagiários
 
-1 - No final do estágio, os estagiários são avaliados de acordo com as componentes da avaliação previstas na ficha de avaliação de modelo constante do anexo II ao presente diploma.
+1 - No final do estágio, os estagiários são avaliados de acordo com as componentes da avaliação previstas em ficha de avaliação de modelo a disponibilizar pela Direcção-Geral das Autarquias Locais.
 
 2 - As componentes da avaliação integram os objectivos e as competências individuais.
 
@@ -27,3 +27,5 @@ c) Não atingiu, a que corresponde a nota de 1.
 10 - Aos estagiários aprovados são entregues certificados comprovativos da frequência e aprovação no estágio.
 
 11 - A informação relativa aos estagiários aprovados pode ser disponibilizada na bolsa de emprego público (BEP).
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 286/2008 - Diário da República n.º 72/2008, Série I de 2008-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/286-2008-249835), em vigor a partir de 2008-04-16

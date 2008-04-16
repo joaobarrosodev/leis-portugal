@@ -1,7 +1,11 @@
-###### Artigo 2.º — Publicitação dos estágios
+###### Artigo 2.º — Lançamento e publicitação dos estágios
 
-1 - A publicitação dos estágios a que se refere o n.º 4 do artigo 5.º do Decreto-Lei n.º 94/2006, de 29 de Maio, inclui obrigatoriamente informação sobre a entidade a que se destinam, local onde decorrem, prazo de entrega das candidaturas, actividades para as quais os candidatos são recrutados, requisitos exigidos, métodos de selecção aplicáveis, assim como outros elementos julgados relevantes.
+1 - O lançamento dos estágios é precedido de um procedimento de pré-candidatura, por via electrónica, coordenada pela Direcção-Geral das Autarquias Locais, em articulação com as comissões de coordenação e desenvolvimento regional.
 
-2 - A publicitação do processo fica igualmente disponível na bolsa de emprego público da Direcção-Geral da Administração Pública.
+2 - A abertura do procedimento de recrutamento e selecção dos estagiários compete às entidades onde decorrem os estágios, o qual deverá ser publicitado por meios adequados, nomeadamente na bolsa de emprego público.
 
-3 - As entidades responsáveis pelo recrutamento e selecção dos candidatos informam previamente o Ministério do Trabalho e da Solidariedade Social sobre as respectivas datas e requisitos.
+3 - A abertura do procedimento mencionado no número anterior inclui obrigatoriamente informação sobre a entidade a que se destinam, local onde decorrem, prazo de entrega das candidaturas, actividades para as quais os candidatos são recrutados, requisitos exigidos, métodos de selecção aplicáveis, assim como outros elementos julgados relevantes.
+
+4 - As entidades responsáveis pelo recrutamento e selecção dos candidatos informam previamente o Ministério do Trabalho e da Solidariedade Social sobre as respectivas datas e requisitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 286/2008 - Diário da República n.º 72/2008, Série I de 2008-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/286-2008-249835), em vigor a partir de 2008-04-16
