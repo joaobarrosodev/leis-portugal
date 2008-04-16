@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 72/2008
+
+Estabelece o regime jurídico do contrato de seguro
+
+- Identificador: `pt:dre:249804:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34457275)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2008/decreto-lei-72-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-04-16 | Decreto-Lei n.º 72/2008 |
