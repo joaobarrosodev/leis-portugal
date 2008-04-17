@@ -24,9 +24,11 @@
 
 2.8 - Registo de acções - (euro) 130;
 
-2.9 - Outras inscrições - (euro) 200;
+2.9 - Criação de representação permanente, incluindo a simultânea nomeação dos respectivos representantes - (euro) 200;
 
-2.10 - Abrangendo a inscrição mais de um facto, é devido o emolumento mais elevado de entre os previstos para os diversos factos a registar, acrescido de 50% do emolumento correspondente a cada um dos restantes factos.
+2.10 - Outras inscrições - (euro) 200;
+
+2.11 - Abrangendo a inscrição mais de um facto, é devido o emolumento mais elevado de entre os previstos para os diversos factos a registar, acrescido de 50% do emolumento correspondente a cada um dos restantes factos.
 
 3 - Registo efectuado por simples depósito, com excepção do registo de prestação de contas (euro) 100.
 
@@ -119,6 +121,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 24 - Para fazer face ao encargo com a gestão dos sistemas informáticos necessários à sua disponibilização, constitui receita do Instituto das Tecnologias de Informação na Justiça (ITIJ) o montante de (euro) 5, a deduzir, por cada acto de registo requerido por via electrónica, aos emolumentos previstos neste artigo.
 
 25 - O emolumento pago pela assinatura do serviço previsto no n.º 5 do artigo 75.º do Código do Registo Comercial constitui receita da DGRN.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2008-249803), em vigor a partir de 2008-04-17
 
 > Alterado pelo/a Artigo 23.º do/a [Lei n.º 40/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/40-2007-640908), em vigor a partir de 2007-10-31
 
