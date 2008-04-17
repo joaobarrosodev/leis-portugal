@@ -6,11 +6,17 @@
 
 3 - As partes nos actos de unificação, divisão, transmissão e usufruto de quotas que não requeiram no prazo legal o respectivo registo são solidariamente punidas com coima com iguais limites.
 
-4 - Para conhecer das contra-ordenações previstas nos números anteriores e aplicar as respectivas coimas são competentes o conservador do registo comercial da área da sede da sociedade, cooperativa ou agrupamento ou do estabelecimento individual de responsabilidade limitada, bem como a Direcção-Geral dos Registos e do Notariado e o Registo Nacional de Pessoas Colectivas.
+4 - São competentes para conhecer das contra-ordenações previstas nos números anteriores e aplicar as respectivas coimas o conservador do registo comercial onde é apresentado o pedido de registo, ou no caso de omissão desse pedido, da sede de entidade, o Instituto dos Registos e do Notariado, I. P., e o Registo Nacional de Pessoas Colectivas.
 
 5 - Se as entidades referidas nos n.os 1 e 2 não procederem à promoção do registo no prazo de 15 dias após a notificação da instauração do procedimento contra-ordenacional, os valores mínimos e máximos das coimas previstas são elevados para o seu dobro.
 
-6 - O produto das coimas reverte em partes iguais para o Cofre dos Conservadores, Notários e Funcionários de Justiça e para a Direcção-Geral dos Registos e do Notariado.
+6 - O produto das coimas reverte em partes iguais para o Cofre dos Conservadores, Notários e Funcionários de Justiça e para o Instituto dos Registos e do Notariado, I. P.
+
+7 - O incumprimento, por negligência, da obrigação de registar factos sujeitos a registo obrigatório dentro do prazo legal, é punível nos termos do presente artigo, reduzindo-se o montante máximo da coima aplicável a metade do previsto nos n.os 1 e 2.
+
+8 - As notificações no âmbito do procedimento contra-ordenacional previsto nos números anteriores podem ser efectuadas electronicamente, nos termos a definir por portaria do membro do Governo responsável pela área da justiça, de acordo com os requisitos exigíveis pelo Sistema de Certificação Electrónica do Estado - Infra-Estrutura de Chaves Públicas.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 73/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2008-249803), em vigor a partir de 2008-04-17
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 

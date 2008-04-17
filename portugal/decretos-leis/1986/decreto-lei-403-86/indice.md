@@ -160,7 +160,7 @@
 
 [Artigo 57.º — Organização do arquivo](anexo/artigo-0057.md)
 
-[Artigo 58.º — Termos em que são feitos os registos](anexo/artigo-0058.md)
+[Artigo 58.º — Línguas e termos](anexo/artigo-0058.md)
 
 [Artigo 59.º — Arquivo de documentos](anexo/artigo-0059.md)
 
