@@ -8,9 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos [([^1])](http://publications.europa.eu/resource/cellar/d146cbf3-7fff-4f11-92e5-ce2beb20cd20.0016.03/DOC_1#ntr1-L_2006384PT.01007501-E0001), nomeadamente o n.º 1 do artigo 5.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 1935/2004 do Parlamento Europeu e do Conselho, de 27 de Outubro de 2004, relativo aos materiais e objectos destinados a entrar em contacto com os alimentos ([^1^](http://publications.europa.eu/resource/cellar/bd43ac2a-8525-46da-b789-9516e030a290.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 5.º,
 
 (1) Os grupos de materiais e objectos que figuram no anexo I do Regulamento (CE) n.º 1935/2004 e as combinações destes materiais e objectos ou os materiais e objectos reciclados utilizados nesses materiais e objectos devem ser fabricados em conformidade com as regras gerais e específicas relativas às boas práticas de fabrico (BPF).
 

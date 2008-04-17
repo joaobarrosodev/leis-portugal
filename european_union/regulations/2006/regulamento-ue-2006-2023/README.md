@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-01 | Regulamento (CE) n. o 2023/2006 da Comissão, de 22 de Dezembro de 2006 |
+| 2008-04-17 | REGULAMENTO (CE) N. o 282/2008 |

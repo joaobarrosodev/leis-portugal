@@ -18,6 +18,14 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+## ANEXO
+
+### Regras específicas em matéria de boas práticas de fabrico
+
+[A. Tintas de impressão.](anexo/a-tintas-de-impressao.md)
+
+[B. Sistema de garantia da qualidade para processos de reciclagem de plástico abrangidos pelo Regulamento (CE) n.º 282/2008 relativo aos materiais e objectos de plástico reciclado destinados a entrar em contacto com os alimentos e que altera o Regulamento (CE) n.º 2023/2006](anexo/b-sistema-de-garantia-da-qualidade-para-processos-de-recicla.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d146cbf3-7fff-4f11-92e5-ce2beb20cd20.0016.03/DOC_1#ntc1-L_2006384PT.01007501-E0001) [JO L 338 de 13.11.2004, p. 4](http://publications.europa.eu/resource/oj/JOL_2004_338_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bd43ac2a-8525-46da-b789-9516e030a290.0018.03/DOC_1#src.E0001)) JO L 338 de 13.11.2004, p. 4.
