@@ -1,0 +1,3 @@
+###### Artigo 15.º — Outras remunerações
+
+Ao fixar os montantes dos pagamentos feitos para remunerar peritos ou membros cooptados dos Comités pelo trabalho realizado para a Agência, em conformidade com o n.º 3 do artigo 87.º do Regulamento (CE) n.º 1907/2006, o Conselho de Administração da Agência tem em conta o trabalho desenvolvido e cumpre os princípios da economia, da eficiência e da eficácia, tal como definidos no artigo 27.º do Regulamento (CE, Euratom) n.º 1605/2002. Assegura igualmente que a Agência dispõe de recursos financeiros suficientes para realizar as suas tarefas, tal como definidas no Regulamento (CE) n.º 1907/2006, tendo em conta as suas dotações orçamentais existentes e as estimativas de receitas plurianuais, incluindo qualquer subsídio comunitário.

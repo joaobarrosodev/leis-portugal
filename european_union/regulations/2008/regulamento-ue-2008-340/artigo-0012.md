@@ -1,0 +1,3 @@
+###### Artigo 12.º — Representantes únicos
+
+Em caso de um representante único referido no artigo 8.º do Regulamento (CE) n.º 1907/2006, a avaliação da possibilidade de aplicar uma redução às PME deve ser determinada em função da informação sobre o número de empregados, o volume de negócios e o balanço do fabricante, do formulador de uma preparação ou do produtor de um artigo, exteriores à Comunidade, representado por esse representante único para efeitos dessa transacção, bem como a informação relevante das empresas relacionadas ou associadas com esse fabricante, formulador ou produtor não comunitário, de acordo com a Recomendação 2003/361/CE.

@@ -1,0 +1,17 @@
+###### Artigo 9.º — Emolumentos por revisão de autorizações nos termos do artigo 61.º do Regulamento (CE) n.º 1907/2006
+
+1. A Agência cobra emolumentos, tal como previsto nos n.^os^ 2 e 3 do presente artigo, pela apresentação de um relatório de revisão, nos termos do artigo 61.º do Regulamento (CE) n.º 1907/2006.
+
+2. A Agência cobra emolumentos de base pela apresentação de qualquer relatório de revisão, tal como estabelecido no anexo VII. Os emolumentos de base correspondem à apresentação de um relatório de revisão relativo a uma substância, a uma utilização, e a um requerente.
+
+A Agência cobra emolumentos adicionais, tal como estabelecido no anexo VII do presente regulamento, por cada utilização adicional, por cada substância adicional que satisfaça a definição de um grupo de substâncias conforme à definição da Secção 1 (5) do anexo XI do Regulamento (CE) n.º 1907/2006 e que esteja abrangida pelo relatório de revisão, e por cada entidade adicional abrangida pelo referido relatório.
+
+Para efeitos do presente n.º 2, cada cenário de exposição é considerado como uma utilização diferente.
+
+3. Se o pedido for apresentado por uma média empresa ou por duas ou mais PME apenas, das quais a maior é uma média empresa, a Agência cobra emolumentos de base reduzidos e emolumentos adicionais reduzidos, tal como estabelecido no quadro 2 do anexo VII.
+
+Se o pedido for apresentado por uma pequena empresa ou por duas ou mais PME apenas, das quais a maior é uma pequena empresa, a Agência cobra emolumentos de base reduzidos e emolumentos adicionais reduzidos, tal como estabelecido no quadro 3 do anexo VII.
+
+Se o pedido for apresentado por uma ou mais microempresas apenas, a Agência cobra emolumentos de base reduzidos e emolumentos adicionais reduzidos, tal como estabelecido no quadro 4 do anexo VII.
+
+4. A data na qual os emolumentos cobrados pela apresentação do relatório de revisão são recebidos pela Agência é considerada como a data de apresentação do relatório.
