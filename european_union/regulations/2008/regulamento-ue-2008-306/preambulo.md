@@ -8,9 +8,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa [([^1])](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntr1-L_2008092PT.01002101-E0001), nomeadamente o n.º 1 do artigo 5.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa ([^1^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 5.º,
 
 (1) Para efeitos do disposto no Regulamento (CE) n.º 842/2006, é necessário estabelecer regras sobre a qualificação do pessoal cujas actividades em equipamento que contenha determinados gases fluorados com efeito de estufa podem provocar a fuga destes.
 
@@ -28,8 +26,8 @@ Considerando o seguinte:
 
 (8) Os organismos de avaliação e certificação oficialmente designados devem assegurar a conformidade com os requisitos mínimos estabelecidos no presente regulamento, contribuindo assim para o reconhecimento mútuo eficaz e eficiente dos certificados em toda a Comunidade.
 
-(9) As informações relativas aos sistemas de certificação cujos certificados são abrangidos pelo regime de reconhecimento mútuo devem ser notificadas à Comissão segundo o modelo estabelecido no Regulamento (CE) n.º 308/2008 da Comissão, de 2 de Abril de 2008, que estabelece, nos termos do Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, o modelo a que deve obedecer a notificação dos programas de formação e certificação dos Estados-Membros [([^2])](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntr2-L_2008092PT.01002101-E0002).
+(9) As informações relativas aos sistemas de certificação cujos certificados são abrangidos pelo regime de reconhecimento mútuo devem ser notificadas à Comissão segundo o modelo estabelecido no Regulamento (CE) n.º 308/2008 da Comissão, de 2 de Abril de 2008, que estabelece, nos termos do Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, o modelo a que deve obedecer a notificação dos programas de formação e certificação dos Estados-Membros ([^2^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#E0002)).
 
-(10) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité instituído pelo n.º 1 do artigo 18.º do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho [([^3])](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntr3-L_2008092PT.01002101-E0003),
+(10) As medidas previstas no presente regulamento estão em conformidade com o parecer do Comité instituído pelo n.º 1 do artigo 18.º do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#E0003)),
 
 ADOPTOU O PRESENTE REGULAMENTO:

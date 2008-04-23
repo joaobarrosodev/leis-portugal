@@ -18,10 +18,12 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntc1-L_2008092PT.01002101-E0001) [JO L 161 de 14.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_161_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#src.E0001)) JO L 161 de 14.6.2006, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntc2-L_2008092PT.01002101-E0002) Ver a página 28 do presente Jornal Oficial.
+> ([^2^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#src.E0002)) Ver a página 28 do presente Jornal Oficial.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/3d1748a4-7a40-4dc2-84f0-dd62cc42e5e4.0018.02/DOC_1#ntc3-L_2008092PT.01002101-E0003) [JO L 244 de 29.9.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_244_R_TOC). Regulamento com a última redacção que lhe foi dada pela Decisão 2007/540/CE da Comissão ([JO L 198 de 31.7.2007, p. 35](http://publications.europa.eu/resource/oj/JOL_2007_198_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/2c5c2327-fd57-46c6-aa4f-baac84822570.0017.03/DOC_1#src.E0003)) JO L 244 de 29.9.2000, p. 1. Regulamento com a última redacção que lhe foi dada pela Decisão 2007/540/CE da Comissão (JO L 198 de 31.7.2007, p. 35).

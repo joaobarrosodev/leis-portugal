@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-04-03 | Regulamento (CE) n.° 306/2008 da Comissão, de 2 de Abril de 2008 |
+| 2008-04-23 | leis-portugal (ato por identificar) |

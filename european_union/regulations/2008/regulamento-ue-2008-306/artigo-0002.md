@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Certificação do pessoal
 
-1. O pessoal que executa a actividade referida no artigo 1.º deve ser titular de um certificado na acepção do artigo 4.º
+1. O pessoal que executa a actividade referida no artigo 1.º deve ser titular de um certificado [**►C1**](http://publications.europa.eu/resource/celex/32008R0306R%2801%29) na acepção do artigo 3.º **◄**
 
 2. O disposto no n.º 1 não é aplicável, durante um período máximo de um ano, ao pessoal que participe em cursos de formação para obtenção do certificado, desde que a mesma seja executada sob a supervisão de um titular de certificado.
 
