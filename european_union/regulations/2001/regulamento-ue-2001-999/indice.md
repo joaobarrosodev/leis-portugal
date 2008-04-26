@@ -382,56 +382,56 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0001)) JO C 45 de 19.2.1999, p. 2 e
+> ([^1^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0001)) JO C 45 de 19.2.1999, p. 2 e
 
 > JO C 120 E de 24.4.2001, p. 89.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0002)) JO C 258 de 10.9.1999, p. 19.
+> ([^2^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0002)) JO C 258 de 10.9.1999, p. 19.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 93), posição comum do Conselho de 12 de Fevereiro de 2001 (JO C 88 de 19.3.2001, p. 1) e decisão do Parlamento Europeu de 3 de Maio de 2001.
+> ([^3^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 17 de Maio de 2000 (JO C 59 de 23.2.2001, p. 93), posição comum do Conselho de 12 de Fevereiro de 2001 (JO C 88 de 19.3.2001, p. 1) e decisão do Parlamento Europeu de 3 de Maio de 2001.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0004)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).;
+> ([^4^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0004)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).;
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0005)) JO C 174 E de 14.7.2005, p. 178.
+> ([^5^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0005)) JO C 174 E de 14.7.2005, p. 178.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0007)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
+> ([^7^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0007)) Directiva 89/662/CEE do Conselho, de 11 de Dezembro de 1989, relativa aos controlos veterinários aplicáveis ao comércio intracomunitário, na perspectiva da realização do mercado interno (JO L 395 de 30.12.1989, p. 13). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho (JO L 62 de 15.3.1993, p. 49).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0008)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
+> ([^8^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0008)) Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno (JO L 224 de 18.8.1990, p. 29). Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE do Conselho.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1760/2000 do Parlamento Europeu e do Conselho, de 17 de Julho de 2000, que estabelece um regime de identificação e registo de bovinos e relativo à rotulagem da carne de bovino e dos produtos à base de carne de bovino, e que revoga o Regulamento (CE) n.º 820/97 do Conselho (JO L 204 de 11.8.2000, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0010)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
+> ([^10^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0010)) Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína (JO 121 de 29.7.1964, p. 1977/64). Directiva com a última redacção que lhe foi dada pela Directiva 2000/20/CE do Parlamento Europeu e do Conselho (JO L 163 de 4.7.2000, p. 35).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0011)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
+> ([^11^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0011)) Directiva 91/68/CEE do Conselho, de 28 de Janeiro de 1991, relativa às condições de polícia sanitária que regem as trocas comerciais intracomunitárias de ovinos e caprinos (JO L 46 de 19.12.1991, p. 19). Directiva com a última redacção que lhe foi dada pela Decisão 94/953/CE da Comissão (JO L 371 de 31.12.1994, p. 14).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0012)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0012)) Directiva 91/496/CEE do Conselho, de 15 de Julho de 1991, que fixa os princípios relativos à organização dos controlos veterinários dos animais provenientes de países terceiros introduzidos na Comunidade e que altera as Directivas 89/662/CEE, 90/425/CEE e 90/675/CEE (JO L 268 de 24.9.1991, p. 56). Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE do Conselho (JO L 162 de 1.7.1996, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0013)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
+> ([^13^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0013)) Directiva 97/78/CE do Conselho, de 18 de Dezembro de 1997, que fixa os princípios relativos à organização dos controlos veterinários dos produtos provenientes de países terceiros introduzidos na Comunidade (JO L 24 de 30.11.1998, p. 9).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0014)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
+> ([^14^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0014)) Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação de doenças dos animais na Comunidade (JO L 378 de 31.12.1982, p. 58). Directiva com a última redacção que lhe foi dada pela Decisão 2000/556/CE da Comissão (JO L 235 de 19.9.2000, p. 27).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0015)) JO L 273 de 10.10.2002, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0015)) JO L 273 de 10.10.2002, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0016)) JO L 31 de 1.2.2002, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0016)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0017)) JO L 86 de 6.4.1979, p. 30.
+> ([^17^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0017)) JO L 86 de 6.4.1979, p. 30.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0018)) http://www.defra.gov.uk/corporate/vla/science/science-tse-rl-confirm.htm
+> ([^18^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0018)) http://www.defra.gov.uk/corporate/vla/science/science-tse-rl-confirm.htm
 
-> ([^19^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0019)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
+> ([^19^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0019)) A prevalência de delineamento é usada para determinar a dimensão de um inquérito com testes em termos de pontuação-objectivo. Se a prevalência real for superior à prevalência de delineamento seleccionada, a probabilidade de detectar a doença com o estudo é muito elevada.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0024)) JO 121 de 29.7.1964, p. 2012/64.
+> ([^20^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0024)) JO 121 de 29.7.1964, p. 2012/64.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0025)) JO L 99 de 20.4.1996, p. 14.
+> ([^21^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0025)) JO L 99 de 20.4.1996, p. 14.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0026)) JO L 273 de 10.10.2002, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0026)) JO L 273 de 10.10.2002, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0029)) JO L 21 de 28.1.2004, p. 11.
+> ([^23^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0029)) JO L 21 de 28.1.2004, p. 11.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0030)) JO L 349 de 24.12.2002, p. 105.
+> ([^24^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0030)) JO L 349 de 24.12.2002, p. 105.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0031)) JO L 349 de 24.12.2002, p. 105.
+> ([^25^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0031)) JO L 349 de 24.12.2002, p. 105.
 
-> ([^26^](http://publications.europa.eu/resource/cellar/3e840d31-5c99-4a94-b91b-f24f9a45202b.0016.03/DOC_1#src.E0032)) JO L 139 de 30.4.2004, p. 55. Rectificação: JO L 226 de 25.6.2004, p. 22.
+> ([^26^](http://publications.europa.eu/resource/cellar/0e58fd4a-bc09-455b-8e41-cf42088509ef.0016.03/DOC_1#src.E0032)) JO L 139 de 30.4.2004, p. 55. Rectificação: JO L 226 de 25.6.2004, p. 22.

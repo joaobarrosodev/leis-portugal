@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-17 | REGULAMENTO (CE) N. o 722/2007 e mais 1 ato |
 | 2007-11-02 | REGULAMENTO (CE) N. o 1275/2007 |
 | 2008-01-15 | REGULAMENTO (CE) N. o 1428/2007 e mais 1 ato |
+| 2008-04-26 | REGULAMENTO (CE) N. o 315/2008 e mais 1 ato |

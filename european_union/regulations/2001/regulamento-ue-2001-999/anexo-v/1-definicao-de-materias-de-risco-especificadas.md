@@ -6,7 +6,7 @@ a) No que se refere à espécie bovina:
 
 i) o crânio, excluindo a mandíbula e incluindo o cérebro e os olhos, e a espinal medula dos animais com idade superior a 12 meses,
 
-ii) a coluna vertebral, excluindo as vértebras do rabo, as apófises espinhosas e transversas das vértebras cervicais, torácicas e lombares, a crista mediana e as asas do sacro, mas incluindo os gânglios das raízes dorsais, dos animais com idade superior a 24 meses, e
+ii) a coluna vertebral, excluindo as vértebras do rabo, as apófises espinhosas e transversas das vértebras cervicais, torácicas e lombares, a crista mediana e as asas do sacro, mas incluindo os gânglios das raízes dorsais, dos animais com idade superior a 30 meses; e.
 
 iii) as amígdalas, os intestinos, desde o duodeno até ao recto, e o mesentério dos animais de qualquer idade;
 
