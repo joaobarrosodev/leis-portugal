@@ -12,7 +12,7 @@
 
 a) Informações fiscais;
 
-b) Informações relativas a contas bancárias e respectivos movimentos de que o arguido ou pessoa colectiva seja titular ou co-titular, ou em relação às quais disponha de poderes para efectuar movimentos;
+b) Informações relativas a contas bancárias e respectivos movimentos de que o arguido ou a pessoa colectiva seja titular ou co-titular, ou em relação às quais disponha de poderes para efectuar movimentos;
 
 c) Informações relativas a transacções bancárias e financeiras em que o arguido ou a pessoa colectiva sejam intervenientes;
 
@@ -21,3 +21,5 @@ d) Identificação dos outros intervenientes nas operações referidas nas alín
 e) Documentos de suporte das informações referidas nos números anteriores.
 
 6 - Para cumprimento do disposto nos números anteriores, as autoridades judiciárias e os órgãos de polícia criminal com competência para a investigação têm acesso às bases de dados da administração fiscal.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 5/2002 - Diário da República n.º 31/2002, Série I-A de 2002-02-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2002-272191), em vigor a partir de 2002-01-10
