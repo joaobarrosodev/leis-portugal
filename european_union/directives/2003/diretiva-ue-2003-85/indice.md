@@ -382,7 +382,7 @@
 
 ### CRITÉRIOS PARA A DECISÃO DE RECORRER À VACINAÇÃO DE PROTECÇÃO E ORIENTAÇÕES PARA OS PROGRAMAS DE VACINAÇÃO DE EMERGÊNCIA
 
-[1. Critérios para a decisão de recorrer à vacinação de protecção (^46^)](anexo-x/1-criterios-para-a-decisao-de-recorrer-a-vacinacao-de-protec.md)
+[1. Critérios para a decisão de recorrer à vacinação de protecção (^44^)](anexo-x/1-criterios-para-a-decisao-de-recorrer-a-vacinacao-de-protec.md)
 
 [2. Critérios adicionais para a decisão de introduzir a vacinação de emergência](anexo-x/2-criterios-adicionais-para-a-decisao-de-introduzir-a-vacina.md)
 

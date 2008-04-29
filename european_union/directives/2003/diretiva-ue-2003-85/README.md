@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-08-18 | DECISÃO DA COMISSÃO de 16 de Agosto de 2005 |
 | 2006-07-03 | DECISÃO DA COMISSÃO de 3 de Agosto de 2006 |
 | 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |
+| 2008-04-29 | DECISÃO DA COMISSÃO de 25 de Abril de 2008 |
