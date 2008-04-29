@@ -14,4 +14,4 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
-## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/1s/2006/08/16700/63856387.pdf)
+## ANEXO — [(ver documento original)](https://files.diariodarepublica.pt/1s/2008/04/08200/0243402435.pdf)
