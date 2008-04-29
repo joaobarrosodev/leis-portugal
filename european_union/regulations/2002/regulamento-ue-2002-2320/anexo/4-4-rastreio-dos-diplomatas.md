@@ -1,3 +1,0 @@
-### 4.4. Rastreio dos diplomatas
-
-Sob reserva das disposições da Convenção de Viena sobre Relações Diplomáticas, os diplomatas e outros beneficiários de privilégios, bem como as suas bagagens pessoais, com excepção das «malas diplomáticas», devem ser rastreados para efeitos de segurança. O pessoal das transportadoras aéreas responsável pela recepção das malas diplomáticas deve certificar-se de que estas foram, de facto, enviadas pelos funcionários devidamente nomeados das respectivas missões diplomáticas. Os custódios diplomáticos e as suas bagagens pessoais não se encontram dispensados dos rastreios de segurança.
