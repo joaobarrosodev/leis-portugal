@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-01-31 | leis-portugal (ato por identificar) |
+| 2008-05-04 | Decreto-Lei n.º 77/2008 |
