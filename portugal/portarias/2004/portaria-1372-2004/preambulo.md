@@ -8,7 +8,9 @@ Cumpridos os preceitos legais, com fundamento no disposto no n.º 3 do artigo 16
 
 Manda o Governo, pelo Ministro da Agricultura, Pescas e Florestas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão da zona de caça associativa de São Pedro da Cadeira (processo n.º 1001-DGRF), englobando vários prédios rústicos sitos na freguesia de São Pedro da Cadeira, município de Torres Vedras, com a área de 1655 ha.
+1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente por um único e igual período, a concessão da zona de caça associativa de São Pedro da Cadeira (processo n.º 1001-DGRF), englobando vários prédios rústicos sitos na freguesia de São Pedro da Cadeira, município de Torres Vedras, com a área de 1655 ha.
+
+> Alterado pelo/a [Portaria n.º 335/2008](https://diariodarepublica.pt/dr/detalhe/portaria/335-2008-249776), publicado em 2008-04-29.
 
 2.º A renovação é condicionada à apresentação de comprovativo da habilitação da entidade requerente para gerir zonas de caça associativas no prazo de seis meses após a publicação da presente portaria.
 
