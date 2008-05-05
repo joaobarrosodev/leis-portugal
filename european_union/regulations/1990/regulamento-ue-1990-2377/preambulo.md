@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/d885925f-94f3-453e-8a6a-b2249e6b5893.0016.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/d885925f-94f3-453e-8a6a-b2249e6b5893.0016.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/d885925f-94f3-453e-8a6a-b2249e6b5893.0016.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0003)),
 
 Considerando que a administração de medicamentos veterinários a animais para produção de alimentos pode conduzir à presença de resíduos nos géneros alimentícios provenientes de animais tratados;
 
@@ -30,7 +30,7 @@ Considerando que devem ser tomadas medidas para fixar sistematicamente os limite
 
 Considerando que devem ser igualmente tomadas medidas para fixar os limites máximos de resíduos das substâncias já actualmente utilizadas em medicamentos veterinários administrados a animais para produção de alimentos; que, todavia, dada a complexidade deste assunto e o elevado número de substâncias em questão, são necessárias medidas de transição a longo prazo;
 
-Considerando que, feita a avaliação científica pelo Comité dos Medicamentos Veterinários, os limites máximos de resíduos devem ser adoptados por intermédio de um processo rápido que garanta a cooperação estreita entre a Comissão e os Estados-membros através do comité criado pela Directiva 81/852/CEE, do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-membros respeitantes às normas e protocolos analíticos, tóxicofarmacológicos e clínicos em matéria de ensaios de medicamentos veterinários ([^4^](http://publications.europa.eu/resource/cellar/d885925f-94f3-453e-8a6a-b2249e6b5893.0016.03/DOC_1#E0004)), com a última redacção que lhe foi dada pela Directiva 87/20/CEE ([^5^](http://publications.europa.eu/resource/cellar/d885925f-94f3-453e-8a6a-b2249e6b5893.0016.03/DOC_1#E0005)); que é também necessário adoptar um processo de urgência que garanta a revisão rápida de qualquer tolerância que possa revelar-se insuficiente para proteger a saúde pública;
+Considerando que, feita a avaliação científica pelo Comité dos Medicamentos Veterinários, os limites máximos de resíduos devem ser adoptados por intermédio de um processo rápido que garanta a cooperação estreita entre a Comissão e os Estados-membros através do comité criado pela Directiva 81/852/CEE, do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-membros respeitantes às normas e protocolos analíticos, tóxicofarmacológicos e clínicos em matéria de ensaios de medicamentos veterinários ([^4^](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0004)), com a última redacção que lhe foi dada pela Directiva 87/20/CEE ([^5^](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0005)); que é também necessário adoptar um processo de urgência que garanta a revisão rápida de qualquer tolerância que possa revelar-se insuficiente para proteger a saúde pública;
 
 Considerando que as reacções imunológicas provocadas por medicamentos são, geralmente, indiferenciáveis das de ocorrência natural e não afectam os consumidores de alimentos de origem animal;
 
