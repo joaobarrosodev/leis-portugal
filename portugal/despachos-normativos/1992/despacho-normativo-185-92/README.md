@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-10-08 | Despacho Normativo n.º 185/92 |
 | 2005-02-08 | Despacho Normativo n.º 8/2005 |
+| 2008-05-05 | Portaria n.º 345/2008 |
