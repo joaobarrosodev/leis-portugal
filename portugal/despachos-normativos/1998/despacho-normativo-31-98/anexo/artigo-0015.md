@@ -11,3 +11,5 @@
 5 - A falta de justificação para a não apresentação do relatório determina a reposição pelo docente das quantias correspondentes às remunerações auferidas no período da licença sabática, bem como a impossibilidade de lhe ser autorizada uma segunda licença da mesma natureza.
 
 6 - O prazo referido no n.º 1 pode ser prorrogado até 90 dias, por despacho do director do Departamento de Gestão de Recursos Educativos, nos casos devidamente fundamentados.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 350/2008 - Diário da República n.º 86/2008, Série I de 2008-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/350-2008-249531), em vigor a partir de 2008-05-10

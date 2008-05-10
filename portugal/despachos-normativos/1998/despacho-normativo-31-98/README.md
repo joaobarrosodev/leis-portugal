@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-05-06 | Despacho Normativo n.º 31/98 |
+| 2008-05-10 | Portaria n.º 350/2008 |
