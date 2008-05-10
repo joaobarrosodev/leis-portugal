@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-12-15 | Regulamento (CEE) nº 3600/92 da Comissão, de 11 de Dezembro de 1992 |
+| 2008-05-10 | REGULAMENTO (CE) N. o 491/95 e mais 4 atos |
