@@ -1,6 +1,6 @@
 ###### Artigo 58.º — Contra-ordenações e penas
 
-1 - O não cumprimento dos deveres de recenseamento e de comparência no Dia da Defesa Nacional, previstos nos artigos 8.º e 11.º e nas alíneas a) e b) do artigo 57.º desta lei, constitui contra-ordenação punível com coima de montante a fixar no regulamento da presente lei, sem prejuízo da imediata sujeição pelo infractor ao disposto na alínea a) do n.º 5 do artigo 34.º, bem como às restrições para o exercício de funções públicas.
+1 - O não cumprimento do dever de comparência ao Dia da Defesa Nacional, previsto no artigo 11.º e na alínea b) do artigo 57.º da presente lei, constitui contra-ordenação punível com coima de montante a fixar no regulamento da presente lei, sem prejuízo da imediata sujeição pelo infractor ao disposto na alínea a) do n.º 5 do artigo 34.º, bem como às restrições para o exercício de funções públicas.
 
 2 - A aplicação e pagamento da coima não dispensa o cidadão da obrigação de cumprimento dos respectivos deveres militares, pela fixação de novo prazo para cumprimento.
 
@@ -27,3 +27,5 @@
 13 - O cidadão nas condições previstas no número anterior regressa automaticamente ao serviço efectivo militar, com o trânsito em julgado da decisão judicial condenatória que aplique pena de presídio militar, prisão militar ou prisão disciplinar.
 
 14 - Fora dos casos referidos no número anterior, a convocação prevista no n.º 12 é ordenada pelo dirigente máximo do órgão central de recrutamento a que se refere o artigo 12.º da presente lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 1/2008 - Diário da República n.º 87/2008, Série I de 2008-05-06](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2008-249535), em vigor a partir de 2008-05-11
