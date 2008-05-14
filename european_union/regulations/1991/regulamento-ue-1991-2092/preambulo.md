@@ -1,4 +1,4 @@
-> 1991R2092 — PT — 27.12.2007 — 029.001
+> 1991R2092 — PT — 14.05.2008 — 031.001
 
 > Este documento constitui um instrumento de documentação e não vincula as instituições
 
