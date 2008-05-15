@@ -1,4 +1,4 @@
-###### Artigo 41.º — Revogação
+###### Artigo 40.º — Revogação
 
 São revogados:
 
@@ -7,3 +7,5 @@ a) O Decreto-Lei n.º 595/74, de 7 de Novembro, e as alterações introduzidas p
 b) O Decreto-Lei n.º 692/74, de 5 de Dezembro;
 
 c) A Lei n.º 5/89, de 17 de Março.
+
+> Republicado pelo/a Anexo do/a [Lei Orgânica n.º 2/2008 - Diário da República n.º 93/2008, Série I de 2008-05-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2008-249195), em vigor a partir de 2008-05-15

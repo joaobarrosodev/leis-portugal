@@ -1,4 +1,4 @@
-###### Artigo 20.º — Liberdade de filiação
+###### Artigo 19.º — Liberdade de filiação
 
 1 - Ninguém pode ser obrigado a filiar-se ou a deixar de se filiar em algum partido político, nem por qualquer meio ser coagido a nele permanecer.
 
@@ -7,3 +7,5 @@
 3 - Ninguém pode ser privilegiado, beneficiado, prejudicado, privado de qualquer direito ou isento de qualquer dever em razão da sua filiação partidária.
 
 4 - Os estrangeiros e os apátridas legalmente residentes em Portugal e que se filiem em partido político gozam dos direitos de participação compatíveis com o estatuto de direitos políticos que lhe estiver reconhecido.
+
+> Republicado pelo/a Anexo do/a [Lei Orgânica n.º 2/2008 - Diário da República n.º 93/2008, Série I de 2008-05-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2008-249195), em vigor a partir de 2008-05-15

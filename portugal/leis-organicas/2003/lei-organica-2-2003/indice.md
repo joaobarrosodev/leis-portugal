@@ -48,56 +48,58 @@
 
 ### Capítulo III — Filiados
 
-[Artigo 20.º — Liberdade de filiação](artigo-0019.md)
+[Artigo 19.º — Liberdade de filiação](artigo-0019.md)
 
-[Artigo 21.º — Filiação](artigo-0020.md)
+[Artigo 20.º — Filiação](artigo-0020.md)
 
-[Artigo 22.º — Restrições](artigo-0021.md)
+[Artigo 21.º — Restrições](artigo-0021.md)
 
-[Artigo 23.º — Disciplina interna](artigo-0022.md)
+[Artigo 22.º — Disciplina interna](artigo-0022.md)
 
-[Artigo 24.º — Eleitos dos partidos](artigo-0023.md)
+[Artigo 23.º — Eleitos dos partidos](artigo-0023.md)
 
 ### Capítulo IV — Organização interna
 
 #### Secção I — Órgãos dos partidos
 
-[Artigo 25.º — Órgãos nacionais](artigo-0024.md)
+[Artigo 24.º — Órgãos nacionais](artigo-0024.md)
 
-[Artigo 26.º — Assembleia representativa](artigo-0025.md)
+[Artigo 25.º — Assembleia representativa](artigo-0025.md)
 
-[Artigo 27.º — Órgão de direcção política](artigo-0026.md)
+[Artigo 26.º — Órgão de direcção política](artigo-0026.md)
 
-[Artigo 28.º — Órgão de jurisdição](artigo-0027.md)
+[Artigo 27.º — Órgão de jurisdição](artigo-0027.md)
 
-[Artigo 29.º — Participação política](artigo-0028.md)
+[Artigo 28.º — Participação política](artigo-0028.md)
 
-[Artigo 30.º — Princípio da renovação](artigo-0029.md)
+[Artigo 29.º — Princípio da renovação](artigo-0029.md)
 
-[Artigo 31.º — Deliberações de órgãos partidários](artigo-0030.md)
+[Artigo 30.º — Deliberações de órgãos partidários](artigo-0030.md)
 
-[Artigo 32.º — Destituição](artigo-0031.md)
+[Artigo 31.º — Destituição](artigo-0031.md)
 
-[Artigo 33.º — Referendo interno](artigo-0032.md)
+[Artigo 32.º — Referendo interno](artigo-0032.md)
 
 #### Secção II — Eleições
 
-[Artigo 34.º — Sufrágio](artigo-0033.md)
+[Artigo 33.º — Sufrágio](artigo-0033.md)
 
-[Artigo 35.º — Procedimentos eleitorais](artigo-0034.md)
+[Artigo 34.º — Procedimentos eleitorais](artigo-0034.md)
 
 ### Capítulo V — Actividades e meios de organização
 
-[Artigo 36.º — Formas de colaboração](artigo-0035.md)
+[Artigo 35.º — Formas de colaboração](artigo-0035.md)
 
-[Artigo 37.º — Filiação internacional](artigo-0036.md)
+[Artigo 36.º — Filiação internacional](artigo-0036.md)
 
-[Artigo 38.º — Regime financeiro](artigo-0037.md)
+[Artigo 37.º — Regime financeiro](artigo-0037.md)
 
-[Artigo 39.º — Relações de trabalho](artigo-0038.md)
+[Artigo 38.º — Relações de trabalho](artigo-0038.md)
 
 ### Capítulo VI — Disposições finais
 
-[Artigo 40.º — Aplicação aos partidos políticos existentes](artigo-0039.md)
+[Artigo 39.º — Aplicação aos partidos políticos existentes](artigo-0039.md)
 
-[Artigo 41.º — Revogação](artigo-0040.md)
+[Artigo 40.º — Revogação](artigo-0040.md)
+
+[Assinatura](assinatura.md)
