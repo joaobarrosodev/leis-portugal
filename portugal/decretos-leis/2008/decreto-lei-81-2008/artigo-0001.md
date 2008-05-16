@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto e âmbito
+
+O presente decreto-lei estabelece o enquadramento nacional dos apoios a conceder ao sector da pesca no âmbito do Programa Operacional Pesca 2007-2013, doravante designado por PROMAR, no quadro do Fundo Europeu das Pescas (FEP), aprovado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1198" title="Link para Regulamento da Comunidade Europeia">1198/2006</a>, do Conselho, de 27 de Julho, cujas normas de execução constam do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R0498" title="Link para Regulamento da Comunidade Europeia">498/2007</a>, da Comissão de 26 de Março, e do Plano Estratégico Nacional (PEN).
