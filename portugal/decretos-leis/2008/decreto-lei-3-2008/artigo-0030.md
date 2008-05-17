@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Cooperação e parceria
 
-As escolas ou agrupamentos de escolas devem, isolada ou conjuntamente, desenvolver parcerias com instituições particulares de solidariedade social, centros de recursos especializados, ou outras, visando os seguintes fins:
+As escolas, os agrupamentos de escolas e as instituições de ensino especial devem desenvolver parcerias entre si e com outras instituições, designadamente centros de recursos especializados, visando os seguintes fins:
 
 a) A referenciação e avaliação das crianças e jovens com necessidades educativas especiais de carácter permanente;
 
@@ -12,7 +12,7 @@ d) O desenvolvimento de estratégias de educação que se considerem adequadas p
 
 e) O desenvolvimento de acções de apoio à família;
 
-f) A transição para a vida pós-escolar, nomeadamente o apoio à transição da escola para o emprego;
+f) A transição para a vida pós-escolar;
 
 g) A integração em programas de formação profissional;
 
@@ -21,3 +21,5 @@ h) Preparação para integração em centros de emprego apoiado;
 i) Preparação para integração em centros de actividades ocupacionais;
 
 j) Outras acções que se mostrem necessárias para desenvolvimento da educação especial, designadamente as previstas no n.º 1 do artigo 29.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17

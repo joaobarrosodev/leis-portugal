@@ -4,8 +4,10 @@
 
 2 - Os quadros dos agrupamentos de escolas devem, nos termos aplicáveis ao restante pessoal docente, ser dotados dos necessários lugares.
 
-3 - A docência da área curricular ou da disciplina de LGP pode ser exercida, num período de transição até à formação de docentes surdos com habilitação própria para a docência de LGP, por profissionais com habilitação suficiente: formadores surdos de LGP com curso profissional de formação de formadores de LGP ministrado pela Associação Portuguesa de Surdos ou pela Associação de Surdos do Porto.
+3 - A docência da área curricular ou da disciplina de LGP pode ser exercida, num período de transição até à formação de docentes com habilitação própria para a docência de LGP, por profissionais com habilitação suficiente: formadores surdos de LGP com curso profissional de formação de formadores de LGP ministrado pela Associação Portuguesa de Surdos ou pela Associação de Surdos do Porto.
 
 4 - A competência em LGP dos docentes surdos e ouvintes deve ser certificada pelas entidades reconhecidas pela comunidade linguística surda com competência para o exercício da certificação e da formação em LGP que são, à data da publicação deste decreto-lei, a Associação Portuguesa de Surdos e a Associação de Surdos do Porto.
 
 5 - O apoio à utilização de materiais didácticos adaptados e tecnologias de apoio é da responsabilidade do docente de educação especial.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17

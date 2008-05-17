@@ -12,7 +12,7 @@
 
 a) Docentes com formação especializada em educação especial, na área da surdez, competentes em LGP (docentes surdos e ouvintes dos vários níveis de educação e ensino), com formação e experiência no ensino bilingue de alunos surdos;
 
-b) Docentes surdos de LGP;
+b) Docentes de LGP;
 
 c) Intérpretes de LGP;
 
@@ -26,7 +26,7 @@ a) Docente que lecciona grupo ou turma de alunos surdos do nível de educação 
 
 b) Docente de educação especial especializado na área da surdez;
 
-c) Docente surdo de LGP;
+c) Docentes de LGP;
 
 d) Terapeutas da fala;
 
@@ -38,7 +38,7 @@ e) Outros profissionais ou serviços da escola ou da comunidade.
 
 10 - As respostas educativas devem ser flexíveis, assumindo carácter individual e dinâmico, e pressupõem uma avaliação sistemática do processo de ensino e de aprendizagem do aluno surdo, bem como o envolvimento e a participação da família.
 
-11 - Os agrupamentos de escolas que integram os jardins-de-infância de referência para a educação bilingue de crianças surdas devem articular as respostas educativas com os serviços de intervenção precoce no apoio e informação das escolhas e opções das suas famílias e na disponibilização de recursos técnicos especializados, nomeadamente de docentes surdos de LGP, bem como na frequência precoce de jardim-de-infância no grupo de crianças surdas.
+11 - Os agrupamentos de escolas que integram os jardins-de-infância de referência para a educação bilingue de crianças surdas devem articular as respostas educativas com os serviços de intervenção precoce no apoio e informação de escolhas e opções das suas famílias e na disponibilização de recursos técnicos especializados, nomeadamente de docentes de LGP, bem como da frequência precoce de jardim-de-infância no grupo de crianças surdas.
 
 12 - As crianças surdas, entre os 3 e os 6 anos de idade, devem frequentar a educação pré-escolar, sempre em grupos de crianças surdas, de forma a desenvolverem a LGP como primeira língua, sem prejuízo da participação do seu grupo com grupos de crianças ouvintes em actividades desenvolvidas na comunidade escolar.
 
@@ -48,13 +48,13 @@ e) Outros profissionais ou serviços da escola ou da comunidade.
 
 15 - Na educação pré-escolar e no 1.º ciclo do ensino básico deve ser desenvolvido um trabalho de co-responsabilização e parceria entre docentes surdos e ouvintes de forma a garantir aos alunos surdos a aprendizagem e o desenvolvimento da LGP como primeira língua, e da língua portuguesa, como segunda língua.
 
-16 - Sempre que se verifique a inexistência de docente surdo competente em LGP, com habilitação profissional para o exercício da docência no pré-escolar ou no 1.º ciclo do ensino básico, deve ser garantida a colocação de docente surdo responsável pela área curricular de LGP, a tempo inteiro, no grupo ou turma dos alunos surdos.
+16 - Sempre que se verifique a inexistência de docente competente em LGP, com habilitação profissional para o exercício da docência no pré-escolar ou no 1.º ciclo do ensino básico, deve ser garantida a colocação de docente surdo responsável pela área curricular de LGP, a tempo inteiro, no grupo ou turma dos alunos surdos.
 
 17 - Não se verificando a existência de docentes competentes em LGP nos 2.º e 3.º ciclos do ensino básico e no ensino secundário, as aulas leccionadas por docentes ouvintes são traduzidas por um intérprete de LGP.
 
 18 - Ao intérprete de LGP compete fazer a tradução da língua portuguesa oral para a língua gestual portuguesa e da língua gestual portuguesa para a língua oral das actividades que na escola envolvam a comunicação entre surdos e ouvintes, bem como a tradução das aulas leccionadas por docentes, reuniões, acções e projectos resultantes da dinâmica da comunidade educativa.
 
-19 - Os docentes surdos de LGP asseguram o desenvolvimento da língua gestual portuguesa como primeira língua dos alunos surdos.
+19 - Os docentes de LGP asseguram o desenvolvimento da língua gestual portuguesa como primeira língua dos alunos surdos.
 
 20 - Os docentes ouvintes asseguram o desenvolvimento da língua portuguesa como segunda língua dos alunos surdos.
 
@@ -68,7 +68,7 @@ c) Elaborar e adaptar materiais para os alunos que deles necessitem;
 
 d) Participar na elaboração do programa educativo individual dos alunos surdos.
 
-22 - Aos docentes surdos com habilitação profissional para o ensino da área curricular ou da disciplina de LGP compete:
+22 - Aos docentes com habilitação profissional para o ensino da área curricular ou da disciplina de LGP compete:
 
 a) Leccionar os programas LGP como primeira língua dos alunos surdos;
 
@@ -105,3 +105,5 @@ g) Programar e desenvolver acções de formação em LGP para a comunidade escol
 h) Colaborar e desenvolver com as associações de pais e com as associações de surdos acções de diferentes âmbitos, visando a interacção entre a comunidade surda e a comunidade ouvinte.
 
 26 - Compete ao conselho executivo do agrupamento de escolas ou da escola secundária garantir, organizar, acompanhar e orientar o funcionamento e o desenvolvimento da resposta educativa adequada à inclusão dos alunos surdos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17

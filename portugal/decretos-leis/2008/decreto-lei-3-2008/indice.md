@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Organização](artigo-0004.md)
 
+[Artigo 4.º-A — Instituições de educação especial](artigo-0004-a.md)
+
 ### Capítulo II — Procedimentos de referenciação e avaliação
 
 [Artigo 5.º — Processo de referenciação](artigo-0005.md)
@@ -66,7 +68,9 @@
 
 [Artigo 27.º — Intervenção precoce na infância](artigo-0027.md)
 
-### Capítulo VI — Disposições finais
+### Capítulo VI — Disposições finais e transitórias
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17
 
 [Artigo 28.º — Serviço docente](artigo-0028.md)
 
@@ -76,4 +80,8 @@
 
 [Artigo 31.º — Não cumprimento do princípio da não discriminação](artigo-0031.md)
 
+[Artigo 31.º-A — Avaliação da utilização da Classificação Internacional da Funcionalidade, Incapacidade e Saúde, da Organização Mundial de Saúde](artigo-0031-a.md)
+
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
+
+[Assinatura](assinatura.md)

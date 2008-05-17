@@ -14,10 +14,12 @@ e) Nos casos em que se considere não se estar perante uma situação de necessi
 
 2 - Para a elaboração do relatório a que se refere a alínea a) do número anterior pode o conselho executivo, quando tal se justifique, recorrer aos centros de saúde, a centros de recursos especializados, às escolas ou unidades referidas nos n.os 2 e 3 do artigo 4.º
 
-3 - Do relatório técnico-pedagógico constam os resultados decorrentes da avaliação, obtidos por referência à Classificação Internacional da Funcionalidade, Incapacidade e Saúde, da Organização Mundial de Saúde, servindo de base à elaboração do programa educativo individual.
+3 - Do relatório técnico-pedagógico constam os resultados decorrentes da avaliação, obtidos por diferentes instrumentos de acordo com o contexto da sua aplicação, tendo por referência a Classificação Internacional da Funcionalidade, Incapacidade e Saúde, da Organização Mundial de Saúde, servindo de base à elaboração do programa educativo individual.
 
 4 - O relatório técnico-pedagógico a que se referem os números anteriores é parte integrante do processo individual do aluno.
 
-5 - A avaliação deve ficar concluída 60 dias após a referenciação com a aprovação do programa educativo individual pelo presidente do conselho executivo.
+5 - A avaliação deve ficar concluída 60 dias após a referenciação com a aprovação do programa educativo individual pelo conselho pedagógico da escola ou do agrupamento escolar.
 
-6 - Quando o presidente do conselho executivo decida pela não aprovação, deve exarar despacho justificativo da decisão, devendo reenviá-lo à entidade que o tenha elaborado com o fim de obter uma melhor justificação ou enquadramento.
+6 - Quando o presidente do conselho executivo decida pela não homologação do programa educativo individual, deve exarar despacho justificativo da decisão, devendo reenviá-lo à entidade que o tenha elaborado, com o fim de obter uma melhor justificação ou enquadramento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17
