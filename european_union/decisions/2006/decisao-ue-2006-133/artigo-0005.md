@@ -4,4 +4,4 @@ Portugal determinará as zonas em que é conhecida a ausência do NMP e demarcar
 
 A Comissão compilará uma lista de «zonas» em que se tem conhecimento da ausência do NMP e enviará essa lista ao Comité Fitossanitário Permanente e aos Estados-Membros. As zonas de Portugal que não estejam incluídas nessa lista serão consideradas zonas demarcadas.
 
-Essa lista será actualizada de acordo com os resultados das pesquisas referidas no primeiro parágrafo do artigo 4.º e com os resultados notificados nos termos do n.º 1 do artigo 16.º da Directiva 2000/29/CE.
+Essa lista será actualizada de acordo com os resultados das pesquisas referidas no artigo 4.º e com os resultados notificados nos termos do n.º 1 do artigo 16.º da Directiva 2000/29/CE.

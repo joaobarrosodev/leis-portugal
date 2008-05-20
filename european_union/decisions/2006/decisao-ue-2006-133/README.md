@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-05-08 | eu:celex:32006D0133:por |
+| 2008-05-20 | DECISÃO DA COMISSÃO de 25 de Abril de 2008 e mais 1 ato |
