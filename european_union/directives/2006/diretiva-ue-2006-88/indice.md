@@ -282,7 +282,7 @@
 
 ### PARTE II
 
-[Doenças incluídas na lista](anexo-iv/doencas-incluidas-na-lista.md)
+[Lista de doenças](anexo-iv/lista-de-doencas.md)
 
 ## ANEXO V
 
@@ -322,40 +322,40 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0001)) JO C 88 de 11.4.2006, p. 13.
+> ([^1^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0001)) JO C 88 de 11.4.2006, p. 13.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0002)) JO L 46 de 19.2.1991, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0002)) JO L 46 de 19.2.1991, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0003)) JO L 175 de 19.7.1993, p. 23. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^3^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0003)) JO L 175 de 19.7.1993, p. 23. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 33. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0004)) JO L 332 de 30.12.1995, p. 33. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0005)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0005)) JO L 206 de 22.7.1992, p. 7. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0006)) JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2076/2005 da Comissão (JO L 338 de 22.12.2005, p. 83).
+> ([^6^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0006)) JO L 139 de 30.4.2004, p. 206. Rectificação no JO L 226 de 25.6.2004, p. 83. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2076/2005 da Comissão (JO L 338 de 22.12.2005, p. 83).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 776/2006 da Comissão (JO L 136 de 24.5.2006, p. 3).
+> ([^7^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0007)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 776/2006 da Comissão (JO L 136 de 24.5.2006, p. 3).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0008)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
+> ([^8^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0008)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2002/33/CE do Parlamento Europeu e do Conselho (JO L 315 de 19.11.2002, p. 14).
+> ([^9^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2002/33/CE do Parlamento Europeu e do Conselho (JO L 315 de 19.11.2002, p. 14).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0010)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^10^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0010)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0011)) JO L 156 de 30.4.2004, p. 5. Rectificação no JO L 202 de 7.6.2004, p. 4. Decisão com a última redacção que lhe foi dada pela Decisão 2006/272/CE da Comissão (JO L 99 de 7.4.2006, p. 31).
+> ([^11^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0011)) JO L 156 de 30.4.2004, p. 5. Rectificação no JO L 202 de 7.6.2004, p. 4. Decisão com a última redacção que lhe foi dada pela Decisão 2006/272/CE da Comissão (JO L 99 de 7.4.2006, p. 31).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0012)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/28/CE (JO L 136 de 30.4.2004, p. 58).
+> ([^12^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0012)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/28/CE (JO L 136 de 30.4.2004, p. 58).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0013)) JO L 136 de 30.4.2004, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0013)) JO L 136 de 30.4.2004, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0014)) JO L 223 de 15.8.2006, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0014)) JO L 223 de 15.8.2006, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0015)) JO C 321 de 31.12.2003, p. 1. Rectificação no JO C 4 de 8.1.2004, p. 7.
+> ([^15^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0015)) JO C 321 de 31.12.2003, p. 1. Rectificação no JO C 4 de 8.1.2004, p. 7.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0016)) JO L 184 de 17.7.1999, p. 23. Decisão com a redacção que lhe foi dada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^16^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0016)) JO L 184 de 17.7.1999, p. 23. Decisão com a redacção que lhe foi dada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0017)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
+> ([^17^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0017)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0018)) JO L 31 de 1.2.2002, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0018)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/b92f7382-5130-47c9-84d4-e60bdfa96bde.0017.03/DOC_1#src.E0019)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).
+> ([^19^](http://publications.europa.eu/resource/cellar/5a88664d-e97f-4313-8119-04c20b7d00b1.0018.03/DOC_1#src.E0019)) JO L 273 de 10.10.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 208/2006 da Comissão (JO L 36 de 8.2.2006, p. 25).
