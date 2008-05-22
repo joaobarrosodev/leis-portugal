@@ -1,0 +1,3 @@
+###### Artigo 26.º — Informação a prestar à Comissão
+
+Caso um Estado-Membro faça uso das opções regulamentares a que se referem os n.^os^ 5 e 6 do artigo 2.º, o n.º 1 e a alínea c) do n.º 2 do artigo 4.º, o n.º 2 do artigo 6.º, o n.º 1 e a alínea g) do n.º 2 do artigo 10.º, o n.º 2 do artigo 14.º e o n.º 4 do artigo 16.º, deve informar a Comissão desse facto, bem como de eventuais alterações posteriores. A Comissão deve tornar pública essa informação num sítio *web* ou segundo outra modalidade de fácil acesso. Os Estados-Membros devem tomar as medidas adequadas para divulgar esta informação junto dos mutuantes e consumidores nacionais.
