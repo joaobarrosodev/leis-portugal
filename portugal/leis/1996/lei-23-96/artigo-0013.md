@@ -1,7 +1,9 @@
-###### Artigo 13.º — Disposições finais
+###### Artigo 13.º — Carácter injuntivo dos direitos
 
-1 - O disposto neste diploma é também aplicável às relações que subsistam à data da sua entrada em vigor.
+1 - É nula qualquer convenção ou disposição que exclua ou limite os direitos atribuídos aos utentes pela presente lei.
 
-2 - A extensão das regras da presente lei aos serviços de telecomunicações avançadas, bem como aos serviços postais, terá lugar no prazo de 120 dias, mediante decreto-lei, ouvidas as entidades representativas dos respectivos sectores.
+2 - A nulidade referida no número anterior apenas pode ser invocada pelo utente.
 
-3 - O elenco das organizações representativas dos utentes, com direito de participação nos termos do artigo 2.º e do número anterior, será certificado e actualizado pelo departamento governamental competente, nos termos das disposições regulamentares da presente lei.
+3 - O utente pode optar pela manutenção do contrato quando alguma das suas cláusulas seja nula.
+
+> Republicado pelo/a Artigo 5.º do/a [Lei n.º 12/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/lei/12-2008-247453), em vigor a partir de 2008-05-26

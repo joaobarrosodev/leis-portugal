@@ -1,3 +1,5 @@
-###### Artigo 14.º — Vigência
+###### Artigo 14.º — Direito ressalvado
 
-O presente diploma entra em vigor 90 dias após a sua publicação, com excepção do disposto nos artigos 5.º, n.º 5, e 13.º, n.º 2.
+Ficam ressalvadas todas as disposições legais que, em concreto, se mostrem mais favoráveis ao utente.
+
+> Republicado pelo/a Artigo 5.º do/a [Lei n.º 12/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/lei/12-2008-247453), em vigor a partir de 2008-05-26
