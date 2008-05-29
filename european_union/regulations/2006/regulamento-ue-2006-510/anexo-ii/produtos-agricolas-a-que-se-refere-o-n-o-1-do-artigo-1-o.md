@@ -14,4 +14,6 @@
 
 — vime,
 
-— linho gramado.
+— linho gramado,
+
+— algodão.

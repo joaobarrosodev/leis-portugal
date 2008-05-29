@@ -10,4 +10,6 @@
 
 — pasta de mostarda,
 
-— massas alimentícias.
+— massas alimentícias,
+
+— sal.

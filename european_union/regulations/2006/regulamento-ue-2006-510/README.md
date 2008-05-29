@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-03-31 | Regulamento (CE) n. o 510/2006 do Conselho, de 20 de Março de 2006 |
 | 2007-01-01 | REGULAMENTO (CE) N.O 1791/2006 |
+| 2008-05-29 | REGULAMENTO (CE) N. o 417/2008 |
