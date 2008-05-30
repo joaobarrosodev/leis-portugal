@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objecto
+
+1 - O presente decreto-lei estabelece as normas referentes às especificações técnicas aplicáveis ao propano, butano, GPL auto, gasolinas, petróleos, gasóleos rodoviários, gasóleo colorido e marcado, gasóleo de aquecimento e fuelóleos, definindo as regras para o controlo de qualidade dos carburantes rodoviários e as condições para a comercialização de misturas de biocombustíveis com gasolina e gasóleo em percentagens superiores a 5 %.
+
+2 - Este decreto-lei, ao proceder a uma consolidação normativa, continua a dar cumprimento à transposição da Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0017" title="Link para Directiva da Comunidade Europeia">2003/17/CE</a> , do Parlamento Europeu e do Conselho, de 3 de Março, rectificada pela declaração de rectificação de 24 de Julho de 2003, que alterou a Directiva n.º <a href="eurlex.asp?ano=1998&id=398L0070" title="Link para Directiva da Comunidade Europeia">98/70/CE</a>, do Parlamento Europeu e do Conselho, de 13 de Outubro, transposição que foi efectuada pelo Decreto-Lei n.º 235/2004, de 16 de Dezembro.
