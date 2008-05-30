@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-04-18 | Portaria n.º 471/2007 |
+| 2008-05-30 | Portaria n.º 709/2007 e mais 1 ato |
