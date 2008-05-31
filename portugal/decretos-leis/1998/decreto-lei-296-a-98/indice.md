@@ -10,9 +10,9 @@
 
 [Artigo 3.º — Limitações quantitativas](artigo-0003.md)
 
-[Artigo 4.º — Fixação das vagas para as instituições de ensino superior público](artigo-0004.md)
+[Artigo 4.º — Fixação das vagas](artigo-0004.md)
 
-[Artigo 5.º — Fixação das vagas para outras instituições](artigo-0005.md)
+[Artigo 5.º — Fixação das vagas para as instituições de ensino militar e policial](artigo-0005.md)
 
 [Artigo 6.º — Preenchimento das vagas](artigo-0006.md)
 

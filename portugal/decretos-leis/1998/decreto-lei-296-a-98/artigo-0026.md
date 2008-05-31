@@ -18,4 +18,8 @@ c) A classificação dos pré-requisitos de seriação, quando exigidos, com um 
 
 6 - A classificação dos pré-requisitos de seriação é atribuída na escala de 0 a 200.
 
+7 - O valor da classificação final do ensino secundário, para os fins do presente artigo, para os candidatos cujo diploma de ensino secundário, nos termos da lei, não inclua essa classificação, é fixado de acordo com critérios a aprovar por deliberação da CNAES, os quais terão em consideração os resultados obtidos nas provas de ingresso realizadas por aqueles.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/2008 - Diário da República n.º 104/2008, Série I de 2008-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2008-448963), em vigor a partir de 2008-05-31
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2003 - Diário da República n.º 32/2003, Série I-A de 2003-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), em vigor a partir de 2003-02-12

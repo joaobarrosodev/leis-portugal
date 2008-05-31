@@ -10,4 +10,8 @@
 
 5 - A solicitação fundamentada do órgão legal e estatutariamente competente do estabelecimento de ensino superior, a CNAES pode autorizar que, para determinados pares estabelecimento/curso, o número de elencos a que se refere o número anterior seja elevado até um máximo de seis.
 
+6 - À fixação das disciplinas sobre que devem incidir as provas de capacidade para a frequência dos ciclos de estudos de licenciatura ou integrados de mestrado aplica-se igualmente o disposto no artigo 181.º da Lei n.º 62/2007, de 10 de Setembro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/2008 - Diário da República n.º 104/2008, Série I de 2008-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2008-448963), em vigor a partir de 2008-05-31
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2003 - Diário da República n.º 32/2003, Série I-A de 2003-02-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2003-199778), em vigor a partir de 2003-02-12
