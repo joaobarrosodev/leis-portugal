@@ -12,9 +12,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 21/2004 do Conselho, de 17 de Dezembro de 2003, que estabelece um sistema de identificação e registo de ovinos e caprinos e que altera o Regulamento (CE) n.º 1782/2003 e as Directivas 92/102/CEE e 64/432/CEE [([^1])](http://publications.europa.eu/resource/cellar/c5d3bc5a-1802-4215-957e-00d897847c0d.0016.03/DOC_1#ntr1-L_2006401PT.01004101-E0001), nomeadamente o n.º 1 do artigo 9.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 21/2004 do Conselho, de 17 de Dezembro de 2003, que estabelece um sistema de identificação e registo de ovinos e caprinos e que altera o Regulamento (CE) n.º 1782/2003 e as Directivas 92/102/CEE e 64/432/CEE ([^1^](http://publications.europa.eu/resource/cellar/54762526-8228-41a5-a32a-70d48e74488c.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 9.º,
 
 (1) O Regulamento (CE) n.º 21/2004 dispõe que cada Estado-Membro estabeleça um sistema de identificação e registo de ovinos e caprinos, em conformidade com as disposições desse regulamento.
 
