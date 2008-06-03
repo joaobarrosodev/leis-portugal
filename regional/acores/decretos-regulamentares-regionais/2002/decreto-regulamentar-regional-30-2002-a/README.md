@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-11-22 | Decreto Regulamentar Regional n.º 30/2002/A |
 | 2005-08-18 | Decreto Regulamentar Regional n.º 19/2005/A |
+| 2008-06-03 | Decreto Regulamentar Regional n.º 11/2008/A |
