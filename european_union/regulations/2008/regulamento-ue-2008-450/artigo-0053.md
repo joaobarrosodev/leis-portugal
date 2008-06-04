@@ -1,0 +1,11 @@
+###### Artigo 53.º — Regras especiais para o cálculo do montante dos direitos de importação
+
+1. Caso, relativamente a mercadorias sujeitas a um regime aduaneiro, tenham sido suportadas despesas de armazenagem ou de manipulações usuais no território aduaneiro da Comunidade, essas despesas ou a mais valia obtida não são tidas em conta para o cálculo do montante dos direitos de importação se o declarante apresentar provas suficientes das despesas suportadas.
+
+No entanto, o valor aduaneiro, a quantidade, a natureza e a origem das mercadorias não comunitárias utilizadas nas operações são tidos em conta para o cálculo do montante dos direitos de importação.
+
+2. Caso haja mudança de classificação pautal das mercadorias sujeitas a um regime aduaneiro em consequência de manipulações usuais no território aduaneiro da Comunidade, é aplicada, a pedido do declarante, a classificação pautal inicial das mercadorias sujeitas ao regime em causa.
+
+3. Caso seja constituída uma dívida aduaneira relativamente a produtos transformados no âmbito do regime de aperfeiçoamento activo, o montante dos direitos de importação correspondente a essa dívida é determinado, a pedido do declarante, com base na classificação pautal, no valor aduaneiro, na quantidade, na natureza e na origem das mercadorias sujeitas ao regime de aperfeiçoamento activo no momento da aceitação da declaração aduaneira referente às mesmas.
+
+4. Caso a legislação aduaneira preveja um tratamento pautal favorável das mercadorias, a franquia ou a isenção total ou parcial de direitos de importação ou de exportação, ao abrigo das alíneas d) a g) do n.º 2 do artigo 33.º, dos artigos 130.º a 133.º e dos artigos 171.º a 174.º, ou do Regulamento (CEE) n.º 918/83 do Conselho, de 28 de Março de 1983, relativo ao estabelecimento do regime comunitário das franquias aduaneiras [([^12])](http://publications.europa.eu/resource/cellar/3ac826c5-29db-4029-ba3d-57a52937609c.0019.02/DOC_1#ntr12-L_2008145PT.01000101-E0012), esse tratamento pautal favorável, essa franquia ou essa isenção são igualmente aplicáveis nos casos em que seja constituída uma dívida aduaneira nos termos dos artigos 46.º ou 49.º do presente regulamento, desde que o incumprimento que deu origem à constituição da dívida aduaneira não tenha constituído uma tentativa de fraude.

@@ -1,0 +1,3 @@
+###### Artigo 90.º — Declaração aduaneira de substituição da declaração sumária de entrada
+
+A estância aduaneira competente pode dispensar a apresentação de uma declaração sumária de entrada no que respeita a mercadorias em relação às quais seja apresentada uma declaração aduaneira antes do termo do prazo a que se refere o artigo 87.º, n.º 3, primeiro parágrafo, alínea b). Nesse caso, a declaração aduaneira deve conter pelo menos os elementos necessários à declaração sumária de entrada. Até à data da aceitação da declaração nos termos do artigo 112.º, a declaração aduaneira tem o estatuto de declaração sumária de entrada.

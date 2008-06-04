@@ -1,0 +1,7 @@
+###### Artigo 45.º — Disposições específicas relativas às mercadorias não originárias
+
+1. Nos casos em que esteja prevista a proibição do draubaque ou a isenção de direitos de importação para mercadorias não originárias utilizadas no fabrico de produtos relativamente aos quais seja emitida uma prova de origem no quadro de um regime preferencial entre a Comunidade e determinados países ou territórios situados fora do território aduaneiro da Comunidade ou grupos desses países ou territórios, é facto constitutivo da dívida aduaneira na importação relativamente a essas mercadorias não originárias a aceitação da notificação de reexportação relacionada com os produtos em questão.
+
+2. Caso seja constituída uma dívida aduaneira nos termos do n.º 1, o montante do direito de importação correspondente a essa dívida é determinado nas mesmas condições que as aplicáveis a uma dívida aduaneira resultante da aceitação, na mesma data, da declaração aduaneira de introdução em livre prática das mercadorias não originárias utilizadas no fabrico dos produtos em questão com o objectivo de pôr fim ao regime de aperfeiçoamento activo.
+
+3. São aplicáveis, com as devidas adaptações, os n.^os^ 2 e 3 do artigo 44.º No entanto, no caso das mercadorias não comunitárias a que se refere o artigo 179.º, a pessoa que apresenta a notificação de reexportação é o devedor. Em caso de representação indirecta, é igualmente devedora a pessoa por conta de quem é apresentada essa notificação.

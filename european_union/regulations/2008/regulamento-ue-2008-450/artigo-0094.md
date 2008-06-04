@@ -1,0 +1,7 @@
+###### Artigo 94.º — Encaminhamento em circunstâncias especiais
+
+1. Caso, na sequência de caso fortuito ou de força maior, não possa ser cumprida a obrigação prevista no n.º 1 do artigo 92.º, a pessoa sujeita ao cumprimento dessa obrigação, ou qualquer outra pessoa que actue por conta da primeira, informa imediatamente as autoridades aduaneiras dessa situação. Quando o caso fortuito ou de força maior não tenha dado origem à perda total das mercadorias, as autoridades aduaneiras devem também ser informadas do local exacto onde essas mercadorias se encontram.
+
+2. Caso, na sequência de caso fortuito ou de força maior, um navio ou aeronave abrangido pelo n.º 5 do artigo 92.º seja obrigado a fazer escala ou a estacionar temporariamente no território aduaneiro da Comunidade sem poder respeitar a obrigação prevista no n.º 1 desse artigo, a pessoa que introduziu esse navio ou aeronave no referido território aduaneiro, ou qualquer outra pessoa que actue por conta da primeira, informa sem demora as autoridades aduaneiras dessa situação.
+
+3. As autoridades aduaneiras determinam as medidas a observar para permitir a fiscalização aduaneira das mercadorias a que se refere o n.º 1, ou do navio ou da aeronave e das mercadorias que se encontrem a bordo nas circunstâncias especificadas no n.º 2, e para assegurar, se for caso disso, a sua posterior apresentação numa estância aduaneira ou em qualquer outro local designado ou autorizado pelas autoridades aduaneiras.
