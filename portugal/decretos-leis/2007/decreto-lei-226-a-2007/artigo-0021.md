@@ -30,11 +30,13 @@ e) Se o concorrente não cumprir o estabelecido na alínea anterior ou se o pedi
 
 a) O interessado apresenta um pedido de atribuição de licença, do qual constam a localização, o objecto e as características da utilização pretendida;
 
-b) A autoridade competente procede à publicitação do pedido apresentado, através da afixação de editais e da publicação nos locais de estilo durante o prazo de 30 dias, abrindo a faculdade de outros interessados poderem requerer para si a emissão do título com o objecto e finalidade para a utilização publicitada ou apresentar objecções à atribuição do mesmo;
+b) A autoridade competente aprecia o pedido apresentado, verificando se existem causas que obstem desde logo à abertura do procedimento, nomeadamente o incumprimento de alguma das condições referidas no artigo 10.º de que depende a emissão do título, a sua inoportunidade ou inconveniência para o interesse público ou, ainda, o facto de se pretender atribuir essa utilização por via de iniciativa pública;
 
-c) Decorrido o prazo referido na alínea anterior sem que seja apresentado um pedido concorrente, é iniciado o procedimento de licenciamento referido no artigo 20.º, no prazo máximo de um ano, prorrogável por igual período e por uma única vez;
+c) Não existindo causas que obstem desde logo à abertura do procedimento, a autoridade competente procede à publicitação do pedido apresentado, através da afixação de editais e da publicação nos locais de estilo durante o prazo de 30 dias, abrindo a faculdade de outros interessados poderem requerer para si a emissão do título com o objecto e finalidade para a utilização publicitada ou apresentar objecções à atribuição do mesmo;
 
-d) Se durante o prazo referido na alínea b) forem apresentados pedidos idênticos de atribuição de licença, a autoridade competente inicia um procedimento concursal entre os interessados, que segue os termos fixados no número anterior, com as necessárias adaptações.
+d) Decorrido o prazo referido na alínea anterior sem que seja apresentado um pedido concorrente, é iniciado o procedimento de licenciamento referido no artigo 20.º, no prazo máximo de um ano, prorrogável por igual período e por uma única vez;
+
+e) Se durante o prazo referido na alínea b) forem apresentados pedidos idênticos de atribuição de licença, a autoridade competente inicia um procedimento concursal entre os interessados, que segue os termos fixados no número anterior, com as necessárias adaptações.
 
 5 - Nos casos referidos no número anterior, o primeiro requerente goza do direito de preferência desde que comunique, no prazo de 10 dias a contar da notificação da escolha da proposta, sujeitar-se às condições da proposta seleccionada, salvo tratando-se de anterior titular que manifeste interesse na continuação da utilização, caso em que se observará o disposto no n.º 7 do presente artigo.
 
@@ -44,4 +46,4 @@ d) Se durante o prazo referido na alínea b) forem apresentados pedidos idêntic
 
 8 - No caso previsto no número anterior pode excepcionalmente ser prorrogado o prazo de validade do título de utilização até à decisão final do procedimento de concurso, não podendo, em qualquer caso, a referida prorrogação exceder o prazo máximo de dois anos.
 
-> Nota: [Artigo 6.º, Decreto-Lei n.º 87/2023 - Diário da República n.º 196/2023, Série I de 2023-10-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2023-222583133) A redação do presente artigo, produz efeitos no dia 10.10.2024.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 93/2008 - Diário da República n.º 107/2008, Série I de 2008-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2008-449398), em vigor a partir de 2008-06-05
