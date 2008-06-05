@@ -1,0 +1,16 @@
+# Lei n.º 25/2008
+
+Estabelece medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita
+
+- Identificador: `pt:dre:449407:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2008-67581638)
+- Registo no leis-portugal: `data/portugal/leis/2008/lei-25-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-06-05 | Lei n.º 25/2008 |
