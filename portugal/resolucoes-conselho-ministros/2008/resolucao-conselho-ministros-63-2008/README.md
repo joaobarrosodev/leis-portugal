@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-04-07 | Resolução do Conselho de Ministros n.º 63/2008 |
+| 2008-06-06 | Resolução do Conselho de Ministros n.º 93/2008 |
