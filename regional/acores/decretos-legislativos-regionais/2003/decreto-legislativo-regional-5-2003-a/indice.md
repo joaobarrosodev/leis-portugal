@@ -52,6 +52,8 @@
 
 [Artigo 18.º — Competências](artigo-0018.md)
 
+[Artigo 18.º-A — Queima de sobrantes vegetais](artigo-0018-a.md)
+
 ### Capítulo V — Das medidas de polícia
 
 [Artigo 19.º — Encerramento de estabelecimentos](artigo-0019.md)
@@ -95,6 +97,8 @@
 #### Secção IV — Infracções ao disposto no capítulo IV
 
 [Artigo 33.º — Remissão](artigo-0033.md)
+
+[Artigo 33.º-A — Infracções em matéria de queima de sobrantes vegetais](artigo-0033-a.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
 
