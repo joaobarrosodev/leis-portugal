@@ -1,4 +1,6 @@
-###### Artigo 25.º — Entrada em vigor
+###### Artigo 25.º
+
+Entrada em vigor
 
 1. O presente regulamento entra em vigor vinte dias após a sua publicação no *Jornal Oficial da União Europeia*.
 
@@ -7,13 +9,3 @@
 2. Contudo, as disposições constantes dos capítulos I e II, bem como o artigo 24.º, são aplicáveis a partir da data de entrada em vigor do presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito no Luxemburgo, em 11 de Junho de 2007.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**H. SEEHOFER**
-
----

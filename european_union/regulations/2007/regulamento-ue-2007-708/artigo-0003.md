@@ -1,8 +1,10 @@
-###### Artigo 3.º — Definições
+###### Artigo 3.º
+
+Definições
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas [([^10])](http://publications.europa.eu/resource/cellar/39dccea5-20a1-4cb6-a4d5-a6cab56870fd.0018.02/DOC_1#ntr10-L_2007168PT.01000101-E0010).
+1. «Aquicultura», a actividade definida na alínea d) do artigo 3.º do Regulamento (CE) n.º 1198/2006 do Conselho, de 27 de Julho de 2006, relativo ao Fundo Europeu das Pescas ([^10^](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0010)).
 
 2. «Instalação aquícola aberta», uma instalação em que a aquicultura é praticada num meio aquático não separado do meio aquático selvagem por barreiras que impedem a fuga de espécimes cultivados ou de material biológico susceptível de sobreviver e, subsequentemente, de se reproduzir.
 
@@ -12,7 +14,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 5. «Organismo poliplóide», organismos tetraplóides (4N) induzidos artificialmente. Trata-se de organismos aquáticos cujo número de cromossomas nas células foi duplicado através de técnicas de manipulação celular.
 
-6. «Espécie exótica»: a) qualquer espécie ou subespécie de um organismo aquático que evolui fora da sua área de distribuição natural conhecida ou da sua área natural de dispersão; b) os organismos poliplóides e as espécies férteis hibridizadas artificialmente, independentemente da sua área de distribuição natural ou potencial de dispersão.
+6. «Espécie exótica»:
 
 a) qualquer espécie ou subespécie de um organismo aquático que evolui fora da sua área de distribuição natural conhecida ou da sua área natural de dispersão;
 

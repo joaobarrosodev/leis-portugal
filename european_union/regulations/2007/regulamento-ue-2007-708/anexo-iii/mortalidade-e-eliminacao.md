@@ -1,0 +1,5 @@
+### Mortalidade e eliminação
+
+Devem manter-se registos diários dos casos de mortalidade, que devem ser colocados à disposição da autoridade competente para inspecção. Todos os organismos mortos devem ser mantidos na instalação. Não poderão ser removidos organismos mortos, tecidos ou conchas sem que tenham sido previamente submetidos a um tratamento aprovado para assegurar uma desinfecção completa. Podem ser utilizados tratamentos pelo calor, como a esterilização em autoclave ou a esterilização química.
+
+Os casos de mortalidade devem ser notificados à autoridade competente e os Estados-Membros devem investigar as suas causas atempadamente. Os organismos mortos devem ser armazenados, transportados e eliminados, de acordo com o Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano ([^13^](http://publications.europa.eu/resource/cellar/e981c333-5381-4c72-bd49-e8fe72fd0968.0018.03/DOC_1#E0027)).
