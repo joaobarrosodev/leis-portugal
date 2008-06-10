@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Terrorismo internacional](artigo-0005.md)
 
+[Artigo 5.º-A — Financiamento do terrorismo](artigo-0005-a.md)
+
 [Artigo 6.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0006.md)
 
 [Artigo 7.º — Direito subsidiário](artigo-0007.md)
