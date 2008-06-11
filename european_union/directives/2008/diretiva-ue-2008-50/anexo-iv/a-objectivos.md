@@ -1,0 +1,3 @@
+### A. Objectivos
+
+O principal objectivo destas medições consiste em assegurar a disponibilização de informações adequadas sobre os níveis de fundo. Estas informações são essenciais para analisar o aumento dos níveis em zonas mais poluídas (tais como localizações urbanas de fundo, localizações industriais, estações orientadas para o tráfego), avaliar a possível contribuição do transporte de poluentes atmosféricos a longa distância e fundamentar a análise da distribuição das fontes, bem como para a compreensão de poluentes específicos tais como as partículas em suspensão. Tais informações são igualmente essenciais para uma utilização mais intensiva da modelização, inclusive em zonas urbanas.

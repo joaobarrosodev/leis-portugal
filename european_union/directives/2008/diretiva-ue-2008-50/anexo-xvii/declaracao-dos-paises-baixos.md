@@ -1,0 +1,11 @@
+### DECLARAÇÃO DOS PAÍSES BAIXOS
+
+Os Países Baixos sempre apoiaram e continuarão a apoiar uma política europeia ambiciosa e efectiva, em matéria de qualidade do ar, pelo que se congratulam com o compromisso alcançado pelo Conselho e pelo Parlamento Europeu e felicitam o Parlamento, a Comissão e a Presidência pelos resultados alcançados. A nova directiva sobre a qualidade do ar representa um grande progresso tanto em matéria de ambiente como de saúde pública.
+
+Tal como os Países Baixos assinalaram por ocasião da posição comum, a qualidade do ar nos Países Baixos, é fortemente influenciada por aspectos transfronteiras, pelo que beneficiará enormemente de uma abordagem europeia efectiva. Os Países Baixos consideravam essencial que a directiva representasse um pacote equilibrado de medidas europeias e medidas nacionais, em combinação com prazos que tornassem as normas realistas. Só assim seria possível os Estados-Membros cumprirem efectivamente as ambiciosas normas propostas.
+
+Os Países Baixos estão satisfeitos com a declaração da Comissão no sentido de apresentar em tempo útil medidas comunitárias. Para poder aplicar globalmente e a tempo essas normas, é necessária uma sólida política europeia a nível das fontes de poluição. A este propósito, os Países Baixos aponta a falta de dados e a incerteza relativamente às emissões e concentrações nomeadamente de PM2,5. Os Países Baixos farão evidentemente todos os esforços para cumprir as normas da directiva nos prazos previstos, o que parece ser largamente possível com os conhecimentos actuais. O programa nacional de cooperação em matéria de qualidade do ar, que os Países Baixos estão a desenvolver, deverá tornar possível que as normas previstas sejam cumpridas mesmo nas situações mais extremas.
+
+Os Países Baixos congratulam-se por o Conselho e o Parlamento terem concluído a segunda leitura a tempo de permitir que a directiva entre em vigor no início de 2008, o que é de grande importância para a abordagem nacional, e também para a abordagem dos países circundantes. É evidente que os Países Baixos envidarão todos os esforços para o que o programa nacional de cooperação e todas as medidas locais e regionais permitam efectivamente atingir as normas europeias.
+
+---
