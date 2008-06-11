@@ -1,15 +1,11 @@
-###### Artigo 12º — Comité e funções do comité
+###### Artigo 12.º — Comité e funções do Comité
 
-1. As alterações necessárias para adaptar ao progresso científico e técnico os critérios e técnicas referidos no nº 2 do artigo 4º e as modalidades de envio das informações a fornecer em conformidade com o artigo 11º, bem como quaisquer outras tarefas especificadas nas disposições referidas no nº 3 do artigo 4º serão aprovadas nos termos do nº 2 do presente artigo.
+1. As disposições circunstanciadas aplicáveis à apresentação das informações a prestar nos termos do artigo 11.º são aprovadas nos termos do n.º 3.
 
-Esta adaptação não deve ter por efeito modificar, directa ou indirectamente, os valores-limite ou os limiares de alerta.
+2. A Comissão é assistida por um Comité.
 
-2. A Comissão será assistida por um comité composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+3. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^10^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0010)), tendo-se em conta o disposto no seu artigo 8.º
 
-O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-A Comissão adoptará as medidas projectada desde que sejam conformes com o parecer do comité.
-
-Se as medidas projectadas não forem conformes com o parecer do comité, ou na ausência de parecer, a Comissão submeterá sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada.
-
-Se, no termo de um prazo de três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este último ainda não tiver deliberado, a Comissão adoptará as medidas propostas.
+4. O Comité aprovará o seu regulamento interno.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-11-21 | Directiva 96/62/CE do Conselho de 27 de Setembro de 1996 |
+| 2008-06-11 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |

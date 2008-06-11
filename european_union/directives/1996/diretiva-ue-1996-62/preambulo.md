@@ -1,18 +1,18 @@
-**Directiva 96/62/CE do Conselho de 27 de Setembro de 1996 relativa à avaliação e gestão da qualidade do ar ambiente** *Jornal Oficial nº L 296 de 21/11/1996 p. 0055 - 0063*
+de 27 de Setembro de 1996
 
-DIRECTIVA 96/62/CE DO CONSELHO de 27 de Setembro de 1996 relativa à avaliação e gestão da qualidade do ar ambiente
+relativa à avaliação e gestão da qualidade do ar ambiente
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o primeiro parágrafo do seu artigo 130ºS,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o primeiro parágrafo do seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do procedimento previsto no artigo 189ºC do Tratado (3),
+Deliberando nos termos do procedimento previsto no artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0003)),
 
-Considerando que o quinto programa de acção de 1992 em matéria de ambiente, cuja abordagem geral foi aprovada pelo Conselho e os representantes dos governos dos Estados-membros reunidos em Conselho, através da Resolução 93/C 138/01, de 1 de Fevereiro de 1993 (4), prevê alterações à legislação existente relativa aos poluentes atmosféricos; considerando que o citado programa recomenda o estabelecimento de objectivos a longo prazo em matéria de qualidade do ar;
+Considerando que o quinto programa de acção de 1992 em matéria de ambiente, cuja abordagem geral foi aprovada pelo Conselho e os representantes dos governos dos Estados-membros reunidos em Conselho, através da Resolução 93/C 138/01, de 1 de Fevereiro de 1993 ([^4^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0004)), prevê alterações à legislação existente relativa aos poluentes atmosféricos; considerando que o citado programa recomenda o estabelecimento de objectivos a longo prazo em matéria de qualidade do ar;
 
 Considerando que, para proteger o ambiente como um todo, assim como a saúde humana, é necessário evitar, impedir ou reduzir as concentrações dos poluentes atmosféricos nocivos e estabelecer valores-limite e/ou limiares de alerta para os níveis de poluição do ar ambiente;
 
@@ -26,7 +26,7 @@ Considerando que a qualidade do ar ambiente deve ser avaliada em função de val
 
 Considerando que, para permitir a comparação das avaliações de qualidade do ar ambiente baseadas nas medições efectuadas nos Estados-membros, devem ser especificados a localização e o número de pontos de amostragem e os métodos de referência utilizados, sempre que forem fixados valores para os limiares de alerta, os valores-limite e os valores-alvo;
 
-Considerando que, para permitir a utilização de outras técnicas de avaliação da qualidade do ar ambiente para além da medição directa, é necessário definir os critérios de utilização e o grau de exactidão requerido por essas práticas;
+Considerando que, para permitir a utilização de outras técnicas de avaliação da qualidade do ar ambiente para além da medição directa, é necessário definir os critérios de utilização e o grau de exactidão requerido por essas prácticas;
 
 Considerando que as medidas gerais fixadas pela presente directiva devem ser completadas por medidas específicas adaptadas a cada substância;
 
@@ -58,6 +58,6 @@ Considerando que pode ser conveniente proceder à adaptação ao progresso cient
 
 Considerando que, a fim de promover o intercâmbio recíproco de informações entre os Estados-membros e a AEA, a Comissão, assistida por esta, deve publicar de três em três anos um relatório sobre a qualidade do ar ambiente na Comunidade;
 
-Considerando que é conveniente tratar prioritariamente as substâncias que já se encontram abrangidas pela Directiva 80/779/CEE do Conselho, de 15 de Julho de 1980, relativa a valores-limite e a valores-guia de qualidade do ar para o dióxido de enxofre e as partículas em suspensão (5), pela Directiva 82/884/CEE do Conselho, de 3 de Dezembro de 1982, relativa a um valor-limite para o chumbo contido na atmosfera (6), pela Directiva 85/203/CEE do Conselho, de 7 de Março de 1985, relativa às normas de qualidade do ar para o dióxido de azoto (7), e pela Directiva 92/72/CEE do Conselho, de 21 de Setembro de 1992, relativa à poluição atmosférica pelo ozono (8),
+Considerando que é conveniente tratar prioritariamente as substâncias que já se encontram abrangidas pela Directiva 80/779/CEE do Conselho, de 15 de Julho de 1980, relativa a valores-limite e a valores-guia de qualidade do ar para o dióxido de enxofre e as partículas em suspensão ([^5^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0005)), pela Directiva 82/884/CEE do Conselho, de 3 de Dezembro de 1982, relativa a um valor-limite para o chumbo contido na atmosfera ([^6^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0006)), pela Directiva 85/203/CEE do Conselho, de 7 de Março de 1985, relativa às normas de qualidade do ar para o dióxido de azoto ([^7^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0007)), e pela Directiva 92/72/CEE do Conselho, de 21 de Setembro de 1992, relativa à poluição atmosférica pelo ozono ([^8^](http://publications.europa.eu/resource/cellar/1cbb29dc-b4f7-404c-ad60-3a157a9ab712.0018.03/DOC_1#E0008)),
 
 ADOPTOU A PRESENTE DIRECTIVA:
