@@ -10,6 +10,8 @@ b) Uma fotografia recente a cores, tipo passe;
 
 c) Declaração da entidade proprietária do órgão de comunicação social onde o interessado exerce a actividade jornalística comprovativa das funções aí desempenhadas;
 
-d) Declaração, sob compromisso de honra, de que não se encontra abrangido pelas incompatibilidades previstas no Estatuto do Jornalista e de que se obriga a observar os deveres inerentes à profissão.
+d) Declaração, sob compromisso de honra, de que se obriga a observar os deveres inerentes à profissão.
 
 3 - São aplicáveis, com as necessárias adaptações, os n.os 2 e 3 do artigo anterior.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 32-B/2008](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-b-2008-551642), publicado em 2008-06-13.
