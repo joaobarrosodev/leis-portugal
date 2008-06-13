@@ -1,10 +1,12 @@
-###### Artigo 59.º — Indicações obrigatórias
+###### Artigo 59.º
+
+Indicações obrigatórias
 
 1. A rotulagem e a apresentação dos produtos referidos nos pontos 1 a 11, 13, 15 e 16 do anexo IV, comercializados na Comunidade ou destinados a exportação, ostentam as seguintes indicações obrigatórias:
 
 a) Denominação da categoria do produto vitivinícola em conformidade com o anexo IV;
 
-b) Para vinhos com denominação de origem protegida ou indicação geográfica protegida: i) termos «denominação de origem protegida» ou «indicação geográfica protegida», e ii) nome da denominação de origem protegida ou da indicação geográfica protegida;
+b) Para vinhos com denominação de origem protegida ou indicação geográfica protegida:
 
 i) termos «denominação de origem protegida» ou «indicação geográfica protegida», e
 

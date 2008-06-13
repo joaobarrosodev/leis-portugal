@@ -1,4 +1,6 @@
-###### Artigo 38.º — Procedimento nacional preliminar
+###### Artigo 38.º
+
+Procedimento nacional preliminar
 
 1. Os pedidos de protecção de uma denominação de origem ou de uma indicação geográfica, nos termos do artigo 34.º, de vinhos originários da Comunidade são sujeitos ao procedimento nacional preliminar definido no presente artigo.
 
@@ -14,7 +16,7 @@ O Estado-Membro lança um procedimento nacional, garantindo uma publicação ade
 
 a) publica o documento único e o caderno de especificações, pelo menos, na Internet, e
 
-b) transmite à Comissão um pedido de protecção que contenha, no mínimo, as seguintes informações: i) o nome e o endereço do requerente, ii) o documento único a que se refere a alínea d) do n.º 1 do artigo 35.º, iii) uma declaração do Estado-Membro em que este considera que o pedido apresentado pelo requerente preenche as condições previstas no presente regulamento, iv) a referência da publicação prevista na alínea a).
+b) transmite à Comissão um pedido de protecção que contenha, no mínimo, as seguintes informações:
 
 i) o nome e o endereço do requerente,
 

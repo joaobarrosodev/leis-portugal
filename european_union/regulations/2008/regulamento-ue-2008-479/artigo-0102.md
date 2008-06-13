@@ -1,4 +1,6 @@
-###### Artigo 102.º — Procedimento e orçamento
+###### Artigo 102.º
+
+Procedimento e orçamento
 
 1. Anualmente, até 15 de Setembro, os produtores interessados apresentam pedidos de prémio ao arranque às respectivas autoridades nos Estados-Membros. Os Estados-Membros podem fixar uma data anterior a 15 de Setembro desde que seja posterior a 30 de Junho e que tenham na devida conta, se for caso disso, a sua aplicação das isenções previstas no artigo 104.º.
 
@@ -12,7 +14,7 @@
 
 a) Para as superfícies candidatas na sua totalidade, se a Comissão não tiver fixado a percentagem a que se refere o n.º 4; ou
 
-b) Para as superfícies resultantes da aplicação da percentagem a que se refere o n.º 4, com base em critérios objectivos e não discriminatórios e de acordo com as seguintes prioridades: i) os Estados-Membros dão prioridade aos requerentes cujo pedido de prémio ao arranque abranja toda a vinha; ii) os Estados-Membros dão prioridade, em segundo lugar, aos requerentes de idade igual ou superior a 55 anos, ou idade superior quando o Estado-Membro assim o preveja.
+b) Para as superfícies resultantes da aplicação da percentagem a que se refere o n.º 4, com base em critérios objectivos e não discriminatórios e de acordo com as seguintes prioridades:
 
 i) os Estados-Membros dão prioridade aos requerentes cujo pedido de prémio ao arranque abranja toda a vinha;
 

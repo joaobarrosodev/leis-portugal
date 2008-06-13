@@ -1,4 +1,6 @@
-###### Artigo 11.º — Reestruturação e reconversão de vinhas
+###### Artigo 11.º
+
+Reestruturação e reconversão de vinhas
 
 1. As medidas relativas à reestruturação e à reconversão de vinhas têm por objectivo aumentar a competitividade dos produtores de vinho.
 
@@ -26,4 +28,4 @@ a) Não obstante o disposto no capítulo II do título V, a autorização de coe
 
 b) Compensação financeira.
 
-6. A contribuição comunitária para os custos reais de reestruturação e reconversão de vinhas não é superior a 50 %. Em regiões classificadas como regiões de convergência, nos termos do Regulamento (CE) n.º 1083/2006 [([^14])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr14-L_2008148PT.01000101-E0014), a contribuição comunitária para os custos de reestruturação e reconversão não é superior a 75 %.
+6. A contribuição comunitária para os custos reais de reestruturação e reconversão de vinhas não é superior a 50 %. Em regiões classificadas como regiões de convergência, nos termos do Regulamento (CE) n.º 1083/2006 ([^14^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0014)), a contribuição comunitária para os custos de reestruturação e reconversão não é superior a 75 %.

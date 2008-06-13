@@ -1,4 +1,6 @@
-###### Artigo 42.º — Homonímia
+###### Artigo 42.º
+
+Homonímia
 
 1. O registo de uma denominação, para a qual tenha sido apresentado um pedido, homónima ou parcialmente homónima de uma denominação já registada em conformidade com o presente regulamento deve ter na devida conta as práticas locais e tradicionais e o risco de confusão.
 
@@ -12,4 +14,4 @@ Os Estados-Membros não registam indicações geográficas que não sejam idênt
 
 3. Salvo disposição em contrário prevista nas regras de execução da Comissão, quando uma casta de uva de vinho contenha ou constitua uma denominação de origem protegida ou uma indicação geográfica protegida, esse nome não é utilizado na rotulagem dos produtos abrangidos pelo presente regulamento.
 
-4. A protecção de denominações de origem e indicações geográficas de produtos abrangidos pelo artigo 34.º não prejudica as indicações geográficas protegidas aplicáveis às bebidas espirituosas na acepção do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de Janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e protecção das indicações geográficas das bebidas espirituosas [([^18])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr18-L_2008148PT.01000101-E0018) e vice-versa.
+4. A protecção de denominações de origem e indicações geográficas de produtos abrangidos pelo artigo 34.º não prejudica as indicações geográficas protegidas aplicáveis às bebidas espirituosas na acepção do Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho, de 15 de Janeiro de 2008, relativo à definição, designação, apresentação, rotulagem e protecção das indicações geográficas das bebidas espirituosas ([^18^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0018)) e vice-versa.

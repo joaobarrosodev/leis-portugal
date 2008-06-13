@@ -2,110 +2,43 @@ de 29 de Abril de 2008
 
 que estabelece a organização comum do mercado vitivinícola, que altera os Regulamentos (CE) n.º 1493/1999, (CE) n.º 1782/2003, (CE) n.º 1290/2005 e (CE) n.º 3/2008 e que revoga os Regulamentos (CEE) n.º 2392/86 e (CE) n.º 1493/1999
 
-| TÍTULO I | DISPOSIÇÕES PRELIMINARES | 9 |
-| --- | --- | --- |
-
-| TÍTULO II | MEDIDAS DE APOIO | 9 |
-| --- | --- | --- |
-
-| Capítulo I | Programas de apoio | 9 |
-| --- | --- | --- |
-
-| Secção 1 | Disposições preliminares | 9 |
-| --- | --- | --- |
-
-| Secção 2 | Apresentação e conteúdo dos programas de apoio | 10 |
-| --- | --- | --- |
-
-| Secção 3 | Medidas de apoio específicas | 11 |
-| --- | --- | --- |
-
-| Secção 4 | Disposições gerais | 14 |
-| --- | --- | --- |
-
-| Capítulo II | Transferência financeira | 14 |
-| --- | --- | --- |
-
-| TÍTULO III | MEDIDAS REGULADORAS | 15 |
-| --- | --- | --- |
-
-| Capítulo I | Regras gerais | 15 |
-| --- | --- | --- |
-
-| Capítulo II | Práticas enológicas e restrições | 16 |
-| --- | --- | --- |
-
-| Capítulo III | Denominações de origem, indicações geográficas e menções tradicionais | 17 |
-| --- | --- | --- |
-
-| Capítulo IV | Denominações de origem e indicações geográficas | 17 |
-| --- | --- | --- |
-
-| Secção 1 | Definições | 17 |
-| --- | --- | --- |
-
-| Secção 2 | Pedido de protecção | 18 |
-| --- | --- | --- |
-
-| Secção 3 | Procedimento de concessão de protecção | 19 |
-| --- | --- | --- |
-
-| Secção 4 | Casos específicos | 20 |
-| --- | --- | --- |
-
-| Secção 5 | Protecção e controlo | 21 |
-| --- | --- | --- |
-
-| Secção 6 | Disposições gerais | 22 |
-| --- | --- | --- |
-
-| Capítulo V | Menções tradicionais | 23 |
-| --- | --- | --- |
-
-| Capítulo VI | Rotulagem e apresentação | 23 |
-| --- | --- | --- |
-
-| Capítulo VII | Organizações de produtores e organizações interprofissionais | 25 |
-| --- | --- | --- |
-
-| TÍTULO IV | COMÉRCIO COM PAÍSES TERCEIROS | 27 |
-| --- | --- | --- |
-
-| Capítulo I | Disposições comuns | 27 |
-| --- | --- | --- |
-
-| Capítulo II | Certificados de importação e de exportação | 27 |
-| --- | --- | --- |
-
-| Capítulo III | Salvaguarda e aperfeiçoamento activo e passivo | 28 |
-| --- | --- | --- |
-
-| Capítulo IV | Regras aplicáveis às importações | 29 |
-| --- | --- | --- |
-
-| TÍTULO V | POTENCIAL DE PRODUÇÃO | 30 |
-| --- | --- | --- |
-
-| Capítulo I | Plantações ilegais | 30 |
-| --- | --- | --- |
-
-| Capítulo II | Regime transitório de direitos de plantação | 31 |
-| --- | --- | --- |
-
-| Capítulo III | Regime de arranque | 33 |
-| --- | --- | --- |
-
-| TÍTULO VI | DISPOSIÇÕES GERAIS | 36 |
-| --- | --- | --- |
-
-| TÍTULO VII | ALTERAÇÕES E DISPOSIÇÕES TRANSITÓRIAS E FINAIS | 38 |
-| --- | --- | --- |
-
-| Capítulo I | Alterações | 38 |
-| --- | --- | --- |
-
-| Capítulo II | Disposições transitórias e finais | 40 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| TÍTULO I | DISPOSIÇÕES PRELIMINARES |
+| TÍTULO II | MEDIDAS DE APOIO |
+| Capítulo I | Programas de apoio |
+| Secção 1 | Disposições preliminares |
+| Secção 2 | Apresentação e conteúdo dos programas de apoio |
+| Secção 3 | Medidas de apoio específicas |
+| Secção 4 | Disposições gerais |
+| Capítulo II | Transferência financeira |
+| TÍTULO III | MEDIDAS REGULADORAS |
+| Capítulo I | Regras gerais |
+| Capítulo II | Práticas enológicas e restrições |
+| Capítulo III | Denominações de origem, indicações geográficas e menções tradicionais |
+| Capítulo IV | Denominações de origem e indicações geográficas |
+| Secção 1 | Definições |
+| Secção 2 | Pedido de protecção |
+| Secção 3 | Procedimento de concessão de protecção |
+| Secção 4 | Casos específicos |
+| Secção 5 | Protecção e controlo |
+| Secção 6 | Disposições gerais |
+| Capítulo V | Menções tradicionais |
+| Capítulo VI | Rotulagem e apresentação |
+| Capítulo VII | Organizações de produtores e organizações interprofissionais |
+| TÍTULO IV | COMÉRCIO COM PAÍSES TERCEIROS |
+| Capítulo I | Disposições comuns |
+| Capítulo II | Certificados de importação e de exportação |
+| Capítulo III | Salvaguarda e aperfeiçoamento activo e passivo |
+| Capítulo IV | Regras aplicáveis às importações |
+| TÍTULO V | POTENCIAL DE PRODUÇÃO |
+| Capítulo I | Plantações ilegais |
+| Capítulo II | Regime transitório de direitos de plantação |
+| Capítulo III | Regime de arranque |
+| TÍTULO VI | DISPOSIÇÕES GERAIS |
+| TÍTULO VII | ALTERAÇÕES E DISPOSIÇÕES TRANSITÓRIAS E FINAIS |
+| Capítulo I | Alterações |
+| Capítulo II | Disposições transitórias e finais |
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
@@ -113,13 +46,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os art
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr1-L_2008148PT.01000101-E0001),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^2])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr2-L_2008148PT.01000101-E0002),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) O regime comunitário aplicável ao sector vitivinícola é estabelecido no Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola [([^3])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr3-L_2008148PT.01000101-E0003), e nos seus regulamentos de execução.
+(1) O regime comunitário aplicável ao sector vitivinícola é estabelecido no Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, que estabelece a organização comum do mercado vitivinícola ([^3^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0003)), e nos seus regulamentos de execução.
 
 (2) O consumo de vinho na Comunidade tem diminuído regularmente e o volume de vinho exportado da Comunidade desde 1996 tem aumentado a uma taxa muito inferior à das importações. Esta situação levou a uma deterioração do equilíbrio entre a oferta e a procura, que por sua vez exerce pressão sobre os preços e os rendimentos dos produtores.
 
@@ -133,7 +64,7 @@ Considerando o seguinte:
 
 (7) De Julho a Novembro de 2006, realizaram-se discussões ao nível do Conselho. Em Dezembro de 2006, o Comité Económico e Social Europeu e o Comité das Regiões adoptaram relatórios sobre as opções de reforma propostas na comunicação da Comissão. Em 15 de Fevereiro de 2007, o Parlamento Europeu adoptou um relatório de iniciativa sobre a comunicação, cujas conclusões foram tidas em conta no presente regulamento.
 
-(8) O Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») [([^4])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr4-L_2008148PT.01000101-E0004) deverá, a prazo, abranger igualmente o sector vitivinícola. O Regulamento «OCM única» comporta disposições de carácter horizontal, nomeadamente relativas ao comércio com países terceiros, a regras de concorrência, aos controlos e sanções e ao intercâmbio de informação entre a Comissão e os Estados-Membros. Para facilitar a sua futura incorporação no Regulamento «OCM única», as disposições do presente regulamento relativas a essas matérias de carácter horizontal deverão, na medida do possível, ser adaptadas às contidas no Regulamento «OCM única».
+(8) O Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») ([^4^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0004)) deverá, a prazo, abranger igualmente o sector vitivinícola. O Regulamento «OCM única» comporta disposições de carácter horizontal, nomeadamente relativas ao comércio com países terceiros, a regras de concorrência, aos controlos e sanções e ao intercâmbio de informação entre a Comissão e os Estados-Membros. Para facilitar a sua futura incorporação no Regulamento «OCM única», as disposições do presente regulamento relativas a essas matérias de carácter horizontal deverão, na medida do possível, ser adaptadas às contidas no Regulamento «OCM única».
 
 (9) É importante prever medidas de apoio susceptíveis de reforçar estruturas competitivas. Embora tais medidas devam ser financiadas e definidas pela Comunidade, deverá ficar ao critério dos Estados-Membros a selecção das medidas correctas para dar resposta às necessidades dos seus organismos regionais, tendo em conta, sempre que necessário, as respectivas especificidades, bem como a sua integração nos programas de apoio nacionais. Os Estados-Membros deverão ser responsáveis pela execução de tais programas.
 
@@ -149,7 +80,7 @@ Considerando o seguinte:
 
 (15) O financiamento das medidas elegíveis pela Comunidade deverá, quando exequível, ser subordinado ao cumprimento pelos produtores de certas regras ambientais em vigor. Os incumprimentos detectados deverão dar origem a reduções correspondentes nos pagamentos.
 
-(16) O apoio ao sector vitivinícola deverá igualmente provir de medidas estruturais ao abrigo do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) [([^5])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr5-L_2008148PT.01000101-E0005).
+(16) O apoio ao sector vitivinícola deverá igualmente provir de medidas estruturais ao abrigo do Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (Feader) ([^5^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0005)).
 
 (17) As seguintes medidas previstas no Regulamento (CE) n.º 1689/2005 deverão interessar o sector vitivinícola: instalação de jovens agricultores e investimentos em instalações técnicas e em melhoramentos da comercialização, formação profissional, apoio à informação e à promoção para as organizações de produtores que integrem um regime de qualidade, apoio agro-ambiental, reforma antecipada a conceder a agricultores que decidam cessar todas as actividades agrícolas comerciais com o objectivo de transferir a sua exploração para outros agricultores.
 
@@ -171,7 +102,7 @@ Considerando o seguinte:
 
 (26) A lotação de um vinho originário de um país terceiro com um vinho comunitário ou entre vinhos originários de países terceiros deverá continuar a ser proibida na Comunidade. Similarmente, certos tipos de mosto de uvas, de sumo de uva e de uvas frescas originários de países terceiros não deverão ser transformados em vinho ou adicionados a vinho no território da Comunidade.
 
-(27) Na Comunidade, o conceito de vinho de qualidade baseia-se nomeadamente nas características específicas atribuíveis à sua origem geográfica. Tais vinhos são identificados perante os consumidores por denominações de origem protegidas e indicações geográficas protegidas, embora o sistema actual apresente ainda lacunas a este respeito. A fim de enquadrar de modo transparente e mais elaborado a reivindicação da qualidade pelos produtos em causa, deverá estabelecer-se um regime ao abrigo do qual os pedidos de denominação de origem ou de indicação geográfica sejam examinados em conformidade com a abordagem da política horizontal comunitária de qualidade aplicável aos géneros alimentícios, com excepção do vinho e das bebidas espirituosas, definida pelo Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios [([^6])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr6-L_2008148PT.01000101-E0006).
+(27) Na Comunidade, o conceito de vinho de qualidade baseia-se nomeadamente nas características específicas atribuíveis à sua origem geográfica. Tais vinhos são identificados perante os consumidores por denominações de origem protegidas e indicações geográficas protegidas, embora o sistema actual apresente ainda lacunas a este respeito. A fim de enquadrar de modo transparente e mais elaborado a reivindicação da qualidade pelos produtos em causa, deverá estabelecer-se um regime ao abrigo do qual os pedidos de denominação de origem ou de indicação geográfica sejam examinados em conformidade com a abordagem da política horizontal comunitária de qualidade aplicável aos géneros alimentícios, com excepção do vinho e das bebidas espirituosas, definida pelo Regulamento (CE) n.º 510/2006 do Conselho, de 20 de Março de 2006, relativo à protecção das indicações geográficas e denominações de origem dos produtos agrícolas e dos géneros alimentícios ([^6^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0006)).
 
 (28) A fim de preservar as especiais características de qualidade de vinhos com denominação de origem ou indicação geográfica, os Estados-Membros deverão ser autorizados a aplicar regras mais estritas nesta matéria.
 
@@ -185,7 +116,7 @@ Considerando o seguinte:
 
 (33) Deverão ser previstos procedimentos para permitir a alteração das especificações do produto após protecção, bem como o cancelamento da denominação de origem ou da indicação geográfica, nomeadamente se deixar de estar assegurado o cumprimento do correspondente caderno de especificações.
 
-(34) As denominações de origem e indicações geográficas protegidas no território comunitário deverão estar sujeitas a controlos, sempre que possível em conformidade com o Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais [([^7])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr7-L_2008148PT.01000101-E0007), incluindo um sistema de controlos que assegure o cumprimento do caderno de especificações dos vinhos em causa.
+(34) As denominações de origem e indicações geográficas protegidas no território comunitário deverão estar sujeitas a controlos, sempre que possível em conformidade com o Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^7^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0007)), incluindo um sistema de controlos que assegure o cumprimento do caderno de especificações dos vinhos em causa.
 
 (35) Os Estados-Membros deverão ser autorizados a cobrar uma taxa para cobrir as despesas suportadas, incluindo as decorrentes do exame dos pedidos de protecção, das declarações de oposição, dos pedidos de alteração e dos pedidos de cancelamento ao abrigo do presente regulamento.
 
@@ -201,7 +132,7 @@ Considerando o seguinte:
 
 (41) Tais regras deverão prever a utilização obrigatória de determinados termos, para identificar o produto de acordo com as categorias de venda e fornecer aos consumidores certos elementos de informação importantes. A utilização de outros elementos facultativos de informação deverá igualmente ser abordada a nível comunitário.
 
-(42) Salvo disposição em contrário, as regras de rotulagem no sector do vinho deverão ser complementares às estabelecidas na Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios [([^8])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr8-L_2008148PT.01000101-E0008), que se aplica horizontalmente. A experiência mostra que, frequentemente, não é adequado diferenciar as regras de rotulagem em função da categoria de produto vitivinícola. Por conseguinte, as regras deverão em princípio aplicar-se a todas as categorias de vinho, incluindo os produtos importados. Nomeadamente, deverão permitir a indicação da casta de uva de vinho e do ano de colheita nos vinhos sem denominação de origem ou indicação geográfica, sob reserva de exigências e excepções relativas à veracidade da rotulagem e ao seu controlo, bem como ao risco de confusão dos consumidores.
+(42) Salvo disposição em contrário, as regras de rotulagem no sector do vinho deverão ser complementares às estabelecidas na Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^8^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0008)), que se aplica horizontalmente. A experiência mostra que, frequentemente, não é adequado diferenciar as regras de rotulagem em função da categoria de produto vitivinícola. Por conseguinte, as regras deverão em princípio aplicar-se a todas as categorias de vinho, incluindo os produtos importados. Nomeadamente, deverão permitir a indicação da casta de uva de vinho e do ano de colheita nos vinhos sem denominação de origem ou indicação geográfica, sob reserva de exigências e excepções relativas à veracidade da rotulagem e ao seu controlo, bem como ao risco de confusão dos consumidores.
 
 (43) A existência e a formação de organizações de produtores continuam a poder contribuir para a consecução das necessidades do sector vitivinícola definidas ao nível comunitário. A sua utilidade deverá residir no âmbito e na eficiência dos serviços que oferecem aos seus membros. O mesmo se aplica para as organizações interprofissionais. Os Estados-Membros deverão, por conseguinte, reconhecer organizações que cumpram certas exigências definidas ao nível comunitário.
 
@@ -269,7 +200,7 @@ Considerando o seguinte:
 
 (75) O bom funcionamento do mercado único ficaria comprometido pela concessão de ajudas nacionais sem regras. Por conseguinte, as disposições do Tratado relativas às ajudas estatais deverão, em princípio, ser aplicáveis aos produtos abrangidos pela organização comum do mercado vitivinícola. Contudo, as disposições sobre o prémio ao arranque e certas medidas ao abrigo dos programas de apoio não deverão, em si mesmas, obstar à concessão de ajudas nacionais para o mesmo efeito.
 
-(76) Para uma melhor gestão do potencial vitícola, é conveniente que os Estados-Membros comuniquem à Comissão um inventário do seu potencial de produção. A informação contida em tal inventário deverá basear-se no cadastro vitícola, que deverá ser mantido e regularmente actualizado. As especificações do cadastro deverão ser estabelecidas através de um regulamento de execução da Comissão. O Regulamento (CEE) n.º 2392/86 do Conselho, de 24 de Julho de 1986, que estabelece o cadastro vitícola comunitário [([^9])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr9-L_2008148PT.01000101-E0009), deverá, pois, ser revogado. Para incentivar os Estados-Membros a comunicarem o inventário, o apoio à reestruturação e reconversão deverá ser limitado aos Estados-Membros que o tiverem comunicado.
+(76) Para uma melhor gestão do potencial vitícola, é conveniente que os Estados-Membros comuniquem à Comissão um inventário do seu potencial de produção. A informação contida em tal inventário deverá basear-se no cadastro vitícola, que deverá ser mantido e regularmente actualizado. As especificações do cadastro deverão ser estabelecidas através de um regulamento de execução da Comissão. O Regulamento (CEE) n.º 2392/86 do Conselho, de 24 de Julho de 1986, que estabelece o cadastro vitícola comunitário ([^9^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0009)), deverá, pois, ser revogado. Para incentivar os Estados-Membros a comunicarem o inventário, o apoio à reestruturação e reconversão deverá ser limitado aos Estados-Membros que o tiverem comunicado.
 
 (77) A fim de disponibilizar as informações necessárias para proceder a opções políticas e administrativas, os produtores de uvas para vinificação, de mosto e de vinho deverão efectuar declarações de colheita. Os Estados-Membros deverão poder exigir aos negociantes de uvas para vinificação que declarem anualmente as quantidades comercializadas da última colheita. Os produtores de mosto e de vinho, bem como os negociantes, com excepção dos retalhistas, deverão declarar as suas existências de mosto e de vinho.
 
@@ -277,9 +208,9 @@ Considerando o seguinte:
 
 (79) A fim de dar resposta aos casos justificados de crise, mesmo após o termo da medida transitória de apoio à destilação de crise prevista ao abrigo dos programas de apoio, em 2012, os Estados-Membros deverão poder fornecer uma ajuda à destilação de crise, até ao limite orçamental global de 15 % do respectivo orçamento anual para o seu programa de apoio nacional. Antes de ser concedida, tal ajuda deverá ser notificada à Comissão e aprovada nos termos do presente regulamento.
 
-(80) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^10])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr10-L_2008148PT.01000101-E0010).
+(80) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^10^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0010)).
 
-(81) As despesas suportadas pelos Estados-Membros por força das obrigações decorrentes da aplicação do presente regulamento deverão ser financiadas pela Comunidade em conformidade com o Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum [([^11])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr11-L_2008148PT.01000101-E0011).
+(81) As despesas suportadas pelos Estados-Membros por força das obrigações decorrentes da aplicação do presente regulamento deverão ser financiadas pela Comunidade em conformidade com o Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^11^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0011)).
 
 (82) Os Estados-Membros e a Comissão deverão facultar-se mutuamente as informações necessárias para a aplicação do presente regulamento.
 
@@ -287,11 +218,11 @@ Considerando o seguinte:
 
 (84) As autoridades dos Estados-Membros deverão ser responsáveis pela observância do presente regulamento e deverão ser tomadas disposições para que a Comissão possa controlar e assegurar essa observância.
 
-(85) A fim de permitir a incorporação do sector vitivinícola no regime de pagamento único, todas as superfícies de vinha activamente cultivadas deverão ser elegíveis para o regime de pagamento único previsto no Regulamento (CE) n.º 1782/2003 do Conselho, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores [([^12])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr12-L_2008148PT.01000101-E0012).
+(85) A fim de permitir a incorporação do sector vitivinícola no regime de pagamento único, todas as superfícies de vinha activamente cultivadas deverão ser elegíveis para o regime de pagamento único previsto no Regulamento (CE) n.º 1782/2003 do Conselho, de 29 de Setembro de 2003, que estabelece regras comuns para os regimes de apoio directo no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^12^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0012)).
 
 (86) Os viticultores de Bulgária, República Checa, Estónia, Chipre, Letónia, Lituânia, Hungria, Malta, Polónia, Roménia, Eslovénia e Eslováquia deverão beneficiar da introdução da componente «vinho» no regime de pagamento único nas mesmas condições que os viticultores da Comunidade na sua composição em 30 de Abril de 2004. Por conseguinte, a componente «vinho» no regime de pagamento único não deverá ser sujeita à aplicação do calendário de aumentos previsto no artigo 143.º-*A* do Regulamento (CE) n.º 1782/2003.
 
-(87) O Regulamento (CE) n.º 1782/2003 e o Regulamento (CE) n.º 3/2008 do Conselho, de 17 de Dezembro de 2007, relativo a acções de informação e promoção a favor dos produtos agrícolas no mercado interno e nos países terceiros [([^13])](http://publications.europa.eu/resource/cellar/aa4e3ad0-a27e-402d-8483-ac66554f8f49.0018.02/DOC_1#ntr13-L_2008148PT.01000101-E0013) e o Regulamento deverão ser alterados em conformidade.
+(87) O Regulamento (CE) n.º 1782/2003 e o Regulamento (CE) n.º 3/2008 do Conselho, de 17 de Dezembro de 2007, relativo a acções de informação e promoção a favor dos produtos agrícolas no mercado interno e nos países terceiros ([^13^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0013)) e o Regulamento deverão ser alterados em conformidade.
 
 (88) A transição das disposições do Regulamento (CE) n.º 1493/1999 e dos outros regulamentos do sector vitivinícola para as do presente regulamento poderá levantar dificuldades não previstas no presente regulamento. A fim de fazer face a essa eventualidade, a Comissão deverá poder aprovar as medidas de transição necessárias. A Comissão deverá também ser autorizada a resolver problemas práticos específicos,
 

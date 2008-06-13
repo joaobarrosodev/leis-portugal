@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-06 | Regulamento (CE) n. o 479/2008 do Conselho, de 29 de Abril de 2008 |
+| 2008-06-13 | leis-portugal (ato por identificar) |

@@ -1,4 +1,6 @@
-###### Artigo 35.º — Conteúdo dos pedidos de protecção
+###### Artigo 35.º
+
+Conteúdo dos pedidos de protecção
 
 1. Os pedidos de protecção de nomes como denominações de origem ou indicações geográficas devem conter um processo técnico de que constem:
 
@@ -16,7 +18,7 @@ Do mesmo devem constar, pelo menos:
 
 a) O nome a proteger;
 
-b) Uma descrição do(s) vinho(s): i) Para vinhos com denominação de origem, as suas principais características analíticas e organolépticas, ii) Para vinhos com indicação geográfica, as suas principais características analíticas, bem como uma avaliação ou indicação das suas características organolépticas;
+b) Uma descrição do(s) vinho(s):
 
 i) Para vinhos com denominação de origem, as suas principais características analíticas e organolépticas,
 

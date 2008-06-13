@@ -1,4 +1,6 @@
-###### Artigo 92.º — Direitos de replantação
+###### Artigo 92.º
+
+Direitos de replantação
 
 1. Os Estados-Membros concedem direitos de replantação aos produtores que tenham procedido ao arranque numa superfície plantada com vinha.
 
@@ -14,7 +16,7 @@ Todavia, as superfícies objecto de arranque às quais seja concedido um prémio
 
 a) Transferência de uma parte da primeira exploração para a segunda;
 
-b) Existência na segunda exploração de superfícies destinadas: i) à produção de vinhos com denominação de origem protegida ou indicação geográfica protegida, ou ii) à cultura de vinhas-mães de garfo.
+b) Existência na segunda exploração de superfícies destinadas:
 
 i) à produção de vinhos com denominação de origem protegida ou indicação geográfica protegida, ou
 

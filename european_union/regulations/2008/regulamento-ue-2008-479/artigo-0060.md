@@ -1,4 +1,6 @@
-###### Artigo 60.º — Indicações facultativas
+###### Artigo 60.º
+
+Indicações facultativas
 
 1. A rotulagem e a apresentação dos produtos referidos no n.º 1 do artigo 59.º podem, nomeadamente, ostentar as seguintes indicações facultativas:
 
@@ -20,7 +22,7 @@ g) No caso dos vinhos que têm uma denominação de origem protegida ou uma indi
 
 a) Os Estados-Membros introduzem disposições legislativas, regulamentares ou administrativas para assegurar os procedimentos de certificação, aprovação e controlo a fim de garantir a veracidade das informações em causa;
 
-b) Os Estados-Membros podem, com base em critérios objectivos e não discriminatórios e considerando devidamente a concorrência leal, para vinhos produzidos a partir de castas de uva de vinho no seu território, estabelecer listas de castas de uva de vinho excluídas, em especial se: i) Houver risco de confusão dos consumidores quanto à verdadeira origem do vinho devido ao facto de a casta de uva de vinho em causa ser parte integrante de uma denominação de origem protegida ou indicação geográfica protegida já existente; ii) Os controlos em causa não forem eficazes em termos de custos devido ao facto de a casta em causa representar uma parte muito pequena da vinha do Estado-Membro;
+b) Os Estados-Membros podem, com base em critérios objectivos e não discriminatórios e considerando devidamente a concorrência leal, para vinhos produzidos a partir de castas de uva de vinho no seu território, estabelecer listas de castas de uva de vinho excluídas, em especial se:
 
 i) Houver risco de confusão dos consumidores quanto à verdadeira origem do vinho devido ao facto de a casta de uva de vinho em causa ser parte integrante de uma denominação de origem protegida ou indicação geográfica protegida já existente;
 

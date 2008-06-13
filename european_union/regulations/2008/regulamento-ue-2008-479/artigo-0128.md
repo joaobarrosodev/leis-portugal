@@ -1,8 +1,10 @@
-###### Artigo 128.º — Revogações, continuação da aplicabilidade a título transitório e referências
+###### Artigo 128.º
+
+Revogações, continuação da aplicabilidade a título transitório e referências
 
 1. Sob reserva do disposto nos n.^os^ 2 e 3, são revogados o Regulamento (CEE) n.º 2392/86 e o Regulamento (CE) n.º 1493/1999.
 
-2. O Regulamento (CE) n.º 2392/86 e os capítulos I e II do título V, o título VI, os artigos 24.º e 80.º e as disposições correspondentes, constantes em especial dos anexos aplicáveis, do Regulamento (CE) n.º 1493/1999, continuam a aplicar-se até ao início da aplicação dos capítulos correspondentes do presente regulamento de acordo com a alínea e) do n.º 2 do artigo 129.º.
+[**►C1**](http://publications.europa.eu/resource/celex/32008R0479R%2801%29) 2. O Regulamento (CEE) n.º 2392/86 e os capítulos I e II do título V, o título VI, os artigos 18.º e 70.º **◄** e as disposições correspondentes, constantes em especial dos anexos aplicáveis, do Regulamento (CE) n.º 1493/1999, continuam a aplicar-se até ao início da aplicação dos capítulos correspondentes do presente regulamento de acordo com a alínea e) do n.º 2 do artigo 129.º.
 
 3. As medidas previstas no Regulamento (CE) n.º 1493/1999 a seguir indicadas continuam a aplicar-se relativamente às medidas elegíveis ao abrigo desse regulamento que tenham sido iniciadas ou empreendidas antes de 1 de Agosto de 2008:
 

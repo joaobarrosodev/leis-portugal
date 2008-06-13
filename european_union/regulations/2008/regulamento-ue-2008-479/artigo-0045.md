@@ -1,10 +1,12 @@
-###### Artigo 45.º — Protecção
+###### Artigo 45.º
+
+Protecção
 
 1. As denominações de origem protegidas e as indicações geográficas protegidas podem ser utilizadas por qualquer operador que comercialize um vinho produzido em conformidade com o caderno de especificações correspondente.
 
 2. As denominações de origem protegidas e as indicações geográficas protegidas e os vinhos que utilizam esses nomes protegidos em conformidade com o caderno de especificações são protegidos contra:
 
-a) Qualquer utilização comercial directa ou indirecta de um nome protegido: i) por produtos comparáveis não conformes com o caderno de especificações do nome protegido, ou ii) na medida em que tal utilização explore a reputação de uma denominação de origem ou de uma indicação geográfica;
+a) Qualquer utilização comercial directa ou indirecta de um nome protegido:
 
 i) por produtos comparáveis não conformes com o caderno de especificações do nome protegido, ou
 
