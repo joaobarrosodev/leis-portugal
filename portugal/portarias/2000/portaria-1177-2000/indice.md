@@ -18,6 +18,10 @@
 
 [8.º](8.md)
 
+[8.º-A](8-a.md)
+
+[8.º-B](8-b.md)
+
 [9.º](9.md)
 
 [10.º](10.md)
@@ -32,7 +36,7 @@
 
 [TABELA I](tabela-i/anexo.md)
 
-[TABELA II](tabela-ii/anexo.md)
+[TABELA II — Regime de bonificação e condições de acesso a que se referem os n.os 5 e 10](tabela-ii/anexo.md)
 
 [TABELA III](tabela-iii/anexo.md)
 
