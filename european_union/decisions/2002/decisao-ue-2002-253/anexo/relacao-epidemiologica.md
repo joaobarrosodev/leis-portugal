@@ -1,0 +1,3 @@
+#### Relação epidemiológica
+
+NA

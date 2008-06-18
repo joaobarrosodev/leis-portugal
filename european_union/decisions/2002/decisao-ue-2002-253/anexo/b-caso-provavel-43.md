@@ -1,0 +1,3 @@
+### B. Caso provável
+
+NA
