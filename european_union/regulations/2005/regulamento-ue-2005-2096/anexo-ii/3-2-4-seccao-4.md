@@ -4,8 +4,8 @@ As situações de perigo devem ser identificadas de forma sistemática. A gravid
 
 | Classe de gravidade | Efeito nas operações |
 | --- | --- |
-| 1 (Mais grave) | Acidente [(^1^)](http://publications.europa.eu/resource/cellar/24b2e78c-f6ef-4f72-a8d9-6fd821d7485e.0017.03/DOC_1#E0006) |
-| 2 | Incidente grave [(^1^)](http://publications.europa.eu/resource/cellar/24b2e78c-f6ef-4f72-a8d9-6fd821d7485e.0017.03/DOC_1#E0006) |
+| 1 (Mais grave) | Acidente [(^1^)](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#E0006) |
+| 2 | Incidente grave [(^1^)](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#E0006) |
 | 3 | Incidente importante relacionado com a operação de uma aeronave, em que a segurança da aeronave possa ter sido comprometida, conduzindo a uma quase colisão entre aeronaves, com o solo ou obstáculos. |
 | 4 | Incidente significativo envolvendo circunstâncias que indicam que poderia ter acontecido um acidente, um incidente grave ou importante, se o risco não tivesse sido gerido dentro de determinados limites de segurança ou se outra aeronave se encontrasse nas imediações. |
 | 5 (Menos grave) | Sem efeito imediato na segurança |
