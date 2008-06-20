@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Responsabilidade directa do produtor
 
-1 - Sem prejuízo dos direitos que lhe assistem perante o vendedor, pode o consumidor que tenha adquirido coisa defeituosa optar por exigir do produtor, à escolha deste, a sua reparação ou substituição.
+1 - Sem prejuízo dos direitos que lhe assistem perante o vendedor, o consumidor que tenha adquirido coisa defeituosa pode optar por exigir do produtor a sua reparação ou substituição, salvo se tal se manifestar impossível ou desproporcionado tendo em conta o valor que o bem teria se não existisse falta de conformidade, a importância desta e a possibilidade de a solução alternativa ser concretizada sem grave inconveniente para o consumidor.
 
 2 - O produtor pode opor-se ao exercício dos direitos pelo consumidor verificando-se qualquer dos seguintes factos:
 
@@ -16,6 +16,8 @@ e) Terem decorrido mais de dez anos sobre a colocação da coisa em circulação
 
 3 - O representante do produtor na zona de domicílio do consumidor é solidariamente responsável com o produtor perante o consumidor, sendo-lhe igualmente aplicável o n.º 2 do presente artigo.
 
-4 - Considera-se produtor, para efeitos do presente diploma, o fabricante de um bem de consumo, o importador do bem de consumo no território da Comunidade ou qualquer outra pessoa que se apresente como produtor através da indicação do seu nome, marca ou outro sinal identificador no produto.
+4 - (Revogado).
 
-5 - Considera-se representante do produtor, para o efeito do n.º 3, qualquer pessoa singular ou colectiva que actue na qualidade de distribuidor comercial do produtor e ou centro autorizado de serviço pós-venda, à excepção dos vendedores independentes que actuem apenas na qualidade de retalhistas.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 84/2008 - Diário da República n.º 98/2008, Série I de 2008-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2008-249259), em vigor a partir de 2008-06-20

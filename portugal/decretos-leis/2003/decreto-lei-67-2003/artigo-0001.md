@@ -1,5 +1,7 @@
-###### Artigo 1.º — Objectivo e âmbito de aplicação
+###### Artigo 1.º — Objecto
 
-1 - O presente diploma procede à transposição para o direito interno da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0044" title="Link para Directiva da Comunidade Europeia">1999/44/CE</a>, do Parlamento Europeu e do Conselho, de 25 de Maio, relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas, com vista a assegurar a protecção dos interesses dos consumidores, tal como definidos no n.º 1 do artigo 2.º da Lei n.º 24/96, de 31 de Julho.
+1 - O presente decreto-lei procede à transposição para o direito interno da Directiva n.º 1999/44/CE, do Parlamento Europeu e do Conselho, de 25 de Maio, relativa a certos aspectos da venda de bens de consumo e das garantias a ela relativas, com vista a assegurar a protecção dos interesses dos consumidores.
 
-2 - O presente diploma é aplicável, com as necessárias adaptações, aos contratos de fornecimento de bens de consumo a fabricar ou a produzir e de locação de bens de consumo.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 84/2008 - Diário da República n.º 98/2008, Série I de 2008-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2008-249259), em vigor a partir de 2008-06-20

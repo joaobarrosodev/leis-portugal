@@ -1,11 +1,17 @@
-###### Artigo 5.º — Prazos
+###### Artigo 5.º — Prazo da garantia
 
 1 - O comprador pode exercer os direitos previstos no artigo anterior quando a falta de conformidade se manifestar dentro de um prazo de dois ou cinco anos a contar da entrega do bem, consoante se trate, respectivamente, de coisa móvel ou imóvel.
 
 2 - Tratando-se de coisa móvel usada, o prazo previsto no número anterior pode ser reduzido a um ano, por acordo das partes.
 
-3 - Para exercer os seus direitos, o consumidor deve denunciar ao vendedor a falta de conformidade num prazo de dois meses, caso se trate de bem móvel, ou de um ano, se se tratar de bem imóvel, a contar da data em que a tenha detectado.
+3 - (Revogado.)
 
-4 - Os direitos conferidos ao consumidor nos termos do n.º 1 do artigo 4.º caducam findo qualquer dos prazos referidos nos números anteriores sem que o consumidor tenha feito a denúncia, ou decorridos sobre esta seis meses.
+4 - (Revogado.)
 
-5 - O decurso dos prazos suspende-se durante o período de tempo em que o consumidor se achar privado do uso dos bens em virtude das operações de reparação da coisa.
+5 - (Revogado.)
+
+6 - Havendo substituição do bem, o bem sucedâneo goza de um prazo de garantia de dois ou de cinco anos a contar da data da sua entrega, conforme se trate, respectivamente, de bem móvel ou imóvel.
+
+7 - O prazo referido no n.º 1 suspende-se, a partir da data da denúncia, durante o período em que o consumidor estiver privado do uso dos bens.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 84/2008 - Diário da República n.º 98/2008, Série I de 2008-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2008-249259), em vigor a partir de 2008-06-20

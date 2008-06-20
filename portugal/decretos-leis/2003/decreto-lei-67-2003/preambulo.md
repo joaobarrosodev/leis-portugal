@@ -27,3 +27,5 @@ Foi ouvido o Conselho Nacional do Consumo.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a [Decreto-Lei n.º 84/2008 - Diário da República n.º 98/2008, Série I de 2008-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2008-249259), em vigor a partir de 2008-06-20
