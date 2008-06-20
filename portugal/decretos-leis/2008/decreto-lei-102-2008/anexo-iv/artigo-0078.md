@@ -1,0 +1,45 @@
+###### Artigo 78.º — Regularizações
+
+1 - As disposições dos artigos 36.º e seguintes devem ser observadas sempre que, emitida a factura ou documento equivalente, o valor tributável de uma operação ou o respectivo imposto venham a sofrer rectificação por qualquer motivo.
+
+2 - Se, depois de efectuado o registo referido no artigo 45.º, for anulada a operação ou reduzido o seu valor tributável em consequência de invalidade, resolução, rescisão ou redução do contrato, pela devolução de mercadorias ou pela concessão de abatimentos ou descontos, o fornecedor do bem ou prestador do serviço pode efectuar a dedução do correspondente imposto até ao final do período de imposto seguinte àquele em que se verificarem as circunstâncias que determinaram a anulação da liquidação ou a redução do seu valor tributável.
+
+3 - Nos casos de facturas inexactas que já tenham dado lugar ao registo referido no artigo 45.º, a rectificação é obrigatória quando houver imposto liquidado a menos, podendo ser efectuada sem qualquer penalidade até ao final do período seguinte àquele a que respeita a factura a rectificar, e é facultativa, quando houver imposto liquidado a mais, mas apenas pode ser efectuada no prazo de dois anos.
+
+4 - O adquirente do bem ou destinatário do serviço que seja um sujeito passivo do imposto, se tiver efectuado já o registo de uma operação relativamente à qual o seu fornecedor ou prestador de serviço procedeu a anulação, redução do seu valor tributável ou rectificação para menos do valor facturado, corrige, até ao fim do período de imposto seguinte ao da recepção do documento rectificativo, a dedução efectuada.
+
+5 - Quando o valor tributável de uma operação ou o respectivo imposto sofrerem rectificação para menos, a regularização a favor do sujeito passivo só pode ser efectuada quando este tiver na sua posse prova de que o adquirente tomou conhecimento da rectificação ou de que foi reembolsado do imposto, sem o que se considera indevida a respectiva dedução.
+
+6 - A correcção de erros materiais ou de cálculo no registo a que se referem os artigos 44.º a 51.º e 65.º, nas declarações mencionadas no artigo 41.º e nas guias ou declarações mencionadas nas alíneas b) e c) do n.º 1 do artigo 67.º é facultativa quando resultar imposto a favor do sujeito passivo, mas só pode ser efectuada no prazo de dois anos, que, no caso do exercício do direito à dedução, é contado a partir do nascimento do respectivo direito nos termos do n.º 1 do artigo 22.º, sendo obrigatória quando resulte imposto a favor do Estado.
+
+7 - Os sujeitos passivos podem deduzir ainda o imposto respeitante a créditos considerados incobráveis:
+
+a) Em processo de execução após o registo da suspensão de instância, a que se refere a alínea c) do n.º 2 do artigo 806.º do Código do Processo Civil;
+
+b) Em processo de insolvência quando a mesma seja decretada.
+
+8 - Os sujeitos passivos podem igualmente deduzir o imposto respeitante a outros créditos desde que se verifique qualquer das seguintes condições:
+
+a) O valor do crédito não seja superior a (euro) 750, IVA incluído, a mora do pagamento se prolongue para além de seis meses e o devedor seja particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito a dedução;
+
+b) Os créditos sejam superiores a (euro) 750 e inferiores a (euro) 8000, IVA incluído, e o devedor, sendo particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito a dedução, conste no registo informático de execuções como executado contra quem foi movido processo de execução anterior entretanto suspenso por não terem sido encontrados bens penhoráveis;
+
+c) Os créditos sejam superiores a (euro) 750 e inferiores a (euro) 8000, IVA incluído, tenha havido aposição de fórmula executória em processo de injunção ou reconhecimento em acção de condenação e o devedor seja particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito a dedução;
+
+d) Os créditos sejam inferiores a (euro) 6000, IVA incluído, deles sendo devedor sujeito passivo com direito à dedução e tenham sido reconhecidos em acção de condenação ou reclamados em processo de execução e o devedor tenha sido citado editalmente.
+
+9 - O valor global dos créditos referidos no número anterior, o valor global do imposto a deduzir, a realização de diligências de cobrança por parte do credor e o insucesso, total ou parcial, de tais diligências devem encontrar-se documentalmente comprovados e ser certificados por revisor oficial de contas.
+
+10 - A certificação por revisor oficial de contas a que se refere o número anterior deve ser efectuada por cada um dos períodos em que foi feita a regularização e até ao termo do prazo estabelecido para a entrega da declaração periódica ou até à data de entrega da mesma, quando esta ocorra fora do prazo.
+
+11 - No caso previsto no n.º 7 e na alínea d) do n.º 8 é comunicada ao adquirente do bem ou serviço, que seja um sujeito passivo do imposto, a anulação total ou parcial do imposto, para efeitos de rectificação da dedução inicialmente efectuada.
+
+12 - Nos casos em que se verificar a recuperação dos créditos, total ou parcialmente, os sujeitos passivos são obrigados a proceder à entrega do imposto, no período em que se verificar o seu recebimento, sem observância, neste caso, do prazo previsto no n.º 1 do artigo 94.º
+
+13 - Quando o valor tributável for objecto de redução, o montante deste deve ser repartido entre contraprestação e imposto, aquando da emissão do respectivo documento, se se pretender igualmente a rectificação do imposto.
+
+14 - Nos casos em que a obrigação de liquidação e pagamento do imposto compete ao adquirente dos bens e serviços e os correspondentes montantes não tenham sido incluídos na declaração periódica, originando a respectiva liquidação e dedução ou o tenham sido fora do prazo legalmente estabelecido, a liquidação e a dedução são aceites sem quaisquer consequências desde que o sujeito passivo entregue a declaração de substituição, sem prejuízo da penalidade que ao caso couber.
+
+15 - O disposto no número anterior é igualmente aplicável aos sujeitos passivos que tenham o direito à dedução parcial do imposto, nos termos do disposto no artigo 23.º, sem prejuízo da liquidação adicional e pagamento do imposto e dos juros compensatórios que se mostrem devidos pela diferença.
+
+16 - Os documentos, certificados e comunicações a que se referem os n.os 8 a 11 do presente artigo devem integrar o processo de documentação fiscal previsto nos artigos 121.º do Código do IRC e 129.º do Código do IRS.
