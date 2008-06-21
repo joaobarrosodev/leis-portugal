@@ -1,0 +1,5 @@
+###### Artigo 14.º — Restrições quantitativas
+
+Cada Estado-Membro deve garantir que, para cada variedade de conservação, a quantidade de sementes comercializada não excede 0,5 % das sementes da mesma espécie utilizadas no seu território durante uma época de cultivo ou a quantidade necessária para semear 100 ha, se esta quantidade for mais elevada. Em relação às espécies *Pisum sativum, Triticum* spp., *Hordeum vulgare, Zea mays, Solanum tuberosum, Brassica napus* e *Helianthus annuus*, aquela percentagem não deve exceder 0,3 %, ou a quantidade necessária para semear 100 ha, se esta quantidade for mais elevada.
+
+Todavia, a quantidade total de sementes de variedades de conservação comercializada em cada Estado-Membro não deve exceder 10 % das sementes da espécie em causa utilizadas anualmente no seu território. Sempre que esta condição implique uma quantidade inferior à necessária para semear 100 ha, a quantidade máxima de sementes da espécie em causa utilizada anualmente no Estado-Membro pode ser aumentada até atingir a quantidade necessária para semear 100 ha.
