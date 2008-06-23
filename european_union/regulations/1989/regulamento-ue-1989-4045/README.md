@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-12-30 | Regulamento (CEE) nº 4045/89 do Conselho, de 21 de Dezembro de 1989 |
+| 2008-06-23 | leis-portugal (ato por identificar) |
