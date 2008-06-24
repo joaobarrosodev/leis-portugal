@@ -1,0 +1,3 @@
+O Conselho Geral da Ordem dos Advogados, em sessão plenária de 16 de Junho de 2008, deliberou, ao abrigo do disposto nas alíneas h) e dd), do n.º 1, do artigo 45.º do Estatuto da Ordem dos Advogados, aprovado pela [Lei n.º 15/2005](https://diariodarepublica.pt/dr/detalhe/lei/15-2005-624462), de 26 de Janeiro, conjugado com o disposto na Portaria n.º 10/2008, de 3 de Janeiro, com a redacção que lhe foi introduzida pela Portaria n.º 210/2008, de 29 de Fevereiro, aprovar o seguinte Regulamento,
+
+Regulamento de Organização e Funcionamento do Sistema de Acesso ao Direito e aos Tribunais na Ordem dos Advogados
