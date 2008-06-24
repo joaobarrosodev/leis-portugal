@@ -22,10 +22,26 @@
 
 [Artigo 10.º](artigo-0010.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## ANEXO III
+
+[Normas relativas aos testes serológicos da doença de Aujeszky — Protocolo do ensaio de imunoabsorção enzimática (ELISA) para detecção de anticorpos contra o vírus da doença de Aujeszky (vírus inteiro), contra a glicoproteína B (ADV-gB), a glicoproteína D (ADV-gD) ou a glicoproteína E (ADV-gE)](anexo-iii/normas-relativas-aos-testes-serologicos-da-doenca-de-aujeszk.md)
+
+## ANEXO IV
+
+[Critérios relativos à informação a apresentar sobre a ocorrência da doença de Aujeszky e sobre os planos de monitorização e erradicação desta doença, em conformidade com o disposto no artigo 8.º da Directiva 64/432/CEE do Conselho](anexo-iv/criterios-relativos-a-informacao-a-apresentar-sobre-a-ocorre.md)
+
+[ANEXO V](anexo-v/anexo.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntc1-L_2008059PT.01001901-E0001) [JO 121 de 29.7.1964, p. 1977/64](http://publications.europa.eu/resource/oj/JOP_1964_121_R_TOC). Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão ([JO L 294 de 13.11.2007, p. 26](http://publications.europa.eu/resource/oj/JOL_2007_294_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#src.E0001)) JO 121 de 29.7.1964, p. 1977/64. Directiva com a última redacção que lhe foi dada pela Decisão 2007/729/CE da Comissão (JO L 294 de 13.11.2007, p. 26).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntc2-L_2008059PT.01001901-E0002) [JO L 215 de 9.8.2001, p. 48](http://publications.europa.eu/resource/oj/JOL_2001_215_R_TOC). Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
+> ([^2^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#src.E0002)) JO L 215 de 9.8.2001, p. 48. Decisão com a última redacção que lhe foi dada pela Decisão 2007/729/CE.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntc3-L_2008059PT.01001901-E0003) Ver anexo V.
+> ([^3^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#src.E0003)) Ver anexo V.

@@ -14,11 +14,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína [([^1])](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntr1-L_2008059PT.01001901-E0001), nomeadamente o artigo 8.º, o n.º 2 do artigo 9.º e o n.º 2 do artigo 10.º,
+Tendo em conta a Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína ([^1^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#E0001)), nomeadamente o artigo 8.º, o n.º 2 do artigo 9.º e o n.º 2 do artigo 10.º,
 
-Considerando o seguinte:
-
-(1) A Decisão 2001/618/CE da Comissão, de 23 de Julho de 2001, relativa a garantias adicionais em relação à doença de Aujeszky no comércio intracomunitário de suínos e a critérios de notificação desta doença e que revoga as Decisões 93/24/CEE e 93/244/CEE [([^2])](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntr2-L_2008059PT.01001901-E0002), foi por várias vezes alterada de modo substancial [([^3])](http://publications.europa.eu/resource/cellar/fc226283-db54-4973-833f-7c8b0528b6af.0018.02/DOC_1#ntr3-L_2008059PT.01001901-E0003), sendo conveniente, por uma questão de lógica e clareza, proceder à codificação da referida decisão.
+(1) A Decisão 2001/618/CE da Comissão, de 23 de Julho de 2001, relativa a garantias adicionais em relação à doença de Aujeszky no comércio intracomunitário de suínos e a critérios de notificação desta doença e que revoga as Decisões 93/24/CEE e 93/244/CEE ([^2^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#E0002)), foi por várias vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/f19e707e-988a-4cda-bd21-f10a39d0178a.0018.03/DOC_1#E0003)), sendo conveniente, por uma questão de lógica e clareza, proceder à codificação da referida decisão.
 
 (2) O Gabinete Internacional das Epizootias (OIE) é o organismo internacional designado responsável, no âmbito do Acordo relativo à aplicação de medidas sanitárias e fitossanitárias, em aplicação do GATT 1994, pelo estabelecimento de regras de polícia sanitária aplicáveis ao comércio de animais e de produtos derivados de animais. Estas regras encontram-se publicadas no código zoossanitário internacional.
 
