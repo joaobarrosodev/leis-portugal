@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei estabelece as regras a que deve obedecer a colocação no mercado e a entrada em serviço das máquinas bem como a colocação no mercado das quase-máquinas, transpondo para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0042" title="Link para Directiva da Comunidade Europeia">2006/42/CE</a>, do Parlamento Europeu e do Conselho, de 17 de Maio, relativa às máquinas e que altera a Directiva n.º <a href="eurlex.asp?ano=1995&id=395L0016" title="Link para Directiva da Comunidade Europeia">95/16/CE</a>, do Parlamento Europeu e do Conselho, de 29 de Junho, relativa à aproximação das legislações dos Estados membros respeitantes aos ascensores.
