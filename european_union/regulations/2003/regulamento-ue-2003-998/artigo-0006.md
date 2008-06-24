@@ -1,6 +1,6 @@
 ###### Artigo 6.º
 
-1. Durante um período transitório de cinco anos, a contar da data de entrada em vigor do presente regulamento, a introdução dos animais de companhia referidos na parte A do anexo I, no território da Irlanda,[**►M2**](http://publications.europa.eu/resource/celex/32004D0650) de Malta,**◄** da Suécia e do Reino Unido depende do cumprimento dos seguintes requisitos:
+1. Até 30 de Junho de 2010, a introdução dos animais de companhia referidos na parte A do anexo I no território da Irlanda, de Malta, da Suécia e do Reino Unido depende do cumprimento dos seguintes requisitos:
 
 — estarem identificados nos termos da alínea b) do n.º 1 do artigo 4.º, excepto se o Estado-Membro de destino autorizar também a identificação nos termos da alínea o a) do n.º 1 do artigo 4.º, e
 
