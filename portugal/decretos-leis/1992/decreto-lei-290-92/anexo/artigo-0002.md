@@ -1,4 +1,4 @@
-###### Artigo 2.º
+###### Artigo 2.º — Incidência subjectiva
 
 1 - São considerados sujeitos passivos do imposto pela aquisição intracomunitária de bens:
 
@@ -13,3 +13,5 @@ c) O Estado e as demais pessoas colectivas de direito público abrangidas pelo d
 a) Os particulares que efectuem aquisições intracomunitárias de meios de transporte novos;
 
 b) As pessoas singulares ou colectivas que ocasionalmente efectuem transmissões de meios de transporte novos, expedidos ou transportados a partir do território nacional, com destino a um adquirente estabelecido ou domiciliado noutro Estado membro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25

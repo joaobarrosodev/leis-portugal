@@ -1,4 +1,4 @@
-###### Artigo 15.º
+###### Artigo 15.º — Isenções nas aquisições intracomunitárias de bens
 
 1 - Estão isentas do imposto:
 
@@ -19,5 +19,7 @@ c) Os bens tenham sido adquiridos para serem objecto de uma transmissão subsequ
 d) A transmissão dos bens seja efectuada para um sujeito passivo registado para efeitos do imposto sobre o valor acrescentado no território nacional;
 
 e) O sujeito passivo adquirente seja expressamente designado, na factura emitida pelo vendedor, como devedor do imposto pela transmissão de bens efectuada no território nacional.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 82/94 - Diário da República n.º 61/1994, Série I-A de 1994-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-1994-274031), em vigor a partir de 1994-03-19

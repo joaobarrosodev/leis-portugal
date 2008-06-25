@@ -1,4 +1,4 @@
-###### Artigo 1.º
+###### Artigo 1.º — Incidência objectiva
 
 Estão sujeitas a imposto sobre o valor acrescentado (IVA):
 
@@ -11,6 +11,8 @@ c) As aquisições intracomunitárias de bens sujeitos a impostos especiais de c
 d) As operações assimiladas a aquisições intracomunitárias de bens previstas no n.º 1 do artigo 4.º;
 
 e) As transmissões de meios de transporte novos efectuadas a título oneroso, por qualquer pessoa, expedidos ou transportados pelo vendedor, pelo adquirente ou por conta destes, a partir do território nacional, com destino a um adquirente estabelecido ou domiciliado noutro Estado membro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 130/2003 - Diário da República n.º 147/2003, Série I-A de 2003-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2003-693248), em vigor a partir de 2003-07-03
 

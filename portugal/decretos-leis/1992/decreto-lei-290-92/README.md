@@ -32,3 +32,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-12-12 | Decreto-Lei n.º 211/2005 |
 | 2007-01-01 | Decreto-Lei n.º 238/2006 |
 | 2008-01-01 | Lei n.º 67-A/2007 e mais 1 ato |
+| 2008-06-25 | Decreto-Lei n.º 102/2008 |

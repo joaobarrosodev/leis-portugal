@@ -1,4 +1,4 @@
-###### Artigo 6.º
+###### Artigo 6.º — Conceito de impostos especiais de consumo e de meios de transporte
 
 1 - Para efeitos deste diploma, entende-se por:
 
@@ -12,7 +12,9 @@ a) A transmissão seja efectuada mais de três ou seis meses após a data da pri
 
 b) O meio de transporte tenha percorrido mais de 6000 km, tratando-se de um veículo terrestre, navegado mais de cem horas, tratando-se de uma embarcação, ou voado mais de quarenta horas, tratando-se de uma aeronave.
 
-3 - Para efeitos do disposto na alínea a) do número anterior, a data da primeira utilização será a constante do título de registo de propriedade ou documento equivalente, quando se trate de bens sujeitos a registo, licença ou matrícula, ou, na sua falta, a da factura ou documento equivalente emitidos aquando da aquisição pelo primeiro proprietário.
+3 - Para efeitos do disposto na alínea a) do número anterior, a data da primeira utilização é a constante do título de registo de propriedade ou documento equivalente, quando se trate de bens sujeitos a registo, licença ou matrícula, ou, na sua falta, a da factura ou documento equivalente emitidos aquando da aquisição pelo primeiro proprietário.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 102/2008 - Diário da República n.º 118/2008, Série I de 2008-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2008-449902), em vigor a partir de 2008-06-25
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 393/2007 - Diário da República n.º 251/2007, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/393-2007-628016), em vigor a partir de 2008-01-01
 
