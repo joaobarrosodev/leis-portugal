@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+## Princípios reguladores de instrumentos para a criação do espaço europeu de ensino superior
+
 ### Capítulo I — Objecto, âmbito e conceitos
 
 [Artigo 1.º — Objecto](artigo-0001.md)
@@ -16,7 +18,7 @@
 
 [Artigo 5.º — Número de créditos](artigo-0005.md)
 
-[Artigo 6.º — Trabalhos de dissertação e de tese](artigo-0006.md)
+[Artigo 6.º — Trabalhos de dissertação e outros](artigo-0006.md)
 
 [Artigo 7.º — Cursos ministrados em regime de tempo parcial](artigo-0007.md)
 
@@ -111,3 +113,5 @@
 [Artigo 43.º — Prazos](artigo-0043.md)
 
 [Artigo 44.º — Norma revogatória](artigo-0044.md)
+
+[Assinatura](assinatura.md)
