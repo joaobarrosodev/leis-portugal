@@ -13,3 +13,5 @@
 [Artigo 5.º — Registo](artigo-0005.md)
 
 [Artigo 6.º — Diploma conjunto](artigo-0006.md)
+
+[Assinatura](assinatura.md)
