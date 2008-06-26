@@ -1,0 +1,3 @@
+###### Artigo 4.º — Nomeação
+
+Para efeitos de aplicação do disposto no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, e nos termos dos mesmos diplomas legais, é nomeada como entidade coordenadora nacional do processo de atribuição de faixas horárias e como facilitador a ANA, Aeroportos de Portugal, S. A.
