@@ -6,8 +6,10 @@ a) Creditam nos seus ciclos de estudos a formação realizada no âmbito de outr
 
 b) Creditam nos seus ciclos de estudos a formação realizada no âmbito dos cursos de especialização tecnológica nos termos fixados pelo respectivo diploma;
 
-c) Reconhecem, através da atribuição de créditos, a experiência profissional e a formação pós-secundária.
+c) Reconhecem, através da atribuição de créditos, a experiência profissional e outra formação não abrangida pelas alíneas anteriores.
 
 2 - A creditação tem em consideração o nível dos créditos e a área científica onde foram obtidos.
 
 3 - Os procedimentos a adoptar para a creditação são fixados pelos órgãos legal e estatutariamente competentes dos estabelecimentos de ensino superior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26

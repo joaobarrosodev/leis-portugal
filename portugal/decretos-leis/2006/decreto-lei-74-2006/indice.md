@@ -114,11 +114,17 @@
 
 [Artigo 46.º — Inscrição em unidades curriculares de ciclos de estudos subsequentes](artigo-0046.md)
 
+[Artigo 46.º-A — Inscrição em unidades curriculares](artigo-0046-a.md)
+
+[Artigo 46.º-B — Estágios profissionais](artigo-0046-b.md)
+
+[Artigo 46.º-C — Estudantes em regime de tempo parcial](artigo-0046-c.md)
+
 [Artigo 47.º — Professores recrutados através de concursos de provas públicas no âmbito do ensino politécnico](artigo-0047.md)
 
 [Artigo 48.º — Regras aplicáveis ao funcionamento dos júris](artigo-0048.md)
 
-[Artigo 49.º — Cartas e diplomas](artigo-0049.md)
+[Artigo 49.º — Registo de graus e diplomas, certidões e cartas](artigo-0049.md)
 
 [Artigo 50.º — Depósito legal](artigo-0050.md)
 
@@ -166,6 +172,12 @@
 
 [Artigo 66.º — Transição curricular](artigo-0066.md)
 
+### Capítulo v — Concretização do Processo de Bolonha
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26
+
+[Artigo 66.º-A — Relatório de concretização do Processo de Bolonha](artigo-0066-a.md)
+
 ## Título V — Novos ciclos de estudos
 
 ### Capítulo I — Disposições gerais
@@ -184,9 +196,11 @@
 
 [Artigo 72.º — Decisão sobre os pedidos de autorização de funcionamento](artigo-0072.md)
 
-[Artigo 73.º — Publicação](artigo-0073.md)
+[Artigo 73.º — Notificação e publicação](artigo-0073.md)
 
 [Artigo 74.º — Cancelamento da autorização de funcionamento](artigo-0074.md)
+
+[Artigo 74.º-A — Prazos](artigo-0074-a.md)
 
 ## Título VI — Alterações
 
@@ -194,13 +208,13 @@
 
 [Artigo 76.º — Regime aplicável às alterações](artigo-0076.md)
 
-[Artigo 77.º — Registo das alterações](artigo-0077.md)
+[Artigo 77.º — Início de funcionamento](artigo-0077.md)
 
 [Artigo 78.º — Instrução dos processos de alteração](artigo-0078.md)
 
 [Artigo 79.º — Decisão sobre os processos de alteração](artigo-0079.md)
 
-[Artigo 80.º — Notificação e publicação do despacho de alteração](artigo-0080.md)
+[Artigo 80.º — Publicação das alterações](artigo-0080.md)
 
 ## Título VII — Normas finais e transitórias
 
@@ -213,3 +227,5 @@
 [Artigo 84.º — Norma revogatória](artigo-0084.md)
 
 [Artigo 85.º — Entrada em vigor](artigo-0085.md)
+
+[Assinatura](assinatura.md)

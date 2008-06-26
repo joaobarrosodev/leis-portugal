@@ -1,9 +1,5 @@
-###### Artigo 80.º — Notificação e publicação do despacho de alteração
+###### Artigo 80.º — Publicação das alterações
 
-1 - O despacho de deferimento do registo é notificado por escrito à entidade requerente.
+A publicação das alterações deve mencionar expressamente a data de comunicação das mesmas à Direcção-Geral do Ensino Superior.
 
-2 - Recebida a notificação do deferimento, ou tendo ocorrido deferimento tácito nos termos do n.º 4 do artigo anterior, a entidade requerente procede à publicação da alteração na 2.ª série do Diário da República, que não lhe pode ser recusada ou adiada.
-
-3 - O início de funcionamento de alterações sem o seu prévio registo determina o indeferimento do pedido.
-
-4 - O ensino ministrado nos termos do número anterior não é passível de reconhecimento ou equivalência.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26

@@ -2,4 +2,8 @@
 
 1 - Os ciclos de estudos em funcionamento quando do início da actividade da agência de acreditação são objecto do procedimento de acreditação.
 
-2 - O procedimento a que se refere o número anterior é realizado até ao final do ano lectivo de 2009-2010.
+2 - O procedimento a que se refere o número anterior é realizado até ao final do ano lectivo de 2010-2011.»
+
+2 - A epígrafe do capítulo ii do título v passa a ser «Regime transitório de autorização de funcionamento de novos ciclos de estudos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26

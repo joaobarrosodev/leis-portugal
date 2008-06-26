@@ -16,6 +16,10 @@ f) Regime de prescrição do direito à inscrição, tendo em consideração, no
 
 g) Coeficientes de ponderação e procedimentos para o cálculo da classificação final;
 
-h) Prazos de emissão da carta de curso e suas certidões e do suplemento ao diploma;
+h) Elementos que constam obrigatoriamente dos diplomas e cartas de curso;
 
-i) Processo de acompanhamento pelos órgãos pedagógico e científico.
+i) Prazo de emissão do diploma, da carta de curso e do suplemento ao diploma;
+
+j) Processo de acompanhamento pelos órgãos pedagógico e científico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26

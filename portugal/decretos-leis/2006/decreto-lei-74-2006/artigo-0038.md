@@ -22,6 +22,10 @@ i) Regras sobre as provas de defesa da tese;
 
 j) Processo de atribuição da qualificação final;
 
-l) Prazos de emissão da carta doutoral e suas certidões e do suplemento ao diploma;
+l) Elementos que constam obrigatoriamente dos diplomas e cartas doutorais;
 
-m) Processo de acompanhamento pelos órgãos pedagógico e científico.
+m) Prazo de emissão do diploma, da carta doutoral e do suplemento ao diploma;
+
+n) Processo de acompanhamento pelos órgãos pedagógico e científico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 107/2008 - Diário da República n.º 121/2008, Série I de 2008-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2008-456200), em vigor a partir de 2008-06-26
