@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-06-06 | Regulamento (CE) n.° 1093/2001 da Comissão, de 1 de Junho de 2001 |
+| 2008-06-27 | leis-portugal (ato por identificar) |
