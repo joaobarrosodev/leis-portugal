@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-02-06 | Regulamento (CE) n.° 245/2001 da Comissão, de 5 de Fevereiro de 2001 |
+| 2008-06-27 | leis-portugal (ato por identificar) |
