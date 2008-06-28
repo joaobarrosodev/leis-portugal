@@ -33,3 +33,5 @@
 [Artigo 15.º — Avaliação da execução do diploma](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
