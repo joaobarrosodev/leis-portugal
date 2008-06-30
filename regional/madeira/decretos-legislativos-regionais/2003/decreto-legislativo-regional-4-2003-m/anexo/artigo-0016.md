@@ -1,9 +1,13 @@
 ###### Artigo 16.º — Contratação de serviços
 
-1 - A secretaria do Governo Regional com tutela na área da saúde pode celebrar contratos e convenções com pessoas privadas, singulares ou colectivas, que visem a prestação de cuidados de saúde, com fins de promoção da saúde, de prevenção, de diagnóstico e terapêutica da doença e de reabilitação, destinados aos utentes do Serviço Regional de Saúde.
+1 - A Secretaria Regional dos Assuntos Sociais e o Instituto de Administração da Saúde e Assuntos Sociais IP-RAM podem celebrar contratos ou convenções com entidades privadas, com ou sem fins lucrativos e profissionais em regime liberal, para a prestação de cuidados de saúde aos utentes do Serviço Regional de Saúde.
 
 2 - Os prestadores a que se refere o número anterior são integrados na rede regional de prestação de cuidados de saúde.
 
 3 - O recurso aos serviços prestados através de contratos não pode pôr em causa o racional aproveitamento da capacidade instalada no sector público, nem prejudicar a garantia de acessibilidade.
 
 4 - O clausulado tipo dos contratos a celebrar é definido por portaria do membro do Governo Regional responsável pela área da saúde.
+
+5 - As normas do Serviço Regional de Saúde vinculam as entidades e os profissionais que celebrem contratos ou convenções, nos termos do n.º 1, ficando estes obrigados a cumprir as orientações emitidas por aquelas entidades públicas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

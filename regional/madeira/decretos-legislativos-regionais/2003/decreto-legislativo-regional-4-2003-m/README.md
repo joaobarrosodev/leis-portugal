@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-04-07 | Decreto Legislativo Regional n.º 4/2003/M |
+| 2008-06-30 | Decreto Legislativo Regional n.º 23/2008/M |
