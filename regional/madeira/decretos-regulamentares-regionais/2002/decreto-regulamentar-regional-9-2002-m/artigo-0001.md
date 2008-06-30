@@ -15,3 +15,5 @@ d) Promover e incentivar a realização de estudos relativos à problemática do
 e) Estabelecer a articulação com os órgãos e serviços nacionais e internacionais que intervêm na área da prevenção da droga e da toxicodependência;
 
 f) Proceder à recolha, tratamento e divulgação da informação e documentação técnico-científica na área da droga e da toxicodependência, nomeadamente relativa ao consumo de estupefacientes, substâncias psicotrópicas e precursores.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30

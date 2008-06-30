@@ -4,9 +4,13 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30
+
 [Artigo 1.º — Natureza e atribuições](artigo-0001.md)
 
 ### Capítulo II — Órgãos, serviços e competências
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30
 
 [Artigo 2.º — Órgãos e serviços](artigo-0002.md)
 
@@ -32,9 +36,13 @@
 
 ### Capítulo III — Do pessoal
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30
+
 [Artigo 13.º — Do pessoal](artigo-0013.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30
 
 [Artigo 14.º — Do regime financeiro](artigo-0014.md)
 

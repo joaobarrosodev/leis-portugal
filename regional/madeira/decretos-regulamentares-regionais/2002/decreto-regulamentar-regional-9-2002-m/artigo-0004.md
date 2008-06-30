@@ -53,3 +53,5 @@ a) Acompanhar a evolução do fenómeno da toxicodependência na Região Autóno
 b) Emitir pareceres e recomendações sobre matérias ligadas à problemática da droga e da toxicodependência, quer por iniciativa própria quer por solicitação do presidente.
 
 4 - O conselho consultivo reúne, ordinariamente, uma vez por semestre e, extraordinariamente, por convocação do presidente.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 22/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2008-449948), em vigor a partir de 2008-06-30
