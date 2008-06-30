@@ -1,37 +1,45 @@
-###### Artigo 15.º — Competência
+###### Artigo 15.º — Competências do conselho de administração
 
-1 - Compete ao conselho de administração, sem prejuízo dos poderes de tutela e das competências genéricas previstas na lei comercial, o exercício dos poderes de gestão que, por disposição expressa, não estejam reservados a outros órgãos do SRS e, em especial:
+1 - Sem prejuízo dos poderes de tutela e superintendência, compete ao conselho de administração garantir o cumprimento do objecto do SAÚDERAM, E. P. E., bem como o exercício de todos os poderes de gestão que não estejam reservados a outros órgãos, e em especial:
 
-a) Definir as directrizes que devem orientar a organização e o funcionamento do SRS;
+a) Propor os planos de acção anuais e plurianuais e respectivos orçamentos e assegurar a respectiva execução;
 
-b) Propor a estrutura dos serviços e aprovar a sua organização em centros de responsabilidade;
+b) Celebrar contratos-programa, externos e internos;
 
-c) Participar na elaboração e coordenar a concretização de programas de saúde;
+c) Definir as linhas de orientação a que devem obedecer a organização e o funcionamento do SAÚDERAM, E. P. E., nas áreas clínicas e não clínicas, propondo a criação de novos serviços, a sua extinção ou modificação;
 
-d) Celebrar contratos-programa;
+d) Decidir sobre a admissão e gestão do pessoal;
 
-e) Aprovar os planos de actividade e os orçamentos anuais e plurianuais;
+e) Apresentar os documentos de prestação de contas, nos termos da lei;
 
-f) Aprovar os documentos de prestação de contas;
+f) Autorizar a realização de trabalho extraordinário e de prevenção dos trabalhadores do SAÚDERAM, E. P. E., independentemente do seu estatuto, bem como autorizar o respectivo pagamento;
 
-g) Definir internamente as dotações de pessoal;
+g) Designar o pessoal para cargos de direcção e chefia;
 
-h) Designar os responsáveis pelos serviços e dos centros de responsabilidade;
+h) Aprovar o regulamento disciplinar dos trabalhadores e as condições de prestação e disciplina do trabalho;
 
-i) Aprovar as normas relativas ao pessoal e o respectivo estatuto;
+i) Aprovar e submeter a homologação do Secretário Regional dos Assuntos Sociais os regulamentos internos e fazer cumprir as disposições legais e regulamentares aplicáveis;
 
-j) Autorizar a admissão do pessoal, bem como exercer as competências atribuídas por lei aos órgãos máximos dos serviços e organismos da Administração Pública em matéria de pessoal sujeito ao estatuto da função pública;
+j) Decidir sobre a realização de ensaios clínicos e terapêuticos, ouvida a comissão de ética, sem prejuízo das disposições legais aplicáveis;
 
-l) Aprovar o regulamento interno do SRS, bem como outros regulamentos que não sejam da competência governamental;
+l) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelos serviços do SAÚDERAM, E. P. E., designadamente responsabilizando os diferentes sectores pela utilização dos meios postos à sua disposição e pelos resultados atingidos, nomeadamente em termos da qualidade dos serviços prestados;
 
-m) Celebrar convenções colectivas de trabalho;
+m) Tomar conhecimento e determinar as medidas adequadas sobre as queixas e reclamações apresentadas pelos utentes;
 
-n) Cobrar as receitas e realizar as despesas;
+n) Autorizar a aplicação de todas as modalidades de regimes de trabalho legalmente admissíveis;
 
-o) Acompanhar e avaliar sistematicamente a actividade desenvolvida pelo SRS, garantindo a gestão adequada e racional dos recursos;
+o) Exercer a competência em matéria disciplinar prevista na lei;
 
-p) Responsabilizar os diferentes serviços e centros de responsabilidade pela utilização dos meios postos à sua disposição, acompanhando e gerindo as respectivas contas correntes;
+p) Acompanhar a execução do orçamento, aplicando as medidas destinadas a corrigir os desvios em relação às previsões realizadas;
 
-q) Constituir mandatários com os poderes que entender convenientes.
+q) Assegurar a regularidade da cobrança das dívidas e autorizar a realização e o pagamento das despesas do SAÚDERAM, E. P. E.;
 
-2 - O conselho de administração ouvirá os órgãos de direcção técnica, o conselho técnico e as comissões de apoio técnico de acordo com as competências destes.
+r) Promover a cobrança das receitas e taxas provenientes da sua actividade;
+
+s) Tomar as providências necessárias à conservação do património afecto ao desenvolvimento da sua actividade e autorizar as despesas inerentes, previstas no plano de investimentos.
+
+2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém ainda as competências legalmente atribuídas aos titulares dos cargos de direcção superior de 1.º grau da administração regional autónoma relativamente aos funcionários e agentes em regime de direito público.
+
+3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direcção, definindo em acta os limites e as condições do seu exercício.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

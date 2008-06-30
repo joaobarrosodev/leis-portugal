@@ -1,19 +1,17 @@
-###### Artigo 4.º — Objectivos
+###### Artigo 4.º — Estabelecimentos
 
-1 - O SRS tem por finalidade proporcionar aos indivíduos, às famílias e aos grupos sociais um atendimento de qualidade, em tempo útil, com eficiência e humanidade.
+1 - São estabelecimentos do SAÚDERAM, E. P. E.:
 
-2 - O SRS visa, através da racionalização dos recursos existentes na Região Autónoma da Madeira, a melhoria do acesso dos cidadãos à prestação de cuidados, a obtenção de ganhos em saúde e, em especial:
+a) O Hospital da Cruz de Carvalho;
 
-a) Identificar as necessidades em saúde;
+b) O Hospital dos Marmeleiros;
 
-b) Facilitar o acesso aos serviços;
+c) O Centro Dr. Agostinho Cardoso;
 
-c) Contribuir para a melhoria da eficiência do desempenho dos prestadores;
+d) O Centro de Santiago;
 
-d) Contribuir para a racionalização e eficácia da distribuição dos recursos;
+e) Os centros de saúde locais e concelhios.
 
-e) Facilitar a afectação de recursos ao desenvolvimento de projectos comuns;
+2 - A estrutura dos centros de saúde locais e concelhios bem como a definição da respectiva área geográfica serão estabelecidas por portaria do Secretário Regional dos Assuntos Sociais, sob proposta do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, ouvido o conselho de administração do SAÚDERAM, E. P. E.
 
-f) Fomentar o conhecimento sobre tecnologias, gestão e financiamento dos serviços;
-
-g) Implementar e assegurar a coordenação de actividades de investigação e de formação.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

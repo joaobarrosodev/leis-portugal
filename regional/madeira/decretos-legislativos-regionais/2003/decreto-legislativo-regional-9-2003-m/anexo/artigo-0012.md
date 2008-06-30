@@ -1,5 +1,13 @@
-###### Artigo 12.º — Órgãos do SRS
+###### Artigo 12.º — Órgãos do SAÚDERAM, E. P. E.
 
-1 - São órgãos do SRS o conselho de administração, o conselho técnico, os órgãos de direcção técnica e o conselho fiscal.
+São órgãos do SAÚDERAM, E. P. E.:
 
-2 - São órgãos de direcção técnica o director clínico da área hospitalar, o director clínico da área dos cuidados de saúde primários e os enfermeiros-directores da área hospitalar e da área de cuidados de saúde primários.
+a) O conselho de administração;
+
+b) O fiscal único;
+
+c) O director clínico;
+
+d) O enfermeiro-director.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

@@ -1,11 +1,11 @@
 ###### Artigo 35.º — Regime
 
-1 - O pessoal a admitir pelo SRS rege-se pelas normas gerais aplicáveis ao contrato individual de trabalho, devendo o SRS ser parte em instrumentos de regulamentação colectiva de trabalho, sem prejuízo do disposto no n.º 2 do artigo 40.º
+1 - Os trabalhadores do SAÚDERAM, E. P. E., estão sujeitos ao regime do contrato de trabalho, de acordo com o Código do Trabalho, demais legislação laboral, normas imperativas sobre títulos profissionais, instrumentos de regulamentação colectiva de trabalho e regulamentos internos, sem prejuízo do disposto no artigo 40.º
 
-2 - Sem prejuízo da convenção colectiva de trabalho, os níveis remuneratórios, bem como eventuais incentivos financeiros ou outros, são fixados, anualmente, pelo conselho de administração em função de critérios objectivos de avaliação do desempenho e do mérito.
+2 - O disposto no número anterior aplica-se aos cargos de direcção e chefia não integrados em carreiras e aos de director clínico e enfermeiro-director.
 
-3 - Em casos excepcionais, para carreiras ou especialidades particularmente carenciadas, podem ser criados níveis remuneratórios específicos, nos moldes previstos no número anterior.
+3 - Exceptua-se do disposto no n.º 1 o pessoal em formação que seja ou venha a ser contratado para esse efeito, ao qual se aplica o contrato administrativo de provimento, nos termos da lei.
 
-4 - Exceptua-se do disposto no n.º 1 o pessoal em formação que seja ou venha a ser contratado para esse fim, ao qual se aplica o contrato administrativo de provimento.
+4 - As habilitações e qualificações para admissão de pessoal correspondem às do Serviço Nacional de Saúde e os processos de recrutamento devem assentar na adequação dos profissionais às funções a desenvolver e assegurar os princípios da igualdade de oportunidades, da imparcialidade, da boa fé e da não discriminação, bem como da publicidade.
 
-5 - As habilitações e qualificações para admissão de pessoal correspondem às do Serviço Nacional de Saúde.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

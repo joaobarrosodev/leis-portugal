@@ -1,5 +1,11 @@
-###### Artigo 16.º — Funcionamento
+###### Artigo 16.º — Funcionamento do conselho de administração
 
-1 - O conselho de administração reunirá semanalmente, e as suas deliberações serão tomadas por maioria simples e constarão de acta, tendo o presidente voto de qualidade.
+1 - O conselho de administração reúne, pelo menos, semanalmente e ainda, sempre que convocado pelo presidente ou por solicitação de dois dos seus membros ou do fiscal único.
 
-2 - As demais regras de funcionamento do conselho de administração são definidas em regulamento próprio, o qual deve incluir a previsão da substituição dos seus membros em situações de falta ou impedimento.
+2 - As regras de funcionamento do conselho de administração são fixadas pelo próprio conselho e constam de regulamento interno.
+
+3 - Das reuniões do conselho de administração devem ser lavradas actas, a aprovar na reunião seguinte.
+
+4 - O SAÚDERAM, E. P. E., obriga-se pela assinatura, com indicação da qualidade, de dois membros do conselho de administração ou de quem esteja legitimado para o efeito, nos termos do n.º 3 do artigo 15.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

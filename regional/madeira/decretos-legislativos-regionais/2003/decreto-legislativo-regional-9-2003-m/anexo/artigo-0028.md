@@ -1,7 +1,7 @@
 ###### Artigo 28.º — Património
 
-1 - O património próprio do SRS é constituído pelos bens e direitos por si adquiridos a qualquer título.
+1 - O património próprio do SAÚDERAM, E. P. E., é constituído pelos bens e direitos por si adquiridos a qualquer título.
 
-2 - O SRS pode administrar e dispor dos bens que integram o seu património, com as limitações constantes do presente diploma e da demais legislação aplicável.
+2 - O SAÚDERAM, E. P. E., pode dispor dos bens que integram o seu património, nos termos do presente diploma e da demais legislação aplicável.
 
-3 - Os bens imóveis que à data da entrada em vigor do presente diploma sejam propriedade do Centro Hospitalar do Funchal e do Centro Regional de Saúde passam a constituir propriedade da Região Autónoma da Madeira, ficando afectos ao SRS para satisfação das necessidades colectivas.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

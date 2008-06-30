@@ -1,8 +1,8 @@
 ###### Artigo 36.º — Mobilidade
 
-1 - Aos funcionários e agentes da Administração Pública que pretendam prestar serviço no SRS é aplicável o disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
+1 - Os funcionários e agentes da Administração Pública podem ser contratados para prestar serviço no SAÚDERAM, E. P. E., nos termos do disposto nos artigos 21.º e 22.º do Estatuto do Serviço Nacional de Saúde, sendo-lhes assegurada durante a licença sem vencimento:
 
-a) A contagem, na categoria de origem, do tempo de serviço prestado no SRS;
+a) A contagem, na categoria de origem, do tempo de serviço prestado no SAÚDERAM, E. P. E.;
 
 b) A opção pela manutenção do regime de protecção social da função pública, incidindo os descontos sobre o montante da remuneração efectivamente auferida.
 
@@ -13,3 +13,5 @@ a) Tratando-se de funcionário, a integração no quadro de origem ou, caso o se
 b) No caso de agente, a retoma do contrato administrativo de provimento que o vinculou ao serviço de origem ou, caso este do mesmo não careça, a colocação noutro estabelecimento mais carenciado.
 
 3 - O direito à integração do funcionário ou agente previsto no número anterior deve ser assegurado pela Administração, no prazo máximo de três meses contados a partir da data da apresentação do pedido de cessação da licença sem vencimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

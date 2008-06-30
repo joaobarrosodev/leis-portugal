@@ -1,3 +1,7 @@
-###### Artigo 7.º — Actividade
+###### Artigo 7.º — Financiamento e controlo financeiro
 
-A actividade do SRS necessária ao exercício das suas atribuições será orientada para a prossecução do objectivo definido no artigo 4.º e desenvolvida de modo integrado, atenta a sua organização interna e demais entidades prestadoras de cuidados de saúde, com base em contratos-programa por ele propostos e aprovados pelo membro do Governo Regional com tutela da área da saúde, com respeito pelas linhas orientadoras definidas nos planos estratégicos da política de saúde regionais ou nacionais aplicáveis à Região Autónoma da Madeira.
+1 - O SAÚDERAM, E. P. E., é financiado pelo Orçamento da Região Autónoma da Madeira, nos termos da base xxxiii, conjugada com a base viii, da Lei de Bases da Saúde.
+
+2 - O pagamento dos actos e actividades do SAÚDERAM, E. P. E., é feito através de contratos-programa a celebrar com a Secretaria Regional dos Assuntos Sociais, nos quais se estabelecem os objectivos e metas qualitativas e quantitativas, sua calendarização, os meios e os instrumentos para os prosseguir, designadamente de investimento, os indicadores para avaliação do desempenho dos serviços e do nível de satisfação dos utentes e as demais obrigações assumida pelas partes, tendo como referencial os preços praticados no mercado para os diversos actos clínicos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

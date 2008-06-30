@@ -1,27 +1,39 @@
-###### Artigo 5.º — Tutela
+###### Artigo 5.º — Superintendência e tutela
 
-1 - O SRS está sujeito à tutela do membro do Governo Regional responsável pela área da saúde, a quem compete, designadamente:
+1 - Compete ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de superintendência:
 
-a) Definir as normas e os critérios de actuação do SRS;
+a) Definir e aprovar os objectivos e estratégias do SAÚDERAM, E. P. E.;
 
-b) Definir as linhas orientadoras a que deve obedecer a preparação dos planos de actividade e dos orçamentos;
+b) Orientar a actividade e emitir recomendações e directivas para prossecução das atribuições do SAÚDERAM, E. P. E., designadamente nos seus aspectos transversais e comuns;
 
-c) Avaliar a qualidade dos resultados obtidos nos cuidados prestados à população, aferida pela eficiência na gestão dos recursos e na contribuição para a melhoria da qualidade dos cuidados prestados;
+c) Definir normas de organização e de actuação dos serviços e estabelecimentos do SAÚDERAM, E. P. E.;
 
-d) Exigir todas as informações julgadas necessárias ao acompanhamento da actividade do SRS, bem como determinar auditorias e inspecções ao seu funcionamento;
+d) Homologar os regulamentos internos do SAÚDERAM, E. P. E.;
 
-e) Homologar o regulamento interno do SRS.
+e) Exigir todas as informações julgadas necessárias ao acompanhamento da actividade do SAÚDERAM, E. P. E.
 
-2 - Aos membros do Governo responsáveis pelas áreas da saúde e das finanças compete a tutela de natureza económica e financeira do SRS, que compreende os poderes de:
+2 - O Secretário Regional dos Assuntos Sociais pode delegar os poderes referidos no número anterior no presidente do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM.
 
-a) Aprovar os planos de actividade e financeiros de natureza plurianual;
+3 - Compete ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela, determinar a realização de auditorias e inspecções ao funcionamento do SAÚDERAM, E. P. E., através do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM e da Inspecção Regional da Saúde e Assuntos Sociais.
 
-b) Aprovar os planos de actividade e os orçamentos de exploração e de investimento anuais, bem como as respectivas actualizações;
+4 - Compete ainda ao Secretário Regional dos Assuntos Sociais, no exercício de poderes de tutela sobre o SAÚDERAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM, praticar os actos, cuja competência lhe esteja reservada nos termos da lei, relativamente aos funcionários e agentes da Administração Pública, sem prejuízo do disposto no artigo 15.º do presente diploma.
 
-c) Aprovar os documentos de prestação de contas;
+5 - Compete ao Secretário Regional dos Assuntos Sociais e ao Secretário Regional do Plano e Finanças o exercício dos seguintes poderes de tutela sobre o SAÚDERAM, E. P. E., mediante parecer do Instituto de Administração da Saúde e Assuntos Sociais IP-RAM:
 
-d) Aprovar as tabelas de preços a cobrar nos casos previstos na lei;
+a) Aprovar os planos de actividades e os orçamentos;
 
-e) Autorizar a aquisição e venda de bens imóveis, precedendo parecer favorável do conselho fiscal, quando as verbas globais correspondentes não estejam previstas nos orçamentos aprovados;
+b) Aprovar os documentos de prestação de contas;
 
-f) Autorizar a contracção de empréstimos, precedendo parecer favorável do conselho fiscal.
+c) Autorizar a aquisição e venda de bens imóveis, bem como a sua oneração, mediante parecer prévio do fiscal único;
+
+d) Determinar os aumentos e reduções de capital;
+
+e) Autorizar a realização de investimentos, quando as verbas globais correspondentes não estejam previstas nos orçamentos aprovados e sejam de valor superior a 2 % do capital estatutário, mediante parecer do fiscal único;
+
+f) Autorizar a contracção de empréstimos de valor, individual ou acumulado, igual ou superior a 10 % do capital estatutário;
+
+g) Autorizar cedências de exploração de serviços, nos termos da lei;
+
+h) Autorizar os demais actos que, nos termos da legislação aplicável, necessitem de aprovação tutelar.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

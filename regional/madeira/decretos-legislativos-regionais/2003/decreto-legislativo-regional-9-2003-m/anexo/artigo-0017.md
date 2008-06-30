@@ -1,7 +1,19 @@
-###### Artigo 17.º — Exoneração
+###### Artigo 17.º — Demissão
 
-1 - Os membros do conselho de administração podem ser livremente exonerados com fundamento em mera conveniência de serviço, mediante indemnização de valor correspondente aos ordenados vincendos até ao termo do mandato, mas nunca superior ao vencimento anual, ao qual será deduzido o montante do vencimento do lugar de origem que os respectivos membros tenham direito a reocupar.
+1 - Os membros do conselho de administração podem ser demitidos, nos termos da lei, quando lhes seja individualmente imputável uma das seguintes situações:
 
-2 - A exoneração pode ainda fundamentar-se em falta de observância da lei ou dos regulamentos ou na violação grave dos deveres de gestor.
+a) A avaliação do desempenho seja negativa, nos termos da lei;
 
-3 - A exoneração prevista no número anterior é precedida de audiência do interessado, mas sem dependência de qualquer processo e sem que haja lugar a indemnização.
+b) A violação grave, por acção ou omissão, da lei ou dos estatutos do SAÚDERAM, E. P. E.;
+
+c) A violação das regras sobre incompatibilidades e impedimentos;
+
+d) A violação do dever de sigilo profissional.
+
+2 - A demissão requer audiência prévia do membro do conselho de administração, é devidamente fundamentada e implica a cessação do mandato, não havendo lugar a qualquer indemnização pela cessação de funções.
+
+3 - Os membros do conselho de administração podem também ser demitidos, a todo o tempo, nos termos da lei, independentemente dos fundamentos a que se refere o n.º 1.
+
+4 - A demissão nos termos do número anterior confere ao gestor o direito a uma indemnização correspondente ao vencimento de base que auferiria até final do respectivo mandato, com o limite de um ano, à qual será deduzida o montante do vencimento do lugar de origem que aquele tenha direito a reocupar, nos termos da lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

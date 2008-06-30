@@ -16,49 +16,49 @@
 
 [Artigo 1.º — Natureza e regime](anexo/artigo-0001.md)
 
-[Artigo 2.º — Denominação e capital estatutário](anexo/artigo-0002.md)
+[Artigo 2.º — Denominação, sede e capital estatutário](anexo/artigo-0002.md)
 
-[Artigo 3.º — Atribuições](anexo/artigo-0003.md)
+[Artigo 3.º — Objecto e atribuições](anexo/artigo-0003.md)
 
-[Artigo 4.º — Objectivos](anexo/artigo-0004.md)
+[Artigo 4.º — Estabelecimentos](anexo/artigo-0004.md)
 
-[Artigo 5.º — Tutela](anexo/artigo-0005.md)
+[Artigo 5.º — Superintendência e tutela](anexo/artigo-0005.md)
 
-[Artigo 6.º — Responsabilidade civil, penal e disciplinar](anexo/artigo-0006.md)
+[Artigo 6.º — Actividade](anexo/artigo-0006.md)
 
 ### Capítulo II — Princípios de organização
 
-[Artigo 7.º — Actividade](anexo/artigo-0007.md)
+[Artigo 7.º — Financiamento e controlo financeiro](anexo/artigo-0007.md)
 
 [Artigo 8.º — Estrutura da prestação de cuidados](anexo/artigo-0008.md)
 
-[Artigo 9.º — Centros de custos e de responsabilidade](anexo/artigo-0009.md)
+[Artigo 9.º — Organização](anexo/artigo-0009.md)
 
 [Artigo 10.º — Formação](anexo/artigo-0010.md)
 
-[Artigo 11.º — Regulamento interno](anexo/artigo-0011.md)
+[Artigo 11.º — Regulamentos internos](anexo/artigo-0011.md)
 
 ### Capítulo III — Órgãos e competências
 
 #### Secção I — Estrutura
 
-[Artigo 12.º — Órgãos do SRS](anexo/artigo-0012.md)
+[Artigo 12.º — Órgãos do SAÚDERAM, E. P. E.](anexo/artigo-0012.md)
 
 [Artigo 13.º — Comissões de apoio técnico](anexo/artigo-0013.md)
 
 #### Secção II — Conselho de administração
 
-[Artigo 14.º — Composição](anexo/artigo-0014.md)
+[Artigo 14.º — Composição e mandato](anexo/artigo-0014.md)
 
-[Artigo 15.º — Competência](anexo/artigo-0015.md)
+[Artigo 15.º — Competências do conselho de administração](anexo/artigo-0015.md)
 
-[Artigo 16.º — Funcionamento](anexo/artigo-0016.md)
+[Artigo 16.º — Funcionamento do conselho de administração](anexo/artigo-0016.md)
 
-[Artigo 17.º — Exoneração](anexo/artigo-0017.md)
+[Artigo 17.º — Demissão](anexo/artigo-0017.md)
 
-[Artigo 18.º — Dissolução](anexo/artigo-0018.md)
+[Artigo 18.º — Dissolução e renúncia](anexo/artigo-0018.md)
 
-[Artigo 19.º — Estatuto de gestor público](anexo/artigo-0019.md)
+[Artigo 19.º — Estatuto dos membros do conselho de administração](anexo/artigo-0019.md)
 
 [Artigo 20.º — Presidente do conselho de administração](anexo/artigo-0020.md)
 
@@ -68,17 +68,17 @@
 
 #### Secção IV — Órgãos de direcção técnica
 
-[Artigo 22.º — Directores clínicos](anexo/artigo-0022.md)
+[Artigo 22.º — Director clínico](anexo/artigo-0022.md)
 
-[Artigo 23.º — Enfermeiros-directores](anexo/artigo-0023.md)
+[Artigo 23.º — Enfermeiro-director](anexo/artigo-0023.md)
 
 [Artigo 24.º — Comissão de serviço](anexo/artigo-0024.md)
 
 #### Secção V — Órgão de fiscalização
 
-[Artigo 25.º — Composição do conselho fiscal](anexo/artigo-0025.md)
+[Artigo 25.º — Fiscal único](anexo/artigo-0025.md)
 
-[Artigo 26.º — Competência](anexo/artigo-0026.md)
+[Artigo 26.º — Competências](anexo/artigo-0026.md)
 
 ### Capítulo IV — Gestão patrimonial e financeira
 
@@ -86,13 +86,13 @@
 
 [Artigo 28.º — Património](anexo/artigo-0028.md)
 
-[Artigo 29.º — Instrumentos de gestão](anexo/artigo-0029.md)
+[Artigo 29.º — Instrumentos de gestão previsional](anexo/artigo-0029.md)
 
-[Artigo 30.º — Datas de apresentação](anexo/artigo-0030.md)
+[Artigo 30.º — Controlo financeiro](anexo/artigo-0030.md)
 
 [Artigo 31.º — Autonomia financeira](anexo/artigo-0031.md)
 
-[Artigo 32.º — Contratação de bens e serviços](anexo/artigo-0032.md)
+[Artigo 32.º — Aquisição de bens e serviços](anexo/artigo-0032.md)
 
 [Artigo 33.º — Contabilidade](anexo/artigo-0033.md)
 
@@ -112,7 +112,7 @@
 
 [Artigo 39.º — Regime transitório aplicável aos contratos individuais de trabalho](anexo/artigo-0039.md)
 
-[Artigo 40.º — Centro Hospitalar do Funchal e Centro Regional de Saúde](anexo/artigo-0040.md)
+[Artigo 40.º — Pessoal em regime de direito público](anexo/artigo-0040.md)
 
 [Artigo 41.º — Comissão de serviço](anexo/artigo-0041.md)
 

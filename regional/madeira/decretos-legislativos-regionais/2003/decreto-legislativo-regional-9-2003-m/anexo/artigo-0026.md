@@ -1,29 +1,29 @@
-###### Artigo 26.º — Competência
+###### Artigo 26.º — Competências
 
-1 - Sem prejuízo das competências genéricas previstas na lei comercial, compete ao conselho fiscal do SRS velar pelo cumprimento das normas estatuídas, legais, regulamentares e contratuais a que estiver sujeito o SRS e, designadamente:
+1 - O fiscal único tem as competências, os poderes e os deveres estabelecidos na lei e no presente diploma.
 
-a) Examinar periodicamente a contabilidade e seguir, através de informações fornecidas pelos serviços, a sua evolução;
+2 - Compete, em especial, ao fiscal único:
 
-b) Acompanhar a execução dos planos de actividade e financeiros;
+a) Verificar a regularidade dos livros, registos contabilísticos e documentos que lhe servem de suporte;
 
-c) Determinar a execução de verificações e conferências para o apuramento da coincidência entre os valores contabilísticos e os patrimoniais;
+b) Dar parecer sobre o relatório de gestão do exercício e certificar as contas;
 
-d) Pronunciar-se sobre os critérios de avaliação de bens, de amortizações e reintegrações, de constituição de provisões, reservas e fundos e de determinação de resultados;
+c) Acompanhar com regularidade a gestão através de balancetes e mapas demonstrativos da execução orçamental;
 
-e) Verificar a exactidão do balanço, da demonstração de resultados e da conta de exploração e emitir parecer sobre eles, bem como sobre o relatório anual;
+d) Manter o conselho de administração informado sobre os resultados das verificações e dos exames a que proceda;
 
-f) Preparar relatórios trimestrais e anuais, a remeter aos membros do Governo com a tutela das pastas da saúde e das finanças;
+e) Propor a realização de auditorias externas, quando tal se mostre necessário ou conveniente;
 
-g) Levar ao conhecimento das autoridades competentes as irregularidades da gestão;
+f) Pronunciar-se sobre qualquer outro assunto em matéria de gestão económica e financeira que seja submetido à sua consideração pelo conselho de administração;
 
-h) Pronunciar-se sobre a legalidade e conveniência dos actos do conselho de administração nos casos em que a lei ou o regulamento do SRS exijam a sua concordância.
+g) Dar parecer sobre a aquisição, arrendamento, alienação e oneração de bens imóveis;
 
-2 - Para o exercício das suas competências, o conselho fiscal pode:
+h) Dar parecer sobre a realização de investimentos e a contracção de empréstimos;
 
-a) Requerer ao conselho de administração informações sobre a actividade do SRS;
+i) Elaborar relatórios da sua acção fiscalizadora, incluindo um relatório anual global;
 
-b) Propor ao conselho de administração auditorias externas sempre que entenda que os objectivos a alcançar não possam ser realizados por auditoria interna;
+j) Pronunciar-se sobre assuntos que lhe sejam submetidos pelo conselho de administração, pelo tribunal de contas e demais entidades, nos termos da lei;
 
-c) Obter de terceiros que tenham realizado operações com o SRS as informações convenientes para o esclarecimento das mesmas.
+l) Verificar se os critérios valorimétricos adoptados pelo SAÚDERAM, E. P. E., conduzem a uma correcta avaliação do património e dos resultados.
 
-3 - O presidente do conselho fiscal poderá, por solicitação própria ou do presidente do conselho de administração, assistir às reuniões deste órgão.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

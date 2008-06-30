@@ -1,27 +1,31 @@
-###### Artigo 23.º — Enfermeiros-directores
+###### Artigo 23.º — Enfermeiro-director
 
-1 - O enfermeiro-director da área hospitalar e o enfermeiro-director da área de cuidados de saúde primários são nomeados pelo membro do Governo com a tutela da área da saúde, de entre enfermeiros que trabalhem no SRS, sob proposta do presidente do conselho de administração.
+1 - O enfermeiro-director é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre enfermeiros que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete ao enfermeiro-director a direcção técnica da actividade de enfermagem na respectiva área dentro do SRS e, em especial:
+2 - Compete ao enfermeiro-director do SAÚDERAM, E. P. E., a coordenação técnica da actividade de enfermagem desta entidade, velando pela sua qualidade, designadamente:
 
-a) Orientar e coordenar a enfermagem dos serviços, velando pela correcção e pela qualidade técnica e humana dos cuidados prestados;
+a) Coordenar a elaboração dos planos de acção de enfermagem apresentados pelos vários serviços a integrar no plano de acção global do SAÚDERAM, E. P. E.;
 
-b) Participar no processo de admissão de pessoal de enfermagem de acordo com o que se encontrar previsto no regime da respectiva carreira ou dar parecer sobre a contratação do mesmo;
+b) Colaborar com o director clínico na compatibilização dos planos de acção dos diferentes serviços de acção médica;
 
-c) Contribuir para a definição das políticas ou directivas de formação e investigação em enfermagem;
+c) Contribuir para a definição das políticas ou directivas de formação e investigação e velar pela constante actualização dos enfermeiros;
 
-d) Assegurar uma adequada gestão dos profissionais de enfermagem disponíveis;
+d) Definir padrões de cuidados de enfermagem e indicadores de avaliação dos cuidados de enfermagem prestados;
 
-e) Afectar e garantir a mobilidade do pessoal de enfermagem, por conveniência de serviço ou a seu pedido, considerando o interesse do pessoal e o resultado da audição dos responsáveis dos serviços envolvidos;
+e) Elaborar propostas referentes à gestão do pessoal de enfermagem, designadamente participar no processo de admissão e de mobilidade dos enfermeiros;
 
-f) Promover a avaliação, a actualização e a valorização profissional do pessoal de enfermagem;
+f) Promover e acompanhar o processo de avaliação do pessoal de enfermagem;
 
-g) Colaborar com o respectivo director clínico na compatibilização dos planos de acção dos diversos serviços de acção médica;
+g) Propor a criação de um sistema efectivo de classificação de utentes para determinar as necessidades em cuidados de enfermagem e zelar pela sua manutenção, bem como a utilização do ratio de enfermeiro de família para afectação de recursos de enfermagem;
 
-h) Garantir actuações correctas, do ponto de vista técnico, ético e deontológico, num quadro de desenvolvimento qualitativo e quantitativo da actividade de enfermagem;
+h) Elaborar estudos para determinação de custos e benefícios no âmbito dos cuidados de enfermagem;
 
-i) Exercer as demais competências que lhe sejam determinadas por lei ou regulamento.
+i) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exercício da actividade de enfermagem, designadamente de índole técnica e deontológica e de formação dos enfermeiros.
 
-3 - Os enfermeiros-directores respondem perante o conselho de administração pela qualidade da assistência prestada, dentro das regras de boa prática de enfermagem e melhor gestão de recursos, nas respectivas áreas.
+3 - O enfermeiro-director responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
 
-4 - Os enfermeiros-directores podem ser coadjuvados por adjuntos, nos termos a fixar em regulamento interno.
+4 - O enfermeiro-director cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+
+5 - O enfermeiro-director será coadjuvado por adjuntos, em termos a definir em regulamento interno.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

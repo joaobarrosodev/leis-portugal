@@ -1,31 +1,37 @@
-###### Artigo 22.º — Directores clínicos
+###### Artigo 22.º — Director clínico
 
-1 - O director clínico da área hospitalar e o director clínico da área de cuidados de saúde primários são nomeados pelo membro do Governo com a tutela da área da saúde, sob proposta do presidente do conselho de administração do SRS, respectivamente de entre médicos da carreira médica hospitalar e de entre médicos da carreira médica de clínica geral que trabalhem no SRS.
+1 - O director clínico é designado por despacho do Secretário Regional dos Assuntos Sociais, sob proposta do presidente do conselho de administração do SAÚDERAM, E. P. E., em comissão de serviço, por um período de três anos, nos termos do artigo 35.º, n.º 2, de entre médicos que trabalhem nesta entidade pública empresarial, de reconhecido mérito, experiência profissional e perfil adequado.
 
-2 - Compete aos directores clínicos a direcção técnica da actividade clínica das respectivas áreas do SRS e, em especial:
+2 - Compete ao director clínico a direcção da produção clínica do SAÚDERAM, E. P. E., que compreende a coordenação da assistência prestada aos doentes e a qualidade, correcção e prontidão dos cuidados de saúde prestados, designadamente:
 
-a) Coordenar toda a assistência prestada aos doentes;
+a) Coordenar a elaboração dos planos de acção apresentados pelos vários serviços e departamentos de acção médica a integrar no plano de acção global do SAÚDERAM, E. P. E.;
 
-b) Assegurar o funcionamento harmónico dos serviços de assistência;
+b) Assegurar uma integração adequada da actividade clínica dos departamentos e serviços, designadamente através de uma utilização não compartimentada da capacidade instalada;
 
-c) Garantir a correcção e prontidão dos cuidados de saúde prestados;
+c) Propor medidas necessárias à melhoria das estruturas organizativas, funcionais e físicas dos serviços de acção médica, dentro de parâmetros de eficiência e eficácia reconhecidos, que produzam os melhores resultados face às tecnologias disponíveis;
 
-d) Garantir actuações correctas, do ponto de vista técnico, ético e deontológico, num quadro de desenvolvimento qualitativo e quantitativo da actividade médica;
+d) Aprovar as orientações clínicas relativas à prescrição de medicamentos e meios complementares de diagnóstico e terapêutica, bem como os protocolos clínicos adequados às patologias mais frequentes, respondendo perante o conselho de administração pela sua adequação em termos de qualidade e de custo-benefício;
 
-e) Compatibilizar, do ponto de vista técnico, os planos de acção apresentados pelos vários serviços de acção médica, com vista à sua inscrição no plano de acção global dos serviços;
+e) Propor ao conselho de administração a realização, sempre que necessário, da avaliação externa do cumprimento das orientações clínicas e protocolos mencionados, em colaboração com a Ordem dos Médicos e instituições de ensino médico e sociedades científicas;
 
-f) Avaliar permanentemente o rendimento assistencial global dos serviços, identificando os eventuais pontos de estrangulamento, tomando ou propondo as medidas adequadas à sua resolução;
+f) Desenvolver a implementação de instrumentos de garantia de qualidade técnica dos cuidados de saúde;
 
-g) Fomentar a ligação, articulação e colaboração entre serviços de acção médica, em ordem a ser obtido o máximo de resultados dos recursos disponíveis;
+g) Decidir sobre conflitos de natureza técnica entre serviços de acção médica;
 
-h) Decidir os conflitos que surjam entre serviços de acção médica;
+h) Decidir as dúvidas que lhe sejam presentes sobre deontologia médica, desde que não seja possível o recurso, em tempo útil, à comissão de ética;
 
-i) Decidir as dúvidas que lhes sejam presentes sobre deontologia médica pelos médicos dos serviços;
+i) Participar na gestão do pessoal médico, designadamente nos processos de admissão e mobilidade interna, ouvidos os respectivos responsáveis pelos serviços;
 
-j) Exercer as demais competências que lhes sejam determinadas por lei ou regulamento.
+j) Velar pela constante actualização do pessoal médico;
 
-3 - Compete ainda aos directores clínicos propor ao conselho de administração a nomeação dos directores de departamento e de serviço, aos quais são reconhecidos, sem prejuízo das competências dos órgãos de administração, autonomia na organização do trabalho e os correspondentes poderes de direcção e disciplinar sobre todo o pessoal que integra o seu departamento ou serviço, independentemente da sua carreira ou categoria profissional, com a salvaguarda das competências técnica e científica atribuídas por lei a cada profissão.
+l) Acompanhar e avaliar sistematicamente outros aspectos relacionados com o exercício da medicina e com a formação dos médicos.
 
-4 - Os directores clínicos respondem perante o conselho de administração pela qualidade da assistência prestada, dentro das regras de boa prática médica e melhor gestão de recursos, nas respectivas áreas.
+3 - Compete ainda ao director clínico propor ao conselho de administração a nomeação dos directores de departamento e de serviços de acção médica.
 
-5 - Os directores clínicos podem ser coadjuvados por adjuntos, nos termos a fixar em regulamento interno.
+4 - O director clínico responde perante o conselho de administração pela qualidade da assistência prestada, dentro das regras da boa prática e da melhor gestão de recursos.
+
+5 - O director clínico cessa funções com a cessação de funções do presidente do conselho de administração do SAÚDERAM, E. P. E.
+
+6 - O director clínico será coadjuvado por adjuntos, em termos a definir em regulamento interno.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30

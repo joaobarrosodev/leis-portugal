@@ -1,7 +1,17 @@
-###### Artigo 29.º — Instrumentos de gestão
+###### Artigo 29.º — Instrumentos de gestão previsional
 
-A gestão patrimonial e financeira do SRS rege-se pelos seguintes instrumentos de gestão previsional:
+A gestão financeira e patrimonial do SAÚDERAM, E. P. E., rege-se, designadamente pelos seguintes instrumentos de gestão previsional:
 
-a) Programa anual, que inclui plano de actividades, orçamento financeiro ou de tesouraria, orçamento económico ou demonstração de resultados, balanço previsional, orçamento de investimento e outros documentos exigidos no plano oficial de contas em vigor para o sector da saúde;
+a) Planos plurianuais e anuais de actividades, de investimento e financeiros, com um horizonte de três anos;
 
-b) Programa de médio prazo, com um horizonte mínimo de três anos, que inclui os documentos referidos na alínea anterior adequados àquele prazo.
+b) Orçamento anual de investimento;
+
+c) Orçamento anual de exploração, desdobrado em orçamento de proveitos e orçamento de custos;
+
+d) Orçamento anual de tesouraria;
+
+e) Balanço previsional;
+
+f) Contratos-programa externos e internos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 23/2008/M - Diário da República n.º 119/2008, Série I de 2008-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2008-449933), em vigor a partir de 2008-06-30
