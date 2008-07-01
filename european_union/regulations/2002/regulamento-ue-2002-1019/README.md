@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-05-01 | M1 e mais 2 atos |
 | 2004-10-12 | REGULAMENTO (CE) N. o 1750/2004 |
 | 2006-07-11 | REGULAMENTO (CE) N. o 1044/2006 |
+| 2008-07-01 | REGULAMENTO (CE) N. o 632/2008 |
