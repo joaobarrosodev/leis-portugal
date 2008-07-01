@@ -26,6 +26,8 @@
 
 [Artigo 8.º — Agregado familiar](artigo-0008.md)
 
+[Artigo 8.º-A — Agregado monoparental](artigo-0008-a.md)
+
 [Artigo 9.º — Rendimentos de referência](artigo-0009.md)
 
 ### Capítulo II — Condições de atribuição das prestações
