@@ -8,9 +8,9 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente os art
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/c666d98a-9aeb-4a90-8c5b-d51e9b653ba6.0017.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/76d06058-b7f8-46af-b44d-8404c12a7620.0018.03/DOC_1#E0001)),
 
-(1) O Regulamento n.º 26 do Conselho, de 4 de Abril de 1962, relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos agrícolas ([^2^](http://publications.europa.eu/resource/cellar/c666d98a-9aeb-4a90-8c5b-d51e9b653ba6.0017.03/DOC_1#E0002)), foi alterado quanto à substância ([^3^](http://publications.europa.eu/resource/cellar/c666d98a-9aeb-4a90-8c5b-d51e9b653ba6.0017.03/DOC_1#E0003)). Deve proceder-se, por razões de clareza e racionalidade, à sua codificação.
+(1) O Regulamento n.º 26 do Conselho, de 4 de Abril de 1962, relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos agrícolas ([^2^](http://publications.europa.eu/resource/cellar/76d06058-b7f8-46af-b44d-8404c12a7620.0018.03/DOC_1#E0002)), foi alterado quanto à substância ([^3^](http://publications.europa.eu/resource/cellar/76d06058-b7f8-46af-b44d-8404c12a7620.0018.03/DOC_1#E0003)). Deve proceder-se, por razões de clareza e racionalidade, à sua codificação.
 
 (2) Resulta do artigo 36.º do Tratado que a aplicação das regras de concorrência previstas no Tratado à produção e ao comércio dos produtos agrícolas constitui um dos elementos da política agrícola comum. As disposições do presente regulamento deverão, por conseguinte, ser completadas tendo em conta o desenvolvimento desta política.
 
