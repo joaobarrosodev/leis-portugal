@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-01-11 | Regulamento (CE) n.° 47/2003 da Comissão, de 10 de Janeiro de 2003 |
 | 2005-01-06 | REGULAMENTO (CE) N. o 6/2005 DA COMISSÃO de 4 de Janeiro de 2005 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
