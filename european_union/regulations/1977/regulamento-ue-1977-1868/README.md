@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-08-17 | Regulamento (CEE) nº 1868/77 da Comissão, de 29 de Julho de 1977 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
