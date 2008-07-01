@@ -1,7 +1,0 @@
-###### Artigo 5º
-
-1. Os ovos para incubação utilizados para a protecção de pintos são marcados individualmente.
-
-2. Os ovos para incubação serão transportados em embalagens irrepreensivelmente limpas, que contenham exclusivamente ovos para incubação da mesma espécie, da mesma categoria e do mesmo tipo de aves de capoeira, provenientes de um único estabelecimento, e nas quais figure pelo menos a menção «œufs à couver», «broedeieren», «rugeæg», «Bruteier», «αυγά προς εκκόλαψιν», «huevos para incubar», «eggs for hatching», «uova da cova», «ovos para incubação», «munia haudottavasksi»,«kläckägg»[**►A2**](http://publications.europa.eu/resource/celex/12003T), «*násadová vejce*», «*haudemunad*», «*inkubējamas olas*», «*kiaušiniai perinimui*», «*keltetőtojás*», «*bajd tat-tifqis*», «*jaja wylęgowe*», «*valilna jajca*» ou «*násadové vajcia*»**◄**,[**►M7**](http://publications.europa.eu/resource/celex/32006R1791) «яйца за люпене», «ouă puse la incubat».**◄**
-
-[**►M3**](http://publications.europa.eu/resource/celex/31986R3494) 3.**◄** Para estarem de acordo com as disposições em vigor em certos países terceiros importadores, os ovos para incubação destinados à exportação e as suas embalagens podem incluir outras indicações para além das previstas pelo presente regulamento, desde que não haja risco de serem confundidas com estas últimas, nem com as previstas pelo Regulamento (CEE) nº 2772/75 e seus regulamentos de aplicação.
