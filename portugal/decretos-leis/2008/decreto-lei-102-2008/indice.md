@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Republicação](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tabela de correspondência do Código do IVA, a que se refere o n.º 1 do artigo 6.º](anexo-i/anexo.md)
 
 [Anexo II — Tabela de correspondência da lista i, anexa ao Código do IVA, a que se refere o n.º 2 do artigo 6.º](anexo-ii/anexo.md)

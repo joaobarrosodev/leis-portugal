@@ -6,11 +6,11 @@ a) Para as importações, transmissões de bens e prestações de serviços cons
 
 b) Para as importações, transmissões de bens e prestações de serviços constantes da lista ii anexa a este diploma, a taxa de 12 %;
 
-c) Para as restantes importações, transmissões de bens e prestações de serviços, a taxa de 21 %.
+c) Para as restantes importações, transmissões de bens e prestações de serviços, a taxa de 20 %.
 
 2 - Estão sujeitas à taxa a que se refere a alínea a) do n.º 1 as importações e transmissões de objectos de arte previstas em legislação especial.
 
-3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respectivamente, de 4 %, 8 % e 15 %, relativamente às operações que, de acordo com a legislação especial, se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira.
+3 - As taxas a que se referem as alíneas a), b) e c) do n.º 1 são, respectivamente, de 4 %, 8 % e 14 %, relativamente às operações que, de acordo com a legislação especial, se considerem efectuadas nas Regiões Autónomas dos Açores e da Madeira.
 
 4 - Nas transmissões de bens constituídos pelo agrupamento de várias mercadorias, formando um produto comercial distinto, aplicam-se as seguintes taxas:
 
@@ -27,3 +27,5 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 8 - Quando não isentas, ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objecto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 26-A/2008 - Diário da República n.º 123/2008, 1º Suplemento, Série I de 2008-06-27](https://diariodarepublica.pt/dr/detalhe/lei/26-a-2008-456872), em vigor a partir de 2008-07-01
