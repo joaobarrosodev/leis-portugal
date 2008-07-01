@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-01 | REGULAMENTO (CE) N. o 1782/2003 |
 | 2006-07-06 | REGULAMENTO (CE) N. o 953/2006 |
 | 2007-01-01 | ►A2 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
