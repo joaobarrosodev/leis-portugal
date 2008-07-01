@@ -1,9 +1,13 @@
-###### Artigo 12.º — Contra-ordenações
+###### Artigo 12.º — Classificação das contra-ordenações
 
-1 - Sem prejuízo da responsabilidade civil, criminal ou disciplinar, constitui contra-ordenação punível com coima de (euro) 1247 a (euro) 3741, se praticada por pessoas singulares, e de (euro) 2494 a (euro) 44892, se praticada por pessoas colectivas:
+1 - Constitui contra-ordenação ambiental grave:
 
-a) A elaboração de projectos acústicos em violação dos requisitos estabelecidos nos artigos 4.º a 9.º do presente Regulamento;
+a) A elaboração de projectos acústicos em violação dos requisitos estabelecidos nos artigos 5.º a 10.º-A do presente Regulamento;
 
-b) A execução de projectos acústicos e a construção de edifícios com violação dos requisitos acústicos respectivamente aplicáveis, estabelecidos nos artigos 4.º a 9.º do presente Regulamento.
+b) A execução de projectos acústicos e a construção de edifícios em violação dos requisitos acústicos respectivamente aplicáveis, estabelecidos nos artigos 5.º a 10.º-A do presente Regulamento.
 
-2 - A negligência é punível.
+2 - A tentativa e a negligência são puníveis.
+
+3 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática de infracções graves previstas no n.º 1, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2008 - Diário da República n.º 110/2008, Série I de 2008-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2008-449682), em vigor a partir de 2008-07-01

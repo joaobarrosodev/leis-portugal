@@ -2,24 +2,30 @@
 
 Para os efeitos do disposto no presente Regulamento, entende-se por:
 
-a) «Isolamento sonoro a sons de condução aérea, normalizado, D(índice 2 m, n)» - diferença entre o nível médio de pressão sonora exterior, medido a 2 m da fachada do edifício (L(índice 1,2) m), e o nível médio de pressão sonora medido no local de recepção (L(índice 2)), corrigido da influência da área de absorção sonora equivalente do compartimento receptor:
+a) «Tempo de reverberação, T» - intervalo de tempo necessário para que a energia volúmica do campo sonoro de um recinto fechado se reduza a um milionésio do seu valor inicial;
 
-D(índice 2 m, n) = L(índice 1,2 m) - L(índice 2) - 101 g (A/A(índice 0)) dB
+b) «Isolamento sonoro a sons de condução aérea, padronizado, D(índice 2 m, nT)» - diferença entre o nível médio de pressão sonora exterior, medido a 2 m da fachada do edifício (L(índice 1,2 m)), e o nível médio de pressão sonora medido no local de recepção (L(índice 2)), corrigido da influência das condições de reverberação do compartimento receptor, segundo a expressão:
 
-onde:
+D(índice 2 m , nT) = L(índice 1,2 m) - L(índice 2) + 10 Log(T/T(índice 0)) dB
 
-A é a área de absorção sonora equivalente do compartimento receptor, em metros quadrados;
+em que:
 
-A(índice 0) é a área de absorção sonora de referência, em metros quadrados (para compartimentos de habitação ou com dimensões comparáveis, A(índice 0) = 10 m2);
+T - é o tempo de reverberação do compartimento receptor, em segundos; e
 
-b) «Isolamento sonoro a sons de condução aérea, normalizado, D(índice n)» - diferença entre o nível médio de pressão sonora medido no compartimento emissor (L(índice 1)) produzido por uma ou mais fontes sonoras, e o nível médio de pressão sonora medido no compartimento receptor (L(índice 2)), corrigido da influência da área de absorção sonora equivalente do compartimento receptor:
+T(índice 0) - é o tempo de reverberação de referência, em segundos; para compartimentos de habitação ou com dimensões comparáveis, T(índice 0) = 0,5 s; para compartimentos em que haja tempo de reverberação atribuível em projecto, o valor de referência a considerar será o do respectivo tempo de dimensionamento;
 
-D(índice n) = L(índice 1) - L(índice 2) - 101 g (A/A(índice 0)) dB
+c) «Isolamento sonoro a sons de condução aérea, padronizado, D(índice nT)» - diferença entre o nível médio de pressão sonora medido no compartimento emissor (L(índice 1)) produzido por uma ou mais fontes sonoras, e o nível médio de pressão sonora medido no compartimento receptor (L(índice 2)), corrigido da influência das condições de reverberação do compartimento receptor, segundo a expressão:
 
-c) «Nível sonoro de percussão normalizado, L'(índice n)» - nível sonoro médio (L(índice i)) medido no compartimento receptor, proveniente de uma excitação de percussão normalizada exercida sobre um pavimento, corrigido da influência da área de absorção sonora equivalente do compartimento receptor:
+D(índice nT) = L(índice 1) - L(índice 2) + 10 Log(T/T(índice 0)) dB
 
-L'(índice n) = L(índice i) + 101 g (A/A(índice 0)) dB
+d) «Nível sonoro de percussão padronizado, L'(índice nT)» - nível sonoro médio (L(índice i)) medido no compartimento receptor, proveniente de uma excitação de percussão normalizada exercida sobre um pavimento, corrigido da influência das condições de reverberação do compartimento receptor, segundo a expressão:
 
-d) «Nível de avaliação, L(índice Ar)» - o nível sonoro contínuo equivalente, ponderado A, durante um intervalo de tempo especificado, adicionado das correcções devidas às características tonais e impulsivas do som;
+L'(índice nT) = L(índice i) -10 Log(T/T(índice 0)) dB
 
-e) «Tempo de reverberação, T» - intervalo de tempo necessário para que a energia volúmica do campo sonoro de um recinto fechado se reduza a um milionésio do seu valor inicial.
+e) «Nível de avaliação padronizado, L(índice Ar, nT)» - o nível sonoro contínuo equivalente, ponderado A, durante um intervalo de tempo especificado, adicionado da correcção devida às características tonais do ruído, K, e corrigido da influência das condições de reverberação do compartimento receptor, segundo a expressão:
+
+L(índice Ar, nT) = L(índice A) + K - 10 Log(T/T(índice 0)) dB
+
+f) «Termo de adaptação, C ou C(índice tr)» - correcção definida na EN ISO 717-1, função das características espectrais do ruído na emissão, a anexar ao índice de isolamento sonoro a sons de condução aérea.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2008 - Diário da República n.º 110/2008, Série I de 2008-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2008-449682), em vigor a partir de 2008-07-01

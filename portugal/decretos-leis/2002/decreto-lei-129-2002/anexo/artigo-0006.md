@@ -1,25 +1,41 @@
-###### Artigo 6.º — Edifícios comerciais, industriais ou de serviços
+###### Artigo 6.º — Edifícios comerciais e de serviços, e partes similares em edifícios industriais
 
-1 - A construção de edifícios que se destinem a usos comerciais ou de prestação de serviços e industriais deve cumprir os seguintes requisitos acústicos:
+1 - Os edifícios que se destinem a usos comerciais ou de prestação de serviços, ou partes análogas integradas em edifícios industriais, estão sujeitos ao cumprimento dos seguintes requisitos acústicos:
 
-a) O índice de isolamento sonoro a sons de condução aérea normalizado, D(índice 2 m, n, w), entre o exterior dos edifícios (emissão) e os locais identificados no quadro I (recepção) do anexo ao presente diploma, do qual faz parte integrante, deverá satisfazer a condição seguinte:
+a) O índice de isolamento sonoro a sons de condução aérea, D(índice 2 m, nT, w), entre o exterior dos edifícios, como local emissor, e os locais tipificados no quadro I do anexo ao presente Regulamento, como locais receptores, deve satisfazer o seguinte:
 
-D(índice 2 m, n, w) >= 30 dB
+i) D(índice 2 m, nT, w) (igual ou maior que) 30 dB, para os escritórios;
 
-b) No interior dos locais indicados no quadro I do anexo ao presente Regulamento, considerados mobilados normalmente e sem ocupação, o tempo de reverberação, T, correspondente à média aritmética dos valores obtidos para as bandas de oitava centradas nas frequências de 500 Hz, 1000 Hz e 2000 Hz, deverá satisfazer as condições indicadas no quadro referido;
+ii) D(índice 2 m, nT, w) (igual ou maior que) 25 dB, para os restantes recintos;
 
-c) Nos locais situados no interior do edifício, onde se exerçam actividades que requeiram concentração e sossego, o nível de avaliação, L(índice Ar), do ruído particular de equipamentos do edifício deverá satisfazer as condições seguintes:
+iii) Quando a área translúcida for superior a 60 % do elemento de fachada em análise, deve ser adicionado ao índice D(índice 2 m, nT, w) o termo de adaptação apropriado, C ou C(índice tr), conforme o tipo de ruído dominante na emissão, mantendo-se os limites das subalíneas i) e ii);
 
-i) L(índice Ar) =<45 dB (A) (se o funcionamento do equipamento for intermitente);
+b) No interior dos escritórios, ou de recintos com vocação similar, o índice de isolamento sonoro a sons de percussão, L'(índice nT, w), proveniente de uma excitação de percussão normalizada sobre pavimentos de outros locais do edifício, como locais emissores, deve satisfazer o seguinte:
 
-ii) L(índice Ar) =<40 dB (A) (se o funcionamento do equipamento for contínuo).
+L'(índice nT, w) (igual ou menor que) 60 dB
 
-2 - A determinação do índice de isolamento sonoro a sons de condução aérea, normalizado, D(índice 2 m, n, w), do índice de isolamento sonoro a sons de percussão, L'(índice n, w), e do tempo de reverberação, T, deve ser efectuada em conformidade com o disposto na normalização portuguesa aplicável ou, caso não exista, na normalização europeia ou internacional.
+c) No interior dos locais indicados no quadro I do anexo ao presente Regulamento, considerados mobilados normalmente e sem ocupação, o tempo de reverberação, T, correspondente à média aritmética dos valores obtidos para as bandas de oitava centradas nas frequências de 500 Hz, 1000 Hz e 2000 Hz, deverá satisfazer as condições indicadas no quadro referido;
 
-3 - Nas avaliações in situ destinadas a verificar o cumprimento dos requisitos acústicos dos edifícios deve ser tido em conta um factor de incerteza, I, associado à determinação das grandezas em causa.
+d) Nos locais situados no interior do edifício onde se exerçam actividades que requeiram concentração e sossego, o nível de avaliação, L(índice Ar, nT), do ruído particular de equipamentos do edifício deve satisfazer o seguinte:
 
-4 - O edifício, ou qualquer das suas fracções, é considerado conforme aos requisitos acústicos aplicáveis, quando verificar as duas condições seguintes:
+i) L(índice Ar, nT) (igual ou menor que) 42 dB (A), se o funcionamento do equipamento for intermitente;
 
-i) O valor obtido para o índice de isolamento sonoro a sons de condução aérea, normalizado, D(índice 2 m, n, w), acrescido do factor I (I = 3 dB), satisfaz o limite regulamentar;
+ii) L(índice Ar, nT) (igual ou menor que) 37 dB (A), se o funcionamento do equipamento for contínuo.
 
-ii) O valor obtido para o tempo de reverberação, T, diminuído do factor I (I = 25% do limite regulamentar), satisfaz o limite regulamentar.
+2 - A determinação do índice de isolamento sonoro a sons de condução aérea, D(índice 2 m, nT, w), do índice de isolamento sonoro a sons de percussão, L'(índice nT, w), do nível de avaliação, L(índice Ar, nT), e do tempo de reverberação, T, deve ser efectuada em conformidade com o disposto na normalização portuguesa aplicável ou, caso não exista, na normalização europeia ou internacional.
+
+3 - Na determinação das componentes tonais do nível de avaliação, L(índice Ar, nT) , é adoptada a metodologia definida no anexo I ao Regulamento Geral do Ruído.
+
+4- Nas avaliações in situ destinadas a verificar o cumprimento dos requisitos acústicos dos edifícios deve ser tido em conta um factor de incerteza, I, associado à determinação das grandezas em causa.
+
+5 - O edifício, ou qualquer das suas fracções, é considerado conforme aos requisitos acústicos aplicáveis, quando, cumulativamente:
+
+a) O valor obtido para o índice de isolamento sonoro a sons de condução aérea, D(índice 2 m, nT, w), acrescido do factor I no valor de 3 dB, satisfaça o limite regulamentar;
+
+b) O valor obtido para o índice de isolamento sonoro a sons de percussão, L'(índice nT, w), diminuído do factor I no valor de 3 dB, satisfaça o limite regulamentar;
+
+c) O valor obtido para o nível de avaliação, L(índice Ar, nT), diminuído do factor I no valor de 3 dB (A), satisfaça o limite regulamentar;
+
+d) O valor obtido para o tempo de reverberação, T, diminuído do factor I no valor de 25 % do limite regulamentar, satisfaça o limite regulamentar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2008 - Diário da República n.º 110/2008, Série I de 2008-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2008-449682), em vigor a partir de 2008-07-01
