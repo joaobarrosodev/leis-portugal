@@ -1,17 +1,9 @@
-**Regulamento (CEE) nº 3650/90 do Conselho, de 11 de Dezembro de 1990, relativo a medidas de reforço da aplicação das normas comuns de qualidade para as frutas e produtos hortícolas em Portugal** *Jornal Oficial nº L 362 de 27/12/1990 p. 0022 - 0023 Edição especial finlandesa: Capítulo 3 Fascículo 36 p. 0022 Edição especial sueca: Capítulo 3 Fascículo 36 p. 0022*
+> 1990R3650 — PT — 01.07.2008 — 002.001
 
-REGULAMENTO (CEE) N° 3650/90 DO CONSELHO de 11 de Dezembro de 1990 relativo a medidas de reforço da aplicação das normas comuns de qualidade para as frutas e produtos hortícolas em Portugal
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31990R3650) [REGULAMENTO (CEE) N.º 3650/90 DO CONSELHO](http://publications.europa.eu/resource/celex/31990R3650) [de 11 de Dezembro de 1990](http://publications.europa.eu/resource/celex/31990R3650) [relativo a medidas de reforço da aplicação das normas comuns de qualidade para as frutas e produtos hortícolas em Portugal](http://publications.europa.eu/resource/celex/31990R3650) (JO L 362, 27.12.1990, p.22)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta o Acto de Adesão de Espanha e de Portugal e, nomeadamente, o n° 2 do seu artigo 234,
-
-Tendo em conta a proposta da Comissão,
-
-Considerando que, em 26 de Junho de 1990, a Comissão transmitiu ao Conselho um relatório sobre o estado de realização dos objectivos específicos e sobre o resultado da aplicação das medidas estruturais em Portugal durante a primeira etapa;
-
-Considerando que, de acordo com este relatório, os mecanismos introduzidos no sector das frutas e produtos hortícolas em matéria de normalização não podem ser aplicados de modo a atingir a realização completa dos objectivos e o bom funcionamento da organização comum de mercado no sector das frutas e produtos hortícolas, tais como previstos pelo Regulamento (CEE) n° 1035/72 do Conselho, de 18 de Maio de 1972, que estabelece a organização comum de mercado no sector das frutas e produtos hortícolas(1), com a última redacção que lhe foi dada pelo Regulamento (CEE) n° 1193/90(2); que, por conseguinte, é conveniente prever a participação da Comunidade no financiamento de um programa, aprovado pela Comissão, que inclua acções destinadas a assegurar a divulgação das normas comuns de qualidade e a organização de uma entidade de controlo no sector das frutas e produtos hortícolas em Portugal,
-
-ADOPTOU O PRESENTE REGULAMENTO:
+- [Regulamento (CE) n.o 361/2008 do Conselho de 14 de Abril de 2008](http://publications.europa.eu/resource/celex/32008R0361) — L 121 — 1 — 7.5.2008

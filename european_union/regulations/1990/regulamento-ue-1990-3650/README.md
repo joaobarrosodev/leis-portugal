@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-12-27 | Regulamento (CEE) nº 3650/90 do Conselho, de 11 de Dezembro de 1990 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
