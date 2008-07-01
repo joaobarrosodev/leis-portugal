@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-06-07 | Regulamento (CEE) nº 1538/91 da Comissão, de 5 de Junho de 1991 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
