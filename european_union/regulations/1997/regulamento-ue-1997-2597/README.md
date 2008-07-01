@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-12-23 | Regulamento (CE) nº 2597/97 do Conselho de 18 de Dezembro de 1997 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
