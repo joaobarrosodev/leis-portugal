@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-07-06 | Regulamento (CEE) nº 1906/90 do Conselho, de 26 de Junho de 1990 |
 | 2006-07-14 | REGULAMENTO (CEE) N. o 317/93 e mais 3 atos |
+| 2008-07-01 | leis-portugal (ato por identificar) |
