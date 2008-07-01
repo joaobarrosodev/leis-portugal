@@ -1,6 +1,8 @@
 ###### Artigo 2.º
 
-O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2008/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2008-456262), publicado em 2008-06-30.
 
 Aprovado em Conselho do Governo Regional em 10 de Março de 2005.
 

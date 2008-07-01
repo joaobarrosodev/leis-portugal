@@ -1,3 +1,5 @@
 ###### Artigo 1.º
 
-É aprovada a estrutura orgânica da Direcção Regional de Educação Especial e Reabilitação, publicada em anexo ao presente diploma, do qual faz parte integrante.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2008/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2008-456262), publicado em 2008-06-30.

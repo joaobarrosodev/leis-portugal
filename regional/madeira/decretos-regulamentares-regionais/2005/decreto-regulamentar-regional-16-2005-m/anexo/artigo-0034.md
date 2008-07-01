@@ -1,5 +1,5 @@
 ###### Artigo 34.º — Concursos e estágios pendentes
 
-1 - Os concursos pendentes à data da entrada em vigor do presente diploma mantêm-se abertos, sendo os lugares a prover os correspondentes ao mapa anexo a este diploma.
+(Revogado.)
 
-2 - Os actuais estagiários prosseguem os respectivos estágios, transitando, findos os mesmos e se neles obtiverem aproveitamento, para as categorias objecto dos concursos e constantes do mapa anexo ao presente diploma.
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 14/2008/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/14-2008-456262), publicado em 2008-06-30.
