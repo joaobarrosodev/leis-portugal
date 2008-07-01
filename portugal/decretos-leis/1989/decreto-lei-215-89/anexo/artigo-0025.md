@@ -1,6 +1,12 @@
-###### Artigo 25.º — Mais-valias no âmbito do processo de privatização
+###### Artigo 25.º — Aplicações a prazo
 
-Para efeito de apuramento do lucro tributável em IRC das empresas de capitais exclusivamente públicos, bem como das sociedades que com elas se encontram em relação de domínio, são excluídas da base tributável as mais-valias provenientes de operações de privatização ou de processos de reestruturação efectuados de acordo com orientações estratégicas no quadro de exercício da função accionista do Estado, e como tal reconhecidos por despacho do Ministro das Finanças.
+Os rendimentos de certificados de depósito e de depósitos bancários a prazo, emitidos ou constituídos por prazos superiores a cinco anos, que não sejam negociáveis, contam para efeitos de IRS pelos seguintes valores:
+
+a) 80 % do seu valor, se a data de vencimento dos rendimentos ocorrer após cinco anos e antes de oito anos a contar da data da emissão ou da constituição;
+
+b) 40 % do seu valor, se a data de vencimento dos rendimentos ocorrer após oito anos a contar da emissão ou da constituição.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Revogado pelo/a Artigo 87.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

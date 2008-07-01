@@ -1,10 +1,10 @@
-###### Artigo 48.º — Empresas armadoras da marinha mercante nacional
+###### Artigo 48.º — Prédios de reduzido valor patrimonial de sujeitos passivos de baixos rendimentos
 
-Às empresas armadoras da marinha mercante nacional são concedidos os seguintes benefícios fiscais:
+1 - Ficam isentos de imposto municipal sobre imóveis os prédios rústicos e urbanos pertencentes a sujeitos passivos cujo rendimento bruto total do agregado familiar, englobado para efeitos de IRS, não seja superior ao dobro do valor anual do salário mínimo nacional mais elevado, e cujo valor patrimonial tributário global não exceda 10 vezes o valor anual do salário mínimo nacional mais elevado.
 
-a) Tributação dos lucros, resultantes exclusivamente da actividade de transporte marítimo, incide apenas sobre 30% desses lucros;
+2 - As isenções a que se refere o número anterior são reconhecidas pelo chefe de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, que deve ser apresentado pelos sujeitos passivos até 30 de Junho do ano em que tenha início a isenção solicitada.
 
-b) Isenção de imposto do selo nas operações de financiamento externo para aquisição de navios, contentores e outro equipamento para navios, contratados por empresas armadoras da marinha mercante, ainda que essa contratação seja feita através de instituições financeiras nacionais.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

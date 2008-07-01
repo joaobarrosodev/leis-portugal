@@ -1,6 +1,10 @@
-###### Artigo 30.º — Depósitos de instituições de crédito não residentes
+###### Artigo 30.º — Swaps e empréstimos de instituições financeiras não residentes
 
-Ficam isentos de IRC os juros de depósitos a prazo efectuados em estabelecimentos legalmente autorizados a recebê-los por instituições de crédito não residentes.
+1 - Ficam isentos de IRC os juros decorrentes de empréstimos concedidos por instituições financeiras não residentes a instituições de crédito residentes, bem como os ganhos obtidos por aquelas instituições, decorrentes de operações de swap, efectuadas com instituições de crédito residentes, desde que esses juros ou ganhos não sejam imputáveis a estabelecimento estável daquelas instituições situado em território português.
+
+2 - Ficam igualmente isentos de IRC os ganhos obtidos por instituições financeiras não residentes, decorrentes de operações de swap, efectuadas com o Estado, actuando através do Instituto de Gestão do Crédito Público, desde que esses ganhos não sejam imputáveis a estabelecimento estável daquelas instituições situado no território português.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 

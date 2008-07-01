@@ -1,6 +1,12 @@
-###### Artigo 50.º — Entidades gestoras de sistemas de embalagens e resíduos de embalagens
+###### Artigo 50.º — Parques de estacionamento subterrâneos
 
-Ficam isentas de IRC, excepto quanto aos rendimentos de capitais tal como são definidos para efeitos de IRS, as entidades gestoras de sistemas de embalagens e resíduos de embalagens, devidamente licenciadas nos termos legais, parcialmente detidas ou participadas por municípios, durante todo o período correspondente ao licenciamento, relativamente aos resultados que, durante esse período, sejam reinvestidos ou utilizados para a realização dos fins que lhe sejam legalmente atribuídos.
+1 - Ficam isentos de imposto municipal sobre imóveis, por um período de 25 anos, os prédios urbanos afectos exclusivamente a parques de estacionamento subterrâneos públicos, declarados de utilidade municipal por deliberação da respectiva assembleia municipal, nos termos previstos pelo n.º 2 do artigo 12.º da Lei n.º 2/2007, de 15 de Janeiro.
+
+2 - A isenção prevista no número anterior é reconhecida pelo chefe de finanças da área da situação dos prédios, mediante requerimento devidamente fundamentado, e documentado com a declaração de utilidade municipal, que deve ser apresentado pelos sujeitos passivos no prazo de 90 dias contados da data da conclusão das obras.
+
+3 - Se o pedido de isenção for apresentado para além do prazo referido, a isenção inicia-se a partir do ano imediato, inclusive, ao da sua apresentação, cessando no ano em que findaria, caso o pedido tivesse sido apresentado em tempo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

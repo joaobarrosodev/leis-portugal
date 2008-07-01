@@ -1,8 +1,16 @@
-###### Artigo 55.º — Sociedades ou associações científicas internacionais
+###### Artigo 55.º — Associações e confederações
 
-1 - O Ministro das Finanças pode, a requerimento das interessadas e com base em informação fundamentada da Direcção-Geral dos Impostos, conceder isenção total ou parcial de IRC às sociedades ou associações científicas internacionais sem fim lucrativo que estabeleçam as suas sedes permanentes em Portugal.
+1 - Ficam isentos de IRC, excepto no que respeita a rendimentos de capitais e a rendimentos comerciais, industriais ou agrícolas, tal como são definidos para efeitos de IRS, e sem prejuízo do disposto no número seguinte:
 
-2 - A Direcção-Geral dos Impostos pode solicitar parecer aos serviços competentes do ministério da tutela com vista à elaboração da informação mencionada no número anterior.
+a) As pessoas colectivas públicas, de tipo associativo, criadas por lei para assegurar a disciplina e representação do exercício de profissões liberais;
+
+b) As confederações e associações patronais e sindicais.
+
+2 - Ficam isentos de IRC os rendimentos das associações sindicais e das pessoas colectivas públicas, de tipo associativo, criadas por lei para assegurar a disciplina e representação do exercício de profissões liberais, derivados de acções de formação prestadas aos respectivos associados no âmbito dos seus fins estatutários.
+
+3 - Ficam isentos de IRC os rendimentos obtidos por associações de pais derivados da exploração de cantinas escolares.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

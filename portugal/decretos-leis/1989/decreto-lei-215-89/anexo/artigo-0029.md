@@ -1,8 +1,12 @@
-###### Artigo 29.º — Swaps e empréstimos de instituições financeiras não residentes
+###### Artigo 29.º — Serviços financeiros de entidades públicas
 
-1 - Ficam isentos de IRC os juros decorrentes de empréstimos concedidos por instituições financeiras não residentes a instituições de crédito residentes, bem como os ganhos obtidos por aquelas instituições decorrentes de operações de swap efectuadas com instituições de créditos residentes, desde que esses juros ou ganhos não sejam imputáveis a estabelecimento estável daquelas instituições situado no território português.
+1 - As entidades referidas no artigo 9.º do Código do IRC que realizem operações de financiamento a empresas, com recurso a fundos obtidos de empréstimo, com essa finalidade específica, junto de instituições de crédito, são sujeitas a tributação relativamente a estes rendimentos, pela diferença, verificada em cada exercício, entre os juros e outros rendimentos de capitais de que sejam titulares relativamente a essas operações e os juros devidos a essas instituições, com dispensa de retenção na fonte de IRC, sendo o imposto liquidado na declaração periódica de rendimentos.
 
-2 - Ficam igualmente isentos de IRC os ganhos obtidos por instituições financeiras não residentes decorrentes de operações de swap efectuadas com o Estado, actuando através do Instituto de Gestão do Crédito Público, desde que esses ganhos não sejam imputáveis a estabelecimento estável daquelas instituições situado no território português.
+2 - O Estado, actuando através da Direcção-Geral do Tesouro e Finanças, é sujeito a tributação relativamente aos rendimentos de capitais provenientes das aplicações financeiras que realize, pela diferença, verificada em cada exercício, entre aqueles rendimentos de capitais e os juros devidos pela remuneração de contas, no âmbito da prestação de serviços equiparados aos da actividade bancária, ao abrigo do artigo 2.º do Regime da Tesouraria do Estado, aprovado pelo Decreto-Lei n.º 191/99, de 5 de Junho.
+
+3 - No caso do número anterior, a tributação faz-se autonomamente, com dispensa de retenção na fonte de IRC, sendo o imposto entregue até 15 de Janeiro do ano seguinte, sem prejuízo da tributação dos juros devidos pela remuneração das contas referidas na parte final do número anterior, por retenção na fonte, nos termos gerais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01
 

@@ -1,8 +1,8 @@
-###### Artigo 52.º — Colectividades desportivas, de cultura e recreio
+###### Artigo 52.º — Comissões vitivinícolas regionais
 
-1 - Ficam isentos de IRC os rendimentos das colectividades desportivas, de cultura e recreio, abrangidas pelo artigo 11.º do Código do IRC, desde que a totalidade dos seus rendimentos brutos sujeitos a tributação e não isentos nos termos do Código não exceda o montante de 1500000$00 ((euro) 7481,97).
+São isentos de IRC os rendimentos das comissões vitivinícolas regionais, reguladas nos termos do Decreto-Lei n.º 212/2004, de 23 de Agosto, e legislação complementar, com excepção dos juros de depósitos e outros rendimentos de capitais, que são tributados à taxa de 20 %.
 
-2 - As importâncias investidas pelos clubes desportivos em novas infra-estruturas ou por eles despendidas em actividades desportivas de recreação e no desporto de rendimento, não provenientes de subsídios, podem ser deduzidas ao rendimento global até ao limite de 90% da soma algébrica dos rendimentos líquidos previstos no n.º 3 do artigo 11.º do Código do IRC, sendo o eventual excesso deduzido até ao final do segundo exercício seguinte ao do investimento.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2001 - Diário da República n.º 152/2001, Série I-A de 2001-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2001-347542), em vigor a partir de 2001-07-08
 

@@ -1,12 +1,8 @@
-###### Artigo 56.º — Propriedade intelectual
+###### Artigo 56.º — Estabelecimentos de ensino particular
 
-1 - Os rendimentos provenientes da propriedade literária, artística e científica, considerando-se também como tal os rendimentos provenientes da alienação de obras de arte de exemplar único e os rendimentos provenientes das obras de divulgação pedagógica e científica, quando auferidos por autores residentes em território português, desde que sejam o titular originário, são considerados no englobamento para efeitos de IRS apenas por 50% do seu valor, líquido de outros benefícios.
+Os rendimentos dos estabelecimentos de ensino particular integrados no sistema educativo ficam sujeitos a tributação em IRC à taxa de 20 %, salvo se beneficiarem de taxa inferior.
 
-2 - Excluem-se do disposto no número anterior os rendimentos provenientes de obras escritas sem carácter literário, artístico ou científico, obras de arquitectura e obras publicitárias.
-
-3 - A importância a excluir do englobamento nos termos do n.º 1 não pode exceder (euro) 30000.
-
-4 - Quando os rendimentos a que se refere o n.º 1 excedam (euro) 60000, a diferença entre os rendimentos líquidos do benefício e aquele montante é dividida por três, aplicando-se à totalidade dos rendimentos englobáveis a taxa correspondente à soma deste quociente, adicionado da importância referida no número anterior, com os restantes rendimentos produzidos no ano.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

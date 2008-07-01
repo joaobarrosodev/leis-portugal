@@ -1,8 +1,8 @@
-###### Artigo 20.º — Conta-emigrante
+###### Artigo 20.º — Conta poupança-reformados
 
-1 - A taxa do IRS incidente sobre os juros de depósitos a prazo produzidos por conta-emigrante é de 57,5% da taxa a que se refere a alínea a) do n.º 3 do artigo 71.º do Código do IRS.
+Beneficiam de isenção de IRS os juros das contas poupança-reformados, constituídas nos termos legais, na parte cujo saldo não ultrapasse (euro) 10 500.
 
-2 - Ficam isentos do imposto sobre as sucessões e doações as transmissões por morte a favor dos legítimos herdeiros, os saldos e os certificados de depósito, à data da abertura da herança do titular da conta-emigrante, constituída nos termos legais, com o limite das contas poupança-reformados.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Revogado pelo/a Artigo 75.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 
