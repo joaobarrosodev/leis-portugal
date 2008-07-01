@@ -1,4 +1,6 @@
-###### Artigo 161.º — Certificados de exportação
+###### Artigo 161.º
+
+Certificados de exportação
 
 1. Sem prejuízo dos casos em que o presente regulamento exige certificados de exportação, a Comissão pode submeter à apresentação de um certificado de exportação as exportações para fora da Comunidade de um ou mais produtos dos seguintes sectores:
 
@@ -9,6 +11,10 @@ b) Arroz;
 c) Açúcar;
 
 d) Azeite e azeitona de mesa, no que diz respeito ao azeite referido na alínea a) da Parte VII do Anexo I;
+
+d-A) Frutas e produtos hortícolas;
+
+d-B) Produtos transformados à base de frutas e produtos hortícolas;
 
 e) Carne de bovino;
 

@@ -1,4 +1,6 @@
-###### Artigo 43.º — Regras de execução
+###### Artigo 43.º
+
+Regras de execução
 
 Sem prejuízo de qualquer competência específica conferida à Comissão pelas disposições do presente capítulo, a Comissão aprova as regras de execução do mesmo, que podem, designadamente, incidir nos seguintes pontos:
 
@@ -8,7 +10,7 @@ b) Alterações à Parte B do Anexo IV;
 
 c) Se for caso disso, tabela das bonificações e reduções de preços aplicáveis;
 
-d) Procedimentos e condições de tomada a cargo no quadro da intervenção pública pelos organismos pagadores e de concessão de ajuda à armazenagem privada, nomeadamente: i) celebração e teor dos contratos, ii) duração do período de armazenagem privada e condições segundo as quais esse período, uma vez especificado no contrato, pode ser reduzido ou prolongado, iii) condições de acordo com as quais pode ser decidida a recomercialização ou o escoamento de produtos abrangidos por contratos de armazenagem privada, iv) Estado-Membro em que pode ser apresentado um pedido de armazenagem privada;
+d) Procedimentos e condições de tomada a cargo no quadro da intervenção pública pelos organismos pagadores e de concessão de ajuda à armazenagem privada, nomeadamente:
 
 i) celebração e teor dos contratos,
 
@@ -34,13 +36,13 @@ k) Regras relativas à designação dos centros de intervenção referidos no ar
 
 l) Condições a respeitar pelos armazéns em que os produtos podem ser armazenados;
 
-m) Grelhas comunitárias de classificação de carcaças previstas no n.º 1 do artigo 42.º, nomeadamente no que se refere: i) às definições, ii) à apresentação das carcaças para efeitos de comunicação de preços no que respeita à classificação das carcaças de bovinos adultos; iii) às medidas a tomar pelos matadouros tal como previsto no ponto III.A. do Anexo V: — derrogações referidas no artigo 5.º da Directiva 88/409/CEE para os matadouros que pretendem limitar a sua produção exclusivamente ao mercado local, — derrogações que podem ser concedidas aos Estados-membros que o solicitem para os matadouros em que é abatido um número reduzido de bovinos; iv) a autorizar os Estados-Membros a não aplicar a grelha de classificação das carcaças de suínos e a utilizar outros critérios de avaliação, para além do peso e do teor estimado de carne magra; v) às regras de comunicação dos preços de certos produtos pelos Estados-Membros.
+m) Grelhas comunitárias de classificação de carcaças previstas no n.º 1 do artigo 42.º, nomeadamente no que se refere:
 
 i) às definições,
 
 ii) à apresentação das carcaças para efeitos de comunicação de preços no que respeita à classificação das carcaças de bovinos adultos;
 
-iii) às medidas a tomar pelos matadouros tal como previsto no ponto III.A. do Anexo V: — derrogações referidas no artigo 5.º da Directiva 88/409/CEE para os matadouros que pretendem limitar a sua produção exclusivamente ao mercado local, — derrogações que podem ser concedidas aos Estados-membros que o solicitem para os matadouros em que é abatido um número reduzido de bovinos;
+iii) às medidas a tomar pelos matadouros tal como previsto no ponto III.A. do Anexo V:
 
 — derrogações referidas no artigo 5.º da Directiva 88/409/CEE para os matadouros que pretendem limitar a sua produção exclusivamente ao mercado local,
 

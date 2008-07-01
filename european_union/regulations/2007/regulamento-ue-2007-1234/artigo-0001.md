@@ -1,4 +1,6 @@
-###### Artigo 1.º — Âmbito de aplicação
+###### Artigo 1.º
+
+Âmbito de aplicação
 
 1. O presente regulamento estabelece uma organização comum dos mercados dos produtos dos seguintes sectores, conforme discriminado no Anexo I:
 
@@ -44,7 +46,7 @@ t) Carne de aves de capoeira, Parte XX do Anexo I;
 
 u) Outros produtos, Parte XXI do Anexo I.
 
-2. Aos sectores das frutas e produtos hortícolas, das frutas e produtos hortícolas transformados e do vinho só é aplicável o artigo 195.º do presente regulamento.
+2. Ao sector do vinho só é aplicável o artigo 195.º do presente regulamento.
 
 3. O presente regulamento estabelece medidas específicas para os seguintes sectores, indicados e, se for caso disso, definidos no Anexo II:
 
@@ -53,3 +55,5 @@ a) Álcool etílico de origem agrícola, Parte I do Anexo II (a seguir designado
 b) Produtos apícolas, Parte II do Anexo II (a seguir designado «o sector da apicultura»);
 
 c) Bichos-da-seda, Parte III do Anexo II.
+
+4. Às batatas, frescas ou refrigeradas, do código NC 0701 é aplicável o capítulo II da Parte IV.

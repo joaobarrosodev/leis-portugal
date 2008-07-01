@@ -1,4 +1,6 @@
-###### Artigo 204.º — Entrada em vigor
+###### Artigo 204.º
+
+Entrada em vigor
 
 1. O presente regulamento entra em vigor sete dias após a sua publicação no *Jornal Oficial da União Europeia*.
 
@@ -29,13 +31,3 @@ Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 20
 4. As disposições relacionadas com o sistema de contenção da produção de leite estabelecido no Capítulo III do Título I da Parte II são aplicáveis, nos termos do artigo 66.º, até 31 de Março de 2015.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito no Luxemburgo, em 22 de Outubro de 2007.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**J. SILVA**
-
----

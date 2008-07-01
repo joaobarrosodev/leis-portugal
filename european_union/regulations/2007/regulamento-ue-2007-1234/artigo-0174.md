@@ -1,6 +1,8 @@
-###### Artigo 174.º — Suspensão do regime de aperfeiçoamento passivo
+###### Artigo 174.º
 
-1. Se o mercado comunitário for perturbado ou correr o risco de ser perturbado pelo regime de aperfeiçoamento passivo, a Comissão pode suspender total ou parcialmente, a pedido de um Estado-Membro ou por sua própria iniciativa, o recurso ao regime de aperfeiçoamento passivo para produtos dos sectores dos cereais, do arroz, da carne de bovino, da carne de suíno, da carne de ovino e de caprino, e da carne de aves de capoeira. Se a Comissão receber um pedido de um Estado-Membro, toma uma decisão sobre o assunto no prazo de cinco dias úteis a contar da recepção do pedido.
+Suspensão do regime de aperfeiçoamento passivo
+
+1. Se o mercado comunitário for perturbado ou correr o risco de ser perturbado pelo regime de aperfeiçoamento passivo, a Comissão pode suspender total ou parcialmente, a pedido de um Estado-Membro ou por sua própria iniciativa, o recurso ao regime de aperfeiçoamento passivo para produtos dos sectores dos cereais, do arroz, das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas, da carne de bovino, da carne de suíno, da carne de ovino e de caprino, e da carne de aves de capoeira. Se a Comissão receber um pedido de um Estado-Membro, toma uma decisão sobre o assunto no prazo de cinco dias úteis a contar da recepção do pedido.
 
 Os Estados-Membros serão notificados dessas medidas, que serão imediatamente aplicáveis.
 

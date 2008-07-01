@@ -1,10 +1,12 @@
-###### Artigo 26.º — Escoamento do açúcar
+###### Artigo 26.º
+
+Escoamento do açúcar
 
 No que respeita ao açúcar comprado no quadro da intervenção pública, os organismos pagadores só podem vender açúcar a um preço superior ao preço de referência fixado para a campanha de comercialização em que a venda é efectuada.
 
 Todavia, a Comissão pode decidir que os organismos pagadores:
 
-a) Podem vender açúcar a um preço igual ou inferior ao preço de referência mencionado no primeiro parágrafo, se o açúcar se destinar: i) à alimentação de animais, ou ii) à exportação em estado inalterado ou após transformação em produtos abrangidos pelo Anexo I do Tratado ou em mercadorias constantes da Parte III do Anexo XX do presente regulamento;
+a) Podem vender açúcar a um preço igual ou inferior ao preço de referência mencionado no primeiro parágrafo, se o açúcar se destinar:
 
 i) à alimentação de animais, ou
 

@@ -1,0 +1,69 @@
+## ANEXO XI
+
+A.I. Repartição pelos Estados-Membros da quantidade máxima garantida para as fibras longas de linho a que se refere o n.º 1 do artigo 94.º
+
+Bélgica 13 800
+
+Bulgária 13
+
+República Checa 1 923
+
+Alemanha 300
+
+Estónia 30
+
+Espanha 50
+
+França 55 800
+
+Letónia 360
+
+Lituânia 2 263
+
+Países Baixos 4 800
+
+Áustria 150
+
+Polónia 924
+
+Portugal 50
+
+Roménia 42
+
+Eslováquia 73
+
+Finlândia 200
+
+Suécia 50
+
+Reino Unido 50
+
+A.II. Repartição pelos Estados-Membros da quantidade máxima garantida para as fibras curtas de linho e as fibras de cânhamo, na campanha de comercialização de 2008/2009, a que se refere o n.º 1-A do artigo 94.º
+
+a) Quantidades nacionais garantidas para os seguintes Estados-Membros:
+
+| Bélgica | 10 350 |
+| --- | --- |
+| Bulgária | 48 |
+| República Checa | 2 866 |
+| Alemanha | 12 800 |
+| Estónia | 42 |
+| Espanha | 20 000 |
+| França | 61 350 |
+| Letónia | 1 313 |
+| Lituânia | 3 463 |
+| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#E0086) | 2 061 |
+| Países Baixos | 5 550 |
+| Áustria | 2 500 |
+| Polónia | 462 |
+| Portugal | 1 750 |
+| Roménia | 921 |
+| Eslováquia | 189 |
+| Finlândia | 2 250 |
+| Suécia | 2 250 |
+| Reino Unido | 12 100 |
+| (^1^)A quantidade nacional garantida determinada para a Hungria refere-se unicamente a fibras de cânhamo. |  |
+
+b) 5 000 toneladas a repartir em quantidades nacionais garantidas, para a campanha de comercialização de 2008/2009, entre a Dinamarca, a Irlanda, a Grécia, a Itália e o Luxemburgo. A referida repartição é estabelecida em função das superfícies que são objecto de um dos contratos ou compromissos referidos no n.º 1 do artigo 91.º
+
+A.III. Zonas elegíveis para a ajuda referida no artigo 94.º-A

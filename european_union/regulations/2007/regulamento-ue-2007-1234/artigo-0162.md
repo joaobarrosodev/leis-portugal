@@ -1,8 +1,10 @@
-###### Artigo 162.º — Âmbito de aplicação das restituições à exportação
+###### Artigo 162.º
+
+Âmbito de aplicação das restituições à exportação
 
 1. Na medida do necessário para permitir a exportação com base nas cotações ou preços no mercado mundial e dentro dos limites decorrentes dos acordos celebrados nos termos do artigo 300.º do Tratado, a diferença entre essas cotações ou preços e os preços praticados na Comunidade pode ser coberta por restituições à exportação, no que se refere:
 
-a) Aos produtos dos seguintes sectores, a exportar sem transformação: i) cereais, ii) arroz, iii) açúcar, no que diz respeito aos produtos indicados nas alíneas b), c), d) e g) da Parte III do Anexo I, iv) carne de bovino, v) leite e produtos lácteos, vi) carne de suíno, vii) ovos, viii) carne de aves de capoeira;
+a) Aos produtos dos seguintes sectores, a exportar sem transformação:
 
 i) cereais,
 

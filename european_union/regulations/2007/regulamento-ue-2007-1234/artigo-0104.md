@@ -1,4 +1,6 @@
-###### Artigo 104.º — Fundo do Tabaco
+###### Artigo 104.º
+
+Fundo do Tabaco
 
 1. É criado um fundo comunitário do tabaco (adiante designado por «fundo»), para financiar medidas nos seguintes domínios:
 
@@ -10,6 +12,6 @@ b) Medidas específicas de apoio à reconversão dos produtores de tabaco em ram
 
 a) Por uma retenção de 2%, para a colheita de 2002, e de 3%, para as colheitas de 2003, 2004 e 2005, do prémio previsto no Título I do Regulamento (CEE) n.º 2075/92, aplicável até à colheita de 2005, inclusive, para o financiamento de qualquer tipo de medidas previstas no n.º 1;
 
-b) Nos anos civis de 2006 e 2007, em conformidade com o artigo 110.º –M do Regulamento (CE) n.º 1782/2003.
+b) Nos anos civis de 2006 a 2009, nos termos do artigo 110.º-M do Regulamento (CE) n.º 1782/2003.
 
 3. As regras de execução do presente artigo são aprovadas pela Comissão.

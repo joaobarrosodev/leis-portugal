@@ -1,4 +1,6 @@
-###### Artigo 164.º — Fixação das restituições à exportação
+###### Artigo 164.º
+
+Fixação das restituições à exportação
 
 1. As restituições à exportação são iguais em toda a Comunidade. Podem, porém, ser diferenciadas em função do destino, nomeadamente se a situação do mercado mundial, os requisitos específicos de determinados mercados ou obrigações decorrentes dos acordos celebrados nos termos do artigo 300.º do Tratado o exigirem.
 
@@ -14,7 +16,7 @@ Excepto em caso de fixação por concurso, a lista dos produtos em relação aos
 
 3. As restituições para determinado produto são fixadas tendo em conta um ou mais dos seguintes elementos:
 
-a) Situação existente e perspectivas de evolução: — dos preços e disponibilidades do produto no mercado comunitário, — dos preços do produto no mercado mundial;
+a) Situação existente e perspectivas de evolução:
 
 — dos preços e disponibilidades do produto no mercado comunitário,
 

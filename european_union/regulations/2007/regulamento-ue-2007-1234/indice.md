@@ -6,15 +6,15 @@
 
 ### DISPOSIÇÕES PRELIMINARES
 
-[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º — Definições](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º — Campanhas de comercialização](artigo-0003.md)
+[Artigo 3.º](artigo-0003.md)
 
-[Artigo 4.º — Competências da Comissão](artigo-0004.md)
+[Artigo 4.º](artigo-0004.md)
 
-[Artigo 5.º — Regras de execução](artigo-0005.md)
+[Artigo 5.º](artigo-0005.md)
 
 ## PARTE II
 
@@ -32,13 +32,13 @@
 
 ### Disposições gerais
 
-[Artigo 6.º — Âmbito de aplicação](artigo-0006.md)
+[Artigo 6.º](artigo-0006.md)
 
-[Artigo 7.º — Origem comunitária](artigo-0007.md)
+[Artigo 7.º](artigo-0007.md)
 
-[Artigo 8.º — Preços de referência](artigo-0008.md)
+[Artigo 8.º](artigo-0008.md)
 
-[Artigo 9.º — Comunicação dos preços no mercado do açúcar](artigo-0009.md)
+[Artigo 9.º](artigo-0009.md)
 
 ## Secção II
 
@@ -48,53 +48,53 @@
 
 ### Disposições gerais
 
-[Artigo 10.º — Produtos elegíveis para intervenção pública](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)
 
 ## Subsecção II
 
 ### Abertura e suspensão das compras
 
-[Artigo 11.º — Cereais](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 12.º — Arroz](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
-[Artigo 13.º — Açúcar](artigo-0013.md)
+[Artigo 13.º](artigo-0013.md)
 
-[Artigo 14.º — Carne de bovino](artigo-0014.md)
+[Artigo 14.º](artigo-0014.md)
 
 [Artigo 15.º — Manteiga](artigo-0015.md)
 
-[Artigo 16.º — Leite em pó desnatado](artigo-0016.md)
+[Artigo 16.º](artigo-0016.md)
 
-[Artigo 17.º — Carne de suíno](artigo-0017.md)
+[Artigo 17.º](artigo-0017.md)
 
 ## Subsecção III
 
 ### Preço de intervenção
 
-[Artigo 18.º — Cereais](artigo-0018.md)
+[Artigo 18.º](artigo-0018.md)
 
-[Artigo 19.º — Arroz](artigo-0019.md)
+[Artigo 19.º](artigo-0019.md)
 
-[Artigo 20.º — Açúcar](artigo-0020.md)
+[Artigo 20.º](artigo-0020.md)
 
-[Artigo 21.º — Carne de bovino](artigo-0021.md)
+[Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º — Manteiga](artigo-0022.md)
 
-[Artigo 23.º — Leite em pó desnatado](artigo-0023.md)
+[Artigo 23.º](artigo-0023.md)
 
-[Artigo 24.º — Carne de suíno](artigo-0024.md)
+[Artigo 24.º](artigo-0024.md)
 
 ## Subsecção IV
 
 ### Escoamento das existências de intervenção
 
-[Artigo 25.º — Princípios gerais](artigo-0025.md)
+[Artigo 25.º](artigo-0025.md)
 
-[Artigo 26.º — Escoamento do açúcar](artigo-0026.md)
+[Artigo 26.º](artigo-0026.md)
 
-[Artigo 27.º — Distribuição às pessoas mais necessitadas da Comunidade](artigo-0027.md)
+[Artigo 27.º](artigo-0027.md)
 
 ## Secção III
 
@@ -104,45 +104,45 @@
 
 ### Ajuda obrigatória
 
-[Artigo 28.º — Produtos elegíveis](artigo-0028.md)
+[Artigo 28.º](artigo-0028.md)
 
-[Artigo 29.º — Condições e nível de ajuda para a nata e a manteiga](artigo-0029.md)
+[Artigo 29.º — Condições e nível de ajuda para a manteiga](artigo-0029.md)
 
-[Artigo 30.º — Condições e nível de ajuda para o queijo](artigo-0030.md)
+[Artigo 30.º](artigo-0030.md)
 
 ## Subsecção II
 
 ### Ajuda opcional
 
-[Artigo 31.º — Produtos elegíveis](artigo-0031.md)
+[Artigo 31.º](artigo-0031.md)
 
-[Artigo 32.º — Condições de concessão para o açúcar branco](artigo-0032.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 33.º — Condições de concessão para o azeite](artigo-0033.md)
+[Artigo 33.º](artigo-0033.md)
 
-[Artigo 34.º — Condições de concessão para os produtos do sector da carne de bovino](artigo-0034.md)
+[Artigo 34.º](artigo-0034.md)
 
-[Artigo 35.º — Condições de concessão para o leite em pó desnatado](artigo-0035.md)
+[Artigo 35.º](artigo-0035.md)
 
-[Artigo 36.º — Condições de concessão para o queijo](artigo-0036.md)
+[Artigo 36.º](artigo-0036.md)
 
-[Artigo 37.º — Condições de concessão para a carne de suíno](artigo-0037.md)
+[Artigo 37.º](artigo-0037.md)
 
-[Artigo 38.º — Condições de concessão para a carne de ovino e de caprino](artigo-0038.md)
+[Artigo 38.º](artigo-0038.md)
 
 ## Secção IV
 
 ### Disposições comuns
 
-[Artigo 39.º — Regras relativas à armazenagem](artigo-0039.md)
+[Artigo 39.º](artigo-0039.md)
 
-[Artigo 40.º — Regras relativas aos concursos](artigo-0040.md)
+[Artigo 40.º](artigo-0040.md)
 
-[Artigo 41.º — Centros de intervenção](artigo-0041.md)
+[Artigo 41.º](artigo-0041.md)
 
-[Artigo 42.º — Classificação das carcaças](artigo-0042.md)
+[Artigo 42.º](artigo-0042.md)
 
-[Artigo 43.º — Regras de execução](artigo-0043.md)
+[Artigo 43.º](artigo-0043.md)
 
 ## CAPÍTULO II
 
@@ -152,39 +152,39 @@
 
 ### Medidas excepcionais de apoio ao mercado
 
-[Artigo 44.º — Doenças dos animais](artigo-0044.md)
+[Artigo 44.º](artigo-0044.md)
 
-[Artigo 45.º — Perda de confiança dos consumidores](artigo-0045.md)
+[Artigo 45.º](artigo-0045.md)
 
-[Artigo 46.º — Financiamento](artigo-0046.md)
+[Artigo 46.º](artigo-0046.md)
 
 ## Secção II
 
 ### Medidas nos sectores dos cereais e do arroz
 
-[Artigo 47.º — Medidas especiais de mercado no sector dos cereais](artigo-0047.md)
+[Artigo 47.º](artigo-0047.md)
 
-[Artigo 48.º — Medidas especiais de mercado no sector do arroz](artigo-0048.md)
+[Artigo 48.º](artigo-0048.md)
 
 ## Secção III
 
 ### Medidas no sector do açúcar
 
-[Artigo 49.º — Preço mínimo da beterraba](artigo-0049.md)
+[Artigo 49.º](artigo-0049.md)
 
-[Artigo 50.º — Acordos interprofissionais](artigo-0050.md)
+[Artigo 50.º](artigo-0050.md)
 
-[Artigo 51.º — Encargo à produção](artigo-0051.md)
+[Artigo 51.º](artigo-0051.md)
 
-[Artigo 52.º — Retirada de açúcar do mercado](artigo-0052.md)
+[Artigo 52.º](artigo-0052.md)
 
-[Artigo 53.º — Regras de execução](artigo-0053.md)
+[Artigo 53.º](artigo-0053.md)
 
 ## Secção IV
 
 ### Adaptação da oferta
 
-[Artigo 54.º — Medidas para facilitar a adaptação da oferta às exigências do mercado](artigo-0054.md)
+[Artigo 54.º](artigo-0054.md)
 
 ## CAPÍTULO III
 
@@ -194,7 +194,7 @@
 
 ### Disposições gerais
 
-[Artigo 55.º — Regimes de quotas](artigo-0055.md)
+[Artigo 55.º](artigo-0055.md)
 
 ## Secção II
 
@@ -204,27 +204,27 @@
 
 ### Atribuição e gestão das quotas
 
-[Artigo 56.º — Atribuição das quotas](artigo-0056.md)
+[Artigo 56.º](artigo-0056.md)
 
-[Artigo 57.º — Empresas aprovadas](artigo-0057.md)
+[Artigo 57.º](artigo-0057.md)
 
-[Artigo 58.º — Quotas adicionais e suplementares de isoglicose](artigo-0058.md)
+[Artigo 58.º](artigo-0058.md)
 
-[Artigo 59.º — Gestão das quotas](artigo-0059.md)
+[Artigo 59.º](artigo-0059.md)
 
-[Artigo 60.º — Reatribuição de quotas a nível nacional](artigo-0060.md)
+[Artigo 60.º](artigo-0060.md)
 
 ## Subsecção II
 
 ### Superação das quotas
 
-[Artigo 61.º — Âmbito de aplicação](artigo-0061.md)
+[Artigo 61.º](artigo-0061.md)
 
-[Artigo 62.º — Açúcar industrial](artigo-0062.md)
+[Artigo 62.º](artigo-0062.md)
 
-[Artigo 63.º — Reporte de açúcar excedentário](artigo-0063.md)
+[Artigo 63.º](artigo-0063.md)
 
-[Artigo 64.º — Imposição sobre os excedentes](artigo-0064.md)
+[Artigo 64.º](artigo-0064.md)
 
 ## Secção III
 
@@ -234,59 +234,59 @@
 
 ### Disposições gerais
 
-[Artigo 65.º — Definições](artigo-0065.md)
+[Artigo 65.º](artigo-0065.md)
 
 ## Subsecção II
 
 ### Atribuição e gestão das quotas
 
-[Artigo 66.º — Quotas nacionais](artigo-0066.md)
+[Artigo 66.º](artigo-0066.md)
 
-[Artigo 67.º — Quotas individuais](artigo-0067.md)
+[Artigo 67.º](artigo-0067.md)
 
-[Artigo 68.º — Atribuição de quotas provenientes da reserva nacional](artigo-0068.md)
+[Artigo 68.º](artigo-0068.md)
 
-[Artigo 69.º — Gestão das quotas](artigo-0069.md)
+[Artigo 69.º](artigo-0069.md)
 
-[Artigo 70.º — Teor de matéria gorda](artigo-0070.md)
+[Artigo 70.º](artigo-0070.md)
 
-[Artigo 71.º — Reserva nacional](artigo-0071.md)
+[Artigo 71.º](artigo-0071.md)
 
-[Artigo 72.º — Casos de inactividade](artigo-0072.md)
+[Artigo 72.º](artigo-0072.md)
 
-[Artigo 73.º — Cessões temporárias](artigo-0073.md)
+[Artigo 73.º](artigo-0073.md)
 
-[Artigo 74.º — Transferências de quotas juntamente com as terras](artigo-0074.md)
+[Artigo 74.º](artigo-0074.md)
 
-[Artigo 75.º — Medidas especiais de transferência](artigo-0075.md)
+[Artigo 75.º](artigo-0075.md)
 
-[Artigo 76.º — Retenção de quotas](artigo-0076.md)
+[Artigo 76.º](artigo-0076.md)
 
-[Artigo 77.º — Ajudas para a aquisição de quotas](artigo-0077.md)
+[Artigo 77.º](artigo-0077.md)
 
 ## Subsecção III
 
 ### Superação das quotas
 
-[Artigo 78.º — Imposição sobre os excedentes](artigo-0078.md)
+[Artigo 78.º](artigo-0078.md)
 
-[Artigo 79.º — Contribuição dos produtores para a imposição sobre os excedentes devida](artigo-0079.md)
+[Artigo 79.º](artigo-0079.md)
 
-[Artigo 80.º — Imposição sobre os excedentes no que respeita às entregas](artigo-0080.md)
+[Artigo 80.º](artigo-0080.md)
 
-[Artigo 81.º — Papel dos compradores](artigo-0081.md)
+[Artigo 81.º](artigo-0081.md)
 
-[Artigo 82.º — Aprovação](artigo-0082.md)
+[Artigo 82.º](artigo-0082.md)
 
-[Artigo 83.º — Imposição sobre os excedentes no que respeita às vendas directas](artigo-0083.md)
+[Artigo 83.º](artigo-0083.md)
 
-[Artigo 84.º — Montantes pagos em excesso ou não pagos](artigo-0084.md)
+[Artigo 84.º](artigo-0084.md)
 
 ## Secção IV
 
 ### Disposições processuais
 
-[Artigo 85.º — Regras de execução](artigo-0085.md)
+[Artigo 85.º](artigo-0085.md)
 
 ## CAPÍTULO IV
 
@@ -300,87 +300,117 @@
 
 ### Forragens secas
 
-[Artigo 86.º — Empresas elegíveis](artigo-0086.md)
+[Artigo 86.º](artigo-0086.md)
 
-[Artigo 87.º — Adiantamento](artigo-0087.md)
+[Artigo 87.º](artigo-0087.md)
 
-[Artigo 88.º — Taxa de ajuda](artigo-0088.md)
+[Artigo 88.º](artigo-0088.md)
 
-[Artigo 89.º — Quantidade garantida](artigo-0089.md)
+[Artigo 89.º](artigo-0089.md)
 
-[Artigo 90.º — Regras de execução](artigo-0090.md)
+[Artigo 90.º](artigo-0090.md)
 
 ## Subsecção II
 
-### Linho destinado à produção de fibras
+### Linho e cânhamo destinados à produção de fibras
 
-[Artigo 91.º — Elegibilidade](artigo-0091.md)
+[Artigo 91.º](artigo-0091.md)
 
-[Artigo 92.º — Taxa de ajuda](artigo-0092.md)
+[Artigo 92.º](artigo-0092.md)
 
-[Artigo 93.º — Adiantamento](artigo-0093.md)
+[Artigo 93.º](artigo-0093.md)
 
-[Artigo 94.º — Quantidade garantida](artigo-0094.md)
+[Artigo 94.º](artigo-0094.md)
 
-[Artigo 95.º — Regras de execução](artigo-0095.md)
+[Artigo 94.º-A — Ajuda complementar](artigo-0094-a.md)
+
+[Artigo 95.º](artigo-0095.md)
 
 ## Secção II
 
 ### Restituição à produção
 
-[Artigo 96.º — Restituição à produção de amido](artigo-0096.md)
+[Artigo 96.º](artigo-0096.md)
 
-[Artigo 97.º — Restituição à produção no sector do açúcar](artigo-0097.md)
+[Artigo 97.º](artigo-0097.md)
 
-[Artigo 98.º — Condições de concessão](artigo-0098.md)
+[Artigo 98.º](artigo-0098.md)
 
 ## Secção III
 
 ### Ajudas no sector do leite e dos produtos lácteos
 
-[Artigo 99.º — Ajuda para o leite desnatado e o leite em pó desnatado utilizados na alimentação dos animais](artigo-0099.md)
+[Artigo 99.º](artigo-0099.md)
 
-[Artigo 100.º — Ajuda para o leite desnatado transformado em caseína e caseinatos](artigo-0100.md)
+[Artigo 100.º](artigo-0100.md)
 
-[Artigo 101.º — Ajuda à compra de nata, manteiga e manteiga concentrada a preços reduzidos](artigo-0101.md)
+[Artigo 101.º](artigo-0101.md)
 
-[Artigo 102.º — Ajuda à distribuição de produtos lácteos aos alunos](artigo-0102.md)
+[Artigo 102.º](artigo-0102.md)
 
 ## Secção IV
 
 ### Ajudas no sector do azeite e da azeitona de mesa
 
-[Artigo 103.º — Ajudas às organizações de operadores](artigo-0103.md)
+[Artigo 103.º](artigo-0103.md)
+
+## Secção IV-A
+
+### Ajudas no sector das frutas e produtos hortícolas
+
+## Subsecção I
+
+### agrupamentos de produtores
+
+[Artigo 103.º-A — Ajudas aos agrupamentos de produtores](artigo-0103-a.md)
+
+## Subsecção II
+
+### Fundos operacionais e programas operacionais
+
+[Artigo 103.º-B — Fundos operacionais](artigo-0103-b.md)
+
+[Artigo 103.º-C — Programas operacionais](artigo-0103-c.md)
+
+[Artigo 103.º-D — Assistência financeira comunitária](artigo-0103-d.md)
+
+[Artigo 103.º-E — Assistência financeira nacional](artigo-0103-e.md)
+
+[Artigo 103.º-F — Quadro nacional e estratégia nacional para os programas operacionais](artigo-0103-f.md)
+
+[Artigo 103.º-G — Aprovação dos programas operacionais](artigo-0103-g.md)
+
+[Artigo 103.º-H — Regras de execução](artigo-0103-h.md)
 
 ## Secção V
 
 ### Fundo comunitário do tabaco
 
-[Artigo 104.º — Fundo do Tabaco](artigo-0104.md)
+[Artigo 104.º](artigo-0104.md)
 
 ## Secção VI
 
 ### Disposições especiais para o sector da apicultura
 
-[Artigo 105.º — Âmbito de aplicação](artigo-0105.md)
+[Artigo 105.º](artigo-0105.md)
 
-[Artigo 106.º — Medidas elegíveis para ajuda](artigo-0106.md)
+[Artigo 106.º](artigo-0106.md)
 
-[Artigo 107.º — Estudo sobre a estrutura da produção e da comercialização no sector da apicultura](artigo-0107.md)
+[Artigo 107.º](artigo-0107.md)
 
-[Artigo 108.º — Financiamento](artigo-0108.md)
+[Artigo 108.º](artigo-0108.md)
 
-[Artigo 109.º — Consulta](artigo-0109.md)
+[Artigo 109.º](artigo-0109.md)
 
-[Artigo 110.º — Regras de execução](artigo-0110.md)
+[Artigo 110.º](artigo-0110.md)
 
 ## Secção VII
 
 ### Ajudas no sector dos bichos-da-seda
 
-[Artigo 111.º — Ajuda a conceder aos produtores de bichos-da-seda](artigo-0111.md)
+[Artigo 111.º](artigo-0111.md)
 
-[Artigo 112.º — Regras de execução](artigo-0112.md)
+[Artigo 112.º](artigo-0112.md)
 
 ## TÍTULO II
 
@@ -394,31 +424,35 @@
 
 ### Normas de comercialização
 
-[Artigo 113.º — Normas de comercialização](artigo-0113.md)
+[Artigo 113.º](artigo-0113.md)
 
-[Artigo 114.º — Normas de comercialização do leite e produtos lácteos](artigo-0114.md)
+[Artigo 113.º-A — Requisitos adicionais para a comercialização dos produtos do sector das frutas e produtos hortícolas](artigo-0113-a.md)
 
-[Artigo 115.º — Normas de comercialização das matérias gordas](artigo-0115.md)
+[Artigo 113.º-B — Comercialização da carne de bovinos de idade não superior a doze meses](artigo-0113-b.md)
 
-[Artigo 116.º — Normas de comercialização dos produtos dos sectores dos ovos e da carne de aves de capoeira](artigo-0116.md)
+[Artigo 114.º](artigo-0114.md)
 
-[Artigo 117.º — Certificação do lúpulo](artigo-0117.md)
+[Artigo 115.º](artigo-0115.md)
 
-[Artigo 118.º — Normas de comercialização dos azeites e óleos de bagaço de azeitona](artigo-0118.md)
+[Artigo 116.º](artigo-0116.md)
+
+[Artigo 117.º](artigo-0117.md)
+
+[Artigo 118.º](artigo-0118.md)
 
 ## Secção II
 
 ### Condições de produção
 
-[Artigo 119.º — Utilização de caseína e caseinatos no fabrico de queijo](artigo-0119.md)
+[Artigo 119.º](artigo-0119.md)
 
-[Artigo 120.º — Método de produção de álcool etílico agrícola](artigo-0120.md)
+[Artigo 120.º](artigo-0120.md)
 
 ## Secção III
 
 ### Regras processuais
 
-[Artigo 121.º — Adopção de normas, regras de execução e derrogações](artigo-0121.md)
+[Artigo 121.º](artigo-0121.md)
 
 ## CAPÍTULO II
 
@@ -428,25 +462,73 @@
 
 ### Princípios gerais
 
-[Artigo 122.º — Organizações de produtores](artigo-0122.md)
+[Artigo 122.º](artigo-0122.md)
 
-[Artigo 123.º — Organizações interprofissionais](artigo-0123.md)
+[Artigo 123.º](artigo-0123.md)
 
-[Artigo 124.º — Disposições comuns relativas às organizações de produtores e às organizações interprofissionais](artigo-0124.md)
+[Artigo 124.º](artigo-0124.md)
 
-[Artigo 125.º — Organizações de operadores](artigo-0125.md)
+[Artigo 125.º](artigo-0125.md)
+
+## Secção I-A
+
+### Regras relativas às organizações de produtores, às organizações interprofissionais e aos agrupamentos de produtores do sector das frutas e produtos hortícolas
+
+## Subsecção I
+
+### Estatutos e reconhecimento das organizações de produtores
+
+[Artigo 125.º-A — Estatutos das organizações de produtores](artigo-0125-a.md)
+
+[Artigo 125.º-B — Reconhecimento](artigo-0125-b.md)
+
+## Subsecção II
+
+### Associações de organizações de produtores e agrupamentos de produtores
+
+[Artigo 125.º-C — Associações de organizações de produtores no sector das frutas e produtos hortícolas](artigo-0125-c.md)
+
+[Artigo 125.º-D — Externalização](artigo-0125-d.md)
+
+[Artigo 125.º-E — Agrupamentos de produtores do sector das frutas e produtos hortícolas](artigo-0125-e.md)
+
+## Subsecção III
+
+### Extensão das regras aos produtores de uma circunscrição económica
+
+[Artigo 125.º-F — Extensão das regras](artigo-0125-f.md)
+
+[Artigo 125.º-G — Notificação](artigo-0125-g.md)
+
+[Artigo 125.º-H — Revogação da extensão das regras](artigo-0125-h.md)
+
+[Artigo 125.º-I — Contribuições financeiras de produtores não membros](artigo-0125-i.md)
+
+[Artigo 125.º-J — Extensão das regras às associações de organizações de produtores](artigo-0125-j.md)
+
+## Subsecção IV
+
+### Organizações interprofissionais no sector das frutas e produtos hortícolas
+
+[Artigo 125.º-K — Reconhecimento e retirada de reconhecimento](artigo-0125-k.md)
+
+[Artigo 125.º-L — Extensão das regras](artigo-0125-l.md)
+
+[Artigo 125.º-M — Notificação e revogação da extensão das regras](artigo-0125-m.md)
+
+[Artigo 125.º-N — Contribuições financeiras de não membros](artigo-0125-n.md)
 
 ## Secção II
 
 ### Regras relativas às organizações interprofissionais no sector do tabaco
 
-[Artigo 126.º — Pagamento de cotizações por não membros](artigo-0126.md)
+[Artigo 126.º](artigo-0126.md)
 
 ## Secção III
 
 ### Regras processuais
 
-[Artigo 127.º — Regras de execução](artigo-0127.md)
+[Artigo 127.º](artigo-0127.md)
 
 ## PARTE III
 
@@ -456,9 +538,9 @@
 
 ### Disposições gerais
 
-[Artigo 128.º — Princípios gerais](artigo-0128.md)
+[Artigo 128.º](artigo-0128.md)
 
-[Artigo 129.º — Nomenclatura Combinada](artigo-0129.md)
+[Artigo 129.º](artigo-0129.md)
 
 ## CAPÍTULO II
 
@@ -468,51 +550,53 @@
 
 ### Certificados de importação
 
-[Artigo 130.º — Certificados de importação](artigo-0130.md)
+[Artigo 130.º](artigo-0130.md)
 
-[Artigo 131.º — Emissão de certificados](artigo-0131.md)
+[Artigo 131.º](artigo-0131.md)
 
-[Artigo 132.º — Validade](artigo-0132.md)
+[Artigo 132.º](artigo-0132.md)
 
-[Artigo 133.º — Garantia](artigo-0133.md)
+[Artigo 133.º](artigo-0133.md)
 
-[Artigo 134.º — Regras de execução](artigo-0134.md)
+[Artigo 134.º](artigo-0134.md)
 
 ## Secção II
 
 ### Direitos e imposições de importação
 
-[Artigo 135.º — Direitos de importação](artigo-0135.md)
+[Artigo 135.º](artigo-0135.md)
 
-[Artigo 136.º — Cálculo dos direitos de importação de cereais](artigo-0136.md)
+[Artigo 136.º](artigo-0136.md)
 
-[Artigo 137.º — Cálculo dos direitos de importação de arroz descascado](artigo-0137.md)
+[Artigo 137.º](artigo-0137.md)
 
-[Artigo 138.º — Cálculo dos direitos de importação de arroz Basmati descascado](artigo-0138.md)
+[Artigo 138.º](artigo-0138.md)
 
-[Artigo 139.º — Cálculo dos direitos de importação de arroz semibranqueado ou branqueado](artigo-0139.md)
+[Artigo 139.º](artigo-0139.md)
 
-[Artigo 140.º — Cálculo dos direitos de importação das trincas de arroz](artigo-0140.md)
+[Artigo 140.º](artigo-0140.md)
 
-[Artigo 141.º — Direitos de importação adicionais](artigo-0141.md)
+[Artigo 140.º-A — Regime de preços de entrada para os sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas](artigo-0140-a.md)
 
-[Artigo 142.º — Suspensão dos direitos de importação no sector do açúcar](artigo-0142.md)
+[Artigo 141.º](artigo-0141.md)
 
-[Artigo 143.º — Regras de execução](artigo-0143.md)
+[Artigo 142.º](artigo-0142.md)
+
+[Artigo 143.º](artigo-0143.md)
 
 ## Secção III
 
 ### Gestão dos contingentes de importação
 
-[Artigo 144.º — Contingentes pautais](artigo-0144.md)
+[Artigo 144.º](artigo-0144.md)
 
-[Artigo 145.º — Abertura de contingentes pautais](artigo-0145.md)
+[Artigo 145.º](artigo-0145.md)
 
-[Artigo 146.º — Regras específicas](artigo-0146.md)
+[Artigo 146.º](artigo-0146.md)
 
-[Artigo 147.º — Taxas pautais aplicáveis às bananas](artigo-0147.md)
+[Artigo 147.º](artigo-0147.md)
 
-[Artigo 148.º — Regras de execução](artigo-0148.md)
+[Artigo 148.º](artigo-0148.md)
 
 ## Secção IV
 
@@ -522,45 +606,45 @@
 
 ### Disposições especiais aplicáveis às importações nos sectores dos cereais e do arroz
 
-[Artigo 149.º — Importações de misturas de diferentes cereais](artigo-0149.md)
+[Artigo 149.º](artigo-0149.md)
 
-[Artigo 150.º — Importações de misturas de cereais e arroz](artigo-0150.md)
+[Artigo 150.º](artigo-0150.md)
 
-[Artigo 151.º — Importações de misturas de arroz](artigo-0151.md)
+[Artigo 151.º](artigo-0151.md)
 
-[Artigo 152.º — Aplicabilidade da classificação pautal](artigo-0152.md)
+[Artigo 152.º](artigo-0152.md)
 
 ## Subsecção II
 
 ### Regimes preferenciais de importação de açúcar
 
-[Artigo 153.º — Necessidades de abastecimento tradicionais para refinação](artigo-0153.md)
+[Artigo 153.º](artigo-0153.md)
 
-[Artigo 154.º — Preço garantido](artigo-0154.md)
+[Artigo 154.º](artigo-0154.md)
 
-[Artigo 155.º — Compromissos no âmbito do Protocolo relativo ao Açúcar](artigo-0155.md)
+[Artigo 155.º](artigo-0155.md)
 
-[Artigo 156.º — Regras de execução](artigo-0156.md)
+[Artigo 156.º](artigo-0156.md)
 
 ## Subsecção III
 
 ### Disposições especiais aplicáveis às importações de cânhamo
 
-[Artigo 157.º — Importações de cânhamo](artigo-0157.md)
+[Artigo 157.º](artigo-0157.md)
 
 ## Subsecção IV
 
 ### Disposições especiais aplicáveis às importações de lúpulo
 
-[Artigo 158.º — Importações de lúpulo](artigo-0158.md)
+[Artigo 158.º](artigo-0158.md)
 
 ## Secção V
 
 ### Salvaguarda e aperfeiçoamento activo
 
-[Artigo 159.º — Medidas de salvaguarda](artigo-0159.md)
+[Artigo 159.º](artigo-0159.md)
 
-[Artigo 160.º — Suspensão do regime de aperfeiçoamento activo](artigo-0160.md)
+[Artigo 160.º](artigo-0160.md)
 
 ## CAPÍTULO III
 
@@ -570,53 +654,53 @@
 
 ### Certificados de exportação
 
-[Artigo 161.º — Certificados de exportação](artigo-0161.md)
+[Artigo 161.º](artigo-0161.md)
 
 ## Secção II
 
 ### Restituições à exportação
 
-[Artigo 162.º — Âmbito de aplicação das restituições à exportação](artigo-0162.md)
+[Artigo 162.º](artigo-0162.md)
 
-[Artigo 163.º — Atribuição das restituições à exportação](artigo-0163.md)
+[Artigo 163.º](artigo-0163.md)
 
-[Artigo 164.º — Fixação das restituições à exportação](artigo-0164.md)
+[Artigo 164.º](artigo-0164.md)
 
-[Artigo 165.º — Restituições à exportação de malte armazenado](artigo-0165.md)
+[Artigo 165.º](artigo-0165.md)
 
-[Artigo 166.º — Ajustamento da restituição à exportação de cereais](artigo-0166.md)
+[Artigo 166.º](artigo-0166.md)
 
-[Artigo 167.º — Concessão de restituições à exportação](artigo-0167.md)
+[Artigo 167.º](artigo-0167.md)
 
-[Artigo 168.º — Restituições à exportação de animais vivos no sector da carne de bovino](artigo-0168.md)
+[Artigo 168.º](artigo-0168.md)
 
-[Artigo 169.º — Limites aplicáveis às exportações](artigo-0169.md)
+[Artigo 169.º](artigo-0169.md)
 
-[Artigo 170.º — Regras de execução](artigo-0170.md)
+[Artigo 170.º](artigo-0170.md)
 
 ## Secção III
 
 ### Gestão dos contingentes de exportação no sector do leite e produtos lácteos
 
-[Artigo 171.º — Gestão de contingentes pautais abertos por países terceiros](artigo-0171.md)
+[Artigo 171.º](artigo-0171.md)
 
 ## Secção IV
 
 ### Tratamento especial na importação por países terceiros
 
-[Artigo 172.º — Certificados para produtos que beneficiam de um tratamento especial na importação num país terceiro](artigo-0172.md)
+[Artigo 172.º](artigo-0172.md)
 
 ## Secção V
 
 ### Disposições especiais aplicáveis às plantas vivas
 
-[Artigo 173.º — Preços mínimos de exportação](artigo-0173.md)
+[Artigo 173.º](artigo-0173.md)
 
 ## Secção VI
 
 ### Aperfeiçoamento passivo
 
-[Artigo 174.º — Suspensão do regime de aperfeiçoamento passivo](artigo-0174.md)
+[Artigo 174.º](artigo-0174.md)
 
 ## PARTE IV
 
@@ -628,55 +712,57 @@
 
 [Artigo 175.º — Aplicação dos artigos 81.º a 86.º do Tratado](artigo-0175.md)
 
-[Artigo 176.º — Excepções](artigo-0176.md)
+[Artigo 176.º](artigo-0176.md)
 
-[Artigo 177.º — Acordos e práticas concertadas no sector do tabaco](artigo-0177.md)
+[Artigo 176.º-A — Acordos e práticas concertadas no sector das frutas e produtos hortícolas](artigo-0176-a.md)
 
-[Artigo 178.º — Carácter obrigatório de acordos e práticas concertadas para não membros no sector do tabaco](artigo-0178.md)
+[Artigo 177.º](artigo-0177.md)
 
-[Artigo 179.º — Regras de execução aplicáveis a acordos e práticas concertadas no sector do tabaco](artigo-0179.md)
+[Artigo 178.º](artigo-0178.md)
+
+[Artigo 179.º — Regras de execução aplicáveis a acordos e práticas concertadas nos sectores das frutas e produtos hortícolas e do tabaco](artigo-0179.md)
 
 ## CAPÍTULO II
 
 ### Regras relativas às ajudas estatais
 
-[Artigo 180.º — Aplicação dos artigos 87.º, 88.º e 89.º do Tratado](artigo-0180.md)
+[Artigo 180.º — Aplicação dos artigos 87.°, 88.° e 89.° do Tratado](artigo-0180.md)
 
-[Artigo 181.º — Disposições específicas para o sector do leite e produtos lácteos](artigo-0181.md)
+[Artigo 181.º](artigo-0181.md)
 
-[Artigo 182.º — Disposições nacionais específicas](artigo-0182.md)
+[Artigo 182.º](artigo-0182.md)
 
 ## PARTE V
 
 ### DISPOSIÇÕES ESPECÍFICAS PARA CERTOS SECTORES
 
-[Artigo 183.º — Imposição para promoção no sector do leite e dos produtos lácteos](artigo-0183.md)
+[Artigo 183.º](artigo-0183.md)
 
-[Artigo 184.º — Relatórios sectoriais](artigo-0184.md)
+[Artigo 184.º](artigo-0184.md)
 
-[Artigo 185.º — Registo de contratos no sector do lúpulo](artigo-0185.md)
+[Artigo 185.º](artigo-0185.md)
 
-[Artigo 186.º — Perturbações dos preços no mercado interno](artigo-0186.md)
+[Artigo 186.º](artigo-0186.md)
 
-[Artigo 187.º — Perturbações causadas pelas cotações ou pelos preços no mercado mundial](artigo-0187.md)
+[Artigo 187.º](artigo-0187.md)
 
-[Artigo 188.º — Condições relativas às medidas a aplicar em caso de perturbação e regras de execução](artigo-0188.md)
+[Artigo 188.º](artigo-0188.md)
 
-[Artigo 189.º — Comunicações no sector do álcool etílico](artigo-0189.md)
+[Artigo 189.º](artigo-0189.md)
 
 ## PARTE VI
 
 ### DISPOSIÇÕES GERAIS
 
-[Artigo 190.º — Disposições financeiras](artigo-0190.md)
+[Artigo 190.º](artigo-0190.md)
 
-[Artigo 191.º — Emergência](artigo-0191.md)
+[Artigo 191.º](artigo-0191.md)
 
-[Artigo 192.º — Intercâmbio de informações entre os Estados-Membros e a Comissão](artigo-0192.md)
+[Artigo 192.º](artigo-0192.md)
 
-[Artigo 193.º — Cláusula de evasão](artigo-0193.md)
+[Artigo 193.º](artigo-0193.md)
 
-[Artigo 194.º — Controlos e medidas e sanções administrativas e respectiva comunicação](artigo-0194.md)
+[Artigo 194.º](artigo-0194.md)
 
 ## PARTE VII
 
@@ -686,164 +772,636 @@
 
 ### Disposições de execução
 
-[Artigo 195.º — Comité](artigo-0195.md)
+[Artigo 195.º](artigo-0195.md)
 
-[Artigo 196.º — Organização do Comité](artigo-0196.md)
+[Artigo 196.º](artigo-0196.md)
 
 ## CAPÍTULO II
 
 ### Disposições transitórias e finais
 
-[Artigo 197.º — Alterações ao Regulamento (CE) n.º 1493/1999](artigo-0197.md)
+[Artigo 197.º](artigo-0197.md)
 
-[Artigo 198.º — Alterações ao Regulamento (CE) n.º 2200/96](artigo-0198.md)
+[Artigo 198.º](artigo-0198.md)
 
-[Artigo 199.º — Alterações ao Regulamento (CE) n.º 2201/96](artigo-0199.md)
+[Artigo 199.º](artigo-0199.md)
 
-[Artigo 200.º — Alterações ao Regulamento (CE) n.º 1184/2006](artigo-0200.md)
+[Artigo 200.º](artigo-0200.md)
 
-[Artigo 201.º — Revogações](artigo-0201.md)
+[Artigo 201.º](artigo-0201.md)
 
-[Artigo 202.º — Remissões](artigo-0202.md)
+[Artigo 202.º](artigo-0202.md)
 
-[Artigo 203.º — Regras transitórias](artigo-0203.md)
+[Artigo 203.º](artigo-0203.md)
 
-[Artigo 204.º — Entrada em vigor](artigo-0204.md)
+[Artigo 203.º-A — Regras transitórias nos sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas](artigo-0203-a.md)
+
+[Artigo 204.º](artigo-0204.md)
+
+## ANEXO I
+
+### LISTA DOS PRODUTOS A QUE SE REFERE O N.º 1 DO ARTIGO 1.º
+
+[Parte I: Cereais](anexo-i/parte-i-cereais.md)
+
+[Parte II: Arroz](anexo-i/parte-ii-arroz.md)
+
+[Parte III: Açúcar](anexo-i/parte-iii-acucar.md)
+
+[Parte IV: Forragens secas](anexo-i/parte-iv-forragens-secas.md)
+
+[Parte V: Sementes](anexo-i/parte-v-sementes.md)
+
+[Parte VI: Lúpulo](anexo-i/parte-vi-lupulo.md)
+
+[Parte VII: Azeite e azeitonas de mesa](anexo-i/parte-vii-azeite-e-azeitonas-de-mesa.md)
+
+[Parte VIII: Linho e cânhamo destinados à produção de fibras](anexo-i/parte-viii-linho-e-canhamo-destinados-a-producao-de-fibras.md)
+
+[Parte IX: Frutas e produtos hortícolas](anexo-i/parte-ix-frutas-e-produtos-horticolas.md)
+
+[Parte X: Produtos transformados à base de frutas e produtos hortícolas](anexo-i/parte-x-produtos-transformados-a-base-de-frutas-e-produtos-h.md)
+
+[Parte XI: Bananas](anexo-i/parte-xi-bananas.md)
+
+[Parte XII: Vinho](anexo-i/parte-xii-vinho.md)
+
+[Parte XIII: Plantas vivas e produtos de floricultura](anexo-i/parte-xiii-plantas-vivas-e-produtos-de-floricultura.md)
+
+[Parte XIV: Tabaco em rama](anexo-i/parte-xiv-tabaco-em-rama.md)
+
+[Parte XV: Carne de bovino](anexo-i/parte-xv-carne-de-bovino.md)
+
+[Parte XVI: Leite e produtos lácteos](anexo-i/parte-xvi-leite-e-produtos-lacteos.md)
+
+[Parte XVII: Carne de suíno](anexo-i/parte-xvii-carne-de-suino.md)
+
+[Parte XVIII: Carnes de ovino e de caprino](anexo-i/parte-xviii-carnes-de-ovino-e-de-caprino.md)
+
+[Parte XIX: Ovos](anexo-i/parte-xix-ovos.md)
+
+[Parte XX: Carne de aves de capoeira](anexo-i/parte-xx-carne-de-aves-de-capoeira.md)
+
+[Parte XXI: Outros produtos](anexo-i/parte-xxi-outros-produtos.md)
+
+## ANEXO II
+
+### LISTA DOS PRODUTOS A QUE SE REFERE O N.º 3 DO ARTIGO 1.º
+
+[Parte I: Álcool etílico de origem agrícola](anexo-ii/parte-i-alcool-etilico-de-origem-agricola.md)
+
+[Parte II: Produtos apícolas](anexo-ii/parte-ii-produtos-apicolas.md)
+
+[Parte III: Bichos-da-seda](anexo-ii/parte-iii-bichos-da-seda.md)
+
+## ANEXO III
+
+### DEFINIÇÕES A QUE SE REFERE O N.º 1 DO ARTIGO 2.º
+
+[Parte I: Definições relativas ao sector do arroz](anexo-iii/parte-i-definicoes-relativas-ao-sector-do-arroz.md)
+
+[Parte II: Definições relativas ao sector do açúcar](anexo-iii/parte-ii-definicoes-relativas-ao-sector-do-acucar.md)
+
+[Parte III: Definições relativas ao sector do lúpulo](anexo-iii/parte-iii-definicoes-relativas-ao-sector-do-lupulo.md)
+
+[Parte IV: Definições relativas ao sector da carne de bovino](anexo-iii/parte-iv-definicoes-relativas-ao-sector-da-carne-de-bovino.md)
+
+[Parte V: Definições relativas ao sector do leite e dos produtos lácteos](anexo-iii/parte-v-definicoes-relativas-ao-sector-do-leite-e-dos-produt.md)
+
+[Parte VI: Definições relativas ao sector dos ovos](anexo-iii/parte-vi-definicoes-relativas-ao-sector-dos-ovos.md)
+
+[Parte VII: Definições relativas ao sector da carne de aves de capoeira](anexo-iii/parte-vii-definicoes-relativas-ao-sector-da-carne-de-aves-de.md)
+
+[Parte VIII: Definições relativas ao sector da apicultura](anexo-iii/parte-viii-definicoes-relativas-ao-sector-da-apicultura.md)
+
+## ANEXO IV
+
+### QUALIDADE-TIPO DO ARROZ E DO AÇÚCAR
+
+[A. Qualidade-tipo do arroz paddy](anexo-iv/a-qualidade-tipo-do-arroz-paddy.md)
+
+### B. Qualidade-tipo do açúcar
+
+[I. Qualidade-tipo da beterraba açucareira](anexo-iv/i-qualidade-tipo-da-beterraba-acucareira.md)
+
+[II. Qualidade-tipo do açúcar branco](anexo-iv/ii-qualidade-tipo-do-acucar-branco.md)
+
+[III. Qualidade-tipo do açúcar bruto](anexo-iv/iii-qualidade-tipo-do-acucar-bruto.md)
+
+## ANEXO V
+
+### GRELHAS COMUNITÁRIAS DE CLASSIFICAÇÃO DE CARCAÇAS A QUE SE REFERE O ARTIGO 42.º
+
+### A. Grelha comunitária de classificação das carcaças de bovinos adultos
+
+[I. Definições](anexo-v/i-definicoes.md)
+
+[II. Categorias](anexo-v/ii-categorias.md)
+
+[III. Classificação](anexo-v/iii-classificacao.md)
+
+[IV. Apresentação](anexo-v/iv-apresentacao.md)
+
+[V. Classificação e identificação](anexo-v/v-classificacao-e-identificacao.md)
+
+### B. Grelha comunitária para a classificação de carcaças de suínos
+
+[I. Definição](anexo-v/i-definicao.md)
+
+[II. Classificação](anexo-v/ii-classificacao.md)
+
+[III. Apresentação](anexo-v/iii-apresentacao.md)
+
+[IV. Teor de carne magra](anexo-v/iv-teor-de-carne-magra.md)
+
+[V. Identificação das carcaças](anexo-v/v-identificacao-das-carcacas.md)
+
+### C. Grelha comunitária para a classificação de carcaças de ovinos
+
+[I. Definição](anexo-v/i-definicao-2.md)
+
+[II. Categorias](anexo-v/ii-categorias-2.md)
+
+[III. Classificação](anexo-v/iii-classificacao-2.md)
+
+[IV. Apresentação](anexo-v/iv-apresentacao-2.md)
+
+[V. Identificação das carcaças](anexo-v/v-identificacao-das-carcacas-2.md)
+
+## ANEXO VI
+
+[QUOTAS NACIONAIS E REGIONAIS A QUE SE REFEREM OS ARTIGOS 56.º E 59.º](anexo-vi/quotas-nacionais-e-regionais-a-que-se-referem-os-artigos-56.md)
+
+## ANEXO VII
+
+[QUOTAS SUPLEMENTARES DE ISOGLICOSE REFERIDAS NO N.º 2 DO ARTIGO 58.º](anexo-vii/quotas-suplementares-de-isoglicose-referidas-no-n-o-2-do-art.md)
+
+## ANEXO VIII
+
+### REGRAS PORMENORIZADAS RELATIVAS ÀS TRANSFERÊNCIAS DE QUOTAS DE AÇÚCAR OU ISOGLICOSE AO ABRIGO DO ARTIGO 60.º
+
+[I](anexo-viii/i.md)
+
+[II](anexo-viii/ii.md)
+
+[III](anexo-viii/iii.md)
+
+[IV](anexo-viii/iv.md)
+
+[V](anexo-viii/v.md)
+
+[VI](anexo-viii/vi.md)
+
+[VII](anexo-viii/vii.md)
+
+## ANEXO IX
+
+### QUOTAS NACIONAIS E QUANTIDADES DA RESERVA DE REESTRUTURAÇÃO A QUE SE REFERE O ARTIGO 66.º
+
+[1. Quotas nacionais](anexo-ix/1-quotas-nacionais.md)
+
+[2. Reservas especiais de reestruturação](anexo-ix/2-reservas-especiais-de-reestruturacao.md)
+
+## ANEXO X
+
+[TEOR DE MATÉRIA GORDA DE REFERÊNCIA A QUE SE REFERE O ARTIGO 70.º](anexo-x/teor-de-materia-gorda-de-referencia-a-que-se-refere-o-artigo.md)
+
+[ANEXO XI](anexo-xi/anexo.md)
+
+[Zona I](anexo-xi/zona-i.md)
+
+[Zona II](anexo-xi/zona-ii.md)
+
+## ANEXO XI-A
+
+### COMERCIALIZAÇÃO DA CARNE DE BOVINOS DE IDADE NÃO SUPERIOR A DOZE MESES EM CONFORMIDADE COM O ARTIGO 113.º-B
+
+[I. Definição](anexo-xi-a/i-definicao.md)
+
+[II. Classificação dos bovinos de idade não superior a doze meses no matadouro](anexo-xi-a/ii-classificacao-dos-bovinos-de-idade-nao-superior-a-doze-me.md)
+
+[III. Denominações de venda](anexo-xi-a/iii-denominacoes-de-venda.md)
+
+[IV. Informações obrigatórias no rótulo](anexo-xi-a/iv-informacoes-obrigatorias-no-rotulo.md)
+
+[V. Informações facultativas no rótulo](anexo-xi-a/v-informacoes-facultativas-no-rotulo.md)
+
+[VI. Registo](anexo-xi-a/vi-registo.md)
+
+[VII. Controlos oficiais](anexo-xi-a/vii-controlos-oficiais.md)
+
+[VIII. Carne importada de países terceiros](anexo-xi-a/viii-carne-importada-de-paises-terceiros.md)
+
+[IX. Sanções](anexo-xi-a/ix-sancoes.md)
+
+## ANEXO XII
+
+### DEFINIÇÕES E DESIGNAÇÕES RELATIVAS AO LEITE E PRODUTOS LÁCTEOS A QUE SE REFERE O N.º 1 DO ARTIGO 114.º
+
+[I. Definições](anexo-xii/i-definicoes.md)
+
+[II. Utilização da designação «leite»](anexo-xii/ii-utilizacao-da-designacao-leite.md)
+
+[III. Utilização das designações no caso de produtos concorrentes](anexo-xii/iii-utilizacao-das-designacoes-no-caso-de-produtos-concorren.md)
+
+[IV. Listas de produtos; comunicações](anexo-xii/iv-listas-de-produtos-comunicacoes.md)
+
+## ANEXO XIII
+
+### COMERCIALIZAÇÃO DE LEITE PARA CONSUMO HUMANO A QUE SE REFERE O N.º 2 DO ARTIGO 114.º
+
+[I. Definições](anexo-xiii/i-definicoes.md)
+
+[II. Entrega ou venda ao consumidor final](anexo-xiii/ii-entrega-ou-venda-ao-consumidor-final.md)
+
+[III. Leite para consumo](anexo-xiii/iii-leite-para-consumo.md)
+
+[IV. Produtos importados](anexo-xiii/iv-produtos-importados.md)
+
+[VI. Controlos e sanções e sua comunicação](anexo-xiii/vi-controlos-e-sancoes-e-sua-comunicacao.md)
+
+## ANEXO XIV
+
+### NORMAS DE COMERCIALIZAÇÃO DOS PRODUTOS DOS SECTORES DOS OVOS E DA CARNE DE AVES DE CAPOEIRA A QUE SE REFERE O ARTIGO 116.º
+
+### A. Normas de comercialização dos ovos de galinhas da espécie Gallus gallus
+
+[I. Âmbito de aplicação](anexo-xiv/i-ambito-de-aplicacao.md)
+
+[II. Classificação em função da qualidade e do peso](anexo-xiv/ii-classificacao-em-funcao-da-qualidade-e-do-peso.md)
+
+[III. Marcação dos ovos](anexo-xiv/iii-marcacao-dos-ovos.md)
+
+[IV. Importação de ovos](anexo-xiv/iv-importacao-de-ovos.md)
+
+### B. Normas de comercialização da carne de aves de capoeira
+
+[I. Âmbito de aplicação](anexo-xiv/i-ambito-de-aplicacao-2.md)
+
+[II. Definições](anexo-xiv/ii-definicoes.md)
+
+[III. Classificação em função da qualidade e do peso](anexo-xiv/iii-classificacao-em-funcao-da-qualidade-e-do-peso.md)
+
+### C. Normas de comercialização para a produção e comercialização de ovos para incubação e de pintos de aves de capoeira
+
+[I. Âmbito de aplicação](anexo-xiv/i-ambito-de-aplicacao-3.md)
+
+[II. Marcação e embalagem de ovos para incubação](anexo-xiv/ii-marcacao-e-embalagem-de-ovos-para-incubacao.md)
+
+[III. Embalagem de pintos](anexo-xiv/iii-embalagem-de-pintos.md)
+
+## ANEXO XV
+
+### NORMAS DE COMERCIALIZAÇÃO APLICÁVEIS ÀS MATÉRIAS GORDAS PARA BARRAR A QUE SE REFERE O ARTIGO 115.º
+
+[I. Denominações de venda](anexo-xv/i-denominacoes-de-venda.md)
+
+[II. Rotulagem e apresentação](anexo-xv/ii-rotulagem-e-apresentacao.md)
+
+[III. Terminologia](anexo-xv/iii-terminologia.md)
+
+[IV. Regras nacionais](anexo-xv/iv-regras-nacionais.md)
+
+[V. Produtos importados](anexo-xv/v-produtos-importados.md)
+
+[VI. Sanções](anexo-xv/vi-sancoes.md)
+
+[Apêndice ao Anexo XV](anexo-xv/apendice-ao-anexo-xv.md)
+
+## ANEXO XVI
+
+### DESIGNAÇÕES E DEFINIÇÕES DOS AZEITES E ÓLEOS DE BAGAÇO DE AZEITONA A QUE SE REFERE O ARTIGO 118.º
+
+[1. AZEITES VIRGENS](anexo-xvi/1-azeites-virgens.md)
+
+[2. AZEITE REFINADO](anexo-xvi/2-azeite-refinado.md)
+
+[3. AZEITE — COMPOSTO POR AZEITE REFINADO E AZEITE VIRGEM](anexo-xvi/3-azeite.md)
+
+[4. ÓLEO DE BAGAÇO DE AZEITONA BRUTO](anexo-xvi/4-oleo-de-bagaco-de-azeitona-bruto.md)
+
+[5. ÓLEO DE BAGAÇO DE AZEITONA REFINADO](anexo-xvi/5-oleo-de-bagaco-de-azeitona-refinado.md)
+
+[6. ÓLEO DE BAGAÇO DE AZEITONA](anexo-xvi/6-oleo-de-bagaco-de-azeitona.md)
+
+## ANEXO XVI-A
+
+### LISTA EXAUSTIVA DAS REGRAS QUE PODEM SER TORNADAS EXTENSIVAS AOS PRODUTORES NÃO MEMBROS AO ABRIGO DO ARTIGO 125.º-F E DO ARTIGO 125.º-L
+
+[1. Regras de conhecimento da produção](anexo-xvi-a/1-regras-de-conhecimento-da-producao.md)
+
+[2. Regras de produção](anexo-xvi-a/2-regras-de-producao.md)
+
+[3. Regras de comercialização](anexo-xvi-a/3-regras-de-comercializacao.md)
+
+[4. Regras de protecção do ambiente](anexo-xvi-a/4-regras-de-proteccao-do-ambiente.md)
+
+### 5. Regras relativas à promoção e comunicação no contexto da prevenção e gestão de crises a que se refere a alínea c) do n.º 2 do artigo 103.º-C.
+
+## ANEXO XVII
+
+### DIREITOS DE IMPORTAÇÃO DE ARROZ REFERIDOS NOS ARTIGOS 137.º E 139.º
+
+[1. Direitos de importação aplicáveis ao arroz descascado](anexo-xvii/1-direitos-de-importacao-aplicaveis-ao-arroz-descascado.md)
+
+[2. Direitos de importação aplicáveis ao arroz semibranqueado ou branqueado](anexo-xvii/2-direitos-de-importacao-aplicaveis-ao-arroz-semibranqueado.md)
+
+## ANEXO XVIII
+
+[VARIEDADES DE ARROZ BASMATI A QUE SE REFERE O ARTIGO 138.º](anexo-xviii/variedades-de-arroz-basmati-a-que-se-refere-o-artigo-138-o.md)
+
+## ANEXO XIX
+
+[ESTADOS REFERIDOS NO N.º 3 DO ARTIGO 153.º, NA ALÍNEA b) DO N.º 1 DO ARTIGO 154.º E NO PONTO 12 DA PARTE II DO ANEXO III](anexo-xix/estados-referidos-no-n-o-3-do-artigo-153-o-na-alinea-b-do-n.md)
+
+## ANEXO XX
+
+### LISTA DE MERCADORIAS DOS SECTORES DOS CEREAIS, DO ARROZ, DO AÇÚCAR, DO LEITE E DOS OVOS PARA EFEITOS DA SUBALÍNEA II) DA ALÍNEA A) DO ARTIGO 26.º E PARA A CONCESSÃO DAS RESTITUIÇÕES À EXPORTAÇÃO A QUE SE REFERE A SECÇÃO II DO CAPÍTULO III DA PARTE III
+
+[Parte I: Cereais](anexo-xx/parte-i-cereais.md)
+
+[Parte II: Arroz](anexo-xx/parte-ii-arroz.md)
+
+[Parte III: Açúcar](anexo-xx/parte-iii-acucar.md)
+
+[Parte IV: Leite](anexo-xx/parte-iv-leite.md)
+
+[Parte V: Ovos](anexo-xx/parte-v-ovos.md)
+
+## ANEXO XXI
+
+[LISTA DE CERTAS MERCADORIAS QUE CONTÊM AÇÚCAR PARA EFEITOS DA CONCESSÃO DAS RESTITUIÇÕES À EXPORTAÇÃO A QUE SE REFERE A SECÇÃO II DO CAPÍTULO III DA PARTE III](anexo-xxi/lista-de-certas-mercadorias-que-contem-acucar-para-efeitos-d.md)
+
+## ANEXO XXII
+
+### QUADROS DE CORRESPONDÊNCIA A QUE SE REFERE O ARTIGO 202.º
+
+[1. Regulamento (CEE) n.º 234/68](anexo-xxii/1-regulamento-cee-n-o-234-68.md)
+
+[2. Regulamento (CEE) n.º 827/68](anexo-xxii/2-regulamento-cee-n-o-827-68.md)
+
+[3. Regulamento (CEE) n.º 2729/75](anexo-xxii/3-regulamento-cee-n-o-2729-75.md)
+
+[4. Regulamento (CEE) n.º 2759/75](anexo-xxii/4-regulamento-cee-n-o-2759-75.md)
+
+[5. Regulamento (CEE) n.º 2771/75](anexo-xxii/5-regulamento-cee-n-o-2771-75.md)
+
+[6. Regulamento (CEE) n.º 2777/75](anexo-xxii/6-regulamento-cee-n-o-2777-75.md)
+
+[7. Regulamento (CEE) n.º 2782/75](anexo-xxii/7-regulamento-cee-n-o-2782-75.md)
+
+[8. Regulamento (CEE) n.º 707/76](anexo-xxii/8-regulamento-cee-n-o-707-76.md)
+
+[9. Regulamento (CEE) n.º 1055/77](anexo-xxii/9-regulamento-cee-n-o-1055-77.md)
+
+[10. Regulamento (CEE) n.º 2931/79](anexo-xxii/10-regulamento-cee-n-o-2931-79.md)
+
+[11. Regulamento (CEE) n.º 3220/84](anexo-xxii/11-regulamento-cee-n-o-3220-84.md)
+
+[12. Regulamento (CEE) n.º 1898/87](anexo-xxii/12-regulamento-cee-n-o-1898-87.md)
+
+[13. Regulamento (CEE) n.º 3730/87](anexo-xxii/13-regulamento-cee-n-o-3730-87.md)
+
+[14. Regulamento (CEE) n.º 1186/90](anexo-xxii/14-regulamento-cee-n-o-1186-90.md)
+
+[15. Regulamento (CEE) n.º 1906/90](anexo-xxii/15-regulamento-cee-n-o-1906-90.md)
+
+[16. Regulamento (CEE) n.º 2204/90](anexo-xxii/16-regulamento-cee-n-o-2204-90.md)
+
+[17. Regulamento (CEE) n.º 2075/92](anexo-xxii/17-regulamento-cee-n-o-2075-92.md)
+
+[18. Regulamento (CEE) n.º 2077/92](anexo-xxii/18-regulamento-cee-n-o-2077-92.md)
+
+[19. Regulamento (CEE) n.º 2137/92](anexo-xxii/19-regulamento-cee-n-o-2137-92.md)
+
+[20. Regulamento (CEE) n.º 404/93](anexo-xxii/20-regulamento-cee-n-o-404-93.md)
+
+[21. Regulamento (CE) n.º 2991/94](anexo-xxii/21-regulamento-ce-n-o-2991-94.md)
+
+[22. Regulamento (CE) n.º 2200/96](anexo-xxii/22-regulamento-ce-n-o-2200-96.md)
+
+[23. Regulamento (CE) n.º 2201/96](anexo-xxii/23-regulamento-ce-n-o-2201-96.md)
+
+[24. Regulamento (CE) n.º 2597/97](anexo-xxii/24-regulamento-ce-n-o-2597-97.md)
+
+[25. Regulamento (CE) n.º 1254/1999](anexo-xxii/25-regulamento-ce-n-o-1254-1999.md)
+
+[26. Regulamento (CE) n.º 1255/1999](anexo-xxii/26-regulamento-ce-n-o-1255-1999.md)
+
+[27. Regulamento (CE) n.º 2250/1999](anexo-xxii/27-regulamento-ce-n-o-2250-1999.md)
+
+[28. Regulamento (CE) n.º 1493/1999](anexo-xxii/28-regulamento-ce-n-o-1493-1999.md)
+
+[29. Regulamento (CE) n.º 1673/2000](anexo-xxii/29-regulamento-ce-n-o-1673-2000.md)
+
+[30. Regulamento (CE) n.º 2529/2001](anexo-xxii/30-regulamento-ce-n-o-2529-2001.md)
+
+[31. Regulamento (CE) n.º 670/2003](anexo-xxii/31-regulamento-ce-n-o-670-2003.md)
+
+[32. Regulamento (CE) n.º 1784/2003](anexo-xxii/32-regulamento-ce-n-o-1784-2003.md)
+
+[33. Regulamento (CE) n.º 1785/2003](anexo-xxii/33-regulamento-ce-n-o-1785-2003.md)
+
+[34. Regulamento (CE) n.º 1786/2003](anexo-xxii/34-regulamento-ce-n-o-1786-2003.md)
+
+[35. Regulamento (CE) n.º 1788/2003](anexo-xxii/35-regulamento-ce-n-o-1788-2003.md)
+
+[36. Regulamento (CE) n.º 797/2004](anexo-xxii/36-regulamento-ce-n-o-797-2004.md)
+
+[37. Regulamento (CE) n.º 865/2004](anexo-xxii/37-regulamento-ce-n-o-865-2004.md)
+
+[38. Regulamento (CE) n.º 1947/2005](anexo-xxii/38-regulamento-ce-n-o-1947-2005.md)
+
+[39. Regulamento (CE) n.º 1952/2005](anexo-xxii/39-regulamento-ce-n-o-1952-2005.md)
+
+[40. Regulamento (CE) n.º 318/2006](anexo-xxii/40-regulamento-ce-n-o-318-2006.md)
+
+[41. Regulamento (CE) n.º 1028/2006](anexo-xxii/41-regulamento-ce-n-o-1028-2006.md)
+
+[42. Regulamento (CE) n.º 1183/2006](anexo-xxii/42-regulamento-ce-n-o-1183-2006.md)
+
+[43. Regulamento (CE) n.º 1184/2006](anexo-xxii/43-regulamento-ce-n-o-1184-2006.md)
+
+[44. Regulamento (CE) n.º 1544/2006](anexo-xxii/44-regulamento-ce-n-o-1544-2006.md)
+
+[45. Regulamento (CE) n.º 700/2007](anexo-xxii/45-regulamento-ce-n-o-700-2007.md)
+
+[46. Regulamento (CE) n.º 1182/2007](anexo-xxii/46-regulamento-ce-n-o-1182-2007.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc1-L_2007299PT.01000101-E0001) Parecer emitido em 24 de Maio de 2007 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0001)) Parecer emitido em 24 de Maio de 2007 (ainda não publicado no Jornal Oficial).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc2-L_2007299PT.01000101-E0002) [JO L 55 de 2.3.1968, p. 1](http://publications.europa.eu/resource/oj/JOL_1968_055_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 ([JO L 122 de 16.5.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_122_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0002)) JO L 55 de 2.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc3-L_2007299PT.01000101-E0003) [JO L 151 de 30.6.1968, p. 16](http://publications.europa.eu/resource/oj/JOL_1968_151_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 865/2004 ([JO L 161 de 30.4.2004, p. 97](http://publications.europa.eu/resource/oj/JOL_2004_161_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0003)) JO L 151 de 30.6.1968, p. 16. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 865/2004 (JO L 161 de 30.4.2004, p. 97).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc4-L_2007299PT.01000101-E0004) [JO L 282 de 1.11.1975, p. 1](http://publications.europa.eu/resource/oj/JOL_1975_282_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005 ([JO L 307 de 25.11.2005, p. 2](http://publications.europa.eu/resource/oj/JOL_2005_307_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0004)) JO L 282 de 1.11.1975, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005 (JO L 307 de 25.11.2005, p. 2).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc5-L_2007299PT.01000101-E0005) [JO L 282 de 1.11.1975, p. 49](http://publications.europa.eu/resource/oj/JOL_1975_282_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 679/2006 ([JO L 119 de 4.5.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_119_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0005)) JO L 282 de 1.11.1975, p. 49. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 679/2006 (JO L 119 de 4.5.2006, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc6-L_2007299PT.01000101-E0006) [JO L 282 de 1.11.1975, p. 77](http://publications.europa.eu/resource/oj/JOL_1975_282_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 679/2006.
+> ([^6^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0006)) JO L 282 de 1.11.1975, p. 77. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 679/2006.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc7-L_2007299PT.01000101-E0007) [JO L 215 de 30.7.1992, p. 70](http://publications.europa.eu/resource/oj/JOL_1992_215_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1679/2005 ([JO L 271 de 15.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_271_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0007)) JO L 215 de 30.7.1992, p. 70. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1679/2005 (JO L 271 de 15.10.2005, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc8-L_2007299PT.01000101-E0008) [JO L 47 de 25.2.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_047_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2013/2006 ([JO L 384 de 29.12.2006, p. 13](http://publications.europa.eu/resource/oj/JOL_2006_384_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0008)) JO L 47 de 25.2.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2013/2006 (JO L 384 de 29.12.2006, p. 13).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc9-L_2007299PT.01000101-E0009) [JO L 297 de 21.11.1996, p. 1](http://publications.europa.eu/resource/oj/JOL_1996_297_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007 ([JO L 273 de 17.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_273_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0009)) JO L 297 de 21.11.1996, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007 (JO L 273 de 17.10.2007, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc10-L_2007299PT.01000101-E0010) [JO L 297 de 21.11.1996, p. 29](http://publications.europa.eu/resource/oj/JOL_1996_297_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007.
+> ([^10^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0010)) JO L 297 de 21.11.1996, p. 29. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc11-L_2007299PT.01000101-E0011) [JO L 160 de 26.6.1999, p. 21](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005.
+> ([^11^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0011)) JO L 160 de 26.6.1999, p. 21. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc12-L_2007299PT.01000101-E0012) [JO L 160 de 26.6.1999, p. 48](http://publications.europa.eu/resource/oj/JOL_1999_160_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1152/2007 ([JO L 258 de 4.10.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_258_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0012)) JO L 160 de 26.6.1999, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1152/2007 (JO L 258 de 4.10.2007, p. 3).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc13-L_2007299PT.01000101-E0013) [JO L 179 de 14.7.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_179_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 ([JO L 363 de 20.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_363_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0013)) JO L 179 de 14.7.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc14-L_2007299PT.01000101-E0014) [JO L 193 de 29.7.2000, p. 16](http://publications.europa.eu/resource/oj/JOL_2000_193_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 953/2006 ([JO L 175 de 29.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_175_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0014)) JO L 193 de 29.7.2000, p. 16. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 953/2006 (JO L 175 de 29.6.2006, p. 1).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc15-L_2007299PT.01000101-E0015) [JO L 341 de 22.12.2001, p. 3](http://publications.europa.eu/resource/oj/JOL_2001_341_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005.
+> ([^15^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0015)) JO L 341 de 22.12.2001, p. 3. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1913/2005.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc16-L_2007299PT.01000101-E0016) [JO L 270 de 21.10.2003, p. 78](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 735/2007 ([JO L 169 de 29.6.2007, p. 6](http://publications.europa.eu/resource/oj/JOL_2007_169_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0016)) JO L 270 de 21.10.2003, p. 78. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 735/2007 (JO L 169 de 29.6.2007, p. 6).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc17-L_2007299PT.01000101-E0017) [JO L 270 de 21.10.2003, p. 96](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 797/2006 ([JO L 144 de 31.5.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_144_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0017)) JO L 270 de 21.10.2003, p. 96. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 797/2006 (JO L 144 de 31.5.2006, p. 1).
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc18-L_2007299PT.01000101-E0018) [JO L 270 de 21.10.2003, p. 114](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 456/2006 ([JO L 82 de 21.3.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_082_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0018)) JO L 270 de 21.10.2003, p. 114. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 456/2006 (JO L 82 de 21.3.2006, p. 1).
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc19-L_2007299PT.01000101-E0019) [JO L 161 de 30.4.2004, p. 97](http://publications.europa.eu/resource/oj/JOL_2004_161_R_TOC). Rectificação no [JO L 206 de 9.6.2004, p. 37](http://publications.europa.eu/resource/oj/JOL_2004_206_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0019)) JO L 161 de 30.4.2004, p. 97. Rectificação no JO L 206 de 9.6.2004, p. 37.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc20-L_2007299PT.01000101-E0020) [JO L 312 de 29.11.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_312_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1247/2007 ([JO L 282 de 26.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_282_R_TOC)).
+> ([^20^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0020)) JO L 312 de 29.11.2005, p. 3. Regulamento alterado pelo Regulamento (CE) n.º 1247/2007 (JO L 282 de 26.10.2007, p. 1).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc21-L_2007299PT.01000101-E0021) [JO L 314 de 30.11.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_314_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0021)) JO L 314 de 30.11.2005, p. 1.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc22-L_2007299PT.01000101-E0022) [JO L 58 de 28.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_058_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1260/2007 ([JO L 283 de 27.10.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_283_R_TOC)).
+> ([^22^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0022)) JO L 58 de 28.2.2006, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1260/2007 (JO L 283 de 27.10.2007, p. 1).
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc23-L_2007299PT.01000101-E0023) [JO L 97 de 15.4.2003, p. 6](http://publications.europa.eu/resource/oj/JOL_2003_097_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0023)) JO L 97 de 15.4.2003, p. 6.
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc24-L_2007299PT.01000101-E0024) [JO L 125 de 28.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_125_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0024)) JO L 125 de 28.4.2004, p. 1.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc25-L_2007299PT.01000101-E0025) [JO L 286 de 17.10.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_286_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0025)) JO L 286 de 17.10.2006, p. 1.
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc26-L_2007299PT.01000101-E0026) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 552/2007 ([JO L 131 de 23.5.2007, p. 10](http://publications.europa.eu/resource/oj/JOL_2007_131_R_TOC)).
+> ([^26^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0026)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 552/2007 (JO L 131 de 23.5.2007, p. 10).
 
-> [(^27^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc27-L_2007299PT.01000101-E0027) [JO L 352 de 15.12.1987, p. 1](http://publications.europa.eu/resource/oj/JOL_1987_352_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 2535/95 ([JO L 260 de 31.10.1995, p. 3](http://publications.europa.eu/resource/oj/JOL_1995_260_R_TOC)).
+> ([^27^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0027)) JO L 352 de 15.12.1987, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 2535/95 (JO L 260 de 31.10.1995, p. 3).
 
-> [(^28^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc28-L_2007299PT.01000101-E0028) [JO L 214 de 4.8.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_214_R_TOC).
+> ([^28^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0028)) JO L 214 de 4.8.2006, p. 1.
 
-> [(^29^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc29-L_2007299PT.01000101-E0029) [JO L 119 de 11.5.1990, p. 32](http://publications.europa.eu/resource/oj/JOL_1990_119_R_TOC). Regulamento alterado pelo Acto de Adesão de 1994.
+> ([^29^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0029)) JO L 119 de 11.5.1990, p. 32. Regulamento alterado pelo Acto de Adesão de 1994.
 
-> [(^30^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc30-L_2007299PT.01000101-E0030) [JO L 301 de 20.11.1984, p. 1](http://publications.europa.eu/resource/oj/JOL_1984_301_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3513/93 ([JO L 320 de 22.12.1993, p. 5](http://publications.europa.eu/resource/oj/JOL_1993_320_R_TOC)).
+> ([^30^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0030)) JO L 301 de 20.11.1984, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3513/93 (JO L 320 de 22.12.1993, p. 5).
 
-> [(^31^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc31-L_2007299PT.01000101-E0031) [JO L 214 de 30.7.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_214_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006.
+> ([^31^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0031)) JO L 214 de 30.7.1992, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006.
 
-> [(^32^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc32-L_2007299PT.01000101-E0032) [JO L 270 de 21.10.2003, p. 123](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1186/2007 da Comissão ([JO L 265 de 11.10.2007, p. 22](http://publications.europa.eu/resource/oj/JOL_2007_265_R_TOC)).
+> ([^32^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0032)) JO L 270 de 21.10.2003, p. 123. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1186/2007 da Comissão (JO L 265 de 11.10.2007, p. 22).
 
-> [(^33^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc33-L_2007299PT.01000101-E0033) [JO L 58 de 28.2.2006, p. 42](http://publications.europa.eu/resource/oj/JOL_2006_058_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1261/2007 ([JO L 283 de 27.10.2007, p. 8](http://publications.europa.eu/resource/oj/JOL_2007_283_R_TOC)).
+> ([^33^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0033)) JO L 58 de 28.2.2006, p. 42. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1261/2007 (JO L 283 de 27.10.2007, p. 8).
 
-> [(^34^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc34-L_2007299PT.01000101-E0034) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 378/2007 ([JO L 95 de 5.4.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_095_R_TOC)).
+> ([^34^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0034)) JO L 209 de 11.8.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 378/2007 (JO L 95 de 5.4.2007, p. 1).
 
-> [(^35^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc35-L_2007299PT.01000101-E0035) [JO L 182 de 3.7.1987, p. 36](http://publications.europa.eu/resource/oj/JOL_1987_182_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^35^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0035)) JO L 182 de 3.7.1987, p. 36. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> [(^36^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc36-L_2007299PT.01000101-E0036) [JO L 351 de 23.12.1997, p. 13](http://publications.europa.eu/resource/oj/JOL_1997_351_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1153/2007 ([JO L 258 de 4.10.2007, p. 6](http://publications.europa.eu/resource/oj/JOL_2007_258_R_TOC)).
+> ([^36^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0036)) JO L 351 de 23.12.1997, p. 13. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1153/2007 (JO L 258 de 4.10.2007, p. 6).
 
-> [(^37^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc37-L_2007299PT.01000101-E0037) [JO L 316 de 9.12.1994, p. 2](http://publications.europa.eu/resource/oj/JOL_1994_316_R_TOC).
+> ([^37^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0037)) JO L 316 de 9.12.1994, p. 2.
 
-> [(^38^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc38-L_2007299PT.01000101-E0038) [JO L 186 de 7.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC).
+> ([^38^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0038)) JO L 186 de 7.7.2006, p. 1.
 
-> [(^39^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc39-L_2007299PT.01000101-E0039) [JO L 173 de 6.7.1990, p. 1](http://publications.europa.eu/resource/oj/JOL_1990_173_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1029/2006 ([JO L 186 de 7.7.2006, p. 6](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC)).
+> ([^39^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0039)) JO L 173 de 6.7.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1029/2006 (JO L 186 de 7.7.2006, p. 6).
 
-> [(^40^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc40-L_2007299PT.01000101-E0040) [JO L 282 de 1.11.1975, p. 100](http://publications.europa.eu/resource/oj/JOL_1975_282_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006.
+> ([^40^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0040)) JO L 282 de 1.11.1975, p. 100. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006.
 
-> [(^41^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc41-L_2007299PT.01000101-E0041) [JO L 201 de 31.7.1990, p. 7](http://publications.europa.eu/resource/oj/JOL_1990_201_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 2583/2001 ([JO L 345 de 29.12.2001, p. 6](http://publications.europa.eu/resource/oj/JOL_2001_345_R_TOC)).
+> ([^41^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0041)) JO L 201 de 31.7.1990, p. 7. Regulamento alterado pelo Regulamento (CE) n.º 2583/2001 (JO L 345 de 29.12.2001, p. 6).
 
-> [(^42^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc42-L_2007299PT.01000101-E0042) [JO L 281 de 1.11.1975, p. 18](http://publications.europa.eu/resource/oj/JOL_1975_281_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 3290/94 ([JO L 349 de 31.12.1994, p. 105](http://publications.europa.eu/resource/oj/JOL_1994_349_R_TOC)).
+> ([^42^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0042)) JO L 281 de 1.11.1975, p. 18. Regulamento alterado pelo Regulamento (CE) n.º 3290/94 (JO L 349 de 31.12.1994, p. 105).
 
-> [(^43^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc43-L_2007299PT.01000101-E0043) [JO L 214 de 4.8.2006, p. 7](http://publications.europa.eu/resource/oj/JOL_2006_214_R_TOC).
+> ([^43^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0043)) JO L 214 de 4.8.2006, p. 7.
 
-> [(^44^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc44-L_2007299PT.01000101-E0044) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^44^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0044)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^45^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc45-L_2007299PT.01000101-E0045) [JO L 282 de 1.11.1975, p. 19](http://publications.europa.eu/resource/oj/JOL_1975_282_R_TOC).
+> ([^45^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0045)) JO L 282 de 1.11.1975, p. 19.
 
-> [(^46^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc46-L_2007299PT.01000101-E0046) [JO L 84 de 31.3.1976, p. 1](http://publications.europa.eu/resource/oj/JOL_1976_084_R_TOC).
+> ([^46^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0046)) JO L 84 de 31.3.1976, p. 1.
 
-> [(^47^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc47-L_2007299PT.01000101-E0047) [JO L 128 de 24.5.1977, p. 1](http://publications.europa.eu/resource/oj/JOL_1977_128_R_TOC).
+> ([^47^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0047)) JO L 128 de 24.5.1977, p. 1.
 
-> [(^48^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc48-L_2007299PT.01000101-E0048) [JO L 334 de 28.12.1979, p. 8](http://publications.europa.eu/resource/oj/JOL_1979_334_R_TOC).
+> ([^48^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0048)) JO L 334 de 28.12.1979, p. 8.
 
-> [(^49^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc49-L_2007299PT.01000101-E0049) [JO L 42 de 16.2.1990, p. 6](http://publications.europa.eu/resource/oj/JOL_1990_042_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 163/94 ([JO L 24 de 29.1.1994, p. 2](http://publications.europa.eu/resource/oj/JOL_1994_024_R_TOC)).
+> ([^49^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0049)) JO L 42 de 16.2.1990, p. 6. Regulamento alterado pelo Regulamento (CE) n.º 163/94 (JO L 24 de 29.1.1994, p. 2).
 
-> [(^50^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc50-L_2007299PT.01000101-E0050) [JO L 215 de 30.7.1992, p. 80](http://publications.europa.eu/resource/oj/JOL_1992_215_R_TOC).
+> ([^50^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0050)) JO L 215 de 30.7.1992, p. 80.
 
-> [(^51^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc51-L_2007299PT.01000101-E0051) [JO L 275 de 26.10.1999, p. 4](http://publications.europa.eu/resource/oj/JOL_1999_275_R_TOC).
+> ([^51^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0051)) JO L 275 de 26.10.1999, p. 4.
 
-> [(^52^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc52-L_2007299PT.01000101-E0052) [JO L 71 de 21.3.1968, p. 1](http://publications.europa.eu/resource/oj/JOL_1968_071_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 4112/88 ([JO L 361 de 29.12.1988, p. 7](http://publications.europa.eu/resource/oj/JOL_1988_361_R_TOC)).
+> ([^52^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0052)) JO L 71 de 21.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 4112/88 (JO L 361 de 29.12.1988, p. 7).
 
-> [(^53^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc53-L_2007299PT.01000101-E0053) [JO L 71 de 21.3.1968, p. 8](http://publications.europa.eu/resource/oj/JOL_1968_071_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 309/79 ([JO L 42 de 17.2.1979, p. 21](http://publications.europa.eu/resource/oj/JOL_1979_042_R_TOC)).
+> ([^53^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0053)) JO L 71 de 21.3.1968, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 309/79 (JO L 42 de 17.2.1979, p. 21).
 
-> [(^54^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc54-L_2007299PT.01000101-E0054) [JO L 318 de 18.12.1969, p. 15](http://publications.europa.eu/resource/oj/JOL_1969_318_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1153/78 ([JO L 144 de 31.5.1978, p. 4](http://publications.europa.eu/resource/oj/JOL_1978_144_R_TOC)).
+> ([^54^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0054)) JO L 318 de 18.12.1969, p. 15. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 1153/78 (JO L 144 de 31.5.1978, p. 4).
 
-> [(^55^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc55-L_2007299PT.01000101-E0055) [JO L 281 de 1.11.1975, p. 17](http://publications.europa.eu/resource/oj/JOL_1975_281_R_TOC).
+> ([^55^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0055)) JO L 281 de 1.11.1975, p. 17.
 
-> [(^56^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc56-L_2007299PT.01000101-E0056) [JO L 140 de 5.6.1980, p. 4](http://publications.europa.eu/resource/oj/JOL_1980_140_R_TOC).
+> ([^56^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0056)) JO L 140 de 5.6.1980, p. 4.
 
-> [(^57^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc57-L_2007299PT.01000101-E0057) [JO L 382 de 31.12.1987, p. 22](http://publications.europa.eu/resource/oj/JOL_1987_382_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1300/97 ([JO L 177 de 5.7.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_177_R_TOC)).
+> ([^57^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0057)) JO L 382 de 31.12.1987, p. 22. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1300/97 (JO L 177 de 5.7.1997, p. 1).
 
-> [(^58^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc58-L_2007299PT.01000101-E0058) [JO L 317 de 27.11.1974, p. 21](http://publications.europa.eu/resource/oj/JOL_1974_317_R_TOC).
+> ([^58^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0058)) JO L 317 de 27.11.1974, p. 21.
 
-> [(^59^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc59-L_2007299PT.01000101-E0059) [JO L 197 de 30.7.1994, p. 4](http://publications.europa.eu/resource/oj/JOL_1994_197_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 671/2007 ([JO L 156 de 16.6.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_156_R_TOC)).
+> ([^59^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0059)) JO L 197 de 30.7.1994, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 671/2007 (JO L 156 de 16.6.2007, p. 1).
 
-> [(^60^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc60-L_2007299PT.01000101-E0060) [JO L 42 de 14.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_042_R_TOC).
+> ([^60^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0060)) JO L 42 de 14.2.2006, p. 1.
 
-> [(^61^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc61-L_2007299PT.01000101-E0061) [JO L 244 de 29.9.2000, p. 27](http://publications.europa.eu/resource/oj/JOL_2000_244_R_TOC).
+> ([^61^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0061)) JO L 244 de 29.9.2000, p. 27.
 
-> [(^62^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc62-L_2007299PT.01000101-E0062) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^62^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0062)) JO L 265 de 26.9.2006, p. 1.
 
-> [(^63^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc63-L_2007299PT.01000101-E0063) [JO L 256 de 7.9.1987, p. 1](http://publications.europa.eu/resource/oj/JOL_1987_256_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 733/2007 ([JO L 169 de 29.6.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_169_R_TOC)).
+> ([^63^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0063)) JO L 277 de 21.10.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 146/2008 (JO L 46 de 21.2.2008, p. 1).
 
-> [(^64^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc64-L_2007299PT.01000101-E0064) [JO L 316 de 2.12.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_316_R_TOC).
+> ([^64^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0064)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 123/2008 da Comissão (JO L 38 de 13.2.2008, p. 3).
 
-> [(^65^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc65-L_2007299PT.01000101-E0065) [JO L 169 de 30.6.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_169_R_TOC).
+> ([^65^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0065)) JO L 189 de 20.7.2007, p. 1.
 
-> [(^66^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc66-L_2007299PT.01000101-E0066) [JO L 67 de 10.3.1994, p. 89](http://publications.europa.eu/resource/oj/JOL_1994_067_R_TOC).
+> ([^66^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0066)) Decisão n.º 1600/2002/CE do Parlamento Europeu e do Conselho, de 22 de Julho de 2002, que estabelece o sexto programa comunitário de acção em matéria de ambiente (JO L 242 de 10.9.2002, p. 1)..
 
-> [(^67^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc67-L_2007299PT.01000101-E0067) [JO L 349 de 31.12.1994, p. 53](http://publications.europa.eu/resource/oj/JOL_1994_349_R_TOC).
+> ([^67^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0067)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^68^)](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntc68-L_2007299PT.01000101-E0068) [JO L 318 de 20.12.1993, p. 18](http://publications.europa.eu/resource/oj/JOL_1993_318_R_TOC).
+> ([^68^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0068)) JO L 93 de 31.3.2006, p. 12. Regulamento alterado pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+
+> ([^69^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0069)) JO L 256 de 7.9.1987, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 733/2007 (JO L 169 de 29.6.2007, p. 1).
+
+> ([^70^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0070)) JO L 316 de 2.12.2005, p. 1.
+
+> ([^71^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0071)) JO L 169 de 30.6.2005, p. 1.
+
+> ([^72^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0072)) JO L 67 de 10.3.1994, p. 89.
+
+> ([^73^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0073)) JO L 349 de 31.12.1994, p. 53.
+
+> ([^74^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0074)) JO L 318 de 20.12.1993, p. 18.
+
+> ([^75^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0075)) JO L 299 de 16.11.2007, p. 1.»
+
+> ([^76^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0076)) JO L 297 de 21.11.1996, p. 49. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1933/2001 da Comissão (JO L 262 de 2.10.2001, p. 6)..
+
+> ([^77^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0082)) JO L 190 de 23.7.1975, p. 36.
+
+> ([^78^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0083)) JO L 139 de 30.4.2004, p. 55. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+
+> ([^79^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0084)) JO L 139 de 30.4.2004, p. 206. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006.
+
+> ([^80^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0087)) JO L 204 de 11.8.2000, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho (JO L 363 de 20.12.2006, p. 1).
+
+> ([^81^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0088)) JO L 165 de 30.4.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 180/2008 da Comissão (JO L 56 de 29.2.2008, p. 4).
+
+> ([^82^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0089)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2003/89/CE (JO L 308 de 25.11.2003, p. 15).
+
+> ([^83^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0090)) JO L 250 de 19.9.1984, p. 17. Directiva com a última redacção que lhe foi dada pela Directiva 2005/29/CE (JO L 149 de 11.6.2005, p. 22).
+
+> ([^84^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0091)) JO L 276 de 6.10.1990, p. 40. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+
+> ([^85^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0092)) JO L 139 de 30.4.2004, p. 55 (rectificação no JO L 226 de 25.6.2004, p. 22). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+
+> ([^86^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0093)) JO L 40 de 11.2.1989, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2006/107/CE (JO L 363 de 20.12.2006, p. 411).
+
+> ([^87^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0094)) JO L 93 de 31.3.2006, p. 1.
+
+> ([^88^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#src.E0095)) JO L 93 de 31.3.2006, p. 12.

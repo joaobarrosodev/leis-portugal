@@ -1,21 +1,25 @@
-###### Artigo 122.º — Organizações de produtores
+###### Artigo 122.º
+
+Organizações de produtores
 
 Os Estados-Membros reconhecem as organizações de produtores que:
 
-a) Sejam compostas por produtores de um dos seguintes sectores: i) sector do lúpulo, ii) sector do azeite e da azeitona de mesa, iii) sector dos bichos-da-seda;
+a) Sejam compostas por produtores de um dos seguintes sectores:
 
-i) sector do lúpulo,
+i) lúpulo,
 
-ii) sector do azeite e da azeitona de mesa,
+ii) azeite e azeitona de mesa,
 
-iii) sector dos bichos-da-seda;
+iii) frutas e produtos hortícolas, no caso dos agricultores que cultivem um ou mais dos produtos desse sector e/ou desses produtos destinados exclusivamente à transformação,
+
+iv) bichos-da-seda;
 
 b) Sejam constituídas por iniciativa dos produtores;
 
-c) Prossigam um objectivo específico, que pode, designadamente, dizer respeito: i) à concentração da oferta e à comercialização dos produtos dos membros, ii) à adaptação conjunta da produção aos requisitos do mercado e ao melhoramento dos produtos, iii) à promoção da racionalização e mecanização da produção.
+c) Persigam um objectivo específico que pode, em especial, ou deve, no caso do sector das frutas e produtos hortícolas, incluir um ou mais dos seguintes objectivos:
 
-i) à concentração da oferta e à comercialização dos produtos dos membros,
+i) assegurar a programação da produção e a adaptação desta à procura, nomeadamente em termos de qualidade e de quantidade,
 
-ii) à adaptação conjunta da produção aos requisitos do mercado e ao melhoramento dos produtos,
+ii) concentrar a oferta e colocar no mercado a produção dos membros,
 
-iii) à promoção da racionalização e mecanização da produção.
+iii) optimizar os custos de produção e estabilizar os preços na produção.

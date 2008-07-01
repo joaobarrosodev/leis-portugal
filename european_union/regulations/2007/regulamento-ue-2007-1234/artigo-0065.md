@@ -1,4 +1,6 @@
-###### Artigo 65.º — Definições
+###### Artigo 65.º
+
+Definições
 
 Para efeitos da presente secção, entende-se por:
 
@@ -10,7 +12,7 @@ c) «Produtor»: o agricultor cuja exploração se situe no território geográf
 
 d) «Exploração»: a exploração definida no artigo 2.º do Regulamento (CE) n.º 1782/2003;
 
-e) «Comprador»: uma empresa ou um agrupamento que compre leite aos produtores para: — proceder à sua recolha, embalagem, armazenagem, refrigeração ou transformação, nomeadamente no âmbito de contratos, — proceder a uma ou mais empresas que tratem ou transformem leite ou outros produtos lácteos. Todavia, é considerado comprador um agrupamento de compradores da mesma zona geográfica que efectue, por conta dos seus membros, as operações de gestão administrativa e contabilística necessárias ao pagamento da imposição sobre os excedentes. Para efeitos do primeiro período do presente parágrafo, a Grécia é considerada uma única zona geográfica e pode equiparar um organismo público a um agrupamento de compradores;
+e) «Comprador»: uma empresa ou um agrupamento que compre leite aos produtores para:
 
 — proceder à sua recolha, embalagem, armazenagem, refrigeração ou transformação, nomeadamente no âmbito de contratos,
 

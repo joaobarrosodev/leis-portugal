@@ -1,8 +1,10 @@
-###### Artigo 154.º — Preço garantido
+###### Artigo 154.º
+
+Preço garantido
 
 1. Os preços garantidos fixados para o açúcar ACP/Índia são aplicáveis às importações de açúcar branco e de açúcar bruto, da qualidade-tipo, provenientes:
 
-a) Dos países menos avançados, no âmbito do regime referido nos artigos 12.º e 13.º do Regulamento (CE) n.º 980/2005 do Conselho [([^65])](http://publications.europa.eu/resource/cellar/cdc39167-df71-40ca-a817-12537381ae5e.0018.02/DOC_1#ntr65-L_2007299PT.01000101-E0065);
+a) Dos países menos avançados, no âmbito do regime referido nos artigos 12.º e 13.º do Regulamento (CE) n.º 980/2005 do Conselho ([^71^](http://publications.europa.eu/resource/cellar/d0f31352-48f9-480c-a80d-909e61553e33.0018.03/DOC_1#E0071));
 
 b) Dos Estados enumerados no Anexo XIX, no que respeita à quantidade complementar referida no n.º 4 do artigo 153.º.
 

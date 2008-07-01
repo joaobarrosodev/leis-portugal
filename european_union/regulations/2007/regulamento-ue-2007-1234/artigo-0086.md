@@ -1,4 +1,6 @@
-###### Artigo 86.º — Empresas elegíveis
+###### Artigo 86.º
+
+Empresas elegíveis
 
 1. A ajuda à transformação de produtos do sector das forragens secas é concedida a empresas de transformação de produtos desse sector que correspondam, pelo menos, a uma das seguintes categorias:
 
@@ -12,7 +14,7 @@ c) Empresas que tenham sido abastecidas por pessoas singulares ou colectivas que
 
 a) Humidade máxima compreendida entre 11% e 14%, variável em função da apresentação do produto;
 
-b) Teor mínimo de proteínas brutas totais, expresso em relação à matéria seca, não inferior a: i) 15%, no caso dos produtos referidos na alínea a) e no segundo travessão da alínea b) da Parte IV do Anexo I; ii) 45%, no caso dos produtos referidos no primeiro travessão da alínea b) da Parte IV do Anexo I;
+b) Teor mínimo de proteínas brutas totais, expresso em relação à matéria seca, não inferior a:
 
 i) 15%, no caso dos produtos referidos na alínea a) e no segundo travessão da alínea b) da Parte IV do Anexo I;
 

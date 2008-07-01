@@ -1,6 +1,8 @@
-###### Artigo 160.º — Suspensão do regime de aperfeiçoamento activo
+###### Artigo 160.º
 
-1. Se o mercado comunitário for perturbado ou correr o risco de ser perturbado pelo regime de aperfeiçoamento activo, a Comissão pode suspender total ou parcialmente, a pedido de um Estado-Membro ou por sua própria iniciativa, o recurso ao regime de aperfeiçoamento activo para produtos dos sectores dos cereais, do arroz, do açúcar, do azeite e da azeitona de mesa, da carne de bovino, do leite e produtos lácteos, da carne de suíno, da carne de ovino e de caprino, dos ovos, da carne de aves de capoeira e do álcool etílico agrícola. Se a Comissão receber um pedido de um Estado-Membro, toma uma decisão sobre o assunto no prazo de cinco dias úteis a contar da recepção do pedido.
+Suspensão do regime de aperfeiçoamento activo
+
+1. Se o mercado comunitário for perturbado ou correr o risco de ser perturbado pelo regime de aperfeiçoamento activo, a Comissão pode suspender total ou parcialmente, a pedido de um Estado-Membro ou por sua própria iniciativa, o recurso ao regime de aperfeiçoamento activo para produtos dos sectores dos cereais, do arroz, do açúcar, do azeite e da azeitona de mesa, das frutas e produtos hortícolas, dos produtos transformados à base de frutas e produtos hortícolas, da carne de bovino, do leite e produtos lácteos, da carne de suíno, da carne de ovino e de caprino, dos ovos, da carne de aves de capoeira e do álcool etílico agrícola. Se a Comissão receber um pedido de um Estado-Membro, toma uma decisão sobre o assunto no prazo de cinco dias úteis a contar da recepção do pedidò.
 
 Os Estados-Membros serão notificados dessas medidas, que serão imediatamente aplicáveis.
 
