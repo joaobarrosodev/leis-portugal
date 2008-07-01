@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-07-30 | Regulamento (CEE) nº 2075/92 do Conselho, de 30 de Junho de 1992 |
 | 2006-01-01 | REGULAMENTO (CE) N. o 3290/94 e mais 13 atos |
 | 2007-01-01 | M13 e mais 1 ato |
+| 2008-07-01 | leis-portugal (ato por identificar) |
