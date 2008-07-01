@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-03-30 | Regulamento (CEE) nº 790/89 do Conselho de 20 de Março de 1989 |
+| 2008-07-01 | leis-portugal (ato por identificar) |
