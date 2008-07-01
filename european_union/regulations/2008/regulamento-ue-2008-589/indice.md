@@ -80,26 +80,38 @@
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[Exigências mínimas aplicáveis às instalações de criação consoante o modo de criação das galinhas poedeiras](anexo-ii/exigencias-minimas-aplicaveis-as-instalacoes-de-criacao-cons.md)
+
+## ANEXO III
+
+[Regiões da Finlândia referidas no artigo 34.º](anexo-iii/regioes-da-finlandia-referidas-no-artigo-34-o.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc1-L_2008163PT.01000601-E0001) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão ([JO L 149 de 7.6.2008, p. 61](http://publications.europa.eu/resource/oj/JOL_2008_149_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão (JO L 149 de 7.6.2008, p. 61).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc2-L_2008163PT.01000601-E0002) [JO L 186 de 7.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0002)) JO L 186 de 7.7.2006, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc3-L_2008163PT.01000601-E0003) [JO L 132 de 24.5.2007, p. 5](http://publications.europa.eu/resource/oj/JOL_2007_132_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1336/2007 ([JO L 298 de 16.11.2007, p. 3](http://publications.europa.eu/resource/oj/JOL_2007_298_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0003)) JO L 132 de 24.5.2007, p. 5. Regulamento alterado pelo Regulamento (CE) n.º 1336/2007 (JO L 298 de 16.11.2007, p. 3).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc4-L_2008163PT.01000601-E0004) [JO L 139 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC). Rectificação no [JO L 226 de 25.6.2004, p. 3](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc5-L_2008163PT.01000601-E0005) [JO L 139 de 30.4.2004, p. 55](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC). Rectificação no [JO L 226 de 25.6.2004, p. 22](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão ([JO L 281 de 25.10.2007, p. 8](http://publications.europa.eu/resource/oj/JOL_2007_281_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão (JO L 281 de 25.10.2007, p. 8).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc6-L_2008163PT.01000601-E0006) *The EFSA Journal*, n.º 269, 2005, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0006)) *The EFSA Journal*, n.º 269, 2005, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc7-L_2008163PT.01000601-E0007) [JO L 109 de 6.5.2000, p. 29](http://publications.europa.eu/resource/oj/JOL_2000_109_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/68/CE da Comissão ([JO L 310 de 28.11.2007, p. 11](http://publications.europa.eu/resource/oj/JOL_2007_310_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0007)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2007/68/CE da Comissão (JO L 310 de 28.11.2007, p. 11).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc8-L_2008163PT.01000601-E0008) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 202/2008 ([JO L 60 de 5.3.2008, p. 17](http://publications.europa.eu/resource/oj/JOL_2008_060_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 202/2008 (JO L 60 de 5.3.2008, p. 17).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc9-L_2008163PT.01000601-E0009) [JO L 203 de 3.8.1999, p. 53](http://publications.europa.eu/resource/oj/JOL_1999_203_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 806/2003 ([JO L 122 de 16.5.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_122_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0009)) JO L 203 de 3.8.1999, p. 53. Directiva alterada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc10-L_2008163PT.01000601-E0010) [JO L 30 de 31.1.2002, p. 44](http://publications.europa.eu/resource/oj/JOL_2002_030_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0010)) JO L 30 de 31.1.2002, p. 44.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/4580819e-809d-4d71-9ebd-1ce821d05dde.0018.03/DOC_1#ntc11-L_2008163PT.01000601-E0011) [JO L 198 de 22.7.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_198_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/7ebfe1a4-04ba-4b91-86c9-cef5590729e4.0018.03/DOC_1#src.E0011)) JO L 198 de 22.7.1991, p. 1.

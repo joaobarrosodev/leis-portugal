@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-24 | Regulamento (CE) n. o 589/2008 da Comissão, de 23 de Junho de 2008 |
+| 2008-07-01 | Regulamento (CE) n. o 598/2008 |
