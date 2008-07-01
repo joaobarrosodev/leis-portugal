@@ -1,36 +1,36 @@
-###### Artigo 5.º — Registo de ofertas
+###### Artigo 5.º — Registo de oferta pública de aquisição, de aquisição potestativa e verificação de requisitos para a alienação potestativa
 
 1 - É devida à CMVM, pelo requerente, uma taxa pela concessão ou recusa do registo:
 
-a) De oferta pública, no valor de Euro 2500;
+a) De oferta pública de aquisição, no valor de (euro) 2 500;
 
-b) De oferta pública prevista no artigo 134.º, n.º 2, do Código dos Valores Mobiliários, quando não seja efectivamente divulgado o prospecto, no valor de Euro 500;
+b) [Revogado]
 
-c) Provisório de oferta pública de distribuição, no valor de Euro 1000;
+c) [Revogado]
 
-d) De registo prévio simplificado de oferta pública de papel comercial, no valor de Euro 250;
+d) [Revogado]
 
-e) De recolha de intenções de investimento, no valor de Euro 1000;
+e) [Revogado]
 
 f) De aquisição potestativa, no valor de Euro 5000.
 
-2 - No caso de concessão do registo de oferta pública de distribuição ou aquisição, a taxa estabelecida na alínea a) do número anterior é acrescida em:
+2 - No caso de concessão do registo de oferta pública de aquisição, a taxa estabelecida na alínea a) do número anterior é acrescida em:
 
-a) 0,05(por mil) do valor da operação quando se trate de oferta de obrigações ou outros valores mobiliários equiparados a dívida, não podendo a colecta ser superior a Euro 50 000;
+a) 0,05(por mil) do valor da operação, quando se trate de oferta facultativa a que não se aplique o disposto na alínea a) do número 1 do artigo 189.º do Código dos Valores Mobiliários ou oferta sobre obrigações ou outros valores mobiliários equiparados a dívida, não podendo a colecta ser superior a (euro) 75 000;
 
-b) 0,1(por mil) do valor da operação quando se trate de oferta de valores mobiliários não referidos na alínea anterior, não podendo a colecta ser superior a Euro 50 000.
+b) 0,1(por mil) do valor da operação, quando se trate de oferta não abrangida pela alínea anterior, não podendo a colecta ser superior a (euro) 100 000.
 
-3 - No caso de a oferta objecto do registo se integrar em oferta internacional, para os efeitos de cálculo do valor da taxa estabelecida no número anterior, considera-se como valor da operação o colocado em Portugal.
+3 - [Revogado]
 
-4 - É isento da parcela variável da taxa estabelecida no n.º 2 o registo de:
+4 - [Revogado]
 
-a) Ofertas públicas previstas no artigo 134.º, n.º 2, do Código dos Valores Mobiliários quando não seja efectivamente divulgado o prospecto;
+5 - [Revogado]
 
-b) Ofertas públicas relativamente às quais seja reconhecido prospecto nos termos do artigo 147.º do Código dos Valores Mobiliários.
+6 - A CMVM pode isentar das taxas estabelecidas no presente artigo o registo de oferta pública de aquisição em que o requerente demonstre que a operação em causa se destina a promover a recuperação económica ou financeira do emitente dos valores mobiliários em causa.
 
-5 - É isento das taxas estabelecidas no presente artigo o registo de oferta pública de distribuição de unidades de participação em fundos de investimento, de titularização de créditos e de capital de risco constituídos nos termos da legislação nacional ou de outros países da União Europeia.
+7 - É devida à CMVM pelo requerente de acto de verificação dos requisitos de alienação potestativa uma taxa no valor de (euro) 200, no caso do requerente ser titular de participação inferior a 2 % do capital social da sociedade em causa, e de (euro)1 000, nos demais casos.
 
-6 - A CMVM pode isentar das taxas estabelecidas no presente artigo o registo de oferta pública em que o requerente demonstre que a operação em causa se destina a promover a recuperação económica ou financeira do emitente dos valores mobiliários em causa.
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2008 - Diário da República n.º 97/2008, Série II de 2008-05-20](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2008-1465502), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 6/2004 - Diário da República n.º 222/2004, Série II de 2004-09-20](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2004-2799031), em vigor a partir de 2004-10-01
 

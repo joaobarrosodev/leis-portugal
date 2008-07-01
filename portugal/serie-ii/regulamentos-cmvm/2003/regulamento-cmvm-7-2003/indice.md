@@ -6,21 +6,23 @@
 
 [Artigo 1.º — Registo de entidades](artigo-0001.md)
 
-[Artigo 2.º — Registo de mercados, sistemas conexos, actividades e serviços](artigo-0002.md)
+[Artigo 2.º — Registo de mercados, sistemas de negociação multilateral, sistemas conexos, actividades e serviços](artigo-0002.md)
 
 [Artigo 3.º — Comercialização de instituições de investimento colectivo estrangeiras](artigo-0003.md)
 
-[Artigo 4.º — Autorizações](artigo-0004.md)
+[Artigo 4.º — Autorizações e aprovações](artigo-0004.md)
 
-[Artigo 5.º — Registo de ofertas](artigo-0005.md)
+[Artigo 5.º — Registo de oferta pública de aquisição, de aquisição potestativa e verificação de requisitos para a alienação potestativa](artigo-0005.md)
 
-[Artigo 6.º — Aprovação de prospectos](artigo-0006.md)
+[Artigo 6.º — Aprovação de prospectos, de publicidade e de nota informativa](artigo-0006.md)
 
-[Artigo 7.º — Dispensas](artigo-0007.md)
+[Artigo 7.º — Dispensa](artigo-0007.md)
 
 [Artigo 8.º — Reconhecimentos](artigo-0008.md)
 
 [Artigo 9.º — Declarações](artigo-0009.md)
+
+[Artigo 9.º-A — Requerimentos, entendimentos e esclarecimentos](artigo-0009-a.md)
 
 [Artigo 10.º — Cópias e certidões](artigo-0010.md)
 
@@ -29,6 +31,8 @@
 [Artigo 11.º — Serviços de manutenção do registo de mercados não regulamentados e suas entidades gestoras](artigo-0011.md)
 
 [Artigo 12.º — Serviços de supervisão da informação prestada pelos emitentes](artigo-0012.md)
+
+[Artigo 12.º-A — Sistema de Indemnização aos Investidores](artigo-0012-a.md)
 
 ### Capítulo III — Liquidação e pagamento
 
