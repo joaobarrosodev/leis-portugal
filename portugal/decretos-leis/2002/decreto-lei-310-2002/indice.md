@@ -12,6 +12,10 @@
 
 ### Capítulo II — Licenciamento do exercício da actividade de guarda-nocturno
 
+#### Secção i — Disposições gerais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 114/2008 - Diário da República n.º 125/2008, Série I de 2008-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2008-456475), em vigor a partir de 2008-07-06
+
 [Artigo 4.º — Criação e extinção](artigo-0004.md)
 
 [Artigo 5.º — Licença](artigo-0005.md)
@@ -23,6 +27,32 @@
 [Artigo 8.º — Deveres](artigo-0008.md)
 
 [Artigo 9.º — Regulamentação](artigo-0009.md)
+
+#### Secção ii — Actividade
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 114/2008 - Diário da República n.º 125/2008, Série I de 2008-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2008-456475), em vigor a partir de 2008-07-06
+
+[Artigo 9.º-A — Compensação financeira](artigo-0009-a.md)
+
+[Artigo 9.º-B — Férias, folgas e substituição](artigo-0009-b.md)
+
+[Artigo 9.º-C — Equipamento](artigo-0009-c.md)
+
+[Artigo 9.º-D — Veículos](artigo-0009-d.md)
+
+[Artigo 9.º-E — Modelos](artigo-0009-e.md)
+
+#### Secção III — Registo, lista e cartão identificativo de guarda-nocturno
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 114/2008 - Diário da República n.º 125/2008, Série I de 2008-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2008-456475), em vigor a partir de 2008-07-06
+
+[Artigo 9.º-F — Registo nacional de guardas-nocturnos](artigo-0009-f.md)
+
+[Artigo 9.º-G — Lista de guardas-nocturnos](artigo-0009-g.md)
+
+[Artigo 9.º-H — Segurança na informação](artigo-0009-h.md)
+
+[Artigo 9.º-I — Cartão identificativo de guarda-nocturno](artigo-0009-i.md)
 
 ### Capítulo III — Licenciamento do exercício da actividade de vendedor ambulante de lotarias
 
