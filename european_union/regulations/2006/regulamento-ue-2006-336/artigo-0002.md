@@ -10,7 +10,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 4. «Navio de passageiros», um navio, incluindo uma embarcação de alta velocidade, que transporte mais de doze passageiros, ou uma embarcação submersível de passageiros;
 
-5. «Passageiro», qualquer pessoa excepto: a) O comandante e os membros da tripulação ou outras pessoas empregadas ou ocupadas a qualquer título, a bordo do navio em serviços que a este digam respeito; e b) As crianças com menos de 1 ano de idade;
+5. «Passageiro», qualquer pessoa excepto:
 
 a) O comandante e os membros da tripulação ou outras pessoas empregadas ou ocupadas a qualquer título, a bordo do navio em serviços que a este digam respeito; e
 
@@ -24,7 +24,7 @@ b) As crianças com menos de 1 ano de idade;
 
 9. «Viagem doméstica», uma viagem em zonas marítimas de um porto de um Estado-Membro para o mesmo ou outro porto desse Estado-Membro;
 
-10. «Serviços regulares de transporte marítimo», uma série de travessias marítimas efectuadas de forma a servir o tráfego entre dois ou mais pontos: a) Segundo um horário publicado; ou b) Com uma regularidade ou frequência tais que formem uma série manifestamente sistemática;
+10. «Serviços regulares de transporte marítimo», uma série de travessias marítimas efectuadas de forma a servir o tráfego entre dois ou mais pontos:
 
 a) Segundo um horário publicado; ou
 
@@ -32,7 +32,7 @@ b) Com uma regularidade ou frequência tais que formem uma série manifestamente
 
 11. «*Ferry ro-ro* de passageiros», um navio de passageiros de mar na acepção do capítulo II-1 da Convenção SOLAS, na sua versão actualizada;
 
-12. «Embarcação submersível de passageiros», um navio móvel de transporte de passageiros explorado essencialmente debaixo de água e apoiado à superfície, por exemplo por um navio de superfície ou por instalações em terra, para efeitos de monitorização e execução de uma ou mais das seguintes funções: a) Recarga energética; b) Recarga de ar altamente pressurizado; c) Recarga dos meios de sobrevivência;
+12. «Embarcação submersível de passageiros», um navio móvel de transporte de passageiros explorado essencialmente debaixo de água e apoiado à superfície, por exemplo por um navio de superfície ou por instalações em terra, para efeitos de monitorização e execução de uma ou mais das seguintes funções:
 
 a) Recarga energética;
 

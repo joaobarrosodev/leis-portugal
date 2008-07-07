@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-03-04 | Regulamento (CE) n. o 336/2006 do Parlamento Europeu e do Conselho, de 15 de Fevereiro de 2006 |
+| 2008-07-07 | REGULAMENTO (CE) N. o 540/2008 |
