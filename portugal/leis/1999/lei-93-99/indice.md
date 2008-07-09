@@ -74,8 +74,18 @@
 
 [Artigo 31.º — Afastamento temporário](artigo-0031.md)
 
-### Capítulo VI — Regulamentação e execução
+### Capítulo VI — Medidas adicionais de protecção
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 29/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/lei/29-2008-456490), em vigor a partir de 2008-07-09
+
+[Artigo 31.º-A — Concessão de moratória](artigo-0031-a.md)
+
+### Capítulo VII — Regulamentação e execução
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 29/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/lei/29-2008-456490), em vigor a partir de 2008-07-09
 
 [Artigo 32.º — Regulamentação](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)
