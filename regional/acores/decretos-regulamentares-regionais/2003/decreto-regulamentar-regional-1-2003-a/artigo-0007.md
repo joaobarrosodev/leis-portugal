@@ -6,8 +6,10 @@
 
 a) Da aplicação do coeficiente de 0,20 ao valor das vendas de mercadorias e de produtos;
 
-b) Da aplicação do coeficiente de 0,65 aos restantes rendimentos desta categoria.
+b) Da aplicação do coeficiente de 0,70 aos restantes rendimentos desta categoria.
 
 3 - Para os efeitos do número anterior, aplica-se às actividades hoteleiras e similares, restauração e bebidas o coeficiente de 0,20.
 
-4 - O montante mínimo resultante das alíneas a) e b) do n.º 2 e do n.º 3 será igual a metade do valor anual do salário mínimo regional mais elevado.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 17/2008/A - Diário da República n.º 131/2008, Série I de 2008-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2008-456520), em vigor a partir de 2008-07-10

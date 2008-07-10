@@ -24,12 +24,8 @@ i) Afim.
 
 3 - Poderão igualmente candidatar-se a novos apoios os agregados familiares em que algum dos elementos, que não um dos mencionados no proémio do número anterior, haja pertencido a agregado familiar beneficiado nos termos anteriormente referidos.
 
-4 - Os agregados familiares que integrem pessoas em situação de recandidatura nos termos do presente artigo poderão sofrer restrições, definidas neste diploma, no tocante a condições de candidatura e respectivos apoios.
+4 - (Revogado.)
 
-5 - Não sofrem de quaisquer restrições:
+5 - (Revogado.)
 
-a) Os indivíduos enquadráveis nas situações previstas nas alíneas e) e f) do n.º 2 do presente artigo;
-
-b) Os indivíduos enquadráveis na situação da alínea b) do n.º 2 do presente artigo, desde que, à data da decisão do processo de candidatura, fossem menores, incapazes ou inabilitados;
-
-c) Os indivíduos enquadráveis na situação da alínea g) do n.º 2 do presente artigo, desde que, posteriormente, não hajam sido adoptados plenamente.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 17/2008/A - Diário da República n.º 131/2008, Série I de 2008-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2008-456520), em vigor a partir de 2008-07-10
