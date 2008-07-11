@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-10-27 | Lei n.º 26/95 |
 | 2001-02-24 | Lei n.º 3/2001 |
 | 2005-10-15 | Lei n.º 52-A/2005 |
+| 2008-07-11 | Lei n.º 30/2008 |
