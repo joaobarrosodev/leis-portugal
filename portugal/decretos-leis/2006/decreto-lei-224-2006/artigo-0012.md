@@ -8,6 +8,8 @@
 
 4 - A nomeação definitiva em lugar da nova carreira ou categoria é objecto de despacho conjunto do director regional de educação respectivo e do dirigente máximo do serviço integrador, a publicar no Diário da República.
 
-5 - Quando não houver lugar à integração em nova carreira ou categoria por falta de aptidão ou de aproveitamento em curso de formação profissional, bem como no caso de falta do acordo previsto no n.º 5 do artigo 8.º, o docente regressa à situação funcional prevista no artigo 10.º para efeitos de novo processo de reclassificação ou reconversão profissional ou opta pelo regime previsto no capítulo IV.
+5 - Quando não houver lugar à integração em nova carreira e categoria por falta de aptidão ou de aproveitamento em curso de formação profissional, bem como no caso de falta de acordo previsto no n.º 5 do artigo 8.º, é aplicável o disposto no artigo 14.º
 
-6 - Nos casos de falta de aptidão para a nova carreira ou falta de aproveitamento em curso de formação profissional, o direito de opção por novo processo de reclassificação ou reconversão profissional, previsto no número anterior, pode ser exercido uma única vez.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2008 - Diário da República n.º 135/2008, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2008-456536), em vigor a partir de 2008-07-16

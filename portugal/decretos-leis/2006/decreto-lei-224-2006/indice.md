@@ -20,7 +20,9 @@
 
 [Artigo 7.º — Situação funcional](artigo-0007.md)
 
-### Capítulo III — Reclassificação e reconversão profissionais
+### Capítulo III — Mobilidade especial, reclassificação e reconversão profissionais
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2008 - Diário da República n.º 135/2008, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2008-456536), em vigor a partir de 2007-07-16
 
 [Artigo 8.º — Incapacidade para o exercício de funções docentes](artigo-0008.md)
 
