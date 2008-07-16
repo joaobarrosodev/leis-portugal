@@ -226,6 +226,8 @@
 
 [Artigo 85.º — Uso da palavra pelos membros do Governo](artigo-0085.md)
 
+[Artigo 86.º — Uso da palavra para apresentação de projectos ou propostas](artigo-0086.md)
+
 [Artigo 87.º — Uso da palavra no exercício do direito de defesa](artigo-0087.md)
 
 [Artigo 88.º — Uso da palavra para participar nos debates](artigo-0088.md)
@@ -339,6 +341,8 @@
 [Artigo 134.º — Processo](artigo-0134.md)
 
 [Artigo 135.º — Recurso](artigo-0135.md)
+
+[Artigo 136.º — Apresentação perante o Plenário](artigo-0136.md)
 
 [Artigo 137.º — Natureza das propostas de alteração](artigo-0137.md)
 
@@ -522,7 +526,7 @@
 
 [Artigo 206.º — Reunião da Assembleia Legislativa](artigo-0206.md)
 
-[Artigo 207.º — Debate](artigo-0207.md)
+[Artigo 207.º — Debate sob a forma de interpelação](artigo-0207.md)
 
 [Artigo 208.º — Debates de urgência](artigo-0208.md)
 

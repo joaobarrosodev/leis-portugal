@@ -8,7 +8,7 @@ b) Participar nas comissões da Assembleia Legislativa em função do número do
 
 c) Ser ouvido na fixação da ordem do dia e interpor recurso para o Plenário da ordem do dia fixada;
 
-d) Provocar, com a presença do Governo, o debate de questões de interesse público actual e urgente;
+d) Requerer, com a presença do Governo, o debate de questões de interesse público, actual e urgente nos termos previstos no artigo 208.º do Regimento;
 
 e) Determinar a ordem do dia de um certo número de reuniões, nos termos do artigo 66.º do Regimento;
 
@@ -31,3 +31,5 @@ n) Ser informado pelo Governo Regional, regular e directamente, sobre o andament
 o) Apresentar propostas de moção.
 
 2 - Cada grupo parlamentar tem direito a dispor de locais de trabalho na sede da Assembleia Legislativa ou fora dela, bem como de pessoal técnico e administrativo da sua confiança.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 16-A/2008/M - Diário da República n.º 135/2008, 1º Suplemento, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064), em vigor a partir de 2008-07-16
