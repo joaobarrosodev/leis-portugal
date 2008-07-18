@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGIME DA RESPONSABILIDADE CIVIL EXTRACONTRATUAL DO ESTADO E DEMAIS ENTIDADES PÚBLICAS
 
 ### Capítulo I — Disposições gerais
