@@ -1,0 +1,7 @@
+### ÁLCOOL
+
+14. O consumo de álcool constitui um perigo importante para a segurança rodoviária. Tendo em conta a gravidade do problema, impõe-se uma grande vigilância no plano médico. Grupo 1 14.1. A carta de condução não deve ser emitida ou renovada a qualquer candidato ou condutor em estado de dependência em relação ao álcool ou que não possa dissociar a condução do consumo de álcool. A carta de condução pode ser emitida ou renovada a qualquer candidato ou condutor que tenha permanecido em estado de dependência em relação ao álcool, no termo de um período comprovado de abstinência e sob reserva de um parecer médico abalizado e de um controlo médico regular. Grupo 2 14.2. A autoridade médica competente terá em devida conta os riscos e perigos adicionais associados à condução dos veículos que entram na definição deste grupo.
+
+14.1. A carta de condução não deve ser emitida ou renovada a qualquer candidato ou condutor em estado de dependência em relação ao álcool ou que não possa dissociar a condução do consumo de álcool. A carta de condução pode ser emitida ou renovada a qualquer candidato ou condutor que tenha permanecido em estado de dependência em relação ao álcool, no termo de um período comprovado de abstinência e sob reserva de um parecer médico abalizado e de um controlo médico regular.
+
+14.2. A autoridade médica competente terá em devida conta os riscos e perigos adicionais associados à condução dos veículos que entram na definição deste grupo.
