@@ -24,4 +24,6 @@ j) Os que, por lei, venham a ser considerados políticos para o efeito da sua eq
 
 2 - É equiparado a cargo político, para os efeitos da presente lei, o de gestor de empresa pública.
 
+> Alterado pelo/a Artigo 24.º do/a [Lei n.º 30/2008 - Diário da República n.º 132/2008, Série I de 2008-07-10](https://diariodarepublica.pt/dr/detalhe/lei/30-2008-456541), em vigor a partir de 2008-08-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 25/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/25-1995-434633), em vigor a partir de 1995-11-16

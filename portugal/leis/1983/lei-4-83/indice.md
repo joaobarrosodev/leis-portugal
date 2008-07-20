@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Consulta](artigo-0005.md)
 
+[Artigo 5.º-A — Fiscalização](artigo-0005-a.md)
+
 [Artigo 6.º — Divulgação](artigo-0006.md)
 
 [Artigo 6.º-A — Omissão ou inexactidão](artigo-0006-a.md)
