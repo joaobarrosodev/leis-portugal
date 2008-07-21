@@ -14,6 +14,8 @@ d) Ano de exercício a que respeita a prestação de contas.
 
 3 - A BDCA deve estar organizada de forma a permitir o registo e a publicação automáticas da prestação de contas, em termos a definir por portaria do membro do Governo responsável pela área da justiça.
 
-4 - A certidão de registo comercial a enviar ou a entregar ao apresentante do registo da prestação de contas, nos termos do n.º 6 do artigo 75.º do Código do Registo Comercial, é a prevista no n.º 5 do mesmo artigo.
+4 - A certidão de registo comercial a enviar ou a entregar ao apresentante do registo da prestação de contas nos termos do n.º 6 do artigo 75.º do Código do Registo Comercial, é a prevista no n.º 5 do mesmo artigo e tem a validade de 16 meses.
 
 5 - A BDCA é de acesso público, designadamente através da emissão de certidões, nos termos, condições e custo a definir na portaria referida no n.º 3.
+
+> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
