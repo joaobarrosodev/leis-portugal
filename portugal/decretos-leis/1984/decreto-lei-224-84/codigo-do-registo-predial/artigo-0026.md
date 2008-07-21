@@ -1,11 +1,13 @@
 ###### Artigo 26.º — (Arquivo de documentos)
 
-1 - Os documentos que sirvam de base à realização dos registos são restituídos aos interessados.
+1 - Ficam arquivados pela ordem das apresentações os documentos que serviram de base à realização dos registos, bem como o comprovativo do pedido.
 
-2 - Os documentos referidos no número anterior podem ser gratuitamente remetidos aos interessados, por meio de carta registada, juntamente com fotocópia dos registos efectuados e o excesso de preparo, se o houver.
+2 - Se as condições técnicas permitirem o seu arquivo em suporte electrónico, os documentos que basearam actos de registo, bem como as certidões que contenham elementos que possam ser recolhidos por acesso às respectivas bases de dados, são restituídos aos interessados.
 
-3 - Ficam, porém, arquivados por ordem das apresentações os documentos cujo original ou cópia autêntica não deva normalmente permanecer em arquivo público nacional, bem como as certidões narrativas que se não destinem a comprovar o pagamento de contribuições.
+3 - Por despacho do presidente do Instituto dos Registos e do Notariado, I. P., pode ser determinado o arquivo dos documentos em suporte electrónico.
 
-4 - A requisição de registo fica sempre arquivada.
+4 - Os documentos arquivados em suporte electrónico referidos no número anterior têm a força probatória dos originais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10

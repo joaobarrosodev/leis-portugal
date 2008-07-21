@@ -1,8 +1,10 @@
 ###### Artigo 140.º — (Admissibilidade do recurso)
 
-1 - A decisão do conservador que recuse a prática do acto nos termos requeridos pode ser impugnada por recurso hierárquico para o director-geral dos Registos e do Notariado ou por recurso contencioso para o tribunal da comarca a que pertence a sede da conservatória.
+1 - A decisão de recusa da prática do acto de registo nos termos requeridos pode ser impugnada mediante a interposição de recurso hierárquico para o presidente do Instituto dos Registos e do Notariado, I. P., ou mediante impugnação judicial para o tribunal da área da circunscrição a que pertence o serviço de registo.
 
 2 - A recusa de rectificação de registos só pode ser apreciada no processo próprio regulado neste Código.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 

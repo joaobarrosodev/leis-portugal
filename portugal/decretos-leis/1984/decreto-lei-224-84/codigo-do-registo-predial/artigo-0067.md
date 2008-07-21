@@ -1,9 +1,11 @@
 ###### Artigo 67.º — (Encerramento do Diário)
 
-1 - As apresentações só podem ser efectuadas dentro do horário legal de abertura da conservatória ao público.
+1 - (Revogado).
 
-2 - O livro Diário é encerrado com um traço horizontal, a tinta, na linha imediata à da última anotação do dia e depois de terem sido lançadas as anotações correspondentes aos documentos apresentados, pessoalmente ou pelo correio, antes da hora do encerramento da conservatória ao público.
+2 - O diário é encerrado após a última anotação do dia ou, não tendo havido apresentações com a anotação dessa circunstância, fazendo-se menção, em qualquer dos casos, da menção da data da feitura do último registo em cada dia.
 
-3 - As rasuras, emendas ou entrelinhas são expressamente ressalvadas pelo conservador ou pelo ajudante na linha seguinte à da última anotação do respectivo dia.
+3 - (Revogado).
 
-4 - Não tendo havido apresentações, o Diário considera-se encerrado com a anotação dessa circunstância, devidamente rubricada, a lançar no momento do encerramento da conservatória ao público.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21

@@ -1,10 +1,12 @@
-###### Artigo 48.º — (Penhora e aquisição por venda em processo judicial)
+###### Artigo 48.º — Penhora
 
-1 - O registo da penhora pode ser feito oficiosamente, com base em comunicação electrónica do agente de execução, condicionada, sob pena de caducidade, ao pagamento do respectivo preparo, no prazo de 15 dias, após a notificação do exequente para o efeito; tem natureza urgente, importando a imediata feitura das inscrições pendentes.
+1 - Sem prejuízo do disposto quanto às execuções fiscais, o registo da penhora é efectuado com base em comunicação electrónica do agente de execução ou em declaração por ele subscrita.
 
-2 - O registo provisório da aquisição por venda em processo judicial, quando a lei dispense o adquirente do depósito da totalidade do preço, é feito com base em certidão comprovativa da identificação do adquirente, do objecto e do depósito da parte do preço exigida.
+2 - (Revogado).
 
-3 - O documento comprovativo do teor da inscrição matricial, apresentado para o registo da penhora, aproveita ao registo da aquisição, não tendo de ser novamente apresentado.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15
 

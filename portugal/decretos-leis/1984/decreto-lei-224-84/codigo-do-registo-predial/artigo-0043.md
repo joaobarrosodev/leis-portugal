@@ -4,8 +4,14 @@
 
 2 - Os documentos arquivados são utilizados para a realização de novo registo sempre que referenciados e novamente anotados no Diário.
 
-3 - Os documentos escritos em língua estrangeira só podem ser aceites quando traduzidos nos termos da lei notarial.
+3 - Os documentos escritos em língua estrangeira só podem ser aceites quando traduzidos nos termos da lei, salvo se estiverem redigidos em língua inglesa, francesa ou espanhola e o funcionário competente dominar essa língua.
 
-4 - Em serviços anexados, os documentos existentes nos diversos arquivos podem ser utilizados para a realização de registos, desde que referenciados na requisição.
+4 - (Revogado).
+
+5 - Os documentos arquivados nos serviços da Administração Pública podem ser utilizados para a realização de registos, devendo tais documentos ser referenciados no pedido.
+
+6 - Para efeitos do disposto no número anterior, o serviço de registo é reembolsado pelo apresentante das despesas resultantes dos pagamentos devidos às entidades referidas naquele mesmo número.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
