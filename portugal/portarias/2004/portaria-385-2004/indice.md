@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Tabela de honorários e encargos notariais
 
 ### Capítulo I — Regras de interpretação
@@ -28,7 +30,7 @@
 
 ### Capítulo III — Tabela de honorários
 
-[Artigo 10.º — Honorários fixos](anexo/artigo-0010.md)
+[Artigo 10.º — Honorários máximos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Actos com proporcionalidade](anexo/artigo-0011.md)
 

@@ -4,6 +4,8 @@
 
 2 - São gratuitas as rectificações resultantes de erros imputáveis ao notário, bem como a sanação e a revalidação de actos notariais.
 
-3 - O notário não pode abster-se de cobrar os custos integrais resultantes da aplicação desta tabela.
+3 - (Revogado.)
 
 4 - O notário pode exigir, a título de preparo, o pagamento antecipado do custo provável dos actos, bem como as despesas que o notário deva fazer em nome do interessado, necessárias à outorga do acto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 574/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/portaria/574-2008-456494), em vigor a partir de 2008-07-21

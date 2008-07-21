@@ -133,3 +133,5 @@ Para os actos de valor superior a (euro) 37500 e até (euro) 100000 - (euro) 130
 Para os actos com valor superior a (euro) 100000 - (euro) 173,24.
 
 2 - Aos honorários referidos no número anterior acresce (euro) 20,25 por cada um dos bens descritos, no máximo de (euro) 800.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 574/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/portaria/574-2008-456494), em vigor a partir de 2008-07-21

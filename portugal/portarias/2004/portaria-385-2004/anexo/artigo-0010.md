@@ -1,12 +1,12 @@
-###### Artigo 10.º — Honorários fixos
+###### Artigo 10.º — Honorários máximos
 
-Os actos que se enumeram têm os seguintes valores fixos:
+Os actos que se enumeram têm os seguintes valores máximos:
 
-1 - Habilitação notarial - (euro) 122,69.
+1 - (Revogado.)
 
-2 - Constituição de sociedades de capital social mínimo - (euro) 58,24.
+2 - (Revogado.)
 
-3 - Procurações ou substabelecimentos:
+3 - Procurações conferidas também no interesse de procurador ou de terceiro:
 
 a) Em que outorgue um mandante designando um mandatário - (euro) 31,09;
 
@@ -28,22 +28,8 @@ a) Por cada certidão, fotocópia, certificado, pública-forma, conferência, te
 
 b) A partir da 5.ª página, por cada página a mais - (euro) 2,10.
 
-8 - Reconhecimentos, termos de autenticação, tradução e notificações:
+8 - (Revogado.)
 
-a) Pelo reconhecimento de cada assinatura e de letra e assinatura - (euro) 9,24;
-
-b) Pelo reconhecimento que contenha, a pedido dos interessados, menção de qualquer circunstância especial - (euro) 15,13;
-
-c) Por cada termo de autenticação com um só interveniente - (euro) 21,01;
-
-d) Por cada interveniente a mais - (euro) 5,04;
-
-e) Por cada termo de autenticação de procuração, cobrar-se-ão os honorários que seriam devidos por esta;
-
-f) Pelo certificado de exactidão da tradução de cada documento realizado por tradutor ajuramentado - (euro) 20,17;
-
-g) Notificação de titular inscrito - (euro) 37,82.
-
-8 - Notificações - por cada notificação de titular inscrito - (euro) 37,82.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 574/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/portaria/574-2008-456494), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 20.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, 2º Suplemento, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20
