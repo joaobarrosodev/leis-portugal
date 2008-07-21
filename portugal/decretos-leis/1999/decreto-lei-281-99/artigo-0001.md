@@ -1,5 +1,11 @@
 ###### Artigo 1.º — Apresentação da licença de utilização
 
-1 - Não podem ser celebradas escrituras públicas que envolvam a transmissão da propriedade de prédios urbanos ou de suas fracções autónomas sem que se faça perante o notário prova suficiente da inscrição na matriz predial, ou da respectiva participação para a inscrição, e da existência da correspondente licença de utilização, de cujo alvará, ou isenção de alvará, se faz sempre menção expressa na escritura.
+1 - Não podem ser realizados actos que envolvam a transmissão da propriedade de prédios urbanos ou de suas fracções autónomas sem que se faça prova da existência da correspondente autorização de utilização, perante a entidade que celebrar a escritura ou autenticar o documento particular.
 
-2 - Para efeitos do disposto no número anterior, nos prédios submetidos ao regime de propriedade horizontal, a menção deve especificar se a licença de utilização foi atribuída ao prédio na sua totalidade ou apenas à fracção autónoma a transmitir.
+2 - Nos actos de transmissão de imóveis é feita sempre menção do alvará da autorização de utilização, com a indicação do respectivo número e data de emissão, ou da sua isenção.
+
+3 - Nos prédios submetidos ao regime da propriedade horizontal, a menção deve especificar se a autorização de utilização foi atribuída ao prédio na sua totalidade ou apenas à fracção autónoma a transmitir.
+
+4 - A apresentação de autorização de utilização nos termos do n.º 1 é dispensada se a existência desta estiver anotada no registo predial e o prédio não tiver sofrido alterações.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
