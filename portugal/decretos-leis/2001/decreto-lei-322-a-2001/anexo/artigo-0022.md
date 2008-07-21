@@ -20,7 +20,7 @@
 
 2.6 - Dissolução - (euro) 200;
 
-2.7 - Nomeação dos órgãos sociais - (euro) 150;
+2.7 - Nomeação de órgãos sociais, de liquidatários, de administradores de insolvência, revisor oficial de contas, nos termos do n.º 2 do artigo 262.º do Código das Sociedades Comerciais, e de gestores judiciais - (euro) 150;
 
 2.8 - Registo de acções - (euro) 130;
 
@@ -100,7 +100,7 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 
 14 - Nomeação de auditores e de revisores oficiais de contas, por cada nomeação ... 120
 
-15 - Pelo suprimento de deficiências previsto no artigo 52.º do Código do Registo Comercial - (euro) 35.
+15 - (Revogado.)
 
 16 - Procedimentos de destituição e de nomeação de liquidatários, requeridos ao abrigo dos n.os 3 e 4 do artigo 151.º do Código das Sociedades Comerciais - (euro) 150.
 
@@ -121,6 +121,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 24 - Para fazer face ao encargo com a gestão dos sistemas informáticos necessários à sua disponibilização, constitui receita do Instituto das Tecnologias de Informação na Justiça (ITIJ) o montante de (euro) 5, a deduzir, por cada acto de registo requerido por via electrónica, aos emolumentos previstos neste artigo.
 
 25 - O emolumento pago pela assinatura do serviço previsto no n.º 5 do artigo 75.º do Código do Registo Comercial constitui receita da DGRN.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 73/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2008-249803), em vigor a partir de 2008-04-17
 

@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Isenções ou reduções emolumentares
 
-1 - Os emolumentos devidos por actos notariais e de registo decorrentes da compra e venda, doação e partilha mortis causa de imóveis rústicos são reduzidos em função do valor do acto, nos seguintes termos:
+1 - Os emolumentos devidos pela celebração da escritura pública de compra e venda, de doação e de partilha mortis causa de imóveis rústicos são reduzidos em função do valor do acto, nos seguintes termos:
 
 1.1 - Até (euro) 5000 - em três quartos;
 
@@ -50,7 +50,7 @@
 
 16 - Estão isentos de tributação emolumentar os actos de registo requeridos pelos adquirentes de bens imóveis ao Estado ou a instituto público necessários à regularização da situação jurídica dos mesmos nos termos previstos na legislação referida no número anterior, com excepção do registo da aquisição ao Estado ou ao instituto público.
 
-17 - As isenções emolumentares previstas nos n.os 13 a 15 vigoram até ao final de 2008, sendo as previstas no n.º 13 aplicáveis, no que respeita aos actos notariais, apenas aos actos praticados pelos notários públicos durante o período transitório previsto no artigo 106.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de Fevereiro.
+17 - As isenções emolumentares previstas nos n.os 14 a 16 vigoram até ao dia 2 de Dezembro de 2011, sendo as previstas no n.º 14 aplicáveis, no que respeita aos actos notariais, apenas aos actos praticados pelos notários públicos, durante o período transitório previsto no artigo 106.º do Estatuto do Notariado, aprovado pelo Decreto-Lei n.º 26/2004, de 4 de Fevereiro.
 
 18 - Estão isentos de tributação emolumentar os actos notariais e de registo exigidos para execução de providências integradoras ou decorrentes de plano de insolvência judicialmente homologado que visem o saneamento da empresa, através da recuperação do seu titular ou da sua transmissão, total ou parcial, a outra ou outras entidades.
 
@@ -77,6 +77,8 @@
 29 - As certidões e outros documentos de carácter probatório requeridos para fins eleitorais, bem como os reconhecimentos de assinaturas e outros actos respeitantes a documentos destinados a apresentação para os mesmos fins estão isentos de emolumentos.
 
 > Nota: [Artigo 25.º, Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527) O disposto nos n.os 21 e 25 do artigo 28.º do Regulamento Emolumentar dos Registos e do Notariado, entra em vigor, respectivamente, no dia 31 de outubro e no dia 1 de outubro de 2007.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
