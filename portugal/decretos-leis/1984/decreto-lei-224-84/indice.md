@@ -38,7 +38,7 @@
 
 [Artigo 2.º — (Factos sujeitos a registo)](codigo-do-registo-predial/artigo-0002.md)
 
-[Artigo 3.º — (Acções e decisões sujeitas a registo)](codigo-do-registo-predial/artigo-0003.md)
+[Artigo 3.º — (Acções, decisões, procedimentos e providências sujeitos a registo)](codigo-do-registo-predial/artigo-0003.md)
 
 [Artigo 4.º — (Eficácia entre as partes)](codigo-do-registo-predial/artigo-0004.md)
 
@@ -49,6 +49,14 @@
 [Artigo 7.º — (Presunções derivadas do registo)](codigo-do-registo-predial/artigo-0007.md)
 
 [Artigo 8.º — (Impugnação dos factos registados)](codigo-do-registo-predial/artigo-0008.md)
+
+[Artigo 8.º-A — Obrigatoriedade do registo](codigo-do-registo-predial/artigo-0008-a.md)
+
+[Artigo 8.º-B — Sujeitos da obrigação de registar](codigo-do-registo-predial/artigo-0008-b.md)
+
+[Artigo 8.º-C — Prazos para promover o registo](codigo-do-registo-predial/artigo-0008-c.md)
+
+[Artigo 8.º-D — Incumprimento da obrigação de registar](codigo-do-registo-predial/artigo-0008-d.md)
 
 [Artigo 9.º — (Legitimação de direitos sobre imóveis)](codigo-do-registo-predial/artigo-0009.md)
 
@@ -70,6 +78,8 @@
 
 [Artigo 16.º — (Causas de nulidade)](codigo-do-registo-predial/artigo-0016.md)
 
+[Artigo 16.º-A — Confirmação](codigo-do-registo-predial/artigo-0016-a.md)
+
 [Artigo 17.º — (Declaração da nulidade)](codigo-do-registo-predial/artigo-0017.md)
 
 [Artigo 18.º — (inexactidão do registo)](codigo-do-registo-predial/artigo-0018.md)
@@ -77,6 +87,8 @@
 ## Título II — Da organização do registo
 
 ### Capítulo I — Competência territorial
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 [Artigo 19.º — (Regras de competência)](codigo-do-registo-predial/artigo-0019.md)
 
@@ -100,15 +112,23 @@
 
 ### Capítulo III — Referências matriciais e toponímicas
 
-#### Secção I — Conjugação de registo e das matrizes prediais
+#### Secção I — Conjugação do registo, das matrizes prediais e dos títulos
 
-[Artigo 28.º — (Harmonização com a matriz)](codigo-do-registo-predial/artigo-0028.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
+
+[Artigo 28.º — (Harmonização )](codigo-do-registo-predial/artigo-0028.md)
+
+[Artigo 28.º-A — Dispensa de harmonização](codigo-do-registo-predial/artigo-0028-a.md)
+
+[Artigo 28.º-B — Abertura ou actualização da descrição](codigo-do-registo-predial/artigo-0028-b.md)
+
+[Artigo 28.º-C — Erro de medição](codigo-do-registo-predial/artigo-0028-c.md)
 
 [Artigo 29.º — (Alterações matriciais)](codigo-do-registo-predial/artigo-0029.md)
 
 [Artigo 30.º — (Identificação dos prédios nos títulos)](codigo-do-registo-predial/artigo-0030.md)
 
-[Artigo 31.º — (Prova matricial)](codigo-do-registo-predial/artigo-0031.md)
+[Artigo 31.º — (Prova da situação matricial)](codigo-do-registo-predial/artigo-0031.md)
 
 [Artigo 32.º — (Prédios omissos na matriz ou pendentes de alterações)](codigo-do-registo-predial/artigo-0032.md)
 
@@ -144,7 +164,17 @@
 
 [Artigo 41.º-A — (Apresentação por notário)](codigo-do-registo-predial/artigo-0041-a.md)
 
-[Artigo 42.º — (Elementos da requisição)](codigo-do-registo-predial/artigo-0042.md)
+[Artigo 41.º-B — Modalidades do pedido](codigo-do-registo-predial/artigo-0041-b.md)
+
+[Artigo 41.º-C — Pedido de registo por via electrónica e por telecópia](codigo-do-registo-predial/artigo-0041-c.md)
+
+[Artigo 41.º-D — Pedido de registo pelo correio](codigo-do-registo-predial/artigo-0041-d.md)
+
+[Artigo 41.º-E — Apresentação por via imediata](codigo-do-registo-predial/artigo-0041-e.md)
+
+[Artigo 42.º — (Elementos do pedido)](codigo-do-registo-predial/artigo-0042.md)
+
+[Artigo 42.º-A — Pedido efectuado por comunicação](codigo-do-registo-predial/artigo-0042-a.md)
 
 ### Capítulo III — Documentos
 
@@ -162,7 +192,9 @@
 
 [Artigo 47.º — (Aquisição e hipoteca antes de lavrado o contrato)](codigo-do-registo-predial/artigo-0047.md)
 
-[Artigo 48.º — (Penhora e aquisição por venda em processo judicial)](codigo-do-registo-predial/artigo-0048.md)
+[Artigo 48.º — Penhora](codigo-do-registo-predial/artigo-0048.md)
+
+[Artigo 48.º-A — Aquisição por venda em processo judicial](codigo-do-registo-predial/artigo-0048-a.md)
 
 [Artigo 49.º — (Aquisição em comunhão hereditária)](codigo-do-registo-predial/artigo-0049.md)
 
@@ -172,9 +204,11 @@
 
 [Artigo 52.º — (Renúncia a indemnização)](codigo-do-registo-predial/artigo-0052.md)
 
-[Artigo 53.º — (Acções)](codigo-do-registo-predial/artigo-0053.md)
+[Artigo 53.º — (Acções e procedimentos cautelares )](codigo-do-registo-predial/artigo-0053.md)
 
-[Artigo 54.º — (Autorização para loteamento)](codigo-do-registo-predial/artigo-0054.md)
+[Artigo 53.º-A — Decisões judiciais](codigo-do-registo-predial/artigo-0053-a.md)
+
+[Artigo 54.º — (Operações de transformação fundiária )](codigo-do-registo-predial/artigo-0054.md)
 
 [Artigo 55.º — (Contrato para pessoa a nomear)](codigo-do-registo-predial/artigo-0055.md)
 
@@ -186,6 +220,10 @@
 
 [Artigo 59.º — (Cancelamento dos registos provisórios)](codigo-do-registo-predial/artigo-0059.md)
 
+[Artigo 59.º-A — Alteração da situação dos prédios](codigo-do-registo-predial/artigo-0059-a.md)
+
+[Artigo 59.º-B — Prédios não descritos](codigo-do-registo-predial/artigo-0059-b.md)
+
 ### Capítulo IV — Apresentação
 
 [Artigo 60.º — (Anotação da apresentação)](codigo-do-registo-predial/artigo-0060.md)
@@ -196,7 +234,7 @@
 
 [Artigo 63.º — (Apresentações simultâneas)](codigo-do-registo-predial/artigo-0063.md)
 
-[Artigo 64.º — (Senhas de apresentação)](codigo-do-registo-predial/artigo-0064.md)
+[Artigo 64.º — (Comprovativo da apresentação)](codigo-do-registo-predial/artigo-0064.md)
 
 [Artigo 65.º — (Apresentação pelo correio)](codigo-do-registo-predial/artigo-0065.md)
 
@@ -226,13 +264,17 @@
 
 [Artigo 75.º — (Prazo e ordem dos registos)](codigo-do-registo-predial/artigo-0075.md)
 
+[Artigo 75.º-A — Competência](codigo-do-registo-predial/artigo-0075-a.md)
+
 [Artigo 76.º — (Forma e redacção)](codigo-do-registo-predial/artigo-0076.md)
 
 [Artigo 77.º — (Data e assinatura)](codigo-do-registo-predial/artigo-0077.md)
 
 [Artigo 78.º — (Suprimento da falta de assinatura)](codigo-do-registo-predial/artigo-0078.md)
 
-### Capítulo II — Descrições e seus averbamentos
+### Capítulo II — Descrições, averbamentos e anotações
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 #### Secção I — Descrições
 
@@ -248,7 +290,7 @@
 
 [Artigo 84.º — (Bens do domínio público)](codigo-do-registo-predial/artigo-0084.md)
 
-[Artigo 85.º — (Prédios constituídos a partir de vários prédios ou parcelas)](codigo-do-registo-predial/artigo-0085.md)
+[Artigo 85.º — (Prédios constituídos a partir de um ou de vários prédios ou parcelas)](codigo-do-registo-predial/artigo-0085.md)
 
 [Artigo 86.º — (Descrições duplicadas)](codigo-do-registo-predial/artigo-0086.md)
 
@@ -261,6 +303,12 @@
 [Artigo 89.º — (Requisitos gerais)](codigo-do-registo-predial/artigo-0089.md)
 
 [Artigo 90.º — (Actualização oficiosa das descrições)](codigo-do-registo-predial/artigo-0090.md)
+
+#### Secção III — Anotações especiais à descrição
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
+
+[Artigo 90.º-A — Anotações especiais à descrição](codigo-do-registo-predial/artigo-0090-a.md)
 
 ### Capítulo III — Inscrição e seus averbamentos
 
@@ -300,7 +348,7 @@
 
 [Artigo 104.º — (Carácter público do registo)](codigo-do-registo-predial/artigo-0104.md)
 
-[Artigo 105.º — (Buscas)](codigo-do-registo-predial/artigo-0105.md)
+[Artigo 105.º — (Pesquisas)](codigo-do-registo-predial/artigo-0105.md)
 
 ### Capítulo II — Protecção de dados pessoais
 
@@ -338,13 +386,15 @@
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 533/99 - Diário da República n.º 287/1999, Série I-A de 1999-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/533-1999-632723), em vigor a partir de 2000-01-10
 
-[Artigo 110.º — (Espécies)](codigo-do-registo-predial/artigo-0110.md)
+[Artigo 110.º — (Certidões)](codigo-do-registo-predial/artigo-0110.md)
 
-[Artigo 111.º — (Requisição)](codigo-do-registo-predial/artigo-0111.md)
+[Artigo 110.º-A — Competência para a emissão](codigo-do-registo-predial/artigo-0110-a.md)
+
+[Artigo 111.º — (Pedido de certidão)](codigo-do-registo-predial/artigo-0111.md)
 
 [Artigo 112.º — (Conteúdo da certidão)](codigo-do-registo-predial/artigo-0112.md)
 
-[Artigo 113.º — (Emissão ou recusa)](codigo-do-registo-predial/artigo-0113.md)
+[Artigo 113.º — (Emissão ou recusa de certidões)](codigo-do-registo-predial/artigo-0113.md)
 
 [Artigo 114.º — (Certidões para instrução de processos)](codigo-do-registo-predial/artigo-0114.md)
 
@@ -360,7 +410,7 @@
 
 [Artigo 117.º-A — Restrições à admissibilidade da justificação](codigo-do-registo-predial/artigo-0117-a.md)
 
-[Artigo 117.º-B — Requerimento inicial](codigo-do-registo-predial/artigo-0117-b.md)
+[Artigo 117.º-B — Pedido](codigo-do-registo-predial/artigo-0117-b.md)
 
 [Artigo 117.º-C — Meios de prova](codigo-do-registo-predial/artigo-0117-c.md)
 
@@ -368,13 +418,13 @@
 
 [Artigo 117.º-E — Averbamento de pendência da justificação](codigo-do-registo-predial/artigo-0117-e.md)
 
-[Artigo 117.º-F — Indeferimento liminar](codigo-do-registo-predial/artigo-0117-f.md)
+[Artigo 117.º-F — Indeferimento liminar e aperfeiçoamento do pedido](codigo-do-registo-predial/artigo-0117-f.md)
 
-[Artigo 117.º-G — Citação](codigo-do-registo-predial/artigo-0117-g.md)
+[Artigo 117.º-G — Notificação dos interessados](codigo-do-registo-predial/artigo-0117-g.md)
 
-[Artigo 117.º-H — Instrução e decisão](codigo-do-registo-predial/artigo-0117-h.md)
+[Artigo 117.º-H — Instrução, decisão e publicação](codigo-do-registo-predial/artigo-0117-h.md)
 
-[Artigo 117.º-I — Recurso para o tribunal de 1.ª instância](codigo-do-registo-predial/artigo-0117-i.md)
+[Artigo 117.º-I — Impugnação judicial](codigo-do-registo-predial/artigo-0117-i.md)
 
 [Artigo 117.º-J — Decisão do recurso](codigo-do-registo-predial/artigo-0117-j.md)
 
@@ -390,7 +440,7 @@
 
 [Artigo 118.º — (Outros casos de justificação)](codigo-do-registo-predial/artigo-0118.md)
 
-[Artigo 119.º — (Suprimento em caso de arresto, penhora ou apreensão)](codigo-do-registo-predial/artigo-0119.md)
+[Artigo 119.º — (Suprimento em caso de arresto, penhora ou declaração de insolvência)](codigo-do-registo-predial/artigo-0119.md)
 
 ### Capítulo II — Da rectificação do registo
 
@@ -400,7 +450,7 @@
 
 [Artigo 122.º — (Efeitos da rectificação)](codigo-do-registo-predial/artigo-0122.md)
 
-[Artigo 123.º — (Requerimento inicial)](codigo-do-registo-predial/artigo-0123.md)
+[Artigo 123.º — (Pedido de rectificação)](codigo-do-registo-predial/artigo-0123.md)
 
 [Artigo 124.º — (Consentimento dos interessados)](codigo-do-registo-predial/artigo-0124.md)
 
@@ -412,11 +462,11 @@
 
 [Artigo 128.º — (Emolumentos)](codigo-do-registo-predial/artigo-0128.md)
 
-[Artigo 129.º — (Citação)](codigo-do-registo-predial/artigo-0129.md)
+[Artigo 129.º — (Notificação dos interessados não requerentes)](codigo-do-registo-predial/artigo-0129.md)
 
 [Artigo 130.º — (Instrução e decisão)](codigo-do-registo-predial/artigo-0130.md)
 
-[Artigo 131.º — (Recurso para o tribunal de 1.ª instância)](codigo-do-registo-predial/artigo-0131.md)
+[Artigo 131.º — (Impugnação judicial)](codigo-do-registo-predial/artigo-0131.md)
 
 [Artigo 132.º — (Decisão do recurso)](codigo-do-registo-predial/artigo-0132.md)
 
@@ -424,7 +474,7 @@
 
 [Artigo 132.º-B — Devolução do processo](codigo-do-registo-predial/artigo-0132-b.md)
 
-[Artigo 132.º-C — Gratuitidade do registo e custas](codigo-do-registo-predial/artigo-0132-c.md)
+[Artigo 132.º-C — Gratuitidade do registo](codigo-do-registo-predial/artigo-0132-c.md)
 
 [Artigo 132.º-D — Incompatibilidades](codigo-do-registo-predial/artigo-0132-d.md)
 
@@ -448,21 +498,23 @@
 
 [Artigo 140.º — (Admissibilidade do recurso)](codigo-do-registo-predial/artigo-0140.md)
 
-[Artigo 141.º — (Prazo do recurso)](codigo-do-registo-predial/artigo-0141.md)
+[Artigo 141.º — (Prazos)](codigo-do-registo-predial/artigo-0141.md)
 
-[Artigo 142.º — (Interposição do recurso)](codigo-do-registo-predial/artigo-0142.md)
+[Artigo 142.º — (Interposição de recurso hierárquico e de impugnação judicial)](codigo-do-registo-predial/artigo-0142.md)
+
+[Artigo 142.º-A — Tramitação subsequente](codigo-do-registo-predial/artigo-0142-a.md)
 
 [Artigo 143.º — (Audição do notário)](codigo-do-registo-predial/artigo-0143.md)
 
-[Artigo 144.º — (Apreciação do recurso hierárquico)](codigo-do-registo-predial/artigo-0144.md)
+[Artigo 144.º — (Decisão do recurso hierárquico)](codigo-do-registo-predial/artigo-0144.md)
 
-[Artigo 145.º — (Recurso contencioso)](codigo-do-registo-predial/artigo-0145.md)
+[Artigo 145.º — (Impugnação judicial)](codigo-do-registo-predial/artigo-0145.md)
 
-[Artigo 146.º — (Julgamento do recurso contencioso)](codigo-do-registo-predial/artigo-0146.md)
+[Artigo 146.º — (Julgamento)](codigo-do-registo-predial/artigo-0146.md)
 
 [Artigo 147.º — (Recurso da sentença)](codigo-do-registo-predial/artigo-0147.md)
 
-[Artigo 147.º-A — Valor do recurso e isenção](codigo-do-registo-predial/artigo-0147-a.md)
+[Artigo 147.º-A — Valor do recurso](codigo-do-registo-predial/artigo-0147-a.md)
 
 [Artigo 147.º-B — Direito subsidiário](codigo-do-registo-predial/artigo-0147-b.md)
 
@@ -476,11 +528,13 @@
 
 [Artigo 150.º — (Emolumentos)](codigo-do-registo-predial/artigo-0150.md)
 
-[Artigo 151.º — (Preparos)](codigo-do-registo-predial/artigo-0151.md)
+[Artigo 151.º — (Pagamento dos emolumentos e taxas)](codigo-do-registo-predial/artigo-0151.md)
 
 [Artigo 152.º — (Isenções)](codigo-do-registo-predial/artigo-0152.md)
 
 [Artigo 153.º — (Responsabilidade civil e criminal)](codigo-do-registo-predial/artigo-0153.md)
+
+[Artigo 153.º-A — Tramitação electrónica](codigo-do-registo-predial/artigo-0153-a.md)
 
 [Assinatura](codigo-do-registo-predial/assinatura.md)
 
