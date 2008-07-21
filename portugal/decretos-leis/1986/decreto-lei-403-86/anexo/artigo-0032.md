@@ -6,6 +6,12 @@
 
 3 - Sem prejuízo do disposto nos números anteriores, podem ser depositadas na pasta da entidade sujeita a registo traduções, efectuadas nos termos da lei, de documentos respeitantes a actos submetidos a registos, em qualquer língua oficial da União Europeia, em termos a definir por portaria do membro do Governo responsável pela área da justiça.
 
+4 - Os documentos arquivados nos serviços da Administração Pública podem ser utilizados para a realização de registos por transcrição, devendo tais documentos ser referenciados no pedido.
+
+5 - Para efeitos do disposto no número anterior, o serviço de registo é reembolsado pelo apresentante das despesas resultantes dos pagamentos devidos às entidades referidas no número anterior.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
+
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01

@@ -122,7 +122,7 @@
 
 [Artigo 42.º — Prestação de contas](anexo/artigo-0042.md)
 
-[Artigo 43.º — Registo provisório de acção](anexo/artigo-0043.md)
+[Artigo 43.º — Registo provisório de acção e de procedimento cautelar](anexo/artigo-0043.md)
 
 [Artigo 44.º — Cancelamento do registo provisório](anexo/artigo-0044.md)
 
@@ -148,9 +148,9 @@
 
 ### Capítulo IV — Actos de registo
 
-[Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
-
 [Artigo 54.º — Prazo e ordem dos registos](anexo/artigo-0054.md)
+
+[Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
 
 [Artigo 55.º — Âmbito e data do registo](anexo/artigo-0055.md)
 
@@ -250,25 +250,25 @@
 
 [Artigo 80.º — Suprimento em caso de arresto penhora ou apreensão](anexo/artigo-0080.md)
 
-[Artigo 81.º — Processo especial de rectificação](anexo/artigo-0081.md)
-
 [Artigo 82.º — Iniciativa](anexo/artigo-0082.md)
 
-[Artigo 83.º — Efeitos da rectificação](anexo/artigo-0083.md)
+[Artigo 81.º — Processo especial de rectificação](anexo/artigo-0081.md)
 
-[Artigo 84.º — Requerimento inicial](anexo/artigo-0084.md)
+[Artigo 84.º — Pedido de rectificação](anexo/artigo-0084.md)
+
+[Artigo 83.º — Efeitos da rectificação](anexo/artigo-0083.md)
 
 [Artigo 85.º — Consentimento dos interessados](anexo/artigo-0085.md)
 
 [Artigo 86.º — Casos de dispensa de consentimento dos interessados](anexo/artigo-0086.md)
 
-[Artigo 87.º — Averbamento de pendência da rectificação](anexo/artigo-0087.md)
-
 [Artigo 88.º — Indeferimento liminar](anexo/artigo-0088.md)
+
+[Artigo 87.º — Averbamento de pendência da rectificação](anexo/artigo-0087.md)
 
 [Artigo 89.º — Emolumentos](anexo/artigo-0089.md)
 
-[Artigo 90.º — Citação](anexo/artigo-0090.md)
+[Artigo 90.º — Notificação](anexo/artigo-0090.md)
 
 [Artigo 91.º — Instrução e decisão](anexo/artigo-0091.md)
 
@@ -282,9 +282,13 @@
 
 [Artigo 93.º-C — Gratuitidade do registo e custas](anexo/artigo-0093-c.md)
 
+[Artigo 94.º — Reconstituição](anexo/artigo-0094.md)
+
 [Artigo 93.º-D — Incompatibilidades](anexo/artigo-0093-d.md)
 
-[Artigo 94.º — Reconstituição](anexo/artigo-0094.md)
+[Artigo 94.º-A — Reelaboração do registo](anexo/artigo-0094-a.md)
+
+[Artigo 94.º-B — Reelaboração do registo](anexo/artigo-0094-b.md)
 
 [Artigo 95.º — Processo de reforma](anexo/artigo-0095.md)
 
@@ -306,7 +310,11 @@
 
 [Artigo 101.º-A — Interposição de recurso hierárquico e impugnação judicial](anexo/artigo-0101-a.md)
 
+[Artigo 101.º-A — Oposição dos credores](anexo/artigo-0101-a-2.md)
+
 [Artigo 101.º-B — Tramitação subsequente](anexo/artigo-0101-b.md)
+
+[Artigo 101.º-B — Efeitos da oposição](anexo/artigo-0101-b-2.md)
 
 [Artigo 102.º — Decisão do recurso hierárquico](anexo/artigo-0102.md)
 

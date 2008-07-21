@@ -18,7 +18,7 @@ g) (Revogada.)
 
 h) (Revogada.)
 
-i) De negócio jurídico anulável, ou ineficaz por falta de consentimento, antes de sanado o vício ou caducado o direito de o arguir;
+i) (Revogada.)
 
 j) De negócio jurídico celebrado por gestor ou por procurador sem poderes suficientes, antes da ratificação;
 
@@ -37,6 +37,8 @@ b) Dependentes de qualquer registo provisório ou que com ele sejam incompatíve
 c) Que, em reclamação contra a reforma de livros e fichas, se alega terem sido omitidas;
 
 d) Efectuadas na pendência de recurso hierárquico ou impugnação judicial da recusa do registo ou enquanto não decorrer o prazo para a sua interposição.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 

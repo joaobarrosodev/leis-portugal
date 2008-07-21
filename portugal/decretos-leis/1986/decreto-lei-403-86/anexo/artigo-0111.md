@@ -6,7 +6,9 @@
 
 3 - Com a propositura da acção ou a interposição de recurso hierárquico fica suspenso o prazo de caducidade do registo provisório até lhe serem anotados os factos referidos no número anterior.
 
-4 - Proferida decisão final que julgue insubsistente a recusa da prática do acto nos termos requeridos, o funcionário recorrido deve lavrar o registo recusado com base na apresentação correspondente ou converter oficiosamente o registo provisório.
+4 - Proferida decisão final que julgue insubsistente a recusa da prática do acto nos termos requeridos, deve ser efectuado o registo recusado, com base na apresentação correspondente, ou convertido oficiosamente o registo provisório.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 

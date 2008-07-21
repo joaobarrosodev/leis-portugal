@@ -8,6 +8,8 @@
 
 4 - A Direcção-Geral dos Registos e do Notariado remete obrigatoriamente à Comissão Nacional de Protecção de Dados cópia dos protocolos celebrados, devendo fazê-lo por via electrónica.
 
-5 - Sem prejuízo do disposto na lei relativamente ao acesso gratuito de determinadas entidades, a comunicação de dados está sujeita ao pagamento dos encargos que foram devidos nos termos do Regulamento Emolumentar dos Registos e do Notariado, os quais constituem receita da Direcção-Geral dos Registos e do Notariado.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
