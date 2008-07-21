@@ -70,7 +70,7 @@ Tendo ainda como destinatárias as sociedades, e em nome da transparência, clar
 
 Esta previsão, atendendo à fé pública do notário e à sua isenção face aos interesses em conflito, tem em vista, sobretudo, habilitar os sócios minoritários com um documento essencial para efeitos de prova judicial, nomeadamente em sede de impugnação das deliberações.
 
-Porventura com maior impacto junto dos cidadãos, aponta-se a alteração deste Código que consiste no alargamento do elenco de documentos que permitem a verificação da identidade dos outorgantes, admitindo-se indistintamente o conhecimento pessoal, o bilhete de identidade e a carta de condução, desde que emitidos pela autoridade competente de um dos países da União Europeia, e o passaporte.
+Porventura com maior impacte junto dos cidadãos, aponta-se a alteração deste Código que consiste no alargamento do elenco de documentos que permitem a verificação da identidade dos outorgantes, admitindo-se indistintamente o conhecimento pessoal, o bilhete de identidade e a carta de condução, desde que emitidos pela autoridade competente de um dos países da União Europeia, e o passaporte.
 
 O espectro mais alargado de documentos identificadores assenta no reconhecimento da diversa finalidade da verificação da identidade para efeitos civis ou notariais, tendo-se entendido que o limite da simplificação seria a possibilidade de proceder à identificação, também nos cartórios notariais, mediante o recurso a outros documentos tradicionalmente já utilizados para esse fim.
 
@@ -95,6 +95,8 @@ Por fim, eliminam-se do Código todas as referências às secretarias notariais,
 Assim:
 
 Ao abrigo da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2009-04-20
 
 > Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 
