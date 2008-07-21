@@ -1644,7 +1644,7 @@
 
 [Artigo 659.º — (Prazo)](anexo/artigo-0659.md)
 
-[Artigo 660.º — (Forma. Registo)](anexo/artigo-0660.md)
+[Artigo 660.º — Forma e registo](anexo/artigo-0660.md)
 
 [Artigo 661.º — (Modalidades)](anexo/artigo-0661.md)
 
