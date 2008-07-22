@@ -96,7 +96,7 @@
 
 [Artigo 30.º — Idoneidade dos membros dos órgãos de administração e fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0030.md)
 
-[Artigo 31.º — Experiência profissional](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0031.md)
+[Artigo 31.º — Qualificação profissional](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0031.md)
 
 [Artigo 32.º — Falta de requisitos dos órgãos de administração ou fiscalização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0032.md)
 
