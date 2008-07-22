@@ -7,3 +7,9 @@
 3 - São condições de emissão de licença que a idade média da frota de automóveis da empresa não exceda 10 anos, sendo determinada a idade de cada veículo pela data da primeira matrícula.
 
 4 - As licenças dos veículos caducam no caso de transmissão da propriedade ou da posse do veículo e sempre que se verifique a caducidade do alvará ou da licença comunitária.
+
+5 - Em caso de instalação de um filtro de partículas devidamente aprovado e verificado pelos Centros de Inspecção Técnica de Veículos, a idade do veículo, para efeitos do disposto no n.º 3 do presente artigo, será reduzida em 5 anos.
+
+6 - Para manter o benefício a que se refere o número anterior, os filtros de partículas instalados nos veículos devem encontrar-se homologados e manter parâmetros de eficácia, sendo objecto de verificação pelos Centros de Inspecção Técnica de Veículos, quando das inspecções periódicas obrigatórias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 137/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2008-456787), em vigor a partir de 2008-07-22
