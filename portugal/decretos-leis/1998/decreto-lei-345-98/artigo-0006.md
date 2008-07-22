@@ -8,4 +8,6 @@
 
 4 - O Fundo obriga-se pela assinatura de dois membros da comissão directiva.
 
-5 - Os membros da comissão directiva exercem as suas funções por períodos renováveis de três anos.
+5 - Os membros da comissão directiva exercem as suas funções por mandatos de três anos, renováveis até ao máximo de três mandatos, podendo acumular as suas funções com quaisquer outras, públicas ou privadas, desde que autorizados para o efeito no acto de nomeação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2008-456783), em vigor a partir de 2008-07-22

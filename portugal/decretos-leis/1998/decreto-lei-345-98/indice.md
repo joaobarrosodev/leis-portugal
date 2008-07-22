@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Criação e regime jurídico](artigo-0001.md)
 
 [Artigo 2.º — Objecto](artigo-0002.md)
 
@@ -53,3 +53,5 @@
 [Artigo 25.º — Regulamentação anterior](artigo-0025.md)
 
 [Artigo 26.º — Revogação](artigo-0026.md)
+
+[Assinatura](assinatura.md)
