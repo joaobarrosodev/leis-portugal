@@ -66,7 +66,7 @@ e) Gabinete de Trabalho das Participadas.
 
 a) Departamento das Tecnologias das Indústrias Alimentares (DTIA);
 
-b) Departamento das Tecnologias das Indústrias Químicas e respectivos laboratórios (DTIQ);
+b) (Revogada.)
 
 c) Departamento de Biotecnologia (DB), com excepção das funções referidas na alínea f) do n.º 2 e na alínea c) do n.º 7.
 
@@ -83,3 +83,5 @@ c) Unidade de Novas Formas de Agentes Bioactivos (UNFAB) e Unidade de Tecnologia
 d) Unidade de Tecnologias de Produção (UTP) do Departamento de Materiais e Tecnologias de Produção (DMTP).
 
 8 - A sucessão nas competências das unidades referidas no número anterior é objecto de decreto-lei, após definição das áreas a transferir para cada uma das entidades integradoras, a efectuar sob a responsabilidade dos membros do Governo responsáveis pelas áreas da economia e da ciência, tecnologia e do ensino superior, devendo este processo estar concluído no prazo de 90 dias a contar da entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 139/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2008-456799), publicado em 2008-07-21.
