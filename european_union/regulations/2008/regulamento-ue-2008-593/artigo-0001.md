@@ -1,4 +1,6 @@
-###### Artigo 1.º — Âmbito de aplicação material
+###### Artigo 1.º
+
+Âmbito de aplicação material
 
 1. O presente regulamento é aplicável às obrigações contratuais em matéria civil e comercial que impliquem um conflito de leis.
 
@@ -24,7 +26,7 @@ h) A constituição de *trusts* e as relações que criam entre os constituintes
 
 i) As obrigações decorrentes de negociações realizadas antes da celebração do contrato;
 
-j) Os contratos de seguro decorrentes de actividades levadas a efeito por organismos que não as empresas referidas no artigo 2.º da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida [([^14])](http://publications.europa.eu/resource/cellar/3db0a06f-cae9-433d-a229-dde3e68d6dc7.0019.03/DOC_1#ntr14-L_2008177PT.01000601-E0014) cujo objectivo consista em fornecer prestações a assalariados ou a trabalhadores não assalariados que façam parte de uma empresa ou grupo de empresas, a um ramo comercial ou grupo comercial, em caso de morte ou sobrevivência, de cessação ou redução de actividades, em caso de doença profissional ou de acidente de trabalho.
+j) Os contratos de seguro decorrentes de actividades levadas a efeito por organismos que não as empresas referidas no artigo 2.º da Directiva 2002/83/CE do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, relativa aos seguros de vida ([^14^](http://publications.europa.eu/resource/cellar/9041fafb-9049-4aa3-aec4-57b38719bac4.0019.03/DOC_1#E0014)) cujo objectivo consista em fornecer prestações a assalariados ou a trabalhadores não assalariados que façam parte de uma empresa ou grupo de empresas, a um ramo comercial ou grupo comercial, em caso de morte ou sobrevivência, de cessação ou redução de actividades, em caso de doença profissional ou de acidente de trabalho.
 
 3. Sem prejuízo do artigo 18.º, o presente regulamento não se aplica à prova e ao processo.
 

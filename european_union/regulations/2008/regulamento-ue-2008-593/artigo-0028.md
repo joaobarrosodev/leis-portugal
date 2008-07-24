@@ -1,3 +1,5 @@
-###### Artigo 28.º — Aplicação no tempo
+###### Artigo 28.º
 
-O presente regulamento é aplicável aos contratos celebrados após 17 de Dezembro de 2009.
+Aplicação no tempo
+
+O presente regulamento é aplicável aos contratos celebrados a partir de 17 de Dezembro de 2009.

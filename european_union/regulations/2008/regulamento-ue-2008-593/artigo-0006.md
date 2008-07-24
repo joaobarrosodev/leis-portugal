@@ -1,4 +1,6 @@
-###### Artigo 6.º — Contratos celebrados por consumidores
+###### Artigo 6.º
+
+Contratos celebrados por consumidores
 
 1. Sem prejuízo do disposto nos artigos 5.º e 7.º, os contratos celebrados por uma pessoa singular, para uma finalidade que possa considerar-se estranha à sua actividade comercial ou profissional («o consumidor»), com outra pessoa que aja no quadro das suas actividades comerciais ou profissionais («o profissional»), são regulados pela lei do país em que o consumidor tem a sua residência habitual desde que o profissional:
 
@@ -16,7 +18,7 @@ e o contrato seja abrangido pelo âmbito dessas actividades.
 
 a) Contratos de prestação de serviços quando os serviços devam ser prestados ao consumidor exclusivamente num país diferente daquele em que este tem a sua residência habitual;
 
-b) Contratos de transporte diferentes dos contratos relativos a uma viagem organizada na acepção da Directiva 90/314/CEE do Conselho, de 13 de Junho de 1990, relativa às viagens organizadas, férias organizadas e circuitos organizados [([^15])](http://publications.europa.eu/resource/cellar/3db0a06f-cae9-433d-a229-dde3e68d6dc7.0019.03/DOC_1#ntr15-L_2008177PT.01000601-E0015);
+b) Contratos de transporte diferentes dos contratos relativos a uma viagem organizada na acepção da Directiva 90/314/CEE do Conselho, de 13 de Junho de 1990, relativa às viagens organizadas, férias organizadas e circuitos organizados ([^15^](http://publications.europa.eu/resource/cellar/9041fafb-9049-4aa3-aec4-57b38719bac4.0019.03/DOC_1#E0015));
 
 c) Contratos que tenham por objecto um direito real sobre um bem imóvel ou o arrendamento de um bem imóvel, diferentes dos contratos que têm por objecto um direito de utilização de bens imóveis a tempo parcial, na acepção da Directiva 94/47/CE;
 

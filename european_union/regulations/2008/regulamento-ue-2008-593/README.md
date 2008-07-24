@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-07-04 | Regulamento (CE) n. o 593/2008 do Parlamento Europeu e do Conselho, de 17 de Junho de 2008 |
+| 2008-07-24 | leis-portugal (ato por identificar) |
