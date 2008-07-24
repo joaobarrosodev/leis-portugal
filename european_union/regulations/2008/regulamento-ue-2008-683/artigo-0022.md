@@ -1,0 +1,3 @@
+###### Artigo 22.º — Informação do Parlamento Europeu e do Conselho
+
+A Comissão garante a execução do presente regulamento. Todos os anos, por altura da apresentação do anteprojecto de orçamento, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho sobre a execução dos programas. Em 2010, deve ser feita uma avaliação intercalar, que deve incluir uma análise dos custos, dos riscos e das eventuais receitas provenientes dos serviços prestados pelo programa Galileo, nomeadamente à luz da evolução tecnológica e do mercado, para informar o Parlamento Europeu e o Conselho do grau de avanço dos programas.
