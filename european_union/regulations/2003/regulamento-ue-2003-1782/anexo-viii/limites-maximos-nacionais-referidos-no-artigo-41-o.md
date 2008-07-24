@@ -14,7 +14,7 @@
 | Luxemburgo | 33 414 | 36 602 | 37 051 | 37 051 | 37 051 | 37 051 |
 | Países Baixos | 386 586 | 428 329 | 833 858 | 846 389 | 853 090 | 853 090 |
 | Áustria | 613 000 | 633 577 | 737 093 | 742 610 | 745 561 | 744 955 |
-| Portugal | 452 000 | 504 287 | [**►M18**](http://publications.europa.eu/resource/celex/32007R1276) 570 997**◄** | 608 601 | 609 131 | 608 827 |
+| Portugal | 452 000 | 504 287 | 571 377 | [**►M23**](http://publications.europa.eu/resource/celex/32008R0674) 608 221**◄** | [**►M23**](http://publications.europa.eu/resource/celex/32008R0674) 608 751**◄** | [**►M23**](http://publications.europa.eu/resource/celex/32008R0674) 608 447**◄** |
 | Finlândia | 467 000 | 561 956 | 563 613 | 565 690 | 566 801 | 565 520 |
 | Suécia | 637 388 | 670 917 | 755 045 | 760 281 | 763 082 | 763 082 |
 | Reino Unido | 3 697 528 | 3 944 745 | 3 960 986 | 3 977 175 | 3 985 834 | 3 975 849 |
