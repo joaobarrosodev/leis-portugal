@@ -12,7 +12,9 @@ Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
 2.º O referido contingente é constituído por:
 
-a) Uma aeronave C-130, respectiva tripulação e equipa de apoio em terra, compostas por 37 (trinta e sete) elementos;
+a) Uma aeronave C-130H, respectiva tripulação e equipa de apoio em terra, compostas por 42 elementos;
+
+> Alterado pelo/a [Portaria n.º 691/2008](https://diariodarepublica.pt/dr/detalhe/portaria/691-2008-3516795), publicado em 2008-07-25.
 
 b) Um elemento colocado no HQ/ISAF em funções no Multinational Movement Coordination Center (MNMCC).
 
