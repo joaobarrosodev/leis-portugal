@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Esgotamento dos mecanismos de mobilidade
 
-1 - Os serviços ou organismos só poderão proceder à abertura de concursos externos após a observância das seguintes condições:
+1 - Os serviços ou organismos da administração regional autónoma só poderão recorrer ao procedimento concursal após a observância das seguinte condições:
 
 a) Consultar os pedidos de mobilidade na BEP - Açores, contactando directamente os funcionários ou agentes que reúnam o perfil pretendido;
 
@@ -11,3 +11,5 @@ b) Se não for possível encontrar um funcionário ou agente com o perfil preten
 3 - A prova de que foi efectuada consulta aos pedidos de mobilidade é realizada através da impressão da consulta e informação das diligências efectuadas junto dos funcionários ou agentes contactados na sequência da mesma.
 
 4 - A prova de que foi disponibilizada na BEP - Açores a oferta de emprego por mobilidade é efectuada através da impressão do respectivo suporte informático da oferta.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 27/2008/A - Diário da República n.º 142/2008, Série I de 2008-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2008-454504), em vigor a partir de 2008-07-25
