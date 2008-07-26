@@ -9,3 +9,9 @@
 4 - A protecção de uma invenção que respeite as condições estabelecidas no n.º 1 pode ser feita, por opção do requerente, a título de patente ou de modelo de utilidade.
 
 5 - A mesma invenção pode ser objecto, simultânea ou sucessivamente, de um pedido de patente e de um pedido de modelo de utilidade.
+
+6 - A apresentação sucessiva de pedidos mencionada no número anterior apenas pode ser admitida no período de um ano a contar da data da apresentação do primeiro pedido.
+
+7 - Nos casos previstos no n.º 5, o modelo de utilidade caduca após a concessão de uma patente relativa à mesma invenção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

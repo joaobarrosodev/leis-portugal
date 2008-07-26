@@ -1,5 +1,7 @@
 ###### Artigo 352.º — Restituição
 
-1 - A requerimento do interessado e mediante deliberação do conselho de administração do Instituto Nacional da Propriedade Industrial ou decisão do membro competente desse conselho de administração em que tal competência seja delegada, são restituídas aos interessados as taxas sempre que se reconhecer terem sido pagas indevidamente, de acordo com os critérios fixados por aquele órgão.
+1 - Oficiosamente ou a requerimento do interessado, são restituídas as taxas sempre que se reconhecer terem sido pagas indevidamente.
 
 2 - As quantias depositadas para custeio de despesas de vistorias que não tenham sido autorizadas, ou de que se desistiu oportunamente, são restituídas a requerimento de quem as depositou.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

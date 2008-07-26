@@ -12,7 +12,7 @@
 
 6 - No caso previsto no número anterior, o pedido anterior não pode voltar a servir de base para reivindicação do direito de prioridade.
 
-7 - Quem quiser prevalecer-se da prioridade de um pedido anterior deve formular declaração em que indique o país, a data e o número desse pedido, podendo a mesma ser apresentada até três meses a contar do termo do prazo de prioridade.
+7 - Quem quiser prevalecer-se da prioridade de um pedido anterior deve formular declaração em que indique o país, a data e o número desse pedido, podendo a mesma ser apresentada no prazo de um mês a contar do termo do prazo de prioridade, se se tratar de um pedido de registo, ou no prazo de quatro meses a contar do termo do prazo de prioridade, se estiver em causa um pedido de patente ou de modelo de utilidade.
 
 8 - No caso de num pedido serem reivindicadas várias prioridades, o prazo será o da data da prioridade mais antiga.
 
@@ -20,6 +20,8 @@
 
 10 - A prioridade não pode ser recusada com o fundamento de que certos elementos da invenção ou, tratando-se de desenhos ou modelos, da criação, para os quais se reivindica a prioridade, não figuram entre as reivindicações formuladas ou entre as reproduções dos desenhos ou modelos apresentados no pedido no país de origem, desde que o conjunto das peças do pedido revele de maneira precisa aqueles elementos.
 
-11 - Se o exame revelar que um pedido de patente ou de modelo de utilidade contém mais de uma invenção ou, tratando-se de pedido de registo de desenhos ou modelos múltiplos, que os objectos não possuem as mesmas características distintivas preponderantes, o requerente pode, por sua iniciativa ou em cumprimento de notificação, dividir o pedido num certo número de pedidos divisionários, conservando cada um deles a data do pedido inicial e, se for caso disso, o benefício do direito de prioridade.
+11 - Se o exame revelar que um pedido de patente ou de modelo de utilidade contém mais de uma invenção ou, tratando-se de pedidos de registo múltiplos de desenhos ou modelos, que os produtos não pertencem à mesma classe da classificação internacional de desenhos e modelos industriais, o requerente pode, por sua iniciativa ou em cumprimento de notificação, dividir o pedido num certo número de pedidos divisionários, conservando cada um deles a data do pedido inicial e, se for caso disso, o benefício do direito de prioridade.
 
 12 - O requerente pode também, por sua iniciativa, dividir o pedido de patente, de modelo de utilidade ou de registo de desenho ou modelo, conservando como data de cada pedido divisionário a data do pedido inicial e, se for caso disso, o benefício do direito de prioridade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

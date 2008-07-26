@@ -5,3 +5,5 @@ O pedido de registo de nome, ou de insígnia, de estabelecimento é feito em req
 a) O nome, a firma ou a denominação social do requerente, a sua nacionalidade e o seu domicílio;
 
 b) O nome ou a insígnia cujo registo se pretende.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

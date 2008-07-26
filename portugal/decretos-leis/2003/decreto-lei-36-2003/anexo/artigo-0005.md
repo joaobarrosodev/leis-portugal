@@ -4,4 +4,6 @@
 
 2 - A protecção provisória a que se refere o número anterior é oponível, ainda antes da publicação, a quem tenha sido notificado da apresentação do pedido e recebido os elementos necessários constantes do processo.
 
-3 - As sentenças relativas a acções propostas com base na protecção provisória não podem ser proferidas antes da concessão ou da recusa definitiva da patente, do modelo de utilidade ou do registo.
+3 - As sentenças relativas a acções propostas com base na protecção provisória não podem ser proferidas antes da concessão ou da recusa definitiva da patente, do modelo de utilidade ou do registo, suspendendo-se a instância finda a fase dos articulados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

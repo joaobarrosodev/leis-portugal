@@ -2,22 +2,32 @@
 
 1 - Ao requerimento devem juntar-se os seguintes elementos, redigidos em língua portuguesa:
 
-a) Descrição, em duplicado, não contendo mais de 150 palavras, que refira apenas os elementos que aparecem nas representações do desenho ou modelo ou da amostra apresentada, omitindo menções referentes a eventual novidade, ao carácter singular ou ao valor técnico do desenho ou modelo;
+a) (Revogada).
 
-b) Representações gráficas ou fotográficas, em duplicado, do desenho ou modelo, sendo que, no caso de o objecto do pedido ser um desenho bidimensional e o requerimento incluir um pedido de adiamento de publicação, de acordo com o disposto no artigo 190.º, as respectivas representações podem ser substituídas por um exemplar ou uma amostra do produto, em que o desenho é incorporado ou aplicado, sem prejuízo da sua apresentação findo o período de adiamento;
+b) Representações gráficas ou fotográficas do desenho ou modelo;
 
-c) Um fotólito, ou outro suporte, que venha a ser exigido pelo Instituto Nacional da Propriedade Industrial, com a reprodução do objecto cujo desenho ou modelo se pretende registar, mas, no caso de pedido de adiamento de publicação, aplica-se o disposto na parte final da alínea anterior;
+c) Uma representação gráfica ou fotográfica do desenho ou modelo em suporte definido por despacho do presidente do conselho directivo do Instituto Nacional da Propriedade Industrial, para efeitos de publicação, com a reprodução do produto cujo desenho ou modelo se pretende registar;
 
-d) Documento comprovativo da autorização do titular do direito de autor, quando o desenho ou modelo for reprodução de obra de arte que não esteja no domínio público ou, de um modo geral, do respectivo autor, se este não for o requerente.
+d)  (Revogada).
 
-2 - Os elementos referidos no número anterior devem respeitar os requisitos formais fixados por despacho do presidente do conselho de administração do Instituto Nacional da Propriedade Industrial.
+2 - O requerimento deve ainda ser acompanhado dos seguintes elementos:
 
-3 - As representações, gráficas ou fotográficas, dos desenhos ou modelos a que se refere o n.º 1 do artigo 187.º devem ser numeradas sequencialmente, de acordo com o número total de desenhos ou modelos que se pretende incluir no mesmo requerimento.
+a) Autorização para incluir no desenho ou modelo quaisquer símbolos, brasões, emblemas ou distinções do Estado, dos municípios ou de outras entidades públicas ou particulares, nacionais ou estrangeiras, o emblema e a denominação da Cruz Vermelha, ou de outros organismos semelhantes, bem como quaisquer sinais abrangidos pelo artigo 6.º-ter da Convenção da União de Paris para a Protecção da Propriedade Industrial;
 
-4 - Por sua iniciativa ou mediante notificação do Instituto Nacional da Propriedade Industrial, o requerente pode apresentar o próprio objecto, ou outras fotografias tiradas de perspectivas que concorram para se formar uma ideia mais exacta do desenho ou modelo.
+b) Autorização para incluir no desenho ou modelo sinais com elevado valor simbólico, nomeadamente símbolos religiosos.
 
-5 - Quando, nos pedidos de registo de desenho ou modelo, for reivindicada uma combinação de cores:
+3 - Por sua iniciativa ou mediante notificação do Instituto Nacional da Propriedade Industrial, o requerente pode apresentar uma descrição, não contendo mais de 50 palavras por produto, que refira apenas os elementos que aparecem nas representações do desenho ou modelo ou na amostra apresentada, omitindo menções referentes a eventual novidade, ao carácter singular ou ao valor técnico do desenho ou modelo.
 
-a) As representações, gráficas ou fotográficas, devem exibir as cores reivindicadas e a descrição da novidade deve fazer referência às mesmas;
+4 - Os elementos referidos nos números anteriores devem respeitar os requisitos formais fixados por despacho do presidente do conselho directivo do Instituto Nacional da Propriedade Industrial.
 
-b) O requerente, satisfazendo as taxas devidas, pode solicitar que a publicação seja efectuada a cores, desde que no suporte, exigido pelo Instituto Nacional da Propriedade Industrial, constem as cores reivindicadas.
+5 - Quando o objecto do pedido seja um produto complexo, as representações gráficas a que se refere o n.º 1 devem representar e identificar as partes do produto visíveis durante a sua utilização normal.
+
+6 - Quando o objecto do pedido seja um desenho bidimensional e o requerimento inclua, nos termos do artigo 190.º, um pedido de adiamento de publicação, as representações gráficas a que se refere o n.º 1 podem ser substituídas por um exemplar ou uma amostra do produto em que o desenho é incorporado ou aplicado, sem prejuízo da sua apresentação findo o período de adiamento.
+
+7 - As representações, gráficas ou fotográficas, dos desenhos ou modelos a que se refere o n.º 1 do artigo 187.º devem ser numeradas sequencialmente, de acordo com o número total de desenhos ou modelos que se pretende incluir no mesmo requerimento.
+
+8 - Mediante notificação do Instituto Nacional da Propriedade Industrial, o requerente deve apresentar o próprio produto ou outras fotografias tiradas de perspectivas que concorram para se formar uma ideia mais exacta do desenho ou modelo.
+
+9 - Quando nos pedidos de registo de desenho ou modelo for reivindicada uma combinação de cores, as representações gráficas ou fotográficas devem exibir as cores reivindicadas e a descrição, quando apresentada, deve fazer referência às mesmas.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

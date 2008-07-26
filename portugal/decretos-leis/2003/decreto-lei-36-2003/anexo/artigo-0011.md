@@ -4,15 +4,15 @@
 
 2 - Se os pedidos forem remetidos pelo correio, a precedência afere-se pela data do registo ou do carimbo de expedição.
 
-3 - No caso de dois pedidos relativos ao mesmo direito serem simultâneos ou terem idêntica prioridade, não lhes é dado seguimento sem que os interessados resolvam previamente a questão da prioridade, por acordo ou no tribunal competente.
+3 - No caso de dois pedidos relativos ao mesmo direito serem simultâneos ou terem idêntica prioridade, não lhes é dado seguimento sem que os interessados resolvam previamente a questão da prioridade, por acordo ou no tribunal judicial ou arbitral competente.
 
-4 - Se o pedido for remetido por interessado não domiciliado nem estabelecido em Portugal, este será notificado para, no prazo de um mês, constituir mandatário, se ainda o não tiver feito, nos termos das alíneas b) ou c) do n.º 1 do artigo anterior.
+4 - (Revogado).
 
-5 - O não cumprimento da notificação referida no número anterior determina o indeferimento do pedido.
+5 - (Revogado).
 
-6 - Se o pedido não for, desde logo, acompanhado a partir de todos os elementos exigíveis, a prioridade conta-se a partir do dia e hora em que o último em falta for apresentado.
+6 - Se o pedido não for, desde logo, acompanhado de todos os elementos exigíveis, a prioridade conta-se a partir do dia e hora em que o último em falta for apresentado.
 
-7 - Se a invenção, desenho ou modelo, marca, nome ou insígnia de estabelecimento, logótipo, recompensa, denominação de origem ou indicação geográfica for objecto de alterações relativamente à publicação inicial, publica-se novo aviso no Boletim da Propriedade Industrial, contando-se a prioridade da alteração a partir da data em que foi requerida.
+7 - Se a invenção, desenho ou modelo, marca, logótipo, recompensa, denominação de origem ou indicação geográfica for objecto de alterações relativamente à publicação inicial, publica-se novo aviso no Boletim da Propriedade Industrial, contando-se a prioridade da alteração a partir da data em que foi requerida.
 
 8 - Sem prejuízo do que se dispõe no n.º 4 do artigo 51.º e no n.º 3 do artigo 117.º, se, do exame realizado, se entender que o pedido de patente, de modelo de utilidade ou de registo não foi correctamente formulado, o requerente é notificado para o apresentar dentro da modalidade que lhe for indicada.
 
@@ -25,3 +25,5 @@
 12 - Nos casos previstos nos n.os 8 e 9, o pedido é novamente publicado no Boletim da Propriedade Industrial, ressalvando-se ao requerente as prioridades a que tinha direito.
 
 13 - Até ao momento da decisão podem ser autorizadas outras rectificações formais, desde que requeridas fundamentadamente, as quais são objecto de publicação.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

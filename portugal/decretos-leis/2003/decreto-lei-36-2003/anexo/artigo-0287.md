@@ -15,3 +15,5 @@ b) Documentos comprovativos das autorizações ou justificações necessárias;
 c) Declaração de que, para o mesmo estabelecimento, não existe registo anterior de firma ou de denominação idêntica ou de tal forma semelhante que seja susceptível de induzir em erro ou confusão.
 
 3 - A falta dos requisitos referidos no número anterior não obsta à relevância do requerimento para efeitos de prioridade, não podendo o registo, porém, ser concedido sem que estejam preenchidos todos os requisitos acima referidos.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -9,3 +9,5 @@ b) Por falta de uso do nome ou da insígnia durante cinco anos consecutivos, sal
 c) Quando ocorrer a situação prevista no n.º 3 do artigo 289.º
 
 2 - No caso a que se refere a alínea c) do número anterior, a caducidade não é declarada sem prévia notificação ao titular dos registos, que pode, no prazo de dois meses, optar por um nome, ou uma insígnia, declarando-se, então, a caducidade dos restantes.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -1,3 +1,5 @@
 ###### Artigo 346.º — Fixação das taxas
 
-Pelos diversos actos previstos neste Código são devidas taxas, a fixar por portaria conjunta dos Ministros das Finanças e da Economia, sob proposta do conselho de administração do Instituto Nacional da Propriedade Industrial.
+Pelos diversos actos previstos neste Código são devidas taxas, a fixar por portaria conjunta do membro do Governo responsável pela área das finanças e do membro do Governo de que dependa o Instituto Nacional da Propriedade Industrial, sob proposta deste Instituto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -12,6 +12,8 @@ d) Os projectos, os princípios e os métodos do exercício de actividades intel
 
 e) As apresentações de informação.
 
-2 - Não podem ser patenteados os métodos de tratamento cirúrgico ou terapêutico do corpo humano ou animal e os métodos de diagnóstico aplicados ao corpo humano ou animal, podendo contudo ser patenteados os produtos, substâncias ou composições utilizados em qualquer desses métodos.
+2 - (Revogado).
 
 3 - O disposto no n.º 1 só exclui a patenteabilidade quando o objecto para que é solicitada a patente se limite aos elementos nele mencionados.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

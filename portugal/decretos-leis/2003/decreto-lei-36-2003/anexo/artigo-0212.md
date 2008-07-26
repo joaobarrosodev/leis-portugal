@@ -7,3 +7,5 @@
 3 - A protecção prévia é concedida ao pedido que, respeitando os requisitos previstos no artigo 214.º, seja apresentado em primeiro lugar, aferindo-se a precedência dos pedidos pela data de entrada junto daquelas entidades.
 
 4 - As características das reproduções são fixadas por despacho do presidente do conselho de administração do Instituto Nacional da Propriedade Industrial, sob proposta das entidades referidas no n.º 1.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

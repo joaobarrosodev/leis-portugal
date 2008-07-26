@@ -4,10 +4,12 @@
 
 2 - O disposto no número anterior é aplicável aos direitos emergentes dos respectivos pedidos.
 
-3 - Os direitos emergentes do pedido de registo ou do registo de nomes e de insígnias de estabelecimento só podem transmitir-se, a título gratuito ou oneroso, com o estabelecimento, ou parte do estabelecimento, a que estão ligados.
+3 - (Revogado).
 
-4 - Sem prejuízo do disposto no número seguinte, a transmissão do estabelecimento envolve os respectivos nome e insígnia, que podem continuar tal como estão registados, salvo se o transmitente os reservar para outro estabelecimento, presente ou futuro.
+4 - (Revogado).
 
-5 - Se no nome ou insígnia de estabelecimento ou na marca figurar o nome individual, a firma ou a denominação social do titular ou requerente do respectivo registo, ou de quem ele represente, é necessária cláusula para a sua transmissão.
+5 - Se no logótipo ou na marca figurar o nome individual, a firma ou a denominação social do titular ou requerente do respectivo registo, ou de quem ele represente, é necessária cláusula para a sua transmissão.
 
 6 - A transmissão por acto inter vivos deve ser provada por documento escrito, mas se o averbamento da transmissão for requerido pelo cedente, o cessionário deve, também, assinar o documento que a comprova ou fazer declaração de que aceita a transmissão.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

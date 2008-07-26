@@ -1,6 +1,6 @@
 ###### Artigo 128.º — Publicação do pedido
 
-1 - Sendo apresentado de forma regular ou regularizado nos termos do n.º 2 do artigo anterior, o pedido de modelo de utilidade é publicado no Boletim da Propriedade Industrial, com a transcrição do resumo e da Classificação Internacional nos termos do Acordo de Estrasburgo.
+1 - Sendo apresentado de forma regular ou regularizado nos termos do n.º 2 do artigo 127.º, o pedido de modelo de utilidade é publicado no Boletim da Propriedade Industrial, com a transcrição do resumo e da classificação internacional de patentes.
 
 2 - A publicação a que se refere o número anterior faz-se até seis meses a contar da data do pedido, podendo, no entanto, ser antecipada a pedido expresso do requerente.
 
@@ -11,3 +11,5 @@
 5 - Efectuada a publicação, qualquer pessoa pode requerer cópia dos elementos constantes do processo.
 
 6 - Aplica-se aos modelos de utilidade o disposto no n.º 5 do artigo 66.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -14,6 +14,10 @@ d) Os processos de modificação de identidade genética dos animais que lhes po
 
 3 - Não podem ainda ser objecto de patente:
 
-a) O corpo humano, nos vários estádios da sua constituição e do seu desenvolvimento, bem como a simples descoberta de um dos seus elementos, incluindo a sequência ou a sequência parcial de um gene, sem prejuízo do disposto na alínea b) do n.º 1 do artigo seguinte;
+a) O corpo humano, nos vários estádios da sua constituição e do seu desenvolvimento, bem como a simples descoberta de um dos seus elementos, incluindo a sequência ou a sequência parcial de um gene, sem prejuízo do disposto na alínea c) do n.º 1 do artigo seguinte;
 
 b) As variedades vegetais ou as raças animais, assim como os processos essencialmente biológicos de obtenção de vegetais ou animais.
+
+c) Os métodos de tratamento cirúrgico ou terapêutico do corpo humano ou animal e os métodos de diagnóstico aplicados ao corpo humano ou animal, podendo ser patenteados os produtos, substâncias ou composições utilizados em qualquer desses métodos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -2,22 +2,22 @@
 
 1 - O Instituto Nacional da Propriedade Industrial promove o exame da invenção a pedido do requerente ou de qualquer interessado.
 
-2 - Desse exame, não havendo oposição, é sempre feito um relatório, no prazo de três meses:
+2 - Quando o exame seja requerido até ao fim do prazo para oposição e não seja apresentada reclamação, faz-se relatório do exame no prazo de um mês.
 
-a) A contar da data em que o exame foi requerido;
+3 - Havendo oposição, o exame é feito no prazo de um mês a contar da apresentação da última peça processual a que se refere o artigo 17.º
 
-b) Ou após a publicação do pedido no Boletim da Propriedade Industrial, se o exame tiver sido requerido em fase de pedido.
+4 - Quando o exame seja requerido após a concessão provisória, o prazo de um mês mencionado no n.º 2 conta-se da data em que o exame é requerido.
 
-3 - Havendo oposição, o exame é feito no prazo de três meses a contar da apresentação da última peça processual a que se refere o artigo 17.º
+5 - Se do exame se concluir que o modelo de utilidade pode ser concedido, publica-se aviso de concessão no Boletim da Propriedade Industrial.
 
-4 - Se do exame se concluir que o modelo de utilidade pode ser concedido, publica-se aviso de concessão no Boletim da Propriedade Industrial.
+6 - Se, pelo contrário, se concluir que o mesmo não pode ser concedido, o relatório é enviado ao requerente, acompanhado de cópia de todos os documentos nele citados, com notificação para, no prazo de dois meses, responder às observações feitas.
 
-5 - Se, pelo contrário, se concluir que o mesmo não pode ser concedido, o relatório é enviado ao requerente, acompanhado de cópia de todos os documentos nele citados, com notificação para, no prazo de dois meses, responder às observações feitas.
+7 - Se, após resposta do requerente, subsistirem objecções à concessão do modelo de utilidade, faz-se outra notificação para, no prazo de um mês, serem esclarecidos os pontos ainda em dúvida.
 
-6 - Se, após resposta do requerente, subsistirem objecções à concessão do modelo de utilidade, faz-se outra notificação para, no prazo de um mês, serem esclarecidos os pontos ainda em dúvida.
+8 - Quando da resposta se concluir que o modelo de utilidade pode ser concedido, publica-se aviso de concessão no Boletim da Propriedade Industrial.
 
-7 - Quando da resposta se concluir que o modelo de utilidade pode ser concedido, publica-se aviso de concessão no Boletim da Propriedade Industrial.
+9 - Se a resposta às notificações for considerada insuficiente, publica-se aviso de recusa ou de concessão parcial, de harmonia com o relatório do exame.
 
-8 - Se a resposta às notificações for considerada insuficiente, publica-se aviso de recusa ou de concessão parcial, de harmonia com o relatório do exame.
+10 - Se o requerente não responder à notificação, o modelo de utilidade é recusado, publicando-se aviso de recusa no Boletim da Propriedade Industrial.
 
-9 - Se o requerente não responder à notificação, o modelo de utilidade é recusado, publicando-se aviso de recusa no Boletim da Propriedade Industrial.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

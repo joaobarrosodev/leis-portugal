@@ -1,9 +1,11 @@
 ###### Artigo 189.º — Publicação
 
-1 - Sendo apresentado de forma regular, ou regularizado nos termos do n.º 2 do artigo anterior, o pedido de registo é publicado no Boletim da Propriedade Industrial, com reprodução do desenho ou modelo e transcrição da descrição a que se refere a alínea a) do n.º 1 do artigo 185.º
+1 - Sendo apresentado de forma regular ou corrigidas as irregularidades e sanadas as objecções detectadas, nos termos do n.º 5 do artigo anterior, o pedido de registo é publicado no Boletim da Propriedade Industrial, com reprodução do desenho ou modelo e da classificação internacional dos desenhos e modelos industriais, para efeito de reclamação de quem se julgar prejudicado pela eventual concessão do registo.
 
-2 - A publicação a que se refere o número anterior é feita no prazo de seis meses a contar da data do pedido de registo, salvo se tiver sido requerido adiamento ou antecipação da publicação.
+2 - A publicação a que se refere o número anterior pode ser adiada nos termos do artigo seguinte.
 
 3 - Efectuada a publicação, qualquer pessoa pode requerer cópia dos elementos constantes do processo.
 
-4 - É aplicável ao registo dos desenhos ou modelos o disposto no n.º 5 do artigo 66.º
+4 - Sem prejuízo do disposto no artigo anterior e sempre que o requerente não apresente os necessários esclarecimentos ou autorizações, as expressões que infrinjam o disposto no n.º 2 do artigo 184.º são suprimidas, oficiosamente, tanto na indicação dos produtos e nas representações do desenho ou modelo como nas publicações a que o pedido der lugar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

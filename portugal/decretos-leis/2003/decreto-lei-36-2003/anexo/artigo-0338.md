@@ -4,6 +4,8 @@
 
 a) Se apresentar como titular de um direito de propriedade industrial previsto neste diploma sem que o mesmo lhe pertença ou quando tenha sido declarado nulo ou caduco;
 
-b) Usar ou aplicar, indevidamente, as indicações de patente, de modelo de utilidade ou de registo autorizadas apenas aos titulares dos respectivos direitos pelos artigos 100.º, 143.º, 163.º, 202.º, 257.º, 278.º, 294.º, 303.º e 311.º;
+b) Usar ou aplicar, indevidamente, as indicações de patente, de modelo de utilidade ou de registo autorizadas apenas aos titulares dos respectivos direitos;
 
-c) Sendo titular de um direito de propriedade industrial, dele fizer uso para produtos ou serviços diferentes daqueles que o registo protege.
+c) (Revogada).
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

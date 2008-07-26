@@ -1,7 +1,9 @@
 ###### Artigo 130.º — Concessão provisória
 
-1 - Não tendo sido requerido exame e não havendo oposição, o modelo de utilidade é concedido provisoriamente e o requerente notificado para proceder ao pagamento da taxa relativa ao título de concessão provisória.
+1 - Não tendo sido requerido exame e não havendo oposição, o modelo de utilidade é concedido provisoriamente e o requerente notificado desta decisão.
 
-2 - O título de concessão provisória é entregue ao requerente no prazo de um mês a contar da data em que foi efectuado o pagamento a que se refere o número anterior.
+2 - O título de concessão provisória só é entregue ao requerente mediante pedido.
 
-3 - A validade do título de concessão provisória cessa logo que tenha sido requerido o exame da invenção.
+3 - A validade do modelo de utilidade provisório cessa logo que tenha sido requerido o exame da invenção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

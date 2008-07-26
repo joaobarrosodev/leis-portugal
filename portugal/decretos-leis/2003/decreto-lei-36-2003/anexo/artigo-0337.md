@@ -1,3 +1,5 @@
 ###### Artigo 337.º — Uso indevido de nome, de insígnia ou de logótipo
 
-É punido com coima de (euro) 3000 a (euro) 30000, caso se trate de pessoa colectiva, e de (euro) 750 a (euro) 7500, caso se trate de pessoa singular, quem, ilegitimamente, usar no nome ou na insígnia do seu estabelecimento, ou no logótipo, registados ou não, as expressões, nomes ou figuras a que se referem as alíneas b) a e) do n.º 1 do artigo 285.º
+É punido com coima de (euro) 3000 a (euro) 30 000, caso se trate de pessoa colectiva, e de (euro) 750 a (euro) 3740, caso se trate de pessoa singular, quem, ilegitimamente, usar no nome ou na insígnia do seu estabelecimento, ou no logótipo, registado ou não, a firma ou a denominação social que não pertença ao requerente, ou apenas parte característica das mesmas, se for susceptível de induzir o consumidor em erro ou confusão, salvo se se provar o consentimento ou a legitimidade do seu uso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -4,12 +4,14 @@
 
 2 - O requerente pode responder às reclamações, na contestação, no prazo de dois meses a contar da respectiva notificação.
 
-3 - Quando se mostre necessário para melhor esclarecimento do processo, podem ser aceites exposições suplementares.
+3 - Quando não tenha sido ainda proferido despacho sobre o pedido e se mostre necessário para melhor esclarecimento do processo, podem ser aceites exposições suplementares.
 
-4 - A requerimento do interessado, apresentado nos prazos estabelecidos nos n.os 1 e 2, estes podem ser prorrogados por mais um mês, devendo a parte contrária ser notificada dessa prorrogação.
+4 - No decurso dos prazos estabelecidos nos n.os 1 e 2 e a requerimento fundamentado do interessado, pode o Instituto Nacional da Propriedade Industrial conceder uma única prorrogação, por mais um mês, do prazo para reclamar ou contestar, devendo a parte contrária ser notificada em caso de concessão.
 
-5 - Só pode ser concedida nova prorrogação, por igual período, quando justificada por motivos atendíveis.
+5 - (Revogado).
 
-6 - A requerimento do interessado e com o acordo da parte contrária, o estudo do processo pode ser suspenso por prazo não superior a quatro meses.
+6 - (Revogado).
 
-7 - O estudo pode, ainda, ser suspenso, oficiosamente ou a requerimento do interessado, pelo período em que se verifique uma causa prejudicial susceptível de afectar a decisão sobre o mesmo.
+7 - (Revogado).
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

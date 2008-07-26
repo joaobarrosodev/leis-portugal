@@ -1,8 +1,8 @@
-###### Artigo 116.º — Exame e publicação do pedido
+###### Artigo 116.º — Exame e publicação
 
-1 - Apresentado o pedido no Instituto Nacional da Propriedade Industrial, é feito o respectivo exame, verificando-se se foi apresentado dentro do prazo e se preenche as condições previstas no artigo anterior.
+1 - Apresentado o pedido no Instituto Nacional da Propriedade Industrial, é feito o respectivo exame, verificando-se se foi apresentado dentro do prazo e se preenche as condições previstas no artigo 115.º, no Regulamento (CEE) n.º 1768/92, do Conselho, de 18 de Junho, e no Regulamento (CE) n.º 1610/96, do Parlamento Europeu e do Conselho, de 23 de Julho, relativos à criação dos certificados complementares de protecção para os medicamentos e para os produtos fitofarmacêuticos.
 
-2 - Se o pedido de certificado e o produto que é objecto do pedido satisfizerem as condições previstas no Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R1768" title="Link para Regulamento da Comunidade Europeia">1768/92</a>, do Conselho, de 18 de Junho, relativo à criação de um certificado complementar de protecção para os medicamentos e no Regulamento (CE) n.º <a href="eurlex.asp?ano=1996&id=396R1610" title="Link para Regulamento da Comunidade Europeia">1610/96</a>, do Parlamento Europeu e do Conselho, de 23 de Julho, relativo à criação de um certificado complementar de protecção para os produtos fitofarmacêuticos, e as estabelecidas no presente Código, em tudo o que não prejudicar os primeiros, o Instituto Nacional da Propriedade Industrial concede o certificado e promove a publicação do pedido e do aviso de concessão no Boletim da Propriedade Industrial.
+2 - Se o pedido de certificado e o produto que é objecto do pedido satisfizerem as condições referidas no número anterior, o Instituto Nacional da Propriedade Industrial concede o certificado e promove a publicação do pedido e do despacho de concessão no Boletim da Propriedade Industrial.
 
 3 - Se o pedido de certificado não preencher as condições referidas no número anterior, o Instituto Nacional da Propriedade Industrial notifica o requerente para proceder, no prazo de dois meses, à correcção das irregularidades verificadas.
 
@@ -18,10 +18,14 @@ a) Nome e endereço do requerente;
 
 b) Número da patente;
 
-c) Título da invenção;
+c) Epígrafe ou título da invenção;
 
 d) Número e data da autorização de colocação do produto no mercado em Portugal, bem como identificação do produto objecto da autorização;
 
 e) Número e data da primeira autorização de colocação do produto no mercado do espaço económico europeu, se for caso disso;
 
 f) Aviso de concessão e prazo de validade do certificado ou aviso de recusa, conforme os casos.
+
+8 - O disposto no presente artigo é aplicável, com as necessárias adaptações, aos pedidos de prorrogação de validade dos certificados complementares de protecção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

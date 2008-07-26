@@ -18,4 +18,6 @@ c) Existência de motivos de interesse público.
 
 6 - O titular da patente receberá uma remuneração adequada a cada caso concreto, tendo em conta o valor económico da licença.
 
-7 - A decisão que conceda ou denegue a remuneração é susceptível de recurso judicial.
+7 - A decisão que conceda ou denegue a remuneração é susceptível de recurso judicial ou arbitral, nos termos dos artigos 48.º a 50.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

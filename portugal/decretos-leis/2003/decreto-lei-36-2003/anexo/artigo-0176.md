@@ -2,7 +2,7 @@
 
 1 - Gozam de protecção legal os desenhos ou modelos novos que tenham carácter singular.
 
-2 - Gozam igualmente de protecção legal os desenhos ou modelos que, não sendo inteiramente novos, realizem combinações novas de elementos conhecidos ou disposições diferentes de elementos já usados, de molde a conferirem aos respectivos objectos carácter singular.
+2 - 2 - Gozam igualmente de protecção legal os desenhos ou modelos que, não sendo inteiramente novos, realizem combinações novas de elementos conhecidos ou disposições diferentes de elementos já usados, de molde a conferirem aos respectivos produtos carácter singular.
 
 3 - Sem prejuízo do disposto nos números anteriores, o mesmo requerente pode, até à divulgação do desenho ou modelo, pedir o registo de outros desenhos ou modelos que difiram do apresentado inicialmente apenas em pormenores sem importância.
 
@@ -22,10 +22,12 @@ b) As características da aparência de um produto que devam ser, necessariament
 
 7 - O registo do desenho ou modelo é possível nas condições definidas nos artigos 177.º e 178.º desde que a sua finalidade seja permitir uma montagem múltipla de produtos intermutáveis, ou a sua ligação num sistema modular, sem prejuízo do disposto na alínea b) do número anterior.
 
-8 - Se o registo tiver sido recusado, nos termos das alíneas b) e e) a g) do n.º 1 do artigo 197.º, ou declarado nulo ou anulado nos termos da alínea b) do n.º 1 do artigo 208.º e dos artigos 209.º e 210.º, o desenho ou modelo pode ser registado, ou o respectivo direito mantido sob forma alterada, desde que, cumulativamente:
+8 - Se o registo tiver sido recusado, nos termos dos n.os 1 a 3 e das alíneas a), d) e e) do n.º 4 do artigo 197.º ou declarado nulo ou anulado nos termos do n.º 1 do artigo 208.º e dos artigos 209.º e 210.º, o desenho ou modelo pode ser registado, ou o respectivo direito mantido sob forma alterada, desde que, cumulativamente:
 
 a) Seja mantida a sua identidade;
 
 b) Sejam introduzidas as alterações necessárias, por forma a preencher os requisitos de protecção.
 
 9 - O registo ou a sua manutenção sob forma alterada, referidos no número anterior, podem ser acompanhados de uma declaração de renúncia parcial do seu titular, ou da decisão judicial pela qual tiver sido declarada a nulidade parcial ou anulado parcialmente o registo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

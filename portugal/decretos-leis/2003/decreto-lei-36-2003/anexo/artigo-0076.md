@@ -4,4 +4,6 @@
 
 2 - Quando o requerente de uma patente europeia tiver o seu domicílio ou sede social em Portugal, o pedido deve ser apresentado no Instituto Nacional da Propriedade Industrial, sob pena de não poder produzir efeitos em Portugal, salvo se nele se reivindica a prioridade de um pedido anterior apresentado em Portugal.
 
-3 - Aos pedidos de patente a que se refere o número anterior aplica-se o disposto no Decreto-Lei n.º 42201, de 2 de Abril de 1959.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571)

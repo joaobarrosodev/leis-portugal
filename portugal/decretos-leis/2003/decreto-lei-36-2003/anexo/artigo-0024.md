@@ -8,8 +8,12 @@ b) A não apresentação dos elementos necessários para uma completa instruçã
 
 c) A inobservância de formalidades ou procedimentos imprescindíveis para a concessão do direito;
 
-d) O reconhecimento de que o requerente pretende fazer concorrência desleal, ou de que esta é possível independentemente da sua intenção;
+d) (Revogada).
 
-e) A violação de regras de ordem pública.
+e) (Revogada).
 
-2 - Nos casos das alíneas a) a c) do n.º 1, o processo não pode ser submetido a despacho sem que o requerente seja previamente notificado para vir regularizar o pedido, em prazo nele fixado.
+f) A apresentação de requerimento cujo objecto seja impossível ou ininteligível.
+
+2 - Nos casos previstos no número anterior, o acto requerido não pode ser submetido a despacho sem que o requerente seja previamente notificado para vir regularizá-lo, em prazo nele fixado.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

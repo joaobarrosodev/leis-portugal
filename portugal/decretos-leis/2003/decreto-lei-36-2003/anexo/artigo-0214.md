@@ -13,3 +13,5 @@ d) O nome e o país de residência do criador.
 2 - O requerimento deve ser assinado pelo requerente ou pelo seu mandatário.
 
 3 - As expressões de fantasia utilizadas para designar o desenho ou modelo não constituem objecto de protecção.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

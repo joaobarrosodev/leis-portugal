@@ -7,3 +7,5 @@
 3 - Se, em relação ao mesmo estabelecimento, existir mais de um registo de nome ou de insígnia, o respectivo titular é notificado para escolher apenas um deles e renunciar aos restantes.
 
 4 - Se as notificações a que se referem os n.os 2 e 3 não forem cumpridas, considera-se apenas o primeiro pedido ou registo, recusando-se ou declarando-se a caducidade dos restantes, conforme o caso.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

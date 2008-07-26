@@ -2,18 +2,30 @@
 
 1 - Os actos e termos do processo só podem ser promovidos:
 
-a) Pelo próprio interessado ou titular do direito, se for estabelecido ou domiciliado em Portugal, ou através de representante, também estabelecido ou domiciliado em Portugal;
+a) Pelo próprio interessado ou titular do direito, se for estabelecido ou domiciliado em Portugal, ou por quem, estando estabelecido ou domiciliado em Portugal e não sendo agente oficial da propriedade industrial, advogado ou solicitador, apresente procuração para o efeito;
 
-b) Por agente oficial da propriedade industrial;
+b) Pelo próprio interessado ou titular do direito se for estabelecido ou domiciliado em país estrangeiro;
 
-c) Por advogado ou solicitador constituído.
+c) Por agente oficial da propriedade industrial;
 
-2 - As entidades referidas no número anterior podem sempre ter vista do processo e obter fotocópias dos documentos que interessem, as quais são devidamente autenticadas, mediante requerimento.
+d) Por advogado ou solicitador constituído.
 
-3 - Quando as partes forem representadas por mandatário, as notificações devem ser-lhe directamente dirigidas.
+2 - As pessoas mencionadas na alínea b) do número anterior devem:
 
-4 - Salvo indicação em contrário do requerente ou titular do direito, as notificações são dirigidas ao último mandatário que teve intervenção no processo, independentemente daquele que proceder ao pagamento das taxas de manutenção.
+a) Indicar uma morada em Portugal; ou
 
-5 - Ocorrendo irregularidades ou omissões na promoção de um determinado acto, a parte é directamente notificada para cumprir os preceitos legais aplicáveis no prazo improrrogável de um mês, sob pena de ineficácia daquele acto, mas sem perda das prioridades a que tenha direito.
+b) Indicar um endereço electrónico ou um número de fax.
+
+3 - As entidades referidas nos números anteriores podem sempre ter vista do processo e obter fotocópias dos documentos que interessem, as quais são devidamente autenticadas, mediante requerimento.
+
+4 - Nos casos previstos no n.º 2, as notificações são dirigidas, para todos os efeitos legais, para a morada em Portugal, para o endereço electrónico ou para o número de fax indicados pelo interessado, titular do direito ou representante.
+
+5 - Quando as partes forem representadas por mandatário, as notificações devem ser-lhe directamente dirigidas.
+
+6 - Salvo indicação em contrário do requerente ou titular do direito, as notificações são dirigidas ao último mandatário que teve intervenção no processo, independentemente daquele que proceder ao pagamento das taxas de manutenção.
+
+7 - Ocorrendo irregularidades ou omissões na promoção de um determinado acto, a parte é directamente notificada para cumprir os preceitos legais aplicáveis no prazo improrrogável de um mês, sob pena de ineficácia daquele acto, mas sem perda das prioridades a que tenha direito.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051)

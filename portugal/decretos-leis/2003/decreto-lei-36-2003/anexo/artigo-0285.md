@@ -23,3 +23,5 @@ i) As designações «Nacional», «Português, «Luso», «Lusitano» e outras 
 2 - As autorizações para uso de nome ou distintivos e outras da mesma natureza consideram-se transmissíveis por sucessão legítima, salvo restrição expressa.
 
 3 - A disposição da alínea h) do n.º 1 não impede que duas ou mais pessoas com nomes patronímicos iguais os incluam nos nomes ou insígnias dos respectivos estabelecimentos, desde que se distingam perfeitamente.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

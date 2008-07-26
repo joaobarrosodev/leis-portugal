@@ -15,3 +15,5 @@
 7 - Nos registos internacionais, os prazos de apresentação das declarações de intenção de uso contar-se-ão da data do registo internacional e o pagamento do suplemento de taxas ao fim do primeiro período de 10 anos é considerado, para os efeitos a que se refere o n.º 1, como uma renovação do registo.
 
 8 - Havendo uma extensão posterior ao registo, essa declaração não poderá ser exigida antes de completados cinco anos a partir da data da extensão.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-07-26

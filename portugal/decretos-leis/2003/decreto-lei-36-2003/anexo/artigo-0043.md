@@ -7,3 +7,7 @@
 3 - Caso contrário, o ofício de remessa, contendo resposta ao alegado pelo recorrente na sua petição, é expedido, com o processo, no prazo de 20 dias.
 
 4 - Quando, por motivo justificado, não possam observar-se os prazos fixados nos números anteriores, o Instituto Nacional da Propriedade Industrial solicita ao tribunal, oportunamente, a respectiva prorrogação, pelo tempo e nos termos em que a considerar necessária.
+
+5 - As comunicações a que se refere este artigo devem ser feitas, sempre que possível, por transmissão electrónica de dados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

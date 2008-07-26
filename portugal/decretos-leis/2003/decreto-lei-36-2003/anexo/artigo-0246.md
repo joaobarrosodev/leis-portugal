@@ -15,3 +15,5 @@
 7 - A nova publicação, prevista nos n.os 5 e 6, deve ser requerida no prazo de dois meses, sem a qual o despacho é revogado ou o processo arquivado, conforme os casos.
 
 8 - Dos despachos referidos nos números anteriores efectua-se notificação, nos termos do n.º 1 do artigo 16.º, com indicação do Boletim da Propriedade Industrial em que o respectivo aviso será publicado.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

@@ -1,6 +1,6 @@
 ###### Artigo 353.º — Suspensão do pagamento
 
-1 - Enquanto pender acção em juízo sobre algum direito de propriedade industrial, ou não for levantado o arresto ou a penhora que sobre o mesmo possa recair, não é declarada a caducidade da respectiva patente, do modelo de utilidade ou do registo por falta de pagamento de taxas periódicas que se forem vencendo.
+1 - Enquanto pender acção em juízo ou em tribunal arbitral sobre algum direito de propriedade industrial, ou não for levantado o arresto ou a penhora que sobre o mesmo possa recair, bem como qualquer outra apreensão efectuada nos termos legais, não é declarada a caducidade da respectiva patente, do modelo de utilidade ou do registo por falta de pagamento de taxas periódicas que se forem vencendo.
 
 2 - Transitada em julgado qualquer das decisões referidas no número anterior, do facto se publica aviso no Boletim da Propriedade Industrial.
 
@@ -8,6 +8,8 @@
 
 4 - Decorrido o prazo previsto no número anterior sem que tenham sido pagas as taxas em dívida, é declarada a caducidade do respectivo direito de propriedade industrial.
 
-5 - A parte interessada deve requerer em juízo que seja feita a comunicação oficial ao Instituto Nacional da Propriedade Industrial.
+5 - O tribunal comunica oficiosamente ao Instituto Nacional da Propriedade Industrial a pendência da acção.
 
-6 - Finda a acção, ou levantado o arresto ou a penhora, o juiz deve comunicá-lo, oficiosamente ou a requerimento da parte, ao Instituto Nacional da Propriedade Industrial.
+6 - Finda a acção, ou levantado o arresto, a penhora ou qualquer outra apreensão efectuada nos termos legais, o tribunal deve comunicá-lo oficiosamente ao Instituto Nacional da Propriedade Industrial.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-07-26

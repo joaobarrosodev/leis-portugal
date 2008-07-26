@@ -10,4 +10,6 @@
 
 5 - A pedido do requerente, a publicação do pedido pode fazer-se antes de terminado o período de adiamento, se tiverem sido cumpridas todas as formalidades legais exigidas.
 
-6 - O adiamento da publicação fica sem efeito a partir do momento em que seja requerido exame por terceiros ou pelo próprio requerente.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571)

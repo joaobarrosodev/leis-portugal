@@ -64,6 +64,8 @@
 
 [Artigo 10.º — Legitimidade para promover actos](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Forma da prática de actos](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Prioridade](anexo/artigo-0011.md)
 
 [Artigo 12.º — Reivindicação do direito de prioridade](anexo/artigo-0012.md)
@@ -77,6 +79,8 @@
 [Artigo 16.º — Notificações](anexo/artigo-0016.md)
 
 [Artigo 17.º — Prazos de reclamação e de contestação](anexo/artigo-0017.md)
+
+[Artigo 17.º-A — Suspensão do estudo](anexo/artigo-0017-a.md)
 
 [Artigo 18.º — Duplicado dos articulados](anexo/artigo-0018.md)
 
@@ -190,11 +194,17 @@
 
 [Artigo 62.º — Documentos a apresentar](anexo/artigo-0062.md)
 
+[Artigo 62.º-A — Pedido provisório de patente](anexo/artigo-0062-a.md)
+
+[Artigo 62.º-B — Conversão do pedido provisório de patente](anexo/artigo-0062-b.md)
+
 [Artigo 63.º — Invenções biotecnológicas](anexo/artigo-0063.md)
 
 [Artigo 64.º — Prazo para entrega da descrição e dos desenhos](anexo/artigo-0064.md)
 
-[Artigo 65.º — Exame quanto à forma](anexo/artigo-0065.md)
+[Artigo 65.º — Exame quanto à forma e quanto às limitações](anexo/artigo-0065.md)
+
+[Artigo 65.º-A — Relatório de pesquisa](anexo/artigo-0065-a.md)
 
 [Artigo 66.º — Publicação do pedido](anexo/artigo-0066.md)
 
@@ -238,9 +248,9 @@
 
 [Artigo 85.º — Revisão da tradução](anexo/artigo-0085.md)
 
-[Artigo 86.º — Transformação do pedido de patente europeia em pedido de patente nacional](anexo/artigo-0086.md)
+[Artigo 86.º — Transformação em pedido de patente nacional](anexo/artigo-0086.md)
 
-[Artigo 87.º — Transformação do pedido de patente europeia em pedido de modelo de utilidade português](anexo/artigo-0087.md)
+[Artigo 87.º — Transformação em pedido de modelo de utilidade português](anexo/artigo-0087.md)
 
 [Artigo 88.º — Proibição de dupla protecção](anexo/artigo-0088.md)
 
@@ -308,7 +318,9 @@
 
 [Artigo 115.º — Pedido de certificado](anexo/artigo-0115.md)
 
-[Artigo 116.º — Exame e publicação do pedido](anexo/artigo-0116.md)
+[Artigo 115.º-A — Pedido de prorrogação da validade de um certificado](anexo/artigo-0115-a.md)
+
+[Artigo 116.º — Exame e publicação](anexo/artigo-0116.md)
 
 ## SUBCAPÍTULO II — Modelos de utilidade
 
@@ -338,7 +350,9 @@
 
 [Artigo 126.º — Prazo para entrega da descrição e dos desenhos](anexo/artigo-0126.md)
 
-[Artigo 127.º — Exame quanto à forma](anexo/artigo-0127.md)
+[Artigo 127.º — Exame quanto à forma e quanto às limitações](anexo/artigo-0127.md)
+
+[Artigo 127.º-A — Relatório de pesquisa](anexo/artigo-0127-a.md)
 
 [Artigo 128.º — Publicação do pedido](anexo/artigo-0128.md)
 
@@ -486,11 +500,13 @@
 
 [Artigo 187.º — Pedidos múltiplos](anexo/artigo-0187.md)
 
-[Artigo 188.º — Exame quanto à forma](anexo/artigo-0188.md)
+[Artigo 188.º — Exame quanto à forma e exame oficioso](anexo/artigo-0188.md)
 
 [Artigo 189.º — Publicação](anexo/artigo-0189.md)
 
 [Artigo 190.º — Adiamento da publicação](anexo/artigo-0190.md)
+
+[Artigo 190.º-A — Formalidades subsequentes](anexo/artigo-0190-a.md)
 
 [Artigo 191.º — Oposição](anexo/artigo-0191.md)
 
@@ -608,7 +624,7 @@
 
 [Artigo 236.º — Publicação do pedido](anexo/artigo-0236.md)
 
-[Artigo 237.º — Formalidades subsequentes](anexo/artigo-0237.md)
+[Artigo 237.º — Tramitação processual](anexo/artigo-0237.md)
 
 [Artigo 238.º — Fundamentos de recusa do registo](anexo/artigo-0238.md)
 
@@ -775,6 +791,58 @@
 [Artigo 303.º — Indicação do logótipo](anexo/artigo-0303.md)
 
 [Artigo 304.º — Normas aplicáveis](anexo/artigo-0304.md)
+
+#### Secção I — Disposições gerais
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
+
+[Artigo 304.º-A — Constituição do logótipo](anexo/artigo-0304-a.md)
+
+[Artigo 304.º-B — Direito ao registo](anexo/artigo-0304-b.md)
+
+#### Secção II — Processo de registo
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
+
+[Artigo 304.º-C — Unicidade do registo](anexo/artigo-0304-c.md)
+
+[Artigo 304.º-D — Pedido](anexo/artigo-0304-d.md)
+
+[Artigo 304.º-E — Instrução do pedido](anexo/artigo-0304-e.md)
+
+[Artigo 304.º-F — Publicação do pedido](anexo/artigo-0304-f.md)
+
+[Artigo 304.º-G — Tramitação processual](anexo/artigo-0304-g.md)
+
+[Artigo 304.º-H — Fundamentos de recusa do registo](anexo/artigo-0304-h.md)
+
+[Artigo 304.º-I — Outros fundamentos de recusa](anexo/artigo-0304-i.md)
+
+[Artigo 304.º-J — Declaração de consentimento](anexo/artigo-0304-j.md)
+
+#### Secção III — Dos efeitos do registo
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
+
+[Artigo 304.º-L — Duração](anexo/artigo-0304-l.md)
+
+[Artigo 304.º-M — Indicação do logótipo](anexo/artigo-0304-m.md)
+
+[Artigo 304.º-N — Direitos conferidos pelo registo](anexo/artigo-0304-n.md)
+
+[Artigo 304.º-O — Inalterabilidade do logótipo](anexo/artigo-0304-o.md)
+
+#### Secção IV — Transmissão, nulidade, anulabilidade e caducidade do registo
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
+
+[Artigo 304.º-P — Transmissão](anexo/artigo-0304-p.md)
+
+[Artigo 304.º-Q — Nulidade](anexo/artigo-0304-q.md)
+
+[Artigo 304.º-R — Anulabilidade](anexo/artigo-0304-r.md)
+
+[Artigo 304.º-S — Caducidade](anexo/artigo-0304-s.md)
 
 ### Capítulo VIII — Denominações de origem e indicações geográficas
 

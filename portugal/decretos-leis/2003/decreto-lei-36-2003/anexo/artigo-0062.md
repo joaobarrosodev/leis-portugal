@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Documentos a apresentar
 
-1 - Ao requerimento devem juntar-se, redigidos em língua portuguesa e em duplicado, os seguintes elementos:
+1 - Ao requerimento devem juntar-se, redigidos em língua portuguesa, os seguintes elementos:
 
 a) Reivindicações do que é considerado novo e que caracteriza a invenção;
 
@@ -10,7 +10,7 @@ c) Desenhos necessários à perfeita compreensão da descrição;
 
 d) Resumo da invenção.
 
-2 - Os elementos referidos no n.º 1 devem respeitar os requisitos formais fixados por despacho do presidente do conselho de administração do Instituto Nacional da Propriedade Industrial.
+2 - Os elementos referidos no número anterior devem respeitar os requisitos formais fixados por despacho do presidente do conselho directivo do Instituto Nacional da Propriedade Industrial.
 
 3 - As reivindicações definem o objecto da protecção requerida, devendo ser claras, concisas, correctamente redigidas, baseando-se na descrição e contendo, quando apropriado:
 
@@ -27,3 +27,7 @@ b) Uma parte caracterizante, precedida da expressão «caracterizado por» e exp
 a) Consiste numa breve exposição do que é referido na descrição, reivindicações e desenhos e não deve conter, de preferência, mais de 150 palavras;
 
 b) Serve, exclusivamente, para fins de informação técnica e não será tomado em consideração para qualquer outra finalidade, designadamente para determinar a extensão da protecção requerida.
+
+7 - Os elementos previstos nos números anteriores podem ser apresentados em língua inglesa, notificando-se o requerente, nos termos do artigo 65.º, para apresentar uma tradução para a língua portuguesa.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

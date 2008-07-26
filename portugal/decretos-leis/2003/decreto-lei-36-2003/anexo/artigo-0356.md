@@ -6,20 +6,26 @@ a) Os avisos de pedidos de patentes, de modelos de utilidade e de registo;
 
 b) As alterações ao pedido inicial;
 
-c) Os avisos de declaração de caducidade;
+c) Os avisos de caducidade;
 
 d) As concessões e as recusas;
 
-e) As renovações e revalidações;
+e) As revalidações;
 
-f) As declarações de intenção de uso e de provas de uso;
+f) (Revogada).
 
 g) As declarações de renúncia e as desistências;
 
-h) As transmissões, concessões de licenças de exploração e alteração de identidade, de sede ou residência dos titulares;
+h) As transmissões e as concessões de licenças de exploração;
 
 i) As decisões finais de processos judiciais sobre propriedade industrial;
 
-j) Outros actos e assuntos que devam ser levados ao conhecimento do público.
+j) Outros factos ou decisões que modifiquem ou extingam direitos privativos, bem como todos os actos e assuntos que devam ser levados ao conhecimento do público;
 
-2 - O Boletim da Propriedade Industrial deve inserir, além de anúncios relacionados com a matéria de que trata, os endereços dos agentes oficiais em exercício.
+l) A constituição de direitos de garantia ou de usufruto, bem como a penhora, o arresto e outras apreensões de bens efectuados nos termos legais;
+
+m) A menção do restabelecimento de direitos.
+
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01

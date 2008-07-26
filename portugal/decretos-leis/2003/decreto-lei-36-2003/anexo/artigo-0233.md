@@ -2,7 +2,7 @@
 
 1 - O pedido de registo de marca é feito em requerimento, redigido em língua portuguesa, que indique ou contenha:
 
-a) O nome, a firma ou a denominação social do requerente, a sua nacionalidade e o seu domicílio ou o lugar em que está estabelecido;
+a) O nome, a firma ou a denominação social do requerente, a sua nacionalidade, o seu domicílio ou o lugar em que está estabelecido, o número de identificação fiscal quando se trate de um residente em Portugal e o endereço de correio electrónico, caso exista;
 
 b) Os produtos ou serviços a que a marca se destina, agrupados pela ordem das classes da classificação internacional dos produtos e serviços e designados em termos precisos, de preferência pelos termos da lista alfabética da referida classificação;
 
@@ -18,6 +18,8 @@ g) O país onde tenha sido apresentado o primeiro pedido de registo da marca, a 
 
 h) A indicação da data a partir da qual usa a marca, no caso previsto no artigo 227.º;
 
-i) A assinatura do requerente ou do respectivo mandatário.
+i) A assinatura ou a identificação electrónica do requerente ou do respectivo mandatário.
 
-2 - Para efeitos do que se dispõe no n.º 1 do artigo 11.º, é concedida prioridade ao pedido de registo que primeiro apresentar, para além dos elementos exigidos no número anterior, uma representação da marca pretendida.
+2 - Para efeitos do que se dispõe no n.º 1 do artigo 11.º, é concedida prioridade ao pedido de registo que primeiro apresentar, para além dos elementos exigidos nas alíneas a) e b) do n.º 1, uma representação da marca pretendida.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571)
