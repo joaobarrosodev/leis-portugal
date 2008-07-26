@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-03 | REGULAMENTO (CE) N. o 609/2007 e mais 1 ato |
 | 2007-12-24 | REGULAMENTO (CE) N. o 1533/2007 |
 | 2008-06-24 | REGULAMENTO (CE) N. o 541/2008 |
+| 2008-07-26 | REGULAMENTO (CE) N. o 718/2008 |

@@ -4,7 +4,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 
 | Espécie: Tubarões de profundidade | Zona: V, VI, VII, VIII e IX (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
-| Ano | 2007 [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0012) | 2008 [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0012) |  |
+| Ano | 2007 [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0012) | 2008 [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0012) |  |
 | Alemanha | 59 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 40**◄** |  |
 | Espanha | 280 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 210**◄** |  |
 | Estónia | 4 | 2 |  |
@@ -52,7 +52,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 1 | 1 |  |
 | Polónia | 1 | 1 |  |
 | Reino Unido | 173 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 182**◄** |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0013) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0013) | 9 | 9 |  |
 | CE | 3 051 | 3 316 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -93,7 +93,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Dinamarca | 1 002 | 946 |  |
-| Alemanha | 6 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 6**◄** [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0014) |  |
+| Alemanha | 6 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 6**◄** [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0014) |  |
 | Suécia | 52 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 54**◄** |  |
 | CE | 1 060 | 1 006 |  |
 | (^1^)As quotas só podem ser pescadas nas águas da CE das zonas CIEM IIIa, IIIb, IIIc e IIId. |  |  |  |
@@ -109,7 +109,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 87 | 87 |  |
 | Polónia | 44 | 44 |  |
 | Reino Unido | 222 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 239**◄** |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0015) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0015) | 9 | 9 |  |
 | CE | 4 624 | 5 034 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota |  |  |  |
 
@@ -142,19 +142,19 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | França | 147 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 108**◄** |  |
 | Irlanda | 43 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) –103**◄** |  |
 | Reino Unido | 1 | 1 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0016) | 1 | 1 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0016) | 1 | 1 |  |
 | CE | 193 | 8 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
-| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: I, II, III, IV, V, VIII, IX, X, XI, XII e XIV (águas comunitárias) |  |  |
+| Espécie: Olho-de-vidro laranja *Hoplostethus atlanticus* | Zona: Zonas I, II, III, IV, V, VIII, IX, X, XI, XII e XIV (águas comunitárias e águas que não se encontram sob a soberania ou a jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Espanha | 4 | 3 |  |
-| França | 23 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 18**◄** |  |
-| Irlanda | 6 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 5**◄** |  |
+| França | 23 | 15 |  |
+| Irlanda | 6 | 4 |  |
 | Portugal | 7 | 5 |  |
 | Reino Unido | 4 | 3 |  |
-| CE | 44 | 34 |  |
+| CE | 44 | 30 |  |
 
 | Espécie: Maruca azul *Molva dypterygia* | Zona: II, IV e V (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | França | 42 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 40**◄** |  |
 | Irlanda | 7 | 6 |  |
 | Reino Unido | 25 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 22**◄** |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0017) | 7 | 6 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0017) | 7 | 6 |  |
 | CE | 96 | 88 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -176,7 +176,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Suécia | 8 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 7**◄** |  |
 | CE | 21 | 17 |  |
 
-| Espécie: Maruca azul *Molva dypterygia* | Zona: VI e VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) [(^2^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0019) |  |  |
+| Espécie: Maruca azul *Molva dypterygia* | Zona: VI e VII (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) [(^2^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0019) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
 | Alemanha | 26 | 21 |  |
@@ -187,7 +187,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Lituânia | 2 | 1 |  |
 | Polónia | 1 | 1 |  |
 | Reino Unido | 482 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 408**◄** |  |
-| Outras [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0018) | 7 | 6 |  |
+| Outras [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0018) | 7 | 6 |  |
 | CE | 2 510 | 2 072 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. (^2^)Os Estados-Membros devem assegurar que a pesca da maruca azul seja monitorizada cientificamente, em particular as actividades dos navios de pesca que tenham desembarcado mais de 30 toneladas de maruca azul em 2005. Todos os navios devem proceder a uma notificação prévia do desembarque de mais de 5 toneladas e não devem desembarcar mais de 25 toneladas de maruca azul no termo de cada saída de pesca. |  |  |  |
 
@@ -198,7 +198,7 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | França | 12 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 17**◄** |  |
 | Irlanda | [**►M1**](http://publications.europa.eu/resource/celex/32007R0609) 10**◄** | 9 |  |
 | Reino Unido | 30 | 30 |  |
-| Outros [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0020) | 9 | 9 |  |
+| Outros [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0020) | 9 | 9 |  |
 | CE | 299 | 287 |  |
 | (^1^)Exclusivamente para capturas acessórias. Não é permitida a pesca dirigida no âmbito desta quota. |  |  |  |
 
@@ -212,10 +212,10 @@ Salvo indicação em contrário, todas as referências são feitas às subzonas 
 | Espécie: Goraz *Pagellus bogaraveo* | Zona: X (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
 | --- | --- | --- | --- |
 | Ano | 2007 | 2008 |  |
-| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0021) | 10 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 11**◄** |  |
-| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0021) | 1 116 | 1 116 |  |
-| Reino Unido [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0021) | 10 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 11**◄** |  |
-| CE [(^1^)](http://publications.europa.eu/resource/cellar/c06083fa-0085-4eaa-bc99-e90d9fb5b507.0017.03/DOC_1#E0021) | 1 136 | 1 138 |  |
+| Espanha [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0021) | 10 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 11**◄** |  |
+| Portugal [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0021) | 1 116 | 1 116 |  |
+| Reino Unido [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0021) | 10 | [**►M4**](http://publications.europa.eu/resource/celex/32008R0541) 11**◄** |  |
+| CE [(^1^)](http://publications.europa.eu/resource/cellar/6204a2af-0f47-43be-8511-897f91a89018.0017.03/DOC_1#E0021) | 1 136 | 1 138 |  |
 | (^1^)Até 10 % das quotas de 2008 podem ser pescadas em Dezembro de 2007. |  |  |  |
 
 | Espécie: Abróteas *Phycis blennoides* | Zona: I, II, III e IV (águas comunitárias e águas que não se encontram sob a soberania ou jurisdição de países terceiros) |  |  |
