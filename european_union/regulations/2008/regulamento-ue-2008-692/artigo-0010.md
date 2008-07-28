@@ -1,0 +1,15 @@
+###### Artigo 10.º — Dispositivos de controlo da poluição
+
+1. O fabricante deve garantir que os dispositivos de substituição para controlo da poluição destinados a equiparem veículos com homologação CE abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 715/2007 também recebam a homologação CE, enquanto unidades técnicas na acepção do n.º 2 do artigo 10.º da Directiva 2007/46/CE, nos termos dos artigos 12.º e 13.º e do anexo XIII do presente regulamento.
+
+Para efeitos do presente regulamento, os catalisadores e os filtros de partículas são considerados dispositivos de controlo da poluição.
+
+2. Os dispositivos de substituição para controlo da poluição de origem, do tipo indicado no ponto 2.3 da adenda ao apêndice 4 do anexo I e que se destinam a equipar veículos abrangidos pelo documento de homologação pertinente, não precisam de estar conformes ao anexo XIII, desde que preencham as condições indicadas nos pontos 2.1 e 2.2 do mesmo anexo.
+
+3. O fabricante deve garantir que o dispositivo de controlo da poluição de origem apresente marcações de identificação.
+
+4. As marcações de identificação referidas no n.º 3 incluem os seguintes elementos:
+
+a) a denominação ou a marca comercial do fabricante do veículo ou do motor;
+
+b) A marca e o número de identificação de peça do dispositivo de controlo da poluição de origem, tal como registado na informação indicada no ponto 3.2.12.2 do apêndice 3 do anexo I.
