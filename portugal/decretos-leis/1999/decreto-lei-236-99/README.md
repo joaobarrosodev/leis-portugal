@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-01-01 | Decreto-Lei n.º 166/2005 |
 | 2007-09-16 | Decreto-Lei n.º 310/2007 |
 | 2007-10-14 | Decreto-Lei n.º 330/2007 |
+| 2008-07-28 | Lei n.º 34/2008 |
