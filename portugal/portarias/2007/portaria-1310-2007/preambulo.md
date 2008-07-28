@@ -6,7 +6,9 @@ Entretanto, a entidade concessionária veio requerer a sua renovação e ao mesm
 
 Cumpridos os preceitos legais, com fundamento no disposto nos artigos 11.º, 37.º e 48.º, em conjugação com o estipulado na alínea a) do artigo 40.º e no n.º 1 do artigo 118.º, do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, não foi ouvido o Conselho Cinegético Municipal de Sintra, por não se encontrar constituído, manda o Governo, pelos Ministros do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional e da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, com efeitos a partir do dia 16 de Julho de 2007, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos na freguesia de Almargem do Bispo, município de Sintra, com a área de 504 ha, o que exprime uma redução da área concessionada de 34 ha.
+1.º Pela presente portaria é renovada pelo período de 12 anos, renovável automaticamente, por um único e igual período e com efeitos a partir do dia 16 de Julho de 2007, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos na freguesia de Almargem do Bispo, município de Sintra, com a área de 504 ha, o que exprime uma redução da área concessionada de 34 ha.
+
+> Alterado pelo/a [Portaria n.º 629/2008](https://diariodarepublica.pt/dr/detalhe/portaria/629-2008-454364), publicado em 2008-07-23.
 
 3.º São anexados à presente zona de caça vários prédios rústicos sitos na freguesia de Almargem do Bispo, município de Sintra, com a área de 86 ha.
 
