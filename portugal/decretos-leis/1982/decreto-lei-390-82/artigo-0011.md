@@ -1,5 +1,5 @@
 ###### Artigo 11.º — (Prazo da concessão e direito de resgate)
 
-1 - Nenhuma concessão pode ser feita por prazo superior a 20 anos.
+(Revogado.)
 
-2 - Em todos os contratos de concessão deve ser previsto o direito a resgate pela entidade concedente, a partir, pelo menos, do décimo ano de exploração.
+> Revogado pelo/a [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), publicado em 2008-01-29.

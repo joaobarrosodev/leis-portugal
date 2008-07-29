@@ -1,3 +1,5 @@
 ###### Artigo 12.º — (Transmissão da concessão)
 
-As concessões adjudicadas não são transmissíveis, total ou parcialmente, ainda mesmo por arrendamento, sem prévia autorização da entidade concedente, sendo nulos e de nenhum efeito os actos e contratos celebrados pelo concessionário com infracção do disposto neste preceito.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 18/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), publicado em 2008-01-29.
