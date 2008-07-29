@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei estabelece o regime jurídico da responsabilidade por danos ambientais e transpõe para a ordem jurídica nacional a Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0035" title="Link para Directiva da Comunidade Europeia">2004/35/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, que aprovou, com base no princípio do poluidor-pagador, o regime relativo à responsabilidade ambiental aplicável à prevenção e reparação dos danos ambientais, com a alteração que lhe foi introduzida pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0021" title="Link para Directiva da Comunidade Europeia">2006/21/CE</a>, do Parlamento Europeu e do Conselho, relativa à gestão de resíduos da indústria extractiva.
