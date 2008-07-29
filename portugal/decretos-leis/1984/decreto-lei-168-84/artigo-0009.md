@@ -27,3 +27,5 @@ c) 30% para o município da área onde se verifique a infracção ou 15% para ca
 6 - O policiamento e fiscalização competem, nomeadamente, aos funcionários das entidades representadas na comissão instaladora, à PSP e à GNR.
 
 7 - Os autos, participações e denúncias são enviados à comissão instaladora e, de futuro, ao director da Paisagem Protegida.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 142/2008 - Diário da República n.º 142/2008, Série I de 2008-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502), em vigor a partir de 2008-07-29

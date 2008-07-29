@@ -17,3 +17,5 @@ f) Instalação de locais de campismo ou acampamento.
 2 - A autorização referida no número anterior não dispensa outras autorizações, licenças ou pareceres que forem devidos.
 
 3 - São nulas e de nenhum efeito as licenças ou autorizações municipais, ou outras, concedidas sem a autorização referida no n.º 1 deste artigo.
+
+> Revogado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 142/2008 - Diário da República n.º 142/2008, Série I de 2008-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2008-454502), em vigor a partir de 2008-07-29
