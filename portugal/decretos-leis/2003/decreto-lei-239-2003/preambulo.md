@@ -16,7 +16,7 @@ O regime jurídico que ora se consagra visa aplicar-se a todos os contratos em q
 
 Foi dado acolhimento a novas modalidades de formalização da vontade contratual, tendo em conta que das novas tecnologias informáticas decorrem meios que agilizam a negociação e não prejudicam a certeza e segurança das declarações negociais.
 
-No prosseguimento do objectivo de uniformização dos regimes aplicáveis ao contrato de transporte foram adoptadas regras de limitação de responsabilidade e estabelecido um regime de prazos para efeitos de mora ou de resolução do contrato, o qual, não reproduzindo exactamente o constante da CMR, atento o espaço geográfico em que se realizam os transportes a que se aplica o presente decreto-lei segue, no entanto, os mesmos princípios orientadores.
+No prosseguimento do objectivo de uniformização dos regimes aplicáveis ao contrato de transporte foram adoptadas regras de limitação de responsabilidade e estabelecido um regime de prazos para efeitos de mora ou de resolução do contrato, o qual, não reproduzindo exactamente o constante da CMR, atento o espaço geográfico em que se realizam os transportes a que se aplica o presente diploma, segue, no entanto, os mesmos princípios orientadores.
 
 Considerando a especificidade dos contratos de transporte e do exercício da actividade transportadora, foi conferido ao direito de retenção uma maior amplitude por forma a torná-lo eficaz, possibilitando o seu exercício relativamente a créditos anteriores emergentes de contratos de transporte entre as mesmas partes.
 

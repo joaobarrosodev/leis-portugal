@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Conteúdo da guia de transporte](artigo-0004.md)
 
+[Artigo 4.º-A — Remuneração do contrato de transporte](artigo-0004-a.md)
+
 [Artigo 5.º — Direitos do expedidor](artigo-0005.md)
 
 [Artigo 6.º — Declaração de valor da mercadoria](artigo-0006.md)
@@ -58,8 +60,10 @@
 
 [Artigo 24.º — Prescrição](artigo-0024.md)
 
-[Artigo 26.º — Revogação](artigo-0026.md)
-
 [Artigo 25.º — Tribunal arbitral](artigo-0025.md)
 
+[Artigo 26.º — Revogação](artigo-0026.md)
+
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](anexo/assinatura.md)
