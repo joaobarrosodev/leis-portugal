@@ -1,13 +1,7 @@
 ###### Artigo 6.º — (Administração directa)
 
-1 - Podem ser feitas por administração directa:
+(Revogado.)
 
-a) As obras de valor inferior ao limite estabelecido pela assembleia deliberativa nos termos do n.º 1 do artigo 2.º ou ao estabelecido no n.º 2 do mesmo artigo, quando for caso disso;
+> Alterado pelo/a [Lei n.º 22/95](https://diariodarepublica.pt/dr/detalhe/lei/22-1995-462032), publicado em 1995-07-18.
 
-b) As obras de valor superior ao previsto na alínea a) cuja realização por administração directa haja sido expressamente autorizada pela assembleia deliberativa, na sequência de proposta do órgão executivo;
-
-c) As obras ou reparações imprevistas ou de carácter urgente;
-
-d) As obras que, postas a concurso nos termos dos n.os 3 e 4 do artigo 2.º, não tenham sido licitadas ou não hajam sido adjudicadas.
-
-2 - Não poderão fazer-se desdobramentos de trabalhos da mesma obra cujo valor, no conjunto, atinja verba superior à estabelecida ao abrigo do artigo 2.º, quer se trate de administração ou ajuste directos, ou de concursos público ou limitado.
+> Revogado pelo/a [Decreto-Lei n.º 197/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-1999-311259), publicado em 1999-06-08, com efeitos a partir de 1999-08-07.

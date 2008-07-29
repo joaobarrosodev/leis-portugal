@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-09-17 | Decreto-Lei n.º 390/82 |
+| 2008-07-29 | Lei n.º 22/95 e mais 3 atos |
