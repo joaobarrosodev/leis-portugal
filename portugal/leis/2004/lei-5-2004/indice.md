@@ -308,6 +308,8 @@
 
 [Artigo 121.º — Regularização de títulos](artigo-0121.md)
 
+[Artigo 121.º — Itinerância internacional nas redes telefónicas móveis públicas da Comunidade](artigo-0121-2.md)
+
 [Artigo 122.º — Manutenção de obrigações](artigo-0122.md)
 
 [Artigo 123.º — Normas transitórias](artigo-0123.md)
