@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-12-31 | Declaração de Rectificação n.º 265/91 |
 | 1992-02-29 | Declaração de Rectificação n.º 22-A/92 |
 | 1996-02-05 | Decreto-Lei n.º 6/96 |
+| 2008-07-30 | Decreto-Lei n.º 18/2008 |
