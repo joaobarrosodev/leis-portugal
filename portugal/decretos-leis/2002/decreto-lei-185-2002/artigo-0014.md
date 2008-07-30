@@ -35,3 +35,5 @@ o) Os mecanismos de acompanhamento e fiscalização da execução do contrato;
 p) Os critérios para a fixação de indemnização da entidade gestora em caso de resgate ou rescisão unilateral não imputável à entidade gestora.
 
 3 - O programa do procedimento e o caderno de encargos específicos relativos a cada um dos contratos de gestão são aprovados por despacho do Ministro da Saúde.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

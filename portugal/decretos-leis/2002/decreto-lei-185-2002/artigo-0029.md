@@ -5,3 +5,5 @@
 2 - O resgate da gestão confere à entidade gestora o direito ao recebimento de uma indemnização.
 
 3 - O contrato de gestão deve estabelecer o prazo a partir do qual pode ser exercido o resgate e os critérios a observar para cálculo do valor da indemnização prevista no número anterior.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
