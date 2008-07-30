@@ -4,15 +4,15 @@
 
 2 - Constituem, nomeadamente, violação ao disposto no número anterior:
 
-a) Prática de actos ou celebração de convenções ou acordos susceptíveis de falsearem as condições normais de concorrência;
+a) (Revogada).
 
-b) Não haver o adjudicatário prestado em tempo a caução e não ter sido impedido de o fazer por facto independente da sua vontade;
+b) (Revogada).
 
-c) Não apresentar o adjudicatário os documentos necessários à outorga do contrato, no prazo para o efeito fixado, e não ter sido impedido de o fazer por facto independente da sua vontade;
+c)  (Revogada).
 
-d) Não comparecer para a outorga do contrato e não ter sido impedido de o fazer por motivo independente da sua vontade;
+d) (Revogada).
 
-e) Não comparecer para a consignação da obra e não ter sido impedido de o fazer por motivo independente da sua vontade;
+e) (Revogada).
 
 f) Inscrever dolosamente nos autos de medição trabalhos não efectuados;
 
@@ -20,10 +20,12 @@ g) Incumprimento do prazo estipulado ou abandono da obra, em qualquer dos casos 
 
 h) Desrespeito por normas legais relativas à segurança, higiene e saúde no trabalho;
 
-i) Desrespeito por prescrições mínimas de segurança, higiene e saúde no trabalho;
+i) (Revogada).
 
 j) Incumprimento de qualquer disposição legal, regulamentar ou contratual com repercussão na qualidade do produto em execução ou já executado.
 
 3 - Sem prejuízo de outras exigências legais, em todos os contratos, correspondência, documentos contabilísticos, publicações, publicidade e, de um modo geral, em toda a sua actividade externa, as empresas devem indicar a sua denominação social e o número do alvará ou do título de registo, sem prejuízo de outras exigências legais.
 
 4 - Em cada obra, a empresa responsável deve afixar de forma bem visível placa identificativa com a sua denominação social e número de alvará no local de acesso ao estaleiro e manter cópia dos alvarás e títulos de registo de todos os subcontratados nela intervenientes.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
