@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-01-29 | Decreto-Lei n.º 18/2008 |
+| 2008-07-30 | Declaração de Retificação n.º 36-A/2017 e mais 2 atos |

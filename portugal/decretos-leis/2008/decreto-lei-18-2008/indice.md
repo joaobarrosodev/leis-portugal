@@ -46,6 +46,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DOS CONTRATOS PÚBLICOS
 
 ## Parte I — Âmbito de aplicação
