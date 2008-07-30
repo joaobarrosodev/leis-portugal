@@ -143,3 +143,5 @@
 [Artigo 57.º — Disposição transitória](artigo-0057.md)
 
 [Artigo 58.º — Norma revogatória](artigo-0058.md)
+
+[Assinatura](assinatura.md)
