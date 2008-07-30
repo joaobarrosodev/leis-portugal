@@ -14,4 +14,6 @@
 
 7 - As modificações ao plano de trabalhos referido no número anterior destinam-se estritamente a compatibilizar o plano em vigor com os trabalhos de suprimento de erros e omissões ordenados e apenas podem ter por efeito a alteração do prazo de execução da obra ou do preço contratual nos termos previstos, respectivamente, no n.º 2 do artigo 377.º e no artigo 378.º
 
-8 - Caso não se verifique a condição prevista no n.º 2, os trabalhos de suprimento de erros e omissões devem ser objecto de contrato celebrado na sequência de procedimento adoptado nos termos do disposto no título i da parte ii.
+8 - Caso não se verifique a condição prevista no n.º 3, os trabalhos de suprimento de erros e omissões devem ser objecto de contrato celebrado na sequência de procedimento adoptado nos termos do disposto no título i da parte ii.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

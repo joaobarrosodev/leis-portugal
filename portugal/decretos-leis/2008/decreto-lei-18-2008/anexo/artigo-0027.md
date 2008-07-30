@@ -22,7 +22,7 @@ e) Se trate de serviços de investigação e de desenvolvimento, com excepção 
 
 f) Se trate de serviços informáticos de desenvolvimento de software e de manutenção ou assistência técnica de equipamentos;
 
-g) O contrato, na sequência de um concurso de concepção, deva ser celebrado com o concorrente adjudicatário ou com um dos concorrentes adjudicatários nesse concurso, desde que tal intenção tenha sido manifestada nos respectivos termos de referência e de acordo com as regras neles estabelecidas;
+g) O contrato, na sequência de um concurso de concepção, deva ser celebrado com o concorrente seleccionado ou com um dos concorrentes seleccionados nesse concurso, desde que tal intenção tenha sido manifestada nos respectivos termos de referência e de acordo com as regras neles estabelecidas;
 
 h) Se trate de adquirir serviços ao abrigo de um acordo quadro, nos termos do disposto no n.º 1 do artigo 258.º
 
@@ -41,3 +41,5 @@ b) Referido no n.º 2 do artigo 20.º, quando a entidade adjudicante seja o Esta
 6 - A entidade adjudicante deve indemnizar os concorrentes pelos encargos em que comprovadamente incorreram com a elaboração das respectivas propostas apresentadas no concurso de concepção quando a decisão de escolha do ajuste directo, ao abrigo do disposto na alínea g) do n.º 1, tenha caducado ou não tenha sido tomada no prazo previsto no número anterior.
 
 7 - A escolha do ajuste directo ao abrigo do disposto na alínea f) do n.º 1 só permite a celebração de contratos de valor inferior ao referido na alínea b) do n.º 1 do artigo 20.º ou ao referido no n.º 2 do artigo 20.º, consoante o caso.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

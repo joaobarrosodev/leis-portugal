@@ -8,4 +8,6 @@
 
 4 - À sessão do acto público pode assistir qualquer interessado, mas nele apenas podem intervir os concorrentes ou os candidatos e os seus representantes, estes últimos desde que devidamente credenciados.
 
-5 - Os concorrentes, os candidatos, bem como os seus representantes podem, durante a sessão do acto público, examinar os documentos apresentados no prazo fixado pelo júri e reclamar da lista de concorrentes, nos termos do disposto no artigo seguinte.
+5 - Os concorrentes ou os candidatos, bem como os seus representantes podem, durante a sessão do acto público, examinar os documentos apresentados no prazo fixado pelo júri e reclamar da lista de concorrentes, nos termos do disposto no artigo seguinte.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

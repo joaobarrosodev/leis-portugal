@@ -42,7 +42,7 @@ Forma e conteúdo
 
 2 - Incumbe sempre à empresa que recebe a obra de empreitada, ainda que venha a celebrar um contrato de subempreitada, assegurar e certificar-se do cumprimento do disposto no número anterior.
 
-3 - Nos contratos de subempreitada celebrados com terceiros, a obrigação prevista no número anterior incumbe ao subempreiteiro.
+3 - Nos contratos de subempreitada, a obrigação prevista no número anterior incumbe à empresa que dá os trabalhos de subempreitada.
 
 4 - A inobservância do disposto no n.º 1 do presente artigo determina a nulidade do contrato, não podendo esta ser invocada pela parte obrigada a assegurar e a certificar-se do seu cumprimento.
 
@@ -131,3 +131,5 @@ h) Violação do disposto no n.º 4 do artigo 384.º do Código dos Contratos P�
 i) Violação do disposto nos n.os 3 e 4 do artigo 385.º do Código dos Contratos Públicos.
 
 5 - ...»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

@@ -26,7 +26,7 @@ d) Contratos de sociedade cujo capital social se destine a ser exclusivamente de
 
 e) Contratos de aquisição de serviços financeiros relativos à emissão, compra, venda ou transferência de títulos ou outros instrumentos financeiros, nomeadamente os contratos relativos a operações de obtenção de fundos ou de capital pela entidade adjudicante, bem como os contratos a celebrar em execução das políticas monetária, cambial ou de gestão de reservas e os de aquisição de serviços de carácter financeiro prestados pelo Banco de Portugal;
 
-f) Contratos de aquisição de serviços que tenham por objecto os serviços de saúde e de carácter social mencionados no anexo ii B da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março, bem como os contratos de aquisição de serviços que tenham por objecto os serviços de educação e formação profissional mencionados no referido anexo, que confiram certificação escolar e ou certificação profissional;
+f) Contratos de aquisição de serviços que tenham por objecto os serviços de saúde e de carácter social mencionados no anexo ii-B da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, bem como os contratos de aquisição de serviços que tenham por objecto os serviços de educação e formação profissional mencionados no referido anexo, que confiram certificação escolar ou certificação profissional;
 
 g) Contratos que se destinem à satisfação de necessidades de uma entidade adjudicante cujos serviços se encontrem instalados em território de Estado não signatário do Acordo sobre o Espaço Económico Europeu, desde que celebrados com uma entidade também nele sediada;
 
@@ -43,3 +43,5 @@ a) Os princípios gerais da actividade administrativa e as normas que concretize
 b) Quando estejam em causa contratos com objecto passível de acto administrativo e demais contratos sobre o exercício de poderes públicos, as normas constantes do Código do Procedimento Administrativo, com as necessárias adaptações.
 
 7 - Quando a entidade adjudicante seja uma das referidas no n.º 1 do artigo 2.º, à formação dos contratos referidos nos n.os 1 a 4 é ainda aplicável, com as necessárias adaptações, o disposto nos capítulos viii e ix do título ii da parte ii do presente Código.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

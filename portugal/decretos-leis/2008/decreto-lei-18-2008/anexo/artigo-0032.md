@@ -24,4 +24,6 @@ b) Pode adoptar-se o procedimento que, nos termos previstos no capítulo anterio
 
 8 - A formação de um contrato misto cujo objecto abranja, simultaneamente, prestações típicas dos contratos de concessão de obras públicas, de concessão de serviços públicos ou de sociedade e de quaisquer outros, que não os de empreitada de obras públicas, de locação ou de aquisição de bens móveis ou de aquisição de serviços, está sujeita às disposições do presente Código relativas à escolha do procedimento e aos trâmites procedimentais específicos aplicáveis aos primeiros.
 
-9 - O disposto nos n.os 6 e 8, é igualmente aplicável à formação de um contrato cujo objecto abranja, simultaneamente, prestações típicas de pelo menos um dos contratos enumerados no n.º 2 do artigo 16.º e de um contrato a que se referem as alíneas e) a j) do n.º 4 do artigo 5.º
+9 - O disposto nos n.os 6 e 8 é igualmente aplicável à formação de um contrato cujo objecto abranja, simultaneamente, prestações típicas de pelo menos um dos contratos enumerados no n.º 2 do artigo 16.º e de um contrato a que se referem as alíneas e) a h) do n.º 4 do artigo 5.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

@@ -38,7 +38,7 @@ p) Se há lugar a um leilão electrónico e, em caso afirmativo, estabelecer as 
 
 q) O critério de adjudicação, bem como, quando for adoptado o da proposta economicamente mais vantajosa, o modelo de avaliação das propostas, explicitando claramente os factores e eventuais subfactores relativos aos aspectos da execução do contrato a celebrar submetidos à concorrência pelo caderno de encargos, os valores dos respectivos coeficientes de ponderação e, relativamente a cada um dos factores ou subfactores elementares, a respectiva escala de pontuação, bem como a expressão matemática ou o conjunto ordenado de diferentes atributos susceptíveis de serem propostos que permita a atribuição das pontuações parciais;
 
-r) A possibilidade de adopção de um ajuste directo nos termos do disposto na alínea a) do n.º 1 do artigo 27.º, quando for o caso.
+r) A possibilidade de adopção de um ajuste directo nos termos do disposto na alínea a) do n.º 1 do artigo 25.º ou na alínea a) do n.º 1 do artigo 27.º, quando for o caso.
 
 2 - Quando, nos termos do disposto na alínea j) do número anterior, o programa do concurso exigir a apresentação de certificados emitidos por organismos independentes, nacionais ou estabelecidos noutros Estados membros da União Europeia, que atestem que o interessado respeita determinadas normas de garantia de qualidade ou normas de gestão ambiental, deve referir-se, respectivamente, aos sistemas de garantia de qualidade ou aos sistemas de gestão ambiental baseados no Sistema Comunitário de Ecogestão e Auditoria (EMAS) ou no conjunto de normas europeias, e certificados por organismos conformes com as séries de normas europeias respeitantes à certificação.
 
@@ -47,3 +47,5 @@ r) A possibilidade de adopção de um ajuste directo nos termos do disposto na a
 4 - O programa do concurso pode indicar requisitos mínimos de capacidade financeira que os candidatos devem preencher cumulativamente com o requisito previsto no anexo iv do presente Código e do qual faz parte integrante.
 
 5 - Quando o anúncio do concurso limitado por prévia qualificação não for publicado no Jornal Oficial da União Europeia, o programa do concurso pode estabelecer que a qualificação dos candidatos é efectuada apenas em função da capacidade técnica ou apenas em função da capacidade financeira.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

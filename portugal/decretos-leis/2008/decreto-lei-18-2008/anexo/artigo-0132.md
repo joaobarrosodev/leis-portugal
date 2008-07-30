@@ -32,7 +32,7 @@ o) O modo de prestação da caução ou os termos em que não seja exigida essa 
 
 p) O valor da caução, quando esta for exigida nos termos do disposto no n.º 3 do artigo 89.º;
 
-q) A possibilidade de adopção de um ajuste directo nos termos da alínea a) do n.º 1 do artigo 27.º, quando for o caso.
+q) A possibilidade de adopção de um ajuste directo nos termos do disposto na alínea a) do n.º 1 do artigo 25.º ou na alínea a) do n.º 1 do artigo 27.º, quando for o caso.
 
 2 - O programa do concurso pode indicar, ainda que por referência ao preço base fixado no caderno de encargos, um valor a partir do qual o preço total resultante de uma proposta é considerado anormalmente baixo.
 
@@ -43,3 +43,5 @@ q) A possibilidade de adopção de um ajuste directo nos termos da alínea a) do
 5 - Para a formação de contratos que digam directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o programa do concurso pode conter regras destinadas a proteger o carácter confidencial das informações contidas nas peças do procedimento.
 
 6 - As normas do programa do concurso prevalecem sobre quaisquer indicações constantes dos anúncios com elas desconformes.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

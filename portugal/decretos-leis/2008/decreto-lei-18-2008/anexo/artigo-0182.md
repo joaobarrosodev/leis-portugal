@@ -6,4 +6,6 @@ a) Algum dos membros que o integram o preencha individualmente; ou
 
 b) Alguns dos membros que o integram o preencham conjuntamente, quando tal seja possível em função da natureza do requisito exigido.
 
-2 - Quando os requisitos mínimos de capacidade técnica digam respeito a elementos de facto relativos ao exercício de uma actividade regulamentada, os membros do agrupamento candidato a que se refere o número anterior devem ser entidades que prossigam aquela actividade.
+2 - Quando os requisitos mínimos de capacidade técnica digam respeito a elementos de facto relativos ao exercício de uma actividade regulamentada, os membros do agrupamento candidato a que se referem as alíneas do número anterior devem ser entidades que prossigam aquela actividade.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

@@ -10,6 +10,8 @@ b) Um acordo quadro de que todas possam beneficiar.
 
 3 - A decisão de contratar, a decisão de escolha do procedimento, a decisão de qualificação dos candidatos e a decisão de adjudicação devem ser tomadas conjuntamente pelos órgãos competentes de todas as entidades adjudicantes que integram o agrupamento.
 
-4 - No caso de agrupamentos de entidades adjudicantes constituídos por pelo menos uma das referidas no n.º 1 do artigo 2.º, o ajuste directo adoptado nos termos do disposto nos artigos 19.º ou 20.º, só permite a celebração de contratos de valor inferior ao mais baixo dos limites neles referidos.
+4 - No caso de agrupamentos de entidades adjudicantes constituídos por pelo menos uma das referidas no n.º 1 do artigo 2.º, o ajuste directo e o concurso público ou o concurso limitado por prévia qualificação adoptados nos termos do disposto nos artigos 19.º e 20.º só permite a celebração de contratos de valor inferior ao mais baixo dos limites neles referidos, consoante o caso.
 
 5 - No caso de agrupamentos de entidades adjudicantes, só pode ser adoptado um procedimento em função de um dos critérios materiais previstos nos capítulos iii e iv do título anterior quando tal critério se verifique relativamente a todas as entidades que o constituem.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

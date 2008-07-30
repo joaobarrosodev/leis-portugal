@@ -10,6 +10,8 @@ b) De um anúncio simplificado no Jornal Oficial da União Europeia, conforme mo
 
 3 - Quando o anúncio com indicação expressa da instituição de um sistema de aquisição dinâmico seja publicado no Jornal Oficial da União Europeia, o anúncio simplificado só pode ser publicado decorridos, pelo menos, 40 dias a contar da data do envio daquele anúncio para publicação.
 
-4 - Todos os interessados em aceder ao sistema devem apresentar as respectivas versões iniciais de proposta no prazo de 15 dias a contar da data do envio do anúncio simplificado para publicação.
+4 - Todos os interessados em aceder ao sistema devem apresentar as respectivas versões iniciais de proposta no prazo mínimo de 15 dias a contar da data do envio do anúncio simplificado para publicação.
 
 5 - Às versões iniciais das propostas é aplicável o disposto nos n.os 3 a 6 do artigo anterior.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

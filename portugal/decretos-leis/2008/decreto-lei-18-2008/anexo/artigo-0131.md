@@ -4,7 +4,7 @@
 
 2 - No caso de se tratar de um contrato de concessão de obras públicas, independentemente do preço base fixado no caderno de encargos, deve ser sempre publicado no Jornal Oficial da União Europeia um anúncio do concurso público, conforme modelo constante do anexo x do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro.
 
-3 - Quando o contrato a celebrar diga directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o anúncio a que se refere o número anterior deve ser conforme modelo constante do anexo v do Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro.
+3 - Quando o contrato a celebrar diga directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o anúncio a publicar no Jornal Oficial da União Europeia deve ser conforme com o modelo constante do anexo v do Regulamento (CE) n.º 1564/2005, da Comissão, de 7 de Setembro.
 
 4 - Os anúncios previstos nos números anteriores devem ser enviados ao Serviço das Publicações Oficiais das Comunidades Europeias através de meios electrónicos, conforme formato e modalidades de transmissão indicados no portal da Internet http://simap.eu.int, ou através de qualquer outro meio, caso em que o respectivo conteúdo deve limitar-se a cerca de 650 palavras.
 
@@ -19,3 +19,5 @@
 a) Relativamente ao qual o Regulamento (CE) n.º <a href="eurlex.asp?ano=2005&id=305R1564" title="Link para Regulamento da Comunidade Europeia">1564/2005</a>, da Comissão, de 7 de Setembro, não disponha de modelo próprio;
 
 b) De concessão de obras públicas, quando diga directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

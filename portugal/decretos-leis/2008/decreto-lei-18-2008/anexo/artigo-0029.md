@@ -4,7 +4,7 @@
 
 a) Contratos de empreitada de obras públicas, contratos de locação ou de aquisição de bens móveis e contratos de aquisição de serviços, desde que, em anterior concurso público ou concurso limitado por prévia qualificação cujo anúncio tenha sido publicado no Jornal Oficial da União Europeia, ou em anterior diálogo concorrencial, todas as propostas apresentadas tenham sido excluídas com fundamento no n.º 2 do artigo 70.º, e o caderno de encargos não seja substancialmente alterado em relação ao daquele procedimento;
 
-b) Contratos cuja natureza ou condicionalismos da prestação que constitui o seu objecto impeçam totalmente a fixação prévia e global de um preço base no caderno de encargos;
+b) Contratos de empreitada de obras públicas, contratos de locação ou de aquisição de bens móveis e contratos de aquisição de serviços cuja natureza ou condicionalismos da prestação que constitui o seu objecto impeçam totalmente a fixação prévia e global de um preço base no caderno de encargos;
 
 c) Contratos de empreitada de obras públicas a realizar apenas para fins de investigação, de experimentação, de estudo ou de desenvolvimento, desde que a realização dessas obras não se destine a assegurar a viabilidade económica das mesmas ou a amortizar os custos daqueles fins;
 
@@ -17,3 +17,5 @@ e) Contratos para cuja celebração pode ser adoptado, ao abrigo do disposto no 
 3 - Não pode ser adoptado o procedimento de negociação ao abrigo do disposto na alínea d) do n.º 1 quando o serviço a adquirir consista na elaboração de um plano, de um projecto ou de uma qualquer criação conceptual nos domínios artístico, do ordenamento do território, do planeamento urbanístico, da arquitectura, da engenharia ou do processamento de dados.
 
 4 - Para efeitos do disposto na alínea a) do n.º 1, considera-se que o caderno de encargos é substancialmente alterado quando as alterações sejam susceptíveis de impedir a verificação da situação prevista nessa alínea, nomeadamente quando sejam modificados os parâmetros base fixados no caderno de encargos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

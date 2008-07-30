@@ -1,6 +1,6 @@
 ###### Artigo 70.º — Análise das propostas
 
-1 - As propostas são analisadas em todos os seus atributos representados pelos factores e subfactores que densificam o critério de adjudicação.
+1 - As propostas são analisadas em todos os seus atributos, representados pelos factores e subfactores que densificam o critério de adjudicação, e termos ou condições.
 
 2 - São excluídas as propostas cuja análise revele:
 
@@ -21,3 +21,5 @@ g) A existência de fortes indícios de actos, acordos, práticas ou informaçõ
 3 - A exclusão de quaisquer propostas com fundamento no disposto nas alíneas e) e g) do número anterior deve ser imediatamente comunicada à Autoridade da Concorrência e, no caso de empreitadas ou de concessões de obras públicas, igualmente ao Instituto da Construção e do Imobiliário, I. P.
 
 4 - A exclusão de quaisquer propostas com fundamento no disposto na alínea e) do n.º 2 deve ser comunicada à Comissão Europeia, desde que o anúncio do respectivo procedimento tenha sido publicado no Jornal Oficial da União Europeia.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

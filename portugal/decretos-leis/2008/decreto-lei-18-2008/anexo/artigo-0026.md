@@ -8,7 +8,7 @@ b) Se trate de bens produzidos ou a produzir apenas para fins de investigação,
 
 c) Se trate de adquirir bens cotados numa bolsa de matérias-primas;
 
-d) Se trate de adquirir bens, em condições especialmente mais vantajosas do que as normalmente existentes no mercado, a fornecedores que cessem definitivamente a sua actividade comercial, a curadores, liquidatários ou administradores de falência ou de uma concordata ou ainda no âmbito de acordo judicial;
+d) Se trate de adquirir bens, em condições especialmente mais vantajosas do que as normalmente existentes no mercado, a fornecedores que cessem definitivamente a sua actividade comercial, a curadores, liquidatários ou administradores da insolvência ou de uma concordata ou ainda no âmbito de acordo judicial;
 
 e) Se trate de locar ou de adquirir bens ao abrigo de um acordo quadro, nos termos do disposto no n.º 1 do artigo 258.º;
 
@@ -25,3 +25,5 @@ ii) Outras entidades possam revender ou locar livremente bens do mesmo tipo em c
 b) Se trate de adquirir bens que se encontram disponíveis no mercado por um período de tempo muito curto e cujo preço seja consideravelmente inferior aos preços normalmente praticados no mercado.
 
 3 - As entidades adjudicantes devem comunicar à Comissão Europeia, a pedido desta, as categorias de bens objecto dos contratos celebrados na sequência de ajuste directo adoptado ao abrigo do disposto na alínea a) do número anterior.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

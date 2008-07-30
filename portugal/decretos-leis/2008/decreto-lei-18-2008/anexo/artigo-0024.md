@@ -28,9 +28,9 @@ c) Referido no n.º 2 do artigo 20.º, no caso de se tratar de um contrato de lo
 
 5 - Para a formação dos contratos a que se refere o número anterior e sem prejuízo do que nele se dispõe, também pode ser adoptado o ajuste directo quando as situações previstas nas alíneas a) e b) do n.º 1 tenham ocorrido em anterior procedimento de negociação.
 
-6 - A decisão de escolha do ajuste directo ao abrigo do disposto nas alíneas a) e b) do n.º 1 e do número anterior só pode ser tomada no prazo de seis meses a contar:
+6 - A decisão de escolha do ajuste directo ao abrigo do disposto nas alíneas a) e b) do n.º 1 e no número anterior só pode ser tomada no prazo de seis meses a contar:
 
-a) Do termo do prazo fixado para a apresentação de propostas ao concurso, no caso previsto na alínea a) do n.º 1;
+a) Do termo do prazo fixado para a apresentação de candidaturas ou propostas, no caso previsto na alínea a) do n.º 1;
 
 b) Da decisão de exclusão de todas as propostas apresentadas, no caso previsto na alínea b) do n.º 1.
 
@@ -39,3 +39,5 @@ b) Da decisão de exclusão de todas as propostas apresentadas, no caso previsto
 8 - Para efeitos do disposto nas alíneas a) e b) do n.º 1, considera-se que o caderno de encargos e os requisitos mínimos de capacidade técnica e financeira são substancialmente alterados quando as alterações sejam susceptíveis de impedir a verificação das situações previstas nessas alíneas, nomeadamente quando sejam modificados os parâmetros base fixados no caderno de encargos.
 
 9 - As entidades adjudicantes devem comunicar à Comissão Europeia, a pedido desta, um relatório relativo aos contratos celebrados ao abrigo do disposto na alínea a) do n.º 1.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

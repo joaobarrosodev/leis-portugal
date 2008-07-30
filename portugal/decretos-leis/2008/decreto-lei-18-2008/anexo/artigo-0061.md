@@ -8,7 +8,7 @@ b) Espécie ou quantidade de prestações estritamente necessárias à integral 
 
 c) Condições técnicas de execução do objecto do contrato a celebrar que o interessado não considere exequíveis.
 
-2 - Exceptuam-se do disposto no número anterior os erros e as omissões que os concorrentes, actuando com a diligência objectivamente exigível em face das circunstâncias concretas, apenas pudessem detectar na fase de execução do contrato.
+2 -Exceptuam-se do disposto no número anterior os erros e omissões que os interessados, actuando com a diligência objectivamente exigível em face das circunstâncias concretas, apenas pudessem detectar na fase de execução do contrato.
 
 3 - A apresentação da lista referida no n.º 1, por qualquer interessado, suspende o prazo fixado para a apresentação das propostas desde o termo do quinto sexto daquele prazo até à publicitação da decisão prevista no n.º 5 ou, não havendo decisão expressa, até ao termo do mesmo prazo.
 
@@ -23,3 +23,5 @@ c) Condições técnicas de execução do objecto do contrato a celebrar que o i
 a) Os termos do suprimento de cada um dos erros ou das omissões aceites nos termos do disposto no n.º 5, do qual não pode, em caso algum, resultar a violação de qualquer parâmetro base fixado no caderno de encargos;
 
 b) O valor, incorporado no preço ou preços indicados na proposta, atribuído a cada um dos suprimentos a que se refere a alínea anterior.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30
