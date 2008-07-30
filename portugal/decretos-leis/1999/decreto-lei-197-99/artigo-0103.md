@@ -15,3 +15,5 @@ c) Na nova documentação apresentada seja omitido qualquer dado exigido ou não
 4 - O júri dá a conhecer as razões da exclusão de concorrentes nesta fase do processo, bem como a lista dos concorrentes admitidos.
 
 5 - Cumpridas as formalidades previstas nos números anteriores, o júri delibera sobre as eventuais reclamações apresentadas pelos concorrentes relativamente a esta fase do acto público.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

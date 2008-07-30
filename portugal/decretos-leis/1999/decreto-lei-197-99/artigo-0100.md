@@ -11,3 +11,5 @@
 5 - O invólucro referido no número anterior deve ser assinado pelos membros do júri e pelos concorrentes e seus representantes presentes no acto público.
 
 6 - De seguida, interrompe-se o acto público para o júri passar à sessão privada a que se refere o n.º 1 do artigo seguinte.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

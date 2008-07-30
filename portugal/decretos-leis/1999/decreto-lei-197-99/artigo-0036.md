@@ -25,3 +25,5 @@ g) Certificado emitido por organismos independentes para a certificação da con
 5 - Para efeitos do disposto nos n.os 3 e 4, pode a entidade adjudicante recorrer a um organismo oficial competente do país onde o fornecedor está estabelecido, sob reserva do acordo desse organismo.
 
 6 - É aplicável à comprovação da capacidade técnica dos concorrentes o disposto nos n.os 3 e 4 do artigo anterior.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

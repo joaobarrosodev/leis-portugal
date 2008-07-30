@@ -9,3 +9,5 @@
 4 - A publicação do anúncio nos jornais de grande circulação pode incluir apenas o resumo dos elementos mais importantes constantes do anexo referido no n.º 1, devendo, quando aplicável, fazer referência à data de envio do anúncio ao Serviço de Publicações Oficiais das Comunidades Europeias.
 
 5 - O anúncio a que se refere o presente artigo deve ser enviado para publicação às diversas entidades em simultâneo.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

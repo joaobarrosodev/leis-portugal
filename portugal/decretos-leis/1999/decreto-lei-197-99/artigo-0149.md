@@ -15,3 +15,5 @@ b) Outros documentos de entre, exclusivamente, os indicados nos artigos 34.º a 
 5 - Verificando-se a não entrega de qualquer documento ou dado exigidos, é aplicável, com as necessárias adaptações, o disposto nos n.os 3 a 5 do artigo 118.º
 
 6 - Os concorrentes devem ser notificados dos motivos da respectiva exclusão.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

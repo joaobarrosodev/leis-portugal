@@ -11,3 +11,5 @@
 5 - Em caso de desfasamento temporal, prevalece a data do envio do anúncio para o Serviço de Publicações Oficiais das Comunidades Europeias.
 
 6 - Os anúncios são enviados o mais rapidamente possível e pela via considerada adequada, devendo-o ser por telex, telegrama ou telefax, no caso de procedimentos urgentes.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

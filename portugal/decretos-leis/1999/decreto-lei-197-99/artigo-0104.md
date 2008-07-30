@@ -17,3 +17,5 @@ c) Não observem o disposto no artigo 97.º, desde que a falta seja essencial.
 5 - Em seguida, o júri dá a conhecer o preço total de cada uma das propostas admitidas, bem como os aspectos essenciais das mesmas.
 
 6 - Cumpridas as formalidades previstas nos números anteriores e decididas as eventuais reclamações apresentadas pelos concorrentes relativamente a esta fase do acto público, o presidente do júri encerra esse acto.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

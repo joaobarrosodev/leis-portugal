@@ -5,3 +5,5 @@
 2 - Para efeitos do disposto no número anterior, na recepção dos projectos ou planos não deve registar-se a identidade e morada das pessoas que os entregam.
 
 3 - A entidade que organiza o concurso e os concorrentes devem praticar todos os actos que se revelem necessários a assegurar o cumprimento do disposto no n.º 1.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

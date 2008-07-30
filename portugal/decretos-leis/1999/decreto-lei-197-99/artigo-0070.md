@@ -13,3 +13,5 @@
 6 - Das condições da garantia bancária ou da apólice de seguro-caução não pode, em caso algum, resultar uma diminuição das garantias da entidade adjudicante, nos moldes em que são asseguradas pelas outras formas admitidas de prestação da caução, ainda que não tenha sido pago o respectivo prémio.
 
 7 - Todas as despesas derivadas da prestação da caução são da responsabilidade do adjudicatário.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

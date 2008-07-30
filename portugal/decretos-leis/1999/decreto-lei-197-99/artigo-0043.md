@@ -41,3 +41,5 @@ b) Às especificações técnicas nacionais em matéria de concepção, de cálc
 c) A outros documentos, designadamente e por ordem de preferência, às normas nacionais que transpõem normas internacionais já aceites, outras normas ou condições internas de homologação técnica nacionais, ou a qualquer outra norma.
 
 9 - Quando ocorram circunstâncias que justifiquem a não aplicação do n.º 5, deve tal procedimento de excepção ser fundamentado, mediante a indicação das respectivas razões nos documentos que servem de base ao procedimento.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

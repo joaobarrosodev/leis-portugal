@@ -9,3 +9,5 @@
 4 - Os invólucros que contêm os documentos e, quando for o caso, as propostas são guardados pelo presidente do júri num outro invólucro opaco e fechado, devendo ser assinado por todos os membros do júri.
 
 5 - Depois de se ter procedido à abertura dos invólucros que contêm os projectos ou planos, o júri informa os presentes da hora, local e data da continuação do acto público, interrompendo este de seguida.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

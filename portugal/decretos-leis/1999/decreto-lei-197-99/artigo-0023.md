@@ -15,3 +15,5 @@ a) No caso de contratos com duração fixa, atende-se ao valor total das presta�
 b) No caso de contratos de duração indeterminada ou indeterminável, atende-se ao valor mensal das prestações multiplicado por 48.º
 
 4 - Quando se preveja expressamente o recurso a opções, deve ser tomado como base para o cálculo do valor do contrato o total máximo possível, incluindo o recurso a opções.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

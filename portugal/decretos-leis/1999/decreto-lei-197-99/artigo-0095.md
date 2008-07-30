@@ -7,3 +7,5 @@
 3 - Os prazos a que se referem os números anteriores contam-se a partir da data do envio para publicação do anúncio a que se refere o artigo 87.º
 
 4 - Quando não haja lugar à publicação do anúncio no Jornal Oficial das Comunidades Europeias, pode ser fixado um prazo não inferior a 15 dias a contar da data da publicação do respectivo anúncio no Diário da República.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

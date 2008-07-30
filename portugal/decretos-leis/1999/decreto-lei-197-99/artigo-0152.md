@@ -15,3 +15,5 @@ b) Não contenham os elementos exigidos nos termos do artigo 47.º;
 c) Não sejam acompanhadas, quando exigível, da declaração a que se refere o número anterior;
 
 d) Não sejam entregues em invólucro fechado, quando exigível.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

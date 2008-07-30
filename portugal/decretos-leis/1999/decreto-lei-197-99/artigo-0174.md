@@ -11,3 +11,5 @@ b) Dá a conhecer a hierarquização dos projectos ou planos;
 c) Coloca à disposição dos concorrentes ou seus representantes, durante um prazo razoável, o relatório a que se refere o n.º 3 do artigo anterior.
 
 3 - A não hierarquização de projectos ou planos ao abrigo do n.º 2 do artigo anterior corresponde, para todos os efeitos, à exclusão de concorrentes no acto público.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

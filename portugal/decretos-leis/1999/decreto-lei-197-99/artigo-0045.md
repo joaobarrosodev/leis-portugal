@@ -7,3 +7,5 @@
 3 - A data limite para a entrega de propostas ou candidaturas pode, a pedido dos interessados e em casos devidamente fundamentados, ser prorrogada por prazo adequado quando o programa do procedimento, o caderno de encargos ou os esclarecimentos não puderem ser fornecidos nos prazos fixados, para o efeito, no presente diploma.
 
 4 - A prorrogação do prazo prevista no número anterior beneficia todos os interessados, devendo ser comunicada àqueles que procederam ou venham a proceder ao levantamento dos documentos que servem de base ao procedimento e publicitada pelos meios julgados mais convenientes.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

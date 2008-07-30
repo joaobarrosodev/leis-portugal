@@ -11,3 +11,5 @@
 5 - A representação na outorga de contratos escritos pelas autarquias locais, respectivas associações e entidades equiparadas a autarquias locais cabe ao presidente dos respectivos órgãos executivos, podendo ser delegada nos vereadores ou nos dirigentes municipais, no caso dos municípios.
 
 6 - A representação na outorga de contratos escritos pelas autarquias locais, respectivas associações e entidades equiparadas a autarquias locais cabe ao presidente dos respectivos órgãos executivos, podendo ser delegada nos vereadores ou nos dirigentes municipais, no caso dos municípios.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

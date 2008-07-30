@@ -17,3 +17,5 @@ f) Tenham sido objecto de aplicação da sanção acessória prevista no n.º 1 
 g) Tenham sido objecto de aplicação de sanção administrativa ou judicial pela utilização ao seu serviço de mão-de-obra legalmente sujeita ao pagamento de impostos e contribuições para a segurança social não declarada nos termos das normas que imponham essa obrigação, em Portugal ou no Estado membro da União Europeia de que sejam nacionais ou onde se encontrem estabelecidas, durante o prazo de prescrição da sanção legalmente previsto.
 
 2 - Sem prejuízo das excepções previstas no presente diploma, para comprovação negativa das situações referidas no número anterior, os concorrentes devem apresentar declaração emitida conforme modelo constante do anexo I ao presente diploma.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

@@ -11,3 +11,5 @@ b) Seja necessário dar execução imediata às relações contratuais e apenas 
 3 - Nos casos em que a despesa deva ser autorizada pelo Primeiro-Ministro ou pelo Conselho de Ministros, a dispensa da celebração de contrato escrito é da competência dessas entidades, sob proposta do respectivo ministro.
 
 4 - Nas entidades referidas nas alíneas d) e e) do artigo 2.º, a competência para autorizar a dispensa da celebração de contrato escrito cabe à entidade competente para autorizar a respectiva despesa nos termos fixados no n.º 1 do artigo 18.º
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

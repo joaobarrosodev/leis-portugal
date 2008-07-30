@@ -11,3 +11,5 @@ c) Num concurso nenhuma das propostas tenha sido admitida nos termos do artigo 1
 d) Se encontrem reunidas as condições previstas na alínea a) do artigo anterior e desde que sejam incluídos no procedimento todos os concorrentes cujas propostas tenham sido apresentadas em conformidade com os requisitos formais do processo de concurso e detenham os requisitos a que se referem os artigos 34.º a 36.º e não estejam nas situações previstas no n.º 1 do artigo 33.º;
 
 e) O contrato a celebrar venha na sequência de um procedimento para trabalhos de concepção e, de acordo com as regras aplicáveis, deva ser atribuído a um dos candidatos seleccionados, caso em que todos os candidatos seleccionados devem ser convidados a apresentar proposta.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

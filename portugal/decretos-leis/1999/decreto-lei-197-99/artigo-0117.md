@@ -5,3 +5,5 @@
 2 - O prazo a que se refere o número anterior conta-se a partir da data do envio para publicação do anúncio a que se refere o artigo 115.º
 
 3 - Quando não haja lugar à publicação do anúncio no Jornal Oficial das Comunidades Europeias, pode ser fixado um prazo não inferior a 12 ou 9 dias a contar da data da publicação do respectivo anúncio no Diário da República, consoante o processo seja normal ou urgente.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

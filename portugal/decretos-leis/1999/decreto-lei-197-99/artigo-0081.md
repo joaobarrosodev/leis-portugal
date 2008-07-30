@@ -17,3 +17,5 @@ a) O valor do contrato seja igual ou inferior a 1000 contos;
 b) A natureza dos serviços a prestar, nomeadamente no caso de serviços de carácter intelectual e de serviços financeiros, não permita a definição das especificações do contrato necessárias à sua adjudicação de acordo com as regras aplicáveis aos restantes procedimentos, desde que o contrato não ultrapasse os limites estabelecidos no artigo 191.º
 
 4 - Quando o valor do contrato seja igual ou inferior a 1000 contos, deve, preferencialmente e desde que o valor o justifique, adoptar-se o procedimento com consulta prévia a, pelo menos, dois locadores ou fornecedores.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

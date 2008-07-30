@@ -7,3 +7,5 @@
 3 - O prazo referido no número anterior é alargado para 30 dias no caso de a entidade competente ser o Conselho de Ministros.
 
 4 - Nos casos em que haja reclamação contra a minuta, o prazo para comprovar a prestação da caução interrompe-se a partir da data da apresentação da reclamação e até ao conhecimento da decisão da reclamação ou ao termo do prazo fixado nos números anteriores para o respectivo deferimento tácito.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

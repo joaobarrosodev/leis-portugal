@@ -6,6 +6,8 @@
 
 #### Secção I — Objecto, âmbito e prazos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação pessoal](artigo-0002.md)
@@ -19,6 +21,8 @@
 [Artigo 6.º — Prazos](artigo-0006.md)
 
 #### Secção II — Princípios
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 7.º — Princípios da legalidade e da prossecução do interesse público](artigo-0007.md)
 
@@ -72,6 +76,8 @@
 
 #### Secção V — Concorrentes
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 30.º — Conceito](artigo-0030.md)
 
 [Artigo 31.º — Nacionalidade dos concorrentes](artigo-0031.md)
@@ -98,11 +104,15 @@
 
 #### Secção VI — Caderno de encargos e especificações técnicas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 42.º — Caderno de encargos](artigo-0042.md)
 
 [Artigo 43.º — Especificações técnicas](artigo-0043.md)
 
 #### Secção VII — Propostas e candidaturas
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 44.º — Conteúdo das propostas e candidaturas](artigo-0044.md)
 
@@ -126,6 +136,8 @@
 
 #### Secção VIII — Adjudicação
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 54.º — Conceito](artigo-0054.md)
 
 [Artigo 55.º — Critérios](artigo-0055.md)
@@ -137,6 +149,8 @@
 [Artigo 58.º — Anulação do procedimento](artigo-0058.md)
 
 #### Secção IX — Contrato
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 59.º — Contrato escrito](artigo-0059.md)
 
@@ -160,6 +174,8 @@
 
 #### Secção X — Caução
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 69.º — Valor e finalidade](artigo-0069.md)
 
 [Artigo 70.º — Modos de prestação](artigo-0070.md)
@@ -167,6 +183,8 @@
 [Artigo 71.º — Liberação da caução](artigo-0071.md)
 
 #### Secção XI — Adiantamentos e pagamentos parciais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 72.º — Adiantamentos](artigo-0072.md)
 
@@ -178,19 +196,27 @@
 
 ### Capítulo II — Contratos excepcionados
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 76.º — Contratos disciplinados por regras processuais específicas](artigo-0076.md)
 
 [Artigo 77.º — Outros contratos](artigo-0077.md)
 
 ### Capítulo III — Tipos e escolha de procedimentos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Tipos de procedimentos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 78.º — Tipos](artigo-0078.md)
 
 [Artigo 79.º — Competência para a escolha do tipo de procedimento](artigo-0079.md)
 
 #### Secção II — Escolha do tipo de procedimento em função do valor
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 80.º — Concursos e procedimentos por negociação](artigo-0080.md)
 
@@ -199,6 +225,8 @@
 [Artigo 82.º — Modificação do tipo de procedimento](artigo-0082.md)
 
 #### Secção III — Escolha do tipo de procedimento independentemente do valor
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 83.º — Procedimento por negociação com publicação prévia de anúncio](artigo-0083.md)
 
@@ -210,7 +238,11 @@
 
 ### Capítulo IV — Concurso público
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Abertura
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 87.º — Publicitação](artigo-0087.md)
 
@@ -220,6 +252,8 @@
 
 #### Secção II — Júri do concurso
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 90.º — Designação e constituição](artigo-0090.md)
 
 [Artigo 91.º — Funcionamento](artigo-0091.md)
@@ -228,11 +262,15 @@
 
 #### Secção III — Esclarecimentos e definição de critérios
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 93.º — Esclarecimentos](artigo-0093.md)
 
 [Artigo 94.º — Definição de critérios](artigo-0094.md)
 
 #### Secção IV — Proposta
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 95.º — Prazo de entrega](artigo-0095.md)
 
@@ -241,6 +279,8 @@
 [Artigo 97.º — Modo de apresentação da proposta](artigo-0097.md)
 
 #### Secção V — Acto público do concurso
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 98.º — Data da abertura](artigo-0098.md)
 
@@ -258,6 +298,8 @@
 
 #### Secção VI — Apreciação dos concorrentes e das propostas e decisão final
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 105.º — Apreciação dos concorrentes](artigo-0105.md)
 
 [Artigo 106.º — Apreciação das propostas](artigo-0106.md)
@@ -270,7 +312,11 @@
 
 ### Capítulo V — Concurso limitado por prévia qualificação
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 110.º — Regime](artigo-0110.md)
 
@@ -283,6 +329,8 @@
 [Artigo 114.º — Definição de critérios](artigo-0114.md)
 
 #### Secção II — Fase de entrega, apreciação e selecção de candidaturas
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 115.º — Publicitação](artigo-0115.md)
 
@@ -298,6 +346,8 @@
 
 #### Secção III — Fase de entrega e apreciação de propostas e escolha do adjudicatário
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 121.º — Convite](artigo-0121.md)
 
 [Artigo 122.º — Prazo de entrega](artigo-0122.md)
@@ -312,6 +362,8 @@
 
 ### Capítulo VI — Concurso limitado sem apresentação de candidaturas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 127.º — Regime aplicável](artigo-0127.md)
 
 [Artigo 128.º — Convite](artigo-0128.md)
@@ -324,7 +376,11 @@
 
 ### Capítulo VII — Procedimento por negociação com publicação prévia de anúncio
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 132.º — Formas e fases do processo](artigo-0132.md)
 
@@ -338,6 +394,8 @@
 
 #### Secção II — Fase de entrega, apreciação e selecção de candidaturas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 137.º — Publicitação](artigo-0137.md)
 
 [Artigo 138.º — Candidaturas](artigo-0138.md)
@@ -347,6 +405,8 @@
 [Artigo 140.º — Apreciação e selecção](artigo-0140.md)
 
 #### Secção III — Fase de entrega, negociação e apreciação de propostas e escolha do adjudicatário
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 141.º — Convite e prazo para entrega das propostas](artigo-0141.md)
 
@@ -360,6 +420,8 @@
 
 ### Capítulo VIII — Procedimento por negociação sem publicação prévia de anúncio
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 146.º — Programa de procedimento, caderno de encargos e esclarecimentos](artigo-0146.md)
 
 [Artigo 147.º — Comissão](artigo-0147.md)
@@ -372,7 +434,11 @@
 
 ### Capítulo IX — Consulta prévia
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Disposições comuns
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 151.º — Convite](artigo-0151.md)
 
@@ -380,11 +446,15 @@
 
 #### Secção II — Aquisições até 5000 contos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 153.º — Entrega e análise das propostas](artigo-0153.md)
 
 [Artigo 154.º — Dispensa de audiência prévia dos interessados](artigo-0154.md)
 
 #### Secção III — Aquisições de valor superior a 5000 contos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 155.º — Comissão](artigo-0155.md)
 
@@ -400,6 +470,8 @@
 
 ### Capítulo X — Ajuste directo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 161.º — Declaração](artigo-0161.md)
 
 [Artigo 162.º — Negociações](artigo-0162.md)
@@ -408,7 +480,11 @@
 
 ### Capítulo XI — Trabalhos de concepção
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 164.º — Definição](artigo-0164.md)
 
@@ -419,6 +495,8 @@
 [Artigo 167.º — Anonimato dos projectos ou planos](artigo-0167.md)
 
 #### Secção II — Concurso público
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 168.º — Regime aplicável](artigo-0168.md)
 
@@ -442,13 +520,19 @@
 
 #### Secção III — Concurso limitado por prévia qualificação
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 178.º — Regimes aplicáveis](artigo-0178.md)
 
 [Artigo 179.º — Disposições especiais](artigo-0179.md)
 
 ### Capítulo XII — Recursos hierárquicos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 180.º — Prazos de interposição](artigo-0180.md)
 
@@ -460,6 +544,8 @@
 
 #### Secção II — Recurso das deliberações dos júris
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 184.º — No âmbito do acto público](artigo-0184.md)
 
 [Artigo 185.º — Outras deliberações dos júris](artigo-0185.md)
@@ -468,17 +554,25 @@
 
 #### Secção III — Recurso das deliberações das comissões
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 187.º — Objecto](artigo-0187.md)
 
 [Artigo 188.º — Entidade competente](artigo-0188.md)
 
 #### Secção IV — Recurso de outras decisões
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 189.º — Regime aplicável](artigo-0189.md)
 
 ### Capítulo XIII — Disposições especiais de natureza comunitária
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 190.º — Locação e fornecimento de bens móveis](artigo-0190.md)
 
@@ -490,6 +584,8 @@
 
 #### Secção II — Publicações
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 194.º — Anúncios de procedimentos](artigo-0194.md)
 
 [Artigo 195.º — Anúncio indicativo](artigo-0195.md)
@@ -500,11 +596,15 @@
 
 #### Secção III — Comunicações e relatórios
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
+
 [Artigo 198.º — Comunicações](artigo-0198.md)
 
 [Artigo 199.º — Relatórios de contratos](artigo-0199.md)
 
 ### Capítulo XIV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
 
 [Artigo 200.º — Relatórios estatísticos](artigo-0200.md)
 

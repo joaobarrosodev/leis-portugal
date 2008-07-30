@@ -7,3 +7,5 @@
 3 - A entidade pública contratante comunica ao adjudicatário, com a antecedência mínima de cinco dias, a data, hora e local em que se celebra o contrato.
 
 4 - Se a entidade pública contratante não celebrar o contrato no prazo fixado, pode o adjudicatário desvincular-se da proposta, liberando-se a caução que haja sido prestada, sendo reembolsado de todas as despesas e demais encargos decorrentes da prestação da caução, sem prejuízo de direito a justa indemnização.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

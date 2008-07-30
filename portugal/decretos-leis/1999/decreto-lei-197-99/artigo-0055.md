@@ -13,3 +13,5 @@ b) Unicamente o do mais baixo preço.
 4 - Se uma proposta apresentar um preço anormalmente baixo, a entidade que procede à respectiva análise deve solicitar, por escrito, esclarecimentos sobre os elementos constitutivos da mesma.
 
 5 - Deve ser rejeitada a proposta cujo preço seja anormalmente baixo e não se encontre devidamente justificado por razões objectivas, tais como a economia do método do serviço ou processo de fabrico, as soluções técnicas escolhidas, as condições excepcionalmente favoráveis de que o concorrente dispõe para o fornecimento de bens ou serviços, ou a originalidade do serviço ou projecto proposto.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

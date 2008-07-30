@@ -15,3 +15,5 @@
 7 - A não apresentação pelo concorrente ou adjudicatário dos documentos solicitados ao abrigo do disposto no presente artigo, por motivo que lhe seja imputável, determina, para além da exclusão do procedimento ou da anulação da adjudicação, consoante o caso, a impossibilidade de, durante dois anos, concorrer a procedimentos abertos pelo serviço ou organismo público adjudicante.
 
 8 - O prazo a que se refere o número anterior conta-se, consoante o caso, a partir da data da notificação da exclusão ou do termo do prazo fixado para a apresentação pelo adjudicatário dos documentos comprovativos.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

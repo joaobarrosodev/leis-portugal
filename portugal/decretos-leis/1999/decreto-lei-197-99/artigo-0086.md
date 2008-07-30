@@ -35,3 +35,5 @@ iii) A possibilidade de se recorrer a este procedimento tenha sido indicada aqua
 h) O contrato a celebrar venha na sequência de um procedimento para trabalhos de concepção e, de acordo com as regras aplicáveis, deva ser atribuído ao candidato seleccionado.
 
 2 - No caso da alínea e) do número anterior, o valor acumulado estimado dos contratos não pode exceder 50% do montante do contrato inicial.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

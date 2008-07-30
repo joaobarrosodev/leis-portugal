@@ -21,3 +21,5 @@ c) No ano económico em que são efectivados os adiantamentos sejam entregues be
 4 - Em casos excepcionais e devidamente fundamentados podem ser autorizados adiantamentos sem que estejam reunidas todas as condições previstas nos n.os 1 e 2, desde que obtida a anuência do Ministro das Finanças.
 
 5 - Nas entidades referidas nas alíneas d) e e) do artigo 2.º, a anuência a que se refere o número anterior cabe à entidade competente para autorizar a respectiva despesa nos termos fixados no artigo 18.º
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

@@ -5,3 +5,5 @@
 2 - O agrupamento é representado pela entidade que a lei indicar ou, sendo esta omissa, pela que vise obter, em maior valor, os bens ou serviços objecto do contrato.
 
 3 - Quando o agrupamento se destine à obtenção de propostas, nos termos previstos na parte final do n.º 1, o cumprimento das formalidades inerentes à celebração do contrato compete a cada uma das entidades, cabendo ao representante do agrupamento assegurar o procedimento com vista à escolha do adjudicatário.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

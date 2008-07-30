@@ -9,3 +9,5 @@ a) O anúncio indicativo tenha sido enviado para o Serviço de Publicações Ofi
 b) O anúncio indicativo inclua as informações exigidas para os anúncios de abertura do respectivo procedimento;
 
 c) Essas informações estejam disponíveis no momento da publicação do anúncio indicativo.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

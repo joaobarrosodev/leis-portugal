@@ -7,3 +7,5 @@
 3 - No caso de aquisição de serviços constantes do anexo VII, o anúncio de resultados previsto no n.º 1 deve indicar expressamente se a entidade adjudicante concorda ou não com a publicação no Jornal Oficial das Comunidades Europeias.
 
 4 - Em todos os casos em que a divulgação de informações relativas a adjudicações possa obstar à aplicação da lei, ser contrária ao interesse público, prejudicar os legítimos interesses comerciais dos fornecedores ou a concorrência leal entre eles, essas informações podem não ser publicadas.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

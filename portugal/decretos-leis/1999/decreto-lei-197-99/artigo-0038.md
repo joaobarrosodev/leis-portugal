@@ -11,3 +11,5 @@
 5 - Para efeitos do disposto no número anterior, as entidades adjudicantes devem comunicar a situação de mão-de-obra em situação contributiva irregular às entidades competentes para a emissão da autorização para o exercício das respectivas actividades.
 
 6 - A verificação reiterada de situações de irregularidades contributivas previstas no n.º 1 constitui fundamento do exercício do direito de rescisão do contrato por incumprimento.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

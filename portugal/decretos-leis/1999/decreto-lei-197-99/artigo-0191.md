@@ -15,3 +15,5 @@ b) Pelas entidades referidas nas alíneas b) a e) do artigo 2.º e no n.º 1 do 
 a) Cujos valores dos prémios e de outros pagamentos a que os participantes tenham direito, nos termos do respectivo regulamento, sejam iguais ou superiores aos fixados nesses números;
 
 b) Que sejam organizados no âmbito de um processo que tenha por objecto a aquisição de serviços mencionados nesses números e cujos valores sejam iguais ou superiores aos neles fixados.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

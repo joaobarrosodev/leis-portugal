@@ -19,3 +19,5 @@ b) As relações contratuais se extingam com a entrega dos bens ou da prestaçã
 c) Pelo seu valor, não esteja sujeita a fiscalização prévia do Tribunal de Contas.
 
 3 - Quando não seja exigível a celebração de contrato escrito ou a mesma seja dispensada nos termos previstos no artigo seguinte, as entidades adjudicantes devem assegurar que as propostas dos concorrentes, ainda que por mera adesão às condições fixadas nos documentos que servem de base ao procedimento, contêm as condições essenciais do fornecimento dos bens ou serviços, designadamente o seu objecto, preço, condições de pagamento, prazo de entrega ou de execução e garantias.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30

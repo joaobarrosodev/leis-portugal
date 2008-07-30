@@ -9,3 +9,5 @@ b) Declaração emitida conforme modelo constante do anexo I ao presente diploma
 c) Outros documentos que forem exigidos no programa do concurso adequados à comprovação da habilitação profissional e capacidade técnica e financeira dos concorrentes, de entre, exclusivamente, os indicados nos artigos 34.º a 36.º
 
 2 - No caso de o concorrente propor a subcontratação parcial do fornecimento de bens ou serviços, a proposta deve ainda ser acompanhada, relativamente às entidades a subcontratar, dos mesmos documentos exigidos no programa de concurso ao concorrente para comprovação da respectiva capacidade técnica.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30
