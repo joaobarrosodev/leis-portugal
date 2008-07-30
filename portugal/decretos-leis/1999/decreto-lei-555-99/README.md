@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-02-20 | Lei n.º 4-A/2003 |
 | 2006-09-07 | Decreto-Lei n.º 157/2006 |
 | 2008-03-02 | Lei n.º 60/2007 |
+| 2008-07-30 | Decreto-Lei n.º 18/2008 |
