@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-08-10 | Directiva 94/39/CE da Comissão, de 25 de Julho de 1994 |
 | 2008-01-30 | DIRECTIVA 95/9/CE e mais 2 atos |
+| 2008-07-31 | leis-portugal (ato por identificar) |
