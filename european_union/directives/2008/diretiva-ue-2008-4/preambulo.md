@@ -1,23 +1,9 @@
-de 9 de Janeiro de 2008
+> 2008L0004 — PT — 31.07.2008 — 001.001
 
-que altera a Directiva 94/39/CE no que respeita aos alimentos para animais destinados à redução do risco de febre vitular
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-(Texto relevante para efeitos do EEE)
+[►B](http://publications.europa.eu/resource/celex/32008L0004) [DIRECTIVA 2008/4/CE DA COMISSÃO](http://publications.europa.eu/resource/celex/32008L0004) [de 9 de Janeiro de 2008](http://publications.europa.eu/resource/celex/32008L0004) [que altera a Directiva 94/39/CE no que respeita aos alimentos para animais destinados à redução do risco de febre vitular](http://publications.europa.eu/resource/celex/32008L0004) [(Texto relevante para efeitos do EEE)](http://publications.europa.eu/resource/celex/32008L0004) (JO L 006, 10.1.2008, p.4)
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Directiva 93/74/CEE do Conselho, de 13 de Setembro de 1993, relativa aos alimentos para animais com objectivos nutricionais específicos ([^1^](http://publications.europa.eu/resource/cellar/326a7fcb-4d53-4579-87de-526136c0acf0.0018.03/DOC_1#E0001)), nomeadamente a alínea c) do artigo 6.º,
-
-(1) Através da Directiva 94/39/CE ([^2^](http://publications.europa.eu/resource/cellar/326a7fcb-4d53-4579-87de-526136c0acf0.0018.03/DOC_1#E0002)), a Comissão estabeleceu uma lista das utilizações previstas para os alimentos com objectivos nutricionais específicos destinados a animais.
-
-(2) No seu parecer de 8 de Dezembro de 2004, a Autoridade Europeia para a Segurança dos Alimentos (a «Autoridade») concluiu que o zeólito (silicato sintético de alumínio e sódio) possui o potencial para reduzir o risco de febre vitular em vacas leiteiras ([^3^](http://publications.europa.eu/resource/cellar/326a7fcb-4d53-4579-87de-526136c0acf0.0018.03/DOC_1#E0003)). Contudo, devido à falta de dados, não pôde avaliar completamente o risco para a saúde animal e humana. Tendo em conta a informação adicional recebida, a Autoridade concluiu, no seu parecer de 11 de Julho de 2007, que adicionar zeólito a alimentos para animais destinados a vacas leiteiras, durante um período de aproximadamente duas semanas antes do parto, não constitui um risco para a saúde animal ou humana nem para o ambiente ([^4^](http://publications.europa.eu/resource/cellar/326a7fcb-4d53-4579-87de-526136c0acf0.0018.03/DOC_1#E0004)). Por conseguinte, o zeólito deveria ser incluído na linha referente à «Redução do risco de febre vitular» da lista das utilizações previstas na parte B do anexo da Directiva 94/39/CE.
-
-(3) Na seu parecer de 12 de Junho de 2007, a Autoridade concluiu que os alimentos para animais com elevado teor de cálcio administrados no período do parto podem ser muito eficazes no tratamento de casos ligeiros de febre vitular e para evitar recaídas no gado bovino leiteiro, pelo que se deveria aditar uma nova entrada à lista referente à prevenção do risco de febre vitular ([^5^](http://publications.europa.eu/resource/cellar/326a7fcb-4d53-4579-87de-526136c0acf0.0018.03/DOC_1#E0005)). A Autoridade concluiu ainda que não se pode excluir completamente um risco mínimo para a sanidade animal, tornando-se necessário ponderar o risco individual face aos benefícios globais da administração. A fim de permitir ao gestor dos efectivos de vacas leiteiras realizar essa avaliação, deveriam indicar-se no rótulo as diferentes fontes de cálcio e a respectiva quantidade. Além disso, o rótulo deveria incluir uma recomendação no sentido de se procurar o aconselhamento de um perito em nutrição. A Autoridade não prevê riscos para o consumidor nem riscos adicionais para o ambiente. Os alimentos para animais com elevado teor de cálcio deveriam, por conseguinte, ser incluídos na linha referente à «Redução do risco de febre vitular» da lista das utilizações previstas na parte B do anexo da Directiva 94/39/CE.
-
-(4) A Directiva 94/39/CE deve, pois, ser alterada em conformidade.
-
-(5) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Permanente da Cadeia Alimentar e da Saúde Animal,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Directiva 2008/38/CE da Comissão de 5 de Março de 2008](http://publications.europa.eu/resource/celex/32008L0038) — L 62 — 9 — 6.3.2008
