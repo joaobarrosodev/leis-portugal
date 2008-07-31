@@ -7,19 +7,3 @@
 3. As alterações ou medidas de execução referidas no n.º 3 do artigo 5.º e no n.º 6 do artigo 14.º devem ser aprovadas até 2 de Julho de 2008.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 20 de Junho de 2007.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**H.-G. PÖTTERING**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**G. GLOSER**
-
----

@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Obrigações dos fabricantes
 
-1. Os fabricantes devem facultar aos operadores independentes, através de sítios *web*, o acesso ilimitado e normalizado à informação relativa à reparação e manutenção de veículos, assegurando que o mesmo seja fácil, rápido e não discriminatório em comparação com as possibilidades dadas ou o acesso concedido a oficinas de reparação e representantes autorizados. A fim de facilitar a consecução deste objectivo, as informações em causa devem ser apresentadas de modo coerente, inicialmente em conformidade com os requisitos técnicos do formato OASIS [([^23])](http://publications.europa.eu/resource/cellar/03e19ce5-448d-43dd-b49a-1c68d75c78f4.0019.02/DOC_1#ntr23-L_2007171PT.01000101-E0023). Os fabricantes devem igualmente pôr à disposição dos operadores independentes, bem como das oficinas de reparação e representantes autorizados, documentação em matéria de formação.
+1. Os fabricantes devem facultar aos operadores independentes, através de sítios *web*, o acesso ilimitado e normalizado à informação relativa à reparação e manutenção de veículos, assegurando que o mesmo seja fácil, rápido e não discriminatório em comparação com as possibilidades dadas ou o acesso concedido a oficinas de reparação e representantes autorizados. A fim de facilitar a consecução deste objectivo, as informações em causa devem ser apresentadas de modo coerente, inicialmente em conformidade com os requisitos técnicos do formato OASIS ([^23^](http://publications.europa.eu/resource/cellar/1f9c4a09-1b01-430e-858d-5b680f32218e.0018.03/DOC_1#E0023)). Os fabricantes devem igualmente pôr à disposição dos operadores independentes, bem como das oficinas de reparação e representantes autorizados, documentação em matéria de formação.
 
 2. A informação prevista no n.º 1 incluirá:
 
@@ -18,7 +18,7 @@ f) Códigos de diagnóstico de anomalia (incluindo códigos específicos do fabr
 
 g) Número de identificação da calibragem do *software* aplicável ao modelo de veículo;
 
-h) Informações relativas a, e fornecidas por meio de, ferramentas e equipamentos exclusivos; e
+h) Informações relativas a, e fornecidas por meio de, ferramentas e equipamentos exclusivos;
 
 i) Informações sobre registos de dados e dados de monitorização bidireccional e ensaio.
 
@@ -32,4 +32,4 @@ i) Informações sobre registos de dados e dados de monitorização bidirecciona
 
 7. Ao requerer a homologação CE ou nacional, o fabricante deve fornecer à entidade homologadora prova do cumprimento do presente regulamento no que respeita ao acesso à informação relativa à reparação e manutenção de veículos e à informação referida no n.º 5. Se essa informação ainda não estiver disponível, ou não for ainda conforme com o disposto no presente regulamento aquando da apresentação do pedido de homologação, o fabricante deve fornecê-la no prazo de seis meses a contar da data de homologação. Caso a prova de conformidade não seja fornecida nesse prazo, a entidade homologadora toma medidas adequadas para garantir a conformidade.
 
-O fabricante deve disponibilizar no seus sítios *web* as alterações e os aditamentos subsequentes à informação relativa à reparação e manutenção de veículos, em simultâneo com a sua comunicação às oficinas de reparação autorizadas.
+7. O fabricante deve disponibilizar no seus sítios *web* as alterações e os aditamentos subsequentes à informação relativa à reparação e manutenção de veículos, em simultâneo com a sua comunicação às oficinas de reparação autorizadas.

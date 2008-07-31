@@ -4,11 +4,11 @@ Para efeitos do presente regulamento e das respectivas medidas de execução, en
 
 1. «Veículo híbrido», um veículo equipado com, pelo menos, dois conversores de energia diferentes e dois sistemas diferentes de armazenagem de energia (no veículo) para assegurar a sua propulsão.
 
-2. «Veículos destinados a satisfazer necessidades sociais específicas», veículos a gasóleo da categoria M1 que sejam: a) Veículos para fins especiais, definidos na Directiva 70/156/CEE, cuja massa de referência exceda 2 000 kg; b) Veículos cuja massa de referência exceda 2 000 kg e se destinem a transportar sete ou mais ocupantes, incluindo o condutor, com exclusão, a partir de 1 de Setembro de 2012, dos veículos da categoria M1G definida na Directiva 70/156/CEE; ou c) Veículos cuja massa de referência exceda 1 760 kg que sejam especificamente construídos para fins comerciais e para transportar cadeiras de rodas dentro do veículo.
+2. «Veículos destinados a satisfazer necessidades sociais específicas», veículos a gasóleo da categoria M1 que sejam:
 
 a) Veículos para fins especiais, definidos na Directiva 70/156/CEE, cuja massa de referência exceda 2 000 kg;
 
-b) Veículos cuja massa de referência exceda 2 000 kg e se destinem a transportar sete ou mais ocupantes, incluindo o condutor, com exclusão, a partir de 1 de Setembro de 2012, dos veículos da categoria M1G definida na Directiva 70/156/CEE; ou
+b) Veículos cuja massa de referência exceda 2 000 kg e se destinem a transportar sete ou mais ocupantes, incluindo o condutor, com exclusão, a partir de 1 de Setembro de 2012, dos veículos da categoria M1G definida na Directiva 70/156/CEE;
 
 c) Veículos cuja massa de referência exceda 1 760 kg que sejam especificamente construídos para fins comerciais e para transportar cadeiras de rodas dentro do veículo.
 

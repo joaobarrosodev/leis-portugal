@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-06-29 | Regulamento (CE) n. o 715/2007 do Parlamento Europeu e do Conselho, de 20 de Junho de 2007 |
+| 2008-07-31 | Regulamento (CE) n. o 692/2008 |

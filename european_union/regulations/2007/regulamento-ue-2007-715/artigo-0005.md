@@ -6,7 +6,7 @@
 
 a) Se se justificar a necessidade desse dispositivo para proteger o motor de danos ou acidentes e para garantir um funcionamento seguro do veículo;
 
-b) Se esse dispositivo não funcionar para além do necessário ao arranque do motor; ou
+b) Se esse dispositivo não funcionar para além do necessário ao arranque do motor;
 
 c) Se as condições estiverem substancialmente incluídas nos processos de ensaio para verificação das emissões por evaporação e da média das emissões pelo tubo de escape.
 
@@ -26,8 +26,8 @@ f) Veículos híbridos e veículos movidos a combustíveis alternativos;
 
 g) Extensão das homologações e requisitos aplicáveis aos pequenos fabricantes;
 
-h) Equipamento de ensaio; e
+h) Equipamento de ensaio;
 
 i) Combustíveis de referência, como a gasolina, o gasóleo, combustíveis gasosos e biocombustíveis, designadamente o bioetanol, o biodiesel e o biogás.
 
-Se for caso disso, os requisitos acima enumerados aplicam-se aos veículos independentemente do tipo de combustível utilizado.
+3. Se for caso disso, os requisitos acima enumerados aplicam-se aos veículos independentemente do tipo de combustível utilizado.
