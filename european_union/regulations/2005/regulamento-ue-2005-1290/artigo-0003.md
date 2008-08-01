@@ -10,7 +10,7 @@ c) Os pagamentos directos a agricultores previstos no âmbito da política agrí
 
 d) A contribuição financeira da Comunidade para as acções de informação e de promoção dos produtos agrícolas no mercado interno da Comunidade e em países terceiros, realizadas por intermédio dos Estados-Membros com base em programas que não os referidos no artigo 4.º, aprovados pela Comissão;
 
-e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^13^](http://publications.europa.eu/resource/cellar/988aee0d-74bc-4f24-ada2-67ccf284e1c2.0017.03/DOC_1#E0013)).
+e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^13^](http://publications.europa.eu/resource/cellar/b5dd6ef3-3e84-4451-a363-f1fd3b443333.0017.03/DOC_1#E0013)).
 
 2. O FEAGA financia, de forma centralizada, as despesas a seguir indicadas, efectuadas de acordo com o direito comunitário:
 
@@ -25,3 +25,7 @@ d) A criação e manutenção de sistemas de informação contabilística agríc
 e) Os sistemas de inquérito agrícola, incluindo os inquéritos sobre a estrutura das explorações agrícolas;
 
 f) As despesas relativas aos mercados das pescas.
+
+3. Sempre que, no âmbito de uma organização comum de mercado, não seja definido um montante unitário para uma medida de intervenção, o FEAGA financia a medida em causa com base em montantes forfetários uniformes para toda a Comunidade, especialmente no que diz respeito aos fundos originários dos Estados-Membros utilizados para compra de produtos, às operações materiais decorrentes da armazenagem e, se for caso disso, à transformação de produtos de intervenção.
+
+Os encargos e custos correspondentes são calculados nos termos do n.º 3 do artigo 41.º.

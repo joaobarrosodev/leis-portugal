@@ -12,7 +12,7 @@ b) Respeito do montante total da participação do FEADER concedido a cada um do
 
 c) Transmissão à Comissão do último relatório de execução anual relativo à aplicação do programa de desenvolvimento rural.
 
-4. O organismo pagador acreditado e o organismo de coordenação, quando este tiver sido designado, são informados o mais rapidamente possível pela Comissão caso não esteja preenchida uma das condições previstas no n.º 3 do presente artigo e, por conseguinte, não seja admissível a declaração de despesas.
+4. Se uma das condições previstas no n.º 3 não estiver preenchida, a Comissão informa imediatamente o organismo pagador acreditado e o organismo de coordenação, sempre que este tenha sido designado. Se uma das condições previstas nas alíneas a) ou c) do n.º 3 não for respeitada, a declaração de despesas não é admissível.
 
 5. A Comissão efectua o pagamento intermédio num prazo não superior a 45 dias a contar do registo de uma declaração de despesas que preencha as condições referidas no n.º 3 do presente artigo, sem prejuízo das decisões a que se referem os artigos 30.º e 31.º
 

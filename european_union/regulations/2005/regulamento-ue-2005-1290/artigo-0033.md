@@ -14,8 +14,6 @@ c) Os montantes excluídos do financiamento comunitário e os montantes recupera
 
 4. Aquando da transmissão das contas anuais, prevista no artigo 8.º, n.º 1, alínea c), subalínea iii), os Estados-Membros enviam à Comissão um mapa recapitulativo dos procedimentos de recuperação aplicados na sequência de irregularidades, fornecendo uma discriminação dos montantes ainda não recuperados, por processo administrativo e/ou judicial e por ano correspondente ao primeiro auto administrativo ou judicial da irregularidade.
 
-Os Estados-Membros informam a Comissão do modo como decidiram ou tencionam reutilizar os fundos anulados e, se for caso disso, alterar o plano de financiamento do programa de desenvolvimento rural em causa.
-
 5. Após execução do procedimento a que se refere o n.º 3 do artigo 31.º, a Comissão pode decidir imputar ao Estado-Membro os montantes a recuperar:
 
 a) Caso o Estado-Membro não tenha dado início a todos os processos administrativos ou judiciais previstos na legislação nacional e comunitária, com vista à recuperação dos fundos pagos aos beneficiários no ano seguinte ao do primeiro auto administrativo ou judicial;
@@ -32,4 +30,4 @@ Contudo, se, por motivos não imputáveis ao Estado-Membro em causa, a recupera�
 
 9. Nos casos referidos no n.º 8, os montantes relativos aos 50 % assumidos pelo Estado-Membro são transferidos por este último para o orçamento comunitário.
 
-10. Caso a Comissão efectue uma correcção financeira, esta não afecta as obrigações do Estado-Membro de recuperar os montantes pagos a título da sua própria participação financeira, nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([^16^](http://publications.europa.eu/resource/cellar/988aee0d-74bc-4f24-ada2-67ccf284e1c2.0017.03/DOC_1#E0016)).
+10. Caso a Comissão efectue uma correcção financeira, esta não afecta as obrigações do Estado-Membro de recuperar os montantes pagos a título da sua própria participação financeira, nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([^19^](http://publications.europa.eu/resource/cellar/b5dd6ef3-3e84-4451-a363-f1fd3b443333.0017.03/DOC_1#E0019)).

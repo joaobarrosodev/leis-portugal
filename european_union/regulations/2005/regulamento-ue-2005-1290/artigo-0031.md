@@ -20,4 +20,6 @@ c) Despesas relativas às medidas previstas nos programas a que se refere o arti
 
 a) Das irregularidades referidas nos artigos 32.º e 33.º;
 
-b) Ligadas a ajudas nacionais ou a infracções relativamente às quais tenha sido iniciado o procedimento referido no artigo 88.º ou no artigo 226.º do Tratado.
+b) Ligadas a ajudas nacionais ou a infracções relativamente às quais tenha sido iniciado o procedimento referido no artigo 88.º ou no artigo 226.º do Tratado;
+
+c) Das infracções pelos Estados-Membros às obrigações que lhes são impostas pelo Regulamento (CEE) n.º 4045/89 do Conselho, de 21 de Dezembro de 1989, relativo aos controlos, pelos Estados-Membros, das operações que fazem parte do sistema de financiamento pelo Fundo Europeu de Orientação e Garantia Agrícola, secção «Garantia» ([^18^](http://publications.europa.eu/resource/cellar/b5dd6ef3-3e84-4451-a363-f1fd3b443333.0017.03/DOC_1#E0018)), desde que a Comissão notifique por escrito o Estado-Membro dos resultados das suas inspecções nos 12 meses seguintes à recepção do relatório do Estado-Membro sobre os resultados dos seus controlos das despesas em causa.
