@@ -1,4 +1,4 @@
-###### Artigo 2o
+###### Artigo 2.º
 
 Na acepção da presente directiva, entende-se por:
 
@@ -8,4 +8,4 @@ b) «Caso»: a constatação oficial, em qualquer animal ou carcaça, de uma das
 
 c) «Foco»: a exploração ou o local, situado no território da Comunidade, onde se encontram grupos de animais e onde tenham sido oficialmente confirmados um ou mais casos;
 
-d) «Foco primário»: qualquer foco não relacionado, do ponto de vista epizootiológico, com um foco anterior verificado na mesma região de um Estado-membro tal como a define o artigo 2o da Directiva 64/432/CEE, ou o primeiro aparecimento numa região diferente do mesmo Estado-membro.
+d) «Foco primário»: qualquer foco não relacionado, do ponto de vista epizootiológico, com um foco anterior verificado na mesma região de um Estado-membro tal como a define o artigo 2.º da Directiva 64/432/CEE, ou o primeiro aparecimento numa região diferente do mesmo Estado-membro.

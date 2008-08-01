@@ -1,47 +1,9 @@
-## ANEXO II — Informações prestadas no âmbito da notificação
+## ANEXO II
 
-1. Informações pedidas nos termos do artigo 3o aquando do aparecimento de focos primários das doenças constantes do Anexo I.
+A. Informações a fornecer na notificação exigida pelos artigos 3.º e 4.º em relação aos focos primários e secundários das doenças indicadas nos pontos A e B do anexo I: 1. Data de expedição. 2. Hora de expedição. 3. País de origem. 4. Nome da doença e tipo de vírus, se for caso disso. 5. Número de série do foco. 6. Tipo de foco. 7. Número de referência do foco ligado ao foco em questão. 8. Região e posição geográfica da exploração. 9. Outra região afectada por restrições. 10. Data de confirmação. 11. Data de suspeita. 12. Data de estimativa da primeira infecção. 13. Origem da doença. 14. Medidas de controlo tomadas. 15. Número de animais sensíveis nesses locais: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira, f) equídeos, g) no caso de doenças dos animais da aquicultura, têm de ser indicados o peso ou o número × 1 000 dos animais sensíveis, h) espécies selvagens, i) no caso das doenças das abelhas, é obrigatório fornecer o número de colmeias sensíveis. 16. Número de animais clinicamente afectados nesses locais: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira, f) equídeos, g) no caso de doenças dos animais da aquicultura, têm de ser indicados o peso ou o número × 1 000 dos animais clinicamente afectados, h) espécies selvagens, i) no caso das doenças das abelhas, é obrigatório fornecer o número de colmeias clinicamente afectadas. 17. Número de animais que morreram nesses locais: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira, f) equídeos, g) no caso de doenças dos animais da aquicultura, têm de ser indicados o peso ou o número × 1 000 dos animais que morreram nesses locais, h) espécies selvagens. 18. Número de animais abatidos: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira, f) equídeos, g) no caso de doenças dos animais da aquicultura, se aplicável (apenas para os crustáceos e os peixes), têm de ser indicados o peso ou o número × 1 000 dos animais que foram abatidos, h) espécies selvagens. 19. Número de carcaças destruídas: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira, f) equídeos, g) no caso de doenças dos animais da aquicultura, se aplicável, têm de ser indicados o peso ou o número × 1 000 dos animais que foram removidos e destruídos, h) espécies selvagens, i) no caso das doenças das abelhas, é obrigatório fornecer o número de colmeias destruídas. 20. Data (estimada) de finalização do abate (se aplicável). 21. Data (estimada) de finalização da destruição (se aplicável).
 
-1. Data de expedição,
+B. Informações suplementares em caso de febre suína: 1. Distância da exploração suinícola mais próxima. 2. Número e tipo de suínos [reprodutores, de engorda e leitões ([^15^](http://publications.europa.eu/resource/cellar/ab73e810-6b06-495a-8d64-dffc95208247.0018.03/DOC_1#E0015))] nos locais infectados; 3. Número e tipo de suínos [reprodutores, de engorda e leitões [(15)](http://publications.europa.eu/resource/cellar/ab73e810-6b06-495a-8d64-dffc95208247.0018.03/DOC_1#E0015) ] clinicamente afectados nos locais infectados. 4. Método de diagnóstico. 5. Se a doença não foi confirmada na exploração, indicar se foi confirmada no matadouro ou no meio de transporte. 6. Confirmação de casos primários ([^16^](http://publications.europa.eu/resource/cellar/ab73e810-6b06-495a-8d64-dffc95208247.0018.03/DOC_1#E0016)) em suínos selvagens.
 
-2. Hora de expedição,
+C. No caso de doenças dos animais de aquicultura, tal como referidas no ponto B do anexo I: — A confirmação de qualquer foco de doenças exóticas e de focos de doenças não exóticas em Estados-Membros, zonas ou compartimentos anteriormente indemnes, tal como definidos na Directiva 2006/88/CE tem de ser notificada como foco primário. O nome e a descrição da zona ou do compartimento têm de ser especificados no texto livre. — Os restantes focos que não os mencionados no travessão anterior têm de ser considerados como focos secundários, em conformidade com o n.º 1 do artigo 4.º da presente directiva. — Os focos secundários de doenças de animais da aquicultura são notificados numa base mensal.
 
-3. Nome do Estado-membro,
-
-4. a) Nome da doença,
-
-b) Tipo de vírus, se for caso disso,
-
-5. Data da confirmação,
-
-6. Localização geográfica da exploração,
-
-7. Número de animais suspeitos nesses locais: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira,
-
-8. Número de animais abatidos: a) bovinos, b) suínos, c) ovinos, d) caprinos, e) aves de capoeira.
-
-2. Informações pedidas nos termos do artigo 4o aquando do aparecimento de focos secundários das doenças constantes do Anexo I:
-
-1. Data de expedição,
-
-2. Hora de expedição,
-
-3. Nome do Estado-membro,
-
-4. Para cada doença notificade:
-
-a) Nome da doença,
-
-b) Número de focos,
-
-3. Informações pedidas nos termos do artigo 3o aquando da supressão das restrições impostas num Estado-membro, em consequência da extinção do último foco das doenças constantes do Anexo I:
-
-1. Data de expedição,
-
-2. Hora de expedição,
-
-3. Nome do Estado-membro,
-
-4. Nome da doença,
-
-5. Data de supressão das restrições.
+---
