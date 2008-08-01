@@ -1,25 +1,21 @@
-### b) Variedades de cânhamo autorizadas durante a campanha de comercialização de 2007/2008
+### b) Variedades de cânhamo autorizadas durante a campanha de comercialização de 2008/2009
 
 Bialobrzeskie
 
-Chamaeleon ([^31^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0031))
-
 Cannakomp
 
-Denise ([^32^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0032))
-
-Diana [(32)](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0032)
+Diana ([^31^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#E0031))
 
 Fasamo
-
-Fibriko TC
 
 Kompolti hibrid TC
 
 Lipko
 
-Tiborszállási [(32)](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0031)
+Lovrin 110
+
+Silvana
 
 UNIKO-B
 
-Zenit [(32)](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#E0032)
+Zenit [(31)](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#E0031)

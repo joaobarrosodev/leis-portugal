@@ -4,11 +4,15 @@ Beniko
 
 Carmagnola
 
+Chamaeleon
+
 CS
 
 Delta-Llosa
 
 Delta 405
+
+Denise
 
 Dioica 88
 
@@ -18,17 +22,15 @@ Fedora 17
 
 Felina 32
 
-Felina 34 — Félina 34
+Felina 34 – Félina 34
 
-Ferimon — Férimon
+Ferimon - Férimon
 
 Fibranova
 
 Fibrimon 24
 
 Futura 75
-
-Juso 14
 
 Kompolti
 

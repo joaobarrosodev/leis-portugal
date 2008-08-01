@@ -32,6 +32,4 @@ c) Se for caso disso, a exploração cedida será considerada uma exploração s
 
 a) Não será concedida qualquer ajuda ao cessionário;
 
-b) Os Estados-Membros aplicarão *mutatis mutandis* os requisitos previstos nos n.ºs 2 a 5.
-
-7. Quando uma exploração for cedida integralmente por um agricultor a outro durante o período referido no n.º 3 do artigo 44.º do Regulamento (CE) n.º 1782/2003, o cessionário pode utilizar as parcelas em causa para apresentar um pedido de pagamento a título do regime de pagamento único.
+b) Os Estados-Membros aplicarão *mutatis mutandis* os requisitos previstos nos n.^os^ 2 a 5.

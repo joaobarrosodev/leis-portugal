@@ -360,7 +360,7 @@
 
 [a) Variedades de cânhamo](anexo-ii/a-variedades-de-canhamo.md)
 
-[b) Variedades de cânhamo autorizadas durante a campanha de comercialização de 2007/2008](anexo-ii/b-variedades-de-canhamo-autorizadas-durante-a-campanha-de-co.md)
+[b) Variedades de cânhamo autorizadas durante a campanha de comercialização de 2008/2009](anexo-ii/b-variedades-de-canhamo-autorizadas-durante-a-campanha-de-co.md)
 
 ## ANEXO III
 
@@ -368,66 +368,64 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
+> ([^1^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0001)) JO L 270 de 21.10.2003, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 21/2004 (JO L 5 de 9.1.2004, p. 8).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0002)) JO L 327 de 12.12.2001, p. 11. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2004 (JO L 17 de 24.1.2004, p. 7).
+> ([^2^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0002)) JO L 327 de 12.12.2001, p. 11. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 118/2004 (JO L 17 de 24.1.2004, p. 7).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0003)) JO L 204 de 11.8.2000, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia – Anexo II: Lista referida no artigo 20.º do Acto de Adesão – 6. Agricultura – B. Legislação veterinária e fitossanitária – I. Legislação veterinária (JO L 236 de 23.9.2003, p. 381).
+> ([^3^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0003)) JO L 204 de 11.8.2000, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto relativo às condições de adesão da República Checa, da República da Estónia, da República de Chipre, da República da Letónia, da República da Lituânia, da República da Hungria, da República de Malta, da República da Polónia, da República da Eslovénia e da República Eslovaca e às adaptações dos Tratados em que se funda a União Europeia – Anexo II: Lista referida no artigo 20.º do Acto de Adesão – 6. Agricultura – B. Legislação veterinária e fitossanitária – I. Legislação veterinária (JO L 236 de 23.9.2003, p. 381).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0004)) JO L 156 de 25.6.2003, p. 9.
+> ([^4^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0004)) JO L 156 de 25.6.2003, p. 9.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 103.
+> ([^5^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0005)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0006)) JO L 345 de 20.11.2004, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0006)) JO L 345 de 20.11.2004, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0008)) JO L 215 de 30.7.1992, p. 85.
+> ([^8^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0008)) JO L 215 de 30.7.1992, p. 85.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
+> ([^9^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0009)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0010)) JO L 204 de 11.8.2000, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0010)) JO L 204 de 11.8.2000, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0011)) JO L 355 de 5.12.1992, p. 32.
+> ([^11^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0011)) JO L 355 de 5.12.1992, p. 32.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0012)) JO L 5 de 9.1.2004, p. 8.
+> ([^12^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0012)) JO L 5 de 9.1.2004, p. 8.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 103.
+> ([^13^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0013)) JO L 160 de 26.6.1999, p. 103.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0014)) JO L 141 de 30.4.2004, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0014)) JO L 141 de 30.4.2004, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0015)) JO L 160 de 26.6.1999, p. 1.
+> ([^15^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0015)) JO L 160 de 26.6.1999, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0016)) JO L 215 de 30.7.1992, p. 85.
+> ([^16^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0016)) JO L 215 de 30.7.1992, p. 85.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0017)) JO L 160 de 26.6.1999, p. 80.
+> ([^17^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0017)) JO L 160 de 26.6.1999, p. 80.
 
-> ([^18^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0018)) JO L 112 de 3.5.1994, p. 2.
+> ([^18^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0018)) JO L 112 de 3.5.1994, p. 2.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0019)) JO L 210 de 28.7.1998, p. 32.
+> ([^19^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0019)) JO L 210 de 28.7.1998, p. 32.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0020)) JO L 193 de 20.7.2002, p. 74.
+> ([^20^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0020)) JO L 193 de 20.7.2002, p. 74.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0021)) JO L 216 de 21.8.2007, p. 3
+> ([^21^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0021)) JO L 216 de 21.8.2007, p. 3
 
-> ([^22^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0022)) JO L 345 de 20.11.2004, p. 1.
+> ([^22^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0022)) JO L 345 de 20.11.2004, p. 1.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0023)) JO L 124 de 8.6.1971, p. 1.
+> ([^23^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0023)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0024)) JO L 177 de 4.8.1972, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0024)) JO L 177 de 4.8.1972, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0025)) JO L 160 de 26.6.1999, p. 80. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1783/2003 (JO L 270 de 21.10.2003, p. 70).
+> ([^25^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0025)) JO L 160 de 26.6.1999, p. 80. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1783/2003 (JO L 270 de 21.10.2003, p. 70).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0026)) JO L 74 de 15.3.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 963/2003 (JO L 138 de 5.6.2003, p. 32).
+> ([^26^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0026)) JO L 74 de 15.3.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 963/2003 (JO L 138 de 5.6.2003, p. 32).
 
-> ([^27^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0027)) JO L 312 de 23.12.1995, p. 1.
+> ([^27^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0027)) JO L 312 de 23.12.1995, p. 1.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0028)) JO L 298 de 23.9.2004, p. 3.
+> ([^28^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0028)) JO L 298 de 23.9.2004, p. 3.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0029)) JO L 56 de 2.3.1988, p. 1.
+> ([^29^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0029)) JO L 56 de 2.3.1988, p. 1.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0030)) JO L 77 de 14.3.1998, p. 3.
+> ([^30^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0030)) JO L 77 de 14.3.1998, p. 3.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0031)) Na campanha de comercialização de 2007/2008 aplica-se o procedimento B do anexo I.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/5b26aed2-4033-4eed-9616-c7bfe41788f5.0016.03/DOC_1#src.E0032)) Apenas na Roménia, conforme autorizado pela Decisão 2007/69/CE da Comissão (JO L 32 de 6.2.2007, p. 167).
+> ([^31^](http://publications.europa.eu/resource/cellar/c9d16486-6736-4430-96ea-48d286897426.0017.03/DOC_1#src.E0031)) Apenas na Roménia, conforme autorizado pela Decisão 2007/69/CE da Comissão (JO L 32 de 6.2.2007, p. 167).

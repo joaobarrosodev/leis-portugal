@@ -6,6 +6,18 @@ No entanto, o organismo pagador pode, com base na avaliação apresentada pela a
 
 2. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a vários actos ou normas do mesmo domínio abrangido pela condicionalidade, esses casos serão, para efeitos da fixação da redução em conformidade com o n.º 1, considerados como um incumprimento.
 
+2A. Quando um Estado Membro fizer uso da possibilidade de não aplicar uma redução ou exclusão nos termos do n.º 3 do artigo 6.º do Regulamento (CE) n.º 1782/2003, a redução ou exclusão será, não obstante, aplicada se o agricultor não corrigir a situação num prazo determinado.
+
+O prazo será fixado pela autoridade competente e o seu termo não será posterior ao final do ano seguinte ao da verificação em causa.
+
+2B. Quando um Estado-Membro fizer uso da possibilidade de considerar menor um caso de incumprimento nos termos do n.º 2, segundo e terceiro parágrafos, do artigo 7.º do Regulamento (CE) n.º 1782/2003, será aplicada uma redução se o agricultor não corrigir a situação num prazo determinado.
+
+O prazo será fixado pela autoridade competente e o seu termo não será posterior ao final do ano seguinte ao da verificação em causa.
+
+O incumprimento em causa não será considerado menor e será aplicada uma redução de, pelo menos, 1 %, em conformidade com o n.º 1.
+
+Um incumprimento que tenha sido considerado menor e que o agricultor tenha corrigido no prazo referido no primeiro parágrafo não será considerado incumprimento para os efeitos do n.º 4.
+
 3. Se tiver sido determinado mais do que um caso de incumprimento relativamente a diferentes domínios abrangidos pela condicionalidade, o processo de fixação da redução estabelecido no n.º 1 será aplicado individualmente a cada incumprimento.
 
 Todavia, o incumprimento de uma norma que seja igualmente um requisito será considerado um incumprimento.
