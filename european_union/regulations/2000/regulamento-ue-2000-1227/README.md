@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-06-16 | Regulamento (CE) n.o 1227/2000 da Comissão, de 31 de Maio de 2000 |
+| 2008-08-01 | leis-portugal (ato por identificar) |
