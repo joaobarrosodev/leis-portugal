@@ -1,3 +1,0 @@
-### Categoria VI
-
-Queijo «Halloumi».
