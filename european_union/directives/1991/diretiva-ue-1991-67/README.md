@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-02-19 | Directiva 91/67/CEE do Conselho, de 28 de Janeiro de 1991 |
+| 2008-08-01 | leis-portugal (ato por identificar) |
