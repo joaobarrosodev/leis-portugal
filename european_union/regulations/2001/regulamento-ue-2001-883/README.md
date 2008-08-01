@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-05-10 | Regulamento (CE) n.° 883/2001 da Comissão, de 24 de Abril de 2001 |
+| 2008-08-01 | leis-portugal (ato por identificar) |
