@@ -10,7 +10,7 @@ c) Necessidade de fazer face a problemas específicos ou conjunturais num determ
 
 d) Oportunidade de informar acerca do significado dos regimes comunitários de DOP, IGP, ETG e produtos biológicos;
 
-e) Oportunidade de informar acerca do significado do regime comunitário de vqprd, vinhos com indicação geográfica e bebidas espirituosas com indicação geográfica ou indicação tradicional reservada.
+e) Oportunidade de informar acerca do regime comunitário dos vinhos com denominação de origem protegida ou indicação geográfica protegida, dos vinhos com indicação da casta de uva de vinho e das bebidas espirituosas com indicação geográfica protegida, bem como necessidade de informar sobre padrões de consumo responsável e danos associados ao consumo perigoso de álcool.
 
 2. Os produtos que podem ser objecto das acções referidas no n.º 1 do artigo 1.º a realizar nos países terceiros são, nomeadamente, os seguintes:
 

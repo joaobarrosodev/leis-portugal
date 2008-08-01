@@ -6,6 +6,8 @@
 
 A percentagem referida no primeiro parágrafo é de 60 % nas acções de promoção de fruta e de legumes destinadas especificamente às crianças nos estabelecimentos escolares da Comunidade.
 
+A percentagem prevista no primeiro parágrafo é de 60 % para as acções realizadas na Comunidade relativas a informação sobre padrões de consumo responsável e danos associados ao consumo perigoso de álcool.
+
 3. As organizações proponentes financiam pelo menos 20 % do custo real dos programas por si propostos, ficando o financiamento do restante a cargo do Estado-Membro ou Estados-Membros interessados, se for caso disso, atenta a participação financeira da Comunidade referida no n.º 2.
 
 As partes respectivas dos Estados-Membros e das organizações proponentes são fixadas aquando da apresentação do programa à Comissão, em conformidade com o n.º 2 do artigo 7.º

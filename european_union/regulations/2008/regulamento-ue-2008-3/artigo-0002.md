@@ -6,11 +6,13 @@ a) Acções de relações públicas, promoção e publicidade, designadamente pa
 
 b) Acções de informação, designadamente sobre os regimes comunitários de denominações de origem protegidas (DOP), indicações geográficas protegidas (IGP), especialidades tradicionais garantidas (ETG) e produção biológica, bem como sobre outros regimes comunitários de normas de qualidade e rotulagem de produtos agrícolas e géneros alimentícios e sobre os símbolos gráficos previstos na legislação comunitária aplicável;
 
-c) Acções de informação sobre o regime comunitário de vinhos de qualidade produzidos em regiões determinadas (vqprd), vinhos com indicação geográfica e bebidas espirituosas com indicação geográfica ou indicação tradicional reservada;
+c) Acções de informação sobre o regime comunitário dos vinhos com denominação de origem protegida ou indicação geográfica protegida, dos vinhos com indicação da casta de uva de vinho e das bebidas espirituosas com indicação geográfica protegida;
 
 d) Estudos de avaliação dos resultados das acções de informação e promoção.
 
-2. No mercado interno, as acções referidas no n.º 1 do artigo 1.º podem também assumir a forma de uma participação em manifestações, feiras e exposições de importância nacional ou europeia, através de *stands* destinados a valorizar a imagem dos produtos comunitários.
+2. No mercado interno, as acções referidas no n.º 1 do artigo 1.º podem incluir acções de informação sobre padrões de consumo responsável e danos associados ao consumo perigoso de álcool.
+
+No mercado interno, as acções elegíveis podem também assumir a forma de uma participação em eventos, feiras e exposições de importância nacional e europeia, através de *stands* destinados a valorizar a imagem dos produtos comunitários.
 
 3. Nos países terceiros, as acções referidas no n.º 1 do artigo 1.º podem também assumir as formas seguintes:
 
