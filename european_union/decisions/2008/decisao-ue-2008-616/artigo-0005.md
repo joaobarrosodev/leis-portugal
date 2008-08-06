@@ -1,0 +1,3 @@
+###### Artigo 5.º — Disponibilidade de intercâmbio de dados automatizados
+
+Os Estados-Membros tomam todas as medidas necessárias para garantir que a consulta ou a comparação automatizada de dados de ADN, dados dactiloscópicos e dados relativos ao registo de veículos seja possível 24 horas por dia, 7 dias por semana. Na eventualidade de uma falha técnica, os pontos de contacto nacionais dos Estados-Membros devem comunicar imediatamente entre si e acordar num sistema de intercâmbio de informações alternativo, a título temporário, em conformidade com as disposições jurídicas aplicáveis. O intercâmbio automatizado dos dados deve ser restabelecido o mais rapidamente possível.
