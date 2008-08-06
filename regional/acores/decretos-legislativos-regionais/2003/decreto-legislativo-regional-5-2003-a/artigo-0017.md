@@ -17,3 +17,5 @@ f) Venda de bilhetes para espectáculos ou divertimentos públicos em agências 
 g) Realização de fogueiras e queimadas;
 
 h) Realização de leilões.
+
+> Revogado pelo/a Artigo 82.º do/a [Decreto Legislativo Regional n.º 37/2008/A - Diário da República n.º 150/2008, Série I de 2008-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2008-455391), em vigor a partir de 2008-08-06

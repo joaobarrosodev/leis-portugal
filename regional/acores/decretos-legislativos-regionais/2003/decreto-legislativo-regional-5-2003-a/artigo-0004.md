@@ -6,6 +6,8 @@
 
 3 - O registo de hóspedes é efectuado em suporte idóneo, mantido e prontamente facultado à entidade fiscalizadora que o solicite, sem prejuízo do disposto na Lei n.º 67/98, de 26 de Outubro, que regula a protecção de dados pessoais.
 
-4 - O disposto nos números anteriores não dispensa a comunicação do alojamento de estrangeiros, nos termos do artigo 98.º do Decreto-Lei n.º 244/98, de 8 de Agosto, que regula as condições de entrada, permanência, saída e afastamento de estrangeiros do território português.
+4 - O disposto nos números anteriores não dispensa a comunicação do alojamento de estrangeiros, nos termos do artigo 16.º da Lei n.º 23/2007, de 4 de Julho, que define as condições e procedimentos de entrada, permanência, saída e afastamento de estrangeiros do território português.
 
-5 - Em hospedarias, casas de hóspedes e quartos particulares o registo a que se refere o presente artigo faz-se de acordo com regulamento da câmara municipal respectiva, nos termos do artigo 79.º do Decreto-Lei n.º 167/97, de 4 de Julho, que regula o regime jurídico da instalação e funcionamento dos empreendimentos turísticos.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 81.º do/a [Decreto Legislativo Regional n.º 37/2008/A - Diário da República n.º 150/2008, Série I de 2008-08-05](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/37-2008-455391), em vigor a partir de 2008-08-06
