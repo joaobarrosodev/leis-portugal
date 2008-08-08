@@ -1,13 +1,21 @@
 ###### Artigo 9.º — Sanções acessórias
 
-Consoante a gravidade da contra-ordenação e a culpa do agente, poderão ser aplicadas simultaneamente com a coima, nos termos da lei geral, as seguintes sanções acessórias:
+1 - Consoante a gravidade da contra-ordenação e a culpa do agente, podem ser aplicadas, simultaneamente, com a coima as seguintes sanções acessórias:
 
-a) Interdição do exercício de uma profissão ou actividade cujo exercício dependa de título público de autorização ou homologação da autoridade pública;
+a) Apreensão de objectos e animais;
 
-b) Privação do direito a subsídio ou benefício outorgado por entidades ou serviços públicos;
+b) Interdição do exercício de uma profissão ou actividade cujo exercício dependa de título público de autorização ou homologação da autoridade pública;
 
-c) Privação do direito à concessão de serviços públicos e a atribuição de licenças ou alvarás;
+c) Privação do direito a subsídio ou benefício outorgado por entidades ou serviços públicos;
 
-d) Encerramento de estabelecimento cujo funcionamento esteja sujeito à autorização ou licença de autoridade administrativa;
+d) Privação do direito de participar em exposições, feiras ou mercados;
 
-e) Suspensão de autorizações, licenças e alvarás.
+e) Privação do direito à concessão de serviços públicos e a atribuição de licenças ou alvarás;
+
+f) Encerramento de estabelecimento cujo funcionamento esteja sujeito à autorização ou licença de autoridade administrativa;
+
+g) Suspensão de autorizações, licenças e alvarás.
+
+2 - As sanções referidas nas alíneas b) e seguintes do número anterior têm a duração máxima de dois anos contados a partir do trânsito em julgado da decisão condenatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2008 - Diário da República n.º 152/2008, Série I de 2008-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2008-455082), em vigor a partir de 2008-08-08

@@ -16,4 +16,6 @@ f) Controlo veterinário: qualquer controlo físico ou formalidade administrativ
 
 g) Autoridade sanitária veterinária nacional: a Direcção-Geral de Veterinária (DGV);
 
-h) Autoridade sanitária veterinária regional: as direcções regionais de agricultura (DRA).
+h) (Revogada.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2008 - Diário da República n.º 152/2008, Série I de 2008-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2008-455082), em vigor a partir de 2008-08-08

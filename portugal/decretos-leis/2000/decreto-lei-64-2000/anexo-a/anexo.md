@@ -65,7 +65,3 @@ Processos de reprodução
 23 - São proibidos todos os processos de reprodução que causem ou sejam susceptíveis de causar sofrimento ou lesões aos animais, exceptuando-se os métodos ou processos passíveis de causar sofrimento ou ferimentos mínimos ou momentâneos ou de exigir uma intervenção que não cause lesões permanentes.
 
 24 - Os animais só podem ser mantidos em explorações pecuárias se, com base no respectivo genótipo ou fenótipo, tal não vier a ter efeitos prejudiciais para a saúde ou bem-estar dos mesmos.
-
-(ver modelo no documento original)
-
-> Nota: [Artigo 4.º, Lei n.º 96/2021 - Diário da República n.º 251/2021, Série I de 2021-12-29](https://diariodarepublica.pt/dr/detalhe/lei/96-2021-176714549) As instalações pecuárias referidas no ponto 25 do presente anexo, já existentes, dispõem de um prazo de um ano após 1 de janeiro de 2022 para proceder à implementação de sistemas de deteção de incêndios.

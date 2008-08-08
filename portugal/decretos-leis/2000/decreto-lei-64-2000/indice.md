@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Controlos](artigo-0006.md)
 
+[Artigo 6.º-A — Medidas administrativas](artigo-0006-a.md)
+
 ### Capítulo III — Regime sancionatório
 
 [Artigo 7.º — Fiscalização](artigo-0007.md)
@@ -30,4 +32,8 @@
 
 [Artigo 11.º — Regiões Autónomas](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A — Recursos humanos](anexo-a/anexo.md)
+
+[Anexo B](anexo-b/anexo.md)
