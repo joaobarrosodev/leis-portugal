@@ -1,0 +1,16 @@
+# Portaria n.º 820/2008
+
+Aprova o Regulamento de Aplicação da Acção n.º 1.6.2, «Regadio de Alqueva», no âmbito da medida n.º 1.6, «Regadios
+
+- Identificador: `pt:dre:455161:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-973680194)
+- Registo no leis-portugal: `data/portugal/portarias/2008/portaria-820-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-08-08 | Portaria n.º 820/2008 |
