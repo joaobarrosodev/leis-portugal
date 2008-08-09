@@ -1,4 +1,4 @@
-###### Artigo 37.º ([^7^](http://publications.europa.eu/resource/cellar/90dc8de4-78ae-4b60-a292-915d12ee4a46.0017.03/DOC_1#E0007)) — Conversão do processo anterior
+###### Artigo 37.º ([^7^](http://publications.europa.eu/resource/cellar/7ce5c026-1c35-4b70-9829-7bf7d57cef23.0018.03/DOC_1#E0007)) — Conversão do processo anterior
 
 O síndico do processo principal pode requerer a conversão de um processo referido no anexo A anteriormente aberto noutro Estado-Membro num processo de liquidação, se a conversão se revelar útil aos interesses dos credores do processo principal.
 

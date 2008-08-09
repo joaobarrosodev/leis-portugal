@@ -4,7 +4,7 @@
 
 — Ausgleichsverwalter
 
-— Sachwalter
+— Sachverwalter
 
 — Treuhänder
 

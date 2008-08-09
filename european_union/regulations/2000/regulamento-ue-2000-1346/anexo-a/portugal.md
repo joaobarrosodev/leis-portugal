@@ -1,15 +1,15 @@
 #### PORTUGAL
 
-— O processo de insolvência
+— Processo de insolvência
 
-— O processo de falência
+— Processo de falência
 
-— Os processos especiais de recuperação de empresa, ou seja:
+— Processos especiais de recuperação de empresa, ou seja:
 
-A concordata
+— Concordata
 
-A reconstituição empresarial
+— Reconstituição empresarial
 
-A reestruturação financeira
+— Reestruturação financeira
 
-A gestão controlada
+— Gestão controlada

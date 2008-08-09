@@ -1,6 +1,6 @@
 #### ČESKÁ REPUBLIKA
 
-— Konkurs
+— Konkurz
 
 — Reorganizace
 
