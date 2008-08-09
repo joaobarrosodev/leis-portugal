@@ -60,6 +60,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Disposições especiais aplicáveis ao transporte marítimo de animais entre o continente, Açores e Madeira e entre as ilhas](anexo-i/anexo.md)
 
 [Anexo II — Informação relativa ao transporte marítimo de animais entre os Açores, a Madeira e o continente (inclui transporte entre ilhas)](anexo-ii/anexo.md)

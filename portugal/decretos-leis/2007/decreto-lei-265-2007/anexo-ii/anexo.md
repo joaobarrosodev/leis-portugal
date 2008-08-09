@@ -14,8 +14,12 @@ Identificação da exploração de origem (proprietário, morada, marca): ...
 
 Identificação da exploração/centro de agrupamento de destino (proprietário, morada, marca): ...
 
+Data e hora do carregamento dos animais na exploração de origem: ...
+
 Dados relativos aos contentor(s)/animais
 
 (ver documento original)
 
 (Acrescentar linhas.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 158/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2008-455123), em vigor a partir de 2008-08-09

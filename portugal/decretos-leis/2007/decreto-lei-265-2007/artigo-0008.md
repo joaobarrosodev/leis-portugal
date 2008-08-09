@@ -26,6 +26,8 @@ a) O transporte de animais efectuado pelos agricultores, com veículos agrícola
 
 b) O transporte rodoviário, com fins comerciais, realizado nas Regiões Autónomas dos Açores e da Madeira, pelos agricultores nos seus meios de transporte e dos seus animais, em percursos de distância inferior a 50 km das respectivas explorações.
 
-4 - Ao transporte de animais com fins comerciais, efectuado dentro do território nacional, para uma distância máxima de 65 km das explorações de origem daqueles, aplica-se o disposto no regulamento, excepto no que diz respeito ao n.º 4 do artigo 6.º
+4 - Ao transporte de animais com fins comerciais, efectuado dentro do território nacional, para uma distância máxima de 65 km das explorações de origem daqueles, aplica-se o disposto nos n.os 1, 2, 3, 5, 6, 8 e 9 do artigo 6.º do regulamento.
 
 5 - O disposto no número anterior não se aplica ao transporte rodoviário, com fins comerciais, realizado nas Regiões Autónomas dos Açores e da Madeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 158/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2008-455123), em vigor a partir de 2008-08-09
