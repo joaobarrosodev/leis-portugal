@@ -1,0 +1,13 @@
+###### Artigo 9.º — Transparência
+
+1. No prazo de 20 dias úteis após a entrada em vigor de um regime de auxílios ou da concessão de um auxílio *ad hoc*, isentos ao abrigo do presente regulamento, o Estado-Membro em causa deve enviar à Comissão um resumo das informações relativas a tal medida de auxílio. Esse resumo deve ser fornecido em formato electrónico, através da aplicação informática da Comissão e do formulário constante do anexo III.
+
+A Comissão acusará imediatamente a recepção do resumo.
+
+Os resumos serão publicados pela Comissão no *Jornal Oficial da União Europeia* e no seu sítio *web*.
+
+2. Após a entrada em vigor de um regime de auxílios ou da concessão de um auxílio *ad hoc*, isentos ao abrigo do presente regulamento, o Estado-Membro em causa publicará na Internet o texto integral de tal medida de auxílio. No caso de um regime de auxílios, o texto deve enunciar as condições fixadas na legislação nacional que garantem o cumprimento das disposições relevantes do presente regulamento. O Estado-Membro em causa garantirá que o texto integral da medida de auxílio se encontra disponível na Internet enquanto a medida de auxílio em causa estiver em vigor. O resumo das informações fornecido pelo Estado-Membro em causa ao abrigo do n.º 1 deve especificar um endereço Internet onde o texto integral da medida de auxílio pode ser consultado directamente.
+
+3. Se forem concedidos auxílios individuais isentos ao abrigo do presente regulamento, à excepção dos auxílios sob a forma de medidas fiscais, o acto de concessão do auxílio deve incluir uma referência expressa às disposições específicas a ele respeitantes do Capítulo II, à legislação nacional que garante o cumprimento das disposições relevantes do presente regulamento e ao endereço Internet que contém o texto integral da medida de auxílio.
+
+4. Sem prejuízo das obrigações previstas nos n.^os^ 1, 2 e 3, se forem concedidos auxílios individuais, ao abrigo de um regime de auxílios existente, a favor de projectos de investigação e desenvolvimento abrangidos pelo artigo 31.º e o auxílio individual exceder 3 milhões de euros e se forem concedidos auxílios individuais ao investimento com finalidade regional, ao abrigo de um regime de auxílios existente, a favor de grandes projectos de investimento que, nos termos do artigo 6.º, não devam ser notificados individualmente, os Estados-Membros devem apresentar à Comissão, no prazo de 20 dias úteis a contar da concessão do auxílio pela autoridade competente, o resumo das informações solicitadas no formulário normalizado constante do anexo II, através da aplicação informática prevista pela Comissão para o efeito.

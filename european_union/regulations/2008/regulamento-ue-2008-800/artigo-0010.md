@@ -1,0 +1,11 @@
+###### Artigo 10.º — Monitorização
+
+1. A Comissão controlará regularmente as medidas de auxílio relativamente às quais foi informada em conformidade com o artigo 9.º
+
+2. Os Estados-Membros devem garantir a conservação de dossiês pormenorizados respeitantes a todos os auxílios individuais ou regimes de auxílios objecto de isenção ao abrigo do presente regulamento. Esses dossiers conterão todas as informações necessárias para demonstrar que se encontram preenchidas as condições previstas no presente regulamento, incluindo informações sobre o estatuto de todas as empresas cuja elegibilidade para beneficiar de um auxílio ou de um prémio dependa da sua classificação enquanto PME, informações sobre o efeito de incentivo do auxílio e informações que permitam estabelecer, para efeitos da aplicação do presente regulamento, o montante exacto dos custos elegíveis.
+
+Os dossiês respeitantes a regimes de auxílios devem ser conservados durante um período de 10 anos a contar da data em que foi concedido o último auxílio ao abrigo de tal regime. Devem ser mantidos registos respeitantes aos regimes de auxílios durante 10 anos a contar da data em que foi concedido o último auxílio ao abrigo de tal regime.
+
+3. Mediante pedido escrito, o Estado-Membro em causa transmitirá à Comissão, no prazo de 20 dias úteis ou num prazo mais alargado eventualmente fixado no pedido, todas as informações que a Comissão considerar necessárias para controlar a aplicação do presente regulamento.
+
+Se o Estado-Membro em causa não fornecer as informações solicitadas dentro do prazo estabelecido pela Comissão ou dentro de um prazo fixado de comum acordo, ou se o Estado-Membro fornecer informações incompletas, a Comissão enviará uma carta de insistência, fixando um novo prazo para a apresentação de informações. Se, não obstante o envio da carta de insistência, o Estado-Membro não transmitir à Comissão as informações solicitadas, a Comissão pode, após ter dado ao Estado-Membro em causa a possibilidade de apresentar as suas observações, adoptar uma decisão que estabeleça que todas ou parte das medidas de auxílio futuras, abrangidas pelo presente regulamento, devem ser notificadas à Comissão, em conformidade com o n.º 3 do artigo 88.º do Tratado.
