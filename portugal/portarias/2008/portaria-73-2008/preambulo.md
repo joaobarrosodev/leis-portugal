@@ -6,7 +6,9 @@ Entretanto, a entidade concessionária veio requerer a sua renovação.
 
 Cumpridos os preceitos legais, com fundamento no disposto no artigo 48.º, em conjugação com o estipulado na alínea a) do artigo 40.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com as alterações introduzidas pelo [Decreto-Lei n.º 201/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), de 24 de Novembro, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é renovada, por um período de 12 anos, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos nas freguesias de Paredes da Beira, Riodades e Trevões, município de São João da Pesqueira, com a área de 2006 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º Pela presente portaria é renovada, por um período de 12 anos, renovável automaticamente, a concessão desta zona de caça, abrangendo vários prédios rústicos sitos nas freguesias de Paredes da Beira, Riodades e Trevões, município de São João da Pesqueira, com a área de 2006 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 753/2008](https://diariodarepublica.pt/dr/detalhe/portaria/753-2008-455392), publicado em 2008-08-05.
 
 2.º A presente portaria produz efeitos a partir do dia 6 de Agosto de 2007.
 
