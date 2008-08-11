@@ -10,7 +10,7 @@
 
 5 - Os certificados de seguro de fronteira a que se refere a alínea e) do n.º 1 do artigo anterior devem ter o âmbito territorial do Acordo entre os serviços nacionais de seguros, competindo a respectiva emissão e efectivação das responsabilidades a qualquer empresa de seguros que esteja autorizada a explorar o ramo «Responsabilidade civil de veículos terrestres a motor».
 
-6 - Relativamente aos contratos de seguro de que sejam titulares as pessoas referidas nos n.os 3 e 4 do artigo 6.º, constituem documentos comprovativos do seguro o certificado de responsabilidade civil o certificado provisório ou o aviso-recibo, o qual deve encontrar-se validado nos termos do n.º 5 do presente artigo.
+6 - Relativamente aos contratos de seguro de que sejam titulares as pessoas referidas nos n.os 3 e 4 do artigo 6.º, constituem documentos comprovativos do seguro o certificado de responsabilidade civil, o certificado provisório ou o aviso - recibo, o qual deve encontrar-se validado nos termos do n.º 5 do presente artigo.
 
 7 - Os certificados de responsabilidade civil e os certificados provisórios referidos no número anterior devem ser emitidos pelas empresas de seguros, nos termos, respectivamente, dos n.ºs 1 e 3 do presente artigo.
 
@@ -27,3 +27,5 @@ c) A empresa de seguros esclarece adequadamente o tomador do previsto no present
 d) O dístico previsto no artigo seguinte acompanha o envio do certificado provisório, devendo respeitar o modelo geral.
 
 10 - Qualquer documento que comprove a eficácia do contrato de seguro só pode ser emitido após o pagamento do prémio pelo tomador do seguro, ficando a entidade emitente, quando não seja a empresa de seguros, responsável perante esta pela entrega da quantia correspondente ao prémio.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 96/2007 - Diário da República n.º 202/2007, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-2007-629136)

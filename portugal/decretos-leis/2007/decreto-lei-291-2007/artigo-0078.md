@@ -12,8 +12,10 @@
 
 a) Ao Fundo de Garantia Automóvel, sendo o responsável do acidente desconhecido, ou isento da obrigação de seguro em razão do veículo em si mesmo, ou se um dos intervenientes no acidente não se fizer acompanhar de documento comprovativo de seguro válido e eficaz;
 
-b) às empresas de seguros correspondentes às apólice de seguro obrigatório de responsabilidade civil automóvel correspondentes aos veículos intervenientes, tratando-se de acidente de que resulte dano corporal.
+b) Às empresas de seguros emitentes das apólices de seguro obrigatório de responsabilidade civil automóvel correspondentes aos veículos intervenientes, tratando-se de acidente de que resulte dano corporal.
 
 6 - Nos casos não previstos no número anterior, o auto de notícia é colocado à disposição dos intervenientes nos acidentes de viação suscitadores de responsabilidade civil automóvel, suas empresas de seguros ou representantes, sendo-lhes facilitada a consulta e, se requeridas, fornecidas certidões e informações.
 
 7 - Consideram-se representantes, para efeitos do número anterior, os mandatários forenses dos interessados ou os seus funcionários credenciados, bem como os funcionários credenciados pelas empresas de seguros, pelo Fundo de Garantia Automóvel ou pelo Gabinete Português da Carta Verde.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 96/2007 - Diário da República n.º 202/2007, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-2007-629136)

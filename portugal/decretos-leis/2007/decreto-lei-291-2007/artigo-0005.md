@@ -4,4 +4,6 @@
 
 2 - O regime previsto no número anterior é igualmente aplicável em relação a veículo que provenha de um Estado membro, devendo a identificação do veículo no contrato de seguro, caso não tenha ainda sido objecto de registo em Portugal, efectuar-se com base nos documentos estrangeiros nos termos que vierem a ser aprovados por portaria conjunta dos ministros responsáveis pelos serviços de matrícula do veículo e dos Registos e do Notariado e pela tutela do Instituto de Seguros de Portugal.
 
-3 - Compete ao Fundo de Garantia Automóvel satisfazer, nos termos da i da i do capítulo iv, as indemnizações decorrentes dos acidentes causados pelos veículos previstos no número anterior, durante o prazo referido no n.º 1 e quando a respectiva circulação não esteja coberta por seguro.
+3 - Compete ao Fundo de Garantia Automóvel satisfazer, nos termos da subsecção i da secção i do capítulo iv, as indemnizações decorrentes dos acidentes causados pelos veículos previstos no número anterior, durante o prazo referido no n.º 1 e quando a respectiva circulação não esteja coberta por seguro.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 96/2007 - Diário da República n.º 202/2007, Série I de 2007-10-19](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/96-2007-629136)

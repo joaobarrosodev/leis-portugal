@@ -110,6 +110,8 @@
 
 ### Capítulo IV — Garantia da reparação de danos na falta de seguro obrigatório
 
+[Artigo 47.º — Fundo de Garantia Automóvel](artigo-0047.md)
+
 #### Secção I — Atribuições do Fundo de Garantia Automóvel
 
 ##### Subsecção I — Pagamento de indemnizações
@@ -172,6 +174,8 @@
 
 ### Capítulo III — Organismo de indemnização
 
+[Artigo 69.º — Instituição](artigo-0069.md)
+
 #### Secção I — Regime geral
 
 [Artigo 70.º — Legitimidade para o pedido de indemnização](artigo-0070.md)
@@ -212,6 +216,10 @@
 
 ### Capítulo II — Fiscalização e sanções das empresas de seguros
 
+[Artigo 84.º — Regime geral](artigo-0084.md)
+
+[Artigo 85.º — Garantia da responsabilidade civil e da situação registal do veículo](artigo-0085.md)
+
 #### Secção I — Garantia do regime de regularização de sinistros
 
 [Artigo 86.º — Contra-ordenações](artigo-0086.md)
@@ -235,3 +243,5 @@
 [Artigo 94.º — Norma revogatória](artigo-0094.md)
 
 [Artigo 95.º — Entrada em vigor](artigo-0095.md)
+
+[Assinatura](assinatura.md)

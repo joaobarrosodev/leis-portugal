@@ -16,4 +16,14 @@ b) Contra a empresa de seguros e o civilmente responsável, quando o pedido form
 
 6 - Nas acções referidas no n.º 1, que sejam exercidas em processo cível, é permitida a reconvenção contra o autor e a sua empresa de seguros.
 
-> Nota: [Acórdão do Tribunal Constitucional n.º 221/2019 - Diário da República n.º 91/2019, Série I de 2019-05-13](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/221-2019-122286666) declara a inconstitucionalidade, com força obrigatória geral, por violação da reserva relativa de competência legislativa da Assembleia da República em matéria de direitos, liberdades e garantias prevista no artigo 165.º, n.º 1, alínea b), da Constituição, da norma constante no n.º 7 do artigo 64.º do Decreto-Lei n.º 291/2007, de 21 de agosto, na redação introduzida pelo Decreto-Lei n.º 153/2008, de 6 de agosto, segundo a qual, nas ações destinadas à efetivação da responsabilidade civil decorrente de acidente de viação, para efeitos de apuramento do rendimento mensal do lesado, no âmbito da determinação do montante da indemnização por danos patrimoniais a atribuir ao mesmo, o tribunal apenas pode valorar os rendimentos líquidos auferidos à data do acidente, que se encontrem fiscalmente comprovados, após cumprimento das obrigações declarativas legalmente fixadas para tal período.
+7 - Para efeitos de apuramento do rendimento mensal do lesado no âmbito da determinação do montante da indemnização por danos patrimoniais a atribuir ao lesado, o tribunal deve basear-se nos rendimentos líquidos auferidos à data do acidente que se encontrem fiscalmente comprovados, uma vez cumpridas as obrigações declarativas relativas àquele período, constantes de legislação fiscal.
+
+8 - Para os efeitos do número anterior, o tribunal deve basear-se no montante da retribuição mínima mensal garantida (RMMG) à data da ocorrência, relativamente a lesados que não apresentem declaração de rendimentos, não tenham profissão certa ou cujos rendimentos sejam inferiores à RMMG.
+
+9 - Para os efeitos do n.º 7, no caso de o lesado estar em idade laboral e ter profissão, mas encontrar-se numa situação de desemprego, o tribunal deve considerar, consoante o que for mais favorável ao lesado:
+
+a) A média dos últimos três anos de rendimentos líquidos declarados fiscalmente, majorada de acordo com a variação do índice de preços no consumidor, considerando o seu total nacional, excepto habitação, nos anos em que não houve rendimento; ou
+
+b) O montante mensal recebido a título de subsídio de desemprego.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 153/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2008-455419), em vigor a partir de 2008-08-11
