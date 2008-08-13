@@ -2,9 +2,9 @@
 
 1 - Na zona da via, definida no presente diploma, é proibido:
 
-a) Cavar, fazer buracos, cravar quaisquer objectos ou danificá-la de qualquer modo, incluindo os seus pertences;
+a) Cavar, esburacar, cravar quaisquer objectos ou danificá-la de qualquer modo, incluindo os seus pertences, designadamente equipamentos de sinalização e segurança;
 
-b) Apoiar ou prender quaisquer objectos às placas de sinalização e resguardo do trânsito, balizas, marcas e árvores;
+b) Apoiar ou prender quaisquer objectos às estruturas, equipamentos e espécies arbóreas existentes;
 
 c) Cortar, mutilar, destruir ou de qualquer modo danificar árvores, arbustos e demais vegetação das vias;
 
@@ -20,11 +20,11 @@ h) Lançar ou conduzir nas suas proximidades, em valas ou canos, águas pluviais
 
 i) Obstruir as valetas ou impedir, de qualquer forma, o livre escoamento das águas;
 
-j) Ter nas paredes exteriores dos andares térreos ou dos muros de vedação, sempre que possam estorvar o trânsito, quaisquer objectos que fiquem salientes sobre a estrada em relação ao plano da parede ou muro e que, de qualquer modo, possam estorvar o livre trânsito de pessoas e veículos;
+j) Ter nas paredes exteriores dos imóveis ou nos muros de vedação quaisquer objectos ou construções que fiquem salientes sobre a via em relação ao plano da parede ou muro e que, de qualquer modo, possam estorvar a circulação de pessoas e veículos;
 
 k) Ter sem resguardo, sobre qualquer local sobranceiro à via, vasos, caixotes ou outros objectos que possam constituir perigo ou incómodo para os transeuntes;
 
-l) Assentar sem licença quaisquer construções ou abrigos móveis, postes, balanças ou outros equipamentos de medição, alfaias agrícolas e, bem assim, estabelecer à superfície, no ar ou no subsolo, tubos, fios, depósitos ou outras instalações;
+l) Acampar e assentar sem licença quaisquer construções ou abrigos móveis, postes, balanças ou outros equipamentos de medição, equipamentos de ordenha e alfaias agrícolas e, bem assim, estabelecer à superfície, no ar ou no subsolo tubos, fios, depósitos ou outras instalações;
 
 m) Lançar garrafas e outras taras perdidas, bem como abandonar, deixar ou depositar sacos, papéis ou outros elementos poluidores;
 
@@ -36,12 +36,14 @@ o) De um modo geral, fazer das vias usos prejudiciais àqueles a que estão dest
 
 3 - Cabe aos serviços responsáveis a remoção de detritos, resíduos ou lixos lançados ou caídos nas vias por motivo de carga ou descarga de veículos ou provenientes de qualquer outra causa, sem prejuízo das sanções que se mostrem aplicáveis.
 
-4 - Qualquer animal solto na zona da via ou qualquer objecto aí deixado com demora, sem ser em acto de carga, descarga ou condução, ter-se-á como perdido e será removido pela entidade competente em relação à via, que lavrará auto da ocorrência e, no caso de animais deambulantes, o depositará em local adequado, sob jurisdição do município onde essa via se situar.
+4 - Qualquer animal solto na zona da via ou qualquer objecto aí deixado, sem ser em acto de carga, descarga ou condução, ter-se-á como perdido e será removido pela entidade competente em relação à via, que lavrará auto da ocorrência.
 
-5 - A proibição estabelecida na alínea h) do n.º 1 não impede os proprietários ou utilizadores de prédios confinantes de dirigirem para as vias as águas pluviais quando a configuração natural do terreno o imponha, devendo, porém, conduzi-las, através de canos, regos ou valas, para os escoamentos mais próximos.
+5 - Os animais removidos são depositados em local adequado, sob jurisdição do município onde a via se situa, com excepção de animais bovinos, caprinos, ovinos, suínos e equídeos, que serão depositados em local a definir por portaria do membro do Governo Regional competente em matéria pecuária.
 
-6 - A proibição estabelecida na alínea l) do n.º 1 não impede que, nos caminhos agrícolas, nos caminhos florestais e nos caminhos rurais, desde que não exista possibilidade de utilização do próprio prédio, possam assentar-se alfaias ou outros equipamentos agrícolas, desde que não se restrinja a livre circulação do trânsito, se trate de zona com visibilidade e o assentamento não ultrapasse o período mínimo indispensável à realização da operação que o motivou.
+6 - A proibição estabelecida na alínea h) do n.º 1 não impede os proprietários ou utilizadores de prédios confinantes de dirigirem para as vias as águas pluviais quando a configuração natural do terreno o imponha, devendo, porém, conduzi-las, através de canos, regos ou valas, para os escoamentos mais próximos.
 
-7 - O Governo Regional colaborará com os municípios que não disponham de estruturas de acolhimento de animais deambulantes de grande porte, apoiando a construção desse tipo de equipamentos.
+7 - A proibição estabelecida na alínea l) do n.º 1 não impede que, nos caminhos agrícolas, nos caminhos florestais e nos caminhos rurais, desde que não exista possibilidade de utilização do próprio prédio, possam assentar-se alfaias ou outros equipamentos agrícolas, desde que não se restrinja a livre circulação do trânsito, se trate de zona com visibilidade e o assentamento não ultrapasse o período mínimo indispensável à realização da operação que o motivou.
 
-8 - A fiscalização dos actos previstos nos n.os 2 a 6 do presente artigo é da responsabilidade da entidade competente pela gestão da via.
+8 - A fiscalização dos actos previstos nos n.os 2 a 7 do presente artigo é da responsabilidade da entidade competente pela gestão da via.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13

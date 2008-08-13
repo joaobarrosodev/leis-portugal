@@ -1,3 +1,5 @@
-###### Artigo 29.º — Faixas de circulação
+###### Artigo 29.º — Segurança
 
-Sempre que as exigências da circulação o aconselhem e a largura da plataforma das vias o permitam, devem ser demarcadas faixas de circulação para separação do respectivo trânsito.
+As vias das diferentes redes viárias devem possuir os equipamentos de sinalização, protecção, balizagem e segurança que, consoante o tráfego a que se destinam, respeitem as normas em vigor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13

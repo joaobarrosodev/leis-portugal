@@ -12,10 +12,12 @@ d) A realização de quaisquer obras, trabalhos ou actividades que violem as ser
 
 e) A realização de quaisquer obras, trabalhos ou actividades sem as autorizações ou licenças da entidade competente em relação à via previstas no presente diploma, ou em desacordo com os seus termos.
 
-2 - As contra-ordenações previstas no número anterior são punidas com coima de (euro) 50 a (euro) 1000, tratando-se de pessoa singular, ou até (euro) 2000, no caso de pessoa colectiva.
+2 - As contra-ordenações previstas no número anterior são punidas com coima de (euro) 100 a (euro) 2000, tratando-se de pessoa singular, ou até (euro) 4000, no caso de pessoa colectiva.
 
 3 - Quando a gravidade da infracção o justifique, as contra-ordenações previstas no presente artigo podem ainda ser punidas com a aplicação da sanção acessória de apreensão de objectos utilizados pertencentes ao agente infractor.
 
 4 - A tentativa e a negligência são puníveis.
 
 5 - A competência para determinar a instauração dos processos de contra-ordenação para designar o instrutor e para aplicar as coimas pertence à entidade competente em relação à via.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13

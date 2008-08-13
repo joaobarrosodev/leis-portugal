@@ -5,3 +5,7 @@
 2 - A indemnização referida no número anterior nunca será inferior ao valor ou custo efectivo do bem destruído, danificado ou sujo e dos trabalhos necessários à sua reposição e limpeza, sem prejuízo da coima aplicável, mas poderá ser substituída por prestação em espécie, desde que se assegure a realização dos fins em vista com a primeira.
 
 3 - A prestação em espécie pode ser efectuada sob caução, sendo os trabalhos de reposição da situação anterior e de limpeza fiscalizados pela entidade responsável pela gestão da via.
+
+4 - São igualmente indemnizáveis os custos efectivos com a remoção, depósito e abate dos animais encontrados soltos na zona da via, bem como os custos efectivos com a remoção, depósito e destruição de objectos deixados na via.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13

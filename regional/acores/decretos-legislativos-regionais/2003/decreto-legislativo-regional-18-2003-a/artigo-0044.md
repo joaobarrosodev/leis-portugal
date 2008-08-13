@@ -2,7 +2,7 @@
 
 Os proprietários, usufrutuários, arrendatários ou utilizadores efectivos dos prédios confinantes com as vias a que se refere o presente diploma são obrigados a:
 
-a) Cortar as árvores e beneficiar ou demolir, total ou parcialmente, os imóveis, muros e outras construções que ameacem queda ou desabamento sobre a via;
+a) Cortar as árvores e conservar ou demolir, total ou parcialmente, os imóveis, muros e outras construções que ameacem queda ou desabamento sobre a via;
 
 b) Remover da zona da via todas as árvores, entulhos ou materiais que a obstruírem por efeitos de queda, desabamento ou qualquer demolição;
 
@@ -15,3 +15,5 @@ e) Cortar na sua extremidade superior os silvados, balsas, canas e outros arbust
 f) Remover de imediato os troncos, ramos e folhas caídos sobre as vias ou talude respectivo por motivo da execução do disposto nas alíneas c), d) e e);
 
 g) Facilitar o escoamento das águas para os seus prédios, permitindo a instalação e manutenção de sistemas de drenagem.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13

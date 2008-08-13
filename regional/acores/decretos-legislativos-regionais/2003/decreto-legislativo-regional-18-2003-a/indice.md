@@ -14,9 +14,17 @@
 
 [Artigo 5.º — Características das vias](artigo-0005.md)
 
-### Capítulo II — Categorias
+### Capítulo II — Classificação e características das vias
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
 
 #### Secção I — Rede regional
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
+##### Subsecção I — Classificação estrutural
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
 
 [Artigo 6.º — Categorias das vias](artigo-0006.md)
 
@@ -24,7 +32,21 @@
 
 [Artigo 8.º — Estradas regionais secundárias](artigo-0008.md)
 
+##### Subsecção II — Classificação funcional
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
 [Artigo 9.º — Eixos rodoviários](artigo-0009.md)
+
+[Artigo 9.º-A — Classificação](artigo-0009-a.md)
+
+[Artigo 9.º-B — Vias rápidas](artigo-0009-b.md)
+
+[Artigo 9.º-C — Vias expresso](artigo-0009-c.md)
+
+[Artigo 9.º-D — Vias regulares](artigo-0009-d.md)
+
+[Artigo 9.º-E — Eixo rodoviário](artigo-0009-e.md)
 
 #### Secção II — Rede municipal
 
@@ -56,6 +78,16 @@
 
 [Artigo 21.º — Caminhos agrícolas secundários](artigo-0021.md)
 
+#### Secção V — Características técnicas das vias
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
+[Artigo 21.º-A — Vias da rede regional](artigo-0021-a.md)
+
+[Artigo 21.º-B — Vias da rede municipal](artigo-0021-b.md)
+
+[Artigo 21.º-C — Vias das redes rural/florestal e agrícola](artigo-0021-c.md)
+
 ### Capítulo III — Tratamento e gestão das vias
 
 #### Secção I — Áreas de jurisdição
@@ -70,19 +102,23 @@
 
 #### Secção II — Demarcação
 
-[Artigo 26.º — Medição](artigo-0026.md)
+[Artigo 26.º — Demarcação](artigo-0026.md)
 
-[Artigo 27.º — Sobreposição de vias](artigo-0027.md)
+[Artigo 27.º — Sobreposição de redes viárias](artigo-0027.md)
 
-[Artigo 28.º — Condições de demarcação](artigo-0028.md)
+[Artigo 28.º — Demarcação](artigo-0028.md)
 
-#### Secção III — Condições de circulação
+#### Secção III — Condições de circulação e segurança
 
-[Artigo 29.º — Faixas de circulação](artigo-0029.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
 
-[Artigo 30.º — Segurança](artigo-0030.md)
+[Artigo 29.º — Segurança](artigo-0029.md)
 
-#### Secção IV — Arborização
+[Artigo 30.º — Intersecções](artigo-0030.md)
+
+#### Secção IV — Integração paisagística das vias
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
 
 [Artigo 31.º — Princípio geral](artigo-0031.md)
 
@@ -128,11 +164,49 @@
 
 [Artigo 48.º — Sobreposição de regimes](artigo-0048.md)
 
+[Artigo 48.º-A — Zona de visibilidade](artigo-0048-a.md)
+
+##### Subsecção I — Servidões da rede regional
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
+[Artigo 48.º-B — Regime de servidão](artigo-0048-b.md)
+
+[Artigo 48.º-C — Excepções](artigo-0048-c.md)
+
+[Artigo 48.º-D — Permissões](artigo-0048-d.md)
+
+[Artigo 48.º-E — Área para passeio e estacionamento colectivo](artigo-0048-e.md)
+
+##### Subsecção II — Servidões da rede municipal
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
+[Artigo 48.º-F — Regime de servidão](artigo-0048-f.md)
+
+[Artigo 48.º-G — Excepções](artigo-0048-g.md)
+
+[Artigo 48.º-H — Permissões](artigo-0048-h.md)
+
+[Artigo 48.º-I — Área para passeio e estacionamento colectivo](artigo-0048-i.md)
+
+[Artigo 48.º-J — Vedações](artigo-0048-j.md)
+
+##### Subsecção III — Servidões das redes agrícola e rural/florestal
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 39/2008/A - Diário da República n.º 155/2008, Série I de 2008-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/39-2008-455655), em vigor a partir de 2008-08-13
+
+[Artigo 48.º-L — Regime de servidão](artigo-0048-l.md)
+
+[Artigo 48.º-M — Permissões](artigo-0048-m.md)
+
 ### Capítulo V — Aprovações, autorizações e licenças
+
+[Artigo 49.º — Regime geral](artigo-0049.md)
 
 #### Secção I — Vias da rede regional
 
-[Artigo 50.º — Requisitos dos actos de autorização](artigo-0050.md)
+[Artigo 50.º — Actos de permissão](artigo-0050.md)
 
 [Artigo 51.º — Requisitos gerais](artigo-0051.md)
 
@@ -186,6 +260,12 @@
 
 [Artigo 71.º — Norma extensiva](artigo-0071.md)
 
-[Artigo 72.º — Regulamentação](artigo-0072.md)
+[Artigo 72.º — Classificação de vias e áreas de serviço](artigo-0072.md)
+
+[Artigo 72.º-A — Transferência de vias](artigo-0072-a.md)
+
+[Artigo 72.º-B — Norma transitória](artigo-0072-b.md)
 
 [Artigo 73.º — Produção de efeitos](artigo-0073.md)
+
+[Assinatura](assinatura.md)
