@@ -1,0 +1,3 @@
+###### Artigo 46.º — Integração das funcionalidades técnicas da Rede de Consulta Schengen
+
+O mecanismo de consulta referido no artigo 16.º substitui a Rede de Consulta Schengen a partir da data a determinar nos termos do n.º 3 do artigo 49.º, quando todos os Estados-Membros que utilizem a Rede de Consulta Schengen à data de entrada em vigor do presente regulamento tiverem notificado as disposições jurídicas e técnicas para utilização do VIS para efeitos de consulta, entre as autoridades centrais responsáveis em matéria de vistos, dos pedidos de visto nos termos do n.º 2 do artigo 17.º da Convenção Schengen.
