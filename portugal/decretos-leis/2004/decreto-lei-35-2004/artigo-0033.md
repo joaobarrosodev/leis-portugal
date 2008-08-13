@@ -1,26 +1,26 @@
 ###### Artigo 33.º — Contra-ordenações e coimas
 
-1 - De acordo com o disposto no presente diploma, constituem contra-ordenações muito graves:
+1 - De acordo com o disposto no presente decreto-lei, constituem contra-ordenações muito graves:
 
 a) O exercício das actividades proibidas previstas no artigo 5.º;
 
-b) A prestação de serviços de segurança sem o necessário alvará ou licença;
+b) A não existência de director de segurança, quando obrigatório;
 
-c) O exercício de funções de vigilância por indivíduos que não sejam titulares de cartão profissional;
+c) O não cumprimento do preceituado no artigo 12.º;
 
-d) A não existência de director de segurança, quando obrigatório;
+d) O não cumprimento dos deveres previstos no artigo 17.º e na alínea a) do n.º 1 do artigo 18.º;
 
-e) O não cumprimento do preceituado no artigo 12.º;
+e) O porte de arma em serviço sem autorização da entidade patronal;
 
-f) O não cumprimento dos deveres previstos no artigo 17.º e na alínea a) do n.º 1 do artigo 18.º;
+f)  A utilização de meios materiais ou técnicos susceptíveis de causar danos à vida ou à integridade física;
 
-g) O porte de arma em serviço sem autorização da entidade patronal;
+g) O não cumprimento do preceituado no n.º 2 do artigo 13.º;
 
-h) A utilização de meios materiais ou técnicos susceptíveis de causar danos à vida ou à integridade física;
+h) Manter ao serviço pessoal de vigilância que não satisfaça os requisitos previstos no artigo 8.º;
 
-i) O não cumprimento do preceituado no n.º 2 do artigo 13.º;
+i) O incumprimento dos requisitos exigidos aos veículos afectos ao transporte de valores;
 
-j) Manter ao serviço pessoal de vigilância que não satisfaça os requisitos previstos no artigo 8.º
+j) O incumprimento dos requisitos exigidos para o transporte de valores igual ou superior a (euro) 10 000.
 
 2 - São graves as seguintes contra-ordenações:
 
@@ -30,7 +30,9 @@ b) O não cumprimento dos deveres especiais previstos nas alíneas b) a g) e i) 
 
 c) O não cumprimento do preceituado no n.º 3 do artigo 13.º;
 
-d) A utilização de canídeos em infracção ao preceituado no artigo 15.º
+d) A utilização de canídeos em infracção ao preceituado no artigo 15.º;
+
+e) O incumprimento dos requisitos exigidos para o transporte de valores inferior a (euro) 10 000.
 
 3 - São contra-ordenações leves:
 
@@ -63,3 +65,5 @@ c) De (euro) 400 a (euro) 2000, no caso das contra-ordenações muito graves.
 8 - A tentativa e a negligência são puníveis.
 
 9 - Nos casos de cumplicidade e de tentativa, bem como nas demais situações em que houver lugar à atenuação especial da sanção, os limites máximo e mínimo da coima são reduzidos para metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13

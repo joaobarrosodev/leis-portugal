@@ -22,7 +22,7 @@ h) Dois representantes das associações representativas do pessoal de vigilânc
 
 3 - Atendendo à matéria objecto de consulta, podem ainda ser convocados, como membros não permanentes:
 
-a) Um representante do Conselho Nacional contra a Violência no Desporto;
+a) Um representante do Conselho para a Ética e Segurança no Desporto;
 
 b) Um representante do Banco de Portugal;
 
@@ -33,3 +33,5 @@ c) Um representante das entidades previstas no n.º 3 do artigo 4.º
 5 - Os membros do CSP referidos nas alíneas g) e h) do n.º 2 e na alínea c) do n.º 3 são designados pelo Ministro da Administração Interna, mediante proposta das entidades nele representadas.
 
 6 - A Secretaria-Geral do Ministério da Administração Interna presta o apoio técnico e administrativo necessário ao funcionamento do CSP.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13

@@ -12,6 +12,8 @@ c) (euro) 250000, se prestarem algum dos serviços previstos na alínea d) do n.
 
 3 - O disposto nos números anteriores não se aplica:
 
-a) Às entidades estabelecidas noutro Estado membro da União Europeia, legalmente autorizadas e habilitadas para exercer a actividade de segurança privada nesse Estado, que pretendam exercer a sua actividade em Portugal de forma contínua e duradoura e que detenham neste país delegação, sucursal ou qualquer outra forma de estabelecimento secundário;
+a)  Às entidades, pessoas singulares ou colectivas, estabelecidas noutro Estado membro da União Europeia, legalmente autorizadas e habilitadas para exercer a actividade de segurança privada nesse Estado, que pretendam exercer a sua actividade em Portugal de forma contínua e duradoura e que detenham neste país delegação, sucursal ou qualquer outra forma de estabelecimento secundário;
 
-b) Às entidades estabelecidas noutro Estado membro da União Europeia, legalmente autorizadas e habilitadas para exercer a actividade de segurança privada nesse Estado, que pretendam exercer a sua actividade em Portugal de forma temporária e não duradoura ao abrigo da liberdade de prestação de serviços.
+b) Às entidades, pessoas singulares ou colectivas, estabelecidas noutro Estado membro da União Europeia, legalmente autorizadas e habilitadas para exercer a actividade de segurança privada nesse Estado, que pretendam exercer a sua actividade em Portugal de forma temporária e não duradoura ao abrigo da liberdade de prestação de serviços.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 198/2005 - Diário da República n.º 216/2005, Série I-A de 2005-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-2005-584642), produz efeitos a partir de 2004-03-22

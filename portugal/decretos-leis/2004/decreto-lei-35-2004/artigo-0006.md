@@ -12,10 +12,14 @@ c) Efectuar o transporte, o tratamento e a distribuição de valores;
 
 d) Operar as centrais de recepção e monitorização de alarme.
 
-3 - A função de protecção pessoal é desempenhada por vigilantes especializados e compreende o acompanhamento de pessoas para a sua defesa e protecção.
+3 -  As diversas categorias de vigilantes de segurança privada, designadamente coordenador de segurança, segurança, porteiro, entre outros, o seu modelo de cartão identificativo, funções, meios, formação e outros requisitos necessários, bem como as taxas respectivas, são definidas por portaria do membro do Governo responsável pela área da administração interna.
 
-4 - Os assistentes de recinto desportivo são vigilantes especializados que desempenham funções de segurança e protecção de pessoas e bens em recintos desportivos e anéis de segurança, nos termos previstos em portaria do Ministro da Administração Interna e do membro do Governo que tutela a área do desporto.
+4 - A função de protecção pessoal é desempenhada por vigilantes especializados e compreende o acompanhamento de pessoas para a sua defesa e protecção.
 
-5 - Os assistentes de recinto desportivo, no controlo de acesso aos recintos desportivos, podem efectuar revistas pessoais de prevenção e segurança com o estrito objectivo de impedir a entrada de objectos e substâncias proibidas ou susceptíveis de gerar ou possibilitar actos de violência.
+5 - Os assistentes de recinto desportivo são vigilantes especializados que desempenham funções de segurança e protecção de pessoas e bens em recintos desportivos e anéis de segurança, nos termos previstos em portaria do Ministro da Administração Interna e do membro do Governo que tutela a área do desporto.
 
-6 - A faculdade prevista no número anterior estende-se ao pessoal de vigilância no controlo de acesso a instalações aeroportuárias, bem como a outros locais de acesso vedado ou condicionado ao público, sendo que, neste caso, sempre a título excepcional, mediante autorização expressa do Ministro da Administração Interna e por um período delimitado no tempo.
+6 - Os assistentes de recinto desportivo, no controlo de acesso aos recintos desportivos, podem efectuar revistas pessoais de prevenção e segurança com o estrito objectivo de impedir a entrada de objectos e substâncias proibidas ou susceptíveis de gerar ou possibilitar actos de violência, podendo, para o efeito, recorrer ao uso de raquetes de detecção de metais e de explosivos.
+
+7 - Mediante autorização expressa do membro do Governo responsável pela área da administração interna e por um período delimitado no tempo, o pessoal de vigilância devidamente qualificado para o exercício de funções de controlo de acesso a instalações aeroportuárias e portuárias, bem como a outros locais de acesso vedado ou condicionado ao público que justifiquem protecção reforçada, podem efectuar revistas pessoais e buscas de prevenção e segurança, utilizando meios técnicos adequados, designadamente raquetes de detecção de metais e de explosivos, bem como equipamentos de inspecção não intrusiva de bagagem, com o estrito objectivo de detectar e impedir a entrada de pessoas ou objectos proibidos e substâncias proibidas ou susceptíveis de gerar ou possibilitar actos que ponham em causa a segurança de pessoas e bens.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13

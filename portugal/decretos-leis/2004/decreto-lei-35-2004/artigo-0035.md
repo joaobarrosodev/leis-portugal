@@ -11,3 +11,5 @@
 5 - Na execução para a cobrança da coima, responde por esta a caução prestada nos termos previstos no presente diploma.
 
 6 - Na Secretaria-Geral do Ministério da Administração Interna, é mantido, em registo próprio, o cadastro de cada entidade a que foram aplicadas sanções previstas no presente diploma.
+
+> Alterado pelo/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125)

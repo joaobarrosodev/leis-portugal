@@ -84,6 +84,18 @@
 
 ### Capítulo VI — Disposições sancionatórias
 
+#### Secção i — Crimes
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13
+
+[Artigo 32.º-A — Exercício ilícito da actividade de segurança privada](artigo-0032-a.md)
+
+[Artigo 32.º-B — Responsabilidade criminal das pessoas colectivas e equiparadas](artigo-0032-b.md)
+
+#### Secção ii — Contra-ordenações
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 38/2008 - Diário da República n.º 153/2008, Série I de 2008-08-08](https://diariodarepublica.pt/dr/detalhe/lei/38-2008-455125), em vigor a partir de 2008-08-13
+
 [Artigo 33.º — Contra-ordenações e coimas](artigo-0033.md)
 
 [Artigo 34.º — Sanções acessórias](artigo-0034.md)
@@ -99,3 +111,5 @@
 [Artigo 38.º — Norma transitória](artigo-0038.md)
 
 [Artigo 39.º — Entrada em vigor](artigo-0039.md)
+
+[Assinatura](assinatura.md)
