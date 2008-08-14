@@ -1,0 +1,16 @@
+# Decreto Legislativo Regional n.º 34/2008/M
+
+Adapta à Região Autónoma da Madeira o Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29
+
+- Identificador: `pt:dre:455621:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-legislativo-regional/2008-61725773)
+- Registo no leis-portugal: `data/regional/madeira/decretos-legislativos-regionais/2008/decreto-legislativo-regional-34-2008-m.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-08-14 | Decreto Legislativo Regional n.º 34/2008/M |
