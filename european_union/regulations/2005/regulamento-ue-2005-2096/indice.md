@@ -126,14 +126,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 10.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0002)) JO L 96 de 31.03.2004, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0002)) JO L 96 de 31.03.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0003)) COM (2004) 473, ainda não publicada no Jornal Oficial.
+> ([^3^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0003)) COM (2004) 473, ainda não publicada no Jornal Oficial.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0004)) JO L 319 de 12.12.1994, p. 14.
+> ([^4^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0004)) JO L 319 de 12.12.1994, p. 14.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0005)) JO L 167 de 4.7.2003, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0005)) JO L 167 de 4.7.2003, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2cfa97a3-2716-4bd4-b6f2-7a45bbe79f6e.0017.03/DOC_1#src.E0007)) JO L 141 de 31.5.2008, p. 5.
+> ([^6^](http://publications.europa.eu/resource/cellar/fbfae13f-5d78-413c-ab11-b763889f8e96.0017.03/DOC_1#src.E0007)) JO L 141 de 31.5.2008, p. 5.
