@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Alteração ao Regulamento do Registo de Automóveis
 
-Os artigos 9.º, 11.º, 25.º, 40.º, 43.º, 47.º e 55.º do Regulamento do Registo de Automóveis, aprovado pelo Decreto n.º 55/75, de 12 de Fevereiro, com as alterações introduzidas pelo Decreto Regulamentar n.º 36/82, de 22 de Junho, pelo Decreto n.º 130/82, de 27 de Novembro, e pelos Decretos-Leis n.os 226/84, de 6 de Julho, 323/2001, de 17 de Dezembro, 178-A/2005, de 28 de Outubro, e 85/2006, de 23 de Maio, passam a ter a seguinte redacção:
+Os artigos 9, 11.º, 25.º, 40.º, 43.º, 47.º e 55.º do Regulamento do Registo de Automóveis, aprovado pelo Decreto-Lei n.º 55/75, de 12 de Fevereiro, com as alterações introduzidas pelo Decreto Regulamentar n.º 36/82, de 22 de Junho, pelo Decreto n.º 130/82, de 27 de Novembro, e pelos Decretos-Leis n.os 226/84, de 6 de Julho, 323/2001, de 17 de Dezembro, 178-A/2005, de 28 de Outubro, e 85/2006, de 23 de Maio, passam a ter a seguinte redacção:
 
 «Artigo 9.º
 
@@ -76,9 +76,11 @@ Registos sobre matrículas canceladas
 
 1 - O cancelamento da matrícula, desde que comunicado pela entidade competente para tal acto, determina o cancelamento oficioso do registo de propriedade em vigor sobre o veículo, se sobre este não se encontrarem em vigor registos de ónus ou encargos.
 
-2 - (Anterior n.º 1.)
+2 - A comunicação referida no número anterior é dispensada sempre que a conservatória tiver acesso por via electrónica a toda a informação necessária à verificação do cancelamento de matrícula, nos termos a definir por despacho do presidente do Instituto dos Registos e do Notariado, I. P.
 
-3 - (Anterior n.º 2.)
+3 - A reposição ou renovação de matrícula anteriormente cancelada, no caso de haver mudança de proprietário do veículo, dá lugar a novo registo de propriedade.
+
+4 - O registo de propriedade do veículo nas condições a que se refere o número anterior é equiparado ao registo inicial.'
 
 Artigo 55.º
 
@@ -87,3 +89,5 @@ Artigo 55.º
 1 - As certidões e as cópias não certificadas podem ser emitidas por via electrónica, por telecópia ou em suporte de papel, nos termos fixados em despacho do presidente do Instituto dos Registos e do Notariado, I. P.
 
 2 - Faz, igualmente, prova para todos os efeitos legais e perante qualquer autoridade pública ou entidade privada a disponibilização da informação constante da certidão em sítio da Internet, em temos a definir por portaria do membro do Governo responsável pela área da justiça.»
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 39/2008 - Diário da República n.º 154/2008, Série I de 2008-08-11](https://diariodarepublica.pt/dr/detalhe/lei/39-2008-455629), em vigor a partir de 2008-08-16

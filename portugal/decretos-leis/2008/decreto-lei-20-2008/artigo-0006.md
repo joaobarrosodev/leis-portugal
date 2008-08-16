@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Disposição transitória
 
-1 - Aos casos de propriedade de veículos adquirida por contrato verbal de compra e venda antes de 31 de Outubro de 2005 e ainda não registada, é aplicável o disposto nos números seguintes.
+1 - Aos casos de propriedade de veículos adquirida por contrato verbal de compra e venda antes de 31 de Janeiro de 2008 e ainda não registada é aplicável o disposto nos números seguintes.
 
 2 - Sem prejuízo do disposto no número seguinte, o registo do facto previsto no número anterior pode ser pedido pelo comprador ou pelo vendedor, com base em documentos que indiciem a efectiva transmissão do veículo, a definir por despacho do presidente do Instituto dos Registos e do Notariado, I. P.
 
@@ -14,4 +14,6 @@
 
 7 - Pelo registo previsto no presente artigo é devido o emolumento de (euro) 10, se aquele respeitar a ciclomotor ou motociclo, triciclo ou quadriciclo com cilindrada não superior a 50 cm3, ou de (euro) 20, se o registo respeitar a qualquer outro veículo.
 
-8 - O regime previsto no presente artigo produz efeitos a partir de 1 de Janeiro de 2008 e é aplicável até 31 de Dezembro de 2008.
+8 - O regime previsto no presente artigo produz efeitos a partir de 1 de Janeiro de 2008 e é aplicável até 31 de Dezembro de 2009.
+
+> Alterado pelo/a Artigo único do/a [Lei n.º 39/2008 - Diário da República n.º 154/2008, Série I de 2008-08-11](https://diariodarepublica.pt/dr/detalhe/lei/39-2008-455629), em vigor a partir de 2008-08-16
