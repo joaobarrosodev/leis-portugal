@@ -113,7 +113,7 @@
 | Clorudrato de denaverina | Bovinos |  |
 | Detomidina | Bovinos, equídeos | Para utilizações terapêuticas apenas |
 | [▼M112](http://publications.europa.eu/resource/celex/32004R1101) |  |  |
-| Diclazuril | Todos os ruminantes [(^2^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0050) Suínos [(^2^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0050) |  |
+| Diclazuril | Todos os ruminantes [(^2^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0050) Suínos [(^2^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0050) |  |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
 | Dietilftalato | Todas as espécies destinadas à produção de alimentos |  |
 | Éter monoetílico de dietilenoglicol | Bovinos, suínos |  |
@@ -295,7 +295,7 @@
 | Salicilato de metilo | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | Exclusivamente para uso tópico |
 | Acido salicílico | Todas as espécies destinadas à produção de alimentos, à excepção de peixes | Exclusivamente para uso tópico |
 | [▼M115](http://publications.europa.eu/resource/celex/32004R1875) |  |  |
-| Salicilato de sódio | Bovinos, suínos [(^3^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0051) |  |
+| Salicilato de sódio | Bovinos, suínos [(^3^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0051) |  |
 | [▼M74](http://publications.europa.eu/resource/celex/32000R1286) |  |  |
 | Aspartato de zinco | Todas as espécies destinadas à produção de alimentos |  |
 | [▼M75](http://publications.europa.eu/resource/celex/32000R1295) |  |  |
@@ -314,7 +314,7 @@
 | [▼M83](http://publications.europa.eu/resource/celex/32001R0807) |  |  |
 | Ácidos alquil benzenossulfónicos lineares com cadeia alquilica compreendida entre C9 e C13, contendo menos do que 2,5 % de cadeias maiores do que C13 | Bovinos | Esclusivamente para uso tópico |
 | [▼M117](http://publications.europa.eu/resource/celex/32005R0075) |  |  |
-|  | Ovinos [(^5^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0053) |  |
+|  | Ovinos [(^5^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0053) |  |
 | [▼M86](http://publications.europa.eu/resource/celex/32001R1478) |  |  |
 | Amprólio | Aves de capoeira | Apenas para utlização oral |
 | Ácido tiludrónico, sal disódico | Equídeos | Exclusivametne por via endovenosa |
@@ -326,10 +326,10 @@
 | Lurilsulfato de amónio | Todas as espécies destinadas a produção de alimentos |  |
 | Bronopol | Pescado |  |
 | Pantotenato de cálcio | Todas as espécies destinadas a produção de alimentos |  |
-| [▼M95](http://publications.europa.eu/resource/celex/32002R0868) |  |  |
+| [▼M94](http://publications.europa.eu/resource/celex/32002R0868) |  |  |
 | Alantoína | Todas as espécies destinadas a produção de alimentos | Exclusivamente para uso tópico |
 | Benzocaína | Salmonídeos |  |
-| [▼M94](http://publications.europa.eu/resource/celex/32002R0869) |  |  |
+| [▼M95](http://publications.europa.eu/resource/celex/32002R0869) |  |  |
 | Dexpantenol | Todas as espécies destinadas a produção de alimentos |  |
 | [▼M97](http://publications.europa.eu/resource/celex/32002R1530) |  |  |
 | Azagli-nafarelina | Salmonídeos | Não utilizar em peixes produtores de ovos para consumo humano |
@@ -342,9 +342,9 @@
 | [▼M100](http://publications.europa.eu/resource/celex/32003R0061) |  |  |
 | Triclormetiazida | Todos os mamíferos produtores de alimentos |  |
 | [▼M107](http://publications.europa.eu/resource/celex/32003R1873) |  |  |
-| Progesterona [(^1^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0049) | Bovina, ovina, caprina, equina (fêmeas) |  |
+| Progesterona [(^1^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0049) | Bovina, ovina, caprina, equina (fêmeas) |  |
 | [▼M116](http://publications.europa.eu/resource/celex/32004R2232) |  |  |
-| Dipropionato de beclometasona | Equídeos [(^4^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0052) |  |
+| Dipropionato de beclometasona | Equídeos [(^4^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0052) |  |
 | Cloprostenol | Caprinos |  |
 | R-Cloprostenol | Caprinos |  |
 | Sesquioleato de sorbitano | Todas as espécies destinadas à produção de alimentos |  |
@@ -615,6 +615,8 @@
 | *Menthae piperitae aetheroleum* | Todas as espécies destinadas à produção de alimentos |  |
 | *Millefolii herba* | Todas as espécies destinadas à produção de alimentos |  |
 | *Myristicae aetheroleum* | Todas as espécies destinadas à produção de alimentos | Unicamente para utilização em animais recém-nascidos |
+| [▼M140](http://publications.europa.eu/resource/celex/32008R0542) |  |  |
+| Lectina extraída do feijão comum *(Phaseolus vulgaris)* | Suínos | Apenas para utilização oral |
 | [▼M125](http://publications.europa.eu/resource/celex/32006R0006) |  |  |
 | *Piceae turiones recentes extractum* | Todas as espécies destinadas à produção de alimentos | Exclusivamente para uso oral |
 | [▼M58](http://publications.europa.eu/resource/celex/31999R0508) |  |  |
@@ -655,5 +657,5 @@
 
 | Substância(s) farmacologicamente activa(s) | Espécie animal | Observações |
 | --- | --- | --- |
-| Carprofeno | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/0fc47ceb-5c19-47f2-b4c2-c40f4e9fe302.0017.03/DOC_1#E0054) |  |
+| Carprofeno | Bovinos [(^1^)](http://publications.europa.eu/resource/cellar/9e6e6b4f-8077-4a1a-b971-8117f56e8bbb.0017.03/DOC_1#E0054) |  |
 | (^1^)Apenas para leite de bovino. |  |  |
