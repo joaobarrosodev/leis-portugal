@@ -1,5 +1,13 @@
-###### Artigo 27º
+###### Artigo 27.º
 
-1. Os dados das categorias a) a d) do artigo 24º serão incluídos no SIA unicamente para efeitos de observação e relato, de vigilância discreta ou de controlos específicos.
+1. Os dados pessoais abrangidos pelas categorias referidas no artigo 24.º são incluídos no SIA unicamente para efeitos das acções propostas seguintes:
 
-2. Para efeitos das acções referidas no nº 1, os dados pessoais abrangidos por qualquer das categorias a) a d) do artigo 24º apenas podem ser incluídos no SIA se, especialmente com base em anteriores actividades ilegais, existirem indícios concretos que levem a crer que a pessoa em questão efectuou, está a efectuar ou virá a efectuar operações contrárias às regulamentações aduaneira ou agrícola que se revistam de particular interesse no plano comunitário.
+a) Observação e relato;
+
+b) Vigilância discreta;
+
+c) Controlos específicos; e
+
+d) Análise operacional.
+
+2. Os dados pessoais abrangidos pelas categorias referidas no artigo 24.º só podem ser inseridos no SIA se, nomeadamente com base em actividades ilegais anteriores ou em informações prestadas no âmbito da assistência, existirem indícios concretos de que a pessoa em questão efectuou, está a efectuar ou vai efectuar operações contrárias às regulamentações aduaneira ou agrícola com particular importância a nível comunitário.
