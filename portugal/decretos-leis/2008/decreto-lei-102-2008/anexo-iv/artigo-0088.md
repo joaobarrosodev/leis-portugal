@@ -4,7 +4,7 @@
 
 2 - O imposto liquidado nos termos do número anterior deve ser pago nos locais de cobrança legalmente autorizados, no prazo mencionado na notificação, efectuada nos termos do Código de Procedimento e de Processo Tributário, o qual não pode ser inferior a 90 dias contados desde o seu envio.
 
-3 - Na falta de pagamento no prazo referido no número anterior, é extraída pela Direcção-Geral dos Impostos certidão de dívida, nos termos e para efeitos do disposto no artigo 94.º do Código de Procedimento e de Processo Tributário.
+3 - Na falta de pagamento no prazo referido no número anterior, é extraída pela Direcção-Geral dos Impostos certidão de dívida, nos termos e para efeitos do disposto no artigo 88.º do Código de Procedimento e de Processo Tributário.
 
 4 - A liquidação referida no n.º 1 fica sem efeito nos seguintes casos:
 
@@ -15,3 +15,5 @@ b) Se a liquidação vier a ser corrigida pelo serviço de finanças competente 
 5 - Se o imposto apurado nos termos do n.º 1 ou constante de certidão de dívida a que se refere o n.º 3 tiver sido pago, a respectiva importância é tomada em conta no pagamento das liquidações previstas nas alíneas a) e b) do número anterior.
 
 6 - Relativamente à diferença que resultar da compensação prevista no número anterior, é extraída certidão de dívida nos termos do n.º 5 do artigo 27.º ou creditada a importância correspondente se essa diferença for a favor do sujeito passivo.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 44-A/2008 - Diário da República n.º 156/2008, 1º Suplemento, Série I de 2008-08-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/44-a-2008-495154), em vigor a partir de 2008-08-18
