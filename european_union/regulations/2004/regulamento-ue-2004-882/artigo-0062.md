@@ -1,6 +1,6 @@
 ###### Artigo 62.º — Comité
 
-1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ou, para as matérias essencialmente do sector fitossanitário, pelo Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE do Conselho ([^45^](http://publications.europa.eu/resource/cellar/2139b5e6-f43f-44eb-b7fd-e0b860fff819.0017.03/DOC_1#E0045)).
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ou, para as matérias essencialmente do sector fitossanitário, pelo Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE do Conselho ([^45^](http://publications.europa.eu/resource/cellar/98a3d6c9-35b8-4a84-aeae-5587b04d6ce2.0017.03/DOC_1#E0045)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 
