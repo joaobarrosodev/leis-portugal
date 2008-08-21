@@ -18,16 +18,6 @@
 
 — «conveyancer» autorizado («licensed conveyancer»)
 
-— comandante de navio — navios de mercadorias e de passageiros — sem restrições («first mate — freight/passenger ships — unrestricted»)
-
-— imediato — navios de mercadorias e de passageiros — sem restrições («second mate — freight/passenger ships — unrestricted»)
-
-— oficial de convés — navios de mercadorias e de passageiros — sem restrições («third mate — freight passenger ships unrestricted»)
-
-— chefe de quarto de ponte — navios de mercadorias e de passageiros — sem restrições(«deck officer — freight/passenger ships — unrestricted»)
-
-— chefe de quarto de máquinas de segunda classe — navios de mercadorias e de passageiros — zona de exploração ilimitada («engineer officer — freight/passenger ships — unlimited trading área»)
-
 — técnico de gestão de resíduos autorizado («certified technically competent person in waste management»)
 
 que dão acesso às habilitações reconhecidas como National Vocational Qualifications (NVQs) ou, na Escócia, como Scottish Vocational Qualifications, que se situam nos níveis 3 e 4 do National Framework of Vocational Qualifications do Reino Unido

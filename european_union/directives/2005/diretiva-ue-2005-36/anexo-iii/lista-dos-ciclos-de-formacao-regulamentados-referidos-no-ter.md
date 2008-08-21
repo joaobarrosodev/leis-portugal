@@ -16,7 +16,7 @@ As seguintes formações regulamentadas:
 
 — As formações regulamentadas orientadas para o exercício das profissões de assistente técnico [«technische(r) Assistent(in)»] e assistente comercial [«kaufmännische(r) Assistent(in)»] e das profissões de carácter social («soziale Berufe»), bem como da profissão de professor diplomado de respiração, fala e voz [«staatlich geprüfte(r) Atem-, Sprech- und Stimmlehrer(in)»], com uma duração total mínima de 13 anos, que pressupõem a conclusão do primeiro nível de estudos secundários («mittlerer Bildungsabschluss») e que incluem:
 
-i) pelo menos, três anos ([^29^](http://publications.europa.eu/resource/cellar/f695d3f9-8fb9-499f-8fba-d8ae353efa3a.0017.03/DOC_1#E0029)) de formação profissional numa escola especializada («Fachschule»), sancionada por um exame, eventualmente complementada por um ciclo de especialização de um ou dois anos, sancionado por um exame, ou
+i) pelo menos, três anos ([^29^](http://publications.europa.eu/resource/cellar/694f6d4b-3098-4eb8-a29c-8b2da10a2388.0017.03/DOC_1#E0029)) de formação profissional numa escola especializada («Fachschule»), sancionada por um exame, eventualmente complementada por um ciclo de especialização de um ou dois anos, sancionado por um exame, ou
 
 ii) pelo menos, dois anos e meio de formação numa escola especializada («Fachschule»), sancionada por um exame e complementada por uma prática profissional de, pelo menos, seis meses ou por um estágio profissional de, pelo menos, seis meses num estabelecimento reconhecido, ou
 
