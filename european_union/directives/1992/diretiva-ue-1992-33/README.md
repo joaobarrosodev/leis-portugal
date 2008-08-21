@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-26 | M1 e mais 8 atos |
 | 2006-12-26 | DIRECTIVA 2006/124/CE |
 | 2007-10-30 | DECISÃO DA COMISSÃO de 29 de Outubro de 2007 |
+| 2008-08-21 | leis-portugal (ato por identificar) |
