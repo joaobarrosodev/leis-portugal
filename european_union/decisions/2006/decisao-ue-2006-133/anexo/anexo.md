@@ -2,15 +2,15 @@
 
 **Para efeitos do artigo 2.º, devem ser cumpridas as seguintes condições:**
 
-1. Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas de Portugal que não sejam zonas demarcadas ou para outros Estados-Membros:
+1. Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas de Portugal que não sejam zonas demarcadas, ou para outros Estados-Membros ou países terceiros:
 
-a) Os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE ([^4^](http://publications.europa.eu/resource/cellar/10f22909-e9f5-480f-82a9-3f473701386a.0018.03/DOC_1#E0004)) da Comissão:
+a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/cab24a41-bdcb-4361-be61-942f70183a81.0018.03/DOC_1#E0004)):
 
 — após terem sido oficialmente inspeccionados e considerados isentos de sinais ou sintomas do NMP, e
 
 — se não tiverem sido observados sintomas do NMP no local de produção ou na sua vizinhança imediata desde o início do último ciclo vegetativo completo;
 
-b) A madeira e a casca isolada susceptíveis, com excepção da madeira sob a forma de:
+b) A madeira e casca isolada susceptíveis, com excepção da madeira sob a forma de:
 
 — estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa,
 
@@ -20,17 +20,9 @@ b) A madeira e a casca isolada susceptíveis, com excepção da madeira sob a fo
 
 — esteiras, separadores e suportes,
 
-c) A madeira susceptível sob a forma de estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa será acompanhada do passaporte fitossanitário referido após ter sido submetia a um tratamento adequado por fumigação, de forma a assegurar a isenção de NMP vivos;
+c) A madeira susceptível sob a forma de estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa será acompanhada, se o destino se situar na Comunidade, do passaporte fitossanitário referido na alínea a) do ponto 1, após ter sido submetida a um tratamento adequado por fumigação, de forma a assegurar a ausência de NMP vivos;
 
-d) A madeira susceptível, sob a forma de esteiras, separadores e suportes, incluindo a madeira que não manteve a sua superfície natural arredondada:
-
-— será descascada,
-
-— não apresentará orifícios de larvas com diâmetro superior a 3 milímetros,
-
-— apresentará um teor de humidade, expresso em percentagem de matéria seca aquando da transformação, inferior a 20 %;
-
-e) A madeira susceptível sob a forma de caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga e taipais de paletes, que estejam ou não a ser utilizados para o transporte de qualquer tipo de objectos, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da Organização das Nações Unidas para a Alimentação e Agricultura, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e apresentará uma marcação que permita identificar onde e por quem o tratamento foi efectuado ou será acompanhada do passaporte fitossanitário referido que ateste as medidas aplicadas.
+d) A madeira susceptível, originária das zonas demarcadas, sob a forma de esteiras, separadores e suportes recentemente fabricados, incluindo a madeira que não manteve a sua superfície natural arredondada, bem como caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga, taipais de paletes recentemente fabricados, que estejam ou não a ser utilizados para o transporte de qualquer tipo de objectos, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da FAO, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e marcada em conformidade com o anexo II da dita norma.
 
 2. Em caso de transporte dentro de zonas demarcadas de Portugal:
 
