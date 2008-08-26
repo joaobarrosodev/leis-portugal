@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 170/2008
+
+Estabelece o regime jurídico do parque de veículos do Estado
+
+- Identificador: `pt:dre:453538:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-187455197)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2008/decreto-lei-170-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-08-26 | Decreto-Lei n.º 170/2008 |
