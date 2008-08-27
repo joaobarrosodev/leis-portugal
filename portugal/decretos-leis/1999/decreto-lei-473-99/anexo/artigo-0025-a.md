@@ -16,8 +16,12 @@ e) Por quem preste informação ao mercado, incluindo, nomeadamente, a informaç
 
 f) Por quaisquer outras pessoas ou entidades, em contrapartida de quaisquer outros actos praticados ou serviços prestados pela CMVM e de que aquelas sejam prestatárias.
 
-3 - A incidência, subjectiva e objectiva, o montante ou a alíquota, a periodicidade e, se for caso disso, as isenções, totais ou parciais, das taxas a que se referem as alíneas c) e d) do número anterior são fixados, ouvida a CMVM, por portaria do Ministro das Finanças, competindo à CMVM estabelecer, por regulamento, os respectivos modos e prazos de liquidação e cobrança.
+3 - A incidência, subjectiva e objectiva, o montante ou a alíquota, a periodicidade e, se for caso disso, as isenções, totais ou parciais, e os limites máximos e mínimos da colecta das taxas a que se referem as alíneas c) e d) do número anterior são fixados, ouvida a CMVM, por portaria do Ministro das Finanças, competindo à CMVM estabelecer, por regulamento, os respectivos modos e prazos de liquidação e cobrança.
 
-4 - As taxas a que se referem as alíneas a), b), e) e f) do n.º 1 são estabelecidas por regulamento da CMVM, que definirá a incidência, subjectiva e objectiva, o montante ou a alíquota, a periodicidade e, se for caso disso, as isenções, totais ou parciais, de cada taxa, bem como os respectivos modos e prazos de liquidação e cobrança.
+4 - Sob proposta da CMVM, o Ministro das Finanças pode estabelecer, por portaria, reduções, com vigência semestral, dos montantes ou das alíquotas, bem como dos limites máximos e mínimos das colectas das taxas em vigor.
+
+5 - As taxas a que se referem as alíneas a), b), e) e f) do n.º 2 são estabelecidas por regulamento da CMVM, que define a incidência, subjectiva e objectiva, o montante ou a alíquota, a periodicidade e, se for caso disso, as isenções, totais ou parciais, de cada taxa, bem como os respectivos modos e prazos de liquidação e cobrança.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 169/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2008-453563), em vigor a partir de 2008-08-27
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30

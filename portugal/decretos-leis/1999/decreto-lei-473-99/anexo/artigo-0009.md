@@ -8,7 +8,7 @@ b) Elaborar o plano anual de actividades e o orçamento da CMVM e submetê-los, 
 
 c) Elaborar o relatório da actividade desenvolvida pela CMVM em cada exercício, o balanço e as contas anuais de gerência, submeter esses documentos, até 31 de Março do ano seguinte, com o parecer da comissão de fiscalização, à aprovação do Ministro das Finanças e publicá-los no Diário da República no prazo de 30 dias após a sua aprovação;
 
-d) Elaborar relatório sobre a situação dos mercados de valores mobiliários e proceder à sua divulgação, apresentando-o ao Ministro das Finanças até 31 de Março de cada ano;
+d) Elaborar relatório sobre a situação dos mercados de valores mobiliários e proceder à sua divulgação, apresentando-o ao Ministro das Finanças até 30 de Junho de cada ano;
 
 e) Cumprir e fazer cumprir as deliberações do Conselho de Ministros e as decisões do Ministro das Finanças, tomadas no exercício dos poderes de tutela;
 
@@ -37,5 +37,7 @@ q) Determinar a abertura de processo de averiguações preliminares relativas a 
 r) Praticar os demais actos de supervisão da CMVM definidos na lei;
 
 s) Deliberar sobre quaisquer outras matérias que sejam atribuídas por lei à CMVM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 169/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2008-453563), em vigor a partir de 2008-08-27
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 183/2003 - Diário da República n.º 190/2003, Série I-A de 2003-08-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2003-655076), em vigor a partir de 2003-08-30

@@ -12,8 +12,10 @@ b) A aprovação de projectos de diplomas legais a apresentar ao Governo ou de p
 
 c) As matérias das alíneas a), b) e h) do artigo 9.º;
 
-d) A abertura, a suspensão ou o encerramento de mercados, de sistemas centralizados de valores e de sistemas de liquidação;
+d) A abertura, a suspensão ou o encerramento de mercados, de sistemas de negociação multilateral, de sistemas centralizados de valores e de sistemas de liquidação;
 
 e) A autorização ou a revogação da autorização de entidades gestoras dos sistemas referidos na alínea anterior.
 
 4 - Das reuniões do conselho directivo são lavradas actas, as quais serão assinadas pelos membros presentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 169/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2008-453563), em vigor a partir de 2008-08-27

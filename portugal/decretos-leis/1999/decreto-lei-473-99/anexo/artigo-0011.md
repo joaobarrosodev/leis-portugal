@@ -8,7 +8,7 @@ a) Autorização para o exercício de actividade de consultoria autónoma;
 
 b) Registo prévio para o exercício de actividades de intermediação;
 
-c) Registo de entidades gestoras de mercados e dos mercados por elas geridos, bem como registo de entidades gestoras de sistemas centralizados de valores mobiliários, de sistemas de liquidação e de fundos de garantia;
+c) Registo de entidades gestoras de mercados e de sistemas de negociação multilateral e dos respectivos mercados e sistemas por elas geridos, bem como registo de entidades gestoras de sistemas centralizados de valores mobiliários, de sistemas de liquidação e de fundos de garantia;
 
 d) Registo de ofertas públicas de aquisição e, no âmbito destas, concessão de quaisquer autorizações;
 
@@ -27,3 +27,5 @@ j) Actos referidos nas alíneas b), d) e e) do n.º 3 do artigo seguinte.
 3 - Sem prejuízo do disposto no n.º 3 do artigo anterior, o presidente do conselho directivo pode delegar a competência prevista nas alíneas a), c) e d) do n.º 1 do mesmo preceito.
 
 4 - A delegação deve constar da acta da reunião em que a respectiva deliberação for tomada e é publicada na 2.ª série do Diário da República e no boletim da CMVM.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 169/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2008-453563), em vigor a partir de 2008-08-27

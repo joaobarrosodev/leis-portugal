@@ -1,3 +1,5 @@
 ###### Artigo 32.º — Mobilidade
 
-Os funcionários do Estado, de institutos públicos e de autarquias locais, bem como os empregados, quadros ou administradores de empresas públicas ou privadas, podem ser chamados a desempenhar funções na CMVM, em regime de requisição ou de comissão de serviço, com garantia do lugar de origem e dos direitos nele adquiridos, considerando-se o período de requisição ou de comissão como tempo de serviço prestado nos quadros de que provenham, suportando a CMVM as despesas inerentes.
+Os trabalhadores que exerçam funções públicas, bem como quaisquer trabalhadores, quadros ou administradores de empresas públicas ou privadas, podem desempenhar funções na CMVM através do recurso aos meios legalmente aplicáveis em termos de mobilidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 169/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2008-453563), em vigor a partir de 2008-08-27

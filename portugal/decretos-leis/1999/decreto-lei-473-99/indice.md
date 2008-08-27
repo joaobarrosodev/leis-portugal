@@ -96,4 +96,4 @@
 
 [Artigo 32.º — Mobilidade](anexo/artigo-0032.md)
 
-[Artigo 33.º — Segurança social](anexo/artigo-0033.md)
+[Artigo 33.º — Protecção social](anexo/artigo-0033.md)
