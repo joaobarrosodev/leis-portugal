@@ -1,10 +1,6 @@
-### CAPÍTULO I — Natureza e atribuições
+###### Artigo 3.º
 
-Artigo 1.º Os Serviços Sociais da Universidade Nova de Lisboa, adiante designados por SSUNL, são uma pessoa colectiva de direito público, dotada de autonomia administrativa e financeira, e funcionam na Universidade Nova de Lisboa (UNL).
-
-Art. 2.º Os SSUNL têm por fim a concessão de auxílios económicos e a prestação de serviços a estudantes, nos termos e condições que forem fixados no contexto da política de acção social escolar superiormente definida.
-
-Art. 3.º - 1 - A acção social escolar a desenvolver pelos SSUNL beneficiará todos os estudantes interessados, desde que estejam matriculados na UNL e preencham as restantes condições legalmente fixadas.
+1 - A acção social escolar a desenvolver pelos SSUNL beneficiará todos os estudantes interessados, desde que estejam matriculados na UNL e preencham as restantes condições legalmente fixadas.
 
 2 - Os estudantes matriculados em estabelecimentos de ensino superior não integrados na UNL que não sejam abrangidos pela acção social escolar de quaisquer outros serviços sociais do ensino superior poderão beneficiar da acção desenvolvida pelos SSUNL, nos termos do disposto nos números seguintes.
 

@@ -1,6 +1,6 @@
-### CAPÍTULO V — Disposições transitórias e finais
+###### Artigo 43.º
 
-Art. 43.º - 1 - A integração em lugares do quadro anexo a este decreto regulamentar do pessoal que a qualquer título presta serviço nos SSUNL à data da entrada em vigor deste diploma far-se-á por diploma individual de provimento, com respeito pelas habilitações legalmente exigidas, sem prejuízo do disposto na alínea b) do artigo 6.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, de acordo com as seguintes regras:
+1 - A integração em lugares do quadro anexo a este decreto regulamentar do pessoal que a qualquer título presta serviço nos SSUNL à data da entrada em vigor deste diploma far-se-á por diploma individual de provimento, com respeito pelas habilitações legalmente exigidas, sem prejuízo do disposto na alínea b) do artigo 6.º do [Decreto-Lei n.º 41/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-1984-367855), de 3 de Fevereiro, de acordo com as seguintes regras:
 
 a) Para categoria idêntica à que o funcionário ou agente já possui;
 
@@ -19,19 +19,3 @@ c) Para categoria que resulte da aplicação da tabela de equivalência constant
 6 - O pessoal provido nos termos do disposto na alínea c) do n.º 1 fica abrangido pelos estatutos de aposentação e de pensão de sobrevivência em vigor na função pública, sendo-lhe contado o tempo de serviço prestado, quer nos serviços sociais, quer em entidades que se encontrem integradas nesses serviços, para esse efeito, bem como para efeito de diuturnidades.
 
 7 - As regras de transição para o regime referido no número anterior serão fixadas em decreto regulamentar dos Ministros das Finanças e da Educação e Cultura.
-
-Art. 44.º O pessoal não vinculado à função pública que, encontrando-se a prestar serviço ao abrigo da lei geral do trabalho nos SSUNL à data de entrada em vigor do presente decreto regulamentar, opte pela não integração ou não possa ser integrado no quadro anexo a este diploma será remunerado com vencimento e outras regalias correspondentes aos dos funcionários públicos integrados em carreiras e categorias com conteúdos funcionais equivalentes, não podendo ter tratamento mais favorável do que o aplicável aos restantes trabalhadores.
-
-Art. 45.º Os encargos resultantes da aplicação do presente diploma serão suportados pelas dotações do orçamento dos SSUNL.
-
-Aníbal António Cavaco Silva - Miguel José Ribeiro Cadilhe - João de Deus Rogado Salvador Pinheiro.
-
-Promulgado em 18 de Dezembro de 1986.
-
-Publique-se.
-
-O Presidente da República, MÁRIO SOARES.
-
-Referendado em 24 de Dezembro de 1986.
-
-O Primeiro-Ministro, Aníbal António Cavaco Silva.
