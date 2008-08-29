@@ -4,7 +4,7 @@
 
 a) Manter os critérios de elegibilidade;
 
-b) Manter a superfície agrícola e agro-florestal em boas condições de produção e livre de infestantes arbustivas, que não devem ocupar mais de 5 % da superfície da parcela ocupada com culturas temporárias, pousio e pastagens permanentes;
+b) Manter a superfície agrícola e agro-florestal em boas condições de produção e livre de infestantes arbustivas, que não devem ocupar mais de 5 % da superfície da parcela ocupada com culturas temporárias, pousio ou pastagens permanentes;
 
 c) Manter as árvores, muros de pedra posta e outros elementos patrimoniais importantes para a paisagem e ainda as sebes arbustivas ou arbóreas de espécies autóctones entre as parcelas ou nas suas extremas, não as tratando com herbicidas;
 
@@ -22,7 +22,7 @@ i) Caso exista amendoal ou olival, não efectuar mobilizações do solo com char
 
 2 - Para além do disposto no número anterior, os beneficiários comprometem-se ainda a:
 
-a) Cumprir o plano de intervenção plurianual, previsto na alínea b) do n.º 1 do artigo anterior;
+a) Cumprir o plano de intervenção plurianual, previsto na alínea b) do n.º 1 do artigo anterior, e registar as operações realizadas no anexo específico que o integra;
 
 b) Cumprir as disposições do Decreto-Lei n.º 124/2006, de 28 de Junho, respeitantes às obrigações dos produtores na defesa da floresta contra incêndios.
 
@@ -81,3 +81,5 @@ f) Controlar, em áreas sujeitas a pastoreio, o acesso de animais a zonas de reg
 g) Definir e delimitar áreas de passagem de pessoas ou gado, impedindo o acesso às áreas a proteger.
 
 6 - O disposto nos números anteriores do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 964-A/2008 - Diário da República n.º 166/2008, 1º Suplemento, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/964-a-2008-483611), em vigor a partir de 2008-08-29

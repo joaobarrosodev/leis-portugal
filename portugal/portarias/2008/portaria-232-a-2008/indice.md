@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições iniciais
@@ -39,6 +41,8 @@
 [Artigo 11.º — Montantes e limite do apoio](anexo/artigo-0011.md)
 
 #### Secção II — Intervenção Territorial Integrada Peneda-Gerês
+
+[Artigo 12.º — Área geográfica de aplicação](anexo/artigo-0012.md)
 
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
@@ -74,6 +78,8 @@
 
 #### Secção III — Intervenção Territorial Integrada Montesinho-Nogueira
 
+[Artigo 25.º — Área geográfica de aplicação](anexo/artigo-0025.md)
+
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
 [Artigo 26.º — Critérios de elegibilidade](anexo/artigo-0026.md)
@@ -100,6 +106,8 @@
 
 #### Secção IV — Intervenção Territorial Integrada Douro Internacional
 
+[Artigo 35.º — Área geográfica de aplicação](anexo/artigo-0035.md)
+
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
 [Artigo 36.º — Critérios de elegibilidade](anexo/artigo-0036.md)
@@ -117,6 +125,8 @@
 [Artigo 41.º — Montantes e limites dos apoios](anexo/artigo-0041.md)
 
 #### Secção V — Intervenção Territorial Integrada Serra da Estrela
+
+[Artigo 42.º — Área geográfica de aplicação](anexo/artigo-0042.md)
 
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
@@ -152,6 +162,8 @@
 
 #### Secção VI — Intervenção Territorial Integrada Tejo Internacional
 
+[Artigo 55.º — Área geográfica de aplicação](anexo/artigo-0055.md)
+
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
 [Artigo 56.º — Critérios de elegibilidade](anexo/artigo-0056.md)
@@ -169,6 +181,8 @@
 [Artigo 61.º — Montantes e limites dos apoios](anexo/artigo-0061.md)
 
 #### Secção VII — Intervenção Territorial Integrada Serras de Aire e Candeeiros
+
+[Artigo 62.º — Área geográfica de aplicação](anexo/artigo-0062.md)
 
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
@@ -188,6 +202,8 @@
 
 #### Secção VIII — Intervenção Territorial Integrada Castro Verde
 
+[Artigo 69.º — Área geográfica de aplicação](anexo/artigo-0069.md)
+
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
 [Artigo 70.º — Critérios de elegibilidade](anexo/artigo-0070.md)
@@ -205,6 +221,8 @@
 [Artigo 75.º — Montantes e limites dos apoios](anexo/artigo-0075.md)
 
 #### Secção IX — Intervenção Territorial Integrada Costa Sudoeste
+
+[Artigo 76.º — Área geográfica de aplicação](anexo/artigo-0076.md)
 
 ##### Subsecção I — Componente agro-ambiental - Unidades de produção
 
@@ -252,11 +270,11 @@
 
 [Artigo 94.º — Direito transitório](anexo/artigo-0094.md)
 
-[Anexo I — Tabela de conversão em cabeças normais (CN) a que se refere o artigo 6.º](anexo-i/anexo.md)
+[Anexo I — Tabela de conversão em cabeças normais (CN) a que se refere o artigo 6.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-i/anexo.md)
 
-[Anexo II — Critérios de selecção - Prioridades a que se refere o n.º 1 do artigo 84.º](anexo-ii/anexo.md)
+[Anexo II — Critérios de selecção - Prioridades a que se refere o n.º 1 do artigo 84.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-ii/anexo.md)
 
-[Anexo III — Incumprimentos que determinam a perda do apoio no próprio ano a que se referem os n.os 3 e 7 do artigo 90.º](anexo-iii/anexo.md)
+[Anexo III — Incumprimentos que determinam a perda do apoio no próprio ano a que se referem os n.os 3 e 7 do artigo 90.º do Regulamento de Aplicação das Componentes Agro-Ambientais e Silvo-Ambientais da Medida n.º 2.4, «Intervenções Territoriais Integradas», do Subprograma n.º 2 do Programa de Desenvolvimento Rural do Continente, designado por PRODER](anexo-iii/anexo.md)
 
 [Anexo IV — Incumprimentos que determinam a redução do apoio no próprio ano unidades de produção - Componente agro-ambiental e componente silvo-ambiental a que se referem os n.os 4, 5 e 9 do artigo 90.º](anexo-iv/anexo.md)
 
