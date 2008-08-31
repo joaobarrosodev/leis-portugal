@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-08-30 | Regulamento (CE) n. o 839/2008 da Comissão, de 31 de Julho de 2008 |
+| 2008-08-31 | leis-portugal (ato por identificar) |
