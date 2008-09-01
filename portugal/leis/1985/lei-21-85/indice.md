@@ -30,6 +30,8 @@
 
 [Artigo 10.º-A — Dispensa de serviço](artigo-0010-a.md)
 
+[Artigo 10.º-B — Formação contínua](artigo-0010-b.md)
+
 [Artigo 11.º — (Proibição de actividade política)](artigo-0011.md)
 
 [Artigo 12.º — Dever de reserva](artigo-0012.md)
@@ -112,15 +114,15 @@
 
 [Artigo 44.º — (Colocação e preferências)](artigo-0044.md)
 
-[Artigo 45.º — Nomeação para lugares de juiz de círculo](artigo-0045.md)
+[Artigo 45.º — Nomeação para instâncias especializadas](artigo-0045.md)
 
-[Artigo 45.º-A — Equiparação a juiz de círculo](artigo-0045-a.md)
+[Artigo 45.º-A — Equiparação](artigo-0045-a.md)
 
 #### Secção III — Nomeação de juízes das relações
 
 [Artigo 46.º — (Modo de provimento)](artigo-0046.md)
 
-[Artigo 47.º — (Concurso e graduação)](artigo-0047.md)
+[Artigo 47.º — Concurso, avaliação curricular e graduação](artigo-0047.md)
 
 [Artigo 48.º — (Distribuição de vagas)](artigo-0048.md)
 
@@ -132,7 +134,7 @@
 
 [Artigo 51.º — (Concurso)](artigo-0051.md)
 
-[Artigo 52.º — (Graduação e provimento de vagas)](artigo-0052.md)
+[Artigo 52.º — Avaliação curricular, graduação e preenchimento de vagas](artigo-0052.md)
 
 #### Secção V — Comissões de serviço
 
