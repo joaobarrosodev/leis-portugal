@@ -4,7 +4,7 @@ Base:
 
 — 90 % em massa, de etanol,
 
-— 9,5 %, em volume, de «wood naphtha» ([^4^](http://publications.europa.eu/resource/cellar/60830ec2-5fb4-4554-879b-10fe60c60fbe.0017.03/DOC_1#E0004)) e
+— 9,5 %, em volume, de «wood naphtha» ([^4^](http://publications.europa.eu/resource/cellar/bcde715c-1a01-42dc-9ffb-b3c3e8ee3541.0018.03/DOC_1#E0004)) e
 
 — 0,5 %, em volume, de piridina em bruto.
 

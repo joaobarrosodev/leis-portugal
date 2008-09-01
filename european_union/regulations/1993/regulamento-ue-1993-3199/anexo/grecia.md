@@ -1,9 +1,13 @@
 ### Grécia
 
-5 litros de álcool metílico por hectolitro de álcool etílico não puro e:
+Álcool etílico de baixa qualidade (destilados de cabeça e de cauda), com teor alcoólico volúmico não inferior a 93 % e não superior a 96 %, ao qual são adicionadas as seguintes substâncias por hectolitro de álcool hidratado a 93 % (vol.):
 
-— 0,5 % de querosene,
+— metanol: 2 litros,
 
-— 4 ppm de azul de metileno,
+— essência de terebintina: 1 litro,
 
-— 1 % de essência de terebintina.
+— petróleo de iluminação: 0,50 litros,
+
+— azul de metileno: 0,40 gramas.
+
+À temperatura de 20 °C, o produto final, no seu estado inalterado, deverá atingir 93 % (vol.).
