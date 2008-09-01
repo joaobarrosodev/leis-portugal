@@ -200,7 +200,7 @@
 
 [Artigo 65.º — Provimento](anexo/artigo-0065.md)
 
-[Artigo 66.º — Concurso](anexo/artigo-0066.md)
+[Artigo 66.º — Avaliação curricular, graduação e preenchimento de vagas](anexo/artigo-0066.md)
 
 [Artigo 67.º — Quotas para o provimento](anexo/artigo-0067.md)
 
