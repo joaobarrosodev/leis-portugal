@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-03-01 | Regulamento (CE) n.° 149/2008 da Comissão, de 29 de Janeiro de 2008 |
+| 2008-09-01 | leis-portugal (ato por identificar) |
