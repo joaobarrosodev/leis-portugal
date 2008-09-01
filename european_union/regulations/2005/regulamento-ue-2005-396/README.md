@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-03-16 | Regulamento (CE) n.° 396/2005 do Parlamento Europeu e do Conselho, de 23 de Fevereiro de 2005 |
 | 2006-02-22 | REGULAMENTO (CE) N. o 178/2006 |
 | 2008-04-10 | REGULAMENTO (CE) N. o 260/2008 e mais 1 ato |
+| 2008-09-01 | REGULAMENTO (CE) N. o 149/2008 e mais 1 ato |
