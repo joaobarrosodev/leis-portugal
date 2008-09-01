@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Isenções de custas](artigo-0004.md)
 
-[Artigo 5.º — Inexigência de taxa de justiça inicial](artigo-0005.md)
+[Artigo 5.º — Dispensa de pagamento prévio](artigo-0005.md)
 
 #### Secção II — Taxa de justiça
 
@@ -45,3 +45,5 @@
 [Artigo 16.º — Aplicação no tempo](artigo-0016.md)
 
 [Artigo 17.º — Início de vigência](artigo-0017.md)
+
+[Assinatura](assinatura.md)
