@@ -1,8 +1,8 @@
 ###### Artigo 41.º
 
-1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ([^28^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0029)).
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ([^31^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0032)).
 
-2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^29^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0030)).
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^32^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0033)).
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 

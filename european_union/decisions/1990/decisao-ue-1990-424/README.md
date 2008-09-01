@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-02-02 | leis-portugal (ato por identificar) |
 | 2007-01-01 | DECISÃO DO CONSELHO de 19 de Dezembro de 2006 e mais 1 ato |
+| 2008-09-01 | DECISÃO DO CONSELHO de 24 de Outubro de 2006 e mais 1 ato |

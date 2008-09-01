@@ -2,7 +2,7 @@
 
 1. O disposto no presente artigo é aplicável em caso de aparecimento de febre aftosa no território de um Estado-membro.
 
-2. O Estado-membro em causa deve beneficiar da participação financeira da Comunidade para a erradicação da febre aftosa, desde que sejam imediatamente aplicadas as medidas previstas no n.º 2 do artigo 3.º e as disposições pertinentes da Directiva 85/511/CEE do Conselho, de 18 de Novembro de 1985, que estabelece medidas comunitárias de luta contra a febre aftosa ([^18^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0018)), com a redacção que lhe foi dada pela Directiva 90/423/CEE ([^19^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0019)).
+2. O Estado-membro em causa deve beneficiar da participação financeira da Comunidade para a erradicação da febre aftosa, desde que sejam imediatamente aplicadas as medidas previstas no n.º 2 do artigo 3.º e as disposições pertinentes da Directiva 85/511/CEE do Conselho, de 18 de Novembro de 1985, que estabelece medidas comunitárias de luta contra a febre aftosa ([^21^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0021)), com a redacção que lhe foi dada pela Directiva 90/423/CEE ([^22^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0022)).
 
 3. É aplicável o disposto no n.º 3 do artigo 3.º
 

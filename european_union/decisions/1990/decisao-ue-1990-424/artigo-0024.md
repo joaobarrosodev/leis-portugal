@@ -58,13 +58,13 @@ Em caso de atraso na apresentação dos pedidos de pagamento, a participação f
 
 Anualmente, até 30 de Outubro, o mais tardar, a Comissão toma uma decisão relativa ao pagamento da participação comunitária, tendo em conta os relatórios técnicos e financeiros apresentados pelo Estado-Membro em conformidade com o n.º 7 do presente artigo.
 
-9. Os peritos da Comissão podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decisão, em conformidade com o artigo 45.º do Regulamento (CE) N.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^22^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0022)).
+9. Os peritos da Comissão podem proceder a controlos no local, em colaboração com a autoridade competente, desde que tal seja necessário para garantir a aplicação uniforme da presente decisão, em conformidade com o artigo 45.º do Regulamento (CE) N.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^25^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0025)).
 
 Na realização desses controlos, os peritos da Comissão podem ser assistidos por um grupo de peritos instituído pelo procedimento a que se refere o artigo 41.º.
 
 10. As normas de execução do presente artigo são aprovadas pelo procedimento a que se refere o artigo 41.º.
 
-11. Os Estados-Membros podem atribuir fundos, no âmbito dos programas operacionais elaborados de acordo com o artigo 17.º do Regulamento (CE) n.º 1198/2006 ([^23^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0023)), para a erradicação das doenças em animais de aquicultura referidas no Anexo.
+11. Os Estados-Membros podem atribuir fundos, no âmbito dos programas operacionais elaborados de acordo com o artigo 17.º do Regulamento (CE) n.º 1198/2006 ([^26^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0026)), para a erradicação das doenças em animais de aquicultura referidas no Anexo.
 
 Os fundos devem ser atribuídos de acordo com os procedimentos previstos no presente artigo, com as seguintes adaptações:
 
@@ -72,6 +72,16 @@ a) A taxa de ajuda deve ser conforme com a taxa estabelecida no Regulamento (CE)
 
 b) Não é aplicável o n.º 8 do presente artigo.
 
-A erradicação deve ser realizada nos termos do n.º 1 do artigo 38.º da Directiva 2006/88/CE do Conselho, de 24 de Outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos ([^24^](http://publications.europa.eu/resource/cellar/4fb8a855-15e1-4829-b176-84d0c98cb891.0016.03/DOC_1#E0024)) ou ao abrigo de um programa de erradicação elaborado, aprovado e executado nos termos do n.º 2 do artigo 44.º da referida directiva.
+A erradicação deve ser realizada nos termos do n.º 1 do artigo 38.º da Directiva 2006/88/CE do Conselho, de 24 de Outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos ([^27^](http://publications.europa.eu/resource/cellar/b1c90c1c-3e86-49ea-ab51-1a8196720e33.0018.03/DOC_1#E0027)) ou ao abrigo de um programa de erradicação elaborado, aprovado e executado nos termos do n.º 2 do artigo 44.º da referida directiva.
 
 13. No caso dos programas a executar pela Bulgária e pela Roménia em 2007 não são aplicáveis as datas de 1 de Junho, mencionada no n.º 3, de 15 de Julho e 1 de Setembro, mencionadas no n.º 4, e de 15 de Outubro, mencionada no n.º 5.
+
+13. Os Estados-Membros podem atribuir fundos no âmbito dos programas operacionais elaborados de acordo com o artigo 17.º do Regulamento (CE) n.º 1198/2006 para a erradicação das doenças em animais da aquicultura referidas no anexo.
+
+Os fundos devem ser atribuídos nos termos do presente artigo, com as seguintes adaptações:
+
+a) A taxa de ajuda deve ser conforme com a taxa estabelecida no Regulamento (CE) n.º 1198/2006;
+
+b) Os n.^os^ 8 e 9 do presente artigo não se aplicam.
+
+A erradicação deve ser realizada nos termos do n.º 1 do artigo 38.º da Directiva 2006/88/CE ou ao abrigo de um programa de erradicação elaborado, aprovado e executado nos termos do n.º 2 do artigo 44.º da referida directiva.

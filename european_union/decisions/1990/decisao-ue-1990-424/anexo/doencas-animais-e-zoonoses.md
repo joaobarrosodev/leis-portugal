@@ -4,9 +4,9 @@
 
 — Brucelose bovina
 
-— Brucelose ovina e caprina (*B*. *melitensis*)
+— Brucelose ovina e caprina (*B. melitensis*)
 
-— Febre catarral dos ovinos em regiões endémicas ou de alto risco
+— Febre catarral ovina em regiões endémicas ou de alto risco
 
 — Peste suína africana
 
@@ -14,11 +14,7 @@
 
 — Peste suína clássica
 
-— Necrose hematopoiética infecciosa
-
-— Anemia infecciosa do salmão
-
-— Carbúnculo bacterídico
+— Carbúnculo
 
 — Pleuropneumonia contagiosa dos bovinos
 
@@ -30,26 +26,28 @@
 
 — Encefalopatias espongiformes transmissíveis (EET)
 
-— Campilobacteriose genital
+— Campilobacteriose
 
 — Listeriose
 
-— Salmonelose (salmonela zoonótica)
+— Salmonelose (salmonelas zoonóticas)
 
 — Triquinose
 
 — *Escherichia coli* verotoxinogénica
 
-— Virémia primaveril da carpa (VPC)
+— Septicemia hemorrágica viral (SHV)
 
-— Septicémia hemorrágica viral (SHV)
+— Necrose hematopoiética infecciosa (NHI)
 
-— Herpesvirose da carpa-koi
+— Herpesvirose da carpa koi (KHV)
 
-— Infecção por *Bonamia ostreae*
+— Anemia infecciosa do salmão (AIS)
 
 — Infecção por *Marteilia refringens*
 
-— Doença da «mancha branca» nos crustáceos.
+— Infecção por *Bonamia ostreae*
+
+— Doença da «mancha branca» nos crustáceos
 
 ---
