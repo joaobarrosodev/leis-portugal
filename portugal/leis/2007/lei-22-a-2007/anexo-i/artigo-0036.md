@@ -1,4 +1,4 @@
-###### Artigo 36.º — Missões diplomáticas e consulares acreditadas em Portugal e seus funcionários
+###### Artigo 36.º — Missões diplomáticas e consulares, agências europeias especializadas instaladas em Portugal e seus funcionários
 
 1 - As missões diplomáticas e consulares acreditadas em Portugal e os respectivos funcionários beneficiam do regime de admissão ou importação temporária, para os veículos de sua propriedade, incluindo os adquiridos em Portugal, em regime de reciprocidade, dentro dos seguintes limites:
 
@@ -33,5 +33,11 @@ No 3.º ano - 50 %;
 No 4.º ano - 25 %.
 
 7 - Os veículos introduzidos no consumo nos termos do presente artigo podem ser substituídos uma única vez por outros veículos a adquirir em suspensão de imposto no mercado nacional ou em mercado de outro Estado membro, num prazo máximo de seis meses, havendo lugar à emissão de novo certificado de matrícula e atribuição de nova matrícula pelos serviços do Protocolo do Ministério dos Negócios Estrangeiros, excepto se respeitarem a missão diplomática ou consular, caso em que não há limites para a respectiva substituição.
+
+8 - O regime previsto no presente artigo é aplicável, com as devidas adaptações, às agências europeias especializadas instaladas em Portugal e aos respectivos funcionários cuja equiparação ao corpo diplomático se encontre estabelecida nos protocolos celebrados.
+
+9 - Aos funcionários abrangidos pelo número anterior que residam em Portugal à data do início de funções é aplicável o disposto no n.º 6 do artigo 35.º
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 44/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/44-2008-453257), em vigor a partir de 2008-09-01, produz efeitos a partir de 2007-07-01
 
 > Alterado pelo/a Artigo 66.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

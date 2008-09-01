@@ -120,7 +120,7 @@
 
 [Artigo 35.º — Funcionários e agentes das Comunidades Europeias e parlamentares europeus](anexo-i/artigo-0035.md)
 
-[Artigo 36.º — Missões diplomáticas e consulares acreditadas em Portugal e seus funcionários](anexo-i/artigo-0036.md)
+[Artigo 36.º — Missões diplomáticas e consulares, agências europeias especializadas instaladas em Portugal e seus funcionários](anexo-i/artigo-0036.md)
 
 [Artigo 37.º — Automóveis de aluguer](anexo-i/artigo-0037.md)
 
