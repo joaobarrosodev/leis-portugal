@@ -50,7 +50,9 @@ c) Os processos administrativos urgentes relativos ao pré-contencioso eleitoral
 
 d) Todos os processos que devam correr no Tribunal de Execução de Penas, quando o recluso esteja em situação de insuficiência económica, comprovada pela secretaria do tribunal, nos termos da lei de acesso ao direito e aos tribunais;
 
-e) Os processos de liquidação e partilha de bens de instituições de previdência social e associações sindicais e de classe.
+e) Os processos de liquidação e partilha de bens de instituições de previdência social e associações sindicais e de classe;
+
+f) Os processos de confiança judicial de menor, tutela, adopção e outros de natureza análoga que visem a entrega do menor a pessoa idónea, em alternativa à institucionalização do mesmo.
 
 3 - Nos casos previstos nas alíneas c) e d) do n.º 1, a parte isenta fica obrigada ao pagamento de custas quando se conclua que os actos não foram praticados em virtude do exercício das suas funções ou quando tenha actuado dolosamente.
 
@@ -62,6 +64,6 @@ e) Os processos de liquidação e partilha de bens de instituições de previdê
 
 7 - As estruturas de resolução alternativa de litígios referidas na alínea h) do n.º 1 constam de portaria do membro do Governo responsável pela área da justiça.
 
-> Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/43-2008-453262), em vigor a partir de 2008-09-01
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+> Rectificado pelo/a [Declaração de Rectificação n.º 22/2008 - Diário da República n.º 81/2008, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2008-249558), em vigor a partir de 2009-04-20

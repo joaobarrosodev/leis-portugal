@@ -6,4 +6,6 @@ a) Cheguem a acordo;
 
 b) Desistam da instância para recurso a instrumentos de resolução alternativa de litígios.
 
-2 - O benefício concedido no número anterior abrange os acordos e as desistências ocorridas entre a publicação do presente decreto-lei e 1 de Setembro de 2008.
+2 - O benefício concedido no número anterior abrange os acordos e as desistências ocorridas entre a publicação do presente decreto-lei e a respectiva entrada em vigor.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 181/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2008-453247), em vigor a partir de 2008-09-02, produz efeitos a partir de 2008-08-31

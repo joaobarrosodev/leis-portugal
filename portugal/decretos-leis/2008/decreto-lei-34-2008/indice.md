@@ -64,6 +64,8 @@
 
 [Artigo 27.º — Aplicação no tempo](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 5.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 8.º)](anexo-ii/anexo.md)
@@ -139,6 +141,8 @@
 [Artigo 25.º — Nota justificativa](anexo-iii/artigo-0025.md)
 
 [Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
+
+[Artigo 26.º — Regime](anexo-iii/artigo-0026-2.md)
 
 ### Capítulo V — Multas
 
