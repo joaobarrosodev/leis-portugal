@@ -12,6 +12,8 @@ d) Contribuição autárquica de prédios urbanos destinados à realização dos
 
 e) Imposto sobre o rendimento das pessoas colectivas, a ser reconhecida nos termos e condições do respectivo Código;                                        f) Imposto sobre veículos, imposto de circulação e imposto automóvel nos casos em que os veículos a adquirir a título oneroso sejam tributados pelas tabelas III, IV, V e VI anexas ao Decreto-Lei n.º 40/93, de 18 de Fevereiro;
 
-g) Custas judiciais.
+g)  (Revogada).
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2008-09-01
 
 > Alterado pelo/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
