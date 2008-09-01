@@ -4,4 +4,6 @@
 
 2 - Enquanto as correspondentes verbas não forem inscritas no Orçamento do Estado, serão as mesmas suportadas pelo Gabinete de Gestão Financeira do Ministério da Justiça.
 
-3 - Em todas as sentenças de condenação em processo criminal, o tribunal condenará o arguido a pagar uma quantia equivalente a 1% da taxa de justiça aplicável, a qual será considerada receita própria do Cofre Geral dos Tribunais.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2008-09-01
