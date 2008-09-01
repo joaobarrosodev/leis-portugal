@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-05-16 | Directiva 2007/27/CE da Comissão, de 15 de Maio de 2007 |
 | 2007-06-05 | leis-portugal (ato por identificar) |
+| 2008-09-01 | leis-portugal (ato por identificar) |
