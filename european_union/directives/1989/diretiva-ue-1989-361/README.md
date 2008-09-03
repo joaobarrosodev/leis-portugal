@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-06-06 | Directiva 89/361/CEE do Conselho, de 30 de Maio de 1989 |
+| 2008-09-03 | DIRECTIVA 2008/73/CE |

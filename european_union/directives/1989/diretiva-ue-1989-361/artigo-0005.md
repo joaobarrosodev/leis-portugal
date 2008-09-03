@@ -1,3 +1,5 @@
-###### Artigo 5º
+###### Artigo 5.º
 
-Os Estados-membros informarão a Comissão e os outros Estados-membros das aprovações concedidas às organizações e associações de criadores que mantenham ou criem livros genealógicos e satisfaçam os critérios a estabelecer de acordo com o primeiro travessão do artigo 4º,
+Os Estados-Membros elaboram e mantêm actualizada a lista dos organismos referidos no primeiro travessão da alínea b) do artigo 2.º oficialmente aprovados para efeitos de manutenção ou estabelecimento de livros genealógicos e que satisfaçam os critérios a estabelecer de acordo com o primeiro travessão do artigo 4.º, que disponibilizam aos demais Estados-Membros e ao público.
+
+Podem ser aprovadas de execução nos termos do artigo 8.º regras de execução para uma aplicação uniformizada do presente artigo.
