@@ -20,7 +20,7 @@ f) «Caso de peste suína africana» ou «suíno infectado com peste suína afri
 
 g) «Foco de peste suína africana», a exploração em que tenham sido detectados um ou vários casos de peste suína africana;
 
-h) «Foco primário», o foco, na acepção da alínea d) do artigo 2.º da Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação das doenças dos animais na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0004));
+h) «Foco primário», o foco, na acepção da alínea d) do artigo 2.º da Directiva 82/894/CEE do Conselho, de 21 de Dezembro de 1982, relativa à notificação das doenças dos animais na Comunidade ([^4^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0004));
 
 i) «Zona infectada», a zona de um Estado-Membro em que, após confirmação de um ou mais casos de peste suína africana em suínos selvagens, tenham sido aplicadas medidas de erradicação da doença em conformidade com o disposto nos artigos 15.º ou 16.º;
 
@@ -30,13 +30,13 @@ k) «Exploração de contacto», uma exploração em que a febre suína africana
 
 l) «Proprietário», qualquer pessoa singular ou colectiva que detenha a propriedade dos animais ou esteja encarregada de prover à sua manutenção, mediante retribuição financeira ou não;
 
-m) «Autoridade competente», a autoridade competente, na acepção do n.º 6 do artigo 2.º da Directiva 90/425/CEE ([^5^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0005));
+m) «Autoridade competente», a autoridade competente, na acepção do n.º 6 do artigo 2.º da Directiva 90/425/CEE ([^5^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0005));
 
 n) «Veterinário oficial», o veterinário designado pela autoridade competente do Estado-Membro;
 
-o) «Transformação», um dos tratamentos das matérias de alto risco estabelecidos no artigo 3.º da Directiva 90/667/CEE ([^6^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0006)), aplicados por forma a evitar o risco de propagação do vírus da peste suína africana;
+o) «Transformação», um dos tratamentos das matérias de alto risco estabelecidos no artigo 3.º da Directiva 90/667/CEE ([^6^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0006)), aplicados por forma a evitar o risco de propagação do vírus da peste suína africana;
 
-p) «Occisão», a occisão de suínos, na acepção do n.º 6 do artigo 2.º da Directiva 93/119/CEE ([^7^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0007));
+p) «Occisão», a occisão de suínos, na acepção do n.º 6 do artigo 2.º da Directiva 93/119/CEE ([^7^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0007));
 
 q) «Abate», o abate de suínos, na acepção do n.º 7 do artigo 2.º da Directiva 93/119/CEE;
 

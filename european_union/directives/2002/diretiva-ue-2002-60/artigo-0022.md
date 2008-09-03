@@ -20,7 +20,7 @@ g) Pelos contactos com as autoridades policiais para assegurar a aplicação de 
 
 3. Os Estados-Membros devem assegurar a criação imediata de centros locais de luta contra a epizootia plenamente funcionais em caso de ocorrência de focos de peste suína africana.
 
-4. No entanto, algumas das funções do centro nacional de luta contra a epizootia poderão ser delegadas no centro local que intervenha ao nível administrativo previsto na alínea p) do n.º 2 do artigo 2.º da Directiva 64/432/CEE ([^13^](http://publications.europa.eu/resource/cellar/8a4d70ec-c198-4eca-a412-284dd8a06179.0017.03/DOC_1#E0013)), ou a um outro nível, desde que tal não comprometa os objectivos do centro nacional de luta contra a epizootia.
+4. No entanto, algumas das funções do centro nacional de luta contra a epizootia poderão ser delegadas no centro local que intervenha ao nível administrativo previsto na alínea p) do n.º 2 do artigo 2.º da Directiva 64/432/CEE ([^13^](http://publications.europa.eu/resource/cellar/61e14450-ce35-4006-b1e1-8a1533ae8006.0017.03/DOC_1#E0013)), ou a um outro nível, desde que tal não comprometa os objectivos do centro nacional de luta contra a epizootia.
 
 5. Os Estados-Membros devem criar um grupo de peritos de carácter permanente para manter as competências necessárias para prestar assistência à autoridade competente, de modo a garantir que esta esteja preparada para qualquer eventualidade, no caso de surgir a doença.
 

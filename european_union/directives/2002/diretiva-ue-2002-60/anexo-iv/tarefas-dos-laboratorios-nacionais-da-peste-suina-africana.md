@@ -1,0 +1,5 @@
+### Tarefas dos laboratórios nacionais da peste suína africana
+
+2. Incumbe aos laboratórios nacionais da peste suína africana assegurar que, em cada Estado-Membro, os testes laboratoriais para a detecção da existência de peste suína africana e a identificação do tipo genético dos isolados de vírus se efectuem em conformidade com o disposto no manual de diagnóstico. Para esse efeito, podem fazer acordos especiais com o laboratório comunitário de referência, ou com outros laboratórios nacionais.
+
+3. O laboratório nacional da peste suína africana de cada Estado-Membro é responsável pela coordenação das normas e métodos de diagnóstico de cada laboratório de diagnóstico da peste suína africana desse Estado-Membro. Para esse efeito: a) Pode fornecer reagentes diagnósticos a laboratórios específicos; b) Deve controlar a qualidade de todos os reagentes diagnósticos utilizados no Estado-Membro em causa; c) Deve organizar testes comparativos periódicos; d) Deve conservar isolados do vírus da peste suína africana de casos e focos confirmados no Estado-Membro em causa.
