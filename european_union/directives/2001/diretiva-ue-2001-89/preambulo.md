@@ -8,15 +8,15 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 37.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0004)),
+Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0004)),
 
-(1) A Directiva 80/217/CEE do Conselho, de 22 de Janeiro de 1980, que estabelece as medidas comunitárias de luta contra a peste suína clássica ([^5^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0005)), foi por diversas vezes alterada de modo substancial. Como essa directiva deve ser novamente alterada, é conveniente, por uma questão de clareza e racionalização, proceder à sua reformulação num texto único.
+(1) A Directiva 80/217/CEE do Conselho, de 22 de Janeiro de 1980, que estabelece as medidas comunitárias de luta contra a peste suína clássica ([^5^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0005)), foi por diversas vezes alterada de modo substancial. Como essa directiva deve ser novamente alterada, é conveniente, por uma questão de clareza e racionalização, proceder à sua reformulação num texto único.
 
 (2) Dado que os animais vivos constam da lista do anexo I do Tratado, uma das tarefas comunitárias no domínio veterinário é melhorar o estado de saúde dos suínos, facilitando-se assim o comércio destes animais e dos produtos deles derivados para assegurar o desenvolvimento do sector.
 
@@ -42,11 +42,11 @@ Tendo em conta o parecer do Comité das Regiões ([^4^](http://publications.euro
 
 (13) A experiência demonstra que a alimentação dos suínos com lavaduras pode constituir um risco de propagação da peste suína clássica, nomeadamente devido à falta de tratamento adequado desses resíduos e à falta de eficácia das medidas de controlo do tratamento, pelo que se deve proibir desde já a utilização de lavaduras na alimentação dos suínos. Além disso e em virtude da sua especial perigosidade, deve-se manter a obrigação de destruição das lavaduras provenientes dos meios de transportes internacionais.
 
-(14) Para assegurar a continuidade da coordenação do trabalho de diagnóstico efectuado sob a égide dos laboratórios nacionais competentes, o «Institut für Virologie, der Tierärztlichen Hochschule, Hannover» designado pela Decisão 81/859/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0006)), deve ser confirmado como laboratório comunitário de referência. Por uma questão de segurança jurídica, a Decisão 81/859/CEE deve ser revogada.
+(14) Para assegurar a continuidade da coordenação do trabalho de diagnóstico efectuado sob a égide dos laboratórios nacionais competentes, o «Institut für Virologie, der Tierärztlichen Hochschule, Hannover» designado pela Decisão 81/859/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0006)), deve ser confirmado como laboratório comunitário de referência. Por uma questão de segurança jurídica, a Decisão 81/859/CEE deve ser revogada.
 
 (15) É conveniente prever a possibilidade de adaptar, por procedimentos rápidos, a presente directiva e os respectivos anexos à evolução dos conhecimentos científicos e técnicos.
 
-(16) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/8abb1186-3cda-426d-9d68-758fbb67963b.0017.03/DOC_1#E0007)).
+(16) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/09088ba7-f170-4556-b66a-63b5cbbe3e9b.0017.03/DOC_1#E0007)).
 
 (17) A presente directiva não prejudica as obrigações dos Estados-Membros em relação aos prazos de transposição das directivas, estabelecidos na parte B do anexo VII,
 
