@@ -20,7 +20,7 @@ ii) ou, em caso de acordo entre as autoridades centrais competentes dos dois Est
 
 2. Na pendência das decisões específicas previstas na regulamentação comunitária, os animais cujas trocas comerciais tenham sido objecto de uma harmonização a nível comunitário mas que provenham de um país terceiro para o qual não se encontrem ainda fixadas as condições uniformes de polícia sanitária serão importados nas seguintes condições:
 
-— devem ter permanecido no país terceiro de onde foram expedidos, pelo menos durante os períodos de permanência previstos no n.º 1 do artigo 10.º da Directiva 72/462/CEE do Conselho, de 12 de Dezembro de 1972, relativa a problemas sanitários e de polícia sanitária na importação de animais das espécies bovina, suína, ovina e caprina e de carnes frescas ou de produtos à base de carne provenientes de países terceiros ([^10^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0010)),
+— devem ter permanecido no país terceiro de onde foram expedidos, pelo menos durante os períodos de permanência previstos no n.º 1 do artigo 10.º da Directiva 72/462/CEE do Conselho, de 12 de Dezembro de 1972, relativa a problemas sanitários e de polícia sanitária na importação de animais das espécies bovina, suína, ovina e caprina e de carnes frescas ou de produtos à base de carne provenientes de países terceiros ([^10^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0010)),
 
 — devem ser submetidos aos controlos previstos no artigo 4.º,
 

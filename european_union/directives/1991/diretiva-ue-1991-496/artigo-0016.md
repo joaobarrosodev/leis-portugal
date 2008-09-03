@@ -14,7 +14,7 @@ d) Natureza das medidas de controlo e de luta contra as doenças aplicadas pelo 
 
 e) Estruturas e competências do serviço veterinário;
 
-f) Regulamentação em matéria de autorização de certas substâncias e cumprimento das exigências previstas no artigo 7.º da Directiva 86/469/CEE do Conselho, de 16 de Setembro de 1986, respeitante à pesquisa de resíduos nos animais e nas carnes frescas ([^13^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0013));
+f) Regulamentação em matéria de autorização de certas substâncias e cumprimento das exigências previstas no artigo 7.º da Directiva 86/469/CEE do Conselho, de 16 de Setembro de 1986, respeitante à pesquisa de resíduos nos animais e nas carnes frescas ([^13^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0013));
 
 g) Resultados das visitas de inspecção comunitária;
 

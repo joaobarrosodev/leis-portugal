@@ -24,4 +24,4 @@ O produto da venda dos produtos referidos no n.º 3, alínea c), deve reverter p
 
 4. São aplicáveis as disposições da Decisão 92/438/CEE.
 
-5. As autoridades competentes comunicarão, se necessário, as informações que possuem nos termos do disposto na Directiva 89/608/CEE do Conselho, de 21 de Novembro de 1989, relativa à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correcta aplicação das legislações veterinária e zootécnica ([^11^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0011)).
+5. As autoridades competentes comunicarão, se necessário, as informações que possuem nos termos do disposto na Directiva 89/608/CEE do Conselho, de 21 de Novembro de 1989, relativa à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a correcta aplicação das legislações veterinária e zootécnica ([^11^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0011)).

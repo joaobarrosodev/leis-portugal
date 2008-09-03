@@ -8,7 +8,7 @@
 
 — que as menções que figuram nos certificados e documentos correspondem às garantias exigidas pela regulamentação comunitária ou, se se tratar de animais cujo comércio não tenha sido harmonizado a nível comunitário, às garantias exigidas pelas disposições nacionais apropriadas aos diferentes casos previstos pela presente directiva,
 
-— que o lote não foi rejeitado de acordo com as informações fornecidas pelo regime previsto no n.º 1, primeiro travessão, do artigo 1.º da Decisão 92/438/CEE do Conselho, de 13 de Julho de 1992, relativa à informatização dos procedimentos veterinários de importação (projecto Shift) ([^6^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0006)).
+— que o lote não foi rejeitado de acordo com as informações fornecidas pelo regime previsto no n.º 1, primeiro travessão, do artigo 1.º da Decisão 92/438/CEE do Conselho, de 13 de Julho de 1992, relativa à informatização dos procedimentos veterinários de importação (projecto Shift) ([^6^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0006)).
 
 2. Sem prejuízo das isenções previstas no artigo 8.º, o veterinário oficial deve proceder a um controlo físico dos animais apresentados no posto de inspecção fronteiriço. Este controlo deve incluir nomeadamente:
 
@@ -18,7 +18,7 @@ b) Eventuais análises laboratoriais que se considere necessário levar a cabo o
 
 c) Eventuais recolhas de amostras oficiais para efeitos de busca de resíduos, os quais serão mandados analisar no mais curto prazo;
 
-d) A verificação do cumprimento dos requisitos mínimos da Directiva 77/489/CEE do Conselho, de 18 de Julho de 1977, relativa à protecção dos animais em transportes internacionais ([^7^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0007)).
+d) A verificação do cumprimento dos requisitos mínimos da Directiva 77/489/CEE do Conselho, de 18 de Julho de 1977, relativa à protecção dos animais em transportes internacionais ([^7^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0007)).
 
 Uma consulta prévia das bases de dados previstas no n.º 1, segundo travessão, do artigo 1.º da Decisão 92/438/CEE.
 

@@ -1,6 +1,6 @@
 ###### Artigo 7.º
 
-1. Sempre que os animais das espécies para as quais as regras de importação tenham sido harmonizadas a nível comunitário não se destinem a ser introduzidos no mercado no território do Estado-membro que efectuou os controlos definidos no artigo 4.º, o veterinário oficial responsável pelo posto de inspecção fronteiriço, sem prejuízo das exigências específicas aplicáveis aos equídeos registados e acompanhados do documento de identificação previsto na Directiva 90/427/CEE ([^9^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0009)):
+1. Sempre que os animais das espécies para as quais as regras de importação tenham sido harmonizadas a nível comunitário não se destinem a ser introduzidos no mercado no território do Estado-membro que efectuou os controlos definidos no artigo 4.º, o veterinário oficial responsável pelo posto de inspecção fronteiriço, sem prejuízo das exigências específicas aplicáveis aos equídeos registados e acompanhados do documento de identificação previsto na Directiva 90/427/CEE ([^9^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0009)):
 
 — fornecerá ao interessado uma ou, em caso de fraccionamento do lote, várias cópias, todas autenticadas, dos certificados originais relativos aos animais ficando o prazo de validade dessas cópias limitado a 10 dias,
 

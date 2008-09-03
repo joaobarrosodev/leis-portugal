@@ -10,6 +10,6 @@
 
 5. Os Estados-membros tomarão em conta a experiência adquirida, a fim de melhorar e aprofundar os programas de intercâmbio.
 
-6. Poderá ser concedida uma participação financeira da Comunidade para permitir um desenvolvimento eficaz dos programas de intercâmbio. As modalidades dessa participação bem como a contribuição previsional a cargo do orçamento das Comunidades Europeias estão fixadas na Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativa a certas despesas no domínio veterinário ([^15^](http://publications.europa.eu/resource/cellar/5d8a1842-7d62-47e7-9e2e-aaf85c72a2d9.0017.03/DOC_1#E0015)).
+6. Poderá ser concedida uma participação financeira da Comunidade para permitir um desenvolvimento eficaz dos programas de intercâmbio. As modalidades dessa participação bem como a contribuição previsional a cargo do orçamento das Comunidades Europeias estão fixadas na Decisão 90/424/CEE do Conselho, de 26 de Junho de 1990, relativa a certas despesas no domínio veterinário ([^15^](http://publications.europa.eu/resource/cellar/b2c7d0fc-88d8-424b-9547-4d7df022ae91.0018.03/DOC_1#E0015)).
 
 7. As regras de execução dos n.^os^ 1, 4 e 5 serão aprovadas, se necessário, de acordo com o procedimento previsto no artigo 23.º
