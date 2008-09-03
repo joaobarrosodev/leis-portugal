@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-07-12 | Directiva 94/28/CE do Conselho, de 23 de Junho de 1994 |
+| 2008-09-03 | DIRECTIVA 2008/73/CE |
