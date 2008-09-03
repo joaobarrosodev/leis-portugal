@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-08-14 | Directiva 2008/73/CE do Conselho, de 15 de Julho de 2008 |
+| 2008-09-03 | DECISÃO DO CONSELHO de 5 de Maio de 2009 |
