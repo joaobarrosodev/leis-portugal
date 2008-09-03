@@ -4,7 +4,7 @@
 
 Sem prejuízo da Decisão 90/424/CEE, o laboratório comunitário de referência deve executar as funções e obrigações enumeradas na Parte 2 do Anexo VII.
 
-2. Os Estados-Membros devem designar laboratórios nacionais de referência e comunicar à Comissão e aos outros Estados-Membros os respectivos dados e quaisquer alterações subsequentes. A Comissão deve publicar e actualizar a lista desses laboratórios nacionais de referência.
+2. Os Estados-Membros devem designar um laboratório nacional de referência e comunicar aos demais Estados-Membros e ao público os respectivos dados, bem como eventuais alterações, de uma forma que pode ser especificada nos termos do n.º 2 do artigo 64.º.
 
 3. Os Estados-Membros devem garantir que os laboratórios nacionais de referência:
 

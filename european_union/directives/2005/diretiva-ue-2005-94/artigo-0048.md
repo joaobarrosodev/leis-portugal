@@ -2,7 +2,7 @@
 
 Os Estados-Membros devem garantir que:
 
-a) A limpeza, a desinfecção e o tratamento das explorações e de quaisquer materiais ou substâncias nelas presentes contaminados ou susceptíveis de estarem contaminados com vírus da gripe aviária sejam efectuados sob supervisão oficial de acordo com: i) as instruções do veterinário oficial, e ii) os princípios e procedimentos de limpeza, desinfecção e tratamento estabelecidos no Anexo VI;
+a) A limpeza, a desinfecção e o tratamento das explorações e de quaisquer materiais ou substâncias nelas presentes contaminados ou susceptíveis de estarem contaminados com vírus da gripe aviária sejam efectuados sob supervisão oficial de acordo com:
 
 i) as instruções do veterinário oficial, e
 

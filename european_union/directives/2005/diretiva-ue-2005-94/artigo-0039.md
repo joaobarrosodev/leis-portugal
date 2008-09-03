@@ -46,9 +46,9 @@ a) Os ovos de incubação recolhidos na exploração durante o período compreen
 
 b) As aves de capoeira já nascidas de ovos recolhidos na exploração durante o período compreendido entre a data provável de introdução da GAFP na exploração e a adopção das medidas previstas na presente directiva são, sempre que possível, colocadas sob supervisão oficial, devendo ser efectuadas investigações de acordo com o manual de diagnóstico;
 
-c) Os ovos já presentes na exploração ou que nela tenham sido produzidos posteriormente, mas antes do despovoamento previsto no n.º 2, são, desde que o risco de propagação da GAFP seja minimizado, transportados: i) para um centro de acondicionamento designado pela autoridade competente (“centro de acondicionamento designado”), desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente; ii) para um estabelecimento de fabrico de ovoprodutos, conforme definido no Capítulo II da Secção X do Anexo III do Regulamento (CE) n.º 853/2004, a fim de serem manuseados e tratados em conformidade com o Capítulo XI do Anexo II do Regulamento (CE) n.º 852/2004; ou iii) para eliminação;
+c) Os ovos já presentes na exploração ou que nela tenham sido produzidos posteriormente, mas antes do despovoamento previsto no n.º 2, são, desde que o risco de propagação da GAFP seja minimizado, transportados:
 
-i) para um centro de acondicionamento designado pela autoridade competente (“centro de acondicionamento designado”), desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente;
+i) para um centro de acondicionamento designado pela autoridade competente («centro de acondicionamento designado»), desde que estejam embalados em embalagens descartáveis e que sejam aplicadas todas as medidas de biossegurança exigidas pela autoridade competente;
 
 ii) para um estabelecimento de fabrico de ovoprodutos, conforme definido no Capítulo II da Secção X do Anexo III do Regulamento (CE) n.º 853/2004, a fim de serem manuseados e tratados em conformidade com o Capítulo XI do Anexo II do Regulamento (CE) n.º 852/2004; ou
 
@@ -60,7 +60,7 @@ e) O estrume, o chorume e o material de cama susceptíveis de estarem contaminad
 
 f) Após o despovoamento, os edifícios utilizados para alojar as aves de capoeira ou as outras aves em cativeiro, os equipamentos susceptíveis de estarem contaminados e os veículos utilizados no transporte de cadáveres, alimentos para animais, estrume, chorume, material de cama e qualquer outro material ou substância susceptíveis de estarem contaminados são submetidos, sem demora, a um ou mais dos procedimentos previstos no artigo 48.º;
 
-g) Os mamíferos de espécies domésticas não entram nem saem da exploração sem autorização da autoridade competente. Esta restrição não se aplica aos mamíferos que tenham acesso apenas às zonas de habitação humana em que: i) não têm qualquer contacto com as aves de capoeira ou outras aves em cativeiro existentes na exploração, e ii) não têm qualquer acesso às gaiolas ou áreas em que são mantidas as aves de capoeira ou outras aves em cativeiro existentes na exploração;
+g) Os mamíferos de espécies domésticas não entram nem saem da exploração sem autorização da autoridade competente. Esta restrição não se aplica aos mamíferos que tenham acesso apenas às zonas de habitação humana em que:
 
 i) não têm qualquer contacto com as aves de capoeira ou outras aves em cativeiro existentes na exploração, e
 

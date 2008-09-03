@@ -10,7 +10,7 @@ c) Os veículos e os equipamentos utilizados no transporte de aves de capoeira o
 
 d) Todas as partes dos veículos utilizados pelo pessoal ou outras pessoas que entram e saem das explorações susceptíveis de terem sido contaminadas são submetidas sem demora a um ou mais dos procedimentos previstos no artigo 48.º;
 
-e) É proibida a entrada ou saída, sem autorização da autoridade competente, de aves de capoeira, outras aves em cativeiro ou mamíferos domésticos de uma exploração. Esta restrição não se aplica aos mamíferos que tenham acesso apenas às zonas de habitação humana em que: i) não têm qualquer contacto com as aves de capoeira ou outras aves em cativeiro existentes na exploração, e ii) não têm qualquer acesso às gaiolas ou áreas em que são mantidas as aves de capoeira ou outras aves em cativeiro existentes na exploração;
+e) É proibida a entrada ou saída, sem autorização da autoridade competente, de aves de capoeira, outras aves em cativeiro ou mamíferos domésticos de uma exploração. Esta restrição não se aplica aos mamíferos que tenham acesso apenas às zonas de habitação humana em que:
 
 i) não têm qualquer contacto com as aves de capoeira ou outras aves em cativeiro existentes na exploração, e
 

@@ -14,9 +14,9 @@ e) As aves de capoeira provenientes da zona de protecção são mantidas separad
 
 f) O veterinário oficial garante que é efectuado um exame pormenorizado das aves de capoeira no matadouro designado, aquando da chegada das aves de capoeira e depois do seu abate;
 
-g) A carne não entra no comércio intracomunitário nem internacional e ostenta a marca sanitária destinada a carne fresca, prevista no Anexo II da Directiva 2002/99/CE do Conselho, de 16 de Dezembro de 2002, que estabelece as regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano [([^15])](http://publications.europa.eu/resource/cellar/1733cf94-4a12-466b-b23d-17ff679468be.0016.03/DOC_1#ntr15-L_2006010PT.01001601-E0015), salvo decisão em contrário tomada nos termos do n.º 3 do artigo 64.º da presente directiva;
+g) A carne não entra no comércio intracomunitário nem internacional e ostenta a marca sanitária destinada a carne fresca, prevista no Anexo II da Directiva 2002/99/CE do Conselho, de 16 de Dezembro de 2002, que estabelece as regras de polícia sanitária aplicáveis à produção, transformação, distribuição e introdução de produtos de origem animal destinados ao consumo humano ([^15^](http://publications.europa.eu/resource/cellar/bc3102f0-e964-4bc8-8273-1ef46cd04989.0018.03/DOC_2#E0015)), salvo decisão em contrário tomada nos termos do n.º 3 do artigo 64.º da presente directiva;
 
-h) A carne é obtida, desmanchada, transportada e armazenada separadamente da carne destinada ao comércio intracomunitário e internacional e é utilizada de modo a evitar que seja introduzida em produtos à base de carne destinados ao comércio intracomunitário ou internacional, a não ser que: i) tenha sido submetida a um tratamento estabelecido no Anexo III da Directiva 2002/99/CE, ou ii) seja tomada uma decisão em contrário, nos termos do n.º 3 do artigo 64.º
+h) A carne é obtida, desmanchada, transportada e armazenada separadamente da carne destinada ao comércio intracomunitário e internacional e é utilizada de modo a evitar que seja introduzida em produtos à base de carne destinados ao comércio intracomunitário ou internacional, a não ser que:
 
 i) tenha sido submetida a um tratamento estabelecido no Anexo III da Directiva 2002/99/CE, ou
 

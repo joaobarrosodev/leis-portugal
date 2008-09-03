@@ -20,7 +20,7 @@ Para efeitos da presente directiva, entende-se por:
 
 9) «Exploração comercial de aves de capoeira», uma exploração em que são mantidas aves de capoeira para fins comerciais;
 
-10) «Exploração não comercial», uma exploração em que são mantidas aves de capoeira ou outras aves em cativeiro pelos próprios donos: a) Para consumo ou uso próprios; ou b) Como aves de companhia;
+10) «Exploração não comercial», uma exploração em que são mantidas aves de capoeira ou outras aves em cativeiro pelos próprios donos:
 
 a) Para consumo ou uso próprios; ou
 
@@ -52,7 +52,7 @@ b) Como aves de companhia;
 
 23) «Abate», qualquer processo que provoque a morte de um mamífero ou de uma ave de capoeira por sangria para fins de consumo humano;
 
-24) «Eliminação», o acto de recolher, transportar, armazenar, manusear, transformar e utilizar ou eliminar subprodutos animais em conformidade com: a) O Regulamento (CE) n.º 1774/2002; ou b) As normas aprovadas nos termos do n.º 2 do artigo 64.º;
+24) «Eliminação», o acto de recolher, transportar, armazenar, manusear, transformar e utilizar ou eliminar subprodutos animais em conformidade com:
 
 a) O Regulamento (CE) n.º 1774/2002; ou
 
@@ -66,7 +66,7 @@ b) As normas aprovadas nos termos do n.º 2 do artigo 64.º;
 
 28) «Foco», uma exploração em relação à qual a autoridade competente tenha confirmado a presença de gripe aviária;
 
-29) «Foco primário», um foco não relacionado, do ponto de vista epidemiológico, com um foco anterior, verificado na mesma região de um Estado-Membro, na acepção da alínea p) do ponto 2) do artigo 2.º da Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína [([^14])](http://publications.europa.eu/resource/cellar/1733cf94-4a12-466b-b23d-17ff679468be.0016.03/DOC_1#ntr14-L_2006010PT.01001601-E0014), ou o primeiro foco numa região diferente do mesmo Estado-Membro;
+29) «Foco primário», um foco não relacionado, do ponto de vista epidemiológico, com um foco anterior, verificado na mesma região de um Estado-Membro, na acepção da alínea p) do ponto 2) do artigo 2.º da Directiva 64/432/CEE do Conselho, de 26 de Junho de 1964, relativa a problemas de fiscalização sanitária em matéria de comércio intracomunitário de animais das espécies bovina e suína ([^14^](http://publications.europa.eu/resource/cellar/bc3102f0-e964-4bc8-8273-1ef46cd04989.0018.03/DOC_2#E0014)), ou o primeiro foco numa região diferente do mesmo Estado-Membro;
 
 30) «Estratégia de diferenciação dos animais infectados dos vacinados (estratégia DIVA)», uma estratégia de vacinação que permite a diferenciação entre animais vacinados/infectados e animais vacinados/não infectados, mediante a aplicação de um teste de diagnóstico concebido para detectar anticorpos contra o vírus selvagem e a utilização de aves-sentinela não vacinadas;
 

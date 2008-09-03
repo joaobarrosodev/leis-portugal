@@ -12,7 +12,7 @@ b) Critérios e métodos a aplicar quando são efectuados exames clínicos ou *p
 
 c) Critérios e métodos a aplicar na recolha de amostras de aves de capoeira ou de outras aves em cativeiro para testes laboratoriais destinados a confirmar ou a excluir a presença de gripe aviária, incluindo métodos de amostragem com vista à despistagem serológica ou virológica efectuada de acordo com a presente directiva;
 
-d) Testes laboratoriais a utilizar no diagnóstico da gripe aviária, incluindo: i) testes para o diagnóstico diferencial, ii) testes para distinguir os vírus GAAP dos vírus GAFP, iii) testes adequados para distinguir as aves vacinadas das aves infectadas com a estirpe selvagem do vírus da gripe aviária, iv) critérios de avaliação dos resultados dos testes laboratoriais;
+d) Testes laboratoriais a utilizar no diagnóstico da gripe aviária, incluindo:
 
 i) testes para o diagnóstico diferencial,
 

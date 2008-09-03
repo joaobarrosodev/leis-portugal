@@ -8,7 +8,7 @@ a) Sejam colocadas dentro de um edifício na exploração e aí mantidas. Sempre
 
 b) Sejam submetidas a vigilância e testes suplementares, de acordo com o manual de diagnóstico, e não sejam deslocadas enquanto os testes laboratoriais não indicarem que já não representam nenhum risco significativo de propagação da GAAP; e
 
-c) Não saiam da exploração de origem, excepto para abate ou para outra exploração: i) localizada no mesmo Estado-Membro, de acordo com as instruções da autoridade competente, ou ii) localizada noutro Estado-Membro, desde que o Estado-Membro de destino dê o seu acordo.
+c) Não saiam da exploração de origem, excepto para abate ou para outra exploração:
 
 i) localizada no mesmo Estado-Membro, de acordo com as instruções da autoridade competente, ou
 
