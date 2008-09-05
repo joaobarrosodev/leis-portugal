@@ -7,3 +7,5 @@
 3 - A dispensa temporária de identificação e a codificação a que se referem os números anteriores são reguladas por portaria do Ministro da Justiça.
 
 4 - A autorização da dispensa temporária de identificação e da codificação referida nos números anteriores é da competência do director nacional.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

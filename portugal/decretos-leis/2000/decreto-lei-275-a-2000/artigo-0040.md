@@ -13,3 +13,5 @@
 6 - O director do Laboratório de Polícia Científica pode propor ao director nacional que, em casos excepcionais, os exames sejam realizados em estabelecimento da especialidade acreditados nos termos do número anterior.
 
 7 - Sem prejuízo do serviço da Polícia Judiciária e demais órgãos de polícia criminal a que deve apoio, a colaboração do Laboratório de Polícia Científica pode ser extensiva a qualquer entidade ou serviços oficiais.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

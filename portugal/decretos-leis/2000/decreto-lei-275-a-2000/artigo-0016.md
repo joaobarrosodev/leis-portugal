@@ -7,3 +7,5 @@
 3 - O pessoal da carreira de segurança, quando devidamente identificado e em missão de serviço, tem o acesso referido nos números anteriores.
 
 4 - O director nacional, quando as circunstâncias e o tipo de funções o justifiquem, pode emitir, fora dos casos previstos nos números anteriores, credenciais que sirvam de livre acesso aos locais e durante o período que nelas sejam fixados, nunca superior a 60 dias, prorrogáveis por despacho fundamentado.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

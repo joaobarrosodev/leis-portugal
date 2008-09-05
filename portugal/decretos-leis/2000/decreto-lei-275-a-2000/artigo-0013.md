@@ -13,3 +13,5 @@ d) Observar estritamente, e com a diligência devida, a tramitação, os prazos 
 e) Actuar com a decisão e a prontidão necessárias, quando da sua actuação dependa impedir a prática de um dano grave, imediato e irreparável, observando os princípios da adequação, da oportunidade e da proporcionalidade na utilização dos meios disponíveis;
 
 f) Agir com a determinação necessária, mas sem recorrer à força mais do que o estritamente razoável para cumprir uma tarefa legalmente exigida ou autorizada.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

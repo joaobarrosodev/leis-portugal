@@ -6,4 +6,6 @@
 
 3 - Para efeitos do disposto no número anterior, considera-se em serviço a deslocação entre a residência e o local normal de trabalho.
 
-4 - Por despacho conjunto do Ministro da Justiça e do membro do Governo que tutela a área dos transportes, é fixado anualmente o encargo decorrente da atribuição do direito previsto nos n.os 1 e 2, a suportar pelo Cofre dos Conservadores, Notários e Funcionários de Justiça.
+4 - Por despacho conjunto do Ministro da Justiça e do membro do Governo que tutela a área dos transportes, é fixado anualmente o encargo decorrente da atribuição do direito previsto nos n.os 1 e 2, despesa a suportar pelo orçamento da PJ.
+
+> Alterado pelo/a Artigo 57.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

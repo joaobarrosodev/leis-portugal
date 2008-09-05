@@ -7,3 +7,5 @@
 3 - As declarações a que alude o número anterior, quando admissíveis, dependem de prévia autorização do director nacional ou dos directores nacionais-adjuntos, sob pena de procedimento disciplinar, sem prejuízo da responsabilidade penal a que houver lugar.
 
 4 - As acções de prevenção e os processos contra-ordenacionais, disciplinares, de inquérito, de sindicância, de averiguações bem como de inspecção estão sujeitos ao segredo profissional, nos termos da lei geral.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

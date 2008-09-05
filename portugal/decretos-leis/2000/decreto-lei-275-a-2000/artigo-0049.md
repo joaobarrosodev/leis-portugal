@@ -29,3 +29,5 @@ e) Seis representantes do restante pessoal da Polícia Judiciária.
 4 - Os directores nacionais-adjuntos referidos nas alíneas b) e d) do n.º 2 são designados pelo director nacional.
 
 5 - Os directores nacionais-adjuntos, nas suas faltas ou impedimentos, são substituídos pelos respectivos subdirectores nacionais-adjuntos.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

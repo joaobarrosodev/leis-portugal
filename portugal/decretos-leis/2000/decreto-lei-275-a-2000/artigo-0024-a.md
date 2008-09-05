@@ -6,4 +6,6 @@
 
 3 - As demais regras de gestão orçamental deste tipo de despesas são fixadas por despacho conjunto dos Ministros das Finanças e da Justiça.
 
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 43/2003 - Diário da República n.º 61/2003, Série I-A de 2003-03-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2003-215078), em vigor a partir de 2003-03-18

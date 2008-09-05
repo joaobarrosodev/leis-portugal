@@ -5,3 +5,5 @@
 2 - As competências previstas nos artigos 30.º a 33.º que funcionalmente devam ser desenvolvidas na área territorial de intervenção dos departamentos de investigação criminal são orientadas e coordenadas pelos directores nacionais-adjuntos da direcção central respectiva, em articulação com o coordenador superior de investigação criminal ou o coordenador de investigação criminal do Departamento de Investigação Criminal, observando-se a disciplina fixada pelo director nacional.
 
 3 - Os coordenadores que chefiam departamentos de investigação criminal têm a competência conferida aos directores nacionais-adjuntos nas directorias.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

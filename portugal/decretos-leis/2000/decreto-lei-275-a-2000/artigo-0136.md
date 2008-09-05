@@ -11,3 +11,5 @@ b) De um trabalho versando um tema que estabeleça uma clara e nítida correlaç
 3 - Têm acesso ao escalão 6 os especialistas auxiliares do escalão 5 com três anos de permanência no escalão classificados de Bom com distinção e mediante procedimento interno de selecção, que consiste na apreciação do currículo profissional.
 
 4 - O ingresso na carreira de especialista auxiliar faz-se de entre indivíduos aprovados em estágio habilitados com o 11.º ano ou equivalente e possuidores de carta de condução de veículos ligeiros.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

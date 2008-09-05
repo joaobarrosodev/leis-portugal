@@ -19,3 +19,5 @@ a) Indivíduos habilitados com curso superior que não confira o grau de licenci
 b) Especialistas-adjuntos e auxiliares - 25%.
 
 6 - Se, decorrido um concurso, o número de candidatos aprovados não preencher as percentagens fixadas no numero anterior, os lugares sobrantes são distribuídos pelos outros candidatos.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

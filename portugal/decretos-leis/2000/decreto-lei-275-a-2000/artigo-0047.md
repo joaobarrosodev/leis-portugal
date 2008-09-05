@@ -21,3 +21,5 @@ d) Elaborar relatórios e análises estatísticas sobre o estado e a evolução 
 e) Preparar, em articulação com as unidades orgânicas envolvidas, a elaboração de directivas, de instruções permanentes de serviço ou de regulamentos que forem determinados pelo director nacional;
 
 f) Dinamizar a realização de acções e de estudos de direito e polícia comparada nos domínios da polícia judiciária e criminal, da informação criminal, da polícia técnica, da polícia científica, da perícia e da cooperação.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

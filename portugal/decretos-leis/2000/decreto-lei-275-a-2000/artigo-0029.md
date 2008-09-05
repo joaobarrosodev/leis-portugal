@@ -5,3 +5,5 @@
 2 - As direcções centrais são constituídas por secções e brigadas centrais e por um núcleo de expediente e arquivo.
 
 3 - A estrutura organizativa e a dotação de pessoal das direcções centrais é aprovada por despacho do director nacional.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

@@ -17,3 +17,5 @@ f) Captura ou atentado à segurança de transporte por ar, água, caminho de fer
 g) Executados com bombas, granadas, matérias ou engenhos explosivos, armas de fogo proibidas e objectos armadilhados, armas nucleares, químicas ou radioactivas;
 
 h) Roubo em instituições de credito, repartições da Fazenda Pública e correios.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

@@ -15,3 +15,5 @@ c) Se encontrem inabilitados ou fisicamente incapazes por período superior a se
 d) Faltem injustificadamente às reuniões por duas vezes consecutivas ou quatro interpoladas.
 
 4 - Em caso de renúncia ou perda de mandato, é chamado o suplente mais votado e, se tal for inviável, procede-se a eleição intercalar.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05

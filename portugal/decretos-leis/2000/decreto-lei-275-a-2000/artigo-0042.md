@@ -13,3 +13,5 @@ a) Realizar perícias contabilísticas, financeiras, económicas e bancárias e 
 b) Coadjuvar as autoridades judiciárias, prestando assessoria técnica nas fases de inquérito, de instrução e de julgamento.
 
 3 - O Departamento de Perícia Financeira e Contabilística goza de autonomia técnica e científica.
+
+> Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05
