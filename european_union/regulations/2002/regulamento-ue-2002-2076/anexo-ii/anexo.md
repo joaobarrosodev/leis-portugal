@@ -5,7 +5,7 @@
 | Substância activa | Estado-Membro | Utilizações |
 | 2-aminobutano | Reino Unido | Batata de semente armazenada |
 | Irlanda | Batata de semente armazenada |  |
-| 1,3-dicloropropeno (cis) | Países Baixos | Bolbos de flores, morangos, produtos hortícolas, árvores em viveiro, culturas perenes e material de replantação de pomares |
+| 1,3 -dicloropropeno (cis) | Países Baixos | Bolbos de flores, morangos, produtos hortícolas, árvores em viveiro, culturas perenes e material de replantação de pomares |
 | [▼M3](http://publications.europa.eu/resource/celex/32004R1765) |  |  |
 | 4-CPA (ácido 4-clorofenoxiacético) | Grécia | Uvas (sem grainha) |
 | Espanha | Tomates, beringelas |  |
@@ -20,7 +20,7 @@
 | Bromopropilato | Bélgica | Feijão |
 | Itália | Pomóideas, vinhas |  |
 | Espanha | Limões, tomates, pomóideas, vinhas |  |
-| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009)] | Países Baixos | Frutos |
+| Hidróxido de cálcio [cal apagada [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009)] | Países Baixos | Frutos |
 | Cartape | Itália | Pomóideas, prunóideas, tomates, beringelas, pimentos, melões, aboborinhas, plantas ornamentais |
 | Quinometionato | Grécia | Melão, melancia |
 | Espanha | Cucurbitáceas |  |
@@ -97,7 +97,7 @@
 | França | Aipos, lentilhas, alhos franceses |  |
 | Piridafentião | Espanha | Vinhas, prados, limões |
 | Resmetrina | Reino Unido | Cogumelos |
-| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009) | Áustria | Silvicultura |
+| Pó de rocha [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009) | Áustria | Silvicultura |
 | Setoxidime | Áustria | Morangos |
 | Bélgica | Alhos franceses, feijão, couves |  |
 | Itália | Produtos hortícolas |  |
@@ -106,7 +106,7 @@
 | Irlanda | Couves, couves-de-bruxelas, couves-galegas |  |
 | Tiossulfato de sódio e prata | Dinamarca | Flores de corte, plantas em vasos |
 | Sulfotepe | Alemanha | Plantas ornamentais e produtos hortícolas em estufa |
-| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/5625dea9-dcf7-4b1a-93bb-6e14e0f46cb1.0017.03/DOC_1#E0009) | Irlanda | Como desinfectante |
+| Ácidos de alcatrão [(^1^)](http://publications.europa.eu/resource/cellar/ea1c96ae-8b9e-46a2-8a2a-94ee6d565973.0015.02/DOC_1#E0009) | Irlanda | Como desinfectante |
 | Reino Unido | Como desinfectante |  |
 | Temefos | Espanha | Arroz |
 | Terbacil | Espanha | Hortelãs |
