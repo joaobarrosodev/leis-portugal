@@ -52,6 +52,8 @@
 
 [Artigo 17.º — Publicação da declaração de utilidade pública](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Dever de comunicação](anexo/artigo-0017-a.md)
+
 [Artigo 18.º — Ocupação de prédios vizinhos](anexo/artigo-0018.md)
 
 [Artigo 19.º — Posse administrativa](anexo/artigo-0019.md)
@@ -193,6 +195,8 @@
 [Artigo 75.º — Audiência da entidade e de outros interessados](anexo/artigo-0075.md)
 
 [Artigo 76.º — Publicidade da decisão](anexo/artigo-0076.md)
+
+[Artigo 76.º-A — Acordo de reversão](anexo/artigo-0076-a.md)
 
 [Artigo 77.º — Pedido de adjudicação](anexo/artigo-0077.md)
 
