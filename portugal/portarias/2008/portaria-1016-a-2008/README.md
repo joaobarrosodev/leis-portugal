@@ -1,0 +1,16 @@
+# Portaria n.º 1016-A/2008
+
+Reduz os preços máximos de venda ao público dos medicamentos genéricos
+
+- Identificador: `pt:dre:351909:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2008-168292588)
+- Registo no leis-portugal: `data/portugal/portarias/2008/portaria-1016-a-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-09-08 | Portaria n.º 1016-A/2008 |
