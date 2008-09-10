@@ -1,4 +1,4 @@
-###### Artigo 13o
+###### Artigo 13.º
 
 1. Cada Estado-membro pode conceder derrogações, no seu território ou, com o acordo do Estado interessado, no território de um outro Estado-membro, a qualquer disposição do presente regulamento aplicável aos transportes efectuados por meio de um veículo que pertença a uma ou a várias das categorias enumeradas:
 
@@ -10,7 +10,7 @@ c) Veículos utilizados para o transporte de mercadorias pelas empresas agrícol
 
 d) Veículos que transportem resíduos de animais ou carcaças não destinadas ao consumo humano;
 
-e) Veículos utilizados no transporte de animais vivos, das quintas aos mercados locais e vice versa, ou dos mercados aos matadouros locais;
+e) Veículos utilizados no transporte de animais vivos, das quintas aos mercados locais e *vice versa,* ou dos mercados aos matadouros locais;
 
 f) Veículos utilizados como lojas nos mercados locais ou na venda porta a porta, ou utilizados para operações bancárias, de câmbio ou de poupança, para serviços de culto, para empréstimo de livros, discos ou cassetes, para manifestações culturais ou exposições, e especialmente equipados para esses fins;
 

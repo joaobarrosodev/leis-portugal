@@ -1,24 +1,24 @@
-**Regulamento (CEE) nº 3820/85 do Conselho, de 20 de Dezembro de 1985, relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários** *Jornal Oficial nº L 370 de 31/12/1985 p. 0001 - 0007 Edição especial finlandesa: Capítulo 7 Fascículo 3 p. 0113 Edição especial espanhola: Capítulo 07 Fascículo 4 p. 0021 Edição especial sueca: Capítulo 7 Fascículo 3 p. 0113 Edição especial portuguesa: Capítulo 07 Fascículo 4 p. 0021*
+de 20 de Dezembro de 1985
 
-REGULAMENTO (CEE) No 3820/85 DO CONSELHO de 20 de Dezembro de 1985 relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários
+relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 75o;
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 75.º;
 
-Tendo em conta a Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável (1) e, nomeadamente, a sua secção III,
+Tendo em conta a Decisão do Conselho, de 13 de Maio de 1965, relativa à harmonização de determinadas disposições com incidência sobre a concorrência no domínio dos transportes ferroviários, rodoviários e por via navegável ([^1^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0001)) e, nomeadamente, a sua secção III,
 
-Tendo em conta a proposta da Comissão (2),
+Tendo em conta a proposta da Comissão ([^2^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Parlamento Europeu (3),
+Tendo em conta o parecer do Parlamento Europeu ([^3^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social (4),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0004)),
 
-Considerando que no domínio dos transportes rodoviários, as disposições comunitárias em matéria social são fixadas pelo Regulamento (CEE) no 543/69 (5), com a última redacção que lhe foi dada pelo Regulamento (CEE) no 2829/77 (6); que estas disposições têm em vista a harmonização das condições de concorrência entre os transportes terrestres, nomeadamente no que se refere ao sector rodoviário, bem como o melhoramento das condições de trabalho e da segurança rodoviária; que os progressos alcançados nestes domínios devem ser preservados e aprofundados, mas que é necessário tomar flexíveis as disposições do referido regulamento sem prejuízo dos seus objectivos;
+Considerando que no domínio dos transportes rodoviários, as disposições comunitárias em matéria social são fixadas pelo Regulamento (CEE) n.º 543/69 ([^5^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0005)), com a última redacção que lhe foi dada pelo Regulamento (CEE) n.º 2829/77 ([^6^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0006)); que estas disposições têm em vista a harmonização das condições de concorrência entre os transportes terrestres, nomeadamente no que se refere ao sector rodoviário, bem como o melhoramento das condições de trabalho e da segurança rodoviária; que os progressos alcançados nestes domínios devem ser preservados e aprofundados, mas que é necessário tomar flexíveis as disposições do referido regulamento sem prejuízo dos seus objectivos;
 
-Considerando que, tendo em conta as alterações acima referidas, convém, por motivos de clareza, reunir num texto único o conjunto das disposições aplicáveis na matéria e, consequentemente, revogar o Regulamento (CEE) no 543/69; que convém, contudo, manter em vigor por um determinado prazo as isenções previstas no artigo 4o para determinados veículos e as disposições do artigo 15o para determinados transportes de passageiros;
+Considerando que, tendo em conta as alterações acima referidas, convém, por motivos de clareza, reunir num texto único o conjunto das disposições aplicáveis na matéria e, consequentemente, revogar o Regulamento (CEE) n.º 543/69; que convém, contudo, manter em vigor por um determinado prazo as isenções previstas no artigo 4.º para determinados veículos e as disposições do artigo 15.º para determinados transportes de passageiros;
 
-Considerando que as disposições do presente regulamento, relativas às condições de trabalho não podem prejudicar a competência dos parceiros sociais de estipularem, nomeadamente no âmbito de convenções colectivas de trabalho, disposições mais favoráveis para os trabalhadores; que, tendo em vista favorecer o progresso social ou melhorar a segurança rodoviária, cada Estado-membro deve conservar a faculdade de aplicar determinadas medidas adeguadas;
+Considerando que as disposições do presente regulamento, ralativas às condições de trabalho não podem prejudicar a competência dos parceiros sociais de estipularem, nomeadamente no âmbito de convenções colectivas de trabalho, disposições mais favoráveis para os trabalhadores; que, tendo em vista favorecer o progresso social ou melhorar a segurança rodoviária, cada Estado-membro deve conservar a faculdade de aplicar determinadas medidas adeguadas;
 
 Considerando que, tendo em conta a diminiução dos efectivos de ajudantes de condutor e de cobradores, já não é necessário regulamentar o descanso dos membros da tripulação para além do condutor;
 
@@ -52,7 +52,7 @@ Considerando que o desenrolar das viagens é facilitado se o condutor tiver a po
 
 Considerando que o prolongamento dos periódos de repouso semanais traz vantagens para o progresso social e segurança rodoviária, ao mesmo tempo que se permite a diminuição destes períodos de repouso desde que o condutor venha a ser compensado dos períodos de repouso não gozados, num local à sua escolha e dentro de um determinado prazo;
 
-Considerando que inúmeros transportes rodoviários na Comunidade utilizam o barco de passagem (ferry-boat) ou o caminho de ferro numa parte do seu percurso; que é necessário que a regulamentação preveja disposições referentes aos períodos de repouso diário adequados a estes transportes;
+Considerando que inúmeros transportes rodoviários na Comunidade utilizam o barco de passagem *(ferry-boat)* ou o caminho de ferro numa parte do seu percurso; que é necessário que a regulamentação preveja disposições referentes aos períodos de repouso diário adequados a estes transportes;
 
 Considerando que, por motivos de segurança na circulação rodoviária, devem ser proibidos os prémios estabelecidos em função da distância a percorrer e/ou da tonelagem transportada os quais podem comprometer a segurança rodoviária;
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-12-31 | Regulamento (CEE) nº 3820/85 do Conselho, de 20 de Dezembro de 1985 |
+| 2008-09-10 | DIRECTIVA 2003/59/CE |

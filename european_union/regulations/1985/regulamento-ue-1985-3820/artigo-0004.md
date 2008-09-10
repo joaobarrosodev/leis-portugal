@@ -1,4 +1,4 @@
-###### Artigo 4o
+###### Artigo 4.º
 
 O presente regulamento não se aplica aos transportes efectuados por meio de:
 

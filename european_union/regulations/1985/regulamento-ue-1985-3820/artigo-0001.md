@@ -1,4 +1,4 @@
-###### Artigo 1o
+###### Artigo 1.º
 
 Para efeitos do presente regulamento, entende-se por:
 
@@ -22,4 +22,4 @@ d) «Semi-reboque»: um reboque sem eixo dianteiro acoplado de tal modo que uma 
 
 6. «Peso máximo autorizado»: o peso máximo admissível do veículo em carga em ordem de marcha.
 
-7. «Serviços regulares de passageiros»: os transportes nacionais e internacionais referidos no artigo 1o do Regulamento no 117/66/CEE do Conselho, e 28 de Julho de 1966, relativo ao estabelecimento de regras comuns para os transportes rodoviários internacionais de passageiros efectuados em autocarros (7).
+7. «Serviços regulares de passageiros»: os transportes nacionais e internacionais referidos no artigo 1.º do Regulamento n.º 117/66/CEE do Conselho, e 28 de Julho de 1966, relativo ao estabelecimento de regras comuns para os transportes rodoviários internacionais de passageiros efectuados em autocarros ([^7^](http://publications.europa.eu/resource/cellar/5c7ae8ca-0790-4263-ad63-c2f3ab6d4396.0018.03/DOC_1#E0007)).
