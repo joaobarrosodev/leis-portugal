@@ -1,0 +1,9 @@
+###### Artigo 126.º — Limites máximos dos períodos normais de trabalho
+
+1 - O período normal de trabalho não pode exceder sete horas por dia nem trinta e cinco horas por semana.
+
+2 - O trabalho a tempo completo corresponde ao período normal de trabalho semanal e constitui o regime regra de trabalho dos trabalhadores integrados nas carreiras gerais, correspondendo-lhe as remunerações base mensais legalmente previstas.
+
+3 - Há tolerância de quinze minutos para as transacções, operações e serviços começados e não acabados na hora estabelecida para o termo do período normal de trabalho diário, não sendo, porém, de admitir que tal tolerância deixe de revestir carácter excepcional, devendo o acréscimo de trabalho ser pago quando perfizer quatro horas ou no termo de cada ano civil.
+
+4 - O período normal de trabalho diário dos trabalhadores que prestem trabalho exclusivamente nos dias de descanso semanal dos restantes trabalhadores do órgão ou serviço pode ser aumentado, no máximo, em quatro horas diárias, sem prejuízo do disposto em instrumento de regulamentação colectiva de trabalho.

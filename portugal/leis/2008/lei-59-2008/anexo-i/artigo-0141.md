@@ -1,0 +1,5 @@
+###### Artigo 141.º — Mapas de horário de trabalho
+
+1 - Sem prejuízo do disposto no n.º 3 do artigo 135.º, em todos os locais de trabalho deve ser afixado, em lugar bem visível, um mapa de horário de trabalho, elaborado pela entidade empregadora pública de harmonia com as disposições legais e com os instrumentos de regulamentação colectiva de trabalho aplicáveis.
+
+2 - As condições de publicidade dos horários de trabalho do pessoal afecto à condução de veículos automóveis são estabelecidas em despacho conjunto dos membros do Governo responsáveis pela área da Administração Pública e pelo sector dos transportes, ouvidas as organizações sindicais interessadas.
