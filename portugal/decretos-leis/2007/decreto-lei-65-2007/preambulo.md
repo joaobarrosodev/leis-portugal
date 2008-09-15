@@ -19,5 +19,3 @@ Foram ouvidas, a título facultativo, a Associação Portuguesa da Indústria Fa
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 103.º do Decreto-Lei n.º 176/2006, de 30 de Agosto, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 6.º, Decreto-Lei n.º 48-A/2010 - Diário da República n.º 93/2010, 1º Suplemento, Série I de 2010-05-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-a-2010-227779) O presente decreto-lei, com as alterações introduzidas pelo artigo 4.º do Decreto-Lei n.º 48-A/2010, aplica-se aos preços de venda ao público já aprovados.

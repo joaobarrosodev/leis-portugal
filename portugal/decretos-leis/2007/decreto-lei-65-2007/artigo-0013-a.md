@@ -1,0 +1,5 @@
+###### Artigo 13.º-A — Redução dos preços dos medicamentos
+
+Os preços dos medicamentos podem ser objecto de redução, a título excepcional, fundamentada na regularização do respectivo mercado, mediante portaria conjunta dos membros do Governo responsáveis pelas áreas da economia e da saúde.
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 184/2008 - Diário da República n.º 172/2008, Série I de 2008-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/184-2008-454035), em vigor a partir de 2008-09-15
