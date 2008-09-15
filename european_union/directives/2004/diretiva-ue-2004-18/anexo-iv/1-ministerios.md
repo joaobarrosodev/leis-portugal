@@ -6,7 +6,7 @@
 | — Ministère des affaires sociales, du travail et de la solidarité | — Ministério dos Assuntos Sociais, do Trabalho e da Solidariedade |
 | — Ministère de l'agriculture, de l'alimentation, de la pêche et des affaires rurales | — Ministério da Agricultura, Alimentação, Pescas e Assuntos Rurais |
 | — Ministère de la culture et de la communication | — Ministério da Cultura e da Comunicação |
-| — Ministère de la défense [(^1^)](http://publications.europa.eu/resource/cellar/93b81624-f7cd-4816-b730-96ca60b79b1b.0017.03/DOC_1#E0039) | — Ministério da Defesa |
+| — Ministère de la défense [(^1^)](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0041) | — Ministério da Defesa |
 | — Ministère de l'écologie et du développement durable | — Ministério da Ecologia e do Desenvolvimento Sustentável |
 | — Ministère de l'économie, des finances et de l'industrie | — Ministério da Economia, Finanças e da Indústria |
 | — Ministère de l'équipement, des transports, du logement, du tourisme et de la mer | — Ministério do Equipamento, dos Transportes, da Habitação, do Turismo e do Mar |

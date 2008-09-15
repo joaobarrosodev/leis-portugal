@@ -28,12 +28,12 @@
 | Opetushallitus – Utbildningsstyrelsen | Conselho Nacional da Educação |
 | Valtion elokuvatarkastamo – Statens filmgranskningsbyrå | Instituto de Controlo da Produção Cinematográfica |
 | PUOLUSTUSMINISTERIÖ – FÖRSVARSMINISTERIET | MINISTÉRIO DA DEFESA |
-| Puolustusvoimat [(^1^)](http://publications.europa.eu/resource/cellar/93b81624-f7cd-4816-b730-96ca60b79b1b.0017.03/DOC_1#E0043) – Försvarsmakten | Forças de Defesa |
+| Puolustusvoimat [(^1^)](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0045) – Försvarsmakten | Forças de Defesa |
 | SISÄASIAINMINISTERIÖ – INRIKESMINISTERIET | MINISTÉRIO DO INTERIOR |
 | Väestörekisterikeskus –Befolkningsregistercentralen | Registo Civil |
 | Keskusrikospoliisi – Centralkriminalpolisen | Polícia Judiciária |
 | Liikkuva poliisi – Rörliga polisen | Polícia de Trânsito |
-| Rajavartiolaitos [(^1^)](http://publications.europa.eu/resource/cellar/93b81624-f7cd-4816-b730-96ca60b79b1b.0017.03/DOC_1#E0043) – Gränsbevakningsväsendet | Guarda de Fronteiras |
+| Rajavartiolaitos [(^1^)](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0045) – Gränsbevakningsväsendet | Guarda de Fronteiras |
 | SOSIAALI- JA TERVEYSMINISTERIÖ | MINISTÉRIO DOS ASSUNTOS SOCIAIS E DA SAÚDE |
 | Työttömyysturvalautakunta – Arbetslöshetsnämnden | Instituto do Desemprego |
 | Tarkastuslautakunta – Prövningsnämnden | Tribunal de Recurso |
