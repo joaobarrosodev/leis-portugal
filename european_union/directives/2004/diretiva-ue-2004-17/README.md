@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-01-01 | REGULAMENTO (CE) N. o 2083/2005 |
 | 2007-01-01 | DIRECTIVA 2006/97/CE DO CONSELHO de 20 de Novembro de 2006 |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1422/2007 |
+| 2008-09-15 | REGULAMENTO (CE) N. o 213/2008 |

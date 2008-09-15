@@ -1,4 +1,4 @@
-### QUADRO DE CORRESPONDÊNCIA ([^42^](http://publications.europa.eu/resource/cellar/a21b24fc-2fc6-4246-994a-bdd08e732d0d.0017.03/DOC_1#E0049))
+### QUADRO DE CORRESPONDÊNCIA ([^42^](http://publications.europa.eu/resource/cellar/db21fc93-a36f-4a7b-8f16-3509fd33ac9b.0017.03/DOC_1#E0051))
 
 | Presente Directiva | Directiva 93/38/CEE |  |
 | --- | --- | --- |
@@ -96,8 +96,8 @@
 | Artigo 24.º alínea e) | Artigo 1.º n.º 4,c,vi |  |
 |  | Artigo 1.º n.º 4, c, ii e anexo XVI A, nota de pé de página 2 | Suprimido |
 | Artigo 25.º | Artigo 11.º | Alterado |
-| Artigo 26.º alínea a) | Artigo 9.º n.º 1,a | Adaptado |
-| Artigo 26.º alínea b) | Artigo 9.º n.º 1,b | Adaptado |
+| Artigo 26.º alínea a) | Artigo 9.º n.º 1, a | Adaptado |
+| Artigo 26.º alínea b) | Artigo 9.º n.º 1, b | Adaptado |
 |  | Artigo 9.º, n.º 2 | Suprimido |
 |  | Artigo 3.º, n.º 1 | Suprimido |
 | Artigo 27.º | Artigo 3.º n.º 2 | Alterado |

@@ -1,5 +1,5 @@
 ### Bélgica
 
-— DistrigazDistrigaz/ NV Distrigaz.NV Distrigaz
+— DistrigazDistrigaz / NV Distrigaz.
 
 — Comunas e intercomunais, neste sector das respectivas actividades.
