@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-12-16 | Regulamento (CE) n.° 2195/2002 do Parlamento Europeu e do Conselho de 5 de Novembro de 2002 |
 | 2003-12-20 | REGULAMENTO (CE) N. o 2151/2003 |
+| 2008-09-15 | REGULAMENTO (CE) N. o 213/2008 |

@@ -8,17 +8,17 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente o n.º 2 do seu artigo 47.º e os seus artigos 55.º e 95.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0003)),
 
-Deliberando de acordo com o procedimento previsto no artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0004)),
+Deliberando de acordo com o procedimento previsto no artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0004)),
 
 (1) O recurso a diferentes nomenclaturas prejudica a liberalização e a transparência dos contratos públicos europeus. O seu impacto sobre a qualidade e os prazos de publicação dos anúncios restringe realmente o acesso dos operadores económicos aos contratos públicos.
 
-(2) Na Recomendação 96/527/CE ([^5^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0005)), a Comissão convidava as entidades adjudicantes a utilizar, para a descrição do objecto dos respectivos contratos, o Vocabulário Comum para os Contratos Públicos (*Common Procurement Vocabulary* — CPV), elaborado com base em certas nomenclaturas existentes no sentido de uma melhor adequação às especificidades do sector dos contratos públicos.
+(2) Na Recomendação 96/527/CE ([^5^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0005)), a Comissão convidava as entidades adjudicantes a utilizar, para a descrição do objecto dos respectivos contratos, o Vocabulário Comum para os Contratos Públicos (*Common Procurement Vocabulary* — CPV), elaborado com base em certas nomenclaturas existentes no sentido de uma melhor adequação às especificidades do sector dos contratos públicos.
 
 (3) É necessário, agora, unificar, através de um sistema único de classificação dos contratos públicos, as referências utilizadas pelas entidades adjudicantes para a descrição do objecto dos contratos.
 
@@ -30,7 +30,7 @@ Deliberando de acordo com o procedimento previsto no artigo 251.º do Tratado ([
 
 (7) A estrutura e os códigos do CPV podem carecer de adaptações, ou mesmo de alterações, em função da evolução dos contratos e das necessidades dos utilizadores. Assim, é necessário prever um procedimento de revisão para este efeito.
 
-(8) Devem ser aprovadas as medidas necessárias para a aplicação do presente regulamento, de acordo com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/558f578b-ea21-419a-8ca9-82254f9e8a74.0018.03/DOC_1#E0006)).
+(8) Devem ser aprovadas as medidas necessárias para a aplicação do presente regulamento, de acordo com a Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0006)).
 
 (9) Dado que o objectivo da acção prevista, a saber, o estabelecimento de um sistema de classificação aplicável aos contratos públicos, não pode ser suficientemente alcançado pelos Estados-Membros e pode pois, em razão da dimensão e dos efeitos da acção, ser realizado mais adequadamente a nível comunitário; a Comunidade pode tomar medidas, de acordo com o princípio da subsidiariedade, consagrado no artigo 5.º do Tratado. De acordo com o princípio da proporcionalidade, tal como enunciado nesse artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
 
