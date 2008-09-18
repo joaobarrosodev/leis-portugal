@@ -1,0 +1,3 @@
+###### Artigo 77.º — Medidas de controlo dos medicamentos veterinários aplicáveis aos animais de exploração
+
+Sempre que sejam utilizados medicamentos veterinários, as informações previstas na alínea e) do Artigo 76.º devem ser comunicadas à autoridade ou organismo de controlo antes da comercialização dos animais ou dos produtos animais como provenientes da produção biológica. Os animais tratados devem ser claramente identificados, individualmente no caso dos animais de grande porte, individualmente ou por lotes ou colmeias no caso das aves de capoeira, dos animais de pequeno porte e das abelhas.
