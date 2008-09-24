@@ -1,4 +1,4 @@
-###### Base XI — (Taxas devidas à AGPL)
+###### Base XI — Taxas devidas à APL
 
 1 - Pela utilização das instalações portuárias postas à disposição da concessionária serão devidas por esta à AGPL as taxas a seguir indicadas:
 
@@ -33,3 +33,11 @@ b) De 35% durante os 12 meses seguintes ao período referido na alínea anterior
 7 - Pela mora no pagamento, além de outros efeitos legais, serão devidos à AGPL os juros respectivos.
 
 8 - As taxas referidas na presente base estão sujeitas a revisão anual, que terá por base o índice de preços no consumidor para a cidade de Lisboa, excluindo a habitação.
+
+9 - Ficam isentas de taxas de utilização de instalações portuárias as áreas que acrescem à concessão e em que a concessão realizará investimentos por força da implementação do novo plano de investimentos previsto na base iii.
+
+10 - As isenções previstas no número anterior cessam logo que a procura acumulada a partir de 1 de Janeiro de 2009 exceda 24 936 153 twenty feet equivalent unit (TEU).
+
+11 - Ficam isentas de taxas de operação as movimentações de contentores, expressas em TEU, que se situem no intervalo de quantidade superior a 400 000 TEU por ano e inferior à quantidade máxima prevista para o ano em causa, de acordo com as quantidades indicadas no modelo financeiro utilizado para determinar o período de prorrogação necessário à amortização dos investimentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/2008 - Diário da República n.º 184/2008, Série I de 2008-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2008-452192), em vigor a partir de 2008-09-24

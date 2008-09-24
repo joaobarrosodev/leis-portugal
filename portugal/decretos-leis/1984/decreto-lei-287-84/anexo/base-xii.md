@@ -1,5 +1,7 @@
 ###### Base XII — (Prazo da concessão)
 
-1 - O prazo da concessão será de 20 anos, a contar da data da entrada em exploração do terminal, a qual não poderá ir além de 18 meses após o visto do Tribunal de Contas no contrato.
+1 - A concessão vigora até 31 de Dezembro de 2042.
 
-2 - Decorrido o prazo da concessão, poderá a AGPL acordar com a concessionária o estabelecimento de um novo regime de exploração, mediante novo contrato, por um ou mais períodos de 5 anos.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/2008 - Diário da República n.º 184/2008, Série I de 2008-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-2008-452192), em vigor a partir de 2008-09-24

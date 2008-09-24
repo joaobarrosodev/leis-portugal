@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Objecto e fins da concessão
@@ -16,7 +18,9 @@
 
 [Base II — (Instalações portuárias)](anexo/base-ii.md)
 
-[Base III — (Plano geral do terminal)](anexo/base-iii.md)
+[Base III — Plano de investimentos](anexo/base-iii.md)
+
+[Base III-A — Ampliação da área de concessão](anexo/base-iii-a.md)
 
 [Base IV — (Equipamento portuário)](anexo/base-iv.md)
 
@@ -36,7 +40,7 @@
 
 [Base X — (Deliberações a homologar pela AGPL)](anexo/base-x.md)
 
-[Base XI — (Taxas devidas à AGPL)](anexo/base-xi.md)
+[Base XI — Taxas devidas à APL](anexo/base-xi.md)
 
 ### Capítulo IV — Duração da concessão
 
@@ -46,7 +50,7 @@
 
 [Base XIV — (Resgate da concessão)](anexo/base-xiv.md)
 
-[Base XV — (Rescisão da concessão)](anexo/base-xv.md)
+[Base XV — Resolução sancionatória da concessão](anexo/base-xv.md)
 
 ### Capítulo V — Suspensão excepcional do regime de concessão
 
@@ -58,6 +62,6 @@
 
 [Base XVIII — (Caução)](anexo/base-xviii.md)
 
-[Base XIX — (Incumprimento das obrigações)](anexo/base-xix.md)
+[Base XIX — Incumprimento](anexo/base-xix.md)
 
 [Base XX — (Diferendos)](anexo/base-xx.md)
