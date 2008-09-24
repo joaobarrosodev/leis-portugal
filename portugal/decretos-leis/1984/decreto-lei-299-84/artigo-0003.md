@@ -10,4 +10,6 @@
 
 5 - Não serão abrangidos pelos benefícios previstos nos números anteriores os estudantes que se matriculem contrariando as normas estabelecidas de encaminhamento de matrícula de alunos.
 
-6 - Compete a cada estabelecimento de ensino a organização do processo de acesso ao transporte escolar por parte dos seus alunos.
+6 - Compete a cada estabelecimento de ensino a organização do processo de acesso ao transporte escolar por parte dos seus alunos, bem como a emissão de declaração, segundo modelo a definir na portaria prevista no n.º 3 do artigo 3.º-A, relativa aos alunos que não beneficiam de transporte escolar no âmbito do presente decreto-lei, para efeitos de atribuição do passe a que se refere o artigo 3.º-A.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2008 - Diário da República n.º 182/2008, Série I de 2008-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2008-452234), em vigor a partir de 2008-09-24, produz efeitos a partir de 2009-09-01

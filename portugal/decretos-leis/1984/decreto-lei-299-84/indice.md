@@ -8,6 +8,8 @@
 
 [Artigo 3.º — (Condições de transporte)](artigo-0003.md)
 
+[Artigo 3.º-A — Passe 4_18@escola.tp](artigo-0003-a.md)
+
 [Artigo 4.º — (Plano de transporte escolar)](artigo-0004.md)
 
 [Artigo 5.º — (Divulgação dos planos)](artigo-0005.md)
