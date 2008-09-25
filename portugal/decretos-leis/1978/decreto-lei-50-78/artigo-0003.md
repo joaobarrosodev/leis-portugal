@@ -19,3 +19,5 @@ b) Os veículos de serviços gerais serão de baixo custo, mecânica fácil e di
 c) Os veículos de serviços extraordinários disporão de características de comodidade, segurança e rapidez adequadas aos transportes a que se destinam, sem que, porém, atinjam padrões de luxo;
 
 d) Os veículos de representação serão automóveis de luxo.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25

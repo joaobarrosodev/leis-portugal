@@ -4,9 +4,13 @@
 
 ### Capítulo I — (Organização do parque)
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
+
 [Artigo 1.º](artigo-0001.md)
 
 ### Capítulo II — (Classificação dos veículos)
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
 
 [Artigo 2.º](artigo-0002.md)
 
@@ -26,9 +30,13 @@
 
 ### Capítulo IV — (Identificação)
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
+
 [Artigo 9.º](artigo-0009.md)
 
 ### Capítulo V — (Disciplina e fiscalização)
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
 
 [Artigo 10.º](artigo-0010.md)
 
@@ -42,15 +50,21 @@
 
 ### Capítulo VI — (Uso de veículo próprio)
 
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
+
 [Artigo 15.º](artigo-0015.md)
 
 ### Capítulo VII — (Âmbito)
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
 
 [Artigo 16.º](artigo-0016.md)
 
 [Artigo 17.º](artigo-0017.md)
 
 ### Capítulo VIII — (Disposições finais e transitórias)
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
 
 [Artigo 18.º](artigo-0018.md)
 

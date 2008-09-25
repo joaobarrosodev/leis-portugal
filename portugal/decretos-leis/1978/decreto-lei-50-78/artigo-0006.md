@@ -9,3 +9,5 @@
 4 - Compete às secretarias-gerais programar a utilização dos referidos veículos, de acordo com os pedidos formulados pelos diferentes organismos ou serviços, podendo tal competência ser delegada em outra ou outras entidades, de acordo com a forma de gestão tida por mais conveniente em cada Ministério.
 
 5 - Os veículos de serviços extraordinários serão sempre que possível conduzidos por funcionários do quadro de motoristas.
+
+> Revogado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 170/2008 - Diário da República n.º 164/2008, Série I de 2008-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2008-453538), em vigor a partir de 2008-09-25
