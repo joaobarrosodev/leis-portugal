@@ -44,7 +44,7 @@
 
 ### Capítulo V — Circulação e abate de animais sujeitos a tratamento
 
-[Artigo 17.º — Intervalo de segurança](artigo-0017.md)
+[Artigo 17.º — Deslocação ou abate de animais sujeitos a tratamento](artigo-0017.md)
 
 ### Capítulo VI — Ensaios experimentais
 
@@ -72,10 +72,12 @@
 
 [Artigo 26.º — Regulamentação](artigo-0026.md)
 
-[Artigo 27.º — Edição e distribuição](artigo-0027.md)
+[Artigo 27.º — Edição e distribuição da receita e vinheta](artigo-0027.md)
 
 [Artigo 28.º — Prazo para adaptação](artigo-0028.md)
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)

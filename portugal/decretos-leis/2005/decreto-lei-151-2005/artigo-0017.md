@@ -1,11 +1,13 @@
-###### Artigo 17.º — Intervalo de segurança
+###### Artigo 17.º — Deslocação ou abate de animais sujeitos a tratamento
 
-1 - Em caso de alteração de detentor de animais de exploração sujeitos a tratamento e antes do final do intervalo de segurança fixado para o mesmo, é obrigatório que os animais sejam acompanhados do triplicado da receita que originou o tratamento em causa.
+1 - São interditos a deslocação, a alteração de detentor ou o abate de animais durante o tratamento ou antes do final do intervalo de segurança fixado para o mesmo.
 
-2 - No caso previsto no número anterior, o triplicado da receita deve ser mantido pelo novo detentor dos animais, devendo uma cópia daquele triplicado ser conservada pelo respectivo cedente, pelo período, nas condições e para os efeitos referidos no n.º 3 do artigo 11.º
+2 - Em derrogação do disposto no número anterior, a deslocação, alteração de detentor ou abate de animais pode verificar-se em situações justificadas por entidade oficial ou por médico veterinário, designadamente por razões de bem-estar animal, de ordem humanitária ou sanitária, e desde que o duplicado ou cópia da receita para alimento medicamentoso ou uma declaração da entidade oficial ou do médico veterinário acompanhe o(s) animal(is) até ao seu destino e seja entregue ao novo detentor ou no local de abate.
 
-3 - É proibido o abate e a utilização de produtos provenientes de animais sujeitos a tratamento e antes do final do intervalo de segurança com destino ao consumo humano.
+3 - O cumprimento das exigências previstas nos números anteriores é da responsabilidade do detentor dos animais.
 
-4 - O cumprimento das exigências previstas nos números anteriores é da responsabilidade do detentor dos animais.
+4 - (Revogado).
 
-5 - Os animais não podem ser abatidos durante o tratamento e o intervalo de segurança, salvo em situações autorizadas por entidade oficial ou por médico veterinário, designadamente de ordem humanitária ou sanitária, caso em que a cópia do triplicado da receita, que originou o tratamento, deve acompanhar o animal até ao local de abate.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 130.º do/a [Decreto-Lei n.º 148/2008 - Diário da República n.º 145/2008, Série I de 2008-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810), em vigor a partir de 2008-09-27
