@@ -5,3 +5,5 @@
 2 - As informações referidas no número anterior devem ser mantidas pelo período de cinco anos e, a seu pedido, colocadas à disposição das autoridades competentes e no caso de ficheiros informatizados sob a forma impressa.
 
 3 - Por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sob proposta do director-geral de Veterinária, são aprovados os modelos de registo referidos no n.º 1.
+
+> Revogado pelo/a Artigo 131.º do/a [Decreto-Lei n.º 148/2008 - Diário da República n.º 145/2008, Série I de 2008-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810), em vigor a partir de 2008-09-29

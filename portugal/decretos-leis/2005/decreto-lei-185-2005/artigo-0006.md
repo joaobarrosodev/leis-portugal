@@ -45,3 +45,5 @@ d) O médico veterinário deve emitir uma receita médico-veterinária, não ren
 4 - O livro de registo deve ser mantido em boas condições pelo período de cinco anos e colocado à disposição das autoridades competentes, a seu pedido, para efeitos de controlo e fiscalização das disposições previstas no presente decreto-lei.
 
 5 - Por portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, sob proposta do director-geral de Veterinária, são publicadas até 30 de Novembro as listas de medicamentos veterinários autorizados contendo na sua composição as substâncias activas referidas no artigo anterior, bem como as respectivas condições de utilização e outras disposições complementares.
+
+> Revogado pelo/a Artigo 131.º do/a [Decreto-Lei n.º 148/2008 - Diário da República n.º 145/2008, Série I de 2008-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2008-454810), em vigor a partir de 2008-09-29

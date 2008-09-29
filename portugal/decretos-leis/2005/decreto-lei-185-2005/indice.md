@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista de substâncias proibidas](anexo-i/anexo.md)
 
 [Anexo II — Lista de substâncias proibidas provisoriamente](anexo-ii/anexo.md)
