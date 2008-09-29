@@ -30,7 +30,7 @@ b) No que diz respeito aos ovinos e caprinos:
 
 2. As medidas previstas no n.º 1, alínea c), do artigo 13.º devem incluir, pelo menos:
 
-2.1. Caso se confirme a existência de EEB num bovino, o abate e a destruição total dos bovinos identificados através do inquérito referido no segundo e terceiro travessões da alínea a) do ponto 1; no entanto, o Estado-Membro pode decidir:
+2.1. Caso se confirme a existência de EEB num bovino, o abate e a destruição total dos bovinos identificados através do inquérito referidos no segundo e terceiro travessões da alínea a) do ponto 1; no entanto, o Estado-Membro pode decidir:
 
 — não abater e destruir os animais da coorte referida no terceiro travessão da alínea a) do ponto 1, desde que se demonstre que esses animais não tiveram acesso aos mesmos alimentos que o animal afectado,
 
@@ -40,13 +40,13 @@ b) No que diz respeito aos ovinos e caprinos:
 
 2.3. Caso se confirme a existência de EET num ovino ou num caprino:
 
-a) Se não se puder excluir a presença de EEB após obtenção dos resultados de uma prova do anel realizada em conformidade com o procedimento estabelecido na alínea c) do ponto 3.2 do capítulo C do anexo X, o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referido nos segundo a quinto travessões da alínea b) do ponto 1;
+a) Se não se puder excluir a presença de EEB após obtenção dos resultados de uma prova do anel realizada em conformidade com o procedimento estabelecido na alínea c) do ponto 3.2 do capítulo C do anexo X, o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referidos nos segundo a quinto travessões da alínea b) do ponto 1;
 
 b) Se se puder excluir a presença de EEB em conformidade com o procedimento estabelecido na alínea c) do ponto 3.2 do capítulo C do anexo X, de acordo com a decisão da autoridade competente:
 
-i) o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referido nos segundo e terceiro travessões da alínea b) do ponto 1. As condições indicadas no ponto 3 aplicam-se à exploração,
+i) o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referidos nos segundo e terceiro travessões da alínea b) do ponto 1. As condições indicadas no ponto 3 aplicam-se à exploração;
 
-ii) o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referido nos segundo e terceiro travessões da alínea b) do ponto 1, com excepção de:
+ii) o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referidos nos segundo e terceiro travessões da alínea b) do ponto 1, com excepção de:
 
 — machos reprodutores do genótipo ARR/ARR,
 
@@ -56,7 +56,7 @@ ii) o abate e a destruição total de todos os animais, embriões e óvulos iden
 
 — se a autoridade competente assim o decidir, ovinos e caprinos com menos de três meses que se destinem exclusivamente a abate.
 
-iii) um Estado-Membro pode decidir não abater nem destruir os animais identificados no inquérito referido nos segundo e terceiro travessões da alínea b) do ponto 1, quando for difícil obter ovinos de substituição de um genótipo conhecido, quando for baixa a frequência do alelo ARR na raça ou na exploração, quando se considerar necessário para evitar a consanguinidade ou, ainda, com base numa ponderação fundamentada de todos os factores epidemiológicos. As condições indicadas no ponto 4 aplicam-se à exploração;
+iii) um Estado-Membro pode decidir não abater nem destruir os animais identificados no inquérito referidos nos segundo e terceiro travessões da alínea b) do ponto 1, quando for difícil obter ovinos de substituição de um genótipo conhecido, quando for baixa a frequência do alelo ARR na raça ou na exploração, quando se considerar necessário para evitar a consanguinidade ou, ainda, com base numa ponderação fundamentada de todos os factores epidemiológicos. As condições indicadas no ponto 4 aplicam-se à exploração;
 
 c) Em derrogação às medidas estabelecidas na alínea b), e apenas quando o caso de EET confirmado numa exploração for um caso de tremor epizoótico atípico, o Estado-Membro pode decidir aplicar as medidas estabelecidas no ponto 5;
 
@@ -64,7 +64,7 @@ d) Os Estados-Membros podem decidir:
 
 i) substituir o abate e a destruição total de todos os animais referidos na subalínea i) da alínea b) pelo abate para consumo humano,
 
-ii) substituir o abate e a destruição total dos animais referidos na subalínea ii) da alínea b) pelo abate para consumo humano,
+ii) substituir o abate e a destruição total dos animais referidos na subalínea ii) da alínea b) pelo abate para consumo humano, desde que:
 
 — os animais sejam abatidos no território do Estado-Membro em causa,
 
@@ -74,9 +74,9 @@ e) Será determinado o genótipo da proteína do prião dos ovinos, no máximo 5
 
 f) Quando for baixa a frequência do alelo ARR na raça ou na exploração, ou quando se considerar necessário para evitar a consanguinidade, um Estado-Membro pode decidir adiar a destruição dos animais referida na alínea b), subalíneas i) e ii), do ponto 2.3, até um período máximo de cinco anos de criação.
 
-2.4. Se o animal infectado tiver provindo de outra exploração, um Estado-Membro pode decidir, com base nos antecedentes do caso, aplicar medidas de erradicação na exploração de origem para além, ou em vez, da exploração em que a infecção foi confirmada. No caso da terra usada para pastagem comum por mais de um efectivo, os Estados-Membros podem decidir limitar a aplicação dessas medidas a um único efectivo, com base na ponderação fundamentada de todos os factores epidemiológicos; se numa exploração existir mais do que um efectivo, os Estados-Membros podem decidir limitar a aplicação das medidas ao efectivo em que se confirmou a EET, desde que se tenha verificado que os efectivos permaneceram isolados um do outro e que é improvável a propagação da infecção entre os efectivos, através de contacto directo ou indirecto.
+2.4. Se o animal infectado tiver provindo de outra exploração, um Estado-Membro pode decidir, com base nos antecedentes do caso, aplicar medidas de erradicação na exploração de origem para além, ou em vez, da exploração em que a infecção foi confirmada; no caso da terra usada para pastagem comum por mais de um efectivo, os Estados-Membros podem decidir limitar a aplicação dessas medidas a um único efectivo, com base na ponderação fundamentada de todos os factores epidemiológicos; se numa exploração existir mais do que um efectivo, os Estados-Membros podem decidir limitar a aplicação das medidas ao efectivo em que se confirmou a EET, desde que se tenha verificado que os efectivos permaneceram isolados um do outro e que é improvável a propagação da infecção entre os efectivos, através de contacto directo ou indirecto.
 
-3. Na sequência da aplicação a uma exploração das medidas referidas na alínea a) e nas subalíneas i) e ii) da alínea b) do ponto 2:
+3. Na sequência da aplicação a uma exploração das medidas referidas na alínea a) e nas subalíneas i) e ii) da alínea b) do ponto 2.3:
 
 3.1. Só podem ser introduzidos na(s) exploração(ões) os seguintes animais:
 
@@ -104,7 +104,7 @@ b) Os ovinos portadores de apenas um alelo ARR poderão abandonar a exploração
 
 — as ovelhas portadoras de apenas um alelo ARR e sem alelo VRQ podem ser transferidas para outras explorações sujeitas a restrições após a aplicação das medidas previstas na subalínea ii) da alínea b) do ponto 2.3 ou no ponto 4,
 
-— se a autoridade competente assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações exclusivamente para fins de engorda antes do abate; a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo;
+— se a autoridade competente assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações exclusivamente para fins de engorda antes do abate; a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo no território do Estado-Membro em causa;
 
 c) Os caprinos podem circular desde que a exploração seja sujeita a uma vigilância reforçada das EET, incluindo a realização de testes a todos os caprinos com mais de 18 meses e:
 
@@ -146,17 +146,17 @@ g) Apenas caprinos de explorações onde não foram detectados casos de EET ou d
 
 h) Todos os ovinos e caprinos da exploração serão submetidos a restrições à pastagem comum, a determinar pela autoridade competente, com base numa ponderação fundamentada de todos os factores epidemiológicos;
 
-i) Em derrogação à alínea b), se a autoridade competente assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações no mesmo Estado-Membro exclusivamente para fins de engorda antes do abate; não obstante, a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo.
+i) Em derrogação à alínea b), se a autoridade competente assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações no mesmo Estado-Membro exclusivamente para fins de engorda antes do abate; não obstante, a exploração de destino não incluirá quaisquer outros ovinos ou caprinos excepto os que se destinam a engorda antes do abate e não enviará ovinos ou caprinos vivos para outras explorações, excepto para abate directo no território do Estado-Membro em causa.
 
 5. Após a aplicação da derrogação prevista na alínea c) do ponto 2.3, aplicam-se as seguintes medidas:
 
-a) Quer o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referido nos segundo e terceiro travessões da alínea b) do ponto 1. Os Estados-Membros podem decidir determinar o genótipo da proteína do prião de ovinos que foram abatidos ou destruídos;
+a) Quer o abate e a destruição total de todos os animais, embriões e óvulos identificados através do inquérito referidos no segundo e no terceiro travessões da alínea b) do ponto 1. Os Estados-Membros podem decidir determinar o genótipo da proteína do prião de ovinos que foram abatidos e destruídos;
 
 b) Quer, durante um período de dois anos de criação após a detecção do último caso de EET, pelo menos as seguintes medidas:
 
 i) todos os ovinos e caprinos da exploração serão identificados,
 
-ii) a exploração deve ser sujeita a uma vigilância reforçada às EET durante um período de dois anos, incluindo a realização de testes em ovinos e caprinos com mais de 18 meses e abatidos para consumo humano e em todos os ovinos e caprinos com mais de 18 meses que morreram ou foram abatidos na exploração,
+ii) a exploração deve ser sujeita a uma vigilância reforçada às EET durante um período de dois anos, incluindo a realização de testes em todos os ovinos e caprinos com mais de 18 meses e abatidos para consumo humano e em todos os ovinos e caprinos com mais de 18 meses que morreram ou foram abatidos na exploração,
 
 iii) a autoridade competente assegurará que os ovinos e caprinos vivos, os embriões e os óvulos da exploração não são expedidos para outros Estados-Membros ou países terceiros.
 
