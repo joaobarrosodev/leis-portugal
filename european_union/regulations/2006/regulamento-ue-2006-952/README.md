@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-07-01 | Regulamento (CE) n. o 952/2006 da Comissão, de 29 de Junho de 2006 |
 | 2007-05-30 | REGULAMENTO (CE) N. o 551/2007 |
+| 2008-10-01 | REGULAMENTO (CE) N. o 707/2008 e mais 1 ato |

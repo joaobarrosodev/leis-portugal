@@ -29,3 +29,5 @@ d) Os resultados do controlo e as medidas rectificativas eventualmente exigidas;
 e) Uma avaliação da gravidade, da extensão, do grau de permanência e da duração das falhas e discrepâncias eventualmente constatadas, bem como todos os outros elementos a considerar para a aplicação de uma sanção.
 
 Cada relatório de controlo é arquivado e conservado durante, pelo menos, os três anos seguintes ao ano do controlo, de modo a ser facilmente explorável pelos serviços de controlo da Comissão.
+
+6. Os Estados-Membros prestam-se assistência mútua para assegurar um controlo eficaz e permitir a verificação da autenticidade dos documentos apresentados e/ou da exactidão dos dados comunicados.

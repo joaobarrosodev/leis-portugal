@@ -6,7 +6,7 @@
 
 ### DISPOSIÇÕES INTRODUTÓRIAS
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -46,9 +46,15 @@
 
 [Artigo 14.º — Informação sobre os preços](artigo-0014.md)
 
+[Artigo 14.º-A — Informações adicionais](artigo-0014-a.md)
+
 [Artigo 15.º — Disposições transitórias para a transmissão dos dados de preços](artigo-0015.md)
 
+[Artigo 15.º-A — Disposições finais para a transmissão dos dados de preços](artigo-0015-a.md)
+
 [Artigo 16.º — Contrato de entrega](artigo-0016.md)
+
+[Artigo 16.º-A — Condições de compra da beterraba](artigo-0016-a.md)
 
 [Artigo 17.º — Bonificações e reduções](artigo-0017.md)
 
@@ -172,22 +178,54 @@
 
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
 
-## ANEXO
+[ANEXO I](anexo-i/anexo.md)
 
-[QUANTIDADES POR ESTADO-MEMBRO REFERIDAS NO N.º 3 DO ARTIGO 23.º](anexo/quantidades-por-estado-membro-referidas-no-n-o-3-do-artigo-2.md)
+## ANEXO II
+
+### Condições de compra da beterraba referidas no artigo 16.º-A
+
+[PONTO I](anexo-ii/ponto-i.md)
+
+[PONTO II](anexo-ii/ponto-ii.md)
+
+[PONTO III](anexo-ii/ponto-iii.md)
+
+[PONTO IV](anexo-ii/ponto-iv.md)
+
+[PONTO V](anexo-ii/ponto-v.md)
+
+[PONTO VI](anexo-ii/ponto-vi.md)
+
+[PONTO VII](anexo-ii/ponto-vii.md)
+
+[PONTO VIII](anexo-ii/ponto-viii.md)
+
+[PONTO IX](anexo-ii/ponto-ix.md)
+
+[PONTO X](anexo-ii/ponto-x.md)
+
+[PONTO XI](anexo-ii/ponto-xi.md)
+
+[PONTO XII](anexo-ii/ponto-xii.md)
+
+[PONTO XIII](anexo-ii/ponto-xiii.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0001)) JO L 58 de 28.2.2006, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0001)) JO L 58 de 28.2.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0002)) JO L 178 de 30.6.2001, p. 46.
+> ([^2^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0002)) JO L 178 de 30.6.2001, p. 46.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 (JO L 38 de 9.2.2006, p. 19).
+> ([^3^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0003)) JO L 178 de 30.6.2001, p. 48. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 218/2006 (JO L 38 de 9.2.2006, p. 19).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0004)) JO L 50 de 21.1.2002, p. 40. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 (JO L 89 de 28.3.2006, p. 11).
+> ([^4^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0004)) JO L 50 de 21.1.2002, p. 40. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 493/2006 (JO L 89 de 28.3.2006, p. 11).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0005)) JO L 214 de 8.9.1995, p. 16.
+> ([^5^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0005)) JO L 89 de 28.3.2006, p. 11.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0006)) JO L 89 de 28.3.2006, p. 11.
+> ([^6^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0006)) JO L 78 de 17.3.2007, p. 20.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#src.E0007)) JO L 288 de 9.11.1996, p. 6.
+> ([^7^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0007)) JO L 348 de 31.12.2007, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0008)) JO L 169 de 30.6.2005, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#src.E0009)) JO L 288 de 9.11.1996, p. 6.

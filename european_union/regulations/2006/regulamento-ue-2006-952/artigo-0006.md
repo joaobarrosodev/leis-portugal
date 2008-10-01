@@ -12,7 +12,13 @@
 
 a) A produção total de açúcar do transformador é inferior à sua quota;
 
-b) A produção total de açúcar do transformador e do comitente é superior à soma das suas quotas ou, relativamente à campanha de comercialização de 2006/2007, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 493/2006 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#E0006)).
+b) A produção total de açúcar do transformador e do comitente é superior à soma das suas quotas ou:
+
+i) relativamente à campanha de comercialização de 2006/2007, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 493/2006 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#E0005)),
+
+ii) relativamente à campanha de comercialização de 2007/2008, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 1.º do Regulamento (CE) n.º 290/2007 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/c9d21382-d24c-4ee0-9519-443138284eef.0018.03/DOC_1#E0006)),
+
+iii) relativamente à campanha de comercialização de 2008/2009, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 19.º do Regulamento (CE) n.º 318/2006 ou, se for caso disso, com o n.º 1 do artigo 19.º-A do mesmo regulamento.
 
 A produção total de açúcar, referida na alínea b) do primeiro parágrafo, de uma empresa é a produção referida no n.º 1, à qual são acrescentadas a quantidade objecto de reporte da campanha anterior e a quantidade produzida por transformadores por conta da mesma empresa, no âmbito de contratos de trabalho por encomenda, e da qual é deduzida a quantidade produzida pela empresa por conta de comitentes, no âmbito de contratos de trabalho por encomenda.
 

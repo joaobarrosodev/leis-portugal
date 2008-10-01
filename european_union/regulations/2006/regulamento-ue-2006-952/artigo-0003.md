@@ -16,15 +16,15 @@ ii) xaropes de sacarose ou de açúcar invertido, com uma pureza de pelo menos 7
 
 2. A produção de açúcar não compreende:
 
-a) As quantidades de açúcar branco produzidas a partir de açúcar bruto ou de xaropes que não tenham sido produzidos na empresa que fabrica esse açúcar branco;
+a) As quantidades de açúcar branco produzidas a partir de açúcar branco, açúcar bruto ou xaropes que não tenham sido produzidos na empresa que fabrica esse açúcar branco;
 
-b) As quantidades de açúcar branco produzidas a partir de açúcar bruto, de xaropes ou de varreduras de açúcar que não tenham sido produzidos durante a mesma campanha de comercialização em que esse açúcar branco foi fabricado;
+b) As quantidades de açúcar branco produzidas a partir de açúcar branco, açúcar bruto, xaropes ou varreduras de açúcar que não tenham sido produzidos durante a mesma campanha de comercialização em que esse açúcar branco foi fabricado;
 
 c) As quantidades de açúcar bruto produzidas a partir de xaropes que não tenham sido produzidos na empresa que fabrica esse açúcar bruto;
 
 d) As quantidades de açúcar bruto produzidas a partir de xaropes que não tenham sido produzidos durante a mesma campanha de comercialização em que esse açúcar bruto foi fabricado;
 
-e) As quantidades de açúcar bruto transformadas em açúcar branco durante a campanha de comercialização em questão na empresa que as produziu;
+e) As quantidades de açúcar branco ou açúcar bruto transformadas em açúcar branco durante a campanha de comercialização em questão na empresa que as produziu;
 
 f) As quantidades de xaropes transformadas em açúcar ou em açúcar invertido durante a campanha de comercialização em questão na empresa que as produziu;
 
@@ -42,14 +42,14 @@ b) No que respeita ao açúcar bruto, em função do rendimento, determinado em 
 
 c) No que respeita ao açúcar invertido, afectando a sua produção do coeficiente 1;
 
-d) No que respeita aos xaropes que devam ser considerados produtos intermédios, em função do teor de açúcar extraível, determinado em conformidade com o n.º 5 do presente artigo;
+d) No que respeita aos xaropes, em função de teor de açúcar extraível, determinado em conformidade com os n.^os^ 5 e 6;
 
-e) No que respeita aos xaropes que não devam ser considerados produtos intermédios, em função do teor de açúcar, expresso em sacarose em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 2135/95 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/a92613c0-0ff4-4aa7-90c8-2ea4338c5610.0017.03/DOC_1#E0005)).
+e) No que respeita aos xaropes de açúcar invertido, em função do teor de açúcar determinado por cromatografia líquida de alta eficiência.
 
 4. As varreduras de açúcar provenientes de uma campanha de comercialização anterior são expressas em açúcar branco, em função do seu teor de sacarose.
 
-5. A pureza dos xaropes é calculada dividindo o teor de açúcares totais pelo teor de matéria seca.
+5. A percentagem de pureza dos xaropes é calculada dividindo o teor total de açúcar pelo teor de matéria seca e multiplicando o resultado por 100. O teor de matéria seca é determinado pelo método refractométrico.
 
-O teor de açúcar extraível é calculado subtraindo do grau de polarização do xarope em causa o produto da multiplicação do coeficiente 1,70 pela diferença entre o teor de matéria seca e o grau de polarização do xarope. O teor de matéria seca é determinado pelo método areométrico ou refractométrico.
+6. O teor de açúcar extraível é calculado subtraindo do grau de polarização do xarope em causa o produto da multiplicação do coeficiente 1,70 pela diferença entre o teor de matéria seca e o grau de polarização do xarope.
 
-Todavia, o teor de açúcar extraível pode ser determinado, para toda uma campanha, em função do rendimento real dos xaropes.
+Todavia, o teor de açúcar extraível pode ser determinado, para toda uma campanha de comercialização, em função do rendimento real dos xaropes.

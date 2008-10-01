@@ -1,16 +1,16 @@
 ###### Artigo 21.º — Comunicações relativas à produção e às existências
 
-1. [**►M1**](http://publications.europa.eu/resource/celex/32007R0551) Antes do dia 20 de cada mês, cada fabricante de açúcar ou refinaria aprovado comunica ao organismo competente do Estado-Membro em que é efectuada a produção ou a refinação o total, expresso em açúcar branco, das quantidades de açúcares e xaropes referidos no n.º 1, alíneas a) a d), do artigo 3.º **◄**.
+1. Antes do dia 20 de cada mês, cada fabricante ou refinaria aprovados comunica à autoridade competente do Estado-Membro em que é efectuada a produção ou a refinação o total, expresso em açúcar branco, das quantidades de açúcares e xaropes referidos no n.º 1, alíneas a) a d), do artigo 3.º:
 
-— de que é proprietário ou que sejam objecto de um *warrant*,
+a) De que é proprietário ou que sejam objecto de um *warrant*;
 
-— armazenadas em livre prática no território da Comunidade no final do mês anterior.
+b) Armazenadas em livre prática no território da Comunidade no final do mês anterior.
 
-Essas quantidades são discriminadas, por Estado-Membro de armazenagem, entre:
+Essas quantidades são discriminadas entre:
 
-— açúcar produzido pela empresa em causa, especificando as quantidades de quota, extra-quota e objecto de reporte em conformidade com o artigo 14.º ou o artigo 19.º do Regulamento (CE) n.º 318/2006,
+a) Açúcar produzido pela empresa em causa, especificando as quantidades de quota, extraquota e objecto de reporte ou retirada em conformidade com os artigos 14.º ou 19.º do Regulamento (CE) n.º 318/2006. Além disso, nas quantidades de açúcar de quota no final dos meses de Julho, Agosto e Setembro, é especificada a quantidade correspondente à produção de açúcar da campanha de comercialização seguinte;
 
-— outro açúcar.
+b) Outro açúcar.
 
 2. Cada Estado-Membro comunica à Comissão, antes do fim do segundo mês seguinte ao mês em causa, a quantidade de açúcar armazenada no fim de cada mês pelas empresas referidas no n.º 1, discriminada por tipo de açúcar em conformidade com o segundo parágrafo do mesmo número.
 
