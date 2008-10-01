@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-10-28 | REGULAMENTO (CE) N. o 1585/2006 |
 | 2007-03-12 | REGULAMENTO (CE) N. o 2011/2006 e mais 1 ato |
 | 2008-01-01 | leis-portugal (ato por identificar) |
+| 2008-10-01 | leis-portugal (ato por identificar) |
