@@ -1,6 +1,8 @@
-###### Artigo 153.º — Necessidades de abastecimento tradicionais para refinação
+###### Artigo 153.º
 
-1. Não obstante o n.º 1 do artigo 52.º, as necessidades de abastecimento tradicionais de açúcar para refinação na Comunidade são fixadas em 2 424 735 toneladas por campanha de comercialização, expressas em açúcar branco.
+Necessidades de abastecimento tradicionais para refinação
+
+1. As necessidades de abastecimento tradicionais de açúcar para refinação na Comunidade são fixadas em 2 424 735 toneladas por campanha de comercialização, expressas em açúcar branco.
 
 Durante a campanha de comercialização de 2008/2009, as necessidades de abastecimento tradicionais são repartidas do seguinte modo:
 

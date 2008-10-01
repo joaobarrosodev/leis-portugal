@@ -10,6 +10,8 @@ a) Podem vender açúcar a um preço igual ou inferior ao preço de referência 
 
 i) à alimentação de animais, ou
 
-ii) à exportação em estado inalterado ou após transformação em produtos abrangidos pelo Anexo I do Tratado ou em mercadorias constantes da Parte III do Anexo XX do presente regulamento;
+ii) à exportação em estado inalterado ou após transformação em produtos abrangidos pelo anexo I do Tratado ou em mercadorias constantes da parte III do anexo XX do presente regulamento, ou
+
+iii) aos usos industriais referidos no artigo 62.º.
 
 b) Podem colocar o açúcar em estado inalterado na sua posse, e que se destine a consumo humano no mercado interno da Comunidade, à disposição de organizações caritativas (reconhecidas pelo Estado-Membro em causa ou, se este não tiver reconhecido nenhuma organização deste tipo, pela Comissão) a um preço inferior ao preço de referência vigente ou gratuitamente, para fins de distribuição no âmbito de operações pontuais de ajuda de emergência.

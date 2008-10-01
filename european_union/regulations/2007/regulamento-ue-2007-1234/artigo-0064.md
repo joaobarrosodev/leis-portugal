@@ -1,4 +1,6 @@
-###### Artigo 64.º — Imposição sobre os excedentes
+###### Artigo 64.º
+
+Imposição sobre os excedentes
 
 1. É aplicada uma imposição sobre os excedentes às quantidades:
 
@@ -6,7 +8,7 @@ a) De açúcar excedentário, de isoglicose excedentária e de xarope de inulina
 
 b) De açúcar industrial, de isoglicose industrial e de xarope de inulina industrial em relação às quais não tenha sido apresentada prova, até uma data a determinar pela Comissão, de que foram transformadas num dos produtos referidos no n.º 2 do artigo 62.º;
 
-c) De açúcar, isoglicose e xarope de inulina retiradas do mercado em conformidade com o artigo 52.º e relativamente às quais não tenham sido cumpridas as obrigações previstas no n.º 3 do artigo 52.º.
+c) De açúcar e de isoglicose retiradas do mercado em conformidade com os artigos 52.º e 52.º-A e relativamente às quais não tenham sido cumpridas as obrigações previstas no n.º 3 do artigo 52.º.
 
 2. A imposição sobre os excedentes é fixada pela Comissão num valor suficientemente elevado para evitar a acumulação das quantidades referidas no n.º 1.
 

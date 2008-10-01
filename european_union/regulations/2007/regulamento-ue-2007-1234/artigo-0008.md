@@ -44,7 +44,7 @@ e) No sector do leite e produtos lácteos:
 
 i) EUR 246,39/100 kg, para a manteiga,
 
-ii) EUR 174,69/100 kg, para o leite em pó desnatado;
+ii) 169,80 EUR/100 kg, para o leite em pó desnatado;
 
 f) No sector da carne de suíno, EUR 1 509,39/tonelada, para as carcaças de suínos da qualidade-tipo definida em termos de peso e teor de carne magra em conformidade com a grelha comunitária de classificação das carcaças de suínos prevista na alínea b) do n.º 1 do artigo 42.º, nos seguintes moldes:
 
