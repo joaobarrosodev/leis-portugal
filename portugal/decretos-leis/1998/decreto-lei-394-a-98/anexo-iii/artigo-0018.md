@@ -1,7 +1,15 @@
 ###### Artigo 18.º — Composição
 
-1 - O conselho de administração é composto por um mínimo de três membros efectivos.
+1 - O conselho de administração é composto por sete membros, sendo três executivos, incluindo o presidente, e quatro não executivos.
 
-2 - O conselho de administração poderá delegar numa comissão executiva a gestão corrente da sociedade nos termos permitidos por lei.
+2 - O presidente do conselho de administração, que é igualmente presidente da comissão executiva, é indicado pelo accionista Estado, após consulta ao accionista Área Metropolitana do Porto.
+
+3 - O accionista Estado tem, igualmente, direito a indicar três vogais, dois executivos e um não executivo, para o conselho de administração.
+
+4 - O accionista Área Metropolitana do Porto tem direito a indicar três vogais não executivos para o conselho de administração.
+
+5 - O conselho de administração delega numa comissão executiva a gestão corrente da sociedade nos termos permitidos por lei, a qual é presidida pelo presidente do conselho de administração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 261/2001 - Diário da República n.º 224/2001, Série I-A de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2001-615832), em vigor a partir de 2001-09-27

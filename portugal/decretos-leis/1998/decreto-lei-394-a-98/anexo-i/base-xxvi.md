@@ -1,6 +1,6 @@
 ###### Base XXVI — Extinção da concessão
 
-1 - O Estado, através de despacho conjunto dos Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território, poderá dar a concessão por extinta quando tenha ocorrido qualquer dos factos seguintes:
+1 - O Estado, através de despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e da tutela sectorial, pode dar a concessão por extinta quando tenha ocorrido qualquer dos factos seguintes:
 
 a) Desvio do objecto da concessão;
 
@@ -25,3 +25,5 @@ i) Decurso do prazo previsto na base IV.
 3 - Quando as faltas forem causadas por mera negligência e susceptíveis de correcção, o Estado não extinguirá a concessão sem previamente avisar a concessionária para, no prazo que lhe for fixado, cumprir integralmente as suas obrigações e corrigir ou reparar as consequências da sua negligência.
 
 4 - A extinção da concessão será comunicada à concessionária por carta registada, com aviso de recepção, e produzirá imediatamente os seus efeitos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02

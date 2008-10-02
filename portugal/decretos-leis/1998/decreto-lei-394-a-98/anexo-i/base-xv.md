@@ -1,17 +1,15 @@
-###### Base XV — Indemnizações compensatórias pelo serviço público
+###### Base XV — Compensações financeiras
 
-1 - O Estado prestará à concessionária indemnizações compensatórias na medida em que estas, adicionadas às receitas de uma exploração levada a cabo segundo critérios de eficiência, eficácia e economicidade, se revelem necessárias ao funcionamento do sistema de transporte em regime de serviço público.
+1 - O Estado prestará à concessionária compensações financeiras pela prestação de serviço de interesse geral, devendo estas ser objecto de contratos-programa ou contratos de serviço público.
 
-2 - As indemnizações compensatórias consistirão em dotações pecuniárias ou em outras medidas com vista a equilibrar financeiramente a exploração do sistema e serão objecto dos seguintes contratos-programa a celebrar entre o Estado e a concessionária:
+2 - As compensações financeiras a receber pela concessionária são reduzidas ou eliminadas desde que a fixação dos tarifários anuais respeitantes a todos os sistemas de transporte público da área metropolitana do Porto deixe de estar sujeita a homologação ou controlo administrativo e na medida em que a livre fixação do tarifário permita cobrir os custos de funcionamento do sistema de metro em regime de serviço público.
 
-a) O primeiro, a ser celebrado até um ano antes da entrada em serviço do primeiro troço do sistema;
+3 - Para efeitos do n.º 1, não serão considerados eventuais custos advenientes do pagamento pela concessionária de emolumentos, taxas, tarifas e preços de serviços cobrados pelos municípios em virtude da implantação e funcionamento do sistema de metro.
 
-b) O segundo, a ser celebrado no prazo de 18 meses após a entrada em funcionamento de todo o sistema, respeitante aos 5 anos seguintes ao termo do período inicial de operação do sistema.
+4 - (Revogado.)
 
-3 - Se forem verificados os fundamentos para a sua celebração, os contratos-programa seguintes vigorarão, em princípio, por períodos de cinco anos e serão ajustados com uma antecedência mínima de seis meses em relação ao termo de vigência do que estiver em vigor.
+5 - (Revogado.)
 
-4 - As indemnizações compensatórias a receber pela concessionária serão reduzidas ou eliminadas desde que a fixação dos tarifários anuais respeitantes a todos os sistemas de transporte público da área metropolitana do Porto deixe de estar sujeita a homologação ou controlo administrativo e na medida em que a livre fixação do tarifário permita cobrir os custos de funcionamento do sistema de metro em regime de serviço público e de acordo com os critérios referidos no n.º 1.
-
-5 - Para efeitos do n.º 1, não serão considerados eventuais custos advenientes do pagamento pela concessionária de emolumentos, taxas, tarifas e preços de serviços cobrados pelos municípios em virtude da implantação e funcionamento do sistema de metro.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 261/2001 - Diário da República n.º 224/2001, Série I-A de 2001-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/261-2001-615832), em vigor a partir de 2001-09-27

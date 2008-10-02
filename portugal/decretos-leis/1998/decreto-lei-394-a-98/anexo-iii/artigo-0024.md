@@ -1,3 +1,13 @@
 ###### Artigo 24.º — Composição
 
-O fiscal único será obrigatoriamente uma sociedade de revisores oficiais de contas de reconhecida reputação e idoneidade.
+1 - A fiscalização da sociedade compete a um conselho fiscal eleito em assembleia geral por um período de três anos.
+
+2 - O conselho fiscal é constituído por um presidente, dois vogais efectivos e um suplente.
+
+3 - Um dos vogais efectivos e o vogal suplente são obrigatoriamente revisores oficiais de contas ou sociedade de revisores oficiais de contas.
+
+4 - O accionista Estado tem direito a indicar o presidente e um vogal suplente do conselho fiscal, tendo a Área Metropolitana do Porto direito a indicar um vogal efectivo.
+
+5 - O outro vogal efectivo do conselho fiscal, obrigatoriamente revisor oficial de contas, é indicado, por consenso, pelos accionistas Estado e Área Metropolitana do Porto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02

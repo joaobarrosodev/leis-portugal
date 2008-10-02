@@ -60,7 +60,7 @@
 
 [Base XIV — Regime tarifário](anexo-i/base-xiv.md)
 
-[Base XV — Indemnizações compensatórias pelo serviço público](anexo-i/base-xv.md)
+[Base XV — Compensações financeiras](anexo-i/base-xv.md)
 
 #### Secção IV — Relações com o concedente
 
@@ -80,7 +80,7 @@
 
 [Base XXI — Exploração do sistema](anexo-i/base-xxi.md)
 
-[Base XXII — Escolha do subconcessionário](anexo-i/base-xxii.md)
+[Base XXII — Escolha da subconcessionária](anexo-i/base-xxii.md)
 
 [Base XXIII — Proibição de transmissão](anexo-i/base-xxiii.md)
 
@@ -148,13 +148,15 @@
 
 [Artigo 8.º — Aumento de capital](anexo-iii/artigo-0008.md)
 
-[Artigo 9.º — Alienação de acções](anexo-iii/artigo-0009.md)
+[Artigo 9.º — Estrutura accionista](anexo-iii/artigo-0009.md)
 
 [Artigo 10.º — Prestações acessórias](anexo-iii/artigo-0010.md)
 
 [Artigo 11.º — Obrigações](anexo-iii/artigo-0011.md)
 
 ### Capítulo III — Órgãos sociais
+
+[Artigo 12.º — Órgãos sociais](anexo-iii/artigo-0012.md)
 
 #### Secção I — Assembleia geral
 
@@ -186,7 +188,7 @@
 
 [Artigo 24.º — Composição](anexo-iii/artigo-0024.md)
 
-[Artigo 25.º — Competência](anexo-iii/artigo-0025.md)
+[Artigo 25.º — Competência e reuniões do conselho fiscal](anexo-iii/artigo-0025.md)
 
 ### Capítulo IV — Aplicação dos resultados
 

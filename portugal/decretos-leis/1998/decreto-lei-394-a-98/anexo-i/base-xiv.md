@@ -2,8 +2,16 @@
 
 1 - A concessionária deve elaborar tabelas anuais das tarifas a cobrar aos clientes do sistema como contrapartida do serviço de transporte, devendo assegurar um esquema de complementaridade com os vários meios de transporte colectivos da área metropolitana do Porto, a emissão e comercialização de títulos de transporte próprios e intermodais, assim como a fiscalização comercial da exploração do sistema.
 
-2 - Na fixação anual das tarifas, a concessionária deverá atender aos índices de preços dos vários serviços de transporte público colectivo praticados na área metropolitana do Porto.
+2 - A concessionária pode, nos termos da legislação aplicável, ser dispensada da emissão de títulos próprios.
 
-3 - A concessionária deve também atender às reduções de preço e isenções impostas por lei ou regulamento.
+3 - O esquema de complementaridade previsto no n.º 1 deve propiciar uma harmonização e integração intermodal dos transportes públicos na área metropolitana do Porto, a promover sob a égide do Instituto da Mobilidade e dos Transportes Terrestres, I. P., em articulação com os operadores.
 
-4 - A entrada em vigor das tarifas depende de prévia homologação pela Direcção-Geral de Transportes Terrestres, devendo a concessionária enviar àquela entidade as tabelas no prazo que lhe seja fixado por esta.
+4 - A concessionária deve também atender às reduções de preço e isenções impostas por lei ou regulamento.
+
+5 - A entrada em vigor das tarifas depende de prévia homologação pela Direcção-Geral de Transportes Terrestres, devendo a concessionária enviar àquela entidade as tabelas no prazo que lhe seja fixado por esta.
+
+6 - A entrada em vigor das tarifas depende de prévia homologação pelo Instituto da Mobilidade e dos Transportes Terrestres, I. P., devendo a concessionária enviar àquele organismo as tabelas no prazo que lhe seja fixado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 192/2008 - Diário da República n.º 190/2008, Série I de 2008-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2008-452963), em vigor a partir de 2008-10-02
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 33/2003 - Diário da República n.º 46/2003, Série I-A de 2003-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2003-188948), produz efeitos a partir de 2003-01-01
