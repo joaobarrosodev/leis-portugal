@@ -372,7 +372,7 @@
 
 [Artigo 147.º — Dispensa da frequência de curso de promoção](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0147.md)
 
-[Artigo 148.º — Adiamentos e consequências](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0148.md)
+[Artigo 148.º — Adiamento ou suspensão da frequência dos cursos de promoção](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0148.md)
 
 [Artigo 149.º — Desistência de cursos de promoção](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0149.md)
 

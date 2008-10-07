@@ -1,19 +1,15 @@
-###### Artigo 148.º — Adiamentos e consequências
+###### Artigo 148.º — Adiamento ou suspensão da frequência dos cursos de promoção
 
 1 - O comandante-geral pode adiar ou suspender a frequência do curso de promoção nos seguintes casos:
 
-a) Por uma só vez, por exigências de serviço, devidamente fundamentadas, desde que o militar em causa formalize a sua anuência;
+a) Por exigências de serviço, devidamente fundamentadas, e com a anuência do respectivo militar;
 
 b) Por razões de doença ou acidente, mediante parecer da Junta Superior de Saúde;
 
-c) Por uma só vez, a requerimento do interessado, por motivos de ordem pessoal, devidamente justificados, desde que lhe não tenha sido aplicado o disposto na alínea a).
+c) Por uma só vez, a requerimento do interessado, por motivos de ordem pessoal.
 
-2 - O adiamento tem as seguintes consequências para o militar:
+2 - O militar a quem seja adiada ou suspensa a frequência do curso de promoção ao abrigo das alíneas a) e b) do número anterior fica demorado a partir da data em que lhe competiria a promoção até se habilitar com o respectivo curso, o qual deve ser frequentado logo que cessem as causas que determinaram o adiamento ou suspensão.
 
-a) É nomeado para o curso seguinte, nos casos do n.º 1, alíneas a) e c);
+3 - O militar a quem seja concedido o adiamento ou suspensão da frequência do curso de promoção ao abrigo da alínea c) do n.º 1 fica preterido, se entretanto lhe competir a promoção devendo ser nomeado para o curso seguinte.
 
-b) É nomeado para o curso logo que seja dado pronto para todo o serviço pela Junta Superior de Saúde, no caso do n.º 1, alínea b);
-
-c) É promovido, se concluir o curso com aproveitamento, com a data que lhe caberia se não tivesse havido adiamento, nos casos do n.º 1, alíneas a) e b);
-
-d) É preterido, se entretanto lhe couber a promoção, no caso do n.º 1, alínea c).
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 194/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/194-2008-452936), em vigor a partir de 2008-10-07
