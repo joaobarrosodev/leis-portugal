@@ -1,17 +1,11 @@
-###### Artigo 22.º — Acordo tripartido
+###### Artigo 22.º — Acordos tripartidos
 
-1 - No âmbito da alínea a) do n.º 1 do artigo anterior, a autarquia ou as autarquias e as entidades de criação ou de programação apresentam no IA uma proposta conjunta, que deve conter obrigatoriamente:
+1 - Para efeitos do disposto na alínea a) do n.º 1 do artigo anterior, a autarquia local ou as autarquias locais e as entidades de criação, entidades de programação ou entidades mistas, nomeadamente, cineteatros, centros culturais e espaços de arte contemporânea, apresentam à DGArtes uma proposta conjunta, nos termos fixados por portaria referida no n.º 3 do artigo 4.º
 
-a) A nota justificativa da proposta, caracterizando o tecido cultural local, designadamente ao nível dos agentes e equipamentos culturais existentes, e os objectivos a atingir;
+2 - Podem candidatar-se para efeitos do número anterior, as entidades de criação, as entidades de programação ou as entidades mistas co-responsáveis que tenham, pelo menos, cinco anos de actividade profissional continuada na data de apresentação da candidatura.
 
-b) O plano de actividades pormenorizado, de onde constem o calendário e os locais das actividades e iniciativas a desenvolver, bem como o plano de divulgação previsto;
+3 - A avaliação técnica das propostas cabe à DGArtes, ouvida a direcção regional de cultura territorialmente competente.
 
-c) A previsão orçamental com discriminação das despesas fixas e variáveis e das receitas estimadas, incluindo mecenato, bem como da comparticipação financeira da autarquia ou autarquias envolvidas;
+4 - (Revogado).
 
-d) A indicação de terem concorrido ou sido contempladas com financiamento ao abrigo de outro programa de apoio estatal, quer a título individual quer conjuntamente.
-
-2 - A entidade de criação ou a entidade de programação co-responsável tem de reunir, pelo menos, o requisito previsto no n.º 2 do artigo 10.º
-
-3 - A avaliação técnica das propostas cabe ao IA, ouvida a direcção regional de cultura respectiva.
-
-4 - Na apreciação, valorizam-se as propostas que envolvam entidades de criação já fixadas, ou que optem por fixar-se, em regiões do País com menor número de entidades de criação.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

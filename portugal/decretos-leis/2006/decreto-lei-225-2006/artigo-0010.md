@@ -1,7 +1,9 @@
-###### Artigo 10.º — Apoios bienais
+###### Artigo 10.º — Apoio bienal
 
-1 - A apresentação de candidaturas, a realizar de dois em dois anos, para apoios bienais a entidades de criação e a entidades de programação destina-se às áreas da arquitectura e do design, das artes digitais, das artes plásticas, da dança, da fotografia, da música, do teatro e às áreas transdisciplinares.
+1 - As candidaturas, a apresentar de dois em dois anos, para apoios bienais a entidades de criação, a entidades de programação e a entidades mistas, compreendem as áreas artísticas referidas no n.º 1 do artigo 1.º
 
-2 - Nos termos a definir em regulamento aprovado por portaria do Ministro da Cultura, podem candidatar-se as entidades de criação e as entidades de programação que tenham, pelo menos, cinco anos de actividade profissional continuada à data da abertura do procedimento.
+2 - Podem candidatar-se ao apoio bienal, as entidades de criação, as entidades de programação e as entidades mistas que tenham, pelo menos, três anos de actividade profissional continuada na data de apresentação da candidatura.
 
-3 - Podem ainda ser admitidas as entidades que tenham, pelo menos, cinco anos de actividade profissional continuada à data da abertura do procedimento e cuja actividade principal seja a formação em contexto não escolar ou o apoio à criação através de residências artísticas, desde que a sua candidatura especifique quais as entidades de criação ou as pessoas singulares envolvidas.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

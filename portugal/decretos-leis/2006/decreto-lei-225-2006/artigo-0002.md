@@ -4,22 +4,24 @@
 
 a) «Arte digital» a prática artística que utiliza essencialmente meios computacionais ou digitais no desenvolvimento de projectos, designadamente em suporte virtual ou em linha, cuja realização, mediação ou fruição requerem uma relação interactiva e funcionalizada por intermédio de dispositivos sensitivos;
 
-b) «Entidade de criação» qualquer organização privada profissional legalmente constituída, sediada no território de Portugal continental, que exerça uma actividade regular predominantemente no domínio da criação, com valor artístico comprovado;
+b) 'Entidade de criação' qualquer organização profissional de direito privado, sediada no território de Portugal continental, que exerça uma actividade regular predominantemente no domínio da criação;
 
-c) «Entidade de programação» qualquer organização profissional privada legalmente constituída, sediada no território de Portugal continental, que exerça uma actividade regular predominantemente no domínio da programação, com experiência demonstrada na gestão e programação de salas, espaços de exposição e recintos, bem como na gestão e programação de actividades culturais;
+c) 'Entidade de programação' qualquer organização profissional de direito privado, sediada no território de Portugal continental, que exerça uma actividade regular predominantemente no domínio da programação, nas áreas da gestão e da programação de salas, espaços de exposição e recintos, bem como na gestão e programação de actividades culturais, residências artísticas e actividades não curriculares de formação artística;
 
-d) «Entidades beneficiárias» as entidades de criação, as entidades de programação e as pessoas singulares apoiadas ao abrigo do apoio directo;
+d) 'Entidade mista' qualquer organização profissional de direito privado, sediada no território de Portugal continental, que exerça uma actividade regular predominantemente no cruzamento das actividades de criação e de programação;
 
-e) «Formação artística» os estágios, as residências, a animação cultural e outras actividades técnicas de aperfeiçoamento em contextos não escolares, abrangendo tanto a teoria como a prática artísticas;
+e) 'Grupos informais' grupos de pessoas singulares ou colectivas, sem personalidade jurídica, organizados para apresentação de candidaturas ao abrigo do presente decreto-lei, desde que nomeiem como seu representante uma pessoa singular, e exerçam predominantemente actividades de criação e ou de programação;
 
-f) «Núcleo profissional permanente» o núcleo constituído por, pelo menos, cinco pessoas a tempo integral ou equivalente, designadamente director artístico, artistas, técnicos, pessoal de gestão, de secretariado ou administrativo;
+f) 'Entidades beneficiárias' as entidades de criação, as entidades de programação, as entidades mistas, os grupos informais e as pessoas singulares, elegíveis nos termos do presente decreto-lei;
 
-g) «Tempo integral ou equivalente» o tempo, integral ou parcial, de exercício efectivo de actividade pelo pessoal afecto às actividades da entidade;
+g) «Formação artística» os estágios, as residências, a animação cultural e outras actividades técnicas de aperfeiçoamento em contextos não escolares, abrangendo tanto a teoria como a prática artísticas;
 
-h) «Festival» a série de espectáculos e outros eventos, realizados em Portugal continental, de carácter nacional ou internacional, nas áreas das artes digitais, da dança, da música, do teatro ou transdisciplinares, apresentada de uma forma concentrada num período de tempo delimitado;
+h) (Revogada).
 
-i) «Mostra» a exposição ou o conjunto de exposições e eventos correlacionados, realizados em Portugal continental, nas áreas da arquitectura e do design, das artes plásticas, ou da fotografia, apresentados de uma forma concentrada num período de tempo delimitado;
+i) (Revogada).
 
-j) «Zona do território de menor índice de oferta cultural» o concelho ou conjunto de concelhos cujo número de entidades apoiadas pelo Ministério da Cultura é inferior à média nacional, resultante da divisão do número de entidades apoiadas no País pelas cinco direcções regionais, e à média da zona de competências da direcção regional de cultura respectiva, resultante da divisão do número de entidades apoiadas nessa direcção pelo número de concelhos nela existente.
+j) (Revogada).
 
-2 - Os efectivos em tempo integral ou equivalente, a que se refere a alínea g) do número anterior, calculam-se somando o número de indivíduos a tempo integral com as fracções do dia normal de trabalho dos indivíduos em tempo parcial.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

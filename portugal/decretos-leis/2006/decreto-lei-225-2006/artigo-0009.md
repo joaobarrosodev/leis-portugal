@@ -1,5 +1,11 @@
-###### Artigo 9.º — Apoio quadrienal a festivais e mostras
+###### Artigo 9.º — Apoio quadrienal
 
-1 - O apoio quadrienal a festivais e mostras é atribuído, de quatro em quatro anos, na sequência de apresentação de candidaturas e destina-se aos festivais e mostras com periodicidade anual ou bienal.
+1 - As candidaturas, a apresentar de quatro em quatro anos, para apoios quadrienais a entidades de criação, a entidades de programação e a entidades mistas, compreendem as áreas artísticas referidas no n.º 1 do artigo 1.º
 
-2 - Nos termos a definir em regulamento aprovado por portaria do Ministro da Cultura, podem candidatar-se as entidades de criação e as entidades de programação que tenham organizado tais eventos, de forma continuada, nos últimos 10 anos, e que, cumulativamente, tenham tido apoio financeiro pelo Ministério da Cultura durante, pelo menos, três edições no cômputo dos 10 anos imediatamente anteriores à data da abertura do procedimento.
+2 - Podem candidatar-se ao apoio quadrienal, as entidades de criação, as entidades de programação e as entidades mistas que preencham os seguintes requisitos:
+
+a) Ter à data de apresentação da candidatura, pelo menos, seis anos de actividade profissional continuada e ter beneficiado de apoio financeiro do Ministério da Cultura durante um período mínimo de três anos;
+
+b) Ter instalações próprias para os fins a que se destina, ou possibilidade de utilização regular de instalações através de cedência gratuita, arrendamento ou concessão, para apresentação das suas actividades.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

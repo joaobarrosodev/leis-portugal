@@ -1,5 +1,9 @@
 ###### Artigo 19.º — Suspensão
 
-1 - O incumprimento das obrigações previstas na regulamentação indicada no n.º 3 do artigo 4.º e nos contratos celebrados com as entidades beneficiárias determina a suspensão imediata dos contratos.
+1 - A falta de cumprimento pela entidade beneficiária das respectivas obrigações, ou a verificação superveniente da não prossecução dos objectivos que presidiram à atribuição do financiamento, conferem à DGArtes direito à suspensão, com efeitos imediatos, do contrato relativamente ao qual se verifique o incumprimento.
 
-2 - A decisão de suspensão e respectiva fundamentação é uma competência do IA e é por ele comunicada à entidade beneficiária, sendo-lhe fixado um prazo máximo de 10 dias úteis para o cumprimento das obrigações em falta ou justificação do seu incumprimento.
+2 - A decisão de suspensão e a respectiva fundamentação competem à DGArtes e são por esta comunicadas à entidade beneficiária.
+
+3 - A DGArtes fixa, na comunicação de suspensão, um prazo máximo de 20 dias úteis para a sanação do incumprimento das obrigações, tendo-se por revogada a decisão de suspensão a partir do reconhecimento pela DGArtes da sanação do incumprimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

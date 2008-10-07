@@ -4,7 +4,7 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
@@ -20,31 +20,37 @@
 
 #### Secção I — Processo simplificado
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07
+
 [Artigo 7.º — Apoio quadrienal a entidades de criação](artigo-0007.md)
 
 [Artigo 8.º — Entidades de criação](artigo-0008.md)
 
 #### Secção II — Apresentação de candidaturas
 
-[Artigo 9.º — Apoio quadrienal a festivais e mostras](artigo-0009.md)
+[Artigo 9.º — Apoio quadrienal](artigo-0009.md)
 
-[Artigo 10.º — Apoios bienais](artigo-0010.md)
+[Artigo 10.º — Apoio bienal](artigo-0010.md)
 
-[Artigo 11.º — Apoio a projectos pontuais](artigo-0011.md)
+[Artigo 10.º-A — Apoio anual](artigo-0010-a.md)
+
+[Artigo 11.º — Apoio pontual](artigo-0011.md)
 
 [Artigo 12.º — Apreciação das candidaturas](artigo-0012.md)
+
+[Artigo 12.º-A — Apreciação de candidaturas para apoio pontual](artigo-0012-a.md)
 
 [Artigo 13.º — Remuneração dos membros das comissões de apreciação](artigo-0013.md)
 
 #### Secção III — Formalização
 
-[Artigo 14.º — Contratos](artigo-0014.md)
+[Artigo 14.º — Formalização do apoio financeiro](artigo-0014.md)
 
 #### Secção IV — Acompanhamento, avaliação e fiscalização
 
 [Artigo 15.º — Comissões de acompanhamento e avaliação](artigo-0015.md)
 
-[Artigo 16.º — Apoios quadrienais e bienais](artigo-0016.md)
+[Artigo 16.º — Avaliação permanente](artigo-0016.md)
 
 [Artigo 17.º — Apoio à internacionalização](artigo-0017.md)
 
@@ -52,7 +58,7 @@
 
 [Artigo 19.º — Suspensão](artigo-0019.md)
 
-[Artigo 20.º — Rescisão](artigo-0020.md)
+[Artigo 20.º — Resolução](artigo-0020.md)
 
 ### Capítulo III — Apoio indirecto e apoio em articulação com outras políticas sectoriais
 
@@ -60,9 +66,11 @@
 
 [Artigo 21.º — Modalidades](artigo-0021.md)
 
-[Artigo 22.º — Acordo tripartido](artigo-0022.md)
+[Artigo 22.º — Acordos tripartidos](artigo-0022.md)
 
-[Artigo 23.º — Protocolo para apoio à programação](artigo-0023.md)
+[Artigo 23.º — Protocolos](artigo-0023.md)
+
+[Artigo 23.º-A — Apoios específicos](artigo-0023-a.md)
 
 [Artigo 24.º — Formalização](artigo-0024.md)
 
@@ -87,3 +95,5 @@
 [Artigo 32.º — Norma revogatória](artigo-0032.md)
 
 [Artigo 33.º — Entrada em vigor](artigo-0033.md)
+
+[Assinatura](assinatura.md)

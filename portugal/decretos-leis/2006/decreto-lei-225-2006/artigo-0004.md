@@ -1,33 +1,37 @@
 ###### Artigo 4.º — Tipos de apoio
 
-1 - Para a prossecução dos objectivos definidos no artigo anterior são criados três tipos de apoio:
+1 - Para a prossecução dos objectivos definidos no artigo anterior são criados os seguintes tipos de apoio:
 
 a) Apoio directo, que contempla as seguintes modalidades:
 
-i) Apoio quadrienal a entidades de criação;
+i) Apoio quadrienal;
 
-ii) Apoio quadrienal a festivais e mostras;
+ii) Apoio bienal;
 
-iii) Apoios bienais;
+iii) Apoio anual;
 
-iv) Apoios a projectos pontuais;
+iv) Apoio pontual;
 
-v) Apoios à internacionalização;
+v) (Revogada.)
 
-vi) Apoios complementares nas áreas da edição, formação artística e reequipamento;
+vi) (Revogada.)
 
 b) Apoio indirecto, que contempla as seguintes modalidades:
 
-i) Acordo tripartido entre Ministério da Cultura, autarquia e entidade de criação ou entidade de programação;
+i) Acordo tripartido celebrado entre Ministério da Cultura, através da Direcção-Geral das Artes (DGArtes), autarquia local e entidade de criação ou entidade de programação ou entidade mista;
 
-ii) Protocolo entre Ministério da Cultura e autarquias para apoio à programação;
+ii) Protocolo celebrado entre Ministério da Cultura, através da DGArtes, autarquias locais e ou outras entidades públicas ou privadas que não as previstas na alínea anterior;
 
 iii) Programa Território-Artes;
 
-c) Apoio em articulação com outras políticas sectoriais.
+c) Apoios à internacionalização, edição, documentação e registo, experimentação, formação artística e equipamento;
 
-2 - Extraordinariamente, em situações excepcionais, de manifesto interesse público, podem ser atribuídos apoios directos a projectos ou actividades de relevante interesse cultural, por despacho do Ministro da Cultura, sob proposta fundamentada do Instituto das Artes, doravante designado por IA.
+d) Apoio em articulação com outras políticas sectoriais.
 
-3 - As modalidades de apoio directo e indirecto são objecto de regulamentação a aprovar por portaria do Ministro da Cultura.
+2 - Extraordinariamente, em situações excepcionais, de manifesto interesse público, podem ser atribuídos apoios directos a projectos ou actividades de relevante interesse cultural, por despacho do membro do Governo responsável pela área da cultura, publicado na 2.ª série do Diário da República, sob proposta fundamentada da DGArtes.
+
+3 - Cada modalidade de apoio é objecto de regulamentação a aprovar por portaria do membro do Governo responsável pela área da cultura, no prazo de 60 dias após a publicação do presente decreto-lei.
 
 4 - Os apoios têm a natureza de apoio financeiro não reembolsável, e a sua atribuição depende de a entidade beneficiária ter a sua situação regularizada perante o fisco e a segurança social.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

@@ -1,11 +1,23 @@
-###### Artigo 14.º — Contratos
+###### Artigo 14.º — Formalização do apoio financeiro
 
-1 - O apoio financeiro às entidades beneficiárias é formalizado mediante contrato celebrado entre cada uma delas e o IA.
+1 - O apoio financeiro concedido a cada entidade beneficiária é formalizado mediante contrato celebrado entre cada uma das entidades e a DGArtes.
 
-2 - Do contrato constam os direitos e obrigações das partes, o período de vigência do contrato, a quantificação do financiamento e respectivo faseamento e penalizações face às situações de incumprimento.
+2 - O contrato referido no número anterior contém, obrigatoriamente, os seguintes elementos, sem prejuízo de outros que se entenda necessário:
 
-3 - O contrato pode ser rescindido a todo o tempo por despacho do Ministro da Cultura, com fundamento na falta de cumprimento, pela entidade beneficiária do apoio, das respectivas obrigações ou na verificação superveniente da não prossecução dos objectivos que presidiram à atribuição do financiamento.
+a) Objecto do contrato;
 
-4 - Sem prejuízo da responsabilidade civil e criminal, a rescisão do contrato por incumprimento da entidade beneficiária implica a reposição das quantias recebidas correspondentes ao plano de actividade não cumprido e a impossibilidade de apresentar propostas aos programas de apoio abertos no decurso do ano em causa, bem como no ano civil subsequente.
+b) Direitos e obrigações de cada uma das partes;
 
-5 - A cobrança coerciva das importâncias referidas no número anterior é efectuada através de processo de execução fiscal.
+c) Período de vigência do contrato;
+
+d) Quantificação do financiamento e respectivo faseamento; e
+
+e) Consequências face a situações de incumprimento contratual, nomeadamente com observância do disposto nos artigos 19.º e 20.º
+
+3 - (Revogado).
+
+4 - (Revogado).
+
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

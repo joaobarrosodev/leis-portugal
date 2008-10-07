@@ -1,5 +1,7 @@
 ###### Artigo 27.º — Cumulação de apoios
 
-1 - As mesmas actividades e projectos não podem beneficiar de apoios cumulativos.
+1 - A mesma actividade e o mesmo projecto não podem beneficiar de apoios cumulativos previstos no presente decreto-lei.
 
-2 - No âmbito dos apoios a projectos pontuais, as entidades beneficiárias das modalidades de apoio quadrienal a entidades de criação ou a festivais e mostras, bem como do apoio bienal, podem apresentar uma única proposta anual, desde que se trate de projecto não contemplado no programa de actividades contratualizado.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07

@@ -1,7 +1,9 @@
-###### Artigo 11.º — Apoio a projectos pontuais
+###### Artigo 11.º — Apoio pontual
 
-1 - A apresentação de candidaturas para apoios a projectos pontuais, a realizar anualmente, destina-se às áreas da arquitectura e do design, das artes digitais, das artes plásticas, da dança, da fotografia, da música, do teatro e áreas transdisciplinares.
+1 - As candidaturas a apresentar, semestralmente, para apoio a projectos de natureza pontual por parte de entidades de criação, entidades de programação, entidades mistas, grupos informais e pessoas singulares compreendem as áreas artísticas referidas no n.º 1 do artigo 1.º
 
-2 - Nos termos a definir no regulamento aprovado por portaria do Ministro da Cultura, podem candidatar-se as entidades de criação e as entidades de programação, bem como as pessoas singulares.
+2 - Podem candidatar-se ao apoio pontual, as entidades de criação, as entidades de programação e as entidades mistas, os grupos informais e as pessoas singulares.
 
-3 - Podem ainda ser admitidas as entidades cuja actividade principal seja a formação em contexto não escolar ou o apoio à criação através de residências artísticas, desde que a sua candidatura especifique quais as entidades de criação ou as pessoas singulares envolvidas.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 196/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/196-2008-452939), em vigor a partir de 2008-10-07
