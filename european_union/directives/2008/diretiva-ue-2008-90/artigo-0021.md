@@ -1,0 +1,3 @@
+###### Artigo 21.º — Medidas transitórias
+
+Os Estados-Membros podem autorizar, até 31 de Dezembro de 2018, a comercialização nos respectivos territórios de material de propagação e fruteiras colhidos de materiais de origem existentes antes de 30 de Setembro de 2012 que tenham sido oficialmente certificados ou preencham as condições para serem qualificados como material CAC antes de 31 de Dezembro de 2018. Aquando da sua comercialização, esses materiais de propagação e fruteiras devem ser identificados mediante uma referência ao presente artigo no rótulo e/ou no documento. Depois de 31 de Dezembro de 2018, os materiais de propagação e as fruteiras podem ser comercializados se preencherem as exigências da presente directiva.
