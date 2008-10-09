@@ -10,6 +10,8 @@
 
 [Artigo 2.º — Do pedido de ajuda](artigo-0002.md)
 
+[Artigo 2.º-A — Ajuda](artigo-0002-a.md)
+
 #### SECÇÃO III — Ajuda aos produtores
 
 [Artigo 3.º — Dos beneficiários da ajuda](artigo-0003.md)
