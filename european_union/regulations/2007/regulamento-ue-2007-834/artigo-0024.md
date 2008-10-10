@@ -1,4 +1,6 @@
-###### Artigo 24.º — Indicações obrigatórias
+###### Artigo 24.º
+
+Indicações obrigatórias
 
 1. Sempre que sejam utilizados os termos a que se refere o n.º 1 do artigo 23.º:
 
@@ -6,7 +8,7 @@ a) Deve constar igualmente do rótulo o número de código, referido no n.º 10 
 
 b) Também deve constar da embalagem o logotipo comunitário referido no n.º 1 do artigo 25.º, no que diz respeito aos géneros alimentícios pré-embalados;
 
-c) Sempre que seja utilizado o logotipo comunitário, também deve constar no mesmo campo visual que o logotipo uma indicação do lugar onde foram produzidas as matérias-primas agrícolas que compõem o produto, devendo essa indicação assumir uma das seguintes formas: — «Agricultura União Europeia», sempre que a matéria-prima agrícola tenha sido produzida na União Europeia, — «Agricultura não União Europeia», sempre que a matéria-prima agrícola tenha sido produzida em países terceiros, — «Agricultura União Europeia/não União Europeia», sempre que uma parte das matérias-primas agrícolas tenha sido produzida na Comunidade e outra parte num país terceiro.
+c) Sempre que seja utilizado o logotipo comunitário, também deve constar no mesmo campo visual que o logotipo uma indicação do lugar onde foram produzidas as matérias-primas agrícolas que compõem o produto, devendo essa indicação assumir uma das seguintes formas:
 
 — «Agricultura União Europeia», sempre que a matéria-prima agrícola tenha sido produzida na União Europeia,
 

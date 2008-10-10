@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-07-20 | Regulamento (CE) n.° 834/2007 do Conselho, de 28 de Junho de 2007 |
+| 2008-10-10 | REGULAMENTO (CE) N. o 967/2008 |

@@ -1,4 +1,6 @@
-###### Artigo 42.º — Entrada em vigor e aplicação
+###### Artigo 42.º
+
+Entrada em vigor e aplicação
 
 O presente regulamento entra em vigor no sétimo dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
 
@@ -6,14 +8,6 @@ Enquanto não forem estabelecidas normas de execução referentes à produção 
 
 O presente regulamento é aplicável a partir de 1 de Janeiro de 2009.
 
+Todavia, o disposto nas alíneas b) e c) do n.º 1 do artigo 24.º é aplicável a partir de 1 de Julho de 2010.
+
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito no Luxemburgo, em 28 de Junho de 2007.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**S. GABRIEL**
-
----

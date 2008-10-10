@@ -1,4 +1,6 @@
-###### Artigo 27.º — Sistema de controlo
+###### Artigo 27.º
+
+Sistema de controlo
 
 1. Os Estados-Membros estabelecem um sistema de controlo e designam uma ou várias autoridades competentes responsáveis pelos controlos no que diz respeito às obrigações previstas no presente regulamento em conformidade com o Regulamento (CE) n.º 882/2004.
 
@@ -16,7 +18,7 @@ b) Delegar tarefas de controlo num ou mais organismos de controlo. Nesse caso, o
 
 a) Existir uma descrição exacta das tarefas que o organismo de controlo pode realizar e das condições em que pode realizá-las;
 
-b) Existirem provas de que o organismo de controlo: i) Dispõe dos conhecimentos técnicos, do equipamento e das *infra*-estruturas necessárias para efectuar as tarefas que nele sejam delegadas; ii) Dispõe de pessoal em número suficiente e com qualificações e experiência adequadas; e iii) É imparcial e não tem quaisquer conflitos de interesses no que se refere ao exercício das tarefas que nele sejam delegadas;
+b) Existirem provas de que o organismo de controlo:
 
 i) Dispõe dos conhecimentos técnicos, do equipamento e das *infra*-estruturas necessárias para efectuar as tarefas que nele sejam delegadas;
 

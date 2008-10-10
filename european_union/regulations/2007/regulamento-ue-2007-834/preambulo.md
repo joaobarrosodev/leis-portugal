@@ -8,9 +8,7 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^1])](http://publications.europa.eu/resource/cellar/04596ed5-455b-4ef2-8c0e-50f6ebfe3835.0018.02/DOC_1#ntr1-L_2007189PT.01000101-E0001),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/fc46713b-2b18-4d3b-a08f-81a97ce40bb2.0018.03/DOC_1#E0001)),
 
 (1) A produção biológica é um sistema global de gestão das explorações agrícolas e de produção de géneros alimentícios que combina as melhores práticas ambientais, um elevado nível de biodiversidade, a preservação dos recursos naturais, a aplicação de normas exigentes em matéria de bem-estar dos animais e método de produção em sintonia com a preferência de certos consumidores por produtos obtidos utilizando substâncias e processos naturais. O método de produção biológica desempenha, assim, um duplo papel societal, visto que, por um lado, abastece um mercado específico que responde à procura de produtos biológicos por parte dos consumidores e, por outro, fornece bens públicos que contribuem para a protecção do ambiente e o bem-estar dos animais, bem como para o desenvolvimento rural.
 
@@ -22,7 +20,7 @@ Considerando o seguinte:
 
 (5) Por conseguinte, é conveniente definir mais explicitamente os objectivos, princípios e regras aplicáveis à produção biológica, a fim de aumentar a transparência e a confiança dos consumidores e contribuir para uma percepção harmonizada do conceito de produção biológica.
 
-(6) Para tal, o Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios [([^2])](http://publications.europa.eu/resource/cellar/04596ed5-455b-4ef2-8c0e-50f6ebfe3835.0018.02/DOC_1#ntr2-L_2007189PT.01000101-E0002), deverá ser revogado e substituído por um novo regulamento.
+(6) Para tal, o Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios ([^2^](http://publications.europa.eu/resource/cellar/fc46713b-2b18-4d3b-a08f-81a97ce40bb2.0018.03/DOC_1#E0002)), deverá ser revogado e substituído por um novo regulamento.
 
 (7) Há que estabelecer um quadro comunitário geral de regras de produção biológica aplicáveis à produção vegetal e animal e à aquicultura, que inclua regras aplicáveis à colheita de plantas selvagens e de algas marinhas, regras em matéria de conversão, assim como regras aplicáveis à produção de alimentos para animais e géneros alimentícios transformados, incluindo vinho, e de leveduras biológicas. A Comissão deverá autorizar a utilização de produtos e substâncias e decidir dos métodos a utilizar na agricultura biológica e na transformação de géneros alimentícios biológicos.
 
@@ -72,7 +70,7 @@ Considerando o seguinte:
 
 (30) A utilização de OGM é proibida na produção biológica. Por razões de clareza e coerência, não deverá ser possível rotular um produto como biológico quando tenha de constar do rótulo que contém OGM, é constituído por OGM ou foi obtido a partir de OGM.
 
-(31) A fim de assegurar que os produtos biológicos sejam produzidos em conformidade com os requisitos estabelecidos no quadro jurídico comunitário para a produção biológica, as actividades dos operadores em todas as fases da produção, preparação e distribuição de produtos biológicos deverão ser sujeitas a um sistema de controlo criado e gerido em conformidade com as regras estabelecidas no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais [([^3])](http://publications.europa.eu/resource/cellar/04596ed5-455b-4ef2-8c0e-50f6ebfe3835.0018.02/DOC_1#ntr3-L_2007189PT.01000101-E0003).
+(31) A fim de assegurar que os produtos biológicos sejam produzidos em conformidade com os requisitos estabelecidos no quadro jurídico comunitário para a produção biológica, as actividades dos operadores em todas as fases da produção, preparação e distribuição de produtos biológicos deverão ser sujeitas a um sistema de controlo criado e gerido em conformidade com as regras estabelecidas no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^3^](http://publications.europa.eu/resource/cellar/fc46713b-2b18-4d3b-a08f-81a97ce40bb2.0018.03/DOC_1#E0003)).
 
 (32) Em certos casos, poderá parecer desproporcionado aplicar requisitos de notificação e de controlo a certos tipos de retalhistas, como os que vendem produtos directamente ao consumidor ou ao utilizador final. Por conseguinte, é conveniente permitir que os Estados-Membros isentem esses operadores de tais requisitos. Todavia, a fim de evitar as fraudes, é necessário excluir dessa isenção os retalhistas que produzam, preparem ou armazenem produtos fora do ponto de venda, ou que importem produtos biológicos ou ainda que tenham subcontratado a terceiros essas actividades.
 
@@ -86,7 +84,7 @@ Considerando o seguinte:
 
 (37) O presente regulamento deverá ser aplicável a partir de uma data que dê à Comissão tempo suficiente para adoptar as medidas necessárias à sua execução.
 
-(38) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^4])](http://publications.europa.eu/resource/cellar/04596ed5-455b-4ef2-8c0e-50f6ebfe3835.0018.02/DOC_1#ntr4-L_2007189PT.01000101-E0004).
+(38) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/fc46713b-2b18-4d3b-a08f-81a97ce40bb2.0018.03/DOC_1#E0004)).
 
 (39) Tendo em conta a evolução dinâmica do sector biológico, determinadas questões altamente sensíveis ligadas ao método de produção biológica e a necessidade de assegurar o bom funcionamento do mercado interno e do sistema de controlo, é conveniente prever um futuro reexame das regras comunitárias em matéria de agricultura biológica à luz da experiência adquirida com a aplicação dessas regras.
 

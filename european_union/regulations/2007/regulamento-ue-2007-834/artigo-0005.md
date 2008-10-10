@@ -1,4 +1,6 @@
-###### Artigo 5.º — Princípios específicos aplicáveis à agricultura
+###### Artigo 5.º
+
+Princípios específicos aplicáveis à agricultura
 
 Para além dos princípios gerais estabelecidos no artigo 4.º, a agricultura biológica assenta nos seguintes princípios específicos:
 
@@ -30,4 +32,4 @@ m) Exclusão da criação de animais poliplóides artificialmente induzidos;
 
 n) Manutenção da biodiversidade dos ecossistemas aquáticos naturais, da permanente sanidade do ambiente aquático e da qualidade do ecossistema aquático e terrestre circundante na produção aquícola;
 
-o) Alimentação dos organismos aquáticos com alimentos para animais provenientes da exploração sustentável dos recursos haliêuticos definida no artigo 3.º do Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas [([^13])](http://publications.europa.eu/resource/cellar/04596ed5-455b-4ef2-8c0e-50f6ebfe3835.0018.02/DOC_1#ntr13-L_2007189PT.01000101-E0013), ou com alimentos biológicos para animais compostos por ingredientes provenientes da agricultura biológica e por substâncias não agrícolas naturais.
+o) Alimentação dos organismos aquáticos com alimentos para animais provenientes da exploração sustentável dos recursos haliêuticos definida no artigo 3.º do Regulamento (CE) n.º 2371/2002 do Conselho, de 20 de Dezembro de 2002, relativo à conservação e à exploração sustentável dos recursos haliêuticos no âmbito da Política Comum das Pescas ([^13^](http://publications.europa.eu/resource/cellar/fc46713b-2b18-4d3b-a08f-81a97ce40bb2.0018.03/DOC_1#E0013)), ou com alimentos biológicos para animais compostos por ingredientes provenientes da agricultura biológica e por substâncias não agrícolas naturais.

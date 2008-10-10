@@ -1,4 +1,6 @@
-###### Artigo 23.º — Utilização de termos referentes à produção biológica
+###### Artigo 23.º
+
+Utilização de termos referentes à produção biológica
 
 1. Para efeitos do presente regulamento, considera-se que um produto exibe termos referentes ao método de produção biológica quando, na rotulagem, na publicidade ou na documentação comercial, esse produto, os seus ingredientes ou as matérias-primas destinadas aos alimentos para animais sejam descritos em termos que sugiram ao comprador que os mesmos foram obtidos em conformidade com as regras previstas no presente regulamento. Mais concretamente, os termos enumerados no anexo e os seus derivados ou abreviaturas, tais como «bio» e «eco», isolados ou combinados, podem ser utilizados, em toda a Comunidade e em qualquer língua comunitária para a rotulagem e a publicidade de produtos que satisfaçam os requisitos estabelecidos no presente regulamento ou conformes com o mesmo.
 
@@ -12,7 +14,7 @@ Além disso, não podem ser utilizados na rotulagem e na publicidade termos, des
 
 4. Relativamente aos géneros alimentícios transformados, os termos referidos no n.º 1 podem ser utilizados:
 
-a) Na denominação de venda, desde que: i) O género alimentício transformado satisfaça o disposto no artigo 19.º; ii) Pelo menos 95 %, em peso, dos seus ingredientes de origem agrícola sejam biológicos;
+a) Na denominação de venda, desde que:
 
 i) O género alimentício transformado satisfaça o disposto no artigo 19.º;
 
@@ -20,7 +22,7 @@ ii) Pelo menos 95 %, em peso, dos seus ingredientes de origem agrícola sejam bi
 
 b) Apenas na lista dos ingredientes, desde que o género alimentício esteja em conformidade com o n.º 1 do artigo 19.º e com as alíneas a), b) e d) do n.º 2 desse mesmo artigo;
 
-c) Na lista dos ingredientes e no mesmo campo visual da denominação de venda, desde que: i) O principal ingrediente seja um produto da caça ou da pesca; ii) Contenha outros ingredientes de origem agrícola todos eles biológicos; iii) O género alimentício satisfaça o disposto no n.º 1 do artigo 19.º e nas alíneas a), b) e d) do n.º 2 desse mesmo artigo.
+c) Na lista dos ingredientes e no mesmo campo visual da denominação de venda, desde que:
 
 i) O principal ingrediente seja um produto da caça ou da pesca;
 
