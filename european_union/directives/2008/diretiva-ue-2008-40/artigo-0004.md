@@ -1,3 +1,3 @@
 ###### Artigo 4.º
 
-A presente directiva entra em vigor em 1 de Novembro de 2008.
+A presente directiva entra em vigor em [**►M1**](http://publications.europa.eu/resource/celex/32008D0791) 1 de Janeiro de 2009**◄**.
