@@ -2,9 +2,9 @@
 
 **Para efeitos do artigo 2.º, devem ser cumpridas as seguintes condições:**
 
-1. Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas de Portugal que não sejam zonas demarcadas, ou para outros Estados-Membros ou países terceiros:
+1. [**►M4**](http://publications.europa.eu/resource/celex/32008D0790) Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas que não sejam zonas demarcadas em Estados-Membros ou países terceiros, bem como em caso de transporte a partir da parte das zonas demarcadas nas quais se conhece a ocorrência do NMP para a parte das zonas demarcadas designada como zona tampão, de:**◄**
 
-a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/cab24a41-bdcb-4361-be61-942f70183a81.0018.03/DOC_1#E0004)):
+a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/0ec83f18-f4d8-4474-a9f8-0dcb37efdc78.0018.03/DOC_1#E0004)):
 
 — após terem sido oficialmente inspeccionados e considerados isentos de sinais ou sintomas do NMP, e
 
@@ -24,7 +24,7 @@ c) A madeira susceptível sob a forma de estilhas, partículas, desperdícios ou
 
 d) A madeira susceptível, originária das zonas demarcadas, sob a forma de esteiras, separadores e suportes recentemente fabricados, incluindo a madeira que não manteve a sua superfície natural arredondada, bem como caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga, taipais de paletes recentemente fabricados, que estejam ou não a ser utilizados para o transporte de qualquer tipo de objectos, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da FAO, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e marcada em conformidade com o anexo II da dita norma.
 
-2. Em caso de transporte dentro de zonas demarcadas de Portugal:
+2. [**►M4**](http://publications.europa.eu/resource/celex/32008D0790) Em caso de transporte dentro de zonas demarcadas:**◄**
 
 a) Os vegetais susceptíveis serão tratados do seguinte modo:
 
@@ -39,8 +39,6 @@ iii) os vegetais susceptíveis produzidos em áreas tais como florestas, jardins
 — se identificados entre 2 de Abril e 31 de Outubro, imediatamente abatidos, e
 
 — testados para a detecção da presença do NMP, sempre que esses vegetais susceptíveis estejam situados na parte das zonas demarcadas designadas como zonas-tampão em conformidade com o disposto no artigo 5.º. Se a presença for confirmada, serão destruídos os vegetais infestados e todos os vegetais susceptíveis numa zona com um raio de pelo menos 50 m em redor dos vegetais infestados e, em qualquer caso, num raio que abranja pelo menos dez vegetais susceptíveis (zona focal). Todos os vegetais susceptíveis numa zona com um raio de pelo menos 50 m em redor da zona focal serão inspeccionados oficialmente de dois em dois meses, durante um período de pelo menos um ano depois de removidos os vegetais infestados (zona de segurança). Se se confirmar outra presença de NMP nas proximidades durante esse período, a zona demarcada será alterada em conformidade com o primeiro parágrafo do artigo 5.º;
-
-— Não obstante, sempre que um foco de NMP é detectado numa zona onde a sua ocorrência não era conhecida, esta zona será demarcada (nova zona demarcada) e, por um período de um ano a contar da data da detecção, os vegetais dessa zona serão testados sistematicamente, se estiverem localizados na parte dessa zona demarcada onde a ocorrência do NMP é conhecida, ou com base em amostras representativas, quando localizados na parte da zona demarcada designada por zona tampão. São aplicáveis a segunda e terceira frases do primeiro parágrafo;
 
 b) No período de 1 de Novembro a 1 de Abril, a madeira susceptível sob a forma de madeira redonda ou serrada, com ou sem casca, incluindo a madeira que não manteve a sua superfície natural arredondada:
 
@@ -124,6 +122,6 @@ e) A madeira susceptível sob a forma de resíduos produzidos aquando do abate s
 
 f) A madeira susceptível, sob a forma de resíduos produzidos aquando da transformação da madeira, será imediatamente queimada em locais adequados, sob controlo oficial, ou utilizada como combustível na instalação de transformação, ou fumigada, de forma a assegurar a isenção de NMP vivos;
 
-g) A madeira susceptível sob a forma de caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga e taipais de paletes, esteiras, separadores e suportes, incluindo a madeira que não manteve a sua superfície natural arredondada, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da Organização das Nações Unidas para a Alimentação e Agricultura, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*).
+g) A madeira susceptível, proveniente das zonas demarcadas, sob a forma de caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga e taipais de paletes, esteiras, separadores e suportes recentemente produzidos, incluindo a madeira que não manteve a sua superfície natural arredondada, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da Organização das Nações Unidas para a Alimentação e Agricultura, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e será marcada de acordo com o anexo II da referida norma.
 
 ---

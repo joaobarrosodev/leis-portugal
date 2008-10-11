@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-05-08 | eu:celex:32006D0133:por |
 | 2008-05-20 | DECISÃO DA COMISSÃO de 25 de Abril de 2008 e mais 1 ato |
 | 2008-08-22 | DECISÃO DA COMISSÃO de 19 de Agosto de 2008 |
+| 2008-10-11 | DECISÃO DA COMISSÃO de 7 de Outubro de 2008 |
