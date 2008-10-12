@@ -1,6 +1,6 @@
 ###### Artigo 16.º-B — Participação qualificada não transparente
 
-1 - Na ausência da comunicação prevista no artigo 16.º, se esta não respeitar o disposto no n.º 4 do referido artigo ou se, em qualquer caso, existirem fundadas dúvidas sobre a identidade das pessoas a quem possam ser imputados os direitos de voto respeitantes a uma participação qualificada, nos termos do n.º 1 do artigo 20.º, ou sobre o cumprimento cabal dos deveres de comunicação, a CMVM notifica deste facto os interessados, os órgãos de administração e fiscalização e o presidente da mesa da assembleia geral da sociedade aberta em causa.
+1 - Na ausência da comunicação prevista no artigo 16.º, se esta não respeitar o disposto na alínea a) do n.º 4 do artigo ou se, em qualquer, existirem  fundadas dúvidas sobre a identidade das pessoas a quem possam ser imputados os direitos de voto respeitantes a uma participação qualificada, nos termos do n.º 1 do artigo 20.º, ou sobre o cumprimento cabal dos deveres de comunicação, a CMVM notifica deste facto os interessados, os órgãos de administração e fiscalização e o presidente da mesa da assembleia geral da sociedade aberta em causa.
 
 2 - Até 30 dias após a notificação, podem os interessados apresentar prova destinada a esclarecer os aspectos suscitados na notificação da CMVM, ou tomar medidas com vista a assegurar a transparência da titularidade das participações qualificadas.
 
@@ -11,5 +11,7 @@
 5 - Os direitos patrimoniais referidos no número anterior que caibam à participação afectada são depositados em conta especial aberta junto de instituição de crédito habilitada a receber depósitos em Portugal, sendo proibida a sua movimentação a débito enquanto durar a suspensão.
 
 6 - Antes de tomar as medidas estabelecidas nos n.os 1, 3 e 4, a CMVM dá conhecimento das mesmas ao Banco de Portugal e ao Instituto de Seguros de Portugal sempre que nelas estejam envolvidas entidades sujeitas à respectiva supervisão.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

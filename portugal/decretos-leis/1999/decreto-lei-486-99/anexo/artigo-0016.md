@@ -10,7 +10,7 @@ b) Dar conhecimento às entidades referidas na alínea anterior das situações 
 
 a) Quem atinja ou ultrapasse participação de 5 %, 15 % e 25 % dos direitos de voto correspondentes ao capital social e quem reduza a sua participação para valor inferior a qualquer daqueles limites, relativamente a:
 
-i) Sociedade aberta, sujeita a lei pessoal portuguesa, emitente de acções ou de outros valores mobiliários que confiram direito à sua subscrição ou aquisição, admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal;
+i) Sociedade aberta, sujeita a lei pessoal portuguesa, emitente de acções ou de outros valores mobiliários que confiram direito à sua subscrição ou aquisição, admitidos à negociação em mercado regulamentado situado ou a funcionar em Estado membro da União Europeia;
 
 ii) Sociedade, com sede estatutária noutro Estado membro, emitente de acções ou de outros valores mobiliários que confiram direito à sua subscrição ou aquisição, exclusivamente admitidos à negociação em mercado regulamentado situado ou a funcionar em Portugal;
 
@@ -44,13 +44,15 @@ c) Incluir na comunicação referida no número anterior, a indicação da data 
 
 7 - Quando a redução ou ultrapassagem dos limiares relevantes resultar, nos termos da alínea g) do n.º 1 do artigo 20.º, da atribuição de poderes discricionários para uma única assembleia geral:
 
-a) Quem confere poderes discricionários pode, nesse momento, fazer uma comunicação única, desde que explicite a informação exigida no n.º 5 referente ao início e ao termo da atribuição de poderes discricionários para o exercício do direito de voto;
+a) Quem confere poderes discricionários pode, nesse momento, fazer uma comunicação única, desde que explicite a informação exigida no n.º 4 referente ao início e ao termo da atribuição de poderes discricionários para o exercício do direito de voto;
 
-b) Aquele a quem são imputados os direitos de voto pode fazer uma comunicação única, no momento em que lhe são conferidos poderes discricionários, desde que explicite a informação exigida no n.º 5 referente ao início e ao termo dos poderes discricionários para o exercício do direito de voto.
+b) Aquele a quem são imputados os direitos de voto pode fazer uma comunicação única, no momento em que lhe são conferidos poderes discricionários, desde que explicite a informação exigida no n.º 4  referente ao início e ao termo dos poderes discricionários para o exercício do direito de voto.
 
 8 - Os deveres estabelecidos no presente artigo não se aplicam a participações resultantes de transacções envolvendo membros do Sistema Europeu de Bancos Centrais, actuando na qualidade de autoridades monetárias, no âmbito de uma garantia, de um acordo de recompra ou de um acordo similar de liquidez autorizado por razões de política monetária ou no âmbito de um sistema de pagamentos, desde que as transacções se realizem dentro de um período de tempo curto e desde que não sejam exercidos os direitos de voto inerentes às acções em causa.
 
 9 - Os titulares de participação qualificada em sociedade referida na subalínea i) da alínea a) do n.º 2 devem prestar à CMVM, a pedido desta, informação sobre a origem dos fundos utilizados na aquisição ou no reforço daquela participação.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

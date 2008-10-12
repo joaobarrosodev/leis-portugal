@@ -16,6 +16,8 @@ b) Aprovação do Banco de Portugal, se tiverem como activo subjacente instrumen
 
 a) Existirem ligações e acordos entre o sistema de liquidação designado e todos os sistemas ou infra-estruturas necessários para assegurar a liquidação eficiente e económica da operação em causa; e
 
-b) A CMVM não se opuser por considerar que as condições técnicas para a liquidação de operações realizadas no mercado ou sistema, através de um sistema de liquidação diferente do designado por a entidade gestora desse mercado ou sistema, não permitem o funcionamento harmonioso e ordenado do mercados de instrumentos financeiros.
+b) A CMVM não se opuser por considerar que as condições técnicas para a liquidação de operações realizadas no mercado ou sistema, através de um sistema de liquidação diferente do designado pela entidade gestora desse mercado ou sistema, permitem o funcionamento harmonioso e ordenado do mercado de instrumentos financeiros.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

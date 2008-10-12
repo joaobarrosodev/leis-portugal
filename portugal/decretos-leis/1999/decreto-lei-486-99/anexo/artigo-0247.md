@@ -18,6 +18,10 @@ g) Deveres de informação para a admissão à negociação dos valores mobiliá
 
 h) Os termos e condições em que é comunicada e tornada acessível a informação relativa às transacções previstas no artigo 248.º-B, nomeadamente a possibilidade de tal comunicação ser realizada de forma agregada, em função de um determinado montante e de um período de tempo específico.
 
+i) A informação que deve ser tornada acessível através do sítio do emitente na Internet, previsto nos n.os 7 e 8 do artigo 244.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30

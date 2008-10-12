@@ -2,7 +2,7 @@
 
 1 - Na prestação exclusiva dos serviços de recepção e transmissão ou execução de ordens do cliente, ainda que acompanhada pela prestação de serviços auxiliares, não é aplicável o disposto no artigo 314.º, desde que:
 
-a) O objecto da operação seja acções admitidas à negociação num mercado regulamentado, obrigações, excluindo as que incorporam derivados, unidades de participação em organismos de investimento colectivo em valores mobiliários harmonizados, instrumentos do mercado monetário e outros instrumentos financeiros não complexos;
+a) O objecto da operação seja acções admitidas à negociação num mercado regulamentado ou em mercado equivalente, obrigações, excluindo as que incorporam derivados, unidades de participação em organismos de investimento colectivo em valores mobiliários harmonizados, instrumentos do mercado monetário e outros instrumentos financeiros não complexos;
 
 b) O serviço seja prestado por iniciativa do cliente;
 
@@ -19,5 +19,7 @@ b) Se verifiquem frequentes oportunidades para o alienar, resgatar ou realizar a
 c) Não implique a assunção de responsabilidades pelo cliente que excedam o custo de aquisição do instrumento financeiro;
 
 d) Esteja disponível publicamente informação adequada sobre as suas características, que permita a um investidor não qualificado médio avaliar, de forma informada, a oportunidade de realizar uma operação sobre esse instrumento financeiro.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

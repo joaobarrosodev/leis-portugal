@@ -24,7 +24,9 @@ g) A deliberação da assembleia geral relativa aos documentos de prestação de
 
 3 - Os emitentes de acções no n.º 1 do artigo 244.º divulgam o número total de direitos de voto e o capital social no final de cada mês civil em que ocorra um aumento ou uma diminuição desse número total.
 
-4 - A convocatória para a assembleia de titulares de valores mobiliários representativos de dívida admitidos à negociação em mercado regulamentado deve respeitar o disposto no n.º 2 do artigo 23.º
+4 - A convocatória para a assembleia de titulares de valores mobiliários representativos de dívida admitidos à negociação em mercado regulamentado deve respeitar o disposto no n.º 1 do artigo 23.º
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

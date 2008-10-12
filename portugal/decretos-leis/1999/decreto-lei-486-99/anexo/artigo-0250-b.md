@@ -10,7 +10,7 @@ c) No que respeita ao n.º 3 do artigo 245.º, se a lei aplicável, embora não 
 
 d) No que respeita ao n.º 4 do artigo 245.º, se a lei aplicável, embora não obrigando à divulgação de informação sob a forma consolidada, obrigar o emitente a elaborar as contas individuais de acordo com as Normas Internacionais de Contabilidade reconhecidas nos termos do artigo 3.º do Regulamento (CE) n.º 1606/2002, do Parlamento Europeu e do Conselho, de 19 de Julho, aplicáveis na União Europeia, ou com as normas nacionais de contabilidade de um país terceiro consideradas equivalentes àquelas normas;
 
-e) No que respeita ao n.º 4 do artigo 246.º, se a lei aplicável obrigar o emitente a divulgar um conjunto de demonstrações financeiras condensadas que inclua, no mínimo, um relatório de gestão intercalar contendo a análise do período em causa, indicações sobre a evolução do emitente nos seis meses restantes do exercício e, adicionalmente para emitentes de acções, as principais transacções entre partes relacionadas, caso não sejam divulgadas em base contínua;
+e) No que respeita ao n.º 2 do artigo 246.º, se a lei aplicável obrigar o emitente a divulgar um conjunto de demonstrações financeiras condensadas que inclua, no mínimo, um relatório de gestão intercalar contendo a análise do período em causa, indicações sobre a evolução do emitente nos seis meses restantes do exercício e, adicionalmente para emitentes de acções, as principais transacções entre partes relacionadas, caso não sejam divulgadas em base contínua;
 
 f) No que respeita ao artigo 246.º-A, se a lei aplicável obrigar o emitente a divulgar relatórios financeiros trimestrais;
 
@@ -25,5 +25,7 @@ i) No n.º 3 do artigo 249.º, se a lei aplicável obrigar o emitente a divulgar
 3 - Para efeitos da alínea c) do n.º 1, o emitente deve apresentar à CMVM, a pedido, informação suplementar auditada sobre as contas individuais pertinente para enquadrar a informação aí requerida, podendo elaborar essa informação de acordo com as normas contabilísticas de um país terceiro.
 
 4 - Para efeitos da alínea d) do n.º 1, as contas individuais devem ser objecto de auditoria e se não forem elaboradas de acordo com as normas aí referidas, são apresentadas sob a forma de informação financeira reformulada.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
