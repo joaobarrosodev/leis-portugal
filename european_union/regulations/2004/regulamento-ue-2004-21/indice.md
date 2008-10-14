@@ -38,12 +38,12 @@
 
 ## ANEXO
 
-[A. Meios de identificação](anexo/a-meios-de-identificacao.md)
+[A. MEIOS DE IDENTIFICAÇÃO](anexo/a-meios-de-identificacao.md)
 
-[B. Registo da exploração](anexo/b-registo-da-exploracao.md)
+[B. REGISTO DA EXPLORAÇÃO](anexo/b-registo-da-exploracao.md)
 
-[C. Documento de circulação](anexo/c-documento-de-circulacao.md)
+[C. DOCUMENTO DE CIRCULAÇÃO](anexo/c-documento-de-circulacao.md)
 
-[D. Base de dados informatizada](anexo/d-base-de-dados-informatizada.md)
+[D. BASE DE DADOS INFORMATIZADA](anexo/d-base-de-dados-informatizada.md)
 
 [Notas](anexo/notas.md)

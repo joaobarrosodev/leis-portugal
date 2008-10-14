@@ -1,33 +1,37 @@
-### B. Registo da exploração
+### B. REGISTO DA EXPLORAÇÃO
 
-O registo da exploração deve conter, pelo menos, as seguintes informações:
+1. Desde 9 de Julho de 2005, o registo da exploração deve conter, pelo menos, as seguintes informações:
 
-1. A partir de 9 de Julho de 2005[**►M1**](http://publications.europa.eu/resource/celex/32006R1791) ou, para a Bulgária e a Roménia, a partir da data da adesão:**◄**
+a) O código de identificação da exploração;
 
-— código de identificação da exploração,
+b) O endereço da exploração e as coordenadas geográficas ou uma indicação equivalente da localização geográfica da exploração;
 
-— endereço da exploração e coordenadas geográficas, ou uma indicação geográfica equivalente da localização da exploração,
+c) O tipo de produção;
 
-— tipo de produção,
+d) O resultado do último recenseamento referido no artigo 7.º e a data em que foi efectuado;
 
-— resultado do último recenseamento referido no artigo 7.º e data em que foi efectuado,
+e) O nome e o endereço do detentor;
 
-— nome e endereço do detentor,
+f) No caso de animais que deixam a exploração:
 
-— no caso dos animais que deixem a exploração, nome do transportador, número de matrícula da parte do meio de transporte reservada aos animais, código de identificação ou nome e endereço da exploração de destino ou, no caso dos animais que partam com destino a um matadouro, código de identificação ou indicação do matadouro e data de partida, ou ainda duplicado ou cópia autenticada do documento de circulação referido no artigo 6.º,
+i) o nome do transportador,
 
-— no caso dos animais que cheguem à exploração, código de identificação da exploração de que provêm e data de chegada,
+ii) o número de registo dos meios de transporte dos animais,
 
-— informações sobre a eventual substituição das marcas auriculares ou dos dispositivos electrónicos.
+iii) o código de identificação ou o nome e o endereço da exploração de destino ou, no caso de animais transportados para um matadouro, o código de identificação ou o nome do matadouro e a data de partida, ou duplicata;
 
-2. A partir da data prevista no n.º 3 do artigo 9.º, para cada animal nascido após a mesma, as seguintes informações actualizadas:
+g) No caso dos animais que cheguem à exploração, código de identificação da exploração de que provêm e a data de chegada;
 
-— código de identificação do animal,
+h) Informação sobre qualquer substituição de meios de identificação.
 
-— ano de nascimento e data de identificação,
+2. A partir de 31 de Dezembro de 2009, o registo da exploração deve conter pelo menos a seguinte informação actualizada sobre cada animal nascido após essa data:
 
-— mês e ano da morte do animal na exploração,
+a) O código de identificação do animal;
 
-— raça e, se for conhecido, genótipo.
+b) Na exploração de nascimento, o ano de nascimento e a data de identificação;
 
-3. Nome e assinatura do representante da autoridade competente que controlou o registo e data de realização do controlo.
+c) O mês e o ano da morte do animal na exploração;
+
+d) Se sabido, a raça e o genótipo.
+
+3. O registo da exploração deve conter o nome e a assinatura do agente designado ou autorizado da autoridade competente que verificou o registo e a data dessa verificação.

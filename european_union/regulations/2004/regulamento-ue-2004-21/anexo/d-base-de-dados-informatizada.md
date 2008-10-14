@@ -1,31 +1,31 @@
-### D. Base de dados informatizada
+### D. BASE DE DADOS INFORMATIZADA
 
 1. A base de dados informatizada deve conter, pelo menos, para cada exploração, as seguintes informações:
 
-— código de identificação da exploração,
+a) O código de identificação da exploração;
 
-— endereço da exploração e coordenadas geográficas, ou uma indicação geográfica equivalente da localização da exploração,
+b) O endereço da exploração e as coordenadas geográficas, ou uma indicação equivalente da localização geográfica da exploração;
 
-— nome, endereço e actividade do detentor,
+c) O nome, endereço e a actividade do detentor;
 
-— espécies de animais,
+d) As espécies de animais;
 
-— tipo de produção,
+e) O tipo de produção;
 
-— resultado do recenseamento dos animais referido no n.º 2 do artigo 7.º e data em que foi efectuado,
+f) O resultado do recenseamento dos animais referido no n.º 2 do artigo 7.º e a data em que foi efectuado;
 
-— campo reservado à autoridade competente em que esta possa indicar informações sanitárias, como, por exemplo, restrições de circulação, estatuto ou outras informações pertinentes no âmbito de programas comunitários ou nacionais.
+g) Um campo reservado à autoridade competente em que esta possa facultar informações sanitárias como, por exemplo, restrições de circulação, estatuto ou outras informações pertinentes no âmbito de programas comunitários ou nacionais.
 
-2. Conforme disposto no artigo 8.º, cada deslocação de animais deve ser registada na base de dados. Este registo deve incluir, pelo menos, as seguintes informações:
+2. Conforme disposto no artigo 8.º, cada deslocação de animais deve ser registada na base de dados.
 
-— número de animais deslocados,
+a) O número de animais deslocados;
 
-— código de identificação da exploração de partida,
+b) O código de identificação da exploração de partida;
 
-— data de partida,
+c) A data de partida;
 
-— código de identificação da exploração de chegada,
+d) O código de identificação da exploração de chegada;
 
-— data de chegada.
+e) A data de chegada.
 
 ---
