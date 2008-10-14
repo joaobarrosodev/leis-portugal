@@ -8,13 +8,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos [([^1])](http://publications.europa.eu/resource/cellar/614fc3ca-65b6-4a20-b83a-28763ede41e2.0018.03/DOC_1#ntr1-L_2008256PT.01001201-E0001), nomeadamente o n.º 2 do artigo 8.º,
+Tendo em conta a Directiva 76/768/CEE do Conselho, de 27 de Julho de 1976, relativa à aproximação das legislações dos Estados-Membros respeitantes aos produtos cosméticos ([^1^](http://publications.europa.eu/resource/cellar/75ec8298-8271-4cb0-b5a4-0941cea87ea1.0018.03/DOC_1#E0001)), nomeadamente o n.º 2 do artigo 8.º,
 
 Após consulta do Comité Científico dos Produtos de Consumo,
 
-Considerando o seguinte:
-
-(1) No seguimento da publicação, em 2001, de um estudo científico intitulado «Use of permanent hair dyes and bladder cancer risk», o Comité Científico dos Produtos Cosméticos e dos Produtos Não Alimentares Destinados aos Consumidores, substituído pelo Comité Científico dos Produtos de Consumo (CCPC) pela Decisão 2004/210/CE da Comissão [([^2])](http://publications.europa.eu/resource/cellar/614fc3ca-65b6-4a20-b83a-28763ede41e2.0018.03/DOC_1#ntr2-L_2008256PT.01001201-E0002), concluiu que os riscos potenciais constituíam motivo de preocupação, tendo recomendado à Comissão que tomasse medidas adicionais para controlar a utilização de substâncias que entram na composição de corantes capilares.
+(1) No seguimento da publicação, em 2001, de um estudo científico intitulado «Use of permanent hair dyes and bladder cancer risk», o Comité Científico dos Produtos Cosméticos e dos Produtos Não Alimentares Destinados aos Consumidores, substituído pelo Comité Científico dos Produtos de Consumo (CCPC) pela Decisão 2004/210/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/75ec8298-8271-4cb0-b5a4-0941cea87ea1.0018.03/DOC_1#E0002)), concluiu que os riscos potenciais constituíam motivo de preocupação, tendo recomendado à Comissão que tomasse medidas adicionais para controlar a utilização de substâncias que entram na composição de corantes capilares.
 
 (2) O Comité Científico dos Produtos de Consumo recomendou uma estratégia geral de avaliação da segurança das substâncias que entram na composição de corantes capilares, incluindo os requisitos a aplicar na realização de ensaios da potencial genotoxicidade/mutagenicidade de corantes capilares.
 
