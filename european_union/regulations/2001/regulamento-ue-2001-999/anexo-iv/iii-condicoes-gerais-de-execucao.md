@@ -28,7 +28,7 @@ iii) os armazéns e os veículos que transportam farinha de peixe podem ser util
 
 D. Os alimentos para animais, incluindo os alimentos para animais de companhia, que contenham produtos derivados do sangue provenientes de ruminantes ou proteínas animais transformadas, com excepção da farinha de peixe não devem ser fabricados em estabelecimentos que produzam alimentos para animais de criação, com excepção de animais carnívoros destinados à produção de peles com pêlo.
 
-1. Deve ser proibida a exportação para países terceiros de proteínas animais transformadas provenientes de ruminantes bem como de produtos que contenham essas proteínas animais transformadas.
+1. Deve ser proibida a exportação para países terceiros de proteínas animais transformadas provenientes de ruminantes, bem como de produtos que contenham essas proteínas animais transformadas. Contudo, essa proibição não se aplica a alimentos transformados para animais de companhia, incluindo alimentos em lata para animais de companhia, que contenham proteínas animais transformadas derivadas de ruminantes, que tenham sido submetidos a um tratamento e que estejam rotulados em conformidade com o Regulamento (CE) n.º 1774/2002.
 
 2. A exportação de proteínas animais transformadas provenientes de não ruminantes e de produtos que contenham essas proteínas só será autorizada pela autoridade competente se forem respeitadas as seguintes condições:
 

@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-26 | REGULAMENTO (CE) N. o 315/2008 e mais 1 ato |
 | 2008-07-10 | REGULAMENTO (CE) N. o 571/2008 |
 | 2008-09-29 | REGULAMENTO (CE) N. o 746/2008 |
+| 2008-10-20 | REGULAMENTO (CE) N. o 956/2008 |

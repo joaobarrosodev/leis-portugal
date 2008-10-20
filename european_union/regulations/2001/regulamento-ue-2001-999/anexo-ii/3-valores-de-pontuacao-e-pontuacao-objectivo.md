@@ -4,7 +4,7 @@ As amostras destinadas à vigilância devem corresponder às pontuações-object
 
 | Subpopulação objecto da vigilância |  |  |  |
 | --- | --- | --- | --- |
-| Abate normal [(^1^)](http://publications.europa.eu/resource/cellar/51a49500-fb88-4c92-a841-706f620dda3a.0017.03/DOC_1#E0020) | Animais encontrados mortos [(^2^)](http://publications.europa.eu/resource/cellar/51a49500-fb88-4c92-a841-706f620dda3a.0017.03/DOC_1#E0021) | Abate de emergência [(^3^)](http://publications.europa.eu/resource/cellar/51a49500-fb88-4c92-a841-706f620dda3a.0017.03/DOC_1#E0022) | Caso clínico suspeito [(^4^)](http://publications.europa.eu/resource/cellar/51a49500-fb88-4c92-a841-706f620dda3a.0017.03/DOC_1#E0023) |
+| Abate normal [(^1^)](http://publications.europa.eu/resource/cellar/ddbc90aa-d8ac-45c4-9479-d7b323f5c6e1.0017.03/DOC_1#E0020) | Animais encontrados mortos [(^2^)](http://publications.europa.eu/resource/cellar/ddbc90aa-d8ac-45c4-9479-d7b323f5c6e1.0017.03/DOC_1#E0021) | Abate de emergência [(^3^)](http://publications.europa.eu/resource/cellar/ddbc90aa-d8ac-45c4-9479-d7b323f5c6e1.0017.03/DOC_1#E0022) | Caso clínico suspeito [(^4^)](http://publications.europa.eu/resource/cellar/ddbc90aa-d8ac-45c4-9479-d7b323f5c6e1.0017.03/DOC_1#E0023) |
 | Idade ≥ 1 ano e < 2 anos |  |  |  |
 | 0,01 | 0,2 | 0,4 | N/D |
 | Idade ≥ 2 anos e < 4 anos (adulto jovem) |  |  |  |
