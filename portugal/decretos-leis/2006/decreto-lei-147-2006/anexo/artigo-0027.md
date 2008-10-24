@@ -1,7 +1,11 @@
-###### Artigo 27.º — Certificado comprovativo da formação
+###### Artigo 27.º — Documentos comprovativos da formação
 
-1 - A Federação Nacional das Associações de Comerciantes de Carnes (FNACC) pode, quando solicitado, emitir um certificado que ateste que o proprietário e todo o pessoal do estabelecimento possuem formação adequada em matéria de higiene e segurança alimentar, devidamente comprovada, o qual pode ser afixado no estabelecimento em local visível.
+1 - A frequência com aproveitamento do curso de formação previsto no artigo anterior é atestada pela entidade que organizar e ministrar aquele, que emitirá os seguintes documentos:
 
-2 - O modelo do certificado a que se refere o número anterior deve ser aprovado pela autoridade sanitária veterinária nacional mediante proposta da FNACC.
+a) Certificado comprovativo da formação realizada;
 
-3 - O certificado tem a validade de um ano, ficando a sua renovação dependente da apresentação dos comprovativos da realização das acções de formação previstas.
+b) Documento que certifique a formação realizada e que se destina à respectiva entidade patronal.
+
+2 - O documento referido na alínea b) do número anterior é aprovado pelo director-geral de Veterinária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2008 - Diário da República n.º 206/2008, Série I de 2008-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2008-438704), em vigor a partir de 2008-10-24.

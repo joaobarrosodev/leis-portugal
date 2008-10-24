@@ -16,4 +16,6 @@ e) Verificar a fiabilidade do autocontrolo e a avaliação dos procedimentos bas
 
 3 - Quando esteja em causa a saúde pública, os médicos veterinários municipais podem determinar a suspensão imediata da laboração do estabelecimento.
 
-4 - Os médicos veterinários municipais devem remeter às direcções regionais de agricultura (DRA), pelo menos uma vez por ano, um relatório onde conste o número de locais licenciados e inspeccionados e as principais deficiências ou desconformidades detectadas.
+4 - Os médicos veterinários municipais devem remeter à DGV, através da direcção de serviços veterinários da respectiva região, pelo menos uma vez por ano, um relatório sobre a actividade de controlo dos locais de venda de carnes e seus produtos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2008 - Diário da República n.º 206/2008, Série I de 2008-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2008-438704), em vigor a partir de 2008-10-24.

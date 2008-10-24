@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Géneros alimentícios e alimentos para animais
 
-1 - Nos locais de venda de carnes e seus produtos pode ser autorizada a exposição e venda de géneros alimentícios e de alimentos para animais desde que se apresentem devidamente pré-embalados.
+1 - Nos locais de venda de carnes e seus produtos é permitida a exposição e venda de géneros alimentícios e de alimentos para animais, desde que se apresentem devidamente pré-embalados.
 
 2 - Consideram-se devidamente pré-embalados os produtos cuja embalagem impeça que o seu conteúdo possa ser modificado sem que aquela seja aberta ou alterada e que não permita a libertação de partículas, fragmentos, poeiras ou escorrências, entre outros, que possam conspurcar ou contaminar os expositores, bem como os produtos circundantes.
 
@@ -10,6 +10,8 @@
 
 5 - Os locais de venda de carnes e seus produtos só podem manter nas suas instalações os produtos pré-embalados em quantidade superior à capacidade dos expositores desde que disponham de zonas de armazenagem com acesso independente do local de venda.
 
-6 - Compete às câmaras municipais autorizar a exposição e venda dos produtos a que se refere o n.º 1, ouvido o médico veterinário municipal.
+6 - (Revogado.)
 
-7 - A autorização referida no número anterior pode ser requerida no momento do licenciamento do estabelecimento ou em momento posterior, devendo, neste último caso, ser apenas averbada aos alvarás de licenciamento ou às licenças de utilização.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2008 - Diário da República n.º 206/2008, Série I de 2008-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2008-438704), em vigor a partir de 2008-10-24.

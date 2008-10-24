@@ -16,6 +16,6 @@ e) As câmaras devem dispor de indicadores de temperatura e de um sistema de acc
 
 f) As superfícies internas dos meios frigoríficos devem ser descongeladas, lavadas e desinfectadas, quando necessário.
 
-3 - É proibida a utilização das câmaras frigoríficas para armazenagem de carnes e seus produtos destinados à distribuição e venda para outros estabelecimentos de comércio a retalho, salvo quando devidamente autorizado nos termos do n.º 5 do artigo 2.º do presente Regulamento.
+3 - Sem prejuízo do disposto no Regulamento (CE) n.º 37/2005, da Comissão, de 12 de Janeiro, os entrepostos frigoríficos com menos de 10 m3 destinados a armazenar existências nos locais de venda estão autorizados a efectuar a medição da temperatura do ar por meio de um termómetro facilmente visível.
 
-4 - As câmaras destinadas a armazenar carnes ou alimentos ultracongelados são dotadas de instrumentos de registo adequados para controlarem, com intervalos regulares, a temperatura do ar a que estão sujeitos, salvo se possuírem menos de 10 m3, caso em que a medição de temperatura do ar pode ser efectuada utilizando um termómetro colocado em local visível.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2008 - Diário da República n.º 206/2008, Série I de 2008-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2008-438704), em vigor a partir de 2008-10-24.

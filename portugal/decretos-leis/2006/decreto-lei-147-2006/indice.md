@@ -4,13 +4,13 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Fiscalização](artigo-0002.md)
+[Artigo 2.º — Controlo e fiscalização](artigo-0002.md)
 
 [Artigo 3.º — Contra-ordenações](artigo-0003.md)
 
 [Artigo 4.º — Sanções acessórias](artigo-0004.md)
 
-[Artigo 5.º — Instrução e aplicação de sanções](artigo-0005.md)
+[Artigo 5.º — Instrução e decisão](artigo-0005.md)
 
 [Artigo 6.º — Afectação do produto das coimas](artigo-0006.md)
 
@@ -19,6 +19,8 @@
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — REGULAMENTO DAS CONDIÇÕES HIGIÉNICAS E TÉCNICAS A OBSERVAR NA DISTRIBUIÇÃO E VENDA DE CARNES E SEUS PRODUTOS
 
@@ -102,7 +104,7 @@
 
 [Artigo 26.º — Formação](anexo/artigo-0026.md)
 
-[Artigo 27.º — Certificado comprovativo da formação](anexo/artigo-0027.md)
+[Artigo 27.º — Documentos comprovativos da formação](anexo/artigo-0027.md)
 
 [Artigo 28.º — Cartão de manipulador](anexo/artigo-0028.md)
 

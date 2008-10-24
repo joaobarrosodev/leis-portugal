@@ -6,7 +6,11 @@ a) «Acondicionamento» a colocação de um produto num invólucro inicial ou re
 
 b) «Carcaça» o corpo de qualquer animal abatido, depois de sangrado e preparado, devendo as carcaças e outras partes do corpo ser completamente esfoladas, excepto no caso dos suínos, das cabeças dos ovinos, caprinos e vitelos e dos pés dos bovinos, ovinos e caprinos, e as cabeças e os pés ser manuseados de forma a evitar a contaminação;
 
-c) «Carnes» todas as partes comestíveis de animais das espécies bovina, incluindo búfalos e bisontes, suína, ovina e caprina, bem como os solípedes domésticos, de aves de criação, de coelhos e lebres e de caça de criação e de caça selvagem, próprias para consumo humano, na acepção do Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal;
+c) «Carnes» todas as partes comestíveis de animais das espécies bovina, incluindo búfalos e bisontes, suína, ovina e caprina, bem como os solípedes domésticos, de aves de criação, de coelhos e lebres e de caça de criação e de caça selvagem, próprias para consumo humano, na acepção do Regulamento (CE) n.º
+
+853/2004
+
+, do Parlamento Europeu e do Conselho, de 29 de Abril, que estabelece as regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal;
 
 d) «Carnes e seus produtos» as carnes frescas, os preparados de carne e os produtos à base de carne;
 
@@ -20,7 +24,7 @@ h) «Estabelecimento» qualquer unidade de uma empresa do sector alimentar;
 
 i) «Higiene dos géneros alimentícios ou higiene» as medidas e condições necessárias para controlar os riscos e assegurar que os géneros alimentícios sejam próprios para consumo humano, tendo em conta a sua utilização;
 
-j) «Local de venda» o estabelecimento devidamente autorizado a preparar e vender directamente carnes e outros produtos para consumo público;
+j) «Local de venda» o estabelecimento que prepara e vende carnes e outros produtos para consumo público;
 
 l) «Médico veterinário municipal» a autoridade sanitária veterinária concelhia;
 
@@ -41,3 +45,5 @@ s) «Produtos transformados» os géneros alimentícios resultantes da transform
 t) «Tratamento ou transformação» a acção que assegura uma modificação substancial do produto inicial por aquecimento, fumagem, cura, maturação, secagem, marinagem, extracção, extrusão ou uma combinação destes processos;
 
 u) «Vísceras» os órgãos das cavidades torácica, abdominal e pélvica, bem como a traqueia e o esófago, e, no caso das aves, o papo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2008 - Diário da República n.º 206/2008, Série I de 2008-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2008-438704), em vigor a partir de 2008-10-24.
