@@ -1,5 +1,5 @@
 ###### Artigo 47.º — Mudança de residência
 
-1 - A mudança de residência para outra circunscrição de recenseamento implica a transferência de inscrição nos termos do artigo seguinte e a eliminação da inscrição anterior.
+A mudança de residência para outra circunscrição ou posto de recenseamento implica a transferência nos termos do artigo seguinte e a eliminação da inscrição anterior.
 
-2 - A mudança de residência na mesma circunscrição de recenseamento implica o dever de comunicar a nova residência à comissão recenseadora, mediante o preenchimento de novo verbete de inscrição, sem prejuízo do disposto no artigo 38.º
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

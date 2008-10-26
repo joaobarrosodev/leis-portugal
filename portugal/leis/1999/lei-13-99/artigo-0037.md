@@ -1,6 +1,6 @@
 ###### Artigo 37.º — Teor da inscrição
 
-1 - A inscrição é feita mediante o preenchimento integral dos campos de informação constantes dos verbetes anexos a este diploma:
+1 - Quando a inscrição não seja automática é efectuada, através do SIGRE, mediante o preenchimento dos campos de informação seguintes:
 
 a) Número de inscrição;
 
@@ -14,23 +14,23 @@ e) Data de nascimento;
 
 f) Naturalidade;
 
-g) Sexo;
+g) Nacionalidade;
 
-h) Freguesia e concelho ou país de residência conforme o bilhete de identidade ou título de residência emitido pela entidade competente;
+h) Sexo;
 
-i) Endereço postal conforme o do verbete de inscrição;
+i) Freguesia e concelho ou país de residência conforme a identificação civil ou título válido de residência emitido pela entidade competente;
 
-j) Freguesia ou distrito consular;
+j) Morada;
 
-l) Número do bilhete de identidade;
+l) Distrito consular;
 
-m) Número e data de emissão do passaporte;
+m) Número e datas de emissão e validade do título para identificação e do título válido de residência, consoante os casos;
 
-n) Nacionalidade;
+n) Data, origem e tipo de comunicação à BDRE;
 
-o) Data de inscrição no recenseamento eleitoral.
+o) Número de telefone, telemóvel e endereço electrónico, desde que obtidos com o consentimento do titular.
 
-2 - No verbete de inscrição devem ainda ser preenchidos, consoante os casos, os seguintes campos de informação:
+2 - Devem ainda ser preenchidos, consoante os casos, os seguintes campos de informação:
 
 a) Para os eleitores referidos nas alíneas c) e d) do artigo 4.º, título de residência válido, comprovativo do tempo mínimo de residência fixado na Lei Eleitoral dos Órgãos das Autarquias Locais;
 
@@ -53,5 +53,7 @@ c) Que não se encontra privado do direito de voto no Estado de origem, exceptua
 5 - No caso de o eleitor da União Europeia não nacional do Estado Português manifestar a vontade de exercer o direito de voto nas eleições para o Parlamento Europeu, a declaração formal especificará ainda que o eleitor apenas exercerá esse direito de voto em Portugal e não se encontra privado do mesmo no Estado membro de origem, sendo tal opção devidamente anotada na BDRE.
 
 6 - Os eleitores que desejem alterar a opção referida no número anterior devem declará-lo junto da comissão recenseadora respectiva, que a comunica à BDRE.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2002 - Diário da República n.º 6/2002, Série I-A de 2002-01-08](https://diariodarepublica.pt/dr/detalhe/lei/3-2002-584982), em vigor a partir de 2002-02-07

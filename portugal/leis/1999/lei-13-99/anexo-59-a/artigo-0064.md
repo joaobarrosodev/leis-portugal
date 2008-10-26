@@ -4,8 +4,10 @@
 
 2 - O tribunal manda notificar imediatamente para responderem, querendo, juntando todos os elementos de prova, no prazo de dois dias:
 
-a) A comissão recenseadora;
+a) A DGAI;
 
 b) O eleitor cuja inscrição seja considerada indevida, pelo recorrente, se for esse o caso.
 
 3 - Qualquer partido político ou grupo de cidadãos eleitores com assento nos órgãos autárquicos pode igualmente responder, querendo, no prazo fixado no n.º 2.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

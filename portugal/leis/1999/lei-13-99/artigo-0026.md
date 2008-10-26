@@ -6,10 +6,12 @@
 
 a) No continente, para o representante do Governo no distrito;
 
-b) Nas Regiões Autónomas, para o Ministro da República;
+b) Nas Regiões Autónomas, para o Representante da República;
 
 c) No estrangeiro, para o embaixador.
 
 3 - Os recursos são decididos no prazo de cinco dias e imediatamente notificados às comissões recenseadoras e ao primeiro dos recorrentes.
 
 4 - As comissões recenseadoras e os recorrentes podem interpor recurso, no prazo de 5 dias, para o Tribunal Constitucional, que decide nos 10 dias imediatos.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

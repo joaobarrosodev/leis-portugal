@@ -1,7 +1,7 @@
 ###### Artigo 42.º — Inscrições no estrangeiro
 
-1 - As inscrições efectuadas em comissão recenseadora sediada no estrangeiro até 31 de Dezembro de 1996 são anotadas nos cadernos de recenseamento e na BDRE com a menção de «eleitor do Presidente da República».
+As inscrições efectuadas em comissão recenseadora sediada no estrangeiro, nas condições previstas na lei eleitoral do Presidente da República, são anotadas nos cadernos de recenseamento e na BDRE, com a menção 'eleitor do Presidente da República'.
 
-2 - A qualidade de eleitor do Presidente da República permanece para os eleitores referidos no n.º 1 que em data posterior transfiram a sua inscrição para outras comissões recenseadoras do estrangeiro.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26
 
-3 - Relativamente aos eleitores inscritos posteriormente a 31 de Dezembro de 1996, lei especial definirá as regras de atribuição da qualidade de eleitor do Presidente da República, nos termos do n.º 2 do artigo 121.º da Constituição da República Portuguesa.
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 5/2005 - Diário da República n.º 173/2005, Série I-A de 2005-09-08](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2005-142521), em vigor a partir de 2005-09-13

@@ -1,7 +1,7 @@
 ###### Artigo 56.º — Consulta dos cadernos de recenseamento e extracção de cópias
 
-1 - No mês de Fevereiro, o STAPE procede à extracção e remessa dos cadernos de recenseamento às comissões recenseadoras, para efeitos de consulta e reclamação dos interessados durante o mês de Março.
+1 - No mês de Fevereiro, a DGAI, através do SIGRE, procede à emissão dos cadernos de recenseamento em formato electrónico, de modo a permitir a sua impressão pelas comissões recenseadoras, para efeitos de consulta e reclamação dos interessados durante o mês de Março.
 
-2 - Esgotados os prazos de reclamação e recurso, as comissões recenseadoras procedem de imediato às rectificações daí resultantes, que comunicam à BDRE no prazo estabelecido no n.º 6 do artigo 36.º
+2 - Esgotados os prazos de reclamação e recurso, as comissões recenseadoras, através do SIGRE, comunicam à BDRE as rectificações pertinentes.
 
-3 - No prazo de 30 dias, o STAPE envia às câmaras municipais e ao Ministério dos Negócios Estrangeiros cópias fiéis dos cadernos corrigidos para remessa às comissões recenseadoras.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

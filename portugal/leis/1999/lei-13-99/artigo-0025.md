@@ -8,10 +8,12 @@
 
 4 - A criação pelas comissões recenseadoras de novos postos de recenseamento no estrangeiro e a definição da sua área, bem como a sua subsistência, dependem da possibilidade da sua integração por representantes de todos os partidos representados na Assembleia da República, salvo se a não representação de algum dos partidos resultar da falta de indicação do respectivo delegado.
 
-5 - A criação de novos postos de recenseamento e a definição das suas áreas, bem como a extinção de postos existentes, são comunicados ao STAPE e anunciados:
+5 - A criação de novos postos de recenseamento e a definição das suas áreas, bem como a extinção de postos existentes, é feita em articulação com a DGAI e anunciados:
 
 a) No território nacional, por edital a afixar, nos locais de estilo, até 31 de Dezembro de cada ano;
 
 b) No estrangeiro, por meio de lista a publicar pelo Governo no Diário da República até 31 de Dezembro de cada ano.
 
 6 - Os membros dos postos de recenseamento têm, no cumprimento das suas funções, os mesmos poderes dos membros das comissões recenseadoras.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

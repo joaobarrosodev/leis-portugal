@@ -32,9 +32,9 @@
 
 [Artigo 11.º — Organização, gestão, acompanhamento e fiscalização da BDRE](artigo-0011.md)
 
-[Artigo 12.º — Conteúdo da BDRE e dos ficheiros informatizados](artigo-0012.md)
+[Artigo 12.º — Conteúdo e regime de interconexão da BDRE](artigo-0012.md)
 
-[Artigo 13.º — Integração e interconexão de dados da BDRE](artigo-0013.md)
+[Artigo 13.º — Sistema de informação e gestão do recenseamento eleitoral](artigo-0013.md)
 
 [Artigo 14.º — Direito de informação e acesso aos dados](artigo-0014.md)
 
@@ -90,15 +90,15 @@
 
 [Artigo 34.º — Promoção de inscrição](artigo-0034.md)
 
-[Artigo 35.º — Inscrição provisória](artigo-0035.md)
+[Artigo 35.º — Inscrição de eleitores com 17 anos](artigo-0035.md)
 
-[Artigo 36.º — Verbete de inscrição](artigo-0036.md)
+[Artigo 36.º — Remessa de inscrições](artigo-0036.md)
 
 [Artigo 37.º — Teor da inscrição](artigo-0037.md)
 
-[Artigo 38.º — Assinatura do verbete](artigo-0038.md)
+[Artigo 38.º — Confirmação da inscrição](artigo-0038.md)
 
-[Artigo 39.º — Aceitação do verbete](artigo-0039.md)
+[Artigo 39.º — Aceitação da inscrição](artigo-0039.md)
 
 [Artigo 40.º — Aceitação condicional](artigo-0040.md)
 
@@ -106,7 +106,7 @@
 
 [Artigo 42.º — Inscrições no estrangeiro](artigo-0042.md)
 
-[Artigo 42.º-A — Informação ao STAPE](artigo-0042-a.md)
+[Artigo 42.º-A — Informação à DGAI](artigo-0042-a.md)
 
 [Artigo 43.º — Cartão de eleitor](artigo-0043.md)
 
@@ -224,7 +224,7 @@
 
 [Artigo 87.º — Violação de deveres relativos à inscrição no recenseamento](anexo-59-a/artigo-0087.md)
 
-[Artigo 88.º — Violação de deveres relativos aos ficheiros e cadernos de recenseamento](anexo-59-a/artigo-0088.md)
+[Artigo 88.º — Violação de deveres relativos ao recenseamento](anexo-59-a/artigo-0088.md)
 
 [Artigo 89.º — Falsidade de declaração formal](anexo-59-a/artigo-0089.md)
 
