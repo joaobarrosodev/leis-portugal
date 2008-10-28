@@ -2,11 +2,11 @@
 
 Os operadores das empresas do sector alimentar responsáveis por matadouros devem, se for caso disso, solicitar, receber, verificar e actuar em função das informações sobre a cadeia alimentar enumeradas na presente secção em relação a todos os animais, que não sejam de caça selvagem, enviados ou destinados ao matadouro.
 
-1. Os operadores dos matadouros não devem aceitar animais nas suas instalações a menos que tenham solicitado e recebido as informações pertinentes em matéria de segurança alimentar contida nos registos mantidos na exploração de proveniência de acordo com o Regulamento (CE) n.º 852/2004.
+1. Os operadores dos matadouros não devem aceitar animais nas suas instalações a menos que tenham solicitado e recebido as informações pertinentes sobre a cadeia alimentar contida nos registos mantidos na exploração de proveniência de acordo com o Regulamento (CE) n.º 852/2004.
 
 2. Os operadores de matadouros devem receber as informações pelo menos 24 horas antes da chegada dos animais ao matadouro, com excepção das circunstâncias referidas no ponto 7.
 
-3. As informações pertinentes em matéria de segurança alimentar referidas no ponto 1 devem incluir, em especial:
+3. As informações pertinentes sobre a cadeia alimentar referidas no ponto 1 devem incluir, em especial:
 
 a) O estatuto da exploração de proveniência ou o estatuto sanitário regional;
 

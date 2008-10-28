@@ -28,6 +28,6 @@ c) Os planos de amostragem e os métodos e tolerâncias analíticas a aplicar pa
 
 10. Permitir a utilização de leite cru que não satisfaça os critérios previstos na secção IX do anexo III, em relação à contagem em placas e à contagem de células somáticas para o fabrico de certos produtos lácteos;
 
-11. Sem prejuízo da Directiva 96/23/CE ([^22^](http://publications.europa.eu/resource/cellar/8becbc61-6fea-45fc-934d-98f94c33d443.0017.03/DOC_1#E0022)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
+11. Sem prejuízo da Directiva 96/23/CE ([^22^](http://publications.europa.eu/resource/cellar/3f7e7508-ec16-4e1e-96e0-669b25b37413.0017.03/DOC_1#E0022)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
 
 12. Aprovar processos equivalentes para a produção de gelatina ou de colagénio.
