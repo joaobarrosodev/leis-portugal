@@ -1,0 +1,17 @@
+### Disposições aplicáveis aos géneros alimentícios
+
+1. Um operador do sector alimentar não deve aceitar matérias-primas nem ingredientes para além de animais vivos, nem quaisquer outras matérias utilizadas para a transformação dos produtos que apresentem ou que se possa razoavelmente esperar que apresentem contaminação por parasitas, microrganismos patogénicos ou substâncias tóxicas, substâncias em decomposição ou substâncias estranhas na medida em que, mesmo depois de ter aplicado higienicamente os processos normais de triagem e/ou preparação ou transformação, o produto final esteja impróprio para consumo humano.
+
+2. As matérias-primas e todos os ingredientes armazenados nas empresas do sector alimentar devem ser conservados em condições adequadas que evitem a sua deterioração e os protejam de qualquer contaminação.
+
+3. Em todas as fases da produção, transformação e distribuição, os alimentos devem ser protegidos de qualquer contaminação que os possa tornar impróprios para consumo humano, perigosos para a saúde ou contaminados de tal forma que não seja razoável esperar que sejam consumidos nesse estado.
+
+4. Devem ser instituídos procedimentos adequados para controlar os parasitas. Devem ser igualmente instituídos procedimentos adequados para prevenir que animais domésticos tenham acesso a locais onde os alimentos são preparados, manuseados ou armazenados (ou, sempre que a autoridade competente o permita em casos especiais, para prevenir que esse acesso possa ser fonte de contaminação).
+
+5. As matérias-primas, os ingredientes e os produtos intermédios e acabados susceptíveis de permitirem a reprodução de microrganismos patogénicos ou a formação de toxinas não devem ser conservados a temperaturas de que possam resultar riscos para a saúde. A cadeia de frio não deve ser interrompida. No entanto, desde que daí não resulte um risco para a saúde, são permitidos períodos limitados sem controlo da temperatura, sempre que tal seja necessário para permitir o manuseamento durante a preparação, o transporte, a armazenagem, a exposição e a apresentação dos alimentos ao consumidor. As empresas do sector alimentar que fabriquem, manuseiem e acondicionem géneros alimentícios transformados devem dispor de salas com dimensões suficientes para a armazenagem separada de matérias-primas e matérias transformadas e de armazenagem refrigerada separada suficiente.
+
+6. Quando se destinarem a ser conservados ou servidos frios, os géneros alimentícios devem ser arrefecidos o mais rapidamente possível após a fase de transformação pelo calor, ou após a fase final de preparação se a transformação pelo calor não for utilizada, até atingirem uma temperatura de que não resultem riscos para a saúde.
+
+7. A descongelação dos géneros alimentícios deve ser efectuada de forma a minimizar o risco de desenvolvimento de microrganismos patogénicos ou a formação de toxinas nos alimentos. Durante a descongelação, os alimentos devem ser submetidos a temperaturas das quais não resulte um risco para a saúde. Os líquidos de escorrimento resultantes da descongelação devem ser adequadamente drenados caso apresentem um risco para a saúde. Depois da descongelação, os alimentos devem ser manuseados de forma a minimizar o risco de desenvolvimento de microrganismos patogénicos ou a formação de toxinas.
+
+8. As substâncias perigosas e/ou não comestíveis, incluindo os alimentos para animais, devem ser adequadamente rotuladas e armazenadas em contentores separados e seguros.
