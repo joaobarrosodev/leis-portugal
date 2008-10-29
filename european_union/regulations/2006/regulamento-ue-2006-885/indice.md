@@ -16,6 +16,14 @@
 
 [Artigo 5.º — Certificação](artigo-0005.md)
 
+## CAPÍTULO 1-A
+
+### COBRANÇA DE DÍVIDAS
+
+[Artigo 5.º-A — De minimis](artigo-0005-a.md)
+
+[Artigo 5.º-B — Método de cobrança](artigo-0005-b.md)
+
 ## CAPÍTULO 2
 
 ### APURAMENTO DAS CONTAS
@@ -116,18 +124,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0001)) JO L 209 de 11.8.2005, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 320/2006 (JO L 58 de 28.2.2006, p. 42).
+> ([^1^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0001)) JO L 209 de 11.8.2005, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 320/2006 (JO L 58 de 28.2.2006, p. 42).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0002)) JO L 158 de 8.7.1995, p. 6. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 465/2005 (JO L 77 de 23.3.2005, p. 6).
+> ([^2^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0002)) JO L 158 de 8.7.1995, p. 6. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 465/2005 (JO L 77 de 23.3.2005, p. 6).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0003)) JO L 295 de 16.11.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1359/2005 (JO L 214 de 19.8.2005, p. 11).
+> ([^3^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0003)) JO L 295 de 16.11.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1359/2005 (JO L 214 de 19.8.2005, p. 11).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0004)) JO L 182 de 16.7.1994, p. 45. Decisão com a última redacção que lhe foi dada pela Decisão 2001/535/CE (JO L 193 de 17.7.2001, p. 25).
+> ([^4^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0004)) JO L 182 de 16.7.1994, p. 45. Decisão com a última redacção que lhe foi dada pela Decisão 2001/535/CE (JO L 193 de 17.7.2001, p. 25).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0005)) JO L 171 de 23.6.1996, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0005)) JO L 270 de 21.10.2003, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0006)) JO L 312 de 23.12.1995, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0006)) JO L 171 de 23.6.1996, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0007)) JO L 160 de 26.6.1999, p. 103.
+> ([^7^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0007)) JO L 312 de 23.12.1995, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4d62450a-08db-4182-aca1-538e711fb682.0017.03/DOC_1#src.E0008)) JO L 205 de 3.8.1985, p. 5.
+> ([^8^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0008)) JO L 160 de 26.6.1999, p. 103.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/f85b8410-30b8-4402-965d-189c938f5bc1.0018.03/DOC_1#src.E0009)) JO L 205 de 3.8.1985, p. 5.
