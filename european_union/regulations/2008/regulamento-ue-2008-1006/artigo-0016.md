@@ -1,0 +1,9 @@
+###### Artigo 16.º — Suspensão das autorizações de pesca
+
+1. Se uma autoridade responsável pela emissão de autorizações no âmbito de um acordo de pesca notificar a Comissão da sua decisão de suspender ou retirar uma autorização de pesca emitida para um navio de pesca que arvora pavilhão de um Estado-Membro, a Comissão informa imediatamente desse facto o Estado-Membro de pavilhão do navio em causa. A Comissão realiza os controlos pertinentes, se for caso disso, em conformidade com os procedimentos estabelecidos no âmbito do acordo em causa, em consulta com o Estado-Membro de pavilhão e com as autoridades responsáveis pela emissão das autorizações do país terceiro em causa, e comunica os resultados ao Estado-Membro de pavilhão e, sempre que adequado, às autoridades do país terceiro em causa responsáveis pela emissão das autorizações.
+
+2. Se a autoridade responsável pela emissão de autorizações de um país terceiro suspender uma autorização de pesca que tenha concedido a um navio de pesca comunitário, o Estado-Membro de pavilhão suspende a autorização de pesca no âmbito do acordo para todo o período de suspensão da autorização de pesca.
+
+Se a autorização de pesca for definitivamente retirada pelas autoridades responsáveis pela emissão das autorizações de um país terceiro, o Estado-Membro de pavilhão retira imediatamente a autorização de pesca concedida ao navio em causa no âmbito do acordo em causa.
+
+3. Os relatórios de inspecção e de controlo elaborados pelos inspectores da Comissão, pelos inspectores da Comunidade, pelos inspectores dos Estados-Membros ou pelos inspectores de um país terceiro que seja parte no acordo em causa, constituem elementos de prova admissíveis nos processos administrativos ou judiciais de qualquer Estado-Membro. Para efeitos de apuramento dos factos, tais relatórios devem ser tratados como os relatórios de inspecção e controlo do Estado-Membro em causa.
