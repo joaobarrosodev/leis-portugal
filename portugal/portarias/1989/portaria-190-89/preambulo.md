@@ -36,7 +36,13 @@ Azul - significa justiça, enformada pela lealdade na actuação quotidiana;
 
 Negro - significa firmeza na defesa dos princípios, temperada pelo senso na consideração de cada caso pessoal.
 
-2.º É aprovado o logótipo a usar nos impressos, conforme modelo anexo, com impressão nas cores do emblema ou só a preto e branco, podendo ainda ser usado em relevo sem cores.
+2.º É aprovado o logótipo do Serviço de Estrangeiros e Fronteiras, a usar nos documentos electrónicos ou impressos, nos locais de atendimento ao público, bem como em placares, cartazes e outros suportes de comunicação, conforme modelo anexo.
+
+> Alterado pelo/a [Portaria n.º 867/2008](https://diariodarepublica.pt/dr/detalhe/portaria/867-2008-3277363), publicado em 2008-10-30.
+
+3.º O logótipo pode ser usado em cor azul ou só a preto e branco, ou ainda em relevo sem cores.
+
+> Aditado pelo/a [Portaria n.º 867/2008](https://diariodarepublica.pt/dr/detalhe/portaria/867-2008-3277363), publicado em 2008-10-30.
 
 Ministério da Administração Interna.
 
