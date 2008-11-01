@@ -70,7 +70,7 @@
 
 ### Capítulo V — Normas gerais e transitórias
 
-[Artigo 30.º — Conta da Assembleia Legislativa Regional](artigo-0030.md)
+[Artigo 30.º — Conta da Assembleia Legislativa](artigo-0030.md)
 
 [Artigo 31.º — Revogação](artigo-0031.md)
 
