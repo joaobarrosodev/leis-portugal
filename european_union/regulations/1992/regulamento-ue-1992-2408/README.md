@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-08-24 | Regulamento (CEE) nº 2408/92 do Conselho, de 23 de Julho de 1992 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1882/2003 e mais 3 atos |
+| 2008-11-01 | leis-portugal (ato por identificar) |
