@@ -1,0 +1,3 @@
+###### Artigo 12.º — Exclusão para efeitos de reembolso
+
+Nos casos em que os Estados-Membros não forneçam esclarecimentos suficientes dentro do prazo referido no n.º 2 do artigo 11.º e em que conclua que o pedido de reembolso não cumpre as condições definidas pelo presente regulamento, a Comissão solicita ao Estado-Membro que apresente os seus comentários no prazo de 15 dias de calendário. Se a análise confirmar o incumprimento, a Comissão recusa o reembolso da totalidade ou de parte da despesa em causa por motivo de incumprimento e exige, se for caso disso, o reembolso dos pagamentos indevidos ou a anulação dos montantes orçamentados.
