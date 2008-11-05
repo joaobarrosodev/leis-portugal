@@ -8,6 +8,10 @@
 
 4 - A renovação da licença de exploração ou alvará deve ser requerida até 90 dias antes de terminada a sua validade.
 
-5 - No processo de renovação de alvará ou licença de exploração por motivo de caducidade não é necessária a apresentação dos comprovativos dos seguros de responsabilidade civil de empreiteiro e de responsável pela execução das instalações existentes, desde que não tenha havido lugar à execução de qualquer alteração significativa após o licenciamento.
+5 - A renovação da licença, nos casos previstos no artigo 5.º, segue o procedimento administrativo aplicável à respectiva instalação.
+
+Artigo 23.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 195/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2008-452935), em vigor a partir de 2008-11-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14

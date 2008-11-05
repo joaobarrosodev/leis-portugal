@@ -1,9 +1,11 @@
 ###### Artigo 10.º — Prazos para parecer
 
-1 - Cada uma das entidades consultadas emite o seu parecer no prazo máximo de 30 dias, não prorrogável, salvo o disposto no número seguinte.
+1 - Cada uma das entidades consultadas emite o seu parecer no prazo máximo de 20 dias, não prorrogável, salvo o disposto nos números seguintes.
 
-2 - As entidades consultadas dispõem de 15 dias, após a recepção do pedido de parecer, para pedir esclarecimentos ou informações complementares, fundamentadamente, à entidade licenciadora.
+2 - Se as entidades consultadas verificarem que subsistem omissões ou irregularidades nos elementos instrutórios cuja junção é obrigatória, podem solicitar à entidade licenciadora que o requerente seja convidado a suprir as omissões ou irregularidades, desde que tal solicitação seja recebida pela entidade licenciadora até ao décimo dia do prazo fixado no número anterior.
 
-3 - A entidade licenciadora responde ao pedido, solicitando ao promotor, caso considere necessário, a junção dos esclarecimentos e as informações pretendidas, considerando-se suspenso o prazo de apreciação do projecto até que os elementos solicitados sejam fornecidos à entidade consultada.
+3 - A entidade licenciadora responde ao pedido e, caso considere necessário, solicita ao requerente, no prazo de três dias, a junção dos esclarecimentos e as informações pretendidas, considerando-se suspenso o prazo de apreciação do projecto até que os elementos solicitados sejam fornecidos à entidade consultada.
 
 4 - A falta de emissão de parecer dentro do prazo referido no n.º 1 é considerada como parecer favorável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 195/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2008-452935), em vigor a partir de 2008-11-05

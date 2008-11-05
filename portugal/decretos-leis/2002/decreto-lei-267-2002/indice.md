@@ -40,6 +40,8 @@
 
 ### Capítulo III — Segurança técnica das instalações
 
+[Artigo 17.º-A — Armazenagem e abastecimento de gasóleo de aquecimento em áreas afectas a postos de abastecimento de combustíveis](artigo-0017-a.md)
+
 [Artigo 17.º — Regulamentação técnica](artigo-0017.md)
 
 [Artigo 18.º — Técnicos responsáveis](artigo-0018.md)

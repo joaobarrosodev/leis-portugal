@@ -20,4 +20,10 @@
 
 10 - No processo de renovação do alvará ou da licença de exploração, por motivo de caducidade, pode ser dispensada a vistoria final se, na vistoria inicial, for verificada a permanência da conformidade com o projecto.
 
+11 - Os prazos previstos nos n.os 2 e 4 podem ser reduzidos mediante concordância de todas as entidades convocadas.
+
+12 - A guia para pagamento da taxa devida pela vistoria prevista no n.º 5 é emitida no prazo máximo de 3 dias a contar da data em que é requerida e a vistoria é convocada no prazo máximo de 10 dias a contar do seu pagamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 195/2008 - Diário da República n.º 193/2008, Série I de 2008-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2008-452935), em vigor a partir de 2008-11-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 389/2007 - Diário da República n.º 231/2007, Série I de 2007-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/389-2007-628828), em vigor a partir de 2008-01-14
