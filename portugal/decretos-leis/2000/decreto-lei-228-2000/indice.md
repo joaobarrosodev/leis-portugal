@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Deliberações](artigo-0006.md)
 
-[Artigo 7.º — Emissão de pareceres](artigo-0007.md)
+[Artigo 7.º — Pareceres e recomendações](artigo-0007.md)
 
 [Artigo 8.º — Sessões](artigo-0008.md)
 
@@ -23,3 +23,5 @@
 [Artigo 10.º — Dever de segredo](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
