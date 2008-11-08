@@ -17,3 +17,5 @@ d) Inibição de conduzir veículos;
 e) Morte de crianças com idade inferior a 14 anos, com excepção das despesas de funeral;
 
 f) Com ressalva do disposto na alínea anterior, morte de incapazes, com excepção das despesas de funeral.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

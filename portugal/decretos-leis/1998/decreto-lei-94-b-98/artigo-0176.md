@@ -3,3 +3,5 @@
 1 - As empresas de seguros que se proponham cobrir riscos de massa situados em território português, em regime de estabelecimento ou em regime de livre prestação de serviços, devem informar o tomador de seguro, antes deste assumir qualquer obrigação ou compromisso, do nome do Estado membro onde se situa a sede social e, se for caso disso, a sucursal com a qual o contrato será celebrado.
 
 2 - A informação a que se refere o número anterior deve constar também de quaisquer documentos a serem fornecidos ao tomador de seguro.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

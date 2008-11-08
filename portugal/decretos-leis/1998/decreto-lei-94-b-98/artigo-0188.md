@@ -5,3 +5,5 @@
 2 - As partes contratantes podem escolher a lei de qualquer outro país, nos termos previstos no artigo 191.º
 
 3 - Sempre que um Estado integre diversas unidades territoriais e cada uma delas possua as suas próprias regras de direito em matéria de obrigações contratuais, cada unidade é considerada como um país para efeitos da determinação da lei aplicável ao contrato de seguro.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

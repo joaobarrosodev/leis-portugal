@@ -20,4 +20,6 @@ g) Aceitar e propor a resolução do contrato.
 
 3 - No caso previsto na alínea a) do artigo 138.º, em derrogação do previsto na alínea c) do n.º 1, a apólice pode ser assinada apenas pela co-seguradora líder, em nome de todas as co-seguradoras, mediante acordo escrito entre todas, que deve ser mencionado na apólice.
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15

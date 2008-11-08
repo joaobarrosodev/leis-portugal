@@ -1,3 +1,5 @@
 ###### Artigo 140.º — Abandono por uma co-seguradora
 
 Se uma das co-seguradoras desejar abandonar o contrato de co-seguro, deve, com uma antecedência mínima de 30 dias em relação à data em que o pretenda fazer, comunicar tal facto à líder, que dará conhecimento ao tomador do seguro e às restantes co-seguradoras, a fim de que se decida sobre a forma de garantia da quota-parte em causa.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

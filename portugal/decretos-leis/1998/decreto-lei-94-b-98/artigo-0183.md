@@ -7,3 +7,5 @@
 3 - Nos contratos e operações não abrangidos pelo número anterior, a empresa de seguros tem direito aos custos de desinvestimento que comprovadamente tiver suportado, bem como ao custo da apólice, se for caso disso.
 
 4 - O exercício do direito de renúncia não dá lugar a qualquer indemnização para além do que é estabelecido nos números anteriores.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

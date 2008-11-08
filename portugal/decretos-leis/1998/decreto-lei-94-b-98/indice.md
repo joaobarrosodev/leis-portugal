@@ -388,6 +388,8 @@
 
 #### Secção I — Disposições gerais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 [Artigo 132.º — Co-seguro](artigo-0132.md)
 
 [Artigo 133.º — Apólice única](artigo-0133.md)
@@ -538,6 +540,8 @@
 
 ### Capítulo I — Ramos «Não Vida»
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 [Artigo 176.º — Dever de informação](artigo-0176.md)
 
 [Artigo 177.º — Informação ao tomador do seguro sobre a lei aplicável ao contrato e reclamações](artigo-0177.md)
@@ -548,6 +552,8 @@
 
 #### Secção I — Transparência
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 [Artigo 179.º — Dever de informação antes da celebração do contrato de seguro ou operação](artigo-0179.md)
 
 [Artigo 180.º — Dever de informação durante a vigência do contrato ou operação](artigo-0180.md)
@@ -556,6 +562,8 @@
 
 #### Secção II — Direito de renúncia
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 [Artigo 182.º — Direito de renúncia](artigo-0182.md)
 
 [Artigo 183.º — Efeitos](artigo-0183.md)
@@ -563,6 +571,8 @@
 [Artigo 184.º — Exclusões](artigo-0184.md)
 
 #### Secção III — Seguros e operações do ramo «Vida» em moeda estrangeira
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 185.º — Objecto](artigo-0185.md)
 

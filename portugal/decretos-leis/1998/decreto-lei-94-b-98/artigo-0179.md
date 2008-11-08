@@ -35,3 +35,5 @@ p) Disposições respeitantes ao exame das reclamações relativas ao contrato p
 q) Liberdade das partes, sem prejuízo do disposto no artigo 193.º, para escolher a lei aplicável ao contrato, com a indicação de qual a que a empresa propõe que seja escolhida.
 
 2 - A proposta deve conter uma menção comprovativa de que o tomador tomou conhecimento das informações referidas no número anterior, presumindo-se, na sua falta, que o mesmo não tomou conhecimento delas, assistindo-lhe, neste caso, o direito de resolver o contrato de seguro no prazo referido no artigo 182.º e de ser reembolsado da totalidade das importâncias pagas.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

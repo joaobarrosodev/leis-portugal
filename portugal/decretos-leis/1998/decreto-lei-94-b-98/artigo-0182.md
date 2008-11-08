@@ -5,3 +5,5 @@
 2 - O tomador pode também exercer o direito de renúncia nos termos referidos no número anterior sempre que as condições do contrato ou operação não estejam em conformidade com as informações referidas nos artigos 179.º a 181.º
 
 3 - Sob pena de ineficácia, a comunicação da renúncia referida nos números anteriores deve ser notificada, por carta registada, enviada para o endereço da sede social ou da sucursal da empresa de seguros que celebrou o contrato.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

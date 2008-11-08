@@ -3,3 +3,5 @@
 1 - Para além das informações referidas nos artigos 179.º e 180.º, as empresas de seguros referidas na presente secção devem prestar ao tomador todas as informações suplementares necessárias para a efectiva compreensão do contrato ou operação.
 
 2 - Em caso de incumprimento do número anterior, é aplicável o disposto no n.º 2 do artigo 179.º ou no n.º 2 do artigo 180.º, consoante sejam informações suplementares às que devam ser prestadas antes da celebração do contrato ou operação ou durante a sua vigência.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

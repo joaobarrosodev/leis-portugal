@@ -14,14 +14,20 @@ e) Obter todas as informações de que careça sobre contratos que estejam na po
 
 f) Exercer as demais funções e atribuições previstas no presente diploma e legislação e regulamentação complementares.
 
-2 - Para os efeitos previstos no número anterior, o Instituto de Seguros de Portugal exigirá das empresas de seguros a documentação necessária, incluindo os documentos estatísticos.
+2 - Para efeitos do disposto na alínea b) do número anterior, as entidades aí referidas são obrigadas a prestar ao Instituto de Seguros de Portugal as informações que este considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
 
-3 - Caso uma empresa de seguros pertença a um grupo, o Instituto de Seguros de Portugal deve certificar-se de que a estrutura do grupo e, em especial, as relações propostas entre a empresa e outras entidades do grupo permitem uma supervisão eficaz.
+3 - O Instituto de Seguros de Portugal concretiza, através de norma regulamentar, o disposto nos números anteriores.
 
-4 - Para efeitos do disposto no número anterior, as empresas de seguros devem comunicar ao Instituto de Seguros de Portugal a sua integração num grupo ou a alteração da estrutura do grupo a que pertencem, devendo também fornecer-lhe informações relativas à estrutura organizativa do grupo, que incluam elementos suficientes sobre a referida estrutura e as relações propostas entre a empresa e as outras entidades do grupo, de forma que seja possível verificar a existência dos requisitos referidos na alínea e) do n.º 2 do artigo 13.º
+4 - Para os efeitos previstos no número anterior, o Instituto de Seguros de Portugal exigirá das empresas de seguros a documentação necessária, incluindo os documentos estatísticos.
 
-5 - As informações referidas no número anterior podem ser solicitadas a qualquer entidade ou grupo.
+5 - Caso uma empresa de seguros pertença a um grupo, o Instituto de Seguros de Portugal deve certificar-se de que a estrutura do grupo e, em especial, as relações propostas entre a empresa e outras entidades do grupo permitem uma supervisão eficaz.
 
-6 - No exercício das suas funções de supervisão, o Instituto de Seguros de Portugal emitirá instruções e recomendações para que sejam sanadas as irregularidades detectadas.
+6 - Para efeitos do disposto no número anterior, as empresas de seguros devem comunicar ao Instituto de Seguros de Portugal a sua integração num grupo ou a alteração da estrutura do grupo a que pertencem, devendo também fornecer-lhe informações relativas à estrutura organizativa do grupo, que incluam elementos suficientes sobre a referida estrutura e as relações propostas entre a empresa e as outras entidades do grupo, de forma que seja possível verificar a existência dos requisitos referidos na alínea e) do n.º 2 do artigo 13.º
+
+7 - As informações referidas no número anterior podem ser solicitadas a qualquer entidade ou grupo.
+
+8 - No exercício das suas funções de supervisão, o Instituto de Seguros de Portugal emitirá instruções e recomendações para que sejam sanadas as irregularidades detectadas.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-11-08, produz efeitos a partir de 2008-10-12
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 11-D/98 - Diário da República n.º 148/1998, Suplemento n.º 2, Série I-A de 1998-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-1998-291197), em vigor a partir de 1998-04-22
