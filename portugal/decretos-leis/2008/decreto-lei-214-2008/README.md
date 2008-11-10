@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 214/2008
+
+Estabelece o regime do exercício da actividade pecuária
+
+- Identificador: `pt:dre:439393:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2008-34498075)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2008/decreto-lei-214-2008.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2008-11-10 | Decreto-Lei n.º 214/2008 |
