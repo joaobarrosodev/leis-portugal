@@ -6,9 +6,7 @@
 
 a) EN ISO/IEC 17025 sobre «Requisitos gerais de competência para laboratórios de ensaio e calibração»;
 
-b) EN 45002 sobre «Critérios gerais para avaliação de laboratórios de ensaio»;
-
-c) EN 45003 sobre «Sistemas de acreditação de laboratórios de calibração e de ensaio – Requisitos gerais para a gestão e o reconhecimento»,
+b) EN ISO/IEC 17011 sobre «Requisitos gerais aplicáveis aos organismos de acreditação dos organismos de avaliação da conformidade».
 
 3. A acreditação e a avaliação dos laboratórios de ensaio a que se refere o n.º 2 podem dizer respeito a ensaios isolados ou a grupos de ensaios.
 
