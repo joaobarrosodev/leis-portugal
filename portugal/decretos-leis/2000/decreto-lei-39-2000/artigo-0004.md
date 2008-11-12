@@ -25,3 +25,5 @@ i) A delimitação da área urbana do município.
 3 - A ponderação dos factores fixados no número anterior não poderá exceder a razão de 3 agentes por 1000 cidadãos eleitores inscritos na área do respectivo município.
 
 4 - Da fixação prevista nos n.os 1 e 2 não pode resultar, relativamente a cada polícia municipal, um número de efectivos inferior a seis.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12

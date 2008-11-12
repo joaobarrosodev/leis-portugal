@@ -4,9 +4,13 @@
 
 ### Capítulo I — Do âmbito de aplicação
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 ### Capítulo II — Da deliberação da assembleia municipal
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12
 
 [Artigo 2.º — Conteúdo da deliberação](artigo-0002.md)
 
@@ -17,6 +21,8 @@
 [Artigo 5.º — Eficácia da deliberação da assembleia municipal](artigo-0005.md)
 
 ### Capítulo III — Das transferências financeiras
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12
 
 [Artigo 6.º — Transferências financeiras](artigo-0006.md)
 
@@ -50,6 +56,8 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12
+
 [Artigo 20.º — Receita do município](artigo-0020.md)
 
 [Artigo 21.º — Recrutamento excepcional para a categoria de graduado-coordenador](artigo-0021.md)
@@ -59,6 +67,32 @@
 [Artigo 23.º — Regime especial transitório de Lisboa e do Porto](artigo-0023.md)
 
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo I — Regras de celebração de contratos-programa
+
+[Artigo 1.º — Condições de admissibilidade](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Elegibilidades](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Grau de financiamento](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Apresentação e apreciação da proposta](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Conteúdo da proposta](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Conteúdo do contrato-programa](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Celebração do contrato-programa](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Norma financeira](anexo-i/artigo-0008.md)
+
+[Subdivisão 9.º — Coordenação e acompanhamento da execução](anexo-i/subdivisao-9-o.md)
+
+[Artigo 10.º — Alteração ao contrato-programa](anexo-i/artigo-0010.md)
+
+[Artigo 11.º — Resolução do contrato-programa](anexo-i/artigo-0011.md)
 
 [Anexo II — MAPA I](anexo-ii/anexo.md)
 

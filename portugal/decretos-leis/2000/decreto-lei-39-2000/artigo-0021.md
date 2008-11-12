@@ -13,3 +13,5 @@ a) Frequentem com aproveitamento um curso de formação profissional a regular n
 b) Comprovem possuir robustez física para o exercício das funções previstas na carreira, mediante exame médico de selecção;
 
 c) Obtenham relatório favorável em exame psicológico de selecção.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 197/2008 - Diário da República n.º 194/2008, Série I de 2008-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2008-452928), em vigor a partir de 2008-11-12
