@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-11-29 | DECISÃO DA COMISSÃO de 25 de Novembro de 2005 |
 | 2006-11-01 | DECISÃO DA COMISSÃO de 31 de Outubro de 2006 |
 | 2007-12-18 | DECISÃO DA COMISSÃO de 6 de Dezembro de 2007 |
+| 2008-11-13 | DECISÃO DA COMISSÃO de 10 de Novembro de 2008 |
