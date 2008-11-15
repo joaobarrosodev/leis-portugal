@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 1.º Pela presente portaria é criada a zona de caça municipal de Marialva (processo n.º 3474-DGF), pelo período de seis anos, e transferida a sua gestão para a Junta de Freguesia de Marialva, com sede em Marialva, 6430-081 Marialva.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos na freguesia de Marialva, município de Meda, com a área de 1804,94 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria, que dela faz parte integrante, sitos na freguesia de Marialva, município de Meda, com a área de 1773 ha.
+
+> Alterado pelo/a [Portaria n.º 1288/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1288-2008-439381), publicado em 2008-11-10.
 
 3.º De acordo com o estabelecido no artigo 16.º do [Decreto-Lei n.º 227-B/2000](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-b-2000-534644), de 15 de Setembro, com as alterações introduzidas pelo [Decreto-Lei n.º 338/2001](https://diariodarepublica.pt/dr/detalhe/decreto-lei/338-2001-536243), de 26 de Dezembro, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
