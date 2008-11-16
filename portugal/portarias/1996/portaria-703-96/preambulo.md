@@ -68,11 +68,13 @@ m) Mel - o produto com as características estabelecidas pelo Decreto-Lei n.º 1
 
 4.º Os contaminantes, os aromatizantes e os corantes, edulcorantes e outros aditivos admissíveis no fabrico de refrigerantes, bem como os respectivos teores, serão os fixados na legislação específica sobre essas substâncias.
 
-5.º - 1 - Salvo o disposto no n.º 3, os refrigerantes destinados ao consumidor final somente podem ser comercializados pré-embalados em recipientes hermeticamente vedados, fabricados em material que obedeça às disposições gerais previstas no Decreto-Lei n.º 193/88, de 30 de Maio, os quais, quando recuperáveis, devem permitir lavagem e ou esterilização fáceis.
+5.º - 1 - Salvo o disposto no n.º 3, os refrigerantes destinados ao consumidor final são comercializados pré-embalados em recipientes hermeticamente vedados, fabricados de acordo com legislação em vigor relativa aos materiais destinados a entrar em contacto com os géneros alimentícios, recipientes que, quando recuperáveis, devem permitir lavagem e ou esterilização fáceis.
 
-2 - A comercialização de refrigerantes só pode ser efectuada em pré-embalagens com as quantidades líquidas de 0,125 l, 0,20 l, 0,25 l, 0,33 l, 0,50 l, 0,75 l, 1 l, 1,5 l e 2 l.
+2 - (Revogado.)
 
-3 - Os refrigerantes também podem ser vendidos não pré-embalados, colhidos em aparelhos distribuidores, de vidro ou outro material apropriado que satisfaça os necessários requisitos de inocuidade e higiene.
+3 - Os refrigerantes podem ser vendidos não pré-embalados, colhidos em aparelhos distribuidores, de vidro ou outro material apropriado que satisfaça os necessários requisitos de inocuidade e higiene.
+
+> Alterado pelo/a [Portaria n.º 1296/2008](https://diariodarepublica.pt/dr/detalhe/portaria/1296-2008-439406), publicado em 2008-11-11.
 
 6.º - 1 - À rotulagem dos refrigerantes aplicam-se as regras gerais de rotulagem dos géneros alimentícios.
 
