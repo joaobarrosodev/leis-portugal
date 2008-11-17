@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-10-28 | Directiva 80/987/CEE do Conselho, de 20 de Outubro de 1980 |
+| 2008-11-17 | leis-portugal (ato por identificar) |
