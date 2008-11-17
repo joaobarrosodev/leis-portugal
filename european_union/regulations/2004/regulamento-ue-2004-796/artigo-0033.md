@@ -1,21 +1,17 @@
-###### Artigo 33º — Verificação do teor de tetra-hidrocanabinol do cânhamo
+###### Artigo 33.º
 
-1. Para determinar o teor de tetra-hidrocanabinol (a seguir designado por «THC») das culturas, o sistema a utilizar pelos Estados-Membros em conformidade com o n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003 é o estabelecido no anexo I do presente regulamento.
+1. As variedades de *Cannabis sativa* L. elegíveis para ajudas directas são as que, em 15 de Março de cada ano relativamente ao qual o pagamento é concedido, constem do «Catálogo comum das variedades das espécies de plantas agrícolas» publicado em conformidade com o artigo 17.º da Directiva 2002/53/CE, com excepção das variedades *Finola* e *Tiborszallasi*.
 
-2. Os Estados-Membros enviarão à Comissão, até 15 de Novembro da campanha de comercialização em causa, um relatório sobre os controlos do teor de THC efectuados. Esse relatório deve indicar, por variedade:
+2. Para determinar o teor de tetra-hidrocanabinol (a seguir designado por «THC») das culturas, o sistema a utilizar pelos Estados-Membros em conformidade com o n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003 é o estabelecido no anexo I do presente regulamento.
 
-a) Para o procedimento A previsto no anexo I, o ponto em que foi colhida a amostra;
+3. A autoridade competente do Estado-Membro manterá registos dos dados relativos ao teor de THC. Esses registos deverão incluir, no mínimo, para cada variedade, os resultados da determinação do teor de THC de cada amostra, expresso em percentagem, com arredondamento a duas casas decimais, o procedimento utilizado, o número de ensaios efectuado, o local de colheita da amostra e as medidas adoptadas a nível nacional.
 
-b) O número de análises efectuadas;
+Contudo, se o teor de THC obtido para uma amostra exceder o valor estabelecido no n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003, o Estado-Membro enviará à Comissão, até 15 de Novembro da campanha de comercialização em causa, um relatório sobre todos os dados referentes ao teor de THC da variedade em questão. O relatório deverá indicar os resultados obtidos para o teor de THC de cada amostra, expresso em percentagem, com arredondamento a duas casas decimais, o procedimento utilizado, o número de ensaios efectuados, o local de colheita da amostra e as medidas adoptadas a nível nacional.
 
-c) Os teores de THC obtidos, agrupados em intervalos de 0,1 %;
+4. Se a média de todas as amostras de uma determinada variedade exceder o teor de THC estabelecido no n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003, os Estados–Membros aplicarão o procedimento B do anexo I do presente regulamento à variedade em causa na campanha de comercialização seguinte. O referido procedimento será utilizado nas campanhas de comercialização seguintes, excepto se todos os resultados analíticos respeitantes à variedade em causa forem inferiores ao teor de THC estabelecido no n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003.
 
-d) As medidas tomadas a nível nacional.
+Se, no segundo ano, a média de todas as amostras de uma determinada variedade exceder o teor de THC estabelecido no n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003, o Estado-Membro deverá solicitar uma autorização para proibir a comercialização dessa variedade, em conformidade com o artigo 18.º da Directiva 2002/53/CE do Conselho. O pedido deverá ser enviado à Comissão até 15 de Novembro da campanha de comercialização em causa. A partir da campanha seguinte, a variedade objecto do pedido não será elegível para pagamentos directos no Estado-Membro em causa.
 
-3. Caso os controlos efectuados revelem, num número significativo de amostras de uma determinada variedade, teores de THC superiores ao limite estabelecido no n.º 1 do artigo 52.º do Regulamento (CE) n.º 1782/2003, pode ser decidido, de acordo com o procedimento referido no n.º 2 do artigo 144.º desse regulamento, adoptar, no ano civil seguinte, o procedimento B previsto no anexo I do mesmo regulamento para a variedade em questão, sem prejuízo de outras medidas que a Comissão possa vir a tomar.
+5. O cultivo do cânhamo deve prosseguir, de acordo com as condições normais de cultivo locais, durante pelo menos dez dias após o termo da floração, para que os controlos previstos nos n.^os^ 2, 3 e 4 possam ser efectuados.
 
-4. As variedades de cânhamo[**►M9**](http://publications.europa.eu/resource/celex/32007R0381) —————**◄** elegíveis para os pagamentos directos constam do anexo II. Os pedidos, apresentados pelos Estados-Membros, de inclusão de uma variedade de cânhamo nesse anexo devem ser acompanhados de um relatório que contenha as conclusões das análises efectuadas em conformidade com o procedimento B previsto no anexo I e uma descrição da variedade em questão.
-
-5. O cultivo do cânhamo[**►M9**](http://publications.europa.eu/resource/celex/32007R0381) —————**◄** deve prosseguir, de acordo com as condições normais de cultivo locais, durante pelo menos dez dias após o termo da floração, para que os controlos previstos nos n.^os^ 1, 2 e 3 possam ser efectuados.
-
-Todavia, o Estado-Membro pode permitir a colheita de cânhamo[**►M9**](http://publications.europa.eu/resource/celex/32007R0381) —————**◄** após o início da floração e antes de terminado o período de dez dias após o fim da floração, desde que os inspectores indiquem, para cada parcela, as partes representativas que devem ser mantidas durante dez dias após o termo da floração, com vista ao controlo a efectuar pelo método do anexo I.
+Todavia, o Estado-Membro pode permitir a colheita de cânhamo após o início da floração e antes de terminado o período de dez dias após o fim da floração, desde que os inspectores indiquem, para cada parcela, as partes representativas que devem ser mantidas durante dez dias após o termo da floração, com vista ao controlo a efectuar pelo método do anexo I.
