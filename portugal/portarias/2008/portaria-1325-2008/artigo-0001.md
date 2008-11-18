@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente diploma estabelece as regras nacionais complementares relativas aos programas operacionais, aos fundos operacionais e à assistência financeira, previstos na secção iv-A do capítulo iv, título i, parte ii, do Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1234" title="Link para Regulamento da Comunidade Europeia">1234/2007</a>, do Conselho, de 22 de Outubro, com as alterações introduzidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R0361" title="Link para Regulamento da Comunidade Europeia">361/2008</a>, do Conselho, de 14 de Abril, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2007&id=307R1580" title="Link para Regulamento da Comunidade Europeia">1580/2007</a>, da Comissão, de 21 de Dezembro.
