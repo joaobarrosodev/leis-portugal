@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-06-10 | Regulamento (CE) n o 2870/95 e mais 9 atos |
 | 2007-01-29 | REGULAMENTO (CE) N. o 1967/2006 |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1098/2007 |
+| 2008-11-18 | REGULAMENTO (CE) N. o 1006/2008 |

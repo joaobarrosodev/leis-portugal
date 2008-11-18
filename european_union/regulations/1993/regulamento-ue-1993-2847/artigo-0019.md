@@ -8,7 +8,7 @@ Os Estados-membros podem criar bases de dados descentralizadas, desde que estas 
 
 3. Os Estados-membros adoptarão as medidas necessárias para garantir que os dados referidos no n.º 1 sejam registados na base de dados o mais rapidamente possível.
 
-As informações relativas aos recursos regulados a título do artigo 8.º do Regulamento (CEE) n.º 3760/92 ([^7^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#E0007)), registadas no diário de bordo, na declaração de desembarque, na nota de venda e na declaração de tomada a cargo, serão introduzidas na base de dados referida no n.º 2 num prazo não superior a 15 dias úteis a contar da data da recepção dessas informações pelas autoridades competentes. Se a taxa de utilização de uma quota for superior a 85 %, o prazo não deverá exceder cinco dias úteis.
+As informações relativas aos recursos regulados a título do artigo 8.º do Regulamento (CEE) n.º 3760/92 ([^7^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0007)), registadas no diário de bordo, na declaração de desembarque, na nota de venda e na declaração de tomada a cargo, serão introduzidas na base de dados referida no n.º 2 num prazo não superior a 15 dias úteis a contar da data da recepção dessas informações pelas autoridades competentes. Se a taxa de utilização de uma quota for superior a 85 %, o prazo não deverá exceder cinco dias úteis.
 
 5. Os Estados-membros adoptarão as medidas necessárias para facilitar a recolha de dados, a sua validação e as verificações cruzadas. A Comissão deverá ter acesso remoto a cópias dos ficheiros onde constem as informações relevantes, após apresentação de um pedido específico.
 

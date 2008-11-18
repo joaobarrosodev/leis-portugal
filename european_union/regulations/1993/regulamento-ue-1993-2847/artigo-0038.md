@@ -2,4 +2,4 @@
 
 O presente regulamento é aplicável sem prejuízo de quaisquer disposições nacionais de controlo que estabeleçam normas mais rigorosas do que as exigências mínimas nele previstas, desde que estejam em conformidade com a legislação comunitária e a política comum das pescas.
 
-As disposições nacionais mencionadas no primeiro parágrafo serão comunicadas à Comissão, em conformidade com o nº 2 do artigo 2º do Regulamento (CEE) nº 101/76 do Conselho, de 19 de Janeiro de 1976, que estabelece uma política comum de estruturas no sector da pesca ([^17^](http://publications.europa.eu/resource/cellar/805f9a1e-5c7a-4012-b882-145489b8e6cc.0018.03/DOC_1#E0018)).
+As disposições nacionais mencionadas no primeiro parágrafo serão comunicadas à Comissão, em conformidade com o nº 2 do artigo 2º do Regulamento (CEE) nº 101/76 do Conselho, de 19 de Janeiro de 1976, que estabelece uma política comum de estruturas no sector da pesca ([^16^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0018)).
