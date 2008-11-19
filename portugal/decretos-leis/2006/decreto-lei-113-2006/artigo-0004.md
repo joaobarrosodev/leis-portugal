@@ -1,10 +1,10 @@
 ###### Artigo 4.º — Recurso
 
-1 - A rejeição ou a não aprovação para consumo humano de produtos frescos de origem animal, aquando da sua inspecção sanitária nos centros de abate e nas salas de desmancha, é susceptível de recurso por parte dos proprietários ou dos seus legítimos representantes.
+1 - A rejeição para consumo humano de géneros alimentícios de origem animal, aquando da sua inspecção sanitária, é susceptível de recurso por parte dos proprietários ou dos seus legítimos representantes.
 
-2 - A intenção de interpor recurso deve ser comunicada imediatamente após a rejeição ou a não aprovação dos géneros alimentícios a quem procedeu à inspecção ou verificação, que notifica o proprietário ou o seu legítimo representante, logo após o acto, indicando-lhe os respectivos fundamentos.
+2 - A intenção de interpor recurso deve ser comunicada imediatamente após a rejeição dos géneros alimentícios a quem procedeu à inspecção ou verificação, que notifica o proprietário ou o seu legítimo representante, logo após o acto, indicando-lhe os respectivos fundamentos.
 
-3 - O recurso deve ser apresentado mediante requerimento em duplicado, dirigido à autoridade competente e entregue a quem procedeu à inspecção ou verificação, no prazo de quatro horas após a não aprovação.
+3 - O recurso deve ser apresentado em requerimento dirigido à autoridade competente e entregue a quem procedeu à inspecção ou verificação, no prazo de quatro horas após a rejeição.
 
 4 - Do requerimento deve constar:
 
@@ -14,20 +14,26 @@ b) O objecto do recurso;
 
 c) A indicação do seu representante na junta de recurso.
 
-5 - Recebido o requerimento de recurso, o técnico que procede à inspecção ou verificação apõe a data do recebimento e a sua assinatura, sendo o duplicado devolvido ao recorrente.
+5 - Recebido o requerimento de recurso, o técnico que procede à inspecção ou verificação apõe a data do recebimento e a sua assinatura, sendo disponibilizada uma cópia ao recorrente.
 
-6 - O recurso é apreciado por uma junta constituída por três peritos, sendo dois indicados de entre técnicos da autoridade competente, um dos quais presidirá, e o terceiro pelo recorrente.
+6 - O recurso é apreciado por uma junta de recurso constituída pelos seguintes peritos:
+
+a) Dois peritos indicados pela autoridade competente, um dos quais presidirá, tendo voto de qualidade em caso de empate, sendo que nenhum deles poderá ser aquele que procedeu à inspecção;
+
+b) Um médico veterinário designado pelo recorrente.
 
 7 - Se o recorrente não indicar um perito seu representante, deve a autoridade competente designar outro perito para desempenhar essa função.
 
-8 - A junta de recurso reúne no prazo máximo de vinte e quatro horas após a recepção do requerimento, podendo este prazo ser dilatado para o 1.º dia útil seguinte ao da não aprovação, se houver condições de conservação dos géneros alimentícios em causa.
+8 - A junta de recurso reúne no prazo máximo de vinte e quatro horas após a recepção do requerimento, podendo este prazo ser dilatado para o 1.º dia útil seguinte ao da rejeição se houver condições de conservação dos géneros alimentícios em causa.
 
-9 - Compete a quem procedeu à inspecção ou verificação providenciar para a boa conservação dos géneros alimentícios que deram origem ao recurso até à reunião da junta, assistindo à mesma para eventuais esclarecimentos, mas sem direito a voto.
+9 - Compete ao proprietário ou legítimo representante do género alimentício reprovado e ao operador responsável pelo estabelecimento no qual aquele se encontra, sob a coordenação do médico veterinário que procedeu à inspecção, assegurar a boa conservação do género alimentício, até à reunião da junta de recurso, assistindo à mesma para eventuais esclarecimentos, mas sem direito a voto.
 
-10 - Da reunião da junta de recurso é lavrada uma acta de que conste a decisão final, da qual não há recurso.
+10 - Da reunião da junta de recurso é lavrada acta de que conste a decisão final, da qual não cabe recurso administrativo.
 
-11 - Se for confirmada a rejeição ou a não aprovação, a junta de recurso decide o destino a dar aos géneros alimentícios em causa, não cabendo recurso desta decisão.
+11 - Em caso de confirmação da rejeição do género alimentício, a junta de recurso decide o destino a dar àquele, não cabendo recurso administrativo desta decisão.
 
 12 - A interposição do recurso obriga ao pagamento dos montantes previstos na tabela de emolumentos aprovada anualmente por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
 
 13 - As quantias a que se refere o número anterior constituem receita do Estado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 223/2008 - Diário da República n.º 224/2008, Série I de 2008-11-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2008-439843), em vigor a partir de 2008-11-19
