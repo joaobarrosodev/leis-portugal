@@ -25,3 +25,5 @@ a) Recusar a consulta do registo informático;
 b) Autorizar a consulta do registo informático, ordenando a secretaria a passar o respectivo certificado.
 
 7 - Não cabe recurso dos despachos referidos no número anterior.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31
