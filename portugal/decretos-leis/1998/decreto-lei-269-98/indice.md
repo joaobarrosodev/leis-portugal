@@ -54,7 +54,7 @@
 
 [Artigo 12.º-A — Convenção de domicílio](anexo/artigo-0012-a.md)
 
-[Artigo 13.º — Conteúdo da notificação](anexo/artigo-0013.md)
+[Artigo 13.º — Conteúdo e efeito das notificações](anexo/artigo-0013.md)
 
 [Artigo 13.º-A — Frustração da notificação](anexo/artigo-0013-a.md)
 
@@ -70,9 +70,9 @@
 
 [Artigo 18.º — Valor processual](anexo/artigo-0018.md)
 
-[Artigo 19.º — Custas](anexo/artigo-0019.md)
+[Artigo 19.º — Entrega do requerimento de injunção](anexo/artigo-0019.md)
 
-[Artigo 20.º — Destino da taxa de justiça](anexo/artigo-0020.md)
+[Artigo 20.º — Documento comprovativo do pagamento da taxa de justiça](anexo/artigo-0020.md)
 
 [Artigo 21.º — Execução fundada em injunção](anexo/artigo-0021.md)
 

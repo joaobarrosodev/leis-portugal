@@ -8,6 +8,8 @@
 
 4 - Do acto de recusa cabe reclamação nos termos previstos no n.º 2 do artigo 11.º
 
-5 - Aposta a fórmula executória, a secretaria devolve ao requerente todo o expediente respeitante à injunção ou disponibiliza àquele, por meios electrónicos, em termos a definir por portaria do Ministro da Justiça, o requerimento de injunção no qual tenha sido aposta a fórmula executória.
+5 - Aposta a fórmula executória, a secretaria disponibiliza ao requerente, preferencialmente por meios electrónicos, em termos a definir por portaria do Ministro da Justiça, o requerimento de injunção no qual tenha sido aposta a fórmula executória.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2008-11-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 107/2005 - Diário da República n.º 125/2005, Série I-A de 2005-07-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2005-233745), em vigor a partir de 2005-09-15
