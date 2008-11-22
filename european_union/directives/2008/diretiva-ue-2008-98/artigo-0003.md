@@ -1,0 +1,49 @@
+###### Artigo 3.º — Definições
+
+Para efeitos da presente directiva, entende-se por:
+
+1. «Resíduos», quaisquer substâncias ou objectos de que o detentor se desfaz ou tem intenção ou obrigação de se desfazer;
+
+2. «Resíduos perigosos», os resíduos que apresentem uma ou mais das características de perigosidade enumeradas no Anexo III;
+
+3. «Óleos usados», quaisquer lubrificantes minerais ou sintéticos ou óleos industriais que se tenham tornado impróprios para o uso a que estavam inicialmente destinados, tais como os óleos usados dos motores de combustão e dos sistemas de transmissão, os óleos lubrificantes usados e os óleos usados de turbinas e sistemas hidráulicos;
+
+4. «Bio-resíduos», os resíduos de jardim biodegradáveis, os resíduos alimentares e de cozinha das habitações, dos restaurantes, das unidades de catering e de retalho e os resíduos similares das unidades de transformação de alimentos;
+
+5. «Produtor de resíduos», qualquer pessoa cuja actividade produza resíduos (produtor inicial dos resíduos) ou qualquer pessoa que efectue operações de pré-processamento, de mistura ou outras, que conduzam a uma alteração da natureza ou da composição desses resíduos;
+
+6. «Detentor de resíduos», o produtor dos resíduos ou a pessoa singular ou colectiva que tem os resíduos na sua posse;
+
+7. «Comerciante», qualquer empresa que intervenha a título principal na compra e subsequente venda de resíduos, incluindo os comerciantes que não tomem fisicamente posse dos resíduos;
+
+8. «Corretor», qualquer empresa que organize a valorização ou eliminação de resíduos por conta de outrem, incluindo os corretores que não tomem fisicamente posse dos resíduos;
+
+9. «Gestão de resíduos», a recolha, o transporte, a valorização e a eliminação de resíduos, incluindo a supervisão destas operações, a manutenção dos locais de eliminação após encerramento e as medidas tomadas na qualidade de comerciante ou corretor;
+
+10. «Recolha», a colecta de resíduos, incluindo a triagem e o armazenamento preliminares dos resíduos para fins de transporte para uma instalação de tratamento de resíduos;
+
+11. «Recolha selectiva», a recolha efectuada mantendo o fluxo de resíduos separado por tipo e natureza por forma a facilitar o tratamento específico;
+
+12. «Prevenção», as medidas tomadas antes de uma substância, material ou produto se ter transformado em resíduo, destinadas a reduzir: a) A quantidade de resíduos, designadamente através da reutilização de produtos ou do prolongamento do tempo de vida dos produtos; b) Os impactos adversos no ambiente e na saúde humana resultantes dos resíduos gerados; ou c) O teor de substâncias nocivas presentes nos materiais e nos produtos;
+
+a) A quantidade de resíduos, designadamente através da reutilização de produtos ou do prolongamento do tempo de vida dos produtos;
+
+b) Os impactos adversos no ambiente e na saúde humana resultantes dos resíduos gerados; ou
+
+c) O teor de substâncias nocivas presentes nos materiais e nos produtos;
+
+13. «Reutilização», qualquer operação mediante a qual produtos ou componentes que não sejam resíduos são utilizados novamente para o mesmo fim para que foram concebidos;
+
+14. «Tratamento», qualquer operação de valorização ou de eliminação, incluindo a preparação prévia à valorização ou eliminação;
+
+15. «Valorização», qualquer operação cujo resultado principal seja a transformação dos resíduos de modo a servirem um fim útil, substituindo outros materiais que, caso contrário, teriam sido utilizados para um fim específico, ou a preparação dos resíduos para esse fim, na instalação ou no conjunto da economia. O Anexo II contém uma lista não exaustiva de operações de valorização;
+
+16. «Preparação para a reutilização», operações de valorização que consistem no controlo, limpeza ou reparação, mediante as quais os produtos ou os componentes de produtos que se tenham tornado resíduos são preparados para serem reutilizados, sem qualquer outro tipo de pré-processamento;
+
+17. «Reciclagem», qualquer operação de valorização através da qual os materiais constituintes dos resíduos são novamente transformados em produtos, materiais ou substâncias para o seu fim original ou para outros fins. Inclui o reprocessamento de materiais orgânicos, mas não inclui a valorização energética nem o reprocessamento em materiais que devam ser utilizados como combustível ou em operações de enchimento;
+
+18. «Regeneração de óleos usados», qualquer operação de reciclagem que permita produzir óleos de base mediante a refinação de óleos usados, designadamente mediante a remoção dos contaminantes, produtos de oxidação e aditivos que os referidos óleos contenham;
+
+19. «Eliminação», qualquer operação que não seja de valorização, mesmo que tenha como consequência secundária a recuperação de substâncias ou de energia. O Anexo I contém uma lista não exaustiva de operações de eliminação;
+
+20. «Melhores técnicas disponíveis», as melhores técnicas disponíveis tal como definidas no ponto 11 do artigo 2.º da Directiva 96/61/CE.

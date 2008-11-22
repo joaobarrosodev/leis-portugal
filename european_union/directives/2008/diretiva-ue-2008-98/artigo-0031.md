@@ -1,0 +1,3 @@
+###### Artigo 31.º — Participação do público
+
+Os Estados-Membros asseguram que as partes e autoridades interessadas e o público em geral tenham oportunidade de participar na elaboração dos planos de gestão de resíduos e dos programas de prevenção de resíduos e tenham acesso aos mesmos uma vez elaborados, nos termos da Directiva 2003/35/CE ou, se adequado, da Directiva 2001/42/CE do Parlamento Europeu e do Conselho, de 27 de Junho de 2001, relativa à avaliação dos efeitos de determinados planos e programas no ambiente [([^26])](http://publications.europa.eu/resource/cellar/a32ddb30-1a98-4911-964a-e4f4f638f20d.0018.02/DOC_1#ntr26-L_2008312PT.01000301-E0026). Devem colocar os planos e programas num sítio *web* acessível ao público.
