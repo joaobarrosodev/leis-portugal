@@ -34,8 +34,6 @@ FK Ilhas Falkland
 
 HK Hong Kong
 
-HR Croácia
-
 JM Jamaica
 
 JP Japão

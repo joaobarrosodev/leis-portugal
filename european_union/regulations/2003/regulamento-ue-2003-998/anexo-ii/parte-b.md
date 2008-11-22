@@ -16,6 +16,8 @@ AD Andorra
 
 CH Suíça
 
+HR Croácia
+
 IS Islândia
 
 LI Liechtenstein

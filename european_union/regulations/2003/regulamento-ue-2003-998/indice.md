@@ -90,26 +90,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 239 e JO C 270 E de 25.9.2001, p. 109.
+> ([^1^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 239 e JO C 270 E de 25.9.2001, p. 109.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0002)) JO C 116 de 20.4.2001, p. 54.
+> ([^2^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0002)) JO C 116 de 20.4.2001, p. 54.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Maio de 2001 (JO C 27 E de 31.1.2002, p. 55), posição comum do Conselho de 27 de Junho de 2002 (JO C 275 E de 12.11.2002, p. 42) e decisão do Parlamento Europeu de 22 de Outubro de 2002 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 10 de Abril de 2003 e decisão do Conselho de 25 de Abril de 2003.
+> ([^3^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 3 de Maio de 2001 (JO C 27 E de 31.1.2002, p. 55), posição comum do Conselho de 27 de Junho de 2002 (JO C 275 E de 12.11.2002, p. 42) e decisão do Parlamento Europeu de 22 de Outubro de 2002 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 10 de Abril de 2003 e decisão do Conselho de 25 de Abril de 2003.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0004)) JO L 68 de 15.3.1973, p. 1. Regulamento alterado pelo Regulamento (CEE) n.º 1174/86 (JO L 107 de 24.4.1986, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0004)) JO L 68 de 15.3.1973, p. 1. Regulamento alterado pelo Regulamento (CEE) n.º 1174/86 (JO L 107 de 24.4.1986, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0005)) JO L 61 de 3.3.1997, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2476/2001 da Comissão (JO L 334 de 18.12.2001, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0005)) JO L 61 de 3.3.1997, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2476/2001 da Comissão (JO L 334 de 18.12.2001, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0007)) JO L 268 de 14.9.1992, p. 54. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1282/2002 da Comissão (JO L 187 de 16.7.2002, p. 3).
+> ([^7^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0007)) JO L 268 de 14.9.1992, p. 54. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1282/2002 da Comissão (JO L 187 de 16.7.2002, p. 3).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0008)) JO L 79 de 30.3.2000, p. 40.
+> ([^8^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0008)) JO L 79 de 30.3.2000, p. 40.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE (JO L 62 de 15.3.1993, p. 49).
+> ([^9^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0009)) JO L 224 de 18.8.1990, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 92/118/CEE (JO L 62 de 15.3.1993, p. 49).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0010)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 162 de 1.7.1996, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0010)) JO L 268 de 24.9.1991, p. 56. Directiva com a última redacção que lhe foi dada pela Directiva 96/43/CE (JO L 162 de 1.7.1996, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0011)) JO L 146 de 13.6.2003, p. 1.»
+> ([^11^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0011)) JO L 146 de 13.6.2003, p. 1.»
 
-> ([^12^](http://publications.europa.eu/resource/cellar/b2f61f72-5a48-41b3-aa8f-976e37dfd93c.0017.03/DOC_1#src.E0012)) Directiva 90/539/CEE do Conselho, de 15 de Outubro de 1990, relativa às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros (JO L 303 de 31.10.1990, p. 6). Directiva com a última redacção que lhe foi dada pela Decisão 2001/867/CE da Comissão (JO L 323 de 7.12.2001, p. 29).
+> ([^12^](http://publications.europa.eu/resource/cellar/75100a88-0ade-4a90-a91a-2d4a2012b020.0017.03/DOC_1#src.E0012)) Directiva 90/539/CEE do Conselho, de 15 de Outubro de 1990, relativa às condições de polícia sanitária que regem o comércio intracomunitário e as importações de aves de capoeira e de ovos para incubação provenientes de países terceiros (JO L 303 de 31.10.1990, p. 6). Directiva com a última redacção que lhe foi dada pela Decisão 2001/867/CE da Comissão (JO L 323 de 7.12.2001, p. 29).
