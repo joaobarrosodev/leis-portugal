@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-09-05 | Lei n.º 143/99 |
 | 2005-12-31 | Lei n.º 42/2005 |
 | 2008-09-01 | Lei n.º 26/2008 |
+| 2008-11-23 | Lei n.º 63/2008 |
