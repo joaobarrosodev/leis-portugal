@@ -1,103 +1,43 @@
 ## ANEXO — (a que se refere o n.º 3)
 
-Lista de variedades elegíveis ao prémio específico à qualidade do trigo-duro
-
-Agridur.
-
-Aldura.
-
-Altar Aos.
-
-Almocreve.
-
-Amílcar.
-
-Aracena.
-
-Arcobaleno.
+Lista de variedades elegíveis ao prémio específico à qualidade do trigo duro
 
 Ariesol.
 
-Attila.
+Avispa.
 
-Bejadur.
+Baliduro.
 
-Beleño.
-
-Bolido.
-
-Bolo.
-
-Bonzo.
-
-Camacho.
-
-Canyon.
-
-Cannizo.
-
-Castiço.
+Carioca.
 
 Celta.
 
-Ciccio.
-
-Claudio.
+Cimbel.
 
 Colosseo.
 
-Debano.
+Concadoro.
+
+Donduro.
 
 Duilio.
 
-Durbel.
-
-Epidur.
-
-Excalibur.
-
-Fabio.
-
-Gallareta.
-
-Gianni.
-
 Hélvio.
 
-Ibérico.
-
-Iride.
+Imhotep.
 
 Italo.
 
-Jabato.
+Khandur.
 
 Marialva.
 
-Mellaria.
-
-Meridiano.
-
-Pastor.
-
-Platani.
-
 Preco.
 
-Radioso.
-
-Rubio.
+Silur.
 
 Simeto.
 
-Sula.
+Vítrico.
 
-Trovador.
-
-Tresor.
-
-Vitromax.
-
-Vitron.
-
-Yavaros.
+> Alterado pelo/a [Despacho Normativo n.º 60/2008](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/60-2008-2963597), publicado em 2008-11-25.
