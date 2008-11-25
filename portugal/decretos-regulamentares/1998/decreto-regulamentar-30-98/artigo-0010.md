@@ -44,4 +44,6 @@ u) A instalação ou afixação de mensagens e a inscrição ou pintura mural, d
 
 v) A caça e a pesca, nos termos do disposto nos artigos 13.º e 14.º
 
+> Revogado pelo/a Artigo 51.º do/a [Resolução do Conselho de Ministros n.º 180/2008 - Diário da República n.º 228/2008, Série I de 2008-11-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/180-2008-440079), em vigor a partir de 2008-11-25
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 32/99 - Diário da República n.º 294/1999, Série I-B de 1999-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/32-1999-654500), em vigor a partir de 1999-12-21

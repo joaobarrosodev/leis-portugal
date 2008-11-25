@@ -7,3 +7,5 @@
 3 - As infracções cometidas na actividade da pesca e apanha são processadas e punidas nos termos da legislação específica.
 
 4 - As infracções cometidas na actividade da caça são processadas e punidas nos termos do Decreto-Lei n.º 136/96, de 14 de Agosto.
+
+> Revogado pelo/a Artigo 51.º do/a [Resolução do Conselho de Ministros n.º 180/2008 - Diário da República n.º 228/2008, Série I de 2008-11-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/180-2008-440079), em vigor a partir de 2008-11-25

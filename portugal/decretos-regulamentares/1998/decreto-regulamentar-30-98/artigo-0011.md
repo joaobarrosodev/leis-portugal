@@ -15,3 +15,5 @@ e) O acesso aos ilhéus Maldito, da Ponte, do Meio, do Rio da Poveira, do Manel,
 f) O sobrevoo de aeronaves com motor abaixo dos 1000 pés, quando efectuado com fins científicos;
 
 g) A pesca, nos termos do disposto no artigo 14.º
+
+> Revogado pelo/a Artigo 51.º do/a [Resolução do Conselho de Ministros n.º 180/2008 - Diário da República n.º 228/2008, Série I de 2008-11-24](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/180-2008-440079), em vigor a partir de 2008-11-25
