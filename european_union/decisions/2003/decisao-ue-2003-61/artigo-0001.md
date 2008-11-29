@@ -12,4 +12,4 @@ a) Às batatas de semente das variedades «Atlantic», «Donna», «Kennebec», 
 
 b) Às batatas de semente que, além das exigências estabelecidas nos anexos I, II e IV da Directiva 2000/29/CE, satisfaçam as condições previstas nos artigos 2.º a 13.º da presente decisão;
 
-c) Às campanhas de comercialização de batata de 1 de Fevereiro de 2003 a 31 de Março de 2003, de 1 de Dezembro de 2003 a 31 de Março de 2004, de 1 de Dezembro de 2004 a 31 de Março de 2005, de 1 de Dezembro de 2005 a 31 de Março de 2006, de 1 de Dezembro de 2006 a 31 de Março de 2007 e de 1 de Dezembro de 2007 a 31 de Março de 2008.
+c) Às campanhas de comercialização de batata de 1 de Fevereiro de 2003 a 31 de Março de 2003, de 1 de Dezembro de 2003 a 31 de Março de 2004, de 1 de Dezembro de 2004 a 31 de Março de 2005, de 1 de Dezembro de 2005 a 31 de Março de 2006, de 1 de Dezembro de 2006 a 31 de Março de 2007, de 1 de Dezembro de 2007 a 31 de Março de 2008, de 1 de Dezembro de 2008 a 31 de Março de 2009, de 1 de Dezembro de 2009 a 31 de Março de 2010, de 1 de Dezembro de 2010 a 31 de Março de 2011.
