@@ -6,7 +6,7 @@
 
 Os artigos 2.º e 3.º, as alíneas a), b) e d) do artigo 5.º e o artigo 6.º são aplicáveis a partir de 1 de Novembro de 2003.
 
-O artigo 5.º, alínea c), é aplicável a partir de 30 de Novembro de 2008.
+A alínea c) do artigo 5.º é aplicável a partir de 1 de Julho de 2009.
 
 O artigo 11.º é aplicável a partir de 1 de Julho de 2002.
 

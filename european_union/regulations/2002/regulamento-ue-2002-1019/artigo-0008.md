@@ -6,7 +6,7 @@
 
 a) Pelos serviços competentes da Comissão;
 
-b) Por uma organização de operadores aprovada pelo Estado-Membro em causa, em conformidade com o artigo 4.º A do Regulamento (CE) n.º 1638/98 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/a4aaaec1-5776-4c44-8097-107cd5e8643a.0017.03/DOC_1#E0017));
+b) Por uma organização de operadores aprovada pelo Estado-Membro em causa, em conformidade com o artigo 4.º A do Regulamento (CE) n.º 1638/98 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/888d39a1-3fdf-4104-a2e2-70ba32340b80.0018.03/DOC_1#E0017));
 
 c) Pelo organismo de controlo de outro Estado-Membro.
 
