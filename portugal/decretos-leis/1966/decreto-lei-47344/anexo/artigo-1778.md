@@ -1,6 +1,8 @@
-###### Artigo 1778.º — (Sentença)
+###### Artigo 1778.º — Remessa para o tribunal
 
-A sentença que decrete o divórcio por mútuo consentimento homologará os acordos referidos no n.º 2 do artigo 1775.º; se, porém, esses acordos não acautelarem suficientemente os interesses de um dos cônjuges ou dos filhos, a homologação deve ser recusada e o pedido de divórcio indeferido.
+Se os acordos apresentados não acautelarem suficientemente os interesses de um dos cônjuges, e ainda no caso previsto no n.º 4 do artigo 1776.º-A, a homologação deve ser recusada e o processo de divórcio integralmente remetido ao tribunal da comarca a que pertença a conservatória, seguindo-se os termos previstos no artigo 1778.º-A, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Alterado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 

@@ -4528,31 +4528,33 @@
 
 [Artigo 1773.º — (Modalidades)](anexo/artigo-1773.md)
 
-[Artigo 1774.º — (Tentativa de conciliação; conversão do divórcio litigioso em divórcio por mútuo consentimento)](anexo/artigo-1774.md)
+[Artigo 1774.º — Mediação familiar](anexo/artigo-1774.md)
 
 ##### Subsecção II — Divórcio por mútuo consentimento
 
 > Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1775.º — (Requisitos)](anexo/artigo-1775.md)
+[Artigo 1775.º — Requerimento e instrução do processo na conservatória do registo civil](anexo/artigo-1775.md)
 
-[Artigo 1776.º — (Primeira conferência)](anexo/artigo-1776.md)
+[Artigo 1776.º — Procedimento e decisão na conservatória do registo civil](anexo/artigo-1776.md)
+
+[Artigo 1776.º-A — Acordo sobre o exercício das responsabilidades parentais](anexo/artigo-1776-a.md)
 
 [Artigo 1777.º — (Segunda conferência)](anexo/artigo-1777.md)
 
-[Artigo 1778.º — (Sentença)](anexo/artigo-1778.md)
+[Artigo 1778.º — Remessa para o tribunal](anexo/artigo-1778.md)
 
-[Artigo 1778.º-A — Divórcio decretado pelo conservador](anexo/artigo-1778-a.md)
+[Artigo 1778.º-A — Requerimento, instrução e decisão do processo no tribunal](anexo/artigo-1778-a.md)
 
 ##### Subsecção III — Divórcio litigioso
 
 > Aditado pelo/a Artigo 98.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1779.º — (Violação culposa dos deveres conjugais)](anexo/artigo-1779.md)
+[Artigo 1779.º — Tentativa de conciliação; conversão do divórcio sem consentimento de um dos cônjuges em divórcio por mútuo consentimento](anexo/artigo-1779.md)
 
 [Artigo 1780.º — (Exclusão do direito de requerer o divórcio)](anexo/artigo-1780.md)
 
-[Artigo 1781.º — (Ruptura da vida em comum)](anexo/artigo-1781.md)
+[Artigo 1781.º — Ruptura do casamento](anexo/artigo-1781.md)
 
 [Artigo 1782.º — (Separação de facto)](anexo/artigo-1782.md)
 
@@ -4578,7 +4580,7 @@
 
 [Artigo 1791.º — (Benefícios que os cônjuges tenham recebido ou hajam de receber)](anexo/artigo-1791.md)
 
-[Artigo 1792.º — (Reparação de danos não patrimoniais)](anexo/artigo-1792.md)
+[Artigo 1792.º — Reparação de danos](anexo/artigo-1792.md)
 
 [Artigo 1793.º — (Casa de morada da família)](anexo/artigo-1793.md)
 
@@ -4822,7 +4824,9 @@
 
 [Artigo 1876.º — (Atribuição dos apelidos do marido da mãe)](anexo/artigo-1876.md)
 
-#### Secção II — Poder paternal
+#### Secção II — Responsabilidades parentais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Alterado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
@@ -4830,9 +4834,9 @@
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1877.º — (Duração do poder paternal)](anexo/artigo-1877.md)
+[Artigo 1877.º — (Duração das responsabilidades parentais)](anexo/artigo-1877.md)
 
-[Artigo 1878.º — (Conteúdo do poder paternal)](anexo/artigo-1878.md)
+[Artigo 1878.º — (Conteúdo das responsabilidades parentais)](anexo/artigo-1878.md)
 
 [Artigo 1879.º — (Despesas com o sustento, segurança, saúde e educação dos filhos)](anexo/artigo-1879.md)
 
@@ -4846,7 +4850,9 @@
 
 [Artigo 1884.º — (Alimentos à mãe)](anexo/artigo-1884.md)
 
-##### Subsecção II — Poder paternal relativamente à pessoa dos filhos
+##### Subsecção II — Responsabilidades parentais relativamente à pessoa dos filhos
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
@@ -4858,7 +4864,9 @@
 
 [Artigo 1887.º-A — Convívio com irmãos e ascendentes](anexo/artigo-1887-a.md)
 
-##### Subsecção III — Poder paternal relativamente aos bens dos filhos
+##### Subsecção III — Responsabilidades parentais relativamente aos bens dos filhos
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
@@ -4888,23 +4896,25 @@
 
 [Artigo 1900.º — (Fim da administração)](anexo/artigo-1900.md)
 
-##### Subsecção IV — Exercício do poder paternal
+##### Subsecção IV — Exercício das responsabilidades parentais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
-[Artigo 1901.º — (Poder paternal na constância do matrimónio)](anexo/artigo-1901.md)
+[Artigo 1901.º — Responsabilidades parentais na constância do matrimónio](anexo/artigo-1901.md)
 
 [Artigo 1902.º — (Actos praticados por um dos pais)](anexo/artigo-1902.md)
 
 [Artigo 1903.º — (Impedimento de um dos pais)](anexo/artigo-1903.md)
 
-[Artigo 1904.º — (Viuvez)](anexo/artigo-1904.md)
+[Artigo 1904.º — Morte de um dos progenitores](anexo/artigo-1904.md)
 
-[Artigo 1905.º — (Divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento)](anexo/artigo-1905.md)
+[Artigo 1905.º — Alimentos devidos ao filho em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento](anexo/artigo-1905.md)
 
-[Artigo 1906.º — (Exercício do poder paternal em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento.)](anexo/artigo-1906.md)
+[Artigo 1906.º — Exercício das responsabilidades parentais em caso de divórcio, separação judicial de pessoas e bens, declaração de nulidade ou anulação do casamento](anexo/artigo-1906.md)
 
-[Artigo 1907.º — (Exercício do poder paternal quando o filho é confiado a terceira pessoa ou a estabelecimento de educação ou assistência.)](anexo/artigo-1907.md)
+[Artigo 1907.º — Exercício das responsabilidades parentais quando o filho é confiado a terceira pessoa](anexo/artigo-1907.md)
 
 [Artigo 1908.º — (Sobrevivência do progenitor a quem o filho não foi confiado)](anexo/artigo-1908.md)
 
@@ -4912,11 +4922,13 @@
 
 [Artigo 1910.º — (Filiação estabelecida apenas quanto a um dos progenitores)](anexo/artigo-1910.md)
 
-[Artigo 1911.º — (Filiação estabelecida quanto a ambos os progenitores não unidos pelo matrimónio)](anexo/artigo-1911.md)
+[Artigo 1911.º — Filiação estabelecida quanto a ambos os progenitores que vivem em condições análogas às dos cônjuges](anexo/artigo-1911.md)
 
-[Artigo 1912.º — (Regulação do exercício do poder paternal)](anexo/artigo-1912.md)
+[Artigo 1912.º — Filiação estabelecida quanto a ambos os progenitores que não vivem em condições análogas às dos cônjuges](anexo/artigo-1912.md)
 
-##### Subsecção V — Inibição e limitações ao exercício do poder paternal
+##### Subsecção V — Inibição e limitações ao exercício das responsabilidades parentais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
@@ -4924,7 +4936,7 @@
 
 [Artigo 1914.º — (Cessação da inibição)](anexo/artigo-1914.md)
 
-[Artigo 1915.º — (Inibição do exercício do poder paternal)](anexo/artigo-1915.md)
+[Artigo 1915.º — (Inibição do exercício das responsabilidades parentais)](anexo/artigo-1915.md)
 
 [Artigo 1916.º — (Levantamento da inibição)](anexo/artigo-1916.md)
 
@@ -4932,13 +4944,15 @@
 
 [Artigo 1918.º — (Perigo para a segurança, saúde, formação moral e educação do filho)](anexo/artigo-1918.md)
 
-[Artigo 1919.º — (Exercício do poder paternal enquanto se mantiver a providência)](anexo/artigo-1919.md)
+[Artigo 1919.º — (Exercício das responsabilidades parentais enquanto se mantiver a providência)](anexo/artigo-1919.md)
 
 [Artigo 1920.º — (Protecção dos bens do filho)](anexo/artigo-1920.md)
 
 [Artigo 1920.º-A — (Revogação ou alteração de decisões)](anexo/artigo-1920-a.md)
 
-##### Subsecção VI — Registo das decisões relativas ao poder paternal
+##### Subsecção VI — Registo das decisões relativas às responsabilidades parentais
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
 > Aditado pelo/a Artigo 99.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
@@ -5185,6 +5199,8 @@
 [Artigo 2015.º — (Obrigação alimentar relativamente a cônjuges)](anexo/artigo-2015.md)
 
 [Artigo 2016.º — (Divórcio e separação judicial de pessoas e bens)](anexo/artigo-2016.md)
+
+[Artigo 2016.º-A — Montante dos alimentos](anexo/artigo-2016-a.md)
 
 [Artigo 2017.º — (Casamento declarado nulo ou anulado)](anexo/artigo-2017.md)
 
