@@ -1,6 +1,6 @@
 ###### Artigo 20.º
 
-1. A retomada a cargo de um requerente de asilo em conformidade com o disposto no n.o 5 do artigo 4.o e nas alíneas c), d) e e) do artigo 16.o obedece às seguintes regras:
+1. A retomada a cargo de um requerente de asilo em conformidade com o disposto no n.º 5 do artigo 4.º e nas alíneas c), d) e e) do artigo 16.º obedece às seguintes regras:
 
 a) O pedido de retomada a cargo deve conter indicações que permitam ao Estado-Membro requerido certificar-se de que é responsável;
 
@@ -12,12 +12,8 @@ d) O Estado-Membro que aceita retomar um candidato a asilo é obrigado a readmit
 
 e) O Estado-Membro requerente notificará o candidato a asilo da decisão relativa à sua retomada a cargo pelo Estado-Membro responsável. Esta decisão deverá ser fundamentada e acompanhada das indicações de prazo relativas à execução da transferência, incluindo, se necessário, informações relativas ao local e à data em que o requerente deve apresentar-se, no caso de se dirigir para o Estado-Membro responsável pelos seus próprios meios. A decisão é susceptível de recurso ou de revisão. Este recurso ou revisão da decisão não tem efeito suspensivo sobre a execução da transferência, a não ser que os tribunais ou as autoridades competentes assim o decidam, especificamente, e a legislação nacional o permita.
 
-Se necessário, o Estado-Membro requerente fornecerá ao candidato a asilo um salvo-conduto em conformidade com o modelo adoptado, segundo o procedimento referido no n.o 2 do artigo 27.o
-
-O Estado-Membro responsável informará o Estado-Membro requerente, consoante o caso, da chegada do candidato a asilo ao destino, ou de que este não se apresentou no prazo prescrito.
-
 2. Se a transferência não for executada no prazo de seis meses, a responsabilidade caberá ao Estado-Membro da apresentação do pedido. Este prazo poderá ser alargado até, no máximo, um ano se a transferência ou a análise do pedido se não tiver efectuado devido a detenção do candidato a asilo, ou 18 meses, em caso de ausência deste.
 
-3. As regras relativas às provas e indícios e à sua interpretação, bem como à elaboração e às modalidades de transmissão dos pedidos, serão adoptadas em conformidade com o procedimento previsto no n.o 2 do artigo 27.o
+3. As regras relativas às provas e indícios e à sua interpretação, bem como à elaboração e às modalidades de transmissão dos pedidos, serão adoptadas em conformidade com o procedimento previsto no n.º 2 do artigo 27.º
 
-4. Podem ser adoptadas regras complementares relativas à realização das transferências, em conformidade com o procedimento previsto no n.o 2 do artigo 27.o
+4. A Comissão pode aprovar regras complementares relativas à realização das transferências. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 27.º.

@@ -8,4 +8,4 @@
 
 4. Se o Estado-Membro requerido aceder a este pedido, será transferida para este a responsabilidade pela análise do pedido.
 
-5. As condições e procedimentos de aplicação do presente artigo, incluindo, se necessário, mecanismos de conciliação destinados a regular divergências entre Estados-Membros sobre a necessidade ou o local em que convém proceder à aproximação das pessoas em causa, são aprovados em conformidade com o procedimento previsto no n.o 2 do artigo 27.o
+5. As condições e procedimentos de aplicação do presente artigo, incluindo, se necessário, mecanismos de conciliação destinados a regular divergências entre Estados-Membros sobre a necessidade ou o local em que convém proceder à aproximação das pessoas em causa, são aprovadas pela Comissão. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 27.º.

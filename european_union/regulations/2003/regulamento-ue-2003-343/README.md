@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-02-25 | Regulamento (CE) n.° 343/2003 do Conselho, de 18 de Fevereiro de 2003 |
+| 2008-12-04 | REGULAMENTO (CE) N. o 1103/2008 |
