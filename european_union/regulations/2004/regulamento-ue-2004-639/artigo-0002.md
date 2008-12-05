@@ -14,4 +14,4 @@ b) Não é aplicável a obrigação de obter uma redução da capacidade global 
 
 4. Em derrogação da alínea a) do n.º 1 do artigo 9.º do Regulamento (CE) n.º 2792/1999, as ajudas públicas para a renovação dos navios de pesca podem ser concedidas até [**►M1**](http://publications.europa.eu/resource/celex/32006R1646) 31 de Dezembro de 2006**◄**.
 
-5. Não obstante o n.º 3, no caso dos navios de pesca que tenham beneficiado de ajudas públicas para a renovação, a derrogação prevista na alínea a) do n.º 1 deixará de ser aplicável dois anos após terem sido concedidos essas ajudas e, em todo o caso, o mais tardar em [**►M1**](http://publications.europa.eu/resource/celex/32006R1646) 31 de Dezembro de 2008**◄**.
+5. Não obstante o n.º 3, no caso dos navios de pesca que tenham beneficiado de uma ajuda pública para a renovação, a derrogação prevista na alínea a) do n.º 1 deixará de ser aplicável três anos após ter sido concedida a ajuda pública para a renovação e, em todo o caso, o mais tardar em 31 de Dezembro de 2011.

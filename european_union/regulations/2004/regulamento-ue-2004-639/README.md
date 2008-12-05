@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-04-07 | Regulamento (CE) n.° 639/2004 do Conselho, de 30 de Março de 2004 |
 | 2006-11-10 | REGULAMENTO (CE) N. o 1646/2006 |
+| 2008-12-05 | REGULAMENTO (CE) N. o 1207/2008 |
