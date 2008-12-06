@@ -64,3 +64,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-01 | Lei n.º 67-A/2007 |
 | 2008-01-23 | Decreto-Lei n.º 13/2008 |
 | 2008-07-01 | Decreto-Lei n.º 108/2008 |
+| 2008-12-06 | Lei n.º 64/2008 |
