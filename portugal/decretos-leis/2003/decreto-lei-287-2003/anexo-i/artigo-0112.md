@@ -4,9 +4,9 @@
 
 a) Prédios rústicos: 0,8%;
 
-b) Prédios urbanos: 0,4% a 0,8%;
+b) Prédios urbanos: 0,4 % a 0,7 %;
 
-c) Prédios urbanos avaliados, nos termos do CIMI: 0,2% a 0,5%.
+c) Prédios urbanos avaliados, nos termos do CIMI: 0,2 % a 0,4 %.
 
 2 - Tratando-se de prédios constituídos por parte rústica e urbana, aplica-se ao valor patrimonial tributário de cada parte a respectiva taxa.
 
@@ -14,7 +14,7 @@ c) Prédios urbanos avaliados, nos termos do CIMI: 0,2% a 0,5%.
 
 4 - Para os prédios que sejam propriedade de entidades que tenham domicílio fiscal em país, território ou região sujeitos a um regime fiscal claramente mais favorável, constantes de lista aprovada por portaria do Ministro das Finanças, a taxa do imposto é de 1%, sendo elevado a 2% nas situações a que se refere o número anterior.
 
-5 - Os municípios, mediante deliberação da assembleia municipal, fixam a taxa a aplicar em cada ano, dentro dos intervalos previstos nas alíneas b) e c) do n.º 1.
+5 - Os municípios, mediante deliberação da assembleia municipal, fixam a taxa a aplicar em cada ano, dentro dos intervalos previstos nas alíneas b) e c) do n.º 1, podendo esta ser fixada por freguesia.
 
 6 - Os municípios, mediante deliberação da assembleia municipal, podem definir áreas territoriais, correspondentes a freguesias ou zonas delimitadas de freguesias, que sejam objecto de operações de reabilitação urbana ou combate à desertificação, e majorar ou minorar até 30% a taxa que vigorar para o ano a que respeita o imposto.
 
@@ -39,6 +39,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 13 - As deliberações da assembleia municipal referidas no presente artigo devem ser comunicadas à Direcção-Geral dos Impostos, por transmissão electrónica de dados, para vigorarem no ano seguinte, aplicando-se as taxas mínimas referidas no n.º 1, caso as comunicações não sejam recebidas até 30 de Novembro.
 
 14 - No caso de as deliberações compreenderem zonas delimitadas de freguesias ou prédios individualmente considerados, das comunicações referidas no número anterior deve constar a indicação dos artigos matriciais dos prédios abrangidos, bem como o número de identificação fiscal dos respectivos titulares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 64/2008 - Diário da República n.º 236/2008, Série I de 2008-12-05](https://diariodarepublica.pt/dr/detalhe/lei/64-2008-440498), em vigor a partir de 2008-12-06, produz efeitos a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 77.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

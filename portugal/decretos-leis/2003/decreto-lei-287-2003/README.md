@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-06-27 | Lei n.º 6/2006 |
 | 2007-01-01 | Lei n.º 53-A/2006 e mais 1 ato |
 | 2008-01-01 | Lei n.º 67-A/2007 |
+| 2008-12-06 | Lei n.º 64/2008 |
