@@ -42,10 +42,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#src.E0001)) JO n.º C 120 de 7. 5. 1998, p.7.
+> ([^1^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#src.E0001)) JO n.º C 120 de 7. 5. 1998, p.7.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#src.E0002)) JO n.º C 12 de 16. 1. 1989, p. 41.
+> ([^2^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#src.E0002)) JO n.º C 12 de 16. 1. 1989, p. 41.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#src.E0003)) JO n.º C 318 de 12. 12. 1988, p. 18.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#src.E0004)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^3^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#src.E0003)) JO n.º C 318 de 12. 12. 1988, p. 18.

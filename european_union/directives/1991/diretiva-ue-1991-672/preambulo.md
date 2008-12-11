@@ -8,11 +8,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 75.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/6cb1b30b-a44c-40e2-91f3-8f9896394675.0017.03/DOC_1#E0003))
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/bd0c4e44-727e-4322-9b87-0254c2f9b95f.0018.03/DOC_1#E0003))
 
 Considerando que é conveniente avançar na criação de disposições comuns relativas à condução de embarcações de navegação interior em vias navegáveis interiores da Comunidade;
 
