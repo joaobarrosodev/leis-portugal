@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Controlo](artigo-0007.md)
 
-[Artigo 8.º — Comité](artigo-0008.md)
+[Artigo 8.º](artigo-0008.md)
 
 [Artigo 9.º — Disposições finais](artigo-0009.md)
 
