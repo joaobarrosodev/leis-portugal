@@ -10,9 +10,9 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Em cooperação com o Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0001)),
+Em cooperação com o Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0002)),
 
 Considerando que o fabrico e o comércio de alimentos ultracongelados destinados à alimentação humana, adiante designados «alimentos ultracongelados», ocupam um lugar cada vez mais importante na Comunidade;
 
@@ -46,12 +46,12 @@ Considerando que convém prever a possibilidade de utilização de fluidos frigo
 
 Considerando que, para atingir este objectivo, há que adoptar a lista das substâncias em causa e determinar os respectivos critérios de pureza e condições de utilização;
 
-Considerando que os alimentos ultracongelados destinados ao consumidor final bem como aos restaurantes, hospitais, cantinas e outras colectividades similares estão sujeitos, no que diz respeito à rotulagem, às normas estipuladas pela Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final bem como à publicidade feita a seu respeito ([^3^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0003)), com a última redacção que lhe foi dada pela Directiva 86/197/CEE ([^4^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0004)); que a presente directiva pode por isso limitar-se a prever as referências específicas no caso de alimentos ultracongelados;
+Considerando que os alimentos ultracongelados destinados ao consumidor final bem como aos restaurantes, hospitais, cantinas e outras colectividades similares estão sujeitos, no que diz respeito à rotulagem, às normas estipuladas pela Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final bem como à publicidade feita a seu respeito ([^3^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0003)), com a última redacção que lhe foi dada pela Directiva 86/197/CEE ([^4^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0004)); que a presente directiva pode por isso limitar-se a prever as referências específicas no caso de alimentos ultracongelados;
 
 Considerando que, a fim de facilitar as trocas comerciais, convém igualmente adoptar regras de rotulagem dos alimentos ultracongelados não destinados a serem entregues no estado em que se encontram ao consumidor final nem aos restaurantes, hospitais, cantinas e outras colectividades similares;
 
 Considerando que, para facilitar e acelerar o processo, a adopção dessas medidas técnicas de execução deve ser confiada à Comissão;
 
-Considerando que, em todos os casos em que o Conselho confere à Comissão competências para a execução de normas estipuladas no domínio dos géneros alimentícios, convém prever um processo que institua uma cooperação estreita entre os Estados-membros e a Comissão no seio do Comité Permanente dos Géneros Alimentícios instituído pela Decisão 69/414/CEE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0005)),
+Considerando que, em todos os casos em que o Conselho confere à Comissão competências para a execução de normas estipuladas no domínio dos géneros alimentícios, convém prever um processo que institua uma cooperação estreita entre os Estados-membros e a Comissão no seio do Comité Permanente dos Géneros Alimentícios instituído pela Decisão 69/414/CEE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0005)),
 
 ADOPTOU A PRESENTE DIRECTIVA:

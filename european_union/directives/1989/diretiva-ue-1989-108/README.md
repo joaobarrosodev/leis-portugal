@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-02-11 | Directiva 89/108/CEE do Conselho de 21 de Dezembro de 1988 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1882/2003 e mais 3 atos |
+| 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |

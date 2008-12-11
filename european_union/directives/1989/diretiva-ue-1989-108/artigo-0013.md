@@ -2,7 +2,7 @@
 
 1. Os Estados-membros tomarão as medidas necessárias para dar cumprimento à presente directiva. Do facto informarão imediatamente a Comissão. Essas medidas devem:
 
-— admitir, o mais tardar, dezoito meses após a notificação ([^8^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#E0008)) da presente directiva, a comercialização dos produtos em conformidade com a presente directiva,
+— admitir, o mais tardar, dezoito meses após a notificação ([^7^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#E0007)) da presente directiva, a comercialização dos produtos em conformidade com a presente directiva,
 
 — proibir, o mais tardar, vinte e quatro meses após a notificação da presente directiva o comércio dos produtos que não estejam em conformidade com a presente directiva.
 

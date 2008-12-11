@@ -32,18 +32,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0001)) JO n.º C 175 de 15. 7. 1985, p. 296e JO n.º C 12 de 16. 1. 1989.
+> ([^1^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0001)) JO n.º C 175 de 15. 7. 1985, p. 296e JO n.º C 12 de 16. 1. 1989.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0002)) JO n.º C 104 de 25. 4. 1985, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0002)) JO n.º C 104 de 25. 4. 1985, p. 17.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0003)) JO n.º L 33 de 8. 2. 1979, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0003)) JO n.º L 33 de 8. 2. 1979, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0004)) JO n.º L 144 de 29. 5. 1986, p. 38.
+> ([^4^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0004)) JO n.º L 144 de 29. 5. 1986, p. 38.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0005)) JO n.º L 291 de 19. 11. 1969, p. 9.
+> ([^5^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0005)) JO n.º L 291 de 19. 11. 1969, p. 9.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0007)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/ebfce246-a9bb-48bb-a2f8-9758662f470b.0017.03/DOC_1#src.E0008)) A presente directiva foi notificada aos Estados-membros em 10 de Janeiro de 1989.
+> ([^7^](http://publications.europa.eu/resource/cellar/0645d80f-a7c6-42ff-b6b8-5a579bcf09ae.0018.03/DOC_1#src.E0007)) A presente directiva foi notificada aos Estados-membros em 10 de Janeiro de 1989.
