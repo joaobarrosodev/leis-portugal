@@ -24,7 +24,7 @@ Número ou letras do distintivo do navio: …
 
 Porto de registo: …
 
-Tipo de navio ([^11^](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0012))
+Tipo de navio ([^12^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0013))
 
 Arqueação bruta: …
 
@@ -36,11 +36,11 @@ Designação e endereço da companhia: …
 
 (ver ponto 1.1.2 do Código ISM)
 
-CERTIFICA-SE que foi cumprido o disposto no ponto 14.4 do Código ISM e que o documento de conformidade/documento de conformidade provisório ([^12^](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0013)) da companhia é pertinente para este navio.
+CERTIFICA-SE que foi cumprido o disposto no ponto 14.4 do Código ISM e que o documento de conformidade/documento de conformidade provisório ([^13^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0014)) da companhia é pertinente para este navio.
 
 O presente certificado provisório de gestão da segurança é válido até …
 
-na condição de o documento de conformidade/documento de conformidade provisório [(12)](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0013) permanecer válido.
+na condição de o documento de conformidade/documento de conformidade provisório [(13)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0014) permanecer válido.
 
 Emitido em …
 

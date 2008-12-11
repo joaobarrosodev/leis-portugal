@@ -7,15 +7,15 @@ CERTIFICA-SE que, na verificação periódica efectuada em conformidade com a re
 | (assinatura do funcionário autorizado) |  |
 | Local: … |  |
 | Data: … |  |
-| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0011) | Assinatura: … |
+| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0012) | Assinatura: … |
 |  | (assinatura do funcionário autorizado) |
 |  | Local: … |
 |  | Data: … |
-| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0011) | Assinatura: … |
+| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0012) | Assinatura: … |
 |  | (assinatura do funcionário autorizado) |
 |  | Local: … |
 |  | Data: … |
-| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/f154deb8-32ce-4b33-b5af-0bc19e63ff1e.0018.03/DOC_1#E0011) | Assinatura: … |
+| VERIFICAÇÃO ADICIONAL [(^1^)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0012) | Assinatura: … |
 |  | (assinatura do funcionário autorizado) |
 |  | Local: … |
 |  | Data: … |
