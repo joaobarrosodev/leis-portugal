@@ -1,15 +1,15 @@
 ###### Artigo 17.º
 
-1. Para as adaptações de natureza estritamente técnica das directivas especiais previstas n.º 1 do artigo 16.º, em função:
+Procedimento de comité
 
-— da aprovação de directivas em matéria de harmonização técnica e de normalização, e/ou
+1. A Comissão é assistida por um comité tendo em vista as adaptações de natureza estritamente técnica das directivas previstas no n.º 1 do artigo 16.º, em função:
 
-— do progresso técnico, da evolução das regulamentações ou especificações internacionais e dos conhecimentos,
+a) Da aprovação de directivas em matéria de harmonização técnica e de normalização;
 
-a Comissão é assistida por um Comité.
+b) Do progresso técnico, da evolução das regulamentações ou das especificações internacionais e dos conhecimentos.
 
-2. São aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^9^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0009)), tendo-se em conta o disposto no seu artigo 8.º
+Atendendo a que têm por objecto alterar elementos não essenciais das directivas especiais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 3.
 
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
+2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
-3. O Comité aprovará o seu regulamento interno.
+3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1, 2, 4 e 6 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.

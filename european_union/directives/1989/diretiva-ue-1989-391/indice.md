@@ -64,20 +64,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0001)) JO n.º C 141 de 30. 5. 1988, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0001)) JO n.º C 141 de 30. 5. 1988, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0002)) JO n.º C 326 de 19. 12. 1988, p. 102 e JO n.º C 158 de 26. 6. 1989.
+> ([^2^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0002)) JO n.º C 326 de 19. 12. 1988, p. 102 e JO n.º C 158 de 26. 6. 1989.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0003)) JO n.º C 175 de 4. 7. 1988, p. 22.
+> ([^3^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0003)) JO n.º C 175 de 4. 7. 1988, p. 22.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0004)) JO n.º C 28 de 3. 2. 1988, p. 3.
+> ([^4^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0004)) JO n.º C 28 de 3. 2. 1988, p. 3.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0005)) JO n.º C 28 de 3. 2. 1988, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0005)) JO n.º C 28 de 3. 2. 1988, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0006)) JO n.º L 327 de 3. 12. 1980, p. 8.
+> ([^6^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0006)) JO n.º L 327 de 3. 12. 1980, p. 8.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0007)) JO n.º L 356 de 24. 12. 1988, p. 74.
+> ([^7^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0007)) JO n.º L 356 de 24. 12. 1988, p. 74.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0008)) JO n.º L 185 de 9. 7. 1974, p. 15.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#src.E0009)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^8^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#src.E0008)) JO n.º L 185 de 9. 7. 1974, p. 15.

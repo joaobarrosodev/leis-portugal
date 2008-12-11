@@ -8,11 +8,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 118.ºA,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0001)), elaborada após consulta ao Comité Consultivo para a Segurança, Higiene e Protecção da Saúde no Local de Trabalho,
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0001)), elaborada após consulta ao Comité Consultivo para a Segurança, Higiene e Protecção da Saúde no Local de Trabalho,
 
-Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0002)),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0003)),
 
 Considerando que o artigo 118.ºA do Tratado CEE prevê a adopção pelo Conselho, por meio de directiva, de preceitos mínimos destinados a promover a melhoria, nomeadamente, das condições de trabalho, a fim de assegurar um melhor nível de protecção de segurança e da saúde dos trabalhadores;
 
@@ -22,9 +22,9 @@ Considerando que se revelou que os trabalhadores podem ser expostos no local de 
 
 Considerando que, nos termos do artigo 118.ºA do Tratado, as directivas evitam impor restrições administrativas, financeiras e jurídicas susceptíveis de contrariar a criação e o desenvolvimento de pequenas e médias empresas;
 
-Considerando que a comunicação da Comissão sobre o seu programa no âmbito da segurança, da higiene e da saúde no local de trabalho ([^4^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0004)) prevê a adoptção de directivas com vista a garantir a segurança e a saúde dos trabalhadores;
+Considerando que a comunicação da Comissão sobre o seu programa no âmbito da segurança, da higiene e da saúde no local de trabalho ([^4^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0004)) prevê a adoptção de directivas com vista a garantir a segurança e a saúde dos trabalhadores;
 
-Considerando que o Conselho, na sua resolução, de 21 de Dezembro de 1987, relativa à segurança, higiene e saúde no local de trabalho ([^5^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0005)), tomou nota da intenção da Comissão de lhe apresentar em breve uma directiva relativa à organização da segurança e da saúde dos trabalhadores no local de trabalho;
+Considerando que o Conselho, na sua resolução, de 21 de Dezembro de 1987, relativa à segurança, higiene e saúde no local de trabalho ([^5^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0005)), tomou nota da intenção da Comissão de lhe apresentar em breve uma directiva relativa à organização da segurança e da saúde dos trabalhadores no local de trabalho;
 
 Considerando que, em Fevereiro de 1988, o Parlamento Europeu adoptou quatro resoluções no âmbito do debate sobre o estabelecimento do mercado interno e a protecção no local de trabalho; que essas resoluções convidam, nomeadamente, a Comissão a elaborar uma directiva-quadro que sirva de base a directivas específicas susceptíveis de cobrir todos os riscos relacionados com o domínio da segurança e da saúde no local de trabalho;
 
@@ -42,9 +42,9 @@ Considerando que a melhoria da segurança, higiene e saúde dos trabalhadores no
 
 Considerando que as entidades patronais devem manter-se actualizadas relativamente ao progresso técnico e aos conhecimentos científicos em matéria de concepção dos postos de trabalho, tendo em conta os riscos inerentes à sua empresa, e informar os representantes dos trabalhadores que exerçam as suas funções de participação no âmbito da presente directiva, por forma a poder garantir um nível mais elevado de protecção da segurança e da saúde dos trabalhadores;
 
-Considerando que as disposições da presente directiva se aplicam, sem prejuízo das disposições comunitárias mais restritivas, existentes ou futuras, a todos os riscos e, nomeadamente, aos decorrentes da utilização durante o trabalho de agentes químicos, físicos e biológicos mencionados na Directiva 80/1107/CEE ([^6^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0006)), com a última redacção que lhe foi dada pela Directiva 88/642/CEE ([^7^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0007));
+Considerando que as disposições da presente directiva se aplicam, sem prejuízo das disposições comunitárias mais restritivas, existentes ou futuras, a todos os riscos e, nomeadamente, aos decorrentes da utilização durante o trabalho de agentes químicos, físicos e biológicos mencionados na Directiva 80/1107/CEE ([^6^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0006)), com a última redacção que lhe foi dada pela Directiva 88/642/CEE ([^7^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0007));
 
-Considerando que, por força da Decisão 74/325/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/56688910-03d2-4236-9b8c-fffb6157c428.0018.03/DOC_1#E0008)), o Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho será consultado pela Comissão, com o objectivo de elaborar propostas neste domínio;
+Considerando que, por força da Decisão 74/325/CEE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/14bab8c8-ae90-4624-875e-c80a5cceedda.0018.03/DOC_1#E0008)), o Comité Consultivo para a Segurança, a Higiene e a Protecção da Saúde no Local de Trabalho será consultado pela Comissão, com o objectivo de elaborar propostas neste domínio;
 
 Considerando que se justifica a criação de um comité, cujos membros serão designados pelos Estados-membros, encarregado de assistir a Comissão na adaptação técnica das directivas especiais previstas pela presente directiva.
 
