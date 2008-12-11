@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-30 | Regulamento (CE) n.° 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004 |
+| 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |

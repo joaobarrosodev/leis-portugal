@@ -6,6 +6,6 @@
 
 3. No que respeita à responsabilidade por danos da carga, destruição, perda ou atraso na entrega desta, a cobertura mínima do seguro é de 17 DSE por quilograma em operações comerciais.
 
-4. Os n.os 1, 2 e 3 não se aplicam aos voos sobre o território dos Estados-Membros, efectuados por transportadoras aéreas não comunitárias e por operadores de aeronaves que utilizem aeronaves registadas fora da Comunidade, que não envolvam a aterragem ou a descolagem no referido território.
+4. Os n.^os^ 1, 2 e 3 não se aplicam aos voos sobre o território dos Estados-Membros, efectuados por transportadoras aéreas não comunitárias e por operadores de aeronaves que utilizem aeronaves registadas fora da Comunidade, que não envolvam a aterragem ou a descolagem no referido território.
 
-5. Em conformidade com o procedimento previsto no n.o 2 do artigo 9.o e sempre que necessário, os montantes referidos no presente artigo podem ser modificados quando as alterações dos acordos internacionais relevantes o justifiquem.
+5. Os montantes referidos no presente artigo podem ser modificados quando as alterações dos acordos internacionais relevantes o justifiquem. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 9.º.

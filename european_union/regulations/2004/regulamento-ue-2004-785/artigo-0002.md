@@ -4,7 +4,7 @@
 
 2. O presente regulamento não se aplica a:
 
-a) Aeronaves do Estado a que se refere a alínea b) do artigo 3.o da Convenção relativa à Aviação Civil Internacional, assinada em Chicago em 7 de Dezembro de 1944;
+a) Aeronaves do Estado a que se refere a alínea b) do artigo 3.º da Convenção relativa à Aviação Civil Internacional, assinada em Chicago em 7 de Dezembro de 1944;
 
 b) Aeromodelos de MTOM inferior a 20 kg;
 
@@ -16,7 +16,7 @@ e) Papagaios;
 
 f) Pára-quedas (incluindo pára-quedas ascensionais rebocados);
 
-g) Aeronaves, incluindo os planadores, com um peso máximo à descolagem (MTOM) inferior a 500 kg, bem como os ultraleves, que — sejam utilizados para fins não comerciais, ou que — sejam utilizados em operações de instrução de voo a nível local que não envolvam o cruzamento de fronteiras internacionais, no que diz respeito às obrigações em matéria de seguros decorrentes do presente regulamento e relacionadas com os riscos de guerra e de terrorismo.
+g) Aeronaves, incluindo os planadores, com um peso máximo à descolagem (MTOM) inferior a 500 kg, bem como os ultraleves, que
 
 — sejam utilizados para fins não comerciais, ou que
 
