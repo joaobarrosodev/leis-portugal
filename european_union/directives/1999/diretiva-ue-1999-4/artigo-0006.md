@@ -1,4 +1,4 @@
-###### Artigo 6.°
+###### Artigo 6.º
 
 A Directiva 77/436/CEE é revogada, com efeitos a partir de 13 de Setembro de 2000.
 

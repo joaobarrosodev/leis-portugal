@@ -1,3 +1,3 @@
-###### Artigo 8.°
+###### Artigo 8.º
 
-A presente directiva entra em vigor no dia da sua publicação no Jornal Oficial das Comunidades Europeias.
+A presente directiva entra em vigor no dia da sua publicação no *Jornal Oficial das Comunidades Europeias*.

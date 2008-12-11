@@ -1,11 +1,5 @@
-###### Artigo 5.°
+###### Artigo 5.º
 
-1. A Comissão será assistida pelo Comité Permanente dos Géneros Alimentícios, a seguir designado «Comité», composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/f2ccf00f-55a6-4d98-b898-fe52c14f6ca2.0018.03/DOC_1#E0008)).
 
-2. O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no n.° 2 do artigo 148.° do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
-
-A Comissão adoptará as medidas projectadas desde que sejam conformes com o parecer do Comité.
-
-Se as medidas projectadas não forem conformes com o parecer do comité, ou na ausência de parecer, a Comissão submeterá sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada.
-
-Se, no termo de um prazo de três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este último ainda não tiver deliberado, a Comissão adoptará as medidas propostas.
+2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
