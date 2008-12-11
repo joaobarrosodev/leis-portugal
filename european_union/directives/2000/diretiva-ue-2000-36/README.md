@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-08-03 | Directiva 2000/36/CE do Parlamento Europeu e do Conselho, de 23 de Junho de 2000 |
+| 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 e mais 1 ato |
