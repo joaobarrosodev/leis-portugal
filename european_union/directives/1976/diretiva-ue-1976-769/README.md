@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-09-27 | Directiva 76/769/CEE do Conselho, de 27 de Julho de 1976 |
 | 2007-10-03 | leis-portugal (ato por identificar) |
+| 2008-12-11 | leis-portugal (ato por identificar) |
