@@ -18,4 +18,4 @@ g) «Embarcação de recreio», um navio de qualquer tipo, independentemente do 
 
 h) «Porto», qualquer lugar ou área geográfica em que tenham sido efectuados trabalhos de beneficiação ou instalados equipamentos que permitam, principalmente, a recepção de navios, incluindo navios de pesca e embarcações de recreio.
 
-Sem prejuízo das definições das alíneas c) e d), os «resíduos gerados em navios» e os «resíduos da carga» são considerados resíduos na acepção do disposto no n.º 1, alínea a), da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^8^](http://publications.europa.eu/resource/cellar/b2914db5-7e14-427c-b3f2-6a89ff2715e0.0018.03/DOC_1#E0008)).
+Sem prejuízo das definições das alíneas c) e d), os «resíduos gerados em navios» e os «resíduos da carga» são considerados resíduos na acepção do disposto no n.º 1, alínea a), da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^8^](http://publications.europa.eu/resource/cellar/3a97a791-7c64-48e6-a994-828635b791d2.0018.03/DOC_1#E0008)).
