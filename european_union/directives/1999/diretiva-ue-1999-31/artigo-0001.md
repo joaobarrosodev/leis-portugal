@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objectivo geral
+
+1. A fim de dar cumprimento às exigências da Directiva 75/442/CEE, nomeadamente dos artigos 3.º e 4.º, o objectivo da presente directiva é, com base em requisitos operacionais e técnicos estritos em matéria de resíduos e aterros, prever medidas, processos e orientações que evitem ou reduzam tanto quanto possível os efeitos negativos sobre o ambiente, em especial a poluição das águas de superfície, das águas subterrâneas, do solo e da atmosfera, sobre o ambiente global, incluindo o efeito de estufa, bem como quaisquer riscos para a saúde humana, resultantes da deposição de resíduos em aterros durante todo o ciclo de vida do aterro.
+
+2. No que se refere às características técnicas do aterro, a presente directiva contém, no que respeita aos aterros aos quais é aplicável a Directiva 96/16/CEE, a regulamentação técnica pertinente com vista a elaborar em termos concretos os requisitos gerais da Directiva 96/61/CE. Os requisitos pertinentes da Directiva 96/61/CE serão considerados satisfeitos se os requisitos da presente directiva forem cumpridos.
