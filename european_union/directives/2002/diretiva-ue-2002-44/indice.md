@@ -34,9 +34,9 @@
 
 [Artigo 10.º — Derrogações](artigo-0010.md)
 
-[Artigo 11.º — Alterações técnicas](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
 
-[Artigo 12.º — Comité](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
 ## SECÇÃO IV
 
@@ -76,16 +76,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0001)) JO C 77 de 18.3.1993, p. 12, e
+> ([^1^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0001)) JO C 77 de 18.3.1993, p. 12, e
 
 > JO C 230 de 19.8.1994, p. 3.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0002)) JO C 249 de 13.9.1993, p. 28.
+> ([^2^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0002)) JO C 249 de 13.9.1993, p. 28.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 20 de Abril de 1994 (JO C 128 de 9.5.1994, p. 146), confirmado em 16 de Setembro de 1999 (JO C 54 de 25.2.2000, p. 75), posição comum do Conselho de 25 de Junho de 2001 (JO C 301 de 26.10.2001, p. 1) e decisão do Parlamento Europeu de 23 de Outubro de 2001 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 25 de Abril de 2002 e decisão do Conselho de 21 de Maio de 2002.
+> ([^3^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 20 de Abril de 1994 (JO C 128 de 9.5.1994, p. 146), confirmado em 16 de Setembro de 1999 (JO C 54 de 25.2.2000, p. 75), posição comum do Conselho de 25 de Junho de 2001 (JO C 301 de 26.10.2001, p. 1) e decisão do Parlamento Europeu de 23 de Outubro de 2001 (ainda não publicada no Jornal Oficial). Decisão do Parlamento Europeu de 25 de Abril de 2002 e decisão do Conselho de 21 de Maio de 2002.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0004)) JO C 260 de 15.10.1990, p. 167.
+> ([^4^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0004)) JO C 260 de 15.10.1990, p. 167.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0005)) JO L 183 de 29.6.1989, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0005)) JO L 183 de 29.6.1989, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e14ed479-4027-4302-b122-1ccc44870bfc.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/5ba13e4f-90ba-4c1f-b0bf-507cdc724356.0019.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
