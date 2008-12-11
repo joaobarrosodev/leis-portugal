@@ -1,4 +1,4 @@
-## ANEXO — Enquadramento geral para o cálculo do desempenho energético dos edifícios (artigo 3.o)
+### Enquadramento geral para o cálculo do desempenho energético dos edifícios (artigo 3.º)
 
 1. A metodologia de cálculo do desempenho energético dos edifícios integrará pelo menos os seguintes aspectos:
 
@@ -49,3 +49,5 @@ g) Instalações desportivas;
 h) Edifícios destinados a serviços de comércio grossista e retalhista;
 
 i) Outros tipos de edifícios que consomem energia.
+
+---

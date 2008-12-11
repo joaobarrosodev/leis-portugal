@@ -1,28 +1,22 @@
-**Directiva 2002/91/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2002, relativa ao desempenho energético dos edifícios** *Jornal Oficial nº L 001 de 04/01/2003 p. 0065 - 0071*
-
-Directiva 2002/91/CE do Parlamento Europeu e do Conselho
-
 de 16 de Dezembro de 2002
 
 relativa ao desempenho energético dos edifícios
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente o n.o 1 do seu artigo 175.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente o n.º 1 do seu artigo 175.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado(4),
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0004)),
 
-Considerando o seguinte:
+(1) O artigo 6.º do Tratado prevê que as exigências de protecção do ambiente sejam integradas na definição e execução das políticas e acções da Comunidade.
 
-(1) O artigo 6.o do Tratado prevê que as exigências de protecção do ambiente sejam integradas na definição e execução das políticas e acções da Comunidade.
-
-(2) Os recursos naturais, a cuja utilização prudente e racional se refere o artigo 174.o do Tratado, incluem os produtos petrolíferos, o gás natural e os combustíveis sólidos, que constituem fontes de energia essenciais e, simultaneamente, as principais fontes de emissão de dióxido de carbono.
+(2) Os recursos naturais, a cuja utilização prudente e racional se refere o artigo 174.º do Tratado, incluem os produtos petrolíferos, o gás natural e os combustíveis sólidos, que constituem fontes de energia essenciais e, simultaneamente, as principais fontes de emissão de dióxido de carbono.
 
 (3) A maior eficiência energética constitui uma parte importante do pacote de políticas e de medidas necessárias ao cumprimento do Protocolo de Quioto, devendo pois constar de qualquer pacote de políticas que visem o cumprimento de outros compromissos.
 
@@ -32,9 +26,9 @@ Considerando o seguinte:
 
 (6) O sector residencial e terciário, a maior parte do qual constituído por edifícios, absorve mais de 40 % do consumo final de energia da Comunidade e encontra-se em expansão, tendência que deverá vir a acentuar o respectivo consumo de energia e, por conseguinte, as correspondentes emissões de dióxido de carbono.
 
-(7) A Directiva 93/76/CEE do Conselho, de 13 de Setembro de 1993, relativa à limitação das emissões de dióxido de carbono através do aumento da eficácia energética (SAVE)(5), e que impõe que os Estados-Membros elaborem, apliquem e comuniquem programas relativos à eficiência energética dos edifícios, começa agora a evidenciar alguns benefícios importantes. É todavia necessário um instrumento jurídico complementar para instituir acções mais concretas, com vista a materializar o grande potencial não consumado de economias de energia e reduzir as grandes diferenças entre os Estados-Membros no que respeita aos resultados neste sector.
+(7) A Directiva 93/76/CEE do Conselho, de 13 de Setembro de 1993, relativa à limitação das emissões de dióxido de carbono através do aumento da eficácia energética (SAVE) ([^5^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0005)), e que impõe que os Estados-Membros elaborem, apliquem e comuniquem programas relativos à eficiência energética dos edifícios, começa agora a evidenciar alguns benefícios importantes. É todavia necessário um instrumento jurídico complementar para instituir acções mais concretas, com vista a materializar o grande potencial não consumado de economias de energia e reduzir as grandes diferenças entre os Estados-Membros no que respeita aos resultados neste sector.
 
-(8) A Directiva 89/106/CEE do Conselho, de 21 de Dezembro de 1988, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros no que respeita aos produtos de construção(6), impõe que a obra e as instalações de aquecimento, arrefecimento e ventilação sejam concebidas e realizadas de modo a que a quantidade de energia necessária à sua utilização seja baixa, tendo em conta as condições climáticas do local e os ocupantes.
+(8) A Directiva 89/106/CEE do Conselho, de 21 de Dezembro de 1988, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros no que respeita aos produtos de construção ([^6^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0006)), impõe que a obra e as instalações de aquecimento, arrefecimento e ventilação sejam concebidas e realizadas de modo a que a quantidade de energia necessária à sua utilização seja baixa, tendo em conta as condições climáticas do local e os ocupantes.
 
 (9) As medidas destinadas a melhorar o desempenho energético dos edifícios deverão ter em conta as condições climáticas e locais, bem como o ambiente interior e a rentabilidade económica. Essas medidas não contrariarão outros requisitos essenciais relativos aos edifícios, tais como a acessibilidade, as regras da boa arte e a utilização prevista do edifício.
 
@@ -60,10 +54,10 @@ Considerando o seguinte:
 
 (20) A facturação, aos inquilinos dos edifícios, dos custos de aquecimento, ar condicionado e água quente, calculados em proporção ao consumo efectivo, poderá contribuir para a poupança de energia no sector residencial. Os inquilinos devem ter a possibilidade de regular o seu próprio consumo de aquecimento e água quente, na medida em que tal seja eficaz em termos de custos.
 
-(21) Segundo os princípios da subsidiariedade e da proporcionalidade, previstos no artigo 5.o do Tratado, os princípios gerais de um sistema de requisitos de desempenho energético e respectivos objectivos devem ser estabelecidos a nível comunitário, mas as normas de execução devem ser deixadas ao critério dos Estados-Membros, permitindo-lhes assim determinar o regime que melhor corresponda à sua situação específica. A presente directiva limita-se ao mínimo exigido para a consecução desses objectivos, não ultrapassando o que para tal se torne necessário.
+(21) Segundo os princípios da subsidiariedade e da proporcionalidade, previstos no artigo 5.º do Tratado, os princípios gerais de um sistema de requisitos de desempenho energético e respectivos objectivos devem ser estabelecidos a nível comunitário, mas as normas de execução devem ser deixadas ao critério dos Estados-Membros, permitindo-lhes assim determinar o regime que melhor corresponda à sua situação específica. A presente directiva limita-se ao mínimo exigido para a consecução desses objectivos, não ultrapassando o que para tal se torne necessário.
 
-(22) Deve ser prevista a possibilidade de o método de cálculo do desempenho energético dos edifícios ser rapidamente adaptado e de os Estados-Membros procederem regularmente à revisão dos requisitos mínimos em função do progresso técnico - nomeadamente no que respeita às propriedades (ou qualidade) de isolamento do material de construção e da evolução em matéria de normalização.
+(22) Deve ser prevista a possibilidade de o método de cálculo do desempenho energético dos edifícios ser rapidamente adaptado e de os Estados-Membros procederem regularmente à revisão dos requisitos mínimos em função do progresso técnico — nomeadamente no que respeita às propriedades (ou qualidade) de isolamento do material de construção e da evolução em matéria de normalização.
 
-(23) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(7),
+(23) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/63a03f2b-dda7-4525-bb14-5f320b1f4abd.0018.03/DOC_1#E0007)),
 
 ADOPTARAM A PRESENTE DIRECTIVA:
