@@ -80,20 +80,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0001)) JO C 311 E de 31.10.2000, p. 207, e
+> ([^1^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0001)) JO C 311 E de 31.10.2000, p. 207, e
 
 > JO C 180 E de 26.6.2001, p. 248.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0002)) JO C 14 de 16.1.2001, p. 42.
+> ([^2^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0002)) JO C 14 de 16.1.2001, p. 42.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 14 de Fevereiro de 2001(JO C 276 de 1.10.2001, p. 126), posição comum do Conselho de 3 de Dezembro de 2001 (JO C 90 E de 16.4.2002, p. 1), e decisão do Parlamento Europeu de 13 de Março de 2002. Decisão do Conselho de 30 de Maio de 2002.
+> ([^3^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 14 de Fevereiro de 2001(JO C 276 de 1.10.2001, p. 126), posição comum do Conselho de 3 de Dezembro de 2001 (JO C 90 E de 16.4.2002, p. 1), e decisão do Parlamento Europeu de 13 de Março de 2002. Decisão do Conselho de 30 de Maio de 2002.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0004)) JO L 109 de 6.5.2000, p. 29.
+> ([^4^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0004)) JO L 109 de 6.5.2000, p. 29.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0005)) JO L 276 de 6.10.1990, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0005)) JO L 276 de 6.10.1990, p. 40.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^6^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0007)) JO L 311 de 28.11.2001, p. 67.
+> ([^7^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0007)) JO L 311 de 28.11.2001, p. 67.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a95b250d-ae69-4c16-970c-2ef0ba3eaedf.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/624c9a52-cdb2-4d17-9c54-0b8ffadad929.0018.03/DOC_1#src.E0008)) JO L 31 de 1.2.2002, p. 1.
