@@ -4,8 +4,8 @@
 
 2. Até de 30 de Junho de 1994, os Estados-membros devem fornecer à Comissão informações sobre o programa.
 
-3. De dois em dois anos, se necessário, os Estados-membros devem fornecer à Comissão, até 30 de Junho, uma actualização das informações a que se refere o n.o 2.
+3. De dois em dois anos, se necessário, os Estados-membros devem fornecer à Comissão, até 30 de Junho, uma actualização das informações a que se refere o n.º 2.
 
-4. Os métodos e fórmulas a adoptar para a transmissão de informações sobre os programas nacionais serão determinados de acordo com o procedimento previsto no artigo 18.o Qualquer alteração a esses métodos e fórmulas será adoptada de acordo com o mesmo procedimento.
+4. A Comissão determina, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 18.º, os métodos e fórmulas a adoptar para a transmissão de informações sobre os programas nacionais. Qualquer alteração a esses métodos e fórmulas será aprovada de acordo com esse procedimento.
 
-5. A Comissão deve proceder, de dois em dois anos, à revisão e avaliação das informações recebidas ao abrigo dos n.os 2 e 3, após o que publicará um relatório sobre o assunto.
+5. A Comissão deve proceder, de dois em dois anos, à revisão e avaliação das informações recebidas ao abrigo dos n.^os^ 2 e 3, após o que publicará um relatório sobre o assunto.

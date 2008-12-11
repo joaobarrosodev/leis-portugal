@@ -1,7 +1,3 @@
-**Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991, relativa ao tratamento de águas residuais urbanas** *Jornal Oficial nº L 135 de 30/05/1991 p. 0040 - 0052 Edição especial finlandesa: Capítulo 15 Fascículo 10 p. 0093 Edição especial sueca: Capítulo 15 Fascículo 10 p. 0093 edição especial em língua checa Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua estónia Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua húngara Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua lituana Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua letã Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua maltesa Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua polaca Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua eslovaca Capítulo 15 Fascículo 02 p. 26 - 38 edição especial em língua eslovena Capítulo 15 Fascículo 02 p. 26 - 38*
-
-DIRECTIVA DO CONSELHO
-
 de 21 de Maio de 1991
 
 relativa ao tratamento de águas residuais urbanas
@@ -10,17 +6,17 @@ relativa ao tratamento de águas residuais urbanas
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 130.oS,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 130.ºS,
 
-Tendo em conta a proposta da Comissão [1],
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu [2],
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social [3],
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0003)),
 
-Considerando que a resolução do Conselho, de 28 de Junho de 1988, relativa à protecção do mar do Norte e outras águas comunitárias [4], convidou a Comissão a apresentar propostas de medidas, necessárias ao nível comunitário, para o tratamento das águas residuais urbanas;
+Considerando que a resolução do Conselho, de 28 de Junho de 1988, relativa à protecção do mar do Norte e outras águas comunitárias ([^4^](http://publications.europa.eu/resource/cellar/74c73415-316a-4f19-a0a6-860698289217.0018.03/DOC_1#E0004)), convidou a Comissão a apresentar propostas de medidas, necessárias ao nível comunitário, para o tratamento das águas residuais urbanas;
 
-Considerando que a poluição devida ao tratamento insuficiente das águas residuais num Estado-membro afecta frequentemente as águas de outro Estado-membro e se torna portanto necessário actuar ao nível comunitário, nos termos do artigo 130.oR;
+Considerando que a poluição devida ao tratamento insuficiente das águas residuais num Estado-membro afecta frequentemente as águas de outro Estado-membro e se torna portanto necessário actuar ao nível comunitário, nos termos do artigo 130.ºR;
 
 Considerando que, para evitar que o ambiente seja deteriorado pela eliminação de águas residuais urbanas insuficientemente tratadas, se impõe a necessidade geral de tratamento secundário dessas águas;
 
