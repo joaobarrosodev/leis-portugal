@@ -1,16 +1,16 @@
-**Directiva 98/41/CE do Conselho de 18 de Junho de 1998 relativa ao registo das pessoas que viajam em navios de passageiros que operam a partir de ou para portos dos Estados-membros da Comunidade** *Jornal Oficial nº L 188 de 02/07/1998 p. 0035 - 0039*
+de 18 de Junho de 1998
 
-DIRECTIVA 98/41/CE DO CONSELHO de 18 de Junho de 1998 relativa ao registo das pessoas que viajam em navios de passageiros que operam a partir de ou para portos dos Estados-membros da Comunidade
+relativa ao registo das pessoas que viajam em navios de passageiros que operam a partir de ou para portos dos Estados-membros da Comunidade
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, o nº 2 do seu artigo 84º,
+Tendo em conta o Tratado que institui a Comunidade Europeia, e, nomeadamente, o n.º 2 do seu artigo 84.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social (2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 189ºC do Tratado (3),
+Deliberando nos termos do artigo 189.ºC do Tratado ([^3^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0003)),
 
 (1) Considerando que serão tomadas novas medidas no âmbito da política comum de transportes, para reforçar a segurança do transporte marítimo;
 
@@ -32,7 +32,7 @@ Deliberando nos termos do artigo 189ºC do Tratado (3),
 
 (10) Considerando que os Estados-membros podem assegurar que os navios de passageiros que arvorem o seu pavilhão e as companhias que os exploram observam regras de segurança aplicáveis; que essas regras não deverão ser impostas aos navios que operam entre portos de países terceiros; que as disposições da Convenção SOLAS se aplicam a essas travessias;
 
-(11) Considerando que a única maneira de garantir a segurança de todos os navios de passageiros, independentemente do seu pavilhão, que operem ou pretendam operar a partir dos seus portos, assim como uma actuação eficaz em operações a desenvolver na sequência de acidentes que possam ocorrer, é os Estado-membros exigirem o cumprimento efectivo das regras aplicáveis como condição para os navios operarem a partir dos seus portos; que a concessão de isenções a essas regras não pode ser deixada exclusivamente ao Estado de pavilhão já que apenas o Estado do porto está em condições de determinar os requisitos necessários para que as operações de busca e salvamento se processem da melhor maneira em relação aos navios de passageiros que operem de e para um porto;
+(11) Considerando que a única maneira de garantir a segurança de todos os navios de passgeiros, independentemente do seu pavilhão, que operem ou pretendam operar a partir dos seus portos, assim como uma actuação eficaz em operações a desenvolver na sequência de acidentes que possam ocorrer, é os Estado-membros exigirem o cumprimento efectivo das regras aplicáveis como condição para os navios operarem a partir dos seus portos; que a concessão de isenções a essas regras não pode ser deixada exclusivamente ao Estado de pavilhão já que apenas o Estado do porto está em condições de determinar os requisitos necessários para que as operações de busca e salvamento se processem da melhor maneira em relação aos navios de passageiros que operem de e para um porto;
 
 (12) Considerando que, a fim de harmonizar a protecção da segurança e evitar distorções de concorrência, os Estados-membros não deverão, por motivos que não os mencionados na presente directiva prever isenções ou derrogações das disposições aplicáveis da Convenção SOLAS em matéria de informação sobre os passageiros para viagens com partida ou destino em portos comunitários;
 
@@ -40,9 +40,9 @@ Deliberando nos termos do artigo 189ºC do Tratado (3),
 
 (14) Considerando que, por razões de operacionalidade específicas, a contagem de pessoas a bordo de navios de passageiros que atravessem o Estreito de Messina pode, durante um período de tempo limitado, ser efectuada de uma forma mais simples que a contagem individual; que os Estados-membros deverão poder desfrutar de uma certa flexibilidade quanto à obrigatoriedade de comunicar para terra o número de pessoas a bordo de navios de passageiros que operem serviços regulares de curta duração em águas marítimas protegidas, tal como definido na presente directiva; que os navios de passageiros que operam exclusivamente em águas marítimas abrigadas representam um risco menor e deverão, portanto, beneficiar de uma possibilidade de isenção; que, em certas circunstâncias específicas, pode ser altamente impraticável para as companhias de navegação registar pessoas a bordo e por conseguinte deverá permitir-se uma derrogação da obrigatoriedade de registo em circunstâncias específicas e condições bem definidas;
 
-(15) Considerando que é necessário recolher e tratar dados pessoais para a identificação dos passageiros em caso de acidente; que a recolha e tratamento desses dados devem processar-se de acordo com os princípios relativos à protecção de dados estabelecidos na Directiva 95/46/CE (4); que, nomeadamente, as pessoas devem ser devidamente informadas, quando da recolha dos dados, dos fins a que os mesmos se destinam e que os dados devem ser conservados apenas por um período muito curto, que nunca deve ser mais longo do que o necessário para efeitos da presente directiva;
+(15) Considerando que é necessário recolher e tratar dados pessoais para a identificação dos passageiros em caso de acidente; que a recolha e tratamento desses dados devem processar-se de acordo com os princípios relativos à protecção de dados estabelecidos na Directiva 95/46/CE ([^4^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0004)); que, nomeadamente, as pessoas devem ser devidamente informadas, quando da recolha dos dados, dos fins a que os mesmos se destinam e que os dados devem ser conservados apenas por um período muito curto, que nunca deve ser mais longo do que o necessário para efeitos da presente directiva;
 
-(16) Considerando que é necessário que um comité composto por representantes dos Estados-membros assista a Comissão na aplicação efectiva da presente directiva; que o Comité instituído pelo artigo 12º da Directiva 93/75/CEE (5) pode assumir essas funções;
+(16) Considerando que é necessário que um comité composto por representantes dos Estados-membros assista a Comissão na aplicação efectiva da presente directiva; que o Comité instituído pelo artigo 12.º da Directiva 93/75/CEE ([^5^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0005)) pode assumir essas funções;
 
 (17) Considerando que, por intermédio do referido comité, poderão ser adaptadas certas disposições da directiva a fim de ter em conta futuras alterações da Convenção SOLAS que venham a entrar em vigor,
 

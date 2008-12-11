@@ -1,3 +1,5 @@
-###### Artigo 12º
+###### Artigo 12.º
 
-Sem prejuízo dos sistemas de alteração da Convenção SOLAS, a presente directiva pode ser alterada nos termos do artigo 13º, tendo em vista assegurar a aplicação, para os fins da presente directiva e sem alargar o seu âmbito de aplicação, das subsequentes alterações da Convenção SOLAS relativas aos sistemas de registo que tenham entrado em vigor após a adopção da presente directiva.
+Sem prejuízo dos sistemas de alteração da Convenção SOLAS, a presente directiva pode ser alterada, tendo em vista assegurar a aplicação, para os fins da presente directiva e sem alargar o seu âmbito de aplicação, das alterações da Convenção SOLAS relativas aos sistemas de registo que tenham entrado em vigor após a aprovação da presente directiva. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 13.º.
+
+As alterações dos instrumentos internacionais mencionados no artigo 2.º podem ser excluídas do âmbito de aplicação da presente directiva, nos termos do disposto no artigo 5.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^6^](http://publications.europa.eu/resource/cellar/c36273ce-e89f-44b7-b806-cbdf6dca3011.0019.03/DOC_1#E0006)).
