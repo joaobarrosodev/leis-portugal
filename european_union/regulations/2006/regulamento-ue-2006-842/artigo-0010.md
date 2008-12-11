@@ -1,14 +1,14 @@
 ###### Artigo 10.º — Revisão
 
-1. Com base nos progressos que venham a ocorrer no confinamento das emissões ou na substituição dos gases fluorados com efeito de estufa em sistemas de ar condicionado, com excepção dos instalados nos veículos a motor referidos na Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados‐Membros respeitantes à recepção dos veículos a motor e seus reboques [([^19])](http://publications.europa.eu/resource/cellar/bb416ecc-ee1b-4de7-a63f-a9e00ca25625.0017.03/DOC_1#ntr19-L_2006161PT.01000101-E0019), e em sistemas de refrigeração que equipem meios de transporte, a Comissão efectua uma revisão do presente regulamento e publica um relatório até 31 de Dezembro de 2007. Se necessário, fará acompanhar este relatório de propostas legislativas até 31 de Dezembro de 2008, a fim de aplicar o artigo 3.º aos sistemas de ar condicionado, com excepção dos instalados nos veículos a motor referidos na Directiva 70/156/CEE, e aos sistemas de refrigeração que equipem meios de transporte.
+1. Com base nos progressos que venham a ocorrer no confinamento das emissões ou na substituição dos gases fluorados com efeito de estufa em sistemas de ar condicionado, com excepção dos instalados nos veículos a motor referidos na Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à recepção dos veículos a motor e seus reboques ([^19^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0019)), e em sistemas de refrigeração que equipem meios de transporte, a Comissão efectua uma revisão do presente regulamento e publica um relatório até 31 de Dezembro de 2007. Se necessário, fará acompanhar este relatório de propostas legislativas até 31 de Dezembro de 2008, a fim de aplicar o artigo 3.º aos sistemas de ar condicionado, com excepção dos instalados nos veículos a motor referidos na Directiva 70/156/CEE, e aos sistemas de refrigeração que equipem meios de transporte.
 
 2. Até 4 de Julho de 2011, a Comissão publica um relatório baseado na experiência da aplicação do presente regulamento. Este relatório deve, nomeadamente:
 
-a) Avaliar o impacto das disposições aplicáveis nas emissões reais e previstas de gases fluorados com efeito de estufa e examinar a relação custo‐eficácia dessas disposições;
+a) Avaliar o impacto das disposições aplicáveis nas emissões reais e previstas de gases fluorados com efeito de estufa e examinar a relação custo-eficácia dessas disposições;
 
 b) Avaliar, à luz de futuros relatórios de avaliação do PIAC, se deverão ser aditados ao anexo I outros gases fluorados com efeito de estufa;
 
-c) Avaliar os programas de formação e certificação estabelecidos pelos Estados‐Membros ao abrigo do n.º 2 do artigo 5.º;
+c) Avaliar os programas de formação e certificação estabelecidos pelos Estados-Membros ao abrigo do n.º 2 do artigo 5.º;
 
 d) Apurar a necessidade de normas comunitárias para o controlo das emissões de gases fluorados com efeito de estufa provenientes de produtos e de equipamentos, nomeadamente no que diz respeito às espumas, incluindo requisitos técnicos em matéria de concepção de produtos e equipamentos;
 

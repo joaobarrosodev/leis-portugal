@@ -1,18 +1,18 @@
 ###### Artigo 2.º — Definições
 
-Para efeitos do presente regulamento, entende‐se por:
+Para efeitos do presente regulamento, entende-se por:
 
-1. «Gases fluorados com efeito de estufa», os hidrofluorocarbonetos (HFC), perfluorocarbonetos (PFC) e hexafluoreto de enxofre (SF6) constantes do anexo I e as preparações que contenham estas substâncias, com excepção das substâncias regulamentadas ao abrigo do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho, de 29 de Junho de 2000, relativo às substâncias que empobrecem a camada de ozono [([^13])](http://publications.europa.eu/resource/cellar/bb416ecc-ee1b-4de7-a63f-a9e00ca25625.0017.03/DOC_1#ntr13-L_2006161PT.01000101-E0013);
+1. «Gases fluorados com efeito de estufa», os hidrofluorocarbonetos (HFC), perfluorocarbonetos (PFC) e hexafluoreto de enxofre (SF6) constantes do anexo I e as preparações que contenham estas substâncias, com excepção das substâncias regulamentadas ao abrigo do Regulamento (CE) n.º 2037/2000 do Parlamento Europeu e do Conselho, de 29 de Junho de 2000, relativo às substâncias que empobrecem a camada de ozono ([^13^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0013));
 
 2. «Hidrofluorocarboneto», um composto orgânico constituído por carbono, hidrogénio e flúor cujas moléculas não contêm mais de seis átomos de carbono cada uma;
 
 3. «Perfluorocarboneto», um composto orgânico constituído unicamente por carbono e flúor cujas moléculas não contêm mais de seis átomos de carbono cada uma;
 
-4. «Potencial de aquecimento global», o potencial de aquecimento climático de um gás fluorado com efeito de estufa por comparação com o dióxido de carbono. O potencial de aquecimento global (PAG) é calculado para um período de 100 anos, em função do potencial de aquecimento de um quilograma de gás em relação a um quilograma de CO2. Os dados relativos ao PAG constantes do anexo I são os publicados no terceiro Relatório de Avaliação (TRA) aprovado pelo Painel Intergovernamental sobre as Alterações Climáticas («2001 IPCC GWP values») [([^14])](http://publications.europa.eu/resource/cellar/bb416ecc-ee1b-4de7-a63f-a9e00ca25625.0017.03/DOC_1#ntr14-L_2006161PT.01000101-E0014);
+4. «Potencial de aquecimento global», o potencial de aquecimento climático de um gás fluorado com efeito de estufa por comparação com o dióxido de carbono. O potencial de aquecimento global (PAG) é calculado para um período de 100 anos, em função do potencial de aquecimento de um quilograma de gás em relação a um quilograma de CO2. Os dados relativos ao PAG constantes do anexo I são os publicados no terceiro Relatório de Avaliação (TRA) aprovado pelo Painel Intergovernamental sobre as Alterações Climáticas («2001 IPCC GWP values») ([^14^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0014));
 
-5. «Preparação», para efeitos das obrigações previstas no presente regulamento, com exclusão da destruição, uma mistura composta por duas ou mais substâncias em que pelo menos uma é um gás fluorado com efeito de estufa, excepto quando o potencial de aquecimento global total da preparação seja inferior a 150. O potencial de aquecimento global total [([^15])](http://publications.europa.eu/resource/cellar/bb416ecc-ee1b-4de7-a63f-a9e00ca25625.0017.03/DOC_1#ntr15-L_2006161PT.01000101-E0015) da preparação é determinado em conformidade com a parte 2 do anexo I;
+5. «Preparação», para efeitos das obrigações previstas no presente regulamento, com exclusão da destruição, uma mistura composta por duas ou mais substâncias em que pelo menos uma é um gás fluorado com efeito de estufa, excepto quando o potencial de aquecimento global total da preparação seja inferior a 150. O potencial de aquecimento global total ([^15^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0015)) da preparação é determinado em conformidade com a parte 2 do anexo I;
 
-6. «Operador», a pessoa singular ou colectiva que exerce um poder real sobre o funcionamento técnico dos equipamentos e sistemas abrangidos pelo presente regulamento, podendo qualquer Estado‐Membro, em situações definidas e específicas, designar o proprietário como responsável pelas obrigações do operador;
+6. «Operador», a pessoa singular ou colectiva que exerce um poder real sobre o funcionamento técnico dos equipamentos e sistemas abrangidos pelo presente regulamento, podendo qualquer Estado-Membro, em situações definidas e específicas, designar o proprietário como responsável pelas obrigações do operador;
 
 7. «Colocação no mercado», a primeira vez que um produto ou um equipamento que contenham gases fluorados com efeito de estufa ou cujo funcionamento dependa desses gases são fornecidos ou disponibilizados a terceiros na Comunidade, a título gratuito ou mediante pagamento, incluindo a importação para o território aduaneiro da Comunidade;
 
@@ -38,4 +38,4 @@ Para efeitos do presente regulamento, entende‐se por:
 
 18. «Aplicações ou equipamentos fixos», as aplicações ou equipamentos que não estejam habitualmente em trânsito durante a operação;
 
-19. «Aerossóis lúdico‐decorativos», os geradores de aerossóis enumerados no anexo à Directiva 94/48/CE [([^16])](http://publications.europa.eu/resource/cellar/bb416ecc-ee1b-4de7-a63f-a9e00ca25625.0017.03/DOC_1#ntr16-L_2006161PT.01000101-E0016), comercializados e destinados à venda ao público para fins lúdicos e decorativos.
+19. «Aerossóis lúdico-decorativos», os geradores de aerossóis enumerados no anexo à Directiva 94/48/CE ([^16^](http://publications.europa.eu/resource/cellar/d02b441b-9f8d-47bb-a917-0a5609a5cc90.0018.03/DOC_1#E0016)), comercializados e destinados à venda ao público para fins lúdicos e decorativos.
