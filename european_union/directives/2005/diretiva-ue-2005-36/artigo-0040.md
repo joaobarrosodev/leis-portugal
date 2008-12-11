@@ -8,7 +8,7 @@ b) Formação específica de parteira, a tempo inteiro, com a duração de 18 me
 
 Os Estados-Membros assegurarão que as instituições que ministram formação de parteiras sejam responsáveis pela coordenação entre o ensino teórico e prático de todo o programa de estudos.
 
-As listas de disciplinas constantes do ponto 5.5.1 do anexo V poderão ser modificadas nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+A Comissão pode adaptar as listas de disciplinas constantes do ponto 5.5.1 do anexo V ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
 
 Essa actualização não pode implicar, para nenhum Estado-Membro, qualquer alteração dos princípios legais em vigor relativamente ao regime das profissões, no tocante à formação e às condições de acesso das pessoas singulares.
 

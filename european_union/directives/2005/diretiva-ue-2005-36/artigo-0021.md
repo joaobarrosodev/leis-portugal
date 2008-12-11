@@ -18,7 +18,7 @@ O disposto no primeiro parágrafo não prejudica os direitos adquiridos referido
 
 6. Os Estados-membros subordinarão o acesso às actividades profissionais de médico, enfermeiro responsável por cuidados gerais, dentista, veterinário, parteira e farmacêutico, e o respectivo exercício, à posse de um título de formação enumerado, respectivamente, nos pontos 5.1.1, 5.1.2, 5.1.4, 5.2.2, 5.3.2, 5.3.3, 5.4.2, 5.5.2 ou 5.6.2 do anexo V, que comprove que o interessado adquiriu, no decurso de toda a sua formação, consoante os casos, os conhecimentos e as competências enumeradas nos n.º 3 do artigo 24.º, n.º 6 do artigo 31.º, n.º 3 do artigo 34.º, n.º 3 do artigo 38.º, n.º 3 do artigo 40.º ou n.º 3 do artigo 44.º
 
-Os conhecimentos e as competências enumeradas no n.º 3 do artigo 24.º, n.º 6 do artigo 31.º, n.º 3 do artigo 34.º, n.º 3 do artigo 38.º, n.º 3 do artigo 40.º e n.º 3 do artigo 44.º poderão ser alteradas nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+A Comissão pode adaptar os conhecimentos e as competências enumeradas no n.º 3 do artigo 24.º, n.º 6 do artigo 31.º, n.º 3 do artigo 34.º, n.º 3 do artigo 38.º, n.º 3 do artigo 40.º e n.º 3 do artigo 44.º ao progresso científico e técnico. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
 
 Essa actualização não poderá implicar, para nenhum Estado-Membro, uma alteração dos princípios legais existentes relativamente ao regime das profissões no que diz respeito à formação e às condições de acesso das pessoas singulares.
 

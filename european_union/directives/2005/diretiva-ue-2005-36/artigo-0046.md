@@ -26,6 +26,6 @@ j) Capacidade técnica que lhe permita conceber construções que satisfaçam as
 
 k) Conhecimento adequado das indústrias, organizações, regulamentações e procedimentos implicados na concretização dos projectos em construção e na integração dos planos na planificação geral.
 
-2. Os conhecimentos e as competências constantes do ponto 5.7.1. do anexo V poderão ser modificados nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+2. [**►M4**](http://publications.europa.eu/resource/celex/32008R1137) A Comissão pode adaptar os conhecimentos e as competências referidas no n.º 1 ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.**◄**
 
 Essa actualização não pode implicar, para nenhum Estado-Membro, a alteração dos princípios legislativos existentes relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares.

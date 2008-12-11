@@ -10,4 +10,4 @@ Os Estados-Membros assegurarão que a duração mínima das formações médicas
 
 4. Os Estados-Membros farão depender a concessão de um título de formação médica especializada da posse de um dos títulos de formação médica de base enumerados no ponto 5.1.1. do anexo V.
 
-5. Os períodos mínimos de formação mencionados no ponto 5.1.3 do anexo V poderão ser alterados nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+5. A Comissão pode adaptar os períodos mínimos de formação mencionados no ponto 5.1.3 do anexo V ao progresso científico e técnico. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.

@@ -8,7 +8,7 @@ a) Quatro anos de ensino teórico e prático a tempo inteiro, ministrado numa un
 
 b) Seis meses de estágio em farmácia aberta ao público ou num hospital, sob a orientação do serviço farmacêutico desse hospital.
 
-Este ciclo de formação compreende, pelo menos, o programa constante do ponto 5.6.1 do anexo V. As listas de disciplinas constantes do ponto 5.6.1 do anexo V poderão ser modificadas nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+Este ciclo de formação compreende, pelo menos, o programa constante do ponto 5.6.1 do anexo V.[**►M4**](http://publications.europa.eu/resource/celex/32008R1137) A Comissão pode adaptar as listas de disciplinas constantes do ponto 5.6.1 do anexo V ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.**◄**
 
 Essa actualização não pode implicar, para nenhum Estado-Membro, a alteração dos princípios legislativos existentes relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares.
 

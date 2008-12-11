@@ -6,7 +6,7 @@ na Alemanha:
 
 — enfermeiro/a puericultor/a e em saúde infantil e pediátrica («Gesundheits- und Kinderkrankenpfleger/in»)
 
-— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/694f6d4b-3098-4eb8-a29c-8b2da10a2388.0017.03/DOC_1#E0028))
+— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0028))
 
 — terapeuta do trabalho/ergoterapeuta («Beschäftigungs- und Arbeitstherapeut/Ergotherapeut»)
 

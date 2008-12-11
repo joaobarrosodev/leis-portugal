@@ -6,6 +6,6 @@
 
 Os cursos de dentista especialista a tempo inteiro deverão ter a duração mínima de três anos sob a orientação das autoridades ou organismos competentes. Implicam a participação pessoal do dentista candidato a especialista na actividade e nas responsabilidades do estabelecimento em causa.
 
-O período mínimo de formação referido no parágrafo anterior pode ser alterado nos termos do n.º 2 do artigo 58.º com vista à sua adaptação ao progresso científico e técnico.
+A Comissão pode adaptar o período mínimo de formação referido no segundo parágrafo ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
 
 3. Os Estados-Membros farão depender a emissão do título de formação de dentista especialista da posse de títulos de formação dentária de base enumerados no ponto 5.3.2 do anexo V.

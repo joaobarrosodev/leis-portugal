@@ -4,7 +4,7 @@
 
 2. A formação de base de dentista compreenderá um mínimo de cinco anos de estudos teóricos e práticos a tempo inteiro numa universidade ou instituto superior de nível equivalente ou sob a orientação de uma universidade que correspondam, pelo menos, ao programa constante do ponto 5.3.1 do anexo V.
 
-As listas de disciplinas constantes do ponto 5.3.1 do anexo V poderão ser modificadas nos termos do n.º 2 do artigo 58.º, com vista à sua adaptação ao progresso científico e técnico.
+A Comissão pode adaptar as listas de disciplinas constantes do ponto 5.3.1. do anexo V ao progresso científico e técnico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
 
 Essa actualização não pode implicar, para nenhum Estado-Membro, uma alteração dos princípios legislativos existentes relativamente ao regime das profissões, no que diz respeito à formação e às condições de acesso das pessoas singulares.
 
