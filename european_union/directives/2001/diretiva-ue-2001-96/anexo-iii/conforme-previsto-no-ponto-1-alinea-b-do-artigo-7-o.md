@@ -1,6 +1,4 @@
-## ANEXO III — INFORMAÇÕES A FORNECER PELO COMANDANTE AO TERMINAL
-
-[conforme previsto no ponto 1, alínea b), do artigo 7.o]
+### [conforme previsto no ponto 1, alínea b), do artigo 7.º]
 
 1. A hora estimada de chegada do navio ao terminal, com a maior antecedência possível. Esta informação será actualizada sempre que necessário.
 

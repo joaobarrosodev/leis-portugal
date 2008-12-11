@@ -1,14 +1,12 @@
-## ANEXO V — INFORMAÇÕES A FORNECER PELO TERMINAL AO COMANDANTE
+### [conforme previsto no ponto 2, alínea a), do artigo 7.º]
 
-[conforme previsto no ponto 2, alínea a), do artigo 7.o]
+1. Denominação do cais onde será efectuada a carga ou descarga e horas estimadas de atracação e conclusão das operações de carga ou descarga ([^10^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0010)).
 
-1. Denominação do cais onde será efectuada a carga ou descarga e horas estimadas de atracação e conclusão das operações de carga ou descarga(1).
-
-2. Características do equipamento de carga ou descarga, incluindo o regime nominal de carga ou descarga do terminal e o número de cabeças de carga ou descarga a utilizar, bem como o tempo necessário estimado para carregar cada lote ou - em caso de descarga - para cada etapa da descarga.
+2. Características do equipamento de carga ou descarga, incluindo o regime nominal de carga ou descarga do terminal e o número de cabeças de carga ou descarga a utilizar, bem como o tempo necessário estimado para carregar cada lote ou — em caso de descarga — para cada etapa da descarga.
 
 3. Características do cais ou ponte-cais que o comandante deva conhecer, incluindo a posição dos obstáculos fixos e móveis, das defensas, dos cabeços e dos meios de amarração.
 
-4. Profundidade mínima da água junto ao cais e nos canais de aproximação e de saída(2).
+4. Profundidade mínima da água junto ao cais e nos canais de aproximação e de saída ([^11^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0011)).
 
 5. Densidade da água junto ao cais.
 
@@ -37,7 +35,3 @@
 17. Calado máximo de navegação permitido pela autoridade competente.
 
 18. Qualquer outro elemento relativo ao terminal solicitado pelo comandante.
-
-(1) As informações sobre as horas estimadas de atracação e partida e sobre a profundidade mínima da água no cais serão progressivamente actualizadas e enviadas ao comandante após recepção das sucessivas notificações da hora estimada de chegada. A informação sobre a profundidade mínima da água nos canais de aproximação e saída será fornecida pelo terminal ou pela autoridade competente, conforme adequado.
-
-(2) As informações sobre as horas estimadas de atracação e partida e sobre a profundidade mínima da água no cais serão progressivamente actualizadas e enviadas ao comandante após recepção das sucessivas notificações da hora estimada de chegada. A informação sobre a profundidade mínima da água nos canais de aproximação e saída será fornecida pelo terminal ou pela autoridade competente, conforme adequado.

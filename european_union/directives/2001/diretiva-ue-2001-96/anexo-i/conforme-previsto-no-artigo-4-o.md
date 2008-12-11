@@ -1,6 +1,4 @@
-## ANEXO I — REQUISITOS RELATIVOS À APTIDÃO OPERACIONAL DOS NAVIOS GRANELEIROS PARA CARREGAR E DESCARREGAR CARGAS SÓLIDAS A GRANEL
-
-(conforme previsto no artigo 4.o)
+### (conforme previsto no artigo 4.º)
 
 Os navios graneleiros que demandem terminais dos Estados-Membros para carregar ou descarregar cargas sólidas a granel serão controlados no que se refere à observância dos seguintes requisitos:
 

@@ -1,7 +1,3 @@
-**Directiva 2001/96/CE do Parlamento Europeu e do Conselho, de 4 de Dezembro de 2001, que estabelece normas e procedimentos harmonizados para a segurança das operações de carga e descarga de navios graneleiros (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 013 de 16/01/2002 p. 0009 - 0020*
-
-Directiva 2001/96/CE do Parlamento Europeu e do Conselho
-
 de 4 de Dezembro de 2001
 
 que estabelece normas e procedimentos harmonizados para a segurança das operações de carga e descarga de navios graneleiros
@@ -10,17 +6,15 @@ que estabelece normas e procedimentos harmonizados para a segurança das operaç
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 80.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social(2),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0003)),
 
 (1) Perante o elevado número de acidentes marítimos com navios graneleiros e a perda de vidas humanas que deles resultam, torna-se necessário tomar novas medidas, destinadas a reforçar a segurança do transporte marítimo, no quadro da política comum dos transportes.
 
@@ -28,11 +22,11 @@ Considerando o seguinte:
 
 (3) A nível internacional, a Organização Marítima Internacional (OMI), mediante um conjunto de resoluções da sua assembleia, adoptou recomendações no domínio da segurança dos navios graneleiros relativas à interface navio/porto em geral e às operações de carga e descarga em particular.
 
-(4) A OMI adoptou, mediante a Resolução A.862(20) da assembleia, um código de conduta para a segurança das operações de carga e descarga de navios graneleiros (a seguir designado por "código BLU"), exortando os governos contratantes a aplicá-lo com a maior brevidade e a informarem-na de qualquer situação de incumprimento. Nessa resolução, a OMI exortou ainda os governos contratantes em cujos territórios se localizem terminais de carga e descarga de cargas sólidas a granel a introduzirem regulamentação que permita implementar um conjunto de princípios essenciais necessários à aplicação do código.
+(4) A OMI adoptou, mediante a Resolução A.862(20) da assembleia, um código de conduta para a segurança das operações de carga e descarga de navios graneleiros (a seguir designado por «código BLU»), exortando os governos contratantes a aplicá-lo com a maior brevidade e a informarem-na de qualquer situação de incumprimento. Nessa resolução, a OMI exortou ainda os governos contratantes em cujos territórios se localizem terminais de carga e descarga de cargas sólidas a granel a introduzirem regulamentação que permita implementar um conjunto de princípios essenciais necessários à aplicação do código.
 
 (5) O impacto das operações de carga e descarga na segurança dos navios graneleiros tem implicações transnacionais, dada a natureza global do tráfego de cargas sólidas a granel. O desenvolvimento de acções preventivas destinadas a evitar o afundamento de navios graneleiros em resultado de práticas incorrectas de carga e descarga terá, por conseguinte, melhores resultados se forem estabelecidos, a nível comunitário, normas e procedimentos harmonizados tendo em vista a aplicação das recomendações da OMI constantes da Resolução A.862(20) da sua assembleia e do código BLU.
 
-(6) À luz do princípio da subsidiariedade, constante do artigo 5.o do Tratado, uma directiva constitui o instrumento jurídico mais adequado, visto estabelecer, para os Estados-Membros, um quadro de aplicação uniforme e obrigatória das normas e procedimentos de carga e descarga seguras de navios graneleiros, deixando-lhes, no entanto, o direito de decidir dos meios de execução que melhor se adequam ao seu sistema interno. De acordo com o princípio da proporcionalidade, a presente directiva não excede o necessário para atingir os objectivos prosseguidos.
+(6) À luz do princípio da subsidiariedade, constante do artigo 5.º do Tratado, uma directiva constitui o instrumento jurídico mais adequado, visto estabelecer, para os Estados-Membros, um quadro de aplicação uniforme e obrigatória das normas e procedimentos de carga e descarga seguras de navios graneleiros, deixando-lhes, no entanto, o direito de decidir dos meios de execução que melhor se adequam ao seu sistema interno. De acordo com o princípio da proporcionalidade, a presente directiva não excede o necessário para atingir os objectivos prosseguidos.
 
 (7) A segurança dos navios graneleiros e das suas tripulações pode ser reforçada através da redução dos riscos resultantes da má condução das operações de carga ou descarga de cargas sólidas a granel nos terminais. Esse reforço pode ser implementado mediante o estabelecimento de procedimentos harmonizados de cooperação e comunicação entre os navios e os terminais e de requisitos de aptidão para os navios e os terminais.
 
@@ -56,10 +50,10 @@ Considerando o seguinte:
 
 (17) Na Resolução A.797(19) da assembleia da OMI, de 23 de Novembro de 1995, relativa à segurança dos navios que transportam carga sólida a granel, esta requeria que as autoridades de controlo portuário lhe confirmassem a conformidade dos terminais de carga e descarga de cargas sólidas a granel com os códigos e recomendações da OMI no domínio da cooperação navio/terra. A notificação à OMI da aprovação da presente directiva constituirá uma resposta adequada a essa solicitação e dará à comunidade marítima internacional um sinal claro do empenhamento da Comunidade em apoiar os esforços desenvolvidos a nível internacional no sentido de reforçar a segurança das operações de carga e descarga de navios graneleiros.
 
-(18) As medidas necessárias à aplicação da presente directiva devem ser adoptadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(4).
+(18) As medidas necessárias à aplicação da presente directiva devem ser adoptadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0004)).
 
 (19) Certas disposições da presente directiva devem poder ser alteradas de acordo com aquele procedimento, tendo em vista a sua harmonização com instrumentos internacionais e comunitários aprovados, alterados ou que entrem em vigor após a entrada em vigor da presente directiva, bem como a aplicação dos procedimentos nela previstos, sem alargamento do seu âmbito.
 
-(20) A Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho(5) e as suas directivas específicas relevantes são aplicáveis ao trabalho relativo à carga e descarga dos navios graneleiros,
+(20) A Directiva 89/391/CEE do Conselho, de 12 de Junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^5^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#E0005)) e as suas directivas específicas relevantes são aplicáveis ao trabalho relativo à carga e descarga dos navios graneleiros,
 
 ADOPTARAM A PRESENTE DIRECTIVA:

@@ -1,6 +1,4 @@
-## ANEXO IV — OBRIGAÇÕES DO COMANDANTE ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA
-
-[conforme previsto no ponto 1, alínea d), do artigo 7.o]
+### [conforme previsto no ponto 1, alínea d), do artigo 7.º]
 
 Antes do início e durante as operações de carga ou descarga, o comandante assegurará que:
 

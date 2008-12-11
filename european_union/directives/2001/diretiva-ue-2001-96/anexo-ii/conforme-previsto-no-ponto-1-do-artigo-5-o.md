@@ -1,6 +1,4 @@
-## ANEXO II — REQUISITOS DE APTIDÃO DOS TERMINAIS PARA A CARGA E DESCARGA DE CARGAS SÓLIDAS A GRANEL
-
-(conforme previsto no ponto 1 do artigo 5.o)
+### (conforme previsto no ponto 1 do artigo 5.º)
 
 1. Os terminais apenas devem admitir, para operações de carga ou descarga de cargas sólidas a granel, navios graneleiros que possam atracar com segurança na instalação de carga ou descarga, tendo em conta a profundidade da água no cais, a dimensão máxima do navio, os meios de amarração, as defensas, a segurança de acesso e os possíveis obstáculos às operações de carga ou descarga.
 

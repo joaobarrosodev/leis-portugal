@@ -1,6 +1,4 @@
-## ANEXO VI — OBRIGAÇÕES DO REPRESENTANTE DO TERMINAL ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA
-
-[conforme previsto no ponto 2, alínea d), do artigo 7.o]
+### [conforme previsto no ponto 2, alínea d), do artigo 7.º]
 
 Antes do início e durante as operações de carga ou descarga, o representante do terminal deve:
 
@@ -25,3 +23,5 @@ Antes do início e durante as operações de carga ou descarga, o representante 
 10. Em caso de descarga, avisar o comandante, com a maior antecedência possível, quando se pretenda aumentar ou reduzir o número de cabeças de descarga utilizadas e informar igualmente o comandante quando se considerar concluída a descarga de cada porão;
 
 11. Assegurar que não seja efectuado qualquer trabalho a quente a bordo ou junto do navio enquanto este se encontra atracado, a não ser com autorização do comandante e de acordo com os requisitos da autoridade competente.
+
+---

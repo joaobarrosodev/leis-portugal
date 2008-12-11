@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Notificação da OMI](artigo-0013.md)
 
-[Artigo 14.º — Comité de regulamentação](artigo-0014.md)
+[Artigo 14.º — Procedimento de comité](artigo-0014.md)
 
 [Artigo 15.º — Procedimento de alteração](artigo-0015.md)
 
@@ -40,14 +40,64 @@
 
 [Artigo 19.º — Destinatários](artigo-0019.md)
 
-[ANEXO I — REQUISITOS RELATIVOS À APTIDÃO OPERACIONAL DOS NAVIOS GRANELEIROS PARA CARREGAR E DESCARREGAR CARGAS SÓLIDAS A GRANEL](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — REQUISITOS DE APTIDÃO DOS TERMINAIS PARA A CARGA E DESCARGA DE CARGAS SÓLIDAS A GRANEL](anexo-ii/anexo.md)
+### REQUISITOS RELATIVOS À APTIDÃO OPERACIONAL DOS NAVIOS GRANELEIROS PARA CARREGAR E DESCARREGAR CARGAS SÓLIDAS A GRANEL
 
-[ANEXO III — INFORMAÇÕES A FORNECER PELO COMANDANTE AO TERMINAL](anexo-iii/anexo.md)
+[(conforme previsto no artigo 4.º)](anexo-i/conforme-previsto-no-artigo-4-o.md)
 
-[ANEXO IV — OBRIGAÇÕES DO COMANDANTE ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA](anexo-iv/anexo.md)
+## ANEXO II
 
-[ANEXO V — INFORMAÇÕES A FORNECER PELO TERMINAL AO COMANDANTE](anexo-v/anexo.md)
+### REQUISITOS DE APTIDÃO DOS TERMINAIS PARA A CARGA E DESCARGA DE CARGAS SÓLIDAS A GRANEL
 
-[ANEXO VI — OBRIGAÇÕES DO REPRESENTANTE DO TERMINAL ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA](anexo-vi/anexo.md)
+[(conforme previsto no ponto 1 do artigo 5.º)](anexo-ii/conforme-previsto-no-ponto-1-do-artigo-5-o.md)
+
+## ANEXO III
+
+### INFORMAÇÕES A FORNECER PELO COMANDANTE AO TERMINAL
+
+[[conforme previsto no ponto 1, alínea b), do artigo 7.º]](anexo-iii/conforme-previsto-no-ponto-1-alinea-b-do-artigo-7-o.md)
+
+## ANEXO IV
+
+### OBRIGAÇÕES DO COMANDANTE ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA
+
+[[conforme previsto no ponto 1, alínea d), do artigo 7.º]](anexo-iv/conforme-previsto-no-ponto-1-alinea-d-do-artigo-7-o.md)
+
+## ANEXO V
+
+### INFORMAÇÕES A FORNECER PELO TERMINAL AO COMANDANTE
+
+[[conforme previsto no ponto 2, alínea a), do artigo 7.º]](anexo-v/conforme-previsto-no-ponto-2-alinea-a-do-artigo-7-o.md)
+
+## ANEXO VI
+
+### OBRIGAÇÕES DO REPRESENTANTE DO TERMINAL ANTES E DURANTE AS OPERAÇÕES DE CARGA OU DESCARGA
+
+[[conforme previsto no ponto 2, alínea d), do artigo 7.º]](anexo-vi/conforme-previsto-no-ponto-2-alinea-d-do-artigo-7-o.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0001)) JO C 311 E de 31.10.2000, p. 240, e
+
+> JO C 180 E de 26.6.2001, p. 273.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0002)) JO C 14 de 16.1.2001, p. 37.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Fevereiro de 2001 (JO C 276 de 1.10.2001, p. 38), posição comum do Conselho de 27 de Junho de 2001 (ainda não publicada no Jornal Oficial) e decisão do Parlamento Europeu de 25 de Outubro de 2001 (ainda não publicada no Jornal Oficial).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0005)) JO L 183 de 29.6.1989, p. 1.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0006)) Directiva 95/21/CE do Conselho, de 19 de Junho de 1995, relativa à aplicação, aos navios que escalem os portos da Comunidade ou naveguem em águas sob jurisdição dos Estados-Membros, das normas internacionais respeitantes à segurança da navegação, à prevenção da poluição e às condições de vida e de trabalho a bordo dos navios (inspecção pelo Estado do porto) (JO L 157 de 7.7.1995, p. 1). Directiva com a última redacção que lhe foi dada pela Directiva 1999/97/CE da Comissão (JO L 331 de 23.12.1999, p. 67).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0007)) Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994, relativa às regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas (JO L 319 de 12.12.1994, p. 20). Directiva alterada pela Directiva 97/58/CE da Comissão (JO L 274 de 7.10.1997, p. 8).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0008)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37). Directiva com a redacção que lhe foi dada pela Directiva 98/48/CE (JO L 217 de 5.8.1998, p. 18).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0009)) JO L 324 de 29.11.2002, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0010)) As informações sobre as horas estimadas de atracação e partida e sobre a profundidade mínima da água no cais serão progressivamente actualizadas e enviadas ao comandante após recepção das sucessivas notificações da hora estimada de chegada. A informação sobre a profundidade mínima da água nos canais de aproximação e saída será fornecida pelo terminal ou pela autoridade competente, conforme adequado.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/3807750b-6105-4d65-b63a-0b86113fafb4.0018.03/DOC_1#src.E0011)) As informações sobre as horas estimadas de atracação e partida e sobre a profundidade mínima da água no cais serão progressivamente actualizadas e enviadas ao comandante após recepção das sucessivas notificações da hora estimada de chegada. A informação sobre a profundidade mínima da água nos canais de aproximação e saída será fornecida pelo terminal ou pela autoridade competente, conforme adequado.
