@@ -38,6 +38,40 @@
 
 [Artigo 18.º — Destinatários](artigo-0018.md)
 
-[ANEXO I — Lista de aeroportos urbanos](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II — Informações referidas no n.o 1 do artigo 5.o](anexo-ii/anexo.md)
+[Lista de aeroportos urbanos](anexo-i/lista-de-aeroportos-urbanos.md)
+
+## ANEXO II
+
+### Informações referidas no n.º 1 do artigo 5.º
+
+[1. Inventário actual](anexo-ii/1-inventario-actual.md)
+
+[2. Previsões na ausência de novas medidas](anexo-ii/2-previsoes-na-ausencia-de-novas-medidas.md)
+
+[3. Avaliação de medidas complementares](anexo-ii/3-avaliacao-de-medidas-complementares.md)
+
+[4. Relação com a directiva do Parlamento Europeu e do Conselho, relativa à avaliação e gestão do ruído ambiente.](anexo-ii/4-relacao-com-a-directiva-do-parlamento-europeu-e-do-conselh.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0001)) JO C 75 E de 26.3.2002, p. 318.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0002)) Parecer emitido em 20 de Março de 2002 (ainda não publicado no Jornal Oficial).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0003)) Parecer emitido em 14 de Março de 2002 (ainda não publicado no Jornal Oficial).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 13 de Março de 2002 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Março de 2002.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0005)) JO L 76 de 23.3.1992, p. 21. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 991/2001 da Comissão (JO L 138 de 22.5.2001, p. 12).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0006)) JO L 240 de 24.8.1992, p. 8.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0007)) Esta directiva está em elaboração, sendo aplicada após aprovação.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0008)) JO L 175 de 5.7.1985, p. 40. Directiva com a redacção que lhe foi dada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
+
+> ([^9^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/963819f6-d014-4734-9c9b-ac7254100b0c.0018.03/DOC_1#src.E0010)) JO L 115 de 4.5.1999, p. 1.

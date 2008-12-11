@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-03-28 | Directiva 2002/30/CE do Parlamento Europeu e do Conselho, de 26 de Março de 2002 |
+| 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 e mais 1 ato |
