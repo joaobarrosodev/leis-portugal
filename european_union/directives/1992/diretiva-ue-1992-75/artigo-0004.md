@@ -1,4 +1,4 @@
-###### Artigo 4o.
+###### Artigo 4.º
 
 No que se refere à rotulagem e às informações relativas ao produto, são aplicáveis as seguintes disposições:
 

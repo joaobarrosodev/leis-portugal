@@ -1,4 +1,4 @@
-###### Artigo 3o.
+###### Artigo 3.º
 
 1. Todos os fornecedores que coloquem no mercado os aparelhos domésticos referidos nas directivas de aplicação fornecerão um rótulo de acordo com a presente directiva. Os rótulos utilizados devem obedecer, sob todos os aspectos, ao disposto na presente directiva e nas directivas de aplicação.
 

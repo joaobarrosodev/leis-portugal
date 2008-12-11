@@ -1,4 +1,4 @@
-###### Artigo 7o.
+###### Artigo 7.º
 
 Os Estados-membros tomarão todas as medidas necessárias para garantir que:
 

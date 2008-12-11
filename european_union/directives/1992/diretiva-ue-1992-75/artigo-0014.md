@@ -1,4 +1,4 @@
-###### Artigo 14o.
+###### Artigo 14.º
 
 1. Os Estados-membros adoptarão as disposições necessárias para dar cumprimento à presente directiva até 1 de Julho de 1993 e desse facto informarão imediatamente a Comissão.
 
