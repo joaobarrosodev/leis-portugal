@@ -16,10 +16,10 @@ Se a população total de um Estado-Membro se situar abaixo do limiar mínimo pa
 
 3. Para efeitos do presente regulamento, a «população de uma unidade territorial» é composta pelas pessoas que têm a sua residência habitual nessa área.
 
-4. As unidades administrativas existentes utilizadas na nomenclatura NUTS são as enumeradas no anexo II. As alterações ao anexo II serão aprovadas em conformidade com o procedimento de regulamentação a que se refere o n.º 2 do artigo 7.º
+4. As unidades administrativas existentes utilizadas na nomenclatura NUTS são as enumeradas no anexo II. As medidas de alteração do anexo II, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 7.º.
 
 5. Se, em relação a um determinado nível da NUTS não existirem num Estado-Membro unidades administrativas de dimensão adequada, de acordo com os critérios a que se refere o n.º 2, esse nível da NUTS será constituído mediante a agregação de um número adequado de unidades administrativas contíguas de menor dimensão. A referida agregação terá em consideração critérios pertinentes, devendo corresponder a uma lógica geográfica, socioeconómica, histórica, cultural ou ambiental.
 
 As unidades agregadas daí resultantes serão em seguida designadas por «unidades não administrativas». A dimensão das unidades não administrativas de um Estado-Membro classificadas num determinado nível da NUTS deve situar-se entre os limiares demográficos a que se refere o n.º 2.
 
-Nos termos do procedimento a que se refere o n.º 2 do artigo 7.º, determinadas unidades não administrativas poderão contudo divergir dos limiares mencionados por razões especiais de ordem geográfica, socioeconómica, histórica, cultural ou ambiental, nomeadamente no caso das ilhas e das regiões ultraperiféricas.
+Determinadas unidades não administrativas podem contudo divergir dos limiares mencionados por razões especiais de ordem geográfica, socioeconómica, histórica, cultural ou ambiental, nomeadamente no caso das ilhas e das regiões ultraperiféricas. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 7.º.

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-11-26 | REGULAMENTO (CE) N. o 1888/2005 |
 | 2007-03-02 | REGULAMENTO (CE) N. o 105/2007 |
 | 2008-03-06 | REGULAMENTO (CE) N. o 176/2008 |
+| 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |

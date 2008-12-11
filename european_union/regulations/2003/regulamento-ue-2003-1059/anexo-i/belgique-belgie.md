@@ -5,9 +5,9 @@
 | **BE** |  |  |  |
 | BE1 | RÉGION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST |  |  |
 | BE10 |  | Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest |  |
-| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0009) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
+| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#E0009) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
 | BE2 | VLAAMS GEWEST |  |  |
-| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/52cd3e55-345f-4d40-a025-f6a6b1acbe6c.0018.03/DOC_1#E0010) Antwerpen |  |
+| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/2a073ca1-6cdb-4797-a7cc-6bbc9b61ba66.0018.03/DOC_1#E0010) Antwerpen |  |
 | BE211 |  |  | Arr. Antwerpen |
 | BE212 |  |  | Arr. Mechelen |
 | BE213 |  |  | Arr. Turnhout |
