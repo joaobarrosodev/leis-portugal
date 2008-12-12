@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-07-25 | Directiva do Conselho, de 16 de Junho de 1975 |
 | 2005-12-28 | Directiva do Conselho de 22 de Dezembro de 1986 (87/101/CEE) e mais 2 atos |
+| 2008-12-12 | leis-portugal (ato por identificar) |
