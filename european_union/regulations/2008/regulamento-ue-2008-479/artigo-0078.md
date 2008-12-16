@@ -2,7 +2,7 @@
 
 Medidas de salvaguarda
 
-1. A Comissão aprova medidas de salvaguarda contra importações para a Comunidade, sob reserva do n.º 3 do presente artigo, nos termos do Regulamento (CE) n.º 519/94 do Conselho, de 7 de Março de 1994, relativo ao regime comum aplicável às importações de certos países terceiros ([^23^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0023)) e do Regulamento (CE) n.º 3285/94 do Conselho, de 22 de Dezembro de 1994, relativo ao regime comum aplicável às importações ([^24^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0024)).
+1. A Comissão aprova medidas de salvaguarda contra importações para a Comunidade, sob reserva do n.º 3 do presente artigo, nos termos do Regulamento (CE) n.º 519/94 do Conselho, de 7 de Março de 1994, relativo ao regime comum aplicável às importações de certos países terceiros ([^23^](http://publications.europa.eu/resource/cellar/fc57f52d-5bd0-4a2a-a52a-2224fa2a0632.0018.03/DOC_1#E0023)) e do Regulamento (CE) n.º 3285/94 do Conselho, de 22 de Dezembro de 1994, relativo ao regime comum aplicável às importações ([^24^](http://publications.europa.eu/resource/cellar/fc57f52d-5bd0-4a2a-a52a-2224fa2a0632.0018.03/DOC_1#E0024)).
 
 2. Salvo disposição em contrário de qualquer outro acto do Conselho, as medidas de salvaguarda contra importações para a Comunidade previstas em acordos internacionais celebrados nos termos do artigo 300.º do Tratado são aprovadas pela Comissão nos termos do n.º 3 do presente artigo.
 

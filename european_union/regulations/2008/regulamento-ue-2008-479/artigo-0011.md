@@ -28,4 +28,4 @@ a) Não obstante o disposto no capítulo II do título V, a autorização de coe
 
 b) Compensação financeira.
 
-6. A contribuição comunitária para os custos reais de reestruturação e reconversão de vinhas não é superior a 50 %. Em regiões classificadas como regiões de convergência, nos termos do Regulamento (CE) n.º 1083/2006 ([^14^](http://publications.europa.eu/resource/cellar/c203b4ec-9937-4b92-81e3-9f8bf06b65a7.0018.03/DOC_1#E0014)), a contribuição comunitária para os custos de reestruturação e reconversão não é superior a 75 %.
+6. A contribuição comunitária para os custos reais de reestruturação e reconversão de vinhas não é superior a 50 %. Em regiões classificadas como regiões de convergência, nos termos do Regulamento (CE) n.º 1083/2006 ([^14^](http://publications.europa.eu/resource/cellar/fc57f52d-5bd0-4a2a-a52a-2224fa2a0632.0018.03/DOC_1#E0014)), a contribuição comunitária para os custos de reestruturação e reconversão não é superior a 75 %.

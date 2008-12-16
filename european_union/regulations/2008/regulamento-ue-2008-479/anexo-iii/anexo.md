@@ -1,6 +1,6 @@
-### (a que se refere o n.º 3 do artigo 23.º)
+## ANEXO III
 
-| *(milhares EUR)* |  |  |  |
+| (milhares de EUR) |  |  |  |
 | --- | --- | --- | --- |
 | Exercício orçamental | 2009 | 2010 | A partir de 2011 |
 | BG | — | — | — |
@@ -18,6 +18,6 @@
 | AT | — | — | — |
 | PT | — | — | — |
 | RO | — | — | — |
-| SI | — | — | — |
+| SI | — | 1 050 | 1 050 |
 | SK | — | — | — |
-| UK | — | — | — |
+| UK | 160 | 160 | 160 |
