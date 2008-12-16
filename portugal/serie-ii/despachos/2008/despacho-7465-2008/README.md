@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-03-13 | Despacho n.º 7465/2008 |
+| 2008-12-16 | Despacho n.º 32048/2008 |
