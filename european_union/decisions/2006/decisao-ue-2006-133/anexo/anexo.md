@@ -2,9 +2,9 @@
 
 **Para efeitos do artigo 2.º, devem ser cumpridas as seguintes condições:**
 
-1. [**►M4**](http://publications.europa.eu/resource/celex/32008D0790) Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas que não sejam zonas demarcadas em Estados-Membros ou países terceiros, bem como em caso de transporte a partir da parte das zonas demarcadas nas quais se conhece a ocorrência do NMP para a parte das zonas demarcadas designada como zona tampão, de:**◄**
+1. Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas que não sejam zonas demarcadas em Estados-Membros ou para países terceiros, bem como em caso de transporte a partir da parte das zonas demarcadas nas quais se conhece a ocorrência do NMP para a parte das zonas demarcadas designada como zona-tampão, de:
 
-a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/0ec83f18-f4d8-4474-a9f8-0dcb37efdc78.0018.03/DOC_1#E0004)):
+a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/83bc4a9e-5a09-4dd5-b607-26a852f7e0f4.0018.03/DOC_1#E0004)):
 
 — após terem sido oficialmente inspeccionados e considerados isentos de sinais ou sintomas do NMP, e
 
@@ -14,15 +14,15 @@ b) A madeira e casca isolada susceptíveis, com excepção da madeira sob a form
 
 — estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa,
 
-— caixotes, engradados ou barricas,
+— caixotes, caixas, engradados, barricas e embalagens semelhantes,
 
-— paletes simples, paletes-caixas ou outros estrados para carga,
+— paletes simples, taipais de paletes, paletes-caixas ou outros estrados para carga,
 
 — esteiras, separadores e suportes,
 
-c) A madeira susceptível sob a forma de estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa será acompanhada, se o destino se situar na Comunidade, do passaporte fitossanitário referido na alínea a) do ponto 1, após ter sido submetida a um tratamento adequado por fumigação, de forma a assegurar a ausência de NMP vivos;
+c) A madeira susceptível sob a forma de estilhas, partículas, desperdícios ou aparas obtidos no todo ou em parte das coníferas em causa não será autorizada a sair da zona demarcada; o organismo oficial responsável pode conceder uma excepção a esta proibição sempre que essa madeira, cujo destino se situar na Comunidade, for acompanhada do passaporte fitossanitário referido na alínea a) após ter sido submetida a um tratamento adequado por fumigação, de forma a assegurar a ausência de NMP vivos;
 
-d) A madeira susceptível, originária das zonas demarcadas, sob a forma de esteiras, separadores e suportes recentemente fabricados, incluindo a madeira que não manteve a sua superfície natural arredondada, bem como caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga, taipais de paletes recentemente fabricados, que estejam ou não a ser utilizados para o transporte de qualquer tipo de objectos, será submetida a uma das medidas aprovadas especificadas no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da FAO, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e marcada em conformidade com o anexo II da dita norma.
+d) A madeira susceptível, originária das zonas demarcadas, sob a forma de esteiras, separadores e suportes, incluindo a madeira que não manteve a sua superfície natural arredondada, bem como caixotes, caixas, engradados, barricas e embalagens semelhantes, paletes simples, paletes-caixas e outros estrados para carga, taipais de paletes, que estejam ou não a ser utilizados para o transporte de qualquer tipo de objectos, não será autorizada a sair da zona demarcada; o organismo oficial responsável pode conceder uma excepção a esta proibição sempre que a madeira tenha sido submetida a um dos tratamentos aprovados, tal como especificados no anexo I da norma internacional n.º 15 relativa às medidas fitossanitárias da FAO, respeitante às directrizes para a regulamentação dos materiais de embalagem de madeira no comércio internacional (*Guidelines for regulating wood packaging material in international trade*) e marcada en conformidade com o anexo II da referida norma.
 
 2. [**►M4**](http://publications.europa.eu/resource/celex/32008D0790) Em caso de transporte dentro de zonas demarcadas:**◄**
 
