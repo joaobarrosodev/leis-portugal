@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-05-23 | Directiva 96/22/CE do Conselho, de 29 Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos |
+| 2008-12-18 | DIRECTIVA 2003/74/CE e mais 1 ato |

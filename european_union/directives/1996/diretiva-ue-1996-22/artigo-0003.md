@@ -1,13 +1,13 @@
-###### Artigo 3º
+###### Artigo 3.º
 
-Os Estados-membros assegurarão igualmente a proibição de:
+Os Estados-Membros proibirão, no que respeita às substâncias enumeradas no anexo II, e proibirão provisoriamente, no que respeita às substâncias enumeradas no anexo III:
 
-a) Administração, por qualquer meio, aos animais de exploração e aos animais de aquicultura de substâncias com efeitos tireostáticos, estrogénicos, androgénicos ou gestagénicos, bem como de substâncias â-agonistas;
+a) A administração dessas substâncias, por quaisquer meios, a animais de exploração ou de aquicultura;
 
-b) Detenção numa exploração, excepto sob controlo oficial, dos animais referidos na alínea a), colocação no mercado ou abate, para consumo humano, de animais de exploração e de animais de aquicultura que contenham as substâncias referidas na alínea a) ou nos quais se detectou a sua presença, excepto se se provar que os referidos animais foram tratados nos termos dos artigos 4º ou 5º;
+b) A detenção numa exploração, excepto sob controlo oficial, dos animais referidos na alínea a), a colocação no mercado ou o abate, para consumo humano, de animais de exploração que contenham ou em que tenham sido detectadas as substâncias incluídas nos anexos II e III, excepto no caso de poder provar-se que os animais em causa foram tratados em conformidade com os artigos 4.º, 5.º ou [**►M2**](http://publications.europa.eu/resource/celex/32008L0097) —————º—————**◄**;
 
-c) Colocação no mercado, para consumo humano, de animais de aquicultura a que tenham sido administradas as substâncias referidas na alínea a), bem como de produtos transformados provenientes desses animais;
+c) A colocação no mercado, para consumo humano, de animais de aquicultura a que tenham sido administradas as substâncias acima referidas, bem como de produtos transformados derivados desses animais;
 
-d) Colocação no mercado da carne dos animais referidos na alínea b);
+d) A colocação no mercado de carne de animais referidos na alínea b);
 
-e) Transformação da carne referida na alínea d).
+e) A transformação da carne referida na alínea d).
