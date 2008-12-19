@@ -20,4 +20,6 @@ h) Emitir parecer sobre os contratos tipo referidos no n.º 2 do artigo 28.º;
 
 i) Pronunciar-se sobre quaisquer assuntos que o conselho de administração entenda dever submeter ao seu parecer.
 
-2 - Os pareceres emitidos pelo conselho consultivo são apensos à documentação correspondente a submeter a aprovação da assembleia geral ou à tutela.
+2 - Os pareceres emitidos pelo conselho consultivo são apensos à documentação correspondente a submeter a aprovação da tutela.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 242/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), em vigor a partir de 2008-12-19

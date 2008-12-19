@@ -74,9 +74,9 @@
 
 [Artigo 13.º — Incompatibilidades e impedimentos](anexo-ii/artigo-0013.md)
 
-[Artigo 14.º — Fiscal único](anexo-ii/artigo-0014.md)
+[Artigo 14.º — Fiscalização](anexo-ii/artigo-0014.md)
 
-[Artigo 15.º — Competência do fiscal único](anexo-ii/artigo-0015.md)
+[Artigo 15.º — Competências dos órgãos de fiscalização](anexo-ii/artigo-0015.md)
 
 [Artigo 16.º — Conselho consultivo](anexo-ii/artigo-0016.md)
 

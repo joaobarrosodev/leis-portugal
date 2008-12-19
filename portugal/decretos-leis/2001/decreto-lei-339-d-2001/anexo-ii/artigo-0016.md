@@ -12,6 +12,8 @@ d) Três representantes dos operadores petrolíferos sujeitos à obrigação de 
 
 e) Um representante da refinação de petróleo, proposto pela indústria refinadora nacional;
 
-f) O fiscal único, a título de observador.
+f) Membros do conselho fiscal, a título de observadores.
 
-2 - Os membros do conselho consultivo constantes das alíneas d) e e) do número anterior são eleitos em assembleia geral.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 242/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), em vigor a partir de 2008-12-19

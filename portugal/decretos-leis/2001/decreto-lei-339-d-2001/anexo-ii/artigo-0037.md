@@ -1,7 +1,13 @@
 ###### Artigo 37.º — Mobilidade
 
-1 - Os funcionários do Estado, dos institutos públicos, das autarquias locais e das empresas públicas podem ser chamados a desempenhar funções na EGREP, E. P. E., em regime de requisição ou comissão de serviço, com garantia do seu lugar de origem e dos direitos nele adquiridos, inclusive a contagem do tempo de serviço para todos os efeitos presentes na lei, considerando-se como prestado nessa situação todo o tempo de serviço prestado na EGREP, E. P. E., e podendo optar pelo vencimento de origem ou pelo correspondente às suas funções na EGREP, E. P. E.
+1 - Os trabalhadores com relação de emprego público podem exercer funções na EGREP, E. P. E., por acordo de cedência de interesse público, nos termos previstos na Lei n.º 12-A/2008, de 27 de Fevereiro.
 
-2 - A requisição de pessoal ao abrigo do número anterior está sujeita ao limite temporal de três anos.
+2 - Os trabalhadores da EGREP, E. P. E., podem exercer funções em órgãos ou serviços abrangidos pelo âmbito de aplicação da Lei n.º 12-A/2008, de 27 de Fevereiro, com utilização da modalidade adequada de constituição da relação jurídica de emprego público, por acordo de cedência de interesse público, nos termos daquela lei.
 
-3 - Os trabalhadores do quadro da EGREP, E. P. E., podem ser chamados a desempenhar funções no Estado, em institutos públicos ou em autarquias locais, bem como em empresas públicas, em regime de requisição ou de comissão de serviço, com garantia do seu lugar de origem e dos direitos nele adquiridos, considerando-se como prestado na EGREP, E. P. E., todo o tempo em que desempenhem funções naquelas entidades.
+3 - Os trabalhadores da EGREP, E. P. E., podem ainda exercer, em comissão de serviço, funções de carácter específico em outras empresas públicas, mantendo todos os direitos inerentes ao seu estatuto profissional de origem, incluindo os benefícios de reforma e sobrevivência, considerando-se todo o período da comissão como serviço prestado na empresa de origem.
+
+4 - Os trabalhadores referidos nos n.os 2 e 3 podem optar pela retribuição base de origem.
+
+5 - A retribuição e demais encargos dos trabalhadores em comissão de serviço são da responsabilidade da entidade onde se encontrem a exercer funções.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 242/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2008-443897), em vigor a partir de 2008-12-19
