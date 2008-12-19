@@ -1,0 +1,3 @@
+###### Artigo 7.º
+
+Por ocasião do cumprimento das formalidades aduaneiras requeridas para a colocação em livre prática na Comunidade do produto a que se refere o atestado de equivalência ou o extracto, o original e as duas cópias são apresentados às autoridades aduaneiras que os visam em conformidade e conservam o original. Uma das cópias é enviada pelas autoridades aduaneiras à autoridade competente referida no artigo 21.º do Regulamento (CE) n.º 1850/2006 do Estado-Membro onde o produto é colocado em livre prática. A segunda cópia é entregue ao importador que a deve conservar durante pelo menos três anos.
