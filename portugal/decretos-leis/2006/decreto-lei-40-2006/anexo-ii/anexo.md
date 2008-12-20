@@ -25,3 +25,5 @@ vii) Registadores de parâmetros de voo;
 e) Verificação da conformidade do estado da aeronave e do respectivo equipamento (incluindo danos e reparações) com as normas do anexo n.º 8 da ICAO.
 
 2 - Após a inspecção de placa, deve ser elaborado um relatório dessa inspecção que inclua a informação geral referida supra, uma lista das verificações efectuadas, com indicação de qualquer deficiência que tenha sido observada em relação a cada uma delas ou, se necessário, de eventuais observações.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 239/2008 - Diário da República n.º 241/2008, Série I de 2008-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2008-444196), em vigor a partir de 2008-12-20

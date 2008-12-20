@@ -26,8 +26,18 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — 1 - A inspecção na plataforma de placa deve abranger total ou parcialmente os seguintes aspectos, em função do tempo disponível:](anexo-ii/anexo.md)
 
 ## Anexo III — (ver modelo no documento original)
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 239/2008 - Diário da República n.º 241/2008, Série I de 2008-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2008-444196), em vigor a partir de 2008-12-20
+
+[Anexo IV — Manual de procedimentos CE para as inspecções de placa (SAFA) - Elementos centrais](anexo-iv/anexo.md)
+
+[Anexo V — Relatório da inspecção de placa](anexo-v/anexo.md)
+
+[Anexo VI — Formulário do certificado de inspecção de placa](anexo-vi/anexo.md)

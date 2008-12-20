@@ -16,12 +16,14 @@ e) A existência de dúvidas decorrentes das informações recolhidas nos termos
 
 3 - Sem prejuízo do disposto no número anterior, o INAC pode, sempre que o considere necessário e de forma não discriminatória, realizar inspecções de placa relativas à segurança operacional das aeronaves de países terceiros que utilizem aeroportos nacionais, desde que isso não implique violação do direito comunitário e internacional.
 
-4 - A inspecção de placa deve ser realizada nos termos do anexo II do presente decreto-lei e que dele faz parte integrante.
+4 - A inspecção de placa deve ser realizada nos termos do anexo iv do presente decreto-lei, do qual faz parte integrante.
 
-5 - O formulário de relatório de inspecção de placa é o constante do anexo III do presente decreto-lei e que dele faz parte integrante.
+5 - Os formulários de relatório de inspecção de placa são os constantes do anexo v do presente decreto-lei, do qual faz parte integrante.
 
-6 - Após a conclusão da inspecção de placa, o comandante da aeronave, ou o representante do operador, é informado pelo INAC dos resultados da mesma.
+6 - Após a conclusão da inspecção de placa, é preenchido o formulário do certificado de inspecção de placa constante do anexo vi do presente decreto-lei, do qual faz parte integrante, que é entregue ao comandante da aeronave, ou na sua ausência a um membro da tripulação de voo, ou ao mais alto representante do operador, sendo posteriormente informado pelo INAC, I. P., dos resultados da mesma.
 
 7 - Caso sejam detectadas deficiências significativas, o relatório é enviado ao operador da aeronave e às autoridades competentes responsáveis.
 
 8 - Ao realizar uma inspecção de placa ao abrigo do presente decreto-lei, o INAC envida todos os esforços para evitar um atraso excessivo da aeronave inspeccionada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2008 - Diário da República n.º 241/2008, Série I de 2008-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2008-444196), em vigor a partir de 2008-12-20
