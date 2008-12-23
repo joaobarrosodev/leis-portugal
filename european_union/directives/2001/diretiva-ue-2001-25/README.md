@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-03-29 | DIRECTIVA 2002/84/CE e mais 2 atos |
 | 2005-10-20 | DIRECTIVA 2005/45/CE |
 | 2007-10-20 | leis-portugal (ato por identificar) |
+| 2008-12-23 | leis-portugal (ato por identificar) |
