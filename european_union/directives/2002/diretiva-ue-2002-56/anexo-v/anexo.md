@@ -1,4 +1,4 @@
-### QUADRO DE CORRESPONDÊNCIA
+## ANEXO V
 
 | Directiva 66/403/CEE | Presente directiva |
 | --- | --- |
@@ -55,7 +55,7 @@
 | Artigo 20.ºA, n.º 2, alínea i) | Artigo 27.º, n.º 2, alínea a) |
 | Artigo 20.ºA, n.º 2, alínea ii) | Artigo 27.º, n.º 2, alínea b) |
 | Artigo 21.º | — |
-| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0012) |
+| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0012) |
 | — | Artigo 29.º |
 | — | Artigo 30.º |
 | — | Artigo 31.º |

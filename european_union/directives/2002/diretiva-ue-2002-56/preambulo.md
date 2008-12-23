@@ -8,17 +8,17 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0001)),
 
 Após consulta ao Comité Económico e Social,
 
-(1) A Directiva 66/403/CEE do Conselho, de 14 de Junho de 1966, relativa à comercialização de batatas de semente ([^2^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
+(1) A Directiva 66/403/CEE do Conselho, de 14 de Junho de 1966, relativa à comercialização de batatas de semente ([^2^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
 
 (2) A produção de batatas ocupa um lugar importante na agricultura da Comunidade.
 
 (3) Na cultura de batatas os resultados satisfatórios dependem em larga medida da utilização de batatas de semente adequadas.
 
-(4) Será obtida na Comunidade maior produtividade através da aplicação pelos Estados-Membros de regras unificadas e tão rigorosas quanto possível no que respeita à escolha das variedades admitidas na comercialização, nomeadamente em relação com o seu valor sanitário, pelo que é estabelecido um catálogo comum das variedades das espécies de plantas agrícolas pela Directiva 2002/53/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0004)).
+(4) Será obtida na Comunidade maior produtividade através da aplicação pelos Estados-Membros de regras unificadas e tão rigorosas quanto possível no que respeita à escolha das variedades admitidas na comercialização, nomeadamente em relação com o seu valor sanitário, pelo que é estabelecido um catálogo comum das variedades das espécies de plantas agrícolas pela Directiva 2002/53/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0004)).
 
 (5) É conveniente estabelecer em relação à Comunidade um sistema de certificação unificado baseado nas experiências adquiridas através da aplicação dos sistemas dos Estados-Membros e da Comissão Económica das Nações Unidas para a Europa. No âmbito da consolidação do mercado interno, é conveniente que o sistema comunitário seja aplicável à produção, tendo em vista a comercialização, e à comercialização dentro da Comunidade, sem possibilidade de derrogação unilateral por parte dos Estados-Membros susceptível de restringir a livre circulação de sementes na Comunidade.
 
@@ -52,7 +52,7 @@ Após consulta ao Comité Económico e Social,
 
 (20) É conveniente a organização de experiências temporárias para procurar melhores soluções para substituir certas disposições da presente directiva.
 
-(21) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/16f05ed5-c55d-4e8b-b232-026b47b5c21f.0018.03/DOC_1#E0005)).
+(21) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/d9ad6271-cde6-4c9e-9eac-9f0532135497.0018.03/DOC_1#E0005)).
 
 (22) A presente directiva não deve prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição das directivas que figuram na parte B do anexo IV,
 

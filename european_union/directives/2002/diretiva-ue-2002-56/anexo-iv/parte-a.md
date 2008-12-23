@@ -1,4 +1,4 @@
-### (referida no artigo 29.º)
+### PARTE A
 
 Directiva 66/403/CEE (JO 125 de 11.7.1966, p. 2320/66)
 
