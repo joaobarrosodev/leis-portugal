@@ -30,7 +30,7 @@
 
 [Artigo 14º](artigo-0014.md)
 
-[Artigo 15º](artigo-0015.md)
+[Artigo 15.º](artigo-0015.md)
 
 [Artigo 16º](artigo-0016.md)
 
@@ -132,14 +132,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0001)) JO nº C 201 de 23. 8. 1977, p. 2.
+> ([^1^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#src.E0001)) JO nº C 201 de 23. 8. 1977, p. 2.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0002)) JO nº C 163 de 11. 7. 1977, p. 28.
+> ([^2^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#src.E0002)) JO nº C 163 de 11. 7. 1977, p. 28.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0003)) JO nº C 152 de 29. 6. 1977, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#src.E0003)) JO nº C 152 de 29. 6. 1977, p. 3.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0004)) JO nº C 112 de 20. 12. 1973, p. 40.
+> ([^4^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#src.E0004)) JO nº C 112 de 20. 12. 1973, p. 40.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0005)) JO nº C 139 de 13. 6. 1977, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^5^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#src.E0005)) JO nº C 139 de 13. 6. 1977, p. 1.

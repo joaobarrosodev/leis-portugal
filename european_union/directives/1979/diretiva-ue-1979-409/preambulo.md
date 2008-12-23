@@ -8,13 +8,13 @@ O Conselho das Comunidades Europeias,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 235º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#E0003)),
 
-Considerando que a Declaração do Conselho, de 22 de Novembro de 1973, relativa a um programa de acção das Comunidades Europeias em matéria de ambiente ([^4^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0004)), prevê acções específicas destinadas a garantir a protecção das aves, completadas pela Resolução do Conselho das Comunidadas Europeias e dos representantes dos governos dos Estados-membros, reunidos no Conselho, de 17 de Maio de 1977, respeitante à prossecução e à realização de uma política e de um programa de acção das Comunidades Europeias em matéria de ambiente ([^5^](http://publications.europa.eu/resource/cellar/c610c54a-1c1d-426f-acb1-a7be672bf8dc.0017.03/DOC_1#E0005));
+Considerando que a Declaração do Conselho, de 22 de Novembro de 1973, relativa a um programa de acção das Comunidades Europeias em matéria de ambiente ([^4^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#E0004)), prevê acções específicas destinadas a garantir a protecção das aves, completadas pela Resolução do Conselho das Comunidadas Europeias e dos representantes dos governos dos Estados-membros, reunidos no Conselho, de 17 de Maio de 1977, respeitante à prossecução e à realização de uma política e de um programa de acção das Comunidades Europeias em matéria de ambiente ([^5^](http://publications.europa.eu/resource/cellar/11b274ff-734f-4ec3-bd0d-39a1d8da006c.0018.03/DOC_1#E0005));
 
 Considerando que, no território europeu dos Estados-membros, um grande número de espécies de aves que vivem naturalmente no estado selvagem sofre uma regressão populacional muito rápida em alguns casos, e que essa regressão constitui um risco sério para a conservação do meio natural, nomeadamente devido às ameaças que faz pesar sobre os equilíbrios biológicos;
 
