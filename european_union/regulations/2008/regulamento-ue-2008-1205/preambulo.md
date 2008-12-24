@@ -2,15 +2,13 @@ de 3 de Dezembro de 2008
 
 que estabelece as modalidades de aplicação da Directiva 2007/2/CE do Parlamento Europeu e do Conselho em matéria de metadados
 
-(Texto relevante para efeitos do EEE)
+[**►C1**](http://publications.europa.eu/resource/celex/32008R1205R%2802%29) —————**◄**
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de Março de 2007, que estabelece uma infra-estrutura de informação geográfica na Comunidade Europeia (INSPIRE) [([^1])](http://publications.europa.eu/resource/cellar/33641cfc-da0e-4d57-8108-a88b7a89862d.0018.03/DOC_1#ntr1-L_2008326PT.01001201-E0001), nomeadamente o n.º 4 do artigo 5.º,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de Março de 2007, que estabelece uma infra-estrutura de informação geográfica na Comunidade Europeia (INSPIRE) ([^1^](http://publications.europa.eu/resource/cellar/547976e9-073d-4a2a-b834-a435cd0fb5e0.0018.03/DOC_1#E0001)), nomeadamente o n.º 4 do artigo 5.º,
 
 (1) A Directiva 2007/2/CE estabelece regras gerais para a criação da Infra-Estrutura de Informação Geográfica na Comunidade Europeia. Dado que, para o bom funcionamento dessa infra-estrutura, é necessário que o utilizador possa encontrar conjuntos e serviços de dados geográficos e determinar se, e para que fins, estes podem ser utilizados, os Estados-Membros devem apresentar descrições desses conjuntos e serviços de dados geográficos sob a forma de metadados. Uma vez que esses metadados devem ser compatíveis e utilizáveis num contexto comunitário e transfronteiriço, é necessário estabelecer regras aplicáveis aos metadados utilizados para descrever os conjuntos e serviços de dados geográficos correspondentes aos temas enumerados nos anexos I, II e III da Directiva 2007/2/CE.
 

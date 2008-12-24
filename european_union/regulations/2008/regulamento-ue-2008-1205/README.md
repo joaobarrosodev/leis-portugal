@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-04 | Regulamento (CE) n. o 1205/2008 da Comissão, de 3 de Dezembro de 2008 |
+| 2008-12-24 | leis-portugal (ato por identificar) |
