@@ -1,6 +1,6 @@
-###### Artigo 9.° — Sistemas de gestão da segurança
+###### Artigo 9.º — Sistemas de gestão da segurança
 
-1. Os gestores das infra-estruturas e as empresas ferroviárias devem criar os seus sistemas de gestão da segurança para garantir que o sistema ferroviário possa, pelo menos, atingir os OCS e esteja em conformidade com as normas de segurança nacionais descritas no artigo 8.° e no anexo II e com os requisitos de segurança enunciados nas ETI, e que sejam aplicadas as partes pertinentes dos MCS.
+1. Os gestores das infra-estruturas e as empresas ferroviárias devem criar os seus sistemas de gestão da segurança para garantir que o sistema ferroviário possa, pelo menos, atingir os OCS e esteja em conformidade com as normas de segurança nacionais descritas no artigo 8.º e no anexo II e com os requisitos de segurança enunciados nas ETI, e que sejam aplicadas as partes pertinentes dos MCS.
 
 2. O sistema de gestão da segurança deve satisfazer os requisitos e incluir os elementos previstos no anexo III, adaptados ao carácter, dimensão e outras características da actividade desenvolvida. Deve garantir o controlo de todos os riscos associados à actividade do gestor da infra-estrutura ou da empresa ferroviária, incluindo a prestação de serviços de manutenção, o fornecimento de material e o recurso a contratantes. Sem prejuízo das regras nacionais e internacionais vigentes em matéria de responsabilidade, o sistema de gestão da segurança terá igualmente em conta, sempre que oportuno e razoável, os riscos decorrentes das actividades de outras partes.
 

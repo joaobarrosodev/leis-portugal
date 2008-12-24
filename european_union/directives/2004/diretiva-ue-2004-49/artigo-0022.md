@@ -1,6 +1,6 @@
-###### Artigo 22.° — Procedimento de inquérito
+###### Artigo 22.º — Procedimento de inquérito
 
-1. Os acidentes ou incidentes a que se refere o artigo 19.° devem ser objecto de inquérito por parte do organismo responsável pelos inquéritos do Estado-Membro em que tiverem ocorrido. Caso não seja possível determinar em que Estado-Membro ocorreram ou caso tenham ocorrido numa instalação situada na fronteira ou junto da fronteira entre dois Estados-Membros, os organismos competentes deliberarão qual deles realizará o inquérito ou decidirão que este seja efectuado em cooperação. No primeiro caso, o outro organismo poderá participar no inquérito e partilhar plenamente os seus resultados.
+1. Os acidentes ou incidentes a que se refere o artigo 19.º devem ser objecto de inquérito por parte do organismo responsável pelos inquéritos do Estado-Membro em que tiverem ocorrido. Caso não seja possível determinar em que Estado-Membro ocorreram ou caso tenham ocorrido numa instalação situada na fronteira ou junto da fronteira entre dois Estados-Membros, os organismos competentes deliberarão qual deles realizará o inquérito ou decidirão que este seja efectuado em cooperação. No primeiro caso, o outro organismo poderá participar no inquérito e partilhar plenamente os seus resultados.
 
 Os organismos responsáveis pelos inquéritos de outro Estado-Membro devem ser convidados a tomar parte no inquérito sempre que uma empresa ferroviária estabelecida ou licenciada nesse Estado-Membro esteja envolvida no acidente ou incidente.
 

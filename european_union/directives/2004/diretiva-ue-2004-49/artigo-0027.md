@@ -1,11 +1,11 @@
-###### Artigo 27.° — Procedimento de comité
+###### Artigo 27.º — Procedimento de comité
 
-1. A Comissão é assistida pelo comité instituído no artigo 21.° da Directiva 96/48/CE.
+1. A Comissão é assistida pelo comité instituído no artigo 21.º da Directiva 96/48/CE.
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.° e 7.° da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.°
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 
-O prazo previsto no n.° 6 do artigo 5.° da Decisão 1999/468/CE é de três meses.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-3. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.° e 7.° da Decisão 1999/468/CE, tendo em conta o disposto no seu artigo 8.°
+2-A. Sempre que se faça referência ao presente número, são aplicáveis os n.ºs 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
-4. O comité aprovará o seu regulamento interno.
+3. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo em conta o disposto no seu artigo 8.º

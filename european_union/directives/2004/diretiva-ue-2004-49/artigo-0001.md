@@ -1,4 +1,4 @@
-###### Artigo 1.° — Objectivo
+###### Artigo 1.º — Objectivo
 
 A presente directiva visa garantir a promoção e o reforço da segurança dos caminhos-de-ferro comunitários e melhorar o acesso ao mercado da prestação dos serviços ferroviários mediante:
 

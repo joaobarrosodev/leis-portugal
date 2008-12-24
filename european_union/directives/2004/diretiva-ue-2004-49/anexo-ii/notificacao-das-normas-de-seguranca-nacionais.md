@@ -1,12 +1,10 @@
-## ANEXO II — NOTIFICAÇÃO DAS NORMAS DE SEGURANÇA NACIONAIS
+### NOTIFICAÇÃO DAS NORMAS DE SEGURANÇA NACIONAIS
 
-As normas de segurança nacionais a notificar à Comissão nos termos do artigo 8.° compreendem:
+As normas de segurança nacionais a notificar à Comissão nos termos do artigo 8.º compreendem:
 
 1. Normas relativas aos objectivos e métodos de segurança nacionais em vigor;
 
 2. Normas relativas aos requisitos aplicáveis aos sistemas de gestão da segurança e à certificação de segurança das empresas ferroviárias;
-
-3. Normas relativas aos requisitos para a autorização de colocação em serviço e para a manutenção de material circulante novo ou substancialmente alterado que ainda não se encontre abrangido por uma ETI. A notificação deve incluir as normas respeitantes ao intercâmbio de material circulante entre empresas ferroviárias, aos sistemas de registo e aos requisitos aplicáveis aos procedimentos de ensaio;
 
 4. Normas comuns de exploração da rede ferroviária que ainda não se encontrem abrangidas por ETI, incluindo normas respeitantes ao sistema de sinalização e de gestão do tráfego;
 

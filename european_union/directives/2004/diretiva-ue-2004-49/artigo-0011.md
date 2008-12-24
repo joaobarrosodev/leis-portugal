@@ -1,12 +1,10 @@
-###### Artigo 11.° — Autorização de segurança dos gestores de infra-estruturas
+###### Artigo 11.º — Autorização de segurança dos gestores de infra-estruturas
 
 1. Para ser autorizado a gerir e explorar uma infra-estrutura ferroviária, o gestor da infra-estrutura terá de obter uma autorização de segurança concedida pela autoridade responsável pela segurança do Estado-Membro em que se encontre estabelecido.
 
 A autorização de segurança deve incluir:
 
-a) Uma autorização que confirme a aceitação do sistema de gestão de segurança do gestor da infra-estrutura descrito no artigo 9.° e no anexo III;
-
-e
+a) Uma autorização que confirme a aceitação do sistema de gestão de segurança do gestor da infra-estrutura descrito no artigo 9.º e no anexo III;
 
 b) Uma autorização que confirme a aceitação das providências tomadas pelo gestor da infra-estrutura para cumprir os requisitos específicos necessários à segurança da concepção, manutenção e exploração da infra-estrutura ferroviária, incluindo, se aplicável, a manutenção e a exploração do sistema de controlo de tráfego e de sinalização.
 

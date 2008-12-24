@@ -1,4 +1,4 @@
-###### Artigo 25.° — Recomendações em matéria de segurança
+###### Artigo 25.º — Recomendações em matéria de segurança
 
 1. Uma recomendação em matéria de segurança formulada por um organismo responsável por um inquérito não deve dar lugar, em circunstância alguma, a uma presunção de culpa ou de responsabilidade por um acidente ou incidente.
 

@@ -1,4 +1,4 @@
-###### Artigo 20.° — Estatuto do inquérito
+###### Artigo 20.º — Estatuto do inquérito
 
 1. No âmbito dos respectivos sistemas jurídicos, os Estados-Membros devem definir um estatuto jurídico do inquérito que permita ao responsável pelo inquérito desempenhar as suas atribuições da forma mais eficiente e no prazo mais curto.
 

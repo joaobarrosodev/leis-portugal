@@ -1,4 +1,4 @@
-###### Artigo 33.° — Execução
+###### Artigo 33.º — Execução
 
 Os Estados-Membros devem pôr em vigor as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento à presente directiva até 30 de Abril de 2006 e informar imediatamente a Comissão desse facto.
 

@@ -1,10 +1,10 @@
-###### Artigo 3.° — Definições
+###### Artigo 3.º — Definições
 
 Para efeitos da presente directiva, entende-se por:
 
 a) «Sistema ferroviário», a totalidade dos subsistemas para os domínios de carácter estrutural e de carácter operacional definidos nas Directivas 96/48/CE e 2001/16/CE, bem como a gestão e a exploração do sistema no seu conjunto;
 
-b) «Gestor da infra-estrutura», qualquer organismo ou empresa responsável, em particular, pela instalação e manutenção de uma infra-estrutura ferroviária, ou de parte dela, conforme definido no artigo 3.° da Directiva 91/440/CEE, o que poderá igualmente incluir a gestão dos sistemas de controlo e segurança da infra-estrutura. As funções de gestor da infra-estrutura numa rede ou parte de uma rede podem ser confiadas a diversos organismos ou empresas;
+b) «Gestor da infra-estrutura», qualquer organismo ou empresa responsável, em particular, pela instalação e manutenção de uma infra-estrutura ferroviária, ou de parte dela, conforme definido no artigo 3.º da Directiva 91/440/CEE, o que poderá igualmente incluir a gestão dos sistemas de controlo e segurança da infra-estrutura. As funções de gestor da infra-estrutura numa rede ou parte de uma rede podem ser confiadas a diversos organismos ou empresas;
 
 c) «Empresa ferroviária», uma empresa ferroviária na acepção da Directiva 2001/14/CE e qualquer outra empresa pública ou privada cuja actividade consista em prestar serviços de transporte ferroviário de mercadorias e/ou passageiros, devendo a tracção ser obrigatoriamente garantida por essa empresa; estão igualmente incluídas as empresas que apenas efectuem a tracção;
 
@@ -36,4 +36,10 @@ p) «Agência», a Agência Ferroviária Europeia, agência comunitária para a 
 
 q) «Organismos notificados», os organismos responsáveis pela avaliação da conformidade ou da aptidão para utilização dos componentes de interoperabilidade ou pela instrução do processo de verificação CE dos subsistemas, conforme definidos nas Directivas 96/48/CE e 2001/16/CE;
 
-r) «Componentes de interoperabilidade», qualquer componente elementar, grupo de componentes, subconjunto ou conjunto completo de equipamentos incorporado ou destinado a ser incorporado num subsistema do qual dependa, directa ou indirectamente, a interoperabilidade do sistema ferroviário de alta velocidade ou convencional, em conformidade com a definição das Directivas 96/48/CE e 2001/16/CE. O conceito de «componente» abrange objectos tangíveis e intangíveis, como por exemplo o software.
+r) «Componentes de interoperabilidade», qualquer componente elementar, grupo de componentes, subconjunto ou conjunto completo de equipamentos incorporado ou destinado a ser incorporado num subsistema do qual dependa, directa ou indirectamente, a interoperabilidade do sistema ferroviário de alta velocidade ou convencional, em conformidade com a definição das Directivas 96/48/CE e 2001/16/CE. O conceito de «componente» abrange objectos tangíveis e intangíveis, como por exemplo o *software*;
+
+s) «Detentor», a pessoa ou entidade que explora um veículo enquanto meio de transporte, quer seja proprietário do veículo quer tenha o direito de o utilizar, e que está registada como tal no Registo de Matrícula Nacional (RMN) previsto no artigo 33.º da Directiva 2008/57/CE do Parlamento Europeu e do Conselho, de 17 de Junho de 2008, relativa à interoperabilidade do sistema ferroviário comunitário (reformulação) ([^15^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#E0015)) (a seguir designada «directiva relativa à interoperabilidade do sistema ferroviário»);
+
+t) «Entidade responsável pela manutenção», a entidade responsável pela manutenção de um veículo, registada como tal no RMN;
+
+u) «Veículo», um veículo ferroviário apto a circular com as suas próprias rodas em linhas férreas, com ou sem tracção. Um veículo é composto por um ou mais subsistemas ou partes de subsistemas estruturais e funcionais.

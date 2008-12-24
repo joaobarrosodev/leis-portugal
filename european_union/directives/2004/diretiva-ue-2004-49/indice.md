@@ -2,96 +2,186 @@
 
 [preambulo](preambulo.md)
 
-### CAPÍTULO I — DISPOSIÇÕES INTRODUTÓRIAS
+## CAPÍTULO I
 
-[Artigo 1.° — Objectivo](artigo-0001.md)
+### DISPOSIÇÕES INTRODUTÓRIAS
 
-[Artigo 2.° — Âmbito de aplicação](artigo-0002.md)
+[Artigo 1.º — Objectivo](artigo-0001.md)
 
-[Artigo 3.° — Definições](artigo-0003.md)
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
-### CAPÍTULO II — PROMOÇÃO E GESTÃO DA SEGURANÇA
+[Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 4.° — Promoção e reforço da segurança ferroviária](artigo-0004.md)
+## CAPÍTULO II
 
-[Artigo 5.° — Indicadores comuns de segurança](artigo-0005.md)
+### PROMOÇÃO E GESTÃO DA SEGURANÇA
 
-[Artigo 6.° — Métodos comuns de segurança](artigo-0006.md)
+[Artigo 4.º — Promoção e reforço da segurança ferroviária](artigo-0004.md)
 
-[Artigo 7.° — Objectivos comuns de segurança](artigo-0007.md)
+[Artigo 5.º — Indicadores comuns de segurança](artigo-0005.md)
 
-[Artigo 8.° — Normas de segurança nacionais](artigo-0008.md)
+[Artigo 6.º — Métodos comuns de segurança](artigo-0006.md)
 
-[Artigo 9.° — Sistemas de gestão da segurança](artigo-0009.md)
+[Artigo 7.º — Objectivos comuns de segurança](artigo-0007.md)
 
-### CAPÍTULO III — CERTIFICAÇÃO E AUTORIZAÇÃO DE SEGURANÇA
+[Artigo 8.º — Normas de segurança nacionais](artigo-0008.md)
 
-[Artigo 10.° — Certificados de segurança](artigo-0010.md)
+[Artigo 9.º — Sistemas de gestão da segurança](artigo-0009.md)
 
-[Artigo 11.° — Autorização de segurança dos gestores de infra-estruturas](artigo-0011.md)
+## CAPÍTULO III
 
-[Artigo 12.° — Requisitos aplicáveis aos pedidos de certificação de segurança e de autorização de segurança](artigo-0012.md)
+### CERTIFICAÇÃO E AUTORIZAÇÃO DE SEGURANÇA
 
-[Artigo 13.° — Acesso a estruturas de formação](artigo-0013.md)
+[Artigo 10.º — Certificados de segurança](artigo-0010.md)
 
-[Artigo 14.° — Colocação em serviço de material circulante em utilização](artigo-0014.md)
+[Artigo 11.º — Autorização de segurança dos gestores de infra-estruturas](artigo-0011.md)
 
-[Artigo 15.° — Harmonização dos certificados de segurança](artigo-0015.md)
+[Artigo 12.º — Requisitos aplicáveis aos pedidos de certificação de segurança e de autorização de segurança](artigo-0012.md)
 
-### CAPÍTULO IV — AUTORIDADE RESPONSÁVEL PELA SEGURANÇA
+[Artigo 13.º — Acesso a estruturas de formação](artigo-0013.md)
 
-[Artigo 16.° — Competências](artigo-0016.md)
+[Artigo 14.º-A — Manutenção de veículos](artigo-0014-a.md)
 
-[Artigo 17.° — Princípios de tomada de decisões](artigo-0017.md)
+[Artigo 15.º — Harmonização dos certificados de segurança](artigo-0015.md)
 
-[Artigo 18.° — Relatório anual](artigo-0018.md)
+## CAPÍTULO IV
 
-### CAPÍTULO V — INQUÉRITOS SOBRE ACIDENTES E INCIDENTES
+### AUTORIDADE RESPONSÁVEL PELA SEGURANÇA
 
-[Artigo 19.° — Obrigação de investigar](artigo-0019.md)
+[Artigo 16.º — Competências](artigo-0016.md)
 
-[Artigo 20.° — Estatuto do inquérito](artigo-0020.md)
+[Artigo 17.º — Princípios de tomada de decisões](artigo-0017.md)
 
-[Artigo 21.° — Organismo responsável pelos inquéritos](artigo-0021.md)
+[Artigo 18.º — Relatório anual](artigo-0018.md)
 
-[Artigo 22.° — Procedimento de inquérito](artigo-0022.md)
+## CAPÍTULO V
 
-[Artigo 23.° — Relatórios](artigo-0023.md)
+### INQUÉRITOS SOBRE ACIDENTES E INCIDENTES
 
-[Artigo 24.° — Informações a comunicar à Agência](artigo-0024.md)
+[Artigo 19.º — Obrigação de investigar](artigo-0019.md)
 
-[Artigo 25.° — Recomendações em matéria de segurança](artigo-0025.md)
+[Artigo 20.º — Estatuto do inquérito](artigo-0020.md)
 
-### CAPÍTULO VI — COMPETÊNCIAS DE EXECUÇÃO
+[Artigo 21.º — Organismo responsável pelos inquéritos](artigo-0021.md)
 
-[Artigo 26.° — Adaptação dos anexos](artigo-0026.md)
+[Artigo 22.º — Procedimento de inquérito](artigo-0022.md)
 
-[Artigo 27.° — Procedimento de comité](artigo-0027.md)
+[Artigo 23.º — Relatórios](artigo-0023.md)
 
-[Artigo 28.° — Medidas de execução](artigo-0028.md)
+[Artigo 24.º — Informações a comunicar à Agência](artigo-0024.md)
 
-### CAPÍTULO VII — DISPOSIÇÕES GERAIS E FINAIS
+[Artigo 25.º — Recomendações em matéria de segurança](artigo-0025.md)
 
-[Artigo 29.° — Alterações à Directiva 95/18/CE](artigo-0029.md)
+## CAPÍTULO VI
 
-[Artigo 30.° — Alterações à Directiva 2001/14/CE](artigo-0030.md)
+### COMPETÊNCIAS DE EXECUÇÃO
 
-[Artigo 31.° — Relatório e outras acções comunitárias](artigo-0031.md)
+[Artigo 26.º — Adaptação dos anexos](artigo-0026.md)
 
-[Artigo 32.° — Sanções](artigo-0032.md)
+[Artigo 27.º — Procedimento de comité](artigo-0027.md)
 
-[Artigo 33.° — Execução](artigo-0033.md)
+[Artigo 28.º — Medidas de execução](artigo-0028.md)
 
-[Artigo 34.° — Entrada em vigor](artigo-0034.md)
+## CAPÍTULO VII
 
-[Artigo 35.° — Destinatários](artigo-0035.md)
+### DISPOSIÇÕES GERAIS E FINAIS
 
-[ANEXO I — INDICADORES COMUNS DE SEGURANÇA](anexo-i/anexo.md)
+[Artigo 29.º — Alterações à Directiva 95/18/CE](artigo-0029.md)
 
-[ANEXO II — NOTIFICAÇÃO DAS NORMAS DE SEGURANÇA NACIONAIS](anexo-ii/anexo.md)
+[Artigo 30.º — Alterações à Directiva 2001/14/CE](artigo-0030.md)
 
-[ANEXO III — SISTEMAS DE GESTÃO DE SEGURANÇA](anexo-iii/anexo.md)
+[Artigo 31.º — Relatório e outras acções comunitárias](artigo-0031.md)
 
-[ANEXO IV — DECLARAÇÕES RELATIVAS À PARTE DO CERTIFICADO DE SEGURANÇA RESPEITANTE À REDE](anexo-iv/anexo.md)
+[Artigo 32.º — Sanções](artigo-0032.md)
 
-[ANEXO V — CONTEÚDO PRINCIPAL DO RELATÓRIO DE INQUÉRITO SOBRE ACIDENTES E INCIDENTES](anexo-v/anexo.md)
+[Artigo 33.º — Execução](artigo-0033.md)
+
+[Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Artigo 35.º — Destinatários](artigo-0035.md)
+
+## ANEXO I
+
+[INDICADORES COMUNS DE SEGURANÇA](anexo-i/indicadores-comuns-de-seguranca.md)
+
+[1. Indicadores relativos a acidentes](anexo-i/1-indicadores-relativos-a-acidentes.md)
+
+[2. Indicadores relativos a incidentes e casos de quase acidente](anexo-i/2-indicadores-relativos-a-incidentes-e-casos-de-quase-aciden.md)
+
+[3. Indicadores relativos às consequências dos acidentes](anexo-i/3-indicadores-relativos-as-consequencias-dos-acidentes.md)
+
+[4. Indicadores relativos à segurança técnica da infra-estrutura e à sua implementação](anexo-i/4-indicadores-relativos-a-seguranca-tecnica-da-infra-estrutu.md)
+
+[5. Indicadores relativos à gestão da segurança](anexo-i/5-indicadores-relativos-a-gestao-da-seguranca.md)
+
+[6. Definições](anexo-i/6-definicoes.md)
+
+## ANEXO II
+
+[NOTIFICAÇÃO DAS NORMAS DE SEGURANÇA NACIONAIS](anexo-ii/notificacao-das-normas-de-seguranca-nacionais.md)
+
+## ANEXO III
+
+### SISTEMAS DE GESTÃO DE SEGURANÇA
+
+[1. Requisitos aplicáveis ao sistema de gestão da segurança](anexo-iii/1-requisitos-aplicaveis-ao-sistema-de-gestao-da-seguranca.md)
+
+[2. Elementos fundamentais do sistema de gestão da segurança](anexo-iii/2-elementos-fundamentais-do-sistema-de-gestao-da-seguranca.md)
+
+## ANEXO IV
+
+[DECLARAÇÕES RELATIVAS À PARTE DO CERTIFICADO DE SEGURANÇA RESPEITANTE À REDE](anexo-iv/declaracoes-relativas-a-parte-do-certificado-de-seguranca-re.md)
+
+## ANEXO V
+
+### CONTEÚDO PRINCIPAL DO RELATÓRIO DE INQUÉRITO SOBRE ACIDENTES E INCIDENTES
+
+[1. Resumo](anexo-v/1-resumo.md)
+
+[2. Factos imediatos relacionados com a ocorrência](anexo-v/2-factos-imediatos-relacionados-com-a-ocorrencia.md)
+
+[3. Registo dos inquéritos](anexo-v/3-registo-dos-inqueritos.md)
+
+[4. Análise e conclusões](anexo-v/4-analise-e-conclusoes.md)
+
+[5. Medidas adoptadas](anexo-v/5-medidas-adoptadas.md)
+
+[6. Recomendações](anexo-v/6-recomendacoes.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0001)) JO C 126 E de 28.5.2002, p. 332.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0002)) JO C 61 de 14.3.2003, p. 131.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0003)) JO C 66 de 19.3.2003, p. 5.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Janeiro de 2003 (JO C 38 E de 12.2.2004, p. 92), posição comum do Conselho de 26 de Junho de 2003 (JO C 270 E de 11.11.2003, p. 25) e posição do Parlamento Europeu de 23 de Outubro de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 22 de Abril de 2004 e decisão do Conselho de 26 de Abril de 2004.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0005)) JO L 237 de 24.8.1991, p. 25. Directiva alterada pela Directiva 2001/12/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 1).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0006)) JO L 143 de 27.6.1995, p. 70. Directiva alterada pela Directiva 2001/13/CE do Parlamento Europeu e do Conselho (JO L 75 de 15.3.2001, p. 26).
+
+> ([^7^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0007)) JO L 75 de 15.3.2001, p. 29. Directiva alterada pela Decisão 2002/844/CE da Comissão (JO L 289 de 26.10.2002, p. 30).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0008)) JO L 235 de 17.9.1996, p. 6.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0009)) JO L 110 de 20.4.2001, p. 1.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0010)) Ver página 3 do presente Jornal Oficial.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0011)) JO L 183 de 29.6.1989, p. 1.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0012)) JO L 235 de 17.9.1996, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2003/29/CE da Comissão (JO L 90 de 8.4.2003, p. 47).
+
+> ([^13^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0013)) Decisão 98/500/CE da Comissão, de 20 de Maio de 1998, relativa à criação de Comités de Diálogo Sectorial para promover o diálogo entre os parceiros sociais a nível europeu (JO L 225 de 12.8.1998, p. 27).
+
+> ([^14^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0014)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+
+> ([^15^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0015)) JO L 191 de 18.7.2008, p. 1.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0016)) JO L 237 de 24.8.1991, p. 25.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0017)) JO L 164 de 30.4.2004, p. 164.».
+
+> ([^18^](http://publications.europa.eu/resource/cellar/377081a1-912e-42cf-9e0b-a30660a03272.0018.03/DOC_1#src.E0018)) JO L 14 de 21.1.2003, p. 1.
