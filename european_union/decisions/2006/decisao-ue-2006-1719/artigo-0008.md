@@ -1,4 +1,6 @@
-###### Artigo 8.º — Execução do programa
+###### Artigo 8.º
+
+Execução do programa
 
 1. A Comissão garantirá que as acções abrangidas pelo presente programa sejam executadas nos termos do anexo.
 
@@ -10,11 +12,9 @@
 
 5. A Comissão e os países participantes assegurarão que as acções apoiadas pelo programa sejam devidamente publicitadas.
 
-6. Os países participantes:
-
 a) Tomarão, a nível nacional, as medidas necessárias para assegurar o bom funcionamento do programa, envolvendo as partes interessadas nas várias questões suscitadas pela temática juvenil, de acordo com as práticas nacionais;
 
-b) Criarão ou designarão e garantirão o acompanhamento das agências nacionais competentes para executar as acções do programa a nível nacional, nos termos da alínea c) do n.º 2 do artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002 e de acordo com os seguintes critérios: i) O organismo criado ou designado como agência nacional deve ser dotado de personalidade jurídica ou fazer parte de uma organização com personalidade jurídica (e reger-se pela lei do país participante). Os ministérios não podem ser designados como agências nacionais; ii) O organismo deve dispor de pessoal em número suficiente e dotado das aptidões adequadas para trabalhar num ambiente de cooperação internacional, de uma infra-estrutura adequada e de um ambiente administrativo que lhe permita evitar conflitos de interesses; iii) O organismo deve ter capacidade para aplicar as regras de gestão de fundos e as condições contratuais estabelecidas a nível comunitário; iv) O organismo deve dar garantias financeiras suficientes (de preferência, vindas de uma autoridade pública) e possuir uma capacidade de gestão consentânea com o volume dos fundos comunitários que lhe competirá gerir;
+b) Criarão ou designarão e garantirão o acompanhamento das agências nacionais competentes para executar as acções do programa a nível nacional, nos termos da alínea c) do n.º 2 do artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002 e de acordo com os seguintes critérios:
 
 i) O organismo criado ou designado como agência nacional deve ser dotado de personalidade jurídica ou fazer parte de uma organização com personalidade jurídica (e reger-se pela lei do país participante). Os ministérios não podem ser designados como agências nacionais;
 
@@ -26,7 +26,7 @@ iv) O organismo deve dar garantias financeiras suficientes (de preferência, vin
 
 c) Assumirão a responsabilidade pela boa gestão das dotações que sejam transferidas para as agências nacionais referidas na alínea b), com vista à concessão de subvenções a projectos e, nomeadamente, pela observância, por parte das agências nacionais, dos princípios da transparência, igualdade de tratamento e não acumulação com outros fundos comunitários, bem como pelo cumprimento da obrigação de recuperar os fundos eventualmente devidos pelos beneficiários;
 
-d) Tomarão as medidas necessárias para assegurar as auditorias adequadas e a fiscalização financeira das agências nacionais referidas na alínea b) e, nomeadamente: i) Fornecerão à Comissão, antes do início da actividade da agência nacional, as garantias necessárias quanto à existência, pertinência e aplicação dos procedimentos adequados, dos sistemas de controlo e contabilidade e dos procedimentos aplicáveis em matéria de contratos públicos e concessão de subvenções, em conformidade com as regras da boa gestão financeira; ii) Darão à Comissão, no termo de cada exercício orçamental, garantias de fiabilidade dos sistemas financeiros e dos procedimentos das agências nacionais, bem como do rigor das suas contas; iii) Assumirão a responsabilidade pelos fundos eventualmente não recuperados, em caso de irregularidade, negligência ou fraude imputável às agências nacionais referidas na alínea b) que leve a Comissão a ter de recuperar os fundos junto da agência nacional.
+d) Tomarão as medidas necessárias para assegurar as auditorias adequadas e a fiscalização financeira das agências nacionais referidas na alínea b) e, nomeadamente:
 
 i) Fornecerão à Comissão, antes do início da actividade da agência nacional, as garantias necessárias quanto à existência, pertinência e aplicação dos procedimentos adequados, dos sistemas de controlo e contabilidade e dos procedimentos aplicáveis em matéria de contratos públicos e concessão de subvenções, em conformidade com as regras da boa gestão financeira;
 

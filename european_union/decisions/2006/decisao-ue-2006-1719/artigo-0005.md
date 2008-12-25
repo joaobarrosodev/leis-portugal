@@ -1,6 +1,6 @@
-###### Artigo 5.º — Participação no programa
+###### Artigo 5.º
 
-1. O programa está aberto à participação dos seguintes países, a seguir designados países participantes:«»
+Participação no programa
 
 a) Os Estados-Membros;
 

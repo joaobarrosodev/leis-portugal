@@ -1,6 +1,6 @@
-###### Artigo 2.º — Objectivos gerais do programa
+###### Artigo 2.º
 
-1. O programa terá como objectivos gerais:
+Objectivos gerais do programa
 
 a) Promover a cidadania activa dos jovens, em geral, e a sua cidadania europeia, em particular;
 

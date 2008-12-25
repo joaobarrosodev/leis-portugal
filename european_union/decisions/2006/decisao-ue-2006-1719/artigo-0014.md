@@ -1,4 +1,6 @@
-###### Artigo 14.º — Disposições financeiras relativas aos beneficiários
+###### Artigo 14.º
+
+Disposições financeiras relativas aos beneficiários
 
 1. Tanto pessoas colectivas como singulares podem receber subvenções ao abrigo do programa.
 
@@ -8,7 +10,7 @@
 
 4. Os acordos respeitantes a acções subvencionadas deverão ser assinados no prazo de dois meses a contar da concessão das subvenções.
 
-5. As subvenções de funcionamento concedidas no âmbito do programa a organismos que prossigam um fim de interesse geral europeu, definidos no artigo 162.º do Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^12])](http://publications.europa.eu/resource/cellar/e17032b8-236d-4c95-93c4-9cf116057e71.0017.03/DOC_1#ntr12-L_2006327PT.01003001-E0012), não terão, em caso de renovação, natureza degressiva, conforme previsto no n.º 2 do artigo 113.º do Regulamento (CE, Euratom) n.º 1605/2002.
+5. As subvenções de funcionamento concedidas no âmbito do programa a organismos que prossigam um fim de interesse geral europeu, definidos no artigo 162.º do Regulamento (CE, Euratom) n.º 2342/2002 da Comissão, de 23 de Dezembro de 2002, que estabelece as normas de execução do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^12^](http://publications.europa.eu/resource/cellar/47e64135-5aeb-4dce-b375-1a64c01b6662.0019.03/DOC_1#E0012)), não terão, em caso de renovação, natureza degressiva, conforme previsto no n.º 2 do artigo 113.º do Regulamento (CE, Euratom) n.º 1605/2002.
 
 6. A Comissão pode, ao abrigo da alínea c) do n.º 2 do artigo 54.º do Regulamento (CE, Euratom) n.º 1605/2002, confiar tarefas de poder público e, nomeadamente, tarefas de execução orçamental às estruturas referidas no n.º 2 do artigo 8.º da presente decisão.
 

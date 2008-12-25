@@ -1,6 +1,6 @@
-###### Artigo 10.º — Medidas de execução
+###### Artigo 10.º
 
-1. As medidas necessárias à execução da presente decisão que digam respeito às seguintes matérias serão aprovadas nos termos do n. 2 do artigo 9.:
+Medidas de execução
 
 a) Normas de execução do programa, incluindo o plano de trabalho anual;
 
@@ -16,4 +16,4 @@ f) Normas de certificação da participação dos jovens nas acções;
 
 g) Formas de adaptar as acções do programa previstas no n.º 7 do artigo 8.º
 
-2. As medidas necessárias à execução da presente decisão que digam respeito a quaisquer outras matérias serão aprovadas nos termos do n.º 3 do artigo 9.º
+2. A Comissão informa o comité referido no artigo 9.º e o Parlamento Europeu sobre quaisquer outras decisões de selecção que tenha tomado em aplicação da presente decisão no prazo de dois dias úteis a contar da aprovação das decisões em causa. Esta informação deve incluir uma descrição e uma análise das candidaturas recebidas, uma descrição do processo de avaliação e selecção, e listas dos projectos propostos para financiamento e dos projectos rejeitados.
