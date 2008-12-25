@@ -16,6 +16,6 @@ No cálculo, a autoridade de gestão tem em conta o período de referência adeq
 
 4. Quando, no prazo máximo de três anos a contar do encerramento do programa operacional, se determinar que uma operação gerou receitas não tidas em conta nos termos dos n.^os^ 2 e 3, essas receitas devem ser restituídas ao Orçamento Geral da União Europeia na proporção da participação dos fundos.
 
-5. Sem prejuízo das obrigações que lhes incumbem por força do n.º 1 do artigo 70.º, os Estados-Membros podem aprovar procedimentos que sejam proporcionais aos montantes em causa para o acompanhamento das receitas geradas pelas operações cujo total seja inferior a 200 000 EUR.
+5. Os n.^os^ 1 a 4 do presente artigo aplicam-se exclusivamente às operações co-financiadas pelo FEDER ou pelo Fundo de Coesão cujo custo total seja superior a 1 000 000 de EUR.
 
 6. O presente artigo não se aplica aos projectos sujeitos às normas sobre auxílios estatais na acepção do artigo 87.º do Tratado.

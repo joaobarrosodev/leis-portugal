@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-07-31 | Regulamento (CE) n. o 1083/2006 do Conselho, de 11 de Julho de 2006 |
 | 2006-08-01 | leis-portugal (ato por identificar) |
 | 2007-01-01 | M1 |
+| 2008-12-25 | REGULAMENTO (CE) N. o 1341/2008 |
