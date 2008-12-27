@@ -4,7 +4,7 @@
 
 Cada adiantamento cobre, no máximo, 30 % do montante da contribuição comunitária anual, bem como da contribuição do ou dos Estados-Membros em causa, a que se referem, respectivamente, os n.^os^ 2 e 3 do artigo 13.º do Regulamento (CE) n.º 3/2008.
 
-2. O pagamento do adiantamento pelo Estado-Membro tem lugar nos trinta dias seguintes à apresentação do pedido de adiantamento. Salvo caso de força maior, o atraso nos pagamentos implica uma redução do montante do adiantamento mensal da Comissão ao Estado-Membro, em conformidade com as regras do artigo 9.º do Regulamento (CE) n.º 883/2006 da Comissão [([^8])](http://publications.europa.eu/resource/cellar/c4e837c5-1652-4c2a-b7b9-3966bacbf985.0018.02/DOC_1#ntr8-L_2008147PT.01000301-E0008).
+2. O pagamento do adiantamento pelo Estado-Membro tem lugar nos trinta dias seguintes à apresentação do pedido de adiantamento. Salvo caso de força maior, o atraso nos pagamentos implica uma redução do montante do adiantamento mensal da Comissão ao Estado-Membro, em conformidade com as regras do artigo 9.º do Regulamento (CE) n.º 883/2006 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/099c5133-3e4a-4bda-9cc7-0a3912cf2540.0018.03/DOC_1#E0008)).
 
 3. O pagamento de adiantamentos fica subordinado à constituição pela organização contratante, a favor do Estado-Membro e nas condições do título III do Regulamento (CEE) n.º 2220/85, de uma garantia de montante igual a 110 % do adiantamento. O Estado-Membro transmite imediatamente à Comissão uma cópia de cada pedido de adiantamento e uma prova da constituição da garantia correspondente.
 

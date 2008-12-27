@@ -1,0 +1,3 @@
+### 1. Análise global da situação
+
+Em conformidade com o n.º 1 do artigo 4.º do Regulamento (CE) n.º 1028/2006 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/099c5133-3e4a-4bda-9cc7-0a3912cf2540.0018.03/DOC_1#E0015)), todos os ovos destinados ao consumo humano são marcados na casca com um código de identificação do produtor e do sistema de criação das galinhas poedeiras. Esse código é constituído por um número de identificação do modo de criação (0 = modo de produção biológico, 1 = ar livre, 2 = solo, 3 = gaiolas), pelo código ISO de identificação do Estado-Membro do centro de produção e por um número atribuído pela autoridade competente ao centro de produção.

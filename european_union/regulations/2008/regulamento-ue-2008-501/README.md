@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-06 | Regulamento (CE) n. o 501/2008 da Comissão, de 5 de Junho de 2008 |
+| 2008-12-27 | REGULAMENTO (CE) N. o 1313/2008 |

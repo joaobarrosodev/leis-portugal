@@ -12,7 +12,7 @@ a) A exactidão das informações e dos documentos comprovativos apresentados;
 
 b) O cumprimento de todas as obrigações previstas no contrato a que se refere o n.º 1 do artigo 16.º
 
-Sem prejuízo do Regulamento (CE) n.º 1848/2006 da Comissão [([^9])](http://publications.europa.eu/resource/cellar/c4e837c5-1652-4c2a-b7b9-3966bacbf985.0018.02/DOC_1#ntr9-L_2008147PT.01000301-E0009), o Estado-Membro informa, o mais rapidamente possível, a Comissão de quaisquer irregularidades constatadas nos controlos efectuados.
+Sem prejuízo do Regulamento (CE) n.º 1848/2006 da Comissão ([^9^](http://publications.europa.eu/resource/cellar/099c5133-3e4a-4bda-9cc7-0a3912cf2540.0018.03/DOC_1#E0009)), o Estado-Membro informa, o mais rapidamente possível, a Comissão de quaisquer irregularidades constatadas nos controlos efectuados.
 
 3. No caso de programas que digam respeito a vários Estados-Membros, estes tomam as medidas necessárias para coordenar a sua actividade de controlo e disso informam a Comissão.
 
