@@ -16,7 +16,7 @@
 
 [Artigo 7.º — Meios electrónicos](artigo-0007.md)
 
-[Artigo 8.º — Horário de funcionamento](artigo-0008.md)
+[Artigo 8.º — Período de funcionamento](artigo-0008.md)
 
 [Artigo 9.º — Atendimento ao público](artigo-0009.md)
 
