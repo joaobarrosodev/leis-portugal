@@ -18,7 +18,7 @@ Dos relatórios periódicos actualizados de segurança deve constar uma avaliaç
 
 7. A Comissão pode alterar o n.º 6 tendo em conta a experiência adquirida com a sua aplicação. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 121.º
 
-8. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 6, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/87162283-1dde-4579-b899-ba0c7644c345.0018.03/DOC_1#E0028)).
+8. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 6, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^30^](http://publications.europa.eu/resource/cellar/188ab2e4-3d0d-444e-af8d-3f151f14ebbb.0018.03/DOC_1#E0030)).
 
 9. O titular de uma autorização de introdução no mercado não pode comunicar ao público em geral informações sobre questões de farmacovigilância relativas ao seu medicamento autorizado sem que haja prévia ou simultaneamente notificado a autoridade competente.
 
