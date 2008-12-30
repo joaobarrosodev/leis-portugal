@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1982-10-28 | Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2008-12-30 | leis-portugal (ato por identificar) |
