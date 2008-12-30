@@ -42,7 +42,7 @@ r) Coordenar a fiscalização da qualidade dos medicamentos introduzidos no merc
 
 s) Transmitir anualmente à autoridade orçamental todas as informações pertinentes sobre o resultado dos procedimentos de avaliação;
 
-t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^19^](http://publications.europa.eu/resource/cellar/3c515faa-db67-4b7e-abce-8dbf3311b4bb.0018.03/DOC_1#E0019)).
+t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^19^](http://publications.europa.eu/resource/cellar/721b8ad8-35df-4eb8-b043-2e4c68b72cdb.0018.03/DOC_1#E0019)).
 
 2. A base de dados prevista na alínea l) do n.º 1 contém, nomeadamente, o resumo das características do medicamento, o folheto informativo destinado ao doente ou ao utilizador e as informações contidas na rotulagem. Deve ser desenvolvida por etapas, tendo prioritariamente em vista os medicamentos autorizados ao abrigo do presente regulamento, bem como os medicamentos autorizados ao abrigo do Capítulo 4 do Título III da Directiva 2001/83/CE e do Capítulo 4 do Título III da Directiva 2001/82/CE. Esta base de dados deve ser alargada, em seguida, a qualquer medicamento introduzido no mercado comunitário.
 

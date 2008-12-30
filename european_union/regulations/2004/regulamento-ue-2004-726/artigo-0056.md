@@ -10,6 +10,8 @@ c) O Comité dos Medicamentos Órfãos;
 
 d) O Comité dos Medicamentos à Base de Plantas;
 
+d-A) O Comité das Terapias Avançadas;
+
 e) O Comité Pediátrico;
 
 f) Um Secretariado destinado a fornecer apoio técnico, científico e administrativo aos comités e assegurar uma coordenação adequada entre eles;
@@ -18,7 +20,7 @@ g) Um director executivo, que exerce as responsabilidades estabelecidas no artig
 
 h) Um Conselho de Administração, que exerce as responsabilidades estabelecidas nos artigos 65.º, 66.º e 67.º.
 
-2. Os comités referidos nas alíneas a) a d) do n.º 1 podem criar grupos de trabalho permanentes e temporários. Os comités a que se referem as alíneas a) e b) do n.º 1 podem criar grupos de aconselhamento científico para efeitos de avaliação de tipos específicos de medicamentos ou terapias nos quais o Comité pode delegar determinadas tarefas relacionadas com a elaboração dos pareceres científicos a que se referem os artigos 5.º e 30.º
+2. Os comités referidos [**►M2**](http://publications.europa.eu/resource/celex/32007R1394) nas alíneas a) a d-A) do n.º 1**◄** podem criar grupos de trabalho permanentes e temporários. Os comités a que se referem as alíneas a) e b) do n.º 1 podem criar grupos de aconselhamento científico para efeitos de avaliação de tipos específicos de medicamentos ou terapias nos quais o Comité pode delegar determinadas tarefas relacionadas com a elaboração dos pareceres científicos a que se referem os artigos 5.º e 30.º
 
 Ao proceder à criação de grupos de trabalho e grupos de aconselhamento científico, os comités devem prever no regulamento interno a que se refere o n.º 8 do artigo 61.º:
 
