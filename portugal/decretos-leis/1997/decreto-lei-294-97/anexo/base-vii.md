@@ -6,4 +6,6 @@
 
 2 - A divisão em lanços ou sublanços ou as datas de abertura ao tráfego que constam do quadro do número anterior poderão ser alteradas por resolução do Conselho de Ministros, mediante pedido devidamente fundamentado da concessionária.
 
-3 - Sem prejuízo do cumprimento de outras disposições relativas a prazos com interferência no lançamento das obras, o calendário previsto no n.º 1 pressupõe que à concessionária seja facultado o acesso às comparticipações financeiras previstas na base XI do presente contrato.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247-C/2008 - Diário da República n.º 251/2008, 2º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-c-2008-487370), em vigor a partir de 2008-12-31

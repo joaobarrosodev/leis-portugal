@@ -1,6 +1,6 @@
 ###### Base XLV — Rescisão da concessão
 
-1 - No caso de incumprimento grave ou reiterado por parte da concessionária das obrigações que lhe são impostas pelo contrato, o Governo, sob proposta do ministro da tutela do sector rodoviário e ouvida a Junta Autónoma de Estradas, poderá rescindir a concessão.
+1 - No caso de incumprimento grave ou reiterado por parte da concessionária das obrigações que lhe são impostas pelo contrato, o Governo, sob proposta do ministro da tutela do sector rodoviário e ouvido o InIR - Instituto de Infra-Estruturas Rodoviárias, I. P., pode rescindir a concessão.
 
 2 - Podem, designadamente, constituir motivo de rescisão:
 
@@ -29,3 +29,5 @@ A nova concessionária ficará sujeita a todas as cláusulas do contrato entre o
 No caso de também este concurso não conduzir a qualquer resultado, a concessionária ficará, sem indemnização, privada de todos os seus direitos e o Estado passará então a substituir a concessionária nos seus compromissos e obrigações decorrentes do contrato de concessão.
 
 6 - A caução reverterá automática e integralmente para o Estado no caso de se verificar a rescisão da concessão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247-C/2008 - Diário da República n.º 251/2008, 2º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-c-2008-487370), em vigor a partir de 2008-12-31

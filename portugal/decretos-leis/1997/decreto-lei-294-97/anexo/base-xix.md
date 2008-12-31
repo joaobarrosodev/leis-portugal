@@ -1,6 +1,6 @@
 ###### Base XIX — Isenções de portagem
 
-1 - Estarão isentos de portagem:
+1 - Estão isentos de portagem:
 
 a) Veículos afectos às seguintes entidades:
 
@@ -28,10 +28,12 @@ d) Veículos militares ou das forças de segurança, quando em coluna;
 
 e) Veículos da concessionária, bem como os que possam considerar-se no âmbito da sua actividade ou em serviço;
 
-f) Veículos afectos à Junta Autónoma de Estradas e à Inspecção-Geral de Finanças, no âmbito da sua função de fiscalização.
+f) Veículos afectos ao InIR - Instituto de Infra-Estruturas Rodoviárias, I. P., e à Inspecção-Geral de Finanças, no âmbito da sua função de fiscalização.
 
 2 - Os veículos a que se refere o número anterior, com excepção dos indicados nas alíneas c) e d), deverão circular munidos dos respectivos títulos de isenção, a requerer à concessionária e a emitir por esta.
 
 3 - Os títulos de isenção terão um período de validade de dois anos, renovável.
 
-4 - A concessionária não poderá conceder isenções de portagem para além das estabelecidas no n.º 1, a não ser por motivos inerentes ao serviço próprio das auto-estradas e mediante autorização prévia da Junta Autónoma das Estradas.
+4 - A concessionária pode propor ao concedente que este atribua isenções de portagem para além das estabelecidas no n.º 1, por motivos inerentes ao serviço próprio das auto-estradas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 247-C/2008 - Diário da República n.º 251/2008, 2º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-c-2008-487370), em vigor a partir de 2008-12-31

@@ -96,13 +96,13 @@
 
 [Base XXXVIII — Reclamações dos utentes](anexo/base-xxxviii.md)
 
-[Base XXXIX — Estatística do tráfego](anexo/base-xxxix.md)
+[Base XXXIX — Sistema de controlo, monitorização e estatísticas de tráfego](anexo/base-xxxix.md)
 
 [Base XL — Prazo de concessão](anexo/base-xl.md)
 
 [Base XLI — Entrada na posse do Estado do estabelecimento da concessão](anexo/base-xli.md)
 
-[Base XLII — Trespasse e subconcessão](anexo/base-xlii.md)
+[Base XLII — Transmissão da concessão](anexo/base-xlii.md)
 
 [Base XLIII — Sanções](anexo/base-xliii.md)
 
