@@ -148,9 +148,9 @@
 
 ### Capítulo IV — Actos de registo
 
-[Artigo 54.º — Prazo e ordem dos registos](anexo/artigo-0054.md)
-
 [Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
+
+[Artigo 54.º — Prazo e ordem dos registos](anexo/artigo-0054.md)
 
 [Artigo 55.º — Âmbito e data do registo](anexo/artigo-0055.md)
 
@@ -310,11 +310,7 @@
 
 [Artigo 101.º-A — Interposição de recurso hierárquico e impugnação judicial](anexo/artigo-0101-a.md)
 
-[Artigo 101.º-A — Oposição dos credores](anexo/artigo-0101-a-2.md)
-
 [Artigo 101.º-B — Tramitação subsequente](anexo/artigo-0101-b.md)
-
-[Artigo 101.º-B — Efeitos da oposição](anexo/artigo-0101-b-2.md)
 
 [Artigo 102.º — Decisão do recurso hierárquico](anexo/artigo-0102.md)
 
@@ -334,9 +330,9 @@
 
 [Artigo 109.º-A — Direito subsidiário](anexo/artigo-0109-a.md)
 
-[Artigo 110.º — Impugnação da conta dos actos e da recusa de emissão de certidões](anexo/artigo-0110.md)
-
 [Artigo 111.º — Efeitos da impugnação](anexo/artigo-0111.md)
+
+[Artigo 110.º — Impugnação da conta dos actos e da recusa de emissão de certidões](anexo/artigo-0110.md)
 
 [Artigo 112.º — Registos dependentes](anexo/artigo-0112.md)
 
@@ -352,7 +348,7 @@
 
 [Artigo 113.º — Modelos oficiais](anexo/artigo-0113.md)
 
-[Artigo 114.º — Contas emolumentares](anexo/artigo-0114.md)
+[Artigo 114.º — Pagamento dos emolumentos e taxas](anexo/artigo-0114.md)
 
 [Artigo 115.º — Direito subsidiário](anexo/artigo-0115.md)
 
