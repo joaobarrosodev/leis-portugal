@@ -12,8 +12,10 @@ d) Caso tenha havido aquisição de marca registada, comunica ao INPI, I. P., po
 
 e) Promove as restantes diligências que venham ser fixadas por via regulamentar ou protocolar.
 
-2 - No mesmo prazo, o serviço que conduziu o procedimento deve remeter a pasta da sociedade à conservatória do registo comercial territorialmente competente nos termos do Código do Registo Comercial.
+2 - No mesmo prazo, o serviço que conduziu o procedimento deve remeter a pasta da sociedade à conservatória do registo comercial da área da respectiva sede.
 
 3 - O envio previsto no número anterior só ocorre quando não existam condições que garantam o acesso à informação sobre a sociedade por via electrónica.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 318/2007 - Diário da República n.º 186/2007, Série I de 2007-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/318-2007-642051), em vigor a partir de 2007-09-27

@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Competência](artigo-0004.md)
 
+[Artigo 4.º-A — Marcação prévia no caso de entradas em espécie](artigo-0004-a.md)
+
 [Artigo 5.º — Prazo de tramitação](artigo-0005.md)
 
 [Artigo 6.º — Início do procedimento](artigo-0006.md)
@@ -26,7 +28,7 @@
 
 [Artigo 11.º — Caducidade do direito ao uso da firma](artigo-0011.md)
 
-[Artigo 12.º — Documentos a entregar à sociedade](artigo-0012.md)
+[Artigo 12.º — Documentos a disponibilizar à sociedade](artigo-0012.md)
 
 [Artigo 13.º — Diligências subsequentes à conclusão do procedimento](artigo-0013.md)
 

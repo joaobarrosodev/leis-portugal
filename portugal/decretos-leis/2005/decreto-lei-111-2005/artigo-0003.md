@@ -1,9 +1,23 @@
 ###### Artigo 3.º — Pressupostos de aplicação
 
-São pressupostos de aplicação do presente diploma:
+1 - São pressupostos de aplicação do regime previsto no presente diploma:
 
-a) A opção por firma constituída por expressão de fantasia previamente criada e reservada a favor do Estado, associada ou não à aquisição de uma marca previamente registada a favor do Estado, ou a apresentação de certificado de admissibilidade de firma emitido pelo Registo Nacional de Pessoas Colectivas; e
+a) A opção por pacto ou acto constitutivo de modelo aprovado pelo presidente do Instituto dos Registos e do Notariado, I. P. (IRN, I. P.);
 
-b) A opção por pacto ou acto constitutivo de modelo aprovado pelo director-geral dos Registos e do Notariado.
+b) Se o capital da sociedade for total ou parcialmente realizado mediante entradas em bens diferentes de dinheiro sujeitos a registo, os bens estiverem registados definitivamente em nome do sócio que os dá como entrada.
+
+2 - No caso previsto na alínea b) do número anterior, os serviços de registo devem verificar oficiosamente a titularidade dos bens, através do acesso directo às bases de dados respectivas.
+
+3 - É ainda pressuposto da aplicação do regime previsto no presente diploma a escolha da firma da sociedade através de uma das seguintes formas:
+
+a) Aprovação no posto de atendimento;
+
+b) Escolha de firma constituída por expressão de fantasia previamente criada e reservada a favor do Estado, associada ou não à aquisição de uma marca previamente registada a favor do Estado;
+
+c) Apresentação de certificado de admissibilidade de firma.
+
+4 - A competência dos serviços de registo para a aprovação de firma referida na alínea a) do número anterior é atribuída por despacho do presidente do IRN, I. P.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 125/2006 - Diário da República n.º 124/2006, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2006-356373), em vigor a partir de 2006-07-14

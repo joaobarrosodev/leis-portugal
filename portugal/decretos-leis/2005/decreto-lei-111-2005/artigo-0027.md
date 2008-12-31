@@ -8,4 +8,6 @@
 
 a) Do despacho conjunto referido no n.º 1 do artigo 25.º, quanto a outros CFE;
 
-b) De despacho do Ministro da Justiça, quanto a serviços dependentes da DGRN não integrados nos CFE.
+b) De despacho do presidente do IRN, I. P., quanto a serviços dependentes do IRN, I. P., não integrados nos CFE.
+
+> Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
