@@ -14,9 +14,11 @@ e) Quando o registo já tiver sido lavrado como provisório por dúvidas e estas
 
 f) (Revogada.)
 
-g) Quando, tendo a apresentação sido efectuada por telecópia, não derem entrada na conservatória, nos cinco dias úteis imediatos ao da apresentação, as fotocópias e documentos necessários ao registo.
+g) (Revogada.)
 
 2 - Além dos casos previstos no número anterior, o registo só pode ser recusado se, por falta de elementos ou pela natureza do acto, não puder ser feito como provisório por dúvidas.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2007-01-01
 
