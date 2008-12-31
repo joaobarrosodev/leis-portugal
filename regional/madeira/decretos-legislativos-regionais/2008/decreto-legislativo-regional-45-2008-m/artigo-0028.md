@@ -1,0 +1,3 @@
+###### Artigo 28.º — Indemnizações compensatórias
+
+Fica o Governo Regional autorizado, mediante resolução do plenário do Conselho do Governo Regional, a conceder indemnizações compensatórias às empresas que prestem serviço público, mediante parecer prévio da Secretaria Regional do Plano e Finanças.

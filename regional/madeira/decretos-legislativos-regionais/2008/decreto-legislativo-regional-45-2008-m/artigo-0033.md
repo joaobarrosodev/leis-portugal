@@ -1,0 +1,3 @@
+###### Artigo 33.º — Cauções prestadas por terceiros
+
+As cauções prestadas na Região Autónoma da Madeira pelos utentes de serviços essenciais e não reclamadas nos prazos e termos previstos no [Decreto-Lei n.º 195/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-1999-311254), de 8 de Junho, com a alteração introduzida pelo [Decreto-Lei n.º 100/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2007-520205), de 2 de Abril, revertem para o Serviço Regional de Defesa do Consumidor, nos termos do artigo 5.º da [Lei n.º 8/90](https://diariodarepublica.pt/dr/detalhe/lei/8-1990-332895), de 20 de Fevereiro, e a regulamentar por portaria conjunta dos Secretários Regionais do Plano e Finanças e dos Recursos Humanos.

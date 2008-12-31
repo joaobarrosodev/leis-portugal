@@ -1,0 +1,5 @@
+###### Artigo 43.º — Subsídios de fixação do pessoal e de penosidade
+
+1 - Até a revisão dos suplementos remuneratórios a que se refere o artigo 112.º da [Lei n.º 12-A/2008](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), de 27 de Fevereiro, mantém-se em vigor o subsídio de insularidade no montante de 30 % sobre as respectivas remunerações base, atribuído aos funcionários, agentes e contratados há mais de um ano na ilha do Porto Santo, ao abrigo dos Decretos-Leis n.os 40 109, de 21 de Dezembro de 1961, 46 798, de 30 de Dezembro de 1965, e 76/71, de 18 de Março, e da Resolução do Governo Regional da Região Autónoma da Madeira n.º 371/79, de 22 de Novembro.
+
+2 - O suplemento de penosidade atribuído aos guardas florestais ao abrigo do [Decreto Legislativo Regional n.º 7/93/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-1993-266621), de 27 de Março, alterado pelo artigo 25.º do [Decreto Legislativo Regional n.º 4-A/97/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-a-1997-231958), de 21 de Abril, mantém-se também em vigor, até a revisão dos suplementos remuneratórios referidos no número anterior.
