@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Emolumentos do registo comercial
 
-1 - Os emolumentos previstos neste artigo têm um valor único, incluindo os montantes relativos aos actos subsequentes de inscrição no ficheiro central de pessoas colectivas e de publicação obrigatória, bem como os montantes a pagar a título de emolumentos pessoais, quando estes sejam devidos.
+1 - Os emolumentos previstos neste artigo são devidos pelo pedido de registo e têm um valor único, incluindo os montantes relativos aos actos subsequentes de inscrição no ficheiro central de pessoas colectivas e de publicação obrigatória, bem como os montantes a pagar a título de emolumentos pessoais, quando estes sejam devidos.
 
 2 - Inscrições e subinscrições:
 
@@ -66,9 +66,9 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 
 10 - Pela urgência na feitura de cada registo é devido o valor do emolumento correspondente ao acto.
 
-11 - Desistência do pedido de registo ... 20
+11 - A desistência do pedido de registo não dá lugar à restituição dos emolumentos cobrados.
 
-12 - Recusa de registo ... 30
+12 - A recusa do pedido de registo não dá lugar à restituição dos emolumentos cobrados.
 
 13 - Certidões, fotocópias, informações escritas e certificados:
 
@@ -121,6 +121,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 24 - Para fazer face ao encargo com a gestão dos sistemas informáticos necessários à sua disponibilização, constitui receita do Instituto das Tecnologias de Informação na Justiça (ITIJ) o montante de (euro) 5, a deduzir, por cada acto de registo requerido por via electrónica, aos emolumentos previstos neste artigo.
 
 25 - O emolumento pago pela assinatura do serviço previsto no n.º 5 do artigo 75.º do Código do Registo Comercial constitui receita da DGRN.
+
+> Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
