@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Pressupostos de aplicação](artigo-0002.md)
+[Artigo 2.º — Pressuposto de aplicação e escolha de denominação](artigo-0002.md)
 
 [Artigo 3.º — Competência](artigo-0003.md)
 
@@ -61,3 +61,5 @@
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
+
+[Assinatura](assinatura.md)

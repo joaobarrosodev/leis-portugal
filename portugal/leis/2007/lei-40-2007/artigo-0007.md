@@ -4,15 +4,15 @@
 
 a) Cobrança dos encargos que se mostrem devidos;
 
-b) Afectação, por via informática e a favor da associação a constituir, da denominação escolhida ou da denominação e marca escolhidas e do número de identificação de pessoa colectiva (NIPC) associado à denominação, nos casos previstos na primeira parte da alínea a) do artigo 2.º;
+b)  Aprovação de denominação nos termos da alínea a) do n.º 2 do artigo 2.º ou afectação, por via informática e a favor da associação a constituir, da denominação escolhida ou da denominação e marca escolhidas e do número de identificação de pessoa colectiva (NIPC) associado à denominação, nos casos previstos na alínea b) do n.º 2 do artigo 2.º;
 
 c) Preenchimento do acto constitutivo e dos estatutos, por documento particular, de acordo com o modelo previamente escolhido, nos termos das indicações dos interessados;
 
 d) Reconhecimento presencial das assinaturas dos intervenientes no acto, apostas no acto constitutivo e nos estatutos;
 
-e) Inscrição do facto no ficheiro central de pessoas colectivas e codificação da actividade económica (CAE) ou, no caso a que se refere a parte final da alínea a) do artigo 2.º, comunicação da titulação do facto para aqueles efeitos;
+e)  Comunicação automática e electrónica da constituição da associação ao ficheiro central de pessoas colectivas e, se for o caso, codificação da actividade económica (CAE);
 
-f) Emissão e entrega do cartão de identificação de pessoa colectiva, bem como comunicação aos interessados do número de identificação da associação na segurança social;
+f) Disponibilização imediata do cartão electrónico de pessoa colectiva mediante a atribuição de código de acesso e comunicação aos interessados do número de identificação da associação na segurança social;
 
 g) Sempre que possível, arquivo, em suporte electrónico, com dispensa da sua conservação em suporte físico, do acto constitutivo, dos estatutos, dos documentos comprovativos da capacidade e poderes de representação e de outros documentos que se revelem necessários à instrução do acto;
 
@@ -20,4 +20,8 @@ h) Publicação do acto constitutivo e dos estatutos da associação nos termos 
 
 i) Sendo caso disso, completamento da declaração de início de actividade, para menção da denominação, NIPC e CAE.
 
-2 - Os actos previstos nas alíneas anteriores podem ser praticados pelo conservador ou por qualquer oficial dos registos.
+2 - A atribuição de denominação referida na primeira parte da alínea b) do número anterior ocorre com a aprovação da primeira das denominações requeridas que for viável.
+
+3 - Os actos previstos nas alíneas anteriores podem ser praticados pelo conservador ou por qualquer oficial dos registos.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
