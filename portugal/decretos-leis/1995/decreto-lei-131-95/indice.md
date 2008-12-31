@@ -606,7 +606,7 @@
 
 [Artigo 210.º-F — Procedimento de habilitação de herdeiros, partilha e registos](anexo/artigo-0210-f.md)
 
-[Artigo 210.º-G — Procedimento de habilitação de herdeiros e registos](anexo/artigo-0210-g.md)
+[Artigo 210.º-G — Procedimento de habilitação de herdeiros com ou sem registos](anexo/artigo-0210-g.md)
 
 [Artigo 210.º-H — Procedimento de partilha e registos](anexo/artigo-0210-h.md)
 

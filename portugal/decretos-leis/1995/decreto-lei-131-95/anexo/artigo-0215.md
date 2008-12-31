@@ -1,6 +1,6 @@
 ###### Artigo 215.º — Requisição e emissão das certidões
 
-1 - As certidões são requisitadas verbalmente, salvo nos casos em que sejam requisitadas pelo correio, em qualquer conservatória do registo civil.
+1 - As certidões podem ser requisitadas verbalmente ou pelo correio em qualquer conservatória do registo civil ou através de transmissão electrónica de dados.
 
 2 - A requisição de certidão pode ser entregue na conservatória ou enviada pelo correio ou ainda por via electrónica, nos termos previstos em diploma próprio.
 
@@ -13,5 +13,7 @@
 6 - O disposto no número anterior aplica-se aos assentos de casamento e de óbito lavrados pelos agentes diplomáticos e consulares portugueses, bem como aos assentos de nascimento, de declaração de maternidade e de perfilhação lavrados pelas mesmas autoridades, após a sua integração na base de dados do registo civil.
 
 7 - Do assento de óbito e do depósito do certificado de morte fetal são sempre emitidas certidões gratuitas, as quais servem de guia de enterramento.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
