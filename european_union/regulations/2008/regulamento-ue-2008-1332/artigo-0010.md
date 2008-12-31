@@ -1,0 +1,5 @@
+###### Artigo 10.º — Rotulagem de enzimas alimentares e de preparações de enzimas alimentares não destinadas à venda ao consumidor final
+
+1. As enzimas alimentares e preparações de enzimas alimentares não destinadas à venda ao consumidor final, quer sejam comercializadas individualmente quer misturadas com outras enzimas e/ou com outros ingredientes, na acepção do n.º 4 do artigo 6.º da Directiva 2000/13/CE, só podem ser comercializadas se cumprirem os requisitos em matéria de rotulagem previstos no artigo 11.º do presente regulamento, devendo as menções de rotulagem ser facilmente visíveis, claramente legíveis e indeléveis. As informações referidas no artigo 11.º devem ser apresentadas numa língua de fácil compreensão para os compradores.
+
+2. O Estado-Membro em que o produto é comercializado pode, ao abrigo do disposto no Tratado, impor no seu território que as informações referidas no artigo 11.º constem numa ou mais línguas oficiais da Comunidade por ele determinadas. Tal não obsta a que tais informações figurem em várias línguas.
