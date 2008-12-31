@@ -1,0 +1,3 @@
+###### Artigo 12.º — Alterações do processo de produção ou dos materiais de base de um aditivo alimentar já incluído numa lista comunitária
+
+Caso um aditivo alimentar já esteja incluído numa lista comunitária e se verifique uma alteração significativa dos seus métodos de produção ou dos materiais de base utilizados ou se verifique uma mudança no tamanho das partículas através, por exemplo, da nanotecnologia, o aditivo alimentar preparado com estes novos métodos ou materiais de base deve ser considerado como um aditivo diferente, sendo necessário, antes da sua colocação no mercado, o aditamento de uma nova entrada nas listas comunitárias ou uma alteração das especificações.
