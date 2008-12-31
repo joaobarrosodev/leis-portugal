@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Recusa de registo](artigo-0006.md)
 
-[Artigo 7.º — Documentos a entregar aos interessados](artigo-0007.md)
+[Artigo 7.º — Documentos a disponibilizar e a entregar aos interessados](artigo-0007.md)
 
 [Artigo 8.º — Diligências subsequentes à conclusão do procedimento](artigo-0008.md)
 
@@ -37,3 +37,5 @@
 [Artigo 14.º — Período experimental](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Sequência do procedimento
 
-1 - Efectuada a verificação inicial da identidade e da legitimidade dos interessados para o acto, bem como a regularidade dos documentos apresentados, o serviço competente procede aos seguintes actos, pela ordem indicada:
+1 - Efectuada a verificação inicial da identidade e da legitimidade dos interessados para o acto, bem como a regularidade dos documentos apresentados, o serviço competente procede aos seguintes actos pela ordem indicada:
 
 a) Cobrança dos encargos que se mostrem devidos;
 
@@ -8,7 +8,7 @@ b) Anotação da apresentação do pedido verbal de registo no diário;
 
 c) Registo de criação da representação permanente e da nomeação dos respectivos representantes;
 
-d) Inscrição da criação da representação permanente no ficheiro central de pessoas colectivas e codificação da actividade económica;
+d) Comunicação automática e electrónica da criação da representação permanente ao ficheiro central de pessoas colectivas e codificação da actividade económica (CAE);
 
 e) Promoção da publicação legal dos actos de registo referidos na alínea c);
 
@@ -17,3 +17,5 @@ f) Comunicação aos interessados do número de identificação da representaç�
 2 - A firma ou denominação constante da matrícula da representação permanente deve incluir a designação «representação permanente», «sucursal» ou outra equivalente, a escolher pelos interessados.
 
 3 - A realização dos actos previstos no n.º 1 é da competência do conservador e dos oficiais de registo.
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
