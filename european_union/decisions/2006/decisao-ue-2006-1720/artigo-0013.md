@@ -1,4 +1,6 @@
-###### Artigo 13.º — Coerência e complementaridade com outras políticas
+###### Artigo 13.º
+
+Coerência e complementaridade com outras políticas
 
 1. A Comissão deve assegurar, em cooperação com os Estados-Membros, a coerência e a complementaridade globais com o Programa de Trabalho «Educação e Formação 2010» e com outras políticas, instrumentos e acções comunitários pertinentes, em particular nos domínios da cultura, dos meios de comunicação social, da juventude, da investigação e desenvolvimento, do reconhecimento das qualificações, do emprego, das empresas, do ambiente, das TIC e do programa estatístico comunitário.
 
@@ -10,6 +12,6 @@ A Comissão deve assegurar, em cooperação com os Estados-Membros, uma articula
 
 4. Em colaboração com os parceiros sociais europeus, a Comissão deve procurar estabelecer uma coordenação adequada entre o Programa de Aprendizagem ao Longo da Vida e o diálogo social no plano comunitário, incluindo nos vários sectores da economia.
 
-5. Ao executar o Programa de Aprendizagem ao Longo da Vida, a Comissão recorre, se necessário, à assistência do Centro Europeu para o Desenvolvimento da Formação Profissional (CEDEFOP), nos domínios da sua competência e de acordo com o disposto no Regulamento (CEE) n.º 337/75 do Conselho [([^17])](http://publications.europa.eu/resource/cellar/e94e41b2-bcf7-4447-83d5-b5ac87c8065e.0017.03/DOC_1#ntr17-L_2006327PT.01004501-E0017). Se necessário, a Comissão pode igualmente recorrer ao apoio da Fundação Europeia para a Formação, dentro dos limites do seu mandato e em conformidade com o disposto no Regulamento (CEE) n.º 1360/90 do Conselho [([^18])](http://publications.europa.eu/resource/cellar/e94e41b2-bcf7-4447-83d5-b5ac87c8065e.0017.03/DOC_1#ntr18-L_2006327PT.01004501-E0018).
+5. Ao executar o Programa de Aprendizagem ao Longo da Vida, a Comissão recorre, se necessário, à assistência do Centro Europeu para o Desenvolvimento da Formação Profissional (CEDEFOP), nos domínios da sua competência e de acordo com o disposto no Regulamento (CEE) n.º 337/75 do Conselho ([^17^](http://publications.europa.eu/resource/cellar/5f862b39-6934-4958-af0f-17e4e614e6f8.0019.03/DOC_1#E0017)). Se necessário, a Comissão pode igualmente recorrer ao apoio da Fundação Europeia para a Formação, dentro dos limites do seu mandato e em conformidade com o disposto no Regulamento (CEE) n.º 1360/90 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/5f862b39-6934-4958-af0f-17e4e614e6f8.0019.03/DOC_1#E0018)).
 
 6. A Comissão informa periodicamente o Comité Consultivo para a Formação Profissional sobre a evolução registada no domínio da educação e da formação profissional.

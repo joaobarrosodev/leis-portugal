@@ -1,6 +1,6 @@
-###### Artigo 34.º — Acesso ao programa Jean Monnet
+###### Artigo 34.º
 
-No quadro do Programa de Aprendizagem ao Longo da Vida, o programa Jean Monnet destina-se:
+Acesso ao programa Jean Monnet
 
 a) A estudantes e investigadores que se dediquem ao tema da integração europeia no quadro de qualquer sistema de ensino superior, no seio da Comunidade ou fora dela;
 

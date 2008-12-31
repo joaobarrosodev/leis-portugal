@@ -1,6 +1,6 @@
-###### Artigo 9.º — Medidas de execução
+###### Artigo 9.º
 
-1. As medidas necessárias à execução do Programa de Aprendizagem ao Longo da Vida relativas às matérias adiante indicadas são aprovadas pela Comissão em conformidade com o procedimento referido no n. 2 do artigo 10.:
+Medidas de execução
 
 a) Plano de trabalho anual, incluindo as prioridades;
 
@@ -20,4 +20,4 @@ h) Disposições destinadas a garantir a coerência interna do Programa de Apren
 
 i) Disposições de acompanhamento e avaliação do Programa de Aprendizagem ao Longo da Vida e dos subprogramas e de divulgação e transferência de resultados.
 
-2. As medidas necessárias à execução de todas as matérias não especificadas no n.º 1 do presente artigo são aprovadas em conformidade com o procedimento referido no n.º 3 do artigo 10.º
+2. A Comissão informa o comité referido no artigo 10.º e o Parlamento Europeu sobre quaisquer outras decisões de selecção que tenha tomado em aplicação da presente decisão no prazo de dois dias úteis a contar da aprovação das decisões em causa. Esta informação deve incluir uma descrição e análise das candidaturas recebidas, uma descrição do processo de avaliação e selecção, e listas dos projectos propostos para financiamento e dos projectos rejeitados.

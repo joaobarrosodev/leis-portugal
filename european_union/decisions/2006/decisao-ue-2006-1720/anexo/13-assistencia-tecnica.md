@@ -1,0 +1,3 @@
+### 13. Assistência técnica
+
+O enquadramento financeiro do Programa de Aprendizagem ao Longo da Vida pode cobrir também despesas relacionadas com actividades de preparação, acompanhamento, controlo, auditoria e avaliação directamente necessárias para a execução do programa e para a consecução dos seus objectivos. Tais actividades podem incluir, em particular, estudos, reuniões, acções de informação, publicações, despesas ligadas às redes informáticas para o intercâmbio de informação e quaisquer outras despesas de assistência técnica e administrativa a que a Comissão possa recorrer para a execução do programa.

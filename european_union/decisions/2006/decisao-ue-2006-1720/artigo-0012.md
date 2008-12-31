@@ -1,6 +1,6 @@
-###### Artigo 12.º — Políticas horizontais
+###### Artigo 12.º
 
-Na execução do Programa de Aprendizagem ao Longo da Vida, deve-se assegurar que este contribua plenamente para a promoção das políticas horizontais da Comunidade, designadamente mediante:
+Políticas horizontais
 
 a) A sensibilização para a importância da diversidade linguística e cultural e do multiculturalismo na Europa, bem como para a necessidade de combater o racismo, os preconceitos e a xenofobia;
 

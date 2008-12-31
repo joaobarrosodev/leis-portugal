@@ -1,10 +1,10 @@
-###### Artigo 1.º — Estabelecimento do Programa de Aprendizagem ao Longo da Vida
+###### Artigo 1.º
+
+Estabelecimento do Programa de Aprendizagem ao Longo da Vida
 
 1. A presente decisão estabelece um programa para uma acção comunitária no domínio da aprendizagem ao longo da vida, a seguir designado por «Programa de Aprendizagem ao Longo da Vida».
 
 2. O Programa de Aprendizagem ao Longo da Vida tem como objectivo geral contribuir, através da aprendizagem ao longo da vida, para o desenvolvimento da Comunidade enquanto sociedade avançada baseada no conhecimento, caracterizada por um crescimento económico sustentável, com mais e melhores empregos e uma maior coesão social, assegurando ao mesmo tempo a protecção adequada do ambiente para as gerações futuras. O programa destina-se a promover, em particular, os intercâmbios, a cooperação e a mobilidade entre os sistemas de ensino e formação na Comunidade, a fim de que estes passem a constituir uma referência mundial de qualidade.
-
-3. O Programa de Aprendizagem ao Longo da Vida tem os seguintes objectivos específicos:
 
 a) Contribuir para o desenvolvimento de uma aprendizagem de qualidade ao longo da vida e promover elevados níveis de desempenho, bem como a inovação e uma dimensão europeia nos sistemas e práticas existentes neste domínio;
 

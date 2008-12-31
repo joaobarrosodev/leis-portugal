@@ -1,6 +1,6 @@
-###### Artigo 7.º — Participação de países terceiros
+###### Artigo 7.º
 
-1. O Programa de Aprendizagem ao Longo da Vida está aberto à participação:
+Participação de países terceiros
 
 a) Dos países da EFTA que são membros do EEE, nas condições definidas no Acordo sobre o EEE;
 

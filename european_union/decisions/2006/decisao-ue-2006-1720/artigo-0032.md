@@ -1,12 +1,10 @@
-###### Artigo 32.º — Objectivos do programa transversal
+###### Artigo 32.º
 
-1. Além dos objectivos do Programa de Aprendizagem ao Longo da Vida enunciados no artigo 1., o programa transversal tem os seguintes objectivos específicos:
+Objectivos do programa transversal
 
 a) Promover a cooperação europeia em domínios que abranjam dois ou mais subprogramas sectoriais;
 
 b) Promover a qualidade e a transparência entre os sistemas de educação e formação dos Estados-Membros.
-
-2. O programa transversal tem os seguintes objectivos operacionais:
 
 a) Apoiar a definição de políticas e a cooperação a nível europeu no domínio da aprendizagem ao longo da vida, designadamente no contexto do Processo de Lisboa e do Programa de Trabalho «Educação e Formação 2010», bem como dos Processos de Bolonha e de Copenhaga e seus sucessores;
 

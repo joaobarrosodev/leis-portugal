@@ -1,6 +1,6 @@
-###### Artigo 20.º — Acesso ao programa Erasmus
+###### Artigo 20.º
 
-No quadro do Programa de Aprendizagem ao Longo da Vida, o programa Erasmus destina-se:
+Acesso ao programa Erasmus
 
 a) A estudantes e formandos que efectuem a sua aprendizagem no quadro de qualquer sistema de educação e de formação de nível superior;
 

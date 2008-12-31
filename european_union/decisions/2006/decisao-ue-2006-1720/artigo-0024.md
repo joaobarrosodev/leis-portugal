@@ -1,6 +1,6 @@
-###### Artigo 24.º — Acesso ao programa Leonardo da Vinci
+###### Artigo 24.º
 
-No quadro do Programa de Aprendizagem ao Longo da Vida, o programa Leonardo da Vinci destina-se:
+Acesso ao programa Leonardo da Vinci
 
 a) A pessoas que efectuem a sua aprendizagem no quadro de qualquer sistema de educação e formação profissional, com excepção do ensino superior;
 

@@ -1,6 +1,6 @@
-###### Artigo 5.º — Acções comunitárias
+###### Artigo 5.º
 
-1. O Programa de Aprendizagem ao Longo da Vida inclui o apoio às seguintes acções:
+Acções comunitárias
 
 a) Mobilidade das pessoas no contexto da aprendizagem ao longo da vida;
 

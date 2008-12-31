@@ -1,6 +1,6 @@
-###### Artigo 2.º — Definições
+###### Artigo 2.º
 
-Para efeitos da presente decisão, entende-se por:
+Definições
 
 1. «Pré-escolar», a actividade educativa organizada que tem lugar antes do início do ensino primário obrigatório;
 
@@ -20,13 +20,9 @@ Para efeitos da presente decisão, entende-se por:
 
 9. «Pessoa presente no mercado de trabalho», um trabalhador por conta própria ou por conta de outrem ou uma pessoa disponível para efeitos de emprego;
 
-10. «Estabelecimento de ensino superior»: a) Qualquer tipo de estabelecimento de ensino superior, em conformidade com a legislação ou as práticas nacionais, que confira graus reconhecidos ou outras qualificações reconhecidas de nível superior, independentemente da denominação desses estabelecimentos nos Estados-Membros; b) Qualquer estabelecimento que ofereça educação ou formação profissional de nível superior;
-
 a) Qualquer tipo de estabelecimento de ensino superior, em conformidade com a legislação ou as práticas nacionais, que confira graus reconhecidos ou outras qualificações reconhecidas de nível superior, independentemente da denominação desses estabelecimentos nos Estados-Membros;
 
 b) Qualquer estabelecimento que ofereça educação ou formação profissional de nível superior;
-
-11. «Mestrados conjuntos», cursos de mestrado do ensino superior que: a) Abranjam pelo menos três estabelecimentos de ensino superior de três Estados-Membros diferentes; b) Apliquem um programa curricular que abranja um período de estudos em pelo menos dois desses três estabelecimentos; c) Disponham de mecanismos integrados para o reconhecimento dos períodos de estudos efectuados nos estabelecimentos de ensino parceiros, com base no Sistema de Transferência de Créditos da União Europeia ou compatíveis com esse sistema; d) Culminem na atribuição, pelos estabelecimentos participantes, de diplomas conjuntos, duplos ou múltiplos, reconhecidos ou acreditados pelos Estados-Membros;
 
 a) Abranjam pelo menos três estabelecimentos de ensino superior de três Estados-Membros diferentes;
 

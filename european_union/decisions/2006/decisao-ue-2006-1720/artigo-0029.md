@@ -1,12 +1,10 @@
-###### Artigo 29.º — Objectivos do programa Grundtvig
+###### Artigo 29.º
 
-1. Além dos objectivos do Programa de Aprendizagem ao Longo da Vida enunciados no artigo 1., o programa Grundtvig tem os seguintes objectivos específicos:
+Objectivos do programa Grundtvig
 
 a) Responder ao desafio que o envelhecimento da população europeia representa no domínio da educação;
 
 b) Contribuir para oferecer aos adultos percursos com vista à melhoria dos seus conhecimentos e competências.
-
-2. O programa Grundtvig tem os seguintes objectivos operacionais:
 
 a) Melhorar a qualidade e a acessibilidade, em toda a Europa, da mobilidade das pessoas envolvidas na educação de adultos, e aumentá-la em termos quantitativos de modo a apoiar a mobilidade de pelo menos 7 000 dessas pessoas por ano, até 2013;
 

@@ -1,6 +1,6 @@
-###### Artigo 16.º — Acesso ao programa Comenius
+###### Artigo 16.º
 
-No quadro do Programa de Aprendizagem ao Longo da Vida, o programa Comenius destina-se:
+Acesso ao programa Comenius
 
 a) A alunos da educação escolar, até ao final do ensino secundário;
 

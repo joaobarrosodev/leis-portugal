@@ -1,6 +1,6 @@
-###### Artigo 4.º — Acesso ao Programa de Aprendizagem ao Longo da Vida
+###### Artigo 4.º
 
-O Programa de Aprendizagem ao Longo da Vida destina-se:
+Acesso ao Programa de Aprendizagem ao Longo da Vida
 
 a) A alunos, estudantes, formandos e educandos adultos;
 

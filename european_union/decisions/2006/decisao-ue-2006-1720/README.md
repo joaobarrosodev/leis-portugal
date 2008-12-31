@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-11-24 | Decisão 2006/1720/CE do Parlamento Europeu e do Conselho, de 15 de Novembro de 2006 |
+| 2008-12-31 | DECISÃO N. o 1357/2008/CE |

@@ -1,6 +1,6 @@
-###### Artigo 28.º — Acesso ao programa Grundtvig
+###### Artigo 28.º
 
-No quadro do Programa de Aprendizagem ao Longo da Vida, o programa Grundtvig destina-se:
+Acesso ao programa Grundtvig
 
 a) A educandos inseridos na educação de adultos;
 

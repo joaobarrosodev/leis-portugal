@@ -1,8 +1,6 @@
-###### Artigo 26.º — Acções do programa Leonardo da Vinci
+###### Artigo 26.º
 
-1. O programa Leonardo da Vinci pode apoiar as seguintes acções:
-
-a) A mobilidade das pessoas referida na alínea a) do n.º 1 do artigo 5.º No quadro da organização ou do apoio à organização dessas acções de mobilidade, devem ser tomadas as medidas preparatórias necessárias, nomeadamente em termos de preparação linguística, e efectuadas as devidas diligências para assegurar a supervisão e o apoio adequados das pessoas que nelas participem. Essa mobilidade pode incluir: i) estágios transnacionais em empresas ou estabelecimentos de formação, ii) estágios e intercâmbios destinados a aprofundar a formação profissional de formadores e conselheiros de orientação profissional, bem como dos responsáveis por estabelecimentos de formação, e das pessoas encarregadas da formação e da orientação profissional nas empresas;
+Acções do programa Leonardo da Vinci
 
 i) estágios transnacionais em empresas ou estabelecimentos de formação,
 

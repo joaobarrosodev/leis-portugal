@@ -1,6 +1,6 @@
-###### Artigo 3.º — Subprogramas
+###### Artigo 3.º
 
-1. Os subprogramas sectoriais são os seguintes:
+Subprogramas
 
 a) O programa Comenius, que atende às necessidades de ensino e de aprendizagem de todos os participantes na educação pré-escolar e no ensino escolar até ao final do secundário, bem como dos estabelecimentos e organismos que oferecem essa educação e esse ensino;
 
@@ -10,8 +10,6 @@ c) O programa Leonardo da Vinci, que atende às necessidades de ensino e de apre
 
 d) O programa Grundtvig, que atende às necessidades de ensino e aprendizagem dos intervenientes em todas as formas de educação para adultos, bem como às necessidades dos estabelecimentos e organizações que oferecem ou promovem essa educação.
 
-2. O programa transversal abrange as seguintes quatro actividades principais:
-
 a) A cooperação em matéria de políticas e a inovação no domínio da aprendizagem ao longo da vida;
 
 b) A promoção da aprendizagem de línguas;
@@ -19,8 +17,6 @@ b) A promoção da aprendizagem de línguas;
 c) O desenvolvimento de conteúdos, serviços, pedagogias e práticas inovadores, baseados nas TIC, no domínio da aprendizagem ao longo da vida;
 
 d) A divulgação e exploração dos resultados das acções apoiadas no quadro do programa e de programas anteriores com ele relacionados e o intercâmbio de boas práticas.
-
-3. O programa Jean Monnet presta apoio a instituições e actividades no domínio da integração europeia. Abrange as seguintes três actividades principais:
 
 a) A Acção Jean Monnet;
 
