@@ -60,6 +60,8 @@
 
 [Artigo 11.º — Forma de inscrição](anexo/artigo-0011.md)
 
+[Artigo 11.º-B — Não aceitação do pedido de inscrição](anexo/artigo-0011-b.md)
+
 [Artigo 12.º — Inscrição oficiosa](anexo/artigo-0012.md)
 
 ### Capítulo II — Número e cartão de identificação
@@ -80,9 +82,13 @@
 
 [Artigo 20.º — Actualização e substituição](anexo/artigo-0020.md)
 
-### Capítulo III — Protecção de dados
+### Capítulo III — Base de dados do ficheiro central de pessoas colectivas
 
-[Artigo 21.º — Função dos dados](anexo/artigo-0021.md)
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
+
+[Artigo 21.º — Funções e actualização dos dados](anexo/artigo-0021.md)
+
+[Artigo 21.º-A — Dados pessoais recolhidos](anexo/artigo-0021-a.md)
 
 [Artigo 22.º — Comunicação dos dados](anexo/artigo-0022.md)
 
@@ -102,7 +108,7 @@
 
 [Artigo 30.º — Entidade responsável](anexo/artigo-0030.md)
 
-[Artigo 31.º — Sigilo profissional](anexo/artigo-0031.md)
+[Artigo 31.º — Dever de sigilo](anexo/artigo-0031.md)
 
 ## Título III — Admissibilidade de firmas e denominações
 
@@ -142,6 +148,8 @@
 
 [Artigo 46.º — Pedido de certificado](anexo/artigo-0046.md)
 
+[Artigo 46.º-A — Não aceitação do pedido de certificado](anexo/artigo-0046-a.md)
+
 [Artigo 47.º — Informação sobre viabilidade de firma ou denominação](anexo/artigo-0047.md)
 
 [Artigo 48.º — Reserva de firma ou denominação](anexo/artigo-0048.md)
@@ -150,17 +158,21 @@
 
 [Artigo 50.º — Ordem de prioridade](anexo/artigo-0050.md)
 
-[Artigo 51.º — Emissão do certificado](anexo/artigo-0051.md)
+[Artigo 50.º-A — Aprovação automática de firmas e denominações](anexo/artigo-0050-a.md)
+
+[Artigo 50.º-B — Notificação do indeferimento de pedido de certificado](anexo/artigo-0050-b.md)
+
+[Artigo 51.º — Disponibilização do certificado](anexo/artigo-0051.md)
 
 [Artigo 52.º — Invalidação e desistência](anexo/artigo-0052.md)
 
 [Artigo 53.º — Validade do certificado](anexo/artigo-0053.md)
 
-[Artigo 54.º — Efeitos do certificado na celebração de actos públicos](anexo/artigo-0054.md)
+[Artigo 54.º — Efeitos do certificado na celebração de actos](anexo/artigo-0054.md)
 
-[Artigo 55.º — Nulidade da escritura](anexo/artigo-0055.md)
+[Artigo 55.º — Nulidade do acto](anexo/artigo-0055.md)
 
-[Artigo 56.º — Efeitos do certificado nos actos de registo](anexo/artigo-0056.md)
+[Artigo 56.º — Obrigatoriedade de verificação da emissão de certificado](anexo/artigo-0056.md)
 
 [Artigo 57.º — Efeitos do certificado no registo de nome de estabelecimento](anexo/artigo-0057.md)
 
@@ -170,33 +182,31 @@
 
 ### Capítulo IV — Vicissitudes
 
-[Artigo 60.º — Perda do direito ao uso de firmas e denominações](anexo/artigo-0060.md)
+[Artigo 60.º — Perda do direito ao uso de firmas e denominações por violação dos princípios da verdade e novidade](anexo/artigo-0060.md)
 
-[Artigo 61.º — Perda do direito ao uso de firmas e denominações por requerimento](anexo/artigo-0061.md)
+[Artigo 61.º — Perda do direito ao uso de firmas e denominações por falta de inscrição ou não exercício de actividade](anexo/artigo-0061.md)
 
 [Artigo 62.º — Uso ilegal de firma ou denominação](anexo/artigo-0062.md)
 
-## Título IV — Direitos e garantias dos particulares
+## Título IV — Impugnação de decisões
 
-### Capítulo I — Recurso hierárquico
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 [Artigo 63.º — Admissibilidade](anexo/artigo-0063.md)
 
 [Artigo 64.º — Prazo de interposição](anexo/artigo-0064.md)
 
-[Artigo 65.º — Procedimento](anexo/artigo-0065.md)
+[Artigo 65.º — Tramitação do recurso hierárquico](anexo/artigo-0065.md)
 
-### Capítulo II — Recurso contencioso
+[Artigo 66.º — Direito subsidiário](anexo/artigo-0066.md)
 
-[Artigo 66.º — Admissibilidade](anexo/artigo-0066.md)
-
-[Artigo 67.º — Legitimidade](anexo/artigo-0067.md)
+[Artigo 67.º — Legitimidade para a impugnação judicial](anexo/artigo-0067.md)
 
 [Artigo 68.º — Objecto dos recursos de não requerentes](anexo/artigo-0068.md)
 
-[Artigo 69.º — Prazo](anexo/artigo-0069.md)
+[Artigo 69.º — Prazo da impugnação judicial](anexo/artigo-0069.md)
 
-[Artigo 70.º — Requerimento](anexo/artigo-0070.md)
+[Artigo 70.º — Tramitação da impugnação judicial](anexo/artigo-0070.md)
 
 [Artigo 71.º — Actos subsequentes](anexo/artigo-0071.md)
 
@@ -251,3 +261,5 @@
 [Artigo 90.º — Isenção de emolumentos](anexo/artigo-0090.md)
 
 [Artigo 91.º — Impressos](anexo/artigo-0091.md)
+
+[Artigo 92.º — Direito subsidiário](anexo/artigo-0092.md)

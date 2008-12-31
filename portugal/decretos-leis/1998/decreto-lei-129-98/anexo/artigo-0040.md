@@ -4,4 +4,6 @@
 
 2 - O nome do titular pode ser abreviado, com os limites referidos no n.º 3 do artigo 38.º
 
-3 - Ao uso exclusivo da firma do estabelecimento individual de responsabilidade limitada é aplicável o disposto nos n.os 4 e 5 do artigo 38.º
+3 - Ao uso exclusivo da firma do estabelecimento individual de responsabilidade limitada é aplicável o disposto no n.º 4 do artigo 38.º
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31

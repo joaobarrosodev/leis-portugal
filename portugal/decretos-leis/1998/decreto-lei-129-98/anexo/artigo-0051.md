@@ -1,7 +1,9 @@
-###### Artigo 51.º — Emissão do certificado
+###### Artigo 51.º — Disponibilização do certificado
 
-1 - O certificado de admissibilidade pode ser emitido no próprio pedido ou em documento separado e, em qualquer caso, é datado, assinado por entidade competente nos termos da lei e autenticado.
+1 - O certificado de admissibilidade de firma ou denominação é disponibilizado exclusivamente de forma electrónica.
 
-2 - O disposto no número anterior é aplicável, com as necessárias adaptações, ao certificado negativo.
+2 - (Revogado).
 
-3 - Os aditamentos sociais podem ser representados de forma abreviada.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
