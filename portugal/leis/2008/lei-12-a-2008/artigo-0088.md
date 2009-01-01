@@ -6,4 +6,6 @@
 
 3 - Os actuais trabalhadores contratados por tempo indeterminado que exercem funções em condições diferentes das referidas no artigo 10.º mantêm o contrato por tempo indeterminado, com o conteúdo decorrente da presente lei.
 
-4 - Os actuais trabalhadores nomeados definitivamente que exercem funções em condições diferentes das referidas no artigo 10.º mantêm os regimes de cessação da relação jurídica de emprego público e de reorganização de serviços e colocação de pessoal em situação de mobilidade especial próprios da nomeação definitiva e transitam, sem outras formalidades, para a modalidade de contrato por tempo indeterminado.
+4 - Os actuais trabalhadores nomeados definitivamente que exercem funções em condições diferentes das referidas no artigo 10.º mantêm os regimes de cessação da relação jurídica de emprego público e de reorganização de serviços e colocação de pessoal em situação de mobilidade especial próprios da nomeação definitiva e transitam, sem outras formalidades, para a modalidade de contrato por tempo indeterminado, com o conteúdo decorrente da presente lei.
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

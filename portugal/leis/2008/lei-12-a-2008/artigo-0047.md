@@ -10,7 +10,7 @@ c) Cinco menções imediatamente inferiores às referidas na alínea anterior, d
 
 2 - Determinados os trabalhadores que preenchem cada um dos universos definidos, são ordenados, dentro de cada universo, por ordem decrescente da classificação quantitativa obtida na última avaliação do seu desempenho.
 
-3 - Em face da ordenação referida no número anterior o montante máximo dos encargos fixado por cada universo, nos termos dos n.os 2 e 3 do artigo anterior, é distribuído, pela ordem mencionada, por forma que cada trabalhador altere o seu posicionamento na categoria para a posição remuneratória imediatamente seguinte àquela em que se encontra.
+3 - Em face da ordenação referida no número anterior o montante máximo dos encargos fixado por cada universo, nos termos dos n.os 2 e 3 do artigo anterior, é distribuído, pela ordem mencionada, por forma a que cada trabalhador altere o seu posicionamento na categoria para a posição remuneratória imediatamente seguinte àquela em que se encontra.
 
 4 - Não há lugar a alteração do posicionamento remuneratório quando, não obstante reunidos os requisitos previstos no n.º 1, o montante máximo dos encargos fixado para o universo em causa se tenha previsivelmente esgotado, no quadro da execução orçamental em curso, com a alteração relativa a trabalhador ordenado superiormente.
 
@@ -27,3 +27,5 @@ c) Um ponto por cada menção imediatamente inferior à referida na alínea ante
 d) Um ponto negativo por cada menção correspondente ao mais baixo nível de avaliação.
 
 7 - Na falta de lei especial em contrário, a alteração do posicionamento remuneratório reporta-se a 1 de Janeiro do ano em que tem lugar.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

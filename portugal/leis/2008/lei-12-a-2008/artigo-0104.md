@@ -6,4 +6,10 @@
 
 3 - No caso previsto no número anterior, os trabalhadores, até ulterior alteração do posicionamento remuneratório, da categoria ou da carreira, mantêm o direito à remuneração base que vêm, ou viriam, auferindo, a qual é objecto de alteração em idêntica proporção à que resulte da aplicação do n.º 4 do artigo 68.º
 
-4 - Considera-se termo inicial do reposicionamento remuneratório referido nos números anteriores a data da entrada em vigor do RCTFP, independentemente do tempo de serviço que os trabalhadores tenham prestado no escalão e índice em que se encontravam colocados ou em posição a que corresponda a remuneração base que vêm, ou viriam, auferindo.
+4 - (Revogado.)
+
+5 - No caso previsto no n.º 2, quando, em momento ulterior, os trabalhadores devam alterar a sua posição remuneratória na categoria, e da alteração para a posição seguinte resultasse um acréscimo remuneratório inferior a um montante pecuniário fixado na portaria referida no n.º 2 do artigo 68.º, aquela alteração tem lugar para a posição que se siga a esta, quando a haja.
+
+6 - O montante pecuniário referido no número anterior pode ser alterado na sequência da negociação prevista no n.º 4 do artigo 68.º
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

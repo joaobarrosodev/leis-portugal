@@ -266,6 +266,8 @@
 
 [Artigo 103.º — Conversão das requisições, destacamentos, cedências ocasionais e especiais e afectações específicas](artigo-0103.md)
 
+[Artigo 103.º-A — Posições remuneratórias complementares](artigo-0103-a.md)
+
 [Artigo 104.º — Reposicionamento remuneratório](artigo-0104.md)
 
 [Artigo 105.º — Remuneração dos estagiários](artigo-0105.md)
@@ -295,5 +297,7 @@
 [Artigo 117.º — Aplicação dos novos regimes](artigo-0117.md)
 
 [Artigo 118.º — Entrada em vigor e produção de efeitos](artigo-0118.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (referido no n.º 2 do artigo 49.º)](anexo/anexo.md)

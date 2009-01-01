@@ -6,6 +6,8 @@
 
 3 - O disposto no número anterior tem como limite a posição remuneratória máxima para a qual tenham alterado o seu posicionamento os trabalhadores que, no âmbito do mesmo universo, se encontrem ordenados superiormente.
 
-4 - As alterações do posicionamento remuneratório previstas no presente artigo são particularmente fundamentadas e tornadas públicas, com o teor integral da respectiva fundamentação e do parecer do Conselho Coordenador da Avaliação, ou o órgão com competência equiparada, por publicação em espaço próprio da 2.ª série do Diário da República, por afixação no órgão ou serviço e por inserção em página electrónica.
+4 - As alterações do posicionamento remuneratório previstas no presente artigo são particularmente fundamentadas e tornadas públicas, com o teor integral da respectiva fundamentação e do parecer do Conselho Coordenador de Avaliação, ou do órgão com competência equiparada, por publicação em espaço próprio da 2.ª série do Diário da República, por afixação no órgão ou serviço e por inserção em página electrónica.
 
 5 - É aplicável o disposto no n.º 7 do artigo anterior.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

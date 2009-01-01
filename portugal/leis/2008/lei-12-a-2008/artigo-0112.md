@@ -1,6 +1,6 @@
 ###### Artigo 112.º — Revisão dos suplementos remuneratórios
 
-1 - Tendo em vista a sua conformação com o disposto na presente lei, os suplementos remuneratórios que tenham sido criados por lei especial são revistos no prazo de 180 dias por forma que:
+1 - Tendo em vista a sua conformação com o disposto na presente lei, os suplementos remuneratórios que tenham sido criados por lei especial são revistos no prazo de 180 dias por forma a que:
 
 a) Sejam mantidos, total ou parcialmente, como suplementos remuneratórios;
 
@@ -15,3 +15,5 @@ c) Deixem de ser auferidos.
 4 - Ao montante pecuniário referido no n.º 2 é aplicável o regime então em vigor do respectivo suplemento remuneratório.
 
 5 - Não é aplicável o disposto nos n.os 2 e seguintes quando o suplemento remuneratório tenha sido criado ou alterado por acto não legislativo depois da entrada em vigor da Lei n.º 43/2005, de 29 de Agosto.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

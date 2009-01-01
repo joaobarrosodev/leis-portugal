@@ -9,3 +9,7 @@
 4 - As carreiras e, ou, categorias referidas no n.º 1 constam de decreto-lei a publicar no prazo de 180 dias.
 
 5 - Os órgãos ou serviços não podem recrutar ou recorrer a mobilidade geral de trabalhadores não integrados nas carreiras ou não titulares das categorias referidas no n.º 1 para o exercício das funções que lhes correspondam.
+
+6 - O decreto-lei referido no n.º 4 pode prever uma categoria de carreira geral por cuja integração os trabalhadores que devessem manter-se integrados nas carreiras ou titulares das categorias que subsistam podem optar nos termos que nele sejam fixados.
+
+> Alterado pelo/a Artigo 37.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

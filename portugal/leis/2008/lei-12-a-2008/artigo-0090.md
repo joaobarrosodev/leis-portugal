@@ -10,4 +10,6 @@ b) Para a modalidade de contrato por tempo indeterminado, em período experiment
 
 3 - Os actuais trabalhadores em comissão de serviço, ainda que extraordinária, em serviços em regime de instalação transitam para a modalidade adequada de mobilidade interna.
 
-4 - Os actuais trabalhadores nomeados em comissão de serviço em outras situações transitam para a modalidade de comissão de serviço com o conteúdo decorrente da presente lei.
+4 - Os actuais trabalhadores em comissão de serviço em outras situações transitam para a modalidade de comissão de serviço com o conteúdo decorrente da presente lei.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

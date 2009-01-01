@@ -8,10 +8,12 @@
 
 a) À categoria inferior corresponde um número mínimo de oito posições remuneratórias;
 
-b) A cada uma das categorias sucessivamente superiores corresponde um número proporcionalmente decrescente de posições remuneratórias por forma que:
+b) A cada uma das categorias sucessivamente superiores corresponde um número proporcionalmente decrescente de posições remuneratórias por forma a que:
 
 i) Estando a carreira desdobrada em duas categorias, seja de quatro o número mínimo das posições remuneratórias da categoria superior;
 
 ii) Estando a carreira desdobrada em três categorias, seja de cinco e de duas o número mínimo das posições remuneratórias das categorias sucessivamente superiores;
 
 iii) Estando a carreira desdobrada em quatro categorias, seja de seis, quatro e duas o número mínimo das posições remuneratórias das categorias sucessivamente superiores.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)

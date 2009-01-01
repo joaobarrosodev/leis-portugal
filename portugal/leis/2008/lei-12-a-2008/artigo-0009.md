@@ -10,4 +10,6 @@
 
 a) Do exercício de cargos não inseridos em carreiras, designadamente dos dirigentes;
 
-b) Da frequência de curso de formação específico ou da aquisição de certo grau académico ou de certo título profissional antes do período experimental com que se inicia a nomeação ou o contrato, para o exercício de funções integrado em carreira, em ambos os casos por parte de quem seja sujeito de uma relação jurídica de emprego público por tempo indeterminado constituída previamente.
+b) Da frequência de curso de formação específico ou da aquisição de certo grau académico ou de certo título profissional antes do período experimental com que se inicia a nomeação ou o contrato para o exercício de funções integrado em carreira, em ambos os casos por parte de quem seja sujeito de uma relação jurídica de emprego público por tempo indeterminado constituída previamente.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 22-A/2008 - Diário da República n.º 81/2008, 1º Suplemento, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-a-2008-249529)
