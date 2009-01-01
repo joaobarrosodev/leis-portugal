@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-10-01 | Declaração de Rectificação n.º 11-G/2003 |
 | 2006-03-01 | Decreto-Lei n.º 41/2006 |
 | 2008-07-01 | Decreto-Lei n.º 87/2008 |
+| 2009-01-01 | Decreto-Lei n.º 201/2009 e mais 1 ato |

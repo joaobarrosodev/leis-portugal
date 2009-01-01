@@ -38,13 +38,19 @@
 
 [Artigo 12.º — Equiparação de cursos](artigo-0012.md)
 
+[Artigo 12.º-A — Condições específicas de atribuição do abono de família pré-natal](artigo-0012-a.md)
+
 [Artigo 13.º — Condições específicas de atribuição do subsídio de funeral](artigo-0013.md)
 
 ### Capítulo III — Determinação dos montantes das prestações
 
 [Artigo 14.º — Determinação dos montantes do abono de família para crianças e jovens](artigo-0014.md)
 
+[Artigo 14.º-A — Majoração do abono de família para crianças e jovens do segundo titular e seguintes](artigo-0014-a.md)
+
 [Artigo 15.º — Montante adicional](artigo-0015.md)
+
+[Artigo 15.º-A — Montante do abono de família pré-natal](artigo-0015-a.md)
 
 [Artigo 16.º — Montante do subsídio de funeral](artigo-0016.md)
 
@@ -52,13 +58,17 @@
 
 [Artigo 18.º — Actualização](artigo-0018.md)
 
-### Capítulo IV — Duração do abono de família para crianças e jovens
+### Capítulo IV — Duração do abono de família para crianças e jovens e do abono de família pré-natal
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01
 
 [Artigo 19.º — Início](artigo-0019.md)
 
 [Artigo 20.º — Período de concessão](artigo-0020.md)
 
 [Artigo 21.º — Situações especiais](artigo-0021.md)
+
+[Artigo 21.º-A — Início e período de concessão do abono de família pré-natal](artigo-0021-a.md)
 
 [Artigo 22.º — Suspensão e retoma do direito](artigo-0022.md)
 
@@ -92,6 +102,10 @@
 
 [Artigo 32.º — Prazo para requerer](artigo-0032.md)
 
+[Artigo 32.º-A — Requerimento do abono pré-natal](artigo-0032-a.md)
+
+[Artigo 32.º-B — Dispensa do requerimento do abono de família para crianças e jovens](artigo-0032-b.md)
+
 #### Secção II — Declarações e meios de prova
 
 ##### Subsecção I — Declarações
@@ -123,6 +137,8 @@
 [Artigo 44.º — Prazo para apresentação da prova anual da situação escolar](artigo-0044.md)
 
 [Artigo 45.º — Efeitos da falta de apresentação da prova escolar](artigo-0045.md)
+
+[Artigo 45.º-A — Meios de prova do abono pré-natal](artigo-0045-a.md)
 
 [Artigo 46.º — Falta de provas ou declarações](artigo-0046.md)
 
