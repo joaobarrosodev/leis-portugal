@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Incidência da quota](estatuto-da-aposentacao/artigo-0006.md)
 
+[Artigo 6.º-A — Contribuições](estatuto-da-aposentacao/artigo-0006-a.md)
+
 [Artigo 7.º — Relação contributiva](estatuto-da-aposentacao/artigo-0007.md)
 
 [Artigo 8.º — Entrega de valores](estatuto-da-aposentacao/artigo-0008.md)
@@ -28,7 +30,7 @@
 
 [Artigo 10.º — (Pagamento directo da quota)](estatuto-da-aposentacao/artigo-0010.md)
 
-[Artigo 11.º — Comissão e serviço militar](estatuto-da-aposentacao/artigo-0011.md)
+[Artigo 11.º — (Comissão e serviço militar](estatuto-da-aposentacao/artigo-0011.md)
 
 [Artigo 12.º — (Comissão no ultramar)](estatuto-da-aposentacao/artigo-0012.md)
 
