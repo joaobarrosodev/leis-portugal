@@ -10,8 +10,10 @@ b) Reembolso de 50% no período superior a um ano mas inferior ou igual a dois a
 
 c) Reembolso de 25% no período superior a dois anos mas inferior ou igual a três anos.
 
-3 - Para efeitos de reembolso do imposto, o requerente apresenta na alfândega da sua área de residência comprovativo do cancelamento da matrícula nacional, bem como documento que comprove que o veículo foi matriculado no país de destino.
+3 - Para efeitos de reembolso do imposto, o requerente apresenta na alfândega comprovativo do cancelamento da matrícula nacional, bem como cópia da declaração de expedição do veículo ou, no caso de se tratar de uma exportação, cópia do documento administrativo único com a autorização de saída do veículo nele averbada.
 
 4 - O pedido de reembolso é apresentado no prazo máximo de um ano desde a data da expedição ou exportação e o seu deferimento depende da inexistência de dívidas tributárias ao Estado em fase de cobrança coerciva, sem que haja reclamação graciosa, impugnação judicial, recurso judicial, oposição à execução ou pagamento em prestações com prestação de garantia.
 
 5 - O reembolso é efectuado após verificação do cumprimento de todos os requisitos estipulados no n.º 3, não sendo devido quando o seu valor a restituir seja inferior a (euro) 30.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

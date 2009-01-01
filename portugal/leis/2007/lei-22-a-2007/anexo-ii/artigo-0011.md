@@ -6,4 +6,14 @@ Veículos de peso bruto inferior a 12 t
 
 (ver documento original)
 
+Veículos a motor de peso bruto (igual ou maior que) 12 t
+
+(ver documento original)
+
+Veículos articulados e conjuntos de veículos
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 91.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 68.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -2,8 +2,10 @@
 
 1 - Os operadores reconhecidos estão obrigados à apresentação da DAV, em qualquer alfândega com competência em matéria deste imposto, no prazo máximo de 20 dias úteis após a ocorrência do facto gerador do imposto.
 
-2 - Apresentada a DAV pelos operadores reconhecidos, os veículos tributáveis permanecem em suspensão de imposto pelo período máximo de seis meses, termo até ao qual deve ser apresentado o pedido de introdução no consumo ou realizada a expedição, exportação ou sujeição dos veículos a outro regime fiscal de apuramento do regime suspensivo, considerando-se de outro modo haver introdução ilegal no consumo.
+2 - Apresentada a DAV pelos operadores reconhecidos, os veículos tributáveis permanecem em suspensão de imposto pelo período máximo de dois anos, termo até ao qual deve ser apresentado o pedido de introdução no consumo ou realizada a expedição, exportação ou sujeição dos veículos a outro regime fiscal de apuramento do regime suspensivo, considerando-se, de outro modo, haver introdução ilegal no consumo.
 
 3 - Enquanto perdure a suspensão de imposto, o local de armazenagem usado pelos operadores reconhecidos é considerado como área de entreposto fiscal, não sendo permitido que os veículos usados dele saiam sem autorização expressa do director da alfândega territorialmente competente, considerando-se de outro modo haver introdução ilegal no consumo.
 
 4 - Os operadores reconhecidos que introduzam no consumo veículos usados ficam sujeitos à apresentação da documentação referida no n.º 2 do artigo 20.º
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

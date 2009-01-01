@@ -2,7 +2,7 @@
 
 1 - Os automóveis ligeiros de passageiros e de utilização mista que se destinem ao serviço de aluguer com condutor - táxis, letra 'A' e letra 'T', introduzidos no consumo e que apresentem até quatro anos de uso, contados desde a atribuição da primeira matrícula e respectivos documentos, beneficiam de uma isenção correspondente a 70 % do montante do imposto.
 
-2 - Os veículos referidos no número anterior que se apresentem equipados com motores preparados para o consumo exclusivo, no seu sistema de propulsão, de gás de petróleo liquefeito, de gás natural ou de energia eléctrica, ou com motores híbridos que permitam o seu consumo juntamente com gasolina ou gasóleo, ficam integralmente isentos de imposto.
+2 - Os veículos referidos no número anterior que se encontrem equipados com motores preparados para o consumo exclusivo, no seu sistema de propulsão, de gás de petróleo liquefeito, gás natural ou de energia eléctrica, ou com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de energia eléctrica ou solar quer de gasolina ou gasóleo, ficam integralmente isentos de imposto.
 
 3 - A isenção prevista no número anterior é aplicável também aos veículos adaptados ao acesso e transporte de deficientes nos termos definidos regulamentarmente, por portaria conjunta dos membros do Governo responsáveis pelas áreas das Finanças e da Reabilitação, independentemente do respectivo sistema de combustão.
 
@@ -19,5 +19,7 @@ c) Os veículos objecto de redução do imposto não podem ser alugados ou cedid
 d) Os alugueres devem ser titulados por contrato, devendo os veículos circular acompanhados de documento emitido pela locadora, que identifique o locatário, a residência e o período de tempo de aluguer do veículo.
 
 6 - O estatuto de entidade beneficiária exige a inscrição prévia na Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, instruído com cópia do alvará para o exercício da actividade e prova da qualidade da forma societária do sujeito passivo, sendo as reduções do imposto para os veículos requeridas através de formulário próprio, anterior ou concomitante à apresentação da declaração aduaneira de veículos (DAV).
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 66.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

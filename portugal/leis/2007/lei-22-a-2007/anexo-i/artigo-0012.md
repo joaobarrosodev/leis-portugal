@@ -6,7 +6,7 @@
 
 a) Apresentar, processar e imprimir a declaração aduaneira de veículos, na admissão ou importação de veículos, associando-lhe pedido de isenção ou redução do imposto;
 
-b) Deter os veículos tributáveis em suspensão de imposto por prazo máximo de três anos depois de apresentada a declaração aduaneira de veículos;
+b) Deter os veículos tributáveis em suspensão de imposto por prazo máximo de dois anos depois de apresentada a declaração aduaneira de veículos;
 
 c) Alienar os veículos novos a outro operador registado enquanto permaneçam em suspensão de imposto;
 
@@ -21,3 +21,5 @@ b) Conservar as facturas e os certificados de conformidade respeitantes aos veí
 c) Apresentar os veículos tributáveis que se encontrem em regime de suspensão sempre que tal lhe seja solicitado;
 
 d) Prestar-se aos varejos e outros controlos determinados pela Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo.
+
+> Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
