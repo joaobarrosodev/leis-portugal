@@ -8,4 +8,12 @@
 
 4 - As comparações de preços com os medicamentos de referência fazem-se com as mesmas apresentações de igual dosagem e, relativamente a apresentações diferentes, o preço de venda ao público é o resultante da comparação, em termos unitários, com o PVP da apresentação mais aproximada do medicamento de referência.
 
-5 - O disposto nos números anteriores não produz efeitos quanto aos preços de referência aprovados e a aprovar até 15 de Setembro de 2008 para entrada em vigor no dia 1 de Outubro de 2008.
+5 - O disposto nos números anteriores não produz efeitos quanto aos preços de referência aprovados e a aprovar:
+
+a) Até 15 de Setembro de 2008, para entrada em vigor no dia 1 de Outubro de 2008;
+
+b) Até 15 de Dezembro de 2008, para entrada em vigor no dia 1 de Janeiro de 2009;
+
+c) Até 15 de Março de 2009, para entrada em vigor no dia 1 de Abril de 2009.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1551/2008 - Diário da República n.º 252/2008, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1551-2008-444245), em vigor a partir de 2009-01-01
