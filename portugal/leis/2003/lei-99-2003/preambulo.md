@@ -15,3 +15,7 @@ A Assembleia da República decreta, nos termos da alínea c) do artigo 161.º da
 > Alterado pelo/a [Lei n.º 9/2006 - Diário da República n.º 56/2006, Série I-A de 2006-03-20](https://diariodarepublica.pt/dr/detalhe/lei/9-2006-667891), em vigor a partir de 2006-03-25
 
 > Alterado pelo/a Artigo 13.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
+
+> Alterado pelo/a Artigo 118.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, Suplemento n.º 1, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2009-01-01
+
+> Alterado pelo/a Artigo 23.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01
