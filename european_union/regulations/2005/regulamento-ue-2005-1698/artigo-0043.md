@@ -20,4 +20,4 @@ b) Plantação de árvores de Natal.
 
 3. No caso de espécies de crescimento rápido para cultivo a curto prazo, o apoio à florestação só é concedido para os custos de implantação.
 
-4. O apoio a agricultores ou outras pessoas singulares e entes de direito privado é limitado aos valores máximos estabelecidos no anexo.
+4. O apoio a agricultores ou outras pessoas singulares e entes de direito privado é limitado aos valores máximos estabelecidos no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

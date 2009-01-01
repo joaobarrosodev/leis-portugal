@@ -14,7 +14,7 @@ b) A estratégia escolhida para a acção conjunta da Comunidade e do Estado-Mem
 
 c) As prioridades temáticas e territoriais para o desenvolvimento rural no âmbito de cada eixo, incluindo os principais objectivos quantificados e os indicadores de acompanhamento e avaliação adequados;
 
-d) Uma lista dos programas de desenvolvimento rural para execução do plano estratégico nacional e uma afectação indicativa do FEADER para cada programa, incluindo os montantes a que se refere o n.º 2 do artigo 12.º do Regulamento (CE) n.º 1290/2005;
+d) Uma lista dos programas de desenvolvimento rural para execução do plano estratégico nacional, uma afectação indicativa do FEADER para cada programa, incluindo os montantes a que se refere o n.º 2 do artigo 12.º do Regulamento (CE) n.º 1290/2005, e uma indicação separada dos montantes a que se refere o n.º 5-A do artigo 69.º do presente regulamento;
 
 e) Os meios para assegurar a coordenação com os outros instrumentos da política agrícola comum, o FEDER, o FSE, o Fundo de Coesão, o Instrumento de Apoio Comunitário às Pescas e o BEI;
 

@@ -36,4 +36,4 @@ d) Estar inscrito num regime de segurança social.
 
 5. Se, no caso de um cedente, o Estado-Membro pagar uma pensão de reforma, o apoio à reforma antecipada é concedido a título de complemento, tendo em conta o montante da pensão nacional de reforma.
 
-6. O montante máximo do apoio está estabelecido no anexo.
+6. O montante máximo do apoio está estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

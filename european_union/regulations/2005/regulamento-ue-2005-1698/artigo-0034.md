@@ -6,6 +6,6 @@ Agricultura de semi-subsistência
 
 2. Os progressos verificados relativamente ao plano empresarial referido no n.º 1 são avaliados após três anos.
 
-3. O apoio é pago sob a forma de uma ajuda forfetária até ao montante máximo indicado no anexo e durante um período não superior a cinco anos.
+3. O apoio é pago sob a forma de uma ajuda forfetária até ao montante máximo indicado no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄** e durante um período não superior a cinco anos.
 
 4. O apoio é concedido aos pedidos aprovados até 31 de Dezembro de 2013

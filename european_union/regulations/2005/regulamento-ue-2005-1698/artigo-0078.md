@@ -14,4 +14,4 @@ d) Analisa e aprova o relatório de execução anual e o último relatório de e
 
 e) Pode propor à autoridade de gestão eventuais ajustamentos ou a revisão do programa, com vista a atingir os objectivos do FEADER definidos no artigo 4.º ou a melhorar a sua gestão, incluindo a gestão financeira;
 
-f) Analisa e aprova eventuais propostas de alteração do conteúdo da decisão da Comissão sobre a contribuição do FEADER.
+f) Analisa e aprova eventuais propostas de alteração substancial dos programas de desenvolvimento rural.

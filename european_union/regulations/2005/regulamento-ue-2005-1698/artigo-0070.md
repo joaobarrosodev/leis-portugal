@@ -24,6 +24,8 @@ ii) 55% das despesas públicas elegíveis nas outras regiões.
 
 4. Não obstante os limites máximos fixados no n.º 3, a contribuição do FEADER pode ser aumentada até 85% no que diz respeito aos programas das regiões ultraperiféricas e das ilhas menores do mar Egeu, na acepção do Regulamento (CEE) n.º 2019/93.
 
+Não obstante os limites máximos estabelecidos no n.º 3, a contribuição do FEADER para as operações dos tipos referidos no artigo 16.º –A do presente regulamento pode ser aumentada para 90 % para as regiões do Objectivo da Convergência e para 75 % para as regiões não elegíveis ao abrigo deste objectivo, até ao montante resultante da aplicação da modulação obrigatória prevista no n.º 4 do artigo 9.º e no n.º 3 do artigo 10.º do Regulamento (CE) n.º 73/2009, juntamente com, a partir de 2011, os montantes gerados no âmbito do artigo 136.º –A desse mesmo regulamento.
+
 4-A. O disposto nos n.^os^ 3 e 4 pode, em certos casos, não se aplicar a Portugal no montante de 320 milhões EUR.
 
 5. Para os Estados-Membros que optem por um programa específico nos termos do segundo parágrafo do n.º 3 do artigo 66.º, o limite máximo da contribuição do FEADER é de 50% das despesas públicas elegíveis.

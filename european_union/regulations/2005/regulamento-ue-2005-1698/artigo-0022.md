@@ -10,4 +10,4 @@ b) Possuam aptidões e competências profissionais adequadas;
 
 c) Apresentem um plano empresarial para o desenvolvimento das suas actividades agrícolas.
 
-2. O apoio é concedido até ao montante máximo estabelecido no anexo.
+2. O apoio é concedido até ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

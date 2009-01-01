@@ -16,7 +16,7 @@ a) Os requisitos referidos no ponto A do anexo III são aplicáveis a partir de 
 
 b) Os requisitos referidos no ponto B do anexo III são aplicáveis a partir de 1 de Janeiro de 2011;
 
-c) Os requisitos referidos no ponto C do anexo III são aplicáveis a partir de 1 de Janeiro de 2011.
+c) Os requisitos referidos no ponto C do anexo III são aplicáveis a partir de [**►M5**](http://publications.europa.eu/resource/celex/309R0074) 1 de Janeiro de 2013**◄**.
 
 Contudo, no que se refere à Bulgária e à Roménia, a aplicação dos artigos 3.º, 4.º, 6.º, 7.º e 9.º, na medida em que digam respeito aos requisitos legais de gestão, é facultativa até 31 de Dezembro de 2011. A partir de 1 de Janeiro de 2012, qualquer agricultor que beneficie de pagamentos ao abrigo do regime de pagamento único por superfície deve respeitar os requisitos legais de gestão referidos no anexo III do Regulamento (CE) n.º 1782/2003, de acordo com o seguinte calendário:
 
@@ -24,7 +24,7 @@ a) Os requisitos referidos no ponto A do anexo III são aplicáveis a partir de 
 
 b) Os requisitos referidos no ponto B do anexo III são aplicáveis a partir de 1 de Janeiro de 2014;
 
-c) Os requisitos referidos no ponto C do anexo III são aplicáveis a partir de 1 de Janeiro de 2014.
+c) Os requisitos referidos no ponto C do anexo III são aplicáveis a partir de [**►M5**](http://publications.europa.eu/resource/celex/309R0074) 1 de Janeiro de 2016**◄**.
 
 Os novos Estados-Membros podem também aplicar a opção prevista no segundo parágrafo sempre que decidam fazer cessar a aplicação do regime de pagamento único por superfície antes do termo do período de aplicação previsto no n.º 9 do artigo 143.º-B do Regulamento (CE) n.º 1782/2003.
 

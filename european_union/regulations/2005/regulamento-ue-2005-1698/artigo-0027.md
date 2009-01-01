@@ -6,4 +6,4 @@ Melhoria do valor económico das florestas
 
 2. Os investimentos são baseados em planos de gestão florestal e destinam-se a explorações florestais acima de uma certa dimensão a definir pelos Estados-Membros nos seus programas.
 
-3. O apoio é limitado à taxa máxima estabelecida no anexo.
+3. O apoio é limitado à taxa máxima estabelecida no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

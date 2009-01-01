@@ -10,4 +10,4 @@ a) Os requisitos legais de gestão e as boas condições agrícolas e ambientais
 
 b) As normas de segurança no trabalho baseadas em legislação comunitária.
 
-2. O apoio à utilização de serviços de aconselhamento é limitado aos valores máximos estabelecidos no anexo.
+2. O apoio à utilização de serviços de aconselhamento é limitado aos valores máximos estabelecidos no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

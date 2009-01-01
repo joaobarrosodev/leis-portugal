@@ -38,8 +38,10 @@ ii) apoio aos agricultores que participem em regimes de qualidade dos alimentos;
 
 iii) apoio aos agrupamentos de produtores para actividades de informação e de promoção de produtos abrangidos por regimes de qualidade dos alimentos;
 
-d) [**►M1**](http://publications.europa.eu/resource/celex/306R1463) Medidas transitórias para a Bulgária, a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia referentes a:**◄**
+d) Medidas transitórias:
 
-i) apoio a explorações agrícolas de semi-subsistência em vias de reestruturação;
+i) apoio a explorações agrícolas de semi-subsistência em vias de reestruturação (para a Bulgária, a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia);
 
-ii) apoio à criação de agrupamentos de produtores.
+ii) apoio à criação de agrupamentos de produtores (para a Bulgária, a República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Roménia, a Eslovénia e a Eslováquia);
+
+iii) apoio a explorações agrícolas em vias de reestruturação, incluindo a diversificação em actividades não agrícolas, em virtude da reforma de uma organização comum de mercado.

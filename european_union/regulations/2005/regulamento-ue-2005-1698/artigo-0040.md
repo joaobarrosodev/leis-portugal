@@ -10,4 +10,4 @@ Pagamentos relacionados com o bem-estar dos animais
 
 3. Os pagamentos são concedidos anualmente e abrangem os custos adicionais e a perda de rendimentos resultantes do compromisso assumido. Se necessário, podem também abranger os custos resultantes da mudança.
 
-3. O apoio é limitado ao montante máximo estabelecido no anexo.
+3. O apoio é limitado ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

@@ -6,4 +6,4 @@ Primeira florestação de terras não agrícolas
 
 2. Não é concedido apoio à plantação de árvores de Natal.
 
-3. Sempre que o apoio destinado a cobrir os custos de implantação seja concedido a pessoas singulares ou a entes de direito privado, é limitado à taxa máxima estabelecida no anexo.
+3. Sempre que o apoio destinado a cobrir os custos de implantação seja concedido a pessoas singulares ou a entes de direito privado, é limitado à taxa máxima estabelecida no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

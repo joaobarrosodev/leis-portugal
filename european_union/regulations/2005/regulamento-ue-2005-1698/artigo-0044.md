@@ -8,4 +8,4 @@ Primeira implantação de sistemas agro-florestais em terras agrícolas
 
 3. São excluídas do apoio as árvores de Natal e espécies de crescimento rápido para cultivo a curto prazo.
 
-4. O apoio é limitado à taxa máxima estabelecida no anexo.
+4. O apoio é limitado à taxa máxima estabelecida no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

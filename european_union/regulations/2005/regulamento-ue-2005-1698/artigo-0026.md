@@ -12,4 +12,4 @@ b) Respeitem as normas comunitárias aplicáveis ao investimento em questão.
 
 1. Relativamente aos jovens agricultores que recebam o apoio previsto na subalínea ii) da alínea a) do artigo 20.º, pode ser concedido apoio aos investimentos destinados a dar cumprimento às normas comunitárias em vigor, desde que estes estejam identificados no plano empresarial referido na alínea c) do n.º 1 do artigo 22.º O período de tolerância dentro do qual é necessário cumprir a norma não pode exceder 36 meses a contar da data da instalação.
 
-2. O apoio é limitado à taxa máxima estabelecida no anexo.
+2. O apoio é limitado à taxa máxima estabelecida no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

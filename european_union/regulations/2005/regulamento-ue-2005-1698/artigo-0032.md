@@ -10,4 +10,4 @@ b) Destina-se a regimes comunitários de qualidade dos alimentos ou a regimes re
 
 c) É concedido como um incentivo financeiro anual, cujo nível será determinado em função do nível dos custos fixos decorrentes da participação em regimes beneficiários de apoio, durante um período máximo de cinco anos.
 
-2. O apoio é limitado ao montante máximo estabelecido no anexo.
+2. O apoio é limitado ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.

@@ -10,10 +10,18 @@ Pagamentos agro-ambientais
 
 3. Esses compromissos são assumidos, regra geral, por um período de cinco a sete anos. Quando necessário e justificado, para tipos especiais de compromissos, deve ser determinado um período mais longo nos termos do n.º 2 do artigo 90.º
 
+Os Estados-Membros podem pôr termo a esses compromissos, sem que o beneficiário em causa fique obrigado a reembolsar o apoio já recebido, desde que:
+
+a) O apoio ao abrigo do Regulamento (CE) n.º 73/2009 seja novamente disponibilizado no quadro de regras que produzam efeitos agro-ambientais globais equivalentes aos da medida agro-ambiental a que é posto termo;
+
+b) O apoio acima referido não seja financeiramente menos favorável para o beneficiário em causa;
+
+c) O beneficiário em causa seja informado desta possibilidade no momento em que assume os seus compromissos.
+
 4. Os pagamentos são concedidos anualmente e abrangem os custos adicionais e a perda de rendimentos resultantes do compromisso assumido. Se necessário, podem também abranger os custos resultantes da mudança.
 
 4. Se for caso disso, os beneficiários podem ser seleccionados com base em concursos, segundo critérios de eficiência em termos económicos e ambientais.
 
-4. O apoio é limitado ao montante máximo estabelecido no anexo.
+4. O apoio é limitado ao montante máximo estabelecido no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.
 
 5. Para a conservação dos recursos genéticos na agricultura, pode ser concedido apoio a operações não abrangidas por disposições ao abrigo dos n.^os^ 1 a 4.

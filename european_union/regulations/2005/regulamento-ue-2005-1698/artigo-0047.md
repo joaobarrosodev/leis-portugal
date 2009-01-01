@@ -6,4 +6,4 @@ Pagamentos silvo-ambientais
 
 1. Esses compromissos são assumidos, regra geral, por um período de cinco anos a sete anos. Quando necessário e justificado, para tipos especiais de compromissos, deve ser determinado um período mais longo nos termos do n.º 2 do artigo 90.º
 
-2. Os pagamentos cobrem os custos adicionais e a perda de rendimentos resultantes do compromisso assumido. O apoio é fixado entre os montantes mínimo e máximo estabelecidos no anexo.
+2. Os pagamentos cobrem os custos adicionais e a perda de rendimentos resultantes do compromisso assumido. O apoio é fixado entre os montantes mínimo e máximo estabelecidos no [**►M5**](http://publications.europa.eu/resource/celex/309R0074) Anexo I**◄**.
