@@ -14,8 +14,10 @@ a) ...
 
 b) ...
 
-c) Relativamente aos trabalhadores que tenham completado 62 anos e possuam 40 anos civis com registo de remunerações relevantes para a taxa de formação da pensão, a possibilidade de requererem pensão antecipada nas condições legais aplicáveis.
+c) Relativamente aos trabalhadores que tenham completado 62 anos e possuam 40 anos civis com registo de renumerações relevantes para a taxa de formação da pensão, a possibilidade de requererem pensão antecipada nas condições legais aplicáveis.
 
 3 - ...
 
 4 - ...»
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 59/2007 - Diário da República n.º 121/2007, Série I de 2007-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/59-2007-635845), em vigor a partir de 2007-06-01

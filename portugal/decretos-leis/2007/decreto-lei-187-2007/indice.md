@@ -302,6 +302,8 @@
 
 [Artigo 115.º — Entrada em vigor](artigo-0115.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Taxa anual de formação da pensão dos beneficiários com registo de remunerações igual ou superior a 21 anos](anexo-i/anexo.md)
 
 [Anexo II — Taxa mensal de bonificação](anexo-ii/anexo.md)

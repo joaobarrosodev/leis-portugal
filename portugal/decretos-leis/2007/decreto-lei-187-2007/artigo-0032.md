@@ -16,7 +16,7 @@ P = (1,1 IAS x 2,3% x N) + [(RR - 1,1 IAS) x 2,25% x N]
 
 c) Se a remuneração de referência for superior a 2 IAS e igual ou inferior a 4 IAS:
 
-P = (1,1 IAS x 2,3% x N) + (0,9 IAS x 2,25% x N) + [RR - 2 IAS) x 2,2% x N]
+P = (1,1IAS x 2,3% x N) + (0,9IAS x 2,25% x N) + [(RR - 2IAS) x 2,2% x N]
 
 d) Se a remuneração de referência for superior a 4 IAS e igual ou inferior a 8 IAS:
 
@@ -35,3 +35,5 @@ P = (1,1 IAS x 2,3% x N) + (0,9 IAS x 2,25% x N) + (2 IAS x 2,2% x N) + (4 IAS x
 «N» o número de anos civis com registo de remunerações relevantes para os efeitos da taxa de formação da pensão, com o limite de 40;
 
 «IAS» o indexante dos apoios sociais, tal como definido na lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 59/2007 - Diário da República n.º 121/2007, Série I de 2007-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/59-2007-635845), em vigor a partir de 2007-06-01
