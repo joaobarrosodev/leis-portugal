@@ -46,10 +46,40 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[ANEXO](anexo/anexo.md)
+
+[Nota explicativa](anexo/nota-explicativa.md)
+
+### PARTE I
+
+[Operações pelas quais é facturado um montante fixo](anexo/operacoes-pelas-quais-e-facturado-um-montante-fixo.md)
+
+### PARTE II
+
+[Operações facturadas à hora](anexo/operacoes-facturadas-a-hora.md)
+
+### PARTE III
+
+[Taxas para outras operações relacionadas com a certificação](anexo/taxas-para-outras-operacoes-relacionadas-com-a-certificacao.md)
+
+### PARTE IV
+
+[Honorários cobrados por recursos](anexo/honorarios-cobrados-por-recursos.md)
+
+### PARTE V
+
+[Taxa de inflação anual](anexo/taxa-de-inflacao-anual.md)
+
+### PARTE VI
+
+[Informação de desempenho](anexo/informacao-de-desempenho.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8b1cbefc-bd86-49b1-b31b-a5d83099f3c6.0018.02/DOC_1#ntc1-L_2007140PT.01000301-E0001) [JO L 240 de 7.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_240_R_TOC). Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 da Comissão ([JO L 243 de 27.9.2003, p. 5](http://publications.europa.eu/resource/oj/JOL_2003_243_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0001)) JO L 240 de 7.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1701/2003 da Comissão (JO L 243 de 27.9.2003, p. 5).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8b1cbefc-bd86-49b1-b31b-a5d83099f3c6.0018.02/DOC_1#ntc2-L_2007140PT.01000301-E0002) [JO L 81 de 30.3.2005, p. 7](http://publications.europa.eu/resource/oj/JOL_2005_081_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 779/2006 ([JO L 137 de 25.5.2006, p. 3](http://publications.europa.eu/resource/oj/JOL_2006_137_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0002)) JO L 81 de 30.3.2005, p. 7. Regulamento alterado pelo Regulamento (CE) n.º 779/2006 (JO L 137 de 25.5.2006, p. 3).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8b1cbefc-bd86-49b1-b31b-a5d83099f3c6.0018.02/DOC_1#ntc3-L_2007140PT.01000301-E0003) [JO L 145 de 31.5.2001, p. 43](http://publications.europa.eu/resource/oj/JOL_2001_145_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0003)) JO L 145 de 31.5.2001, p. 43.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#src.E0017)) Regulamento (CE) n.º 2042/2003 da Comissão de 20 de Novembro de 2003 relativo à aeronavegabilidade permanente das aeronaves e dos produtos, peças e equipamentos aeronáuticos, bem como à certificação das entidades e do pessoal envolvidos nestas tarefas (JO L 315 de 28.11.2003, p. 1), com a redacção que lhe foi dada pelo Regulamento (CE) n.º 376/2007 (JO L 94 de 4.4.2007, p. 18).

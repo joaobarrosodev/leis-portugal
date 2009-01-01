@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-06-01 | Regulamento (CE) n. o 593/2007 da Comissão, de 31 de Maio de 2007 |
+| 2009-01-01 | REGULAMENTO (CE) N. o 1356/2008 |

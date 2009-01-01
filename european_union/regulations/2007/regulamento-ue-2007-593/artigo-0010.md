@@ -4,7 +4,7 @@
 
 No entanto, os seguintes serviços serão gratuitos:
 
-a) Transmissão de documentos e informações, sob qualquer forma, nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho [([^3])](http://publications.europa.eu/resource/cellar/8b1cbefc-bd86-49b1-b31b-a5d83099f3c6.0018.02/DOC_1#ntr3-L_2007140PT.01000301-E0003);
+a) Transmissão de documentos e informações, sob qualquer forma, nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2152fd00-8669-4046-bcae-3af34e1b5292.0018.03/DOC_1#E0003));
 
 b) Documentos disponibilizados gratuitamente através do sítio *Web* da Agência.
 

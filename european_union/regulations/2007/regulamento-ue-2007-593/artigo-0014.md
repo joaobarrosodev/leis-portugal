@@ -12,16 +12,4 @@ d) Para os requerentes a quem tenham sido cobradas as taxas de vigilância refer
 
 2. Não obstante o disposto no artigo 13.º, o Regulamento (CE) n.º 488/2005 continuará a ser aplicável relativamente a quaisquer honorários e taxas não abrangidos pelo âmbito de aplicação do presente regulamento em conformidade com o disposto no n.º 1.
 
-3. O presente regulamento será revisto num prazo de 5 anos a partir da data de entrada em vigor.
-
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 31 de Maio de 2007.
-
-***Pela Comissão***
-
-**Jacques BARROT**
-
-***Vice-Presidente***
-
----
