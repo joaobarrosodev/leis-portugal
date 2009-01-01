@@ -11,3 +11,5 @@
 [Artigo 4.º — Despesas](artigo-0004.md)
 
 [Artigo 5.º — Entidades gestoras e regulamento de gestão](artigo-0005.md)
+
+[Assinatura](assinatura.md)
