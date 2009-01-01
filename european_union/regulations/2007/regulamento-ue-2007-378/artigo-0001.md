@@ -10,10 +10,8 @@ podem aplicar uma redução, a seguir designada «modulação voluntária», a t
 
 2. Os montantes líquidos resultantes da aplicação da modulação voluntária são disponibilizados no Estado-Membro onde foram gerados sob a forma de apoio comunitário a medidas ao abrigo de programas de desenvolvimento rural financiados pelo Fundo Europeu Agrícola de Desenvolvimento Rural, em conformidade com o Regulamento (CE) n.º 1698/2005.
 
-3. As reduções ao abrigo da modulação voluntária processam-se numa base idêntica à do cálculo aplicável à modulação, em aplicação do artigo 10.º do Regulamento (CE) n.º 1782/2003. Os montantes suplementares concedidos aos agricultores ao abrigo do artigo 12.º do referido regulamento não estão sujeitos a tais reduções.
-
-Caso as reduções se apliquem no âmbito da modulação voluntária, os agricultores que recebam pagamentos directos ao abrigo do Regulamento (CE) n.º 1782/2003 recebem um montante adicional de auxílio igual ao montante resultante da aplicação da percentagem de redução dentro dos primeiros 5 000 EUR de pagamentos directos. Esse montante suplementar não está sujeito às reduções no âmbito da modulação voluntária nem à modulação prevista no artigo 10.º do Regulamento (CE) n.º 1782/2003.
-
-O total dos montantes suplementares de ajuda resultante da aplicação do segundo parágrafo que pode ser concedido num Estado-Membro num ano civil não ultrapassa os limites máximos fixados pela Comissão nos termos do n.º 2 do artigo 144.º do Regulamento (CE) n.º 1782/2003. Se necessário, os Estados-Membros procedem a um ajustamento percentual linear dos montantes suplementares de ajuda, a fim de respeitarem esses limites máximos.
+3. As reduções ao abrigo da modulação voluntária processam-se numa base idêntica à do cálculo aplicável à modulação, em aplicação do artigo 7.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da Política Agrícola Comum e institui determinados regimes de apoio aos agricultores ([^6^](http://publications.europa.eu/resource/cellar/15b8b158-ab08-469f-847c-b6fa8f5630c6.0018.03/DOC_1#E0006)).
 
 4. Os Estados-Membros aplicam uma taxa única de modulação voluntária por ano civil. A taxa pode ser sujeita a modificações progressivas de acordo com passos pré-definidos. A taxa de redução máxima é de 20 %.
+
+5. A taxa de modulação aplicável a um agricultor nos termos do artigo 7.º do Regulamento (CE) n.º 73/2009, com uma redução de 5 pontos percentuais, é deduzida da taxa de modulação voluntária aplicada pelos Estados-Membros nos termos do n.º 4 do presente artigo. Tanto a percentagem a deduzir como a taxa de modulação voluntária final são iguais ou superiores a 0.

@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros aos quais, aquando da entrada em vigor do presente regulamento, se apliquem reduções complementares dos pagamentos directos, a que se refere o artigo 1.º do Regulamento (CE) n.º 1655/2004, e o regime de pagamento único a nível regional, previsto no artigo 58.º do Regulamento (CE) n.º 1782/2003 do Conselho, podem, durante o período compreendido entre 2007 e 2012:
 
-a) Optar por, em derrogação do n.º 3 do artigo 1.º, não aplicar as disposições do segundo parágrafo desse número, e/ou
+a) Optar por, em derrogação do n.º 3 do artigo 1.º do presente regulamento, aplicar as reduções a título da modulação com base no cálculo aplicável à modulação nos termos do artigo 7.º do Regulamento (CE) n.º 73/2009, sem ter em conta a exclusão dos montantes inferiores ou iguais a 5 000 EUR prevista no n.º 1 desse artigo; e/ou
 
 b) Optar por, em derrogação do n.º 4 do artigo 1.º, aplicar as taxas diferenciadas a nível regional, de acordo com critérios objectivos. A taxa máxima para qualquer região de cada Estado-Membro em causa é de 20 %.
 
