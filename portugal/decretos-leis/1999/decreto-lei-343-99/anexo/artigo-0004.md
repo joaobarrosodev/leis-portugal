@@ -5,3 +5,5 @@
 2 - Na falta de candidatos com os requisitos legalmente previstos, o recrutamento para a categoria de técnico profissional de arquivo de 2.ª classe pode ser efectuado de entre indivíduos possuidores do 11.º ano.
 
 3 - A nomeação definitiva dos indivíduos a que se refere o número anterior depende do aproveitamento em curso de formação específica, a ministrar, durante o período probatório, pela Direcção-Geral dos Serviços Judiciários ou por entidade por esta escolhida.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
