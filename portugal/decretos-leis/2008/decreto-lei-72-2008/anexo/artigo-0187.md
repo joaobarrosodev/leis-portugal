@@ -16,7 +16,7 @@ f) Se o contrato dá ou não lugar a participação nos resultados e, no primeir
 
 g) Se o contrato dá ou não lugar a investimento autónomo dos activos representativos das provisões matemáticas e, no primeiro caso, indicação da natureza e regras para a formação da carteira de investimento desses activos.
 
-2 - Das condições gerais e ou especiais dos contratos de seguro de grupo devem constar, além dos elementos referidos no número anterior, os seguintes:
+2 - Das condições gerais ou especiais dos contratos de seguro de grupo devem constar, além dos elementos referidos no número anterior, os seguintes:
 
 a) As obrigações e os direitos das pessoas seguras;
 
@@ -24,4 +24,6 @@ b) A transferência do eventual direito ao valor de resgate para a pessoa segura
 
 c) A entrada em vigor das coberturas para cada pessoa segura;
 
-d) As condições de elegibilidade, enunciando os requisitos para que o candidato a pessoa segura possa integrar o grupo.
+d) As condições de elegibilidade, enunciando os requisitos, para que o candidato a pessoa segura possa integrar o grupo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2008 - Diário da República n.º 113/2008, Suplemento n.º 2, Série I de 2008-06-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2008-551641), em vigor a partir de 2009-01-01

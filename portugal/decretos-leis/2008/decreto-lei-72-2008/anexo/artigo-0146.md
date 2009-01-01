@@ -6,8 +6,8 @@
 
 3 - Salvo disposição legal ou regulamentar em sentido diverso, não pode ser convencionada solução diversa da prevista no n.º 2 do artigo 138.º
 
-4 - ...
+4 - Enquanto um seguro obrigatório não seja objecto de regulamentação, podem as partes convencionar o âmbito da cobertura, desde que o contrato de seguro cumpra a obrigação legal e não contenha exclusões contrárias à natureza dessa obrigação, o que não impede a cobertura, ainda que parcelar, dos mesmos riscos com carácter facultativo.
 
-5 - Enquanto um seguro obrigatório não seja objecto de regulamentação, podem as partes convencionar o âmbito da cobertura, desde que o contrato de seguro cumpra a obrigação legal e não contenha exclusões contrárias à natureza dessa obrigação, o que não impede a cobertura, ainda que parcelar, dos mesmos riscos com carácter facultativo.
+5 - Sendo celebrado um contrato de seguro com carácter facultativo, que não cumpra a obrigação legal ou contenha exclusões contrárias à natureza do seguro obrigatório, não se considera cumprido o dever de cobrir os riscos por via de um seguro obrigatório.
 
-6 - Sendo celebrado um contrato de seguro com carácter facultativo, que não cumpra a obrigação legal ou contenha exclusões contrárias à natureza do seguro obrigatório, não se considera cumprido o dever de cobrir os riscos por via de um seguro obrigatório.
+> Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2008 - Diário da República n.º 113/2008, Suplemento n.º 2, Série I de 2008-06-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2008-551641), em vigor a partir de 2009-01-01

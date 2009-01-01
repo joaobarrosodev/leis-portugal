@@ -32,7 +32,7 @@ m) A lei aplicável ao contrato e as condições de arbitragem.
 
 2 - Sem prejuízo do disposto no número anterior, os contratos de capitalização expressos em unidades de conta devem incluir as cláusulas estabelecidas no n.º 3 do artigo 206.º
 
-3 - Tratando-se de títulos ao portador, as condições gerais e ou especiais do contrato devem prever a obrigatoriedade de o seu legítimo detentor, em caso de extravio, avisar imediatamente o segurador.
+3 - Tratando-se de títulos ao portador, as condições gerais ou especiais do contrato devem prever a obrigatoriedade de o seu legítimo detentor, em caso de extravio, avisar imediatamente o segurador.
 
 4 - Nas condições particulares, os títulos devem referir:
 
@@ -53,3 +53,5 @@ g) O subscritor ou o detentor, no caso de títulos nominativos.
 5 - As condições gerais e especiais dos contratos de capitalização devem ser identificadas no título emitido no momento da celebração de cada contrato.
 
 6 - O título a que se refere o número anterior pode revestir a forma escritural, nos termos regulamentados pelas autoridades de supervisão competentes.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 32-A/2008 - Diário da República n.º 113/2008, Suplemento n.º 2, Série I de 2008-06-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/32-a-2008-551641), em vigor a partir de 2009-01-01
