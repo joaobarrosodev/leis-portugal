@@ -20,6 +20,8 @@ h) Os donativos de pessoas singulares, nos termos do artigo 7.º
 
 2 - As receitas referidas no número anterior, quando em numerário, são obrigatoriamente tituladas por meio de cheque ou por outro meio bancário que permita a identificação do montante e da sua origem e depositadas em contas bancárias exclusivamente destinadas a esse efeito, nas quais apenas podem ser efectuados depósitos que tenham essa origem.
 
-3 - Exceptuam-se do disposto no número anterior os montantes de valor inferior a 25% do salário mínimo mensal nacional e desde que, no período de um ano, não ultrapassem 50 salários mínimos mensais nacionais, sem prejuízo do disposto no artigo 12.º
+3 - Exceptuam-se do disposto no número anterior, os montantes de valor inferior a 25 % do indexante de apoios sociais, abreviadamente designado por IAS, criado pela Lei n.º 53-B/2006, de 29 de Dezembro, desde que, no período de um ano, não ultrapassem 50 vezes o valor do IAS, sem prejuízo do disposto no artigo 12.º
 
 4 - São permitidas as contribuições em espécie, bem como a cedência de bens a título de empréstimo, as quais são consideradas pelo seu valor corrente de mercado e obrigatoriamente discriminadas na lista a que se refere a alínea b) do n.º 7 do artigo 12.º
+
+> Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
