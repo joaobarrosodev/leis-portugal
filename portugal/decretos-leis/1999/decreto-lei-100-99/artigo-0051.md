@@ -1,17 +1,21 @@
 ###### Artigo 51.º — Regime aplicável
 
-1 - O funcionário ou agente que for considerado, pela junta médica a que se refere o artigo 46.º, incapaz para o exercício das suas funções, mas apto para o desempenho de outras, poderá requerer a sua reconversão ou reclassificação profissional.
+1 - O trabalhador nomeado que for considerado, pela junta médica a que se refere o artigo 46.º, incapaz para o exercício das suas funções, mas apto para o desempenho de outras às quais não possa ser afecto através de mobilidade interna, tem o dever de se candidatar a todos os procedimentos concursais para ocupação de postos de trabalho previstos nos mapas de pessoal dos órgãos ou serviços, desde que reúna os requisitos exigidos e se encontre nas condições referidas nos n.os 2 e 3 do artigo 61.º da Lei n.º 12-A/2008, de 27 de Fevereiro, aplicáveis com as necessárias adaptações, bem como o direito de frequentar acções de formação para o efeito.
 
-2 - O requerimento referido no número anterior só pode ser apresentado até ao termo do prazo de 18 meses previsto no n.º 1 do artigo 38.º e no artigo 49.º, consoante os casos.
+2 - (Revogado.)
 
-3 - O processo de reconversão profissional é definido em decreto regulamentar, a publicar no prazo de 180 dias.
+3 - (Revogado.)
 
-4 - O processo de reclassificação profissional é decidido, caso a caso, pelo dirigente máximo do serviço, atendendo ao parecer da junta médica e às funções que o funcionário ou agente se encontre apto a desempenhar, sem prejuízo das habilitações literárias exigíveis para o efeito.
+4 - (Revogado.)
 
-5 - Enquanto decorrer o processo de reconversão ou reclassificação profissional, o funcionário ou agente encontra-se em regime de faltas para reabilitação profissional.
+5 - Enquanto não haja reinício de funções nos termos do n.º 1, o trabalhador nomeado encontra-se em regime de faltas para reabilitação profissional.
 
-6 - O período de faltas para reabilitação profissional tem a duração de seis meses, podendo, no entanto, ser prorrogado por duas vezes, por períodos não superiores a três meses.
+6 - (Revogado.)
 
 7 - As faltas para reabilitação produzem os efeitos das faltas por doença, salvo quanto à perda do vencimento de exercício.
 
-8 - Às situações de faltas para reabilitação motivadas por acidente em serviço ou doença profissional é aplicável o n.º 3 do artigo 50.º
+8 - (Revogado.)
+
+> Nota: [Artigo 26.º, Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747) O disposto no presente artigo, é aplicável, com as necessárias adaptações, aos trabalhadores contratados.
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01.
