@@ -12,7 +12,7 @@
 
 — permitir a alteração da unidade de conta dos respectivos procedimentos operacionais, substituindo a unidade monetária nacional pela unidade euro, por parte de:
 
-a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^6^](http://publications.europa.eu/resource/cellar/3f48b7b3-e483-4a08-81ad-5dab399d5204.0017.03/DOC_1#E0006)), quer de mercadorias;
+a) Mercados em que se efectuam regularmente operações de negociação, compensação e liquidação quer de quaisquer instrumentos enumerados na secção B do Anexo da Directiva 93/22/CEE do Conselho, de 10 de Maio de 1993, relativa aos serviços de investimento no domínio dos valores mobiliários ([^6^](http://publications.europa.eu/resource/cellar/28cb5f8c-ac56-43ae-be57-126358a7856f.0018.03/DOC_1#E0006)), quer de mercadorias;
 
 b) Sistemas em que se efectuam regularmente operações de negociação, compensação e liquidação de pagamentos.
 
