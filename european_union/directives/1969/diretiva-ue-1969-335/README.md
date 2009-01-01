@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1969-10-03 | Directiva 69/335/CEE do Conselho, de 17 de Julho de 1969 |
 | 2007-01-01 | M1 e mais 8 atos |
+| 2009-01-01 | leis-portugal (ato por identificar) |
