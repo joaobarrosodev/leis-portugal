@@ -4,7 +4,7 @@
 
 2 - Consideram-se disposições antiabuso, para os efeitos do presente Código, quaisquer normas legais que consagrem a ineficácia perante a administração tributária de negócios ou actos jurídicos celebrados ou praticados com manifesto abuso das formas jurídicas de que resulte a eliminação ou redução dos tributos que de outro modo seriam devidos.
 
-3 - O procedimento referido no número anterior pode ser aberto no prazo de três anos após a realização do acto ou da celebração do negócio jurídico objecto da aplicação das disposições antiabuso.
+3 - O procedimento referido no n.º 1 pode ser aberto no prazo de três anos a contar do início do ano civil seguinte ao da realização do negócio jurídico objecto das disposições anti-abuso.
 
 4 - A aplicação das disposições antiabuso depende da audição do contribuinte, nos termos da lei.
 
@@ -25,3 +25,5 @@ b) A indicação dos elementos que demonstrem que a celebração do negócio ou 
 c) A descrição dos negócios ou actos de substância económica equivalente aos efectivamente celebrados ou praticados e das normas de incidência que se lhes aplicam.
 
 10 - A autorização referida no n.º 7 do presente artigo é passível de recurso contencioso autónomo.
+
+> Alterado pelo/a Artigo 111.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
