@@ -8,4 +8,6 @@
 
 4 - As taxas de licenciamento e de autorização previstas no presente capítulo não contemplam isenções subjectivas nem objectivas e são devidas por inteiro sempre que se produza a transmissão, renovação ou prorrogação de licenças, não havendo então lugar à liquidação de taxa por averbamento.
 
-5 - Sem prejuízo das regras de afectação constantes dos artigos 54.º e 56.º do presente decreto-lei, a receita gerada pelas taxas disciplinadas no presente capítulo constitui receita própria e exclusiva da ANR ou das ARR, consoante aquela que se revele competente na matéria.
+5 - Sem prejuízo das regras de afectação constantes dos artigos 54.º, 56.º e 58.º do presente decreto-lei, a receita gerada pelas taxas disciplinadas no presente capítulo constitui receita própria e exclusiva da ANR ou das ARR, consoante aquela que se revele competente na matéria.
+
+> Alterado pelo/a Artigo 121.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
