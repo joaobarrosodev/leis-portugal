@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-01 | leis-portugal (ato por identificar) |
 | 2007-12-27 | leis-portugal (ato por identificar) |
 | 2008-05-14 | leis-portugal (ato por identificar) |
+| 2009-01-01 | leis-portugal (ato por identificar) |
