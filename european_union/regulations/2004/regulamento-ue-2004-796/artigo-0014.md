@@ -10,6 +10,8 @@ Os Estados-Membros podem determinar que o primeiro e segundo parágrafos não se
 
 1A. Se, relativamente a um determinado ano, um agricultor não declarar todas as superfícies referidas no n.º 1 e a diferença entre a superfície total declarada no pedido único, por um lado, e a soma da superfície declarada com a superfície total das parcelas não declaradas, por outro, exceder 3 % da superfície declarada, o montante total dos pagamentos directos a esse agricultor relativamente ao ano em causa será reduzido numa percentagem que pode ir até 3 %, dependendo da gravidade da omissão.
 
+O primeiro parágrafo aplicar-se-á igualmente aos pagamentos previstos nos artigos 11.º, 12.º e 98.º do Regulamento (CE) n.º 479/2008, sempre que o agricultor esteja sujeito a obrigações de condicionalidade em conformidade com os artigos 20.º e 103.º desse regulamento. A percentagem da redução será aplicada ao montante total a pagar, dividido pelo número de anos referido nos artigos 20.º e 103.º do mesmo regulamento.
+
 2. Em relação ao primeiro ano de aplicação do regime de pagamento único, os Estados-Membros podem derrogar do disposto nos artigos 12.º e 13.º caso os direitos ao pagamento ainda não estejam definitivamente estabelecidos na última data fixada para a apresentação do pedido único.
 
 Nas mesmas condições, os Estados-Membros podem, igualmente, autorizar alterações no que respeita à utilização ou ao regime de ajuda, relativamente a parcelas agrícolas já declaradas no pedido único.

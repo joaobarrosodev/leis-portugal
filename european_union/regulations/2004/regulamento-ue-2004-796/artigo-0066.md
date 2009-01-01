@@ -4,6 +4,8 @@
 
 No entanto, o organismo pagador pode, com base na avaliação apresentada pela autoridade de controlo competente no relatório do controlo em conformidade com o n.º 1, alínea c), do artigo 48.º, decidir quer reduzir essa percentagem para 1 % quer aumentá-la para 5 % desse montante global ou, nos casos referidos no n.º 1, segundo parágrafo da alínea c), do artigo 48.º do presente regulamento, não impor quaisquer reduções.
 
+Para efeitos de aplicação da redução dos pagamentos previstos nos artigos 11.º, 12.º e 98.º do Regulamento (CE) n.º 479/2008, a percentagem da redução aplicar-se-á ao montante total a pagar, dividido pelo número de anos referido nos artigos 20.º e 103.º do mesmo regulamento.
+
 2. Se tiverem sido determinados mais do que um caso de incumprimento relativamente a vários actos ou normas do mesmo domínio abrangido pela condicionalidade, esses casos serão, para efeitos da fixação da redução em conformidade com o n.º 1, considerados como um incumprimento.
 
 2A. Quando um Estado Membro fizer uso da possibilidade de não aplicar uma redução ou exclusão nos termos do n.º 3 do artigo 6.º do Regulamento (CE) n.º 1782/2003, a redução ou exclusão será, não obstante, aplicada se o agricultor não corrigir a situação num prazo determinado.
