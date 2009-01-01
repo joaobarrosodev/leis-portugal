@@ -6,4 +6,4 @@
 
 3. Todavia, a posição da Comunidade no Conselho de Administração sobre as decisões relativas à nomeação do director executivo, às questões financeiras estratégicas ou às decisões tomadas nos termos do artigo 23.º dos Estatutos é adoptada nos termos do n.º 2 do artigo 6.º do presente regulamento.
 
-4. A posição da Comunidade no Conselho de Administração sobre as decisões relativas à adesão de novos membros, à alteração dos Estatutos e a alterações significativas ao Plano Director ATM é adoptada nos termos do n.º 3 do artigo 6.º
+4. A posição da Comunidade no Conselho de Administração no que respeita às decisões relativas à adesão de novos membros e a alterações significativas ao Plano Director ATM é aprovada nos termos do n.º 3 do artigo 6.º

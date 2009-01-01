@@ -2,7 +2,7 @@
 
 1. A fim de gerir as actividades da fase de desenvolvimento do projecto de modernização da gestão do tráfego aéreo na Europa e de reforçar a segurança («Projecto SESAR»), é constituída uma empresa comum denominada «Empresa Comum SESAR» («Empresa Comum»).
 
-2. A Empresa Comum deixará de existir oito anos após a aprovação do Plano Director Europeu de Gestão do Tráfego Aéreo («Plano Director ATM») pelo Conselho, resultante da fase de definição do Projecto SESAR. O Conselho decidirá sobre essa aprovação mediante proposta da Comissão.
+2. A empresa comum deixa de existir em 31 de Dezembro de 2016 ou oito anos após a aprovação do Plano Director Europeu de Gestão do Tráfego Aéreo («Plano Director ATM») pelo Conselho resultante da fase de definição do projecto SESAR, consoante o que ocorrer primeiro. O Conselho toma a decisão sobre essa aprovação mediante proposta da Comissão.
 
 3. O Plano Director ATM será comunicado ao Parlamento Europeu.
 

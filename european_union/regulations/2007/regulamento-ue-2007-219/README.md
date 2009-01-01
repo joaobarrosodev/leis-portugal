@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-01-08 | Regulamento (CE) n. o 219/2007 do Conselho, de 27 de Fevereiro de 2007 |
+| 2009-01-01 | REGULAMENTO (CE) N. o 1361/2008 |
