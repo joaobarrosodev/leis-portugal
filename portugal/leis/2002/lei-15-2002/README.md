@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-02-22 | Lei n.º 15/2002 |
 | 2003-02-22 | Declaração de Rectificação n.º 17/2002 |
+| 2009-01-01 | Lei n.º 59/2008 |
