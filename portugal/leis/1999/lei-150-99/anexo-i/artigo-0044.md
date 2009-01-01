@@ -6,6 +6,10 @@
 
 3 - Havendo lugar a liquidação do imposto pelos serviços da administração fiscal, o sujeito passivo é notificado para efectuar o seu pagamento no prazo de 30 dias, sem prejuízo do disposto no n.º 1 do artigo 45.º
 
+4 - Havendo lugar a liquidação do imposto pelos sujeitos passivos referidos no n.º 3 do artigo 2.º, excepto tratando-se de situações em que há lugar à sujeição simultânea das verbas 1.1 e 1.2 da tabela geral, o imposto é pago nos prazos, termos e condições definidos no artigo 36.º do CIMT.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 125-A/2006 - Diário da República n.º 124/2006, 2º Suplemento, Série I-A de 2006-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-a-2006-536220), em vigor a partir de 2006-06-30
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325)

@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Participação da transmissão de bens
 
-1 - O cabeça-de-casal e o beneficiário de qualquer transmissão gratuita sujeita a imposto são obrigados a participar ao serviço de finanças competente a doação, o falecimento do autor da sucessão, a declaração de morte presumida ou a justificação judicial do óbito, a justificação judicial ou notarial da aquisição por usucapião ou qualquer outro acto ou contrato que envolva transmissão de bens.
+1 - O cabeça-de-casal e o beneficiário de qualquer transmissão gratuita sujeita a imposto são obrigados a participar ao serviço de finanças competente a doação, o falecimento do autor da sucessão, a declaração de morte presumida ou a justificação judicial do óbito, a justificação judicial, notarial ou efectuada nos termos previstos no Código do Registo Predial da aquisição por usucapião ou qualquer outro acto ou contrato que envolva transmissão de bens.
 
 2 - A participação a que se refere o número anterior é de modelo oficial, identifica o autor da sucessão ou da liberalidade, as respectivas datas e locais, bem como os sucessores, donatários, usucapientes ou beneficiários, as relações de parentesco e respectiva prova, devendo, sendo caso disso, conter a relação dos bens transmitidos, com a indicação dos valores que devam ser declarados pelo apresentante.
 
@@ -45,6 +45,8 @@ m) Documentos necessários para comprovar o passivo referido no artigo 20.º.
 10 - Os documentos referidos nas alíneas f), g) e j) do n.º 6 devem conter a assinatura de quem represente a sociedade no momento da sua emissão, a qual deve ser comprovada através do reconhecimento, podendo este ser efectuado pelo serviço de finanças competente.
 
 11 - Ficam dispensados da obrigação de participação prevista no n.º 1 os beneficiários de doações isentos não abrangidos pela obrigação do n.º 1 do artigo 28.º
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
 

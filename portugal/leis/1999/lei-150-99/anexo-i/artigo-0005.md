@@ -34,7 +34,11 @@ p) Nas sucessões por morte, na data da abertura da sucessão;
 
 q) Nos créditos litigiosos, definidos nos termos do n.º 3 do artigo 579.º do Código Civil, quando transitar em julgado a decisão;
 
-r) Nas aquisições por usucapião, na data em que transitar em julgado a acção de justificação judicial ou for celebrada a escritura de justificação notarial.
+r) Nas aquisições por usucapião, na data em que transitar em julgado a acção de justificação judicial, for celebrada a escritura de justificação notarial ou no momento em que se tornar definitiva a decisão proferida em processo de justificação nos termos do Código do Registo Predial;
+
+s) Nos documentos particulares autenticados, ou qualquer outro título, quando essa forma seja admitida em alternativa à escritura pública, no momento da sua autenticação ou reconhecimento das assinaturas neles apostas.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 

@@ -32,7 +32,7 @@ o) Os actos, contratos e operações em que as instituições comunitárias ou o
 
 p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem única e exclusiva ou predominantemente fins de caridade, assistência ou beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades;
 
-q) A constituição e o aumento do capital resultante da entrega por uma ou mais sociedades de capitais da totalidade do respectivo património ou de um ou vários ramos da sua actividade a uma ou mais sociedades de capitais em vias de constituição ou já existentes;
+q) (Revogada.)
 
 r) A constituição e o aumento do capital social das sociedades gestoras de participações sociais (SGPS) e das sociedades de capital de risco (SCR).
 
@@ -43,6 +43,8 @@ s) Os registos e averbamentos relativos a veículo que utilize exclusivamente en
 3 - O disposto na alínea i) do n.º 1 não se aplica quando o sócio seja entidade domiciliada em território sujeito a regime fiscal privilegiado, a definir por portaria do Ministério das Finanças.
 
 4 - Mantêm-se em vigor as isenções nas transmissões gratuitas, constantes de acordos entre o Estado e quaisquer pessoas, de direito público ou privado.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 47.º do/a [Lei n.º 60-A/2005 - Diário da República n.º 250/2005, 1º Suplemento, Série I-A de 2005-12-30](https://diariodarepublica.pt/dr/detalhe/lei/60-a-2005-376234), em vigor a partir de 2006-01-01
 

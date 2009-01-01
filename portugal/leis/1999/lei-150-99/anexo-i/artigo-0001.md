@@ -22,7 +22,7 @@ g) Aquisição derivada de invalidade, distrate, renúncia ou desistência, reso
 
 4 - São consideradas simultaneamente como aquisições a título oneroso e gratuito as constantes do artigo 3.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis (CIMT).
 
-5 - Não são sujeitas a imposto do selo as seguintes transmissões gratuitas:
+5 - Para efeitos da verba 1.2 da tabela geral, não são sujeitas a imposto do selo as seguintes transmissões gratuitas:
 
 a) O abono de família em dívida à morte do titular, os créditos provenientes de seguros de vida e as pensões e subsídios atribuídos, ainda que a título de subsídio por morte, por sistemas de segurança social;
 
@@ -41,6 +41,8 @@ f) Bens de uso pessoal ou doméstico.
 7 - Os valores e dinheiro depositados em contas conjuntas, guardados em cofres de aluguer ou confiados a qualquer pessoa ou entidade, consideram-se pertencentes em partes iguais aos respectivos titulares, salvo prova em contrário, tanto da Fazenda Nacional como dos interessados.
 
 8 - Os saldos das contas de depósitos existentes à data da sucessão em nome de qualquer herdeiro ou legatário, e que pudessem ser movimentados pelo autor da herança, presumir-se-ão fazer parte desta, salvo prova em contrário.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 39-A/2005 - Diário da República n.º 145/2005, 1º Suplemento, Série I-A de 2005-07-29](https://diariodarepublica.pt/dr/detalhe/lei/39-a-2005-483459), em vigor a partir de 2005-08-03
 

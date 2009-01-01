@@ -12,7 +12,7 @@ b) No arrendamento e subarrendamento, o locador e o sublocador;
 
 c) Nas apostas, o apostador;
 
-d) No comodato, o comodatário;
+d) (Revogada.)
 
 e) Nas garantias, as entidades obrigadas à sua apresentação;
 
@@ -43,6 +43,8 @@ r) Na transferência de sede estatutária ou de direcção efectiva de uma socie
 s) Em quaisquer outros actos, contratos e operações, o requerente, o requisitante, o primeiro signatário, o beneficiário e o destinatário dos mesmos, bem como o prestador ou fornecedor de bens e serviços.
 
 4 - Nos contratos de trabalho, o encargo do imposto é pago pelo empregador.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 64.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

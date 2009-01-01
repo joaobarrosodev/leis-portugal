@@ -10,7 +10,9 @@ c) As pessoas colectivas de utilidade pública administrativa e de mera utilidad
 
 d) As instituições particulares de solidariedade social e entidades a estas legalmente equiparadas;
 
-e) O cônjuge, descendentes e ascendentes, nas transmissões gratuitas de que forem beneficiários.
+e) O cônjuge ou unido de facto, descendentes e ascendentes, nas transmissões gratuitas sujeitas à verba 1.2 da tabela geral de que são beneficiários.
+
+> Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
