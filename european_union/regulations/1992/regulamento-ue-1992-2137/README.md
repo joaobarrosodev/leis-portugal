@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1992-07-30 | Regulamento (CEE) nº 2137/92 do Conselho, de 23 de Julho de 1992 |
 | 2007-01-01 | Regulamento (CE) n o 1278/94 e mais 3 atos |
+| 2009-01-01 | leis-portugal (ato por identificar) |
