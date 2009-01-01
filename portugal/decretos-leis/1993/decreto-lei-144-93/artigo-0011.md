@@ -21,3 +21,5 @@ h) Ao uso da qualificação «utilidade pública desportiva», ou, abreviadament
 2 - Para além dos previstos no número anterior e de todos aqueles que lhes advenham da prossecução do respectivo escopo social, as federações exercem, ainda, os direitos que nos estatutos lhes sejam conferidos pelos seus associados.
 
 3 - Pode o Estado conceder às federações apoio em meios técnicos, materiais, humanos e, eventualmente, financeiros.
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01

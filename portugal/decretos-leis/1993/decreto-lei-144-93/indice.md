@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definição](artigo-0002.md)
@@ -18,6 +20,8 @@
 
 ### Capítulo II — Utilidade pública desportiva
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 [Artigo 7.º — Conteúdo](artigo-0007.md)
 
 [Artigo 8.º — Poderes públicos das federações dotadas de utilidade pública desportiva](artigo-0008.md)
@@ -29,6 +33,8 @@
 [Artigo 11.º — Direitos das federações desportivas com utilidade pública desportiva](artigo-0011.md)
 
 ### Capítulo III — Titularidade do estatuto de utilidade pública desportiva
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
 
 [Artigo 12.º — Titularidade](artigo-0012.md)
 
@@ -52,7 +58,11 @@
 
 ### Capítulo IV — Organização interna das federações dotadas de utilidade pública desportiva
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 #### Secção I — Estatutos e regulamentos
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
 
 [Artigo 20.º — Estatutos](artigo-0020.md)
 
@@ -61,6 +71,8 @@
 [Artigo 22.º — Regime disciplinar](artigo-0022.md)
 
 #### Secção II — Estrutura orgânica
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
 
 [Artigo 23.º — Órgãos estatutários](artigo-0023.md)
 
@@ -90,6 +102,8 @@
 
 #### Secção III — Organização do sector profissional
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 [Artigo 34.º — Liga profissional de clubes](artigo-0034.md)
 
 [Artigo 35.º — Carácter profissional das competições](artigo-0035.md)
@@ -108,6 +122,8 @@
 
 #### Secção IV — Titulares dos órgãos
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 [Artigo 42.º — Direitos](artigo-0042.md)
 
 [Artigo 43.º — Requisitos de elegibilidade](artigo-0043.md)
@@ -120,6 +136,8 @@
 
 ### Capítulo V — Competições e selecções nacionais
 
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
+
 [Artigo 47.º — Competições](artigo-0047.md)
 
 [Artigo 48.º — Condições de reconhecimento de títulos](artigo-0048.md)
@@ -127,6 +145,8 @@
 [Artigo 49.º — Selecções nacionais](artigo-0049.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
 
 [Artigo 50.º — Depósito](artigo-0050.md)
 

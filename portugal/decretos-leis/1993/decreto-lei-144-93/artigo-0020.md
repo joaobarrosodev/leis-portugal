@@ -23,3 +23,5 @@ i) Causas de extinção e dissolução;
 j) Definição e regime de relacionamento entre os órgãos federativos e o organismo encarregado de dirigir a actividade desportiva no âmbito das competições de carácter profissional na respectiva modalidade;
 
 l) Definição, composição, competência e funcionamento da estrutura de direcção da actividade técnico-desportiva no âmbito do fomento, desenvolvimento e progresso técnico da modalidade, designadamente nas variáveis de formação de praticantes, técnicos e outros agentes, da detecção de talentos e da constituição das selecções nacionais.
+
+> Revogado pelo/a Artigo 66.º do/a [Decreto-Lei n.º 248-B/2008 - Diário da República n.º 252/2008, 3º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-b-2008-243744), em vigor a partir de 2009-01-01
