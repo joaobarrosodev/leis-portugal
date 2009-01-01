@@ -32,4 +32,8 @@ c) Mapa comparativo entre o número de efectivos existentes no serviço extinto,
 
 13 - É correspondentemente aplicável o disposto nos n.os 9 a 13 do artigo anterior.
 
+14 - Sem prejuízo da aplicação do disposto nos n.os 9 a 12 do artigo anterior, o pessoal do serviço extinto que se manteve em exercício de funções em comissão de serviço ou através de outro instrumento de mobilidade, ao abrigo da Lei n.º 2/2004, de 15 de Janeiro, alterada pela Lei n.º 51/2005, de 30 de Agosto, ou do Decreto-Lei n.º 262/88, de 23 de Julho, e que cesse essa mesma comissão de serviço ou esse outro instrumento de mobilidade deve ser reafecto ao serviço integrador, para o qual foram transferidas as atribuições a que o funcionário esteve por último afecto.
+
 > Nota: [Artigo 2.º, Lei n.º 11/2008 - Diário da República n.º 36/2008, Série I de 2008-02-20](https://diariodarepublica.pt/dr/detalhe/lei/11-2008-247991) O pessoal referido no n.º 9 do artigo 13.º da presente lei que, à data da entrada em vigor da Lei n.º 11/2008, de 20 de fevereiro, tenha iniciado as funções neles mencionadas após a publicação do diploma que determinou a extinção do serviço de origem pode optar pelo regime que lhe era aplicável face à redacção original da presente lei.
+
+> Alterado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

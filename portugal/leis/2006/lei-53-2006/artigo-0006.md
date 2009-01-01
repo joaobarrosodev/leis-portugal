@@ -21,3 +21,5 @@ a) O funcionário ou agente regressa obrigatoriamente ao serviço de origem, nã
 b) O funcionário é transferido para o serviço onde se encontra requisitado ou destacado, para lugar vago do respectivo quadro ou para lugar a criar e a extinguir quando vagar, aplicando-se, com as necessárias adaptações, o disposto no artigo 4.º
 
 9 - Sem prejuízo do disposto no n.º 7, à requisição e ao destacamento é aplicável, com as necessárias adaptações, o disposto nos n.os 3 a 8 do artigo 4.º
+
+> Revogado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

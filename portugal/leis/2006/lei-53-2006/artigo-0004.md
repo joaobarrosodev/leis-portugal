@@ -29,3 +29,5 @@ a) Para os serviços periféricos do Estado e para as autarquias locais;
 b) Por iniciativa do funcionário, desde que se verifique fundado interesse do serviço de destino, reconhecido por despacho do respectivo membro do Governo.
 
 9 - A transferência de funcionário nomeado em lugar a extinguir quando vagar faz-se para lugar vago ou para lugar a criar e a extinguir quando vagar no quadro de pessoal do serviço de destino.
+
+> Revogado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

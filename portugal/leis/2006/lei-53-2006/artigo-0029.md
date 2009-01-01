@@ -8,7 +8,7 @@
 
 4 - A violação do disposto no número anterior constitui infracção disciplinar grave, punível com pena de demissão, a aplicar mediante procedimento disciplinar.
 
-5 - O pessoal tem o dever de ser opositor ao procedimento de selecção referido no artigo 34.º e dele não desistir injustificadamente, desde que se verifiquem cumulativamente as seguintes condições:
+5 - O pessoal tem o dever de ser opositor ao procedimento concursal e dele não desistir injustificadamente, desde que se verifiquem cumulativamente as seguintes condições:
 
 a) Seja aberto para categoria não inferior à que detenha no momento da candidatura;
 
@@ -45,3 +45,5 @@ d) A passagem à situação de licença sem vencimento de longa duração, à da
 11 - O referido pessoal tem o dever de comunicar ao serviço a que se encontra afecto qualquer alteração relevante da sua situação, designadamente no que se refere à obtenção de novas habilitações académicas ou qualificações profissionais ou à alteração do seu local de residência permanente.
 
 12 - O pessoal em situação de mobilidade especial que se encontre a exercer funções a título transitório está sujeito aos deveres do pessoal com idênticas funções da entidade para a qual presta serviço, bem como aos previstos nos n.os 5 e seguintes, quando sejam susceptíveis de fazer cessar a situação de mobilidade especial.
+
+> Retificado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

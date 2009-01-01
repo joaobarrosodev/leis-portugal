@@ -13,3 +13,5 @@ b) Em carreira ou categoria diferentes, que permita a satisfação da necessidad
 4 - O recrutamento de pessoal não antecedido do previsto no n.º 1 faz referência à data em que se verificou a inexistência referida no n.º 2.
 
 > Nota: [III - Decisão, Acórdão n.º 551/2007 - Diário da República n.º 232/2007, Série I de 2007-12-03](https://diariodarepublica.pt/dr/detalhe/acordao/551-2007-628529) O Acórdão n.º 551/2007 declara inconstitucional, com força obrigatória geral, por violação do artigo 229.º, n.º 2, da Constituição, a norma constante do artigo 41.º, n.º 1, da presente lei com efeitos a partir de 2006-12-08.
+
+> Revogado pelo/a Artigo 32.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
