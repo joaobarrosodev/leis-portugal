@@ -1,5 +1,5 @@
 ## Anexo I-A
 
-Lista de substâncias activas e seus requisitos decididos a nível comunitário para inclusão em produtos biocidas de baixo risco.
+(ver documento original)
 
-As substâncias a incluir nesta lista serão indicadas por decisão a nível comunitário, em conformidade com os procedimentos previstos no artigo 28.º da Directiva n.º 98/8/CE, de 16 de Fevereiro.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 138/2008 - Diário da República n.º 139/2008, Série I de 2008-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2008-456792)
