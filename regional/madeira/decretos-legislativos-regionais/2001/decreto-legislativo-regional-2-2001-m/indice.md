@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Taxas](artigo-0002.md)
+[Artigo 2.º — Taxa geral de IRC](artigo-0002.md)
 
 [Artigo 3.º — Restantes taxas previstas no CIRC](artigo-0003.md)
 
