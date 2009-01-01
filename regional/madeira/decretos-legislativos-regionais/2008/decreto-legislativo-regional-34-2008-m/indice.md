@@ -26,6 +26,8 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I-M — Modelo de declaração](anexo-i-m/anexo.md)
 
 [Anexo II-M — Modelo de declaração](anexo-ii-m/anexo.md)

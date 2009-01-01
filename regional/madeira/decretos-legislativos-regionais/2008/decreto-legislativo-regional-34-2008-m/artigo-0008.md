@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Escolha das entidades convidadas
 
-Para efeitos do limite decorrente do disposto no n.º 2 do artigo 113.º do Código dos Contratos Públicos, na Região Autónoma da Madeira só serão consideradas as adjudicações efectuadas no respectivo ano económico em curso e no ano económico anterior.
+Não é aplicável na Região Autónoma da Madeira o disposto nos n.os 2, 3 e 4 do artigo 113.º do Código dos Contratos Públicos.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto Legislativo Regional n.º 45/2008/M - Diário da República n.º 252/2008, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-444240), em vigor a partir de 2009-01-01, produz efeitos a partir de 2009-01-01
