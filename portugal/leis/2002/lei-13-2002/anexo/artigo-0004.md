@@ -44,7 +44,9 @@ b) A fiscalização dos actos materialmente administrativos praticados pelo Pres
 
 c) A fiscalização dos actos materialmente administrativos praticados pelo Conselho Superior da Magistratura e pelo seu Presidente;
 
-d) A apreciação de litígios emergentes de contratos individuais de trabalho, que não confiram a qualidade de agente administrativo, ainda que uma das partes seja uma pessoa colectiva de direito publico.
+d) A apreciação de litígios emergentes de contratos individuais de trabalho, ainda que uma das partes seja uma pessoa colectiva de direito público, com excepção dos litígios emergentes de contratos de trabalho em funções públicas.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 
