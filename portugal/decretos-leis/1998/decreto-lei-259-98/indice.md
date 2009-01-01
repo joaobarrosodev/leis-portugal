@@ -30,7 +30,7 @@
 
 [Artigo 10.º — Regime dos serviços de funcionamento especial](artigo-0010.md)
 
-[Artigo 11.º — Regime do trabalho a meio tempo](artigo-0011.md)
+[Artigo 11.º — Regime do trabalho a tempo parcial](artigo-0011.md)
 
 [Artigo 12.º — Outros regimes especiais de duração de trabalho](artigo-0012.md)
 

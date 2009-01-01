@@ -1,29 +1,25 @@
-###### Artigo 11.º — Regime do trabalho a meio tempo
+###### Artigo 11.º — Regime do trabalho a tempo parcial
 
-1 - Os funcionários ou agentes com mais de três anos de serviço efectivo podem requerer redução a meio tempo da duração de trabalho, por um período mínimo de trinta dias e máximo de dois anos, podendo esta ser autorizada desde que não implique qualquer prejuízo para o serviço e as características da actividade desenvolvida pelos requerentes o permitam.
+1 - Os trabalhadores nomeados podem requerer o exercício de funções a tempo parcial, o qual corresponde a um período normal de trabalho semanal inferior ao praticado a tempo completo, podendo aquele ser autorizado desde que não implique qualquer prejuízo para o serviço e as características da actividade desenvolvida pelos requerentes o permitam.
 
-2 - O trabalho a tempo parcial a que se refere o número anterior tem a duração de metade do horário normal de trabalho e pode ser prestado diariamente, de manhã ou à tarde, ou três vezes por semana, conforme houver sido requerido.
+2 - Deve ser dada preferência, para o exercício de funções a tempo parcial, aos trabalhadores com responsabilidades familiares, com capacidade de trabalho reduzida, com deficiência ou doença crónica ou que frequentem estabelecimentos de ensino médio ou superior.
 
-3 - O requisito de tempo de serviço efectivo estabelecido no n.º 1 não é exigido aos funcionários e agentes que se encontrem nas seguintes situações:
+3 - Conforme haja sido requerido, o trabalho a tempo parcial pode ser prestado em todos ou em alguns dias da semana, sem prejuízo do descanso semanal, devendo a autorização fixar o número de dias de trabalho, assim como a indicação do período normal de trabalho diário e semanal com referência comparativa ao trabalho a tempo completo.
 
-a) Tenham a seu cargo descendentes, afins na linha recta descendente, adoptandos ou adoptados menores de 12 anos que desejem orientar directa e pessoalmente;
+4 - O trabalhador a tempo parcial pode passar a trabalhar a tempo completo, ou o inverso, por período determinado, renovável, mediante autorização do dirigente máximo do órgão ou serviço.
 
-b) Necessitem de cuidar de descendentes, afins na linha recta descendente, adoptandos ou adoptados cuja enfermidade ou situação específica exija cuidados e acompanhamento directo do ascendente;
+5 - Quando a passagem de trabalho a tempo completo para trabalho a tempo parcial, nos termos do número anterior, se verificar por período determinado até ao máximo de três anos, o trabalhador tem direito a retomar a prestação de trabalho a tempo completo.
 
-c) Tenham a seu cargo descendentes, afins na linha recta descendente, adoptandos ou adoptados portadores de deficiência e que se encontrem nas situações previstas no artigo 5.º do Decreto-Lei n.º 170/80, de 29 de Maio;
+6 - As reduções de duração de trabalho a tempo parcial superiores a seis meses conferem aos órgãos ou serviços a possibilidade de nomear transitoriamente um trabalhador, por período idêntico ao autorizado para a redução, com vista ao desempenho de funções no restante tempo parcial.
 
-d) Pretendam assistir o cônjuge, ou pessoa com quem vivam em condições análogas às dos cônjuges, ascendente ou afim na linha recta ascendente, na sequência de acidente ou doença grave, o seu estado exigir a presença de uma terceira pessoa;
+7 - No caso previsto no n.º 5, o trabalhador nomeado não pode retomar antecipadamente a prestação de trabalho a tempo completo quando, nos termos do número anterior, se tenha verificado a sua substituição por um trabalhador nomeado transitoriamente e enquanto esta nomeação durar.
 
-e) Quando sejam portadores de deficiência ou sofram de doença grave e sempre que a junta médica competente recomende o exercício de funções em tempo parcial;
+8 - O limite anual de horas de trabalho extraordinário para fazer face a acréscimos eventuais de trabalho, aplicável a trabalhador a tempo parcial, é de oitenta horas por ano ou o correspondente à proporção entre o respectivo período normal de trabalho e o de trabalhador a tempo completo, quando superior.
 
-f) Frequentem com aproveitamento cursos de vários graus de ensino com vista à obtenção de habilitações académicas que lhes permitam ingressar ou progredir nas carreiras da função pública.
+9 - O trabalhador a tempo parcial tem direito à remuneração base prevista na lei, em proporção do respectivo período normal de trabalho semanal, e ao subsídio de refeição, excepto quando a sua prestação de trabalho diário seja inferior a metade da duração diária do trabalho a tempo completo, sendo então calculado em proporção do respectivo período normal de trabalho semanal.
 
-4 - O gozo de dois anos de redução da duração de trabalho a meio tempo, seguido ou interpolado num período de três anos, impede que se requeira nova redução no prazo de três anos, excepto nas situações previstas no número anterior.
+10 - São ainda calculados, em proporção do período normal de trabalho semanal do trabalhador a tempo parcial, os suplementos remuneratórios devidos pelo exercício de funções em postos de trabalho que apresentem condições mais exigentes de forma permanente, bem como os prémios de desempenho, previstos na lei.
 
-5 - As reduções de duração de trabalho a meio tempo superiores a três meses conferem aos serviços a possibilidade de contratar um trabalhador a termo certo, por período idêntico ao autorizado para a redução, com vista ao desempenho de funções no restante meio tempo.
+11 - O trabalho a tempo parcial conta, proporcionalmente, para efeitos de antiguidade na carreira e categoria.
 
-6 - O funcionário ou agente a quem tenha sido autorizada a redução de trabalho a meio tempo superior a três meses não pode requerer o regresso antecipado ao regime de duração de trabalho a tempo inteiro quando se tenha verificado a sua substituição nos termos do número anterior e só enquanto esta durar.
-
-7 - O trabalho a meio tempo conta, proporcionalmente, para efeitos de carreira e dos decorrentes da antiguidade, sendo a retribuição correspondente a 50% da remuneração base a que o funcionário ou agente tem direito no exercício de funções em tempo completo.
-
-8 - É vedado aos funcionários ou agentes referidos no n.º 1 a prestação de trabalho extraordinário.
+> Alterado pelo/a Artigo 25.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01.
