@@ -272,7 +272,7 @@
 
 [Artigo 101.º — Remessa de declarações e documentos pelo correio e por transmissão electrónica](anexo-iv/artigo-0101.md)
 
-[Lista I e Lista II](anexo-iv/artigo-listas-i-e-ii.md)
+[Artigo Lista I — Bens e serviços sujeitos a taxa reduzida](anexo-iv/artigo-listas-i-e-ii.md)
 
 [Anexo A — Lista das actividades de produção agrícola](anexo-a/anexo.md)
 

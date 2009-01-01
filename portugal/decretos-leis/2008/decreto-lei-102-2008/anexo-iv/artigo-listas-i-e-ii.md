@@ -1,8 +1,4 @@
-###### Lista I e Lista II
-
-Lista I
-
-Bens e serviços sujeitos a taxa reduzida
+###### Artigo Lista I — Bens e serviços sujeitos a taxa reduzida
 
 1 - Produtos alimentares:
 
@@ -284,12 +280,4 @@ e) Medição e controlo para evitar ou reduzir as diversas formas de poluição.
 
 3.1 - Prestações de serviços de alimentação e bebidas.
 
-> Nota: [Artigo 50.º, Lei n.º 56/2023 - Diário da República n.º 194/2023, Série I de 2023-10-06](https://diariodarepublica.pt/dr/detalhe/lei/56-2023-222477692) A verba 2.23 da lista i, não é aplicável aos seguintes casos: a) Pedidos de licenciamento, de comunicação prévia ou pedido de informação prévia respeitantes a operações urbanísticas submetidos junto da câmara municipal territorialmente competente antes de 7.10.2023; b) Pedidos de licenciamento ou de comunicação prévia submetidas junto da câmara municipal territorialmente competente após a entrada em vigor da presente lei, desde que submetidas ao abrigo de uma informação prévia favorável em vigor.
-
-> Nota: [Declaração de Retificação n.º 7/2023 - Diário da República n.º 33/2023, Série I de 2023-02-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2023-207485802) As verbas 2.40 e 2.41 da lista i cessam a sua vigência em 30 de junho de 2025.
-
-> Nota: [Artigo 282.º, Lei n.º 24-D/2022 - Diário da República n.º 251/2022, 2º Suplemento, Série I de 2022-12-30](https://diariodarepublica.pt/dr/detalhe/lei/24-d-2022-205557192) As verbas 2.39 e 2.40 da lista i cessam a sua vigência em 30 de junho de 2025.
-
-> Nota: [Artigo 4.º, Lei n.º 19/2022 - Diário da República n.º 204/2022, Série I de 2022-10-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2022-202455960) adita, com efeitos entre 01/10/2022 e 31/12/2023, a verba 2.38 à presente lista I, com a seguinte redação: «2.38 - Fornecimento de eletricidade para consumo, com exclusão das suas componentes fixas, relativamente a uma potência contratada que não ultrapasse 6,90 kVA, na parte que não exceda: a) 100 kWh por período de 30 dias; b) 150 kWh por período de 30 dias, quando adquirida para consumo de famílias numerosas, considerando-se como tais os agregados familiares constituídos por cinco ou mais pessoas. As regras a que deve obedecer a aplicação da verba, nomeadamente no que respeita à eletricidade adquirida para consumo de famílias numerosas, ao seu apuramento em tarifas multi-horárias ou à definição das regras aplicáveis ao cálculo da proporção dos limites a que se referem as alíneas a) e b) para os casos em que se verifiquem períodos inferiores ou superiores a 30 dias, são determinadas por portaria dos membros do Governo responsáveis pelas áreas das finanças e da energia.»
-
-> Nota: [Artigo 330.º, Lei n.º 12/2022 - Diário da República n.º 122/2022, Série I de 2022-06-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2022-185224662) determina a seguinte produção de efeitos em matéria fiscal: o aditamento das verbas 1.13, 2.36 e 2.37 à lista I produz efeitos a partir de 1 de julho de 2022; e o aditamento da verba 2.37 cessa a sua vigência em 30 de junho de 2025.
+> Alterado pelo/a Artigo 76.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
