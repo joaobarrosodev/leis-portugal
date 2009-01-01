@@ -10,4 +10,6 @@ b) Condenação, com trânsito em julgado, da entidade ou dos respectivos admini
 
 c) Declaração, nos últimos 15 anos, da entidade ou dos respectivos administradores, gerentes ou directores, por sentença nacional ou estrangeira transitada em julgado, da insolvência ou da responsabilidade por insolvência de empresa por eles dominada ou de cujos órgãos de administração ou fiscalização tenham sido membros;
 
-d) Incumprimento reiterado do disposto no n.º 1 do artigo 17.º
+d) Incumprimento reiterado do disposto nos n.os 1 e 2 do artigo 17.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1536/2008 - Diário da República n.º 251/2008, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/1536-2008-444231), em vigor a partir de 2009-01-01
