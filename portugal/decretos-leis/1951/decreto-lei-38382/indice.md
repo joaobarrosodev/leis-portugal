@@ -332,11 +332,13 @@
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 414/98 - Diário da República n.º 301/1998, Série I-A de 1998-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/414-1998-285560) É revogado o presente capítulo, relativamente aos edifícios escolares.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 410/98 - Diário da República n.º 295/1998, Série I-A de 1998-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/410-1998-186278) É revogado o presente capítulo, relativamente aos edifícios de tipo administrativo.
-
 > Nota: [Artigo 3.º, Decreto-Lei n.º 409/98 - Diário da República n.º 295/1998, Série I-A de 1998-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/409-1998-186279) É revogado o presente capítulo, relativamente aos edifícios de tipo hospitalar.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 410/98 - Diário da República n.º 295/1998, Série I-A de 1998-12-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/410-1998-186278) É revogado o presente capítulo, relativamente aos edifícios de tipo administrativo.
+
 > Nota: [Artigo 2.º, Decreto-Lei n.º 64/90 - Diário da República n.º 44/1990, Série I de 1990-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-1990-332912) É revogado o presente capítulo, relativamente a edifícios de habitação.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01
 
 [Artigo 140.º](regulamento-geral-das-edificacoes-urbanas/artigo-0140.md)
 
