@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-12-31 | Regulamento (CE) nº 2866/98 do Conselho de 31 de Dezembro de 1998 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 1478/2000 e mais 1 ato |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1135/2007 e mais 1 ato |
+| 2009-01-01 | REGULAMENTO (CE) N. o 694/2008 |
