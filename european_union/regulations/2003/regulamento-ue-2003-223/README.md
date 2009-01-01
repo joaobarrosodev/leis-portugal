@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-02-06 | Regulamento (CE) n.° 223/2003 da Comissão, de 5 de Fevereiro de 2003 |
+| 2009-01-01 | leis-portugal (ato por identificar) |
