@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1984-11-20 | Regulamento (CEE) nº 3220/84 do Conselho, de 13 de Novembro de 1984 |
+| 2009-01-01 | leis-portugal (ato por identificar) |
