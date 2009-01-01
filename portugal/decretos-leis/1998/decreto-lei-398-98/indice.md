@@ -196,6 +196,8 @@
 
 [Artigo 68.º — Informações vinculativas](anexo/artigo-0068.md)
 
+[Artigo 68.º-A — Orientações genéricas](anexo/artigo-0068-a.md)
+
 ### Capítulo III — Do procedimento
 
 #### Secção I — Início do procedimento

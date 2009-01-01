@@ -6,6 +6,8 @@ a) Quando existam indícios da prática de crime em matéria tributária;
 
 b) Quando existam factos concretamente identificados indiciadores da falta de veracidade do declarado.
 
+c) Quando se verificar a situação prevista na alínea f) do artigo 87.º ou os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A.
+
 2 - A administração tributária tem, ainda, o poder de aceder directamente aos documentos bancários, nas situações de recusa da sua exibição ou de autorização para a sua consulta:
 
 a) Quando se trate de documentos de suporte de registos contabilísticos dos sujeitos passivos de IRS e IRC que se encontrem sujeitos a contabilidade organizada;
@@ -16,7 +18,7 @@ b) Quando o contribuinte usufrua de benefícios fiscais ou de regimes fiscais pr
 
 a) Quando se verificar a impossibilidade de comprovação e qualificação directa e exacta da matéria tributável, nos termos do artigo 88.º, e, em geral, quando estejam verificados os pressupostos para o recurso a uma avaliação indirecta;
 
-b) Quando se verificar a situação prevista na alínea f) do artigo 87.º ou os rendimentos declarados em sede de IRS se afastarem significativamente, para menos, sem razão justificada, dos padrões de rendimento que razoavelmente possam permitir as manifestações de riqueza evidenciadas pelo sujeito passivo, nos termos do artigo 89.º-A;
+b) (Revogada.)
 
 c) Quando seja necessário, para fins fiscais, comprovar a aplicação de subsídios públicos de qualquer natureza.
 
@@ -33,6 +35,8 @@ c) Quando seja necessário, para fins fiscais, comprovar a aplicação de subsí
 9 - O regime previsto nos números anteriores não prejudica a legislação aplicável aos casos de investigação por infracção penal e só pode ter por objecto operações e movimentos bancários realizados após a sua entrada em vigor, sem prejuízo do regime vigente para as situações anteriores.
 
 10 - Para os efeitos desta lei, considera-se documento bancário qualquer documento ou registo, independentemente do respectivo suporte, em que se titulem, comprovem ou registem operações praticadas por instituições de crédito ou sociedades financeiras no âmbito da respectiva actividade, incluindo os referentes a operações realizadas mediante utilização de cartões de crédito.
+
+> Alterado pelo/a Artigo 107.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Lei n.º 55-B/2004 - Diário da República n.º 304/2004, 2º Suplemento, Série I-A de 2004-12-30](https://diariodarepublica.pt/dr/detalhe/lei/55-b-2004-689420), em vigor a partir de 2005-01-01
 

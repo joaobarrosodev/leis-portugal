@@ -28,6 +28,10 @@ c) Os suprimentos e empréstimos efectuados pelo sócio à sociedade, no ano em 
 
 10 - A decisão de avaliação da matéria colectável com recurso ao método indirecto constante deste artigo, após tornar-se definitiva, deve ser comunicada pelo director de finanças ao Ministério Público e, tratando-se de funcionário ou titular de cargo sob tutela de entidade pública, também à tutela destes para efeitos de averiguações no âmbito da respectiva competência.
 
+11 - A avaliação indirecta no caso da alínea f) do n.º 1 do artigo 87.º deve ser feita no âmbito de um procedimento que inclua a investigação das contas bancárias.
+
+> Alterado pelo/a Artigo 107.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 19/2008 - Diário da República n.º 78/2008, Série I de 2008-04-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2008-249976), em vigor a partir de 2008-04-26
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
