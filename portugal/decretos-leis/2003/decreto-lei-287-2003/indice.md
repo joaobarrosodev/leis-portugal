@@ -432,6 +432,8 @@
 
 [Artigo 138.º — Actualização periódica](anexo-i/artigo-0138.md)
 
+[Artigo 139.º — Comunicação às câmaras municipais dos resultados da avaliação directa dos prédios urbanos](anexo-i/artigo-0139.md)
+
 [Anexo II — Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis](anexo-ii/anexo.md)
 
 ### Capítulo I — Incidência

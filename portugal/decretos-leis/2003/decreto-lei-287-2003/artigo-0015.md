@@ -14,6 +14,10 @@
 
 7 - As plantas de arquitectura previstas no n.º 2 do artigo 37.º do Código do Imposto Municipal sobre Imóveis, a juntar à declaração modelo n.º 1, para efeitos de avaliação dos prédios referidos no n.º 1, são fornecidas gratuitamente pelas câmaras municipais, mediante declaração de que as mesmas se destinam exclusivamente ao cumprimento da obrigação imposta pelo presente artigo, podendo aquelas entidades cobrar apenas os custos associados à reprodução daqueles documentos.
 
+8 - O disposto no n.º 2 do presente artigo não se aplica ao cônjuge, descendentes e ascendentes, nas transmissões por morte de que forem beneficiários, salvo vontade expressa pelos próprios.
+
+> Alterado pelo/a Artigo 96.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 238/2006 - Diário da República n.º 243/2006, Série I de 2006-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2006-552372), em vigor a partir de 2007-01-01, produz efeitos a partir de 2005-12-12
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 6/2006 - Diário da República n.º 41/2006, Série I-A de 2006-02-27](https://diariodarepublica.pt/dr/detalhe/lei/6-2006-693853), em vigor a partir de 2006-06-27

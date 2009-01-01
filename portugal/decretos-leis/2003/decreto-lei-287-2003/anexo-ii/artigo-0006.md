@@ -20,8 +20,10 @@ h) As aquisições de bens situados nas regiões economicamente mais desfavoreci
 
 i) As aquisições de bens por associações de cultura física, quando destinados a instalações não utilizáveis normalmente em espectáculos com entradas pagas;
 
-j) As aquisições de prédios rústicos que se destinem à primeira instalação de jovens agricultores candidatos aos apoios previstos no Decreto-Lei n.º 81/91, de 18 de Fevereiro, ainda que operadas em épocas diferentes, até ao valor previsto no artigo 9.º, independentemente do valor sobre que incidiria o imposto ultrapassar aquele limite;
+j) As aquisições de prédios rústicos que se destinem à primeira instalação de jovens agricultores candidatos aos apoios previstos no Decreto-Lei n.º 81/91, de 18 de Fevereiro, ainda que operadas em épocas diferentes, até ao valor de (euro) 80000, independentemente de o valor sobre que incidiria o imposto ultrapassar aquele limite;
 
-l) As aquisições por museus, bibliotecas, escolas, institutos e associações de ensino ou educação, de cultura científica, literária ou artística e de caridade, assistência ou beneficência, quanto aos bens destinados, directa ou indirectamente, à realização dos seus fins estatutários.
+l) As aquisições por museus, bibliotecas, escolas, entidades públicas empresariais responsáveis pela rede pública de escolas, institutos e associações de ensino ou educação, de cultura científica, literária ou artística e de caridade, assistência ou beneficência, quanto aos bens destinados, directa ou indirectamente, à realização dos seus fins estatutários.
+
+> Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 80.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01

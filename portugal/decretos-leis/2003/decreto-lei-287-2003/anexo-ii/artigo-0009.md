@@ -1,6 +1,8 @@
 ###### Artigo 9.º — Isenção pela aquisição de prédios destinados exclusivamente a habitação
 
-São isentas do IMT as aquisições de prédio urbano ou de fracção autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente cujo valor que serviria de base à liquidação não exceda (euro) 87 500.
+São isentas do IMT as aquisições de prédio urbano ou de fracção autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente cujo valor que serviria de base à liquidação não exceda (euro) 89 700.
+
+> Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 72.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01
 

@@ -2,7 +2,7 @@
 
 1 - Compete à CNAPU:
 
-a) Propor trienalmente, até 31 de Março, os coeficientes de localização mínimos e máximos a aplicar em cada município, com base designadamente em elementos fornecidos pelos peritos locais e regionais e pelas entidades representadas na CNAPU, para vigorarem nos três anos seguintes;
+a) Propor trienalmente, até 31 de Outubro, os coeficientes de localização mínimos e máximos a aplicar em cada município, com base designadamente em elementos fornecidos pelos peritos locais e regionais e pelas entidades representadas na CNAPU, para vigorarem nos três anos seguintes;
 
 b) Propor trienalmente, até 31 de Outubro, o zonamento e respectivos coeficientes de localização, as percentagens a que se refere o n.º 2 do artigo 45.º e as áreas da sua aplicação, bem como os coeficientes majorativos aplicáveis às moradias unifamiliares, com base em propostas dos peritos locais e regionais, para vigorarem nos três anos seguintes em cada município;
 
@@ -17,5 +17,7 @@ e) Propor à Direcção-Geral dos Impostos as medidas que entender convenientes 
 3 - As propostas a que se referem as alíneas a) a d) do n.º 1 e o número anterior são aprovadas por portaria do Ministro das Finanças.
 
 4 - Aplica-se à CNAPU o disposto no n.º 2 do artigo 49.º
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 77.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01

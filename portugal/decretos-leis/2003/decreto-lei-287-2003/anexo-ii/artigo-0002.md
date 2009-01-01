@@ -43,3 +43,7 @@ f) As entradas dos sócios com bens imóveis para a realização do capital das 
 g) As transmissões de bens imóveis por fusão ou cisão das sociedades referidas na antecedente alínea e), ou por fusão de tais sociedades entre si ou com sociedade civil;
 
 h) As transmissões de benfeitorias e as aquisições de bens imóveis por acessão.
+
+6 - O disposto na alínea c) do número anterior não é aplicável sempre que o excesso da quota-parte resultar de acto de partilha por efeito de dissolução do casamento que não tenha sido celebrado sob o regime de separação de bens.
+
+> Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

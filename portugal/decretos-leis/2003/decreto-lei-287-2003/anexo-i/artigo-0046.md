@@ -6,4 +6,6 @@
 
 3 - No caso de terrenos, o seu valor unitário corresponde ao que resulta da aplicação do coeficiente de 0,005, referido no n.º 4 do artigo 40.º, ao produto do valor base dos prédios edificados pelo coeficiente de localização.
 
-4 - O valor patrimonial tributário dos prédios urbanos em ruínas é determinado como se de terreno para construção se tratasse.
+4 - O valor patrimonial tributário dos prédios urbanos em ruínas é determinado como se de terreno para construção se tratasse, de acordo com deliberação da câmara municipal.
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
