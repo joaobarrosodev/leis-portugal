@@ -14,11 +14,13 @@ a-A) No caso da beterraba açucareira, cana-de-açúcar ou chicória, o número 
 
 a-B) No caso das bananas, o número de hectares calculado nos termos do ponto L do anexo VII;
 
-a-C) No caso das frutas e produtos hortícolas, das batatas de conservação e dos viveiros, o número de hectares calculado nos termos do ponto M do anexo VII;
+a-C) No caso das frutas e produtos hortícolas, das [**►C2**](http://publications.europa.eu/resource/celex/32007R1182R%2802%29) batatas de consumo**◄** e dos viveiros, o número de hectares calculado nos termos do ponto M do anexo VII;
+
+a-D) No caso do vinho, o número de hectares calculado nos termos dos pontos N e O do anexo VII;
 
 b) A totalidade da superfície forrageira durante o período de referência.
 
-3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^26^](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0026)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
+3. Para efeitos da alínea b) do n.º 2 do presente artigo entende-se por «superfície forrageira» a superfície da exploração disponível durante todo o ano civil, nos termos do artigo 5.º do Regulamento (CE) n.º 2419/2001 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0027)), para a criação de animais, incluindo as superfícies utilizadas em comum e as sujeitas a cultura mista. Não se incluirão nesta superfície:
 
 — os edifícios, os bosques, os lagos e os caminhos;
 

@@ -1,4 +1,4 @@
-### M. Frutas e produtos hortícolas, batatas de conservação e viveiros
+### M. Frutas e produtos hortícolas, batatas de consumo e viveiros
 
 Os Estados-Membros calculam o montante a incluir no montante de referência de cada agricultor com base em critérios objectivos e não discriminatórios, tais como:
 
@@ -14,4 +14,4 @@ Os Estados-Membros calculam o os hectares aplicáveis referidos no n.º 2 do art
 
 Se tal for devidamente justificado com objectividade, a aplicação dos critérios referidos no presente ponto pode diferir em função da fruta ou produto hortícola, da batata de conservação e dos viveiros de que se trate. Nesta mesma base, os Estados-Membros podem decidir não determinar os montantes a incluir no montante de referência nem os hectares aplicáveis ao abrigo do presente ponto antes do termo de um período transitório de três anos que termina em 31 de Dezembro de 2010.
 
-Para efeitos do presente regulamento, entendem-se por «frutas e produtos hortícolas», os produtos enumerados no n.º 2 do artigo 1.º do Regulamento (CE) n.º 2200/96 e no n.º 2 do artigo 1.º do Regulamento (CE) n.º 2201/96, e por «batatas de conservação», as batatas do código NC 0701 que não as destinadas ao fabrico de fécula de batata que beneficiam da ajuda prevista no artigo 93.º.
+Para efeitos do presente regulamento, entendem-se por «frutas e produtos hortícolas», os produtos enumerados no n.º 2 do artigo 1.º do Regulamento (CE) n.º 2200/96 e no n.º 2 do artigo 1.º do Regulamento (CE) n.º 2201/96, e por «batatas de conservação», as batatas do código NC 0701 que não as destinadas ao fabrico de fécula de batata que beneficiam da ajuda prevista no artigo 93.º

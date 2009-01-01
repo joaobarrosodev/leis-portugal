@@ -1,27 +1,35 @@
-###### Artigo 110.ºC — Superfícies de base e montantes
+###### Artigo 110.º-C — Superfícies de base, rendimentos fixos e montantes de referência
 
 1. São estabelecidas as seguintes superfícies de base nacionais:
 
-— Bulgária: 10 237 ha
+— Bulgária: 3 342 ha,
 
-— Grécia: 370 000 ha
+— Grécia: 250 000 ha,
 
-— Espanha: 70 000 ha
+— Espanha: 48 000 ha,
 
 — Portugal: 360 ha.
 
-2. Por cada hectare elegível, o montante da ajuda é fixado em:
+2. São estabelecidos os seguintes rendimentos fixos no período de referência:
 
-— Bulgária: EUR 263
+— Bulgária: 1,2 toneladas/ha,
 
-— Grécia: EUR 594 para 300 000 hectares e EUR 342,85 para os restantes 70 000 hectares
+— Grécia: 3,2 toneladas/ha,
 
-— Espanha: EUR 1 039
+— Espanha: 3,5 toneladas/ha,
 
-— Portugal: EUR 556.
+— Portugal: 2,2 toneladas/ha.
 
-3. Se a superfície elegível de algodão num dado Estado-Membro e num dado ano exceder a superfície de base estabelecida no n.º 1, a ajuda referida no n.º 2 para esse Estado-Membro será reduzida proporcionalmente à superação da superfície de base.
+3. Estabelece-se o montante da ajuda por hectare elegível multiplicando os rendimentos previstos no n.º 2 pelos seguintes montantes de referência:
 
-Todavia, em relação à Grécia, aplica-se a redução proporcional relativamente ao montante da ajuda fixado para a parte da superfície de base nacional constituída por 70 000 hectares, a fim de respeitar o montante global de 202,2 milhões de euros.
+— Bulgária: 671,33 EUR,
 
-4. De acordo com o procedimento a que se refere o n.º 2 do artigo 144.º, serão aprovadas regras de execução para a implementação do presente artigo.
+— Grécia: 251,75 EUR,
+
+— Espanha: 400,00 EUR,
+
+— Portugal: 252,73 EUR.
+
+4. Se a superfície elegível de algodão num dado Estado-Membro e num dado ano exceder a superfície de base estabelecida no n.º 1, a ajuda referida no n.º 3 para esse Estado-Membro é reduzida proporcionalmente à superação da superfície de base.
+
+5. As regras de execução do presente artigo são aprovadas nos termos do n.º 2 do artigo 144.º

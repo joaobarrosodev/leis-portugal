@@ -10,4 +10,6 @@ Os Estados-Membros em causa notificam à Comissão até 31 de Março de 2006 as 
 
 A transferência é decidida pela Comissão nos termos do n.º 2 do artigo 144.º.
 
+1-B. No caso do vinho, e tendo em conta os dados mais recentes que lhe tiverem sido disponibilizados pelos Estados-Membros nos termos do artigo 9.º e o n.º 6 do artigo 102.º do Regulamento (CE) n.º 479 do Conselho, de 29 de Abril de 2008, que estabelece a organização comum do mercado vitivinícola ([^26^](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0026)), a Comissão adapta, nos termos do n.º 2 do artigo 144.º do presente regulamento, os limites máximos nacionais constantes do anexo VIII do presente regulamento. Até 1 de Dezembro do ano anterior à adaptação dos limites máximos nacionais, os Estados-Membros comunicam à Comissão a média regional do valor dos direitos a pagamento referido no ponto N do anexo VII do presente regulamento.
+
 2. Se necessário, os Estados-Membros procederão a uma redução percentual linear dos montantes de referência, a fim de garantir o respeito dos respectivos limites máximos.

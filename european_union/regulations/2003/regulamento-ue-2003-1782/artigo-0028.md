@@ -8,7 +8,7 @@ Todavia, o montante suplementar de ajuda referido no artigo 12.º é pago, o mai
 
 3. Em derrogação do n.º 2 do presente artigo e nos termos do n.º 2 do artigo 144.º, a Comissão pode:
 
-a) Alargar o prazo para os pagamentos previstos no n.º 1 do artigo 5.º do Regulamento n.º 136/66/CEE do Conselho, de 22 de Setembro de 1966, que estabelece uma organização comum de mercado no sector das matérias gordas ([^23^](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0023))
+a) Alargar o prazo para os pagamentos previstos no n.º 1 do artigo 5.º do Regulamento n.º 136/66/CEE do Conselho, de 22 de Setembro de 1966, que estabelece uma organização comum de mercado no sector das matérias gordas ([^23^](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0023))
 
 b) Prever adiantamentos;
 

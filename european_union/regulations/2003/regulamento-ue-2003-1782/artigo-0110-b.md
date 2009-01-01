@@ -1,7 +1,7 @@
-###### Artigo 110.ºB — Elegibilidade
+###### Artigo 110.º-B — Elegibilidade
 
-1. A ajuda é concedida por hectare de superfície elegível de algodão. Para que seja elegível, a superfície deve situar-se em terras agrícolas que beneficiem de uma autorização do Estado-Membro para a produção de algodão, semeada com variedades autorizadas e mantida pelos menos até à abertura das cápsulas em condições de crescimento normais.
+1. A ajuda é concedida por hectare de superfície elegível de algodão. Para que seja elegível, a superfície deve situar-se em terras agrícolas que beneficiem de uma autorização do Estado-Membro para a produção de algodão, ser semeada com variedades autorizadas e ser efectivamente objecto de colheita em condições de crescimento normais.
 
-No entanto, se o algodão não atingir o estado de abertura das cápsulas devido a condições climáticas excepcionais reconhecidas enquanto tal pelo Estado-Membro, as superfícies inteiramente semeadas com algodão permanecerão elegíveis para a ajuda desde que não tenham sido utilizadas, até à abertura das cápsulas, para outros fins que não a produção de algodão.
+A ajuda referida no artigo 110.º-A é paga para o algodão de qualidade sã, íntegra e comercializável.
 
-2. Os Estados-Membros autorizarão as terras e as variedades referidas no n.º 1 em conformidade com normas e condições específicas a adoptar nos termos do n.º 2 do artigo 144.º
+2. Os Estados-Membros autorizam as terras e as variedades referidas no n.º 1 do presente artigo em conformidade com regras de execução e condições aprovadas nos termos do n.º 2 do artigo 144.º

@@ -1,6 +1,4 @@
-###### Artigo 68.º-B
-
-Pagamentos transitórios para as frutas e produtos hortícolas
+###### Artigo 68.º-B — Pagamentos transitórios para as frutas e produtos hortícolas
 
 1. Até 1 de Novembro de 2007, os Estados-Membros podem decidir reter, até 31 de Dezembro de 2011, até 50 % da componente dos limites máximos nacionais referidos no artigo 41.º correspondente a certos tipos de tomate entregues para transformação que eram elegíveis ao abrigo do regime de ajuda estabelecido no Regulamento (CE) n.º 2201/96.
 
@@ -62,26 +60,18 @@ Eslováquia 1,018
 
 4. A componente dos limites máximos nacionais referidos no n.º 2 correspondente às culturas de frutas e produtos hortícolas que não sejam culturas anuais é a seguinte:
 
-Estado-Membro Montante (milhões de EUR por ano civil)
-
-Bulgária 0,851
-
-República Checa 0,063
-
-Grécia 153,833
-
-Espanha 110,633
-
-França 44,033
-
-Itália 131,700
-
-Chipre Em 2008: 4,793 Em 2009: 4,856 Em 2010: 4,919 Em 2011: 4,982 Em 2012: 5,045
-
-Hungria 0,244
-
-Roménia 0,025
-
-Portugal 2,400
-
-Eslováquia 0,007
+| Estado-Membro | Montante (milhões de EUR por ano civil) |
+| --- | --- |
+| Bulgária | 0,851 |
+| República Checa | 0,063 |
+| Grécia | 153,833 |
+| Espanha | 110,633 |
+| França | 44,033 |
+| Itália | 131,700 |
+| Chipre | Em 2008: 4,793 Em 2009: 4,856 Em 2010: 4,919 Em 2011: 4,982 Em 2012: 5,045 |
+| Hungria | 0,244 |
+| Roménia | 0,025 |
+| [▼C2](http://publications.europa.eu/resource/celex/32007R1182R%2802%29) |  |
+| Portugal | 2,900 |
+| [▼M17](http://publications.europa.eu/resource/celex/32007R1182) |  |
+| Eslováquia | 0,007 |

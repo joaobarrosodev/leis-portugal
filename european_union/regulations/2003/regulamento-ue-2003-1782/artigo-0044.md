@@ -2,19 +2,7 @@
 
 1. Qualquer direito ligado a um hectare elegível dá direito ao pagamento do montante fixado pelo direito.
 
-2. Por «hectare elegível», entende-se a superfície agrícola da exploração ocupada por terras aráveis e pastagens permanentes, com excepção das superfícies ocupadas por culturas permanentes ou florestas, ou afectadas a actividades não agrícolas.
-
-Por «hectare elegível» entendem-se também:
-
-a) As superfícies plantadas com lúpulo ou sujeitas a uma obrigação de colocação em pousio temporário;
-
-b) As superfícies de olival;
-
-c) As superfícies plantadas com bananas;
-
-d) As superfícies com culturas permanentes de frutas e produtos hortícolas;
-
-e) Os viveiros.
+2. Por «hectare elegível» entende-se a superfície agrícola da exploração, com excepção das superfícies ocupadas por florestas ou afectas a actividades não agrícolas.
 
 3. O agricultor declara as parcelas que correspondem ao hectare elegível ligado a um direito. [**►M19**](http://publications.europa.eu/resource/celex/32008R0146) Salvo em casos de força maior ou circunstâncias excepcionais, essas parcelas devem estar à disposição do agricultor na data fixada pelo Estado-Membro, a qual não deve ser posterior à data fixada nesse Estado-Membro para a alteração do pedido de ajuda.**◄**
 

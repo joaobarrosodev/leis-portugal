@@ -1,5 +1,5 @@
-###### Artigo 110.ºE — Diferenciação da ajuda pelas organizações interprofissionais aprovadas
+###### Artigo 110.º-E — Pagamento da ajuda
 
-1. A organização interprofissional aprovada pode decidir que metade, no máximo, do montante total da ajuda a que os agricultores membros têm direito com base nas superfícies elegíveis nos termos do n.º 1 do artigo 110.ºB seja diferenciada de acordo com uma tabela por ela fixada.
+1. A ajuda é concedida aos agricultores por hectare elegível nos termos do artigo 110.º-C.
 
-2. A tabela referida no n.º 1 deve ser aprovada pelo Estado-Membro e respeitar os critérios a adoptar nos termos do n.º 2 do artigo 144.º Esses critérios dirão respeito, nomeadamente, à qualidade do algodão não descaroçado a fornecer, adaptada às condições ambientais e económicas das zonas em causa.
+2. Os agricultores membros de uma organização interprofissional aprovada recebem uma ajuda por hectare elegível dentro da superfície de base estabelecida no n.º 1 do artigo 110.º-C, acrescida de um montante de 2 EUR.

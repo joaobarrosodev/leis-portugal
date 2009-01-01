@@ -16,6 +16,8 @@ Não receberão direitos por retirada de terras os agricultores que declarem um 
 
 Todavia, relativamente à inclusão da componente de pagamentos da beterraba açucareira, cana-de-açúcar e chicória no regime de pagamento único, os Estados-Membros podem decidir até 30 de Abril de 2006, aplicar a derrogação prevista no primeiro parágrafo.
 
-Todavia, relativamente à inclusão da componente dos pagamentos relativos às frutas e produtos hortícolas, às batatas de conservação e aos viveiros no regime de pagamento único, os Estados-Membros podem decidir, até 1 de Abril de 2008, aplicar a derrogação prevista no primeiro parágrafo.
+Todavia, relativamente à inclusão da componente dos pagamentos relativos às frutas e produtos hortícolas, às [**►C2**](http://publications.europa.eu/resource/celex/32007R1182R%2802%29) batatas de consumo**◄** e aos viveiros no regime de pagamento único, os Estados-Membros podem decidir, até 1 de Abril de 2008, aplicar a derrogação prevista no primeiro parágrafo.
+
+Relativamente à inclusão da componente do vinho no regime de pagamento único, os Estados-Membros podem decidir, até 1 de Abril de 2009, aplicar a derrogação prevista no primeiro parágrafo.
 
 4. Salvo disposição em contrário da presente Secção, são aplicáveis as restantes disposições do presente Título.

@@ -6,7 +6,7 @@ Os suplementos de prémio só podem ser concedidos a título de montante supleme
 
 2. Pagamentos complementares: montantes globais expressos em milhões de euros:
 
-| Estados-Membros | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0034) |
+| Estados-Membros | 2004 | 2005 | 2006 e 2007 [(^1^)](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0035) |
 | --- | --- | --- | --- |
 | Bélgica | 12,12 | 24,30 | 36,45 |
 | República Checa | 9,817 | 19,687 | 29,530 |

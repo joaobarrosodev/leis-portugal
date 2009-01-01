@@ -2,13 +2,13 @@
 
 | Sector | Base jurídica | Notas |
 | --- | --- | --- |
-| Culturas arvenses | Artigos 2.º, 4.º e 5.º do Regulamento (CE) n.º 1251/1999 | Ajuda por superfície, incluindo os pagamentos por retirada de terras, os pagamentos para a silagem de forragem, os montantes complementares [(^1^)](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0088) e o complemento e a ajuda específica para o trigo duro |
+| Culturas arvenses | Artigos 2.º, 4.º e 5.º do Regulamento (CE) n.º 1251/1999 | Ajuda por superfície, incluindo os pagamentos por retirada de terras, os pagamentos para a silagem de forragem, os montantes complementares [(^1^)](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0089) e o complemento e a ajuda específica para o trigo duro |
 | Fécula de batata | N.º 2 do artigo 8.º do Regulamento (CEE) n.º 1766/92 | Pagamento aos agricultores que produzam batata destinada ao fabrico de fécula |
 | Leguminosas para grão | Artigo 1.º do Regulamento (CE) n.º 1577/96 | Ajuda por superfície |
 | Arroz | Artigo 6.º do Regulamento (CE) n.º 3072/95 | Ajuda por superfície |
-| Sementes [(^1^)](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0088) | Artigo 3.º do Regulamento (CEE) n.º 2358/71 | Ajuda à produção |
+| Sementes [(^1^)](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0089) | Artigo 3.º do Regulamento (CEE) n.º 2358/71 | Ajuda à produção |
 | Carne de bovino | Artigos 4.º, 5.º, 6.º, 10.º, 11.º, 13.º e 14.º do Regulamento (CE) n.º 1254/1999 | Prémio especial, prémio de dessazonalização, prémio por vaca em aleitamento (incluindo o pago por novilhas e o prémio nacional suplementar por vaca em aleitamento, quando co-financiado), prémio ao abate, pagamento por extensificação e pagamentos complementares |
-| Leite e produtos lácteos | Capítulo 7 do título IV do presente regulamento | Prémio aos produtos lácteos e pagamentos complementares [(^2^)](http://publications.europa.eu/resource/cellar/43602a38-8cac-4918-884e-6a744da824b6.0017.03/DOC_1#E0089) |
+| Leite e produtos lácteos | Capítulo 7 do título IV do presente regulamento | Prémio aos produtos lácteos e pagamentos complementares [(^2^)](http://publications.europa.eu/resource/cellar/25791d3b-c27c-46a3-ba11-fc56087fc4bd.0017.03/DOC_1#E0090) |
 | Carnes de ovino e caprino | Artigo 5.º do Regulamento (CE) n.º 2467/98 Artigo 1.º do Regulamento (CEE) n.º 1323/90 Artigos 4.º e 5.º e n.^os^ 1 e 2, primeiro, segundo e quarto travessões, do artigo 11.º do Regulamento (CE) n.º 2529/2001 | Prémio por ovelha e por cabra, prémio complementar e certos pagamentos complementares |
 | [▼M12](http://publications.europa.eu/resource/celex/32006R1405) ————— |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32006R0247) |  |  |
