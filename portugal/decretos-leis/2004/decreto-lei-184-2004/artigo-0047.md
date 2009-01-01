@@ -15,3 +15,5 @@
 7 - Os funcionários providos na carreira de auxiliar de acção educativa transitam para auxiliar de acção educativa de nível 1, com o mesmo escalão e índice.
 
 8 - Ao pessoal referido no número anterior é contado, para efeitos de antiguidade na carreira, o tempo de serviço prestado na carreira de origem.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

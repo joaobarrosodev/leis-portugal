@@ -9,3 +9,5 @@
 4 - A decisão final é homologada pelo director-geral dos Recursos Humanos da Educação e notificada, por ofício registado, aos interessados, sendo ainda publicitada por aviso afixado nos estabelecimentos de educação ou de ensino do respectivo quadro concelhio.
 
 5 - Da decisão final cabe recurso, nos termos gerais.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

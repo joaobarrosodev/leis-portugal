@@ -7,3 +7,5 @@
 3 - O provimento definitivo na carreira de assistente de acção educativa faz-se após período probatório de um ano, o qual integra a formação inicial prevista no anexo IV ao presente diploma.
 
 4 - A falta de aproveitamento na formação inicial referida no número anterior implica a cessação da comissão de serviço e o regresso ao lugar de origem.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

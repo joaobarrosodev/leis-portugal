@@ -229,3 +229,5 @@ Carreiras de pessoal em extinção
 Mantêm-se em vigor os conteúdos funcionais previstos no anexo XXI ao Decreto-Lei n.º 223/87, de 23 de Maio, e na Portaria n.º 63/2001, de 30 de Janeiro, para as carreiras/categorias a extinguir quando vagarem mencionadas no artigo 53.º
 
 > Nota: [MAPA VIII, Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561) O presente artigo é revogado, à exceção das disposições relativas às categorias de capataz agrícola de chefe de serviço de administração escolar.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
