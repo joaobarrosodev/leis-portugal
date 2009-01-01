@@ -67,3 +67,5 @@ d) As condições de liquidação do valor de resgate e das importâncias segura
 e) A periodicidade da informação a prestar ao tomador do seguro sobre a composição da carteira de investimentos.
 
 7 - O período máximo em que o tomador do seguro pode exercer a faculdade de repor em vigor, nas condições originais e sem novo exame médico, um seguro reduzido ou resolvido deve constar das condições da apólice e ser fixado a contar da data de redução ou resolução.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

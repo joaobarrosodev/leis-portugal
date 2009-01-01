@@ -9,3 +9,5 @@
 4 - Em caso de fraude, por parte do tomador, do segurado ou do beneficiário com cumplicidade do tomador, a seguradora poderá resolver o contrato e, sem prejuízo das disposições penais aplicáveis, terá direito a indemnização por perdas e danos.
 
 5 - O disposto no número anterior é aplicável, nos seguros de grupo, à parte relativa às coberturas do segurado, quando a fraude for praticada por este ou por um beneficiário com a sua conivência.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01

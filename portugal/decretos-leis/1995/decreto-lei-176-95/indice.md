@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 [Artigo 1.º — Definições](artigo-0001.md)
 
 ### Capítulo II — Deveres de informação
@@ -24,13 +26,19 @@
 
 ### Capítulo II — Contrato
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
+
 #### Secção I — Transparência
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 8.º — Inteligibilidade](artigo-0008.md)
 
 [Artigo 9.º — Legalidade](artigo-0009.md)
 
 #### Secção II — Ramo «Vida»
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 10.º — Disposições comuns](artigo-0010.md)
 
@@ -39,6 +47,8 @@
 [Artigo 12.º — Operações de capitalização](artigo-0012.md)
 
 #### Secção III — Ramos «Não vida»
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 13.º — Cláusulas comuns](artigo-0013.md)
 
@@ -49,6 +59,8 @@
 [Artigo 16.º — Limitação](artigo-0016.md)
 
 #### Secção IV — Celebração e execução do contrato
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 17.º — Formação do contrato](artigo-0017.md)
 

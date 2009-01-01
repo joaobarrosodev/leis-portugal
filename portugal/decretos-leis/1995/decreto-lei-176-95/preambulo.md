@@ -15,9 +15,3 @@ Por outro lado, tornou-se necessário estabelecer uma correspondência inequívo
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
-
-> Alterado pelo/a [Decreto-Lei n.º 60/2004 - Diário da República n.º 69/2004, Série I-A de 2004-03-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2004-541272), em vigor a partir de 2004-03-27
-
-> Alterado pelo/a [Declaração de Rectificação n.º 118/95 - Diário da República n.º 227/1995, Suplemento n.º 1, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/118-1995-419790), em vigor a partir de 1995-09-30

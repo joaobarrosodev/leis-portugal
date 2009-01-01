@@ -29,3 +29,5 @@ c) Se nem a seguradora de protecção jurídica nem a seguradora de assistência
 d) Se dos clausulados do contrato constarem disposições que assegurem que a assessoria jurídica e a representação de cada uma das partes de um litígio serão exercidas por advogados totalmente independentes, quando as referidas partes estiverem seguradas em protecção jurídica junto da mesma seguradora ou em seguradoras que se encontrem entre si em relação de grupo.
 
 5 - Sem prejuízo do direito de acção ou recurso, o contrato de protecção jurídica deve conter uma cláusula que preveja processo de arbitragem, sujeito às regras da legislação em vigor e que permita decidir a atitude a adoptar em caso de diferendo entre a empresa de seguros e o segurado.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
