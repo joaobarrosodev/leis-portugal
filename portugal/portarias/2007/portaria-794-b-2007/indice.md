@@ -16,6 +16,8 @@
 
 #### Secção III — Certidão online do registo predial
 
+> Revogado pelo/a Artigo 28.º do/a [Portaria n.º 1535/2008 - Diário da República n.º 251/2008, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/1535-2008-444230), em vigor a partir de 2009-01-01
+
 [Artigo 4.º — Definição](artigo-0004.md)
 
 [Artigo 5.º — Pedido](artigo-0005.md)
@@ -53,3 +55,5 @@
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
