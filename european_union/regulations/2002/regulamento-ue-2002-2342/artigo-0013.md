@@ -4,7 +4,7 @@ Produto das sanções aplicadas aos Estados-Membros declarados em situação de 
 
 [N.º 1, alínea b), do artigo 18.º do Regulamento Financeiro]
 
-A estrutura de acolhimento orçamental para o produto das sanções referidas na secção 4 do Regulamento (CE) n.º 1467/97 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f17fe2a2-3b99-49ca-a9fd-74ebb86f3467.0018.03/DOC_1#E0011)) é a seguinte:
+A estrutura de acolhimento orçamental para o produto das sanções referidas na secção 4 do Regulamento (CE) n.º 1467/97 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/0c1cd056-4943-4836-a151-ab9fdd177bdd.0018.03/DOC_1#E0011)) é a seguinte:
 
 a) É aberta, no mapa de receitas, uma rubrica orçamental *pro memoria* destinada à inscrição dos juros referentes a estes montantes;
 
