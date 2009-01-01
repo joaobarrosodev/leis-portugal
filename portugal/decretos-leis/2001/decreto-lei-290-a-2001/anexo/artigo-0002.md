@@ -20,8 +20,10 @@ Chefe de vigilância e segurança;
 
 Vigilante e segurança.
 
-2 - A carreira de regime especial do SEF de apoio à investigação e fiscalização desenvolve-se pelas categorias de especialista superior, especialista, especialista-adjunto principal e especialista-adjunto.
+2 -(Revogado).
 
 3 - As categorias das carreiras referidas nos n.os 1 e 2 compreendem níveis integrados por escalões a que correspondem índices remuneratórios diferenciados.
 
 4 - As carreiras que integram os grupos de pessoal de informática, auxiliar e operário têm o regime previsto na lei geral.
+
+> Alterado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

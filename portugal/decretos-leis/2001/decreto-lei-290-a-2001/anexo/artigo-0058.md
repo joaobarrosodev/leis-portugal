@@ -9,3 +9,5 @@ b) Participar em reuniões, comissões e grupos de trabalho;
 c) Colaborar em acções de formação especializada;
 
 d) Conceber e propor a adopção e aplicação de métodos e processos técnico-científicos no âmbito do controlo dos movimentos migratórios.
+
+> Revogado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

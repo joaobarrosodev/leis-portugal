@@ -9,3 +9,5 @@
 4 - Em caso de exclusão do estágio por inaptidão ou por desistência, os estagiários em comissão de serviço extraordinária regressam ao lugar de origem sem perda de quaisquer direitos ou regalias, designadamente de antiguidade para efeitos de acesso na carreira ou progressão na categoria.
 
 5 - O estagiário a quem for aplicada a pena disciplinar de multa ou superior é excluído do estágio.
+
+> Revogado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

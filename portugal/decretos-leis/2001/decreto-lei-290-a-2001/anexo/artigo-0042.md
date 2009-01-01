@@ -11,3 +11,5 @@ b) Ter cumprido os deveres militares ou o serviço cívico, quando obrigatório,
 3 - Aos concursos previstos no n.º 1 para especialista superior ou especialista-adjunto pode concorrer, independentemente da idade, o pessoal pertencente ao quadro do SEF ou que neste se encontre a desempenhar há mais de um ano funções, desde que reúna os requisitos previstos nos n.os 1 e 2 e seja indispensável para satisfação de necessidades permanentes do Serviço.
 
 4 - O número de candidatos a admitir a estágio não pode ultrapassar o dobro do número de vagas postas a concurso.
+
+> Revogado pelo/a MAPAS do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
