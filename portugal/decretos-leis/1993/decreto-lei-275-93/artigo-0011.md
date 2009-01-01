@@ -2,7 +2,7 @@
 
 1 - Do certificado predial devem constar:
 
-a) A data e o cartório notarial em que foi celebrada a escritura pública de constituição do direito real de habitação periódica;
+a) A data em que foi realizado o acto de constituição do direito real de habitação periódica;
 
 b) Os elementos do título de constituição do direito real de habitação periódica referidos nas alíneas a) a c) do n.º 2 do artigo 5.º;
 
@@ -51,6 +51,8 @@ m) A indicação das garantias prestadas para cumprir o disposto nos artigos 15.
 6 - No espaço previsto no número anterior, o adquirente deve ainda declarar ter recebido a tradução do certificado e do documento complementar, que constitui parte integrante do contrato para todos os efeitos legais.
 
 7 - O modelo do certificado predial é aprovado por despacho conjunto dos Ministros da Economia e da Justiça.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 22/2002 - Diário da República n.º 26/2002, Série I-A de 2002-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2002-276449), em vigor a partir de 2002-02-01
 

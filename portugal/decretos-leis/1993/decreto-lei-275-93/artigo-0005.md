@@ -2,7 +2,7 @@
 
 1 - Compete à Direcção-Geral do Turismo autorizar a exploração do empreendimento no regime do direito real de habitação periódica.
 
-2 - O proprietário das unidades de alojamento sujeitas ao regime de direitos reais de habitação periódica deve apresentar na Direcção-Geral do Turismo o pedido de autorização da constituição com os seguintes elementos:
+2 - O proprietário das unidades de alojamento sujeitas ao regime de direitos reais de habitação periódica deve apresentar no Turismo de Portugal, I. P., o pedido de autorização da constituição com os seguintes elementos:
 
 a) A identificação do ou dos proprietários do empreendimento turístico;
 
@@ -12,7 +12,7 @@ c) A identificação do empreendimento, com menção do número da descrição d
 
 d) Classificação provisória atribuída ao empreendimento turístico, se este ainda não estiver em funcionamento, ou a classificação definitiva, se já tiverem decorrido dois meses sobre a sua abertura ao público;
 
-e) A escritura de constituição da propriedade horizontal que garanta a utilização das instalações e equipamentos de uso comum por parte dos titulares de direitos reais de habitação periódica, nos termos previstos na alínea e) do n.º 1 do artigo anterior;
+e) O título de constituição da propriedade horizontal que garanta a utilização das instalações e equipamentos de uso comum por parte dos titulares de direitos reais de habitação periódica, nos termos previstos na alínea e) do n.º 1 do artigo anterior;
 
 f) No caso de o empreendimento se encontrar ainda em construção, a licença de construção emitida pela câmara municipal competente;
 
@@ -43,5 +43,7 @@ s) Os poderes e deveres do proprietário do empreendimento, nomeadamente em mat�
 t) A capacidade máxima de cada uma das unidades de alojamento.
 
 3 - Autorizado o projecto de constituição, a Direcção-Geral do Turismo emite uma certidão da qual devem constar os elementos indicados no número anterior.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 180/99 - Diário da República n.º 119/1999, Série I-A de 1999-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-1999-321690), em vigor a partir de 1999-05-23
