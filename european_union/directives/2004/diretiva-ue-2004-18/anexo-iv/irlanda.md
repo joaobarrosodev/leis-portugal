@@ -1,67 +1,69 @@
 ### IRLANDA
 
-President's Establishment Gabinete do Presidente
+— President's Establishment
 
-Houses of the Oireachtas [Parliament] and European Parliament Parlamento e Parlamento Europeu
+— Houses of the Oireachtas
 
-Department of the Taoiseach [Prime Minister] Gabinete do Primeiro Ministro
+— Department of the Taoiseach [Prime Minister]
 
-Central Statistics Office Instituto Central de Estatísticas
+— Central Statistics Office
 
-Department of Finance Ministério das Finanças
+— Department of Finance
 
-Office of the Comptroller and Auditor General Gabinete do Controlador e Presidente do Tribunal de Contas
+— Office of the Comptroller and Auditor General
 
-Office of the Revenue Commissioners Gabinete das Finanças
+— Office of the Revenue Commissioners
 
-Office of Public Works Gabinete das Obras Públicas
+— Office of Public Works
 
-State Laboratory Laboratório Estatal
+— State Laboratory
 
-Office of the Attorney General Gabinete do Procurador-Geral
+— Office of the Attorney General
 
-Office of the Director of Public Prosecutions Gabinete do Director do Ministério Público
+— Office of the Director of Public Prosecutions
 
-Valuation Office Gabinete de Avaliação
+— Valuation Office
 
-Civil Service Commission Comissão da Função Pública
+— Office of the Commission for Public Service Appointments
 
-Office of the Ombudsman Gabinete do Provedor de Justiça
+— Public Appointments Service
 
-Chief State Solicitor's Office Gabinete do Solicitador-Geral do Estado
+— Office of the Ombudsman
 
-Department of Justice, Equality and Law Reform Ministério da Justiça, Igualdade e Reforma Legislativa
+— Chief State Solicitor's Office
 
-Courts Service Tribunais
+— Department of Justice, Equality and Law Reform
 
-Prisons Service Serviços Prisionais
+— Courts Service
 
-Office of the Commissioners of Charitable Donations and Bequests Gabinete dos Comissários das Doações e Legados
+— Prisons Service
 
-Department of the Environment and Local Government Ministério do Ambiente e das Autarquias
+— Office of the Commissioners of Charitable Donations and Bequests
 
-Department of Education and Science Ministério da Educação e da Ciência
+— Department of the Environment, Heritage and Local Government
 
-Department of Communications, Marine and Natural Resources Ministério das Comunicações, da Marinha e dos Recursos Naturais
+— Department of Education and Science
 
-Department of Agriculture and Food Ministério da Agricultura e da Alimentação
+— Department of Communications, Energy and Natural Resources
 
-Department of Transport Ministério dos Transportes
+— Department of Agriculture, Fisheries and Food
 
-Department of Health and Children Ministério da Saúde e da Infância
+— Department of Transport
 
-Department of Enterprise, Trade and Employment Ministério da Empresa, do Comércio e do Emprego
+— Department of Health and Children
 
-Department of Arts, Sports and Tourism Ministério da Cultura, Desportos e Turismo
+— Department of Enterprise, Trade and Employment
 
-Department of Defence Ministério da Defesa
+— Department of Arts, Sports and Tourism
 
-Department of Foreign Affairs Ministério dos Negócios Estrangeiros
+— Department of Defence
 
-Department of Social and Family Affairs Ministério dos Assuntos Sociais e da Família
+— Department of Foreign Affairs
 
-Department of Community, Rural and Gaeltacht [Gaelic speaking regions] Affairs Ministério dos Assuntos Comunitários, Rurais e da Região de Expressão Gaélica
+— Department of Social and Family Affairs
 
-Arts Council Conselho das Artes
+— Department of Community, Rural and Gaeltacht — [regiões de língua gaélica] Affairs
 
-National Gallery Galeria Nacional
+— Arts Council
+
+— National Gallery.

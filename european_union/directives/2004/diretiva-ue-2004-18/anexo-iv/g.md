@@ -1,17 +1,21 @@
 #### G
 
-Gentekniknämnden Conselho Consultivo de Tecnologia Genética
+— Gentekniknämnden
 
-Geologiska undersökning, Sveriges Centro de Exploração Geológica
+— Geologiska undersökning
 
-Geotekniska institut, statens Instituto de Geotecnologia
+— Geotekniska institut, statens
 
-Giftinformationscentralen Centro de Informação Anti-venenos
+— Giftinformationscentralen
 
-Glesbygdsverket Centro Nacional para o Desenvolvimento das Zonas Rurais
+— Glesbygdsverket
 
-Grafiska institutet och institutet för högre kommunikation- och reklamutbildning Instituto Gráfico e Instituto Superior de Formação em Comunicação e Publicidade
+— Grafiska institutet och institutet för högre kommunikation- och reklamutbildning
 
-Granskningsnämnden för radio och TV Instituto de Controlo da Rádio e Televisão
+— Granskningsnämnden för radio och TV
 
-Göteborgs universitet Universidade de Gotemburgo
+— Granskningsnämnden för försvarsuppfinningar
+
+— Gymnastik- och Idrottshögskolan
+
+— Göteborgs universitet

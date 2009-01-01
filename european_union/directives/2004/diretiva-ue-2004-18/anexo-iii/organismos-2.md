@@ -1,33 +1,19 @@
 #### Organismos
 
-Danmarks Radio
+— Икономически и социален съвет
 
-Det landsdækkende TV2
+— Национален осигурителен институт
 
-Danmarks Nationalbank
+— Национална здравноосигурителна каса
 
-Sund og Bælt Holding A/S
+— Български червен кръст
 
-A/S Storebælt
+— Българска академия на науките
 
-A/S Øresund
+— Национален център за аграрни науки
 
-Øresundskonsortiet
+— Български институт за стандартизация
 
-Ørestadsselskabet I/S
+— Българско национално радио
 
-Byfornyelsesselskabet København
-
-Hovedstadsområdets Sygehusfællesskab
-
-Statens og Kommunernes Indkøbsservice
-
-Post Danmark
-
-Arbejdsmarkedets Tillægspension
-
-Arbejdsmarkedets Feriefond
-
-Lønmodtagernes Dyrtidsfond
-
-Naviair
+— Българска национална телевизия

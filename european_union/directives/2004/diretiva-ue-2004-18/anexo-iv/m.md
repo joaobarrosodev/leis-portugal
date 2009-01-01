@@ -1,29 +1,43 @@
 #### M
 
-Malmö högskola Universidade de Malmö
+— Malmö högskola
 
-Manillaskolan Escola de Manilla, Escola Especial para Crianças com Deficiência Auditiva
+— Manillaskolan
 
-Marknadsdomstolen Tribunal de Comércio
+— Maritima muséer, statens
 
-Medlingsinstitutet Instituto de Mediação Nacional
+— Marknadsdomstolen
 
-Meteorologiska och hydrologiska institut, Sveriges Instituto Meteorológico e Hidrológico
+— Medlingsinstitutet
 
-Migrationsverket Comissariado para as Migrações
+— Meteorologiska och hydrologiska institut, Sveriges
 
-Militärhögskolor Academias Militares
+— Migrationsverket
 
-Mitthögskolan Escola Superior do Centro
+— Militärhögskolor
 
-Moderna museet Museu de Arte Contemporânea
+— Mittuniversitetet
 
-Museer för världskultur, statens Museus Nacionais para a Cultura Mundial
+— Moderna museet
 
-Musiksamlingar, statens Colectâneas Musicais
+— Museer för världskultur, statens
 
-Myndigheten för kvalificerad yrkesutbildning Agência para a Formação Profissional Qualificada
+— Musikaliska Akademien
 
-Myndigheten för Sveriges nätuniversitet Agência para Educação à Distância
+— Musiksamlingar, statens
 
-Mälardalens högskola Escola Superior de Mälardalen
+— Myndigheten för handikappolitisk samordning
+
+— Myndigheten för internationella adoptionsfrågor
+
+— Myndigheten för skolutveckling
+
+— Myndigheten för kvalificerad yrkesutbildning
+
+— Myndigheten för nätverk och samarbete inom högre utbildning
+
+— Myndigheten för Sveriges nätuniversitet
+
+— Myndigheten för utländska investeringar i Sverige
+
+— Mälardalens högskola

@@ -1,33 +1,39 @@
 #### L
 
-Lagrådet Conselho Legislativo
+— Lagrådet
 
-Lantbruksuniveritet, Sveriges Universidade de Agronomia
+— Lantbruksuniversitet, Sveriges
 
-Lantmäteriverket Instituto para o Ordenamento do Território
+— Lantmäteriverket
 
-Linköpings universitet Universidade de Linköping
+— Linköpings universitet
 
-Livrustkammaren, Skoklosters slott och Hallwylska museet Museu Militar
+— Livrustkammaren, Skoklosters slott och Hallwylska museet
 
-Livsmedelsverk, statens Instituto Nacional para a Alimentação
+— Livsmedelsverk, statens
 
-Ljud- och bildarkiv, statens Arquivo Nacional de Som e Imagem
+— Livsmedelsekonomiska institutet
 
-Lotteriinspektionen Inspecção dos Jogos de Azar
+— Ljud- och bildarkiv, statens
 
-Luftfartsverket Administração da Aviação Civil
+— Lokala säkerhetsnämnderna vid kärnkraftverk
 
-Luleå tekniska universitet Universidade Técnica de Luleå
+— Lotteriinspektionen
 
-Lunds universitet Universidade de Lund
+— Luftfartsverket
 
-Läkemedelsverket Instituto Nacional de Farmácia e do Medicamento
+— Luftfartsstyrelsen
 
-Länsarbetsnämnderna (20) Centros de Emprego Regionais (20)
+— Luleå tekniska universitet
 
-Länsrätterna (23) Tribunais Administrativos Regionais (23)
+— Lunds universitet
 
-Länsstyrelserna (21) Prefeituras Regionais (21)
+— Läkemedelsverket
 
-Lärarhögskolan i Stockholm Escola Superior de Educação de Estocolmo
+— Läkemedelsförmånsnämnden
+
+— Länsrätterna
+
+— Länsstyrelserna
+
+— Lärarhögskolan i Stockholm

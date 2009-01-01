@@ -1,31 +1,31 @@
 #### B
 
-Banverket Administração dos Caminhos-de-Ferro
+— Banverket
 
-Barnombudsmannen Provedoria de Menores
+— Barnombudsmannen
 
-Beredning för utvärdering av medicinsk metodik, statens Conselho de Avaliação Tecnológica nos Cuidados de Saúde
+— Beredning för utvärdering av medicinsk metodik, statens
 
-Besvärsnämnden för rättshjälp Comissão de recurso para assistência judiciária
+— Bergsstaten
 
-Biografbyrå, statens Instituto de Cinema
+— Biografbyrå, statens
 
-Biografiskt lexikon, svenskt Dicionário de Biografia Sueca
+— Biografiskt lexikon, svenskt
 
-Birgittaskolan Birgittaskolan (Escola de Santa Brígida)
+— Birgittaskolan
 
-Blekinge tekniska högskola Escola Superior Técnica de Blekinge
+— Blekinge tekniska högskola
 
-Bokföringsnämnden Instituto de Contabilidade
+— Bokföringsnämnden
 
-Bostadskreditnämnd, statens (BKN) Instituto Nacional de Crédito à Habitação
+— Bolagsverket
 
-Boverket Instituto Nacional para a Habitação, Obras Públicas e Planeamento
+— Bostadsnämnd, statens
 
-Brottsförebyggande rådet Conselho Nacional para a Prevenção da Criminalidade
+— Bostadskreditnämnd, statens
 
-Brottsoffermyndigheten Centro de Apoio às Vítimas
+— Boverket
 
-Brottsskadenämnden Conselho de Compensação dos Prejuízos do Crime
+— Brottsförebyggande rådet
 
-Byggforskningsrådet Conselho de Investigação na área da Construção
+— Brottsoffermyndigheten

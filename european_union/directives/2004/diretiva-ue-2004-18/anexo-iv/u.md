@@ -1,11 +1,17 @@
 #### U
 
-Umeå universitet Universidade de Umeå
+— Umeå universitet
 
-Ungdomsstyrelsen Secretariado para a Juventude
+— Ungdomsstyrelsen
 
-Uppsala universitet Universidade de Uppsala
+— Uppsala universitet
 
-Utlänningsnämnden Comité de Recurso para Estrangeiros
+— Utlandslönenämnd, statens
 
-Utsädeskontroll, statens Instituto Nacional para o Controlo e Certificação das Sementes
+— Utlänningsnämnden
+
+— Utrikesförvaltningens antagningsnämnd
+
+— Utrikesnämnden
+
+— Utsädeskontroll, statens

@@ -1,25 +1,33 @@
 #### V
 
-Valmyndigheten Comissão Nacional de Eleições
+— Valideringsdelegationen
 
-Vatten- och avloppsnämnd, statens Instituto Nacional da Água e do Saneamento
+— Valmyndigheten
 
-Vattenöverdomstolen Tribunal de Recurso dos Direitos Hídricos
+— Vatten- och avloppsnämnd, statens
 
-Verket för högskoleservice (VHS) Instituto para o Ensino Superior
+— Vattenöverdomstolen
 
-Verket för innovationssystem (VINNOVA) Instituto para os Sistemas de Inovação
+— Verket för förvaltningsutveckling
 
-Verket för näringslivsutveckling (NUTEK) Instituto para o Desenvolvimento Empresarial
+— Verket för högskoleservice
 
-Vetenskapsrådet Conselho Científico
+— Verket för innovationssystem (VINNOVA)
 
-Veterinärmedicinska anstalt, statens Instituto de Medicina Veterinária
+— Verket för näringslivsutveckling (NUTEK)
 
-Vägverket Direcção-Geral de Estradas
+— Vetenskapsrådet
 
-Vänerskolan Escola de Väner
+— Veterinärmedicinska anstalt, statens
 
-Växjö universitet Universidade de Växjö
+— Veterinära ansvarsnämnden
 
-Växtsortnämnd, statens Conselho Nacional para as Variedades Vegetais
+— Väg- och transportforskningsinstitut, statens
+
+— Vägverket
+
+— Vänerskolan
+
+— Växjö universitet
+
+— Växtsortnämnd, statens

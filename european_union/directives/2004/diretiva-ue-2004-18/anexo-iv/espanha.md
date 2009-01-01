@@ -1,33 +1,37 @@
 ### ESPANHA
 
-Presidencia del Gobierno Presidência do Conselho de Ministros
+— Presidencia de Gobierno
 
-Ministerio de Asuntos Exteriores Ministério dos Negócios Estrangeiros
+— Ministerio de Asuntos Exteriores y de Cooperación
 
-Ministerio de Justicia Ministério da Justiça
+— Ministerio de Justicia
 
-Ministerio de Defensa Ministério da Defesa
+— Ministerio de Defensa
 
-Ministerio de Hacienda Ministério da Fazenda
+— Ministerio de Economía y Hacienda
 
-Ministerio de Interior Ministério da Administração Interna
+— Ministerio del Interior
 
-Ministerio de Fomento Ministério do Fomento
+— Ministerio de Fomento
 
-Ministerio de Educación, Cultura y Deportes Ministério da Educação, da Cultura e dos Desportos
+— Ministerio de Educación, Política Social y Deportes
 
-Ministerio de Trabajo y Asuntos Sociales Ministério do Trabalho e dos Assuntos Sociais
+— Ministerio de Industria, Turismo y Comercio
 
-Ministerio de Agricultura, Pesca y Alimentación Ministério da Agricultura, Pescas e Alimentação
+— Ministerio de Trabajo e Inmigración
 
-Ministerio de la Presidencia Ministério da Presidência
+— Ministerio de la Presidencia
 
-Ministerio de Administraciones Públicas Ministério da Função Publica
+— Ministerio de Administraciones Públicas
 
-Ministerio de Sanidad y Consumo Ministério da Saúde e da Defesa do Consumidor
+— Ministerio de Cultura
 
-Ministerio de Economía Ministério da Economia
+— Ministerio de Sanidad y Consumo
 
-Ministerio de Medio Ambiente Ministério do Ambiente
+— Ministerio de Medio Ambiente y Medio Rural y Marino
 
-Ministerio de Ciencia y Tecnología Ministério da Ciência e da Tecnologia
+— Ministerio de Vivienda
+
+— Ministerio de Ciencia e Innovación
+
+— Ministerio de Igualdad

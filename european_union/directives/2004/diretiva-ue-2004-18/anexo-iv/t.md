@@ -1,21 +1,21 @@
 #### T
 
-Talboks- och punktskriftsbiblioteket Biblioteca de Livros Gravados e de Publicações em Braille
+— Taltidningsnämnden
 
-Teaterhögskolan Escola Superior de Teatro
+— Talboks- och punktskriftsbiblioteket
 
-Tekniska museet, stiftelsen Museu da Tecnologia, Fundação
+— Teaterhögskolan i Stockholm
 
-Tingsrätterna (72) Tribunais de Primeira Instância (72)
+— Tingsrätterna
 
-Tjänsteförslagsnämnden för domstolsväsendet Comité para a Nomeação de Juízes
+— Tjänstepensions och grupplivnämnd, statens
 
-Totalförsvarets forskningsinstitut Instituto de Investigação em matéria de Defesa
+— Tjänsteförslagsnämnden för domstolsväsendet
 
-Transportforskningsberedningen Comité de Investigação no domínio dos Transportes
+— Totalförsvarets forskningsinstitut
 
-Transportrådet Conselho dos Transportes
+— Totalförsvarets pliktverk
 
-Tullverket Administração Aduaneira
+— Tullverket
 
-Turistdelegationen Secretariado Nacional para o Turismo
+— Turistdelegationen

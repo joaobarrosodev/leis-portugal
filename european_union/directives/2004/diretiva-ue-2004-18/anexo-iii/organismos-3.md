@@ -1,29 +1,29 @@
 #### Organismos
 
-— Collège de France
+— Danmarks Radio
 
-— Conservatoire national des arts et métiers
+— Det landsdækkende TV2
 
-— Observatoire de Paris
+— Danmarks Nationalbank
 
-— Institut national d'histoire de l'art (INHA)
+— Sund og Bælt Holding A/S
 
-— Centre national de la recherche scientifique (CNRS)
+— A/S Storebælt
 
-— Institut national de la recherche agronomique (INRA)
+— A/S Øresund
 
-— Institut national de la santé et de la recherche médicale (INSERM)
+— Øresundskonsortiet
 
-— Institut de recherche pour le développement (IRD)
+— Metroselskabet I/S
 
-— Agence nationale pour l'emploi (ANPE)
+— Arealudviklingsselskabet I/S
 
-— Caisse nationale des allocations familiales (CNAF)
+— Statens og Kommunernes Indkøbsservice
 
-— Caisse nationale d'assurance maladie des travailleurs salariés (CNAMTS)
+— Arbejdsmarkedets Tillægspension
 
-— Caisse nationale d'assurance vieillesse des travailleurs salariés (CNAVTS)
+— Arbejdsmarkedets Feriefond
 
-— Compagnies et établissements consulaires: chambres de commerce et d'industrie (CCI), chambres des métiers et chambres d'agriculture
+— Lønmodtagernes Dyrtidsfond
 
-— Office national des anciens combattants et victimes de guerre (ONAC)
+— Naviair

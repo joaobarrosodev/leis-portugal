@@ -1,49 +1,53 @@
 #### R
 
-Radio- och TV–verket Instituto da Rádio e Televisão
+— Radio- och TV–verket
 
-Regeringskansliet Chancelarias do Governo
+— Rederinämnden
 
-Regeringsrätten Supremo Tribunal Administrativo
+— Regeringskansliet
 
-Revisorsnämnden Entidade Supervisora dos Revisores Oficiais de Contas
+— Regeringsrätten
 
-Riksantikvarieämbetet Real Gabinete de Antiguidades
+— Resegarantinämnden
 
-Riksarkivet Arquivo Nacional
+— Registernämnden
 
-Riksbanken Banco da Suécia
+— Revisorsnämnden
 
-Riksdagens förvaltningskontor Secretaria do Parlamento Sueco
+— Riksantikvarieämbetet
 
-Riksdagens ombudsmän Provedoria Parlamentar
+— Riksarkivet
 
-Riksdagens revisorer Auditores Parlamentares
+— Riksbanken
 
-Riksförsäkringsverket Instituto da Segurança Social
+— Riksdagsförvaltningen
 
-Riksgäldskontoret Serviço Nacional da Dívida
+— Riksdagens ombudsmän
 
-Rikspolisstyrelsen Serviço Nacional de Polícia
+— Riksdagens revisorer
 
-Riksrevisionsverket Serviço Nacional de Auditoria
+— Riksgäldskontoret
 
-Riksskatteverket Direcção Fiscal Nacional
+— Rikshemvärnsrådet
 
-Rikstrafiken Serviço Nacional de Transportes Públicos
+— Rikspolisstyrelsen
 
-Riksutställningar, Stiftelsen Serviço das Exposições Itinerantes
+— Riksrevisionen
 
-Riksåklagaren Procuradoria-Geral
+— Rikstrafiken
 
-Rymdstyrelsen Serviço Espacial
+— Riksutställningar, Stiftelsen
 
-Råd för byggnadsforskning, statens Conselho Nacional de Investigação da Construção
+— Riksvärderingsnämnden
 
-Rådet för grundläggande högskoleutbildning Conselho para a Formação Universitária de Base
+— Rymdstyrelsen
 
-Räddningsverk, statens Serviço de Salvamento
+— Rådet för Europeiska socialfonden i Sverige
 
-Rättshjälpsmyndigheten Autoridades prestadoras de Assistência Jurídica
+— Räddningsverk, statens
 
-Rättsmedicinalverket Instituto de Medicina Legal
+— Rättshjälpsmyndigheten
+
+— Rättshjälpsnämnden
+
+— Rättsmedicinalverket

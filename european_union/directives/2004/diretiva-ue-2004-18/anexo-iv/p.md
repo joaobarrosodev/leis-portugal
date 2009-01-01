@@ -1,21 +1,19 @@
 #### P
 
-Patent- och registreringsverket Instituto das Patentes e da Propriedade Intelectual
+— Patent- och registreringsverket
 
-Patentbesvärsrätten Tribunal de Recurso de Patentes
+— Patentbesvärsrätten
 
-Pensionsverk, statens Serviço Nacional de Pensões
+— Pensionsverk, statens
 
-Person- och adressregisternämnd, statens Registo de Pessoas e Endereços
+— Personregisternämnd statens, SPAR-nämnden
 
-Pliktverk, Totalförsvarets Administração Central do Serviço Militar
+— Pliktverk, Totalförsvarets
 
-Polarforskningssekretariatet Secretariado da Investigação Polar
+— Polarforskningssekretariatet
 
-Polismyndigheter (21) Autoridades Policiais (21)
+— Post- och telestyrelsen
 
-Post- och telestyrelsen Direcção de Correios e Telecomunicações
+— Premiepensionsmyndigheten
 
-Premiepensionsmyndigheten Autoridade responsável pelos prémios de pensão
-
-Presstödsnämnden Conselho de Apoio à Imprensa
+— Presstödsnämnden

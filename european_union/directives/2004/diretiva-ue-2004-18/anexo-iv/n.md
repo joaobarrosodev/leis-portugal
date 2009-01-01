@@ -1,15 +1,27 @@
 #### N
 
-Nationalmuseum Museu Nacional
+— Nationalmuseum
 
-Nationellt centrum för flexibelt lärande Centro Nacional para a Educação Flexível
+— Nationellt centrum för flexibelt lärande
 
-Naturhistoriska riksmuseet Museu Real de Ciências Naturais
+— Naturhistoriska riksmuseet
 
-Naturvårdsverket Instituto para a Defesa do Ambiente
+— Naturvårdsverket
 
-Nordiska Afrikainstitutet Instituto Nórdico para as Questões Africanas
+— Nordiska Afrikainstitutet
 
-Notarienämnden Serviço Notarial
+— Notarienämnden
 
-Nämnden för offentlig upphandling Conselho para os Contratos Públicos
+— Nämnd för arbetstagares uppfinningar, statens
+
+— Nämnden för statligt stöd till trossamfund
+
+— Nämnden för styrelserepresentationsfrågor
+
+— Nämnden mot diskriminering
+
+— Nämnden för elektronisk förvaltning
+
+— Nämnden för RH anpassad utbildning
+
+— Nämnden för hemslöjdsfrågor

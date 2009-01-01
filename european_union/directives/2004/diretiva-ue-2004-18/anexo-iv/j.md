@@ -1,7 +1,13 @@
 #### J
 
-Jordbruksverk, statens Conselho Nacional da Agricultura
+— Jordbruksverk, statens
 
-Justitiekanslern Chancelaria da Justiça
+— Justitiekanslern
 
-Jämställdhetsombudsmannen Provedoria para a Igualdade de Oportunidades
+— Jämställdhetsombudsmannen
+
+— Jämställdhetsnämnden
+
+— Järnvägar, statens
+
+— Järnvägsstyrelsen

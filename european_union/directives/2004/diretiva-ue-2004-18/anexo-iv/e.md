@@ -1,17 +1,21 @@
 #### E
 
-Ekeskolan Ekeskolan
+— Ekeskolan
 
-Ekobrottsmyndigheten Autoridade para os Crimes Económicos
+— Ekobrottsmyndigheten
 
-Ekonomistyrningsverket Administração da Gestão Económica
+— Ekonomistyrningsverket
 
-Elsäkerhetsverket Conselho de Segurança da Energia Eléctrica
+— Ekonomiska rådet
 
-Energimyndigheten, statens Administração dos Recursos Energéticos
+— Elsäkerhetsverket
 
-EU/FoU-rådet Conselho UE-I&D
+— Energimarknadsinspektionen
 
-Exportkreditnämnden Instituto de Crédito à Exportação
+— Energimyndighet, statens
 
-Exportråd, Sveriges Conselho Sueco para a Exportação
+— EU/FoU-rådet
+
+— Exportkreditnämnden
+
+— Exportråd, Sveriges

@@ -1,13 +1,11 @@
 #### D
 
-Danshögskolan Escola Superior de Dança
+— Danshögskolan
 
-Datainspektionen Inspecção de Dados
+— Datainspektionen
 
-Delegationen för utländska investeringar Sverige, ISA Centro de Investimento Externo na Suécia
+— Departementen
 
-Departementen Ministérios
+— Domstolsverket
 
-Domstolsverket Administração dos Tribunais
-
-Dramatiska institutet Instituto de Artes Dramáticas
+— Dramatiska institutet

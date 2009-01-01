@@ -1,39 +1,47 @@
 #### F
 
-Fastighetsmäklarnämnden Conselho para os Agentes Imobiliários
+— Fastighetsmäklarnämnden
 
-Fastighetsverk, statens Conselho Nacional para os Assuntos Imobiliários
+— Fastighetsverk, statens
 
-Fideikommissnämnden Conselho para o Usufruto
+— Fideikommissnämnden
 
-Finansinspektionen Inspecção de Finanças
+— Finansinspektionen
 
-Fiskeriverket Instituto das Pescas
+— Finanspolitiska rådet
 
-Flygmedicincentrum Centro Aero-Médico
+— Finsk-svenska gränsälvskommissionen
 
-Flygtekniska försöksanstalten Instituto de Investigação Aeronáutica
+— Fiskeriverket
 
-Folkhälsoinstitut,statens Instituto de Saúde Pública
+— Flygmedicincentrum
 
-Fonden för fukt- och mögelskador Fundo de Indemnização para Prejuízos Causados pela Humidade
+— Folkhälsoinstitut, statens
 
-Forskningsrådet för miljö, areella näringar och samhällsbyggande, Formas Conselho de Investigação para o Ambiente, Ciências Agrícolas e Ordenamento Territorial
+— Fonden för fukt- och mögelskador
 
-Fortifikationsverket Administração Nacional das Fortificações
+— Forskningsrådet för miljö, areella näringar och samhällsbyggande, Formas
 
-Förlikningsmannaexpedition, statens Gabinete Nacional de Conciliação
+— Folke Bernadotte Akademin
 
-Försvarets forskningsanstalt Instituto Nacional de Investigação em matéria de Defesa
+— Forskarskattenämnden
 
-Försvarets materielverk Administração do Equipamento de Defesa
+— Forskningsrådet för arbetsliv och socialvetenskap
 
-Försvarets radioanstalt Instituto Nacional de Rádio na área da Defesa
+— Fortifikationsverket
 
-Försvarshistoriska museer, statens Museus de História Militar
+— Forum för levande historia
 
-Försvarshögskolan Escola Superior de Defesa
+— Försvarets materielverk
 
-Försvarsmakten Forças Armadas
+— Försvarets radioanstalt
 
-Försäkringskassorna (21) Caixas Seguradoras (21)
+— Försvarets underrättelsenämnd
+
+— Försvarshistoriska museer, statens
+
+— Försvarshögskolan
+
+— Försvarsmakten
+
+— Försäkringskassan

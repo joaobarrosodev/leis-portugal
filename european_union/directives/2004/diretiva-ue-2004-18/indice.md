@@ -294,93 +294,115 @@
 
 ### LISTA DOS ORGANISMOS E DAS CATEGORIAS DE ORGANISMOS DE DIREITO PÚBLICO A QUE SE REFERE O SEGUNDO PARÁGRAFO DO N.º 9 DO ARTIGO 1.º
 
-### I. NA BÉLGICA
+### I BÉLGICA
 
 [Organismos](anexo-iii/organismos.md)
 
-### II. NA DINAMARCA
+### II BULGÁRIA
 
 [Organismos](anexo-iii/organismos-2.md)
 
 [Categorias](anexo-iii/categorias.md)
 
-### III. NA ALEMANHA
+[III REPÚBLICA CHECA](anexo-iii/iii-republica-checa.md)
 
-[1. Categorias](anexo-iii/1-categorias.md)
-
-[1.1. Colectividades](anexo-iii/1-1-colectividades.md)
-
-[1.2. Estabelecimentos e fundações](anexo-iii/1-2-estabelecimentos-e-fundacoes.md)
-
-[2. Pessoas colectivas de direito privado](anexo-iii/2-pessoas-colectivas-de-direito-privado.md)
-
-### IV. NA GRÉCIA
-
-[Categorias](anexo-iii/categorias-2.md)
-
-### V. EM ESPANHA
-
-[Categorias](anexo-iii/categorias-3.md)
-
-### VI. EM FRANÇA
+### IV DINAMARCA
 
 [Organismos](anexo-iii/organismos-3.md)
 
-#### Categorias
+[Categorias](anexo-iii/categorias-2.md)
 
-[1. Estabelecimentos públicos nacionais](anexo-iii/1-estabelecimentos-publicos-nacionais.md)
+### V ALEMANHA
 
-[2. Estabelecimentos públicos regionais, departamentais ou locais de carácter administrativo](anexo-iii/2-estabelecimentos-publicos-regionais-departamentais-ou-loca.md)
+[Categorias](anexo-iii/categorias-3.md)
 
-[3. Agrupamentos de autarquias locais](anexo-iii/3-agrupamentos-de-autarquias-locais.md)
+[Pessoas colectivas de direito privado](anexo-iii/pessoas-colectivas-de-direito-privado.md)
 
-### VII. NA IRLANDA
-
-[Organismos](anexo-iii/organismos-4.md)
+[VI ESTÓNIA](anexo-iii/vi-estonia.md)
 
 [Categorias](anexo-iii/categorias-4.md)
 
-### VIII. EM ITÁLIA
+### VII IRLANDA
 
-[Organismos](anexo-iii/organismos-5.md)
+[Organismos](anexo-iii/organismos-4.md)
 
 [Categorias](anexo-iii/categorias-5.md)
 
-### IX. NO LUXEMBURGO
+### VIII GRÉCIA
 
 [Categorias](anexo-iii/categorias-6.md)
 
-### X. NOS PAÍSES BAIXOS
-
-[Organismos](anexo-iii/organismos-6.md)
-
-[A. Algemene omschrijvingen](anexo-iii/a-algemene-omschrijvingen.md)
-
-[B. Nominatieve opsomming](anexo-iii/b-nominatieve-opsomming.md)
-
-[XI. NA ÁUSTRIA](anexo-iii/xi-na-austria.md)
-
-### XII. EM PORTUGAL
+### IX ESPANHA
 
 [Categorias](anexo-iii/categorias-7.md)
 
-[XIII. NA FINLÂNDIA](anexo-iii/xiii-na-finlandia.md)
+### X FRANÇA
 
-[XIV. NA SUÉCIA](anexo-iii/xiv-na-suecia.md)
-
-### XV. NO REINO UNIDO
-
-[Organismos](anexo-iii/organismos-7.md)
+[Organismos](anexo-iii/organismos-5.md)
 
 [Categorias](anexo-iii/categorias-8.md)
 
-### XXVI. NA BULGÁRIA
+### XI ITÁLIA
 
-[Organismos](anexo-iii/organismos-8.md)
+[Organismos](anexo-iii/organismos-6.md)
+
+[Categoria](anexo-iii/categoria.md)
+
+[XII CHIPRE](anexo-iii/xii-chipre.md)
+
+[XIII LETÓNIA](anexo-iii/xiii-letonia.md)
+
+[XIV LITUÂNIA](anexo-iii/xiv-lituania.md)
+
+[XV LUXEMBURGO](anexo-iii/xv-luxemburgo.md)
+
+### XVI HUNGRIA
+
+[Organismos](anexo-iii/organismos-7.md)
 
 [Categorias](anexo-iii/categorias-9.md)
 
-### XXVII. NA ROMÉNIA
+[XVII MALTA](anexo-iii/xvii-malta.md)
+
+### XVIII PAÍSES BAIXOS
+
+[Organismos](anexo-iii/organismos-8.md)
+
+[XIX ÁUSTRIA](anexo-iii/xix-austria.md)
+
+### XX POLÓNIA
+
+[(1) Universidades e escolas académicas públicas](anexo-iii/1-universidades-e-escolas-academicas-publicas.md)
+
+### (2) Instituições culturais de autonomia regional e local
+
+[(3) Parques nacionais](anexo-iii/3-parques-nacionais.md)
+
+### (4) Escolas primárias e secundárias públicas
+
+[(5) Serviços públicos de radiodifusão e televisão](anexo-iii/5-servicos-publicos-de-radiodifusao-e-televisao.md)
+
+[(6) Museus, teatros e bibliotecas públicos e outras instituições culturais públicas](anexo-iii/6-museus-teatros-e-bibliotecas-publicos-e-outras-instituicoe.md)
+
+### (7) Instituições de investigação públicas, instituições de investigação e desenvolvimento e outras instituições de investigação
+
+### (8) Public Autonomous Health Care Management Units whose founding body is a regional or local self-government or association thereof
+
+[(9) Outras](anexo-iii/9-outras.md)
+
+[XXI PORTUGAL](anexo-iii/xxi-portugal.md)
+
+[XXII ROMÉNIA](anexo-iii/xxii-romenia.md)
+
+[XXIII ESLOVÉNIA](anexo-iii/xxiii-eslovenia.md)
+
+[XXIV ESLOVÁQUIA](anexo-iii/xxiv-eslovaquia.md)
+
+[XXV FINLÂNDIA](anexo-iii/xxv-finlandia.md)
+
+[XXVI SUÉCIA](anexo-iii/xxvi-suecia.md)
+
+### XXVII REINO UNIDO
 
 [Organismos](anexo-iii/organismos-9.md)
 
@@ -388,85 +410,55 @@
 
 ## ANEXO IV
 
-### AUTORIDADES GOVERNAMENTAIS CENTRAIS ([^30^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0039))
+### AUTORIDADES GOVERNAMENTAIS CENTRAIS ([^30^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#E0039))
 
 [BÉLGICA](anexo-iv/belgica.md)
 
 [BULGÁRIA](anexo-iv/bulgaria.md)
 
+[REPÚBLICA CHECA](anexo-iv/republica-checa.md)
+
 [DINAMARCA](anexo-iv/dinamarca.md)
 
-[REPÚBLICA FEDERAL DA ALEMANHA](anexo-iv/republica-federal-da-alemanha.md)
+[ALEMANHA](anexo-iv/alemanha.md)
+
+[ESTÓNIA](anexo-iv/estonia.md)
+
+[IRLANDA](anexo-iv/irlanda.md)
 
 [GRÉCIA](anexo-iv/grecia.md)
 
 [ESPANHA](anexo-iv/espanha.md)
 
-### FRANÇA
+[FRANÇA](anexo-iv/franca.md)
 
-[1. Ministérios](anexo-iv/1-ministerios.md)
+[ITÁLIA](anexo-iv/italia.md)
 
-[2. Organismos nacionais de direito público](anexo-iv/2-organismos-nacionais-de-direito-publico.md)
+[CHIPRE](anexo-iv/chipre.md)
 
-[3. Outro organismo público nacional](anexo-iv/3-outro-organismo-publico-nacional.md)
+[LETÓNIA](anexo-iv/letonia.md)
 
-[IRLANDA](anexo-iv/irlanda.md)
-
-### ITÁLIA
-
-[1. Entidades adjudicantes](anexo-iv/1-entidades-adjudicantes.md)
-
-[2. Outro organismo público nacional](anexo-iv/2-outro-organismo-publico-nacional.md)
+[LITUÂNIA](anexo-iv/lituania.md)
 
 [LUXEMBURGO](anexo-iv/luxemburgo.md)
 
-### PAÍSES-BAIXOS
+[HUNGRIA](anexo-iv/hungria.md)
 
-[Ministerie van Algemene Zaken(Ministério da Presidência)](anexo-iv/ministerie-van-algemene-zaken-ministerio-da-presidencia.md)
+[MALTA](anexo-iv/malta.md)
 
-[Ministerie van Binnenlandse Zaken en Koninkrijksrelaties(Ministério do Interior e das Relações do Reino)](anexo-iv/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties-min.md)
-
-[Ministerie van Buitenlandse Zaken(Ministério dos Negócios Estrangeiros)](anexo-iv/ministerie-van-buitenlandse-zaken-ministerio-dos-negocios-es.md)
-
-[Ministerie van Defensie(Ministério da Defesa)](anexo-iv/ministerie-van-defensie-ministerio-da-defesa.md)
-
-[Ministerie van Economische Zaken(Ministério da Economia)](anexo-iv/ministerie-van-economische-zaken-ministerio-da-economia.md)
-
-[Ministerie van Financiën(Ministério das Finanças)](anexo-iv/ministerie-van-financien-ministerio-das-financas.md)
-
-[Ministerie van Justitie(Ministério da Justiça)](anexo-iv/ministerie-van-justitie-ministerio-da-justica.md)
-
-[Ministerie van Landbouw, Natuurbeheer en Visserij(Ministério da Agricultura, da Gestão da Natureza e Pescas)](anexo-iv/ministerie-van-landbouw-natuurbeheer-en-visserij-ministerio.md)
-
-[Ministerie van Onderwijs, Cultuur en Wetenschappen(Ministério da Educação, da Cultura e da Ciência)](anexo-iv/ministerie-van-onderwijs-cultuur-en-wetenschappen-ministerio.md)
-
-[Ministerie van Sociale Zaken en Werkgelegenheid(Ministério dos Assuntos Sociais e do Trabalho)](anexo-iv/ministerie-van-sociale-zaken-en-werkgelegenheid-ministerio-d.md)
-
-[Ministerie van Verkeer en Waterstaat(Ministério dos Transportes, das Comunicações e das Obras Públicas)](anexo-iv/ministerie-van-verkeer-en-waterstaat-ministerio-dos-transpor.md)
-
-[Ministerie van Volkshuisvesting, Ruimtelijke Ordening en Milieubeheer(Ministério da Habitação, do Ordenamento do Território e do Ambiente)](anexo-iv/ministerie-van-volkshuisvesting-ruimtelijke-ordening-en-mili.md)
-
-[Ministerie van Volksgezondheid, Welzijn en Sport(Ministério da Saúde, da Providência e dos Desportos)](anexo-iv/ministerie-van-volksgezondheid-welzijn-en-sport-ministerio-d.md)
-
-#### Tweede Kamer der Staten-Generaal(Segunda Câmara dos Estados Gerais)
-
-#### Eerste Kamer der Staten-Generaal(Primeira Câmara dos Estados Gerais)
-
-#### Raad van State(Conselho de Estado)
-
-#### Algemene Rekenkamer(Tribunal de Contas)
-
-#### Nationale Ombudsman(Provedor de Justiça)
-
-#### Kanselarij der Nederlandse Orden(Chancelaria das Ordens dos Países Baixos)
-
-#### Kabinet der Koningin(Gabinete Real)
+[PAÍSES BAIXOS](anexo-iv/paises-baixos.md)
 
 [ÁUSTRIA](anexo-iv/austria.md)
+
+[POLÓNIA](anexo-iv/polonia.md)
 
 [PORTUGAL](anexo-iv/portugal.md)
 
 [ROMÉNIA](anexo-iv/romenia.md)
+
+[ESLOVÉNIA](anexo-iv/eslovenia.md)
+
+[ESLOVÁQUIA](anexo-iv/eslovaquia.md)
 
 [FINLÂNDIA](anexo-iv/finlandia.md)
 
@@ -522,7 +514,7 @@
 
 ## ANEXO V
 
-[LISTA DOS PRODUTOS A QUE SE REFERE O ARTIGO 7.º, RELATIVAMENTE AOS CONTRATOS CELEBRADOS PELAS ENTIDADES ADJUDICANTES NO DOMÍNIO DA DEFESA (^32^)](anexo-v/lista-dos-produtos-a-que-se-refere-o-artigo-7-o-relativament.md)
+[LISTA DOS PRODUTOS A QUE SE REFERE O ARTIGO 7.º, RELATIVAMENTE AOS CONTRATOS CELEBRADOS PELAS ENTIDADES ADJUDICANTES NO DOMÍNIO DA DEFESA (^31^)](anexo-v/lista-dos-produtos-a-que-se-refere-o-artigo-7-o-relativament.md)
 
 ## ANEXO VI
 
@@ -576,7 +568,7 @@
 
 ## ANEXO IX
 
-### REGISTOS ([^33^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0047))
+### REGISTOS ([^32^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#E0041))
 
 ## ANEXO IX A
 
@@ -602,74 +594,72 @@
 
 ## ANEXO XII
 
-[QUADRO DE CORRESPONDÊNCIA (^34^)](anexo-xii/quadro-de-correspondencia-34.md)
+[QUADRO DE CORRESPONDÊNCIA (^33^)](anexo-xii/quadro-de-correspondencia-33.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 11, e JO C 203 E de 27.8.2002, p. 210.
+> ([^1^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0001)) JO C 29 E de 30.1.2001, p. 11, e JO C 203 E de 27.8.2002, p. 210.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0002)) JO C 193 de 10.7.2001, p. 7.
+> ([^2^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0002)) JO C 193 de 10.7.2001, p. 7.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0003)) JO C 144 de 16.5.2001, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0003)) JO C 144 de 16.5.2001, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Janeiro de 2002 (JO C 271 E de 7.11.2002, p. 176), posição comum do Conselho de 20 de Março de 2003 (JO C 147 E de 24.6.2003, p. 1) e posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 29 de Janeiro de 2004 e decisão do Conselho de 2 de Fevereiro de 2004.
+> ([^4^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Janeiro de 2002 (JO C 271 E de 7.11.2002, p. 176), posição comum do Conselho de 20 de Março de 2003 (JO C 147 E de 24.6.2003, p. 1) e posição do Parlamento Europeu de 2 de Julho de 2003 (ainda não publicada no Jornal Oficial). Resolução legislativa do Parlamento Europeu de 29 de Janeiro de 2004 e decisão do Conselho de 2 de Fevereiro de 2004.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0005)) JO L 209 de 24.7.1992, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão (JO L 285 de 29.10.2001, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0005)) JO L 209 de 24.7.1992, p 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE da Comissão (JO L 285 de 29.10.2001, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0006)) JO L 199 de 9.8.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0006)) JO L 199 de 9.8.1993, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0007)) JO L 199 de 9.8.1993, p. 54. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^7^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0007)) JO L 199 de 9.8.1993, p. 54. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0008)) JO L 336 de 23.12.1994, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0008)) JO L 336 de 23.12.1994, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0009)) Ver página 1 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0009)) Ver página 1 do presente Jornal Oficial.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0010)) JO L 199 de 9.8.1993, p. 84. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
+> ([^10^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0010)) JO L 199 de 9.8.1993, p. 84. Directiva com a última redacção que lhe foi dada pela Directiva 2001/78/CE.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0011)) JO L 18 de 21.1.1997, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0011)) JO L 18 de 21.1.1997, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0012)) JO L 340 de 16.12.2002, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0012)) JO L 340 de 16.12.2002, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0013)) JO L 13 de 19.1.2000, p. 12.
+> ([^13^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0013)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0014)) JO L 178 de 17.7.2000, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0014)) JO L 178 de 17.7.2000, p. 1.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0015)) Directiva 2000/78/CE do Conselho, de 27 de Novembro de 2000, que estabelece um quadro geral de igualdade de tratamento no emprego e na actividade profissional (JO L 303 de 2.12.2000, p. 16).
+> ([^15^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0015)) Directiva 2000/78/CE do Conselho, de 27 de Novembro de 2000, que estabelece um quadro geral de igualdade de tratamento no emprego e na actividade profissional (JO L 303 de 2.12.2000, p. 16).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0016)) Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976, relativa à concretização do princípio da igualdade de tratamento entre homens e mulheres no que se refere ao acesso ao emprego, à formação e promoção profissionais e às condições de trabalho (JO L 39 de 14.2.1976, p. 40). Directiva com a redacção que lhe foi dada pela Directiva 2002/73/CE do Parlamento Europeu e do Conselho — (JO L 269 de 5.10.2002, p. 15).
+> ([^16^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0016)) Directiva 76/207/CEE do Conselho, de 9 de Fevereiro de 1976, relativa à concretização do princípio da igualdade de tratamento entre homens e mulheres no que se refere ao acesso ao emprego, à formação e promoção profissionais e às condições de trabalho (JO L 39 de 14.2.1976, p. 40). Directiva com a redacção que lhe foi dada pela Directiva 2002/73/CE do Parlamento Europeu e do Conselho — (JO L 269 de 5.10.2002, p. 15).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0017)) Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001, que permite a participação voluntária de organizações num sistema comunitário de gestão ambiental e de auditoria (EMAS) (JO L 114 de 24.4.2001, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0017)) Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001, que permite a participação voluntária de organizações num sistema comunitário de gestão ambiental e de auditoria (EMAS) (JO L 114 de 24.4.2001, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^18^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0018)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0019)) JO L 124 de 8.6.1971, p. 1.
+> ([^19^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0019)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0020)) JO L 351 de 29.1.1998, p. 1.
+> ([^20^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0020)) JO L 351 de 29.1.1998, p. 1.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0021)) JO C 195 de 25.6.1997, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0021)) JO C 195 de 25.6.1997, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0022)) JO L 358 de 31.12.1998, p. 2.
+> ([^22^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0022)) JO L 358 de 31.12.1998, p. 2.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0023)) JO C 316 de 27.11.1995, p. 48.
+> ([^23^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0023)) JO C 316 de 27.11.1995, p. 48.
 
-> ([^24^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0024)) JO L 166 de 28.6.1991, p. 77. Directiva com a redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
+> ([^24^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0024)) JO L 166 de 28.6.1991, p. 77. Directiva com a redacção que lhe foi dada pela Directiva 2001/97/CE do Parlamento Europeu e do Conselho (JO L 344 de 28.12.2001, p. 76).
 
-> ([^25^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0025)) JO L 185 de 16.8.1971, p. 15. Decisão com a redacção que lhe foi dada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
+> ([^25^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0025)) JO L 185 de 16.8.1971, p. 15. Decisão com a redacção que lhe foi dada pela Decisão 77/63/CEE (JO L 13 de 15.1.1977, p. 15).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0026)) JO L 76 de 23.3.1992, p. 14.
+> ([^26^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0026)) JO L 76 de 23.3.1992, p. 14.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0027)) Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura NACE.
+> ([^27^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0027)) Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura NACE.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0029)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
+> ([^28^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0029)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0035)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
+> ([^29^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0035)) Em caso de interpretações divergentes entre as nomenclaturas CPV e CPC, será aplicada a nomenclatura CPC.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0039)) Para efeitos da presente directiva, entende-se por «autoridades governamentais centrais» as autoridades que figuram a título indicativo no presente anexo e, na medida em que sejam efectuadas rectificações, modificações ou emendas a nível nacional, as entidades que lhes sucedam.
+> ([^30^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0039)) Para efeitos da presente directiva, entende-se por «autoridades governamentais centrais» as autoridades que figuram a título indicativo no presente anexo e, na medida em que sejam efectuadas rectificações, modificações ou emendas a nível nacional, as entidades que lhes sucedam.
 
-> ([^31^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0044)) Material não bélico referido no anexo V.
+> ([^31^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0040)) Para efeitos da presente directiva, apenas faz fé o texto constante do ponto 3 do anexo I do acordo.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0046)) Para efeitos da presente directiva, apenas faz fé o texto constante do ponto 3 do anexo I do acordo.
+> ([^32^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0041)) Para os fins do disposto no artigo 46.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional.
 
-> ([^33^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0047)) Para os fins do disposto no artigo 46.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#src.E0049)) A menção «adaptado» indica uma formulação nova do texto, que não comporta alterações relativamente ao âmbito do texto da directiva revogada. As alterações no âmbito das disposições da directiva revogada são indicadas pela menção «alterado». Esta última menção aparece na última coluna quando a alteração diz respeito às disposições das três directivas revogadas. Quando a alteração só diz respeito a uma única ou duas destas directivas, a menção «alterado» está indicada na coluna das directivas em questão.
+> ([^33^](http://publications.europa.eu/resource/cellar/362df90e-2108-4e78-9b21-42e4c7caa18f.0018.03/DOC_1#src.E0043)) A menção «adaptado» indica uma formulação nova do texto, que não comporta alterações relativamente ao âmbito do texto da directiva revogada. As alterações no âmbito das disposições da directiva revogada são indicadas pela menção «alterado». Esta última menção aparece na última coluna quando a alteração diz respeito às disposições das três directivas revogadas. Quando a alteração só diz respeito a uma única ou duas destas directivas, a menção «alterado» está indicada na coluna das directivas em questão.

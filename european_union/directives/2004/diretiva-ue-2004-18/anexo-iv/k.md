@@ -1,61 +1,63 @@
 #### K
 
-Kammarkollegiet Agência de Serviços Jurídicos, Financeiros e Administrativos
+— Kammarkollegiet
 
-Kammarrätterna (4) Tribunais de Recurso Administrativo (4)
+— Kammarrätterna
 
-Karlstads universitet Universidade de Karlstad
+— Karlstads universitet
 
-Karolinska Institutet Karolinska Institutet
+— Karolinska Institutet
 
-Kemikalieinspektionen Inspecção de Produtos Químicos
+— Kemikalieinspektionen
 
-Kommerskollegium Câmara de Comércio
+— Kommerskollegium
 
-Koncessionsnämnden för miljöskydd Conselho para a Defesa do Ambiente
+— Konjunkturinstitutet
 
-Konjunkturinstitutet Instituto para a Investigação Económica
+— Konkurrensverket
 
-Konkurrensverket Autoridade para a Concorrência
+— Konstfack
 
-Konstfack Escola de Belas Artes
+— Konsthögskolan
 
-Konsthögskolan Escola Superior de Belas Artes
+— Konstnärsnämnden
 
-Konstmuseer, statens Museus Nacionais de Arte
+— Konstråd, statens
 
-Konstnärsnämnden Comissão para o Artista
+— Konsulat
 
-Konstråd, statens Conselho Nacional das Artes
+— Konsumentverket
 
-Konsulat Consulados
+— Krigsvetenskapsakademin
 
-Konsumentverket Instituto da Defesa do Consumidor
+— Krigsförsäkringsnämnden
 
-Kriminaltekniska laboratorium, statens Laboratório Nacional de Polícia Científica
+— Kriminaltekniska laboratorium, statens
 
-Kriminalvårdens regionkanslier (4) Institutos Regionais Correccionais (4)
+— Kriminalvården
 
-Kriminalvårdsanstalterna (35) Estabelecimentos Prisionais (35)
+— Krisberedskapsmyndigheten
 
-Kriminalvårdsstyrelsen Direcção dos Serviços Prisionais
+— Kristinaskolan
 
-Kristinaskolan Escola de Kristina
+— Kronofogdemyndigheten
 
-Kronofogdemyndigheterna (10) Serviços de Execução da Lei (10)
+— Kulturråd, statens
 
-Kulturråd, statens Conselho Nacional para os Assuntos Culturais
+— Kungl. Biblioteket
 
-Kungl. Biblioteket Biblioteca Real
+— Kungl. Konsthögskolan
 
-Kungl. Konsthögskolan Escola Superior de Belas Artes
+— Kungl. Musikhögskolan i Stockholm
 
-Kungl. Musikhögskolan Escola Superior de Música
+— Kungl. Tekniska högskolan
 
-Kungl. Tekniska högskolan Escola Superior Técnica
+— Kungl. Vitterhets-, historie- och antikvitetsakademien
 
-Kustbevakningen Guarda Costeira
+— Kungl Vetenskapsakademin
 
-Kvalitets- och kompetensråd, statens Conselho Nacional para a Qualidade e o Desenvolvimento
+— Kustbevakningen
 
-Kärnkraftinspektion, statens Inspecção da Energia Nuclear
+— Kvalitets- och kompetensråd, statens
+
+— Kärnavfallsfondens styrelse

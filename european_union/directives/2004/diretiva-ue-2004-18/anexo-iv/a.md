@@ -1,35 +1,33 @@
 #### A
 
-Akademien för de fria konsterna Academia de Belas Artes
+— Affärsverket svenska kraftnät
 
-Alkoholinspektionen Inspecção Anti-Álcool
+— Akademien för de fria konsterna
 
-Alkoholsortimentsnämnden Conselho para as Bebidas Alcoólicas
+— Alkohol- och läkemedelssortiments-nämnden
 
-Allmänna pensionsfonden Fundo Geral de Pensões
+— Allmänna pensionsfonden
 
-Allmänna reklamationsnämnd Gabinete de Defesa do Consumidor
+— Allmänna reklamationsnämnden
 
-Ambassader Embaixadas
+— Ambassader
 
-Arbetsdomstolen Tribunal de Trabalho
+— Ansvarsnämnd, statens
 
-Arbetsgivarverk, statens Instituto Nacional para os Empregadores do Estado
+— Arbetsdomstolen
 
-Arbetslivsfonden Fundo Laboral
+— Arbetsförmedlingen
 
-Arbetslivsinstitutet Instituto do Meio Laboral
+— Arbetsgivarverk, statens
 
-Arbetsmarknadsstyrelsen Instituto do Mercado de Trabalho
+— Arbetslivsinstitutet
 
-Arbetsmiljöfonden Fundo para as Condições de Trabalho
+— Arbetsmiljöverket
 
-Arbetsmiljöinstitutet Instituto para as Condições de Trabalho
+— Arkitekturmuseet
 
-Arbetsmiljönämnd, statens Conselho Nacional para as Condições Laborais
+— Arrendenämnder
 
-Arbetsmiljöverket Autoridade para as Condições Laborais
+— Arvsfondsdelegationen
 
-Arkitekturmuseet Museu de Arquitectura
-
-Arrendenämnder (12) Conselhos Regionais do Arrendamento Rural (12)
+— Arvsfondsdelegationen

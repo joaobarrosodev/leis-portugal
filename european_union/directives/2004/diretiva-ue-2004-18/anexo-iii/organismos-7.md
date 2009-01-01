@@ -1,23 +1,21 @@
 #### Organismos
 
-— Design Council,
+— Egyes költségvetési szervek (certos organismos orçamentais)
 
-— Health and Safety Executive,
+— Az elkülönített állami pénzalapok kezelője (organismos gestores dos fundos estatais separados)
 
-— National Research Development Corporation,
+— A közalapítványok (fundações públicas)
 
-— Public Health Laboratory Service Board,
+— A Magyar Nemzeti Bank
 
-— Advisory, Conciliation and Arbitration Service,
+— A Magyar Nemzeti Vagyonkezelő Zrt.
 
-— Commission for the New Towns,
+— A Magyar Fejlesztési Bank Részvénytársaság
 
-— National Blood Authority,
+— A Magyar Távirati Iroda Részvénytársaság
 
-— National Rivers Authority,
+— A közszolgálati műsorszolgáltatók (serviços públicos de radiodifusão)
 
-— Scottish Enterprise,
+— Azok a közműsor-szolgáltatók, amelyek működését többségi részben állami, illetve önkormányzati költségvetésből finanszírozzák (serviços públicos de radiodifusão maioritariamente financiados pelo orçamento público)
 
-— Scottish Homes,
-
-— Welsh Development Agency.
+— Az Országos Rádió és Televízió Testület

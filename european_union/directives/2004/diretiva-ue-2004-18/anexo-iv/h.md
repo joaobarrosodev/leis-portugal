@@ -1,47 +1,55 @@
 #### H
 
-Handelsflottans kultur- och fritidsråd Instituto de Cultura e Tempos Livres da Marinha Mercante
+— Handelsflottans kultur- och fritidsråd
 
-Handelsflottans pensionsanstalt Caixa de Aposentação da Marinha Mercante
+— Handelsflottans pensionsanstalt
 
-Handikappombudsmannen Provedoria para as Pessoas com Deficiência
+— Handelssekreterare
 
-Handikappråd, statens Conselho Nacional para as Pessoas com Deficiência
+— Handelskamrar, auktoriserade
 
-Haverikommission, statens Comissão para a Investigação de Acidentes
+— Handikappombudsmannen
 
-Historiska museer, statens Museus Nacionais de História
+— Handikappråd, statens
 
-Hjälpmedelsinstitutet Instituto que fornece material às Pessoas com Deficiência
+— Harpsundsnämnden
 
-Hovrätterna (6) Tribunais de Segunda Instância (6)
+— Haverikommission, statens
 
-Hyresnämnder (12) Tribunais Regionais para as Rendas (12)
+— Historiska museer, statens
 
-Häktena (30) Centros de Detenção (30)
+— Hjälpmedelsinstitutet
 
-Hälso- och sjukvårdens ansvarsnämnd Comité de Responsabilidade Médica
+— Hovrätterna
 
-Högskolan Dalarna Escola Superior de Dalarna
+— Hyresnämnder
 
-Högskolan i Borås Escola Superior de Borås
+— Häktena
 
-Högskolan i Gävle Escola Superior de Gävle
+— Hälso- och sjukvårdens ansvarsnämnd
 
-Högskolan i Halmstad Escola Superior de Halmstad
+— Högskolan Dalarna
 
-Högskolan i Kalmar Escola Superior de Kalmar
+— Högskolan i Borås
 
-Högskolan i Karlskrona/Ronneby Escola Superior de Karlskrona/Ronneby
+— Högskolan i Gävle
 
-Högskolan i Kristianstad Escola Superior de Kristianstad
+— Högskolan i Halmstad
 
-Högskolan i Skövde Escola Superior de Skövde
+— Högskolan i Kalmar
 
-Högskolan i Trollhättan/Uddevalla Escola Superior de Trollhättan/Uddevalla
+— Högskolan i Karlskrona/Ronneby
 
-Högskolan på Gotland Escola Superior de Gotland
+— Högskolan i Kristianstad
 
-Högskoleverket Administração do Ensino Superior
+— Högskolan i Skövde
 
-Högsta domstolen Supremo Tribunal
+— Högskolan i Trollhättan/Uddevalla
+
+— Högskolan på Gotland
+
+— Högskolans avskiljandenämnd
+
+— Högskoleverket
+
+— Högsta domstolen

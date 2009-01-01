@@ -1,7 +1,9 @@
 #### O
 
-Ombudsmannen mot diskriminering på grundav sexuell läggning Provedoria contra a Discriminação Sexual
+— Oljekrisnämnden
 
-Ombudsmannen mot etnisk diskriminering Provedoria contra a Discriminação Étnica
+— Ombudsmannen mot diskriminering på grund av sexuell läggning
 
-Operahögskolan i Stockholm Escola Superior de Ópera de Estocolmo
+— Ombudsmannen mot etnisk diskriminering
+
+— Operahögskolan i Stockholm

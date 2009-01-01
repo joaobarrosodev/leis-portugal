@@ -1,57 +1,207 @@
 ### FINLÂNDIA
 
-| OIKEUSKANSLERINVIRASTO – JUSTITIEKANSLERSÄMBETET | CHANCELARIA DA JUSTIÇA |
-| --- | --- |
-| KAUPPA- JA TEOLLISUUSMINISTERIÖ – HANDELS- OCH INDUSTRIMINISTERIET | MINISTÉRIO DO COMÉRCIO E INDÚSTRIA |
-| Kuluttajavirasto – Konsumentverket | Instituto de Defesa do Consumidor |
-| Kilpailuvirasto – Konkurrensverket | Instituto para a Concorrência |
-| Kuluttajavalituslautakunta – Konsumentklagonämnden | Serviço de Reclamações do Consumidor |
-| Patentti- ja rekisterihallitus – Patent- och registerstyrelsen | Instituto Nacional de Registos e Patentes |
-| LIIKENNE- JA VIESTINTÄMINISTERIÖ – KOMMUNIKATIONSMINISTERIET | MINISTÉRIO DOS TRANSPORTES E COMUNICAÇÕES |
-| Viestintävirasto – Kommunikationsverket | Autoridade Reguladora das Comunicações |
-| MAA- JA METSÄTALOUSMINISTERIÖ – JORD- OCH SKOGSBRUKSMINISTERIET | MINISTÉRIO DA AGRICULTURA E DA SILVICULTURA |
-| Elintarvikevirasto – Livsmedelsverket | Instituto Nacional da Alimentação |
-| Maanmittauslaitos – Lantmäteriverket | Registo Cadastral |
-| OIKEUSMINISTERIÖ – JUSTITIEMINISTERIET | MINISTÉRIO DA JUSTIÇA |
-| Tietosuojavaltuutetun toimisto – Dataombudsmannens byrå | Provedoria para a Protecção de Dados |
-| Tuomioistuimet – domstolar | Tribunais |
-| Korkein oikeus – Högsta domstolen | Supremo Tribunal |
-| Korkein hallinto-oikeus – Högsta förvaltningsdomstolen | Supremo Tribunal Administrativo |
-| Hovioikeudet – hovrätter | Tribunais de Recurso |
-| Käräjäoikeudet – tingsrätter | Tribunais de Primeira Instância |
-| Hallinto-oikeudet – förvaltningsdomstolar | Tribunais Administrativos |
-| Markkinaoikeus – Marknadsdomstolen | Tribunal de Comércio |
-| Työtuomioistuin – Arbetsdomstolen | Tribunal de Trabalho |
-| Vakuutusoikeus – Försäkringsdomstolen | Tribunal de Seguros |
-| Vankeinhoitolaitos – Fångvårdsväsendet | Serviço Prisional |
-| OPETUSMINISTERIÖ – UNDERVISNINGSMINISTERIET | MINISTÉRIO DA EDUCAÇÃO |
-| Opetushallitus – Utbildningsstyrelsen | Conselho Nacional da Educação |
-| Valtion elokuvatarkastamo – Statens filmgranskningsbyrå | Instituto de Controlo da Produção Cinematográfica |
-| PUOLUSTUSMINISTERIÖ – FÖRSVARSMINISTERIET | MINISTÉRIO DA DEFESA |
-| Puolustusvoimat [(^1^)](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0045) – Försvarsmakten | Forças de Defesa |
-| SISÄASIAINMINISTERIÖ – INRIKESMINISTERIET | MINISTÉRIO DO INTERIOR |
-| Väestörekisterikeskus –Befolkningsregistercentralen | Registo Civil |
-| Keskusrikospoliisi – Centralkriminalpolisen | Polícia Judiciária |
-| Liikkuva poliisi – Rörliga polisen | Polícia de Trânsito |
-| Rajavartiolaitos [(^1^)](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0045) – Gränsbevakningsväsendet | Guarda de Fronteiras |
-| SOSIAALI- JA TERVEYSMINISTERIÖ | MINISTÉRIO DOS ASSUNTOS SOCIAIS E DA SAÚDE |
-| Työttömyysturvalautakunta – Arbetslöshetsnämnden | Instituto do Desemprego |
-| Tarkastuslautakunta – Prövningsnämnden | Tribunal de Recurso |
-| Lääkelaitos – Läkemedelsverket | Agência para os Medicamentos |
-| Terveydenhuollon oikeusturvakeskus – Rättsskyddscentralen för hälsovården | Instituto de Medicina Legal |
-| Tapaturmavirasto – Olycksfallsverket | Instituto para as Vítimas de Acidentes |
-| Säteilyturvakeskus – Strålsäkerhetscentralen | Instituto para a Segurança Nuclear e Radiológica |
-| TYÖMINISTERIÖ – ARBETSMINISTERIET | MINISTÉRIO DO TRABALHO |
-| Valtakunnansovittelijain toimisto – Riksförlikningsmännens byrå | Gabinete Nacional de Conciliação |
-| Valtion turvapaikanhakijoiden vastaanottokeskukset – Statliga förläggningar för asylsökande | Centros de Acolhimento para Requerentes de Asilo |
-| Työneuvosto – Arbetsrådet i Finland | Conselho Laboral |
-| ULKOASIAINMINISTERIÖ – UTRIKESMINISTERIET | MINISTÉRIO DOS NEGÓCIOS ESTRANGEIROS |
-| VALTIOVARAINMINISTERIÖ – FINANSMINISTERIET | MINISTÉRIO DAS FINANÇAS |
-| Valtiontalouden tarkastusvirasto – Statens revisionsverk | Gabinete de Auditoria |
-| Valtiokonttori – Statskontoret | Tesouraria do Estado |
-| Valtion työmarkkinalaitos – Statens arbetsmarknadsverk | Instituto para o Mercado de Trabalho |
-| Verohallinto – Skatteförvaltningen | Administração Fiscal |
-| Tullilaitos – Tullverket | Administração Aduaneira |
-| Valtion vakuusrahasto – Statsgarantifonden | Fundo de Garantia do Estado |
-| YMPÄRISTÖMINISTERIÖ – MILJÖMINISTERIET | MINISTÉRIO DO AMBIENTE |
-| (^1^)Material não bélico. |  |
+— Oikeuskanslerinvirasto — Justitiekanslersämbetet
+
+— Liikenne- Ja Viestintäministeriö — Kommunikationsministeriet
+
+— Ajoneuvohallintokeskus AKE — Fordonsförvaltningscentralen AKE
+
+— Ilmailuhallinto — Luftfartsförvaltningen
+
+— Ilmatieteen laitos — Meteorologiska institutet
+
+— Merenkulkulaitos — Sjöfartsverket
+
+— Merentutkimuslaitos — Havsforskningsinstitutet
+
+— Ratahallintokeskus RHK — Banförvaltningscentralen RHK
+
+— Rautatievirasto — Järnvägsverket
+
+— Tiehallinto — Vägförvaltningen
+
+— Viestintävirasto — Kommunikationsverket
+
+— Maa- Ja Metsätalousministeriö — Jord- Och Skogsbruksministeriet
+
+— Elintarviketurvallisuusvirasto — Livsmedelssäkerhetsverket
+
+— Maanmittauslaitos — Lantmäteriverket
+
+— Maaseutuvirasto — Landsbygdsverket
+
+— Oikeusministeriö — Justitieministeriet
+
+— Tietosuojavaltuutetun toimisto — Dataombudsmannens byrå
+
+— Tuomioistuimet — domstolar
+
+— Korkein oikeus — Högsta domstolen
+
+— Korkein hallinto-oikeus — Högsta förvaltningsdomstolen
+
+— Hovioikeudet — hovrätter
+
+— Käräjäoikeudet — tingsrätter
+
+— Hallinto-oikeudet –förvaltningsdomstolar
+
+— Markkinaoikeus — Marknadsdomstolen
+
+— Työtuomioistuin — Arbetsdomstolen
+
+— Vakuutusoikeus — Försäkringsdomstolen
+
+— Kuluttajariitalautakunta — Konsumenttvistenämnden
+
+— Vankeinhoitolaitos — Fångvårdsväsendet
+
+— HEUNI — Yhdistyneiden Kansakuntien yhteydessä toimiva Euroopan kriminaalipolitiikan instituutti — HEUNI — Europeiska institutet för kriminalpolitik, verksamt i anslutning till Förenta Nationerna
+
+— Konkurssiasiamiehen toimisto — Konkursombudsmannens byrå
+
+— Kuluttajariitalautakunta — Konsumenttvistenämnden
+
+— Oikeushallinnon palvelukeskus — Justitieförvaltningens servicecentral
+
+— Oikeushallinnon tietotekniikkakeskus — Justitieförvaltningens datateknikcentral
+
+— Oikeuspoliittinen tutkimuslaitos (Optula) — Rättspolitiska forskningsinstitutet
+
+— Oikeusrekisterikeskus — Rättsregistercentralen
+
+— Onnettomuustutkintakeskus — Centralen för undersökning av olyckor
+
+— Rikosseuraamusvirasto — Brottspåföljdsverket
+
+— Rikosseuraamusalan koulutuskeskus — Brottspåföljdsområdets utbildningscentral
+
+— Rikoksentorjuntaneuvosto Rådet för brottsförebyggande
+
+— Saamelaiskäräjät — Sametinget
+
+— Valtakunnansyyttäjänvirasto — Riksåklagarämbetet
+
+— Vankeinhoitolaitos — Fångvårdsväsendet
+
+— Opetusministeriö — Undervisningsministeriet
+
+— Opetushallitus — Utbildningsstyrelsen
+
+— Valtion elokuvatarkastamo — Statens filmgranskningsbyrå
+
+— Puolustusministeriö — Försvarsministeriet
+
+— Puolustusvoimat — Försvarsmakten
+
+— Sisäasiainministeriö — Inrikesministeriet
+
+— Väestörekisterikeskus — Befolkningsregistercentralen
+
+— Keskusrikospoliisi — Centralkriminalpolisen
+
+— Liikkuva poliisi — Rörliga polisen
+
+— Rajavartiolaitos — Gränsbevakningsväsendet
+
+— Lääninhallitukset — Länstyrelserna
+
+— Suojelupoliisi — Skyddspolisen
+
+— Poliisiammattikorkeakoulu — Polisyrkeshögskolan
+
+— Poliisin tekniikkakeskus — Polisens teknikcentral
+
+— Poliisin tietohallintokeskus — Polisens datacentral
+
+— Helsingin kihlakunnan poliisilaitos — Polisinrättningen i Helsingfors
+
+— Pelastusopisto — Räddningsverket
+
+— Hätäkeskuslaitos — Nödcentralsverket
+
+— Maahanmuuttovirasto — Migrationsverket
+
+— Sisäasiainhallinnon palvelukeskus — Inrikesförvaltningens servicecentral
+
+— Sosiaali- Ja Terveysministeriö — Social- Och Hälsovårdsministeriet
+
+— Työttömyysturvan muutoksenhakulautakunta — Besvärsnämnden för utkomstskyddsärenden
+
+— Sosiaaliturvan muutoksenhakulautakunta — Besvärsnämnden för socialtrygghet
+
+— Lääkelaitos — Läkemedelsverket
+
+— Terveydenhuollon oikeusturvakeskus — Rättsskyddscentralen för hälsovården
+
+— Säteilyturvakeskus — Strålsäkerhetscentralen
+
+— Kansanterveyslaitos — Folkhälsoinstitutet
+
+— Lääkehoidon kehittämiskeskus ROHTO — Utvecklingscentralen för läkemedelsbe-handling
+
+— Sosiaali- ja terveydenhuollon tuotevalvontakeskus — Social- och hälsovårdens produkttill-synscentral
+
+— Sosiaali- ja terveysalan tutkimus- ja kehittämiskeskus Stakes — Forsknings- och utvecklingscentralen för social- och hälsovården Stakes
+
+— Vakuutusvalvontavirasto — Försäkringsinspektionen
+
+— Työ- Ja Elinkeinoministeriö — Arbets- Och Näringsministeriet
+
+— Kuluttajavirasto — Konsumentverket
+
+— Kilpailuvirasto — Konkurrensverket
+
+— Patentti- ja rekisterihallitus — Patent- och registerstyrelsen
+
+— Valtakunnansovittelijain toimisto — Riksförlikningsmännens byrå
+
+— Valtion turvapaikanhakijoiden vastaanottokeskukset– Statliga förläggningar för asylsökande
+
+— Energiamarkkinavirasto - Energimarknadsverket
+
+— Geologian tutkimuskeskus — Geologiska forskningscentralen
+
+— Huoltovarmuuskeskus — Försörjningsberedskapscentralen
+
+— Kuluttajatutkimuskeskus — Konsumentforskningscentralen
+
+— Matkailun edistämiskeskus (MEK) — Centralen för turistfrämjande
+
+— Mittatekniikan keskus (MIKES) — Mätteknikcentralen
+
+— Tekes — teknologian ja innovaatioiden kehittämiskeskus -Tekes — utvecklingscentralen för teknologi och innovationer
+
+— Turvatekniikan keskus (TUKES) — Säkerhetsteknikcentralen
+
+— Valtion teknillinen tutkimuskeskus (VTT) — Statens tekniska forskningscentral
+
+— Syrjintälautakunta — Nationella diskrimineringsnämnden
+
+— Työneuvosto — Arbetsrådet
+
+— Vähemmistövaltuutetun toimisto — Minoritetsombudsmannens byrå
+
+— Ulkoasiainministeriö — Utrikesministeriet
+
+— Valtioneuvoston Kanslia — Statsrådets Kansli
+
+— Valtiovarainministeriö — Finansministeriet
+
+— Valtiokonttori — Statskontoret
+
+— Verohallinto — Skatteförvaltningen
+
+— Tullilaitos — Tullverket
+
+— Tilastokeskus — Statistikcentralen
+
+— Valtiontaloudellinen tutkimuskeskus — Statens ekonomiska forskiningscentral
+
+— Ympäristöministeriö — Miljöministeriet
+
+— Suomen ympäristökeskus — Finlands miljöcentral
+
+— Asumisen rahoitus- ja kehityskeskus — Finansierings- och utvecklingscentralen för boendet
+
+— Valtiontalouden Tarkastusvirasto — Statens Revisionsverk

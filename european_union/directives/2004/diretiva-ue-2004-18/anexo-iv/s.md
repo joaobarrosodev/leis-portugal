@@ -1,49 +1,85 @@
 #### S
 
-Sameskolstyrelsen och sameskolor Direcção das Escolas Lapónicas e Escolas Lapónicas
+— Samarbetsnämnden för statsbidrag till trossamfund
 
-Sametinget Parlamento Lapão
+— Sameskolstyrelsen och sameskolor
 
-Sjöfartsverket Administração da Navegação
+— Sametinget
 
-Sjöhistoriska museer, statens Museus de História Naval
+— SIS, Standardiseringen i Sverige
 
-Skattemyndigheterna (10) Autoridades Fiscais (10)
+— Sjöfartsverket
 
-Skogsstyrelsen Direcção-Geral das Florestas
+— Skatterättsnämnden
 
-Skolverk, statens Serviço Nacional de Educação
+— Skatteverket
 
-Smittskyddsinstitutet Instituto para a Protecção das Doenças Infecciosas
+— Skaderegleringsnämnd, statens
 
-Socialstyrelsen Serviço Nacional da Saúde e Previdência Social
+— Skiljenämnden i vissa trygghetsfrågor
 
-Specialpedagogiska institutet Instituto para o Ensino Especial
+— Skogsstyrelsen
 
-Specialskolemyndigheten Agência Nacional para o Ensino Especial de Deficientes Auditivos
+— Skogsvårdsstyrelserna
 
-Språk- och folkminnesinstitutet Instituto de Dialectologia, Onomástica e Investigação Folclórica
+— Skogs och lantbruksakademien
 
-Sprängämnesinspektionen Inspecção de Produtos Explosivos e Inflamáveis
+— Skolverk, statens
 
-Statens personregisternämnd, SPAR-nämnden Registo Civil
+— Skolväsendets överklagandenämnd
 
-Statistiska centralbyrån Instituto Central de Estatísticas
+— Smittskyddsinstitutet
 
-Statskontoret Agência para a Gestão Pública
+— Socialstyrelsen
 
-Stockholms universitet Universidade de Estocolmo
+— Specialpedagogiska institutet
 
-Strålskyddsinstitut, statens Instituto Nacional de Protecção contra as Radiações
+— Specialskolemyndigheten
 
-Styrelsen för ackreditering och teknisk kontroll Instituto para a Acreditação e a Avaliação da Conformidade
+— Språk- och folkminnesinstitutet
 
-Styrelsen för internationell utvecklings- samarbete, SIDA Serviço da Cooperação Internacional para o Desenvolvimento
+— Sprängämnesinspektionen
 
-Styrelsen för psykologiskt försvar Serviço de Defesa Psicológica
+— Statistiska centralbyrån
 
-Svenska institutet Instituto Sueco
+— Statskontoret
 
-Säkerhetspolisen Polícia de Segurança
+— Stockholms universitet
 
-Södertörns högskola Escola Superior de Södertörn
+— Stockholms internationella miljöinstitut
+
+— Strålsäkerhetsmyndigheten
+
+— Styrelsen för ackreditering och teknisk kontroll
+
+— Styrelsen för internationellt utvecklingssamarbete, SIDA
+
+— Styrelsen för Samefonden
+
+— Styrelsen för psykologiskt försvar
+
+— Stängselnämnden
+
+— Svenska institutet
+
+— Svenska institutet för europapolitiska studier
+
+— Svenska ESF rådet
+
+— Svenska Unescorådet
+
+— Svenska FAO kommittén
+
+— Svenska Språknämnden
+
+— Svenska Skeppshypotekskassan
+
+— Svenska institutet i Alexandria
+
+— Sveriges författarfond
+
+— Säkerhetspolisen
+
+— Säkerhets- och integritetsskyddsnämnden
+
+— Södertörns högskola

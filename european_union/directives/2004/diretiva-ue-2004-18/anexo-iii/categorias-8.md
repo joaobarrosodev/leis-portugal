@@ -1,19 +1,53 @@
 #### Categorias
 
-— Maintained schools, (escolas subvencionadas),
+(1) Organismos públicos nacionais:
 
-— Universities and Colleges financed for the most part by other contracting authorities, (universidades e colégios maioritariamente financiados por outras autoridades contratantes),
+— Académie des Beaux-arts
 
-— National Museums and Galleries, (museus e galerias nacionais),
+— Académie française
 
-— Research Councils, (conselhos encarregues da promoção da investigação),
+— Académie des inscriptions et belles-lettres
 
-— Fire Authorities (autoridades encarregues da luta contra incêndios),
+— Académie des sciences
 
-— National Health Service Strategic Health Authorities (Autoridades Estratégicas da Saúde do Serviço Nacional de Saúde),
+— Académie des sciences morales et politiques
 
-— Police Authorities (autoridades policiais),
+— Banque de France
 
-— New Town Development Corporations (sociedades de desenvolvimento das novas cidades),
+— Centre de coopération internationale en recherche agronomique pour le développement
 
-— Urban Development Corporations (sociedades de desenvolvimento urbano).
+— Ecoles d'architecture
+
+— Institut national de la consommation
+
+— Reunion des musées nationaux
+
+— Thermes nationaux — Aix-les-Bains
+
+— Groupements d'intérêt public; exemplos:
+
+— Agence EduFrance
+
+— ODIT France (observation, développement et ingénierie touristique)
+
+— Agence nationale de lutte contre l'illettrisme
+
+(2) Organismos públicos regionais, departamentais ou locais de carácter administrativo:
+
+— Collèges
+
+— Lycées
+
+— Etablissements publics locaux d'enseignement et de formation professionnelle agricole
+
+— Etablissements publics hospitaliers
+
+— Offices publics de l'habitat
+
+(3) Agrupamentos de colectividades de carácter territorial:
+
+— Etablissements publics de coopération intercommunale
+
+— Institutions interdépartementales et interrégionales
+
+— Syndicat des transports d'Ile-de-France

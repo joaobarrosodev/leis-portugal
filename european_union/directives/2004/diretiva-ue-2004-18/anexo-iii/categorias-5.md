@@ -1,29 +1,19 @@
 #### Categorias
 
-— Enti portuali e aeroportuali (entidades portuárias e aeroportuárias),
+— Serviços de saúde
 
-— Consorzi per le opere idrauliche (consórcios para trabalhos hidráulicos),
+— Hospitais e instituições semelhantes de carácter público
 
-— Università statali, gli istituti universitari statali, i consorzi per i lavori interessanti le università (as universidades do Estado, os institutos universitários do Estado, os consórcios para as obras relativas a universidades),
+— Comités do ensino profissional
 
-— Istituzioni pubbliche di assistenza e di beneficenza (as instituições públicas de assistência e de beneficência),
+— Colégios e instituições de ensino de carácter público
 
-— Istituti superiori scientifici e culturali, osservatori astronomici, astrofisici, geofisici o vulcanologici (os institutos superiores científicos e culturais, os observatórios astronómicos, astrofísicos, geofísicos ou vulcanológicos),
+— Conselhos centrais e regionais das pescas
 
-— Enti di ricerca e sperimentazione (entidades de investigação e de ensaio),
+— Organismos regionais de turismo
 
-— Enti che gestiscono forme obbligatorie di previdenza e di assistenza (entidades gestoras de sistemas obrigatórios de previdência e de assistência),
+— Organismos nacionais de regulamentação e de recurso, por exemplo dos sectores das telecomunicações, da energia, do urbanismo, etc.
 
-— Consorzi di bonifica (consórcios de saneamento),
+— Agências criadas para desempenhar funções específicas ou responder às necessidades em diversos sectores [por exemplo, Healthcare Materials Management Board, Health Sector Employers Agency, Local Government Computer Services Board, Environmental Protection Agency, National Safety Council, Institute of Public Administration, Economic and Social Research Institute, National Standards Authority, etc.)
 
-— Enti di sviluppo o di irrigazione (entidades de desenvolvimento ou de irrigação),
-
-— Consorzi per le aree industriali (consórcios para as zonas industriais),
-
-— Comunità montane (comunidades de montanha),
-
-— Enti preposti a servizi di pubblico interesse (entidades encarregues de serviços de interesse público),
-
-— Enti pubblici preposti ad attività di spettacolo, sportive, turistiche e del tempo libero (entidades públicas encarregues de actividades de espectáculos, desporto, turismo e tempos livres),
-
-— Enti culturali e di promozione artistica (entidades culturais e de promoção artística).
+— Outros organismos públicos abrangidos pela definição de organismo governado pelo direito público.

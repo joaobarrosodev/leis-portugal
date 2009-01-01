@@ -1,63 +1,39 @@
 #### Organismos
 
-Enterprise Ireland
+— Enterprise Ireland [Marketing, technology and enterprise development]
 
-[Marketing, technology and enterprise development]
+— Forfás [Policy and advice for enterprise, trade, science, technology and innovation]
 
-Forfás
+— Industrial Development Authority
 
-[Policy and advice for enterprise, trade, science, technology and innovation]
+— FÁS [Industrial and employment training]
 
-Industrial Development Authority
+— Health and Safety Authority
 
-Enterprise Ireland
+— Bord Fáilte Éireann — [Tourism development]
 
-FÁS
+— CERT [Training in hotel, catering and tourism industries]
 
-[Industrial and employment training]
+— Irish Sports Council
 
-Health and Safety Authority
+— National Roads Authority
 
-Bord Fáilte Éireann
+— Údarás na Gaeltachta — [Authority for Gaelic speaking regions]
 
-[Tourism development]
+— Teagasc [Agricultural research, training and development]
 
-CERT
+— An Bord Bia — [Food industry promotion]
 
-[Training in hotel, catering and tourism industries]
+— Irish Horseracing Authority
 
-Irish Sports Council
+— Bord na gCon — [Greyhound racing support and development]
 
-National Roads Authority
+— Marine Institute
 
-Údarás na Gaeltachta
+— Bord Iascaigh Mhara — [Fisheries Development]
 
-[Authority for Gaelic speaking regions]
+— Equality Authority
 
-Teagasc
+— Legal Aid Board
 
-[Agricultural research, training and development]
-
-An Bord Bia
-
-[Food industry promotion]
-
-An Bord Glas
-
-[Horticulture industry promotion]
-
-Irish Horseracing Authority
-
-Bord na gCon
-
-[Greyhound racing support and development]
-
-Marine Institute
-
-Bord Iascaigh Mhara
-
-[Fisheries Development]
-
-Equality Authority
-
-Legal Aid Board
+— Forbas [Forbairt]

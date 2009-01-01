@@ -1,31 +1,39 @@
 ### PORTUGAL
 
-— Presidência do Conselho de Ministros;
+— Presidência do Conselho de Ministros
 
-— Ministério das Finanças;
+— Ministério das Finanças e da Administração Pública
 
-— Ministério da Defesa Nacional ([^31^](http://publications.europa.eu/resource/cellar/3e08fe2f-d6b1-4993-8fb1-f99cec31d435.0017.03/DOC_1#E0044));
+— Ministério da Defesa Nacional
 
-— Ministério dos Negócios Estrangeiros e das Comunidades Portuguesas;
+— Ministério dos Negócios Estrangeiros
 
-— Ministério da Administração Interna;
+— Ministério da Administração Interna
 
-— Ministério da Justiça;
+— Ministério da Justiça
 
-— Ministério da Economia;
+— Ministério da Economia e da Inovação
 
-— Ministério da Agricultura, Desenvolvimento Rural e Pescas;
+— Ministério da Agricultura, Desenvolvimento Rural e Pescas
 
-— Ministério da Educação;
+— Ministério da Educação
 
-— Ministério da Ciência e do Ensino Superior;
+— Ministério da Ciência, da Tecnologia e do Ensino Superior
 
-— Ministério da Cultura;
+— Ministério da Cultura
 
-— Ministério da Saúde;
+— Ministério da Saúde
 
-— Ministério da Segurança Social e do Trabalho;
+— Ministério do Trabalho e da Solidariedade Social
 
-— Ministério das Obras Públicas, Transportes e Habitação;
+— Ministério das Obras Públicas, Transportes e Comunicações
 
-— Ministério das Cidades, Ordenamento do Território e Ambiente.
+— Ministério do Ambiente, do Ordenamento do Território e do Desenvolvimento Regional
+
+— Presidência da República
+
+— Tribunal Constitucional
+
+— Tribunal de Contas
+
+— Provedoria de Justiça

@@ -1,113 +1,139 @@
 ### ROMÉNIA
 
-1. Administrația Prezidențială (Administração Presidencial)
+— Administrația Prezidențială
 
-2. Senatul României (Senado romeno)
+— Senatul României
 
-3. Camera Deputaților (Câmara dos Deputados)
+— Camera Deputaților
 
-4. Înalta Curte de Casație și Justiție (Supremo Tribunal de Justiça)
+— Inalta Curte de Casație și Justiție
 
-5. Curtea Constituțională (Tribunal Constitucional )
+— Curtea Constituțională
 
-6. Consiliul Legislativ (Conselho Legislativo)
+— Consiliul Legislativ
 
-7. Curtea de Conturi (Tribunal de Contas)
+— Curtea de Conturi
 
-8. Consiliul Superior al Magistraturii (Conselho Superior da Magistratura)
+— Consiliul Superior al Magistraturii
 
-9. Parchetul General de pe langa Inalta Curte de Casatie si Justitie (Serviço do Procurador-Geral junto do Supremo Tribunal de Justiça)
+— Parchetul de pe lângă Inalta Curte de Casație și Justiție
 
-10. Secretariatul General al Guvernului (Secretariado-Geral do Governo)
+— Secretariatul General al Guvernului
 
-11. Cancelaria Primului-Ministru (Gabinete do Primeiro Ministro)
+— Cancelaria primului ministru
 
-12. Ministerul Afacerilor Externe (Ministério dos Negócios Estrangeiros)
+— Ministerul Afacerilor Externe
 
-13. Ministerul Integrării Europene (Ministério da Integração Europeia)
+— Ministerul Economiei și Finanțelor
 
-14. Ministerul Finanțelor Publice (Ministério das Finanças Públicas)
+— Ministerul Justiției
 
-15. Ministerul Justiției (Ministério da Justiça)
+— Ministerul Apărării
 
-16. Ministerul Apărării Naționale (Ministério da Defesa Nacional)
+— Ministerul Internelor și Reformei Administrative
 
-17. Ministerul Administrației și Internelor (Ministério da Administração e do Interior)
+— Ministerul Muncii, Familiei și Egalității de Șanse
 
-18. Ministerul Muncii, Solidarității Sociale și Familiei (Ministério do Trabalho, da Solidariedade Social e da Família)
+— Ministerul pentru Intreprinderi Mici și Mijlocii, Comerț, Turism și Profesii Liberale
 
-19. Ministerul Economiei și Comerțului (Ministério da Economia e do Comércio)
+— Ministerul Agriculturii și Dezvoltării Rurale
 
-20. Ministerul Agriculturii, Pădurii și Dezvoltării Rurale (Ministério da Agricultura, das Florestas e do Desenvolvimento Rural)
+— Ministerul Transporturilor
 
-21. Ministerul Transporturilor, Construcțiilor și Turismului (Ministério dos Transportes, Obras Públicas e Turismo)
+— Ministerul Dezvoltării, Lucrărilor Publice și Locuinței
 
-22. Ministerul Educației și Cercetării (Ministério da Educação e Investigação)
+— Ministerul Educației Cercetării și Tineretului
 
-23. Ministerul Sănătății (Ministério da Saúde)
+— Ministerul Sănătății Publice
 
-24. Ministerul Culturii și Cultelor (Ministério da Cultura e dos Assuntos Religiosos)
+— Ministerul Culturii și Cultelor
 
-25. Ministerul Comunicațiilor și Tehnologiei Informațiilor (Ministério das Comunicações e da Tecnologia da Informação)
+— Ministerul Comunicațiilor și Tehnologiei Informației
 
-26. Ministerul Mediului și Gospodăririi Apelor (Ministério do Ambiente e da Gestão dos Recursos Hídricos)
+— Ministerul Mediului și Dezvoltării Durabile
 
-27. Ministerul Public (Ministério Público )
+— Serviciul Român de Informații
 
-28. Serviciul Român de Informații (Serviços romenos de informação)
+— Serviciul de Informații Externe
 
-29. Serviciul Român de Informații Externe (Serviços romenos de informações externas)
+— Serviciul de Protecție și Pază
 
-30. Serviciul de Protecție și Pază (Serviço de protecção e de guarda)
+— Serviciul de Telecomunicații Speciale
 
-31. Serviciul de Telecomunicații Speciale (Serviço especial de telecomunicações)
+— Consiliul Național al Audiovizualului
 
-32. Consiliul Național al Audiovizualului (Conselho nacional para o audiovisual)
+— Consiliul Concurenței (CC)
 
-33. Direcția Națională Anticorupție (Direcção nacional anti-corrupção)
+— Direcția Națională Anticorupție
 
-34. Inspectoratul General de Poliție (Inspecção-Geral de polícia)
+— Inspectoratul General de Poliție
 
-35. Autoritatea Națională pentru Reglementarea și Monitorizarea Achizițiilor Publice (Autoridade nacional de regulação e controlo em matéria de contratos públicos)
+— Autoritatea Națională pentru Reglementarea și Monitorizarea Achizițiilor Publice
 
-36. Autoritatea Națională de Reglementare în Comunicații (Autoridade nacional de regulação das comunicações)
+— Consiliul Național de Soluționare a Contestațiilor
 
-37. Autoritatea Națională de Reglementare pentru Serviciile Publice de Gospodărie Comunală (Autoridade nacional de regulação dos serviços públicos e da administração rural)
+— Autoritatea Națională de Reglementare pentru Serviciile Comunitare de Utilități Publice(ANRSC)
 
-38. Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor (Autoridade nacional de saúde veterinária e de segurança dos alimentos)
+— Autoritatea Națională Sanitară Veterinară și pentru Siguranța Alimentelor
 
-39. Autoritatea Națională pentru Protecția Consumatorilor (Autoridade nacional de protecção dos consumidores)
+— Autoritatea Națională pentru Protecția Consumatorilor
 
-40. Autoritatea Navală Română (Autoridade naval romena)
+— Autoritatea Navală Română
 
-41. Autoritatea Feroviară Română (AFER) (Autoridade ferroviária romena)
+— Autoritatea Feroviară Română
 
-42. Autoritatea Rutieră Română (ARR) (Autoridade rodoviária romena)
+— Autoritatea Rutieră Română
 
-43. Autoritatea Națională pentru Protecția Copilului și Adopție (Autoridade nacional para a protecção da infância e a adopção)
+— Autoritatea Națională pentru Protecția Drepturilor Copilului
 
-44. Autoritatea Națională pentru Persoanele cu Handicap (Autoridade nacional para as pessoas com deficiência)
+— Autoritatea Națională pentru Persoanele cu Handicap
 
-45. Autoritatea Naționala pentru Turism (Autoridade nacional para o turismo)
+— Autoritatea Națională pentru Turism
 
-46. Agenția pentru Strategii Guvernamentale (Agência de estratégias governamentais)
+— Autoritatea Națională pentru Restituirea Proprietăților
 
-47. Agenția Națională a Medicamentului (Agência nacional dos medicamentos)
+— Autoritatea Națională pentru Tineret
 
-48. Agenția Națională pentru Sport (Agência nacional para o desporto)
+— Autoritatea Națională pentru Cercetare Stiințifica
 
-49. Agenția Națională pentru Ocuparea Forței de Muncă (Agência nacional de emprego),
+— Autoritatea Națională pentru Reglementare în Comunicații și Tehnologia Informației
 
-50. Agenția Națională de Reglementare în Domeniul Energiei (Agência nacional de regulação no domínio da energia)
+— Autoritatea Națională pentru Serviciile Societății Informaționale
 
-51. Agenția Română pentru Conservarea Energiei (Agência nacional de conservação no domínio da energia)
+— Autoritatea Electorală Permanente
 
-52. Agenția Națională pentru Resurse Minerale (Agência nacional dos recursos minerais)
+— Agenția pentru Strategii Guvernamentale
 
-53. Agenția Română pentru Investiții Străine (Agência romena para os investimentos estrangeiros)
+— Agenția Națională a Medicamentului
 
-54. Agenția Națională pentru Întreprinderi Mici și Mijlocii și Cooperație (Agência nacional para as pequenas e médias empresas e a cooperação)
+— Agenția Națională pentru Sport
 
-55. Agenția Națională a Funcționarilor Publici (Agência nacional dos funcionários públicos)
+— Agenția Națională pentru Ocuparea Forței de Muncă
 
-56. Agenția Națională de Administrare Fiscală (Agência nacional da administração fiscal)..
+— Agenția Națională de Reglementare în Domeniul Energiei
+
+— Agenția Română pentru Conservarea Energiei
+
+— Agenția Națională pentru Resurse Minerale
+
+— Agenția Română pentru Investiții Străine
+
+— Agenția Națională pentru Intreprinderi Mici și Mijlocii și Cooperație
+
+— Agenția Națională a Funcționarilor Publici
+
+— Agenția Națională de Administrare Fiscală
+
+— Agenția de Compensare pentru Achiziții de Tehnică Specială
+
+— Agenția Națională Anti-doping
+
+— Agenția Nucleară
+
+— Agenția Națională pentru Protecția Familiei
+
+— Agenția Națională pentru Egalitatea de Sanse între Bărbați și Femei
+
+— Agenția Națională pentru Protecția Mediului
+
+— Agenția națională Antidrog
