@@ -351,3 +351,7 @@
 [Artigo 141.º — Extinção da Comissão de Explosivos](artigo-0141.md)
 
 [Artigo 142.º — Entrada em vigor](artigo-0142.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

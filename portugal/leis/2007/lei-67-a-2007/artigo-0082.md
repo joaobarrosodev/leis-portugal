@@ -103,3 +103,5 @@ Artigo 7.º
 Disposições subsidiárias
 
 Ao presente regime aplicam-se, subsidiariamente, as disposições constantes do Código de Procedimento e Processo Tributário e do Estatuto dos Benefícios Fiscais, em tudo o que respeita ao reconhecimento dos benefícios fiscais.»
+
+> Revogado pelo/a Artigo 101.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
