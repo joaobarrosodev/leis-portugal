@@ -10,4 +10,8 @@ b) Prestações por morte garantidas no âmbito dos subsistemas previdencial e d
 
 c) Prestação do rendimento social de inserção, no âmbito do subsistema de solidariedade.
 
-3 - Sem prejuízo do disposto no n.º 2 do artigo 13.º, o subsídio de funeral é cumulável com a generalidade das prestações garantidas no âmbito dos subsistemas do sistema público de segurança social.
+3 - O abono de família pré-natal é cumulável com as prestações garantidas pelo sistema de segurança social.
+
+4 - Sem prejuízo do disposto no n.º 2 do artigo 13.º, o subsídio de funeral é cumulável com a generalidade das prestações garantidas no âmbito dos subsistemas do sistema público de segurança social.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01

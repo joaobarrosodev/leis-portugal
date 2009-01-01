@@ -1,5 +1,7 @@
 ###### Artigo 47.º — Contra-ordenações
 
-1 - As falsas declarações ou omissões relativas às situações previstas nos artigos 33.º a 35.º e 37.º a 39.º, de que resulte concessão indevida de prestações, constituem contra-ordenação punível com coima de (euro) 100 a (euro) 250.
+1 - As falsas declarações ou omissões relativas às situações previstas no n.º 4 do artigo 21.º-A e nos artigos 33.º a 35.º e 37.º a 39.º, de que resulte concessão indevida de prestações, constituem contra-ordenação punível com coima de (euro) 100 a (euro) 250.
 
-2 - As falsas declarações relativas às situações previstas nos artigos 36.º e 40.º constituem contra-ordenação punível com coima de (euro) 250 a (euro) 2494.
+2 - As falsas declarações relativas às situações previstas nos artigos 36.º, 40.º e 45.º-A, constituem contra-ordenação punível com coima de (euro) 250 a (euro) 2494.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01
