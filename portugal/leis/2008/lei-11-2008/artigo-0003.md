@@ -13,3 +13,5 @@
 6 - Não tendo lugar o reinício de funções, nos termos do número anterior, durante o prazo de colocação do trabalhador em situação de mobilidade especial, é praticado o acto de cessação do contrato.
 
 7 - Para os efeitos previstos no Código do Trabalho, a inexistência de alternativas à cessação do contrato ou de outros postos de trabalho compatíveis com a categoria ou com a qualificação profissional do trabalhador é justificada através de declaração emitida pela entidade gestora da mobilidade.
+
+> Revogado pelo/a Artigo 35.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

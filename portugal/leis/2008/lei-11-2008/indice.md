@@ -36,6 +36,8 @@
 
 [Artigo 13.º — Entrada em vigor e produção de efeitos](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — (a que se refere o artigo 12.º) Republicação da Lei n.º 60/2005, de 29 de Dezembro
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
