@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Elementos dos controlos in loco e determinação das superfícies
 
-1. Os Estados-Membros determinarão critérios e métodos de controlo que permitam controlar os diferentes compromissos e obrigações do beneficiário a fim de satisfazer os requisitos do n.º 1 do artigo 48.º do Regulamento (CE) 1974/2006 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/657060d3-ccae-49f4-b14b-306d5d889649.0018.03/DOC_1#E0005)).
+1. Os Estados-Membros determinarão critérios e métodos de controlo que permitam controlar os diferentes compromissos e obrigações do beneficiário a fim de satisfazer os requisitos do n.º 1 do artigo 48.º do Regulamento (CE) 1974/2006 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#E0005)).
 
 2. No que se refere aos controlos respeitantes às medidas «superfície», os controlos *in loco* serão efectuados nos termos dos artigos 29.º, 30.º e 32.º do Regulamento (CE) n.º 796/2004.
 
