@@ -18,15 +18,15 @@ c) Outros actos previstos na lei ou nos estatutos.
 
 4 - Carecem de aprovação dos Ministros das Finanças e da tutela:
 
-a) Os regulamentos internos;
+a) (Revogada);
 
-b) Os mapas de pessoal;
+b) (Revogada);
 
 c) Outros actos previstos na lei ou nos estatutos.
 
 5 - Carecem de autorização prévia dos Ministros das Finanças e da tutela:
 
-a) A negociação de acordos e convenções colectivas de trabalho;
+a) (Revogada);
 
 b) A criação de entes de direito privado, a participação na sua criação, a aquisição de participações em tais entidades, quando esteja previsto na lei ou nos estatutos e se mostrar imprescindível para a prossecução das respectivas atribuições;
 
@@ -43,3 +43,5 @@ a) Exercer acção disciplinar sobre os membros dos órgãos dirigentes;
 b) Ordenar inquéritos ou sindicâncias aos serviços do instituto.
 
 9 - O ministro da tutela goza de tutela substitutiva na prática de actos legalmente devidos, em caso de inércia grave do órgão responsável.
+
+> Alterado pelo/a Artigo 30.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

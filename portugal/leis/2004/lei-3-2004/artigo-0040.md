@@ -5,3 +5,5 @@
 2 - O sistema deve englobar indicadores de economia, eficiência, eficácia e também de qualidade, caso prestem serviços directamente ao público.
 
 3 - Compete aos órgãos de controlo sectorial respectivos aferir a qualidade desses sistemas, bem como avaliar, anualmente, os resultados obtidos pelos institutos públicos em função dos meios disponíveis, cujas conclusões são reportadas ao ministro da tutela.
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

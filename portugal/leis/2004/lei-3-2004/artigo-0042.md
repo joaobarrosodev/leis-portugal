@@ -4,4 +4,6 @@
 
 2 - Além da superintendência do ministro da tutela, os institutos públicos devem observar as orientações governamentais estabelecidas pelo Ministro das Finanças e pelo membro do Governo responsável pela Administração Pública, respectivamente em matéria de finanças e pessoal.
 
-3 - Compete ao ministro da tutela proceder ao controlo do desempenho dos institutos públicos, em especial quanto ao cumprimento dos fins e dos objectivos estabelecidos e quanto à utilização dos recursos pessoais e materiais postos à sua disposição.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 30.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747)

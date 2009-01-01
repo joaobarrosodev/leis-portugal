@@ -2,11 +2,11 @@
 
 1 - Os institutos públicos regem-se pelas normas constantes da presente lei e demais legislação aplicável às pessoas colectivas públicas, em geral, e aos institutos públicos, em especial, bem como pelos respectivos estatutos e regulamentos internos.
 
-2 - São, designadamente, aplicáveis aos institutos públicos, quaisquer que sejam as particularidades dos seus estatutos e do seu regime de gestão, mas com as ressalvas estabelecidas no título IV da presente lei:
+2 - São, designadamente, aplicáveis aos institutos públicos, quaisquer que sejam as particularidades dos seus estatutos e do seu regime de gestão, mas com as ressalvas estabelecidas no título iv da presente lei:
 
 a) O Código do Procedimento Administrativo, no que respeita à actividade de gestão pública, envolvendo o exercício de poderes de autoridade, a gestão da função pública ou do domínio público, ou a aplicação de outros regimes jurídico-administrativos;
 
-b) O regime jurídico da função pública ou o do contrato individual de trabalho, de acordo com o regime de pessoal aplicável;
+b) O regime jurídico aplicável aos trabalhadores que exercem funções públicas;
 
 c) O regime da administração financeira e patrimonial do Estado;
 
@@ -21,3 +21,5 @@ g) O regime da responsabilidade civil do Estado;
 h) As leis do contencioso administrativo, quando estejam em causa actos e contratos de natureza administrativa;
 
 i) O regime de jurisdição e controlo financeiro do Tribunal de Contas.
+
+> Alterado pelo/a Artigo 30.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

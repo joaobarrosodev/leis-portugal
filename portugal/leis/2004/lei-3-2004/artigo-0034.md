@@ -17,3 +17,5 @@ c) Fundamentação da decisão tomada.
 5 - Os institutos públicos dispõem de mapas de pessoal aprovados por despacho conjunto dos Ministros das Finanças e da tutela, publicado no Diário da República, dos quais constarão os postos de trabalho com as respectivas especificações e níveis de vencimentos, sendo nula a relação de trabalho ou de emprego público estabelecida com violação dos limites neles impostos.
 
 6 - Os órgãos de direcção do instituto devem propor os ajustamentos nos mapas de pessoal necessários para que o mesmo esteja sempre em condições de cumprir as suas obrigações com o pessoal, face aos recursos disponíveis e às atribuições cuja prossecução lhe cabe assegurar.
+
+> Revogado pelo/a Artigo 30.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
