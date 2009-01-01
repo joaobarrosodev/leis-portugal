@@ -17,3 +17,5 @@ c) Decisão de contratação fundamentada em critérios objectivos de selecção
 5 - A decisão deve ser fundamentada por escrito e comunicada aos candidatos.
 
 6 - As regras a que deve obedecer o processo de selecção constam obrigatoriamente dos estatutos próprios ou dos regulamentos internos das pessoas colectivas públicas previstos na presente lei.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01

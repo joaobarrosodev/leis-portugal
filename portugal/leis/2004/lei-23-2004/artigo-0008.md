@@ -19,3 +19,5 @@ f) Indicação do processo de selecção adoptado;
 g) Identificação da entidade que autorizou a contratação.
 
 3 - A não redução a escrito ou a falta das indicações constantes das alíneas a), b) e c) do número anterior determinam a nulidade do contrato.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01

@@ -21,3 +21,5 @@ c) Derroguem as regras de articulação definidas nos n.os 1 e 2;
 d) Afastem o conteúdo da convenção colectiva de âmbito mais abrangente.
 
 5 - Devem igualmente ser outorgadas pelos Ministros das Finanças e da tutela as convenções colectivas que, abrangendo trabalhadores não filiados nos sindicatos outorgantes das convenções colectivas mais abrangentes, tenham uma eficácia que afaste as regras do n.º 4.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01

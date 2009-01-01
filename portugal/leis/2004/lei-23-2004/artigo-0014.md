@@ -9,3 +9,5 @@
 4 - O acordo de cedência entre pessoas colectivas deve ser reduzido a escrito e prever expressamente a entidade responsável pelo pagamento da retribuição ao trabalhador.
 
 5 - Nas matérias não especificamente reguladas neste artigo é aplicável o regime do Código do Trabalho sobre a cedência ocasional.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01

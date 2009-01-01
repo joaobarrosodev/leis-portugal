@@ -17,3 +17,5 @@ d) Acordos de pessoa colectiva pública - convenções outorgadas por associaç�
 4 - A competência para celebrar convenções colectivas pode ser delegada.
 
 5 - São nulos quaisquer acordos que regulem matérias salariais e de carreiras que não respeitem o disposto na presente lei.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01
