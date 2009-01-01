@@ -240,4 +240,8 @@
 
 [Artigo 69.º — Prédios situados nas áreas de localização empresarial (ALE)](anexo/artigo-0069.md)
 
+[Artigo 70.º — Medidas de apoio ao transporte rodoviário de passageiros e de mercadorias](anexo/artigo-0070.md)
+
+[Artigo 71.º — Incentivos à reabilitação urbana](anexo/artigo-0071.md)
+
 [Anexo — Tabelas a que se refere a alínea e) do artigo 2.º do decreto-lei que aprova o Estatuto dos Benefícios Fiscais](anexo-2/anexo.md)
