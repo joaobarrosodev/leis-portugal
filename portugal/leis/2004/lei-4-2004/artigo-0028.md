@@ -12,15 +12,15 @@ b) A identificação da missão;
 
 c) Os termos e a duração do mandato, com a definição clara dos objectivos a alcançar;
 
-d) O estatuto e a forma de nomeação do responsável e dos elementos que a compõem;
+d) O estatuto dos responsáveis que a compõem;
 
 e) O número de elementos que deve integrar a estrutura e respectivas funções;
 
 f) Os encargos orçamentais e respectivo cabimento orçamental.
 
-4 - As estruturas de missão devem recorrer essencialmente à requisição e ao destacamento de pessoal pertencente aos quadros dos serviços e organismos da Administração Pública.
+4 - As estruturas de missão não podem constituir relações jurídicas de emprego público por tempo indeterminado.
 
-5 - Em casos excepcionais, devidamente fundamentados, podem ser celebrados contratos individuais de trabalho a termo, os quais cessam automaticamente no termo do prazo do mandato.
+5 - Os responsáveis pelas estruturas de missão exercem as respectivas funções em comissão de serviço e podem recorrer a mobilidade geral ou, com respeito pelo disposto no número anterior, recrutar trabalhadores, nos termos da lei e dentro do número fixado na resolução.
 
 6 - A estrutura de missão considera-se automaticamente extinta uma vez decorrido o prazo pelo qual foi constituída, sem prejuízo de o respectivo mandato poder ser prorrogado por resolução do Conselho de Ministros, que deve fundamentar tal decisão referindo, designadamente, o grau de cumprimento dos objectivos iniciais.
 
@@ -31,5 +31,7 @@ f) Os encargos orçamentais e respectivo cabimento orçamental.
 9 - É aplicável às comissões e aos grupos de trabalho e de projecto, com as necessárias adaptações, o disposto nos n.os 2 a 7.
 
 10 - Os responsáveis das estruturas de missão, das comissões e dos grupos de trabalho ou de projecto são livremente nomeados e exonerados, sendo-lhes aplicável, com as necessárias adaptações, o disposto no n.º 2 do artigo 24.º e na alínea h) do n.º 1 do artigo 25.º da Lei n.º 2/2004, de 15 de Janeiro.
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

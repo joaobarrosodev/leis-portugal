@@ -66,6 +66,8 @@
 
 [Artigo 23.º — Cargos dirigentes](artigo-0023.md)
 
+[Artigo 23.º-A — Regulamentos internos](artigo-0023-a.md)
+
 ### Capítulo VI — Da criação, reestruturação, fusão e extinção de serviços
 
 [Artigo 24.º — Natureza e conteúdo dos diplomas](artigo-0024.md)
