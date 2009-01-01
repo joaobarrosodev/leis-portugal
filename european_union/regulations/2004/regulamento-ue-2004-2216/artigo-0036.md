@@ -1,0 +1,5 @@
+###### Artigo 36.º — Finalização do processo de transferência externa
+
+O processo de transferência externa será considerado finalizado quando ambos os diários independentes de operações informarem o registo receptor de que não foram detectadas discrepâncias na proposta enviada pelo registo iniciador e o registo receptor enviar com êxito, aos dois diários independentes de operações, a confirmação de que efectuou a actualização dos seus dados em conformidade com a proposta do registo iniciador.
+
+No entanto, antes do estabelecimento do elo de comunicação entre o diário independente de operações da Comunidade e o diário independente de operações da CQNUAC, o processo de transferência externa será considerado finalizado quando o diário independente de operações da Comunidade informar o registo receptor de que não foram detectadas discrepâncias na proposta enviada pelo registo iniciador e o registo receptor enviar com êxito, ao diário independente de operações da Comunidade, a confirmação de que efectuou a actualização dos seus dados em conformidade com a proposta do registo iniciador.

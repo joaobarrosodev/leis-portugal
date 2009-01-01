@@ -1,0 +1,5 @@
+###### Artigo 63.º-D — Registos operados em conformidade com o artigo 63.º-A: finalização de processos relativos a contas, emissões verificadas e alterações automáticas da tabela «Plano nacional de atribuição»
+
+Se estiver estabelecido um elo de comunicação entre os dois diários independentes de operações e se os processos relativos a contas, emissões verificadas e alterações automáticas da tabela «Plano nacional de atribuição» tiverem passado pelo diário independente de operações da CQNUAC, esses processos serão considerados finalizados a partir do momento em que ambos os diários independentes de operações informem com êxito o registo da Comunidade de que não detectaram qualquer discrepância na proposta iniciada pelo registo operado em conformidade com o artigo 63.º-A.
+
+Nos casos que não sejam abrangidos pelo primeiro parágrafo, todos os processos referidos nos anexos VIII e XI-A serão considerados finalizados a partir do momento em que o diário independente de operações da Comunidade informe com êxito o registo da Comunidade de que não detectou qualquer discrepância na proposta iniciada pelo registo operado em conformidade com o artigo 63.º-A.

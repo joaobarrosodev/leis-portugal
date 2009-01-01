@@ -1,0 +1,3 @@
+### Tipos de processos
+
+1. A cada processo referente a uma operação será atribuído um tipo, que consistirá num tipo de processo inicial e num tipo de processo suplementar. O tipo de processo inicial descreve a sua categoria de acordo com o previsto nas especificações funcionais e técnicas das normas de intercâmbio de dados aplicáveis aos sistemas de registo previstos no Protocolo de Quioto, elaboradas em conformidade com a Decisão 24/CP.8 da Conferência das Partes na CQNUAC. O tipo de processo suplementar descreve a sua categoria de acordo com as disposições do presente regulamento, elaboradas em conformidade com a Directiva 2003/87/CE. Os tipos de processos figuram no quadro IX-1.

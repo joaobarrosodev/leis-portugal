@@ -1,0 +1,5 @@
+###### Artigo 34.º — Finalização de processos relativos a contas, alterações automáticas da tabela «Plano nacional de atribuição» e emissões verificadas
+
+Se estiver estabelecido um elo de comunicação entre os dois diários independentes de operações e se todos os processos relativos a contas, alterações automáticas da tabela «Plano nacional de atribuição» e emissões verificadas forem concluídos através do intercâmbio de dados passando pelo diário independente de operações da CQNUAC, esses processos serão considerados finalizados a partir do momento em que ambos os diários independentes de operações informem com êxito o registo iniciador do processo de que não detectaram qualquer discrepância na proposta por este enviada.
+
+Nos casos que não sejam abrangidos pelo primeiro parágrafo, os processos referidos relativos a contas, alterações automáticas da tabela «Plano nacional de atribuição» e emissões verificadas serão considerados finalizados a partir do momento em que o diário independente de operações da Comunidade informe com sucesso o registo iniciador do processo de que não detectou qualquer discrepância na proposta por este enviada.

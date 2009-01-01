@@ -1,0 +1,5 @@
+### Intervenção manual
+
+8. Caso as informações constantes de um registo tenham sido alteradas em resposta a um processo iniciado mas não finalizado nos termos dos artigos 34.º, 35.º ou 36.º, o administrador central dará instruções ao administrador desse registo para que inverta o processo alterando as informações de modo a voltarem ao seu estado original. Caso as informações constantes de um registo não tenham sido alteradas em resposta a um processo iniciado e finalizado nos termos dos artigos 34.º, 35.º ou 36.º, o administrador central dará instruções ao administrador desse registo para que finalize o processo alterando as informações em conformidade.
+
+9. Caso o processo de reconciliação tenha identificado uma inconsistência, o administrador central coordenar-se-á com o ou os administradores do registo implicados para determinarem a origem da inconsistência. Em seguida, o administrador central alterará, se necessário, as informações constantes do diário independente de operações da Comunidade ou pedirá ao ou aos administradores do registo implicados que introduzam ajustamentos manuais específicos nas informações constantes do seu registo.

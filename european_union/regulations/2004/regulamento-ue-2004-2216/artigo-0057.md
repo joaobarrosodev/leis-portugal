@@ -1,0 +1,3 @@
+###### Artigo 57.º — Indicação de valores na tabela «Emissões verificadas»
+
+Quando, em 1 de Maio de 2006 e 1 de Maio de cada ano seguinte, não tiver sido indicado na tabela «Emissões verificadas» nenhum valor para as emissões verificadas de uma instalação num ano anterior, não poderá ser introduzido nessa tabela um valor de substituição para as emissões determinado ao abrigo do n.º 1 do artigo 16.º da Directiva 2003/87/CE que não tenha sido calculado, tanto quanto possível, em conformidade com as disposições pormenorizadas estabelecidas pelo Estado-Membro nos termos do anexo V da Directiva 2003/87/CE.

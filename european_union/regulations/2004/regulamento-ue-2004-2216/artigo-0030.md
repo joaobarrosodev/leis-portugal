@@ -1,0 +1,5 @@
+###### Artigo 30.º — Detecção de discrepâncias e inconsistências pelo diário independente de operações da CQNUAC
+
+1. Se, na sequência de um controlo automático, o diário independente de operações da CQNUAC informar o administrador ou administradores de registo em causa de uma discrepância num processo, o administrador do registo que deu início ao processo porá termo ao mesmo e informará o diário independente de operações da CQNUAC do ocorrido. O administrador ou administradores de registo em causa informarão imediatamente os titulares de conta relevantes de que foi posto termo ao processo.
+
+2. Se o diário independente de operações da CQNUAC detectar uma inconsistência, o administrador central velará para que o diário independente de operações da Comunidade não permita a prossecução de nenhum outro processo ao abrigo dos anexos VIII e IX que não seja objecto dos controlos automáticos do diário independente de operações da CQNUAC e relativo a unidades de Quioto afectadas pela dita inconsistência.

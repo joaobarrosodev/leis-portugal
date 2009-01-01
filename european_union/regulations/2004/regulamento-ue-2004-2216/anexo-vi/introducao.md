@@ -1,0 +1,3 @@
+### Introdução
+
+1. O presente anexo estabelece os elementos dos seguintes códigos de identificação: a) código de identificação da unidade; b) código de identificação da conta; c) código de identificação do título; d) código de identificação do titular de conta; e) código de identificação da instalação; f) código de identificação da correlação; g) código de identificação da operação; h) código de identificação da reconciliação; i) código de identificação de projecto. A versão dos códigos ISO 3166 corresponde à estabelecida nas especificações funcionais e técnicas para as normas de intercâmbio de dados entre sistemas de registo, nos termos do Protocolo de Quioto, elaboradas em conformidade com a Decisão 24/CP.8 da Conferência das Partes na CQNUAC.
