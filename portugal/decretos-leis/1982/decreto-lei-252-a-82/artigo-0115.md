@@ -31,3 +31,5 @@ g) Providenciar para que o cofre da respectiva tesouraria esteja sempre habilita
 h) Providenciar para que a contabilidade do respectivo cofre se mantenha sempre em dia e devidamente arrumada de modo a permitir o controle adequado;
 
 i) Quaisquer outras funções que lhes sejam cometidas por lei ou pelos regulamentos.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
