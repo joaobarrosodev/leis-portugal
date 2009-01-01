@@ -1,7 +1,15 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-1 - O disposto no presente diploma é aplicável aos funcionários, agentes e outros trabalhadores que sejam subscritores da Caixa Geral de Aposentações e exerçam funções na administração central, local e regional, incluindo os institutos públicos nas modalidades de serviços personalizados e de fundos públicos e ainda nos serviços e organismos que estejam na dependência orgânica e funcional da Presidência da República e da Assembleia da República.
+1 - O disposto no presente decreto-lei é aplicável a todos os trabalhadores que exercem funções públicas, nas modalidades de nomeação ou de contrato de trabalho em funções públicas, nos serviços da administração directa e indirecta do Estado.
 
-2 - Ao pessoal dos serviços referidos no número anterior, vinculado por contrato individual de trabalho, com ou sem termo, e enquadrado no regime geral de segurança social, aplica-se o regime jurídico dos acidentes de trabalho e das doenças profissionais constante da Lei n.º 100/97, de 13 de Setembro.
+2 - O disposto no presente decreto-lei é também aplicável aos trabalhadores que exercem funções públicas nos serviços das administrações regionais e autárquicas e nos órgãos e serviços de apoio do Presidente da República, da Assembleia da República, dos tribunais e do Ministério Público e respectivos órgãos de gestão e de outros órgãos independentes.
 
-3 - O pessoal contratado em regime de prestação de serviços fica sujeito ao disposto no artigo 3.º da Lei n.º 100/97, de 13 de Setembro, devendo efectuar um seguro que garanta as prestações nela previstas.
+3 - O disposto no presente decreto-lei é ainda aplicável aos membros dos gabinetes de apoio quer dos membros do Governo quer dos titulares dos órgãos referidos no número anterior.
+
+4 - Aos trabalhadores que exerçam funções em entidades públicas empresariais ou noutras entidades não abrangidas pelo disposto nos números anteriores é aplicável o regime de acidentes de trabalho previsto no Código do Trabalho, aprovado pela Lei n.º 99/2003, de 27 de Agosto, devendo as respectivas entidades empregadoras transferir a responsabilidade pela reparação dos danos emergentes de acidentes de trabalho nos termos previstos naquele Código.
+
+5 - O disposto nos números anteriores não prejudica a aplicação do regime de protecção social na eventualidade de doença profissional aos trabalhadores inscritos nas instituições de segurança social.
+
+6 - As referências legais feitas a acidentes em serviço consideram-se feitas a acidentes de trabalho.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01
