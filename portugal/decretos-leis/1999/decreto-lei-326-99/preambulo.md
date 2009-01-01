@@ -9,3 +9,5 @@ Foram observados os procedimentos decorrentes da Lei n.º 23/98, de 23 de Maio, 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta, para valer como lei geral da República, o seguinte:
+
+> Alterado pelo/a Artigo 118.º do/a [Lei n.º 12-A/2008 - Diário da República n.º 41/2008, Suplemento n.º 1, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/lei/12-a-2008-468663), em vigor a partir de 2009-01-01
