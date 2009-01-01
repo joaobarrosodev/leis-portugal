@@ -12,4 +12,4 @@ iii) estolhos — fixação e taxas de crescimento,
 
 iv) tubérculos — abrolhamento e crescimento normal.
 
-Os ensaios com sementes devem ser realizados de acordo com os métodos ISTA ([^41^](http://publications.europa.eu/resource/cellar/0d6bfaf5-497d-41a1-991e-e21aaa8a51d7.0017.03/DOC_1#E0046)).
+Os ensaios com sementes devem ser realizados de acordo com os métodos ISTA ([^41^](http://publications.europa.eu/resource/cellar/bd3c69aa-faf3-492d-bdb5-0dfdc19e4420.0017.03/DOC_1#E0046)).
