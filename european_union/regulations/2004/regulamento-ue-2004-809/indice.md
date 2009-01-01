@@ -596,7 +596,7 @@
 
 [14. DOCUMENTAÇÃO ACESSÍVEL AO PÚBLICO](anexo-xi/14-documentacao-acessivel-ao-publico.md)
 
-## ANEXO XII:
+## ANEXO XII
 
 ### Requisitos mínimos de informação relativos à nota sobre os instrumentos derivados (modelo)
 
@@ -712,20 +712,20 @@
 
 [ANEXO XVIII](anexo-xviii/anexo.md)
 
-## Anexo XIX
+## ANEXO XIX
 
 [Lista de emitentes especializados](anexo-xix/lista-de-emitentes-especializados.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
+> ([^1^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0001)) JO L 345 de 31.12.2003, p. 64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
+> ([^2^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0002)) O Carmevm foi criado pela Decisão 2001/527/CE da Comissão (JO L 191 de 13.7.2001, p. 43).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
+> ([^3^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0003)) JO L 184 de 6.7.2001, p. 1. Directiva com a última redacçaõ que lhe foi dada pela Directiva 2003/71/CE.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^4^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0004)) JO L 126 de 26.5.2000, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0005)) JO L 243 de 11.9.2002, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9413db2e-6326-476d-bddd-5cb5439a14b4.0018.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
+> ([^6^](http://publications.europa.eu/resource/cellar/a66bed2f-fdf9-423a-a5a1-355c04cc47fd.0018.03/DOC_1#src.E0006)) JO L 96 de 12.4.2003, p. 16.
