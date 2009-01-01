@@ -10,7 +10,7 @@
 
 5 - Para efeitos contra-ordenacionais são puníveis como falta de entrega da prestação tributária:
 
-a) A falta de liquidação, liquidação inferior à devida ou liquidação indevida de imposto em factura ou documento equivalente ou a sua menção, dedução ou rectificação sem observância dos termos legais;
+a) A falta de liquidação, liquidação inferior à devida ou liquidação indevida de imposto em factura ou documento equivalente, a falta de entrega, total ou parcial, ao credor tributário do imposto devido que tenha sido liquidado ou que devesse ter sido liquidado em factura ou documento equivalente, ou a sua menção, dedução ou rectificação sem observância dos termos legais;
 
 b) A falta de pedido de liquidação do imposto que deva preceder a alienação ou aquisição de bens;
 
@@ -23,3 +23,5 @@ e) A falta de liquidação, do pagamento ou da entrega nos cofres do Estado do i
 f) A falta de pagamento, total ou parcial, da prestação tributária devida a título de pagamento por conta do imposto devido a final, incluindo as situações de pagamento especial por conta.
 
 6 - O pagamento do imposto por forma diferente da legalmente prevista é punível com coima de (euro) 50 a (euro) 1250.
+
+> Alterado pelo/a Artigo 113.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

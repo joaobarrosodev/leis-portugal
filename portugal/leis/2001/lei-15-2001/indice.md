@@ -264,6 +264,8 @@
 
 [Artigo 97.º — Qualificação](anexo/artigo-0097.md)
 
+[Artigo 97.º-A — Contrabando de mercadorias susceptíveis de infligir a pena de morte ou tortura](anexo/artigo-0097-a.md)
+
 [Artigo 98.º — Violação das garantias aduaneiras](anexo/artigo-0098.md)
 
 [Artigo 99.º — Quebra de marcas e selos](anexo/artigo-0099.md)
