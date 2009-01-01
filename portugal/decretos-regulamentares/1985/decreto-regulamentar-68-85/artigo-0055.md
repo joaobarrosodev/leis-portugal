@@ -17,3 +17,5 @@ b) O acesso fica condicionado à permanência de 5 anos de bom e efectivo servi�
 c) Os lugares de cozinheiro principal são recrutados de entre cozinheiros de 1.ª classe com, pelo menos, 3 anos na categoria e mediante provas de selecção.
 
 6 - O recrutamento de governante de residência far-se-á mediante prestação de provas de entre empregados de andar/quartos de 1.ª classe com, pelo menos, 5 anos de bom e efectivo serviço na categoria.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

@@ -38,6 +38,8 @@
 
 #### Secção II — Dos serviços e suas competências
 
+[Artigo 15.º](artigo-0015.md)
+
 ##### Subsecção I — Serviços Operativos
 
 [Artigo 16.º](artigo-0016.md)
@@ -137,5 +139,7 @@
 [Artigo 59.º](artigo-0059.md)
 
 [Artigo 60.º](artigo-0060.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal (a que se refere o n.º 1 do artigo 43.º)](anexo/anexo.md)

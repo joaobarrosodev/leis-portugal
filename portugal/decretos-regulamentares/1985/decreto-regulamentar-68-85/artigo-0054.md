@@ -23,3 +23,5 @@ b) Indivíduos habilitados com um curso superior adequado.
 9 - O recrutamento, ingresso e acesso do pessoal da carreira de secretário-recepcionista e auxiliar técnico administrativo são os constantes da lei geral.
 
 10 - O recrutamento para os lugares de escriturário-dactilógrafo far-se-á nos termos da lei geral.
+
+> Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
