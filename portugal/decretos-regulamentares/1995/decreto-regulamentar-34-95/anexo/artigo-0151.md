@@ -7,3 +7,5 @@
 3 - As canalizações eléctricas dos circuitos devem ser constituídas ou protegidas por elementos que assegurem a sua integridade durante o tempo necessário à evacuação, com um mínimo de uma hora.
 
 4 - O disposto no número anterior não se aplica aos circuitos de alimentação de fontes locais de energia com autonomia igual ou superior a uma hora.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

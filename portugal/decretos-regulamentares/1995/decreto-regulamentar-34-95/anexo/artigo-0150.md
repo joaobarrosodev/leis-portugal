@@ -11,3 +11,5 @@ b) Após a descarga, por falha do abastecimento de energia da rede, proporcionar
 3 - No decurso da operação de recarga, as instalações que são apoiadas pelas fontes devem permanecer aptas a funcionar.
 
 4 - O tempo de autonomia a garantir pelas fontes deve ser adequado à instalação ou ao sistema apoiados.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -17,3 +17,5 @@ c) Arranque dos ventiladores de controlo de fumos, quando existam.
 5 - A restituição dos obturadores ou dos exaustores à sua posição inicial deve ser possível, em qualquer caso, por dispositivos de accionamento manual facilmente acessíveis a partir do pavimento dos locais.
 
 6 - Nos locais equipados com instalações de extinção automática por água, deve ser assegurado que a instalação de controlo de fumos entre em funcionamento antes daquela.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

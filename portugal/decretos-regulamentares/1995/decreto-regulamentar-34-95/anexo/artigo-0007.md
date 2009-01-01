@@ -7,3 +7,5 @@
 3 - Os recintos das 2.ª e 3.ª categorias devem ter, no mínimo, uma parede exterior acessível, servida por vias de aproximação a viaturas de socorro.
 
 4 - No caso de recintos das 4.ª e 5.ª categorias, pode ser dispensada a exigência de paredes exteriores acessíveis pelos meios de socorro, desde que existam circulações horizontais de acesso adequadas que facilitem as operações de salvamento.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

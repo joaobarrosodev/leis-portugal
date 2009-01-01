@@ -13,3 +13,5 @@ b) 1 up/150 pessoas, ou fracção de 150 pessoas, em recintos ao ar livre.
 4 - Para o cálculo das larguras, devem ser sucessivamente acumuladas as lotações dos vários pisos até ao piso de saída do recinto.
 
 5 - Nos pisos com acesso a mais de uma via de evacuação vertical, o número de utilizadores de cada um deve ser calculado de acordo com o n.º 2 do artigo 137.º
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

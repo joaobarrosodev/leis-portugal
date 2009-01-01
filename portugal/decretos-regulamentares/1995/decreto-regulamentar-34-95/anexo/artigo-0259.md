@@ -2,4 +2,6 @@
 
 1 - Todos os trabalhos de reparação e de alterações a realizar nos recintos só podem ser realizados fora do horário de permanência do público.
 
-2 - Os trabalhos envolvendo produção de chamas ou utilização de elementos incandescentes devem ser sujeitos a autorização prévia da direcção do recinto, a qual é responsável, através dos meios ao seu alcance, pela criação das condições de segurança adequadas à realização dos mesmos.
+2 - Revogado.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

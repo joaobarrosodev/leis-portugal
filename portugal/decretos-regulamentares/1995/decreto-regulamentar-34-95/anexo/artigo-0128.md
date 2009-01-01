@@ -5,3 +5,5 @@
 2 - As condutas para evacuação de produtos de combustão produzidos pelos aparelhos devem ser estanques, constituídas com materiais da classe M0 e não devem atravessar os locais destinados à armazenagem de combustível.
 
 3 - As condutas que sirvam aparelhos, ou conjunto de aparelhos, com potência total útil superior a 300 kW não devem ter qualquer percurso em locais acessíveis ao público.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

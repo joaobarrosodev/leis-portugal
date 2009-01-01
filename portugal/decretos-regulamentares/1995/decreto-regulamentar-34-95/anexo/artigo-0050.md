@@ -21,3 +21,5 @@ d) Os dispositivos de encravamento possuam meios de desbloqueamento simples e im
 6 - Nos casos de manifesta impossibilidade do cumprimento do disposto no número anterior, os respectivos batentes devem ter possibilidade de rodar segundo um ângulo que lhes permita encostar totalmente à parede adjacente à porta quando se encontrem na posição aberta.
 
 7 - Em qualquer dos casos anteriormente referidos, as portas de saída, quando se encontrem nas posições intermédias de abertura, não devem reduzir as larguras úteis mínimas impostas pelo Regulamento em mais de 50%.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

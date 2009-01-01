@@ -15,3 +15,5 @@ d) As comunicações com os restantes locais ser obturadas por portas da classe 
 3 - Nos recintos alojados em estruturas insufláveis, as centrais devem ser estabelecidas no exterior, a uma distância não inferior a 5 m das suas paredes.
 
 4 - Nos recintos alojados em tendas, as centrais devem ser estabelecidas nas condições do número anterior, podendo, contudo, a distância referida ser reduzida, desde que sejam dispostos em torno dos geradores painéis de protecção construídos com materiais da classe M0 prolongados por um raio não inferior a 50 cm dos mesmos.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

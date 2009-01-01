@@ -11,3 +11,5 @@
 5 - Se os elementos referidos no número anterior contiverem vidros, devem ser tomadas providências para que estes não caiam sobre os ocupantes quando estilhaçados ou quebrados por acção do incêndio, considerando-se esta exigência satisfeita se aqueles elementos forem constituídos por vidro aramado ou por vidro comum disposto sobre grelhagens ou redes metálicas com malha não superior a 30 mm.
 
 6 - Se os vãos referidos no n.º 4 forem convenientemente repartidos pela cobertura do recinto e não ocuparem uma área superior a 25% da área desta, medida em planta, é permitido que os seus elementos de obturação sejam construídos com materiais da classe M3 desde que, quando atacados pelo fogo, não libertem gotas incandescentes.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

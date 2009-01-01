@@ -11,3 +11,5 @@
 5 - No posto de segurança deve ser instalado um posto telefónico, ou qualquer outro meio de transmissão, rápido e fiável, do alerta aos meios de socorro e de intervenção.
 
 6 - Nos recintos desportivos de grandes dimensões, o posto de segurança deve ser localizado, dimensionado e equipado como central de comando unificado das entidades afectas à segurança.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

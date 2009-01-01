@@ -13,3 +13,5 @@
 6 - O disposto nos n.os 2, 3 e 4 é aplicável a todos os recintos situados em tendas e estruturas insufláveis, bem como a recintos situados ao ar livre, que disponham de lugares dispostos em bancadas ou tribunas construídas por materiais combustíveis e não isoladas dos espaços subjacentes.
 
 7 - Para além dos casos visados nos números anteriores, não é exigida comprovação da classe de reacção ao fogo do mobiliário corrente, disposto em locais do tipo A, ou a mobiliário de qualquer natureza, disposto nos restantes locais.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

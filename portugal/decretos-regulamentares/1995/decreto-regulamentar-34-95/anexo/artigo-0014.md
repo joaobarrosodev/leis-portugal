@@ -9,3 +9,5 @@
 4 - A reacção ao fogo dos materiais utilizados nos acabamentos, nos elementos de decoração e no mobiliário principal fixo deve ser controlada para limitar o risco de deflagração e a velocidade do desenvolvimento do incêndio.
 
 5 - A constituição e a configuração das paredes exteriores e da cobertura dos recintos, quando existam, assim como a disposição dos vãos nelas existentes, devem ser concebidas de modo a dificultar a propagação do fogo pelo exterior entre os locais do mesmo recinto, ou entre o recinto e terceiros.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

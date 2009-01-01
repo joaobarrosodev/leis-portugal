@@ -13,3 +13,5 @@
 4 - No caso de serem utilizados vãos de parede para admissão de ar, a respectiva área livre considerada deve situar-se na metade inferior do pé-direito de referência.
 
 5 - Quando o sistema funcionar, a diferença de pressão entre a via horizontal e os caminhos verticais protegidos a que dê acesso deve ser inferior a 80 Pa, com todas as portas de comunicação fechadas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

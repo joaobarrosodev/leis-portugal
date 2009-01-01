@@ -35,3 +35,5 @@ c) A faixa ou faixas devem ser estabelecidas por toda a altura da fachada corres
 9 - As zonas das fachadas dos recintos que confrontem com outros edifícios a uma distância inferior a 8 m devem ser da classe de resistência ao fogo PC 60 e os vãos nelas praticados ser obturados por elementos da classe PC 30.
 
 10 - Nos recintos localizados a uma altura superior a 28 m, todas as zonas de paredes exteriores, ou das coberturas, que distem menos de 8 m de outras construções, ou corpos do mesmo edifício, devem ser da classe CF 90.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

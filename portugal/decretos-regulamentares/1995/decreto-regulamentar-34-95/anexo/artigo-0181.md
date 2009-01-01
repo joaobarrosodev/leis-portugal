@@ -13,3 +13,5 @@ b) Dispositivo de obturação em caso de incêndio, comandado por fusível térm
 4 - O grupo de pressurização de segurança deve ser alimentado pelas fontes centrais de energia de emergência visadas no artigo 149.º
 
 5 - Os sistemas de insuflação devem ser providos de manómetros ligados a sistemas de alarme, os quais devem ser activados automaticamente em caso de qualquer perda anormal de pressão.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

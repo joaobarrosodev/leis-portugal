@@ -13,3 +13,5 @@ d) Os materiais de revestimento de tectos e paredes ser da classe M0;
 e) Os materiais de revestimento dos pavimentos ser da classe M3, excepto nas centrais térmicas, em que devem apresentar a classe M0.
 
 2 - As oficinas, os depósitos e os armazéns com área superior a 300 m2 devem ser dotados de uma instalação de controlo de fumos, em caso de incêndio, nas condições do disposto no capítulo VIII.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

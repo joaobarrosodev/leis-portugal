@@ -5,3 +5,5 @@
 2 - As fontes referidas devem ser incorporadas na central ou nas unidades autónomas de alarme e assegurar a autonomia do sistema, colocado no estado de vigília, por um período mínimo de doze horas, seguido de um período de cinco minutos no estado de alarme geral.
 
 3 - As instalações de alarme e de comando devem ser alimentadas por fontes de energia de emergência exclusivas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

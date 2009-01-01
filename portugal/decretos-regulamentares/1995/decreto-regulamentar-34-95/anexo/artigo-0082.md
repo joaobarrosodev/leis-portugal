@@ -11,3 +11,5 @@
 5 - Ao nível do piso do palco, devem ainda existir duas saídas, tão afastadas quanto possível, com a largura mínima de 1 up e acesso a caminhos de evacuação que não incluam qualquer percurso na sala.
 
 6 - Contudo, no caso de espaços cénicos com dimensões excepcionalmente reduzidas, a DGESP ou a câmara municipal podem permitir o estabelecimento de uma única saída.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

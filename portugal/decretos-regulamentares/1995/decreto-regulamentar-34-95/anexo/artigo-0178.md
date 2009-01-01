@@ -11,3 +11,5 @@
 5 - Os motores de accionamento dos ventiladores devem ser situados fora do circuito de ar, excepto se forem equipados com dispositivos térmicos de corte automático da alimentação de energia eléctrica em caso de sobreaquecimento.
 
 6 - As condutas de ventilação dos locais do tipo A não devem servir quaisquer locais do tipo C3.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

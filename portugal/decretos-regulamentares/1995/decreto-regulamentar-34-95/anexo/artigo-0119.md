@@ -9,3 +9,5 @@ a) No caso de recintos situados em edificações permanentes, fechadas e coberta
 b) No caso de recintos alojados em tendas ou em estruturas insufláveis, ser dispostos no exterior dos recintos, a uma distância mínima de 5 m das suas paredes;
 
 c) No caso de recintos situados ao ar livre, ser dotados de envolvente da classe CF 60, com acessos obturados por portas da classe PC 30, abrindo no sentido da saída.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

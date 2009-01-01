@@ -17,3 +17,5 @@
 8 - Nos caminhos de evacuação verticais deve ser montado um dispositivo por piso, no mínimo.
 
 9 - Junto dos dispositivos de sinalização de saídas e na sua linha de visão não devem ser dispostos objectos ou sinais intensamente iluminados, que, pela sua forma, cor ou dimensões, possam desviar a atenção ou confundir os ocupantes, iludindo o sentido das saídas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

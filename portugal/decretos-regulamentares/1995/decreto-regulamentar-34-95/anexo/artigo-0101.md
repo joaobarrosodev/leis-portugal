@@ -5,3 +5,5 @@
 2 - As aberturas praticadas nas paredes referidas devem, em caso de incêndio, ser obturadas por elementos que não comprometam a classe de resistência ao fogo das mesmas.
 
 3 - Quando, para efeito de aplicação do disposto no número anterior, se torne necessária a instalação de obturadores pelo lado interior das paredes, estes devem ser construídos com materiais da classe M0 e manobráveis a partir da cabina, por meio de um dispositivo de comando eléctrico, actuando por falta de tensão, e ainda por um dispositivo mecânico de recurso, accionável em caso de falha do primeiro.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -2,4 +2,6 @@
 
 1 - O local destinado à orquestra, quando exista, deve ser situado por forma a não prejudicar a visibilidade dos espectadores e separado das zonas reservadas ao público por guardas de material resistente.
 
-2 - Nos recintos cobertos e confinados dotados de espaços cénicos com subpalco, os acessos ao fosso de orquestra devem ser feitos através deste, por meio de portas resistentes ao fogo, nas condições do artigo 82.º
+2 - Revogado.
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -15,3 +15,5 @@ c) Interrupção do sinal de alarme geral, quer por meios manuais, quer de forma
 d) Possibilidade de comando das instalações de segurança do recinto que lhes sejam afectas.
 
 4 - Nos recintos equipados com instalações de sonorização, o sinal de alarme geral pode consistir em mensagens gravadas, previamente aprovadas pela entidade licenciadora, prescrevendo claramente a ordem de evacuação, devendo a difusão das mensagens fazer-se de modo automático e ser precedida da interrupção do programa normal.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

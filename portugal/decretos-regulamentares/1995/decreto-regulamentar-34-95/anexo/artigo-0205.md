@@ -11,3 +11,5 @@ a) A pressão dinâmica mínima em cada boca de incêndio deve ser de 250 kPa;
 b) Nas bocas referidas no n.º 1 do artigo 202.º, o caudal deve estar compreendido entre 10 m3/h e 15 m3/h;
 
 c) Nas bocas referidas no n.º 2 do mesmo artigo, o caudal deve estar compreendido entre 3 m3/h e 4 m3/h.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

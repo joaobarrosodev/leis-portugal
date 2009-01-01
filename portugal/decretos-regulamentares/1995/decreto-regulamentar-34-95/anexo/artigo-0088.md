@@ -15,3 +15,5 @@ b) As paredes das torres sejam da classe CF 120 e as portas de comunicação com
 c) Sejam dotadas de colunas secas e de meios de desenfumagem nas condições do disposto nos capítulos VII e VIII;
 
 d) No caso de a parede do proscénio ser elevada acima da cobertura, devem ser talhados degraus no seu coroamento, por forma a facilitar a intervenção dos meios de socorro.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

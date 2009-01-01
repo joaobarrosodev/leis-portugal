@@ -5,3 +5,5 @@
 2 - Os dispositivos de ligação dos ventiladores referidos no número anterior às condutas devem ser constituídos por materiais da classe M0.
 
 3 - A posição dos aparelhos de comando dos ventiladores deve ser sinalizada no posto de segurança, quando exista.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -5,3 +5,5 @@
 2 - O dispositivo deve ser instalado na origem da conduta principal, imediatamente a jusante do aparelho de aquecimento, quando exista, e ser duplicado por um outro dispositivo, de accionamento manual, bem visível e convenientemente sinalizado.
 
 3 - O dispositivo não é, contudo, requerido nos casos em que o aquecimento do ar se realize em permutadores de calor, nos quais a temperatura do fluido no circuito primário não possa exceder 110ºC.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -13,3 +13,5 @@
 6 - A distância dos aparelhos de queima a qualquer parte inflamável deve ser, no mínimo, de 50 cm, excepto se aquelas partes forem protegidas por materiais isolantes da classe M0, caso em que pode ser reduzida a 25 cm.
 
 7 - No caso de aparelhos ligados a condutas de evacuação, estas devem ser estanques, termicamente protegidas, construídas com materiais da classe M0, aparentes em todo o seu percurso no interior do local e afastadas de qualquer parte inflamável, nas condições expressas no número anterior, devendo estas condutas conduzir ao ar livre exterior.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

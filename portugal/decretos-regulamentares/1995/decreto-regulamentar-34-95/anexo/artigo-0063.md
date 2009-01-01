@@ -17,3 +17,5 @@
 8 - Os pavimentos devem ser contínuos e os degraus das escadas ou das bancadas providos de espelho, com o fim de isolar as zonas subjacentes, devendo estas zonas ser ainda fechadas lateralmente por elementos construídos com materiais da classe M3 e dotados de portas ou alçapões para visita e limpeza.
 
 9 - O disposto no número anterior é, contudo, dispensável em locais do tipo A4, desde que as zonas subjacentes sejam tornadas inacessíveis ao público, não sirvam para armazenagem ou depósito de quaisquer materiais ou equipamentos e sejam mantidas permanentemente limpas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

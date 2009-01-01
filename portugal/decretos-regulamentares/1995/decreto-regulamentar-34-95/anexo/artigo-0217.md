@@ -19,3 +19,5 @@ g) Pé-direito de referência - média aritmética dos pés-direitos, medidos no
 h) Zona livre de fumos - espaço compreendido entre o pavimento e a face inferior dos painéis de cantonamento ou, nos casos em que estes não existam, da face inferior dos lintéis das portas do local;
 
 i) Zona enfumada - espaço compreendido entre a zona livre de fumos e a cobertura, ou o tecto.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

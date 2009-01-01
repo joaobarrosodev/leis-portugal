@@ -11,3 +11,5 @@ a) 15 l, se a alimentação se efectuar por gravidade;
 b) 50 l, se a alimentação se efectuar por bombagem a partir de um reservatório não elevado; neste caso, é proibido o abastecimento dos reservatórios por meios automáticos.
 
 4 - Quando os motores utilizem como combustível líquidos inflamáveis da 3.ª categoria, estes só podem ser armazenados no compartimento do grupo em reservatórios fixos e em quantidade não superior a 500 l.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

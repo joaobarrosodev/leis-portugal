@@ -21,3 +21,5 @@ d) O posto de controlo do sistema deve ser localizado no piso do palco, ou em qu
 e) O comando automático do sistema deve ser realizado por detectores de incêndio com características adequadas a uma actuação eficaz, devendo, contudo, ser tomadas todas as precauções contra os disparos intempestivos;
 
 f) Os equipamentos utilizados e a instalação do sistema devem satisfazer o estipulado nas normas harmonizadas, normas portuguesas ou normas estrangeiras consideradas equivalentes pelo Instituto Português da Qualidade.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

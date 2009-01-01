@@ -9,3 +9,5 @@
 4 - Quando os pontos de penetração forem vãos de janela, o pano de peito não deve ter espessura superior a 0,30 m numa extensão de 0,50 m abaixo do peitoril, no mínimo, para permitir o engate das escadas de ganchos.
 
 5 - As paredes exteriores não devem comportar elementos que possam impedir ou dificultar os acessos aos pontos de penetração no recinto.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

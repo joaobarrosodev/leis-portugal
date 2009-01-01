@@ -19,3 +19,5 @@ Um recipiente com 100 l de areia e uma pá;
 Aparelhos extintores das classes 34-B1 ou B2, à razão de dois por queimador, com um máximo exigido de quatro;
 
 b) Nos casos de combustível gasoso: um aparelho extintor de pó químico polivalente da classe 5A-34B.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

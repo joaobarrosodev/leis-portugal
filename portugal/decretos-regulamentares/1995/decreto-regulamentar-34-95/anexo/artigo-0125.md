@@ -5,3 +5,5 @@
 2 - Em torno dos aparelhos referidos, devem ser reservados corredores, com a largura mínima de 50 cm, para assegurar a manobra dos órgãos de comando e de regulação, bem como as operações de manutenção, conservação e limpeza.
 
 3 - A temperatura medida em qualquer ponto das paredes, dos tectos ou dos pavimentos das centrais térmicas não deve ser superior a 90ºC.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

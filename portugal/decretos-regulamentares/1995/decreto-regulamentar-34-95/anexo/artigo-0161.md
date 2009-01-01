@@ -13,3 +13,5 @@ a) Capacidade de carga nominal não inferior a 630 kg;
 b) Duração teórica do percurso entre o piso de entrada do edifício, ou piso principal, e o último piso do recinto servido não superior a sessenta segundos;
 
 c) Ser dotado de um sistema de intercomunicação entre a cabina e o posto de segurança do recinto, ou do edifício, quando exista.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

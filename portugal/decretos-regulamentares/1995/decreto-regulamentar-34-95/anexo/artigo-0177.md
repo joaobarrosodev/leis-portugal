@@ -7,3 +7,5 @@
 3 - Imediatamente a jusante de cada bateria, a uma distância máxima de 15 cm, devem ser instalados corta-circuitos térmicos que assegurem o corte no fornecimento de energia eléctrica à bateria quando a temperatura do ar na conduta ultrapasse 120ºC.
 
 4 - A alimentação de energia eléctrica das baterias, quer centrais, quer terminais, deve ser impossível em caso de não funcionamento dos ventiladores de impulsionamento do ar.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

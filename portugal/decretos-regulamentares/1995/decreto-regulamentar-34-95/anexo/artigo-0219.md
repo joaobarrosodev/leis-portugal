@@ -21,3 +21,5 @@ Se localizem num edifício com altura superior a 28 m, caso em que o sistema dev
 d) Vias de evacuação vertical enclausuradas que sirvam quatro ou mais pisos.
 
 2 - Nos recintos alojados em tendas, a DGESP pode exigir a instalação de meios de desenfumagem activa, nos casos em que sejam previstos tempos de implantação do recinto num mesmo local superiores a seis meses.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -11,3 +11,5 @@ Em bocas de cena com altura superior, o caudal deve ainda ser aumentado de uma q
 b) Os comandos do sistema de irrigação podem ser comuns aos do sistema de inundação do palco;
 
 c) Contudo, se o sistema possuir comandos independentes, estes devem ser dispostos nas condições da alínea d) do n.º 2 do artigo anterior.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

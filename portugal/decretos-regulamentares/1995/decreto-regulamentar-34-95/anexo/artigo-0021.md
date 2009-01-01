@@ -7,3 +7,5 @@
 3 - As superfícies translúcidas ou transparentes incorporadas em tectos, ou tectos falsos, para iluminação natural ou artificial dos locais podem ser constituídas por materiais da classe M2 ou M3, consoante se trate de caminhos de evacuação ou de locais de permanência, numa proporção não superior a 25% da área total, medida em planta.
 
 4 - Os órgãos de suspensão e fixação dos tectos falsos devem ser constituídos por materiais da classe M0 e não estar sujeitos a tensões de serviço, calculadas a frio, superiores a 80% da sua tensão de segurança, com um máximo de 20 N/mm2.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

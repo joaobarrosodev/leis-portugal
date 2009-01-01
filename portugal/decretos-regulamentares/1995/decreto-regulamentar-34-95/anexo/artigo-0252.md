@@ -5,3 +5,5 @@
 2 - Nos recintos de 1.ª categoria, o serviço de segurança deve ser assegurado por três elementos, no mínimo, devendo, no caso de lotações superiores a 3000 pessoas, o chefe de equipa, nos períodos de presença do público, ser adstrito exclusivamente à sua tarefa.
 
 3 - Nos recintos de 2.ª categoria, o número mínimo de elementos afectos ao serviço de segurança deve ser de dois.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

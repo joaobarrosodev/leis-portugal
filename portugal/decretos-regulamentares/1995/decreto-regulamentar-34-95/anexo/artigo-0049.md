@@ -15,3 +15,5 @@ c) A sua parte inferior se situe a uma altura máxima do pavimento de 1,10 m;
 d) Não possuam saliências susceptíveis de prender o vestuário ou os objectos normalmente transportados pelos ocupantes.
 
 4 - Nas zonas de transposição de portas cuja largura seja superior a 1 up é ainda permitida uma tolerância de 5% nas larguras mínimas requeridas, medidas em unidades métricas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

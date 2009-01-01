@@ -7,3 +7,5 @@
 3 - As aberturas inferiores devem satisfazer as condições indicadas no artigo 226.º e possuir, no mínimo, somatório das áreas livres igual à da abertura superior.
 
 4 - O exaustor referido no n.º 2 deve ser dotado de um dispositivo de comando de abertura, instalado no interior da via vertical, ao nível de acesso dos bombeiros.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

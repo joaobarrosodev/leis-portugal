@@ -15,3 +15,5 @@ c) O pé-direito não deve ser inferior a 2 m.
 4 - As portas das câmaras corta-fogo incluídas nos caminhos de evacuação devem abrir no sentido da saída, devendo nos outros casos abrir para o seu interior.
 
 5 - As portas referidas devem ser mantidas fechadas em permanência, não sendo permitida a instalação de quaisquer dispositivos de retenção, devendo nas suas faces exteriores ser afixada a seguinte inscrição: «CÂMARA CORTA-FOGO. MANTER A PORTA FECHADA.»
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

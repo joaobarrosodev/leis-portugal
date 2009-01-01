@@ -11,3 +11,5 @@ b) Outros locais com risco de eclosão de incêndio, ou de explosão, associado 
 a) Sejam classificados nas 1.ª, 2.ª ou 3.ª categorias;
 
 b) Sejam situados em zonas de acesso particularmente difícil, em empreendimentos de grande complexidade, ou que não apresentem uma organização dos espaços interiores simples, sempre que exigido pela DGESP ou câmara municipal.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

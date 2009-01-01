@@ -11,3 +11,5 @@ b) Comprimento não inferior a metade do perímetro do recinto, sem prejuízo do
 c) Altura livre mínima de 3,50 m, tendo em conta os eventuais sistemas de ancoragem da estrutura.
 
 3 - O estacionamento de veículos deve ser condicionado pelo disposto no n.º 5 do artigo anterior, sendo, contudo, permitida a utilização de veículos como pontos de ancoragem das estruturas.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

@@ -17,3 +17,5 @@ f) A realização de trabalhos efectuados nos recintos que não satisfaçam o di
 g) A falta de afixação do regulamento de utilização, referida no n.º 2 do artigo 260.º;
 
 h) A falta de pessoal de vigilância tecnicamente habilitado nas condições referidas nos n.os 3 e 4 do artigo 260.º
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

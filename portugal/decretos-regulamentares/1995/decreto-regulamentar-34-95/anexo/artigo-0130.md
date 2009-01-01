@@ -11,3 +11,5 @@ c) As cozinhas ou outros locais de confecção ou reaquecimento de alimentos, co
 2 - Nos restantes recintos, as cozinhas devem ser alojadas em tendas independentes com envolvente construída com materiais da classe M2, em viaturas ou em contentores.
 
 3 - As viaturas e os contentores devem ser situados a uma distância não inferior a 5 m de qualquer tenda ou estrutura insuflável, excepto nos casos visados no artigo 134.º
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

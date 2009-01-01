@@ -11,3 +11,5 @@ c) As comunicações com os restantes locais ser obturadas por portas da classe 
 2 - Quando situadas em recintos ao ar livre, as centrais devem satisfazer as condições do n.º 2 do artigo anterior.
 
 3 - Nos recintos alojados em estruturas insufláveis, as centrais devem ser estabelecidas no exterior, a uma distância não inferior a 5 m das suas paredes.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

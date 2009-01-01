@@ -31,3 +31,5 @@ g) Disponha de uma instalação de alarme satisfazendo as condições do artigo 
 4 - Não é exigida qualificação de resistência ao fogo aos elementos estruturais de recintos situados ao ar livre, em tendas ou em estruturas insufláveis.
 
 5 - A resistência ao fogo exigida para os elementos estruturais do recinto deve ser localmente agravada em todas as circunstâncias previstas noutras disposições do Regulamento.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

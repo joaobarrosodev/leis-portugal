@@ -19,3 +19,5 @@
 9 - A área total útil pode ser limitada ao valor obtido através da tabela constante do anexo IV ao presente diploma, aplicada a um local com a área de 1000 m2, com o mesmo pé-direito de referência e a mesma altura da zona enfumada.
 
 10 - Os locais com área interior superior a 1000 m2 devem ser divididos em cantões, com áreas não superiores a 1600 m2, qualquer das dimensões inferior a 60 m, e tanto quanto possível semelhantes entre si, sendo a área total útil necessária para evacuação de fumos de cada cantão obtida multiplicando a sua área pelo coeficiente resultante da tabela constante do anexo IV ao presente diploma.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

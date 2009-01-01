@@ -31,3 +31,5 @@ c) Declive < 45º
 a) Na linha de circulação, medida a 60 cm do bordo interno da escada: L > 28 cm;
 
 b) No bordo externo da escada: L < 42 cm.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

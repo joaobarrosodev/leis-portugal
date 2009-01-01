@@ -13,3 +13,5 @@ b) Na cobertura do recinto deve ser estabelecida uma faixa adjacente à parede, 
 4 - No caso de contiguidade com outros edifícios, ou corpos do mesmo edifício, com altura inferior, as zonas translúcidas ou transparentes dispostas nas paredes do recinto e sobranceiras às coberturas vizinhas devem apresentar resistência ao fogo PC 60.
 
 5 - As coberturas dos recintos devem ainda satisfazer as disposições do artigo 35.º
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

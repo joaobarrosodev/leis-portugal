@@ -13,3 +13,5 @@ b) Anulação de todas as ordens de envio ou de chamada eventualmente registadas
 c) Neutralização dos botões de chamada dos patamares, dos botões de envio das cabinas e, quando existam, dos botões de paragem das cabinas e dos dispositivos de comando das portas.
 
 4 - Se, no momento do accionamento do dispositivo, qualquer das cabinas se encontrar em marcha, afastando-se do piso principal do edifício, deve parar, sem abertura das portas, no piso mais próximo compatível com a desaceleração normal e, em seguida, ser enviada para o piso referido.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

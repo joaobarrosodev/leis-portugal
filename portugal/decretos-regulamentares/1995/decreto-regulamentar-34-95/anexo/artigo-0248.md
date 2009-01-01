@@ -15,3 +15,5 @@ a) No caso de sistemas servindo dois locais, o caudal mínimo de extracção nã
 b) No caso de sistemas servindo três ou mais locais, o caudal mínimo de extracção não deve ser inferior à soma dos caudais exigidos para os dois locais de maiores dimensões;
 
 c) Em qualquer dos casos referidos, as aberturas e as condutas devem respeitar o isolamento ao fogo entre os locais.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

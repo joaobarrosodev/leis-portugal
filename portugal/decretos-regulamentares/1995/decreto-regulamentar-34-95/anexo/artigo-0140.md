@@ -17,3 +17,5 @@
 8 - Para impedir a comunicação referida no n.º 7, devem, ao nível do piso térreo, ser adoptadas disposições construtivas ou montados dispositivos que, em caso de sinistro nas caves, interrompam o trajecto dos gases e dos fumos daquelas para os pisos superiores.
 
 9 - A disposição do n.º 8 deste artigo não se aplica, contudo, a escadas de acesso a pisos parcialmente enterrados (meias-caves).
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

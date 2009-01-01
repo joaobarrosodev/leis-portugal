@@ -19,3 +19,5 @@
 7 - A classe de resistência ao fogo dos elementos de protecção dos vãos de acesso aos ductos pode ser obtida pela soma dos escalões da portinhola e da porta do compartimento que lhe dá acesso, desde que esse compartimento seja exclusivamente destinado a fins técnicos e não contenha uma carga de incêndio apreciável.
 
 8 - Nas vias de evacuação verticais protegidas e no interior das câmaras corta-fogo, apenas são permitidas portinholas de visita dispostas nos ductos destinados a alojar canalizações da rede de incêndio.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01

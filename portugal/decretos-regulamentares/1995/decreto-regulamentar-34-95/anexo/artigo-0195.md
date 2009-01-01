@@ -23,3 +23,5 @@ d) Fonte de energia de emergência.
 7 - A difusão desta mensagem deve ser feita de modo automático e ser precedida da ligação dos aparelhos de iluminação de emergência de ambiente e de circulação dos recintos e da interrupção do programa em curso.
 
 8 - Nos recintos de 1.ª categoria, o sinal de alerta deve ser transmitido de forma automática, podendo nos recintos de 2.ª e 3.ª categorias o alerta ser transmitido pela rede telefónica normal.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 220/2008 - Diário da República n.º 220/2008, Série I de 2008-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2008-439866), em vigor a partir de 2009-01-01
