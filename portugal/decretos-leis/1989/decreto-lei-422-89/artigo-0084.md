@@ -4,6 +4,8 @@
 
 2 - Não será exigível qualquer outra tributação, geral ou local, relativa ao exercício da actividade referida no número anterior ou de quaisquer outras a que as empresas concessionárias estejam obrigadas nos termos dos contratos de concessão e pelo período em que estes se mantenham em vigor.
 
-3 - Do imposto especial de jogo, 80% constituem receita do Fundo de Turismo, que, da importância recebida, aplicará 25% do imposto por si arrecadado na área dos municípios em que se localizem os casinos na realização de obras de interesse para o turismo, nos termos estabelecidos no capítulo X.
+3 - Do imposto especial de jogo, 77,5 % constituem receita do Fundo de Turismo que, da importância recebida, aplica um montante igual a 20 % da totalidade do imposto especial de jogo na área dos municípios em que se localizem os casinos na realização de obras de interesse para o turismo, nos termos estabelecidos no capítulo x, e 2,5 % constituem receita do Fundo de Fomento Cultural.
 
 4 - O exercício por parte das empresas concessionárias de quaisquer actividades não abrangidas pelos n.os 1 e 2 fica sujeito ao regime tributário geral.
+
+> Alterado pelo/a Artigo 154.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
