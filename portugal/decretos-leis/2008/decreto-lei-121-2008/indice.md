@@ -25,3 +25,21 @@
 [Artigo 11.º — Norma revogatória](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA I — Carreiras/categorias cujos titulares transitam para a carreira geral de técnico superior](mapa-i/anexo.md)
+
+[MAPA II — Carreiras/categorias cujos titulares transitam para a categoria de coordenador técnico da carreira geral de assistente técnico](mapa-ii/anexo.md)
+
+[MAPA III — Carreiras/categorias cujos titulares transitam para a categoria de assistente técnico da carreira geral de assistente técnico](mapa-iii/anexo.md)
+
+[MAPA IV — Carreiras/categorias cujos titulares transitam para a categoria de encarregado geral operacional da carreira geral de assistente operacional](mapa-iv/anexo.md)
+
+[MAPA V — Carreiras/categorias cujos titulares transitam para a categoria de encarregado operacional da carreira geral de assistente operacional](mapa-v/anexo.md)
+
+[MAPA VI — Carreiras/categorias cujos titulares transitam para a categoria de assistente operacional da carreira geral de assistente operacional](mapa-vi/anexo.md)
+
+[MAPA VII — Carreiras e categorias subsistentes](mapa-vii/anexo.md)
+
+[MAPA VIII — Disposições normativas revogadas](mapa-viii/anexo.md)
