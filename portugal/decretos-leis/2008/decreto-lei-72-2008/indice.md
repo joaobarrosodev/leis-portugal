@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime jurídico do contrato de seguro
 
 ## Título I — Regime comum
