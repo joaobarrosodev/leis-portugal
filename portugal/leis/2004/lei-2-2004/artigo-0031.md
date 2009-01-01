@@ -10,4 +10,12 @@
 
 5 - Para efeitos do disposto no n.º 3, é adoptado como referência o vencimento ou retribuição base médio efectivamente percebido durante o ano anterior à data do despacho de nomeação.
 
+6 - A identificação dos níveis remuneratórios correspondentes às remunerações base dos cargos de direcção intermédia de 3.º grau ou inferior é efectuada no diploma orgânico ou estatutário que os preveja.
+
+7 - Aos titulares de cargos de direcção superior são atribuídos prémios de gestão em termos definidos em decreto regulamentar.
+
+8 - Aos titulares de cargos de direcção intermédia são atribuídos prémios de desempenho nos termos previstos, com as necessárias adaptações, para os trabalhadores que exercem funções públicas.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/51-2005-245335), em vigor a partir de 2005-09-04

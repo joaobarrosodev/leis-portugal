@@ -5,3 +5,5 @@
 2 - A aplicação do disposto no número anterior a funcionários não integrados em carreira com dotação global ou nos casos em que, por acordo dos interessados, a promoção seja feita em quadro diverso do de origem, faz-se por provimento em lugar vago ou, se necessário, em lugar a aditar automaticamente ao quadro de pessoal, a extinguir quando vagar.
 
 3 - O estabelecido nos números anteriores pode ter lugar, a requerimento do interessado, independentemente da cessação do exercício de funções dirigentes, quando se trate da categoria mais elevada da carreira.
+
+> Revogado pelo/a Artigo 33.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, Suplemento n.º 1, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

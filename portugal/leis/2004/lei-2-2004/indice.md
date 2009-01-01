@@ -90,7 +90,7 @@
 
 [Artigo 28.º — Salvaguarda de direitos](artigo-0028.md)
 
-[Artigo 29.º — Direito de acesso na carreira](artigo-0029.md)
+[Artigo 29.º — Direito à alteração de posicionamento remuneratório na categoria de origem](artigo-0029.md)
 
 [Artigo 30.º — Efectivação do direito de acesso na carreira](artigo-0030.md)
 
@@ -98,7 +98,7 @@
 
 [Artigo 32.º — Regime de direito privado](artigo-0032.md)
 
-[Artigo 33.º — Apoio judiciário](artigo-0033.md)
+[Artigo 33.º — Apoio](artigo-0033.md)
 
 #### Secção II — Deveres
 
