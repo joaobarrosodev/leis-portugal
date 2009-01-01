@@ -268,6 +268,16 @@
 
 [Artigo 95.º — Cobrança de receitas não liquidadas pela administração tributária](anexo/artigo-0095.md)
 
+### Capítulo VIII — Do procedimento de correcção de erros da administração tributária
+
+> Aditado pelo/a Artigo 112.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
+
+[Artigo 95.º-A — Procedimento de correcção de erros da administração tributária](anexo/artigo-0095-a.md)
+
+[Artigo 95.º-B — Legitimidade, prazo e termos de apresentação do pedido](anexo/artigo-0095-b.md)
+
+[Artigo 95.º-C — Competência](anexo/artigo-0095-c.md)
+
 ## Título III — Do processo judicial tributário
 
 ### Capítulo I — Disposições gerais
@@ -277,6 +287,8 @@
 [Artigo 96.º — Objecto](anexo/artigo-0096.md)
 
 [Artigo 97.º — Processo judicial tributário](anexo/artigo-0097.md)
+
+[Artigo 97.º-A — Valor da causa](anexo/artigo-0097-a.md)
 
 #### Secção II — Das nulidades do processo judicial tributário
 
@@ -525,16 +537,6 @@
 [Artigo 182.º — Impossibilidade da declaração de falência](anexo/artigo-0182.md)
 
 [Artigo 183.º — Garantia. Local da prestação. Levantamento](anexo/artigo-0183.md)
-
-[Artigo 183.º-A — Caducidade da garantia](anexo/artigo-0183-a.md)
-
-[Artigo 184.º — Registo das execuções fiscais](anexo/artigo-0184.md)
-
-[Artigo 185.º — Formalidades das diligências](anexo/artigo-0185.md)
-
-[Artigo 186.º — Carta precatória extraída de execução](anexo/artigo-0186.md)
-
-[Artigo 187.º — Carta rogatória](anexo/artigo-0187.md)
 
 #### Secção II — Da instauração e citação
 
