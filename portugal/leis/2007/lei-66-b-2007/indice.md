@@ -227,3 +227,5 @@
 [Artigo 88.º — Norma revogatória](artigo-0088.md)
 
 [Artigo 89.º — Entrada em vigor](artigo-0089.md)
+
+[Assinatura](assinatura.md)

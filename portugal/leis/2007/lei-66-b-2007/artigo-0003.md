@@ -8,7 +8,7 @@
 
 4 - No caso dos institutos públicos, a adaptação referida no número anterior é aprovada em regulamento interno homologado pelos membros do Governo referidos no número anterior.
 
-5 - Em caso de relações jurídicas de emprego público constituídas por contrato, a adaptação ao regime previsto na presente lei pode constar de acordo colectivo de trabalho.
+5 - Em caso de relações jurídicas de emprego público constituídas por contrato, a adaptação ao regime previsto na presente lei pode constar de instrumento de regulamentação colectiva de trabalho.
 
 6 - As adaptações ao SIADAP previstas nos números anteriores são feitas respeitando o disposto na presente lei em matéria de:
 
@@ -17,3 +17,5 @@ a) Princípios, objectivos e subsistemas do SIADAP;
 b) Avaliação do desempenho baseada na confrontação entre objectivos fixados e resultados obtidos e, no caso de dirigentes e trabalhadores, também as competências demonstradas e a desenvolver;
 
 c) Diferenciação de desempenhos, respeitando o número mínimo de menções de avaliação e o valor das percentagens máximas previstos na presente lei.
+
+> Alterado pelo/a Artigo 34.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01, produz efeitos a partir de 2009-01-01
