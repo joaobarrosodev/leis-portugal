@@ -4,4 +4,6 @@
 
 2 - O presente capítulo não é aplicável ao empregador de serviço doméstico.
 
-3 - Os serviços da administração central, regional e local e os institutos públicos com trabalhadores ao seu serviço em regime jurídico de contrato de trabalho são abrangidos pelo disposto no presente capítulo apenas em relação a esses trabalhadores.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 59/2008 - Diário da República n.º 176/2008, Série I de 2008-09-11](https://diariodarepublica.pt/dr/detalhe/lei/59-2008-453975), em vigor a partir de 2009-01-01
