@@ -24,4 +24,6 @@ b) Carreira de investigação e fiscalização;
 
 c) Carreira de vigilância e segurança.
 
-3 - A carreira de apoio à investigação e fiscalização tem a natureza de carreira de regime especial do SEF.
+3 - (Revogado).
+
+> Alterado pelo/a MAPA I do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01
