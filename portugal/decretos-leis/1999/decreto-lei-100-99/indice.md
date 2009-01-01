@@ -282,6 +282,8 @@
 
 [Artigo 101.º — Regresso da situação de licença sem vencimento de longa duração, da licença para acompanhamento do cônjuge colocado no estrangeiro e da licença para o exercício de funções em organismos internacionais](artigo-0101.md)
 
+[Artigo 101.º-A — Licença especial para desempenho de funções em associação sindical](artigo-0101-a.md)
+
 [Artigo 102.º — Situações de licença ilimitada existentes à data da entrada em vigor deste diploma](artigo-0102.md)
 
 [Artigo 103.º — Situações de exercício de funções em organismos internacionais existentes à data da entrada em vigor deste diploma](artigo-0103.md)
