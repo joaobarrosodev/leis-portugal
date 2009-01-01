@@ -24,9 +24,11 @@
 
 [Artigo 11.º — Apensação de execuções](artigo-0011.md)
 
+[Artigo 12.º — Patrocínio judiciário](artigo-0012.md)
+
 [Artigo 13.º — Pagamento em prestações](artigo-0013.md)
 
-[Artigo 12.º — Patrocínio judiciário](artigo-0012.md)
+[Artigo 13.º-A — Pagamentos por conta](artigo-0013-a.md)
 
 [Artigo 14.º — Caução](artigo-0014.md)
 
@@ -39,3 +41,5 @@
 [Artigo 18.º — Normas de execução](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
