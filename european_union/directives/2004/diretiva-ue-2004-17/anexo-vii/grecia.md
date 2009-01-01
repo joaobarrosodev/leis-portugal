@@ -1,3 +1,3 @@
 ### Grécia
 
-— «Ελληνικά Πετρέλαια Α.Ε.», em conformidade com a lei n.º 2593/98 relativa à reorganização da Δ.Ε.Π. Α.Ε. e das suas filiais, o seu estatuto e outras disposições.
+— «Ελληνικά Πετρέλαια Α.Ε.», nos termos da lei n.º 2593/98 για την αναδιοργάνωση της Δ.Ε.Π. Α.Ε. και των θυγατρικών της εταιρειών, το καταστατικό αυτής και άλλες διατάξεις.

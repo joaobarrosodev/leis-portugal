@@ -1,6 +1,6 @@
 ### Espanha
 
-— Ente público Gestor de Infraestructuras Ferroviarias (GIF)
+— Ente público Administración de Infraestructuras Ferroviarias (ADIF).
 
 — Red Nacional de los Ferrocarriles Españoles (RENFE).
 
@@ -10,6 +10,10 @@
 
 — Eusko Trenbideak (Bilbao).
 
-— Ferrocarriles de la Generalitat Valenciana. (FGV).
+— Ferrocarrils de la Generalitat Valenciana. (FGV).
 
-— Ferrocarriles de Mallorca.
+— Serveis Ferroviaris de Mallorca (Ferrocarriles de Mallorca).
+
+— Ferrocarril de Soller
+
+— Funicular de Bulnes

@@ -16,4 +16,6 @@
 
 — Société régionale du Port de Bruxelles/Gewestelijk Vennootschap van de Haven van Brussel
 
-— Zeekanaal en Watergebonden Grondbeheer Vlaanderen
+— Waterwegen en Zeekanaal
+
+— De Scheepvaart

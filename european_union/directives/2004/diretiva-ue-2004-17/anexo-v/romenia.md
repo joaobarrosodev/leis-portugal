@@ -1,5 +1,5 @@
 ### Roménia
 
-— SC Transport cu Metroul București «METROREX» SA,
+— S.C. de Transport cu Metroul București — «Metrorex» SA
 
-— Regii autonome locale de transport urban de călători (operadores locais independentes no domínio do transporte urbano de passageiros)
+— Regii Autonome Locale de Transport Urban de Călători

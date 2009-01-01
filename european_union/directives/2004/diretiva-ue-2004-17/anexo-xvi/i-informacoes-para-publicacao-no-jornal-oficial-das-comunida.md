@@ -1,4 +1,4 @@
-### I. Informações para publicação no Jornal Oficial das Comunidades Europeias ([^39^](http://publications.europa.eu/resource/cellar/db21fc93-a36f-4a7b-8f16-3509fd33ac9b.0017.03/DOC_1#E0040))
+### I. Informações para publicação no Jornal Oficial das Comunidades Europeias ([^39^](http://publications.europa.eu/resource/cellar/d04f6d5c-293f-4829-9ef2-1dd1f24d3ba4.0018.03/DOC_1#E0040))
 
 1. Designação e endereço da entidade adjudicante.
 

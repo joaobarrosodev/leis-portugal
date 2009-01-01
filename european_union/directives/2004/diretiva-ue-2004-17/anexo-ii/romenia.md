@@ -1,41 +1,61 @@
 ### Roménia
 
-— «Societatea Comercială de Producere a Energiei Electrice Hidroelectrica — SA București»
+— Societatea Comercială de Producere a Energiei Electrice Hidroelectrica-SA București
 
-— «Societatea Națională Nuclearelectrica — SA»
+— Societatea Națională «Nuclearelectrica» SA
 
-— «Societatea Comercială de Producere a Energiei Electrice și Termice Termoelectrica SA»
+— Societatea Comercială de Producere a Energiei Electrice și Termice Termoelectrica SA
 
-— «S.C. Electrocentrale Deva SA»
+— S. C. Electrocentrale Deva S.A.
 
-— «S.C. Electrocentrale București SA»
+— S.C. Electrocentrale București S.A.
 
-— «S.C. Electrocentrale Galați SA»
+— SC Electrocentrale Galați SA
 
-— «S.C. Electrocentrale Termoelectrica SA»
+— S.C. Electrocentrale Termoelectrica SA
 
-— «Societatea Comercială Complexul Energetic Rovinari»
+— SC Complexul Energetic Craiova SA
 
-— «Societatea Comercială Complexul Energetic Turceni»
+— SC Complexul Energetic Rovinari SA
 
-— «Societatea Comercială Complexul Energetic Craiova»
+— SC Complexul Energetic Turceni SA
 
-— «Compania Națională de Transport a Energiei Electrice Transelectrica — SA București»
+— Compania Națională de Transport a Energiei Electrice Transelectrica SA București
 
-— «Societatea Comercială de Distribuție și Furnizare a Energiei Electrice Electrica — SA București»:
+— Societatea Comercială Electrica SA, București
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica BANAT» SA
+— S.C. Filiala de Distribuție a Energiei Electrice
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica DOBROGEA» SA
+— «Electrica Distribuție Muntenia Nord» S.A
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica MOLDOVA» SA
+— S.C. Filiala de Furnizare a Energiei Electrice
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica MUNTENIA SUD» SA
+— «Electrica Furnizare Muntenia Nord» S.A
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica MUNTENIA NORD» SA
+— S.C. Filiala de Distribuție și Furnizare a Energiei Electrice Electrica Muntenia Sud
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica OLTENIA» SA
+— S.C. Filiala de Distribuție a Energiei Electrice
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica TRANSILVANIA SUD» SA
+— «Electrica Distribuție Transilvania Sud» S.A
 
-— S.C. Filiala de Distribuție și Furnizare a energiei electrice «Electrica TRANSILVANIA NORD»«SA»
+— S.C. Filiala de Furnizare a Energiei Electrice
+
+— «Electrica Furnizare Transilvania Sud» S.A
+
+— S.C. Filiala de Distribuție a Energiei Electrice
+
+— «Electrica Distribuție Transilvania Nord» S.A
+
+— S.C. Filiala de Furnizare a Energiei Electrice
+
+— «Electrica Furnizare Transilvania Nord» S.A
+
+— Enel Energie
+
+— Enel Distribuție Banat
+
+— Enel Distribuție Dobrogea
+
+— E.ON Moldova SA
+
+— CEZ Distribuție

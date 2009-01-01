@@ -16,7 +16,7 @@
 
 — España Canadá resources Inc.
 
-— Fugro - Geoteam, S.A.
+— Fugro — Geoteam, S.A.
 
 — Galioil, S.A.
 
@@ -26,7 +26,7 @@
 
 — Medusa oil Ltd.
 
-— Muphy Spain oil company
+— Murphy Spain oil company
 
 — Onempm España, S.A.
 
@@ -46,4 +46,4 @@
 
 — YCI España, L.C.
 
-— Otras entidades que operan en virtud de la Ley 34/1998, de 7 de octubre, del Sector de hidrocarburos y su normativa de desarrollo.
+— Outras entidades que operam em virtude da «Ley 34/1998, de 7 de octubre, del Sector de hidrocarburos» e respectiva legislação de execução.

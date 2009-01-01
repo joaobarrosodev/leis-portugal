@@ -1,30 +1,24 @@
 ### Roménia
 
-— Compania Națională «Aeroportul Internațional Henri Coandă București» — SA
+— Compania Națională «Aeroporturi București» SA
 
-— Societatea Națională «Aeroportul Internațional București — Băneasa» — SA
+— Societatea Națională «Aeroportul Internațional Mihail Kogălniceanu-Constanța»
 
-— Societatea Națională «Aeroportul Internațional Constanța» — SA
+— Societatea Națională «Aeroportul Internațional Timișoara-Traian Vuia»-SA
 
-— Societatea Națională «Aeroportul Internațional Timișoara — Traian Vuia» — SA
+— Regia Autonomă «Administrația Română a Serviciilor de Trafic Aerian ROMAT SA»
 
-— Regia Autonomă «Administrația Română a Serviciilor de Trafic Aerian — ROMATSA»
+— Aeroporturile aflate în subordinea Consiliilor Locale
 
-— Regia Autonomă «Autoritatea Aeronautică Civilă Română»
-
-— Aeroporturile aflate în subordinea consiliilor locale:
-
-— Regia Autonomă Aeroportul Arad
+— SC Aeroportul Arad SA
 
 — Regia Autonomă Aeroportul Bacău
 
 — Regia Autonomă Aeroportul Baia Mare
 
-— Regia Autonomă Aeroportul Caransebeș
+— Regia Autonomă Aeroportul Cluj Napoca
 
-— Regia Autonomă Aeroportul Cluj-Napoca
-
-— Regia Autonomă Aeroportul Craiova
+— Regia Autonomă Aeroportul Internațional Craiova
 
 — Regia Autonomă Aeroportul Iași
 
@@ -39,3 +33,5 @@
 — Regia Autonomă Aeroportul Târgu Mureș
 
 — Regia Autonomă Aeroportul Tulcea
+
+— Regia Autonomă Aeroportul Caransebeș

@@ -1,5 +1,7 @@
 ### Bélgica
 
-— DistrigazDistrigaz / NV Distrigaz.
+— Distrigaz
 
-— Comunas e intercomunais, neste sector das respectivas actividades.
+— Comunas e intercomunais, neste sector das respectivas actividades
+
+— Fluxys

@@ -1,3 +1,3 @@
-### FINLÂNDIA
+### Finlândia
 
-—
+Itella Oyj

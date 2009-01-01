@@ -12,7 +12,7 @@
 
 — Regasificadora del Noroeste, S.A.
 
-— Sociedad de Gas de Euskadi, S.A
+— Sociedad de Gas de Euskadi, S.A.
 
 — Transportista Regional de Gas, S.A.
 
@@ -22,7 +22,7 @@
 
 — Compañía Española de Gas, S.A.
 
-— Distribución y Comercialización de Gas de Extramadura, S.A.
+— Distribución y Comercialización de Gas de Extremadura, S.A.
 
 — Distribuidora Regional de Gas, S.A.
 
@@ -36,7 +36,7 @@
 
 — Gas Asturias, S.A.
 
-— Gas Castilla – La Mancha, S.A.
+— Gas Castilla — La Mancha, S.A.
 
 — Gas Directo, S.A.
 

@@ -1,9 +1,9 @@
 ### Roménia
 
-— «Societatea Națională de Transport Gaze Naturale Transgaz — SA Mediaș».
+— «Societatea Națională de Transport Gaze Naturale Transgaz — SA Mediaș»
 
-— «Societatea Națională de Distribuție a Gazelor Naturale — Distrigaz Sud — SA București».
+— SC Distrigaz Sud SA
 
-— «Societatea Națională de Distribuție a Gazelor Naturale — Distrigaz Nord — SA București».
+— E. ON Gaz România SA
 
-— «Societăți de distribuție locală (Empresas locales de distribución).»
+— E.ON Gaz Distribuție SA — Societăți de distribuție locală

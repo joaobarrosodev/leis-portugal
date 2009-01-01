@@ -1,3 +1,3 @@
 ### Finlândia
 
-— Aeroportos geridos peloIlmailulaitos/Luftfartsverket, por uma comuna ou por uma empresa pública nos termos dailmailulain/luftfartslagen (281/1995).
+Aeroportos geridos pelo «Ilmailulaitos Finavia/Luftfartsverket Finavia», ou por uma comuna ou por uma empresa pública nos termos da ilmailulaki/luftfartslagen (1242/2005) e laki Ilmailulaitoksesta/lag om Luftfartsverket (1245/2005).

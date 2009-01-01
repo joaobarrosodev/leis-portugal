@@ -1,13 +1,15 @@
 ### Bélgica
 
-— Belgocontrol
-
 — Brussels International Airport Company
 
-— Luchthaven van Deurne
+— Belgocontrol
 
-— Luchthaven van Oostende
+— Luchthaven Antwerpen
 
-— SA Brussels South Charleroi Airport
+— Internationale Luchthaven Oostende-Brugge
 
-— SA Société de Développement et de Promotion de l'Aéroport de Bierset
+— Société Wallonne des Aéroports
+
+— Brussels South Charleroi Airport
+
+— Liège Airport

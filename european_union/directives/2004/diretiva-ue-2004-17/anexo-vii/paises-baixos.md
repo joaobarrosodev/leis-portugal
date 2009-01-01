@@ -1,3 +1,3 @@
 ### Países Baixos
 
-— Entidades criadas nos termos da Mijnbouwwet (per 1 januari 2003)
+— Entidades criadas nos termos da Mijnbouwwet (1 de Janeiro de 2003)

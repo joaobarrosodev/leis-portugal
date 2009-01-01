@@ -12,6 +12,4 @@
 
 — Compania Națională «Administrația Porturilor Dunării Fluviale» SA
 
-— Agenția Română de Intervenții și Salvare Navală — ARISN
-
 — Porturile: Sulina, Brăila, Zimnicea și Turnul-Măgurele

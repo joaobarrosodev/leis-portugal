@@ -1,16 +1,14 @@
 ### Bulgária
 
-— Главна дирекция «Гражданска въздухоплавателна администрация“ (Direcção-Geral ”Administração da Aviação Civil»)
+Главна дирекция «Гражданска въздухоплавателна администрация»
 
-— ДП «Ръководство на въздушното движение»
+ДП «Ръководство на въздушното движение»
 
-— Летищни оператори на граждански летища за обществено ползване, определени от Министерския съвет в съответствие с чл.43, ал.3 на Закона на гражданското въздухоплаване (обн., ДВ, бр.94/1.12.1972) (Operadores aeroportuários de aeroportos civis para utilização pública, tal como definidos pelo Conselho de Ministros em conformidade com o n.º 3 do artigo 43.º da Lei relativa à aviação civil (publicada na Gazeta Oficial n.º 94 de 1.12.1972)
+Operadores aeroportuários de aeroportos civis para o público estabelecidos pelo Conselho de Ministros nos termos do artigo 43(3) do Закона на гражданското въздухоплаване (обн., ДВ, бр.94/1.12.1972):
 
 — «Летище София» ЕАД
 
-— «Летище Варна» ЕАД
-
-— «Летище Бургас» ЕАД
+— «Фрапорт Туин Стар Еърпорт Мениджмънт» АД
 
 — «Летище Пловдив» ЕАД
 

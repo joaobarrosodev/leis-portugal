@@ -1,3 +1,3 @@
-### DINAMARCA
+### Dinamarca
 
-Post Danmark, jf. lov nr. 569 om Post Danmark A/S af 6. juni 2002.
+— Post Danmark, jf. lovbekendtgørelse nr. 409 on Post Danmark A/S af 6. juni 2002

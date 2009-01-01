@@ -1,7 +1,15 @@
 ### Espanha
 
-— Mancomunidad de Canales de Taibilla.
+— Mancomunidad de Canales de Taibilla
 
-— Outras entidades públicas integradas ou dependentes das Comunidades Autónomas e das Corporações locais que actuam no âmbito da distribuição de água potável.
+— Aigües de Barcelona S.A., y sociedades filiales
 
-— Outras entidades privadas a quem tenham sido concedidos direitos especiais ou exclusivos pelas Corporações locais no âmbito da distribuição de água potável.
+— Canal de Isabel II
+
+— Agencia Andaluza del Agua
+
+— Agencia Balear de Agua y de la Calidad Ambiental
+
+— Outras entidades públicas que fazem parte de ou dependem das «Comunidades Autónomas» e das «Corporaciones locales» e que são activas no domínio da distribuição da água potável.
+
+— Outras entidades privadas que gozam de direitos especiais ou exclusivos concedidos pelas «Corporaciones locales» no domínio da distribuição da água potável.

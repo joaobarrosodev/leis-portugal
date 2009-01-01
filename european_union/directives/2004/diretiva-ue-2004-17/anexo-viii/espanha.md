@@ -24,9 +24,9 @@
 
 — Carbones San Isidro y María, S.A.
 
-— Carbonifera del Narcea, S.A.
+— Carbonífera del Narcea, S.A.
 
-— Compañia Minera Jove, S.A.
+— Compañía Minera Jove, S.A.
 
 — Compañía General Minera de Teruel, S.A.
 
@@ -38,7 +38,7 @@
 
 — Endesa, S.A.
 
-— Gonzalez y Diez, S.A.
+— González y Díez, S.A.
 
 — Hijos de Baldomero García, S.A.
 
@@ -102,4 +102,4 @@
 
 — Virgilio Riesco, S.A.
 
-— Otras entidades que operan en virtud de la Ley 22/1973, de 21 de julio, de Minas y su normativa de desarrollo.
+— Outras entidades que operam nos termos da «Ley 22/1973, de 21 de julio, de Minas» e sua legislação de execução.

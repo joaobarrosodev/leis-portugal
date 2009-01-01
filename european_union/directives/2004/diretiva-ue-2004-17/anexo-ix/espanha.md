@@ -4,7 +4,7 @@
 
 — Autoridad Portuaria de Alicante
 
-— Autoridad Portuaria de Almería – Motril
+— Autoridad Portuaria de Almería — Motril
 
 — Autoridad Portuaria de Avilés
 
@@ -24,7 +24,7 @@
 
 — Autoridad Portuaria de Ceuta
 
-— Autoridad Portuaria de Ferrol - San Cibrao
+— Autoridad Portuaria de Ferrol — San Cibrao
 
 — Autoridad Portuaria de Gijón
 
@@ -54,4 +54,4 @@
 
 — Autoridad Portuaria de Villagarcía de Arousa
 
-— Otras entidades Portuarias de las Comunidades Autónomas de Andalucía, Asturias, Baleares, Canarias, Cantabria, Cataluña, Galicia, Murcia, País Vasco y Valencia.
+— Outras autoridades portuárias das «Comunidades Autónomas» de Andalucía, Asturias, Baleares, Canarias, Cantabria, Cataluña, Galicia, Murcia, País Vasco y Valencia.

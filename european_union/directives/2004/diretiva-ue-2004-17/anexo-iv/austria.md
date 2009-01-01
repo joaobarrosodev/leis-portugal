@@ -1,7 +1,7 @@
 ### Áustria
 
-— Österreichische Bundesbahnen,
+— Österreichische Bundesbahn.
 
-— Schieneninfrastrukturfinanzierungs-Gesellschaft mbH
+— Schieneninfrastrukturfinanzierungs-Gesellschaft mbH, bem como
 
-— Entidades competentes para a prestação de serviços de transportes nos termos da Eisenbahngesetz, BGBl. Nr. 60/1957, na versão em vigor.
+— Entidades competentes para a prestação de serviços de transportes nos termos da Eisenbahngesetz, BGBl. Nr. 60/1957, na versão alterada.

@@ -1,7 +1,9 @@
 ### Dinamarca
 
-— Danske Statsbaner
+— DSB
 
-— Entidades prestadoras de serviços de transportes em autocarros (serviços regulares) com base numa autorização concedida nos termos da lovbekendtgørelse nr. 738 de 22 de Dezembro de 1999 om buskørsel.
+— DSB S-tog A/S
 
-— Ørestadsselskabet I/S
+— Entidades prestadoras de serviços de transportes em autocarros (serviços regulares) com base numa autorização concedida nos termos da lov om buskørsel, jf. lovbekendtgørelse n.º 107 de 19 de Fevereiro de 2003.
+
+— Metroselskabet I/S

@@ -1,7 +1,7 @@
 ### Dinamarca
 
-— Danske Statsbaner
+— DSB
 
-— Entidades instituídas nos termos da lei n.º 1317 de 20 de Dezembro de 2000 om amtskommunernes overtagelse af de statslige ejerandele i privatbanerne.
+— DSB S-tog A/S
 
-— Ørestadsselskabet I/S
+— Metroselskabet I/S

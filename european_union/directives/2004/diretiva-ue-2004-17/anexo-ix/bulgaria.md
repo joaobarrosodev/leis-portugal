@@ -1,8 +1,8 @@
 ### Bulgária
 
-— ДП «Пристанищна инфраструктура»
+ДП «Пристанищна инфраструктура»
 
-— Лицата, които по силата на специални или изключителни права осъществяват експлоатация на цяло или част от пристанище за обществен транспорт с национално значение, посочено в Приложение № 1 към чл.103а на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/11.02.2000) (Entidades que, com base em direitos especiais ou exclusivos, asseguram a exploração de portos ou de partes desses portos para transporte público de importância nacional, enumeradas no Anexo 1 do artigo 103a da Lei relativa ao espaço marítimo, às águas interiores e aos portos da República da Bulgária (publicada na Gazeta Oficial n.º 12 de 11.02.2000)
+Entidades que, com base em direitos especiais ou exclusivos, asseguram a exploração de portos ou de partes desses portos para transporte público de importância nacional, enumeradas no Anexo 1 do artigo 103a da Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/11.2.2000):
 
 — «Пристанище Варна» ЕАД
 
@@ -18,7 +18,11 @@
 
 — «Пристанище Видин» ЕООД
 
-— Лицата, които по силата на специални или изключителни права осъществяват експлоатация на цяло или част от пристанище за обществен транспорт с национално значение, посочено в Приложение № 2 към чл.103а на Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/11.02.2000) (Entidades que, com base em direitos especiais ou exclusivos, asseguram a exploração de portos ou de partes desses portos para transporte público de importância regional, enumeradas no Anexo 2 do artigo 103a da Lei relativa ao espaço marítimo, às águas interiores e aos portos da República da Bulgária (publicada na Gazeta Oficial n.º 12 de 11.02.2000)
+— «Драгажен флот — Истър» АД
+
+— «Дунавски индустриален парк» АД
+
+Entidades que, com base em direitos especiais ou exclusivos, asseguram a exploração de portos ou de partes desses portos para transporte público de importância nacional, enumeradas no Anexo 2 do artigo 103a da Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/11.2.2000):
 
 — «Фиш Порт» АД
 
@@ -44,7 +48,7 @@
 
 — «Дунавски драгажен флот» — АД
 
-— «Свилоза» АД
+— «Нарен» ООД
 
 — «ТЕЦ Свилоза» АД
 
@@ -56,7 +60,7 @@
 
 — «Дунавски драгажен флот Дуним» АД
 
-— «Екопетролиум» ООД
+— «ОМВ България» ЕООД
 
 — СО МАТ АД — клон Видин
 
@@ -65,3 +69,7 @@
 — «Дунавски драгажен флот Видин»
 
 — «Дунав турс» АД
+
+— «Меком» ООД
+
+— «Дубъл Ве Ко» ЕООД

@@ -1,5 +1,5 @@
 ### Roménia
 
-— «Societatea Națională a Petrolului Petrom SA București»,
+— Societatea Națională «Romgaz» S.A. Mediaș
 
-— «Societatea Națională Romgaz SA Mediaș».
+— S.C. PETROM S.A

@@ -1,3 +1,3 @@
 ### Alemanha
 
-— Empresas criadas nos termos da Bundesberggesetz vom 13. August 1980.
+— Empresas nos termos da Bundesberggesetz de 13 de Agosto de 1980, na sua versão de 9 de Dezembro de 2006.

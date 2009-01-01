@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Contratos adjudicados a uma empresa associada, a uma empresa comum ou a uma entidade adjudicante que integre uma empresa comum
 
-1. Para efeitos do presente artigo, entende-se por «empresa associada» qualquer empresa cujas contas anuais sejam consolidadas com as da entidade adjudicante nos termos da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 2, alínea g), do artigo 44.º do Tratado e relativa às contas consolidadas ([^27^](http://publications.europa.eu/resource/cellar/db21fc93-a36f-4a7b-8f16-3509fd33ac9b.0017.03/DOC_1#E0027)) ([^28^](http://publications.europa.eu/resource/cellar/db21fc93-a36f-4a7b-8f16-3509fd33ac9b.0017.03/DOC_1#E0028)), ou, no caso de entidades não abrangidas por esta directiva, qualquer empresa sobre a qual a entidade adjudicante possa exercer, directa ou indirectamente, uma influência dominante, na acepção da alínea b) do n.º 1 do artigo 2.º, ou que possa exercer uma influência dominante sobre a entidade adjudicante, ou ainda que, como a entidade adjudicante, esteja sujeita à influência dominante de uma outra empresa por motivos de propriedade, participação financeira ou regras que lhe sejam aplicáveis.
+1. Para efeitos do presente artigo, entende-se por «empresa associada» qualquer empresa cujas contas anuais sejam consolidadas com as da entidade adjudicante nos termos da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada no n.º 2, alínea g), do artigo 44.º do Tratado e relativa às contas consolidadas ([^27^](http://publications.europa.eu/resource/cellar/d04f6d5c-293f-4829-9ef2-1dd1f24d3ba4.0018.03/DOC_1#E0027)) ([^28^](http://publications.europa.eu/resource/cellar/d04f6d5c-293f-4829-9ef2-1dd1f24d3ba4.0018.03/DOC_1#E0028)), ou, no caso de entidades não abrangidas por esta directiva, qualquer empresa sobre a qual a entidade adjudicante possa exercer, directa ou indirectamente, uma influência dominante, na acepção da alínea b) do n.º 1 do artigo 2.º, ou que possa exercer uma influência dominante sobre a entidade adjudicante, ou ainda que, como a entidade adjudicante, esteja sujeita à influência dominante de uma outra empresa por motivos de propriedade, participação financeira ou regras que lhe sejam aplicáveis.
 
 2. Na condição de as condições previstas no n.º 3 estarem preenchidas, a presente directiva não é aplicável aos contratos celebrados:
 
@@ -10,11 +10,11 @@ b) Por uma empresa comum constituída exclusivamente por diversas entidades adju
 
 3. O n.º 2 é aplicável:
 
-a) A contratos de serviços, desde que pelo menos 80% da média do volume de negócios da empresa associada, em matéria de serviços, nos últimos três anos, provenha da prestação desses serviços às empresas às quais se encontra associada;
+a) A contratos de serviços, desde que pelo menos 80 % da média do volume de negócios da empresa associada, em matéria de serviços, nos últimos três anos, provenha da prestação desses serviços às empresas às quais se encontra associada;
 
-b) A contratos de fornecimento, desde que pelo menos 80% da média do volume de negócios da empresa associada, em matéria de fornecimentos, nos últimos três anos, provenha da prestação desses fornecimentos às empresas às quais se encontra associada;
+b) A contratos de fornecimento, desde que pelo menos 80 % da média do volume de negócios da empresa associada, em matéria de fornecimentos, nos últimos três anos, provenha da prestação desses fornecimentos às empresas às quais se encontra associada;
 
-c) A contratos de empreitada de obras, desde que pelo menos 80% da média do volume de negócios da empresa associada, em matéria de obras, nos últimos três anos, provenha da realização dessas obras às empresas às quais se encontra associada.
+c) A contratos de empreitada de obras, desde que pelo menos 80 % da média do volume de negócios da empresa associada, em matéria de obras, nos últimos três anos, provenha da realização dessas obras às empresas às quais se encontra associada.
 
 Se, em função da data de criação ou de início de actividade da empresa associada, o volume de negócios relativo aos três últimos anos não estiver disponível, bastará que a empresa mostre que o volume de negócios referido nas alíneas a), b) ou c) é credível, nomeadamente através de projecções de actividades.
 
