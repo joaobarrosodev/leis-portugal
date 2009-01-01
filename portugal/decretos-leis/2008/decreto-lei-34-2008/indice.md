@@ -176,8 +176,6 @@
 
 ## Título IV — Disposições finais
 
-[Artigo 37.º — Prescrição](anexo-iii/artigo-0037.md)
-
 [Artigo 38.º — Responsabilidade do Estado por custas](anexo-iii/artigo-0038.md)
 
 [Artigo 39.º — Destino das custas processuais](anexo-iii/artigo-0039.md)

@@ -60,7 +60,7 @@ r) Nas execuções fiscais que sejam da competência dos tribunais tributários 
 
 4 - É também convertido o valor de taxa de justiça efectivamente pago em excesso, quando o juiz venha a fixar como valor da acção um valor inferior ao indicado pelas partes.
 
-5 - É ainda convertido um terço do valor pago a título de taxa de justiça, quando a parte entregue em juízo todas as peças processuais pelos meios electrónicos disponíveis, nos termos definidos em portaria do membro do Governo responsável pela área da justiça, sem prejuízo do disposto no n.º 3 do artigo 6.º
+5 - Nos processos em que o recurso aos meios electrónicos não seja obrigatório, é ainda convertido um terço do valor pago a título de taxa de justiça, quando a parte entregue em juízo todas as peças processuais pelos meios electrónicos disponíveis, sem prejuízo do disposto no n.º 3 do artigo 6.º
 
 6 - O valor convertido que exceda os montantes já apurados a título de encargos mantém-se como crédito na conta de custas, sendo devolvido à parte que o prestou, depois do trânsito em julgado e de saldadas todas as suas dívidas ao processo, se não for entretanto destinado ao pagamento de encargos ou custas de parte.
 
@@ -75,3 +75,5 @@ b) Os valores devidos a título de encargos acrescidos de 50 % do valor devido p
 9 - Os reembolsos devidos nos termos deste artigo são feitos pelo Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P.
 
 10 - Por portaria do membro do Governo responsável pela área da justiça, podem ser previstos mecanismos alternativos de implementação de benefícios ou imposição de sanções relativos às custas processuais, no que respeita à utilização de meios electrónicos e no recurso a instrumentos alternativos de resolução de litígios.
+
+> Alterado pelo/a Artigo 156.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
