@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1985-10-25 | Regulamento (CEE) nº 2967/85 da Comissão, de 24 de Outubro de 1985 |
+| 2009-01-01 | leis-portugal (ato por identificar) |
