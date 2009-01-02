@@ -31,3 +31,5 @@ g) Quando se trate de recurso de decisão proferida por si, ou com a sua interve
 8 - As actas das reuniões da mesa, depois de devidamente aprovadas por esta e assinadas pelo secretário-geral da Misericórdia de Lisboa, fazem prova plena dos factos nelas relatados, devendo ser facultadas aos interessados as certidões que estes legitimamente requererem.
 
 9 - A mesa definirá, em regimento próprio, as regras necessárias à execução do disposto no presente artigo, bem como outras que se mostrem convenientes ao seu bom funcionamento.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

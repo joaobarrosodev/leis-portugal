@@ -33,3 +33,5 @@ f) Assegura a obtenção dos meios humanos, materiais e financeiros necessários
 g) Assegura, nos termos do artigo 3.º, a gestão do seu património imobiliário e aplicará as suas disponibilidades financeiras do modo mais adequado à obtenção das receitas necessárias à prossecução dos seus fins, sempre sem prejuízo do respeito pelas obrigações assumidas e que impendam sobre os respectivos bens;
 
 h) Assegura, nos termos do artigo 3.º, como meio de obtenção de receitas, e sem prejuízo da parte que nestas a lei destinar a outras instituições ou entidades, a exploração de lotarias e de totobola e totoloto, em regime de exclusivo para todo o território nacional, podendo, de igual modo, explorar quaisquer jogos autorizados ou concedidos nos termos da lei.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

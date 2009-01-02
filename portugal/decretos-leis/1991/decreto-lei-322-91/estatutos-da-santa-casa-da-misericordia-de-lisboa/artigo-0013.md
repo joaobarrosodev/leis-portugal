@@ -15,3 +15,5 @@
 7 - O mandato referido no número anterior pode, ainda, cessar a todo o tempo por requerimento apresentado pelo interessado com a antecedência mínima de 60 dias ou por despacho da entidade nomeante fundamentado, nomeadamente, na não realização dos objectivos previstos, na não prestação de informações essenciais ao exercício da tutela ou na sequência de actuações culposas ou gravemente negligentes que afectem a gestão ou o bom nome da Misericórdia.
 
 8 - Os vencimentos do provedor, do vice-provedor e dos adjuntos são fixados por despacho da tutela, tendo por referência os montantes estabelecidos para os gestores públicos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

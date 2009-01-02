@@ -31,3 +31,5 @@ n) Exercer os demais poderes que lhe forem atribuídos pela lei e pelos presente
 2 - Sob proposta do provedor, a mesa pode delegar a competência para a realização de quaisquer dos actos necessários à prossecução das suas atribuições em um ou mais dos seus membros ou nos administradores dos departamentos, consoante as matérias.
 
 3 - No que respeita aos actos de gestão corrente, a mesa pode ainda delegar as competências necessárias à realização de quaisquer das suas atribuições em responsáveis de unidades orgânicas, podendo idêntica faculdade ser adoptada relativamente a outros serviços ou estabelecimentos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

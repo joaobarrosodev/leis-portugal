@@ -7,3 +7,5 @@
 3 - Sobre a assinatura do oficial público deverá ser sempre aposto o selo branco da Misericórdia de Lisboa, sem o que os respectivos documentos não terão a força probatória prevista na lei.
 
 4 - A emissão dos documentos referidos nos números anteriores deve ser efectuada nos prazos legais.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

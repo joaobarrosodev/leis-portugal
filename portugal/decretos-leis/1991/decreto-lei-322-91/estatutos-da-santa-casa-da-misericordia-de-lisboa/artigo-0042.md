@@ -12,4 +12,6 @@
 
 6 - O quadro de pessoal a que se refere o artigo 27.º fica automaticamente alterado, em simultâneo com as transições a efectuar nos termos do presente artigo.
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 469/99 - Diário da República n.º 259/1999, Série I-A de 1999-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/469-1999-693589), em vigor a partir de 1999-12-01

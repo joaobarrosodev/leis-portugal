@@ -9,3 +9,5 @@
 4 - O presidente é substituído, nas suas faltas e impedimentos, pelo vogal que designar ou, na falta de designação, pelo vogal mais antigo.
 
 5 - As reuniões são secretariadas por um funcionário superior do DJ, para o efeito designado pelo presidente, cabendo a este fixar a remuneração pelo desempenho daquelas funções.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

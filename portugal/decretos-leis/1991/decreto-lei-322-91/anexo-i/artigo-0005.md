@@ -55,3 +55,5 @@ g) Mandar processar as autorizações de pagamento até aos limites fixados pela
 h) Autorizar a contratação do pessoal, designadamente em regime de prestação de serviço, de acordo com a dotação do mapa privativo do Departamento, bem como proceder à cessação de contratos;
 
 i) Mandar instaurar processos de inquérito e disciplinares, dentro das competências que não sejam exclusivas da direcção e do presidente.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

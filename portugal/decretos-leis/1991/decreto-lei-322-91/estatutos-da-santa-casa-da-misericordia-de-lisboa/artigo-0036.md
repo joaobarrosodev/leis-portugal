@@ -9,3 +9,5 @@
 4 - A alienação, cessão e oneração dos bens da Misericórdia de Lisboa, bem como a locação dos que lhe pertençam ou de que careça para os seus fins, regem-se pelas normas de direito privado, sem prejuízo do disposto na alínea j) do n.º 1 do artigo 14.º
 
 5 - Para a administração e conservação dos bens do seu património, deverá a Misericórdia de Lisboa proceder à respectiva identificação, registo público e inscrição no cadastro, bem como efectuar os seguros que sejam obrigatórios ou se mostrem convenientes.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

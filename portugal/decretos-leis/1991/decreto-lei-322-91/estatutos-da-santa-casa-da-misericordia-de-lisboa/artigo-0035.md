@@ -9,3 +9,5 @@
 4 - Os orçamentos referidos nos números anteriores serão elaborados segundo um plano de contas adequado aos objectivos da acção da Misericórdia de Lisboa e a uma gestão dos seus serviços.
 
 5 - A mesa da Misericórdia de Lisboa e os departamentos elaborarão, anualmente, o relatório e as contas relativos à execução dos seus orçamentos, de acordo com o plano referido no número anterior, e submetê-los-ão até 31 de Março à aprovação da tutela, juntamente com os pareceres dos órgãos competentes, aplicando-se o disposto na parte final do n.º 3.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

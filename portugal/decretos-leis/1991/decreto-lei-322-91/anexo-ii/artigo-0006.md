@@ -63,3 +63,5 @@ a) Dirigir e fiscalizar os serviços do DJ;
 b) Preparar os assuntos que exijam despacho superior, informando-os devidamente;
 
 c) Autorizar despesas, nos termos e limites que vierem a ser estabelecidos pela direcção.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

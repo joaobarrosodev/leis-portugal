@@ -13,3 +13,5 @@ d) Um representante da Misericórdia de Lisboa, a designar pela respectiva mesa;
 e) Um membro da direcção, ou um seu delegado, sem direito a voto, que exercerá as funções de secretário do júri.
 
 2 - Deste júri não pode fazer parte quem tenha participado em decisão reclamada.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

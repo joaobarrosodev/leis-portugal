@@ -37,3 +37,5 @@ j) Requerer informações e esclarecimentos sobre o curso das actividades da ins
 5 - O presidente pode assistir, a solicitação do provedor, às reuniões da mesa da Misericórdia ou das administrações dos departamentos fazendo-se nelas representar, nos casos de ausência ou impedimentos, por outro membro do conselho.
 
 6 - Os membros do conselho são remunerados pelo exercício das suas funções nos termos estabelecidos pela tutela, e o respectivo mandato tem a duração de três anos, renováveis, podendo, todavia, cessar a todo o tempo, a requerimento do interessado.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

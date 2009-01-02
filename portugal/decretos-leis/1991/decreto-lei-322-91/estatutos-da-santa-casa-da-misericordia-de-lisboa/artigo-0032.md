@@ -19,3 +19,5 @@ g) As dotações, subsídios ou comparticipações que lhe forem atribuídas pel
 h) Quaisquer outras receitas legalmente permitidas.
 
 2 - As receitas são processadas segundo as regras que forem aprovadas pela mesa, de acordo com um plano de contas a aprovar pela tutela, elaborado com base no POC, com as necessárias adaptações às características e actividades da Misericórdia de Lisboa.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

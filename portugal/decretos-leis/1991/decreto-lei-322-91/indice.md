@@ -12,7 +12,11 @@
 
 ## Estatutos da Santa Casa da Misericórdia de Lisboa
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
 
 [Artigo 1.º — Natureza, denominação e regime jurídico](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0001.md)
 
@@ -38,6 +42,8 @@
 
 ### Capítulo II — Dos órgãos
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 [Artigo 12.º — Órgãos da Misericórdia de Lisboa](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0012.md)
 
 [Artigo 13.º — Composição da mesa](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0013.md)
@@ -60,6 +66,8 @@
 
 ### Capítulo III — Irmandade da Misericórdia e de São Roque e departamentos
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 [Artigo 22.º — Irmandade da Misericórdia e de São Roque](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0022.md)
 
 [Artigo 23.º — Departamento de Gestão Imobiliária e Património](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0023.md)
@@ -67,6 +75,8 @@
 [Artigo 24.º — Departamento de Jogos](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0024.md)
 
 ### Capítulo IV — Do pessoal
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
 
 [Artigo 25.º — Regime geral](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0025.md)
 
@@ -84,6 +94,8 @@
 
 ### Capítulo V — Do regime patrimonial e financeiro
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 [Artigo 32.º — Receitas](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0032.md)
 
 [Artigo 33.º — Despesas](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0033.md)
@@ -98,6 +110,8 @@
 
 ### Capítulo VI — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
+
 [Artigo 38.º — Contabilidade](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0038.md)
 
 [Artigo 39.º — Oficial público](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0039.md)
@@ -111,6 +125,8 @@
 [Artigo 43.º — Pessoal docente da Escola Superior de Saúde de Alcoitão](estatutos-da-santa-casa-da-misericordia-de-lisboa/artigo-0043.md)
 
 ## Anexo I — Regulamento do Departamento de Gestão Imobiliária e Património
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
 
 [Artigo 1.º — Denominação, natureza e fins](anexo-i/artigo-0001.md)
 
@@ -131,6 +147,8 @@
 [Artigo 9.º — Gestão patrimonial e financeira](anexo-i/artigo-0009.md)
 
 ## Anexo II — Regulamento do Departamento de Jogos
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
 
 [Artigo 1.º — Denominação, natureza e fins](anexo-ii/artigo-0001.md)
 

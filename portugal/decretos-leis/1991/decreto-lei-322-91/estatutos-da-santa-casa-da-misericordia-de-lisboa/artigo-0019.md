@@ -27,3 +27,5 @@ d) Aprovar o seu regimento.
 3 - O conselho de jogos reúne, ordinariamente, uma vez por trimestre e, extraordinariamente, sempre que o seu presidente, por iniciativa própria ou da maioria dos seus membros, o convoque.
 
 4 - As reuniões do conselho de jogos são presididas pelo provedor, nelas participando, sem direito de voto, os administradores do DJ e, sempre que, por decisão do provedor, a natureza dos assuntos a tratar o justifique, os adjuntos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

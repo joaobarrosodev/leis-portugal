@@ -17,3 +17,5 @@ e) O poder de decidir sobre a utilização e afectação de bens que estejam den
 f) O poder de instaurar pleitos e neles se defender.
 
 3 - A Misericórdia de Lisboa, sempre que por lei expressa lhe for concedido, goza de capacidade para a prática de actos jurídicos de direito público, nomeadamente no que respeita à regulamentação, organização e exploração dos seus serviços e instituições anexas em matérias das suas atribuições e competência.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

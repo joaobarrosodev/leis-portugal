@@ -25,3 +25,5 @@ e) Aprovar o seu Regimento.
 4 - As reuniões do conselho institucional são presididas pelo provedor, podendo nelas participar os adjuntos, os administradores dos departamentos e os dirigentes superiores dos serviços sempre que, por decisão do provedor, os assuntos a tratar o justifiquem, mas só tendo direito a voto os representantes das entidades referidas no n.º 1.
 
 5 - Os membros do conselho institucional, quando em representação de entidades privadas, são remunerados por gratificação a fixar pela mesa, e o respectivo mandato tem a duração de três anos, renováveis, podendo cessar a todo o tempo.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02

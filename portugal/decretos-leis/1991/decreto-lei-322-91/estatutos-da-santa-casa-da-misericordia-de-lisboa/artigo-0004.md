@@ -11,3 +11,5 @@ b) Por motivo de complementaridade de prestações em acções sociais integrada
 c) Por força das relações de interdependência entre o Município de Lisboa e os municípios limítrofes;
 
 d) Por respeito da vontade dos benfeitores.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 235/2008 - Diário da República n.º 234/2008, Série I de 2008-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2008-440779), em vigor a partir de 2009-01-02
