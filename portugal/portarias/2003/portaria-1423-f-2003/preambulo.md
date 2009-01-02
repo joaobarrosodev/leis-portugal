@@ -16,7 +16,9 @@ Manda o Governo, pelos Ministros das Finanças e da Economia, o seguinte:
 
 1.º Os preços de venda ao público da gasolina sem chumbo IO 95, do gasóleo rodoviário e do gasóleo colorido e marcado deixam de estar sujeitos ao regime de preços máximos de venda ao público.
 
-2.º Os operadores ficam obrigados a comunicar à Direcção-Geral de Geologia e Energia (DGGE) semanalmente, até às 12 horas de cada sexta-feira, o preço médio semanal de venda praticado para cada produto, por concelho, por posto e por tipo de posto. Deverão também ser comunicadas à DGGE as vendas anuais desses produtos, por concelho, por posto e por tipo de posto.
+2.º - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 243/2008](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2008-443909), publicado em 2008-12-18.
 
 3.º Caso haja indícios ou suspeita de comportamento anticoncorrencial ou de abuso de poder de mercado por parte dos agentes (revendedores ou distribuidores), a DGGE deverá comunicá-los à Autoridade da Concorrência, fornecendo toda a informação que for solicitada.
 
