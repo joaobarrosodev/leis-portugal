@@ -1,6 +1,6 @@
 ###### Artigo 372.º — (Elaboração e assinatura da sentença)
 
-1 - Concluída a deliberação e votação, o presidente, ou, se este ficar vencido, o juiz mais antigo dos que fizerem vencimento, elaboram a sentença de acordo com as posições que tiverem feito vencimento.
+1 - Concluída a deliberação e votação, o presidente ou, se este ficar vencido, o juiz mais antigo dos que fizerem vencimento, elaboram a sentença de acordo com as posições que tiverem feito vencimento.
 
 2 - Em seguida, a sentença é assinada por todos os juízes e pelos jurados e, se algum dos juízes assinar vencido, declara com precisão os motivos do seu voto.
 
@@ -9,6 +9,8 @@
 4 - A leitura da sentença equivale à sua notificação aos sujeitos processuais que deverem considerar-se presentes na audiência.
 
 5 - Logo após a leitura da sentença, o presidente procede ao seu depósito na secretaria. O secretário apõe a data, subscreve a declaração de depósito e entrega cópia aos sujeitos processuais que o solicitem.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

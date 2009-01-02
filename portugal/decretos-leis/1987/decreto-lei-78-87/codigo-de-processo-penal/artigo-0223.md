@@ -18,6 +18,8 @@ d) Declarar ilegal a prisão e, se for caso disso, ordenar a libertação imedia
 
 5 - Tendo sido ordenadas averiguações, nos termos da alínea b) do número anterior, é o relatório apresentado à secção criminal, a fim de ser tomada a decisão que ao caso couber dentro do prazo de oito dias.
 
-6 - Se o Supremo Tribunal de Justiça julgar a petição de habeas corpus manifestamente infundada, condena o peticionante ao pagamento de uma soma entre seis e 30 UCs.
+6 - Se o Supremo Tribunal de Justiça julgar a petição de habeas corpus manifestamente infundada, condena o peticionante ao pagamento de uma soma entre 6 UC e 30 UC.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

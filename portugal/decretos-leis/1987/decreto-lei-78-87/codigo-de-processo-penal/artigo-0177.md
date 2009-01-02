@@ -14,12 +14,14 @@ c) Flagrante delito pela prática de crime punível com pena de prisão superior
 
 a) Nos casos referidos no n.º 5 do artigo 174.º, entre as 7 e as 21 horas;
 
-b) Nos casos referidos nas alíneas b) e c) do número anterior, entre as 21 e a 7 horas.
+b) Nos casos referidos nas alíneas b) e c) do número anterior, entre as 21 e as 7 horas.
 
 4 - É correspondentemente aplicável o disposto no n.º 6 do artigo 174.º nos casos em que a busca domiciliária for efectuada por órgão de polícia criminal sem consentimento do visado e fora de flagrante delito.
 
 5 - Tratando-se de busca em escritório de advogado ou em consultório médico, ela é, sob pena de nulidade, presidida pessoalmente pelo juiz, o qual avisa previamente o presidente do conselho local da Ordem dos Advogados ou da Ordem dos Médicos, para que o mesmo, ou um seu delegado, possa estar presente.
 
 6 - Tratando-se de busca em estabelecimento oficial de saúde, o aviso a que se refere o número anterior e feito ao presidente do conselho directivo ou de gestão do estabelecimento ou a quem legalmente o substituir.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

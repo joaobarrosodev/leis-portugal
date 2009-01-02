@@ -4,13 +4,15 @@
 
 2 - Compete também ao tribunal singular, em matéria penal, julgar os processos que respeitarem a crimes:
 
-a) Previstos no capítulo II do título V do livro II do Código Penal;
+a) Previstos no capítulo II do título V do livro II do Código Penal; ou
 
 b) Cuja pena máxima, abstractamente aplicável, seja igual ou inferior a cinco anos de prisão.
 
 3 - Compete ainda ao tribunal singular julgar os processos por crimes previstos no artigo 14.º, n.º 2, alínea b), mesmo em caso de concurso de infracções, quando o Ministério Público, na acusação, ou, em requerimento, quando seja superveniente o conhecimento do concurso, entender que não deve ser aplicada, em concreto, pena de prisão superior a cinco anos.
 
 4 - No caso previsto no número anterior, o tribunal não pode aplicar pena de prisão superior a cinco anos.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 

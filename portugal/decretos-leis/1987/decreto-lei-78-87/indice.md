@@ -254,7 +254,7 @@
 
 [Artigo 92.º — (Língua dos actos e nomeação de intérprete)](codigo-de-processo-penal/artigo-0092.md)
 
-[Artigo 93.º — Participação de surdo, deficiente auditivo ou de mudo](codigo-de-processo-penal/artigo-0093.md)
+[Artigo 93.º — Participação de surdo, de deficiente auditivo ou de mudo](codigo-de-processo-penal/artigo-0093.md)
 
 [Artigo 94.º — (Forma escrita dos actos)](codigo-de-processo-penal/artigo-0094.md)
 
@@ -285,6 +285,8 @@
 [Artigo 106.º — (Prazo para termos e mandados)](codigo-de-processo-penal/artigo-0106.md)
 
 [Artigo 107.º — (Renúncia ao decurso e prática de acto fora do prazo)](codigo-de-processo-penal/artigo-0107.md)
+
+[Artigo 107.º-A — Sanção pela prática extemporânea de actos processuais](codigo-de-processo-penal/artigo-0107-a.md)
 
 [Artigo 108.º — (Aceleração de processo atrasado)](codigo-de-processo-penal/artigo-0108.md)
 
@@ -1212,7 +1214,9 @@
 
 [Artigo 486.º — Renovação da instância](codigo-de-processo-penal/artigo-0486.md)
 
-### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção
+### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção ou de permanência na habitação
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 [Artigo 487.º — Conteúdo da decisão e início do cumprimento](codigo-de-processo-penal/artigo-0487.md)
 
@@ -1238,7 +1242,9 @@
 
 [Artigo 495.º — Falta de cumprimento das condições de suspensão](codigo-de-processo-penal/artigo-0495.md)
 
-### Capítulo III — Da execução da prisão por dias livres e em regime de semidetenção ou de permanência na habitação
+### Capítulo III — Da execução da prestação de trabalho a favor da comunidade e da admoestação
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
@@ -1306,11 +1312,11 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
-[Artigo 513.º — (Responsabilidade do arguido por imposto de justiça)](codigo-de-processo-penal/artigo-0513.md)
+[Artigo 513.º — Responsabilidade do arguido por custas](codigo-de-processo-penal/artigo-0513.md)
 
 [Artigo 514.º — Responsabilidade do arguido por encargos](codigo-de-processo-penal/artigo-0514.md)
 
-[Artigo 515.º — (Responsabilidade do assistente por imposto de justiça)](codigo-de-processo-penal/artigo-0515.md)
+[Artigo 515.º — Responsabilidade do assistente por custas](codigo-de-processo-penal/artigo-0515.md)
 
 [Artigo 516.º — (Arquivamento ou suspensão do processo)](codigo-de-processo-penal/artigo-0516.md)
 
@@ -1320,12 +1326,12 @@
 
 [Artigo 519.º — (Imposto devido pela constituição de assistente)](codigo-de-processo-penal/artigo-0519.md)
 
-[Artigo 520.º — (Responsabilidade de outras pessoas)](codigo-de-processo-penal/artigo-0520.md)
+[Artigo 520.º — Responsabilidade do denunciante](codigo-de-processo-penal/artigo-0520.md)
 
-[Artigo 521.º — Dispensa da pena](codigo-de-processo-penal/artigo-0521.md)
+[Artigo 521.º — Regras especiais](codigo-de-processo-penal/artigo-0521.md)
 
 [Artigo 522.º — Isenções](codigo-de-processo-penal/artigo-0522.md)
 
 [Artigo 523.º — Custas no pedido cível](codigo-de-processo-penal/artigo-0523.md)
 
-[Artigo 524.º — (Disposições subsidiárias)](codigo-de-processo-penal/artigo-0524.md)
+[Artigo 524.º — Disposições subsidiárias](codigo-de-processo-penal/artigo-0524.md)

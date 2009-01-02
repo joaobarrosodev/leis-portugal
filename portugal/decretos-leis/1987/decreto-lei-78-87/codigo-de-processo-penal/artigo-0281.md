@@ -10,7 +10,7 @@ c) Ausência de aplicação anterior de suspensão provisória de processo por c
 
 d) Não haver lugar a medida de segurança de internamento;
 
-e) Ausência de um grau de culpa elevado;
+e) Ausência de um grau de culpa elevado; e
 
 f) Ser de prever que o cumprimento das injunções e regras de conduta responda suficientemente às exigências de prevenção que no caso se façam sentir.
 
@@ -49,6 +49,8 @@ m) Qualquer outro comportamento especialmente exigido pelo caso.
 6 - Em processos por crime de violência doméstica não agravado pelo resultado, o Ministério Público, mediante requerimento livre e esclarecido da vítima, determina a suspensão provisória do processo, com a concordância do juiz de instrução e do arguido, desde que se verifiquem os pressupostos das alíneas b) e c) do n.º 1.
 
 7 - Em processos por crime contra a liberdade e autodeterminação sexual de menor não agravado pelo resultado, o Ministério Público, tendo em conta o interesse da vítima, determina a suspensão provisória do processo, com a concordância do juiz de instrução e do arguido, desde que se verifiquem os pressupostos das alíneas b) e c) do n.º 1.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 

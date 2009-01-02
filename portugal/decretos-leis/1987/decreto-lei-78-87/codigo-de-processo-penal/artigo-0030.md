@@ -12,7 +12,9 @@ d) Houver declaração de contumácia, ou o julgamento decorrer na ausência de 
 
 2 - A requerimento de algum ou alguns dos arguidos, o tribunal pode ainda tomar a providência referida no número anterior quando outro ou outros dos arguidos tiverem requerido a intervenção do júri.
 
-3 - O requerimento referido no princípio do número anterior tem lugar nos oito dias posteriores à notificação do despacho que tiver admitido a intervenção do júri.
+3 - O requerimento referido na primeira parte do número anterior tem lugar nos oito dias posteriores à notificação do despacho que tiver admitido a intervenção do júri.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 

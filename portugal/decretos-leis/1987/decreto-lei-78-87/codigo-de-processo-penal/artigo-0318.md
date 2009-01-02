@@ -2,7 +2,7 @@
 
 1 - Excepcionalmente, a tomada de declarações ao assistente, às partes civis, às testemunhas, a peritos ou a consultores técnicos pode, oficiosamente ou a requerimento, não ser prestada presencialmente, podendo ser solicitada pelo presidente ao juiz de outra comarca, por meio adequado de comunicação, nos termos do artigo 111.º, se:
 
-a) Aquelas pessoas residirem fora do círculo judicial;
+a) Aquelas pessoas residirem fora da comarca;
 
 b) Não houver razões para crer que a sua presença na audiência é essencial à descoberta da verdade; e
 
@@ -19,6 +19,8 @@ c) Forem previsíveis graves dificuldades ou inconvenientes, funcionais ou pesso
 6 - No caso previsto no número anterior, observam-se as disposições aplicáveis à tomada de declarações em audiência de julgamento. Compete, porém, ao juiz da comarca a quem a diligência foi solicitada praticar os actos referidos nos artigos 323.º, alíneas b), primeira parte, d) e e), e 348.º, n.º 3.
 
 7 - Fora dos casos previstos no n.º 5, o conteúdo das declarações é reduzido a auto, sendo aquelas reproduzidas integralmente ou por súmula, conforme o juiz determinar, tendo em atenção os meios disponíveis de registo e transcrição, nos termos do artigo 101.º
+
+> Alterado pelo/a Artigo 161.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320-C/2000 - Diário da República n.º 288/2000, 2º Suplemento, Série I-A de 2000-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-c-2000-393231), em vigor a partir de 2001-01-01
 

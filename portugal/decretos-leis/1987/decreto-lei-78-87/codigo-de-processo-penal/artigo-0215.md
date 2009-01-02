@@ -12,7 +12,7 @@ d) Um ano e seis meses sem que tenha havido condenação com trânsito em julgad
 
 2 - Os prazos referidos no número anterior são elevados, respectivamente, para 6 meses, 10 meses, 1 ano e 6 meses e 2 anos, em casos de terrorismo, criminalidade violenta ou altamente organizada, ou quando se proceder por crime punível com pena de prisão de máximo superior a 8 anos, ou por crime:
 
-a) Previsto nos artigos 299.º, 312.º, n.º 1, 315.º, n.º 2, 318.º, n.º 1, 319.º, 326.º, 331.º ou 333.º, n.º 1, do Código Penal;
+a) Previsto no artigo 299.º, no n.º 1 do artigo 318.º, nos artigos 319.º, 326.º, 331.º ou no n.º 1 do artigo 333.º do Código Penal e nos artigos 30.º, 79.º e 80.º do Código de Justiça Militar, aprovado pela Lei n.º 100/2003, de 15 de Novembro
 
 b) De furto de veículos ou de falsificação de documentos a eles respeitantes ou de elementos identificadores de veículos;
 
@@ -37,6 +37,8 @@ g) Abrangido por convenção sobre segurança da navegação aérea ou marítima
 7 - A existência de vários processos contra o arguido por crimes praticados antes de lhe ter sido aplicada a prisão preventiva não permite exceder os prazos previstos nos números anteriores.
 
 8 - Na contagem dos prazos de duração máxima da prisão preventiva são incluídos os períodos em que o arguido tiver estado sujeito a obrigação de permanência na habitação.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 100-A/2007 - Diário da República n.º 207/2007, 1º Suplemento, Série I de 2007-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/100-a-2007-243885)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
