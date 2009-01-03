@@ -13,3 +13,5 @@ Manda o Governo, pelo Ministro da Justiça, tendo em conta, designadamente, o di
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 562/2007 - Diário da República n.º 83/2007, Série I de 2007-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/562-2007-521224), em vigor a partir de 2007-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 234/2008 - Diário da República n.º 51/2008, Série I de 2008-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/234-2008-247033), em vigor a partir de 2008-03-13
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 4/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/4-2009-396947), em vigor a partir de 2009-01-03

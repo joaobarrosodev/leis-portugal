@@ -2,7 +2,7 @@
 
 O extracto da inscrição deve ainda conter as seguintes menções especiais:
 
-a) Na de início de actividade do comerciante individual, o nome completo e a firma, se diferente daquele, a data do início de actividade, a nacionalidade, o estado civil e, sendo casado, o nome do cônjuge e o regime de bens, o ramo de actividade e a localização do estabelecimento principal;
+a) Na de início de actividade do comerciante individual, o nome completo e a firma, se diferente daquele, o seu número de identificação fiscal, a data do início de actividade, a nacionalidade, o estado civil e, sendo casado, o nome do cônjuge e o regime de bens, o ramo de actividade e a localização do estabelecimento principal;
 
 b) Na de constituição de sociedade, a firma, a sede, o prazo de duração, quando determinado, o objecto, o capital e, não estando realizado, o montante em que ficou, as quotas ou partes sociais, ou o valor nominal e a natureza das acções, a data do encerramento do exercício social, a administração, a fiscalização e a forma de obrigar a sociedade e, tratando-se de constituição de sociedade anónima europeia, para além das menções anteriores, a modalidade de constituição;
 
@@ -61,6 +61,8 @@ ae) Na que publicita o despacho inicial no procedimento de exoneração do passi
 af) Na de exoneração do passivo restante do comerciante individual, a data do trânsito em julgado do despacho que a determina;
 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 4/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/4-2009-396947), em vigor a partir de 2009-01-03
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 234/2008 - Diário da República n.º 51/2008, Série I de 2008-03-12](https://diariodarepublica.pt/dr/detalhe/portaria/234-2008-247033), em vigor a partir de 2008-03-13
 
