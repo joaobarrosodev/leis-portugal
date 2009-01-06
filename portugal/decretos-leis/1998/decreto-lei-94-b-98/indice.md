@@ -12,17 +12,19 @@
 
 [Artigo 4.º — Exclusões](artigo-0004.md)
 
-[Artigo 5.º — Exercício do resseguro](artigo-0005.md)
+[Artigo 5.º — Exercício do resseguro e entidades com objecto específico de titularização de riscos de seguros](artigo-0005.md)
 
 [Artigo 6.º — Supervisão](artigo-0006.md)
 
-## Título II — Condições de acesso à actividade seguradora
+## Título II — Condições de acesso à actividade seguradora e resseguradora
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 ### Capítulo I — Do estabelecimento
 
 #### Secção I — Disposições gerais
 
-[Artigo 7.º — Entidades que podem exercer a actividade seguradora](artigo-0007.md)
+[Artigo 7.º — Entidades que podem exercer a actividade seguradora ou resseguradora](artigo-0007.md)
 
 [Artigo 8.º — Objecto](artigo-0008.md)
 
@@ -62,7 +64,9 @@
 
 [Artigo 23.º — Normas aplicáveis](artigo-0023.md)
 
-#### Secção IV — Estabelecimento no território de outros Estados membros de sucursais de empresas com sede em Portugal
+#### Secção IV — Estabelecimento no território de outros Estados membros de sucursais de empresas de seguros com sede em Portugal
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 24.º — Notificação](artigo-0024.md)
 
@@ -76,7 +80,9 @@
 
 [Artigo 29.º — Alterações](artigo-0029.md)
 
-#### Secção V — Estabelecimento em Portugal de sucursais de empresas com sede no território de outros Estados membros
+#### Secção V — Estabelecimento em Portugal de sucursais de empresas de seguros com sede no território de outros Estados membros
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 30.º — Comunicação](artigo-0030.md)
 
@@ -86,7 +92,9 @@
 
 [Artigo 33.º — Contribuição obrigatória](artigo-0033.md)
 
-#### Secção VI — Estabelecimento em Portugal de sucursais de empresas com sede fora do território da União Europeia
+#### Secção VI — Estabelecimento em Portugal de sucursais de empresas de seguros com sede fora do território da União Europeia
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
@@ -99,6 +107,8 @@
 [Artigo 37.º — Mandatário geral](artigo-0037.md)
 
 [Artigo 38.º — Caducidade da autorização e cumprimento do programa de actividades](artigo-0038.md)
+
+[Artigo 38.º-A — Regime especial aplicável às empresas de seguros com sede na Suíça](artigo-0038-a.md)
 
 [Artigo 39.º — Revogação da autorização](artigo-0039.md)
 
@@ -132,6 +142,8 @@
 
 [Artigo 51.º — Composição dos órgãos sociais](artigo-0051.md)
 
+[Artigo 51.º-A — Acumulação de cargos](artigo-0051-a.md)
+
 #### Secção X — Disposições diversas
 
 [Artigo 52.º — Alteração dos estatutos de empresas de seguros](artigo-0052.md)
@@ -148,9 +160,25 @@
 
 [Artigo 58.º — Uso ilegal de denominação](artigo-0058.md)
 
+#### Secção XI — Condições de acesso de empresas de resseguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+[Artigo 58.º-A — Estabelecimento de empresas de resseguros](artigo-0058-a.md)
+
+[Artigo 58.º-B — Controlo dos detentores de participações qualificadas em empresas de resseguros](artigo-0058-b.md)
+
+[Artigo 58.º-C — Administração e fiscalização de empresas de resseguros](artigo-0058-c.md)
+
+[Artigo 58.º-D — Comunicações subsequentes e registo](artigo-0058-d.md)
+
+[Artigo 58.º-E — Uso ilegal de denominação no âmbito da actividade resseguradora](artigo-0058-e.md)
+
 ### Capítulo II — Da livre prestação de serviços
 
-#### Secção I — Livre prestação de serviços no território de outros Estados membros por empresas com sede em Portugal
+#### Secção I — Livre prestação de serviços no território de outros Estados membros por empresas de seguros com sede em Portugal
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 59.º — Notificação](artigo-0059.md)
 
@@ -164,7 +192,9 @@
 
 [Artigo 64.º — Alterações](artigo-0064.md)
 
-#### Secção II — Livre prestação de serviços em Portugal por empresas com sede no território de outros Estados membros
+#### Secção II — Livre prestação de serviços em Portugal por empresas de seguros com sede no território de outros Estados membros
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 65.º — Contribuição obrigatória](artigo-0065.md)
 
@@ -172,9 +202,19 @@
 
 [Artigo 67.º — Declaração](artigo-0067.md)
 
-## Título III — Condições de exercício da actividade seguradora
+#### Secção III — Livre prestação de serviços no território de outros Estados membros por empresas de resseguros com sede em Portugal
 
-### Capítulo I — Garantias prudenciais
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+[Artigo 67.º-A — Notificação de livre prestação de serviços por empresas de resseguros](artigo-0067-a.md)
+
+## Título III — Condições de exercício da actividade seguradora e resseguradora
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+### Capítulo I — Garantias prudenciais das empresas de seguros
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
@@ -256,9 +296,9 @@
 
 [Artigo 96.º — Margem de solvência disponível relativa aos ramos 'Não vida'](artigo-0096.md)
 
-[Artigo 97.º — Determinação da margem de solvência para os ramos «Não Vida»](artigo-0097.md)
+[Artigo 97.º — Determinação da margem de solvência exigida para os ramos «Não vida»](artigo-0097.md)
 
-[Artigo 98.º — Margem de solvência disponível relativa ao ramo 'Vida'](artigo-0098.md)
+[Artigo 98.º — Margem de solvência disponível relativa ao ramo «Vida»](artigo-0098.md)
 
 [Artigo 99.º — Determinação da margem de solvência exigida para o ramo 'Vida'](artigo-0099.md)
 
@@ -280,7 +320,7 @@
 
 [Artigo 105.º-A — Elementos relativos à situação da margem de solvência e à representação das provisões técnicas](artigo-0105-a.md)
 
-[Artigo 106.º — Sucursais de empresas de seguros com sede no território de outros Estados membros](artigo-0106.md)
+[Artigo 106.º — Empresas de seguros com sede no território de outros Estados membros](artigo-0106.md)
 
 [Artigo 107.º — Sucursais de empresas de seguros com sede fora da União Europeia](artigo-0107.md)
 
@@ -350,7 +390,9 @@
 
 [Artigo 122.º — Aplicação de sanções](artigo-0122.md)
 
-#### Secção VII — Outras garantias prudenciais
+#### Secção VII — Sistema de governo
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
@@ -360,7 +402,39 @@
 
 [Artigo 122.º-C — Gestão sã e prudente](artigo-0122-c.md)
 
-### Capítulo II — Ramos de seguros e supervisão de contratos e tarifas
+[Artigo 122.º-D — Directores de topo](artigo-0122-d.md)
+
+[Artigo 122.º-E — Códigos de conduta](artigo-0122-e.md)
+
+### Capítulo II — Garantias prudenciais das empresas de resseguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+[Artigo 122.º-F — Garantias financeiras das empresas de resseguros](artigo-0122-f.md)
+
+[Artigo 122.º-G — Provisões técnicas das empresas de resseguros](artigo-0122-g.md)
+
+[Artigo 122.º-H — Margem de solvência disponível das empresas de resseguros](artigo-0122-h.md)
+
+[Artigo 122.º-I — Margem de solvência exigida das empresas de resseguros](artigo-0122-i.md)
+
+[Artigo 122.º-J — Fundo de garantia das empresas de resseguros](artigo-0122-j.md)
+
+[Artigo 122.º-L — Fiscalização das garantias financeiras das empresas de resseguros](artigo-0122-l.md)
+
+[Artigo 122.º-M — Risco de insuficiência das garantias financeiras das empresas de resseguros](artigo-0122-m.md)
+
+[Artigo 122.º-N — Insuficiência das garantias financeiras das empresas de resseguros](artigo-0122-n.md)
+
+[Artigo 122.º-O — Sistema de governo das empresas de resseguros](artigo-0122-o.md)
+
+### Capítulo III — Ramos de seguros, supervisão de contratos e tarifas e conduta de mercado
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+#### Secção I — Ramos de seguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 123.º — Ramos «Não Vida»](artigo-0123.md)
 
@@ -374,17 +448,33 @@
 
 [Artigo 128.º — Grupos de ramos ou modalidades](artigo-0128.md)
 
+#### Secção II — Supervisão de contratos e tarifas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
 [Artigo 129.º — Supervisão de seguros obrigatórios](artigo-0129.md)
 
 [Artigo 130.º — Supervisão dos restantes seguros](artigo-0130.md)
 
 [Artigo 131.º — Registo de apólices](artigo-0131.md)
 
+#### Secção III — Conduta de mercado
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
 [Artigo 131.º-A — Publicidade](artigo-0131-a.md)
 
 [Artigo 131.º-B — Intervenção do Instituto de Seguros de Portugal e da Comissão do Mercado de Valores Mobiliários](artigo-0131-b.md)
 
-### Capítulo III — Co-seguro
+[Artigo 131.º-C — Princípios gerais de conduta de mercado](artigo-0131-c.md)
+
+[Artigo 131.º-D — Gestão de reclamações](artigo-0131-d.md)
+
+[Artigo 131.º-E — Provedor do cliente](artigo-0131-e.md)
+
+[Artigo 131.º-F — Política antifraude](artigo-0131-f.md)
+
+### Capítulo IV — Co-seguro
 
 #### Secção I — Disposições gerais
 
@@ -424,7 +514,11 @@
 
 [Artigo 147.º — Sanções](artigo-0147.md)
 
-### Capítulo IV — Transferências de carteira
+### Capítulo V — Transferências de carteira
+
+#### Secção I — Transferência de carteira de seguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 148.º — Cedente com sede em Portugal e cessionária estabelecida na União Europeia](artigo-0148.md)
 
@@ -434,6 +528,8 @@
 
 [Artigo 151.º — Sucursal de cedente com sede fora da União Europeia estabelecida em Portugal e de cessionária com sede fora da União Europeia e estabelecida em outro Estado membro](artigo-0151.md)
 
+[Artigo 151.º-A — Cedente com sede em Portugal ou sucursal com sede fora da União Europeia e cessionária sucursal com sede na Suíça](artigo-0151-a.md)
+
 [Artigo 152.º — Parecer ou acordo das autoridades competentes](artigo-0152.md)
 
 [Artigo 153.º — Publicidade da transferência](artigo-0153.md)
@@ -442,7 +538,13 @@
 
 [Artigo 155.º — Ramo «Vida»](artigo-0155.md)
 
-### Capítulo V — Supervisão
+#### Secção II — Transferência de carteira de resseguros
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
+[Artigo 155.º-A — Transferências de carteira de resseguros](artigo-0155-a.md)
+
+### Capítulo VI — Supervisão
 
 #### Secção I — Disposições gerais
 
@@ -482,7 +584,9 @@
 
 [Artigo 165.º — Mediação](artigo-0165.md)
 
-#### Secção IV — Empresas de seguros com sede no território de outros Estados membros
+#### Secção IV — Empresas de seguros ou de resseguros com sede no território de outros Estados membros
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 [Artigo 166.º — Sucursais e livre prestação de serviços](artigo-0166.md)
 
@@ -498,7 +602,9 @@
 
 [Artigo 172.º — Recurso](artigo-0172.md)
 
-#### Secção V — Supervisão complementar de empresas de seguros com sede em Portugal
+#### Secção V — Supervisão complementar de empresas de seguros ou de resseguros com sede em Portugal
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
@@ -514,13 +620,13 @@
 
 [Artigo 172.º-F — Requisito de solvência corrigido](artigo-0172-f.md)
 
-[Artigo 172.º-G — Supervisão complementar de empresas de seguros que sejam filiais de uma sociedade gestora de participações no sector dos seguros, de uma empresa de resseguros ou de uma empresa de seguros de um país terceiro.](artigo-0172-g.md)
+[Artigo 172.º-G — Supervisão complementar de empresas de seguros ou de resseguros que sejam filiais de uma sociedade gestora de participações no sector dos seguros ou de uma empresa de seguros ou de resseguros de um país terceiro.](artigo-0172-g.md)
 
 [Artigo 172.º-H — Órgãos de administração e de fiscalização das sociedades gestoras de participações no sector dos seguros](artigo-0172-h.md)
 
 [Artigo 172.º-I — Supervisão complementar de empresas de seguros que sejam filiais de uma companhia financeira mista](artigo-0172-i.md)
 
-### Capítulo VI — Regime fiscal
+### Capítulo VII — Regime fiscal
 
 [Artigo 173.º — Regime fiscal](artigo-0173.md)
 
@@ -528,7 +634,7 @@
 
 [Artigo 175.º — Representante fiscal](artigo-0175.md)
 
-### Capítulo VII — Concorrência
+### Capítulo VIII — Concorrência
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21
 
@@ -710,7 +816,7 @@
 
 [Artigo 237.º — Dificuldades em países terceiros](artigo-0237.md)
 
-[Artigo 238.º — Fusão ou cisão de empresas de seguros](artigo-0238.md)
+[Artigo 238.º — Fusão ou cisão de empresas de seguros ou de resseguros](artigo-0238.md)
 
 [Artigo 239.º — Liquidação de empresas de seguros](artigo-0239.md)
 
