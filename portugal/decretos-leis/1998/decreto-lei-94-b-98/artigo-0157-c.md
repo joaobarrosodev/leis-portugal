@@ -1,14 +1,16 @@
 ###### Artigo 157.º-C — Acesso à informação relevante para a supervisão complementar
 
-1 - Sem prejuízo da aplicação do artigo 157.º à supervisão complementar, no respeitante às informações relativas às empresas participadas, às empresas participantes e às empresas participadas de uma empresa participante da empresa de seguros, o Instituto de Seguros de Portugal solicita-as directamente a estas empresas no caso da empresa de seguros sujeita à supervisão complementar as não ter prestado.
+1 - Sem prejuízo da aplicação do artigo 157.º à supervisão complementar, no respeitante às informações relativas às empresas participadas, às empresas participantes e às empresas participadas de uma empresa participante de uma empresa de seguros ou de resseguros, o Instituto de Seguros de Portugal solicita-as directamente a estas empresas no caso de a empresa de seguros ou de resseguros sujeita à supervisão complementar as não ter prestado.
 
-2 - A verificação in loco das informações necessárias ao exercício da supervisão complementar será feita, pelo Instituto de Seguros de Portugal, directamente ou por intermédio de pessoas que tenha mandatado para o efeito, na empresa de seguros sujeita a essa supervisão e nas respectivas empresas filiais, empresas mãe e empresas filiais das empresas mãe.
+2 - A verificação in loco das informações necessárias ao exercício da supervisão complementar será feita, pelo Instituto de Seguros de Portugal, directamente ou por intermédio de pessoas que tenha mandatado para o efeito, na empresa de seguros ou de resseguros sujeita a essa supervisão e nas respectivas empresas filiais, empresas mãe e empresas filiais das empresas mãe.
 
-3 - Se, no âmbito do exercício da supervisão complementar, o Instituto de Seguros de Portugal carecer de verificar informação importante relativa a empresa cuja sede se situe noutro Estado-Membro da União Europeia e que seja uma empresa de seguros participada, uma empresa filial, uma empresa mãe ou uma empresa filial de uma empresa mãe da empresa de seguros sujeita à supervisão complementar, solicitá-lo-á à autoridade congénere desse outro Estado-Membro.
+3 - Se, no âmbito do exercício da supervisão complementar, o Instituto de Seguros de Portugal carecer de verificar informação importante relativa a empresa cuja sede se situe noutro Estado membro da União Europeia e que seja uma empresa de seguros ou de resseguros participada, uma empresa filial, uma empresa mãe ou uma empresa filial de uma empresa mãe da empresa de seguros ou de resseguros sujeita à supervisão complementar, solicitá-lo-á à autoridade congénere desse outro Estado membro.
 
 4 - No caso de pedido de teor idêntico ao do previsto no número anterior recebido de autoridade congénere de outro Estado-Membro, o Instituto de Seguros de Portugal dar-lhe-á seguimento, quer procedendo ele à verificação solicitada, quer permitindo que a mesma seja efectuada pela requerente ou por revisor ou perito mandatado para o efeito.
 
 5 - Ainda que a verificação seja efectuada pelo Instituto de Seguros de Portugal, a autoridade de supervisão que apresentou o pedido pode, se o desejar, participar na verificação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 

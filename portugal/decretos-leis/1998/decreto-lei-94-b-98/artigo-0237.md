@@ -1,8 +1,8 @@
 ###### Artigo 237.º — Dificuldades em países terceiros
 
-1 - O Instituto de Seguros de Portugal informará a Comissão da União Europeia sobre quaisquer dificuldades de ordem geral com que as empresas de seguros com sede em Portugal deparem para se estabelecerem ou exercerem as suas actividades em países terceiros.
+1 - O Instituto de Seguros de Portugal informa a Comissão Europeia sobre quaisquer dificuldades de ordem geral com que as empresas de seguros ou de resseguros com sede em Portugal deparem para se estabelecerem ou exercerem as suas actividades em países terceiros.
 
-2 - As autoridades nacionais legalmente competentes para o efeito devem limitar ou suspender, por um período máximo de três meses, prorrogável, as suas decisões sobre as situações referidas nas alíneas a) e b) do artigo anterior, sempre que tal lhes for comunicado pela Comissão da União Europeia, na sequência do respectivo processo desencadeado em virtude do tratamento conferido às empresas comunitárias em países terceiros.
+2 - No que se refere às empresas de seguros, as autoridades nacionais legalmente competentes para o efeito devem limitar ou suspender, por um período máximo de três meses, prorrogável, as suas decisões sobre as situações referidas nas alíneas a) e b) do artigo anterior, sempre que tal lhes for comunicado pela Comissão Europeia, na sequência do respectivo processo desencadeado em virtude do tratamento conferido às empresas comunitárias em países terceiros.
 
 3 - A limitação ou suspensão referida no número anterior não é aplicável à criação de filiais por empresas de seguros ou suas filiais devidamente autorizadas na União Europeia, nem à tomada de participações, por parte de tais empresas ou filiais, numa empresa de seguros da União Europeia.
 
@@ -11,5 +11,7 @@
 a) De qualquer pedido de autorização para a constituição de uma filial directa ou indirecta de uma empresa-mãe sujeita à lei nacional de um país terceiro;
 
 b) De qualquer projecto de tomada de participação de uma empresa-mãe sujeita à lei nacional de um país terceiro numa empresa de seguros com sede em Portugal e que tenha por efeito transformar esta última numa filial da referida empresa-mãe.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

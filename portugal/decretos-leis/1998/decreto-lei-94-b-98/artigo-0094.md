@@ -6,4 +6,8 @@
 
 3 - Os activos correspondentes à margem de solvência disponível devem estar localizados em Portugal até à concorrência do fundo de garantia e, na parte excedente, no território da União Europeia.
 
+4 - Para as actividades de resseguro aceite do ramo «Vida», a margem de solvência é determinada de acordo com o regime fixado nos n.os 4 a 6 do artigo 122.º-H e no artigo 122.º-I, desde que a sucursal preencha uma das condições previstas no n.º 4 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24

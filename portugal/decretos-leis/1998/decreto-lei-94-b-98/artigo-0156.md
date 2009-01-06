@@ -1,12 +1,14 @@
 ###### Artigo 156.º — Supervisão pelo Instituto de Seguros de Portugal
 
-1 - O Instituto de Seguros de Portugal é, nos termos legais e regulamentares, a autoridade competente para o exercício da supervisão não só das actividades das empresas de seguros e de resseguros com sede em Portugal, incluindo a actividade exercida no território de outros Estados membros pelas respectivas sucursais ou a aí exercida em livre prestação de serviços, como também das actividades exercidas em território português por sucursais de empresas de seguros com sede fora da União Europeia.
+1 - O Instituto de Seguros de Portugal é, nos termos legais e regulamentares, a autoridade competente para o exercício da supervisão não só das actividades das empresas de seguros e de resseguros com sede em Portugal, incluindo a actividade exercida no território de outros Estados membros pelas respectivas sucursais ou a aí exercida em livre prestação de serviços, como também das actividades exercidas em território português por sucursais de empresas de seguros ou de resseguros com sede fora da União Europeia.
 
 2 - O disposto no número anterior não prejudica as atribuições da Comissão do Mercado de Valores Mobiliários relativamente a contratos de seguro ligados a fundos de investimento.
 
-3 - O Instituto de Seguros de Portugal é igualmente a autoridade competente para o exercício da supervisão complementar de empresas de seguros com sede em Portugal, nos termos da secção seguinte.
+3 - O Instituto de Seguros de Portugal é igualmente a autoridade competente para o exercício da supervisão complementar de empresas de seguros ou de resseguros com sede em Portugal, nos termos da secção seguinte.
 
-4 - Caso a empresa de seguros sujeita à supervisão prevista no número anterior tenha como empresa mãe uma sociedade gestora de participações no sector dos seguros, uma empresa de resseguros, uma empresa de seguros de um país terceiro ou uma sociedade gestora de participações mista de seguros, que seja também empresa mãe de outra empresa de seguros autorizada noutro Estado-Membro da União Europeia, o Instituto de Seguros de Portugal deve chegar a acordo com a autoridade de supervisão congénere do Estado-Membro em questão para a designação daquela a quem cabe a responsabilidade pelo exercício da supervisão complementar de empresas de seguros.
+4 - Caso a empresa de seguros ou de resseguros sujeita à supervisão prevista no número anterior tenha como empresa mãe uma sociedade gestora de participações no sector dos seguros, uma empresa de seguros ou de resseguros de um país terceiro ou uma sociedade gestora de participações mista de seguros, que seja também empresa mãe de outra empresa de seguros ou de resseguros autorizada noutro Estado membro da União Europeia, o Instituto de Seguros de Portugal deve chegar a acordo com a autoridade de supervisão congénere do Estado membro em questão para a designação daquela a quem cabe a responsabilidade pelo exercício da supervisão complementar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

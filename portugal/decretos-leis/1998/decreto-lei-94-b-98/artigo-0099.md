@@ -24,6 +24,10 @@ d) O valor correspondente a 0,3% dos capitais em risco, calculado nas condiçõe
 
 4 - Os factores de redução por efeito do resseguro, referidos nas alíneas dos números anteriores, podem ser diminuídos por determinação do Instituto de Seguros de Portugal, quando se verificar que uma empresa de seguros alterou, de modo significativo e desde o último exercício, a natureza e fiabilidade dos contratos de resseguro ou for insignificante ou mesmo inexistente, ao abrigo dos contratos de resseguro estabelecidos, a transferência de risco para os resseguradores.
 
+5 - Mediante pedido fundamentado da empresa de seguros, o Instituto de Seguros de Portugal pode autorizar que os montantes recuperáveis de entidades com objecto específico de titularização de riscos de seguros sejam igualmente deduzidos a título de resseguro para efeitos dos cálculos previstos nas alíneas a) e b) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

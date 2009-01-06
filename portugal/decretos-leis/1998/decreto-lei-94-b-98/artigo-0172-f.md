@@ -4,9 +4,11 @@
 
 2 - As empresas participadas, as empresas participantes e empresas participadas de uma empresa participante serão incluídas no cálculo previsto no número anterior.
 
-3 - O Instituto de Seguros de Portugal poderá estabelecer por norma os casos em que uma empresa de seguros sujeita à supervisão complementar não será obrigada ao cálculo de solvência corrigida, designadamente quando ocorra idêntica obrigação relativamente a outra empresa participante de seguros do grupo, ou quando a autoridade competente para o exercício da supervisão complementar resulte ser a autoridade congénere de outro Estado-Membro.
+3 - O Instituto de Seguros de Portugal pode estabelecer por norma regulamentar os casos em que uma empresa de seguros ou de resseguros sujeita à supervisão complementar não é obrigada ao cálculo de solvência corrigida, designadamente quando ocorra idêntica obrigação relativamente a outra empresa participante de seguros do grupo, ou quando a autoridade competente para o exercício da supervisão complementar resulte ser a autoridade congénere de outro Estado membro.
 
 4 - Se o cálculo previsto no n.º 1 revelar que a solvência corrigida é negativa, o Instituto de Seguros de Portugal determinará o que for adequado à correcção dessa situação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 

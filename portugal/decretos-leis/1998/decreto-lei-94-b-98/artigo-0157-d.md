@@ -1,8 +1,10 @@
 ###### Artigo 157.º-D — Cooperação internacional para o exercício da supervisão complementar
 
-1 - No caso de uma empresa de seguros estabelecida em Portugal estar em relação de participação com uma empresa de seguros estabelecida noutro Estado-Membro da União Europeia, ou de ambas as empresas terem uma empresa participante comum, o Instituto de Seguros de Portugal comunica à autoridade de supervisão congénere, a pedido, as informações úteis susceptíveis de permitir ou facilitar o exercício da supervisão complementar, bem como, por iniciativa própria, as informações que entenda essenciais para as autoridades congéneres.
+1 - No caso de uma empresa de seguros ou de resseguros estabelecida em Portugal estar em relação de participação com uma empresa de seguros ou de resseguros estabelecida noutro Estado membro da União Europeia, ou de ambas as empresas terem uma empresa participante comum, o Instituto de Seguros de Portugal comunica à autoridade de supervisão congénere, a pedido, as informações úteis susceptíveis de permitir ou facilitar o exercício da supervisão complementar, bem como, por iniciativa própria, as informações que entenda essenciais para as autoridades congéneres.
 
-2 - No caso de uma empresa de seguros estabelecida em Portugal estar em relação de participação com uma empresa de seguros estabelecida num país terceiro e seja pela União Europeia negociado um acordo com esse país relativamente às modalidades de exercício da supervisão complementar, o Instituto de Seguros de Portugal pode trocar com as autoridades de supervisão desse país informações necessárias à supervisão complementar.
+2 - No caso de uma empresa de seguros ou de resseguros estabelecida em Portugal estar em relação de participação com uma empresa de seguros ou de resseguros estabelecida num país terceiro e seja pela União Europeia negociado um acordo com esse país relativamente às modalidades de exercício da supervisão complementar, o Instituto de Seguros de Portugal pode trocar com as autoridades de supervisão desse país informações necessárias à supervisão complementar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 145/2006 - Diário da República n.º 146/2006, Série I de 2006-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2006-539387), em vigor a partir de 2006-08-15
 

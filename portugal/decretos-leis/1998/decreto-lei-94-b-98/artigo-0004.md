@@ -14,6 +14,10 @@ a) Exercício da actividade restrito ao ramo de seguro referido no n.º 18) do a
 
 b) Montante anual das receitas processadas não superior a (euro) 200000.
 
+3 - O presente diploma não é ainda aplicável à actividade de resseguro exercida ou integralmente garantida pelo Governo Português ou pelo Governo de outro Estado membro quando actue, por razões de interesse público relevante, na qualidade de segurador de último recurso, designadamente quando tal intervenção é exigida face a uma situação do mercado em que é inviável a obtenção de uma cobertura comercial adequada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

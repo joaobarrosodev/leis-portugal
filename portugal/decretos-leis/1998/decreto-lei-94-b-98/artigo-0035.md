@@ -64,7 +64,9 @@ j) No caso de se pretender cobrir riscos do ramo 'Responsabilidade civil de veí
 
 3 - O disposto nas alíneas h) e i) do n.º 2 não prejudica a possibilidade de a empresa de seguros, logo no momento do pedido de autorização para a abertura da sucursal, poder solicitar a concessão dos benefícios previstos no artigo 108.º
 
-4 - À instrução do pedido de autorização é aplicável, com as necessárias adaptações, o disposto nos n.os 6 a 9 do artigo 14.º
+4 - À instrução do pedido de autorização é aplicável, com as necessárias adaptações, o disposto nos n.os 4 e 6 a 9 do artigo 14.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 

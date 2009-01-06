@@ -6,7 +6,9 @@ a) Pelas empresas de seguros com sede em Portugal relativamente ao conjunto da s
 
 b) Pelas sucursais de empresas de seguros com sede fora do território da União Europeia relativamente à actividade exercida em Portugal.
 
-2 - A informação relativa à situação a 31 de Dezembro deve ser certificada por um revisor oficial de contas ou auditada por um auditor externo.
+2 - A informação relativa à situação a 31 de Dezembro deve ser certificada por um revisor oficial de contas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 251/2003 - Diário da República n.º 238/2003, Série I-A de 2003-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/251-2003-477290), em vigor a partir de 2003-10-24
 

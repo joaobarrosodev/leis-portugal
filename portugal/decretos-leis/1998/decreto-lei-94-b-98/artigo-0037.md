@@ -4,9 +4,9 @@
 
 a) Terem residência habitual em Portugal;
 
-b) Satisfazerem o disposto no artigo 51.º;
+b)  Satisfazerem o disposto nos artigos 51.º e 54.º;
 
-c) Possuírem conhecimentos bastantes da língua portuguesa.
+c) (Revogada).
 
 2 - Quando o mandatário geral for uma pessoa colectiva, esta deve:
 
@@ -23,5 +23,7 @@ d) Designar uma pessoa singular para a representar e o respectivo substituto, de
 4 - A empresa de seguros não pode revogar o mandato sem designar simultaneamente novo mandatário.
 
 5 - Em caso de falência do mandatário geral ou de morte da pessoa que o representa ou do mandatário geral pessoa singular ou dos respectivos substitutos, a regularização da situação deve ocorrer no prazo máximo de 15 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 11-D/98 - Diário da República n.º 148/1998, Suplemento n.º 2, Série I-A de 1998-06-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/11-d-1998-291197), em vigor a partir de 1998-04-22

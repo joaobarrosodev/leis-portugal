@@ -8,4 +8,6 @@
 
 4 - As despesas inerentes à notificação referida no n.º 2 correrão por conta da empresa de seguros cedente.
 
-5 - O disposto no presente artigo não é aplicável se for reconhecido pelo Instituto de Seguros de Portugal que a transferência de carteira se insere num processo de saneamento de uma situação de insuficiência financeira de uma empresa de seguros.
+5 - O disposto no presente artigo não é aplicável se for reconhecido pelo Instituto de Seguros de Portugal que a transferência de carteira se insere num processo de saneamento de uma situação de insuficiência financeira, de fusão ou de dissolução de uma empresa de seguros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
