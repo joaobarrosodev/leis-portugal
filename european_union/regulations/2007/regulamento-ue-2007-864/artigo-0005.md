@@ -1,6 +1,8 @@
-###### Artigo 5.º — Responsabilidade por produtos defeituosos
+###### Artigo 5.º — Responsabilidade pelos produtos
 
-1. Sem prejuízo do n.º 2 do artigo 4.º, a lei aplicável a uma obrigação extracontratual decorrente de um dano causado por um produto é:
+1.
+
+Sem prejuízo do n.º 2 do artigo 4.º, a lei aplicável a uma obrigação extracontratual decorrente de um dano causado por um produto é:
 
 a) A lei do país onde o lesado tenha a sua residência habitual no momento em que ocorre o dano, se o produto tiver sido comercializado nesse país; ou, não sendo assim,
 

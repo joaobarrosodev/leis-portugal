@@ -1,0 +1,3 @@
+## Declaração da Comissão em matéria de acidentes de viação
+
+A Comissão, ciente das diferentes práticas dos Estados-Membros no que diz respeito ao nível de indemnização concedido às vítimas de acidentes de viação, declara-se disposta a examinar os problemas específicos com que se confrontam os residentes da União Europeia envolvidos em acidentes de viação num Estado-Membro diferente do Estado-Membro da sua residência habitual. Para este efeito, a Comissão apresentará um estudo ao Parlamento Europeu e ao Conselho até final de 2008 sobre todas as opções, incluindo os aspectos relativos aos seguros, a fim de melhorar a posição das vítimas transfronteiras, e que antecederá a elaboração de um livro verde.

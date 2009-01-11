@@ -1,8 +1,10 @@
 ###### Artigo 14.º — Liberdade de escolha
 
-1. As partes podem acordar em subordinar obrigações extracontratuais à lei da sua escolha:
+1.
 
-a) Mediante convenção posterior ao facto que dê origem ao dano; ou,
+As partes podem acordar em subordinar obrigações extracontratuais à lei da sua escolha:
+
+a) Mediante convenção posterior ao facto que dê origem ao dano;
 
 b) Caso todas as partes desenvolvam actividades económicas, também mediante uma convenção livremente negociada, anterior ao facto que dê origem ao dano.
 
