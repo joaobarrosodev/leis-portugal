@@ -8,11 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0002)),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0002)),
 
-(1) A Directiva 2001/81/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2001, relativa ao estabelecimento de valores-limite nacionais de emissão de determinados poluentes atmosféricos ([^3^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0003)), estabelece para 2010 limites nacionais de emissão de certos poluentes, incluindo compostos orgânicos voláteis (a seguir designados «COV»), no quadro da estratégia comunitária integrada de combate à acidificação e ao ozono troposférico, mas não fixa valores-limite para as emissões desses poluentes quando provenham de fontes específicas.
+(1) A Directiva 2001/81/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2001, relativa ao estabelecimento de valores-limite nacionais de emissão de determinados poluentes atmosféricos ([^3^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0003)), estabelece para 2010 limites nacionais de emissão de certos poluentes, incluindo compostos orgânicos voláteis (a seguir designados «COV»), no quadro da estratégia comunitária integrada de combate à acidificação e ao ozono troposférico, mas não fixa valores-limite para as emissões desses poluentes quando provenham de fontes específicas.
 
 (2) A fim de alcançar um limite máximo nacional de emissões de COV, os Estados-Membros deverão visar uma série de diferentes categorias de fontes dessas emissões.
 
@@ -40,9 +40,9 @@ Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.eu
 
 (14) É necessário controlar os teores máximos para determinar se as concentrações volúmicas de COV presentes em cada categoria de tintas, vernizes e produtos de retoque de veículos abrangidos pela presente directiva se situam dentro dos limites admissíveis.
 
-(15) Como a presente directiva passa a regulamentar o teor de COV dos produtos usados no retoque de determinados veículos, a Directiva 1999/13/CE do Conselho, de 11 de Março de 1999, relativa à limitação das emissões de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em certas actividades e instalações ([^4^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0004)), deverá ser alterada nesse sentido.
+(15) Como a presente directiva passa a regulamentar o teor de COV dos produtos usados no retoque de determinados veículos, a Directiva 1999/13/CE do Conselho, de 11 de Março de 1999, relativa à limitação das emissões de compostos orgânicos voláteis resultantes da utilização de solventes orgânicos em certas actividades e instalações ([^4^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0004)), deverá ser alterada nesse sentido.
 
-(16) No entanto, os Estados-Membros deverão poder manter ou introduzir medidas nacionais para o controlo das emissões resultantes de actividades de retoque de veículos que consistam no revestimento de veículos rodoviários definidos na Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação de veículos a motor e seus reboques ([^5^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0005)), ou de partes dos mesmos, efectuadas no contexto da reparação, conservação ou decoração de veículos fora das instalações de produção.
+(16) No entanto, os Estados-Membros deverão poder manter ou introduzir medidas nacionais para o controlo das emissões resultantes de actividades de retoque de veículos que consistam no revestimento de veículos rodoviários definidos na Directiva 70/156/CEE do Conselho, de 6 de Fevereiro de 1970, relativa à aproximação das legislações dos Estados-Membros respeitantes à homologação de veículos a motor e seus reboques ([^5^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0005)), ou de partes dos mesmos, efectuadas no contexto da reparação, conservação ou decoração de veículos fora das instalações de produção.
 
 (17) A presente directiva não é aplicável aos produtos vendidos para utilização exclusiva em instalações autorizadas nos termos da Directiva 1999/13/CE onde as medidas de limitação de emissões prevêem alternativas para se atingir uma redução equivalente de emissões de COV.
 
@@ -52,6 +52,6 @@ Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.eu
 
 (20) Deve ser feita uma avaliação do objectivo de redução do teor de COV dos produtos que não se integram no âmbito de aplicação da presente directiva e da possibilidade de reduzir ainda mais os valores-limite de COV já previstos.
 
-(21) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0006)),
+(21) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0006)),
 
 APROVARAM A PRESENTE DIRECTIVA:

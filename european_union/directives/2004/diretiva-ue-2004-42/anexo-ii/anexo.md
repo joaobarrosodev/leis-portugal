@@ -2,7 +2,7 @@
 
 A. TEOR MÁXIMO DE COV PARA AS TINTAS E VERNIZES
 
-|  | Subcategoria de produtos | Tipo | Fase I (g/l [(^1^)](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0007)) (a partir de 1.1.2007) | Fase II (g/l [(^1^)](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0007)) (a partir de 1.1.2010) |
+|  | Subcategoria de produtos | Tipo | Fase I (g/l [(^1^)](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0007)) (a partir de 1.1.2007) | Fase II (g/l [(^1^)](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0007)) (a partir de 1.1.2010) |
 | --- | --- | --- | --- | --- |
 | a | Tintas mate para paredes e tectos interiores (brilho < 25@60°) | BA | 75 | 30 |
 | BS | 400 | 30 |  |  |
@@ -32,7 +32,7 @@ A. TEOR MÁXIMO DE COV PARA AS TINTAS E VERNIZES
 
 B. TEOR MÁXIMO DE COV PARA OS PRODUTOS DE RETOQUE DE VEÍCULOS
 
-|  | Subcategoria de produtos | Produtos de revestimento | COV (g/l [(^1^)](http://publications.europa.eu/resource/cellar/27e691d9-c19e-4c02-b7f4-6a568c59d49b.0018.03/DOC_1#E0008) (1.1.2007) |
+|  | Subcategoria de produtos | Produtos de revestimento | COV (g/l [(^1^)](http://publications.europa.eu/resource/cellar/d51a8ae6-37ac-450a-8f33-48aae8cf3350.0018.03/DOC_1#E0008) (1.1.2007) |
 | --- | --- | --- | --- |
 | a | Produtos de preparação e limpeza | Produtos de preparação | 850 |
 | Pré-detergente | 200 |  |  |
