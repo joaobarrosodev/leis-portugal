@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-07-04 | Directiva 86/280/CEE do Conselho de 12 de Junho de 1986 |
+| 2009-01-13 | leis-portugal (ato por identificar) |
