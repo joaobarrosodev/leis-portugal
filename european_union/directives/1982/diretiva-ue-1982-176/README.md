@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-03-27 | Directiva 82/176/CEE do Conselho, de 22 de Março de 1982 |
+| 2009-01-13 | leis-portugal (ato por identificar) |
