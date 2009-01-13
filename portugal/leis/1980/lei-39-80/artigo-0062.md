@@ -1,7 +1,23 @@
-###### Artigo 62.º — Assinatura do Ministro da República
+###### Artigo 62.º — Educação e juventude
 
-Os decretos regulamentares regionais são enviados ao Ministro da República para por ele serem assinados e mandados publicar, nos termos do disposto na alínea b) do artigo 65.º
+1 - Compete à Assembleia Legislativa legislar em matérias de educação e juventude.
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+2 - As matérias de educação e juventude abrangem, designadamente:
 
-> Aditado pelo/a Artigo 2.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31
+a) O sistema educativo regional, incluindo as respectivas organização, funcionamento, recursos humanos, equipamentos, administração e gestão dos estabelecimentos de educação e de ensino;
+
+b) A avaliação no sistema educativo regional e planos curriculares;
+
+c) A actividade privada de educação e sua articulação com o sistema educativo regional;
+
+d) A acção social escolar no sistema educativo regional;
+
+e) Os incentivos ao estudo e meios de combate ao insucesso e abandono escolares;
+
+f) O associativismo estudantil e juvenil;
+
+g) A mobilidade e o turismo juvenis;
+
+h) A regulação e a gestão de actividades e instalações destinadas aos jovens.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

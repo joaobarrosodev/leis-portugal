@@ -1,7 +1,7 @@
-###### Artigo 14.º — Eleitores
+###### Artigo 14.º — Princípio do adquirido autonómico
 
-1 - São eleitores nos círculos referidos no n.º 1 do artigo anterior os cidadãos portugueses inscritos no recenseamento eleitoral da respectiva área.
+1 - O processo de autonomia regional é de aprofundamento gradual e dinâmico.
 
-2 - São eleitores nos círculos referidos no n.º 3 do artigo anterior os cidadãos portugueses residentes na área desses círculos e que tenham nascido no território da Região.
+2 - A eventual suspensão, redução ou supressão, por parte dos órgãos de soberania, dos direitos, atribuições e competências da Região, resultantes da transferência operada pela legislação da República ou fundadas em legislação regional, deve ser devidamente fundamentada em razões ponderosas de interesse público e precedida de audição qualificada da Região.
 
-> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

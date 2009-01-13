@@ -1,5 +1,9 @@
-###### Artigo 106.º — Transferências de fundos para investimento
+###### Artigo 106.º — Representante da República
 
-De harmonia com o princípio da solidariedade nacional, o Estado dotará a Região dos meios financeiros necessários à realização dos investimentos constantes do plano de desenvolvimento económico e social regional que excedam a capacidade de financiamento dela, de acordo com o programa de transferências de fundos, nos termos da Lei de Finanças das Regiões Autónomas.
+1 - O Representante da República da Região é nomeado e exonerado pelo Presidente da República, ouvido o Governo da República.
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+2 - Salvo em caso de exoneração, o mandato do Representante da República tem a duração do mandato do Presidente da República e termina com a posse do novo Representante da República.
+
+3 - Em caso de vacatura do cargo, bem como nas suas ausências e impedimentos, o Representante da República é substituído pelo Presidente da Assembleia Legislativa.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

@@ -1,11 +1,11 @@
-###### Artigo 92.º — Quadros regionais e estatuto dos funcionários
+###### Artigo 127.º — Função pública regional
 
-1 - Haverá quadros regionais de funcionalismo nos diversos departamentos dependentes do Governo Regional, e quadros únicos interdepartamentais nos serviços, funções e categorias em que tal seja conveniente.
+1 - A administração regional autónoma tem quadros próprios que devem obedecer a critérios de economia de meios, de qualificação e de eficiência profissional.
 
-2 - A capacidade para o exercício de funções públicas nos serviços regionais, o regime de aposentação e o estatuto disciplinar são os definidos pela lei geral.
+2 - As bases e o regime geral do recrutamento para a função pública nos serviços regionais, da formação técnica, do regime de quadros e carreiras, do estatuto disciplinar e do regime de aposentação são os definidos por lei para a Administração Pública do Estado.
 
-3 - As habilitações literárias, a formação técnica e o regime de quadros e carreiras dos funcionários dos serviços regionais reger-se-ão pelos princípios fundamentais estabelecidos para os funcionários do Estado.
+3 - É garantida a mobilidade entre os quadros da administração regional autónoma, administração local e administração do Estado, sem prejuízo dos direitos adquiridos, designadamente em matéria de antiguidade e carreira.
 
-4 - O número e a dimensão dos quadros regionais devem obedecer a critérios de economia de meios, de qualificação e de eficiência profissional.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

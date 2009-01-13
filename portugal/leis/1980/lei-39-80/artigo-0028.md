@@ -1,13 +1,9 @@
-###### Artigo 18.º — Candidaturas
+###### Artigo 28.º — Candidaturas
 
-1 - Os Deputados são eleitos por listas apresentadas pelos partidos políticos, isoladamente ou em coligação, concorrentes em cada círculo eleitoral e contendo um número de candidatos efectivos igual ao dos mandatos atribuídos ao respectivo círculo, além de suplentes em número não superior a cinco.
+1 - Os deputados são eleitos por listas apresentadas pelos partidos políticos concorrentes em cada círculo eleitoral, isoladamente ou em coligação, podendo as listas integrar cidadãos não inscritos nos respectivos partidos.
 
-2 - As listas podem integrar cidadãos não inscritos nos respectivos partidos.
+2 - Ninguém pode ser candidato por mais de um círculo eleitoral, exceptuando o círculo regional de compensação, ou figurar em mais de uma lista.
 
-3 - Ninguém pode ser candidato por mais de um círculo eleitoral ou figurar em mais de uma lista.
-
-4 - No apuramento dos resultados aplicar-se-á, dentro de cada círculo, o sistema de representação proporcional e o método da média mais alta de Hondt.
-
-5 - Os mandatos que couberem a cada lista serão conferidos aos respectivos candidatos pela ordem de precedência indicada na declaração de candidatura.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

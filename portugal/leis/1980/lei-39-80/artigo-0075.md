@@ -1,33 +1,37 @@
-###### Artigo 44.º — Grupos parlamentares e representações parlamentares
+###### Artigo 75.º — Grupos parlamentares e representações parlamentares
 
-1 - Os Deputados eleitos por cada partido ou coligação de partidos podem constituir-se em grupo parlamentar ou representação parlamentar.
+1 - Os deputados eleitos por cada partido ou coligação de partidos podem constituir-se em grupo parlamentar.
 
-2 - Constituem direitos dos grupos parlamentares:
+2 - Constituem direitos de cada grupo parlamentar:
 
-a) Participar nas comissões da Assembleia em função do número dos seus membros, indicando os seus representantes nelas;
+a) Participar nas comissões da Assembleia Legislativa em função do número dos seus membros, indicando os seus representantes nelas;
 
-b) Ser ouvido na fixação da ordem do dia e interpor recurso para o Plenário da ordem do dia fixada;
+b) Ser ouvido na fixação da ordem do dia e interpor recurso para o plenário da ordem do dia fixada;
 
 c) Provocar, com a presença do Governo, o debate de questões de interesse público actual e urgente;
 
-d) Provocar, por meio de interpelação ao Governo, a abertura de dois debates em cada sessão legislativa sobre assuntos de política geral ou sectorial;
+d) Provocar, por meio de interpelação ao Governo Regional, a abertura de dois debates em cada sessão legislativa, sobre assuntos de política geral ou sectorial;
 
-e) Solicitar à Comissão Permanente que promova a convocação da Assembleia;
+e) Solicitar à comissão permanente que promova a convocação da Assembleia Legislativa;
 
 f) Requerer a constituição de comissões parlamentares de inquérito;
 
 g) Exercer iniciativa legislativa;
 
-h) Apresentar moções de rejeição do Programa do Governo;
+h) Apresentar moções de rejeição do programa do Governo Regional;
 
-i) Apresentar moções de censura ao Governo;
+i) Apresentar moções de censura;
 
-j) Ser informado, regular e directamente, pelo Governo sobre o andamento dos principais assuntos de interesse público.
+j) Ser informado, regular e directamente, pelo Governo Regional sobre o andamento dos principais assuntos de interesse público.
 
-3 - Constituem direitos das representações parlamentares os previstos nas alíneas a), b), d), g) e j) do número anterior.
+3 - O deputado que seja o único representante de um partido ou coligação pode constituir-se como representação parlamentar.
 
-4 - Cada grupo parlamentar ou representação parlamentar tem direito a dispor de locais de trabalho na sede e restantes instalações da Assembleia Legislativa Regional, bem como de pessoal técnico e administrativo da sua confiança, nos termos que a lei determinar.
+4 - Constituem direitos das representações parlamentares os previstos nas alíneas a), b), d), g) e j) do n.º 2 do presente artigo.
 
-5 - Aos Deputados não integrados em grupos parlamentares ou representações parlamentares são assegurados direitos e garantias mínimos, nos termos do Regimento.
+5 - Cada grupo parlamentar ou representação parlamentar tem direito a dispor de locais de trabalho na sede e restantes instalações da Assembleia Legislativa, bem como de pessoal técnico e administrativo da sua confiança, nos termos que a lei determinar.
+
+6 - Aos deputados não integrados em grupos parlamentares ou representações parlamentares são assegurados direitos e garantias mínimos, nos termos do Regimento da Assembleia Legislativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

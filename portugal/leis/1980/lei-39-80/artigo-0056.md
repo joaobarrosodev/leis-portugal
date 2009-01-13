@@ -1,11 +1,27 @@
-###### Artigo 56.º — Responsabilidade civil e criminal
+###### Artigo 56.º — Infra-estruturas, transportes e comunicações
 
-1 - Os membros do Governo Regional são civil e criminalmente responsáveis pelos actos que praticarem.
+1 - Compete à Assembleia Legislativa legislar em matérias de infra-estruturas, transportes e comunicações.
 
-2 - Nenhum membro do Governo pode ser detido ou preso sem autorização da Assembleia Legislativa Regional, salvo por crime doloso a que corresponda pena de prisão cujo limite máximo seja superior a três anos e em flagrante delito.
+2 - As matérias de infra-estruturas, transportes e comunicações abrangem, designadamente:
 
-3 - Movido procedimento criminal contra algum membro do Governo Regional e acusado este definitivamente, a Assembleia Legislativa Regional decidirá se o membro do Governo deve ou não ser suspenso para efeito de seguimento do processo, sendo obrigatória a decisão de suspensão quando se trate de crime doloso a que corresponda pena de prisão cujo limite máximo seja superior a três anos.
+a) Os equipamentos sociais;
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+b) O regime de empreitadas e obras públicas;
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31
+c) As concessões de obras públicas e de serviços públicos;
+
+d) A construção civil;
+
+e) O trânsito e vias de circulação, incluindo a fixação dos limites de velocidade;
+
+f) Os portos, marinas e outras infra-estruturas portuárias civis;
+
+g) Os aeroportos, aeródromos, heliportos e outras infra-estruturas aeroportuárias civis;
+
+h) Os transportes terrestres, marítimos e aéreos;
+
+i) As telecomunicações;
+
+j) A distribuição postal e de mercadorias.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

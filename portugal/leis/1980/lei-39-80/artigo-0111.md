@@ -1,5 +1,5 @@
-###### Artigo 111.º — Activo e passivo próprios
+###### Artigo 111.º — Participação em órgãos da República
 
-A Região tem activo e passivo próprios, competindo-lhe administrar e dispor do seu património.
+A Região participa na determinação, condução e execução das políticas gerais do Estado sobre matérias que lhe digam respeito através dos órgãos competentes, de acordo com o estabelecido no presente Estatuto e na lei.
 
-> Alterado pelo/a Artigo 5.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

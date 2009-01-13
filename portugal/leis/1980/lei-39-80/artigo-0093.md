@@ -1,5 +1,23 @@
-###### Artigo 93.º — Intercomunicabilidade de quadros
+###### Artigo 93.º — Estatuto remuneratório dos titulares de cargos políticos
 
-Aos funcionários dos quadros da administração regional e da administração central é garantida a mobilidade profissional e territorial entre os respectivos quadros, sem prejuízo dos direitos adquiridos em matéria de antiguidade e carreira.
+1 - O Presidente da Assembleia Legislativa e o Presidente do Governo Regional têm estatuto remuneratório idêntico ao de ministro.
+
+2 - Os deputados à Assembleia Legislativa percebem mensalmente um vencimento correspondente ao dos deputados à Assembleia da República, deduzido da percentagem de 3,5 %.
+
+3 - O Vice-Presidente do Governo Regional percebe mensalmente um vencimento correspondente à metade da soma do vencimento do Presidente do Governo Regional com o vencimento de um secretário regional.
+
+4 - O Vice-Presidente do Governo Regional tem direito a uma verba para despesas de representação igual à metade da soma da verba equivalente auferida pelo Presidente do Governo Regional com a verba equivalente auferida por um secretário regional.
+
+5 - Os Secretários Regionais têm estatuto remuneratório idêntico ao dos Secretários de Estado e os Subsecretários Regionais ao dos Subsecretários de Estado.
+
+6 - Os vice-presidentes da Assembleia Legislativa e os presidentes dos grupos parlamentares têm direito a um abono mensal para despesas de representação no montante de 25 % do vencimento do Presidente da Assembleia Legislativa.
+
+7 - Os vice-presidentes dos grupos parlamentares, os deputados constituídos em representação parlamentar e os presidentes das comissões parlamentares têm direito a um abono mensal para despesas de representação no montante de 20 % do vencimento do Presidente da Assembleia Legislativa.
+
+8 - Os secretários da mesa e os relatores das comissões parlamentares têm direito a um abono mensal para despesas de representação no montante de 15 % do vencimento do Presidente da Assembleia Legislativa.
+
+9 - Os restantes deputados não referidos nos n.os 6, 7 e 8 têm direito a um abono mensal para despesas de representação no montante de 10 % do vencimento do Presidente da Assembleia Legislativa, desde que desempenhem o respectivo mandato em regime de dedicação exclusiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01

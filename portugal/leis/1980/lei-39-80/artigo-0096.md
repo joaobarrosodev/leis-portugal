@@ -1,5 +1,9 @@
-###### Artigo 96.º — Objectivos do plano de desenvolvimento económico e social
+###### Artigo 96.º — Registo de interesses
 
-O plano de desenvolvimento económico e social da Região tem como objectivo promover o aproveitamento das potencialidades regionais, o crescimento económico, o desenvolvimento harmonioso e integrado do arquipélago, o bem-estar e a qualidade de vida do povo açoriano e a coordenação das políticas económica, social, cultural e ambiental.
+1 - É criado um registo público de interesses na Assembleia Legislativa, a ser regulado por decreto legislativo regional.
 
-> Aditado pelo/a Artigo 2.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+2 - O registo de interesses consiste na inscrição, em documento próprio, de todas as actividades de titulares de cargos políticos susceptíveis de relevar em matéria de incompatibilidade ou impedimento.
+
+3 - O registo é público e pode ser consultado por quem o solicitar.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

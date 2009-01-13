@@ -1,11 +1,29 @@
-###### Artigo 47.º — Constituição
+###### Artigo 47.º — Discussão e votação
 
-1 - O Governo Regional é constituído pelo Presidente e pelos Secretários Regionais.
+1 - A discussão de projectos e propostas de decreto legislativo regional e de anteprojectos ou antepropostas de lei compreende um debate na generalidade e outro na especialidade.
 
-2 - O Governo Regional pode incluir Vice-Presidentes e Subsecretários Regionais.
+2 - A votação compreende uma votação na generalidade, uma votação na especialidade e uma votação final global.
 
-3 - O número e a denominação dos membros do Governo, a área da sua competência e a orgânica dos departamentos governamentais serão fixados por decreto regulamentar regional.
+3 - Os projectos de Estatuto Político-Administrativo e de lei relativa à eleição dos deputados à Assembleia Legislativa são aprovados por maioria de dois terços dos deputados em efectividade de funções.
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+4 - Carecem de maioria de dois terços dos deputados presentes, desde que superior à maioria absoluta dos deputados em efectividade de funções:
 
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 9/87 - Diário da República n.º 71/1987, Série I de 1987-03-26](https://diariodarepublica.pt/dr/detalhe/lei/9-1987-666494), em vigor a partir de 1987-03-31
+a) A aprovação do Regimento da Assembleia Legislativa;
+
+b) A eleição dos membros de entidades administrativas independentes regionais que lhe couber designar;
+
+c) A eleição de provedores sectoriais regionais.
+
+5 - Carecem de maioria absoluta dos deputados em efectividade de funções:
+
+a) A rejeição do programa do Governo Regional;
+
+b) A aprovação de moções de censura;
+
+c) A rejeição de moções de confiança;
+
+d) A criação ou extinção de autarquias locais;
+
+e) A eleição de titulares de cargos ou órgãos, em representação da Região, previstos na lei.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

@@ -1,11 +1,5 @@
-###### Artigo 109.º — Empréstimos
+###### Artigo 109.º — Instrumentos de cooperação com a República
 
-1 - Para fazer face a dificuldades de tesouraria, a Região poderá movimentar junto do Banco de Portugal, sem quaisquer encargos de juros, até 10% do valor correspondente ao das receitas cobradas no penúltimo ano.
+A Região e a República, no âmbito das respectivas atribuições, podem celebrar acordos e recorrer a quaisquer outros meios de cooperação adequados à prossecução dos seus objectivos comuns.
 
-2 - A Região pode ainda, para o mesmo efeito, recorrer a empréstimos de curto prazo, que deverão estar liquidados no último dia do ano.
-
-3 - A Região pode também contrair empréstimos internos e externos, a médio e a longo prazos, exclusivamente destinados a financiar investimentos.
-
-4 - A contracção de empréstimos externos depende de prévia autorização da Assembleia da República, após a audição do Governo da República.
-
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13

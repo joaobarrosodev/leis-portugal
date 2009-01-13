@@ -1,7 +1,5 @@
-###### Artigo 114.º — Sucessão da Região às juntas gerais e Junta Regional
+###### Artigo 114.º — Audição pelo Presidente da República sobre o exercício de competências políticas
 
-1 - A Região sucede nas posições derivadas de contratos outorgados pelas juntas gerais ou pela Junta Regional dos Açores.
+Os órgãos de governo regional devem ser ouvidos pelo Presidente da República antes da dissolução da Assembleia Legislativa e da marcação da data para a realização de eleições regionais ou de referendo regional, nos termos do n.º 2 do artigo 229.º da Constituição.
 
-2 - As competências conferidas por lei às juntas gerais ou à Junta Regional dos Açores são atribuídas aos órgãos regionais.
-
-> Alterado pelo/a Artigo 1.º do/a [Lei n.º 61/98 - Diário da República n.º 197/1998, Série I-A de 1998-08-27](https://diariodarepublica.pt/dr/detalhe/lei/61-1998-448681), em vigor a partir de 1998-09-01
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 2/2009 - Diário da República n.º 7/2009, Série I de 2009-01-12](https://diariodarepublica.pt/dr/detalhe/lei/2-2009-397322), em vigor a partir de 2009-01-13
