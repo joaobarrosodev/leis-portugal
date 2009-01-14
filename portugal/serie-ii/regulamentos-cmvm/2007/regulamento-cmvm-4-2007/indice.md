@@ -38,10 +38,20 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Meios Humanos Técnicos e Materiais](anexo-i/anexo.md)
+
+[A - Meios Humanos](anexo-i/a-meios-humanos.md)
+
+[B - Meios técnicos e materiais](anexo-i/b-meios-tecnicos-e-materiais.md)
 
 [Anexo II — Fundos próprios](anexo-ii/anexo.md)
 
 [Anexo III — Modelo A - Informação mensal](anexo-iii/anexo.md)
+
+[Modelo A - Informação mensal](anexo-iii/modelo-a-informacao-mensal.md)
+
+[Modelo B - Ficheiros informáticos](anexo-iii/modelo-b-ficheiros-informaticos.md)
 
 [Anexo IV — Informação mensal de fundos de garantia](anexo-iv/anexo.md)

@@ -2,7 +2,7 @@
 
 1 - A entidade gestora remete à CMVM:
 
-a) Até ao dia 20 do mês seguinte àquele a que respeita, a informação mensal e os ficheiros informáticos elaborados, respectivamente, de acordo com os modelos A e B constantes do Anexo III ao presente Regulamento, bem como desagregação mais analítica das rubricas da demonstração dos resultados quando expressamente solicitado pela CMVM;
+a) Até ao dia 20 do mês seguinte àquele a que respeita, a informação mensal elaborada de acordo com as normas definidas em Instrução da CMVM, bem como desagregação mais analítica das rubricas da demonstração dos resultados quando expressamente solicitado pela CMVM;
 
 b) Até à data legalmente prevista para a sua divulgação, informação semestral, incluindo o balanço e demonstração dos resultados e respectivos anexos, o parecer do auditor, bem como a informação mencionada na alínea a) do artigo 12.º do presente Regulamento, acompanhada de um relatório sumário onde se evidencie o cumprimento do disposto no n.º 2 do artigo 8.º;
 
@@ -10,7 +10,7 @@ c) Até à data legalmente prevista para a sua publicação, o seu relatório de
 
 d) Até ao final do primeiro semestre de cada ano, com referência ao ano anterior, o relatório e o parecer referidos no artigo 8.º;
 
-e) Até ao dia 20 do mês seguinte àquele a que respeita, a informação mensal sobre os fundos de garantia referidos no ponto v) da alínea b) do artigo 12.º nos termos do modelo constante do anexo IV ao presente Regulamento;
+e) Até ao dia 20 do mês seguinte àquele a que respeita, a informação mensal sobre os fundos de garantia referidos no ponto v) da alínea b) do artigo 12.º nos termos definidos em Instrução da CMVM;
 
 f) Até à data legalmente prevista para a publicação das contas anuais da entidade gestora, os relatórios de gestão e as contas anuais dos fundos de garantia referidos na alínea anterior, acompanhadas da certificação emitida pelo respectivo revisor oficial de contas;
 
@@ -35,3 +35,5 @@ a) Imediatamente, no caso da alínea a) e b);
 b) No prazo de oito dias, nos restantes casos.
 
 4 - As sanções contra-ordenacionais e penais são comunicadas pelo destinatário da sanção, no prazo de três dias a contar do conhecimento da decisão, mesmo que não definitiva ou transitada em julgado, salvo se entretanto a entidade gestora já tiver procedido a essa comunicação.
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 6/2008 - Diário da República n.º 8/2009, Série II de 2009-01-13](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/6-2008-3412892), em vigor a partir de 2009-01-14.
