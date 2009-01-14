@@ -16,4 +16,6 @@ d) Ordenar aos caçadores que descarreguem as armas, as coloquem no chão e se a
 
 4 - A acção fiscalizadora dos guardas florestais auxiliares é exercida numa ou mais zonas de caça.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 9/2009 - Diário da República n.º 6/2009, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2009-396926), em vigor a partir de 2009-01-14
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 201/2005 - Diário da República n.º 226/2005, Série I-A de 2005-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2005-481498), em vigor a partir de 2005-11-29
