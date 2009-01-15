@@ -1,11 +1,11 @@
 ###### Artigo 12.º — Alteração e extinção das zonas de intervenção florestal
 
-1 - A área territorial das ZIF pode ser objecto de alteração com uma periodicidade não inferior a cinco anos.
+1 - A área territorial das ZIF pode ser objecto de alteração, com uma periodicidade não inferior a um ano, por despacho do presidente da AFN.
 
 2 - As ZIF podem ser extintas por iniciativa dos proprietários e produtores florestais, devendo estes representar, no mínimo, 50% do universo dos proprietários e produtores florestais aderentes e deter, em conjunto, pelo menos metade da área da ZIF.
 
-3 - Os proprietários e produtores florestais que decidam sair da ZIF podem fazê-lo após aprovação de um plano de gestão florestal pela DGRF.
+3 - Os proprietários ou outros produtores florestais que decidam deixar de integrar a ZIF podem fazê-lo após aprovação, pela AFN, de um plano de gestão florestal específico para a sua propriedade, independentemente da área que esta comporte.
 
-4 - A DGRF, quando não sejam cumpridas as normas do plano de gestão florestal e do plano de defesa da floresta ou deixem de verificar-se os requisitos ou condições fundamentais que justificaram a sua criação, propõe ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas a extinção da ZIF.
+4 - Em caso de incumprimento das normas do PGF ou do PEIF e ainda quando deixem de se verificar os requisitos ou condições fundamentais que justificaram a sua criação, o presidente da AFN pode, após a audiência dos interessados, decidir a extinção das ZIF, através de despacho publicado na 2.ª série do Diário da República e devidamente publicitado no sítio da Internet da AFN e dos respectivos municípios.
 
-5 - A alteração e a extinção das ZIF são objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15

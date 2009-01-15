@@ -1,13 +1,17 @@
 ###### Artigo 4.º — Objectivos das zonas de intervenção florestal
 
-São objectivos fundamentais das ZIF:
+São objectivos das ZIF:
 
-a) Promover a gestão sustentável dos espaços florestais que as integram;
+a) Garantir uma adequada e eficiente gestão dos espaços florestais, com a atribuição concreta de responsabilidades;
 
-b) Coordenar, de forma planeada, a protecção dos espaços florestais e naturais;
+b) Ultrapassar os bloqueios fundamentais à intervenção florestal, nomeadamente a estrutura da propriedade privada, em particular nas regiões de minifúndio;
 
-c) Reduzir as condições de ignição e de propagação de incêndios;
+c) Infra-estruturar o território, tornando-o mais resiliente aos incêndios florestais, garantindo a sobrevivência dos investimentos e do património constituído;
 
-d) Coordenar a recuperação dos espaços florestais e naturais quando afectados por incêndios;
+d) Conferir coerência territorial à intervenção da administração central e local e dos demais agentes com intervenção nos espaços florestais e evitar a pulverização no território das acções e dos recursos financeiros;
 
-e) Dar coerência territorial e eficácia à acção da administração central e local e dos demais agentes com intervenção nos espaços florestais.
+e) Concretizar territorialmente as orientações constantes na Estratégia Nacional para as Florestas, nos instrumentos de planeamento de nível superior, como o Plano Nacional de Defesa da Floresta contra Incêndios, os planos regionais de ordenamento florestal (PROF), os planos directores municipais (PDM), os planos municipais de defesa da floresta contra incêndios (PMDFCI), os planos especiais de ordenamento do território e outros planos que se entendam relevantes;
+
+f) Integrar as diferentes vertentes da política para os espaços florestais, designadamente a gestão sustentável dos espaços florestais, conservação da natureza e da biodiversidade, conservação e protecção do solo e dos recursos hídricos, desenvolvimento rural, protecção civil, fiscalidade, especialmente em regiões afectadas por agentes bióticos e abióticos e que necessitem de um processo rápido de recuperação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15

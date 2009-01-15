@@ -1,11 +1,13 @@
 ###### Artigo 7.º — Consulta prévia
 
-1 - A intenção de constituição de uma ZIF é divulgada através da realização de, pelo menos, uma reunião promovida pelo núcleo fundador e publicitada, com a antecedência mínima de 15 dias, por edital nos locais do estilo e anúncio num jornal de expansão nacional, bem como na página da Internet da Direcção-Geral dos Recursos Florestais (DGRF).
+1 - Para a constituição de uma ZIF é obrigatória a realização de, pelo menos, uma reunião promovida pelo núcleo fundador e a sua publicitação, com a antecedência mínima de 15 dias, por edital nos locais de estilo, por anúncio em jornal regional, bem como nos sítios da Internet da Autoridade Florestal Nacional (AFN) e dos municípios abrangidos pela ZIF.
 
 2 - A publicitação referida no número anterior inclui a carta com a delimitação territorial proposta para a ZIF referenciada à carta militar na escala de 1:25000.
 
-3 - A reunião é realizada em localidades sede da freguesia ou do concelho da área geográfica abrangida pela ZIF.
+3 - A reunião é realizada em localidade integrante do concelho da área geográfica abrangida pela ZIF.
 
 4 - Compete ao núcleo fundador registar em acta a identificação e opinião de cada participante.
 
 5 - Na reunião está presente um representante da DGRF, responsável pela validação da acta.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15

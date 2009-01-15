@@ -12,7 +12,9 @@
 
 [Artigo 4.º — Objectivos das zonas de intervenção florestal](artigo-0004.md)
 
-[Artigo 5.º — Delimitação das zonas de intervenção florestal](artigo-0005.md)
+[Artigo 4.º-A — Princípios gerais de organização territorial das zonas de intervenção florestal](artigo-0004-a.md)
+
+[Artigo 5.º — Critérios de delimitação territorial das zonas de intervenção florestal](artigo-0005.md)
 
 ### Capítulo II — Processo de constituição, alteração e extinção das zonas de intervenção florestal
 
@@ -23,6 +25,8 @@
 [Artigo 8.º — Consulta pública](artigo-0008.md)
 
 [Artigo 9.º — Audiência final](artigo-0009.md)
+
+[Artigo 9.º-A — Oneração e ampliação de servidões administrativas](artigo-0009-a.md)
 
 [Artigo 10.º — Requerimento para a criação das zonas de intervenção florestal](artigo-0010.md)
 
@@ -48,7 +52,7 @@
 
 [Artigo 19.º — Plano de gestão florestal](artigo-0019.md)
 
-[Artigo 20.º — Plano de defesa da floresta](artigo-0020.md)
+[Artigo 20.º — Plano específico de intervenção florestal](artigo-0020.md)
 
 [Artigo 21.º — Outros planos específicos](artigo-0021.md)
 
@@ -56,7 +60,7 @@
 
 [Artigo 23.º — Aprovação dos planos](artigo-0023.md)
 
-[Artigo 24.º — Execução dos planos](artigo-0024.md)
+[Artigo 24.º — Responsabilidade na execução dos planos](artigo-0024.md)
 
 [Artigo 25.º — Financiamento](artigo-0025.md)
 
@@ -64,7 +68,7 @@
 
 ### Capítulo V — Fiscalização e sanções
 
-[Artigo 27.º — Competências](artigo-0027.md)
+[Artigo 27.º — Fiscalização](artigo-0027.md)
 
 [Artigo 28.º — Contra-ordenações](artigo-0028.md)
 
@@ -82,4 +86,10 @@
 
 [Artigo 34.º — Dever de colaboração](artigo-0034.md)
 
+[Artigo 34.º-A — Manual de procedimentos](artigo-0034-a.md)
+
 [Artigo 35.º — Prova de titularidade](artigo-0035.md)
+
+[Artigo 35.º-A — Assembleias gerais de aderentes](artigo-0035-a.md)
+
+[Assinatura](assinatura.md)

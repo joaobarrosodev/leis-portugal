@@ -1,9 +1,15 @@
-###### Artigo 20.º — Plano de defesa da floresta
+###### Artigo 20.º — Plano específico de intervenção florestal
 
-1 - A área territorial da ZIF é abrangida por um plano de defesa da floresta.
+1 - Toda a área territorial da ZIF é abrangida por um PEIF.
 
-2 - O plano de defesa da floresta aplica os princípios orientadores e acções estabelecidos nos planos de defesa da floresta de âmbito municipal ou intermunicipal.
+2 - O PEIF aplica os princípios e orientações constantes nos PROF e em planos de defesa da floresta contra agentes bióticos e abióticos de nível regional ou municipal, é de carácter obrigatório, urgente e simplificado e tem em conta a natureza das acções a implementar.
 
-3 - O plano de defesa da floresta deve conter os elementos previstos na Portaria n.º 1185/2004, de 15 de Setembro.
+3 - O PEIF aplica-se a toda a área territorial da ZIF de forma a conferir coerência territorial às acções de infra-estruturação.
 
-4 - O plano de defesa da floresta é elaborado para um período temporal de cinco anos e é actualizado anualmente.
+4 - O PEIF tem uma vigência de cinco anos e está sujeito a revisões anuais para poder incorporar possíveis alterações à área territorial da ZIF.
+
+5 - O PEIF é elaborado e apresentado para aprovação à AFN no prazo máximo de seis meses após a publicação do despacho a que se refere o artigo 11.º e prevê o início imediato das acções estipuladas após comunicação da aprovação.
+
+6 - A elaboração do PEIF obedece às regras previstas no regime jurídico dos planos de ordenamento, de gestão e de intervenção de âmbito florestal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15

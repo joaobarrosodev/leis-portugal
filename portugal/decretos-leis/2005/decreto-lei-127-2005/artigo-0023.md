@@ -1,13 +1,21 @@
 ###### Artigo 23.º — Aprovação dos planos
 
-1 - Elaborados os planos referidos nos artigos 19.º, 20.º e 21.º, os mesmos são submetidos a apreciação geral dos proprietários e produtores florestais abrangidos pela área territorial da ZIF, através de consulta pública por edital, durante 30 dias, devendo quaisquer sugestões ser apresentadas à entidade gestora da ZIF por escrito e no prazo de 15 dias a contar do termo daquele período, para esta proceder às correcções a que houver lugar.
+1 - A elaboração dos PGF e dos PEIF obedece às regras previstas no regime jurídico dos planos de ordenamento, de gestão e de intervenção de âmbito florestal.
 
-2 - O plano de defesa da floresta é obrigatoriamente submetido a parecer da respectiva comissão municipal ou intermunicipal de defesa da floresta contra incêndios, a emitir no prazo de 30 dias, findo o qual se considera favorável.
+2 - Previamente à apresentação à AFN para aprovação, os planos referidos no número anterior são submetidos à apreciação, em assembleia geral de todos os proprietários e produtores florestais abrangidos pela área territorial da ZIF, que podem consultar o plano nos 20 dias subsequentes.
 
-3 - Os planos específicos previstos no artigo 21.º devem ser submetidos a parecer das entidades que a DGRF entenda conveniente consultar.
+3 - Quaisquer sugestões têm de ser apresentadas à entidade gestora da ZIF por escrito no prazo referido no número anterior, que procede às alterações a que houver lugar.
 
-4 - Consideram-se os planos validados se aceites pela maioria dos proprietários e produtores florestais aderentes à ZIF e que detenham em conjunto pelo menos metade da superfície dos espaços florestais àquela pertencentes.
+4 - Findo o prazo previsto no número anterior, é realizada uma assembleia geral para apreciação da última versão do plano.
 
-5 - Após a consulta pública, a recolha dos pareceres e a validação de acordo com os números anteriores, os planos são submetidos pela entidade gestora da ZIF à aprovação da DGRF.
+5 - A AFN tem um prazo de 20 dias para apreciar os planos, findo o qual deve ser comunicada a decisão à entidade gestora da ZIF.
 
-6 - A DGRF informa a entidade gestora da ZIF, no prazo máximo de 30 dias, de qual a decisão tomada sobre os planos referidos nos números anteriores.
+6 - No decurso do prazo referido no número anterior, os planos são submetidos a parecer das entidades que a AFN deva consultar nos termos de legislação especial aplicável e as que entenda conveniente consultar, o qual deve ser emitido no prazo de 15 dias contados da data do pedido, suspendendo-se o prazo previsto no número anterior.
+
+7 - Findo o prazo referido no número anterior sem que o parecer seja emitido, considera-se o mesmo favorável.
+
+8 - Uma vez decorrido o prazo de 20 dias previsto no n.º 5 e sem prejuízo das suspensões a que se refere o n.º 6, caso não haja qualquer comunicação à entidade gestora da ZIF, consideram-se aprovados os planos.
+
+9 - Caso o PEIF se refira à defesa da floresta contra incêndios, é obrigatoriamente submetido a aprovação da respectiva comissão municipal de defesa da floresta, a emitir no prazo de 15 dias, interrompendo-se neste caso o prazo previsto no n.º 5.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15

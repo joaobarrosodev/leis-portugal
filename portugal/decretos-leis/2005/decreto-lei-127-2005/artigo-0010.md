@@ -1,19 +1,25 @@
 ###### Artigo 10.º — Requerimento para a criação das zonas de intervenção florestal
 
-1 - O pedido de criação da ZIF efectua-se mediante requerimento dirigido ao Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+1 - O pedido de criação das ZIF efectua-se mediante requerimento, apresentado pelo núcleo fundador junto do presidente da AFN, que deve preencher cumulativamente os seguintes requisitos:
 
-2 - O requerimento é apresentado pelo núcleo fundador junto da DGRF e deve preencher os requisitos seguintes:
+a) Ser subscrito por um mínimo de 10 proprietários ou outros produtores florestais da área ZIF ou por todos os órgãos de administração de baldios da área ZIF no caso da alínea b) do n.º 2 do artigo 5.º;
 
-a) Ser subscrito por um mínimo de 30 proprietários e produtores florestais da área ZIF;
+b) Os subscritores sejam detentores, em conjunto, de pelo menos metade dos espaços florestais existentes na área proposta para a ZIF.
 
-b) Os subscritores serem detentores, em conjunto, de pelo menos metade da área proposta para a ZIF.
+2 - O requerimento referido no número anterior é instruído com os seguintes elementos:
 
-3 - O requerimento é instruído com os seguintes documentos:
+a) Cartografia de delimitação territorial da ZIF e sua localização administrativa e memória descritiva que cumpra os critérios previstos no artigo 5.º;
 
-a) Os referidos no n.º 1 do artigo 8.º, com as correcções resultantes do processo de consulta pública;
+b) Indicação da entidade gestora da ZIF;
 
-b) A acta da reunião realizada no âmbito da audiência final, validada pelo representante da DGRF.
+c) Declaração, sob compromisso de honra, com assinatura reconhecida dos responsáveis da entidade promotora da ZIF, em como o conjunto dos documentos apresentados são verídicos, correspondem a documentos autênticos e que se obrigam ao cumprimento das normas previstas no presente decreto-lei.
 
-4 - Nos casos previstos no n.º 4 do artigo 8.º, o núcleo fundador assume a responsabilidade pelo cumprimento do requisito previsto na alínea b) do n.º 2.
+3 - Os documentos referidos no n.º 1 e nas alíneas a) e b) do número anterior são remetidos à AFN em formato digital.
 
-5 - A DGRF, no prazo de 30 dias a contar da recepção do requerimento, comunica aos interessados qual o parecer final sobre o mesmo.
+4 - O núcleo fundador, e posteriormente a entidade gestora da ZIF, assume a responsabilidade pela existência e manutenção de todos os documentos autênticos referidos no n.º 1 do artigo 8.º em arquivo próprio, com as correcções resultantes do processo de consulta pública, bem como da acta da reunião realizada no âmbito da audiência final, devidamente validada pelo representante da AFN, os quais podem ser sempre solicitados pela AFN.
+
+5 - A AFN comunica aos interessados, no prazo de 30 dias a contar da recepção do requerimento, qual a decisão sobre o mesmo, findos os quais o requerimento considera-se tacitamente deferido.
+
+6 - A comunicação referida no número anterior efectua-se após a realização da audiência de interessados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 15/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2009-397362), em vigor a partir de 2009-01-15
