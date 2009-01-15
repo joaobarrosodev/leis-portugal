@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2003-11-26 | Resolução da Assembleia Legislativa Regional n.º 15/2003/A |
+| 2009-01-15 | Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 3/2009/A |
