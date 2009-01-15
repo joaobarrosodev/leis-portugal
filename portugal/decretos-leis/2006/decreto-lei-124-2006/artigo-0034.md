@@ -6,4 +6,6 @@
 
 3 - A Guarda Nacional Republicana, a Autoridade Nacional de Protecção Civil e as Forças Armadas articulam as formas de participação das acções previstas no n.º 1, sem prejuízo das respectivas cadeias de comando.
 
-4 - Compete à Direcção-Geral de Recursos Florestais coordenar com as Forças Armadas as acções que estas vierem a desenvolver na abertura de faixas de gestão de combustível e nas acções de gestão de combustível dos espaços da floresta, bem como ouvir o ICN, quando estas acções se realizem em áreas protegidas.
+4 - Compete à Autoridade Florestal Nacional coordenar com as Forças Armadas as acções que estas vierem a desenvolver na abertura de faixas de gestão de combustível e nas acções de gestão de combustível dos espaços florestais, bem como articular com o ICNB, I. P., quando estas acções se realizem em áreas protegidas, dando conhecimento à comissão municipal de defesa da floresta.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

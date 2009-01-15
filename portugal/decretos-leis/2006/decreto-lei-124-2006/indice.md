@@ -6,13 +6,25 @@
 
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º — Sistema Nacional de Defesa da Floresta contra Incêndios](artigo-0002.md)
+[Artigo 2.º — Sistema de Defesa da Floresta contra Incêndios](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
 ### Capítulo II — Planeamento de defesa da floresta contra incêndios
 
-#### Secção I — Elementos de planeamento
+#### Secção I — Comissões de defesa da floresta
+
+> Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
+
+[Artigo 3.º-A — Âmbito, natureza e missão](artigo-0003-a.md)
+
+[Artigo 3.º-B — Atribuições](artigo-0003-b.md)
+
+[Artigo 3.º-C — Composição das comissões distritais](artigo-0003-c.md)
+
+[Artigo 3.º-D — Composição das comissões municipais](artigo-0003-d.md)
+
+#### Secção II — Elementos de planeamento
 
 [Artigo 4.º — Índice de risco temporal de incêndio florestal](artigo-0004.md)
 
@@ -20,23 +32,23 @@
 
 [Artigo 6.º — Zonas críticas](artigo-0006.md)
 
-#### Secção II — Planeamento da defesa da floresta contra incêndios
+#### Secção III — Planeamento da defesa da floresta contra incêndios
 
 [Artigo 7.º — Planeamento da defesa da floresta contra incêndios](artigo-0007.md)
 
 [Artigo 8.º — Plano Nacional de Defesa da Floresta contra Incêndios](artigo-0008.md)
 
-[Artigo 9.º — Planeamento regional de defesa da floresta contra incêndios](artigo-0009.md)
+[Artigo 9.º — Planeamento distrital de defesa da floresta contra incêndios](artigo-0009.md)
 
-[Artigo 10.º — Planeamento municipal e intermunicipal de defesa da floresta contra incêndios](artigo-0010.md)
+[Artigo 10.º — Planeamento municipal de defesa da floresta contra incêndios](artigo-0010.md)
 
-[Artigo 11.º — Planeamento local de defesa da floresta contra incêndios](artigo-0011.md)
+[Artigo 11.º — Relação entre instrumentos de planeamento](artigo-0011.md)
 
 ### Capítulo III — Medidas de organização do território, de silvicultura e de infra-estruturação
 
 #### Secção I — Organização do território
 
-[Artigo 12.º — Redes regionais de defesa da floresta contra incêndios](artigo-0012.md)
+[Artigo 12.º — Redes de defesa da floresta contra incêndios](artigo-0012.md)
 
 [Artigo 13.º — Redes de faixas de gestão de combustível](artigo-0013.md)
 
@@ -46,7 +58,7 @@
 
 [Artigo 15.º — Redes secundárias de faixas de gestão de combustível](artigo-0015.md)
 
-[Artigo 16.º — Edificação em zonas de elevado risco de incêndios](artigo-0016.md)
+[Artigo 16.º — Condicionalismos à edificação](artigo-0016.md)
 
 #### Secção III — Defesa da floresta
 
@@ -54,7 +66,7 @@
 
 [Artigo 18.º — Redes primárias de faixas de gestão de combustível](artigo-0018.md)
 
-[Artigo 19.º — Depósitos de madeiras e de outros produtos inflamáveis](artigo-0019.md)
+[Artigo 19.º — Depósito de madeiras e de outros produtos inflamáveis](artigo-0019.md)
 
 [Artigo 20.º — Normalização das redes regionais de defesa da floresta](artigo-0020.md)
 
@@ -68,13 +80,13 @@
 
 [Artigo 23.º — Excepções](artigo-0023.md)
 
-[Artigo 24.º — Sinalização das zonas críticas](artigo-0024.md)
+[Artigo 24.º — Informação das zonas críticas](artigo-0024.md)
 
 [Artigo 25.º — Sensibilização e divulgação](artigo-0025.md)
 
 ### Capítulo V — Uso do fogo
 
-[Artigo 26.º — Fogo controlado](artigo-0026.md)
+[Artigo 26.º — Fogo técnico](artigo-0026.md)
 
 [Artigo 27.º — Queimadas](artigo-0027.md)
 
@@ -100,7 +112,7 @@
 
 [Artigo 35.º — Combate, rescaldo e vigilância pós-incêndio](artigo-0035.md)
 
-[Artigo 36.º — Remoção de materiais queimados](artigo-0036.md)
+[Artigo 36.º — Recuperação de áreas ardidas](artigo-0036.md)
 
 ### Capítulo VII — Fiscalização
 
@@ -118,7 +130,7 @@
 
 ### Capítulo IX — Disposições transitórias e finais
 
-[Artigo 42.º — Planos municipais de defesa da floresta contra incêndios](artigo-0042.md)
+[Artigo 42.º — Elaboração e revisão dos planos de defesa da floresta contra incêndios](artigo-0042.md)
 
 [Artigo 43.º — Sinalização](artigo-0043.md)
 
@@ -127,5 +139,7 @@
 [Artigo 45.º — Regime transitório](artigo-0045.md)
 
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustíveis](anexo/anexo.md)

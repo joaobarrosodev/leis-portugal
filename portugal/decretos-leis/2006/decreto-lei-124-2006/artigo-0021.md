@@ -2,12 +2,14 @@
 
 1 - Os proprietários, os produtores florestais e as entidades que a qualquer título detenham a administração dos terrenos, edificação ou infra-estruturas referidas no presente decreto-lei são obrigados ao desenvolvimento e realização das acções e trabalhos de gestão de combustível nos termos da lei.
 
-2 - Sem prejuízo do disposto em matéria contra-ordenacional, em caso de incumprimento do disposto no artigo 12.º, nos n.os 1, 2, 8, 9 e 11 do artigo 15.º e no artigo 17.º, as entidades fiscalizadoras devem, no prazo máximo de seis dias, comunicar o facto às câmaras municipais, no âmbito de incumprimento do artigo 15.º, e à Direcção-Geral dos Recursos Florestais, no âmbito dos artigos 12.º e 17.º
+2 - Sem prejuízo do disposto em matéria contra-ordenacional, em caso de incumprimento do disposto nos n.os 1, 2, 8, 9 e 11 do artigo 15.º, no artigo 17.º e no artigo 18.º, as entidades fiscalizadoras devem, no prazo máximo de seis dias, comunicar o facto às câmaras municipais, no âmbito de incumprimento do artigo 15.º, e à Autoridade Florestal Nacional, no âmbito dos artigos 17.º e 18.º
 
-3 - A câmara municipal ou a Direcção-Geral dos Recursos Florestais, nos termos do disposto no número anterior, notifica, no prazo máximo de 10 dias, os proprietários ou as entidades responsáveis pela realização dos trabalhos, fixando um prazo adequado para o efeito, notifica ainda o proprietário ou as entidades responsáveis dos procedimentos seguintes, nos termos do Código do Procedimento Administrativo, dando do facto conhecimento à Guarda Nacional Republicana.
+3 - A câmara municipal ou a Autoridade Florestal Nacional, nos termos do disposto no número anterior, notifica, no prazo máximo de 10 dias, os proprietários ou as entidades responsáveis pela realização dos trabalhos, fixando um prazo adequado para o efeito, notifica ainda o proprietário ou as entidades responsáveis dos procedimentos seguintes, nos termos do Código do Procedimento Administrativo, dando do facto conhecimento à Guarda Nacional Republicana.
 
-4 - Decorrido o prazo referido no número anterior sem que se mostrem realizados os trabalhos, a câmara municipal ou a Direcção-Geral dos Recursos Florestais procede à sua execução, sem necessidade de qualquer formalidade, após o que notifica as entidades faltosas responsáveis para procederem, no prazo de 60 dias, ao pagamento dos custos correspondentes.
+4 - Decorrido o prazo referido no número anterior sem que se mostrem realizados os trabalhos, a câmara municipal ou a Autoridade Florestal Nacional procede à sua execução, sem necessidade de qualquer formalidade, após o que notifica as entidades faltosas responsáveis para procederem, no prazo de 60 dias, ao pagamento dos custos correspondentes.
 
-5 - Decorrido o prazo de 60 dias sem que se tenha verificado o pagamento, a câmara municipal ou a Direcção-Geral dos Recursos Florestais extrai certidão de dívida.
+5 - Decorrido o prazo de 60 dias sem que se tenha verificado o pagamento, a câmara municipal ou a Autoridade Florestal Nacional extrai certidão de dívida.
 
 6 - A cobrança da dívida decorre por processo de execução fiscal, nos termos do Código de Procedimento e de Processo Tributário.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

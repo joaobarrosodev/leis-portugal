@@ -1,7 +1,7 @@
 ###### Artigo 37.º — Competência para fiscalização
 
-1 - A fiscalização do estabelecido no presente decreto-lei compete à Guarda Nacional Republicana, à Polícia de Segurança Pública, à Polícia Marítima, à Direcção-Geral dos Recursos Florestais, à Autoridade Nacional de Protecção Civil, às câmaras municipais e aos vigilantes da natureza.
+1 - A fiscalização do estabelecido no presente decreto-lei compete à Guarda Nacional Republicana, à Polícia de Segurança Pública, à Polícia Marítima, à Autoridade Florestal Nacional, à Autoridade Nacional de Protecção Civil, às câmaras municipais, às polícias municipais e aos vigilantes da natureza.
 
-2 - A formação e o acompanhamento da execução de tarefas de defesa da floresta contra incêndios de elementos de corpos ou organismos de fiscalização é exercida pelo Ministério da Agricultura, do Desenvolvimento Rural e das Pescas, em articulação com o ministro da tutela.
+2 - Compete aos membros do Governo responsáveis pelas áreas da administração interna e das florestas, a definição das orientações no domínio da fiscalização do estabelecido no presente decreto-lei.
 
-3 - A competência relativa à definição das orientações no domínio da fiscalização do estabelecido no presente decreto-lei é do Ministro da Administração Interna e do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

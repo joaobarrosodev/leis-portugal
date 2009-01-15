@@ -10,7 +10,7 @@ b) Função de redução dos efeitos da passagem de incêndios, protegendo de fo
 
 c) Função de isolamento de potenciais focos de ignição de incêndios.
 
-3 - As redes primárias de faixas de gestão de combustível, de interesse regional, cumprem todas as funções referidas no número anterior e desenvolvem-se nos espaços rurais.
+3 - As redes primárias de faixas de gestão de combustível, de interesse distrital, cumprem todas as funções referidas no número anterior e desenvolvem-se nos espaços rurais.
 
 4 - As redes secundárias de faixas de gestão de combustível, de interesse municipal ou local, e no âmbito da protecção civil de populações e infra-estruturas, cumprem as funções referidas nas alíneas b) e c) do n.º 2 deste artigo e desenvolvem-se sobre:
 
@@ -22,8 +22,10 @@ c) As envolventes aos aglomerados populacionais e a todas as edificações, aos 
 
 5 - As redes terciárias de faixas de gestão de combustível, de interesse local, cumprem a função referida na alínea c) do n.º 2 deste artigo e apoiam-se nas redes viária, eléctrica e divisional das unidades locais de gestão florestal ou agro-florestal, sendo definidas no âmbito dos instrumentos de gestão florestal.
 
-6 - As especificações técnicas em matéria de defesa da floresta contra incêndios relativas a equipamentos florestais de recreio são definidas em portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+6 - As especificações técnicas em matéria de defesa da floresta contra incêndios relativas a equipamentos florestais de recreio são definidas em regulamento da Autoridade Florestal Nacional homologado pelo membro do Governo responsável pela área das florestas, ouvida a Autoridade Nacional de Protecção Civil.
 
-7 - Sem prejuízo do disposto nos artigos seguintes, as especificações técnicas relativas à construção e manutenção das redes de faixas e dos mosaicos de parcelas de gestão de combustível são objecto de portaria do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+7 - Sem prejuízo do disposto nos artigos seguintes, as especificações técnicas relativas à construção e manutenção das redes de faixas e dos mosaicos de parcelas de gestão de combustível são objecto de regulamento da Autoridade Florestal Nacional homologado pelo membro do Governo responsável pela área das florestas.
 
-8 - Quando as faixas de gestão de combustíveis e os mosaicos de parcelas ocorram em áreas ocupadas por sobreiros e azinheiras, a Direcção-Geral dos Recursos Florestais pode autorizar desbastes com o objectivo de reduzir a continuidade dos combustíveis.
+8 - Quando as faixas de gestão de combustíveis e os mosaicos de parcelas ocorram em áreas ocupadas por sobreiros e azinheiras, a Autoridade Florestal Nacional pode autorizar desbastes com o objectivo de reduzir a continuidade dos combustíveis.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13

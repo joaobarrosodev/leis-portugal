@@ -18,4 +18,6 @@ e) O histórico dos grandes incêndios na região e o seu comportamento previsí
 
 f) As actividades que nelas se possam desenvolver e contribuir para a sua sustentabilidade técnica e financeira.
 
-4 - As redes primárias de faixas de gestão de combustível são definidas pela Direcção-Geral dos Recursos Florestais no âmbito do planeamento regional de defesa da floresta contra incêndios e obrigatoriamente integrados no planeamento municipal e local de defesa da floresta contra incêndios.
+4 - As redes primárias de faixas de gestão de combustível são definidas pelos planos distritais de defesa da floresta contra incêndios e obrigatoriamente integrados no planeamento municipal de defesa da floresta contra incêndios.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 17/2009 - Diário da República n.º 9/2009, Série I de 2009-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2009-397360), em vigor a partir de 2009-02-13
