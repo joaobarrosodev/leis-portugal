@@ -30,4 +30,4 @@ Contudo, se, por motivos não imputáveis ao Estado-Membro em causa, a recupera�
 
 9. Nos casos referidos no n.º 8, os montantes relativos aos 50 % assumidos pelo Estado-Membro são transferidos por este último para o orçamento comunitário.
 
-10. Caso a Comissão efectue uma correcção financeira, esta não afecta as obrigações do Estado-Membro de recuperar os montantes pagos a título da sua própria participação financeira, nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([^19^](http://publications.europa.eu/resource/cellar/b5dd6ef3-3e84-4451-a363-f1fd3b443333.0017.03/DOC_1#E0019)).
+10. Caso a Comissão efectue uma correcção financeira, esta não afecta as obrigações do Estado-Membro de recuperar os montantes pagos a título da sua própria participação financeira, nos termos do artigo 14.º do Regulamento (CE) n.º 659/1999 do Conselho, de 22 de Março de 1999, que estabelece as regras de execução do artigo 93.º do Tratado CE ([^23^](http://publications.europa.eu/resource/cellar/3c1d1404-3de1-4d70-a334-800cd46153ab.0017.03/DOC_1#E0023)).
