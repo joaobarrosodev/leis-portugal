@@ -4,4 +4,8 @@
 
 2 - As presidências das comissões especializadas permanentes deverão, no conjunto, ser repartidas pelos grupos parlamentares em proporção com o número dos seus deputados, através da aplicação do método da média mais alta de Hondt.
 
-3 - A composição da mesa de cada comissão deve ser comunicada ao Presidente da Assembleia Legislativa, que a faz publicar no Diário.
+3 - Para efeitos do número anterior, e sem prejuízo do princípio da proporcionalidade, os grupos parlamentares escolhem as presidências que lhes caibam, por ordem de prioridade, a começar pelo maior grupo parlamentar.
+
+4 - A composição da mesa de cada comissão deve ser comunicada ao Presidente da Assembleia Legislativa, que a faz publicar no Diário.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16

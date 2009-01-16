@@ -16,12 +16,14 @@
 
 8 - Os requerimentos que, pela sua natureza, não se enquadrem no n.º 1 seguem o seguinte regime:
 
-a) O requerente e grupos parlamentares dispõem do tempo global de seis minutos;
+a) Os grupos parlamentares dispõem do tempo global de seis minutos;
 
-b) Os deputados únicos representantes de partido ou os deputados eleitos por um partido que não se constituem em grupo parlamentar dispõem do tempo global de três minutos;
+b) Os deputados únicos representantes de partido ou os deputados eleitos por um partido que não se constituem em grupo parlamentar dispõem do tempo global de dois minutos;
 
-c) Não há lugar a declarações de voto orais.
+c) Não há lugar a pedidos de esclarecimentos nem a declarações de voto orais.
 
 9 - Apenas o uso da palavra para efeitos do disposto nos artigos 89.º, 91.º e 92.º do Regimento não é considerado nos tempos globais referidos nos números anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
 
 > Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 16-A/2008/M - Diário da República n.º 135/2008, 1º Suplemento, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064), em vigor a partir de 2008-07-16

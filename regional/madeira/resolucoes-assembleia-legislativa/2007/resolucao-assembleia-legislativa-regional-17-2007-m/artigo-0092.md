@@ -2,6 +2,8 @@
 
 1 - A palavra para explicações poderá ser pedida quando ocorrer incidente que justifique a defesa da honra ou dignidade de qualquer deputado.
 
-2 - Sempre que um deputado ou membro do Governo Regional considere que foram proferidas expressões ofensivas da sua honra ou consideração pode, para se defender, usar da palavra por tempo não superior a dois minutos.
+2 - Compete ao Presidente da Mesa aceitar ou rejeitar o pedido referido no número anterior consoante a justificação e análise dos factos.
 
-3 - O autor das expressões consideradas ofensivas pode dar explicações por tempo não superior a dois minutos.
+3 - Aceite pela Mesa a justificação do deputado ou membro do Governo Regional, pode este, para se defender, usar da palavra por período não superior a dois minutos.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16

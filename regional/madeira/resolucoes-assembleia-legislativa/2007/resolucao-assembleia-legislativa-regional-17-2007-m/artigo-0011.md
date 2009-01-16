@@ -2,14 +2,6 @@
 
 1 - Cada grupo parlamentar estabelece a sua organização.
 
-2 - Porém, o número de vice-presidentes de cada grupo parlamentar será fixado tendo em consideração os seguintes limites:
+2 - São incompatíveis as funções de membro da Mesa da Assembleia Legislativa com as de presidente ou vice-presidente do grupo parlamentar.
 
-a) De 3 a 10 deputados - um;
-
-b) De 11 a 20 deputados - dois;
-
-c) De 21 a 30 deputados - três;
-
-d) Mais de 30 deputados - quatro.
-
-3 - São incompatíveis as funções de membro da Mesa da Assembleia Legislativa com as de presidente ou vice-presidente do grupo parlamentar.
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16

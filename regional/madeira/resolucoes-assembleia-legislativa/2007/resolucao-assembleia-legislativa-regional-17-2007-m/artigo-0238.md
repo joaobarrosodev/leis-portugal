@@ -6,13 +6,13 @@ a) O prazo para exame em comissão será de cinco dias;
 
 2 - Na discussão na generalidade, salvo quanto a Conferência dos Representantes dos Grupos Parlamentares dispuser diversamente, os grupos parlamentares, os deputados únicos representantes de partido e representante de partido não constituído em grupo e o Governo Regional não poderão exceder o tempo global de:
 
-a) Cinco minutos, para o grupo parlamentar com maior representatividade;
+2 - Na discussão na generalidade, salvo quando a Conferência dos Representantes dos Grupos Parlamentares dispuser diversamente, os grupos parlamentares, os deputados únicos representantes de partido e representante de partido não constituído em grupo e o Governo Regional não poderão exceder o tempo global de:
 
-b) Três minutos, para cada um dos restantes grupos parlamentares;
+a) Um minuto por cada deputado do grupo parlamentar, acrescido de mais dois minutos por cada grupo parlamentar;
 
-c) Dois minutos, para o representante de cada partido não constituído em grupo;
+b) Dois minutos por cada deputado único representante de partido;
 
-d) O Governo dispõe de tempo igual ao do Grupo Parlamentar com maior representatividade.
+c) O Governo dispõe de tempo igual ao do Grupo Parlamentar com maior representatividade.
 
 3 - As propostas de alteração devem ser apresentadas até ao início da discussão na especialidade.
 
@@ -23,5 +23,7 @@ d) O Governo dispõe de tempo igual ao do Grupo Parlamentar com maior representa
 6 - O prazo para a redacção final será de dois dias.
 
 7 - Apenas o uso da palavra para efeitos do disposto nos artigos 89.º, 91.º e 92.º do Regimento não é considerado nos tempos globais referidos nos números anteriores.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
 
 > Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 16-A/2008/M - Diário da República n.º 135/2008, 1º Suplemento, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064), em vigor a partir de 2008-07-16

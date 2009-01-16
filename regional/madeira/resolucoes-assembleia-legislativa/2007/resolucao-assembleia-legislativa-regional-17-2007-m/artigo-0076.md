@@ -14,16 +14,18 @@ e) Emissão de votos de congratulação, louvor, saudação, protesto ou pesar;
 
 f) Apresentação de relatórios de representações e deputações.
 
-2 - O período de antes da ordem do dia não excederá quarenta e quatro minutos, salvo o disposto no artigo 79.º
+2 - O período da antes da ordem do dia não excederá quarenta e sete minutos, salvo o disposto no artigo 79.º
 
 3 - O período de antes da ordem do dia será composto por duas partes, em cada uma das quais serão tratados os seguintes assuntos:
 
-a) Na primeira parte, de duração não superior a trinta minutos, os assuntos definidos nas alíneas a), c) e d) do n.º 1;
+a) Na primeira parte, de duração não superior a trinta e três minutos, os assuntos definidos nas alíneas a), c) e d) do n.º 1;
 
 b) Na segunda parte, no tempo remanescente, aos assuntos referidos na alíneas e) e f) do n.º 1, quando os houver.
 
 4 - O tempo de uso da palavra para comunicações ao Plenário por parte de membros do Governo Regional, bem como do debate que venham a suscitar, não conta para a determinação do tempo previsto no n.º 2, não podendo no entanto o debate exceder vinte minutos, nem o período de antes da ordem do dia prolongar-se para além do previsto no n.º 2 do artigo 79.º
 
 5 - Nos casos referidos no Regimento ou por deliberação da Conferência dos Representantes dos Grupos Parlamentares ou do Plenário, sem votos contra, poderá ser reduzido ou eliminado o período de antes da ordem do dia.
+
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
 
 > Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 16-A/2008/M - Diário da República n.º 135/2008, 1º Suplemento, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064), em vigor a partir de 2008-07-16

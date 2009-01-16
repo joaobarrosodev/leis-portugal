@@ -1,5 +1,5 @@
 ###### Artigo 32.º — Subsistência da Mesa
 
-1 - A Mesa mantém-se em funções até à conclusão do novo processo de eleição na sessão legislativa seguinte.
+A Mesa mantêm-se em funções até ao início da nova legislatura.
 
-2 - No termo da legislatura, ou em caso de dissolução da Assembleia Legislativa, a Mesa mantém-se em funções até à abertura da primeira reunião da nova Assembleia Legislativa eleita.
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16

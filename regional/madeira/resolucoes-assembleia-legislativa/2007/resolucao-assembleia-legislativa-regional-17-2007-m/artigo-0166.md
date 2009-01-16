@@ -1,19 +1,9 @@
 ###### Artigo 166.º — Resoluções
 
-1 - O processo comum aplica-se aos diplomas que sejam propostos sob a forma de resolução, com as modificações constantes dos números seguintes.
+1 - Nenhum projecto ou proposta de resolução será discutido em reunião de comissão sem ter sido distribuído em folhas avulsas aos deputados, com a antecedência de, pelo menos, três dias úteis.
 
-2 - Admitido qualquer projecto ou proposta de resolução o Presidente da Assembleia Legislativa remetê-lo-á para discussão em reunião plenária.
+2 - O tempo global da duração e termo do debate, em função da natureza e importância das matérias, nos termos do disposto no n.º 1 do artigo 112.º, será fixado pelo regulamento de cada comissão.
 
-3 - Durante a discussão na generalidade, cada grupo parlamentar poderá usar da palavra, por período global não superior a cinco minutos, e o representante de partido não constituído em grupo, por tempo não superior a três minutos.
-
-4 - O maior grupo parlamentar disporá do tempo global de sete minutos.
-
-5 - Tratando-se de discussão na especialidade, o tempo global será de três minutos para o grupo parlamentar e de dois minutos para o deputado único.
-
-6 - O grupo parlamentar maioritário disporá do tempo global na especialidade de cinco minutos.
-
-7 - Finda a discussão seguir-se-á a votação.
-
-8 - Quando o Governo Regional se fizer representar no debate, o tempo global do uso da palavra é igual ao do maior grupo parlamentar.
+> Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
 
 > Alterado pelo/a Artigo 1.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 16-A/2008/M - Diário da República n.º 135/2008, 1º Suplemento, Série I de 2008-07-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/16-a-2008-585064), em vigor a partir de 2008-07-16

@@ -28,6 +28,14 @@
 
 [Artigo 9.º — Poderes complementares](artigo-0009.md)
 
+[Artigo 9.º-A — Regras de conduta dos deputados](artigo-0009-a.md)
+
+#### Secção III — Medidas a adoptar em caso de violação das regras de conduta
+
+> Aditado pelo/a Artigo 4.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
+
+[Artigo 9.º-B — Medidas imediatas](artigo-0009-b.md)
+
 ### Capítulo II — Grupos parlamentares
 
 [Artigo 10.º — Constituição](artigo-0010.md)
@@ -107,6 +115,8 @@
 #### Secção II — Comissão de Regimento e Mandatos
 
 [Artigo 38.º — Competência em matéria de Regimento](artigo-0038.md)
+
+[Artigo 38.º-A — Composição](artigo-0038-a.md)
 
 [Artigo 39.º — Competência em matéria de mandatos](artigo-0039.md)
 
@@ -226,8 +236,6 @@
 
 [Artigo 85.º — Uso da palavra pelos membros do Governo](artigo-0085.md)
 
-[Artigo 86.º — Uso da palavra para apresentação de projectos ou propostas](artigo-0086.md)
-
 [Artigo 87.º — Uso da palavra no exercício do direito de defesa](artigo-0087.md)
 
 [Artigo 88.º — Uso da palavra para participar nos debates](artigo-0088.md)
@@ -342,8 +350,6 @@
 
 [Artigo 135.º — Recurso](artigo-0135.md)
 
-[Artigo 136.º — Apresentação perante o Plenário](artigo-0136.md)
-
 [Artigo 137.º — Natureza das propostas de alteração](artigo-0137.md)
 
 ##### Divisão III — Exame das iniciativas
@@ -419,6 +425,24 @@
 ##### Divisão VII — Resoluções
 
 [Artigo 166.º — Resoluções](artigo-0166.md)
+
+##### Subdivisão I — Discussão e votação na generalidade
+
+> Aditado pelo/a Artigo 6.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
+
+[Artigo 166.º-A — Objecto](artigo-0166-a.md)
+
+[Artigo 166.º-B — Pluralidade dos projectos ou propostas](artigo-0166-b.md)
+
+##### Subdivisão II — Discussão e votação na especialidade
+
+> Aditado pelo/a Artigo 6.º do/a [Resolução da Assembleia Legislativa da Região Autónoma da Madeira n.º 2/2009/M - Diário da República n.º 10/2009, Série I de 2009-01-15](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-madeira/2-2009-603182), em vigor a partir de 2009-01-16
+
+[Artigo 166.º-C — Regra geral](artigo-0166-c.md)
+
+[Artigo 166.º-D — Requerimento de adiamento da votação](artigo-0166-d.md)
+
+[Artigo 166.º-E — Votação final global](artigo-0166-e.md)
 
 #### Secção II — Processos legislativos especiais
 
