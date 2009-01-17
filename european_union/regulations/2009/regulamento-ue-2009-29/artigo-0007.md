@@ -1,0 +1,7 @@
+###### Artigo 7.º — Obrigações gerais dos Estados-Membros no que respeita às comunicações através de ligações de dados
+
+1. Os Estados-Membros que tenham procedido à designação dos prestadores ATS no espaço aéreo referido no n.º 3 do artigo 1.º garantem que os operadores de aeronaves que voam no espaço aéreo sob a sua responsabilidade dispõem de serviços de comunicações ar-terra de acordo com os requisitos do Anexo IV, parte B aplicáveis aos intercâmbios de dados das aplicações ar-terra definidas nas normas da ICAO especificadas nos pontos 2 e 3 do Anexo III, tendo em conta as eventuais limitações de cobertura inerentes à tecnologia de comunicação utilizada.
+
+2. Os Estados-Membros garantem que os prestadores dos serviços de navegação aérea e demais entidades que prestam serviços de comunicações aplicam uma política de segurança adequada no que se refere aos intercâmbios de dados dos serviços de ligações de dados referidos no Anexo II, nomeadamente através da aplicação de regras de segurança comuns, de modo a assegurar a protecção dos recursos físicos distribuídos que servem de suporte a esses intercâmbios de dados.
+
+3. Os Estados-Membros garantem a aplicação de procedimentos harmonizados de gestão da informação de endereçamento, de modo a identificar inequivocamente os sistemas de comunicações, embarcados e em terra, que servem de suporte aos intercâmbios de dados das aplicações ar-terra definidas nas normas da ICAO especificadas nos pontos 2 e 3 do Anexo III.
