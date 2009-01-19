@@ -8,13 +8,11 @@ O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) [([^1])](http://publications.europa.eu/resource/cellar/a2c65a48-9163-417c-a204-807c36a8e7f6.0016.03/DOC_1#ntr1-L_2006055PT.01002001-E0001), nomeadamente o primeiro período do n.º 2 do artigo 9.º,
+Tendo em conta o Regulamento (CE) n.º 1698/2005 do Conselho, de 20 de Setembro de 2005, relativo ao apoio ao desenvolvimento rural pelo Fundo Europeu Agrícola de Desenvolvimento Rural (FEADER) ([^1^](http://publications.europa.eu/resource/cellar/4af96277-477c-41b5-94a1-d59d2c5db78c.0018.03/DOC_1#E0001)), nomeadamente o primeiro período do n.º 2 do artigo 9.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu [([^2])](http://publications.europa.eu/resource/cellar/a2c65a48-9163-417c-a204-807c36a8e7f6.0016.03/DOC_1#ntr2-L_2006055PT.01002001-E0002),
-
-Considerando o seguinte:
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/4af96277-477c-41b5-94a1-d59d2c5db78c.0018.03/DOC_1#E0002)),
 
 (1) O n.º 1 do artigo 9.º do Regulamento (CE) n.º 1698/2005 prevê que sejam adoptadas, a nível comunitário, orientações estratégicas de desenvolvimento rural para o período de programação decorrente entre 1 de Janeiro de 2007 e 31 de Dezembro de 2013, a fim de definir as prioridades do desenvolvimento rural.
 

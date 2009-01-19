@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-09-29 | eu:celex:32006D0144:por |
+| 2009-01-19 | DECISÃO DO CONSELHO de 19 de Janeiro de 2009 |

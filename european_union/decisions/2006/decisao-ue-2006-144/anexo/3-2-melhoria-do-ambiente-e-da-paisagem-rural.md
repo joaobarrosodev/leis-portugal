@@ -1,0 +1,15 @@
+### 3.2. Melhoria do ambiente e da paisagem rural
+
+Para responder a estas prioridades, os Estados-Membros são incentivados a centrar o seu apoio em acções-chave, tais como:
+
+i) Promover serviços ambientais e práticas agrícolas respeitadoras dos animais. Os cidadãos europeus esperam que os agricultores respeitem as normas obrigatórias. Mas são também numerosos os que pensam que os agricultores deveriam ser remunerados quando assumem compromissos mais exigentes, prestando serviços que o mercado por si só não forneceria, em especial no que se refere a recursos específicos de particular importância no contexto agrícola e silvícola, como a água e o solo;
+
+ii) Preservar as paisagens cultivadas e as florestas. Na Europa, a maior parte do ambiente rural de valor é produto da agricultura. As práticas sustentáveis de gestão do espaço rural podem contribuir para a redução dos riscos associados ao abandono, à desertificação e aos fogos florestais, particularmente nas zonas mais desfavorecidas. Os sistemas agrícolas adequados permitem preservar as paisagens e os habitats, quer se trate de zonas húmidas, prados secos ou pastagens de montanha. Em numerosas regiões, este ambiente constitui um elemento importante do património cultural e natural e contribui para a atractividade das zonas rurais como locais de vida e de trabalho;
+
+iii) Combater as alterações climáticas. A agricultura e a silvicultura situam-se na vanguarda no que respeita ao desenvolvimento das fontes de energia e matérias renováveis para as instalações de bioenergia. A adopção de práticas agrícolas e silvícolas adequadas poderá contribuir para a redução das emissões de gases com efeito de estufa e a preservação do efeito de sumidouros de carbono e das matérias orgânicas na composição no solo e poderá também favorecer a adaptação aos impactos das alterações climáticas;
+
+iv) Reforçar a contribuição da agricultura biológica. A agricultura biológica representa uma abordagem global da agricultura sustentável. A este título, a sua contribuição para os objectivos ambientais e de bem-estar dos animais ainda poderia ser reforçada;
+
+v) Incentivar as iniciativas económicas/ambientais vantajosas para todos. O fornecimento de produtos ambientais, nomeadamente através de medidas agro-ambientais, pode contribuir para a identidade das zonas rurais e dos seus produtos alimentares. Estes produtos ambientais podem servir de base ao crescimento e ao emprego gerados pelo turismo e pela oferta de amenidades em meio rural, em especial quando ligados à diversificação nos domínios do turismo, artesanato, formação ou sector não alimentar;
+
+vi) Promover o equilíbrio territorial. Os programas de desenvolvimento rural podem fornecer uma contribuição essencial para a atractividade das zonas rurais, podendo igualmente apoiar a manutenção de um equilíbrio sustentável entre zonas urbanas e zonas rurais numa economia baseada no conhecimento. Em combinação com outros eixos do programa, as medidas de gestão do espaço rural podem contribuir positivamente para a repartição espacial da actividade económica e para a coesão territorial.

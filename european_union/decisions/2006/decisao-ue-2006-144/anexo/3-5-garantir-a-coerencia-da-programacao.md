@@ -1,0 +1,3 @@
+### 3.5. Garantir a coerência da programação
+
+Aos níveis comunitário e nacional, estão disponíveis vários meios para melhorar a governação e a aplicação das políticas. A assistência técnica pode ser utilizada para criar redes europeias e nacionais com vista ao desenvolvimento rural, como plataforma de intercâmbio de boas práticas e de conhecimentos sobre todos os aspectos ligados à elaboração, gestão e execução das políticas. A informação e a publicidade destinadas a garantir a participação precoce dos diversos agentes devem ser consideradas da maior importância na preparação das estratégias nacionais e elaboradas também para as etapas ulteriores da implementação.
