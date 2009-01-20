@@ -218,6 +218,8 @@
 
 [Artigo 87.º — Modo de exercício do direito de voto por estudantes](artigo-0087.md)
 
+[Artigo 87.º-A — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0087-a.md)
+
 [Artigo 88.º — Votos dos cegos e deficientes](artigo-0088.md)
 
 [Artigo 89.º — Requisitos do exercício do direito de voto](artigo-0089.md)
@@ -396,6 +398,8 @@
 
 [Artigo 164.º — Não cumprimento de outras obrigações impostas por lei](artigo-0164.md)
 
+[Artigo 164.º-A — Desvio de voto antecipado](artigo-0164-a.md)
+
 ## Título VII — Disposições finais
 
 [Artigo 165.º — Certidões](artigo-0165.md)
@@ -407,5 +411,7 @@
 [Artigo 168.º — Direito subsidiário](artigo-0168.md)
 
 [Artigo 169.º — Revogação](artigo-0169.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Recibo comprovativo do voto antecipado](anexo-i/anexo.md)

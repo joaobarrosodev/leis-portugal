@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-02-13 | Lei Orgânica n.º 1/2006 |
+| 2009-01-20 | Lei Orgânica n.º 1/2009 |
