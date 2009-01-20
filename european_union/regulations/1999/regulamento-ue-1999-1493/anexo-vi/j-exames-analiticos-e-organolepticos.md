@@ -1,7 +1,0 @@
-### J. Exames analíticos e organolépticos
-
-1. Os produtores devem submeter os vinhos susceptíveis de beneficiar da denominação v.q.p.r.d. a um exame analítico e a um exame organoléptico: a) O exame analítico deve incidir, no mínimo, sobre os valores dos elementos característicos do v.q.p.r.d. em causa que constam entre os enumerados no ponto 3. Os valores-limite destes elementos serão estabelecidos pelo Estado-Membro produtor para cada um dos v.q.p.r.d.; b) O exame organoléptico diz respeito à cor, à limpidez, ao aroma e ao sabor.
-
-2. Os exames referidos no ponto 1 podem ser efectuados por meio de sondagens pelo organismo competente designado por cada um dos Estados-Membros até que as disposições adequadas relativas à sua aplicação sistemática e generalizada sejam adoptadas.
-
-3. Os elementos característicos referidos na alínea a) do ponto 1 são os seguintes: A. Fixados com base nos ensaios de comportamento do vinho 1. Comportamento ao ar 2. Comportamento ao frio B. Fixados com base num exame microbiológico 3. Comportamento na estufa 4. Aspecto do vinho e do depósito C. Fixados com base numa análise física e química 5. Densidade 6. Título alcoométrico 7. Extracto seco total (obtido por densimetria) 8. Açúcares redutores 9. Sacarose 10. Cinzas 11. Alcalinidade das cinzas 12. Acidez total 13. Acidez volátil 14. Acidez fixa 15. PH 16. Anidrido sulfuroso livre 17. Anidrido sulfuroso total D. Fixado com base numa análise complementar 18. Anidrido carbónico (vinhos frisantes e vinhos espumantes sobre pressão em bares a 20 °).
