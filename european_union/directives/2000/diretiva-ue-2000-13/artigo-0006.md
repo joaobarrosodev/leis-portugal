@@ -28,15 +28,15 @@ c) dos produtos constituídos por um único ingrediente,
 
 Sempre que necessário, poderão ser adoptadas normas de execução para a apresentação da indicação referida no primeiro parágrafo, segundo os seguintes procedimentos:
 
-a) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, relativo à organização comum de mercado no sector do vinho ([^6^](http://publications.europa.eu/resource/cellar/883036d7-8149-4546-af7d-4ef9eff36b12.0017.03/DOC_1#E0006)), nos termos do artigo 75.º do mesmo regulamento;
+a) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, relativo à organização comum de mercado no sector do vinho ([^6^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0006)), nos termos do artigo 75.º do mesmo regulamento;
 
-b) Relativamente aos produtos referidos no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de Junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas ([^7^](http://publications.europa.eu/resource/cellar/883036d7-8149-4546-af7d-4ef9eff36b12.0017.03/DOC_1#E0007)) nos termos do artigo 13.º do mesmo regulamento;
+b) Relativamente aos produtos referidos no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de Junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas ([^7^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0007)) nos termos do artigo 13.º do mesmo regulamento;
 
-c) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 1576/89 do Conselho, de 29 de Maio de 1989, que estabelece as regras gerais relativas à definição, à designação e à apresentação das bebidas espirituosas ([^8^](http://publications.europa.eu/resource/cellar/883036d7-8149-4546-af7d-4ef9eff36b12.0017.03/DOC_1#E0008)) nos termos do artigo 14.º do mesmo regulamento;
+c) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 1576/89 do Conselho, de 29 de Maio de 1989, que estabelece as regras gerais relativas à definição, à designação e à apresentação das bebidas espirituosas ([^8^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0008)) nos termos do artigo 14.º do mesmo regulamento;
 
 d) Relativamente aos restantes produtos, nos termos do n.º 2 do artigo 20.º da presente directiva.
 
-a) Entende-se por «ingrediente» qualquer substância, incluindo os aditivos, utilizada no fabrico ou preparação de um género alimentício e ainda presente no produto acabado, eventualmente sob forma alterada.
+a) Entende-se por «ingrediente» qualquer substância, incluindo os aditivos e as enzimas, utilizada no fabrico ou preparação de um género alimentício e ainda presente no produto acabado, mesmo que de forma alterada.
 
 b) Quando um ingrediente de um género alimentício tiver sido elaborado a partir de vários ingredientes, estes últimos serão considerados como ingredientes deste género.
 
@@ -44,13 +44,13 @@ c) Não serão contudo considerados como ingredientes:
 
 i) os constituintes de um ingrediente que, durante o processo de fabrico, tenham sido temporariamente subtraídos para serem a seguir reincorporados em quantidade que não ultrapasse o teor inicial,
 
-ii) os aditivos:
+ii) os [**►M6**](http://publications.europa.eu/resource/celex/32008R1332) aditivos e enzimas**◄**:
 
 — cuja presença num género alimentício seja devida unicamente ao facto de estarem contidos num ou vários ingredientes desse género e desde que não tenham nenhuma função tecnológica no produto acabado,
 
 — que sejam utilizados como auxiliares de processamento,
 
-iii) substâncias utilizadas, em doses estritamente necessárias, como solventes ou suportes de aditivos e de aromas,
+iii) substâncias utilizadas, em doses estritamente necessárias, como solventes ou suportes de [**►M6**](http://publications.europa.eu/resource/celex/32008R1332) aditivos, ou enzimas ou aromas**◄**,
 
 iv) as substâncias que não sejam aditivos, mas sejam utilizadas da mesma forma e com o mesmo fim que os auxiliares tecnológicos e que continuem presentes no produto acabado, mesmo numa forma alterada.
 
@@ -92,7 +92,9 @@ Contudo:
 
 — os aromatizantes serão designados em conformidade com o anexo III da presente directiva,
 
-— as disposições comunitárias específicas que venham a regular a menção dos ingredientes tratados por radiação ionizante serão adoptadas posteriormente de acordo com o artigo 95.º do Tratado.
+— as disposições comunitárias específicas que venham a regular a menção dos ingredientes tratados por radiação ionizante serão adoptadas posteriormente de acordo com o artigo 95.º do Tratado,
+
+— as enzimas, à excepção das referidas na subalínea ii) da alínea c) do n.º 4, devem ser designadas pelo nome de uma das categorias de ingredientes constantes do anexo II, seguido do seu nome específico.
 
 7. As disposições comunitárias e, na sua ausência, as disposições nacionais podem prever, para certos géneros alimentícios, que a denominação de venda deve ser acompanhada pela indicação de um ou vários ingredientes determinados.
 
@@ -126,6 +128,6 @@ Sem prejuízo das subalíneas ii), iii) e iv) da alínea c) do n.º 4, qualquer 
 
 A actualização poderá igualmente consistir na supressão, do anexo III A, de ingredientes relativamente aos quais tenha sido cientificamente demonstrado não poderem causar reacções indesejáveis. Para o efeito, a Comissão pode ser informada até 25 de Agosto de 2004 sobre os estudos actualmente em curso para determinar se os ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A, que, em condições específicas, não são susceptíveis de provocar reacções indesejáveis. O mais tardar até 25 de Novembro de 2004, a Comissão adoptará, após consulta da Autoridade Europeia para a Segurança dos Alimentos, uma lista desses ingredientes ou substâncias, que serão consequentemente excluídos do Anexo III A, enquanto se aguardam os resultados finais dos estudos notificados ou, o mais tardar, até 25 de Novembro de 2007.
 
-Sem prejuízo do segundo parágrafo, o anexo III A pode ser alterado nos termos do n.º 2 do artigo 20.º, após recepção do parecer da Autoridade Europeia para a Segurança dos Alimentos nos termos do artigo 29.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/883036d7-8149-4546-af7d-4ef9eff36b12.0017.03/DOC_1#E0009)).
+Sem prejuízo do segundo parágrafo, o anexo III A pode ser alterado nos termos do n.º 2 do artigo 20.º, após recepção do parecer da Autoridade Europeia para a Segurança dos Alimentos nos termos do artigo 29.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0009)).
 
 Se necessário, podem ser emitidas, nos termos do n.º 2 do artigo 20.º, orientações técnicas para a interpretação do anexo III A.
