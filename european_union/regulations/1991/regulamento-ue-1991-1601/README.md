@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-06-14 | Regulamento (CEE) nº 1601/91 do Conselho, de 10 de Junho de 1991 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2009-01-20 | REGULAMENTO (CE) N. o 1334/2008 |

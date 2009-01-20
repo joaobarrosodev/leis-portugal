@@ -4,13 +4,13 @@
 
 a) Vinho aromatizado:
 
-— obtida a partir de um ou mais dos produtos vinícolas definidos no anexo I, pontos 5 e 12 a 18 do Regulamento (CEE) n.º 822/87 ([^11^](http://publications.europa.eu/resource/cellar/15f45d48-c46a-4b0a-ab81-111896f6b460.0018.03/DOC_1#E0011)), incluindo os vinhos de qualidade produzidos em regiões determinadas, definidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 823/87 ([^12^](http://publications.europa.eu/resource/cellar/15f45d48-c46a-4b0a-ab81-111896f6b460.0018.03/DOC_1#E0012)), com excepção do vinho de mesa «*retsina*», a que, eventualmente, se adicionaram mostos de uvas e/ou mostos de uvas parcialmente fermentados,
+— obtida a partir de um ou mais dos produtos vinícolas definidos no anexo I, pontos 5 e 12 a 18 do Regulamento (CEE) n.º 822/87 ([^11^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0011)), incluindo os vinhos de qualidade produzidos em regiões determinadas, definidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 823/87 ([^12^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0012)), com excepção do vinho de mesa «*retsina*», a que, eventualmente, se adicionaram mostos de uvas e/ou mostos de uvas parcialmente fermentados,
 
 — que foi objecto de adição de álcool tal como definida na alínea d) do ponto 3,
 
 — que tenha sido sujeita a aromatização com utilização de:
 
-— substâncias aromatizantes naturais e/ou de preparados aromatizantes naturais, tal como definidos no n.º 2, alínea b), subalínea i), e alínea c), do artigo 1.º da Directiva 88/388/CEE. Sem prejuízo das disposições mais restritivas constantes do n.º 2 do presente artigo, a utilização de substâncias e preparados idênticos aos naturais, tal como definidos no n.º 2, alínea b), subalínea ii), do artigo 1.º da directiva acima referida, poderá ser autorizada em certos casos e em determinadas condições, em conformidade com o procedimento previsto no artigo 14.º e/ou
+— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas alimentares e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^13^](http://publications.europa.eu/resource/cellar/5adcc386-fa74-4ee7-940d-75a9ca89cf7a.0018.03/DOC_1#E0013)), e/ou
 
 — ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos,
 
@@ -24,7 +24,7 @@ b) Bebida aromatizada à base de vinho:
 
 — que tenha sido sujeita a aromatização com utilização de:
 
-— substâncias aromatizantes e/ou de preparados aromatizantes naturais e/ou idênticos aos naturais, tal como definidos no n.º 2, alínea b), subalíneas i) e ii), e alínea c), do artigo 1.º da Directiva 88/388/CEE. Poderá ser autorizada, em certos casos e em determinadas condições, em conformidade com o procedimento previsto no artigo 14.º a utilização de substâncias artificiais tal como definidas no n.º 2, alínea b), subalínea iii), do artigo 1.º da directiva acima referida e/ou
+— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008, e/ou
 
 — ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos,
 
@@ -40,7 +40,7 @@ c) *Cocktail* aromatizado de produtos vitivinícolas:
 
 — que tenha sido objecto de uma aromatização à base de:
 
-— substâncias aromatizantes e/ou de preparados aromatizantes naturais e/ou idênticos aos naturais, tal como definidos no n.º 2, alínea b), subalíneas i) e ii), e alínea c), do artigo 1.º da Directiva 88/388/CEE; poderá ser autorizada, em certos casos e em determinadas condições, em conformidade com o procedimento previsto no artigo 14.º a utilização de substâncias artificiais tal como definidas no n.º 2, alínea b), subalínea iii), do artigo 1.º da directiva acima referida e/ou
+— substâncias aromatizantes e/ou preparações aromatizantes tal como definidas nas alíneas b) e d) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008, e/ou
 
 — ervas aromáticas e/ou especiarias e/ou géneros alimentícios sápidos,
 
