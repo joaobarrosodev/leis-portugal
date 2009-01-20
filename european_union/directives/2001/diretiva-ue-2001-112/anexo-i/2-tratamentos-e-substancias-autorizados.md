@@ -6,11 +6,11 @@
 
 — No que respeita aos sumos de uva, no caso de se ter procedido à sulfitação das uvas com dióxido de enxofre, é autorizada a dessulfitação por processos físicos, desde que a quantidade total de SO2 presente no produto acabado não exceda 10 mg/l;
 
-— Enzimas pectolíticos;
+— Enzimas pectolíticas, que cumpram os requisitos do Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo às enzimas alimentares ([^13^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#E0013));
 
-— Enzimas proteolíticos;
+— Enzimas proteolíticas, que cumpram os requisitos do Regulamento (CE) n.º 1332/2008;
 
-— Enzimas amilolíticos;
+— Enzimas amilolíticas, que cumpram os requisitos do Regulamento (CE) n.º 1332/2008;
 
 — Gelatina alimentar;
 

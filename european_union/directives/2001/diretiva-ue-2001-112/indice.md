@@ -50,30 +50,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 14.
+> ([^1^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0001)) JO C 231 de 9.8.1996, p. 14.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 92.
+> ([^2^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0002)) JO C 279 de 1.10.1999, p. 92.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 20.
+> ([^3^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 20.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0004)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
+> ([^4^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0004)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 1994.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0005)) JO L 311 de 1.12.1975, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0005)) JO L 311 de 1.12.1975, p. 40.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0006)) JO L 109 de 6.5.2000, p. 29.
+> ([^6^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0006)) JO L 109 de 6.5.2000, p. 29.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0007)) JO L 276 de 6.10.1990, p. 40.
+> ([^7^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0007)) JO L 276 de 6.10.1990, p. 40.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0008)) JO L 184 de 7.7.1999, p. 23.
+> ([^8^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0008)) JO L 184 de 7.7.1999, p. 23.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0009)) JO L 61 de 18.3.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/72/CE (JO L 295 de 4.11.1998, p.18).
+> ([^9^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0009)) JO L 61 de 18.3.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/72/CE (JO L 295 de 4.11.1998, p.18).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0010)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 94/34/CE (JO L 237 de 10.9.1994, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0010)) JO L 40 de 11.2.1989, p. 27. Directiva com a última redacção que lhe foi dada pela Directiva 94/34/CE (JO L 237 de 10.9.1994, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0011)) JO L 291 de 19.11.1969, p. 9.
+> ([^11^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0011)) JO L 291 de 19.11.1969, p. 9.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0012)) JO L 237 de 10.9.1994, p. 3. Directiva com a redacção que lhe foi dada pela Directiva 96/83/CE (JO L 48 de 19.2.1997, p. 16).
+> ([^12^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0012)) JO L 237 de 10.9.1994, p. 3. Directiva com a redacção que lhe foi dada pela Directiva 96/83/CE (JO L 48 de 19.2.1997, p. 16).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0013)) Ver página 53 do presente Jornal Oficial.
+> ([^13^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0013)) JO L 354 de 31.12.2008, p. 7.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/7c325c40-3bf4-44d7-82a5-cc8882d30bcb.0018.03/DOC_1#src.E0014)) Ver página 47 do presente Jornal Oficial.
+> ([^14^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0014)) Ver página 53 do presente Jornal Oficial.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#src.E0015)) Ver página 47 do presente Jornal Oficial.
