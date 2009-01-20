@@ -8,9 +8,9 @@ b) Com características organolépticas específicas;
 
 c) Com um título alcoométrico mínimo de 15 % vol.;
 
-d) Obtida: i) Quer directamente: — por destilação de produtos fermentados naturalmente, com ou sem adição de aromas, e/ou — por maceração ou processos similares de transformação de produtos vegetais em álcool etílico de origem agrícola e/ou destilados de origem agrícola e/ou bebidas espirituosas na acepção do presente regulamento, e/ou — por adição de aromas, de açúcares ou de outros produtos edulcorantes enumerados no ponto 3 do anexo I e/ou de outros produtos agrícolas e/ou de géneros alimentícios a álcool etílico de origem agrícola e/ou a destilados de origem agrícola e/ou a bebidas espirituosas na acepção do presente regulamento, ii) Quer por mistura de uma bebida espirituosa com um ou vários dos seguintes produtos: — outras bebidas espirituosas, e/ou — álcool etílico de origem agrícola ou destilados de origem agrícola, e/ou — outras bebidas alcoólicas, e/ou — bebidas.
+d) Obtida:
 
-i) Quer directamente: — por destilação de produtos fermentados naturalmente, com ou sem adição de aromas, e/ou — por maceração ou processos similares de transformação de produtos vegetais em álcool etílico de origem agrícola e/ou destilados de origem agrícola e/ou bebidas espirituosas na acepção do presente regulamento, e/ou — por adição de aromas, de açúcares ou de outros produtos edulcorantes enumerados no ponto 3 do anexo I e/ou de outros produtos agrícolas e/ou de géneros alimentícios a álcool etílico de origem agrícola e/ou a destilados de origem agrícola e/ou a bebidas espirituosas na acepção do presente regulamento,
+i) Quer directamente:
 
 — por destilação de produtos fermentados naturalmente, com ou sem adição de aromas, e/ou
 
@@ -18,7 +18,7 @@ i) Quer directamente: — por destilação de produtos fermentados naturalmente,
 
 — por adição de aromas, de açúcares ou de outros produtos edulcorantes enumerados no ponto 3 do anexo I e/ou de outros produtos agrícolas e/ou de géneros alimentícios a álcool etílico de origem agrícola e/ou a destilados de origem agrícola e/ou a bebidas espirituosas na acepção do presente regulamento,
 
-ii) Quer por mistura de uma bebida espirituosa com um ou vários dos seguintes produtos: — outras bebidas espirituosas, e/ou — álcool etílico de origem agrícola ou destilados de origem agrícola, e/ou — outras bebidas alcoólicas, e/ou — bebidas.
+ii) Quer por mistura de uma bebida espirituosa com um ou vários dos seguintes produtos:
 
 — outras bebidas espirituosas, e/ou
 
