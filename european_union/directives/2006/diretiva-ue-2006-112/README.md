@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | DIRECTIVA 2006/138/CE DO CONSELHO de 19 de Dezembro de 2006 |
 | 2007-12-29 | DIRECTIVA 2007/75/CE DO CONSELHO de 20 de Dezembro de 2007 |
 | 2009-01-01 | DIRECTIVA 2008/8/CE DO CONSELHO de 12 de Fevereiro de 2008 |
+| 2009-01-21 | DIRECTIVA 2008/117/CE DO CONSELHO de 16 de Dezembro de 2008 |

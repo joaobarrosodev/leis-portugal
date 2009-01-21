@@ -8,4 +8,4 @@ b) O número de identificação para efeitos do IVA no Estado-Membro de chegada 
 
 c) Relativamente a cada um dos destinatários, o montante total, líquido de IVA, das entregas efectuadas pelo sujeito passivo no Estado-Membro de chegada da expedição ou do transporte dos bens.
 
-2. O montante referido na alínea c) do n.º 1 deve ser declarado relativamente ao trimestre civil durante o qual o imposto se tenha tornado exigível.
+2. O montante referido na alínea c) do n.º 1 deve ser declarado relativamente ao período de apresentação estabelecido nos termos dos n.^os^ 1 a 1-B do artigo 263.º durante o qual o imposto se tenha tornado exigível.

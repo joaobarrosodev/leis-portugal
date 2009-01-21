@@ -14,6 +14,6 @@ e) Relativamente às entregas de bens que consistam em transferências com desti
 
 f) O montante das regularizações efectuadas por força do disposto no artigo 90.º.
 
-2. O montante referido na alínea d) do n.º 1 deve ser declarado relativamente ao trimestre civil durante o qual o imposto se tenha tornado exigível.
+2. O montante referido na alínea d) do n.º 1 deve ser declarado relativamente ao período de apresentação estabelecido nos termos dos n.^os^ 1 a 1-C do artigo 263.º durante o qual o imposto se tenha tornado exigível.
 
-O montante referido na alínea f) do n.º 1 deve ser declarado relativamente ao trimestre civil em que a regularização tenha sido notificada ao adquirente.
+O montante referido na alínea f) do n.º 1 deve ser declarado relativamente ao período de apresentação estabelecido nos termos dos n.^os^ 1 a 1-C do artigo 263.º durante o qual a regularização tenha sido notificada ao adquirente.
