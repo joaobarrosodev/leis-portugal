@@ -13,3 +13,9 @@ b) O plano de desenvolvimento e investimento da rede de transporte (PDIRT).
 4 - A caracterização da RNT deve conter informação técnica que permita conhecer a situação da rede, designadamente a capacidade instalada nas subestações, bem como informação sobre a efectiva utilização da capacidade de interligação disponível para fins comerciais.
 
 5 - A entidade concessionária da RNT deve incluir no PDIRT a identificação dos principais desenvolvimentos futuros de expansão da rede e os valores previsionais da capacidade de interligação a disponibilizar para fins comerciais.
+
+6 - A elaboração do PDIRT, no que diz respeito às interligações internacionais, deverá ser feita em estreita cooperação com os operadores de rede respectivos.
+
+7 - O PDIRT deve incluir informações sobre as intenções de investimento em capacidade de interligação transfronteiriça e sobre os investimentos relacionados com a instalação de linhas internas que afectem materialmente as interligações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 23/2009 - Diário da República n.º 13/2009, Série I de 2009-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2009-602570), em vigor a partir de 2009-01-21

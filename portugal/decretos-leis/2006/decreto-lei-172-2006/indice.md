@@ -82,9 +82,13 @@
 
 [Artigo 32.º — Segurança do abastecimento](artigo-0032.md)
 
+[Artigo 32.º-A — Relatório](artigo-0032-a.md)
+
 [Artigo 33.º — Concursos públicos em situações especiais](artigo-0033.md)
 
 [Artigo 33.º-A — Garantia de potência](artigo-0033-a.md)
+
+[Artigo 33.º-B — Medidas de emergência](artigo-0033-b.md)
 
 ### Capítulo III — Exploração da RNT
 
