@@ -1,0 +1,9 @@
+###### Artigo 4.º — [►M1](http://publications.europa.eu/resource/celex/32009R0044) Obrigação de transmissão das notas falsas◄
+
+1. Os Estados-Membros designam ou criam, de comum acordo com o BCE, um centro nacional de análise (CNA) segundo a legislação e as práticas nacionais.
+
+2. As autoridades nacionais competentes permitem a análise pelo CNA das notas que se suspeite serem falsas e enviam imediatamente, para análise e identificação, os exemplares necessários, solicitados pelo CNA, de cada tipo de nota suspeita, bem como os dados técnicos e estatísticos de que disponham. O CNA transmite ao BCE qualquer novo tipo de nota que se suspeite ser falsa segundo os critérios adoptados pelo BCE.[**►M1**](http://publications.europa.eu/resource/celex/32009R0044) A fim de facilitar o controlo da autenticidade das notas de euro em circulação, é permitido o transporte de notas falsas entre as autoridades nacionais competentes, bem como as instituições e os organismos da União Europeia. Durante o transporte, as notas falsas devem ser permanentemente acompanhadas das ordens de transporte recebidas para esse efeito das autoridades, instituições e organismos já referidos.**◄**
+
+3. O disposto no n.º 2 é aplicado de forma a não obstar à utilização e à conservação das notas que se suspeite serem falsas como elementos de prova no quadro de processos penais.[**►M1**](http://publications.europa.eu/resource/celex/32009R0044) As autoridades nacionais competentes podem no entanto transmitir ao CNA, e eventualmente ao BCE, para análise ou teste, parte de um lote dessas notas.**◄**
+
+4. O BCE comunica o resultado final pertinente da sua análise e da classificação que faça de qualquer novo tipo de nota falsa às autoridades nacionais competentes e, em função das responsabilidades desta, à Comissão. O BCE comunica esse resultado à Europol, em conformidade com o acordo a que se refere o n.º 3 do artigo 3.º
