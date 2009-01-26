@@ -2,7 +2,13 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
 [Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DE APLICAÇÃO DO REGIME DE APOIO À CESSAÇÃO TEMPORÁRIA DAS ACTIVIDADES DE PESCA POR MOTIVOS DE SAÚDE PÚBLICA
 
 [Artigo 1.º — Âmbito e objecto](anexo/artigo-0001.md)
 
