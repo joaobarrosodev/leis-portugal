@@ -29,3 +29,5 @@
 14 - O disposto nos n.os 11 e 12 é aplicável ao pessoal a que se refere o n.º 2 do artigo 2.º da Lei n.º 60/2005, de 29 de Dezembro, que, à data da entrada em vigor da presente lei, exerça funções nas administrações directa e indirecta do Estado, regional autónoma e autárquica, bem como em qualquer outra entidade.
 
 > Nota: [Artigo 31.º, Lei n.º 4/2009 - Diário da República n.º 20/2009, Série I de 2009-01-29](https://diariodarepublica.pt/dr/detalhe/lei/4-2009-601976) A revogação ao presente artigo só produz efeitos a partir da entrada em vigor da regulamentação da eventualidade de desemprego, do regime de protecção social convergente.
+
+> Revogado pelo/a Artigo 31.º do/a [Lei n.º 4/2009 - Diário da República n.º 20/2009, Série I de 2009-01-29](https://diariodarepublica.pt/dr/detalhe/lei/4-2009-601976), em vigor a partir de 2009-01-30

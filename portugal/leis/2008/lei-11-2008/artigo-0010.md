@@ -9,3 +9,5 @@
 4 - O disposto no presente artigo não prejudica a legislação em vigor sobre protecção no desemprego de trabalhadores da Administração Pública.
 
 > Nota: [Artigo 31.º, Lei n.º 4/2009 - Diário da República n.º 20/2009, Série I de 2009-01-29](https://diariodarepublica.pt/dr/detalhe/lei/4-2009-601976) A revogação ao presente artigo só produz efeitos a partir da entrada em vigor da regulamentação da eventualidade de desemprego, do regime de protecção social convergente.
+
+> Revogado pelo/a Artigo 31.º do/a [Lei n.º 4/2009 - Diário da República n.º 20/2009, Série I de 2009-01-29](https://diariodarepublica.pt/dr/detalhe/lei/4-2009-601976), em vigor a partir de 2009-01-30
