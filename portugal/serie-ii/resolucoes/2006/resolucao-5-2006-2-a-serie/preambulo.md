@@ -60,7 +60,9 @@ Paulo Ramalheira Teixeira, presidente da Câmara Municipal de Castelo de Paiva;
 
 Pedro Namorado Lancha, presidente da Câmara Municipal de Fronteira;
 
-Vasco Cordeiro, Secretário Regional da Presidência da Região Autónoma dos Açores;
+Rodrigo Vasconcelos de Oliveira, Sub-Secretário Regional dos Assuntos Europeus e Cooperação Externa da Região Autónoma dos Açores;
+
+> Alterado pelo/a [Resolução n.º 5/2009](https://diariodarepublica.pt/dr/detalhe/resolucao/5-2009-3681578), publicado em 2009-01-29.
 
 Vítor Manuel Chaves de Caro Proença, presidente da Câmara Municipal de Santiago do Cacém.
 

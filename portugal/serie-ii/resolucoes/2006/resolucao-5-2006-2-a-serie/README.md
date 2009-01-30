@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-01-31 | Resolução n.º 5/2006 (2.ª série) |
+| 2009-01-30 | Resolução n.º 5/2009 |
