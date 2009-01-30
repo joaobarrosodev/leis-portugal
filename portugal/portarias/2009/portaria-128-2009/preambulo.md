@@ -1,0 +1,13 @@
+Portaria n.º 128/2009
+
+de 30 de Janeiro
+
+O Governo tem vindo a proceder à racionalização e sistematização do edifício legislativo que enquadra e regula as medidas de política que visam promover a coesão social através do emprego e da qualificação profissional. No âmbito deste processo, reveste-se de particular valor estratégico a revisão da regulamentação das medidas activas de emprego que, em complementaridade aos instrumentos de protecção social, procuram melhorar os níveis de empregabilidade e estimular a reinserção no mercado de trabalho dos trabalhadores que se encontram em situação de desemprego.
+
+O contrato emprego-inserção e o contrato emprego-inserção+ integram-se no conjunto destas medidas, considerando que, ao permitirem aos desempregados o exercício de actividades socialmente úteis, promovem a melhoria das suas competências sócio-profissionais e o contacto com o mercado de trabalho. A experiência havida ao longo dos anos permite verificar o impacte positivo dos apoios públicos ao desenvolvimento de trabalho socialmente necessário por parte de desempregados, enquanto estes aguardam por uma alternativa de emprego ou de formação profissional. No entanto, foi reconhecida a necessidade de se proceder a ajustamentos ao regime jurídico destes apoios, nomeadamente no sentido de reforçar as disposições que visam um melhor contacto e integração no mercado de trabalho, a dignificação social destas medidas, bem como a precisão do seu âmbito. As alterações introduzidas pela presente portaria procuram igualmente melhorar a complementaridade já existente entre as medidas activas de emprego e o programa de inserção do rendimento social de inserção, através da criação do contrato emprego-inserção+.
+
+Com a revisão do regime dos apoios às actividades ocupacionais, o Governo cumpre, igualmente, um compromisso que assumiu com os parceiros sociais no Acordo Tripartido para um Novo Sistema de Regulação das Relações Laborais, das Políticas de Emprego e da Protecção Social em Portugal, no sentido de promover modalidades de aproximação ao emprego no âmbito da activação das políticas públicas, bem como cria as condições legais necessárias para executar uma das medidas específicas de apoio ao emprego da Iniciativa para o Investimento e o Emprego.
+
+Assim:
+
+Ao abrigo do disposto no artigo 15.º do Decreto-Lei n.º 220/2006, de 3 de Novembro, na alínea c) do n.º 6 do artigo 18.º da Lei n.º 13/2003, de 21 de Maio, na redacção dada pela Lei n.º 45/2005, de 29 de Agosto, e no Decreto-Lei n.º 132/99, de 21 de Abril, manda o Governo, pelo Secretário de Estado do Emprego e da Formação Profissional, o seguinte:
