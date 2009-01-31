@@ -1,0 +1,9 @@
+###### Artigo 5.º — Alteração do Regulamento (CE) n.º 3/2008
+
+No artigo 13.º do Regulamento (CE) n.º 3/2008, o n.º 6 passa a ter a seguinte redacção:
+
+«6. Em derrogação do artigo 180.º do Regulamento (CE) n.º 1234/2007[([^*1])](http://publications.europa.eu/resource/cellar/7fdcbb2a-74df-4f92-b024-173883f76aa4.0018.02/DOC_1#ntr*1-L_2009030PT.01000101-E0022) e do2artigo 3.º do Regulamento (CE) n.º 1184/2006[([^*2])](http://publications.europa.eu/resource/cellar/7fdcbb2a-74df-4f92-b024-173883f76aa4.0018.02/DOC_1#ntr*2-L_2009030PT.01000101-E0023), os artigos 87.º, 88.º e 89.º do Tratado não são aplicáveis aos pagamentos efectuados pelos Estados-Membros, incluindo as suas participações financeiras, nem às participações financeiras de Estados-Membros ou de organizações proponentes provenientes de receitas parafiscais ou de contribuições obrigatórias, no caso dos programas elegíveis para apoio comunitário no âmbito do artigo 36.º do Tratado e que a Comissão tenha aceite em conformidade com o n.º 1 do artigo 8.º do presente regulamento.
+
+> [(^*1^)](http://publications.europa.eu/resource/cellar/7fdcbb2a-74df-4f92-b024-173883f76aa4.0018.02/DOC_1#ntc*1-L_2009030PT.01000101-E0022) Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento “OCM única”) ([JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC))."
+
+> [(^*2^)](http://publications.europa.eu/resource/cellar/7fdcbb2a-74df-4f92-b024-173883f76aa4.0018.02/DOC_1#ntc*2-L_2009030PT.01000101-E0023) Regulamento (CE) n.º 1184/2006 do Conselho, de 24 de Julho de 2006, relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos agrícolas ([JO L 214 de 4.8.2006, p. 7](http://publications.europa.eu/resource/oj/JOL_2006_214_R_TOC))»."
