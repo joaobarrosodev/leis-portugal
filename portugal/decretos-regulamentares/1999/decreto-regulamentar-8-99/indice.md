@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Ordem e prazo para os registos](artigo-0004.md)
 
-[Artigo 5.º — Princípio da instância](artigo-0005.md)
+[Artigo 5.º — Iniciativa do registo](artigo-0005.md)
 
 [Artigo 5.º-A — Verificação oficiosa](artigo-0005-a.md)
 
@@ -52,7 +52,7 @@
 
 [Artigo 22.º — Prova de regularidade da publicação](artigo-0022.md)
 
-[Artigo 23.º — Cancelamento oficioso da inscrição das empresas jornalísticas](artigo-0023.md)
+[Artigo 23.º — Cancelamento oficioso do registo das publicações periódicas e das empresas jornalísticas](artigo-0023.md)
 
 ### Capítulo III — Registo das empresas noticiosas
 
@@ -64,13 +64,15 @@
 
 [Artigo 27.º — Início de actividade](artigo-0027.md)
 
+[Artigo 27.º-A — Cancelamento oficioso do registo das empresas noticiosas](artigo-0027-a.md)
+
 ### Capítulo IV — Registo dos operadores radiofónicos
 
 [Artigo 28.º — Elementos do registo](artigo-0028.md)
 
-[Artigo 29.º — Requisitos do requerimento](artigo-0029.md)
+[Artigo 29.º — Procedimento do registo](artigo-0029.md)
 
-[Artigo 30.º — Recusa do registo](artigo-0030.md)
+[Artigo 30.º — Impedimentos do registo](artigo-0030.md)
 
 [Artigo 31.º — Comunicação obrigatória](artigo-0031.md)
 
@@ -87,6 +89,14 @@
 [Artigo 36.º — Comunicação obrigatória](artigo-0036.md)
 
 ### Capítulo VI — Disposições sancionatórias
+
+### Capítulo V-A — Registo dos operadores de distribuição
+
+> Aditado pelo/a [Decreto Regulamentar n.º 2/2009 - Diário da República n.º 18/2009, Série I de 2009-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2009-602996), em vigor a partir de 2009-02-01
+
+[Artigo 36.º-A — Elementos do registo](artigo-0036-a.md)
+
+[Artigo 36.º-B — Normas aplicáveis](artigo-0036-b.md)
 
 [Artigo 37.º — Contra-ordenações](artigo-0037.md)
 
