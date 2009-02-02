@@ -38,4 +38,30 @@ A Comissão deve apresentar o referido relatório ao Parlamento Europeu e ao Con
 
 3. Antes de cada período a que se refere o n.º 2 do artigo 11.º, cada Estado-Membro deve publicar, no respectivo plano nacional de atribuição, as suas intenções de utilização de URE e RCE e até que percentagem do nível atribuído a cada instalação são os operadores autorizados a utilizar URE e RCE no regime comunitário durante o período em questão. A utilização total de URE e RCE deve ser compatível com as exigências de complementaridade pertinentes, nos termos do Protocolo de Quioto e da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas e das decisões adoptadas a esse título.
 
-Nos termos do artigo 3.º da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto ([^14^](http://publications.europa.eu/resource/cellar/8b31d20a-cb61-4268-8e47-2eb6ac38d75f.0018.03/DOC_1#E0014)), os Estados-Membros devem comunicar à Comissão, de dois em dois anos, informações que indiquem em que medida a acção nacional representa, efectivamente, um elemento importante dos esforços nacionais, e em que medida a utilização dos mecanismos baseados em projectos é, efectivamente, complementar da acção nacional, e o rácio entre eles, de acordo com as disposições pertinentes do Protocolo de Quioto e das decisões adoptadas a esse título. A Comissão deve comunicar estas informações de acordo com o artigo 5.º da referida decisão. À luz dessa comunicação, a Comissão deve, se necessário, apresentar propostas legislativas ou de outra natureza para completar as disposições dos Estados-Membros, a fim de garantir que a utilização dos mecanismos seja complementar da acção nacional na Comunidade.
+Nos termos do artigo 3.º da Decisão n.º 280/2004/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à criação de um mecanismo de vigilância das emissões comunitárias de gases com efeito de estufa e de implementação do Protocolo de Quioto ([^15^](http://publications.europa.eu/resource/cellar/ff069dff-f083-4883-b85a-de7a647e765a.0018.03/DOC_1#E0015)), os Estados-Membros devem comunicar à Comissão, de dois em dois anos, informações que indiquem em que medida a acção nacional representa, efectivamente, um elemento importante dos esforços nacionais, e em que medida a utilização dos mecanismos baseados em projectos é, efectivamente, complementar da acção nacional, e o rácio entre eles, de acordo com as disposições pertinentes do Protocolo de Quioto e das decisões adoptadas a esse título. A Comissão deve comunicar estas informações de acordo com o artigo 5.º da referida decisão. À luz dessa comunicação, a Comissão deve, se necessário, apresentar propostas legislativas ou de outra natureza para completar as disposições dos Estados-Membros, a fim de garantir que a utilização dos mecanismos seja complementar da acção nacional na Comunidade.
+
+4. Até 1 de Dezembro de 2014, a Comissão procede, com base na monitorização e na experiência adquirida com a aplicação da presente directiva, à revisão do funcionamento da presente directiva em relação às actividades de aviação enumeradas no Anexo I, e, se adequado, pode apresentar propostas ao Parlamento Europeu e ao Conselho nos termos do artigo 251.º do Tratado. A Comissão deve dar especial atenção:
+
+a) Às implicações e repercussões da presente directiva no funcionamento global do regime comunitário;
+
+b) Ao funcionamento do mercado de licenças de emissão no sector da aviação, tendo nomeadamente em conta eventuais perturbações do mercado;
+
+c) À eficácia ambiental do regime comunitário e à medida em que a quantidade total de licenças de emissão a atribuir aos operadores de aeronaves ao abrigo do artigo 3.º-C deverá ser reduzida em consonância com as metas globais da UE de redução das emissões;
+
+d) Ao impacto do regime comunitário no sector da aviação, incluindo questões de concorrência, tendo nomeadamente em consideração o impacto das políticas relativas às alterações climáticas adoptadas para a aviação no exterior da UE;
+
+e) À manutenção da reserva especial para operadores de aeronaves, tomando em consideração a probabilidade de convergência das taxas de crescimento do sector;
+
+f) Ao impacto do regime comunitário sobre a dependência estrutural do transporte aéreo das regiões insulares, sem litoral, periféricas e ultraperiféricas da Comunidade;
+
+g) À possibilidade de inclusão de um sistema de acesso que facilite o comércio de licenças de emissão entre operadores de aeronaves e operadores de instalações, garantindo embora que nenhuma das transacções dê lugar a uma transferência líquida de licenças de emissão dos operadores de aeronaves para os operadores de instalações;
+
+h) Às implicações dos limiares de exclusão tal como especificados no Anexo I em termos de massa máxima à descolagem certificada e de número de voos efectuados anualmente por um operador de aeronaves;
+
+i) Ao impacto da isenção do regime comunitário concedida a determinados voos operados no quadro das obrigações de serviço público impostas nos termos do Regulamento (CEE) n.º 2408/92 do Conselho, de 23 de Julho de 1992, relativo ao acesso das transportadoras aéreas comunitárias às rotas aéreas intracomunitárias ([^16^](http://publications.europa.eu/resource/cellar/ff069dff-f083-4883-b85a-de7a647e765a.0018.03/DOC_1#E0016));
+
+j) À evolução, incluindo o potencial de evolução futura, da eficácia da aviação e, em especial, aos progressos efectuados na consecução do objectivo fixado pelo Conselho Consultivo para a Investigação Aeronáutica na Europa (ACARE) de desenvolver e demonstrar tecnologias susceptíveis de reduzir o consumo de combustível em 50 % até 2020, e à eventual necessidade de medidas suplementares para aumentar a eficácia energética;
+
+k) À evolução da compreensão científica do impacto nas alterações climáticas dos rastos de condensação e dos cirros provocados pela aviação, a fim de propor medidas de mitigação eficazes.
+
+A Comissão informa seguidamente o Parlamento Europeu e o Conselho.

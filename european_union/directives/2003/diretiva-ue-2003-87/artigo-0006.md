@@ -14,4 +14,4 @@ c) Requisitos de monitorização, especificando a metodologia e a frequência do
 
 d) Regras de comunicação de informações; e
 
-e) A obrigação de devolver licenças de emissão equivalentes ao total das emissões da instalação em cada ano civil, verificadas em conformidade com o artigo 15.o, no prazo de quatro meses a contar do termo do ano em causa.
+e) A obrigação de devolver licenças de emissão, com exclusão das licenças de emissão concedidas ao abrigo do capítulo II, equivalentes ao total das emissões da instalação em cada ano civil, verificadas em conformidade com o artigo 15.º, no prazo de quatro meses a contar do termo do ano em causa.

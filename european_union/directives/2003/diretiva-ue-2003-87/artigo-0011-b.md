@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros tomarão todas as medidas necessárias para assegurar que as bases de referência para as actividades de projecto definidas por decisões posteriormente adoptadas ao abrigo da Convenção-Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto, empreendidas em países que assinaram um Tratado de Adesão com a União Europeia, respeitem plenamente o acervo comunitário, incluindo as derrogações provisórias previstas nesse Tratado de Adesão.
 
-2. Excepto nos casos previstos nos n.^os^3 e 4, os Estados-Membros assegurarão que sejam levadas a cabo actividades de projecto e que não sejam emitidas URE ou RCE para reduções ou limitações de emissões de gases com efeito de estufa de instalações abrangidas pela presente directiva.
+2. Excepto nos casos previstos nos n.^os^ 3 e 4, os Estados-Membros assegurarão que sejam levadas a cabo actividades de projecto e que não sejam emitidas URE ou RCE para reduções ou limitações de emissões de gases com efeito de estufa de [**►M2**](http://publications.europa.eu/resource/celex/32008L0101) actividades**◄** abrangidas pela presente directiva.
 
 3. Até 31 de Dezembro de 2012, não podem ser emitidas, relativamente às actividades de projecto IC e MDL, que reduzam ou limitem directamente as emissões das instalações abrangidas pela presente directiva, quaisquer URE e RCE, salvo se for cancelado igual número de licenças de emissão pelo operador da instalação em causa.
 
