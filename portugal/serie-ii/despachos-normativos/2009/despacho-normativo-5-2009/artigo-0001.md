@@ -1,0 +1,3 @@
+###### Artigo 1.º — Missão
+
+O Instituto Politécnico do Porto, adiante designado Instituto, é uma Instituição Pública de Ensino Superior Politécnico que se assume como comunidade socialmente responsável que procura a excelência na formação de cidadãos de elevada competência profissional, científica, técnica e artística, numa ampla diversidade de perfis de qualificação, no desenvolvimento da investigação e transferência aplicada de tecnologia e de conhecimento, na criação e difusão da cultura e no compromisso com o desenvolvimento sustentável da região em que se insere, num quadro de referência internacional.
