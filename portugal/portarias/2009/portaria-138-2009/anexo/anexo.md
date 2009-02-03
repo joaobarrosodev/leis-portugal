@@ -1,0 +1,5 @@
+## Anexo — (a que se refere o n.º 1 do artigo 3.º)
+
+(ver documento original)
+
+> Nota: [Artigo 2.º, Portaria n.º 982-A/2009 - Diário da República n.º 170/2009, 2º Suplemento, Série I de 2009-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/982-a-2009-244880) O modelo de declaração, constante do anexo à Portaria n.º 138/2009, de 3 de Fevereiro, a emitir anualmente pelo estabelecimento de ensino onde o aluno esteja matriculado que comprova o direito do aluno ao passe escolar «4_18@escola.tp», nos termos previstos no n.º 6 do artigo 3.º do Decreto-Lei n.º 299/84, de 5 de Setembro, com as alterações introduzidas pelo Decreto-Lei n.º 186/2008, de 19 de Setembro, continua válido para os anos lectivos de 2009-2010 e subsequentes, sendo adaptado em conformidade
