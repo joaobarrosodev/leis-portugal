@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-09-13 | Decreto-Lei n.º 503/75 |
 | 1995-07-06 | Decreto-Lei n.º 154/95 |
+| 2009-02-03 | Lei n.º 5/2009 |
