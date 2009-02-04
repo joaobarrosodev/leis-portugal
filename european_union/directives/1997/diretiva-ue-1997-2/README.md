@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-01-28 | Directiva 97/2/CE do Conselho de 20 de Janeiro de 1997 |
 | 1997-02-17 | leis-portugal (ato por identificar) |
+| 2009-02-04 | leis-portugal (ato por identificar) |

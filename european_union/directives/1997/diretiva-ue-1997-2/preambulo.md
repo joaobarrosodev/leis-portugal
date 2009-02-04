@@ -1,23 +1,9 @@
-de 20 de Janeiro de 1997
+> 1997L0002 — PT — 04.02.2009 — 001.001
 
-que altera a Directiva 91/629/CEE relativa às normas mínimas de protecção dos vitelos
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-O CONSELHO DA UNIÃO EUROPEIA,
+[►B](http://publications.europa.eu/resource/celex/31997L0002) [DIRECTIVA 97/2/CE DO CONSELHO](http://publications.europa.eu/resource/celex/31997L0002) [de 20 de Janeiro de 1997](http://publications.europa.eu/resource/celex/31997L0002) [que altera a Directiva 91/629/CEE relativa às normas mínimas de protecção dos vitelos](http://publications.europa.eu/resource/celex/31997L0002) (JO L 025, 28.1.1997, p.24)
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 43.º,
+**revogado por:**
 
-Tendo em conta proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/7683b846-4501-49ac-b614-a6ab83432ba0.0010.03/DOC_1#E0001)),
-
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/7683b846-4501-49ac-b614-a6ab83432ba0.0010.03/DOC_1#E0002)),
-
-Considerando que, conforme previsto no artigo 6.º da Directiva 91/629/CEE ([^3^](http://publications.europa.eu/resource/cellar/7683b846-4501-49ac-b614-a6ab83432ba0.0010.03/DOC_1#E0003)), o Comité científico veterinário emitiu o seu parecer em 9 de Novembro de 1995, tendo a Comissão, com base neste parecer, elaborado um relatório que apresentou ao Parlamento Europeu e ao Conselho;
-
-Considerando que, com base nas conclusões desse relatório, é conveniente alterar determinadas disposições da Directiva 91/629/CEE, de forma a garantir que as normas se baseiem em dados científicos e não vão além do necessário para permitir o bom funcionamento da organização comum de mercado;
-
-Considerando que a declaração n.º 24 anexa à Acta Final do Tratado da União Europeia convida as instituições europeias e os Estados-membros a terem plenamente em consideração as exigências em matéria de bem-estar dos animais na elaboração e aplicação da legislação comunitária;
-
-Considerando que a harmonização das normas relativas às condições de criação de vitelos no âmbito da organização comum dos mercados é necessária para garantir um desenvolvimento racional da produção em condições de concorrência satisfatórias; que, a este respeito, é um facto cientificamente reconhecido que os vitelos devem beneficiar de condições ambientais que correspondam às necessidades da espécie, que vive em rebanhos; que, por essa razão, os vitelos devem ser criados em grupo; que os vitelos, alojados em grupo ou em compartimentos individuais, devem dispor de espaço suficiente para poder fazer exercício, ter contactos com outros bovinos e executar os movimentos normais, quer de pé quer deitados;
-
-Considerando que é necessário prever um prazo para que as explorações possam tomar as medidas necessárias para o cumprimento das novas normas,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Directiva 2008/119/CE do Conselho de 18 de Dezembro de 2008](http://publications.europa.eu/resource/celex/32008L0119) — L 10 — 7 — 15.1.2009
