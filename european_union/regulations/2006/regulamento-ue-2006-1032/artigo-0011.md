@@ -7,13 +7,3 @@ O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua public
 É aplicável a partir de 31 de Dezembro de 2012 a todos os sistemas da REGTA mencionados no n.º 2 do artigo 1.º que se encontrem em funcionamento até essa data.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 6 de Julho de 2006.
-
-***Pela Comissão***
-
-**Jacques BARROT**
-
-***Vice-Presidente***
-
----

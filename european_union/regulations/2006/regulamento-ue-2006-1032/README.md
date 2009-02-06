@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-02 | Regulamento (CE) n. o 1032/2006 da Comissão, de 6 de Julho de 2006 |
+| 2009-02-06 | REGULAMENTO (CE) N. o 30/2009 |
