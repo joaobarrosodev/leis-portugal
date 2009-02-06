@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-01-17 | Regulamento (CE) n. o 29/2009 da Comissão, de 16 de Janeiro de 2009 |
+| 2009-02-06 | leis-portugal (ato por identificar) |

@@ -32,18 +32,70 @@
 
 [Artigo 15.º — Entrada em vigor e aplicação](artigo-0015.md)
 
+## ANEXO I
+
+### Espaço aéreo a que se refere o n.º 3 do artigo 1.º
+
+[PARTE A](anexo-i/parte-a.md)
+
+[PARTE B](anexo-i/parte-b.md)
+
+## ANEXO II
+
+### Definição dos serviços de ligações de dados a que se referem os artigos 3.º, 4.º, 5.º e 7.º e o Anexo IV
+
+[1. Definição da capacidade de início de comunicações através de ligações de dados (DLIC)](anexo-ii/1-definicao-da-capacidade-de-inicio-de-comunicacoes-atraves.md)
+
+[2. Definição do serviço de gestão de comunicações ATC (ACM)](anexo-ii/2-definicao-do-servico-de-gestao-de-comunicacoes-atc-acm.md)
+
+[3. Definição do serviço de autorização e de informação ATC (ACL)](anexo-ii/3-definicao-do-servico-de-autorizacao-e-de-informacao-atc-ac.md)
+
+[4. Definição do serviço de verificação de microfone ATC (AMC)](anexo-ii/4-definicao-do-servico-de-verificacao-de-microfone-atc-amc.md)
+
+## ANEXO III
+
+### Disposições da ICAO a que se referem os artigos 3.º, 5.º, 6.º, 7.º, 8.º, 9.º e 13.º e o Anexo IV
+
+[Documentos da Eurocae a que se referem os artigos 3.º e 13.º e o Anexo II](anexo-iii/documentos-da-eurocae-a-que-se-referem-os-artigos-3-o-e-13-o.md)
+
+## ANEXO IV
+
+### Requisitos a que se referem os artigos 5.º, 6.º, 7.º, 8.º e 9.º
+
+[Parte A: Requisitos aplicáveis às comunicações extremo-a-extremo](anexo-iv/parte-a-requisitos-aplicaveis-as-comunicacoes-extremo-a-extr.md)
+
+[Parte B: Requisitos aplicáveis às comunicações ar-terra baseadas nos protocolos ATN e VDL – modo 2](anexo-iv/parte-b-requisitos-aplicaveis-as-comunicacoes-ar-terra-basea.md)
+
+[Parte C: Requisitos aplicáveis às comunicações ar-terra assentes noutros protocolos de comunicação](anexo-iv/parte-c-requisitos-aplicaveis-as-comunicacoes-ar-terra-assen.md)
+
+[Parte D: Condições referidas na parte C](anexo-iv/parte-d-condicoes-referidas-na-parte-c.md)
+
+## ANEXO V
+
+[Regras aplicáveis à avaliação referida no artigo 11.º da conformidade ou adequação para utilização dos componentes](anexo-v/regras-aplicaveis-a-avaliacao-referida-no-artigo-11-o-da-con.md)
+
+## ANEXO VI
+
+[Condições a que se refere o artigo 12.º](anexo-vi/condicoes-a-que-se-refere-o-artigo-12-o.md)
+
+## ANEXO VII
+
+[Parte A: Requisitos de verificação dos sistemas a que se refere o n.º 1 do artigo 12.º](anexo-vii/parte-a-requisitos-de-verificacao-dos-sistemas-a-que-se-refe.md)
+
+[Parte B: Requisitos aplicáveis à verificação dos sistemas a que se refere o n.º 2 do artigo 12.º](anexo-vii/parte-b-requisitos-aplicaveis-a-verificacao-dos-sistemas-a-q.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc1-L_2009013PT.01000301-E0001) [JO L 96 de 31.3.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc2-L_2009013PT.01000301-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc3-L_2009013PT.01000301-E0003) [JO L 64 de 2.3.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_064_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0003)) JO L 64 de 2.3.2007, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc4-L_2009013PT.01000301-E0004) [JO L 96 de 31.3.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0004)) JO L 96 de 31.3.2004, p. 20.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc5-L_2009013PT.01000301-E0005) [JO L 373 de 31.12.1991, p. 4](http://publications.europa.eu/resource/oj/JOL_1991_373_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc6-L_2009013PT.01000301-E0006) [JO L 79 de 19.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_079_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0006)) JO L 79 de 19.3.2008, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/16a6239e-8c5a-423a-96a6-fa6cff0d501d.0018.02/DOC_1#ntc7-L_2009013PT.01000301-E0007) [JO L 186 de 7.7.2006, p. 27](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/f01b3be5-76d0-41dd-b3d9-aac31d51ad01.0018.03/DOC_1#src.E0007)) JO L 186 de 7.7.2006, p. 27.

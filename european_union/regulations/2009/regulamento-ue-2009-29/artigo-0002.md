@@ -12,11 +12,11 @@ Para além dessas definições, aplicam-se ainda as seguintes:
 
 4. «Acordo de nível de serviço»: parte de um contrato de prestação de serviços entre organizações, na qual é acordado um determinado nível de serviço, nomeadamente no que respeita à qualidade e ao nível de desempenho dos serviços de comunicações de dados.
 
-5. «Comunicação de dados ponto-a-ponto ar-terra»: comunicação bidireccional entre uma aeronave e uma entidade de comunicação em terra, assente num conjunto de funções distribuídas, com os seguintes objectivos: a) A transmissão e a recepção de pacotes de *bits*, em ligação ascendente ou descendente, através de ligações de dados móveis entre os sistemas de comunicação de terra e de bordo; b) A transmissão e a recepção de unidades de dados entre os sistemas, de terra e de bordo, que alojam as aplicações ar-terra, nomeadamente: i) a retransmissão de unidades de dados por meio de trajectos de comunicação em terra e de ligações de dados móveis, ii) os mecanismos cooperativos de ambos os extremos destinados ao transporte das unidades de dados.
+5. «Comunicação de dados ponto-a-ponto ar-terra»: comunicação bidireccional entre uma aeronave e uma entidade de comunicação em terra, assente num conjunto de funções distribuídas, com os seguintes objectivos:
 
 a) A transmissão e a recepção de pacotes de *bits*, em ligação ascendente ou descendente, através de ligações de dados móveis entre os sistemas de comunicação de terra e de bordo;
 
-b) A transmissão e a recepção de unidades de dados entre os sistemas, de terra e de bordo, que alojam as aplicações ar-terra, nomeadamente: i) a retransmissão de unidades de dados por meio de trajectos de comunicação em terra e de ligações de dados móveis, ii) os mecanismos cooperativos de ambos os extremos destinados ao transporte das unidades de dados.
+b) A transmissão e a recepção de unidades de dados entre os sistemas, de terra e de bordo, que alojam as aplicações ar-terra, nomeadamente:
 
 i) a retransmissão de unidades de dados por meio de trajectos de comunicação em terra e de ligações de dados móveis,
 
