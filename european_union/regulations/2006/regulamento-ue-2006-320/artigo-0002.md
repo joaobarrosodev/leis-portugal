@@ -26,4 +26,4 @@ d) Na falta de um acordo do tipo referido nas alíneas a) ou b), os acordos real
 
 — Que refinou na campanha de comercialização de 2004/2005 uma quantidade igual ou superior a 15 000 toneladas de açúcar bruto de cana importado;
 
-6) «Quota»: qualquer quota aplicável à produção de açúcar, isoglicose e xarope de inulina atribuída a uma empresa em conformidade com o n.º 2 do artigo 7.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º e o artigo 11.º do Regulamento (CE) n.º 318/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece a organização comum de mercado no sector do açúcar ([^8^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#E0008)).
+6) «Quota»: qualquer quota aplicável à produção de açúcar, isoglicose e xarope de inulina atribuída a uma empresa em conformidade com o n.º 2 do artigo 7.º, o n.º 1 do artigo 8.º, o n.º 1 do artigo 9.º e o artigo 11.º do Regulamento (CE) n.º 318/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece a organização comum de mercado no sector do açúcar ([^8^](http://publications.europa.eu/resource/cellar/e9b1a8b7-2827-4863-97ed-7e79a757322b.0017.03/DOC_1#E0008)).

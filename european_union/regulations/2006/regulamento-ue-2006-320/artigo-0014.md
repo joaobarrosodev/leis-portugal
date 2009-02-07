@@ -4,7 +4,7 @@ O Regulamento (CE) n.º 1290/2005 é alterado do seguinte modo:
 
 1) Ao n.º 1 do artigo 3.º é aditada a seguinte alínea:
 
-«e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^11^](http://publications.europa.eu/resource/cellar/39c201d6-6519-4dd5-8955-cbf9404ba527.0017.03/DOC_1#E0011)).
+«e) A ajuda à reestruturação, a ajuda à diversificação, a ajuda suplementar à diversificação e a ajuda transitória previstas nos artigos 3.º, 6.º, 7.º, 8.º e 9.º do Regulamento (CE) n.º 320/2006 do Conselho, de 20 de Fevereiro de 2006, que estabelece um regime temporário de reestruturação da indústria açucareira na Comunidade ([^13^](http://publications.europa.eu/resource/cellar/e9b1a8b7-2827-4863-97ed-7e79a757322b.0017.03/DOC_1#E0013)).
 
 2) O artigo 34.º é alterado nos termos seguintes:
 
