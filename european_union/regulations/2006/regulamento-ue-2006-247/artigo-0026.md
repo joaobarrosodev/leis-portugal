@@ -1,6 +1,6 @@
 ###### Artigo 26.º — Comité
 
-1. A Comissão é assistida pelo Comité de Gestão dos Pagamentos Directos instituído pelo artigo 144.º do Regulamento (CE) n.º 1782/2003, excepto no que respeita à aplicação do artigo 15.º do presente regulamento, caso em que a Comissão é assistida pelo Comité das Estruturas Agrícolas e do Desenvolvimento Rural instituído pelo artigo 50.º do Regulamento (CE) n.º 1260/1999, e no que respeita à aplicação do artigo 17.º do presente regulamento, caso em que a Comissão é assistida pelo Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE ([^30^](http://publications.europa.eu/resource/cellar/639d5ad8-270b-48eb-afc5-e06f6172f7f4.0017.03/DOC_1#E0030)).
+1. A Comissão é assistida pelo Comité de Gestão dos Pagamentos Directos instituído pelo artigo 144.º do Regulamento (CE) n.º 1782/2003, excepto no que respeita à aplicação do artigo 15.º do presente regulamento, caso em que a Comissão é assistida pelo Comité das Estruturas Agrícolas e do Desenvolvimento Rural instituído pelo artigo 50.º do Regulamento (CE) n.º 1260/1999, e no que respeita à aplicação do artigo 17.º do presente regulamento, caso em que a Comissão é assistida pelo Comité Fitossanitário Permanente instituído pela Decisão 76/894/CEE ([^33^](http://publications.europa.eu/resource/cellar/f48cc00e-70a9-4899-aec3-8b7ada69bba1.0017.03/DOC_1#E0033)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE.
 
