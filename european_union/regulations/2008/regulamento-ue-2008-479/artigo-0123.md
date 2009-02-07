@@ -14,7 +14,7 @@ O Regulamento (CE) n.º 1782/2003 é alterado do seguinte modo:
 
 3. No artigo 41.º é inserido o seguinte número:
 
-«1-*B*. No caso do vinho, e tendo em conta os dados mais recentes que lhe tiverem sido disponibilizados pelos Estados-Membros nos termos do artigo 9.º e o n.º 6 do artigo 102.º do Regulamento (CE) n.º 479 do Conselho, de 29 de Abril de 2008, que estabelece a organização comum do mercado vitivinícola ([^25^](http://publications.europa.eu/resource/cellar/fc57f52d-5bd0-4a2a-a52a-2224fa2a0632.0018.03/DOC_1#E0025)), a Comissão adapta, nos termos do n.º 2 do artigo 144.º do presente regulamento, os limites máximos nacionais constantes do anexo VIII do presente regulamento. Até 1 de Dezembro do ano anterior à adaptação dos limites máximos nacionais, os Estados-Membros comunicam à Comissão a média regional do valor dos direitos a pagamento referido no ponto N do anexo VII do presente regulamento.
+«1-*B*. No caso do vinho, e tendo em conta os dados mais recentes que lhe tiverem sido disponibilizados pelos Estados-Membros nos termos do artigo 9.º e o n.º 6 do artigo 102.º do Regulamento (CE) n.º 479 do Conselho, de 29 de Abril de 2008, que estabelece a organização comum do mercado vitivinícola ([^25^](http://publications.europa.eu/resource/cellar/2cfd285f-7110-40a8-ac3e-fa27f5aefffc.0018.03/DOC_1#E0025)), a Comissão adapta, nos termos do n.º 2 do artigo 144.º do presente regulamento, os limites máximos nacionais constantes do anexo VIII do presente regulamento. Até 1 de Dezembro do ano anterior à adaptação dos limites máximos nacionais, os Estados-Membros comunicam à Comissão a média regional do valor dos direitos a pagamento referido no ponto N do anexo VII do presente regulamento.
 
 4. No artigo 43.º, n.º 2, é inserida a seguinte alínea:
 
