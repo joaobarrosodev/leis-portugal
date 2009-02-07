@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-01-31 | Regulamento (CE) n. o 72/2009 do Conselho, de 19 de Janeiro de 2009 |
+| 2009-02-07 | leis-portugal (ato por identificar) |
