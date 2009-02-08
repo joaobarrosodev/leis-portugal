@@ -2,7 +2,7 @@
 
 1 - O atraso na comunicação à autoridade competente pelos detentores de bovinos, no prazo legalmente estabelecido, de todas as movimentações para a exploração e a partir desta, bem como a data dessas ocorrências, constitui contra-ordenação punível com coima cujo montante mínimo é de (euro) 50 por animal ou lote de animais movimentados quando estes não ultrapassem o número de cinco e de (euro) 250 quando aquele número seja superior, até ao montante máximo de (euro) 1870 por lote, no caso das pessoas singulares, e de (euro) 22440, no caso das pessoas colectivas.
 
-2 - O atraso na comunicação à autoridade competente pelos detentores de bovinos, no prazo legalmente estabelecido, de todos os nascimentos, mortes, desaparecimentos e quedas de marcas auriculares, bem como a data dessas ocorrências, constitui contra-ordenação punível com coima cujo montante mínimo é de (euro) 50 por animal, até ao montante máximo de (euro) 1870, no caso das pessoas singulares, e de (euro) 22440, no caso das pessoas colectivas.
+2 - O atraso na comunicação à autoridade competente pelos detentores de ovinos, caprinos, suínos, aves, leporídeos e outras espécies no prazo legalmente estabelecido de todas as movimentações para a exploração e a partir desta, bem como a data dessas ocorrências, constitui contra-ordenação punível com coima cujo montante mínimo é de (euro) 25 por animal ou lote de animais movimentados quando estes não ultrapassem o número de cinco e de (euro) 125 quando aquele número seja superior, até ao montante máximo de (euro) 1870 por lote, no caso das pessoas singulares, e de (euro) 22 440, no caso das pessoas colectivas.
 
 3 - O atraso na comunicação à autoridade competente pelos detentores de ovinos, caprinos e suínos, no prazo legalmente estabelecido, de todas as movimentações para a exploração e a partir desta, bem como a data dessas ocorrências, constitui contra ordenação punível com coima cujo montante mínimo é de (euro) 25 por animal ou lote de animais movimentados quando estes não ultrapassem o número de cinco e de (euro) 125 quando aquele número seja superior, até ao montante máximo de (euro) 1870 por lote, no caso das pessoas singulares, e de (euro) 22440, no caso das pessoas colectivas.
 
@@ -81,3 +81,5 @@ ee) A circulação de animais das espécies ovina e caprina sem que sejam acompa
 ff) O desrespeito das obrigações relativas à identificação e registo de suínos constantes dos artigos 2.º e 3.º do anexo III.
 
 7 - A tentativa e a negligência são puníveis, sendo os montantes mínimos e máximos das coimas reduzidos a metade.
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08

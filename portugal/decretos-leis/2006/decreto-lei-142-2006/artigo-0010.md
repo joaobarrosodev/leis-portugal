@@ -57,3 +57,5 @@ e) Manter um RED por cada espécie animal, que deve ser conservado pelo menos du
 7 - O disposto no presente artigo é aplicável, com as necessárias adaptações, aos centros de recolha, feiras, mercados e outras instalações onde possam ser agrupados animais destinados, designadamente, a exposições e espectáculos.
 
 8 - As competências cometidas pelo presente artigo ao director-geral de Veterinária e ao núcleo técnico de licenciamento são exercidas nas Regiões Autónomas dos Açores e da Madeira pelos respectivos serviços regionais.
+
+> Revogado pelo/a Artigo 80.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08

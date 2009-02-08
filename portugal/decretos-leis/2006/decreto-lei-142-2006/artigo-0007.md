@@ -4,7 +4,7 @@
 
 2 - A DGV é a entidade responsável pela definição da informação necessária ao funcionamento do SNIRA, sendo o INGA a entidade responsável pela gestão informática das bases de dados referidas no número anterior.
 
-3 - Os detentores de bovinos, ovinos, caprinos e suínos são obrigados a comunicar à base de dados informatizada todas as movimentações para a exploração e a partir desta, de acordo com os procedimentos a estabelecer nos termos do disposto no artigo 15.º
+3 - Os detentores de bovinos, ovinos, caprinos, suínos, aves, leporídeos ou de outras espécies pecuárias são obrigados a comunicar à base de dados informatizada todas as movimentações para a exploração e a partir desta, de acordo com os procedimentos a estabelecer nos termos do disposto no artigo 15.º
 
 4 - Os detentores de bovinos são ainda obrigados a comunicar à base de dados informatizada todos os nascimentos e desaparecimentos, bem como as quedas das marcas auriculares e as datas dessas ocorrências.
 
@@ -17,3 +17,5 @@
 8 - Para efeitos do disposto no n.º 1, os matadouros que procedam ao abate de bovinos, ovinos, caprinos e suínos ficam obrigados a introduzir diariamente na base de dados todos os elementos referentes àquela operação, designadamente a identificação dos animais ou lotes, bem como a registar os resultados do abate no prazo a que se refere o n.º 7.
 
 9 - O disposto no número anterior é aplicável, com as necessárias adaptações, aos centros de recolha de cadáveres de animais.
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08

@@ -80,6 +80,8 @@
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Identificação, registo e circulação de bovinos
 
 [Artigo 1.º — Princípios gerais](anexo-i/artigo-0001.md)
@@ -145,3 +147,47 @@
 [Artigo 3.º — Documento de identificação](anexo-iv/artigo-0003.md)
 
 [Artigo 4.º — Documentos de acompanhamento](anexo-iv/artigo-0004.md)
+
+## Anexo V — Registo e circulação de aves
+
+> Aditado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08
+
+[Artigo 1.º — Ovos de incubação](anexo-v/artigo-0001.md)
+
+[Artigo 2.º — Expedição, transporte e embalagem de aves do dia](anexo-v/artigo-0002.md)
+
+[Artigo 3.º — Expedição, transporte e embalagem de aves para abate ou de ovos de consumo](anexo-v/artigo-0003.md)
+
+[Artigo 4.º — Documentos de acompanhamento](anexo-v/artigo-0004.md)
+
+[Artigo 5.º — Registos de existências e deslocações](anexo-v/artigo-0005.md)
+
+[Artigo 6.º — Declaração de alteração do efectivo e de existências](anexo-v/artigo-0006.md)
+
+[Artigo 7.º — Alterações](anexo-v/artigo-0007.md)
+
+## Anexo VI — Registo e circulação de leporídeos (coelhos e lebres)
+
+> Aditado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08
+
+[Artigo 1.º — Registo e circulação de leporídeos (coelhos e lebres)](anexo-vi/artigo-0001.md)
+
+[Artigo 2.º — Documentos de acompanhamento](anexo-vi/artigo-0002.md)
+
+[Artigo 3.º — Registo de existências e deslocações (RED)](anexo-vi/artigo-0003.md)
+
+[Artigo 4.º — Declaração de alteração do efectivo e de existências](anexo-vi/artigo-0004.md)
+
+[Artigo 5.º — Alterações](anexo-vi/artigo-0005.md)
+
+## Anexo VII — Registo e circulação de 'outras espécies' pecuárias
+
+> Aditado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 214/2008 - Diário da República n.º 218/2008, Série I de 2008-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2008-439393), em vigor a partir de 2009-02-08
+
+[Artigo 1.º — A expedição, transporte e embalagem de 'outras espécies' pecuárias](anexo-vii/artigo-0001.md)
+
+[Artigo 2.º — Documentos de acompanhamento](anexo-vii/artigo-0002.md)
+
+[Artigo 3.º — Registo de existências e deslocações](anexo-vii/artigo-0003.md)
+
+[Artigo 4.º — Declaração de alteração do efectivo e de existências](anexo-vii/artigo-0004.md)
