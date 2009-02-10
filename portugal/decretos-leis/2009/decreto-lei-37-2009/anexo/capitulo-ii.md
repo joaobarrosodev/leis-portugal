@@ -1,0 +1,5 @@
+### Capítulo II
+
+Directiva n.º <a href="eurlex.asp?ano=1992&id=392L0118" title="Link para Directiva da Comunidade Europeia">92/118/CEE</a>, do Conselho, de 17 de Dezembro, que define as condições sanitárias e de polícia sanitária que regem o comércio e as importações na Comunidade de produtos não sujeitos às referidas condições previstas nas regulamentações comunitárias específicas referidas no capítulo i do anexo A da Directiva n.º <a href="eurlex.asp?ano=1989&id=389L0662" title="Link para Directiva da Comunidade Europeia">89/662/CEE</a> e, no que respeita aos agentes patogénicos, da Directiva n.º <a href="eurlex.asp?ano=1990&id=390L0425" title="Link para Directiva da Comunidade Europeia">90//425/CEE</a>.
+
+Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R1774" title="Link para Regulamento da Comunidade Europeia">1774/2002</a>, do Parlamento Europeu e do Conselho, de 3 de Outubro, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano.
