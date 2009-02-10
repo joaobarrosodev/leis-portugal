@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Defesa Nacional, o seguinte:
 
 1.º É autorizado o Chefe do Estado-Maior-General das Forças Armadas a aprontar, sustentar e empregar uma equipa de apoio à formação do exército afegão para integrar a ISAF, sob o comando da NATO.
 
-2.º A referida equipa é constituída por 12 elementos dos três ramos das Forças Armadas.
+2.º A referida equipa é constituída por 29 elementos dos três ramos das Forças Armadas, dos quais 10 são assessores e 19 integram o módulo de apoio.
+
+> Alterado pelo/a [Portaria n.º 191/2009](https://diariodarepublica.pt/dr/detalhe/portaria/191-2009-2907511), publicado em 2009-02-10.
 
 3.º A duração da missão é de seis meses, com início em Março de 2008, prorrogável por iguais períodos enquanto se mantiver a condição que deu origem à mesma.
 
