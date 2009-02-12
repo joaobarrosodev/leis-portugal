@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-02-03 | Directiva 96/74/CE do Parlamento Europeu e do Conselho de 16 de Dezembro de 1996 |
+| 2009-02-12 | leis-portugal (ato por identificar) |
