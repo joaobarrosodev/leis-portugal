@@ -4,4 +4,6 @@
 
 2 - O pessoal referido no número anterior tem direito ao suplemento fixado no artigo 91.º
 
-3 - Os magistrados em comissão de serviço na Polícia Judiciária conservam todos os direitos consagrados nos respectivos estatutos, considerando-se os serviços prestados como se o fossem nas categorias e funções próprias dos cargos de origem e não determinando abertura de vaga no lugar de origem ou naquele para o qual, entretanto, o titular tenha sido nomeado.
+3 - (Revogado);
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 42/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2009-602276), em vigor a partir de 2009-02-13

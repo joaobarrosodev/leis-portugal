@@ -4,4 +4,6 @@
 
 2 - O suplemento de turno a conferir ao pessoal que preste serviço nessa modalidade de trabalho é regulado nos termos da lei geral.
 
-3 - Ao pessoal referido no n.º 2 do artigo 62.º são abonadas despesas de representação nos termos da lei e de acordo com a mapa de equiparações constante do anexo IV ao presente diploma, do qual faz parte integrante.
+3 - (Revogado);
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 42/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2009-602276), em vigor a partir de 2009-02-13
