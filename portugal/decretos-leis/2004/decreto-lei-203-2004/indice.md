@@ -34,9 +34,13 @@
 
 [Artigo 12.º — Admissão ao internato médico](artigo-0012.md)
 
-[Artigo 13.º — Vinculação dos internos](artigo-0013.md)
+[Artigo 12.º-A — Vagas preferenciais](artigo-0012-a.md)
+
+[Artigo 13.º — Vinculação dos médicos internos](artigo-0013.md)
 
 [Artigo 14.º — Duração do contrato](artigo-0014.md)
+
+[Artigo 14.º-A — Acordo de colocação](artigo-0014-a.md)
 
 [Artigo 15.º — Colocação dos internos](artigo-0015.md)
 
@@ -46,9 +50,9 @@
 
 [Artigo 17.º — Regime jurídico](artigo-0017.md)
 
-[Artigo 18.º — Transferências](artigo-0018.md)
+[Artigo 18.º — Reafectação](artigo-0018.md)
 
-[Artigo 19.º — Mudança de área profissional](artigo-0019.md)
+[Artigo 19.º — Mudança de área profissional e reingresso](artigo-0019.md)
 
 [Artigo 20.º — Remuneração](artigo-0020.md)
 
