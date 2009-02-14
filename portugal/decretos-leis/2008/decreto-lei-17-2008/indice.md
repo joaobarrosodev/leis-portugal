@@ -46,10 +46,12 @@
 
 [Artigo 17.º — Despesas](artigo-0017.md)
 
-[Artigo 18.º — Contratação pública](artigo-0018.md)
+[Artigo 18.º — Regime excepcional de contratação pública](artigo-0018.md)
 
 [Artigo 19.º — Cooperação](artigo-0019.md)
 
 [Artigo 20.º — Apoio logístico e administrativo](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)

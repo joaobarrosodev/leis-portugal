@@ -35,3 +35,7 @@ b) Convocar as reuniões da Comissão Nacional, presidir aos seus trabalhos e as
 c) Proceder à articulação institucional com a Comissão de Honra e com a Comissão Consultiva.
 
 3 - Sem prejuízo do disposto na alínea i) do n.º 1, o Governo pode solicitar à Comissão Nacional informação periódica sobre o andamento dos seus trabalhos e a execução orçamental dos recursos afectos à realização do Programa das Comemorações.
+
+4 - O presidente exerce, com faculdade de delegação em qualquer vogal da Comissão Nacional, as competências administrativas e financeiras previstas na Lei n.º 2/2004, de 31 de Janeiro, alterada pela Lei n.º 51/2005, de 31 de Agosto.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 43/2009 - Diário da República n.º 31/2009, Série I de 2009-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2009-602069), em vigor a partir de 2009-02-14, produz efeitos a partir de 2008-01-29
