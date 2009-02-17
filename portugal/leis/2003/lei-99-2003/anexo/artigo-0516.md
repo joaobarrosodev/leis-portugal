@@ -25,3 +25,5 @@ j) A convocação das assembleias gerais compete ao presidente da respectiva mes
 2 - O empregador goza da liberdade de se inscrever em associação que represente a sua actividade, desde que preencha os requisitos estatutários, não podendo a sua admissão estar dependente de uma decisão discricionária da associação.
 
 3 - O empregador inscrito numa associação pode retirar-se dela a todo o tempo, mediante comunicação enviada com a antecedência mínima de 30 dias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

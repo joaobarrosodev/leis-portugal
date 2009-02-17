@@ -15,3 +15,5 @@ e) Secção sindical de empresa - conjunto de trabalhadores de uma empresa ou es
 f) Comissão sindical de empresa - organização dos delegados sindicais do mesmo sindicato na empresa ou estabelecimento;
 
 g) Comissão intersindical de empresa - organização dos delegados das comissões sindicais de empresa de uma confederação, desde que abranjam no mínimo cinco delegados sindicais, ou de todas as comissões sindicais da empresa ou estabelecimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -21,3 +21,5 @@ h) Cooperar, na empresa, estabelecimento ou serviço, para a melhoria do sistema
 i) Cumprir as prescrições de segurança, higiene e saúde no trabalho estabelecidas nas disposições legais ou convencionais aplicáveis, bem como as ordens dadas pelo empregador.
 
 2 - O dever de obediência, a que se refere a alínea d) do número anterior, respeita tanto às ordens e instruções dadas directamente pelo empregador como às emanadas dos superiores hierárquicos do trabalhador, dentro dos poderes que por aquele lhes forem atribuídos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

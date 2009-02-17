@@ -27,3 +27,5 @@ Corpo de Deus (festa móvel);
 2 - O feriado de Sexta-Feira Santa pode ser observado em outro dia com significado local no período da Páscoa.
 
 3 - Mediante legislação especial, determinados feriados obrigatórios podem ser observados na segunda-feira da semana subsequente.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

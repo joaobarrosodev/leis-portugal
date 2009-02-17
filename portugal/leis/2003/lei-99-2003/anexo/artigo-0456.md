@@ -9,3 +9,5 @@
 4 - As acções de impugnação judicial do despedimento dos trabalhadores referidos no número anterior têm natureza urgente.
 
 5 - Não havendo justa causa, o trabalhador despedido tem o direito de optar entre a reintegração na empresa e uma indemnização calculada nos termos previstos nos n.os 4 e 5 do artigo 439.º ou estabelecida em instrumento de regulamentação colectiva de trabalho, e nunca inferior à retribuição base e diuturnidades correspondentes a seis meses.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

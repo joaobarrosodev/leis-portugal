@@ -13,3 +13,5 @@ d) Promover a qualificação ou a reconversão profissional de trabalhadores des
 e) Promover a reabilitação profissional de pessoas com deficiência, em particular daqueles cuja incapacidade foi adquirida em consequência de acidente de trabalho;
 
 f) Promover a integração sócio-profissional de grupos com particulares dificuldades de inserção, através do desenvolvimento de acções de formação profissional especial.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

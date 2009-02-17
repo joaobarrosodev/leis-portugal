@@ -9,3 +9,5 @@ a) A necessidade de assegurar a viabilidade da empresa e a manutenção de posto
 b) A celebração, entre trabalhador e empregador, de um acordo de pré-reforma.
 
 3 - Determina ainda redução do período normal de trabalho a situação de reforma parcial nos termos da legislação especial.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

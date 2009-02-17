@@ -11,3 +11,5 @@
 a) Os mínimos fixados no número anterior são elevados para o dobro;
 
 b) Em caso de despedimento, a indemnização nunca é inferior à retribuição base e diuturnidades correspondentes a 12 meses de serviço.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -25,3 +25,5 @@ e) Reconhecer e valorizar as qualificações adquiridas pelos trabalhadores, atr
 7 - A formação a que se refere o n.º 1 impende igualmente sobre a empresa utilizadora de mão-de-obra relativamente ao trabalhador que, ao abrigo de um contrato celebrado com o respectivo empregador, nela desempenhe a sua actividade por um período, ininterrupto, superior a 18 meses.
 
 8 - O disposto no presente artigo não prejudica o cumprimento das obrigações específicas em matéria de formação profissional a proporcionar ao trabalhador contratado a termo.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

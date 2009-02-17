@@ -9,3 +9,5 @@ b) Cargo ou funções a desempenhar, com menção expressa do regime de comissã
 c) Actividade antes exercida pelo trabalhador ou, não estando este vinculado ao empregador, aquela que vai exercer aquando da cessação da comissão de serviço, se for esse o caso.
 
 2 - Não se considera sujeito ao regime de comissão de serviço o acordo não escrito ou em que falte a menção referida na alínea b) do número anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

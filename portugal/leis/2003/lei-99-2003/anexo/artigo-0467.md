@@ -25,3 +25,5 @@ em que C é o crédito de horas e n o número de membros da comissão de trabalh
 7 - Nas empresas do sector empresarial do Estado com mais de 1000 trabalhadores, e independentemente dos créditos previstos no n.º 1, as comissões de trabalhadores podem dispor de um dos seus membros durante metade do seu período normal de trabalho, desde que observado o disposto no n.º 3 no que respeita à unanimidade.
 
 8 - Nos casos previstos no número anterior não se aplica a possibilidade de opção contemplada no n.º 3.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

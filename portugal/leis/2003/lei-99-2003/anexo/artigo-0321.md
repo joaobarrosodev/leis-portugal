@@ -7,3 +7,5 @@
 3 - Na situação prevista no número anterior, a subcomissão exerce os direitos próprios das comissões de trabalhadores durante o período em que continuar em funções, em representação dos trabalhadores do estabelecimento transmitido.
 
 4 - Os membros da comissão ou subcomissão de trabalhadores cujo mandato cesse, nos termos do n.º 2, continuam a beneficiar da protecção estabelecida nos n.os 2 a 4 do artigo 456.º e em instrumento de regulamentação colectiva de trabalho, até à data em que o respectivo mandato terminaria.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -11,3 +11,5 @@ b) Montante da prestação de pré-reforma;
 c) Forma de organização do tempo de trabalho no caso de redução da prestação de trabalho.
 
 3 - O empregador deve remeter o acordo de pré-reforma à segurança social, conjuntamente com a folha de retribuições relativa ao mês da sua entrada em vigor.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

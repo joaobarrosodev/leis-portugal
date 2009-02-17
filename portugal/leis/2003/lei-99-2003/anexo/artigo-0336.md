@@ -17,3 +17,5 @@ f) Áreas de formação a frequentar pelos trabalhadores durante o período de r
 2 - Na falta das entidades referidas no n.º 1, o empregador deve comunicar, por escrito, a cada um dos trabalhadores que possam vir a ser abrangidos, a intenção de reduzir ou suspender a prestação de trabalho, podendo estes designar, de entre eles, no prazo de cinco dias contados da data de recepção daquela comunicação, uma comissão representativa com o máximo de três ou cinco elementos, consoante as medidas abranjam até 20 ou mais trabalhadores.
 
 3 - No caso previsto no número anterior o empregador deve enviar à comissão nele designada os documentos referidos no n.º 1.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

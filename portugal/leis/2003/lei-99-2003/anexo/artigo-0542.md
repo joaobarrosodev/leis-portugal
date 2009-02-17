@@ -9,3 +9,5 @@
 4 - A deliberação tomada por unanimidade considera-se para todos os efeitos como integrando a convenção a que respeita, devendo ser depositada e publicada nos mesmos termos da convenção colectiva.
 
 5 - A deliberação tomada por unanimidade pode ser objecto de regulamento de extensão.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

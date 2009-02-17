@@ -9,3 +9,5 @@
 4 - Para a cessação do vínculo, o empregador pode exigir que os documentos de onde conste a declaração prevista no n.º 1 do artigo 442.º e o aviso prévio a que se refere o n.º 1 do artigo 447.º tenham a assinatura do trabalhador objecto de reconhecimento notarial presencial.
 
 5 - No caso a que se refere o número anterior, entre a data do reconhecimento notarial e a da cessação do contrato não pode mediar um período superior a 60 dias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

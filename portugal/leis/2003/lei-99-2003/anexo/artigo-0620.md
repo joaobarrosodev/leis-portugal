@@ -39,3 +39,5 @@ e) Se praticadas por empresa com volume de negócios igual ou superior a (euro) 
 7 - No ano do início de actividade serão aplicáveis os limites previstos para as empresas com volume de negócios inferior a (euro) 500000.
 
 8 - Sempre que o empregador não indique o volume de negócios aplicam-se os limites previstos para as empresas com volume de negócios igual ou superior a (euro) 10000000.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

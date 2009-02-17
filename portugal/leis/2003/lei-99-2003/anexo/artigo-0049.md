@@ -17,3 +17,5 @@ c) Se as medidas referidas nas alíneas anteriores não forem viáveis, dispensa
 5 - É vedado à trabalhadora grávida, puérpera ou lactante o exercício de todas as actividades cuja avaliação tenha revelado riscos de exposição aos agentes e condições de trabalho, que ponham em perigo a sua segurança ou saúde.
 
 6 - As actividades susceptíveis de apresentarem um risco específico de exposição a agentes, processos ou condições de trabalho referidos no n.º 2, bem como os agentes e condições de trabalho referidos no número anterior, são determinados em legislação especial.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

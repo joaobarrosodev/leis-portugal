@@ -9,3 +9,5 @@
 4 - Caso a oposição à reintegração nos termos do n.º 2 do artigo anterior seja julgada procedente, a indemnização prevista no n.º 1 deste artigo é calculada entre 30 e 60 dias nos termos estabelecidos nos números anteriores.
 
 5 - Sendo a oposição à reintegração julgada procedente, a indemnização prevista no número anterior não pode ser inferior a seis meses de retribuição base e diuturnidades.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

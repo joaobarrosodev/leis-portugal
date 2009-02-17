@@ -7,3 +7,5 @@
 3 - Os dias de ausência por doença, bem como os dias de licença por maternidade e paternidade e de licença especial do pai ou da mãe para assistência a pessoa com deficiência e a doente crónico são considerados com base no correspondente período normal de trabalho.
 
 4 - O disposto nos n.os 1 e 2 não é aplicável a trabalhadores que ocupem cargos de administração e de direcção ou com poder de decisão autónomo que estejam isentos de horário de trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -15,3 +15,5 @@ a) Num jornal diário de âmbito nacional e numa publicação periódica local o
 b) Na 2.ª série do Diário da República, no último dia útil de cada trimestre, em relação aos empregadores condenados no trimestre anterior.
 
 3 - As publicações referidas no número anterior são promovidas pelo tribunal competente, em relação às infracções objecto de decisão judicial, e pela Inspecção-Geral do Trabalho, nos restantes casos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

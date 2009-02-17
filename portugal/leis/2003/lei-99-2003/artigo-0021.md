@@ -99,3 +99,5 @@ v) Decreto Regulamentar n.º 16/2002, de 15 de Março (formação profissional d
 x) Lei n.º 40/99, de 9 de Junho (conselhos de empresa europeus).
 
 3 - O regime sancionatório constante do livro II não revoga qualquer disposição do Código Penal.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

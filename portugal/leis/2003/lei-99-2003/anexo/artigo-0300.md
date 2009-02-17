@@ -7,3 +7,5 @@
 3 - Se a retribuição correspondente ao dia do acidente for diferente da retribuição normal, esta é calculada pela média dos dias de trabalho e a respectiva retribuição auferida pelo sinistrado no período de um ano anterior ao acidente.
 
 4 - Na falta dos elementos indicados nos números anteriores o cálculo faz-se segundo o prudente arbítrio do juiz, tendo em atenção a natureza dos serviços prestados, a categoria profissional do sinistrado e os usos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

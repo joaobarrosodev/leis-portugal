@@ -13,3 +13,5 @@ b) Remete certidão ou fotocópia certificada da acta da assembleia constituinte
 4 - No caso de a constituição ou os estatutos da associação serem desconformes com a lei, o magistrado do Ministério Público promove, dentro do prazo de 15 dias, a contar da recepção, a declaração judicial de extinção da associação.
 
 5 - As associações de empregadores só podem iniciar o exercício das respectivas actividades depois da publicação dos estatutos no Boletim do Trabalho e Emprego ou, na falta desta, depois de decorridos 30 dias após o registo.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

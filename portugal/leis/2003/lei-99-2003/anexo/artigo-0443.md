@@ -5,3 +5,5 @@
 2 - No caso de fracção de ano o valor de referência previsto na segunda parte do número anterior é calculado proporcionalmente, mas, independentemente da antiguidade do trabalhador, a indemnização nunca pode ser inferior a três meses de retribuição base e diuturnidades.
 
 3 - No caso de contrato a termo, a indemnização prevista nos números anteriores não pode ser inferior à quantia correspondente às retribuições vincendas.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

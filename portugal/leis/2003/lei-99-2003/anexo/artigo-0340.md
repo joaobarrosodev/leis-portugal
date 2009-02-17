@@ -13,3 +13,5 @@ d) Admissão de novos trabalhadores para funções susceptíveis de serem desemp
 2 - A decisão que ponha termo à aplicação das medidas deve indicar os trabalhadores a que se aplica.
 
 3 - São restabelecidos todos os direitos e deveres das partes decorrentes do contrato de trabalho a partir do momento em que o empregador seja notificado da decisão que põe termo à aplicação do regime de redução ou suspensão.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

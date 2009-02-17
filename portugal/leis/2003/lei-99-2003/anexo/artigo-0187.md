@@ -13,3 +13,5 @@ c) As medidas destinadas a facilitar o acesso ao trabalho a tempo parcial em tod
 a) Fornecer, em tempo oportuno, informação sobre os postos de trabalho a tempo parcial e a tempo completo disponíveis no estabelecimento, de modo a facilitar as mudanças a que se referem as alíneas a) e b) do número anterior;
 
 b) Fornecer aos órgãos de representação dos trabalhadores informações adequadas sobre o trabalho a tempo parcial na empresa.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -7,3 +7,5 @@
 3 - Cada uma das partes do processo deve, na medida em que daí não resulte prejuízo para a defesa dos seus interesses, facultar à outra os elementos ou informações que ela solicitar.
 
 4 - Não pode ser recusado, no decurso de processos de negociação dos acordos colectivo e de empresa, o fornecimento dos relatórios e contas das empresas já publicados e, em qualquer caso, do número de trabalhadores, por categoria profissional, envolvidos no processo que se situem no âmbito da aplicação do acordo a celebrar.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

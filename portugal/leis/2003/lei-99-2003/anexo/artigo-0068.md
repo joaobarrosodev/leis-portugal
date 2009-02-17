@@ -9,3 +9,5 @@ a) Em serviço doméstico realizado em agregado familiar;
 b) Numa empresa familiar e desde que não seja nocivo, prejudicial ou perigoso para o menor.
 
 3 - Por instrumento de regulamentação colectiva de trabalho, pode ser de um dia o descanso semanal do menor com idade igual ou superior a 16 anos que trabalhe em embarcações da marinha do comércio, hospitais e estabelecimentos de saúde, na agricultura, turismo, hotelaria, restauração e em actividades caracterizadas por períodos de trabalho fraccionados ao longo do dia, desde que a redução se justifique por motivos objectivos e o menor tenha descanso adequado.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -7,3 +7,5 @@
 3 - A falta da comunicação a que se refere o n.º 1 implica para o empregador o pagamento da retribuição correspondente ao período de aviso prévio em falta.
 
 4 - A cessação do contrato confere ao trabalhador o direito a uma compensação calculada nos termos do n.º 2 do artigo anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

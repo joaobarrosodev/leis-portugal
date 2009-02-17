@@ -9,3 +9,5 @@
 4 - Na data em que forem expedidas as comunicações referidas no número anterior, o empregador deve remeter à estrutura representativa dos trabalhadores e aos serviços de conciliação do ministério responsável pela área laboral a acta a que se refere o n.º 2 deste artigo, bem como relação de que conste o nome dos trabalhadores, morada, data de nascimento e de admissão na empresa, situação perante a segurança social, profissão, categoria e retribuição e, ainda, a medida individualmente adoptada com indicação da data de início e termo da aplicação.
 
 5 - Na falta da acta a que se refere o n.º 2 do presente artigo, o empregador, para os efeitos referidos no número anterior, deve enviar documento em que justifique aquela falta, descrevendo as razões que obstaram ao acordo, bem como as posições finais das partes.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

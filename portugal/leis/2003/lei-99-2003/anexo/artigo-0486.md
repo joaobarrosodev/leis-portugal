@@ -21,3 +21,5 @@ h) Os corpos sociais podem ser destituídos por deliberação da assembleia gera
 i) As assembleias gerais devem ser convocadas com ampla publicidade, indicando-se a hora, local e objecto, e devendo ser publicada a convocatória com antecedência mínima de três dias em um dos jornais da localidade da sede da associação sindical ou, não o havendo, em um dos jornais aí mais lidos;
 
 j) A convocação das assembleias gerais compete ao presidente da respectiva mesa, por sua iniciativa ou a pedido da direcção, ou de 10% ou 200 dos associados.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

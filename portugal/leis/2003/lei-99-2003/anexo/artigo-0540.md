@@ -15,3 +15,5 @@ d) No caso das empresas do sector público, os membros dos conselhos de gerênci
 e) Quaisquer pessoas, desde que titulares de mandato escrito com poderes para contratar.
 
 3 - A revogação do mandato só é eficaz após comunicação escrita à outra parte até à data da assinatura da convenção colectiva.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

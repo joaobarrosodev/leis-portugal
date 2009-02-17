@@ -9,3 +9,5 @@ a) Em relação ao pessoal que preste serviço em actividades sem fins lucrativo
 b) Em relação às pessoas cujo trabalho seja acentuadamente intermitente ou de simples presença.
 
 3 - Sempre que as actividades referidas na alínea a) do número anterior tenham carácter industrial, o período normal de trabalho é fixado de modo a não ultrapassar a média de quarenta horas por semana no termo do número de semanas estabelecido no respectivo instrumento de regulamentação colectiva de trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

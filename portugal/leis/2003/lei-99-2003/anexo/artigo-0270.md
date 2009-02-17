@@ -19,3 +19,5 @@ f) Aos abonos ou adiantamentos por conta da retribuição.
 3 - Com excepção da alínea a) os descontos referidos no número anterior não podem exceder, no seu conjunto, um sexto da retribuição.
 
 4 - Os preços de refeições ou de outros fornecimentos ao trabalhador, quando relativos à utilização de cooperativas de consumo, podem, obtido o acordo destas e dos trabalhadores, ser descontados na retribuição em percentagem superior à mencionada no n.º 3.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

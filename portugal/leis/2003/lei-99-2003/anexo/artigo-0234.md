@@ -17,3 +17,5 @@ f) Identificação do estabelecimento ou departamento da empresa ao qual deve re
 g) Identificação do superior hierárquico ou de outro interlocutor da empresa com o qual o teletrabalhador pode contactar no âmbito da respectiva prestação laboral.
 
 2 - Não se considera sujeito ao regime de teletrabalho o acordo não escrito ou em que falte a menção referida na alínea b) do número anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

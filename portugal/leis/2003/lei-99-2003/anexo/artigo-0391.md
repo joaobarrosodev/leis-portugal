@@ -7,3 +7,5 @@
 3 - Com excepção das microempresas, a cessação do contrato de trabalho decorrente do encerramento previsto no n.º 1 ou realizada nos termos do n.º 2 deve ser antecedida de procedimento previsto nos artigos 419.º e seguintes, com as necessárias adaptações.
 
 4 - O disposto no número anterior aplica-se em caso de processo de insolvência que possa determinar o encerramento do estabelecimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

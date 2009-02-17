@@ -15,3 +15,5 @@ e) Um número de horas igual a meio período normal de trabalho diário em meio 
 2 - O limite máximo a que se referem as alíneas a) e b) do número anterior pode ser aumentado até duzentas horas por ano, por instrumento de regulamentação colectiva de trabalho.
 
 3 - Os limites do trabalho suplementar prestado para assegurar o funcionamento dos turnos de serviço das farmácias de venda ao público são objecto de regulamentação em legislação especial.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

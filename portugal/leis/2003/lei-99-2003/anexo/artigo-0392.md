@@ -13,3 +13,5 @@ c) A caducidade do contrato fica sujeita a aviso prévio de 60 dias, se for da i
 d) A caducidade não determina o pagamento de qualquer compensação ao trabalhador.
 
 3 - Quando o trabalhador atinja os 70 anos de idade sem ter havido caducidade do vínculo por reforma, é aposto ao contrato um termo resolutivo, com as especificidades constantes do número anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

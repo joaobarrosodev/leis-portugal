@@ -25,3 +25,5 @@ j) O instrumento de regulamentação colectiva de trabalho aplicável, quando se
 2 - O empregador deve ainda prestar ao trabalhador a informação relativa a outros direitos e deveres que decorram do contrato de trabalho.
 
 3 - A informação sobre os elementos referidos nas alíneas f), g), h) e i) do n.º 1 pode ser substituída pela referência às disposições pertinentes da lei, do instrumento de regulamentação colectiva de trabalho aplicável ou do regulamento interno de empresa.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

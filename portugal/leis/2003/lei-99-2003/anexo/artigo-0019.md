@@ -5,3 +5,5 @@
 2 - O empregador não pode, em circunstância alguma, exigir à candidata a emprego ou à trabalhadora a realização ou apresentação de testes ou exames de gravidez.
 
 3 - O médico responsável pelos testes e exames médicos só pode comunicar ao empregador se o trabalhador está ou não apto para desempenhar a actividade, salvo autorização escrita deste.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -9,3 +9,5 @@
 4 - O empregador ou a sua seguradora que houver pago a indemnização pelo acidente pode sub-rogar-se no direito do lesado contra os responsáveis referidos no n.º 1, se o sinistrado não lhes tiver exigido judicialmente a indemnização no prazo de um ano a contar da data do acidente.
 
 5 - O empregador e a sua seguradora também são titulares do direito de intervir como parte principal no processo em que o sinistrado exigir aos responsáveis a indemnização pelo acidente a que se refere este artigo.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

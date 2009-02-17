@@ -19,3 +19,5 @@ e) Grau de conhecimento do menor no que se refere à execução do trabalho, aos
 4 - O empregador deve assegurar a inscrição do trabalhador menor ao seu serviço no regime geral da segurança social, nos termos da respectiva legislação.
 
 5 - A emancipação não prejudica a aplicação das normas relativas à protecção da saúde, educação e formação do trabalhador menor.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -21,3 +21,5 @@ f) Indicação do método de cálculo de qualquer eventual compensação genéri
 4 - Na falta das entidades referidas no n.º 1, o empregador comunica, por escrito, a cada um dos trabalhadores que possam vir a ser abrangidos, a intenção de proceder ao despedimento, podendo estes designar, de entre eles, no prazo de cinco dias úteis contados da data da recepção daquela comunicação, uma comissão representativa, com o máximo de três ou cinco elementos, consoante o despedimento abranja até cinco ou mais trabalhadores.
 
 5 - No caso previsto no número anterior, o empregador envia à comissão nele designada e aos serviços mencionados no n.º 3 os elementos referidos no n.º 2.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

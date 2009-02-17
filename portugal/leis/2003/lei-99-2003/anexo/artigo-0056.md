@@ -13,3 +13,5 @@ d) O horário de trabalho possibilite a participação nos programas de educaç�
 2 - O disposto no número anterior não é aplicável ao menor que apenas preste trabalho durante as férias escolares.
 
 3 - O empregador deve comunicar à Inspecção-Geral do Trabalho, nos oito dias subsequentes, a admissão de menores efectuada nos termos do número anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

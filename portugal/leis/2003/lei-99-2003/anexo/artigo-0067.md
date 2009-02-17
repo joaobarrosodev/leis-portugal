@@ -15,3 +15,5 @@ b) Na medida do necessário para assegurar os intervalos de descanso do período
 a) Em serviço doméstico realizado em agregado familiar;
 
 b) Numa empresa familiar e desde que não seja nocivo, prejudicial ou perigoso para o menor.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

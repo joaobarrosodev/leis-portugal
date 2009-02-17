@@ -11,3 +11,5 @@
 5 - O trabalhador a tempo parcial tem direito a outras prestações, com ou sem carácter retributivo, previstas na regulamentação colectiva ou, caso seja mais favorável, auferidas por trabalhadores a tempo completo numa situação comparável, nos termos constantes dessa regulamentação ou, na sua falta, em proporção do respectivo período normal de trabalho semanal.
 
 6 - O trabalhador a tempo parcial tem direito ao subsídio de refeição previsto na regulamentação colectiva ou, caso seja mais favorável, ao definido pelos usos da empresa, excepto quando a sua prestação de trabalho diário seja inferior a cinco horas, sendo então calculado em proporção do respectivo período normal de trabalho semanal.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

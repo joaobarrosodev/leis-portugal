@@ -17,3 +17,5 @@ b) À lei do Estado em que esteja situado o estabelecimento onde o trabalhador f
 6 - Para efeito do disposto no número anterior deve ter-se em conta a natureza e o objecto das disposições imperativas, bem como as consequências resultantes tanto da aplicação como da não aplicação de tais preceitos.
 
 7 - A escolha pelas partes da lei aplicável ao contrato de trabalho não pode ter como consequência privar o trabalhador da protecção que lhe garantem as disposições imperativas deste Código, caso fosse a lei portuguesa a aplicável nos termos do n.º 2.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

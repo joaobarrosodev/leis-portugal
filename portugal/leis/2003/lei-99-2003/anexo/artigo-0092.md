@@ -15,3 +15,5 @@ c) Seja identificado o empregador que representa os demais no cumprimento dos de
 4 - Cessando a verificação dos pressupostos enunciados nos n.os 1 e 2, considera-se que o trabalhador fica unicamente vinculado ao empregador a que se refere a alínea c) do n.º 1, salvo acordo em contrário.
 
 5 - A violação dos requisitos indicados no n.º 1 confere ao trabalhador o direito de optar pelo empregador relativamente ao qual fica unicamente vinculado.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

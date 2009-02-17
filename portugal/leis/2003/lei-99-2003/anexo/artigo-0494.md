@@ -13,3 +13,5 @@ b) Pedido expresso do trabalhador dirigido ao empregador.
 4 - Na situação prevista na alínea a) do número anterior, a cobrança de quotas por dedução na retribuição do trabalhador com a consequente entrega à respectiva associação sindical depende ainda de declaração do trabalhador autorizando a referida dedução.
 
 5 - Na situação prevista na alínea b) do n.º 3, o pedido expresso do trabalhador constitui manifestação inequívoca da sua vontade de lhe serem descontadas na retribuição as quotas sindicais.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

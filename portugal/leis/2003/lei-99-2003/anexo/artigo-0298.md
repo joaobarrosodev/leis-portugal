@@ -5,3 +5,5 @@
 2 - Sendo a incapacidade consequência de injustificada recusa ou falta de observância das prescrições clínicas ou cirúrgicas, a indemnização pode ser reduzida ou excluída nos termos prescritos no n.º 2 do artigo 290.º
 
 3 - Considera-se sempre justificada a recusa de intervenção cirúrgica quando, pela sua natureza ou pelo estado do sinistrado, ponha em risco a vida deste.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

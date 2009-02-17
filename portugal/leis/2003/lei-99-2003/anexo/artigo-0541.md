@@ -15,3 +15,5 @@ e) Os direitos e deveres recíprocos dos trabalhadores e dos empregadores;
 f) Os processos de resolução dos litígios emergentes de contratos de trabalho, instituindo mecanismos de conciliação, mediação e arbitragem;
 
 g) A definição de serviços mínimos e dos meios necessários para os assegurar em caso de greve.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

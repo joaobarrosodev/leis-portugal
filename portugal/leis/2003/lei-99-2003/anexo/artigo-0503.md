@@ -17,3 +17,5 @@ c) A informação e consulta sobre as decisões susceptíveis de desencadear mud
 5 - Quando esteja em causa a tomada de decisões por parte do empregador no exercício dos poderes de direcção e de organização decorrentes do contrato de trabalho, os procedimentos de informação e consulta deverão ser conduzidos, por ambas as partes, no sentido de alcançar, sempre que possível, o consenso.
 
 6 - O disposto no presente artigo não é aplicável às microempresas, às pequenas empresas e aos estabelecimentos onde prestem actividade menos de 20 trabalhadores.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

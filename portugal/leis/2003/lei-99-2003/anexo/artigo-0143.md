@@ -15,3 +15,5 @@ e) Execução de tarefa ocasional ou serviço determinado precisamente definido 
 f) Acréscimo excepcional de actividade da empresa;
 
 g) Execução de uma obra, projecto ou outra actividade definida e temporária, incluindo a execução, direcção e fiscalização de trabalhos de construção civil, obras públicas, montagens e reparações industriais, em regime de empreitada ou em administração directa, incluindo os respectivos projectos e outras actividades complementares de controlo e acompanhamento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

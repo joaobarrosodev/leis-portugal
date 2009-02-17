@@ -11,3 +11,5 @@ c) As interrupções de trabalho ditadas por motivos técnicos, nomeadamente lim
 d) Os intervalos para refeição em que o trabalhador tenha de permanecer no espaço habitual de trabalho ou próximo dele, adstrito à realização da prestação, para poder ser chamado a prestar trabalho normal em caso de necessidade;
 
 e) As interrupções ou pausas nos períodos de trabalho impostas por normas especiais de segurança, higiene e saúde no trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

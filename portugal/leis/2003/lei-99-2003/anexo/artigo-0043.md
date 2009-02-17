@@ -19,3 +19,5 @@ c) A períodos intercalados de licença parental e de trabalho a tempo parcial e
 6 - O exercício dos direitos referidos nos números anteriores depende de aviso prévio dirigido ao empregador, com antecedência de 30 dias relativamente ao início do período de licença ou de trabalho a tempo parcial.
 
 7 - Em alternativa ao disposto no n.º 1, o pai e a mãe podem ter ausências interpoladas ao trabalho com duração igual aos períodos normais de trabalho de três meses, desde que reguladas em instrumento de regulamentação colectiva de trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

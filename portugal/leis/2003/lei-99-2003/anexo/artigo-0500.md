@@ -13,3 +13,5 @@ d) Empresa com 200 a 499 trabalhadores sindicalizados - seis membros;
 e) Empresa com 500 ou mais trabalhadores sindicalizados - o número de delegados resultante da fórmula 6 + [(n - 500):200], representando n o número de trabalhadores.
 
 2 - O resultado apurado nos termos da alínea e) do número anterior é sempre arredondado para a unidade imediatamente superior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

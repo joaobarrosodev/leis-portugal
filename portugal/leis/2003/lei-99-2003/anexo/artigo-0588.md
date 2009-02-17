@@ -17,3 +17,5 @@
 8 - Decorrido o prazo fixado no número anterior, o mediador comunica, em simultâneo, a cada uma das partes, no prazo de cinco dias, a aceitação ou recusa das partes.
 
 9 - O mediador está obrigado a guardar sigilo de todas as informações colhidas no decurso do procedimento que não sejam conhecidas da outra parte.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

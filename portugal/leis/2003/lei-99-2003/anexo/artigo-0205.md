@@ -17,3 +17,5 @@ d) De trabalhador que exerça actividade em exposições e feiras;
 e) Nos demais casos previstos em legislação especial.
 
 4 - Sempre que seja possível, o empregador deve proporcionar aos trabalhadores que pertençam ao mesmo agregado familiar o descanso semanal no mesmo dia.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

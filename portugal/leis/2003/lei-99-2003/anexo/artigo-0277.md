@@ -29,3 +29,5 @@ g) Empresas com mais de 1500 trabalhadores - sete representantes.
 7 - Os representantes dos trabalhadores dispõem, para o exercício das suas funções, de um crédito de cinco horas por mês.
 
 8 - O crédito de horas referido no número anterior não é acumulável com créditos de horas de que o trabalhador beneficie por integrar outras estruturas representativas dos trabalhadores.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

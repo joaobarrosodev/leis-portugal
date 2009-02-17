@@ -43,3 +43,5 @@ b) A empresa em cujas instalações os trabalhadores prestam serviço;
 c) Nos restantes casos, a empresa adjudicatária da obra ou serviço, para o que deve assegurar a coordenação dos demais empregadores através da organização das actividades de segurança, higiene e saúde no trabalho, sem prejuízo das obrigações de cada empregador relativamente aos respectivos trabalhadores.
 
 5 - O empregador deve, na empresa, estabelecimento ou serviço, observar as prescrições legais e as estabelecidas em instrumentos de regulamentação colectiva de trabalho, assim como as directrizes das entidades competentes respeitantes à segurança, higiene e saúde no trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

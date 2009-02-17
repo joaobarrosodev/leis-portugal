@@ -9,3 +9,5 @@
 4 - Em caso de não pagamento da retribuição em dívida, a decisão referida no número anterior serve de base à execução efectuada nos termos do artigo 89.º do Decreto-Lei n.º 433/82, de 27 de Outubro, aplicando-se as normas do processo comum de execução para pagamento de quantia certa.
 
 5 - A decisão condenatória pode ser objecto de publicidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

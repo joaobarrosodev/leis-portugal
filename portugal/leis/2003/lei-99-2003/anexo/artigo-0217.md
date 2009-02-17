@@ -15,3 +15,5 @@
 7 - O mapa de férias, com indicação do início e termo dos períodos de férias de cada trabalhador, deve ser elaborado até 15 de Abril de cada ano e afixado nos locais de trabalho entre esta data e 31 de Outubro.
 
 8 - O disposto no n.º 3 não se aplica às microempresas.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -9,3 +9,5 @@
 4 - Na declaração de oposição ou de revogação da autorização, o representante legal pode reduzir até metade o prazo previsto no número anterior, demonstrando que tal é necessário à frequência de estabelecimento de ensino ou de acção de formação profissional.
 
 5 - O menor tem capacidade para receber a retribuição devida pelo seu trabalho, salvo quando houver oposição escrita dos seus representantes legais.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

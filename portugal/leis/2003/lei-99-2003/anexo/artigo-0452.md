@@ -7,3 +7,5 @@
 3 - O Estado pode apoiar as estruturas de representação colectiva dos trabalhadores, nos termos previstos na lei.
 
 4 - O Estado não pode discriminar as estruturas de representação colectiva dos trabalhadores relativamente a quaisquer outras entidades associativas.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

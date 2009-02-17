@@ -7,3 +7,5 @@
 3 - A retribuição a que alude o número anterior nunca é inferior à devida pela capacidade restante.
 
 4 - O despedimento sem justa causa de trabalhador temporariamente incapacitado em resultado de acidente de trabalho confere àquele, sem prejuízo de outros direitos consagrados neste Código, caso não opte pela reintegração, o direito a uma indemnização igual ao dobro da que lhe competiria por despedimento ilícito.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

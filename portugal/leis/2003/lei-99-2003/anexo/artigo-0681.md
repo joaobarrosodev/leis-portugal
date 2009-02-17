@@ -17,3 +17,5 @@ e) O despedimento com fundamento na inadaptação com violação do disposto no 
 3 - No caso de violação do disposto no artigo 410.º, o não cumprimento da obrigação no prazo fixado pela autoridade administrativa constitui uma nova infracção punida com o dobro da coima prevista no n.º 1 deste artigo.
 
 4 - Constitui contra-ordenação leve a violação do disposto nos n.os 1 e 2 do artigo 394.º, nos n.os 1 e 2 do artigo 399.º, incluindo quando aplicáveis em caso de despedimento por extinção do posto de trabalho ou por inadaptação do trabalhador, no n.º 3 do artigo 419.º, nos n.os 2, 3 e 4 do artigo 422.º, no n.º 2 do artigo 425.º, assim como o impedimento à participação dos serviços competentes do ministério responsável pela área laboral no processo de negociação referido no n.º 1 do artigo 421.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

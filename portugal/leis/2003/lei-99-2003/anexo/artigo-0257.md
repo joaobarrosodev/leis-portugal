@@ -15,3 +15,5 @@ a) Ao serviço de actividades que sejam exercidas exclusiva ou predominantemente
 b) Ao serviço de actividades que, pela sua natureza ou por força da lei, devam necessariamente funcionar à disposição do público durante o mesmo período, designadamente em empreendimentos turísticos, estabelecimentos de restauração e de bebidas e em farmácias, nos períodos de serviço ao público;
 
 c) Quando a retribuição tenha sido estabelecida atendendo à circunstância de o trabalho dever ser prestado em período nocturno.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

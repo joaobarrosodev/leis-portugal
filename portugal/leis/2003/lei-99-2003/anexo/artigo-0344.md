@@ -7,3 +7,5 @@
 3 - O disposto no número anterior não prejudica regimes mais favoráveis relativos aos apoios à formação profissional.
 
 4 - O organismo competente da segurança social ou o serviço público competente na área da formação profissional, consoante os casos, deve entregar a parte que lhes compete ao empregador, de modo que este possa pagar pontualmente a compensação retributiva.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

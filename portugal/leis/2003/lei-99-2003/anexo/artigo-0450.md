@@ -9,3 +9,5 @@
 4 - O abandono do trabalho vale como denúncia do contrato e constitui o trabalhador na obrigação de indemnizar o empregador pelos prejuízos causados, não devendo a indemnização ser inferior ao montante calculado nos termos do artigo 448.º
 
 5 - A cessação do contrato só é invocável pelo empregador após comunicação por carta registada com aviso de recepção para a última morada conhecida do trabalhador.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

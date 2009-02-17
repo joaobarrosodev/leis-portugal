@@ -9,3 +9,5 @@
 4 - Sem prejuízo do disposto no número anterior, quando do acidente resulte a inutilização ou danificação dos aparelhos de prótese ou ortopedia de que o sinistrado já era portador, o mesmo tem direito à sua reparação ou substituição.
 
 5 - Confere também direito à reparação a lesão ou doença que se manifeste durante o tratamento subsequente a um acidente de trabalho e que seja consequência de tal tratamento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

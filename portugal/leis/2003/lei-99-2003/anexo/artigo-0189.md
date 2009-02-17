@@ -9,3 +9,5 @@
 4 - O trabalhador só pode ser mudado de turno após o dia de descanso semanal.
 
 5 - Os turnos no regime de laboração contínua e dos trabalhadores que assegurem serviços que não possam ser interrompidos, nomeadamente pessoal operacional de vigilância, transporte e tratamento de sistemas electrónicos de segurança, devem ser organizados de modo que aos trabalhadores de cada turno seja concedido, pelo menos, um dia de descanso em cada período de sete dias, sem prejuízo do período excedente de descanso a que o trabalhador tenha direito.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

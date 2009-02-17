@@ -13,3 +13,5 @@
 6 - O disposto nos n.os 2, 3 e 4 não é aplicável se a prestação de trabalho nocturno por parte de menor com idade igual ou superior a 16 anos for indispensável, devido a factos anormais e imprevisíveis ou a circunstâncias excepcionais ainda que previsíveis, cujas consequências não podiam ser evitadas, desde que não haja outros trabalhadores disponíveis e por um período não superior a cinco dias úteis.
 
 7 - Nas situações referidas no número anterior, o menor tem direito a descanso compensatório com igual número de horas, a gozar durante as três semanas seguintes.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

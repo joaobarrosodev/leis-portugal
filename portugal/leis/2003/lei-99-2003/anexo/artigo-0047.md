@@ -11,3 +11,5 @@ c) Durante todo o tempo que durar a amamentação, se for apresentado atestado m
 2 - À trabalhadora dispensada da prestação de trabalho nocturno deve ser atribuído, sempre que possível, um horário de trabalho diurno compatível.
 
 3 - A trabalhadora é dispensada do trabalho sempre que não seja possível aplicar o disposto no número anterior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

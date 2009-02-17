@@ -21,3 +21,5 @@ a) A introdução de novos processos de fabrico, de novas tecnologias ou equipam
 b) A situação de inadaptação não tenha sido determinada pela falta de condições de segurança, higiene e saúde no trabalho imputável ao empregador;
 
 c) Seja posta à disposição do trabalhador a compensação devida.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

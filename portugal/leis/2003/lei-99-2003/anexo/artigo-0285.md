@@ -13,3 +13,5 @@ d) No local de trabalho, quando em frequência de curso de formação profission
 e) Em actividade de procura de emprego durante o crédito de horas para tal concedido por lei aos trabalhadores com processo de cessação de contrato de trabalho em curso;
 
 f) Fora do local ou do tempo de trabalho, quando verificado na execução de serviços determinados pelo empregador ou por este consentidos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

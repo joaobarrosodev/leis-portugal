@@ -11,3 +11,5 @@ c) Frequentar cursos adequados de formação profissional, desde que tal faculda
 2 - O incumprimento injustificado do disposto na alínea b) do número anterior determina para o trabalhador a perda do direito à compensação retributiva e a obrigação de repor o que lhe tiver sido pago a este título, constituindo ainda infracção disciplinar grave.
 
 3 - A recusa de frequência dos cursos referidos na alínea c) do n.º 1 determina a perda do direito à compensação retributiva.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

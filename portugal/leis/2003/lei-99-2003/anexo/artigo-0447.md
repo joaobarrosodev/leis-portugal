@@ -7,3 +7,5 @@
 3 - Sendo o contrato a termo, o trabalhador que se pretenda desvincular antes do decurso do prazo acordado deve avisar o empregador com a antecedência mínima de 30 dias, se o contrato tiver duração igual ou superior a seis meses, ou de 15 dias, se for de duração inferior.
 
 4 - No caso de contrato a termo incerto, para o cálculo do prazo de aviso prévio a que se refere o número anterior atender-se-á ao tempo de duração efectiva do contrato.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

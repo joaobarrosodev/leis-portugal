@@ -9,3 +9,5 @@
 4 - Quando a retribuição declarada para efeito do prémio de seguro for inferior à real, a seguradora só é responsável em relação àquela retribuição.
 
 5 - No caso previsto no número anterior, o empregador responde pela diferença e pelas despesas efectuadas com a hospitalização e assistência clínica, na respectiva proporção.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

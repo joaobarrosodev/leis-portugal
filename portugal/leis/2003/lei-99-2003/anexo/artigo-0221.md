@@ -5,3 +5,5 @@
 2 - Se o contrato cessar antes de gozado o período de férias vencido no início do ano da cessação, o trabalhador tem ainda direito a receber a retribuição e o subsídio correspondentes a esse período, o qual é sempre considerado para efeitos de antiguidade.
 
 3 - Da aplicação do disposto nos números anteriores ao contrato cuja duração não atinja, por qualquer causa, 12 meses, não pode resultar um período de férias superior ao proporcional à duração do vínculo, sendo esse período considerado para efeitos de retribuição, subsídio e antiguidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

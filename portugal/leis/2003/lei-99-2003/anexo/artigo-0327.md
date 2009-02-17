@@ -11,3 +11,5 @@
 5 - Os trabalhadores cedidos ocasionalmente não são considerados para efeito do balanço social, sendo incluídos no número de trabalhadores da empresa cedente, de acordo com as adaptações a definir em legislação especial.
 
 6 - Sem prejuízo da observância das condições de trabalho resultantes do respectivo contrato, o trabalhador pode ser cedido ocasionalmente a mais de uma entidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

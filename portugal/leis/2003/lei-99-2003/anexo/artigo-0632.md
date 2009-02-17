@@ -9,3 +9,5 @@
 4 - No caso de infracção não abrangida pelo disposto no número anterior, o inspector do trabalho pode ordenar ao sujeito responsável pela infracção que, dentro do prazo fixado, comunique à delegação ou subdelegação territorialmente competente dos serviços indicados no número anterior que tomou as medidas necessárias para cumprir a norma.
 
 5 - O disposto nos números anteriores não prejudica a aplicação das normas gerais relativas à desistência.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

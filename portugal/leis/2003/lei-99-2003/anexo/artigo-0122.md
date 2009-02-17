@@ -21,3 +21,5 @@ h) Obrigar o trabalhador a adquirir bens ou a utilizar serviços fornecidos pelo
 i) Explorar, com fins lucrativos, quaisquer cantinas, refeitórios, economatos ou outros estabelecimentos directamente relacionados com o trabalho, para fornecimento de bens ou prestação de serviços aos trabalhadores;
 
 j) Fazer cessar o contrato e readmitir o trabalhador, mesmo com o seu acordo, havendo o propósito de o prejudicar em direitos ou garantias decorrentes da antiguidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

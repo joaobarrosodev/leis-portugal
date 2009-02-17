@@ -40,4 +40,6 @@ m) Em caso de acidente ou de risco de acidente iminente.
 
 4 - Salvo quando expressamente previsto em instrumento de regulamentação colectiva de trabalho, o período de referência apenas pode ser alterado durante a sua execução quando justificado por circunstâncias objectivas e o total de horas de trabalho prestadas for inferior ou igual às que teriam sido realizadas caso não vigorasse um regime de adaptabilidade, aplicando-se com as necessárias adaptações o disposto no n.º 4 do artigo 165.º
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 15/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-2003-466830), em vigor a partir de 2003-12-01

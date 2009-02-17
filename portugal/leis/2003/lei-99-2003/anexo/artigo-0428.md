@@ -11,3 +11,5 @@ c) Montante da compensação, assim como a forma e o lugar do seu pagamento;
 d) Data da cessação do contrato.
 
 2 - A decisão é comunicada, por cópia ou transcrição, ao trabalhador e às estruturas de representação colectiva de trabalhadores nos termos estabelecidos no n.º 1 do artigo 426.º e, bem assim, aos serviços competentes do ministério responsável pela área laboral.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

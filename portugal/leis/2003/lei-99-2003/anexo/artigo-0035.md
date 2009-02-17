@@ -11,3 +11,5 @@
 5 - Em caso de internamento hospitalar da mãe ou da criança durante o período de licença a seguir ao parto, este período é suspenso, a pedido daquela, pelo tempo de duração do internamento.
 
 6 - A licença prevista no n.º 1, com a duração mínima de 14 dias e máxima de 30 dias, é atribuída à trabalhadora em caso de aborto espontâneo, bem como nas situações previstas no artigo 142.º do Código Penal.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
