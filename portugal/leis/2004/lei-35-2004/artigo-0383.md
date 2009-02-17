@@ -9,3 +9,5 @@
 4 - A reunião deve efectuar-se, com a maior brevidade possível, a pedido do conselho restrito ou do conselho de empresa europeu, devendo, no primeiro caso, participar também os membros do conselho que representam os trabalhadores dos estabelecimentos ou empresas directamente afectados pelas medidas.
 
 5 - O conselho restrito ou o conselho de empresa europeu pode emitir um parecer durante a reunião ou, na falta de acordo sobre período superior, num prazo de 15 dias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

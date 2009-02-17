@@ -11,3 +11,5 @@
 5 - A formação tem uma duração total não inferior a mil horas, devendo desenvolver-se por fases com duração entre duzentas e trezentas horas por trimestre.
 
 6 - Se o menor, sem ter concluído a escolaridade obrigatória ou sem qualificação profissional, frequentar uma formação que confira qualificação profissional e uma progressão escolar não equivalente à escolaridade obrigatória, deve frequentar uma formação complementar que titule a escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

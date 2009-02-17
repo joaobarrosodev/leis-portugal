@@ -17,3 +17,5 @@ f) A legislação aplicável ao acordo.
 2 - Sem prejuízo do disposto no número anterior, as partes podem regular outras matérias pelo acordo que instituir o conselho de empresa europeu, nomeadamente a definição dos critérios de classificação das informações como confidenciais para efeitos do estabelecido no artigo 387.º
 
 3 - A eleição ou designação dos membros do conselho representantes dos trabalhadores dos estabelecimentos ou empresas situados em território nacional é regulada pelo artigo 392.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

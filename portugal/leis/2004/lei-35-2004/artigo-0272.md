@@ -9,3 +9,5 @@
 4 - Após a decisão da admissão de cada lista, o presidente da comissão eleitoral atribui-lhe uma letra do alfabeto de acordo com a ordem de apresentação.
 
 5 - As listas devem ser imediatamente afixadas, em locais apropriados, na empresa e estabelecimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

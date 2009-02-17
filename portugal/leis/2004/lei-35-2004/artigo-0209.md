@@ -11,3 +11,5 @@ b) Trabalhador com capacidade de trabalho reduzida - redução correspondente à
 3 - O período estabelecido no número anterior é reduzido a seis meses no caso de trabalhadores habilitados com curso técnico-profissional ou curso obtido no sistema de formação profissional qualificante para a respectiva profissão.
 
 4 - A certificação do coeficiente de capacidade efectiva é feita, a pedido do trabalhador, do candidato a emprego ou do empregador, pelo IEFP ou pelos serviços de saúde.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -19,3 +19,5 @@ e) Recurso a subcontratação de serviços apenas em relação a tarefas de elev
 4 - A autorização para actividades de risco elevado depende de a qualificação dos recursos humanos, as instalações e os equipamentos serem adequados às mesmas.
 
 5 - O serviço externo pode requerer que a autorização seja ampliada ou reduzida no que respeita a áreas de segurança, higiene e saúde no trabalho, a sectores de actividade e a actividades de risco elevado.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

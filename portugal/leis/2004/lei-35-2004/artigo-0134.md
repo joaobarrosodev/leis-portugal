@@ -25,3 +25,5 @@ f) Superior a cinco vezes a retribuição mínima mensal garantida, 40% da retri
 6 - Se o menor sob tutela for tributado autonomamente, o montante mensal da bolsa é determinado em função do respectivo rendimento, sendo os escalões de rendimento referidos no n.º 4 reduzidos a um terço.
 
 7 - A bolsa é paga mensalmente pelo IEFP.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

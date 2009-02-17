@@ -25,3 +25,5 @@ b) Assegurar a existência de colírios e anti-sépticos cutâneos em locais apr
 a) Ser limitada ao tempo mínimo necessário, não podendo ultrapassar quatro horas diárias;
 
 b) Tratando-se de aparelhos de protecção respiratória isolantes com pressão positiva, a sua utilização deve ser excepcional, por tempo não superior a quatro horas diárias, as quais, se forem seguidas, devem ser intercaladas por uma pausa de, pelo menos, trinta minutos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

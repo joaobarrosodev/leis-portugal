@@ -11,3 +11,5 @@
 5 - Se o empregador não assegurar a execução da formação, nos termos da alínea b) do n.º 1 do artigo 131.º, a duração do contrato de trabalho deve permitir realizar no primeiro quadrimestre um tempo de formação de, no mínimo, duzentas horas, incluindo módulos certificados e capitalizáveis para uma formação qualificante e certificada.
 
 6 - Se o contrato de trabalho cessar, por qualquer motivo, antes de concluída a formação, o IEFP assegura a conclusão da mesma, nas condições aplicáveis à nova situação do menor.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

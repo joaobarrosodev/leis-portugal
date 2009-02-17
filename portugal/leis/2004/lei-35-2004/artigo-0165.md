@@ -7,3 +7,5 @@
 3 - Os elementos referidos no número anterior, que o plano de formação não possa desde logo especificar, devem ser comunicados aos trabalhadores interessados, à comissão de trabalhadores ou, na sua falta, à comissão sindical ou intersindical ou aos delegados sindicais, logo que possível.
 
 4 - O disposto nos números anteriores não se aplica às microempresas.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

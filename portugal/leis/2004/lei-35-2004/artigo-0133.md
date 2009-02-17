@@ -15,3 +15,5 @@ b) No acesso à formação contínua dos seus trabalhadores e à formação espe
 3 - A compensação referida na alínea a) do n.º 1 é revista em função da actualização de qualquer dos valores previstos, sendo paga pelo IEFP durante o período de duração da formação, em prestações certas mensais e após a apresentação de documentos justificativos dos encargos à delegação regional da área da sede do empregador.
 
 4 - O IEFP concede apoio técnico e financeiro para a realização da formação profissional às entidades que apresentem pedidos de financiamento nos termos do n.º 3 do artigo 132.º, tendo em conta as normas comunitárias e nacionais aplicáveis ao Fundo Social Europeu, mediante acordo entre a entidade formadora e o IEFP, cujo modelo e conteúdo são definidos por este.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

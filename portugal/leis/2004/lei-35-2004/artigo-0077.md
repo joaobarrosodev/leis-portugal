@@ -9,3 +9,5 @@
 4 - Na falta de indicação em contrário por parte do trabalhador, a licença tem a duração de seis meses.
 
 5 - O trabalhador deve comunicar ao empregador, por escrito e com a antecedência de 15 dias relativamente ao termo do período de licença, a sua intenção de regressar ao trabalho, ou de a prorrogar, excepto se o período máximo da licença entretanto se completar.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

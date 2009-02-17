@@ -5,3 +5,5 @@
 2 - O disposto no número anterior é ainda aplicável aos primeiros 15 dias, ou período equivalente, da licença parental gozada pelo pai, desde que sejam imediatamente subsequentes à licença por maternidade ou por paternidade.
 
 3 - No caso de trabalhadora lactante dispensada do trabalho, nos termos do n.º 3 do artigo 47.º ou da alínea c) do n.º 4 do artigo 49.º do Código do Trabalho, o direito referido no n.º 1 mantém-se até um ano após o parto.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

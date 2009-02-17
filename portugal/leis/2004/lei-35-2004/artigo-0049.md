@@ -17,3 +17,5 @@ e) As medidas de prevenção tomadas e os equipamentos de protecção utilizados
 3 - O empregador deve ainda informar as entidades mencionadas no número anterior, a pedido destas, sobre o resultado de investigações que promova sobre a substituição e redução de agentes biológicos, físicos ou químicos susceptíveis de implicar riscos para o património genético e a redução dos riscos de exposição.
 
 4 - O empregador deve informar, no prazo de vinte e quatro horas, o organismo do ministério responsável pela área laboral competente em matéria de segurança, higiene e saúde no trabalho e a Direcção-Geral da Saúde de qualquer acidente ou incidente que possa ter provocado a disseminação de um agente susceptível de implicar riscos para o património genético.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

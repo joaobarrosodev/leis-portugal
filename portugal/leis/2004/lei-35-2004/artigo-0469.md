@@ -19,3 +19,5 @@ c) Na presença do trabalhador ou de pessoa por ele designada com idade igual ou
 6 - Quando a actividade seja exercida em estabelecimento do trabalhador, a Inspecção-Geral do Trabalho deve, no mais curto prazo possível, averiguar as condições em que o trabalho é prestado e, se for caso disso, determinar as medidas que se justifiquem por razões de segurança, higiene e saúde do trabalhador.
 
 7 - A trabalhadora grávida, puérpera ou lactante, ou os seus representantes, têm direito de requerer à Inspecção-Geral do Trabalho acção de fiscalização, a realizar com prioridade e urgência, se o empregador não cumprir as obrigações decorrentes do artigo 49.º do Código do Trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

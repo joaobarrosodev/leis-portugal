@@ -11,3 +11,5 @@
 5 - O modelo de preenchimento manual do relatório anual da formação contínua é impresso e distribuído pela Imprensa Nacional-Casa da Moeda, S. A., nas condições acordadas com o serviço competente do ministério responsável pela área laboral.
 
 6 - O empregador deve manter um exemplar do relatório previsto no número anterior durante cinco anos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

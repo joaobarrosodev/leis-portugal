@@ -13,3 +13,5 @@ c) Se o destacamento for efectuado por uma empresa de trabalho temporário ou em
 3 - O presente capítulo é também aplicável ao destacamento efectuado nas situações referidas nas alíneas a) e b) do número anterior por um utilizador estabelecido noutro Estado, ao abrigo da respectiva legislação nacional, desde que o contrato de trabalho subsista durante o destacamento.
 
 4 - O regime de destacamento em território português não é aplicável ao pessoal navegante da marinha mercante.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

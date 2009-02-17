@@ -29,3 +29,5 @@ j) Dissolução ou requerimento de declaração de insolvência da empresa.
 4 - Quando seja solicitada a prestação de informação sobre as matérias relativamente às quais seja requerida a emissão de parecer ou quando haja lugar à realização de reunião nos termos do n.º 1 do artigo 355.º, o prazo conta-se a partir da prestação das informações ou da realização da reunião.
 
 5 - Decorridos os prazos referidos nos n.os 2 e 3 sem que o parecer tenha sido entregue à entidade que o tiver solicitado considera-se preenchida a exigência referida no n.º 1.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -7,3 +7,5 @@ a) Certidão ou cópia autenticada comprovativa dos créditos reclamados pelo tr
 b) Declaração, emitida pelo empregador, comprovativa da natureza e do montante dos créditos em dívida declarados no requerimento pelo trabalhador, quando o mesmo não seja parte constituída;
 
 c) Declaração de igual teor, emitida pela Inspecção-Geral do Trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

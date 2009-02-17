@@ -11,3 +11,5 @@ b) Um, dois ou três representantes suplementares por cada Estado membro onde ha
 3 - A administração e, através desta, as direcções dos estabelecimentos ou das empresas do grupo são informadas da constituição e da composição do grupo especial de negociação.
 
 4 - A eleição ou designação dos membros do grupo especial de negociação representantes dos trabalhadores dos estabelecimentos ou empresas situadas em território nacional é regulada pelo artigo 392.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

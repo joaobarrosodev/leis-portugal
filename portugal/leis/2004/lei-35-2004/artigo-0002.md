@@ -37,3 +37,5 @@ q) Directiva n.º <a href="eurlex.asp?ano=2000&id=300L0078" title="Link para Dir
 r) Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0014" title="Link para Directiva da Comunidade Europeia">2002/14/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Março, que estabelece um quadro geral relativo à informação e à consulta dos trabalhadores na Comunidade Europeia;
 
 s) Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0088" title="Link para Directiva da Comunidade Europeia">2003/88/CE</a>, do Parlamento Europeu e do Conselho, de 4 de Novembro, relativa a determinados aspectos da organização do tempo de trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

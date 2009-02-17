@@ -11,3 +11,5 @@
 5 - O empregador deve atender, na avaliação dos riscos, aos resultados disponíveis de qualquer vigilância da saúde já efectuada aos eventuais efeitos sobre a saúde de trabalhadores particularmente sensíveis aos riscos a que estejam expostos, bem como identificar os trabalhadores que necessitem de medidas de protecção especiais.
 
 6 - O resultado da avaliação dos riscos deve constar de documento escrito.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

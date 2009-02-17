@@ -13,3 +13,5 @@
 6 - Em empresa com estabelecimentos geograficamente dispersos, a votação realiza-se em todos eles no mesmo dia, horário e nos mesmos termos.
 
 7 - Quando, devido ao trabalho por turnos ou outros motivos, não seja possível respeitar o disposto no número anterior, a abertura das urnas de voto para o respectivo apuramento deve ser simultânea em todos os estabelecimentos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

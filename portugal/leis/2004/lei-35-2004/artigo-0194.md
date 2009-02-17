@@ -9,3 +9,5 @@
 a) O trabalhador ou empregador não ter procedido à respectiva designação;
 
 b) O trabalhador e empregador não terem procedido à respectiva designação, cabendo aos serviços de segurança social a designação de outro médico.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

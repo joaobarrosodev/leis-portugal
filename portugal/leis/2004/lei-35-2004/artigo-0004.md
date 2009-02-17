@@ -7,3 +7,5 @@
 3 - As Regiões Autónomas podem regular outras matérias laborais de interesse específico, nos termos gerais.
 
 4 - A entidade competente para a recepção dos mapas dos quadros de pessoal nas Regiões Autónomas deve remeter os respectivos ficheiros digitais ou exemplares dos suportes de papel ao ministério responsável pela área laboral, para efeitos estatísticos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

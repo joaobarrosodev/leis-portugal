@@ -13,3 +13,5 @@
 6 - O documento referido no número anterior deve ser acompanhado de declaração do trabalhador da qual conste que ele é o familiar em melhores condições para a prestação do acompanhamento ou assistência e a indicação da sua ligação familiar com o doente.
 
 7 - A contagem das faltas para assistência a menores é suspensa nos casos previstos no n.º 2 do artigo 40.º do Código do Trabalho e retomada após a alta do internamento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

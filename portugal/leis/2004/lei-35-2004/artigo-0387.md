@@ -11,3 +11,5 @@
 5 - A decisão referida no n.º 4 deve ser justificada, na medida do possível, sem pôr em causa a reserva da informação.
 
 6 - O grupo especial de negociação, o conselho de empresa europeu e os representantes dos trabalhadores no âmbito do procedimento de informação e consulta podem impugnar judicialmente a decisão da administração de exigir confidencialidade ou de não prestar determinadas informações.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

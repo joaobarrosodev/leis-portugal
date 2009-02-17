@@ -15,3 +15,5 @@ d) Convencionados - prestados por qualquer entidade da administração pública 
 3 - O empregador pode adoptar um modo de organização dos serviços externos diferente das modalidades previstas no número anterior, desde que seja previamente autorizado, nos termos dos artigos 230.º a 237.º
 
 4 - O contrato entre o empregador e a entidade que assegura a prestação de serviços externos deve ser celebrado por escrito.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

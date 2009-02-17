@@ -13,3 +13,5 @@
 6 - A autorização referida no n.º 4 é revogada se a empresa, estabelecimento ou conjunto dos estabelecimentos apresentar, por mais de uma vez num período de cinco anos, taxas de incidência e de gravidade de acidentes de trabalho superiores à média do respectivo sector.
 
 7 - No caso referido no número anterior, o empregador deve adoptar outra modalidade de organização dos serviços de segurança e higiene no trabalho no prazo de três meses.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

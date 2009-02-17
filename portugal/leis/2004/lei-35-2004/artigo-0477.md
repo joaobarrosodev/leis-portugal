@@ -13,3 +13,5 @@ b) Privação do direito a subsídio ou benefício outorgado por entidades ou se
 c) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autorização ou licença de autoridade administrativa.
 
 4 - Em caso de reincidência na prática de contra-ordenações muito graves, a condenação é publicitada.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

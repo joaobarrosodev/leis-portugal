@@ -13,3 +13,5 @@ c) Trabalho igual aquele em que as funções desempenhadas ao mesmo empregador s
 d) Trabalho de valor igual aquele que corresponde a um conjunto de funções, prestadas ao mesmo empregador, consideradas equivalentes atendendo, nomeadamente, às qualificações ou experiência exigida, às responsabilidades atribuídas, ao esforço físico e psíquico e às condições em que o trabalho é efectuado.
 
 3 - Constitui discriminação uma ordem ou instrução que tenha a finalidade de prejudicar pessoas em razão de um factor referido no n.º 1 deste artigo ou no n.º 1 do artigo 23.º do Código do Trabalho.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

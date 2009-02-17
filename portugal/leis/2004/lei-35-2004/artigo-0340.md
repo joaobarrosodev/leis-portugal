@@ -9,3 +9,5 @@
 4 - A eleição dos membros da comissão de trabalhadores e das subcomissões de trabalhadores decorre em simultâneo, sendo aplicável o disposto nos artigos 332.º a 336.º, com as necessárias adaptações.
 
 5 - Na falta da comissão eleitoral eleita nos termos dos estatutos, a mesma é constituída por um representante de cada uma das listas concorrentes e igual número de representantes dos trabalhadores que convocaram a eleição.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

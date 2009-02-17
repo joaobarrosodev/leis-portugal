@@ -21,3 +21,5 @@ g) Datas da celebração do contrato e do início da prestação de actividade.
 3 - O contrato de trabalho deve ser elaborado em triplicado, entregando o empregador um exemplar ao trabalhador.
 
 4 - O exemplar do contrato que ficar com o empregador deve ter apensos documentos comprovativos do cumprimento das obrigações legais relativas à entrada e à permanência ou residência do cidadão estrangeiro em Portugal, sendo apensas cópias dos mesmos documentos aos restantes exemplares.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

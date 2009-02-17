@@ -9,3 +9,5 @@
 4 - No caso de trabalhadora lactante dispensada do trabalho, nos termos do n.º 3 do artigo 47.º ou da alínea c) do n.º 4 do artigo 49.º do Código do Trabalho, os direitos referidos no n.º 1 mantêm-se até um ano após o parto.
 
 5 - As faltas referidas nos artigos 40.º e 42.º do Código do Trabalho conferem direito à retribuição, entrando no cômputo das que podem implicar o desconto da retribuição de exercício.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

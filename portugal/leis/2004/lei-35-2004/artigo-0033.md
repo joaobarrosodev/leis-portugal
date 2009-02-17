@@ -19,3 +19,5 @@ b) À especial protecção da gravidez, maternidade, paternidade, adopção e ou
 3 - Nos aspectos referidos no n.º 1, são permitidas diferenças de tratamento baseadas na idade que sejam necessárias e apropriadas à realização de um objectivo legítimo, designadamente de política de emprego, mercado de trabalho ou formação profissional.
 
 4 - As disposições legais ou de instrumentos de regulamentação colectiva de trabalho que justifiquem os comportamentos referidos no n.º 3 devem ser avaliadas periodicamente e revistas se deixarem de se justificar.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

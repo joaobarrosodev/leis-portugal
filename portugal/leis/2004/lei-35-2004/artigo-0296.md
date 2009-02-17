@@ -15,3 +15,5 @@
 7 - O empregador não está adstrito ao cumprimento da obrigação de prestar a garantia prevista na parte final do n.º 4, sempre que dois terços dos trabalhadores da empresa tenham manifestado a sua concordância escrita e expressa.
 
 8 - O disposto nos números anteriores aplica-se igualmente em caso de aumento da duração do encerramento temporário da empresa ou estabelecimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

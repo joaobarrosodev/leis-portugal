@@ -3,3 +3,5 @@
 1 - São condicionadas aos trabalhadores as actividades que envolvam a exposição aos agentes biológicos, físicos ou químicos susceptíveis de implicar riscos para o património genético do trabalhador ou dos seus descendentes que constam da lista referida no n.º 1 do artigo 41.º com indicação de que determinam o condicionamento das mesmas.
 
 2 - As actividades referidas no número anterior estão sujeitas ao disposto nos artigos 45.º a 57.º, bem como às disposições específicas constantes dos artigos 58.º a 65.º
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

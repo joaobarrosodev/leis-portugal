@@ -19,3 +19,5 @@ f) Trabalho em regime de flexibilidade de horário.
 3 - O regime de faltas para assistência a netos, previsto no artigo 41.º do Código do Trabalho, é aplicável ao tutor do adolescente, a trabalhador a quem tenha sido deferida a confiança judicial ou administrativa do mesmo, bem como ao seu cônjuge ou pessoa em união de facto.
 
 4 - Sempre que qualquer dos direitos referidos nos n.os 1 e 3 depender de uma relação de tutela ou confiança judicial ou administrativa do menor, o respectivo titular deve, para que o possa exercer, mencionar essa qualidade ao empregador.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

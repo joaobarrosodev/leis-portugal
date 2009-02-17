@@ -33,3 +33,5 @@ a) O sindicato representativo da actividade a exercer pelo menor, que tenha cele
 b) A associação de empregadores em que a entidade promotora esteja inscrita ou, na sua falta, que tenha celebrado uma convenção colectiva que abranja a actividade promovida pela requerente e que tenha sido objecto de regulamento de extensão;
 
 c) Se mais de um sindicato ou associação de empregadores satisfizerem as condições referidas nas alíneas anteriores, qualquer um a quem o parecer seja solicitado.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

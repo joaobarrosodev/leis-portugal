@@ -27,3 +27,5 @@ b) Entre 12 e 15 anos - sete horas por dia e dezasseis horas por semana.
 7 - O menor só pode exercer a actividade entre as 8 e as 20 horas ou, tendo idade igual ou superior a 7 anos e apenas para participar em espectáculos de natureza cultural ou artística, entre as 8 e as 24 horas.
 
 8 - Os n.os 1 a 6 não se aplicam a menor que já não esteja obrigado à escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

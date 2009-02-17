@@ -15,3 +15,5 @@
 7 - Quando, devido ao trabalho por turnos ou outros motivos, não seja possível respeitar o disposto no número anterior, deve ser simultânea a abertura das urnas de voto para o respectivo apuramento em todos os estabelecimentos da empresa.
 
 8 - Os votantes devem ser identificados e registados em documento próprio, com termo de abertura e encerramento, assinado e rubricado em todas as folhas pela mesa eleitoral.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -29,3 +29,5 @@ a) Se não comunicar a intenção de recusa no prazo de 20 dias após a recepç�
 b) Se, tendo comunicado a intenção de recusar o pedido, não informar o trabalhador da decisão sobre o mesmo nos cinco dias subsequentes à notificação referida no n.º 7 ou, consoante o caso, no fim do prazo estabelecido nesse número;
 
 c) Se não submeter o processo à apreciação da entidade que tenha competência na área da igualdade de oportunidades entre homens e mulheres dentro do prazo previsto no n.º 6.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

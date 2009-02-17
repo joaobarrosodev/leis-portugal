@@ -13,3 +13,5 @@
 6 - A Comissão de Protecção de Crianças e Jovens notifica a revogação da autorização à entidade promotora, à Inspecção-Geral do Trabalho, aos representantes legais do menor e, no caso de menor obrigado à frequência da escolaridade obrigatória, ao estabelecimento de ensino.
 
 7 - A revogação prevista no n.º 5 produz efeitos 30 dias após a notificação do acto, salvo se existirem riscos graves para o menor, competindo, neste caso, à Comissão de Protecção de Crianças e Jovens a fixação da data de produção de efeitos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

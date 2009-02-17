@@ -11,3 +11,5 @@ a) Apresentar documento de que conste a decisão conjunta;
 b) Declarar qual o período de licença por maternidade gozado pela mãe, que não pode ser inferior a seis semanas a seguir ao parto;
 
 c) Provar que o empregador da mãe foi informado da decisão conjunta.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

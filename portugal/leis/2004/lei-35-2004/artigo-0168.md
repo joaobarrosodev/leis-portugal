@@ -9,3 +9,5 @@
 4 - O conteúdo da formação referida no n.º 1 é escolhido pelo trabalhador, devendo ter correspondência com a actividade prestada ou respeitar a qualificações básicas em tecnologias de informação e comunicação, segurança, higiene e saúde no trabalho ou numa língua estrangeira.
 
 5 - O crédito de horas para formação é referido ao período normal de trabalho, confere direito a retribuição e conta como tempo de serviço efectivo.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

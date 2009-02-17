@@ -9,3 +9,5 @@
 4 - O grupo especial de negociação pode ser assistido por peritos da sua escolha.
 
 5 - A administração e o grupo especial de negociação devem respeitar os princípios da boa fé no decurso das negociações.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

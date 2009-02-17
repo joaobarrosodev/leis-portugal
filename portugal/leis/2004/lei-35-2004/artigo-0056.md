@@ -9,3 +9,5 @@ b) A lista dos trabalhadores expostos a agentes biológicos, físicos ou químic
 c) Os registos de acidentes e incidentes.
 
 2 - O médico responsável pela vigilância da saúde deve organizar registos de dados e conservar arquivo actualizado sobre os resultados da vigilância da saúde de cada trabalhador, com a indicação do respectivo posto de trabalho, dos exames médicos e complementares realizados e de outros elementos que considere úteis.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

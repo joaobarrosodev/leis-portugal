@@ -13,3 +13,5 @@
 a) A constituição da comissão de trabalhadores e da comissão coordenadora, bem como a aprovação dos respectivos estatutos ou das suas alterações;
 
 b) A eleição dos membros da comissão de trabalhadores, das subcomissões de trabalhadores e da comissão coordenadora e publica a respectiva composição.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

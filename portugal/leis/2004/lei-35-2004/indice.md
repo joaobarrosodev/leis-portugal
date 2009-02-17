@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Transposição de directivas](artigo-0002.md)
@@ -26,6 +28,8 @@
 
 ### Capítulo II — Destacamento
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 11.º — Âmbito](artigo-0011.md)
 
 [Artigo 12.º — Condições de trabalho](artigo-0012.md)
@@ -33,6 +37,8 @@
 [Artigo 13.º — Cooperação em matéria de informação](artigo-0013.md)
 
 ### Capítulo III — Trabalho no domicílio
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 14.º — Âmbito](artigo-0014.md)
 
@@ -62,6 +68,8 @@
 
 ### Capítulo IV — Direitos de personalidade
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 27.º — Dados biométricos](artigo-0027.md)
 
 [Artigo 28.º — Utilização de meios de vigilância a distância](artigo-0028.md)
@@ -70,13 +78,21 @@
 
 ### Capítulo V — Igualdade e não discriminação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 30.º — Âmbito](artigo-0030.md)
 
 #### Secção II — Igualdade e não discriminação
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 31.º — Dever de informação](artigo-0031.md)
 
@@ -90,7 +106,11 @@
 
 ##### Subsecção II — Igualdade e não discriminação em função do sexo
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Divisão I — Princípios gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 36.º — Formação profissional](artigo-0036.md)
 
@@ -104,17 +124,25 @@
 
 ##### Divisão II — Protecção do património genético
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ## Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 41.º — Agentes susceptíveis de implicar riscos para o património genético](artigo-0041.md)
 
 ##### Divisão III — Actividades proibidas que envolvam agentes biológicos, físicos ou químicos proibidos
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 42.º — Agentes biológicos, físicos ou químicos proibidos](artigo-0042.md)
 
 [Artigo 43.º — Utilizações permitidas de agentes proibidos](artigo-0043.md)
 
 ##### Divisão IV — Actividades condicionadas que envolvam agentes biológicos, físicos ou químicos condicionados
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 44.º — Disposições gerais](artigo-0044.md)
 
@@ -146,11 +174,15 @@
 
 ##### Divisão V — Actividades condicionadas que envolvam agentes biológicos condicionados
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 58.º — Avaliação dos riscos](artigo-0058.md)
 
 [Artigo 59.º — Vacinação dos trabalhadores](artigo-0059.md)
 
 ##### Divisão VI — Actividades condicionadas que envolvam agentes químicos condicionados
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 60.º — Avaliação dos riscos](artigo-0060.md)
 
@@ -166,11 +198,17 @@
 
 ### Capítulo VI — Protecção da maternidade e da paternidade
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 66.º — Âmbito](artigo-0066.md)
 
 #### Secção II — Licenças, dispensas e faltas
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 67.º — Dever de informação](artigo-0067.md)
 
@@ -196,6 +234,8 @@
 
 #### Secção III — Regimes de trabalho especiais
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 78.º — Trabalho a tempo parcial](artigo-0078.md)
 
 [Artigo 79.º — Flexibilidade de horário](artigo-0079.md)
@@ -210,7 +250,11 @@
 
 #### Secção IV — Actividades condicionadas ou proibidas
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Actividades condicionadas à trabalhadora grávida, puérpera ou lactante
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 84.º — Actividades condicionadas](artigo-0084.md)
 
@@ -224,6 +268,8 @@
 
 ##### Subsecção II — Actividades proibidas a trabalhadora grávida
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 89.º — Actividades proibidas](artigo-0089.md)
 
 [Artigo 90.º — Agentes físicos](artigo-0090.md)
@@ -236,11 +282,15 @@
 
 ##### Subsecção III — Actividades proibidas à trabalhadora lactante
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 94.º — Agentes e condições de trabalho](artigo-0094.md)
 
 [Artigo 95.º — Condições de trabalho](artigo-0095.md)
 
 #### Secção V — Protecção no trabalho e no despedimento
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 96.º — Protecção no trabalho](artigo-0096.md)
 
@@ -249,6 +299,8 @@
 [Artigo 98.º — Protecção no despedimento](artigo-0098.md)
 
 #### Secção VI — Disposições comuns
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 99.º — Extensão de direitos atribuídos aos progenitores](artigo-0099.md)
 
@@ -260,6 +312,8 @@
 
 #### Secção VII — Regime de segurança social
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 103.º — Subsídio](artigo-0103.md)
 
 [Artigo 104.º — Subsídio em caso de faltas para assistência a menores](artigo-0104.md)
@@ -270,7 +324,11 @@
 
 #### Secção VIII — Administração Pública
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Licenças, dispensas e faltas
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 107.º — Efeitos das licenças por maternidade, paternidade e adopção](artigo-0107.md)
 
@@ -279,6 +337,8 @@
 [Artigo 109.º — Efeitos das dispensas e faltas](artigo-0109.md)
 
 ##### Subsecção II — Regime de trabalho especial na Administração Pública
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 110.º — Faltas para assistência a membros do agregado familiar](artigo-0110.md)
 
@@ -290,17 +350,27 @@
 
 ### Capítulo VII — Trabalho de menores
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 114.º — Âmbito](artigo-0114.md)
 
 #### Secção II — Trabalhos leves e trabalhos proibidos ou condicionados a menor
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Trabalhos leves
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 115.º — Trabalhos leves prestados por menor com idade inferior a 16 anos](artigo-0115.md)
 
 ##### Subsecção II — Actividades, processos e condições de trabalho proibidos a menor
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 116.º — Actividades](artigo-0116.md)
 
@@ -316,6 +386,8 @@
 
 ##### Subsecção III — Trabalhos condicionados a menores com idade igual ou superior a 16 anos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 122.º — Actividades, processos e condições de trabalho condicionados](artigo-0122.md)
 
 [Artigo 123.º — Agentes físicos](artigo-0123.md)
@@ -327,6 +399,8 @@
 [Artigo 126.º — Condições de trabalho](artigo-0126.md)
 
 #### Secção III — Formação e apoios
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 127.º — Habilitação de menor sem escolaridade obrigatória ou qualificação profissional](artigo-0127.md)
 
@@ -350,9 +424,13 @@
 
 #### Secção IV — Disposição final
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 137.º — Especialidades do regime de apoios a acções a financiar pelo Fundo Social Europeu](artigo-0137.md)
 
 ### Capítulo VIII — Participação de menores em espectáculos e outras actividades
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 138.º — Âmbito](artigo-0138.md)
 
@@ -373,6 +451,8 @@
 [Artigo 146.º — Suprimento judicial](artigo-0146.md)
 
 ### Capítulo IX — Trabalhador-estudante
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 147.º — Âmbito](artigo-0147.md)
 
@@ -396,6 +476,8 @@
 
 ### Capítulo X — Trabalhadores estrangeiros e apátridas
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 157.º — Âmbito](artigo-0157.md)
 
 [Artigo 158.º — Formalidades](artigo-0158.md)
@@ -404,17 +486,27 @@
 
 ### Capítulo XI — Formação profissional
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 160.º — Âmbito](artigo-0160.md)
 
 #### Secção II — Formação a cargo do empregador
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Qualificação inicial dos jovens
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 161.º — Qualificação inicial dos jovens](artigo-0161.md)
 
 ##### Subsecção II — Formação contínua dos trabalhadores
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 162.º — Direito individual à formação](artigo-0162.md)
 
@@ -434,9 +526,13 @@
 
 ##### Subsecção III — Envio e arquivo do relatório da formação contínua
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 170.º — Envio e arquivo do relatório da formação contínua](artigo-0170.md)
 
 ### Capítulo XII — Taxa social única
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 171.º — Âmbito](artigo-0171.md)
 
@@ -448,17 +544,23 @@
 
 ### Capítulo XIII — Períodos de funcionamento
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 175.º — Âmbito](artigo-0175.md)
 
 [Artigo 176.º — Período de laboração](artigo-0176.md)
 
 ### Capítulo XIV — Alteração do horário de trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 177.º — Âmbito](artigo-0177.md)
 
 [Artigo 178.º — Comunicação da alteração dos horários de trabalho](artigo-0178.md)
 
 ### Capítulo XV — Mapas de horário de trabalho
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 179.º — Âmbito](artigo-0179.md)
 
@@ -470,6 +572,8 @@
 
 ### Capítulo XVI — Condições ou garantias da prestação do trabalho nocturno
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 183.º — Âmbito](artigo-0183.md)
 
 [Artigo 184.º — Actividades](artigo-0184.md)
@@ -480,6 +584,8 @@
 
 ### Capítulo XVII — Registo do trabalho suplementar
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 187.º — Âmbito](artigo-0187.md)
 
 [Artigo 188.º — Registo](artigo-0188.md)
@@ -488,11 +594,17 @@
 
 ### Capítulo XVIII — Fiscalização de doenças durante as férias
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 190.º — Âmbito](artigo-0190.md)
 
 #### Secção II — Verificação da situação de doença por médico designado pela segurança social
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 191.º — Requerimento](artigo-0191.md)
 
@@ -500,9 +612,13 @@
 
 #### Secção III — Verificação da situação de doença por médico designado pelo empregador
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 193.º — Designação de médico](artigo-0193.md)
 
 #### Secção IV — Reavaliação da situação de doença
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 194.º — Comissão de reavaliação](artigo-0194.md)
 
@@ -511,6 +627,8 @@
 [Artigo 196.º — Procedimento](artigo-0196.md)
 
 #### Secção V — Disposições comuns
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 197.º — Impossibilidade de comparência ao exame médico](artigo-0197.md)
 
@@ -522,9 +640,13 @@
 
 #### Secção VI — Taxas
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 201.º — Taxas](artigo-0201.md)
 
 ### Capítulo XIX — Faltas para assistência à família
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 202.º — Âmbito](artigo-0202.md)
 
@@ -534,11 +656,15 @@
 
 ### Capítulo XX — Fiscalização de doença
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 205.º — Âmbito](artigo-0205.md)
 
 [Artigo 206.º — Regime](artigo-0206.md)
 
 ### Capítulo XXI — Retribuição mínima mensal garantida
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 207.º — Âmbito](artigo-0207.md)
 
@@ -550,11 +676,17 @@
 
 ### Capítulo XXII — Segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 211.º — Âmbito](artigo-0211.md)
 
 #### Secção II — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 212.º — Trabalhador por conta própria](artigo-0212.md)
 
@@ -570,13 +702,21 @@
 
 #### Secção III — Serviços de segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 218.º — Âmbito](artigo-0218.md)
 
 ##### Subsecção II — Organização dos serviços
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Divisão I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 219.º — Modalidades](artigo-0219.md)
 
@@ -590,6 +730,8 @@
 
 ##### Divisão II — Serviços internos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 224.º — Serviços internos](artigo-0224.md)
 
 [Artigo 225.º — Actividades exercidas pelo empregador ou por trabalhador designado](artigo-0225.md)
@@ -600,13 +742,19 @@
 
 ##### Divisão III — Serviços interempresas
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 228.º — Serviços interempresas](artigo-0228.md)
 
 ##### Divisão IV — Serviços externos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 229.º — Serviços externos](artigo-0229.md)
 
 ##### Divisão V — Autorização de serviços externos
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 230.º — Autorização](artigo-0230.md)
 
@@ -626,17 +774,25 @@
 
 ##### Divisão VI — Qualificação dos restantes serviços
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 238.º — Qualificação](artigo-0238.md)
 
 ##### Subsecção III — Funcionamento dos serviços de segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Divisão I — Princípios gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 239.º — Objectivos](artigo-0239.md)
 
 [Artigo 240.º — Actividades principais](artigo-0240.md)
 
 ##### Divisão II — Segurança e higiene no trabalho
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 241.º — Actividades técnicas](artigo-0241.md)
 
@@ -645,6 +801,8 @@
 [Artigo 243.º — Informação técnica](artigo-0243.md)
 
 ##### Divisão III — Saúde no trabalho
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 244.º — Vigilância da saúde](artigo-0244.md)
 
@@ -662,11 +820,15 @@
 
 ##### Divisão IV — Acompanhamento e auditoria dos serviços externos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 251.º — Acompanhamento](artigo-0251.md)
 
 [Artigo 252.º — Auditoria](artigo-0252.md)
 
 ##### Subsecção IV — Informação e consulta e deveres dos trabalhadores
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 253.º — Informação e consulta](artigo-0253.md)
 
@@ -675,6 +837,8 @@
 [Artigo 255.º — Deveres dos trabalhadores](artigo-0255.md)
 
 ##### Subsecção V — Disposições finais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 256.º — Médico do trabalho](artigo-0256.md)
 
@@ -694,11 +858,17 @@
 
 #### Secção IV — Representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Disposição geral
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 264.º — Âmbito](artigo-0264.md)
 
 ##### Subsecção II — Eleição dos representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 265.º — Capacidade eleitoral](artigo-0265.md)
 
@@ -732,6 +902,8 @@
 
 ##### Subsecção III — Protecção dos representantes dos trabalhadores para a segurança, higiene e saúde no trabalho
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 280.º — Crédito de horas](artigo-0280.md)
 
 [Artigo 281.º — Faltas](artigo-0281.md)
@@ -742,6 +914,8 @@
 
 ##### Subsecção IV — Direitos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 284.º — Apoio aos representantes dos trabalhadores](artigo-0284.md)
 
 [Artigo 285.º — Reuniões com os órgãos de gestão da empresa](artigo-0285.md)
@@ -749,6 +923,8 @@
 [Artigo 286.º — Exercício abusivo](artigo-0286.md)
 
 ##### Subsecção V — Dever de reserva e confidencialidade
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 287.º — Informações confidenciais](artigo-0287.md)
 
@@ -758,17 +934,25 @@
 
 ### Capítulo XXIII — Balanço social relativamente aos trabalhadores em situação de cedência ocasional
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 290.º — Âmbito](artigo-0290.md)
 
 [Artigo 291.º — Balanço social](artigo-0291.md)
 
 ### Capítulo XXIV — Redução da actividade e suspensão do contrato
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 292.º — Âmbito](artigo-0292.md)
 
 #### Secção II — Compensação retributiva
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 293.º — Redução do período normal de trabalho](artigo-0293.md)
 
@@ -777,6 +961,8 @@
 [Artigo 295.º — Subsídio de Natal](artigo-0295.md)
 
 #### Secção III — Encerramento temporário
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 296.º — Procedimento](artigo-0296.md)
 
@@ -836,6 +1022,8 @@
 
 ### Capítulo XXVI — Fundo de Garantia Salarial
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 316.º — Âmbito](artigo-0316.md)
 
 [Artigo 317.º — Finalidade](artigo-0317.md)
@@ -860,11 +1048,17 @@
 
 ### Capítulo XXVII — Comissões de trabalhadores: constituição, estatutos e eleição
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 327.º — Âmbito](artigo-0327.md)
 
 #### Secção II — Constituição e estatutos da comissão de trabalhadores
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 328.º — Constituição da comissão de trabalhadores e aprovação dos estatutos](artigo-0328.md)
 
@@ -892,6 +1086,8 @@
 
 #### Secção III — Eleição da comissão e das subcomissões de trabalhadores
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 340.º — Regras gerais da eleição](artigo-0340.md)
 
 [Artigo 341.º — Publicidade do resultado da eleição](artigo-0341.md)
@@ -901,6 +1097,8 @@
 [Artigo 343.º — Duração dos mandatos](artigo-0343.md)
 
 #### Secção IV — Constituição e estatutos da comissão coordenadora
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 344.º — Constituição e estatutos](artigo-0344.md)
 
@@ -912,11 +1110,15 @@
 
 #### Secção V — Eleição da comissão coordenadora
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 348.º — Eleição](artigo-0348.md)
 
 [Artigo 349.º — Início de funções](artigo-0349.md)
 
 #### Secção VI — Registo e publicação
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 350.º — Registo](artigo-0350.md)
 
@@ -926,17 +1128,25 @@
 
 ### Capítulo XXVIII — Direitos das comissões e subcomissões de trabalhadores
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 353.º — Âmbito](artigo-0353.md)
 
 #### Secção II — Direitos em geral
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 354.º — Direitos das comissões e das subcomissões de trabalhadores](artigo-0354.md)
 
 [Artigo 355.º — Reuniões da comissão de trabalhadores com o órgão de gestão da empresa](artigo-0355.md)
 
 #### Secção III — Informação e consulta
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 356.º — Conteúdo do direito a informação](artigo-0356.md)
 
@@ -945,6 +1155,8 @@
 [Artigo 358.º — Prestação de informações](artigo-0358.md)
 
 #### Secção IV — Exercício do controlo de gestão na empresa
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 359.º — Finalidade do controlo de gestão](artigo-0359.md)
 
@@ -956,13 +1168,19 @@
 
 #### Secção V — Participação nos processos de reestruturação da empresa
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 363.º — Legitimidade para participar](artigo-0363.md)
 
 [Artigo 364.º — Direitos de participação](artigo-0364.md)
 
 ### Capítulo XXIX — Conselhos de empresa europeus
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 365.º — Âmbito](artigo-0365.md)
 
@@ -972,11 +1190,17 @@
 
 #### Secção II — Disposições e acordos transnacionais
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 368.º — Âmbito das disposições e acordos transnacionais](artigo-0368.md)
 
 ##### Subsecção II — Procedimento das negociações
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 369.º — Constituição do grupo especial de negociação](artigo-0369.md)
 
@@ -988,6 +1212,8 @@
 
 ##### Subsecção III — Acordos sobre a informação e consulta
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 373.º — Conteúdo do acordo](artigo-0373.md)
 
 [Artigo 374.º — Instituição do conselho de empresa europeu](artigo-0374.md)
@@ -997,6 +1223,8 @@
 [Artigo 376.º — Comunicação](artigo-0376.md)
 
 #### Secção III — Instituição do conselho de empresa europeu
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 377.º — Instituição obrigatória](artigo-0377.md)
 
@@ -1018,6 +1246,8 @@
 
 #### Secção IV — Disposições comuns
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 386.º — Relacionamento entre a administração e os representantes dos trabalhadores](artigo-0386.md)
 
 [Artigo 387.º — Informações confidenciais](artigo-0387.md)
@@ -1025,6 +1255,8 @@
 [Artigo 388.º — Recursos financeiros e materiais](artigo-0388.md)
 
 #### Secção V — Disposições de carácter nacional
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 389.º — Âmbito](artigo-0389.md)
 
@@ -1042,6 +1274,8 @@
 
 ### Capítulo XXX — Reuniões de trabalhadores
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 396.º — Âmbito](artigo-0396.md)
 
 [Artigo 397.º — Convocação de reuniões de trabalhadores](artigo-0397.md)
@@ -1049,6 +1283,8 @@
 [Artigo 398.º — Procedimento](artigo-0398.md)
 
 ### Capítulo XXXI — Associações sindicais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 399.º — Âmbito](artigo-0399.md)
 
@@ -1062,21 +1298,31 @@
 
 ### Capítulo XXXII — Participação das organizações representativas
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 404.º — Âmbito](artigo-0404.md)
 
 [Artigo 405.º — Modelo](artigo-0405.md)
 
 ### Capítulo XXXIII — Arbitragem obrigatória
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 406.º — Âmbito](artigo-0406.md)
 
 #### Secção II — Determinação da arbitragem obrigatória
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 407.º — Audiência das entidades reguladoras e de supervisão](artigo-0407.md)
 
 #### Secção III — Designação de árbitros
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 408.º — Escolha dos árbitros](artigo-0408.md)
 
@@ -1087,6 +1333,8 @@
 [Artigo 411.º — Notificações e comunicações](artigo-0411.md)
 
 #### Secção IV — Árbitros
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 412.º — Listas de árbitros](artigo-0412.md)
 
@@ -1104,7 +1352,11 @@
 
 #### Secção V — Do funcionamento da arbitragem
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 418.º — Supletividade](artigo-0418.md)
 
@@ -1122,6 +1374,8 @@
 
 ##### Subsecção II — Audição das partes
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 425.º — Início da arbitragem](artigo-0425.md)
 
 [Artigo 426.º — Audição das partes](artigo-0426.md)
@@ -1132,11 +1386,15 @@
 
 ##### Subsecção III — Tentativa de acordo
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 429.º — Tentativa de acordo](artigo-0429.md)
 
 [Artigo 430.º — Redução ou extinção da arbitragem](artigo-0430.md)
 
 ##### Subsecção IV — Instrução
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 431.º — Instrução](artigo-0431.md)
 
@@ -1144,9 +1402,13 @@
 
 ##### Subsecção V — Decisão
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 433.º — Decisão](artigo-0433.md)
 
 ##### Subsecção VI — Apoio técnico e administrativo
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 434.º — Apoio técnico](artigo-0434.md)
 
@@ -1160,11 +1422,17 @@
 
 ### Capítulo XXXIV — Arbitragem dos serviços mínimos
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Âmbito
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 439.º — Âmbito](artigo-0439.md)
 
 #### Secção II — Designação de árbitros
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 440.º — Comunicação ao Conselho Económico e Social](artigo-0440.md)
 
@@ -1172,11 +1440,17 @@
 
 #### Secção III — Do funcionamento da arbitragem
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 442.º — Impedimento e suspeição](artigo-0442.md)
 
 ##### Subsecção II — Audição das partes
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 443.º — Início e desenvolvimento da arbitragem](artigo-0443.md)
 
@@ -1188,6 +1462,8 @@
 
 ##### Subsecção III — Decisão
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 447.º — Decisão](artigo-0447.md)
 
 [Artigo 448.º — Designação dos trabalhadores](artigo-0448.md)
@@ -1196,11 +1472,15 @@
 
 ### Capítulo XXXV — Pluralidade de infracções
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 450.º — Âmbito](artigo-0450.md)
 
 [Artigo 451.º — Regime da pluralidade de infracções](artigo-0451.md)
 
 ### Capítulo XXXVI — Mapa do quadro de pessoal
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 452.º — Âmbito](artigo-0452.md)
 
@@ -1215,6 +1495,8 @@
 [Artigo 457.º — Utilização de apuramentos estatísticos](artigo-0457.md)
 
 ### Capítulo XXXVII — Balanço social
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 458.º — Âmbito](artigo-0458.md)
 
@@ -1232,6 +1514,8 @@
 
 ### Capítulo XXXVIII — Responsabilidade penal
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 [Artigo 465.º — Encerramento ilícito](artigo-0465.md)
 
 [Artigo 466.º — Actos proibidos em caso de encerramento temporário](artigo-0466.md)
@@ -1242,11 +1526,17 @@
 
 ### Capítulo XXXIX — Responsabilidade contra-ordenacional
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 469.º — Regime geral](artigo-0469.md)
 
 #### Secção II — Contra-ordenações em especial
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 470.º — Trabalho no domicílio](artigo-0470.md)
 
@@ -1294,13 +1584,19 @@
 
 ### Capítulo XL — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 492.º — Inexistência de alteração dos instrumentos de regulamentação colectiva de trabalho negociais](artigo-0492.md)
 
 [Artigo 493.º — Férias](artigo-0493.md)
 
 #### Secção II — Comissão para a Igualdade no Trabalho e no Emprego
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
 
 [Artigo 494.º — Atribuições](artigo-0494.md)
 

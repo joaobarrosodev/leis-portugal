@@ -9,3 +9,5 @@
 4 - Quando não seja possível a aplicação do disposto nos números anteriores, o trabalhador é dispensado por uma só vez ou interpoladamente em cada semana, em termos idênticos ao previsto na lei para a frequência de aulas no regime do trabalhador-estudante.
 
 5 - A dispensa para amamentação ou aleitação, prevista no artigo 39.º do Código do Trabalho, pode ser acumulada com a jornada contínua e o horário de trabalhador-estudante, não podendo implicar no total uma redução superior a duas horas diárias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

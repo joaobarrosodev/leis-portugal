@@ -5,3 +5,5 @@
 2 - Decorrido o período previsto no número anterior, o empregador, caso concorde com a reclamação apresentada, procede ao envio da rectificação nos termos do n.º 5 do artigo 455.º
 
 3 - O empregador deve manter um exemplar do mapa do quadro de pessoal durante cinco anos.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

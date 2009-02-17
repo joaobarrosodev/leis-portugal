@@ -27,3 +27,5 @@ i) Empresa com 10000 ou mais trabalhadores sindicalizados - 12 membros.
 4 - O previsto nos números anteriores não prejudica a possibilidade de a direcção da associação sindical atribuir créditos de horas a outros membros da mesma, desde que não ultrapasse o montante global do crédito de horas atribuído nos termos do n.º 1 e comunique tal facto ao empregador com a antecedência mínima de 15 dias.
 
 5 - No caso de federação, união ou confederação deve atender-se ao número de trabalhadores filiados nas associações que fazem parte daquelas estruturas de representação colectiva dos trabalhadores.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

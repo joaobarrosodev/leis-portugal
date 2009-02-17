@@ -7,3 +7,5 @@
 3 - A autorização caduca no termo da participação do menor na actividade a que respeita.
 
 4 - A autorização carece de renovação ao fim de nove meses, sempre que o prazo da participação do menor for superior.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

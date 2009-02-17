@@ -15,3 +15,5 @@ c) Estabelecer um período para intervalo de descanso não superior a duas horas
 4 - O trabalhador que trabalhe em regime de flexibilidade de horário pode efectuar até seis horas consecutivas de trabalho e até dez horas de trabalho em cada dia e deve cumprir o correspondente período normal de trabalho semanal, em média de cada período de quatro semanas.
 
 5 - O regime de trabalho com flexibilidade de horário referido nos números anteriores deve ser elaborado pelo empregador.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

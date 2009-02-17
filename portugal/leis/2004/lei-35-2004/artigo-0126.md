@@ -23,3 +23,5 @@ i) Que sejam realizados em silos;
 j) Que sejam realizados em instalações frigoríficas em que possa existir risco de fuga do fluido de refrigeração;
 
 l) Que sejam realizados em matadouros, talhos, peixarias, aviários, fábricas de enchidos ou conservas de carne ou de peixe, depósitos de distribuição de leite e queijarias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

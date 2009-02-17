@@ -15,3 +15,5 @@ c) Exames ocasionais, sempre que haja alterações substanciais nos componentes 
 4 - O médico do trabalho, face ao estado de saúde do trabalhador e aos resultados da prevenção dos riscos profissionais na empresa, pode reduzir ou aumentar a periodicidade dos exames, devendo, contudo, realizá-los dentro do período em que está estabelecida a obrigatoriedade de novo exame.
 
 5 - O médico do trabalho deve ter em consideração o resultado de exames a que o trabalhador tenha sido submetido e que mantenham actualidade, devendo instituir-se a cooperação necessária com o médico assistente.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

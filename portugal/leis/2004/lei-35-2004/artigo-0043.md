@@ -23,3 +23,5 @@ d) Medidas técnicas e de organização tomadas para prevenir a exposição dos 
 5 - O organismo referido no n.º 3 confirma a recepção da comunicação com as informações necessárias, indicando, sendo caso disso, as medidas complementares de protecção dos trabalhadores que o empregador deve aplicar.
 
 6 - O empregador deve, sempre que for solicitado, facultar às entidades fiscalizadoras os documentos referidos nos números anteriores.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

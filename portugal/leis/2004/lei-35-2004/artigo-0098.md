@@ -15,3 +15,5 @@ d) Depois das consultas referidas no artigo 427.º, no despedimento por inadapta
 3 - A acção judicial a que se refere o n.º 5 do artigo 51.º do Código do Trabalho deve ser intentada nos 30 dias subsequentes à notificação do parecer prévio desfavorável ao despedimento emitido pela entidade que tenha competência na área da igualdade de oportunidades entre homens e mulheres.
 
 4 - O pai tem direito, durante o gozo da licença por paternidade, à mesma protecção no despedimento de trabalhadora grávida, puérpera ou lactante.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

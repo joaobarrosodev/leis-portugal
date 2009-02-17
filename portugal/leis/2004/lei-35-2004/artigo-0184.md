@@ -15,3 +15,5 @@ e) Que envolvam contactos com correntes eléctricas de média e alta tensão;
 f) Realizadas na produção e transporte de gases comprimidos, liquefeitos ou dissolvidos ou com utilização significativa dos mesmos;
 
 g) Que, em função da avaliação dos riscos a ser efectuada pelo empregador, assumam a natureza de particular penosidade, perigosidade, insalubridade ou toxicidade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -11,3 +11,5 @@
 5 - O trabalhador no domicílio pode, mediante comunicação escrita, denunciar o contrato desde que conceda o prazo mínimo de aviso prévio de 7 ou 15 dias, consoante o contrato tenha durado até seis meses ou mais de seis meses, respectivamente, salvo se tiver trabalho pendente em execução, caso em que o prazo é fixado para o termo da execução com o máximo de 30 dias.
 
 6 - No caso de extinção do contrato, o trabalhador no domicílio incorre em responsabilidade civil pelos danos causados ao beneficiário da actividade por recusa de devolução dos equipamentos, utensílios, materiais e outros bens que sejam pertença deste, sem prejuízo da responsabilidade penal a que houver lugar pela violação das obrigações do fiel depositário.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

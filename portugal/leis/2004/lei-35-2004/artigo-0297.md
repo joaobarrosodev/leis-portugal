@@ -21,3 +21,5 @@ h) Celebrar contratos de mútuo na qualidade de mutuante;
 i) Proceder a levantamentos de tesouraria para fins alheios à actividade da empresa.
 
 2 - A proibição constante das alíneas d), e), f) e g) do número anterior cessa com a concordância escrita e expressa de dois terços dos trabalhadores da empresa.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

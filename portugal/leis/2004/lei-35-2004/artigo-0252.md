@@ -13,3 +13,5 @@ c) O organismo do ministério responsável pela área laboral competente em mat�
 3 - As entidades referidas no número anterior, no desempenho das competências aí previstas, podem recorrer à contratação externa de serviços de técnicos especializados, atendendo à complexidade ou especialização técnica das tarefas a realizar.
 
 4 - Tendo em consideração as alterações comunicadas nos termos do artigo anterior ou verificadas através de auditoria, ou a falta de requisitos essenciais ao funcionamento dos serviços externos, o organismo do ministério responsável pela área laboral competente em matéria de segurança, higiene e saúde no trabalho promove a revogação da autorização ou a sua redução no que respeita a áreas de actividade de segurança, higiene e saúde no trabalho ou a sectores de actividade.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

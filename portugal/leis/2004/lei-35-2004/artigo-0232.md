@@ -19,3 +19,5 @@ b) A Direcção-Geral da Saúde, no que respeita às condições de funcionament
 c) O organismo que assegura a direcção da instrução, no que respeita a condições de funcionamento do serviço na área da segurança e higiene no trabalho, em matéria de equipamentos de trabalho a utilizar na sede e nos respectivos estabelecimentos, de utensílios e equipamentos para a avaliação da segurança e higiene no trabalho e de equipamentos de protecção individual.
 
 7 - As entidades referidas no número anterior elaboram os relatórios das vistorias no prazo de 15 dias.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

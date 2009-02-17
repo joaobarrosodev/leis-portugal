@@ -17,3 +17,5 @@ e) Nas situações em que o menor for tributado autonomamente, nos termos da leg
 3 - Se o menor, no caso de ser tributado autonomamente, ou o agregado familiar a que pertença, for legalmente dispensado de apresentar a declaração relativa aos rendimentos do ano anterior, deve mencionar essa situação no requerimento e declarar os rendimentos desse ano auferidos por si ou pelo agregado familiar, respectivamente.
 
 4 - Para a determinação do montante da bolsa, consideram-se os rendimentos constantes da declaração referida na alínea c) do n.º 1 ou no número anterior e as prestações sociais referidas na alínea d) do n.º 1.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

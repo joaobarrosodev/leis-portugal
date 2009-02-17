@@ -7,3 +7,5 @@
 3 - Salvo acordo ou usos diversos, a obrigação de satisfazer a remuneração vence-se com a apresentação pelo trabalhador dos bens ou serviços executados.
 
 4 - No acto de pagamento da remuneração, o beneficiário da actividade deve entregar ao trabalhador no domicílio documento do qual conste o nome completo deste, o número de beneficiário da segurança social, a quantidade e natureza do trabalho, os descontos e deduções efectuados e o montante líquido a receber.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

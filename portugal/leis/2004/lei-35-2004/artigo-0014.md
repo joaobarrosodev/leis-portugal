@@ -9,3 +9,5 @@
 4 - Sempre que razões de segurança ou saúde relativas ao trabalhador ou ao agregado familiar o justifiquem, a actividade prevista nos números anteriores pode ser executada em instalações não compreendidas no domicílio ou estabelecimento do trabalhador.
 
 5 - É vedada ao trabalhador no domicílio ou estabelecimento a utilização de ajudantes, salvo tratando-se de membros do seu agregado familiar.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

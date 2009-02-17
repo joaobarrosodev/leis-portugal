@@ -11,3 +11,5 @@
 a) Pelos tribunais judiciais, no que respeita ao requerimento do processo especial de insolvência e respectiva declaração;
 
 b) Pelo Instituto de Apoio às Pequenas e Médias Empresas e ao Investimento (IAPMEI), no que respeita ao requerimento do procedimento de conciliação, à sua recusa ou extinção do procedimento.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

@@ -13,3 +13,5 @@ c) Terminam em caso do falecimento do filho, que deve ser comunicado ao empregad
 3 - No caso previsto na alínea c) do número anterior, o trabalhador retoma a actividade contratada na primeira vaga que ocorrer na empresa ou, se esta entretanto se não verificar, no termo do período previsto para a licença.
 
 4 - Terminadas as licenças referidas no n.º 2, o trabalhador deve apresentar-se ao empregador para retomar a actividade contratada, sob pena de incorrer em faltas injustificadas.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17

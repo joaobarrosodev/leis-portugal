@@ -7,3 +7,5 @@
 3 - Verificando-se a cessação do contrato de trabalho, o empregador deve comunicar, por escrito, esse facto, no prazo de 15 dias, à Inspecção-Geral do Trabalho.
 
 4 - O disposto nos números anteriores não é aplicável à celebração de contratos de trabalho com cidadãos nacionais dos países membros do espaço económico europeu ou outros relativamente aos quais vigore idêntico regime.
+
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 7/2009 - Diário da República n.º 30/2009, Série I de 2009-02-12](https://diariodarepublica.pt/dr/detalhe/lei/7-2009-602073), em vigor a partir de 2009-02-17
