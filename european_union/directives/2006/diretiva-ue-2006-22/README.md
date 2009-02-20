@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-04-11 | Directiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006 |
+| 2009-02-20 | DIRECTIVA 2009/4/CE e mais 1 ato |
