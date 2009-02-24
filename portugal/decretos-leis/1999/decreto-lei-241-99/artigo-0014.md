@@ -6,4 +6,6 @@
 
 3 - As situações de requisição a que se refere o número anterior são feitas por um período de três anos, renováveis anualmente até ao limite de três anos.
 
-4 - É aplicável ao pessoal não docente contratado o disposto na parte final do n.º 4 do artigo anterior.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 47/2009 - Diário da República n.º 37/2009, Série I de 2009-02-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2009-602029), em vigor a partir de 2009-02-24

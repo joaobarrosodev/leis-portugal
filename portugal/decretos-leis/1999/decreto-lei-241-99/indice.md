@@ -12,11 +12,11 @@
 
 [Artigo 4.º — Princípios de actuação](artigo-0004.md)
 
-[Artigo 5.º — Estrutura orgânica](artigo-0005.md)
-
-[Artigo 5.º-A — Órgãos](artigo-0005-a.md)
+[Artigo 5.º — Organização interna](artigo-0005.md)
 
 ### Capítulo II — Conselho de patronos
+
+[Artigo 5.º-A — Órgãos](artigo-0005-a.md)
 
 [Artigo 6.º — Conselho de patronos](artigo-0006.md)
 
@@ -26,7 +26,15 @@
 
 [Artigo 9.º — Direitos](artigo-0009.md)
 
-[Artigo 9.º-A — Conselho directivo](artigo-0009-a.md)
+[Artigo 9.º-A — Direcção](artigo-0009-a.md)
+
+[Artigo 9.º-B — Competências](artigo-0009-b.md)
+
+[Artigo 9.º-C — Conselho pedagógico](artigo-0009-c.md)
+
+[Artigo 9.º-D — Competências](artigo-0009-d.md)
+
+[Artigo 9.º-E — Estruturas de orientação educativa](artigo-0009-e.md)
 
 ### Capítulo III — Gestão financeira e patrimonial
 
@@ -43,6 +51,8 @@
 [Artigo 14.º — Pessoal não docente](artigo-0014.md)
 
 [Artigo 15.º — Garantias](artigo-0015.md)
+
+[Artigo 15.º-A — Protecção social](artigo-0015-a.md)
 
 [Artigo 16.º — Mapa de pessoal](artigo-0016.md)
 
@@ -64,11 +74,13 @@
 
 ### Capítulo VI — Disposições finais
 
-[Artigo 22.º — Início de actividades](artigo-0022.md)
+[Artigo 22.º — Avaliação](artigo-0022.md)
 
 [Artigo 23.º — Nome da Escola](artigo-0023.md)
 
 [Artigo 24.º — Apoio à comissão instaladora](artigo-0024.md)
+
+[Artigo 24.º-A — Propinas e outros valores](artigo-0024-a.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
