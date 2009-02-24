@@ -2,7 +2,7 @@
 
 3.1. Todos os bovinos com idade superior a 24 meses de idade que tenham morrido ou sido mortos mas que:
 
-— não tenham sido mortos para destruição nos termos do Regulamento (CE) n.º 716/96 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/ddbc90aa-d8ac-45c4-9479-d7b323f5c6e1.0017.03/DOC_1#E0025)),
+— não tenham sido mortos para destruição nos termos do Regulamento (CE) n.º 716/96 da Comissão ([^21^](http://publications.europa.eu/resource/cellar/63a741a6-7efa-49d4-a743-dd93919249ca.0017.03/DOC_1#E0025)),
 
 — não tenham sido mortos no quadro de uma epidemia, como a da febre aftosa,
 
