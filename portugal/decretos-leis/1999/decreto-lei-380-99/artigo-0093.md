@@ -1,6 +1,6 @@
 ###### Artigo 93.º — Dinâmica
 
-1 - Os instrumentos de gestão territorial podem ser objecto de alteração, de rectificação, de revisão e de suspensão.
+1 - Os instrumentos de gestão territorial podem ser objecto de alteração, de correcção material, de rectificação, de revisão e de suspensão.
 
 2 - A alteração dos instrumentos de gestão territorial pode decorrer:
 
@@ -13,6 +13,8 @@ c) Da entrada em vigor de leis ou regulamentos que colidam com as respectivas di
 3 - A revisão dos instrumentos de gestão territorial implica a reconsideração e reapreciação global, com carácter estrutural ou essencial, das opções estratégicas do plano, dos princípios e objectivos do modelo territorial definido ou dos regimes de salvaguarda e valorização dos recursos e valores territoriais.
 
 4 - A suspensão dos instrumentos de gestão territorial pode decorrer da verificação de circunstâncias excepcionais que se repercutam no ordenamento do território pondo em causa a prossecução de interesses públicos relevantes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 

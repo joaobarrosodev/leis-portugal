@@ -18,7 +18,7 @@ e) Cessar o interesse na salvaguarda das situações excepcionais de reconhecido
 
 4 - As medidas preventivas devem ser total ou parcialmente revogadas quando, com o decorrer dos trabalhos de elaboração ou revisão do plano, se revelem desnecessárias.
 
-5 - Uma área só poderá voltar a ser abrangida por medidas preventivas depois de decorridos quatro anos sobre a caducidade das anteriores, salvo casos excepcionais, devidamente fundamentados e sujeitos a ratificação.
+5 - Uma área só poderá voltar a ser abrangida por medidas preventivas depois de decorridos quatro anos sobre a caducidade das anteriores, salvo casos excepcionais, devidamente fundamentados.
 
 6 - Nas situações previstas no número anterior, o estabelecimento de medidas preventivas dentro do prazo de quatro anos após a caducidade das medidas anteriores constitui a entidade competente para a sua adopção na obrigação de indemnizar as pessoas afectadas.
 
@@ -26,4 +26,6 @@ e) Cessar o interesse na salvaguarda das situações excepcionais de reconhecido
 
 8 - Os planos municipais de ordenamento do território que façam caducar as medidas preventivas devem referi-lo expressamente.
 
-9 - A prorrogação das medidas preventivas está sujeita às regras aplicáveis ao seu estabelecimento inicial.
+9 - A prorrogação das medidas preventivas segue o procedimento previsto no presente decreto-lei para o seu estabelecimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25

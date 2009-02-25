@@ -4,7 +4,7 @@
 
 2 - Exceptuam-se do disposto no número anterior:
 
-a) As alterações por adaptação previstas no artigo 97.º e as rectificações previstas no artigo 97.º-A;
+a) As alterações por adaptação previstas no artigo 97.º e as correcções materiais e rectificações previstas no artigo 97.º-A;
 
 b) As alterações simplificadas previstas no artigo 97.º-B;
 
@@ -13,6 +13,8 @@ c) A possibilidade de alteração resultante de circunstâncias excepcionais, de
 d) As alterações resultantes de situações de interesse público não previstas nas opções do plano reconhecidas por despacho do membro do Governo responsável pelo ordenamento do território e do ministro competente em razão da matéria, designadamente decorrentes da necessidade de instalação de infra-estruturas de produção e transporte de energias renováveis, de infra-estruturas rodoviárias, de redes de saneamento básico e de abastecimento de água, de acções de realojamento, da reconversão de áreas urbanas de génese ilegal e as relativas à reserva ecológica e reserva agrícola nacionais, bem como da classificação de monumentos, conjuntos e sítios;
 
 e) As alterações aos planos de ordenamento de áreas protegidas decorrentes de alterações dos limites da área protegida respectiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 

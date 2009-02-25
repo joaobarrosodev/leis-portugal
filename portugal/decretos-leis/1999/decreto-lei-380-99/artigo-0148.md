@@ -18,11 +18,11 @@ f) A resolução do Conselho de Ministros que ratifica o plano director municipa
 
 g) A resolução do Conselho de Ministros que aprova o plano especial de ordenamento do território, incluindo o regulamento e as peças gráficas ilustrativas;
 
-h) A resolução do Conselho de Ministros que ratifica ou aprova as medidas preventivas, incluindo o respectivo texto e planta de delimitação;
+h) A resolução do Conselho de Ministros que aprova as medidas preventivas, incluindo o respectivo texto e a planta de delimitação;
 
 i) A resolução do Conselho de Ministros que suspende o plano regional de ordenamento do território, o plano sectorial de ordenamento do território e o plano especial de ordenamento do território;
 
-j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto e a planta de delimitação.
+j) (Revogada.)
 
 3 - No caso da ratificação prevista na alínea f) do número anterior ser parcial, devem ser identificadas no regulamento publicado as disposições não ratificadas.
 
@@ -34,9 +34,15 @@ b) A deliberação municipal que determina a elaboração de plano municipal de 
 
 c) A deliberação das assembleias municipais ou da assembleia intermunicipal que aprova o plano intermunicipal de ordenamento do território, incluindo o relatório e as peças gráficas ilustrativas;
 
-d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de zonamento ou de implantação e a planta de condicionantes;
+d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de ordenamento, de zonamento ou de implantação e a planta de condicionantes;
 
-e) A deliberação municipal que aprova as medidas preventivas não sujeitas a ratificação, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas.
+e) A deliberação municipal que aprova as medidas preventivas, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas;
+
+f) A deliberação municipal que suspende o plano municipal de ordenamento do território, incluindo o texto das medidas preventivas respectivas e a planta de delimitação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 46/2009 - Diário da República n.º 36/2009, Série I de 2009-02-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2009-602059), em vigor a partir de 2009-02-25
+
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), produz efeitos a partir de 1999-11-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 

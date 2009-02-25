@@ -42,11 +42,13 @@ t) A articulação do modelo de organização municipal do território com a dis
 
 u) O prazo de vigência e as condições de revisão.
 
-2 - Na ausência dos índices, parâmetros e indicadores de natureza supletiva a que alude a alínea j) do número anterior para áreas sujeitas à elaboração de plano de urbanização ou de plano de pormenor, são aplicáveis às operações urbanísticas a realizar em zona urbana consolidada, como tal identificada no plano, os índices, parâmetros e indicadores de referência, nas seguintes condições:
+2 - Não obstante a existência dos índices, parâmetros e indicadores de natureza supletiva a que alude a alínea j) do número anterior, são directamente aplicáveis às operações urbanísticas a realizar em zona urbana consolidada, como tal identificada no plano, os índices, parâmetros e indicadores de referência para elaboração de plano de urbanização ou de plano de pormenor, nas seguintes condições:
 
 a) Tenha decorrido o prazo de cinco anos sobre a data de entrada em vigor do plano director municipal, sem que haja sido aprovado o plano de urbanização ou o plano de pormenor;
 
 b) Os índices e parâmetros de referência estabelecidos no plano director municipal definam os usos e a cércea máxima a observar, bem como os indicadores relativos à definição da rede viária e do estacionamento.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 104/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/104-2007-629446), produz efeitos a partir de 1999-11-21
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2007 - Diário da República n.º 181/2007, Série I de 2007-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2007-642219), em vigor a partir de 2007-09-24
 

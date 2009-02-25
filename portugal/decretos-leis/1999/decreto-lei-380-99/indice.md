@@ -256,7 +256,7 @@
 
 [Artigo 97.º — Alteração por adaptação](artigo-0097.md)
 
-[Artigo 97.º-A — Rectificação](artigo-0097-a.md)
+[Artigo 97.º-A — Correcções materiais e rectificações](artigo-0097-a.md)
 
 [Artigo 97.º-B — Alteração simplificada](artigo-0097-b.md)
 
