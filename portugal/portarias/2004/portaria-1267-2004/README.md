@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-01 | Portaria n.º 1528/2004 |
 | 2006-09-02 | Portaria n.º 867/2006 e mais 1 ato |
 | 2007-01-08 | Portaria n.º 8-A/2007 |
+| 2009-02-28 | Portaria n.º 93/2009 |
