@@ -53,9 +53,10 @@
 | g) Para reformados: | — com direito a prestações do sistema de segurança social dos trabalhadores assalariados e não assalariados, excluindo os agricultores independentes: — as Unidades do Instituto do Seguro Social (ZUS — Zakład Ubezpieczeń Społecznych) enumeradas na alínea a) do n.º 2 — com direito a prestações do sistema de segurança social dos agricultores: — unidades do Fundo do Seguro Social Agrícola (Kasa Rolniczego Ubezpieczenia Społecznego) enumeradas na alínea b) do n.º 2 — com direito a prestações do sistema de segurança social dos militares de carreira ou do sistema de segurança social para oficiais mencionado na alínea c) do n.º 2: — Wojskowe Biuro Emerytalne w Warszawie (Serviço de Pensões de Militares em Varsóvia) — com direito às prestações do sistema de protecção social para as categorias mencionadas na alínea d) do n.º 2: — Zakład Emerytalno-Rentowy Ministerstwa Spraw Wewnętrznych i Administracji (Serviço de Pensões do Ministério dos Assuntos Internos e Administração), Varsóvia — com direito a prestações do sistema de segurança social dos guardas prisionais: — Biuro Emerytalne Służby Wiêziennej w Warszawie (Serviço de Pensões dos Serviços Prisionais em Varsóvia) — antigos juízes e delegados do Ministério Público: — entidades especializadas do Ministério da Justiça |
 | [▼A1](http://publications.europa.eu/resource/celex/12003T) |  |
 | h) Para pessoas que recebam prestações ou subsídios de pré-reforma: | *wojewódzkie urzędy pracy* (Serviços de Emprego das regiões administrativas (voivod)) com jurisdição territorial sobre o local de residência ou de estadia |
+| [▼M18](http://publications.europa.eu/resource/celex/32009R0120) |  |
 | 5. Desemprego: |  |
-| a) Prestações em espécie: | kasa chorych (Fundo de Doença) em que o interessado está segurado |
-| b) Prestações pecuniárias: | *wojewódzkie urzędy pracy* (Serviços de Emprego das regiões administrativas (voivod)) com jurisdição territorial sobre o local de residência ou de estadia |
+| a) Prestações em espécie: | Narodowy Fundusz Zdrowia (Instituto de Segurança Social), Varsóvia; |
+| b) Prestações pecuniárias: | Wojewódzkie urzędy pracy [Serviços de Emprego das regiões administrativas (voivod)] com jurisdição territorial sobre o local de residência ou de estada. |
 | [▼M16](http://publications.europa.eu/resource/celex/32007R0311) |  |
 | 6. Prestações familiares: |  |
 | Centros regionais de política social competentes no que respeita ao local de residência ou de estadia para pessoas com direito às prestações. |  |

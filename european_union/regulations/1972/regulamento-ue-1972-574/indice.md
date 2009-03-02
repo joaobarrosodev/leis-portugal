@@ -1196,7 +1196,7 @@
 
 [►M15 282.◄ LUXEMBURGO-ESLOVÁQUIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-282-luxemburgo-eslovaquia.md)
 
-[►M15 283.◄ LUXEMBURGO-FINLÂNDIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-283-luxemburgo-finlandia.md)
+[283. LUXEMBURGO-FINLÂNDIA](anexo-5-a-b-4-7-9-12-13-14-15/283-luxemburgo-finlandia.md)
 
 [►M15 284.◄ LUXEMBURGO-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-284-luxemburgo-suecia.md)
 
@@ -1276,7 +1276,7 @@
 
 [►M15 322.◄ ÁUSTRIA-SUÉCIA](anexo-5-a-b-4-7-9-12-13-14-15/m15-322-austria-suecia.md)
 
-[►M15 323.◄ ÁUSTRIA-REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/m15-323-austria-reino-unido.md)
+[323. ÁUSTRIA – REINO UNIDO](anexo-5-a-b-4-7-9-12-13-14-15/323-austria-reino-unido.md)
 
 [►M15 324.◄ POLÓNIA-PORTUGAL](anexo-5-a-b-4-7-9-12-13-14-15/m15-324-polonia-portugal.md)
 
@@ -1540,10 +1540,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0001)) Ver ANEXO B
+> ([^1^](http://publications.europa.eu/resource/cellar/28943945-97b0-4f99-9132-629222a6a77f.0018.03/DOC_1#src.E0001)) Ver ANEXO B
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0002)) Ver ANEXO B
+> ([^2^](http://publications.europa.eu/resource/cellar/28943945-97b0-4f99-9132-629222a6a77f.0018.03/DOC_1#src.E0002)) Ver ANEXO B
 
-> ([^3^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
+> ([^3^](http://publications.europa.eu/resource/cellar/28943945-97b0-4f99-9132-629222a6a77f.0018.03/DOC_1#src.E0003)) Este artigo é aplicável até 1 de Janeiro de 1998. Todavia, nas relações com a República Francesa, é aplicável até 1 de Janeiro de 2002. Ver Apêndice.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/d809e53b-1197-494e-88f4-114ed16f262c.0017.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/28943945-97b0-4f99-9132-629222a6a77f.0018.03/DOC_1#src.E0004)) JO n.º L 355 de 16. 12. 1986, p. 5.

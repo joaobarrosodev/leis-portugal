@@ -21,7 +21,6 @@
 | c) Relações com a República Federal da Alemanha: | Bureau voor Duitse Zaken (Repartição dos Assuntos Alemães),Nijmegen |
 | [▼M9](http://publications.europa.eu/resource/celex/32003R1851) |  |
 | 4. **Desemprego:** | Uitvoeringsinstituut Werknemersverzekeringen (Instituto de Gestão dos Seguros dos Trabalhadores Assalariados), Amsterdam. |
-| [▼M17](http://publications.europa.eu/resource/celex/32008R0101) |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32009R0120) |  |
 | 5. Prestações familiares: |  |
-| a) Lei geral das prestações familiares (Algemene Kinderbijslagwet): | A agência regional do banco dos seguros sociais(Districtskantoor van de Sociale Verzekeringsbank ) onde o empregador reside ou está estabelecido |
-| b) Lei relativa ao acolhimento pré-escolar e extra-escolar (Wet Kinderopvang): | Administração fiscal/serviço das prestações(Belastingsdienst/Toeslagen). |
+| A Lei geral das prestações familiares (*Algemene Kinderbijslagwet*) e o regulamento que rege as prestações de subsistência por filhos deficientes físicos a cargo de 2000 (*Regeling tegemoetkoming onderhoudskosten thuiswonende gehandicapte kinderen 2000, TOG*): | — a agência regional do banco dos seguros sociais (*Districtskantoor van de Sociale Verzekeringsbank*) do local de residência do membro da família; — Lei relativa ao acolhimento pré-escolar e extra-escolar (*Wet Kinderopvang*) e a lei relativa ao orçamento para os filhos (*Wet op het kindgebonden budget*): — Administração Fiscal/Serviço das prestações (*Belastingsdienst/Toeslagen*), Utrecht. |

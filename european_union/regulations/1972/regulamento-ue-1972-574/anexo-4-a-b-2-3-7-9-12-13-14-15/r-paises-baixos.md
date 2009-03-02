@@ -13,3 +13,6 @@
 | b) Relações com a Bélgica: | Bureau voor Belgische Zaken (Repartição dos Assuntos Belgas), Breda |
 | [▼B](http://publications.europa.eu/resource/celex/31972R0574) |  |
 | c) Relações com a República Federal da Alemanha: | Bureau voor Duitse Zaken (Repartição dos Assuntos Alemães), Nijmegen |
+| [▼M18](http://publications.europa.eu/resource/celex/32009R0120) |  |
+| 3. Cobrança das contribuições para a segurança social e do seguro dos trabalhadores assalariados: |  |
+| Administração Fiscal/Serviço das prestações/Serviço de Informação e Inspecção Económica e Fiscal, Amesterdão (De Belastingdienst/FIOD-ECD International, Amsterdam). |  |
