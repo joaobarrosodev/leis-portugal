@@ -1,15 +1,5 @@
 ###### Artigo 8.º — Municípios
 
-Aos municípios incumbe:
+Compete aos municípios distribuir pelas freguesias dos respectivos concelhos, para afixação, os avisos e editais para comparência dos cidadãos ao recrutamento excepcional e ao Dia da Defesa Nacional.
 
-a) Receber, durante o mês de Janeiro, a apresentação ao recenseamento militar dos cidadãos residentes no concelho que, em cada ano civil, completem 18 anos de idade, a efectuar pelos próprios ou por seu representante legal;
-
-b) Assegurar o correcto preenchimento da DIR, de acordo com os dados fornecidos pelos cidadãos;
-
-c) Entregar aos cidadãos apresentados a informação escrita a que se refere o artigo 10.º da LSM e a cédula militar, devidamente autenticada;
-
-d) Receber, nos 15 dias seguintes à data do recenseamento, a justificação das faltas dos cidadãos faltosos;
-
-e) Remeter os originais das DIRM ao órgão competente do Exército, até 1 de Março de cada ano, preenchidas e entregues pelos cidadãos apresentados, agrupados por freguesias de naturalidade e por ordem alfabética dos respectivos nomes;
-
-f) Distribuir pelas freguesias do concelho, para afixação, os avisos e editais para comparência dos cidadãos ao recenseamento militar, recrutamento excepcional.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), em vigor a partir de 2009-03-03

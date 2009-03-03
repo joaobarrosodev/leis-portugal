@@ -1,5 +1,7 @@
 ###### Artigo 77.º — Alteração de dados pessoais
 
-1 - Os cidadãos na reserva de recrutamento comunicam ao Exército, pessoalmente ou através de carta registada, as alterações relativas à residência, habilitações literárias e estado civil.
+1 - Os cidadãos na reserva de recrutamento ou de disponibilidade comunicam ao órgão competente do Ministério da Defesa Nacional, pessoalmente ou através de carta registada, as habilitações literárias.
 
-2 - Os cidadãos na reserva de disponibilidade efectuam a comunicação a que se refere o número anterior ao ramo onde tenham prestado serviço efectivo.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), em vigor a partir de 2009-03-03

@@ -1,15 +1,5 @@
 ###### Artigo 9.º — Postos consulares
 
-Aos postos consulares incumbe:
+Compete aos postos consulares proceder à afixação de editais, avisos e outros documentos referentes ao recrutamento excepcional e ao Dia da Defesa Nacional.
 
-a) Receber, durante o mês de Janeiro, a apresentação ao recenseamento dos cidadãos residentes na sua área consular que em cada ano civil completem 18 anos, a efectuar pelos próprios ou pelos seus representantes legais;
-
-b) Proceder ao preenchimento das DIRM de acordo com os dados fornecidos pelos cidadãos;
-
-c) Entregar aos cidadãos apresentados a informação escrita a que se refere o artigo 10.º da LSM e a cédula militar, devidamente autenticada;
-
-d) Receber, nos 15 dias seguintes à data do recenseamento, a justificação das faltas dos cidadãos faltosos;
-
-e) Enviar as DIRM ao órgão competente do Exército até 1 de Março;
-
-f) Proceder à afixação de editais, avisos e outros documentos referentes ao recenseamento militar, recrutamento excepcional e ao Dia da Defesa Nacional.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), em vigor a partir de 2009-03-03

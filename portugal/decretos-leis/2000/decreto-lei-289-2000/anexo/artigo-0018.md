@@ -7,3 +7,5 @@
 3 - Quando a apresentação ao recenseamento militar seja efectuada por representante legal, este deve ser portador da sua identificação e de procuração legal com poderes bastantes para o efeito.
 
 4 - O cidadão que não se apresente ao recenseamento militar no prazo previsto no n.º 2 do artigo 8.º da LSM deve regularizar a sua situação militar junto da entidade onde deveria ter-se apresentado no prazo de 15 dias após a data limite de recenseamento.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), produz efeitos a partir de 2009-03-03

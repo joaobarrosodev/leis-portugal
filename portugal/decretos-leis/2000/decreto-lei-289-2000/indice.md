@@ -12,6 +12,8 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -51,6 +53,10 @@
 #### Secção I — Recenseamento militar e Dia da Defesa Nacional
 
 [Artigo 16.º — Bases do recenseamento](anexo/artigo-0016.md)
+
+[Artigo 22.º-A — Transmissão de dados pessoais](anexo/artigo-0022-a.md)
+
+[Artigo 16.º-A — Segurança e confidencialidade](anexo/artigo-0016-a.md)
 
 [Artigo 17.º — Divulgação pública do recenseamento militar](anexo/artigo-0017.md)
 

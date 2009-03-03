@@ -1,5 +1,9 @@
 ###### Artigo 5.º — Intervenção de entidades públicas
 
-1 - Às entidades referidas no n.º 2 do artigo 2.º incumbe, em geral, o fornecimento de informações referentes aos cidadãos colocados nas reservas de recrutamento e de disponibilidade, proceder à divulgação de quaisquer actos ou matérias no âmbito do recrutamento militar, bem como apoiar a realização de outras acções para as quais seja solicitada colaboração.
+1 - Incumbe, em geral, às entidades referidas no n.º 2 do artigo 2.º proceder à divulgação de quaisquer actos ou matérias no âmbito do recrutamento militar, bem como apoiar a realização de outras acções para as quais seja solicitada colaboração.
 
-2 - As entidades públicas referidas nos números anteriores, em articulação com o órgão competente do Exército e observando o disposto na lei quanto à protecção de dados pessoais, procedem gradualmente à instalação de um sistema informático comum aos três ramos e às referidas entidades, que permita a transcrição dos dados constantes dos boletins individuais de recenseamento militar (BIRM) e das declarações individuais de recenseamento militar (DIRM).
+2 - O IRN, I. P., através dos seus serviços centrais e de registo assegura o fornecimento à Direcção-Geral de Pessoal e Recrutamento Militar, entidade responsável pelo tratamento e gestão dos dados pessoais, da informação de identificação civil e registo civil relevante ao recenseamento militar, com a finalidade de assegurar a execução deste, bem como de proceder à sua actualização durante o período de sujeição dos cidadãos aos deveres militares.
+
+3 - Os estabelecimentos prisionais e de internamento fornecem a informação relativa aos cidadãos que cumpram, a qualquer título, medida restritiva de liberdade, para os efeitos do previsto na alínea h) do artigo 29.º e de recrutamento excepcional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), em vigor a partir de 2009-03-03

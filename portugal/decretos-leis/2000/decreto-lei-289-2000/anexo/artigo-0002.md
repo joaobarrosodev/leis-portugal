@@ -6,19 +6,19 @@ a) A Direcção-Geral de Pessoal e Recrutamento Militar (DGPRM), a quem incumbe 
 
 b) Os ramos das Forças Armadas, através dos respectivos órgãos de recrutamento e demais órgãos e serviços competentes, a quem incumbe colaborar no planeamento e executar, no seu âmbito, o recrutamento militar.
 
-2 - São ainda chamadas a participar no processo de recrutamento militar as entidades públicas cuja intervenção se mostre necessária:
+2 - São ainda chamadas a participar no processo de recrutamento militar as entidades públicas cuja intervenção se revele necessária, nomeadamente:
 
-a) Conservatórias do registo civil;
+a) Instituto dos Registos e Notariado. I. P. (IRN, I. P.), através dos seus serviços centrais e de registo;
 
-b) Conservatória dos Registos Centrais;
+b) (Revogada.)
 
 c) Autarquias locais;
 
 d) Postos consulares;
 
-e) Serviços de identificação civil;
+e) (Revogada.)
 
-f) Gabinete do Serviço Cívico dos Objectores de Consciência;
+f) Gabinete de Apoio aos Objectores de Consciência;
 
 g) Administrações regionais de saúde;
 
@@ -29,3 +29,5 @@ i) Estabelecimentos de ensino;
 j) Instituto do Emprego e Formação Profissional;
 
 l) Instituto Português da Juventude.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2009 - Diário da República n.º 42/2009, Série I de 2009-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2009-604656), em vigor a partir de 2009-03-03
