@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-01-05 | Regulamento (CE) n.° 3/2008 do Conselho, de 17 de Dezembro de 2007 |
 | 2008-08-01 | REGULAMENTO (CE) N. o 479/2008 |
+| 2009-03-03 | REGULAMENTO (CE) N.O 72/2009 e mais 1 ato |

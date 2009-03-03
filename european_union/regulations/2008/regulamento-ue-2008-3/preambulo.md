@@ -10,7 +10,7 @@ Tendo em conta a proposta da Comissão,
 
 Tendo em conta o parecer do Parlamento Europeu,
 
-(1) Ao abrigo dos Regulamentos (CE) n.º 2826/2000 ([^1^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#E0001)) e (CE) n.º 2702/1999 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#E0002)), a Comunidade pode realizar acções de informação e promoção de um determinado número de produtos agrícolas no mercado interno e nos mercados dos países terceiros. Os resultados obtidos até ao presente são muito encorajadores.
+(1) Ao abrigo dos Regulamentos (CE) n.º 2826/2000 ([^1^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#E0001)) e (CE) n.º 2702/1999 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#E0002)), a Comunidade pode realizar acções de informação e promoção de um determinado número de produtos agrícolas no mercado interno e nos mercados dos países terceiros. Os resultados obtidos até ao presente são muito encorajadores.
 
 (2) Atendendo à experiência adquirida, às perspectivas de evolução dos mercados, tanto no interior como no exterior da Comunidade, e ao novo contexto das trocas internacionais, é conveniente desenvolver uma política global e coerente de informação e promoção relativamente aos produtos agrícolas e ao seu modo de produção, bem como aos produtos alimentares à base de produtos agrícolas, no mercado interno e nos países terceiros, sem, no entanto, incentivar o consumo de um determinado produto devido à sua origem específica.
 
@@ -34,8 +34,8 @@ Tendo em conta o parecer do Parlamento Europeu,
 
 (12) A fim de controlar a boa execução dos programas, bem como o impacto das acções, convirá prever um acompanhamento eficaz por parte dos Estados-Membros, assim como a avaliação dos resultados por um organismo independente.
 
-(13) É conveniente que as despesas relacionadas com o financiamento das acções previstas pelo presente regulamento sejam tratadas, consoante os casos, em conformidade com o Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^3^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#E0003)).
+(13) É conveniente que as despesas relacionadas com o financiamento das acções previstas pelo presente regulamento sejam tratadas, consoante os casos, em conformidade com o Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^3^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#E0003)).
 
-(14) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#E0004)),
+(14) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^4^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#E0004)),
 
 APROVOU O PRESENTE REGULAMENTO:

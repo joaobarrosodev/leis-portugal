@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Selecção dos programas de informação e promoção](artigo-0008.md)
 
-[Artigo 9.º — Procedimento a seguir na falta de programas de acções de informação para o mercado interno](artigo-0009.md)
+[Artigo 9.º — Procedimento a seguir na falta de programas de acções de informação para o mercado interno ou em países terceiros](artigo-0009.md)
 
 [Artigo 10.º — Acções de informação e promoção a realizar por iniciativa da Comissão](artigo-0010.md)
 
@@ -44,28 +44,28 @@
 
 ## ANEXO
 
-### TABELAS DE CORRESPONDÊNCIA REFERIDAS NO ARTIGO 19.º
-
-[1. Regulamento (CE) n.º 2702/1999](anexo/1-regulamento-ce-n-o-2702-1999.md)
-
-[2. Regulamento (CE) n.º 2826/2000](anexo/2-regulamento-ce-n-o-2826-2000.md)
+[TABELAS DE CORRESPONDÊNCIA REFERIDAS NO ARTIGO 19.º](anexo/tabelas-de-correspondencia-referidas-no-artigo-19-o.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0001)) Regulamento (CE) n.º 2826/2000 do Conselho, de 19 de Dezembro de 2000, relativo a acções de informação e promoção a favor dos produtos agrícolas no mercado interno (JO L 328 de 23.12.2000, p. 2). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007 (JO L 273 de 17.10.2007, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0001)) Regulamento (CE) n.º 2826/2000 do Conselho, de 19 de Dezembro de 2000, relativo a acções de informação e promoção a favor dos produtos agrícolas no mercado interno (JO L 328 de 23.12.2000, p. 2). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1182/2007 (JO L 273 de 17.10.2007, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0002)) Regulamento (CE) n.º 2702/1999 do Conselho, de 14 de Dezembro de 1999, relativo a acções de informação e promoção a favor de produtos agrícolas em países terceiros (JO L 327 de 21.12.1999, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 2060/2004 (JO L 357 de 2.12.2004, p. 3).
+> ([^2^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0002)) Regulamento (CE) n.º 2702/1999 do Conselho, de 14 de Dezembro de 1999, relativo a acções de informação e promoção a favor de produtos agrícolas em países terceiros (JO L 327 de 21.12.1999, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 2060/2004 (JO L 357 de 2.12.2004, p. 3).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0003)) JO L 209 de 11.8.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1437/2007 (JO L 322 de 7.12.2007, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0003)) JO L 209 de 11.8.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1437/2007 (JO L 322 de 7.12.2007, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^4^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0004)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0005)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1319/2007 da Comissão (JO L 293 de 10.11.2007, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0005)) JO L 198 de 22.7.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1319/2007 da Comissão (JO L 293 de 10.11.2007, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0006)) JO L 93 de 31.3.2006, p. 12. Regulamento alterado pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0006)) JO L 93 de 31.3.2006, p. 12. Regulamento alterado pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0007)) JO L 93 de 31.3.2006, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0007)) JO L 93 de 31.3.2006, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0008)) JO L 299 de 16.11.2007, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0008)) Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») (JO L 299 de 16.11.2007, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2ad2f1d3-f1f6-49b4-93c3-45ceb53bc6ad.0018.03/DOC_1#src.E0009)) JO L 120 de 24.4.2004, p. 50.
+> ([^9^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0009)) Regulamento (CE) n.º 1184/2006 do Conselho, de 24 de Julho de 2006, relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos agrícolas (JO L 214 de 4.8.2006, p. 7).
+
+> ([^10^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0010)) JO L 299 de 16.11.2007, p. 1.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/9872e81e-6b2c-49ce-85f5-345004fb33e8.0018.03/DOC_1#src.E0011)) JO L 120 de 24.4.2004, p. 50.
