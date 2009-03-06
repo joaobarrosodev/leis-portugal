@@ -1,0 +1,3 @@
+### 2.2. Farmacocinética
+
+Devem ser apresentados dados sobre o destino da substância activa e dos seus metabolitos nas espécies utilizadas nos estudos toxicológicos, abrangendo a absorção, a distribuição, o metabolismo e a excreção dessa substância (ADME). Estes dados devem ser confrontados com as conclusões dos estudos farmacológicos e toxicológicos sobre a relação dose/efeito, a fim de determinar a exposição adequada. A comparação com os dados farmacocinéticos obtidos nos estudos realizados com as espécies-alvo (parte 4, capítulo I, secção A.2) deve ser integrada na parte 4, a fim de avaliar a importância dos resultados obtidos nos estudos toxicológicos em termos de toxicidade para as espécies-alvo.

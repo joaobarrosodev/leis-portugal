@@ -6,4 +6,6 @@ a) A administração do medicamento a animais interfere na execução de um prog
 
 b) A doença em relação à qual o produto é suposto conferir imunidade é praticamente inexistente no território em questão.
 
+O Estado-Membro pode igualmente invocar o primeiro parágrafo para recusar a concessão de uma autorização de introdução no mercado de acordo com um procedimento descentralizado, como previsto nos artigos 31.º a 43.º
+
 2. As autoridades competentes dos Estados-Membros informarão a Comissão sempre que se verificar a aplicação das disposições do presente artigo.

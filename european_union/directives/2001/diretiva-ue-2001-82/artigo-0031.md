@@ -1,7 +1,7 @@
 ###### Artigo 31.º
 
-1. É criado um Comité dos Medicamentos Veterinários, a seguir denominado "Comité", por forma a facilitar a adopção de uma posição comum dos Estados-Membros relativas à autorização de medicamentos veterinários assente em critérios científicos de eficácia, qualidade e segurança e a favorecer assim a livre circulação de medicamentos veterinários na Comunidade. O Comité está integrado na Agência.
+1. É criado um grupo de coordenação para examinar todas as questões relativas à autorização de introdução no mercado de um medicamento veterinário em dois ou mais Estados-Membros, de acordo com os procedimentos previstos no presente Capítulo. A Agência assegura o secretariado deste grupo de coordenação.
 
-2. Para além das outras incumbências conferidas pela legislação comunitária, o Comité deve analisar qualquer questão relativa à concessão, alteração, suspensão ou revogação da autorização de introdução no mercado que lhe seja submetida em conformidade com o disposto na presente directiva. O Comité pode, igualmente, analisar qualquer questão relativa aos ensaios de medicamentos veterinários.
+2. O grupo de coordenação é composto por um representante por Estado-Membro, nomeado por um período de três anos renovável. Os membros do grupo de coordenação podem fazer-se acompanhar por peritos.
 
-3. O Comité aprovará o seu regulamento interno.
+3. O grupo de coordenação estabelece o seu regulamento interno, que entrará em vigor após parecer favorável da Comissão. Este regulamento interno será tornado público.

@@ -1,0 +1,5 @@
+### 3.4.1. Estudo dos efeitos na reprodução
+
+Este estudo destina-se a determinar o eventual comprometimento da função reprodutora dos machos ou das fêmeas, bem como os efeitos nocivos na descendência resultantes da administração do medicamento veterinário ou substância em estudo.
+
+No que respeita às substâncias farmacologicamente activas ou aos medicamentos veterinários destinados a animais utilizados na alimentação humana, o estudo dos efeitos na reprodução deve assumir a forma de um estudo de reprodução multigerações, concebido para detectar quaisquer efeitos na reprodução dos mamíferos. Incluem-se os efeitos na fertilidade de machos e fêmeas, acasalamento, concepção, implantação, capacidade de manter a gravidez até ao termo, parição, lactação, sobrevivência, crescimento e desenvolvimento da descendência desde o nascimento até ao desmame, maturidade sexual e função reprodutiva subsequente da descendência na idade adulta. Devem utilizar-se pelo menos três níveis de dose. A dose máxima deve ser seleccionada por forma a evidenciar efeitos nocivos. A dose mais baixa não deverá produzir quaisquer efeitos tóxicos.

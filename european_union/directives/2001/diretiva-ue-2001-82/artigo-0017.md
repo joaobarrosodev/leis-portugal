@@ -1,17 +1,15 @@
 ###### Artigo 17.º
 
-1. Só podem ser submetidos a autorização por meio de um processo de registo simplificado especial os medicamentos homeopáticos veterinários que preencham todas as condições a seguir enumeradas:
+1. Sem prejuízo das disposições do Regulamento (CEE) n.º 2377/90 relativas ao estabelecimento de limites máximos de resíduos das substâncias farmacologicamente activas para animais destinados à produção de alimentos, só podem ser submetidos ao procedimento de registo simplificado especial os medicamentos veterinários homeopáticos que preencham todas as condições a seguir enumeradas:
 
-- quando se destinem a ser administrados a animais de companhia ou a espécies exóticas não produtoras de alimentos,
+a) Via de administração descrita na Farmacopeia Europeia ou, na falta desta, nas farmacopeias actualmente utilizadas oficialmente nos Estados-Membros;
 
-- quando a via de administração se encontre descrita na Farmacopeia Europeia ou, na falta desta, nas farmacopeias actualmente utilizadas oficialmente nos Estados-Membros,
+b) Ausência de indicações terapêuticas específicas na rotulagem ou em qualquer informação relativa ao medicamento veterinário;
 
-- quando se verifique a ausência de indicações terapêuticas específicas no rótulo ou em qualquer informação relativa ao medicamento veterinário,
+c) Grau de diluição que garanta a inocuidade do medicamento. Em especial, o medicamento não pode conter mais de uma parte por 10 000 da tintura-mãe.
 
-- quando apresentem um grau de diluição que garanta a inocuidade do medicamento; em especial, o medicamento não pode conter nem mais de uma parte por 10000 da tintura-mãe nem mais de 1/100 da mais pequena dose eventualmente utilizada em alopatia para as substâncias activas cuja presença num medicamento alopático acarrete a obrigação de apresentar uma receita médica.
+Se tal se afigurar justificável à luz de novos conhecimentos científicos, o disposto nas alíneas b) e c) do primeiro parágrafo pode ser adaptado nos termos do n.º 2 do artigo 89.º
 
-Os Estados-Membros estabelecerão a classificação em matéria de distribuição do medicamento, quando for feito o seu registo.
+Os Estados-Membros estabelecem a classificação em matéria de dispensa do medicamento, aquando do seu registo.
 
-2. Com excepção da prova de efeito terapêutico, ao processo de registo simplificado especial dos medicamentos homeopáticos veterinários mencionados no n.o 1 são aplicáveis por analogia os critérios e as normas de processo previstos no capítulo III, com excepção do artigo 25.o
-
-3. No entanto, não é requerida a prova do efeito terapêutico, no que respeita aos medicamentos homeopáticos veterinários registados em conformidade com o n.o 1 do presente artigo ou, eventualmente, admitidos nos termos do n.o 2 do artigo 16.o
+2. Com excepção da prova de efeito terapêutico, ao processo de registo simplificado especial dos medicamentos homeopáticos veterinários mencionados no n.º 1 são aplicáveis por analogia os critérios e as normas de processo previstos no capítulo III, com excepção do artigo 25.º

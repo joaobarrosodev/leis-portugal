@@ -1,0 +1,3 @@
+### 4.3. Observações no ser humano
+
+Deve especificar-se se as substâncias farmacologicamente activas do medicamento veterinário são utilizadas em medicamentos para uso humano; caso tal se verifique, devem compilar-se todos os efeitos (incluindo reacções adversas) observados no homem e a respectiva causa, na medida em que possam ser importantes para a avaliação da segurança do medicamento veterinário, integrando, se for o caso, os resultados de estudos publicados; caso os componentes dos medicamentos veterinários não sejam ou já não sejam utilizados em medicamentos para uso humano, devem apontar-se os motivos.

@@ -1,0 +1,3 @@
+### 3. Identificação e doseamento dos componentes do excipiente
+
+Deve obrigatoriamente efectuar-se um teste de identificação e um teste dos limites superior e inferior de cada conservante que iniba o crescimento de microorganismos e de qualquer excipiente que possa afectar a biodisponibilidade da substância activa, a menos que a biodisponibilidade seja comprovada através de outros testes adequados. Deve obrigatoriamente efectuar-se um teste de identificação e um teste do limite superior de qualquer antioxidante e excipiente susceptíveis de prejudicar funções fisiológicas, bem como um teste dos limites mínimos dos antioxidantes quando da aprovação.

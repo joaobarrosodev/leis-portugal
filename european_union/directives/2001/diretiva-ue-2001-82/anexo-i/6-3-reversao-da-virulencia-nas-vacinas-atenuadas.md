@@ -1,0 +1,3 @@
+### 6.3. Reversão da virulência nas vacinas atenuadas
+
+A reversão da virulência deve ser investigada na semente primária. Se esta não estiver disponível em quantidade suficiente, deve examinar-se a semente do nível de passagem menos atenuado utilizado para a produção. A utilização de outra opção de passagem deve ser fundamentada. A primeira vacinação deve ser efectuada pela via de administração que mais provavelmente conduza à reversão da virulência. Devem efectuar-se passagens em série através de cinco grupos de animais das espécies-alvo, excepto se se justificar um maior número de passagens ou se o organismo desaparecer mais cedo dos animais testados. Se o organismo não se replicar de modo adequado, devem efectuar-se nas espécies-alvo tantas passagens quanto possível.

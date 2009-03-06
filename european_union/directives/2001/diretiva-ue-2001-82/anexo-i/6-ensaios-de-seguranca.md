@@ -1,0 +1,3 @@
+### 6. Ensaios de segurança
+
+Para além dos resultados apresentados em conformidade com a parte 3 do presente título (Ensaios de segurança), devem ser apresentadas informações sobre os ensaios de segurança dos lotes. Estes ensaios devem constituir preferencialmente estudos de sobredosagem executados em pelo menos uma das espécies-alvo mais sensíveis e utilizando pelo menos a via de administração recomendada que represente o maior risco. A realização de testes de rotina para verificação da segurança dos lotes pode não ser exigida, no interesse do bem-estar animal, desde que tenha sido fabricado um número suficiente de lotes de produção consecutivos cuja conformidade com os testes tenha sido confirmada.

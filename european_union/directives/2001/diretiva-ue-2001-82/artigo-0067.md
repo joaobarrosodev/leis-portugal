@@ -1,25 +1,31 @@
 ###### Artigo 67.º
 
-Sem prejuízo de regras comunitárias ou nacionais mais estritas relacionadas com a venda de medicamentos veterinários e para protecção da saúde humana e animal, é exigida receita para entrega ao público dos seguintes medicamentos veterinários:
+Sem prejuízo de regulamentações comunitárias ou nacionais mais rigorosas relativas à dispensa de medicamentos veterinários e para protecção da saúde humana e animal, é exigida uma receita médico-veterinária para a dispensa ao público dos seguintes medicamentos veterinários:
 
 a) Medicamentos sujeitos a restrições oficiais no que se refere à utilização, nomeadamente:
 
-- restrições resultantes da aplicação das convenções pertinentes das Nações Unidas contra o tráfico ilícito de substâncias narcóticas ou psicotrópicas,
+— restrições resultantes da aplicação das convenções pertinentes das Nações Unidas contra o tráfico ilícito de substâncias narcóticas ou psicotrópicas,
 
-- restrições relativas à utilização de medicamentos veterinários decorrentes da legislação comunitária;
+— restrições relativas à utilização de medicamentos veterinários decorrentes da legislação comunitária;
+
+aa) Medicamentos veterinários para animais produtores de géneros alimentícios.
+
+i) à data de aplicação da decisão aprovada em conformidade com o primeiro parágrafo, ou
+
+ii) até 1 de Janeiro de 2007, se não tiver sido aprovada nenhuma decisão até 31 de Dezembro de 2006;
 
 b) Medicamentos relativamente aos quais devam ser tomadas precauções especiais pelo veterinário no sentido de evitar qualquer risco desnecessário para:
 
-- as espécies-alvo,
+— as espécies-alvo,
 
-- as pessoas que administram os medicamentos aos animais,
+— as pessoas que administram os medicamentos aos animais,
 
-- os consumidores de produtos alimentares obtidos a partir de animais tratados,
-
-- o ambiente;
+— o ambiente;
 
 c) Medicamentos destinados a tratamentos ou processos patológicos que exijam previamente um diagnóstico preciso, ou cuja utilização possa dificultar ou interferir nas acções de diagnóstico ou terapêuticas posteriores;
 
-d) Fórmulas magistrais destinadas a animais.
+d) Fórmulas oficinais, na acepção da alínea b) do n.º 2 do artigo 3.º, para animais produtores de géneros alimentícios.
 
-Exige-se, além disso, uma receita para os novos medicamentos veterinários que contenham uma substância activa cuja utilização nos medicamentos veterinários seja autorizada há menos de cinco anos, excepto se, tendo em conta as informações e os pormenores fornecidos pelo requerente ou a informação adquirida pela utilização prática do medicamento, as autoridades competentes tiverem a certeza de que não é aplicável nenhum dos critérios referidos no primeiro parágrafo.
+Os Estados-Membros tomam todas as medidas necessárias para garantir que, no caso dos medicamentos dispensados exclusivamente com receita médico-veterinária, a quantidade prescrita e entregue se limite ao necessário para o tratamento ou a terapia em questão.
+
+Além disso, é exigida receita médico-veterinária no caso de medicamentos veterinários novos que contenham substâncias activas cuja utilização em medicamentos veterinários seja autorizada há menos de cinco anos.

@@ -1,0 +1,5 @@
+### C. PRODUÇÃO E CONTROLO DOS MATERIAIS DE BASE
+
+Para efeitos da presente secção, entende-se por «materiais de base» o conjunto de componentes utilizados na produção do medicamento veterinário imunológico. Os meios de cultura constituídos por vários componentes utilizados para a produção da substância activa são considerados um só material de base. No entanto, se as autoridades considerarem que tal informação é importante para determinar a qualidade do produto acabado e eventuais riscos que possam surgir, deve indicar-se a composição qualitativa e quantitativa dos meios de cultura. Se na preparação destes meios de cultura forem utilizadas matérias de origem animal, deve indicar-se a espécie animal e o tecido em causa.
+
+O processo deve incluir as especificações, informações sobre os testes a efectuar com vista ao controlo da qualidade de todos os lotes de materiais de base e os resultados obtidos num lote relativamente a todos os constituintes utilizados, e deve ser apresentado em conformidade com as disposições que se seguem.

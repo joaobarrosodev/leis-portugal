@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros tomarão todas as medidas adequadas para que a venda a retalho de medicamentos veterinários apenas seja confiada a pessoas expressamente autorizadas a exercer essa actividade pela legislação do Estado-Membro em causa.
 
-2. Todas as pessoas habilitadas nos termos do n.o 1 a vender medicamentos veterinários devem manter uma documentação pormenorizada que inclua, para cada transacção de entrada ou de saída, as seguintes informações:
+2. [**►M1**](http://publications.europa.eu/resource/celex/32004L0028) Todas as pessoas habilitadas por força do n.º 1 a dispensarem medicamentos veterinários devem manter registos pormenorizados sobre os medicamentos veterinários fornecidos mediante receita médico-veterinária, que inclua, para cada transacção de entrada ou de saída, as seguintes informações:**◄**
 
 a) Data;
 
@@ -18,10 +18,6 @@ f) Se for caso disso, nome e endereço do veterinário que receitou os medicamen
 
 Será efectuada, pelo menos uma vez por ano, uma verificação pormenorizada em que as entradas e saídas de medicamentos serão confrontadas com os medicamentos em armazenamento, devendo ser registadas quaisquer discrepâncias.
 
-Estes registos devem estar disponíveis para efeitos de inspecção pelas autoridades competentes durante um período de três anos.
+Estes registos devem estar à disposição das autoridades competentes, para efeitos de inspecção, durante um período de cinco anos.
 
-3. Os Estados-Membros podem limitar o âmbito da obrigação de conservar registos referida no n.o 2. Contudo, essa obrigação continuará a aplicar-se no caso dos medicamentos veterinários destinados a animais produtores de alimentos que só se podem obter através de receita veterinária, ou que exigem um período de espera.
-
-4. Até 1 de Janeiro de 1992, os Estados-Membros devem comunicar à Comissão a lista dos medicamentos veterinários disponíveis que podem ser obtidos sem receita.
-
-Após ter tomado nota da comunicação dos Estados-Membros, a Comissão avaliará se é necessário propor medidas adequadas para a elaboração de uma lista comunitária de tais medicamentos.
+3. Os Estados-Membros podem autorizar no seu território a dispensa de medicamentos veterinários para animais produtores de géneros alimentícios para os quais é exigida uma receita médico-veterinária, por ou sob o controlo de uma pessoa registada para o efeito, que dê garantias em matéria de habilitações, manutenção de registos e apresentação de relatórios, nos termos da legislação nacional. Os Estados-Membros devem notificar à Comissão as disposições pertinentes do seu direito interno. A presente disposição não é aplicável à dispensa de medicamentos veterinários para tratamento oral ou parentérico de infecções bacterianas.

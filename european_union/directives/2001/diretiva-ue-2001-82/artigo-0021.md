@@ -1,7 +1,7 @@
 ###### Artigo 21.º
 
-1. Os Estados-Membros tomarão as medidas adequadas para que o processo de concessão das autorizações de introdução de medicamentos veterinários no mercado esteja concluído no prazo de 210 dias a contar da apresentação de um pedido válido.
+1. Os Estados-Membros tomam as medidas adequadas para assegurar que o procedimento de concessão de autorizações de introdução no mercado de medicamentos veterinários fique concluído no prazo de 210 dias, no máximo, a contar da apresentação de um pedido válido.
 
-2. Caso um Estado-Membro tenha conhecimento de que um pedido de autorização de introdução de um medicamento veterinário no mercado se encontra já em análise noutro Estado-Membro, o primeiro destes Estados-Membros pode decidir suspender a análise pormenorizada do pedido, a fim de aguardar o relatório de avaliação elaborado pelo Estado-Membro da primeira apresentação, em conformidade com o n.o 4 do artigo 25.o
+Os pedidos de autorização de introdução no mercado em dois ou mais Estados-Membros relativamente a um medicamento veterinário devem ser apresentados em conformidade com os artigos 31.º a 43.º
 
-O Estado-Membro em questão comunicará ao outro Estado-Membro e ao requerente a decisão de suspender a análise pormenorizada do pedido em questão. Logo que concluir a análise do pedido e adoptar uma decisão, este Estado-Membro enviará uma cópia do seu relatório de avaliação ao Estado-Membro interessado.
+2. Caso um Estado-Membro tenha conhecimento de que um pedido de autorização de introdução no mercado relativo ao mesmo medicamento veterinário está a ser examinado noutro Estado-Membro, o Estado-Membro em questão deve recusar proceder à avaliação do pedido e deve informar o requerente de que são aplicáveis os artigos 31.º a 43.º

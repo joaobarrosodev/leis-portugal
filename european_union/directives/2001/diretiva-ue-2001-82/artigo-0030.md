@@ -1,17 +1,21 @@
 ###### Artigo 30.º
 
-A autorização de introdução no mercado é recusada quando, após verificação dos documentos e informações enumeradas no artigo 12.o e no n.o 1 do artigo 13.o se comprove:
+A autorização de introdução no mercado será recusada se o processo apresentado às autoridades competentes não cumprir o disposto nos artigos 12.º a 13.º-D e no artigo 15.º
 
-a) Que o medicamento veterinário é nocivo nas condições de utilização indicadas aquando do pedido de autorização; ou
+A autorização será igualmente recusada se, após verificação das informações e dos documentos enumerados no artigo 12.º e no n.º 1 do artigo 13.º, for manifesto que:
 
-b) Que o efeito terapêutico do medicamento veterinário não existe ou não é suficientemente justificado pelo requerente, para a espécie animal que deve ser objecto do tratamento; ou
+a) A relação risco-benefício do medicamento veterinário é, nas condições de utilização indicadas aquando do pedido de autorização, desfavorável; no caso dos pedidos relativos a medicamentos veterinários de utilização zootécnica, são tidos em consideração, particularmente, os benefícios em termos de saúde e de bem-estar dos animais, bem como a segurança para o consumidor; ou
 
-c) Que o medicamento veterinário não tem a composição qualitativa e quantitativa declarada; ou
+b) O medicamento veterinário não possui efeito terapêutico ou o efeito terapêutico do medicamento veterinário está insuficientemente comprovado pelo requerente, para a espécie animal que deve ser objecto do tratamento; ou
 
-d) Que o período de espera indicado pelo requerente não é suficiente para que os géneros alimentícios provenientes do animal tratado não contenham resíduos que possam apresentar perigos para a saúde do consumidor, ou não está suficientemente justificado; ou
+c) O medicamento veterinário não tem a composição qualitativa e quantitativa declarada; ou
 
-e) Que o medicamento veterinário é apresentado para uma utilização proibida por força de outras disposições comunitárias.
+d) O intervalo de segurança indicado pelo requerente não é suficiente para que os géneros alimentícios derivados do animal tratado não contenham resíduos que possam apresentar perigos para a saúde do consumidor, ou não está suficientemente justificado; ou
 
-Todavia, enquanto não existir regulamentação comunitária, as autoridades competentes podem recusar a autorização de um medicamento veterinário, se esta medida for necessária para assegurar a protecção da saúde pública, dos consumidores ou da saúde dos animais.
+e) A rotulagem ou o folheto informativo propostos pelo requerente não estão em conformidade com o disposto na presente directiva; ou
 
-A autorização será igualmente recusada se o processo apresentado às autoridades competentes não estiver conforme com o disposto no artigo 12.o, no n.o 1 do artigo 13.o e no artigo 15.o
+f) O medicamento veterinário é apresentado para uma utilização proibida por força de outras disposições comunitárias.
+
+Todavia, quando existir regulamentação comunitária ainda em vias de adopção, as autoridades competentes podem recusar a autorização de um medicamento veterinário, se esta medida for necessária para assegurar a protecção da saúde pública, dos consumidores ou da saúde dos animais.
+
+O requerente ou o titular da autorização de introdução no mercado é responsável pela exactidão dos documentos e dos dados que apresentar.

@@ -1,13 +1,17 @@
 ###### Artigo 27.º
 
-1. Após a emissão de uma autorização, o titular da autorização de introdução no mercado deve atender aos progressos científicos e técnicos, no que respeita aos métodos de fabrico e controlo constantes do n.o 3, alíneas d) e i), do artigo 12.o, bem como introduzir quaisquer alterações necessárias para que o medicamento possa ser fabricado e controlado através de métodos científicos geralmente aceites.
+1. Após a emissão de uma autorização, o titular da autorização de introdução no mercado deve atender aos progressos científicos e técnicos, no que respeita aos métodos de fabrico e controlo constantes do n.º 3, alíneas d) e i), do artigo 12.º, bem como introduzir quaisquer alterações necessárias para que o medicamento possa ser fabricado e controlado através de métodos científicos geralmente aceites.
 
 Estas alterações devem ser submetidas à aprovação das autoridades competentes dos Estados-Membros interessados.
 
-2. A pedido da autoridade competente, o titular da autorização de introdução no mercado estudará igualmente os métodos de detecção analítica previstos no n.o 3, alínea h), do artigo 12.o, e proporá quaisquer alterações necessárias para ter em conta o progresso científico e técnico.
+2. A autoridade competente pode exigir que o requerente ou o titular de uma autorização de introdução no mercado forneça as substâncias nas quantidades necessárias para realizar os controlos destinados a detectar a presença de resíduos dos medicamentos veterinários em questão.
 
-3. O titular da autorização de introdução no mercado comunicará imediatamente à autoridade competente todos os novos elementos que possam implicar a alteração das informações e documentos a que o artigo 12.o e o n.o 1 do artigo 13.o se referem ou do resumo aprovado das características do produto. Em especial, o titular da autorização de introdução no mercado deve comunicar de imediato à autoridade competente quaisquer proibições ou restrições impostas pela autoridade competente dos países em que o medicamento é comercializado e qualquer reacção adversa grave e inesperada que ocorra nos seres humanos ou nos animais em questão.
+A pedido da autoridade competente, o titular da autorização de introdução no mercado contribui com os seus conhecimentos técnicos para facilitar a aplicação do método analítico de detecção de resíduos dos medicamentos veterinários no laboratório nacional de referência designado por força do disposto na Directiva 96/23/CE do Conselho de 29 de Abril de 1996, relativa às medidas de controlo a aplicar a certas substâncias e aos seus resíduos nos animais vivos e respectivos produtos ([^15^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0015)).
 
-4. Exigir-se-á ao titular da autorização de introdução no mercado que conserve registos de todas as reacções adversas observadas em animais ou em seres humanos. Esses registos devem ser conservados durante, pelo menos, cinco anos e ser colocados à disposição das autoridades competentes a seu pedido.
+3. O titular da autorização da introdução no mercado deve fornecer imediatamente à autoridade competente quaisquer novas informações que possam implicar a modificação das informações ou dos documentos referidos no n.º 3 do artigo 12.º, nos artigos 13.º, 13.º-A, 13.º-B e 14.º ou no Anexo I.
 
-5. O titular da autorização de introdução no mercado comunicará de imediato às autoridades competentes quaisquer propostas de alterações que pretenda introduzir nas informações e documentos referidos no artigo 12.o e no n.o 1 do artigo 13.o, a fim de que possam ser autorizadas.
+Nomeadamente, deve comunicar imediatamente à autoridade competente quaisquer proibições ou restrições impostas pelas autoridades competentes de qualquer país em que o medicamento veterinário seja comercializado e quaisquer outras novas informações que possam influenciar a avaliação dos benefícios e dos riscos do medicamento veterinário em questão.
+
+A fim de se poder avaliar continuamente a relação risco-benefício, a autoridade competente pode, em qualquer altura, pedir ao titular da autorização de introdução no mercado o envio de dados que demonstrem que essa relação se mantém favorável.
+
+5. O titular da autorização de introdução no mercado comunica de imediato às autoridades competentes quaisquer propostas de modificações que pretenda introduzir nas informações e nos documentos referidos nos artigos 12.º a 13.º-D, a fim de que possam ser autorizadas.

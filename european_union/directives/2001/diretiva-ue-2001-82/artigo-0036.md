@@ -1,43 +1,43 @@
 ###### Artigo 36.º
 
-1. Em caso de remissão para o procedimento descrito no presente artigo, o Comité analisará o assunto em questão e emitirá parecer fundamentado no prazo de 90 dias a contar da data em que o assunto lhe foi submetido.
+1. Em caso de remissão para o procedimento previsto no presente artigo, o Comité delibera sobre o assunto em questão e emite parecer fundamentado no prazo de 60 dias a contar da data em que o assunto lhe foi submetido.
 
-Contudo, nos casos submetidos à apreciação do Comité em conformidade com os artigos 34.o e 35.o, o prazo pode ser prorrogado por um período de 90 dias.
+Contudo, nos casos submetidos à apreciação do Comité em conformidade com os artigos 34.º e 35.º, esse prazo pode ser prorrogado pelo Comité por um período suplementar máximo de 90 dias, tendo em conta os pontos de vista dos requerentes ou dos titulares das autorizações de introdução no mercado envolvidos.
 
-Em casos urgentes, e sob proposta do seu presidente, o Comité pode acordar num prazo mais curto.
+Em casos urgentes e sob proposta do seu presidente, o Comité pode fixar um prazo mais curto.
 
-2. Por forma a analisar a questão, o Comité pode nomear relator um dos seus membros. O Comité pode igualmente nomear peritos independentes para consultas relativas a questões específicas. Ao nomear os peritos, o Comité deve definir as suas tarefas e o prazo para a respectiva conclusão.
+2. Para analisar a questão, o Comité nomeia como relator um dos seus membros. O Comité pode igualmente designar peritos independentes para o aconselhar sobre assuntos específicos. Ao designar esses peritos, o Comité define as suas tarefas e fixa o prazo para a respectiva execução.
 
-3. Nos casos previstos nos artigos 33.o e 34.o, o Comité, antes de emitir parecer, facultará ao titular da autorização de introdução no mercado a possibilidade de apresentar explicações orais ou escritas.
+3. Antes de emitir o seu parecer, o Comité deve dar ao requerente ou ao titular da autorização de introdução no mercado a possibilidade de apresentar explicações orais ou escritas em prazo a fixar pelo Comité.
 
-No caso previsto no artigo 35.o, o titular da autorização de introdução do medicamento no mercado pode ser convidado a apresentar explicações, oralmente ou por escrito.
+O parecer do Comité deve ser acompanhado pelo projecto de resumo das características do medicamento, bem como pelos projectos de rotulagem e de folheto informativo.
 
-Sempre que o Comité o considerar oportuno, pode convidar qualquer outra pessoa a prestar-lhe informações relativamente à questão que lhe foi submetida.
+Sempre que o considerar oportuno, o Comité pode convidar qualquer outra pessoa a prestar informações relativamente à questão que lhe foi submetida.
 
-O Comité pode suspender o prazo previsto no n.o 1 por forma a permitir que o titular da autorização de introdução no mercado prepare explicações.
+O Comité pode suspender o prazo previsto no n.º 1, por forma a permitir que o requerente ou o titular da autorização de introdução no mercado prepare as suas explicações.
 
-4. A Agência deve informar de imediato o titular da autorização de introdução no mercado, caso o parecer do Comité seja que:
+4. A Agência informa de imediato o requerente ou o titular da autorização de introdução no mercado quando o Comité for do parecer que:
 
-- o pedido não satisfaz os critérios de autorização,
+— o pedido não satisfaz os critérios de autorização, ou
 
-ou
+— o resumo das características do medicamento, proposto pelo requerente ou pelo titular de autorização de introdução no mercado em conformidade com o artigo 14.º, deve ser alterado, ou
 
-- o resumo das características do produto proposto pelo requerente, em conformidade com o artigo 14.o, deve ser alterado,
+— a autorização deve ser concedida sob certas condições, atendendo às condições consideradas essenciais para a utilização segura e eficaz do medicamento veterinário, incluindo a farmacovigilância, ou
 
-ou
+— a autorização de introdução no mercado deve ser suspensa, alterada ou revogada.
 
-- a autorização deva ser concedida com restrições, atendendo a condições consideradas essenciais para a utilização racional do medicamento veterinário, incluindo a farmacovigilância,
+No prazo de 15 dias a contar da recepção do parecer, o requerente ou o titular da autorização de introdução no mercado pode notificar à Agência, por escrito, a sua intenção de requerer a revisão do parecer. Nesse caso, deve apresentar à Agência a fundamentação pormenorizada do requerimento de revisão no prazo de 60 dias a contar da recepção do parecer.
 
-ou
+No prazo de 60 dias a contar da recepção da fundamentação, o Comité revê o seu parecer em conformidade com o quarto parágrafo do n.º 1 do artigo 62.º do Regulamento (CE) n.º 726/2004. As razões que fundamentam as conclusões são anexadas ao relatório de avaliação referido no n.º 5 do presente artigo.
 
-- a autorização de introdução no mercado deva ser suspensa, alterada ou revogada.
+5. No prazo de 15 dias a contar da sua aprovação, a Agência envia aos Estados-Membros, à Comissão e ao requerente ou ao titular da autorização de introdução no mercado o parecer definitivo do Comité, acompanhado de um relatório descrevendo a avaliação do medicamento veterinário e fundamentando as suas conclusões.
 
-No prazo de 15 dias a contar da recepção do parecer, o titular da autorização pode comunicar por escrito à Agência de que pretende interpor recurso. Neste caso, deve apresentar à Agência a fundamentação pormenorizada do recurso no prazo de 60 dias a contar da data de recepção do parecer. No prazo de 60 dias a contar da recepção da fundamentação do recurso, o Comité deve determinar se o seu parecer deve ou não ser revisto, sendo as conclusões adoptadas sobre o recurso apensas ao relatório de avaliação referido no n.o 5.
+Se o parecer for favorável à concessão ou à manutenção da autorização de introdução no mercado, serão anexados ao parecer os seguintes documentos:
 
-5. No prazo de 30 dias após a sua adopção, a Agência enviará aos Estados-Membros, à Comissão e ao titular da autorização de introdução no mercado o parecer definitivo do Comité, acompanhado de um relatório descrevendo a avaliação do medicamento veterinário e fundamentando as suas conclusões.
+a) O projecto de resumo das características do medicamento, nos termos do artigo 14.º, reflectindo, se necessário, as especificidades do sector veterinário existentes nos diferentes Estados-Membros;
 
-Caso o parecer seja favorável à concessão ou manutenção da autorização de introdução no mercado do medicamento veterinário em questão, serão anexados ao parecer os seguintes documentos:
+b) As eventuais condições a que a autorização esteja sujeita, na acepção do n.º 4;
 
-a) Um projecto de resumo das características do produto, nos termos do artigo 14.o; sempre que necessário, este deve reflectir as especificidades veterinárias existentes nos diferentes Estados-Membros;
+c) A exposição pormenorizada de quaisquer condições ou restrições recomendadas em relação à utilização segura e eficaz do medicamento veterinário; e
 
-b) Se necessário, as condições a que a autorização estiver sujeita nos termos do n.o 4.
+d) A rotulagem e folheto informativo propostos.

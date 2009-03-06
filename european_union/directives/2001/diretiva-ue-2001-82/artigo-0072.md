@@ -2,4 +2,4 @@
 
 1. Os Estados-Membros tomarão todas as medidas necessárias para estimular a comunicação à autoridade competente dos casos de suspeita de reacções adversas dos medicamentos veterinários.
 
-2. Os Estados-Membros podem impor aos clínicos veterinários e a outros profissionais de saúde obrigações especiais no que respeita à comunicação de casos de suspeita de reacções adversas graves ou inesperadas ou de reacções adversas em seres humanos, designadamente se a referida comunicação for uma condição para a autorização de introdução no mercado.
+2. Os Estados-Membros podem impor obrigações específicas aos médicos veterinários e a outros profissionais de saúde, no que respeita à comunicação de suspeitas de reacções adversas graves ou inesperadas e de reacções adversas nos seres humanos.

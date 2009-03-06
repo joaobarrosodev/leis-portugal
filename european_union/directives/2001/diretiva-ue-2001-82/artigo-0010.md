@@ -1,23 +1,19 @@
 ###### Artigo 10.º
 
-1. Caso não exista nenhum medicamento permitido para uma doença e para evitar um sofrimento inaceitável aos animais, os Estados-Membros podem excepcionalmente permitir que seja ministrado por um veterinário, ou sob a sua responsabilidade pessoal directa, a um ou a um pequeno número de animais de uma determinada exploração agrícola:
+1. Os Estados-Membros tomam as medidas necessárias para assegurar que, a título excepcional, caso não exista num Estado-Membro nenhum medicamento veterinário autorizado para uma doença que afecte uma espécie não produtora de géneros alimentícios, o veterinário responsável possa, sob a sua responsabilidade pessoal directa e nomeadamente para evitar um sofrimento inaceitável, tratar o animal em questão com:
 
-a) Um medicamento veterinário autorizado no Estado-Membro em causa, por força da presente directiva ou do Regulamento (CEE) n.o 2309/93, para utilização noutras espécies animais, ou para outras doenças na mesma espécie;
+a) Um medicamento veterinário autorizado no Estado-Membro em causa, por força da presente directiva ou do Regulamento (CE) n.º 726/2004, para utilização noutras espécies animais, ou para outras doenças na mesma espécie; ou
 
-ou
+b) Se não existir o medicamento referido na alínea a):
 
-b) Se não existir o medicamento referido na alínea a), um medicamento autorizado para utilização em seres humanos no Estado-Membro em causa, por força da Directiva 2001/ 83/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano(12), ou do Regulamento (CEE) n.o 2309/93;
+i) quer um medicamento autorizado para uso humano no Estado-Membro em causa, por força da Directiva 2001/83/CE do Parlamento Europeu e do Conselho ou do Regulamento (CE) n.º 726/2004,
 
-ou
+ii) quer, em conformidade com medidas nacionais específicas, um medicamento veterinário autorizado noutro Estado-Membro em virtude da presente directiva para a mesma ou outra espécie, para a doença em questão ou para uma doença diferente; ou
 
 c) Se não existir o medicamento referido na alínea b), e dentro dos limites resultantes da legislação do Estado-Membro interessado, um medicamento veterinário preparado extemporaneamente segundo receita veterinária por uma pessoa para tal autorizada pela legislação nacional.
 
-Para efeitos do primeiro parágrafo, a expressão "a um ou a um pequeno número de animais de uma determinada exploração agrícola", abrange igualmente os animais de companhia e deve ser objecto de interpretação lata no que respeita à espécie de animais menores ou exóticos não produtores de alimentos.
+O médico veterinário pode administrar ele próprio o medicamento ou permitir que outra pessoa o faça sob a responsabilidade do médico veterinário.
 
-2. O disposto no n.o 1 aplica-se no caso de animais produtores de alimentos, desde que tal medicamento apenas contenha substâncias existentes num medicamento veterinário autorizado no Estado-Membro em causa para tais animais, e que o veterinário responsável estabeleça um período de espera adequado para os animais produtores de alimentos.
+2. Em derrogação do artigo 11.º, o disposto no n.º 1 do presente artigo aplica-se igualmente ao tratamento de equídeos, por um veterinário, desde que o referido animal tenha sido declarado, por força das Decisões 93/623/CEE e 2000/68/CE da Comissão, como não destinado à produção de géneros alimentícios.
 
-A menos que o medicamento utilizado indique um período de espera para as espécies em causa, o período de espera especificado não pode ser inferior a:
-
->POSIÇÃO NUMA TABELA>
-
-No caso de um medicamento homeopático veterinário cujo conteúdo em substância activa se encontre presente numa concentração igual ou menor a uma parte por milhão, o período de espera referido no primeiro ou no segundo parágrafo será nulo.
+3. Em derrogação do artigo 11.º e nos termos do n.º 2 do artigo 89.º, a Comissão estabelece uma lista de substâncias indispensáveis para o tratamento de equídeos e cujo intervalo de segurança é, pelo menos, de seis meses, de acordo com o mecanismo de controlo previsto nas Decisões 93/623/CEE e 2000/68/CE da Comissão.

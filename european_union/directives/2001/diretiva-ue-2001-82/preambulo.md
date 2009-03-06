@@ -1,24 +1,18 @@
-**Directiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários** *Jornal Oficial nº L 311 de 28/11/2001 p. 0001 - 0066*
-
-Directiva 2001/82/CE do Parlamento Europeu e do Conselho
-
 de 6 de Novembro de 2001
 
 que estabelece um código comunitário relativo aos medicamentos veterinários
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 95.º,
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social(1),
+Tendo em conta o parecer do Comité Económico e Social ([^1^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.o do Tratado(2),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 81/851/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-Membros respeitantes aos medicamentos veterinários(3), a Directiva 81/852/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-Membros respeitantes às normas e protocolos analíticos, tóxico-farmacológicos e clínicos em matéria de ensaios de medicamentos veterinários(4), a Directiva 90/677/CEE do Conselho, de 13 de Dezembro de 1990, que alarga o âmbito de aplicação da Directiva 81/851/CEE, relativa à aproximação das legislações dos Estados-Membros respeitantes aos medicamentos veterinários e que estabelece normas adicionais para medicamentos imunológicos veterinários(5), a Directiva 92/74/CEE do Conselho, de 22 de Setembro de 1992, que alarga o âmbito de aplicação da Directiva 81/851/CEE, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes aos medicamentos veterinários e que estabelece disposições complementares para os medicamentos homeopáticos veterinários(6), foram por diversas vezes alteradas de modo substancial. É conveniente, por uma questão de lógica e clareza, proceder à codificação das referidas directivas num único texto.
+(1) A Directiva 81/851/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-Membros respeitantes aos medicamentos veterinários ([^3^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0003)), a Directiva 81/852/CEE do Conselho, de 28 de Setembro de 1981, relativa à aproximação das legislações dos Estados-Membros respeitantes às normas e protocolos analíticos, tóxico-farmacológicos e clínicos em matéria de ensaios de medicamentos veterinários ([^4^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0004)), a Directiva 90/677/CEE do Conselho, de 13 de Dezembro de 1990, que alarga o âmbito de aplicação da Directiva 81/851/CEE, relativa à aproximação das legislações dos Estados-Membros respeitantes aos medicamentos veterinários e que estabelece normas adicionais para medicamentos imunológicos veterinários ([^5^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0005)), a Directiva 92/74/CEE do Conselho, de 22 de Setembro de 1992, que alarga o âmbito de aplicação da Directiva 81/851/CEE, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes aos medicamentos veterinários e que estabelece disposições complementares para os medicamentos homeopáticos veterinários ([^6^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0006)), foram por diversas vezes alteradas de modo substancial. É conveniente, por uma questão de lógica e clareza, proceder à codificação das referidas directivas num único texto.
 
 (2) Qualquer regulamentação em matéria de produção e de distribuição dos medicamentos veterinários deve ter como objectivo principal a protecção da saúde pública.
 
@@ -30,9 +24,9 @@ Considerando o seguinte:
 
 (6) Do ponto de vista da saúde publica e da livre circulação dos medicamentos veterinários, é necessário que as autoridades competentes disponham de todas as informações úteis relativas a medicamentos veterinários autorizados sob forma de resumos aprovados das características dos produtos.
 
-(7) Excepto no que respeita aos medicamentos sujeitos ao processo comunitário centralizado de autorização previsto no Regulamento (CEE) n.o 2309/93 do Conselho, de 22 de Julho de 1993, que estabelece procedimentos comunitários de autorização e fiscalização dos medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos(7), a autorização de introdução de um medicamento veterinário no mercado dada pela autoridade competente de um Estado-Membro deve ser reconhecida pelas autoridades competentes dos restantes Estados-Membros, a menos que haja fortes indícios para pressupor que a autorização do medicamento veterinário em questão pode constituir um risco para a saúde humana ou animal, ou para o ambiente. Em caso de divergência entre os Estados-Membros relativamente à eficácia, qualidade ou segurança de um medicamento, deve ser realizada a nível comunitário, uma análise científica da questão que resulte numa decisão inequívoca nessa matéria e vinculativa dos Estados-Membros em questão. A referida decisão deve ser adoptada na sequência de um procedimento rápido que assegure a cooperação estreita entre a Comissão e os Estados-Membros.
+(7) Excepto no que respeita aos medicamentos sujeitos ao processo comunitário centralizado de autorização previsto no Regulamento (CEE) n.º 2309/93 do Conselho, de 22 de Julho de 1993, que estabelece procedimentos comunitários de autorização e fiscalização dos medicamentos de uso humano e veterinário e institui uma Agência Europeia de Avaliação dos Medicamentos ([^7^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0007)), a autorização de introdução de um medicamento veterinário no mercado dada pela autoridade competente de um Estado-Membro deve ser reconhecida pelas autoridades competentes dos restantes Estados-Membros, a menos que haja fortes indícios para pressupor que a autorização do medicamento veterinário em questão pode constituir um risco para a saúde humana ou animal, ou para o ambiente. Em caso de divergência entre os Estados-Membros relativamente à eficácia, qualidade ou segurança de um medicamento, deve ser realizada a nível comunitário, uma análise científica da questão que resulte numa decisão inequívoca nessa matéria e vinculativa dos Estados-Membros em questão. A referida decisão deve ser adoptada na sequência de um procedimento rápido que assegure a cooperação estreita entre a Comissão e os Estados-Membros.
 
-(8) Para este fim, é conveniente criar o Comité dos Medicamentos Veterinários no âmbito da Agência Europeia de Avaliação dos Medicamentos, instituída pelo referido Regulamento (CEE) n.o 2309/93.
+(8) Para este fim, é conveniente criar o Comité dos Medicamentos Veterinários no âmbito da Agência Europeia de Avaliação dos Medicamentos, instituída pelo referido Regulamento (CEE) n.º 2309/93.
 
 (9) A presente directiva apenas constitui uma fase na realização do objectivo da livre circulação dos medicamentos veterinários. Para este efeito serão necessárias novas medidas, tendo em conta a experiência adquirida, nomeadamente no seio do Comité dos Medicamentos Veterinários, a fim de eliminar os obstáculos à livre circulação que ainda subsistem.
 
@@ -86,9 +80,9 @@ Considerando o seguinte:
 
 (34) É também necessário que os titulares de autorizações de introdução no mercado assumam a responsabilidade de uma farmacovigilância contínua, centrada sobre a prevenção, no que respeita aos medicamentos veterinários que introduzam no mercado.
 
-(35) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(8).
+(35) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^8^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0008)).
 
-(36) A fim de aumentar a protecção da saúde pública, importa especificar que os alimentos para consumo humano não podem provir de animais utilizados em ensaios clínicos de medicamentos veterinários a menos que tenha sido fixado um limite máximo de resíduos do medicamento veterinário em questão, em conformidade com o disposto no Regulamento (CEE) n.o 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal(9).
+(36) A fim de aumentar a protecção da saúde pública, importa especificar que os alimentos para consumo humano não podem provir de animais utilizados em ensaios clínicos de medicamentos veterinários a menos que tenha sido fixado um limite máximo de resíduos do medicamento veterinário em questão, em conformidade com o disposto no Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal ([^9^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0009)).
 
 (37) Deve ser conferida à Comissão competência para adoptar quaisquer modificações ao anexo I necessárias à sua adaptação ao progresso científico e técnico.
 

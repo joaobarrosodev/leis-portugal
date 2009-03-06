@@ -1,7 +1,11 @@
 ###### Artigo 34.º
 
-Caso tenham sido apresentados vários pedidos de autorização de introdução no mercado de um dado medicamento veterinário, em conformidade com o artigo 12.o, com o n.o 1 do artigo 13.o e com o artigo 14.o, e os Estados-Membros tenham adoptado decisões divergentes relativamente à sua autorização ou à sua suspensão ou revogação, os Estados-Membros, a Comissão ou o titular da autorização de introdução no mercado podem submeter a questão ao Comité, a fim de que se aplique o processo constante do artigo 36.o
+1. Caso tenham sido apresentados dois ou mais pedidos de autorização de introdução no mercado para um dado medicamento veterinário, em conformidade com os artigos 12.º a 14.º, e os Estados-Membros tenham tomado decisões divergentes relativamente à sua autorização, suspensão ou revogação, um Estado-Membro, a Comissão ou o titular da autorização de introdução no mercado podem submeter a questão ao Comité dos Medicamentos para Uso Veterinário, a seguir designado «Comité», para que se aplique o procedimento previsto nos artigos 36.º, 37.º e 38.º
 
-O Estado-Membro interessado, o titular da autorização de introdução no mercado ou a Comissão devem definir claramente a questão submetida à consideração do Comité e, se necessário, devem informar o titular da autorização de introdução no mercado.
+2. Para promover a harmonização dos medicamentos veterinários autorizados na Comunidade e reforçar a eficácia das disposições referidas nos artigos 10.º e 11.º, os Estados-Membros devem enviar ao grupo de coordenação, até 30 de Abril de 2005, uma lista de medicamentos veterinários relativamente aos quais devem ser elaborados resumos das características do medicamento harmonizados.
 
-Os Estados-Membros e o titular da autorização de introdução no mercado enviarão ao Comité todas as informações disponíveis sobre o assunto em questão.
+O grupo de coordenação aprova uma lista de medicamentos, com base em propostas dos Estados-Membros, que comunica à Comissão.
+
+Os medicamentos que figurarem na referida lista são submetidos ao disposto no n.º 1, de acordo com o calendário estabelecido em cooperação com a Agência.
+
+A Comissão, em colaboração com a Agência e tendo em conta os pontos de vista das partes interessadas, aprova a lista final e o calendário.

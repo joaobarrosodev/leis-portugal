@@ -1,12 +1,12 @@
 ###### Artigo 70.º
 
-Em derrogação do disposto nos artigos 9.o e 67.o, os Estados-Membros devem garantir que os veterinários que prestem serviços noutro Estado-Membro possam transportar consigo pequenas quantidades que não ultrapassem as necessidades quotidianas e ministrar a animais medicamentos veterinários pré-fabricados, que não sejam medicamentos veterinários imunológicos, cujo emprego não seja autorizado no Estado-Membro em que são prestados esses serviços (Estado-Membro de acolhimento), desde que sejam satisfeitas as seguintes condições:
+Em derrogação do disposto no artigo 9.º e sem prejuízo do disposto no artigo 67.º, os Estados-Membros devem garantir que os médicos veterinários que prestem serviços noutro Estado-Membro possam transportar consigo pequenas quantidades, que não ultrapassem as necessidades quotidianas, de medicamentos veterinários para administrar a animais, à excepção de medicamentos veterinários imunológicos cuja utilização não seja autorizada no Estado-Membro em que são prestados esses serviços (em seguida denominado «Estado-Membro de acolhimento»), desde que sejam satisfeitas as seguintes condições:
 
-a) As autoridades competentes do Estado-Membro em que o veterinário está estabelecido terem concedido a autorização de introdução no mercado prevista nos artigos 5.o, 7.o e 8.o;
+a) As autoridades competentes do Estado-Membro em que o veterinário está estabelecido terem concedido a autorização de introdução no mercado prevista nos artigos 5.º, 7.º e 8.º;
 
 b) Os medicamentos veterinários serem transportados pelo veterinário na embalagem de origem do fabricante;
 
-c) No caso de medicamentos veterinários a ministrar a animais produtores de alimentos, terem a mesma composição qualitativa e quantitativa, em termos de substâncias activas, que os medicamentos autorizados no Estado-Membro de acolhimento nos termos dos artigos 5.o, 7.o e 8.o;
+c) No caso de medicamentos veterinários a ministrar a animais produtores de alimentos, terem a mesma composição qualitativa e quantitativa, em termos de substâncias activas, que os medicamentos autorizados no Estado-Membro de acolhimento nos termos dos artigos 5.º, 7.º e 8.º;
 
 d) O veterinário que preste serviços noutro Estado-Membro de acolhimento se tenha familiarizado com as boas práticas veterinárias aplicadas nesse Estado-Membro. Deve certificar-se de que é respeitado o período de espera referido na literatura do medicamento veterinário, excepto se houver razões para acreditar que não tem conhecimento de que, para respeitar as referidas boas práticas veterinárias, deveria ser especificado um período de espera mais dilatado;
 

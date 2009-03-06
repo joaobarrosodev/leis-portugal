@@ -1,0 +1,3 @@
+### 7. Testes de esterilidade e pureza
+
+Efectuar-se-ão testes adequados para demonstrar a ausência de contaminação por agentes estranhos ou outras substâncias, consoante a natureza do medicamento veterinário imunológico, o método e as condições de fabrico. Se forem efectuados por rotina menos testes do que os previstos na monografia pertinente da *Farmacopeia Europeia*, os testes realizados serão fundamentais para comprovar a conformidade com a monografia. Deve ser fornecida prova de que o medicamento veterinário imunológico cumpriria os requisitos se fosse submetido a todos os testes previstos na monografia.

@@ -1,51 +1,63 @@
 ###### Artigo 14.º
 
-O resumo das características do produto deve incluir as seguintes informações:
+O resumo das características do medicamento deve incluir, pela ordem que se segue, as seguintes informações:
 
-1) Denominação do medicamento veterinário.
+1) Nome do medicamento veterinário, seguido da dosagem e da forma farmacêutica.
 
-2) Composição qualitativa e quantitativa das substâncias activas e dos componentes do excipiente cujo conhecimento seja essencial à administração adequada do medicamento. Devem ser empregues as denominações comuns internacionais recomendadas pela Organização Mundial de Saúde, quando existam, ou, caso contrário, a denominação vulgar ou a denominação química.
+2) Composição qualitativa e quantitativa em substâncias activas e em componentes do excipiente cujo conhecimento é essencial para uma correcta administração do medicamento. Serão utilizadas as habituais denominações comuns ou denominações químicas.
 
 3) Forma farmacêutica.
 
-4) Propriedades farmacológicas e, se tal informação for útil para fins terapêuticos, características farmacocinéticas.
+4) Informações clínicas:
 
-5) Características clínicas:
+4.1. Espécies-alvo;
 
-5.1. Espécies a que se dirige.
+4.2. Indicações de utilização, especificando as espécies-alvo;
 
-5.2. Indicações de utilização, especificando as espécies a que se dirige.
+4.3. Contra-indicações;
 
-5.3. Contra-indicações.
+4.4. Advertências especiais para cada uma das espécies-alvo;
 
-5.4. Reacções adversas (frequência e gravidade).
+4.5. Precauções especiais de utilização, incluindo precauções especiais que devam ser tomadas pela pessoa que administra o medicamento aos animais;
 
-5.5. Medidas de precaução especiais aquando da utilização.
+4.6. Reacções adversas (frequência e gravidade);
 
-5.6. Emprego durante a gravidez e a lactação.
+4.7. Utilização durante a gestação, a lactação e a postura de ovos;
 
-5.7. Interacções medicamentosas e outras formas de interacção.
+4.8. Interacções medicamentosas e outras formas de interacção;
 
-5.8. Posologia e modo de administração.
+4.9. Posologia e via de administração;
 
-5.9. Dose excessiva (sintomas, medidas urgentes, antídotos) (se necessário).
+4.10. Sobredosagem (sintomas, medidas de emergência, antídotos), se necessário;
 
-5.10. Advertências especiais para cada uma das espécies a que se dirige.
+4.11. Intervalo de segurança para os diferentes géneros alimentícios, incluindo aqueles cujo intervalo de segurança seja zero.
 
-5.11. Períodos de espera.
+5) Propriedades farmacológicas:
 
-5.12. Precauções especiais de segurança a adoptar pela pessoa que ministra o medicamento a animais.
+5.1. Propriedades farmacodinâmicas;
 
-6) Características farmacêuticas:
+5.2. Propriedades farmacocinéticas.
 
-6.1. Incompatibilidades principais.
+6) Informações farmacêuticas:
 
-6.2. Prazo de validade, se for caso disso, após reconstituição do medicamento ou após o recipiente ter sido aberto pela primeira vez.
+6.1. Lista de excipientes;
 
-6.3. Precauções especiais de conservação.
+6.2. Incompatibilidades graves;
 
-6.4. Natureza e conteúdo do recipiente.
+6.3. Prazo de validade, se necessário após reconstituição do medicamento ou quando o acondicionamento primário é aberto pela primeira vez;
 
-6.5. Precauções especiais relativas à eliminação de um medicamento não utilizado ou dos seus resíduos, caso existam.
+6.4. Precauções especiais de conservação;
 
-7) Nome ou denominação social e domicílio ou sede social do titular da autorização de introdução no mercado.
+6.5. Natureza e composição do acondicionamento primário;
+
+6.6. Precauções especiais para a eliminação de medicamentos veterinários não utilizados ou de resíduos derivados da utilização desses medicamentos, caso existam.
+
+7) Titular da autorização de introdução no mercado.
+
+8) Número ou números da autorização de introdução no mercado.
+
+9) Data da primeira autorização ou data de renovação da autorização.
+
+10) Data de revisão do texto.
+
+Para obter uma autorização ao abrigo do artigo 13.º, não é necessário incluir as partes do resumo das características do medicamento de referência que se referem às indicações ou à dosagem que estavam abrangidas pelo direito das patentes na altura da comercialização do medicamento genérico.

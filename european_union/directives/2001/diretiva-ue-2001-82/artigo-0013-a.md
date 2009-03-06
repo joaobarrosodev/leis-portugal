@@ -1,0 +1,7 @@
+###### Artigo 13.º-A
+
+1. Em derrogação do artigo 12.º, n.º 3, primeiro parágrafo, alínea j) e sem prejuízo das leis relativas à protecção da propriedade industrial e comercial, o requerente não é obrigado a fornecer os resultados de ensaios de segurança e de resíduos, nem de ensaios pré-clínicos ou clínicos, se puder demonstrar que as substâncias activas do medicamento veterinário têm tido um uso veterinário bem estabelecido na Comunidade desde há, pelo menos, 10 anos, com eficácia reconhecida e um nível de segurança aceitável nos termos das condições previstas no Anexo I. Neste caso, o requerente deve fornecer a bibliografia científica adequada.
+
+2. O relatório de avaliação publicado pela Agência, no seguimento da avaliação de um pedido de estabelecimento de limites máximos de resíduos, por força do Regulamento (CEE) n.º 2377/90 pode ser utilizado apropriadamente como bibliografia científica, nomeadamente para os resultados dos ensaios de segurança.
+
+3. No caso de um requerente recorrer à bibliografia científica com o objectivo de obter uma autorização para uma espécie destinada à produção de alimentos, e apresentar para o mesmo medicamento, com o objectivo de obter uma autorização para uma outra espécie destinada à produção de alimentos, novos estudos de resíduos por força do Regulamento (CEE) n.º 2377/90, bem como novos ensaios clínicos, não é permitido a terceiros o recurso a estes estudos e ensaios, no âmbito do artigo 13.º, durante um período de três anos após a concessão da autorização para a qual os mesmos foram efectuados.

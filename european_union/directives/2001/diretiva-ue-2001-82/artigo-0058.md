@@ -1,35 +1,37 @@
 ###### Artigo 58.º
 
-1. Os recipientes e as embalagens externas dos medicamentos veterinários devem indicar em caracteres legíveis, as seguintes informações, em conformidade com as informações e documentos fornecidos por força do artigo 12.o e do n.o 1 do artigo 13.o e aprovados pelas autoridades competentes:
+1. [**►M1**](http://publications.europa.eu/resource/celex/32004L0028) Excepto no caso dos medicamentos referidos no n.º 1 do artigo 17.º, os acondicionamentos primários e as embalagens exteriores dos medicamentos veterinários devem ser aprovados pela autoridade competente. Devem indicar, em caracteres legíveis, as seguintes informações, em conformidade com as informações e os documentos fornecidos por força dos artigos 12.º a 13.º-D e com o resumo das características do medicamento:**◄**
 
-a) Nome do medicamento, que pode ser uma denominação comercial ou uma denominação vulgar acompanhada de uma marca ou do nome do fabricante, ou uma denominação científica ou fórmula acompanhada de uma marca ou do nome do fabricante.
+a) Nome do medicamento, seguido das suas dosagem e forma farmacêutica. A denominação comum deve ser incluída se o medicamento contiver apenas uma substância activa e o seu nome for um nome de fantasia;
 
-Quando o nome específico de um medicamento que contenha apenas uma substância activa for uma denominação comercial, essa denominação deve fazer-se acompanhar, em caracteres legíveis, da denominação comum internacional recomendada pela Organização Mundial de Saúde, quando exista, ou, na sua falta, pela denominação comum usual;
-
-b) A composição das substâncias activas, expressa qualitativa e quantitativamente por dose unitária ou de acordo com a forma de administração para um dado volume ou peso, que utilize as denominações comuns internacionais recomendadas pela Organização Mundial de Saúde, quando as haja, ou, caso contrário, as denominações comuns usuais;
+b) Composição das substâncias activas, expressa qualitativa e quantitativamente por dose unitária ou de acordo com a forma de administração para um dado volume ou peso, utilizando as denominações comuns;
 
 c) O número do lote de fabrico;
 
 d) O número da autorização de introdução no mercado;
 
-e) O nome ou firma e o domicílio ou a sede social do titular da autorização de introdução no mercado e, se for caso disso, do fabricante;
+e) Nome ou firma e o domicílio ou sede social do titular da autorização de introdução no mercado e, se for caso disso, do representante designado pelo titular;
 
-f) As espécies animais a que se destina o medicamento veterinário, o modo e a via de administração;
+f) As espécies animais a que se destina o medicamento veterinário; o modo e, se necessário, a via de administração. É previsto um espaço para indicar a posologia prescrita;
 
-g) O período de espera, mesmo que seja nulo, quando se trate de medicamentos veterinários ministrados a animais produtores de alimentos;
+g) Intervalo de segurança dos medicamentos veterinários para as espécies produtoras de géneros alimentícios, para todas as espécies em causa e para os diferentes géneros alimentícios afectados (carne e vísceras, ovos, leite e mel), incluindo os produtos cujo intervalo de segurança seja zero;
 
 h) Prazo de validade, explicitamente indicado;
 
 i) As precauções especiais de conservação, se necessário;
 
-j) Se for caso disso, precauções especiais na eliminação do produto não utilizado ou dos seus resíduos.
+j) Precauções específicas de eliminação dos medicamentos não utilizados ou de resíduos de medicamentos veterinários, consoante o caso, bem como uma referência a todo o sistema de recolha adequado existente;
 
-k) As informações impostas por força do n.o 1 do artigo 26.o se necessário;
+k) As informações impostas por força do n.º 1 do artigo 26.º se necessário;
 
-l) A indicação "para uso veterinário".
+l) Indicação «para uso veterinário» ou, quando aplicável, no caso dos medicamentos referidos no artigo 67.º, a indicação «para uso veterinário — medicamento sujeito a receita médico-veterinária».
 
 2. A forma farmacêutica e o conteúdo em peso, em volume ou em doses unitárias só podem ser indicados nas embalagens externas.
 
-3. No que se refere à composição qualitativa e quantitativa em substâncias activas dos medicamentos veterinários, as disposições da parte 1, secção A, do anexo I são aplicáveis às indicações previstas na alínea b) do n.o 1.
+3. No que se refere à composição qualitativa e quantitativa em substâncias activas dos medicamentos veterinários, as disposições da parte 1, secção A, do anexo I são aplicáveis às indicações previstas na alínea b) do n.º 1.
 
-4. As informações previstas nas alíneas f) a l) do n.o 1 devem ser redigidas, na embalagem externa e no recipiente dos medicamentos, na ou nas línguas do país de introdução no mercado.
+4. As informações previstas nas alíneas f) a l) do n.º 1 devem ser redigidas, na embalagem externa e no recipiente dos medicamentos, na ou nas línguas do país de introdução no mercado.
+
+5. No caso dos medicamentos que tenham obtido uma autorização de introdução no mercado por força do Regulamento (CE) n.º 726/2004, os Estados-Membros podem autorizar ou exigir que a embalagem exterior contenha informações suplementares relativas à dispensa, posse, venda ou eventuais medidas de precaução necessárias, desde que as referidas informações não sejam contrárias ao direito comunitário nem aos termos da autorização de introdução no mercado e que não sejam de carácter promocional.
+
+As informações suplementares mencionadas devem figurar num dístico de forma quadrada com barra a azul, para que se destaquem claramente das informações referidas no n.º 1.
