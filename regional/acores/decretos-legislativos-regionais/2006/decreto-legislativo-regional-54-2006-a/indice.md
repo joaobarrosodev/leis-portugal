@@ -102,9 +102,13 @@
 
 [Artigo 36.º — Subvenção mensal](artigo-0036.md)
 
+[Artigo 36.º-A — Apoio logístico](artigo-0036-a.md)
+
 [Artigo 37.º — Gabinetes dos grupos e representações parlamentares](artigo-0037.md)
 
 [Artigo 38.º — Apoio aos deputados independentes](artigo-0038.md)
+
+[Artigo 38.º-A — Jornadas parlamentares](artigo-0038-a.md)
 
 [Artigo 39.º — Regime do pessoal dos gabinetes parlamentares](artigo-0039.md)
 
@@ -157,5 +161,7 @@
 [Artigo 58.º — Norma revogatória](artigo-0058.md)
 
 [Artigo 59.º — Entrada em vigor](artigo-0059.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Quadro de pessoal a que se refere o artigo 55.º](anexo/anexo.md)

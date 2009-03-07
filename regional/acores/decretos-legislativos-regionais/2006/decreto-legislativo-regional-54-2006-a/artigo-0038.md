@@ -4,4 +4,6 @@
 
 2 - Os deputados independentes têm direito ao reembolso das despesas de assessoria, contactos com os eleitores e outras actividades inerentes ao cumprimento dos respectivos mandatos.
 
-3 - O reembolso previsto no número anterior não pode exceder o montante máximo anual correspondente a 12 salários mínimos nacionais em vigor nos Açores.
+3 - O reembolso previsto no número anterior não pode exceder, por sessão legislativa, o montante correspondente a 10 retribuições mínimas mensais garantidas em vigor na Região.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 3/2009/A - Diário da República n.º 46/2009, Série I de 2009-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2009-604800), em vigor a partir de 2009-03-07

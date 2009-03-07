@@ -11,3 +11,5 @@ Procede-se, também, à adaptação do quadro de pessoal que se traduz, para al�
 Assim:
 
 A Assembleia Legislativa da Região Autónoma dos Açores, nos termos da alínea a) do n.º 1 do artigo 227.º, conjugada com o n.º 4 do artigo 112.º, da Constituição da República Portuguesa e das alíneas n) do artigo 8.º e c) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, decreta o seguinte:
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 3/2009/A - Diário da República n.º 46/2009, Série I de 2009-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2009-604800), em vigor a partir de 2009-03-07

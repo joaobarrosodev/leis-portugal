@@ -2,24 +2,20 @@
 
 1 - Os grupos e representações parlamentares dispõem de gabinetes constituídos por pessoal da sua livre escolha e nomeação, nos seguintes termos:
 
-a) Representação parlamentar:
+a) Representação parlamentar, um secretário;
 
-i) Um adjunto, um secretário e um auxiliar de secretário;
+b) Grupo parlamentar até três deputados, um secretário e um auxiliar de secretário;
 
-b) Grupo parlamentar até 16 deputados, inclusive:
+c) Grupo parlamentar com mais de 3 e até 16 deputados, um adjunto, um secretário e dois auxiliares de secretário;
 
-i) Dois adjuntos, um secretário e dois auxiliares de secretário;
+d) Grupo parlamentar com mais de 16 e até 28 deputados, dois adjuntos, um secretário e três auxiliares de secretário;
 
-c) Grupo parlamentar com mais de 16 e até 26 deputados, inclusive:
-
-i) Três adjuntos, um secretário e três auxiliares de secretário;
-
-d) Grupo parlamentar com mais de 26 deputados;
-
-i) Três adjuntos, um secretário e quatro auxiliares de secretário.
+e) Grupo parlamentar com mais de 28 deputados, dois adjuntos, um secretário e quatro auxiliares de secretário.
 
 2 - Podem também os grupos ou representações parlamentares propor à Mesa a contratação, em cada círculo pelo qual tenham deputados eleitos, de auxiliares de secretário, na base de sessenta horas por cada deputado, até ao limite de quatrocentas e vinte horas mensais.
 
-3 - Os partidos representados na Assembleia Legislativa podem ainda fazer deslocar ou contratar, para apoio aos trabalhos parlamentares, mais um ou dois auxiliares de secretário, pelo prazo de duas semanas, coincidindo uma delas com o período legislativo, consoante tenham, respectivamente, até 16 ou mais de 16 deputados.
+3 - (Eliminado).
 
 4 - Os grupos e representações parlamentares têm o direito de assegurar a substituição temporária dos secretários e auxiliares de secretário durante o período de gozo da licença de maternidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 3/2009/A - Diário da República n.º 46/2009, Série I de 2009-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2009-604800), em vigor a partir de 2009-03-07
