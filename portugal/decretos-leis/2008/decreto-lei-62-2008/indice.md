@@ -44,6 +44,30 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
+[Anexo I — Lista de monómeros e outras substâncias iniciadoras que podem ser usados no fabrico de materiais e objectos de matéria plástica](anexo-i/anexo.md)
+
+[SECÇÃO B — Lista de monómeros e outras substâncias iniciadoras que podem continuar a ser usados enquanto se aguarda decisão sobre a sua inclusão no secção A](anexo-i/seccao-b.md)
+
+[SECÇÃO A — Lista de monómeros e de outras substâncias iniciadoras autorizadas](anexo-i/seccao-a.md)
+
+[Anexo II — Lista incompleta dos aditivos que podem ser utilizados no fabrico de materiais e objectos de matéria plástica quando destinados a entrar em contacto com géneros alimentícios](anexo-ii/anexo.md)
+
+[SECÇÃO A — Lista incompleta dos aditivos totalmente harmonizados a nível comunitário](anexo-ii/seccao-a.md)
+
+[SECÇÃO B — Lista incompleta de aditivos referidos no n.º 2 do artigo 5.º](anexo-ii/seccao-b.md)
+
+[Anexo III — Produtos obtidos por fermentação bacteriana](anexo-iii/anexo.md)
+
+## Anexo IV — Especificações
+
+[Parte A — Especificações gerais](anexo-iv/parte-a.md)
+
+[Parte B — Outras especificações](anexo-iv/parte-b.md)
+
+[Anexo V — Notas relativas à coluna «Restrições e ou especificações»](anexo-v/anexo.md)
+
 ## Anexo VI — Regras básicas dos ensaios de migração global e específica
 
 [Capítulo I — Migração para os géneros alimentícios](anexo-vi/capitulo-i.md)
@@ -52,7 +76,19 @@
 
 [Capítulo III — Regras básicas dos ensaios de migração global e específica](anexo-vi/capitulo-iii.md)
 
+[SECÇÃO 1 — Simuladores de géneros alimentícios](anexo-vi/seccao-1.md)
+
+[SECÇÃO 2 — Condições de realização dos ensaios de migração (tempos e temperaturas)](anexo-vi/seccao-2.md)
+
+[SECÇÃO 3 — Ensaios gordos substitutivos para a migração global e específica](anexo-vi/seccao-3.md)
+
+[SECÇÃO 4 — Ensaios gordos alternativos da migração global e específica](anexo-vi/seccao-4.md)
+
 ## Anexo VII — Disposições adicionais aplicáveis para verificação do cumprimento dos limites de migração
+
+[SECÇÃO 1 — Disposições gerais](anexo-vii/seccao-1.md)
+
+[SECÇÃO 2 — Disposições especiais relativas à migração global](anexo-vii/seccao-2.md)
 
 [Anexo VIII — Lista dos simuladores](anexo-viii/anexo.md)
 
