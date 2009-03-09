@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-09-16 | Decreto-Lei n.º 310/2007 |
 | 2007-10-14 | Decreto-Lei n.º 330/2007 |
 | 2008-07-28 | Lei n.º 34/2008 |
+| 2009-03-09 | Decreto-Lei n.º 59/2009 |
