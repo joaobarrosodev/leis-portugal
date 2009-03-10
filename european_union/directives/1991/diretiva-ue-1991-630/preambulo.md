@@ -1,31 +1,9 @@
-de 19 de Novembro de 1991
+> 1991L0630 — PT — 10.03.2009 — 004.001
 
-relativa às normas mínimas de protecção de suínos
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-(91/630/CEE)
+[►B](http://publications.europa.eu/resource/celex/31991L0630) [DIRECTIVA DO CONSELHO](http://publications.europa.eu/resource/celex/31991L0630) [de 19 de Novembro de 1991](http://publications.europa.eu/resource/celex/31991L0630) [relativa às normas mínimas de protecção de suínos](http://publications.europa.eu/resource/celex/31991L0630) [(91/630/CEE)](http://publications.europa.eu/resource/celex/31991L0630) (JO L 340, 11.12.1991, p.33)
 
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
+**revogado por:**
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43.º,
-
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/b043b77f-d931-406f-bdbd-f22c30b232bc.0018.03/DOC_1#E0001)),
-
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/b043b77f-d931-406f-bdbd-f22c30b232bc.0018.03/DOC_1#E0002)),
-
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/b043b77f-d931-406f-bdbd-f22c30b232bc.0018.03/DOC_1#E0003)),
-
-Considerando que todos os Estados-membros ratificaram a convenção europeia sobre a protecção dos animais nas explorações de criação; que a Comunidade aprovou também essa convenção pela Decisão 78/923/CEE ([^4^](http://publications.europa.eu/resource/cellar/b043b77f-d931-406f-bdbd-f22c30b232bc.0018.03/DOC_1#E0004)) e depositou o respectivo instrumento de aprovação;
-
-Considerando que o Parlamento Europeu, na sua resolução de 20 de Fevereiro de 1987, sobre medidas relativas ao bem-estar dos animais ([^5^](http://publications.europa.eu/resource/cellar/b043b77f-d931-406f-bdbd-f22c30b232bc.0018.03/DOC_1#E0005)), solicitou à Comissão que apresentasse propostas sobre normas nínimas para a criação intensiva de suínos para abate;
-
-Considerando que os suínos, enquanto animais vivos, estão incluídos na lista de produtos enumerados no anexo II do Tratado;
-
-Considerando que a criação de suínos faz parte integrante da agricultura; que constitui uma fonte de rendimentos para parte da população agrícola;
-
-Considerando que as diferenças que podem distorcer as condições de concorrência interferem com o bom funcionamento da organização do mercado comum de suínos e de produtos derivados;
-
-Considerando que é necessário, por conseguinte, estabelecer normas mínimas comuns de protecção de suínos de criação e de engorda para garantir o desenvolvimento racional da produção;
-
-Considerando que é necessário que os serviços oficiais, os produtores, os consumidores e outros interessados sejam mantidos informados da evolução registada neste sector; que a Comissão deverá, por conseguinte, com base num relatório do Comité Científico Veterinário, prosseguir activamente as investigações científicas sobre o ou os melhores sistemas de criação que permitam assegurar o bem-estar dos suínos; que convém, por conseguinte, prever um período provisório que permita à Comissão levar a cabo esta tarefa,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Directiva 2008/120/CE do Conselho de 18 de Dezembro de 2008](http://publications.europa.eu/resource/celex/32008L0120) — L 47 — 5 — 18.2.2009
