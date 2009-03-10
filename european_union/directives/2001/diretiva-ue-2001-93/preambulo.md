@@ -1,23 +1,9 @@
-de 9 de Novembro de 2001
+> 2001L0093 — PT — 10.03.2009 — 001.001
 
-que altera a Directiva 91/630/CEE do Conselho relativa às normas mínimas de protecção de suínos.
+> Este documento constitui um instrumento de documentação e não vincula as instituições
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/32001L0093) [Directiva 2001/93/CE da Comissão](http://publications.europa.eu/resource/celex/32001L0093) [de 9 de Novembro de 2001](http://publications.europa.eu/resource/celex/32001L0093) [que altera a Directiva 91/630/CEE do Conselho relativa às normas mínimas de protecção de suínos.](http://publications.europa.eu/resource/celex/32001L0093) (JO L 316, 1.12.2001, p.36)
 
-Tendo em conta o Tratado que institui a Comunidade Europeia,
+**revogado por:**
 
-Tendo em conta a Directiva 91/630/CE do Conselho, de 19 de Novembro de 1991, relativa às normas mínimas de protecção de suínos ([^1^](http://publications.europa.eu/resource/cellar/4ce79f11-d6c4-4a26-82c7-904dd70cd3e9.0001.03/DOC_1#E0001)), com a última redacção que lhe foi dada, e, nomeadamente, o seu artigo 5.º,
-
-(1) Em 30 de Setembro de 1997, ao abrigo do disposto no artigo 6.º da Directiva 91/630/CEE, o Comité Científico Veterinário emitiu parecer sobre o bem-estar dos suínos em sistemas de criação intensiva.
-
-(2) A Directiva 98/58/CE do Conselho, de 20 de Julho de 1998, relativa à protecção dos animais nas explorações pecuárias ([^2^](http://publications.europa.eu/resource/cellar/4ce79f11-d6c4-4a26-82c7-904dd70cd3e9.0001.03/DOC_1#E0002)), elaborada com base na Convenção Europeia sobre a protecção dos animais nos locais de criação, estabelece disposições comunitárias, aplicáveis a todos os animais de criação, sobre os requisitos de construção do alojamento dos animais, as condições de isolamento, aquecimento e ventilação, o equipamento de inspecção e a inspecção dos efectivos. É, portanto, necessário abordar estas questões no anexo da Directiva 91/630/CEE nos casos em que devam ser estabelecidos requisitos mais pormenorizados.
-
-(3) Quando os suínos se encontram agrupados, devem ser adoptadas medidas adequadas de maneio para a sua protecção, a fim de se melhorar o respectivo bem-estar.
-
-(4) O corte parcial da cauda ou dos dentes e a limagem dos dentes são causas prováveis de dor imediata e de alguma dor prolongada nos suínos. A castração é uma causa provável de dor prolongada, a qual é mais acentuada em caso de arrancamento de tecidos. Estas práticas afectam, portanto, o bem-estar dos suínos, especialmente se forem executadas por pessoas incompetentes ou inexperientes. Por conseguinte, devem ser estabelecidas disposições que assegurem melhores práticas.
-
-(5) O relatório supracitado do Comité Científico Veterinário recomenda que, com vista ao bem-estar dos animais, os leitões não sejam desmamados antes do 28 dias de idade, a menos que a saúde da porca ou dos leitões possa ser prejudicada ou haja benefícios para a saúde dos leitões que justifiquem um desmame mais precoce.
-
-(6) As medidas previstas na presente directiva estão em conformidade com o parecer do Comité Veterinário Permanente,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Directiva 2008/120/CE do Conselho de 18 de Dezembro de 2008](http://publications.europa.eu/resource/celex/32008L0120) — L 47 — 5 — 18.2.2009
