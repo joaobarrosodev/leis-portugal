@@ -19,3 +19,5 @@
 [Artigo 8.º — Exclusividade do benefício](artigo-0008.md)
 
 [Artigo 9.º — Vigência](artigo-0009.md)
+
+[Assinatura](assinatura.md)

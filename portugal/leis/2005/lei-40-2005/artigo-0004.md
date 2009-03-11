@@ -2,9 +2,9 @@
 
 1 - Os sujeitos passivos de IRC residentes em território português que exerçam, a título principal ou não, uma actividade de natureza agrícola, industrial, comercial e de serviços e os não residentes com estabelecimento estável nesse território podem deduzir ao montante apurado nos termos do artigo 83.º do Código do IRC, e até à sua concorrência, o valor correspondente às despesas com investigação e desenvolvimento, na parte que não tenha sido objecto de comparticipação financeira do Estado a fundo perdido, realizadas no período de tributação que se inicie em 1 de Janeiro de 2006, numa dupla percentagem:
 
-a) Taxa de base - 20% das despesas realizadas naquele período;
+a) Taxa de base - 32,5 % das despesas realizadas naquele período;
 
-b) Taxa incremental - 50% do acréscimo das despesas realizadas naquele período em relação à média aritmética simples dos dois exercícios anteriores, até ao limite de (euro) 750000, o qual poderá ser revisto por decreto-lei.
+b) Taxa incremental - 50 % do acréscimo das despesas realizadas naquele período em relação à média aritmética simples dos dois exercícios anteriores, até ao limite de (euro) 1 500 000.
 
 2 - A dedução é feita, nos termos do artigo 83.º do Código do IRC, na liquidação respeitante ao período de tributação mencionado no número anterior.
 
@@ -13,3 +13,5 @@ b) Taxa incremental - 50% do acréscimo das despesas realizadas naquele período
 4 - Para efeitos do disposto nos números anteriores, quando no ano de início de usufruição do benefício ocorrer mudança do período de tributação, deve ser considerado o período anual que se inicie naquele ano.
 
 > Nota: [Artigo 18.º, Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822) A redacção dada pela presente lei ao artigo 4.º aplica-se apenas às despesas realizadas no período de tributação que se inicia em 1 de Janeiro de 2009.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-03-11, produz efeitos a partir de 2009-01-01
