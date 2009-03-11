@@ -4,7 +4,7 @@
 
 2 - As antecipações de fundos referidas no número anterior não podem, sem prejuízo do disposto no número seguinte, exceder em cada momento:
 
-a) Relativamente aos programas co-financiados pelo FEDER, por iniciativas comunitárias e pelo Fundo de Coesão (euro) 1000 milhões;
+a) Relativamente aos programas co-financiados pelo FEDER, por iniciativas comunitárias e pelo Fundo de Coesão 1300 milhões de euros;
 
 b) Relativamente aos programas co-financiados pelo FEOGA - Orientação, pelo FEADER, pelo IFOP e pelo Fundo Europeu das Pescas (euro) 430 milhões.
 
@@ -17,3 +17,5 @@ b) Relativamente aos programas co-financiados pelo FEOGA - Orientação, pelo FE
 6 - Por forma a colmatar eventuais dificuldades inerentes ao processo de encerramento do QCA II e QCA III e à execução do QREN relativamente aos programas co-financiados pelo Fundo Social Europeu (FSE), incluindo iniciativas comunitárias, fica o Governo autorizado a antecipar pagamentos por conta das transferências comunitárias da União Europeia com suporte em fundos da segurança social que não podem exceder a cada momento, considerando as antecipações efectuadas desde 2007, o montante de (euro) 350 milhões.
 
 7 - A regularização das operações activas referidas no número anterior deve ocorrer até ao final do exercício orçamental de 2010, ficando para tal o IGFSS, I. P., autorizado a ressarcir-se nas correspondentes verbas transferidas pela Comissão.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-03-11

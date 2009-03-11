@@ -290,6 +290,14 @@
 
 [Artigo 116.º — Aprovação do regime de isenção do IVA e dos IEC na importação de mercadorias transportadas na bagagem dos viajantes provenientes de países ou territórios terceiros](artigo-0116.md)
 
+#### Secção II — Isenção do IVA na importação de determinados bens
+
+[Artigo 117.º — Alteração ao Decreto-Lei n.º 31/89, de 25 de Janeiro](artigo-0117.md)
+
+#### Secção III — Transposição da Directiva n.º 2008/8/CE, do Conselho, de 12 de Fevereiro
+
+[Artigo 118.º — Autorização legislativa no âmbito do IVA](artigo-0118.md)
+
 ### Capítulo XIII — Disposições diversas com relevância tributária
 
 #### Secção I — Regimes específicos
@@ -417,3 +425,7 @@
 [Artigo 173.º — Redução dos prazos de pagamento](artigo-0173.md)
 
 [Artigo 174.º — Entrada em vigor](artigo-0174.md)
+
+[Assinatura](assinatura.md)
+
+[ANEXO](anexo/anexo.md)
