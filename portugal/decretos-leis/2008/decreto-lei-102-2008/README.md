@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-01 | Lei n.º 26-A/2008 |
 | 2008-08-18 | Declaração de Rectificação n.º 44-A/2008 |
 | 2009-01-01 | Lei n.º 64-A/2008 |
+| 2009-03-11 | Lei n.º 10/2009 |
