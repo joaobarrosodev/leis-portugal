@@ -1,7 +1,9 @@
-###### Artigo 32.º — Entrada em vigor
+###### Artigo 32.º — Entrada em vigor e produção de efeitos
 
-1 - Sem prejuízo do disposto nos números seguintes, a presente lei entra em vigor na data de entrada em vigor do regime do contrato de trabalho em funções públicas previsto no artigo 87.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+1 - Sem prejuízo do disposto nos números seguintes, a presente lei entra em vigor no dia seguinte ao da sua publicação.
 
-2 - O capítulo iii entra em vigor, relativamente a cada uma das eventualidades referidas no artigo 13.º, na data de início de vigência dos decretos-lei que procedem à sua regulamentação.
+2 - Com excepção do artigo 19.º, o capítulo iii entra em vigor, relativamente a cada uma das eventualidades referidas no artigo 13.º, na data de início de vigência dos decretos-leis que procedam à sua regulamentação.
 
-3 - Os artigos 19.º, 29.º e 31.º entram em vigor no dia seguinte ao da publicação da presente lei.
+3 - A presente lei produz efeitos à data de entrada em vigor do regime do contrato de trabalho em funções públicas previsto no artigo 87.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-03-11

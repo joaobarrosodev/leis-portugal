@@ -86,4 +86,6 @@
 
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
-[Artigo 32.º — Entrada em vigor](artigo-0032.md)
+[Artigo 32.º — Entrada em vigor e produção de efeitos](artigo-0032.md)
+
+[Assinatura](assinatura.md)
