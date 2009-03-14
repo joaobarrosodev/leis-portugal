@@ -1,0 +1,7 @@
+###### Artigo 10.º — Diferenciação dos serviços
+
+1. Os Estados-Membros tomam as medidas necessárias para permitir à entidade gestora aeroportuária diversificar a qualidade e o âmbito de determinados serviços, terminais ou partes de terminais aeroportuários, com o objectivo de prestar serviços personalizados ou de disponibilizar um terminal ou parte de um terminal especializado. O nível das taxas aeroportuárias pode ser diferenciado em função da qualidade e do âmbito desses serviços e dos respectivos custos, ou de qualquer outra justificação objectiva e transparente. Sem prejuízo do artigo 3.º, as entidades gestoras aeroportuárias mantêm a faculdade de fixar tais taxas diferenciadas.
+
+2. Os Estados-Membros tomam as medidas necessárias para permitir que os utilizadores do aeroporto que desejem utilizar os serviços personalizados ou um terminal ou parte de um terminal especializado tenham acesso a esses serviços e ao terminal ou à parte do terminal em causa.
+
+Se o número de utilizadores do aeroporto que desejam ter acesso aos serviços personalizados e/ou a um terminal ou parte de um terminal especializado for superior ao número de utilizadores possível devido a limitações de capacidade, o acesso é determinado com base em critérios pertinentes, objectivos, transparentes e não discriminatórios. Esses critérios podem ser fixados pela entidade gestora aeroportuária, e os Estados-Membros podem exigir que sejam aprovados pela autoridade supervisora independente.
