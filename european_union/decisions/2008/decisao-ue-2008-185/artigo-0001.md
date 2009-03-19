@@ -1,6 +1,6 @@
 ###### Artigo 1.º
 
-É autorizada a expedição de suínos para criação ou rendimento destinados a Estados-Membros ou regiões, constantes do anexo I, isentos da doença de Aujeszky e provenientes de quaisquer outros Estados-Membros ou regiões não enumerados no referido anexo, nas seguintes condições:
+Os suínos para criação ou rendimento, expedidos para Estados-Membros ou suas regiões constantes do anexo I e que são indemnes da doença de Aujeszky, devem ser provenientes de um Estado-Membro, ou de uma sua região, constante desse anexo ou devem cumprir as seguintes condições adicionais:
 
 1. A doença de Aujeszky deve ser uma doença de notificação obrigatória no Estado-Membro de origem.
 
