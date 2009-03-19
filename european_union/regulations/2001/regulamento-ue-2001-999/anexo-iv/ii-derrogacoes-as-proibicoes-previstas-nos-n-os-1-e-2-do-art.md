@@ -22,7 +22,7 @@ iii) produtos derivados do sangue provenientes de não ruminantes, em conformida
 
 c) À alimentação de peixes com farinha de sangue de não ruminantes, em conformidade com as condições estabelecidas no ponto D;
 
-d) À alimentação de animais de criação com tubérculos e plantas com tubérculos bem como alimentos para animais contendo tais produtos após detecção de espículas de osso, a qual pode ser permitida pelos Estados-Membros caso tenha sido efectuada uma avaliação do risco com resultados favoráveis. A avaliação do risco deve ter em conta, pelo menos, a quantidade e a possível fonte de contaminação e o destino final da remessa;
+d) À alimentação de animais de criação com matérias-primas de origem vegetal para a alimentação animal e com alimentos para animais contendo tais produtos após detecção de quantidades insignificantes de espículas de osso, a qual pode ser permitida pelos Estados-Membros caso tenha sido efectuada uma avaliação do risco com resultados favoráveis. A avaliação do risco deve ter em conta, pelo menos, a quantidade e a possível fonte de contaminação e o destino final da remessa;
 
 e) À alimentação de ruminantes de criação não desmamados com farinha de peixe, em conformidade com as condições estabelecidas no ponto BA.
 

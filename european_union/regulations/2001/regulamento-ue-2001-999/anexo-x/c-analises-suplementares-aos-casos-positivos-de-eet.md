@@ -1,14 +1,12 @@
-### c) Análises suplementares aos casos positivos de tremor epizoótico
+### c) Análises suplementares aos casos positivos de EET
 
 i) Análise molecular primária com um teste por *immunoblotting* discriminatório
 
-— Agence Française de Sécurité Sanitaire des Aliments, Laboratoire de pathologie bovine, 31, avenue Tony Garnier, BP 7033, F-69342, Lyon Cedex, France, ou
+— Agence Française de Sécurité Sanitaire des Aliments, Laboratoire de pathologie bovine, 31, avenue Tony Garnier, BP 7033, F-69342 Lyon Cedex, France,
 
 — Veterinary Laboratories Agency, Woodham Lane, New Haw, Addlestone, Surrey KT15 3NB, United Kingdom, ou
 
-— para um laboratório, nomeado pela autoridade competente, que tenha participado com sucesso num teste de proficiência organizado pelo laboratório comunitário de referência relativo à utilização de um método de tipagem molecular, ou
-
-— provisoriamente, até 1 de Maio de 2005, para os laboratórios aprovados para este efeito pelo painel de peritos do LCR.
+— para um laboratório, nomeado pela autoridade competente, que tenha participado com sucesso num teste de proficiência organizado pelo Laboratório Comunitário de Referência relativo à utilização de um método de tipagem molecular.
 
 ii) Prova do anel com métodos adicionais de análise molecular
 
