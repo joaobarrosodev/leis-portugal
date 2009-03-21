@@ -5,3 +5,5 @@
 2 - As quantias referidas no número anterior são cobradas aos requerentes pelas entidades competentes e por estas depositadas à ordem dos serviços de identificação criminal, no prazo e de acordo com os procedimentos estabelecidos nas instruções a que se refere o artigo 16.º desta portaria.
 
 3 - As entidades públicas onde sejam apresentados requerimentos de certificados do registo criminal nos termos estabelecidos na presente portaria devem divulgar junto dos intervenientes nos procedimentos administrativos que são instruídos por este documento o preço devido pela respectiva emissão.
+
+> Revogado pelo/a 3.º do/a [Portaria n.º 286/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/286-2009-605533), em vigor a partir de 2009-03-21

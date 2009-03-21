@@ -33,3 +33,5 @@
 [Artigo 15.º — Responsabilidade dos serviços de identificação criminal](artigo-0015.md)
 
 [Artigo 16.º — Instruções relativas à recepção de documentos e ao controlo de dados](artigo-0016.md)
+
+[Assinatura](assinatura.md)
