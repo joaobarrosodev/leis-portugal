@@ -62,6 +62,8 @@
 
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estrutura curricular dos cursos de aprendizagem - Nível 3](anexo-i/anexo.md)
 
 [Anexo II — Modelo de certificado de qualificações e diploma](anexo-ii/anexo.md)

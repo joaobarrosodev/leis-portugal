@@ -9,3 +9,9 @@
 4 - O trabalho desenvolvido no âmbito da comissão deve ser articulado com os conselhos sectoriais para a qualificação.
 
 5 - A comissão de acompanhamento elabora e aprova o seu regulamento interno.
+
+6 - Nas reuniões da comissão de acompanhamento dos cursos de aprendizagem pode participar um representante de cada uma das Regiões Autónomas dos Açores e da Madeira, na qualidade de observador.
+
+7 - Os membros observadores devem ser informados das respectivas agendas em simultâneo com os restantes membros.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 289/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/portaria/289-2009-605543), em vigor a partir de 2009-03-21
