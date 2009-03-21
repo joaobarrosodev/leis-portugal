@@ -1,5 +1,7 @@
 ###### Artigo 8.º — Beneficiários
 
-1 - Podem beneficiar dos apoios previstos nos sistemas de incentivos as empresas de qualquer natureza e sob qualquer forma jurídica, incluindo, para além das sociedades comerciais, outro tipo de organização empresarial, designadamente agrupamentos complementares de empresas e, ainda, entidades sem fins lucrativos que prestem serviços de carácter inovador, visando a promoção e acompanhamento de projectos em PME nas diversas áreas que integram os sistemas de incentivos.
+1 - Podem beneficiar dos apoios previstos nos sistemas de incentivos as empresas de qualquer natureza e sob qualquer forma jurídica, incluindo, para além das sociedades comerciais, outro tipo de organização empresarial, como sejam, agrupamentos complementares de empresas e, ainda, entidades sem fins lucrativos que prestem serviços de carácter inovador, visando, nomeadamente a promoção e acompanhamento de projectos em PME nas diversas áreas que integram os sistemas de incentivos.
 
 2 - A regulamentação específica de cada sistema de incentivos deve conter a explicitação dos respectivos beneficiários.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 65/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2009-605542), em vigor a partir de 2009-03-21

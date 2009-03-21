@@ -29,3 +29,5 @@ h) Estabelece as linhas de orientação para a definição das responsabilidades
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 65/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2009-605542), em vigor a partir de 2009-03-21

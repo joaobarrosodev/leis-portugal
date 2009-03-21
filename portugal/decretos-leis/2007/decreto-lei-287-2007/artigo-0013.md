@@ -6,4 +6,6 @@
 
 3 - As entidades beneficiárias de qualquer tipo de apoio ficam obrigadas por si ou através dos seus representantes legais ou institucionais a permitir o acesso aos locais de realização do investimento e das acções, e àqueles onde se encontrem os elementos e documentos necessários, nomeadamente os de despesa, para o acompanhamento e controlo previsto no n.º 1.
 
-4 - As entidades beneficiárias ficam obrigadas a publicitar os apoios concedidos nos termos a fixar em regulamentação específica.
+4 - As entidades beneficiárias ficam obrigadas a publicitar os apoios concedidos nos termos da respectiva regulamentação específica.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 65/2009 - Diário da República n.º 56/2009, Série I de 2009-03-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2009-605542), em vigor a partir de 2009-03-21
