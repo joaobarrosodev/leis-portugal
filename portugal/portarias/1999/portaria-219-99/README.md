@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-03-29 | Portaria n.º 219/99 |
+| 2009-03-21 | Portaria n.º 470/2001 e mais 1 ato |
