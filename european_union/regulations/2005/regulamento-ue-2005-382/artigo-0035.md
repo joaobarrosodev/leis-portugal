@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros que apliquem um período transitório facultativo, de acordo com o artigo 71.º do Regulamento (CE) n.º 1782/2003 pagarão às empresas de transformação, para que estas a transfiram para os produtores, a ajuda prevista no n.º 2, segundo parágrafo, do artigo 71.º do Regulamento (CE) n.º 1782/2003, com base nas quantidades elegíveis a título da campanha de comercialização de 2005/2006.
 
-Esta ajuda é fixada com base nas quantidades potencialmente elegíveis, até ao limite máximo orçamental indicado no anexo IV do Regulamento (CE) n.º 118/2005 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#E0010)).
+Esta ajuda é fixada com base nas quantidades potencialmente elegíveis, até ao limite máximo orçamental indicado no anexo IV do Regulamento (CE) n.º 118/2005 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/5e310280-f310-4639-a5ab-82ac2a691451.0017.03/DOC_1#E0010)).
 
 Por quantidades potencialmente elegíveis, entende-se a soma das quantidades reconhecidas como elegíveis para a ajuda prevista no artigo 4.º do Regulamento (CE) n.º 1786/2003 durante a campanha de comercialização de 2005/2006 e das quantidades produzidas durante a campanha de comercialização de 2005/2006 que tenham sido objecto de um pedido para beneficiar da referida ajuda na campanha de comercialização de 2006/2007, a título da campanha de comercialização de 2005/2006, assim como, se for caso disso, da ajuda prevista no n.º 2, segundo parágrafo, do artigo 71.º do Regulamento (CE) n.º 1782/2003, em conformidade com o disposto no artigo 34.º-A. Estas quantidades potencialmente elegíveis não incluem as quantidades referidas no artigo 34.º
 

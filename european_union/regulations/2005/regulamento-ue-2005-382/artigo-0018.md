@@ -8,4 +8,4 @@ a) A apresentação de um pedido após o termo do prazo referido no n.º 1 impli
 
 b) Se o atraso for superior a 25 dias, o pedido não é admissível.
 
-3. Nenhum pedido de ajuda a título de uma campanha pode ser apresentado após o dia 15 de Abril seguinte ao termo da mesma, salvo em caso de força maior ou circunstâncias excepcionais.
+3. Em derrogação do n.º 1, nenhum pedido de ajuda a título de uma campanha pode ser apresentado após o dia 30 de Abril seguinte ao termo da mesma, salvo em caso de força maior ou circunstâncias excepcionais.

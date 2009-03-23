@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Contabilidade das existências das empresas de transformação
 
-1. A ajuda prevista no n.º 1 do artigo 86.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#E0009)) só pode ser concedida às empresas de transformação dos produtos enumerados na parte IV do anexo I do mesmo regulamento que satisfaçam as seguintes condições:
+1. A ajuda prevista no n.º 1 do artigo 86.º do Regulamento (CE) n.º 1234/2007 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/5e310280-f310-4639-a5ab-82ac2a691451.0017.03/DOC_1#E0009)) só pode ser concedida às empresas de transformação dos produtos enumerados na parte IV do anexo I do mesmo regulamento que satisfaçam as seguintes condições:
 
 a) Manterem uma contabilidade das existências que inclua, pelo menos, as seguintes informações:
 

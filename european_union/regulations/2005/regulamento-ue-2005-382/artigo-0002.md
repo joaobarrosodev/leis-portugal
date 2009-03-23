@@ -20,7 +20,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 6. «Mistura», um produto destinado ao consumo animal que contenha forragens secas, que tenham sido secas e/ou trituradas pela empresa de transformação, e suplementos.
 
-7. «Parcelas agrícolas», as parcelas identificadas em conformidade com o sistema de identificação das parcelas agrícolas do sistema integrado de gestão e de controlo, referido nos artigos 18.º e 20.º do Regulamento (CE) n.º 1782/2003 e no artigo 6.º do Regulamento (CE) n.º 796/2004 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#E0005));
+7. «Parcelas agrícolas», as parcelas identificadas em conformidade com o sistema de identificação das parcelas agrícolas do sistema integrado de gestão e de controlo, referido nos artigos 18.º e 20.º do Regulamento (CE) n.º 1782/2003 e no artigo 6.º do Regulamento (CE) n.º 796/2004 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/5e310280-f310-4639-a5ab-82ac2a691451.0017.03/DOC_1#E0005));
 
 8. «Pedido de ajuda único», o pedido de ajuda referido no artigo 22.º do Regulamento (CE) n.º 1782/2003 e nos artigos 12.º e 14.º do Regulamento (CE) n.º 796/2004;
 

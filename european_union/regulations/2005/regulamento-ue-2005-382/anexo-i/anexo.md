@@ -10,7 +10,7 @@
 | e1 | Consumo específico médio | Megajoule por quilograma de forragens desidratadas |  |
 | e2 | Energia utilizada por tonelada de água evaporada | Megajoule por quilograma de água evaporada |  |
 | [▼M1](http://publications.europa.eu/resource/celex/32006R0432) |  |  |  |
-| *Preencher por cada tipo de combustível utilizado* [(^1^)](http://publications.europa.eu/resource/cellar/13ce025e-4083-4ddc-8312-c4ad8be81276.0016.03/DOC_1#E0011): Tipo de combustível: |  |  |  |
+| *Preencher por cada tipo de combustível utilizado* [(^1^)](http://publications.europa.eu/resource/cellar/5e310280-f310-4639-a5ab-82ac2a691451.0017.03/DOC_1#E0011): Tipo de combustível: |  |  |  |
 | f | Poder calorífico específico médio | Megajoule por tonelada de combustível |  |
 | g | Quantidade utilizada | Tonelada de combustível |  |
 | h | Energia produzida | Megajoule |  |
