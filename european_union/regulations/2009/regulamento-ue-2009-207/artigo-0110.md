@@ -1,0 +1,5 @@
+###### Artigo 110.º — Proibição do uso de marcas comunitárias
+
+1. Salvo disposição em contrário, o presente regulamento não afecta o direito, existente por força da lei dos Estados-Membros, de intentar acções contra o uso de uma marca comunitária posterior, por violação de direitos anteriores na acepção do artigo 8.º ou do n.º 2 do artigo 53.º. Deixará, no entanto, de ser possível intentar acções por violação de direitos anteriores na acepção dos n.^os^ 2 e 4 do artigo 8.º quando o titular do direito anterior já não puder, por força do n.º 2 do artigo 54.º, pedir a nulidade da marca comunitária.
+
+2. Salvo disposição em contrário, o presente regulamento não afecta o direito de intentar, com base no direito civil, administrativo ou penal de um Estado-Membro, ou com base em disposições do direito comunitário, acções que tenham por objectivo a proibição do uso de uma marca comunitária, na medida em que o direito desse Estado-Membro ou o direito comunitário possa ser invocado para proibir o uso de uma marca nacional.
