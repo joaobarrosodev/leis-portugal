@@ -14,11 +14,15 @@
 
 [Artigo 6.º — Aplicação futura](artigo-0006.md)
 
+[Artigo 6.º-A — Alteração aos códigos de classificação das receitas e das despesas públicas](artigo-0006-a.md)
+
 [Artigo 7.º — Norma revogatória](artigo-0007.md)
 
 [Artigo 8.º — Disposição transitória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Classificação económica das receitas públicas](anexo-i/anexo.md)
 

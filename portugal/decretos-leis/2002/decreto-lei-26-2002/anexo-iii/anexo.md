@@ -642,7 +642,7 @@ Também deve incluir as despesas com a alimentação e alojamento, que possam te
 
 01.02.13 - «Outros suplementos e prémios». - Incluem-se os abonos que, revestindo tal natureza, tenham, contudo, o seu direito e o regime de atribuição fixado em lei (ver nota 29) como, por exemplo, as senhas de presença de participações em reuniões e outros não enquadráveis.
 
-01.02.14 - «Outros abonos em numerário ou espécie tendo uma natureza residual». - Incluem-se, entre outras, as despesas de telefones individuais e subsídios diversos a abonar a funcionários, agentes e dirigentes, por trabalho prestado em dias de descanso semanal, de descanso complementar e em feriados.
+01.02.14 - 'Outros abonos em numerário ou espécie.' - Tendo uma natureza residual, incluem-se, entre outras, as despesas de telefones individuais e subsídios diversos a abonar a funcionários, agentes e dirigentes, por trabalho prestado em dias de descanso semanal, de descanso complementar e em feriados.
 
 Engloba, também, as despesas relativas ao adicional à remuneração.
 
@@ -1077,3 +1077,5 @@ Outras despesas
 (nota 36) Lei n.º 6/91, de 2 de Fevereiro;
 
 (nota 37) Decreto-Lei n.º 459/82, de 26 de Novembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 8-F/2002 - Diário da República n.º 50/2002, 2º Suplemento, Série I-A de 2002-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-f-2002-303472), em vigor a partir de 2002-02-15
