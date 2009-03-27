@@ -13,3 +13,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-04-14 | leis-portugal (ato por identificar) |
 | 2008-04-19 | DECISÃO DA COMISSÃO de 18 de Abril de 2008 |
+| 2009-03-27 | DECISÃO DA COMISSÃO de 26 de Março de 2009 |
