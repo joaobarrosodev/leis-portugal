@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1989-07-29 | Regulamento (CEE) nº 2299/89 do Conselho, de 24 de Julho de 1989 |
+| 2009-03-29 | leis-portugal (ato por identificar) |
