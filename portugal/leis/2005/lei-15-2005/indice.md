@@ -2,6 +2,8 @@
 
 [Diploma — Aprova o Estatuto da Ordem dos Advogados e revoga o Decreto-Lei n.º 84/84, de 16 de Março, com as alterações subsequentes](preambulo.md)
 
+## Anexo — ESTATUTO DA ORDEM DOS ADVOGADOS
+
 ## Título I — Ordem dos Advogados
 
 ### Capítulo I — Disposições gerais
@@ -503,3 +505,5 @@
 [Artigo 205.º — Regime transitório](anexo/artigo-0205.md)
 
 [Artigo 206.º — Revogação](anexo/artigo-0206.md)
+
+[Assinatura](anexo/assinatura.md)
