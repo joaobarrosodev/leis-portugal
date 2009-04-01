@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Avaliação intercalar](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — REGIME DE TAXAS DA ERC - ENTIDADE REGULADORA PARA A COMUNICAÇÃO SOCIAL
 
 ## Título I — Parte geral
@@ -36,7 +38,7 @@
 
 [Artigo 9.º — Taxa por emissão de títulos habilitadores](anexo-i/artigo-0009.md)
 
-[Artigo 10.º](anexo-i/artigo-0010.md)
+[Artigo 10.º — Fixação dos pressupostos quantitativos de incidência da taxa específica por serviços prestados e da taxa por emissão de títulos habilitadores.](anexo-i/artigo-0010.md)
 
 [Artigo 11.º — Encargos administrativos](anexo-i/artigo-0011.md)
 

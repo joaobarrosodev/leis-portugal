@@ -4,10 +4,14 @@ Critério de fixação de encargos administrativos nos procedimentos desenvolvid
 
 Critérios base para a fixação do valor das taxas:
 
-1.º O valor das taxas corresponde ao valor da unidade de conta processual, fixada ao abrigo dos artigos 5.º e 6.º, n.º 1, do Decreto-Lei n.º 212/89, de 30 de Junho, na redacção introduzida pelo Decreto-Lei n.º 323/2001, de 17 de Dezembro;
+1.º O valor das taxas corresponde ao valor da unidade de conta processual;
 
-2.º O valor da unidade de conta processual, para efeitos de fixação das taxas, reporta-se, respectivamente, ao dia 31 de Dezembro do ano anterior, quando o pagamento seja devido no mês de Janeiro, e ao dia 30 de Junho do mesmo ano, quando o pagamento seja devido no mês de Julho;
+2.º O valor da unidade de conta processual, para efeitos de fixação de taxas, reporta-se ao dia 31 de Dezembro do ano anterior àquele em que o pagamento é devido;
 
-3.º O valor da unidade de conta processual será actualizado anualmente, em função do salário mínimo nacional, sem prejuízo de outro prazo que venha a ser fixado pela lei aplicável à data do facto gerador da dívida tributária.
+3.º (Revogado).
+
+Encargos administrativos
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01

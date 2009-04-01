@@ -14,11 +14,11 @@ d) Pelo alcance geográfico do meio de comunicação utilizado.
 
 3 - Na categoria de imprensa integram-se nas subcategorias de:
 
-a) Regulação alta - as publicações periódicas de informação geral diárias e semanais de âmbito nacional e as agências noticiosas;
+a) Regulação alta - as publicações periódicas de informação geral, diárias a semanais, de âmbito nacional e as agências noticiosas;
 
-b) Regulação média - as publicações periódicas de informação geral, diárias e semanais de âmbito regional, as publicações diárias de informação especializada e as publicações que somente se encontrem disponíveis em suporte electrónico;
+b) Regulação média - as publicações periódicas de informação geral, diárias a semanais, de âmbito regional, as publicações de informação especializada, diárias a semanais, de âmbito nacional;
 
-c) Regulação baixa - as publicações periódicas de informação geral com periodicidade diversa da anteriormente prevista, as publicações periódicas de informação especializada de periodicidade não diária e as publicações periódicas doutrinárias.
+c) Regulação baixa - as publicações periódicas de informação geral ou especializada que não se incluam em nenhuma das subcategorias anteriores e as publicações periódicas doutrinárias.
 
 4 - Na categoria de rádio integram-se nas subcategorias de:
 
@@ -28,20 +28,36 @@ b) Regulação média - os serviços de programas de âmbito regional e os de â
 
 c) Regulação baixa - os serviços de programas de âmbito local.
 
-5 - Na categoria de televisão integram-se nas subcategorias de:
+5 - As taxas devidas pela regulação e supervisão, relativas aos serviços de programas radiofónicos de âmbito local, integrados na subcategoria de regulação baixa, prevista na alínea c) do número anterior, subdividem-se em cinco escalões:
+
+a) Escalão A - serviços de programas licenciados para o exercício da actividade de rádio em municípios com uma população residente superior a 140 000 pessoas;
+
+b) Escalão B - serviços de programas licenciados para o exercício da actividade de rádio em municípios com uma população residente superior a 70 000 pessoas e igual ou inferior a 140 000 pessoas;
+
+c) Escalão C - serviços de programas licenciados para o exercício da actividade de rádio em municípios com uma população residente superior a 35 000 pessoas e igual ou inferior a 70 000 pessoas;
+
+d) Escalão D - serviços de programas licenciados para o exercício da actividade de rádio em municípios com uma população residente superior a 5000 pessoas e igual ou inferior a 35 000 pessoas;
+
+e) Escalão E - serviços de programas licenciados para o exercício da actividade de rádio em municípios com uma população residente igual ou inferior a 5000 pessoas.
+
+6 - Para efeitos do número anterior, é tida em conta o recenseamento geral da população, elaborado pelo Instituto Nacional de Estatística, disponível à data da ocorrência do facto tributário referida no artigo 16.º
+
+7 - Na categoria de televisão integram-se nas subcategorias de:
 
 a) Regulação alta - os serviços de programas generalistas com cobertura de âmbito nacional;
 
 b) Regulação média - os serviços de programas temáticos, os serviços de programas com cobertura de âmbito regional ou local, bem como os de âmbito internacional.
 
-6 - Na categoria de comunicações móveis integram-se na subcategoria de regulação alta os operadores de comunicações móveis que forneçam conteúdos de comunicação social.
+8 - Na categoria de distribuição de serviços de programas integram-se nas subcategorias de:
 
-7 - Na categoria de cabo os operadores que disponibilizem ao público, através de redes de comunicação electrónica, serviços de programas de rádio ou de televisão, na medida em que lhes caiba decidir sobre a sua selecção e agregação, integram-se nas subcategorias de:
+a) Regulação alta - as entidades que disponibilizem serviços de programas televisivos cuja cobertura abranja mais de metade do território nacional;
 
-a) Regulação alta - quando a respectiva cobertura abranja mais de metade do território nacional;
+b) Regulação média - as entidades que disponibilizem serviços de programas televisivos cuja cobertura abranja dois ou mais distritos ou uma Região Autónoma;
 
-b) Regulação média - quando a respectiva cobertura abranja dois ou mais distritos ou uma Região Autónoma;
+c) Regulação baixa - as entidades que disponibilizem serviços de programas televisivos cuja cobertura abranja apenas um distrito.
 
-c) Regulação baixa - quando a respectiva cobertura abranja apenas um distrito.
+9 - Na categoria de comunicações móveis integram-se na subcategoria de regulação alta os operadores de comunicações móveis que forneçam conteúdos de comunicação social.
 
-8 - Na categoria de sítios informativos submetidos a tratamento editorial integram-se na subcategoria de regulação alta os operadores que disponibilizem regularmente ao público, através de redes de comunicação electrónica, conteúdos submetidos a tratamento editorial e organizados como um todo coerente.
+10 - Na categoria de sítios informativos submetidos a tratamento editorial integram-se na subcategoria de regulação alta as entidades que forneçam conteúdos de comunicação social, referidas no n.º 7 do artigo 5.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01

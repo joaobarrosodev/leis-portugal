@@ -22,10 +22,12 @@ h) A credenciação de empresas de sondagens e a aprovação das alterações oc
 
 i) O depósito de sondagens e inquéritos de opinião e as rectificações deles resultantes;
 
-j) A emissão de pareceres;
+j) (Revogada);
 
 l) A classificação de publicações periódicas;
 
 m) O depósito do estatuto editorial dos órgãos de comunicação social.
 
 3 - Pode ser exigido aos sujeitos passivos o pagamento de montantes relativos a despesas inerentes ao acto praticado, designadamente publicações e comunicações obrigatórias, despesas de comunicação que não devam ser suportadas pelos serviços, despesas de deslocação ou venda de impressos.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01

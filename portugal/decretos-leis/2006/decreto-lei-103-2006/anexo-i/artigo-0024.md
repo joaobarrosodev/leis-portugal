@@ -6,6 +6,10 @@
 
 3 - Se o montante a cobrar a título de taxa de regulação e supervisão for inferior a 5 unidades de conta, conforme previsto no anexo II ao presente decreto-lei, do qual faz parte integrante, a cobrança é anual, realizando-se no mês de Janeiro de cada ano.
 
-4 Nas restantes taxas previstas no presente Regime de Taxas, e sem prejuízo do disposto no n.º 2 do artigo 17.º, o pagamento deve ser efectuado no momento da realização do acto concreto, da prestação do serviço ou da concretização do procedimento.
+4 - O pagamento da taxa por emissão de títulos habilitadores a que se refere o artigo 9.º é efectuado no prazo de 30 dias a contar da data da notificação da decisão de atribuição ou renovação pela ERC - Entidade Reguladora para a Comunicação Social, após o que é emitido o respectivo título habilitador.
 
-5 - As prestações tributárias são pagas através dos meios de pagamento autorizados.
+5 - Sem prejuízo do disposto no n.º 2 do artigo 17.º, o pagamento das taxas por serviços prestados deve ser efectuado no momento da prestação do serviço.
+
+6 - As prestações tributárias são pagas através dos meios de pagamento autorizados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 70/2009 - Diário da República n.º 63/2009, Série I de 2009-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2009-603204), em vigor a partir de 2009-04-01
