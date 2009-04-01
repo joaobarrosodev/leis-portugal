@@ -9,11 +9,3 @@ a) No caso da:
 i) manteiga sem sal produzida a partir de nata ou de leite numa empresa aprovada da Comunidade, com teor mínimo de matéria gorda butírica de 82 %, em peso, resíduo lácteo seco isento de matéria gorda máximo de 2 %, em peso, e teor máximo de água de 16 %, em peso,
 
 ii) manteiga com sal produzida a partir de nata ou de leite numa empresa aprovada da Comunidade, com teor mínimo de matéria gorda butírica de 80 %, em peso, resíduo lácteo seco isento de matéria gorda máximo de 2 %, em peso, teor máximo de água de 16 %, em peso, e teor máximo de sal de 2 %, em peso.
-
-b) No caso do queijo:
-
-i) *Grana Padano* com, pelo menos, nove meses,
-
-ii) *Parmigiano Reggiano* com, pelo menos, 15 meses,
-
-iii) *Provolone* com, pelo menos, três meses.

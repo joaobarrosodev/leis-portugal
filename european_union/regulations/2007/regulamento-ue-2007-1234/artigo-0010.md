@@ -15,5 +15,3 @@ d) Carne fresca ou refrigerada do sector da carne de bovino dos códigos NC 0201
 e) Manteiga produzida directa e exclusivamente a partir de nata pasteurizada numa empresa aprovada da Comunidade, com teor mínimo de matéria gorda butírica de 82%, em peso, e teor máximo de água de 16%, em peso;
 
 f) Leite em pó desnatado de primeira qualidade fabricado por atomização a partir de leite numa empresa aprovada da Comunidade, com teor mínimo de proteínas de 34,0 %, em peso, no resíduo seco isento de matéria gorda.
-
-2. A intervenção pública pode ser aplicável ao sector da carne de suíno, sob reserva das condições definidas na presente secção e de outros requisitos e condições a determinar pela Comissão em conformidade com o artigo 43.º, no que se refere às carcaças e meias carcaças, frescas ou refrigeradas, dos códigos NC 0203 11 10, barrigas (entremeadas), frescas ou refrigeradas, dos códigos NC ex020319 15, e toucinho, fresco ou refrigerado, dos códigos NC ex020900 11.

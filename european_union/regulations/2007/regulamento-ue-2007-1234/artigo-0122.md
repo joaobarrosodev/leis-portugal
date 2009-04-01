@@ -23,3 +23,5 @@ i) assegurar a programação da produção e a adaptação desta à procura, nom
 ii) concentrar a oferta e colocar no mercado a produção dos membros,
 
 iii) optimizar os custos de produção e estabilizar os preços na produção.
+
+Os Estados-Membros podem igualmente reconhecer as organizações de produtores constituídas por produtores de qualquer sector referido no artigo 1.º, que não seja um dos sectores indicados na alínea a) do primeiro parágrafo, nas condições estabelecidas nas alíneas b) e c) desse parágrafo.

@@ -52,7 +52,7 @@ a) Quantidades nacionais garantidas para os seguintes Estados-Membros:
 | França | 61 350 |
 | Letónia | 1 313 |
 | Lituânia | 3 463 |
-| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/2059a183-821e-4453-beb3-750436a5a051.0018.03/DOC_1#E0086) | 2 061 |
+| Hungria [(^1^)](http://publications.europa.eu/resource/cellar/1427209b-e370-4343-a5e7-cfdbccede4e4.0018.03/DOC_1#E0087) | 2 061 |
 | Países Baixos | 5 550 |
 | Áustria | 2 500 |
 | Polónia | 462 |

@@ -1,17 +1,13 @@
-###### Artigo 11.º — Cereais
+###### Artigo 11.º — Períodos de intervenção pública
 
-1. A intervenção pública está aberta para os cereais:
+Os períodos de intervenção pública são os seguintes:
 
-a) De 1 de Agosto a 30 de Abril, no caso da Grécia, Espanha, Itália e Portugal;
+a) Para os cereais, de 1 de Novembro a 31 de Maio;
 
-b) De 1 de Dezembro a 30 de Junho, no caso da Suécia;
+b) Para o arroz em casca, de 1 Abril a 31 de Julho;
 
-c) De 1 de Novembro a 31 de Maio, no caso dos outros Estados-Membros.
+c) Para o açúcar, as campanhas de comercialização de 2008/2009 e 2009/2010;
 
-Contudo, as compras de milho no quadro da intervenção pública não excederão:
+d) Para a carne de bovino, durante qualquer campanha de comercialização;
 
-a) 700 000 toneladas, para a campanha de comercialização de 2008/2009;
-
-b) 0 toneladas, a partir da campanha de comercialização de 2009/2010.
-
-2. Caso o período de intervenção na Suécia leve ao desvio de cereais de outros Estados-Membros para intervenção na Suécia, a Comissão adopta medidas rectificativas.
+e) Para a manteiga e o leite em pó desnatado, de 1 de Março a 31 de Agosto.

@@ -4,7 +4,9 @@ Regras de execução
 
 Sem prejuízo de qualquer competência específica conferida à Comissão pelas disposições do presente capítulo, a Comissão aprova as regras de execução do mesmo, que podem, designadamente, incidir nos seguintes pontos:
 
-a) Requisitos e condições a satisfazer pelos produtos e, no caso da carne de suíno, a lista dos produtos a comprar no quadro da intervenção pública, referida no artigo 10.º, ou aos quais é concedida a ajuda à armazenagem privada, referida nos artigos 28.º e 31.º, designadamente no que diz respeito à qualidade, grupos de qualidade, graus de qualidade, categorias, quantidades, embalagem, incluindo a sua rotulagem, limites de idade, conservação, estádio dos produtos a que se refere o preço de intervenção, duração da armazenagem privada;
+a) Requisitos e condições a satisfazer pelos produtos a comprar no quadro da intervenção pública, referida no artigo 10.º, ou aos quais é concedida a ajuda à armazenagem privada, referida nos artigos 28.º e 31.º, designadamente no que diz respeito à qualidade, grupos de qualidade, graus de qualidade, categorias, quantidades, embalagem, incluindo a sua rotulagem, limites de idade, conservação, estádio dos produtos a que se refere o preço de intervenção e duração da armazenagem privada;
+
+a-A) Respeito pelas quantidades máximas e pelos limites quantitativos previstos no n.º 1 do artigo 13.º e na alínea a) do n.º 1 do artigo 18.º; neste contexto, as regras de execução podem autorizar a Comissão a encerrar a compra a um preço fixo, a adoptar coeficientes de atribuição e, relativamente ao trigo mole, a passar para o procedimento de concurso referido no n.º 2 do artigo 18.º sem a assistência do Comité referido no n.º 1 do artigo 195.º;
 
 b) Alterações à Parte B do Anexo IV;
 

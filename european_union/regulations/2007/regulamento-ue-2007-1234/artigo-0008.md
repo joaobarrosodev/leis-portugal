@@ -4,23 +4,7 @@ Preços de referência
 
 1. Para os produtos objecto das medidas de intervenção referidas no n.º 1 do artigo 6.º são fixados os seguintes preços de referência:
 
-a) No sector dos cereais:
-
-— Novembro: EUR 0,46/tonelada,
-
-— Dezembro: EUR 0,92/tonelada,
-
-— Janeiro: EUR 1,38/tonelada,
-
-— Fevereiro: EUR 1,84/tonelada,
-
-— Março: EUR 2,30/tonelada,
-
-— Abril: EUR 2,76/tonelada,
-
-— Maio: EUR 3,22/tonelada,
-
-— Junho: EUR 3,22/tonelada.
+a) No sector dos cereais, EUR 101,31/tonelada;
 
 b) No sector do arroz com casca (arroz *paddy*), EUR 150/tonelada para a qualidade-tipo definida no ponto A do Anexo IV;
 

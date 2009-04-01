@@ -11,3 +11,5 @@ c) As regras sobre os investimentos em explorações individuais;
 d) As datas relativas às comunicações e notificações referidas no artigo 103.º-G;
 
 e) Disposições para os pagamentos parciais da assistência financeira comunitária referida no artigo 103.º-G.
+
+f) Disposições relativas ao regime de distribuição de fruta nas escolas referido no artigo 103.º-GA, incluindo uma lista dos produtos ou ingredientes que devem ser excluídos desse regime, a repartição definitiva da ajuda entre Estados-Membros, a gestão financeira e orçamental e os custos conexos, as estratégias dos Estados-Membros, as medidas de acompanhamento e as acções de informação, monitorização e avaliação, bem como as acções de ligação em rede.

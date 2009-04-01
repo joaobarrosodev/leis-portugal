@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-11-16 | Regulamento (CE) n.° 1234/2007 do Conselho, de 22 de Outubro de 2007 |
 | 2008-07-01 | REGULAMENTO (CE) N. o 247/2008 e mais 3 atos |
 | 2008-10-01 | REGULAMENTO (CE) N. o 510/2008 |
+| 2009-04-01 | REGULAMENTO (CE) N. o 13/2009 e mais 2 atos |

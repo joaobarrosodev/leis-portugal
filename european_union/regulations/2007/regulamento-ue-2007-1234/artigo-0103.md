@@ -1,16 +1,16 @@
-###### Artigo 103.º — Ajudas às organizações de operadores
+###### Artigo 103.º
 
-1. A Comunidade financia, por meio dos montantes retidos pelos Estados-Membros em conformidade com o n.º 4 do artigo 110.º –I do Regulamento (CE) n.º 1782/2003, programas de trabalho trienais a elaborar pelas organizações de operadores referidas no artigo 125.º em um ou mais dos seguintes domínios:
+Ajudas às organizações de operadores
 
-a) Acompanhamento e gestão administrativa do mercado no sector do azeite e da azeitona de mesa;
+1. A Comunidade financia programas de trabalho trienais a elaborar pelas organizações de operadores referidas no artigo 125.º em um ou mais dos seguintes domínios.
 
-b) Melhoria do impacto ambiental da olivicultura;
+1-A. O financiamento anual pela Comunidade dos programas de trabalho é o seguinte:
 
-c) Melhoria da qualidade da produção de azeite e azeitonas de mesa;
+a) EUR 11 098 000 para a Grécia,
 
-d) Sistema de rastreabilidade, certificação e protecção da qualidade do azeite e das azeitonas de mesa, nomeadamente pelo controlo da qualidade do azeite vendido ao consumidor final, sob a autoridade das administrações nacionais;
+b) EUR 576 000 para a França, e
 
-e) Divulgação de informação sobre as actividades das organizações de operadores com vista a melhorar a qualidade do azeite.
+c) EUR 35 991 000 para a Itália.
 
 2. O financiamento comunitário dos programas de trabalho referidos no n.º 1 é igual à parte dos montantes retidos pelos Estados-Membros. Esse financiamento incide no custo elegível, até ao máximo de:
 
