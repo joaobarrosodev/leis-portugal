@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Património](artigo-0005.md)
 
+[Artigo 5.º-A — Identificação dos imóveis a transmitir](artigo-0005-a.md)
+
 [Artigo 6.º — Regime das transferências](artigo-0006.md)
 
 [Artigo 7.º — Regime especial de reavaliação](artigo-0007.md)
@@ -28,6 +30,8 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Estatutos da Parque Escolar, E. P. E.](anexo-i/anexo.md)
 
 ### Capítulo I — Natureza, regime aplicável, objecto e património
@@ -43,6 +47,8 @@
 [Artigo 5.º — Património e bens dominiais](anexo-i/artigo-0005.md)
 
 ### Capítulo II — Órgãos sociais
+
+[Artigo 6.º — Órgãos](anexo-i/artigo-0006.md)
 
 #### Secção I — Conselho de administração
 

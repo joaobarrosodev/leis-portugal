@@ -15,3 +15,5 @@
 6 - Escola Secundária Oliveira Martins. - Escola Secundária Oliveira Martins, inicialmente designada Escola Comercial Oliveira Martins, localizada na Rua do Major David Magno, freguesia do Bonfim, concelho do Porto, constituída, entre outros, por dois pavilhões articulados entre si por uma galeria coberta formando um pátio, com a área bruta de construção aproximada de 6500 m2, implantada num lote com cerca de 14800 m2.
 
 7 - Escola Secundária Rodrigues de Freitas. - Escola Secundária Rodrigues de Freitas, inicialmente designada por Liceu de Rodrigues de Freitas, localizada na Praça de Pedro Nunes, freguesia da Cedofeita, concelho do Porto, constituída, entre outros, por um edifício de configuração em U, com a área bruta de construção aproximada de 16700 m2, implantada num lote com cerca de 27500 m2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2009 - Diário da República n.º 65/2009, Série I de 2009-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2009-603244), em vigor a partir de 2009-04-03
