@@ -2,15 +2,15 @@
 
 Difteria
 
-Infecções por *Haemophilus influenzae* do grupo B ([^4^](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#E0004))
+Infecções por *Haemophilus influenzae* do grupo B
 
-Gripe [(4)](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#E0004)
+Gripe
 
-Sarampo [(4)](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#E0004)
+Sarampo
 
 Papeira
 
-Tosse convulsa [(4)](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#E0004)
+Tosse convulsa
 
 Poliomielite
 

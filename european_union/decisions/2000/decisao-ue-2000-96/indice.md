@@ -26,9 +26,7 @@
 
 ## ANEXO I
 
-### 1. DOENÇAS TRANSMISSÍVEIS E PROBLEMAS DE SAÚDE ESPECIAIS QUE DEVERÃO SER PROGRESSIVAMENTE ABRANGIDOS PELA REDE COMUNITÁRIA
-
-### 1.1. Relativamente às doenças transmissíveis e aos problemas de saúde especiais enumerados infra, a vigilância epidemiológica no âmbito da rede comunitária será realizada por recolha e análise normalizadas de dados, de uma forma que será determinada para cada doença transmissível e problema de saúde especial quando forem implementadas redes de vigilância específicas da União Europeia.
+[1. DOENÇAS TRANSMISSÍVEIS E PROBLEMAS DE SAÚDE ESPECIAIS A SER PROGRESSIVAMENTE ABRANGIDOS PELA REDE COMUNITÁRIA COMO SE REFERE NO ARTIGO 1.º](anexo-i/1-doencas-transmissiveis-e-problemas-de-saude-especiais-a-se.md)
 
 ### 2. DOENÇAS
 
@@ -50,11 +48,7 @@
 
 [2.5.4. Doenças graves importadas](anexo-i/2-5-4-doencas-graves-importadas.md)
 
-### 3. PROBLEMAS DE SAÚDE ESPECIAIS
-
-### 3.1. Infecções nosocomiais
-
-### 3.2. Resistência antimicrobiana [(4)](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#E0004)
+[3. PROBLEMAS DE SAÚDE ESPECIAIS](anexo-i/3-problemas-de-saude-especiais.md)
 
 ## ANEXO II
 
@@ -66,10 +60,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#src.E0002)) JO L 62 de 15.3.1993, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0002)) JO L 62 de 15.3.1993, p. 38.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#src.E0003)) JO L 210 de 10.8.1999, p. 12.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/314ff126-6a15-4cf0-b683-2c214cf5e606.0018.03/DOC_1#src.E0004)) As doenças transmissíveis e os problemas de saúde especiais para os quais já foi implementada uma rede de vigilância específica são assinalados com um asterisco.
+> ([^3^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0003)) JO L 210 de 10.8.1999, p. 12.
