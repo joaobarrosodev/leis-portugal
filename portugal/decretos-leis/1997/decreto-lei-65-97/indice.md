@@ -20,7 +20,7 @@
 
 ##### Subsecção I — Localização
 
-[Artigo 5.º — Autorização prévia de localização](artigo-0005.md)
+[Artigo 5.º — Localização](artigo-0005.md)
 
 [Artigo 6.º — Pedido de informação prévia](artigo-0006.md)
 
@@ -83,3 +83,5 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
