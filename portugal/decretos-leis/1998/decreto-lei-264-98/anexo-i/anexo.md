@@ -1,5 +1,7 @@
 ## Anexo I
 
+Limitações à colocação no mercado e utilização das substâncias indicadas no anexo II, bem como das preparações que as contenham, nas condições a seguir definidas:
+
 1 - Substâncias cancerígenas, mutagénicas e tóxicas para a reprodução
 
 1.1 - As substâncias constantes do anexo I do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas, aprovado pela Portaria n.º 732-A/96, de 11 de Dezembro, com a redacção que lhe foi dada pelo Decreto-Lei n.º 330-A/98, de 2 de Novembro, e classificadas como:
@@ -90,7 +92,7 @@ b) Cosméticos.
 
 4.1 - É proibida a utilização do hexacloroetano (HCE), constante no n.º 6 do anexo II, na produção ou na transformação de metais não ferrosos.
 
-4.2 - (Eliminado.)
+4.2 - Eliminado.
 
 5 - Substâncias ou preparações líquidas perigosas usadas em objectos decorativos, máscaras e partidas e jogos.
 
@@ -429,6 +431,22 @@ d) Fluidos hidráulicos para a aviação.
 22.4 - Por derrogação ao n.º 22.1, as espumas contra incêndios colocadas no mercado antes de 27 de Dezembro de 2006 podem ser utilizadas até 27 de Junho de 2011.
 
 22.5 - Os n.os 22.1 e 22.2 aplicam-se sem prejuízo do Regulamento (CE) n.º 648/2004, do Parlamento Europeu e do Conselho, de 31 de Março, relativo aos detergentes.
+
+23 - Mercúrio:
+
+23.1 - É proibida a colocação no mercado:
+
+a) Em termómetros para medir a temperatura corporal;
+
+b) Em outros instrumentos de medição destinados à venda ao grande público (exemplo: manómetros, barómetros, esfigmomanómetros, termómetros não destinados a medir a temperatura corporal).
+
+23.2 - Por derrogação, o n.º 23.1 não é aplicável:
+
+a) Aos instrumentos de medição com mais de 50 anos em 3 de Outubro de 2007;
+
+b) Aos barómetros [excepto aos barómetros referidos na alínea a) deste número] até 3 de Outubro de 2009.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2008 - Diário da República n.º 82/2008, Série I de 2008-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2008-249563), em vigor a partir de 2009-04-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2007 - Diário da República n.º 118/2007, Série I de 2007-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2007-639316), em vigor a partir de 2007-06-22
 

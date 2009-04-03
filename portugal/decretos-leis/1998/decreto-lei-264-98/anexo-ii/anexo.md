@@ -118,6 +118,12 @@ Lista de corantes azóicos:
 
 (ver documento original)
 
+25 - Mercúrio:
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2008 - Diário da República n.º 82/2008, Série I de 2008-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2008-249563), produz efeitos a partir de 2009-04-03
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 243/2007 - Diário da República n.º 118/2007, Série I de 2007-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2007-639316), em vigor a partir de 2007-06-22
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2007 - Diário da República n.º 13/2007, Série I de 2007-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2007-522805), produz efeitos a partir de 2007-08-24
