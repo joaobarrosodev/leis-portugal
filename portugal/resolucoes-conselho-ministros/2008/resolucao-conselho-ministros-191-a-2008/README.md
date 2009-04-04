@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-11-27 | Resolução do Conselho de Ministros n.º 191-A/2008 |
+| 2009-04-04 | Resolução do Conselho de Ministros n.º 29/2009 |
