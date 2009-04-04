@@ -106,11 +106,11 @@ Alcácer do Sal, Grândola, Odemira, Santiago do Cacém e Sines.
 
 Unidade territorial do Alto Alentejo
 
-Alter do Chão, Arronches, Avis, Campo Maior, Castelo de Vide, Crato, Elvas, Fronteira, Gavião, Marvão, Monforte, Mora, Nisa, Ponte de Sor e Portalegre.
+Alter do Chão, Arronches, Avis, Campo Maior, Castelo de Vide, Crato, Elvas, Fronteira, Gavião, Marvão, Monforte, Nisa, Ponte de Sor, Portalegre e Sousel.
 
 Unidade territorial do Alentejo Central
 
-Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mourão, Portel, Redondo, Reguengos de Monsaraz, Sousel, Vendas Novas, Viana do Alentejo e Vila Viçosa.
+Alandroal, Arraiolos, Borba, Estremoz, Évora, Montemor-o-Novo, Mora, Mourão, Portel, Redondo, Reguengos de Monsaraz, Vendas Novas, Viana do Alentejo e Vila Viçosa.
 
 Unidade territorial do Baixo Alentejo
 
@@ -121,3 +121,5 @@ Região do Algarve
 Unidade territorial do Algarve
 
 Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo e Vila Real de Santo António.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 85/2009 - Diário da República n.º 66/2009, Série I de 2009-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2009-603260), em vigor a partir de 2009-04-04

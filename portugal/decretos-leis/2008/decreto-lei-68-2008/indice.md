@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Unidades territoriais no continente](anexo-i/anexo.md)
 
 [Anexo II — Municípios do continente por unidades territoriais](anexo-ii/anexo.md)
