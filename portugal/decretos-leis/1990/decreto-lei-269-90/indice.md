@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Contribuições em atraso](artigo-0017.md)
 
+[Artigo 17.º-A — Resgate](artigo-0017-a.md)
+
 [Artigo 18.º — Legislação subsidiária](artigo-0018.md)
 
 [Artigo 19.º](artigo-0019.md)
