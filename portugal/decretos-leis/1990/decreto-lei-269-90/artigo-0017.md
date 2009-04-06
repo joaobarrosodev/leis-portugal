@@ -1,3 +1,5 @@
 ###### Artigo 17.º — Contribuições em atraso
 
-Para o cálculo das contribuições em dívida decorrentes da situação prevista no n.º 3 do artigo anterior, proceder-se-á à sua actualização pela taxa média de operações activas indicada pela Associação Portuguesa de Bancos, multiplicada pelo factor 1,15.
+O cálculo das contribuições em atraso tem como base o último vencimento, acrescido de suplemento da condição militar, processado ao militar que se encontre em dívida para com o Fundo.
+
+> Alterado pelo/a [Decreto-Lei n.º 328/91](https://diariodarepublica.pt/dr/detalhe/decreto-lei/328-1991-304772), publicado em 1991-09-05.
