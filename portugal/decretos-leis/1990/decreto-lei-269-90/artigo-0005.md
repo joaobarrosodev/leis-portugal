@@ -10,4 +10,8 @@ b) Em 1993 e anos seguintes, subida, em Janeiro de cada ano, da percentagem mín
 
 3 - Para efeitos dos cálculos previstos nos n.os 1 e 2, o valor de referência é o da pensão calculada em cada momento pela Caixa Geral de Aposentações, integrando o tempo de serviço militar do beneficiário, até ao limite de 36 anos, a remuneração base do respectivo posto e escalão, bem como todos os suplementos que a lei determine, que, para efeitos de reforma, assumem a característica de remuneração principal, nos termos da alínea a) do n.º 1 do artigo 47.º do [Decreto-Lei n.º 498/72](https://diariodarepublica.pt/dr/detalhe/decreto-lei/498-1972-685188), de 9 de Novembro.
 
-4 - Para efeitos de determinação do escalão dos reformados militares na situação de reforma à data de 30 de Junho de 1990, será considerado o tempo de permanência no activo no último posto, desde a promoção até à passagem à reserva.
+4 - Exceptuam-se do valor de referência todas as gratificações, suplementos ou outros abonos que, embora ao abrigo da alínea a) do n.º 1 do artigo 47.º do Estatuto da Aposentação, sejam auferidos por desempenho de cargos não integrados na estrutura das Forças Armadas ou funções não previstas no Estatuto dos Militares das Forças Armadas.
+
+5 - Para efeitos de determinação do escalão dos reformados militares na situação de reforma à data de 30 de Junho de 1990, será considerado o tempo de permanência no activo no último posto, desde a promoção até à passagem à reserva.
+
+> Alterado pelo/a [Decreto-Lei n.º 160/94](https://diariodarepublica.pt/dr/detalhe/decreto-lei/160-1994-301413), publicado em 1994-06-04.
