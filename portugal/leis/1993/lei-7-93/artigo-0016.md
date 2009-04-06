@@ -8,6 +8,6 @@
 
 4 - A Assembleia da República poderá estabelecer, mediante parecer favorável do Conselho de Administração, um seguro que cubra os riscos de deslocação dos Deputados no País ou os que decorrem de missões ao estrangeiro.
 
-5 - A Assembleia da República poderá satisfazer os encargos de assistência médica de emergência aos Deputados, quando em viagem oficial ou considerada de interesse parlamentar pela Conferência dos Representantes dos Grupos Parlamentares.
+5 - A Assembleia da República assume os encargos de assistência médica de emergência aos Deputados, quando em viagem oficial ou considerada de interesse parlamentar pela Conferência de Líderes.
 
-> Nota: [Artigo 4.º, Lei n.º 44/2019 - Diário da República n.º 117/2019, Série I de 2019-06-21](https://diariodarepublica.pt/dr/detalhe/lei/44-2019-122627509) A presente lei produz efeitos no início da XIV Legislatura em simultâneo com a correspondente resolução de regulamentação.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/43-2007-640917)

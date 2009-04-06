@@ -66,13 +66,15 @@
 
 [Artigo 27.º — Eventual conflito de interesses](artigo-0027.md)
 
+[Artigo 27.º-A — Comissão parlamentar competente em matéria de aplicação do Estatuto dos Deputados](artigo-0027-a.md)
+
 [Artigo 28.º — Comissão Parlamentar de Ética](artigo-0028.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
 [Artigo 29.º — Antigos Deputados](artigo-0029.md)
 
-[Artigo 30.º — Deputado honorário](artigo-0030.md)
+[Artigo 30.º — Encargos](artigo-0030.md)
 
 ### Capítulo VI — Disposições finais e tansitórias
 

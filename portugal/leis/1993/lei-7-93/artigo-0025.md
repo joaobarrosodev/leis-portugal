@@ -1,9 +1,7 @@
 ###### Artigo 25.º — Protocolo
 
-1 - Para efeitos de protocolo, as posições dos Vice-Presidentes da Assembleia da República, dos presidentes dos grupos parlamentares com representação na Mesa da Assembleia da República e dos presidentes das comissões parlamentares permanentes situam-se imediatamente a seguir à de ministro.
+Em matéria de protocolo são correspondentemente aplicáveis as normas constantes de diploma próprio.
 
-2 - O Vice-Presidente da Assembleia da República que represente o Presidente da Assembleia da República tem no protocolo o lugar que a este é destinado.
-
-3 - Os demais Deputados têm direito a lugar, por ordem da sua representatividade, a seguir aos membros do Governo.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/43-2007-640917)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)

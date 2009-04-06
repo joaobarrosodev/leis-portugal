@@ -4,9 +4,11 @@
 
 2 - O presidente da Comissão é eleito de entre os quatro membros e dispõe de voto de qualidade.
 
-3 - Os Deputados a que se refere o presente artigo, ou associação ou associações que entre si resolvam constituir, nos termos gerais, quando reconhecidas pelo Plenário da Assembleia da República como associações de interesse parlamentar, podem beneficiar dos direitos e regalias que vierem a ser fixados por despacho do Presidente da Assembleia da República, ouvidos a Conferência dos Representantes dos Grupos Parlamentares e o Conselho de Administração.
+3 - Os Deputados a que se refere o presente artigo, ou associação ou associações que entre si resolvam constituir, nos termos gerais, quando reconhecidas pelo Plenário da Assembleia da República como associações de interesse parlamentar, podem beneficiar dos direitos e regalias que vierem a ser fixados por despacho do Presidente da Assembleia da República, ouvidos a Conferência de Líderes e o conselho de administração.
 
 4 - Os Deputados que tenham exercido as funções de Presidente da Assembleia da República gozam de estatuto próprio, fixado nos termos da última parte do número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 43/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/lei/43-2007-640917)
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237)
 
