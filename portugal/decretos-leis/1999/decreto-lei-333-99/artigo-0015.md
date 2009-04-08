@@ -24,4 +24,8 @@ j) Elaborar as relações e declarações para efeitos de imposto sobre o rendim
 
 l) Fazer o movimento relativo à ADSE e aos Serviços Sociais do Ministério da Justiça;
 
-m) Executar as demais tarefas relativas ao orçamento e contabilidade.
+m) Assegurar a arrecadação das receitas dos Serviços de Apoio Técnico e Administrativo da Procuradoria-Geral da República e do Gabinete de Documentação e Direito Comparado, bem como a sua escrituração;
+
+n) Executar as demais tarefas relativas ao orçamento e contabilidade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 86/2009 - Diário da República n.º 66/2009, Série I de 2009-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2009-603250), em vigor a partir de 2009-04-08

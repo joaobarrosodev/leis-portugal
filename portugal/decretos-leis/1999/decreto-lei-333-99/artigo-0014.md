@@ -8,9 +8,11 @@ b) Assegurar as tarefas administrativas inerentes à elaboração dos instrument
 
 c) Elaborar a conta de gerência;
 
-d) Executar as tarefas administrativas inerentes ao aprovisionamento e à gestão e administração do património afecto à Procuradoria-Geral da República;
+d) Assegurar o processamento e a contabilização das receitas e despesas;
 
-e) Assegurar as operações administrativas inerentes à gestão e administração de pessoal dos funcionários dos órgãos e serviços da Procuradoria-Geral da República.
+e) Executar as tarefas administrativas inerentes ao aprovisionamento e à gestão e administração do património afecto à Procuradoria-Geral da República;
+
+f) Assegurar as operações administrativas inerentes à gestão e administração de pessoal dos funcionários dos órgãos e serviços da Procuradoria-Geral da República.
 
 2 - A Unidade de Administração Geral compreende as seguintes secções:
 
@@ -19,3 +21,5 @@ a) Secção de Contabilidade;
 b) Secção de Património, Economato e Serviços Gerais;
 
 c) Secção de Pessoal.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 86/2009 - Diário da República n.º 66/2009, Série I de 2009-04-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2009-603250), em vigor a partir de 2009-04-08

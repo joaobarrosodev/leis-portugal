@@ -81,3 +81,7 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Vigência e aplicação](artigo-0032.md)
+
+[Assinatura](assinatura.md)
+
+[MAPA ANEXO — (quadro de pessoal a que se refere o artigo 21.º)](mapa-anexo/anexo.md)
