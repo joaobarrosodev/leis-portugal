@@ -1,6 +1,8 @@
 de 10 de Novembro
 
-Pela [Portaria n.º 265/2003](https://diariodarepublica.pt/dr/detalhe/portaria/265-2003-217115), de 21 de Março, alterada pela [Portaria n.º 1254/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1254-2004-605285), de 27 de Setembro, foi criada a zona de caça municipal do Vale do Leça (processo n.º 3207-AFN), situada nos municípios de Santo Tirso, Valongo e Maia, válida até 21 de Março de 2009, e transferida a sua gestão para a Associação de Caçadores do Vale do Leça.
+Pela [Portaria n.º 265/2003](https://diariodarepublica.pt/dr/detalhe/portaria/265-2003-217115), de 21 de Março, alterada pela [Portaria n.º 1254/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1254-2004-605285), de 27 de Setembro, foi criada a zona de caça municipal do Vale do Leça (processo n.º 3207-AFN), situada nos municípios de Santo Tirso, Valongo e Maia, válida até 21 de Março de 2009, e transferida a sua gestão para o Clube de Caçadores do Vale do Leça.
+
+> Alterado pelo/a [Portaria n.º 348/2009](https://diariodarepublica.pt/dr/detalhe/portaria/348-2009-603247), publicado em 2009-04-03.
 
 Entretanto, a entidade titular veio requerer a sua renovação e ao mesmo tempo a anexação de outros prédios rústicos.
 
