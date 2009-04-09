@@ -18,7 +18,9 @@
 
 [Artigo 8.º — Atribuição e utilização de indicativos de acesso](artigo-0008.md)
 
-[Artigo 9.º — Informação de preços](artigo-0009.md)
+[Artigo 9.º — Informação de preços nos serviços de audiotexto](artigo-0009.md)
+
+[Artigo 9.º-A — Condições de prestação dos serviços de valor acrescentado baseados no envio de mensagem](artigo-0009-a.md)
 
 [Artigo 10.º — Limitações no acesso aos serviços](artigo-0010.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Relações com os prestadores de serviços de suporte
 
-1 - Os contratos a celebrar entre os prestadores de serviços de audiotexto e os prestadores de serviços de suporte são obrigatoriamente reduzidos a escrito, devendo dos mesmos constar, designadamente:
+1 - Os contratos a celebrar entre os prestadores de serviços abrangidos por este decreto-lei e os prestadores de serviços de suporte são obrigatoriamente reduzidos a escrito, devendo dos mesmos constar, designadamente:
 
 a) A identificação das partes contratantes;
 
@@ -14,4 +14,8 @@ e) O modo da respectiva facturação, bem como as regras relevantes para o acert
 
 f) As regras aplicáveis em caso de não pagamento pelos seus clientes das importâncias correspondentes aos serviços que prestam, quando a cobrança seja assumida pelo prestador do serviço de telecomunicações em que se suporta.
 
-2 - Quando caiba ao prestador do serviço de telecomunicações, nos termos contratualmente fixados, proceder à facturação e cobrança de importâncias correspondentes à prestação de serviços de audiotexto, devem as mesmas ser devidamente autonomizadas.
+2 - Quando caiba ao prestador do serviço de suporte, nos termos contratualmente fixados, proceder à facturação e cobrança de importâncias correspondentes à prestação de serviços abrangidos pelo presente diploma, devem as mesmas ser devidamente autonomizadas.
+
+3 - A prestação do serviço de suporte não pode ser suspensa em consequência da falta de pagamento dos serviços regulados no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2009-604820), em vigor a partir de 2009-04-09
