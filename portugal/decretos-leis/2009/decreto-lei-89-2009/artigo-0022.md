@@ -1,0 +1,13 @@
+###### Artigo 22.º — Remuneração de referência
+
+1 - A remuneração de referência a considerar é definida por R/180, em que R representa o total das remunerações auferidas nos seis meses civis imediatamente anteriores ao segundo anterior ao da data do facto determinante da protecção.
+
+2 - Nos meses em que não tenha sido auferida remuneração, durante o período referido no número anterior, devido à ocorrência de outra eventualidade, é considerado o montante da remuneração de referência que serviu de base de cálculo à atribuição da correspondente prestação social, sem prejuízo do disposto no n.º 5.
+
+3 - Nas situações em que se verifique a totalização de períodos contributivos ou de situação legalmente equiparada, se o beneficiário não apresentar, no período em referência previsto no n.º 1, seis meses de remunerações auferidas, a remuneração de referência é definida por R/(30 x n), em que R representa o total de remunerações auferidas desde o início do período de referência até ao início do mês em que se verifique o facto determinante da protecção e no número de meses a que as mesmas se reportam.
+
+4 - Para efeitos dos números anteriores, consideram-se as remunerações que constituem base de incidência contributiva nos termos fixados em diploma próprio.
+
+5 - Na determinação do total das remunerações auferidas são considerados os montantes relativos aos subsídios de férias e de Natal.
+
+> Nota: [Artigo 4.º, Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103) Entra em vigor com o Orçamento do Estado posterior à sua publicação.
