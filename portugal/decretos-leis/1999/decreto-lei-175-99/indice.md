@@ -2,9 +2,9 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Âmbito](artigo-0001.md)
+[Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
-[Artigo 2.º — Publicidade a serviços de audiotexto](artigo-0002.md)
+[Artigo 2.º — Publicidade](artigo-0002.md)
 
 [Artigo 2.º-A — Realização de concursos](artigo-0002-a.md)
 
