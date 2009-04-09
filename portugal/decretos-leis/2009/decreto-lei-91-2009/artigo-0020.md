@@ -1,0 +1,11 @@
+###### Artigo 20.º — Subsídio para assistência a filho com deficiência ou doença crónica
+
+1 - O subsídio para assistência a filho com deficiência ou doença crónica, concedido nas situações de impedimento para o exercício de actividade laboral determinadas pela necessidade de prestar assistência a filho com deficiência ou doença crónica é concedido por período até seis meses, prorrogável até ao limite de quatro anos.
+
+2 - A concessão do subsídio para assistência a filho com deficiência ou doença crónica depende de:
+
+a) O filho viver em comunhão de mesa e habitação com o beneficiário;
+
+b) O outro progenitor ter actividade profissional e não exercer o direito ao respectivo subsídio pelo mesmo motivo ou estar impossibilitado de prestar a assistência.
+
+> Nota: [Artigo 6.º, Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103) Entra em vigor com o Orçamento do Estado posterior à sua publicação.

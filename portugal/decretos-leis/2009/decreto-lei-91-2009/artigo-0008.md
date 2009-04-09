@@ -1,0 +1,15 @@
+###### Artigo 8.º — Articulação com o regime de protecção social no desemprego
+
+1 - A protecção dos beneficiários que estejam a receber prestações de desemprego concretiza-se na atribuição dos seguintes subsídios:
+
+a) Subsídio por risco clínico durante a gravidez;
+
+b) Subsídio por interrupção da gravidez;
+
+c) Subsídio parental;
+
+d) Subsídio por adopção.
+
+2 - A atribuição dos subsídios referidos no número anterior determina a suspensão do pagamento das prestações de desemprego, durante o período de concessão daqueles subsídios, nos termos regulados no respectivo regime jurídico.
+
+> Nota: [Artigo 5.º, Lei n.º 65/2023 - Diário da República n.º 224/2023, Série I de 2023-11-20](https://diariodarepublica.pt/dr/detalhe/lei/65-2023-224461524) As alterações introduzidas ao presente artigo produzem efeitos com a entrada em vigor do Orçamento do Estado posterior a 20-11-2023.
