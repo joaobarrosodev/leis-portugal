@@ -1,6 +1,6 @@
 ###### Artigo 78.º — Declaração de despesas
 
-1. As declarações de despesas devem indicar, em relação a cada eixo prioritário, o montante total das despesas elegíveis, em conformidade com o artigo 56.º, pagas pelos beneficiários aquando da execução das operações e a respectiva participação pública paga ou a pagar aos beneficiários, de acordo com as condições aplicáveis à participação pública. As despesas pagas pelos beneficiários são comprovadas pelas facturas pagas ou pelos documentos contabilísticos com um valor probatório equivalente.
+1. As declarações de despesas devem indicar, em relação a cada eixo prioritário, o montante total das despesas elegíveis, em conformidade com o artigo 56.º, pagas pelos beneficiários aquando da execução das operações e a respectiva participação pública paga ou a pagar aos beneficiários, de acordo com as condições aplicáveis à participação pública. As despesas pagas pelos beneficiários são comprovadas pelas facturas pagas ou pelos documentos contabilísticos com um valor probatório equivalente.[**►M3**](http://publications.europa.eu/resource/celex/32009R0284) As despesas pagas pelos beneficiários são comprovadas pelas facturas pagas ou pelos documentos contabilísticos com um valor probatório equivalente, salvo disposição em contrário nos regulamentos específicos para cada Fundo.**◄**
 
 Todavia, no que respeita apenas aos regimes de auxílios na acepção do artigo 87.º do Tratado, para além das condições estabelecidas no parágrafo anterior, a participação pública correspondente às despesas incluídas numa declaração de despesas devem ter sido pagas aos beneficiários pelo organismo que concede o auxílio.
 
@@ -8,13 +8,11 @@ Todavia, no que respeita apenas aos regimes de auxílios na acepção do artigo 
 
 a) Os adiantamentos estão sujeitos a uma garantia bancária ou a um mecanismo de financiamento público com efeito equivalente;
 
-b) Os adiantamentos não excedem 35 % do montante total do auxílio a conceder ao beneficiário para determinado projecto;
-
 c) Os adiantamentos estão cobertos pelas despesas pagas pelos beneficiários na execução do projecto e são comprovados por facturas, ou por documentos contabilísticos com valor probatório equivalente, o mais tardar três anos após o ano de pagamento do adiantamento ou em 31 de Dezembro de 2015, consoante a data que ocorrer primeiro; caso contrário, a declaração de despesas seguinte é corrigida em conformidade.
 
 3. As declarações de despesas devem indicar, em relação a cada programa operacional, os elementos referidos no n.º 1 no que respeita às regiões que beneficiam de apoio transitório.
 
-4. No caso dos grandes projectos definidos no artigo 39.º, só podem ser incluídas na declaração de despesas as despesas relativas a grandes projectos já aprovados pela Comissão.
+4. Quando, em conformidade com o n.º 3 do artigo 41.º, a Comissão recusar a contribuição financeira para um grande projecto, o mapa de despesas posterior à adopção da decisão da Comissão deve rectificar devidamente os correspondentes mapas anteriores.
 
 5. Nos casos em que a participação dos fundos é calculada em função das despesas públicas, nos termos do n.º 1 do artigo 53.º, qualquer informação sobre despesas que não as despesas públicas não afecta o montante devido calculado com base no pedido de pagamento.
 

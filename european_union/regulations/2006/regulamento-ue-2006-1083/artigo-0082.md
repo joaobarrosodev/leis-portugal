@@ -4,11 +4,11 @@
 
 O montante do pré-financiamento é pago em várias fracções, nos seguintes moldes:
 
-a) Para os Estados-Membros da União Europeia tal como constituída antes de 1 de Maio de 2004: em 2007, 2 % da participação dos fundos estruturais no programa operacional e, em 2008, 3 % da participação dos fundos estruturais no programa operacional;
+a) Para os Estados-Membros que aderiram à União Europeia antes de 1 de Maio de 2004: em 2007, 2 % da participação dos Fundos Estruturais no programa operacional; em 2008, 3 % da participação dos Fundos Estruturais no programa operacional; e, em 2009, 2,5 % da participação dos Fundos Estruturais no programa operacional;
 
-b) Para os Estados-Membros que aderiram à União Europeia em ou após 1 de Maio de 2004: em 2007, 2 % da participação dos fundos estruturais no programa operacional, em 2008, 3 % da participação dos fundos estruturais no programa operacional e, em 2009, 2 % da participação dos fundos estruturais no programa operacional;
+b) Para os Estados–Membros que aderiram à União Europeia em 1 de Maio de 2004 ou após esta data: em 2007, 2 % da participação dos Fundos Estruturais no programa operacional; em 2008, 3 % da participação dos Fundos Estruturais no programa operacional; e, em 2009, 4 % da participação dos Fundos Estruturais no programa operacional;
 
-c) Se o programa operacional estiver abrangido pelo Objectivo da Cooperação Territorial Europeia e se pelo menos um dos participantes for um dos Estados-Membros que aderiram à União Europeia em ou após 1 de Maio de 2004: em 2007, 2 % da participação do FEDER no programa operacional, em 2008, 3 % da participação do FEDER no programa operacional e, em 2009, 2 % da participação do FEDER no programa operacional;
+c) Se o programa operacional for abrangido pelo Objectivo da Cooperação Territorial Europeia e se pelo menos um dos participantes for um dos Estados-Membros que aderiram à União Europeia em 1 de Maio de 2004 ou após esta data: em 2007, 2 % da participação do FEDER no programa operacional; em 2008, 3 % da participação do FEDER no programa operacional; e, em 2009, 4 % da participação do FEDER no programa operacional;
 
 d) Para os Estados-Membros da União Europeia tal como constituída antes de 1 de Maio de 2004: em 2007, 2 % da participação do Fundo de Coesão no programa operacional, em 2008, 3 % da participação do Fundo de Coesão no programa operacional e, em 2009, 2,5 % da participação do Fundo de Coesão no programa operacional;
 

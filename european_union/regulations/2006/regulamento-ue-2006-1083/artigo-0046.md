@@ -6,6 +6,8 @@ a) 4 % do montante total afectado a título dos Objectivos da Convergência e da
 
 b) 6 % do montante total afectado a título do Objectivo da Cooperação Territorial Europeia.
 
+O BEI ou o FEI podem, a pedido dos Estados–Membros, participar nas acções de assistência técnica mencionadas no primeiro parágrafo.
+
 2. Para cada um dos três objectivos, as medidas de assistência técnica, dentro dos limites estabelecidos no n.º 1, devem, em princípio, ser tomadas no quadro de cada programa operacional. A título complementar, todavia, estas medidas podem ser tomadas parcialmente e no âmbito dos limites globais da assistência técnica prevista no n.º 1 sob a forma de um programa operacional específico.
 
 3. Se o Estado-Membro decidir tomar medidas de assistência técnica no âmbito de cada programa operacional, a percentagem do montante total das despesas de assistência técnica para cada programa operacional não deve exceder os limites estabelecidos no n.º 1.
