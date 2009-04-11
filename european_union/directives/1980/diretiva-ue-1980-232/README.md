@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-02-25 | Directiva 80/232/CEE do Conselho, de 15 de Janeiro de 1980 |
+| 2009-04-11 | leis-portugal (ato por identificar) |
