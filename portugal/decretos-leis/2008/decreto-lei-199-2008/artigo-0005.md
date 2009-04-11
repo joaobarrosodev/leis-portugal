@@ -14,8 +14,6 @@ iv) 2 mm se for igual ou inferior a 50 g ou 50 ml;
 
 b) Uma marca ou inscrição que permita ao serviço competente identificar o acondicionador, aquele que mandou fazer o acondicionamento ou o importador, estabelecidos na UE;
 
-c) A marca de conformidade «e», que deve obedecer ao grafismo indicado no anexo ii e ser colocada no mesmo campo visual que a indicação da quantidade nominal, certificando, sob responsabilidade do acondicionador ou do importador, que a embalagem satisfaz as disposições do presente decreto-lei.
-
 2 - A entidade cujo nome, firma ou denominação social figure no rótulo do pré-embalado, o embalador ou o importador, deve dotar-se dos meios indispensáveis à execução das medições, correcções e ajustamentos necessários ao cumprimento do disposto no presente decreto-lei.
 
 3 - A entidade responsável conservará os documentos comprovativos das operações referidas no número anterior nos prazos seguintes:
@@ -25,3 +23,7 @@ a) Um ano, para produtos com prazo de validade até 3 meses;
 b) Três anos, para produtos com prazos de validade entre 3 e 18 meses;
 
 c) Cinco anos, para produtos com prazo de validade mínimo superior a 18 meses.
+
+4 - Pode ainda ser colocada na embalagem de qualquer pré-embalado fabricado de acordo com a presente regulamentação a marca de conformidade 'e', a qual deve obedecer ao grafismo indicado no anexo ii e ser colocada no mesmo campo visual que a indicação da quantidade nominal, certificando, sob responsabilidade do acondicionador ou do importador, que a embalagem satisfaz as disposições do presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 71/2008 - Diário da República n.º 236/2008, Série I de 2008-12-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/71-2008-440501), em vigor a partir de 2009-04-11

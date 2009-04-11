@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Gamas das quantidades nominais do conteúdo das pré-embalagens](anexo-i/anexo.md)
 
 [Anexo II — Marca de conformidade](anexo-ii/anexo.md)
