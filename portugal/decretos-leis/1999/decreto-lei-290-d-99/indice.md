@@ -12,7 +12,7 @@
 
 [Artigo 4.º — Cópias de documentos](artigo-0004.md)
 
-[Artigo 5.º — Documentos electrónicos dos organismos públicos](artigo-0005.md)
+[Artigo 5.º — Documentos electrónicos das entidades públicas](artigo-0005.md)
 
 [Artigo 6.º — Comunicação de documentos electrónicos](artigo-0006.md)
 
@@ -78,7 +78,9 @@
 
 [Artigo 31.º — Obrigações do titular](artigo-0031.md)
 
-### Capítulo IV — Fiscalização
+### Capítulo IV — Fiscalização e regime sancionatório
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-04-14
 
 [Artigo 32.º — Deveres de informação das entidades certificadoras](artigo-0032.md)
 
@@ -89,6 +91,12 @@
 [Artigo 35.º — Recursos](artigo-0035.md)
 
 [Artigo 36.º — Colaboração das autoridades](artigo-0036.md)
+
+[Artigo 36.º-A — Contra-ordenações](artigo-0036-a.md)
+
+[Artigo 36.º-B — Sanções](artigo-0036-b.md)
+
+[Artigo 36.º-C — Processo contra-ordenacional](artigo-0036-c.md)
 
 ### Capítulo V — Disposições finais
 

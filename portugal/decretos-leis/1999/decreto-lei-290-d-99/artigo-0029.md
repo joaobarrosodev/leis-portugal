@@ -18,11 +18,15 @@ g) Indicação de o uso do certificado ser ou não restrito a determinados tipos
 
 h) Limitações convencionais da responsabilidade da entidade certificadora, sem prejuízo do disposto no n.º 2 do artigo 26.º;
 
-i) Eventual referência a uma qualidade específica do titular da assinatura, em função da utilização a que o certificado estiver destinado.
+i) Eventual referência a uma qualidade específica do titular da assinatura, em função da utilização a que o certificado estiver destinado;
 
-j) Indicação de que é emitido como certificado qualificado.
+j) Indicação de que é emitido como certificado qualificado;
+
+l) Indicação sempre que a chave privada do titular esteja armazenada num dispositivo seguro de criação de assinatura.
 
 2 - A pedido do titular podem ser incluídas no certificado de assinatura ou em certificado complementar informações relativas a poderes de representação conferidos ao titular por terceiro, à sua qualificação profissional ou a outros atributos, mediante fornecimento da respectiva prova, ou com a menção de se tratar de informações não confirmadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-04-04
 
 > Alterado pelo/a [Decreto-Lei n.º 165/2004 - Diário da República n.º 157/2004, Série I-A de 2004-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2004-517375), em vigor a partir de 2004-06-11
 
