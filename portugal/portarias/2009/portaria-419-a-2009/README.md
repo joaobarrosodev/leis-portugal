@@ -1,0 +1,16 @@
+# Portaria n.º 419-A/2009
+
+Regula o modo de elaboração, contabilização, liquidação, pagamento, processamento e destino das custas processuais,
+
+- Identificador: `pt:dre:288868:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2009-116457551)
+- Registo no leis-portugal: `data/portugal/portarias/2009/portaria-419-a-2009.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2009-04-17 | Portaria n.º 419-A/2009 |
