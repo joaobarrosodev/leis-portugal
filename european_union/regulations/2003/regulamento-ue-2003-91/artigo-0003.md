@@ -62,4 +62,4 @@
 
 30. «Tentativa de suicídio», qualquer acto deliberado contra si próprio resultante em ferimentos graves mas não em morte, tal como registado e classificado pelas autoridades nacionais competentes.
 
-2. As definições do n.º 1 podem ser adaptadas e as definições técnicas suplementares necessárias para garantir a harmonização das estatísticas podem ser adoptadas nos termos do n.º 2 do artigo 11.º
+2. As definições constantes do n.º 1 podem ser adaptadas, podendo a Comissão aprovar definições técnicas suplementares necessárias para garantir a harmonização das estatísticas. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º.

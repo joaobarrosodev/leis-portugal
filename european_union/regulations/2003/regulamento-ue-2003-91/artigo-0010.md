@@ -1,13 +1,17 @@
-###### Artigo 10.º — Medidas de execução
+###### Artigo 10.º
 
-As seguintes medidas de execução devem ser tomadas nos termos do n.o 2 do artigo 11.o:
+Medidas de execução
 
-a) Adaptação dos limiares da declaração simplificada (artigo 4.o);
+1. As disposições em matéria de transmissão dos dados ao Eurostat são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 11.º.
 
-b) Adaptação das definições e adopção de definições adicionais (artigo 3.o);
+2. A Comissão aprova as seguintes medidas de execução:
 
-c) Adaptação do conteúdo dos anexos (artigo 4.o);
+a) Adaptação dos limiares da declaração simplificada (artigo 4.º);
 
-d) Disposições de transmissão dos dados ao Eurostat (artigo 6.o);
+b) Adaptação das definições e previsão de definições adicionais (n.º 2 do artigo 3.º);
 
-e) Definição de directrizes para os relatórios sobre a qualidade e comparabilidade dos resultados (artigos 8.o e 9.o).
+c) Adaptação do conteúdo dos anexos (artigo 4.º);
+
+d) Definição das informações a prestar para os relatórios sobre a qualidade e comparabilidade dos resultados (n.º 2 do artigo 8.º).
+
+Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º.
