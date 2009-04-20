@@ -42,7 +42,7 @@ ii) com uma regularidade ou frequência claramente equiparáveis a um horário.
 
 3*I*. Navio atracado, um navio amarrado com segurança ou atracado num porto comunitário em operações de carga ou descarga e em estada (*hotelling*), inclusivamente quando não está a efectuar operações de carga.
 
-3*J*. Navio de navegação interior, um navio particularmente destinado a utilização numa via navegável interior definida na Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([^10^](http://publications.europa.eu/resource/cellar/c1b50a78-4ee7-4306-9d09-62ef790a0c87.0018.03/DOC_1#E0011)), incluindo qualquer navio:
+3*J*. Navio de navegação interior, um navio particularmente destinado a utilização numa via navegável interior definida na Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([^10^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#E0010)), incluindo qualquer navio:
 
 i) detentor de um certificado comunitário para embarcações de navegação interior, conforme definido na Directiva 82/714/CEE,
 
