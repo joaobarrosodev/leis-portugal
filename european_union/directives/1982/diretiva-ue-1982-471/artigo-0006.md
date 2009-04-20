@@ -1,8 +1,8 @@
 ###### Artigo 6º
 
-1. As alterações a introduzir no anexo em consequência da evolução dos conhecimentos científicos ou técnicos são adoptadas segundo o procedimento previsto no artigo 13º. Para esse efeito, a Comissão consulta o Comité Científico da Alimentação Animal e o Comité Científico da Alimentação Humana, no que respeita aos produtos referidos nos pontos 1.1 e 1.2 do Anexo.
+1. A Comissão aprova as alterações a introduzir no anexo em consequência da evolução dos conhecimentos científicos ou técnicos. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 13.º. No que diz respeito aos produtos referidos nos pontos 1.1 e 1.2 do anexo, a Comissão consulta o Comité Científico da Alimentação Animal e o Comité Científico da Alimentação Humana.
 
-Todavia, no que respeita aos produtos obtidos a partir de leveduras do género «Candida» cultivadas em n-alcanos e referidas no nº 1 do artigo 4º, essas deliberações são deliberadas segundo o procedimento previsto no artigo 13º num prazo de dois anos a contar da notificação da presente directiva e após consulta do Comité Científico da Alimentação Animal e do Comité Científico da Alimentação Humana.
+Todavia, no que diz respeito aos produtos obtidos a partir de leveduras do género «Cândida» cultivadas em n-alcanos e referidas no n.º 1 do artigo 4.º, a Comissão toma posição no prazo de dois anos a contar da notificação da presente directiva e após consulta do Comité Científico da Alimentação Animal e do Comité Científico da Alimentação Humana.
 
 2. Para a alteração do anexo são observados os seguintes princípios:
 
@@ -16,4 +16,4 @@ c) Seja controlável nos alimentos.
 
 B. O produto relativamente ao qual não se encontre preenchida alguma das condições enumeradas no ponto A é eliminado do anexo.
 
-3. Os critérios que permitem caracterizar os produtos referidos na presente directiva, nomeadamente os critérios de composição e de pureza assim como as propriedades físico-químicas e biológicas podem ser fixados, tendo em conta os conhecimentos científicos ou técnicos segundo o procedimento previsto no artigo 13º.
+3. Os critérios que permitem caracterizar os produtos referidos na presente directiva, nomeadamente os critérios de composição e de pureza, assim como as propriedades físico-químicas e biológicas, podem ser fixados pela Comissão, tendo em conta os conhecimentos científicos ou técnicos. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 13.º.

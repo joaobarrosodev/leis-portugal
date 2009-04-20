@@ -4,7 +4,7 @@
 
 2. O Conselho, sob proposta da Comissão, adopta as linhas directrizes segundo as quais devem ser elaborados os processos referidos no nº 1, de modo a que essas linhas directrizes sejam aplicáveis, o mais tardar, na data da aplicação da presente directiva.
 
-As modificações a introduzir, posteriormente, nas linhas directrizes, em consequência da evolução dos conhecimentos científicos ou técnicos, são adoptados segundo o procedimento previsto no artigo 13º.
+As modificações a introduzir, posteriormente, nas linhas directrizes, em consequência da evolução dos conhecimentos científicos ou técnicos, [**►M22**](http://publications.europa.eu/resource/celex/32009R0219) são aprovados pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 13.º **◄**.
 
 3. Os Estados-membros e a Comissão, assim como os outros destinatários do processo, referidos no nº 1, velam, mediante pedido justificado do requerente, por que as informações cuja difusão poderia atentar contra os direitos da propriedade industrial ou comercial sejam consideradas confidenciais.
 
