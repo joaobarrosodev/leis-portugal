@@ -1,0 +1,13 @@
+### 6. FORRAGENS E OUTROS ALIMENTOS GROSSEIROS
+
+| Número | Designação | Descrição | Declarações obrigatórias |
+| --- | --- | --- | --- |
+| (1) | (2) | (3) | (4) |
+| 6.01 | Farinha de luzerna [(^1^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0040) | Produto obtido por secagem e moenda de plantas jovens de luzerna *Medicago sativa* L. e *Medicago* var. *Martyn*.; pode, no entanto, conter até 20 % de plantas jovens de trevo ou de outras plantas forrageiras que tenham sido sujeitas a secagem e moenda juntamente com a luzerna | Proteína bruta Fibra bruta Cinza insolúvel em HCl, quando > 3,5 % da matéria seca |
+| 6.02 | Bagaço de luzerna | Subproduto seco da luzerna após extracção mecânica do suco | Proteína bruta |
+| 6.03 | Concentrado proteico de luzerna | Produto obtido por secagem artificial de fracções de suco de luzerna obtido por pressão, submetido a centrifugação e a tratamento térmico a fim de precipitar as proteínas | Caroteno Proteína bruta |
+| 6.04 | Farinha de trevo [(^2^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0041) | Produto obtido por secagem e moenda de plantas jovens de trevo *Trifolium spp*.; pode, no entanto, conter até 20 % de plantas jovens de luzerna ou de outras plantas forrageiras que tenham sido sujeitas a secagem e moenda juntamente com o trevo | Proteína bruta Fibra bruta Cinza insolúvel em HCl, quando > 3,5 % da matéria seca |
+| 6.05 | Farinha de erva [(^1^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0040) [(^2^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0041) | Produto obtido por secagem e moenda de plantas forrageiras jovens | Proteína bruta Fibra bruta Cinza insolúvel em HCl, quando > 3,5 % da matéria seca |
+| 6.06 | Palha de cereais [(^3^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0042) | Palha de cereais |  |
+| 6.07 | Palha de cereais tratada [(^4^)](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0043) | Produto obtido por tratamento adequado de palha de cereais | Sódio, se tratada com NaOH |
+| (^1^)O termo «farinha» pode ser substituído por «pellets». O método de secagem também pode ser indicado na designação. (^2^)Esta designação pode ser completada com a espécie de planta forrageira. (^3^)Esta designação deve ser completada com a espécie de cereal. (^4^)Esta designação deve ser completada com a natureza do tratamento químico efectuado. |  |  |  |

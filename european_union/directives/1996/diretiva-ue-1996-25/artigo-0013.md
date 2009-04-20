@@ -1,13 +1,15 @@
-###### Artigo 13º
+###### Artigo 13.º
 
-1. A Comissão será assistida pelo Comité permanente dos alimentos para animais, criado pela Decisão 70/372/CEE (16), adiante designado «comité».
+1. A Comissão é assistida pelo Comité Permanente da Cadeia Alimentar e da Saúde Animal, instituído pelo artigo 58.º do Regulamento (CE) n.º 178/2002 ([^17^](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0017)).
 
-2. Quando se faça referência ao procedimento previsto no presente artigo, o comité será convocado a breve prazo pelo presidente, por sua própria iniciativa ou a pedido do representante de um Estado-membro.
+2. Sempre que se faça referência ao presente artigo, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE ([^18^](http://publications.europa.eu/resource/cellar/5d1827b9-c231-4f22-aa2f-118275c24c02.0018.03/DOC_1#E0018)).
 
-3. O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-4. a) A Comissão adoptará as medidas projectadas desde que sejam conformes com o parecer do comité.
+3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
-b) Se as medidas projectadas não forem conformes com o parecer do comité, ou na falta de parecer, a Comissão submeterá imediatamente ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada.
+4. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 e a alínea b) do n.º 5 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
-Se, no termo de um prazo de três meses a contar da data em que a proposta lhe foi submetida, o Conselho não tiver deliberado, a Comissão adoptará as medidas propostas, excepto se o Conselho se pronunciar por maioria simples contra as medidas em causa.
+Os prazos previstos na alínea c) do n.º 3 e nas alíneas b) e e) do n.º 4 do artigo 5.º-A da Decisão 1999/468/CE são de dois meses, um mês e dois meses, respectivamente.
+
+5. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1, 2, 4 e 6 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
