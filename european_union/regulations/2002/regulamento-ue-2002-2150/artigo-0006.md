@@ -1,17 +1,19 @@
 ###### Artigo 6.º — Medidas de execução
 
-As medidas necessárias à execução do presente regulamento serão aprovadas nos termos do procedimento fixado no n.o 2 do artigo 7.o Entre estas medidas incluir-se-ão:
+1. As medidas necessárias à execução do presente regulamento são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 7.º.
 
-a) Medidas de adaptação ao progresso económico e técnico no domínio da recolha e tratamento estatístico dos dados, bem como o tratamento e da transmissão dos resultados;
+Estas medidas referem-se, nomeadamente:
 
-b) Medidas de adaptação das especificações enumeradas nos anexos I, II e III;
+a) Ao apuramento de resultados nos termos dos n.^os^ 2, 3 e 4 do artigo 3.º, atendendo às estruturas económicas e condições técnicas dos Estados-Membros. Tais medidas podem permitir que determinados Estados-Membros não publiquem certos artigos na discriminação, desde que se prove que o impacto sobre a qualidade das estatísticas é limitado. Caso sejam concedidas isenções, deve ser compilada a quantidade total de resíduos para cada artigo enumerado no ponto 1 da Secção 2 e no ponto 1 da Secção 8 do Anexo I;
 
-c) Para efeitos da apresentação de resultados em conformidade com os n.os 2, 3 e 4 do artigo 3.o, e atendendo às estruturas económicas e condições técnicas dos Estados-Membros; tais medidas de execução podem permitir que determinados Estados-Membros não publiquem certos artigos na discriminação, desde que se prove que o impacto sobre a qualidade das estatísticas é limitado. Sempre que sejam concedidas isenções, deverá ser compilada a quantidade total de resíduos para cada artigo enumerado no ponto 1 da secção 2 e no ponto 1 da secção 8 do anexo I;
+b) À fixação do formato apropriado para a transmissão dos resultados pelos Estados-Membros no prazo de dois anos a contar da data de entrada em vigor do presente regulamento.
 
-d) Medidas para a definição dos critérios apropriados de avaliação da qualidade e o conteúdo dos relatórios de qualidade referidos na secção 7 dos anexos I e II;
+2. No entanto, as medidas que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, relativas, em especial, aos fins a seguir indicados, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 7.º:
 
-e) No prazo de dois anos a contar da data de entrada em vigor do presente regulamento, medidas que estabeleçam o formato apropriado para a transmissão dos resultados pelos Estados-Membros;
+a) Adaptação ao progresso económico e técnico no domínio da recolha e tratamento estatístico dos dados e do tratamento e transmissão dos resultados;
 
-f) Medidas para a elaboração da lista para a concessão aos Estados-Membros de períodos transitórios e derrogações, conforme preceituado no artigo 4.o;
+b) Adaptação das especificações enumeradas nos anexos I, II e III;
 
-g) Medidas para a execução dos resultados dos estudos-piloto, tal como especificado no n.o 3 do artigo 4.o e no n.o 1 do artigo 5.o
+c) Definição dos critérios de avaliação de qualidade apropriados e do conteúdo dos relatórios de qualidade referidos na secção 7 dos anexos I e II;
+
+d) Aplicação dos resultados dos estudos-piloto, nos termos do n.º 3 do artigo 4.º e do n.º 1 do artigo 5.º.

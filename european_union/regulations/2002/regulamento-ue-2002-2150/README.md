@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-12-09 | Regulamento (CE) n.° 2150/2002 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2002 |
 | 2005-06-14 | REGULAMENTO (CE) N. o 574/2004 e mais 1 ato |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1893/2006 |
+| 2009-04-20 | REGULAMENTO (CE) N. o 221/2009 |
