@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-29 | Regulamento (CE) n.° 725/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004 |
+| 2009-04-20 | DECISÃO DA COMISSÃO de 23 de Janeiro de 2009 e mais 1 ato |

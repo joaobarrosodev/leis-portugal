@@ -1,0 +1,5 @@
+#### Regra 12 Disposições de protecção equivalentes
+
+1 Uma Administração pode autorizar um navio ou um grupo de navios autorizados a arvorar o seu pavilhão a aplicar medidas de segurança equivalentes às prescritas no presente capítulo ou na parte A do Código ISPS, desde que tais medidas de protecção sejam pelo menos tão eficazes quanto as prescritas no presente capítulo ou na parte A do Código ISPS. As Administrações que autorizem tais medidas de protecção devem comunicar os respectivos elementos à Organização.
+
+2 No quadro da aplicação das disposições do presente capítulo e da parte A do Código ISP, um Governo Contratante pode autorizar uma instalação portuária ou um grupo de instalações portuárias situadas no seu território, à excepção das abrangidas por convénios celebrados nos termos da regra 11, a aplicar medidas de protecção equivalentes às prescritas no presente capítulo ou na parte A do Código ISP, desde que tais medidas de segurança sejam pelo menos tão eficazes quanto as prescritas no presente capítulo ou na parte A do Código ISP. Os Governos Contratantes que autorizem tais medidas de protecção devem comunicar os respectivos elementos à Organização.

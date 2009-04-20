@@ -1,0 +1,3 @@
+## AVERBAMENTO DE VERIFICAÇAÕES
+
+---
