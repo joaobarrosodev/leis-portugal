@@ -12,7 +12,7 @@ d) Beneficiar de direito de antena nos serviços públicos de rádio e televisã
 
 e) Beneficiar de todos os direitos e regalias atribuídos por lei às pessoas colectivas de utilidade pública;
 
-f) Beneficiar de isenção de custas e preparos judiciais e de imposto do selo;
+f) Beneficiar de isenção de imposto do selo;
 
 g) Solicitar e obter das entidades competentes as informações e a documentação que lhes permitam acompanhar a definição e execução das políticas de imigração;
 
@@ -23,3 +23,5 @@ i) Participar, junto das autarquias locais, na definição e execução das pol�
 j) Beneficiar de apoio técnico e financeiro por parte do Estado, nos termos do presente diploma.
 
 2 - Os direitos previstos nas alíneas a) a f) do número anterior só podem ser exercidos pelas associações cuja representatividade seja reconhecida, nos termos dos artigos 3.º e 4.º do presente diploma e do artigo 5.º da Lei n.º 115/99, de 3 de Agosto.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 34/2008 - Diário da República n.º 40/2008, Série I de 2008-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2008-247448), em vigor a partir de 2009-04-20

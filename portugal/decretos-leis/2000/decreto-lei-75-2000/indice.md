@@ -42,4 +42,6 @@
 
 [Artigo 20.º — Disposição transitória](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — (ver modelos no documento original)
