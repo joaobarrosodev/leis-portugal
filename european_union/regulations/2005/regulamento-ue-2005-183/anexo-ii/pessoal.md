@@ -1,0 +1,3 @@
+### PESSOAL
+
+As empresas do sector dos alimentos para animais devem dispor de pessoal suficiente com as competências e as qualificações requeridas para a produção dos produtos em causa. Deve ser elaborado e posto à disposição das autoridades fiscalizadoras competentes um organigrama que especifique as qualificações (por exemplo, diplomas, experiência profissional) e as responsabilidades do pessoal de supervisão. Todo o pessoal deve ser informado claramente por escrito das suas tarefas, responsabilidades e competências, nomeadamente sempre que houver alterações, a fim de se obter a qualidade desejada do produto.
