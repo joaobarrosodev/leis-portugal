@@ -4,7 +4,7 @@
 
 2. Os Estados-Membros asseguram que o oferente possa exigir que todos os titulares dos valores mobiliários remanescentes lhe transmitam esses valores mobiliários com base num preço justo. Os Estados-Membros devem estabelecer este direito em uma das situações seguintes:
 
-a) O oferente detenha valores mobiliários que representem pelo menos 90 % do capital com direito de voto e 90 % dos direitos de voto da sociedade visada; ou
+a) O oferente detenha valores mobiliários que representem pelo menos 90 % do capital com direito de voto e 90 % dos direitos de voto da sociedade visada;
 
 b) O oferente tenha adquirido ou celebrado um contrato firme para adquirir, na sequência da aceitação da oferta, valores mobiliários que representem pelo menos 90 % do capital da sociedade visada com direito de voto e 90 % dos direitos de voto abrangidos pela oferta.
 

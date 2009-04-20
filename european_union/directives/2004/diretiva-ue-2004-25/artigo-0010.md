@@ -24,6 +24,6 @@ j) Os acordos significativos em que a sociedade seja parte e que entrem em vigor
 
 k) Os acordos entre a sociedade e os membros do órgão de administração ou trabalhadores que prevejam indemnizações em caso de pedido de demissão do trabalhador, despedimento sem justa causa ou cessação da relação de trabalho na sequência de uma oferta pública de aquisição.
 
-2. As informações previstas no n.º 1 devem ser publicadas no relatório de gestão da sociedade a que se refere o artigo 46.º da Directiva 78/660/CEE [([^13])](http://publications.europa.eu/resource/cellar/35eff5d1-4ef3-449f-8c12-26e7b85856ed.0010.03/DOC_1#ntr13-L_2004142PT.01001201-E0013) e o artigo 36.º da Directiva 83/349/CEE [([^14])](http://publications.europa.eu/resource/cellar/35eff5d1-4ef3-449f-8c12-26e7b85856ed.0010.03/DOC_1#ntr14-L_2004142PT.01001201-E0014).
+2. As informações previstas no n.º 1 devem ser publicadas no relatório de gestão da sociedade a que se refere o artigo 46.º da Directiva 78/660/CEE ([^13^](http://publications.europa.eu/resource/cellar/87649147-08d5-4863-aa7d-48e32ecd56c5.0018.03/DOC_1#E0013)) e o artigo 36.º da Directiva 83/349/CEE ([^14^](http://publications.europa.eu/resource/cellar/87649147-08d5-4863-aa7d-48e32ecd56c5.0018.03/DOC_1#E0014)).
 
 3. Os Estados-Membros asseguram que, nas sociedades cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado de um Estado-Membro, o órgão de administração apresente um relatório explicativo sobre as matérias a que se refere o n.º 1 à assembleia geral anual de accionistas.

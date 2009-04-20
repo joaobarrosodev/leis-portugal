@@ -16,4 +16,4 @@ f) «Partes na oferta»: o oferente, os membros do órgão de administração do
 
 g) «Valores mobiliários com voto plural»: valores mobiliários pertencentes a uma categoria distinta e separada e com direito a mais de um voto.
 
-2. Para efeitos do disposto na alínea d) do n.º 1, as pessoas controladas por outra pessoa, na acepção do artigo 87.º da Directiva 2001/34/CE [([^12])](http://publications.europa.eu/resource/cellar/35eff5d1-4ef3-449f-8c12-26e7b85856ed.0010.03/DOC_1#ntr12-L_2004142PT.01001201-E0012), são consideradas pessoas que actuam em concertação com essa pessoa e entre si.
+2. Para efeitos do disposto na alínea d) do n.º 1, as pessoas controladas por outra pessoa, na acepção do artigo 87.º da Directiva 2001/34/CE ([^12^](http://publications.europa.eu/resource/cellar/87649147-08d5-4863-aa7d-48e32ecd56c5.0018.03/DOC_1#E0012)), são consideradas pessoas que actuam em concertação com essa pessoa e entre si.

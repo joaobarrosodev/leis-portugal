@@ -36,6 +36,6 @@ m) A identidade das pessoas que actuam em concertação com o oferente ou com a 
 
 n) A legislação nacional que será aplicável aos contratos celebrados entre o oferente e os titulares de valores mobiliários da sociedade visada, na sequência da oferta, bem como os tribunais competentes.
 
-4. A Comissão aprovará, nos termos do n.º 2 do artigo 18.º, as regras de aplicação do n.º 3 do presente artigo.
+4. A Comissão pode aprovar regras que alteram a lista constante do n.º 3. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 18.º.
 
 5. Os Estados-Membros asseguram que as partes numa oferta sejam, em qualquer momento, obrigadas a fornecer às autoridades de supervisão do respectivo Estado-Membro, a pedido destas, quaisquer informações de que disponham respeitantes à oferta e que sejam necessárias para o desempenho das funções dessas autoridades.
