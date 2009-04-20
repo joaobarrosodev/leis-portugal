@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-04-30 | Regulamento (CE) n.° 789/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004 |
+| 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |

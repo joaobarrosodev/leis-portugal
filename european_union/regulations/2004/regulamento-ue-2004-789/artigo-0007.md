@@ -1,9 +1,9 @@
-###### Artigo 7.º — Comité
+###### Artigo 7.º — Procedimento de comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ("comité"), instituído no artigo 3.o do Regulamento (CE) n.o 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) e que altera determinados regulamentos em vigor no domínio da segurança marítima e da prevenção da poluição por navios [10].
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/9d48d873-609c-4441-81eb-3c99cab3c3a6.0018.03/DOC_1#E0010)).
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.o e 7.o da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.o
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 
-O prazo previsto no n.o 6 do artigo 5.o da Decisão 1999/468/CE é de dois meses.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de dois meses.
 
-3. O comité aprovará o seu regulamento interno.
+3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
