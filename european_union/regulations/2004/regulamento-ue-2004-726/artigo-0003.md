@@ -12,10 +12,12 @@ Podem ainda ser sujeitos a uma autorização desse tipo os medicamentos veterin�
 
 3. Um medicamento genérico de um medicamento de referência autorizado pela Comunidade pode ser autorizado pelas autoridades competentes dos Estados-Membros em conformidade com a Directiva 2001/83/CE e com a Directiva 2001/82/CE, nas seguintes condições:
 
-a) O pedido de autorização deve ser apresentado ao abrigo do artigo 10.o da Directiva 2001/83/CE ou do artigo 13.o da Directiva 2001/82/CE;
+a) O pedido de autorização deve ser apresentado ao abrigo do artigo 10.º da Directiva 2001/83/CE ou do artigo 13.º da Directiva 2001/82/CE;
 
-b) O resumo das características do medicamento deve ser perfeitamente conforme ao do medicamento autorizado pela Comunidade, excepto no caso de partes do resumo das características do medicamento relativas às indicações ou às dosagens estarem ainda abrangidas pelo direito das patentes no momento da comercialização do medicamento genérico - e
+b) O resumo das características do medicamento deve ser perfeitamente conforme ao do medicamento autorizado pela Comunidade, excepto no caso de partes do resumo das características do medicamento relativas às indicações ou às dosagens estarem ainda abrangidas pelo direito das patentes no momento da comercialização do medicamento genérico — e
 
 c) O medicamento genérico deve ser autorizado com o mesmo nome em todos os Estados-Membros em que o pedido tenha sido apresentado. Para efeitos desta disposição, todas as versões linguísticas da DCI (denominação comum internacional) devem ser consideradas como sendo o mesmo nome.
 
-4. Após consulta ao comité competente da Agência, o Anexo pode ser reexaminado à luz dos progressos técnicos e científicos para que lhe sejam introduzidas as alterações necessárias, sem que se amplie o âmbito do procedimento centralizado. Essas alterações são aprovadas nos termos do n.o 2 do artigo 87.o
+4. Após consulta ao comité competente da Agência, a Comissão pode adaptar o anexo à luz dos progressos técnicos e científicos e aprovar as alterações necessárias, sem ampliar o âmbito do procedimento centralizado.
+
+Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.

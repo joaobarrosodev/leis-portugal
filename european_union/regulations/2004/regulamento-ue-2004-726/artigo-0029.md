@@ -1,3 +1,3 @@
 ###### Artigo 29.º
 
-Qualquer alteração necessária para actualizar as disposições do presente Capítulo, por forma a ter em conta os avanços científicos e técnicos, é aprovada nos termos do n.o 2 do artigo 87.o
+A Comissão pode aprovar qualquer alteração necessária para actualizar o disposto no presente capítulo, por forma a ter em conta os avanços científicos e técnicos. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.

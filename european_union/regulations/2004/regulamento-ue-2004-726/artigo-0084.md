@@ -6,6 +6,6 @@ Os Estados-Membros devem informar a Comissão destas disposições até 31 de De
 
 2. Os Estados-Membros informam imediatamente a Comissão do início de qualquer processo contencioso relativo a infracções ao presente regulamento.
 
-3. A pedido da Agência, a Comissão pode sujeitar os titulares de autorizações de introdução no mercado concedidas ao abrigo do presente regulamento a sanções financeiras em caso de incumprimento de certas obrigações previstas no quadro dessas autorizações. Os montantes máximos, bem como as condições e as modalidades de pagamento dessas sanções, são fixados pela Comissão nos termos do n.o 2 do artigo 87.o
+3. [**►M3**](http://publications.europa.eu/resource/celex/32009R0219) A pedido da Agência, a Comissão pode aplicar aos titulares de autorizações de introdução no mercado concedidas ao abrigo do presente regulamento sanções pecuniárias em caso de incumprimento de certas obrigações previstas no quadro dessas autorizações. Os montantes máximos, as condições e as formas de cumprimento dessas sanções são fixados pela Comissão. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.**◄**
 
 A Comissão publica os nomes dos titulares de autorizações de introdução no mercado envolvidos, bem como o montante e o motivo das sanções financeiras aplicadas.
