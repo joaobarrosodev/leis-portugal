@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Confidencialidade e divulgação de informações
 
-1. Ao executar a presente directiva, a Comissão tomará medidas adequadas, em conformidade com a Decisão 2001/844/CE, CECA, Euratom [([^6])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr6-L_2005310PT.01002801-E0006), para proteger as informações sujeitas ao requisito de confidencialidade a que tenha acesso ou que lhe sejam comunicadas pelos Estados-Membros.
+1. Ao executar a presente directiva, a Comissão tomará medidas adequadas, em conformidade com a Decisão 2001/844/CE, CECA, Euratom ([^6^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0006)), para proteger as informações sujeitas ao requisito de confidencialidade a que tenha acesso ou que lhe sejam comunicadas pelos Estados-Membros.
 
 Os Estados-Membros tomarão medidas equivalentes em conformidade com a legislação nacional aplicável.
 

@@ -10,19 +10,17 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr1-L_2005310PT.01002801-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr2-L_2005310PT.01002801-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^3])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr3-L_2005310PT.01002801-E0003),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0003)),
 
 (1) Os incidentes de segurança resultantes do terrorismo contam-se entre as ameaças mais graves para os ideais de democracia, de liberdade e de paz que constituem a própria essência da União Europeia.
 
 (2) As pessoas, as infra-estruturas e os equipamentos nos portos deverão ser protegidos contra os incidentes de segurança e os respectivos efeitos devastadores. Essa protecção beneficiará os utilizadores dos transportes, a economia e o conjunto da sociedade.
 
-(3) O Parlamento Europeu e o Conselho da União Europeia adoptaram o Regulamento (CE) n.º 725/2004, de 31 de Março de 2004, relativo ao reforço da segurança dos navios e das instalações portuárias [([^4])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr4-L_2005310PT.01002801-E0004). As medidas de protecção do transporte marítimo previstas nesse regulamento são apenas uma parte das medidas necessárias para garantir um nível de segurança adequado em toda a cadeia de transporte conexa. O âmbito de aplicação desse regulamento limita-se às medidas de segurança a bordo dos navios e na interface navio/porto imediata.
+(3) O Parlamento Europeu e o Conselho da União Europeia adoptaram o Regulamento (CE) n.º 725/2004, de 31 de Março de 2004, relativo ao reforço da segurança dos navios e das instalações portuárias ([^4^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0004)). As medidas de protecção do transporte marítimo previstas nesse regulamento são apenas uma parte das medidas necessárias para garantir um nível de segurança adequado em toda a cadeia de transporte conexa. O âmbito de aplicação desse regulamento limita-se às medidas de segurança a bordo dos navios e na interface navio/porto imediata.
 
 (4) A fim de assegurar a maior protecção possível dos sectores marítimo e portuário, deverão introduzir-se medidas de segurança nos portos, que abranjam cada porto no âmbito dos limites definidos pelo Estado-Membro em causa, assegurando desse modo, através do reforço da segurança nas zonas de actividade portuária, uma maior eficácia das medidas de segurança instituídas nos termos do Regulamento (CE) n.º 725/2004. Estas medidas deverão ser aplicáveis a todos os portos que alberguem uma ou mais instalações portuárias abrangidas pelo Regulamento (CE) n.º 725/2004.
 
@@ -46,7 +44,7 @@ Considerando o seguinte:
 
 (14) A presente directiva respeita os direitos fundamentais e observa os princípios reconhecidos, nomeadamente, pela Carta dos Direitos Fundamentais da União Europeia.
 
-(15) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntr5-L_2005310PT.01002801-E0005).
+(15) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#E0005)).
 
 (16) Convirá prever um procedimento de adaptação da presente directiva a fim de ter em conta a evolução dos instrumentos internacionais e, à luz da experiência adquirida, adaptar ou complementar as disposições dos anexos sem alargar o âmbito de aplicação da presente directiva.
 

@@ -44,16 +44,32 @@
 
 [Artigo 21.º — Destinatários](artigo-0021.md)
 
+## ANEXO I
+
+[AVALIAÇÃO DA SEGURANÇA DO PORTO](anexo-i/avaliacao-da-seguranca-do-porto.md)
+
+## ANEXO II
+
+[PLANO DE SEGURANÇA DO PORTO](anexo-ii/plano-de-seguranca-do-porto.md)
+
+## ANEXO III
+
+[REQUISITOS BÁSICOS DAS ACÇÕES DE FORMAÇÃO PARA A SEGURANÇA](anexo-iii/requisitos-basicos-das-accoes-de-formacao-para-a-seguranca.md)
+
+## ANEXO IV
+
+[CONDIÇÕES A PREENCHER PELAS ORGANIZAÇÕES DE SEGURANÇA RECONHECIDAS](anexo-iv/condicoes-a-preencher-pelas-organizacoes-de-seguranca-reconh.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc1-L_2005310PT.01002801-E0001) [JO C 120 de 20.5.2005, p. 8](http://publications.europa.eu/resource/oj/JOC_2005_120_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0001)) JO C 120 de 20.5.2005, p. 8.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc2-L_2005310PT.01002801-E0002) [JO C 43 de 18.2.2005, p. 26](http://publications.europa.eu/resource/oj/JOC_2005_043_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0002)) JO C 43 de 18.2.2005, p. 26.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc3-L_2005310PT.01002801-E0003) Parecer do Parlamento Europeu de 10 de Maio de 2005 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Outubro de 2005.
+> ([^3^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 10 de Maio de 2005 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Outubro de 2005.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc4-L_2005310PT.01002801-E0004) [JO L 129 de 29.4.2004, p. 6](http://publications.europa.eu/resource/oj/JOL_2004_129_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0004)) JO L 129 de 29.4.2004, p. 6.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc5-L_2005310PT.01002801-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC) (rectificação no [JO L 269 de 19.10.1999, p. 45](http://publications.europa.eu/resource/oj/JOL_1999_269_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/d9776dd4-364e-4c37-9144-615c9d278872.0017.03/DOC_1#ntc6-L_2005310PT.01002801-E0006) [JO L 317 de 3.12.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_317_R_TOC). Decisão com a última redacção que lhe foi dada pela Decisão 2005/94/CE, Euratom ([JO L 31 de 4.2.2005, p. 66](http://publications.europa.eu/resource/oj/JOL_2005_031_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0006)) JO L 317 de 3.12.2001, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 2005/94/CE, Euratom (JO L 31 de 4.2.2005, p. 66).
