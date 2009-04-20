@@ -9,7 +9,7 @@ Os dados comunicados neste quadro só dizem respeito a serviços comerciais aér
 | Ano de referência | 2 dígitos | Tipo «yy» |  |
 | Período de referência | 2 letras | (2) Explícito (ou Statra) |  |
 | Aeroporto declarante | 4 letras | (3) OACI |  |
-| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/51ffb849-4855-4baf-8b30-fbe495f3ddca.0017.03/DOC_1#E0010) | 3 letras | (4) Informações sobre a transportadora aérea |  |
+| Informações sobre a transportadora aérea [(^1^)](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#E0010) | 3 letras | (4) Informações sobre a transportadora aérea |  |
 | Total dos passageiros transportados | 12 dígitos |  | Passageiro |
 | Total dos passageiros em trânsito directo. | 12 dígitos |  | Passageiro |
 | Total da carga e do correio carregados/descarregados | 12 dígitos |  | Tonelada |

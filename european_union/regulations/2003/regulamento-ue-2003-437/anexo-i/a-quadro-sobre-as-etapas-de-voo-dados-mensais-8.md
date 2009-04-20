@@ -1,4 +1,4 @@
-### A. Quadro sobre as etapas de voo [dados mensais ([^8^](http://publications.europa.eu/resource/cellar/51ffb849-4855-4baf-8b30-fbe495f3ddca.0017.03/DOC_1#E0008))]
+### A. Quadro sobre as etapas de voo [dados mensais ([^8^](http://publications.europa.eu/resource/cellar/9e1274a4-3993-470b-92cd-6123b697c0d9.0017.03/DOC_1#E0008))]
 
 Os dados comunicados neste quadro só dizem respeito a serviços comerciais aéreos.
 
