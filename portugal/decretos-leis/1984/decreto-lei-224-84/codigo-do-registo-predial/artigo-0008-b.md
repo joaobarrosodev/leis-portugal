@@ -14,7 +14,7 @@ e) As instituições de crédito e as sociedades financeiras quando intervenham 
 
 f) As demais entidades que sejam sujeitos activos do facto sujeito a registo.
 
-2 - No caso de, em resultado da aplicação das alíneas do número anterior, deverem estar obrigadas a promover o registo do mesmo facto a mais de uma entidade, a obrigação de registar compete apenas àquela que figurar em primeiro lugar na ordem ali estabelecida.
+2 - No caso de, em resultado da aplicação das alíneas do número anterior, deverem estar obrigadas a promover o registo do mesmo facto mais de uma entidade, a obrigação de registar compete apenas àquela que figurar em primeiro lugar na ordem ali estabelecida.
 
 3 - Estão ainda obrigados a promover o registo:
 
@@ -27,5 +27,7 @@ c) Os agentes de execução quanto ao registo das penhoras e os administradores 
 4 - No caso das entidades referidas nas alíneas c) e e) do n.º 1, a obrigatoriedade de promover o registo estende-se a todos os factos constantes do mesmo título.
 
 5 - A obrigação de pedir o registo cessa no caso de este se mostrar promovido por qualquer outra entidade que tenha legitimidade.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), em vigor a partir de 2008-07-21
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21

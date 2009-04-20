@@ -12,9 +12,11 @@
 
 6 - Tratando-se de prédio não descrito, deve indicar-se em declaração complementar o nome, estado e residência dos proprietários ou possuidores imediatamente anteriores ao transmitente, salvo se o apresentante alegar na declaração as razões justificativas do seu desconhecimento.
 
-7 - Se o registo recair sobre quota-parte de prédio indiviso, não descrito, deve declarar-se complementarmente o nome, o estado e a residência de todos os comproprietários.
+7 - Se o registo recair sobre quota-parte de prédio indiviso não descrito, deve declarar-se complementarmente o nome, o estado e a residência de todos os comproprietários.
 
 8 - (Revogado).
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), em vigor a partir de 2008-07-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

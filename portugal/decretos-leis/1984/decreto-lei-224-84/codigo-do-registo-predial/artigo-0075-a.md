@@ -22,12 +22,14 @@ h) Averbamentos à descrição de factos que constem de documento oficial;
 
 i) Actualização da inscrição quanto à identificação dos sujeitos dos factos inscritos;
 
-j) Desanexação dos lotes individualizados em operação de loteamento inscrita e abertura das respectivas descrições;
+j) Desanexação dos lotes individualizados em operação de transformação fundiária decorrente de loteamento inscrito e abertura das respectivas descrições;
 
 l) Abertura das descrições subordinadas da propriedade horizontal inscrita;
 
 m) Abertura das descrições das fracções temporais do direito de habitação periódica inscrito.
 
 3 - Os oficiais dos registos têm ainda a competência que lhes seja delegada pelo conservador.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), em vigor a partir de 2008-07-21
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
