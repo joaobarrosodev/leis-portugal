@@ -34,8 +34,8 @@ b) Um navio petroleiro, de porte bruto igual ou superior a 600 e inferior a 5 00
 
 14. «Petróleos e fracções petrolíferas pesados»;
 
-a) Petróleo bruto com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ([^9^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#E0009));
+a) Petróleo bruto com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ([^9^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0009));
 
-b) Fuelóleo com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ou uma viscosidade cinemática, a 50 °C, superior a 180 mm^2^/s ([^10^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#E0010));
+b) Fuelóleo com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ou uma viscosidade cinemática, a 50 °C, superior a 180 mm^2^/s ([^10^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0010));
 
 c) betumes e alcatrões e respectivas emulsões.

@@ -1,9 +1,7 @@
-###### Artigo 10.º — Procedimento de comitologia
+###### Artigo 10.º
 
-1. A Comissão é assistida por um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (a seguir designado por COSS), instituído pelo artigo 3.º do Regulamento (CE) n.º 2099/2002, de 5 de Novembro de 2002, do Parlamento Europeu e do Conselho, que estabelece o Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^11^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#E0011)).
+Procedimento de comité
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0011)).
 
-O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é fixado em três meses.
-
-3. O Comité aprovará o seu regulamento interno.
+2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.

@@ -20,7 +20,7 @@
 
 [Artigo 9.º — Notificação da OMI](artigo-0009.md)
 
-[Artigo 10.º — Procedimento de comitologia](artigo-0010.md)
+[Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º — Procedimento de alteração](artigo-0011.md)
 
@@ -30,26 +30,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0001)) JO C 212 E de 25.7.2000, p. 121 e
+> ([^1^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0001)) JO C 212 E de 25.7.2000, p. 121 e
 
 > JO C 154 E de 29.5.2001, p. 41.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0002)) JO C 14 de 16.1.2001, p. 22.
+> ([^2^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0002)) JO C 14 de 16.1.2001, p. 22.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0003)) JO C 22 de 24.1.2001, p. 19.
+> ([^3^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0003)) JO C 22 de 24.1.2001, p. 19.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 30 de Novembro de 2000 (JO C 228 de 13.8.2001, p. 140), Posição Comum do Conselho de 7 de Agosto de 2001 (JO C 307 de 31.10.2001, p. 41) e Decisão do Parlamento Europeu de 13 de Dezembro de 2001.
+> ([^4^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 30 de Novembro de 2000 (JO C 228 de 13.8.2001, p. 140), Posição Comum do Conselho de 7 de Agosto de 2001 (JO C 307 de 31.10.2001, p. 41) e Decisão do Parlamento Europeu de 13 de Dezembro de 2001.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0005)) JO C 91 de 28.3.1994, p. 301.
+> ([^5^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0005)) JO C 91 de 28.3.1994, p. 301.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0006)) JO C 271 de 7.10.1993, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0006)) JO C 271 de 7.10.1993, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
+> ([^7^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0008)) Regulamento (CE) n.º 2978/94 do Conselho, de 21 de Novembro de 1994, relativo à aplicação da resolução A.747 (18) da OMI sobre o cálculo da arqueação dos tanques de lastro dos navios petroleiros com tanques de lastro segregado (JO L 319 de 12.12.1994, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0008)) Regulamento (CE) n.º 2978/94 do Conselho, de 21 de Novembro de 1994, relativo à aplicação da resolução A.747 (18) da OMI sobre o cálculo da arqueação dos tanques de lastro dos navios petroleiros com tanques de lastro segregado (JO L 319 de 12.12.1994, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0009)) Correspondente a um grau API inferior a 25,7.
+> ([^9^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0009)) Correspondente a um grau API inferior a 25,7.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0010)) Correspondente a uma viscosidade cinemática superior a 180 cSt.
+> ([^10^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0010)) Correspondente a uma viscosidade cinemática superior a 180 cSt.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/b03c9c9b-ff8a-4a45-a564-d70998a7cd5a.0018.03/DOC_1#src.E0011)) JO L 324 de 29.11.2002, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#src.E0011)) JO L 324 de 29.11.2002, p. 1.
