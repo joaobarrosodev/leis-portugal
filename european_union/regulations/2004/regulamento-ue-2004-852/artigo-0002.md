@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 a) «Higiene dos géneros alimentícios», a seguir designada por «higiene», as medidas e condições necessárias para controlar os riscos e assegurar que os géneros alimentícios sejam próprios para consumo humano tendo em conta a sua utilização;
 
@@ -14,7 +16,7 @@ e) «Equivalente», em relação a diferentes sistemas, capaz de alcançar os me
 
 f) «Contaminação», a presença ou introdução de um risco;
 
-g) «Água potável», água que cumpre os requisitos estabelecidos na Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, para a água destinada ao consumo humano ([^9^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#E0009));
+g) «Água potável», água que cumpre os requisitos estabelecidos na Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, para a água destinada ao consumo humano ([^1^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#E0001));
 
 h) «Água do mar limpa», água do mar ou salobre, natural, artificial ou depurada, que não contenha microrganismos, substâncias nocivas nem plâncton marinho tóxico em quantidades susceptíveis de terem uma incidência directa ou indirecta sobre a qualidade sanitária dos géneros alimentícios;
 

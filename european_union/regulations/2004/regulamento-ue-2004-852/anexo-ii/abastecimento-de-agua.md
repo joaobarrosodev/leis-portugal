@@ -1,5 +1,7 @@
 ### Abastecimento de água
 
+1.
+
 a) Deve ser providenciado um abastecimento adequado de água potável, a qual deve ser utilizada sempre que necessário para garantir a não contaminação dos géneros alimentícios.
 
 b) Pode ser utilizada água limpa nos produtos da pesca inteiros.

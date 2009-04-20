@@ -1,6 +1,8 @@
 ###### Artigo 8.º — Códigos nacionais
 
-1. Sempre que forem preparados códigos nacionais de boas práticas, estes são elaborados e divulgados por empresas dos sectores alimentares:
+1.
+
+Sempre que forem preparados códigos nacionais de boas práticas, estes são elaborados e divulgados por empresas dos sectores alimentares:
 
 a) Consultando representantes de partes cujos interesses possam ser substancialmente afectados, tais como as autoridades competentes e as associações de consumidores;
 
@@ -8,9 +10,13 @@ b) Tendo em conta os códigos de práticas pertinentes do *Codex Alimentarius*;
 
 c) Sempre que digam respeito à produção primária e às operações conexas enumeradas no anexo I, tomando em consideração as recomendações estabelecidas na parte B do anexo I.
 
-2. Os códigos nacionais podem ser elaborados sob a égide de um dos organismos nacionais de normalização referidos no anexo II da Directiva 98/34/CE ([^10^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#E0010)).
+2.
 
-3. Os Estados-Membros avaliam os códigos nacionais para se assegurarem de que:
+Os códigos nacionais podem ser elaborados sob a égide de um dos organismos nacionais de normalização referidos no anexo II da Directiva 98/34/CE ([^2^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#E0002)).
+
+3.
+
+Os Estados-Membros avaliam os códigos nacionais para se assegurarem de que:
 
 a) Foram elaborados em conformidade com o n.º 1;
 

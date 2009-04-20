@@ -44,7 +44,7 @@
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 12.º — Medidas de execução e disposições transitórias](artigo-0012.md)
+[Artigo 12.º](artigo-0012.md)
 
 [Artigo 13.º — Alteração e adaptação dos anexos I e II](artigo-0013.md)
 
@@ -128,26 +128,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0001)) JO C 365 E de 19.12.2000, p. 43.
+> ([^1^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0001)) JO L 330 de 5.12.1998, p. 32. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0002)) JO C 155 de 29.5.2001, p. 39.
+> ([^2^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0002)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 15 de Maio de 2002 (JO C 180 E de 31.7.2003, p. 267), posição comum do Conselho de 27 de Outubro de 2003 (JO C 48 E de 24.2.2004, p. 1.), posição do Parlamento Europeu de 30 de Março de 2004 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 16 de Abril de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0003)) Ver página 83 do presente Jornal Oficial.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0004)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1). Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0005)) JO L 175 de 19.7.1993, p. 1. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 22).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0006)) Ver página 22 do presente Jornal Oficial.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0007)) JO L 37 de 13.2.1993, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0009)) JO L 330 de 5.12.1998, p. 32. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0010)) Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 204 de 21.7.1998, p. 37). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0011)) Ver página 83 do presente Jornal Oficial.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/e682cba3-4313-4436-949c-85bdf59947d4.0018.03/DOC_1#src.E0012)) JO L 157 de 30.4.2004, p. 33.
+> ([^4^](http://publications.europa.eu/resource/cellar/5d24973d-52c7-4ef2-85dd-f2e10a5549eb.0018.02/DOC_2#src.E0004)) JO L 157 de 30.4.2004, p. 33.
