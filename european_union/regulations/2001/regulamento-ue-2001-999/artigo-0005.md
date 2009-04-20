@@ -22,7 +22,7 @@ Depois de o Instituto Internacional das Epizootias (OIE) ter estabelecido um pro
 
 Essa análise de risco incluirá um levantamento estatístico conclusivo da situação epidemiológica em matéria de EET no Estado-Membro ou no país terceiro requerente, recorrendo, através de um processo de despistagem, a testes rápidos. A Comissão terá em conta os critérios de classificação aceites pelo OIE.
 
-Os testes rápidos são para esse efeito aprovados nos termos do n.º 2 do artigo 24.º, e inscritos numa lista estabelecida no anexo X, capítulo C, ponto 4.
+Os testes rápidos são aprovados para o efeito pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 24.º e inscritos numa lista estabelecida no anexo X, capítulo C, ponto 4.
 
 Este processo de despistagem pode igualmente ser utilizado pelos Estados-Membros ou pelos países terceiros que, nos termos do n.º 2 do artigo 24.º, desejem fazer aprovar pela Comissão a classificação a que procederam nesta base.
 

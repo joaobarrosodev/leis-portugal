@@ -1,6 +1,6 @@
 #### Produtos
 
-Os seguintes produtos de origem animal das espécies bovina, ovina ou caprina, definidos no Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/b621d1a9-9759-42e4-b48e-ac9f931a2f09.0017.03/DOC_1#E0032)), ficam sujeitos às condições previstas nas secções B, C ou D em função da categoria de risco de EEB do país de origem:
+Os seguintes produtos de origem animal das espécies bovina, ovina ou caprina, definidos no Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/c61c1e52-9eee-48af-9248-fb91656b5f19.0017.03/DOC_1#E0032)), ficam sujeitos às condições previstas nas secções B, C ou D em função da categoria de risco de EEB do país de origem:
 
 — carne fresca,
 

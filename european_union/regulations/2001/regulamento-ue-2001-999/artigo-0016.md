@@ -26,4 +26,4 @@ Os referidos produtos devem ser acompanhados de um certificado sanitário emitid
 
 6. Para efeitos de importação para a Comunidade, os produtos de origem animal devem cumprir as condições estipuladas no anexo IX, capítulos A, C, F e G.
 
-7. O disposto nos n.^os^ 1 a 6 pode ser tornado extensivo a outros produtos de origem animal nos termos do n.º 2 do artigo 24.º As regras de execução do presente artigo devem ser aprovadas nos termos do mesmo artigo.
+7. Nos termos do procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 24.º, o disposto nos n.^os^ 1 a 6 pode ser alargado a outros produtos de origem animal. As regras de execução do presente artigo são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 24.º.

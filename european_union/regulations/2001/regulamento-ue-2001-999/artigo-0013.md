@@ -10,7 +10,7 @@ c) Todos os animais e produtos de origem animal referidos no ponto 2 do Anexo VI
 
 A pedido de um Estado-Membro e com base numa avaliação de risco favorável que tenha especialmente em conta as medidas de controlo nele aplicadas, pode ser tomada uma decisão nos termos do n.º 2 do artigo 24.º para permitir a utilização de bovinos, tal como referido no presente número, até ao fim da sua vida produtiva.
 
-Em derrogação do disposto no presente número, um Estado-Membro pode aplicar outras medidas que ofereçam um grau de protecção equivalente, se essas medidas tiverem sido aprovadas nos termos do n.º 2 do artigo 24.º
+Não obstante o disposto no presente número, os Estados-Membros podem aplicar outras medidas que proporcionem um nível de protecção equivalente com base numa avaliação de risco favorável efectuada nos termos dos artigos 24.º-A e 25.º que tenha especialmente em conta as medidas de controlo aplicadas nos Estados-Membros em causa, se essas medidas aí tiverem sido aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 24.º.
 
 2. Enquanto se aguarda a execução das medidas referidas nas alíneas b) e c) do n.º 1, a exploração em que o animal se encontrava quando se confirmou a presença de EET deve ser colocada sob controlo oficial, ficando a deslocação dos animais sensíveis às EET e dos respectivos produtos de origem animal, de e para a referida exploração sujeita à autorização da autoridade competente, por forma a assegurar a identificação e o rastreio imediatos dos animais e dos produtos de origem animal em questão.
 

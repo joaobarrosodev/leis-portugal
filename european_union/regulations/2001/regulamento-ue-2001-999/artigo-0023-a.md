@@ -2,7 +2,7 @@
 
 São aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 24.º as seguintes medidas, que se destinam a alterar elementos não essenciais do presente regulamento, designadamente completando-o:
 
-a) Aprovação dos testes rápidos a que se referem o n.º 1 do artigo 6.º e o n.º 2 do artigo 8.º;
+a) Aprovação dos testes rápidos a que se referem o terceiro parágrafo do n.º 3 do artigo 5.º, o n.º 1 do artigo 6.º, o n.º 2 do artigo 8.º e o n.º 3 do artigo 9.º;
 
 b) Adaptação da idade a que se refere o n.º 1-B do artigo 6.º;
 
@@ -20,4 +20,10 @@ h) Regras que prevejam isenções quanto às exigências de remoção e destrui�
 
 i) Aprovação dos processos de produção a que se refere o n.º 1 do artigo 9.º;
 
-j) Decisão de alargar determinadas disposições a outras espécies animais a que se refere o n.º 3 do artigo 15.º.
+j) Decisão de alargar determinadas disposições a outras espécies animais a que se refere o n.º 3 do artigo 15.º;
+
+k) Alargamento do âmbito de aplicação dos n.^os^ 1 a 6 do artigo 16.º a outros produtos de origem animal;
+
+l) Aprovação do método para confirmar a presença de EEB nos ovinos e caprinos referido no n.º 2 do artigo 20.º;
+
+m) Alteração ou aditamento dos anexos e aprovação das medidas transitórias adequadas referidas no artigo 23.º.

@@ -6,6 +6,6 @@
 
 Com base nesse relatório, a Comissão apresenta uma comunicação ao Parlamento Europeu e ao Conselho sobre a necessidade e a utilização de CSM na Comunidade no futuro, incluindo a política de informação dos consumidores.
 
-3. No que se refere aos critérios do anexo V, ponto 5, as disposições dos n.^os^ 1 e 2 não são aplicáveis aos ruminantes em que tenha sido efectuado, com resultados negativos, um teste alternativo aprovado nos termos do n.º 2 do artigo 24.º
+3. De acordo com os critérios estabelecidos no ponto 5 do anexo V, as disposições dos n.^os^ 1 e 2 não são aplicáveis aos ruminantes em que tenha sido efectuado, com resultados negativos, um teste alternativo reconhecido pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 24.º, desde que este teste conste da lista do anexo X.
 
 4. As regras de execução do presente artigo são aprovadas nos termos do n.º 2 do artigo 24.º
