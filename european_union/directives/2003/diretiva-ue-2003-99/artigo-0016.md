@@ -6,7 +6,7 @@ A Decisão 90/424/CEE é alterada do seguinte modo:
 
 1. Os Estados-Membros podem solicitar uma contribuição financeira da Comunidade para a vigilância e o controlo das zoonoses enumeradas no anexo, grupo 2, no âmbito das disposições a que se referem os n.^os^ 2 a 11 do artigo 24.º
 
-2. Com respeito ao controlo das zoonoses, a contribuição financeira da Comunidade será efectuada no quadro de um programa nacional de controlo referido no artigo 6.º do Regulamento (CE) n.º 2160/2003 do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativo à vigilância das zoonoses e dos agentes zoonóticos ([^14^](http://publications.europa.eu/resource/cellar/b15df26a-b597-49f8-b6a7-99bd2df21cbd.0017.03/DOC_1#E0014)). O nível da participação financeira comunitária será fixado num máximo de 50 % das despesas suportadas com a implementação das medidas de controlo obrigatórias.
+2. Com respeito ao controlo das zoonoses, a contribuição financeira da Comunidade será efectuada no quadro de um programa nacional de controlo referido no artigo 6.º do Regulamento (CE) n.º 2160/2003 do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003, relativo à vigilância das zoonoses e dos agentes zoonóticos ([^14^](http://publications.europa.eu/resource/cellar/12ce2054-afcd-4f62-9b87-b97ccb15e9e5.0017.03/DOC_1#E0014)). O nível da participação financeira comunitária será fixado num máximo de 50 % das despesas suportadas com a implementação das medidas de controlo obrigatórias.
 
 2. É aditado o seguinte artigo:
 

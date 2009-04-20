@@ -18,7 +18,7 @@ A Comissão enviará os relatórios referidos no n.º 1 à Autoridade Europeia p
 
 — no artigo 8.º da Directiva 64/432/CEE,
 
-— no n.º 2 do artigo 14.º da Directiva 89/397/CEE ([^13^](http://publications.europa.eu/resource/cellar/b15df26a-b597-49f8-b6a7-99bd2df21cbd.0017.03/DOC_1#E0013)),
+— no n.º 2 do artigo 14.º da Directiva 89/397/CEE ([^13^](http://publications.europa.eu/resource/cellar/12ce2054-afcd-4f62-9b87-b97ccb15e9e5.0017.03/DOC_1#E0013)),
 
 — no artigo 24.º da Decisão n.º 90/424/CEE,
 

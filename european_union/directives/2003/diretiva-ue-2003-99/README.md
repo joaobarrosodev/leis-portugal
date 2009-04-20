@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-12-12 | Directiva 2003/99/CE do Parlamento Europeu e do Conselho, de 17 de Novembro de 2003 |
 | 2007-01-01 | DIRECTIVA 2006/104/CE DO CONSELHO de 20 de Novembro de 2006 |
+| 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |

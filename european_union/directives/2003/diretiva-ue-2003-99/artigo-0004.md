@@ -10,7 +10,7 @@ b) Noutras fases da cadeia alimentar, incluindo os géneros alimentícios e os a
 
 3. A vigilância abrangerá as zoonoses e os agentes zoonóticos constantes da parte A do anexo I. Quando a situação epidemiológica num Estado-Membro o justificar, serão também vigiados as zoonoses e os agentes zoonóticos constantes da parte B do anexo I.
 
-4. O anexo I pode ser alterado, de acordo com o procedimento previsto no n.º 2 do artigo 12.º, a fim de serem aditadas ou suprimidas, nas listas nele incluídas, zoonoses ou agentes zoonóticos, tendo nomeadamente em conta os seguintes requisitos:
+4. [**►M2**](http://publications.europa.eu/resource/celex/32009R0219) A Comissão pode alterar o anexo I, a fim de acrescentar ou suprimir nas respectivas listas zoonoses ou agentes zoonóticos, tendo nomeadamente em conta os seguintes requisitos:**◄**
 
 a) A sua ocorrência em populações humanas e animais, nos géneros alimentícios e nos alimentos para animais;
 
@@ -19,6 +19,8 @@ b) A sua gravidade nos seres humanos;
 c) As respectivas consequências económicas para os serviços de saúde humana e animal e para as empresas do sector dos géneros alimentícios e dos alimentos para animais;
 
 d) As tendências epidemiológicas nas populações humanas e animais, nos alimentos para animais e nos géneros alimentícios.
+
+Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de urgência a que se refere o n.º 4 do artigo 12.º.
 
 5. A vigilância basear-se-á nos sistemas em vigor nos Estados-Membros. Todavia, sempre que necessário para facilitar a recolha e a comparação dos dados, podem ser estabelecidas modalidades para a vigilância de zoonoses e agentes zoonóticos enumerados no anexo I, de acordo com o procedimento previsto no n.º 2 do artigo 12.º e tendo em consideração outras disposições comunitárias em vigor nos domínios da saúde animal, da higiene dos géneros alimentícios e das doenças transmissíveis dos seres humanos.
 
