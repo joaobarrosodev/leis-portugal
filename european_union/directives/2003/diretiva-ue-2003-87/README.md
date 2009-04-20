@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-10-25 | Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003 |
 | 2004-11-13 | DIRECTIVA 2004/101/CE |
 | 2009-02-02 | DIRECTIVA 2008/101/CE |
+| 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
