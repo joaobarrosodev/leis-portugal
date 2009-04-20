@@ -1,0 +1,8 @@
+### MODO DE ELIMINAÇÃO DE RESÍDUOS: EMISSÕES PARA A ATMOSFERA
+
+| Compartimentos | Parâmetros cuya determinação é | Frequência mínima anual de amostragem e análise | Observações |  |
+| --- | --- | --- | --- | --- |
+| obrigatória | facultativa |  |  |  |
+| *Ar* | Dióxido de enxofre (SO2) [(^1^)](http://publications.europa.eu/resource/cellar/0c1c43c8-eaa4-4b07-b638-1864e1394bc8.0018.03/DOC_1#E0005) Cloro [(^2^)](http://publications.europa.eu/resource/cellar/0c1c43c8-eaa4-4b07-b638-1864e1394bc8.0018.03/DOC_1#E0006) | Poeiras | Em contínuo | 1.Região vigiada por uma rede de vigilância da poluição do ar, tendo pelo menos uma estação na proximidade do local de produção, e representativa da poluição emanente do local. |
+|  |  |  | 12 [(^3^)](http://publications.europa.eu/resource/cellar/0c1c43c8-eaa4-4b07-b638-1864e1394bc8.0018.03/DOC_1#E0007) | 2.Região não dotada de rede de vigilância.Medição das quantidades totais de emissoes gasosas emitidas pelo local de produção. No caso de fontes de emissão múltiplas provenientes dum emsmo local, pode prever-se a medição sequencial.O método de medição de referência aplicável ao dióxido de enxofre é o que consta do Anexo III da Directiva 80/799/CEE do Conselho, de 15 de Julho de 1980, respeitante aos valores limite e aos valores guia de qualidade atmosférica para o dióxido de enxofre e partículas em suspensao.(JO n.º L 229 de 30.8.1980, p. 30) |
+| (^1^)Se o processo de produção utilizado é o processo a sulfato. (^2^)A ter em consideração quando as técnicas de medição permitam uma medição apropriada, e se o processo de produção for o processo ao cloro. (^3^)Os dados devem ser suficientemente representativos e significativos. |  |  |  |  |

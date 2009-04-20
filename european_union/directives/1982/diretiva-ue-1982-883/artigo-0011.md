@@ -1,11 +1,5 @@
-###### Artigo 11º
+###### Artigo 11.º
 
-1. No caso de ser feita referência ao procedimento definido no presente artigo, o Comité será convocado pelo seu presidente, quer por iniciativa deste, quer a pedido do representante de um Estado-membro.
+1. A Comissão é assistida pelo comité.
 
-2. O representante da Comissão submeterá ao Comité um projecto de medidas a tomar. O Comité emitirá o seu parecer sobre este projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. Pronunciar-se-á por maioria de quarenta e cinco votos, sendo os votos dos Estados-membros afectados da ponderação prevista no nº 2 do artigo 148º do Tratado. O presidente não toma parte na votação.
-
-3. a) A Comissão adoptará as medidas previstas se estas estiverem em conformidade com o parecer do Comité;
-
-b) Se as medidas previstas não estiverem em conformidade com o parecer do Comité, ou na ausência de parecer, a Comissão submeterá sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho delibera por maioria qualificada;
-
-c) Se, decorrido o prazo de três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este não tiver deliberado, as medidas propostas serão adoptadas pela Comissão.
+2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.

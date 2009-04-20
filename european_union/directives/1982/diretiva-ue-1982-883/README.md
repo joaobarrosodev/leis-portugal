@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1982-12-31 | Directiva 82/883/CEE do Conselho, de 3 de Dezembro de 1982 |
+| 2009-04-20 | REGULAMENTO (CE) N. o 807/2003 e mais 3 atos |
