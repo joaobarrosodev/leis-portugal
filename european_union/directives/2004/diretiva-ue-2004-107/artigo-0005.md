@@ -12,7 +12,7 @@ d) As razões da excedência, nomeadamente as fontes que para elas contribuem;
 
 e) A população exposta a essa excedência.
 
-Os Estados-Membros devem igualmente comunicar todos os dados avaliados nos termos do artigo 4.º, excepto se já tiverem sido comunicados ao abrigo da Decisão 97/101/CE do Conselho, de 27 de Janeiro de 1997, que estabelece um intercâmbio recíproco de informações e de dados provenientes das redes e estações individuais que medem a poluição atmosférica nos Estados-Membros [([^7])](http://publications.europa.eu/resource/cellar/26e2ff35-62bb-4c29-9d22-0fbd8642f440.0017.03/DOC_1#ntr7-L_2005023PT.01000301-E0007).
+Os Estados-Membros devem igualmente comunicar todos os dados avaliados nos termos do artigo 4.º, excepto se já tiverem sido comunicados ao abrigo da Decisão 97/101/CE do Conselho, de 27 de Janeiro de 1997, que estabelece um intercâmbio recíproco de informações e de dados provenientes das redes e estações individuais que medem a poluição atmosférica nos Estados-Membros ([^7^](http://publications.europa.eu/resource/cellar/cb8f9507-5c9d-499d-adfd-76d8521bd959.0018.03/DOC_1#E0007)).
 
 As informações devem ser transmitidas em relação a cada ano civil, o mais tardar até 30 de Setembro do ano seguinte e, pela primeira vez, em relação ao ano civil seguinte a 15 de Fevreiro de 2007.
 
@@ -20,4 +20,4 @@ As informações devem ser transmitidas em relação a cada ano civil, o mais ta
 
 3. A Comissão deve assegurar que todas as informações transmitidas nos termos do n.º 1 sejam rapidamente colocadas à disposição do público pelos meios adequados como a internet, a imprensa ou outros meios de comunicação social de fácil acesso.
 
-4. A Comissão adopta, nos termos do artigo 6.º, as regras relativas à transmissão das informações a fornecer nos termos do n.º 1 do presente artigo.
+4. A Comissão aprova, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 6.º, regras detalhadas relativamente à transmissão das informações a prestar nos termos do n.º 1 do presente artigo.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-01-26 | Directiva 2004/107/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004 |
+| 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
