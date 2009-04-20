@@ -4,6 +4,8 @@
 
 Se não for possível chegar a um acordo, os Estados-Membros informarão imediatamente os outros Estados-Membros e a Comissão precisando as razões da sua decisão.
 
-2. A Comissão examina, logo que possível, as razões apresentadas pelos Estados-Membros no âmbito do comité previsto no n.o 1 do artigo 7.o, após o que adopta as medidas adequadas nos termos do n.o 2 do artigo 7.o A Comissão pode, para este efeito, solicitar o parecer de peritos das autoridades designadas pelos Estados-Membros.
+2. A Comissão examina, logo que possível, as razões apresentadas pelos Estados-Membros no âmbito do comité previsto no n.º 1 do artigo 7.º, após o que adopta as medidas adequadas nos termos do n.º 2 do artigo 7.º A Comissão pode, para este efeito, solicitar o parecer de peritos das autoridades designadas pelos Estados-Membros.
 
-3. Se a Comissão considerar que, para regular os problemas referidos no n.o 1, são necessárias alterações à presente directiva, dará início ao processo previsto no n.o 2 do artigo 7.o, com vista a adoptar essas alterações.
+3. Se considerar necessário para regular os problemas referidos no n.º 1, a Comissão aprova alterações à presente directiva.
+
+Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 7.º.

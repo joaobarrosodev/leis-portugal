@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-02-20 | Directiva 2004/9/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004 |
+| 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
