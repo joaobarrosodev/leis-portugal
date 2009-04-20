@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-01 | Directiva 1999/35/CE do Conselho de 29 de Abril de 1999 |
+| 2009-04-20 | DIRECTIVA 2002/84/CE e mais 1 ato |
