@@ -3,7 +3,7 @@
 | País | SO2 Quilotoneladas | NOx Quilotoneladas | COV Quilotoneladas | NH3 Quilotoneladas |
 | --- | --- | --- | --- | --- |
 | Bélgica | 99 | 176 | 139 | 74 |
-| Bulgária [(^2^)](http://publications.europa.eu/resource/cellar/a9090d01-e948-485b-acc6-26e5810dd796.0018.03/DOC_1#E0013) | 836 | 247 | 175 | 108 |
+| Bulgária [(^2^)](http://publications.europa.eu/resource/cellar/aa967792-b59c-4de7-b298-9132ca5acb8d.0018.03/DOC_1#E0013) | 836 | 247 | 175 | 108 |
 | República Checa | 265 | 286 | 220 | 80 |
 | Dinamarca | 55 | 127 | 85 | 69 |
 | Alemanha | 520 | 1 051 | 995 | 550 |
@@ -23,7 +23,7 @@
 | Áustria | 39 | 103 | 159 | 66 |
 | Polónia | 1 397 | 879 | 800 | 468 |
 | Portugal | 160 | 250 | 180 | 90 |
-| Roménia [(^2^)](http://publications.europa.eu/resource/cellar/a9090d01-e948-485b-acc6-26e5810dd796.0018.03/DOC_1#E0013) | 918 | 437 | 523 | 210 |
+| Roménia [(^2^)](http://publications.europa.eu/resource/cellar/aa967792-b59c-4de7-b298-9132ca5acb8d.0018.03/DOC_1#E0013) | 918 | 437 | 523 | 210 |
 | Eslovénia | 27 | 45 | 40 | 20 |
 | Eslováquia | 110 | 130 | 140 | 39 |
 | Finlândia | 110 | 170 | 130 | 31 |

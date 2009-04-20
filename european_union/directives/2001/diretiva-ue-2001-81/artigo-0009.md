@@ -6,7 +6,7 @@ a) Eventual aprovação de nova legislação comunitária que fixe limites de em
 
 b) Desenvolvimentos das melhores técnicas disponíveis no quadro do intercâmbio de informações previsto no artigo 16.º da Directiva 96/61/CE;
 
-c) Os objectivos de redução das emissões para 2008 referentes às emissões de dióxido de enxofre e óxidos de azoto das grandes instalações de combustão actualmente existentes, comunicados pelos Estados-Membros por força da Directiva 2001/80/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2001, relativa à limitação das emissões para a atmosfera de certos poluentes provenientes de grandes instalações de combustão ([^11^](http://publications.europa.eu/resource/cellar/a9090d01-e948-485b-acc6-26e5810dd796.0018.03/DOC_1#E0011));
+c) Os objectivos de redução das emissões para 2008 referentes às emissões de dióxido de enxofre e óxidos de azoto das grandes instalações de combustão actualmente existentes, comunicados pelos Estados-Membros por força da Directiva 2001/80/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2001, relativa à limitação das emissões para a atmosfera de certos poluentes provenientes de grandes instalações de combustão ([^11^](http://publications.europa.eu/resource/cellar/aa967792-b59c-4de7-b298-9132ca5acb8d.0018.03/DOC_1#E0011));
 
 d) As reduções e os compromissos de redução das emissões de países terceiros, com particular incidência nas medidas a adoptar nos países candidatos à adesão, e a possibilidade de mais reduções de emissões nas regiões limítrofes da Comunidade;
 
