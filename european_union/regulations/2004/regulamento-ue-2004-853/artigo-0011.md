@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Decisões específicas
 
-Sem prejuízo da generalidade do artigo 9.º e do n.º 1 do artigo 10.º, podem ser estabelecidas medidas de execução ou aprovadas alterações aos anexos II ou III, nos termos do n.º 2 do artigo 12.º, no sentido de:
+[**►M7**](http://publications.europa.eu/resource/celex/32009R0219) Sem prejuízo da aplicabilidade geral do artigo 9.º e do n.º 1 do artigo 10.º, podem ser aprovadas medidas de execução pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 12.º e alterações dos anexos II ou III, que consistam em medidas que tenham por objecto alterar elementos não essenciais do presente regulamento, pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º, no sentido de:**◄**
 
 1. Prever regras para o transporte de carne não refrigerada;
 
@@ -28,6 +28,6 @@ c) Os planos de amostragem e os métodos e tolerâncias analíticas a aplicar pa
 
 10. Permitir a utilização de leite cru que não satisfaça os critérios previstos na secção IX do anexo III, em relação à contagem em placas e à contagem de células somáticas para o fabrico de certos produtos lácteos;
 
-11. Sem prejuízo da Directiva 96/23/CE ([^22^](http://publications.europa.eu/resource/cellar/3f7e7508-ec16-4e1e-96e0-669b25b37413.0017.03/DOC_1#E0022)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
+11. Sem prejuízo da Directiva 96/23/CE ([^22^](http://publications.europa.eu/resource/cellar/5da9e7c6-80c2-4359-b341-5f5757bc32ed.0018.03/DOC_1#E0022)), fixar um valor máximo permitido para o total combinado dos resíduos de todas as substâncias antibióticas no leite cru;
 
 12. Aprovar processos equivalentes para a produção de gelatina ou de colagénio.

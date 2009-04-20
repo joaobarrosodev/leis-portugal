@@ -26,10 +26,8 @@ iii) A carne provém de um estabelecimento abrangido pela alínea d).
 
 f) No caso dos ovos, as remessas devem ser acompanhadas por um certificado que declare que as análises mencionadas na alínea b) foram realizadas com resultados negativos, ou que os ovos se destinam a ser utilizados da forma referida na alínea c).
 
-3. Segundo o procedimento previsto no n.º 2 do artigo 12.º:
+a) A Comissão pode actualizar os requisitos previstos nos n.^os^ 1 e 2 para ter em conta, designadamente as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º;
 
-a) Os requisitos previstos nos n.º ^s^ 1 e 2 podem ser actualizados para ter em conta, designadamente, as alterações nos programas de controlo dos Estados-Membros ou a adopção de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004;
-
-b) As regras previstas no n.º 2 em relação a qualquer dos géneros alimentícios mencionados no n.º 1 podem ser, no todo ou em parte, tornadas extensivas a qualquer Estado-Membro ou a qualquer região de um Estado-Membro que possua um programa de controlo reconhecido como sendo equivalente ao aprovado para a Suécia e para a Finlândia relativamente aos géneros alimentícios de origem animal em causa.
+b) Pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 12.º, as regras previstas no n.º 2 do presente artigo em relação a qualquer dos géneros alimentícios mencionados no n.º 1 do presente artigo podem ser total ou parcialmente estendidas a qualquer Estado-Membro ou a qualquer região de um Estado-Membro que possua um programa de controlo reconhecido como equivalente ao aprovado para a Suécia e para a Finlândia relativamente aos géneros alimentícios de origem animal em causa.
 
 4. Para efeitos do presente artigo, entende-se por «programa de controlo», um programa de controlo aprovado nos termos do Regulamento (CE) n.º 2160/2003.

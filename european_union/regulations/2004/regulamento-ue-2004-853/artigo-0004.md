@@ -16,7 +16,7 @@ c) Armazenamento de produtos que não exijam condições de armazenagem a temper
 
 d) Operações de comércio retalhista diferentes daquelas a que se aplica o presente regulamento nos termos da alínea b) do n.º 5 do artigo 1.º
 
-3. Um estabelecimento sujeito a aprovação nos termos do n.º 2 só pode funcionar se, nos termos do Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano ([^19^](http://publications.europa.eu/resource/cellar/3f7e7508-ec16-4e1e-96e0-669b25b37413.0017.03/DOC_1#E0019)), a autoridade competente tiver concedido ao estabelecimento:
+3. Um estabelecimento sujeito a aprovação nos termos do n.º 2 só pode funcionar se, nos termos do Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece as regras de execução dos controlos oficiais de produtos de origem animal destinados ao consumo humano ([^19^](http://publications.europa.eu/resource/cellar/5da9e7c6-80c2-4359-b341-5f5757bc32ed.0018.03/DOC_1#E0019)), a autoridade competente tiver concedido ao estabelecimento:
 
 a) Autorização de funcionamento, após uma visita ao local;
 

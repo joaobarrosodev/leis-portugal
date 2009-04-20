@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Alteração e adaptação dos anexos II e III
 
-1. As disposições dos anexos II e III do presente regulamento podem ser adaptadas ou actualizadas, segundo o procedimento previsto no n.º 2 do artigo 12.º, tendo em conta:
+1. [**►M7**](http://publications.europa.eu/resource/celex/32009R0219) A Comissão pode adaptar ou actualizar as disposições dos anexos II e III, tendo em conta:**◄**
 
 a) A elaboração de códigos de boas práticas;
 
@@ -14,7 +14,9 @@ e) Os critérios microbiológicos e de temperatua relativos aos géneros aliment
 
 f) As alterações dos padrões de consumo.
 
-2. Podem ser concedidas derrogações das disposições dos anexos II e III, segundo o procedimento previsto no n.º 2 do artigo 12.º, desde que não afectem o cumprimento dos objectivos do presente regulamento.
+Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.
+
+2. A Comissão pode conceder derrogações ao disposto nos anexos II e III, desde que não afectem o cumprimento dos objectivos do presente regulamento. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.
 
 3. Desde que não comprometam a concretização dos objectivos do presente regulamento, os Estados-Membros podem adoptar medidas nacionais para adaptar os requisitos previstos no anexo III, nos termos dos n.º ^s^ 4 a 8 do presente artigo.
 
