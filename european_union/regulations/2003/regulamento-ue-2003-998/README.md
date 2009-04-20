@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-03-16 | REGULAMENTO (CE) n. o 245/2007 |
 | 2008-06-24 | REGULAMENTO (CE) N. o 454/2008 |
 | 2008-11-22 | REGULAMENTO (CE) N. o 1144/2008 |
+| 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
