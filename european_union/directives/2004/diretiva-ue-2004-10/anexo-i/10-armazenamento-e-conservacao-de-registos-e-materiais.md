@@ -1,0 +1,9 @@
+### 10. Armazenamento e conservação de registos e materiais
+
+10.1. Os seguintes elementos devem ser retidos nos arquivos durante o período fixado pelas autoridades competentes: a) Plano de estudo, dados em bruto, amostras dos espécimes e das substâncias para estudo e de referência e relatório final de cada estudo; b) Registos de todas as inspecções efectuadas pelo programa de garantia da qualidade, bem como dos planos-mestre; c) Registos das habilitações, formação, experiência do pessoal e descrição das respectivas funções; d) Registos e relatórios referentes à manutenção e calibração dos aparelhos; e) Documentação de validação para sistemas informatizados; f) Ficheiro histórico de todos os procedimentos habituais de funcionamento; g) Registos de monitorização ambiental. Caso não esteja fixado um período de conservação determinado, a eliminação final dos materiais do estudo deve ser documentada. Quando são, por qualquer motivo, eliminadas amostras de espécimes e de substâncias para estudo ou de referência antes de terminado o prazo de conservação exigido, essa eliminação deve ser justificada e documentada. As amostras dos espécimes e das substâncias para estudo e de referência devem ser conservadas apenas enquanto for possível avaliar a qualidade da preparação.
+
+10.2. Os materiais conservados em arquivo devem ser indexados de forma a facilitar um armazenamento e recuperação ordenados.
+
+10.3. O acesso aos arquivos deve ser limitado ao pessoal devidamente autorizado pela administração. Os movimentos de entrada e saída de materiais nos arquivos devem ser devidamente registados.
+
+10.4. Caso uma instalação de ensaio ou uma instalação de arquivo contratada termine a sua actividade e não tenha sucessor legal, o arquivo deve ser transferido para os arquivos do(s) patrocinador(es) do(s) estudo(s).
