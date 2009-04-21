@@ -6,8 +6,12 @@
 
 3 - Cabe ao director regional competente em matéria de administração educativa, mediante requerimento fundamentado do docente formulado antes do início do ano escolar a que respeita, considerar, em cada ano, como de natureza técnico-pedagógica as tarefas desempenhadas em exercício de funções não docentes, cabendo dessa decisão recurso hierárquico nos termos legais.
 
-4 - O disposto nos números anteriores não prejudica a aplicação de legislação própria que salvaguarde o direito de progressão na carreira de origem pelo exercício de determinados cargos ou funções.
+4 - Os docentes requisitados, destacados ou em comissão de serviço em exercício de funções não docentes que revistam natureza técnico-pedagógica são avaliados anualmente, no termo de cada período da respectiva forma de mobilidade, de acordo com o regime de avaliação em vigor no serviço, ou entidade pública, privada ou solidária onde se encontrem a prestar funções.
 
-5 - Os períodos referentes a requisição, destacamento e comissão de serviço no exercício de funções que revistam natureza técnico-pedagógica relevam na contagem do tempo de serviço docente efectivo para efeitos de progressão na carreira se o docente obtiver na primeira avaliação do desempenho posterior ao regresso ao serviço docente efectivo menção qualitativa igual ou superior a Bom.
+5 - A avaliação obtida pelos docentes a que se refere o número anterior é imediatamente comunicada à unidade orgânica do sistema educativo regional a cujo quadro pertencem e, em todos os casos em que a menção seja de, pelo menos, Bom são os docentes dispensados da avaliação a que se refere o presente Estatuto, aplicando-se-lhes o disposto no n.º 4 do artigo 76.º do mesmo.
 
-6 - Para efeitos do disposto no número anterior, quando o período de afastamento do serviço docente tiver ultrapassado os cinco anos, o docente pode optar pela última menção qualitativa que lhe tenha sido atribuída antes do início do exercício de funções não docentes.
+6 - Os períodos referentes a requisição, destacamento e comissão de serviço no exercício de funções que revistam natureza técnico-pedagógica e avaliados com menção de, pelo menos, Bom, nos termos do número anterior, relevam na contagem do tempo de serviço docente efectivo para efeitos de progressão na carreira.
+
+7 - O disposto nos números anteriores não prejudica a aplicação de legislação própria que salvaguarde o direito de progressão na carreira de origem pelo exercício de determinados cargos ou funções.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

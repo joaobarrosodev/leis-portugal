@@ -14,6 +14,8 @@ a) Docente que tenha efectuado permuta do serviço lectivo correspondente à aul
 
 b) Docentes do quadro com horário lectivo incompleto;
 
-c) Docentes com horário completo e redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o mais jovem;
+c) Docentes com horário lectivo completo sem redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o que tenha mais anos de serviço.
 
-d) Docentes com horário lectivo completo sem redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o que tenha mais anos de serviço.
+d) Docentes com horário completo e redução da componente lectiva ao abrigo do artigo 124.º do presente Estatuto, preferindo o mais jovem;
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

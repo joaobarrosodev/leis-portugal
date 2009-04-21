@@ -10,4 +10,6 @@
 
 5 - O cálculo do valor da hora lectiva extraordinária tem por base a duração da componente lectiva do docente, nos termos previstos no artigo 118.º do presente Estatuto.
 
-6 - É vedado distribuir serviço docente extraordinário aos docentes que se encontrem ao abrigo do estatuto do trabalhador-estudante e de apoio a filhos deficientes, aos que beneficiem de redução da componente lectiva nos termos do artigo seguinte e ainda àqueles que beneficiem de dispensa da componente lectiva nos termos dos artigos 127.º e seguintes, salvo nas situações em que tal se manifeste necessário para completar o horário semanal do docente em função da carga horária da disciplina que ministra.
+6 - É vedado distribuir serviço docente extraordinário aos docentes que se encontrem ao abrigo do estatuto do trabalhador-estudante e de apoio a filhos deficientes, aos que beneficiem de redução da componente lectiva nos termos do artigo seguinte e ainda àqueles que beneficiem de dispensa da componente lectiva nos termos dos artigos 127.º e seguintes, salvo nos casos em que tal se manifeste necessário para completar o horário semanal do docente em função da carga horária da disciplina que ministra e na situação prevista na alínea d) do n.º 5 do artigo 120.º do presente Estatuto.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

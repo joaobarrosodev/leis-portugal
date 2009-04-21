@@ -6,6 +6,8 @@
 
 3 - A contagem do tempo de serviço do pessoal docente é feita por ano escolar.
 
-4 - Exclusivamente para efeitos do cálculo da graduação profissional em processo de concurso é considerado o exercício de funções docentes no ensino superior, e ainda no ensino particular e cooperativo, em qualquer grau ou modalidade, incluindo o tempo de serviço docente prestado em estabelecimentos dependentes de instituições particulares de solidariedade social.
+4 - Exclusivamente para efeitos do cálculo da graduação profissional em processo de concurso é considerado o exercício de funções docentes no ensino superior, e ainda no ensino particular e cooperativo, em qualquer grau ou modalidade, incluindo o tempo de serviço docente prestado em estabelecimentos dependentes de instituições particulares de solidariedade social, bem como o tempo de serviço intercalar a que se refere o artigo 17.º do Decreto-Lei n.º 290/75, de 14 de Junho.
 
 5 - Para os efeitos do número anterior, é também considerado o tempo de serviço docente prestado em escolas da rede pública de outros sistemas educativos, desde que devidamente certificado pela entidade consular portuguesa relevante.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

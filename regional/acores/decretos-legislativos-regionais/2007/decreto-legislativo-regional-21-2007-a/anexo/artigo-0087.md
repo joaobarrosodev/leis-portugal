@@ -4,4 +4,6 @@
 
 2 - A remuneração horária do serviço docente lectivo é calculada com base na fórmula referida no número anterior, sendo N o número de horas da componente lectiva semanal, nos termos do artigo 118.º do presente Estatuto.
 
-3 - O disposto no número anterior é aplicável ao cálculo da remuneração devida aos formadores de cursos profissionais contratados em regime de tempo parcial, avença ou aquisição de serviços.
+3 - A remuneração devida aos formadores, portadores de certificado de formadores, para a leccionação das disciplinas das componentes de formação técnica ou profissional é calculada através da fórmula (Rb x 14)/(36 x N), sendo Rb a remuneração base mensal fixada para docente licenciado profissionalizado, 36 as semanas que compõem um ano lectivo e N o horário da componente lectiva do nível ou grau de ensino a ministrar.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -14,9 +14,11 @@ e) Insuficiente - de 0,0 a 4,9 valores.
 
 2 - A atribuição da menção de Excelente deve especificar os contributos relevantes proporcionados pelo avaliado à escola, tendo em vista a sua inclusão numa base de dados sobre boas práticas e é objecto de publicação no Jornal Oficial por despacho do director regional competente em matéria de administração educativa.
 
-3 - Sem prejuízo do disposto no número seguinte, a atribuição de menção qualitativa igual ou superior a Bom fica, em qualquer circunstância, dependente do cumprimento de, pelo menos, 95  % do serviço lectivo que ao docente tiver sido distribuído no ano escolar a que se reporta a avaliação.
+3 - Sem prejuízo do disposto no número anterior, a confirmação da atribuição da menção de Excelente cabe a uma comissão especializada, constituída por um docente do grupo de recrutamento do avaliado, indicado por este, um docente do ensino superior na área das ciências da educação e uma individualidade de reconhecido mérito na área da educação, ambos designados pelo director regional competente em matéria de administração educativa.
 
-4 - Qualquer que seja a pontuação obtida, a menção qualitativa de Insuficiente é sempre atribuída quando, em processo conduzido pelo serviço de tutela inspectiva da educação, se verifique uma das seguintes condições:
+4 - À comissão a que se refere o número anterior cabe analisar todo o processo de avaliação do docente, bem como a fundamentação apresentada pelos avaliadores para a atribuição da menção de Excelente e, caso entenda, proceder à audição do avaliado.
+
+5 - Qualquer que seja a pontuação obtida, a menção qualitativa de Insuficiente é sempre atribuída quando, em processo conduzido pelo serviço de tutela inspectiva da educação, se verifique uma das seguintes condições:
 
 a) Tenha sido demonstrada a incapacidade científica ou pedagógica do docente para ministrar os conteúdos das disciplinas que deva leccionar;
 
@@ -24,10 +26,4 @@ b) O docente tenha problemas persistentes e injustificados na manutenção da di
 
 c) Tenha sido provado que o comportamento ético e profissional do docente são incompatíveis com o perfil traçado no presente Estatuto.
 
-5 - Para efeitos de avaliação não relevam as faltas que, nos termos do regime de férias, faltas e licenças aplicável aos funcionários da administração pública regional, são consideradas como equiparadas a serviço efectivo, com excepção das faltas por motivos de saúde que não se enquadrem numa das seguintes categorias:
-
-a) Tenha resultado da ida a uma consulta médica fora da ilha de residência necessária e seja acompanhada de declaração passada pela autoridade sanitária da referida ilha em que se ateste que a especialidade médica não está nela disponível nem se verifica vinda de especialista adequado em tempo útil face à patologia em causa;
-
-b) Seja comprovada por certificado de incapacidade temporária emitido por unidade de saúde sita na ilha de residência necessária e seja acompanhado por declaração, sob compromisso de honra, prestada pelo docente, de como não abandonou a ilha no período em causa;
-
-c) Resulte da necessidade de cuidados pós-internamento ou pós intervenção cirúrgica feita em regime ambulatório.
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

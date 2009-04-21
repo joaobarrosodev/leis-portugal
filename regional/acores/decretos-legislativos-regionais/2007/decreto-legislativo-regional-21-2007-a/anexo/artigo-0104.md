@@ -12,7 +12,7 @@ c) O exercício de funções docentes em estabelecimentos de ensino superior;
 
 d) O exercício de funções docentes em estabelecimentos de educação ou de ensino particular, cooperativo e solidário;
 
-e) O exercício de funções docentes ou técnicas junto de federações desportivas que gozem do estatuto de utilidade pública desportiva;
+e) ... O exercício de funções de natureza técnico-pedagógica junto de federações nacionais que gozem do estatuto de utilidade pública desportiva, bem como de associações e clubes desportivos dotados do estatuto de utilidade pública e sedeados na Região Autónoma dos Açores ou de outras associações de utilidade pública.
 
 f) O exercício temporário de funções em empresas dos sectores público, privado ou cooperativo;
 
@@ -25,3 +25,5 @@ i) O exercício de funções em gabinete de membro do Governo Regional ou situa�
 3 - À mobilidade dos docentes entre os quadros dependentes da administração regional autónoma dos Açores e os das restantes administrações educativas é igualmente aplicável o regime da requisição.
 
 4 - A entidade requisitante deve explicitar no seu pedido a natureza das funções a exercer pelo docente.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -20,6 +20,8 @@ a) Diploma de estudos superiores especializados;
 
 b) Curso de formação de formadores com duração superior a cento e vinte horas.
 
-3 - Podem ainda ser formadores, mediante autorização fundamentada do membro do Governo Regional competente em matéria de educação, os indivíduos, docentes ou não docentes, possuidores de currículo relevante nas matérias sobre as quais incida a formação.
+3 - Podem ainda ser formadores, mediante autorização fundamentada do director regional competente em matéria de educação, os indivíduos, docentes ou não docentes, possuidores de currículo relevante nas matérias sobre as quais incida a formação.
 
-4 - O estatuto de formador a que se referem os números anteriores é concedido para uma determinada área de formação, a qual deve constar explicitamente do respectivo processo e do documento autorizador.
+4 - O estatuto de formador a que se referem os números anteriores é concedido, por um período de seis anos, renovável e para uma determinada área de formação, a qual deve constar explicitamente do respectivo processo e do documento autorizador.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -1,5 +1,7 @@
 ###### Artigo 74.º — Relatório de auto-avaliação
 
-1 - O relatório de auto-avaliação é elaborado pelo docente, em formato livre, e deve versar as evidências que possam concorrer para melhor esclarecimento dos critérios constantes dos n.os 1 e 2 do artigo anterior.
+1 - O relatório de auto-avaliação deve versar as evidências que possam concorrer para melhor esclarecimento dos critérios constantes dos n.os 1 e 2 do artigo anterior.
 
-2 - O relatório de auto-avaliação pode ser acompanhado dos documentos probatórios e de coadjuvação da análise que o docente considere adequados.
+2 - O relatório de auto-avaliação pode ser acompanhado dos documentos probatórios e de coadjuvação da análise que o docente considere relevantes.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

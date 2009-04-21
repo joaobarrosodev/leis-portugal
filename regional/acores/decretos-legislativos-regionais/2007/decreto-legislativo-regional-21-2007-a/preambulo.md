@@ -1,5 +1,3 @@
-Decreto Legislativo Regional n.º 21/2007/A
-
 Estatuto da Carreira Docente na Região Autónoma dos Açores
 
 O Estatuto da Carreira dos Educadores de Infância e dos Professores dos Ensinos Básico e Secundário, aprovado pelo Decreto-Lei n.º 139-A/90, de 28 de Abril, alterado pelos Decretos-Leis n.os 105/97, de 29 de Abril, 1/98, de 2 de Janeiro, 35/2003, de 27 de Fevereiro, 121/2005, de 26 de Julho, 229/2005, de 29 de Dezembro, e 15/2007, de 19 de Janeiro, adiante designado por Estatuto, foi inicialmente adaptado à Região Autónoma dos Açores por um conjunto de diplomas, o último dos quais foi o Decreto Legislativo Regional n.º 16/98/A, de 6 de Novembro, alterado pelo Decreto Legislativo Regional n.º 22/2003/A, de 6 de Maio, diplomas de natureza essencialmente orgânica que reflectiam as sucessivas alterações que ao nível nacional aquele Estatuto foi sofrendo.
@@ -31,5 +29,3 @@ Por outro lado, nem se pode dizer que esta não é matéria enunciada no artigo 
 A proposta de decreto legislativo regional esteve em discussão pública e foram ouvidos os parceiros sociais.
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das alíneas a) e c) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e das alíneas c) e e) do n.º 1 do artigo 31.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, decreta o seguinte:
-
-> Nota: [Artigo 6.º, Decreto Legislativo Regional n.º 23/2023/A - Diário da República n.º 122/2023, Série I de 2023-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2023-214781730) A revogação produzida pelo presente Decreto Legislativo Regional, produz efeitos no primeiro dia do ano escolar imediatamente subsequente à sua publicação.

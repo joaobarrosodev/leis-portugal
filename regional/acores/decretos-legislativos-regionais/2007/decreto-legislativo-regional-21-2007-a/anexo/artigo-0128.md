@@ -4,7 +4,7 @@
 
 2 - O processo de dispensa do cumprimento da componente lectiva inicia-se com o pedido de apresentação do docente à junta médica, por sua iniciativa ou por decisão do conselho executivo da unidade orgânica onde o docente exerça funções, acompanhado dos documentos comprovativos da verificação das condições previstas no n.º 1 do artigo anterior.
 
-3 - Os processos são enviados à direcção regional competente em matéria de administração educativa, até 31 de Maio do ano escolar anterior àquele a que a dispensa respeite, acompanhados de cópia do certificado de robustez física apresentado no início da carreira, do registo biográfico, do boletim de faltas e da documentação clínica constante do processo individual do docente, bem como, no caso em que a iniciativa pertença ao docente, de parecer do conselho executivo da unidade orgânica onde o mesmo preste serviço, do qual conste proposta de funções docentes a desempenhar por referência a uma lista de função cujo modelo consta do anexo iii do presente Estatuto e dele faz parte integrante.
+3 - Os processos são enviados à direcção regional competente em matéria de administração educativa, até 31 de Maio do ano escolar anterior àquele a que a dispensa respeite, acompanhados de cópia do certificado de robustez física apresentado no início da carreira, do registo biográfico, do boletim de faltas e da documentação clínica constante do processo individual do docente, bem como, no caso em que a iniciativa pertença ao docente, de parecer do conselho executivo da unidade orgânica onde o mesmo preste serviço, do qual conste proposta de funções docentes a desempenhar por referência a uma lista de função cujo modelo consta do anexo ii do presente Estatuto e dele faz parte integrante.
 
 4 - A junta médica, ao pronunciar-se sobre a situação do docente que lhe seja presente, elabora relatório escrito, fundamentado na observância clínica presencial e em exame do processo, do qual consta, consoante os casos, a seguinte menção:
 
@@ -21,3 +21,5 @@ d) Indicação da capacidade do docente para o desempenho de outras tarefas ao n
 6 - A junta médica pode autorizar a dispensa total ou parcial do cumprimento da componente lectiva por períodos de seis meses ou de um ano escolar, até ao máximo fixado no artigo anterior.
 
 7 - Quando a dispensa do cumprimento da componente lectiva seja parcial, o número de horas semanais a realizar nas novas funções é calculado, com arredondamento por defeito, tomando como base um horário completo de trinta e cinco horas semanais, tendo em conta as reduções em função da idade e tempo de serviço, na proporção da componente lectiva que lhe vier a ser atribuída.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

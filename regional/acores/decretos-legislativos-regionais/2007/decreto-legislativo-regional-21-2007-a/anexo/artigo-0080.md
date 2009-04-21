@@ -6,7 +6,7 @@
 
 3 - O disposto nos números anteriores é aplicável aos docentes que, nos termos legais, foram dispensados da profissionalização.
 
-4 - Se o docente tiver beneficiado, especificamente para a aquisição de tal formação, de qualquer regime de faltas ou dispensas de serviço, incluindo a licença sabática e a equiparação a bolseiro, não beneficia do disposto nos números anteriores.
+4 - Se o docente tiver beneficiado, especificamente para a aquisição de tal formação, de licença sabática e de regime de equiparação a bolseiro, não beneficia do disposto nos números anteriores.
 
 5 - Para além dos cursos que para os efeitos do presente artigo tenham sido reconhecidos como relevantes pelo Ministério da Educação ou pela administração educativa da Região Autónoma da Madeira, os mestrados e doutoramentos que determinem bonificação de tempo de serviço para efeitos de progressão na carreira devem obrigatoriamente obedecer cumulativamente às seguintes condições:
 
@@ -31,3 +31,5 @@ f) Cópia da dissertação;
 g) Outros elementos que permitam a caracterização do grau e a determinação do seu enquadramento científico.
 
 7 - O reposicionamento produz efeitos no 1.º dia do ano escolar subsequente àquele em que tenha sido proferido o despacho referido no número anterior.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

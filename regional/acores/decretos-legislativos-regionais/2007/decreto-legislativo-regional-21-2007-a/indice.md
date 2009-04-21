@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Princípios gerais
@@ -200,13 +202,13 @@
 
 [Artigo 69.º — Intervenientes no processo de avaliação](anexo/artigo-0069.md)
 
-[Artigo 70.º — Comissão de coordenação da avaliação](anexo/artigo-0070.md)
+[Artigo 70.º — Comissão coordenadora da avaliação](anexo/artigo-0070.md)
 
 [Artigo 71.º — Processo de avaliação](anexo/artigo-0071.md)
 
 [Artigo 72.º — Itens de classificação](anexo/artigo-0072.md)
 
-[Artigo 73.º — Grelhas de avaliação](anexo/artigo-0073.md)
+[Artigo 73.º — Formulário de avaliação](anexo/artigo-0073.md)
 
 [Artigo 74.º — Relatório de auto-avaliação](anexo/artigo-0074.md)
 
@@ -618,8 +620,8 @@
 
 [Artigo 253.º — Correspondência orgânica](anexo/artigo-0253.md)
 
-[Anexo I — Grelha normalizada para avaliação do desempenho do pessoal docente](anexo-i/anexo.md)
+[Anexo I — Índices remuneratórios da carreira docente](anexo-i/anexo.md)
 
 ## Parte C
 
-[Anexo II — Índices remuneratórios da carreira docente](anexo-ii/anexo.md)
+[Anexo II — (lista a que se refere o n.º 3 do artigo 128.º)](anexo-ii/anexo.md)

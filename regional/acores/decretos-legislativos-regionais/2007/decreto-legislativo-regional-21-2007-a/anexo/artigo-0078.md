@@ -1,8 +1,8 @@
 ###### Artigo 78.º — Efeitos da avaliação
 
-1 - A atribuição da menção qualitativa de Excelente durante dois anos consecutivos permite a redução de um ano no tempo de serviço docente exigido para efeitos de progressão para o escalão superior da carreira.
+1 - A atribuição da menção qualitativa de Excelente durante dois períodos consecutivos de avaliação do desempenho permite a redução de dois anos no tempo de serviço docente exigido para efeitos de progressão para o escalão seguinte da carreira.
 
-2 - A atribuição da menção qualitativa de Muito bom durante quatro anos consecutivos permite reduzir em um ano o tempo mínimo de serviço docente exigido para efeitos de progressão na carreira.
+2 - A atribuição da menção qualitativa de Muito bom ou superior durante três períodos consecutivos de avaliação do desempenho permite reduzir em um ano o tempo mínimo de serviço docente exigido para efeitos de progressão na carreira.
 
 3 - O disposto nos números anteriores não é cumulativo com a atribuição dos prémios de desempenho a que se refere o artigo 89.º do presente Estatuto, cabendo ao docente optar, para cada período, pela bonificação ou pelo prémio de desempenho.
 
@@ -19,3 +19,5 @@ b) Fundamento para a não renovação do contrato de trabalho.
 7 - A primeira atribuição da menção qualitativa de Insuficiente a docente integrado na carreira determina a sua permanência no escalão em que se encontra, devendo ser acompanhada de uma proposta de formação contínua que lhe permita superar os aspectos do seu desempenho profissional identificados como negativos no respectivo processo de avaliação.
 
 8 - A atribuição ao docente provido em lugar do quadro de duas menções qualitativas consecutivas ou de três interpoladas de Insuficiente determina a cessação de distribuição de serviço lectivo e a transição, no 1.º dia do ano escolar imediato, do mesmo para a carreira técnica ou técnica superior, nos termos da lei geral, em lugar a aditar automaticamente ao quadro regional de ilha e a extinguir quando vagar.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -22,7 +22,9 @@ b) São integrados na nova estrutura de carreira no 5.º escalão após perfazer
 
 9 - Os docentes que à data de entrada em vigor do presente diploma se encontrem posicionados nos 8.º, 9.º e 10.º escalões da carreira docente prevista no Decreto-Lei n.º 312/99, de 10 de Agosto, transitam para a nova estrutura da carreira mantendo os índices remuneratórios actualmente auferidos.
 
-10 - Os docentes do nível de qualificação 2 a que se refere o artigo 16.º do Decreto-Lei n.º 312/99, de 10 de Agosto, permanecem no índice remuneratório específico constante do anexo ii do presente diploma.
+10 - Os docentes do nível de qualificação 2 a que se refere o artigo 16.º do Decreto-Lei n.º 312/99, de 10 de Agosto, permanecem no índice remuneratório específico constante do anexo i do presente diploma.
+
+11 - Os docentes que se encontram a realizar a profissionalização em exercício à data da publicação do presente diploma passam a estar abrangidos pelos índices constantes do anexo i do Estatuto aprovado por este diploma.
 
 11 - Os docentes que se encontram a realizar a profissionalização em exercício à data da publicação do presente diploma passam a estar abrangidos pelos índices constantes do anexo ii do Estatuto aprovado por este diploma.
 
@@ -31,3 +33,5 @@ b) São integrados na nova estrutura de carreira no 5.º escalão após perfazer
 13 - Da transição a que se referem os números anteriores não pode decorrer, em caso algum, diminuição do valor da remuneração base que o docente auferia à data de entrada em vigor do presente diploma.
 
 14 - A transição para a nova carreira e escalão efectua-se sem quaisquer formalidades, para além da elaboração pela unidade orgânica de uma lista nominativa de transição, a afixar em local apropriado que possibilite a sua consulta pelos interessados.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

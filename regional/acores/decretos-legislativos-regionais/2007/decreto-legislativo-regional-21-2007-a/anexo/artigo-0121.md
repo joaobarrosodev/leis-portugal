@@ -10,7 +10,7 @@
 
 5 - A distribuição do serviço docente a que se refere o número anterior é determinada pelo conselho executivo da unidade orgânica, ouvido o conselho pedagógico e as estruturas de gestão intermédia, sem prejuízo do disposto no n.º 5 do artigo 117.º do presente Estatuto, e destina-se a:
 
-a) Apoiar individualmente os alunos com dificuldades de aprendizagem ou com necessidade pontual de apoio acrescido;
+a) Apoiar pontualmente os alunos com dificuldades de aprendizagem ou com necessidade de apoio acrescido;
 
 b) Permitir a realização das reuniões e outras actividades que se mostrem necessárias à coordenação do funcionamento da unidade orgânica;
 
@@ -19,3 +19,5 @@ c) Assegurar que as necessidades de acompanhamento pedagógico e disciplinar dos
 d) Permitir a realização de actividades educativas que se mostrem necessárias à plena ocupação dos alunos durante o período de permanência no estabelecimento de educação ou de ensino;
 
 e) Permitir a substituição de outros docentes da mesma unidade orgânica, em actividade destinada a suprir a sua ausência imprevista e de duração não superior a cinco dias lectivos na educação pré-escolar e no 1.º ciclo do ensino básico, ou a 10 dias lectivos nos restantes casos.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21

@@ -1,7 +1,9 @@
-###### Artigo 73.º — Grelhas de avaliação
+###### Artigo 73.º — Formulário de avaliação
 
-1 - O processo de avaliação implica a utilização de grelhas de avaliação normalizadas, nas quais se incluirá a definição de cada um dos factores que integram as componentes de competências e atitudes pessoais do docente, bem como a descrição do comportamento profissional que lhes corresponde.
+1 - O processo de avaliação implica a utilização de formulário de avaliação normalizado, no qual se incluirá a definição de cada um dos factores que integram as componentes de competências e atitudes pessoais do docente, bem como a descrição do comportamento profissional que lhe corresponde.
 
-2 - As grelhas de avaliação normalizadas são as que constam do anexo i do presente Estatuto, do qual fazem parte integrante.
+2 - O formulário de avaliação normalizado integra o modelo de relatório de auto-avaliação de preenchimento obrigatório e é aprovado por decreto regulamentar regional, ouvidas as organizações sindicais de pessoal docente.
 
-3 - As grelhas de avaliação, preenchidas com a auto-avaliação do docente, são entregues apensas ao relatório de auto-avaliação a que se refere o artigo seguinte.
+3 - O formulário de avaliação preenchido com a auto-avaliação do docente é parte integrante do relatório de auto-avaliação a que se refere o artigo seguinte.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21
