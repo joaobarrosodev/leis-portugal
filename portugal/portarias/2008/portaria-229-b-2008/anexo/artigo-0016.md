@@ -22,4 +22,6 @@ b) Comunicar ao IFAP, I. P., a redução de animais objecto de apoio, nos termos
 
 2 - O disposto nas alíneas a) e b) do número anterior produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
 
-> Nota: [Artigo 4.º, Portaria n.º 47/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082) As alterações ao presente artigo são aplicáveis a partir da campanha de 2011.
+3 - Manter o número de animais por espécie ou, em caso de substituição de espécie, manter o número de cabeças normais inicialmente comprometidas.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24

@@ -12,7 +12,7 @@ b) Nas áreas candidatas, para além do disposto na alínea a):
 
 i) Manter os critérios de elegibilidade expressos no n.º 5 do artigo 8.º, nas áreas objecto de apoio;
 
-ii) Comercializar a produção obtida, na área objecto de apoio, certificada por um OC reconhecido no respectivo modo de produção;
+ii) Manter actualizado o caderno de campo, utilizando o modelo divulgado pela autoridade de gestão do PRODER, ou modelo próprio que respeite a informação constante de orientação técnica específica;
 
 iii) Adoptar as práticas culturais e de gestão relacionadas com a preservação dos recursos naturais de acordo com o quadro constante do anexo ii a este Regulamento;
 
@@ -24,4 +24,12 @@ c) Comunicar ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP,
 
 3 - O disposto nos n.os 1 e 2 do presente artigo produz efeitos a partir de 1 de Outubro do ano do pedido de apoio.
 
-> Nota: [Artigo 4.º, Portaria n.º 47/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082) As alterações ao n.º 1 do presente artigo são aplicáveis a partir da campanha de 2011. As alterações ao n.º 7 do presente artigo são aplicáveis a partir da campanha de 2012. A revogação do disposto na subalínea ii) da alínea b) do n.º 1 e do n.º 6 do presente artigo produz efeitos a partir da campanha de 2008.
+4 - As áreas objecto de apoio com culturas permanentes em período prévio à plena produção não estão sujeitas ao compromisso referido na subalínea ii) da alínea b) do n.º 1.
+
+5 - Para a definição do período prévio à plena produção referido no número anterior é utilizada a tabela de referência divulgada no sítio da Internet do PRODER, em www.proder.pt.
+
+6 - A produção obtida durante o período de conversão para modo de produção biológico fica dispensada da certificação referida na subalínea ii) da alínea b) do n.º 1.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1348/2008 - Diário da República n.º 230/2008, Série I de 2008-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/1348-2008-440310), produz efeitos a partir de 2008-03-07

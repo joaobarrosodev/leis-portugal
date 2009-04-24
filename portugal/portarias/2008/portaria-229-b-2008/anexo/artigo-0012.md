@@ -2,9 +2,9 @@
 
 1 - Os montantes do apoio por hectare são os estabelecidos no quadro constante do anexo iii a este Regulamento, sendo os montantes totais calculados pela aplicação sucessiva dos escalões.
 
-2 - No caso de os beneficiários subscreverem o compromisso complementar previsto no n.º 1 do artigo 10.º e nas áreas que foram semeadas anualmente com culturas temporárias, de acordo com as técnicas de sementeira directa ou mobilização na linha, os montantes dos apoios são os estabelecidos no anexo iv ao presente Regulamento, sendo cumuláveis com os fixados no anexo iii.
+2 - (Revogado.)
 
-3 - Para efeitos do número anterior são consideradas as culturas temporárias que integram os grupos de culturas temporárias de regadio e de culturas temporárias de sequeiro e culturas forrageiras, de acordo com o anexo iv ao presente Regulamento.
+3 - (Revogado.)
 
 4 - Durante o período de conversão para modo de produção biológico, os montantes dos apoios são majorados em 20 %, por um período máximo de três anos.
 
@@ -18,7 +18,7 @@
 
 9 - Sem prejuízo do número anterior, em unidades de produção sem efectivo pecuário ou com efectivo pecuário total inferior ou igual a 2,000 CN, as culturas forrageiras anuais podem ser pagas em função da área semeada.
 
-10 - As áreas de superfícies agro-florestais não arborizadas com aproveitamento forrageiro que se destinam à alimentação directa de pequenos ruminantes na unidade de produção, em modo de produção biológico ou em modo de produção integrado, são pagas na proporção directa do efectivo pecuário próprio de pequenos ruminantes, expresso em CN, até ao limite máximo de 10 ha por CN de pequenos ruminantes.
+10 - As áreas de superfícies agro-florestais não arborizadas com aproveitamento forrageiro que se destinam à alimentação directa de pequenos ruminantes na unidade de produção, em modo de produção biológico ou em modo de produção integrado, são pagas na proporção directa do efectivo pecuário próprio de pequenos ruminantes, expresso em CN, até ao limite máximo de 1 ha por CN de pequenos ruminantes.
 
 11 - Os montantes dos apoios para áreas de produção cultivadas com organismos geneticamente modificados (OGM) são de valor nulo.
 
@@ -29,3 +29,9 @@ a) (euro) 900 por hectare, no caso de culturas permanentes;
 b) (euro) 600 euros por hectare, no caso de culturas temporárias, incluindo horticultura;
 
 c) (euro) 450 euros por hectare, no caso de pastagens permanentes.
+
+13 - Nas parcelas ocupadas com culturas temporárias sujeitas ao compromisso de não recorrer a monda química em pelo menos 5 % da área por parcela, não é aplicável o disposto no n.º 7, sendo pagas a área elegível semeada ou plantada e a área elegível não semeada ou não plantada até ao limite de 5 % da área total da parcela.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24
+
+> Retificado pelo/a [Declaração de Rectificação n.º 24-B/2008 - Diário da República n.º 86/2008, 1º Suplemento, Série I de 2008-05-05](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/24-b-2008-218515), produz efeitos a partir de 2008-03-07

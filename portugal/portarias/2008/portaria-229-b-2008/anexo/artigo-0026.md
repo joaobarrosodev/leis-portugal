@@ -16,7 +16,7 @@ c) No caso dos n.os 3, 4, 5 e 6 do anexo viii, perda de direito ao apoio para a 
 
 5 - O incumprimento de qualquer um dos compromissos de cada acção constantes do anexo ix, bem como a reincidência do incumprimento dos compromissos constantes do anexo vii, determina a devolução total dos apoios recebidos e a exclusão do beneficiário de cada acção, sem prejuízo de outras consequências legalmente aplicáveis.
 
-6 - O incumprimento do compromisso constante do anexo x determina a devolução total dos apoios recebidos pelo compromisso complementar e a exclusão do beneficiário deste apoio, sem prejuízo de outras consequências legalmente aplicáveis.
+6 - (Revogado.)
 
 7 - A reincidência do incumprimento dos compromissos constantes do anexo viii determina a devolução total dos apoios recebidos anteriormente e a exclusão do apoio relativamente às áreas ou animais em que se verificou, sem prejuízo de outras consequências legalmente aplicáveis.
 
@@ -44,6 +44,4 @@ e) Sem redução, quando a relação percentual for igual ou inferior a 5 %.
 
 14 - A correcção prevista no n.º 11 é efectuada após a aplicação do disposto nos n.os 8, 9 e 10.
 
-> Nota: [Artigo 4.º, Portaria n.º 137/2013 - Diário da República n.º 63/2013, Série I de 2013-04-01](https://diariodarepublica.pt/dr/detalhe/portaria/137-2013-260105) As alterações ao presente artigo são aplicáveis a partir da campanha de 2012.
-
-> Nota: [Artigo 4.º, Portaria n.º 47/2013 - Diário da República n.º 24/2013, Série I de 2013-02-04](https://diariodarepublica.pt/dr/detalhe/portaria/47-2013-258082) As alterações ao n.º 5 do presente artigo são aplicáveis a partir da campanha de 2010. As alterações aos n.os 1, 4 e 19 do presente artigo são aplicáveis a partir da campanha de 2011. As alterações aos n.os 16, 17 e 18 do presente artigo são aplicáveis a partir da campanha de 2012.
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24

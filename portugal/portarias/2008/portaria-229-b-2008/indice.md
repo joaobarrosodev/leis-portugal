@@ -8,6 +8,8 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE APLICAÇÃO DA ACÇÃO N.º 2.2.1, «ALTERAÇÃO DE MODOS DE PRODUÇÃO AGRÍCOLA», E DA ACÇÃO N.º 2.2.2, «PROTECÇÃO DA BIODIVERSIDADE DOMÉSTICA»
 
 ### Capítulo I — Disposições gerais
@@ -52,6 +54,20 @@
 
 [Artigo 18.º — Montantes e limites do apoio](anexo/artigo-0018.md)
 
+### Capítulo III-A — Acção n.º 2.2.4, 'Conservação do solo'
+
+> Aditado pelo/a Artigo 5.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24
+
+[Artigo 18.º-A — Beneficiários](anexo/artigo-0018-a.md)
+
+[Artigo 18.º-B — Critérios de elegibilidade](anexo/artigo-0018-b.md)
+
+[Artigo 18.º-C — Compromissos dos beneficiários](anexo/artigo-0018-c.md)
+
+[Artigo 18.º-D — Forma do apoio](anexo/artigo-0018-d.md)
+
+[Artigo 18.º-E — Montantes e limites do apoio](anexo/artigo-0018-e.md)
+
 ### Capítulo IV — Procedimento
 
 [Artigo 19.º — Apresentação](anexo/artigo-0019.md)
@@ -84,9 +100,9 @@
 
 [Anexo II — Práticas culturais e de gestão relacionadas com a preservação dos recursos naturais](anexo-ii/anexo.md)
 
-[Anexo III — Montantes do apoio estabelecidos por tipo de cultura e modulados em função da respectiva área elegível a que se referem os n.os 1 e 2 do artigo 12.º](anexo-iii/anexo.md)
+[Anexo III — Montantes do apoio estabelecidos por tipo de cultura e modulados em função da respectiva área elegível a que se refere o n.º 1 do artigo 12.º](anexo-iii/anexo.md)
 
-[Anexo IV — Montantes do apoio adicional estabelecidos por tipo de cultura e modulados em função da respectiva área elegível a que se referem o n.º 2 do artigo 12.º](anexo-iv/anexo.md)
+[Anexo IV — Montantes do apoio estabelecidos por tipo de cultura e modulados em função da respectiva área elegível a que se refere o artigo 18.º-E](anexo-iv/anexo.md)
 
 [Anexo V — Lista de raças autóctones ameaçadas e respectiva classificação quanto ao grau de risco de extinção a que se refere o artigo 13.º](anexo-v/anexo.md)
 
@@ -100,6 +116,8 @@
 
 [Anexo X — Compromissos a que se refere o n.º 6 do artigo 26.º](anexo-x/anexo.md)
 
-[Anexo XI — Compromissos a que se referem o n.º 8 do artigo 26.º](anexo-xi/anexo.md)
+[Anexo XI — Compromissos a que se refere o n.º 8 do artigo 26.º](anexo-xi/anexo.md)
 
 [Anexo XII — Transição entre programas a que se refere o n.º 1 do artigo 28.º](anexo-xii/anexo.md)
+
+[Anexo XIII — Práticas culturais e de gestão a adoptar no âmbito da acção n.º 2.2.4, «Conservação do Solo»](anexo-xiii/anexo.md)

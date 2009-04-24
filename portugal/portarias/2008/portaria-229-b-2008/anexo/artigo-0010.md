@@ -13,3 +13,5 @@ c) Técnicas de mobilização mínima nas culturas hortícolas, horto-industriai
 d) Outra técnica de mobilização, quando não exista alternativa viável, e sempre após parecer favorável da respectiva direcção regional de agricultura e pescas (DRAP).
 
 3 - As situações identificadas no número anterior não conferem direito à concessão do apoio referido no n.º 1, no ano em que se verifiquem.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 427-A/2009 - Diário da República n.º 79/2009, 1º Suplemento, Série I de 2009-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/427-a-2009-619768), em vigor a partir de 2009-04-24
