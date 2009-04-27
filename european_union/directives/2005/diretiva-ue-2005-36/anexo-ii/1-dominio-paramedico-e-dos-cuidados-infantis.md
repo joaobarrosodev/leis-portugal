@@ -6,7 +6,7 @@ na Alemanha:
 
 — enfermeiro/a puericultor/a e em saúde infantil e pediátrica («Gesundheits- und Kinderkrankenpfleger/in»)
 
-— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0028))
+— fisioterapeuta [«Krankengymnast(in)/Physiotherapeut(in)»] ([^28^](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0028))
 
 — terapeuta do trabalho/ergoterapeuta («Beschäftigungs- und Arbeitstherapeut/Ergotherapeut»)
 
@@ -165,3 +165,7 @@ que corresponde a uma formação com uma duração total de pelo menos 14 anos e
 — educador(a) em estabelecimentos de ensino especial e em centros de serviços sociais («vychovávatel' v špeciálnych výchovných zariadeniach a v zariadeniach sociálnych sluÿieb»)
 
 que corresponde a uma formação com uma duração total de pelo menos 14 anos, incluindo oito a nove anos de ensino básico, quatro anos num estabelecimento de ensino secundário especializado em pedagogia ou noutro estabelecimento de ensino secundário e dois anos de estudos pedagógicos suplementares, a tempo parcial.
+
+— técnico dentário («zubný technik»),
+
+que corresponde a um ciclo de estudos e de formação de pelo menos 14 anos, incluindo 8 ou 9 anos de ensino básico e 4 anos de ensino secundário seguidos de 2 anos de ensino pós-secundário num estabelecimento de ensino secundário especializado em cuidados de saúde, completados por um exame teórico-prático para obtenção de um certificado geral de educação («maturitné vysvedčenie»).

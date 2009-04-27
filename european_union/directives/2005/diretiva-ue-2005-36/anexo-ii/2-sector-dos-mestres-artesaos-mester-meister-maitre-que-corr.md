@@ -2,20 +2,6 @@
 
 As formações de:
 
-na Dinamarca:
-
-— óptico-optometrista («optometrist»)
-
-cujo ciclo de estudos e de formação corresponde a uma duração total de 14 anos, incluindo uma formação profissional de cinco anos, constituída por uma formação teórica de dois anos e meio ministrada pelo estabelecimento de formação profissional e por uma formação prática de dois anos e meio adquirida no local de trabalho, e é sancionado por um exame reconhecido que incida sobre a actividade artesanal e dê direito ao uso do título de «Mester»
-
-— ortopedista, mecânico ortopédico («ortopædimekaniker»)
-
-cujo ciclo de estudos e de formação corresponde a uma duração total de 12 anos e meio, incluindo uma formação profissional de três anos e meio, constituída por uma formação teórica de um semestre ministrada pelo estabelecimento de formação profissional e por uma formação prática de três anos adquirida no local de trabalho e é sancionado por um exame reconhecido que incida sobre a actividade artesanal e dê direito ao uso do título de «Mester»
-
-— sapateiro ortopédico («ortopædiskomager»)
-
-cujo ciclo de estudos e de formação corresponde a uma duração total de 13 anos e meio, incluindo uma formação profissional de quatro anos e meio, constituída por uma formação teórica de dois anos ministrada pelo estabelecimento de formação profissional e por uma formação prática de dois anos e meio adquirida no local de trabalho e é sancionado por um exame reconhecido que incida sobre a actividade artesanal e dê direito ao uso do título de «Mester»
-
 na Alemanha:
 
 — oculista («Augenoptiker»)

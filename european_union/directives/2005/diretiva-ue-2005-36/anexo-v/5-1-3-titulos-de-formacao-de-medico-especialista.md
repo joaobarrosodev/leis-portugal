@@ -313,7 +313,7 @@
 | País | Imunologia Período mínimo de formação: 4 anos | Cirurgia torácica Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien |  | Chirurgie thoracique/Heelkunde op de thorax [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0030) |
+| Belgique/België/Belgien |  | Chirurgie thoracique/Heelkunde op de thorax [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0030) |
 | България | Клинична имунология Имунология | Гръдна хирургия Кардиохирургия |
 | Česká republika | Alergologie a klinická imunologie | Kardiochirurgie |
 | Danmark | Klinisk immunologi | Thoraxkirurgi eller brysthulens kirurgiske sygdomme |
@@ -345,7 +345,7 @@
 | País | Cirurgia pediátrica Período mínimo de formação: 5 anos | Cirurgia vascular Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien |  | Chirurgie des vaisseaux/Bloedvatenheelkunde [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0031) |
+| Belgique/België/Belgien |  | Chirurgie des vaisseaux/Bloedvatenheelkunde [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0031) |
 | България | Детска хирургия | Съдова хирургия |
 | Česká republika | Dětská chirurgie | Cévní chirurgie |
 | Danmark |  | Karkirurgi eller kirurgiske blodkarsygdomme |
@@ -470,7 +470,7 @@
 | País | Neuropsiquiatria Período mínimo de formação: 5 anos | Dermatovenereologia Período mínimo de formação: 3 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien | Neuropsychiatrie [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0032) | Dermato-vénéréologie/Dermato-venerologie |
+| Belgique/België/Belgien | Neuropsychiatrie [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0032) | Dermato-vénéréologie/Dermato-venerologie |
 | България |  | Кожни и венерически болести |
 | Česká republika |  | Dermatovenerologie |
 | Danmark |  | Dermato-venerologi eller hud- og kønssygdomme |
@@ -478,16 +478,16 @@
 | Eesti |  | Dermatoveneroloogia |
 | Ελλάς | Νευρoλoγία — Ψυχιατρική | Δερματoλoγία — Αφρoδισιoλoγία |
 | España |  | Dermatología médico-quirúrgica y venereología |
-| France | Neuropsychiatrie [(^2^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0033) | Dermatologie et vénéréologie |
+| France | Neuropsychiatrie [(^2^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0033) | Dermatologie et vénéréologie |
 | Ireland |  |  |
-| Italia | Neuropsichiatria [(^3^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0034) | Dermatologia e venerologia |
+| Italia | Neuropsichiatria [(^3^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0034) | Dermatologia e venerologia |
 | Κύπρος | Νευρολογία — Ψυχιατρική | Δερματολογία — Αφροδισιολογία |
 | Latvija |  | Dermatoloģija un veneroloģija |
 | Lietuva |  | Dermatovenerologija |
-| Luxembourg | Neuropsychiatrie [(^4^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0035) | Dermato-vénéréologie |
+| Luxembourg | Neuropsychiatrie [(^4^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0035) | Dermato-vénéréologie |
 | Magyarország |  | Bőrgyógyászat |
 | Malta |  | Dermato-venerejoloġija |
-| Nederland | Zenuw — en zielsziekten [(^5^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0036) | Dermatologie en venerologie |
+| Nederland | Zenuw — en zielsziekten [(^5^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0036) | Dermatologie en venerologie |
 | Österreich | Neurologie und Psychiatrie | Haut- und Geschlechtskrankheiten |
 | Polska |  | Dermatologia i wenerologia |
 | Portugal |  | Dermatovenereologia |
@@ -510,16 +510,16 @@
 | Eesti |  |  |
 | Ελλάς | Ακτιvoλoγία — Ραδιoλoγία | Παιδoψυχιατρική |
 | España | Electroradiología |  |
-| France | Electro-radiologie [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0037) | Pédo-psychiatrie |
+| France | Electro-radiologie [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0037) | Pédo-psychiatrie |
 | Ireland | Radiology | Child and adolescent psychiatry |
-| Italia | Radiologia [(^2^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0038) | Neuropsichiatria infantile |
+| Italia | Radiologia [(^2^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0038) | Neuropsichiatria infantile |
 | Κύπρος |  | Παιδοψυχιατρική |
 | Latvija |  | Bērnu psihiatrija |
 | Lietuva |  | Vaikų ir paauglių psichiatrija |
-| Luxembourg | Électroradiologie [(^3^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0039) | Psychiatrie infantile |
+| Luxembourg | Électroradiologie [(^3^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0039) | Psychiatrie infantile |
 | Magyarország | Radiológia | Gyermek-és ifjúságpszichiátria |
 | Malta |  |  |
-| Nederland | Radiologie [(^4^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0040) |  |
+| Nederland | Radiologie [(^4^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0040) |  |
 | Österreich | Radiologie |  |
 | Polska |  | Psychiatria dzieci i młodzieży |
 | Portugal | Radiologia | Pedopsiquiatria |
@@ -692,7 +692,7 @@
 | Belgique/België/Belgien |  |
 | България | Клинична хематология |
 | Česká republika |  |
-| Danmark | Klinisk blodtypeserologi [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0041) |
+| Danmark | Klinisk blodtypeserologi [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0041) |
 | Deutschland |  |
 | Eesti |  |
 | Ελλάς |  |
@@ -731,7 +731,7 @@
 | España | Estomatología |  |
 | France | Stomatologie |  |
 | Ireland |  | Dermatology |
-| Italia | Odontostomatologia [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0042) |  |
+| Italia | Odontostomatologia [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0042) |  |
 | Κύπρος |  |  |
 | Latvija |  |  |
 | Lietuva |  |  |
@@ -784,7 +784,7 @@
 | País | Cirurgia gastro-intestinal Período mínimo de formação: 5 anos | Medicina intensiva Período mínimo de formação: 5 anos |
 | --- | --- | --- |
 | Título | Título |  |
-| Belgique/België/Belgien | Chirurgie abdominale/Heelkunde op het abdomen [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0043) |  |
+| Belgique/België/Belgien | Chirurgie abdominale/Heelkunde op het abdomen [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0043) |  |
 | България |  | Спешна медицина |
 | Česká republika |  | Traumatologie Urgentní medicína |
 | Danmark | Kirurgisk gastroenterologi eller kirurgiske mave-tarmsygdomme |  |
@@ -813,7 +813,7 @@
 | United Kingdom |  | Accident and emergency medicine |
 | (^1^)1 de Janeiro de 1983. |  |  |
 
-| País | Neurofisiologia clínica Período mínimo de formação: 4 anos | Cirurgia dentária, oral e maxilo-facial (formação de base de médico e de dentista) [(^1^)](http://publications.europa.eu/resource/cellar/eab5dd1d-c754-4499-90d2-f36e2ee9cffd.0017.03/DOC_1#E0044) Período mínimo de formação: 4 anos |
+| País | Neurofisiologia clínica Período mínimo de formação: 4 anos | Cirurgia dentária, oral e maxilo-facial (formação de base de médico e de dentista) [(^1^)](http://publications.europa.eu/resource/cellar/2a496cfc-f4cc-479e-8f06-7b43bf0e91a0.0017.03/DOC_1#E0044) Período mínimo de formação: 4 anos |
 | --- | --- | --- |
 | Título | Título |  |
 | Belgique/België/Belgien |  | Stomatologie et chirurgie orale et maxillo-faciale/Stomatologie en mond-, kaak- en aangezichtschirurgie |
