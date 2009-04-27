@@ -8,11 +8,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera a Directiva 92/42/CEE do Conselho e as Directivas 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho [([^1])](http://publications.europa.eu/resource/cellar/5e83b865-7731-4fc2-ac8f-3295c9908470.0018.03/DOC_1#ntr1-L_2008339PT.01004501-E0001), nomeadamente o n.º 1 do artigo 15.º,
+Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera a Directiva 92/42/CEE do Conselho e as Directivas 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 15.º,
 
 Após consulta do Fórum de Consulta sobre a concepção ecológica,
-
-Considerando o seguinte:
 
 (1) Nos termos da Directiva 2005/32/CE, a Comissão deve definir requisitos de concepção ecológica para produtos consumidores de energia que representem um volume de vendas e de comércio significativo, tenham um impacto ambiental significativo e apresentem um potencial significativo de melhoria em termos de impacto ambiental sem implicar custos excessivos.
 

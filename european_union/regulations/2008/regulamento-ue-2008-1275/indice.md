@@ -18,8 +18,24 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+## ANEXO I
+
+[Lista de produtos consumidores de energia abrangidos pelo presente regulamento](anexo-i/lista-de-produtos-consumidores-de-energia-abrangidos-pelo-pr.md)
+
+## ANEXO II
+
+[Requisitos de concepção ecológica](anexo-ii/requisitos-de-concepcao-ecologica.md)
+
+## ANEXO III
+
+[Procedimento de verificação](anexo-iii/procedimento-de-verificacao.md)
+
+## ANEXO IV
+
+[Padrões de referência](anexo-iv/padroes-de-referencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/5e83b865-7731-4fc2-ac8f-3295c9908470.0018.03/DOC_1#ntc1-L_2008339PT.01004501-E0001) [JO L 191 de 22.7.2005, p. 29](http://publications.europa.eu/resource/oj/JOL_2005_191_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/5e83b865-7731-4fc2-ac8f-3295c9908470.0018.03/DOC_1#ntc2-L_2008339PT.01004501-E0002) [JO L 390 de 31.12.2004, p. 24](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#src.E0002)) JO L 390 de 31.12.2004, p. 24.
