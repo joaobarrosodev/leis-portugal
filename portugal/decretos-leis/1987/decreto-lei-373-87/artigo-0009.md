@@ -17,3 +17,5 @@
 8 - Não produz nenhuns efeitos, nem constitui os interessados em qualquer direito, o facto da obtenção das licenças ou autorizações a que se referem os n.os 1 e 2 do presente artigo, se o pedido não obtiver aprovação do director do Parque ou do presidente do SNPRCN, quando a este couber a decisão, nos termos do número anterior.
 
 9 - Presumem-se tacitamente indeferidos os pedidos que não hajam obtido decisão no prazo de 60 dias, salvo quanto aos projectos de maior dimensão, em que o prazo será de 120 dias.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99-A/2009 - Diário da República n.º 83/2009, 1º Suplemento, Série I de 2009-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884), em vigor a partir de 2009-04-30

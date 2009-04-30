@@ -9,3 +9,5 @@ Uma linha sudoeste-nordeste com início na praia do Garrão, seguindo depois pel
 3 - Poderá ser incluída no Parque uma orla marítima, devendo o seu estatuto ser especialmente definido por acto legislativo.
 
 4 - É aplicável ao mapa dos limites fixados no n.º 1 o disposto no artigo 6.º
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99-A/2009 - Diário da República n.º 83/2009, 1º Suplemento, Série I de 2009-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884), em vigor a partir de 2009-04-30

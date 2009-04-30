@@ -27,3 +27,5 @@ l) A instalação de estações de tratamento de esgotos.
 2 - O actual exercício destas actividades condicionadas poderá ser objecto de apreciação e, se for caso disso, sujeito às alterações que se mostrem necessárias à sua adequação aos fins do Parque, nos termos do disposto no artigo 25.º do presente diploma.
 
 3 - O actual exercício destas actividades poderá ficar condicionado à comparticipação do Estado na exploração das mesmas, nos termos definidos nos artigos 15.º e 25.º deste diploma.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99-A/2009 - Diário da República n.º 83/2009, 1º Suplemento, Série I de 2009-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884), em vigor a partir de 2009-04-30

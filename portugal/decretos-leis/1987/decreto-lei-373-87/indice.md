@@ -8,7 +8,13 @@
 
 [Artigo 2.º — Fins do Parque](artigo-0002.md)
 
-[Artigo 3.º — Parque e zona de protecção](artigo-0003.md)
+[Artigo 3.º — Limites](artigo-0003.md)
+
+[Artigo 3.º-A — Gestão](artigo-0003-a.md)
+
+[Artigo 3.º-B — Plano de gestão](artigo-0003-b.md)
+
+[Artigo 3.º-C — Recursos financeiros, materiais e humanos](artigo-0003-c.md)
 
 [Artigo 4.º — Limites da área do Parque](artigo-0004.md)
 
@@ -17,6 +23,8 @@
 [Artigo 6.º — Mapas](artigo-0006.md)
 
 ### Capítulo II — Exercício de actividades; seu licenciamento
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99-A/2009 - Diário da República n.º 83/2009, 1º Suplemento, Série I de 2009-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884), em vigor a partir de 2009-04-30
 
 [Artigo 7.º — Actividades interditas](artigo-0007.md)
 
@@ -44,6 +52,8 @@
 
 ### Capítulo IV — Fiscalização - Infracções e sanções
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 99-A/2009 - Diário da República n.º 83/2009, 1º Suplemento, Série I de 2009-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-a-2009-409884), em vigor a partir de 2009-04-30
+
 [Artigo 18.º — Competência para a fiscalização](artigo-0018.md)
 
 [Artigo 19.º — Contra-ordenações e coimas](artigo-0019.md)
@@ -62,10 +72,14 @@
 
 ### Capítulo V — Disposições finais
 
-[Artigo 26.º — Regulamentação: plano de ordenamento e regulamento interno](artigo-0026.md)
+[Artigo 26.º — Plano de Ordenamento](artigo-0026.md)
 
 [Artigo 27.º — Legislação revogada](artigo-0027.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Limites do Parque Natural da Ria Formosa](anexo-i/anexo.md)
+
+[Anexo II — Mapa dos limites do Parque Natural da Ria Formosa](anexo-ii/anexo.md)
 
 [Mapa — Limites do Parque Natural da Ria Formosa e da sua zona de proteção](mapa/anexo.md)
