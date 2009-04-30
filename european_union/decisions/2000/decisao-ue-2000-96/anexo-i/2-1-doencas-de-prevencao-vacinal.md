@@ -4,7 +4,7 @@ Difteria
 
 Infecções por *Haemophilus influenzae* do grupo B
 
-Gripe
+Gripe, incluindo a gripe A(H1N1)
 
 Sarampo
 

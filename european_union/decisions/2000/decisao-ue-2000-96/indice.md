@@ -60,8 +60,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/dabdb4cd-482f-40e9-b7c9-c5dc65a7ccc3.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0002)) JO L 62 de 15.3.1993, p. 38.
+> ([^2^](http://publications.europa.eu/resource/cellar/dabdb4cd-482f-40e9-b7c9-c5dc65a7ccc3.0018.03/DOC_1#src.E0002)) JO L 62 de 15.3.1993, p. 38.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/7b9f639e-3ce1-4ebd-b2bd-f42a882ccfdb.0018.03/DOC_1#src.E0003)) JO L 210 de 10.8.1999, p. 12.
+> ([^3^](http://publications.europa.eu/resource/cellar/dabdb4cd-482f-40e9-b7c9-c5dc65a7ccc3.0018.03/DOC_1#src.E0003)) JO L 210 de 10.8.1999, p. 12.
