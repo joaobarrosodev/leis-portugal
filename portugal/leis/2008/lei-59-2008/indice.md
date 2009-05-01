@@ -48,6 +48,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — REGIME
 
 ## Título I — Fontes e aplicação do direito
