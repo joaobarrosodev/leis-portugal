@@ -1,6 +1,6 @@
 ###### Artigo 14.º
 
-Sem prejuízo do disposto na Directiva 90/313/CEE do Conselho, de 7 de Junho de 1990, relativa à liberdade de acesso à informação sobre o ambiente ([^15^](http://publications.europa.eu/resource/cellar/bd3c69aa-faf3-492d-bdb5-0dfdc19e4420.0017.03/DOC_1#E0015)), os Estados-membros e a Comissão assegurarão que as indicações apresentadas pelos requerentes e que constituem segredo industrial ou comercial sejam mantidas confidenciais no caso de a pessoa interessada na inclusão de uma substância activa no anexo I ou o requerente da autorização de um produto fitofarmacêutico assim o solicitar e se o Estado-membro ou a Comissão aceitar a justificação fornecida.
+Sem prejuízo do disposto na Directiva 90/313/CEE do Conselho, de 7 de Junho de 1990, relativa à liberdade de acesso à informação sobre o ambiente ([^15^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0015)), os Estados-membros e a Comissão assegurarão que as indicações apresentadas pelos requerentes e que constituem segredo industrial ou comercial sejam mantidas confidenciais no caso de a pessoa interessada na inclusão de uma substância activa no anexo I ou o requerente da autorização de um produto fitofarmacêutico assim o solicitar e se o Estado-membro ou a Comissão aceitar a justificação fornecida.
 
 A confidencialidade não se aplica:
 

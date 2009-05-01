@@ -8,13 +8,13 @@
 
 a) Os parâmetros ou concentrações máximas permitidas previstas na Directiva 98/83/CE; ou
 
-b) Os parâmetros ou concentrações máximas permitidas previstas para os elementos constituintes do produto fitofarmacêutico, como os metabolitos/toxinas pertinentes previstas na Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^75^](http://publications.europa.eu/resource/cellar/bd3c69aa-faf3-492d-bdb5-0dfdc19e4420.0017.03/DOC_1#E0080));ou
+b) Os parâmetros ou concentrações máximas permitidas previstas para os elementos constituintes do produto fitofarmacêutico, como os metabolitos/toxinas pertinentes previstas na Directiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de Outubro de 2000, que estabelece um quadro de acção comunitária no domínio da política da água ([^75^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0080));ou
 
 c) Os parâmetros relativos ao microrganismo ou a concentração máxima estabelecida pela Comissão para os componentes do produto fitofarmacêutico, tais como metabolitos/toxinas relevantes, quando se incluir o microrganismo no anexo I, com base em dados apropriados, designadamente, dados toxicológicos, ou, quando essa concentração não tiver sido fixada, a concentração correspondente a 1/10 da DDA prevista quando o microrganismo foi incluído no anexo I,
 
 2.7.4. Não serão concedidas autorizações se a contaminação das águas superficiais, eventualmente resultante da utilização de um produto fitofarmacêutico nas condições de utilização propostas:
 
-a) Exceder, sempre que as águas de superfície na área de utilização prevista se destine a produzir água potável, os parâmetros ou valores estabelecidos nos termos da Directiva 75/440/CEE do Conselho, de 16 de Junho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável nos Estados-Membros ([^76^](http://publications.europa.eu/resource/cellar/bd3c69aa-faf3-492d-bdb5-0dfdc19e4420.0017.03/DOC_1#E0081)); ou
+a) Exceder, sempre que as águas de superfície na área de utilização prevista se destine a produzir água potável, os parâmetros ou valores estabelecidos nos termos da Directiva 75/440/CEE do Conselho, de 16 de Junho de 1975, relativa à qualidade das águas superficiais destinadas à produção de água potável nos Estados-Membros ([^76^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0081)); ou
 
 b) Exceder os parâmetros ou valores previstos para os elementos constituintes do produto fitofarmacêutico, como metabolitos/toxinas relevantes, nos termos da Directiva 2000/60/CE; ou
 

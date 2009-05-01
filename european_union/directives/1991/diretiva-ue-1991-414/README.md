@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-01 | DIRECTIVA 2006/64/CE e mais 8 atos |
 | 2008-08-01 | DIRECTIVA 2008/44/CE e mais 1 ato |
 | 2009-01-01 | DIRECTIVA 2007/76/CE e mais 6 atos |
+| 2009-05-01 | DIRECTIVA 2008/107/CE e mais 3 atos |
