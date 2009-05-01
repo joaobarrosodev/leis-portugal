@@ -1,0 +1,7 @@
+###### Artigo 4.º — Infracções intracomunitárias
+
+1. Cada Estado-Membro toma as medidas necessárias para assegurar que, em caso de infracção com origem nesse Estado-Membro, qualquer entidade com legitimidade para intentar uma acção de outro Estado-Membro em que os interesses por ela protegidos sejam afectados pela infracção possa recorrer ao tribunal ou à autoridade administrativa referidos no artigo 2.º, mediante a apresentação da lista prevista no n.º 3 do presente artigo. Os tribunais ou as autoridades administrativas aceitam essa lista como prova da legitimidade para intentar uma acção da requerente, sem prejuízo do seu direito de examinar se o objecto da requerente justifica o exercício da acção num determinado caso.
+
+2. Com o propósito de prevenir infracções intracomunitárias, e sem prejuízo dos direitos reconhecidos a outras entidades pela legislação nacional, os Estados-Membros comunicam à Comissão, a pedido das respectivas entidades nacionais com interesse legítimo, que essas entidades têm legitimidade para intentar uma acção ao abrigo do artigo 2.º. Os Estados-Membros informam a Comissão do nome e objecto dessas entidades.
+
+3. A Comissão elabora uma lista das entidades referidas no n.º 2, especificando o seu objecto. Essa lista é publicada no *Jornal Oficial da União Europeia*. As alterações dessa lista são publicadas sem demora e a lista actualizada é publicada semestralmente.
