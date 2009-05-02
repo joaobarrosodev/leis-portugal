@@ -1,3 +1,5 @@
 ###### Artigo 22.º — Disposição transitória
 
-Enquanto não se proceder à publicação a que se refere o n.º 3 do artigo 11.º, manter-se-ão em vigor as actuais listas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2007-522639), publicado em 2007-01-19.

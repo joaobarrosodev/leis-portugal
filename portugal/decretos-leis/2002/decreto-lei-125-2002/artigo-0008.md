@@ -1,11 +1,13 @@
-###### Artigo 8.º — Selecção e sorteio
+###### Artigo 8.º — Prazo de candidatura e lista de candidatos
 
-1 - Findo o prazo de apresentação das candidaturas, o júri elabora, no prazo de 22 dias, a lista dos candidatos admitidos e excluídos do concurso, em função dos requisitos de habilitação exigidos, com indicação sucinta dos motivos de exclusão, promovendo a sua afixação nos tribunais da relação, nos tribunais judiciais dos círculos judiciais dos Açores e do Funchal e a sua publicação no Diário da República, 2.ª série.
+1 - O prazo para apresentação de candidaturas é de 10 dias úteis a contar da data da publicação do aviso de abertura.
 
-2 - São igualmente afixados, no mesmo prazo e local, o horário e locais de inscrição e frequência do curso de formação a que se refere o artigo 6.º e as condições de inscrição.
+2 - Findo o prazo de apresentação das candidaturas, o júri elabora, no prazo de 15 dias úteis, o projecto de lista dos candidatos admitidos e não admitidos ao concurso, com indicação sucinta dos motivos da não admissão, promovendo, após a audiência prévia dos candidatos, a publicação no Diário da República e a sua afixação nos tribunais da relação, com a indicação da data, local, horário e duração da prova escrita e da composição dos júris suplementares, sempre que for exercida a faculdade a que se refere o n.º 2 do artigo 4.º
 
-3 - São admitidos os candidatos aprovados no referido curso de formação, sendo a sua graduação, para preenchimento das vagas da lista a que concorreram, feita através da nota final obtida no mesmo.
+3 - Da não admissão cabe recurso para o ministro responsável pela área da justiça, no prazo de cinco dias úteis a contar da data da publicação da lista no Diário da República, devendo o recurso ser decidido em igual período.
 
-4 - Quando o número de candidatos admitidos for superior ao número de vagas, proceder-se-á a sorteio entre os candidatos que, face à nota final obtida no curso de formação, estejam em igualdade de circunstâncias quanto ao seu preenchimento.
+4 - (Revogado.)
 
-5 - Os candidatos sujeitos ao sorteio a que se refere o número anterior serão avisados da data e do local da sua realização, por carta registada enviada para a morada por eles indicada no seu processo de candidatura ou outra que tenham indicado posteriormente, não constituindo a eventual não recepção de tais cartas fundamento para a impugnação do mesmo.
+5 - (Revogado.)
+
+> Alterado pelo/a [Decreto-Lei n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2007-522639), publicado em 2007-01-19.

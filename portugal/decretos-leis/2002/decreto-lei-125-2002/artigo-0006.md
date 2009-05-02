@@ -1,5 +1,5 @@
 ###### Artigo 6.º — Concurso
 
-1 - Os candidatos são recrutados e seleccionados mediante concurso que integra a frequência, com aproveitamento, de curso de formação.
+O concurso integra uma prova escrita de conhecimentos e a frequência, com aproveitamento, de um curso de formação, o qual está sujeito a numerus clausus.
 
-2 - O curso a que se refere o número anterior é organizado pelo Centro de Estudos Judiciários, sendo o respectivo plano aprovado por portaria do Ministro da Justiça.
+> Alterado pelo/a [Decreto-Lei n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2007-522639), publicado em 2007-01-19.

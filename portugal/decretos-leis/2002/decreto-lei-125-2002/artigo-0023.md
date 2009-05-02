@@ -1,3 +1,5 @@
 ###### Artigo 23.º — Regime subsidiário
 
-Ao concurso a que se refere o artigo 3.º é subsidiariamente aplicável o [Decreto-Lei n.º 204/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/204-1998-484843), de 11 de Julho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2007-522639), publicado em 2007-01-19.

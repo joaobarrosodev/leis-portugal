@@ -1,6 +1,6 @@
-###### Artigo 10.º — Integração nas listas dos actuais peritos avaliadores
+###### Artigo 10.º — Procedimento simplificado
 
-1 - Os peritos avaliadores que constam das listas em vigor à data da entrada em vigor do presente diploma integrarão as novas listas, sem concurso, mediante o procedimento simplificado regulado neste artigo, não lhes sendo aplicável o disposto no artigo 5.º, quanto à sua habilitação com cursos superiores.
+1 - Os peritos avaliadores que, à data da entrada em vigor do presente diploma, constem das listas oficiais integram as novas listas, sem submissão a concurso, mediante sujeição ao procedimento simplificado regulado neste artigo, independentemente dos requisitos habilitacionais.
 
 2 - Os peritos avaliadores referidos no número anterior poderão candidatar-se, no prazo estabelecido em aviso publicado no Diário da República, 2.ª série, e em dois jornais de expansão nacional, sem prejuízo de outras formas de publicidade que se considerem adequadas, mediante requerimento dirigido ao director-geral da Administração da Justiça, instruído com os seguintes documentos:
 
@@ -21,3 +21,5 @@ d) Certificado de habilitações.
 6 - A lista dos candidatos admitidos e excluídos será publicada no Diário da República, 2.ª série.
 
 7 - O procedimento previsto neste artigo é prévio à abertura do concurso a que se referem os artigos anteriores.
+
+> Alterado pelo/a [Decreto-Lei n.º 12/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2007-522639), publicado em 2007-01-19.
