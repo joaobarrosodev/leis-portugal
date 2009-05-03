@@ -24,13 +24,19 @@
 
 [Artigo 8.º — Condicionalismos ao exercício da pesca](artigo-0008.md)
 
-[Artigo 9.º — Pesca do camarão-branco-legítimo, navalheira e polvo](artigo-0009.md)
+[Artigo 9.º — Pesca do camarão-branco-legítimo](artigo-0009.md)
+
+[Artigo 9.º-A — Pesca de navalheira e do polvo](artigo-0009-a.md)
 
 [Artigo 10.º — Pesca do camarão da Madeira](artigo-0010.md)
 
 [Artigo 11.º — Pesca da lagosta e do lavagante](artigo-0011.md)
 
 [Assinatura](assinatura.md)
+
+[Artigo 12.º — Caracterização](artigo-0012.md)
+
+[Artigo 13.º — Condicionalismos ao licenciamento](artigo-0013.md)
 
 [Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
 
