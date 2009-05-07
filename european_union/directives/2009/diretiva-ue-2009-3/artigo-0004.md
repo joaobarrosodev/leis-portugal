@@ -1,0 +1,19 @@
+###### Artigo 4.º — Destinatários
+
+Os Estados-Membros são os destinatários da presente directiva.
+
+Feito em Estrasburgo, em 11 de Março de 2009.
+
+***Pelo Parlamento Europeu***
+
+***O Presidente***
+
+**H.-G. PÖTTERING**
+
+***Pelo Conselho***
+
+***O Presidente***
+
+**A. VONDRA**
+
+---
