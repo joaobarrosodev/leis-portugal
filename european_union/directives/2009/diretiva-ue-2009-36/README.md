@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-04-17 | Directiva 2009/36/CE da Comissão, de 16 de Abril de 2009 |
+| 2009-05-07 | leis-portugal (ato por identificar) |
