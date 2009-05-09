@@ -34,8 +34,6 @@
 
 [Artigo 13.º — Deveres comuns dos prestadores intermediários dos serviços](artigo-0013.md)
 
-[Artigo 13.º-A — Atuação sobre prestadores de serviços intermediários](artigo-0013-a.md)
-
 [Artigo 14.º — Simples transporte](artigo-0014.md)
 
 [Artigo 15.º — Armazenagem intermediária](artigo-0015.md)
@@ -103,3 +101,5 @@
 [Artigo 42.º — Códigos de conduta](artigo-0042.md)
 
 [Artigo 43.º — Impugnação](artigo-0043.md)
+
+[Assinatura](assinatura.md)

@@ -12,6 +12,12 @@
 
 6 - Cada comunicação não solicitada deve indicar um endereço e um meio técnico electrónico, de fácil identificação e utilização, que permita ao destinatário do serviço recusar futuras comunicações.
 
-7 - Às entidades que promovam o envio de comunicações publicitárias não solicitadas cuja recepção seja independente da intervenção do destinatário cabe manter, por si ou por organismos que as representem, uma lista actualizada de pessoas que manifestaram o desejo de não receber aquele tipo de comunicações.
+8 - Sem prejuízo do disposto no número anterior, compete à Direcção-Geral do Consumidor (DGC) manter actualizada uma lista de âmbito nacional de pessoas que manifestem o desejo genérico de não receber quaisquer comunicações publicitárias.
 
-8 - É proibido o envio de comunicações publicitárias por via electrónica às pessoas constantes das listas prescritas no número anterior.
+9 - A inserção na lista referida no número anterior depende do preenchimento de formulário electrónico disponibilizado através da página electrónica da DGC.
+
+10 - As entidades que promovam o envio de mensagens para fins de marketing directo são obrigadas a consultar a lista, actualizada trimestralmente pela DGC, que a disponibiliza a seu pedido.
+
+11 - É proibido o envio de comunicações publicitárias por via electrónica às pessoas constantes das listas prescritas nos n.os 7 e 8.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 62/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2009-604821), em vigor a partir de 2009-05-09
