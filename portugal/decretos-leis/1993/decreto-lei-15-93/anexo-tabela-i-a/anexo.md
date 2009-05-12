@@ -184,6 +184,8 @@ Norpipanona - 4,4-difenil-6-peperidino-3-hexanona.
 
 Ópio - mistura de alcalóides sob a forma de cloridratos e brometos.
 
+oripavina (3-O-desmetiltebaína, o 6,7,8,14-tetradeshidro-4,5-(alfa)-epoxi-6-metoxi-17-metilmorfinan-3-ol).
+
 Oxicodona - 3-metoxi-4,5-epoxi-6-oxo-14-hidroxi-17-metilmorfinano; 14-hidroxidiidrocodeínona.
 
 Oximorfona - 3,14-diidroxi-4,5-epoxi-6-oxo-17-metilmorfinano; 14-hidroxidiidromorfinona.
@@ -239,6 +241,8 @@ Os ésteres e os éteres das substâncias inscritas na presente tabela em todas 
 Os sais das substâncias inscritas na presente tabela, incluindo os sais dos ésteres e éteres e isómeros mencionados anteriormente sempre que as formas desses sais sejam possíveis.
 
 (nota *) O dextrometorfano (+)-3-metoxi-N-metilmorfinano e o dextrorfano (+)-3-hidroxi-N-metilmorfineno estão especificamente excluídos desta tabela.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/lei/18-2009-608228), em vigor a partir de 2009-05-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 214/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-2000-580787), em vigor a partir de 2000-09-02
 

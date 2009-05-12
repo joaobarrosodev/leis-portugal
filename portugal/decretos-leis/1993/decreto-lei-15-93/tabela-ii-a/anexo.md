@@ -1,5 +1,7 @@
 ## TABELA II-A
 
+1-benzilpiperazina (1-benzil-1,4-diazacilohexano, N-benzilpiperazina ou, de forma menos precisa, benzilpiperazina ou BZP).
+
 Bufotenina - 5-hidroxi-N-N-dimetiltripptamina.
 
 Catinona - (-)-(alfa)-aminopropiofenona.
@@ -69,6 +71,8 @@ TMA - (mais ou menos)-3,4,5-trimetoxi-a-metilfeniletilamina.
 TMA-2 (2,4,5-trimetoxianfetamina)
 
 Os sais das substâncias indicadas nesta tabela, sempre que a existência de tais sais seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/lei/18-2009-608228), em vigor a partir de 2009-05-12
 
 > Alterado pelo/a [Lei n.º 14/2005 - Diário da República n.º 18/2005, Série I-A de 2005-01-26](https://diariodarepublica.pt/dr/detalhe/lei/14-2005-624464), em vigor a partir de 2005-01-31
 
