@@ -1,0 +1,3 @@
+###### Artigo 45.º — Regras relativas ao acesso a documentos da Europol
+
+Com base numa proposta do Director, e no prazo de seis meses após a data de aplicação da presente decisão, o Conselho de Administração aprova regras relativas ao acesso aos documentos da Europol, tendo em conta os princípios e limites estabelecidos no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão [([^17])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr17-L_2009121PT.01003701-E0017).
