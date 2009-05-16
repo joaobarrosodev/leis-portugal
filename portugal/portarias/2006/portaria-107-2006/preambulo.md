@@ -6,7 +6,9 @@ Ouvido o Conselho Cinegético Municipal de Coruche:
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, ao Clube de Caça do Tarrafeirinho, com o número de pessoa colectiva 507189728, com sede no Apartado 197, 2000 Santarém, a zona de caça associativa do Tarrafeirinho (processo n.º 4216-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Coruche e Santana do Mato, município de Coruche, com a área de 3334 ha.
+1.º Pela presente portaria é concessionada, pelo período de 12 anos, renovável automaticamente por um único e igual período, ao Clube de Caça do Tarrafeirinho, com o número de pessoa colectiva 507189728, com sede no Apartado 197, 2000 Santarém, a zona de caça associativa do Tarrafeirinho (processo n.º 4216-DGRF), englobando vários prédios rústicos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Coruche e Santana do Mato, município de Coruche, com uma área de 334 ha.
+
+> Alterado pelo/a [Portaria n.º 497/2009](https://diariodarepublica.pt/dr/detalhe/portaria/497-2009-608232), publicado em 2009-05-11.
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
