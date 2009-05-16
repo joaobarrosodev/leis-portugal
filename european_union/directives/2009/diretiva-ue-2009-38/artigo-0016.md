@@ -1,0 +1,7 @@
+###### Artigo 16.º — Transposição
+
+1. Os Estados-Membros aprovarão as disposições legislativas, regulamentares e administrativas necessárias para dar cumprimento aos n.^os^ 2, 3 e 4 do artigo 1.º, às alíneas f) e g) do n.º 1 do artigo 2.º, ao n.º 4 do artigo 3.º, ao n.º 4 do artigo 4.º, às alíneas b) e c) do n.º 2 do artigo 5.º, ao n.º 4 do artigo 5.º, às alíneas b), c), e) e g) do n.º 2 do artigo 6.º e aos artigos 10.º, 12.º, 13.º e 14.º, bem como ao anexo I, alíneas a), c) e d) do n.º 1 e ainda aos n.^os^ 2 e 3 até 5 de Junho de 2011, ou asseguram que, nessa mesma data, os parceiros sociais introduzam as disposições necessárias por via de acordo, devendo os Estados-Membros tomar todas as medidas necessárias para poderem, em qualquer momento, garantir os resultados impostos pela presente directiva.
+
+As disposições aprovadas pelos Estados-Membros devem fazer referência à presente directiva ou ser acompanhadas da referida referência aquando da sua publicação oficial. Tais disposições devem igualmente precisar que as referências feitas, nas disposições legislativas, regulamentares e administrativas em vigor, à directiva revogada pela presente directiva se consideram como sendo feitas para a presente directiva. As modalidades daquela referência e desta menção competem aos Estados-Membros.
+
+2. Os Estados-Membros comunicam à Comissão o texto das principais disposições de direito interno que aprovarem nas matérias reguladas pela presente directiva.
