@@ -44,6 +44,8 @@
 
 #### Secção I — Órgãos de administração e fiscalização
 
+[Artigo 18.º — Órgãos](artigo-0018.md)
+
 ##### Subsecção I — Director executivo
 
 [Artigo 19.º — Designação](artigo-0019.md)
@@ -106,4 +108,8 @@
 
 [Artigo 42.º — Vigência transitória do Decreto-Lei n.º 157/99, de 10 de Maio](artigo-0042.md)
 
+[Artigo 42.º-A — Centros de saúde integrados em unidades locais de saúde](artigo-0042-a.md)
+
 [Artigo 43.º — Regulamentação](artigo-0043.md)
+
+[Assinatura](assinatura.md)

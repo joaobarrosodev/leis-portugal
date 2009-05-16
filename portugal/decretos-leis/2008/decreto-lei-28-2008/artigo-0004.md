@@ -20,8 +20,10 @@ a) A identificação dos centros de saúde a integrar no ACES;
 
 b) A área geográfica e a população abrangidas por cada um desses centros de saúde;
 
-c) A identificação, por grupo profissional, dos recursos humanos a afectar a cada centro de saúde;
+c) A identificação, por grupo profissional, dos recursos humanos a afectar a cada ACES;
 
 d) A denominação do ACES;
 
 e) A identificação das instalações onde o ACES tem sede.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 102/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), em vigor a partir de 2009-05-16

@@ -26,4 +26,8 @@ Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela lei de Bases da Saúde, aprovada pela Lei n.º 48/90, de 24 de Agosto, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
-> Nota: [Artigo 105.º, Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) revoga o presente diploma, sem prejuízo do regime transitório constante do seu artigo 104.º.
+> Alterado pelo/a [Declaração de Rectificação n.º 20/2008 - Diário da República n.º 79/2008, Série I de 2008-04-22](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/20-2008-249857), em vigor a partir de 2008-02-27
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 81/2009 - Diário da República n.º 65/2009, Série I de 2009-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), em vigor a partir de 2009-07-01
+
+> Alterado pelo/a [Decreto-Lei n.º 102/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), em vigor a partir de 2009-05-16
