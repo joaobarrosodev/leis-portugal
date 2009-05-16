@@ -1,6 +1,8 @@
 de 12 de Agosto
 
-Pela [Portaria n.º 454/2002](https://diariodarepublica.pt/dr/detalhe/portaria/454-2002-288777), de 23 de Abril, alterada pela [Portaria n.º 1264-H/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1264-h-2004-616057), de 29 de Setembro, foi concessionada à Associação Recreativa de Caça e Pesca de Marrancos a zona de caça associativa de Marrancos (processo n.º 2844-DGRF), situada no município de Vila Verde.
+Pela [Portaria n.º 454/2002](https://diariodarepublica.pt/dr/detalhe/portaria/454-2002-288777), de 23 de Abril, alterada pela [Portaria n.º 1264-H/2004](https://diariodarepublica.pt/dr/detalhe/portaria/1264-h-2004-616057), de 29 de Setembro, foi concessionada à Associação Recreativa de Caça e Pesca do Vale do Neiva a zona de caça associativa de Marrancos (processo n.º 2844-DGRF), situada no município de Vila Verde.
+
+> Alterado pelo/a [Portaria n.º 496/2009](https://diariodarepublica.pt/dr/detalhe/portaria/496-2009-608231), publicado em 2009-05-11.
 
 Entretanto, a entidade gestora veio requerer a anexação de outros prédios rústicos, tendo em simultâneo solicitado a correcção da área primitivamente concessionada de 547 ha para 509 ha por correcção dos limites oficiais do concelho e das freguesias.
 
