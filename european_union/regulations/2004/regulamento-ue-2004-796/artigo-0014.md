@@ -1,6 +1,6 @@
 ###### Artigo 14º — Regras gerais aplicáveis ao pedido único e declarações relativas a utilizações específicas das superfícies
 
-1. As utilizações das superfícies referidas no n.º 2 do artigo 5.º e no artigo 51.º do Regulamento (CE) n.º 1782/2003, bem como no anexo V do mesmo regulamento, e ainda as superfícies utilizadas para a cultura de cânhamo destinado à produção de fibras, caso não devam ser declaradas nos termos do artigo 13.º do presente regulamento, serão declaradas numa rubrica separada do formulário de pedido único.
+As utilizações das superfícies referidas no n.º 2 do artigo 6.º e no artigo 38.º do Regulamento (CE) n.º 73/2009, bem como no anexo VI desse regulamento, e ainda as superfícies utilizadas para a cultura de cânhamo destinado à produção de fibras ou as superfícies declaradas para apoio específico nos termos do artigo 68.º do mesmo regulamento, caso não devam ser declaradas nos termos do artigo 13.º do presente regulamento, serão declaradas numa rubrica separada do formulário de pedido único.
 
 Além disso, se um Estado-Membro fizer uso da possibilidade prevista no artigo 68.ºA do Regulamento (CE) n.º 1782/2003 para efectuar pagamentos aos agrupamentos de produtores reconhecidos a que se refere o segundo parágrafo do mesmo artigo, o agricultor declarará igualmente as parcelas agrícolas que utilizar no cultivo de lúpulo, numa rubrica separada do formulário de pedido único. Nesse caso, o agricultor indicará ainda no formulário de pedido único o agrupamento de produtores de que for membro.
 

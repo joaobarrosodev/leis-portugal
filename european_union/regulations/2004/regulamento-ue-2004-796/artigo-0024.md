@@ -8,13 +8,13 @@ b) Dos direitos ao pagamento, para verificar a sua existência e a elegibilidade
 
 c) Das parcelas agrícolas declaradas no pedido único e das parcelas de referência constantes do sistema de identificação das parcelas agrícolas, para verificar que as superfícies em si são elegíveis, a título da ajuda;
 
-d) Dos direitos ao pagamento e da superfície determinada, a fim de verificar que os direitos estão ligados a igual número de hectares elegíveis, definidos respectivamente no n.º 2 do artigo 44.º e no n.º 2 do artigo 54.º do Regulamento (CE) n.º 1782/2003;
+d) Dos direitos ao pagamento e da superfície determinada, a fim de verificar que os direitos estão ligados a igual número de hectares elegíveis, na acepção do n.º 2 do artigo 34.º do Regulamento (CE) n.º 73/2009;
 
 e) Através da base de dados informatizada referente aos bovinos, para verificar a elegibilidade a título da ajuda e evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil;
 
 f) Quando devam ser apresentados documentos comprovativos, contratos, declarações de multiplicação ou declarações escritas, nos termos do n.º 2 do artigo 33.º do Regulamento (CE) n.º 1973/2004, e, se for caso disso, das parcelas agrícolas declaradas no pedido único, por um lado, e dos documentos comprovativos, contratos, declarações de multiplicação, por outro lado, a fim de verificar a elegibilidade da superfície em causa a título da ajuda ou declarações escritas, nos termos do n.º 2 do artigo 33.º do Regulamento (CE) n.º 1973/2004, para verificar a elegibilidade da superfície para ajuda;
 
-g) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância das condições previstas pelas directivas indicadas no n.º 1 do artigo 1.º do Regulamento (CEE) n.º 1674/72 do Conselho, de 2 de Agosto de 1972, que fixa as regras gerais da concessão e do financiamento da ajuda no sector das sementes ([^25^](http://publications.europa.eu/resource/cellar/2f4f562d-9d74-48d3-9ebf-3b0b508f83ce.0017.03/DOC_1#E0025));
+g) Das parcelas agrícolas declaradas no pedido único e das parcelas que forem objecto de exame oficial e em relação às quais tenha sido verificada a observância das condições previstas pelas directivas indicadas no n.º 1 do artigo 1.º do Regulamento (CEE) n.º 1674/72 do Conselho, de 2 de Agosto de 1972, que fixa as regras gerais da concessão e do financiamento da ajuda no sector das sementes ([^25^](http://publications.europa.eu/resource/cellar/117fbc00-4e93-4115-83a1-5a2c5776170b.0017.03/DOC_1#E0026));
 
 h) Das parcelas agrícolas declaradas pelos agrupamentos de produtores em conformidade com o artigo 15.ºA e das parcelas correspondentes declaradas pelos membros de cada agrupamento de produtores em conformidade com o n.º 1, segundo parágrafo, do artigo 14.º, bem como das parcelas de referência do sistema de identificação das parcelas agrícolas, para verificar a elegibilidade para a ajuda;
 

@@ -12,7 +12,7 @@ d) Data da última activação;
 
 e) Origem, nomeadamente no respeitante à atribuição (direito inicial ou reserva nacional), compra, arrendamento ou herança;
 
-f) Tipo de direito, nomeadamente direitos por retirada de terras, direitos ao pagamento sujeitos a condições especiais nos termos do artigo 48.º do Regulamento (CE) n.º 1782/2003 e direitos sujeitos a autorização nos termos do artigo 60.º do mesmo regulamento;
+f) Tipo de direito, nomeadamente direitos sujeitos a condições especiais nos termos do artigo 44.º do Regulamento (CE) n.º 73/2009 e direitos atribuídos nos termos do n.º 1, alínea c), do artigo 68.º do mesmo regulamento;
 
 g) Se for caso disso, restrições regionais.
 

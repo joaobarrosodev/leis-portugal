@@ -9,3 +9,5 @@ b) Uma declaração do agricultor em que reconheça ter conhecimento das condiç
 O pedido da ajuda para os produtores de beterraba açucareira e de cana-de-açúcar deve igualmente incluir uma cópia do contrato de entrega referido no artigo 110.º-R do Regulamento (CE) n.º 1782/2003.
 
 2. O pedido de ajuda relativo, respectivamente, à ajuda para os produtores de beterraba açucareira e de cana-de-açúcar, ao pagamento específico para o açúcar ou ao pagamento específico para as frutas e produtos hortícolas será apresentado até uma data a determinar pelos Estados-Membros, que não deve ser posterior a 15 de Maio, ou a 15 de Junho no caso da Estónia, da Letónia e da Lituânia.
+
+Os Estados-Membros podem determinar que a cópia do contrato de entrega referido no segundo parágrafo do n.º 1 possa ser apresentada separadamente até uma data ulterior, mas o mais tardar no dia 1 de Dezembro do ano do pedido.

@@ -6,13 +6,13 @@ a) Todas as informações necessárias para identificar as parcelas semeadas com
 
 b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^21^](http://publications.europa.eu/resource/cellar/2f4f562d-9d74-48d3-9ebf-3b0b508f83ce.0017.03/DOC_1#E0021)), nomeadamente com o artigo 12.º.
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^22^](http://publications.europa.eu/resource/cellar/117fbc00-4e93-4115-83a1-5a2c5776170b.0017.03/DOC_1#E0022)), nomeadamente com o artigo 12.º.
 
 Em derrogação à alínea c) do primeiro parágrafo, caso a sementeira tenha lugar após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho. Caso os rótulos devam também ser apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos conterão uma menção de que foram utilizados para um pedido.
 
 Caso um pedido de pagamento por superfície para as culturas arvenses nos termos do capítulo 10 do título IV do Regulamento (CE) n.º 1782/2003 inclua uma declaração de cultura de linho e cânhamo destinados à produção de fibras nos termos do artigo 106.º desse regulamento, o pedido único incluirá uma cópia do contrato ou compromisso referido nesse artigo, excepto se o Estado-Membro tiver previsto a apresentação de uma cópia em data ulterior, que não poderá ser posterior a 15 de Setembro.
 
-2. Caso as terras retiradas da produção sejam utilizadas em conformidade com a alínea b) do artigo 55.º do Regulamento (CE) n.º 1782/2003 ou com o n.º 3, primeiro travessão, do artigo 107.º do mesmo regulamento, o pedido único deve incluir as provas necessárias, exigidas na regulamentação sectorial aplicável.
+2. Caso as terras retiradas da produção sejam utilizadas em conformidade com o n.º 3, primeiro travessão, do artigo 107.º do Regulamento (CE) n.º 1782/2003, o pedido único deve incluir as provas necessárias, exigidas na regulamentação sectorial aplicável.
 
 3. Caso se refira ao prémio específico à qualidade para o trigo duro, previsto no capítulo 1 do título IV do Regulamento (CE) n.º 1782/2003, ou ao complemento ou ajuda especial para o trigo duro, previstos no artigo 105.º do mesmo regulamento, o pedido único deve incluir uma prova, nos termos da regulamentação a estabelecer pelo Estado-Membro, de que foi utilizada a quantidade mínima de sementes certificadas de trigo duro.
 

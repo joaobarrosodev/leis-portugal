@@ -2,7 +2,7 @@
 
 1. Um agricultor que se candidate a ajudas a título de qualquer dos regimes de ajudas «superfície» só pode apresentar um único pedido por ano.
 
-Um agricultor que não se candidate a ajudas a título de nenhum dos regimes de ajudas «superfícies», mas que se candidate a ajudas a título de outro regime de ajudas referido no anexo I do Regulamento (CE) n.º 1782/2003 ou a apoio em conformidade com os artigos 11.º, 12.º e 98.º do Regulamento (CE) n.º 479/2008, apresentará, se dispuser de superfícies agrícolas na acepção da alínea a) do artigo 2.º do Regulamento (CE) n.º 795/2004, um formulário de pedido único no qual indicará, em conformidade com o artigo 14.º do presente regulamento, as referidas superfícies.
+Um agricultor que não se candidate a ajudas a título de nenhum dos regimes de ajudas «superfícies», mas que se candidate a ajudas a título de outro regime de ajudas referido no anexo I do Regulamento (CE) n.º 73/2009 ou a apoio em conformidade com os artigos 11.º, 12.º e 98.º do Regulamento (CE) n.º 479/2008, apresentará, se dispuser de superfícies agrícolas na acepção da alínea h) do artigo 2.º do Regulamento (CE) n.º 73/2009, um formulário de pedido único no qual indicará, em conformidade com o artigo 14.º do presente regulamento, as referidas superfícies.
 
 Um agricultor que só esteja sujeito a obrigações de condicionalidade em conformidade com os artigos 20.º e 103.º do Regulamento (CE) n.º 479/2008 apresentará um formulário de pedido único em cada ano civil em que essas obrigações se aplicarem.
 

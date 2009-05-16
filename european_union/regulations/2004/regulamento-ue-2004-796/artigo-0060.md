@@ -12,6 +12,6 @@
 
 6. Sempre que se verifique que a irregularidade referida nos n.^os^ 2, 3, 4 ou 5 resulta de um incumprimento deliberado, será recusada a totalidade do montante da ajuda referida nesses números.
 
-Nesse caso, o agricultor será excluído uma vez mais da ajuda, relativamente a um montante igual. [**►M8**](http://publications.europa.eu/resource/celex/32006R2025) Esse montante será deduzido dos pagamentos das ajudas ao abrigo de qualquer dos regimes de ajudas referidos nos títulos III, IV e IV-A do Regulamento (CE) n.º 1782/2003 ou do montante suplementar previsto no artigo 12.º desse regulamento a que o agricultor tenha direito no âmbito dos pedidos que apresentar nos três anos civis seguintes ao ano civil em que a diferença seja detectada.**◄**
+Nesse caso, o agricultor será excluído uma vez mais da ajuda, relativamente a um montante igual. [**►M16**](http://publications.europa.eu/resource/celex/32009R0380) O montante será deduzido em conformidade com o artigo 5.º-B do Regulamento (CE) n.º 885/2006. Se o montante não puder ser totalmente deduzido em conformidade com esse artigo nos três anos civis seguintes ao ano civil em que a diferença seja detectada, o saldo será anulado.**◄**
 
 7. Relativamente aos agricultores que detêm ovelhas e cabras com direito ao mesmo nível de prémio, se um controlo *in loco* revelar uma diferença na composição do efectivo em termos de número de animais de cada espécie, os animais devem ser considerados do mesmo grupo.

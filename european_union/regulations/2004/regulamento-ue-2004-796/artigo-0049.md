@@ -20,6 +20,4 @@ a) A superfície determinada será tida em conta começando pelos direitos aos p
 
 b) Os direitos aos pagamentos de maior valor serão primeiramente atribuídos a essa superfície, seguidos daqueles com o valor imediatamente inferior.
 
-Para efeitos do presente número, os direitos por retirada de terras serão tratados separadamente dos outros direitos aos pagamentos.
-
 3. Quando a mesma superfície servir de base a um pedido de ajudas a título de mais de um regime de ajudas «superfícies», essa superfície será tida em conta separadamente para cada um desses regimes de ajudas.

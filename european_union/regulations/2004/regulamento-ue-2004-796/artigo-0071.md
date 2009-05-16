@@ -4,8 +4,8 @@
 
 a) As reduções ou exclusões nos termos do capítulo I do título IV serão aplicáveis aos regimes de apoio em questão;
 
-b) As reduções e exclusões nos termos do capítulo II do título IV serão aplicáveis ao montante total de pagamentos a conceder no âmbito do regime de pagamento único e de quaisquer regimes de ajudas que não estejam sujeitos às reduções ou exclusões referidas na alínea a).
+b) As reduções e exclusões nos termos do capítulo II do título IV serão aplicáveis ao montante total de pagamentos a conceder no âmbito do regime de pagamento único, do regime de pagamento único por superfície e de quaisquer regimes de ajudas que não estejam sujeitos às reduções ou exclusões referidas na alínea a).
 
 As reduções ou exclusões referidas no primeiro parágrafo serão aplicadas em conformidade com o procedimento previsto no n.º 2 do artigo 71.º-A.
 
-2. Sob reserva do artigo 6.º do Regulamento (CE) n.º 2988/95 do Conselho ([^28^](http://publications.europa.eu/resource/cellar/2f4f562d-9d74-48d3-9ebf-3b0b508f83ce.0017.03/DOC_1#E0028)), as reduções e exclusões previstas no presente regulamento são aplicáveis sem prejuízo de sanções adicionais a título de outras disposições do direito comunitário ou nacional.
+2. Sob reserva do artigo 6.º do Regulamento (CE) n.º 2988/95 do Conselho ([^29^](http://publications.europa.eu/resource/cellar/117fbc00-4e93-4115-83a1-5a2c5776170b.0017.03/DOC_1#E0030)), as reduções e exclusões previstas no presente regulamento são aplicáveis sem prejuízo de sanções adicionais a título de outras disposições do direito comunitário ou nacional.
