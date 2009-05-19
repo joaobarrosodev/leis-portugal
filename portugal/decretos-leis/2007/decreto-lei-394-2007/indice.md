@@ -38,4 +38,6 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Conteúdo principal do relatório de inquérito sobre acidentes e incidentes](anexo/anexo.md)
