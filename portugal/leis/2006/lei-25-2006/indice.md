@@ -12,7 +12,7 @@
 
 [Artigo 3.º — Agentes de fiscalização](artigo-0003.md)
 
-[Artigo 4.º — Identificação do agente](artigo-0004.md)
+[Artigo 4.º — Poderes dos agentes de fiscalização](artigo-0004.md)
 
 ### Capítulo III — Regime contra-ordenacional
 
@@ -30,7 +30,7 @@
 
 [Artigo 11.º — Acesso a dados por parte das entidades gestoras dos sistemas electrónicos de portagem](artigo-0011.md)
 
-[Artigo 12.º — Pagamento voluntário da coima](artigo-0012.md)
+[Artigo 12.º — Processo de contra-ordenação](artigo-0012.md)
 
 [Artigo 13.º — Direito de audição e de defesa do arguido](artigo-0013.md)
 
