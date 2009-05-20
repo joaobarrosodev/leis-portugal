@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-07-02 | eu:celex:31999L0063:por |
+| 2009-05-20 | DIRECTIVA 2009/13/CE DO CONSELHO de 16 de Fevereiro de 2009 |
