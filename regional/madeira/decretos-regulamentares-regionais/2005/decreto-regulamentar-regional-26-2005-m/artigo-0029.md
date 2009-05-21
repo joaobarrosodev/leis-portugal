@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Revogação
 
-É revogado o [Decreto Regulamentar Regional n.º 11/2002/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2002-188489), de 24 de Julho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 6/2009/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2009-608763), publicado em 2009-05-20.

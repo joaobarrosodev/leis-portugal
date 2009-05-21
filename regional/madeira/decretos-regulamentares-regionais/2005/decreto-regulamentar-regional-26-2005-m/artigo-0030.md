@@ -1,6 +1,8 @@
 ###### Artigo 30.º — Entrada em vigor
 
-O presente diploma entra em vigor no dia seguinte ao da sua publicação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar Regional n.º 6/2009/M](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2009-608763), publicado em 2009-05-20.
 
 Aprovado em Conselho do Governo Regional em 19 de Maio de 2005.
 
