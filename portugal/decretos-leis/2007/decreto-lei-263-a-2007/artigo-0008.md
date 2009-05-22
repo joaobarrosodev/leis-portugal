@@ -30,7 +30,7 @@ c) Pede a inscrição ou a actualização de prédio urbano na matriz.
 
 4 - A leitura dos documentos que titulam os negócios jurídicos pode ser dispensada, a pedido dos interessados.
 
-5 - A realização dos actos previstos no n.º 1 é da competência do conservador, sem prejuízo da possibilidade de delegação em oficial de registo.
+5 - A realização dos actos previstos no n.º 1 é da competência do conservador e dos oficiais de registo.
 
 6 - Os pedidos a que se refere o n.º 2 são efectuados por via electrónica.
 
@@ -41,3 +41,5 @@ c) Pede a inscrição ou a actualização de prédio urbano na matriz.
 9 - O IRN, I. P., disponibiliza à administração fiscal as plantas referidas nos números anteriores, em termos a protocolar entre as entidades envolvidas.
 
 10 - No caso de as plantas não estarem depositadas na câmara municipal ou de as plantas não serem disponibilizadas à administração fiscal no prazo de 60 dias, a administração tributária deve contactar o interessado para que este as apresente, nos termos gerais.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22

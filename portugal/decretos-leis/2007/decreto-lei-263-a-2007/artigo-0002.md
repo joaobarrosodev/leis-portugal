@@ -12,10 +12,12 @@ d) Sub-rogação nos direitos e garantias do credor hipotecário, nos termos do 
 
 e) Outros negócios jurídicos, a definir por portaria do membro do Governo responsável pela área da justiça.
 
-2 - O regime previsto no presente decreto-lei não é aplicável à aquisição e oneração de:
+2 - O presente procedimento especial de transmissão, oneração e registo imediato de prédios aplica-se a prédios urbanos e é, nos termos a definir por portaria do membro do Governo responsável pela área da Justiça, ainda aplicável aos seguintes tipos de prédios:
 
-a) Prédio misto;
+a) Prédios mistos;
 
-b) Prédio urbano formado, no próprio acto, a partir de outros, por fraccionamento ou emparcelamento;
+b) Prédios rústicos;
 
-c) Prédio descrito em várias conservatórias.
+c) Prédios urbanos formados, no próprio acto, a partir de outros, por fraccionamento ou emparcelamento .
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22

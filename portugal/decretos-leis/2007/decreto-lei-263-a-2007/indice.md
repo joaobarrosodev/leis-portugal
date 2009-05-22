@@ -64,7 +64,7 @@
 
 [Artigo 25.º — Postos de atendimento](artigo-0025.md)
 
-[Artigo 26.º — Período experimental](artigo-0026.md)
+[Artigo 26.º — Disponibilização dos procedimentos](artigo-0026.md)
 
 [Artigo 27.º — Protocolos](artigo-0027.md)
 
@@ -73,3 +73,5 @@
 [Artigo 29.º — Aplicação subsidiária](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
