@@ -28,6 +28,12 @@ c) Os agentes de execução quanto ao registo das penhoras e os administradores 
 
 5 - A obrigação de pedir o registo cessa no caso de este se mostrar promovido por qualquer outra entidade que tenha legitimidade.
 
+6 - Quando, na sequência de acto jurídico de transmissão ou oneração titulado por qualquer forma legalmente admitida, haja que proceder-se ao registo do cancelamento de hipotecas previamente existentes sobre os prédios, a promoção deste registo constitui obrigação da entidade obrigada a promover o registo daquele acto jurídico.
+
+7 - Quando o registo do cancelamento de hipoteca deva ser requerido isoladamente, a respectiva promoção constitui obrigação do titular do direito de propriedade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), em vigor a partir de 2008-07-21
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21

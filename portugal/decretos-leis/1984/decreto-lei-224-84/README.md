@@ -35,3 +35,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-07-24 | Decreto-Lei n.º 263-A/2007 |
 | 2008-07-21 | Declaração de Rectificação n.º 47/2008 e mais 1 ato |
 | 2009-04-20 | Decreto-Lei n.º 34/2008 |
+| 2009-05-22 | Decreto-Lei n.º 122/2009 |
