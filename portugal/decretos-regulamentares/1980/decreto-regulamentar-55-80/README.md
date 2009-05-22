@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-10-05 | Decreto-Lei n.º 256/95 |
 | 2005-10-31 | Decreto-Lei n.º 178-A/2005 |
 | 2008-07-21 | Decreto-Lei n.º 116/2008 |
+| 2009-05-22 | Decreto-Lei n.º 122/2009 |

@@ -336,6 +336,8 @@
 
 [Artigo 141.º](artigo-0141.md)
 
+[Artigo 141.º-A](artigo-0141-a.md)
+
 ### Capítulo V — Disposições diversas
 
 [Artigo 142.º](artigo-0142.md)
