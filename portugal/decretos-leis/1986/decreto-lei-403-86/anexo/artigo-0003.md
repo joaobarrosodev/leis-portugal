@@ -30,11 +30,11 @@ n) A prestação de contas das sociedades anónimas, por quotas e em comandita p
 
 o) A mudança da sede da sociedade e a transferência de sede para o estrangeiro;
 
-p) O projecto de fusão e de cisão de sociedades;
+p) O projecto de fusão interna ou transfronteiriça e o projecto de cisão de sociedades;
 
 q) O projecto de constituição de uma sociedade anónima europeia por meio de fusão, o projecto de constituição de uma sociedade anónima europeia por meio de transformação de sociedade anónima de direito interno e o projecto de constituição de uma sociedade anónima europeia gestora de participações sociais, bem como a verificação das condições de que depende esta última constituição;
 
-r) A prorrogação, fusão, cisão, transformação e dissolução das sociedades, bem como o aumento, redução ou reintegração do capital social e qualquer outra alteração ao contrato de sociedade;
+r) A prorrogação, fusão interna ou transfronteiriça, cisão, transformação e dissolução das sociedades, bem como o aumento, redução ou reintegração do capital social e qualquer outra alteração ao contrato de sociedade;
 
 s) A designação e cessação de funções, anterior ao encerramento da liquidação, dos liquidatários das sociedades, bem como os actos de modificação dos poderes legais ou contratuais dos liquidatários;
 
@@ -69,6 +69,8 @@ h) O encerramento da liquidação ou o regresso à actividade da sociedade;
 i) Os restantes factos referentes a sociedades anónimas que, por lei, estejam sujeitos a registo.
 
 3 - [Revogado.]
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 8/2007 - Diário da República n.º 12/2007, Série I de 2007-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2007-522813), em vigor a partir de 2007-01-18
 

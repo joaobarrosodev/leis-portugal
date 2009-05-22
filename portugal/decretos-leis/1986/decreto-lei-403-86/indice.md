@@ -68,6 +68,8 @@
 
 [Artigo 23.º — Inexactidão](anexo/artigo-0023.md)
 
+[Artigo 23.º-A — Declaração do representante para efeitos tributários](anexo/artigo-0023-a.md)
+
 ### Capítulo II — Competência para o registo
 
 [Artigo 24.º — Competência relativa aos comerciantes individuais e aos estabelecimentos individuais de responsabilidade limitada](anexo/artigo-0024.md)
@@ -194,6 +196,8 @@
 
 [Artigo 72.º — Modalidades das publicações](anexo/artigo-0072.md)
 
+[Artigo 72.º-A — Comunicações obrigatórias](anexo/artigo-0072-a.md)
+
 ### Capítulo V — Publicidade e prova do registo
 
 #### Secção I — Publicidade
@@ -203,6 +207,8 @@
 [Artigo 73.º — Carácter público do registo](anexo/artigo-0073.md)
 
 [Artigo 74.º — Cópias não certificadas](anexo/artigo-0074.md)
+
+[Artigo 74.º-A — Certificado prévio à fusão transfronteiriça](anexo/artigo-0074-a.md)
 
 #### Secção II — Meios de prova
 
