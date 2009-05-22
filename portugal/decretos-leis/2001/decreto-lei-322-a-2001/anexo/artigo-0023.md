@@ -2,7 +2,7 @@
 
 ... Em euros
 
-1 - Reserva de firma ou denominação ... 31
+1 - (Revogado.)
 
 2 - Certificados de admissibilidade de firma ou denominação:
 
@@ -87,6 +87,8 @@ A partir de 201 ... 2
 8.4.1 - A nível nacional ... 500
 
 8.4.2 - A nível concelhio ... 150
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22
 
 > Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
