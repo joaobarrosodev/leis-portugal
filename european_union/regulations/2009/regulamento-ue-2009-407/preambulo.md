@@ -6,9 +6,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 338/97 do Conselho, de 9 de Dezembro de 1996, relativo à protecção de espécies da fauna e da flora selvagens através do controlo do seu comércio [([^1])](http://publications.europa.eu/resource/cellar/c1eb26a3-5c16-4308-a969-0ab3216ca3d6.0018.02/DOC_1#ntr1-L_2009123PT.01000301-E0001), nomeadamente o n.º 3 do artigo 19.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 338/97 do Conselho, de 9 de Dezembro de 1996, relativo à protecção de espécies da fauna e da flora selvagens através do controlo do seu comércio ([^1^](http://publications.europa.eu/resource/cellar/cd27b850-12a8-4c70-ab22-50504a44d278.0014.03/DOC_1#E0001)), nomeadamente o n.º 3 do artigo 19.º,
 
 (1) O Regulamento (CE) n.º 338/97 estabelece listas de espécies animais e vegetais cujo comércio é objecto de restrições ou controlo. Essas listas integram as listas constantes dos anexos da Convenção sobre o comércio internacional das espécies da fauna e da flora selvagens ameaçadas de extinção, a seguir designada por «Convenção CITES».
 

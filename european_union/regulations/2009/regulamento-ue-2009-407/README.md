@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-05-19 | Regulamento (CE) n. o 407/2009 da Comissão, de 14 de Maio de 2009 |
+| 2009-05-22 | leis-portugal (ato por identificar) |

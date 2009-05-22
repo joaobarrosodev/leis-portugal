@@ -6,6 +6,12 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+## ANEXO
+
+## «ANEXO
+
+[Interpretação dos anexos A, B, C e D](anexo/interpretacao-dos-anexos-a-b-c-e-d.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c1eb26a3-5c16-4308-a969-0ab3216ca3d6.0018.02/DOC_1#ntc1-L_2009123PT.01000301-E0001) [JO L 61 de 3.3.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_061_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/cd27b850-12a8-4c70-ab22-50504a44d278.0014.03/DOC_1#src.E0001)) JO L 61 de 3.3.1997, p. 1.
