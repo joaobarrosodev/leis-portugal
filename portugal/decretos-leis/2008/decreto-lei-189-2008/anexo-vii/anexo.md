@@ -19,3 +19,5 @@ Lista dos filtros ultravioletas que os produtos cosméticos podem conter proviso
 (ver documento original)
 
 Nota. - Presentemente não existe qualquer filtro ultravioleta inscrito nesta lista.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693)

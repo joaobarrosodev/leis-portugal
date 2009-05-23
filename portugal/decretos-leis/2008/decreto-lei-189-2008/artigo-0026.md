@@ -18,10 +18,12 @@ g) Provas dos efeitos reivindicados para o produto cosmético, quando a natureza
 
 h) Dados relativos aos ensaios em animais realizados pelo fabricante, os seus agentes ou os seus fornecedores e relacionados com o desenvolvimento ou a avaliação da segurança do produto cosmético ou dos seus ingredientes, incluindo os ensaios em animais efectuados para cumprimento de requisitos legais ou regulamentares de Estados terceiros.
 
-2 - Sem prejuízo da protecção, a pedido fundamentado do interessado, de segredos comerciais, industriais ou profissionais ou de segredos relativos a direitos de propriedade industrial ou intelectual, mediante pedido fundamentado do interessado, o INFARMED, I. P., publicitará as informações exigidas ao abrigo das alíneas a) e f) do número anterior, designadamente por meios electrónicos facilmente acessíveis ao público.
+2 - Sem prejuízo da protecção de segredos comerciais, industriais ou profissionais ou de segredos relativos a direitos de propriedade industrial ou intelectual, o fabricante dos produtos cosméticos, o seu mandatário ou o responsável pela colocação do produto no mercado devem ter as informações exigidas ao abrigo das alíneas a) e f) do número anterior facilmente acessíveis ao público através de meios adequados, incluindo meios electrónicos.
 
 3 - As informações quantitativas exigidas ao abrigo da alínea a) do n.º 1, a serem disponibilizadas ao público, devem limitar-se às substâncias perigosas na acepção da Directiva n.º 67/548/CEE, transposta para a ordem jurídica nacional através do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas, aprovado pela Portaria n.º 732-A/96, de 11 de Dezembro, com a última redacção resultante do Decreto-Lei n.º 72-M/2003, de 14 de Abril.
 
 4 - A avaliação da segurança para a saúde humana a que se refere a alínea d) do n.º 1 deve ser realizada de acordo com as boas práticas de laboratório, nos termos previstos na legislação aplicável, designadamente no Decreto-Lei n.º 99/2000, de 30 de Maio.
 
 5 - No caso de um mesmo produto cosmético ser fabricado em vários locais situados no território de Estados membros, o fabricante pode escolher um único local de fabrico onde essas informações estejam disponíveis e facilmente acessíveis, devendo, mediante pedido para efeitos de controlo, indicar ao INFARMED, I. P., o local escolhido.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693), em vigor a partir de 2009-05-23

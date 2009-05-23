@@ -56,7 +56,7 @@
 
 [Artigo 21.º — Laboratórios de controlo](artigo-0021.md)
 
-[Artigo 22.º — Certificado de controlo](artigo-0022.md)
+[Artigo 22.º — Documento de conformidade](artigo-0022.md)
 
 [Artigo 23.º — Importação](artigo-0023.md)
 
@@ -121,6 +121,8 @@
 [Artigo 48.º — Norma revogatória](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista indicativa por categorias ou modos de apresentação de produtos cosméticos](anexo-i/anexo.md)
 

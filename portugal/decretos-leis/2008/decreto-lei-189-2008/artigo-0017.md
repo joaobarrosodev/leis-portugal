@@ -20,4 +20,6 @@ g) O certificado de controlo do produto acabado por cada lote de fabrico;
 
 h) A data da colocação do produto cosmético no mercado nacional.
 
-3 - O disposto nas alíneas d) a g) do número anterior é dispensado no que toca à notificação de produtos cosméticos fabricados num Estado membro.
+3 - O disposto nas alíneas d) a g) do número anterior é dispensado no que toca à notificação de produtos cosméticos fabricados noutro Estado membro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2009 - Diário da República n.º 95/2009, Série I de 2009-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2009-608693), em vigor a partir de 2009-05-23

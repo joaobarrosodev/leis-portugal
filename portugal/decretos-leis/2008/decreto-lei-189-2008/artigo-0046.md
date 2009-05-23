@@ -6,9 +6,9 @@
 
 3 - É proibida a colocação no mercado, por parte de fabricantes ou de importadores estabelecidos num Estado membro, de produtos cosméticos que não cumpram o disposto:
 
-a) No anexo ii, sem prejuízo do disposto na alínea g);
+a) No anexo ii, sem prejuízo do disposto na alínea i);
 
-b) Nos números de ordem 98 a 101 da primeira parte do anexo iii e nos números de ordem 1, 1a, 2, 4, 5, 7, 8, 10, 12, 14, 18, 19, 21, 22, 24 a 30, 32, 33, 35, 37, 42, 43 e 47 do anexo vi, na sua redacção actual, a partir de 23 de Março de 2008;
+b) Nos números de ordem 98 a 101 da primeira parte do anexo iii e nos números de ordem 1, 1a, 2, 4, 5, 7, 8, 12, 14, 18, 19, 21, 22, 24 a 30, 32, 33, 35, 36, 37, 42, 43 e 47 do anexo vi, na sua redacção actual, a partir de 23 de Março de 2008;
 
 c) Nos números de ordem 1244 a 1328 do anexo ii, na sua redacção actual, a partir de 18 de Junho de 2008;
 
@@ -16,7 +16,7 @@ d) Nos números de ordem 8 e 9 da primeira parte do anexo iii, na sua redacção
 
 e) Nos números de ordem 1, 2, 8, 13, 15, 30, 41, 43, 45, 46, 51, 52, 53 e 54 da segunda parte do anexo iii, na sua redacção actual, a partir de 18 de Junho de 2008;
 
-f) No número do colour índex 45425 do anexo iv e no número de ordem 56 da primeira parte do anexo vi, na sua redacção actual, a partir de 18 de Outubro de 2008;
+f) No número do colour índex 45425 do anexo iv e nos números de ordem 10 e 56 da primeira parte do anexo vi, na sua redacção actual, a partir de 18 de Outubro de 2008;
 
 g) No número de ordem 102 da primeira parte do anexo iii, na sua redacção actual, a partir de 16 de Novembro de 2008;
 
@@ -28,7 +28,7 @@ j) Nos números de ordem 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 16, 18, 19, 20, 21, 2
 
 4 - É proibida a venda ou a colocação à disposição do consumidor de produtos cosméticos que não cumpram o disposto:
 
-a) No anexo ii, a partir de 21 de Fevereiro de 2008, sem prejuízo do disposto na alínea g);
+a) No anexo ii, a partir de 21 de Fevereiro de 2008, sem prejuízo do disposto na alínea i);
 
 b) Nos números de ordem 1244 a 1328 do anexo ii, na sua redacção actual, a partir de 18 de Junho de 2008;
 
@@ -38,12 +38,14 @@ d) Nos números de ordem 1, 2, 8, 13, 15, 30, 41, 43, 45, 46, 51, 52, 53 e 54 da
 
 e) Nos números de ordem 98 a 101 da primeira parte do anexo iii e nos números de ordem 1, 1a, 2, 4, 5, 7, 8, 10, 12, 14, 18, 19, 21, 22, 24 a 30, 32, 33, 35, 37, 42, 43 e 47 do anexo vi, na sua redacção actual, a partir de 23 de Junho de 2008;
 
-f) No número do colour índex 45425 do anexo iv e no número de ordem 56 da primeira parte do anexo vi, na sua redacção actual, a partir de 18 de Abril de 2009;
+f) No número do colour índex 45425 do anexo iv e nos números de ordem 10 e 56 da primeira parte do anexo vi, na sua redacção actual, a partir de 18 de Abril de 2009;
 
 g) Nos números de ordem 26 a 43 e 47 e 56 da lista da primeira parte do anexo iii, na sua redacção actual, a partir de 19 de Março de 2009;
 
 h) No número de ordem 102 da primeira parte do anexo iii, na sua redacção actual, a partir de 16 de Fevereiro de 2009;
 
-i) Nos números de ordem 1136 do anexo ii e 45, 72, 73, 88, 89 e 103 a 184 da primeira parte do anexo iii, na sua redacção actual, a partir de 4 de Abril de 2009;
+) Nos números de ordem 1136 do anexo ii e 45, 72, 73, 88, 89 e 103 a 184 da primeira parte do anexo iii, na sua redacção actual, a partir de 4 de Outubro de 2009;
 
 j) Nos números de ordem 3, 4, 5, 6, 7, 9, 10, 11, 12, 14, 16, 18, 19, 20, 21, 22, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 35, 36, 37, 38, 39, 44, 47, 48, 49, 50, 55, 56, 57, 58, 59 e 60 da coluna g da segunda parte do anexo iii, na sua redacção actual, a partir de 31 de Dezembro de 2009.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 69/2008 - Diário da República n.º 227/2008, Série I de 2008-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/69-2008-439811), produz efeitos a partir de 2008-09-25

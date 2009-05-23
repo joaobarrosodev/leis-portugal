@@ -27,3 +27,5 @@ Lista dos conservantes admitidos provisoriamente
 (ver documento original)
 
 Nota. - Presentemente não existe qualquer conservante inscrito nesta lista.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 69/2008 - Diário da República n.º 227/2008, Série I de 2008-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/69-2008-439811), produz efeitos a partir de 2008-09-25
