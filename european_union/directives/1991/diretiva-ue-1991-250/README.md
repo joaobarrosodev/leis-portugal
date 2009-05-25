@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-05-17 | Directiva 91/250/CEE do Conselho, de 14 de Maio de 1991 |
+| 2009-05-25 | leis-portugal (ato por identificar) |
