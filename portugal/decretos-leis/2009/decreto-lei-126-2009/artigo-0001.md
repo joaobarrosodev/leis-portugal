@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2003&id=303L0059" title="Link para Directiva da Comunidade Europeia">2003/59/CE</a>, do Parlamento Europeu e do Conselho, de 15 de Julho, alterada pela Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0066" title="Link para Directiva da Comunidade Europeia">2004/66/CE</a>, do Conselho, de 26 de Abril, e pela Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0103" title="Link para Directiva da Comunidade Europeia">2006/103/CE</a>, do Conselho, de 20 de Novembro, relativa à qualificação inicial e à formação contínua dos condutores de determinados veículos rodoviários de mercadorias e de passageiros, fixando o correspondente regime aplicável.
