@@ -1,0 +1,7 @@
+###### Artigo 9.º — Alterações
+
+1. As medidas que têm por objecto alterar elementos não essenciais do presente regulamento, relativas à incorporação de alterações aos limites fixados no n.º 1 do artigo 3.º, no n.º 1 do artigo 4.º A, no n.º 1 do artigo 7.º e no artigo 8.º da Convenção de Atenas a fim de ter em conta as decisões tomadas nos termos do artigo 23.º da mesma convenção, bem como as respectivas actualizações do anexo I do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 10.º do presente regulamento.
+
+Tendo em consideração as consequências para as tarifas e a capacidade do mercado para conseguir uma cobertura de seguro acessível ao nível exigido no contexto da política de reforço dos direitos dos passageiros, bem como o carácter sazonal de algum tráfego, a Comissão aprova, até 31 de Dezembro de 2016, com base numa avaliação de impacto adequada, uma medida relativa aos limites estabelecidos no anexo I para os navios da classe B nos termos do artigo 4.º da Directiva 98/18/CE. Essa medida, que tem por objecto alterar elementos não essenciais do presente regulamento, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 10.º do presente regulamento.
+
+2. As medidas que têm por objecto alterar elementos não essenciais do presente regulamento, relativas à incorporação de alterações às Directrizes da OMI, constantes do anexo II, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 10.º
