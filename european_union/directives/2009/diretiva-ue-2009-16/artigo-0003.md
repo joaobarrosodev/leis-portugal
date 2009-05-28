@@ -1,0 +1,19 @@
+###### Artigo 3.º — Âmbito
+
+1. A presente directiva aplica-se a qualquer navio e à respectiva tripulação que façam escala num porto ou ancoradouro de um Estado-Membro para efectuar uma interface navio/porto.
+
+A França pode decidir que os portos e ancoradouros abrangidos pelo presente número não incluam os portos e ancoradouros situados nos departamentos ultramarinos a que se refere o n.º 2 do artigo 299.º do Tratado.
+
+Se um Estado-Membro efectuar uma inspecção de um navio em águas sob sua jurisdição mas não num porto, essa inspecção é considerada como uma inspecção para efeitos da presente directiva.
+
+O presente artigo não prejudica os direitos de intervenção de que dispõem os Estados-Membros ao abrigo das convenções pertinentes.
+
+Os Estados-Membros que não têm portos marítimos e que podem verificar que do total dos navios que fazem escala anualmente durante o período de três anos precedentes nos seus portos fluviais, menos de 5 % são navios abrangidos pela presente directiva, podem derrogar ao disposto na presente directiva.
+
+Os Estados-Membros que não têm portos marítimos comunicam à Comissão, até à data da transposição da presente directiva, o número total de embarcações e o número total de navios que fizeram escala nos seus portos durante o período de três anos acima referido, e informam a Comissão de qualquer alteração subsequente desses números.
+
+2. Relativamente aos navios de arqueação bruta inferior a 500 GT, os Estados-Membros aplicam as disposições das convenções relevantes e, na medida em que nenhuma convenção seja aplicável, tomam as medidas necessárias para garantir que tais navios não representam um perigo manifesto para a segurança, a saúde ou o ambiente. Para efeitos do presente número, os Estados-Membros orientam-se pelo anexo 1 do MA de Paris.
+
+3. Na inspecção de navios que arvorem a bandeira de um Estado que não seja parte numa convenção, os Estados-Membros asseguram que o tratamento dado a esse navio e à tripulação não seja mais favorável do que o reservado aos navios que arvorem bandeira de um Estado que seja parte nessa convenção.
+
+4. São excluídos do âmbito de aplicação da presente directiva os navios de pesca, os navios de guerra, as unidades auxiliares da marinha de guerra, os navios de madeira de construção primitiva, os navios do Estado de carácter não comercial e as embarcações de recreio não utilizadas com fins comerciais.
