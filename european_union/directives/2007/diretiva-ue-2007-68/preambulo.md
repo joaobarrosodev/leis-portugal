@@ -8,15 +8,13 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios [([^1])](http://publications.europa.eu/resource/cellar/ea2146b6-5707-438c-ad4f-bacaf92176f5.0018.02/DOC_1#ntr1-L_2007310PT.01001101-E0001), nomeadamente o n.º 11, terceiro parágrafo, do artigo 6.º e o artigo 21.º,
-
-Considerando o seguinte:
+Tendo em conta a Directiva 2000/13/CE do Parlamento Europeu e do Conselho, de 20 de Março de 2000, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios ([^1^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#E0001)), nomeadamente o n.º 11, terceiro parágrafo, do artigo 6.º e o artigo 21.º,
 
 (1) O anexo III A da Directiva 2000/13/CE estabelece uma lista de ingredientes alimentares que devem ser indicados no rótulo dos géneros alimentícios, visto que podem potencialmente provocar reacções indesejáveis em indivíduos sensíveis.
 
 (2) A Directiva 2000/13/CE prevê a possibilidade de isentar da obrigação de rotulagem os ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A relativamente aos quais tenha sido cientificamente demonstrado que, em condições específicas, não são susceptíveis de provocar reacções indesejáveis.
 
-(3) A Directiva 2005/26/CE da Comissão [([^2])](http://publications.europa.eu/resource/cellar/ea2146b6-5707-438c-ad4f-bacaf92176f5.0018.02/DOC_1#ntr2-L_2007310PT.01001101-E0002) estabelece a lista de ingredientes e substâncias alimentares provisoriamente isentos da obrigação de rotulagem até 25 de Novembro de 2007.
+(3) A Directiva 2005/26/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#E0002)) estabelece a lista de ingredientes e substâncias alimentares provisoriamente isentos da obrigação de rotulagem até 25 de Novembro de 2007.
 
 (4) Foram apresentados à Autoridade Europeia para a Segurança dos Alimentos (AESA) vários pedidos de derrogação permanente da obrigação de rotulagem. Esses pedidos referem-se a substâncias para as quais foram concedidas derrogações provisórias ao abrigo da Directiva 2005/26/CE. Com base nos pareceres da AESA e noutras informações disponíveis, pode concluir-se que, em condições específicas, determinados ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A da Directiva 2000/13/CE não são susceptíveis de provocar reacções indesejáveis em indivíduos sensíveis.
 

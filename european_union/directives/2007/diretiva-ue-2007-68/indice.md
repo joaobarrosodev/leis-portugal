@@ -12,8 +12,18 @@
 
 [Artigo 5.º](artigo-0005.md)
 
+## ANEXO
+
+## «ANEXO III A
+
+[Ingredientes a que se referem os n.^os^ 3A, 10 e 11 do artigo 6.º](anexo/ingredientes-a-que-se-referem-os-n-os-3a-10-e-11-do-artigo-6.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ea2146b6-5707-438c-ad4f-bacaf92176f5.0018.02/DOC_1#ntc1-L_2007310PT.01001101-E0001) [JO L 109 de 6.5.2000, p. 29](http://publications.europa.eu/resource/oj/JOL_2000_109_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2006/142/CE da Comissão ([JO L 368 de 23.12.2006, p. 110](http://publications.europa.eu/resource/oj/JOL_2006_368_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#src.E0001)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2006/142/CE da Comissão (JO L 368 de 23.12.2006, p. 110).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ea2146b6-5707-438c-ad4f-bacaf92176f5.0018.02/DOC_1#ntc2-L_2007310PT.01001101-E0002) [JO L 75 de 22.3.2005, p. 33](http://publications.europa.eu/resource/oj/JOL_2005_075_R_TOC). Directiva alterada pela Directiva 2005/63/CE ([JO L 258 de 4.10.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_258_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#src.E0002)) JO L 75 de 22.3.2005, p. 33. Directiva alterada pela Directiva 2005/63/CE (JO L 258 de 4.10.2005, p. 3).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#src.E0003)) JO L 148 de 6.6.2008, p. 1.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/700842da-8181-4cb7-847c-f0200db81d63.0018.03/DOC_1#src.E0004)) E respectivos produtos, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela AESA relativamente ao produto a partir do qual foram produzidos.
