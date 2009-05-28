@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-12-17 | Portaria n.º 1473-B/2008 |
+| 2009-05-28 | leis-portugal (ato por identificar) |
