@@ -21,3 +21,7 @@ h) Manter as condições legais necessárias ao exercício da respectiva activid
 i) Apresentar um relatório final, decorrido um ano após a conclusão material do investimento, de acordo com o modelo a fixar pela autoridade de gestão;
 
 j) Publicitar os apoios recebidos.
+
+l) Manter inalteradas até à conclusão do projecto as condições de acesso previstas nas alíneas g), h) e i) do n.º 2 do artigo 4.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2009 - Diário da República n.º 103/2009, Série I de 2009-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218), em vigor a partir de 2009-05-29
