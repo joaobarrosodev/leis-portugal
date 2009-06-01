@@ -10,6 +10,8 @@
 
 [Assinatura](assinatura.md)
 
+## Anexo — REGULAMENTO INTERNO DO JULGADO DE PAZ DO AGRUPAMENTO DOS CONCELHOS DE OLEIROS, MAÇÃO, PROENÇA-A-NOVA, SERTÃ E VILA DE REI
+
 [Artigo 1.º — Circunscrição territorial e sede](anexo/artigo-0001.md)
 
 [Artigo 2.º — Funcionamento](anexo/artigo-0002.md)
