@@ -24,7 +24,9 @@ j) Reguladores de acidez: substâncias que ajustam o pH dos alimentos para anima
 
 k) Aditivos de silagem: substâncias, incluindo enzimas ou microrganismos, destinadas a ser incorporadas nos alimentos para animais para melhorar a produção de silagem;
 
-l) Desnaturantes: substâncias que, quando utilizadas no fabrico de alimentos transformados para animais, permitem a identificação da origem de géneros alimentícios ou de matérias-primas para a alimentação animal específicos.
+l) Desnaturantes: substâncias que, quando utilizadas no fabrico de alimentos transformados para animais, permitem a identificação da origem de géneros alimentícios ou de matérias-primas para a alimentação animal específicos;
+
+m) Substâncias para a redução da contaminação dos alimentos para animais por micotoxinas: substâncias que podem inibir ou reduzir a absorção de micotoxinas, favorecer a sua excreção ou modificar o seu modo de acção.
 
 2. Na categoria «aditivos organolépticos», incluem-se os seguintes grupos funcionais:
 
