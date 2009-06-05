@@ -1,0 +1,5 @@
+###### Artigo 10.º — Apreciação dos projectos de licenças de armazenamento pela Comissão
+
+1. Os Estados-Membros facultam os pedidos de licenças à Comissão no prazo de um mês a contar da respectiva recepção. Facultam igualmente todo o material relacionado que deva ser tido em conta pela autoridade competente na tomada de decisão sobre a concessão da licença de armazenamento. Comunicam à Comissão os projectos de licenças de armazenamento e qualquer outro material tido em conta para efeitos de aprovação da decisão em causa. A Comissão pode emitir um parecer não vinculativo sobre o projecto de licença de armazenamento no prazo de quatro meses a contar da respectiva recepção. Se a Comissão decidir não emitir parecer, deve informar do facto o Estado-Membro no prazo de um mês a contar da apresentação do projecto de licença e fundamentar a sua decisão.
+
+2. A autoridade competente notifica a decisão final à Comissão, expondo as razões de qualquer eventual divergência em relação ao parecer desta última.

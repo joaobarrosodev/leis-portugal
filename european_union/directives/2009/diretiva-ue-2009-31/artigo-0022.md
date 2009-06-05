@@ -1,0 +1,5 @@
+###### Artigo 22.º — Resolução de litígios
+
+1. Os Estados-Membros devem garantir o estabelecimento de disposições para a resolução de litígios, incluindo a existência de uma autoridade independente das partes que tenha acesso a todas as informações relevantes, para permitir a rápida resolução de quaisquer litígios relacionados com o acesso às redes de transporte ou aos locais de armazenamento, tendo em conta os critérios definidos no n.º 2 do artigo 21.º e o número de partes eventualmente envolvidas na negociação do acesso.
+
+2. Na eventualidade de litígio transfronteiriço, aplicam-se as disposições de resolução de litígios em vigor no Estado-Membro sob cuja jurisdição se encontra a rede de transporte ou o local de armazenamento a que foi recusado acesso. Se, no caso de litígio transfronteiriço, a rede de transporte ou o local de armazenamento estiverem sob a jurisdição de mais de um Estado-Membro, os Estados-Membros envolvidos procedem a consultas, tendo em vista assegurar uma aplicação coerente da presente directiva.
