@@ -1,6 +1,6 @@
 ###### Artigo 91.º — Interdição de frequência, participação ou entrada em determinados locais
 
-1 - Pode ser temporariamente interdita a frequência, participação ou entrada em estabelecimento de ensino, recinto desportivo, em locais de diversão nocturna, locais onde ocorra manifestação cultural, desportiva ou venatória, feira ou mercado, campo ou carreira de tiro, a quem for condenado:
+1 - Pode ser temporariamente interdita a frequência, participação ou entrada em estabelecimento de ensino, recinto desportivo, estabelecimentos ou locais de diversão, locais onde ocorra manifestação cultural, desportiva ou venatória, feira ou mercado, campo ou carreira de tiro, a quem for condenado:
 
 a) Pela prática de crime previsto na presente lei praticado num dos locais referidos;
 
@@ -13,3 +13,5 @@ b) Pela prática de crime cometido num desses locais ou que se repercuta signifi
 4 - O incumprimento faz incorrer o condenado em crime de desobediência qualificada.
 
 5 - A decisão de interdição pode compreender a obrigação de apresentação do condenado no posto ou unidade policial da área da sua residência no dia ou dias de realização de feira, mercado ou evento desportivo, cultural ou venatório.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

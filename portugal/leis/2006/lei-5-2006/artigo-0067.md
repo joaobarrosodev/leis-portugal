@@ -1,6 +1,6 @@
 ###### Artigo 67.º — Transferência de Portugal para os Estados membros
 
-1 - A expedição ou transferência de armas, partes essenciais de armas de fogo e munições de Portugal para os Estados membros da União Europeia depende de autorização, nos termos dos números seguintes.
+1 - A expedição ou transferência de armas de aquisição condicionada, partes essenciais de armas de fogo, munições, fulminantes, cartuchos ou invólucros com fulminantes, punhos para armas de fogo longas e coronhas retrácteis ou rebatíveis de Portugal para os Estados membros da União Europeia depende de autorização, nos termos dos números seguintes.
 
 2 - O requerimento a solicitar a autorização é dirigido ao director nacional da PSP e deve conter:
 
@@ -27,3 +27,5 @@ h) A data de saída e a data estimada da chegada das armas.
 5 - Cumpridos os requisitos dos números anteriores, é emitida uma autorização de transferência, por despacho do director nacional da PSP, de onde constem todos os dados exigidos no n.º 2 do presente artigo.
 
 6 - A autorização de transferência deve acompanhar a arma ou armas até ao ponto de destino e deve ser apresentada, sempre que solicitada, às autoridades dos Estados membros da União Europeia de trânsito ou de destino.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

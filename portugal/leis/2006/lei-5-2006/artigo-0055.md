@@ -6,4 +6,6 @@
 
 3 - As armas sem número de série de fabrico ficam sujeitas ao exame e marcação previstos no número anterior.
 
-4 - Para efeitos de maior aptidão desportiva podem ser autorizadas pelo director nacional da PSP alterações nas armas exclusivamente utilizadas nessa actividade, sendo obrigatório o averbamento ao respectivo manifesto.
+4 - As alterações de características das armas para efeito de maior aptidão venatória ou desportiva são requeridas ao director nacional da PSP, sendo obrigatório o seu averbamento ao respectivo manifesto.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

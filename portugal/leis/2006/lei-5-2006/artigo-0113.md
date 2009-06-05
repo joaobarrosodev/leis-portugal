@@ -8,10 +8,12 @@ b) Licença de uso e porte de arma de caça transita para licença de uso e port
 
 c) Licença de uso e porte de arma de recreio de cano liso transita para licença de uso e porte de arma D;
 
-d) Autorização de uso e porte de arma de defesa «modelo V» e «modelo V-A» transita para licença especial;
+d) Autorização de uso e porte de arma de defesa 'modelo V' e 'modelo V-A' transita para licença especial, aplicando-se as mesmas regras que a esta relativamente à caducidade e validade, bem como no que se refere aos requisitos previstos para a sua concessão;
 
 e) Para efeitos do disposto na alínea a) do n.º 3 do artigo 5.º, as referências existentes nas respectivas leis orgânicas ou estatutos profissionais a licença de uso e porte de arma de defesa entendem-se feitas para licença de uso e porte de arma de classe B.
 
 2 - Os armeiros devidamente licenciados que se encontrem no exercício da actividade dispõem de um prazo de seis meses contados da data da entrada em vigor da presente lei para requerer a concessão de um alvará para o exercício da actividade pretendida no novo quadro legal.
 
 3 - Os proprietários dos estabelecimentos que efectuem vendas de armas das classes G e F dispõem de um prazo de seis meses a contar da data da entrada em vigor da presente lei para requerer a concessão de um alvará do tipo 3 para a continuação do exercício da actividade.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

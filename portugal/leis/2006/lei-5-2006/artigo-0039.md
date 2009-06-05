@@ -10,7 +10,7 @@ b) Declarar, de imediato e por qualquer meio, às autoridades policiais o extrav
 
 c) Não exibir ou empunhar armas sem que exista manifesta justificação para tal;
 
-d) Disparar as armas unicamente em carreiras ou campos de tiro ou no exercício de actos venatórios, em campos de treino de caça, em provas desportivas ou práticas recreativas em propriedades rústicas privadas com condições de segurança para o efeito;
+d) Disparar as armas unicamente em carreiras ou campos de tiro ou no exercício de actos venatórios, actos de gestão cinegética e outras actividades de carácter venatório, nomeadamente no treino de caça em áreas específicas para o efeito, em provas desportivas ou em práticas recreativas em propriedades rústicas privadas em condições de segurança para o efeito;
 
 e) Comunicar de imediato às autoridades policiais situações em que tenham recorrido às armas por circunstâncias de defesa pessoal ou de propriedade;
 
@@ -21,3 +21,5 @@ g) Não emprestar ou ceder as armas, a qualquer título, fora das circunstância
 h) Dar uma utilização às armas de acordo com a justificação da pretensão declarada aquando do seu licenciamento;
 
 i) Manter válido e eficaz o contrato de seguro relativo à sua responsabilidade civil, quando a isso esteja obrigado nos termos da presente lei.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

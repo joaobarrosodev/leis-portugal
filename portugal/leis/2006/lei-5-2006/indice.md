@@ -28,7 +28,9 @@
 
 [Artigo 10.º — Armas da classe F](artigo-0010.md)
 
-[Artigo 11.º — Armas da classe G](artigo-0011.md)
+[Artigo 11.º — Armas e munições da classe G](artigo-0011.md)
+
+[Artigo 11.º-A — Homologação](artigo-0011-a.md)
 
 ### Capítulo II — Licenças para uso e porte de armas ou sua detenção
 
@@ -49,6 +51,8 @@
 [Artigo 18.º — Licença de detenção de arma no domicílio](artigo-0018.md)
 
 [Artigo 19.º — Licença especial](artigo-0019.md)
+
+[Artigo 19.º-A — Licença para menores](artigo-0019-a.md)
 
 [Artigo 20.º — Recusa de concessão](artigo-0020.md)
 
@@ -136,6 +140,8 @@
 
 [Artigo 50.º — Cassação do alvará](artigo-0050.md)
 
+[Artigo 50.º-A — Comércio electrónico](artigo-0050-a.md)
+
 #### Secção II — Obrigações dos armeiros, registos e mapas
 
 [Artigo 51.º — Obrigações especiais dos armeiros quanto à actividade](artigo-0051.md)
@@ -172,7 +178,7 @@
 
 [Artigo 61.º — Procedimento para a concessão da autorização prévia](artigo-0061.md)
 
-[Artigo 62.º — Autorização prévia para a importação temporária](artigo-0062.md)
+[Artigo 62.º — Autorização prévia para a importação e exportação temporária](artigo-0062.md)
 
 [Artigo 63.º — Peritagem](artigo-0063.md)
 
@@ -187,6 +193,8 @@
 [Artigo 67.º — Transferência de Portugal para os Estados membros](artigo-0067.md)
 
 [Artigo 68.º — Transferência dos Estados membros para Portugal](artigo-0068.md)
+
+[Artigo 68.º-A — Transferência temporária](artigo-0068-a.md)
 
 [Artigo 69.º — Comunicações](artigo-0069.md)
 
@@ -216,7 +224,9 @@
 
 [Artigo 78.º — Armas declaradas perdidas a favor do Estado](artigo-0078.md)
 
-[Artigo 79.º — Leilões de armas apreendidas](artigo-0079.md)
+[Artigo 79.º — Leilões de armas](artigo-0079.md)
+
+[Artigo 79.º-A — Publicidade da venda em leilão](artigo-0079-a.md)
 
 [Artigo 80.º — Armas apreendidas](artigo-0080.md)
 
@@ -234,9 +244,9 @@
 
 #### Secção I — Responsabilidade criminal e crimes de perigo comum
 
-[Artigo 86.º — Detenção de arma proibida](artigo-0086.md)
+[Artigo 86.º — Detenção de arma proibida e crime cometido com arma](artigo-0086.md)
 
-[Artigo 87.º — Tráfico de armas](artigo-0087.md)
+[Artigo 87.º — Tráfico e mediação de armas](artigo-0087.md)
 
 [Artigo 88.º — Uso e porte de arma sob efeito de álcool e substâncias estupefacientes ou psicotrópicas](artigo-0088.md)
 
@@ -254,7 +264,9 @@
 
 [Artigo 94.º — Perda da arma](artigo-0094.md)
 
-[Artigo 95.º — Responsabilidade penal das pessoas colectivas e equiparadas](artigo-0095.md)
+[Artigo 95.º — Responsabilidade criminal das pessoas colectivas e equiparadas](artigo-0095.md)
+
+[Artigo 95.º-A — Detenção e prisão preventiva](artigo-0095-a.md)
 
 [Artigo 96.º — Punição das entidades colectivas e equiparadas](artigo-0096.md)
 
@@ -265,6 +277,8 @@
 [Artigo 98.º — Violação geral das normas de conduta e obrigações dos portadores de armas](artigo-0098.md)
 
 [Artigo 99.º — Violação específica de normas de conduta e outras obrigações](artigo-0099.md)
+
+[Artigo 99.º-A — Violação específica de norma de conduta atinente à renovação de licença de uso e porte de arma](artigo-0099-a.md)
 
 [Artigo 100.º — Violação das normas para o exercício da actividade de armeiro](artigo-0100.md)
 
@@ -301,6 +315,8 @@
 #### Secção I — Regime transitório
 
 [Artigo 112.º — Armas manifestadas em países que estiveram sob a administração portuguesa](artigo-0112.md)
+
+[Artigo 112.º-A — Reclassificação de armas](artigo-0112-a.md)
 
 [Artigo 113.º — Transição para o novo regime legal](artigo-0113.md)
 

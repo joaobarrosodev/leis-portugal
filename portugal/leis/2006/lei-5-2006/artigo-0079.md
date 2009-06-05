@@ -1,6 +1,6 @@
-###### Artigo 79.º — Leilões de armas apreendidas
+###### Artigo 79.º — Leilões de armas
 
-1 - Semestralmente, a Direcção Nacional da PSP organiza uma venda em leilão das armas que tenham sido declaradas perdidas a favor do Estado, apreendidas ou achadas e que se encontrem em condições de serem colocadas no comércio.
+1 - A Direcção Nacional da PSP organiza, pelo menos uma vez por ano, uma venda em leilão das armas que tenham sido declaradas perdidas a favor do Estado, apreendidas ou achadas e que se encontrem em condições de serem colocadas no comércio.
 
 2 - Podem licitar em leilões de armas:
 
@@ -13,3 +13,5 @@ c) Armeiros detentores de alvarás dos tipos 2 e 3, consoante a classe das peça
 d) Os titulares de licença de coleccionador e as associações de coleccionadores com museu, correndo o processo de emissão de autorização de compra posteriormente à licitação, se necessário.
 
 3 - Sob requisição da Direcção Nacional da PSP ou das entidades públicas responsáveis por laboratórios de perícia científica e balística, podem ser retiradas de qualquer venda armas com interesse científico para o estudo e investigação, sendo-lhes afectas gratuitamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

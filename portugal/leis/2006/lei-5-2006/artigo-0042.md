@@ -8,8 +8,10 @@ b) Como último meio de defesa, para fazer cessar ou repelir uma agressão actua
 
 2 - Considera-se uso não excepcional de arma de fogo:
 
-a) O exercício da prática desportiva ou de actos venatórios;
+a) O exercício da prática desportiva ou de actos venatórios, actos de gestão cinegética e outras actividades de carácter venatório, nomeadamente o treino de tiro em zonas caça nas áreas específicas para o efeito, em provas desportivas e em práticas recreativas em propriedades rústicas privadas com condições de segurança para o efeito;
 
 b) Como meio de alarme ou pedido de socorro, numa situação de emergência, quando outros meios não possam ser utilizados com a mesma finalidade;
 
 c) Como meio de repelir uma agressão iminente ou em execução, perpetrada por animal susceptível de fazer perigar a vida ou a integridade física do próprio ou de terceiros, quando essa defesa não possa ser garantida por outra forma.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05
