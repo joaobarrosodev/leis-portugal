@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-02-13 | Portaria n.º 165-C/2009 |
+| 2009-06-05 | Portaria n.º 331-C/2009 e mais 1 ato |
