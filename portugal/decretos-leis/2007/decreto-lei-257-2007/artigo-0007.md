@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Certificado de capacidade profissional
 
-1 - O certificado de capacidade profissional para trans portes rodoviários de mercadorias, nacionais ou internacionais, consoante o caso, é emitido pelo IMTT a pessoas que:
+1 - O certificado de capacidade profissional para transportes rodoviários de mercadorias é emitido pelo IMTT a pessoas que:
 
 a) Tenham frequentado acção de formação sobre as matérias referidas na lista constante do anexo i ao presente decreto-lei e que dele faz parte integrante e obtenham aprovação em exame, realizado de acordo com as regras constantes do anexo ii ao presente decreto-lei e que dele faz parte integrante; ou
 
@@ -15,3 +15,5 @@ b) Comprovem curricularmente ter, pelo menos, cinco anos de experiência prátic
 5 - A validade do certificado profissional do responsável da empresa, por período superior a cinco anos, fica dependente do exercício da profissão com boas práticas, tendo em conta as infracções às normas relativas à actividade transportadora, à regulamentação social de transportes, à segurança rodoviária e à protecção do ambiente, bem como a formação profissional.
 
 6 - A comprovação da frequência da formação e as condições de realização de exames, a que se referem as alíneas a) e b) do n.º 1, assim como as condições de validade do certificado de capacidade profissional, por período superior a cinco, são definidas por portaria do membro do Governo responsável pelos transportes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2009 - Diário da República n.º 109/2009, Série I de 2009-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2009-494226), em vigor a partir de 2009-06-06

@@ -42,6 +42,8 @@
 
 [Artigo 17.º — Transportes internacionais e de cabotagem](artigo-0017.md)
 
+[Artigo 17.º-A — Transportes de cabotagem por transportadores da União Europeia e do espaço económico europeu](artigo-0017-a.md)
+
 [Artigo 18.º — Transportes especiais](artigo-0018.md)
 
 [Artigo 19.º — Guia de transporte](artigo-0019.md)
@@ -55,6 +57,8 @@
 [Artigo 22.º — Contra-ordenações](artigo-0022.md)
 
 [Artigo 23.º — Realização de transportes por entidade não licenciada](artigo-0023.md)
+
+[Artigo 23.º-A — Infracção aos transportes de cabotagem por transportadores da União Europeia e do espaço económico europeu](artigo-0023-a.md)
 
 [Artigo 24.º — Falta de certificado de motorista nacional de país terceiro](artigo-0024.md)
 
