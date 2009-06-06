@@ -45,3 +45,7 @@ h) Enviar, por transmissão electrónica de dados, a declaração, anexos e mapa
 14 - Para cumprimento do disposto na alínea b) do n.º 1, as facturas ou documentos equivalentes podem ser elaborados pelo próprio adquirente dos bens ou serviços ou por um terceiro, em nome e por conta do sujeito passivo.
 
 15 - Os sujeitos passivos referidos na alínea i) do n.º 1 do artigo 2.º são obrigados a emitir uma factura por cada aquisição de bens ou de serviços aí mencionados quando o respectivo transmitente ou prestador não seja um sujeito passivo, não se aplicando, nesse caso, os condicionalismos previstos no n.º 11 do artigo 36.º
+
+16 - Ficam dispensados de apresentar a declaração, os anexos e os mapas recapitulativos a que se referem as alíneas d), e) e f) do n.º 1 os sujeitos passivos que não possuam nem sejam obrigados a possuir contabilidade organizada para efeitos de IRS.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 136-A/2009 - Diário da República n.º 109/2009, 1º Suplemento, Série I de 2009-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2009-592169), em vigor a partir de 2009-06-06, produz efeitos a partir de 2009-10-01
