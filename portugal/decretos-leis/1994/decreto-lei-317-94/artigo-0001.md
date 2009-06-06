@@ -1,9 +1,13 @@
 ###### Artigo 1.º — Registo de infracções do condutor
 
-1 - A Direcção-Geral de Viação (DGV) dispõe de uma base de dados contendo o registo de infracções do condutor (RIC).
+1 - A Autoridade Nacional de Segurança Rodoviária (ANSR) dispõe de uma base de dados contendo o registo de infracções do condutor (RIC), a qual consta de ficheiro central informatizado.
 
-2 - A base de dados RIC visa organizar e manter actualizada a informação necessária ao exercício das competências da DGV e dos serviços competentes nas Regiões Autónomas, em especial nos processos de contra-ordenação resultantes da aplicação do Código da Estrada e legislação complementar.
+2 - A base de dados RIC visa:
 
-3 - (Revogado).
+a) Organizar e manter actualizada a informação necessária ao exercício das competências da ANSR e dos serviços competentes das Regiões Autónomas, em especial nos processos de contra-ordenação resultantes da aplicação do Código da Estrada e legislação complementar;
+
+b) Permitir o acesso à informação sobre o registo de infracções dos condutores e, ainda, a emissão automática de certidões de registo de infracções dos condutores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 130/2009 - Diário da República n.º 105/2009, Série I de 2009-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2009-494197), em vigor a partir de 2009-06-06
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 105/2006 - Diário da República n.º 110/2006, Série I-A de 2006-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542), em vigor a partir de 2006-06-12

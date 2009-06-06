@@ -1,5 +1,17 @@
-###### Artigo 12.º — Correcção de eventuais inexactidões
+###### Artigo 12.º — Certidão do registo de infracções do condutor
 
-Qualquer pessoa tem o direito de exigir a correcção de eventuais inexactidões, a supressão de dados indevidamente registados e o completamento das omissões dos dados que lhe digam respeito, nos termos previstos nos artigos 30.º e 31.º da Lei n.º 10/91, de 29 de Abril.
+1 - A certidão do registo de infracções do condutor é emitida, com recurso preferencial a meios informáticos, pela ANSR, a requerimento do titular dos dados.
+
+2 - A emissão de certidões de registo de infracções do condutor pode processar-se automaticamente em terminais de computador colocados nos governos civis, com garantia do controlo e segurança da transmissão dos dados.
+
+3 - O respectivo serviço emissor deve manter organizado o registo de todas as certidões emitidas nos três meses imediatamente anteriores, por forma a possibilitar a correcção ou rectificação de certidões emitidas ou a atender a reclamações por eventuais extravios.
+
+4 - O processamento automático da emissão de certidões em instalações dos governos civis é determinado por despacho do membro do Governo responsável pela área da administração interna, que é sujeito a parecer da CNPD.
+
+5 - As certidões são devidamente autenticadas pela entidade onde se processa a emissão, não sendo válidas as que apresentem emendas, rasuras ou entrelinhas.
+
+6 - As certidões são válidas por três meses a contar da data da sua emissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2009 - Diário da República n.º 105/2009, Série I de 2009-06-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2009-494197), em vigor a partir de 2009-06-06
 
 > Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2006 - Diário da República n.º 110/2006, Série I-A de 2006-06-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2006-345542), em vigor a partir de 2006-06-12
