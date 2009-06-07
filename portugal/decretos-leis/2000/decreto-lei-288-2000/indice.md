@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Director do Museu](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Direcção de Serviços de Informática](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Secção da Chancelaria das Ordens Honoríficas](anexo/artigo-0011.md)
 
 ### Capítulo III — Pessoal
@@ -63,3 +65,7 @@
 [Artigo 25.º — Norma revogatória](anexo/artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](anexo/artigo-0026.md)
+
+[Assinatura](anexo/assinatura.md)
+
+[QUADRO DE PESSOAL A QUE SE REFERE O ARTIGO 13.º](quadro-de-pessoal-a-que-se-refere-o-artigo-13-o/anexo.md)
