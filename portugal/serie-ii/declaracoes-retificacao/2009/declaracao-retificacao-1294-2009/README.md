@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-05-19 | Declaração de Rectificação n.º 1294/2009 |
+| 2009-06-08 | Declaração de Rectificação n.º 1450/2009 |
