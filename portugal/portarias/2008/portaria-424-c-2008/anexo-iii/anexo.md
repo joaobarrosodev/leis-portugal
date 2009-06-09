@@ -18,9 +18,9 @@ a) Os projectos que demonstrem ser tecnicamente viáveis são pontuados em 40 po
 
 b) À pontuação base prevista na alínea anterior acrescem as majorações calculadas para cada um dos parâmetros previstos na tabela ii;
 
-c) Aos parâmetros com os n.os de ordem 1 a 7 são atribuídos 5 pontos a cada;
+c) Aos parâmetros com os números de ordem 1 a 6 são atribuídos 5 pontos a cada;
 
-d) Aos parâmetros com os n.os de ordem 8 e 9 são atribuídos 10 pontos a cada.
+d) Aos parâmetros com os números de ordem 7 a 9 são atribuídos 10 pontos a cada.
 
 TABELA II
 
@@ -43,3 +43,5 @@ TABELA III
 (ver documento original)
 
 > Nota: [Artigo 2.º, Portaria n.º 619/2009 - Diário da República n.º 110/2009, Série I de 2009-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/619-2009-494497) As alterações ao presente artigo aplicam-se: i) Às candidaturas relativamente às quais ainda não tenha sido proferida decisão final; ii) Às candidaturas já decididas, mediante requerimento do interessado, a apresentar até ao dia 12 de agosto de 2008.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 619/2009 - Diário da República n.º 110/2009, Série I de 2009-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/619-2009-494497), em vigor a partir de 2009-06-09

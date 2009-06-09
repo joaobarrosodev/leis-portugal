@@ -2,6 +2,14 @@
 
 [Diploma](preambulo.md)
 
+[1.º](1.md)
+
+[2.º](2.md)
+
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO DO REGIME DE APOIO AOS INVESTIMENTOS NOS DOMÍNIOS DA TRANSFORMAÇÃO E DA COMERCIALIZAÇÃO DOS PRODUTOS DA PESCA E DA AQUICULTURA
+
 [Artigo 1.º — Âmbito e objecto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Promotores](anexo/artigo-0002.md)
