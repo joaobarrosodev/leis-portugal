@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-09-02 | Portaria n.º 984/2008 |
+| 2009-06-09 | leis-portugal (ato por identificar) |
