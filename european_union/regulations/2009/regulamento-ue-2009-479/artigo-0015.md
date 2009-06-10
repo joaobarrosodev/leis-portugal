@@ -1,0 +1,5 @@
+###### Artigo 15.º
+
+1. A Comissão (Eurostat) pode manifestar uma reserva em relação à qualidade dos dados efectivos notificados pelos Estados-Membros. O mais tardar três dias úteis antes da data de publicação prevista, a Comissão (Eurostat) notifica ao Estado-Membro em questão e ao presidente do Comité Económico e Financeiro a reserva que tenciona manifestar e tornar pública. Sempre que a questão seja dirimida após a publicação dos dados e da reserva, o levantamento da reserva é de imediato tornado público.
+
+2. A Comissão (Eurostat) pode alterar os dados efectivos notificados pelos Estados-Membros e fornecer os dados alterados, bem como uma justificação da alteração, sempre que, comprovadamente, os dados efectivos notificados pelos Estados-Membros não cumpram os requisitos do n.º 1 do artigo 8.º. O mais tardar três dias úteis antes da data de publicação prevista, a Comissão (Eurostat) notifica ao Estado-Membro em questão e ao presidente do Comité Económico e Financeiro os dados alterados e a justificação da alteração.
