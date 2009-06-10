@@ -86,22 +86,22 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc1-L_2006210PT.01000101-E0001) [JO C 255 de 14.10.2005, p. 91](http://publications.europa.eu/resource/oj/JOC_2005_255_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0001)) JO C 255 de 14.10.2005, p. 91.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc2-L_2006210PT.01000101-E0002) [JO C 231 de 20.9.2005, p. 19](http://publications.europa.eu/resource/oj/JOC_2005_231_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0002)) JO C 231 de 20.9.2005, p. 19.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc3-L_2006210PT.01000101-E0003) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 6 de Julho de 2005 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 12 de Junho de 2006 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 4 de Julho de 2006 (ainda não publicada no Jornal Oficial).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc4-L_2006210PT.01000101-E0004) Ver página 25 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0004)) Ver página 25 do presente Jornal Oficial.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc5-L_2006210PT.01000101-E0005) [JO L 161 de 26.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 ([JO L 29 de 2.2.2005, p. 3](http://publications.europa.eu/resource/oj/JOL_2005_029_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 173/2005 (JO L 29 de 2.2.2005, p. 3).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc6-L_2006210PT.01000101-E0006) Ver página 12 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0006)) Ver página 12 do presente Jornal Oficial.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc7-L_2006210PT.01000101-E0007) Ver página 79 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0007)) Ver página 79 do presente Jornal Oficial.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc8-L_2006210PT.01000101-E0008) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0008)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc9-L_2006210PT.01000101-E0009) [JO L 213 de 13.8.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_213_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0009)) JO L 213 de 13.8.1999, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/10738ea5-8caa-4ee1-911b-8d9b79729600.0017.03/DOC_1#ntc10-L_2006210PT.01000101-E0010) Ver página 19 do presente Jornal Oficial.
+> ([^10^](http://publications.europa.eu/resource/cellar/cc473db5-757a-4a51-9847-1e9a1f6813dd.0018.03/DOC_1#src.E0010)) Ver página 19 do presente Jornal Oficial.
