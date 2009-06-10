@@ -1,5 +1,0 @@
-### 2.2. Ausência de agentes adventícios nocivos
-
-O MGM não deverá conter agentes adventícios conhecidos, tais como micoplasmas, vírus, bactérias, fungos, outras células de plantas ou animais, simbiotas, susceptíveis de produzir danos. A utilização, na construção do MGM, de uma estirpe receptora ou parental que se saiba estar livre de agentes adventícios nocivos é uma forma de o evitar, mas não deverá partir-se do princípio de que o MGM estará livre de agentes adventícios apenas porque a(s) estirpe(s) parental(ais) o estava(m). Na verdade, é possível que tenham sido introduzidos novos agentes durante a construção do MGM.
-
-Devem ser tomadas precauções especiais ao determinar se as culturas de células de animais contêm ou não agentes adventícios potencialmente perigosos, tais como o vírus da coriomeningite linfocitária, ou micoplasmas como o *Mycoplasma pneumoniae*. Os agentes adventícios poderão ser difíceis de detectar. Quaisquer limitações à eficiência da despistagem deverão ser tidas em conta.

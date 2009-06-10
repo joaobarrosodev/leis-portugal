@@ -1,3 +1,0 @@
-#### Critérios destinados a determinar a segurança para a saúde humana e para o ambiente dos MGM
-
-O presente anexo descreve, em termos gerais, os critérios que devem ser preenchidos para determinar a segurança para a saúde humana e para o ambiente de alguns tipos de MGM e a pertinência da sua inclusão na parte C. De acordo com o procedimento previsto no artigo 21.º, o anexo será completado por notas explicativas que fornecerão um guia que facilite a aplicação desses critérios e que serão estabelecidos e eventualmente modificados pela Comissão, de acordo com o procedimento previsto no artigo 21.º

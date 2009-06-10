@@ -1,3 +1,0 @@
-### 3.1.2. Não alergénico
-
-O MGM não deverá produzir um aumento do potencial alergénico acrescido em resultado da modificação genética, nem ser um alergénio reconhecido, dotado, por exemplo, de um potencial alergénico comparável nomeadamente ao dos microrganismos identificados na Directiva 93/88/CEE do Conselho, de 12 de Outubro de 1993, que altera a Directiva 90/679/CEE, relativa à protecção dos trabalhadores contra os riscos ligados à exposição a agentes biológicos durante o trabalho ([^8^](http://publications.europa.eu/resource/cellar/f5f21ca8-1580-417a-a2f8-d146c5917c1e.0018.03/DOC_1#E0008)).

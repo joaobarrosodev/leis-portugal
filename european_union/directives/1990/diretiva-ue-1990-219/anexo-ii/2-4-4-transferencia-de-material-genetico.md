@@ -1,5 +1,0 @@
-### 2.4.4. Transferência de material genético
-
-Estão a surgir mais informações sobre a transferência de material genético entre microrganismos. Mesmo que o MGM tenha uma capacidade de sobrevivência muito limitada, será importante decidir se há ou não possibilidades de o material genético introduzido persistir no ambiente ou ser transferido para outros organismos e causar danos. Já foi demonstrada a transferência de material genético, por exemplo, em condições experimentais, no solo (incluindo rizosferas), nas vísceras de animais e na água por conjugação, transdução ou transformação.
-
-A possibilidade de transferência de material genético dos MGM com baixa probabilidade de crescimento e capacidade de sobrevivência limitada é muito pequena. Se o MGM não contiver plasmídeos auto-transmissíveis ou fagos transdutores, a transferência activa encontra-se praticamente excluída. O risco será muito pequeno se o vector/inserção não for auto-transmissível e a sua capacidade de mobilização for fraca.

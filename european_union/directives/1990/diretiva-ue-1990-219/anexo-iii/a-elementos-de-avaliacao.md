@@ -1,5 +1,0 @@
-### A. ELEMENTOS DE AVALIAÇÃO
-
-1. Deverão ser considerados efeitos potencialmente nocivos: — doenças no ser humano, incluindo efeitos alergénicos ou tóxicos, — doenças nos animais ou plantas, — efeitos deletérios devidos à impossibilidade de tratar uma doença ou de dispor de uma profilaxia eficaz, — efeitos deletérios devidos ao estabelecimento ou à disseminação no ambiente, — efeitos deletérios devidos à transferência natural, para outros organismos, de material genético inserido.
-
-2. A avaliação referida no n.º 2 do artigo 5.º deverá basear-se nos seguintes elementos: a) Identificação dos efeitos particularmente nocivos, em especial os associados: i) Ao microrganismo receptor, ii) Ao material genético inserido (proveniente do microrganismo dador), iii) Ao vector, iv) Ao microrganismo dador (enquanto o microrganismo dador for utilizado durante a operação), v) Ao MGM resultante; b) Características da actividade; c) Gravidade dos efeitos potencialmente nocivos; d) Probabilidade da concretização de efeitos potencialmente nocivos.
