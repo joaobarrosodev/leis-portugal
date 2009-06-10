@@ -1,0 +1,5 @@
+###### Artigo 17.º — Revisão e relatórios
+
+1. A Comissão elabora um relatório sobre as medidas tomadas pelos Estados-Membros tendo em vista a transposição da presente directiva, nomeadamente dos artigos 9.º a 12.º e 15.º, até 30 de Junho de 2012.
+
+2. A Comissão analisa a aplicação da presente directiva e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre as conclusões a que tiver chegado até 30 de Junho de 2016. A Comissão avalia, em particular, se e em que medida os objectivos da presente directiva foram cumpridos no que respeita, nomeadamente, ao funcionamento do mercado interno. No seu relatório, a Comissão analisa a aplicação dos artigos 9.º a 12.º e 15.º da presente directiva e avalia o impacto da presente directiva sobre o desenvolvimento de um mercado europeu de equipamentos de defesa e de uma base industrial e tecnológica europeia de defesa, tendo nomeadamente em conta a situação das pequenas e médias empresas. O relatório é acompanhado, se necessário, de uma proposta legislativa.
