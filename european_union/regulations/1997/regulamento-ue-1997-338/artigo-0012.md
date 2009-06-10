@@ -6,6 +6,6 @@
 
 3. Todas as estâncias designadas nos termos do n.º 1 serão notificadas à Comissão, que publicará a respectiva lista no *Jornal Oficial das Comunidades Europeias*.
 
-4. Em casos excepcionais, e de acordo com critérios definidos nos termos do procedimento previsto no artigo 18.º, uma autoridade administrativa pode autorizar a introdução na Comunidade ou a exportação ou reexportação através de uma estância aduaneira que não a designada segundo o n.º 1.
+4. Em casos excepcionais, e de acordo com critérios definidos pela Comissão, uma autoridade administrativa pode autorizar a introdução na Comunidade ou a exportação ou reexportação através de uma estância aduaneira diferente da designada nos termos do n.º 1. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
 5. Os Estados-membros assegurarão que, nos pontos de passagem na fronteira, o público seja informado das disposições de execução do presente regulamento.

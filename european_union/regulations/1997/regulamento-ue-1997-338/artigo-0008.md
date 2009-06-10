@@ -14,7 +14,7 @@ c) Tenham sido introduzidos na Comunidade nos termos do presente regulamento e s
 
 d) Sejam espécimes nascidos e criados em cativeiro pertencentes a uma espécie animal ou espécimes reproduzidos artificialmente pertencentes a uma espécie vegetal ou constituam partes ou produtos desses espécimes; ou
 
-e) Sejam necessários, em circunstâncias excepcionais, para o avanço da ciência ou para fins biomédicos essenciais, nos termos da Directiva 86/609/CEE do Conselho, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à protecção dos animais utilizados para fins experimentais e outros fins científicos ([^6^](http://publications.europa.eu/resource/cellar/f5679c67-0064-4d0a-8164-e239c1ec9218.0017.03/DOC_1#E0006)), quando se demonstre que a espécie em questão é a única adequada à prossecução dos objectivos em questão e que não se dispõe de espécimes dessa espécie nascidos e criados em cativeiro; ou
+e) Sejam necessários, em circunstâncias excepcionais, para o avanço da ciência ou para fins biomédicos essenciais, nos termos da Directiva 86/609/CEE do Conselho, de 24 de Novembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-membros respeitantes à protecção dos animais utilizados para fins experimentais e outros fins científicos ([^6^](http://publications.europa.eu/resource/cellar/021e3b61-eec1-4ee5-a039-8baad695356f.0018.02/DOC_1#E0006)), quando se demonstre que a espécie em questão é a única adequada à prossecução dos objectivos em questão e que não se dispõe de espécimes dessa espécie nascidos e criados em cativeiro; ou
 
 f) Se destinem a processos de criação ou reprodução benéficos para a conservação da espécie em questão;
 
@@ -22,7 +22,7 @@ g) Se destinem à investigação ou formação orientadas para a preservação o
 
 h) Sejam provenientes de um Estado-membro e tenham sido recolhidos no seu meio natural, nos termos da legislação em vigor nesse Estado-membro.
 
-4. A Comissão pode definir, nos termos do procedimento previsto no artigo 18.º, derrogações gerais às proibições referidas no n.º 1 com base nas condições enunciadas no n.º 3, bem como derrogações gerais no que diz respeito às espécies incluídas no anexo A, nos termos do n.º 1, alínea b), subalínea ii), do artigo 3.º Essas derrogações devem respeitar os requisitos da restante legislação comunitária sobre a conservação da fauna e da flora selvagens.
+4. A Comissão pode definir derrogações gerais às proibições referidas no n.º 1 com base nas condições enunciadas no n.º 3, bem como derrogações gerais no que diz respeito às espécies incluídas no anexo A, nos termos do n.º 1, alínea b), subalínea ii), do artigo 3.º. Essas derrogações devem respeitar os requisitos da restante legislação comunitária sobre a conservação da fauna e da flora selvagens. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
 5. As proibições referidas no n.º 1 são igualmente aplicáveis aos espécimes das espécies incluídas no anexo B, excepto nos casos em que tenha sido apresentada à autoridade competente do Estado-membro em causa prova da sua aquisição ou, se provenientes do exterior da Comunidade, introduzidos no território comunitário nos termos da legislação em vigor relativa à conservação da fauna e da flora selvagens.
 

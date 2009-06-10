@@ -50,7 +50,7 @@ a) Foram anteriormente introduzidos ou adquiridos legalmente na Comunidade e est
 
 b) Se trata de espécimes trabalhados, adquiridos há mais de cinquenta anos.
 
-6. Em consulta com os países de origem interessados, nos termos do procedimento previsto no artigo 18.º, e tendo em conta todo e qualquer parecer do Grupo de análise científica, a Comissão pode estabelecer restrições gerais ou relativas a determinados países de origem, à introdução na Comunidade de:
+6. Em consulta com os países de origem interessados, nos termos do procedimento de regulamentação previsto no n.º 2 do artigo 18.º, e tendo em conta todo e qualquer parecer do Grupo de análise científica, a Comissão pode estabelecer restrições gerais ou relativas a determinados países de origem, à introdução na Comunidade de:
 
 a) Espécimes de espécies que constam do anexo A, com base nas condições mencionadas no n.º 1, alínea a), subalínea i), ou alínea e);
 
@@ -62,4 +62,6 @@ d) Espécimes vivos de espécies relativamente às quais se tenha comprovado que
 
 A Comissão publicará a lista dessas restrições, trimestralmente, no *Jornal Oficial das Comunidades Europeias*.
 
-7. Quando na introdução na Comunidade se verificarem casos especiais de transbordo marítimo, de transferência aérea ou de transporte ferroviário, serão concedidas, nos termos do procedimento previsto no artigo 18.º, excepções à realização de verificações e da apresentação dos documentos de importação na estância aduaneira de entrada na Comunidade previstas nos n.^os^ 1 a 4, a fim de permitir que as referidas verificação e apresentação possam ser efectuadas noutra estância aduaneira, designada nos termos do n.º 1 do artigo 12.º
+7. Quando, na introdução na Comunidade, se verificarem casos especiais de transbordo marítimo, de transferência aérea ou de transporte ferroviário, a Comissão concederá as excepções à realização de verificações e da apresentação dos documentos de importação na estância aduaneira de entrada na Comunidade previstas nos n.^os^ 1 a 4, a fim de permitir que as referidas verificação e apresentação possam ser efectuadas noutra estância aduaneira, designada nos termos do n.º 1 do artigo 12.º
+
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º

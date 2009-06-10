@@ -12,7 +12,7 @@ ii) o comércio efectuado por agentes comerciais registados e pelas instituiçõ
 
 iii) o comércio de híbridos.
 
-c) Os critérios para determinar se um espécime nasceu e foi criado em cativeiro ou reproduzido artificialmente e se o foi para fins comerciais, bem como as condições especiais referidas na alínea b), serão estabelecidos pela Comissão nos termos do procedimento previsto no artigo 18.º
+c) Os critérios para determinar se um espécime nasceu e foi criado em cativeiro ou reproduzido artificialmente e se o foi para fins comerciais, bem como as condições especiais referidas na alínea b), serão estabelecidos pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
 2. *Trânsito*
 
@@ -20,12 +20,12 @@ a) Em derrogação do artigo 4.º e em relação aos espécimes em trânsito no 
 
 b) No caso das espécies incluídas nos anexos nos termos do n.º 1 e do n.º 2, alíneas a) e b), do artigo 3.º a derrogação da alínea a) apenas será aplicável depois de ter sido emitido pelas autoridades competentes do país terceiro exportador ou reexportador um documento válido de exportação ou reexportação previsto na Convenção, correspondente aos espécimes que acompanha e que especifique o destino do espécime.
 
-c) Se esse documento não tiver sido emitido antes da exportação ou da reexportação, o espécime deverá ser detido e poderá, eventualmente, ser declarada a sua apreensão, a menos que o documento seja apresentado posteriormente, nas condições estabelecidas pela Comissão nos termos do procedimento previsto no artigo 18.º
+c) Se esse documento não tiver sido emitido antes da exportação ou da reexportação, o espécime deverá ser detido e poderá, eventualmente, ser declarada a sua apreensão, a menos que o documento seja apresentado posteriormente, nas condições estabelecidas pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
 3. *Bens pessoais ou de uso doméstico*
 
-Em derrogação dos artigos 4.º e 5.º, as suas disposições não são aplicáveis aos espécimes mortos de espécies incluídas nos anexos A a D, nem às suas partes e produtos, que constituam bens pessoais ou de uso doméstico e que sejam introduzidos na Comunidade ou dela exportados ou reexportados nos termos estabelecidos pela Comissão segundo o procedimento previsto no artigo 18.º.
+Em derrogação dos artigos 4.º e 5.º, as suas disposições não são aplicáveis aos espécimes mortos de espécies incluídas nos anexos A a D, nem às suas partes e produtos, que constituam bens pessoais ou de uso doméstico e que sejam introduzidos na Comunidade ou dela exportados ou reexportados nos termos estabelecidos pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
 
 4. *Instituições científicas*
 
-Os documentos referidos nos artigos 4.º, 5.º, 8.º e 9.º não serão exigidos quando se trate de empréstimos, doações e intercâmbios para fins não comerciais, entre cientistas e instituições científicas registados junto de uma autoridade administrativa dos Estados em que se situam, de espécimes de herbário e de outros espécimes de museu conservados, secos ou incrustados e de plantas vivas, acompanhadas de uma etiqueta cujo modelo tenha sido estabelecido nos termos do procedimento previsto no artigo 18.º ou de uma etiqueta semelhante emitida ou aprovada por uma autoridade administrativa de um país terceiro.
+Os documentos referidos nos artigos 4.º, 5.º, 8.º e 9.º não serão exigidos quando se trate de empréstimos, doações e intercâmbios para fins não comerciais, entre cientistas e instituições científicas registados junto de uma autoridade administrativa dos Estados em que se situam, de espécimes de herbário e de outros espécimes de museu conservados, secos ou incrustados e de plantas vivas, acompanhadas de uma etiqueta cujo modelo tenha sido estabelecido nos termos do procedimento de regulamentação previsto no n.º 2 do artigo 18.º ou de uma etiqueta semelhante emitida ou aprovada por uma autoridade administrativa de um país terceiro.

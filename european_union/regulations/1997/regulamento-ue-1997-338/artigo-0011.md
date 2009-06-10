@@ -10,4 +10,4 @@ b) Os espécimes que se encontrem no território de um Estado-membro e estejam a
 
 4. Qualquer licença de importação emitida com base numa cópia da licença de exportação ou do certificado de reexportação correspondente apenas será válida para a introdução de espécimes na Comunidade quando acompanhada do original válido da licença de exportação ou do certificado de reexportação.
 
-5. A Comissão estabelecerá prazos para a emissão de licenças e certificados nos termos do procedimento previsto no artigo 18.º
+5. Cabe à Comissão estabelecer prazos para a emissão de licenças e certificados. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º
