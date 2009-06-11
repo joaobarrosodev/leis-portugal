@@ -20,7 +20,7 @@
 
 7. — Chumbo em soldas com alta temperatura de fusão (isto é, ligas à base de chumbo com um teor de chumbo igual ou superior a 85 % em massa); — Chumbo em soldas para servidores, sistemas de armazenamento de dados, incluindo sistemas matriciais, equipamento de infra-estrutura de rede para comutação, sinalização e transmissão e para gestão de redes de telecomunicações; — Chumbo em componentes electrónicos de cerâmica (por exemplo, dispositivos piezoelectrónicos).
 
-8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/151824cb-a6d2-4438-ac5d-bba2e10e2930.0017.03/DOC_1#E0011)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/151824cb-a6d2-4438-ac5d-bba2e10e2930.0017.03/DOC_1#E0012)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
+8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0011)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0012)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
 
 9. Crómio hexavalente como anticorrosivo de sistemas de arrefecimento de aço ao carbono em frigoríficos de absorção
 
@@ -52,7 +52,7 @@
 
 21. Chumbo e cádmio em tintas de impressão para aplicação de esmaltes em vidro de borossilicato.
 
-22. Chumbo como impureza em rotores de Faraday RIG (com granadas de ferro e terras raras) utilizados em sistemas de comunicação por fibra óptica.
+22. Chumbo como impureza em rotores de Faraday RIG (com granadas de ferro e terras raras) utilizados em sistemas de comunicação por fibra óptica, até 31 de Dezembro de 2009.
 
 23. Chumbo em acabamentos de componentes com pequeno afastamento, com excepção dos conectores, com afastamento não superior a 0,65 mm e estruturas Ni Fe-chumbo; chumbo em acabamentos de componentes com pequeno afastamento, com excepção dos conectores, com afastamento não superior a 0,65 mm e estruturas de cobre-chumbo.
 
@@ -66,7 +66,7 @@
 
 28. Crómio hexavalente em revestimentos anticorrosivos de chapas e fixações metálicas não pintadas, utilizados para protecção contra a corrosão e contra interferências electromagnéticas em equipamentos da categoria 3 da Directiva 2002/96/CE (Equipamentos informáticos e de telecomunicações). Isenção concedida até 1 de Julho de 2007.
 
-29. O teor de chumbo do vidro cristal conforme definido no anexo 1 (Categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/151824cb-a6d2-4438-ac5d-bba2e10e2930.0017.03/DOC_1#E0013)).
+29. O teor de chumbo do vidro cristal conforme definido no anexo 1 (Categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0013)).
 
 Para os fins do n.º 1, alínea a), do artigo 5.º, é tolerada uma concentração máxima de 0,1 %, em massa, de chumbo, mercúrio, crómio hexavalente, bifenilos polibromados (PBB) e éteres difenílicos polibromados (PBDE) em materiais homogéneos, bem como uma concentração máxima de 0,01 %, em massa, de cádmio em materiais homogéneos.
 
@@ -75,5 +75,17 @@ Para os fins do n.º 1, alínea a), do artigo 5.º, é tolerada uma concentraç�
 31. Chumbo nos materiais de soldadura das lâmpadas fluorescentes planas sem mercúrio (utilizadas, por exemplo, em ecrãs de cristais líquidos ou em iluminação decorativa ou industrial).
 
 32. Óxido de chumbo na frita de selagem utilizada na montagem de janelas para tubos laser de árgon e crípton.
+
+33. Chumbo em soldas utilizadas na soldadura de filamentos de cobre de diâmetro igual ou inferior a 100 μm em transformadores eléctricos.
+
+34. Chumbo em elementos de ceramal (*cermet*) de potenciómetros *trimmer*.
+
+35. Cádmio em fotorresistências para acopladores ópticos aplicados em equipamento áudio profissional até 31 de Dezembro de 2009.
+
+36. Mercúrio utilizado como inibidor de pulverização catódica, na quantidade máxima de 30 mg por ecrã, em ecrãs de plasma de corrente contínua até 1 de Julho de 2010.
+
+37. Chumbo na camada de revestimento de díodos de alta tensão de vidro de borato de zinco.
+
+38. Cádmio e óxido de cádmio em pastas de película espessa aplicadas sobre ligas de óxido de berílio e alumínio.
 
 ---
