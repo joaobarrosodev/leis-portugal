@@ -1,10 +1,10 @@
 ###### Artigo 98.º — (Projecto de fusão)
 
-1 - As administrações das sociedades que pretendam fundir-se elaboram, em conjunto, um projecto de fusão donde constem, além de outros elementos necessários ou convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico, como no aspecto económico, os seguintes elementos:
+1 - As administrações das sociedades que pretendam fundir-se elaboram, em conjunto, um projecto de fusão donde constem, além de outros elementos necessários ou convenientes para o perfeito conhecimento da operação visada, tanto no aspecto jurídico como no aspecto económico, os seguintes elementos:
 
 a) A modalidade, os motivos, as condições e os objectivos da fusão, relativamente a todas as sociedades participantes;
 
-b) A firma, a sede, o montante do capital e o número de matrícula no registo comercial de cada uma das sociedades;
+b) O tipo, a firma, a sede, o montante do capital e o número de matrícula no registo comercial de cada uma das sociedades, bem como a sede e a firma da sociedade resultante da fusão;
 
 c) A participação que alguma das sociedades tenha no capital de outra;
 
@@ -33,6 +33,8 @@ a) O balanço do último exercício, desde que tenha sido encerrado nos seis mes
 b) Um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês anterior à data do projecto de fusão.
 
 3 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases de relação de troca referida na alínea e) do n.º 1.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30
 

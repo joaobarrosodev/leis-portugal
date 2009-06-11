@@ -254,6 +254,10 @@
 
 ### Capítulo IX — Fusão de sociedades
 
+#### Secção I
+
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
+
 [Artigo 97.º — (Noção. Modalidades)](anexo/artigo-0097.md)
 
 [Artigo 98.º — (Projecto de fusão)](anexo/artigo-0098.md)
@@ -303,6 +307,32 @@
 [Artigo 116.º — (Incorporação de sociedade totalmente pertencente a outra)](anexo/artigo-0116.md)
 
 [Artigo 117.º — (Nulidade da fusão)](anexo/artigo-0117.md)
+
+#### Secção II — Fusões transfronteiriças
+
+> Aditado pelo/a Artigo 28.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
+
+[Artigo 117.º-A — Noção e âmbito](anexo/artigo-0117-a.md)
+
+[Artigo 117.º-B — Direito aplicável](anexo/artigo-0117-b.md)
+
+[Artigo 117.º-C — Projectos comuns de fusões transfronteiriças](anexo/artigo-0117-c.md)
+
+[Artigo 117.º-D — Designação de peritos](anexo/artigo-0117-d.md)
+
+[Artigo 117.º-E — Forma e publicidade](anexo/artigo-0117-e.md)
+
+[Artigo 117.º-F — Aprovação do projecto de fusão](anexo/artigo-0117-f.md)
+
+[Artigo 117.º-G — Certificado prévio e registo da fusão](anexo/artigo-0117-g.md)
+
+[Artigo 117.º-H — Efeitos do registo da fusão transfronteiriça](anexo/artigo-0117-h.md)
+
+[Artigo 117.º-I — Incorporação de sociedade totalmente pertencente a outra](anexo/artigo-0117-i.md)
+
+[Artigo 117.º-J — Fusão por aquisição tendente ao domínio total](anexo/artigo-0117-j.md)
+
+[Artigo 117.º-L — Validade da fusão](anexo/artigo-0117-l.md)
 
 ### Capítulo X — Cisão de sociedades
 

@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-18 | Decreto-Lei n.º 8/2007 |
 | 2007-11-05 | Declaração de Rectificação n.º 117-A/2007 e mais 1 ato |
 | 2008-12-31 | Decreto-Lei n.º 247-B/2008 |
+| 2009-06-11 | Lei n.º 19/2009 |

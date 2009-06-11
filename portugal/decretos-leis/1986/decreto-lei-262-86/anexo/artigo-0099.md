@@ -14,6 +14,8 @@ b) A justificação da aplicação ao caso concreto dos métodos utilizados pelo
 
 5 - Cada um dos revisores pode exigir das sociedades participantes as informações e documentos que julgue necessários, bem como proceder aos exames indispensáveis ao cumprimento das suas funções.
 
-6 - O exame do projecto de fusão referido no n.º 2 pode ser dispensado por acordo de todos os sócios de cada uma das sociedades que participam na fusão.
+6 - Não são exigidos o exame do projecto de fusão referido no n.º 2 e os relatórios previstos no n.º 4 se todos os sócios e portadores de outros títulos que confiram direito de voto de todas as sociedades que participam na fusão os dispensarem.
+
+> Alterado pelo/a Artigo 27.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
