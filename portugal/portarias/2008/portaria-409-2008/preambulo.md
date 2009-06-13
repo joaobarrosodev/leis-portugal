@@ -1,6 +1,8 @@
 de 9 de Junho
 
-Pela [Portaria n.º 1385/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1385-2001-576914), de 7 de Dezembro, foi criada a zona de caça municipal de Geraz do Lima (processo n.º 2709-DGRF), situada no município de Viana do Castelo, válida até 1 de Março de 2008, e transferida a sua gestão para o Clube de Caçadores de Viana do Castelo.
+Pela [Portaria n.º 1385/2001](https://diariodarepublica.pt/dr/detalhe/portaria/1385-2001-576914), de 7 de Dezembro, foi criada a zona de caça municipal de Geraz do Lima (processo n.º 2709-DGRF), situada no município de Viana do Castelo, válida até 1 de Março de 2008, e transferida a sua gestão para o Clube de Caçadores do Vale do Lima.
+
+> Alterado pelo/a [Portaria n.º 612/2009](https://diariodarepublica.pt/dr/detalhe/portaria/612-2009-494507), publicado em 2009-06-08.
 
 Entretanto, a entidade titular veio requerer a sua renovação.
 
