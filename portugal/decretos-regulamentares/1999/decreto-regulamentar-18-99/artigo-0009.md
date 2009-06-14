@@ -29,3 +29,5 @@ g) Alvará de licença de construção, quando tenham sido realizadas obras de c
 3 - O ICN pode solicitar ao interessado a apresentação de outros elementos que considere necessários para se pronunciar sobre o pedido, no prazo de 15 dias a contar da recepção dos elementos referidos no n.º 2 e por uma única vez, ficando suspenso o prazo previsto no n.º 3 do artigo 10.º
 
 4 - O pedido de licença referido no n.º 1 pode ser apresentado nos serviços centrais ou nos serviços locais do ICN.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 108/2009 - Diário da República n.º 94/2009, Série I de 2009-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703), em vigor a partir de 2009-06-14

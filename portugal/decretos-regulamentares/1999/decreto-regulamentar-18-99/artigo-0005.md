@@ -57,3 +57,5 @@ f) Dotar os locais com sinalização e informação sobre as condições de util
 g) Garantir a manutenção dos equipamentos, sinalização, acessos, estacionamento e locais de pernoita, bem como a qualidade ambiental de cada local e respectiva área envolvente;
 
 h) Respeitar as regras e orientações estabelecidas no código de conduta.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 108/2009 - Diário da República n.º 94/2009, Série I de 2009-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703), em vigor a partir de 2009-06-14

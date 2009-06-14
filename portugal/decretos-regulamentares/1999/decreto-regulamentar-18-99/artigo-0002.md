@@ -25,3 +25,5 @@ j) «Estabelecimento tradicional de convívio e de comércio» - estabelecimento
 l) «Desporto de natureza» - aquele cuja prática aproxima o homem da natureza de uma forma saudável e seja enquadrável na gestão das áreas protegidas e numa política de desenvolvimento sustentável;
 
 m) «Artes e ofícios tradicionais» - as actividades que compreendem o fabrico de materiais e objectos, de prestação de serviços, de produção e confecção de bens alimentares e arte tradicional de vender, ou incorporem uma quantidade significativa de mão-de-obra e manifestem fidelidade aos processos tradicionais.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 108/2009 - Diário da República n.º 94/2009, Série I de 2009-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703), em vigor a partir de 2009-06-14

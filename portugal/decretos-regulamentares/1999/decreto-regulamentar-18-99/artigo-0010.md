@@ -7,3 +7,5 @@
 3 - Os pareceres devem ser emitidos no prazo de 30 dias a contar da data da recepção da documentação referida no n.º 1.
 
 4 - A não emissão de parecer no prazo previsto no número anterior vale como deferimento tácito do pedido.
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 108/2009 - Diário da República n.º 94/2009, Série I de 2009-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2009-608703), em vigor a partir de 2009-06-14
