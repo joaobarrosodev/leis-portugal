@@ -6,12 +6,4 @@ O presente regulamento entra em vigor sete dias após a sua publicação no *Jor
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
 
-Feito no Luxemburgo, em 23 de Junho de 2008.
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**I. JARC**
-
 ---

@@ -8,6 +8,10 @@
 
 [Artigo 1.º — Alteração do Regulamento (CE) n.º 1782/2003](artigo-0001.md)
 
+## «CAPÍTULO 10-A
+
+[PAGAMENTO ESPECÍFICO PARA O ALGODÃO](pagamento-especifico-para-o-algodao.md)
+
 ## CAPÍTULO 2
 
 ### PROGRAMAS NACIONAIS DE REESTRUTURAÇÃO PARA O SECTOR DO ALGODÃO
@@ -32,22 +36,22 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc1-L_2008178PT.01000101-E0001) [JO L 291 de 19.11.1979, p. 174](http://publications.europa.eu/resource/oj/JOL_1979_291_R_TOC). Protocolo com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1050/2001 ([JO L 148 de 1.6.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_148_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0001)) JO L 291 de 19.11.1979, p. 174. Protocolo com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1050/2001 (JO L 148 de 1.6.2001, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc2-L_2008178PT.01000101-E0002) Parecer emitido em 14 de Fevereiro de 2008 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0002)) Parecer emitido em 14 de Fevereiro de 2008 (ainda não publicado no Jornal Oficial).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc3-L_2008178PT.01000101-E0003) Parecer emitido em 8 de Maio de 2008 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0003)) Parecer emitido em 8 de Maio de 2008 (ainda não publicado no Jornal Oficial).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc4-L_2008178PT.01000101-E0004) [JO L 270 de 21.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_270_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 479/2008 ([JO L 148 de 6.6.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_148_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0004)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 479/2008 (JO L 148 de 6.6.2008, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc5-L_2008178PT.01000101-E0005) [JO L 161 de 30.4.2004, p. 48](http://publications.europa.eu/resource/oj/JOL_2004_161_R_TOC). Rectificação no [JO L 206 de 9.6.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_206_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0005)) JO L 161 de 30.4.2004, p. 48. Rectificação no JO L 206 de 9.6.2004, p. 20.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc6-L_2008178PT.01000101-E0006) Colect. 2006, p. I-7285.
+> ([^6^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0006)) Colect. 2006, p. I-7285.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc7-L_2008178PT.01000101-E0007) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 146/2008 ([JO L 46 de 21.2.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_046_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0007)) JO L 277 de 21.10.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 146/2008 (JO L 46 de 21.2.2008, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc8-L_2008178PT.01000101-E0008) [JO L 148 de 1.6.2001, p. 3](http://publications.europa.eu/resource/oj/JOL_2001_148_R_TOC). Regulamento revogado pelo Regulamento (CE) n.º 1782/2003.
+> ([^8^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0008)) JO L 148 de 1.6.2001, p. 3.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc9-L_2008178PT.01000101-E0009) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 479/2008.
+> ([^9^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0009)) JO L 209 de 11.8.2005, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 479/2008.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/483d818c-d325-496b-a33a-0bc9a265d3fe.0018.02/DOC_1#ntc10-L_2008178PT.01000101-E0010) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão ([JO L 149 de 7.6.2008, p. 61](http://publications.europa.eu/resource/oj/JOL_2008_149_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/858fad06-e1cd-4af2-bef2-04ae0278828d.0018.03/DOC_1#src.E0010)) JO L 299 de 16.11.2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão (JO L 149 de 7.6.2008, p. 61).

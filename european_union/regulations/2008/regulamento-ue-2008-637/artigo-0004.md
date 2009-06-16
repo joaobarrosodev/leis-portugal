@@ -2,6 +2,8 @@
 
 1. Cada Estado-Membro produtor apresenta de quatro em quatro anos à Comissão, fazendo-o pela primeira vez até 1 de Janeiro de 2009, um projecto de programa de reestruturação quadrienal, constituído por medidas em conformidade com o presente capítulo.
 
+Em derrogação do disposto no primeiro parágrafo, os Estados-Membros podem optar por apresentar à Comissão, até 31 de Dezembro 2009, um único projecto de programa de reestruturação alterado com a duração de oito anos.
+
 Antes de ser apresentado à Comissão, o programa de reestruturação é objecto de consultas com as autoridades e organizações competentes no sector do algodão.
 
 Cada Estado-Membro apresenta um único projecto de programa, que pode contemplar especificidades regionais.
