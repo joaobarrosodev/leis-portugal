@@ -1,7 +1,7 @@
 ###### Artigo 3.º
 
-Os Estados-Membros de destino que não Portugal:
+1. Os outros Estados-Membros de destino que não Portugal devem efectuar controlos oficiais à madeira, à casca e aos vegetais susceptíveis provenientes de Portugal e transportadas para os respectivos territórios. Estes controlos incluem um controlo documental, que compreende uma verificação da presença e conformidade da marcação nos termos da presente decisão, um controlo de identidade e, se for apropriado, um controlo fitossanitário que poderá incluir testes para detecção da presença de NMP.
 
-a) Podem submeter as remessas de madeira, casca e vegetais susceptíveis provenientes de Portugal e transportadas para os respectivos territórios a testes para detecção da presença do NMP;
+2. Os controlos oficiais em conformidade com o n.º 1 são efectuados com uma frequência que depende, em especial, do risco associado aos diferentes tipos de madeira, casca e vegetais e do historial de cumprimento dos requisitos da presente decisão pelo operador responsável pelo transporte de madeira, casca e vegetais susceptíveis.
 
-b) Podem tomar outras medidas adequadas para efectuarem uma monitorização oficial dessas remessas e para avaliarem se as mesmas respeitam as condições aplicáveis especificadas no anexo. Em caso de incumprimento confirmado, são tomadas as medidas adequadas em conformidade com o artigo 11.º da Directiva 2000/29/CE.
+3. Se a não conformidade se confirmar, na sequência dos controlos oficiais efectuados nos termos do n.º 1, são adoptadas medidas adequadas semelhantes às referidas no artigo 11.º da Directiva 2000/29/CE.
