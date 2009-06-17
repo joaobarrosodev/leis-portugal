@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-12-12 | Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994 |
+| 2009-06-17 | leis-portugal (ato por identificar) |
