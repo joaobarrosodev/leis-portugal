@@ -12,15 +12,13 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr1-L_2009131PT.01001101-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité das Regiões [([^2])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr2-L_2009131PT.01001101-E0002),
+Tendo em conta o parecer do Comité das Regiões ([^2^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado em 3 de Fevereiro de 2009 pelo Comité de Conciliação [([^3])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr3-L_2009131PT.01001101-E0003),
+Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado em 3 de Fevereiro de 2009 pelo Comité de Conciliação ([^3^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0003)),
 
-Considerando o seguinte:
-
-(1) A Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994, relativa às regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas [([^4])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr4-L_2009131PT.01001101-E0004), foi alterada por diversas vezes de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, por uma questão de clareza, proceder à sua reformulação.
+(1) A Directiva 94/57/CE do Conselho, de 22 de Novembro de 1994, relativa às regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas ([^4^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0004)), foi alterada por diversas vezes de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, por uma questão de clareza, proceder à sua reformulação.
 
 (2) Face à natureza das disposições da Directiva 94/57/CE, afigura-se apropriado realizar a sua reformulação através de dois actos distintos, uma directiva e um regulamento.
 
@@ -34,7 +32,7 @@ Considerando o seguinte:
 
 (7) O reconhecimento deverá assentar unicamente no desempenho da organização em termos de qualidade e segurança. Convém garantir que o âmbito desse reconhecimento coincida em permanência com a capacidade real da organização em questão. O reconhecimento deverá, além disso, ter em conta as diferenças de estatuto jurídico e de estrutura empresarial das organizações reconhecidas e, ao mesmo tempo, continuar a assegurar a aplicação uniforme dos critérios mínimos previstos no presente regulamento e a eficácia dos controlos comunitários. Independentemente da sua estrutura empresarial, a organização a reconhecer deverá prestar serviços à escala mundial e as suas entidades jurídicas deverão estar sujeitas a responsabilidade conjunta e solidária.
 
-(8) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr5-L_2009131PT.01001101-E0005).
+(8) As medidas necessárias à execução do presente regulamento deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0005)).
 
 (9) Em especial, deverão ser atribuídas competências à Comissão para alterar o presente regulamento a fim de incorporar as futuras alterações às convenções internacionais e aos protocolos, códigos e resoluções conexos, de actualizar os critérios mínimos estabelecidos no anexo I e de adoptar critérios que permitam avaliar a eficácia das regras e procedimentos aprovados, bem como o desempenho das organizações reconhecidas no que se refere à segurança dos navios por elas classificados e à prevenção da poluição decorrente desses navios. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do presente regulamento, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -62,10 +60,10 @@ Considerando o seguinte:
 
 (21) A protecção dos direitos de propriedade intelectual dos interessados no domínio marítimo, incluindo estaleiros, fornecedores de equipamento e proprietários de navios, não deverá impedir a normal realização das transacções comerciais nem a prestação dos serviços acordados contratualmente entre essas partes.
 
-(22) A Agência Europeia da Segurança Marítima (AESM), instituída pelo Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho [([^6])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr6-L_2009131PT.01001101-E0006), deverá proporcionar o apoio necessário para assegurar a aplicação do presente regulamento.
+(22) A Agência Europeia da Segurança Marítima (AESM), instituída pelo Regulamento (CE) n.º 1406/2002 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0006)), deverá proporcionar o apoio necessário para assegurar a aplicação do presente regulamento.
 
 (23) Atendendo a que o objectivo do presente regulamento, a saber, o estabelecimento de medidas a respeitar pelas organizações encarregadas da inspecção, vistoria e certificação dos navios que operam na Comunidade, não pode ser suficientemente realizado pelos Estados-Membros e pode, pois, devido à dimensão da acção, ser mais bem alcançado a nível comunitário, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para atingir aquele objectivo.
 
-(24) As medidas a respeitar pelos Estados-Membros na sua relação com as organizações de vistoria e inspecção de navios estão previstas na Directiva 2009/15/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa às regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas (reformulação) [([^7])](http://publications.europa.eu/resource/cellar/3b775464-7921-48ce-9809-a94b5043c830.0019.02/DOC_1#ntr7-L_2009131PT.01001101-E0007),
+(24) As medidas a respeitar pelos Estados-Membros na sua relação com as organizações de vistoria e inspecção de navios estão previstas na Directiva 2009/15/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa às regras comuns para as organizações de vistoria e inspecção dos navios e para as actividades relevantes das administrações marítimas (reformulação) ([^7^](http://publications.europa.eu/resource/cellar/4b62f27f-08fd-4bef-b1ba-67bc1f734b49.0019.03/DOC_1#E0007)),
 
 APROVARAM O PRESENTE REGULAMENTO:

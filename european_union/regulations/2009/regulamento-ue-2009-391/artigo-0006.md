@@ -2,11 +2,11 @@
 
 1. Para além das medidas tomadas nos termos do artigo 5.º, a Comissão pode, pelo procedimento consultivo a que se refere o n.º 2 do artigo 12.º, aplicar coimas às organizações reconhecidas:
 
-a) — Cujo incumprimento grave ou reiterado dos critérios mínimos estabelecidos no anexo I ou das suas obrigações nos termos do n.º 4 do artigo 8.º ou dos artigos 9.º, 10.º e 11.º ou — cuja deterioração de desempenho revelem deficiências graves na sua estrutura, nos seus sistemas, nos seus procedimentos ou nos seus controlos internos; ou
+— Cujo incumprimento grave ou reiterado dos critérios mínimos estabelecidos no anexo I ou das suas obrigações nos termos do n.º 4 do artigo 8.º ou dos artigos 9.º, 10.º e 11.º
 
-— Cujo incumprimento grave ou reiterado dos critérios mínimos estabelecidos no anexo I ou das suas obrigações nos termos do n.º 4 do artigo 8.º ou dos artigos 9.º, 10.º e 11.º ou
+— ou
 
-— cuja deterioração de desempenho revelem deficiências graves na sua estrutura, nos seus sistemas, nos seus procedimentos ou nos seus controlos internos; ou
+— cuja deterioração de desempenho
 
 b) Que tenham fornecido deliberadamente à Comissão informações incorrectas, incompletas ou susceptíveis de a induzir em erro no quadro da sua avaliação nos termos do n.º 1 do artigo 8.º, ou que de outra forma tenham dificultado essa avaliação.
 
