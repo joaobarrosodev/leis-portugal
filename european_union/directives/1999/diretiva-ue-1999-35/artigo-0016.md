@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Procedimento de comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#E0010)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#E0010)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

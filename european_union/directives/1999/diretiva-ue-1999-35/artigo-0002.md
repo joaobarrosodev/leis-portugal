@@ -22,7 +22,7 @@ i) segundo um horário publicado, ou
 
 ii) com uma regularidade ou frequência tais que constituam uma série manifestamente sistemática;
 
-g) «Zona marítima», uma zona marítima incluída numa lista estabelecida nos termos do artigo 4.º da Directiva 98/18/CE do Conselho, de 17 de Março de 1998, relativa às regras e normas de segurança para os navios de passageiros ([^8^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#E0008));
+g) «Zona marítima», uma zona marítima incluída numa lista estabelecida nos termos do artigo 4.º da Directiva 98/18/CE do Conselho, de 17 de Março de 1998, relativa às regras e normas de segurança para os navios de passageiros ([^8^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#E0008));
 
 h) «Certificados»:
 

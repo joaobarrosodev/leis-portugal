@@ -24,8 +24,6 @@
 
 [Artigo 11.º — Procedimentos relativos às vistorias específicas iniciais e regulares](artigo-0011.md)
 
-[Artigo 12.º — Investigação de acidentes](artigo-0012.md)
-
 [Artigo 13.º — Medidas de acompanhamento](artigo-0013.md)
 
 [Artigo 14.º — Cooperação entre Estados de acolhimento](artigo-0014.md)
@@ -120,22 +118,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0001)) JO C 108 de 7.4.1998, p. 122.
+> ([^1^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0001)) JO C 108 de 7.4.1998, p. 122.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0002)) JO C 407 de 28.12.1998, p. 120.
+> ([^2^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0002)) JO C 407 de 28.12.1998, p. 120.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 7 de Outubro de 1998 (JO C 328 de 26.10.1998, p. 82), posição comum do Conselho de 21 de Dezembro de 1998 (JO C 49 de 22.2.1999, p. 5) e decisão do Parlamento Europeu de 10 de Fevereiro de 1999 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 7 de Outubro de 1998 (JO C 328 de 26.10.1998, p. 82), posição comum do Conselho de 21 de Dezembro de 1998 (JO C 49 de 22.2.1999, p. 5) e decisão do Parlamento Europeu de 10 de Fevereiro de 1999 (ainda não publicada no Jornal Oficial).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0004)) JO C 379 de 31.12.1994, p. 8.
+> ([^4^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0004)) JO C 379 de 31.12.1994, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0005)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/42/CE da Comissão (JO L 184 de 27.6.1998, p. 40).
+> ([^5^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0005)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 98/42/CE da Comissão (JO L 184 de 27.6.1998, p. 40).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0006)) JO L 319 de 12.12.1994, p. 20. Directiva alterada pela Directiva 97/58/CE da Comissão (JO L 274 de 7.10.1997, p. 8).
+> ([^6^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0006)) JO L 319 de 12.12.1994, p. 20. Directiva alterada pela Directiva 97/58/CE da Comissão (JO L 274 de 7.10.1997, p. 8).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0007)) JO L 247 de 5.10.1993, p. 19. Directiva como a última redacção que lhe foi dada pela Directiva 98/74/CE da Comissão (JO L 276 de 13.10.1998, p. 7).
+> ([^7^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0007)) JO L 247 de 5.10.1993, p. 19. Directiva como a última redacção que lhe foi dada pela Directiva 98/74/CE da Comissão (JO L 276 de 13.10.1998, p. 7).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0008)) JO L 144 de 15.5.1998, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0008)) JO L 144 de 15.5.1998, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0009)) JO L 204 de 21.7.1998, p. 37. Directiva com a redacção que lhe foi dada pela Directiva 98/48/CE (JO L 217 de 5.8.1998, p. 18).
+> ([^9^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0009)) JO L 204 de 21.7.1998, p. 37. Directiva com a redacção que lhe foi dada pela Directiva 98/48/CE (JO L 217 de 5.8.1998, p. 18).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/aef361bf-55bf-40b4-a26e-a75742da6ca1.0018.03/DOC_1#src.E0010)) JO L 324 de 29.11.2002, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/e8493b74-b783-4ebd-abd4-f63369768e1a.0019.03/DOC_1#src.E0010)) JO L 324 de 29.11.2002, p. 1.
