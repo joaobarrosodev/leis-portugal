@@ -20,7 +20,7 @@ b) Terem decorrido pelo menos três anos desde a realização dos títulos de ca
 
 c) O reembolso não implicar a redução do capital social para valor inferior ao capital mínimo previsto nos estatutos nem implicar o incumprimento ou o agravamento de incumprimento de quaisquer relações ou limites prudenciais fixados por lei ou pelo Banco de Portugal em relação à caixa agrícola.
 
-4 - A direcção deve suspender o reembolso:
+4 - O órgão de administração deve suspender o reembolso:
 
 a) Em todas as situações a que alude o n.º 1, quando o reembolso for susceptível de causar problemas graves à caixa agrícola, podendo o associado, em tais circunstâncias e em caso de exoneração, retirar o respectivo pedido;
 
@@ -31,6 +31,8 @@ c) Nos casos de exclusão de associado de caixa agrícola pertencente ao sistema
 5 - O valor do reembolso previsto nos números anteriores será fixado com base em critérios de apuramento previstos nos estatutos, não podendo em qualquer caso ser superior ao valor contabilístico dos títulos de capital após a exclusão das reservas obrigatórias.
 
 6 - O capital social das caixas agrícolas pode ainda ser reduzido, por deliberação da assembleia geral, se a redução se destinar à cobertura de prejuízos, aplicando-se, com as necessárias adaptações, o disposto nos artigos 94.º a 96.º do Código das Sociedades Comerciais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
 

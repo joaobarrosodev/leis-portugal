@@ -16,9 +16,13 @@ a) 20%, no mínimo, à reserva legal, até que esta atinja montante igual ao cap
 
 b) 20%, no mínimo, à reserva especial, até que esta atinja montante igual aos benefícios auferidos com os procedimentos de recuperação ou saneamento;
 
-c) 5%, no máximo, às reservas para formação e educação cooperativa e para mutualismo, de acordo com o que for decidido pela assembleia geral, sob proposta da direcção;
+c) 5 %, no máximo, às reservas para formação e educação cooperativa e para mutualismo, de acordo com o que for decidido pela assembleia geral, sob proposta do órgão de administração.
 
 3 - No caso de exoneração ou exclusão, a caixa agrícola associada da Caixa Central deverá reembolsar esta ou o Fundo de Garantia do Crédito Agrícola Mútuo ou ambos, se for o caso, na data em que se verificar a eficácia da exoneração ou exclusão, do montante dos benefícios auferidos com os procedimentos de recuperação ou saneamento.
+
+4 - A reserva legal pode ainda ser utilizada para incorporação no capital social, devendo os títulos de capital que forem emitidos em representação do aumento ser atribuídos exclusivamente à caixa agrícola.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 102/99 - Diário da República n.º 76/1999, Série I-A de 1999-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-1999-138778), em vigor a partir de 1999-04-05
 

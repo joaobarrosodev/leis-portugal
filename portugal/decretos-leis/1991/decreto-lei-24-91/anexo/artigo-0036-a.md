@@ -24,9 +24,11 @@ g) Gestão e consultoria em gestão de outros patrimónios.
 
 5 - O Banco de Portugal identificará, por aviso, as condições de que depende a autorização prevista no n.º 1 e a revogação da autorização prevista no n.º 2.
 
-6 - As caixas agrícolas que apresentem condições estruturais adequadas e meios suficientes poderão ser autorizadas pelo Banco de Portugal a efectuar operações de crédito com finalidades distintas das previstas no artigo 27.º
+6 - Nos termos previstos no n.º 2 do artigo 28.º, as caixas agrícolas podem efectuar operações de crédito com finalidades distintas das previstas no artigo 27.º até ao limite de 35 % do valor do respectivo activo líquido.
 
-7 - O Banco de Portugal fixará, por instruções, o limite do valor global das operações realizadas ao abrigo das autorizações concedidas nos termos do número anterior, em percentagem do valor do respectivo activo.
+7 - Nos termos e com os fundamentos previstos no n.º 3 do artigo 28.º, o Banco de Portugal pode autorizar a realização das operações referidas no número anterior até ao limite de 50 %, mediante proposta da Caixa Central no caso das caixas agrícolas associadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 320/97 - Diário da República n.º 273/1997, Série I-A de 1997-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-1997-406567), em vigor a partir de 1997-11-30
 

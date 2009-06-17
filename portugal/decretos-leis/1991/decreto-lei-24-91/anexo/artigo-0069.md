@@ -18,11 +18,13 @@ c) A verificação dos factos previstos nos n.os 2 e 3 do artigo 79.º e 8 do ar
 
 6 - Os estatutos da Caixa Central poderão prever a aplicação de sanções de natureza pecuniária e a suspensão temporária de direitos em caso de incumprimento pelas caixas agrícolas associadas das regras e orientações emanadas da Caixa Central em conformidade com o disposto no presente diploma.
 
-7 - A aplicação das sanções referidas no número anterior é da competência do órgão de administração da Caixa Central, cabendo recurso para a assembleia geral, com efeito meramente devolutivo.
+7 - A aplicação das sanções referidas no número anterior é da competência do órgão de administração da Caixa Central, ou, se esta tiver adoptado a modalidade prevista na alínea c) do n.º 1 do artigo 278.º do Código das Sociedades Comerciais, do conselho geral e de supervisão, cabendo recurso para a assembleia geral, com efeito meramente devolutivo.
 
 8 - As sanções só poderão ser aplicadas mediante processo escrito e com audição prévia da associada.
 
 9 - O produto da aplicação das sanções de natureza pecuniária reverte integralmente a favor do Fundo de Garantia do Crédito Agrícola Mútuo independentemente da fase em que se torne definitiva ou transite em julgado a decisão condenatória.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

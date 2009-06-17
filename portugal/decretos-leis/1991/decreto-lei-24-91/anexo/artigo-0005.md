@@ -12,12 +12,14 @@ d) Projecto de estatutos;
 
 e) Identificação pessoal e profissional dos membros fundadores, com especificação do capital subscrito por cada um;
 
-f) Certificado do registo criminal dos associados propostas para cargos de directores ou de membros do conselho fiscal, emitido há menos de 90 dias;
+f) Certificado do registo criminal dos associados propostos para membros do órgão de administração ou de fiscalização, emitido há menos de 90 dias;
 
-g) Declaração de que nenhum dos propostas para os cargos de director ou de membro do conselho fiscal se encontra em situação de inelegibilidade e de que não foram declarados em estado de insolvência ou de falência nem eles nem as sociedades ou empresas cujo controlo ou administração tenham assegurado;
+g) Declaração, assinada por cada uma das pessoas propostas para o exercício de cargo como membro dos órgãos de administração ou de fiscalização, de que não se encontra em situação de inelegibilidade e de que não foram declarados em estado de insolvência ou de falência nem o próprio nem as sociedades ou empresas cujo controlo ou administração tenha assegurado;
 
 h) Declaração de compromisso de que no acto da constituição se mostrará efectuado o depósito do capital social;
 
 i) Declaração dos promotores e da Caixa Central de que a caixa agrícola a constituir se associará à Caixa Central, se for esse o caso.
 
 2 - O Banco de Portugal pode solicitar aos requerentes informações ou elementos complementares e efectuar as averiguações que considere necessárias ou úteis à instrução do processo, podendo também dispensar a entrega dos elementos referidos no número anterior que já possua ou de que tenha conhecimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17

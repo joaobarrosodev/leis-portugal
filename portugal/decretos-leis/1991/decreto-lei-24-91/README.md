@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-04-05 | Decreto-Lei n.º 102/99 |
 | 2002-10-01 | Decreto-Lei n.º 201/2002 |
 | 2006-06-30 | Decreto-Lei n.º 76-A/2006 |
+| 2009-06-17 | Decreto-Lei n.º 142/2009 |

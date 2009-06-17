@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Aplicações financeiras
 
-1 - As caixas agrícolas podem fazer depósitos e, nas condições que o Banco de Portugal estabelecer, fazer aplicações em títulos da dívida pública.
+1 - As caixas agrícolas podem fazer depósitos e aplicações em títulos da dívida pública, podendo o Banco de Portugal estabelecer condições para efeito.
 
 2 - As caixas agrícolas só podem deter participações financeiras:
 
@@ -11,3 +11,5 @@ b) Em empresas cujo objecto seja o exercício das actividades referidas no n.º 
 c) Quando adquiridas para obter ou assegurar o reembolso de créditos próprios;
 
 d) Quando especialmente autorizadas pelo Banco de Portugal.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17

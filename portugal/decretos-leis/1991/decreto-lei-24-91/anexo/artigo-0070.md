@@ -1,15 +1,11 @@
 ###### Artigo 70.º — Normas especificamente aplicáveis às caixas agrícolas associadas
 
-1 - As caixas agrícolas associadas da Caixa Central e aquelas que, aquando da sua constituição, apresentarem a declaração prevista na alínea i) do n.º 1 do artigo 5.º ficam dispensadas da observância das regras gerais estabelecidas:
+1 - A Caixa Central, em condições a definir pelo Banco de Portugal, pode autorizar as caixas agrícolas pertencentes ao sistema integrado do crédito agrícola mútuo a excederem as relações e limites prudenciais.
 
-a) Nos n.os 2 e 3 do artigo 22.º;
+2 - (Revogado).
 
-b) Na alínea g) do artigo 27.º, quanto às condições a estabelecer pelo Banco de Portugal, sem prejuízo do disposto no artigo 98.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras e na alínea b) do n.º 1 do artigo 75.º;
+3 - (Revogado),
 
-c) No artigo 41.º
-
-2 - A Caixa Central informará o Banco de Portugal dos procedimentos adoptados no âmbito do sistema integrado do crédito agrícola mútuo com vista a salvaguardar os interesses tutelados pelas normas cujo cumprimento é dispensado nos termos do número anterior.
-
-3 - A Caixa Central, em condições a definir pelo Banco de Portugal, pode autorizar as caixas agrícolas pertencentes ao sistema integrado do crédito agrícola mútuo a excederem as relações e limites prudenciais.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 230/95 - Diário da República n.º 211/1995, Série I-A de 1995-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-1995-562270), em vigor a partir de 1995-09-17

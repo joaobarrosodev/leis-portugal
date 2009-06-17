@@ -54,7 +54,7 @@
 
 [Artigo 12.º — Âmbito territorial](anexo/artigo-0012.md)
 
-[Artigo 13.º — Delegações](anexo/artigo-0013.md)
+[Artigo 13.º — Agências](anexo/artigo-0013.md)
 
 [Artigo 14.º — Capital Social](anexo/artigo-0014.md)
 
@@ -116,6 +116,8 @@
 
 [Artigo 42.º — Provisões](anexo/artigo-0042.md)
 
+[Artigo 42.º-A — Certificação de contas](anexo/artigo-0042-a.md)
+
 [Artigo 43.º — Aplicação de resultados](anexo/artigo-0043.md)
 
 [Artigo 44.º — Reservas](anexo/artigo-0044.md)
@@ -138,7 +140,7 @@
 
 [Artigo 51.º — Normas aplicáveis](anexo/artigo-0051.md)
 
-[Artigo 52.º — Delegações da Caixa Central](anexo/artigo-0052.md)
+[Artigo 52.º — Agências da Caixa Central](anexo/artigo-0052.md)
 
 [Artigo 53.º — Capital social](anexo/artigo-0053.md)
 
@@ -194,7 +196,7 @@
 
 [Artigo 77.º — Poderes de intervenção](anexo/artigo-0077.md)
 
-[Artigo 77.º-A — Designação de directores provisórios](anexo/artigo-0077-a.md)
+[Artigo 77.º-A — Designação de administradores provisórios](anexo/artigo-0077-a.md)
 
 [Artigo 78.º — Garantia da Caixa Central](anexo/artigo-0078.md)
 

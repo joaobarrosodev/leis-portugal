@@ -10,11 +10,15 @@
 
 5 - A nomeação do delegado, bem como os respectivos poderes, devem ser registados, sob pena de não produzirem efeitos relativamente a terceiros.
 
-6 - A designação do delegado da Caixa Central a que se refere o n.º 2 só poderá ser feita pelo prazo máximo de um ano, o qual, havendo motivo fundado, poderá ser prorrogado por igual período.
+6 - A designação do delegado da Caixa Central a que se refere o n.º 2 só pode ser feita pelo prazo máximo de um ano, o qual, havendo motivo fundado, pode ser prorrogado uma ou mais vezes pela Caixa Central até à caixa em agrícola em causa atingir uma situação de equilíbrio.
 
-7 - A Caixa Central informará o Banco de Portugal, no prazo de cinco dias, das decisões que tomar, nos termos deste artigo, e da respectiva fundamentação.
+7 - Caso a prorrogação prevista no número anterior ultrapasse o prazo de dois anos, o Banco de Portugal pode opor-se no prazo máximo de 30 dias úteis, contados a partir da comunicação prévia da Caixa Central.
 
-8 - A Caixa Central enviará ao Banco de Portugal cópia dos relatórios elaborados pelo seu delegado no exercício das funções a que se refere este artigo.
+8 - A Caixa Central informará o Banco de Portugal, no prazo de cinco dias, das decisões que tomar, nos termos deste artigo, e da respectiva fundamentação.
+
+9 - A Caixa Central enviará ao Banco de Portugal cópia dos relatórios elaborados pelo seu delegado no exercício das funções a que se refere este artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 142/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2009-494547), em vigor a partir de 2009-06-17
 
 > Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, Suplemento n.º 1, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 
