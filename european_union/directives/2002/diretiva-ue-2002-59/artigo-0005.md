@@ -1,0 +1,5 @@
+###### Artigo 5.º — Acompanhamento de navios que entrem na zona abrangida por sistemas de notificação obrigatória dos navios
+
+1. Os Estados-Membros em causa devem assegurar o acompanhamento e tomar todas as medidas necessárias e adequadas para garantir que todos os navios que entrem na zona abrangida por um sistema de notificação obrigatória dos navios, aprovado pela OMI de acordo com a regra 11, capítulo V, da Convenção SOLAS, e operado por um ou mais Estados, dos quais um pelo menos é um Estado-Membro, em conformidade com as orientações e critérios aplicáveis estabelecidos pela OMI, respeitem esse sistema comunicando as informações exigidas, sem prejuízo de quaisquer informações suplementares solicitadas pelo Estado-Membro de acordo com a resolução A.851(20) da OMI.
+
+2. Ao submeter à OMI, para aprovação, um novo sistema de notificação obrigatória dos navios ou uma proposta de alteração do sistema de notificação existente, os Estados-Membros devem incluir na sua proposta pelo menos as informações a que se refere o ponto 4 do anexo I.
