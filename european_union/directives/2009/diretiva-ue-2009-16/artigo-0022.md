@@ -6,7 +6,7 @@
 
 3. A autoridade competente, os inspectores e os respectivos assistentes que efectuarem inspecções pelo Estado do porto não podem ter quaisquer interesses comerciais directos nos portos de inspecção, nem nos navios que sejam inspeccionados, nem podem trabalhar para, ou prestar serviços a organizações não estatais que emitam certificados oficiais e de classe ou efectuem as averiguações necessárias à emissão desses certificados com relação aos navios.
 
-4. Cada inspector deve ser portador de um documento pessoal constituído por um cartão de identidade emitido pela respectiva autoridade competente em conformidade com a Directiva 96/40/CE da Comissão, de 25 de Junho de 1996, que estabelece um modelo comum de cartão de identidade para os inspectores que efectuam a inspecção pelo Estado do porto [([^13])](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntr13-L_2009131PT.01005701-E0013).
+4. Cada inspector deve ser portador de um documento pessoal constituído por um cartão de identidade emitido pela respectiva autoridade competente em conformidade com a Directiva 96/40/CE da Comissão, de 25 de Junho de 1996, que estabelece um modelo comum de cartão de identidade para os inspectores que efectuam a inspecção pelo Estado do porto ([^13^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0013)).
 
 5. Antes de autorizarem os inspectores a efectuar inspecções e, em seguida, periodicamente à luz do regime de formação a que se refere o n.º 7, os Estados-Membros devem garantir que a sua competência e a sua observância dos critérios mínimos referidos no anexo XI seja verificada.
 

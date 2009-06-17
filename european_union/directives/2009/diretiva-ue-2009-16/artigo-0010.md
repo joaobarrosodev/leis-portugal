@@ -4,9 +4,9 @@
 
 2. O perfil de risco de um navio é determinado por uma combinação de parâmetros de risco genéricos e históricos, do seguinte modo:
 
-a) Parâmetros genéricos Os parâmetros genéricos devem basear-se no tipo, idade, bandeira, organizações reconhecidas envolvidas e desempenho da companhia em conformidade com a parte I.1 do anexo I e com o anexo II.
+a) Parâmetros genéricos
 
-b) Parâmetros históricos Os parâmetros históricos devem basear-se no número de anomalias e detenções ocorridas durante um determinado período em conformidade com a parte I.2 do anexo I e com o anexo II.
+b) Parâmetros históricos
 
 3. As medidas que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, relativas às regras de execução do presente artigo, nomeadamente:
 

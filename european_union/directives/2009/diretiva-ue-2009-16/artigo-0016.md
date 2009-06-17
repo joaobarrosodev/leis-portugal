@@ -18,7 +18,7 @@ Se o navio for objecto de uma segunda recusa de acesso, esse período é de 12 m
 
 — o navio arvorar a bandeira de um Estado cuja taxa de detenção não justifique a sua inclusão nem na lista negra nem na lista cinzenta a que se refere o n.º 1,
 
-— os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à regras comuns para as organizações de vistoria e inspecção dos navios (reformulação) [([^12])](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntr12-L_2009131PT.01005701-E0012),
+— os certificados oficiais e de classe do navio tiverem sido emitidos por uma organização ou organizações reconhecidas ao abrigo do Regulamento (CE) n.º 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à regras comuns para as organizações de vistoria e inspecção dos navios (reformulação) ([^12^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0012)),
 
 — o navio for gerido por uma companhia com um desempenho elevado em conformidade com a parte I.1 do anexo I, e
 

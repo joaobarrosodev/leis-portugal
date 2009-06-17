@@ -2,7 +2,7 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Convenções», as seguintes convenções, bem como os respectivos protocolos e alterações e os códigos conexos com carácter vinculativo, na versão actualizada: a) A Convenção internacional das linhas de carga de 1966 (LC66); b) A Convenção internacional para a salvaguarda da vida humana no mar de 1974 (SOLAS 74); c) A Convenção internacional para a prevenção da poluição por navios de 1973, e o seu protocolo de 1978 (MARPOL 73/78); d) A Convenção internacional sobre normas de formação, de certificação e de serviço de quartos para os marítimos de 1978 (STCW 78/95); e) A Convenção sobre o regulamento internacional para evitar abalroamentos no mar de 1972 (COLREG 72); f) A Convenção internacional sobre a arqueação dos navios de 1969 (ITC 69); g) A Convenção sobre as normas mínimas a observar nos navios mercantes de 1976 (OIT N.º 147); h) A Convenção internacional sobre a responsabilidade civil pelos prejuízos devidos à poluição por hidrocarbonetos, 1992 (CLC 92);
+1. «Convenções», as seguintes convenções, bem como os respectivos protocolos e alterações e os códigos conexos com carácter vinculativo, na versão actualizada:
 
 a) A Convenção internacional das linhas de carga de 1966 (LC66);
 

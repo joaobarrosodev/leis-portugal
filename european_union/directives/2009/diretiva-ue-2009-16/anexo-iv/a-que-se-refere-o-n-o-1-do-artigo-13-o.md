@@ -1,0 +1,105 @@
+### (a que se refere o n.º 1 do artigo 13.º
+
+1. Certificado internacional de arqueação (1969)
+
+— Certificado de segurança para navio de passageiros
+
+— Certificado de segurança de construção para navio de carga
+
+— Certificado de segurança do equipamento para navio de carga
+
+— Certificado de segurança radioeléctrica para navio de carga
+
+— Certificado de dispensa, incluindo, quando necessário, a lista das cargas
+
+— Certificado de segurança para navio de carga
+
+3. Certificado internacional de protecção do navio (ISSC)
+
+4. Cadastro sinóptico contínuo
+
+5. Certificado internacional para o transporte de gases liquefeitos a granel
+
+— Certificado para o transporte de gases liquefeitos a granel
+
+6. Certificado internacional para o transporte de produtos químicos perigosos a granel
+
+— Certificado para o transporte de produtos químicos perigosos a granel
+
+7. Certificado internacional de prevenção da poluição por hidrocarbonetos
+
+8. Certificado internacional de prevenção da poluição para o transporte de substâncias liquidas nocivas a granel
+
+9. Certificado internacional das linhas de carga (1966)
+
+— Certificado internacional de isenção do bordo livre
+
+10. Livro de registo de hidrocarbonetos, partes I e II
+
+11. Livro de registo da carga
+
+12. Documento relativo à lotação mínima de segurança
+
+13. Certificados ou quaisquer outros documentos exigidos nos termos das disposições da STCW 78/95
+
+14. Certificados médicos (em conformidade com a Convenção n.º 73 da OIT, relativa aos exames médicos dos marítimos)
+
+15. Quadro da organização do trabalho a bordo (Convenção n.º 180 da OIT e STCW 78/95)
+
+16. Registos das horas de trabalho e descanso dos marítimos (Convenção n.º 180 da OIT)
+
+17. Informações sobre a estabilidade
+
+18. Cópia do documento de conformidade e do certificado de gestão da segurança emitidos nos termos do Código internacional de gestão para a segurança da exploração dos navios e a prevenção da poluição (SOLAS 74, capítulo IX)
+
+19. Certificados relativos à robustez do casco e às instalações das máquinas emitidos pela organização reconhecida em questão (apenas se o navio mantiver a sua classificação por uma organização reconhecida)
+
+20. Documento comprovativo de que o navio satisfaz os requisitos aplicáveis ao transporte de mercadorias perigosas
+
+21. Certificado de segurança para embarcação de alta velocidade e licença de exploração de embarcação de alta velocidade
+
+22. Lista ou manifesto, ou plano de estiva detalhado, das mercadorias perigosas
+
+23. Diário de bordo onde são registados os ensaios e exercícios, incluindo exercícios de protecção, e diário onde são registadas as inspecções e operações de manutenção dos meios e dispositivos de salvação, bem como meios e dispositivos de combate a incêndios
+
+24. Certificado de segurança para navio especializado
+
+25. Certificado de segurança para unidade móvel de perfuração *offshore*
+
+26. Para navios petroleiros, os registos do equipamento monitor de descarga de hidrocarbonetos relativos à última viagem em lastro
+
+27. Rol de chamada, plano de combate a incêndios e, para navios de passageiros, plano para limitação de avarias
+
+28. Plano de bordo de emergência em caso de poluição por hidrocarbonetos
+
+29. Registos dos relatórios de vistoria (para graneleiros e petroleiros)
+
+30. Relatórios das inspecções precedentes efectuadas pelo Estado do porto
+
+31. Para navios ro-ro de passageiros, informação sobre a razão A/Amax
+
+32. Documento de autorização de transporte de grão
+
+33. Manual de fixação da carga
+
+34. Plano de gestão e livro de registo do lixo
+
+35. Sistema de apoio à tomada de decisões para comandantes de navios de passageiros
+
+36. Plano de cooperação SAR para navios de passageiros que operam em ligações fixas
+
+37. Lista de limitações operacionais para navios de passageiros
+
+38. Caderno de navio graneleiro
+
+39. Plano de carga e descarga para navios graneleiros
+
+40. Certificado de seguro ou qualquer outra garantia financeira de responsabilidade civil para o risco de poluição por hidrocarbonetos (Convenção Internacional sobre a Responsabilidade Civil pelos Prejuízos devidos à Poluição por Hidrocarbonetos, 1992)
+
+41. Certificado exigido nos termos da Directiva 2009/20/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao seguro dos proprietários de navios para os sinistros marítimos ([^16^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0016))
+
+42. Certificado exigido ao abrigo do Regulamento (CE) n.º 392/2009, do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativo à responsabilidade dos transportadores de passageiros por mar em caso de acidente ([^17^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#E0017))
+
+43. Certificado Internacional de Prevenção da Poluição do Ar
+
+44. Certificado Internacional de Prevenção da Poluição por Esgotos Sanitários

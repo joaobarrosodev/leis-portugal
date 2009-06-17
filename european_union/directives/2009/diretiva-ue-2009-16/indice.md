@@ -80,34 +80,178 @@
 
 [Artigo 39.º — Destinatários](artigo-0039.md)
 
+## ANEXO I
+
+### ELEMENTOS DO REGIME COMUNITÁRIO DE INSPECÇÃO PELO ESTADO DO PORTO
+
+[(a que se refere o artigo 5.º)](anexo-i/a-que-se-refere-o-artigo-5-o.md)
+
+[I. Perfil de risco do navio](anexo-i/i-perfil-de-risco-do-navio.md)
+
+[1. Parâmetros genéricos](anexo-i/1-parametros-genericos.md)
+
+[2. Parâmetros históricos](anexo-i/2-parametros-historicos.md)
+
+### II. Inspecção dos navios
+
+[1. Inspecções periódicas](anexo-i/1-inspeccoes-periodicas.md)
+
+[2. Inspecções adicionais](anexo-i/2-inspeccoes-adicionais.md)
+
+[2A. Factores prevalecentes](anexo-i/2a-factores-prevalecentes.md)
+
+[2B. Factores imprevistos](anexo-i/2b-factores-imprevistos.md)
+
+### 3. Método de selecção
+
+[3A. Os navios da Prioridade I serão inspeccionados do seguinte modo:](anexo-i/3a-os-navios-da-prioridade-i-serao-inspeccionados-do-seguint.md)
+
+[3B. Caso a autoridade competente decida inspeccionar um navio da Prioridade II, aplica-se o seguinte:](anexo-i/3b-caso-a-autoridade-competente-decida-inspeccionar-um-navio.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## ANEXO III
+
+### COMUNICAÇÃO
+
+[(a que se refere o n.º 1 do artigo 9.º)](anexo-iii/a-que-se-refere-o-n-o-1-do-artigo-9-o.md)
+
+## ANEXO IV
+
+### LISTA DE CERTIFICADOS E DOCUMENTOS)
+
+[(a que se refere o n.º 1 do artigo 13.º](anexo-iv/a-que-se-refere-o-n-o-1-do-artigo-13-o.md)
+
+## ANEXO V
+
+### EXEMPLOS DE «MOTIVOS INEQUÍVOCOS»
+
+### (a que se refere o n.º 3 do artigo 13.º)
+
+[A. Exemplos de motivos inequívocos para inspecção aprofundada](anexo-v/a-exemplos-de-motivos-inequivocos-para-inspeccao-aprofundada.md)
+
+[B. Exemplos de motivos inequívocos para o controlo dos navios em aspectos ligados à protecção do transporte marítimo](anexo-v/b-exemplos-de-motivos-inequivocos-para-o-controlo-dos-navios.md)
+
+## ANEXO VI
+
+### PROCEDIMENTOS PARA A INSPECÇÃO DOS NAVIOS
+
+[(a que se refere o n.º 1 do artigo 15.º)](anexo-vi/a-que-se-refere-o-n-o-1-do-artigo-15-o.md)
+
+## ANEXO VII
+
+### INSPECÇÃO ALARGADA DE NAVIOS
+
+[(a que se refere o artigo 14.º)](anexo-vii/a-que-se-refere-o-artigo-14-o.md)
+
+## ANEXO VIII
+
+### DISPOSIÇÕES RELATIVAS À RECUSA DE ACESSO AOS PORTOS E ANCORADOUROS DA COMUNIDADE
+
+[(a que se refere o artigo 16.º)](anexo-viii/a-que-se-refere-o-artigo-16-o.md)
+
+## ANEXO IX
+
+### RELATÓRIO DE INSPECÇÃO
+
+[(a que se refere o artigo 17.º)](anexo-ix/a-que-se-refere-o-artigo-17-o.md)
+
+[I. Informações gerais](anexo-ix/i-informacoes-gerais.md)
+
+[II. Informações relativas à inspecção](anexo-ix/ii-informacoes-relativas-a-inspeccao.md)
+
+[III. Informações suplementares em caso de detenção](anexo-ix/iii-informacoes-suplementares-em-caso-de-detencao.md)
+
+## ANEXO X
+
+### CRITÉRIOS DE DETENÇÃO DE UM NAVIO
+
+### (a que se refere o n.º 3 do artigo 19.º)
+
+[INTRODUÇÃO](anexo-x/introducao.md)
+
+[1. Critérios principais](anexo-x/1-criterios-principais.md)
+
+[2. Aplicação dos critérios principais](anexo-x/2-aplicacao-dos-criterios-principais.md)
+
+## ANEXO XI
+
+### CRITÉRIOS MÍNIMOS PARA OS INSPECTORES
+
+[(a que se referem os n.^os^ 1 e 5 do artigo 22.º)](anexo-xi/a-que-se-referem-os-n-os-1-e-5-do-artigo-22-o.md)
+
+## ANEXO XII
+
+### FUNCIONALIDADES DA BASE DE DADOS DAS INSPECÇÕES
+
+[(a que se refere o n.º 1 do artigo 24.º)](anexo-xii/a-que-se-refere-o-n-o-1-do-artigo-24-o.md)
+
+## ANEXO XIII
+
+### PUBLICAÇÃO DE INFORMAÇÕES RELATIVAS ÀS INSPECÇÕES, DETENÇÕES E RECUSAS DE ACESSO NOS PORTOS E ANCORADOUROS DOS ESTADOS-MEMBROS
+
+[(a que se refere o artigo 26.º)](anexo-xiii/a-que-se-refere-o-artigo-26-o.md)
+
+## ANEXO XIV
+
+### DADOS A FORNECER NO ÂMBITO DA EXECUÇÃO DA MONITORIZAÇÃO
+
+### (a que se refere o artigo 29.º)
+
+### 1. Todos os anos, os Estados-Membros fornecerão à Comissão, até 1 de Abril, os seguintes dados relativos ao ano transacto:
+
+[1.1. Número de inspectores ao seu serviço no quadro da inspecção pelo Estado do porto](anexo-xiv/1-1-numero-de-inspectores-ao-seu-servico-no-quadro-da-inspec.md)
+
+### 1.2. Número total de navios distintos entrados nos respectivos portos, a nível nacional. Este número equivale ao número de navios abrangidos pela presente directiva que entraram nos respectivos portos a nível nacional, contados uma única vez.
+
+[2. Os Estados-Membros devem:](anexo-xiv/2-os-estados-membros-devem.md)
+
+## ANEXO XV
+
+[PARTE A](anexo-xv/parte-a.md)
+
+[PARTE B](anexo-xv/parte-b.md)
+
+[ANEXO XVI](anexo-xvi/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc1-L_2009131PT.01005701-E0001) [JO C 318 de 23.12.2006, p. 195](http://publications.europa.eu/resource/oj/JOC_2006_318_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0001)) JO C 318 de 23.12.2006, p. 195.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc2-L_2009131PT.01005701-E0002) [JO C 229 de 22.9.2006, p. 38](http://publications.europa.eu/resource/oj/JOC_2006_229_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0002)) JO C 229 de 22.9.2006, p. 38.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc3-L_2009131PT.01005701-E0003) Parecer do Parlamento Europeu de 25 de Abril de 2007 ([JO C 74 E de 20.3.2008, p. 584](http://publications.europa.eu/resource/oj/JOC_2008_074_E_TOC)), posição comum do Conselho de 6 de Junho de 2008 ([JO C 198 E de 5.8.2008, p. 1](http://publications.europa.eu/resource/oj/JOC_2008_198_E_TOC)) e posição do Parlamento Europeu de 24 de Setembro de 2008 (ainda não publicada no Jornal Oficial), decisão do Conselho de 26 de Fevereiro de 2009 e resolução legislativa do Parlamento Europeu de 11 de Março de 2009 (ainda não publicada no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 25 de Abril de 2007 (JO C 74 E de 20.3.2008, p. 584), posição comum do Conselho de 6 de Junho de 2008 (JO C 198 E de 5.8.2008, p. 1) e posição do Parlamento Europeu de 24 de Setembro de 2008 (ainda não publicada no Jornal Oficial), decisão do Conselho de 26 de Fevereiro de 2009 e resolução legislativa do Parlamento Europeu de 11 de Março de 2009 (ainda não publicada no Jornal Oficial).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc4-L_2009131PT.01005701-E0004) [JO L 157 de 7.7.1995, p. 1](http://publications.europa.eu/resource/oj/JOL_1995_157_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0004)) JO L 157 de 7.7.1995, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc5-L_2009131PT.01005701-E0005) [JO L 161 de 22.6.2007, p. 63](http://publications.europa.eu/resource/oj/JOL_2007_161_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0005)) JO L 161 de 22.6.2007, p. 63.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc6-L_2009131PT.01005701-E0006) [JO L 208 de 5.8.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_208_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0006)) JO L 208 de 5.8.2002, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc7-L_2009131PT.01005701-E0007) [JO L 138 de 1.6.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_138_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0007)) JO L 138 de 1.6.1999, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc8-L_2009131PT.01005701-E0008) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc9-L_2009131PT.01005701-E0009) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0009)) JO C 321 de 31.12.2003, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc10-L_2009131PT.01005701-E0010) [JO L 208 de 5.8.2002, p. 10](http://publications.europa.eu/resource/oj/JOL_2002_208_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0010)) JO L 208 de 5.8.2002, p. 10.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc11-L_2009131PT.01005701-E0011) [JO L 129 de 29.4.2004, p. 6](http://publications.europa.eu/resource/oj/JOL_2004_129_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0011)) JO L 129 de 29.4.2004, p. 6.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc12-L_2009131PT.01005701-E0012) Ver página 11 do presente Jornal Oficial.
+> ([^12^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0012)) Ver página 11 do presente Jornal Oficial.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc13-L_2009131PT.01005701-E0013) [JO L 196 de 7.8.1996, p. 8](http://publications.europa.eu/resource/oj/JOL_1996_196_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0013)) JO L 196 de 7.8.1996, p. 8.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc14-L_2009131PT.01005701-E0014) [JO L 332 de 28.12.2000, p. 81](http://publications.europa.eu/resource/oj/JOL_2000_332_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0014)) JO L 332 de 28.12.2000, p. 81.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/061599fd-0b4a-49fe-8ea3-394dbdff7d0b.0018.03/DOC_1#ntc15-L_2009131PT.01005701-E0015) [JO L 324 de 29.11.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_324_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0015)) JO L 324 de 29.11.2002, p. 1.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0016)) Ver página 128 do presente Jornal Oficial.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0017)) Ver página 24 do presente Jornal Oficial.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0018)) JO L 323 de 3.12.2008, p. 33.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0019)) As autoridades cujos inspectores trabalhem no domínio da inspecção pelo Estado do porto apenas a tempo parcial converterão o número total desses inspectores no número equivalente de inspectores a tempo inteiro. Quando o mesmo inspector trabalhar em mais de um porto ou área geográfica, o equivalente do tempo parcial aplicável deve ser contabilizado em cada porto.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/d363f7f0-adcb-4af0-b5e3-036b2c95b0ba.0018.03/DOC_1#src.E0020)) Estas informações devem ser fornecidas a nível nacional e para cada um dos portos do Estado-Membro em questão. Para efeitos do presente anexo, deve entender-se por porto um porto específico, ou a área geográfica coberta por um inspector ou uma equipa de inspectores, área essa que pode incluir vários portos, se adequado.
