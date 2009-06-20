@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-11-07 | Decreto-Lei n.º 219/2006 |
 | 2007-11-01 | Declaração de Rectificação n.º 117-A/2007 e mais 1 ato |
 | 2008-10-12 | Decreto-Lei n.º 211-A/2008 |
+| 2009-06-20 | Lei n.º 28/2009 |

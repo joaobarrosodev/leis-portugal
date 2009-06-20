@@ -16,7 +16,11 @@ b) Prevenção de riscos sistémicos;
 
 c) Controlo da idoneidade dos titulares dos órgãos de gestão, das pessoas que dirigem efectivamente a actividade e dos titulares de participações qualificadas, de acordo com os critérios definidos no artigo 30.º do Regime Geral das Instituições de Crédito e das Sociedades Financeiras, com as devidas adaptações.
 
-3 - A CMVM, através de regulamento, concretiza os princípios referidos nas alíneas a) e b) do número anterior.
+3 - Para efeitos do disposto no número anterior, as entidades referidas no n.º 1 são obrigadas a prestar à CMVM as informações que esta considere necessárias à verificação, nomeadamente, do seu grau de liquidez e de solvabilidade, dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros, das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas e das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência.
+
+4 - A CMVM, através de regulamento, concretiza o disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, Suplemento n.º 1, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-10-12
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

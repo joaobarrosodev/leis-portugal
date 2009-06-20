@@ -12,9 +12,11 @@ c) As regras de registo dos valores mobiliários emprestados e de contabilidade 
 
 d) A informação a prestar pelos intermediários financeiros à CMVM e ao mercado.
 
-3 - (Revogado).
+3 - A CMVM define, através de regulamento, o conteúdo e o modo como deve ser prestada a informação prevista nos termos do artigo 350.º-A.
 
 4 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, Suplemento n.º 1, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), em vigor a partir de 2008-10-12
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

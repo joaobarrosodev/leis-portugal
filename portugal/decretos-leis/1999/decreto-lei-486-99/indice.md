@@ -96,6 +96,8 @@
 
 [Artigo 16.º-B — Participação qualificada não transparente](anexo/artigo-0016-b.md)
 
+[Artigo 16.º-C — Participações de sociedades abertas](anexo/artigo-0016-c.md)
+
 [Artigo 17.º — Divulgação](anexo/artigo-0017.md)
 
 [Artigo 18.º — Dias de negociação](anexo/artigo-0018.md)
@@ -1193,6 +1195,8 @@
 [Artigo 349.º — Estabilização de preços](anexo/artigo-0349.md)
 
 [Artigo 350.º — Empréstimo de valores mobiliários](anexo/artigo-0350.md)
+
+[Artigo 350.º-A — Informação à CMVM](anexo/artigo-0350-a.md)
 
 [Artigo 351.º — Regulamentação](anexo/artigo-0351.md)
 
