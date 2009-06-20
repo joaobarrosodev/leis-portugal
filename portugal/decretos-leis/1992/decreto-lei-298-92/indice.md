@@ -238,7 +238,7 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 
-[Artigo 77.º — Dever de informação](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077.md)
+[Artigo 77.º — Dever de informação e de assistência](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077.md)
 
 [Artigo 77.º-A — Reclamações dos clientes](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-a.md)
 
@@ -365,6 +365,8 @@
 [Artigo 117.º-A — Sociedades relevantes para sistemas de pagamentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
 
 [Artigo 118.º — Gestão sã e prudente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0118.md)
+
+[Artigo 118.º-A — Dever de abstenção e registo de operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0118-a.md)
 
 [Artigo 119.º — Dever de accionista](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0119.md)
 
@@ -656,6 +658,8 @@
 
 [Artigo 211.º — Infracções especialmente graves](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0211.md)
 
+[Artigo 211.º-A — Agravamento da coima](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0211-a.md)
+
 [Artigo 212.º — Sanções acessórias](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0212.md)
 
 #### Secção III — Processo
@@ -664,7 +668,7 @@
 
 [Artigo 214.º — Suspensão do processo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0214.md)
 
-[Artigo 215.º — Apreensão de documentos e valores](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0215.md)
+[Artigo 215.º — Recolha de elementos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0215.md)
 
 [Artigo 216.º — Suspensão preventiva](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0216.md)
 
@@ -689,6 +693,10 @@
 [Artigo 226.º — Responsabilidade pelo pagamento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0226.md)
 
 [Artigo 227.º — Exequibilidade da decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0227.md)
+
+[Artigo 227.º-A — Processo sumaríssimo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0227-a.md)
+
+[Artigo 227.º-B — Divulgação da decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0227-b.md)
 
 #### Secção IV — Recurso
 

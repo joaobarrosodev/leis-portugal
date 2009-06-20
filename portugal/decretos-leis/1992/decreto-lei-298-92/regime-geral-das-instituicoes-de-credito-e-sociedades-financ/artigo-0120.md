@@ -1,32 +1,40 @@
 ###### Artigo 120.º — Deveres de informação
 
-1 - As instituições de crédito são obrigadas a apresentar ao Banco de Portugal as informações que este considere necessárias à verificação:
+1 - As instituições de crédito são obrigadas a apresentar ao Banco de Portugal as informações necessárias à verificação:
 
 a) Do seu grau de liquidez e solvabilidade;
 
-b) Dos riscos em que incorrem;
+b) Dos riscos em que incorrem, incluindo o nível de exposição a diferentes tipos de instrumentos financeiros;
 
-c) Do cumprimento das normas, legais e regulamentares, que disciplinam a sua actividade;
+c) Das práticas de gestão e controlo dos riscos a que estão ou possam vir a estar sujeitas;
 
-d) Da sua organização administrativa;
+d) Das metodologias adoptadas na avaliação dos seus activos, em particular daqueles que não sejam transaccionados em mercados de elevada liquidez e transparência;
 
-e) Da eficácia dos seus controlos internos;
+e) Do cumprimento das normas, legais e regulamentares, que disciplinam a sua actividade;
 
-f) Dos seus processos de segurança e controlo no domínio informático;
+f) Da sua organização administrativa;
 
-g) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º e 20.º, n.º 1, alínea f).
+g) Da eficácia dos seus controlos internos;
 
-2 - As instituições de crédito facultarão ao Banco de Portugal a inspecção dos seus estabelecimentos e o exame da escrita no local, assim como todos os outros elementos que o Banco considere relevantes para a verificação dos aspectos mencionados no número anterior.
+h) Dos seus processos de segurança e controlo no domínio informático;
 
-3 - O Banco de Portugal pode extrair cópias e traslados de toda a documentação pertinente.
+i) Do cumprimento permanente das condições previstas nos artigos 14.º, 15.º e 20.º, n.º 1, alínea f).
 
-4 - As entidades não abrangidas pelos números precedentes e que detenham participações qualificadas no capital de instituições de crédito são obrigadas a fornecer ao Banco de Portugal todos os elementos ou informações que o mesmo Banco considere relevantes para a supervisão da instituição em que participam.
+2 - O Banco de Portugal pode regulamentar, por aviso, o disposto no número anterior.
 
-5 - Durante o prazo de cinco anos, as instituições de crédito devem manter à disposição do Banco de Portugal os dados relevantes sobre as transacções relativas a serviços e actividades de investimento.
+3 - As instituições de crédito facultarão ao Banco de Portugal a inspecção dos seus estabelecimentos e o exame da escrita no local, assim como todos os outros elementos que o Banco considere relevantes para a verificação dos aspectos mencionados no número anterior.
 
-6 - O Banco de Portugal pode exigir que as instituições de crédito lhe apresentem relatórios de trabalhos relacionados com matérias de supervisão prudencial, realizados por uma entidade devidamente habilitada e para o efeito aceite pelo mesmo Banco.
+4 - O Banco de Portugal pode extrair cópias e traslados de toda a documentação pertinente.
 
-7 - O Banco de Portugal pode ainda solicitar a qualquer pessoa as informações de que necessite para o exercício das suas funções e, se necessário, convocar essa pessoa e ouvi-la a fim de obter essas informações.
+5 - As entidades não abrangidas pelos números precedentes e que detenham participações qualificadas no capital de instituições de crédito são obrigadas a fornecer ao Banco de Portugal todos os elementos ou informações que o mesmo Banco considere relevantes para a supervisão da instituição em que participam.
+
+6 - Durante o prazo de cinco anos, as instituições de crédito devem manter à disposição do Banco de Portugal os dados relevantes sobre as transacções relativas a serviços e actividades de investimento.
+
+7 - O Banco de Portugal pode exigir que as instituições de crédito lhe apresentem relatórios de trabalhos relacionados com matérias de supervisão prudencial, realizados por uma entidade devidamente habilitada e para o efeito aceite pelo mesmo Banco.
+
+8 - O Banco de Portugal pode ainda solicitar a qualquer pessoa as informações de que necessite para o exercício das suas funções e, se necessário, convocar essa pessoa e ouvi-la a fim de obter essas informações.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
 

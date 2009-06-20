@@ -1,6 +1,6 @@
 ###### Artigo 211.º — Infracções especialmente graves
 
-São puníveis com coima de 500000$00 a 500000000$00 ou de 200000$00 a 200000000$00, consoante seja aplicada a ente colectivo ou a pessoa singular, as infracções adiante referidas:
+São puníveis com coima de (euro) 10 000 a (euro) 5 000 000 ou de (euro) 4000 a (euro) 2 000 000, consoante seja aplicada a ente colectivo ou a pessoa singular, as infracções adiante referidas:
 
 a) A prática não autorizada, por quaisquer indivíduos ou entidades, de operações reservadas às instituições de crédito ou às sociedades financeiras;
 
@@ -38,4 +38,8 @@ r) A prestação ao Banco de Portugal de informações falsas, ou de informaçõ
 
 s) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos.
 
+t) A violação das normas sobre concessão de crédito e sobre registo de operações constantes do artigo 118.º-A.
+
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20
