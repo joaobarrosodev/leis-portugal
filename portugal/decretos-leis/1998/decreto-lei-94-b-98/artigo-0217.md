@@ -6,8 +6,10 @@
 
 3 - A aplicação das sanções acessórias previstas nas alíneas c) a f) do artigo 216.º compete, sob proposta do Instituto de Seguros de Portugal, ao Ministro das Finanças.
 
-4 - O Instituto de Seguros de Portugal, enquanto entidade competente para instruir os processos de contra-ordenação, pode, quando necessário as averiguações ou a instrução do processo, proceder à apreensão de documentos e valores e proceder à selagem de objectos não apreendidos.
+4 - O Instituto de Seguros de Portugal, enquanto entidade competente para instruir os processos de contra-ordenação, pode, quando necessário às averiguações ou à instrução do processo, proceder à apreensão de documentos e valores e proceder à selagem de objectos não apreendidos, bem como solicitar a quaisquer pessoas e entidades todos os esclarecimentos e informações que se revelem necessários para o efeito.
 
 5 - No decurso da averiguação ou da instrução, o Instituto de Seguros de Portugal poderá ainda solicitar às entidades policiais e a quaisquer outros serviços públicos ou autoridades toda a colaboração ou auxílio necessários para a realização das finalidades do processo.
 
 6 - É correspondentemente aplicável o disposto no artigo 203.º
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

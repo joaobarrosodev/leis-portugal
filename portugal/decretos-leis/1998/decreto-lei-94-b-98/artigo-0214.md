@@ -1,6 +1,6 @@
 ###### Artigo 214.º — Contra-ordenações muito graves
 
-São puníveis com coima de 300000$00 a 30000000$00 ou de 600000$00 a 150000000$00, consoante seja aplicada a pessoa singular ou colectiva, as infracções adiante referidas, sem prejuízo da aplicação de sanções mais graves previstas na lei:
+São puníveis com coima de (euro) 15 000 a (euro) 1 000 000 ou de (euro) 30 000 a (euro) 5 000 000, consoante seja aplicada a pessoa singular ou colectiva, as infracções adiante referidas, sem prejuízo da aplicação de sanções mais graves previstas na lei:
 
 a) A prática de actos ou operações de seguros, resseguros ou de gestão de fundos de pensões, por conta própria ou alheia, sem que para tal exista a necessária autorização;
 
@@ -15,3 +15,11 @@ e) Os actos de intencional gestão ruinosa, praticados pelos membros dos órgão
 f) A prática, pelos detentores de participações qualificadas, de actos que impeçam ou dificultem, de forma grave, uma gestão sã e prudente da entidade participada ou dos fundos de pensões por ela geridos;
 
 g) A utilização, pelas entidades gestoras dos fundos de pensões, dos bens dos fundos confiados à sua gestão, para despesas ou operações não legalmente autorizadas ou especialmente vedadas.
+
+h) O incumprimento dos deveres de informação para com os tomadores, segurados ou beneficiários de apólices de seguros, para com os associados, participantes ou beneficiários de planos de pensões, ou para com o público em geral;
+
+i) O incumprimento de deveres de informação, comunicação ou esclarecimento para com o Ministro das Finanças e para com o Instituto de Seguros de Portugal;
+
+j) O fornecimento de informações incompletas ou inexactas ao Instituto de Seguros de Portugal.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20

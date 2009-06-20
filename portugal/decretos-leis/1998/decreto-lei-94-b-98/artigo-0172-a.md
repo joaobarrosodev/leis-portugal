@@ -16,13 +16,15 @@ f) «Filial» a empresa prevista no n.º 4) do artigo 3.º, bem como qualquer em
 
 g) «Participação» os direitos no capital de outras empresas, materializados ou não por títulos, que, criando uma ligação duradoura com estas, se destinam a contribuir para a actividade da empresa, seja a titularidade, directa ou indirecta, de 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
-h) «Empresa participante» uma empresa mãe, uma empresa que detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho;
+h)'Empresa participante' uma empresa mãe, uma empresa que detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho;
 
-i) Empresa participada, uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho;
+i)'Empresa participada' uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho;
 
 j) «Sociedade gestora de participações no sector dos seguros» uma empresa mãe cuja actividade principal consista na aquisição e detenção de participações em empresas filiais, quando essas empresas sejam exclusiva ou principalmente empresas de seguros, empresas de resseguros ou empresas de seguros ou de resseguros de um país terceiro, sendo pelo menos uma destas filiais uma empresa de seguros ou uma empresa de resseguros e que não seja uma companhia financeira mista na acepção da alínea l) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho;
 
-l) «Sociedade gestora de participações mista de seguros» uma empresa mãe que não seja uma empresa de seguros, uma empresa de resseguros, uma empresa de seguros ou de resseguros de um país terceiro, uma sociedade gestora de participações no sector dos seguros ou uma companhia financeira mista na acepção da alínea l) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho, sendo pelo menos uma das suas filiais uma empresa de seguros ou uma empresa de resseguros.
+l) 'Empresa participada' uma empresa que seja uma filial, qualquer outra empresa na qual se detenha uma participação ou uma empresa ligada a outra empresa por uma relação tal como previsto nas subalíneas ii) e iii) da alínea j) do artigo 2.º do Decreto-Lei n.º 145/2006, de 31 de Julho.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2009-396962), em vigor a partir de 2009-01-06
 

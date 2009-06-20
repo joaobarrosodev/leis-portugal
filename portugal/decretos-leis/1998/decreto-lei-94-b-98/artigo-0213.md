@@ -1,6 +1,6 @@
 ###### Artigo 213.º — Contra-ordenações graves
 
-São puníveis com coima de 150000$00 a 10000000$00 ou de 300000$00 a 50000000$00, consoante seja aplicada a pessoa singular ou colectiva, as infracções adiante referidas:
+São puníveis com coima de (euro) 7500 a (euro) 300 000 ou de (euro) 15 000 a (euro) 1 500 000, consoante seja aplicada a pessoa singular ou colectiva, as infracções adiante referidas:
 
 a) O incumprimento, pelas entidades sujeitas à supervisão do Instituto de Seguros de Portugal, do dever de lhe comunicarem a composição dos órgãos de administração e de fiscalização, a designação dos mandatários gerais, as respectivas alterações e as modificações da estrutura accionista;
 
@@ -27,5 +27,7 @@ l) O incumprimento do dever de utilização de cláusulas ou apólices uniformes
 m) O incumprimento dos deveres que à entidade gestora de fundos de pensões incumbem, relativamente à extinção dos fundos que gere;
 
 n) A utilização de interpostas pessoas com a finalidade de atingir um resultado cuja obtenção directa implicaria a prática de contra-ordenação.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791), em vigor a partir de 2009-06-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 8-A/2002 - Diário da República n.º 9/2002, 2º Suplemento, Série I-A de 2002-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-a-2002-570505), em vigor a partir de 2002-01-21

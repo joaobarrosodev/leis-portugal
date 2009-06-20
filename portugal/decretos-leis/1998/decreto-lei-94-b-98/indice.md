@@ -478,6 +478,8 @@
 
 #### Secção I — Disposições gerais
 
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 132.º — Co-seguro](artigo-0132.md)
@@ -646,6 +648,8 @@
 
 ### Capítulo I — Ramos «Não Vida»
 
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 176.º — Dever de informação](artigo-0176.md)
@@ -658,6 +662,8 @@
 
 #### Secção I — Transparência
 
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 179.º — Dever de informação antes da celebração do contrato de seguro ou operação](artigo-0179.md)
@@ -667,6 +673,8 @@
 [Artigo 181.º — Informações suplementares](artigo-0181.md)
 
 #### Secção II — Direito de renúncia
+
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
@@ -678,6 +686,8 @@
 
 #### Secção III — Seguros e operações do ramo «Vida» em moeda estrangeira
 
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
+
 > Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 72/2008 - Diário da República n.º 75/2008, Série I de 2008-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2008-249804), em vigor a partir de 2009-01-01
 
 [Artigo 185.º — Objecto](artigo-0185.md)
@@ -687,6 +697,8 @@
 [Artigo 187.º — Princípio da congruência](artigo-0187.md)
 
 ### Capítulo III — Lei aplicável ao contrato
+
+> Revogado pelo/a [Declaração de Rectificação n.º 17/2009 - Diário da República n.º 43/2009, Série I de 2009-03-03](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/17-2009-604670), em vigor a partir de 2009-01-06
 
 [Artigo 188.º — Tomador do seguro residente](artigo-0188.md)
 
@@ -762,6 +774,8 @@
 
 [Artigo 214.º — Contra-ordenações muito graves](artigo-0214.md)
 
+[Artigo 214.º-A — Agravamento da coima](artigo-0214-a.md)
+
 [Artigo 215.º — Punibilidade da negligência e da tentativa](artigo-0215.md)
 
 [Artigo 216.º — Sanções acessórias](artigo-0216.md)
@@ -793,6 +807,10 @@
 [Artigo 228.º — Exequibilidade da decisão](artigo-0228.md)
 
 [Artigo 229.º — Comunicação das sanções](artigo-0229.md)
+
+[Artigo 229.º-A — Processo sumaríssimo](artigo-0229-a.md)
+
+[Artigo 229.º-B — Divulgação da decisão](artigo-0229-b.md)
 
 #### Secção IV — Impugnação judicial
 
