@@ -32,6 +32,8 @@
 
 [Artigo 15.º — Norma revogatória](artigo-0015.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 [Artigo 1.º — Empresa](anexo/artigo-0001.md)

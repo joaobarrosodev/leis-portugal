@@ -27,3 +27,9 @@ d) Dados relativos às empresas, investidores e outras entidades relacionadas di
 3 - A estimativa efectuada nos termos do número anterior deve ser confirmada ou alterada com a introdução no formulário electrónico dos valores definitivos, 20 dias úteis após o prazo legalmente previsto para o encerramento das contas do exercício.
 
 4 - No caso das empresas que se encontrem legalmente obrigadas a elaborar contas consolidadas são considerados os dados que resultam da consolidação.
+
+5 - No caso de uma empresa verificar, na data de encerramento das respectivas contas, que ficou aquém ou que superou, pela primeira vez e numa base anual, o limiar de efectivos ou os limiares financeiros previstos para a sua categoria, e desde que, com base numa estimativa de boa fé, preveja que, no exercício seguinte, se vai verificar situação idêntica, pode essa empresa apresentar uma declaração com vista à determinação imediata da aquisição ou da perda da qualidade de micro, pequena ou média empresa.
+
+6 - Nas situações previstas no número anterior é aplicável o disposto no n.º 3.
+
+> Alterado pelo/a [Decreto-Lei n.º 143/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2009-494548), em vigor a partir de 2009-06-21

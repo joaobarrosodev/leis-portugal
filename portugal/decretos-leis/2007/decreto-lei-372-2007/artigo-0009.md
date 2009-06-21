@@ -14,10 +14,16 @@ d) Declaração, por sentença judicial, de empresa insolvente ou julgada respon
 
 e) Verificação de alterações nas empresas certificadas, nomeadamente as previstas no artigo 13.º deste decreto-lei, caso as mesmas não sejam comunicadas à entidade certificadora, no prazo de 30 dias úteis.
 
+f) Verificação da não introdução dos valores definitivos no prazo previsto, ou total discrepância entre os valores introduzidos e os valores definitivos, em caso de certificação efectuada com recurso a estimativas;
+
+g) Ausência de resposta do interessado, no prazo de 30 dias úteis, ao pedido de informações complementares realizado pela entidade certificadora;
+
+h) Ausência de resposta do interessado, no prazo de 30 dias úteis, às questões colocadas pela entidade certificadora na sequência de averiguação ou de inquirição.
+
 3 - A revogação da certificação compete à entidade certificadora, em decisão fundamentada que é notificada, por via electrónica, à empresa requerente e a todas as entidades que procederam à consulta daquele registo, no prazo de oito dias úteis.
 
 4 - A revogação da certificação é inscrita no registo a que se refere o n.º 1 do artigo 10.º
 
-5 - A revogação da certificação, pelo motivo referido na alínea a) do n.º 1, determina a impossibilidade, pelo período de um ano, da empresa requerente obter nova certificação nos termos do presente decreto-lei.
+5 - A revogação da certificação pelo motivo referido na alínea a) do n.º 2 determina a impossibilidade, pelo período de um ano, de a empresa requerente obter nova certificação nos termos do presente decreto-lei.
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 13/2020 - Diário da República n.º 69/2020, Série I de 2020-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2020-131193418) Os n.ºs 5 a 9 do artigo 9.º são revogados pelo Decreto-Lei n.º 13/2020, de 7 de abril, com entrada em vigor no dia 8 de abril de 2020.
+> Alterado pelo/a [Decreto-Lei n.º 143/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2009-494548), em vigor a partir de 2009-06-21
