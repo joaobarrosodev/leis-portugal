@@ -30,11 +30,9 @@ António Bastos Teixeira.
 
 Representante da Autoridade Florestal Nacional:
 
-Luís Corte Real.
+Julieta Manuela Ribeiro Sampaio Calçada Duarte.
 
-Representante do Instituto da Conservação da Natureza:
-
-Cristina Maria Faria Alves da Costa.
+> Alterado pelo/a [Portaria n.º 638/2009](https://diariodarepublica.pt/dr/detalhe/portaria/638-2009-3594945), publicado em 2009-06-24.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
