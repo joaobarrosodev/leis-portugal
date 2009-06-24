@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-06-17 | Regulamento (CE) n. o 491/2009 do Conselho, de 25 de Maio de 2009 |
+| 2009-06-24 | leis-portugal (ato por identificar) |
