@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Transferência de quotas](artigo-0002.md)
 
-[Artigo 3.º — Gestão da quota individual](artigo-0003.md)
+[Artigo 3.º — Gestão das capturas](artigo-0003.md)
 
 [Artigo 4.º — Esforço de pesca](artigo-0004.md)
 
@@ -19,3 +19,5 @@
 [Artigo 8.º — Disposições finais](artigo-0008.md)
 
 [Artigo 9.º — Norma revogatória](artigo-0009.md)
+
+[Assinatura](assinatura.md)

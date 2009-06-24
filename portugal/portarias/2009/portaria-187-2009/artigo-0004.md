@@ -16,8 +16,12 @@ b) Manter a bordo um plano de pesca onde conste, numa base diária, a arte ou ar
 
 6 - Com base na comunicação referida no número anterior, podem ser apresentados à DGPA, para apreciação e validação, novos planos de pesca para o período de gestão remanescente, até 30 dias seguidos após a data de expedição da comunicação da DGPA.
 
-7 - É obrigatória a comunicação à DGPA, com uma antecedência mínima de vinte e quatro horas, por telecópia ou correio electrónico, através dos endereços indicados para o efeito no sítio da DGPA, das alterações na execução do plano de pesca validado, que diga respeito à operação das embarcações com artes regulamentadas, sempre que a mesma seja determinada por situações de trânsito entre portos, atravessamento da área regulamentada ou utilização de artes não regulamentadas.
+7 - Sem prejuízo do disposto no número seguinte, é obrigatória a comunicação prévia à DGPA, por telecópia ou correio electrónico, através dos endereços indicados para o efeito no sítio da DGPA, das alterações na execução do plano de pesca validado, que diga respeito à operação das embarcações com artes regulamentadas, sempre que a mesma seja determinada por situações de trânsito entre portos, atravessamento da área regulamentada ou utilização de artes não regulamentadas.
 
 8 - Tratando-se de embarcações licenciadas para mais do que uma arte regulamentada, ou, independentemente do seu número, para artes regulamentadas e não regulamentadas, a comunicação prévia a que se refere o número anterior tem de ser feita com uma antecedência mínima de vinte e quatro horas.
 
-9 - A cedência de dias de pesca, nas condições previstas na regulamentação comunitária aplicável, fica sujeita a autorização prévia da DGPA, sendo limitada a 75 % dos dias atribuídos em cada período de gestão à embarcação cedente, não sendo permitida qualquer cedência nos últimos 15 dias úteis que antecedem a data de termo do plano de pesca ou da data comunicada nos termos do n.º 5 do presente artigo.
+9 - A transferência de dias de pesca, nas condições previstas na regulamentação comunitária aplicável, fica sujeita a autorização prévia da DGPA, a qual tem de ser solicitada com uma antecedência mínima de 15 dias relativamente à data pretendida, sendo objecto de decisão no prazo de 10 dias.
+
+10 - Em caso de não licenciamento de uma embarcação num determinado ano, ou em caso de retirada definitiva da frota de pesca de embarcação incluída na lista referida no n.º 2 do artigo 1.º, o esforço de pesca que ficar disponível é objecto de redistribuição, por despacho do director-geral das Pescas e Aquicultura, pelas restantes embarcações do mesmo segmento a que pertence a embarcação não licenciada ou retirada definitivamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 678-A/2009 - Diário da República n.º 119/2009, 1º Suplemento, Série I de 2009-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/678-a-2009-629987), em vigor a partir de 2009-06-24
