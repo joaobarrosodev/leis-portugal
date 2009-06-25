@@ -8,6 +8,6 @@ b) Das matérias-primas e acessórias cuja utilização seja susceptível de pro
 
 c) Das fontes de emissões de gases referidas no anexo I existentes na instalação; e
 
-d) Das medidas previstas para monitorizar e comunicar informações sobre emissões de acordo com as orientações adoptadas em conformidade com o artigo 14.o
+d) Das medidas previstas para a vigilância e comunicação de emissões nos termos do regulamento referido no artigo 14.º.
 
 Os pedidos de títulos devem também incluir um resumo não técnico dos elementos mencionados no primeiro parágrafo.

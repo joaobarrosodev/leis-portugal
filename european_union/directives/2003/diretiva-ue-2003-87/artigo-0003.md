@@ -6,7 +6,7 @@ a) «Licença de emissão», a licença de emitir uma tonelada de equivalente di
 
 b) «Emissão», a libertação de gases com efeito de estufa na atmosfera a partir de fontes existentes numa instalação ou a libertação, a partir de uma aeronave que realize uma das actividades de aviação enumeradas no Anexo I, dos gases especificados em relação a essa actividade;
 
-c) «Gases com efeito de estufa», os gases enumerados no anexo II;
+c) «Gases com efeito de estufa», os gases enumerados no anexo II e outros constituintes gasosos da atmosfera, tanto naturais como antropogénicos, que absorvem e reemitem radiação infravermelha;
 
 d) «Título de emissão de gases com efeito de estufa», o título emitido de acordo com o disposto nos artigos 5.º e 6.º;
 
@@ -16,7 +16,13 @@ f) «Operador», qualquer pessoa que explore ou controle uma instalação ou, ca
 
 g) «Pessoa», qualquer pessoa singular ou colectiva;
 
-h) «Novo operador», qualquer instalação que desenvolva uma ou mais actividades assinaladas no anexo I, que tenha obtido um título ou uma actualização do título de emissão de gases com efeito de estufa, em virtude de uma alteração na natureza ou funcionamento ou de uma extensão da instalação, no seguimento da notificação à Comissão do plano nacional de atribuição;
+h) «Novo operador»,
+
+— qualquer instalação que desenvolva uma ou mais das actividades indicadas no anexo I e que tenha obtido um título de emissão de gases com efeito de estufa pela primeira vez após 30 de Junho de 2011,
+
+— qualquer instalação que desenvolva uma actividade contemplada pela primeira vez no regime comunitário, nos termos dos n.^os^ 1 ou 2 do artigo 24.º, ou
+
+— qualquer instalação que desenvolva uma ou mais das actividades indicadas no anexo I ou uma actividade contemplada no regime comunitário nos termos dos n.^os^ 1 ou 2 do artigo 24.º, e que tenha sido objecto de extensão significativa após 30 de Junho de 2011, apenas no que se refere a essa extensão;
 
 i) «Público», uma ou mais pessoas e, em conformidade com a legislação ou práticas nacionais, associações, organizações ou grupos de pessoas;
 
@@ -38,4 +44,8 @@ q) «Estado-Membro responsável», o Estado-Membro encarregado da aplicação do
 
 r) «Emissões atribuídas à aviação», as emissões de todos os voos abrangidos pelas actividades de aviação enumeradas no Anexo I com partida de um aeródromo situado no território de um Estado-Membro e de todos os voos com chegada a um aeródromo situado no território de um Estado-Membro provenientes de um país terceiro;
 
-s) «Emissões históricas da aviação», a média das emissões anuais, em 2004, 2005 e 2006, das aeronaves que realizam uma das actividades de aviação enumeradas no Anexo I.
+s) «Emissões históricas da aviação», a média das emissões anuais, em 2004, 2005 e 2006, das aeronaves que realizam uma das actividades de aviação enumeradas no Anexo I;
+
+t) «Combustão», qualquer oxidação de combustíveis, independentemente da forma de utilização da energia térmica, eléctrica ou mecânica produzida por esse processo e quaisquer outras actividades directamente associadas, incluindo a depuração de efluentes gasosos;
+
+u) «Produtor de electricidade», uma instalação que, a partir de 1 de Janeiro de 2005, produza electricidade para venda a terceiros e na qual não seja desenvolvida qualquer actividade enumerada no anexo I para além da «combustão de combustíveis».

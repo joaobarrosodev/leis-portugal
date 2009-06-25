@@ -1,15 +1,23 @@
-###### Artigo 27.º — Exclusão temporária de determinadas instalações
+###### Artigo 27.º — Exclusão de pequenas instalações sujeitas a medidas equivalentes
 
-1. Os Estados-Membros podem requerer à Comissão que algumas instalações e actividades sejam temporariamente excluídas até 31 de Dezembro de 2007 do regime comunitário. Quaisquer requerimentos neste sentido devem indicar cada uma das instalações em causa e ser publicados.
+1. Após consulta do operador, os Estados-Membros podem excluir do regime comunitário instalações que tenham comunicado à autoridade competente emissões inferiores a 25 000 toneladas de equivalente dióxido de carbono e, se realizarem actividades de combustão, que tenham uma potência térmica de combustão inferior a 35 MW, excepto as emissões de biomassa, em cada um dos 3 anos anteriores à notificação referida na alínea a), e que estejam sujeitas a medidas que permitam uma contribuição equivalente para as reduções de emissões, caso o Estado-Membro interessado cumpra as seguintes condições:
 
-2. Se, depois de analisar as observações eventualmente feitas pelo público sobre esse requerimento, a Comissão decidir, nos termos do n.o 2 do artigo 23.o, que as instalações em questão:
+a) Notificar a Comissão de cada uma dessas instalações, especificando as medidas equivalentes aplicáveis a essa instalação e que permitirão uma contribuição equivalente para a redução de emissões, antes do termo do prazo para a transmissão da lista referida no n.º 1 do artigo 11.º e, no máximo, até que essa lista seja apresentada à Comissão;
 
-a) Em resultado das políticas nacionais, devem limitar as suas emissões na mesma medida em que o fariam se estivessem sujeitas ao disposto na presente directiva;
+b) Confirmar que estão em vigor disposições de vigilância destinadas a avaliar se as emissões de uma dada instalação são iguais ou superiores a 25 000 toneladas de equivalente dióxido de carbono, excepto as emissões de biomassa, em qualquer ano civil. Os Estados-Membros podem autorizar medidas simplificadas de vigilância, comunicação de informações e verificação em relação às instalações cuja média anual de emissões verificadas entre 2008 e 2010 seja inferior a 5 000 toneladas por ano, nos termos do artigo 14.º;
 
-b) Ficarão sujeitas a requisitos de monitorização, comunicação de informações e verificação equivalentes aos previstos nos termos dos artigos 14.o e 15.o e
+c) Confirmar que, no caso de as emissões de uma dada instalação serem iguais ou superiores a 25 000 toneladas de equivalente dióxido de carbono, excepto as emissões de biomassa, em qualquer ano civil, ou no caso de as medidas aplicáveis a essa instalação que permitirão uma contribuição equivalente para a redução de emissões já não estarem em vigor, a instalação será reintroduzida no regime comunitário;
 
-c) Ficarão sujeitas a sanções pelo menos equivalentes às referidas nos n.os 1 e 4 do artigo 16.o em caso de incumprimento dos requisitos nacionais,
+d) Publicar a informação referida nas alíneas a), b) e c) para comentário público.
 
-tomará providências para a exclusão temporária das instalações do regime comunitário.
+Os hospitais podem igualmente ser excluídos caso aprovem medidas equivalentes.
 
-Devem ser tomadas disposições para assegurar que não haja qualquer distorção do mercado interno.
+2. Se, decorrido o prazo de três meses a contar da data de notificação para comentário público, a Comissão não apresentar objecções num prazo suplementar de seis meses, a exclusão é considerada aprovada.
+
+Na sequência da devolução de licenças de emissão relativas ao período em que a instalação está inserida no regime comunitário, a instalação deve ser excluída e o Estado-Membro não pode conceder novas licenças de emissão a título gratuito para essa instalação ao abrigo do artigo 10.º-A.
+
+3. Caso uma instalação seja reintroduzida no regime comunitário nos termos da alínea c) do n.º 1, quaisquer licenças de emissão ao abrigo do artigo 10.º-A devem ser atribuídas a partir do ano da reintrodução. As licenças de emissão atribuídas a estas instalações são deduzidas da quantidade destinada a venda em leilão, nos termos do n.º 2 do artigo 10.º, pelo Estado-Membro em que essa instalação se situa.
+
+A instalação em causa permanece no regime comunitário durante o restante período de comércio de licenças de emissão.
+
+4. Em relação às instalações não incluídas no regime comunitário durante o período de 2008 a 2012, podem ser aplicados requisitos simplificados de vigilância, comunicação de informações e verificação para a determinação das emissões nos três anos anteriores à notificação referida na alínea a) do n.º 1.
