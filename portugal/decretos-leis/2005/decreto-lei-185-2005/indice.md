@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Condições especiais de administração](artigo-0006.md)
 
+[Artigo 6.º-A — Condições específicas de administração](artigo-0006-a.md)
+
 [Artigo 7.º — Condições gerais e restrições à autorização de medicamentos veterinários](artigo-0007.md)
 
 [Artigo 8.º — Responsabilidade dos detentores dos animais](artigo-0008.md)

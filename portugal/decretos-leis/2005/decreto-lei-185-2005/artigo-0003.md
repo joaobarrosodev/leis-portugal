@@ -52,10 +52,12 @@ aa) «Substâncias ou produtos não autorizados» as substâncias ou produtos cu
 
 bb) «Tratamento ilegal» a utilização de substâncias, medicamentos, medicamentos veterinários ou outros produtos veterinários não autorizados ou a utilização de substâncias, medicamentos, medicamentos veterinários ou outros produtos autorizados pela legislação comunitária para outros fins ou em condições que não as previstas na legislação nacional;
 
-cc) «Tratamento terapêutico» a administração, a título individual, a um animal de exploração de um medicamento veterinário legalmente autorizado que contenha na sua composição substâncias de efeito hormonal autorizadas com o objectivo de tratar uma perturbação da fertilidade verificada após exame desse animal por um médico veterinário, incluindo a interrupção de uma gestação não desejada e, no que se refere aos beta-agonistas, tendo em vista a indução da tocólise nas vacas parturientes em tratamento parenteral único, bem como o tratamento das perturbações respiratórias e a indução da tocólise nos equídeos criados para fins diferentes dos da produção de carne;
+cc) 'Tratamento terapêutico' a administração, em cumprimento do artigo 6.º-A do presente decreto-lei, a título individual, a um animal de exploração, de uma das substâncias autorizadas, tendo em vista o tratamento de um problema de fecundidade detectado durante um exame desse animal efectuado por um médico veterinário, incluindo a interrupção de uma gestação não desejada e, no que se refere aos beta agonistas, tendo em vista a indução da tocólise nas vacas parturientes, bem como o tratamento das perturbações respiratórias, da doença do navicular e da laminite e da indução da tocólise nos equídeos;
 
 dd) «Tratamento zootécnico» a administração:
 
 i) A título individual, a um animal de exploração, de um medicamento veterinário legalmente autorizado contendo na sua composição uma das substâncias de efeito hormonal autorizadas, tendo em vista a sincronização do ciclo éstrico e a preparação das dadoras e das receptoras para a implantação de embriões, efectuado por um médico veterinário ou sob a sua responsabilidade, após exame do animal;
 
 ii) A um grupo de animais de aquicultura reprodutores, tendo em vista a sua inversão sexual, por prescrição de um médico veterinário e sob a sua responsabilidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 146/2009 - Diário da República n.º 120/2009, Série I de 2009-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2009-491973), em vigor a partir de 2009-06-25
