@@ -1,4 +1,4 @@
-> 2006L0012 — PT — 12.12.2008 — 001.001
+> 2006L0012 — PT — 25.06.2009 — 002.001
 
 > Este documento constitui um instrumento de documentação e não vincula as instituições
 
