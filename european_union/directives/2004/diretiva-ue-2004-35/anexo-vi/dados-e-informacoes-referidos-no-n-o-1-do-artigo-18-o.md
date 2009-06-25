@@ -4,7 +4,7 @@ Os relatórios referidos no n.º 1 do artigo 18.º devem incluir uma lista de si
 
 1. Tipo de dano ambiental, data da ocorrência e/ou da descoberta do dano e data em que foi iniciado o processo nos termos da presente directiva;
 
-2. Código de classificação de actividades da pessoa ou pessoas colectivas responsáveis ([^27^](http://publications.europa.eu/resource/cellar/649f3b4b-6a26-4479-b7ad-795fd7a64149.0018.03/DOC_1#E0027)).
+2. Código de classificação de actividades da pessoa ou pessoas colectivas responsáveis ([^28^](http://publications.europa.eu/resource/cellar/ef49b4c4-c104-47bb-8129-bd5d5377cbbf.0018.03/DOC_1#E0028)).
 
 3. Eventual impugnação judicial pelas partes responsáveis ou pelas entidades qualificadas. (Especificar a identidade dos demandantes e o resultado do processo);
 
@@ -25,3 +25,5 @@ Os Estados-Membros podem incluir nos seus relatórios outros dados e informaçõ
 2. Resultados das acções de promoção e aplicação dos instrumentos de garantia financeira utilizados em conformidade com a presente directiva.
 
 3. Uma avaliação dos custos administrativos adicionais incorridos anualmente pela administração pública em resultado do estabelecimento e funcionamento das estruturas administrativas necessárias à aplicação e execução da presente directiva.
+
+---

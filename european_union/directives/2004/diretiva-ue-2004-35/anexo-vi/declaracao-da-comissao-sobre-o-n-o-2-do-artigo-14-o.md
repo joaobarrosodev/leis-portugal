@@ -1,5 +1,0 @@
-## Declaração da Comissão sobre o n.º 2 do artigo 14.º — Directiva relativa à responsabilidade ambiental
-
-A Comissão toma nota do n.º 2 do artigo 14.º. Em conformidade com esta disposição, a Comissão apresentará, seis anos após a entrada em vigor da directiva, um relatório sobre a disponibilidade a custos razoáveis e sobre as condições dos seguros e outros tipos de garantia financeira, entre outros aspectos. O relatório terá, nomeadamente, em conta o desenvolvimento pelas forças de mercado de produtos de garantia financeira adequados em relação aos aspectos referidos. Terá igualmente em conta uma abordagem gradual em função do tipo de dano e da natureza do risco. Com base no relatório, a Comissão apresentará, se for caso disso, propostas assim que possível. A Comissão efectuará uma avaliação de impacto, abrangendo os aspectos económicos, sociais e ambientais, em conformidade com as regras aplicadas na matéria e, nomeadamente, o acordo interinstitucional «Legislar melhor» e a respectiva Comunicação sobre a avaliação de impacto [COM(2002) 276 final].
-
----
