@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-01-29 | Directiva 2008/1/CE do Parlamento Europeu e do Conselho, de 15 de Janeiro de 2008 |
+| 2009-06-25 | DIRECTIVA 2009/31/CE |
