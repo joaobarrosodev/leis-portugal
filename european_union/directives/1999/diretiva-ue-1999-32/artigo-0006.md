@@ -12,7 +12,7 @@ Utilizar-se-á, da forma apropriada, cada um dos processos seguintes de amostrag
 
 — vistoria do diário de bordo e das guias de entrega de combustível.
 
-A amostragem iniciar-se-á na data de entrada em vigor do limite para o teor de enxofre máximo do combustível em causa. A amostragem deve ser realizada com a frequência necessária, em quantidade suficiente e de modo a que as amostras sejam representativas do combustível analisado e do combustível utilizado pelos navios nas zonas marítimas, nos portos e nas vias navegáveis interiores pertinentes.
+A amostragem inicia-se na data de entrada em vigor do limite para o teor de enxofre máximo do combustível em causa. A amostragem deve ser realizada com a frequência necessária, em quantidade suficiente e de modo a que as amostras sejam representativas do combustível analisado e do combustível utilizado pelos navios nas zonas marítimas e nos portos pertinentes.
 
 Os Estados-Membros tomarão também medidas razoáveis, da forma apropriada, para controlar o teor de enxofre dos combustíveis navais a que não se apliquem os artigos 4.ºA e 4.ºB.
 

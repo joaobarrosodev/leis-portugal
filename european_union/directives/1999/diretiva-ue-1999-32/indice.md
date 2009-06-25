@@ -40,28 +40,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0001)) JO C 190 de 21.6.1997, p. 9 e
+> ([^1^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0001)) JO C 190 de 21.6.1997, p. 9 e
 
 > JO C 259 de 18.8.1998, p. 5
 
-> ([^2^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0002)) JO C 355 de 21.11.1997, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0002)) JO C 355 de 21.11.1997, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Maio de 1998 (JO C 167 de 1.6.1998, p. 111), posição comum do Conselho de 6 de Outubro de 1998 (JO C 364 de 25.11.1998, p. 20) e decisão do Parlamento Europeu de 9 de Fevereiro de 1999.
+> ([^3^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Maio de 1998 (JO C 167 de 1.6.1998, p. 111), posição comum do Conselho de 6 de Outubro de 1998 (JO C 364 de 25.11.1998, p. 20) e decisão do Parlamento Europeu de 9 de Fevereiro de 1999.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0004)) JO C 138 de 17.5.1993, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0004)) JO C 138 de 17.5.1993, p. 5.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0005)) JO L 74 de 27.3.1993, p. 81.
+> ([^5^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0005)) JO L 74 de 27.3.1993, p. 81.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0006)) JO L 109 de 26.4.1983. p. 8. Directiva com a última redacção que lhe foi dada pela Decisão 96/139/CE da Comissão (JO L 32 de 10.2.1996, p. 31).
+> ([^6^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0006)) JO L 109 de 26.4.1983. p. 8. Directiva com a última redacção que lhe foi dada pela Decisão 96/139/CE da Comissão (JO L 32 de 10.2.1996, p. 31).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0007)) JO L 336 de 7.12.1988, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/66/CEE (JO L 337 de 24.12.1991, p. 83).
+> ([^7^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0007)) JO L 336 de 7.12.1988, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 94/66/CEE (JO L 337 de 24.12.1991, p. 83).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0008)) JO L 26 de 1.2.1999, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0008)) JO L 26 de 1.2.1999, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0009)) JO L 350 de 28.12.1998, p. 58.
+> ([^9^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0009)) JO L 350 de 28.12.1998, p. 58.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0010)) JO L 301 de 28.10.1982, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^10^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0010)) JO L 59 de 27.2.1998, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0011)) JO L 309 de 27.11.2001, p. 1. Directiva alterada pelo Acto de Adesão de 2003.
+> ([^11^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0011)) JO L 164 de 30.6.1994, p. 15.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#src.E0012)) JO L 324 de 29.11.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 415/2004 da Comissão (JO L 68 de 6.3.2004, p. 10).
+> ([^12^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0013)) JO L 309 de 27.11.2001, p. 1. Directiva alterada pelo Acto de Adesão de 2003.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#src.E0014)) JO L 324 de 29.11.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 415/2004 da Comissão (JO L 68 de 6.3.2004, p. 10).

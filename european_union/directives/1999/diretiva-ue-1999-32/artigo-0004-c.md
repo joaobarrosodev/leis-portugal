@@ -18,7 +18,7 @@ Experimentação e utilização de novas tecnologias de redução de emissões
 
 — os resultados completos serem fornecidos à Comissão, e tornados públicos, no prazo de seis meses a contar do termo das experiências.
 
-2. As tecnologias de redução de emissões para navios que arvorem pavilhão de um Estado-Membro serão aprovadas nos termos do n.º 2 do artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^12^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#E0012)), tendo em conta:
+2. As tecnologias de redução de emissões para navios que arvorem pavilhão de um Estado-Membro serão aprovadas nos termos do n.º 2 do artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho, de 5 de Novembro de 2002, que estabelece um Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS) ([^13^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#E0014)), tendo em conta:
 
 — as orientações a estabelecer pela OMI,
 

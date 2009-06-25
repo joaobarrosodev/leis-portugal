@@ -14,7 +14,7 @@ Para efeitos da presente directiva, entende-se por:
 
 — qualquer combustível líquido derivado do petróleo, com exclusão dos combustíveis navais, do qual menos de 65% em volume (incluindo perdas) destile a 250ºC e pelo menos 85% em volume (incluindo perdas) destile a 350ºC pelo método ASTM D86.
 
-3. Combustível naval, qualquer combustível líquido derivado do petróleo destinado a utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217.
+3. Combustível naval, qualquer combustível líquido derivado do petróleo destinado a utilização ou utilizado a bordo de um navio, incluindo os combustíveis definidos na norma ISO 8217. Inclui qualquer combustível liquido derivado do petróleo utilizado a bordo de embarcações de navegação interior ou de recreio, definidas na Directiva 97/68/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1997, relativa à aproximação das legislações dos Estados-Membros respeitantes a medidas contra a emissão de poluentes gasosos e de partículas pelos motores de combustão interna a instalar em máquinas móveis não rodoviárias ([^10^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#E0010)), e na Directiva 94/25/CE do Parlamento Europeu e do Conselho, de 16 de Junho de 1994, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes às embarcações de recreio ([^11^](http://publications.europa.eu/resource/cellar/106fbf32-77ed-40bf-8c9b-5a8fe393c133.0018.03/DOC_1#E0011)), quando no mar.
 
 3*A*. Óleo diesel naval, qualquer combustível naval cuja viscosidade ou densidade se situem nos intervalos definidos para as categorias DMB e DMC na tabela I da ISO 8217.
 
@@ -41,12 +41,6 @@ ii) com uma regularidade ou frequência claramente equiparáveis a um horário.
 3*H*. Navio de guerra, qualquer navio pertencente às forças armadas de um Estado, que ostente os sinais exteriores próprios de navios de guerra da sua nacionalidade, sob o comando de um oficial devidamente designado pelo Estado cujo nome figure na correspondente lista de oficiais ou seu equivalente e cuja tripulação esteja submetida às regras da disciplina militar.
 
 3*I*. Navio atracado, um navio amarrado com segurança ou atracado num porto comunitário em operações de carga ou descarga e em estada (*hotelling*), inclusivamente quando não está a efectuar operações de carga.
-
-3*J*. Navio de navegação interior, um navio particularmente destinado a utilização numa via navegável interior definida na Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([^10^](http://publications.europa.eu/resource/cellar/29ee2f23-9b0a-44d6-83af-a0701d5dc815.0018.03/DOC_1#E0010)), incluindo qualquer navio:
-
-i) detentor de um certificado comunitário para embarcações de navegação interior, conforme definido na Directiva 82/714/CEE,
-
-ii) detentor de um certificado emitido nos termos do artigo 22.º da Convenção revista para a navegação do Reno.
 
 3*K*. Colocação no mercado, o fornecimento ou disponibilização a terceiros, a título oneroso ou gratuito, em qualquer ponto da jurisdição dos Estados-Membros, de combustíveis navais para efeitos de combustão a bordo. Exclui o fornecimento ou disponibilização de combustíveis navais para efeitos de exportação em tanques de carga de navios.
 
