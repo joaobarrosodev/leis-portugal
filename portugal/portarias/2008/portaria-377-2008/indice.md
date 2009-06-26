@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Compensações devidas por danos morais complementares](anexo-i/anexo.md)
 
 [Anexo II — Compensações devidas em caso de morte e a título de danos morais aos herdeiros](anexo-ii/anexo.md)
