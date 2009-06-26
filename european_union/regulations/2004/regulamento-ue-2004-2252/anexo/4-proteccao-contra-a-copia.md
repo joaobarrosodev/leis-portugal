@@ -1,0 +1,9 @@
+### 4. Protecção contra a cópia
+
+Na página de dados pessoais serão utilizadas marcas opticamente variáveis (MOV) ou dispositivos equivalente que proporcionem o mesmo grau de identificação e de segurança que o actualmente utilizado para o modelo-tipo de visto e que poderão revestir a forma de estruturas difractivas que variam consoante o ângulo de visão (MIDOV), integradas no laminado a quente ou num laminado equivalente (o mais fino possível) ou aplicadas como película MOV ou, no caso de autocolantes ou de uma página interior não laminada, sob a forma de MOV metalizada ou parcialmente desmetalizada (impressa a talhe-doce), ou outros dispositivos equivalentes.
+
+As marcas opticamente variáveis (MOV) devem ser integradas no documento enquanto elemento de uma estrutura em camadas destinada a oferecer uma protecção eficaz contra a contrafacção e a falsificação. Nos documentos em papel, deverão ser integradas numa superfície tão extensa quanto possível enquanto elemento do laminado a quente ou de um laminado equivalente (o mais fino possível) ou aplicadas como cobertura de protecção, tal com descrito no ponto 5. Nos documentos feitos de material sintético, as marcas opticamente variáveis devem ser integradas no cartão cobrindo a maior superfície possível.
+
+Se a personalização dos cartões sintéticos se fizer por meio de gravação *laser* e se se incorporar uma marca opticamente variável gravada a *laser*, será aplicada a MOV difractiva, pelo menos sob a forma de uma MIDOV posicionada, metalizada ou transparente, a fim de obter uma maior protecção contra a reprodução.
+
+Se houver uma página com dados pessoais feita de material sintético com a parte central de papel, a MOV difractiva será aplicada pelo menos sob a forma de uma MIDOV posicionada, metalizada ou transparente, a fim de obter uma maior protecção contra a reprodução.

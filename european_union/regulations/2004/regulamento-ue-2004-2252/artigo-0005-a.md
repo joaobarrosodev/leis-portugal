@@ -1,0 +1,3 @@
+###### Artigo 5.ºA
+
+A Comissão apresenta ao Parlamento Europeu e ao Conselho, até 26 de Junho de 2012, um relatório baseado num vasto estudo aprofundado, realizado por uma autoridade independente e supervisionado pela Comissão, que analise, nomeadamente mediante uma avaliação da precisão dos sistemas em uso, a fiabilidade e a viabilidade técnica da utilização de impressões digitais de crianças com idade inferior a 12 anos para efeitos de identificação e verificação, e inclua um estudo comparativo das taxas de rejeição injustificadas em cada Estado-Membro e, com base nos resultados deste estudo, uma análise da necessidade de regras comuns para o processo de comparação. O relatório deve ser acompanhado, se necessário, de propostas de adaptação do presente regulamento.

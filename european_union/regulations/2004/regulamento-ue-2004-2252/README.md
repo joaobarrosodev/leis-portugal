@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-12-29 | Regulamento (CE) n.° 2252/2004 do Conselho, de 13 de Dezembro de 2004 |
+| 2009-06-26 | REGULAMENTO (CE) N. o 444/2009 |
