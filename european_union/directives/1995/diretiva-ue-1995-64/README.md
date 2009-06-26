@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-12-30 | Directiva 95/64/CE do Conselho de 8 de Dezembro de 1995 |
 | 2004-01-01 | DECISÃO DA COMISSÃO de 13 de Maio de 1998 e mais 3 atos |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1304/2007 |
+| 2009-06-26 | leis-portugal (ato por identificar) |
