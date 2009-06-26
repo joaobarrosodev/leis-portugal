@@ -8,7 +8,7 @@
 
 4 - O limite referido no n.º 1 é elevado para 35% no caso de valores mobiliários e instrumentos do mercado monetário emitidos ou garantidos por um Estado membro da União Europeia, pelas suas autoridades locais ou regionais, por um terceiro Estado ou por instituições internacionais de carácter público a que pertençam um ou mais Estados membros da União Europeia.
 
-5 - O limite referido no n.º 1 é elevado para 25% no caso de obrigações hipotecárias emitidas por uma instituição de crédito sedeada num Estado membro da União Europeia, podendo o investimento neste tipo de activos atingir o máximo de 80% do valor líquido global do OICVM, desde que essa possibilidade esteja expressamente prevista nos documentos constitutivos.
+5 - Os limites referidos nos n.os 1 e 2 são, respectivamente, elevados para 25 % e 80 %, no caso de obrigações, nomeadamente hipotecárias, emitidas por uma instituição de crédito sedeada num Estado membro da União Europeia, desde que essa possibilidade esteja expressamente prevista nos documentos constitutivos.
 
 6 - Das condições de emissão das obrigações referidas no número anterior tem de resultar, nomeadamente, que o valor por elas representado está garantido por activos que cubram completamente, até ao vencimento das obrigações, os compromissos daí decorrentes e que sejam afectados por privilégio ao reembolso do capital e ao pagamento dos juros devidos em caso de incumprimento do emitente.
 
@@ -27,3 +27,5 @@
 13 - As sociedades incluídas no mesmo grupo para efeitos de consolidação de contas, na acepção da Directiva n.º <a href="eurlex.asp?ano=1983&id=383L0349" title="Link para Directiva da Comunidade Europeia">83/349/CEE</a>, do Conselho, de 13 de Junho, ou em conformidade com regras contabilísticas internacionalmente reconhecidas, são consideradas como uma única entidade para efeitos de cálculo dos limites previstos no presente artigo.
 
 14 - Para efeitos do cálculo dos limites previstos no presente artigo consideram-se os activos subjacentes aos instrumentos financeiros derivados em que o OICVM invista.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26

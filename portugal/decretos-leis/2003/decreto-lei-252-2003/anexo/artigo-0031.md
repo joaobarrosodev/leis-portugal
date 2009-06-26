@@ -40,14 +40,18 @@ c) Comercializar as unidades de participação dos OIC que gere.
 
 a) Gestão discricionária e individualizada de carteiras por conta de outrem, incluindo as correspondentes a fundos de pensões, com base em mandato conferido pelos investidores, a exercer nos termos do Decreto-lei n.º 163/94, de 4 de Junho, desde que as carteiras incluam instrumentos financeiros enumerados na Secção C do anexo da Directiva n.º 2004/39/CE, do Parlamento Europeu e do conselho, de 21 de Abril de 2004;
 
-b) Consultoria para investimento relativa a activos a que se refere a alínea anterior.
+b) Consultoria para investimento relativa a activos a que se refere a alínea anterior;
 
-5 - As sociedades gestoras de fundos de investimento mobiliário só podem ser autorizadas a exercer a actividade referida na alínea b) do número anterior se estiverem autorizadas ao exercício da actividade referida na alínea a) do mesmo número.
+c) Registo e depósito de unidades de participação de OIC.
+
+5 - As sociedades gestoras de fundos de investimento mobiliário só podem ser autorizadas a exercer as actividades referidas nas alíneas b) ou c) do número anterior se estiverem autorizadas para o exercício da actividade referida na alínea a) do mesmo número.
 
 6 - As sociedades gestoras de fundos de investimento mobiliário podem ser autorizadas a exercer as actividades de:
 
 a) Gestão de fundos de capital de risco, nos termos do Decreto-Lei n.º 319/2002, de 28 de Dezembro; e
 
 b) Gestão de fundos de investimento imobiliário, nos termos do Decreto-Lei n.º 60/2002, de 20 de Março.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -2,6 +2,10 @@
 
 [Diploma](preambulo.md)
 
+[Artigo 45.º-A — Instrumentos financeiros derivados](artigo-0045-a.md)
+
+[Artigo 44.º-A — Instrumentos do mercado monetário](artigo-0044-a.md)
+
 [Artigo 1.º — Regime jurídico dos organismos de investimento colectivo](artigo-0001.md)
 
 [Artigo 2.º — Regime transitório](artigo-0002.md)
@@ -146,9 +150,11 @@
 
 #### Secção I — Activos
 
-[Artigo 44.º — Valores mobiliários e instrumentos do mercado monetário](anexo/artigo-0044.md)
+[Artigo 44.º — Valores mobiliários](anexo/artigo-0044.md)
 
-[Artigo 45.º — Conteúdo da carteira](anexo/artigo-0045.md)
+[Artigo 45.º — Instrumentos financeiros elegíveis](anexo/artigo-0045.md)
+
+[Artigo 45.º-B — Índices financeiros](anexo/artigo-0045-b.md)
 
 [Artigo 46.º — Técnicas e instrumentos de gestão](anexo/artigo-0046.md)
 

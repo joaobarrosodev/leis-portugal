@@ -1,14 +1,14 @@
-###### Artigo 45.º — Conteúdo da carteira
+###### Artigo 45.º — Instrumentos financeiros elegíveis
 
-1 - As carteiras dos OICVM são constituídas por activos de elevada liquidez, que se enquadrem nas seguintes alíneas:
+1 - As carteiras dos OICVM são constituídas por instrumentos financeiros líquidos, que sejam:
 
 a) Valores mobiliários e instrumentos do mercado monetário:
 
-i) Admitidos à cotação ou negociados num mercado regulamentado de Estados membros da União Europeia, na acepção do n.º 13 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio, ou noutro mercado de um Estado membro, regulamentado, com funcionamento regular reconhecido e aberto ao público;
+i) Admitidos à negociação ou negociados em mercado regulamentado de Estado membro da União Europeia, na acepção do n.º 14 do artigo 4.º da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, ou em outro mercado regulamentado de um Estado membro com funcionamento regular reconhecido e aberto ao público;
 
-ii) Admitidos à cotação ou negociados noutros mercados regulamentados, com funcionamento regular, reconhecidos e abertos ao público, de Estados terceiros, desde que a escolha desse mercado seja prevista na lei ou nos documentos constitutivos ou aprovada pela CMVM;
+ii) Admitidos à negociação ou negociados num outro mercado regulamentado de Estado terceiro, com funcionamento regular, reconhecido e aberto ao público, desde que a escolha desse mercado seja prevista na lei, nos documentos constitutivos ou aprovada pela CMVM;
 
-b) Valores mobiliários recentemente emitidos, desde que as condições de emissão incluam o compromisso de que será apresentado o pedido de admissão à negociação num dos mercados referidos na alínea anterior e desde que tal admissão seja obtida o mais tardar antes de um ano a contar da data da emissão;
+b) Valores mobiliários recentemente emitidos, desde que as condições de emissão incluam o compromisso de que será apresentado o pedido de admissão à negociação num dos mercados referidos na alínea anterior e desde que tal admissão seja obtida no prazo de um ano a contar da data da emissão;
 
 c) Unidades de participação:
 
@@ -16,52 +16,82 @@ i) De OICVM autorizados nos termos da Directiva n.º <a href="eurlex.asp?ano=198
 
 ii) De outros OIC, desde que:
 
-Correspondam à noção de OICVM harmonizado do n.º 5 do artigo 1.º;
+Correspondam à noção de OICVM do n.º 4 do artigo 1.º;
 
-Sejam autorizados ao abrigo de legislação que os sujeite a um regime de supervisão que a CMVM considere equivalente à prevista no presente diploma, e que esteja assegurada a cooperação com as autoridades competentes para a supervisão;
+Sejam autorizados ao abrigo de legislação que os sujeite a um regime de supervisão que a CMVM considere equivalente à prevista no presente decreto-lei, e que esteja assegurada a cooperação com as autoridades competentes para a supervisão;
 
-Assegurem aos participantes um nível de protecção equivalente ao que resulta do presente diploma, nomeadamente no que diz respeito a segregação de activos, empréstimos e vendas a descoberto;
+Assegurem aos participantes um nível de protecção equivalente ao que resulta do presente decreto-lei, nomeadamente no que diz respeito a segregação de activos, empréstimos e vendas a descoberto;
 
-Elaborem relatórios anuais e semestrais que permitam uma avaliação do seu activo e passivo, receitas e transacções; e
+Elaborem relatórios anuais e semestrais que permitam uma avaliação do seu activo e passivo, bem como das suas receitas e operações; e
 
-Não possam, nos termos dos documentos constitutivos, investir mais de 10% dos seus activos em unidades de participação de OIC;
+Não possam, nos termos dos documentos constitutivos, investir mais de 10 % dos seus activos em unidades de participação de OIC;
 
-d) Depósitos bancários à ordem ou a prazo não superior a 12 meses e que sejam susceptíveis de mobilização antecipada, junto de instituições de crédito com sede em Estado membro da União Europeia ou num Estado terceiro, desde que, neste caso, sujeitas a normas prudenciais equivalentes às que constam da legislação comunitária;
+d) Depósitos bancários à ordem ou a prazo não superior a 12 meses e que sejam susceptíveis de mobilização antecipada, junto de instituições de crédito com sede em Estado membro da União Europeia ou num Estado terceiro, desde que, neste caso, sujeitas a normas prudenciais equivalentes às que constam do direito comunitário;
 
-e) Instrumentos financeiros derivados negociados nos mercados regulamentados referidos na alínea a);
+e) Instrumentos financeiros derivados negociados nos mercados regulamentados referidos na alínea a) desde que os activos subjacentes sejam abrangidos pelo presente número, incluindo instrumentos financeiros que possuam pelo menos uma característica desses activos, ou sejam índices financeiros, taxas de juro, de câmbio ou divisas nos quais o OICVM possa efectuar as suas aplicações, nos termos dos respectivos documentos constitutivos;
 
 f) Instrumentos financeiros derivados transaccionados fora de mercado regulamentado desde que:
 
-i) Os activos subjacentes constem do presente número ou sejam índices financeiros, taxas de juro, de câmbio ou divisas nos quais o OICVM possa efectuar as suas aplicações, nos termos dos documentos constitutivos;
+i) Os activos subjacentes se enquadrem no disposto na alínea anterior;
 
-ii) As contrapartes nas transacções sejam instituições sujeitas a supervisão prudencial; e
+ii) As contrapartes nas operações sejam instituições sujeitas a supervisão prudencial; e
 
 iii) Os instrumentos estejam sujeitos a avaliação diária fiável e verificável e possam ser vendidos, liquidados ou encerrados a qualquer momento pelo seu justo valor, por iniciativa do OICVM;
 
 g) Instrumentos do mercado monetário diferentes dos referidos na alínea a), cuja emissão ou emitente seja objecto de regulamentação para efeitos de protecção dos investidores ou da poupança, desde que:
 
-i) Sejam emitidos ou garantidos por órgãos da administração central, regional ou local, ou pelo banco central de um Estado membro da União Europeia, pelo Banco Central Europeu, pela União Europeia, pelo Banco Europeu de Investimento, por um terceiro Estado, por um Estado membro de uma federação ou por uma instituição internacional de carácter público a que pertençam um ou mais Estados membros da União Europeia;
+i) Respeitem um dos critérios estabelecidos nos n.os 2 e 3 do artigo 44.º-A e todos os critérios estabelecidos nos n.os 4 e 5 desse mesmo artigo;
 
-ii) Sejam emitidos por uma sociedade emitente de valores mobiliários admitidos à negociação num dos mercados regulamentados referidos na alínea a);
+ii) Estejam disponíveis informações adequadas sobre os mesmos, incluindo informações que permitem uma avaliação apropriada dos riscos de crédito relacionados com o investimento em tais instrumentos, tendo em conta a alínea c) do n.º 2, e os n.os, 4 e 6 do presente artigo;
 
-iii) Sejam emitidos ou garantidos por uma instituição sujeita a supervisão prudencial, de acordo com critérios definidos pela legislação comunitária, ou sujeita a regras prudenciais equivalentes; ou
+iii) Sejam livremente transmissíveis.
 
-iv) Sejam emitidos por outras entidades, reconhecidas pela CMVM, desde que o investimento nesses valores confira aos investidores uma protecção equivalente à referida nas alíneas i), ii) e iii) anteriores e o emitente:
+2 - Consideram-se incluídos na alínea g) do número anterior, quando cumpram os requisitos ali estabelecidos, os instrumentos do mercado monetário:
 
-Seja uma sociedade com capital e reservas de montante mínimo de 10 milhões de euros que apresente e publique as suas contas anuais em conformidade com a Directiva n.º <a href="eurlex.asp?ano=1978&id=378L0660" title="Link para Directiva da Comunidade Europeia">78/660/CEE</a>, do Conselho, de 25 de Julho; e
+a) Emitidos ou garantidos por órgãos da administração central, regional ou local, ou pelo banco central de um Estado membro da União Europeia, pelo Banco Central Europeu, pela União Europeia, pelo Banco Europeu de Investimento, por um terceiro Estado, por um Estado membro de uma federação ou por uma instituição internacional de carácter público a que pertençam um ou mais Estados membros da União Europeia;
 
-Seja uma entidade que, dentro de um grupo que inclua diversas sociedades cotadas, se especialize no financiamento do grupo; ou
+b) Emitidos por uma sociedade emitente de valores mobiliários admitidos à negociação num dos mercados regulamentados referidos na alínea a) do número anterior;
 
-Seja uma entidade especializada no financiamento de veículos de titularização que beneficiam de linha de liquidez bancária.
+c) Emitidos ou garantidos por uma instituição sujeita a supervisão prudencial, de acordo com critérios definidos pela legislação comunitária, ou sujeita a regras prudenciais equivalentes, desde que exista:
 
-2 - Um OICVM pode investir até 10% do seu valor líquido global em valores mobiliários e instrumentos do mercado monetário diferentes dos referidos no número anterior.
+i) Informação sobre a emissão ou o programa de emissão ou sobre a situação jurídica e financeira do emitente anterior à emissão do instrumento de mercado monetário;
 
-3 - A título acessório, podem fazer parte dos OICVM meios líquidos:
+ii) Actualização das informações referidas na subalínea anterior numa base periódica e sempre que ocorra um desenvolvimento significativo;
 
-a) Para fazer face a pagamentos relativos a resgates;
+iii) Disponibilidade de estatísticas fiáveis sobre a emissão ou o programa de emissão ou outros dados que permitam uma avaliação adequada dos riscos de crédito relacionados com o investimento nesses instrumentos;
 
-b) Resultantes da venda de activos do OICVM e para posterior reinvestimento;
+d) Emitidos por outras entidades, reconhecidas pela CMVM, desde que o investimento nesses valores confira aos investidores uma protecção equivalente à referida nas alíneas a), b) e c) e o emitente seja uma sociedade com capital e reservas de montante mínimo de 10 milhões de euros que apresente e publique as suas contas anuais em conformidade com a Directiva n.º 78/660/CEE, do Conselho, de 25 de Julho, e seja uma entidade que, dentro de um grupo que inclua diversas sociedades cotadas, se especialize no financiamento do grupo ou seja uma entidade especializada no financiamento de veículos de titularização com os quais celebre contratos de abertura de crédito.
 
-c) Em resultado da suspensão do investimento nos valores referidos no n.º 1, devido a condições desfavoráveis do mercado.
+3 - Para efeitos da alínea d) do número anterior, considera-se que:
 
-4 - Não podem ser adquiridos para os OICVM metais preciosos nem certificados representativos destes.
+a) Os veículos de titularização são estruturas, na forma societária, de trust ou contratual, criadas para fins de operações de titularização;
+
+b) Os contratos de abertura de crédito são celebrados com uma instituição que cumpre o disposto na alínea c) do número anterior.
+
+4 - Relativamente a todos os instrumentos do mercado monetário abrangidos pela alínea a) do n.º 2, com excepção dos referidos no n.º 6 e dos emitidos pelo Banco Central Europeu ou por um banco central de um Estado membro, as informações adequadas, conforme referidas na subalínea ii) da alínea g) do n.º 1, consistem nas informações sobre a emissão ou o programa de emissão ou sobre a situação jurídica e financeira do emitente anterior à emissão do instrumento de mercado monetário.
+
+5 - A referência da alínea c) do n.º 2 a uma instituição objecto de supervisão prudencial que respeite regras prudenciais consideradas pelas autoridades competentes como sendo, pelo menos, tão rigorosas como as previstas pelo direito comunitário, é entendida como uma referência a um emitente que é objecto de supervisão prudencial, respeita regras prudenciais e cumpre um dos seguintes critérios:
+
+a) Encontra-se localizado no espaço económico europeu;
+
+b) Encontra-se localizado num país da OCDE pertencente ao Grupo dos Dez;
+
+c) Tem, no mínimo, uma notação de risco;
+
+d) Pode ser demonstrado, com base numa análise em profundidade do emitente, que as regras prudenciais que lhe são aplicáveis são, pelo menos, tão rigorosas como as previstas pelo direito comunitário.
+
+6 - Para efeitos dos instrumentos do mercado monetário referidos nas alíneas b) e d) do n.º 2, bem como para os emitidos por uma autoridade local ou regional de um Estado membro ou por um organismo público internacional, mas que não são garantidos por um Estado membro ou, no caso de um Estado federal que seja um Estado membro, por um dos membros que compõem a federação, as informações adequadas, em conformidade com o referido na subalínea ii) da alínea g) do n.º 1 consistem em:
+
+a) Informações sobre a emissão ou o programa de emissão e sobre a situação jurídica e financeira do emitente anterior à emissão do instrumento de mercado monetário;
+
+b) Actualizações das informações referidas na alínea anterior numa base periódica e sempre que ocorra um desenvolvimento significativo;
+
+c) Verificação das informações referidas na alínea a) por terceiros devidamente qualificados não sujeitos a instruções do emitente;
+
+d) Disponibilidade de estatísticas fiáveis sobre a emissão ou os programas de emissão.
+
+7 - Um OICVM pode investir até 10 % do seu valor líquido global em valores mobiliários e instrumentos do mercado monetário diferentes dos referidos no n.º 1, salvo os mencionados no número seguinte.
+
+8 - Não podem ser adquiridos para os OICVM metais preciosos nem certificados representativos destes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26

@@ -1,5 +1,31 @@
-###### Artigo 44.º — Valores mobiliários e instrumentos do mercado monetário
+###### Artigo 44.º — Valores mobiliários
 
-1 - Para efeitos do presente título, entende-se por valores mobiliários as acções e outros valores equivalentes, obrigações e outros títulos representativos de dívida e quaisquer valores negociáveis que confiram o direito de aquisição daqueles valores mobiliários mediante subscrição ou troca, com excepção dos instrumentos financeiros derivados.
+1 - O presente título é aplicável aos seguintes valores mobiliários:
 
-2 - Para efeitos do presente título, entende-se por instrumentos do mercado monetário os instrumentos transaccionáveis, normalmente negociados no mercado monetário, que sejam líquidos e cujo valor possa ser determinado com precisão a qualquer momento, nomeadamente bilhetes do tesouro, certificados de depósito, papel comercial e outros títulos de dívida de curto prazo que sejam negociáveis.
+a) Acções e outros instrumentos equivalentes, obrigações e outros instrumentos representativos de dívida, bem como quaisquer outros instrumentos negociáveis que confiram o direito de aquisição desses valores mobiliários, desde que:
+
+i) Apresentem uma liquidez que não comprometa a capacidade do OICVM de satisfazer os pedidos de resgate ou de reembolso;
+
+ii) Estejam disponíveis informações adequadas sobre os mesmos, incluindo informações periódicas, exactas e completas sobre o valor mobiliário prestadas ao mercado ou, no caso dos valores mobiliários referidos no n.º 7 do artigo 45.º, ao OICVM;
+
+iii) No caso de valores mobiliários referidos no n.º 1 do artigo 45.º, existam, em relação a eles, preços exactos, confiáveis e periódicos, de mercado ou disponibilizados por sistemas de avaliação independentes dos emitentes;
+
+iv) No caso de outros valores mobiliários, sejam objecto de avaliação periódica com base nas informações sobre o valor mobiliário fornecidas pelo emitente, em estudos de investimento adequados, ou em metodologias universalmente reconhecidas;
+
+b) As acções de OICVM fechados sob a forma de sociedades de investimento e as unidades de participação de OICVM fechados sob forma contratual que:
+
+i) Respeitem os critérios estabelecidos na alínea anterior;
+
+ii) Estejam sujeitos a mecanismos de governo societário ou equivalentes;
+
+iii) Sejam geridos por uma entidade sujeita a regulação dirigida à protecção dos investidores;
+
+c) Os instrumentos financeiros que:
+
+i) Respeitem os critérios estabelecidos na alínea a);
+
+ii) Tenham como subjacentes outros activos, ainda que estes difiram dos referidos no artigo 45.º
+
+2 - Consideram-se na situação prevista na alínea a) do número anterior, salvo informações obtidas pelo OICVM que conduzam a conclusão diferente, os valores mobiliários admitidos à negociação ou negociados num mercado regulamentado.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 148/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/148-2009-491956), em vigor a partir de 2009-06-26
