@@ -1,0 +1,3 @@
+###### Artigo 25.º — Citação dos interessados
+
+São citados para o inventário os interessados directos na partilha, o Ministério Público junto do tribunal competente para o controlo geral do processo, quando a sucessão seja deferida a incapazes ou ausentes em parte incerta ou ao Estado, os legatários, os credores da herança e, havendo herdeiros legitimários, os donatários.
