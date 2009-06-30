@@ -60,6 +60,8 @@
 
 [Artigo 11.º — Forma de inscrição](anexo/artigo-0011.md)
 
+[Artigo 11.º-A — Comunicações obrigatórias](anexo/artigo-0011-a.md)
+
 [Artigo 11.º-B — Não aceitação do pedido de inscrição](anexo/artigo-0011-b.md)
 
 [Artigo 12.º — Inscrição oficiosa](anexo/artigo-0012.md)
@@ -192,6 +194,10 @@
 
 > Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
+### Capítulo I — Recurso hierárquico e impugnação judicial
+
+> Aditado pelo/a Artigo 83.º do/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2009-06-30
+
 [Artigo 63.º — Admissibilidade](anexo/artigo-0063.md)
 
 [Artigo 64.º — Prazo de interposição](anexo/artigo-0064.md)
@@ -213,6 +219,16 @@
 [Artigo 72.º — Recurso da sentença](anexo/artigo-0072.md)
 
 [Artigo 73.º — Isenção de preparos e custas](anexo/artigo-0073.md)
+
+### Capítulo II — Tribunal arbitral
+
+> Aditado pelo/a Artigo 83.º do/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2009-06-30
+
+[Artigo 73.º-A — Tribunal arbitral](anexo/artigo-0073-a.md)
+
+[Artigo 73.º-B — Compromisso arbitral](anexo/artigo-0073-b.md)
+
+[Artigo 73.º-C — Constituição e funcionamento](anexo/artigo-0073-c.md)
 
 ## Título V — Sanções
 
