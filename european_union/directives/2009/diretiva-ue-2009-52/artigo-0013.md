@@ -1,0 +1,9 @@
+###### Artigo 13.º — Simplificação do procedimento de queixa
+
+1. Os Estados-Membros devem assegurar a existência de procedimentos eficazes para que os nacionais de países terceiros empregados ilegalmente possam apresentar queixa contra os respectivos empregadores, directamente ou através de representantes designados pelos Estados-Membros, como sindicatos ou outras associações ou autoridades públicas competentes, sempre que tal esteja previsto na legislação nacional.
+
+2. Os Estados-Membros devem garantir que os terceiros que, de acordo com os critérios estabelecidos na respectiva legislação nacional, possuam um interesse legítimo em assegurar o cumprimento do disposto na presente directiva possam intervir em processos judiciais e/ou administrativos previstos para impor o cumprimento das obrigações impostas pela presente directiva, em nome ou em apoio de nacionais de países terceiro empregados ilegalmente e com o consentimento destes.
+
+3. A prestação de assistência a nacionais de países terceiros para apresentação de queixa não pode ser considerada auxílio à permanência ilegal, nos termos da Directiva 2002/90/CE do Conselho, de 28 de Novembro de 2002, relativa à definição do auxílio à entrada, ao trânsito e à residência irregulares [([^13])](http://publications.europa.eu/resource/cellar/d042222c-6bb5-429e-ab1c-30d77bb2336e.0018.02/DOC_1#ntr13-L_2009168PT.01002401-E0013).
+
+4. No que diz respeito às infracções penais previstas nas alíneas c) e e) do n.º 1 do artigo 9.º, os Estados-Membros podem definir, nos termos da legislação nacional, as condições em que podem conceder caso a caso autorizações de residência de duração limitada, em função da duração das formalidades nacionais aplicáveis, aos nacionais de países terceiros em causa, em termos equivalentes aos aplicáveis a nacionais de países terceiros abrangidos pela Directiva 2004/81/CE.
