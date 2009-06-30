@@ -6,11 +6,11 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o n.º 2 do seu artigo 84.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/201eea10-4d3e-4c15-be31-f6de888c57fe.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/0b71cf99-7acd-4d0b-b7c7-fdaf13fcdcd5.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/201eea10-4d3e-4c15-be31-f6de888c57fe.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/0b71cf99-7acd-4d0b-b7c7-fdaf13fcdcd5.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/201eea10-4d3e-4c15-be31-f6de888c57fe.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/0b71cf99-7acd-4d0b-b7c7-fdaf13fcdcd5.0018.03/DOC_1#E0003)),
 
 Considerando que existe um desequilíbrio crescente entre a expansão do sistema de transportes aéreos na Europa e a disponibilidade de infra-estruturas adequadas para fazer face à procura e que, consequentemente, se verifica um número crescente de aeroportos congestionados na Comunidade;
 
@@ -26,7 +26,7 @@ Considerando que a transparência da informação é um elemento essencial para 
 
 Considerando que os princípios por que se rege o actual sistema de atribuição de faixas horárias pode constituir a base do presente regulamento, desde que este sistema evolua em consonância com as inovações introduzidas no domínio dos transportes na Comunidade;
 
-Considerando que a política comunitária consiste em facilitar a concorrência e em facultar o acesso ao mercado, de acordo com o Regulamento (CEE) n.º 2408/92 do Conselho, de 23 de Julho de 1992, relativo ao acesso das transportadoras aéreas comunitárias às rotas aéreas intracomunitárias ([^4^](http://publications.europa.eu/resource/cellar/201eea10-4d3e-4c15-be31-f6de888c57fe.0018.03/DOC_1#E0004)), e que estes objectivos implicam que seja concedido um forte apoio às transportadoras aéreas que pretendem dar início a operações nas rotas intracomunitárias;
+Considerando que a política comunitária consiste em facilitar a concorrência e em facultar o acesso ao mercado, de acordo com o Regulamento (CEE) n.º 2408/92 do Conselho, de 23 de Julho de 1992, relativo ao acesso das transportadoras aéreas comunitárias às rotas aéreas intracomunitárias ([^4^](http://publications.europa.eu/resource/cellar/0b71cf99-7acd-4d0b-b7c7-fdaf13fcdcd5.0018.03/DOC_1#E0004)), e que estes objectivos implicam que seja concedido um forte apoio às transportadoras aéreas que pretendem dar início a operações nas rotas intracomunitárias;
 
 Considerando que o actual sistema dispõe em relação aos direitos adquiridos;
 
