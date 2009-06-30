@@ -1,7 +1,0 @@
-###### Artigo 8.º-D
-
-A Comissão (Eurostat) assegurará um diálogo permanente com as autoridades estatísticas dos Estados-Membros. Para este efeito, a Comissão (Eurostat) realizará periodicamente visitas de diálogo bem como eventuais visitas metodológicas a todos os Estados-Membros. As visitas metodológicas apenas serão realizadas nos casos em que existam riscos substanciais ou problemas potenciais com a qualidade dos dados, especialmente no que respeita aos métodos, conceitos e classificação aplicados aos dados, que os Estados-Membros têm a obrigação de notificar.
-
-As visitas de diálogo destinam-se a analisar os dados notificados, a examinar questões metodológicas, a debater os processos e fontes das estatísticas descritos nos inventários e a avaliar a observância das normas de contabilidade. As visitas de diálogo deverão servir para detectar riscos ou potenciais problemas relativamente à qualidade dos dados declarados. As visitas metodológicas destinam-se a seguir os processos públicos e contas públicas que justificaram os dados efectivamente notificados e a retirar conclusões pormenorizadas sobre a qualidade dos dados notificados, referida no n.º 1 do artigo 8.º-A. As visitas metodológicas deverão circunscrever-se às questões puramente estatísticas. Isso reflectir-se-á na composição das delegações referidas no artigo 8.º-E.
-
-Ao organizar as visitas de diálogo e visitas metodológicas, a Comissão (Eurostat) comunicará os respectivos resultados provisórios aos Estados-Membros em questão, para que estes apresentem as suas observações.
