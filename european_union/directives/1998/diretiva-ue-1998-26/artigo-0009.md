@@ -1,11 +1,15 @@
-###### Artigo 9º
+###### Artigo 9.º
 
-1. Os direitos
+1. Os direitos de um operador de sistema ou de um participante sobre as garantias constituídas a seu favor no quadro de um sistema ou de um sistema interoperável, bem como os direitos dos bancos centrais dos Estados-Membros ou do Banco Central Europeu sobre as garantias constituídas a seu favor, não são afectados por qualquer processo de falência contra:
 
-- de um participante beneficiário das garantias constituídas a seu favor no quadro de um sistema, e
+a) O participante no sistema em causa ou num sistema interoperável;
 
-- dos bancos centrais dos Estados-membros ou do futuro Banco Central Europeu beneficiários das garantias constituídas a seu favor,
+b) O operador de sistema de um sistema interoperável que não seja participante;
 
-não serão afectados por um processo de falência contra o participante ou a contraparte dos bancos centrais dos Estados-membros ou do futuro Banco Central Europeu que constituiu as garantias. Estas poderão ser realizadas para satisfação desses direitos.
+c) Uma contraparte dos bancos centrais dos Estados-Membros ou do Banco Central Europeu; ou
 
-2. Quando forem dados valores mobiliários (incluindo direitos sobre valores mobiliários) como garantia aos participantes e/ou aos bancos centrais dos Estados-membros ou ao futuro Banco Central Europeu nos termos referidos no nº 1 e o direito destes (ou o de qualquer mandatário, agente ou terceiro actuando em seu nome) relativamente aos valores esteja legalmente inscrito num registo, conta ou sistema de depósito centralizado situado num Estado-membro, a determinação dos direitos dessas entidades como titulares da garantia relativa a esses valores regular-se-á pela legislação desse Estado-membro.
+d) Qualquer terceiro que tenha constituído as garantias.
+
+As garantias podem ser executadas para satisfação daqueles direitos.
+
+2. Caso sejam prestados valores mobiliários (incluindo direitos sobre valores mobiliários) como garantia aos participantes, aos operadores dos sistemas, aos bancos centrais dos Estados-Membros ou ao Banco Central Europeu nos termos referidos no n.º 1 e o direito destes (ou o de qualquer mandatário, agente ou terceiro agindo em seu nome) relativamente aos valores esteja legalmente inscrito num registo, conta ou sistema de depósito centralizado situado num Estado-Membro, a determinação dos direitos dessas entidades como titulares da garantia relativa a esses valores rege-se pela legislação desse Estado-Membro.
