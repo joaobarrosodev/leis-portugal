@@ -30,4 +30,6 @@ Os artigos 27.º, 39.º e 172.º são aplicáveis a partir de 1 de Janeiro de 20
 
 4. As disposições relacionadas com o sistema de contenção da produção de leite estabelecido no Capítulo III do Título I da Parte II são aplicáveis, nos termos do artigo 66.º, até 31 de Março de 2015.
 
+5. No que se refere à fécula de batata, a Parte II, Título I, Capítulo III, Secção III-A é aplicável até ao fim da campanha de comercialização de fécula de batata de 2011/2012.
+
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.

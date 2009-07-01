@@ -14,7 +14,7 @@ b) Certos custos conexos relacionados com a logística, a distribuição, o equi
 
 a) Exceder 90 milhões EUR por ano lectivo; nem
 
-b) Exceder 50 % dos custos de distribuição e custos conexos referidos no n.º 1 ou 75 % desses custos nas regiões elegíveis ao abrigo do objectivo da convergência de acordo com o n.º 1 do artigo 5.º do Regulamento (CE) n.º 1083/2006 do Conselho, de 11 de Julho de 2006, que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão ([^67^](http://publications.europa.eu/resource/cellar/1427209b-e370-4343-a5e7-cfdbccede4e4.0018.03/DOC_1#E0067)), e nas regiões ultraperiféricas referidas no n.º 2 do artigo 299.º do Tratado; nem
+b) Exceder 50 % dos custos de distribuição e custos conexos referidos no n.º 1 ou 75 % desses custos nas regiões elegíveis ao abrigo do objectivo da convergência de acordo com o n.º 1 do artigo 5.º do Regulamento (CE) n.º 1083/2006 do Conselho, de 11 de Julho de 2006, que estabelece disposições gerais sobre o Fundo Europeu de Desenvolvimento Regional, o Fundo Social Europeu e o Fundo de Coesão ([^67^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0067)), e nas regiões ultraperiféricas referidas no n.º 2 do artigo 299.º do Tratado; nem
 
 c) Cobrir senão os custos de distribuição e os custos conexos referidos no n.º 1.
 

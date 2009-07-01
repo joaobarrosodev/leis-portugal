@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-01 | REGULAMENTO (CE) N. o 247/2008 e mais 3 atos |
 | 2008-10-01 | REGULAMENTO (CE) N. o 510/2008 |
 | 2009-04-01 | REGULAMENTO (CE) N. o 13/2009 e mais 2 atos |
+| 2009-07-01 | leis-portugal (ato por identificar) |

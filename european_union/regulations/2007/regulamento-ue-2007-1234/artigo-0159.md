@@ -2,7 +2,7 @@
 
 Medidas de salvaguarda
 
-1. A Comissão adopta medidas de salvaguarda contra importações para a Comunidade, sob reserva do n.º 3 do presente artigo, nos termos dos Regulamentos (CE) n.º 519/94 ([^73^](http://publications.europa.eu/resource/cellar/1427209b-e370-4343-a5e7-cfdbccede4e4.0018.03/DOC_1#E0073)) e (CE) n.º 3285/94 ([^74^](http://publications.europa.eu/resource/cellar/1427209b-e370-4343-a5e7-cfdbccede4e4.0018.03/DOC_1#E0074)) do Conselho.
+1. A Comissão adopta medidas de salvaguarda contra importações para a Comunidade, sob reserva do n.º 3 do presente artigo, nos termos dos Regulamentos (CE) n.º 519/94 ([^73^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0073)) e (CE) n.º 3285/94 ([^74^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0074)) do Conselho.
 
 2. Salvo disposição em contrário de qualquer outro acto do Conselho, as medidas de salvaguarda contra importações para a Comunidade previstas em acordos internacionais celebrados nos termos do artigo 300.º do Tratado são adoptadas pela Comissão nos termos do n.º 3 do presente artigo.
 

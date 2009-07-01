@@ -8,9 +8,11 @@ a) No que respeita às fibras longas de linho:
 
 — em 160 EUR/tonelada, para a campanha de comercialização de 2008/2009,
 
-— em 200 EUR/tonelada, a partir da campanha de comercialização de 2009/2010;
+— em EUR 200/tonelada, para a campanha de comercialização de 2009/2010, e
 
-b) Para a campanha de comercialização de 2008/2009, no que respeita às fibras curtas de linho e às fibras de cânhamo contendo no máximo 7,5 % de impurezas e de cana, em 90 EUR/tonelada.
+— em EUR 160/tonelada, para as campanhas de comercialização de 2010/2011 e 2011/2012.
+
+b) em EUR 90/tonelada para as campanhas de comercialização de 2009/2010, 2010/2011 e 2011/2012 no que respeita às fibras curtas de linho e cânhamo que não contenham mais de 7,5 % de impurezas e de cana.
 
 Todavia, o Estado-Membro pode, em função dos mercados tradicionais, decidir conceder igualmente a ajuda:
 

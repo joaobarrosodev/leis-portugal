@@ -2,9 +2,7 @@
 
 Elegibilidade
 
-1. É concedida aos primeiros transformadores aprovados uma ajuda à transformação em fibras longas de palhas de linho têxtil, em função da quantidade de fibras efectivamente obtida a partir das palhas em relação às quais tenha sido celebrado um contrato de compra e venda com um agricultor.
-
-É também concedida durante a campanha de comercialização de 2008/2009, nas mesmas condições, uma ajuda à transformação em fibras curtas de palhas de linho têxtil e à transformação de palhas de cânhamo destinado à produção de fibras.
+1. [**►M7**](http://publications.europa.eu/resource/celex/32009R0072) É concedida, para as campanhas de comercialização de 2009/2010 a 2011/2012, aos primeiros transformadores aprovados uma ajuda à transformação de palhas de linho destinado à produção de fibras longas e curtas e de palhas de cânhamo destinado à produção de fibras, em função da quantidade de fibras efectivamente obtida a partir das palhas em relação às quais tenha sido celebrado um contrato de compra e venda com um agricultor.**◄**
 
 No entanto, caso o agricultor conserve a propriedade da palha que manda transformar sob contrato por um primeiro transformador aprovado e prove que colocou no mercado as fibras obtidas, a ajuda é concedida ao agricultor.
 

@@ -12,6 +12,6 @@ b) Ajudas, directamente ou por intermédio de instituições de crédito, destin
 
 a) 10 %, 10 %, 8 %, 6 % e 4 %, respectivamente, do valor da produção comercializada nos Estados-Membros que aderiram à União Europeia em 1 de Maio de 2004 ou posteriormente; e
 
-b) 5 %, 5 %, 4 %, 3 % e 2 %, respectivamente, do valor da produção comercializada nas regiões ultraperiféricas da Comunidade referidas no n.º 2 do artigo 299.º do Tratado ou nas ilhas menores do mar Egeu referidas no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1405/2006 do Conselho, de 18 de Setembro de 2006, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu ([^62^](http://publications.europa.eu/resource/cellar/1427209b-e370-4343-a5e7-cfdbccede4e4.0018.03/DOC_1#E0062)).
+b) 5 %, 5 %, 4 %, 3 % e 2 %, respectivamente, do valor da produção comercializada nas regiões ultraperiféricas da Comunidade referidas no n.º 2 do artigo 299.º do Tratado ou nas ilhas menores do mar Egeu referidas no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1405/2006 do Conselho, de 18 de Setembro de 2006, que estabelece medidas específicas no domínio agrícola a favor das ilhas menores do mar Egeu ([^62^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0062)).
 
 Estas percentagens podem ser reduzidas quando o valor da produção comercializada exceda determinado limiar. Pode ser aplicado um limite máximo à ajuda devida num determinado ano a um agrupamento de produtores.

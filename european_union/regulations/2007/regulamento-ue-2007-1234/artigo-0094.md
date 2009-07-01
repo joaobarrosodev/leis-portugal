@@ -2,9 +2,9 @@
 
 Quantidade garantida
 
-1. É estabelecida uma quantidade máxima garantida de 80 878 toneladas por campanha de comercialização para as fibras longas de linho em relação às quais pode ser concedida a ajuda. Essa quantidade é repartida por certos Estados-Membros, enquanto quantidades nacionais garantidas, em conformidade com o ponto A.I do anexo XI.
+1. É estabelecida uma quantidade máxima garantida de 80 878 toneladas, para cada uma das campanhas de comercialização de 2009/2010 a 2011/2012, para as fibras longas de linho em relação às quais pode ser concedida a ajuda. Essa quantidade é repartida por certos Estados-Membros, sob forma de quantidades nacionais garantidas, em conformidade com o ponto A.I do Anexo XI.
 
-1-A. É estabelecida, no respeitante à campanha de comercialização de 2008/2009, uma quantidade máxima garantida de 147 265 toneladas para as fibras curtas de linho e as fibras de cânhamo em relação às quais pode ser concedida a ajuda. Essa quantidade é repartida por certos Estados-Membros, enquanto quantidades nacionais garantidas, em conformidade com o ponto A.II do anexo XI.
+1-A. É estabelecida uma quantidade máxima garantida de 147 265 toneladas, para cada uma das campanhas de comercialização de 2009/2010 a 2011/2012, para as fibras curtas de linho e cânhamo em relação às quais pode ser concedida a ajuda. Essa quantidade é repartida por certos Estados-Membros, enquanto quantidades nacionais garantidas, em conformidade com o ponto A.II do Anexo XI.
 
 2. No caso de as fibras obtidas num Estado-Membro serem provenientes de palhas produzidas noutro Estado-Membro, as quantidades de fibras em causa devem ser imputadas à quantidade nacional garantida do Estado-Membro em que teve lugar a recolha das palhas. A ajuda é paga pelo Estado-Membro a cuja quantidade nacional garantida foi efectuada a imputação.
 
