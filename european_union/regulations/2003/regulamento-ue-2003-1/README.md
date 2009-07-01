@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-01-04 | Regulamento (CE) n.° 1/2003 do Conselho, de 16 de Dezembro de 2002 |
 | 2006-10-18 | M1 e mais 1 ato |
+| 2009-07-01 | REGULAMENTO (CE) N. o 169/2009 e mais 2 atos |

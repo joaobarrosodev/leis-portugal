@@ -1,6 +1,6 @@
 ### Não cumprimento de uma obrigação
 
-Quando os interessados não cumpram uma obrigação que, nos termos do artigo 5.º, esteja sujeita à isenção prevista no artigo 3.º, para pôr termo a essa infracção, a Comissão pode, nas condições previstas no Regulamento (CE) n.º 1/2003 do Conselho, de 16 de Dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 81.º e 82.º do Tratado ([^17^](http://publications.europa.eu/resource/cellar/509603ca-b929-4acf-8e11-765cd0079c06.0019.03/DOC_1#E0017)), aprovar uma decisão que os proíba ou, pelo contrário, os obrigue, a realizar certos actos ou que lhes retire o benefício da isenção por categoria.
+Quando os interessados não cumpram uma obrigação que, nos termos do artigo 5.º, esteja sujeita à isenção prevista no artigo 3.º, para pôr termo a essa infracção, a Comissão pode, nas condições previstas no Regulamento (CE) n.º 1/2003 do Conselho, de 16 de Dezembro de 2002, relativo à execução das regras de concorrência estabelecidas nos artigos 81.º e 82.º do Tratado ([^*2^](http://publications.europa.eu/resource/cellar/98a27a4e-ad29-11e9-9d01-01aa75ed71a1.0009.03/DOC_1#E0002)), aprovar uma decisão que os proíba ou, pelo contrário, os obrigue, a realizar certos actos ou que lhes retire o benefício da isenção por categoria.
 
 b) O n.º 2 é alterado da seguinte forma:
 
