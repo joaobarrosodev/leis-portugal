@@ -6,7 +6,7 @@ Os Estados-Membros comunicarão à Comissão, até 31 de Dezembro de 2002, as me
 
 A República Checa, a Estónia, Chipre, a Letónia, a Lituânia, a Hungria, Malta, a Polónia, a Eslovénia e a Eslováquia comunicarão à Comissão, até 31 de Dezembro de 2004, as medidas tomadas para esse efeito, bem como, antes do fim do mês seguinte ao da respectiva adopção, as alterações de tais medidas.
 
-2. Para as verificações das menções referidas nos artigos 5.º e 6.º, os Estados-Membros em causa podem instaurar um regime de aprovação das empresas cujas instalações de acondicionamento se situem no seu território. Tal aprovação é obrigatória para as menções referidas no artigo 4.º
+Para as verificações das menções referidas nos artigos 4.º, 5.º e 6.º, os Estados-Membros em causa podem instaurar um regime de aprovação das empresas cujas instalações de acondicionamento se situem no seu território.
 
 A aprovação e uma identificação alfanumérica serão concedidas às empresas que o requeiram e que cumpram as condições seguintes:
 
