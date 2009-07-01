@@ -1,115 +1,75 @@
 ## Anexo II — Exemplos de cálculo
 
-A) Cálculo da taxa anual de encargos efectiva global com base no calendário [1 ano = 365 dias (ou 366 dias nos anos bissextos)]
+1 - Primeiro exemplo. - A soma emprestada é de 150000$00.
 
-Primeiro exemplo:
+Esta soma é reembolsada num único pagamento de 180000$00, efectuado 18 meses após a data do empréstimo.
 
-A soma emprestada é S = 1000 euros em 1 de Janeiro de 1994.
+A equação neste caso é a seguinte:
 
-Esta soma é reembolsada num único pagamento de 1200 euros efectuado em 1 de Julho de 1995, isto é, um ano e meio, ou 546 (= 365 + 181) dias, após a data do empréstimo.
+150000 = 180000/(1 + i)(elevado a 1,5)
 
-A equação é a seguinte:
+ou seja:
 
-(ver fórmula no documento original)
+(1 + i)(elevado a 1,5) = 1,2
 
-A taxa será arredondada para 13% (ou 12,96%, se se preferir uma precisão de duas casas decimais).
+1 + i = 1,2(elevado a 1/1,5)
 
-Segundo exemplo:
+i = 0,129243 ...
 
-A soma emprestada é S = 1000 euros, mas o mutuante retem 50 euros para despesas de inquérito e de dossier, pelo que o empréstimo é na realidade apenas de 950 euros; o reembolso de 1200 euros, como no primeiro exemplo, é efectuado em 1 de Julho de 1995.
+A taxa anual de encargos efectiva global será arredondada para 12,9%.
 
-A equação é a seguinte:
+2 - Segundo exemplo. - A soma emprestada é de 150000$00.
 
-(ver fórmula no documento original)
+O mutuante retém 2500$00 para despesas de inquérito e de dossier, de modo que o empréstimo diz na realidade respeito apenas a 147500$00.
 
-A taxa será arredondada para 16,9%.
+O reembolso de 180000 é efectuado 18 meses após a data do empréstimo.
 
-Terceiro exemplo:
+A equação neste caso é a seguinte:
 
-A soma emprestada é de 1000 euros em 1 de Janeiro de 1994, reembolsáveis em dois pagamentos de 600 euros cada um, efectuados, respectivamente, um ano e dois anos depois.
+147500 = 180000/(1 + i)(elevado a 1,5)
 
-A equação é a seguinte:
+ou seja:
 
-(ver fórmula no documento original)
+(1 + i)(elevado a 1,5) = 180000/1475000 = 1,22033
 
-Resolvendo algebricamente, obtém-se i = 0,1306623, arredondado para 13,1% (ou 13,07%, se se preferir uma precisão de duas casas decimais).
+1 + i = 1,141967
 
-Quarto exemplo:
+i = 0,14197
 
-A soma emprestada é S = 1000 euros em 1 de Janeiro de 1994 e os montantes a pagar pelo mutuário são os seguintes:
+A taxa anual de encargos efectiva global será arredondada para 14,2%.
 
-... Euros
+3 - Terceiro exemplo. - A soma emprestada é de 150000$00.
 
-Passados 3 meses (0,25 anos/90 dias) ... 272
+O reembolso é efectuado em dois pagamentos de 90000$00 cada um, efectuados, respectivamente, um ano e dois anos depois.
 
-Passados 6 meses (0,5 anos/181 dias) ... 272
+A equação neste caso é a seguinte:
 
-Passados 12 meses (1 ano/365 dias) ... 544
+150000 = (90000/(1 + i)(elevado a 1)) + (90000/(1 + i)(elevado a 2))
 
-Total ... 1088
+Resolvendo algebricamente, teremos i = 0,1306623.
 
-A equação é a seguinte:
+A taxa anual de encargos efectiva global será arredondada para 13,1%.
 
-(ver fórmula no documento original)
+4 - Quarto exemplo. - A soma emprestada é de 150000$00.
 
-Esta equação permite calcular i por aproximações sucessivas, que podem ser programadas numa calculadora de bolso.
+Os reembolsos são efectuados da seguinte forma:
 
-O resultado será i = 0,13226, arredondado para 13,2% (ou 13,23%, se se preferir uma precisão de duas casas decimais).
+3 meses depois (0,25 ano) ... 40800$00
 
-B) Cálculo da taxa anual de encargos efectiva global com base num ano normalizado (1 ano = 365 dias ou 365, 25 dias, 52 semanas ou 12 meses iguais).
+6 meses depois (0,50 ano) ... 40800$00
 
-Primeiro exemplo:
+12 meses depois (um ano) ... 81600$00
 
-A soma emprestada é S = 1000 euros.
+Total ... 163200$00
 
-Esta soma é reembolsada num único pagamento de 1200 euros efectuado um ano e meio (isto é, 1,5 x 365 = 547,5 dias, 1,5 x 365,25 = 547,875 dias, 1,5 x 366 = 549 dias, 1,5 x 12 = 18 meses, ou 1,5 x 52 = 78 semanas) após a data do empréstimo.
+A equação neste caso é a seguinte:
 
-A equação é a seguinte:
+150000 = (40800/(1 + i)(elevado a 0,25)) + (40800/(1 + i)(elevado a 0,50)) + (81600/(1 + i)(elevado 1))
 
-(ver fórmula no documento original)
+Por aproximações sucessivas, obtém-se i = 0,131855. A solução pode ser facilmente obtida usando uma calculadora financeira de bolso.
 
-A taxa será arredondada para 12,9% (ou 12,92%, se se preferir uma precisão de duas casas decimais).
+A taxa anual de encargos efectiva global será arredondada para 13,2%.
 
-Segundo exemplo:
-
-A soma emprestada é S = 1000 euros, mas o mutuante retém 50 euros para despesas de inquérito e de dossier, pelo que o empréstimo é na realidade apenas de 950 euros; o reembolso de 1200 euros, como no primeiro exemplo, é efectuado um ano e meio após a data do empréstimo.
-
-A equação é a seguinte:
-
-(ver fórmula no documento original)
-
-A taxa será arredondada para 16,9% (ou 16,85%, se se preferir uma precisão de duas casas decimais).
-
-Terceiro exemplo:
-
-A soma emprestada é de 1000 euros, reembolsáveis em dois pagamentos de 600 euros cada um, efectuados, respectivamente, um ano e dois anos depois.
-
-A equação é a seguinte:
-
-(ver fórmula no documento original)
-
-Resolvendo algebricamente, obtém-se i = 0,13066, arredondado para 13,1% (ou 13,07%, se se preferir uma precisão de duas casas decimais).
-
-Quarto exemplo:
-
-A soma emprestada é S = 1000 euros e os montantes a pagar pelo mutuário são os seguintes:
-
-... Euros
-
-Passados 3 meses (0,25 anos/13 semanas/91,25 dias/91,3125 dias) ... 272
-
-Passados 6 meses (0,5 anos/26 semanas/182,5 dias/182,625 dias) ... 272
-
-Passados 12 meses (1 ano/52 semanas/365 dias/365,25 dias) ... 544
-
-Total ... 1088
-
-A equação é a seguinte:
-
-(ver fórmula no documento original)
-
-Esta equação permite calcular i por aproximações sucessivas, que podem ser programadas numa calculadora de bolso.
-
-O resultado será i = 0,13185, arredondado para 13,2% (ou 13,19%, se se preferir uma precisão de duas casas decimais).
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 101/2000 - Diário da República n.º 128/2000, Série I-A de 2000-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/101-2000-291653), em vigor a partir de 2000-06-03

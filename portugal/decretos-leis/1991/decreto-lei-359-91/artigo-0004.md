@@ -35,3 +35,5 @@ a) Se o contrato não previr qualquer limite ao crédito, presume-se que o créd
 b) Se não forem fixados nem resultarem das cláusulas do contrato ou do meio de pagamento prazos para o reembolso do crédito concedido, presume-se que a sua duração é de um ano, com um único reembolso no final do prazo;
 
 c) Se o contrato admitir várias datas de reembolso, presume-se que o crédito será posto à disposição e os reembolsos serão efectuados na data mais próxima prevista no contrato.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

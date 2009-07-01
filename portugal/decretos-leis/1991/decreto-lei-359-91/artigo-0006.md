@@ -39,3 +39,5 @@ f) O acordo sobre a reserva de propriedade.
 a) O limite máximo do crédito concedido;
 
 b) O modo de determinar as condições de reembolso quando não for possível fixá-las.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

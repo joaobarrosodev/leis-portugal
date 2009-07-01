@@ -9,3 +9,5 @@ a) Existir entre o credor e o vendedor um acordo prévio por força do qual o cr
 b) Ter o consumidor obtido o crédito no âmbito do acordo prévio referido na alínea anterior.
 
 3 - O disposto nos números anteriores é aplicável, com as necessárias adaptações, aos créditos concedidos para financiar o pagamento do preço de um serviço prestado por terceiro.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

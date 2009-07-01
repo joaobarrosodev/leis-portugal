@@ -9,3 +9,5 @@
 4 - O credor pode, todavia, exigir os juros e outros encargos correspondentes a um período convencionado que não exceda a primeira quarta parte do prazo inicialmente previsto, quando o consumidor cumprir as suas obrigações antes do decurso daquele período.
 
 5 - Tratando-se de contrato de crédito que tenha como objecto a venda de uma coisa ou o fornecimento de um serviço mediante pagamento em prestações, a antecipação entende-se sempre reportada à última ou às últimas prestações vincendas e não pode em caso algum implicar redução de custos relativamente à primeira prestação vincenda.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

@@ -15,3 +15,5 @@
 a) Tratando-se de contrato de crédito para financiamento da aquisição de bens ou serviços mediante pagamento a prestações, a obrigação do consumidor quanto ao pagamento será reduzida ao preço a contado e o consumidor manterá o direito de realizar tal pagamento nos prazos convencionados;
 
 b) Nos restantes contratos, a obrigação do consumidor quanto ao pagamento será reduzida ao montante do crédito concedido e o consumidor manterá o direito a realizar o pagamento nas condições que tenham sido acordadas ou que resultem dos usos.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

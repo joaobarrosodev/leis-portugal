@@ -15,3 +15,5 @@ e) As condições de cessação do contrato.
 2 - Durante a vigência do contrato, o consumidor será informado por escrito de qualquer alteração da taxa de juro anual ou dos encargos aplicáveis, no momento em que se verificar tal alteração, podendo a informação ser prestada através de extracto de conta.
 
 3 - As alterações referidas no número anterior só podem ser aplicadas a partir da data da comunicação ao consumidor.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01

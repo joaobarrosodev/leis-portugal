@@ -4,6 +4,8 @@
 
 ### Capítulo I — Âmbito de aplicação
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Operações excluídas](artigo-0003.md)
 
 ### Capítulo II — Regime geral
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
 
 [Artigo 4.º — Taxa anual de encargos efectiva global](artigo-0004.md)
 
@@ -32,6 +36,8 @@
 
 ### Capítulo III — Regimes especiais
 
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
+
 [Artigo 13.º — Concessão de crédito em conta corrente](artigo-0013.md)
 
 [Artigo 14.º — Concessão de crédito sob a forma de descoberto](artigo-0014.md)
@@ -41,6 +47,8 @@
 [Artigo 16.º — Contratos de crédito garantidos por hipoteca sobre imóveis](artigo-0016.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 133/2009 - Diário da República n.º 106/2009, Série I de 2009-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2009-494264), em vigor a partir de 2009-07-01
 
 [Artigo 17.º — Contra-ordenações](artigo-0017.md)
 
@@ -58,6 +66,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Equação de base que traduz a equivalência entre os empréstimos, por um lado, e os reembolsos e encargos, por outro](anexo-i/anexo.md)
+[Anexo I — Expressão matemática a utilizar no cálculo da taxa anual de encargos efectiva global](anexo-i/anexo.md)
 
 [Anexo II — Exemplos de cálculo](anexo-ii/anexo.md)
