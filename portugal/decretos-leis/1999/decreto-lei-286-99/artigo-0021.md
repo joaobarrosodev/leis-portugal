@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Receitas
 
-Constituem receitas dos serviços de saúde pública as importâncias cobradas pelos serviços por eles prestados e o produto das coimas das contra-ordenações aplicadas pelas autoridades de saúde.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.

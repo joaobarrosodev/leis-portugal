@@ -1,5 +1,5 @@
 ###### Artigo 25.º — Transição de pessoal
 
-1 - O pessoal dos laboratórios de saúde pública, bem como o que exerça funções no âmbito da engenharia sanitária e da sanidade internacional, transita para os quadros de pessoal das administrações regionais de saúde, na mesma carreira, categoria e escalão, nos termos da lei, ficando afecto aos respectivos centros regionais de saúde pública.
+(Revogado.)
 
-2 - Ficam igualmente afectos aos respectivos centros regionais de saúde pública todos os funcionários e agentes das administrações regionais de saúde, incluindo dos seus serviços de âmbito sub-regional, que neles actualmente desempenham funções na área da saúde pública.
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.

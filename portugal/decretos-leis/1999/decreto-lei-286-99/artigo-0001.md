@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto
 
-O presente diploma estabelece a organização dos serviços de saúde pública, no âmbito dos quais se integra o exercício dos poderes de autoridade de saúde previstos na base XIX da Lei de Bases da Saúde.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.

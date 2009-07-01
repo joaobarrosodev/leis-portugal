@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Unidades operativas de saúde pública
 
-Cada unidade operativa de saúde pública é dirigida pelo delegado concelhio de saúde ou, no caso de haver mais de um centro de saúde no concelho, por um adjunto do delegado concelhio de saúde.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.

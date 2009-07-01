@@ -1,7 +1,5 @@
 ###### Artigo 8.º — Órgãos
 
-São órgãos do centro regional de saúde pública:
+(Revogado.)
 
-a) O coordenador;
-
-b) O conselho consultivo.
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.

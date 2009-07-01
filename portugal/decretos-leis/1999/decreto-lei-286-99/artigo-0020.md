@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Princípio geral
 
-A gestão dos serviços de saúde pública deve ser orientada por objectivos, correspondentes a planos de acção anuais devidamente orçamentados, tendo em conta critérios de qualidade e efectividade dos serviços prestados.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 81/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), publicado em 2009-04-02.
