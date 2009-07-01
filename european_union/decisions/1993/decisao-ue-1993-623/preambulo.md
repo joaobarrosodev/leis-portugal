@@ -1,21 +1,9 @@
-**93/623/CEE: Decisão da Comissão, de 20 de Outubro de 1993, que estabelece o documento de identificação (passaporte) que acompanha os equídeos registados** *Jornal Oficial nº L 298 de 03/12/1993 p. 0045 - 0055 Edição especial finlandesa: Capítulo 3 Fascículo 53 p. 0219 Edição especial sueca: Capítulo 3 Fascículo 53 p. 0219*
+> 1993D0623 — PT — 01.07.2009 — 002.001
 
-DECISÃO DA COMISSÃO de 20 de Outubro de 1993 que estabelece o documento de identificação (passaporte) que acompanha os equídeos registados (93/623/CEE)
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
+[►B](http://publications.europa.eu/resource/celex/31993D0623) [DECISÃO DA COMISSÃO](http://publications.europa.eu/resource/celex/31993D0623) [de 20 de Outubro de 1993](http://publications.europa.eu/resource/celex/31993D0623) [que estabelece o documento de identificação (passaporte) que acompanha os equídeos registados](http://publications.europa.eu/resource/celex/31993D0623) [(93/623/CEE)](http://publications.europa.eu/resource/celex/31993D0623) (JO L 298, 3.12.1993, p.45)
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia,
+**revogado por:**
 
-Tendo em conta a Directiva 90/427/CEE do Conselho, de 26 de Junho de 1990, relativa às condições zootécnicas e genealógicas que regem o comércio intracomunitário de equídeos (1), e, nomeadamente, o ponto 1, primeiro parágrafo, do seu artigo 8º,
-
-Considerando que o documento de identificação dos equídeos registados deve permitir reconstituir a origem dos animais, e conter todas as informações relativas à genealogia dos mesmos;
-
-Considerando que o Conselho adoptou, em 26 de Junho de 1990, a Directiva 90/426/CEE, relativa às condições de polícia sanitária que regem a circulação de equídeos e as importações de equídeos provenientes de países terceiros (2), com a última redacção que lhe foi dada pela Directiva 92/36/CEE (3); que, em conformidade com a referida directiva, foram estabelecidos certificados sanitários específicos para as importações de cavalos registados; que esses certificados se referem ao documento de identificação (passaporte);
-
-Considerando que, nos termos da Directiva 90/426/CEE, o documento de identificação deve ser emitido pela autoridade pecuária ou qualquer outra autoridade competente do país de origem do equídeo, responsável pelo livro genealógico ou pelo registo da raça do equídeo, ou qualquer associação ou organização internacional responsável por cavalos para concursos ou corridas; que o documento de identificação deve comportar certas informações sanitárias que permitam garantir o estatuto sanitário do equídeo;
-
-Considerando que, a fim de garantir a identificação dos equídeos registados e de dispor de todas as informações sanitárias necessárias, nomeadamente no que se refere às vacinações e aos exames de laboratório, é conveniente estabelecer um documento de identificação;
-
-Considerando que as medidas previstas pela presente decisão estão em conformidade com o parecer do Comité zootécnico permanente,
-
-ADOPTOU A PRESENTE DECISÃO:
+- [Regulamento (CE) n.o 504/2008 da Comissão de 6 de Junho de 2008](http://publications.europa.eu/resource/celex/32008R0504) — L 149 — 3 — 7.6.2008
