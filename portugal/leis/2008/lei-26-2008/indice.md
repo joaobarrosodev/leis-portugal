@@ -7,3 +7,7 @@
 [Artigo 2.º — Alteração à Lei n.º 13/2002, de 19 de Fevereiro](artigo-0002.md)
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
+
+[Artigo 2.º-A — Disposição transitória](artigo-0002-a.md)
+
+[Assinatura](assinatura.md)
