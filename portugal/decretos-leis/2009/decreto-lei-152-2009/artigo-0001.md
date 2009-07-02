@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0088" title="Link para Directiva da Comunidade Europeia">2006/88/CE</a>, do Conselho, de 24 de Outubro, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e ao combate a certas doenças dos animais aquáticos, com a redacção que lhe foi dada pela Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0053" title="Link para Directiva da Comunidade Europeia">2008/53/CE</a>, da Comissão, de 30 de Abril, respeitante à virémia primaveril da carpa.
