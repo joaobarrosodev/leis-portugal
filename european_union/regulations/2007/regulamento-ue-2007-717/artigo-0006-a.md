@@ -1,0 +1,35 @@
+###### Artigo 6.ºA — Transparência e mecanismos de salvaguarda para os serviços regulamentados de itinerância de dados
+
+1. Os prestadores domésticos devem assegurar que os seus clientes de itinerância, tanto antes como após a celebração de um contrato, estejam devidamente informados das tarifas aplicáveis aos serviços regulamentados de itinerância de dados que utilizarem, de modo a facilitar a compreensão, por parte dos clientes, das consequências financeiras dessa utilização e a permitir-lhes acompanhar e controlar as suas despesas com os serviços regulamentados de itinerância de dados, nos termos dos n.^os^ 2 e 3.
+
+Se for adequado, os prestadores domésticos informam os seus clientes, antes da celebração de um contrato e subsequentemente de forma periódica, dos riscos de ligação e carregamento automático e não controlado de dados em itinerância. Os prestadores domésticos informam igualmente os seus clientes, de forma clara e facilmente compreensível, sobre o modo de desactivar estas ligações automáticas à itinerância de dados a fim de evitar o consumo não controlado de serviços de itinerância de dados.
+
+2. A partir de 1 de Julho de 2009, o mais tardar, o prestador doméstico deve informar o cliente de itinerância, através de uma mensagem automática, de que se encontra em itinerância e transmitir-lhe informação personalizada básica sobre as tarifas aplicáveis à prestação de serviços regulamentados de itinerância de dados no Estado-Membro em causa, excepto se o cliente tiver notificado o prestador doméstico de que prescinde dessa informação.
+
+A referida informação básica personalizada sobre tarifas deve ser enviada ao telemóvel ou outro aparelho do cliente de itinerância, nomeadamente através de uma mensagem SMS, do correio electrónico ou de uma janela instantânea no computador, sempre que este utilizar pela primeira vez, depois de ter entrado num Estado-Membro diferente do da sua rede doméstica, um serviço regulamentado de itinerância de dados nesse Estado-Membro. Essas informações devem ser prestadas gratuitamente no momento em que o cliente de itinerância utiliza um serviço regulamentado de itinerância de dados, através de um meio adequado para facilitar a recepção e compreensão das mesmas.
+
+O cliente que tiver comunicado ao seu prestador doméstico que não deseja o serviço automático de informação sobre tarifas tem o direito de solicitar ao prestador, em qualquer momento e gratuitamente, que volte a prestar o referido serviço.
+
+3. Até 1 de Março de 2010, cada prestador doméstico deve oferecer a todos os seus clientes de itinerância a possibilidade de optarem, a título gratuito, por um serviço que preste informações sobre o consumo acumulado, expresso em volume ou na mesma moeda em que se referirem as facturas relativas aos serviços regulamentados de itinerância de dados, e que garanta que, sem o consentimento expresso do cliente, a despesa acumulada relativa a serviços regulamentados de itinerância de dados utilizados num determinado período de tempo não ultrapasse um limite financeiro específico.
+
+Para este efeito, o prestador doméstico deve propor um ou mais limites financeiros para determinados períodos de utilização, desde que o cliente seja previamente informado do volume de tráfego correspondente. Um destes limites referentes às despesas a pagar (limite financeiro aplicável por defeito) deve ser próximo, mas não superior a 50 EUR por um período de facturação mensal (excluindo IVA).
+
+Em alternativa, o prestador doméstico pode fixar limites expressos em volume, desde que o cliente seja previamente informado do montante financeiro correspondente. Um destes limites (o limite em termos de volume aplicável por defeito) deve corresponder a um montante financeiro não superior a 50 EUR de despesas a pagar por período de facturação mensal (excluindo IVA).
+
+O prestador doméstico pode ainda propor aos seus clientes de itinerância outros limites com limite máximos financeiros mensais diferentes, superiores ou inferiores.
+
+Até 1 de Julho de 2010, o limite aplicável por defeito referido no segundo e terceiro parágrafos deve ser aplicável a todos os clientes que não tenham optado por outro limite.
+
+Cada prestador doméstico assegura igualmente o envio de uma notificação para o telemóvel ou outro aparelho do cliente de itinerância, nomeadamente através de uma mensagem SMS, do correio electrónico ou de uma janela instantânea no computador, quando os serviços de itinerância de dados tiverem atingido 80 % do limite de volume ou financeiro acordado. Os clientes têm o direito de exigir que os seus operadores deixem de enviar tais notificações e têm o direito de exigir ao prestador doméstico, em qualquer momento e a título gratuito, que volte a prestar o referido serviço.
+
+De outro modo, quando este limite de volume ou financeiro for ultrapassado, deve ser enviada uma notificação para o telemóvel ou outro aparelho do cliente de itinerância. Esta notificação deve indicar o procedimento a seguir se o cliente desejar continuar a usufruir dos serviços em questão e os custos a suportar por cada unidade de consumo adicional. Se o cliente de itinerância não responder como requerido na notificação recebida, o prestador doméstico cessa imediatamente a prestação e a cobrança de serviços regulamentados de itinerância de dados ao cliente, salvo se e até este solicitar a continuação ou a renovação de tal prestação.
+
+A partir de 1 de Novembro de 2010, sempre que o cliente de itinerância pretender aderir à facilidade «limite de volume ou financeiro» ou desistir da mesma, a alteração deve ser efectuada gratuitamente no prazo de um dia útil a contar da recepção do pedido e não pode estar sujeita a condições ou restrições associadas aos outros elementos da assinatura.
+
+4. A partir de 1 de Julho de 2009:
+
+a) A tarifa grossista média que o operador de uma rede visitada pode cobrar ao operador da rede doméstica de um cliente de itinerância pela prestação de serviços regulamentados de itinerância de dados através daquela rede visitada não pode exceder um limite de salvaguarda de 1,00 EUR, 0,80 EUR e 0,50 EUR, respectivamente em 1 de Julho de 2009, 1 de Julho de 2010 e 1 de Julho de 2011, por cada megabyte de dados transmitido. A aplicação deste limite de salvaguarda não deve provocar qualquer distorção ou restrição da concorrência no mercado grossista de transmissão de dados em itinerância, nos termos da alínea b) do n.º 2 do artigo 8.º da Directiva-Quadro;
+
+b) Esta tarifa grossista média é aplicável entre qualquer par de operadores e calculada durante um período de doze meses ou, eventualmente, outro período mais curto remanescente antes da caducidade do presente regulamento;
+
+c) A tarifa grossista média referida na alínea a) é calculada dividindo a receita grossista total do operador da rede visitada proveniente dos operadores das redes domésticas a título da prestação de serviços regulamentados de itinerância de dados durante o período em apreço pelo número total de megabytes de dados efectivamente consumidos em consequência da prestação daqueles serviços durante o mesmo período, com agregação ao kilobyte.
