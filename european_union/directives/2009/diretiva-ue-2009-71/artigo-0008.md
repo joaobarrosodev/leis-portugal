@@ -1,0 +1,3 @@
+###### Artigo 8.º — Informação ao público
+
+Os Estados-Membros velam por que as informações relacionadas com a regulamentação da segurança nuclear sejam facultadas aos trabalhadores e ao público em geral. Esta obrigação inclui a garantia de que a autoridade reguladora competente informe o público nos domínios da sua competência. As informações são disponibilizadas ao público em conformidade com a legislação nacional e as obrigações internacionais, desde que tal não prejudique outros interesses, designadamente em matéria de segurança, reconhecidos na legislação nacional e nas obrigações internacionais.
