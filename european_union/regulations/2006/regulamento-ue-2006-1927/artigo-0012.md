@@ -1,12 +1,12 @@
 ###### Artigo 12.º — Processo orçamental
 
-1. As regras do FEG respeitam o disposto no ponto 28 do Acordo Interinstitucional e qualquer revisão dessa disposição.
+1. As regras do FEG respeitam o disposto no ponto 28 do Acordo Interinstitucional
 
 2. As dotações para o FEG são inscritas no orçamento geral da União Europeia a título de provisão através do processo orçamental normal, assim que a Comissão tiver identificado as margens suficientes e/ou as autorizações anuladas.
 
-3. Se a Comissão concluir que deve ser concedida uma contribuição financeira ao abrigo do FEG, apresenta à autoridade orçamental uma proposta de autorização das dotações correspondentes ao montante determinado nos termos do artigo 10.º e um pedido de transferência do montante para a rubrica orçamental relativa ao FEG. As propostas podem ser agrupadas em lotes.
+3. Se a Comissão concluir que deverá ser concedida uma contribuição financeira ao abrigo do FEG, apresenta à autoridade orçamental uma proposta de autorização das dotações correspondentes ao montante determinado nos termos do artigo 10.º e um pedido de transferência do montante para a rubrica orçamental relativa ao FEG. As propostas podem ser grupadas em lotes.
 
-As transferências respeitantes ao FEG são efectuadas nos termos do n.º 4 do artigo 24.º do Regulamento (CE, Euratom) n.º 1605/2002.
+As transferências respeitantes ao FEG são efectuadas nos termos do n.º 4 do artigo 24.º do Regulamento Financeiro.
 
 4. As propostas ao abrigo do n.º 3 devem incluir os seguintes elementos:
 

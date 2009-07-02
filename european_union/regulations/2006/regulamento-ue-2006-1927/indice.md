@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Acções elegíveis](artigo-0003.md)
 
+[Artigo 3.ºA — Pessoas elegíveis](artigo-0003-a.md)
+
 [Artigo 4.º — Tipo de contribuição financeira](artigo-0004.md)
 
 [Artigo 5.º — Candidaturas](artigo-0005.md)
@@ -46,14 +48,16 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc1-L_2006406PT.01000101-E0001) Parecer de 13 de Setembro de 2006 (ainda não publicado no JO).
+> ([^1^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0001)) JO C 318 de 23.12.2006, p. 38.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc2-L_2006406PT.01000101-E0002) Parecer de 11 de Outubro de 2006 (ainda não publicado no JO).
+> ([^2^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0002)) JO C 51 de 6.3.2007, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc3-L_2006406PT.01000101-E0003) Parecer do Parlamento Europeu de 13 de Dezembro de 2006(ainda não publicado no JO) e Decisão do Conselho de 19 de Dezembro de 2006.
+> ([^3^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Dezembro de 2006 (JO C 317 E de 23.12.2006, p. 432) e Decisão do Conselho de 19 de Dezembro de 2006.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc4-L_2006406PT.01000101-E0004) [JO C 139 de 14.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOC_2006_139_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0004)) JO C 139 de 14.6.2006, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc5-L_2006406PT.01000101-E0005) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0005)) JO L 248 de 16.9.2002, p. 1. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/4f39a827-712b-4ef9-ab29-d5e2bd69a441.0017.03/DOC_1#ntc6-L_2006406PT.01000101-E0006) [JO L 210 de 31.7.2006, p. 25](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0006)) JO L 225 de 12.8.1998, p. 16.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/b945b3fb-f798-4380-ba9f-069e4fb46f75.0018.03/DOC_1#src.E0007)) JO L 210 de 31.7.2006, p. 25. Regulamento com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1989/2006 (JO L 411 de 30.12.2006, p. 6).

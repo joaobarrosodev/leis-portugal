@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-30 | Regulamento (CE) n. o 1927/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006 |
+| 2009-07-02 | REGULAMENTO (CE) N. o 546/2009 |
