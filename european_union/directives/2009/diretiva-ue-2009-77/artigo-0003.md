@@ -1,0 +1,13 @@
+###### Artigo 3.º
+
+1. Em conformidade com a Directiva 91/414/CEE, até 30 de Junho de 2010, os Estados-Membros alterarão ou retirarão, se necessário, as autorizações existentes de produtos fitofarmacêuticos que contenham as substâncias activas clorsulfurão, ciromazina, dimetacloro, etofenproxe, lufenurão, penconazol, trialato e triflussulfurão.
+
+Até essa data, devem verificar, em especial, o cumprimento das condições do anexo I dessa directiva respeitantes ao clorsulfurão, à ciromazina, ao dimetacloro, ao etofenproxe, ao lufenurão, ao penconazol, ao trialato e ao triflussulfurão, com excepção das identificadas na parte B da entrada relativa a essas substâncias activas, e que o titular da autorização detém ou tem acesso a um processo que cumpra os requisitos do anexo II da directiva, em conformidade com as condições do artigo 13.º da mesma.
+
+2. Em derrogação ao n.º 1, os Estados-Membros devem reavaliar cada produto fitofarmacêutico autorizado que contenha clorsulfurão, ciromazina, dimetacloro, etofenproxe, lufenurão, penconazol, trialato ou triflussulfurão como única substância activa ou acompanhada de outras substâncias activas, todas elas incluídas no anexo I da Directiva 91/414/CEE, o mais tardar até 31 de Dezembro de 2009, em conformidade com os princípios uniformes estabelecidos no anexo VI da Directiva 91/414/CEE, com base num processo que cumpra as exigências do anexo III da mesma directiva e tendo em conta a parte B da entrada do seu anexo I relativa, respectivamente, ao clorsulfurão, à ciromazina, ao dimetacloro, ao etofenproxe, ao lufenurão, ao penconazol, ao trialato e ao triflussulfurão. Com base nessa avaliação, os Estados-Membros devem determinar se o produto satisfaz as condições estabelecidas no n.º 1, alíneas b), c), d) e e), do artigo 4.º da Directiva 91/414/CEE.
+
+Na sequência dessa determinação, os Estados-Membros:
+
+a) No caso de um produto que contenha clorsulfurão, ciromazina, dimetacloro, etofenproxe, lufenurão, penconazol, trialato ou triflussulfurão como única substância activa, devem, se necessário, alterar ou retirar a autorização até 30 de Junho de 2014; ou
+
+b) No caso de um produto que contenha clorsulfurão, ciromazina, dimetacloro, etofenproxe, lufenurão, penconazol, trialato ou triflussulfurão acompanhado de outras substâncias activas, devem, se necessário, alterar ou retirar a autorização até 30 de Junho de 2014 ou até à data fixada para essa alteração ou retirada na respectiva directiva ou directivas que acrescentaram a substância ou as substâncias relevantes ao anexo I da Directiva 91/414/CEE, caso esta última data seja posterior.
