@@ -82,9 +82,7 @@
 
 [II. SEMENTES COMERCIAIS](anexo-ii/ii-sementes-comerciais.md)
 
-## ANEXO III
-
-[PESO DOS LOTES E DAS AMOSTRAS](anexo-iii/peso-dos-lotes-e-das-amostras.md)
+[ANEXO III](anexo-iii/anexo.md)
 
 ## ANEXO IV
 
@@ -124,14 +122,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0001)) Parecer emitido em 9 de Abril de 2002 (ainda não publicado no Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0002)) JO L 169 de 10.7.1969, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
+> ([^2^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0002)) JO L 169 de 10.7.1969, p. 3. Directiva com a última redacção que lhe foi dada pela Directiva 98/96/CE (JO L 25 de 1.2.1999, p. 27).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0003)) Ver parte A do anexo VI.
+> ([^3^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0003)) Ver parte A do anexo VI.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0004)) Ver página 1 do presente Jornal Oficial.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^6^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#src.E0007)) JO 125 de 11.7.1966, p. 2289/66.

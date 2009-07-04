@@ -4,15 +4,15 @@
 
 a) Comercialização: a venda, a detenção com vista à venda, a oferta para venda e qualquer cessão, fornecimento ou transferência de sementes a terceiros, a título oneroso ou não, para fins de exploração comercial. Não será considerado comercialização o intercâmbio de sementes sem objectivos comerciais, designadamente as seguintes operações: — fornecimento de sementes a instituições oficiais de ensaio e inspecção, — fornecimento de sementes a prestadores de serviços, para processamento e embalagem, desde que estes não adquiram direitos sobre as sementes fornecidas. Não será considerado comercialização o fornecimento de sementes, sob determinadas condições, a prestadores de serviços, com vista à produção de determinadas matérias-primas agrícolas destinadas a fins industriais, ou à multiplicação de sementes para esse efeito, desde que estes não adquiram direitos, quer sobre as sementes, quer sobre o produto da colheita. O fornecedor de sementes facultará à autoridade de certificação uma cópia das partes correspondentes do contrato celebrado com o prestador de serviços, devendo este contrato incluir as normas e condições a que obedecem as sementes fornecidas. As condições de aplicação da presente directiva serão determinadas de acordo com o procedimento referido no n.º 2 do artigo 25.º;
 
-b) Plantas oleaginosas e de fibras: as plantas dos géneros e espécies seguintes: *Arachis hypogaea L.* Amendoim *Brassica juncea (L.) et Czernj. et Cosson* Mostarda da China *Brassica napus L. (partim)* Colza *Brassica nigra (L.) Koch* Mostarda *Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita *Cannabis sativa L.* Cânhamo *Carthamus tinctorius L.* Cártamo *Carum carvi L.* Cominhos *Glycine max (L.) Merr.* Soja *Gossypium spp.* Algodão *Helianthus annuus L.* Girassol *Linum usitatissimum L.* Linho têxtil, linho oleaginoso *Papaver somniferum L.* Dormideira *Sinapis alba L.* Mostarda branca
+b) Plantas oleaginosas e de fibras: as plantas dos géneros e espécies seguintes: *Arachis hypogaea L.* Amendoim [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** Mostarda da China *Brassica napus L. (partim)* Colza [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** Mostarda *Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita *Cannabis sativa L.* Cânhamo *Carthamus tinctorius L.* Cártamo *Carum carvi L.* Cominhos *Glycine max (L.) Merr.* Soja *Gossypium spp.* Algodão *Helianthus annuus L.* Girassol *Linum usitatissimum L.* Linho têxtil, linho oleaginoso [**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Papaver somniferum* L. — Papoila-dormideira**◄** Dormideira *Sinapis alba L.* Mostarda branca
 
 *Arachis hypogaea L.* Amendoim
 
-*Brassica juncea (L.) et Czernj. et Cosson* Mostarda da China
+[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica juncea* (L.) Czern.**◄** Mostarda da China
 
 *Brassica napus L. (partim)* Colza
 
-*Brassica nigra (L.) Koch* Mostarda
+[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Brassica nigra* (L.) W.D.J. Koch**◄** Mostarda
 
 *Brassica rapa L. var.* silvestris *(Lam.) Briggs* Nabita
 
@@ -30,7 +30,7 @@ b) Plantas oleaginosas e de fibras: as plantas dos géneros e espécies seguinte
 
 *Linum usitatissimum L.* Linho têxtil, linho oleaginoso
 
-*Papaver somniferum L.* Dormideira
+[**►M5**](http://publications.europa.eu/resource/celex/32009L0074) *Papaver somniferum* L. — Papoila-dormideira**◄** Dormideira
 
 *Sinapis alba L.* Mostarda branca
 

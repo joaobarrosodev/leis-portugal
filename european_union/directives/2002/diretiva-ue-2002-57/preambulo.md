@@ -8,17 +8,17 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#E0001)),
 
 Após consulta ao Comité Económico e Social,
 
-(1) A Directiva 69/208/CEE do Conselho, de 30 de Junho de 1969, relativa à comercialização de sementes de plantas oleaginosas e de fibras ([^2^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
+(1) A Directiva 69/208/CEE do Conselho, de 30 de Junho de 1969, relativa à comercialização de sementes de plantas oleaginosas e de fibras ([^2^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
 
 (2) A produção de plantas oleaginosas e de fibras, ocupa um lugar importante na agricultura da Comunidade.
 
 (3) Na cultura de plantas oleaginosas e de fibras os resultados satisfatórios dependem em larga medida da utilização de sementes adequadas.
 
-(4) Será obtida na Comunidade maior produtividade das culturas das plantas oleaginosas e de fibras através da aplicação pelos Estados-Membros de regras unificadas e tão rigorosas quanto possível no que respeita à escolha das variedades admitidas na comercialização. Pelo que, é estabelecido um catálogo comum das variedades das espécies das plantas agrícolas pela Directiva 2002/53/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#E0004)).
+(4) Será obtida na Comunidade maior produtividade das culturas das plantas oleaginosas e de fibras através da aplicação pelos Estados-Membros de regras unificadas e tão rigorosas quanto possível no que respeita à escolha das variedades admitidas na comercialização. Pelo que, é estabelecido um catálogo comum das variedades das espécies das plantas agrícolas pela Directiva 2002/53/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#E0004)).
 
 (5) É conveniente estabelecer em relação à Comunidade um sistema de certificação unificado baseado nas experiências adquiridas através da aplicação dos sistemas dos Estados-Membros e da Organização de Cooperação e Desenvolvimento Económicos. No âmbito da consolidação do mercado interno, é conveniente que o sistema comunitário seja aplicável à produção tendo em vista a comercialização e à comercialização dentro da Comunidade, sem possibilidade de derrogação unilateral por parte dos Estados-Membros susceptível de restringir a livre circulação de sementes na Comunidade.
 
@@ -50,7 +50,7 @@ Após consulta ao Comité Económico e Social,
 
 (19) Se, geralmente não existir no território de um Estado-Membro reprodução e a comercialização de sementes de certas espécies, convém prever a possibilidade de dispensar aquele Estado-Membro de aplicar as disposições da presente directiva relativamente às espécies em causa.
 
-(20) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão aprovadas nos termos da Decisão 1999/468/CE, do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/503bddb0-6289-40fc-9bff-384e98223b07.0018.03/DOC_1#E0005)).
+(20) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão aprovadas nos termos da Decisão 1999/468/CE, do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/ad2a25f5-9c1d-4849-a739-d82023b6cb0d.0018.03/DOC_1#E0005)).
 
 (21) A presente directiva não deve prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição das directivas que figuram na parte B do anexo VI,
 

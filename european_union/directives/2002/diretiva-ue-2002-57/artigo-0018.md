@@ -23,3 +23,5 @@ c) As embalagens ostentarem um rótulo oficial que contenha, pelo menos, as segu
 — a menção «sementes de pré-base»,
 
 — número de gerações anteriores às sementes das categorias «sementes certificadas» ou «sementes certificadas de primeira geração».
+
+O rótulo será branco com uma linha diagonal violeta.
