@@ -80,11 +80,9 @@
 
 ## ANEXO II
 
-[CONDIÇÕES A QUE DEVE OBEDECER A CULTURA](anexo-ii/condicoes-a-que-deve-obedecer-a-cultura.md)
+[CONDIÇÕES A QUE DEVEM OBEDECER AS SEMENTES](anexo-ii/condicoes-a-que-devem-obedecer-as-sementes.md)
 
-## ANEXO III
-
-[PESO DOS LOTES E DAS AMOSTRAS](anexo-iii/peso-dos-lotes-e-das-amostras.md)
+[ANEXO III](anexo-iii/anexo.md)
 
 ## ANEXO IV
 
@@ -106,8 +104,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1760/64.
+> ([^1^](http://publications.europa.eu/resource/cellar/be346c08-7b6f-4d1e-be94-5b08684b3b70.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1760/64.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacçao que lhe foi dada pala Decisão 2000/441/CE da Comissão (JO L 176 de 15.7.2000, p. 50).
+> ([^2^](http://publications.europa.eu/resource/cellar/be346c08-7b6f-4d1e-be94-5b08684b3b70.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacçao que lhe foi dada pala Decisão 2000/441/CE da Comissão (JO L 176 de 15.7.2000, p. 50).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9a208509-b8ea-4372-91b0-2a82044c39ee.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/be346c08-7b6f-4d1e-be94-5b08684b3b70.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.

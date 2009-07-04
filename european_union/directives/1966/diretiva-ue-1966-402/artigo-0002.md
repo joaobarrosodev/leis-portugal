@@ -4,8 +4,11 @@
 
 A. Cereais: As plantas das espécies seguintes destinadas à produção agrícola ou hortícola, com exclusão dos usos ornamentais:
 
-| Avena sativa L. | Aveia |
+| [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
 | --- | --- |
+| *Avena nuda* L. | Aveia-nua |
+| *Avena sativa* L. (inclui *A. byzantina* K. Koch) | Aveia |
+| *Avena strigosa* Schreb. | Aveia-negra, aveia-estrigosa |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |
 | Hordeum vulgare L. | Cevada |
 | [▼B](http://publications.europa.eu/resource/celex/31966L0402) |  |
@@ -16,18 +19,21 @@ A. Cereais: As plantas das espécies seguintes destinadas à produção agrícol
 | Secale cereale L. | Centeio |
 | [▼M16](http://publications.europa.eu/resource/celex/31986L0155) |  |
 | Sorgbum bicolor (L.) Moench | Sorgo |
-| Sorgbum sudanense (Piper) Stapf. | Sorgo do Sudão |
-| [▼M20](http://publications.europa.eu/resource/celex/31988L0380) |  |
-| X Triticosecale Wittm. | Tritical |
+| [**►M36**](http://publications.europa.eu/resource/celex/32009L0074) *Sorghum sudanense* (Piper) Stapf**◄** | Sorgo do Sudão |
+| [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
+| *xTriticosecale* Wittm. ex A. Camus | Híbridos resultantes do cruzamento de uma espécie do género *Triticum* com uma espécie do género *Secale* |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |
-| Triticum Aestivum L. emend. Fiori e Paol. | Trigo mole |
+| [**►M36**](http://publications.europa.eu/resource/celex/32009L0074) *Triticum aestivum* L.**◄** | Trigo mole |
 | Triticum durum Desf. | Trigo duro |
 | [▼B](http://publications.europa.eu/resource/celex/31966L0402) |  |
 | Triticum spelta L. | Espelta |
 | [▼M18](http://publications.europa.eu/resource/celex/31987L0120) |  |
 | Zea mais L. [**►M18**](http://publications.europa.eu/resource/celex/31987L0120) (partim)**◄** | Milho com excepção do popcorn e do milho doce |
 
-*Sorgbum bicolor (L) Moencb × Sorgbum sudanense (Piper) Stapf.* Híbridos resultantes do cruzamento entre o sorgo e a erva-do-sudão.
+| [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
+| --- | --- |
+| *Sorghum bicolor* (L) Moench × *Sorghum sudanense* (Piper) Stapf. | Híbridos resultantes do cruzamento entre o sorgo e a erva-do-sudão |
+| [▼M17](http://publications.europa.eu/resource/celex/31986L0320) |  |
 
 B. Variedades, híbridos e linhas puras do milho e *Sorghum* spp.:
 
