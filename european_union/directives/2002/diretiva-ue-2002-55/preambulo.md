@@ -8,11 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0001)),
 
 Após consulta ao Comité Económico e Social,
 
-(1) A Directiva 70/458/CEE do Conselho, de 29 de Setembro de 1970, respeitante à comercialização das sementes de produtos hortícolas ([^2^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
+(1) A Directiva 70/458/CEE do Conselho, de 29 de Setembro de 1970, respeitante à comercialização das sementes de produtos hortícolas ([^2^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0002)), foi por diversas vezes alterada de modo substancial ([^3^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0003)). É conveniente, por uma questão de lógica e clareza, proceder à codificação da referida directiva.
 
 (2) A produção de sementes de produtos hortícolas ocupa um lugar importante na agricultura da Comunidade.
 
@@ -42,9 +42,9 @@ Após consulta ao Comité Económico e Social,
 
 (15) Convém que se prevejam prescrições que reconheçam a equivalência dos exames e dos controlos das variedades efectuados em países terceiros.
 
-(16) Em consequência da evolução científica e técnica, é actualmente possível desenvolver variedades por modificação genética. Portanto, ao determinar se devem ser aceites variedades geneticamente modificadas na acepção da Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^4^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0004)), os Estados-Membros devem ter em conta os riscos relativos à sua disseminação voluntária no ambiente. Além disso, convém estabelecer as condições em que as variedades geneticamente modificadas são aceites.
+(16) Em consequência da evolução científica e técnica, é actualmente possível desenvolver variedades por modificação genética. Portanto, ao determinar se devem ser aceites variedades geneticamente modificadas na acepção da Directiva 90/220/CEE do Conselho, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^4^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0004)), os Estados-Membros devem ter em conta os riscos relativos à sua disseminação voluntária no ambiente. Além disso, convém estabelecer as condições em que as variedades geneticamente modificadas são aceites.
 
-(17) A regulamentação da comercialização de novos géneros alimentícios e de novos componentes de géneros alimentícios é efectuada pelo Regulamento (CE) n.º 258/97 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0005)). É, pois, conveniente que, ao decidirem aceitar variedades os Estados-Membros tenham igualmente em conta todos os riscos sanitários ligados aos géneros alimentícios. Além disso, convém estabelecer as condições nas quais estas variedades são aceites.
+(17) A regulamentação da comercialização de novos géneros alimentícios e de novos componentes de géneros alimentícios é efectuada pelo Regulamento (CE) n.º 258/97 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0005)). É, pois, conveniente que, ao decidirem aceitar variedades os Estados-Membros tenham igualmente em conta todos os riscos sanitários ligados aos géneros alimentícios. Além disso, convém estabelecer as condições nas quais estas variedades são aceites.
 
 (18) Tendo em conta a evolução científica e técnica convém estabelecer as regras relativas à admissão das variedades cujas sementes e propágulos são tratados quimicamente.
 
@@ -78,7 +78,7 @@ Após consulta ao Comité Económico e Social,
 
 (33) É conveniente a organização de experiências temporárias para procurar melhores soluções para substituir certas disposições da presente directiva.
 
-(34) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/11c0e7c8-318f-47b8-91bd-38cbb85d471c.0018.03/DOC_1#E0006)).
+(34) As medidas necessárias à execução da presente directiva serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/2afa4126-3109-4801-acf9-2ebf98dd5297.0018.03/DOC_1#E0006)).
 
 (35) A presente directiva não deve prejudicar as obrigações dos Estados-Membros relativas aos prazos de transposição das directivas que figuram na parte B do anexo VI,
 
