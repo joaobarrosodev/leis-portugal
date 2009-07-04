@@ -10,7 +10,7 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#E0001)),
 
 Tendo em conta o parecer do Comité Económico e Social,
 

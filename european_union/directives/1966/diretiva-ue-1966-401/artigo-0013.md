@@ -14,6 +14,6 @@ As restantes condições, incluindo a menção no rótulo da autorização técn
 
 No caso do terceiro travessão, as condições em que as misturas podem ser comercializadas serão determinadas nos termos do artigo 21.º
 
-2. Serão aplicáveis os artigos 8º, 9º, 10º C, 11º e 12º, bem como, sem prejuízo todavia, de que a etiqueta seja verde, os artigos 10º e 10º A. Para esse efeito, as pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**. A serão consideradas como pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B.
+[**►M28**](http://publications.europa.eu/resource/celex/31998L0095) 2.**◄** Serão aplicáveis os artigos 8º, 9º, 10º C, 11º e 12º, bem como, sem prejuízo todavia, de que a etiqueta seja verde, os artigos 10º e 10º A. Para esse efeito, as pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**. A serão consideradas como pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B.
 
 Todavia, para as pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A, o número de ordem atribuído oficialmente e previsto no nº 1, alínea b), do artigo 10º A não será exigido.

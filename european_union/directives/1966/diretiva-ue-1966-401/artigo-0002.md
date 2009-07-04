@@ -4,7 +4,7 @@
 
 A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 
-| a) | Gramineae | Gramíneas |
+| a) | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Poaceae* (*Gramineae*)**◄** | Gramíneas |
 | --- | --- | --- |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
 |  | *Agrostis canina L.* | Agróstis dos cães |
@@ -15,7 +15,7 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 | [▼B](http://publications.europa.eu/resource/celex/31966L0401) |  |  |
 |  | *Alopecurus* | Vulpino |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
-|  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Arrhenatherum elatius (L.) Beauv. ex J. et K. Presl.* **◄** | Erva de conta |
+|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Arrhenatherum elatius* (L.) P. Beauv. ex J. Presl & C. Presl**◄** | Erva de conta |
 | [▼M22](http://publications.europa.eu/resource/celex/31988L0380) |  |  |
 |  | *Bromus catharticus Vahl* | Bromo |
 |  | *Bromus sitchensis Trin.* | Bromo |
@@ -23,9 +23,14 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 | [▼B](http://publications.europa.eu/resource/celex/31966L0401) |  |  |
 |  | *Dactylis glomerata L.* | Dactilis |
 |  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Festuca arundinacea Schreber* **◄** | Festuca |
+| [▼M35](http://publications.europa.eu/resource/celex/32009L0074) |  |  |
+|  | *Festuca filiformis* Pourr | Festuca-de-folha-fina |
+| [▼B](http://publications.europa.eu/resource/celex/31966L0401) |  |  |
 |  | *Festuca ovina L. Festuca* | Ovina |
-|  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Festuca pratensis Hudson* **◄** | Festuca dos prados |
+|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Festuca pratensis* Huds.**◄** | Festuca dos prados |
 |  | *Festuca rubra L.* | Festuca vermelha |
+| [▼M35](http://publications.europa.eu/resource/celex/32009L0074) |  |  |
+|  | *Festuca trachyphylla* (Hack.) Krajina | Festuca-de-casca-dura |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
 |  | *Lolium multiflorum Lam.* | Azevém da Itália (incluindo o azevém Westerwold) |
 |  | *Lolium perenne L.* | Azevém inglês |
@@ -33,7 +38,7 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 | [▼M22](http://publications.europa.eu/resource/celex/31988L0380) |  |  |
 |  | *Phalaris aquatica L.* | Planta de Harding |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
-|  | *Phleum bertolonii DC.* | Fléole bulbeuse |
+|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Phleum nodosum* L.**◄** | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Fléolo-pequeno**◄** |
 | [▼B](http://publications.europa.eu/resource/celex/31966L0401) |  |  |
 |  | *Phleum pratense L* | Rabo de gato |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
@@ -47,9 +52,9 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 | [▼M25](http://publications.europa.eu/resource/celex/31992L0019) |  |  |
 |  | A presente definição abrange igualmente os seguintes híbridos resultantes do cruzamento entre as espécies supracitadas: |  |
 | [▼M32](http://publications.europa.eu/resource/celex/32004L0055) |  |  |
-|  | *Festuca* spp. x *Lolium* spp. | Híbridos resultantes do cruzamento de uma espécie do género *Festuca* com uma espécie do género *Lolium* (x *Festulolium*) |
+|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *xFestulolium* Asch. & Graebn.**◄** | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Híbridos resultantes do cruzamento de uma espécie do género *Festuca* com uma espécie do género *Lolium* **◄** |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
-| *b)* | *Leguminosae* | Leguminosas |
+| *b)* | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Fabaceae* (*Leguminosae*)**◄** | Leguminosas |
 | [▼M34](http://publications.europa.eu/resource/celex/32007L0072) |  |  |
 |  | *Galega orientalis* Lam. | Galega oriental |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
@@ -57,13 +62,13 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 |  | *Lotus corniculatus L.* | Cornichão |
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
 |  | *Lupinus albus L.* | Tremoço branco |
-|  | *Lupinus angustifolius L.* | Tremoço azul |
+|  | *Lupinus angustifolius L.* | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Tremoço-de-folha-estreita**◄** |
 |  | *Lupinus luteus L.* | Tremoço amarelo |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
 |  | *Medicago lupulina L.* | Luzerna lupulina |
 |  | *Medicago sativa L.* | Lucerna |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
-|  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Medicago × varia Martyn* **◄** | Luzerna |
+|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Medicago × varia Martyn* **◄** | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Luzerna-híbrida**◄** |
 |  | *Onobrychis viciifolia Scop.* | Sanfeno |
 |  | *Pisum sativum L. (partim)* | Ervilha forrageira |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |

@@ -86,15 +86,13 @@
 
 ### CONDIÇÕES A QUE DEVEM OBEDECER AS SEMENTES
 
-[I. SEMEMTES CERTIFICADAS](anexo-ii/i-sememtes-certificadas.md)
+[I. SEMENTES CERTIFICADAS](anexo-ii/i-sementes-certificadas.md)
 
 [II. SEMENTES DE BASE](anexo-ii/ii-sementes-de-base.md)
 
-[III. SEMENTES COMERCIALES](anexo-ii/iii-sementes-comerciales.md)
+[III. SEMENTES COMERCIAIS](anexo-ii/iii-sementes-comerciais.md)
 
-## ANEXO III
-
-[PESO DOS LOTES E DAS AMOSTRAS](anexo-iii/peso-dos-lotes-e-das-amostras.md)
+[ANEXO III](anexo-iii/anexo.md)
 
 ## ANEXO IV
 
@@ -122,14 +120,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1751.
+> ([^1^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0001)) JO nº 109 de 9. 7. 1964, p. 1751.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
+> ([^2^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0002)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0003)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8d760829-2694-4ea5-b453-5f1985d672e7.0018.03/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
+> ([^6^](http://publications.europa.eu/resource/cellar/29bb844a-dc81-440e-948e-d0fdafc58710.0018.03/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
