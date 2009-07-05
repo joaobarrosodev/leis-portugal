@@ -10,7 +10,7 @@ b) Concurso e semana em que participa;
 
 c) Prognósticos efectuados;
 
-d) Número do JOKER, se o houver;
+d) (Revogada);
 
 e) Número de apostas;
 
@@ -47,5 +47,7 @@ b) A cópia de segurança dos ditos suportes tenha sido enviadoa pelo órgão de
 13 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
 14 - Se as apostas não puderem, por qualquer motivo, participar no concurso, cabe à direcção do Departamento de Jogos decidir se os apostadores têm direito à devolução dos montantes que tiverem pago ou ao pagamento dos prémios a que teriam direito se as apostas tivessem validamente participado no concurso, ouvido o júri de reclamações.
+
+> Alterado pelo/a [Portaria n.º 699/2009 - Diário da República n.º 126/2009, Série I de 2009-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/699-2009-491913), em vigor a partir de 2009-07-05
 
 > Alterado pelo/a [Portaria n.º 1528/2004 - Diário da República n.º 305/2004, Série I-B de 2004-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1528-2004-350143), em vigor a partir de 2005-01-01
