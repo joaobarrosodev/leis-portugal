@@ -18,7 +18,7 @@ f) Os prémios superiores a (euro) 150 podem ser pagos por crédito na conta ban
 
 g) Quando o recibo emitido pelo terminal do sistema de registo e validação informática não for lido num terminal, pode o jogador enviar o mesmo para o Departamento de Jogos, que comprovará a sua autenticidade e, caso se verifique que o recibo incorpora o direito a prémio, emitirá outro documento que permita o respectivo pagamento.
 
-3 - Os prémios de apostas registadas através do sistema de registo e validação informática inferiores a (euro) 150 são postos a pagamento com os prémios do jogo principal com que tenham sido registadas.
+3 - Os prémios de apostas registadas através do sistema de registo e validação informática de valor igual ou inferior a (euro) 150 são postos a pagamento no dia seguinte ao do respectivo sorteio.
 
 4 - O pagamento dos prémios do JOKER que constam de um recibo de «5 semanas» é efectuado nos termos do números anteriores, sendo que o jogador entregará o recibo premiado e o terminal emitirá um recibo de troca para as semanas remanescentes do qual constam todos os elementos do recibo entregue.
 
@@ -65,5 +65,7 @@ e) Quando haja lugar à apresentação de credencial, em lugar do recibo extravi
 17 - Os prémios atribuídos a incapazes só podem ser pagos aos seus legais representantes.
 
 18 - Sempre que o prémio seja de valor igual ou superior ao estabelecido na Lei n.º 11/2004, de 27 de Março, é obrigatória a identificação do apresentante do título através de documento de identificação com fotografia, nos termos aí estabelecidos.
+
+> Alterado pelo/a [Portaria n.º 699/2009 - Diário da República n.º 126/2009, Série I de 2009-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/699-2009-491913), em vigor a partir de 2009-07-05
 
 > Alterado pelo/a [Portaria n.º 867/2006 - Diário da República n.º 165/2006, Série I de 2006-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/867-2006-540804), em vigor a partir de 2006-09-02, produz efeitos a partir de 2006-07-12

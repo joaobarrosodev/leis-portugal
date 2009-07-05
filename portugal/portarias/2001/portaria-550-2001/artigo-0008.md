@@ -32,32 +32,48 @@ g) Números de código e de controlo;
 
 h) Dia e hora em que é efectuado o registo e validação no sistema central.
 
-6 - Sem a validação e registo no sistema central, as apostas não participam no concurso.
+6 - Quando o jogo principal é o EUROMILHÕES o terminal emite dois recibos autónomos para cada um dos jogos, e do recibo do JOKER constam os seguintes dados:
 
-7 - O concorrente efectuará o pagamento correspondente às apostas registadas e validadas informaticamente antes de o mediador dos jogos da Santa Casa da Misericórdia de Lisboa lhe entregar o(s) recibo(s) emitido(s) pelo terminal.
+a) Concurso(s) e semana(s) em que participa;
 
-8 - O mediador dos jogos da Santa Casa da Misericórdia de Lisboa não pode entregar o recibo ao jogador antes de receber o pagamento correspondente.
+b) Número do JOKER;
 
-9 - Quando, por qualquer motivo, o jogador não pague imediatamente as apostas referentes ao jogo principal e ao JOKER, as apostas serão todas anuladas; tal facto constará de outro recibo emitido pelo terminal, que será enviado ao Departamento de Jogos pelo mediador dos jogos da Santa Casa da Misericórdia de Lisboa juntamente com o recibo anulado, não podendo, em caso algum, ser entregue ao jogador nem o recibo anulado nem o recibo de cancelamento.
+c) Valor da(s) aposta(s) no JOKER;
 
-10 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitem, conforme o que ocorrer primeiro, sendo sempre emitido recibo de cancelamento.
+d) Números de código e de controlo;
 
-11 - O recibo anulado nunca pode ser entregue ao jogador.
+e) Dia e hora em que é efectuado o registo e validação no sistema central;
 
-12 - O recibo emitido pelo terminal de jogo no sistema de registo e validação informático é o único título válido para solicitar o pagamento dos prémios e constitui a única prova de participação nos concursos.
+f) Tipo do jogo principal ao qual a aposta do JOKER está associada.
 
-13 - Para todos os efeitos, o recibo ficará identificado pelos números de controlo que nele figuram.
+7 - Sem a validação e registo no sistema central, as apostas não participam no concurso.
 
-14 - A participação nos concursos mediante registo e validação informático só é válida quando:
+8 - O concorrente efectuará o pagamento correspondente às apostas registadas e validadas informaticamente antes de o mediador dos jogos da Santa Casa da Misericórdia de Lisboa lhe entregar o(s) recibo(s) emitido(s) pelo terminal.
+
+9 - O mediador dos jogos da Santa Casa da Misericórdia de Lisboa não pode entregar o recibo ao jogador antes de receber o pagamento correspondente.
+
+10 - Quando, por qualquer motivo, o jogador não pague imediatamente as apostas referentes ao jogo principal e ao JOKER, as apostas serão todas anuladas; tal facto constará de outro recibo emitido pelo terminal, que será enviado ao Departamento de Jogos pelo mediador dos jogos da Santa Casa da Misericórdia de Lisboa juntamente com o recibo anulado, não podendo, em caso algum, ser entregue ao jogador nem o recibo anulado nem o recibo de cancelamento.
+
+11 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitem, conforme o que ocorrer primeiro, sendo sempre emitido recibo de cancelamento.
+
+12 - O recibo anulado nunca pode ser entregue ao jogador.
+
+13 - O recibo emitido pelo terminal de jogo no sistema de registo e validação informático é o único título válido para solicitar o pagamento dos prémios e constitui a única prova de participação nos concursos.
+
+14 - Para todos os efeitos, o recibo ficará identificado pelos números de controlo que nele figuram.
+
+15 - A participação nos concursos mediante registo e validação informático só é válida quando:
 
 a) O número do JOKER tenha sido registado validamente e não tenha sido anulado nos suportes informáticos do sistema central, de acordo com os requisitos e os procedimentos estabelecidos no presente Regulamento;
 
 b) A cópia de segurança dos ditos suportes se encontre em poder do júri dos concursos e arquivada, sob sua custódia, em lugar de segurança, antes do começo quer dos jogos do concurso, ou do sorteio, do jogo principal quer do sorteio do número do JOKER.
 
-15 - Para todos os efeitos, entender-se-á como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassette ou banda magnética, ou outro, em que se encontrem gravadas as apostas correspondentes a cada concurso.
+16 - Para todos os efeitos, entender-se-á como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassette ou banda magnética, ou outro, em que se encontrem gravadas as apostas correspondentes a cada concurso.
 
-16 - O Departamento de Jogos pode criar o cartão de jogador, no qual constem a sua identificação e ou os prognósticos relativamente aos quais a aposta do JOKER está associada, o número de JOKER, o número da conta bancária a debitar/creditar e o saldo para o jogo.
+17 - O Departamento de Jogos pode criar o cartão de jogador, no qual constem a sua identificação e ou os prognósticos relativamente aos quais a aposta do JOKER está associada, o número de JOKER, o número da conta bancária a debitar/creditar e o saldo para o jogo.
 
-17 - O Departamento de Jogos poderá autorizar outros meios e suportes para o registo de apostas, nomeadamente telefone fixo ou móvel, Internet, televisão ou qualquer outro que venha a ser decidido e publicitado pela Direcção do Departamento de Jogos.
+18 - O Departamento de Jogos poderá autorizar outros meios e suportes para o registo de apostas, nomeadamente telefone fixo ou móvel, Internet, televisão ou qualquer outro que venha a ser decidido e publicitado pela Direcção do Departamento de Jogos.
 
-18 - Relativamente às apostas efectuadas com utilização dos meios previstos no número anterior, as únicas provas de participação nos concursos são os registos informáticos do sistema central da Santa Casa da Misericórdia de Lisboa.
+19 - Relativamente às apostas efectuadas com utilização dos meios previstos no número anterior, as únicas provas de participação nos concursos são os registos informáticos do sistema central da Santa Casa da Misericórdia de Lisboa.
+
+> Alterado pelo/a [Portaria n.º 699/2009 - Diário da República n.º 126/2009, Série I de 2009-07-02](https://diariodarepublica.pt/dr/detalhe/portaria/699-2009-491913), em vigor a partir de 2009-07-05
