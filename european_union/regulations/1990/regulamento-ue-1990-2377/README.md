@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-20 | REGULAMENTO (CE) N. o 1064/2007 e mais 2 atos |
 | 2008-05-05 | REGULAMENTO (CE) N. o 61/2008 e mais 1 ato |
 | 2008-08-16 | REGULAMENTO (CE) N. o 542/2008 |
+| 2009-07-06 | leis-portugal (ato por identificar) |
