@@ -2,7 +2,7 @@
 
 1. Medicamentos desenvolvidos por meio de um dos seguintes processos biotecnológicos: — tecnologia do ADN recombinante, — expressão controlada da codificação de genes para proteínas biologicamente activas em procariotas e eucariotas incluindo células mamíferas transformadas, — métodos de hibridoma e de anticorpos monoclonais.
 
-1 *bis.* Medicamentos de terapia avançada, tal como definidos no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^25^](http://publications.europa.eu/resource/cellar/fbc86592-428d-4bf3-99a7-aeab03be6787.0018.03/DOC_1#E0025))
+1 *bis.* Medicamentos de terapia avançada, tal como definidos no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^26^](http://publications.europa.eu/resource/cellar/99180654-9725-4d44-af65-869d304033d0.0018.03/DOC_1#E0026))
 
 2. Medicamentos veterinários, destinados a ser utilizados sobretudo como potenciadores de rendimento a fim de promover o crescimento dos animais tratados ou aumentar a sua produtividade.
 

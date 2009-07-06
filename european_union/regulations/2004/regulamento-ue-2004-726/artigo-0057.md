@@ -16,7 +16,7 @@ e) Assistir os Estados-Membros na rápida comunicação da informação respeita
 
 f) Divulgar adequadamente ao público as informações em matéria de farmacovigilância;
 
-g) Dar parecer sobre os limites máximos aceitáveis de resíduos de medicamentos veterinários nos alimentos de origem animal, em conformidade com o Regulamento (CEE) n.º 2377/90;
+g) Dar parecer sobre os limites máximos de resíduos de medicamentos veterinários e de produtos biocidas utilizados na criação de animais que podem ser aceites em alimentos de origem animal, em conformidade com o Regulamento (CE) n.º 470/2009 do Parlamento Europeu e do Conselho, de 6 de Maio de 2009, que prevê procedimentos comunitários para o estabelecimento de limites máximos de resíduos de substâncias farmacologicamente activas nos alimentos de origem animal ([^19^](http://publications.europa.eu/resource/cellar/99180654-9725-4d44-af65-869d304033d0.0018.03/DOC_1#E0019));
 
 h) Prestar aconselhamento científico sobre a utilização de antibióticos em animais criados para produção de alimentos, a fim de minimizar a ocorrência de resistência bacteriana na Comunidade; este aconselhamento será actualizado quando for necessário;
 
@@ -42,7 +42,7 @@ r) Coordenar a fiscalização da qualidade dos medicamentos introduzidos no merc
 
 s) Transmitir anualmente à autoridade orçamental todas as informações pertinentes sobre o resultado dos procedimentos de avaliação;
 
-t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^19^](http://publications.europa.eu/resource/cellar/fbc86592-428d-4bf3-99a7-aeab03be6787.0018.03/DOC_1#E0019)).
+t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^20^](http://publications.europa.eu/resource/cellar/99180654-9725-4d44-af65-869d304033d0.0018.03/DOC_1#E0020)).
 
 2. A base de dados prevista na alínea l) do n.º 1 contém, nomeadamente, o resumo das características do medicamento, o folheto informativo destinado ao doente ou ao utilizador e as informações contidas na rotulagem. Deve ser desenvolvida por etapas, tendo prioritariamente em vista os medicamentos autorizados ao abrigo do presente regulamento, bem como os medicamentos autorizados ao abrigo do Capítulo 4 do Título III da Directiva 2001/83/CE e do Capítulo 4 do Título III da Directiva 2001/82/CE. Esta base de dados deve ser alargada, em seguida, a qualquer medicamento introduzido no mercado comunitário.
 
