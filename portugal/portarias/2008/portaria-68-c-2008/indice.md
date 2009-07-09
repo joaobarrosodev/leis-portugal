@@ -8,6 +8,8 @@
 
 [Artigo 3.º — A presente portaria entra em vigor no dia](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Objecto, organização e funcionamento

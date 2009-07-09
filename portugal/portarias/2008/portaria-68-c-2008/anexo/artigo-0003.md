@@ -2,10 +2,12 @@
 
 1 - Compete ao GRAL proceder à selecção dos mediadores para integrarem as listas de mediadores penais.
 
-2 - As listas de mediadores penais encontram-se organizadas por ordem alfabética e por comarca.
+2 - As listas de mediadores penais são organizadas nos termos de despacho do director do Gabinete para a Resolução Alternativa de Litígios.
 
 3 - Compete ao GRAL assegurar a manutenção e actualização das listas de mediadores penais, bem como a sua disponibilização aos serviços do Ministério Público.
 
 4 - Os procedimentos a observar para a selecção e inscrição nas listas referidas nos números anteriores são definidos no Regulamento do Procedimento de Selecção de Mediadores Penais.
 
 5 - Os mediadores habilitados e inscritos nas listas do SMP são contratados em regime de prestação de serviços, por períodos anuais, susceptíveis de renovação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 732/2009 - Diário da República n.º 130/2009, Série I de 2009-07-08](https://diariodarepublica.pt/dr/detalhe/portaria/732-2009-492449), em vigor a partir de 2009-07-09
