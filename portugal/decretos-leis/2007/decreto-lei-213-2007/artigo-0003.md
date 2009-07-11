@@ -30,4 +30,8 @@ m) Participar na coordenação das actividades de cooperação técnica desenvol
 
 n) Colaborar na concepção, elaboração, definição e avaliação da política de emprego, de que é órgão executor.
 
+o) Realizar acções de acompanhamento, verificação e auditoria aos apoios, financeiros ou técnicos, concedidos no âmbito das medidas de emprego e formação profissional de que seja executor.
+
 3 - Para prosseguir as suas atribuições quanto ao desenvolvimento dos ofícios e das microempresas artesanais, bem como das relativas ao desenvolvimento do mercado social de emprego, o IEFP, I. P., assegurará a constituição das estruturas que garantam a participação das entidades relevantes nas respectivas áreas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 157/2009 - Diário da República n.º 132/2009, Série I de 2009-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2009-492396), em vigor a partir de 2009-07-11, produz efeitos a partir de 2007-06-01

@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Conselhos consultivos regionais](artigo-0007.md)
 
+[Artigo 7.º-A — Delegações regionais](artigo-0007-a.md)
+
 [Artigo 8.º — Comissão de fiscalização](artigo-0008.md)
 
 [Artigo 9.º — Organização interna](artigo-0009.md)
@@ -45,3 +47,5 @@
 [Artigo 21.º — Norma revogatória](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)

@@ -15,3 +15,5 @@ Mantém-se também uma estrutura desconcentrada e com forte pendor regionalizado
 Assim:
 
 Ao abrigo do disposto no n.º 1 do artigo 9.º da Lei n.º 3/2004, de 15 de Janeiro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Retificado pelo/a [Declaração de Rectificação n.º 72/2007 - Diário da República n.º 144/2007, Série I de 2007-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/72-2007-636421), em vigor a partir de 2007-06-01
