@@ -962,7 +962,7 @@
 
 [C. Caso confirmado](anexo/c-caso-confirmado-48.md)
 
-### NOVO VÍRUS DA GRIPE A (H1N1) [O CHAMADO VÍRUS DA GRIPE SUÍNA A (H1N1) E VÍRUS DA GRIPE MEXICANA] ([^15^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#E0015))
+### GRIPE A(H1N1)
 
 [Critérios clínicos](anexo/criterios-clinicos-52.md)
 
@@ -980,32 +980,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0002)) JO L 28 de 3.2.2000, p. 50.
+> ([^2^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0002)) JO L 28 de 3.2.2000, p. 50.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0003)) European Centre for the Epidemiological Monitoring of AIDS. 1993 revision of the European AIDS surveillance case definition. *AIDS Surveillance in Europe*, Quarterly Report 1993; n.º 37, p. 23-28.
+> ([^3^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0003)) European Centre for the Epidemiological Monitoring of AIDS. 1993 revision of the European AIDS surveillance case definition. *AIDS Surveillance in Europe*, Quarterly Report 1993; n.º 37, p. 23-28.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0004)) European Centre for the Epidemiological Monitoring of AIDS. European case definition for AIDS surveillance in children — revision 1995. *HIV/AIDS Surveillance in Europe*, Quarterly Report 1995; n.º 48, p. 46-53.
+> ([^4^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0004)) European Centre for the Epidemiological Monitoring of AIDS. European case definition for AIDS surveillance in children — revision 1995. *HIV/AIDS Surveillance in Europe*, Quarterly Report 1995; n.º 48, p. 46-53.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0005)) Ver Gabinete Internacional das Epizootias — OIE — e Sistema de Notificação de Doenças Animais (SNDA) da Comissão Europeia (SANCO), disponível em: http://www.oie.int/eng/en_index.htm e http://ec.europa.eu/food/animal/diseases/adns/index_en.htm#
+> ([^5^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0005)) Ver Gabinete Internacional das Epizootias — OIE — e Sistema de Notificação de Doenças Animais (SNDA) da Comissão Europeia (SANCO), disponível em: http://www.oie.int/eng/en_index.htm e http://ec.europa.eu/food/animal/diseases/adns/index_en.htm#
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0006)) Não são abrangidas aves aparentemente que tenham sido abatidas nomeadamente na caça.
+> ([^6^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0006)) Não são abrangidas aves aparentemente que tenham sido abatidas nomeadamente na caça.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0007)) Depressão, ansiedade, apatia, isolamento, ideias delirantes.
+> ([^7^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0007)) Depressão, ansiedade, apatia, isolamento, ideias delirantes.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0008)) Inclui dor evidente e/ou disestesias.
+> ([^8^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0008)) Inclui dor evidente e/ou disestesias.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0009)) O traçado característico do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
+> ([^9^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0009)) O traçado característico do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0010)) A aparência típica do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
+> ([^10^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0010)) A aparência típica do EEG na DCJ esporádica consiste em complexos periódicos generalizados com uma frequência aproximada de um por segundo. Estes podem ser observados ocasionalmente nas fases terminais da vDCJ.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0011)) A biópsia de amígdala não é um exame de rotina nem é recomendada em casos em que o EEG tem a aparência típica da DCJ esporádica, mas pode ser útil em casos suspeitos nos quais as características clínicas são compatíveis com a vDCJ e a IRM não revela um sinal pulvinar elevado.
+> ([^11^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0011)) A biópsia de amígdala não é um exame de rotina nem é recomendada em casos em que o EEG tem a aparência típica da DCJ esporádica, mas pode ser útil em casos suspeitos nos quais as características clínicas são compatíveis com a vDCJ e a IRM não revela um sinal pulvinar elevado.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0012)) Caso haja suspeitas de rubéola durante a gravidez, é necessário confirmar os resultados positivos IgM da *rubella* (por exemplo, um teste específico de avidez IgG que demonstre um baixo nível da mesma). Em certas situações, como no caso de surtos de rubéola confirmada, a detecção de *Rubellavirus* IgM pode ser considerada confirmativa se não se tratar de grávidas.
+> ([^12^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0012)) Caso haja suspeitas de rubéola durante a gravidez, é necessário confirmar os resultados positivos IgM da *rubella* (por exemplo, um teste específico de avidez IgG que demonstre um baixo nível da mesma). Em certas situações, como no caso de surtos de rubéola confirmada, a detecção de *Rubellavirus* IgM pode ser considerada confirmativa se não se tratar de grávidas.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0013)) Considera-se contacto estreito uma pessoa que tenha cuidado de um doente com SARS, tenha convivido com ele ou tenha tido contacto directo com as respectivas secreções respiratórias, fluidos corporais e/ou excreções (por exemplo, fezes).
+> ([^13^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0013)) Considera-se contacto estreito uma pessoa que tenha cuidado de um doente com SARS, tenha convivido com ele ou tenha tido contacto directo com as respectivas secreções respiratórias, fluidos corporais e/ou excreções (por exemplo, fezes).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0014)) Neste contexto, o termo «profissional da saúde» inclui todo o pessoal hospitalar. A definição de serviço de saúde no qual se verificam as ocorrências depende da situação local. A dimensão do serviço pode variar entre a totalidade do centro de saúde, se for pequeno, a uma unidade ou secção de um grande hospital terciário.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#src.E0015)) O nome será alterado de acordo com a definição fornecida pela Organização Mundial de Saúde.
+> ([^14^](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#src.E0014)) Neste contexto, o termo «profissional da saúde» inclui todo o pessoal hospitalar. A definição de serviço de saúde no qual se verificam as ocorrências depende da situação local. A dimensão do serviço pode variar entre a totalidade do centro de saúde, se for pequeno, a uma unidade ou secção de um grande hospital terciário.

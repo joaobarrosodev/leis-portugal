@@ -8,4 +8,4 @@ E
 
 — E
 
-— um EEG negativo relativamente à CJD esporádica [(11)](http://publications.europa.eu/resource/cellar/c1708702-e032-49ec-a474-ae3a8ff62c16.0018.03/DOC_1#E0010).
+— um EEG negativo relativamente à CJD esporádica [(11)](http://publications.europa.eu/resource/cellar/6cc5130a-d82c-482f-b3d1-0fe56328db55.0018.03/DOC_1#E0010).
