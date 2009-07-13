@@ -1,0 +1,16 @@
+# Portaria n.º 745/2009
+
+Aprova o Regulamento de Aplicação da Acção n.º 4.2.2, «Redes Temáticas de Informação e Divulgação», da medida n.º
+
+- Identificador: `pt:dre:492431:por`
+- Texto consolidado: Diário da República Eletrónico (DRE)
+- Registo no leis-portugal: `data/portugal/portarias/2009/portaria-745-2009.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2009-07-13 | Portaria n.º 745/2009 |
