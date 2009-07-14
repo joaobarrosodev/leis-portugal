@@ -10,7 +10,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 1998, que institui uma rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/cca1f4b9-6851-41fd-b291-d7394af16ee8.0018.03/DOC_1#E0001)) e, nomeadamente, os seus artigos 1.º e 7.º,
+Tendo em conta a Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 1998, que institui uma rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/6022e537-a4b0-4d03-83c5-90b501b87500.0018.03/DOC_1#E0001)) e, nomeadamente, os seus artigos 1.º e 7.º,
 
 (1) Nos termos da Decisão n.º 2119/98/CE deve ser instituída uma rede a nível comunitário para fomentar a cooperação e a coordenação entre os Estados-Membros, com o apoio da Comissão, a fim de melhorar a prevenção e o controlo, na Comunidade, das categorias de doenças transmissíveis enumeradas no anexo à decisão. Esta rede deve ser utilizada para a vigilância epidemiológica daquelas doenças e para o estabelecimento de um sistema de alerta rápido e de resposta;
 

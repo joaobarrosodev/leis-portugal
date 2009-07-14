@@ -6,6 +6,8 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Artigo 2.º-A](artigo-0002-a.md)
+
 [Artigo 3.º](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
@@ -36,6 +38,14 @@
 
 [4. Informação ao grande público e aos profissionais competentes](anexo-ii/4-informacao-ao-grande-publico-e-aos-profissionais-competent.md)
 
+## ANEXO III
+
+[Lista indicativa de dados pessoais para efeitos de identificação de contactos](anexo-iii/lista-indicativa-de-dados-pessoais-para-efeitos-de-identific.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cca1f4b9-6851-41fd-b291-d7394af16ee8.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/6022e537-a4b0-4d03-83c5-90b501b87500.0018.03/DOC_1#src.E0001)) JO L 268 de 3.10.1998, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/6022e537-a4b0-4d03-83c5-90b501b87500.0018.03/DOC_1#src.E0002)) JO L 281 de 23.11.1995, p. 31.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/6022e537-a4b0-4d03-83c5-90b501b87500.0018.03/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
