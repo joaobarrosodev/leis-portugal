@@ -1,6 +1,6 @@
 ###### Artigo 46.º-A
 
-1. As sociedades cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado na acepção do ponto 14 do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^9^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#E0009)), devem incluir uma declaração sobre a governação da sociedade nos seus relatórios anuais. Essa declaração deve ser incluída como uma secção específica do relatório anual e conter, pelo menos, as seguintes informações:
+1. As sociedades cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado na acepção do ponto 14 do n.º 1 do artigo 4.º da Directiva 2004/39/CE do Parlamento Europeu e do Conselho de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^9^](http://publications.europa.eu/resource/cellar/bd9d98c2-912f-4825-8b8e-012784ac4caa.0018.03/DOC_1#E0009)), devem incluir uma declaração sobre a governação da sociedade nos seus relatórios anuais. Essa declaração deve ser incluída como uma secção específica do relatório anual e conter, pelo menos, as seguintes informações:
 
 a) Uma referência:
 
@@ -14,7 +14,7 @@ b) Na medida em que uma sociedade, nos termos da legislação nacional, divirja 
 
 c) Uma descrição dos principais elementos dos sistemas de controlo interno e de gestão de riscos da sociedade relativamente ao processo de divulgação de informação financeira;
 
-d) As informações requeridas nas alíneas c), d), f), h) e i) do n.º 1 do artigo 10.º da Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^10^](http://publications.europa.eu/resource/cellar/6dc43a2e-ff41-4af8-ae50-214c02e54404.0018.03/DOC_1#E0010)), caso tal directiva seja aplicável à sociedade;
+d) As informações requeridas nas alíneas c), d), f), h) e i) do n.º 1 do artigo 10.º da Directiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa às ofertas públicas de aquisição ([^10^](http://publications.europa.eu/resource/cellar/bd9d98c2-912f-4825-8b8e-012784ac4caa.0018.03/DOC_1#E0010)), caso tal directiva seja aplicável à sociedade;
 
 e) Salvo se estas informações já estiverem plenamente previstas nas disposições legais ou regulamentares nacionais, o funcionamento da assembleia de accionistas e os seus principais poderes, bem como uma descrição dos direitos dos accionistas e do modo como podem ser exercidos;
 
