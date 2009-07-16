@@ -1,6 +1,6 @@
 ###### Artigo 11º
 
-1. Os Estados-membros podem, sem prejuízo do disposto no nº 2 do artigo (SIC! dos artigos) 5º e 6º, dispensar da obrigação prevista no nº 1 do artigo 1º qualquer empresa-mãe que esteja sujeita ao respectivo direito nacional e seja também uma empresa filial, desde que a sua própria empresa-mãe não esteja ao direito de um Estado-membro, se todas as condições seguintes estiverem preenchidas:
+1. Os Estados-membros podem, sem prejuízo do disposto no nº 2 dos artigos 5º e 6º, dispensar da obrigação prevista no nº 1 do artigo 1º qualquer empresa-mãe que esteja sujeita ao respectivo direito nacional e seja também uma empresa filial, desde que a sua própria empresa-mãe não esteja ao direito de um Estado-membro, se todas as condições seguintes estiverem preenchidas:
 
 a) A empresa dispensada, bem como, sem prejuízo dos [**►M5**](http://publications.europa.eu/resource/celex/32003L0051) artigos 13.º e 15.º **◄**, todas as suas empresas filiais sejam consolidadas nas contas de um conjunto maior de empresas;
 

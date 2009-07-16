@@ -2,7 +2,7 @@
 
 1. As contas consolidadas regularmente aprovadas e o relatório consolidado de gestão, bem como a certificação elaborada pela pessoa encarregada da fiscalização das contas consolidadas, devem ser objecto, por parte da empresa que elabora as contas consolidadas, de uma publicidade efectuada segundo as modalidades previstas pelo direito do Estado-membro a que esta empresa esteja sujeita de acordo com o artigo 3º da Directiva 68/151/CEE.
 
-2. No que se refere ao relatório consolidado da (SIC! de) gestão é aplicável o nº 1, segundo parágrafo, do artigo 47º da Directiva 78/660/CEE.
+2. No que se refere ao relatório consolidado de gestão é aplicável o nº 1, segundo parágrafo, do artigo 47º da Directiva 78/660/CEE.
 
 3. A última frase do segundo parágrafo do nº 1 do artigo 47º da Directiva 78/660/CEE passa a ter a seguinte redacção: «Uma cópia integral ou parcial deste relatório deve poder ser obtida por um simples pedido. O preço exigido por esta cópia não pode exceder o seu custo administrativo.»
 

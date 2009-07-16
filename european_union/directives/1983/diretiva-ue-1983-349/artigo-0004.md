@@ -1,6 +1,6 @@
 ###### Artigo 4º
 
-1. A empresa-mãe e todas as suas filiais são empresas a consolidar, na acepção da presente directiva, sempre (SIC! sempre que) quer a empresa-mãe quer uma ou várias filiais estejam organizadas segundo uma das seguintes formas de sociedades:
+1. A empresa-mãe e todas as suas filiais são empresas a consolidar, na acepção da presente directiva, sempre que quer a empresa-mãe quer uma ou várias filiais estejam organizadas segundo uma das seguintes formas de sociedades:
 
 a) *Na República Federal da Alemanha*:
 
@@ -18,13 +18,13 @@ g) *Em Itália*:
 
 h) *No Luxemburgo:*
 
-i) *Nos Paises* (SIC! *Países) Baixos:*
+i) *Nos Países Baixos:*
 
 j) *No Reino Unido:*
 
-k) *em relação a* (SIC! *Em) Espanha:*
+k) *Em Espanha:*
 
-l) *em relação a* (SIC! *Em) Portugal:*
+l) *Em Portugal:*
 
 m) *Na Áustria:*
 
@@ -56,6 +56,6 @@ z) *Na Bulgária:*
 
 aa) *Na Roménia:*
 
-O primeiro parágrafo aplica-se, igualmente, sempre que quer a empresa-mãe quer uma ou mais empresas filiais estiverem organizadas sob uma das formas de sociedade indicadas no nº 1, segundo e terceiro parágrafos, do artigo 1º da Directiva 78/600/CEE.
+O primeiro parágrafo aplica-se, igualmente, sempre que, quer a empresa-mãe quer uma ou mais empresas filiais estiverem organizadas sob uma das formas de sociedade indicadas no nº 1, segundo e terceiro parágrafos, do artigo 1º da Directiva 78/600/CEE.
 
 2. Todavia, os Estados-membros podem prever a dispensa da obrigação prevista no nº 1 do artigo 1º se a empresa-mãe não estiver organizada sob uma das formas indicadas no nº 1 do presente artigo ou no nº 1, segundo e terceiro parágrafos, do artigo 1º da Directiva 78/660/CEE.

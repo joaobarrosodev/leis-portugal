@@ -2,7 +2,9 @@
 
 1. Uma empresa pode ser excluída da consolidação desde que ela não apresente um interesse significativo para o objectivo referido no nº 3 do artigo 16º.
 
-2. Se existirem várias empresas que correspondam ao critério previsto no nº 1, mas que apresentem no seu conjunto um interesse significativo para o objectivo referido no nº 3 artigo (SIC! do artigo) 16º, tais empresas devem ser incluídas na consolidação.
+2. Se existirem várias empresas que correspondam ao critério previsto no nº 1, mas que apresentem no seu conjunto um interesse significativo para o objectivo referido no nº 3 do artigo 16º, tais empresas devem ser incluídas na consolidação.
+
+2-A. Sem prejuízo do disposto no n.º 2 do artigo 4.º e nos artigos 5.º e 6.º, qualquer empresa-mãe regida pela legislação nacional de um Estado-Membro, que apenas possua filiais que não apresentem um interesse significativo para o objectivo do n.º 3 do artigo 16.º, tanto individualmente como no seu conjunto, fica dispensada da obrigação prevista no n.º 1 do artigo 1.º
 
 3. Outrossim, uma empresa pode ser excluída da consolidação sempre que:
 

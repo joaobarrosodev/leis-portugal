@@ -8,7 +8,7 @@ b) Tem o direito de nomear ou de exonerar a maioria dos membros do órgão de ad
 
 c) Tem o direito de exercer influência dominante sobre uma empresa (empresa filial) da qual é accionista ou sócia, por força de um contrato concluído com esta ou de uma cláusula dos estatutos desta, sempre que o direito ao qual a empresa filial está sujeita permite que ela se submeta a tais contratos ou cláusulas estatutárias; os Estados-membros podem não exigir que a empresa-mãe seja accionista ou sócia da empresa filial. Os Estados-membros cujo direito não preveja um tal contrato ou uma tal cláusula estatutária não são obrigados a aplicar esta disposição,
 
-d) É accionista ou sócia de uma empresa de (SIC! na qual:)
+d) É accionista ou sócia de uma empresa na qual:
 
 aa) A maioria dos membros órgão de administração, de direcção ou de fiscalização desta empresa (empresa filial), em função durante o exercício em curso bem como no exercício anterior e até à elaboração das contas consolidadas, foram exclusivamente nomeados para efeito do exercício dos seus direitos de voto,
 

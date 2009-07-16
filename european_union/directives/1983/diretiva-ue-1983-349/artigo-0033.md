@@ -4,7 +4,7 @@
 
 2. Quando o presente artigo for aplicado pela primeira vez a uma participação abrangida pelo nº 1, esta deve ser inscrita no balanço consolidado:
 
-a) Quer pelo seu valor contabilístico avalidado (SIC! avaliado) de acordo com as regras de avaliação previstas pela Directiva 78/660/CEE. A diferença entre este valor e o montante correspondente à fracção dos capitais próprios representada por esta participação deve ser mencionada separadamente no balanço consolidado ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez;
+a) Quer pelo seu valor contabilístico avaliado de acordo com as regras de avaliação previstas pela Directiva 78/660/CEE. A diferença entre este valor e o montante correspondente à fracção dos capitais próprios representada por esta participação deve ser mencionada separadamente no balanço consolidado ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez;
 
 b) Quer pelo montante correspondente à fracção dos capitais próprios da empresa associada representada por esta participação. A diferença entre este montante e o valor contabilístico avaliado de acordo com as regras de avaliação previstas pela Directiva 78/660/CEE deve ser mencionada separadamente no balanço consolidado ou no anexo. Esta diferença deve ser calculada na data em que o método tenha sido aplicado pela primeira vez.
 
@@ -20,8 +20,8 @@ d) Outrossim, os Estados-membros podem, para a aplicação das alíneas a) ou b)
 
 6. A fracção do resultado da empresa associada atribuível a estas participações deve ser inscrita na conta consolidada de ganhos e perdas numa rubrica própria a intitular convenientemente.
 
-7. As eliminações referidas no nº 1, alínea c), do artigo 26º devem ser efectuadas nas (SIC! na) medida em que os elementos sejam conhecidos ou estejam acessíveis. Os n^os^ 2 e 3 do artigo 26º aplicam-se.
+7. As eliminações referidas no nº 1, alínea c), do artigo 26º devem ser efectuadas na medida em que os elementos sejam conhecidos ou estejam acessíveis. Os n^os^ 2 e 3 do artigo 26º aplicam-se.
 
-8. Sempre que uma empresa associada elebor e (SIC! elabore) contas consolidadas, as disposições dos números precedentes são aplicáveis aos capitais próprios inscritos nessas contas consolidadas.
+8. Sempre que uma empresa associada elabore contas consolidadas, as disposições dos números precedentes são aplicáveis aos capitais próprios inscritos nessas contas consolidadas.
 
 9. Pode renunciar-se à aplicação do presente artigo desde que as participações no capital da empresa associada não apresentem um interesse significativo em relação ao objectivo referido no nº 3 do artigo 16º.

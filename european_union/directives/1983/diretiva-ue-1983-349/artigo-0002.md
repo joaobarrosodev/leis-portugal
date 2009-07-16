@@ -1,6 +1,6 @@
 ###### Artigo 2º
 
-1. Para efeitos de aplicação do nº 1, alíneas a), b) e d), do artigo 1º, aos direitos de voto, de nomeação ou de exoneração da empresa-mãe devem ser acrescidos os direitos de qualquer outra empresa filial bem como os de um (SIC! uma) pessoa agindo em nome próprio mas por conta da empresa-mãe ou de qualquer outra empresa filial.
+1. Para efeitos de aplicação do nº 1, alíneas a), b) e d), do artigo 1º, aos direitos de voto, de nomeação ou de exoneração da empresa-mãe devem ser acrescidos os direitos de qualquer outra empresa filial bem como os de uma pessoa agindo em nome próprio mas por conta da empresa-mãe ou de qualquer outra empresa filial.
 
 2. Para efeitos de aplicação do nº 1, alíneas a), b) e d) do artigo 1º, aos direitos indicados no nº 1 do presente artigo devem ser reduzidos os direitos:
 
