@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-07-26 | REGULAMENTO (CE) N. o 715/2008 |
 | 2008-11-16 | REGULAMENTO (CE) N. o 1131/2008 |
 | 2009-04-10 | REGULAMENTO (CE) N. o 298/2009 |
+| 2009-07-16 | REGULAMENTO (CE) N. o 619/2009 |
