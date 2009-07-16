@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-08-30 | Directiva 80/777/CEE do Conselho, de 15 de Julho de 1980 |
+| 2009-07-16 | leis-portugal (ato por identificar) |
