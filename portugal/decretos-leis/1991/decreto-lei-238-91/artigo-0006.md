@@ -74,4 +74,6 @@ d) O parecer do órgão de fiscalização, quando exista.
 
 3 - Relativamente às empresas públicas, a acta de aprovação é substituída pelo despacho de aprovação do ministro da tutela e a certificação legal é substituída pelo parecer da Inspecção-Geral de Finanças.
 
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 158/2009 - Diário da República n.º 133/2009, Série I de 2009-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428), em vigor a partir de 2009-07-18, produz efeitos a partir de 2010-01-01
+
 > Retificado pelo/a [Declaração de Rectificação n.º 236-A/91 - Diário da República n.º 251/1991, 6º Suplemento, Série I-A de 1991-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/236-a-1991-198317), produz efeitos a partir de 1991-01-01
