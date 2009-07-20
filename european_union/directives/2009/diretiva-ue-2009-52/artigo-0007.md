@@ -4,7 +4,7 @@
 
 a) Exclusão do direito a alguns ou a todos os benefícios, auxílios ou subsídios públicos, incluindo financiamentos da UE geridos pelos Estados-Membros, por um período até cinco anos;
 
-b) Exclusão da participação em contratos públicos na acepção da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços [([^12])](http://publications.europa.eu/resource/cellar/d042222c-6bb5-429e-ab1c-30d77bb2336e.0018.02/DOC_1#ntr12-L_2009168PT.01002401-E0012) por um período até cinco anos;
+b) Exclusão da participação em contratos públicos na acepção da Directiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços ([^12^](http://publications.europa.eu/resource/cellar/d7e5fe4b-9e41-45fe-9956-ec5449687101.0018.03/DOC_1#E0012)) por um período até cinco anos;
 
 c) Obrigação de reembolso de alguns ou todos os benefícios, auxílios ou subsídios públicos, incluindo financiamentos da UE geridos pelos Estados-Membros, concedidos ao empregador até doze meses antes da detecção do emprego ilegal;
 
