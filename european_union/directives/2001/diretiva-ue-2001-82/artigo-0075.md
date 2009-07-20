@@ -18,7 +18,7 @@ Dos relatórios periódicos actualizados de segurança deve constar uma avaliaç
 
 6. Podem ser aprovadas modificações ao n.º 5, nos termos do n.º 2 do artigo 89.º, à luz da experiência adquirida com a sua aplicação.
 
-7. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 5, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0016)).
+7. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 5, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0016)).
 
 8. O titular de uma autorização de introdução no mercado não pode comunicar ao público em geral informações sobre questões de farmacovigilância relativas ao seu medicamento veterinário autorizado sem que haja prévia ou simultaneamente notificado a autoridade competente.
 

@@ -34,7 +34,7 @@ Para efeitos da presente directiva, entende-se por:
 
 17-A) Representante do titular da autorização de introdução no mercado: A pessoa, normalmente denominada representante local, designada pelo titular da autorização de introdução no mercado para o representar no Estado-Membro em questão.
 
-18) Agência: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^10^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0010)).
+18) Agência: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^10^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0010)).
 
 19) Risco associado ao uso do medicamento: — Qualquer risco para a saúde dos animais ou das pessoas relacionado com a qualidade, a segurança e a eficácia do medicamento veterinário; — Qualquer risco de efeitos indesejáveis para o ambiente.
 

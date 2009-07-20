@@ -16,4 +16,12 @@ O médico veterinário pode administrar ele próprio o medicamento ou permitir q
 
 2. Em derrogação do artigo 11.º, o disposto no n.º 1 do presente artigo aplica-se igualmente ao tratamento de equídeos, por um veterinário, desde que o referido animal tenha sido declarado, por força das Decisões 93/623/CEE e 2000/68/CE da Comissão, como não destinado à produção de géneros alimentícios.
 
-3. Em derrogação do artigo 11.º e nos termos do n.º 2 do artigo 89.º, a Comissão estabelece uma lista de substâncias indispensáveis para o tratamento de equídeos e cujo intervalo de segurança é, pelo menos, de seis meses, de acordo com o mecanismo de controlo previsto nas Decisões 93/623/CEE e 2000/68/CE da Comissão.
+3. Em derrogação do artigo 11.º, a Comissão estabelece uma lista de substâncias:
+
+— indispensáveis para o tratamento de equídeos, ou
+
+— que oferecem um benefício clínico acrescentado em relação a outras opções de tratamento disponíveis para os equídeos,
+
+e cujo intervalo de segurança seja pelo menos de seis meses, de acordo com os mecanismos de controlo previstos nas Decisões 93/623/CEE e 2000/68/CE.
+
+Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.

@@ -26,7 +26,7 @@ A menos que o medicamento utilizado indique um intervalo de segurança para as e
 
 — 500 graus-dias: para o peixe.
 
-Estes intervalos de segurança especificados podem, no entanto, ser alterados nos termos do n.º 2 do artigo 89.º
+A Comissão pode alterar estes intervalos de segurança ou fixar outros intervalos de segurança. Ao fazê-lo, pode estabelecer uma distinção em função dos géneros alimentícios, das espécies, das vias de administração e dos anexos do Regulamento (CEE) n.º 2377/90. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.
 
 3. No caso de medicamentos homeopáticos veterinários cujas substâncias activas constem do Anexo II do Regulamento (CEE) n.º 2377/90, o intervalo de segurança referido no segundo parágrafo do n.º 2 será nulo.
 

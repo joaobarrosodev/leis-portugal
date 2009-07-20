@@ -6,4 +6,4 @@ Entende-se por «terminologia habitual», a utilizar na descrição dos componen
 
 — no que respeita a outros componentes, a denominação comum internacional (DCI) recomendada pela Organização Mundial de Saúde (OMS), que pode ser acompanhada por uma outra denominação comum, ou, caso não exista, a denominação científica exacta; os componentes que não disponham de denominação comum internacional nem de denominação científica exacta devem ser descritos através de uma menção da origem e do modo como foram preparados, complementada, se necessário, por outros elementos relevantes,
 
-— no que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Directiva 78/25/CEE ([^27^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0027)).
+— no que respeita às matérias corantes, a designação através do código «E» que lhes foi atribuído pela Directiva 78/25/CEE ([^27^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0027)).

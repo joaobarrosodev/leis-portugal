@@ -1,6 +1,6 @@
 ### 1. Introdução
 
-Para efeitos do disposto no presente anexo, são aplicáveis as definições do Regulamento (CEE) n.º 2377/90 do Conselho ([^30^](http://publications.europa.eu/resource/cellar/e0857b85-ee83-453b-85d3-14ae64f814ce.0018.03/DOC_1#E0030)).
+Para efeitos do disposto no presente anexo, são aplicáveis as definições do Regulamento (CEE) n.º 2377/90 do Conselho ([^30^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0030)).
 
 O estudo da depleção de resíduos dos tecidos comestíveis ou de ovos, leite e mel derivados de animais tratados destina-se a determinar se, e em que condições e em que medida, os resíduos persistem nos géneros alimentícios provenientes desses animais. Os estudos devem também permitir determinar os intervalos de segurança.
 
