@@ -7,3 +7,9 @@
 3 - Os regulamentos de gestão dos fundos e os clausulados das apólices dos PPR e PPE devem ser alterados quando a entidade gestora os pretenda transformar em PPR/E.
 
 4 - Sempre que, ao abrigo do regime previsto na portaria a que se refere o n.º 4 do artigo 3.º, se verifique uma alteração substancial da política de investimentos do fundo e, bem assim, do seu perfil de risco, deve a sociedade gestora notificar individualmente o participante desse facto, sendo-lhe conferida a possibilidade de transferir, sem encargos, o valor do plano de poupança para um fundo de poupança diverso do originário.
+
+5 - Antes da contratação, deve ser apresentada ao participante uma simulação do plano de poupança tendo em conta as condições vigentes nesse momento.
+
+6 - Anualmente, e sem prejuízo das obrigações de informação resultantes da legislação e regulamentação aplicáveis nos termos do artigo 10.º do presente decreto-lei, designadamente no que respeita à taxa global de custos e às medidas de rendibilidade e risco, a entidade gestora envia gratuitamente ao participante informação discriminada sobre o valor das comissões cobradas e sobre o rendimento obtido pelo participante relativamente ao ano anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 125/2009 - Diário da República n.º 99/2009, Série I de 2009-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2009-608740)

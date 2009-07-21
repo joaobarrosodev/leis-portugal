@@ -9,3 +9,9 @@
 4 - A entidade gestora que receber um pedido de transferência deve transferir, directamente para aquela que o tiver aceite receber, o valor do plano de poupança referido no número anterior, indicando de forma discriminada o valor das entregas efectuadas, das respectivas datas e do rendimento acumulado.
 
 5 - Só se pode verificar o reembolso, ao abrigo das alíneas a), e) e f) do n.º 1 do artigo 4.º, do montante capitalizado no plano que seja resultante de entregas efectuadas antes da transferência referida no n.º 1, quanto àquelas quantias relativamente às quais já tenham decorrido pelo menos cinco anos após as respectivas datas de aplicação pelo participante, não sendo relevante o facto de os fundamentos invocados para o reembolso não se encontrarem previstos no plano de poupança de origem.
+
+6 - É proibida a cobrança de comissões pela transferência, total ou parcial, de planos de poupança onde não haja garantia de capital ou de rendibilidade.
+
+7 - Nos planos de poupança que garantam capital ou a respectiva rendibilidade, a comissão de transferência não pode ser superior a 0,5 % do valor a transferir.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 125/2009 - Diário da República n.º 99/2009, Série I de 2009-05-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2009-608740)
