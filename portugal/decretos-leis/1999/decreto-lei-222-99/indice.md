@@ -32,7 +32,7 @@
 
 [Artigo 13.º — Suspensão do pagamento da indemnização](artigo-0013.md)
 
-[Artigo 14.º — Informação ao público](artigo-0014.md)
+[Artigo 14.º — Dever de informação](artigo-0014.md)
 
 ### Capítulo III — Estrutura orgânica
 

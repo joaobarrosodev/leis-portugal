@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Critérios de determinação e limite da indemnização
 
-1 - O Sistema garante o reembolso dos créditos decorrentes de operações de investimento de que seja titular o investidor à data em que se verificarem as situações previstas no n.º 1 do artigo seguinte até um limite máximo de 25000 ecu.
+1 - O Sistema garante o reembolso dos créditos decorrentes de operações de investimento de que seja titular o investidor à data em que se verificarem as situações previstas no n.º 1 do artigo seguinte até um limite máximo de (euro) 25 000.
 
 2 - O valor dos créditos do investidor é calculado de acordo com as condições legais e contratuais, nomeadamente as relativas à compensação, aplicáveis na avaliação, à data da verificação ou da publicação referidas no n.º 1 do artigo seguinte, do montante dos fundos ou dos instrumentos financeiros pertencentes ao investidor e que a entidade participante não tenha capacidade de reembolsar ou de restituir.
 
@@ -21,3 +21,5 @@ f) São agregados e tratados como se decorressem de um investimento efectuado po
 g) Se o investidor não for o titular do direito aos fundos ou aos instrumentos financeiros, recebe a indemnização o respectivo titular, desde que tenha sido identificado ou seja identificável antes da data referida no n.º 1.
 
 4 - Para efeitos do disposto na alínea a) do número anterior, pode o Sistema recorrer aos serviços de uma entidade idónea e independente.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 162/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2009-492383), em vigor a partir de 2009-07-21
