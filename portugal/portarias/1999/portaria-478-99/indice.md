@@ -67,3 +67,5 @@
 [Artigo 22.º — Auditorias regulares](anexo/artigo-0022.md)
 
 [Artigo 23.º — Auditorias extraordinárias](anexo/artigo-0023.md)
+
+[Artigo 24.º — Apresentação electrónica de dados](anexo/artigo-0024.md)
