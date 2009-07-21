@@ -16,6 +16,10 @@ c) Até 31 de Dezembro de 1999, as instituições de crédito constantes do anex
 
 5 - Se uma das instituições de crédito mencionadas no n.º 2 for excluída do Fundo, os depósitos efectuados nas suas sucursais anteriormente à data da exclusão continuarão por ele garantidos até à data dos seus próximos vencimentos.
 
-6 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+6 - O Fundo de Garantia de Depósitos coopera com outros organismos ou instituições que desempenhem funções análogas às suas no âmbito da garantia de depósitos, designadamente no que respeita à garantia de depósitos captados em Portugal por sucursais de instituições de crédito com sede noutros Estados membros ou captados noutros Estados membros por sucursais de instituições de crédito com sede em Portugal.
+
+7 - Rege-se por lei especial a garantia dos depósitos captados pelas caixas de crédito agrícola mútuo pertencentes ao Sistema Integrado do Crédito Agrícola Mútuo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 162/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-2009-492383), em vigor a partir de 2009-07-21
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 246/95 - Diário da República n.º 213/1995, Série I-A de 1995-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-1995-563978), em vigor a partir de 1995-09-19, produz efeitos a partir de 1995-07-01
