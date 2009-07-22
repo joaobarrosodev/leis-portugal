@@ -42,8 +42,10 @@ p) Até seis representantes de organizações não governamentais na área das o
 
 q) Até seis personalidades de reconhecido prestígio e experiência em matéria de obras públicas, transportes e comunicações.
 
-3 - Os vogais referidos no número anterior podem designar um substituto, no caso de impossibilidade de presença devidamente justificada, com excepção dos vogais indicados na alínea p).
+3 - Os vogais referidos no número anterior podem designar um substituto, no caso de impossibilidade de presença devidamente justificada, com excepção dos vogais indicados na alínea q).
 
 4 - A substituição dos vogais referidos no número anterior nas reuniões do CCOPTC opera-se mediante comunicação prévia da entidade representada.
 
-5 - Os vogais indicados nas alíneas n) e o) do n.º 2 são designados pelo membro do Governo responsável das Obras Públicas Transportes e Comunicações, sob proposta da Associação Nacional de Municípios Portugueses e das organizações não governamentais na área das obras públicas, transportes e comunicações, respectivamente.
+5 - Os vogais indicados nas alíneas o) e p) do n.º 2 são designados pelo membro do Governo responsável pelas áreas das obras públicas, transportes e comunicações, sob proposta da Associação Nacional de Municípios Portugueses e das organizações não governamentais nas áreas das obras públicas, transportes e comunicações, respectivamente.
+
+> Alterado pelo/a Artigo único do/a [Decreto Regulamentar n.º 13/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/13-2009-492395), publicado em 2009-07-17.
