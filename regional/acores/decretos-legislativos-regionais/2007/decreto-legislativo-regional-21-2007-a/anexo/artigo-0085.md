@@ -8,4 +8,6 @@
 
 4 - O valor a que corresponde o índice 100 das escalas indiciárias e índices referidos nos números anteriores é o que estiver fixado para os docentes directamente dependentes da administração central.
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2009/A - Diário da República n.º 139/2009, Série I de 2009-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2009-492723), em vigor a partir de 2009-07-22, produz efeitos a partir de 2009-04-21
+
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21
