@@ -1,10 +1,10 @@
 ###### Artigo 143.º
 
-Os Estados–Membros isentam as seguintes operações:
+[**►M6**](http://publications.europa.eu/resource/celex/32009L0069) 1. Os Estados-Membros isentam as seguintes operações:**◄**
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/d2d264d3-e0fc-4172-aba5-346292bddfcb.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/d2d264d3-e0fc-4172-aba5-346292bddfcb.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/d2d264d3-e0fc-4172-aba5-346292bddfcb.0018.03/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -25,3 +25,13 @@ j) As importações nos portos, efectuadas por empresas de pesca marítima, de p
 k) As importações de ouro efectuadas pelos bancos centrais;
 
 l) As importações de gás, através da rede de distribuição de gás natural, ou de electricidade.
+
+2. A isenção prevista na alínea d) do n.º 1 só se aplica nos casos em que a importação de bens é seguida da entrega de bens isenta ao abrigo do n.º 1 e da alínea c) do n.º 2 do artigo 138.º se, no momento da importação, o importador tiver prestado às autoridades competentes do Estado-Membro de importação pelo menos as seguintes informações:
+
+a) O seu número de identificação para efeitos de IVA emitido no Estado-Membro de importação ou o número de identificação para efeitos de IVA do seu representante fiscal, devedor do imposto, emitido no Estado-Membro de importação;
+
+b) O número de identificação para efeitos de IVA do adquirente, a quem os bens são entregues nos termos do n.º 1 do artigo 138.º, emitido noutro Estado-Membro, ou o seu próprio número de identificação para efeitos de IVA emitido no Estado-Membro de chegada da expedição ou do transporte dos bens quando os mesmos são objecto de transferência nos termos da alínea c) do n.º 2 do artigo 138.º;
+
+c) A prova de que os bens importados se destinam a ser transportados ou expedidos do Estado-Membro de importação para outro Estado-Membro.
+
+Todavia, os Estados-Membros podem prever que a prova a que se refere a alínea c) seja apresentada às autoridades competentes apenas mediante pedido.

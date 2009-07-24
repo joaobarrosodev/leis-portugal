@@ -2,9 +2,9 @@
 
 1. As facturas transmitidas ou disponibilizadas por via electrónica devem ser aceites pelos Estados-Membros, desde que seja garantida a autenticidade da sua origem e a integridade do seu conteúdo mediante um dos seguintes métodos:
 
-a) Assinatura electrónica avançada, na acepção do ponto 2) do artigo 2.º da Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^12^](http://publications.europa.eu/resource/cellar/d2d264d3-e0fc-4172-aba5-346292bddfcb.0018.03/DOC_1#E0012));
+a) Assinatura electrónica avançada, na acepção do ponto 2) do artigo 2.º da Directiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de Dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas electrónicas ([^12^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0012));
 
-b) Intercâmbio electrónico de dados (EDI), tal como definido no artigo 2.º da Recomendação 1994/820/CE da Comissão, de 19 de Outubro de 1994, relativa aos aspectos jurídicos da transferência electrónica de dados ([^13^](http://publications.europa.eu/resource/cellar/d2d264d3-e0fc-4172-aba5-346292bddfcb.0018.03/DOC_1#E0013)), quando o acordo relativo a esse intercâmbio preveja a utilização de procedimentos que garantam a autenticidade da origem e a integridade dos dados.
+b) Intercâmbio electrónico de dados (EDI), tal como definido no artigo 2.º da Recomendação 1994/820/CE da Comissão, de 19 de Outubro de 1994, relativa aos aspectos jurídicos da transferência electrónica de dados ([^13^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0013)), quando o acordo relativo a esse intercâmbio preveja a utilização de procedimentos que garantam a autenticidade da origem e a integridade dos dados.
 
 As facturas podem, todavia, ser transmitidas ou disponibilizadas por via electrónica segundo outros métodos, sob reserva de serem aceites pelo Estado ou Estados-Membros interessados.
 
