@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-05-28 | Regulamento (CE) n.° 876/2002 do Conselho, de 21 de Maio de 2002 |
 | 2006-12-22 | REGULAMENTO (CE) N. o 1943/2006 |
+| 2009-07-25 | REGULAMENTO (CE) N. o 683/2008 |
