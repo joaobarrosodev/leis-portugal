@@ -8,6 +8,6 @@
 
 [Anexo III](anexo-iii/anexo.md)
 
-## Anexo IV
+[Anexo IV](anexo-iv/anexo.md)
 
 [Assinatura](anexo-iv/assinatura.md)
