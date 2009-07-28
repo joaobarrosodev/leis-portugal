@@ -2,7 +2,7 @@
 
 1 - A cartografia de referência a utilizar na elaboração dos instrumentos de gestão territorial é obrigatoriamente:
 
-a) Cartografia topográfica;
+a) Cartografia topográfica oficial;
 
 b) Cartografia temática de base topográfica ou hidrográfica oficial; ou
 
@@ -17,3 +17,5 @@ c) A cartografia homologada nos termos da legislação em vigor, nas suas versõ
 5 - A informação cadastral a utilizar na elaboração dos instrumentos de gestão territorial é a que consta da cartografia cadastral do cadastro predial, sempre que disponível.
 
 6 - As listas da cartografia oficial ou homologada são publicadas nas páginas da Internet dos organismos responsáveis pela sua produção ou homologação.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 54/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/54-2009-492752), publicado em 2009-07-28.
