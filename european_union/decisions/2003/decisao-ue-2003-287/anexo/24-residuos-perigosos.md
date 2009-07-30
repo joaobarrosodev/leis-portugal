@@ -1,7 +1,0 @@
-### 24. Resíduos perigosos
-
-O pessoal deve separar os resíduos perigosos enumerados na Decisão 2000/532/CE da Comissão, de 3 de Maio de 2000, que substitui a Decisão 94/3/CE, que estabelece uma lista de resíduos em conformidade com a alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho, relativa aos resíduos, e a Decisão 94/904/CE do Conselho, que estabelece uma lista de resíduos perigosos em aplicação do n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, relativa aos resíduos perigosos ([^8^](http://publications.europa.eu/resource/cellar/7d91d724-a5b2-4315-86a3-dc9cd32b045c.0018.03/DOC_1#E0008)), e suas alterações posteriores, e diligenciar para garantir a sua eliminação adequada. Estão abrangidos os *toners*, as tintas de impressão, o equipamento de refrigeração, as pilhas e os produtos farmacêuticos.
-
-Se as autoridades locais não garantirem a eliminação de resíduos perigosos, o requerente deve, anualmente, apresentar uma declaração da autoria das mesmas que confirme que não existe um sistema de eliminação de resíduos perigosos.
-
-*Avaliação e verificação*: O requerente deve apresentar uma declaração de conformidade com este critério, em conjunto com uma lista dos resíduos perigosos produzidos pelo alojamento turístico e uma indicação dos meios utilizados para o seu manuseamento, triagem, recolha e eliminação, incluindo cópias de contratos relevantes com terceiros. Se adequado, o requerente deve apresentar anualmente a declaração das autoridades locais acima referida.
