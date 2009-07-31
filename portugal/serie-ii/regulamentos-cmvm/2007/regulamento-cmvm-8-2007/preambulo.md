@@ -13,5 +13,3 @@ No que respeita às regras de comercialização, optou-se por adoptar mecanismos
 Foi ouvido o Instituto de Seguros de Portugal e submetido o correspondente anteprojecto a consulta pública.
 
 Assim, ao abrigo do disposto na alínea a) do n.º 3 do artigo 353.º do Código dos Valores Mobiliários, no n.º 1 do artigo 131.º-A do Decreto-Lei n.º 94-B/98, de 17 de Abril, nos n.os 3 e 4 do artigo 5.º-A do Decreto-Lei n.º 176/95, de 26 de Julho, no n.º 2 do artigo 14.º, nos n.os 1 e 4 do artigo 63.º e no n.º 1 do artigo 65.º do Decreto-Lei n.º 12/2006, o conselho directivo da Comissão do Mercado de Valores Mobiliários aprovou o seguinte regulamento:
-
-> Nota: [Artigo 32.º, Regulamento da CMVM n.º 2/2012 - Diário da República n.º 228/2012, Série II de 2012-11-26](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2012-1510234) Revoga o presente Regulamento, em tudo quanto diga respeito aos seguros e operações ligados a fundos de investimento.

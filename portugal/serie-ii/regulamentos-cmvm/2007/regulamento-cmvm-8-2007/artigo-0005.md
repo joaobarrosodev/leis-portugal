@@ -18,7 +18,7 @@ g) Data e início de comercialização;
 
 h) Duração do contrato ou período recomendado para o investimento;
 
-i) Risco de perda dos montantes investidos;
+i) Risco de perda do investimento e identificação, em caixa destacada, relativa aos principais riscos do produto.
 
 j) Garantias, opções e coberturas a conceder pela empresa de seguros em caso de vida ou em caso de morte da pessoa segura, tais como a existência de rendimento mínimo garantido, de valor mínimo de resgate e de coberturas complementares, e condições necessárias para a sua concretização, bem como produtos derivados associados às garantias, opções e coberturas; no caso de haver rendimento mínimo garantido, informação relativa à taxa de juro mínima garantida e à duração desta garantia.
 
@@ -55,3 +55,5 @@ z) Locais de consulta da informação periódica relativa ao contrato de seguro 
 aa) Contacto para esclarecimentos sobre quaisquer dúvidas relativas ao contrato de seguro ligado a fundos de investimento.
 
 bb) Lei aplicável ao contrato.
+
+> Alterado pelo/a Artigo 7.º do/a [Regulamento da CMVM n.º 1/2009 - Diário da República n.º 146/2009, Série II de 2009-07-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2009-757016), em vigor a partir de 2009-07-31
