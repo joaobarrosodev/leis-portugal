@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-06-13 | leis-portugal (ato por identificar) |
 | 2008-12-16 | REGULAMENTO (CE) N. o 1246/2008 |
 | 2009-02-07 | REGULAMENTO (CE) N.O 72/2009 |
+| 2009-08-01 | leis-portugal (ato por identificar) |
