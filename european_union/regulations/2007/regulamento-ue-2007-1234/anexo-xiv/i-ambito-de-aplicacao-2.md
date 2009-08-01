@@ -16,6 +16,6 @@
 
 a) À carne de aves de capoeira destinada a ser exportada para fora da Comunidade,
 
-b) Às aves de capoeira de evisceração diferida referidas no Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^86^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0093)).
+b) Às aves de capoeira de evisceração diferida referidas no Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^96^](http://publications.europa.eu/resource/cellar/9adafdcc-a5e3-4425-ab68-6d6094d31d6f.0018.03/DOC_1#E0104)).
 
 3. Os Estados-Membros podem derrogar às exigências do presente regulamento em caso de fornecimento directo, por produtores cuja produção anual seja inferior a 10 000 aves, de pequenas quantidades de carne de aves de capoeira, conforme referido na alínea d) do n.º 3 do artigo 1.º do Regulamento (CE) n.º 853/2004.

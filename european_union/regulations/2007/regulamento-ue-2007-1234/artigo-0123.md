@@ -24,30 +24,38 @@ iv) à investigação nas áreas dos métodos de produção sustentáveis e da e
 
 2. Caso as organizações interprofissionais referidas no n.º 1 desenvolvam as suas actividades nos territórios de diversos Estados-Membros, o reconhecimento é concedido pela Comissão, sem a assistência do Comité a que se refere o n.º 1 do artigo 195.º
 
-3. Para além do disposto no n.º 1, os Estados-Membros reconhecem também as organizações interprofissionais que:
+3. [**►M10**](http://publications.europa.eu/resource/celex/32009R0491) Para além do disposto no n.º 1, os Estados-Membros reconhecem, no caso do sector das frutas e produtos hortícolas, e podem reconhecer, no caso do sector vitivinícola, também as organizações interprofissionais que:
 
-a) Congreguem representantes das actividades económicas ligadas à produção e/ou ao comércio e/ou à transformação de produtos do sector das frutas e produtos hortícolas;
+a) Congreguem representantes das actividades económicas ligadas à produção, ao comércio ou à transformação de produtos dos sectores referidos no proémio,
 
-b) Sejam constituídas por iniciativa de todas ou algumas das organizações ou associações que as compõem;
+b) Sejam constituídas por iniciativa de todos ou alguns dos representantes referidos na alínea a),**◄**
 
-c) Realizem, numa ou mais regiões da Comunidade, duas ou mais das actividades a seguir enunciadas, tendo em conta os interesses dos consumidores:
+c) [**►M10**](http://publications.europa.eu/resource/celex/32009R0491) Realizem, numa ou mais regiões da Comunidade, uma ou mais e, no caso do sector das frutas e produtos hortícolas, duas ou mais, das actividades a seguir enunciadas, tendo em conta os interesses dos consumidores e, sem prejuízo de outros sectores, no sector vitivinícola, tendo em conta a saúde pública e os interesses dos consumidores:**◄**
 
 i) melhoramento do conhecimento e da transparência da produção e do mercado,
 
-ii) contribuição para uma melhor coordenação da colocação das frutas e produtos hortícolas no mercado, nomeadamente através de pesquisas e de estudos de mercado,
+ii) contribuição para uma melhor coordenação da colocação no mercado dos produtos do sector das frutas e produtos hortícolas e do sector vitivinícola, nomeadamente através de pesquisas e de estudos de mercado,
 
 iii) elaboração de contratos-tipo compatíveis com as regras comunitárias,
 
-iv) maior valorização do potencial das frutas e produtos hortícolas produzidos,
+iv) maior valorização do potencial das frutas e dos produtos hortícolas produzidos e do potencial de produção no sector vitivinícola,
 
 v) informação e realização das pesquisas necessárias à orientação da produção para produtos mais adaptados às exigências do mercado e ao gosto e expectativas dos consumidores, nomeadamente no tocante à qualidade dos produtos e à protecção do ambiente,
 
 vi) procura de métodos que permitam limitar a utilização de produtos fitossanitários e de outros factores de produção e garantir a qualidade dos produtos e a preservação dos solos e das águas,
 
-vii) desenvolvimento de métodos e de instrumentos que permitam melhorar a qualidade dos produtos,
+vii) desenvolvimento de métodos e instrumentos que permitam melhorar a qualidade dos produtos em todos os estádios da produção, da comercialização e, no caso do sector vitivinícola, igualmente da vinificação,
 
 viii) valorização do potencial e protecção da agricultura biológica e das denominações de origem, marcas de qualidade e indicações geográficas,
 
 ix) promoção da produção integrada ou de outros métodos de produção respeitadores do ambiente,
 
-x) definição, no respeitante às regras de produção e de comercialização referidas nos pontos 2 e 3 do anexo XVI-A, de regras mais estritas do que as regras comunitárias ou nacionais.
+x) definição, no caso do sector das frutas e produtos hortícolas e no respeitante às regras de produção e de comercialização referidas nos pontos 2 e 3 do anexo XVI-A, de regras mais estritas do que as regras comunitárias ou nacionais,
+
+xi) No caso do sector vitivinícola:
+
+— prestação de informações sobre características específicas de vinhos com denominação de origem protegida ou indicação geográfica protegida,
+
+— promoção do consumo moderado e responsável de vinho e informação sobre os danos associados a modelos de consumo perigosos,
+
+— realização de acções de promoção do vinho, nomeadamente em países terceiros.

@@ -2,7 +2,7 @@
 
 Direitos de importação adicionais
 
-1. A importação, à taxa de direito prevista nos artigos 135.º a 140.º-A, de um ou vários produtos dos sectores dos cereais, do arroz, do açúcar, das frutas e produtos hortícolas, dos produtos transformados à base de frutas e produtos hortícolas, da carne de bovino, do leite e produtos lácteos, da carne de suíno, da carne de ovino e de caprino, dos ovos, da carne de aves de capoeira e das bananas fica sujeita ao pagamento de um direito de importação adicional, a fim de evitar ou neutralizar os efeitos nocivos para o mercado comunitário que possam advir dessas importações, se:
+1. [**►M10**](http://publications.europa.eu/resource/celex/32009R0491) A importação, à taxa de direito prevista nos artigos 135.º a 140.º-A, de um ou vários produtos dos sectores dos cereais, do arroz, do açúcar, das frutas e produtos hortícolas, dos produtos transformados à base de frutas e produtos hortícolas, da carne de bovino, do leite e produtos lácteos, da carne de suíno, da carne de ovino e de caprino, dos ovos, da carne de aves de capoeira e das bananas, bem como de sumo de uvas e de mosto de uvas, fica sujeita ao pagamento de um direito de importação adicional, a fim de evitar ou neutralizar os efeitos nocivos para o mercado comunitário que possam advir dessas importações, se:**◄**
 
 a) As importações forem efectuadas a um preço inferior ao nível notificado pela Comunidade à Organização Mundial do Comércio («preço de desencadeamento»); ou
 

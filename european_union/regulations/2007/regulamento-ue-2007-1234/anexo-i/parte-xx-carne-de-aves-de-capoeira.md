@@ -19,8 +19,7 @@ No que respeita à carne de aves de capoeira, o presente regulamento abrange os 
 | 0210 99 79 |  |  |
 | d) | 0209 00 90 | Gorduras de aves domésticas, não-fundidas ou extraídas de outro modo, frescas, refrigeradas, congeladas, salgadas ou em salmoura, secas ou fumadas |
 | e) | 1501 00 90 | Gorduras de aves domésticas |
-| f) | 1602 20 11 | Outras preparações e conservas de fígados de ganso ou de pato |
-| 1602 20 19 |  |  |
+| f) | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) 1602 20 10**◄** | Outras preparações e conservas de fígados de ganso ou de pato |
 | 1602 31 | Outras preparações e conservas de carne ou de miudezas de aves domésticas da posição 0105 |  |
 | 1602 32 |  |  |
 | 1602 39 |  |  |

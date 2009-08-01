@@ -22,6 +22,8 @@ f-B) Produtos transformados à base de frutas e produtos hortícolas;
 
 g) Bananas;
 
+g-a) Vitivinícola;
+
 h) Plantas vivas;
 
 i) Carne de bovino;

@@ -92,6 +92,52 @@ j) No que respeita às condições aplicáveis, nos termos do artigo 113.º-B, �
 
 i) às regras práticas de indicação da letra de identificação da categoria tal como definida no ponto II do anexo XI-A, no que diz respeito à localização e à dimensão dos caracteres utilizados,
 
-ii) à importação de carne de países terceiros referida no ponto VIII do anexo XI-A, relativamente às regras de controlo do respeito do presente regulamento.
+ii) à importação de carne de países terceiros referida no ponto VIII do anexo XI-A, relativamente às regras de controlo do respeito do presente regulamento;
+
+k) Às regras relativas às denominações de origem e às indicações geográficas referidas na subsecção I da secção I-A, em especial derrogações à aplicabilidade de regras e requisitos estabelecidos nessa subsecção, na medida em que digam respeito:
+
+i) a pedidos pendentes de protecção de denominações de origem ou indicações geográficas;
+
+ii) à produção de certos vinhos com uma denominação de origem protegida ou uma indicação geográfica protegida numa área geográfica nas imediações da área geográfica de origem das uvas;
+
+iii) a práticas tradicionais de produção de certos vinhos com denominação de origem protegida;
+
+l) Às regras relativas às menções tradicionais referidas na subsecção II da secção I-A, em especial no que respeita:
+
+i) ao procedimento de concessão de protecção;
+
+ii) ao nível específico de protecção;
+
+m) Às regras relativas à rotulagem e apresentação referidas na secção I-B, em especial:
+
+i) especificações sobre a indicação da proveniência do produto em causa,
+
+ii) as condições de utilização das indicações facultativas constantes do artigo 118.º-Z;
+
+iii) requisitos específicos no que respeita às indicações relativas ao ano de colheita e à casta de uva de vinho ostentadas nos rótulos, tal como referido no n.º 2 do artigo 118.º-Z,
+
+iv) outras derrogações, para além das referidas no n.º 2 do artigo 118.º-Y, que prevejam que a referência à categoria do produto vitivinícola pode ser omitida,
+
+v) as regras relativas à protecção a conferir no que respeita à apresentação de determinado produto.
 
 Comissão pode alterar a parte B do quadro constante do ponto III.2 do anexo XI-A.
+
+As regras de execução das disposições relativas às práticas enológicas e restrições estabelecidas na subsecção II da secção II-A e nos anexos XV-A e XV-B, salvo disposição em contrário nesses anexos, são aprovadas pela Comissão nos termos do n.º 4 do artigo 195.º.
+
+As regras referidas no terceiro parágrafo podem contemplar, em especial:
+
+a) Disposições para o efeito de considerar que as práticas enológicas enumeradas no anexo IV do Regulamento (CE) n.º 1493/1999 constituem práticas enológicas autorizadas;
+
+b) Práticas enológicas autorizadas e restrições, inclusive em matéria de enriquecimento, acidificação e desacidificação, relativas a vinhos espumantes, vinhos espumantes de qualidade e vinhos espumantes de qualidade aromáticos;
+
+c) Práticas enológicas autorizadas e restrições relativas a vinhos licorosos;
+
+d) Sob reserva da parte C do anexo XV-B, disposições que regulem a mistura e a lotação dos mostos e dos vinhos;
+
+e) Quando não existam regras comunitárias na matéria, as características de pureza e identidade das substâncias utilizadas no âmbito das práticas enológicas;
+
+f) Regras administrativas de execução das práticas enológicas autorizadas;
+
+g) Condições de detenção, circulação e utilização de produtos não conformes com o artigo 120.º-C e possíveis isenções das exigências desse artigo, e determinação de critérios que permitam evitar um rigor excessivo em casos individuais;
+
+h) Condições em que os Estados-Membros podem permitir a detenção, a circulação e a utilização de produtos não conformes com as disposições da subsecção II da secção II-A, que não as do artigo 120.º-C, ou com as disposições de execução dessa subsecção.

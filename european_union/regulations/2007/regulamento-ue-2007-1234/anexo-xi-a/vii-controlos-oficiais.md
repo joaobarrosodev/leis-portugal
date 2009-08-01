@@ -2,7 +2,7 @@
 
 1. Antes de 1 de Julho de 2008, os Estados-Membros designam a ou as autoridades competentes responsáveis pelos controlos oficiais realizados para verificar a aplicação do artigo 113.º-B e do presente anexo e informam desse facto a Comissão.
 
-2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^82^](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0089)).
+2. Os controlos oficiais são executados pela ou pelas autoridades competentes de acordo com os princípios gerais estabelecidos no Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo aos controlos oficiais realizados para assegurar a verificação do cumprimento da legislação relativa aos alimentos para animais e aos géneros alimentícios e das normas relativas à saúde e ao bem-estar dos animais ([^92^](http://publications.europa.eu/resource/cellar/9adafdcc-a5e3-4425-ab68-6d6094d31d6f.0018.03/DOC_1#E0100)).
 
 3. A Comissão, conjuntamente com as autoridades competentes, verifica se os Estados-Membros cumprem as disposições do artigo 113.º-B e do presente anexo.
 

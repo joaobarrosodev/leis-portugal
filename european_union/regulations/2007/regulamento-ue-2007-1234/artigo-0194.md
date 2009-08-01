@@ -1,4 +1,6 @@
-###### Artigo 194.º — Controlos e medidas e sanções administrativas e respectiva comunicação
+###### Artigo 194.º
+
+Controlos e medidas e sanções administrativas e respectiva comunicação
 
 A Comissão determina:
 
@@ -11,3 +13,5 @@ c) As regras relativas à recuperação de pagamentos indevidos resultantes da a
 d) As regras relativas à comunicação das operações de controlo realizadas, bem como dos seus resultados.
 
 As sanções administrativas a que se refere a alínea b) são estabelecidas em função da gravidade, extensão, permanência e recorrência do incumprimento constatado.
+
+A Comissão pode ainda determinar as regras relativas à medição das superfícies no sector vitivinícola destinadas a garantir uma aplicação uniforme das disposições comunitárias estabelecidas no presente regulamento. As regras em causa podem relacionar-se, designadamente, com os controlos ou podem ser relativas aos procedimentos financeiros específicos destinados a melhorar os controlos.

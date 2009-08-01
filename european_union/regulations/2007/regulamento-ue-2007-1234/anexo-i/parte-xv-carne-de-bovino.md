@@ -15,9 +15,9 @@ No que respeita à carne de bovino, o presente regulamento abrange os produtos i
 | 1602 50 10 | Outras preparações e conservas de carne ou miudezas, de animais da espécie bovina, não cozidas; misturas de carne ou de miudezas cozidas e de carne ou de miudezas não cozidas |  |
 | 1602 90 61 | Outras preparações e conservas contendo carnes ou miudezas, de animais da espécie bovina, não cozidas; misturas de carne ou de miudezas cozidas e de carne ou de miudezas não cozidas |  |
 | b) | 0102 10 | Animais vivos da espécie bovina, reprodutores de raça pura |
-| 0206 10 91 0206 10 99 | Miudezas comestíveis de animais da espécie bovina, com exclusão de pilares do diafragma e diafragmas, frescas ou refrigeradas com excepção das destinadas ao fabrico de produtos farmacêuticos |  |
+| [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) 0206 10 98**◄** | Miudezas comestíveis de animais da espécie bovina, com exclusão de pilares do diafragma e diafragmas, frescas ou refrigeradas com excepção das destinadas ao fabrico de produtos farmacêuticos |  |
 | 0206 21 00 0206 22 00 0206 29 99 | Miudezas comestíveis de animais da espécie bovina com exclusão de pilares do diafragma e diafragmas, congeladas, com excepção das destinadas ao fabrico de produtos farmacêuticos |  |
 | 0210 99 59 | Miudezas comestíveis de animais da espécie bovina, salgadas ou em salmoura, secas ou fumadas, excepto pilares do diafragma e diafragmas |  |
 | ex150200 90 | Gorduras de animais da espécie bovina, excepto as da posição 1503 |  |
-| 1602 50 31 a 1602 50 80 | Outras preparações e conservas de carne ou miudezas, de animais da espécie bovina, com excepção das não cozidas, e misturas de carne ou de miudezas cozidas e de carne ou de miudezas não cozidas |  |
+| [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) 1602 50 31 e 1602 50 95 **◄** | Outras preparações e conservas de carne ou miudezas, de animais da espécie bovina, com excepção das não cozidas, e misturas de carne ou de miudezas cozidas e de carne ou de miudezas não cozidas |  |
 | 1602 90 69 | Outras preparações e conservas de carne, contendo carne ou miudezas da espécie bovina, com excepção das não-cozidas e das misturas de carne ou de miudezas cozidas e de carne ou de miudezas não-cozidas |  |

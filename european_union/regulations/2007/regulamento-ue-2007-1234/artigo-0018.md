@@ -2,7 +2,7 @@
 
 1. O preço de intervenção:
 
-a) Para o trigo mole é igual ao preço de referência para uma quantidade máxima proposta de 3 milhões de toneladas por período de intervenção como previsto no artigo 11-A;
+a) Para o trigo mole é igual ao preço de referência para uma quantidade máxima proposta de 3 milhões de toneladas [**►C1**](http://publications.europa.eu/resource/celex/32009R0072R%2803%29) por período de intervenção como previsto na alínea a) do artigo 11.º;**◄**
 
 b) Para a manteiga é igual a 90 % do preço de referência para as quantidades propostas dentro do limite previsto na alínea c) do n.º 1 do artigo 13.º;
 
@@ -10,7 +10,7 @@ c) Para o leite em pó desnatado é igual ao preço de referência para as quant
 
 2. Os preços de intervenção e as quantidades para intervenção dos seguintes produtos são determinados pela Comissão através de concurso:
 
-a) Trigo mole para as quantidades que excedam a quantidade máxima proposta de 3 milhões de toneladas por período de intervenção como previsto no artigo 11.º-A;
+a) Trigo mole para as quantidades que excedam a quantidade máxima proposta de 3 milhões de toneladas [**►C1**](http://publications.europa.eu/resource/celex/32009R0072R%2803%29) por período de intervenção como previsto na alínea a) do artigo 11.º;**◄**
 
 b) Trigo duro, centeio, milho, sorgo e arroz em casca, em aplicação do n.º 3 do artigo 13.º;
 

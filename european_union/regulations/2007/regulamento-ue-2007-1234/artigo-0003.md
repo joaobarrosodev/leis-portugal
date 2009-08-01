@@ -24,6 +24,8 @@ iv) o sector do linho e do cânhamo,
 
 v) o sector do leite e produtos lácteos;
 
+c-a) 1 de Agosto a 31 de Julho do ano seguinte, para o sector vitivinícola;
+
 d) 1 de Setembro a 31 de Agosto do ano seguinte, para o sector do arroz;
 
 e) 1 de Outubro a 30 de Setembro do ano seguinte, para o sector do açúcar.

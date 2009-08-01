@@ -2,7 +2,7 @@
 
 Regras de execução
 
-A Comissão aprova as regras de execução do presente capítulo, que podem, designadamente, incidir nos seguintes pontos:
+[**►M10**](http://publications.europa.eu/resource/celex/32009R0491) A Comissão aprova as regras de execução das secções I a III-A, que podem, designadamente, incidir nos seguintes pontos:**◄**
 
 a) Informações suplementares a prestar pelas empresas aprovadas referidas no artigo 57.º, bem como critérios para a aplicação de sanções administrativas e suspensões e para a retirada da aprovação das empresas;
 

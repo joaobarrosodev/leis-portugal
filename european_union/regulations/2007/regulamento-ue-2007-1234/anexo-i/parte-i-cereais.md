@@ -43,8 +43,10 @@ No que respeita aos cereais, o presente regulamento abrange os produtos indicado
 |  | ex17 02 30 | – Glicose e xarope de glicose, que não contenham frutose (levulose) ou que contenham, em peso, no estado seco, menos de 20% de frutose (levulose): |
 | – – Outros: |  |  |
 | – – – Outros: |  |  |
-|  | 1702 30 91 | – – – – Em pó branco cristalino, mesmo aglomerado |
-|  | 1702 30 99 | – – – – Outros |
+| [▼M9](http://publications.europa.eu/resource/celex/32009R0435) |  |  |
+|  | ex170230 50 | – – Outros: Em pó branco cristalino, mesmo aglomerado, contendo em peso, no estado seco, menos de 99 % de glicose |
+|  | ex170230 90 | – – – Outros, contendo em peso, no estado seco, menos de 99 % de glicose |
+| [▼B](http://publications.europa.eu/resource/celex/32007R1234) |  |  |
 |  | ex17 02 40 | – Glicose e xarope de glicose, contendo em peso, no estado seco um teor de frutose (levulose) igual ou superior a 20% e inferior a 50%, excepto açúcar invertido: |
 |  | 1702 40 90 | – – Outros |
 |  | ex17 02 90 | – Outros, incluído o açúcar invertido e outros açúcares e xaropes de açúcares, que contenham, em peso, no estado seco, 50% de frutose (levulose): |
@@ -69,9 +71,9 @@ No que respeita aos cereais, o presente regulamento abrange os produtos indicado
 |  | 2308 00 40 | – Bolotas de carvalho e castanhas-da-índia; bagaços de frutas, excepto de uvas |
 |  | 2309 | Preparações dos tipos utilizados na alimentação de animais: |
 |  | ex23 09 10 | – Alimentos para cães e gatos, acondicionados para venda a retalho: |
-|  | 2309 10 11 2309 10 13 2309 10 31 2309 10 33 2309 10 51 2309 10 53 | – – – Contendo amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, das subposições 1702 30 51 a 1702 30 99, 1702 40 90, 1702 90 50 e 2106 90 55 ou produtos lácteos [()](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0078), com exclusão de preparações e alimentos de teor, em peso, de produtos lácteos igual ou superior a 50% |
-|  | ex23 09 90 | Outros: |
-|  | 2309 90 20 | – Produtos referidos na nota complementar 5 do capítulo 23 da Nomenclatura Combinada |
-| – Outras, incluídas as pré-misturas: |  |  |
-|  | 2309 90 31 2309 90 33 2309 90 41 2309 90 43 2309 90 51 2309 90 53 | – – Outras, contendo amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina, das subposições 1702 30 51 a 1702 30 99, 1702 40 90, 1702 90 50 e 2106 90 55 ou produtos lácteos [()](http://publications.europa.eu/resource/cellar/ece80315-ff4b-409e-964d-df79ac08177d.0018.03/DOC_1#E0078), com exclusão de preparações e alimentos de teor, em peso, de produtos lácteos igual ou superior a 50% |
+|  | 2309 10 11 2309 10 13 2309 10 31 2309 10 33 2309 10 51 2309 10 53 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – – – Contendo amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina das subposições 1702 30 50, 1702 30 90, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos **◄** |
+|  | ex23 09 90 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) Outros:**◄** |
+|  | 2309 90 20 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – Produtos referidos na nota complementar 5 do capítulo 23 da Nomenclatura Combinada **◄** |
+| [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – Outras, incluídas as pré-misturas: **◄** |  |  |
+|  | 2309 90 31 2309 90 33 2309 90 41 2309 90 43 2309 90 51 2309 90 53 | [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) – – Contendo amido ou fécula, glicose ou xarope de glicose, maltodextrina ou xarope de maltodextrina das subposições 1702 30 50, 1702 30 90, 1702 40 90, 1702 90 50 e 2106 90 55, ou produtos lácteos: **◄** |
 | (^1^)Para aplicação desta subposição, entende-se por «produtos lácteos» os produtos classificáveis nas posições 0401 a 0406, assim como nas subposições 1702 11, 1702 19 e 2106 90 51. |  |  |

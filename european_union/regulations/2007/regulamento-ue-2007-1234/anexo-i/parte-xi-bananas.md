@@ -18,7 +18,7 @@ ex200600 99 Bananas conservadas em açúcar
 
 ex200710 99 Preparações homogeneizadas de banana
 
-ex200799 39 ex200799 57 ex200799 98 Doces, geleias, *marmelades*, purés e pastas de banana
+ex200799 39 [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) ex200799 50**◄** [**►M9**](http://publications.europa.eu/resource/celex/32009R0435) ex200799 97**◄** Doces, geleias, *marmelades*, purés e pastas de banana
 
 ex200892 59 ex200892 78 ex200892 93 ex200892 98 Misturas de bananas preparadas ou conservadas de outro modo, sem adição de álcool
 

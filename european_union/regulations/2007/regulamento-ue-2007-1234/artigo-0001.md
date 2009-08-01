@@ -46,8 +46,6 @@ t) Carne de aves de capoeira, Parte XX do Anexo I;
 
 u) Outros produtos, Parte XXI do Anexo I.
 
-2. Ao sector do vinho só é aplicável o artigo 195.º do presente regulamento.
-
 3. O presente regulamento estabelece medidas específicas para os seguintes sectores, indicados e, se for caso disso, definidos no Anexo II:
 
 a) Álcool etílico de origem agrícola, Parte I do Anexo II (a seguir designado «o sector do álcool etílico agrícola»);

@@ -16,6 +16,8 @@ d-A) Frutas e produtos hortícolas;
 
 d-B) Produtos transformados à base de frutas e produtos hortícolas;
 
+d-c) Vitivinícola;
+
 e) Carne de bovino;
 
 f) Leite e produtos lácteos;

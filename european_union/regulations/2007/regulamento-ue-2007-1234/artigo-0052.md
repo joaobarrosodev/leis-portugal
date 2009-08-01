@@ -1,19 +1,23 @@
 ###### Artigo 52.º — Retirada de açúcar do mercado
 
-1. Para preservar o equilíbrio estrutural do mercado num nível de preços próximo do preço de referência, e tendo em conta os compromissos da Comunidade decorrentes dos acordos celebrados em conformidade com o artigo 300.º do Tratado, pode ser retirada do mercado, até ao início da campanha de comercialização seguinte, uma percentagem, comum a todos os Estados-Membros, de açúcar, isoglicose e xarope de inulina de quota.
+1. Para preservar o equilíbrio estrutural do mercado num nível de preços próximo do preço de referência, e tendo em conta os compromissos da Comunidade decorrentes dos acordos celebrados em conformidade com o artigo 300.º do Tratado, a Comissão pode decidir retirar do mercado, relativamente a uma determinada campanha de comercialização, as quantidades de açúcar ou isoglicose produzidas dentro das quotas que excedam o limiar calculado nos termos do n.º 2 do presente artigo.
 
-Nesse caso, as necessidades de abastecimento tradicionais de açúcar bruto importado para refinação, estabelecidas no artigo 153.º, são reduzidas, na mesma percentagem, na campanha de comercialização em causa.
+2. O limiar de retirada a que se refere o n.º 1 do presente artigo é calculado, para cada empresa titular de uma quota, multiplicando essa quota por um coeficiente, a fixar pela Comissão até 16 de Março da campanha de comercialização anterior, com base na evolução esperada do mercado. Relativamente à campanha de comercialização de 2008/2009, esse coeficiente é aplicado à quota, após dedução das renúncias em conformidade com o Regulamento (CE) n.º 320/2006, atribuída até 15 de Março de 2008.
 
-2. A percentagem de retirada referida no n.º 1 é determinada até 31 de Outubro da campanha de comercialização em causa, com base na evolução esperada do mercado durante essa campanha.
+Com base na actualização da evolução do mercado, a Comissão pode decidir, até 31 de Outubro da campanha de comercialização em causa, ajustar ou, caso não tenha sido tomada tal decisão nos termos do primeiro parágrafo do presente número, fixar um coeficiente.
 
-3. Cada empresa titular de uma quota armazena, a expensas próprias, durante o período de retirada, as quantidades de açúcar correspondentes à aplicação da percentagem referida no n.º 1 à sua produção dentro da quota na campanha de comercialização em causa.
+3. Cada empresa titular de uma quota armazena, a expensas próprias, até ao início da campanha de comercialização seguinte, o açúcar produzido dentro da quota para além do limiar calculado em conformidade com o n.º 2. As quantidades de açúcar ou isoglicose retiradas do mercado durante uma campanha de comercialização são tratadas como sendo as primeiras quantidades produzidas dentro da quota da campanha de comercialização seguinte.
 
-As quantidades de açúcar retiradas do mercado durante uma campanha de comercialização são tratadas como sendo as primeiras quantidades produzidas dentro da quota da campanha de comercialização seguinte. Todavia, tendo em conta a evolução esperada do mercado no sector do açúcar, a Comissão pode decidir considerar a totalidade ou uma parte do açúcar, isoglicose ou xarope de inulina retirado do mercado:
+Em derrogação do primeiro parágrafo do presente número, tendo em conta a evolução esperada do mercado no sector do açúcar, a Comissão pode decidir, no que respeita à campanha de comercialização em curso e/ou à campanha seguinte, considerar a totalidade ou uma parte do açúcar ou isoglicose retirados do mercado como:
 
-a) Açúcar, isoglicose ou xarope de inulina excedentários e disponíveis para passar a açúcar, isoglicose ou xarope de inulina industrial; ou
+a) Açúcar ou isoglicose excedentários e disponíveis para passar a açúcar industrial ou isoglicose industrial; ou
 
-b) Uma produção temporária dentro da quota, da qual uma parte pode ficar reservada para exportação, no respeito dos compromissos decorrentes dos acordos celebrados em conformidade com o artigo 300.º do Tratado.
+b) Uma produção temporária dentro da quota, uma parte da qual pode ficar reservada para exportação, no respeito dos compromissos decorrentes dos acordos celebrados nos termos do artigo 300.º do Tratado.
 
-4. Se o abastecimento de açúcar da Comunidade for inadequado, a Comissão pode decidir que determinada quantidade de açúcar, isoglicose ou xarope de inulina retirada do mercado possa ser vendida no mercado comunitário antes do final do período de retirada.
+4. Se o abastecimento de açúcar da Comunidade for inadequado, a Comissão pode decidir que determinada quantidade de açúcar retirada do mercado possa ser vendida no mercado comunitário antes do final do período de retirada.
 
-5. O açúcar armazenado durante uma campanha de comercialização ao abrigo do presente artigo não pode ser objecto de quaisquer outras medidas de armazenagem estabelecidas nos artigos 13.º, 62.º ou 63.º.
+5. No caso de o açúcar retirado ser tratado como sendo a primeira produção de açúcar da campanha de comercialização seguinte, é pago aos produtores de beterraba o preço mínimo dessa campanha de comercialização.
+
+No caso de o açúcar retirado passar a açúcar industrial ou ser exportado ao abrigo das alíneas a) e b) do n.º 3 do presente artigo, não se aplicam os requisitos do artigo 49.º relativos ao preço mínimo.
+
+No caso de o açúcar retirado ser vendido no mercado comunitário antes do final do período de retirada ao abrigo do n.º 4, é pago aos produtores de beterraba o preço mínimo da campanha de comercialização em curso.
