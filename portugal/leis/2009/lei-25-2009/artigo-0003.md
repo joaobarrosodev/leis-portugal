@@ -1,71 +1,79 @@
 ###### Artigo 3.º — Âmbito de aplicação
 
-1 - São reconhecidas e executadas sem controlo da dupla incriminação do facto as decisões de apreensão tomadas no âmbito de processos penais que respeitem aos seguintes factos, desde que, de acordo com a legislação do Estado de emissão, estes sejam puníveis com pena privativa da liberdade de duração máxima não inferior a três anos:
+1 - São reconhecidas e executadas, sem controlo da dupla incriminação do facto, as decisões de apreensão tomadas no âmbito de processos penais que respeitem às seguintes infracções, desde que, de acordo com a legislação do Estado de emissão, estas sejam puníveis com pena privativa da liberdade de duração máxima não inferior a três anos:
 
-a) Participação numa organização criminosa;
+a) Associação criminosa;
 
 b) Terrorismo;
 
 c) Tráfico de seres humanos;
 
-d) Exploração sexual de crianças e pedopornografia;
+d) Exploração sexual de menores e pornografia de menores;
 
-e) Tráfico ilícito de estupefacientes e de substâncias psicotrópicas;
+e) Tráfico de estupefacientes e de substâncias psicotrópicas;
 
-f) Tráfico ilícito de armas, munições e explosivos;
+f) Tráfico de armas, munições e explosivos;
 
 g) Corrupção;
 
-h) Fraude, incluindo a fraude lesiva dos interesses financeiros das Comunidades Europeias, na acepção da Convenção de 26 de Julho de 1995 Relativa à Protecção dos Interesses Financeiros das Comunidades Europeias;
+h) Fraude na obtenção ou desvio de subsídio ou subvenção, incluindo a fraude lesiva dos interesses financeiros das Comunidades Europeias na acepção da Convenção, de 26 de Julho de 1995, relativa à protecção dos interesses financeiros das Comunidades Europeias;
 
-i) Branqueamento dos produtos do crime;
+i) Branqueamento de produtos do crime;
 
-j) Falsificação de moeda, incluindo a contrafacção do euro;
+j) Contrafacção de moeda, incluindo o euro;
 
 l) Cibercriminalidade;
 
-m) Crimes contra o ambiente, incluindo o tráfico ilícito de espécies animais ameaçadas e de espécies e variedades vegetais ameaçadas;
+m) Crimes contra o ambiente, incluindo o tráfico de espécies animais ameaçadas e de espécies e variedades vegetais ameaçadas;
 
-n) Auxílio à entrada e à permanência irregulares;
+n) Auxílio à entrada e à permanência de imigrantes ilegais;
 
-o) Homicídio voluntário e ofensas corporais graves;
+o) Homicídio e ofensas à integridade física graves ou qualificadas;
 
-p) Tráfico ilícito de órgãos e de tecidos humanos;
+p) Tráfico de órgãos e tecidos humanos;
 
 q) Rapto, sequestro e tomada de reféns;
 
 r) Racismo e xenofobia;
 
-s) Roubo organizado ou à mão armada;
+s) Roubo;
 
 t) Tráfico de bens culturais, incluindo antiguidades e obras de arte;
 
 u) Burla;
 
-v) Extorsão de protecção e extorsão;
+v) Coação ou extorsão;
 
-x) Contrafacção e piratagem de produtos;
+x) Contrafacção, imitação e uso ilegal de marca ou de produtos;
 
 z) Falsificação de documentos administrativos e respectivo tráfico;
 
 aa) Falsificação de meios de pagamento;
 
-bb) Tráfico ilícito de substâncias hormonais e outros factores de crescimento;
+ab) Tráfico de substâncias hormonais e outros estimuladores de crescimento;
 
-cc) Tráfico ilícito de materiais nucleares e radioactivos;
+ac) Tráfico de materiais nucleares ou radioactivos;
 
-dd) Tráfico de veículos furtados ou roubados;
+ad) Tráfico de veículos furtados ou roubados;
 
-ee) Violação;
+ae) Violação;
 
-ff) Fogo posto;
+af) Incêndio provocado;
 
-gg) Crimes abrangidos pela jurisdição do Tribunal Penal Internacional;
+ag) Crimes abrangidos pela jurisdição do Tribunal Penal Internacional;
 
-hh) Desvio de avião ou navio;
+ah) Desvio de avião ou navio;
 
-ii) Sabotagem.
+ai) Sabotagem.
 
 2 - Ressalvado o disposto no n.º 4 do artigo 8.º, no que respeita às situações não previstas no número anterior só são admissíveis o reconhecimento e a execução pelas autoridades judiciárias portuguesas das decisões de apreensão se os factos em causa constituírem infracção punível pela lei portuguesa, independentemente dos seus elementos constitutivos ou da sua qualificação no direito do Estado de emissão.
 
 3 - Também no que respeita às situações não previstas no n.º 1, só são admissíveis o reconhecimento e a execução pelas autoridades judiciárias portuguesas das decisões de apreensão para efeitos de subsequente perda de bens se a lei portuguesa permitir a apreensão em processo pelos factos em causa, independentemente dos seus elementos constitutivos ou da sua qualificação no direito do Estado de emissão.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.
+
+> Alterado pelo/a [Declaração de Rectificação n.º 56/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/56-2009-493035), publicado em 2009-08-03.
