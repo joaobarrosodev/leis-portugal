@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1975-11-01 | Regulamento (CEE) nº 2783/75 do Conselho, de 29 de Outubro de 1975 |
+| 2009-08-03 | leis-portugal (ato por identificar) |
