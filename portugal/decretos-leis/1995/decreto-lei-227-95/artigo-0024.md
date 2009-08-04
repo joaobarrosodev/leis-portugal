@@ -4,4 +4,6 @@
 
 2 - O pessoal dirigente e de inspecção tem direito a um suplemento correspondente a 30% do vencimento base ilíquido, o qual é considerado para todos os efeitos como vencimento, nomeadamente para efeitos do cálculo dos subsídios de férias e de Natal, bem como da pensão de aposentação.
 
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 170/2009 - Diário da República n.º 148/2009, Série I de 2009-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2009-493034), em vigor a partir de 2009-08-04
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 154/96 - Diário da República n.º 202/1996, Série I-A de 1996-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-1996-241400), em vigor a partir de 1996-09-01
