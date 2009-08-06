@@ -25,3 +25,5 @@ j) Principais mercados que a empresa se propõe atingir.
 2 - No caso das empresas em nome individual, o requerimento deve ser acompanhado de certificado do registo criminal, bem como dos elementos referidos nas alíneas h), i) e j) do número anterior.
 
 3 - Os requerentes devem ainda designar quem os represente perante as autoridades encarregadas de apreciar o processo de autorização.
+
+> Revogado pelo/a Artigo 43.º do/a [Lei n.º 49/2009 - Diário da República n.º 150/2009, Série I de 2009-08-05](https://diariodarepublica.pt/dr/detalhe/lei/49-2009-493978), em vigor a partir de 2009-08-06
