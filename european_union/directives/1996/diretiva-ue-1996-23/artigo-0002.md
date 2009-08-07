@@ -14,7 +14,7 @@ e) «Amostra oficial»: uma amostra colhida pela autoridade competente e que ost
 
 f) «Laboratório aprovado»: um laboratório aprovado pela autoridade competente de um Estado-membro para proceder à análise de uma amostra oficial a fim de detectar a presença de resíduos;
 
-g) «Animal»: as espécies previstas na Directiva 90/425/CEE ([^15^](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0015));
+g) «Animal»: as espécies previstas na Directiva 90/425/CEE ([^15^](http://publications.europa.eu/resource/cellar/9f0a906e-47a2-415d-a500-96d80c956eb5.0017.03/DOC_1#E0015));
 
 h) «Lote de animais»: um grupo de animais da mesma espécie, da mesma faixa etária, criados na mesma exploração e ao mesmo tempo, em condições uniformes;
 

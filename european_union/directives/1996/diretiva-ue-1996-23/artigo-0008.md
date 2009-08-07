@@ -2,9 +2,9 @@
 
 1. A Comissão examinará o plano inicial comunicado nos termos do n.º 1 do artigo 5.º, a fim de determinar a sua conformidade com a presente directiva. A Comissão pode solicitar ao Estado-membro que altere ou complete esse plano, de forma a torná-lo conforme.
 
-A Comissão apresentará o plano que considerou conforme para aprovação, nos termos do procedimento previsto no artigo 33.º
+A Comissão apresenta o plano que considerou conforme para aprovação, pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 33.º.
 
-A fim de ter em conta a evolução da situação num dado Estado-membro ou numa das suas regiões, os resultados dos inquéritos nacionais ou as verificações efectuadas no âmbito dos artigos 16.º e 17.º, a pedido do Estado-membro em questão ou por sua própria iniciativa, a Comissão pode decidir, nos termos do procedimento previsto no artigo 32.º, aprovar uma alteração ou um complemento a um plano anteriormente aprovado nos termos do n.º 2.
+A fim de ter em conta a evolução da situação num dado Estado-Membro ou numa das suas regiões, os resultados dos inquéritos nacionais ou as verificações efectuadas no âmbito dos artigos 16.º e 17.º, a pedido do Estado-Membro em questão ou por sua própria iniciativa, a Comissão pode decidir, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 33.º, aprovar uma alteração ou um complemento a um plano anteriormente aprovado nos termos do n.º 2.
 
 2. As alterações anuais ao plano inicial, comunicadas pelos Estados-membros, nomeadamente em função dos resultados previstos no n.º 2, alínea d), do artigo 4.º, serão enviadas pela Comissão aos restantes Estados-membros depois de esta os ter considerado conformes com a presente directiva.
 
@@ -14,7 +14,7 @@ Não havendo observações dos Estados-membros, as alterações dos planos serã
 
 A Comissão informará imediatamente os Estados-membros dessa aceitação.
 
-Verificando-se a existência de observações dos Estados-membros ou quando a actualização não for considerada conforme ou for julgada insuficiente pela Comissão, esta última apresentará o plano actualizado ao Comité veterinário permanente, que deliberará nos termos do procedimento previsto no artigo 33.º
+Verificando-se a existência de observações dos Estados-Membros ou quando a actualização não for considerada conforme ou for julgada insuficiente pela Comissão, esta última apresentará o plano actualizado ao Comité veterinário permanente, que delibera pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 33.º.
 
 As disposições previstas nos n.^os^ 3 e 4 serão aplicáveis aos planos actualizados.
 

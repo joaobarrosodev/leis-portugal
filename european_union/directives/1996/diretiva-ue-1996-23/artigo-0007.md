@@ -8,7 +8,7 @@ O plano inicial deve ter em conta as situações específicas dos Estados-membro
 
 — a lista dos laboratórios aprovados, com indicação da sua capacidade de tratamento das amostras,
 
-— os limites das tolerâncias nacionais de substâncias autorizadas, quando não existam limites máximos comunitários de resíduos estabelecidos nos termos do Regulamento (CEE) n.º 2377/90 e da Directiva 86/363/CEE ([^16^](http://publications.europa.eu/resource/cellar/12f5a447-a098-4729-8947-9d7642a5de3d.0016.03/DOC_1#E0016)),
+— os limites das tolerâncias nacionais de substâncias autorizadas, quando não existam limites máximos comunitários de resíduos estabelecidos nos termos do Regulamento (CEE) n.º 2377/90 e da Directiva 86/363/CEE ([^16^](http://publications.europa.eu/resource/cellar/9f0a906e-47a2-415d-a500-96d80c956eb5.0017.03/DOC_1#E0016)),
 
 — a lista das substâncias pesquisadas, os métodos de análise, as regras de interpretação dos resultados e, para as substâncias referidas do anexo I, o número de colheitas a efectuar acompanhado da respectiva justificação,
 
