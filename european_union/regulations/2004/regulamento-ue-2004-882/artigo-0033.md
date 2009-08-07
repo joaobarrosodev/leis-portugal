@@ -22,6 +22,6 @@ f) Ser responsáveis pela realização de outras tarefas específicas previstas 
 
 5. Os Estados-Membros que disponham de mais de um laboratório nacional de referência por laboratório comunitário de referência devem garantir que estes laboratórios trabalhem em estreita colaboração, por forma a assegurar uma coordenação eficiente entre eles, com os restantes laboratórios nacionais de referência e com o laboratório comunitário de referência.
 
-6. Podem ser atribuídas responsabilidades e tarefas adicionais aos laboratórios nacionais de referência, nos termos do n.º 3 do artigo 62.º
+6. Podem ser atribuídas responsabilidades e tarefas adicionais aos laboratórios nacionais de referência pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 7. Os n.^os^ 1 a 5 são aplicáveis sem prejuízo de normas mais específicas, nomeadamente das constantes do capítulo VI do Regulamento (CE) n.º 999/2001 e do artigo 14.º da Directiva 96/23/CE.

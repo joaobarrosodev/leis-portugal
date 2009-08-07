@@ -6,7 +6,7 @@
 
 3. Sem prejuízo dos n.^os^ 4 e 6, as taxas cobradas relativamente às actividades específicas mencionadas na secção A do anexo IV e na secção A do anexo V não devem ser inferiores às taxas mínimas especificadas na secção B do anexo IV e na secção B do anexo V. No entanto, relativamente às actividades referidas na secção A do anexo IV e durante um período transitório que termina em 1 de Janeiro de 2008, os Estados-Membros podem continuar a utilizar as taxas actualmente aplicadas nos termos da Directiva 85/73/CEE.
 
-As taxas da secção B do anexo IV e da secção B do anexo V devem ser actualizadas pelo menos de dois em dois anos, nos termos do n.º 3 do artigo 62.º, nomeadamente a fim de ter em conta a inflação.
+As taxas da secção B do anexo IV e da secção B do anexo V devem ser actualizadas pela Comissão pelo menos de dois em dois anos, nomeadamente a fim de ter em conta a inflação. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 4. As taxas cobradas para efeitos dos controlos oficiais nos termos do n.º 1 ou do n.º 2:
 

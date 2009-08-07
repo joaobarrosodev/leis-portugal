@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Certificação oficial
 
-1. Sem prejuízo dos requisitos relativos à certificação oficial adoptados para fins de saúde animal ou de bem-estar dos animais, podem ser adoptados, nos termos do n.º 3 do artigo 62.º, requisitos relativamente:
+Sem prejuízo dos requisitos relativos à certificação oficial adoptados para fins de saúde animal ou de bem-estar dos animais, podem ser adoptados pela Comissão requisitos:
 
 a) Às condições em que é exigida a certificação oficial;
 
@@ -15,6 +15,10 @@ e) Aos procedimentos a seguir no caso de retirada de certificados e relativament
 f) Às remessas que são divididas em remessas de tamanho inferior ou que são misturadas com outras remessas;
 
 g) Aos documentos que devem acompanhar as mercadorias após a execução dos controlos oficiais.
+
+As medidas referidas na alínea a), que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
+
+As medidas referidas nas alíneas b) a g) são aprovadas pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 62.º.
 
 2. Se for exigida uma certificação oficial, deve assegurar-se que:
 

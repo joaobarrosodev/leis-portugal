@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-10 | REGULAMENTO (CE) N. o 301/2008 |
 | 2008-08-19 | REGULAMENTO (CE) N. o 737/2008 |
 | 2008-11-10 | REGULAMENTO (CE) N. o 1029/2008 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

@@ -10,13 +10,15 @@ b) Na sua falta, outros métodos adequados para cumprir o objectivo pretendido o
 
 3. Os métodos de análise devem, sempre que possível, ser caracterizados pelos critérios adequados enunciados no anexo III.
 
-4. As medidas de execução a seguir enunciadas poderão ser estabelecidas nos termos do n.º 3 do artigo 62.º:
+As medidas de execução a seguir enunciadas podem ser estabelecidas pela Comissão:
 
 a) Os métodos de amostragem e de análise, incluindo os métodos de confirmação ou de referência a utilizar em caso de litígio,
 
 b) Os critérios de desempenho, os parâmetros de análise, o grau de incerteza das medições e os procedimentos para a validação dos métodos referidos na alínea a),
 
 c) As regras de interpretação dos resultados.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 5. As autoridades competentes devem estabelecer procedimentos adequados para garantir o direito de os operadores das empresas do sector dos alimentos para animais e do sector alimentar cujos produtos sejam sujeitos a amostragem e análise solicitarem o parecer de outro perito, sem prejuízo da obrigação de as autoridades competentes tomarem medidas rápidas em caso de emergência.
 

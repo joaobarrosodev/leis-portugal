@@ -46,11 +46,11 @@ g) Ter em conta as actividades de investigação a nível nacional e comunitári
 
 h) Dispor de pessoal habilitado para fazer face a situações de emergência na Comunidade.
 
-5. Podem ser incluídos no anexo VII, nos termos do n.º 3 do artigo 62.º, outros laboratórios comunitários de referência competentes nas áreas referidas no artigo 1.º O anexo VII pode ser actualizado nos termos do mesmo procedimento.
+5. Podem ser incluídos pela Comissão no anexo VII outros laboratórios comunitários de referência competentes nas áreas referidas no artigo 1.º. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º. O anexo VII pode ser actualizado pelo mesmo procedimento.
 
-6. Podem ser atribuídas responsabilidades e tarefas adicionais aos laboratórios comunitários de referência, nos termos do n.º 3 do artigo 62.º
+6. Podem ser atribuídas responsabilidades e tarefas adicionais aos laboratórios comunitários de referência pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
-7. Nos termos do artigo 28.º da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^36^](http://publications.europa.eu/resource/cellar/dba2a9b7-148a-4a25-9ee7-a386ff8b1ad1.0018.03/DOC_1#E0036)), pode ser concedida aos laboratórios comunitários de referência uma contribuição financeira comunitária.
+7. Nos termos do artigo 28.º da Decisão 90/424/CEE do Conselho de 26 de Junho de 1990, relativa a determinadas despesas no domínio veterinário ([^36^](http://publications.europa.eu/resource/cellar/84ee3a96-8226-4968-b581-4144aaf724b1.0018.03/DOC_1#E0036)), pode ser concedida aos laboratórios comunitários de referência uma contribuição financeira comunitária.
 
 8. Os laboratórios comunitários de referência podem ser sujeitos a controlos comunitários a fim de verificar se estão a ser cumpridos os requisitos estabelecidos no presente regulamento. Se esses controlos comprovarem que um laboratório não está a cumprir esses requisitos ou as tarefas para que foram designados, podem ser tomadas as medidas necessárias nos termos do n.º 3 do artigo 62.º
 

@@ -40,7 +40,7 @@ h) Em provas de aparecimento de doenças ou noutras circunstâncias que possam t
 
 i) Na necessidade de investigar ou de responder a situações de emergência num país terceiro.
 
-Os critérios para a determinação dos riscos para efeitos da avaliação dos riscos referida na alínea a) devem ser decididos nos termos do n.º 3 do artigo 62.º
+Os critérios para a determinação dos riscos para efeitos da avaliação dos riscos referida na alínea a) devem ser decididos pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 4. Os procedimentos e as normas de execução relativas aos controlos nos países terceiros podem ser estabelecidos ou alterados nos termos do n.º 3 do artigo 62.º
 

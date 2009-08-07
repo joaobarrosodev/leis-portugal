@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Condições específicas de importação
 
-1. Na medida em que as condições e os procedimentos pormenorizados a respeitar aquando da importação de mercadorias de países terceiros ou suas regiões não estejam previstos na legislação comunitária, em especial no Regulamento (CE) n.º 854/2004 essas condições e procedimentos devem ser estabelecidos, se necessário, nos termos do n.º 3 do artigo 62.º
+1. Na medida em que as condições e os procedimentos pormenorizados a respeitar aquando da importação de mercadorias de países terceiros ou suas regiões não estejam previstos na legislação comunitária, em especial no Regulamento (CE) n.º 854/2004, essas condições e procedimentos devem ser estabelecidos, se necessário, pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 62.º.
 
 2. As condições e os procedimentos pormenorizados referidos no n.º 1 podem incluir:
 
