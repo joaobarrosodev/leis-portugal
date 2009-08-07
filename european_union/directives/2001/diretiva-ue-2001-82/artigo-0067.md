@@ -10,9 +10,9 @@ a) Medicamentos sujeitos a restrições oficiais no que se refere à utilizaçã
 
 aa) Medicamentos veterinários para animais produtores de géneros alimentícios.
 
-i) à data de aplicação da decisão aprovada em conformidade com o primeiro parágrafo, ou
+i) à data de aplicação da decisão aprovada nos termos do primeiro parágrafo; ou
 
-ii) até 1 de Janeiro de 2007, se não tiver sido aprovada nenhuma decisão até 31 de Dezembro de 2006;
+ii) 1 de Janeiro de 2007, se não tiver sido aprovada nenhuma decisão até 31 de Dezembro de 2006;
 
 b) Medicamentos relativamente aos quais devam ser tomadas precauções especiais pelo veterinário no sentido de evitar qualquer risco desnecessário para:
 

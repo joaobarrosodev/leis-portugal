@@ -8,7 +8,7 @@ b) Ausência de indicações terapêuticas específicas na rotulagem ou em qualq
 
 c) Grau de diluição que garanta a inocuidade do medicamento. Em especial, o medicamento não pode conter mais de uma parte por 10 000 da tintura-mãe.
 
-Se tal se afigurar justificável à luz de novos conhecimentos científicos, o disposto nas alíneas b) e c) do primeiro parágrafo pode ser adaptado nos termos do n.º 2 do artigo 89.º
+Se tal se afigurar justificável à luz de novos conhecimentos científicos, a Comissão pode adaptar o disposto nas alíneas b) e c) do primeiro parágrafo. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.
 
 Os Estados-Membros estabelecem a classificação em matéria de dispensa do medicamento, aquando do seu registo.
 

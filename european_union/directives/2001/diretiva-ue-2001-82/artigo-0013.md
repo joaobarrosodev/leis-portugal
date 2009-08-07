@@ -6,7 +6,9 @@ Os medicamentos veterinários genéricos autorizados nos presentes termos só po
 
 O primeiro parágrafo é igualmente aplicável quando o medicamento de referência não tiver sido autorizado no Estado-Membro em que tenha sido apresentado o pedido relativo ao medicamento genérico. Neste caso, o requerente deve indicar no pedido qual o Estado-Membro em que o medicamento de referência está ou foi autorizado. A pedido da autoridade competente do Estado-Membro em que o pedido tiver sido apresentado, a autoridade competente do outro Estado-Membro deve transmitir, no prazo de um mês, a confirmação de que o medicamento de referência está ou foi autorizado, bem como a composição completa do medicamento de referência e, se necessário, a demais documentação relevante.
 
-Todavia, no caso dos medicamentos veterinários destinados aos peixes e às abelhas, ou a outras espécies designadas nos termos do n.º 2 do artigo 89.º, o período de 10 anos previsto no segundo parágrafo é alargado para 13 anos.
+Todavia, no caso dos medicamentos veterinários destinados aos peixes e às abelhas, ou a outras espécies designadas pela Comissão, o período de 10 anos previsto no segundo parágrafo é alargado para 13 anos.
+
+Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.
 
 2. Para efeitos do presente artigo, entende-se por:
 

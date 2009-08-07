@@ -16,9 +16,11 @@ O titular da autorização de introdução no mercado deve igualmente registar t
 
 Dos relatórios periódicos actualizados de segurança deve constar uma avaliação científica da relação risco-benefício do medicamento veterinário.
 
-6. Podem ser aprovadas modificações ao n.º 5, nos termos do n.º 2 do artigo 89.º, à luz da experiência adquirida com a sua aplicação.
+6. A Comissão pode aprovar modificações ao n.º 5 à luz da experiência adquirida com a sua aplicação.
 
-7. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 5, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0016)).
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.
+
+7. Após a concessão da autorização de introdução no mercado, o respectivo titular pode requerer a modificação dos prazos referidos no n.º 5, nos termos do Regulamento (CE) n.º 1084/2003 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/4ff0e658-e48a-4e85-8b68-2bfab41fa86e.0018.03/DOC_1#E0016)).
 
 8. O titular de uma autorização de introdução no mercado não pode comunicar ao público em geral informações sobre questões de farmacovigilância relativas ao seu medicamento veterinário autorizado sem que haja prévia ou simultaneamente notificado a autoridade competente.
 

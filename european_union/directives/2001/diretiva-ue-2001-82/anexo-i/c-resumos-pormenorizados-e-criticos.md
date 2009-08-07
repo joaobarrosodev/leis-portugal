@@ -8,7 +8,7 @@ Todos os dados importantes devem ser resumidos num apêndice, tanto quanto poss�
 
 Os resumos pormenorizados e críticos devem ser assinados e datados e conter em anexo informação sobre as habilitações, formação e experiência profissional do autor. Deve ser declarada a relação profissional entre o autor e o requerente.
 
-Caso a substância activa tenha sido incluída num medicamento para uso humano autorizado em conformidade com os requisitos do anexo I da Directiva 2001/83/CE do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0026)), o resumo geral da qualidade previsto no módulo 2, secção 2.3, desse anexo pode substituir o resumo no que se refere à documentação relacionada com a substância activa ou o medicamento, conforme adequado.
+Caso a substância activa tenha sido incluída num medicamento para uso humano autorizado em conformidade com os requisitos do anexo I da Directiva 2001/83/CE do Parlamento Europeu e do Conselho ([^26^](http://publications.europa.eu/resource/cellar/4ff0e658-e48a-4e85-8b68-2bfab41fa86e.0018.03/DOC_1#E0026)), o resumo geral da qualidade previsto no módulo 2, secção 2.3, desse anexo pode substituir o resumo no que se refere à documentação relacionada com a substância activa ou o medicamento, conforme adequado.
 
 Caso a autoridade competente tenha comunicado publicamente que a informação química, farmacêutica e biológica/microbiológica respeitante ao produto acabado só poderá ser incluída no processo sob a forma de Documento Técnico Comum (DTC), o resumo pormenorizado e crítico relativo aos resultados dos ensaios farmacêuticos pode ser apresentado sob a forma de resumo geral da qualidade.
 

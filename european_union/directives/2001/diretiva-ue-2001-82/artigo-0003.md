@@ -2,13 +2,13 @@
 
 1. A presente directiva não se aplica:
 
-a) Aos alimentos medicamentosos, tal como definidos na Directiva 90/167/CEE do Conselho, de 26 de Março de 1990, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade ([^11^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0011));
+a) Aos alimentos medicamentosos, tal como definidos na Directiva 90/167/CEE do Conselho, de 26 de Março de 1990, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade ([^11^](http://publications.europa.eu/resource/cellar/4ff0e658-e48a-4e85-8b68-2bfab41fa86e.0018.03/DOC_1#E0011));
 
 b) Aos medicamentos imunológicos veterinários inactivados fabricados a partir de microorganismos patogénicos e de antigénios provenientes de um animal ou de animais de uma mesma exploração e empregues no tratamento desse animal ou dos animais dessa exploração na mesma localidade;
 
 c) Aos medicamentos veterinários à base de isótopos radioactivos;
 
-d) Aos aditivos referidos na Directiva 70/524/CEE do Conselho, de 23 de Novembro de 1970, relativa aos aditivos na alimentação para animais ([^12^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0012)), e incorporados nos alimentos para animais, e aos suplementos alimentares para animais nas condições previstas na referida directiva; e,
+d) Aos aditivos referidos na Directiva 70/524/CEE do Conselho, de 23 de Novembro de 1970, relativa aos aditivos na alimentação para animais ([^12^](http://publications.europa.eu/resource/cellar/4ff0e658-e48a-4e85-8b68-2bfab41fa86e.0018.03/DOC_1#E0012)), e incorporados nos alimentos para animais, e aos suplementos alimentares para animais nas condições previstas na referida directiva; e,
 
 e) Sem prejuízo do artigo 95.º, aos medicamentos para uso veterinário destinados a experiências de investigação e de desenvolvimento.
 

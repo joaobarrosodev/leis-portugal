@@ -6,6 +6,6 @@ Os excipientes devem estar em conformidade com os requisitos da monografia perti
 
 As matérias corantes destinadas a medicamentos veterinários devem cumprir os requisitos da Directiva 78/25/CEE, excepto no que respeita a determinados medicamentos veterinários para aplicação tópica, tais como coleiras insecticidas e marcas auriculares, relativamente aos quais se justifica a utilização de outras matérias corantes.
 
-As matérias corantes devem obedecer aos critérios de pureza estabelecidos na Directiva 95/45/CE da Comissão ([^28^](http://publications.europa.eu/resource/cellar/e474fe78-b6bf-4305-8f23-811c876fa891.0018.03/DOC_1#E0028)).
+As matérias corantes devem obedecer aos critérios de pureza estabelecidos na Directiva 95/45/CE da Comissão ([^28^](http://publications.europa.eu/resource/cellar/4ff0e658-e48a-4e85-8b68-2bfab41fa86e.0018.03/DOC_1#E0028)).
 
 Para excipientes novos, ou seja, excipientes utilizados pela primeira vez num medicamento veterinário ou através de uma nova via de administração, devem ser fornecidos dados pormenorizados sobre o fabrico, a caracterização e os controlos, com referências a dados de segurança que os apoiem, tanto clínicos como não clínicos.

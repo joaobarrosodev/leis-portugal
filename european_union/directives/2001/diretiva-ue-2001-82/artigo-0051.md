@@ -1,6 +1,6 @@
 ###### Artigo 51.º
 
-Os princípios e linhas de orientação relativas às boas práticas de fabrico de medicamentos veterinários, referidos na alínea f) do artigo 50.º, devem ser adoptados sob a forma de uma directiva, nos termos do n.º 2 do artigo 89.º
+Os princípios e linhas de orientação relativas às boas práticas de fabrico de medicamentos veterinários, referidos na alínea f) do artigo 50.º, devem ser adoptados pela Comissão sob a forma de uma directiva. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 89.º.
 
 A Comissão publicará linhas de orientação pormenorizadas, conformes com tais princípios, que actualizará em função do progresso científico e técnico.
 
