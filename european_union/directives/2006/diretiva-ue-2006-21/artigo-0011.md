@@ -1,10 +1,12 @@
-###### Artigo 11.º — Construção e gestão de instalações de resíduos
+###### Artigo 11.º
+
+Construção e gestão de instalações de resíduos
 
 1. Os Estados-Membros tomarão medidas apropriadas para que a gestão de uma instalação de resíduos seja confiada a uma pessoa competente e para que seja assegurado o desenvolvimento técnico e a formação do pessoal.
 
 2. A autoridade competente deve certificar-se de que, ao construir uma nova instalação de resíduos ou ao modificar uma instalação de resíduos existente, o operador garanta que:
 
-a) A instalação de resíduos tenha uma localização adequada, atendendo, em especial, às obrigações comunitárias ou nacionais no que se refere a áreas protegidas e a factores geológicos, hidrológicos, hidrogeológicos, sísmicos e geotécnicos, e tenha sido concebida de modo a satisfazer as condições necessárias para prevenir, numa perspectiva de curto e de longo prazo, a poluição do solo, da atmosfera e das águas subterrâneas e superficiais, tendo especialmente em conta as Directivas 76/464/CEE [([^21])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr21-L_2006102PT.01001501-E0021), 80/68/CEE [([^22])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr22-L_2006102PT.01001501-E0022) e 2000/60/CE, e para garantir uma recolha eficiente das águas contaminadas e dos lixiviados, de acordo com o requerido pela licença, se for esse o caso, e reduzir, tanto quanto tecnicamente possível e economicamente viável, a erosão causada pelas águas e pelo vento;
+a) A instalação de resíduos tenha uma localização adequada, atendendo, em especial, às obrigações comunitárias ou nacionais no que se refere a áreas protegidas e a factores geológicos, hidrológicos, hidrogeológicos, sísmicos e geotécnicos, e tenha sido concebida de modo a satisfazer as condições necessárias para prevenir, numa perspectiva de curto e de longo prazo, a poluição do solo, da atmosfera e das águas subterrâneas e superficiais, tendo especialmente em conta as Directivas 76/464/CEE ([^21^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0021)), 80/68/CEE ([^22^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0022)) e 2000/60/CE, e para garantir uma recolha eficiente das águas contaminadas e dos lixiviados, de acordo com o requerido pela licença, se for esse o caso, e reduzir, tanto quanto tecnicamente possível e economicamente viável, a erosão causada pelas águas e pelo vento;
 
 b) A construção, gestão e manutenção da instalação de resíduos se processem de um modo adequado, capaz de garantir a estabilidade física da mesma e de evitar a poluição ou contaminação do solo, da atmosfera, das águas superficiais e das águas subterrâneas, numa perspectiva de curto e de longo prazo, bem como de minimizar tanto quanto possível danos à paisagem rural;
 

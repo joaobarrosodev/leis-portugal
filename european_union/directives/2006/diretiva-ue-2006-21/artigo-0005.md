@@ -1,10 +1,12 @@
-###### Artigo 5.º — Plano de gestão de resíduos
+###### Artigo 5.º
 
-1. Os Estados-Membros assegurarão que o operador elabore um plano de gestão de resíduos para a minimização*,* tratamento, valorização e eliminação dos resíduos de extracção, tendo em conta o princípio do desenvolvimento sustentável.
+Plano de gestão de resíduos
+
+1. Os Estados-Membros assegurarão que o operador elabore um plano de gestão de resíduos para a minimização, tratamento, valorização e eliminação dos resíduos de extracção, tendo em conta o princípio do desenvolvimento sustentável.
 
 2. Os objectivos do plano de gestão de resíduos serão os seguintes:
 
-a) Evitar ou reduzir a produção de resíduos e a sua perigosidade, em particular mediante a ponderação: i) da gestão de resíduos na fase de projecto e na escolha do método a utilizar para a extracção e tratamento dos minerais; ii) das alterações que os resíduos de extracção possam sofrer devido ao aumento da área superficial e à exposição das condições à superfície; iii) da reposição dos resíduos de extracção nos vazios de escavação, depois da extracção do mineral, desde que seja viável em termos técnicos e económicos e no respeito do ambiente, de acordo com as normas ambientais vigentes a nível comunitário e com os requisitos da presente directiva, se aplicáveis; iv) da reposição do solo superficial, depois do encerramento da instalação de resíduos, ou, se tal não for exequível, da reutilização do solo superficial noutro local; v) da utilização de substâncias menos perigosas no tratamento dos recursos minerais;
+a) Evitar ou reduzir a produção de resíduos e a sua perigosidade, em particular mediante a ponderação:
 
 i) da gestão de resíduos na fase de projecto e na escolha do método a utilizar para a extracção e tratamento dos minerais;
 
@@ -18,7 +20,7 @@ v) da utilização de substâncias menos perigosas no tratamento dos recursos mi
 
 b) Promover a valorização dos resíduos de extracção através da reciclagem, reutilização ou recuperação dos mesmos, no respeito do ambiente, de acordo com as normas ambientais vigentes a nível comunitário e com outros requisitos da presente directiva, se aplicáveis;
 
-c) Garantir a eliminação segura dos resíduos de extracção a curto e a longo prazo, tendo particularmente em conta, durante a fase de projecto, a gestão durante o funcionamento e após o encerramento da instalação de resíduos e optando por um projecto que: i) requeira pouca e, em última instância, nenhuma monitorização, controlo e gestão da instalação de resíduos após o seu encerramento; ii) evite ou, pelo menos, minimize qualquer efeito negativo a longo prazo, por exemplo imputável à migração de poluentes aquáticos ou de poluentes transportados pelo ar provenientes da instalação de resíduos; e iii) garanta a estabilidade geotécnica a longo prazo de quaisquer barragens ou escombreiras situadas em plano superior ao da superfície do terreno pré-existente.
+c) Garantir a eliminação segura dos resíduos de extracção a curto e a longo prazo, tendo particularmente em conta, durante a fase de projecto, a gestão durante o funcionamento e após o encerramento da instalação de resíduos e optando por um projecto que:
 
 i) requeira pouca e, em última instância, nenhuma monitorização, controlo e gestão da instalação de resíduos após o seu encerramento;
 
@@ -28,7 +30,7 @@ iii) garanta a estabilidade geotécnica a longo prazo de quaisquer barragens ou 
 
 3. O plano de gestão de resíduos deve conter, pelo menos, os seguintes elementos:
 
-a) Quando aplicável, a classificação proposta para a instalação de resíduos, de acordo com os critérios estabelecidos no anexo III: — se for necessária a uma instalação de resíduos da categoria A, deverá ser apresentado um documento comprovativo de que, nos termos do disposto no n.º 3 do artigo 6.º, será implementada uma política de prevenção de acidentes graves, instaurado um sistema de gestão de segurança destinado a aplicá-la e elaborado um plano de emergência interno; — se o operador entender não ser necessária uma instalação de categoria A, bastará que o justifique mediante informação suficiente, incluindo a identificação de eventuais perigos de acidente;
+a) Quando aplicável, a classificação proposta para a instalação de resíduos, de acordo com os critérios estabelecidos no anexo III:
 
 — se for necessária a uma instalação de resíduos da categoria A, deverá ser apresentado um documento comprovativo de que, nos termos do disposto no n.º 3 do artigo 6.º, será implementada uma política de prevenção de acidentes graves, instaurado um sistema de gestão de segurança destinado a aplicá-la e elaborado um plano de emergência interno;
 

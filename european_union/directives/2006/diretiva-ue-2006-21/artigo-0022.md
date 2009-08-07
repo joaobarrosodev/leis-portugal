@@ -1,23 +1,27 @@
-###### Artigo 22.º — Disposições de execução e alterações
+###### Artigo 22.º
 
-1. Até 1 de Maio de 2008, a Comissão adoptará, nos termos do n.º 2 do artigo 23.º e dando prioridade ao disposto nas alíneas e), f) e g), as disposições necessárias para o seguinte:
+1. A Comissão aprova, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 23.º:
 
-a) Harmonização e transmissão regular das informações referidas no n.º 5 do artigo 7.º e no n.º 6 do artigo 12.º;
+a) As disposições necessárias para a harmonização e transmissão regular das informações referidas no n.º 5 do artigo 7.º e no n.º 6 do artigo 12.º;
 
-b) Aplicação do n.º 6 do artigo 13.º, incluindo requisitos técnicos respeitantes à definição e ao método de medição dos cianetos dissociáveis por ácidos fracos;
+b) As directrizes técnicas não vinculativas para a constituição da garantia financeira, nos termos do n.º 2 do artigo 14.º;
 
-c) Definição de directrizes técnicas não vinculativas para a constituição da garantia financeira, nos termos do n.º 2 do artigo 14.º;
+c) As directrizes técnicas para as inspecções, nos termos do artigo 17.º.
 
-d) Definição de directrizes técnicas para as inspecções, nos termos do artigo 17.º;
+2. A Comissão estabelece, dando prioridade ao disposto nas alíneas b), c) e d), as disposições necessárias para o seguinte:
 
-e) Completar os requisitos técnicos do anexo II, relativos à caracterização dos resíduos;
+a) Aplicação do n.º 6 do artigo 13.º, incluindo requisitos técnicos respeitantes à definição e ao método de medição dos cianetos dissociáveis por ácidos fracos;
 
-f) Interpretação da definição contida no ponto 3 do artigo 3.º;
+b) Completar os requisitos técnicos do anexo II, relativos à caracterização dos resíduos;
 
-g) Definição dos critérios de classificação das instalações de resíduos de acordo com o anexo III;
+c) Interpretação da definição contida no ponto 3 do artigo 3.º;
 
-h) Fixação de normas de amostragem e de métodos de análise harmonizados que sejam necessários à aplicação técnica da presente directiva.
+d) Definição dos critérios de classificação das instalações de resíduos de acordo com o anexo III;
 
-2. As alterações que seja necessário introduzir ulteriormente para adaptar os anexos ao progresso científico e técnico serão adoptadas pela Comissão, nos termos do procedimento do n.º 2 do artigo 23.º
+e) Fixação de normas de amostragem e de métodos de análise harmonizados que sejam necessários à aplicação técnica da presente directiva.
 
-Essas alterações terão por finalidade atingir um elevado nível de protecção ambiental.
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 23.º.
+
+3. A Comissão efectua as alterações necessárias dos anexos para os adaptar ao progresso científico e técnico. Essas alterações têm por finalidade atingir um elevado nível de protecção ambiental.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 23.º.

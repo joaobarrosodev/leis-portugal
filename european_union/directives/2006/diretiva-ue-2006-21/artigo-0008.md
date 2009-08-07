@@ -1,4 +1,6 @@
-###### Artigo 8.º — Participação do público
+###### Artigo 8.º
+
+Participação do público
 
 1. O público será informado — por aviso público ou outros meios apropriados, por exemplo electrónicos, quando disponíveis — numa fase inicial do processo de concessão de licença ou, o mais tardar, logo que seja razoavelmente possível prestar a informação:
 
@@ -20,7 +22,7 @@ g) Das modalidades de consulta e participação do público, nos termos do n.º 
 
 a) Nos termos da legislação nacional, os principais relatórios e pareceres já transmitidos à autoridade competente no momento da informação do público, nos termos do n.º 1;
 
-b) Em conformidade com as disposições da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente [([^20])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr20-L_2006102PT.01001501-E0020), quaisquer outras informações para além das referidas no n.º 1 do presente artigo que sejam relevantes para a decisão em conformidade com o artigo 7.º da presente directiva e que só fiquem disponíveis depois de o público ter sido informado nos termos do n.º 1 do presente artigo.
+b) Em conformidade com as disposições da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^20^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0020)), quaisquer outras informações para além das referidas no n.º 1 do presente artigo que sejam relevantes para a decisão em conformidade com o artigo 7.º da presente directiva e que só fiquem disponíveis depois de o público ter sido informado nos termos do n.º 1 do presente artigo.
 
 3. Os Estados-Membros tomarão as medidas adequadas para garantir que o público seja informado, nos termos do n.º 1 do presente artigo, sobre qualquer actualização das condições de licenciamento, nos termos do n.º 4 do artigo 7.º
 

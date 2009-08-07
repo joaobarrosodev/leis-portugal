@@ -1,4 +1,6 @@
-###### Artigo 7.º — Licenciamento
+###### Artigo 7.º
+
+Licenciamento
 
 1. Nenhuma instalação de resíduos será autorizada a funcionar sem uma licença concedida pela autoridade competente. A licença conterá os elementos indicados no n.º 2 do presente artigo e mencionará claramente a categoria da instalação de resíduos, de acordo com os critérios a que se refere o artigo 9.º
 
@@ -14,7 +16,7 @@ c) O plano de gestão de resíduos previsto no artigo 5.º;
 
 d) Uma forma adequada de garantia financeira ou equivalente, em conformidade com o artigo 14.º;
 
-e) As informações fornecidas pelo operador, em conformidade com o artigo 5.º da Directiva 85/337/CEE [([^19])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr19-L_2006102PT.01001501-E0019), se for necessária uma avaliação do impacto ambiental nos termos dessa directiva.
+e) As informações fornecidas pelo operador, em conformidade com o artigo 5.º da Directiva 85/337/CEE ([^19^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0019)), se for necessária uma avaliação do impacto ambiental nos termos dessa directiva.
 
 3. A autoridade competente só concederá a licença se se verificarem as seguintes condições:
 

@@ -1,10 +1,12 @@
-###### Artigo 3.º — Definições
+###### Artigo 3.º
+
+Definições
 
 Para efeitos da presente directiva, entende-se por:
 
 1. «Resíduos», o definido na alínea a) do artigo 1.º da Directiva 75/442/CEE;
 
-2. «Resíduos perigosos», o definido no n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos [([^16])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr16-L_2006102PT.01001501-E0016);
+2. «Resíduos perigosos», o definido no n.º 4 do artigo 1.º da Directiva 91/689/CEE do Conselho, de 12 de Dezembro de 1991, relativa aos resíduos perigosos ([^16^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0016));
 
 3. «Resíduos inertes», os resíduos que não sofram qualquer transformação física, química ou biológica importante. Os resíduos inertes não podem ser solúveis nem inflamáveis, nem ter qualquer outro tipo de reacção física ou química e não podem ser biodegradáveis, nem afectar negativamente outras substâncias com as quais entrem em contacto, de forma susceptível de poluir o ambiente ou prejudicar a saúde humana. A lixiviabilidade total, o teor de poluentes dos resíduos e a ecotoxicidade do lixiviado devem ser insignificantes e, em especial, não devem pôr em perigo a qualidade das águas superficiais e/ou das águas subterrâneas;
 
@@ -30,7 +32,7 @@ Para efeitos da presente directiva, entende-se por:
 
 14. «Lixiviado», qualquer líquido que sofra percolação através de resíduos depositados e eflua de uma instalação de resíduos ou nela fique retido, incluindo os efluentes de drenagem poluídos, susceptível de causar efeitos negativos no ambiente se não for convenientemente tratado;
 
-15. «Instalação de resíduos», qualquer superfície designada para a acumulação ou depósito de resíduos de extracção sólidos, líquidos, em solução ou em suspensão, durante os seguintes prazos: — sem prazo, para as instalações de resíduos da categoria A e as instalações de resíduos caracterizados como perigosos no plano de gestão dos resíduos; — um prazo de mais de seis meses, para as instalações de resíduos perigosos gerados de forma imprevista; — um prazo de mais de um ano, para as instalações de resíduos não inertes não perigosos; — um prazo de mais de três anos, para as instalações destinadas a solo não poluído, resíduos de prospecção não perigosos, resíduos resultantes da extracção, tratamento e armazenagem de turfa e resíduos inertes. Considera-se que essas instalações incluem as barragens e outras estruturas que sirvam para fins de contenção, retenção ou confinamento, ou que sirvam de apoio a essas instalações, bem como, entre outras, as escombreiras e as bacias, mas excluídos os vazios de escavação em que sejam repostos resíduos depois da extracção do mineral para fins de reabilitação e de construção;
+15. «Instalação de resíduos», qualquer superfície designada para a acumulação ou depósito de resíduos de extracção sólidos, líquidos, em solução ou em suspensão, durante os seguintes prazos:
 
 — sem prazo, para as instalações de resíduos da categoria A e as instalações de resíduos caracterizados como perigosos no plano de gestão dos resíduos;
 
@@ -42,7 +44,7 @@ Para efeitos da presente directiva, entende-se por:
 
 16. «Acidente grave», significa uma ocorrência no sítio, durante uma operação que envolva a gestão de resíduos de extracção em qualquer estabelecimento abrangido pela presente directiva, de que resultem perigos graves para a saúde humana e/ou para o ambiente, imediatamente ou a prazo, no sítio ou fora dele;
 
-17. «Substância perigosa», uma substância, mistura ou preparação que seja perigosa, na acepção da Directiva 67/548/CEE [([^17])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr17-L_2006102PT.01001501-E0017) ou da Directiva 1999/45/CE [([^18])](http://publications.europa.eu/resource/cellar/c370006a-063e-4dc7-9b05-52c37720740c.0017.03/DOC_1#ntr18-L_2006102PT.01001501-E0018);
+17. «Substância perigosa», uma substância, mistura ou preparação que seja perigosa, na acepção da Directiva 67/548/CEE ([^17^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0017)) ou da Directiva 1999/45/CE ([^18^](http://publications.europa.eu/resource/cellar/155b2a2a-1aa0-44d3-9348-d6427d513b3a.0018.03/DOC_1#E0018));
 
 18. «Melhores técnicas disponíveis», o definido no ponto 11 do artigo 2.º da Directiva 96/61/CE;
 
