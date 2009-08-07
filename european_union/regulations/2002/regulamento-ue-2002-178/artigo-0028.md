@@ -30,7 +30,7 @@ i) Painel da fitossanidade;
 
 j) o Painel dos materiais em contacto com géneros alimentícios e das enzimas, aromatizantes e auxiliares tecnológicos.
 
-O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade, em conformidade com o procedimento previsto no n.º 2 do artigo 58.º
+O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade. As medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
 
 5. Os membros do Comité Científico que não pertençam a painéis científicos e os membros dos painéis científicos serão designados pelo Conselho de Administração, sob proposta do Director Executivo, para um mandato de três anos, renovável, no seguimento da publicação de um convite a manifestações de interesse no *Jornal Oficial das Comunidades Europeias*, nas publicações científicas mais importantes e no sítio Internet da Autoridade.
 
