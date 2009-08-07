@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-18 | Regulamento (CE) n. o 596/2009 do Parlamento Europeu e do Conselho, de 18 de Junho de 2009 |
+| 2009-08-07 | leis-portugal (ato por identificar) |

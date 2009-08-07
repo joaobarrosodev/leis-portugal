@@ -1,0 +1,9 @@
+### «2. Controlo de inspecção
+
+O objectivo do controlo de inspecção é fornecer a informação necessária para determinar se valores paramétricos da directiva estão ou não a ser respeitados. Todos os parâmetros fixados de acordo com os n.^os^ 2 e 3 do artigo 5.º deverão ser sujeitos a controlo de inspecção, excepto no caso de as autoridades competentes estabelecerem que, durante um certo período por elas estabelecido, não é provável que esse parâmetro esteja presente num determinado abastecimento de água em concentrações que possam implicar o incumprimento do valor paramétrico pertinente. Este ponto não é aplicável aos parâmetros de radioactividade sujeitos às notas 8, 9 e 10 da parte C do anexo I que serão controladas segundo os requisitos de controlo adoptados nos termos do artigo 12.º pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo referido no n.º 3 do artigo 12.º.»;
+
+8. No anexo III, o primeiro parágrafo do ponto 1 passa a ter a seguinte redacção:
+
+«Os princípios relativos aos métodos de aplicação dos parâmetros microbiológicos a seguir enunciados são-no quer a título de referência, quando se indica um método CEN/ISO, quer a título de orientação, enquanto se aguarda uma possível aprovação futura, pela Comissão, de métodos internacionais CEN/ISO para esses parâmetros. Os Estados-Membros podem utilizar métodos alternativos, desde que sejam cumpridas as disposições do n.º 5 do artigo 7.º.
+
+Estas medidas, sobre futuros métodos internacionais CEN/ISO, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.».
