@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-12-27 | Regulamento (CE) n. o 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

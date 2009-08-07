@@ -4,7 +4,7 @@
 
 2. Nos casos em que o Regulamento (CE) n.º 261/2004 não é aplicável, e em que:
 
-a) A transportadora aérea operadora comunicada ao passageiro tenha sido inscrita na lista comunitária e seja objecto de uma proibição de operação que tenha conduzido ao cancelamento do voo em causa, ou que teria conduzido a esse cancelamento se o voo em causa fosse operado na Comunidade; ou
+a) A transportadora aérea operadora comunicada ao passageiro tenha sido inscrita na lista comunitária e seja objecto de uma proibição de operação que tenha conduzido ao cancelamento do voo em causa, ou que teria conduzido a esse cancelamento se o voo em causa fosse operado na Comunidade;
 
 b) A transportadora aérea operadora comunicada ao passageiro tenha sido substituída por outra transportadora aérea operadora que tenha sido inscrita na lista comunitária e seja objecto de uma proibição de operação que tenha conduzido ao cancelamento do voo em causa, ou que teria conduzido a esse cancelamento se o voo em causa fosse operado na Comunidade,
 

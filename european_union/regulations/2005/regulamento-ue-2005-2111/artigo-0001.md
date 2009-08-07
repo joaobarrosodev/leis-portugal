@@ -2,7 +2,7 @@
 
 1. O presente regulamento estabelece regras sobre:
 
-a) O estabelecimento e a publicação de uma lista comunitária, baseada em critérios comuns, das transportadoras aéreas que, por razões de segurança, são objecto de uma proibição de operação na Comunidade; e
+a) O estabelecimento e a publicação de uma lista comunitária, baseada em critérios comuns, das transportadoras aéreas que, por razões de segurança, são objecto de uma proibição de operação na Comunidade;
 
 b) A informação dos passageiros aéreos a respeito da identidade da transportadora aérea que opera os voos em que viajem.
 
