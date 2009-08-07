@@ -1,16 +1,16 @@
-**Regulamento (CEE) nº 315/93 do Conselho, de 8 de Fevereiro de 1993, que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios** *Jornal Oficial nº L 037 de 13/02/1993 p. 0001 - 0003 Edição especial finlandesa: Capítulo 15 Fascículo 12 p. 0078 Edição especial sueca: Capítulo 15 Fascículo 12 p. 0078*
+de 8 de Fevereiro de 1993
 
-REGULAMENTO (CEE) No 315/93 DO CONSELHO de 8 de Fevereiro de 1993 que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios
+que estabelece procedimentos comunitários para os contaminantes presentes nos géneros alimentícios
 
 O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100oA,
+Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 100.ºA,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8cf5fe52-fddb-4791-8431-b32e54cc7111.0018.03/DOC_1#E0001)),
 
-Em cooperação com o Parlamento Europeu (2),
+Em cooperação com o Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/8cf5fe52-fddb-4791-8431-b32e54cc7111.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social (3),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/8cf5fe52-fddb-4791-8431-b32e54cc7111.0018.03/DOC_1#E0003)),
 
 Considerando a importância de serem tomadas medidas para o progressivo estabelecimento do mercado interno num período que termina em 31 de Dezembro de 1992; que o mercado interno compreende um espaço sem fronteiras internas no qual a livre circulação das mercadorias, das pessoas, dos serviços e dos capitais é assegurada;
 
@@ -26,6 +26,6 @@ Considerando que o presente regulamento deve ser aplicável sem prejuízo das di
 
 Considerando que, no plano da protecção da saúde, se deve privilegiar a procura de uma solução global para o problema dos contaminantes na alimentação;
 
-Considerando que o Comité científico da alimentação humana, instituído pela Decisão 74/234/CEE (4), deve ser consultado em todas as questões com incidência na saúde pública,
+Considerando que o Comité científico da alimentação humana, instituído pela Decisão 74/234/CEE ([^4^](http://publications.europa.eu/resource/cellar/8cf5fe52-fddb-4791-8431-b32e54cc7111.0018.03/DOC_1#E0004)), deve ser consultado em todas as questões com incidência na saúde pública,
 
 ADOPTOU O PRESENTE REGULAMENTO:

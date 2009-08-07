@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-02-13 | Regulamento (CEE) nº 315/93 do Conselho, de 8 de Fevereiro de 1993 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |
