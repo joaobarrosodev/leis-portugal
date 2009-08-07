@@ -28,13 +28,13 @@ c) dos produtos constituídos por um único ingrediente,
 
 Sempre que necessário, poderão ser adoptadas normas de execução para a apresentação da indicação referida no primeiro parágrafo, segundo os seguintes procedimentos:
 
-a) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, relativo à organização comum de mercado no sector do vinho ([^6^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0006)), nos termos do artigo 75.º do mesmo regulamento;
+a) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CE) n.º 1493/1999 do Conselho, de 17 de Maio de 1999, relativo à organização comum de mercado no sector do vinho ([^6^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0006)), nos termos do artigo 75.º do mesmo regulamento;
 
-b) Relativamente aos produtos referidos no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de Junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas ([^7^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0007)) nos termos do artigo 13.º do mesmo regulamento;
+b) Relativamente aos produtos referidos no n.º 1 do artigo 2.º do Regulamento (CEE) n.º 1601/91 do Conselho, de 10 de Junho de 1991, que estabelece as regras gerais relativas à definição, designação e apresentação dos vinhos aromatizados, das bebidas aromatizadas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas ([^7^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0007)) nos termos do artigo 13.º do mesmo regulamento;
 
-c) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 1576/89 do Conselho, de 29 de Maio de 1989, que estabelece as regras gerais relativas à definição, à designação e à apresentação das bebidas espirituosas ([^8^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0008)) nos termos do artigo 14.º do mesmo regulamento;
+c) Relativamente aos produtos referidos no n.º 2 do artigo 1.º do Regulamento (CEE) n.º 1576/89 do Conselho, de 29 de Maio de 1989, que estabelece as regras gerais relativas à definição, à designação e à apresentação das bebidas espirituosas ([^8^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0008)) nos termos do artigo 14.º do mesmo regulamento;
 
-d) Relativamente aos restantes produtos, nos termos do n.º 2 do artigo 20.º da presente directiva.
+d) Relativamente aos restantes produtos, dado que se trata de medidas que têm por objecto alterar elementos não essenciais da presente directiva, pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.
 
 a) Entende-se por «ingrediente» qualquer substância, incluindo os aditivos e as enzimas, utilizada no fabrico ou preparação de um género alimentício e ainda presente no produto acabado, mesmo que de forma alterada.
 
@@ -80,13 +80,13 @@ Contudo:
 
 — os ingredientes pertencentes a uma das categorias constantes do anexo I e que sejam componentes de um outro género alimentício podem ser designados pelo nome desta categoria.
 
-— É possível a introdução de alterações à lista das categorias que constam do anexo I, do acordo com o procedimento previsto no n.º 2 do artigo 20.º
+— É possível a introdução de alterações à lista das categorias que constam do anexo I pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.
 
 — No entanto, a designação «amido» que consta do anexo I deve ser sempre completada pela indicação da sua origem específica vegetal, quando este ingrediente for passível de conter glúten,
 
-— os ingredientes pertencentes a uma das categorias constantes do anexo II são obrigatoriamente designados pelo nome dessa categoria, seguido do seu nome específico ou do seu número CE; no caso de um ingrediente pertencente a várias categorias, será indicada a categoria a que corresponda à sua função principal no caso do género alimentício em questão.
+— os ingredientes pertencentes a uma das categorias constantes do anexo II são obrigatoriamente designados pelo nome dessa categoria, seguido do seu nome específico ou do seu número CE; no caso de um ingrediente pertencente a várias categorias, será indicada a categoria que corresponda à sua função principal no caso do género alimentício em questão.
 
-— As alterações a introduzir no dito anexo, em função da evolução dos conhecimentos científicos e técnicos, serão adoptadas de acordo com o procedimento previsto no n.º 2 do artigo 20.º
+— As alterações a introduzir no anexo II, em função da evolução dos conhecimentos científicos e técnicos, que constituem medidas que têm por objecto alterar elementos não essenciais da presente directiva são aprovadas pela Comissão pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência referido no n.º 4 do artigo 20.º.
 
 — No entanto, a designação «amido modificado» que consta do anexo II deve ser sempre completada pela indicação da sua origem específica vegetal, quando este ingrediente for passível de conter glúten,
 
@@ -100,7 +100,7 @@ Contudo:
 
 O procedimento previsto no artigo 19.º aplicar-se-á às eventuais disposições nacionais.
 
-As disposições comunitárias referidas no presente número serão adoptadas em conformidade com o processo previsto no n.º 2 do artigo 20.º
+As disposições comunitárias referidas no presente número serão aprovadas pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.
 
 8. No caso referido no n.º 4, alínea b), um ingrediente composto pode figurar na lista dos ingredientes sob a sua denominação, quando esta estiver prevista pela regulamentação ou consagrada pela prática, em função do seu peso global, com a condição de ser imediatamente seguida da enumeração dos seus próprios ingredientes.
 
@@ -128,6 +128,6 @@ Sem prejuízo das subalíneas ii), iii) e iv) da alínea c) do n.º 4, qualquer 
 
 A actualização poderá igualmente consistir na supressão, do anexo III A, de ingredientes relativamente aos quais tenha sido cientificamente demonstrado não poderem causar reacções indesejáveis. Para o efeito, a Comissão pode ser informada até 25 de Agosto de 2004 sobre os estudos actualmente em curso para determinar se os ingredientes ou substâncias derivadas de ingredientes enumerados no anexo III A, que, em condições específicas, não são susceptíveis de provocar reacções indesejáveis. O mais tardar até 25 de Novembro de 2004, a Comissão adoptará, após consulta da Autoridade Europeia para a Segurança dos Alimentos, uma lista desses ingredientes ou substâncias, que serão consequentemente excluídos do Anexo III A, enquanto se aguardam os resultados finais dos estudos notificados ou, o mais tardar, até 25 de Novembro de 2007.
 
-Sem prejuízo do segundo parágrafo, o anexo III A pode ser alterado nos termos do n.º 2 do artigo 20.º, após recepção do parecer da Autoridade Europeia para a Segurança dos Alimentos nos termos do artigo 29.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0009)).
+Sem prejuízo do segundo parágrafo, o anexo III-A pode ser alterado pela Comissão, após recepção do parecer da Autoridade Europeia para a Segurança dos Alimentos nos termos do artigo 29.º do Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios ([^9^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0009)). Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 4 do artigo 20.º.
 
 Se necessário, podem ser emitidas, nos termos do n.º 2 do artigo 20.º, orientações técnicas para a interpretação do anexo III A.

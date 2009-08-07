@@ -8,11 +8,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o s
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social ([^1^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Comité Económico e Social ([^1^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0002)),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0002)),
 
-(1) A Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final ([^3^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0004)). É conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva.
+(1) A Directiva 79/112/CEE do Conselho, de 18 de Dezembro de 1978, relativa à aproximação das legislações dos Estados-Membros respeitantes à rotulagem, apresentação e publicidade dos géneros alimentícios destinados ao consumidor final ([^3^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0003)), foi por diversas vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0004)). É conveniente, por motivos de lógica e clareza, proceder à codificação da referida directiva.
 
 (2) As diferenças entre as disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à rotulagem, dos géneros alimentícios são suceptíveis de entravar a livre circulação desses produtos e podem criar condições de concorrência desigual.
 
@@ -46,7 +46,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.eu
 
 (17) Com o objectivo de simplificar e acelerar o procedimento, é conveniente conferir à Comissão competência para adoptar medidas de execução de natureza técnica.
 
-(18) É conveniente que as medidas necessárias à execução do presente acto sejam aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0005)).
+(18) É conveniente que as medidas necessárias à execução do presente acto sejam aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0005)).
 
 (19) A presente directiva não prejudica os deveres dos Estados-Membros relativos aos prazos de transposição das directivas indicadas no anexo IV, parte B,
 

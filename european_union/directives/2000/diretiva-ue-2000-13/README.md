@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-12 | DIRECTIVA 2001/101/CE DA COMISSÃO de 26 de Novembro de 2001 e mais 4 atos |
 | 2007-11-29 | DIRECTIVA 2007/68/CE |
 | 2009-01-20 | REGULAMENTO (CE) N. o 1332/2008 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

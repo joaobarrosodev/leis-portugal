@@ -22,7 +22,7 @@ Regulador de acidez
 
 Antiaglomerante
 
-Amido modificado ([^10^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0014))
+Amido modificado ([^10^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0014))
 
 Edulcorante
 
@@ -32,7 +32,7 @@ Antiespuma
 
 Agente de revestimento
 
-Sais de fusão ([^11^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#E0015))
+Sais de fusão ([^11^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#E0015))
 
 Agente de tratamento da farinha
 

@@ -28,7 +28,7 @@ Sem prejuízo da informação prevista no artigo 24.º, os Estados-Membros comun
 
 Para efeitos do presente número, entende-se por «líquido de cobertura» os produtos adiante indicados, eventualmente misturados entre si e igualmente quando se apresentem no estado congelado ou ultracongelado, desde que o líquido seja apenas acessório em relação aos elementos essenciais do preparado e, por conseguinte, não seja decisivo para a compra: água, soluções aquosas de sais, salmouras, soluções aquosas de ácidos alimentares, vinagre, soluções aquosas de açúcares, soluções aquosas de outras substâncias ou matérias edulcorantes, sumos de frutas ou de produtos hortícolas, no caso das frutas ou dos produtos hortícolas.
 
-Esta enumeração pode ser completada de acordo com o processo previsto no n.º 2 do artigo 20.º
+Esta enumeração pode ser completada pela Comissão. Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.
 
 Os métodos de controlo de peso líquido escorrido serão determinados de acordo com o processo previsto no n.º 2 do artigo 20.º
 
@@ -42,4 +42,4 @@ As disposições comunitárias, e na sua ausência, as disposições nacionais a
 
 Sem prejuízo da informação prevista no artigo 24.º, os Estados-Membros comunicarão à Comissão e aos outros Estados-Membros todas as medidas adoptadas por força do presente número.
 
-6. As disposições comunitárias referidas no segundo parágrafo do n.º 1, nas alíneas b) e d) do n.º 2 e no segundo parágrafo do n.º 5 serão adoptadas em conformidade com o processo previsto no n.º 2 do artigo 20.º
+6. As disposições comunitárias referidas no segundo parágrafo do n.º 1, nas alíneas b) e d) do n.º 2 e no segundo parágrafo do n.º 5 serão aprovadas pela Comissão. Esta medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 20.º.

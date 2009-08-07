@@ -90,28 +90,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0001)) JO C 258 de 10.9.1999, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0001)) JO C 258 de 10.9.1999, p. 12.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 18 de Janeiro de 2000 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 13 de Março de 2000.
+> ([^2^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 18 de Janeiro de 2000 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 13 de Março de 2000.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0003)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/4/CE do Parlamento Europeu e do Conselho (JO L 43 de 14.2.1997, p. 21).
+> ([^3^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0003)) JO L 33 de 8.2.1979, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 97/4/CE do Parlamento Europeu e do Conselho (JO L 43 de 14.2.1997, p. 21).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0004)) Ver parte B do anexo IV.
+> ([^4^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0004)) Ver parte B do anexo IV.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0006)) JO L 179 de 14.7.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1795/2003 da Comissão (JO L 262 de 14.10.2003, p. 13).
+> ([^6^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0006)) JO L 179 de 14.7.1999, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1795/2003 da Comissão (JO L 262 de 14.10.2003, p. 13).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0007)) JO L 149 de 14.6.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2061/96 do Parlamento Europeu e do Conselho (JO L 277 de 30.10.1996, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0007)) JO L 149 de 14.6.1991, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2061/96 do Parlamento Europeu e do Conselho (JO L 277 de 30.10.1996, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0008)) JO L 160 de 12.6.1989, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3378/9 do Parlamento Europeu e do Conselho (JO L 366 de 31.12.1994, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0008)) JO L 160 de 12.6.1989, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 3378/9 do Parlamento Europeu e do Conselho (JO L 366 de 31.12.1994, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0009)) JO L 31 de 1.2.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1642/2003 (JO L 245 de 29.9.2003, p. 4).
+> ([^9^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0009)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0014)) A indicação do nome específico ou do número CE não é exigida.
+> ([^10^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0014)) A indicação do nome específico ou do número CE não é exigida.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0015)) Unicamente no caso dos queijos fundidos e dos produtos à base de queijo fundido.
+> ([^11^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0015)) Unicamente no caso dos queijos fundidos e dos produtos à base de queijo fundido.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0016)) JO L 184 de 15.7.1988, p. 61. Directiva alterada pela Directiva 91/71/CEE da Comissão (JO L 42 de 15.2.1991, p. 25).
+> ([^12^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0016)) JO L 184 de 15.7.1988, p. 61. Directiva alterada pela Directiva 91/71/CEE da Comissão (JO L 42 de 15.2.1991, p. 25).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/fef1f28d-8b28-484d-9e3c-9411a01f286a.0018.03/DOC_1#src.E0017)) E respectivos produtos, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela AESA relativamente ao produto a partir do qual foram produzidos.
+> ([^13^](http://publications.europa.eu/resource/cellar/8a459288-24b8-4477-9a86-34c9a25a002d.0018.03/DOC_1#src.E0017)) E respectivos produtos, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela AESA relativamente ao produto a partir do qual foram produzidos.
