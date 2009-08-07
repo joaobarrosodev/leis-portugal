@@ -32,7 +32,13 @@ Para efeitos do presente regulamento, entende-se por:
 
 — «matéria-prima»: qualquer substância regulamentada ou nova substância que sofra transformações químicas num determinado processo em que seja inteiramente convertida em relação à sua composição original e cujas emissões sejam insignificantes,
 
-— «agente de transformação»: uma substância regulamentada utilizada como agente químico de transformação para as aplicações do anexo VI, em instalações que já existiam em 1 de Setembro de 1997, quando as quantidades emitidas sejam insignificantes. A Comissão, em função desses critérios e nos termos do n.º 2 do artigo 18.º, estabelecerá uma lista das empresas em que é permitida a utilização de substâncias regulamentadas como agentes de transformação, fixando níveis máximos de emissões para cada uma das empresas em causa. A Comissão poderá ainda, nos termos do n.º 2 do artigo 18.º, alterar o anexo VI e a lista de empresas acima mencionada, em função de novas informações ou da evolução técnica, incluindo a revisão prevista na Decisão X/14 da reunião das partes no protocolo,
+— «agente de transformação»: uma substância regulamentada utilizada como agente químico de transformação para as aplicações do anexo VI, em instalações que já existiam em 1 de Setembro de 1997, quando as quantidades emitidas sejam insignificantes. A Comissão estabelece em função desses critérios, e pelo procedimento de gestão a que se refere o n.º 2 do artigo 18.º, uma lista das empresas em que é permitida a utilização de substâncias regulamentadas como agentes de transformação, fixando níveis máximos de emissões para cada uma das empresas em causa,
+
+— Em função de novas informações ou da evolução técnica, incluindo a revisão prevista na Decisão X/14 da reunião das Partes no protocolo, a Comissão pode:
+
+a) Alterar a lista de empresas acima mencionada pelo procedimento de gestão a que se refere o n.º 2 do artigo 18.º,
+
+b) Alterar o anexo VI. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º,
 
 — «produtor»: qualquer pessoa singular ou colectiva que fabrique substâncias regulamentadas na Comunidade,
 
@@ -50,7 +56,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 — «sistemas reversíveis de ar condicionado/bomba de calor»: uma combinação de peças interligadas que contenham refrigerantes e que constituam um circuito fechado de refrigeração e em que o agente refrigerante circule com o objectivo de extrair ou emitir calor (ou seja, arrefecer ou aquecer), sendo reversíveis pelo facto de os evaporadores e condensadores estarem concebidos para poderem ser intermutáveis no seu funcionamento.
 
-— «aperfeiçoamento activo»: o processo previsto no n.º 1, alínea a), do artigo 114.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/15901ccd-d431-4e54-821f-3f1523e7a05f.0017.03/DOC_1#E0007)),
+— «aperfeiçoamento activo»: o processo previsto no n.º 1, alínea a), do artigo 114.º do Regulamento (CEE) n.º 2913/92 do Conselho, de 12 de Outubro de 1992, que estabelece o Código Aduaneiro Comunitário ([^7^](http://publications.europa.eu/resource/cellar/efc5e964-7821-4cdc-8f08-5d103478044c.0017.03/DOC_1#E0007)),
 
 — «recuperação»: a recolha e armazenagem de substâncias regulamentadas provenientes, nomeadamente, de máquinas, equipamento e contentores durante a sua manutenção ou antes da sua eliminação,
 

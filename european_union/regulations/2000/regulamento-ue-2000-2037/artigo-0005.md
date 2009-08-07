@@ -72,6 +72,8 @@ c) Como agente de transformação.
 
 5. Até 31 de Dezembro de 2009, as restrições de utilização previstas no presente artigo não são aplicáveis à utilização de hidroclorofluorocarbonos em produtos destinados à exportação para países onde essa utilização de hidroclorofluorocarbonos continue a ser permitida.
 
-6. A Comissão pode, nos termos do n.º 2 do artigo 18.º, alterar a lista e as datas fixadas no n.º 1 do presente artigo, em função da experiência adquirida com a aplicação do presente regulamento ou para reflectir o progresso técnico, não podendo os prazos referidos ser, em caso algum, prorrogados, sem prejuízo das derrogações previstas no n.º 7.
+6. A Comissão pode alterar a lista e as datas fixadas no n.º 1 do presente artigo, em função da experiência adquirida com a aplicação do presente regulamento ou para reflectir o progresso técnico, não podendo os prazos referidos ser, em caso algum, prorrogados, sem prejuízo das derrogações previstas no n.º 7.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º.
 
 7. A Comissão pode, a pedido de uma autoridade competente de um Estado-Membro e nos termos do n.º 2 do artigo 18.º, autorizar uma isenção temporária para permitir a utilização e colocação no mercado de hidroclorofluorocarbonos em derrogação do n.º 1 do presente artigo e do n.º 3 do artigo 4.º, quando se demonstre que não estão disponíveis ou não são utilizáveis substâncias ou tecnologias alternativas técnica e economicamente viáveis, para uma determinada utilização. A Comissão deve informar imediatamente os Estados-Membros das derrogações concedidas.

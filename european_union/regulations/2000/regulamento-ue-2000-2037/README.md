@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-01 | REGULAMENTO (CE) N. o 1366/2006 e mais 2 atos |
 | 2007-07-31 | REGULAMENTO (CE) N. o 899/2007 e mais 1 ato |
 | 2008-01-01 | REGULAMENTO (CE) N. o 473/2008 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

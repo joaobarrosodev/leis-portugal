@@ -28,4 +28,6 @@ f) Se forem conhecidos, o local e a data previstos para a importação e quaisqu
 
 4. A Comissão pode exigir um documento comprovativo da natureza das substâncias a importar.
 
-5. A Comissão pode alterar a lista dos elementos referidos no n.º 3 e no anexo IV, nos termos do n.º 2 do artigo 18.º
+5. A Comissão pode alterar a lista dos elementos referidos no n.º 3 e no anexo IV.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º.

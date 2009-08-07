@@ -50,4 +50,6 @@ c) Cada exportador, incluindo os produtores que também exportem, comunicará:
 
 5. A Comissão tomará as medidas adequadas para proteger a confidencialidade das informações comunicadas.
 
-6. A Comissão pode, nos termos do n.º 2 do artigo 18.º, modificar os requisitos das comunicações previstas nos n.^os^ 1 a 4, para dar cumprimento a compromissos assumidos ao abrigo do protocolo ou para melhorar a aplicação prática desses mesmos requisitos.
+6. A Comissão pode modificar os requisitos das comunicações previstas nos n.^os^ 1 a 4, para dar cumprimento a compromissos assumidos ao abrigo do protocolo ou para melhorar a aplicação prática desses mesmos requisitos.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 18.º.
