@@ -1,0 +1,5 @@
+#### A. Normas de transformação
+
+1. O fosfato dicálcico deve ser produzido por um processo que: a) Assegure que todas as matérias ósseas da categoria 3 sejam finamente trituradas e desengorduradas com água quente e tratadas com ácido clorídrico diluído (a uma concentração não inferior a 4 % e pH inferior a 1,5) durante um período de, pelo menos, dois dias; b) Após o procedimento previsto em a), aplica-se um tratamento do licor fosfórico obtido com cal, do qual resulte um precipitado de fosfato dicálcico com pH de 4 a 7; e c) Finalmente, faça secar esse precipitado de fosfato dicálcico com ar, com uma temperatura de admissão de 65 °C a 325 °C e uma temperatura final entre 30 °C e 65 °C, ou por um processo equivalente, aprovado pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 33.º.
+
+2. Sempre que o fosfato dicálcico seja derivado de ossos desengordurados, este deve ser derivado de ossos próprios para consumo humano após inspecção ante e *post mortem*.

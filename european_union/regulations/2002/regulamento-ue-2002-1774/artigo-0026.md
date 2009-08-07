@@ -8,4 +8,6 @@
 
 4. Cada Estado-Membro deve elaborar uma lista das unidades aprovadas no seu território nos termos do presente regulamento. Atribuirá a cada unidade um número oficial que a identifique no que diz respeito à natureza das suas actividades. Os Estados-Membros enviarão cópias da lista e versões actualizadas à Comissão e aos outros Estados-Membros.
 
-5. As normas de execução do presente artigo, incluindo as relativas à frequência dos controlos e métodos de referência para as análises microbiológicas, podem ser adoptadas nos termos do procedimento referido no n.o 2 do artigo 33.o
+5. A Comissão pode estabelecer regras relativas à frequência dos controlos e métodos de referência para análises microbiológicas. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 33.º.
+
+Quaisquer outras normas de execução do presente artigo podem ser estabelecidas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 33.º.

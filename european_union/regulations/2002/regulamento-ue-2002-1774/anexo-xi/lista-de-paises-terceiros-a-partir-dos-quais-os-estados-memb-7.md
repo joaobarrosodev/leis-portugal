@@ -1,0 +1,3 @@
+### Lista de países terceiros a partir dos quais os Estados-Membros podem autorizar a importação de alimentos crus para animais de companhia, destinados a expedição para a Comunidade Europeia, para venda directa ou subprodutos animais destinados à alimentação de animais para produção de peles com pêlo (certificado sanitário do capítulo 3D)
+
+Países terceiros enumerados na parte 1 do anexo II da Decisão 79/542/CEE, no anexo I da Decisão 94/984/CE ou no anexo I da Decisão 2000/609/CE, a partir dos quais os Estados-Membros autorizam importações de carne fresca das mesmas espécies e em que apenas é autorizada a carne com osso. No caso das matérias derivadas de peixes, países terceiros enumerados no anexo da Decisão 97/296/CE.

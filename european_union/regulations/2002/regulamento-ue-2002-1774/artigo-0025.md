@@ -1,6 +1,8 @@
 ###### Artigo 25.º — Autocontrolos nas unidades
 
-1. Os operadores e os proprietários de unidades intermédias e de transformação ou os respectivos representantes tomarão todas as medidas necessárias para dar cumprimento ao presente regulamento. Assim, criarão, implementarão e manterão um processo permanente, concebido de acordo com os princípios do sistema de análise do risco e pontos de controlo críticos (HACCP). Devem nomeadamente:
+1.
+
+Os operadores e os proprietários de unidades intermédias e de transformação ou os respectivos representantes tomarão todas as medidas necessárias para dar cumprimento ao presente regulamento. Assim, criarão, implementarão e manterão um processo permanente, concebido de acordo com os princípios do sistema de análise do risco e pontos de controlo críticos (HACCP). Devem nomeadamente:
 
 a) Detectar e controlar os pontos de controlo críticos nas unidades;
 
@@ -16,7 +18,9 @@ d) Registar e conservar, por um período mínimo de dois anos, os resultados dos
 
 e) Criar um sistema que garanta a rastreabilidade de cada lote expedido.
 
-2. Sempre que os resultados de uma análise de amostras efectuada nos termos da alínea c) do n.o 1 não forem conformes com o disposto no presente regulamento, o operador da unidade de transformação deve:
+2.
+
+Sempre que os resultados de uma análise de amostras efectuada nos termos da alínea c) do n.º 1 não forem conformes com o disposto no presente regulamento, o operador da unidade de transformação deve:
 
 a) Fornecer imediatamente à autoridade competente informações completas sobre a natureza da amostra e o lote do qual a amostra foi colhida;
 
@@ -32,4 +36,6 @@ f) Analisar os registos dos subprodutos animais correspondentes ao produto final
 
 g) Promover operações adequadas de descontaminação e limpeza da unidade.
 
-3. As normas de execução do presente artigo, incluindo as regras relativas à frequência dos controlos e métodos de referência para as análises microbiológicas, podem ser adoptadas nos termos do procedimento referido no n.o 2 do artigo 33.o
+3. A Comissão pode estabelecer regras relativas à frequência dos controlos e métodos de referência para análises microbiológicas. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 33.º.
+
+Quaisquer outras normas de execução do presente artigo podem ser estabelecidas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 33.º.

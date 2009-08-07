@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-10-10 | Regulamento (CE) n.° 1774/2002 do Parlamento Europeu e do Conselho de 3 de Outubro de 2002 |
+| 2009-08-07 | REGULAMENTO (CE) N. o 808/2003 e mais 14 atos |
