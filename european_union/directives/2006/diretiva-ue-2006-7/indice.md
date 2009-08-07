@@ -6,63 +6,63 @@
 
 ### DISPOSIÇÕES GERAIS
 
-[Artigo 1.º](artigo-0001.md)
+[Artigo 1.º — Objectivo e âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Definições](artigo-0002.md)
 
 ## CAPÍTULO II
 
 ### QUALIDADE E GESTÃO DAS ÁGUAS BALNEARES
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Controlo](artigo-0003.md)
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Avaliação da qualidade das águas balneares](artigo-0004.md)
 
-[Artigo 5.º](artigo-0005.md)
+[Artigo 5.º — Classificação da qualidade das águas balneares](artigo-0005.md)
 
-[Artigo 6.º](artigo-0006.md)
+[Artigo 6.º — Perfis das águas balneares](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Medidas de gestão em circunstâncias excepcionais](artigo-0007.md)
 
-[Artigo 8.º](artigo-0008.md)
+[Artigo 8.º — Riscos provenientes de cianobactérias](artigo-0008.md)
 
-[Artigo 9.º](artigo-0009.md)
+[Artigo 9.º — Outros parâmetros](artigo-0009.md)
 
-[Artigo 10.º](artigo-0010.md)
+[Artigo 10.º — Cooperação em relação às águas transfronteiriças](artigo-0010.md)
 
 ## CAPÍTULO III
 
 ### INTERCÂMBIO DE INFORMAÇÕES
 
-[Artigo 11.º](artigo-0011.md)
+[Artigo 11.º — Participação do público](artigo-0011.md)
 
-[Artigo 12.º](artigo-0012.md)
+[Artigo 12.º — Informação do público](artigo-0012.md)
 
-[Artigo 13.º](artigo-0013.md)
+[Artigo 13.º — Relatórios](artigo-0013.md)
 
 ## CAPÍTULO IV
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 14.º](artigo-0014.md)
+[Artigo 14.º — Relatório e revisão](artigo-0014.md)
 
-[Artigo 15.º](artigo-0015.md)
+[Artigo 15.º — Adaptações técnicas e medidas de aplicação](artigo-0015.md)
 
-[Artigo 16.º](artigo-0016.md)
+[Artigo 16.º — Procedimento de comité](artigo-0016.md)
 
-[Artigo 17.º](artigo-0017.md)
+[Artigo 17.º — Revogação](artigo-0017.md)
 
-[Artigo 18.º](artigo-0018.md)
+[Artigo 18.º — Aplicação](artigo-0018.md)
 
-[Artigo 19.º](artigo-0019.md)
+[Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
-[Artigo 20.º](artigo-0020.md)
+[Artigo 20.º — Destinatários](artigo-0020.md)
 
-## ANEXO I
+## ÁNEXO I
 
-[Águas interiores](anexo-i/aguas-interiores.md)
+[Águas interiores](aguas-interiores.md)
 
-[Águas costeiras e de transição](anexo-i/aguas-costeiras-e-de-transicao.md)
+[Águas costeiras e de transição](aguas-costeiras-e-de-transicao.md)
 
 ## ANEXO II
 

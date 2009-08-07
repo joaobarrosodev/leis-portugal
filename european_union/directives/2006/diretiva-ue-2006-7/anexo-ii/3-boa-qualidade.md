@@ -2,7 +2,7 @@
 
 As águas balneares são classificadas como «boas» se:
 
-1) No conjunto dos dados recolhidos sobre a qualidade das águas balneares para o último período de avaliação, os valores de percentil para as contagens microbiológicas forem iguais ou superiores [(17)](http://publications.europa.eu/resource/cellar/ffa7473d-74a1-46ac-b9cd-5aa4707ddb37.0004.03/DOC_1#E0021) aos valores de «boa qualidade» indicados na coluna C do anexo I; e
+1) No conjunto dos dados recolhidos sobre a qualidade das águas balneares para o último período de avaliação, os valores de percentil para as contagens microbiológicas forem iguais ou superiores [(17)](http://publications.europa.eu/resource/cellar/14d1530f-10f9-4c71-8d69-c845c9826e1f.0019.03/DOC_1#E0021) aos valores de «boa qualidade» indicados na coluna C do anexo I; e
 
 2) A água balnear apresentar uma poluição de curta duração, desde que:
 

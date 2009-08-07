@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-03-04 | Directiva 2006/7/CE do Parlamento Europeu e do Conselho, de 15 de Fevereiro de 2006 |
 | 2006-03-24 | leis-portugal (ato por identificar) |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

@@ -1,6 +1,4 @@
-###### Artigo 12.º
-
-Informação do público
+###### Artigo 12.º — Informação do público
 
 1. Os Estados‐Membros garantem que as seguintes informações sejam activamente divulgadas e prontamente disponibilizadas, durante a época balnear, num local de fácil acesso nas proximidades imediatas de cada zona balnear:
 
@@ -42,6 +40,6 @@ d) No caso de águas balneares sujeitas a poluição de curta duração, informa
 
 A lista referida na alínea a) é facultada anualmente, antes do início da época balnear. Os resultados da monitorização referida na alínea b) são disponibilizados na internet após a conclusão da análise.
 
-3. As informações referidas nos n.ºs 1 e 2 são divulgadas assim que estejam disponíveis e com efeitos a partir do início da quinta época balnear após Março de 2008.
+3. As informações referidas nos n.^os^ 1 e 2 são divulgadas assim que estejam disponíveis e a partir do início da quinta época balnear após março de 2008.
 
 4. Sempre que possível, os Estados‐Membros e a Comissão prestam informações ao público utilizando tecnologia de georreferenciação e apresentam‐nas de forma clara e coerente, nomeadamente através da utilização de sinais e símbolos.

@@ -1,17 +1,19 @@
-###### Artigo 15.º
+###### Artigo 15.º — Adaptações técnicas e medidas de aplicação
 
-Adaptações técnicas e medidas de execução
+1. A Comissão estabelece, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 16.º, o seguinte:
 
-1. Será decidido, nos termos do n.º 2 do artigo 16.º:
+a) Regras pormenorizadas para a aplicação do n.º 1 do artigo 8.º e da alínea a) do n.º 1 e do n.º 4 do artigo 12.º;
 
-a) Especificar a norma EN/ISO sobre a equivalência de métodos microbiológicos para efeitos do n.º 9 do artigo 3.º;
+b) Orientações para um método comum de avaliação de amostras únicas.
 
-b) Estabelecer regras pormenorizadas para a aplicação do artigo 8.º, n.º 1, e do artigo 12.º, n.ºs 1, alínea a), e 4;
+2. A Comissão aprova as seguintes medidas:
 
-c) Adaptar os métodos de análise dos parâmetros definidos no anexo I ao progresso científico e técnico;
+a) A especificação da norma EN/ISO sobre a equivalência de métodos microbiológicos para efeitos do n.º 9 do artigo 3.º;
 
-d) Adaptar o anexo V ao progresso científico e técnico;
+b) As alterações necessárias para adaptar os métodos de análise dos parâmetros definidos no anexo I ao progresso científico e técnico;
 
-e) Estabelecer orientações para um método comum de avaliação de amostras únicas.
+c) As alterações necessárias para adaptar o anexo V ao progresso científico e técnico.
 
-[**►C1**](http://publications.europa.eu/resource/celex/32006L0007R%2801%29) 2. A Comissão apresentará até 24 de Março de 2010,**◄** um projecto das medidas a tomar, nos termos da alínea b) do n.º 1 do presente artigo, no que diz respeito à alínea a) do n.º 1 do artigo 12.º Para o efeito, consultará previamente representantes dos Estados‐Membros, das autoridades regionais e locais, das organizações turísticas e de consumidores relevantes e de outras partes interessadas. Após a sua aprovação, a Comissão divulgará através da internet a regulamentação aplicável.
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 16.º.
+
+3. A Comissão apresenta até 24 de Março de 2010 um projecto das medidas a tomar, nos termos da alínea a) do n.º 1 no que diz respeito à alínea a) do n.º 1 do artigo 12.º. Para o efeito, consulta previamente representantes dos Estados-Membros, das autoridades regionais e locais, das organizações turísticas e de consumidores pertinentes e de outras partes interessadas. Após a sua aprovação, a Comissão divulga através da internet a regulamentação aplicável.
