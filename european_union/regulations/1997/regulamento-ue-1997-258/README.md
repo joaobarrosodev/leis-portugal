@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-02-14 | Regulamento (CE) nº 258/97 do Parlamento Europeu e do Conselho de 27 de Janeiro de 1997 |
 | 2009-01-20 | REGULAMENTO (CE) N. o 1829/2003 e mais 2 atos |
+| 2009-08-07 | Regulamento (CE) n. o 1829/2003 e mais 3 atos |

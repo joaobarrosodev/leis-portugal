@@ -16,4 +16,4 @@ c) Da presença no novo alimento de substâncias que não estejam presentes num 
 
 2. Na falta de alimento ou ingrediente alimentar equivalente existente, serão adoptadas se necessário disposições adequadas para garantir que o consumidor seja devidamente informado da natureza do alimento ou do ingrediente alimentar.
 
-3. As eventuais normas de execução do presente artigo serão adoptadas nos termos do artigo 13.º
+3. As eventuais normas de execução do presente artigo serão adoptadas nos termos do [**►M4**](http://publications.europa.eu/resource/celex/309R0596) n.º 2 do artigo 13.º **◄**

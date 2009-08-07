@@ -1,1 +1,3 @@
-###### Artigo 10º — As normas de protecção dos dados fornecidos pelo requerente serão adoptadas nos termos do artigo 13º
+###### Artigo 10.º
+
+As normas de protecção dos dados fornecidos pelo requerente são aprovadas pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 13.º.

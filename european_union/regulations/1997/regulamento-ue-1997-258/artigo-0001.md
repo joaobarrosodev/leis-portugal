@@ -12,4 +12,4 @@ e) Alimentes e ingredientes alimentares que consistam em ou tenham sido isolados
 
 f) Alimentos e ingredientes alimentares que tenham sido objecto de um processo de fabrico não utilizado correntemente, se esse processo conduzir, em termos de composição ou estrutura dos alimentos ou ingredientes alimentares, a alterações significativas do seu valor nutritivo, metabolismo ou teor de substâncias indesejáveis.
 
-3. Se necessário, poder-se-á determinar, nos termos do artigo 13.º, se um tipo de alimento ou de ingrediente alimentar é abrangido pelo n.º 2 do presente artigo.
+3. Se necessário, poder-se-á determinar, nos termos do [**►M4**](http://publications.europa.eu/resource/celex/309R0596) n.º 2 do artigo 13.º **◄**, se um tipo de alimento ou de ingrediente alimentar é abrangido pelo n.º 2 do presente artigo.
