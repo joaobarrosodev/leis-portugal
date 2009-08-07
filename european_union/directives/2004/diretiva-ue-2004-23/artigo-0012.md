@@ -1,6 +1,4 @@
-### CAPÍTULO III SELECÇÃO E AVALIAÇÃO DOS DADORES — Artigo 12.o
-
-Princípios aplicáveis à dádiva de tecidos e células
+###### Artigo 12.º — Princípios aplicáveis à dádiva de tecidos e células
 
 1. Os Estados-Membros esforçar-se-ão por garantir a dádiva voluntária e gratuita de tecidos e células.
 
