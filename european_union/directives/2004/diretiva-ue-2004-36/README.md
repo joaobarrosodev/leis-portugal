@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-04-30 | Directiva 2004/36/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004 |
 | 2008-04-20 | REGULAMENTO (CE) N. o 2111/2005 e mais 1 ato |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |

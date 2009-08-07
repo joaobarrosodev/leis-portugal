@@ -1,3 +1,5 @@
-###### Artigo 12.º — Alteração dos Anexos
+###### Artigo 12.º
 
-Os Anexos da presente directiva podem ser alterados nos termos do n.o 2 do artigo 10.o.
+A Comissão pode alterar os anexos da presente directiva.
+
+Estas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 10.º.
