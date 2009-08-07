@@ -1,11 +1,9 @@
-###### Artigo 14º — Processo
+###### Artigo 14.º — Procedimento de comité
 
-1. A Comissão é assistida pelo Comité do programa estatístico (a seguir designado « comité »).
+1. A Comissão é assistida pelo Comité para o Programa Estatístico instituído pela Decisão 89/382/CEE, Euratom do Conselho ([^8^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0008)), a seguir designado «Comité».
 
-2. O representante da Comissão submeterá ao comité um projecto de medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho ([^9^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0009)), tendo-se em conta o disposto no artigo 8.º.
 
-A Comissão adoptará as medidas projectadas desde que sejam conformes com o parecer do comité.
+O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de três meses.
 
-Se as medidas projectadas não forem conformes com o parecer do comité, ou na ausência de parecer, a Comissão submeterá sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada.
-
-Se, no termo de um prazo de três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este último ainda não tiver deliberado, a Comissão adoptará as medidas propostas.
+3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º.

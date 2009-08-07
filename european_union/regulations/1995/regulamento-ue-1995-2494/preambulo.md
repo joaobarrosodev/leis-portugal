@@ -1,22 +1,22 @@
-**Regulamento (CE) nº 2494/95 do Conselho, de 23 de Outubro de 1995, relativo aos índices harmonizados de preços no consumidor** *Jornal Oficial nº L 257 de 27/10/1995 p. 0001 - 0004*
+de 23 de Outubro de 1995
 
-REGULAMENTO (CE) Nº 2494/95 DO CONSELHO de 23 de Outubro de 1995 relativo aos índices harmonizados de preços no consumidor
+relativo aos índices harmonizados de preços no consumidor
 
 O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 213º,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o seu artigo 213.º,
 
-Tendo em conta a proposta da Comissão (1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu (2),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Instituto Monetário Europeu (3),
+Tendo em conta o parecer do Instituto Monetário Europeu ([^3^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0003)),
 
-Tendo em conta o parecer do Comité Económico e Social (4),
+Tendo em conta o parecer do Comité Económico e Social ([^4^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0004)),
 
-Considerando que o nº 1 do artigo 109ºJ do Tratado determina que a Comissão e o Instituto Monetário Europeu (IME) devem apresentar relatórios ao Conselho sobre os progressos alcançados pelos Estados-membros no cumprimento das suas obrigações relativas à realização da União Económica e Monetária tendo em vista alcançar um elevado grau de estabilidade dos preços;
+Considerando que o n.º 1 do artigo 109.ºJ do Tratado determina que a Comissão e o Instituto Monetário Europeu (IME) devem apresentar relatórios ao Conselho sobre os progressos alcançados pelos Estados-membros no cumprimento das suas obrigações relativas à realização da União Económica e Monetária tendo em vista alcançar um elevado grau de estabilidade dos preços;
 
-Considerando que o artigo 1º do protocolo relativo aos critérios de convergência a que se refere o artigo 109ºJ do Tratado estabelece que a estabilidade dos preços sustentável atingida pelos Estados-membros é função da inflação calculada com base no índice de preços no consumidor numa base comparável, tomando em conta as diferenças nas definições nacionais; que os índices de preços no consumidor existentes não são estabelecidos em bases directamente comparáveis;
+Considerando que o artigo 1.º do protocolo relativo aos critérios de convergência a que se refere o artigo 109.ºJ do Tratado estabelece que a estabilidade dos preços sustentável atingida pelos Estados-membros é função da inflação calculada com base no índice de preços no consumidor numa base comparável, tomando em conta as diferenças nas definições nacionais; que os índices de preços no consumidor existentes não são estabelecidos em bases directamente comparáveis;
 
 Considerando que é necessário que a Comunidade, nomeadamente as suas instâncias fiscais e monetárias, disponha, regular e atempadamente, de índices de preços no consumidor, a fim de estabelecer comparações de taxas de inflação no contexto macro-económico e internacional, diferentes dos destinados a fins nacionais e micro-económicos;
 
@@ -30,6 +30,6 @@ Considerando que, em conformidade com o princípio da subsidiariedade, a criaç�
 
 Considerando que, com vista à realização da União Económica e Monetária, é necessário dispor de um índice de preços no consumidor válido para toda a Comunidade;
 
-Considerando que o Comité do Programa Estatístico (CPE), instituído pela Decisão 89/382/CEE, Euratom do Conselho (5), emitiu parecer favorável sobre o projecto do presente regulamento,
+Considerando que o Comité do Programa Estatístico (CPE), instituído pela Decisão 89/382/CEE, Euratom do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ecc458ef-0b64-4a8e-bf11-b3408b66b963.0018.03/DOC_1#E0005)), emitiu parecer favorável sobre o projecto do presente regulamento,
 
 ADOPTOU O PRESENTE REGULAMENTO:
