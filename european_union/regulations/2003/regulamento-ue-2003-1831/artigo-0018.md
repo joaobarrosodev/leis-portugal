@@ -18,7 +18,7 @@ e) Os métodos de detecção e identificação do aditivo e, sempre que adequado
 
 4. Não obstante o disposto no n.º 2, a autoridade deve fornecer à Comissão e aos Estados-Membros, a seu pedido, toda a informação de que disponha, incluindo quaisquer informações consideradas confidenciais nos termos do n.º 2.
 
-5. A autoridade deve aplicar os princípios previstos no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^20^](http://publications.europa.eu/resource/cellar/a949244b-b268-4689-a318-32be1fdeb9e9.0018.03/DOC_1#E0020)), ao tratar os pedidos de acesso a documentos que se encontrem na sua posse.
+5. A autoridade deve aplicar os princípios previstos no Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^20^](http://publications.europa.eu/resource/cellar/43b86892-c235-43fa-a499-6683afa5108e.0018.03/DOC_1#E0020)), ao tratar os pedidos de acesso a documentos que se encontrem na sua posse.
 
 6. Os Estados-Membros, a Comissão e a autoridade devem manter confidenciais todas as informações classificadas como tal ao abrigo do n.º 2, excepto quando for conveniente que essas informações sejam tornadas públicas, para proteger a saúde humana ou animal ou o ambiente. Os Estados-Membros devem tratar os pedidos de acesso a documentos recebidos no âmbito do presente regulamento em conformidade com o artigo 5.º do Regulamento (CE) n.º 1049/2001.
 

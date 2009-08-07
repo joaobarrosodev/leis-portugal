@@ -12,9 +12,9 @@
 
 2.4. Proceder ao teste do(s) método(s) de análise, sempre que necessário.
 
-3. O LCR será ainda responsável pela coordenação da validação do(s) método(s) de análise do aditivo, de acordo com o procedimento previsto no artigo 10.º do Regulamento (CE) n.º 378/2005 ([^21^](http://publications.europa.eu/resource/cellar/a949244b-b268-4689-a318-32be1fdeb9e9.0018.03/DOC_1#E0021)). A realização desta tarefa pode incluir a preparação de amostras de géneros alimentícios ou de alimentos para animais.
+3. O LCR será ainda responsável pela coordenação da validação do(s) método(s) de análise do aditivo, de acordo com o procedimento previsto no artigo 10.º do Regulamento (CE) n.º 378/2005 ([^21^](http://publications.europa.eu/resource/cellar/43b86892-c235-43fa-a499-6683afa5108e.0018.03/DOC_1#E0021)). A realização desta tarefa pode incluir a preparação de amostras de géneros alimentícios ou de alimentos para animais.
 
-4. O LCR deverá facultar apoio científico e técnico à Comissão, especialmente nos casos em que os Estados-Membros contestem os resultados de análises relacionadas com o exercício das competências e funções enunciadas no presente anexo, sem prejuízo das tarefas definidas nos artigos 11.º e 32.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/a949244b-b268-4689-a318-32be1fdeb9e9.0018.03/DOC_1#E0022)).
+4. O LCR deverá facultar apoio científico e técnico à Comissão, especialmente nos casos em que os Estados-Membros contestem os resultados de análises relacionadas com o exercício das competências e funções enunciadas no presente anexo, sem prejuízo das tarefas definidas nos artigos 11.º e 32.º do Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/43b86892-c235-43fa-a499-6683afa5108e.0018.03/DOC_1#E0022)).
 
 5. A pedido da Comissão, o LCR poderá encarregar-se de realizar estudos específicos analíticos ou outros correlacionados, de forma semelhante às competências e funções mencionadas no ponto 2. Pode ser o caso, em particular, dos produtos existentes notificados nos termos do artigo 10.º e incluídos no registo, no período que precede a apresentação de um pedido de autorização, conforme o disposto no n.º 2 do artigo 10.º
 

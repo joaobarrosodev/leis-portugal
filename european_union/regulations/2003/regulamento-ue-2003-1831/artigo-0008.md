@@ -20,7 +20,7 @@ c) Dependendo dos resultados da avaliação, as condições específicas ou as r
 
 d) Os requisitos adicionais específicos para a rotulagem do aditivo que se tornem necessários em virtude das condições e restrições impostas ao abrigo da alínea c);
 
-e) Uma proposta para a fixação de limites máximos de resíduos (LMR) nos géneros alimentícios de origem animal que sejam relevantes, a menos que o parecer da autoridade tenha concluído que isso não é necessário para a protecção dos consumidores ou que já se encontrem fixados LMR no anexo I ou III do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal ([^17^](http://publications.europa.eu/resource/cellar/a949244b-b268-4689-a318-32be1fdeb9e9.0018.03/DOC_1#E0017)).
+e) Uma proposta para a fixação de limites máximos de resíduos (LMR) nos géneros alimentícios de origem animal que sejam relevantes, a menos que o parecer da autoridade tenha concluído que isso não é necessário para a protecção dos consumidores ou que já se encontrem fixados LMR no anexo I ou III do Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal ([^17^](http://publications.europa.eu/resource/cellar/43b86892-c235-43fa-a499-6683afa5108e.0018.03/DOC_1#E0017)).
 
 5. A autoridade deve enviar sem demora o seu parecer à Comissão, aos Estados-Membros e ao requerente, incluindo um relatório que descreva a sua avaliação do aditivo e justificando as suas conclusões.
 

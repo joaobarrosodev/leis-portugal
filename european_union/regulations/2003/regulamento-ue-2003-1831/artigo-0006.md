@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Categorias de aditivos para a alimentação animal
 
-1. Dependendo das suas funções e propriedades e nos termos dos artigos 7.o, 8.o e 9.o, cada aditivo deve ser colocado numa ou mais das seguintes categorias:
+1. Dependendo das suas funções e propriedades e nos termos dos artigos 7.º, 8.º e 9.º, cada aditivo deve ser colocado numa ou mais das seguintes categorias:
 
 a) Aditivos tecnológicos: qualquer substância adicionada aos alimentos para animais para efeitos tecnológicos;
 
@@ -12,6 +12,6 @@ d) Aditivos zootécnicos: qualquer aditivo utilizado para influenciar favoravelm
 
 e) Coccidiostáticos e histomonostáticos.
 
-2. Nas categorias referidas no n.o 1, os aditivos para a alimentação animal são igualmente subdivididos num ou vários dos grupos funcionais referidos no anexo I, de acordo com a sua função ou funções principais, nos termos dos artigos 7.o, 8.o e 9.o
+2. Nas categorias referidas no n.º 1, os aditivos para a alimentação animal são igualmente subdivididos num ou vários dos grupos funcionais referidos no anexo I, de acordo com a sua função ou funções principais, nos termos dos artigos 7.º, 8.º e 9.º
 
-3. Sempre que necessário, em resultado do progresso tecnológico ou dos avanços científicos, podem estabelecer-se, nos termos do n.o 2 do artigo 22.o, novas categorias de aditivos e novos grupos funcionais.
+3. Sempre que necessário, a Comissão pode estabelecer, em resultado do progresso tecnológico ou dos avanços científicos, novas categorias de aditivos e novos grupos funcionais. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 22.º.
