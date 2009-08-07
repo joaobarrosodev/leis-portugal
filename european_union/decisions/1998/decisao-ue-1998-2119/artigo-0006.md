@@ -1,4 +1,4 @@
-###### Artigo 6º
+###### Artigo 6.º
 
 1. Com base nas informações disponíveis através da rede comunitária, os Estados-membros consultar-se-ão, em ligação com a Comissão, a fim de coordenarem os seus esforços de prevenção e de controlo das doenças transmissíveis.
 
@@ -10,4 +10,4 @@ Em casos específicos devidamente justificados, podem ser tomadas medidas apropr
 
 4. Com base nas consultas recíprocas e nas informações fornecidas, os Estados-membros coordenar-se-ão, em ligação com a Comissão, no que se refere às medidas que tenham adoptado ou tencionem adoptar a nível nacional.
 
-5. Os procedimentos respeitantes à informação e à consulta referidas nos nºs 1, 2 e 3 e os procedimentos respeitantes à coordenação referida nos nº 1 e 4 serão definidos nos termos do artigo 7º
+5. Os procedimentos respeitantes à informação e à consulta referidas nos n.^os^ 1, 2 e 3 e os procedimentos respeitantes à coordenação referida nos n.^os^ 1 e 4 são definidos pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 7.º.
