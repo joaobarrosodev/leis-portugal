@@ -16,7 +16,7 @@ Não pode ser concedida qualquer nova prorrogação do prazo referido no parágr
 
 6. Ficam sujeitos a autorização por escrito prévia ao seu início, os ensaios clínicos que impliquem medicamentos de terapia genética, de terapia celular somática, incluindo de terapia celular xenogenética, bem como todos os medicamentos que contenham organismos geneticamente modificados. Não podem ser realizados quaisquer ensaios de terapêutica génica que dêem origem a modificações na identidade genética germinal do sujeito.
 
-7. Essa autorização é concedida sem prejuízo da eventual aplicação da Directiva 90/219/CEE, de 23 de Abril de 1990, relativa à utilização confinada de microrganismos geneticamente modificados ([^9^](http://publications.europa.eu/resource/cellar/4399f70a-2d19-41f2-b4e8-c00d6e53cbc1.0018.03/DOC_1#E0009)) e da Directiva 90/220/CEE, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^10^](http://publications.europa.eu/resource/cellar/4399f70a-2d19-41f2-b4e8-c00d6e53cbc1.0018.03/DOC_1#E0010)).
+7. Essa autorização é concedida sem prejuízo da eventual aplicação da Directiva 90/219/CEE, de 23 de Abril de 1990, relativa à utilização confinada de microrganismos geneticamente modificados ([^9^](http://publications.europa.eu/resource/cellar/46458d3c-c6b8-4822-862e-ccf55ebb471f.0018.03/DOC_1#E0009)) e da Directiva 90/220/CEE, de 23 de Abril de 1990, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^10^](http://publications.europa.eu/resource/cellar/46458d3c-c6b8-4822-862e-ccf55ebb471f.0018.03/DOC_1#E0010)).
 
 8. A Comissão, em consulta com os Estados-Membros, formulará e publicará indicações pormenorizadas relativas:
 

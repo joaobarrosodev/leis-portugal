@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-01-26 | leis-portugal (ato por identificar) |
+| 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
