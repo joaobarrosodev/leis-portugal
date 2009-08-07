@@ -1,9 +1,9 @@
 ###### Artigo 18.º — Alteração dos anexos
 
-Todas as alterações necessárias para adaptar:
+A Comissão adopta quaisquer alterações necessárias dos anexos nos seguintes casos:
 
-a) Os anexos II ou III do presente regulamento ao progresso científico e técnico, ou
+a) Adaptação dos anexos II ou III ao progresso científico e técnico;
 
-b) Os anexos II e III do presente regulamento em resultado da aprovação, pela reunião das partes no protocolo, de qualquer alteração dos anexos do protocolo,
+b) Adaptação dos anexos II e III em resultado da aprovação, pela reunião das Partes no protocolo, de qualquer alteração dos anexos do protocolo.
 
-são aprovadas nos termos do n.º 2 do artigo 19.º
+Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 19.º.
