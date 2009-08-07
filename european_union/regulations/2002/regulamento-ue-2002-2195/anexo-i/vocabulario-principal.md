@@ -7742,10 +7742,10 @@
 | 55900000-9 | Serviços de comércio a retalho |
 | 60000000-8 | Serviços de transporte (excl. transporte de resíduos) |
 | 60100000-9 | Serviços de transporte rodoviário |
-| 60112000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0008) | Serviços de transporte público rodoviário |
+| 60112000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0008) | Serviços de transporte público rodoviário |
 | 60120000-5 | Serviços de táxis |
-| 60130000-8 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0008) | Serviços de transporte rodoviário de passageiros com finalidade específica |
-| 60140000-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0008) | Transportes não regulares de passageiros |
+| 60130000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0008) | Serviços de transporte rodoviário de passageiros com finalidade específica |
+| 60140000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0008) | Transportes não regulares de passageiros |
 | 60150000-4 | Transporte de passageiros em veículos de tracção animal |
 | 60160000-7 | Transporte rodoviário de correio |
 | 60161000-4 | Serviços de transporte de encomendas |
@@ -7756,8 +7756,8 @@
 | 60181000-0 | Aluguer de camiões com condutor |
 | 60182000-7 | Aluguer de veículos industriais com condutor |
 | 60183000-4 | Aluguer de camionetas com condutor |
-| 60200000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0008) | Serviços de transporte ferroviário |
-| 60210000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0008) | Serviços de transporte público ferroviário |
+| 60200000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0008) | Serviços de transporte ferroviário |
+| 60210000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0008) | Serviços de transporte público ferroviário |
 | 60220000-6 | Transporte ferroviário de correio |
 | 60300000-1 | Serviços de transporte por condutas de longa distância |
 | 60400000-2 | Serviços de transporte aéreo |
@@ -7932,9 +7932,9 @@
 | 64225000-9 | Serviços de telecomunicações ar-terra |
 | 64226000-6 | Serviços de telemática |
 | 64227000-3 | Serviços integrados de telecomunicações |
-| 64228000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de transmissão de programas televisivos e emissões de rádio |
-| 64228100-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de transmissão de programas televisivos |
-| 64228200-2 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de transmissão de emissões de rádio |
+| 64228000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de transmissão de programas televisivos e emissões de rádio |
+| 64228100-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de transmissão de programas televisivos |
+| 64228200-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de transmissão de emissões de rádio |
 | 65000000-3 | Serviços públicos |
 | 65100000-4 | Serviços de distribuição de água e serviços conexos |
 | 65110000-7 | Distribuição de água |
@@ -7953,36 +7953,36 @@
 | 65410000-0 | Exploração de centrais eléctricas |
 | 65500000-8 | Serviços de leitura de contadores |
 | 66000000-0 | Serviços de finanças e seguros |
-| 66100000-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de banca e investimentos |
-| 66110000-4 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de banca |
-| 66111000-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços prestados por bancos centrais |
-| 66112000-8 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de depósitos |
-| 66113000-5 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de concessão de crédito |
-| 66113100-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de concessão de microcrédito |
-| 66114000-2 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de *leasing* financeiro |
-| 66115000-9 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de pagamentos internacionais |
-| 66120000-7 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de banca de investimentos e serviços afins |
-| 66121000-4 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de fusões e aquisições |
-| 66122000-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de financiamento de empresas e de capital de risco |
-| 66130000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de corretagem e serviços relacionados com títulos e mercadorias |
-| 66131000-7 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de corretagem de títulos |
-| 66131100-8 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de investimento em pensões |
-| 66132000-4 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de corretagem de mercadorias |
-| 66133000-1 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de processamento e de compensação |
-| 66140000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de gestão de carteiras |
-| 66141000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de gestão de fundos de pensões |
-| 66150000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de administração de mercados financeiros |
-| 66151000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços operacionais de mercados financeiros |
-| 66151100-4 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de retalho no mercado electrónico |
-| 66152000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços reguladores de mercados financeiros |
-| 66160000-9 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços fiduciários e de custódia |
-| 66161000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços fiduciários |
-| 66162000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de custódia |
-| 66170000-2 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de consultoria financeira, de processamento de transacções financeiras e das câmaras de compensação |
-| 66171000-9 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de consultoria financeira |
-| 66172000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de processamento de transacções financeiras e serviços das câmaras de compensação |
-| 66180000-5 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de câmbio de divisas |
-| 66190000-8 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0010) | Serviços de corretagem de empréstimos |
+| 66100000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de banca e investimentos |
+| 66110000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de banca |
+| 66111000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços prestados por bancos centrais |
+| 66112000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de depósitos |
+| 66113000-5 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de concessão de crédito |
+| 66113100-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de concessão de microcrédito |
+| 66114000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de *leasing* financeiro |
+| 66115000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de pagamentos internacionais |
+| 66120000-7 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de banca de investimentos e serviços afins |
+| 66121000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de fusões e aquisições |
+| 66122000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de financiamento de empresas e de capital de risco |
+| 66130000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de corretagem e serviços relacionados com títulos e mercadorias |
+| 66131000-7 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de corretagem de títulos |
+| 66131100-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de investimento em pensões |
+| 66132000-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de corretagem de mercadorias |
+| 66133000-1 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de processamento e de compensação |
+| 66140000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de gestão de carteiras |
+| 66141000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de gestão de fundos de pensões |
+| 66150000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de administração de mercados financeiros |
+| 66151000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços operacionais de mercados financeiros |
+| 66151100-4 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de retalho no mercado electrónico |
+| 66152000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços reguladores de mercados financeiros |
+| 66160000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços fiduciários e de custódia |
+| 66161000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços fiduciários |
+| 66162000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de custódia |
+| 66170000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de consultoria financeira, de processamento de transacções financeiras e das câmaras de compensação |
+| 66171000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de consultoria financeira |
+| 66172000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de processamento de transacções financeiras e serviços das câmaras de compensação |
+| 66180000-5 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de câmbio de divisas |
+| 66190000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0010) | Serviços de corretagem de empréstimos |
 | 66500000-5 | Serviços de seguros e pensões |
 | 66510000-8 | Serviços de seguros |
 | 66511000-5 | Serviços de seguros de vida |
@@ -8513,7 +8513,7 @@
 | 72900000-9 | Serviços informáticos de segurança (*back-up*) e serviços informáticos de conversão de catálogos |
 | 72910000-2 | Serviços informáticos de segurança |
 | 72920000-5 | Serviços informáticos de conversão de catálogos |
-| 73000000-2 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0011) | Serviços de investigação e desenvolvimento e serviços de consultoria conexos |
+| 73000000-2 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0011) | Serviços de investigação e desenvolvimento e serviços de consultoria conexos |
 | 73100000-3 | Serviços de desenvolvimento experimental e de investigação |
 | 73110000-6 | Serviços de investigação |
 | 73111000-3 | Serviços relacionados com laboratórios de investigação |
@@ -8799,7 +8799,7 @@
 | 79421000-1 | Serviços de gestão de projectos, excepto projectos de construção |
 | 79421100-2 | Serviços de supervisão de projectos, excepto projectos de construção |
 | 79421200-3 | Serviços de concepção de projectos, excepto projectos de construção |
-| 79422000-8 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0012) | Serviços de arbitragem e conciliação |
+| 79422000-8 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0012) | Serviços de arbitragem e conciliação |
 | 79430000-7 | Serviços de gestão de crises |
 | 79500000-9 | Serviços auxiliares de escritório |
 | 79510000-2 | Serviços de atendimento de telefones |
@@ -8816,12 +8816,12 @@
 | 79560000-7 | Serviços de classificação |
 | 79570000-0 | Serviços de compilação de listas de endereços e de envio por correio |
 | 79571000-7 | Serviços de envio por correio |
-| 79600000-0 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0013) | Serviços de recrutamento |
-| 79610000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0013) | Serviços de colocação de pessoal |
+| 79600000-0 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0013) | Serviços de recrutamento |
+| 79610000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0013) | Serviços de colocação de pessoal |
 | 79611000-0 | Serviços de procura de emprego |
 | 79612000-7 | Serviços de colocação de pessoal auxiliar de escritório |
 | 79613000-4 | Serviços de recolocação de empregados |
-| 79620000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0013) | Serviços de fornecimento de pessoal, inclusive temporário |
+| 79620000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0013) | Serviços de fornecimento de pessoal, inclusive temporário |
 | 79621000-3 | Serviços de fornecimento de pessoal de escritório |
 | 79622000-0 | Serviços de fornecimento de pessoal auxiliar doméstico |
 | 79623000-7 | Serviços de fornecimento de trabalhadores para comércio ou indústria |
@@ -9287,16 +9287,16 @@
 | 92122000-2 | Serviços de distribuição de filmes |
 | 92130000-1 | Serviços de projecção de filmes |
 | 92140000-4 | Serviços de projecção de videocassetes |
-| 92200000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de rádio e televisão |
-| 92210000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de rádio |
-| 92211000-3 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de produção radiofónica |
+| 92200000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de rádio e televisão |
+| 92210000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de rádio |
+| 92211000-3 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de produção radiofónica |
 | 92213000-7 | Serviços de sistemas radiofónicos a pequena escala |
 | 92214000-4 | Serviços de estúdios ou equipamentos radiofónicos |
 | 92215000-1 | Serviços GMRS (General Mobile Radio Services) |
 | 92216000-8 | Serviços FRS (Family Radio Services) |
 | 92217000-5 | Serviços GMRS/FRS (General Mobile Radio Services/Family Radio Services) |
-| 92220000-9 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de televisão |
-| 92221000-6 [()](http://publications.europa.eu/resource/cellar/5f332abe-adb1-480b-a76b-9983f06b9775.0018.03/DOC_1#E0009) | Serviços de produção televisiva |
+| 92220000-9 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de televisão |
+| 92221000-6 [()](http://publications.europa.eu/resource/cellar/b6874a52-62ad-4146-a505-31c58aa31c9e.0019.03/DOC_1#E0009) | Serviços de produção televisiva |
 | 92222000-3 | Serviços de televisão em circuito fechado |
 | 92224000-7 | Televisão digital |
 | 92225000-4 | Televisão interactiva |
