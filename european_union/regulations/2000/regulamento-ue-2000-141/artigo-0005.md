@@ -10,7 +10,7 @@ b) Princípios activos do medicamento;
 
 c) Indicação terapêutica proposta;
 
-d) Comprovação de que os critérios estabelecidos no n.o 1 do artigo 3.o se encontram preenchidos e descrição do estado de desenvolvimento, incluindo as indicações previsíveis.
+d) Comprovação de que os critérios estabelecidos no n.º 1 do artigo 3.º se encontram preenchidos e descrição do estado de desenvolvimento, incluindo as indicações previsíveis.
 
 3. A Comissão elaborará, em consulta com os Estados-Membros, a agência e as partes interessadas, normas de orientação pormenorizadas sobre a forma de apresentação dos pedidos de designação, assim como sobre o respectivo conteúdo.
 
@@ -20,9 +20,9 @@ d) Comprovação de que os critérios estabelecidos no n.o 1 do artigo 3.o se en
 
 6. Ao elaborar o seu parecer, o comité deve esforçar-se por chegar a um consenso. Se tal não for possível, o parecer é aprovado por maioria de dois terços dos seus membros. O parecer pode ser obtido mediante procedimento escrito.
 
-7. Se, no seu parecer, o comité considerar que o pedido não preenche os critérios estabelecidos no n.o 1 do artigo 3.o, a agência deve informar imediatamente desse facto o promotor. No prazo de 90 dias após a recepção do parecer, o promotor pode apresentar uma reclamação devidamente fundamentada, que a Agência transmitirá ao Comité. O Comité delibera sobre a eventual revisão do seu parecer na reunião seguinte.
+7. Se, no seu parecer, o comité considerar que o pedido não preenche os critérios estabelecidos no n.º 1 do artigo 3.º, a agência deve informar imediatamente desse facto o promotor. No prazo de 90 dias após a recepção do parecer, o promotor pode apresentar uma reclamação devidamente fundamentada, que a Agência transmitirá ao Comité. O Comité delibera sobre a eventual revisão do seu parecer na reunião seguinte.
 
-8. A agência transmite imediatamente o parecer definitivo do comité à Comissão, a qual toma uma decisão no prazo de 30 dias após a recepção do parecer. Se, em situações excepcionais, o projecto de decisão não for conforme com o parecer do comité, a decisão é aprovada nos termos do artigo 73.o do Regulamento (CEE) n.o 2309/93. A decisão é notificada ao promotor e comunicada à agência e às autoridades competentes dos Estados-Membros.
+8. A agência transmite imediatamente o parecer definitivo do comité à Comissão, a qual toma uma decisão no prazo de 30 dias após a recepção do parecer. Se, em situações excepcionais, o projecto de decisão não for conforme com o parecer do comité, a decisão é aprovada pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 10.º-A. A decisão é notificada ao promotor e comunicada à agência e às autoridades competentes dos Estados-Membros.
 
 9. O medicamento designado é inscrito no Registo Comunitário de Medicamentos Órfãos.
 
@@ -34,6 +34,6 @@ d) Comprovação de que os critérios estabelecidos no n.o 1 do artigo 3.o se en
 
 a) A pedido do promotor;
 
-b) Desde que se comprove, antes da concessão de autorização de introdução no mercado, que os critérios estabelecidos no artigo 3.o deixaram de estar preenchidos no que se refere a esse medicamento;
+b) Desde que se comprove, antes da concessão de autorização de introdução no mercado, que os critérios estabelecidos no artigo 3.º deixaram de estar preenchidos no que se refere a esse medicamento;
 
-c) No final do período de exclusividade de mercado fixado no artigo 8.o
+c) No final do período de exclusividade de mercado fixado no artigo 8.º
