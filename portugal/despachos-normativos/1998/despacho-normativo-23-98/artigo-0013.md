@@ -11,3 +11,5 @@ b) Adequação da proposta ao grau de ensino a que o docente pertence;
 c) Consonância do projecto, estudo, curso ou tema proposto com as áreas cujo desenvolvimento foi considerado previamente pelos departamentos pedagógicos do Ministério da Educação como de maior relevância para a educação e ensino.
 
 3 - Para efeito do disposto na alínea c), os departamentos pedagógicos competentes deverão publicitar, durante o mês de Fevereiro, a lista das áreas temáticas que se revestem de relevância para a educação ou ensino através de aviso publicado no Diário da República.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 841/2009 - Diário da República n.º 148/2009, Série I de 2009-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/841-2009-493041), em vigor a partir de 2009-08-08

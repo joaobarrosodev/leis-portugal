@@ -31,3 +31,5 @@ c) Parecer do orientador, em caso de mestrado e doutoramento.
 5 - Quando o projecto revestir a forma de autoformação, não integrada em qualquer das modalidades referidas no n.º 4 do presente artigo, deverá ser acompanhado de parecer de especialista da respectiva área de investigação.
 
 6 - No caso de concessão de equiparação a bolseiro por anos sucessivos, o exercício do direito fica apenas condicionado à apresentação de requerimento e relatório do trabalho desenvolvido, dentro do prazo previsto no n.º 1 deste artigo.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 841/2009 - Diário da República n.º 148/2009, Série I de 2009-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/841-2009-493041), em vigor a partir de 2009-08-08
