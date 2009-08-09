@@ -7,3 +7,5 @@
 3 - O tempo da licença sem vencimento releva para todos os efeitos legais, podendo o funcionário ou agente optar por continuar a efectuar descontos para a aposentação ou reforma, sobrevivência e ADSE.
 
 4 - A licença sem vencimento determina a abertura de vaga, podendo o funcionário reingressar na função pública na qualidade de excedente no caso de preenchimento ou extinção do lugar.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
