@@ -13,3 +13,5 @@ d) Os consultores de clínica geral transitam para a categoria de chefe de servi
 2 - Os clínicos gerais não habilitados com o grau de assistente de clínica geral serão integrados nos termos previstos no artigo seguinte.
 
 3 - Os graus de assistente de clínica geral e de consultor de clínica geral da carreira anterior correspondem, para todos os efeitos, aos actuais graus de generalista e de consultor, respectivamente.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09

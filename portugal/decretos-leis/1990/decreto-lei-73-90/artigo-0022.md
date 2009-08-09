@@ -18,4 +18,6 @@ b) Consultor.
 
 7 - Os concursos de habilitação referidos no n.º 5 serão anuais e de âmbito nacional e serão realizados por meio de provas, segundo regulamento aprovado por portaria do Ministro da Saúde.
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
+
 > Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 114/92 - Diário da República n.º 129/1992, Série I-A de 1992-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-1992-516739), em vigor a partir de 1992-06-09

@@ -17,3 +17,5 @@ c) Tenham sido aprovados no exame final do internato complementar.
 5 - A remuneração dos médicos referidos neste artigo consta da tabela anexa.
 
 6 - Os lugares de quadro de clínicos gerais deverão ser integrados na dotação dos assistentes e assistentes graduados da carreira de clínica geral até à sua completa extinção.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09

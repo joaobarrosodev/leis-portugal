@@ -17,3 +17,5 @@ f) A coordenação da recolha, notação e tratamento da informação estatísti
 g) A avaliação das condições sanitárias de instalações, estabelecimentos, empresas, habitações ou outros locais, bem como de produtos ou actividades que façam perigar a saúde pública.
 
 2 - No âmbito da articulação dos serviços de saúde, e por iniciativa destes, poderá o médico de saúde pública exercer funções da sua área profissional em unidade de cuidados diferenciados.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09

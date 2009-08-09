@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objecto, âmbito e disposições gerais
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
+
 [Artigo 1.º — Regime legal das carreiras](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -35,6 +37,8 @@
 [Artigo 15.º — Processo de recrutamento e selecção](artigo-0015.md)
 
 ### Capítulo II — Carreira médica de clínica geral
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
 
 [Artigo 16.º — Perfil profissional do médico de clínica geral](artigo-0016.md)
 
@@ -74,6 +78,8 @@
 
 ### Capítulo IV — Carreira médica de saúde pública
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
+
 [Artigo 33.º — Perfil profissional do médico de saúde pública](artigo-0033.md)
 
 [Artigo 34.º — Categorias da carreira médica de saúde pública](artigo-0034.md)
@@ -90,6 +96,8 @@
 
 ### Capítulo V — Cargos de direcção e chefia da carreira médica hospitalar
 
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
+
 [Artigo 40.º — Enumeração](artigo-0040.md)
 
 [Artigo 41.º — Director de departamento e director de serviço](artigo-0041.md)
@@ -103,6 +111,8 @@
 [Artigo 45.º — Chefe de equipa de urgência](artigo-0045.md)
 
 ### Capítulo VI — Normas de transição e disposições finais
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
 
 [Artigo 46.º — Transição para a carreira médica de clínica geral](artigo-0046.md)
 

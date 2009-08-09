@@ -9,3 +9,5 @@ b) Os assistentes de saúde pública habilitados com o grau de assistente princi
 c) Os chefes de serviço de saúde pública transitam para a categoria de chefe de serviço.
 
 2 - O grau de assistente de saúde pública e os graus de assistente principal e de chefe de serviço de saúde pública da anterior carreira correspondem, para todos os efeitos, aos actuais graus de especialista e de consultor, respectivamente.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09

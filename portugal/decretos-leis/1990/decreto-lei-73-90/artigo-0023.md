@@ -9,3 +9,5 @@ b) Assistente graduado - por progressão de assistentes habilitados com o grau d
 c) Chefe de serviço de entre assistentes graduados com, pelo menos, três anos de antiguidade na categoria e habilitados com o grau de consultor, mediante concurso de provas públicas.
 
 2 - A área de recrutamento para as categorias previstas nas alíneas b) e c) do número anterior, sem prejuízo dos condicionalismos legais estabelecidos quanto a admissões na função pública, é alargada a médicos não integrados na carreira, mas habilitados com o grau de consultor, nos termos do n.º 6 do artigo 22.º deste decreto-lei.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09

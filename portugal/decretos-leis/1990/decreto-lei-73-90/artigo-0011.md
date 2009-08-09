@@ -11,3 +11,5 @@
 > Nota: [Artigo 3.º, Decreto-Lei n.º 19/99 - Diário da República n.º 22/1999, Série I-A de 1999-01-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-1999-180025) As percentagens estabelecidas pelos n.os 2 e 3 do artigo 11.º com as alterações introduzidas por força do disposto no artigo 4.º do Decreto-Lei n.º 198/97, de 2 de Agosto, são alteradas de acordo com o mapa III anexo ao Decreto-Lei n.º 19/99, de 27 de janeiro.
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 198/97 - Diário da República n.º 177/1997, Série I-A de 1997-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/198-1997-142516) A percentagem estabelecida pelo n.º 2 do artigo 11.º, para o regime de trabalho de tempo completo é alterada de acordo com os valores e faseamento previstos no mapa II anexo ao Decreto-Lei n.º 198/97, de 2 de agosto.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
