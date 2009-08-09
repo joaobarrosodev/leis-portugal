@@ -80,6 +80,8 @@
 
 [Artigo 30.º — Norma de transição](artigo-0030.md)
 
+[Artigo 30.º-A — Norma transitória](artigo-0030-a.md)
+
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)

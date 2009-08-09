@@ -24,4 +24,8 @@
 
 12 - As vagas preferenciais não podem ser transformadas em vagas normais.
 
+13 - O disposto nos n.os 5 a 7 aplica-se aos médicos que estejam colocados em vagas preferenciais em estabelecimentos com natureza de entidade pública empresarial, devendo o exercício de funções, nos termos do n.º 4, efectivar-se mediante celebração de contrato de trabalho sem termo, ao abrigo do regime de pessoal daquelas entidades.
+
+> Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 177/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/177-2009-493010), em vigor a partir de 2009-08-09
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 45/2009 - Diário da República n.º 31/2009, Série I de 2009-02-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2009-602072), em vigor a partir de 2009-02-14, produz efeitos a partir de 2009-01-02
