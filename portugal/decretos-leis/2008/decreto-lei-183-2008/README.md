@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-01-13 | leis-portugal (ato por identificar) |
+| 2009-08-09 | Decreto-Lei n.º 176/2009 |
