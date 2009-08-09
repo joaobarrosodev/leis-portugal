@@ -1,0 +1,3 @@
+###### Artigo 12.º
+
+A Comissão publicará, o mais rapidamente possível após a alteração dos anexos I, II, III ou IV, uma avaliação sucinta da segurança das substâncias em questão realizada pelo Comité dos Medicamentos Veterinários. O carácter confidencial de todos os dados de propriedade industrial será respeitado. A Agência colocará à disposição das autoridades competentes e da Comissão métodos de análise adequados para a identificação das substâncias farmacologicamente activas para as quais se encontram fixados limites máximos de resíduos nos [**►C5**](http://publications.europa.eu/resource/celex/31999R1308R%2801%29) anexos I e III.**◄**
