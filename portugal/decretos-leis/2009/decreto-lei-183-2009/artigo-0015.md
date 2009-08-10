@@ -1,0 +1,3 @@
+###### Artigo 15.º — Articulação com o regime jurídico de urbanização e edificação
+
+Sempre que a instalação do aterro envolva a realização de operação urbanística sujeita a controlo prévio nos termos do regime jurídico de urbanização e edificação (RJUE), aprovado pelo Decreto-Lei n.º 555/99, de 16 de Dezembro, o requerente pode apresentar à câmara municipal competente, antes de iniciado o procedimento de licenciamento previsto no presente capítulo, pedido de licença ou comunicação prévia, o qual apenas pode ser decidido pela câmara municipal após a decisão favorável ou favorável condicionada da entidade licenciadora relativa à aprovação do projecto a que se refere o artigo 21.º
