@@ -36,6 +36,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
+> ([^1^](http://publications.europa.eu/resource/cellar/c08c4ba5-ea7c-4759-a486-b2de0709214c.0019.03/DOC_1#src.E0001)) JO L 191 de 22.7.2005, p. 29.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#src.E0002)) JO L 390 de 31.12.2004, p. 24.
+> ([^2^](http://publications.europa.eu/resource/cellar/c08c4ba5-ea7c-4759-a486-b2de0709214c.0019.03/DOC_1#src.E0002)) JO L 390 de 31.12.2004, p. 24.

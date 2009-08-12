@@ -28,7 +28,7 @@ d) se destina a ser utilizado com uma tensão nominal de 250 V ou inferior,
 
 a) há apenas uma indicação de estado de desactivação,
 
-b) são proporcionadas apenas funções destinadas a assegurar a compatibilidade electromagnética na acepção da Directiva 2004/108/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3964d2ae-d7a9-4089-be9e-f36ccd4c34c7.0018.03/DOC_1#E0002)).
+b) são proporcionadas apenas funções destinadas a assegurar a compatibilidade electromagnética na acepção da Directiva 2004/108/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c08c4ba5-ea7c-4759-a486-b2de0709214c.0019.03/DOC_1#E0002)).
 
 7. «Equipamento de tecnologias da informação»: equipamento que tenha como função primária a introdução, o armazenamento, a visualização, a retirada, a transmissão, o processamento, a comutação ou o controlo de dados e de mensagens de telecomunicações ou uma combinação destas funções e que possa ser equipado com um ou mais portos terminais tipicamente utilizados para a transferência de informação.
 
