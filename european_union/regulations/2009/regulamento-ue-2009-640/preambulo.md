@@ -8,11 +8,9 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera as Directivas 92/42/CEE do Conselho e 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho [([^1])](http://publications.europa.eu/resource/cellar/abb49fef-1eca-49a2-a097-b035476a36a3.0018.03/DOC_1#ntr1-L_2009191PT.01002601-E0001), nomeadamente o n.º 1 do artigo 15.º,
+Tendo em conta a Directiva 2005/32/CE do Parlamento Europeu e do Conselho, de 6 de Julho de 2005, relativa à criação de um quadro para definir os requisitos de concepção ecológica dos produtos que consomem energia e que altera as Directivas 92/42/CEE do Conselho e 96/57/CE e 2000/55/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2f6abfe6-6030-42ae-8ce5-90e0e327b8fc.0018.03/DOC_1#E0001)), nomeadamente o n.º 1 do artigo 15.º,
 
 Após consulta do Fórum de Consulta sobre a Concepção Ecológica,
-
-Considerando o seguinte:
 
 (1) Nos termos da Directiva 2005/32/CE, a Comissão deve definir requisitos de concepção ecológica para os produtos que consumem energia e que representem um volume de vendas e de comércio significativo, tenham um impacto ambiental significativo e apresentem um potencial significativo de melhoria em termos de impacto ambiental sem implicar custos excessivos.
 
@@ -22,7 +20,7 @@ Considerando o seguinte:
 
 (4) Os sistemas de motores eléctricos incluem diversos produtos que consomem energia, como os próprios motores e os sistemas de transmissão, bombas e ventoinhas. Os motores e os variadores de velocidade constituem parte importante destes produtos. Por tal razão, o presente regulamento exige que certos tipos de motores sejam equipados com variadores de velocidade.
 
-(5) Em muitos casos, os motores estão integrados noutros produtos, não sendo colocados separadamente no mercado ou em serviço, na acepção do artigo 5.º da Directiva 2005/32/CE e da Directiva 2006/42/CE do Parlamento Europeu e do Conselho [([^2])](http://publications.europa.eu/resource/cellar/abb49fef-1eca-49a2-a097-b035476a36a3.0018.03/DOC_1#ntr2-L_2009191PT.01002601-E0002). A fim de realizar integralmente o potencial de poupança, os motores integrados noutros produtos devem também ser abrangidos pelo presente regulamento.
+(5) Em muitos casos, os motores estão integrados noutros produtos, não sendo colocados separadamente no mercado ou em serviço, na acepção do artigo 5.º da Directiva 2005/32/CE e da Directiva 2006/42/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2f6abfe6-6030-42ae-8ce5-90e0e327b8fc.0018.03/DOC_1#E0002)). A fim de realizar integralmente o potencial de poupança, os motores integrados noutros produtos devem também ser abrangidos pelo presente regulamento.
 
 (6) A Comissão realizou um estudo preparatório para analisar os aspectos técnicos, ambientais e económicos relacionados com os motores eléctricos. O estudo foi realizado em conjunto com as partes interessadas da UE e de países terceiros e os seus resultados foram divulgados publicamente.
 
@@ -36,9 +34,9 @@ Considerando o seguinte:
 
 (11) Deve ser previsto um calendário apropriado, que permita aos fabricantes reformular a concepção dos seus produtos. Esse calendário deve ser estabelecido de modo a que sejam tomados em consideração os impactos negativos nas funcionalidades dos motores e as repercussões em termos de custos para os fabricantes, nomeadamente PME, assegurando simultaneamente a realização atempada dos objectivos do regulamento.
 
-(12) O consumo de energia deve ser determinado através de métodos de medição fiáveis, precisos e reprodutíveis, que tomem em consideração as técnicas geralmente reconhecidas como mais avançadas, incluindo, quando existam, as normas harmonizadas adoptadas pelos organismos europeus de normalização listados no anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação [([^3])](http://publications.europa.eu/resource/cellar/abb49fef-1eca-49a2-a097-b035476a36a3.0018.03/DOC_1#ntr3-L_2009191PT.01002601-E0003).
+(12) O consumo de energia deve ser determinado através de métodos de medição fiáveis, precisos e reprodutíveis, que tomem em consideração as técnicas geralmente reconhecidas como mais avançadas, incluindo, quando existam, as normas harmonizadas adoptadas pelos organismos europeus de normalização listados no anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^3^](http://publications.europa.eu/resource/cellar/2f6abfe6-6030-42ae-8ce5-90e0e327b8fc.0018.03/DOC_1#E0003)).
 
-(13) O presente regulamento deve aumentar a penetração no mercado de tecnologias que reduzam o impacto ambiental dos motores eléctricos ao longo do seu ciclo de vida, dando origem a economias de energia e de electricidade para a totalidade desse ciclo estimadas em, respectivamente, 5 500 PJ [([^4])](http://publications.europa.eu/resource/cellar/abb49fef-1eca-49a2-a097-b035476a36a3.0018.03/DOC_1#ntr4-L_2009191PT.01002601-E0004) e 135 TWh até 2020, por comparação com um cenário de manutenção do *statu quo*.
+(13) O presente regulamento deve aumentar a penetração no mercado de tecnologias que reduzam o impacto ambiental dos motores eléctricos ao longo do seu ciclo de vida, dando origem a economias de energia e de electricidade para a totalidade desse ciclo estimadas em, respectivamente, 5 500 PJ ([^4^](http://publications.europa.eu/resource/cellar/2f6abfe6-6030-42ae-8ce5-90e0e327b8fc.0018.03/DOC_1#E0004)) e 135 TWh até 2020, por comparação com um cenário de manutenção do *statu quo*.
 
 (14) Em conformidade com o artigo 8.º da Directiva 2005/32/CE, o presente regulamento deve especificar os procedimentos aplicáveis de avaliação da conformidade.
 

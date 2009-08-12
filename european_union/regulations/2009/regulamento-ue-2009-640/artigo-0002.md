@@ -2,7 +2,7 @@
 
 Para além das definições que figuram na Directiva 2005/32/CE, entende-se por:
 
-1. «Motor», um motor eléctrico trifásico de velocidade fixa, do tipo «gaiola de esquilo», que funciona a uma frequência de 50 ou 50/60 Hz e que: — tem 2 a 6 pólos, — tem uma voltagem efectiva *UN* inferior ou igual a 1 000 V, — tem uma potência efectiva *PN* entre 0,75 kW e 375 kW, — foi classificado com base nas suas condições reais de funcionamento em contínuo.
+1. «Motor», um motor eléctrico trifásico de velocidade fixa, do tipo «gaiola de esquilo», que funciona a uma frequência de 50 ou 50/60 Hz e que:
 
 — tem 2 a 6 pólos,
 
