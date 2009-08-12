@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente decreto-lei procede à transposição para a ordem jurídica interna do artigo 2.º da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0008" title="Link para Directiva da Comunidade Europeia">2008/8/CE</a>, do Conselho, da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0009" title="Link para Directiva da Comunidade Europeia">2008/9/CE</a>, do Conselho, ambas de 12 de Fevereiro, e da Directiva n.º <a href="eurlex.asp?ano=2008&id=308L0117" title="Link para Directiva da Comunidade Europeia">2008/117/CE</a>, do Conselho, de 16 de Dezembro, relativas ao sistema comum do imposto sobre o valor acrescentado (IVA), introduzindo alterações na legislação do IVA.
