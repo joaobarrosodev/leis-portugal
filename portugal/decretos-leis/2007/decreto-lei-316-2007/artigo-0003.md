@@ -66,7 +66,7 @@ Comissão de acompanhamento
 
 1 - Para efeitos do disposto nos n.os 1 e 2 do artigo anterior, a designação dos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas inclui a delegação ou subdelegação dos poderes adequados para efeitos de vinculação daqueles serviços e entidades.
 
-2 - A posição manifestada pelos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas no parecer previsto no n.º 3 do artigo anterior substitui os pareceres que aqueles serviços e entidades devessem emitir, a qualquer título, sobre o plano, nos termos legais e regulamentares.
+2 - A posição manifestada pelos representantes dos serviços e entidades da administração directa ou indirecta do Estado e das Regiões Autónomas no parecer previsto no n.º 4 do artigo anterior substitui os pareceres que aqueles serviços e entidades devessem emitir, a qualquer título, sobre o plano, nos termos legais e regulamentares.
 
 3 - Caso o representante de um serviço ou entidade não manifeste, na reunião da comissão de acompanhamento que aprova o parecer final, a sua concordância com as soluções projectadas, ou, apesar de regularmente convocado, não compareça à reunião, considera-se que o serviço ou entidade por si representado nada tem a opor à proposta de plano director municipal, desde que não manifeste a sua discordância no prazo de cinco dias após a comunicação do resultado da reunião.
 
@@ -201,3 +201,5 @@ Informação e divulgação
 1 - Após a publicação no Diário da República de instrumento de gestão territorial sujeito a avaliação ambiental, a entidade competente pela respectiva elaboração envia à Agência Portuguesa do Ambiente uma declaração contendo os elementos referidos no artigo 10.º do Decreto-Lei n.º 232/2007, de 15 de Junho.
 
 2 - A informação referida no número anterior é disponibilizada ao público pela entidade responsável pela elaboração do plano através da respectiva página da Internet, podendo igualmente ser publicitada na página da Internet da Agência Portuguesa do Ambiente.»
+
+> Alterado pelo/a [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), publicado em 2009-08-07.

@@ -438,7 +438,7 @@ Artigo 77.º
 
 2 - Na deliberação que determina a elaboração do plano é estabelecido um prazo, que não deve ser inferior a 15 dias, para a formulação de sugestões e para a apresentação de informações sobre quaisquer questões que possam ser consideradas no âmbito do respectivo procedimento de elaboração.
 
-3 - Concluído o período de acompanhamento e, quando for o caso, decorrido o período adicional de concertação, a câmara municipal procede à abertura de um período de discussão pública, através de aviso a publicar no Diário da República e a divulgar através da comunicação social e da respectiva página da Internet, do qual consta a indicação do período de discussão, das eventuais sessões públicas a que haja lugar e dos locais onde se encontra disponível a proposta, o respectivo relatório ambiental, o parecer da comissão de acompanhamento ou da comissão de coordenação e desenvolvimento regional, os demais pareceres eventualmente emitidos, os resultados da concertação, bem como da forma como os interessados podem apresentar as suas reclamações, observações ou sugestões.
+3 - Concluído o período de acompanhamento e, quando for o caso, decorrido o período adicional de concertação, a câmara municipal procede à abertura de um período de discussão pública, através de aviso a publicar no Diário da República e a divulgar através da comunicação social e da respectiva página da Internet, do qual consta a indicação do período de discussão, das eventuais sessões públicas a que haja lugar e dos locais onde se encontra disponível a proposta, o respectivo relatório ambiental, o parecer da comissão de acompanhamento ou a acta da conferência de serviços, os demais pareceres eventualmente emitidos, os resultados da concertação, bem como da forma como os interessados podem apresentar as suas reclamações, observações ou sugestões.
 
 4 - O período de discussão pública deve ser anunciado com a antecedência mínima de 5 dias, e não pode ser inferior a 30 dias para o plano director municipal e a 22 dias para o plano de urbanização e para o plano de pormenor.
 
@@ -564,7 +564,7 @@ t) A articulação do modelo de organização municipal do território com a dis
 
 u) O prazo de vigência e as condições de revisão.
 
-2 - Na ausência dos índices, parâmetros e indicadores de natureza supletiva a que alude a alínea j) do número anterior para áreas sujeitas à elaboração de plano de urbanização ou de plano de pormenor, são aplicáveis às operações urbanísticas a realizar em zona urbana consolidada, como tal identificada no plano, os índices, parâmetros e indicadores de referência, nas seguintes condições:
+2 - Não obstante a existência dos índices, parâmetros e indicadores de natureza supletiva a que alude a alínea j) do número anterior, são directamente aplicáveis às operações urbanísticas a realizar em zona urbana consolidada, como tal identificada no plano, os índices, parâmetros e indicadores de referência para elaboração de plano de urbanização ou de plano de pormenor, nas seguintes condições:
 
 a) Tenha decorrido o prazo de cinco anos sobre a data de entrada em vigor do plano director municipal, sem que haja sido aprovado o plano de urbanização ou o plano de pormenor;
 
@@ -914,6 +914,16 @@ Artigo 107.º
 
 4 - ...
 
+a) ...
+
+b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
+
+c) ...
+
+d) ...
+
+e) ...
+
 5 - ...
 
 6 - ...
@@ -1096,7 +1106,7 @@ h) ...
 
 i) ...
 
-j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto e a planta de delimitação.
+j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto das medidas preventivas e a planta de delimitação.
 
 3 - No caso da ratificação prevista na alínea f) do número anterior ser parcial, devem ser identificadas no regulamento publicado as disposições não ratificadas.
 
@@ -1108,9 +1118,11 @@ b) A deliberação municipal que determina a elaboração de plano municipal de 
 
 c) A deliberação das assembleias municipais ou da assembleia intermunicipal que aprova o plano intermunicipal de ordenamento do território, incluindo o relatório e as peças gráficas ilustrativas;
 
-d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de zonamento ou de implantação e a planta de condicionantes;
+d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de ordenamento, de zonamento ou de implantação e a planta de condicionantes;
 
 e) A deliberação municipal que aprova as medidas preventivas não sujeitas a ratificação, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas.
+
+f) ...
 
 Artigo 149.º
 
@@ -1145,3 +1157,5 @@ Instrução dos pedidos de depósito
 4 - (Revogado.)
 
 5 - (Revogado.)»
+
+> Alterado pelo/a [Decreto-Lei n.º 181/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2009-494006), publicado em 2009-08-07.
