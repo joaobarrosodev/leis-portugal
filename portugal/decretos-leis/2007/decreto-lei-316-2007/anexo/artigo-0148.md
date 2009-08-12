@@ -22,7 +22,7 @@ h) A resolução do Conselho de Ministros que ratifica ou aprova as medidas prev
 
 i) A resolução do Conselho de Ministros que suspende o plano regional de ordenamento do território, o plano sectorial de ordenamento do território e o plano especial de ordenamento do território;
 
-j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto e a planta de delimitação.
+j) A resolução do Conselho de Ministros que ratifica a suspensão do plano municipal de ordenamento do território, incluindo o respectivo texto das medidas preventivas e a planta de delimitação.
 
 3 - No caso da ratificação prevista na alínea f) do número anterior ser parcial, devem ser identificadas no regulamento publicado as disposições não ratificadas.
 
@@ -34,6 +34,6 @@ b) A deliberação municipal que determina a elaboração de plano municipal de 
 
 c) A deliberação das assembleias municipais ou da assembleia intermunicipal que aprova o plano intermunicipal de ordenamento do território, incluindo o relatório e as peças gráficas ilustrativas;
 
-d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de zonamento ou de implantação e a planta de condicionantes;
+d) A deliberação municipal que aprova o plano municipal de ordenamento do território não sujeito a ratificação, incluindo o regulamento, a planta de ordenamento, de zonamento ou de implantação e a planta de condicionantes;
 
 e) A deliberação municipal que aprova as medidas preventivas não sujeitas a ratificação, incluindo o respectivo texto e a planta de delimitação, bem como a deliberação municipal que aprova a prorrogação do prazo de vigência das medidas preventivas.

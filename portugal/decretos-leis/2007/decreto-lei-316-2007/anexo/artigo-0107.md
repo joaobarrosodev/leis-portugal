@@ -10,7 +10,7 @@
 
 a) Operações de loteamento e obras de urbanização;
 
-b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam sujeitas apenas a um procedimento de comunicação prévia à câmara municipal;
+b) Obras de construção civil, ampliação, alteração e reconstrução, com excepção das que estejam isentas de procedimento de licenciamento ou comunicação prévia;
 
 c) Trabalhos de remodelação de terrenos;
 
