@@ -1,3 +1,5 @@
-###### Artigo 4.º — Competências da Direcção Regional de Ordenamento do Território
+###### Artigo 4.º — Competências da Direcção Regional de Informação Geográfica e Ordenamento do Território
 
-As referências feitas e as atribuições cometidas à direcção regional e às direcções regionais do ambiente e do ordenamento do território pelos artigos 7.º, 42.º, 51.º, 84.º, 85.º e 120.º consideram-se reportadas e são exercidas pela Direcção Regional de Ordenamento do Território.
+As referências feitas e as atribuições cometidas a comissão de coordenação e desenvolvimento regional, a direcção regional do ambiente e ordenamento do território e ao Instituto Geográfico Português pelos artigos 7.º, 13.º,13.º-A, 13.º-B, 42.º, 50.º, 51.º, 84.º, 85.º, 108.º-A e 120.º consideram-se reportadas e são exercidas pela Direcção Regional de Informação Geográfica e Ordenamento do Território.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 23/2009/M - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2009-493516), em vigor a partir de 2009-08-13
