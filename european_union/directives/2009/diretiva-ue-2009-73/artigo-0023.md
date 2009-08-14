@@ -1,0 +1,5 @@
+###### Artigo 23.º — Competências de decisão no que diz respeito à ligação de instalações de armazenamento, instalações de regaseificação de GNL e clientes industriais à rede de transporte
+
+1. Os operadores da rede de transporte são obrigados a elaborar e publicar procedimentos transparentes e eficientes e tarifas para a ligação não discriminatória de instalações de armazenamento, de instalações de regaseificação de GNL e de clientes industriais à rede de transporte. Os procedimentos devem ser submetidos à aprovação da entidade reguladora.
+
+2. Os operadores das redes de transporte não têm o direito de recusar a ligação de uma nova instalação de armazenamento, de uma instalação de regaseificação de GNL e de clientes industriais alegando uma eventual limitação futura da capacidade disponível da rede ou custos adicionais relacionados com o necessário aumento da capacidade da rede. O operador da rede de transporte é obrigado a garantir uma capacidade suficiente de entrada e de saída para a nova ligação.

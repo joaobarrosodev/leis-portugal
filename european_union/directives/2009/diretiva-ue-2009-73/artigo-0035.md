@@ -1,0 +1,5 @@
+###### Artigo 35.º — Recusa de acesso
+
+1. As empresas de gás natural podem recusar o acesso à rede por falta de capacidade, ou no caso de esse acesso à rede as impedir de cumprir as obrigações de serviço público referidas no n.º 2 do artigo 3.º que lhes tenham sido atribuídas, ou ainda devido a sérias dificuldades económicas e financeiras, no âmbito de contratos «take or pay», tendo em conta os critérios e procedimentos previstos no artigo 48.º e a alternativa escolhida pelo Estado-Membro nos termos do n.º 1 do mesmo artigo. Esta recusa deve ser devidamente fundamentada.
+
+2. Os Estados-Membros podem tomar as medidas necessárias para assegurar que as empresas de gás natural que recusem o acesso à rede por falta de capacidade ou falta de ligação efectuem os melhoramentos necessários, na medida em que tal seja economicamente viável e sempre que um potencial cliente esteja interessado em pagar por isso. Os Estados-Membros devem tomar tais medidas se aplicarem o disposto no n.º 4 do artigo 4.º.
