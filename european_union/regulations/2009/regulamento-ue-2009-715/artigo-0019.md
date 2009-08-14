@@ -1,0 +1,15 @@
+###### Artigo 19.º — Requisitos de transparência aplicáveis às instalações de armazenamento e de GNL
+
+1. Os operadores das redes de GNL e de armazenamento devem publicar informações pormenorizadas sobre os serviços que oferecem e as condições que aplicam, juntamente com a informação técnica necessária aos utilizadores para obterem acesso efectivo às instalações de GNL e de armazenamento.
+
+2. Em relação aos serviços oferecidos, os operadores de rede de GNL ou de armazenamento devem publicar dados quantificados sobre as capacidades contratadas e disponíveis nas instalações de armazenamento e de GNL, de forma regular, contínua, facilmente utilizável e normalizada.
+
+3. Os operadores das redes de GNL e de armazenamento devem divulgar as informações requeridas pelo presente regulamento de forma compreensível, clara, quantificável, facilmente acessível e não discriminatória.
+
+4. Os operadores das redes de GNL e de armazenamento devem publicar a quantidade de gás em cada instalação de armazenamento ou de GNL, ou grupo de instalações de armazenamento se for desse modo que o acesso é oferecido aos utilizadores da rede, os fluxos de entrada e de saída e as capacidades disponíveis nas instalações de armazenamento ou de GNL, nomeadamente nas instalações isentadas de acesso de terceiros. Essa informação deve ser também comunicada aos operadores da rede de transporte, que a divulgam sob forma agregada por rede ou sub-rede definida pelos pontos relevantes. A informação deve ser actualizada pelo menos diariamente.
+
+Quando o operador de uma rede de armazenamento for o único utilizador de uma instalação de armazenamento, pode apresentar à entidade reguladora nacional um pedido devidamente fundamentado de tratamento confidencial dos dados mencionados no primeiro parágrafo. Caso a entidade reguladora nacional chegue à conclusão de que esse pedido é justificado, tendo em conta nomeadamente a necessidade de conciliar o interesse de protecção legítima do segredo comercial cuja divulgação afectaria negativamente a estratégia comercial do operador com o objectivo de criação de um mercado interno do gás competitivo, pode autorizar o operador da rede de armazenamento a não divulgar os dados mencionados no primeiro parágrafo, durante o período máximo de um ano.
+
+O disposto no segundo parágrafo aplica-se sem prejuízo das obrigações de comunicação e de publicação a que está sujeito o operador da rede de transporte nos termos do primeiro parágrafo, a menos que os dados agregados sejam idênticos aos dados da rede de armazenamento cuja não publicação foi aprovada pela entidade reguladora nacional.
+
+5. A fim de assegurar tarifas transparentes, objectivas e não discriminatórias e facilitar a utilização eficiente das infra-estruturas, os operadores das instalações de GNL e de armazenamento ou as entidades reguladoras competentes divulgam informações suficientemente pormenorizadas sobre o cálculo das tarifas, as metodologias e a estrutura das tarifas para as infra-estruturas sujeitas a acesso de terceiros regulado.
