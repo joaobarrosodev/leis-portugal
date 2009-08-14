@@ -1,0 +1,11 @@
+###### Artigo 31.º — Separação contabilística
+
+1. Os Estados-Membros devem tomar as medidas necessárias para garantir que a contabilidade das empresas do sector da electricidade seja efectuada nos termos do disposto nos n.^os^ 2 e 3.
+
+2. Independentemente do seu regime de propriedade e da sua forma jurídica, as empresas de electricidade devem elaborar, apresentar para auditoria e publicar as suas contas anuais, nos termos das normas nacionais relativas às contas anuais das sociedades de responsabilidade limitada aprovadas ao abrigo da Directiva 78/660/CEE do Conselho, de 25 de Julho de 1978, baseada na alínea g) do n.º 2 do artigo 44.º [([^*2])](http://publications.europa.eu/resource/cellar/2bc4608a-6ff7-4442-a935-223df175f64f.0018.02/DOC_1#ntr*2-L_2009211PT.01005501-E0020) do Tratado, e relativa às contas anuais de certas formas de sociedades [([^19])](http://publications.europa.eu/resource/cellar/2bc4608a-6ff7-4442-a935-223df175f64f.0018.02/DOC_1#ntr19-L_2009211PT.01005501-E0021).
+
+As empresas que não sejam legalmente obrigadas a publicar as suas contas anuais devem manter um exemplar dessas contas à disposição do público na sua sede social.
+
+3. As empresas de electricidade devem manter, na sua contabilidade interna, contas separadas para cada uma das suas actividades de transporte e distribuição, como lhes seria exigido se as actividades em questão fossem exercidas por empresas distintas, a fim de evitar discriminações, subvenções cruzadas e distorções de concorrência. Devem também manter contas, que poderão ser consolidadas, para as restantes actividades do sector da electricidade não ligadas ao transporte ou distribuição. Até 1 de Julho de 2007 devem manter ainda contas separadas para as actividades de comercialização a clientes elegíveis e a clientes não elegíveis. Os rendimentos provenientes da propriedade da rede de transporte ou distribuição devem ser especificados nas contas. Se adequado, devem manter contas consolidadas para outras actividades não ligadas ao sector da electricidade. A contabilidade interna deve incluir um balanço e uma conta de ganhos e perdas para cada actividade.
+
+4. A auditoria a que se refere o n.º 2 deve verificar, em particular, a observância da obrigação de prevenir a discriminação e as subvenções cruzadas a que se refere o n.º 3.

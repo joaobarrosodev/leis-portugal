@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto e âmbito de aplicação
+
+A presente directiva estabelece regras comuns para a produção, transporte, distribuição e comercialização de electricidade, bem como regras para a protecção dos consumidores, a fim de melhorar e integrar mercados da energia competitivos na Comunidade. Define as normas relativas à organização e ao funcionamento do sector da electricidade e ao acesso aberto ao mercado, bem como os critérios e procedimentos aplicáveis aos concursos, à concessão de autorizações e à exploração das redes. Define ainda as obrigações de serviço universal e os direitos dos consumidores de electricidade e clarifica as obrigações em matéria de concorrência.

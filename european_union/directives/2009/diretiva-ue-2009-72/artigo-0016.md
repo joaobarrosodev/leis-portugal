@@ -1,0 +1,7 @@
+###### Artigo 16.º — Confidencialidade por parte dos operadores das redes de transporte e dos proprietários das redes de transporte
+
+1. Sem prejuízo do artigo 30.º ou de qualquer outra obrigação legal de divulgar informações, os operadores das redes de transporte e os proprietários das redes de transporte devem preservar a confidencialidade das informações comercialmente sensíveis obtidas no contexto da execução das suas actividades e impedir a divulgação discriminatória de informações sobre as suas próprias actividades que possam ser comercialmente vantajosas. Em particular, aqueles não podem divulgar informações comercialmente sensíveis às restantes partes da empresa, a menos que tal seja necessário para a realização de transacções comerciais. A fim de garantir o respeito integral das regras aplicáveis à separação de informações, os Estados-Membros devem assegurar que o proprietário da rede de transporte e a parte remanescente da empresa não utilizem serviços conjuntos, como, por exemplo, serviços jurídicos conjuntos, com excepção de funções puramente administrativas ou informáticas.
+
+2. Os operadores das redes de transporte não podem, no âmbito da compra ou venda de electricidade por empresas coligadas, utilizar abusivamente informações comercialmente sensíveis obtidas de terceiros no âmbito do fornecimento ou da negociação do acesso à rede.
+
+3. Devem ser publicadas as informações necessárias para uma concorrência efectiva e o funcionamento eficaz do mercado, sem prejuízo da garantia de confidencialidade de informações comercialmente sensíveis.

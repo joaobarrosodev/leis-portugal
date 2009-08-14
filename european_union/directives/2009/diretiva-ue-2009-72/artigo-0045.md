@@ -1,0 +1,7 @@
+###### Artigo 45.º — Processo de reexame
+
+Caso a Comissão chegue à conclusão, no relatório a que se refere o n.º 6 do artigo 47.º, que, dada a eficácia com que a abertura da rede foi efectuada num Estado-Membro — dando origem a um acesso sem obstáculos, plenamente efectivo e não discriminatório — determinadas obrigações impostas às empresas pela presente directiva (incluindo as obrigações em matéria de separação jurídica, no que se refere aos operadores das redes de distribuição) não são proporcionais ao objectivo visado, o Estado-Membro em questão pode apresentar à Comissão um pedido de isenção da obrigação em causa.
+
+Este pedido deve ser notificado sem demora pelo Estado-Membro à Comissão, acompanhado de todas as informações necessárias para demonstrar que a conclusão alcançada no relatório — de que está de facto assegurado o acesso efectivo à rede — se manterá.
+
+No prazo de três meses a contar da recepção da referida notificação, a Comissão deve aprovar um parecer sobre o pedido do Estado-Membro interessado e, se for caso disso, apresentar propostas ao Parlamento Europeu e ao Conselho no sentido de alterar as disposições aplicáveis da presente directiva. A Comissão pode propor, no âmbito das propostas de alteração da presente directiva, que o Estado-Membro interessado fique isento de requisitos específicos, na condição de este implementar medidas igualmente eficazes caso seja necessário.

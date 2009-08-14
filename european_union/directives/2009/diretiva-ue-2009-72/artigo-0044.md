@@ -1,0 +1,7 @@
+###### Artigo 44.º — Derrogações
+
+1. Os Estados-Membros que, após a entrada em vigor da presente directiva, possam provar a existência de sérios problemas no funcionamento das suas pequenas redes isoladas podem solicitar derrogações às disposições aplicáveis dos capítulos IV, VI, VII e VIII, bem como do capítulo III, no caso das micro-redes isoladas, no que se refere à renovação, melhoramento e ampliação da capacidade existente, derrogações essas que lhes podem ser concedidas pela Comissão. A Comissão informa os Estados-Membros desses pedidos antes de tomar uma decisão, no respeito pelo princípio da confidencialidade. Essa decisão é publicada no *Jornal Oficial da União Europeia*.
+
+2. O artigo 9.º não se aplica a Chipre, Luxemburgo e/ou Malta. Os artigos 26.º, 32.º e 33.º também não se aplicam a Malta.
+
+Para efeitos da alínea b) do n.º 1 do artigo 9.º, a noção de «empresa que exerça uma das actividades de entre a produção ou a comercialização» não abrange os clientes finais que desempenhem as funções de produção e/ou comercialização de electricidade, quer directamente quer através de uma empresa sobre a qual exerçam controlo, tanto individual como conjuntamente, desde que os clientes finais — incluída a sua quota-parte na electricidade produzida em empresas controladas — sejam, numa base anual, consumidores líquidos de electricidade e desde que o valor económico da electricidade que vendem a terceiros seja insignificante em relação às demais operações comerciais que efectuem.

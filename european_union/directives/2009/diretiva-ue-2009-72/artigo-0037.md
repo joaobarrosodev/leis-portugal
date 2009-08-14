@@ -1,0 +1,125 @@
+###### Artigo 37.º — Obrigações e competências das entidades reguladoras
+
+1. As entidades reguladoras têm as seguintes obrigações:
+
+a) Estabelecer ou aprovar, mediante critérios transparentes, tarifas de transmissão ou distribuição ou as suas metodologias;
+
+b) Assegurar que os operadores das redes de transporte e distribuição e, se for o caso, os proprietários das redes, assim como as empresas de electricidade, cumpram as obrigações que lhes incumbem por força da presente directiva e de outra legislação comunitária aplicável, inclusive no que respeita a questões transfronteiriças;
+
+c) Cooperar em questões transfronteiriças com a entidade reguladora ou com as autoridades dos Estados-Membros em causa e com a Agência;
+
+d) Cumprir e aplicar as decisões relevantes e juridicamente vinculativas da Agência e da Comissão;
+
+e) Relatar anualmente a sua actividade e o cumprimento das suas obrigações às autoridades competentes dos Estados-Membros, à Agência e à Comissão. Os relatórios devem abranger as medidas tomadas e os resultados obtidos no que respeita a cada uma das funções enunciadas no presente artigo;
+
+f) Assegurar que não existam subvenções cruzadas entre as actividades de transporte, distribuição e comercialização;
+
+g) Monitorizar os planos de investimento dos operadores das redes de transporte e apresentar no seu relatório anual uma apreciação dos planos de investimento destes operadores no que respeita à sua coerência com o plano de desenvolvimento da rede à escala comunitária referido na alínea b) do n.º 3 do artigo 8.º do Regulamento (CE) n.º 714/2009; essa apreciação pode incluir recomendações no sentido de modificar esses planos de investimento;
+
+h) Monitorizar o cumprimento e rever os resultados passados das normas de segurança e fiabilidade da rede, bem como definir ou aprovar as normas e os requisitos de qualidade do serviço e fornecimento da rede ou para tal contribuir juntamente com outras autoridades competentes;
+
+i) Monitorizar o nível de transparência, incluindo dos preços grossistas, e assegurar o cumprimento das obrigações de transparência por parte das empresas de electricidade;
+
+j) Monitorizar o grau e a eficácia de abertura do mercado e de concorrência aos níveis grossista e retalhista, inclusive no comércio de electricidade, nos preços aos clientes domésticos, incluindo os sistemas de pré-pagamento, nas taxas de mudança de comercializador, nas taxas de corte da ligação, os encargos relativos a serviços de manutenção e execução desses serviços e nas queixas dos clientes domésticos, assim como as eventuais distorções ou restrições da concorrência, incluindo a prestação de informações relevantes e a comunicação de casos relevantes às autoridades da concorrência competentes;
+
+k) Fiscalizar a ocorrência de práticas contratuais restritivas, incluindo cláusulas de exclusividade, que possam impedir os grandes clientes não domésticos de celebrarem contratos simultaneamente com mais do que um comercializador ou limitar a possibilidade de o fazer e, se for caso disso, informar as autoridades nacionais competentes em matéria de concorrência dessas práticas;
+
+l) Respeitar a liberdade contratual em matéria de contratos de fornecimento interruptível e de contratos a longo prazo, desde que estes sejam compatíveis com o direito comunitário e com as políticas comunitárias;
+
+m) Monitorizar o tempo que os operadores de transporte e distribuição demoram a executar as ligações e reparações;
+
+n) Contribuir para garantir, em colaboração com outras autoridades competentes, que as medidas de protecção dos consumidores, incluindo as previstas no anexo I, são eficazes e cumpridas;
+
+o) Publicar recomendações, com frequência pelo menos anual, sobre a conformidade dos preços de comercialização com o disposto no artigo 3.º, e transmiti-las, quando adequado, às autoridades responsáveis pela concorrência;
+
+p) Assegurar o acesso aos dados de consumo dos clientes, a disponibilização, para uso facultativo, de um formato harmonizado, facilmente compreensível, a nível nacional para os dados de consumo e o rápido acesso, para todos os clientes, aos dados a que se refere a alínea h) do anexo I;
+
+q) Monitorizar a aplicação de regras relativas às atribuições e responsabilidades dos operadores das redes de transporte, dos operadores das redes de distribuição, dos comercializadores, dos clientes e de outros intervenientes no mercado, ao abrigo do Regulamento (CE) n.º 714/2009.
+
+r) Monitorizar o investimento em capacidade de geração, tendo em atenção a segurança do fornecimento;
+
+s) Supervisionar a cooperação técnica entre gestores de redes de transporte comunitários e de países terceiros;
+
+t) Monitorizar a aplicação das medidas de salvaguarda a que se refere o artigo 42.º; e
+
+u) Contribuir para a compatibilidade do processo de intercâmbio de dados para os principais processos de mercado a nível regional.
+
+2. Sempre que tal esteja previsto na legislação de um Estado-Membro, as obrigações de monitorização referidas no n.º 1 podem ser cumpridas por outras autoridades distintas da entidade reguladora. Nesse caso, as informações resultantes dessa monitorização devem ser disponibilizadas à entidade reguladora com a maior brevidade.
+
+Sem prejuízo da sua independência e da respectiva competência e de acordo com o princípio «legislar melhor», a entidade reguladora deve consultar, sempre que adequado, os operadores da rede de transporte e estabelecer, sempre que adequado, uma estreita cooperação com outras autoridades nacionais relevantes ao exercer as obrigações referidas no n.º 1.
+
+Quaisquer autorizações dadas por uma entidade reguladora ou pela Agência ao abrigo da presente directiva não prejudicam o uso devidamente justificado que a entidade reguladora possa vir a fazer das duas competências ao abrigo do presente artigo nem as sanções que possam vir a ser impostas por outras autoridades competentes ou pela Comissão.
+
+3. Para além das obrigações que lhe são impostas ao abrigo do n.º 1, se o operador de rede independente for designado nos termos do artigo 13.º, a entidade reguladora deve:
+
+a) Monitorizar o cumprimento das obrigações que incumbem ao proprietário e ao operador independente da rede de transporte por força do presente artigo, aplicando sanções em caso de incumprimento, nos termos da alínea d) do n.º 4;
+
+b) Monitorizar as relações e comunicações entre o operador independente e o proprietário da rede de transporte, a fim de assegurar o cumprimento pelo operador independente das suas obrigações, e, em especial, aprovar contratos e agir como autoridade de resolução de litígios entre o operador independente e o proprietário da rede de transporte no que respeita a queixas apresentadas por qualquer das partes ao abrigo do n.º 11;
+
+c) Sem prejuízo do procedimento previsto na alínea c) do n.º 2 do artigo 13.º, em relação ao primeiro plano decenal de desenvolvimento da rede, aprovar o plano de investimentos e o plano plurianual de desenvolvimento da rede, apresentados anualmente pelo operador da rede independente;
+
+d) Assegurar que as tarifas de acesso à rede cobradas pelo operador de rede independente incluam uma remuneração ao proprietário ou proprietários da rede que proporcione uma remuneração adequada dos activos da rede e de quaisquer novos investimentos nela efectuados, desde que tenham sido efectuados de forma economicamente eficiente;
+
+e) Ter competências para levar a efeito inspecções, incluindo inspecções não anunciadas, nas instalações do proprietário da rede de transporte e do operador independente; e
+
+f) Monitorizar a utilização das taxas associadas ao congestionamento cobradas pelo operador independente, nos termos do n.º 6 do artigo 16.º do Regulamento (CE) n.º 714/2009.
+
+4. Os Estados-Membros devem assegurar que as entidades reguladoras sejam dotadas de competências que lhes permitam exercer de modo eficiente e rápido as obrigações a que se referem os n.^os^ 1, 3 e 6. Para o efeito, a entidade reguladora deve ter as seguintes competências mínimas:
+
+a) Emitir decisões vinculativas sobre as empresas de electricidade;
+
+b) Levar a cabo inquéritos sobre o funcionamento dos mercados da electricidade e decidir e impor quaisquer medidas necessárias e proporcionadas para fomentar uma concorrência efectiva e assegurar o correcto funcionamento do mercado. Sempre que adequado, a entidade reguladora deve ter também competências para cooperar com a autoridade nacional da concorrência e os reguladores do mercado financeiro ou com a Comissão na condução de inquéritos relacionados com o direito da concorrência;
+
+c) Exigir das empresas de electricidade informações relevantes para o cumprimento das suas funções, incluindo as justificações para a recusa do acesso a terceiros, e todas as informações sobre as medidas necessárias para reforçar a rede;
+
+d) Impor sanções efectivas, proporcionadas e dissuasivas às empresas de electricidade que não cumpram as obrigações que lhes incumbem por força da presente directiva ou de quaisquer decisões juridicamente vinculativas relevantes da entidade reguladora ou da Agência, ou propor a um tribunal que imponha essas sanções. Isto abrange competências para aplicar ou propor a aplicação de sanções até 10 % do volume de negócios anual do operador da rede de transporte ou até 10 % do volume de negócios anual da empresa verticalmente integrada ao operador da rede de transporte ou à empresa verticalmente integrada, consoante o caso, por incumprimento das suas obrigações ao abrigo da presente directiva; e
+
+e) Ter o direito de conduzir inquéritos e as competências de instrução necessárias para a resolução de litígios ao abrigo dos n.^os^ 11 e 12.
+
+5. Para além das obrigações e competências que lhe são impostas e conferidas ao abrigo dos n.^os^ 1 e 4, se o operador de rede de transporte for designado nos termos do capítulo V, devem ser atribuídas à entidade reguladora pelo menos as seguintes obrigações e competências:
+
+a) Impor sanções nos termos da alínea d) do n.º 4 por comportamento discriminatório a favor da empresa verticalmente integrada;
+
+b) Monitorizar as comunicações entre o operador da rede de transporte e a empresa verticalmente integrada a fim de assegurar o cumprimento das obrigações do operador da rede de transporte;
+
+c) Agir como autoridade de resolução de litígios entre a empresa verticalmente integrada e o operador da rede de transporte no que respeita a queixas apresentadas ao abrigo do n.º 11;
+
+d) Monitorizar as relações comerciais e financeiras, incluindo os empréstimos, entre a empresa verticalmente integrada e o operador da rede de transporte;
+
+e) Aprovar quaisquer acordos comerciais e financeiros entre a empresa verticalmente integrada e o operador da rede de transporte na condição de satisfazerem as condições de mercado;
+
+f) Exigir justificações da empresa verticalmente integrada quando notificada pelo responsável pela conformidade nos termos do n.º 4 do artigo 21.º. Essas justificações devem incluir, em particular, provas de que não se verificou qualquer comportamento discriminatório a favor da empresa verticalmente integrada;
+
+g) Efectuar inspecções, incluindo inspecções não anunciadas, nas instalações da empresa verticalmente integrada e do operador da rede de transporte; e
+
+h) Atribuir todas as funções, ou funções específicas, do operador da rede de transporte a um operador de rede de transporte independente nos termos do artigo 13.º em caso de incumprimento persistente por parte do operador da rede de transporte das obrigações que lhe incumbem por força da presente directiva, em especial em caso de comportamento discriminatório persistente a favor da empresa verticalmente integrada.
+
+6. As entidades reguladoras são responsáveis por fixar ou aprovar, com a antecedência devida em relação à sua entrada em vigor, pelo menos as metodologias a utilizar para calcular ou estabelecer os termos e condições de:
+
+a) Ligação e acesso às redes nacionais, incluindo as tarifas de transporte e distribuição ou os respectivos métodos. Essas tarifas ou métodos devem permitir que sejam realizados os investimentos necessários de molde a garantir a viabilidade das redes;
+
+b) Prestação de serviços de compensação, que devem realizar-se da forma mais económica possível e proporcionar incentivos adequados aos utilizadores da rede, de molde a garantir um equilíbrio entre o seu contributo e o seu consumo. Os serviços de compensação devem ser equitativos, não discriminatórios e basear-se em critérios objectivos; e
+
+c) Acesso a infra-estruturas transfronteiriças, incluindo os procedimentos de atribuição de capacidade e gestão dos congestionamentos.
+
+7. Os métodos e os termos ou condições a que se refere o n.º 6 devem ser publicados.
+
+8. Aquando da fixação ou aprovação das tarifas ou metodologias e dos serviços de compensação, as entidades reguladoras devem assegurar que os operadores das redes de transporte e distribuição recebam o incentivo adequado, quer a curto quer a longo prazo, para aumentar a sua eficiência, promover a integração do mercado e a segurança do fornecimento e apoiar as actividades de investigação conexas.
+
+9. As entidades reguladoras controlam a gestão dos congestionamentos nas redes nacionais de electricidade incluindo as interligações e a aplicação das regras de gestão dos congestionamentos. Para o efeito, os operadores das redes de transporte ou os gestores de mercado submetem as suas normas de gestão de congestionamentos, incluindo a atribuição de capacidade, à aprovação das entidades reguladoras nacionais. Estas podem pedir alterações dessas normas.
+
+10. As entidades reguladoras devem dispor de competências para obrigar, se necessário, os operadores das redes de transporte e distribuição a alterarem os termos e condições, incluindo as tarifas ou metodologias a que se refere o presente artigo, a fim de garantir que sejam proporcionadas e aplicadas de forma não discriminatória. Em caso de atraso na fixação das tarifas de transporte e distribuição, as entidades reguladoras têm competência para fixar ou aprovar tarifas ou metodologias provisórias de transporte e distribuição e decidir das medidas compensatórias adequadas no caso de as tarifas definitivas de transporte e distribuição se desviarem dessas tarifas ou metodologias provisórias.
+
+11. Qualquer interessado que tenha uma queixa contra um operador de rede de transporte ou distribuição relacionada com as obrigações desse operador no quadro da presente directiva pode apresentá-la à entidade reguladora que, agindo na qualidade de autoridade competente para a resolução de litígios, deve proferir uma decisão no prazo de dois meses após a recepção da queixa. Este prazo pode ser prorrogado por mais dois meses se a entidade reguladora necessitar de informações complementares. Este prazo pode ainda ser prorrogado, com o acordo do demandante. A decisão da entidade reguladora produz efeitos vinculativos salvo se for, ou até ser, revogada por decisão tomada após a interposição de recurso.
+
+12. Qualquer interessado afectado e que tenha o direito de apresentar queixa de uma decisão sobre metodologias tomada ao abrigo do presente artigo ou, nos casos em que a entidade reguladora tenha o dever de proceder a consultas, sobre as tarifas ou metodologias propostas, pode apresentar recurso, no prazo de dois meses ou em prazo eventualmente inferior imposto pelos Estados-Membros, a contar da publicação dessa decisão ou proposta de decisão. A queixa não tem efeito suspensivo.
+
+13. Os Estados-Membros devem criar mecanismos adequados e eficazes de regulação, supervisão e transparência que permitam evitar abusos de posição dominante, especialmente em detrimento dos consumidores, bem como comportamentos predatórios. Esses mecanismos devem ter em conta o disposto no Tratado, nomeadamente no artigo 82.º.
+
+14. Em caso de desrespeito das normas de confidencialidade impostas pela presente directiva, os Estados-Membros devem garantir a aplicação de medidas adequadas, incluindo acções administrativas ou processos penais em conformidade com a legislação nacional, contra as pessoas singulares ou colectivas responsáveis.
+
+15. As queixas a que se referem os n.^os^ 11 e 12 não prejudicam o exercício dos direitos de recurso previstos no direito comunitário ou no direito nacional.
+
+16. As decisões tomadas pelas entidades reguladoras devem ser plenamente fundamentadas de forma a permitir a fiscalização judicial. Essas decisões devem ser disponibilizadas ao público, garantindo, ao mesmo tempo, a confidencialidade das informações comercialmente sensíveis.
+
+17. Os Estados-Membros devem garantir a existência de mecanismos adequados ao nível nacional que confiram a uma parte afectada por uma decisão de uma entidade reguladora nacional o direito de recorrer para um órgão independente das partes envolvidas e de qualquer governo.
