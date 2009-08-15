@@ -13,3 +13,5 @@
 6 - Um ano após a entrada em vigor do presente diploma os aterros destinados a resíduos perigosos têm de observar os critérios de admissão e procedimentos de aceitação estabelecidos neste diploma.
 
 7 - Três anos após a publicação deste diploma só podem ser depositados em aterro os resíduos perigosos que tenham sido objecto de tratamento.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

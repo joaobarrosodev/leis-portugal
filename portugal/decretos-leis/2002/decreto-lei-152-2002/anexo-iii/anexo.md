@@ -67,3 +67,5 @@ c) Nível 3: Verificação no local - consiste em métodos de ensaio rápido com
 3.8 - Determinados tipos de resíduos poderão ser temporariamente isentos das verificações do nível 1, quando não haja alteração do processo produtivo, quando a verificação for impraticável, quando não se dispuser de processos de verificação e de critérios de admissão apropriados ou quando for aplicável uma legislação derrogatória.
 
 3.9 - Para a deposição, num determinado aterro, de um resíduo não incluído na lista de resíduos admitidos naquela classe de aterro e ou na lista de resíduos constante da licença, o operador deverá apresentar um pedido à autoridade competente, a qual poderá conceder uma autorização, a título excepcional, mediante processo de admissão estabelecido pela mesma.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

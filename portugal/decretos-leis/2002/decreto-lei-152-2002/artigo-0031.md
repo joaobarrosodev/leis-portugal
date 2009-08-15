@@ -7,3 +7,5 @@
 3 - Os relatórios referidos na alínea d) do artigo 18.º deverão ser enviados ao Instituto dos Resíduos, nos casos em que a autoridade competente seja uma entidade distinta, no prazo de 15 dias após a sua recepção.
 
 4 - As informações relativas às licenças concedidas e relatórios de exploração devem ser disponibilizados às autoridades estatísticas nacionais e comunitárias que os solicitem.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

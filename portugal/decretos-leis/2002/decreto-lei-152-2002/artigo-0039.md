@@ -13,3 +13,5 @@ c) Solicitar à requerente todos os esclarecimentos e informações que consider
 3 - A fase de instrução preliminar termina com uma decisão do presidente do Instituto dos Resíduos, a qual pode ser de admissibilidade, caso em que o procedimento de autorização prossegue nos termos do artigo seguinte, ou de não admissibilidade com fundamento em ilegitimidade do requerente ou na inobservância de qualquer dos requisitos exigíveis, designadamente a não conformidade com o plano nacional e os planos sectoriais de gestão de resíduos.
 
 4 - Para os aterros a que se refere o artigo 11.º do presente diploma, o procedimento para a concessão de licença ambiental só pode iniciar-se com a decisão de admissibilidade prevista no número anterior.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

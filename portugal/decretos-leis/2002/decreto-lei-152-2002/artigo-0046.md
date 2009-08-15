@@ -25,3 +25,5 @@ g) Publicação pela autoridade administrativa, a expensas do infractor, da deci
 5 - Sem prejuízo do disposto nos números anteriores, o infractor pode, ainda, ser obrigado à eliminação das causas da infracção e à reposição da situação anterior.
 
 6 - Sempre que o dever de reposição da situação anterior não seja voluntariamente cumprido, os serviços competentes do Ministério do Ambiente e do Ordenamento do Território actuarão directamente por conta do infractor, sendo as despesas inerentes cobradas coercivamente, através do processo previsto para as execuções fiscais.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

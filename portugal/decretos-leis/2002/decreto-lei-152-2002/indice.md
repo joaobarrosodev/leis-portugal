@@ -4,7 +4,11 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 #### Secção I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -22,11 +26,15 @@
 
 #### Secção II — Requisitos exigíveis às entidades promotoras
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 [Artigo 8.º — Requisitos relativos às entidades promotoras](artigo-0008.md)
 
 [Artigo 9.º — Agrupamentos de empresas](artigo-0009.md)
 
 #### Secção III — Licença de instalação
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 10.º — Pedido de licença](artigo-0010.md)
 
@@ -41,6 +49,8 @@
 [Artigo 15.º — Fiscalização da obra](artigo-0015.md)
 
 #### Secção IV — Licença de exploração
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 16.º — Condições prévias](artigo-0016.md)
 
@@ -58,11 +68,15 @@
 
 #### Secção V — Controlo dos resíduos recebidos nos aterros
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 [Artigo 23.º — Admissão de resíduos](artigo-0023.md)
 
 [Artigo 24.º — Recepção excepcional de resíduos](artigo-0024.md)
 
 #### Secção VI — Exploração, encerramento e pós-encerramento
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 25.º — Controlo e acompanhamento da exploração](artigo-0025.md)
 
@@ -70,9 +84,13 @@
 
 #### Secção VII — Obrigações dos operadores
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 [Artigo 27.º — Obrigações](artigo-0027.md)
 
 #### Secção VIII — Vicissitudes da licença
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 28.º — Alteração da licença](artigo-0028.md)
 
@@ -84,7 +102,11 @@
 
 ### Capítulo II — Disposições especiais
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 #### Secção I — Aterros para resíduos inertes
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 32.º — Resíduos admissíveis](artigo-0032.md)
 
@@ -93,6 +115,8 @@
 [Artigo 34.º — Autoridade competente](artigo-0034.md)
 
 #### Secção II — Aterros para resíduos não perigosos
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 35.º — Resíduos admissíveis](artigo-0035.md)
 
@@ -108,6 +132,8 @@
 
 #### Secção III — Aterros para resíduos perigosos
 
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
+
 [Artigo 41.º — Resíduos admissíveis](artigo-0041.md)
 
 [Artigo 42.º — Requisitos técnicos](artigo-0042.md)
@@ -115,6 +141,8 @@
 [Artigo 43.º — Autoridade competente](artigo-0043.md)
 
 ### Capítulo III — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 44.º — Fiscalização](artigo-0044.md)
 
@@ -127,6 +155,8 @@
 [Artigo 48.º — Produto das coimas](artigo-0048.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Artigo 49.º — Taxas](artigo-0049.md)
 
@@ -151,6 +181,8 @@
 [Anexo III — Critérios e processos de admissão de resíduos](anexo-iii/anexo.md)
 
 ## Anexo IV — Processos de acompanhamento e controlo nas fases de exploração e após encerramento
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
 
 [Parte I — Processos de controlo na fase de exploração para todas as classes de aterros](anexo-iv/parte-i.md)
 

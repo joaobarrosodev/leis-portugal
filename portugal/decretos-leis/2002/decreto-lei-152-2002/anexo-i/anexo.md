@@ -119,3 +119,5 @@ e) Plantas, alçados e cortes de todas as obras a levar a efeito;
 f) Pormenores da estratigrafia de impermeabilização e cobertura final do aterro;
 
 g) Pormenores, mapas de acabamentos e mapas de vãos de obras de construção civil a levar a efeito.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

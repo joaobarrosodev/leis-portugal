@@ -17,3 +17,5 @@ f) A violação das obrigações previstas no artigo 27.º;
 g) A deposição em aterros de resíduos não admitidos nos termos dos artigos 32.º, 35.º e 41.º
 
 2 - A tentativa e a negligência são sempre puníveis.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

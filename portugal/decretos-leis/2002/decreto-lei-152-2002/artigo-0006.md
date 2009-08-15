@@ -15,3 +15,5 @@ e) Quaisquer outros tipos de resíduos que não satisfaçam os critérios de adm
 2 - É proibida a diluição ou mistura de resíduos que tenha por único objectivo torná-los conformes com os critérios de admissão.
 
 3 - A restrição prevista na alínea d) do n.º 1 aplica-se a partir de 1 de Janeiro de 2003.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

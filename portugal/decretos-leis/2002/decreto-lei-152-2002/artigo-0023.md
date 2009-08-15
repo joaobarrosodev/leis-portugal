@@ -17,3 +17,5 @@ f) Em caso de não admissão de resíduos em determinado aterro, o operador noti
 2 - O operador deve manter um registo das quantidades e características dos resíduos depositados, com indicação da origem, data de entrega, produtor, detentor ou responsável pela recolha e, no caso de resíduos perigosos, a indicação exacta do local de deposição no aterro, sendo estas informações colocadas ao dispor das autoridades nacionais competentes e das autoridades estatísticas comunitárias que as solicitem para fins estatísticos.
 
 3 - No caso de aterros para resíduos urbanos, o operador fica dispensado da obrigação de registo a que se refere o número anterior.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

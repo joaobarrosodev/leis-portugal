@@ -15,3 +15,5 @@ c) Por decisão fundamentada da autoridade competente.
 4 - Com o encerramento definitivo de um aterro, o respectivo operador fica responsável pela sua conservação, acompanhamento e controlo na fase de manutenção pós-encerramento durante o tempo que for exigido na licença e de acordo com o disposto na parte II do anexo IV, salvo se for estabelecido outro prazo, pela autoridade competente, por motivos fundamentados.
 
 5 - A entidade licenciada deve notificar a autoridade competente de quaisquer efeitos negativos significativos sobre o ambiente revelados no decurso das operações de controlo e cumprir a decisão da autoridade competente sobre a natureza das medidas correctoras, bem como do respectivo programa de execução e as medidas que resultem da decisão da autoridade competente.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

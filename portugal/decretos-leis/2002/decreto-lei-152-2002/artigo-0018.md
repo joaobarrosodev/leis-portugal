@@ -17,3 +17,5 @@ d) A obrigação de apresentação periódica de relatórios à autoridade compe
 4 - A interrupção de funcionamento da exploração do aterro por um período igual ou superior a seis meses faz caducar a respectiva licença, podendo ser solicitada a sua renovação.
 
 5 - A renovação da licença de exploração a que se refere o número anterior depende de nova avaliação face à legislação em vigor à data da sua realização.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

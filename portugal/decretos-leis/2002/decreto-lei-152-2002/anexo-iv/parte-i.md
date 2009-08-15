@@ -161,3 +161,5 @@ Os registos deverão ser conservados até ao fim da fase de acompanhamento e con
 7.3.1 - Tipos de resíduos abrangidos pela licença de exploração do aterro;
 
 7.3.2 - Tarifas aplicáveis à deposição dos vários tipos de resíduos.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

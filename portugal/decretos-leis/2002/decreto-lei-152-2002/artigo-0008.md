@@ -29,3 +29,5 @@ h) Disponham de contabilidade actualizada e regularmente organizada de acordo co
 3 - Sempre que o requerimento seja apresentado por um agrupamento de empresas, os requisitos referidos no número anterior aplicar-se-ão a cada entidade individualmente considerada, com excepção dos previstos nas alíneas f) e g), em que prevalecerá a soma do valor do capital social e dos capitais próprios de todas as entidades envolvidas.
 
 4 - Do pedido de licença apresentado por agrupamento de empresas deve constar a modalidade jurídica da associação que adoptarão, caso venham a ser licenciadas.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

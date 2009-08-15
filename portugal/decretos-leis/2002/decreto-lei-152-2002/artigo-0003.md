@@ -13,3 +13,5 @@ c) A deposição de lamas de dragagem não perigosas nas margens de pequenos cur
 d) A deposição de solos e rochas não contendo substâncias perigosas ou de resíduos inertes resultantes da prospecção e exploração de depósitos e massas minerais ou de actividades destinadas à transformação de produtos dela resultantes.
 
 3 - As normas do presente diploma não se aplicam à deposição de resíduos não perigosos, resultantes da prospecção ou exploração de depósitos e massas minerais ou de actividades destinadas à transformação de produtos dela resultantes, desde que reguladas por legislação específica.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

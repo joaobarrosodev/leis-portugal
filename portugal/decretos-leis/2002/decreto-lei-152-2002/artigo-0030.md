@@ -5,3 +5,5 @@
 2 - Mantendo-se a situação de incumprimento findo o prazo estabelecido no número anterior, a autoridade competente pode determinar a revogação da licença.
 
 3 - Nos casos em que a situação referida no n.º 1 do presente artigo seja verificada por uma entidade fiscalizadora distinta da autoridade competente, aquela informa do facto a autoridade competente para os efeitos previstos nos números anteriores.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

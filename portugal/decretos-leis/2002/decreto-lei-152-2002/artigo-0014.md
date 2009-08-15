@@ -11,3 +11,5 @@
 5 - O procedimento de apreciação técnica deve estar concluído no prazo de 60 dias a contar da data de apresentação do projecto completo e de 90 dias no casos dos aterros sujeitos a licença ambiental, sendo o requerente notificado da decisão final sobre a licença de instalação.
 
 6 - Da decisão final, relativa à licença de instalação, é dado conhecimento, pela autoridade competente, à Inspecção-Geral do Ambiente e, consoante os casos, ao Instituto dos Resíduos, à direcção regional do ambiente e do ordenamento do território competente ou às direcções regionais do Ministério da Economia e aos demais organismos consultados.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

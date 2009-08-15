@@ -21,3 +21,5 @@ d) Interromper, ainda que temporariamente, a normal prestação dos serviços de
 e) Praticar tarifas pelos serviços prestados que não sejam conformes com o tarifário em vigor.
 
 3 - A previsão da alínea b) do n.º 2 não é aplicável quando a recusa de prestação do serviço tenha por fundamento o incumprimento por parte do utente da liquidação de débitos originados por anterior prestação de serviços.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

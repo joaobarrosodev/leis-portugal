@@ -11,3 +11,5 @@
 5 - A prestação de declarações falsas ou susceptíveis de induzir em erro as entidades envolvidas no procedimento, em qualquer fase processual, pode implicar o imediato indeferimento do pedido, independentemente de outras sanções, aplicáveis nos termos da lei.
 
 6 - O presente artigo é aplicável sem prejuízo do disposto no regime jurídico do direito de participação procedimental e de acção popular.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

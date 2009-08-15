@@ -69,3 +69,5 @@ Os resultados dos controlos efectuados deverão ser informatizados e enviados à
 10.10.7 - Caso o operador não leve a cabo as medidas atrás discriminadas, a autoridade competente realizará os estudos, a manutenção da instalação, os controlos, as medidas correctivas e a reposição das condições ambientais anteriores ao incidente;
 
 10.10.8 - As operações supracitadas deverão ser custeadas pelo operador.
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15

@@ -101,3 +101,5 @@ Tabela n.º 1
 Requisitos mínimos a que os aterros, em função da correspondente categoria, devem obedecer
 
 (ver tabela no documento original)
+
+> Revogado pelo/a Artigo 59.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
