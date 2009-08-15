@@ -10,7 +10,7 @@
 
 5 - A taxa de gestão de resíduos prevista no artigo 58.º do presente decreto-lei aplica-se a partir de 1 de Janeiro de 2007.
 
-6 - O valor das taxas previstas nas alíneas b) e d) do n.º 2 do artigo 58.º é agravado anualmente em (euro) 0,50 entre 2008 e 2011, inclusive, e a partir daí actualizado nos termos do artigo 60.º
+6 - O valor das taxas previstas nas alíneas b), d) e e) do n.º 2 do artigo 58.º é agravado anualmente em (euro) 0,50 entre 2008 e 2011, inclusive, e a partir daí actualizado nos termos do artigo 60.º
 
 7 - O registo das entidades a que se refere a subalínea i) da alínea a) do artigo 48.º é realizado de forma progressiva, nos termos a definir na portaria a que se refere o n.º 2 do artigo 46.º
 
@@ -19,3 +19,5 @@
 9 - As certidões provisórias emitidas ao abrigo do despacho n.º 24571/2002 (2.ª série), de 18 de Novembro, mantêm-se válidas durante o prazo nelas fixado.
 
 10 - Até à entrada em vigor das portarias regulamentares previstas no presente decreto-lei, mantêm-se em vigor as Portarias n.os 335/97, de 16 de Maio, e 792/98, de 22 de Setembro, e demais actos complementares.
+
+> Alterado pelo/a Artigo 57.º do/a [Decreto-Lei n.º 183/2009 - Diário da República n.º 153/2009, Série I de 2009-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/183-2009-493485), em vigor a partir de 2009-08-15
