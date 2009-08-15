@@ -21,3 +21,5 @@ i) Expressiva capacidade para receber público, com integração de condições 
 ii) Prevalência de usos associados a eventos com altos níveis de prestação desportiva;
 
 iii) Incorporação de significativos e específicos recursos materiais e tecnológicos.
+
+> Revogado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 141/2009 - Diário da República n.º 114/2009, Série I de 2009-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2009-494551), em vigor a partir de 2009-08-15
