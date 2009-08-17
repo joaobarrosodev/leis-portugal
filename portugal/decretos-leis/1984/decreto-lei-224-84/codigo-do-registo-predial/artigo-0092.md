@@ -1,6 +1,6 @@
 ###### Artigo 92.º — (Provisoriedade por natureza)
 
-1 - São efectuadas provisoriamente por natureza as seguintes inscrições:
+1 - São pedidas como provisórias por natureza as seguintes inscrições:
 
 a) Das acções e procedimentos referidos no artigo 3.º;
 
@@ -20,7 +20,7 @@ h) De aquisição por venda em processo judicial, antes de passado o título de 
 
 i) De hipoteca voluntária, antes de lavrado o título constitutivo;
 
-j) De aquisição por partilha em inventário, antes de passada em julgado a sentença;
+j) De aquisição por partilha em inventário, antes de a respectiva sentença homologatória se tornar definitiva;
 
 l) De hipoteca judicial, antes de passada em julgado a sentença;
 
@@ -57,6 +57,8 @@ d) As inscrições efectuadas na pendência de recurso hierárquico ou impugnaç
 10 - As inscrições referidas na alínea c) do n.º 1 são convertidas oficiosamente na dependência do registo definitivo da constituição da propriedade horizontal.
 
 11 - As inscrições referidas nas alíneas a) e j) a n) do n.º 1 não estão sujeitas a qualquer prazo de caducidade.
+
+> Alterado pelo/a Artigo 80.º do/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2010-07-18
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 

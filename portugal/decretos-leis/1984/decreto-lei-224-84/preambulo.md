@@ -38,6 +38,10 @@ Assim:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
 
+> Alterado pelo/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
+
+> Alterado pelo/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2010-07-18
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22
 
 > Alterado pelo/a [Declaração de Rectificação n.º 47/2008 - Diário da República n.º 163/2008, Série I de 2008-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/47-2008-453573), em vigor a partir de 2008-07-21

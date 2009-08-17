@@ -12,7 +12,9 @@
 
 6 - A falta de apresentação de título que constitua motivo de recusa nos termos da alínea b) do artigo 69.º pode ser suprida, com observância dos números anteriores, desde que o facto sujeito a registo seja anterior à data da apresentação.
 
-7 - Se, nos termos do número anterior, o registo for recusado porque o facto é posterior à data da apresentação, deve ser efectuada nova apresentação, imediatamente após a última apresentação pessoal do dia em que foi efectuado o despacho de recusa, transferindo-se a totalidade dos emolumentos que foram pagos.
+7 - Se, nos termos do número anterior, o registo for recusado porque o facto é posterior à data da apresentação, ou se o registo for recusado porque o prédio não foi devidamente identificado no pedido, deve ser efectuada nova apresentação, imediatamente após a última apresentação pessoal do dia em que foi efectuado o despacho de recusa, transferindo-se a totalidade dos emolumentos que foram pagos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
