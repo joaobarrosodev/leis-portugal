@@ -34,6 +34,10 @@ b) Um balanço reportado a uma data que não anteceda o 1.º dia do 3.º mês an
 
 3 - O projecto ou um anexo a este indicará os critérios de avaliação adoptados, bem como as bases de relação de troca referida na alínea e) do n.º 1.
 
+4 - O projecto de fusão pode ser elaborado através de modelo electrónico disponível em página na Internet que permita a entrega de todos os documentos necessários e a promoção imediata do registo do projecto, nos termos a definir por portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
+
 > Alterado pelo/a Artigo 27.º do/a [Lei n.º 19/2009 - Diário da República n.º 91/2009, Série I de 2009-05-12](https://diariodarepublica.pt/dr/detalhe/lei/19-2009-608246), em vigor a partir de 2009-06-11
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 28-A/2006 - Diário da República n.º 102/2006, 1º Suplemento, Série I-A de 2006-05-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/28-a-2006-663705), em vigor a partir de 2006-06-30

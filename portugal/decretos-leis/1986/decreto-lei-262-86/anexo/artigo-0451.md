@@ -18,7 +18,11 @@ e) Um parecer em que se indique se o relatório de gestão é ou não concordant
 
 f) Data e assinatura do revisor oficial de contas.
 
-4 - (Revogado.)
+4 - No caso de sociedades que sejam emitentes de valores mobiliários admitidos à negociação em mercado regulamentado, o revisor deve atestar se o relatório sobre a estrutura e as práticas de governo societário divulgado inclui os elementos referidos no artigo 245.º-A do Código dos Valores Mobiliários que lhe sejam exigíveis.
+
+5 - O âmbito do parecer a que se refere a alínea e) do n.º 3 deve igualmente incluir as matérias referidas nas alíneas c), d), f), h), i) e m) do n.º 1 do artigo 245.º-A do Código dos Valores Mobiliários, no caso dos emitentes abrangidos pelas disposições em causa.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17, produz efeitos a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30
 

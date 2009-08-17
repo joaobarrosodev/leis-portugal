@@ -1,6 +1,6 @@
 ###### Artigo 441.º — Competência do conselho geral e de supervisão
 
-Compete ao conselho geral e de supervisão:
+1 - Compete ao conselho geral e de supervisão:
 
 a) Nomear e destituir os administradores, se tal competência não for atribuída nos estatutos à assembleia geral;
 
@@ -39,5 +39,9 @@ r) Conceder ou negar o consentimento à transmissão de acções, quando este fo
 s) Convocar a assembleia geral, quando entenda conveniente;
 
 t) Exercer as demais funções que lhe sejam atribuídas por lei ou pelo contrato de sociedade.
+
+2 - É aplicável ao conselho geral e de supervisão, com as devidas adaptações, o disposto nos n.os 5 e 6 do artigo 420.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17, produz efeitos a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76-A/2006 - Diário da República n.º 63/2006, 1º Suplemento, Série I-A de 2006-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-a-2006-620286), em vigor a partir de 2006-06-30

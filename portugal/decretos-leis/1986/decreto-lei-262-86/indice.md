@@ -180,6 +180,8 @@
 
 [Artigo 66.º — Relatório de gestão](anexo/artigo-0066.md)
 
+[Artigo 66.º-A — Anexo às contas](anexo/artigo-0066-a.md)
+
 [Artigo 67.º — (Falta de apresentação das contas e de deliberação sobre elas)](anexo/artigo-0067.md)
 
 [Artigo 68.º — (Recusa de aprovação das contas)](anexo/artigo-0068.md)
@@ -304,7 +306,7 @@
 
 [Artigo 115.º — (Efectivação de responsabilidade no caso de extinção da sociedade)](anexo/artigo-0115.md)
 
-[Artigo 116.º — (Incorporação de sociedade totalmente pertencente a outra)](anexo/artigo-0116.md)
+[Artigo 116.º — Incorporação de sociedade detida pelo menos a 90 % por outra](anexo/artigo-0116.md)
 
 [Artigo 117.º — (Nulidade da fusão)](anexo/artigo-0117.md)
 
@@ -1399,6 +1401,8 @@
 [Artigo 508.º-D — Fiscalização das contas consolidadas](anexo/artigo-0508-d.md)
 
 [Artigo 508.º-E — Prestação de contas consolidadas](anexo/artigo-0508-e.md)
+
+[Artigo 508.º-F — Anexo às contas consolidadas](anexo/artigo-0508-f.md)
 
 ## Título VII — Disposições penais e de mera ordenação social
 
