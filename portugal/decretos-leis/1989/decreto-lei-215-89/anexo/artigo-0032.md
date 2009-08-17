@@ -10,6 +10,10 @@
 
 5 - A dedução a que se refere o número anterior é feita nos termos da alínea d) do n.º 2 do artigo 83.º do Código do IRC, na liquidação do IRC respeitante ao exercício em que foram realizados os investimentos ou, quando o não possa ser integralmente, a importância ainda não deduzida poderá sê-lo, nas mesmas condições, na liquidação dos cinco exercícios seguintes.
 
+6 - O disposto nos n.os 1 a 3 é igualmente aplicável a sociedades cuja sede ou direcção efectiva esteja situada em território português, constituídas segundo o direito de outro Estado membro da União Europeia, que tenham por único objecto contratual a gestão de participações sociais de outras sociedades, desde que preencham os demais requisitos a que se encontram sujeitas as sociedades regidas pelo Decreto-Lei n.º 495/88, de 30 de Dezembro.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
 > Revogado pelo/a Artigo 38.º do/a [Lei n.º 32-B/2002 - Diário da República n.º 301/2002, Suplemento n.º 2, Série I-A de 2002-12-30](https://diariodarepublica.pt/dr/detalhe/lei/32-b-2002-306907), em vigor a partir de 2003-01-01

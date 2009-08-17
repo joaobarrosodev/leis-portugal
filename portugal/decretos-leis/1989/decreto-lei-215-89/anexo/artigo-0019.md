@@ -4,9 +4,9 @@
 
 2 - Para efeitos do disposto no número anterior, consideram-se:
 
-a) «Jovens» os trabalhadores com idade superior a 16 e inferior a 30 anos, aferida na data da celebração do contrato de trabalho, com excepção dos jovens com menos de 23 anos, que não tenham concluído o ensino secundário, e que não estejam a frequentar uma oferta de educação-formação que permita elevar o nível de escolaridade ou qualificação profissional para assegurar a conclusão desse nível de ensino;
+a) 'Jovens' os trabalhadores com idade superior a 16 e inferior a 35 anos, inclusive, aferida na data da celebração do contrato de trabalho, com excepção dos jovens com menos de 23 anos, que não tenham concluído o ensino secundário, e que não estejam a frequentar uma oferta de educação-formação que permita elevar o nível de escolaridade ou qualificação profissional para assegurar a conclusão desse nível de ensino;
 
-b) «Desempregados de longa duração» os trabalhadores disponíveis para o trabalho, nos termos do Decreto-Lei n.º 220/2006, de 3 de Novembro, que se encontrem desempregados e inscritos nos centros de emprego há mais de 12 meses, sem prejuízo de terem sido celebrados, durante esse período, contratos a termo por período inferior a 6 meses, cuja duração conjunta não ultrapasse os 12 meses;
+b) 'Desempregados de longa duração' os trabalhadores disponíveis para o trabalho, nos termos do Decreto-Lei n.º 220/2006, de 3 de Novembro, que se encontrem desempregados e inscritos nos centros de emprego há mais de 9 meses, sem prejuízo de terem sido celebrados, durante esse período, contratos a termo por período inferior a 6 meses, cuja duração conjunta não ultrapasse os 12 meses;
 
 c) «Encargos» os montantes suportados pela entidade empregadora com o trabalhador, a título da remuneração fixa e das contribuições para a segurança social a cargo da mesma entidade;
 
@@ -19,6 +19,8 @@ d) «Criação líquida de postos de trabalho» a diferença positiva, num dado 
 5 - A majoração referida no n.º 1 aplica-se durante um período de cinco anos a contar do início da vigência do contrato de trabalho, não sendo cumulável, quer com outros benefícios fiscais da mesma natureza, quer com outros incentivos de apoio ao emprego previstos noutros diplomas, quando aplicáveis ao mesmo trabalhador ou posto de trabalho.
 
 6 - O regime previsto no n.º 1 só pode ser concedido uma vez em relação ao mesmo trabalhador, qualquer que seja a entidade patronal.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
