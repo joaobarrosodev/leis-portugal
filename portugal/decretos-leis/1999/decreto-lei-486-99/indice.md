@@ -732,7 +732,7 @@
 
 [Artigo 245.º — Relatório e contas anuais](anexo/artigo-0245.md)
 
-[Artigo 245.º-A — Informação anual sobre governo das sociedades](anexo/artigo-0245-a.md)
+[Artigo 245.º-A — Relatório anual sobre governo das sociedades](anexo/artigo-0245-a.md)
 
 [Artigo 246.º — Informação semestral](anexo/artigo-0246.md)
 
