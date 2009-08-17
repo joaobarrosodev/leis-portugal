@@ -16,7 +16,7 @@
 
 2.5.1 - Pelo depósito do projecto de fusão ou cisão - (euro) 80;
 
-2.5.2 - Pela inscrição da fusão ou cisão - (euro) 170;
+2.5.2 - Pela inscrição da fusão ou da cisão - (euro) 150;
 
 2.6 - Dissolução - (euro) 200;
 
@@ -121,6 +121,8 @@ Pela decisão do procedimento, incluindo o registo - (euro) 250.
 24 - Para fazer face ao encargo com a gestão dos sistemas informáticos necessários à sua disponibilização, constitui receita do Instituto das Tecnologias de Informação na Justiça (ITIJ) o montante de (euro) 5, a deduzir, por cada acto de registo requerido por via electrónica, aos emolumentos previstos neste artigo.
 
 25 - O emolumento pago pela assinatura do serviço previsto no n.º 5 do artigo 75.º do Código do Registo Comercial constitui receita da DGRN.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 33.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 

@@ -12,6 +12,8 @@ d) Averbamentos de actualização dos registos por efeito da redenominação aut
 
 e) Averbamentos do acto declarativo de utilidade pública, nos casos de expropriação de bens destinados a integrar o domínio público do Estado, quando requeridos por entidades públicas.
 
+f) Os registos de actualização ou de transmissão de direitos efectuados na sequência de uma operação de fusão ou cisão.
+
 2 - São ainda gratuitos os seguintes actos:
 
 a) Rectificação de actos de registo ou documentos, resultante de erro ou inexactidão proveniente de deficiência dos títulos emitidos pelos serviços dos registos e do notariado;
@@ -21,6 +23,8 @@ b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de
 c) Certidões, fotocópias e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
 
 d) A recusa de actos de registo quando o facto já se encontrar registado.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
