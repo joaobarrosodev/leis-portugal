@@ -10,7 +10,13 @@ b) Na conservatória do registo comercial, se houver quaisquer factos relativos 
 
 c) Na entidade encarregada de outro registo público a que o devedor esteja eventualmente sujeito.
 
-3 - A secretaria:
+3 - Sem prejuízo do disposto no n.º 5 do artigo 43.º do Código de Registo Predial, a declaração de insolvência é ainda inscrita no registo predial, relativamente aos bens que integrem a massa insolvente, com base em certidão judicial da declaração de insolvência transitada em julgado, se o serviço de registo não conseguir aceder à informação necessária por meios electrónicos, e em declaração do administrador da insolvência que identifique os bens.
+
+4 - O registo previsto no número anterior, quando efectuado provisoriamente por natureza, é feito com base nas informações incluídas na página informática do tribunal, nos termos da alínea b) do n.º 6, e na declaração do administrador da insolvência que identifique os bens.
+
+5 - Se no registo existir sobre os bens que integram a massa insolvente qualquer inscrição de aquisição ou reconhecimento do direito de propriedade ou de mera posse a favor de pessoa diversa do insolvente, deve o administrador da insolvência juntar ao processo certidão das respectivas inscrições.
+
+6 - A secretaria:
 
 a) Regista oficiosamente a declaração de insolvência e a nomeação do administrador da insolvência no registo informático de execuções estabelecido pelo Código de Processo Civil;
 
@@ -18,10 +24,12 @@ b) Promove a inclusão dessas informações, e ainda do prazo concedido para as 
 
 c) Comunica a declaração de insolvência ao Banco de Portugal para que este proceda à sua inscrição na central de riscos de crédito.
 
-4 - Dos registos da nomeação do administrador da insolvência deve constar o seu domicílio profissional.
+7 - Dos registos da nomeação do administrador da insolvência deve constar o seu domicílio profissional.
 
-5 - Todas as diligências destinadas à publicidade e registo da sentença devem ser realizadas no prazo de cinco dias.
+8 - Todas as diligências destinadas à publicidade e registo da sentença devem ser realizadas no prazo de cinco dias.
 
-6 - O juiz pode, oficiosamente ou a requerimento de algum interessado, determinar as formas de publicidade adicional que considere indicadas.
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492)
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 282/2007 - Diário da República n.º 151/2007, Série I de 2007-08-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/282-2007-637385), em vigor a partir de 2007-08-08

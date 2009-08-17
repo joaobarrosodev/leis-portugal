@@ -14,6 +14,6 @@ d) Determinar a perda de quaisquer créditos sobre a insolvência ou sobre a mas
 
 3 - A inibição para o exercício do comércio tal como a inabilitação são oficiosamente registadas na Conservatória do Registo Civil, e bem assim, quando a pessoa afectada fosse comerciante em nome individual, na conservatória do registo comercial, com base em certidão da sentença remetida pela secretaria.
 
-> Nota: [Artigo 2.º, Lei n.º 9/2022 - Diário da República n.º 7/2022, Série I de 2022-01-11](https://diariodarepublica.pt/dr/detalhe/lei/9-2022-177455547) A presente redação da alínea b) do n.º 2, é posterior à Declaração de Inconstitucionalidade proferida pelo Acórdão do Tribunal Constitucional n.º 173/2009, de 4 de maio.
-
 > Nota: [Acórdão do Tribunal Constitucional n.º 173/2009 - Diário da República n.º 85/2009, Série I de 2009-05-04](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/173-2009-608002) Declarada, com força obrigatória geral, a inconstitucionalidade da al. b) do n.º 2 do art. 189.º do Código da Insolvência e da Recuperação de Empresas, na medida em que impõe que o juiz, na sentença que qualifique a insolvência como culposa, decrete a inabilitação do administrador da sociedade comercial declarada insolvente.
+
+> Declarada Inconstitucionalidade pelo/a [Acórdão do Tribunal Constitucional n.º 173/2009 - Diário da República n.º 85/2009, Série I de 2009-05-04](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/173-2009-608002)

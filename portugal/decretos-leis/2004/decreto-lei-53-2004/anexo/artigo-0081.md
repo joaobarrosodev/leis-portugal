@@ -10,9 +10,9 @@
 
 5 - A representação não se estende à intervenção do devedor no âmbito do próprio processo de insolvência, seus incidentes e apensos, salvo expressa disposição em contrário.
 
-6 - São ineficazes os actos realizados pelo insolvente em contravenção do disposto nos números anteriores, respondendo a massa insolvente pela restituição do que lhe tiver sido prestado apenas segundo as regras do enriquecimento sem causa, salvo se esses actos, cumulativamente:
+6 - São ineficazes os actos realizados pelo insolvente em violação do disposto nos números anteriores, respondendo a massa insolvente pela restituição do que lhe tiver sido prestado apenas segundo as regras do enriquecimento sem causa, salvo se esses actos, cumulativamente:
 
-a) Forem celebrados a título oneroso com terceiros de boa fé anteriormente ao registo da sentença da declaração de insolvência efectuado nos termos do n.º 2 do artigo 38.º;
+a) Forem celebrados a título oneroso com terceiros de boa fé anteriormente ao registo da sentença da declaração de insolvência efectuado nos termos dos n.os 2 ou 3 do artigo 38.º, consoante os casos;
 
 b) Não forem de algum dos tipos referidos no n.º 1 do artigo 121.º
 
@@ -25,3 +25,5 @@ a) Pelas dívidas do insolvente respondem apenas os seus bens não integrantes d
 b) A prestação feita ao insolvente extingue a obrigação da contraparte;
 
 c) A contraparte pode opor à massa todos os meios de defesa que lhe seja lícito invocar contra o insolvente.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492)
