@@ -10,7 +10,7 @@
 
 5 - São registados por depósito:
 
-a) Os factos mencionados nas alíneas b) a l), n), p), q), u), v) e z) do n.º 1 do artigo 3.º, salvo o registo da verificação das condições de que depende a constituição de uma sociedade anónima europeia gestora de participações sociais;
+a) Os factos mencionados nas alíneas b) a l), n), p), q), u), v) e z) do n.º 1 do artigo 3.º, salvo o registo do projecto de constituição de sociedade anónima europeia gestora de participações sociais, bem como o da verificação das condições de que depende a sua constituição;
 
 b) Os factos referidos nas alíneas b), c) e e) do n.º 2 do artigo 3.º;
 
@@ -29,6 +29,8 @@ h) Os factos mencionados nas alíneas a), d) e e) do artigo 10.º;
 i) Todos os factos que por lei especial estejam sujeitos a depósito.
 
 6 - Os suportes, processo e conteúdo dos registos são regulamentados por membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 122/2009 - Diário da República n.º 98/2009, Série I de 2009-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/122-2009-608757), em vigor a partir de 2009-05-22
 
