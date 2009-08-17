@@ -1,4 +1,4 @@
-###### Artigo 11.º — Fiscalização e instrução dos processos por contra-ordenação
+###### Artigo 11.º — Fiscalização e instrução dos processos de contra-ordenação
 
 1 - A fiscalização e a instrução dos processos relativos às contra-ordenações previstas no n.º 1 do artigo 9.º compete:
 
@@ -39,5 +39,7 @@ p) À Secretaria-Geral do Ministério da Ciência, Tecnologia e Ensino Superior,
 4 - A receita das coimas reverte em 60 % para o Estado, em 30 % para a entidade que instrui o processo contra-ordenacional e em 10 % para a entidade que aplica a coima quando esta não coincida com a entidade que faz a instrução.
 
 5 - Coincidindo na mesma entidade a instrução e a aplicação das coimas, a distribuição da receita é de 60 % para o Estado e de 40 % para a entidade que instrui o processo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 118/2009 - Diário da República n.º 96/2009, Série I de 2009-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2009-608884), em vigor a partir de 2009-08-17, produz efeitos a partir de 2009-08-17
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445)

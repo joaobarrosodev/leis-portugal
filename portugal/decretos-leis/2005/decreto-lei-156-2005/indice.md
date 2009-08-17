@@ -30,11 +30,11 @@
 
 [Artigo 10.º — Sanções acessórias](artigo-0010.md)
 
-[Artigo 11.º — Fiscalização e instrução dos processos por contra-ordenação](artigo-0011.md)
+[Artigo 11.º — Fiscalização e instrução dos processos de contra-ordenação](artigo-0011.md)
 
 ### Capítulo V — Da informação estatística, da uniformização do regime e da avaliação do diploma
 
-[Artigo 12.º — Informação sobre reclamações recebidas](artigo-0012.md)
+[Artigo 12.º — Rede telemática de informação comum](artigo-0012.md)
 
 [Artigo 13.º — Outros procedimentos](artigo-0013.md)
 
