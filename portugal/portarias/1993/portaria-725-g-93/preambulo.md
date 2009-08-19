@@ -30,7 +30,9 @@ A zona BJA-1, designada por Perímetro Florestal da Salvada e da Cabeça Gorda, 
 
 No concelho de Mértola:
 
-A zona MTL-1, designada por Perímetro Florestal de Mértola, com cerca de 571 ha;
+(Revogada.)
+
+> Alterado pelo/a [Portaria n.º 989-B/93](https://diariodarepublica.pt/dr/detalhe/portaria/989-b-1993-248073), publicado em 1993-10-07.
 
 A zona MTL-2, designada por Corte de Pinto, excedente da anterior reserva de caça com a mesma designação ainda não incluída na zona de caça social, com cerca de 1680 ha;
 
@@ -40,7 +42,9 @@ A zona MFT-1, designada por Herdade do Assumar, na freguesia do Assumar, com cer
 
 No concelho de Moura:
 
-A zona MRA-1, designada por Perímetro Florestal das Ferrarias, na freguesia de Amareleja, com cerca de 934 ha;
+(Revogada.)
+
+> Alterado pelo/a [Portaria n.º 884/2009](https://diariodarepublica.pt/dr/detalhe/portaria/884-2009-493723), publicado em 2009-08-14.
 
 No concelho de Reguengos de Monsaraz:
 
@@ -48,7 +52,9 @@ A zona RMZ-1, designada por Revilheira, com cerca de 921 ha;
 
 No concelho de Santiago do Cacém:
 
-A zona STC-1, designada por Herdade da Bêbada, dormida de pombos com importância regional, com cerva de 2500 ha;
+(Revogada.)
+
+> Revogado pelo/a [Portaria n.º 778/95](https://diariodarepublica.pt/dr/detalhe/portaria/778-1995-466658), publicado em 1995-07-12, com efeitos a partir de 1995-07-17.
 
 Nos concelhos de Santiago do Cacém e Sines:
 
