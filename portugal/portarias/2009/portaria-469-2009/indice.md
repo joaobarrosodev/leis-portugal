@@ -14,4 +14,8 @@
 
 [Artigo 6.º — Envio electrónico de outros pedidos](artigo-0006.md)
 
+[Artigo 6.º-A — Período experimental](artigo-0006-a.md)
+
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)

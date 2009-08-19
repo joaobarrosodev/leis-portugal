@@ -1,0 +1,1 @@
+O Ministro da Administração Interna, Rui Carlos Pereira, em 28 de Abril de 2009. - O Ministro da Justiça, Alberto Bernardes Costa, em 27 de Abril de 2009. - O Ministro das Obras Públicas, Transportes e Comunicações, Mário Lino Soares Correia, em 23 de Abril de 2009.
