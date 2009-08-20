@@ -174,34 +174,116 @@
 
 [Artigo 70.º — Entrada em vigor](artigo-0070.md)
 
+## ANEXO I
+
+### Requisitos essenciais de aeronavegabilidade previstos no artigo 5.º
+
+[1. Integridade do produto: Há que assegurar a integridade do produto em todas as condições de voo previstas ao longo da vida operacional da aeronave. A conformidade com todos os requisitos deve ser demonstrada através de avaliações ou análises, apoiadas, se necessário, por ensaios.](anexo-i/1-integridade-do-produto-ha-que-assegurar-a-integridade-do-p.md)
+
+[2. Aspectos de aeronavegabilidade do funcionamento de um produto](anexo-i/2-aspectos-de-aeronavegabilidade-do-funcionamento-de-um-prod.md)
+
+[3. Organizações (incluindo pessoas singulares que realizem actividades de concepção, fabrico ou manutenção)](anexo-i/3-organizacoes-incluindo-pessoas-singulares-que-realizem-act.md)
+
+## ANEXO II
+
+[Aeronaves a que se refere o n.º 4 do artigo 4.º](anexo-ii/aeronaves-a-que-se-refere-o-n-o-4-do-artigo-4-o.md)
+
+## ANEXO III
+
+### Requisitos essenciais para a concessão de licenças de piloto a que se refere o artigo 7.º
+
+### 1. Formação
+
+[1.a. Generalidades](anexo-iii/1-a-generalidades.md)
+
+[1.b. Conhecimentos teóricos](anexo-iii/1-b-conhecimentos-teoricos.md)
+
+[1.c. Demonstração e manutenção dos conhecimentos teóricos](anexo-iii/1-c-demonstracao-e-manutencao-dos-conhecimentos-teoricos.md)
+
+[1.d. Competências práticas](anexo-iii/1-d-competencias-praticas.md)
+
+[1.e. Demonstração e manutenção das competências práticas](anexo-iii/1-e-demonstracao-e-manutencao-das-competencias-praticas.md)
+
+[1.f. Proficiência linguística](anexo-iii/1-f-proficiencia-linguistica.md)
+
+[1.g. Dispositivos de treino de simulação de voo](anexo-iii/1-g-dispositivos-de-treino-de-simulacao-de-voo.md)
+
+[1.h. Programa de formação](anexo-iii/1-h-programa-de-formacao.md)
+
+[1.i. Instrutores](anexo-iii/1-i-instrutores.md)
+
+[1.j. Examinadores](anexo-iii/1-j-examinadores.md)
+
+[2. Requisitos de experiência](anexo-iii/2-requisitos-de-experiencia.md)
+
+### 3. Organizações que ministram formação
+
+[3.a. Requisitos a observar pelas organizações que ministram formação](anexo-iii/3-a-requisitos-a-observar-pelas-organizacoes-que-ministram-f.md)
+
+### 4. Aptidão médica
+
+[4.a. Critérios médicos](anexo-iii/4-a-criterios-medicos.md)
+
+[4.b. Examinadores médicos aeronáuticos](anexo-iii/4-b-examinadores-medicos-aeronauticos.md)
+
+[4.c. Centros de medicina aeronáutica](anexo-iii/4-c-centros-de-medicina-aeronautica.md)
+
+## ANEXO IV
+
+### Requisitos essenciais para as operações aéreas no que se refere ao artigo 8.º
+
+[1. Generalidades](anexo-iv/1-generalidades.md)
+
+[2. Preparação do voo](anexo-iv/2-preparacao-do-voo.md)
+
+[3. Operações de voo](anexo-iv/3-operacoes-de-voo.md)
+
+[4. Desempenho da aeronave e limitações operacionais](anexo-iv/4-desempenho-da-aeronave-e-limitacoes-operacionais.md)
+
+[5. Instrumentos, dados e equipamentos](anexo-iv/5-instrumentos-dados-e-equipamentos.md)
+
+[6. Aeronavegabilidade permanente](anexo-iv/6-aeronavegabilidade-permanente.md)
+
+[7. Membros da tripulação](anexo-iv/7-membros-da-tripulacao.md)
+
+[8. Requisitos adicionais para a operação com fins comerciais e para a operação de aeronaves a motor complexas](anexo-iv/8-requisitos-adicionais-para-a-operacao-com-fins-comerciais.md)
+
+## ANEXO V
+
+[Critérios aplicáveis às entidades competentes a que se refere o artigo 13.º](anexo-v/criterios-aplicaveis-as-entidades-competentes-a-que-se-refer.md)
+
+## ANEXO VI
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-vi/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc1-L_2008079PT.01000101-E0001) [JO C 185 de 8.8.2006, p. 106](http://publications.europa.eu/resource/oj/JOC_2006_185_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 106.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc2-L_2008079PT.01000101-E0002) Parecer do Parlamento Europeu de 14 de Março de 2007 ([JO C 301 E de 13.12.2007, p. 103](http://publications.europa.eu/resource/oj/JOC_2007_301_E_TOC)), posição comum do Conselho de 15 de Outubro de 2007 ([JO C 277 E de 20.11.2007, p. 8](http://publications.europa.eu/resource/oj/JOC_2007_277_E_TOC)) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (JO C 301 E de 13.12.2007, p. 103), posição comum do Conselho de 15 de Outubro de 2007 (JO C 277 E de 20.11.2007, p. 8) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc3-L_2008079PT.01000101-E0003) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora ([JO L 344 de 27.12.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_344_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0003)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora (JO L 344 de 27.12.2005, p. 15).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc4-L_2008079PT.01000101-E0004) [JO L 240 de 7.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_240_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 ([JO L 88 de 29.3.2007, p. 39](http://publications.europa.eu/resource/oj/JOL_2007_088_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0004)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 (JO L 88 de 29.3.2007, p. 39).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc5-L_2008079PT.01000101-E0005) [JO L 373 de 31.12.1991, p. 4](http://publications.europa.eu/resource/oj/JOL_1991_373_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão ([JO L 10 de 12.1.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_010_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão (JO L 10 de 12.1.2008, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc6-L_2008079PT.01000101-E0006) [JO L 373 de 31.12.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_373_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0006)) JO L 373 de 31.12.1991, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc7-L_2008079PT.01000101-E0007) [JO L 143 de 30.4.2004, p. 76](http://publications.europa.eu/resource/oj/JOL_2004_143_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
+> ([^7^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0007)) JO L 143 de 30.4.2004, p. 76. Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc8-L_2008079PT.01000101-E0008) [JO L 145 de 31.5.2001, p. 43](http://publications.europa.eu/resource/oj/JOL_2001_145_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0008)) JO L 145 de 31.5.2001, p. 43.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc9-L_2008079PT.01000101-E0009) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc10-L_2008079PT.01000101-E0010) [JO L 377 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_377_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0010)) JO L 377 de 27.12.2006, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc11-L_2008079PT.01000101-E0011) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0011)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc12-L_2008079PT.01000101-E0012) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 ([JO L 343 de 27.12.2007, p. 9](http://publications.europa.eu/resource/oj/JOL_2007_343_R_TOC)).
+> ([^12^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0012)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc13-L_2008079PT.01000101-E0013) [JO L 136 de 31.5.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_136_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0013)) JO L 136 de 31.5.1999, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc14-L_2008079PT.01000101-E0014) [JO L 136 de 31.5.1999, p. 15](http://publications.europa.eu/resource/oj/JOL_1999_136_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0014)) JO L 136 de 31.5.1999, p. 15.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/aeee2e82-bcac-40d4-8637-340ccc78241c.0019.02/DOC_1#ntc15-L_2008079PT.01000101-E0015) [JO L 357 de 31.12.2002, p. 72](http://publications.europa.eu/resource/oj/JOL_2002_357_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0015)) JO L 357 de 31.12.2002, p. 72.

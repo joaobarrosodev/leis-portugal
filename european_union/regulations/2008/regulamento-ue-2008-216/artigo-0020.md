@@ -30,7 +30,7 @@ l) Emitir autorizações de voo, para efeitos de certificação ao abrigo do con
 
 a) Realizar, por si própria ou por intermédio das autoridades aeronáuticas nacionais ou de entidades competentes, inspecções e auditorias às organizações que certifica;
 
-b) Emitir e renovar os certificados: i) Das organizações de concepção, ou ii) Das organizações de produção estabelecidas no território dos Estados-Membros, se solicitado pelo Estado-Membro em causa, ou iii) Das organizações de produção e de manutenção estabelecidas fora do território dos Estados-Membros;
+b) Emitir e renovar os certificados:
 
 i) Das organizações de concepção, ou
 

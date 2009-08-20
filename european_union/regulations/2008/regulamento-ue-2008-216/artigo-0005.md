@@ -40,11 +40,11 @@ c) As condições para o estabelecimento e notificação a um requerente das esp
 
 d) As condições de emissão e divulgação das informações obrigatórias para assegurar a aeronavegabilidade permanente dos produtos;
 
-e) As condições de emissão, manutenção, alteração, suspensão ou revogação dos certificados de tipo, dos certificados de tipo restritos, da homologação das alterações aos certificados de tipo, dos certificados de aeronavegabilidade individuais, dos certificados de aeronavegabilidade restritos, das autorizações de voo, e dos certificados de produtos, peças ou equipamentos, incluindo: i) As condições relativas ao prazo de validade desses certificados e as condições para a sua renovação quando tiverem prazo limitado; ii) As restrições aplicáveis à emissão de autorizações de voo. Essas restrições devem, em especial, referir-se aos seguintes aspectos: — objecto do voo, — espaço aéreo utilizado para o voo, — qualificação da tripulação de voo, — transporte de outras pessoas para além da tripulação de voo; iii) As aeronaves elegíveis para a emissão de certificados de aeronavegabilidade restritos e as restrições associadas; iv) O programa mínimo de formação para a qualificação de tipo do pessoal de certificação de manutenção, a fim de garantir a conformidade com a alínea f) do n.º 2; v) O programa mínimo de formação para a qualificação de tipo dos pilotos e a qualificação dos respectivos simuladores, a fim de garantir a conformidade com artigo 7.º; vi) A lista de equipamento mínimo de referência, conforme adequado, e especificações de aeronavegabilidade adicionais para um determinado tipo de operação, a fim de garantir a conformidade com o artigo 8.º;
+e) As condições de emissão, manutenção, alteração, suspensão ou revogação dos certificados de tipo, dos certificados de tipo restritos, da homologação das alterações aos certificados de tipo, dos certificados de aeronavegabilidade individuais, dos certificados de aeronavegabilidade restritos, das autorizações de voo, e dos certificados de produtos, peças ou equipamentos, incluindo:
 
 i) As condições relativas ao prazo de validade desses certificados e as condições para a sua renovação quando tiverem prazo limitado;
 
-ii) As restrições aplicáveis à emissão de autorizações de voo. Essas restrições devem, em especial, referir-se aos seguintes aspectos: — objecto do voo, — espaço aéreo utilizado para o voo, — qualificação da tripulação de voo, — transporte de outras pessoas para além da tripulação de voo;
+ii) As restrições aplicáveis à emissão de autorizações de voo. Essas restrições devem, em especial, referir-se aos seguintes aspectos:
 
 — objecto do voo,
 

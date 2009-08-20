@@ -12,7 +12,7 @@ c) Alterar, limitar, suspender ou revogar o certificado em causa, caso deixem de
 
 a) Realizar, por si própria ou por intermédio das autoridades aeronáuticas nacionais ou de entidades competentes, inspecções técnicas dos equipamentos que certifica;
 
-b) Emitir e renovar os certificados: i) Dos dispositivos de treino de simulação de voo utilizados por organizações que ministram formação certificadas pela Agência, ou ii) Dos dispositivos de treino de simulação de voo localizados no território dos Estados-Membros, se solicitado pelo Estado-Membro em causa, iii) Dos dispositivos de treino de simulação de voo localizados fora do território dos Estados-Membros;
+b) Emitir e renovar os certificados:
 
 i) Dos dispositivos de treino de simulação de voo utilizados por organizações que ministram formação certificadas pela Agência, ou
 

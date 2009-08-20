@@ -32,7 +32,7 @@ b) Nenhum requisito vai além do que é exigido às aeronaves referidas na alín
 
 c) São utilizadas, se for caso disso, as medidas aprovadas nos termos do n.º 5 do artigo 5.º e do n.º 5 do artigo 8.º;
 
-d) O processo de obtenção das autorizações é, em todos os casos, simples, proporcionado, com uma boa relação custo-eficácia e eficiente, prevendo requisitos e demonstrações de cumprimento proporcionadas à complexidade das operações e dos riscos a elas associados. O processo deve ter nomeadamente em conta: i) Os resultados do Programa Universal de Auditoria de Supervisão da Segurança, da OACI; ii) As informações sobre as inspecções na plataforma de estacionamento e registos do Programa de Avaliação da Segurança das Aeronaves Não Comunitárias; e iii) Outras informações reconhecidas sobre aspectos da segurança no que se refere ao operador em causa.
+d) O processo de obtenção das autorizações é, em todos os casos, simples, proporcionado, com uma boa relação custo-eficácia e eficiente, prevendo requisitos e demonstrações de cumprimento proporcionadas à complexidade das operações e dos riscos a elas associados. O processo deve ter nomeadamente em conta:
 
 i) Os resultados do Programa Universal de Auditoria de Supervisão da Segurança, da OACI;
 

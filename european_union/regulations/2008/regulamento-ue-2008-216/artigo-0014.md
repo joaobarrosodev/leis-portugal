@@ -4,8 +4,6 @@
 
 O Estado-Membro notifica imediatamente a Agência, a Comissão e os outros Estados-Membros das medidas tomadas e dos respectivos motivos.
 
-2. a) A Agência deve avaliar se o problema de segurança pode ou não ser resolvido no âmbito da competência que lhe é atribuída pela alínea d) do artigo 18.º Em caso afirmativo, a Agência deve, no prazo de um mês após a notificação nos termos do n.º 1, tomar as decisões adequadas. b) No caso de concluir que o problema de segurança não pode ser resolvido nos termos da alínea a), a Agência, no prazo referido nessa alínea, deve emitir uma recomendação nos termos da alínea b) do artigo 18.º, indicando se o presente regulamento ou as suas regras de execução devem ou não ser alterados e se as medidas notificadas devem ser revogadas ou mantidas.
-
 a) A Agência deve avaliar se o problema de segurança pode ou não ser resolvido no âmbito da competência que lhe é atribuída pela alínea d) do artigo 18.º Em caso afirmativo, a Agência deve, no prazo de um mês após a notificação nos termos do n.º 1, tomar as decisões adequadas.
 
 b) No caso de concluir que o problema de segurança não pode ser resolvido nos termos da alínea a), a Agência, no prazo referido nessa alínea, deve emitir uma recomendação nos termos da alínea b) do artigo 18.º, indicando se o presente regulamento ou as suas regras de execução devem ou não ser alterados e se as medidas notificadas devem ser revogadas ou mantidas.

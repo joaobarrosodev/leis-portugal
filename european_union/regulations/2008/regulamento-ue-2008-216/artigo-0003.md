@@ -20,9 +20,9 @@ h) «Operador»: qualquer pessoa singular ou colectiva que opere ou pretenda ope
 
 i) «Operação comercial»: qualquer operação de uma aeronave, mediante remuneração ou contra outra retribuição, que é posta à disposição do público ou, quando não seja posta à disposição do público, que é executada ao abrigo de um contrato entre um operador e um cliente, em que este último não tem qualquer controlo sobre o operador;
 
-j) «Aeronave a motor complexa»: i) Um avião: — com uma massa máxima à descolagem superior a 5 700 kg, ou — certificado para uma configuração máxima superior a dezanove lugares, ou — certificado para funcionar com uma tripulação mínima de dois pilotos, ou — equipado com (um) motor(es) turbo-jacto(s) ou mais do que um motor turbohélice; ou ii) Um helicóptero certificado: — para uma massa máxima à descolagem superior a 3 175 kg, ou — para uma configuração máxima superior a nove lugares, ou — para funcionar com uma tripulação mínima de dois pilotos; ou iii) Uma aeronave de rotor orientável;
+j) «Aeronave a motor complexa»:
 
-i) Um avião: — com uma massa máxima à descolagem superior a 5 700 kg, ou — certificado para uma configuração máxima superior a dezanove lugares, ou — certificado para funcionar com uma tripulação mínima de dois pilotos, ou — equipado com (um) motor(es) turbo-jacto(s) ou mais do que um motor turbohélice; ou
+i) Um avião:
 
 — com uma massa máxima à descolagem superior a 5 700 kg, ou
 
@@ -32,7 +32,7 @@ i) Um avião: — com uma massa máxima à descolagem superior a 5 700 kg, ou �
 
 — equipado com (um) motor(es) turbo-jacto(s) ou mais do que um motor turbohélice; ou
 
-ii) Um helicóptero certificado: — para uma massa máxima à descolagem superior a 3 175 kg, ou — para uma configuração máxima superior a nove lugares, ou — para funcionar com uma tripulação mínima de dois pilotos; ou
+ii) Um helicóptero certificado:
 
 — para uma massa máxima à descolagem superior a 3 175 kg, ou
 
