@@ -1,0 +1,5 @@
+###### Artigo 53.o — Critérios de selecção qualitativa de subcontratantes
+
+O proponente seleccionado indicará, no anúncio de subcontratação, os critérios de selecção qualitativa estabelecidos pela autoridade/entidade adjudicante, assim como quaisquer outros critérios que tenciona aplicar na selecção qualitativa de subcontratantes. Todos esses critérios serão objectivos, não-discriminatórios e coerentes com os critérios aplicados pela autoridade/entidade adjudicante na selecção dos proponentes para o contrato principal. As habilitações exigidas devem estar directamente relacionadas com o objecto do subcontrato e os níveis de capacidades exigidos devem ser adequados ao mesmo.
+
+O proponente seleccionado não será obrigado a adjudicar um subcontrato se demonstrar, para satisfação da autoridade/entidade adjudicante, que nenhum dos subcontratantes que participam no concurso ou as respectivas propostas preenchem os critérios estabelecidos no anúncio de concurso, impedindo, dessa forma, que o proponente seleccionado cumpra os requisitos previstos no contrato principal.

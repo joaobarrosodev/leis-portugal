@@ -1,0 +1,3 @@
+###### Artigo 20.o — Condições de execução do contrato
+
+As autoridades/entidades adjudicantes podem fixar condições especiais de execução do contrato desde que as mesmas sejam compatíveis com o direito comunitário e sejam indicadas nos documentos do concurso (anúncio de concurso, caderno de encargos, memória descritiva ou documentos complementares). Essas condições podem, designadamente, incidir sobre a subcontratação ou visar garantir a segurança das informações classificadas e a segurança do abastecimento requerido pela autoridade/entidade adjudicante, em conformidade com os artigos 21.º, 22.º e 23.º, ou ter em conta considerações de ordem ambiental ou social.
