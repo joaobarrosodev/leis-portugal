@@ -9,3 +9,5 @@ a) Se a presumível infracção envolver danos pessoais ou materiais não qualif
 b) Se após os trinta dias referidos no n.º 2 do presente artigo o infractor se encontrar a cumprir a pena imposta, o termo do serviço militar obrigatório só se verificará após o cumprimento da referida pena;
 
 c) Se a infracção disciplinar militar for conhecida ou praticada depois de o infractor ter deixado a efectividade de serviço, poderá ser convocado para efeitos processuais ou de cumprimento de pena, se a autoridade competente o entender conveniente para a disciplina.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

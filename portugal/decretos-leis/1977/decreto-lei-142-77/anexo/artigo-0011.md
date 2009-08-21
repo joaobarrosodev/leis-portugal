@@ -11,3 +11,5 @@
 5. Um militar a quem for intimada ordem de prisão por algum superior ficará desde logo suspenso das suas funções de serviço, se nisso não houver inconveniente, até que a autoridade de quem depende o intimado delibere sobre o assunto.
 
 6. O militar que receber ordem de prisão ou detenção ou proibição de saída apresentar-se-á seguidamente no aquartelamento, estacionamento ou navio onde esteja apresentado.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

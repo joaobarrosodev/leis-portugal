@@ -15,3 +15,5 @@ e) Obrigação de o reabilitado pagar à Caixa Geral de Aposentações o quantit
 2. Serão respeitadas as situações criadas a terceiros pelo provimento nas vagas abertas em consequência do castigo imposto no processo revisto, mas sem prejuízo da antiguidade do militar reabilitado.
 
 3. São condições para poder beneficiar da reintegração não ter sido, posteriormente ao afastamento do serviço, condenado em pena maior ou abrangido pelo disposto no artigo 78.º do Código Penal.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

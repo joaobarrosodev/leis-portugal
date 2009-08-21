@@ -7,3 +7,5 @@ Será directamente auxiliado no desempenho das suas funções pelo comandante da
 2. A competencia disciplinar do comandante militar de bordo é a atribuída pelo artigo 40.º deste RDM, constante dos quadros anexos, coluna V, se outra mais elevada lhe não competir pelo mesmo RDM.
 
 3. O comandante militar de bordo deverá seguir as determinações do capitão-de-bandeira, ou comandante de aeronave, nos assuntos que interessem às atribuições destes.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

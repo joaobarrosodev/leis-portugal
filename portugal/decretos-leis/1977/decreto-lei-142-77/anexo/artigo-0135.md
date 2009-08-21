@@ -11,3 +11,5 @@ c) Processo disciplinar, no caso de a apreciação recair sobre a conduta discip
 d) Processo individual do militar;
 
 e) Todos os documentos susceptíveis de esclarecer o conselho acerca dos factos constantes da acusação, da personalidade do arguido e da sua carreira militar.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

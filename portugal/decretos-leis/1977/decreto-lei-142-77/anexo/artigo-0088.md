@@ -7,3 +7,5 @@
 3. Quando o julgue conveniente, poderá também requerer, por ofício, a realização de qualquer diligência à autoridade militar mais próxima do local onde essa diligência se deverá executar.
 
 4. As testemunhas serão ajuramentadas e, havendo processo escrito, assinarão, quando o souberem fazer, os depoimentos prestados; os declarantes não são ajuramentados, mas devem assinar, quando o souberem fazer, as suas declarações.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

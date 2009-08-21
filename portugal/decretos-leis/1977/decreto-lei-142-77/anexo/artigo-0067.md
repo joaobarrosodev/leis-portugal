@@ -5,3 +5,5 @@
 2. A transferência a que se refere neste artigo será ordenada pelo superintendente dos Serviços de Pessoal da Armada, comandantes de região militar ou de zona militar, comandante de região ou zona aérea, mediante proposta fundamentada do comandante da unidade, ou entidade correspondente, instruída com a nota de assentos da praça.
 
 3. Os comandantes das unidades, nas suas propostas, indicarão se os militares, ao saírem do depósito disciplinar, no interesse da disciplina, devem ser transferidos para outra unidade.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

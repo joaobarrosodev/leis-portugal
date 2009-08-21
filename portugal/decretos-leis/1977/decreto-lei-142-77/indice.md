@@ -12,9 +12,15 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ## Título I — Da disciplina militar
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 1.º — (Conceito de disciplina)](anexo/artigo-0001.md)
 
@@ -24,13 +30,19 @@
 
 ### Capítulo II — Deveres militares
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 4.º — (Deveres militares)](anexo/artigo-0004.md)
 
 [Artigo 5.º — (A quem cabe cumprir os deveres militares)](anexo/artigo-0005.md)
 
 ## Título II — Da competência disciplinar
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ### Capítulo I — Princípios gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 6.º — (Competência disciplinar)](anexo/artigo-0006.md)
 
@@ -52,6 +64,8 @@
 
 ### Capítulo II — Recompensas
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 15.º — (Natureza das recompensas)](anexo/artigo-0015.md)
 
 [Artigo 16.º — (Louvor)](anexo/artigo-0016.md)
@@ -67,6 +81,8 @@
 [Artigo 21.º — (Competência dos comandantes, directores ou chefes)](anexo/artigo-0021.md)
 
 ### Capítulo III — Penas disciplinares
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 22.º — (Repreensão)](anexo/artigo-0022.md)
 
@@ -126,6 +142,8 @@
 
 ### Capítulo IV — Efeitos das penas
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 50.º — (Efeitos da pena de inactividade)](anexo/artigo-0050.md)
 
 [Artigo 51.º — (Efeitos da pena de prisão disciplinar agravada)](anexo/artigo-0051.md)
@@ -137,6 +155,8 @@
 [Artigo 54.º — (Produção de efeitos das penas, independentemente do seu cumprimento)](anexo/artigo-0054.md)
 
 ### Capítulo V — Classificação de comportamento
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 55.º — (Classificação de oficiais)](anexo/artigo-0055.md)
 
@@ -168,7 +188,11 @@
 
 ## Título III — Do procedimento em matéria disciplinar
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ### Capítulo I — Regras que devem ser seguidas na apreciação das infracções e na aplicação das penas disciplinares.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 69.º — (Participação de infracção disciplinar)](anexo/artigo-0069.md)
 
@@ -182,6 +206,8 @@
 
 ### Capítulo II — Queixa
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 74.º — (Queixa)](anexo/artigo-0074.md)
 
 [Artigo 75.º — (Termos e prazo em que deve ser apresentado a queixa)](anexo/artigo-0075.md)
@@ -190,9 +216,15 @@
 
 ### Capítulo III — Do processo
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 #### Secção I — Processo disciplinar
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 77.º — (Carácter obrigatório imediato)](anexo/artigo-0077.md)
 
@@ -211,6 +243,8 @@
 [Artigo 84.º — (Escrituração)](anexo/artigo-0084.md)
 
 ##### Subsecção II — A instrução
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 85.º — (O instrutor)](anexo/artigo-0085.md)
 
@@ -232,6 +266,8 @@
 
 ##### Subsecção III — A decisão
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 94.º — (Decisão)](anexo/artigo-0094.md)
 
 [Artigo 95.º — (Conteúdo da decisão)](anexo/artigo-0095.md)
@@ -240,11 +276,15 @@
 
 #### Secção II — O processo de averiguações
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 97.º — (Conceito)](anexo/artigo-0097.md)
 
 [Artigo 98.º — (Decisão)](anexo/artigo-0098.md)
 
 #### Secção III — Os processos de inquérito e sindicância
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 99.º — (Inquérito)](anexo/artigo-0099.md)
 
@@ -264,6 +304,8 @@
 
 #### Secção IV — Medidas preventivas
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 107.º — (Enumeração)](anexo/artigo-0107.md)
 
 [Artigo 108.º — (Fundamentos e limites)](anexo/artigo-0108.md)
@@ -276,11 +318,15 @@
 
 #### Secção V — Reclamação
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 112.º — (Fundamentos)](anexo/artigo-0112.md)
 
 [Artigo 113.º — (Termos e prazo)](anexo/artigo-0113.md)
 
 #### Secção VI — Recurso hierárquico
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 114.º — (Conceito e fundamento)](anexo/artigo-0114.md)
 
@@ -295,6 +341,8 @@
 [Artigo 119.º — (Decisão)](anexo/artigo-0119.md)
 
 #### Secção VII — Recurso contencioso
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 120.º — (Competência e fundamento)](anexo/artigo-0120.md)
 
@@ -315,6 +363,8 @@
 [Artigo 128.º — (Execução da decisão)](anexo/artigo-0128.md)
 
 ### Capítulo IV — Conselhos superiores de disciplina
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 129.º — (Constituição)](anexo/artigo-0129.md)
 
@@ -350,6 +400,8 @@
 
 ### Capítulo V — Recurso de revisão
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 [Artigo 145.º — (Fundamentos)](anexo/artigo-0145.md)
 
 [Artigo 146.º — (Prazo)](anexo/artigo-0146.md)
@@ -367,6 +419,8 @@
 [Artigo 152.º — (Indemnização)](anexo/artigo-0152.md)
 
 ### Capítulo VI — Prescrição, publicação, averbamento e anulação de recompensas e penas
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 153.º — (Prescrição)](anexo/artigo-0153.md)
 
@@ -386,7 +440,11 @@
 
 ## Título IV — Disposições diversas, disposições transitórias e finais
 
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
+
 ### Capítulo I — Passageiros do Estado em transportes militares
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 161.º — (Deveres gerais)](anexo/artigo-0161.md)
 
@@ -399,6 +457,8 @@
 [Artigo 165.º — (Capitão-de-bandeira ou comandante de aeronave)](anexo/artigo-0165.md)
 
 ### Capítulo IX — Outras disposições
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 166.º — (Competência para anular ou moderar o cumprimento de penas disciplinares)](anexo/artigo-0166.md)
 
@@ -413,6 +473,8 @@
 [Artigo 171.º — (Divulgação dos preceitos essenciais do RDM)](anexo/artigo-0171.md)
 
 ### Capítulo X — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
 
 [Artigo 172.º — (Disposições transitórias sobre pessoal civil)](anexo/artigo-0172.md)
 

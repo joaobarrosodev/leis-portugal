@@ -53,3 +53,5 @@ Observações. - 1. Os comandantes de grupo ou esquadra, quando independentes ou
 2. Na Força Aérea, os inspectores (incluindo o IGFA) têm a competência disciplinar decorrente da sua função e posto, mas só a exercem sobre o pessoal do órgão que chefiem e nunca do que inspeccionem.
 
 > Nota: [3 - Decisão, Acórdão n.º 15/88 - Diário da República n.º 28/1988, Série I de 1988-02-03](https://diariodarepublica.pt/dr/detalhe/acordao/15-1988-282710) Declarada a inconstitucionalidade, com força obrigatória geral, por violação das normas dos artigos 56.º, alínea d), e 58.º, n.º 2, alínea a), da Constituição, na sua versão originária, do artigo 172.º do Regulamento de Disciplina Militar, aprovado por este decreto-lei. Produz efeitos a 1977-04-10.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

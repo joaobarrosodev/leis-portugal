@@ -13,3 +13,5 @@ Quando se trata de afretamento de transportes aéreos, a nomeação de um oficia
 4. Quando não se verificar o caso referido no n.º 2, o capitão-de-bandeira ou comandante de aeronave participará ao comandante militar de bordo as faltas cometidas pelos militares embarcados, o qual deverá dar conhecimento àqueles do procedimento disciplinar adoptado.
 
 Se o capitão-de-bandeira ou comandante de aeronave entender que um oficial mais graduado ou antigo infringiu os regulamentos de bordo ou as suas determinações, na conformidade do n.º 1, deverá participar tal facto superiormente, para devida resolução.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21

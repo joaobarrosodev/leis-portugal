@@ -7,3 +7,5 @@
 3. Em caso de urgência, o oficial instrutor poderá determinar a imediata transferência ou suspensão do arguido, devendo, porém, comunicar o facto e a sua justificação ao chefe competente, que a confirmará ou revogará.
 
 4. A cessação das medidas preventivas será determinada por quem as decidiu.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 2/2009 - Diário da República n.º 140/2009, Série I de 2009-07-22](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2009-493238), em vigor a partir de 2009-08-21
