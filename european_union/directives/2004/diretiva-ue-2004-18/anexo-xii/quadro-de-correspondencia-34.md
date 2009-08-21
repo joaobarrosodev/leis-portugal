@@ -1,4 +1,4 @@
-### QUADRO DE CORRESPONDÊNCIA ([^33^](http://publications.europa.eu/resource/cellar/8ad534ce-db7d-4e9b-9fe5-e0ac9a14f21a.0018.03/DOC_1#E0043))
+### QUADRO DE CORRESPONDÊNCIA ([^34^](http://publications.europa.eu/resource/cellar/6496b053-f565-4de9-97cd-f74dc8db365d.0018.03/DOC_1#E0044))
 
 | Presente directiva | Directiva 93/37/CEE | Directiva 93/36/CEE | Directiva 92/50/CEE | Outros actos |  |
 | --- | --- | --- | --- | --- | --- |
