@@ -1,0 +1,3 @@
+###### Artigo 22.º-A — Contratos nos domínios da defesa e da segurança
+
+A presente directiva não se aplica aos contratos a que a Directiva 2009/81/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, relativa à coordenação dos processos de adjudicação de determinados contratos de empreitada, contratos de fornecimento e contratos de serviços por autoridades ou entidades adjudicantes nos domínios da defesa e da segurança ([^27^](http://publications.europa.eu/resource/cellar/152e77dc-c3f9-40a7-8b02-42dbf520a9e7.0018.03/DOC_1#E0027)) é aplicável, nem aos contratos a que esta não se aplica nos termos dos seus artigos 8.º, 12.º e 13.º.
