@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-01-01 | leis-portugal (ato por identificar) |
 | 2009-01-20 | REGULAMENTO (CE) N. o 1332/2008 |
+| 2009-08-22 | DIRECTIVA 2009/106/CE DA COMISSÃO de 14 de Agosto de 2009 |

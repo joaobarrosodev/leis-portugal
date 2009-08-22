@@ -20,7 +20,7 @@ Para o fabrico de:
 
 a) Néctares de frutos:
 
-— os açúcares definidos na Directiva 2001/111/CE do Conselho de, 20 de Dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana ([^14^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#E0014));
+— os açúcares definidos na Directiva 2001/111/CE do Conselho de, 20 de Dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana ([^14^](http://publications.europa.eu/resource/cellar/582a0a54-1485-4d86-b1ee-03c7fd17e221.0018.03/DOC_1#E0014));
 
 — o xarope de frutose;
 
@@ -36,7 +36,7 @@ c) Sumos de frutos: os açúcares enumerados na alínea b) que contenham menos d
 
 5. Mel:
 
-designa o produto definido na Directiva 2001/110/CE do Conselho, de 20 de Dezembro de 2001, relativa ao mel ([^15^](http://publications.europa.eu/resource/cellar/b446793a-0640-4b25-a1b9-725479331045.0018.03/DOC_1#E0015)).
+designa o produto definido na Directiva 2001/110/CE do Conselho, de 20 de Dezembro de 2001, relativa ao mel ([^15^](http://publications.europa.eu/resource/cellar/582a0a54-1485-4d86-b1ee-03c7fd17e221.0018.03/DOC_1#E0015)).
 
 6. Polpa ou células
 
