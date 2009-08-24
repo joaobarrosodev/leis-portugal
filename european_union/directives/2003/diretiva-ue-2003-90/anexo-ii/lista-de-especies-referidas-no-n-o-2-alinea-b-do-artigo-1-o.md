@@ -1,75 +1,44 @@
 ### Lista de espécies, referidas no n.º 2, alínea b), do artigo 1.º, que devem obedecer aos princípios directores da UPOV
 
-Espécies enumeradas no catálogo comum Princípios directores UPOV
-
-Beterraba forrageira Beterraba forrageira, princípio director TG/150/3 de 4.11.1994
-
-Agrostis canina Agrostis, princípio director TG/30/6 de 12.10.1990
-
-Agrostis gigante Agrostis, princípio director TG/30/6 de 12.10.1990
-
-Erva fina Agrostis, princípio director TG/30/6 de 12.10.1990
-
-Agrostis ténue Agrostis, princípio director TG/30/6 de 12.10.1990
-
-Bromo cevadilha Bromo cevadilha, princípio director TG/180/3 de 4.4.2001
-
-Bromo do Alasca Bromo do Alasca, princípio director TG/180/3 de 4.4.2001
-
-Panasco Panasco, princípio director TG/31/8 de 17.4.2002
-
-Festuca alta Festuca alta, princípio director TG/39/8 de 17.4.2002
-
-Festuca ovina Festuca ovina, princípio director TG/67/5 de 5.4.2006
-
-Festuca dos prados Festuca dos prados, princípio director TG/39/8 de 17.4.2002
-
-Festuca vermelha Festuca vermelha, princípio director TG/67/5 de 5.4.2006
-
-Azevém anual Azevém, princípio director TG/4/8 de 5.4.2006
-
-Azevém perene Azevém, princípio director TG/4/8 de 5.4.2006
-
-Azevém híbrido Azevém, princípio director TG/4/8 de 5.4.2006
-
-Rabo-de-gato Rabo-de-gato, princípio director TG/34/6 de 7.11.1984
-
-Erva de febra Erva de febra, princípio director TG/33/6 de 12.10.1990
-
-Tremoceiro branco Tremoceiro branco, princípio director TG/66/4 de 31.3.2004
-
-Tremoceiro de folhas estreitas Tremoceiro de folhas estreitas, princípio director TG/66/4 de 31.3.2004
-
-Tremocilha Tremocilha, princípio director TG/66/4 de31.3.2004
-
-Luzerna Luzerna, princípio director TG/6/5 de 6.4.2005
-
-Trevo violeta Trevo violeta, princípio director TG/5/7 de 4.4.2001
-
-Trevo branco Trevo branco, princípio director TG/38/7 de 9.4.2003
-
-Fava Fava, princípio director TG/8/6 de 17.4.2002
-
-Ervilhaca vulgar Ervilhaca vulgar, princípio director TG/32/6 de 21.10.1988
-
-Rutabaga Rutabaga, princípio director 89/6 de 4.4.2001
-
-Rábano Rábano, princípio director TG/178/3 de 4.4.2001
-
-Amendoim Amendoim, princípio director TG/93/3 de 13.11.1985
-
-Nabo Nabo, princípio director TG/185/3 de 17.4.2002
-
-Cártamo Cártamo, princípio director TG/134/3 de 12.10.1990
-
-Algodão Algodão, princípio director TG/88/6 de 4.4.2001
-
-Papoula Papoula, princípio director TG/166/3 de 24.3.1999
-
-Mostarda branca Mostarda branca, princípio director TG/179/3 de 4.4.2001
-
-Soja Soja, princípio director TG/80/6 de 1.4.1998
-
-Sorgo Sorgo, princípio director TG/122/3 de 6.10.1989
+| Nome científico | Denominação comum | Princípios directores UPOV |
+| --- | --- | --- |
+| *Beta vulgaris* L. | Beterraba forrageira | TG/150/3 de 4.11.1994 |
+| *Agrostis canina* L. | Agrostis canina | TG/30/6 de 12.10.1990 |
+| *Agrostis gigantea* Roth. | Agrostis gigante | TG/30/6 de 12.10.1990 |
+| *Agrostis stolonifera* L. | Erva fina | TG/30/6 de 12.10.1990 |
+| *Agrostis capillaris* L. | Agrostis ténue | TG/30/6 de 12.10.1990 |
+| *Bromus catharticus* Vahl | Bromo cevadilha | TG/180/3 de 4.4.2001 |
+| *Bromus sitchensis* Trin. | Bromo do Alasca | TG/180/3 de 4.4.2001 |
+| *Dactylis glomerata* L. | Panasco | TG/31/8 de 17.4.2002 |
+| *Festuca arundinacea* Schreber | Festuca alta | TG/39/8 de 17.4.2002 |
+| *Festuca filiformis* Pourr. | Festuca-de-folha-fina | TG/67/5 de 5.4.2006 |
+| *Festuca ovina* L. | Festuca ovina | TG/67/5 de 5.4.2006 |
+| *Festuca pratensis* Huds. | Festuca dos prados | TG/39/8 de 17.4.2002 |
+| *Festuca rubra* L. | Festuca vermelha | TG/67/5 de 5.4.2006 |
+| *Festuca trachyphylla* (Hack.) Krajina | Festuca-de-casca-dura | TG/67/5 de 5.4.2006 |
+| *Lolium multiflorum* Lam. | Azevém anual | TG/4/8 de 5.4.2006 |
+| *Lolium perenne* L. | Azevém perene | TG/4/8 de 5.4.2006 |
+| *Lolium x boucheanum* Kunth | Azevém híbrido | TG/4/8 de 5.4.2006 |
+| *Phleum nodosum* L. | Fléolo-pequeno | TG/34/6 de 7.11.1984 |
+| *Phleum pratense* L. | Rabo-de-gato | TG/34/6 de 7.11.1984 |
+| *Poa pratensis* L. | Erva de febra | TG/33/6 de 12.10.1990 |
+| *Lupinus albus* L. | Tremoceiro branco | TG/66/4 de 31.3.2004 |
+| *Lupinus angustifolius* L. | Tremoço-de-folha-estreita | TG/66/4 de 31.3.2004 |
+| *Lupinus luteus* L. | Tremocilha | TG/66/4 de 31.3.2004 |
+| *Medicago sativa* L. | Luzerna | TG/6/5 de 6.4.2005 |
+| *Medicago* x *varia* T. Martyn | Luzerna-híbrida | TG/6/5 de 6.4.2005 |
+| *Trifolium pratense* L. | Trevo-violeta | TG/5/7 de 4.4.2001 |
+| *Trifolium repens* L. | Trevo-branco | TG/38/7 de 9.4.2003 |
+| *Vicia sativa* L. | Ervilhaca vulgar | TG/32/6 de 21.10.1988 |
+| *Brassica napus* L. var. *napobrassica* (L.) Rchb. | Rutabaga | TG/89/6 de 4.4.2001 |
+| *Raphanus sativus* L. var. *oleiformis* Pers. | Rábano | TG/178/3 de 4.4.2001 |
+| *Arachis hypogea* L. | Amendoim | TG/93/3 de 13.11.1985 |
+| *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabo | TG/185/3 de 17.4.2002 |
+| *Carthamus tinctorius* L. | Cártamo | TG/134/3 de 12.10.1990 |
+| *Gossypium spp.* | Algodão | TG/88/6 de 4.4.2001 |
+| *Papaver somniferum* L. | Papoila-dormideira | TG/166/3 de 24.3.1999 |
+| *Sinapis alba* L. | Mostarda branca | TG/179/3 de 4.4.2001 |
+| *Glycine max* (L.) Merrill | Soja | TG/80/6 de 1.4.1998 |
+| *Sorghum bicolor* (L.) Moench | Sorgo | TG/122/3 de 6.10.1989 |
 
 O texto destes princípios directores encontra-se no sítio *web* da UPOV (www.upov.int).
