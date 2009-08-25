@@ -8,6 +8,10 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 2.º A zona de caça concessionada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
+3.º A presente portaria entra em vigor no dia 14 de Setembro de 2009.
+
+> Aditado pelo/a [Portaria n.º 938/2009](https://diariodarepublica.pt/dr/detalhe/portaria/938-2009-488141), publicado em 2009-08-20.
+
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 30 de Junho de 2009.
 
 [(ver documento original)](https://files.diariodarepublica.pt/1s/2009/07/13400/0448604487.pdf)
