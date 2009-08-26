@@ -16,4 +16,6 @@ e) Acompanhamento, fiscalização e controlo dos projectos financiados ao abrigo
 
 f) Estudos sobre o PIQTUR, incluindo a avaliação dos respectivos efeitos, designadamente financeiros, económicos e sociais.
 
-3 - O regime de comparticipação de custos a que se refere o número anterior vigora no período de 2002-2004, inclusive.
+3 - O regime de comparticipação de custos a que se refere o número anterior vigora até 2008, inclusive, sem prejuízo da comparticipação dos custos incorridos até 31 de Março de 2010, na realização das acções a que se referem as alíneas a), e) e f) do número anterior.
+
+> Alterado pelo/a [Despacho Normativo n.º 19/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/19-2009-2245196) e [Despacho Normativo n.º 29/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/29-2009-1503930), publicado em 2009-08-25.
