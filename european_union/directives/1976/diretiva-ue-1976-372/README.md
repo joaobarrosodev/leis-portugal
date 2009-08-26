@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1976-04-15 | Sétima Directiva 76/372/CEE da Comissão, de 1 de Março de 1976 |
+| 2009-08-26 | leis-portugal (ato por identificar) |
