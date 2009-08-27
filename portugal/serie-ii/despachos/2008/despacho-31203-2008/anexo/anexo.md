@@ -10,9 +10,11 @@ A presente licença é válida para o território de Portugal Continental.
 
 Cláusula 3.ª
 
-1 - A presente licença vigora até 31 de Dezembro de 2012.
+1 - A presente licença vigora até 31 de Dezembro de 2013.
 
-2 - Até 31 de Maio de 2010, a Agência Portuguesa do Ambiente realizará um balanço da actividade e dos resultados obtidos pela actividade da titular no período que termina em 31 de Dezembro de 2009, propondo ao membro do Governo responsável pela área do ambiente a adopção das eventuais medidas consideradas adequadas.
+2 - Até 31 de Maio de 2011, a Agência Portuguesa do Ambiente realizará um balanço da actividade e dos resultados obtidos pela actividade da titular no período que termina em 31 de Dezembro de 2010, propondo ao membro do Governo responsável pela área do ambiente a adopção das eventuais medidas consideradas adequadas.
+
+> Alterado pelo/a [Despacho n.º 19692/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19692-2009-1663988), publicado em 2009-08-27.
 
 3 - A licença poderá ser prorrogada por períodos de cinco anos mediante requerimento da titular a apresentar à Agência Portuguesa do Ambiente com uma antecedência mínima de seis meses sobre o termo do seu prazo de validade.
 
@@ -110,7 +112,14 @@ A - Objectivos de gestão
 
 2.4 - Para o cumprimento das metas fixadas nos pontos 2.1, 2.2 e 2.3, são estabelecidos, no período de vigência da licença, os quantitativos previsionais de pneus usados gerados, pneus usados gerados recolhidos, pneus usados gerados preparados para reutilização e reutilizados e pneus usados gerados reciclados, apresentados na tabela seguinte:
 
-[(ver documento original)](https://files.diariodarepublica.pt/2s/2008/12/235000000/4907349076.pdf)
+|  | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Quantidade de pneus usados gerados (kg) | 96 130 284 | 98 990 192 | 101 935 797 | 101 935 797 | 101 935 797 | 101 935 797 |
+| Quantidade de pneus usados gerados recolhidos (kg) | 92 285 073 | 95 030 584 | 97 858 365 | 97 858 365 | 97 858 365 | 97 858 365 |
+| Quantidade de pneus usados gerados preparados para reutilização ou reutilizados (kg) | 25 955 177 | 26 727 352 | 27 522 665 | 27 522 665 | 27 522 665 | 27 522 665 |
+| Quantidade de pneus usados gerados reciclados (kg) | 45 767 628 | 47 129 230 | 48 531 633 | 48 531 633 | 48 531 633 | 48 531 633 |
+
+> Alterado pelo/a [Despacho n.º 19692/2009](https://diariodarepublica.pt/dr/detalhe/despacho/19692-2009-1663988), publicado em 2009-08-27.
 
 3 - Para efeitos da aplicação da presente licença, entendem-se por operações de "preparação para reutilização" as de verificação, limpeza e reparação dos pneus usados através das quais produtos ou componentes de produtos que se tornaram resíduos são preparados de modo a poderem ser de novo utilizados sem necessidade de qualquer pré-processamento.
 
@@ -264,9 +273,11 @@ F - Acompanhamento da actividade
 
 Tendo em atenção o conteúdo do parecer, o Director-Geral da Agência Portuguesa do Ambiente aprova o relatório, podendo formular orientações e recomendações a que a titular deverá dar cumprimento na sua actividade futura.
 
-1 - O relatório, uma vez aprovado, torna-se público, devendo ser divulgado pelo titular sem restrições.
+14.4 - O relatório, uma vez aprovado, torna-se público, devendo ser divulgado pelo titular sem restrições.
 
-2 - A partir de 1 de Janeiro de 2009, a titular deve disponibilizar à Agência Portuguesa do Ambiente o sistema de indicadores de desempenho, actualizado trimestralmente, até ao final do mês seguinte ao trimestre a que se reportam.
+> Retificado pelo/a [Declaração de Rectificação n.º 1600/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1600-2009-1450738), publicado em 2009-07-02.
+
+15.1 - A partir de 1 de Janeiro de 2009, a titular deve disponibilizar à Agência Portuguesa do Ambiente o sistema de indicadores de desempenho, actualizado trimestralmente, até ao final do mês seguinte ao trimestre a que se reportam.
 
 15 - Obrigações específicas de informação:
 
