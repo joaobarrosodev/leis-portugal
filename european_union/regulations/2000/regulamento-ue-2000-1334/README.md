@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-06-30 | Regulamento (CE) n.o 1334/2000 do Conselho, de 22 de Junho de 2000 |
+| 2009-08-27 | leis-portugal (ato por identificar) |
