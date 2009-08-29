@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-03-01 | Decreto-Lei n.º 41/2006 |
 | 2008-07-01 | Decreto-Lei n.º 87/2008 |
 | 2009-01-01 | Decreto-Lei n.º 201/2009 e mais 1 ato |
+| 2009-08-29 | Decreto-Lei n.º 201/2009 |

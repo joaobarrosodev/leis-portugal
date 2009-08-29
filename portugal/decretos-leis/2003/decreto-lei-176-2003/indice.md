@@ -40,6 +40,8 @@
 
 [Artigo 12.º-A — Condições específicas de atribuição do abono de família pré-natal](artigo-0012-a.md)
 
+[Artigo 12.º-B — Condições específicas de atribuição da bolsa de estudo](artigo-0012-b.md)
+
 [Artigo 13.º — Condições específicas de atribuição do subsídio de funeral](artigo-0013.md)
 
 ### Capítulo III — Determinação dos montantes das prestações
@@ -52,13 +54,17 @@
 
 [Artigo 15.º-A — Montante do abono de família pré-natal](artigo-0015-a.md)
 
+[Artigo 15.º-B — Montante da bolsa de estudo](artigo-0015-b.md)
+
 [Artigo 16.º — Montante do subsídio de funeral](artigo-0016.md)
 
 [Artigo 17.º — Fixação dos montantes das prestações](artigo-0017.md)
 
 [Artigo 18.º — Actualização](artigo-0018.md)
 
-### Capítulo IV — Duração do abono de família para crianças e jovens e do abono de família pré-natal
+### Capítulo IV — Duração do abono de família para crianças e jovens, do abono de família pré-natal e da bolsa de estudo
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 201/2009 - Diário da República n.º 167/2009, Série I de 2009-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2009-488852), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 245/2008 - Diário da República n.º 244/2008, Série I de 2008-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2008-443898), em vigor a partir de 2009-01-01
 
@@ -69,6 +75,8 @@
 [Artigo 21.º — Situações especiais](artigo-0021.md)
 
 [Artigo 21.º-A — Início e período de concessão do abono de família pré-natal](artigo-0021-a.md)
+
+[Artigo 21.º-B — Período de concessão da bolsa de estudo](artigo-0021-b.md)
 
 [Artigo 22.º — Suspensão e retoma do direito](artigo-0022.md)
 
