@@ -25,3 +25,5 @@ e) Aqueles em que os adeptos dos clubes intervenientes hajam ocasionado incident
 f) Os encontros que sejam decisivos para ambas as equipas na conquista de um troféu, acesso a provas internacionais ou mudança de escalão divisionário.
 
 3 - Consideram-se de risco normal os espectáculos não abrangidos nos números anteriores.
+
+> Revogado pelo/a Artigo 52.º do/a [Lei n.º 39/2009 - Diário da República n.º 146/2009, Série I de 2009-07-30](https://diariodarepublica.pt/dr/detalhe/lei/39-2009-493201), em vigor a partir de 2009-08-29
