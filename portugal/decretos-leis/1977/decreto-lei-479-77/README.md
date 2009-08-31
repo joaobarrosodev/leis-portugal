@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-11-15 | Decreto-Lei n.º 479/77 |
+| 2009-08-31 | leis-portugal (ato por identificar) |

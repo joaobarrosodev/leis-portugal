@@ -9,31 +9,3 @@ São também introduzidas algumas medidas correctivas em aspectos pontuais, cuja
 Nestes termos:
 
 O Governo decreta, nos termos da alínea a) do n.º 1 do artigo 201.º da Constituição, o seguinte:
-
-Artigo 1.º O preço de venda ao público constará obrigatoriamente dos bilhetes e fracções da Lotaria Nacional.
-
-Art. 2.º A importância destinada a prémios em cada lotaria não pode ser inferior a 54% nem superior a 65% do capital emitido.
-
-Art. 3.º Em cada lotaria continuará a constituir receita extraordinária da Caixa de Previdência dos Empregados da Assistência a percentagem de 0,225 do capital emitido.
-
-Art. 4.º - 1 - Os agentes oficiais têm direito a uma comissão não inferior a 12,5% nem superior a 13,5% sobre o preço referido no artigo 1.º, a fixar pela Mesa da Santa Casa da Misericórdia de Lisboa para a gerência da Lotaria Nacional.
-
-2 - As condições de admissão, suspensão e eliminação, bem assim os direitos e deveres dos agentes oficiais, constarão de regulamento a aprovar pela Mesa.
-
-Art. 5.º Os planos da lotaria e a lista oficial dos resultados dos sorteios serão tornados públicos pela Lotaria Nacional, devendo os primeiros ser reproduzidos no Diário da República.
-
-Art. 6.º Ficam sujeitos a prescrição os prémios que não forem exigidos dentro do prazo de seis meses contados desde o dia da extracção, os quais reverterão a favor da Misericórdia de Lisboa.
-
-Art. 7.º Mantêm-se em vigor a isenção de taxas e impostos estabelecidos no artigo 11.º do [Decreto-Lei n.º 24902](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24902-1935-467647), de 10 de Janeiro de 1935, que contudo deixa de ser aplicada aos vendedores ambulantes que forem agentes oficiais da Lotaria Nacional.
-
-Art. 8.º É reduzida para cinco minutos a tolerância referida no artigo 32.º do [Decreto n.º 12790](https://diariodarepublica.pt/dr/detalhe/decreto/12790-1926-143157), de 30 de Novembro de 1926.
-
-Art. 9.º Este diploma, com excepção do disposto no artigo 8.º, não se aplica às lotarias cujos planos tenham sido aprovados pela Mesa da Santa Casa da Misericórdia de Lisboa, para a gerência da Lotaria Nacional, em data anterior à da sua entrada em vigor.
-
-Mário Soares - Henrique Teixeira Queirós de Barros - Joaquim Jorge de Pinho Campinos - Armando Bacelar.
-
-Promulgado em 2 de Novembro de 1977.
-
-Publique-se.
-
-O Presidente da República, ANTÓNIO RAMALHO EANES.
