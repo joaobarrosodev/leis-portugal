@@ -4,17 +4,19 @@ O presente regulamento define requisitos de concepção ecológica para a coloca
 
 Os requisitos definidos pelo presente regulamento não são aplicáveis às seguintes lâmpadas para uso doméstico e lâmpadas destinadas a fins especiais:
 
-a) Lâmpadas com as seguintes coordenadas cromáticas x e y: — x < 0,200 ou x > 0,600; — y < – 2,3172 x^2^ + 2,3653 x – 0,2800 ou y > – 2,3172 x^2^ + 2,3653 x – 0,1000;
+a) Lâmpadas com as seguintes coordenadas cromáticas x e y:
 
 — x < 0,200 ou x > 0,600;
 
-— y < – 2,3172 x^2^ + 2,3653 x – 0,2800 ou y > – 2,3172 x^2^ + 2,3653 x – 0,1000;
+— y < – 2,3172 x^2^ + 2,3653 x – 0,2800 ou
+
+— y > – 2,3172 x^2^ + 2,3653 x – 0,1000;
 
 b) Lâmpadas direccionais;
 
 c) Lâmpadas com um fluxo luminoso inferior a 60 lúmenes ou superior a 12 000 lúmenes;
 
-d) Lâmpadas com: — 6 % ou mais da radiação total na gama de 250-780 nm situados na gama de 250-400 nm, — o pico de radiação na gama de 315-400 nm (UVA) ou de 280-315 nm (UVB);
+d) Lâmpadas com:
 
 — 6 % ou mais da radiação total na gama de 250-780 nm situados na gama de 250-400 nm,
 
