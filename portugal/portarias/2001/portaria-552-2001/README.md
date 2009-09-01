@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-09-02 | Portaria n.º 1048/2001 |
 | 2003-05-27 | Portaria n.º 431/2003 |
 | 2006-09-02 | Portaria n.º 867/2006 |
+| 2009-09-01 | Portaria n.º 973/2009 |
