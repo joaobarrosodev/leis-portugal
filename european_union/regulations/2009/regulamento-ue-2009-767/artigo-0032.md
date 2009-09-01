@@ -1,0 +1,9 @@
+###### Artigo 32.º — Normas transitórias
+
+1. Não obstante o disposto no segundo parágrafo do artigo 33.º, os alimentos para animais colocados no mercado ou rotulados em conformidade com as Directivas 79/373/CEE, 82/471/CEE, 93/74/CEE e 96/25/CE antes de 1 de Setembro de 2010 podem ser colocados ou continuar no mercado até ao esgotamento das existências.
+
+2. Não obstante o disposto no n.º 2 do artigo 8.º, os tipos de alimentos para animais referidos nesse artigo que já tenham sido colocados legalmente no mercado antes de 1 de Setembro 2010 podem ser colocados ou continuar no mercado até ter sido tomada uma decisão sobre o pedido de actualização da lista de utilizações pretendidas tal como referido no artigo 10.º, desde que essa aplicação tenha sido apresentada antes de 1 de Setembro de 2010.
+
+3. Não obstante o ponto 1 do anexo I do presente regulamento, as matérias-primas para alimentação animal podem ser colocadas no mercado e utilizadas até ter sido fixado o teor máximo específico de impurezas químicas resultantes do seu processo de fabrico e dos adjuvantes tecnológicos, desde que respeitem, pelo menos, as condições estabelecidas no ponto 1 do título II da Parte A do anexo da Directiva 96/25/CE. Todavia, esta excepção deixará de aplicar-se até 1 de Setembro de 2012.
+
+4. Podem ser aprovadas medidas a fim de facilitar a transição para a aplicação do presente regulamento. Em particular, podem ser especificadas as condições nos termos das quais os alimentos para animais podem ser rotulados em conformidade com o presente regulamento antes da data da sua aplicação. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, alterando-o ou completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 28.º.

@@ -1,0 +1,5 @@
+###### Artigo 8.º — Teor de aditivos nos alimentos para animais
+
+1. Sem prejuízo das condições de utilização previstas no acto legislativo que autoriza o respectivo aditivo para alimentação animal, as matérias-primas para alimentação animal e os alimentos complementares para animais não poderão conter aditivos incorporados com teores superiores a 100 vezes o teor máximo fixado no alimento completo, ou cinco vezes no caso dos coccidiostáticos e dos histomonostáticos.
+
+2. O limite de 100 vezes o teor máximo fixado no alimento completo referido no n.º 1 só pode ser ultrapassado se a composição dos produtos em causa respeitar o objectivo nutricional específico da utilização pretendida nos termos do artigo 10.º do presente regulamento. As condições de utilização desse alimento para animais são especificadas na lista de utilizações pretendidas. Os estabelecimentos controlados por um produtor desse alimento para animais que utilize os aditivos referidos no capítulo 2 do anexo IV ao Regulamento (CE) n.º 183/2005 têm de ser aprovados nos termos da alínea b) do n.º 1 do artigo 10.º desse regulamento.
