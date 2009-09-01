@@ -1,0 +1,23 @@
+## Anexo VII — [referido na alínea a) do n.º 7 do artigo 5.º]
+
+A partir de 1 de Janeiro de 2006 - 30 anos e 6 meses.
+
+A partir de 1 de Janeiro de 2007 - 31 anos.
+
+A partir de 1 de Janeiro de 2008 - 31 anos e 6 meses.
+
+A partir de 1 de Janeiro de 2009 - 32 anos.
+
+A partir de 1 de Janeiro de 2010 - 32 anos e 6 meses.
+
+A partir de 1 de Janeiro de 2011 - 33 anos.
+
+A partir de 1 de Janeiro de 2012 - 33 anos e 6 meses.
+
+A partir de 1 de Janeiro de 2013 - 34 anos.
+
+A partir de 1 de Janeiro de 2014 - 34 anos e 6 meses.
+
+A partir de 1 de Janeiro de 2015 - 35 anos e 3 meses.
+
+A partir de 1 de Janeiro de 2016 - 36 anos.
