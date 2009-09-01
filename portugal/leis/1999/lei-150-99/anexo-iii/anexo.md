@@ -62,6 +62,8 @@
 
 11.2.3 - Cartões modelo C ... (euro) 2
 
+11.3 - Jogos sociais do Estado: Euromilhões, Lotaria Nacional, Lotaria Instantânea, Totobola, Totogolo, Totoloto e Joker - incluídos no preço de venda da aposta - 4,5 %.
+
 12 - Licenças:
 
 12.1 - Para instalação ou exploração de máquinas electrónicas de diversão - por cada máquina e sobre o valor da taxa devida pela emissão da licença, no mínimo de (euro) 15 ... 20%
@@ -201,6 +203,8 @@
 27.1 - Trespasses de estabelecimento comercial, industrial ou agrícola - sobre o seu valor ... 5%
 
 27.2 - Subconcessões e trespasses de concessões feitos pelo Estado, pelas Regiões Autónomas ou pelas autarquias locais, para exploração de empresas ou de serviços de qualquer natureza, tenha ou não principiado a exploração sobre o seu valor ... 5%
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 175/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2009-493013), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

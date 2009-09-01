@@ -30,7 +30,7 @@ n) O crédito concedido por meio de conta poupança-ordenado, na parte em que n�
 
 o) Os actos, contratos e operações em que as instituições comunitárias ou o Banco Europeu de Investimentos sejam intervenientes ou destinatários;
 
-p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem única e exclusiva ou predominantemente fins de caridade, assistência ou beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades;
+p) O jogo do bingo e os jogos organizados por instituições de solidariedade social, pessoas colectivas legalmente equiparadas ou pessoas colectivas de utilidade pública que desempenhem única e, exclusiva ou predominantemente, fins de caridade, de assistência ou de beneficência, quando a receita se destine aos seus fins estatutários ou, nos termos da lei, reverta obrigatoriamente a favor de outras entidades, com excepção dos jogos sociais do Estado;
 
 q) (Revogada.)
 
@@ -43,6 +43,8 @@ s) Os registos e averbamentos relativos a veículo que utilize exclusivamente en
 3 - O disposto na alínea i) do n.º 1 não se aplica quando o sócio seja entidade domiciliada em território sujeito a regime fiscal privilegiado, a definir por portaria do Ministério das Finanças.
 
 4 - Mantêm-se em vigor as isenções nas transmissões gratuitas, constantes de acordos entre o Estado e quaisquer pessoas, de direito público ou privado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2009-493013), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

@@ -28,6 +28,8 @@ m) Conservadores e oficiais dos registos, em exclusivo, nos casos em que os acto
 
 n) As entidades ou profissionais que autentiquem os documentos particulares previstos na verba 15.8 da tabela geral, ou reconheçam as assinaturas neles apostas, com excepção daqueles que sejam relativos a crédito e garantias concedidos por instituições de crédito, sociedades financeiras ou outras entidades a elas legalmente equiparadas e por quaisquer outras instituições financeiras, e quando, nos termos da alínea n) do artigo 5.º, os contratos ou documentos lhes sejam apresentados para qualquer efeito legal.
 
+o) A Santa Casa da Misericórdia de Lisboa, relativamente aos contratos de jogo celebrados no âmbito dos jogos sociais do Estado, cuja organização e exploração se lhe encontre atribuída em regime de direito exclusivo.
+
 2 - Nas transmissões gratuitas, são sujeitos passivos do imposto as pessoas singulares para quem se transmitam os bens, sem prejuízo das seguintes regras:
 
 a) Nas sucessões por morte, o imposto é devido pela herança, representada pelo cabeça-de-casal, e pelos legatários;
@@ -35,6 +37,8 @@ a) Nas sucessões por morte, o imposto é devido pela herança, representada pel
 b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião, o imposto é devido pelos respectivos beneficiários.
 
 3 - Não obstante o disposto no n.º 1, nos actos ou contratos da verba 1.1 da tabela geral, são sujeitos passivos do imposto as pessoas singulares ou colectivas para quem se transmitam os bens.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2009-493013), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

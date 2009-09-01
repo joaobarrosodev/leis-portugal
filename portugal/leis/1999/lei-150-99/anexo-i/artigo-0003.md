@@ -10,7 +10,7 @@ a) Nas transmissões por morte, a herança e os legatários e, nas restantes tra
 
 b) No arrendamento e subarrendamento, o locador e o sublocador;
 
-c) Nas apostas, o apostador;
+c) Nas apostas, incluindo em todos os jogos sociais do Estado, o apostador;
 
 d) (Revogada.)
 
@@ -43,6 +43,8 @@ r) Na transferência de sede estatutária ou de direcção efectiva de uma socie
 s) Em quaisquer outros actos, contratos e operações, o requerente, o requisitante, o primeiro signatário, o beneficiário e o destinatário dos mesmos, bem como o prestador ou fornecedor de bens e serviços.
 
 4 - Nos contratos de trabalho, o encargo do imposto é pago pelo empregador.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 175/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2009-493013), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a Artigo 82.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 
