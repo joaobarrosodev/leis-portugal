@@ -13,3 +13,5 @@ c) Apreciação e discussão do curriculum vitae do candidato.
 3 - Trinta dias antes do início das provas o júri sorteará, na presença de todos os candidatos admitidos a concurso, de entre a totalidade dos temas propostos, cinco para cada candidato.
 
 4 - O sorteio dos dois temas a discutir por cada candidato realizar-se-á, na sua presença, quarenta e oito horas antes do início da respectiva discussão.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

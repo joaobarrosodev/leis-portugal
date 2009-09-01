@@ -1,13 +1,5 @@
-###### Artigo 19.º — (Candidatos aos concursos de provas públicas para professores-coordenadores)
+###### Artigo 19.º — Candidatos aos concursos para recrutamento de professores coordenadores
 
-Aos concursos de provas públicas para recrutamento de professores-coordenadores poderão apresentar-se:
+Aos concursos para recrutamento de professores coordenadores podem apresentar-se os detentores do grau de doutor obtido há mais de cinco anos na área para que é aberto concurso ou do título de especialista na mesma área.
 
-a) Os professores-coordenadores da disciplina ou área científica para que for aberto concurso de outra escola superior politécnica;
-
-b) Os professores-coordenadores da mesma ou de outra escola e de disciplina ou área científica considerada pelo conselho científico como afim daquela para que for aberto concurso;
-
-c) Os professores-adjuntos da disciplina ou área científica para que for aberto o concurso ou de disciplina ou área afim com, pelo menos, três anos de bom e efectivo serviço na categoria;
-
-d) Os candidatos referidos no n.º 3 do artigo 7.º do presente diploma;
-
-e) Os equiparados a professor-coordenador ou a professor-adjunto da mesma ou de outra escola da disciplina ou área científica para que for aberto o concurso ou de disciplinas ou área afim e que satisfaçam os requisitos de habilitações e de tempo de docência fixados no artigo 6.º do presente diploma.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

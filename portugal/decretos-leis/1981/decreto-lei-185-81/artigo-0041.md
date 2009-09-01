@@ -1,25 +1,57 @@
 ###### Artigo 41.º — (Serviço prestado em outras funções públicas)
 
-1 - É equiparado, para todos os efeitos legais, ao efectivo exercício de funções na carreira o serviço prestado pelo pessoal docente do ensino superior politécnico em alguma das seguintes situações:
+1 - Para além do que se encontre consagrado em legislação própria, é equiparado, para todos os efeitos legais, ao efectivo exercício de funções o serviço prestado pelo pessoal docente em alguma das seguintes situações:
 
-a) Presidente da República, membro do Governo da República ou dos governos regionais e deputado à Assembleia da República ou às assembleias regionais;
+a) Presidente da República;
 
-b) Procurador-geral da República, vice-procurador-geral da República e procurador geral-adjunto;
+b) Membro do Governo;
 
-c) Provedor de Justiça, provedor-adjunto ou membro da Comissão Constitucional;
+c) Procurador-Geral da República e membro do Conselho Consultivo da Procuradoria-Geral da República;
 
-d) Director-geral, inspector-geral ou funções equivalentes;
+d) Provedor de Justiça e provedor-adjunto;
 
-e) Presidente de instituto superior politécnico;
+e) Deputado à Assembleia da República;
 
-f) Governador civil ou presidente de câmara municipal;
+f) Juiz do Supremo Tribunal de Justiça e do Tribunal Constitucional;
 
-g) Presidente ou vice-presidente de organismos científicos, culturais ou de investigação de natureza oficial;
+g) Juiz do Supremo Tribunal Administrativo;
 
-h) Membro dos gabinetes dos titulares dos órgãos de soberania;
+h) Deputado à assembleia legislativa da região autónoma;
 
-i) Subdirector-geral do Ensino Superior;
+i) Membro do governo regional;
 
-j) Desempenho de outras funções dentro ou fora do País, desde que, por despacho ministerial, sejam reconhecidas de interesse nacional.
+j) Inspector-geral, subinspector-geral, secretário-geral, secretário-geral-adjunto, director-geral, subdirector-geral, presidente, vice-presidente e vogal de conselho directivo de instituto público ou equiparados;
 
-2 - O tempo de serviço prestado nas situações referidas no número anterior suspende, a requerimento dos interessados, a contagem dos prazos previstos neste diploma para obtenção das habilitações necessárias à permanência e progressão na carreira.
+l) Chefe da Casa Civil e assessor da Presidência da República;
+
+m) Chefe do gabinete e adjunto do gabinete de titulares dos demais órgãos de soberania;
+
+n) Presidente de câmara municipal e vereador a tempo inteiro;
+
+o) Governador civil e vice-governador civil;
+
+p) Chefe do gabinete ou membro do gabinete do Procurador-Geral da República;
+
+q) Funções, a tempo inteiro, em gabinete de membro do Governo;
+
+r) Assessor do gabinete dos juízes do Tribunal Constitucional;
+
+s) Titular, em regime a tempo inteiro, de órgão de gestão de instituições de ensino superior públicas;
+
+t) Membro dos órgãos de administração das entidades públicas empresariais;
+
+u) Funções em organizações internacionais de que Portugal seja membro, desde que autorizado nos termos previstos na lei;
+
+v) Desempenho de funções diplomáticas eventuais;
+
+x) Funções sindicais dirigentes a tempo inteiro;
+
+z) Director de hospital e director clínico de unidades de cuidados de saúde onde tenha lugar o ensino do curso de Medicina;
+
+aa) Funções em institutos de ciência e tecnologia nacionais, públicos ou privados de utilidade pública, ou internacionais;
+
+ab) Funções directivas em pessoas colectivas de direito privado de que façam parte instituições de ensino superior ou instituições financiadoras ou integrantes do sistema científico nacional.
+
+2 - O tempo de serviço prestado nas situações constantes do número anterior suspende a duração dos vínculos contratuais e, a pedido do interessado, outras obrigações que sejam previstas nos regulamentos da respectiva instituição de ensino superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

@@ -1,21 +1,15 @@
-###### Artigo 11.º — (Tramitação do processo de nomeação definitiva)
+###### Artigo 11.º — Período experimental
 
-1 - Até noventa dias antes do termo do período de nomeação provisória, os professores deverão apresentar ao conselho científico da sua escola um relatório pormenorizado da actividade pedagógica, científica e de investigação que hajam desenvolvido nesse período.
+1 - Aos períodos experimentais previstos nos contratos dos professores coordenadores principais, coordenadores e adjuntos é exclusivamente aplicável o disposto no presente Estatuto.
 
-2 - O conselho científico, na primeira reunião que se seguir à apresentação do relatório referido no número anterior, designará dois professores da área científica do interessado, com provimento definitivo em categoria igual ou superior, para, no prazo de trinta dias, emitirem parecer fundamentado sobre o relatório.
+2 - Durante o período experimental não pode haver lugar a cessação do contrato por iniciativa da instituição de ensino superior, salvo na sequência de procedimento disciplinar.
 
-3 - No caso de não haver na escola professores nas condições exigidas no número anterior e para os efeitos nele referidos, o conselho científico solicitará a outros estabelecimentos de ensino superior a designação dos professores necessários.
+3 - O tempo de serviço decorrido no período experimental concluído com manutenção do contrato de trabalho por tempo indeterminado é contado, para todos os efeitos legais, na carreira e categoria em causa.
 
-4 - O parecer emitido nos termos do n.º 2 do presente artigo será, de imediato, apreciado pelo conselho científico, devendo a deliberação que sobre ele recair ser tomada pela maioria dos seus membros.
+4 - O tempo de serviço decorrido no período experimental que se tenha concluído sem manutenção do contrato de trabalho por tempo indeterminado é contado, sendo o caso, na carreira e categoria às quais o trabalhador regressa.
 
-5 - Caso a deliberação do conselho científico seja negativa e o interessado declare desejar manter-se na carreira, ser-lhe-á prorrogado por mais três anos o período de nomeação provisória.
+5 - (Revogado.)
 
-6 - No termo do período de prorrogação da nomeação provisória o interessado submeter-se-á de novo ao processo previsto nos números anteriores.
+6 - (Revogado.)
 
-7 - Os docentes cujo relatório tenha obtido deliberação negativa do conselho científico no termo da prorrogação da nomeação provisória terão direito a ser colocados na Direcção-Geral de Recrutamento e Formação, a fim de serem transferidos para o quadro de qualquer departamento do Estado, em lugar compatível com as suas qualificações e sem prejuízo do vencimento que estiverem a auferir, desde que o requeiram no prazo máximo de trinta dias contados a partir do conhecimento da decisão daquele conselho.
-
-8 - De igual direito prevalecem os docentes que, nas condições previstas no n.º 5 do presente artigo, declarem não desejar manter-se na carreira.
-
-9 - Nos casos em que a deliberação do conselho científico seja favorável, a nomeação definitiva dos professores produz efeitos a partir do dia seguinte ao termo da nomeação anterior.
-
-10 - Aos professores que, no decurso do período de nomeação inicial, exercerem funções não docentes de interesse público, nos termos do disposto no artigo 41.º do presente diploma, será prorrogado o prazo de apresentação do relatório por período igual ao do exercício daquelas funções.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

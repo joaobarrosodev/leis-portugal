@@ -1,11 +1,13 @@
-###### Artigo 21.º — (Júris dos concursos documentais para recrutamento de assistentes e professores-adjuntos)
+###### Artigo 21.º — Nomeação dos júris
 
-1 - O conselho científico designará três professores-adjuntos ou professores-coordenadores da disciplina ou área científica para que for aberto o concurso a fim de procederem à análise dos documentos e ordenação fundamentada dos candidatos, de acordo com os prazos e critérios previamente fixados por aquele conselho.
+1 - Os júris dos concursos são nomeados por despacho do órgão máximo da instituição de ensino superior, nos termos fixados pelos respectivos Estatutos.
 
-2 - Nos concursos para recrutamento de professores-adjuntos os professores de igual categoria a incluir eventualmente no júri a que se refere o n.º 1 deverão ser de nomeação definitiva.
+2 - Quando a instituição de ensino superior não ministre cursos de mestrado na área ou áreas disciplinares para que o concurso é aberto, o júri é nomeado sob proposta do Conselho Coordenador dos Institutos Superiores Politécnicos.
 
-3 - O júri será presidido pelo professor mais antigo da categoria mais elevada.
+3 - (Revogado.)
 
-4 - No caso de não haver na escola professores nas condições exigidas nos números anteriores, o conselho científico solicitará a outros estabelecimentos de ensino superior a designação dos professores necessários.
+4 - (Revogado.)
 
-5 - A ordenação dos candidatos deverá ser homologada pelo conselho científico, em reunião a convocar expressamente pelo presidente, no prazo máximo de dez dias, contados a partir da data em que dela tiver tomado conhecimento.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

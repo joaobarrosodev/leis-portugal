@@ -1,13 +1,25 @@
-###### Artigo 22.º — (Júri dos concursos de provas públicas para professor-adjunto)
+###### Artigo 22.º — Composição dos júris
 
-1 - O júri do concurso de provas públicas para recrutamento de professores-adjuntos para área de ensino predominantemente técnica, a nomear por despacho do Ministro da Educação e Ciência, sob proposta do conselho científico da escola superior onde se verifiquem as vagas para que for aberto concurso, será constituído por:
+1 - A composição dos júris dos concursos para professor coordenador e professor adjunto obedece, designadamente, às seguintes regras:
 
-a) O presidente do instituto superior politécnico ou o presidente do órgão directivo da escola, no caso de esta não estar integrada num instituto, que presidirá;
+a) Serem constituídos:
 
-b) Três ou mais professores-coordenadores ou professores-adjuntos da área de ensino a que as provas respeitem, devendo um deles, pelo menos, ser de estabelecimento de ensino superior diferente daquele em que se realizem.
+i) Por docentes de instituições de ensino superior politécnicas nacionais públicas pertencentes a categoria superior àquela para que é aberto concurso ou à própria categoria quando se trate de concurso para professor coordenador;
 
-2 - Sempre que o conselho científico o julgue necessário poderá propor a agregação ao júri de uma ou duas individualidades de reconhecida competência no domínio técnico ou profissional em que for aberto o concurso.
+ii) Por outros professores ou investigadores, nacionais ou estrangeiros, com aplicação, com as devidas adaptações, da regra constante da subalínea anterior;
 
-3 - No caso de não haver na escola professores nas condições exigidas na alínea b) do n.º 1 e para os efeitos nele referidos, o conselho científico solicitará a outros estabelecimentos de ensino superior a indicação dos professores necessários.
+iii) Por especialistas de reconhecido mérito, nacionais ou estrangeiros, de instituições públicas ou privadas, tendo em consideração a sua qualificação académica e a sua especial competência no domínio em causa;
 
-4 - O presidente do instituto superior politécnico poderá delegar a presidência do júri no presidente do órgão directivo da escola, que a poderá delegar ou subdelegar no presidente do conselho científico ou no professor mais antigo da categoria mais elevada.
+b) Serem em número não inferior a cinco nem superior a nove;
+
+c) Serem todos pertencentes à área ou áreas disciplinares para que é aberto o concurso;
+
+d) Serem compostos maioritariamente por individualidades externas à instituição de ensino superior.
+
+2 - (Revogado.)
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

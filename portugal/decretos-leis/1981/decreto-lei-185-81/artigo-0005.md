@@ -1,3 +1,5 @@
-###### Artigo 5.º — (Acesso à categoria de professor-adjunto)
+###### Artigo 5.º — Recrutamento de professores adjuntos
 
-Têm acesso à categoria de professor-adjunto os assistentes com, pelo menos, três anos de bom e efectivo serviço na categoria, que tenham obtido um diploma de estudos graduados ou estejam habilitados com o grau de mestre ou equivalente e sejam seleccionados em concurso documental a realizar para o efeito nos termos dos artigos 15.º e seguintes.
+Os professores adjuntos são recrutados exclusivamente por concurso documental nos termos do presente Estatuto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

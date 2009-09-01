@@ -1,11 +1,41 @@
-###### Artigo 23.º — (Júri dos concursos de provas públicas para professor-coordenador)
+###### Artigo 23.º — Funcionamento dos júris
 
-1 - O júri do concurso de provas públicas para recrutamento de professores-coordenadores, a nomear por despacho do Ministro da Educação e Ciência, sob proposta do conselho científico da escola superior onde se verifiquem as vagas para que for aberto o concurso, será constituído por:
+1 - Os júris:
 
-a) O presidente do instituto superior politécnico ou o presidente do órgão directivo da escola, no caso de esta não estar integrada num instituto, que presidirá;
+a) São presididos pelo órgão máximo da instituição de ensino superior ou por um professor da instituição de ensino superior por ele nomeado;
 
-b) Três ou mais professores-coordenadores da disciplina ou área científica a que as provas respeitem, devendo um deles, pelo menos, ser de estabelecimento de ensino superior diferente daquele em que se realizem.
+b) Deliberam através de votação nominal fundamentada nos critérios de selecção adoptados e divulgados, não sendo permitidas abstenções;
 
-2 - No caso de não haver na escola professores nas condições exigidas na alínea b) do número anterior e para os efeitos nele referidos, o conselho científico solicitará a outros estabelecimentos de ensino superior a indicação dos professores necessários.
+c) Só podem deliberar quando estiverem presentes pelo menos dois terços dos seus vogais e quando a maioria dos vogais presentes for externa.
 
-3 - O presidente do instituto superior politécnico poderá delegar a presidência do júri no presidente do órgão directivo da escola, que a poderá delegar ou subdelegar no presidente do conselho científico ou no professor mais antigo da categoria mais elevada da escola.
+2 - O presidente do júri tem voto de qualidade e só vota:
+
+a) Quando seja professor ou investigador da área ou áreas disciplinares para que o concurso foi aberto; ou
+
+b) Em caso de empate.
+
+3 - As reuniões do júri de natureza preparatória da decisão final:
+
+a) Podem ser realizadas por teleconferência;
+
+b) Podem, excepcionalmente, por iniciativa do seu presidente, ser dispensadas sempre que, ouvidos, por escrito, num prazo por este fixado, nenhum dos vogais solicite tal realização, e todos se pronunciem no mesmo sentido.
+
+4 - Sempre que entenda necessário, o júri pode:
+
+a) Solicitar aos candidatos a entrega de documentação complementar relacionada com o currículo apresentado;
+
+b) Decidir promover audições públicas, em igualdade de circunstâncias para todos os candidatos.
+
+5 - Das reuniões do júri são lavradas actas contendo, designadamente, um resumo do que nelas tenha ocorrido, bem como os votos emitidos por cada um dos seus membros e respectiva fundamentação.
+
+6 - O júri deve proceder à apreciação fundamentada, por escrito, em documentos por ele elaborados e aprovados e integrados nas suas actas:
+
+a) Do desempenho técnico-científico e profissional do candidato com base na análise dos trabalhos e actividades constantes do currículo, designadamente dos que hajam sido seleccionados pelo candidato como mais representativos;
+
+b) Da capacidade pedagógica do candidato, tendo designadamente em consideração a análise da qualidade e extensão da sua prática pedagógica anterior;
+
+c) De outras actividades relevantes para a missão da instituição de ensino superior que hajam sido desenvolvidas pelo candidato.
+
+7 - Considerando os aspectos a que se referem os números anteriores, o júri deve proceder à elaboração de uma lista ordenada dos candidatos que hajam sido aprovados em mérito absoluto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

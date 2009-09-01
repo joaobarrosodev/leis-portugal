@@ -11,3 +11,5 @@
 5 - As escolas deverão comunicar à entidade competente para a autorização dos contratos, no prazo de dez dias, a entrada em funções do pessoal docente e auxiliar de ensino a contratar por urgente conveniência de serviço.
 
 6 - Se a comunicação a que se refere o número anterior não for feita dentro do prazo estabelecido, considera-se que, para todos os efeitos legais, e nomeadamente para os previstos no n.º 3 do presente artigo, o proposto entrou em funções dez dias antes da data da recepção da comunicação.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

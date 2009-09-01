@@ -11,3 +11,5 @@ c) Apreciação e discussão do currículo científico e pedagógico do candidat
 2 - As provas referidas no número anterior deverão revelar capacidade científica, técnica e pedagógica para o desempenho das funções compreendidas na categoria de professor-coordenador.
 
 3 - Os candidatos que se apresentem habilitados com doutoramento na área para que for aberto o concurso e os que tenham sido aprovados em mérito absoluto em anterior concurso para professor-coordenador serão dispensados da prova referida na alínea b) do n.º 1 do presente artigo.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

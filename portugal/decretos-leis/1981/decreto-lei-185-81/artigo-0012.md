@@ -1,7 +1,9 @@
-###### Artigo 12.º — (Provimento do pessoal especialmente contratado)
+###### Artigo 12.º — Contratação de professores convidados
 
-1 - O pessoal docente equiparado nos termos dos n.os 1, 2, 3 e 4 do artigo 8.º do presente diploma, bem como os encarregados de trabalhos a que se refere o n.º 5 do mesmo preceito, serão providos mediante contrato com duração inicial de um ano, renovável por períodos bienais.
+1 - Os professores convidados são contratados a termo certo, em regime de tempo parcial, nos termos da lei e de regulamento a aprovar por cada instituição de ensino superior.
 
-2 - As renovações a que se refere o número anterior deverão ser expressas e fundamentadas em deliberação favorável do conselho científico.
+2 - Se, excepcionalmente, e nos termos do regulamento respectivo, forem contratados em regime de dedicação exclusiva ou de tempo integral, o contrato e as suas renovações não podem ter uma duração superior a quatro anos.
 
-3 - Quando tal se justifique, os contratos do pessoal a que se refere o artigo 8.º poderão ser celebrados por período de duração inferior a um ano.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

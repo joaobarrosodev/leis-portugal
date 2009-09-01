@@ -1,3 +1,5 @@
-###### Artigo 6.º — (Acesso à categoria de professor-coordenador)
+###### Artigo 6.º — Recrutamento de professores coordenadores
 
-Têm acesso à categoria de professor-coordenador os professores-adjuntos com, pelo menos, três anos de bom e efectivo serviço na categoria, que sejam seleccionados em concurso de provas públicas a realizar para o efeito nos termos dos artigos 15.º e seguintes.
+Os professores coordenadores são recrutados exclusivamente por concurso documental nos termos do presente Estatuto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

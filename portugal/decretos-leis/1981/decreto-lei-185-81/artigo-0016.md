@@ -1,21 +1,17 @@
-###### Artigo 16.º — (Conteúdo dos editais dos concursos)
+###### Artigo 16.º — Órgão máximo da instituição de ensino superior
 
-1 - Dos editais dos concursos documentais deverão constar, além de outros julgados pertinentes pelos conselhos científicos das escolas interessadas, os seguintes elementos:
+1 - Compete ao órgão máximo da instituição de ensino superior, nos termos fixados nos respectivos Estatutos:
 
-a) Disciplina ou área científica e categorias para que é aberto o concurso:
+a) A decisão de abrir concurso;
 
-b) Disciplinas e áreas científicas afins, quando existam;
+b) A homologação das deliberações finais dos júris dos concursos;
 
-c) Número de exemplares do curriculum vitae a apresentar pelos candidatos;
+c) A decisão final sobre a contratação.
 
-d) Critérios de selecção e ordenação dos candidatos.
+2 - (Revogado.)
 
-2 - Dos editais dos concursos de provas públicas para recrutamento de professores-adjuntos nos termos do n.º 2 do artigo 7.º deverá constar, além dos elementos referidos nas alíneas a), b) e c) do número anterior e de outros julgados pertinentes pelos conselhos científicos das escolas interessadas, a indicação do número de exemplares do estudo a propor pelo candidato, nos termos da alínea b) do n.º 1 do artigo 25.º
+3 - (Revogado.)
 
-3 - Dos editais dos concursos de provas públicas para recrutamento de professores-coordenadores deverão constar, além dos elementos referidos nas alíneas a), b) e c) do n.º 1 e de outros julgados pertinentes pelos conselhos científicos das escolas interessadas, os seguintes:
+4 - A prática dos actos a que se refere o n.º 1 depende, nos termos da lei, da existência de cabimento orçamental.
 
-a) Número de exemplares da lição a que se refere a alínea a) do n.º 1 do artigo 26.º;
-
-b) Número de exemplares da dissertação a que se refere a alínea b) do n.º 1 do artigo 26.º;
-
-c) Número de exemplares de cada um dos trabalhos mencionados no curriculum vitae.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

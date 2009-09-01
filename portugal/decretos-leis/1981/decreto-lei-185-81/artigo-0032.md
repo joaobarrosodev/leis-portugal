@@ -1,9 +1,11 @@
-###### Artigo 32.º — (Programas das disciplinas)
+###### Artigo 32.º — Programas das unidades curriculares
 
-1 - Os programas das disciplinas são coordenados, em cada escola superior, por todos os professores-coordenadores da respectiva área científica, tendo em conta as orientações genéricas do conselho científico.
+1 - Os programas das unidades curriculares são fixados de forma coordenada pelos órgãos legal e estatutariamente competentes de cada instituição de ensino superior.
 
-2 - Na coordenação referida no número anterior os professores-coordenadores serão coadjuvados pelos professores-adjuntos da mesma área científica.
+2 - As instituições de ensino superior devem promover uma adequada divulgação dos programas das unidades curriculares, bem como de toda a informação a eles associada, designadamente objectivos, bibliografia e sistema de avaliação, através dos respectivos sítios na Internet.
 
-3 - Quando numa disciplina ou área científica não preste serviço qualquer professor-coordenador, a coordenação a que se referem os números anteriores caberá ao professor-adjunto ou, no caso de existir mais de um, ao conjunto de professores-adjuntos daquela área.
+3 - (Revogado.)
 
-4 - Antes do início de cada ano lectivo os conselhos científicos deverão promover junto dos órgãos directivos da escola a publicação de resumos dos programas das diferentes disciplinas a leccionar, bem como a afixação da estrutura e funcionamento dos cursos, planificação de aulas e divulgação de outras actividades escolares previstas.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

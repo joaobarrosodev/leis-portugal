@@ -1,6 +1,6 @@
 ###### Artigo 35.º — (Vencimentos e remunerações)
 
-1 - Os vencimentos correspondentes às categorias da carreira do pessoal docente do ensino superior politécnico previstas no artigo 2.º e os vencimentos dos encarregados de trabalhos são os constantes do mapa anexo ao presente diploma.
+1 - O regime remuneratório aplicável aos professores de carreira e ao pessoal docente contratado para além da carreira consta de diploma próprio.
 
 2 - Os professores-coordenadores que possuam o título de agregado e contem com, pelo menos, cinco anos de serviço docente efectivo nas categorias de professor-adjunto e ou de professor-coordenador serão abonados pela letra A da tabela de vencimentos do funcionalismo público.
 
@@ -24,6 +24,10 @@ d) Ajudas do custo;
 
 e) Despesas de deslocação.
 
-8 - O pessoal contratado em regime de tempo parcial será remunerado proporcionalmente ao número total de horas de serviço semanal contratualmente fixado nos termos do n.º 5 do artigo 34.º, devendo a remuneração ficar compreendida entre um mínimo de 20% e um máximo de 60% do vencimento da categoria a que for equiparado.
+8 - O pessoal docente em regime de tempo parcial aufere uma remuneração igual a uma percentagem do vencimento para o regime de tempo integral correspondente à categoria e nível remuneratório para que é convidado, proporcionada à percentagem desse tempo contratualmente fixada.
+
+9 - O regime remuneratório dos monitores é o previsto no n.º 7 do artigo 74.º do Decreto-Lei n.º 448/79, de 13 de Novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a [Decreto-Lei n.º 69/88 - Diário da República n.º 52/1988, Série I de 1988-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1988-287590), em vigor a partir de 1988-03-08

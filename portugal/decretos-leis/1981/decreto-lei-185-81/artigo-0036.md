@@ -1,13 +1,15 @@
-###### Artigo 36.º — (Dispensa de serviço docente)
+###### Artigo 36.º — Dispensa de serviço docente dos professores
 
-1 - O pessoal da carreira docente do ensino superior politécnico poderá, sem perda ou diminuição de quaisquer dos seus direitos, ser dispensado da prestação de serviço docente efectivo por motivos de actualização científica e técnica.
+1 - No termo de cada sexénio de efectivo serviço, podem os professores coordenadores principais, coordenadores e adjuntos, sem perda ou lesão de quaisquer dos seus direitos, requerer a dispensa da actividade docente pelo período de um ano escolar, para fins de actualização científica e técnica e de realização de trabalhos de investigação ou publicação de trabalhos incompatíveis com a manutenção das suas tarefas escolares correntes.
 
-2 - A dispensa a que se refere o número anterior, que não poderá ser superior a seis meses em cada triénio, será concedida por deliberação do conselho científico da respectiva escola, por uma só vez ou interpoladamente.
+2 - Podem ser concedidas licenças sabáticas parciais, não acumuláveis com as previstas no número anterior, por períodos de seis meses após cada triénio de efectivo serviço.
 
-3 - No prazo de trinta dias após o termo de cada período de dispensa, o docente fará entrega ao conselho científico da escola de relatório circunstanciado das actividades desenvolvidas, sob pena de reposição dos vencimentos auferidos durante a dispensa.
+3 - O período de licença sabática não é considerado para a contagem do sexénio ou triénio a que se referem os números anteriores.
 
-4 - No caso de o conselho científico se pronunciar desfavoravelmente acerca do relatório apresentado, o docente não poderá beneficiar de novas dispensas no triénio imediato.
+4 - Uma vez terminada a licença sabática a que se referem os números anteriores, o professor contrai a obrigação de, no prazo máximo de dois anos, apresentar ao conselho técnico-científico da instituição de ensino superior os resultados do seu trabalho, sob pena de, quando assim o não faça, vir a ser compelido a repor as quantias correspondentes às remunerações auferidas durante aqueles períodos.
 
-5 - Os assistentes contratados em regime de tempo integral poderão, sem perda ou diminuição de quaisquer dos seus direitos, ser dispensados total ou parcialmente da prestação de serviço docente efectivo a fim de obterem os graus académicos necessários à progressão na carreira.
+5 - Independentemente do disposto nos números anteriores, os professores em regime de dedicação exclusiva ou de tempo integral podem ser dispensados do serviço docente, mediante decisão do órgão máximo da instituição de ensino superior, sob proposta do conselho técnico-científico, por períodos determinados, para a realização de projectos de investigação ou extensão.
 
-6 - A dispensa a que se refere o número anterior não poderá exceder o período máximo de dois anos.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

@@ -11,3 +11,5 @@
 5 - O resultado final será expresso pelas fórmulas de Aprovado e Recusado.
 
 6 - No caso de haver mais de um candidato para a mesma vaga, o júri votará primeiramente o mérito absoluto de cada candidato e, em seguida, classificá-los-á em mérito relativo.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01

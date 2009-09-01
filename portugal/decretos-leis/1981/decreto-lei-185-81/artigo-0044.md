@@ -1,13 +1,15 @@
-###### Artigo 44.º — (Antiguidade e precedência)
+###### Artigo 44.º — Precedência
 
-1 - Em cada escola e para efeitos de precedência, a antiguidade dos professores-coordenadores e dos professores-adjuntos contar-se-á a partir da data da primeira posse, nessa escola, para as respectivas categorias.
+1 - As regras para efeitos de precedência entre os docentes são fixadas em regulamento aprovado pelo órgão legal e estatutariamente competente da instituição de ensino superior.
 
-2 - Quando dois ou mais professores-coordenadores tomem posse no mesmo dia, a precedência será determinada pela data da aprovação no concurso de provas públicas previsto no artigo 15.º do presente diploma.
+2 - (Revogado.)
 
-3 - Quando dois ou mais professores-adjuntos tomem posse no mesmo dia, a precedência será determinada pela data da obtenção do grau de mestrado ou do diploma de estudos graduados.
+3 - (Revogado.)
 
-4 - Se nas situações previstas nos n.os 2 e 3 se mantiver a mesma antiguidade, atender-se-á à data da posse na categoria imediatamente anterior.
+4 - (Revogado.)
 
-5 - Os órgãos directivos elaborarão, até 31 de Março de cada ano, a lista de antiguidade do pessoal docente da respectiva escola, tendo em conta o tempo de serviço reportado a 31 de Dezembro do ano anterior, para subsequente remessa à Direcção-Geral do Ensino Superior.
+5 - (Revogado.)
 
-6 - As listas serão tornadas públicas por meio de afixação em locais visíveis da escola, podendo os interessados, nos trinta dias seguintes, deduzir as reclamações que julgarem pertinentes perante os órgãos directivos da escola.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2009-488490), em vigor a partir de 2009-09-01
