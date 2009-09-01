@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Distribuição das receitas para prémios
 
-1 - Da receita de cada concurso, constituída pelo valor do montante total das apostas admitidas, é destinada a prémios a importância correspondente a 55%.
+1 - Da receita de cada concurso, constituída pelo valor do montante total das apostas admitidas, é destinada a prémios a importância correspondente a 60 %.
 
 2 - A importância destinada a prémios, depois de deduzidos os encargos legais que sobre ela recaírem, é dividida pelas quatro categorias de prémios do seguinte modo:
 
@@ -46,10 +46,8 @@ a) Nos concursos normais, ao montante do prémio Super 14 do concurso normal ime
 
 b) Nos concursos extraordinários, ao montante do Super 14 do segundo concurso subsequente.
 
-12 - Se o prémio Super 14 não vier a ser atribuído durante oito concursos consecutivos, o montante acumulado acrescerá ao montante do prémio Super 14 do concurso imediatamente seguinte, ou, caso não haja qualquer recibo com direito ao prémio Super 14, ao montante do 1.º prémio desse concurso.
+12 - A importância de cada classe de prémios é repartida em quinhões iguais pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 3, arredondada para a quantia em cêntimos imediatamente inferior.
 
-13 - Se a situação de ausência dos prémios descrita no número anterior se mantiver, o montante acumulado transitará, nos mesmos termos, para o 1.º concurso subsequente e assim sucessivamente até ser atribuído.
+13 - Se o quinhão de cada uma das apostas com direito a prémio for menor do que o quinhão que cabe a cada uma das apostas com direito a prémio da categoria imediatamente inferior, os montantes correspondentes às duas categorias são adicionados, sendo o total dividido entre ambas, em quinhões iguais.
 
-14 - A importância de cada classe de prémios é repartida em quinhões iguais pelas apostas premiadas de cada uma das categorias de prémios referidas no n.º 3, arredondada para a quantia em cêntimos imediatamente inferior.
-
-15 - Se o quinhão de cada uma das apostas com direito a prémio for menor do que o quinhão que cabe a cada uma das apostas com direito a prémio da categoria imediatamente inferior, os montantes correspondentes às duas categorias são adicionados, sendo o total dividido entre ambas, em quinhões iguais.
+> Alterado pelo/a [Portaria n.º 973/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/973-2009-488495), em vigor a partir de 2009-09-01
