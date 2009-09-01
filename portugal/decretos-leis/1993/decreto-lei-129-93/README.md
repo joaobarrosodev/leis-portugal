@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1997-09-17 | leis-portugal (ato por identificar) |
 | 2007-10-09 | Lei n.º 62/2007 |
+| 2009-09-01 | Decreto-Lei n.º 204/2009 |
