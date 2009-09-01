@@ -17,3 +17,5 @@ a) Com a obtenção do diploma do ensino básico;
 b) Independentemente da obtenção do diploma, no final do ano lectivo em que os alunos perfazem 15 anos de idade, com excepção das situações em que é permitido o adiamento da matrícula.
 
 7 - Tem carácter facultativo a frequência do ensino básico após a cessação da escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 85/2009 - Diário da República n.º 166/2009, Série I de 2009-08-27](https://diariodarepublica.pt/dr/detalhe/lei/85-2009-488826), em vigor a partir de 2009-09-01
