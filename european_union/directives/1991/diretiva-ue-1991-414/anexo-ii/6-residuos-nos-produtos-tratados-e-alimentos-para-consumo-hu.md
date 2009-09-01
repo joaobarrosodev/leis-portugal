@@ -8,7 +8,7 @@ i) As informações fornecidas, juntamente com as respeitantes a uma ou mais pre
 
 ii) Deve ser fornecida uma descrição pormenorizada (especificação) do material utilizado, conforme previsto no ponto 1.11.
 
-iii) Os estudos devem ser realizados em conformidade com as directrizes relativas aos métodos de ensaio regulamentares de resíduos de produtos fitofarmacêuticos nos alimentos para consumo humano ([^26^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0031)).
+iii) Os estudos devem ser realizados em conformidade com as directrizes relativas aos métodos de ensaio regulamentares de resíduos de produtos fitofarmacêuticos nos alimentos para consumo humano ([^26^](http://publications.europa.eu/resource/cellar/8ced39ab-0093-4b96-9d84-87ba511ff690.0017.03/DOC_1#E0031)).
 
 iv) Sempre que necessário, os dados devem ser analisados utilizando métodos estatísticos adequados. A análise estatística deve ser apresentada na íntegra.
 

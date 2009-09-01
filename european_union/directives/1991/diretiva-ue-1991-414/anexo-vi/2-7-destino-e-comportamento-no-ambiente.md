@@ -22,7 +22,7 @@ d) O nível natural do microrganismo sempre que seja indígena;
 
 e) Informação acerca do destino e do comportamento nos diferentes elementos do ambiente;
 
-f) Eventualmente, informação sobre a potencial interferência com sistemas de análise usados no controlo da qualidade da água potável previstos na Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^69^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0074));
+f) Eventualmente, informação sobre a potencial interferência com sistemas de análise usados no controlo da qualidade da água potável previstos na Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^69^](http://publications.europa.eu/resource/cellar/8ced39ab-0093-4b96-9d84-87ba511ff690.0017.03/DOC_1#E0074));
 
 g) Eventualmente, outras utilizações de produtos fitofarmacêuticos que contenham a mesma substância activa ou que dêem origem aos mesmos resíduos, autorizadas na área de utilização prevista.
 

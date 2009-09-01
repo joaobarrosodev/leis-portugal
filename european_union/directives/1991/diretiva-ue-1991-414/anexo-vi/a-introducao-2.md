@@ -26,7 +26,7 @@ c) Terão em conta outras informações técnicas ou científicas de que possam 
 
 8. Os Estados-Membros devem ter em consideração todos os documentos de orientação comunicados ao Comité Permanente da Cadeia Alimentar e da Saúde Animal (CPCASA).
 
-9. No respeitante aos microrganismos geneticamente modificados, deve ter-se em conta a Directiva 2001/18/CE do Parlamento Europeu e do Conselho de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^67^](http://publications.europa.eu/resource/cellar/143a544e-a91e-4f03-905a-f4cf707c7e6f.0017.03/DOC_1#E0072)). Deve fornecer-se a avaliação completada no quadro da referida directiva, que será tida em devida conta.
+9. No respeitante aos microrganismos geneticamente modificados, deve ter-se em conta a Directiva 2001/18/CE do Parlamento Europeu e do Conselho de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^67^](http://publications.europa.eu/resource/cellar/8ced39ab-0093-4b96-9d84-87ba511ff690.0017.03/DOC_1#E0072)). Deve fornecer-se a avaliação completada no quadro da referida directiva, que será tida em devida conta.
 
 10. Definições e explicação de termos no domínio da microbiologia
 
