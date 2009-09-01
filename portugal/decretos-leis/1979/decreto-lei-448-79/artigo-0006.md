@@ -1,9 +1,25 @@
-###### Artigo 6.º — (Coordenação e distribuição do serviço docente dos professores)
+###### Artigo 6.º — Serviço dos docentes
 
-1 - Sempre que numa disciplina, grupo de disciplinas ou departamento preste serviço mais de um professor catedrático, o conselho científico da escola poderá designar, de entre eles, aquele a quem para os fins fixados no artigo anterior caberá a coordenação das actividades correspondentes.
+1 - Cada instituição de ensino superior aprova um regulamento de prestação de serviço dos docentes, o qual deve ter em consideração, designadamente:
 
-2 - Quando numa disciplina, grupo de disciplinas ou departamento não preste serviço qualquer professor catedrático, poderá o conselho científico nomear um professor associado, ao qual caberá a coordenação referida no número antecedente.
+a) Os princípios adoptados pela instituição na sua gestão de recursos humanos;
 
-3 - Os conselhos científicos distribuirão o serviço docente por forma que todos os professores catedráticos tenham a seu cargo a regência de disciplinas dos cursos de licenciatura, de cursos de pós-graduação ou a direcção de seminários, devendo, sempre que possível, ser distribuído idêntico serviço aos professores associados e aos professores auxiliares.
+b) O plano de actividades da instituição;
+
+c) O desenvolvimento da actividade científica;
+
+d) Os princípios informadores do Processo de Bolonha.
+
+2 - O regulamento de prestação de serviço dos docentes abrange todas as funções que lhes competem, nos termos dos artigos 4.º e 5.º, e deve, designadamente, nos termos por ele fixados:
+
+a) Permitir que os professores de carreira, numa base de equilíbrio plurianual, por um tempo determinado, se possam dedicar, total ou parcialmente, a qualquer das componentes da actividade académica;
+
+b) Permitir que os professores de carreira possam, a seu pedido, participar noutras instituições, designadamente de ciência e tecnologia, sem perda de direitos.
+
+3 - A distribuição de serviço dos docentes é feita pelo órgão legal e estatutariamente competente, de acordo com o regulamento a que se refere o presente artigo.
+
+4 - Compete a cada docente propor o quadro institucional que melhor se adeqúe ao exercício da investigação que deve desenvolver.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 19/80 - Diário da República n.º 162/1980, Série I de 1980-07-16](https://diariodarepublica.pt/dr/detalhe/lei/19-1980-471325), em vigor a partir de 1980-07-17, produz efeitos a partir de 1979-12-01

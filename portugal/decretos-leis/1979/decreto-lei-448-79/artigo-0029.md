@@ -14,4 +14,6 @@ b) Requerido a admissão às provas de aptidão pedagógica e capacidade cientí
 
 5 - Para efeitos do disposto no n.º 4 considera-se o termo do ano escolar coincidente com o fim da época de exames de recurso.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 381/85 - Diário da República n.º 223/1985, Série I de 1985-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984), em vigor a partir de 1985-10-02

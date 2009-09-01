@@ -1,5 +1,7 @@
-###### Artigo 51.º — (Prazo de proferimento da decisão)
+###### Artigo 51.º — Prazo de proferimento da decisão
 
-1 - O júri deverá decidir no prazo máximo de noventa dias a contar da data da publicação do despacho da sua constituição.
+1 - O prazo de proferimento das decisões finais dos júris não pode ser superior a 90 dias seguidos, contados a partir da data limite para a apresentação das candidaturas.
 
-2 - Nos casos de manifesta acumulação de serviço de concursos ou exames dos seus membros poderá o júri submeter a despacho ministerial a proposta de prorrogação, por mais sessenta dias, do prazo fixado no número anterior.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01

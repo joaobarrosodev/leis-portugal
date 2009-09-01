@@ -1,5 +1,7 @@
-###### Artigo 66.º — (Sumários)
+###### Artigo 66.º — Sumários
 
-1 - Cada docente deve elaborar um sumário descritivo e preciso da matéria leccionada, para ser afixado ou distribuído aos alunos no decurso ou no final de cada aula teórica, prática ou teórico-prática.
+1 - Os docentes elaboram sumário de cada aula, contendo a indicação da matéria leccionada com referência ao programa da unidade curricular, o qual é dado a conhecer aos alunos através dos meios fixados em regulamento da instituição de ensino superior.
 
-2 - Os sumários constituem, em cada ano lectivo, o desenvolvimento dos respectivos programas e a indicação das matérias obrigatórias para as provas.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01

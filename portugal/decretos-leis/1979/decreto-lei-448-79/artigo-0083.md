@@ -1,7 +1,27 @@
-###### Artigo 83.º — (Aposentação)
+###### Artigo 83.º — Aposentação e reforma
 
-1 - O pessoal docente tem direito a aposentação nos termos da lei geral.
+1 - O pessoal docente tem direito a aposentação ou reforma nos termos da lei geral.
 
-2 - Ao professor aposentado por limite de idade cabe a designação de professor jubilado.
+2 - Ao professor aposentado ou reformado por limite de idade cabe a designação de professor jubilado.
 
-3 - Os professores jubilados, uma vez autorizados pelo conselho científico respectivo, gozam da faculdade de leccionar disciplinas não incluídas nos planos de estudo obrigatórios de uma escola ou departamento, bem como de prosseguir trabalhos de investigação ou de direcção de publicações da escola ou instituição a que pertençam, sem qualquer outra remuneração que não seja a da pensão recebida.
+3 - Os professores aposentados, reformados ou jubilados podem:
+
+a) Ser orientadores de dissertações de mestrado e de teses de doutoramento;
+
+b) Ser membros dos júris para atribuição dos graus de mestre e de doutor;
+
+c) Ser membros dos júris para atribuição dos títulos de agregado, de habilitação e de especialista;
+
+d) Investigar em instituições de ensino superior ou de investigação científica.
+
+4 - Os professores aposentados, reformados ou jubilados podem, ainda, a título excepcional, quando se revele necessário, tendo em consideração a sua especial competência num determinado domínio:
+
+a) Ser membros dos júris dos concursos abrangidos pelo presente Estatuto, pelo Estatuto da Carreira do Pessoal Docente do Ensino Superior Politécnico e pelo Estatuto da Carreira de Investigação Científica;
+
+b) Leccionar, em situações excepcionais, em instituições de ensino superior, não podendo, contudo, satisfazer necessidades permanentes de serviço docente.
+
+5 - Ao exercício das funções identificadas na alínea b) do número anterior, quando remunerado e em situação de trabalho dependente, é aplicável o regime constante, conforme o caso, do Estatuto da Aposentação ou da legislação da segurança social, cabendo a autorização ao órgão legal e estatutariamente competente da instituição de ensino superior em causa.
+
+6 - Para efeitos de integração em júris de uma instituição de ensino superior, os professores aposentados, reformados ou jubilados dessa instituição não são considerados membros externos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01

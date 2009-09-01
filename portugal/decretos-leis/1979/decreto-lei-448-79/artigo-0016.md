@@ -1,7 +1,9 @@
-###### Artigo 16.º — (Recrutamento de assistentes convidados)
+###### Artigo 16.º — Recrutamento de assistentes convidados
 
-1 - Os assistentes convidados são recrutados de entre licenciados ou diplomados com curso superior equivalente que contem, pelo menos, quatro anos de actividade científica ou profissional em sector adequado ao da área da disciplina ou grupo de disciplinas para que são propostos.
+1 - Os assistentes convidados são recrutados, por convite, de entre titulares do grau de mestre ou do grau de licenciado e de currículo adequado.
 
-2 - O recrutamento tem lugar mediante proposta fundamentada da comissão do conselho científico do grupo ou departamento respectivo, que terá de ser aprovada pelo plenário do conselho científico da escola ou pela comissão coordenadora deste, quando exista.
+2 - O convite tem lugar mediante proposta fundamentada apresentada e aprovada pelos órgãos legal e estatutariamente competentes da instituição de ensino superior.
 
-3 - As funções de assistente convidado podem ainda ser exercidas por professores efectivos dos ensinos preparatório e secundário, nos termos do artigo 9.º do Decreto-Lei n.º 373/77, de 5 de Setembro, quando habilitados com uma licenciatura ou diplomados com curso superior equivalente.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01

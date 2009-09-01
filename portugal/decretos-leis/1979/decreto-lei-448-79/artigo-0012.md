@@ -24,6 +24,8 @@ II) Titulares de um grau ou diploma conferido por universidade portuguesa ou est
 
 5 - Os graus e diplomas referidos no n.º 1 devem incidir sobre especialidade adequada à área científica da disciplina ou do grupo de disciplinas em que prestem ou vão prestar serviço.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 381/85 - Diário da República n.º 223/1985, Série I de 1985-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/381-1985-176984), em vigor a partir de 1985-10-02
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 316/83 - Diário da República n.º 150/1983, Série I de 1983-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-1983-453184), em vigor a partir de 1983-07-07

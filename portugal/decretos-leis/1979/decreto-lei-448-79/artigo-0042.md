@@ -5,3 +5,5 @@ O requerimento de admissão ao concurso é instruído com:
 a) Os documentos comprovativos do preenchimento das condições fixadas no edital referido no n.º 3 do artigo 39.º;
 
 b) Trinta exemplares, impressos ou policopiados, do curriculum vitae do candidato, com indicação das obras e trabalhos efectuados e publicados, bem como das actividades pedagógicas desenvolvidas.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01

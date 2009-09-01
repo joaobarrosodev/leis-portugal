@@ -1,5 +1,7 @@
-###### Artigo 31.º — (Provimento e recondução de professores convidados)
+###### Artigo 31.º — Contratação de professores convidados
 
-1 - Os professores convidados, exceptuado o disposto no n.º 5 do artigo 34.º, são providos por contrato quinquenal, podendo subsequentemente ser reconduzidos por períodos de igual duração.
+1 - Os professores convidados são contratados a termo certo e em regime de tempo parcial, nos termos da lei e de regulamento a aprovar por cada instituição de ensino superior.
 
-2 - Observada a tramitação estabelecida no artigo 20.º, o conselho científico pronunciar-se-á, maioritariamente, sobre se a recondução deve ou não ter lugar, após o que o processo subirá imediatamente para decisão final do Ministro da Educação.
+2 - Se, excepcionalmente, e nos termos do regulamento respectivo, forem contratados em regime de dedicação exclusiva ou de tempo integral, o contrato e as suas renovações não podem ter uma duração superior a quatro anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 205/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2009-488485), em vigor a partir de 2009-09-01
