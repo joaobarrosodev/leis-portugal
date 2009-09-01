@@ -18,7 +18,7 @@ a) Às aquisições de bens para fins religiosos;
 
 b) Aos actos de instituição de fundações, uma vez inscritas como pessoas colectivas religiosas.
 
-3 - Os donativos atribuídos pelas pessoas singulares às pessoas colectivas religiosas inscritas para efeitos de imposto sobre o rendimento das pessoas singulares são dedutíveis à colecta em valor correspondente a 25% das importâncias atribuídas, até ao limite de 15% da colecta.
+3 -  Os donativos atribuídos pelas pessoas singulares às pessoas colectivas religiosas inscritas para efeitos de imposto sobre o rendimento das pessoas singulares são dedutíveis à colecta, nos termos e limites fixados nas alíneas b) e c) do n.º 1 do artigo 63.º do Estatuto dos Benefícios Fiscais, sendo a sua importância considerada em 130 % do seu quantitativo.
 
 4 - Uma quota equivalente a 0,5% do imposto sobre o rendimento das pessoas singulares, liquidado com base nas declarações anuais, pode ser destinada pelo contribuinte, para fins religiosos ou de beneficência, a uma igreja ou comunidade religiosa radicada no País, que indicará na declaração de rendimentos, desde que essa igreja ou comunidade religiosa tenha requerido o benefício fiscal.
 
@@ -28,4 +28,4 @@ b) Aos actos de instituição de fundações, uma vez inscritas como pessoas col
 
 7 - As verbas a entregar às entidades referidas nos n.os 4 e 6 devem ser inscritas em rubrica própria no Orçamento do Estado.
 
-> Nota: [Artigo 5.º, Lei n.º 42/2024 - Diário da República n.º 221/2024, Série I de 2024-11-14](https://diariodarepublica.pt/dr/detalhe/lei/42-2024-896613426) As alterações introduzidas pela Lei n.º 42/2024, de 14 de novembro, aplicam-se ao imposto sobre o rendimento das pessoas singulares liquidado relativamente aos rendimentos auferidos nos anos de 2024 e seguintes.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/91-2009-488488), em vigor a partir de 2009-09-01

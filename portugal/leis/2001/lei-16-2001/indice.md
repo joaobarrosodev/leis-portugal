@@ -155,3 +155,5 @@
 [Artigo 68.º — Códigos e leis fiscais](artigo-0068.md)
 
 [Artigo 69.º — Legislação complementar](artigo-0069.md)
+
+[Assinatura](assinatura.md)
