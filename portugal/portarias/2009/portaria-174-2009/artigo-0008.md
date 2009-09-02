@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Alocação dos veículos e equipamentos operacionais
 
-Nos municípios em que exista mais que um corpo de bombeiros, atentos os princípios da afectação racional e coordenação de meios, a alocação dos veículos e equipamentos operacionais, dentro de cada município e atendendo às características da área de actuação de cada corpo de bombeiros, compete à ANPC, mediante parecer do comandante operacional municipal.
+Em cada município em que exista mais do que um corpo de bombeiros, considerando os princípios da afectação racional e da coordenação de meios, a alocação dos veículos e equipamentos operacionais compete à ANPC, atendendo às características da área de actuação dos respectivos corpos de bombeiros.
+
+> Alterado pelo/a [Portaria n.º 974/2009](https://diariodarepublica.pt/dr/detalhe/portaria/974-2009-488506), publicado em 2009-09-01.
