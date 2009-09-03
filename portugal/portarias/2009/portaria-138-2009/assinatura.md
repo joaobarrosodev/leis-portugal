@@ -1,0 +1,1 @@
+O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos. - O Ministro das Obras Públicas, Transportes e Comunicações, Mário Lino Soares Correia. - A Ministra da Educação, Maria de Lurdes Reis Rodrigues. - O Secretário de Estado Adjunto e da Administração Local, Eduardo Arménio do Nascimento Cabrita.

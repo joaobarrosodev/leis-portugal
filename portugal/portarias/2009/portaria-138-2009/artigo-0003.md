@@ -2,8 +2,10 @@
 
 1 - O direito ao «passe 4_18@escola.tp» é comprovado mediante declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, a emitir anualmente pelo estabelecimento de ensino onde o aluno esteja matriculado, nos termos previstos no n.º 6 do artigo 3.º do Decreto-Lei n.º 299/84, de 5 de Setembro, na redacção dada pelo Decreto-Lei n.º 186/2008, de 19 de Setembro.
 
-2 - Emitida a declaração, a que se refere o número anterior, o aluno ou o encarregado de educação solicitam à empresa de transporte público de passageiros a emissão de cartão que lhe confere o direito à aquisição do título de transporte, correspondente à deslocação casa-escola.
+2 - As crianças que tenham menos de 6 anos de idade em 31 de Dezembro de cada ano são dispensadas de apresentar a declaração prevista no número anterior, a qual é substituída por documentos que provem a sua idade e residência.
 
-3 - As crianças que tenham menos de 6 anos de idade em 31 de Dezembro de cada ano são dispensadas de apresentar a declaração prevista no número anterior, a qual é substituída por documentos que provem a sua idade e residência.
+3 - (Revogado).
 
-4 - Nos anos lectivos subsequentes ao da primeira atribuição do «passe 4_18@escola.tp», o aluno ou encarregado de educação deve fazer prova, no acto de aquisição do título de transporte, do direito ao mesmo mediante a apresentação da declaração a que se refere o n.º 1 do presente artigo.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 982-A/2009 - Diário da República n.º 170/2009, 2º Suplemento, Série I de 2009-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/982-a-2009-244880), em vigor a partir de 2009-09-03
