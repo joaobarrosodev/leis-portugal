@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-08-14 | Regulamento (CE) n. o 715/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
+| 2009-09-03 | leis-portugal (ato por identificar) |

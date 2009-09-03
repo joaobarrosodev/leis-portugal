@@ -58,7 +58,7 @@ l) Eficiência energética no respeitante às redes de gás.
 
 Mais concretamente, o plano de desenvolvimento da rede à escala comunitária deve:
 
-a) Basear-se nos planos de investimento nacionais, tendo em consideração os planos de investimento regionais referidos no n.º 1 do artigo 12.º e, se for caso disso, os aspectos comunitários do planeamento da rede, incluindo as orientações para as redes transeuropeias de energia nos termos da Decisão n.º 1364/2006/CE do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/f1610b76-5447-4182-97d3-375a42748ab8.0019.02/DOC_1#ntr9-L_2009211PT.01003601-E0009);
+a) Basear-se nos planos de investimento nacionais, tendo em consideração os planos de investimento regionais referidos no n.º 1 do artigo 12.º e, se for caso disso, os aspectos comunitários do planeamento da rede, incluindo as orientações para as redes transeuropeias de energia nos termos da Decisão n.º 1364/2006/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/442d827b-bb4e-423a-aad5-eae4b45ed997.0019.03/DOC_1#E0009));
 
 b) No tocante às interligações transfronteiriças, basear-se também nas necessidades razoáveis dos utilizadores da rede e incluir compromissos de longo prazo dos investidores referidos nos artigos 14.º e 22.º da Directiva 2009/73/CE; e
 
