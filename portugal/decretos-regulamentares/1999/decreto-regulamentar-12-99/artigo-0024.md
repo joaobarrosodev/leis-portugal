@@ -1,3 +1,5 @@
 ###### Artigo 24.º — Taxa de publicidade
 
-A taxa de publicidade é devida pelas empresas que explorem actividades publicitárias na área de jurisdição dos aeroportos e aeródromos e será definida em função do volume de negócios realizado, por aplicação de um valor percentual.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

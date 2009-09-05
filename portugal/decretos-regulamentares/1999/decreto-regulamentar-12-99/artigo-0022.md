@@ -1,5 +1,5 @@
 ###### Artigo 22.º — Taxa de exploração
 
-1 - A taxa de exploração é devida pelo exercício de quaisquer actividades de natureza comercial ou industrial que não dêem lugar à cobrança de taxas de tráfego ou de assistência em escala (handling) e será definida em função do volume de negócios realizado, por aplicação de um valor percentual.
+(Revogado.)
 
-2 - Aplica-se à liquidação desta taxa o disposto nos n.os 1 a 3 do artigo 12.º
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

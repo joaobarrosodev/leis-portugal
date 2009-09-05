@@ -1,6 +1,8 @@
 ###### Artigo 27.º — Disposição transitória
 
-Os quantitativos das taxas actualmente praticadas mantêm-se em vigor até à sua substituição, nos termos previstos nas disposições aplicáveis.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.
 
 Visto e aprovado em Conselho de Ministros de 27 de Maio de 1999. - António Manuel de Oliveira Guterres - Jaime José Matos da Gama - Jaime José Matos da Gama - António Luciano Pacheco de Sousa Franco - João Cardona Gomes Cravinho.
 

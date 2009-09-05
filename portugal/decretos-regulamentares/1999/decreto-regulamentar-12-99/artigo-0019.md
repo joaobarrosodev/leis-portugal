@@ -1,5 +1,5 @@
 ###### Artigo 19.º — Taxa de depósito de bagagem
 
-1 - A taxa de depósito de bagagem é devida pelo depósito de bagagem ou volumes nos locais para esse fim existentes.
+(Revogado.)
 
-2 - A taxa de depósito de bagagem será definida por cada compartimento, área ou unidade depositada, por unidade de tempo.
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

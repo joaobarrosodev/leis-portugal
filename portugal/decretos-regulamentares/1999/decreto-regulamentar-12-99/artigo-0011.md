@@ -1,3 +1,5 @@
 ###### Artigo 11.º — Infra-estruturas centralizadas
 
-Pode ser cobrada aos utentes de quaisquer infra-estruturas de aeroportos ou aeródromos declaradas centralizadas para o exercício de actividades de assistência em escala uma taxa diferenciada por período de utilização, unidade de serviço ou unidade física processada.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

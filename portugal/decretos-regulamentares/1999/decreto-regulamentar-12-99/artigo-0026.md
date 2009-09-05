@@ -1,3 +1,5 @@
 ###### Artigo 26.º — Revogação
 
-São revogados o Decreto Regulamentar n.º 24/95, de 12 de Setembro, e o Decreto Regulamentar n.º 38/91, de 29 de Julho.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

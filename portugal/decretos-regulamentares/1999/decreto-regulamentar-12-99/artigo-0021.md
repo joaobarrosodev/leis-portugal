@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Taxa de acesso
 
-A taxa de acesso é devida pelo acesso de público a varandas, terraços, salas ou outras dependências de acesso não condicionado dos aeroportos ou aeródromos e é definida mediante um valor unitário, que poderá variar consoante os locais.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

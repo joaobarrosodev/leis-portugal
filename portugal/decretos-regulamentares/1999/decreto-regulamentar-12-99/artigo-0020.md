@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Taxa de fotografia e filmagem
 
-Pela utilização dos aeroportos ou aeródromos para fotografia ou filmagem de natureza comercial é devida uma taxa definida diferenciadamente conforme os locais ou equipamentos para o efeito utilizados, calculada por tempo de operação.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

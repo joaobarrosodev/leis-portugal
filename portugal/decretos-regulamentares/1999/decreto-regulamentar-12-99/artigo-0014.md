@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Taxa de equipamento
 
-1 - A taxa de equipamento é devida pela utilização de quaisquer equipamentos dos aeroportos ou aeródromos, em serviços distintos dos que constituem contrapartida da cobrança de taxas de tráfego ou de infra-estrutura centralizada, e é definida por unidade e tempo de operação, podendo fixar-se períodos mínimos de utilização.
+(Revogado.)
 
-2 - Estão isentas do pagamento de taxa de equipamento as aeronaves referenciadas nas alíneas a), b) e c) do n.º 4 do artigo 4.º do presente diploma.
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

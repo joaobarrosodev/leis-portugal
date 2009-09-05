@@ -1,5 +1,5 @@
 ###### Artigo 15.º — Taxa de prestação de serviços
 
-1 - A taxa de prestação de serviços é devida pelos serviços prestados pelo pessoal dos aeroportos ou aeródromos, quando pedidos por quaisquer utentes em geral, e é definida por período de tempo ou tipo de serviço.
+(Revogado.)
 
-2 - Estão isentas do pagamento de taxa as aeronaves referenciadas nas alíneas a), b) e c) do n.º 4 do artigo 4.º do presente diploma.
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.

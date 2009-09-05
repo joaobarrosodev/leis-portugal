@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Âmbito
 
-O presente diploma define as taxas devidas pela ocupação de terrenos, edificações e outras instalações, bem como pelo exercício de quaisquer actividades, na área dos aeroportos e aeródromos públicos ou pela sua utilização ou dos seus respectivos serviços e equipamentos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto Regulamentar n.º 24/2009](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/24-2009-489500), publicado em 2009-09-04.
