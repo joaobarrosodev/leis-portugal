@@ -4,8 +4,10 @@
 
 2 - As obrigações referidas no número anterior, relativamente a aeródromos situados em ilhas na mesma região e que tenham, individualmente, um volume de tráfego anual igual ou superior a 100000 passageiros, podem revestir a forma de imposição de serviços a prestadores a seleccionar para serviços de assistência em escala noutros aeródromos cujo mercado apresente condições de rendibilidade.
 
-3 - Para os aeródromos referidos no n.º 7 do artigo 22.º, situados numa mesma região, a imposição poderá consistir na obrigatoriedade de prestar serviços no conjunto dos aeródromos em causa.
+3 - Para os aeródromos referidos no n.º 8 do artigo 22.º, situados numa mesma região, a imposição poderá consistir na obrigatoriedade de prestar serviços no conjunto dos aeródromos em causa.
 
 4 - A definição das obrigações deverá constar do caderno de encargos do concurso de selecção ou das especificações técnicas a satisfazer pelos prestadores.
 
 5 - Nos casos referidos nos n.os 1 e 2, as imposições de serviço público são objecto de aprovação prévia pela Comissão Europeia, nos termos das normas comunitárias aplicáveis.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 15-C/99 - Diário da República n.º 229/1999, 2º Suplemento, Série I-A de 1999-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-c-1999-469812)

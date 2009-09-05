@@ -18,7 +18,7 @@ Lista dos serviços de assistência em escala
 
 4 - A assistência a carga e correio inclui:
 
-4.1 - No que se refere à carga para exportação ou em trânsito, o seu tratamento físico e o tratamento dos respectivos documentos, as formalidades aduaneiras e qualquer medida cautelar acordada entre as partes ou exigida pelas circunstâncias;
+4.1 - No que se refere à carga para exportação, importação ou em trânsito, o seu tratamento físico e o tratamento dos respectivos documentos, as formalidades aduaneiras e qualquer medida cautelar acordada entre as partes ou exigida pelas circunstâncias;
 
 4.2 - No que se refere ao correio, tanto à chegada como à partida, o seu tratamento físico e o tratamento dos respectivos documentos e qualquer medida cautelar acordada entre as partes ou exigida pelas circunstâncias.
 
@@ -87,3 +87,5 @@ Lista dos serviços de assistência em escala
 11.3 - A limpeza dos acessórios;
 
 11.4 - A preparação e entrega do material e dos géneros alimentícios.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 15-C/99 - Diário da República n.º 229/1999, 2º Suplemento, Série I-A de 1999-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-c-1999-469812)

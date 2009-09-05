@@ -84,13 +84,15 @@
 
 [Artigo 37.º — Produto das coimas](artigo-0037.md)
 
-[Artigo 38.º — Regime geral das contra-ordenações](artigo-0038.md)
+[Artigo 38.º — Regime aplicável](artigo-0038.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
 [Artigo 39.º — Regime transitório](artigo-0039.md)
 
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — [a que se refere a alínea g) do artigo 2.º]](anexo-i/anexo.md)
 

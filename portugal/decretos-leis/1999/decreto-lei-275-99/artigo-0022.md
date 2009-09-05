@@ -10,7 +10,7 @@ b) Que tenham registado um tráfego igual ou superior a 2000000 de passageiros o
 
 3 - Sem prejuízo do disposto no n.º 5 do presente artigo e no artigo 24.º, os prestadores de cada serviço não poderão ser reduzidos a menos de dois, em cada um dos aeródromos em causa, de modo que cada utilizador possa beneficiar de uma escolha efectiva, independentemente da área do aeródromo que esteja autorizado a utilizar.
 
-4 - O número de utilizadores e o respectivo regime de acesso, previstos nos n.os 2 e 3, serão definidos por despacho do ministro responsável pelo sector da aviação civil ou, no caso de aeródromos situados nas Regiões Autónomas dos Açores e da Madeira, pelos órgãos competentes da respectiva Região.
+4 - O O número de prestadores e o respectivo regime de acesso, previstos nos n.os 2 e 3, serão definidos por despacho do ministro responsável pelo sector da aviação civil ou, no caso de aeródromos situados nas Regiões Autónomas dos Açores e da Madeira, pelos órgãos competentes da respectiva Região.
 
 5 - A partir de 1 de Janeiro de 2001 ou de data a fixar nos termos do número seguinte, pelo menos um dos prestadores autorizados segundo o disposto nos n.os 2 e 3 não pode ser controlado, directa ou indirectamente:
 
@@ -25,3 +25,5 @@ c) Por uma entidade que controle ou seja controlada directa ou indirectamente pe
 7 - A partir de 1 de Janeiro de 2001, o disposto nos números anteriores aplica-se a todos os aeródromos cujo tráfego anual seja igual ou superior a 2000000 de passageiros ou a 50000 t de carga.
 
 8 - Nos aeródromos não abrangidos pelas disposições dos números anteriores, o regime de acesso dos prestadores de serviços de assistência em escala licenciados para exercer a actividade, nos termos do capítulo II do presente diploma, é definido por despacho do ministro responsável pelo sector da aviação civil ou, no caso de aeródromos situados nas Regiões Autónomas dos Açores ou da Madeira, pelos dos órgãos competentes da respectiva Região.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 15-C/99 - Diário da República n.º 229/1999, 2º Suplemento, Série I-A de 1999-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/15-c-1999-469812)
