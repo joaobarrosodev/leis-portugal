@@ -68,6 +68,8 @@
 
 [Artigo 17.º — Cargos dirigentes](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Cargos dirigentes com natureza operacional](anexo/artigo-0017-a.md)
+
 [Artigo 18.º — Cargos de chefia](anexo/artigo-0018.md)
 
 ##### Subsecção II — Carreira de investigação e fiscalização

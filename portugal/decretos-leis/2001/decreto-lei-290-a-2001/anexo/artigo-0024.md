@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Admissão ao estágio
 
-1 - A admissão ao estágio para provimento nas categorias de inspector e inspector-adjunto faz-se de entre indivíduos de nacionalidade portuguesa, de idade não inferior a 21 anos nem superior a 30, habilitados, respectivamente, com licenciatura que for definida como adequada no aviso de abertura do concurso e no mínimo com o 12.º ano ou equivalente, aprovados em concurso externo, cujo prazo de validade poderá ser fixado entre um e três anos.
+1 - A admissão ao estágio para provimento nas categorias de inspector e inspector-adjunto faz-se de entre indivíduos de nacionalidade portuguesa, habilitados com licenciatura que for definida como adequada no aviso de abertura do concurso, aprovados em concurso externo, cujo prazo de validade poderá ser fixado entre um e três anos.
 
 2 - Para além das exigências habilitacionais e de idade referidas no número anterior, devem ainda os candidatos satisfazer os seguintes requisitos:
 
@@ -29,3 +29,5 @@ b) Inspector-adjunto principal do nível 1 com maior antiguidade;
 c) Inspector-adjunto com maior antiguidade.
 
 6 - Nos concursos externos, o número de candidatos a admitir ao estágio não pode ultrapassar o dobro do número de lugares vagos postos a concurso.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 92/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/92-2009-488486), em vigor a partir de 2009-09-05
