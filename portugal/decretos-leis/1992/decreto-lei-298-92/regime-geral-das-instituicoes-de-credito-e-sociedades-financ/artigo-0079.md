@@ -12,7 +12,11 @@ c) Ao Fundo de Garantia de Depósitos e ao Sistema de Indemnização aos Investi
 
 d) Nos termos previstos na lei penal e de processo penal;
 
-e) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+e) À administração tributária, no âmbito das suas atribuições;
+
+f) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 94/2009 - Diário da República n.º 169/2009, Série I de 2009-09-01](https://diariodarepublica.pt/dr/detalhe/lei/94-2009-488505), em vigor a partir de 2009-09-06
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799)
 
