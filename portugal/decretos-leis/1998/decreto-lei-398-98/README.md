@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-01 | Lei n.º 67-A/2007 |
 | 2008-04-26 | Lei n.º 19/2008 |
 | 2009-01-01 | Lei n.º 64-A/2008 |
+| 2009-09-06 | Lei n.º 94/2009 |
