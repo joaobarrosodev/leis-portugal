@@ -3,3 +3,7 @@
 1 - Sem prejuízo do disposto no número seguinte é proibida a utilização de redes de emalhar na captura de crustáceos.
 
 2 - É permitida a captura acessória de um máximo de 5% de crustáceos, em peso vivo, por viagem.
+
+3 - Nos meses de Janeiro e Fevereiro não é autorizada a captura, a manutenção a bordo e o desembarque de tamboril, excepto como captura acessória, até 5 % das capturas totais mantidas a bordo e desembarcadas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 983/2009 - Diário da República n.º 171/2009, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/portaria/983-2009-489484), em vigor a partir de 2009-09-08

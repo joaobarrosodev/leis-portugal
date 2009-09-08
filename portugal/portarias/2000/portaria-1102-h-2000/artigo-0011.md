@@ -22,9 +22,9 @@ g) O número máximo de licenças é estabelecido em 100, podendo ser alterado p
 
 h) Os pescadores apenas poderão operar nas áreas de jurisdição da capitania onde residem e das capitanias limítrofes, nas zonas para o efeito demarcadas pela autoridade marítima.
 
-2 - Apenas serão licenciados para o uso desta arte os pescadores que façam parte das companhas da xávega.
+2 - Os condicionalismos e os critérios para atribuição de licenças de pesca apeada para o uso desta arte serão fixados por despacho do membro de Governo responsável pelo sector das pescas.
 
-3 - O pedido de licença, a ser apresentado à Direcção-Geral das Pescas e Aquicultura, deverá ser acompanhado de atestado de residência, documento emitido pela capitania certificando que o requerente faz parte de uma companha de xávega e de cópia da respectiva cédula marítima, para comprovação dos critérios de prioridade previstos no número anterior.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 983/2009 - Diário da República n.º 171/2009, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/portaria/983-2009-489484), em vigor a partir de 2009-09-08
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 759/2007 - Diário da República n.º 126/2007, Série I de 2007-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/759-2007-635816), em vigor a partir de 2007-07-08
 
