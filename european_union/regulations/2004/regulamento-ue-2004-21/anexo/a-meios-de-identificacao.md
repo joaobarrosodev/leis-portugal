@@ -10,7 +10,7 @@ c) Ser de fácil remoção da cadeia alimentar.
 
 2. Os meios de identificação devem ostentar um código que faculte a seguinte informação, pela ordem indicada:
 
-a) O código alfabético de duas letras ou o código numérico de três dígitos ([^18^](http://publications.europa.eu/resource/cellar/af38e404-1d69-466e-afae-65f889a4302d.0018.03/DOC_1#E0018)), em conformidade com a norma ISO 3166, do Estado-Membro no qual se encontra a exploração onde o animal foi primeiro identificado («código do país»);
+a) O código alfabético de duas letras ou o código numérico de três dígitos ([^18^](http://publications.europa.eu/resource/cellar/406206b1-82f5-4b8e-8f56-0d2172994c1e.0018.03/DOC_1#E0018)), em conformidade com a norma ISO 3166, do Estado-Membro no qual se encontra a exploração onde o animal foi primeiro identificado («código do país»);
 
 b) Um código animal individual com um máximo de 12 dígitos.
 
@@ -68,6 +68,6 @@ b) A marca auricular deve ser de material inalterável, infalsificável e facilm
 
 c) A marca auricular deve conter, pelo menos, as seguintes informações:
 
-i) o código do país de duas letras [(18)](http://publications.europa.eu/resource/cellar/af38e404-1d69-466e-afae-65f889a4302d.0018.03/DOC_1#E0018), bem como
+i) o código do país de duas letras [(18)](http://publications.europa.eu/resource/cellar/406206b1-82f5-4b8e-8f56-0d2172994c1e.0018.03/DOC_1#E0018), bem como
 
 ii) o código de identificação da exploração de nascimento ou um código animal individual a partir do qual se possa determinar a exploração de nascimento.

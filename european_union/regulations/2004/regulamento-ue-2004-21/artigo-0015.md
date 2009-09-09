@@ -4,7 +4,7 @@ A Directiva 92/102/CEE é alterada do seguinte modo:
 
 1. A alínea a) do artigo 2.º passa a ter a seguinte redacção:
 
-«a) Animal: qualquer animal das espécies referidas na Directiva 64/432/CEE ([^17^](http://publications.europa.eu/resource/cellar/af38e404-1d69-466e-afae-65f889a4302d.0018.03/DOC_1#E0017)), com excepção dos da espécie bovina.
+«a) Animal: qualquer animal das espécies referidas na Directiva 64/432/CEE ([^17^](http://publications.europa.eu/resource/cellar/406206b1-82f5-4b8e-8f56-0d2172994c1e.0018.03/DOC_1#E0017)), com excepção dos da espécie bovina.
 
 2. O n.º 2 do artigo 3.º passa a ter a seguinte redacção:
 
