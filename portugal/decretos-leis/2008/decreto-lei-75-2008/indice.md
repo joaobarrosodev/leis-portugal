@@ -30,6 +30,8 @@
 
 ### Capítulo III — Regime de administração e gestão
 
+[Artigo 10.º — Administração e gestão](artigo-0010.md)
+
 #### Secção I — Órgãos
 
 ##### Subsecção I — Conselho geral
@@ -156,6 +158,8 @@
 
 ### Capítulo VIII — Disposições transitórias e finais
 
+#### Secção I — Disposições transitórias
+
 [Artigo 60.º — Conselho geral transitório](artigo-0060.md)
 
 [Artigo 61.º — Competências do conselho geral transitório](artigo-0061.md)
@@ -165,6 +169,8 @@
 [Artigo 63.º — Mandatos e cessação de funções](artigo-0063.md)
 
 [Artigo 64.º — Contratos de autonomia](artigo-0064.md)
+
+#### Secção II — Disposições finais
 
 [Artigo 65.º — Revisão dos regulamentos internos](artigo-0065.md)
 
@@ -181,3 +187,5 @@
 [Artigo 71.º — Norma revogatória](artigo-0071.md)
 
 [Artigo 72.º — Entrada em vigor](artigo-0072.md)
+
+[Assinatura](assinatura.md)
