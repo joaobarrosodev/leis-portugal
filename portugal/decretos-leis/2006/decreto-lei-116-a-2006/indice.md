@@ -49,3 +49,5 @@
 [Artigo 17.º — Aditamento ao Decreto-Lei n.º 290-D/99, de 2 de Agosto](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)

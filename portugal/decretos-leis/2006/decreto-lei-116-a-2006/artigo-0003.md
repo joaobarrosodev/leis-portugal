@@ -22,7 +22,9 @@ h) Instituto das Tecnologias de Informação na Justiça (ITIJ);
 
 i) Rede Nacional de Segurança Interna;
 
-j) Unidade de Coordenação da Modernização Administrativa (UCMA).
+j) Agência para a Modernização Administrativa, I. P.;
+
+l) Um representante de cada entidade certificadora pública integrada no SCEE que não esteja representada por nenhuma das entidades referidas nas alíneas anteriores.
 
 3 - Salvo indicação expressa em contrário no acto de designação, o membro do Governo indicado nos termos do número anterior pode delegar a presidência em qualquer membro do Conselho Gestor do SCEE.
 
@@ -33,3 +35,5 @@ j) Unidade de Coordenação da Modernização Administrativa (UCMA).
 6 - O apoio técnico, logístico e administrativo ao Conselho Gestor do SCEE bem como os encargos inerentes ao seu funcionamento são da responsabilidade da entidade à qual é cometida a função de operação da entidade certificadora raiz do Estado.
 
 7 - Os membros do Conselho Gestor do SCEE não têm direito a auferir suplemento remuneratório pelo desempenho das suas funções, sem prejuízo da possibilidade do percebimento de abonos ou ajudas de custo, nos termos gerais.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-09-14

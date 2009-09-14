@@ -8,4 +8,10 @@ b) A autenticação forte;
 
 c) Assinaturas electrónicas de transacções ou informações e documentos electrónicos, assegurando a sua autoria, integridade, não repúdio e confidencialidade.
 
-2 - O SCEE opera para as entidades públicas e para os serviços e organismos da Administração Pública ou outras entidades que exerçam funções de certificação no cumprimento de fins públicos daquela.
+2 - Só podem prestar serviços de certificação electrónica para as entidades públicas estaduais e para os serviços e organismos da Administração Pública ou outras entidades que exerçam funções de certificação no cumprimento de fins públicos daquela as entidades certificadoras do Estado reconhecidas no âmbito do SCEE.
+
+3 - O SCEE pode reconhecer fora do seu âmbito, para efeitos de filiação na entidade certificadora raiz do Estado, outras entidades certificadoras públicas ou privadas que exerçam funções de entidade certificadora nos termos do disposto no Decreto-Lei n.º 290-D/99, de 2 de Agosto, e que obedeçam aos requisitos previstos no presente decreto-lei.
+
+4 - As entidades certificadoras públicas e privadas referidas no número anterior não integram o SCEE.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 88/2009 - Diário da República n.º 70/2009, Série I de 2009-04-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2009-603950), em vigor a partir de 2009-09-14
