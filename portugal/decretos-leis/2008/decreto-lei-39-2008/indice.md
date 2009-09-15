@@ -26,7 +26,7 @@
 
 [Artigo 8.º — Capacidade](artigo-0008.md)
 
-[Artigo 9.º — Equipamentos colectivos](artigo-0009.md)
+[Artigo 9.º — Equipamentos de uso comum](artigo-0009.md)
 
 [Artigo 10.º — Estabelecimentos comerciais ou de prestação de serviços](artigo-0010.md)
 
@@ -211,3 +211,5 @@
 [Artigo 78.º — Regiões Autónomas](artigo-0078.md)
 
 [Artigo 79.º — Entrada em vigor](artigo-0079.md)
+
+[Assinatura](assinatura.md)

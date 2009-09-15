@@ -25,3 +25,7 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 228/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2009-489771), em vigor a partir de 2009-09-15
+
+> Alterado pelo/a [Declaração de Rectificação n.º 25/2008 - Diário da República n.º 87/2008, Série I de 2008-05-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/25-2008-249538), em vigor a partir de 2008-04-06

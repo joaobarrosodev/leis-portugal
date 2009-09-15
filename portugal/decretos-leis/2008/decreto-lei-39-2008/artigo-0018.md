@@ -2,7 +2,7 @@
 
 1 - São empreendimentos de turismo no espaço rural os estabelecimentos que se destinam a prestar, em espaços rurais, serviços de alojamento a turistas, dispondo para o seu funcionamento de um adequado conjunto de instalações, estruturas, equipamentos e serviços complementares, tendo em vista a oferta de um produto turístico completo e diversificado no espaço rural.
 
-2 - Os empreendimentos de turismo no espaço rural previstos nas alíneas a) a c) do número seguinte devem integrar-se nos locais onde se situam de modo a preservar, recuperar e valorizar o património arquitectónico, histórico, natural e paisagístico das respectivas regiões, através da recuperação de construções existentes, desde que seja assegurado que esta respeita a traça arquitectónica da construção já existente.
+2 - Os empreendimentos de turismo no espaço rural previstos nas alíneas a) a c) do número seguinte devem preservar, recuperar e valorizar o património arquitectónico, histórico, natural e paisagístico dos respectivos locais e regiões onde se situam, através da reconstrução, reabilitação ou ampliação de construções existentes, de modo a ser assegurada a sua integração na envolvente.
 
 3 - Os empreendimentos de turismo no espaço rural podem ser classificados nos seguintes grupos:
 
@@ -21,3 +21,5 @@ c) Hotéis rurais.
 7 - São hotéis rurais os estabelecimentos hoteleiros situados em espaços rurais que, pela sua traça arquitectónica e materiais de construção, respeitem as características dominantes da região onde estão implantados, podendo instalar-se em edifícios novos.
 
 8 - Nos empreendimentos previstos nas alíneas a) e b) do n.º 3, o número máximo de unidades de alojamento destinadas a hóspedes é de 15.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2009-489771), em vigor a partir de 2009-09-15

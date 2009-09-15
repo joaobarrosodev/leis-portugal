@@ -2,7 +2,7 @@
 
 1 - As normas do presente capítulo não se aplicam aos empreendimentos turísticos em propriedade plural cujo título constitutivo já se encontre aprovado à data de entrada em vigor do presente decreto-lei, sendo-lhes aplicável o disposto no Decreto-Lei n.º 167/97, de 4 de Julho, na redacção actualmente em vigor, e seus regulamentos.
 
-2 - As entidades exploradoras de empreendimentos turísticos em propriedade plural que se encontram em funcionamento à data da entrada em vigor do presente decreto-lei mas que não disponham de título constitutivo devem proceder à respectiva elaboração e promoção da respectiva aprovação em assembleia geral de proprietários no prazo máximo de dois anos a contar de tal data.
+2 - As entidades exploradoras de empreendimentos turísticos em propriedade plural que se encontram em funcionamento à data da entrada em vigor do presente decreto-lei mas que não disponham de título constitutivo devem proceder à respectiva elaboração e promoção da respectiva aprovação em assembleia geral de proprietários até 31 de Dezembro de 2010.
 
 3 - A assembleia de proprietários é convocada nos termos do artigo anterior, devendo a convocatória ser acompanhada dos documentos a aprovar.
 
@@ -13,3 +13,5 @@
 6 - A entidade exploradora deve enviar a cada um dos proprietários uma cópia do título constitutivo devidamente aprovado pelo Turismo de Portugal, I. P., e registado na conservatória do registo predial.
 
 7 - Às alterações aos títulos constitutivos dos empreendimentos existentes são aplicáveis as normas do presente capítulo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 228/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2009-489771), em vigor a partir de 2009-09-15
