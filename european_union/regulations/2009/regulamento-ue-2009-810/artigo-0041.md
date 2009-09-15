@@ -1,0 +1,7 @@
+###### Artigo 41.º — Cooperação entre Estados-Membros
+
+1. Sempre que se opte pela «partilha de locais», os funcionários dos consulados de um ou mais Estados-Membros aplicam os procedimentos relacionados com os pedidos (incluindo a recolha dos identificadores biométricos) que lhes sejam apresentados no consulado de outro Estado-Membro e partilham o equipamento desse Estado-Membro. Os Estados-Membros em causa devem chegar a acordo quanto à duração e condições de cessação da partilha de locais, bem como quanto à percentagem dos emolumentos que deve ser recebida pelo Estado-Membro cujo consulado é utilizado.
+
+2. Sempre que sejam criados «centros comuns para apresentação de pedidos», os funcionários dos consulados de dois ou mais Estados-Membros são agrupados num edifício onde os requerentes possam apresentar os pedidos de visto (incluindo os identificadores biométricos). Os requerentes são encaminhados para o Estado-Membro competente para a análise e decisão sobre o pedido. Os Estados-Membros devem chegar a acordo quanto à duração e condições de cessação da cooperação, bem como quanto à partilha de custos entre os Estados-Membros participantes. Um dos Estados-Membros deve ser responsável pelos contratos de ordem logística e pelas relações diplomáticas com o país de acolhimento.
+
+3. No caso de cessação da cooperação estabelecida com outros Estados-Membros, cabe aos Estados-Membros assegurar a continuidade de todos os serviços.
