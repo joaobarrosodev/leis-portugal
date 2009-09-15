@@ -10,10 +10,12 @@
 
 a) Por despacho conjunto, devidamente fundamentado, do ministro responsável pela área laboral e do ministro responsável pelo sector de actividade;
 
-b) Tratando-se de serviço da administração directa ou indirecta do Estado, de serviços das autarquias locais ou empresa do sector empresarial do Estado, por tribunal arbitral, constituído nos termos de lei específica sobre arbitragem obrigatória.
+b) Tratando-se de empresa do sector empresarial do Estado, por tribunal arbitral, constituído nos termos de lei específica sobre arbitragem obrigatória.
 
 5 - A definição dos serviços mínimos deve respeitar os princípios da necessidade, da adequação e da proporcionalidade.
 
 6 - O despacho e a decisão do tribunal arbitral previstos no número anterior produzem efeitos imediatamente após a sua notificação às entidades a que se refere o n.º 1 e devem ser afixados nas instalações da empresa, estabelecimento ou serviço, em locais destinados à informação dos trabalhadores.
 
 7 - Os representantes dos trabalhadores em greve devem designar os trabalhadores que ficam adstritos à prestação dos serviços mínimos definidos e informar do facto o empregador, até vinte e quatro horas antes do início do período de greve ou, se não o fizerem, deve o empregador proceder a essa designação.
+
+> Alterado pelo/a Artigo 35.º do/a [Lei n.º 105/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/105-2009-489755), em vigor a partir de 2009-09-15

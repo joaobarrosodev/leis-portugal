@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DO TRABALHO
 
 ## Livro I — Parte geral
