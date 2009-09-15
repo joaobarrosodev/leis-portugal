@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Forma do contrato de trabalho](artigo-0010.md)
 
+[Artigo 10.º-A — Casos especiais de contrato de trabalho de muito curta duração](artigo-0010-a.md)
+
 [Artigo 11.º — Direitos e deveres especiais do trabalhador artista de espectáculos](artigo-0011.md)
 
 [Artigo 12.º — Tempo de trabalho](artigo-0012.md)
@@ -47,3 +49,5 @@
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Revisão](artigo-0023.md)
+
+[Assinatura](assinatura.md)
