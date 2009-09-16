@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Limites máximos toleráveis de substâncias indesejáveis](anexo-i/anexo.md)
 
 [Anexo II — Limiares de intervenção](anexo-ii/anexo.md)
