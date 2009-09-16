@@ -18,6 +18,10 @@ c) Até 15 de Março de 2009, para entrada em vigor no dia 1 de Abril de 2009.
 
 d) Até 15 de Junho de 2009, para entrada em vigor no dia 1 de Julho de 2009.
 
+e) Até 15 de Setembro de 2009, para entrada em vigor no dia 1 de Outubro de 2009.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1047/2009 - Diário da República n.º 179/2009, Série I de 2009-09-15](https://diariodarepublica.pt/dr/detalhe/portaria/1047-2009-489699), em vigor a partir de 2009-09-16
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 668/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/668-2009-494789), em vigor a partir de 2009-06-20
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1551/2008 - Diário da República n.º 252/2008, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/portaria/1551-2008-444245), em vigor a partir de 2009-01-01
