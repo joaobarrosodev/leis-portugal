@@ -6,8 +6,10 @@ a) Se tiver mais de setenta anos de idade;
 
 b) Se estiver impossibilitado, por doença, de exercer convenientemente as funções;
 
-c) Se residir fora da comarca cujo tribunal é competente para o inventário;
+c) (Revogada.)
 
 d) Se o exercício das funções de cabeça-de-casal for incompatível com o desempenho de cargo público que exerça.
 
 2. O disposto neste artigo não prejudica a liberdade de aceitação da testamentária e consequente exercício das funções de cabeça-de-casal.
+
+> Alterado pelo/a Artigo 77.º do/a [Lei n.º 29/2009 - Diário da República n.º 123/2009, Série I de 2009-06-29](https://diariodarepublica.pt/dr/detalhe/lei/29-2009-491936), em vigor a partir de 2010-07-18
