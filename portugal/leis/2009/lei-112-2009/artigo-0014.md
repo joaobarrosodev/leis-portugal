@@ -1,0 +1,9 @@
+###### Artigo 14.º — Atribuição do estatuto de vítima
+
+1 - Apresentada a denúncia da prática do crime de violência doméstica, não existindo fortes indícios de que a mesma é infundada, as autoridades judiciárias ou os órgãos de polícia criminal competentes atribuem à vítima, para todos os efeitos legais, o estatuto de vítima.
+
+2 - No mesmo acto é entregue à vítima documento comprovativo do referido estatuto, que compreende os direitos e deveres estabelecidos na presente lei, além da cópia do respectivo auto de notícia, ou da apresentação de queixa.
+
+3 - Em situações excepcionais e devidamente fundamentadas pode ser atribuído o estatuto de vítima pelo organismo da Administração Pública responsável pela área da cidadania e da igualdade de género, valendo este para os efeitos previstos na presente lei, com excepção dos relativos aos procedimentos policiais e judiciários.
+
+4 - A vítima e as autoridades competentes estão obrigadas a um dever especial de cooperação, devendo agir sob os ditames da boa fé.
