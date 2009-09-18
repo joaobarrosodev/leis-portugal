@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 4.º — Organismos responsáveis](artigo-0004.md)
+[Artigo 4.º — Serviços responsáveis](artigo-0004.md)
 
 [Artigo 5.º — Inspector fitossanitário](artigo-0005.md)
 
@@ -90,6 +90,8 @@
 
 ## Anexo I
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
@@ -103,6 +105,8 @@
 [Parte B — Organismos prejudiciais cuja introdução e dispersão é proibida em determinadas zonas protegidas](anexo-i/parte-b.md)
 
 ## Anexo II
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
 
@@ -130,6 +134,8 @@
 
 ## Anexo IV
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 16/2008 - Diário da República n.º 17/2008, Série I de 2008-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2008-248531), em vigor a partir de 2008-01-25
@@ -145,6 +151,8 @@
 [Parte B — Exigências específicas relativas aos vegetais, produtos vegetais e outros objectos e que deverão ser respeitadas para efeitos de introdução e circulação dos mesmos no interior de determinadas zonas protegidas](anexo-iv/parte-b.md)
 
 ## Anexo V — Vegetais, produtos vegetais e outros objectos que devem ser submetidos a inspecção fitossanitária no local de produção, se originários da Comunidade, antes de poderem circular na Comunidade ou no país de origem ou no país expedidor, se originários de países terceiros, antes de poderem entrar na Comunidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 16/2008 - Diário da República n.º 17/2008, Série I de 2008-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2008-248531), em vigor a partir de 2008-01-25
 
