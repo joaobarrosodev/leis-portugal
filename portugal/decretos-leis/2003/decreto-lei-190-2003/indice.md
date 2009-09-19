@@ -28,6 +28,8 @@
 
 [Artigo 10.º — Segurança na prisão](artigo-0010.md)
 
+[Artigo 10.º-A — Alteração do local físico de residência habitual](artigo-0010-a.md)
+
 ### Capítulo IV — Comissão de Programas Especiais de Segurança
 
 [Artigo 11.º — Sede da Comissão](artigo-0011.md)
@@ -55,3 +57,5 @@
 ### Capítulo VII — Disposição final
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Assinatura](assinatura.md)

@@ -9,3 +9,9 @@
 4 - Os membros da Comissão têm direito a uma senha de presença por cada sessão em que participem, a fixar por despacho conjunto dos Ministros das Finanças e da Justiça, ouvido o presidente da Comissão.
 
 5 - Por proposta do seu presidente, a Comissão aprova o regulamento de funcionamento interno.
+
+6 - A Comissão dispõe de um fundo de maneio, destinado a suportar despesas ocasionais e de pequeno montante resultantes da acção da Comissão no âmbito das suas atribuições, de montante a fixar pelo Ministro da Justiça.
+
+7 - A gestão do fundo de maneio compete ao presidente da Comissão, que pode delegar esta competência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 227/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/227-2009-489772), em vigor a partir de 2009-09-19
