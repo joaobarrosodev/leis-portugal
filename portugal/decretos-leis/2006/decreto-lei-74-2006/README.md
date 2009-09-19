@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-03-24 | Decreto-Lei n.º 74/2006 |
 | 2008-06-26 | Decreto-Lei n.º 107/2008 |
+| 2009-09-19 | Declaração de Rectificação n.º 81/2009 e mais 1 ato |
