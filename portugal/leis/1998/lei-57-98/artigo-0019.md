@@ -8,6 +8,8 @@ a) As entidades referidas no artigo 7.º;
 
 b) As entidades públicas a quem incumba assegurar a execução dos efeitos da contumácia;
 
-c) Os terceiros que provem efectuar o pedido com a finalidade de acautelarem interesses ligados à celebração de negócio jurídico com indivíduo declarado contumaz ou para instruir processo da sua anulação, sendo, neste caso, a informação restrita ao despacho que declarar a contumácia.
+c) Os terceiros que provem efectuar o pedido com a finalidade de acautelarem interesses ligados à celebração de negócio jurídico com contumaz ou para instruir processo da sua anulação, sendo, neste caso, a informação restrita ao despacho que declarar a contumácia.
 
 3 - Ao registo de contumazes é aplicável o disposto no artigo 8.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23

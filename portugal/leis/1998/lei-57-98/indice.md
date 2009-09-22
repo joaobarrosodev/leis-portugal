@@ -28,7 +28,7 @@
 
 [Artigo 10.º — Certificados requisitados](artigo-0010.md)
 
-[Artigo 11.º — Certificados requeridos para fins de emprego](artigo-0011.md)
+[Artigo 11.º — Certificados requeridos para fins de emprego ou de exercício de actividade](artigo-0011.md)
 
 [Artigo 12.º — Certificados requeridos para outros fins](artigo-0012.md)
 

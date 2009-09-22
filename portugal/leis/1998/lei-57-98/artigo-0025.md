@@ -1,5 +1,7 @@
 ###### Artigo 25.º — Reclamações e recursos
 
-1 - Compete ao director-geral dos Serviços Judiciários decidir sobre as reclamações respeitantes ao acesso à informação em matéria de identificação criminal e seu conteúdo, cabendo recurso da sua decisão.
+1 - Compete ao director-geral da Administração da Justiça decidir sobre as reclamações respeitantes ao acesso à informação em matéria de identificação criminal e seu conteúdo, cabendo recurso da sua decisão.
 
 2 - O recurso sobre a legalidade da transcrição nos certificados do registo criminal é interposto para o tribunal de execução das penas.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23
