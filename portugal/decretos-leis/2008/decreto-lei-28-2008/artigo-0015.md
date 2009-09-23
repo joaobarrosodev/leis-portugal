@@ -4,7 +4,7 @@
 
 a) O coordenador da UCSP é designado de entre médicos especialistas de medicina geral e familiar habilitados com o grau de consultor com pelo menos cinco anos de experiência efectiva na especialidade;
 
-b) O coordenador da UCC é designado de entre enfermeiros com pelo menos a categoria de enfermeiro especialista e com experiência efectiva na respectiva área profissional;
+b) O coordenador da UCC é designado de entre enfermeiros com o título de enfermeiro especialista e com experiência efectiva na respectiva área profissional;
 
 c) O coordenador da URAP é designado de entre profissionais de saúde com pelo menos cinco anos de experiência na respectiva área profissional;
 
@@ -18,6 +18,6 @@ b) A competência técnica;
 
 c) A formação em gestão, preferencialmente na área da saúde.
 
-3 - O processo de designação do coordenador da unidade de saúde pública envolve as diligências e formalidades previstas para a designação da autoridade de saúde, nos termos da legislação aplicável, não sendo aplicável, neste caso, o disposto no n.º 1.
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 248/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), em vigor a partir de 2009-09-23
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 81/2009 - Diário da República n.º 65/2009, Série I de 2009-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), em vigor a partir de 2009-07-01

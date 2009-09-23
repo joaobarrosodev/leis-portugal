@@ -31,3 +31,5 @@ No desenvolvimento do regime jurídico estabelecido pela lei de Bases da Saúde,
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 81/2009 - Diário da República n.º 65/2009, Série I de 2009-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2009-603228), em vigor a partir de 2009-07-01
 
 > Alterado pelo/a [Decreto-Lei n.º 102/2009 - Diário da República n.º 90/2009, Série I de 2009-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2009-608237), em vigor a partir de 2009-05-16
+
+> Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 248/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), em vigor a partir de 2009-09-23
