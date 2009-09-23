@@ -14,7 +14,7 @@ e) «Danos ambientais» os:
 
 i) «Danos causados às espécies e habitats naturais protegidos» quaisquer danos com efeitos significativos adversos para a consecução ou a manutenção do estado de conservação favorável desses habitats ou espécies, cuja avaliação tem que ter por base o estado inicial, nos termos dos critérios constantes no anexo iv ao presente decreto-lei, do qual faz parte integrante, com excepção dos efeitos adversos previamente identificados que resultem de um acto de um operador expressamente autorizado pelas autoridades competentes, nos termos da legislação aplicável;
 
-ii) «Danos causados à água» quaisquer danos que afectem adversa e significativamente, nos termos da legislação aplicável, o estado ecológico, ou o potencial ecológico, e o estado químico e quantitativo das massas de água superficial ou subterrânea, designadamente o potencial ecológico das massas de água artificial e muito modificada, com excepção dos danos às águas e os efeitos adversos aos quais seja aplicável o regime da Lei n.º 58/2005, de 29 de Dezembro, e respectiva legislação complementar;
+ii) «Danos causados à água» quaisquer danos que afectem adversa e significativamente, nos termos da legislação aplicável, o estado ecológico ou o estado químico das águas de superfície, o potencial ecológico ou o estado químico das massas de água artificiais ou fortemente modificadas, ou o estado quantitativo ou o estado químico das águas subterrâneas;
 
 iii) «Danos causados ao solo» qualquer contaminação do solo que crie um risco significativo para a saúde humana devido à introdução, directa ou indirecta, no solo ou à sua superfície, de substâncias, preparações, organismos ou microrganismos;
 
@@ -55,3 +55,5 @@ a) Os dados relativos à dinâmica populacional da espécie em causa indiquem qu
 b) A área natural da espécie não se esteja a reduzir e não seja provável que se venha a reduzir num futuro previsível;
 
 c) Exista, e continue provavelmente a existir, um habitat suficientemente amplo para manter as suas populações a longo prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 245/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2009-490409), em vigor a partir de 2009-09-23

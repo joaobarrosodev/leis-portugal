@@ -94,6 +94,8 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea b) do n.º 2 do artigo 2.º]](anexo-i/anexo.md)
 
 [Anexo II — [a que se refere a alínea c) do n.º 2 do artigo 2.º]](anexo-ii/anexo.md)
