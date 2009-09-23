@@ -2,7 +2,7 @@
 
 1 - O disposto no presente decreto-lei aplica-se aos processos pendentes à data da sua entrada em vigor, sem prejuízo dos actos e formalidades praticados que devam ser salvaguardados nos termos legais.
 
-2 - Os títulos de utilização emitidos ao abrigo da legislação anterior mantêm-se em vigor nos termos em que foram emitidos, desde que os mesmos sejam levados ao conhecimento da ARH territorialmente competente no prazo de um ano a contar da data da sua entrada em funcionamento e sem prejuízo da sujeição dos seus titulares às obrigações decorrentes da Lei n.º 58/2005, de 29 de Dezembro, e demais actos legislativos complementares.
+2 - Os títulos de utilização emitidos ao abrigo da legislação anterior mantêm-se em vigor nos termos em que foram emitidos, sem prejuízo da sujeição dos seus titulares às obrigações decorrentes da Lei n.º 58/2005, de 29 de Dezembro, e demais actos legislativos complementares.
 
 3 - No caso de serem necessárias alterações para a progressiva adaptação do título emitido às disposições da Lei n.º 58/2005, de 29 de Dezembro, e dos actos legislativos que a complementam, a ARH fixará um calendário com as medidas adequadas para a sua concretização, tendo em conta as expectativas legítimas do detentor do título quanto à sua duração, as condições económicas do exercício da actividade e o disposto no n.º 3 do artigo 32.º
 
@@ -11,3 +11,5 @@
 5 - No caso de títulos de utilização existentes em que estejam reunidas as condições necessárias para a classificação da infra-estrutura como empreendimento de fins múltiplos, pode a mesma ser submetida ao regime previsto no artigo 7.º, sob proposta do INAG e decisão do membro do Governo responsável pela área do ambiente.
 
 6 - Para captações já existentes os titulares têm o prazo de um ano, contado da data de entrada em vigor do presente decreto-lei, para apresentarem na ARH os respectivos estudos de delimitação de perímetros de protecção das captações subterrâneas ou superficiais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 245/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/245-2009-490409), em vigor a partir de 2009-09-23
