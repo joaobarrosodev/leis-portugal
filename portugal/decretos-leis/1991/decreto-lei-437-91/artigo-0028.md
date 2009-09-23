@@ -1,5 +1,5 @@
 ###### Artigo 28.º — Formas de publicitação
 
-1 - O processo de concurso inicia-se com a publicação do respectivo aviso de abertura na 2.ª série do Diário da República.
+(Revogado.)
 
-2 - A publicitação poderá ainda fazer-se através de órgãos de comunicação social de expansão nacional, sendo obrigatória quando se trate de concursos externos.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

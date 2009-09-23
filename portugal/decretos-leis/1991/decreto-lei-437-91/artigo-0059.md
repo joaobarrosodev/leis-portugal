@@ -1,5 +1,5 @@
 ###### Artigo 59.º — Incentivo para o exercício de funções na área de cuidados de saúde primários
 
-1 - É criado um incentivo para o exercício de funções na área de cuidados de saúde primários, que consiste na redução do tempo necessário para a progressão na carreira.
+(Revogado.)
 
-2 - O tempo de serviço prestado em estabelecimento da área de cuidados de saúde primários determinará, em cada ano, a redução de dois meses para mudança de escalão.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

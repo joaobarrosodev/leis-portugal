@@ -1,3 +1,5 @@
 ###### Artigo 42.º — Regulamentação dos concursos
 
-Serão regulamentados por despacho conjunto dos Ministros da Saúde e das Finanças os aspectos processuais e administrativos atinentes à tramitação dos concursos previstos no presente diploma, bem como eventuais mecanismos que se mostrem necessários à realização e ultimação do processo de concurso.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

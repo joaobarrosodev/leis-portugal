@@ -1,3 +1,5 @@
 ###### Artigo 62.º — Aposentação
 
-Os enfermeiros podem aposentar-se voluntariamente, com direito à pensão completa, independentemente de apresentação a junta médica, desde que reúnam 35 anos de serviço e 57 de idade.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

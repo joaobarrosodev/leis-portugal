@@ -1,3 +1,5 @@
 ###### Artigo 17.º — Progressão
 
-A mudança de escalão dentro de cada categoria verifica-se após a permanência de três anos no escalão anterior e avaliação de desempenho de Satisfaz.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

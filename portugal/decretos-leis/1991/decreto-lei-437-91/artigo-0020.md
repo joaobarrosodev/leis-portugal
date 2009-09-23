@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Obrigatoriedade de abertura de concursos de acesso
 
-São abertos obrigatoriamente concursos de acesso quando existam pelo menos três vagas orçamentadas na mesma categoria e conforme o plano de actividade, desde que existam nos estabelecimentos ou serviços candidatos que satisfaçam os requisitos de promoção.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

@@ -1,3 +1,5 @@
 ###### Artigo 22.º — Competência para abertura de concurso
 
-A abertura de concurso é autorizada por despacho do dirigente máximo do serviço ou organismo competente, ou do órgão colegial, quando exista.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

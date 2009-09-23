@@ -1,5 +1,5 @@
-###### Artigo 15.º — Preenchimento dos lugares de assessor técnico regional de enfermagem
+###### Artigo 15.º — Preenchimento do cargo de assessor de enfermagem
 
-1 - O preenchimento dos lugares de assessor técnico regional de enfermagem é feito, em comissão de serviço, por um período de dois anos, findo o qual a sua nomeação se converte automaticamente em nomeação definitiva, independentemente de quaisquer formalidades, a menos que o enfermeiro não tenha revelado aptidão para o lugar, o que implica o seu regresso à categoria que detinha antes da nomeação.
+(Revogado.)
 
-2 - O tempo de serviço prestado em regime de comissão de serviço é contado para efeitos de progressão na categoria de origem e promoção na carreira.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

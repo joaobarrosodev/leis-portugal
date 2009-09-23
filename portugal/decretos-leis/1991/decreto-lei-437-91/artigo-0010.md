@@ -1,7 +1,5 @@
 ###### Artigo 10.º — Condições de ingresso
 
-O ingresso na carreira de enfermagem faz-se:
+(Revogado.)
 
-a) Pela categoria de enfermeiro (nível 1), de entre os que possuam o título profissional de enfermeiro;
-
-b) Pela categoria de enfermeiro especialista, de entre os enfermeiros habilitados com um curso de estudos superiores especializados em enfermagem ou equivalente que habilite para a prestação de cuidados de enfermagem numa área de especialização em enfermagem.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.
