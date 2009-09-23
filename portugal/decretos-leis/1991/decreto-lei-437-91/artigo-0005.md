@@ -1,7 +1,7 @@
 ###### Artigo 5.º — Remuneração base
 
-1 - A remuneração base mensal correspondente ao índice 100 da tabela I anexa ao presente diploma consta de portaria do Primeiro-Ministro e do Ministro das Finanças.
+(Revogado.)
 
-2 - A remuneração base mensal do cargo de enfermeiro-director corresponde aos índices constantes da tabela II anexa ao presente diploma, que dele faz parte integrante.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), publicado em 1998-12-30.
 
-3 - Sempre que os enfermeiros integrem órgãos de gestão de estabelecimentos ou serviços, serão remunerados nos termos do que estiver previsto para os membros daqueles órgãos.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

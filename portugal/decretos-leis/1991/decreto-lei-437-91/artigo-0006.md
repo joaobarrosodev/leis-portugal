@@ -1,7 +1,7 @@
 ###### Artigo 6.º — Áreas de actuação
 
-1 - À área de actuação da prestação de cuidados correspondem as categorias de enfermeiro, de enfermeiro graduado e de enfermeiro especialista.
+(Revogado.)
 
-2 - À área de actuação da gestão correspondem as categorias de enfermeiro-chefe e de enfermeiro-supervisor e o cargo de enfermeiro-director.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), publicado em 1998-12-30.
 
-3 - À área de actuação da assessoria técnica correspondem as categorias de assessor técnico regional de enfermagem e de assessor técnico de enfermagem.
+> Revogado pelo/a [Decreto-Lei n.º 248/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-2009-490413), publicado em 2009-09-22.

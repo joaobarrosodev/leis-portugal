@@ -28,7 +28,7 @@
 
 #### SECÇÃO III — Área de actuação da assessoria
 
-[Artigo 9.º — Conteúdo funcional das categorias de assessor técnico regional de enfermagem e assessor técnico de enfermagem](artigo-0009.md)
+[Artigo 9.º — Conteúdo funcional do cargo de assessor de enfermagem](artigo-0009.md)
 
 ### CAPÍTULO III — Ingresso, acesso e progressão
 
@@ -38,17 +38,15 @@
 
 #### SECÇÃO II — Acesso na carreira
 
-[Artigo 11.º — Promoção](artigo-0011.md)
+[Artigo 11.º — Condições de acesso](artigo-0011.md)
 
 [Artigo 12.º — Escalão de promoção](artigo-0012.md)
 
 [Artigo 13.º — Preenchimento do cargo de enfermeiro-director](artigo-0013.md)
 
-[Artigo 14.º — Índices remuneratórios atribuídos ao enfermeiro-director](artigo-0014.md)
+[Artigo 14.º — Cessação da comissão de serviço do cargo de enfermeiro-director](artigo-0014.md)
 
-[Artigo 15.º — Preenchimento dos lugares de assessor técnico regional de enfermagem](artigo-0015.md)
-
-[Artigo 16.º — Preenchimento dos lugares de assessor técnico de enfermagem](artigo-0016.md)
+[Artigo 15.º — Preenchimento do cargo de assessor de enfermagem](artigo-0015.md)
 
 #### SECÇÃO III — Progressão na categoria
 
@@ -110,7 +108,7 @@
 
 [Artigo 43.º — Caracterização da avaliação do desempenho e objectivos](artigo-0043.md)
 
-[Artigo 44.º — Casos em que é considerada a menção qualitativa da avaliação do desempenho](artigo-0044.md)
+[Artigo 44.º — Casos em que é considerada a menção qualitativa da avaliação de desempenho](artigo-0044.md)
 
 [Artigo 45.º — Menções a atribuir](artigo-0045.md)
 
