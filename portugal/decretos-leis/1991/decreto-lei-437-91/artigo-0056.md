@@ -12,10 +12,16 @@
 
 6 - Os enfermeiros podem trabalhar por turnos e ou jornada contínua, tendo direito a um intervalo de trinta minutos para refeição dentro do próprio estabelecimento ou serviço, que será considerado como trabalho efectivamente prestado.
 
-7 - Os enfermeiros com idade superior a 50 anos poderão, se o requererem, ser dispensados do trabalho nocturno e por turnos, desde que daí não advenham graves prejuízos para o serviço.
+7 - Os enfermeiros em regime de jornada contínua têm direito, para além do intervalo a que se refere o número anterior, a dois períodos de descanso, nunca superiores a quinze minutos.
 
-8 - As enfermeiras que, comprovadamente, amamentem os filhos têm direito, durante um período de 12 meses a partir da data do parto, a requerer a isenção de horário por turnos e de trabalho nocturno, assim como durante os três últimos meses de gravidez, desde que daí não advenham graves prejuízos para o serviço.
+8 - Os períodos de descanso referidos no número anterior não podem coincidir com o início ou o fim da jornada de trabalho.
 
-9 - São aplicáveis a todos os enfermeiros, independentemente dos estabelecimentos ou serviços em que prestem funções, as disposições contidas no [Decreto-Lei n.º 62/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1979-382997), de 30 de Março, que não colidam com o presente decreto-lei.
+9 - Os enfermeiros com idade superior a 50 anos poderão, se o requererem, ser dispensados do trabalho nocturno e por turnos, desde que daí não advenham graves prejuízos para o serviço.
 
-10 - As disposições constantes dos números anteriores serão objecto de regulamentação pelos órgãos competentes.
+10 - As enfermeiras que, comprovadamente, amamentem os filhos têm direito, durante um período de 12 meses a partir da data do parto, a requerer a isenção de horário por turnos e de trabalho nocturno, assim como durante os três últimos meses de gravidez, desde que daí não advenham graves prejuízos para o serviço.
+
+11 - São aplicáveis a todos os enfermeiros, independentemente dos estabelecimentos ou serviços em que prestem funções, as disposições contidas no [Decreto-Lei n.º 62/79](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-1979-382997), de 30 de Março, que não colidam com o presente decreto-lei.
+
+12 - As disposições constantes dos números anteriores que não sejam susceptíveis de aplicação imediata serão objecto de regulamentação pelos órgãos competentes.
+
+> Alterado pelo/a [Decreto-Lei n.º 412/98](https://diariodarepublica.pt/dr/detalhe/decreto-lei/412-1998-286105), publicado em 1998-12-30.
