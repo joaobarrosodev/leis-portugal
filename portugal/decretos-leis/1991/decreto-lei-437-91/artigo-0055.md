@@ -14,8 +14,10 @@
 
 7 - A remuneração referida no n.º 3 deste artigo releva para efeitos de pagamento dos subsídios de férias e de Natal.
 
-8 - Este regime confere direito a um acréscimo de 25% no tempo de serviço para efeitos de aposentação.
+8 - (Revogado.)
 
 9 - Para efeitos de fixação da pensão de aposentação, a remuneração atribuída em função deste regime é considerada nos termos do Estatuto da Aposentação.
 
 10 - Aos enfermeiros com idade superior a 55 anos que venham praticando este regime há, pelo menos, cinco anos será concedida, se a requererem, redução de uma hora em cada ano no horário de trabalho semanal, até que o mesmo perfaça as trinta e cinco horas, sem perda de regalias.
+
+> Revogado pelo/a [Decreto-Lei n.º 229/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/229-2005-469069), publicado em 2005-12-29, com efeitos a partir de 2006-01-01.
