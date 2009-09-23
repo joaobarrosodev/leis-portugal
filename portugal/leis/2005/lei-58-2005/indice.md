@@ -243,3 +243,5 @@
 [Artigo 106.º — Autoridades marítimas e portuárias](artigo-0106.md)
 
 [Artigo 107.º — Entrada em vigor](artigo-0107.md)
+
+[Assinatura](assinatura.md)
