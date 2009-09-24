@@ -1,0 +1,3 @@
+###### Artigo 15.º — Aplicação às Regiões Autónomas
+
+O presente decreto-lei aplica-se às Regiões Autónomas dos Açores e da Madeira, com as devidas adaptações, nos termos da respectiva autonomia político-administrativa, cabendo a sua execução administrativa aos serviços e organismos das respectivas administrações regionais autónomas com atribuições e competências no âmbito da agricultura, sem prejuízo das atribuições da DGADR, na qualidade de autoridade responsável pela coordenação e definição dos princípios, orientações e normas técnicas para a protecção integrada, produção integrada e normas técnicas para o modo de produção biológico.
