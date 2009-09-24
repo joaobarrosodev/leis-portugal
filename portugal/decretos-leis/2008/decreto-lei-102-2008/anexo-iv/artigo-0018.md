@@ -22,10 +22,12 @@ b) Quando as mercadorias que compõem a unidade de venda sofram alterações da 
 
 6 - A taxa aplicável às prestações de serviços a que se refere a alínea c) do n.º 2 do artigo 4.º é a mesma que seria aplicável no caso de transmissão de bens obtidos após a execução da empreitada.
 
-7 - Aos serviços referidos na alínea n) do n.º 8 do artigo 6.º aplica-se a taxa referida na alínea c) do n.º 1.
+7 - Às prestações de serviços por via electrónica, nomeadamente as descritas no anexo D, aplica-se a taxa referida na alínea c) do n.º 1.
 
 8 - Quando não isentas, ao abrigo do artigo 13.º ou de outros diplomas, às importações de mercadorias que sejam objecto de pequenas remessas enviadas a particulares ou que sejam contidas nas bagagens pessoais dos viajantes, sujeitas ao direito aduaneiro forfetário previsto nas disposições preliminares da Pauta Aduaneira Comum, aplica-se a taxa referida na alínea c) do n.º 1, independentemente da sua natureza.
 
 9 - A taxa aplicável é a que vigora no momento em que o imposto se torna exigível.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 26-A/2008 - Diário da República n.º 123/2008, 1º Suplemento, Série I de 2008-06-27](https://diariodarepublica.pt/dr/detalhe/lei/26-a-2008-456872), em vigor a partir de 2008-07-01

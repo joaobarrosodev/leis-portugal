@@ -18,6 +18,8 @@ g) Dispor de contabilidade adequada ao apuramento e fiscalização do imposto;
 
 h) Enviar, por transmissão electrónica de dados, a declaração, anexos e mapas recapitulativos a que se referem as alíneas d), e) e f) até ao final do mês de Junho ou, em caso de adopção de um período de tributação em IRC diferente do ano civil, até ao final do 6.º mês posterior à data do termo desse período.
 
+i) Indicar na declaração recapitulativa a que se refere a alínea c) do n.º 1 do artigo 23.º do Regime do IVA nas Transacções Intracomunitárias, nos prazos e condições previstos no artigo 30.º desse Regime, as prestações de serviços efectuadas a sujeitos passivos que tenham noutro Estado membro da Comunidade a sede, um estabelecimento estável ou, na sua falta, o domicílio, para o qual os serviços são prestados, quando tais operações sejam aí tributáveis.
+
 2 - A obrigação de declaração periódica prevista no número anterior subsiste mesmo que não haja, no período correspondente, operações tributáveis.
 
 3 - Estão dispensados das obrigações referidas nas alíneas b), c), d) e g) do n.º 1 os sujeitos passivos que pratiquem exclusivamente operações isentas de imposto, excepto quando essas operações dêem direito a dedução nos termos da alínea b) do n.º 1 do artigo 20.º
@@ -47,5 +49,15 @@ h) Enviar, por transmissão electrónica de dados, a declaração, anexos e mapa
 15 - Os sujeitos passivos referidos na alínea i) do n.º 1 do artigo 2.º são obrigados a emitir uma factura por cada aquisição de bens ou de serviços aí mencionados quando o respectivo transmitente ou prestador não seja um sujeito passivo, não se aplicando, nesse caso, os condicionalismos previstos no n.º 11 do artigo 36.º
 
 16 - Ficam dispensados de apresentar a declaração, os anexos e os mapas recapitulativos a que se referem as alíneas d), e) e f) do n.º 1 os sujeitos passivos que não possuam nem sejam obrigados a possuir contabilidade organizada para efeitos de IRS.
+
+17 - No preenchimento da declaração recapitulativa a que se refere a alínea i) do n.º 1 deve atender-se ao seguinte:
+
+a) A obrigação declarativa só se verifica relativamente aos períodos em que sejam realizadas as prestações de serviços aí referidas;
+
+b) As prestações de serviços a declarar são as efectuadas no período a que diz respeito a declaração, em conformidade com as regras previstas no artigo 7.º;
+
+c) Podem não ser incluídas as prestações de serviços que sejam isentas do imposto no Estado membro em que as operações são tributáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 136-A/2009 - Diário da República n.º 109/2009, 1º Suplemento, Série I de 2009-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2009-592169), em vigor a partir de 2009-06-06, produz efeitos a partir de 2009-10-01

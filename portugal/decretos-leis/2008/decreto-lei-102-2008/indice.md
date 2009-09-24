@@ -280,7 +280,7 @@
 
 [Anexo C — Lista dos bens a que se refere o artigo 15.º, n.º 4, do CIVA](anexo-c/anexo.md)
 
-[Anexo D — Lista exemplificativa dos serviços prestados por via electrónica, a que se refere a alínea n) do n.º 8 do artigo 6.º](anexo-d/anexo.md)
+[Anexo D — Lista exemplificativa de prestações de serviços por via electrónica](anexo-d/anexo.md)
 
 [Anexo E — Lista dos bens e serviços do sector de desperdícios, resíduos e sucatas recicláveis a que se refere a alínea i) do n.º 1 do artigo 2.º](anexo-e/anexo.md)
 

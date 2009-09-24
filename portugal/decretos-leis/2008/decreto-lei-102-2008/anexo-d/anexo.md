@@ -1,4 +1,4 @@
-## Anexo D — Lista exemplificativa dos serviços prestados por via electrónica, a que se refere a alínea n) do n.º 8 do artigo 6.º
+## Anexo D — Lista exemplificativa de prestações de serviços por via electrónica
 
 1 - Fornecimento de sítios informáticos, domiciliação de páginas web, manutenção à distância de programas e equipamentos.
 
@@ -10,4 +10,6 @@
 
 5 - Prestação de serviços de ensino à distância.
 
-Quando um prestador de serviços e o seu cliente comunicam por correio electrónico, esse facto não significa só por si que o serviço prestado é um serviço electrónico na acepção da alínea n) do n.º 8 do artigo 6.º do Código.
+Quando o prestador de serviços e o seu cliente comunicam por correio electrónico, esse facto não significa, por si só, que o serviço seja prestado por via electrónica.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
