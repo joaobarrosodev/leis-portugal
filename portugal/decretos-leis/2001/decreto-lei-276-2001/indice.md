@@ -124,6 +124,8 @@
 
 ### Capítulo VII — Normas para circos, espectáculos, competições, concursos, exposições, publicidade e manifestações similares
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 255/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-2009-490439), em vigor a partir de 2009-09-25
+
 [Artigo 53.º — Disposições gerais](artigo-0053.md)
 
 [Artigo 54.º — Condições de utilização dos animais](artigo-0054.md)
@@ -161,6 +163,8 @@
 #### Secção I — Disposições gerais
 
 [Artigo 66.º — Fiscalização](artigo-0066.md)
+
+[Artigo 66.º-A — Identificação do agente](artigo-0066-a.md)
 
 [Artigo 67.º — Inspecções](artigo-0067.md)
 
