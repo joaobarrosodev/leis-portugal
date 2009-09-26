@@ -10,8 +10,10 @@
 
 5 - Sem prejuízo do direito de recurso aos tribunais, o ICP-ANACOM pode, por decisão vinculativa, solucionar os diferendos decorrentes da aplicação das regras previstas no presente artigo que lhe sejam submetidos por empresas de comunicações electrónicas ou pelas entidades detentoras das infra-estruturas utilizadas.
 
-6 - À resolução dos diferendos referidos no artigo anterior aplica-se, com as necessárias adaptações, o procedimento de resolução de litígios previstos no artigo 10.º da Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro.
+6 - À resolução de diferendos referidos no número anterior aplicam-se, com as necessárias adaptações, o procedimento de resolução de litígios previsto no artigo 10.º da Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro.
 
 7 - Sempre que esteja em causa o acesso a infra-estruturas detidas por entidade sujeita a regulação, a decisão a que se refere o n.º 5 deve ser precedida de parecer da entidade reguladora sectorial respectiva, a qual deve pronunciar-se no prazo máximo improrrogável de 15 dias, correspondendo a não emissão de parecer dentro deste prazo à emissão de parecer favorável.
 
 8 - Quando a decisão do ICP-ANACOM seja, total ou parcialmente, contrária ao parecer da entidade reguladora sectorial, emitido nos termos do número anterior, aquela deve ser devidamente fundamentada, justificando especificamente as razões para o não acolhimento das conclusões constantes daquele parecer.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 43/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/43-2009-491970), produz efeitos a partir de 2009-05-22

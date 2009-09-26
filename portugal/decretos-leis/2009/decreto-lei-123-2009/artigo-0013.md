@@ -6,6 +6,8 @@
 
 3 - Os procedimentos para a obtenção do direito de acesso devem ser céleres, transparentes e adequadamente publicitados, não podendo ultrapassar o prazo máximo de 20 dias após a efectiva recepção do pedido de acesso, nos termos do n.º 2 do artigo 20.º
 
-4 - Pela utilização de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas que pertençam ao domínio público ou privativo das autarquias locais é devida a taxa a que se refere o artigo 106.º do Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro, não sendo, neste caso, cobrada qualquer outra taxa, encargo, preço ou remuneração.
+4 - Pela utilização de infra-estruturas aptas ao alojamento de redes de comunicações electrónicas que pertençam ao domínio público ou privativo das autarquias locais, é devida a taxa a que se refere o artigo 106.º da Lei das Comunicações Electrónicas, aprovada pela Lei n.º 5/2004, de 10 de Fevereiro, não sendo, neste caso, cobrada qualquer outra taxa, encargo, preço ou remuneração.
 
 5 - Aos casos referidos no número anterior não é aplicável o disposto no artigo 19.º do presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 43/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/43-2009-491970), produz efeitos a partir de 2009-05-22

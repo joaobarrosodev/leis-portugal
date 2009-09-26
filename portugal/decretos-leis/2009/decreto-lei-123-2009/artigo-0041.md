@@ -14,4 +14,6 @@ c) As pessoas colectivas que tenham a colaboração de pelo menos um técnico co
 
 2 - Podem ainda ser instaladores, apenas para as ITUR públicas, as pessoas singulares ou colectivas cuja habilitação para o efeito lhes seja reconhecida pelo Instituto Nacional da Construção e do Imobiliário, I. P. (InCI, I. P.), nos termos do regime jurídico aplicável ao exercício da actividade de construção.
 
-3 - Compete às associações públicas de natureza profissional assegurar que os técnicos nelas inscritos e habilitados para efeitos do presente decreto-lei como técnicos ITUR actualizem os respectivos conhecimentos.
+3 - Compete às associações públicas de natureza profissional assegurar que os técnicos nelas inscritos e habilitados para efeitos do presente decreto-lei como técnicos ITUR actualizem os respectivos conhecimentos, competindo-lhes ainda disponibilizar ao ICP-ANACOM informação relativa aos técnicos que considerem habilitados para serem instaladores ITUR, nos termos previstos no n.º 2 do artigo 37.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26

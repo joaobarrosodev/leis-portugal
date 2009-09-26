@@ -130,7 +130,7 @@
 
 [Artigo 52.º — Responsabilidade sobre a conformidade de equipamentos das ITUR](artigo-0052.md)
 
-[Artigo 53.º — Procedimento de avaliação de conformidade de equipamentos e infra-estruturas das ITUR](artigo-0053.md)
+[Artigo 53.º — Procedimento de avaliação de conformidade de equipamentos, dispositivos e materiais das ITUR](artigo-0053.md)
 
 [Artigo 54.º — Fiscalização de equipamentos e infra-estruturas das ITUR](artigo-0054.md)
 
@@ -275,3 +275,5 @@
 [Artigo 109.º — Norma revogatória](artigo-0109.md)
 
 [Artigo 110.º — Entrada em vigor](artigo-0110.md)
+
+[Assinatura](assinatura.md)

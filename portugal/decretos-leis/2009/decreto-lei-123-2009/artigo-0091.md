@@ -12,6 +12,8 @@
 
 6 - O montante das coimas reverte para o Estado em 60 % e para o ICP-ANACOM em 40 %.
 
-7 - Caso o processo de contra-ordenação tenha sido instaurado na sequência de participação por parte de um das autarquias locais, nos termos do n.º 5, o montante das coimas reverte para o Estado em 60 %, para o ICP-ANACOM em 20 % e para o a autarquia local em 20 %
+7 - Caso o processo de contra-ordenação tenha sido instaurado na sequência de participação por parte de um das autarquias locais, nos termos do n.º 5, o montante das coimas reverte para o Estado em 60 %, para o ICP-ANACOM em 20 % e para a autarquia local em 20 %.
 
 8 - Revertem para o ICP-ANACOM os objectos declarados perdidos por força da aplicação da alínea a) do artigo anterior.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 43/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/43-2009-491970), produz efeitos a partir de 2009-05-22

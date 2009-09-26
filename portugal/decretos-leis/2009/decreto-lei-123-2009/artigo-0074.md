@@ -8,4 +8,6 @@ b) As pessoas singulares que disponham das habilitações referidas nas alíneas
 
 c) As pessoas colectivas que tenham a colaboração de pelo menos um técnico com as qualificações exigidas nas alíneas a) e b) do n.º 1 do artigo 67.º
 
-2 - Compete às associações públicas de natureza profissional assegurar que os técnicos nelas inscritos e habilitados para efeitos do presente decreto-lei como técnicos ITED actualizem os respectivos conhecimentos.
+2 -  Compete às associações públicas de natureza profissional assegurar que os técnicos nelas inscritos e habilitados para efeitos do presente decreto-lei como técnicos ITED actualizem os respectivos conhecimentos, competindo-lhes ainda disponibilizar ao ICP-ANACOM informação relativa aos técnicos que considerem habilitados para serem instaladores ITED, nos termos previstos no n.º 4 do artigo 67.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26

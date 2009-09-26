@@ -16,7 +16,7 @@ f) O incumprimento das decisões proferidas pelo ICP-ANACOM nos termos do artigo
 
 g) O incumprimento das obrigações das entidades detentoras das infra-estruturas aptas ao alojamento de redes de comunicações electrónicas estabelecidas no artigo 17.º;
 
-h) O incumprimento das decisões proferidas pelo ICP-ANACOM nos termos do n.º 3 do artigo 19.º, bem como da obrigação prevista no n.º 5 do artigo 19.º;
+h) O incumprimento das decisões proferidas pelo ICP-ANACOM nos termos do n.º 3 do artigo 19.º, bem como da obrigação prevista no n.º 4 do artigo 19.º;
 
 i) O incumprimento da obrigação de publicitar e manter actualizadas instruções técnicas prevista no n.º 1 do artigo 21.º;
 
@@ -58,21 +58,21 @@ i) A violação das obrigações nos termos e condições previstas nos n.os 1 e
 
 j) A exigência de pagamento ou de qualquer contrapartida financeira ou de outra natureza, por parte dos proprietários e administrações dos conjuntos de edifícios para permitir o acesso às ITUR privadas, em violação do regime previsto no n.º 2 do artigo 33.º;
 
-l) A violação do princípio da orientação para os custos na fixação da remuneração prevista no n.º 1 do artigo 34.º;
+l) (Revogada.)
 
-m) O incumprimento da decisão proferida pelo ICP-ANACOM no âmbito do procedimento previsto no n.º 3 do artigo 34.º, bem como o incumprimento da obrigação de prestação de informação estabelecida no mesmo número;
+m) (Revogada.)
 
 n) O incumprimento da obrigação de disponibilização de informação ao ICP-ANACOM, nos termos previstos no n.º 2 do artigo 37.º;
 
-o) O incumprimento das obrigações previstas no n.º 1 do artigo 38.º;
+o) O incumprimento das obrigações previstas no artigo 38.º;
 
-p) O incumprimento da obrigação de comunicação prevista no n.º 2 do artigo 38.º;
+p) (Revogada.)
 
 q) A subscrição de projecto por técnico não habilitado, em violação do n.º 2 do artigo 39.º;
 
 r) A instalação e conservação de infra-estruturas ITUR por entidade não habilitada para o efeito, em desrespeito do regime previsto no n.º 1 do artigo 40.º;
 
-s) O incumprimento das obrigações previstas no n.º 1 do artigo 43.º;
+s) O incumprimento, pelo instalador, das obrigações previstas no n.º 1 do artigo 43.º e o incumprimento, pelo promotor, pelo proprietário, pela administração do conjunto de edifícios e pela empresa de comunicações electrónicas da obrigação prevista no n.º 4 do artigo 43.º;
 
 t) A instalação de uma infra-estrutura nas situações previstas no n.º 2 do artigo 43.º, por técnico não habilitado;
 
@@ -116,7 +116,7 @@ m) A subscrição de projecto por técnico não habilitado, em violação do n.�
 
 n) A instalação, a alteração e a conservação de infra-estruturas ITED por entidade não habilitada para o efeito, em desrespeito do regime previsto no n.º 1 do artigo 73.º;
 
-o) O incumprimento das obrigações previstas no n.º 1 do artigo 76.º;
+o) O incumprimento, pelo instalador, das obrigações previstas no n.º 1 do artigo 76.º e o incumprimento, pelo dono da obra e pela empresa de comunicações electrónicas, do n.º 4 do artigo 76.º;
 
 p) A instalação de uma infra-estrutura nas situações previstas no n.º 2 do artigo 76.º, por técnico não habilitado;
 
@@ -124,7 +124,7 @@ q) A realização de cursos habilitantes em desrespeito pelo disposto no n.º 2 
 
 r) O incumprimento das obrigações previstas nas alíneas a) a e) do artigo 79.º;
 
-s) A alteração de infra-estruturas em edifícios com certificado ITED em desrespeito do regime previsto nos n.os 1 a 3 do artigo 83.º;
+s) A alteração de infra-estruturas em edifícios com certificado ITED em desrespeito do regime previsto no artigo 83.º;
 
 t) A alteração em edifícios sem certificado ITED em desrespeito do regime previsto nos n.os 1 e 2 do artigo 84.º;
 
@@ -140,7 +140,7 @@ b) O incumprimento dos procedimentos de avaliação das ITED e das ITUR aprovado
 
 c) O incumprimento das ordens, mandatos e decisões proferidos pelo ICP-ANACOM no exercício das competências previstas no presente decreto-lei.
 
-5 - As contra-ordenações previstas nas alíneas a), b), c), e), f), g), h), j), l), m), n), o), p), q) e r), do n.º 1, nas alíneas a), b), c), d), e), f), f), g), i), l), m), n), p), r), s), t), u), x) e bb) do n.º 2, nas alíneas a), b), c), d), e), f), i), j), m), n), o), p), q), r), s), t), u), e v) do n.º 3 e no n.º 4 são puníveis com coima de (euro) 500 a (euro) 3740 e de (euro) 5000 a (euro) 44 891,81, consoante sejam praticadas por pessoas singulares ou colectivas, respectivamente.
+5 - As contra-ordenações previstas nas alíneas a), b), c), e), f), g), h), j), l), m), n), o), p), q) e r), do n.º 1, nas alíneas a), b), c), d), e), f), g), i), l), m), n), p), r), s), t), u), x) e bb) do n.º 2, nas alíneas a), b), c), d), e), f), i), j), m), n), o), p), q), r), s), t), u), e v) do n.º 3 e no n.º 4 são puníveis com coima de (euro) 500 a (euro) 3740 e de (euro) 5000 a (euro) 44 891,81, consoante sejam praticadas por pessoas singulares ou colectivas, respectivamente.
 
 6 - As contra-ordenações previstas nas alíneas d) e i) do n.º 1, nas alíneas h), j), o), q), v), e aa) do n.º 2 e nas alíneas g), h) e l) do n.º 3 são puníveis com coima de (euro) 250 a (euro) 2000 e de (euro) 1000 a (euro) 44 891,81, consoante sejam praticadas por pessoas singulares ou colectivas, respectivamente.
 
@@ -151,3 +151,7 @@ c) O incumprimento das ordens, mandatos e decisões proferidos pelo ICP-ANACOM n
 9 - Nas contra-ordenações previstas na presente lei são puníveis a tentativa e a negligência sendo, nesses casos, reduzidos para metade os limites máximos das coimas referidas no presente artigo.
 
 10 - O disposto no presente decreto-lei não prejudica o regime de contra-ordenações previstas no regime jurídico da urbanização e edificação, aprovado pelo Decreto-Lei n.º 555/99 de 16 de Dezembro.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26
+
+> Retificado pelo/a [Declaração de Rectificação n.º 43/2009 - Diário da República n.º 121/2009, Série I de 2009-06-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/43-2009-491970), produz efeitos a partir de 2009-05-22
