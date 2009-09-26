@@ -1,12 +1,12 @@
 ###### Artigo 13.º — Controlo jurisdicional
 
-1 - Das decisões, despachos ou outras medidas adoptados pela ARN no âmbito de processos de contra-ordenação, decorrentes da aplicação do regime jurídico das comunicações electrónicas, cabe recurso para os tribunais de comércio.
+1 - As decisões, despachos ou outras medidas, adoptadas pela ARN no âmbito de processos de contra-ordenação decorrentes da aplicação do regime jurídico das comunicações electrónicas, são impugnáveis junto dos tribunais de comércio.
 
-2 - Dos restantes actos praticados pela ARN cabe recurso para os tribunais administrativos, nos termos da legislação aplicável, com intervenção obrigatória de três peritos, designados por cada uma das Partes e o terceiro pelo tribunal, para apreciação do mérito da decisão recorrida.
+2 - Os restantes actos praticados pela ARN são impugnáveis junto dos tribunais administrativos, nos termos da legislação aplicável.
 
-3 - Os recursos das decisões proferidas pela ARN que, no âmbito de processos de contra-ordenação, determinem a aplicação de coimas ou de sanções acessórias têm efeito suspensivo.
+3 - A impugnação das decisões proferidas pela ARN que, no âmbito de processos de contra-ordenação, determinem a aplicação de coimas ou de sanções acessórias têm efeito suspensivo.
 
-4 - Os recursos das decisões de aplicação de sanções pecuniárias compulsórias, bem como das demais decisões, despachos ou outras medidas adoptados no âmbito de processos de contra-ordenação instaurados pela ARN, têm efeito meramente devolutivo.
+4 - A impugnação das demais decisões, despachos ou outras medidas, incluindo as decisões de aplicação de sanções pecuniárias compulsórias, adoptados no âmbito de processos de contra-ordenação instaurados pela ARN, têm efeito meramente devolutivo.
 
 5 - Aos processos de contra-ordenação instaurados no âmbito da presente lei aplica-se o disposto nos números seguintes e, subsidiariamente, o regime geral das contra-ordenações.
 
@@ -22,6 +22,8 @@
 
 11 - A ARN tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitam recurso.
 
-12 - As decisões dos tribunais de comércio que admitam recurso, nos termos previstos no regime geral das contra-ordenações, são impugnáveis junto do tribunal da Relação, que decide em última instância.
+12 - As decisões dos tribunais de comércio que admitam recurso, nos termos previstos no regime geral das contra-ordenações, são impugnáveis junto do tribunal da Relação competente.
 
-13 - Dos acórdãos proferidos pelo Tribunal da Relação de Lisboa não cabe recurso ordinário.
+13 - O tribunal da Relação, no âmbito da competência prevista no número anterior, decide em última instância, não cabendo recurso ordinário dos seus acórdãos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26

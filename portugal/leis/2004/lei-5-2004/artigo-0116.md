@@ -4,12 +4,14 @@
 
 2 - A sanção pecuniária compulsória consiste na imposição à empresa que oferece redes ou serviços de comunicações electrónicas do pagamento de uma quantia pecuniária por cada dia de atraso que, para além do prazo fixado para o cumprimento da obrigação, se verifique.
 
-3 - A sanção a que se referem os números anteriores é fixada segundo critérios de razoabilidade e proporcionalidade, atendendo ao volume de negócios do infractor realizado no ano civil anterior e ao impacte negativo causado no mercado e nos utilizadores pelo incumprimento, podendo o seu montante diário oscilar entre (euro) 10000 e (euro) 100000.
+3 - A sanção a que se referem os números anteriores é fixada segundo critérios de razoabilidade e proporcionalidade, atendendo ao volume de negócios do infractor realizado no ano civil anterior e ao impacte negativo causado no mercado e nos utilizadores pelo incumprimento, podendo o seu montante diário oscilar entre (euro) 2000 e (euro) 100 000.
 
 4 - Os montantes fixados nos termos do número anterior podem ser variáveis para cada dia de incumprimento no sentido crescente, não podendo ultrapassar o montante máximo de (euro) 3000000 e um período máximo de 30 dias.
 
 5 - O montante da sanção aplicada reverte para o Estado em 60% e para a ARN em 40%.
 
-6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para os tribunais de comércio, nos termos dos n.os 2 a 13 do artigo 13.º
+6 - Dos actos da ARN praticados ao abrigo do presente artigo cabe recurso para os tribunais de comércio, quando praticados no âmbito de um processo de contra-ordenação, e para os tribunais administrativos, nos restantes casos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 258/2009 - Diário da República n.º 187/2009, Série I de 2009-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2009-490675), em vigor a partir de 2009-09-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 176/2007 - Diário da República n.º 88/2007, Série I de 2007-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/176-2007-520839), em vigor a partir de 2007-05-09
