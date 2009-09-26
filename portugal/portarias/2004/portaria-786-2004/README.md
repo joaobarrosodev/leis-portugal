@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-07-09 | Portaria n.º 786/2004 |
+| 2009-09-26 | leis-portugal (ato por identificar) |
