@@ -10,4 +10,14 @@ c) Revistoria para verificação de cláusulas impostas;
 
 d) Aprovação de projectos de instalações eléctricas tipo ou elementos tipo de instalações eléctricas.
 
-2 - As taxas de revistoria referidas na alínea c) do número anterior, quando sejam cobradas no âmbito da administração central, constituem receita do serviço competente.
+e) Apreciação de projecto de instalações eléctricas de serviço particular;
+
+f) Averbamentos e emissão de segunda via de licenças;
+
+g) Transferência de titularidade de licenças.
+
+2 - (Revogado.)
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 246/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-2009-490394), publicado em 2009-09-22.
+
+> Alterado pelo/a [Decreto-Lei n.º 246/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-2009-490394), publicado em 2009-09-22.

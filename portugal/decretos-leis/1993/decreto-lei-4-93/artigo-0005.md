@@ -1,9 +1,13 @@
 ###### Artigo 5.º — Forma de pagamento
 
-1 - O pagamento será feito nas tesourarias da Fazenda Pública ou no Banco de Portugal no prazo de 30 dias após o envio ao requerente pelo serviço competente das respectivas guias de pagamento em quintuplicado.
+1 - As taxas são pagas, no prazo de 30 dias, mediante documento a emitir pelas entidades competentes, privilegiando o pagamento através de meios electrónicos, nomeadamente através de terminal Multibanco, de sistema de homebanking na Internet.
 
-2 - O requerente, após o pagamento, deve enviar ao serviço competente uma cópia da guia.
+2 - As taxas previstas no presente decreto-lei, quando sejam cobradas no âmbito da administração central, constituem receita, na sua totalidade, das entidades competentes.
 
-3 - O processo de comunicação das cobranças efectuadas, bem como a distribuição das importâncias arrecadadas, rege-se pelo disposto no [Decreto-Lei n.º 5/84](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-1984-531830), de 5 de Janeiro.
+3 - (Revogado.)
 
-4 - Os montantes das taxas que não forem pagos nos prazos indicados no n.º 1 serão cobrados coercivamente através dos serviços de justiça fiscal, servindo de título executivo a certidão emitida pelo serviço processador competente.
+4 - A cobrança coerciva das dívidas provenientes da falta de pagamento das taxas faz-se pelo processo de execução fiscal, servindo de título executivo a certidão passada pela entidade que prestar os serviços.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 246/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-2009-490394), publicado em 2009-09-22.
+
+> Alterado pelo/a [Decreto-Lei n.º 246/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-2009-490394), publicado em 2009-09-22.
