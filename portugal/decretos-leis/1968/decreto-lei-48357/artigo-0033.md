@@ -1,0 +1,5 @@
+###### Artigo 33.º
+
+1. O financiamento dos estabelecimentos, serviços e instituições dependentes do Ministério da Saúde e Assistência que visem actividades hospitalares continuam a reger-se pelo disposto no [Decreto-Lei n.º 46301](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46301-1965-236710), de 27 de Abril de 1965, em tudo o que não estiver expressamente previsto no presente diploma.
+
+2. As câmaras municipais escriturarão as derramas referidas no artigo 34.º do decreto-lei citado no número anterior em rubrica especial da sua contabilidade e enviarão anualmente, até 31 de Março, à Direcção-Geral dos Hospitais e à Direcção-Geral das Contribuições e Impostos mapas demonstrativos da aplicação, no ano anterior, das derramas cobradas. Os saldos que transitem de um ano para o outro devem ser escriturados na mesma rubrica e só poderão ter aplicação no pagamento dos encargos de natureza daqueles para cuja cobertura foram autorizadas ou dos decorrentes da execução do [Decreto-Lei n.º 46069](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46069-1964-535873), de 9 de Dezembro de 1964.
