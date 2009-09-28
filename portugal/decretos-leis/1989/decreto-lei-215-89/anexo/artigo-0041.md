@@ -1,10 +1,10 @@
 ###### Artigo 41.º — Benefícios fiscais ao investimento de natureza contratual
 
-1 - Os projectos de investimento em unidades produtivas realizados até 31 de Dezembro de 2010, de montante igual ou superior a (euro) 4 987 978,97, que sejam relevantes para o desenvolvimento dos sectores considerados de interesse estratégico para a economia nacional e para a redução das assimetrias regionais, induzam à criação de postos de trabalho e contribuam para impulsionar a inovação tecnológica e a investigação científica nacional, podem beneficiar de incentivos fiscais, em regime contratual, com período de vigência até 10 anos, a conceder nos termos, condições e procedimentos definidos no Decreto-Lei n.º 409/99, de 15 de Outubro, de acordo com os princípios estabelecidos nos n.os 2 e 3.
+1 - Os projectos de investimento em unidades produtivas realizados até 31 de Dezembro de 2020, de montante igual ou superior a (euro) 5 000 000, que sejam relevantes para o desenvolvimento dos sectores considerados de interesse estratégico para a economia nacional e para a redução das assimetrias regionais, que induzam a criação de postos de trabalho e que contribuam para impulsionar a inovação tecnológica e a investigação científica nacional, podem beneficiar de incentivos fiscais, em regime contratual, com período de vigência até 10 anos, a conceder nos termos, condições e procedimentos definidos no Código Fiscal do Investimento, de acordo com os princípios estabelecidos nos n.os 2 e 3.
 
 2 - Aos projectos de investimento previstos no n.º 1 podem ser concedidos, cumulativamente, os incentivos fiscais seguintes:
 
-a) Crédito de imposto, determinado com base na aplicação de uma percentagem, compreendida entre 5 % e 20 %, das aplicações relevantes do projecto efectivamente realizadas, a deduzir ao montante apurado, nos termos da alínea a) do n.º 1 do artigo 83.º do Código do IRC, na parte respeitante à actividade desenvolvida pela entidade no âmbito do identificado projecto;
+a) Crédito de imposto, determinado com base na aplicação de uma percentagem, compreendida entre 10 % e 20 % das aplicações relevantes do projecto efectivamente realizadas, a deduzir ao montante apurado, nos termos da alínea a) do n.º 1 do artigo 83.º do Código do IRC;
 
 b) Isenção ou redução de imposto municipal sobre imóveis, relativamente aos prédios utilizados pela entidade na actividade desenvolvida no quadro do projecto de investimento;
 
@@ -14,7 +14,7 @@ d) Isenção ou redução de imposto do selo, que for devido em todos os actos o
 
 3 - Os incentivos fiscais a conceder não são cumuláveis com outros benefícios da mesma natureza susceptíveis de serem atribuídos ao mesmo projecto de investimento.
 
-4 - Os projectos de investimento directo efectuados por empresas portuguesas no estrangeiro, de montante igual ou superior a (euro) 249 398,95 de aplicações relevantes, que contribuam positivamente para os resultados da empresa e que demonstrem interesse estratégico para a internacionalização da economia portuguesa, podem beneficiar de incentivos fiscais, em regime contratual, com período de vigência até cinco anos, a conceder nos termos, condições e procedimentos definidos no Decreto-Lei n.º 401/99, de 14 de Outubro, de acordo com os princípios estabelecidos nos n.os 5 a 7.
+4 - Os projectos de investimento directo efectuados por empresas portuguesas no estrangeiro, de montante igual ou superior a (euro) 250 000, de aplicações relevantes, que demonstrem interesse estratégico para a internacionalização da economia portuguesa, podem beneficiar de incentivos fiscais, em regime contratual, com período de vigência até cinco anos, a conceder nos termos, condições e procedimentos definidos em regulamentação própria, de acordo com os princípios estabelecidos nos n.os 5 a 7.
 
 5 - Aos promotores dos projectos de investimento referidos no número anterior podem ser concedidos os seguintes benefícios fiscais:
 
@@ -27,6 +27,8 @@ b) Eliminação da dupla tributação económica, nos termos e condições estab
 7 - No caso de os projectos de investimento se realizarem noutro Estado membro da União Europeia, o disposto no presente artigo aplica-se exclusivamente a pequenas e médias empresas, definidas nos termos comunitários.
 
 8 - Os contratos relativos a projectos de investimento realizados em território português devem prever normas que salvaguardem as contrapartidas dos incentivos fiscais em caso de cessação de actividade da entidade beneficiária, designadamente por transferência da sede e direcção efectiva para fora do território português.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 249/2009 - Diário da República n.º 185/2009, Série I de 2009-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/249-2009-490420), em vigor a partir de 2009-09-28, produz efeitos a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
