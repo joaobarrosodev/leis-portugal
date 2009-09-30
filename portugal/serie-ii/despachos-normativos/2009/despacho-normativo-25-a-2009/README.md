@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-15 | Despacho Normativo n.º 25-A/2009 |
+| 2009-09-30 | Despacho Normativo n.º 34/2009 |

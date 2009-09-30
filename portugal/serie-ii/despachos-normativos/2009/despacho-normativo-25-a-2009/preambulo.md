@@ -72,7 +72,9 @@ iii) A candidaturas de viticultores que tenham um património vitícola superior
 
 c) Se, após a aplicação dos critérios estabelecidos na alínea anterior, a área repartida pelas candidaturas correspondentes à subalínea i), ou a área disponível para as subalíneas sucessivas, for inferior a 0,50 ha, a mesma é repartida pela totalidade das candidaturas enquadradas na subalínea iii).
 
-12 - As candidaturas devem ser apresentadas, desde a entrada em vigor do presente despacho até 31 de Julho de 2009, em impresso próprio, na direcção regional de agricultura e pescas (DRAP) onde se localiza a parcela candidata à atribuição dos direitos.
+12 - As candidaturas devem ser apresentadas, desde a data de entrada em vigor do presente despacho normativo, até 31 de Agosto de 2009, em impresso próprio, na Direcção Regional de Agricultura e Pescas (DRAP) onde se localiza a parcela candidata à atribuição dos direitos.
+
+> Alterado pelo/a [Despacho Normativo n.º 34/2009](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/34-2009-2078926), publicado em 2009-09-30.
 
 13 - Apenas são consideradas as candidaturas devidamente preenchidas com os elementos necessários para a sua selecção.
 
