@@ -1,0 +1,3 @@
+###### Artigo 33.º — Regime subsidiário
+
+Aos processos de concurso aplicam-se as disposições do regime geral de recrutamento e selecção da Administração Pública em tudo o que não esteja especialmente previsto e desde que não contrarie o disposto no presente decreto-lei.
