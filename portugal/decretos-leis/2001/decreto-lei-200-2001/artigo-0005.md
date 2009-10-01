@@ -8,4 +8,6 @@
 
 4 - O disposto no n.º 2 não prejudica a competência conferida à Guarda Nacional Republicana pela Lei da Organização da Investigação Criminal ou pela respectiva Lei Orgânica para a investigação de crimes comuns cometidos no interior dos seus estabelecimentos, unidades e órgãos.
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 97-A/2009 - Diário da República n.º 171/2009, 1º Suplemento, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/lei/97-a-2009-410519), em vigor a partir de 2009-10-01
+
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 100/2003 - Diário da República n.º 265/2003, Série I-A de 2003-11-15](https://diariodarepublica.pt/dr/detalhe/lei/100-2003-446475), em vigor a partir de 2003-11-20

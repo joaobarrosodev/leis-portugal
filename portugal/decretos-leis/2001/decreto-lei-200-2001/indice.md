@@ -4,7 +4,11 @@
 
 ### Capítulo I — Natureza
 
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 97-A/2009 - Diário da República n.º 171/2009, 1º Suplemento, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/lei/97-a-2009-410519), em vigor a partir de 2009-10-01
+
 #### Secção I — Competência
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 97-A/2009 - Diário da República n.º 171/2009, 1º Suplemento, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/lei/97-a-2009-410519), em vigor a partir de 2009-10-01
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
@@ -23,6 +27,8 @@
 [Artigo 8.º — Dever de comparência](artigo-0008.md)
 
 #### Secção II — Direitos e deveres
+
+> Revogado pelo/a Artigo 19.º do/a [Lei n.º 97-A/2009 - Diário da República n.º 171/2009, 1º Suplemento, Série I de 2009-09-03](https://diariodarepublica.pt/dr/detalhe/lei/97-a-2009-410519), em vigor a partir de 2009-10-01
 
 [Artigo 9.º — Autoridades de polícia criminal](artigo-0009.md)
 
