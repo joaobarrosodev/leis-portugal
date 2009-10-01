@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-09-26 | Portaria n.º 1179/95 |
 | 1996-02-20 | Portaria n.º 53/96 |
+| 2009-10-01 | Lei n.º 102/2009 |
