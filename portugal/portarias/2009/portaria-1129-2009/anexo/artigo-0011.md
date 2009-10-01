@@ -1,0 +1,3 @@
+###### Artigo 11.º — Disposições finais
+
+O disposto nos artigos anteriores não impede a comercialização, nem a utilização posterior dos registadores de temperatura, acompanhados de certificados referentes aos diferentes controlos metrológicos emitidos, seja por entidades oficiais de qualquer Estado membro da União Europeia, da Turquia ou de um Estado subscritor do Acordo sobre o Espaço Económico Europeu, seja por organismos europeus reconhecidos segundo critérios equivalentes às normas europeias aplicáveis, com base em especificações e procedimentos que assegurem uma qualidade metrológica equivalente à visada pelo presente regulamento.
