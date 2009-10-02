@@ -6,13 +6,15 @@
 
 [Artigo 2.º — Estrutura de comando das unidades territoriais](artigo-0002.md)
 
-[Artigo 3.º — Comandos territoriais complexos](artigo-0003.md)
+[Artigo 3.º — Comandos territoriais](artigo-0003.md)
 
 [Artigo 4.º — Serviços partilhados](artigo-0004.md)
 
 [Artigo 5.º — Subunidades operacionais](artigo-0005.md)
 
 [Artigo 6.º — Unidade Especial de Polícia](artigo-0006.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Comando Regional dos Açores](anexo-i/anexo.md)
 
