@@ -2,12 +2,14 @@
 
 1 - As licenças podem ser revogadas nos seguintes casos:
 
-a) Violação das limitações impostas pelo artigo 11.º do presente diploma;
+a) Falta de pagamento das taxas previstas no n.º 1 do artigo 19.º durante dois anos consecutivos, se o titular, devidamente notificado para o efeito, não proceder ao respectivo pagamento no prazo máximo de 10 dias;
 
 b) A pedido do titular.
 
-2 - Verificada a revogação nos termos da alínea a) do número anterior, o ICP não concede ao respectivo titular um novo título de licenciamento antes de decorrido o prazo de um ano a contar da data da decisão que determinou a revogação.
+2 - Verificada a revogação nos termos da alínea a) do número anterior, o ICP-ANACOM não concede ao respectivo titular um novo título de licenciamento antes de decorrido o prazo de dois anos a contar da data da decisão que determinou a revogação.
 
 3 - A revogação de uma licença não dá lugar ao reembolso das taxas eventualmente liquidadas até à data da revogação.
 
-4 - Nos casos referidos no presente artigo, deve o titular devolver ao ICP a licença revogada, no prazo de 10 dias a contar da recepção da notificação da revogação.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

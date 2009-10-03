@@ -10,28 +10,30 @@ c) A utilização de uma rede de radiocomunicações, em violação do n.º 1 do
 
 d) A utilização de estações não licenciadas, em violação dos n.os 2 e 3 do artigo 8.º;
 
-e) A violação das obrigações previstas nas alíneas a), e), f) e g) do artigo 10.º;
+e) A violação de qualquer das obrigações previstas nas alíneas a), e), f), g) e h) do n.º 1 e no n.º 3 do artigo 10.º;
 
-f) A violação das obrigações previstas nas alíneas b) e c) do artigo 10.º e na alínea b) do artigo 11.º;
+f) A violação de qualquer das obrigações previstas nas alíneas b) e c) do n.º 1 do artigo 10.º;
 
-g) A não aposição de placa identificativa, em violação da alínea h) do artigo 10.º e do n.º 2 do artigo 23.º;
+g) A violação de qualquer das obrigações previstas nas alíneas i) e j) do n.º 1 do artigo 10.º e do n.º 2 do artigo 23.º;
 
-h) A transmissão, pelo titular da licença, do respectivo título, em violação do n.º 1 do artigo 14.º;
+h) A transmissão de licenças sem comunicação, em violação do n.º 2 do artigo 14.º, bem como o não cumprimento das condições impostas pelo ICP-ANACOM para a transmissão em violação do n.º 6 do artigo 14.º;
 
-i) A não devolução da licença, em violação do n.º 4 do artigo 16.º e do n.º 4 do artigo 17.º;
+i) (Revogada.)
 
-j) A instalação de estações e antenas, em violação dos n.os 1 e 2 do artigo 21.º;
+j) A instalação de estações e antenas, em violação do n.º 1 do artigo 21.º;
 
-k) O incumprimento dos níveis de referência ou das normas publicados e das medidas condicionantes, quando existentes, em violação, respectivamente, dos n.os 1 e 2 do artigo 22.º;
+k) (Revogada.)
 
 l) O não cumprimento da determinação do ICP, em violação do n.º 3 do artigo 23.º
 
-2 - As contra-ordenações previstas nas alíneas a), b), g), i), j) e l) do n.º 1 são puníveis com coima de 20000$00 a 500000$00 e de 30000$00 a 1000000$00, consoante tenham sido praticadas por pessoa singular ou colectiva, respectivamente.
+2 - As contra-ordenações previstas nas alíneas a), b) e g) do número anterior são puníveis com coima de (euro) 100 a (euro) 2500 e de (euro) 150 a (euro) 5000, consoante tenham sido praticadas por pessoa singular ou colectiva, respectivamente.
 
-3 - As contra-ordenações previstas nas alíneas c), d), e), f), h) e k) do n.º 1 são puníveis com coima de 50000$00 a 750000$00 e de 100000$00 a 9000000$00, consoante tenham sido praticadas por pessoa singular ou colectiva, respectivamente.
+3 - As contra-ordenações previstas nas alíneas c), d), e), f), h), j) e l) do n.º 1 são puníveis com coima de (euro) 250 a (euro) 3740,98 e de (euro) 500 a (euro) 44 891,81, consoante tenham sido praticadas por pessoa singular ou colectiva, respectivamente.
 
-4 - Às contra-ordenações previstas nas alíneas e) e f) n.º 1 pode ser aplicada a sanção acessória de suspensão da licença.
+4 - Às contra-ordenações previstas nas alíneas e) e f) do n.º 1 pode ser aplicada a sanção acessória de suspensão da licença, por um período máximo de dois anos.
 
-5 - Às contra-ordenações previstas nas alíneas b), c), d) e f) do n.º 1 pode ser aplicada a sanção acessória de perda a favor do Estado das estações quando, no prazo de 60 dias a contar da recepção da notificação da decisão, não seja requerida a devolução das estações seladas ou desmanteladas.
+5 - Às contra-ordenações previstas nas alíneas b), c), d), f), h) e j) do n.º 1 pode ser aplicada a sanção acessória de perda das estações a favor do Estado quando, no prazo de 60 dias a contar da recepção da notificação da decisão, não seja requerida a devolução das estações seladas ou desmanteladas.
 
 6 - Nas contra-ordenações previstas no presente diploma são puníveis a tentativa e a negligência.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

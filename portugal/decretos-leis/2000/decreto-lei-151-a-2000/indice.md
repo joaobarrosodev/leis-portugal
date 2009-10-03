@@ -10,7 +10,7 @@
 
 [Artigo 3.º — Utilização do espectro electromagnético](artigo-0003.md)
 
-[Artigo 4.º — Competências do ICP](artigo-0004.md)
+[Artigo 4.º — Consignação de frequências](artigo-0004.md)
 
 ### Capítulo II — Licenciamento
 
@@ -69,6 +69,8 @@
 ### Capítulo VI — Disposições transitórias e finais
 
 [Artigo 28.º — Regularização das licenças](artigo-0028.md)
+
+[Artigo 28.º-A — Utilização de meios electrónicos](artigo-0028-a.md)
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 

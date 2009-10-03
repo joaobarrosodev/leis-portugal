@@ -2,6 +2,8 @@
 
 1 - A utilização do espectro radioeléctrico está sujeita ao regime de licenciamento previsto no capítulo II do presente diploma.
 
-2 - A utilização do espectro electromagnético utilizando radiação óptica em meios não guiados, quando destinada à exploração de serviços de telecomunicações de uso público, está sujeita a registo no ICP.
+2 - A utilização do espectro electromagnético utilizando radiação óptica em meios não guiados, quando destinada à exploração de serviços de comunicações electrónicas acessíveis ao público, está sujeita a registo no ICP-ANACOM.
 
 3 - Os meios a que se refere o número anterior não beneficiam de protecção contra interferências prejudiciais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

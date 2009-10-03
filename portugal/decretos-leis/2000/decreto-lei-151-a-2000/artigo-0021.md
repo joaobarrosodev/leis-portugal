@@ -8,4 +8,6 @@ b) Causar interferências prejudiciais em estações que tenham direito a protec
 
 c) Colidir com servidões radioeléctricas existentes.
 
-2 - Nos locais de instalação de estações fixas de radiocomunicações e respectivos acessórios, designadamente antenas, é obrigatória a afixação de sinalização informativa que alerte sobre os riscos da referida instalação.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

@@ -1,5 +1,7 @@
 ###### Artigo 6.º — Regulamentos de exploração e regime de acesso à actividade
 
-1 - O regime de licenciamento radioeléctrico, previsto no presente diploma, não prejudica o cumprimento das disposições legais aplicáveis à exploração de redes públicas de telecomunicações e de serviços de telecomunicações de uso público e ao estabelecimento e utilização de redes privativas de telecomunicações.
+1 - O regime de licenciamento radioeléctrico, previsto no presente decreto-lei, não prejudica o cumprimento das disposições legais aplicáveis à oferta de redes e serviços de comunicações electrónicas acessíveis e não acessíveis ao público e aos direitos de utilização de frequências, quando aplicável.
 
-2 - As entidades que pretendam obter uma licença radioeléctrica nos termos do presente diploma devem encontrar-se devidamente habilitadas para o efeito nos termos do regime de acesso à actividade de telecomunicações de uso público ou satisfazer as condições aplicáveis ao estabelecimento de redes privativas.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

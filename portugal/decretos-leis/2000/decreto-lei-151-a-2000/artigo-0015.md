@@ -2,6 +2,10 @@
 
 1 - As licenças são válidas por um período de 5 anos, renováveis automaticamente por iguais períodos, salvo comunicação escrita devidamente fundamentada do ICP, que deverá ser efectuada até 60 dias antes do termo da respectiva validade.
 
-2 - Sempre que o titular da licença não pretenda a sua renovação, deve comunicar o facto ao ICP até 60 dias antes do termo da respectiva validade.
+2 - O ICP-ANACOM pode prever um prazo de validade diferente para a licença nos casos em que a mesma esteja associada a um direito de utilização de frequências ou por motivo devidamente justificado, nomeadamente, necessidade de harmonização internacional ou reafectação das frequências.
 
-3 - Na ausência da comunicação a que alude o número anterior, o ICP presume o interesse na renovação da licença e envia ao respectivo titular um novo título, antes do termo da sua validade.
+3 - Sempre que o titular da licença não pretenda a sua renovação, deve comunicar o facto ao ICP até 60 dias antes do termo da respectiva validade.
+
+4 - Na ausência da comunicação a que alude o número anterior, o ICP presume o interesse na renovação da licença e envia ao respectivo titular um novo título, antes do termo da sua validade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03

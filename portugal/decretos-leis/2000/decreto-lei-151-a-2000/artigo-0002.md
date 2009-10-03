@@ -18,8 +18,10 @@ g) Radiação óptica: radiação electromagnética em comprimentos de onda comp
 
 h) Estação de radiocomunicações: um ou vários emissores ou receptores ou um conjunto de emissores e receptores, incluindo os demais equipamentos acessórios, em condições de funcionamento e necessários para assegurar um serviço de radiocomunicações ou o serviço de radioastronomia, num dado local;
 
-i) Rede de radiocomunicações: conjunto formado por várias estações de radiocomunicações que comunicam entre si;
+i) Rede de radiocomunicações: conjunto formado por várias estações de radiocomunicações que podem comunicar entre si;
 
 j) Licença radioeléctrica: título administrativo que confere ao respectivo titular o direito de utilizar uma estação ou uma rede de radiocomunicações nas condições e limites nele fixados, no âmbito de um serviço de radiocomunicações.
 
 2 - Qualquer outra definição referente às radiocomunicações, não mencionada nas alíneas do número anterior, rege-se pelo Regulamento das Radiocomunicações anexo à Convenção Internacional das Telecomunicações.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 264/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/264-2009-490695), em vigor a partir de 2009-10-03
