@@ -1,0 +1,3 @@
+###### Artigo 139.º — Ajudas estatais
+
+Em derrogação do artigo 180.º do Regulamento (CE) n.º 1234/2007 e do artigo 3.º do Regulamento (CE) n.º 1184/2006 do Conselho, de 24 de Julho de 2006, relativo à aplicação de determinadas regras de concorrência à produção e ao comércio de produtos agrícolas ([^37^](http://publications.europa.eu/resource/cellar/f14cb246-3d75-4d83-a95c-906f5f17edad.0018.03/DOC_1#E0037)), os artigos 87.º, 88.º e 89.º do Tratado não se aplicam aos pagamentos efectuados pelos Estados-Membros em conformidade com o presente regulamento ao abrigo dos artigos 41.º, 57.º, 64.º, 68.º, 69.º, 70.º, 71.º, n.º 2 do artigo 82.º, 86.º, n.º 4 do artigo 98.º, n.º 5 do artigo 111.º, 120.º, n.º 3 do artigo 129.º, 131.º, 132.º e 133.º do presente regulamento.

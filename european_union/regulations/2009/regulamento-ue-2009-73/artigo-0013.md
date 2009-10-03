@@ -1,0 +1,3 @@
+###### Artigo 13.º — Obrigações das autoridades designadas e dos organismos privados
+
+Sem prejuízo da legislação nacional relativa ao acesso do público aos documentos, os Estados-Membros asseguram que as autoridades designadas e os organismos privados referidos no n.º 1 do artigo 12.º se abstenham de revelar a quem quer que seja, com excepção do agricultor que gere a exploração em questão, informações e dados pessoais ou individuais que obtenham no âmbito das suas actividades de aconselhamento, salvo irregularidades ou infracções constatadas durante as mesmas e abrangidas pela obrigatoriedade, determinada pelo direito comunitário ou nacional, de comunicação às autoridades públicas, nomeadamente tratando-se de infracções penais.

@@ -1,0 +1,3 @@
+###### Artigo 135.º — Transferência financeira para a reestruturação nas regiões produtoras de tabaco
+
+A partir do exercício financeiro de 2011, é afectado um montante de 484 000 000 EUR, a título de apoio comunitário suplementar, às medidas a favor das regiões produtoras de tabaco no âmbito da programação de desenvolvimento rural financiada pelo FEADER, para os Estados-Membros cujos produtores de tabaco tenham recebido ajuda nos termos do Regulamento (CEE) n.º 2075/92 do Conselho, de 30 de Junho de 1992, que estabelece a organização comum de mercado no sector do tabaco em rama ([^36^](http://publications.europa.eu/resource/cellar/f14cb246-3d75-4d83-a95c-906f5f17edad.0018.03/DOC_1#E0036)) durante os anos de 2000, 2001 e 2002.

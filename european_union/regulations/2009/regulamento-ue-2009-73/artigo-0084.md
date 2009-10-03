@@ -1,0 +1,3 @@
+###### Artigo 84.º — Superação das subsuperfícies de base
+
+Sempre que um Estado-Membro subdivida a sua SNG em subsuperfícies de base e sejam excedidos os limites de subsuperfícies de base numa ou mais subsuperfícies de base, a superfície por agricultor para a qual é pedido o pagamento por superfície para as frutas de casca rija deve ser reduzida proporcionalmente à superação, no ano em questão, para os agricultores das subsuperfícies de base onde o limite tenha sido excedido. Esta redução é efectuada quando, no Estado-Membro em questão, as superfícies situadas nas subsuperfícies de base que não tenham atingido os seus limites de subsuperfícies de base tiverem sido redistribuídas pelas subsuperfícies de base em que os limites subsuperfícies de base tenham sido excedidos.

@@ -1,0 +1,7 @@
+###### Artigo 40.º — Limites máximos nacionais
+
+1. O valor total de todos os direitos ao pagamento atribuídos e dos limites máximos fixados nos termos do n.º 2 do artigo 51.º e do n.º 3 do artigo 69.º do presente regulamento ou, para o ano de 2009, nos termos do n.º 2 do artigo 64.º do Regulamento (CE) n.º 1782/2003, não pode exceder, em relação a cada Estado-Membro e em cada ano, o respectivo limite máximo nacional fixado no Anexo VIII do presente regulamento.
+
+Sempre que sejam atribuídos a viticultores direitos ao pagamento, a Comissão adapta, tendo em conta os dados mais recentes que lhe tenham sido disponibilizados pelos Estados-Membros em conformidade com o artigo 9.º e o n.º 6 do artigo 102.º do Regulamento (CE) n.º 479/2008 do Conselho, de 29 de Abril de 2008, que estabelece a organização comum do mercado vitivinícola ([^24^](http://publications.europa.eu/resource/cellar/f14cb246-3d75-4d83-a95c-906f5f17edad.0018.03/DOC_1#E0024)), nos termos do n.º 2 do artigo 141.º do presente regulamento, os limites máximos nacionais fixados no Anexo VIII do presente regulamento. Até 1 de Dezembro do ano anterior à adaptação dos limites máximos nacionais, os Estados-Membros comunicam à Comissão a média regional do valor dos direitos referidos no ponto B do Anexo IX do presente regulamento.
+
+2. Se necessário, os Estados-Membros procedem a uma redução linear do valor dos direitos ao pagamento, a fim de garantir o cumprimento do limite máximo fixado no Anexo VIII.
