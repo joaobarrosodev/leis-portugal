@@ -14,6 +14,8 @@ e) Eliminação em aterro ou armazenamento subterrâneo de resíduos de pilhas e
 
 f) A violação, por parte dos produtores de pilhas ou acumuladores, da obrigação de submeter a gestão dos resíduos de pilhas ou acumuladores a um sistema integrado ou a sistema individual, nos termos do artigo 16.º
 
+g) A não retirada do mercado de pilhas e acumuladores nos termos previstos no artigo 34.º-A.
+
 2 - Constitui contra-ordenação ambiental grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, a prática dos seguintes actos:
 
 a) Não cumprimento, pelos fabricantes de aparelhos que contenham pilhas ou acumuladores, das obrigações previstas no n.º 2 do artigo 6.º;
@@ -66,4 +68,4 @@ aa) Não cumprimento, por parte da entidade de registo, das obrigações previst
 
 3 - Pode ser objecto de publicidade, nos termos do artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, a condenação pela prática de contra-ordenações muito graves previstas no n.º 1 do presente artigo, bem como pela prática das infracções graves previstas no n.º 2, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
 
-> Nota: [Artigo 5.º, Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699) A revogação das alíneas x), z) e aa) do n.º 2 do presente artigo só produz efeitos a partir da entrada em funcionamento do registo de produtores, nos termos do disposto no artigo 45.º do Decreto-Lei n.º 178/2006, de 5 de setembro.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 266/2009 - Diário da República n.º 189/2009, Série I de 2009-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-2009-490706), em vigor a partir de 2009-10-04

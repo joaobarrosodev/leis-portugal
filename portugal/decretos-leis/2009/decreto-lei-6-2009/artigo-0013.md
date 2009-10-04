@@ -1,4 +1,4 @@
-###### Artigo 13.º — Tratamento, reciclagem e eliminação de pilhas e acumuladores portáteis de baterias, acumuladores industriais, bem como de baterias e acumuladores para veículos automóveis
+###### Artigo 13.º — Tratamento, reciclagem e eliminação de pilhas e acumuladores portáteis e de baterias, acumuladores industriais, bem como de baterias e acumuladores para veículos automóveis
 
 1 - Cabe aos produtores, individualmente ou através da entidade gestora licenciada nos termos do presente decreto-lei, assegurar o tratamento, reciclagem e ou eliminação dos resíduos de pilhas e acumuladores recolhidos nos termos dos artigos 9.º e 10.º, suportando os custos líquidos decorrentes dessas operações, bem como os custos das operações intermédias de transporte, armazenagem e triagem.
 
@@ -23,3 +23,5 @@ a) Quando o encaminhamento para valorização não seja viável;
 b) Quando resulte de um plano de gestão de resíduos, aprovado nos termos do Decreto-Lei n.º 178/2006, de 5 de Setembro, que preveja a eliminação progressiva dos referidos metais pesados e que demonstre, com base numa avaliação ambiental, económica e social, que a opção de eliminação é preferível à de reciclagem.
 
 5 - Compete à Agência Portuguesa do Ambiente (APA) publicitar, no seu sítio na Internet, a avaliação ambiental referida no número anterior, bem como notificar a Comissão das medidas adoptadas nos termos do Decreto-Lei n.º 58/2000, de 18 de Abril, relativas aos procedimentos de informação no domínio das normas e regulamentação técnicas e às regras relativas aos serviços da sociedade de informação.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 18-A/2009 - Diário da República n.º 46/2009, 1º Suplemento, Série I de 2009-03-06](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2009-344411), produz efeitos a partir de 2009-01-07

@@ -30,7 +30,7 @@
 
 [Artigo 12.º — Rotulagem](artigo-0012.md)
 
-[Artigo 13.º — Tratamento, reciclagem e eliminação de pilhas e acumuladores portáteis de baterias, acumuladores industriais, bem como de baterias e acumuladores para veículos automóveis](artigo-0013.md)
+[Artigo 13.º — Tratamento, reciclagem e eliminação de pilhas e acumuladores portáteis e de baterias, acumuladores industriais, bem como de baterias e acumuladores para veículos automóveis](artigo-0013.md)
 
 [Artigo 14.º — Tecnologias de fabrico de pilhas e acumuladores e de tratamento e de reciclagem dos respectivos de resíduos](artigo-0014.md)
 
@@ -82,11 +82,15 @@
 
 [Artigo 34.º — Disposição transitória](artigo-0034.md)
 
+[Artigo 34.º-A — Retirada do mercado](artigo-0034-a.md)
+
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Aplicação às Regiões Autónomas](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Sistema de controlo do cumprimento das metas de recolha de pilhas e acumuladores portáteis previsto na alínea b) do n.º 2 do artigo 8.º](anexo-i/anexo.md)
 
