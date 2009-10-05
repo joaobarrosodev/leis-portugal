@@ -42,18 +42,44 @@
 
 [Artigo 20.º](artigo-0020.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+[Denominações referidas no n.º 1 do artigo 5.º](anexo-ii/denominacoes-referidas-no-n-o-1-do-artigo-5-o.md)
+
+## ANEXO III
+
+### Produtos que não podem ser submetidos a uma obrigação de etiquetagem ou de marcação
+
+[[referidos na alínea a) do n.º 1 do artigo 10.º]](anexo-iii/referidos-na-alinea-a-do-n-o-1-do-artigo-10-o.md)
+
+## ANEXO IV
+
+### Produtos para os quais só é obrigatória uma etiquetagem ou marcação global
+
+[[referidos na alínea b) do n.º 1 do artigo 10.º]](anexo-iv/referidos-na-alinea-b-do-n-o-1-do-artigo-10-o.md)
+
+[ANEXO V](anexo-v/anexo.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
+[ANEXO VII](anexo-vii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc1-L_2009019PT.01002901-E0001) [JO C 162 de 25.6.2008, p. 40](http://publications.europa.eu/resource/oj/JOC_2008_162_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0001)) JO C 162 de 25.6.2008, p. 40.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc2-L_2009019PT.01002901-E0002) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 16 de Dezembro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 16 de Dezembro de 2008.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc3-L_2009019PT.01002901-E0003) [JO L 32 de 3.2.1997, p. 38](http://publications.europa.eu/resource/oj/JOL_1997_032_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0003)) JO L 32 de 3.2.1997, p. 38.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc4-L_2009019PT.01002901-E0004) Ver parte A do anexo VI.
+> ([^4^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0004)) Ver parte A do anexo VI.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc5-L_2009019PT.01002901-E0005) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc6-L_2009019PT.01002901-E0006) [JO L 32 de 3.2.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_032_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0006)) JO L 32 de 3.2.1997, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntc7-L_2009019PT.01002901-E0007) [JO L 83 de 30.3.1973, p. 1](http://publications.europa.eu/resource/oj/JOL_1973_083_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0007)) JO L 83 de 30.3.1973, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#src.E0010)) Para os produtos constantes deste ponto e vendidos em partes cortadas, a etiquetagem global é a do rolo. Entre as cordas e cordame previstos neste ponto figuram, nomeadamente, os destinados a alpinismo e a desportos náuticos.

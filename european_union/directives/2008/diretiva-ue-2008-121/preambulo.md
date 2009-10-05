@@ -10,13 +10,11 @@ Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o arti
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Comité Económico e Social Europeu [([^1])](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntr1-L_2009019PT.01002901-E0001),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^1^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0001)),
 
-Deliberando nos termos do artigo 251.º do Tratado [([^2])](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntr2-L_2009019PT.01002901-E0002),
+Deliberando nos termos do artigo 251.º do Tratado ([^2^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0002)),
 
-Considerando o seguinte:
-
-(1) A Directiva 96/74/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1996, relativa às denominações têxteis [([^3])](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntr3-L_2009019PT.01002901-E0003), foi por várias vezes alterada de modo substancial [([^4])](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntr4-L_2009019PT.01002901-E0004). Devendo ser introduzidas novas alterações, por uma preocupação de clareza, deverá proceder-se à reformulação da referida directiva.
+(1) A Directiva 96/74/CE do Parlamento Europeu e do Conselho, de 16 de Dezembro de 1996, relativa às denominações têxteis ([^3^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0003)), foi por várias vezes alterada de modo substancial ([^4^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0004)). Devendo ser introduzidas novas alterações, por uma preocupação de clareza, deverá proceder-se à reformulação da referida directiva.
 
 (2) Se as disposições dos Estados-Membros em matéria de denominação, composição e etiquetagem de produtos têxteis variarem de Estado-Membro para Estado-Membro, criar-se-ão obstáculos ao correcto funcionamento do mercado interno.
 
@@ -44,7 +42,7 @@ Considerando o seguinte:
 
 (14) Os anexos III e IV, em função do carácter excepcional dos casos que neles são previstos, deverão também abranger outros produtos isentos de etiquetagem, como, nomeadamente, os produtos «não recuperáveis» ou aqueles para os quais só se justifica apenas uma etiquetagem global.
 
-(15) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão [([^5])](http://publications.europa.eu/resource/cellar/86c0f450-1e57-4d12-ab7e-5622cd722ce7.0018.02/DOC_1#ntr5-L_2009019PT.01002901-E0005).
+(15) As medidas necessárias à execução da presente directiva deverão ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^5^](http://publications.europa.eu/resource/cellar/a6c37378-b6f5-431f-8929-2e186dc82951.0018.03/DOC_1#E0005)).
 
 (16) Em especial, deverá ser atribuída competência à Comissão para adaptar os anexos I a V ao progresso técnico e para adoptar novos métodos de análise quantitativa relativos às misturas binárias e ternárias. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da presente directiva, nomeadamente completando-a, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

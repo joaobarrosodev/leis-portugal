@@ -10,7 +10,7 @@ c) Em relação a tecidos de revestimento de móveis: as teias e tramas de liga�
 
 d) Em relação a tapeçarias, cortinas e cortinados: as teias e tramas de ligação e de enchimento que não façam parte do direito do tecido;
 
-e) Em relação a outros produtos têxteis: suportes, reforços, entretelas, chumaços e fios de coser e de união, desde que não substituam a trama e/ou a teia do tecido, acolchoados que não tenham função de isolante e, sem prejuízo do disposto no n.º 1 do artigo 9.º, forros. Para efeitos da presente alínea: i) não são considerados como suportes a excluir os tecidos de forro dos produtos têxteis que sirvam de suporte à camada de uso, nomeadamente os tecidos de forro de coberturas e de tecidos duplos e os tecidos-base dos veludos, pelúcias e produtos semelhantes, ii) entende-se por reforços os fios ou tecidos incorporados em zonas específicas e limitadas do produto têxtil para as reforçar ou para lhes conferir rigidez ou espessura;
+e) Em relação a outros produtos têxteis: suportes, reforços, entretelas, chumaços e fios de coser e de união, desde que não substituam a trama e/ou a teia do tecido, acolchoados que não tenham função de isolante e, sem prejuízo do disposto no n.º 1 do artigo 9.º, forros.
 
 i) não são considerados como suportes a excluir os tecidos de forro dos produtos têxteis que sirvam de suporte à camada de uso, nomeadamente os tecidos de forro de coberturas e de tecidos duplos e os tecidos-base dos veludos, pelúcias e produtos semelhantes,
 

@@ -4,7 +4,7 @@
 
 a) «Produtos têxteis» todos os produtos que, no estado bruto, semitrabalhados, trabalhados, semimanufacturados, manufacturados, semiconfeccionados ou confeccionados, sejam exclusivamente compostos por fibras têxteis, qualquer que seja a técnica de mistura ou de união aplicada;
 
-b) «Fibra têxtil»: i) um elemento caracterizado por sua flexibilidade, finura e grande comprimento relativamente à dimensão transversal máxima, que o tornam apto para aplicações têxteis; ii) as fitas flexíveis ou os tubos com largura aparente não superior a 5 mm, incluindo as fitas cortadas de fitas mais largas ou de folhas fabricadas a partir de substâncias que servem para o fabrico das fibras classificadas no anexo I sob os n.^os^ 19 a 47 e aptas para aplicações têxteis; a largura aparente é a da fita ou do tubo sob a forma dobrada, achatada, comprimida ou torcida ou, nos casos de largura não uniforme, a largura média.
+b) «Fibra têxtil»:
 
 i) um elemento caracterizado por sua flexibilidade, finura e grande comprimento relativamente à dimensão transversal máxima, que o tornam apto para aplicações têxteis;
 

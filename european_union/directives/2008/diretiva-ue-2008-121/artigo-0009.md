@@ -6,7 +6,7 @@
 
 3. Sem prejuízo do disposto no artigo 12.º:
 
-a) A composição fibrosa dos artigos para espartilho seguintes deve ser indicada ou pela composição do produto no seu conjunto, ou pela composição das partes a seguir referidas, na sua globalidade ou separadamente: i) para os *soutiens*: tecido exterior e interior das caixas e das costas; ii) para as cintas: reforços anterior, posterior e laterais; iii) para as cintas-*soutiens*: tecido exterior e interior das caixas, reforços anterior e posterior e partes laterais. A composição fibrosa dos artigos para espartilho não referidos no primeiro parágrafo deve ser indicada ou pela composição do produto no seu conjunto, ou pela composição das diversas partes desses artigos, na sua globalidade ou separadamente, não sendo a etiquetagem obrigatória para as partes que representem menos de 10 % da massa total do produto. A etiquetagem separada das diversas partes dos artigos para espartilho acima referidos deve ser efectuada de modo a que o consumidor final possa compreender facilmente a que parte do produto se referem as indicações que constam da etiqueta;
+a) A composição fibrosa dos artigos para espartilho seguintes deve ser indicada ou pela composição do produto no seu conjunto, ou pela composição das partes a seguir referidas, na sua globalidade ou separadamente:
 
 i) para os *soutiens*: tecido exterior e interior das caixas e das costas;
 
