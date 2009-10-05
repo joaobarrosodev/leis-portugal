@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-03-21 | Directiva 2008/29/CE |
 | 2008-12-30 | Regulamento (CE) n. o 1394/2007 |
 | 2009-07-20 | Directiva 2009/53/CE |
+| 2009-10-05 | Directiva 2009/120/CE |

@@ -1,3 +1,0 @@
-### 1. MEDICAMENTOS DE TERAPIA GENÉTICA (DE ORIGEM HUMANA E XENOGÉNICA)
-
-Para efeitos do presente anexo, um medicamento de terapia genética significa um medicamente obtido através de uma série de processos de fabrico destinados a transferir, in vivo ou ex vivo, um gene profilático, de diagnóstico ou terapêutico (ou seja, uma sequência de ácido nucleico), para células humanas/animais, com a subsequente expressão in vivo. A transferência do gene envolve um sistema de expressão contido num sistema de transporte, o chamado vector, que pode ser de origem vírica ou não vírica. O vector pode ser também incluído numa célula humana ou animal.

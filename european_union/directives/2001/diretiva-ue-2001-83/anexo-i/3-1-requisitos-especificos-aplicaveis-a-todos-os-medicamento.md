@@ -1,0 +1,5 @@
+### 3.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada
+
+Deve apresentar-se uma descrição do sistema de rastreabilidade que o titular da autorização de introdução no mercado deve criar e manter para assegurar a rastreabilidade do medicamento em causa e dos respectivos materiais de base e matérias-primas, incluindo todas as substâncias que entram em contacto com as células ou tecidos que possa conter, ao longo do seu percurso desde a origem, passando pelo fabrico, embalagem, armazenagem e transporte, até à entrega ao hospital, à instituição ou ao consultório particular onde o medicamento é utilizado.
+
+O sistema de rastreabilidade deve caracterizar-se pela complementaridade e pela compatibilidade com os requisitos estabelecidos na Directiva 2004/23/CE do Parlamento Europeu e do Conselho ([^46^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#E0046)), no que respeita às células e aos tecidos de origem humana com excepção de células sanguíneas, e na Directiva 2002/98/CE, no que respeita às células sanguíneas humanas.

@@ -536,51 +536,101 @@
 
 ### PARTE IV
 
-[MEDICAMENTOS DE TERAPIA AVANÇADA](anexo-i/medicamentos-de-terapia-avancada.md)
+### MEDICAMENTOS DE TERAPIA AVANÇADA
 
-[1. MEDICAMENTOS DE TERAPIA GENÉTICA (DE ORIGEM HUMANA E XENOGÉNICA)](anexo-i/1-medicamentos-de-terapia-genetica-de-origem-humana-e-xenoge.md)
+[1. INTRODUÇÃO](anexo-i/1-introducao.md)
 
-### 1.1. Diversidade dos medicamentos de terapia genética
+[2. DEFINIÇÕES](anexo-i/2-definicoes.md)
 
-[a) Medicamentos de terapia genética baseados em células alogénicas ou xenogénicas](anexo-i/a-medicamentos-de-terapia-genetica-baseados-em-celulas-aloge.md)
+[2.1. Medicamento de terapia genética](anexo-i/2-1-medicamento-de-terapia-genetica.md)
 
-[b) Medicamentos de terapia genética utilizando células autólogas humanas](anexo-i/b-medicamentos-de-terapia-genetica-utilizando-celulas-autolo.md)
+[2.2. Medicamentos de terapia com células somáticas](anexo-i/2-2-medicamentos-de-terapia-com-celulas-somaticas.md)
 
-[c) Administração de vectores previamente preparados com material genético inserido (profilático, de diagnóstico ou terapêutico)](anexo-i/c-administracao-de-vectores-previamente-preparados-com-mater.md)
+### 3. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 3
 
-[1.2. Requisitos específicos no que respeita ao módulo 3](anexo-i/1-2-requisitos-especificos-no-que-respeita-ao-modulo-3.md)
+[3.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/3-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
 
-[2. MEDICAMENTOS DE TERAPIA COM CÉLULAS SOMÁTICAS (DE ORIGEM HUMANA E XENOGÉNICA)](anexo-i/2-medicamentos-de-terapia-com-celulas-somaticas-de-origem-hu.md)
+### 3.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética
 
-[1. Células somáticas humanas](anexo-i/1-celulas-somaticas-humanas.md)
+### 3.2.1. Introdução: produto acabado, substância activa e materiais de base
 
-[(1) Órgãos, tecidos, fluidos corporais e células de origem humana](anexo-i/1-orgaos-tecidos-fluidos-corporais-e-celulas-de-origem-human.md)
+[3.2.1.1. Medicamento de terapia genética que contém uma sequência ou sequências do ácido nucleico recombinante ou organismo(s) ou vírus geneticamente modificado(s)](anexo-i/3-2-1-1-medicamento-de-terapia-genetica-que-contem-uma-seque.md)
 
-[(2) Sistemas de bancos de células](anexo-i/2-sistemas-de-bancos-de-celulas.md)
+[3.2.1.2. Medicamento de terapia genética que contém células geneticamente modificadas](anexo-i/3-2-1-2-medicamento-de-terapia-genetica-que-contem-celulas-g.md)
 
-[(3) Substâncias auxiliares ou dispositivos médicos auxiliares](anexo-i/3-substancias-auxiliares-ou-dispositivos-medicos-auxiliares.md)
+[3.2.2. Requisitos específicos](anexo-i/3-2-2-requisitos-especificos.md)
 
-[2. Células somáticas animais (xenogénicas)](anexo-i/2-celulas-somaticas-animais-xenogenicas.md)
+### 3.3. Requisitos específicos aplicáveis a medicamentos de terapia com células somáticas e produtos da engenharia de tecidos
 
-[a) Informações sobre o processo de fabrico da(s) substância(s) activa(s) e do produto acabado](anexo-i/a-informacoes-sobre-o-processo-de-fabrico-da-s-substancia-s.md)
+[3.3.1. Introdução: produto acabado, substância activa e materiais de base](anexo-i/3-3-1-introducao-produto-acabado-substancia-activa-e-materia.md)
 
-[b) Caracterização da(s) substância(s) activa(s)](anexo-i/b-caracterizacao-da-s-substancia-s-activa-s.md)
+[3.3.2. Requisitos específicos](anexo-i/3-3-2-requisitos-especificos.md)
 
-[c) Desenvolvimento farmacêutico do produto acabado](anexo-i/c-desenvolvimento-farmaceutico-do-produto-acabado.md)
+[3.3.2.1. Materiais de base:](anexo-i/3-3-2-1-materiais-de-base.md)
 
-[d) Rastreabilidade](anexo-i/d-rastreabilidade.md)
+[3.3.2.2. Processo de fabrico](anexo-i/3-3-2-2-processo-de-fabrico.md)
 
-### 3. REQUISITOS ESPECÍFICOS PARA OS MEDICAMENTOS DE TERAPIA GENÉTICA E TERAPIA COM CÉLULAS SOMÁTICAS (DE ORIGEM HUMANA E XENOGÉNICA) NO QUE RESPEITA AOS MÓDULOS 4 E 5
+[3.3.2.3. Caracterização e estratégia de controlo](anexo-i/3-3-2-3-caracterizacao-e-estrategia-de-controlo.md)
 
-[3.1. Módulo 4](anexo-i/3-1-modulo-4.md)
+[3.3.2.4. Excipientes](anexo-i/3-3-2-4-excipientes.md)
 
-[3.2. Módulo 5](anexo-i/3-2-modulo-5.md)
+[3.3.2.5. Estudos sobre o desenvolvimento](anexo-i/3-3-2-5-estudos-sobre-o-desenvolvimento.md)
 
-[3.2.1. Estudos de farmacologia humana e de eficácia](anexo-i/3-2-1-estudos-de-farmacologia-humana-e-de-eficacia.md)
+[3.3.2.6. Materiais de referência](anexo-i/3-3-2-6-materiais-de-referencia.md)
 
-[3.2.2. Segurança](anexo-i/3-2-2-seguranca.md)
+### 3.4. Requisitos específicos aplicáveis aos medicamentos de terapia avançada que contenham dispositivos
 
-[4. DECLARAÇÃO ESPECÍFICA SOBRE MEDICAMENTOS DE XENOTRANSPLANTAÇÃO](anexo-i/4-declaracao-especifica-sobre-medicamentos-de-xenotransplant.md)
+[3.4.1. Medicamento de terapia avançada que contém dispositivos, em conformidade com o artigo 7.º do Regulamento (CE) n.º 1394/2007](anexo-i/3-4-1-medicamento-de-terapia-avancada-que-contem-dispositivo.md)
+
+[3.4.2. Medicamentos combinados de terapia avançada, na acepção da alínea d) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007](anexo-i/3-4-2-medicamentos-combinados-de-terapia-avancada-na-acepcao.md)
+
+### 4. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 4
+
+[4.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/4-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
+
+[4.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética](anexo-i/4-2-requisitos-especificos-aplicaveis-aos-medicamentos-de-te.md)
+
+[4.2.1. Farmacologia](anexo-i/4-2-1-farmacologia-2.md)
+
+[4.2.2. Farmacocinética](anexo-i/4-2-2-farmacocinetica-2.md)
+
+[4.2.3. Toxicologia](anexo-i/4-2-3-toxicologia-2.md)
+
+### 4.3. Requisitos específicos aplicáveis a medicamentos de terapia com células somáticas e produtos da engenharia de tecidos
+
+[4.3.1. Farmacologia](anexo-i/4-3-1-farmacologia.md)
+
+[4.3.2. Farmacocinética](anexo-i/4-3-2-farmacocinetica.md)
+
+[4.3.3. Toxicologia](anexo-i/4-3-3-toxicologia.md)
+
+### 5. REQUISITOS ESPECÍFICOS NO QUE RESPEITA AO MÓDULO 5
+
+[5.1. Requisitos específicos aplicáveis a todos os medicamentos de terapia avançada](anexo-i/5-1-requisitos-especificos-aplicaveis-a-todos-os-medicamento.md)
+
+### 5.2. Requisitos específicos aplicáveis aos medicamentos de terapia genética
+
+[5.2.1. Estudos farmacocinéticos no ser humano:](anexo-i/5-2-1-estudos-farmacocineticos-no-ser-humano.md)
+
+[5.2.2. Estudos farmacodinâmicos no ser humano](anexo-i/5-2-2-estudos-farmacodinamicos-no-ser-humano.md)
+
+[5.2.3. Estudos de segurança](anexo-i/5-2-3-estudos-de-seguranca.md)
+
+### 5.3. Requisitos específicos aplicáveis aos medicamentos de terapia com células somáticas
+
+[5.3.1. Medicamentos de terapia com células somáticas em que o modo de acção se baseie na produção de uma ou mais biomoléculas activas definidas](anexo-i/5-3-1-medicamentos-de-terapia-com-celulas-somaticas-em-que-o.md)
+
+[5.3.2. Biodistribuição, persistência e enxerto a longo prazo dos componentes do medicamento de terapia com células somáticas](anexo-i/5-3-2-biodistribuicao-persistencia-e-enxerto-a-longo-prazo-d.md)
+
+[5.3.3. Estudos de segurança](anexo-i/5-3-3-estudos-de-seguranca.md)
+
+### 5.4. Requisitos específicos aplicáveis aos produtos da engenharia de tecidos
+
+[5.4.1. Estudos farmacocinéticos](anexo-i/5-4-1-estudos-farmacocineticos.md)
+
+[5.4.2. Estudos farmacodinâmicos](anexo-i/5-4-2-estudos-farmacodinamicos.md)
+
+[5.4.3. Estudos de segurança](anexo-i/5-4-3-estudos-de-seguranca.md)
 
 ## ANEXO II
 
@@ -598,92 +648,100 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0001)) JO C 368 de 20.12.1999, p. 3.
+> ([^1^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0001)) JO C 368 de 20.12.1999, p. 3.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 3 de Julho de 2001 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Setembro de 2001.
+> ([^2^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 3 de Julho de 2001 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Setembro de 2001.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0003)) JO 22 de 9.2.1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
+> ([^3^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0003)) JO 22 de 9.2.1965, p. 369/65. Directiva com a última redacção que lhe foi dada pela Directiva 93/39/CEE (JO L 214 de 24.8.1993, p. 22).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0004)) JO L 147 de 9.6.1975, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/83/CE da Comissão (JO L 243 de 15.9.1999, p. 9).
+> ([^4^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0004)) JO L 147 de 9.6.1975, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/83/CE da Comissão (JO L 243 de 15.9.1999, p. 9).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0005)) JO L 147 de 9.6.1975, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 2000/38/CE da Comissão (JO L 139 de 10.6.2000, p. 28).
+> ([^5^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0005)) JO L 147 de 9.6.1975, p. 13. Directiva com a última redacção que lhe foi dada pela Directiva 2000/38/CE da Comissão (JO L 139 de 10.6.2000, p. 28).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0006)) JO L 142 de 25.5.1989, p. 14.
+> ([^6^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0006)) JO L 142 de 25.5.1989, p. 14.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0007)) JO L 142 de 25.5.1989, p. 16.
+> ([^7^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0007)) JO L 142 de 25.5.1989, p. 16.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 44.
+> ([^8^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0008)) JO L 181 de 28.6.1989, p. 44.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0009)) JO L 113 de 30.4.1992, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0009)) JO L 113 de 30.4.1992, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0010)) JO L 113 de 30.4.1992, p. 5.
+> ([^10^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0010)) JO L 113 de 30.4.1992, p. 5.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0011)) JO L 113 de 30.4.1992, p. 8.
+> ([^11^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0011)) JO L 113 de 30.4.1992, p. 8.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0012)) JO L 113 de 30.4.1992, p. 13.
+> ([^12^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0012)) JO L 113 de 30.4.1992, p. 13.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0013)) JO L 297 de 13.10.1992, p. 8.
+> ([^13^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0013)) JO L 297 de 13.10.1992, p. 8.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0014)) JO L 214 de 24.8.1993, p. 1. Regulamento com a redacão que lhe foi dada pelo Regulamento (CE) n.º 649/98 da Comissão (JO L 88 de 24.3.1998, p. 7).
+> ([^14^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0014)) JO L 214 de 24.8.1993, p. 1. Regulamento com a redacão que lhe foi dada pelo Regulamento (CE) n.º 649/98 da Comissão (JO L 88 de 24.3.1998, p. 7).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0015)) JO L 265 de 5.10.1984, p. 1. Directiva revogada com efeitos a partir de 13 de Maio de 2000, pela Directiva 97/43/Euratom (JO L 180 de 9.7.1997, p. 22).
+> ([^15^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0015)) JO L 265 de 5.10.1984, p. 1. Directiva revogada com efeitos a partir de 13 de Maio de 2000, pela Directiva 97/43/Euratom (JO L 180 de 9.7.1997, p. 22).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0016)) JO L 246 de 17.9.1980, p. 1. Directiva com a redacção que lhe foi dada pela Directiva 84/467/Euratom (JO L 265 de 5.10.1984, p. 1) e revogada com efeitos a partir de 13 de Maio de 2000 pela Directiva 96/29/Euratom (JO L 314 de 4.12.1996, p. 20).
+> ([^16^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0016)) JO L 246 de 17.9.1980, p. 1. Directiva com a redacção que lhe foi dada pela Directiva 84/467/Euratom (JO L 265 de 5.10.1984, p. 1) e revogada com efeitos a partir de 13 de Maio de 2000 pela Directiva 96/29/Euratom (JO L 314 de 4.12.1996, p. 20).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0017)) JO L 250 de 19.9.1984, p. 17. Directiva com a redacção que lhe foi dada pela Directiva 97/55/CE (JO L 290 de 23.10.1997, p. 18).
+> ([^17^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0017)) JO L 250 de 19.9.1984, p. 17. Directiva com a redacção que lhe foi dada pela Directiva 97/55/CE (JO L 290 de 23.10.1997, p. 18).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0018)) JO L 298 de 17.10.1989, p. 23. Directiva com a redacção que lhe foi dada pela Directiva 97/36/CE (JO L 202 de 30.7.1997, p. 60).
+> ([^18^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0018)) JO L 298 de 17.10.1989, p. 23. Directiva com a redacção que lhe foi dada pela Directiva 97/36/CE (JO L 202 de 30.7.1997, p. 60).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23 (rectificação JO L 269 de 19.10.1999, p. 45).
+> ([^19^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0019)) JO L 184 de 17.7.1999, p. 23 (rectificação JO L 269 de 19.10.1999, p. 45).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0020)) JO L 324 de 10.12.2007, p. 121.
+> ([^20^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0020)) JO L 324 de 10.12.2007, p. 121.
 
-> ([^21^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0021)) JO L 136 de 30.4.2004, p. 1.
+> ([^21^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0021)) JO L 136 de 30.4.2004, p. 1.
 
-> ([^22^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0022)) JO L 121 de 1.5.2001, p. 34.
+> ([^22^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0022)) JO L 121 de 1.5.2001, p. 34.
 
-> ([^23^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0023)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).
+> ([^23^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0023)) JO L 136 de 30.4.2004, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1901/2006 (JO L 378 de 27.12.2006, p. 1).
 
-> ([^24^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0024)) JO L 207 de 30.7.1986, p. 1.
+> ([^24^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0024)) JO L 207 de 30.7.1986, p. 1.
 
-> ([^25^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0025)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
+> ([^25^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0025)) JO L 210 de 7.8.1985, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 1999/34/CE do Parlamento Europeu e do Conselho (JO L 141 de 4.6.1999, p. 20).
 
-> ([^26^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0026)) JO L 378 de 27.12.2006, p. 1.
+> ([^26^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0026)) JO L 378 de 27.12.2006, p. 1.
 
-> ([^27^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0027)) JO L 18 de 22.1.2000, p. 1.
+> ([^27^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0027)) JO L 18 de 22.1.2000, p. 1.
 
-> ([^28^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0028)) JO L 193 de 17.7.1991, p. 30.
+> ([^28^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0028)) JO L 193 de 17.7.1991, p. 30.
 
-> ([^29^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0029)) JO L 147 de 9.6.1975, p. 23.
+> ([^29^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0029)) JO L 147 de 9.6.1975, p. 23.
 
-> ([^30^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0030)) JO L 159 de 27.6.2003, p. 1.;
+> ([^30^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0030)) JO L 159 de 27.6.2003, p. 1.;
 
-> ([^31^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0031)) JO L 33 de 8.2.2003, p. 30.
+> ([^31^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0031)) JO L 33 de 8.2.2003, p. 30.
 
-> ([^32^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0032)) JO L 158 de 25.6.1994, p. 19.;
+> ([^32^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0032)) JO L 158 de 25.6.1994, p. 19.;
 
-> ([^33^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0033)) International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use.
+> ([^33^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0033)) International Conference on Harmonisation of Technical Requirements for Registration of Pharmaceuticals for Human Use.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0034)) JO L 193 de 17.7.1991, p. 30.
+> ([^34^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0034)) JO L 193 de 17.7.1991, p. 30.
 
-> ([^35^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0035)) JO L 121 de 1.5.2001, p. 34.
+> ([^35^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0035)) JO L 121 de 1.5.2001, p. 34.
 
-> ([^36^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0036)) JO L 15 de 17.1.1987, p. 29.
+> ([^36^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0036)) JO L 15 de 17.1.1987, p. 29.
 
-> ([^37^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0037)) JO L 145 de 11.6.1988, p. 35.
+> ([^37^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0037)) JO L 145 de 11.6.1988, p. 35.
 
-> ([^38^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0038)) Ver página 1 do presente Jornal Oficial.
+> ([^38^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0038)) Ver página 1 do presente Jornal Oficial.
 
-> ([^39^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0039)) Ver página 24 do presente Jornal Oficial.
+> ([^39^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0039)) Ver página 24 do presente Jornal Oficial.
 
-> ([^40^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0040)) JO L 106 de 17.4.2001, p. 1.
+> ([^40^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0040)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^41^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0041)) JO L 11 de 14.1.1978, p. 18.
+> ([^41^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0041)) JO L 11 de 14.1.1978, p. 18.
 
-> ([^42^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0042)) JO L 237 de 10.9.1994, p. 13.
+> ([^42^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0042)) JO L 237 de 10.9.1994, p. 13.
 
-> ([^43^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0043)) JO L 313 de 13.12.2000, p. 22.
+> ([^43^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0043)) JO L 313 de 13.12.2000, p. 22.
 
-> ([^44^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0044)) JO L 33 de 8.2.2003, p. 30.
+> ([^44^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0044)) JO L 33 de 8.2.2003, p. 30.
 
-> ([^45^](http://publications.europa.eu/resource/cellar/0b8db9bc-e337-47fa-a4f2-28f59b0caf80.0018.03/DOC_1#src.E0045)) JO L 214 de 24.8.1993, p. 1.
+> ([^45^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0045)) JO L 214 de 24.8.1993, p. 1.
+
+> ([^46^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0046)) JO L 102 de 7.4.2004, p. 48.
+
+> ([^47^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0047)) JO L 169 de 12.7.1993, p. 1.
+
+> ([^48^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0048)) JO L 189 de 20.7.1990, p. 17.
+
+> ([^49^](http://publications.europa.eu/resource/cellar/4585b337-b55b-43d1-a1ae-d93d21be7cff.0018.03/DOC_1#src.E0049)) JO L 105 de 26.4.2003, p. 18.

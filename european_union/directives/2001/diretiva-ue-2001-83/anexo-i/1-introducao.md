@@ -1,0 +1,13 @@
+### 1. INTRODUÇÃO
+
+Os pedidos de autorização de introdução no mercado relativos a medicamentos de terapia avançada, tal como definidos na alínea a) do n.º 1 do artigo 2.º do Regulamento (CE) n.º 1394/2007, devem respeitar os requisitos de apresentação (módulos 1, 2, 3, 4 e 5) descritos na parte I do presente anexo.
+
+São aplicáveis os requisitos técnicos dos módulos 3, 4 e 5 relativos aos medicamentos biológicos descritos na parte I do presente anexo. Os requisitos específicos relativos a medicamentos de terapia avançada descritos nos pontos 3, 4 e 5 da presente parte explicam de que modo os requisitos constantes da parte I se aplicam aos medicamentos de terapia avançada. Estabeleceram-se ainda requisitos suplementares nos casos em que tal se afigurou adequado, tendo em conta as características específicas dos medicamentos de terapia avançada.
+
+Atendendo à natureza específica dos medicamentos de terapia avançada, pode recorrer-se a uma abordagem em função dos riscos para determinar o volume de dados sobre a qualidade, de dados não clínicos e dados clínicos a incluir no pedido de autorização de introdução no mercado, em conformidade com as normas científicas em matéria de qualidade, segurança e eficácia dos medicamentos previstas no ponto 4 da «Introdução e princípios gerais».
+
+A análise do risco pode abranger todo o processo de desenvolvimento. Entre os factores de risco que podem ser tomados em consideração incluem-se os seguintes: a origem das células (autóloga, alogénica ou xenogénica), a capacidade de proliferação e/ou diferenciação e de iniciar uma resposta imunológica, o nível de manipulação celular, a combinação de células com moléculas bioactivas ou materiais estruturais, a natureza dos medicamentos de terapia genética, o nível de capacidade de replicação dos vírus ou microrganismos utilizados *in vivo*, o nível de integração das sequências de ácidos nucleicos ou de genes no genoma, a funcionalidade a longo prazo, o risco de oncogenicidade e o modo de administração ou utilização.
+
+Os dados não clínicos e clínicos pertinentes disponíveis ou a experiência com outros medicamentos de terapia avançada conexos poderão também ser tidos em conta na análise do risco.
+
+Quaisquer desvios aos requisitos do presente anexo devem ser cientificamente fundamentados no módulo 2 do dossier de pedido de autorização. Caso se realize a análise do risco acima referida, esta deverá ser incluída e descrita no módulo 2. Neste caso, a metodologia adoptada, a natureza dos riscos identificados e as implicações que a abordagem em função dos riscos terá para o programa de desenvolvimento e avaliação serão debatidos, devendo indicar-se quaisquer desvios aos requisitos do presente anexo decorrentes da análise do risco.
