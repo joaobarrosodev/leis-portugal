@@ -50,7 +50,9 @@
 
 [Artigo 17.º — Estabelecimentos e cursos para que podem requerer a matrícula e inscrição](artigo-0017.md)
 
-#### Secção VI — Atletas com estatuto ou percurso de alta competição
+#### Secção VI — Praticantes desportivos de alto rendimento
+
+> Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 272/2009 - Diário da República n.º 191/2009, Série I de 2009-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957)
 
 [Artigo 18.º — Âmbito](artigo-0018.md)
 
@@ -87,3 +89,5 @@
 ### Capítulo V — Outras disposições
 
 [Artigo 31.º — Incentivos à mobilidade dos recursos humanos da Administração Pública](artigo-0031.md)
+
+[Assinatura](assinatura.md)

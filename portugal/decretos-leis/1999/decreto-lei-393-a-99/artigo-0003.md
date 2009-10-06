@@ -12,6 +12,8 @@ d) Estudantes bolseiros nacionais de países africanos de expressão portuguesa,
 
 e) Funcionários estrangeiros de missão diplomática acreditada em Portugal e seus familiares aqui residentes, em regime de reciprocidade;
 
-f) Atletas praticantes com estatuto de alta competição ou integrados no percurso de alta competição a que se refere o Decreto-Lei n.º 125/95, de 31 de Maio, alterado pelo Decreto-Lei n.º 123/96, de 10 de Agosto, regulado pela Portaria n.º 947/95, de 1 de Agosto;
+f) Praticantes desportivos de alto rendimento;
 
 g) Naturais e filhos de naturais do território de Timor Leste.
+
+> Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 272/2009 - Diário da República n.º 191/2009, Série I de 2009-10-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/272-2009-490957), em vigor a partir de 2009-10-06
