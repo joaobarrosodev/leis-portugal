@@ -1,0 +1,3 @@
+###### Artigo 7.º — Medidas nacionais relativas aos veículos que tiverem o seu estacionamento habitual no território de um país terceiro
+
+Cada Estado-Membro toma as medidas adequadas para que qualquer veículo que, tendo o seu estacionamento habitual num país terceiro, entre no território em que o Tratado for aplicável, só possa circular no seu território se os riscos que resultam da circulação do referido veículo se encontrarem cobertos, em relação à totalidade do território em que o Tratado for aplicável, por um contrato de seguro, efectuado de acordo com as condições fixadas por cada legislação nacional para o seguro obrigatório de responsabilidade civil que resulta da circulação de veículos.
