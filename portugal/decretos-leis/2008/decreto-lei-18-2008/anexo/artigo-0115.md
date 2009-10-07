@@ -20,6 +20,8 @@ h) O modo de prestação da caução ou os termos em que não seja exigida essa 
 
 i) O valor da caução, quando esta for exigida nos termos do disposto no n.º 3 do artigo 89.º
 
+j) O prazo para a apresentação, pelo adjudicatário, dos documentos de habilitação, bem como o prazo a conceder pela entidade adjudicante para a supressão de irregularidades detectadas nos documentos apresentados que possam levar à caducidade da adjudicação nos termos do disposto no artigo 86.º
+
 2 - Quando for convidada a apresentar proposta mais de uma entidade, o convite deve também indicar:
 
 a) Se as propostas apresentadas serão objecto de negociação e, em caso afirmativo:
@@ -39,3 +41,5 @@ b) O critério de adjudicação e os eventuais factores e subfactores que o dens
 a) O critério de adjudicação pode ter em conta a ordenação das propostas efectuada no âmbito do concurso de concepção;
 
 b) O caderno de encargos deve ser substancialmente idêntico ao que acompanhou os termos de referência do concurso de concepção.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07

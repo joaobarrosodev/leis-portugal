@@ -12,11 +12,11 @@ d) O fundamento da escolha do concurso público, quando seja feita ao abrigo do 
 
 e) O órgão competente para prestar esclarecimentos;
 
-f) Os documentos de habilitação, directamente relacionados com o objecto do contrato a celebrar, a apresentar nos termos do disposto no n.º 6 do artigo 81.º;
+f) Os documentos de habilitação, directamente relacionados com o objecto do contrato a celebrar, a apresentar nos termos do artigo 81.º;
 
-g) O prazo para a apresentação dos documentos de habilitação pelo adjudicatário;
+g) O prazo para a apresentação dos documentos de habilitação pelo adjudicatário, bem como o prazo a conceder pela entidade adjudicante para a supressão de irregularidades detectadas nos documentos apresentados que possam levar à caducidade da adjudicação nos termos do disposto no artigo 86.º;
 
-h) Os documentos referidos na alínea c) do n.º 1 do artigo 57.º, se for o caso;
+h) Os documentos referidos nos n.os 1 e 2 do artigo 57.º e no n.º 4 do artigo 60.º;
 
 i) Os documentos que constituem a proposta que podem ser redigidos em língua estrangeira, nos termos do disposto no n.º 2 do artigo 58.º;
 
@@ -43,5 +43,7 @@ q) A possibilidade de adopção de um ajuste directo nos termos do disposto na a
 5 - Para a formação de contratos que digam directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o programa do concurso pode conter regras destinadas a proteger o carácter confidencial das informações contidas nas peças do procedimento.
 
 6 - As normas do programa do concurso prevalecem sobre quaisquer indicações constantes dos anúncios com elas desconformes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2008-07-30
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

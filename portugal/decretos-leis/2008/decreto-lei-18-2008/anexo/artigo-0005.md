@@ -8,7 +8,7 @@ a) A entidade adjudicante exerça sobre a actividade desta, isoladamente ou em c
 
 b) Esta entidade desenvolva o essencial da sua actividade em benefício de uma ou de várias entidades adjudicantes que exerçam sobre ela o controlo análogo referido na alínea anterior.
 
-3 - A parte ii do presente Código não é igualmente aplicável à formação dos contratos, a celebrar pelos hospitais E. P. E.:
+3 - 3 - A parte II do presente Código não é igualmente aplicável à formação dos contratos, a celebrar pelos hospitais E. P. E. e pelas associações de direito privado que prossigam finalidades a título principal de natureza científica e tecnológica, bem como, exclusivamente no âmbito da actividade científica e tecnológica, pelas instituições de ensino superior públicas e pelos laboratórios de Estado:
 
 a) De empreitada de obras públicas cujo valor seja inferior ao referido na alínea c) do artigo 7.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0018" title="Link para Directiva da Comunidade Europeia">2004/18/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Março;
 
@@ -43,5 +43,7 @@ a) Os princípios gerais da actividade administrativa e as normas que concretize
 b) Quando estejam em causa contratos com objecto passível de acto administrativo e demais contratos sobre o exercício de poderes públicos, as normas constantes do Código do Procedimento Administrativo, com as necessárias adaptações.
 
 7 - Quando a entidade adjudicante seja uma das referidas no n.º 1 do artigo 2.º, à formação dos contratos referidos nos n.os 1 a 4 é ainda aplicável, com as necessárias adaptações, o disposto nos capítulos viii e ix do título ii da parte ii do presente Código.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

@@ -14,7 +14,7 @@ e) O órgão competente para prestar esclarecimentos;
 
 f) Os documentos de habilitação, directamente relacionados com o objecto do contrato a celebrar, a apresentar nos termos do disposto no n.º 6 do artigo 81.º;
 
-g) O prazo para a apresentação dos documentos de habilitação pelo adjudicatário;
+g) O prazo para a apresentação dos documentos de habilitação pelo adjudicatário, bem como o prazo a conceder pela entidade adjudicante para a supressão de irregularidades detectadas nos documentos apresentados que possam levar à caducidade da adjudicação nos termos do disposto no artigo 86.º;
 
 h) Os requisitos mínimos de capacidade técnica que os candidatos devem preencher;
 
@@ -47,5 +47,7 @@ r) A possibilidade de adopção de um ajuste directo nos termos do disposto na a
 4 - O programa do concurso pode indicar requisitos mínimos de capacidade financeira que os candidatos devem preencher cumulativamente com o requisito previsto no anexo iv do presente Código e do qual faz parte integrante.
 
 5 - Quando o anúncio do concurso limitado por prévia qualificação não for publicado no Jornal Oficial da União Europeia, o programa do concurso pode estabelecer que a qualificação dos candidatos é efectuada apenas em função da capacidade técnica ou apenas em função da capacidade financeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

@@ -16,10 +16,12 @@ a) Uma lista dos preços unitários de todas as espécies de trabalho previstas 
 
 b) Um plano de trabalhos, tal como definido no artigo 361.º, quando o caderno de encargos seja integrado por um projecto de execução;
 
-c) O projecto de execução quando este tiver sido submetido à concorrência pelo caderno de encargos.
+c) Um estudo prévio, nos casos previstos no n.º 3 do artigo 43.º, competindo a elaboração do projecto de execução ao adjudicatário.
 
 3 - Integram também a proposta quaisquer outros documentos que o concorrente apresente por os considerar indispensáveis para os efeitos do disposto na parte final da alínea b) do n.º 1.
 
 4 - A declaração referida na alínea a) do n.º 1 deve ser assinada pelo concorrente ou por representante que tenha poderes para o obrigar.
 
 5 - Quando a proposta seja apresentada por um agrupamento concorrente, a declaração referida na alínea a) do n.º 1 deve ser assinada pelo representante comum dos membros que o integram, caso em que devem ser juntos à declaração os instrumentos de mandato emitidos por cada um dos seus membros ou, não existindo representante comum, deve ser assinada por todos os seus membros ou respectivos representantes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07

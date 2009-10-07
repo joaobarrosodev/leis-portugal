@@ -252,6 +252,8 @@
 
 [Artigo 83.º — Modo de apresentação dos documentos de habilitação](anexo/artigo-0083.md)
 
+[Artigo 83.º-A — Força probatória dos documentos de habilitação](anexo/artigo-0083-a.md)
+
 [Artigo 84.º — Apresentação dos documentos de habilitação por agrupamentos](anexo/artigo-0084.md)
 
 [Artigo 85.º — Notificação da apresentação dos documentos de habilitação](anexo/artigo-0085.md)
@@ -980,7 +982,7 @@
 
 [Artigo 380.º — Inutilização de trabalhos já executados](anexo/artigo-0380.md)
 
-[Artigo 381.º — Indemnização por redução do preço contratual](anexo/artigo-0381.md)
+[Artigo 381.º — Indemnização por supressão de trabalhos](anexo/artigo-0381.md)
 
 [Artigo 382.º — Revisão ordinária de preços](anexo/artigo-0382.md)
 
