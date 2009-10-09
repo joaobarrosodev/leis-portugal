@@ -36,7 +36,9 @@ f) Assegurar em geral a gestão técnica, administrativa e financeira dos Fundos
 
 4 - Nomear a licenciada Maria Gabriela Certã Ventura encarregada de missão, a quem compete, enquanto autoridade nacional responsável para efeitos dos normativos comunitários aplicáveis, a gestão do Programa e a coordenação da estrutura de missão, com estatuto equiparado a presidente de conselho de administração de empresa pública do grupo B, nível 1.
 
-5 - Criar uma estrutura de apoio técnico, na dependência da encarregada de missão, composta por um máximo de 10 elementos, 1 dos quais especificamente responsável pela orientação e gestão do Fundo Europeu para a Integração, nomeado pelo Ministro da Presidência.
+5 - Criar uma estrutura de apoio técnico, na dependência do encarregado de missão, composta por um máximo de 20 elementos, um dos quais especificamente responsável pela orientação e gestão do Fundo Europeu para a Integração, nomeado pelo Ministro da Presidência.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 110/2009](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/110-2009-491240), publicado em 2009-10-08.
 
 6 - Estabelecer que a encarregada de missão é coadjuvada por um responsável para a área de gestão administrativa e financeira e outro para a área de gestão de programas e projectos, incluídos na composição referida no número anterior, nomeados por despacho do Ministro da Administração Interna e equiparados, para efeitos de remuneração, incluindo despesas de representação, a director de serviços.
 
