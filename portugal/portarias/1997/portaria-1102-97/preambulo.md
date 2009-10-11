@@ -26,7 +26,9 @@ a) Escolarização de alunos com necessidades educativas especiais associadas a 
 
 b) Actividades de apoio às escolas de ensino regular, em parceria com as equipas de coordenação dos apoios educativos;
 
-c) Actividades de intervenção precoce dirigidas a crianças com deficiência ou em situação de alto risco, em parceria com as equipas de coordenação dos apoios educativos.
+c) (Revogada.)
+
+> Alterado pelo/a [Decreto-Lei n.º 281/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/281-2009-491397), publicado em 2009-10-06.
 
 2.º
 
