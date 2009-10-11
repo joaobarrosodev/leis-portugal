@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Estrutura e modalidades](artigo-0005.md)
 
-[Artigo 6.º — Programa](artigo-0006.md)
+[Artigo 6.º — Periodicidade](artigo-0006.md)
 
 [Artigo 7.º — Duração](artigo-0007.md)
 
@@ -57,3 +57,5 @@
 [Artigo 21.º — Realização da prova por pessoas com deficiência](artigo-0021.md)
 
 [Artigo 22.º — Casos omissos](artigo-0022.md)
+
+[Assinatura](assinatura.md)

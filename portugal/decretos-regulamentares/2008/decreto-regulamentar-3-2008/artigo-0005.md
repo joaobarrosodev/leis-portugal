@@ -1,15 +1,13 @@
 ###### Artigo 5.º — Estrutura e modalidades
 
-1 - A prova tem uma componente comum para todos os candidatos e uma ou duas componentes específicas para os candidatos a cada grupo de recrutamento, nos termos a definir por despacho do membro do Governo responsável pela área da Educação.
+1 - A componente comum da prova é realizada na modalidade de prova escrita e pode comportar itens de resposta fechada.
 
-2 - A componente comum, na modalidade de prova escrita, destina-se a avaliar:
+2 - A componente específica prevista no n.º 3 do artigo 3.º pode ser escrita e, ou, oral ou prática, visando avaliar competências e conhecimentos de ordem científica e tecnológica, adequados às exigências dos respectivos nível de ensino, área disciplinar ou grupo de recrutamento.
 
-a) O domínio escrito da língua portuguesa, tanto do ponto de vista da morfologia e da sintaxe, como no da clareza da exposição e organização das ideias;
+3 - (Revogado.)
 
-b) A capacidade de raciocínio lógico necessário à resolução de problemas.
+4 - (Revogado.)
 
-3 - A componente comum da prova pode, ainda, avaliar conhecimentos e a capacidade de reflexão sobre a organização e o funcionamento da sala de aula, da escola e do sistema educativo.
+5 - (Revogado.)
 
-4 - A segunda componente da prova, também na modalidade de prova escrita, mas específica para cada grupo de recrutamento, visa avaliar conhecimentos de ordem científica e tecnológica, adequados às exigências da respectiva área de docência.
-
-5 - Complementarmente à componente referida no número anterior pode haver lugar a uma terceira componente na modalidade de prova oral ou prova prática nos domínios das línguas, das ciências experimentais, das Tecnologias de Informação e Comunicação (TIC) ou das expressões.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 27/2009 - Diário da República n.º 193/2009, Série I de 2009-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/27-2009-491398), em vigor a partir de 2009-10-11

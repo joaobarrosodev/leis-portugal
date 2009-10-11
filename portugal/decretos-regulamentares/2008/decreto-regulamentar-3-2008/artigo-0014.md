@@ -16,4 +16,8 @@ e) Prazo para a divulgação dos resultados das provas;
 
 f) Procedimentos relativos à consulta e reapreciação das provas e a recursos;
 
-g) Tratamento a dar a irregularidades e fraudes detectadas durante a realização das provas.
+g) Procedimentos a adoptar quanto a irregularidades e fraudes detectadas.
+
+3 - Determinam a anulação da componente comum da prova ou da modalidade escrita da componente específica a indicação na prova de elementos susceptíveis de identificarem o candidato, bem como a detecção, durante a realização da prova ou posteriormente, de fraude na sua realização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 27/2009 - Diário da República n.º 193/2009, Série I de 2009-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/27-2009-491398), em vigor a partir de 2009-10-11
