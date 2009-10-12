@@ -1,0 +1,11 @@
+###### Artigo 4.º — Produtos elegíveis
+
+1 - A lista das frutas e produtos a que se refere o artigo 1.º, adiante designados «produtos», é aprovada após parecer favorável do Ministério da Saúde e é parte integrante da Estratégia Nacional.
+
+2 - No âmbito da Estratégia Nacional, a Direcção-Geral da Saúde (DGS), ouvido o GPP, define as regras de distribuição dos produtos, nomeadamente de acondicionamento, calibres, calendário e rotação dos produtos na distribuição.
+
+3 - Os produtos devem, preferencialmente, obedecer aos regimes públicos de qualidade certificada de produção Integrada, de modo de produção biológico, de denominação de origem protegida, de indicação geográfica protegida ou de protecção integrada.
+
+4 - A aquisição dos produtos não submetidos aos regimes referidos no número anterior é limitada a 50 % dos montantes a aplicar em cada ano lectivo na respectiva aquisição.
+
+> Nota: [Artigo 5.º, Portaria n.º 206/2012 - Diário da República n.º 129/2012, Série I de 2012-07-05](https://diariodarepublica.pt/dr/detalhe/portaria/206-2012-178547) A alteração introduzida ao presente artigo pela Portaria n.º 206/2012, aplica-se ao ano letivo 2011-2012.
