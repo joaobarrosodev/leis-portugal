@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 296/2009
+
+Aprova o regime remuneratório aplicável aos militares dos quadros permanentes e em regime de contrato e de voluntariado
+
+- Identificador: `pt:dre:491439:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2009-69921312)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2009/decreto-lei-296-2009.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2009-10-14 | Decreto-Lei n.º 296/2009 |
