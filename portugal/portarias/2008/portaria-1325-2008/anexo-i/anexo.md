@@ -112,23 +112,25 @@
 
 7 - Acções ambientais:
 
-7.1 - Poupança de água através da reconversão de sistemas de rega;
+7.1 - Poupança de água através da reconversão ou modernização de sistemas de rega;
 
 7.2 - Poupança de água mediante a reutilização de águas residuais;
 
-7.3 - Poupança de energia por via da co-geração a partir de materiais vegetais;
+7.3 - Recuperação de energia a partir de resíduos de colheitas e outras matérias orgânicas;
 
-7.4 - Poupança de energia mediante a utilização de energias renováveis;
+7.4 - Promoção da utilização de energias renováveis;
 
 7.5 - Emprego de técnicas solarização;
 
-7.6 - Gestão ambiental: utilização de plásticos biodegradáveis;
+7.6 - Utilização de plásticos biodegradáveis;
 
 7.7 - Gestão ambiental de embalagens através de reciclagem e reutilização;
 
-7.8 - Gestão ambiental mediante compostagem;
+7.8 - Compostagem ou reutilização de resíduos de colheitas e subprodutos orgânicos;
 
-7.9 - Pessoal qualificado destinado a melhorar ou manter um nível elevado de protecção ambiental.
+7.9 - Formação, consultoria e assistência técnica para apoio a acções ambientais;
+
+7.10 - Gestão ambiental de resíduos.
 
 8 - Outros tipos de acções:
 
@@ -137,3 +139,5 @@
 8.2 - Despesas gerais.
 
 > Nota: [Artigo 2.º, Portaria n.º 1247/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1247-2009-491728) aditou o n.º 7.10, ao presente anexo.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1247/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/portaria/1247-2009-491728), em vigor a partir de 2009-10-14

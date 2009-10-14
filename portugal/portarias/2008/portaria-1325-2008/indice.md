@@ -42,6 +42,10 @@
 
 [Artigo 16.º — Requisitos da assistência financeira nacional](artigo-0016.md)
 
+[Artigo 17.º — Pedidos de assistência financeira](artigo-0017.md)
+
+[Artigo 18.º — Adiantamentos e pagamentos parciais](artigo-0018.md)
+
 ### Capítulo V — Comunicações, controlo e sanções
 
 [Artigo 19.º — Comunicações](artigo-0019.md)
@@ -57,6 +61,8 @@
 [Artigo 23.º — Revogação](artigo-0023.md)
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Acções e medidas elegíveis](anexo-i/anexo.md)
 
