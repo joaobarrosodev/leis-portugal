@@ -31,3 +31,5 @@
 [Artigo 14.º — Norma de prevalência](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor e produção de feitos](artigo-0015.md)
+
+[Assinatura](assinatura.md)

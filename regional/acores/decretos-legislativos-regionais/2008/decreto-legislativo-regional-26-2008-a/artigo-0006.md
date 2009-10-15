@@ -6,8 +6,16 @@
 
 3 - A possibilidade de candidatura a procedimento concursal a quem não seja titular da habilitação exigida carece de autorização prévia do membro do Governo Regional com competência na área da Administração Pública.
 
-4 - O regime estabelecido no artigo 51.º da Lei n.º 12-A/2008, de 27 de Fevereiro, é extensivo aos trabalhadores da administração regional autónoma com nomeação definitiva nos quadros de ilha ou outros quadros de pessoal, considerando-se, para aquele efeito, automaticamente criados os lugares objecto do procedimento concursal, caso neles venham a ser providos com a consequente extinção dos lugares de origem.
+4 - (Revogado).
 
 5 - O dirigente máximo do serviço pode optar, em alternativa à publicitação de procedimento concursal, pelo recurso a diplomados com o curso de Estudos Avançados em Gestão Pública (CEAGP) ou de outros cursos de idêntica natureza desde que devidamente reconhecidos por despacho conjunto dos membros do Governo Regional com competência nas áreas das finanças e da Administração Pública.
 
-> Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 19/2022/A - Diário da República n.º 147/2022, Série I de 2022-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/19-2022-186869051) determina que o disposto no n.º 13 do presente artigo aplica-se aos procedimentos concursais que venham a ser desencadeados após 02-08-2022.
+6 - A determinação do posicionamento remuneratório nos termos do artigo 55.º da Lei n.º 12-A/2008, de 27 de Fevereiro, é antecedida de parecer favorável dos membros do Governo Regional responsáveis pelas áreas das finanças e da Administração Pública, quando esteja em causa posição remuneratória superior à do início de cada carreira ou categoria.
+
+7 - A tramitação do procedimento concursal, incluindo a do destinado a constituir reservas de recrutamento em entidade centralizada, bem como a referente a carreiras especiais à qual aquela tramitação se revele desadequada, é regulamentada por resolução do Governo Regional.
+
+8 - Os métodos de selecção a que se refere a alínea b) dos n.os 1 e 2 do artigo 53.º da Lei n.º 12-A/2008, de 27 de Fevereiro, podem ser substituídos por entrevista profissional de selecção nos termos a definir no diploma a que alude o número anterior.
+
+9 - Na tramitação do procedimento concursal não se aplica o disposto na alínea d) do n.º 1 do artigo 54.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 17/2009/A - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435), em vigor a partir de 2009-10-15

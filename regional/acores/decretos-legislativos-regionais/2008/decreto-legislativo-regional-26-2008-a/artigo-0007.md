@@ -4,4 +4,6 @@
 
 2 - Os actuais trabalhadores provisoriamente nomeados em comissão de serviço durante o período probatório, bem como em contrato administrativo de provimento para a realização de estágio e em comissão de serviço extraordinária, transitam para a modalidade de nomeação definitiva, aplicando-se o disposto na parte final do número anterior.
 
-3 - Os trabalhadores que actualmente se encontrem em substituição em cargo não dirigente mantêm essa situação de acordo com o regime em que foi constituída, até à alteração do Decreto Legislativo Regional n.º 29/2007/A, de 10 de Dezembro.
+3 - (Revogado)
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto Legislativo Regional n.º 17/2009/A - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435), em vigor a partir de 2009-10-15
