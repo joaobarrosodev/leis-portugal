@@ -30,15 +30,19 @@ g) Os actos de cessação das modalidades da relação jurídica de emprego púb
 
 h) As alterações dos posicionamentos remuneratórios;
 
-i) Os contratos de prestação de serviços.
+i) Os contratos de prestação de serviços;
+
+j) A lista de antiguidade dos trabalhadores que exercem funções públicas, nos termos da legislação em vigor.
 
 3 - O registo da informação na BEP - Açores compete:
 
-a) A cada serviço utilizador, nos casos das alíneas a) e b) do n.º 1 e b) e d) a i) do n.º 2;
+a) A cada serviço utilizador, nos casos das alíneas a) e b) do n.º 1 e b), d) a j) do n.º 2;
 
 b) Ao membro do Governo Regional com competência nas matérias da administração pública, no caso das alíneas e) do n.º 1 e a) e c) do n.º 2;
 
 c) Aos interessados, nos casos previstos nas alíneas c) e d) do n.º 1.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 17/2009/A - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435), em vigor a partir de 2009-10-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 27/2008/A - Diário da República n.º 142/2008, Série I de 2008-07-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2008-454504), em vigor a partir de 2008-07-25
 
