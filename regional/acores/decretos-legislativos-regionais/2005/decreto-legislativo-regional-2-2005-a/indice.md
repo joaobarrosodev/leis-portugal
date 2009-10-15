@@ -8,6 +8,10 @@
 
 [Artigo 3.º — Provimento nos cargos de direcção superior](artigo-0003.md)
 
+[Artigo 3.º-A — Recrutamento para os cargos de direcção superior](artigo-0003-a.md)
+
+[Artigo 3.º-B — Apoio de secretariado](artigo-0003-b.md)
+
 [Artigo 4.º — Área de recrutamento dos cargos de direcção intermédia](artigo-0004.md)
 
 [Artigo 5.º — Selecção e provimento dos cargos de direcção intermédia](artigo-0005.md)
