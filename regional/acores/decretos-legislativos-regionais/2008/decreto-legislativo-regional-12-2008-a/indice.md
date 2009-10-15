@@ -60,7 +60,7 @@
 
 [Artigo 22.º — Demissão](artigo-0022.md)
 
-[Artigo 23.º — Dissolução e demissão por mera conveniência](artigo-0023.md)
+[Artigo 23.º — Dissolução por mera conveniência](artigo-0023.md)
 
 [Artigo 24.º — Renúncia](artigo-0024.md)
 
@@ -101,3 +101,5 @@
 [Artigo 39.º — Norma revogatória](artigo-0039.md)
 
 [Artigo 40.º — Entrada em vigor](artigo-0040.md)
+
+[Assinatura](assinatura.md)
