@@ -50,7 +50,9 @@
 
 [Artigo 20.º — Estatuto do pessoal](artigo-0020.md)
 
-[Artigo 21.º — Comissões de serviço](artigo-0021.md)
+[Artigo 21.º — Cedência de interesse público](artigo-0021.md)
+
+[Artigo 21.º-A — Comissão de serviço](artigo-0021-a.md)
 
 [Artigo 22.º — Tribunais competentes](artigo-0022.md)
 
@@ -113,3 +115,5 @@
 [Artigo 47.º — Orientações estratégicas e contratos de gestão](artigo-0047.md)
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
+
+[Assinatura](assinatura.md)
