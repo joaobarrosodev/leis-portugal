@@ -30,6 +30,8 @@
 
 [Artigo 14.º — Produto das coimas](artigo-0014.md)
 
+[Artigo 14.º-A — Aplicação do Decreto-Lei n.º 171/2008, de 26 de Agosto](artigo-0014-a.md)
+
 [Artigo 15.º — Avaliação da execução do diploma](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)

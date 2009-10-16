@@ -27,3 +27,5 @@ Assim:
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2008 - Diário da República n.º 103/2008, Série I de 2008-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2008-448970), em vigor a partir de 2008-06-28
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 192/2009 - Diário da República n.º 158/2009, Série I de 2009-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2009-493693), em vigor a partir de 2009-10-16
