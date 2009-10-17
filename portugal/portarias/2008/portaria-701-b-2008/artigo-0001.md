@@ -22,6 +22,16 @@ i) Por dois representantes da entidade representativa do sector da construção 
 
 j) Por um representante das plataformas electrónicas em actividade no mercado.
 
+l) Por um representante do Laboratório Nacional de Engenharia Civil, I. P.;
+
+m) Por um representante da Ordem dos Engenheiros;
+
+n) Por um representante da Ordem dos Arquitectos; e
+
+o) Por um representante da Associação Portuguesa de Projectistas e Consultores.
+
 2 - A representação das entidades referidas no número anterior não implica, em qualquer dos casos, a atribuição de remuneração.
 
 3 - A coordenação da CA cabe, conjuntamente, aos representantes dos Ministérios das Finanças e da Administração Pública e das Obras Públicas, Transportes e Comunicações.
+
+> Alterado pelo/a [Portaria n.º 1265/2009 - Diário da República n.º 201/2009, Série I de 2009-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/1265-2009-482826), em vigor a partir de 2009-10-17

@@ -7,3 +7,5 @@
 [Artigo 2.º — Competência da CA](artigo-0002.md)
 
 [Artigo 3.º — Funcionamento da CA](artigo-0003.md)
+
+[Assinatura](assinatura.md)
