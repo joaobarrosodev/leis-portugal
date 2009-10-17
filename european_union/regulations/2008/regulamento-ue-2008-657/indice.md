@@ -42,16 +42,52 @@
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
 
+## ANEXO I
+
+### LISTA DOS PRODUTOS ELEGÍVEIS PARA A AJUDA COMUNITÁRIA
+
+[Categoria I](anexo-i/categoria-i.md)
+
+[Categoria II](anexo-i/categoria-ii.md)
+
+[Categoria III](anexo-i/categoria-iii.md)
+
+[Categoria IV](anexo-i/categoria-iv.md)
+
+[Categoria V](anexo-i/categoria-v.md)
+
+## ANEXO II
+
+[Montantes da ajuda](anexo-ii/montantes-da-ajuda.md)
+
+## ANEXO III
+
+[Requisitos mínimos aplicáveis ao cartaz sobre o regime europeu de distribuição de leite às escolas](anexo-iii/requisitos-minimos-aplicaveis-ao-cartaz-sobre-o-regime-europ.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc1-L_2008183PT.01001701-E0001) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão ([JO L 149 de 7.6.2008, p. 61](http://publications.europa.eu/resource/oj/JOL_2008_149_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 510/2008 da Comissão (JO L 149 de 7.6.2008, p. 61).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc2-L_2008183PT.01001701-E0002) [JO L 311 de 12.12.2000, p. 37](http://publications.europa.eu/resource/oj/JOL_2000_311_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1544/2007 ([JO L 337 de 21.12.2007, p. 64](http://publications.europa.eu/resource/oj/JOL_2007_337_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0002)) JO L 311 de 12.12.2000, p. 37. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1544/2007 (JO L 337 de 21.12.2007, p. 64).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc3-L_2008183PT.01001701-E0003) Ver anexo IV.
+> ([^3^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0003)) Ver anexo IV.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc4-L_2008183PT.01001701-E0004) [JO L 139 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC). Rectificação no [JO L 226 de 25.6.2004, p. 3](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 1. Rectificação no JO L 226 de 25.6.2004, p. 3.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc5-L_2008183PT.01001701-E0005) [JO L 139 de 30.4.2004, p. 55](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC). Rectificação no [JO L 226 de 25.6.2004, p. 22](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão ([JO L 281 de 25.10.2007, p. 8](http://publications.europa.eu/resource/oj/JOL_2007_281_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0005)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1243/2007 da Comissão (JO L 281 de 25.10.2007, p. 8).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/ca5253ec-6708-4f56-a3e0-a8214e6bcdd7.0018.02/DOC_1#ntc6-L_2008183PT.01001701-E0006) [JO L 141 de 30.4.2004, p. 18](http://publications.europa.eu/resource/oj/JOL_2004_141_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0006)) JO L 141 de 30.4.2004, p. 18.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0007)) Incluindo bebidas à base de leite, sem lactose.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0008)) Os sumos de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0009)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0010)) Para efeitos desta categoria, os produtos lácteos com frutos contêm sempre frutos, polpa de frutos, polme de frutos ou sumos de frutos. Para efeitos desta categoria, entende-se por frutos qualquer dos produtos abrangidos pelo capítulo 8 da Nomenclatura Combinada. Os sumos de frutos, a polpa de frutos e o polme de frutos são utilizados em conformidade com a Directiva 2001/112/CE do Conselho, de 20 de Dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0011)) Para efeitos desta categoria, entende-se por açúcares qualquer dos produtos abrangidos pelos códigos NC 1701 e 1702. Os açúcares adicionados aos frutos devem estar incluídos na percentagem máxima de 7 % de açúcares adicionados. Nos produtos abrangidos por esta categoria, os edulcorantes são utilizados em conformidade com a Directiva 94/35/CE do Parlamento Europeu e do Conselho, de 30 de Junho de 1994, relativa aos edulcorantes para utilização nos géneros alimentares.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/b88b5aa1-ae05-4ea7-9da6-b3a0955e5e7f.0018.03/DOC_1#src.E0012)) Os produtos abrangidos por esta categoria têm de respeitar o disposto no ponto II do anexo XII do Regulamento (CE) n.º 1234/2007.

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-07-11 | Regulamento (CE) n. o 657/2008 da Comissão, de 10 de Julho de 2008 |
+| 2009-10-17 | REGULAMENTO (CE) N. o 966/2009 |
