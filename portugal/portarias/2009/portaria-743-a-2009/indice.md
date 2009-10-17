@@ -110,6 +110,8 @@
 
 [Artigo 48.º — Vagas para a 3.ª fase do concurso](artigo-0048.md)
 
+[Artigo 48.º-A — Vagas adicionais](artigo-0048-a.md)
+
 [Artigo 49.º — Candidatos](artigo-0049.md)
 
 [Artigo 50.º — Apresentação da candidatura](artigo-0050.md)
