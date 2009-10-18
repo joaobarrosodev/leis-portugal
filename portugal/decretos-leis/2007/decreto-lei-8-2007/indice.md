@@ -22,6 +22,8 @@
 
 [Artigo 9.º — Disponibilização da informação](artigo-0009.md)
 
+[Artigo 9.º-A — Protocolo](artigo-0009-a.md)
+
 [Artigo 10.º — Base de dados das contas anuais](artigo-0010.md)
 
 ### Capítulo II — Alterações legislativas
