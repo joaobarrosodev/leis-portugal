@@ -6,7 +6,7 @@
 
 3 - O registo dos factos referidos nas alíneas a), e) e f) do artigo 5.º deve ser requerido no prazo de dois meses a contar da data da publicação do decreto que os determinou.
 
-4 - O pedido de registo de prestação de contas de sociedades e de estabelecimentos individuais de responsabilidade limitada deve ser efectuado no prazo de seis meses a contar do termo do exercício económico.
+4 - O pedido de registo de prestação de contas de sociedades e de estabelecimentos individuais de responsabilidade limitada deve ser efectuado até ao 15.º dia do 7.º mês posterior à data do termo do exercício económico.
 
 5 - Estão igualmente sujeitas a registo obrigatório as acções, decisões, procedimentos e providências cautelares previstas no artigo 9.º
 
@@ -15,6 +15,8 @@
 7 - O registo das acções e dos procedimentos cautelares de suspensão de deliberações sociais devem ser pedidos no prazo de dois meses a contar da data da sua propositura.
 
 8 - O registo das decisões finais proferidas nas acções e procedimentos referidos no número anterior deve ser pedido no prazo de dois meses a contar do trânsito em julgado.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 292/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/292-2009-491734), em vigor a partir de 2009-10-18
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
