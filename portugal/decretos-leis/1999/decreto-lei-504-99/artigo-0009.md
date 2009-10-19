@@ -1,15 +1,5 @@
 ###### Artigo 9.º — Descontos obrigatórios
 
-1 - São descontos obrigatórios os seguintes:
+(Revogado.)
 
-a) Imposto sobre o rendimento das pessoas singulares (IRS);
-
-b) Quotas para pensões de reforma e de sobrevivência;
-
-c) Descontos para os Serviços Sociais da Guarda Nacional Republicana;
-
-d) Penhoras e pensões resultantes de sentença judicial.
-
-2 - Os descontos obrigatórios para a Caixa Geral de Aposentações incidem igualmente sobre os subsídios de férias e de Natal.
-
-3 - O regime dos descontos obrigatórios consta de legislação própria.
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.

@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Alimentação e fardamento
 
-Os militares da Guarda, quando na efectividade de serviço, têm direito a abonos de alimentação e fardamento, por conta do Estado, cujos regimes constam de legislação própria.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.

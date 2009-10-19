@@ -1,7 +1,5 @@
 ###### Artigo 10.º — Descontos facultativos
 
-São descontos facultativos, designadamente, os seguintes:
+(Revogado.)
 
-a) Quotização para os cofres de previdência ou outras instituições afins;
-
-b) Prémios de seguro de vida, doença, acidentes pessoais, complementos de reforma e planos de poupança-reforma.
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.

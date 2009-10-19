@@ -1,3 +1,5 @@
 ###### Artigo 20.º — Regime dos suplementos
 
-Os subsídios, suplementos, gratificações ou abonos anteriormente praticados mantêm-se nos seus regimes e são sujeitos a actualização, nos termos definidos na lei.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.

@@ -1,3 +1,5 @@
 ###### Artigo 21.º — Salvaguarda de direitos
 
-Da aplicação do presente diploma não pode resultar redução das remunerações actualmente auferidas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.

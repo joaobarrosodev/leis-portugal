@@ -1,13 +1,5 @@
 ###### Artigo 8.º — Descontos
 
-1 - Sobre as remunerações dos oficiais, sargentos e praças da Guarda Nacional Republicana incidem:
+(Revogado.)
 
-a) Descontos obrigatórios;
-
-b) Descontos facultativos.
-
-2 - São descontos obrigatórios os que resultam de imposição legal.
-
-3 - São descontos facultativos os que, sendo permitidos por lei, careçam de autorização expressa do titular do direito à remuneração.
-
-4 - Os descontos são efectuados, em regra, através de retenção na fonte.
+> Revogado pelo/a [Decreto-Lei n.º 298/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-2009-491436), publicado em 2009-10-14.
