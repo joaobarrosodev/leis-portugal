@@ -1,19 +1,37 @@
 ###### Artigo 12.º — Da promoção e da graduação
 
-1 - A promoção do militar regulada de harmonia com as disposições estatutárias aplicáveis processa-se, na escala remuneratória, para o escalão 1 do posto a que é promovido.
+1 - A promoção do militar é regulada pelas disposições estatutárias aplicáveis e, quando se realize dentro da mesma categoria, processa-se na escala remuneratória da seguinte forma:
 
-2 - Se o militar promovido já vier auferindo remuneração igual ou superior à que compete ao posto e escalão referidos no número anterior, tem direito ao abono de um diferencial.
+a) Para o escalão 1 do posto para o qual se faz a promoção;
 
-3 - O diferencial referido no número anterior é igual à diferença entre o conjunto da remuneração base e eventuais diferenciais percebidos e a remuneração base que for devida, de acordo com as regras gerais do sistema retributivo, sendo que da aplicação do número anterior deverá resultar um impulso não inferior a 5 pontos.
+b) Para o escalão a que na estrutura remuneratória do novo posto corresponda o índice superior mais aproximado, nos casos em que venha já sendo abonada remuneração base igual ou superior à do escalão 1;
 
-4 - O diferencial evoluirá nas promoções ou progressões subsequentes, sendo que, por cada uma delas, até à sua total absorção, é devido sempre um impulso de 5 pontos, em função do índice de referência.
+c) Sempre que o índice determinado pela aplicação das alíneas anteriores seja inferior ao índice que o militar obteria por progressão no posto anterior, será contado, para efeitos de progressão futura, todo o tempo que o militar detinha no escalão em que estava colocado antes da promoção;
 
-5 - O diferencial a que se referem os números anteriores é considerado no cálculo dos subsídios de férias e de Natal, para determinação da remuneração base mensal constante do artigo 15.º do presente diploma, e conta para efeitos da alínea a) do n.º 1 do artigo 47.º do Estatuto da Aposentação.
+d) Dentro de cada categoria, aos militares de posto superior é sempre garantida progressão para escalão indiciário superior àquele que lhes competiria por efeitos de progressão no posto anterior, se aí tivessem permanecido.
 
-6 - Os militares graduados em posto superior para o desempenho de funções indispensáveis que não seja possível prover com militares do respectivo posto ou para outras situações de natureza específica têm direito à remuneração do posto em que foram graduados, sendo o escalão no posto de graduação fixado de acordo com o critério previsto nos n.os 1, 2 e 3.
+2 - Os militares graduados em posto superior para o desempenho de funções indispensáveis que não seja possível prover com militares do respectivo posto ou para outras situações de natureza específica têm direito à remuneração do posto em que foram graduados, sendo o escalão no posto de graduação determinado de acordo com o critério previsto na alínea a).
 
-7 - Os militares que ao ingressarem nos quadros permanentes da Guarda Nacional Republicana e que no quadro de origem tenham posto superior ao do ingresso no novo quadro são graduados no posto que detêm e percebem a remuneração do posto em que foram graduados, sendo o escalão no posto de graduação fixado de acordo com os critérios previstos nos n.os 1, 2 e 3, exceptuando-se a parte final do n.º 3.
+3 - Os militares das Forças Armadas que ingressarem nos quadros permanentes da Guarda Nacional Republicana e que, no quadro de origem, tivessem posto superior ao do ingresso no novo quadro são graduados no posto que detinham e percebem a remuneração correspondente, mantendo o mesmo escalão e a mesma data de progressão.
 
-8 - Os militares graduados a que se refere o n.º 6 retomam a remuneração do posto em que se encontram promovidos quando cessar a graduação, sendo-lhes levado em conta o tempo de permanência no posto em que estiverem graduados para efeitos de integração em escalão.
+4 - Os militares graduados a que se refere o n.º 2 do presente artigo retomam a remuneração do posto em que se encontram promovidos quando cessar a graduação, sendo-lhes levado em conta o tempo de permanência no posto em que estiveram graduados para efeitos de progressão nos escalões.
 
-9 - Aos militares graduados e a que se refere o n.º 7, ao serem promovidos ao posto em que estão graduados, não se aplicam os n.os 1, 2 e 3 deste artigo.
+5 - Não se aplicam as regras do n.º 1 aos militares graduados a que se refere o n.º 3 em caso de promoção ao posto em que estão graduados, sendo o militar em causa colocado no escalão em que estava provido enquanto na situação de graduado.
+
+6 - Se das promoções a que se alude nos n.os 1 e 5 resultar que um militar de posto igual ou superior e com, pelo menos, o mesmo tempo de serviço no posto e na categoria passe a auferir remuneração inferior à de outro militar de menor ou igual graduação, observar-se-á o seguinte:
+
+a) O primeiro será reposicionado no mais baixo escalão que lhe permita receber remuneração não inferior à do segundo militar;
+
+b) O disposto na alínea anterior não se aplica quando a remuneração mais elevada, atribuída ao militar mais moderno, resulta de posicionamento em escalão superior àquele que lhe seria devido apenas em razão do tempo de serviço prestado na Guarda Nacional Republicana ou na extinta Guarda Fiscal.
+
+7 - A promoção do militar é regulada pelas disposições estatutárias aplicáveis e, quando envolva mudança de categoria, processa-se, na escala remuneratória, da seguinte forma:
+
+a) A promoção de militares que envolva mudança de categoria faz-se sempre para o escalão 1 do novo posto, sem prejuízo da remuneração que já vinha auferindo;
+
+b) No caso de já ser auferida remuneração superior, esta manter-se-á através do abono de um diferencial até que, devido às regras de progressão ou promoção, lhe seja devida remuneração superior, sem prejuízo dos aumentos decorrentes da actualização do índice 100 da escala indiciária;
+
+c) O diferencial previsto na alínea anterior manter-se-á nas progressões ou promoções subsequentes, sendo gradualmente absorvido até a sua total absorção, e será considerado no cálculo dos subsídios de férias e de Natal, para determinação da remuneração base mensal constante do artigo 15.º do presente diploma e conta para efeitos da alínea a) do n.º 1 do artigo 47.º do Estatuto da Aposentação;
+
+d) A remuneração atribuída nos termos das alíneas anteriores não é considerada para efeitos do n.º 6 do presente artigo.
+
+> Alterado pelo/a [Decreto-Lei n.º 181/2005](https://diariodarepublica.pt/dr/detalhe/decreto-lei/181-2005-584865), publicado em 2005-11-03.
