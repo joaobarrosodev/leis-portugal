@@ -42,6 +42,8 @@ KN Saint Kitts e Nevis
 
 KY Ilhas Caimão
 
+LC Santa Lúcia
+
 MS Monserrate
 
 MU Maurícia
