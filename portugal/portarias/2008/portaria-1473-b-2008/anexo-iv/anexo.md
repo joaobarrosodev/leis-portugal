@@ -104,6 +104,16 @@ Uma segunda ligação hertziana, co-canal, no mesmo trajecto e com recurso a pol
 
 (ver documento original)
 
+em que (alfa) é um ponderador que traduz o valor da unidade de espectro radioeléctrico para cada faixa de frequências atribuída:
+
+(ver documento original)
+
+LF representa a totalidade do espectro radioeléctrico atribuído, em MHz;
+
+W(índice 5) representa o ponderador que procura reflectir o impacte social da utilização do espectro radioeléctrico nas diferentes zonas do País, tendo por base o índice de desenvolvimento económico e social:
+
+(ver documento original)
+
 1.3.9 - Fixo - ligações em ondas decamétricas e hectométricas - taxa aplicável por estação:
 
 (ver documento original)
@@ -165,5 +175,7 @@ Taxa aplicável por estação terrena:
 1.7 - Taxas aplicáveis ao Sistema de Transmissão de Dados em Radiodifusão (RDS) - para instalação e operação do sistema de transmissão de dados em radiodifusão (RDS), nos termos do n.º 1 do artigo 8.º do Decreto-Lei n.º 272/98, de 2 de Setembro, aplicam-se as seguintes taxas:
 
 (ver documento original)
+
+> Alterado pelo/a 1.º do/a [Portaria n.º 1307/2009 - Diário da República n.º 202/2009, Série I de 2009-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/1307-2009-482874), em vigor a partir de 2009-10-20
 
 > Retificado pelo/a [Declaração de Rectificação n.º 16-A/2009 - Diário da República n.º 31/2009, 2º Suplemento, Série I de 2009-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-a-2009-181853), em vigor a partir de 2009-01-01
