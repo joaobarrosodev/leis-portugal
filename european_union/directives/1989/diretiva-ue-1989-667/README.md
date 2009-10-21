@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-12-30 | Décima segunda Directiva 89/667/CEE do Conselho, de 21 de Dezembro de 1989 |
 | 2007-01-01 | DIRECTIVA 2006/99/CE DO CONSELHO de 20 de Novembro de 2006 e mais 2 atos |
+| 2009-10-21 | leis-portugal (ato por identificar) |
