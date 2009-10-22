@@ -6,31 +6,19 @@ Com fundamento no disposto no artigo 154.º do [Decreto-Lei n.º 227-B/2000](htt
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1 - O Conselho Cinegético Municipal de Arraiolos é constituído pelos seguintes vogais:
+1.º O Conselho Cinegético Municipal de Arraiolos é constituído pelos seguintes vogais:
 
-Representantes dos caçadores:
+Representantes dos caçadores - Josué Gregório Martins Freixa Manuel Maria Goulão Santos.
 
-Josué Gregório Martins Freixa.
+Representantes dos agricultores - António Mira Duarte Silva João Jerónimo Baionetas Chotas.
 
-Manuel Maria Goulão Santos.
+Representante das associações de defesa do ambiente - Henrique Manuel Ferreira Velez.
 
-Representantes dos agricultores:
+Autarca de freguesia - Caetano António Fanico Alfaiate.
 
-António Mira Duarte Silva.
+Representante da Autoridade Florestal Nacional - Viriato Pascoal Lopes Alves.
 
-João Jerónimo Baionetas Chotas.
-
-Representante das associações de defesa do Ambiente:
-
-Henrique Manuel Ferreira Velez.
-
-Autarca de freguesia:
-
-Caetano António Fanico Alfaiate.
-
-Representante da Direcção Regional de Agricultura do Alentejo:
-
-Arlindo Rosa Gato.
+> Alterado pelo/a [Portaria n.º 1043/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1043-2009-2325589), publicado em 2009-10-22.
 
 2 - Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
