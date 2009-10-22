@@ -12,7 +12,9 @@ Representantes dos caçadores:
 
 Augusto Hermínio Pernas Novado.
 
-Estevão Manuel Cruz Lobo.
+Estêvão Manuel Cruz Lobo.
+
+> Alterado pelo/a [Portaria n.º 1039/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1039-2009-2325585), publicado em 2009-10-22.
 
 Joaquim António Maurício Ramos.
 
@@ -30,9 +32,11 @@ Autarca de freguesia:
 
 Francisco António Gonçalves Ameixa.
 
-Representante da Direcção-Geral dos Recursos Florestais:
+Representante da Autoridade Florestal Nacional:
 
-Manuel Augusto Gonçalves Garcia.
+Silvestre Manuel Valente Marques.
+
+> Alterado pelo/a [Portaria n.º 1039/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1039-2009-2325585), publicado em 2009-10-22.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
