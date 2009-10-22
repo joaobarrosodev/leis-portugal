@@ -6,7 +6,9 @@ Com fundamento no disposto no artigo 157.º do [Decreto-Lei n.º 202/2004](https
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º O Conselho Cinegético e da Conservação da Fauna Municipal de Borba é constítuido pelos seguintes vogais:
+1.º O Conselho Cinegético e da Conservação da Fauna Municipal de Borba é constituído pelos seguintes vogais:
+
+> Alterado pelo/a [Portaria n.º 1037/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1037-2009-2325583), publicado em 2009-10-22.
 
 Representantes dos caçadores:
 
@@ -22,11 +24,19 @@ Francisco José Pereira Caeiro.
 
 Joaquim António Zita Cortes.
 
-Representante das organizações não governamentais do ambiente - Nuno David Letras Guégués.
+Representante das organizações não governamentais do ambiente:
 
-Autarca de freguesia - António José Barroso Paixão.
+Nuno David Letras Guégués.
 
-Representante da Direcção-Geral dos Recursos Florestais - Manuel Augusto Gonçalves Garcia.
+Autarca de freguesia:
+
+António José Barroso Paixão.
+
+Representante da Autoridade Florestal Nacional:
+
+Silvestre Manuel Valente Marques.
+
+> Alterado pelo/a [Portaria n.º 1037/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1037-2009-2325583), publicado em 2009-10-22.
 
 2.º Em caso de impedimento de qualquer dos vogais pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
