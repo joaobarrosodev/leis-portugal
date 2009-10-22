@@ -56,7 +56,7 @@
 
 — para a Finlândia:
 
-— osakeyhtiöaktiebolag,
+— julkinen osakeyhtiö / publikt aktiebolag,
 
 — para a Suécia:
 

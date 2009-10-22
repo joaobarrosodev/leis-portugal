@@ -5,5 +5,3 @@
 2. É igualmente aplicável á (SIC! à) nova sociedade o disposto na alínea a) do nº 2 do artigo 5º.
 
 3. O projecto de fusão e, se constarem de um acto separado, o acto constitutivo ou o projecto de acto constitutivo e os estatutos ou o projecto de estatutos da nova sociedade devem ser aprovados pela assembleia geral de cada uma das sociedades que se extinguem.
-
-4. Os Estados-membros podem deixar de aplicar à constituição da nova sociedade as regras relativas à verificação das entradas que não sejam em dinheiro, previstas no artigo 10º da Directiva 77/91/CEE.

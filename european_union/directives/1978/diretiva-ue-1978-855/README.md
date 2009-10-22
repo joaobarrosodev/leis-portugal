@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1978-10-20 | Terceira Directiva 78/855/CEE do Conselho, de 9 de Outubro de 1978 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
 | 2007-12-07 | DIRECTIVA 2007/63/CE |
+| 2009-10-22 | DIRECTIVA 2009/109/CE |
