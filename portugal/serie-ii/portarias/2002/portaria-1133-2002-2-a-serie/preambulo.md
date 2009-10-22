@@ -18,15 +18,19 @@ Representantes dos agricultores:
 
 Agenor Silva Matias.
 
-António da Cruz Forte.
+António da Cruz Forte
+
+> Alterado pelo/a [Portaria n.º 1036/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1036-2009-2325582), publicado em 2009-10-22.
 
 Autarca de freguesia:
 
 Manuel Leal Alves.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante da Autoridade Florestal Nacional:
 
-Rui Fernandes Álvares.
+Maria João Martins Gonçalves Pinheiro.
+
+> Alterado pelo/a [Portaria n.º 1036/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1036-2009-2325582), publicado em 2009-10-22.
 
 Representante das associações de defesa do ambiente:
 
