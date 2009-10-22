@@ -10,29 +10,39 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Carlos Gomes Viegas;
+Carlos Gomes Viegas.
 
-Vítor Manuel da Conceição Rodrigues;
+Vítor Manuel da Conceição Rodrigues.
+
+> Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Representantes dos agricultores:
 
-José António Domingos;
+José António Domingos.
 
-Manuel Rodrigues Vaz;
+Manuel Rodrigues Vaz.
+
+> Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Representante das associações de defesa do ambiente:
 
-Ana Lídia Freitas Monteiro do Valle Fernandes;
+Ana Lídia Freitas Monteiro do Valle Fernandes.
+
+> Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Autarca de freguesia:
 
-José Manuel Madeira Neto;
+José Manuel Madeira Neto.
 
-Representante da Direcção Regional de Agricultura do Algarve:
+> Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
-José António Oliveira Filipe;
+Representante da Autoridade Florestal Nacional:
 
-Representante do Instituto da Conservação da Natureza:
+Aníbal António Vidigal Vinhas.
+
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1038/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1038-2009-2325584), publicado em 2009-10-22.
 
 Nuno José Silva Grade.
 
