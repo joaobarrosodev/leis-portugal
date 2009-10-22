@@ -78,26 +78,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0001)) JO n.º C 89 de 14.7.1970, p. 20.
+> ([^1^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0001)) JO n.º C 89 de 14.7.1970, p. 20.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0002)) JO n.º C 129 de 11.12.1979, p. 50, e JO n.º C 95 de 28.4.1975, p. 12.
+> ([^2^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0002)) JO n.º C 129 de 11.12.1979, p. 50, e JO n.º C 95 de 28.4.1975, p. 12.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0003)) JO n.º C 88 de 6.9.1971, p. 18.
+> ([^3^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0003)) JO n.º C 88 de 6.9.1971, p. 18.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0004)) JO n.º 2 de 15.1.1962, p. 36/62.
+> ([^4^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0004)) JO n.º 2 de 15.1.1962, p. 36/62.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0005)) JO n.º L 65 de 14.3.1968, p. 8.
+> ([^5^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0005)) JO n.º L 65 de 14.3.1968, p. 8.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0006)) JO n.º L 26 de 31.1.1977, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0006)) JO n.º L 26 de 31.1.1977, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0007)) JO n.º L 222 de 14.8.1978, p. 11.
+> ([^7^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0007)) JO n.º L 222 de 14.8.1978, p. 11.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0008)) JO n.º L 295 de 20.10.1978, p. 36.
+> ([^8^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0008)) JO n.º L 295 de 20.10.1978, p. 36.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0009)) JO n.º L 61 de 5.3.1977, p. 26.
+> ([^9^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0009)) JO n.º L 61 de 5.3.1977, p. 26.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0010)) JO n.º L 65 de 14.3.1968, p. 9.
+> ([^10^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0010)) JO n.º L 65 de 14.3.1968, p. 9.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0011)) JO n.º L 26 de 31.1.1977, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/301b3d98-daf4-4f9c-a01b-fa00466b83cd.0018.03/DOC_1#src.E0012)) JO n.º L 61 de 5.3.1977, p. 26.
+> ([^11^](http://publications.europa.eu/resource/cellar/35fa0d28-ef02-411f-88b3-3a5384829067.0018.03/DOC_1#src.E0011)) JO n.º L 61 de 5.3.1977, p. 26.
