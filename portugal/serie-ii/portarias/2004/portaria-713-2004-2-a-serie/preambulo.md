@@ -24,9 +24,11 @@ Autarca de freguesia:
 
 José Guiomar da Silva.
 
-Representante da Direcção Regional de Agricultura do Alentejo:
+Representante da Autoridade Florestal Nacional:
 
-Francisco José Bastos Soares.
+Silvestre Manuel Valente Marques.
+
+> Alterado pelo/a [Portaria n.º 1040/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1040-2009-2325586), publicado em 2009-10-22.
 
 Representante das associações de defesa do ambiente:
 
