@@ -10,11 +10,11 @@ Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomead
 
 Tendo em conta a proposta da Comissão,
 
-Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/338d8fab-36de-487e-8e33-e1416fcc4005.0018.03/DOC_1#E0001)),
+Tendo em conta o parecer do Parlamento Europeu ([^1^](http://publications.europa.eu/resource/cellar/e685fe74-19de-4a5b-8fba-f7637c4aeab3.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/338d8fab-36de-487e-8e33-e1416fcc4005.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/e685fe74-19de-4a5b-8fba-f7637c4aeab3.0018.03/DOC_1#E0002)),
 
-Considerando que a prossecução da coordenação prevista no nº 3, alínea g) do artigo 54º, e no Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento, iniciada com a Directiva nº 68/151/CEE (SIC! Directiva 68/151/CEE) ([^3^](http://publications.europa.eu/resource/cellar/338d8fab-36de-487e-8e33-e1416fcc4005.0018.03/DOC_1#E0003)), reveste particular importância para as sociedades anónimas, porquanto a actividade destas sociedades é predominante na economia dos Estados-membros e estende-se, frequentemente, para além dos limites do seu território nacional;
+Considerando que a prossecução da coordenação prevista no nº 3, alínea g) do artigo 54º, e no Programa Geral para a Supressão das Restrições à Liberdade de Estabelecimento, iniciada com a Directiva nº 68/151/CEE (SIC! Directiva 68/151/CEE) ([^3^](http://publications.europa.eu/resource/cellar/e685fe74-19de-4a5b-8fba-f7637c4aeab3.0018.03/DOC_1#E0003)), reveste particular importância para as sociedades anónimas, porquanto a actividade destas sociedades é predominante na economia dos Estados-membros e estende-se, frequentemente, para além dos limites do seu território nacional;
 
 Considerando que, para assegurar uma equivalência mínima da protecção dos accionistas e dos credores destas sociedades, é necessário, sobretudo, coordenar as legislações nacionais respeitantes à sua constituição, bem como à conservação, ao aumento e à redução do seu capital;
 

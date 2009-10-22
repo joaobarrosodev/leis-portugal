@@ -19,3 +19,7 @@ d) As sociedades que fazem essas entradas se declarem garantes, até à concorr�
 e) A garantia referida na alínea d) tenha sido objecto de publicidade, nos termos do nº 3;
 
 f) As sociedades que fazem essas entradas constituam uma reserva de montante igual ao indicado na alínea c) que só pode ser distribuída depois de findo um período de três anos, a contar da publicação das contas anuais da sociedade beneficiária, relativas ao exercício durante o qual as entradas foram feitas ou, se for caso disso, num momento ulterior, depois de todas as reclamações relativas à garantia referida na alínea d) e feitas durante esse período tiverem sido satisfeitas.
+
+5. Os Estados-Membros podem decidir não aplicar o presente artigo em caso de constituição de uma nova sociedade através de uma fusão ou de uma cisão quando é estabelecido o relatório do perito independente sobre o projecto de fusão ou de cisão.
+
+Quando os Estados-Membros decidirem aplicar o presente artigo nos casos referidos no n.º 1, podem prever que o relatório contemplado no presente artigo e o relatório do perito independente sobre o projecto de fusão ou de cisão possam ser elaborados pelo(s) mesmo(s) perito(s).

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1977-01-31 | Segunda Directiva 77/91/CEE do Conselho, de 13 de Dezembro de 1976 |
 | 2007-01-01 | leis-portugal (ato por identificar) |
+| 2009-10-22 | DIRECTIVA 2009/109/CE |
