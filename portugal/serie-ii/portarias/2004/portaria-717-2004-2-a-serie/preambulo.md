@@ -24,11 +24,17 @@ Autarca de freguesia:
 
 José Francisco Bento Sanches Branco.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante das organizações não governamentais do ambiente:
 
-Abílio Rodrigues.
+Armando Emanuel Rainha Simões Pacheco.
 
-Representante do Instituto da Conservação da Natureza:
+Representante da Autoridade Florestal Nacional:
+
+Armando José Pereira.
+
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1075/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1075-2009-3228000), publicado em 2009-10-23.
 
 Domingos Alfredo Fernandes Amaro.
 
