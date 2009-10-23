@@ -10,21 +10,31 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Manuel Moreira Coutinho;
+Manuel Moreira Coutinho.
 
-João Manuel Oliveira Bernardes;
+João Manuel Oliveira Bernardes.
+
+> Alterado pelo/a [Portaria n.º 1072/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1072-2009-3227997), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-Manuel António Carvalho Campos;
+Manuel António Carvalho Campos.
 
-Armando Gabriel dos Reis Assis Miranda;
+Armando Gabriel dos Reis Assis Miranda.
 
-Representante das associações de defesa do ambiente - Pedro Nuno Gomes Bastos Martins;
+Representante das associações de defesa do ambiente:
 
-Autarca de freguesia - Antero Jorge Teixeira Borges;
+Pedro Nuno Gomes Bastos Martins.
 
-Representante da Direcção Regional de Agricultura de Entre-Douro e Minho - Carlos Alberto Pereira.
+Autarca de freguesia:
+
+Antero Jorge Teixeira Borges.
+
+Representante da Autoridade Florestal Nacional
+
+Julieta Manuela Ribeiro Sampaio Calçada Duarte.
+
+> Alterado pelo/a [Portaria n.º 1072/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1072-2009-3227997), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
