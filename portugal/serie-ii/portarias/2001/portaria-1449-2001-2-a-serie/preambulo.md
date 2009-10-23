@@ -6,17 +6,23 @@ Com fundamento no disposto no artigo 154.º do [Decreto-Lei n.º 227-B/2000](htt
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1 - O Conselho Cinegético Municipal de Vila Pouca de Aguiar é constituído pelos seguintes vogais:
+1.º O Conselho Cinegético Municipal de Vila Pouca de Aguiar é constituído pelos seguintes vogais:
+
+> Alterado pelo/a [Portaria n.º 1079/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1079-2009-3228004), publicado em 2009-10-23.
 
 Representantes dos caçadores:
 
-Nélson Teixeira Machado.
+Nélson Teixeira Machado;
+
+> Alterado pelo/a [Portaria n.º 1079/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1079-2009-3228004), publicado em 2009-10-23.
 
 Maximiano Fernando Paços Gonçalves.
 
 Representantes dos agricultores:
 
-Abílio Ribeiro da Costa.
+Abílio Ribeiro da Costa;
+
+> Alterado pelo/a [Portaria n.º 1079/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1079-2009-3228004), publicado em 2009-10-23.
 
 Guilherme Chaves Carocha.
 
@@ -28,11 +34,13 @@ Autarca de freguesia:
 
 Rui Sousa.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante da Autoridade Florestal Nacional:
 
-Maria Arlete dos Prazeres.
+Maria João Martins Gonçalves Pinheiro.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1079/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1079-2009-3228004), publicado em 2009-10-23.
 
 José Manuel Figueiredo Duarte Nascimento.
 
