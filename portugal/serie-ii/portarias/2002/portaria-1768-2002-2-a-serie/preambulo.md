@@ -10,19 +10,29 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Alberto Augusto Pereira.
+Alberto Augusto Pereira;
+
+> Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 
 Casimiro Joaquim Cardoso Pacheco.
 
 Representantes dos agricultores:
 
-Joaquim Lopes Branquinho.
+Joaquim Lopes Branquinho;
+
+> Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 
 José Luís Curto Banha.
 
-Autarca de freguesia - José Jacinto Bento Grave.
+Autarca de freguesia:
 
-Representante da Direcção Regional de Agricultura do Alentejo - Fernando Augusto Sampaio Monteiro de Brito.
+José Jacinto Bento Grave.
+
+Representante da Autoridade Florestal Nacional:
+
+José Caimoto e Sousa.
+
+> Alterado pelo/a [Portaria n.º 1080/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1080-2009-3228005), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
