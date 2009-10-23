@@ -10,31 +10,27 @@ Manda o Governo, pelo Ministro da Agricultura, Desenvolvimento Rural e Pescas, o
 
 Representantes dos caçadores:
 
-Clemente Luís Bentes Camarinha.
+Clemente Luís Bentes Camarinha;
 
-José Mendes Pina.
+José Mendes Pina;
+
+> Alterado pelo/a [Portaria n.º 1065/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1065-2009-3227990), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-João Francisco Prazeres Bentes.
+João Francisco Prazeres Bentes;
 
-Manuel Moniz Barreto Romão.
+Manuel Moniz Barreto Romão;
 
-Autarca de freguesia:
+Autarca de freguesia - Amílcar Manuel dos Santos Charneco;
 
-Amílcar Manuel dos Santos Charneco.
+Representante da Autoridade Florestal Nacional - Paulo Adriano Sim Sim Dias;
 
-Representante da Direcção Regional de Agricultura do Argarve:
+Representante das associações de defesa do ambiente - Nélson Ricardo Feliciano Fonseca;
 
-Carla Alexandra Carvalheiro Jacinto.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - Nuno Grade.
 
-Representante das associações de defesa do ambiente:
-
-Nélson Ricardo Feliciano Fonseca.
-
-Representante do Instituto da Conservação da Natureza:
-
-Nuno Grade.
+> Alterado pelo/a [Portaria n.º 1065/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1065-2009-3227990), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
