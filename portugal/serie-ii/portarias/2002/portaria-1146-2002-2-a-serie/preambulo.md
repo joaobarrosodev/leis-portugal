@@ -20,17 +20,13 @@ José António Santos Bernardo.
 
 Otília Pizarro.
 
-Autarca de freguesia:
+Autarca de freguesia - Alfredo António Sampaio.
 
-Alfredo António Sampaio.
+Representante da Autoridade Florestal Nacional - António José Pereira Baptista.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante das associações de defesa do ambiente - Mário Pereira Gonçalves.
 
-António Manuel dos Santos Pinto.
-
-Representante das associações de defesa do ambiente:
-
-Mário Pereira Gonçalves.
+> Alterado pelo/a [Portaria n.º 1059/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1059-2009-3227984), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
