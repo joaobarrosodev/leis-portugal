@@ -30,11 +30,13 @@ Autarca de freguesia:
 
 Tomás Nunes Morgado.
 
-Representante da Direcção-Geral dos Recursos Florestais:
+Representante da Autoridade Florestal Nacional:
 
-Rui Fernando Sameiro Santana Correia.
+Joaquim Fernando Pinheiro Brito.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade, I. P.:
+
+> Alterado pelo/a [Portaria n.º 1074/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1074-2009-3227999), publicado em 2009-10-23.
 
 João Mário Madeira Pargana.
 
