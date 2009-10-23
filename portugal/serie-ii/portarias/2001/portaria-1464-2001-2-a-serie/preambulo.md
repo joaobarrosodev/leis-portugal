@@ -24,9 +24,11 @@ Representante das associações de defesa do ambiente - Carlos Miguel Cruz;
 
 Autarca de freguesia - José Vitorino Piteira;
 
-Representante da Direcção Regional de Agricultura do Alentejo - António Plácido F. Costa Santos;
+Representante da Autoridade Florestal Nacional - Viriato Pascoal Lopes Alves;
 
-Representante do Instituto da Conservação da Natureza - Rui Fernando Sameiro Santana Correia.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - João Mário Madeira Pargana.
+
+> Alterado pelo/a [Portaria n.º 1068/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1068-2009-3227993), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

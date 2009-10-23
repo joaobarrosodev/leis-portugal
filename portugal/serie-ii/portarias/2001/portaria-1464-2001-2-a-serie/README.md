@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-09-05 | Portaria n.º 1464/2001 (2.ª série) |
+| 2009-10-23 | Portaria n.º 1068/2009 |
