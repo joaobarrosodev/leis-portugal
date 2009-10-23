@@ -26,7 +26,9 @@ Representante das organizações não governamentais do ambiente - Leonel Leite 
 
 Autarca de freguesia - Manuel António Carvalho Fernandes;
 
-Representante da Direcção-Geral dos Recursos Florestais - José Manuel Barbosa de Pinho.
+Representante da Autoridade Florestal Nacional - Álvaro Manuel Vieira Gonçalves.
+
+> Alterado pelo/a [Portaria n.º 1066/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1066-2009-3227991), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
