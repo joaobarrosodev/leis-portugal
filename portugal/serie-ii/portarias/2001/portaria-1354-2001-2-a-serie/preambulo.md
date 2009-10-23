@@ -22,9 +22,13 @@ João Marreiros Ramos;
 
 Autarca de freguesia - Flávio de Jesus Figueiras;
 
-Representante da Direcção Regional de Agricultura do Algarve - Carla Alexandra Rei Carvalheiro Jacinto;
+Representante da Autoridade Florestal Nacional - Carla Alexandra Rei Carvalheiro Jacinto;
 
-Representante do Instituto da Conservação da Natureza - Carlos Alexandre de Brito Vitorino Braga.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - Carlos Alexandre de Brito Vitorino Braga;
+
+Representante das associações de defesa do ambiente - Udo Schwarzer.
+
+> Alterado pelo/a [Portaria n.º 1064/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1064-2009-3227989), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
