@@ -22,13 +22,23 @@ Atílio Mouro Domingos.
 
 Rui Guedes Patrício Pereira Coutinho.
 
-Representante das zonas de caça turísticas - Pedro José Carvalho Branco.
+Representante das zonas de caça turísticas:
 
-Representantes das organizações não governamentais do ambiente - Emílio Moitas.
+Pedro José Carvalho Branco.
 
-Autarca de freguesia - Adriano José Chambel.
+Representantes das organizações não governamentais do ambiente:
 
-Representante da Direcção-Geral dos Recursos Florestais - Luís Cordeiro Esteves Carias.
+Emílio Moitas
+
+Autarca de freguesia:
+
+Adriano José Chambel.
+
+Representante da Autoridade Florestal Nacional:
+
+Joaquim Fernando Pinheiro Brito.
+
+> Alterado pelo/a [Portaria n.º 1071/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1071-2009-3227996), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
