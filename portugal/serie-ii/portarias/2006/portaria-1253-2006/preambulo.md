@@ -30,13 +30,19 @@ Autarca de freguesia:
 
 Joaquim Pedro Martins Parreira Cruz.
 
-Representante da Direcção-Geral dos Recursos Florestais:
+Representante da Autoridade Florestal Nacional:
 
-José da Silva Gomes Rodrigues.
+> Alterado pelo/a [Portaria n.º 530/2009](https://diariodarepublica.pt/dr/detalhe/portaria/530-2009-2611430), publicado em 2009-04-29.
 
-Representante do Instituto da Conservação da Natureza:
+Carla Alexandra Rei Carvalheiro Jacinto.
 
-Luís Eduardo M. Ferreira.
+> Alterado pelo/a [Portaria n.º 1070/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1070-2009-3227995), publicado em 2009-10-23.
+
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+Raquel Ventura.
+
+> Alterado pelo/a [Portaria n.º 530/2009](https://diariodarepublica.pt/dr/detalhe/portaria/530-2009-2611430), publicado em 2009-04-29.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
