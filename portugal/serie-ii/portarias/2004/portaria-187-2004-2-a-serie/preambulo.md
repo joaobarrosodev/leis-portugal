@@ -20,21 +20,21 @@ Luís Filipe Pires Fernandes.
 
 Vítor Manuel Martins.
 
-Autarca de freguesia:
+Autarca de freguesia - Adriano Augusto Correia Rodrigues.
 
-Adriano Augusto Correia Rodrigues.
+> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante da Autoridade Florestal Nacional - Armando José Pereira.
 
-Graça Maria Gonçalves Barreira Andrade.
+> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
-Representante das associações de defesa do ambiente:
+Representante das associações de defesa do ambiente - Manuel Carlos Dias Morais.
 
-Manuel Carlos Dias Morais.
+> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - José Luís Nunes Rosa.
 
-José Luís Nunes Rosa.
+> Alterado pelo/a [Portaria n.º 1058/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1058-2009-3227983), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
