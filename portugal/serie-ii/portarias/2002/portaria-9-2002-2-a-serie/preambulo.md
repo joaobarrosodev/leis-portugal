@@ -10,13 +10,17 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Fernando Manuel Coelho da Silva.
+Fernando Manuel Coelho da Silva;
+
+> Alterado pelo/a [Portaria n.º 1081/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2009-3228006), publicado em 2009-10-23.
 
 Américo Cêa Durão.
 
 Representantes dos agricultores:
 
-Rodolfo Manuel Fernandes Torres.
+Rodolfo Manuel Fernandes Torres;
+
+> Alterado pelo/a [Portaria n.º 1081/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2009-3228006), publicado em 2009-10-23.
 
 Salvador Bacelar Roleira Barbosa.
 
@@ -28,11 +32,13 @@ Autarca de freguesia:
 
 David Brito da Rocha.
 
-Representante da Direcção Regional de Agricultura de Entre Douro e Minho:
+Representante da Autoridade Florestal Nacional:
 
-Laura Maria Neves de Lemos.
+Augusto João Barbosa Maia.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1081/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1081-2009-3228006), publicado em 2009-10-23.
 
 José Marcos Ferreira de Azevedo Guerra Liberal.
 
