@@ -24,15 +24,19 @@ Autarca de freguesia:
 
 Carlos Alberto Domingues.
 
-Representante da Direcção Regional de Agricultura de Entre Douro e Minho:
+Representante da Autoridade Florestal Nacional:
 
-Laura Maria Neves de Lemos.
+Augusto João Barbosa Maia.
+
+> Alterado pelo/a [Portaria n.º 1073/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1073-2009-3227998), publicado em 2009-10-23.
 
 Representante das associações de defesa do ambiente:
 
 José Guerreiro.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1073/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1073-2009-3227998), publicado em 2009-10-23.
 
 Mário Freitas.
 
