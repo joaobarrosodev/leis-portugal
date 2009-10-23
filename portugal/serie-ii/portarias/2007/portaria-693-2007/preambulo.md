@@ -28,7 +28,9 @@ Representante das organizações não governamentais do ambiente - Carlos Albert
 
 Autarca de freguesia - José António Cordeiro.
 
-Representante da Direcção-Geral dos Recursos Florestais - Graça Maria Gonçalves Barreira Andrade.
+Representante da Autoridade Florestal Nacional - Armando José Pereira.
+
+> Alterado pelo/a [Portaria n.º 1078/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1078-2009-3228003), publicado em 2009-10-23.
 
 Representante do Instituto da Conservação da Natureza - José João Martins Lourenço.
 
