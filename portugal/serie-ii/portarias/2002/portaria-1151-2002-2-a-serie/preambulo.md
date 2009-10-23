@@ -24,11 +24,13 @@ Autarca de freguesia:
 
 Altino de Sousa.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante da Autoridade Florestal Nacional:
 
-Ana Paula Pinto Morais Rodrigues.
+José Abílio Soledade Ribeiro Silva.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1076/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1076-2009-3228001), publicado em 2009-10-23.
 
 José Manuel Nascimento.
 
