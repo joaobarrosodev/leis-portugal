@@ -20,13 +20,11 @@ Henrique Manuel Ponte da Luz.
 
 Carlos Alberto Fernandes Machado.
 
-Autarca de freguesia:
+Autarca de freguesia - Fernando Manuel de Barros Gonçalves.
 
-Fernando Manuel de Barros Gonçalves.
+Representante da Autoridade Florestal Nacional - Augusto João Barbosa Maia.
 
-Representante da Direcção Regional de Agricultura de Entre Douro e Minho:
-
-Laura Maria Neves de Lemos.
+> Alterado pelo/a [Portaria n.º 1077/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1077-2009-3228002), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
