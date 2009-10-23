@@ -10,23 +10,35 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Mário Marques Queirós;
+Mário Marques Queirós.
 
-Artur Jorge da Silva Miguel;
+Artur Jorge da Silva Miguel.
+
+> Alterado pelo/a [Portaria n.º 1069/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1069-2009-3227994), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-Armindo de Sousa Queirós;
+Armindo de Sousa Queirós.
 
-João Francisco Pinheiro Marques Leandro;
+João Francisco Pinheiro Marques Leandro.
 
-Representante das Associações de Defesa do Ambiente - José António Peixoto Lima;
+Representante das associações de defesa do ambiente:
 
-Autarca de freguesia - António José Guimarães Peixoto;
+José António Peixoto Lima.
 
-Representante da Direcção Regional de Agricultura de Entre-Douro e Minho - Germinal Rodrigues;
+Autarca de freguesia:
 
-Representante do Instituto da Conservação da Natureza - José Nascimento.
+António José Guimarães Peixoto.
+
+Representante da Autoridade Florestal Nacional:
+
+Julieta Manuela Ribeiro Sampaio Calçada Duarte.
+
+Representante do Instituto da Conservação da Natureza:
+
+José Nascimento.
+
+> Alterado pelo/a [Portaria n.º 1069/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1069-2009-3227994), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
