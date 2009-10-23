@@ -24,11 +24,13 @@ Autarca de freguesia:
 
 José Carlos.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes e Alto Douro:
+Representante da Autoridade Florestal Nacional:
 
-Valdemiro José Falcão Lopes.
+Armando José Pereira.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
+
+> Alterado pelo/a [Portaria n.º 1062/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1062-2009-3227987), publicado em 2009-10-23.
 
 José João Martins Lourenço.
 
