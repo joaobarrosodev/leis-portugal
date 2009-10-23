@@ -6,33 +6,41 @@ Com fundamento no disposto no artigo 157.º do [Decreto-Lei n.º 202/2004](https
 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas o seguinte:
 
-1.º O Conselho Cinegético Municipal de Vieira do Minho é constítuido pelos seguintes vogais:
+1.º O Conselho Cinegético Municipal de Vieira do Minho é constituído pelos seguintes vogais:
+
+> Alterado pelo/a [Portaria n.º 1082/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1082-2009-3228007), publicado em 2009-10-23.
 
 Representantes dos caçadores:
 
-Domingos Manuel Pereira Fraga
+Domingos Manuel Pereira Fraga;
 
-José Luís Batoca
+José Luís Batoca;
 
-José Maria Dias Canela
+José Maria Dias Canela.
+
+> Alterado pelo/a [Portaria n.º 1082/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1082-2009-3228007), publicado em 2009-10-23.
 
 Representantes dos agricultores:
 
-João Paulo Carneiro Ribeiro
+João Paulo Carneiro Ribeiro;
 
-José António Matos Vieira Leite
+José António Matos Vieira Leite.
+
+> Alterado pelo/a [Portaria n.º 1082/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1082-2009-3228007), publicado em 2009-10-23.
 
 Autarca de freguesia:
 
-Carlos Manuel Silva Pereira
+Carlos Manuel Silva Pereira.
 
-Representante da Direcção-Geral dos Recursos Florestais:
+Representante da Autoridade Florestal Nacional:
 
-José Manuel Barbosa de Pinho
+Álvaro Manuel Vieira Gonçalves.
 
-Representante do Instituto da Conservação da Natureza e da Biodiversidade
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
-Maria do Carmo Miranda
+Maria do Carmo Miranda.
+
+> Alterado pelo/a [Portaria n.º 1082/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1082-2009-3228007), publicado em 2009-10-23.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
