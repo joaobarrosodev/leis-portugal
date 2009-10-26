@@ -44,9 +44,9 @@ VII. ESTUDOS ECOTOXICOLÓGICOS 1. Teste de toxicidade aguda noutro organismo nã
 
 6. Se os resultados do ponto 7.6.1.2 do anexo II A ou do ponto 4 acima sugerirem a sua necessidade, ou se a substância activa sofrer degradação abiótica global reduzida ou nula, serão requeridos os testes descritos nos pontos 1.1 e 2.1 da rubrica XII, bem como, se adequado, os testes descritos no ponto 3
 
-VIII. MEDIDAS NECESSÁRIAS PARA A PROTECÇÃO DO SER HUMANO, DOS ANIMAIS E DO AMBIENTE 1. Determinação de quaisquer substâncias que sejam abrangidas pela lista I e pela lista II do anexo da Directiva 80/68/CEE, relativa à protecção das águas subterrâneas contra a poluição causada por certas substâncias perigosas ([^52^](http://publications.europa.eu/resource/cellar/ff7bb241-a2c7-44e4-a248-26f67424d75e.0018.03/DOC_1#E0053)).
+VIII. MEDIDAS NECESSÁRIAS PARA A PROTECÇÃO DO SER HUMANO, DOS ANIMAIS E DO AMBIENTE 1. Determinação de quaisquer substâncias que sejam abrangidas pela lista I e pela lista II do anexo da Directiva 80/68/CEE, relativa à protecção das águas subterrâneas contra a poluição causada por certas substâncias perigosas ([^52^](http://publications.europa.eu/resource/cellar/892e8346-e258-41fc-b40b-7714e334aee3.0018.03/DOC_1#E0053)).
 
-1. Determinação de quaisquer substâncias que sejam abrangidas pela lista I e pela lista II do anexo da Directiva 80/68/CEE, relativa à protecção das águas subterrâneas contra a poluição causada por certas substâncias perigosas ([^52^](http://publications.europa.eu/resource/cellar/ff7bb241-a2c7-44e4-a248-26f67424d75e.0018.03/DOC_1#E0053)).
+1. Determinação de quaisquer substâncias que sejam abrangidas pela lista I e pela lista II do anexo da Directiva 80/68/CEE, relativa à protecção das águas subterrâneas contra a poluição causada por certas substâncias perigosas ([^52^](http://publications.europa.eu/resource/cellar/892e8346-e258-41fc-b40b-7714e334aee3.0018.03/DOC_1#E0053)).
 
 Notas
 

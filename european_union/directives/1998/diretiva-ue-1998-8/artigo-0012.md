@@ -8,7 +8,7 @@ b) Caso se trate de uma substância activa não colocada no mercado à data prev
 
 c) Caso se trate de uma substância activa já colocada no mercado à data prevista no n.º 1 do artigo 34.º:
 
-i) durante 10 anos a contar da data prevista no n.º 1 do artigo 34.º no que se refere a quaisquer informações apresentadas para efeitos da mesma, excepto se essas informações já estiverem protegidas ao abrigo das legislações nacionais vigentes sobre produtos biocidas. Neste caso, as informações continuarão a ser protegidas nesse Estado-membro até ao termo do período de protecção de dados previsto na legislação nacional, não podendo ultrapassar 10 anos a contar da data prevista no n.º 1 do artigo 34.º,
+i) até 14 de Maio de 2014 no que se refere a quaisquer informações apresentadas para efeitos da presente directiva, excepto se essas informações já estiverem protegidas ao abrigo das legislações nacionais vigentes sobre produtos biocidas. Neste caso, as informações devem continuar a ser protegidas nesse Estado-Membro até ao termo do período de protecção de dados previsto na legislação nacional, mas não para além de 14 de Maio de 2014, ou, se necessário, não para além do prazo de prorrogação, previsto no n.º 2 do artigo 16.º, do período transitório a que se refere o n.º 1 do artigo 16.º,
 
 ii) durante 10 anos a contar da data de inclusão de uma substância activa nos anexos I ou I A no que se refere às informações apresentadas pela primeira vez para corroborar a primeira inclusão nos anexos I ou I A da substância activa ou de outro tipo de produto para essa substância activa.
 
@@ -26,7 +26,7 @@ b) Caso se trate de um produto biocida que contenha uma substância não colocad
 
 c) Caso se trate de um produto biocida que contenha uma substância activa já colocada no mercado à data prevista no n.º 1 do artigo 34.º;
 
-i) durante 10 anos a contar da data prevista no n.º 1 do artigo 34.º no que se refere a quaisquer informações apresentadas para efeitos da mesma, excepto se essas informações já estiverem protegidas ao abrigo das legislações nacionais vigentes sobre produtos biocidas. Neste caso, as informações continuarão a ser protegidas nesse Estado-membro até ao termo do período de protecção de dados previstos na legislação nacional, não podendo ultrapassar 10 anos a contar da data prevista no n.º 1 do artigo 34.º,
+i) até 14 de Maio de 2014 no que se refere a quaisquer informações apresentadas para efeitos da presente directiva, excepto se essas informações já estiverem protegidas ao abrigo das legislações nacionais vigentes sobre produtos biocidas. Neste caso, as informações devem continuar a ser protegidas nesse Estado-Membro até ao termo do período de protecção de dados previsto na legislação nacional, mas não para além de 14 de Maio de 2014, ou, se necessário, não para além do prazo de prorrogação, previsto no n.º 2 do artigo 16.º, do período transitório a que se refere o n.º 1 do artigo 16.º,
 
 ii) durante 10 anos a contar da data de inclusão de uma substância activa nos anexos I ou I A no que se refere às informações apresentadas pela primeira vez para corroborar a inclusão nos anexos I ou I A da substância activa ou de outro tipo de produto para essa substância activa;
 
