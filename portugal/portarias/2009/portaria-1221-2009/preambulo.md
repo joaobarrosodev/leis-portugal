@@ -20,7 +20,9 @@ d) 20 % aos demais caçadores, conforme é referido na alínea d) do citado arti
 
 5.º A zona de caça criada pela presente portaria produz efeitos, relativamente a terceiros, com a instalação da respectiva sinalização.
 
-6.º Esta portaria produz efeitos a partir do dia 1 de Outubro de 2010.
+6.º A presente portaria produz efeitos a partir do dia 1 de Outubro de 2009.
+
+> Alterado pelo/a [Portaria n.º 1335/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1335-2009-483165), publicado em 2009-10-22.
 
 Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Ascenso Luís Seixas Simões, Secretário de Estado do Desenvolvimento Rural e das Florestas, em 30 de Setembro de 2009.
 
