@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1972-05-02 | Directiva 72/166/CEE do Conselho, de 24 de Abril de 1972 |
 | 2005-06-11 | DIRECTIVA DO CONSELHO 72/430/CEE de 19 de Dezembro de 1972 e mais 2 atos |
+| 2009-10-27 | leis-portugal (ato por identificar) |
