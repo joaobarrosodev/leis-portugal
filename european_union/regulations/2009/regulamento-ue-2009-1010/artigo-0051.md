@@ -1,0 +1,7 @@
+###### Artigo 51.º — Intercâmbio de informações com países terceiros
+
+1. Sempre que um Estado-Membro receba de um país terceiro informações pertinentes para garantir a efectiva aplicação do Regulamento (CE) n.º 1005/2008 e do presente regulamento, comunica essas informações aos outros Estados-Membros em causa através da autoridade única, na medida em que tal lhe seja permitido pelos acordos de assistência bilateral com esse país terceiro.
+
+2. As informações recebidas ao abrigo do presente título podem ser comunicadas a um país terceiro por um Estado-Membro através da sua autoridade única, nos termos de um acordo de assistência bilateral com esse país terceiro. Essa comunicação tem lugar após consulta do Estado-Membro que comunicou originalmente as informações e em conformidade com a legislação comunitária e nacional relativa à protecção das pessoas singulares no que diz respeito ao tratamento dos dados pessoais.
+
+3. A Comissão pode, no âmbito dos acordos de pesca celebrados entre a Comunidade e países terceiros ou no quadro das organizações regionais de gestão das pescas ou de acordos semelhantes de que a Comunidade seja parte contratante ou parte não contratante cooperante, comunicar as informações pertinentes em relação à pesca INN ou a infracções graves referidas no artigo 42.º, n.º 1, alíneas b) e c), do Regulamento (CE) n.º 1005/2008 a outras partes nesses acordos, organizações ou acordos, sob reserva do consentimento do Estado-Membro que forneceu as informações.
