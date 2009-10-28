@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Análise das candidaturas
 
-1 - A análise das candidaturas compete ao IFADAP.
+1 - A análise das candidaturas compete ao IFAP, I. P.
 
 2 - A análise das candidaturas, com vista a determinar a respectiva elegibilidade, faz-se tendo em conta os seguintes critérios:
 

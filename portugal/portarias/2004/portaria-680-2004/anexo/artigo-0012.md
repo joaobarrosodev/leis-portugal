@@ -1,5 +1,5 @@
 ###### Artigo 12.º — Apresentação de candidaturas
 
-1 - As candidaturas são formalizadas através da apresentação junto do Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP) do formulário próprio, acompanhado de todos os documentos nele solicitados.
+1 - As candidaturas são formalizadas através da apresentação junto do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.) do formulário próprio, acompanhado de todos os documentos nele solicitados.
 
 2 - Os projectos de investimento que incidam em área igual ou inferior a 20 ha podem revestir a forma de projecto simplificado de investimento.

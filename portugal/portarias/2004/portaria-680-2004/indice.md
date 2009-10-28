@@ -74,4 +74,4 @@
 
 [Anexo IX — Boas práticas florestais (ver nota 1)](anexo-ix/anexo.md)
 
-[Anexo X](anexo-x/anexo.md)
+[Anexo X — (a que se refere o n.º 5 do artigo 20.º)](anexo-x/anexo.md)

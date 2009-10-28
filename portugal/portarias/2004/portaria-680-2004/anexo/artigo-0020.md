@@ -2,20 +2,24 @@
 
 1 - Quando em consequência de controlos administrativos ou no local, ou no âmbito da aprovação de auto de fecho, ou de autos de acompanhamento e avaliação, se verificarem divergências entre as áreas declaradas e as áreas determinadas aplica-se o disposto no Regulamento (CE) n.º 796/2004, da Comissão, de 21 de Abril.
 
-2 - O incumprimento pelo beneficiário, em qualquer fase do projecto, de qualquer das boas práticas florestais a que se refere o anexo IX determina:
+2 - O incumprimento pelo beneficiário de qualquer das boas práticas florestais a que se refere o anexo ix do presente Regulamento determina:
 
-a) A suspensão dos pagamentos até à regularização da situação, o que deverá ocorrer no prazo máximo de um ano, sob pena do cancelamento do projecto e consequente devolução das ajudas nos termos do artigo 19.º;
+a) Durante o período de instalação do projecto:
 
-b) A redução de 10% do valor da ajuda ao investimento, se não for possível a regularização.
+i) A suspensão dos pagamentos até à regularização da situação, que deve ocorrer no prazo máximo de um ano, a contar da notificação da suspensão, sob pena de redução de 15 % do valor total da ajuda ao investimento, findo esse prazo;
 
-3 - O incumprimento pelo beneficiário, em qualquer fase do projecto, de mais de uma das boas práticas florestais enumeradas no anexo IX determina:
+ii) Nos casos em que o IFAP, I. P., reconheça não ser possível a regularização da situação, é determinada a redução de 10 % do valor da ajuda ao investimento;
 
-a) A redução de 5% do valor da ajuda ao investimento e a suspensão dos pagamentos até à regularização da situação, o que deverá ocorrer no prazo máximo de um ano, sob pena do cancelamento do projecto e consequente devolução das ajudas nos termos do artigo 19.º;
+b) Após o período de instalação do projecto, a suspensão do pagamento dos prémios até à regularização da situação, que deve ocorrer no prazo máximo de um ano, a contar da notificação da suspensão, sob pena de redução de 5 % do valor total dos prémios, findo esse prazo;
 
-b) A redução de 10% do valor da ajuda ao investimento por cada boa prática florestal não cumprida, se não for possível a regularização.
+c) O cancelamento das ajudas nos casos de reincidência, ou sempre que o incumprimento resulte de irregularidades cometidas deliberadamente.
 
-4 - Nas situações referidas nos n.os 2 e 3, a reincidência dá origem ao cancelamento do projecto e consequente devolução das ajudas nos termos do artigo 19.º
+3 - (Revogado.)
 
-5 - Sem prejuízo do disposto nos números anteriores, no caso de incumprimento pelo beneficiário das obrigações referidas nas alíneas b) a i) do n.º 1 do artigo 16.º, aplicam-se as penalizações constantes do anexo X.
+4 - (Revogado.)
+
+5 - Sem prejuízo do disposto nos números anteriores, no caso de incumprimento pelo beneficiário das obrigações referidas nas alíneas d), f) e g) do n.º 1 do artigo 16.º, aplica-se o disposto no anexo x.
 
 6 - O incumprimento pelo beneficiário das obrigações constantes do n.º 2 do artigo 16.º determina o cancelamento do projecto e consequente devolução das ajudas nos termos do artigo 19.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123), em vigor a partir de 2009-10-28.

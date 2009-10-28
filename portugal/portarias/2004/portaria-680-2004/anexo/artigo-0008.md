@@ -16,6 +16,8 @@ d) Serem elaborados por um técnico com formação académica na área das ciên
 
 4 - Quando se trate de projectos de arborização integrando espécies de crescimento rápido a explorar em revoluções inferiores a 20 anos, as áreas máximas contínuas destas espécies são as que constam do anexo III.
 
-5 - Os projectos de investimento podem ser iniciados logo após a apresentação das candidaturas, à excepção dos investimentos que recorram às ajudas previstas na alínea c) do n.º 1 do artigo 4.º ou nos n.os 5 e 6 do artigo 10.º, que não poderão ser iniciados antes da vistoria a realizar pelo Instituto de Financiamento e Apoio ao Desenvolvimento da Agricultura e Pescas (IFADAP), não derivando, em ambos os casos, qualquer compromisso de aprovação da candidatura.
+5 - Os projectos de investimento podem ser iniciados logo após a apresentação das candidaturas, à excepção dos investimentos que recorram às ajudas previstas na alínea c) do n.º 1 do artigo 4.º ou nos n.os 5 e 6 do artigo 10.º, que não poderão ser iniciados antes da vistoria a realizar pelo Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), não derivando, em ambos os casos, qualquer compromisso de aprovação da candidatura.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123).
 
 > Alterado pelo/a [Portaria n.º 159/2005 - Diário da República n.º 28/2005, Série I-B de 2005-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/159-2005-618148), em vigor a partir de 2005-02-14.

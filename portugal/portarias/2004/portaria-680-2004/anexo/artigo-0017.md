@@ -1,8 +1,8 @@
 ###### Artigo 17.º — Pagamentos
 
-1 - Por efeito da decisão de aprovação da candidatura, o pagamento das ajudas previstas neste Regulamento é efectuado pelo IFADAP.
+1 - Por efeito da decisão de aprovação da candidatura, o pagamento das ajudas previstas neste Regulamento é efectuado pelo IFAP, I. P.
 
-2 - O beneficiário poderá solicitar ao IFADAP a concessão de adiantamentos até ao montante de 20% do custo total do investimento, mediante constituição de garantias bancárias autónomas e automáticas, à primeira solicitação, correspondente a 110% do montante do adiantamento.
+2 - O beneficiário poderá solicitar ao IFAP, I. P. a concessão de adiantamentos até ao montante de 20% do custo total do investimento, mediante constituição de garantias bancárias autónomas e automáticas, à primeira solicitação, correspondente a 110% do montante do adiantamento.
 
 3 - O pagamento da ajuda ao investimento, incluindo a elaboração do projecto, fica condicionado à apresentação do termo de abertura do livro de obra.
 
@@ -23,5 +23,7 @@ b) Nos períodos posteriores, sujeitas ao cumprimento do plano de gestão.
 9 - Quando parte do povoamento seja destruída por causas não imputáveis ao beneficiário, os prémios previstos no artigo 6.º do presente Regulamento continuam a ser pagos na parte respeitante à parcela que se mantenha em boas condições vegetativas.
 
 10 - Nos casos em que a cobertura orçamental anual não assegure a totalidade dos pagamentos no ano a que respeitam, serão os mesmos diferidos para a execução orçamental do ano seguinte.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123), em vigor a partir de 2009-10-28.
 
 > Alterado pelo/a [Portaria n.º 159/2005 - Diário da República n.º 28/2005, Série I-B de 2005-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/159-2005-618148), em vigor a partir de 2005-02-14.

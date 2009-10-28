@@ -16,7 +16,7 @@ f) Assegurar que, no ano seguinte ao da conclusão da instalação e durante o p
 
 g) Iniciar e concluir a execução do projecto nos prazos aprovados;
 
-h) Utilizar o livro de obra para acompanhamento e validação da execução dos investimentos, enviando ao IFADAP o termo de abertura do livro de obra com uma antecedência de 15 dias sobre o início dos trabalhos e o termo de encerramento no final dos mesmos;
+h) Utilizar o livro de obra para acompanhamento e validação da execução dos investimentos;
 
 i) Apresentar a cartografia digital da área inter-vencionada até à conclusão da instalação e previamente à elaboração do auto de fecho do projecto, com excepção dos projectos simplificados.
 
@@ -26,10 +26,12 @@ a) Aplicar integralmente a ajuda nos fins para que foi concedida;
 
 b) Respeitar integralmente os requisitos de concessão da ajuda.
 
-3 - Os casos de força maior que afectem a cabal realização do projecto de investimento ou que provoquem a destruição total ou parcial do povoamento devem ser comunicados por escrito ao IFADAP, no prazo máximo de 30 dias úteis a contar da data da ocorrência, indicando a extensão dos danos e juntando as respectivas provas, devendo, em caso de incêndio, ser apresentada declaração da Direcção-Geral dos Recursos Florestais (DGRF) que ateste a ocorrência e abrangendo a área do projecto.
+3 - Os casos de força maior que afectem a cabal realização do projecto de investimento ou que provoquem a destruição total ou parcial do povoamento devem ser comunicados por escrito ao IFAP, I. P., indicando a extensão dos danos e juntando as respectivas provas, no prazo de 10 dias úteis a contar da data da ocorrência, podendo este prazo ser ultrapassado, desde que devidamente justificado, devendo, em caso de incêndio, ser apresentada a declaração da Autoridade Florestal Nacional (AFN) que ateste a ocorrência e abrangendo a área do projecto.
 
 4 - No caso de atribuição de ajudas a uma área agrupada, cada um dos beneficiários responde solidariamente pelo cumprimento destas obrigações, nomeadamente pela pontual e integral execução do projecto de investimento e pelo plano de gestão florestal que dele faz parte integrante.
 
 5 - As densidades mínimas constantes do anexo VII em situações que assegurem a viabilidade do projecto podem ser excepcionadas por despacho do Ministro da Agricultura, Desenvolvimento Rural e Pescas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1367/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/1367-2009-483123), em vigor a partir de 2009-10-28.
 
 > Alterado pelo/a [Portaria n.º 159/2005 - Diário da República n.º 28/2005, Série I-B de 2005-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/159-2005-618148), em vigor a partir de 2005-02-14.
