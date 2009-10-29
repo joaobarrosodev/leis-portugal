@@ -11,3 +11,7 @@
 5 - Sem prejuízo do disposto no número anterior, a decisão da AIM relativa aos medicamentos veterinários imunológicos é comunicada ao Laboratório Oficial de Controlo de Medicamentos Veterinários Imunológicos, adiante abreviado por LOCMVI.
 
 6 - Do processo de autorização deve constar, para consulta do requerente, o relatório de avaliação com as observações produzidas na apreciação do pedido, em especial as respeitantes aos resultados dos ensaios analíticos, fármaco-toxicológicos e clínicos do medicamento veterinário.
+
+7 - A decisão de concessão de AIM é publicitada na página electrónica da DGV.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

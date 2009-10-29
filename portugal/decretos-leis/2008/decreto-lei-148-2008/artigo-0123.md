@@ -4,4 +4,6 @@
 
 2 - Por despacho do director-geral de Veterinária, são fixados os princípios gerais a que devem obedecer os sistemas de retirada, recolha ou de eliminação de medicamentos veterinários, acondicionamentos e ou os meios de utilização, ou desperdícios de medicamentos veterinários que, por qualquer motivo, devem ser retirados do mercado.
 
-3 - Os desperdícios de medicamentos veterinários a que se refere o n.º 1 encontram-se abrangidos pelas normas que regulam os resíduos hospitalares.
+3 - Revogado.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

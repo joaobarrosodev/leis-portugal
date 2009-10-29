@@ -12,7 +12,7 @@ d) Não dispensar medicamentos veterinários cuja retirada do mercado tenha sido
 
 e) Se for caso disso, e a título excepcional, ceder apenas pequenas quantidades de medicamentos veterinários a outro titular de uma autorização para venda a retalho;
 
-f) Manter registos, durante cinco anos, de todas as transacções de medicamentos veterinários fornecidos mediante receita médico-veterinária, que inclua, para cada transacção de entrada ou saída, as seguintes informações:
+f) Manter registos, durante cinco anos, à disposição das autoridades para efeitos de controlo e fiscalização, de todas as transacções de medicamentos veterinários fornecidos mediante receita médico-veterinária, que inclua, para cada transacção de entrada ou saída, as seguintes informações:
 
 i) Data da transacção;
 
@@ -24,10 +24,12 @@ iv) Nome e endereço do fornecedor ou do destinatário;
 
 v) Cópia da receita médico-veterinária ou da receita médico-veterinária normalizada nos termos do presente decreto-lei;
 
-g) Manter ao seu serviço uma pessoa qualificada como director técnico, bem como pessoal com conhecimentos técnicos que assegure, nos termos da lei vigente, a qualidade das actividades desenvolvidas;
+g) Manter ao seu serviço um médico veterinário ou um farmacêutico como director técnico, bem como pessoal com conhecimentos técnicos que assegure, nos termos da legislação em vigor, a qualidade das actividades desenvolvidas;
 
 h) Manter registos actualizados das existências e efectuar, pelo menos uma vez por ano, uma verificação pormenorizada das entradas e saídas de medicamentos veterinários face às respectivas existências, devendo ser registadas quaisquer discrepâncias e manter estes registos disponíveis para efeitos de inspecção, durante o período mínimo de cinco anos;
 
 i) Informar previamente ou de forma imediata a DGV de qualquer alteração que pretenda efectuar ou tenha sido imprevista no que se refere às informações prestadas ou aos requisitos constantes do processo de autorização.
 
 2 - Para os efeitos previstos na alínea d) do número anterior, os EVMV devem dispor de um plano de emergência que garanta a execução efectiva de todas as acções de retirada do mercado, ordenadas pela DGV ou realizadas em cooperação com o fabricante ou com o titular da AIM do medicamento veterinário em questão.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

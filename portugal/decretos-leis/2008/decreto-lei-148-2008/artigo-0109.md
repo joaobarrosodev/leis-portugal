@@ -8,7 +8,7 @@ b) Examinar e analisar, mediante o processamento da informação e dos dados rec
 
 c) Consultar, sempre que se revele conveniente, peritos e representantes de entidades públicas e privadas ligadas à investigação, ao ensino e à indústria com vista à emissão de pareceres especializados;
 
-d) Comunicar no prazo máximo de 15 dias a contar da recepção de uma notificação à Agência, aos restantes Estados membros e ao titular da AIM todas as notificações de suspeitas de reacções adversas graves ou reacções adversas humanas a medicamentos veterinários ocorridas em território nacional;
+d) Comunicar no prazo máximo de 15 dias a contar da recepção de uma notificação à Agência, aos restantes Estados membros e ao titular da AIM todas as notificações de suspeitas de reacções adversas graves ou reacções adversas em seres humanos a medicamentos veterinários ocorridas em território nacional;
 
 e) Facultar, se for caso disso, a participação do titular da AIM representado pela pessoa referida no artigo 18.º na discussão e análise referente à informação do medicamento veterinário em questão;
 
@@ -28,4 +28,8 @@ j) Implementar medidas de segurança adequadas destinadas a prevenir ou minimiza
 
 l) Estabelecer os métodos mais adequados de obtenção, em especial de informações sobre as reacções adversas.
 
+m) Propor que seja determinado ao titular da AIM a prestação de informações consideradas necessárias para a avaliação do benefício-risco de um medicamento veterinário.
+
 2 - A informação recolhida nos termos do número anterior deve ser confrontada com os dados disponíveis respeitantes à venda e prescrição de medicamentos veterinários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

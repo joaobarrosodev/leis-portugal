@@ -18,7 +18,7 @@ f) Indicação e descrição dos equipamentos adequados e suficientes com capaci
 
 g) A indicação das medidas a tomar destinadas a garantir o bem-estar dos animais dadores;
 
-h) Inscrição detalhada do(s) processo(s) de produção com vista à obtenção de produtos com qualidade e segurança comprovadas, nomeadamente no que respeita aos agentes infecciosos responsáveis por doenças transmitidas por via sanguínea;
+h) Descrição detalhada do(s) processo(s) de produção com vista à obtenção de produtos com qualidade e segurança comprovadas, nomeadamente no que respeita aos agentes infecciosos responsáveis por doenças transmitidas por via sanguínea;
 
 i) Procedimentos a adoptar sobre a eliminação de sangue, plasma e produtos intermédios rejeitados;
 
@@ -63,3 +63,5 @@ l) Nome do titular e número da autorização do BSV.
 8 - O titular da autorização de um BSV deve manter um registo, durante cinco anos, com os elementos referidos nas alíneas a), b), c) e d) do n.º 4 e com o nome do médico veterinário responsável pelo BSV e requisitante, incluindo a data de fornecimento.
 
 9 - O director-geral de Veterinária pode determinar normas complementares respeitantes à colheita, importação, controlo de qualidade, armazenamento, conservação, transporte, publicidade, rotulagem e utilização de sangue ou plasma animal e de componentes sanguíneos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

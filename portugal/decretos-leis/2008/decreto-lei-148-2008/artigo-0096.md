@@ -6,4 +6,6 @@
 
 3 - Os gases medicinais que contenham o mesmo componente com diferentes qualidades segundo várias farmacopeias são considerados produtos diferentes para efeitos da respectiva AIM.
 
-4 - O director-geral de Veterinária pode adoptar normas designadamente respeitantes ao acondicionamento, primário ou secundário, à rotulagem, ao folheto informativo, à direcção técnica, ao transporte, à distribuição, à comercialização, ao fornecimento e à entrega domiciliária de gases medicinais.
+4 - O director-geral de Veterinária pode adoptar normas designadamente respeitantes ao acondicionamento, primário ou secundário, à rotulagem, ao folheto informativo, à direcção técnica, ao transporte, à distribuição, à comercialização, ao fornecimento e à entrega de gases medicinais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

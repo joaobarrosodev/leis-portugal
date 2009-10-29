@@ -1,6 +1,6 @@
 ###### Artigo 81.º — Receita médico-veterinária normalizada
 
-1 - Os medicamentos e os medicamentos veterinários sujeitos a receita médico-veterinária e destinados a animais de exploração apenas podem ser dispensados ao público ou a detentores de animais associados de uma entidade autorizada à aquisição directa mediante receita médica veterinária normalizada, editada nos termos do artigo 119.º
+1 - Os medicamentos e os medicamentos veterinários sujeitos a receita médico-veterinária e destinados a animais de exploração apenas podem ser dispensados ao público mediante receita médica veterinária normalizada, editada nos termos do artigo 119.º
 
 2 - A receita médico-veterinária normalizada obedece aos seguintes requisitos:
 
@@ -12,7 +12,7 @@ c) Tem a validade máxima de 10 dias a contar da data da sua emissão;
 
 d) Deve ter todos os seus campos integralmente preenchidos;
 
-e) Deve ter aposta, no original e no duplicado, a vinheta.
+e) Deve ter aposta, no original e no duplicado, a vinheta médico-veterinária.
 
 3 - Uma receita médico-veterinária normalizada só pode originar um tratamento individual ou de grupo ou a medicação necessária para um mês de tratamento.
 
@@ -23,3 +23,5 @@ e) Deve ter aposta, no original e no duplicado, a vinheta.
 6 - O original, duplicado e triplicado da receita são arquivados durante o período de cinco anos e mantidos, em bom estado de conservação, à disposição das autoridades oficiais para efeitos de controlo e fiscalização.
 
 7 - Em caso de extravio, inutilização ou destruição, total ou parcial, de quaisquer receitas, o médico veterinário deve, no prazo máximo de cinco dias, informar de tal facto a DGV, indicando as circunstâncias em que o mesmo ocorreu.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

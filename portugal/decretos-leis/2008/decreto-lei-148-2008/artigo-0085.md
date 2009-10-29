@@ -1,6 +1,6 @@
 ###### Artigo 85.º — Procedimento de registo simplificado
 
-1 - Sem prejuízo das disposições do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1990&id=390R2377" title="Link para Regulamento da Comunidade Europeia">2377/90</a>, de 26 de Junho, relativo aos estabelecimentos do limite máximo de resíduos das substâncias farmacologicamente activas para animais produtores de géneros alimentícios, estão sujeitos a um procedimento de registo simplificado os medicamentos veterinários homeopáticos que, cumulativamente, preencham as seguintes condições:
+1 - Sem prejuízo das disposições do Regulamento (CEE) n.º 2377/90, de 26 de Junho, relativo aos estabelecimentos do limite máximo de resíduos das substâncias farmacologicamente activas para animais produtores de géneros alimentícios, só podem ser submetidos ao procedimento de registo nacional simplificado os medicamentos veterinários homeopáticos que, cumulativamente, preencham as seguintes condições:
 
 a) Sejam administrados por uma via descrita na farmacopeia europeia ou, na falta desta, nas farmacopeias actual e oficialmente utilizadas nos Estados membros;
 
@@ -8,7 +8,7 @@ b) Apresentem um grau de diluição que garanta a inocuidade do medicamento vete
 
 c) Não apresentem quaisquer indicações terapêuticas especiais na rotulagem ou qualquer informação relativa ao medicamento veterinário.
 
-2 - O pedido de registo simplificado é feito mediante requerimento dirigido ao director-geral de Veterinária e instruído com documentação que comprove a qualidade farmacêutica e a homogeneidade dos lotes de fabrico dos medicamentos veterinários seguinte:
+2 - O pedido de registo simplificado é feito mediante requerimento dirigido ao director-geral de Veterinária e instruído com documentação que comprove a qualidade farmacêutica e a homogeneidade dos lotes de fabrico dos medicamentos veterinários da qual conste, designadamente, o seguinte:
 
 a) Denominação científica, ou outra denominação constante de uma farmacopeia, dos stocks homeopáticos, com menção das várias vias de administração, formas farmacêuticas, graus de diluição e apresentações que pretendem registar;
 
@@ -27,3 +27,5 @@ g) Dados relativos à estabilidade do medicamento veterinário;
 h) Intervalo de segurança proposto, acompanhado de todas as justificações necessárias, quando for caso disso.
 
 3 - O pedido de registo simplificado pode abranger todos os medicamentos veterinários obtidos a partir do mesmo ou dos mesmos stocks homeopáticos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

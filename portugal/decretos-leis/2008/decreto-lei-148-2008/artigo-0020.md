@@ -47,3 +47,7 @@ p) Seja necessário adoptar medidas decorrentes do sistema nacional da farmacovi
 8 - Sempre que a decisão de suspender ou revogar a autorização de medicamento veterinário ponha em causa o interesse de outro Estado membro, a DGV deve submeter o assunto à apreciação da Agência.
 
 9 - A DGV deve informar a OMS e a Organização Mundial de Saúde Animal (OIE) sempre que as decisões de suspender ou revogar a AIM do medicamento veterinário sejam susceptíveis de ter efeitos sobre a protecção da saúde pública ou da saúde animal em países terceiros.
+
+10 - A decisão de suspensão, revogação ou alteração da AIM é publicada na página electrónica da DGV.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

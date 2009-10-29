@@ -12,10 +12,12 @@
 
 6 - A lista de ensaios a realizar pelo LOCMVI respeitantes aos MVI autorizados ao abrigo do procedimento centralizado só pode ser reduzida após a obtenção de um parecer favorável da Agência.
 
-7 - O LOCMVI assegura a conclusão das análises referidas nos números anteriores, no prazo de máximo de 60 dias após a recepção das amostras e comunica de imediato o resultado à DGV, excepto no caso de a Comissão Europeia ser informada de que é necessário um prazo maior para concluir essas análises.
+7 - O LOCMVI assegura a conclusão das análises referidas nos números anteriores, no prazo máximo de 60 dias, após a recepção das amostras e comunica de imediato o resultado à DGV, excepto no caso de a Comissão ser informada de que é necessário um prazo maior para concluir essas análises.
 
 8 - A DGV comunica os resultados dos ensaios do MVI aos restantes Estados membros envolvidos, à EDQM e ao titular da AIM ou seu representante local e, caso aplicável, ao fabricante.
 
 9 - Caso a DGV constate que um lote de um MVI não está em conformidade com os relatórios de controlo do fabricante ou com as especificações previstas na AIM, deve adoptar todas as medidas necessárias, designadamente as previstas nos artigos 20.º e 42.º, e, se for caso disso, informar os restantes Estados membros onde o medicamento veterinário esteja autorizado.
 
 10 - Sem prejuízo do disposto no n.º 7, os resultados dos ensaios devem ser apresentados no prazo fixado para o efeito pela DGV.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

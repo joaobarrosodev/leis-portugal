@@ -1,6 +1,6 @@
 ###### Artigo 92.º — Regime
 
-1 - As autovacinas e vacinas de rebanho estão sujeitas às disposições constantes da presente secção, sem prejuízo do disposto no artigo 107.º
+1 - (Revogado.)
 
 2 - As autovacinas e vacinas de rebanho apenas podem ser produzidas em laboratórios previamente autorizados nos termos do n.º 12 pelo director-geral de Veterinária e desde que:
 
@@ -68,8 +68,10 @@ i) Nome do titular e número da autorização do LPVR.
 
 11 - Os pedidos de autorização referidos no n.º 4 consideram-se tacitamente deferidos se, no prazo de 14 dias, a DGV não solicitar a apresentação de elementos adicionais ou for expresso o indeferimento do pedido, que deve ser fundamentado.
 
-12 - Aos pedidos de autorização de laboratórios produtores previstos no n.º 2 aplicam-se as disposições pertinentes dos artigos 36.º, 37.º e 39.º
+12 - Aos pedidos de autorização de laboratórios produtores previstos no n.º 2 aplicam-se as disposições pertinentes dos artigos 36.º a 39.º
 
 13 - As autorizações previstas na presente secção podem ser concedidas sob condição de cumprimento de certas obrigações específicas.
 
 14 - As condições e requisitos específicos a que devem obedecer os LPVR bem como a produção e a utilização de autovacinas e vacinas de rebanho, incluindo as provenientes de um laboratório de outro Estado membro, bem como a instrução dos respectivos pedidos, são definidas por despacho do director-geral de Veterinária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

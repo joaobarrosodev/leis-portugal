@@ -4,9 +4,9 @@
 
 2 - Sem prejuízo do disposto no número anterior, a rotulagem e o folheto informativo podem apresentar-se, simultaneamente, em várias línguas.
 
-3 - O acondicionamento secundário e o folheto informativo podem, complementarmente, incluir sinais ou imagens destinados a explicitar as informações obrigatórias ou outras informações compatíveis com o RCMV e que sejam úteis para a pessoa que utiliza o medicamento veterinário.
+3 - A rotulagem e o folheto informativo podem, também, incluir sinais ou imagens destinados a explicitar as informações obrigatórias, outras informações compatíveis com o RCMV ou outras consideradas relevantes para a protecção da saúde pública e animal e que sejam úteis para a pessoa que administra o medicamento veterinário.
 
-4 - O director-geral de Veterinária, ouvido o Grupo de Avaliação dos Medicamentos Veterinários (GAMV), pode autorizar que a rotulagem e o folheto informativo de determinados medicamentos veterinários não mencionem certas indicações específicas se o medicamento veterinário for classificado de uso exclusivo por médicos veterinários.
+4 - O director-geral de Veterinária, em casos excepcionais devidamente justificados, ouvido o Grupo de Avaliação dos Medicamentos Veterinários (GAMV), pode autorizar que a rotulagem de determinados medicamentos veterinários, classificados de uso exclusivo por médicos veterinários, não mencione certas indicações específicas, e ou que seja redigida numa língua estrangeira, fixando para isso as condições a que devem obedecer a rotulagem, o folheto informativo ou outra informação que acompanhe o medicamento.
 
 5 - A rotulagem e o folheto informativo de um medicamento veterinário não podem fazer referência a outros medicamentos veterinários, excepto quando tal esteja devidamente justificado ou diga respeito a determinadas dosagens ou formas farmacêuticas de um medicamento veterinário, para garantir a segurança da sua utilização, e seja autorizado ou determinado pelo director-geral de Veterinária.
 
@@ -19,3 +19,5 @@
 9 - A rotulagem do acondicionamento primário ou secundário só pode ser incluída em autocolantes desde que devidamente justificada e previamente autorizada pelo director-geral de Veterinária.
 
 10 - Por despacho do director-geral de Veterinária podem ser determinadas normas complementares respeitantes à rotulagem e ao folheto informativo dos medicamentos veterinários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

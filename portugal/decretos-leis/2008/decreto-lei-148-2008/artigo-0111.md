@@ -4,9 +4,9 @@
 
 a) Criar e gerir um sistema de farmacovigilância veterinária que garanta a recolha de toda a informação relativa a todas as suspeitas de reacções adversas comunicadas a qualquer pessoa que se encontre ao serviço da empresa, incluindo os delegados de informação médico-veterinária, e que a mesma seja avaliada e coligida de modo a estar disponível em, pelo menos, um lugar determinado na Comunidade Europeia;
 
-b) Preparar e submeter à DGV e, se for caso disso, às demais autoridades competentes os relatórios periódicos de segurança;
+b) Preparar e submeter à DGV e, se for caso disso, às demais autoridades competentes os relatórios das suspeitas de reacções adversas ou de reacções adversas em seres humanos previstas no artigo 110.º, na forma determinada neste capítulo, em conformidade com as normas previstas no artigo 112.º;
 
-c) Assegurar resposta pronta e integral a qualquer pedido de prestação de informações, feito pela DGV ou outra autoridade competente, relativo a informações que estas considerem necessárias para a avaliação do benefício-risco de um medicamento veterinário;
+c) Assegurar resposta pronta e integral a qualquer pedido de prestação de informações, feito pela DGV ou outra autoridade competente, relativo a informações adicionais que estas considerem necessárias para a avaliação do benefício-risco de um medicamento veterinário;
 
 d) Implementar ou acompanhar a adopção de medidas urgentes de segurança previstas no presente decreto-lei;
 
@@ -16,6 +16,8 @@ e) Assegurar que a informação divulgada aos profissionais de saúde animal ou 
 
 a) As informações relativas ao volume de vendas ou de prescrição do medicamento veterinário em questão;
 
-b) Os dados relativos aos estudos complementares de segurança;
+b) Os dados relativos aos estudos complementares de segurança pós-comercialização;
 
 c) As informações completas relativas à revisão da literatura técnica e científica nacional e internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

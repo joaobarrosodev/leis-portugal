@@ -19,3 +19,5 @@ d) Versão revista do RCMV, da rotulagem ou do folheto informativo, se a altera�
 5 - Os pedidos de alteração do tipo ib consideram-se tacitamente deferidos se, no prazo de 30 dias contados da validação, sem prejuízo do disposto no número seguinte, o director-geral de Veterinária não proferir acto expresso de indeferimento devidamente fundamentado.
 
 6 - Os prazos referidos nos números anteriores suspendem-se sempre que ao requerente sejam solicitadas informações adicionais ou exigida a correcção de deficiências, nomeadamente relativas ao RCMV, rotulagem ou artes finais e até que os dados referidos sejam apresentados, indeferindo-se o pedido 30 dias após a ausência de qualquer resposta às questões formuladas.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

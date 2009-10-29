@@ -18,7 +18,7 @@ f) Número de exemplares que constituem o processo;
 
 g) Comprovativo do pagamento da taxa.
 
-3 - O requerimento referido no número anterior deve ser acompanhado do formulário, em língua portuguesa, de modelo a disponibilizar pela DGV com a seguinte informação:
+3 - O requerimento referido no número anterior deve ser acompanhado do formulário, em língua portuguesa, em modelo a disponibilizar pela DGV, e da seguinte informação:
 
 a) Forma farmacêutica e composição qualitativa e quantitativa de todos os componentes, designadamente substâncias activas e excipientes do medicamento veterinário, incluindo, no caso de existir, a sua denominação comum ou, na sua falta, da menção da denominação química;
 
@@ -86,6 +86,8 @@ d) A indicação dos níveis, máximo e mínimo, de inclusão da pré-mistura me
 
 7 - A DGV pode solicitar ao requerente que submeta o projecto de artes finais e ou amostras do medicamento veterinário sob a forma de apresentação final, em quantidades suficientes para permitir verificar a legibilidade dos textos e a eventual realização de ensaios e a verificação dos métodos de controlo descritos no processo, ou exigir que os mesmos sejam realizados nos termos do artigo 19.º
 
-8 - As normas técnicas a que obedecem os ensaios analíticos, farmacotoxicológicos e clínicos dos medicamentos veterinários são aprovadas por portaria do membro do Governo responsável pela área da agricultura.
+8 - Sem prejuízo das restantes disposições do presente decreto-lei, as normas técnicas a que obedecem os ensaios analíticos, farmacotoxicológicos e clínicos dos medicamentos veterinários, encontram-se estabelecida no anexo iii do presente decreto-lei, do qual faz parte integrante.
 
 9 - As instruções relativas à apresentação dos pedidos de AIM de medicamentos veterinários, bem como das respectivas alterações e renovações ou reavaliações são definidas por despacho do director-geral de Veterinária.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

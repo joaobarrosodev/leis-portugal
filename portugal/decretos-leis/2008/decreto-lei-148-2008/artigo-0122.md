@@ -8,8 +8,10 @@
 
 a) Pessoas singulares ou colectivas que beneficiem de uma autorização ou de um registo;
 
-b) Entidades que possuam autorização de fabrico, importação, distribuição por grosso, venda a retalho, aquisição directa e importação paralela;
+b) Entidades que possuam autorização de fabrico, importação, distribuição por grosso, venda a retalho e importação paralela;
 
 c) Medicamentos veterinários autorizados e respectivos RCMV.
 
 4 - Salvo disposição em contrário, todos os prazos previstos no presente decreto-lei são fixados em dias consecutivos e contados nos termos do disposto no artigo 279.º do Código Civil.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

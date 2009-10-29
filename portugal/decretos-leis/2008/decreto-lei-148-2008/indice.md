@@ -100,6 +100,8 @@
 
 [Artigo 41.º — Matérias-primas](artigo-0041.md)
 
+[Artigo 41.º-A — Inspecções](artigo-0041-a.md)
+
 [Artigo 42.º — Suspensão e revogação](artigo-0042.md)
 
 #### Secção II — Importação e exportação
@@ -109,6 +111,8 @@
 [Artigo 44.º — Regime de importação](artigo-0044.md)
 
 [Artigo 45.º — Regime da exportação](artigo-0045.md)
+
+[Artigo 45.º-A — Intercâmbio de informações entre Estados membros](artigo-0045-a.md)
 
 #### Secção III — Direcção técnica
 
@@ -168,11 +172,15 @@
 
 [Artigo 67.º — Suspensão e revogação](artigo-0067.md)
 
-#### Secção VI — Aquisição directa
+#### Secção VI — Aquisição directa e transporte
 
-[Artigo 68.º — Autorização](artigo-0068.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106)
+
+[Artigo 68.º — Aquisição directa](artigo-0068.md)
 
 [Artigo 69.º — Requisição](artigo-0069.md)
+
+[Artigo 69.º-A — Transporte](artigo-0069-a.md)
 
 [Artigo 70.º — Obrigações do titular da autorização de aquisição directa](artigo-0070.md)
 
@@ -298,11 +306,11 @@
 
 [Artigo 111.º — Obrigações do responsável pela farmacovigilância](artigo-0111.md)
 
-[Artigo 112.º — Notificações](artigo-0112.md)
+[Artigo 112.º — Normas, orientações técnicas e notificações](artigo-0112.md)
 
 ### Capítulo XII — Regime sancionatório
 
-[Artigo 113.º — Fiscalização](artigo-0113.md)
+[Artigo 113.º — Controlo e fiscalização](artigo-0113.md)
 
 [Artigo 114.º — Contra-ordenações](artigo-0114.md)
 
@@ -344,6 +352,10 @@
 
 [Artigo 132.º — Entrada em vigor](artigo-0132.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Resumo das características do medicamento veterinário](anexo-i/anexo.md)
 
 [Anexo II — Rotulagem e folheto informativo](anexo-ii/anexo.md)
+
+[Anexo III — Ensaios analíticos, farmacotoxicológicos e clínicos dos medicamentos veterinários que não constituam medicamentos imunológicos veterinários](anexo-iii/anexo.md)

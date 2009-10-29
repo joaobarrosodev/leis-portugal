@@ -1,6 +1,6 @@
 ###### Artigo 79.º — Medicamentos utilizados por médicos veterinários de outro Estado membro
 
-Os médicos veterinários provenientes de outro Estado membro podem transportar consigo pequenas quantidades de medicamentos veterinários, exceptuando medicamentos veterinários imunológicos cuja utilização não seja autorizada em Portugal, desde que não ultrapassem as necessidades quotidianas e satisfaçam as seguintes condições:
+1 - Os médicos veterinários provenientes de outro Estado membro podem transportar consigo pequenas quantidades de medicamentos veterinários, exceptuando medicamentos veterinários imunológicos cuja utilização não seja autorizada em Portugal, desde que não ultrapassem as necessidades quotidianas e satisfaçam as seguintes condições:
 
 a) Os medicamentos veterinários transportados possuam AIM concedida pelas autoridades competentes do Estado membro em que o médico veterinário está estabelecido;
 
@@ -15,3 +15,7 @@ e) O médico veterinário não dispense ou ceda qualquer medicamento veterinári
 f) O médico veterinário proceda ao registo dos medicamentos veterinários utilizados, sem prejuízo do registo no documento de identificação de equídeos, se for caso disso, nos termos do presente decreto-lei;
 
 g) A variedade e a quantidade global dos medicamentos veterinários transportados pelo médico veterinário não excedam as normalmente exigidas pelas necessidades quotidianas de uma boa prática veterinária.
+
+2 - Ao transporte previsto no número anterior aplica-se o disposto no artigo 69.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

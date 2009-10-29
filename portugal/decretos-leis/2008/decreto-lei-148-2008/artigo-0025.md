@@ -23,3 +23,5 @@ g) No caso de alterações relacionadas com questões de segurança, uma propost
 4 - Até à decisão referida no número anterior, a DGV pode solicitar ao requerente que, em prazo fixado para o efeito, preste informações complementares, ficando suspensos os prazos de decisão até à recepção das referidas informações.
 
 5 - A decisão do director-geral de Veterinária sobre o pedido de alteração é notificada ao requerente, acompanhada, no caso de indeferimento, dos respectivos fundamentos.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

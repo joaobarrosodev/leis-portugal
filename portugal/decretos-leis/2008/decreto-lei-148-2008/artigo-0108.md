@@ -25,3 +25,7 @@ d) Suspeita de transmissão de um microrganismo infeccioso;
 e) Potenciais problemas ambientais decorrentes da utilização dos medicamentos veterinários e susceptíveis de influenciar a avaliação benefício-risco dos mesmos.
 
 3 - A DGV é a entidade responsável pela coordenação e aplicação do Sistema, nos termos previstos no presente decreto-lei.
+
+4 - A gestão dos fundos destinados às actividades de farmacovigilância, ao funcionamento das redes de comunicação e à fiscalização do mercado está sujeita ao controlo permanente da DGV, a fim de garantir a sua independência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

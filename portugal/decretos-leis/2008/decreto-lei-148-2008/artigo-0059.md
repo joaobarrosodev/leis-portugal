@@ -1,8 +1,6 @@
 ###### Artigo 59.º — Requisitos
 
-1 - O exercício da actividade de distribuição por grosso de medicamentos veterinários apenas é autorizado no caso de o requerente dispor de:
-
-a) Uma pessoa qualificada como director técnico que assegure a qualidade das actividades desenvolvidas, sem prejuízo do cumprimento de disposições específicas a determinar pelo director-geral de Veterinária;
+a) Um médico-veterinário ou um farmacêutico como director técnico que assegure a qualidade das actividades desenvolvidas, sem prejuízo do cumprimento de disposições específicas a determinar pelo director-geral de Veterinária, se for caso disso;
 
 b) Instalações devidamente licenciadas;
 
@@ -13,3 +11,5 @@ c) Instalações e equipamentos adequados e suficientes com capacidade para asse
 3 - No caso de as instalações não preencherem as condições previstas no n.º 1, a DGV pode conceder ao requerente um prazo fixado nos termos do artigo 61.º para fornecer elementos adicionais ou corrigir deficiências verificadas.
 
 4 - As normas das boas práticas de distribuição de medicamentos veterinários são aprovadas por portaria do membro do Governo responsável pela área da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

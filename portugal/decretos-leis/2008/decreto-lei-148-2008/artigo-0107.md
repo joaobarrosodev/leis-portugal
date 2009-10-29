@@ -10,10 +10,12 @@ a) Pelos destinatários de quaisquer actos ou factos praticados pela DGV, previs
 
 b) Pelas entidades cuja actividade esteja sujeita a autorização perante a DGV, em contrapartida dos serviços de manutenção dos registos e seus averbamentos;
 
-c) Pelas entidades sujeitas a controlo da DGV, em contrapartida dos serviços de controlo, incluindo, nomeadamente, as que incidem sobre os titulares de AIM ou de importação paralela, fabricantes, importadores, exportadores, distribuidores, retalhistas e aquisição directa de medicamentos veterinários;
+c) Pelas entidades sujeitas a controlo da DGV, em contrapartida dos serviços de controlo, incluindo, nomeadamente, as que incidem sobre os titulares de AIM ou de importação paralela, fabricantes, importadores, exportadores, distribuidores e retalhistas de medicamentos veterinários;
 
 d) Por quaisquer pessoas ou entidades, em contrapartida de quaisquer outros actos praticados ou serviços prestados, previstos no presente decreto-lei, pela DGV e de que aquelas sejam destinatárias.
 
 4 - As taxas a que se refere o número anterior são fixadas, liquidadas e cobradas nos termos definidos por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da agricultura, sob proposta do director-geral de Veterinária, a qual define a incidência objectiva, o montante, a periodicidade e, quando for caso disso, as isenções, totais ou parciais, de cada taxa, bem como os respectivos modos e prazos de liquidação e cobrança.
 
 5 - A cobrança coerciva das dívidas provenientes da falta de pagamento das taxas far-se-á através de processo de execução fiscal, servindo de título executivo a certidão passada para o efeito pela DGV.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29

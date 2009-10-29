@@ -16,7 +16,7 @@ f) Distribuir medicamentos veterinários exclusivamente a outras entidades legal
 
 g) Distribuir pré-misturas medicamentosas exclusivamente a outros distribuidores por grosso ou aos fabricantes de alimentos medicamentosos legalmente autorizados;
 
-h) Possuir registos sob a forma de facturas ou guias de remessa, preferencialmente informatizadas, de todas as transacções de medicamentos veterinários efectuadas, durante um período mínimo de cinco anos, que contenham, pelo menos, as seguintes informações:
+h) Possuir registos sob a forma de facturas ou guias de remessa, preferencialmente informatizadas, de todas as transacções de medicamentos veterinários efectuadas, durante um período mínimo de cinco anos, à disposição das autoridades para efeitos de controlo e fiscalização, que contenham, pelo menos, as seguintes informações:
 
 i) Data da transacção;
 
@@ -33,3 +33,7 @@ i) Cumprir com as boas práticas de distribuição;
 j) Informar previamente ou de forma imediata a DGV de qualquer alteração que deseje efectuar ou tenha sido imprevista no que se refere às informações prestadas ou aos requisitos previstos nos artigos 57.º a 59.º
 
 2 - Para os efeitos previstos na alínea e) do número anterior, os estabelecimentos de distribuição por grosso autorizados devem dispor de um plano de emergência que garanta a execução efectiva de todas as acções de retirada do mercado, ordenadas pela DGV ou realizadas em cooperação com o fabricante ou com o titular da AIM do medicamento veterinário em questão.
+
+3 - Qualquer distribuidor que não seja titular de AIM e que importe um medicamento veterinário de outro Estado membro deve notificar o titular da AIM e a autoridade nacional competente do Estado membro para o qual o medicamento veterinário será importado, da sua intenção de o importar, o que no caso de medicamentos veterinários sem uma autorização nos termos do Regulamento (CE) n.º 726/2004 é feito sem prejuízo dos procedimentos adicionais legalmente previstos nesse Estado membro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 314/2009 - Diário da República n.º 209/2009, Série I de 2009-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/314-2009-483106), em vigor a partir de 2009-10-29
