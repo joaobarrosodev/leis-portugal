@@ -9,3 +9,7 @@ b) Os documentos comprovativos da sua capacidade e dos seus poderes de represent
 2 - Todos os documentos entregues através de sítio na Internet, desde que tenham sido correctamente digitalizados, sejam integralmente apreensíveis e tenham sido enviados por quem tenha competência para a conferência de documentos electrónicos com os respectivos originais em formato de papel, têm o mesmo valor probatório dos originais.
 
 3 - Os documentos que não tenham sido enviados pelas entidades referidas no número anterior têm de ser certificados nos termos da lei.
+
+4 - A existência do pedido depende da confirmação do pagamento dos encargos devidos.
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
