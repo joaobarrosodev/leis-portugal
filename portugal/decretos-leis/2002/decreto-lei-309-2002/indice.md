@@ -18,6 +18,8 @@
 
 [Artigo 7.º — Recintos improvisados](artigo-0007.md)
 
+[Artigo 7.º-A — Recintos de diversão provisória](artigo-0007-a.md)
+
 ### Capítulo II — Instalação e funcionamento dos recintos de espectáculos e de divertimentos públicos
 
 #### Secção I — Regime geral

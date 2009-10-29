@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-12-16 | Decreto-Lei n.º 309/2002 |
 | 2009-08-15 | Decreto-Lei n.º 141/2009 |
+| 2009-10-29 | Decreto-Lei n.º 268/2009 |

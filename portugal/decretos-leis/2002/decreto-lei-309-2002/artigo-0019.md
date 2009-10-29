@@ -15,3 +15,5 @@
 7 - A licença de funcionamento do recinto é válida pelo período que for fixado pela entidade licenciadora.
 
 8 - Os bilhetes para espectáculos e divertimentos públicos a realizar em recintos improvisados licenciados para o efeito devem ser apresentados para autenticação à câmara municipal sempre que esta assim o determinar e nas condições que fixar.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 268/2009 - Diário da República n.º 189/2009, Série I de 2009-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708), em vigor a partir de 2009-10-29

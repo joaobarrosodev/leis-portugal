@@ -17,3 +17,5 @@ d) O local, a área e as características do recinto a instalar.
 4 - Na falta de algum dos elementos a que se refere o número anterior, o presidente da câmara municipal, no prazo de cinco dias, pode solicitar o seu envio, fixando o respectivo prazo para o efeito.
 
 5 - A licença de instalação e funcionamento é emitida no prazo de cinco dias contados a partir da data da recepção do requerimento ou dos elementos que vierem a ser entregues nos termos do número anterior.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 268/2009 - Diário da República n.º 189/2009, Série I de 2009-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/268-2009-490708), em vigor a partir de 2009-10-29
