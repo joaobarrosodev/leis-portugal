@@ -24,7 +24,7 @@ j) Na de alteração do contrato ou do acto constitutivo, a indicação dos arti
 
 l) Na de prorrogação, a data da deliberação;
 
-m) Na de fusão e de cisão, a modalidade, a firma e a sede das entidades participantes, as alterações ao contrato ou aos estatutos da entidade incorporante ou cindida quanto às menções previstas nas alíneas b) a e), bem como a data da deliberação que aprovou o projecto, nos casos em que, por lei, aquela deliberação não é dispensada;
+m) Na de fusão e de cisão, a modalidade, a firma, o número de identificação de pessoa colectiva e a sede das entidades participantes, as alterações ao contrato ou aos estatutos da entidade incorporante ou cindida quanto às menções previstas nas alíneas b) a e), bem como a data da deliberação que aprovou o projecto, nos casos em que, por lei, aquela deliberação não é dispensada;
 
 n) Na de transformação, a data da deliberação e as menções do contrato ou dos estatutos previstas nas alíneas b) a e);
 
@@ -61,6 +61,10 @@ ae) Na que publicita o despacho inicial no procedimento de exoneração do passi
 af) Na de exoneração do passivo restante do comerciante individual, a data do trânsito em julgado do despacho que a determina;
 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
+
+ah) Na de constituição de entidades resultantes de fusão, cisão ou cisão/fusão, a menção desta circunstância, bem como o número de identificação de pessoa colectiva das entidades fundidas ou cindidas.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 4/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/4-2009-396947), em vigor a partir de 2009-01-03
 

@@ -6,10 +6,12 @@ a) Da data do depósito;
 
 b) Do facto a registar;
 
-c) Do nome ou denominação, da residência habitual, domicílio profissional ou sede e do número de identificação fiscal do sujeito activo do facto;
+c) Do nome ou denominação, da residência habitual, domicílio fiscal ou sede, com indicação de código de postal válido, e do número de identificação fiscal do sujeito activo do facto;
 
-d) Do nome de quem requereu o depósito.
+d) Do nome, qualidade e número de cédula profissional ou documento equivalente, quando aplicável, de quem requereu o depósito, bem como a residência ou domicílio profissional, com indicação de código de postal válido.
 
 2 - As indicações previstas no número anterior são recolhidas do pedido de registo.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
 > Alterado pelo/a Artigo 21.º do/a [Portaria n.º 1416-A/2006 - Diário da República n.º 242/2006, Suplemento n.º 2, Série I de 2006-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/1416-a-2006-235919), em vigor a partir de 2006-12-20

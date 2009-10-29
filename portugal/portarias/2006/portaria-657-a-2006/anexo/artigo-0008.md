@@ -6,21 +6,27 @@ a) O número de matrícula, que corresponde ao número de identificação de pes
 
 b) A natureza jurídica da entidade;
 
-c) O nome completo e a firma, se diferente daquele, do comerciante individual, o seu número fiscal e o estabelecimento principal ou o local do exercício da actividade principal;
+c) O nome completo e a firma, se diferente daquele, do comerciante individual, o seu número fiscal e o estabelecimento principal ou o local do exercício da actividade principal, com indicação do código postal válido;
 
-d) A firma ou denominação, o número de identificação de pessoa colectiva e a sede da pessoa colectiva e do estabelecimento individual de responsabilidade limitada;
+d) A firma ou denominação, o número de identificação de pessoa colectiva e a sede da pessoa colectiva e do estabelecimento individual de responsabilidade limitada, com indicação do código postal válido, bem como o objecto, o capital e a data do encerramento do exercício, e ainda, quanto a sociedades comerciais, empresas públicas, agrupamentos complementares de empresas, agrupamentos europeus de interesse económico e cooperativas, a forma de obrigar, os titulares dos órgãos sociais e a duração dos respectivos mandatos;
 
-e) A firma da representação permanente de pessoa colectiva, bem como o número de identificação de pessoa colectiva e o local da representação;
+e) A firma da representação permanente de pessoa colectiva, bem como o número de identificação de pessoa colectiva e o local de representação, com indicação do código postal válido, o objecto, o capital afecto, quando exista, a data de encerramento de exercício e os representantes;
 
-f) O código CAE (compreendendo o CAE principal e até três CAE secundários);
+f) Os fins, a forma de obrigar, a administração ou os representantes legais e a duração dos respectivos mandatos, das pessoas colectivas de utilidade pública;
 
-g) Outros elementos identificadores da entidade sujeita a registo cuja menção no extracto da matrícula seja determinada por despacho do presidente do Instituto dos Registos e do Notariado, I. P.
+g) O código CAE (compreendendo o CAE principal e até três CAE secundários);
+
+h) A menção do seu cancelamento, quando este se verifique;
+
+i) Outros elementos identificadores da entidade sujeita a registo cuja menção no extracto da matrícula seja determinada por despacho do presidente do Instituto dos Registos e do Notariado, I. P.
 
 2 - A matrícula das representações permanentes das sociedades com sede principal e efectiva no estrangeiro deve incluir a referência a 'representação permanente', 'sucursal' ou outra equivalente, à escolha do interessado.
 
 3 - O registo de declaração de perda do direito ao uso de firma ou denominação determina a correspondente menção na matrícula.
 
 4 - As alterações ao código CAE constantes do Sistema de Informação da Classificação Portuguesa das Actividades Económicas (SICAE) são automaticamente reflectidas na matrícula.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 4/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/4-2009-396947), em vigor a partir de 2009-01-03
 

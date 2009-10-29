@@ -50,6 +50,8 @@
 
 [Artigo 13.º — Anotações](anexo/artigo-0013.md)
 
+[Artigo 13.º-A — Referência ao código postal](anexo/artigo-0013-a.md)
+
 #### Secção II — Registos por depósito
 
 [Artigo 14.º — Menções gerais do registo por depósito](anexo/artigo-0014.md)
