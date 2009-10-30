@@ -1,0 +1,7 @@
+###### Artigo 44.º — Contagem dos períodos de educação de filhos
+
+1. Para efeitos do presente artigo, entende-se por «período de educação de filhos» qualquer período que seja tomado em consideração ao abrigo da legislação sobre pensões de um Estado-Membro ou relativamente ao qual um suplemento de pensão seja concedido explicitamente pelo facto de uma pessoa ter educado um filho, independentemente do método utilizado para calcular tal período e de este ser contabilizado durante o tempo da educação do filho ou de ser retroactivamente reconhecido.
+
+2. Sempre que, ao abrigo da legislação do Estado-Membro competente nos termos do título II do regulamento de base, não sejam tomados em consideração quaisquer períodos de educação de filhos, a instituição do Estado-Membro cuja legislação nos termos do título II do regulamento de base era aplicável à pessoa em causa devido ao exercício de uma actividade por conta de outrem ou por conta própria à data em que, ao abrigo da referida legislação, o período de educação de filhos começou a ser tomado em consideração relativamente ao descendente em causa, continua a ser responsável pela contagem deste período de educação de filhos, nos termos da sua legislação, como se a educação de filhos tivesse ocorrido no seu próprio território.
+
+3. O disposto no n.º 2 não se aplica se a pessoa em causa estiver ou passar a estar sujeita à legislação de outro Estado-Membro devido ao exercício de uma actividade por conta de outrem ou por conta própria.

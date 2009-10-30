@@ -1,0 +1,7 @@
+###### Artigo 37.º — Intercâmbio de informações entre instituições e pagamento de adiantamentos em caso de recurso contra uma decisão de indeferimento
+
+1. Em caso de interposição de um recurso contra uma decisão de indeferimento tomada pela instituição de um dos Estados-Membros ao abrigo de cuja legislação a pessoa em causa exerceu uma actividade susceptível de provocar a doença profissional em questão, a referida instituição deve informar desse facto a instituição à qual foi enviada a declaração ou notificação, nos termos do procedimento previsto no n.º 2 do artigo 36.º do regulamento de aplicação e informá-la posteriormente quando for tomada a decisão definitiva.
+
+2. Se o direito às prestações tiver sido adquirido ao abrigo da legislação aplicada pela instituição à qual foi enviada a declaração ou notificação, essa instituição paga adiantamentos de montante a determinar, se for caso disso, após consulta da instituição contra cuja decisão o recurso tiver sido interposto e de modo a evitar quantias pagas em excesso. Esta última instituição reembolsa o montante dos adiantamentos pagos se, em consequência do recurso, for obrigada a conceder as prestações. O valor deste montante é descontado no montante das prestações devidas ao interessado, nos termos do procedimento previsto nos artigos 72.º e 73.º do regulamento de aplicação.
+
+3. O segundo parágrafo do n.º 5 do artigo 6.º do regulamento de aplicação é aplicável com as necessárias adaptações.

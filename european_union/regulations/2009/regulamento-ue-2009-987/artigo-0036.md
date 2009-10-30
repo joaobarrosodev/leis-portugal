@@ -1,0 +1,9 @@
+###### Artigo 36.º — Procedimento em caso de exposição ao risco de doença profissional em mais do que um Estados-Membros
+
+1. No caso previsto no artigo 38.º do regulamento de base, a declaração ou notificação da doença profissional é enviada à instituição competente em matéria de doenças profissionais do Estado-Membro ao abrigo de cuja legislação a pessoa em causa tenha exercido, em último lugar, uma actividade susceptível de provocar a referida doença.
+
+Quando a instituição à qual foi enviada a declaração ou notificação verificar que uma actividade susceptível de provocar a doença profissional em causa tiver sido exercida, em último lugar, ao abrigo da legislação de outro Estado-Membro, envia a declaração ou notificação juntamente com todos os documentos que a acompanham à instituição correspondente desse Estado-Membro.
+
+2. Quando a instituição do último Estado-Membro ao abrigo de cuja legislação a pessoa em causa exerceu uma actividade susceptível de provocar a doença profissional em questão verificar que essa pessoa ou os seus sobreviventes não preenchem as condições dessa legislação, nomeadamente por nunca ter sido exercida nesse Estado-Membro uma actividade que provocasse a doença profissional ou por este não reconhecer o carácter profissional da doença, essa instituição envia, sem demora, à instituição do Estado-Membro ao abrigo de cuja legislação a referida pessoa exerceu, em penúltimo lugar, uma actividade susceptível de provocar a doença profissional em causa, a declaração ou notificação e os documentos que a acompanham, incluindo os diagnósticos e relatórios das peritagens médicas a que tiver procedido a primeira instituição.
+
+3. Se for caso disso, as instituições devem recuar, seguindo o procedimento previsto no n.º 2, até à instituição correspondente do Estado-Membro ao abrigo de cuja legislação a pessoa em causa exerceu, em primeiro lugar, uma actividade susceptível de provocar a doença profissional em questão.

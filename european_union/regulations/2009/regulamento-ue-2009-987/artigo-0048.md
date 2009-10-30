@@ -1,0 +1,5 @@
+###### Artigo 48.º — Notificação das decisões ao requerente
+
+1. Cada instituição notifica ao requerente a decisão que tomou de acordo com a legislação aplicável. Cada decisão deve especificar as vias e os prazos de recurso aplicáveis. Logo que a instituição de contacto tenha sido notificada de todas as decisões tomadas por cada instituição, envia ao requerente e às restantes instituições um resumo dessas decisões. O modelo de resumo é estabelecido pela Comissão Administrativa. O resumo é enviado ao requerente na língua da instituição ou, a pedido do requerente, na língua da sua escolha que seja reconhecida como língua oficial das instituições da Comunidade nos termos do artigo 290.º do Tratado.
+
+2. Sempre que, ao receber o resumo, considerar que os seus direitos foram prejudicados pela interacção das decisões tomadas por mais de uma instituição, o requerente tem direito à revisão das decisões pelas instituições em questão dentro dos prazos previstos na legislação nacional pertinente. Os prazos começam a correr a contar da data de recepção do resumo. O requerente é notificado por escrito dos resultados da revisão.

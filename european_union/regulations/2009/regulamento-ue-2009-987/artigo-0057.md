@@ -1,0 +1,5 @@
+###### Artigo 57.º — Disposições para a aplicação dos artigos 61.º, 62.º, 64.º e 65.º do regulamento de base relativas a pessoas abrangidas por um regime especial aplicável aos funcionários públicos
+
+1. O disposto nos artigos 54.º e 55.º do regulamento de aplicação é aplicável, com as necessárias adaptações, às pessoas abrangidas por um regime especial de desemprego dos funcionários públicos.
+
+2. O disposto no artigo 56.º do regulamento de aplicação não é aplicável a pessoas abrangidas por um regime especial de desemprego dos funcionários públicos. O desempregado que esteja abrangido por um regime especial de desemprego dos funcionários públicos, que esteja parcial ou totalmente desempregado e que, durante o seu último emprego, tenha residido no território de um Estado-Membro que não seja o Estado competente, beneficia das prestações previstas no regime especial de desemprego em conformidade com as disposições da legislação do Estado-Membro competente, como se residisse no território desse mesmo Estado-Membro; tais prestações são concedidas pela instituição competente, por sua conta.
