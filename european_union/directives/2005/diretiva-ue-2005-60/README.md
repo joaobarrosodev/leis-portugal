@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-11-25 | Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005 |
 | 2007-12-25 | DIRECTIVA 2007/64/CE |
 | 2008-03-20 | DIRECTIVA 2008/20/CE |
+| 2009-10-30 | DIRECTIVA 2009/110/CE |
