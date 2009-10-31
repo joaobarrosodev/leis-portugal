@@ -22,7 +22,9 @@
 
 [Artigo 10.º](artigo-0010.md)
 
-## Anexo
+[Assinatura](assinatura.md)
+
+## Anexo — ESTATUTO DA ORDEM DOS TÉCNICOS OFICIAIS DE CONTAS
 
 ### Capítulo I — Disposições gerais
 
@@ -58,11 +60,19 @@
 
 [Artigo 14.º — Direitos dos membros honorários](anexo/artigo-0014.md)
 
-[Artigo 15.º — Condições de inscrição](anexo/artigo-0015.md)
+[Artigo 14.º-A — Pedido de inscrição de pessoas singulares](anexo/artigo-0014-a.md)
+
+[Artigo 15.º — Condições de inscrição das pessoas singulares](anexo/artigo-0015.md)
 
 [Artigo 16.º — Habilitações académicas](anexo/artigo-0016.md)
 
 [Artigo 17.º — Pedido de inscrição](anexo/artigo-0017.md)
+
+[Artigo 17.º-A — Sociedades profissionais de técnicos oficiais de contas](anexo/artigo-0017-a.md)
+
+[Artigo 17.º-B — Sociedades de contabilidade](anexo/artigo-0017-b.md)
+
+[Artigo 17.º-C — Responsável técnico das sociedades de contabilidade](anexo/artigo-0017-c.md)
 
 [Artigo 18.º — Lista dos técnicos oficiais de contas](anexo/artigo-0018.md)
 
@@ -82,13 +92,15 @@
 
 [Artigo 24.º — Órgãos da Câmara](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Publicação das deliberações da Ordem](anexo/artigo-0024-a.md)
+
 [Artigo 25.º — Duração e remuneração dos mandatos](anexo/artigo-0025.md)
 
 [Artigo 26.º — Extinção do mandato](anexo/artigo-0026.md)
 
 #### Secção II — Assembleia geral
 
-[Artigo 27.º — Constituição](anexo/artigo-0027.md)
+[Artigo 27.º — Constituição e representação](anexo/artigo-0027.md)
 
 [Artigo 28.º — Lista de presenças](anexo/artigo-0028.md)
 
@@ -102,9 +114,19 @@
 
 [Artigo 33.º — Deliberações](anexo/artigo-0033.md)
 
-#### Secção III — Direcção
+[Artigo 33.º-A — Competências](anexo/artigo-0033-a.md)
+
+[Artigo 33.º-B — Conselho superior](anexo/artigo-0033-b.md)
+
+[Artigo 33.º-C — Competências e funcionamento](anexo/artigo-0033-c.md)
+
+#### Secção III — Conselho directivo
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31
 
 [Artigo 34.º — Composição](anexo/artigo-0034.md)
+
+[Artigo 34.º-A — Funcionamento](anexo/artigo-0034-a.md)
 
 [Artigo 35.º — Competência](anexo/artigo-0035.md)
 
@@ -166,7 +188,7 @@
 
 [Artigo 56.º — Deveres recíprocos dos técnicos oficiais de contas](anexo/artigo-0056.md)
 
-[Artigo 57.º — Deveres para com a Câmara](anexo/artigo-0057.md)
+[Artigo 57.º — Deveres para com a Ordem](anexo/artigo-0057.md)
 
 [Artigo 58.º — Participação de crimes públicos](anexo/artigo-0058.md)
 
@@ -182,7 +204,7 @@
 
 [Artigo 63.º — Penas disciplinares](anexo/artigo-0063.md)
 
-[Artigo 64.º — Caracterização das penas](anexo/artigo-0064.md)
+[Artigo 64.º — Caracterização das penas disciplinares](anexo/artigo-0064.md)
 
 [Artigo 65.º — Pena acessória](anexo/artigo-0065.md)
 
@@ -223,3 +245,35 @@
 [Artigo 83.º — Execução das decisões](anexo/artigo-0083.md)
 
 [Artigo 84.º — Revisão](anexo/artigo-0084.md)
+
+### Capítulo viii — Sociedades profissionais de técnicos oficiais de contas
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31
+
+[Artigo 85.º — Objecto social](anexo/artigo-0085.md)
+
+[Artigo 86.º — Natureza e tipos jurídicos](anexo/artigo-0086.md)
+
+[Artigo 87.º — Sócios](anexo/artigo-0087.md)
+
+[Artigo 88.º — Projecto de pacto social](anexo/artigo-0088.md)
+
+[Artigo 89.º — Menções obrigatórias](anexo/artigo-0089.md)
+
+[Artigo 90.º — Firma](anexo/artigo-0090.md)
+
+[Artigo 91.º — Constituição e alteração](anexo/artigo-0091.md)
+
+[Artigo 92.º — Inscrição na Ordem](anexo/artigo-0092.md)
+
+[Artigo 93.º — Registo e publicidade](anexo/artigo-0093.md)
+
+[Artigo 94.º — Morte de um sócio ou perda da qualidade de técnico oficial de contas](anexo/artigo-0094.md)
+
+[Artigo 96.º — Responsabilidade disciplinar das sociedades profissionais de técnicos oficiais de contas](anexo/artigo-0096.md)
+
+[Artigo 95.º — Impossibilidade temporária ou suspensão da inscrição](anexo/artigo-0095.md)
+
+[Artigo 97.º — Responsabilidade civil das sociedades profissionais de técnicos oficiais de contas](anexo/artigo-0097.md)
+
+[Artigo 98.º — Direito supletivo aplicável](anexo/artigo-0098.md)
