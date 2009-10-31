@@ -2,12 +2,14 @@
 
 1 - Os técnicos oficiais de contas podem exercer a sua actividade:
 
-a) Por conta própria, como profissionais independentes ou empresários em nome individual;
+a) Por conta própria, como profissionais independentes ou como empresários em nome individual;
 
-b) Como sócios, administradores ou gerentes de uma sociedade de profissionais;
+b) Como sócios, administradores ou gerentes de uma sociedade profissional de técnicos oficiais de contas ou de uma sociedade de contabilidade;
 
 c) Como funcionários públicos, desde que exerçam a profissão de técnico oficial de contas na Administração Pública ou contratados pela administração central, regional ou local;
 
-d) No âmbito da prestação de um contrato de trabalho individual celebrado com outro técnico oficial de contas, outros profissionais, uma pessoa colectiva ou um empresário em nome individual.
+d) No âmbito de um contrato individual de trabalho celebrado com outro técnico oficial de contas, com uma sociedade de profissionais, com outra pessoa colectiva ou com um empresário em nome individual.
 
-2 - Os técnicos oficiais de contas que exerçam as respectivas funções em empresas de prestação de serviços ou em sociedades de profissionais devem assumir, pessoal e directamente, as correspondentes responsabilidades.
+2 - Com excepção das situações referidas no n.º 6 do artigo 8.º e da prestação de serviços no âmbito de sociedades de contabilidade, os técnicos oficiais de contas celebram, obrigatoriamente, por escrito, com as entidades referidas na alínea a) do n.º 1 do artigo 6.º, o contrato de prestação de serviços referido no n.º 5 do artigo 52.º, devendo assumir, nesse documento, pessoal e directamente, a responsabilidade pela contabilidade a seu cargo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

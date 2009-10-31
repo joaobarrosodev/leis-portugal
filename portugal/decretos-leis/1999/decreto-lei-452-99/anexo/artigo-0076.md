@@ -9,3 +9,7 @@ b) O arguido tenha sido pronunciado por crime cometido no exercício da profiss�
 2 - A suspensão preventiva não pode exceder 90 dias e deve ser descontada na pena de suspensão.
 
 3 - O julgamento dos processos disciplinares em que o arguido se encontra suspenso preventivamente prefere a todos os demais.
+
+4 - A suspensão preventiva é comunicada, pelo conselho directivo da Ordem, à Direcção-Geral dos Impostos e à entidade a quem o técnico oficial de contas em causa preste serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

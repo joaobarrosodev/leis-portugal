@@ -2,7 +2,7 @@
 
 1 - São circunstâncias agravantes especiais da infracção disciplinar:
 
-a) A vontade deliberada de, pela conduta seguida, produzir resultados prejudiciais ao prestígio da Câmara ou aos interesses gerais específicos da profissão;
+a) A vontade deliberada de, pela conduta seguida, produzir resultados prejudiciais ao prestígio da Ordem ou aos interesses gerais específicos da profissão;
 
 b) A premeditação;
 
@@ -19,3 +19,5 @@ f) A acumulação de infracções.
 3 - A reincidência dá-se quando a infracção é cometida antes de decorrido um ano sobre o dia em que tiver findado o cumprimento da pena imposta por virtude de infracção anterior.
 
 4 - A acumulação dá-se quando duas ou mais infracções são cometidas na mesma ocasião ou quando uma é cometida antes de ter sido punida a anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

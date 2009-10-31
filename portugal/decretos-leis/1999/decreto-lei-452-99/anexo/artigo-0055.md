@@ -8,4 +8,8 @@ b) Acompanhar, quando para tal forem solicitados, o exame aos registos e documen
 
 c) Abster-se da prática de quaisquer actos que, directa ou indirectamente, conduzam a ocultação, destruição, inutilização, falsificação ou viciação dos documentos e das declarações fiscais a seu cargo.
 
+d) Assegurar, nos casos em que a lei o preveja, o envio por via electrónica das declarações fiscais dos seus clientes ou entidades patronais.
+
 2 - A violação dos deveres referidos no número anterior é, além da responsabilidade disciplinar a que haja lugar, punível de acordo com as normas do Regime Jurídico das Infracções Fiscais não Aduaneiras, aprovado pelo Decreto-Lei n.º 20-A/90, de 15 de Janeiro, ou de um regime que o venha a substituir.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

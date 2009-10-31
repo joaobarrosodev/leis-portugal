@@ -1,20 +1,20 @@
 ###### Artigo 3.º — Atribuições
 
-1 - São atribuições da Câmara:
+1 - São atribuições da Ordem:
 
-a) Admitir a inscrição dos técnicos oficiais de contas, bem como conceder a respectiva cédula profissional;
+a) Atribuir o título profissional de técnico oficial de contas, bem como conceder a respectiva cédula profissional;
 
-b) Defender a dignidade e prestígio da profissão, promover o respeito pelos princípios éticos e deontológicos e defender os interesses, direitos e prerrogativas dos seus membros;
+b) Defender a dignidade e o prestígio da profissão, zelar pelo respeito dos princípios éticos e deontológicos e defender os interesses, direitos e prerrogativas dos seus membros;
 
-c) Promover e contribuir para o aperfeiçoamento e a formação profissional dos seus membros, designadamente através da organização de cursos e colóquios;
+c) Promover e contribuir para o aperfeiçoamento e formação profissional dos seus membros, designadamente através da organização de acções e programas de formação profissional, cursos e colóquios;
 
-d) Definir normas e esquemas técnicos de actuação profissional, tendo em consideração as orientações emanadas da Comissão de Normalização Contabilística e de outros organismos internacionais;
+d) Definir normas e regulamentos técnicos de actuação profissional, tendo em consideração as normas emanadas da Comissão de Normalização Contabilística e de outros organismos com competências na matéria;
 
 e) Representar os técnicos oficiais de contas perante quaisquer entidades públicas ou privadas;
 
 f) Organizar e manter actualizado o cadastro dos técnicos oficias de contas;
 
-g) Certificar, sempre que lhe for solicitado, que os técnicos oficiais de contas se encontram no pleno exercício da sua capacidade funcional nos termos deste Estatuto;
+g) Certificar, sempre que lhe seja solicitado, que os técnicos oficiais de contas se encontram no pleno exercício das suas funções, nos termos do presente Estatuto;
 
 h) Organizar e regulamentar os estágios profissionais;
 
@@ -32,10 +32,22 @@ o) Estabelecer princípios e normas de ética e deontologia profissional;
 
 p) Definir, para efeitos do disposto no n.º 1 do artigo 6.º, após prévia consulta à Direcção-Geral dos Impostos, os meios de prova da qualidade de técnico oficial de contas;
 
-q) Exercer as demais funções que lhe são atribuídas pelo presente diploma e outras disposições legais.
+q) Promover e apoiar a criação de sistemas complementares de segurança social para os técnicos oficiais de contas;
 
-2 - A Câmara pode intervir, como assistente, nos processos judiciais em que seja parte um dos seus membros e em que estejam em causa questões relacionadas com o exercício da profissão.
+r) Implementar, organizar e executar sistemas de verificação da qualidade dos serviços prestados por técnicos oficiais de contas;
 
-3 - A Câmara pode filiar-se em organismos internacionais da área da sua especialidade e fazer-se representar ou participar em congressos, reuniões e outras manifestações de carácter técnico ou científico.
+s) Conceber, organizar e executar, para os seus membros, sistemas de formação obrigatória;
 
-4 - A Câmara pode, no e para o exercício das suas atribuições, solicitar a colaboração que se revelar adequada à Direcção-Geral dos Impostos.
+t) Criar colégios de especialidade, organizar o seu funcionamento e regulamentar o acesso aos mesmos pelos membros da Ordem;
+
+u) Exercer as demais funções que resultem do presente Estatuto ou de outras disposições legais.
+
+2 - A Ordem pode intervir, como assistente, nos processos judiciais em que seja parte um dos seus membros e em que estejam em causa questões relacionadas com o exercício da profissão.
+
+3 - A Ordem tem direito a adoptar e a usar símbolo, estandarte e selo próprios, conforme modelo aprovado pelo conselho directivo.
+
+4 - A Ordem pode filiar-se em organismos da área da sua especialidade e fazer-se representar ou participar em congressos, reuniões e outras manifestações de carácter técnico ou científico.
+
+5 - A Ordem pode, no e para o exercício das suas atribuições, solicitar a colaboração que se revelar adequada a entidades públicas, nomeadamente à Direcção-Geral dos Impostos, bem como a entidades privadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

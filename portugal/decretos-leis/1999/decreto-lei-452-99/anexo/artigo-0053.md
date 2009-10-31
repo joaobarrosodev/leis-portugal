@@ -7,3 +7,7 @@
 a) O uso de tabuletas afixadas no exterior dos escritórios e a utilização de cartões-de-visita, de cartas, relatórios ou outros documentos emitidos, desde que com simples menção do nome do técnico ou da empresa, endereço do escritório, horário de expediente e números de telefone ou qualquer outro meio de telecomunicação;
 
 b) As descrições a enviar a clientes, em caso de consulta destes, que incluam o currículo académico e profissional dos técnicos oficiais de contas e dos seus colaboradores, tipos de serviços que poderão prestar, lista dos clientes e locais onde estão representados.
+
+3 - O disposto no presente artigo aplica-se também às sociedades profissionais de técnicos oficiais de contas e às sociedades de contabilidade sempre que a matéria da publicidade verse sobre assuntos relacionados com as competências dos técnicos oficiais de contas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31

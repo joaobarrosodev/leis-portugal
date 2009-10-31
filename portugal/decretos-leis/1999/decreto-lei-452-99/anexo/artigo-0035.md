@@ -1,43 +1,45 @@
 ###### Artigo 35.º — Competência
 
-1 - Compete à direcção:
+1 - Compete ao conselho directivo:
 
-a) Representar a Câmara, através do seu presidente, em juízo e fora dele;
+a) Elaborar, até 30 de Novembro de cada ano, o plano de actividades e o orçamento para o ano civil seguinte;
 
-b) Superintender nos serviços da Câmara;
+b) Arrecadar as receitas e autorizar as despesas da Ordem, nos termos do orçamento aprovado em assembleia geral;
 
-c) Elaborar, até 30 de Novembro de cada ano, o plano de actividades e o orçamento para o ano civil seguinte;
+c) Apresentar anualmente à assembleia geral o relatório e contas respeitantes ao ano civil anterior;
 
-d) Arrecadar as receitas e autorizar as despesas da Câmara, nos termos do orçamento aprovado em assembleia geral;
+d) Aprovar a estrutura organizativa da Ordem;
 
-e) Apresentar mensalmente ao conselho fiscal os balancetes sintéticos e analíticos do Razão;
+e) Deliberar sobre a criação de comissões permanentes ou eventuais;
 
-f) Apresentar anualmente à assembleia geral o relatório e as contas respeitantes ao ano civil anterior;
+f) Executar as decisões em matéria disciplinar;
 
-g) Apreciar os recursos para ela interpostos nos termos do presente Estatuto;
+g) Deliberar sobre a lista dos membros inscritos na Ordem e respectivas alterações, a publicar nos termos do artigo 18.º;
 
-h) Suspender a inscrição dos técnicos oficiais de contas nos termos do disposto no n.º 4 do artigo 66.º do presente Estatuto, dando conhecimento da decisão à comissão de inscrição;
+h) Participar às entidades competentes as penas de suspensão e de expulsão aplicadas aos membros da Ordem;
 
-i) Executar as decisões em matéria disciplinar;
+i) Deliberar sobre os regulamentos de exame e de estágio profissional referidos no artigo 15.º;
 
-j) Dar o seu laudo acerca de honorários, quando solicitado pelas entidades públicas ou judiciais;
+j) Elaborar o regulamento de funcionamento das secções regionais;
 
-l) Participar às entidades competentes as penas de suspensão e de expulsão impostas aos membros da Câmara;
+l) Deliberar sobre a instituição e regulamentação de mecanismos de controlo de qualidade dos serviços prestados pelos membros da Ordem;
 
-m) Deliberar sobre os regulamentos do exame e estágio profissionais previstos nas alínea f) do n.º 1 e no n.º 2 do artigo 15.º;
+m) Deliberar sobre os critérios de reconhecimentos dos cursos que dão acesso à inscrição, previstos no n.º 1 do artigo 16.º;
 
-n) Elaborar o regulamento do funcionamento das secções regionais;
+n) Proceder ao reconhecimento e à divulgação da estrutura dos cursos, para os efeitos do previsto no artigo 16.º;
 
-o) Deliberar sobre a instituição e regulamentação de mecanismos de controlo de qualidade, apoiados basicamente num sistema de formação permanente obrigatória, a elaborar pelo conselho técnico;
+o) Dar o seu laudo indicativo acerca de honorários, quando solicitado por entidades públicas, ou, existindo diferendo, pelas partes intervenientes;
 
-p) Deliberar sobre os critérios de reconhecimento dos cursos que dão acesso à inscrição prevista no n.º 1 do artigo 16.º;
+p) Elaborar e aprovar o regulamento de taxas e emolumentos;
 
-q) Proceder ao reconhecimento e à divulgação dos cursos que forem reconhecidos, para os efeitos do n.º 1 do artigo 16.º, sob proposta da comissão de inscrição;
+q) Propor à assembleia geral a alteração do valor das quotas;
 
-r) Fixar, ouvidos os presidentes dos restantes órgãos, a forma e quantitativos de remuneração dos órgãos da Câmara;
+r) Fixar, ouvidos os presidentes dos restantes órgãos, a remuneração dos órgãos da Ordem;
 
-s) Sempre que a natureza dos assuntos e a sua especificidade o aconselhem, podem as competências previstas na alínea a) do presente número, para assuntos específicos, serem delegadas no presidente de qualquer órgão, mediante deliberação da direcção;
+s) Deliberar sobre a instituição e regulamentação de sistemas de formação profissional;
 
-t) Praticar todos os demais actos conducentes à realização dos fins da Câmara e tomar deliberações em todas as matérias que não sejam da competência exclusiva de outros órgãos.
+t) Praticar todos os demais actos conducentes à realização dos fins da Ordem e tomar deliberações em todas as matérias que não sejam da competência exclusiva e específica de outros órgãos;
 
-2 - Compete ainda à direcção, a título supletivo, a execução das funções atribuídas aos órgãos administrativos e consultivos, apenas nos casos em que as mesmas não sejam efectivamente exercidas por aqueles órgãos.
+u) Representar a Ordem, através do vice-presidente, em juízo ou fora dele, no caso de impedimento do bastonário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 310/2009 - Diário da República n.º 207/2009, Série I de 2009-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/310-2009-483145), em vigor a partir de 2009-10-31
