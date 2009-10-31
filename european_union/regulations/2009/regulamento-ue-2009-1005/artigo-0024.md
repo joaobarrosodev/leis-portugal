@@ -1,0 +1,9 @@
+###### Artigo 24.º — Novas substâncias
+
+1. A produção, a importação, a colocação no mercado, a utilização e a exportação das novas substâncias enumeradas na parte A do anexo II são proibidas. Esta proibição não se aplica a novas substâncias utilizadas como matéria-prima ou para utilizações laboratoriais ou analíticas, a importações para trânsito através do território aduaneiro da Comunidade, a importações em regime de armazenamento temporário, entreposto aduaneiro ou zona franca referidos no Regulamento (CE) n.º 450/2008, a não ser que essas importações tenham sido afectadas a outro destino aduaneiro na acepção do mesmo regulamento, ou a exportações subsequentes a importações isentas.
+
+2. A Comissão deve, se for caso disso, incluir na parte A do anexo II substâncias incluídas na parte B do mesmo anexo que se destinem a ser exportadas, importadas, produzidas ou colocadas no mercado em quantidades consideráveis e que não sejam regulamentadas, mas que o Comité de Avaliação Científica previsto no Protocolo considere como tendo um significativo potencial de empobrecimento da camada de ozono, e determinar eventuais isenções ao disposto no n.º 1.
+
+Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º
+
+3. Em função dos dados científicos relevantes, a Comissão deve, se for caso disso, incluir na parte B do anexo II quaisquer substâncias que não sejam substâncias regulamentadas mas que sejam consideradas pelo Comité de Avaliação Científica previsto no Protocolo ou por outra autoridade reconhecida de estatuto equivalente como tendo um potencial significativo de empobrecimento da camada de ozono. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º

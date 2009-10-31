@@ -1,0 +1,3 @@
+###### Artigo 9.º — Colocação no mercado de substâncias regulamentadas para destruição ou valorização e de produtos e equipamentos que contenham substâncias regulamentadas ou delas dependem para destruição
+
+Não obstante o disposto nos artigos 5.º e 6.º, as substâncias regulamentadas e os produtos e equipamentos que contenham substâncias controladas ou delas dependam podem ser colocados no mercado para destruição na Comunidade de acordo com os requisitos em matéria de destruição referidos no n.º 1 do artigo 22.º. As substâncias regulamentadas podem igualmente ser colocadas no mercado na Comunidade para valorização.
