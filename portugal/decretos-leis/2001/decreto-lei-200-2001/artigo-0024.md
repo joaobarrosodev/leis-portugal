@@ -17,3 +17,5 @@ e) Elaborar, no respectivo âmbito, as informações anuais do pessoal que lhe e
 3 - A PDIC compreende três equipas de investigação e a SDIC duas, compreendendo esta ainda a Secção de Apoio Geral (SAG).
 
 4 - O director pode cometer à PDIC a investigação de crimes estritamente militares cometidos no estrangeiro ou cuja gravidade e circunstâncias da sua prática o justifiquem, podendo ser-lhe agregadas, sempre que necessário, outras equipas de investigação.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 300/2009 - Diário da República n.º 202/2009, Série I de 2009-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2009-482846), em vigor a partir de 2009-11-01

@@ -50,6 +50,8 @@
 
 ### Capítulo II — Organização
 
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 300/2009 - Diário da República n.º 202/2009, Série I de 2009-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2009-482846), em vigor a partir de 2009-11-01
+
 [Artigo 18.º — Estrutura](artigo-0018.md)
 
 [Artigo 19.º — Director](artigo-0019.md)
@@ -73,6 +75,8 @@
 [Artigo 28.º — Núcleo de Informática](artigo-0028.md)
 
 ### Capítulo III — Pessoal
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 300/2009 - Diário da República n.º 202/2009, Série I de 2009-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2009-482846), em vigor a partir de 2009-11-01
 
 [Artigo 29.º — Quadro de pessoal](artigo-0029.md)
 

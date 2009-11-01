@@ -31,3 +31,5 @@ n) Executar as tarefas que superiormente forem determinadas pelo director da Pol
 2 - A DSAF compreende a Secção de Pessoal (SP).
 
 3 - Adstrita à DSAF funciona a Tesouraria.
+
+> Revogado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 300/2009 - Diário da República n.º 202/2009, Série I de 2009-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-2009-482846), em vigor a partir de 2009-11-01
