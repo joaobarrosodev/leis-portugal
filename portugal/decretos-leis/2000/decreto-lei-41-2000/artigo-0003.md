@@ -15,3 +15,5 @@ e) A indicação dos procedimentos de reclamação e de recurso de que o cliente
 f) A indicação da taxa de câmbio de referência utilizada.
 
 2 - A instituição deve, relativamente a cada transferência, comprometer-se quanto ao prazo para a respectiva execução e quanto às comissões e despesas a ela inerentes, com excepção das relacionadas com a taxa de câmbio a aplicar efectivamente, que varia em função do mercado.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01

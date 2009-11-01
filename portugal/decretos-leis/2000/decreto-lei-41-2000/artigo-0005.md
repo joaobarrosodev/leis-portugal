@@ -10,4 +10,6 @@
 
 5 - É proibido o débito de juros, ou de qualquer despesa correspondente, pela movimentação a débito dos fundos disponibilizados nos termos dos artigos anteriores.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 18/2007 - Diário da República n.º 15/2007, Série I de 2007-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2007-522624), em vigor a partir de 2007-03-15

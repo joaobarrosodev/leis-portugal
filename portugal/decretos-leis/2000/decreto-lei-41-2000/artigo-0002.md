@@ -17,3 +17,5 @@ f) Instituição intermediária: uma instituição que não seja a do ordenante 
 g) Taxa legal de juro: a fixada de acordo com o artigo 559.º do Código Civil;
 
 h) Dia útil: período do dia em que a instituição se encontra aberta ao público em horário normal de funcionamento.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01

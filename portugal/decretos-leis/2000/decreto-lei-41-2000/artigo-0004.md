@@ -15,3 +15,5 @@ e) A taxa de câmbio aplicada;
 f) As despesas pagas pelo beneficiário.
 
 2 - No caso da alínea e), apenas a instituição que aplica a taxa de câmbio é obrigada a informar, impendendo, no caso da alínea f), a obrigação sobre a instituição do beneficiário.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01

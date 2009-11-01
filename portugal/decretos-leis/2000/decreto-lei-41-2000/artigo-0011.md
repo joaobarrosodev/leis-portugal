@@ -13,3 +13,5 @@ b) O montante das despesas pagas pelo ordenante, relativas à transferência.
 4 - Quando a transferência não for efectuada devido a erro ou omissão nas instruções dadas pelo ordenante à sua instituição, ou devido à não execução da ordem de transferência por uma instituição intermediária expressamente escolhida pelo ordenante, a instituição do ordenante deve esforçar-se, na medida do possível, por reembolsar o montante da transferência.
 
 5 - Na situação prevista no número anterior, a instituição do ordenante, caso recupere o montante da transferência, é obrigada a creditá-lo ao ordenante, não sendo obrigada a reembolsar as despesas efectuadas e os juros vencidos, podendo deduzir as despesas provocadas pela recuperação, na medida em que sejam especificadas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
