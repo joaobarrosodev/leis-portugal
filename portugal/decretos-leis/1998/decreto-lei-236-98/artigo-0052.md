@@ -27,3 +27,5 @@ d2) Os valores dos parâmetros nas amostras de água colhidas consecutivamente, 
 7 - A DRA deverá realizar análises suplementares sempre que se revelar a existência ou a probabilidade de descargas de substâncias susceptíveis de diminuir a qualidade da água balnear ou quando exista qualquer outra razão que faça suspeitar de uma diminuição da sua qualidade.
 
 8 - Os desvios relativamente aos valores especificados no anexo XV não são tomados em consideração na dedução das percentagens previstas no n.º 1, quando sejam consequência de inundações, catástrofes naturais ou de condições meteorológicas excepcionais devidamente certificadas pelo SNPC e pelo IM, respectivamente.
+
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 135/2009 - Diário da República n.º 107/2009, Série I de 2009-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253), em vigor a partir de 2009-11-01

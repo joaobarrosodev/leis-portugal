@@ -120,6 +120,8 @@
 
 ### Capítulo IV — Águas balneares
 
+> Revogado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 135/2009 - Diário da República n.º 107/2009, Série I de 2009-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2009-494253), em vigor a partir de 2009-11-01
+
 [Artigo 49.º — Objectivo e âmbito](artigo-0049.md)
 
 [Artigo 50.º — Normas de qualidade](artigo-0050.md)
