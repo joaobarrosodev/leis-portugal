@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Norma revogatória](artigo-0013.md)
 
-[Artigo 13.º-A — Época balnear de 2006](artigo-0013-a.md)
+[Artigo 13.º-A — Época balnear de 2007](artigo-0013-a.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
