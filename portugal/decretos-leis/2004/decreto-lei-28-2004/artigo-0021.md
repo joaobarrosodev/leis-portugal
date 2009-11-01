@@ -8,7 +8,15 @@
 
 4 - Nas situações em que o certificado de incapacidade temporária não seja remetido às instituições gestoras no prazo previsto no n.º 1 do artigo 34.º, o subsídio de doença é devido a partir da data em que seja remetido aquele certificado, sem prejuízo da aplicação dos períodos de espera previstos neste artigo.
 
-5 - Não existe período de espera nas situações de internamento hospitalar, de incapacidade decorrente de tuberculose, bem como nos casos em que a incapacidade tenha início no decurso do período de atribuição do subsídio de maternidade e ultrapasse o termo desse período.
+5 - Não existe período de espera nas situações de incapacidade temporária para o trabalho decorrentes de:
+
+a) Internamento hospitalar ou de cirurgia de ambulatório, verificados em estabelecimentos hospitalares do Serviço Nacional de Saúde ou particulares com autorização legal de funcionamento pelo Ministério da Saúde;
+
+b) Tuberculose;
+
+c) Doença com início no decurso do período de atribuição do subsídio parental que ultrapasse o termo deste período.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 302/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/302-2009-483168), em vigor a partir de 2009-11-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 146/2005 - Diário da República n.º 164/2005, Série I-A de 2005-08-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/146-2005-245281), em vigor a partir de 2005-09-01
 
