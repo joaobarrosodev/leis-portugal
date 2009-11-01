@@ -60,9 +60,9 @@ i) Qualquer pessoa singular, que seja notoriamente conhecida como proprietária 
 
 ii) Qualquer pessoa singular que seja proprietária do capital social ou dos direitos de voto de uma pessoa colectiva ou do património de um centro de interesses colectivos sem personalidade jurídica, que seja notoriamente conhecido como tendo como único beneficiário efectivo o titular do alto cargo de natureza política ou pública;
 
-7) «Banco de fachada» a instituição de crédito constituída em Estado ou jurisdição, no qual aquela não tenha uma presença física que envolva administração e gestão e que não se encontra integrada num grupo financeiro regulamentado;
+7) «Banco de fachada» a instituição de crédito constituída em Estado ou jurisdição, no qual aquela não tenha uma presença física que envolva administração e gestão e que não se encontre integrada num grupo financeiro regulamentado;
 
-8) «País terceiro equivalente» o que constar de portaria do membro do Governo responsável pela área das finanças, como tendo regimes equivalentes ao nacional em matéria de prevenção do branqueamento e do financiamento do terrorismo e de supervisão desses deveres, e, em matéria de requisitos de informação aplicáveis às sociedades cotadas em mercado regulamentado, o que constar de lista aprovada pela Comissão do Mercado de Valores Mobiliários (CMVM);
+8) «País terceiro equivalente» o que constar de portaria do membro do Governo responsável pela área das finanças, como tendo regime equivalente ao nacional em matéria de prevenção do branqueamento e do financiamento do terrorismo e de supervisão desses deveres, e, em matéria de requisitos de informação aplicáveis às sociedades cotadas em mercado regulamentado, o que constar de lista aprovada pela Comissão do Mercado de Valores Mobiliários (CMVM);
 
 9) «Prestadores de serviços a sociedades, a outras pessoas colectivas e centros de interesses colectivos sem personalidade jurídica», qualquer pessoa que, a título profissional, presta a terceiros os seguintes serviços:
 
@@ -71,3 +71,5 @@ a) Constituição de sociedades, outras pessoas colectivas ou centros de interes
 b) Desempenho de funções de administrador, secretário ou sócio de uma sociedade ou de outra pessoa colectiva ou de posição similar num centro de interesses colectivos sem personalidade jurídica;
 
 10) «Unidade de Informação Financeira», a unidade central nacional com competência para receber, analisar e difundir a informação suspeita de branqueamento ou de financiamento do terrorismo, instituída pelo Decreto-Lei n.º 304/2002, de 13 de Dezembro.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 41/2008 - Diário da República n.º 149/2008, Série I de 2008-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/41-2008-454533), produz efeitos a partir de 2008-06-10

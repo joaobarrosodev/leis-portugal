@@ -161,3 +161,5 @@
 [Artigo 64.º — Informações à Comissão Europeia e aos Estados membros](artigo-0064.md)
 
 [Artigo 65.º — Norma revogatória](artigo-0065.md)
+
+[Assinatura](assinatura.md)
