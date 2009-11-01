@@ -362,7 +362,9 @@
 
 [Artigo 117.º — Sociedades gestoras de participações sociais](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117.md)
 
-[Artigo 117.º-A — Sociedades relevantes para sistemas de pagamentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
+[Artigo 117.º-A — Instituições de pagamento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-a.md)
+
+[Artigo 117.º-B — Sociedades relevantes para sistemas de pagamentos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0117-b.md)
 
 [Artigo 118.º — Gestão sã e prudente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0118.md)
 

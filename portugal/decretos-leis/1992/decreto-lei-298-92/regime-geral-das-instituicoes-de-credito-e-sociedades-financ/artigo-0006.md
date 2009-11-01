@@ -10,7 +10,7 @@ c) As sociedades mediadoras dos mercados monetário ou de câmbios;
 
 d) As sociedades gestoras de fundos de investimento;
 
-e) As sociedades emitentes ou gestoras de cartões de crédito;
+e) [Revogada.]
 
 f) As sociedades gestoras de patrimónios;
 
@@ -29,6 +29,8 @@ l) Outras empresas que sejam como tal qualificadas pela lei.
 3 - Para os efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros e as sociedades gestoras de fundos de pensões.
 
 4 - Rege-se por legislação especial a actividade das casas de penhores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 
 > Alterado pelo/a Artigo 51.º do/a [Decreto-Lei n.º 319/2002 - Diário da República n.º 300/2002, Série I-A de 2002-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-2002-391198), em vigor a partir de 2003-01-02
 

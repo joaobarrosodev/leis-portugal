@@ -6,9 +6,9 @@ a) Recepção de depósitos ou outros fundos reembolsáveis;
 
 b) Operações de crédito, incluindo concessão de garantias e outros compromissos, locação financeira e factoring;
 
-c) Operações de pagamento;
+c) Serviços de pagamento, tal como definidos no artigo 4.º do regime jurídico que regula o acesso à actividade das instituições de pagamento e a prestação de serviços de pagamento;
 
-d) Emissão e gestão de meios de pagamento, tais como cartões de crédito, cheques de viagem e cartas de crédito;
+d) Emissão e gestão de outros meios de pagamento, não abrangidos pela alínea anterior, tais como cheques em suporte de papel, cheques de viagem em suporte de papel e cartas de crédito;
 
 e) Transacções, por conta própria ou da clientela, sobre instrumentos do mercado monetário e cambial, instrumentos financeiros a prazo, opções e operações sobre divisas, taxas de juro, mercadorias e valores mobiliários;
 
@@ -41,6 +41,8 @@ s) Outras operações análogas e que a lei lhes não proíba.
 2 - As restantes instituições de crédito só podem efectuar as operações permitidas pelas normas legais e regulamentares que regem a sua actividade.
 
 > Nota: [Artigo 6.º, Decreto-Lei n.º 232/96 - Diário da República n.º 281/1996, Série I-A de 1996-12-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/232-1996-186546) A aquisição da qualidade de membro de um mercado regulamentado continua a ser regulada por lei especial.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
