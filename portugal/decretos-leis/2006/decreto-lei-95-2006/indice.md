@@ -113,3 +113,5 @@
 [Artigo 43.º — Aplicação no tempo](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
