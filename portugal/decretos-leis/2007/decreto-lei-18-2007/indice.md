@@ -23,3 +23,5 @@
 [Artigo 10.º — Avaliação da execução do diploma](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)

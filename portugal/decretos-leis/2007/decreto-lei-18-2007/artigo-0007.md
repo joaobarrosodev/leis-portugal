@@ -15,3 +15,5 @@
 4 - Em ambos os casos, a instituição do beneficiário deve creditar na conta deste e disponibilizar o respectivo saldo credor no mesmo dia em que, nos termos do n.º 2, a quantia é creditada na conta da instituição ou, tratando-se de transferências transfronteiras, no dia útil seguinte, sendo nos dois casos atribuída a data valor do momento do crédito.
 
 5 - É proibido o débito de juros, ou de qualquer despesa correspondente, pela movimentação a débito dos fundos disponibilizados nos termos dos artigos anteriores.»
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
