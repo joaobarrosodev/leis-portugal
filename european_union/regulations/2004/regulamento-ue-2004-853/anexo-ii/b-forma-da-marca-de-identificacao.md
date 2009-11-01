@@ -6,4 +6,4 @@
 
 7. A marca deve indicar o número de aprovação do estabelecimento. Se um estabelecimento produzir tanto alimentos aos quais se aplique o presente regulamento, como alimentos aos quais o mesmo não seja aplicável, o operador da empresa do sector alimentar poderá aplicar a mesma marca de identificação a ambos os tipos de alimentos.
 
-8. Quando aplicada num estabelecimento situado na Comunidade, a marca deve ser de forma oval e incluir a abreviatura CE, EC, EF, EG, EK, EY, ES, EÜ, EK, [**►M4**](http://publications.europa.eu/resource/celex/32006R1791) EO,**◄** EB ou WE.
+8. Quando aplicada num estabelecimento situado na Comunidade, a marca deve ser de forma oval e incluir a abreviatura CE, EB, EC, EF, EG, EK, EO, EY, ES, EÜ, EK ou WE.

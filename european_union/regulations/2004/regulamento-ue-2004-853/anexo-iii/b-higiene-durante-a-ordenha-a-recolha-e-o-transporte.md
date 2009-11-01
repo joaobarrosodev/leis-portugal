@@ -10,7 +10,7 @@ c) O leite e o colostro de animais que apresentem sinais clínicos de doença do
 
 d) Sejam identificados os animais submetidos a tratamento médico susceptíveis de provocar a transferência de resíduos para o leite e para o colostro, e que o leite e o colostro obtidos desses animais antes do final do intervalo de segurança prescrito não sejam utilizados para consumo humano;
 
-e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^29^](http://publications.europa.eu/resource/cellar/5da9e7c6-80c2-4359-b341-5f5757bc32ed.0018.03/DOC_1#E0029)); e
+e) Os líquidos ou aerossóis para as tetas só sejam utilizados após autorização ou registo em conformidade com os procedimentos estabelecidos na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^29^](http://publications.europa.eu/resource/cellar/44a8c2cc-fbab-4a37-89a0-8525bb0892dd.0018.03/DOC_1#E0029)); e
 
 f) O colostro seja ordenhado separadamente e não seja misturado com o leite cru.
 
