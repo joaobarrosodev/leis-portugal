@@ -1,8 +1,8 @@
-###### Artigo 3.º — Procedimento relativo a instituições de crédito ou sociedades financeiras
+###### Artigo 3.º — Procedimento relativo a instituições de crédito, sociedades financeiras e instituições de pagamento
 
-1 - Após o despacho previsto no artigo anterior, a autoridade judiciária ou, por sua delegação, o órgão de polícia criminal com competência para a investigação, solicitam às instituições de crédito ou sociedades financeiras as informações e os documentos de suporte, ou sua cópia, que sejam relevantes.
+1 - Após o despacho previsto no artigo anterior, a autoridade judiciária ou, por sua delegação, o órgão de polícia criminal com competência para a investigação, solicitam às instituições de crédito, às sociedades financeiras ou às instituições de pagamento as informações e os documentos de suporte, ou sua cópia, que sejam relevantes.
 
-2 - As instituições de crédito e as sociedades financeiras são obrigadas a fornecer os elementos solicitados, no prazo de:
+2 - As instituições de crédito, as sociedades financeiras e as instituições de pagamento são obrigadas a fornecer os elementos solicitados, no prazo de:
 
 a) 5 dias, quanto a informações disponíveis em suporte informático;
 
@@ -14,4 +14,6 @@ b) 30 dias, quanto aos respectivos documentos de suporte e a informações não 
 
 5 - Se as instituições referidas no n.º 1 não forem conhecidas, a autoridade judiciária titular da direcção do processo solicita ao Banco de Portugal a difusão do pedido de informações.
 
-6 - As instituições de crédito ou sociedades financeiras indicam à Procuradoria-Geral da República uma entidade central responsável pela resposta aos pedidos de informação e de documentos.
+6 - As instituições de crédito, sociedades financeiras ou instituições de pagamento indicam à Procuradoria-Geral da República uma entidade central responsável pela resposta aos pedidos de informação e de documentos.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 317/2009 - Diário da República n.º 211/2009, Série I de 2009-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-2009-483411), em vigor a partir de 2009-11-01
