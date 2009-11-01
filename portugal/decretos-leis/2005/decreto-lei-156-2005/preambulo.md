@@ -21,7 +21,3 @@ Foram consultados os membros do Conselho Nacional do Consumo.
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2009 - Diário da República n.º 96/2009, Série I de 2009-05-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2009-608884), em vigor a partir de 2008-08-17
-
-> Alterado pelo/a [Decreto-Lei n.º 371/2007 - Diário da República n.º 213/2007, Série I de 2007-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/371-2007-629445), em vigor a partir de 2008-01-05
