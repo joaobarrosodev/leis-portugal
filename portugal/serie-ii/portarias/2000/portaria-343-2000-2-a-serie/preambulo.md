@@ -22,13 +22,11 @@ Leonardo Paredes Baptista.
 
 Luís Freitas de Sousa.
 
-Autarca de freguesia:
+Autarca de freguesia - Rui Octávio Lino.
 
-Rui Octávio Lino.
+Representante da Autoridade Florestal Nacional - Maria João Martins Gonçalves Pinheiro.
 
-Representante dos serviços regionais do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas:
-
-Manuel Cardoso Lage.
+> Alterado pelo/a [Portaria n.º 1148/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1148-2009-2598673), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 

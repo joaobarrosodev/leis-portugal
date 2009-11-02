@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-03-03 | Portaria n.º 343/2000 (2.ª série) |
+| 2009-11-02 | Portaria n.º 1148/2009 |
