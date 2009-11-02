@@ -22,11 +22,15 @@ Francisco Manuel Roque.
 
 Autarca de freguesia - Custódio Jacinto Gingão.
 
-Representante da Direcção Regional de Agricultura do Alentejo - Possidónio Jaime Rosado Ribeiro.
+Representante da Autoridade Florestal Nacional - José Caimoto e Sousa.
+
+> Alterado pelo/a [Portaria n.º 1152/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1152-2009-2598877), publicado em 2009-11-02.
 
 Representante das associações de defesa do ambiente - António Joaquim Lobo da Silveira Romeiras.
 
-Representante do Instituto da Conservação da Natureza - Luís Carloto Marques.
+Representante do Instituto da Conservação da Natureza e da Biodiversidade - Luís Carloto Marques.
+
+> Alterado pelo/a [Portaria n.º 1152/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1152-2009-2598877), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
