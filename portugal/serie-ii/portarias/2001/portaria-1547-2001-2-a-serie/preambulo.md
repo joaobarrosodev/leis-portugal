@@ -10,23 +10,21 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Orlando Augusto Morais;
+Orlando Augusto Morais.
 
-Engenheiro João da Costa Teixeira.
+João da Costa Teixeira.
 
 Representantes dos agricultores:
 
-Engenheiro Paulo Augusto Breia da Fonseca Calvão;
+Paulo Augusto Breia da Fonseca Calvão.
 
-Francisco João Carvalho da Silva;
+Francisco João Carvalho da Silva.
 
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
+Representante da Autoridade Florestal Nacional - Maria João Martins Gonçalves Pinheiro.
 
-Manuel Pereira Ribeiro;
+Autarca de freguesia - António Fernandes Chaves.
 
-Autarca de freguesia:
-
-António Fernandes Chaves.
+> Alterado pelo/a [Portaria n.º 1155/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1155-2009-2598880), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
