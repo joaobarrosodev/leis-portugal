@@ -12,3 +12,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-04-12 | Portaria n.º 754/2006 (2.ª série) |
+| 2009-11-02 | Portaria n.º 1150/2009 |

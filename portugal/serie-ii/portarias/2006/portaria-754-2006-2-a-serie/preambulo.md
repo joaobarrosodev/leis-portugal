@@ -26,7 +26,9 @@ Representante das zonas de caça turísticas - Augusto Carneiro de Calça e Pina
 
 Autarca de freguesia - Joaquim Manuel Varela Pereira.
 
-Representante da Direcção-Geral dos Recursos Florestais - Manuel Augusto Gonçalves Garcia.
+Representante da Autoridade Florestal Nacional - Viriato Pascoal Lopes Alves.
+
+> Alterado pelo/a [Portaria n.º 1150/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1150-2009-2598875), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
