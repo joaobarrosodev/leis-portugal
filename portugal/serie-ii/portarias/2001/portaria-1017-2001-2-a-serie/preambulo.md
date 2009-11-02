@@ -10,27 +10,25 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 Representantes dos caçadores:
 
-Manuel Jorge Alves Magalhães;
+Manuel Jorge Alves Magalhães.
 
-José Avelino Vaz Souto;
+José Avelino Vaz Souto.
+
+> Alterado pelo/a [Portaria n.º 1154/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1154-2009-2598879), publicado em 2009-11-02.
 
 Representantes dos agricultores:
 
-Boaventura Silva Mendes Moura;
+Boaventura Silva Mendes Moura.
 
-João Evangelista Pereira Alves;
+João Evangelista Pereira Alves.
 
-Representante das associações de defesa do ambiente:
+Representante das associações de defesa do ambiente - José Manuel Álvares Pereira.
 
-José Manuel Álvares Pereira;
+Autarca de freguesia - António Bernardes Fidalgo.
 
-Autarca de freguesia:
+Representante da Autoridade Florestal Nacional - Maria João Martins Gonçalves Pinheiro.
 
-António Bernardes Fidalgo;
-
-Representante da Direcção Regional de Agricultura de Trás-os-Montes:
-
-Fernando Lopes Monteiro.
+> Alterado pelo/a [Portaria n.º 1154/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1154-2009-2598879), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
