@@ -28,13 +28,15 @@ Autarca de freguesia:
 
 Francisco Miguéns de Almeida.
 
-Representante da Direcção Regional de Agricultura do Alentejo:
+Representante da Autoridade Florestal Nacional:
 
-João da Cruz Morgadinho Tremoço.
+Joaquim Fernando Pinheiro Brito.
 
-Representante do Instituto da Conservação da Natureza:
+Representante do Instituto da Conservação da Natureza e da Biodiversidade:
 
-João Mário Vieira Pargana.
+João Mário Vieira Pragana.
+
+> Alterado pelo/a [Portaria n.º 1146/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1146-2009-2598671), publicado em 2009-11-02.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
