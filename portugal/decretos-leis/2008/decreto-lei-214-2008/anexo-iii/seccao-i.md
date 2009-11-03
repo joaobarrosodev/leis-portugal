@@ -4,7 +4,7 @@
 
 2 - No caso das actividades pecuárias da classe 1 não abrangidos pela licença ambiental, o formulário electrónico do pedido de autorização de instalação deve ter extensão e conteúdo variáveis em razão da diversidade das actividades pecuárias e das obrigações de informação que resultam dos vários regimes jurídicos a que pode estar sujeito, ou não, o requerente.
 
-3 - Toda a informação adicional exigida por força de outros regimes jurídicos aplicáveis deve ser acrescentada ao formulário único em campos adicionais nos termos previstos no número anterior, nos casos em que não esteja já incluída nas obrigações de informação apresentadas no n.º 6 da presente secção.
+3 - Toda a informação adicional exigida por força de outros regimes jurídicos aplicáveis deve ser acrescentada ao formulário único em campos adicionais nos termos previstos no número anterior, nos casos em que não esteja já incluída nas obrigações de informação apresentadas no n.º 5 da presente secção.
 
 4 - O pedido de autorização é instruído com os seguintes elementos:
 
@@ -115,3 +115,5 @@ Alçados e cortes das instalações, devidamente referenciados e em escala não 
 7 - Se o procedimento recorrer à tramitação em papel, o pedido de autorização é apresentado em quintuplicado, sem prejuízo de ser sempre entregue uma cópia em formato digital.
 
 8 - No caso previsto no número anterior, o pedido de autorização é apresentado em impresso a ser estabelecido e divulgado pela entidade coordenadora.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03

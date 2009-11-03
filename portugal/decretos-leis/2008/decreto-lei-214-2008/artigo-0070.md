@@ -14,4 +14,6 @@ b) Ao reconhecimento do interesse público da actividade pecuária e ao reconhec
 
 c) Aos actos previstos nos regimes jurídicos de servidões administrativas e restrições de utilidade pública.
 
-5 - Se a possibilidade da respectiva permanência no local for admitida, a entidade coordenadora pode agendar uma vistoria de reexame global da actividade pecuária, sendo aplicável, com as necessárias adaptações, o disposto no artigo 47.º e para a qual são convocados todos os elementos do grupo de trabalho.
+5 - Se a possibilidade da respectiva permanência no local for admitida, a entidade coordenadora pode agendar uma vistoria de reexame global da actividade pecuária, sendo aplicável, com as necessárias adaptações, o disposto no artigo 45.º, sendo para esta convocados todos os elementos do grupo de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03

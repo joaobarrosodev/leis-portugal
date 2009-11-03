@@ -110,8 +110,10 @@ Nas explorações intensivas, planta devidamente legendada, em escala não infer
 
 Nas explorações pecuárias extensivas e intensivas com capacidade inferior a 75 CN, é aceite o esboço da planta de sínteses e das instalações, com identificação das instalações pecuárias e dos equipamentos;
 
-6) Indicação da data da instalação e do início da actividade pecuária, bem como a referência a eventuais licença ou autorizações anteriores ou a tentativas de regularização e aos factos que obstaram à sua concretização.
+4- Indicação da data da instalação e do início da actividade pecuária, bem como a referência a eventuais licença ou autorizações anteriores ou a tentativas de regularização e aos factos que obstaram à sua concretização.
 
-7 - Se o procedimento recorrer à tramitação em papel, a instrução da declaração prévia é apresentado em triplicado se for aplicável o n.º 1 do artigo 32.º e em quintuplicado nos restantes casos, sem prejuízo de ser sempre entregue uma cópia em formato digital.
+5 - Se o procedimento recorrer à tramitação em papel, a instrução da declaração prévia é apresentada em triplicado se for aplicável o n.º 1 do artigo 32.º e em quintuplicado nos restantes casos, sem prejuízo de ser sempre entregue uma cópia em formato digital.
 
-8 - No caso previsto no número anterior, o pedido de autorização é apresentado em impresso a ser editado e divulgado pela entidade coordenadora.
+6 - No caso previsto no número anterior, o pedido de autorização é apresentado em impresso a ser editado e divulgado pela entidade coordenadora.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08

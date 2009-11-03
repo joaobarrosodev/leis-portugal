@@ -78,7 +78,7 @@ Planta de síntese das instalações pecuárias, abrangendo toda a área afecta 
 
 Planta devidamente legendada, em escala não inferior a 1:200, indicando a localização de:
 
-a) Instalações pecuárias de alojamento dos animais, de gestão dos afluentes e dos equipamentos;
+a) Instalações pecuárias de alojamento dos animais, de gestão dos efluentes e dos equipamentos;
 
 b) Armazenagem de matérias-primas, de combustíveis líquidos, sólidos ou gasosos e de produtos acabados;
 
@@ -93,3 +93,5 @@ Alçados e cortes das instalações pecuárias, devidamente referenciados e em e
 6 - Se o procedimento recorrer à tramitação em papel, a instrução da declaração prévia é apresentado em triplicado se for aplicável o n.º 1 do artigo 32.º e em quintuplicado nos restantes casos, sem prejuízo de ser sempre entregue uma cópia em formato digital.
 
 7 - No caso previsto no número anterior, o pedido de autorização é apresentado em impresso a ser editado e divulgado pela entidade coordenadora.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03

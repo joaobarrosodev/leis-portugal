@@ -172,9 +172,9 @@
 
 [Artigo 63.º — Alteração ao Decreto-Lei n.º 202/2004, de 18 de Agosto](artigo-0063.md)
 
-[Artigo 64.º — Alteração ao Decreto-Lei n.º 142/2006, de 21 de Agosto](artigo-0064.md)
+[Artigo 64.º — Alteração ao Decreto-Lei n.º 142/2006, de 27 de Julho](artigo-0064.md)
 
-[Artigo 65.º — Aditamento ao Decreto-Lei n.º 142/2006, de 21 de Agosto](artigo-0065.md)
+[Artigo 65.º — Aditamento ao Decreto-Lei n.º 142/2006, de 27 de Julho](artigo-0065.md)
 
 #### Secção II — Período transitório e regime excepcional de regularização
 
@@ -214,9 +214,19 @@
 
 [Artigo 82.º — Entrada em vigor](artigo-0082.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Aditamento ao Decreto-Lei n.º 142/2006, de 21 de Agosto](anexo-i/anexo.md)
 
 ## Anexo II — Critérios de classificação e equivalências das actividades pecuárias a que se refere o artigo 6.º
+
+[1.º — Classificação das actividades pecuárias](anexo-ii/1.md)
+
+[2.º — Equivalência em cabeças normais](anexo-ii/2.md)
+
+[Tabela n.º 1 — Classificação das actividades pecuárias](tabela-n-o-1/anexo.md)
+
+[Tabela n.º 2 — Equivalências em cabeças normais (CN) (1)](tabela-n-o-2/anexo.md)
 
 ## Anexo III — Requisitos formais e elementos instrutórios do pedido de autorização de instalação, da declaração prévia, do registo e de regularização excepcional das actividades pecuárias.
 
@@ -229,3 +239,17 @@
 [Secção IV — Requisitos formais e elementos instrutórios do pedido de regularização excepcional](anexo-iii/seccao-iv.md)
 
 ## Anexo IV — Taxas aplicáveis ao regime de exercício das actividades pecuárias, a que se refere o artigo 58.º
+
+[1.º — Determinação de factores multiplicativos](anexo-iv/1.md)
+
+[2.º — Taxa base](anexo-iv/2.md)
+
+[3.º — Taxa final](anexo-iv/3.md)
+
+[4.º — Forma de pagamento](anexo-iv/4.md)
+
+[5.º — Norma transitória](anexo-iv/5.md)
+
+[QUADRO I — Apreciação de projecto de autorização de instalação, de declaração prévia ou de registo da actividade pecuária Escalões (tendo em consideração a classe, a capacidade e o sistema de exploração)](quadro-i/anexo.md)
+
+[QUADRO II — Factores de serviço (FS) a aplicar para cálculo da taxa](quadro-ii/anexo.md)

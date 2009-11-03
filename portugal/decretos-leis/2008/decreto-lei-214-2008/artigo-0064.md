@@ -1,4 +1,4 @@
-###### Artigo 64.º — Alteração ao Decreto-Lei n.º 142/2006, de 21 de Agosto
+###### Artigo 64.º — Alteração ao Decreto-Lei n.º 142/2006, de 27 de Julho
 
 Os artigos 1.º, 2.º, 7.º, 8.º, 10.º e 24.º do Decreto-Lei n.º 142/2006, de 21 de Agosto, passam a ter a seguinte redacção:
 
@@ -90,13 +90,13 @@ Artigo 7.º
 
 4 - ...
 
-5 - ...
+5 - Os detentores de suínos são obrigados a declarar, periodicamente, as alterações aos seus efectivos, de acordo com procedimentos a estabelecer pelo director-geral de Veterinária.
 
 6 - Os detentores de suínos, de aves, de leporídeos ou de outras espécies pecuárias são obrigados a declarar, periodicamente, as alterações aos seus efectivos, de acordo com procedimentos a estabelecer pelo director-geral de Veterinária.
 
 7 - ...
 
-8 - ...
+8 - Para efeitos do disposto no n.º 1, os matadouros que procedam ao abate de bovinos, ovinos, caprinos e suínos ficam obrigados a introduzir diariamente na base de dados todos os elementos referentes àquela operação, designadamente a identificação dos animais ou lotes, bem como a registar os resultados do abate no prazo a que se refere o n.º 7.
 
 9 - Para efeitos do disposto no n.º 1, os matadouros que procedam ao abate de bovinos, ovinos, caprinos e suínos, aves, leporídeos e outras espécies pecuárias ficam obrigados a introduzir diariamente na base de dados todos os elementos referentes àquela operação, designadamente a identificação dos animais ou dos lotes, bem como a registar os resultados do abate no prazo a que se refere o n.º 7.
 
@@ -129,3 +129,5 @@ Artigo 24.º
 1 - ...
 
 2 - O atraso na comunicação à autoridade competente pelos detentores de ovinos, caprinos, suínos, aves, leporídeos e outras espécies no prazo legalmente estabelecido de todas as movimentações para a exploração e a partir desta, bem como a data dessas ocorrências, constitui contra-ordenação punível com coima cujo montante mínimo é de (euro) 25 por animal ou lote de animais movimentados quando estes não ultrapassem o número de cinco e de (euro) 125 quando aquele número seja superior, até ao montante máximo de (euro) 1870 por lote, no caso das pessoas singulares, e de (euro) 22 440, no caso das pessoas colectivas.»
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08

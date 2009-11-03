@@ -6,9 +6,9 @@
 
 a) As actividades pecuárias da classe 1 devem promover a utilização das melhores técnicas disponíveis (MTD), constantes dos respectivos documentos de referência (documentos BREF), publicados ao abrigo da Directiva n.º <a href="eurlex.asp?ano=1996&id=396L0061" title="Link para Directiva da Comunidade Europeia">96/61/CE</a>, do Conselho, de 24 de Setembro, disponíveis para consulta no sítio da Internet da APA, por forma a melhorar a eficiência ambiental destas actividades;
 
-b) As explorações pecuárias que possuam núcleos de produção (NP) com capacidade superior a 75 CN, bem como os entrepostos e centros de agrupamento devem assegurar a existência e manutenção, de responsabilidade sanitária, por médico veterinário acreditado pela DGV, bem como elaborar e manter actualizado um programa hígio-sanitário e de profilaxia para cada NP, tendo em vista o controlo dos processos infecciosos e parasitários e as medidas de biossegurança, que o titular da actividade pecuária deve assegurar;
+b) As explorações pecuárias da classe 1 ou da classe 2 que possuam núcleos de produção (NP) com capacidade superior a 75 CN, bem como os entrepostos e centros de agrupamento, devem assegurar a existência e manutenção, de responsabilidade sanitária, por médico veterinário acreditado pela DGV, bem como elaborar e manter actualizado um programa hígio-sanitário e de profilaxia para cada NP, tendo em vista o controlo dos processos infecciosos e parasitários e as medidas de biossegurança que o titular da actividade pecuária deve assegurar;
 
-c) A responsabilidade sanitária prevista no número anterior, no âmbito das explorações pecuárias, pode ser assegurada pela organização de produtores pecuários;
+c) A responsabilidade sanitária prevista no número anterior, no âmbito das explorações pecuárias, pode ser assegurada pela organização de produtores pecuários, por via do médico veterinário coordenador ou dos médicos veterinários executores;
 
 d) As actividades pecuárias devem promover o uso eficiente da água, particularmente tendo em consideração as linhas de orientação do Programa Nacional para o Uso Eficiente da Água (PNUEA), aprovado pela Resolução do Conselho de Ministros n.º 113/2005, de 30 de Junho.
 
@@ -25,3 +25,9 @@ b) Ao cumprimento das disposições referentes à identificação, registo e cir
 c) A assegurar as regras estabelecidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0178" title="Link para Regulamento da Comunidade Europeia">178/2004</a>, da Comissão, de 30 de Janeiro, relativo à rastreabilidade dos géneros alimentícios, bem como das regras previstas nos Regulamentos (CE) n.os <a href="eurlex.asp?ano=2004&id=304R0852" title="Link para Regulamento da Comunidade Europeia">852/2004</a>, da Comissão, de 29 de Abril, e <a href="eurlex.asp?ano=2004&id=304R0853" title="Link para Regulamento da Comunidade Europeia">853/2004</a>, da Comissão, de 29 de Abril;
 
 d) À validade do título de utilização dos recursos hídricos, quando aplicável.
+
+6 - Nas situações em que o produtor não coincida com o titular da licença da actividade pecuária, a responsabilidade pelo cumprimento das obrigações referidas nos números anteriores é solidária relativamente aos núcleos de produção utilizados pelo produtor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 316/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/316-2009-483397), em vigor a partir de 2009-11-03
+
+> Retificado pelo/a [Declaração de Rectificação n.º 1-A/2009 - Diário da República n.º 6/2009, 1º Suplemento, Série I de 2009-01-09](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/1-a-2009-144795), produz efeitos a partir de 2009-02-08
