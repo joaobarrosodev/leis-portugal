@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-12-04 | Regulamento (CE) n.° 1418/2007 da Comissão, de 29 de Novembro de 2007 |
 | 2008-08-13 | REGULAMENTO (CE) N. o 740/2008 |
+| 2009-11-05 | REGULAMENTO (CE) N. o 967/2009 |
