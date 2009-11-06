@@ -6,7 +6,7 @@
 
 3. Enquanto o alargamento do âmbito de aplicação das ETI ao conjunto do sistema ferroviário não se concretizar:
 
-a) A autorização de entrada em serviço: — de subsistemas de veículos e de controlo/comando e sinalização a bordo, cuja utilização está prevista pelo menos parcialmente na parte da rede ainda não abrangida pelas ETI, para essa parte da rede, — de subsistemas de infra-estrutura, energia e controlo/comando e sinalização nas vias, nas partes da rede ainda não abrangidas pelas ETI, deve ser concedida nos termos das normas nacionais referidas no artigo 8.º da Directiva 2004/49/CE ou, se for esse o caso, no n.º 3 do artigo 17.º da presente directiva;
+a) A autorização de entrada em serviço:
 
 — de subsistemas de veículos e de controlo/comando e sinalização a bordo, cuja utilização está prevista pelo menos parcialmente na parte da rede ainda não abrangida pelas ETI, para essa parte da rede,
 

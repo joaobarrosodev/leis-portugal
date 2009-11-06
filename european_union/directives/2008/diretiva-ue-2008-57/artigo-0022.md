@@ -6,7 +6,7 @@
 
 a) No caso de todos os subsistemas estruturais de um veículo terem sido autorizados em conformidade com o disposto no capítulo IV, a autorização é concedida sem mais verificações;
 
-b) No caso de veículos que disponham de todas as declarações «CE» de verificação necessárias previstas no artigo 18.º, os critérios que uma autoridade nacional responsável pela segurança pode verificar para a concessão de uma autorização de entrada em serviço podem referir-se apenas: — à compatibilidade técnica entre os subsistemas relevantes do veículo e a segurança da sua integração nos termos do n.º 1 do artigo 15.º, — à compatibilidade técnica entre o veículo e a rede em causa, — às regras nacionais aplicáveis aos pontos em aberto, — às regras nacionais aplicáveis aos casos específicos devidamente identificados nas ETI aplicáveis.
+b) No caso de veículos que disponham de todas as declarações «CE» de verificação necessárias previstas no artigo 18.º, os critérios que uma autoridade nacional responsável pela segurança pode verificar para a concessão de uma autorização de entrada em serviço podem referir-se apenas:
 
 — à compatibilidade técnica entre os subsistemas relevantes do veículo e a segurança da sua integração nos termos do n.º 1 do artigo 15.º,
 

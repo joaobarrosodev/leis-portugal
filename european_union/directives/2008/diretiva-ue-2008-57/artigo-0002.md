@@ -42,7 +42,7 @@ s) «Detentor»: a pessoa ou entidade que explora o veículo enquanto meio de tr
 
 t) «Projecto em fase avançada de desenvolvimento»: qualquer projecto cujo planeamento/construção se encontre numa fase em que deixa de ser possível aceitar, para o Estado-Membro interessado, alterações do caderno de encargos. Esta impossibilidade pode ser de natureza jurídica, contratual, económica, financeira, social ou ambiental, e deve ser devidamente justificada;
 
-u) «Norma harmonizada»: qualquer norma europeia adoptada por um dos organismos de normalização europeus enumerados no anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação [([^16])](http://publications.europa.eu/resource/cellar/5886daa2-e13f-4b72-a776-4f53f0d0bf14.0018.02/DOC_1#ntr16-L_2008191PT.01000101-E0016), no quadro de um mandato da Comissão conferido nos termos do n.º 3 do artigo 6.º dessa directiva, e que, por si só ou em conjunto com outras normas, constitui uma solução para o cumprimento de uma disposição legal;
+u) «Norma harmonizada»: qualquer norma europeia adoptada por um dos organismos de normalização europeus enumerados no anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^16^](http://publications.europa.eu/resource/cellar/90ef84bf-d6ea-499b-ab34-9c7f7bf1f8e2.0018.03/DOC_1#E0016)), no quadro de um mandato da Comissão conferido nos termos do n.º 3 do artigo 6.º dessa directiva, e que, por si só ou em conjunto com outras normas, constitui uma solução para o cumprimento de uma disposição legal;
 
 v) «Autoridade nacional responsável pela segurança»: a autoridade responsável pela segurança na acepção da alínea g) do artigo 3.º da Directiva 2004/49/CE;
 
@@ -50,6 +50,6 @@ w) «Tipo»: o tipo de veículo que define as características básicas do proje
 
 x) «Série»: um conjunto de veículos idênticos de um tipo de projecto;
 
-y) «Agência»: a Agência Ferroviária Europeia, criada pelo Regulamento (CE) n.º 881/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que institui a Agência Ferroviária Europeia (regulamento relativo à Agência) [([^17])](http://publications.europa.eu/resource/cellar/5886daa2-e13f-4b72-a776-4f53f0d0bf14.0018.02/DOC_1#ntr17-L_2008191PT.01000101-E0017);
+y) «Agência»: a Agência Ferroviária Europeia, criada pelo Regulamento (CE) n.º 881/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que institui a Agência Ferroviária Europeia (regulamento relativo à Agência) ([^17^](http://publications.europa.eu/resource/cellar/90ef84bf-d6ea-499b-ab34-9c7f7bf1f8e2.0018.03/DOC_1#E0017));
 
 z) «Entidade responsável pela manutenção», a entidade responsável pela manutenção de um veículo, registada como tal no registo de matrícula nacional.
