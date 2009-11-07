@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-10 | REGULAMENTO (CE) N. o 260/2008 e mais 1 ato |
 | 2008-09-01 | REGULAMENTO (CE) N. o 149/2008 e mais 1 ato |
 | 2009-03-28 | REGULAMENTO (CE) N. o 256/2009 |
+| 2009-11-07 | REGULAMENTO (CE) N. o 822/2009 e mais 1 ato |
