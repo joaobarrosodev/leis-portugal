@@ -1,0 +1,7 @@
+###### Artigo 57.º
+
+1. As entidades referidas no artigo 51.º que deixem de preencher as condições exigidas para beneficiarem da isenção ou que pretendam utilizar os bens importados com isenção para fins que não sejam os previstos no referido artigo devem comunicar o facto às autoridades competentes.
+
+2. Relativamente aos bens que continuem na posse das entidades que deixem de preencher as condições exigidas para beneficiarem da isenção, desde que cedidos a uma entidade que possa beneficiar da isenção por força do disposto no presente capítulo ou, eventualmente, a uma entidade que possa beneficiar da isenção por força do disposto no artigo 43.º, a isenção continua a ser concedida, se tal entidade utilizar os bens em causa para fins que confiram o direito a essas isenções. Nos restantes casos, os referidos bens ficam sujeitos à aplicação do IVA na importação que lhes corresponda, de acordo com a taxa em vigor à data em que as referidas condições deixem de estar preenchidas, segundo o tipo de bens e com base no valor verificado ou aceite nessa data pelas autoridades competentes.
+
+3. Os bens utilizados pela entidade beneficiária da isenção para fins que não sejam os previstos no presente capítulo ficam sujeitos à aplicação do IVA na importação que lhes corresponda, de acordo com a taxa em vigor à data em que sejam afectados a outro uso, segundo o tipo de bens e com base no valor verificado ou aceite nessa data pelas autoridades competentes.
