@@ -22,8 +22,10 @@ g) Tomate: 9-15 unidades/kg.
 
 4 - Os montantes consignados para distribuição gratuita e para medidas de acompanhamento no ano lectivo de 2009-2010 são, respectivamente, (euro) 4 899 371 e (euro) 265 295.
 
-5 - Os pedidos de aprovação de entidades requerentes de ajudas no âmbito do RFE no ano lectivo de 2009-2010 são apresentados no prazo de 20 dias úteis contados da entrada em vigor do presente diploma.
+5 - Os pedidos de aprovação de entidades requerentes de ajudas no âmbito do RFE no ano lectivo de 2009-2010 são apresentados até ao dia 15 de Dezembro de 2009.
 
-6 - As propostas de medidas de acompanhamento a implementar no ano lectivo de 2009-2010 são apresentadas até 15 de Novembro às direcções regionais de educação (DRE), e a respectiva decisão comunicada ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.), e aos municípios, até ao dia 15 de Dezembro.
+6 - As propostas de medidas de acompanhamento a implementar no ano lectivo de 2009-2010 são apresentadas até 15 de Janeiro de 2010 às direcções regionais de educação (DRE), e a respectiva decisão comunicada ao Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.) e aos municípios, até ao dia 15 de Fevereiro de 2010.
 
 7 - O cartaz previsto no artigo 14.º do Regulamento (CE) n.º 288/2009 será elaborado com a participação dos alunos do 1.º ciclo dos agrupamentos de escolas e escolas não agrupadas, destinatários do RFE.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1386/2009 - Diário da República n.º 218/2009, Série I de 2009-11-10](https://diariodarepublica.pt/dr/detalhe/portaria/1386-2009-483434), em vigor a partir de 2009-11-11

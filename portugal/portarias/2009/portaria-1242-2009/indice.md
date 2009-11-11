@@ -10,6 +10,8 @@
 
 [Artigo 4.º](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO REGIME DE FRUTA ESCOLAR
 
 ### Capítulo I — Disposições gerais
