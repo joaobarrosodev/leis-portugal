@@ -4,4 +4,6 @@
 
 2 - O fornecimento de substâncias ou preparações nos termos do artigo 17.º do Decreto-Lei n.º 15/93 é objecto de registo autónomo, com discriminação da identidade do doente, da dose do fármaco e da data da entrega.
 
-3 - O farmacêutico, no prazo de 10 dias, comunica ao INFARMED os casos de fornecimento efectuado de acordo com o número anterior, identificando-se, bem como ao doente, e indicando os elementos a que se refere o n.º 3 do artigo 27.º
+3 - No prazo de 10 dias, o farmacêutico comunica ao INFARMED os casos de fornecimento efectuado de acordo com o número anterior, identificando-se, bem como ao doente, e indicando os elementos constantes do modelo de receita a que se refere o artigo 27.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11

@@ -21,3 +21,5 @@ d) Do número de autorização de comercialização referido no n.º 2 do artigo
 6 - Os operadores que coloquem no mercado substâncias classificadas constantes da tabela V, bem como as substâncias denominadas «ácido acético», «ácido antranílico», «ácido fenilacético» e «piperidina», transmitem à DGC até ao dia 15 de Janeiro de cada ano, os elementos respeitantes às respectivas transacções, nomeadamente nome e endereço do cliente, quantidade e valor de cada substância e declaração do cliente, indicando a utilização específica das substâncias, relativas ao ano anterior.
 
 7 - O disposto nos números anteriores não é aplicável às transacções das seguintes substâncias classificadas constantes da tabela VI quando as quantidades envolvidas não excedam, por operação: anidrido acético - 20 L; ácido antranílico e seus sais - 1 kg; ácido fenilacético e seus sais - 1 kg; piperidina e seus sais - 0,5 kg.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11

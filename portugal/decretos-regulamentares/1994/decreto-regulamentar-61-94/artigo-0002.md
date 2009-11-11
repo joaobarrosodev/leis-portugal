@@ -2,4 +2,6 @@
 
 1 - O cultivo, a produção, o fabrico, o emprego, o comércio, a distribuição, a importação, a exportação, a introdução, a expedição, o trânsito, a detenção a qualquer título e o uso de plantas, substâncias e preparações compreendidas nas tabelas I a IV ficam sujeitos aos condicionamentos, autorizações e fiscalização constantes do Decreto-Lei n.º 15/93, de 22 de Janeiro, e do presente decreto regulamentar.
 
-2 - A produção, o fabrico, a importação, a exportação, a colocação no mercado, o trânsito e a detenção a qualquer título das substâncias compreendidas nas tabelas V e VI ficam sujeitos a licenciamento, autorização, regime de vigilância estatística e fiscalização constantes daquele diploma e do presente decreto regulamentar.
+2 - A colocação no mercado, a importação, a exportação, as actividades intermédias, o trânsito e a detenção, a qualquer título, das substâncias inventariadas ficam sujeitos às disposições do presente decreto regulamentar e da regulamentação comunitária aplicável.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11

@@ -76,6 +76,8 @@
 
 [Artigo 30.º — Distribuição e controlo de receituário](artigo-0030.md)
 
+[Artigo 30.º-A — Adaptação à forma electrónica](artigo-0030-a.md)
+
 #### Secção VI — Registos e segurança
 
 [Artigo 31.º — Disposições comuns](artigo-0031.md)
@@ -112,17 +114,23 @@
 
 [Artigo 44.º — Cobrança das taxas e eventual afectação](artigo-0044.md)
 
-### Capítulo III — Autorização, condicionamento e controlo respeitantes às tabelas V e VI
+### Capítulo III — Licenciamento, autorização, condicionamento e controlo das substâncias inventariadas
 
-#### Secção I — Produção e fabrico
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 
-[Artigo 45.º — Competência da Direcção-Geral da Indústria](artigo-0045.md)
+#### Secção I — Produção, fabrico, transformação e armazenagem
 
-[Artigo 46.º — Pedidos de autorização - Tabela V](artigo-0046.md)
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 
-[Artigo 47.º — Revogação, suspensão e caducidade das autorizações](artigo-0047.md)
+[Artigo 45.º — Competência da Direcção-Geral das Actividades Económicas](artigo-0045.md)
 
-[Artigo 48.º — Controlo estatístico - Tabelas V e VI](artigo-0048.md)
+[Artigo 46.º — Pedido de licença](artigo-0046.md)
+
+[Artigo 47.º — Revogação, suspensão e caducidade da licença](artigo-0047.md)
+
+[Artigo 48.º — Informação sobre a actividade](artigo-0048.md)
+
+[Artigo 48.º-A — Registo de operador - Substâncias inventariadas das categorias 2 e 3](artigo-0048-a.md)
 
 [Artigo 49.º — Condições de segurança](artigo-0049.md)
 
@@ -130,11 +138,17 @@
 
 [Artigo 51.º — Taxas](artigo-0051.md)
 
-#### Secção II — Comércio
+#### Secção II — Fiscalização
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 
 ##### Subsecção I — Licenciamento e registo de operadores
 
-[Artigo 52.º — Competência da Direcção-Geral do Comércio](artigo-0052.md)
+[Artigo 52.º — Competência da DGAIEC](artigo-0052.md)
+
+[Artigo 52.º-A — Pedido de licença](artigo-0052-a.md)
+
+[Artigo 52.º-B — Condições de segurança](artigo-0052-b.md)
 
 [Artigo 53.º — Pedidos de licença - Tabela V](artigo-0053.md)
 
@@ -158,17 +172,23 @@
 
 ### Capítulo IV — Coordenação e fiscalização geral
 
-#### Secção I — Gabinete de Combate à Droga do Ministério da Justiça
+#### Secção I — Instituto da Droga e da Toxicodependência, I. P.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 
 [Artigo 60.º — Competência](artigo-0060.md)
 
-#### Secção II — Direcção-Geral das Alfândegas
+#### Secção II — Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar n.º 28/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/28-2009-491689), em vigor a partir de 2009-11-11
 
 [Artigo 61.º — Competência](artigo-0061.md)
 
-[Artigo 62.º — Cooperação administrativa com a Comunidade](artigo-0062.md)
+[Artigo 62.º — Cooperação administrativa com a Comissão Europeia e os Estados membros](artigo-0062.md)
 
-[Artigo 63.º — Infracções fiscais aduaneiras](artigo-0063.md)
+[Artigo 62.º-A — Cooperação entre as autoridades nacionais](artigo-0062-a.md)
+
+[Artigo 63.º — Infracções tributárias](artigo-0063.md)
 
 #### Secção III — Disposição comum
 
@@ -212,7 +232,7 @@
 
 #### Secção III — Contra-ordenações e coimas respeitantes ao capítulo III
 
-[Artigo 80.º — Falta de autorização](artigo-0080.md)
+[Artigo 80.º — Incumprimento das obrigações](artigo-0080.md)
 
 [Artigo 81.º — Obrigações para com a DGI](artigo-0081.md)
 
@@ -220,7 +240,7 @@
 
 [Artigo 83.º — Elementos falsos ou errados](artigo-0083.md)
 
-[Artigo 84.º — Violação da obrigação de colaboração - Tabelas V e VI](artigo-0084.md)
+[Artigo 84.º — Violação da obrigação de colaboração](artigo-0084.md)
 
 #### Secção IV — Receitas provenientes das coimas
 
