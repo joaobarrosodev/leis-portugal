@@ -1,0 +1,11 @@
+#### Страна: УНГАРИЯ – Země: MAĎARSKO – Land: UNGARN – Land: UNGARN – Riik: UNGARI – Χώρα: ΟΥΓΓΑΡIΑ – Country: HUNGARY – País: HUNGRÍA – Pays: HONGRIE – Paese: UNGHERIA – Valsts: UNGĀRIJA – Šalis: VENGRIJA – Ország: MAGYARORSZÁG – Pajjiż: UNGERIJA – Land: HONGARIJE – Kraj: WĘGRY – País: HUNGRIA – Țara: UNGARIA – Krajina: MAĎARSKO – Država: MADŽARSKA – Maa: UNKARI – Land: UNGERN
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Budapest-Ferihegy | HU BUD 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT | O |
+| Eperjeske | HU EPE 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| Gyékényes | HU GYE 2 | F |  | HC(2), NHC(2) |  |
+| Kelebia | HU KEL 2 | F |  | HC-T(CH)(2), HC-NT(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| Letenye | HU LET 3 | R |  | HC(2), NHC-NT(2) |  |
+| Röszke | HU ROS 3 | R |  | HC(2), NHC-NT(2) | E |
+| Záhony | HU ZAH 3 | R |  | HC(2), NHC-NT(2) | U, E |

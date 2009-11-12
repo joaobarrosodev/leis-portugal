@@ -1,0 +1,32 @@
+#### Страна: ОБЕДИНЕНО КРАЛСТВО – Země: SPOJENÉ KRÁLOVSTVÍ – Land: DET FORENEDE KONGERIGE – Land: VEREINIGTES KÖNIGREICH – Riik: SUURBRITANNIA – Χώρα: ΗΝΩΜEΝΟ ΒΑΣIΛΕΙΟ – Country: UNITED KINGDOM – País: REINO UNIDO – Pays: ROYAUME-UNI – Paese: REGNO UNITO – Valsts: APVIENOTĀ KARALISTE – Šalis: JUNGTINĖ KARALYSTĖ – Ország: EGYESÜLT KIRÁLYSÁG – Pajjiż: RENJU UNIT – Land: VERENIGD KONINKRIJK – Kraj: ZJEDNOCZONE KRÓLESTWO – País: REINO UNIDO – Țara: REGATUL UNIT – Krajina: SPOJENÉ KRÁĽOVSTVO – Država: ZDRUŽENO KRALJESTVO – Maa: YHDISTYNYT KUNINGASKUNTA – Land: FÖRENADE KUNGARIKET
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Belfast | GB BEL 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) |  |
+| Belfast | GB BEL 1 | P |  | HC-T(FR)(1)(2), NHC-T(FR)(2) |  |
+| Bristol | GB BRS 1 | P |  | HC-T(FR)(1), HC-NT(1), NHC-NT |  |
+| Falmouth | GB FAL 1 | P |  | HC-T(1), HC-NT(1) |  |
+| Felixstowe | GB FXT 1 | P | TCEF | HC-T(1), NHC-T(FR), NHC-NT |  |
+| ATEF | HC-NT(1) |  |  |  |  |
+| Gatwick | GB LGW 4 | A | IC 1 |  | O |
+| IC 2 | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |  |  |  |
+| Glasgow (*) | GB GLW 4 | A |  | HC-T(1)(2) (*), HC-NT(1)(2) (*), NHC-NT(2) (*) |  |
+| Grimsby–Immingham | GB GSY 1 | P | Centre 1 | HC-T(FR)(1) |  |
+| Grove Wharf Wharton | GB GRW 1 | P |  | NHC-NT(4) |  |
+| Heathrow | GB LHR 4 | A | Centre 1 | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |
+| Centre 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
+| Animal Reception Centre |  | U, E, O |  |  |  |
+| Hull | GB HUL 1 | P |  | HC-T(1), HC-NT(1), NHC-NT |  |
+| Invergordon | GB IVG 1 | P |  | NHC-NT(4) |  |
+| Liverpool | GB LIV 1 | P |  | HC(1)(2), NHC(2) |  |
+| Manchester | GB MNC 4 | A | IC 1 |  | O(14) |
+| IC 2 | HC-T(1)(2), HC-NT(1)(2) |  |  |  |  |
+| IC 3 | NHC(2), |  |  |  |  |
+| Manston | GB MSE 4 | A |  | HC(1)(2), NHC(2) |  |
+| Nottingham East Midlands | GB EMA 4 | A |  | HC-T(1), HC-NT(1), NHC-T(FR), NHC-NT |  |
+| Peterhead | GB PHD 1 | P |  | HC-T(FR)(1,2,3) |  |
+| Prestwick | GB PIK 4 | A |  |  | U, E |
+| Southampton | GB SOU 1 | P |  | HC-T(1), HC-NT(1), NHC |  |
+| Stansted | GB STN 4 | A |  | HC-NT(1)(2), NHC-NT(2) | U, E |
+| Thamesport | GB THP 1 | P |  | HC-T(1)(2), HC-NT(1)(2), NHC(2) |  |
+| Tilbury | GB TIL 1 | P |  | HC-T(1), HC-NT(1), NHC-T(FR), NHC-NT |  |

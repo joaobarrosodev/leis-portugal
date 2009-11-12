@@ -1,0 +1,11 @@
+#### Страна: ШВЕЦИЯ – Země: ŠVÉDSKO – Land: SVERIGE – Land: SCHWEDEN – Riik: ROOTSI – Χώρα: ΣΟΥΗΔIΑ – Country: SWEDEN – País: SUECIA – Pays: SUÈDE – Paese: SVEZIA – Valsts: ZVIEDRIJA – Šalis: ŠVEDIJA – Ország: SVÉDORSZÁG – Pajjiż: SVEZJA – Land: ZWEDEN – Kraj: SZWECJA – País: SUÉCIA – Țara: SUEDIA – Krajina: ŠVÉDSKO – Država: ŠVEDSKA – Maa: RUOTSI – Land: SVERIGE
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Göteborg | SE GOT 1 | P |  | HC(2), NHC(2)-NT | E (*),O (*) |
+| Göteborg-Landvetter | SE GOT 4 | A | IC 1 | HC(2), NHC(2) | O |
+| IC 2 |  | E |  |  |  |
+| Helsingborg | SE HEL 1 | P |  | HC(2), NHC-T(FR)(2), NHC-NT(2) |  |
+| Norrköping | SE NRK 4 | A |  |  | E |
+| Stockholm | SE STO 1 | P |  | HC(2) |  |
+| Stockholm-Arlanda | SE ARN 4 | A |  | HC(2), NHC(2) | O |

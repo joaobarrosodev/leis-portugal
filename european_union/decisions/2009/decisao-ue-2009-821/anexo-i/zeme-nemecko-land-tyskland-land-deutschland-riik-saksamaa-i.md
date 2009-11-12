@@ -1,0 +1,27 @@
+#### Страна: ГЕРМАНИЯ – Země: NĚMECKO – Land: TYSKLAND – Land: DEUTSCHLAND – Riik: SAKSAMAA – Χώρα: ΓΕΡΜΑΝIΑ – Country: GERMANY – País: ALEMANIA – Pays: ALLEMAGNE – Paese: GERMANIA – Valsts: VĀCIJA – Šalis: VOKIETIJA – Ország: NÉMETORSZÁG – Pajjiż: ĠERMANJA – Land: DUITSLAND – Kraj: NIEMCY – País: ALEMANHA – Țara: GERMANIA – Krajina: NEMECKO – Država: NEMČIJA – Maa: SAKSA – Land: TYSKLAND
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Berlin–Tegel | DE TXL 4 | A |  | HC(2), NHC | O |
+| Brake | DE BKE 1 | P |  | NHC-NT(4) |  |
+| Bremen | DE BRE 1 | P |  | HC, NHC |  |
+| Bremerhaven | DE BRV 1 | P |  | HC, NHC |  |
+| Cuxhaven | DE CUX 1 | P | IC 1 | HC-T(FR)(3) |  |
+| IC 2 | HC-T(FR)(3) |  |  |  |  |
+| Düsseldorf | DE DUS 4 | A |  | HC(2), NHT-T(CH)(2) NHC-NT(2) | O |
+| Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
+| Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |
+| Hamburg Flughafen | DE HAM 4 | A |  | HC, NHC | O |
+| Hamburg Hafen | DE HAM 1 | P | Burchardkai | HC, NHC-NT, NHC-T(FR) |  |
+| Frigo Altenwerder | HC |  |  |  |  |
+| Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
+| Hannover–Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O |
+| Kiel | DE KEL 1 | P |  | HC, NHC |  |
+| Köln | DE CGN 4 | A |  | HC(2), NHC(2) | O |
+| Leipzig-Halle Flughafen | DE LEJ 4 | A |  | HC(2), NHC(2) | U, E, O |
+| Lübeck | DE LBC 1 | P |  | HC, NHC | E(14) |
+| München | DE MUC 4 | A |  | HC(2), NHC(2) | O |
+| Rostock | DE RSK 1 | P |  | HC, NHC | U, E, O |
+| Rügen | DE MUK 1 | P |  | HC(3) |  |
+| Schönefeld | DE SXF 4 | A |  | HC(2), NHC(2) | U, E, O |
+| Stuttgart | DE STR 4 | A |  | HC(2), NHC(2) | O |

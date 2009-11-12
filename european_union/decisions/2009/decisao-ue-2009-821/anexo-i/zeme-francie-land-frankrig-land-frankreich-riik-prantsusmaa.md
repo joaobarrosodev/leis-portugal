@@ -1,0 +1,37 @@
+#### Страна: ФРАНЦИЯ – Země: FRANCIE – Land: FRANKRIG – Land: FRANKREICH – Riik: PRANTSUSMAA – Χώρα: ΓΑΛΛIΑ – Country: FRANCE – País: FRANCIA – Pays: FRANCE – Paese: FRANCIA – Valsts: FRANCIJA – Šalis: PRANCŪZIJA – Ország: FRANCIAORSZÁG – Pajjiż: FRANZA – Land: FRANKRIJK – Kraj: FRANCJA – País: FRANÇA – Țara: FRANȚA – Krajina: FRANCÚZSKO – Država: FRANCIJA – Maa: RANSKA – Land: FRANKRIKE
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Bordeaux | FR BOD 4 | A |  | HC-T(1), HC-NT, NHC |  |
+| Bordeaux | FR BOD 1 | P |  | HC-NT |  |
+| Boulogne | FR BOL 1 | P |  | HC-T(1)(3), HC-NT(1)(3) |  |
+| Brest | FR BES 4 | A |  | HC-T(CH)(1)(2) |  |
+| Brest | FR BES 1 | P |  | HC-T(FR)(1), NHC-T(FR) |  |
+| Châteauroux-Déols | FR CHR 4 | A |  | HC-T(2) |  |
+| Concarneau – Douarnenez | FR COC 1 | P | Concarneau | HC-T(1)(3) |  |
+| Douarnenez | HC-T(FR)(1)(3) |  |  |  |  |
+| Deauville | FR DOL 4 | A |  |  | E |
+| Dunkerque | FR DKK 1 | P | Caraibes | HC-T(1), HC-NT |  |
+| Maison Blanche | NHC-NT |  |  |  |  |
+| Le Havre | FR LEH 1 | P | Route des Marais | HC-T(1), HC-NT, NHC |  |
+| Dugrand | HC-T(FR)(1)(2) |  |  |  |  |
+| EFBS | HC-T(FR)(1)(2) |  |  |  |  |
+| Fécamp | HC-NT(6), NHC-NT(6) |  |  |  |  |
+| Lorient | FR LRT 1 | P | CCIM | NHC-NT(4) |  |
+| Lyon-Saint Exupéry | FR LIO 4 | A |  | HC-T(1), HC-NT, NHC | O |
+| Marseille Port (15) | FR MRS 1 | P | Hangar 14 |  | E |
+| STEF | HC-T(1)(2), HC-NT(2) |  |  |  |  |
+| Marseille – Fos-sur-Mer | FR FOS 1 | P |  | HC-T(1), HC-NT, NHC |  |
+| Marseille aéroport | FR MRS 4 | A |  | HC-T(1), HC-NT | O |
+| Nantes – Saint-Nazaire | FR NTE 1 | P |  | HC-T(1), HC-NT, NHC-NT |  |
+| Nice | FR NCE 4 | A |  | HC-T(CH)(1)(2) | O |
+| Orly | FR ORY 4 | A | SFS | HC-T(1)(2), HC-NT(2), NHC |  |
+| Réunion Port Réunion | FR LPT 1 | P |  | HC(1), NHC |  |
+| Réunion Roland-Garros | FR RUN 4 | A |  | HC(1), NHC | O |
+| Roissy – Charles-de-Gaulle | FR CDG 4 | A | Air France | HC-T(1), HC-NT, NHC-NT |  |
+| France Handling | HC-T(1), HC-NT, NHC |  |  |  |  |
+| Station animalière |  | U, E, O(14) |  |  |  |
+| Rouen | FR URO 1 | P |  | HC-T(1)(2), HC-NT(2), NHC |  |
+| Sète | FR SET 1 | P | Frontignan | HC-T(1), HC-NT |  |
+| Toulouse-Blagnac | FR TLS 4 | A |  | HC-T(1)(2), HC-NT(2), NHC(2) | O |
+| Vatry | FR VRY 4 | A |  | HC-T(CH)(1)(2) |  |

@@ -1,0 +1,16 @@
+#### Страна: БЕЛГИЯ – Země: BELGIE – Land: BELGIEN – Land: BELGIEN – Riik: BELGIA – Χώρα: ΒΕΛΓΙΟ – Country: BELGIUM – País: BÉLGICA – Pays: BELGIQUE – Paese: BELGIO – Valsts: BEĻĢIJA – Šalis: BELGIJA – Ország: BELGIUM – Pajjiż: BELĠJU – Land: BELGIË – Kraj: BELGIA – País: BÉLGICA – Țara: BELGIA – Krajina: BELGICKO – Država: BELGIJA – Maa: BELGIA – Land: BELGIEN
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Antwerpen Anvers | BE ANR 1 | P | Kaai 650 | HC, NHC |  |
+|  | Kallo | HC, NHC |  |  |  |
+| Brussel–Zaventem Bruxelles–Zaventem | BE BRU 4 | A | Flight Care | HC-T(2) |  |
+| Flight Care 2 | NHC(2) | U, E, O |  |  |  |
+| Avia Partner | HC-T(2) |  |  |  |  |
+| WFS | HC-T(2) |  |  |  |  |
+| Swiss Port | HC-T(2) |  |  |  |  |
+| Gent Gand | BE GNE 1 | P |  | HC-NT(6), NHC-NT(6) |  |
+| Liège Luik | BE LGG 4 | A |  | HC, NHC-NT(2), NHC-T(FR) | U, E, O |
+| Oostende Ostende | BE OST 4 | A | IC-1 | HC(2) |  |
+| IC-2 |  | E |  |  |  |
+| Zeebrugge Zeebruges | BE ZEE 1 | P | OCHZ | HC(2), NHC(2) |  |

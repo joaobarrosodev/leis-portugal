@@ -1,0 +1,19 @@
+#### Страна: ДАНИЯ – Země: DÁNSKO – Land: DANMARK – Land: DÄNEMARK – Riik: TAANI – Χώρα: ΔΑΝIΑ – Country: DENMARK – País: DINAMARCA – Pays: DANEMARK – Paese: DANIMARCA – Valsts: DĀNIJA – Šalis: DANIJA – Ország: DÁNIA – Pajjiż: DANIMARKA – Land: DENEMARKEN – Kraj: DANIA – País: DINAMARCA – Țara: DANEMARCA – Krajina: DÁNSKO – Država: DANSKA – Maa: TANSKA – Land: DANMARK
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Aalborg 1 (Greenland Port) 1 | DK AAL 1a | P |  | HC-T(FR)(1)(2) |  |
+| Aalborg 2 (Greenland Port) | DK AAL 1b | P |  | HC(2), NHC(2) |  |
+| Århus | DK AAR 1 | P |  | HC(1)(2), NHC-T(FR) NHC-NT(2)(11) |  |
+| Esbjerg | DK EBJ 1 | P |  | HC-T(FR)(1)(2), NHC-T(FR)(2), NHC-NT(11) |  |
+| Fredericia | DK FRC 1 | P |  | HC(1)(2), NHC(2), NHC-NT(11) |  |
+| Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(3) |  |
+| Hirtshals | DK HIR 1 | P | Centre 1 | HC-T(FR)(1)(2) |  |
+| Centre 2 | HC-T(FR)(1)(2) |  |  |  |  |
+| Billund | DK BLL 4 | A |  | HC-T(1)(2), NHC(2) | U, E, O |
+| København | DK CPH 4 | A | Centre 1, SAS 1 (North) | HC(1)(2), NHC (*) |  |
+| Centre 2, SAS 2 (East) | HC (*), NHC(2) |  |  |  |  |
+| Centre 3 |  | U, E, O |  |  |  |
+| København | DK CPH 1 | P |  | HC(1), NHC-T(FR), NHC-NT |  |
+| Kolding | DK KOL 1 | P |  | NHC(11) |  |
+| Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3) |  |

@@ -1,0 +1,17 @@
+#### Страна: ГЪРЦИЯ – Země: ŘECKO – Land: GRÆKENLAND – Land: GRIECHENLAND – Riik: KREEKA – Χώρα: ΕΛΛAΣ – Country: GREECE – País: GRECIA – Pays: GRÈCE – Paese: GRECIA – Valsts: GRIEĶIJA – Šalis: GRAIKIJA – Ország: GÖRÖGORSZÁG – Pajjiż: GREĊJA – Land: GRIEKENLAND – Kraj: GRECJA – País: GRÉCIA – Țara: GRECIA – Krajina: GRÉCKO – Država: GRČIJA – Maa: KREIKKA – Land: GREKLAND
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Evzoni | GR EVZ 3 | R |  | HC, NHC-NT | U, E, O |
+| [▼M1](http://publications.europa.eu/resource/celex/32009D0822) |  |  |  |  |  |
+| Astakos | GR AST 1 | P |  | HC-T(FR)(2), HC-NT(2), NHC-NT |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
+| Athens International Airport | GR ATH 4 | A |  | HC(2), NHC-NT(2) | U, E, O |
+| Idomeni | GR EID 2 | F |  |  | U, E |
+| Kakavia | GR KKV 3 | R |  | HC(2), NHC-NT |  |
+| Neos Kafkassos | GR NKF 2 | F |  | HC(2), NHC-NT | U, E |
+| Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-NT | U, E |
+| Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E |
+| Pireas | GR PIR 1 | P |  | HC(2), NHC-NT |  |
+| Thessaloniki | GR SKG 4 | A |  | HC-T(CH)(2), NHC-NT | O |
+| Thessaloniki | GR SKG 1 | P |  | HC(2), NHC-NT |  |

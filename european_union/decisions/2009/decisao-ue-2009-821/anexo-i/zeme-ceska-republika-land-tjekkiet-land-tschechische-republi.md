@@ -1,0 +1,5 @@
+#### Страна: ЧЕШКА РЕПУБЛИКА – Země: ČESKÁ REPUBLIKA – Land: TJEKKIET – Land: TSCHECHISCHE REPUBLIK – Riik: TŠEHHI VABARIIK – Χώρα: ΤΣΕΧΙΚΗ ΔΗΜΟΚΡΑΤΙΑ – Country: CZECH REPUBLIC – País: REPÚBLICA CHECA – Pays: RÉPUBLIQUE TCHÈQUE – Paese: REPUBBLICA CECA – Valsts: ČEHIJA – Šalis: ČEKIJOS RESPUBLIKA – Ország: CSEH KÖZTÁRSASÁG – Pajjiż: REPUBBLIKA ĊEKA – Land: TSJECHIË – Kraj: REPUBLIKA CZESKA – País: REPÚBLICA CHECA – Țara: REPUBLICA CEHĂ – Krajina: ČESKÁ REPUBLIKA – Država: ČEŠKA – Maa: TŠEKKI – Land: TJECKIEN
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Praha-Ruzyně | CZ PRG 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) | E, O |

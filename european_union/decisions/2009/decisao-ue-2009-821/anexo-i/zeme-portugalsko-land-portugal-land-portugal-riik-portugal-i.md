@@ -1,0 +1,20 @@
+#### Страна: ПОРТУГАЛИЯ - Země: PORTUGALSKO – Land: PORTUGAL – Land: PORTUGAL – Riik: PORTUGAL – Χώρα: ΠΟΡΤΟΓΑΛIΑ – Country: PORTUGAL – País: PORTUGAL – Pays: PORTUGAL – Paese: PORTOGALLO – Valsts: PORTUGĀLE – Šalis: PORTUGALIJA – Ország: PORTUGÁLIA – Pajjiż: PORTUGALL – Land: PORTUGAL – Kraj: PORTUGALIA – País: PORTUGAL – Țara: PORTUGALIA – Krajina: PORTUGALSKO – Država: PORTUGALSKA – Maa: PORTUGALI – Land: PORTUGAL
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Aveiro | PT AVE 1 | P |  | HC-T(3) |  |
+| Faro | PT FAO 4 | A |  | HC-NT(2), HC-T(CH)(2) | O |
+| Funchal (Madeira) | PT FNC 4 | A |  | HC(2) |  |
+| Caniçal (Madeira) | PT CNL 1 | P |  | HC-T(2) |  |
+| Horta (Açores) | PT HOR 1 | P |  | HC-T(FR)(3) |  |
+| Lisboa | PT LIS 4 | A | Centre 1 | HC(2) | O |
+| Lisboa | PT LIS 1 | P | Liscont | HC(2), NHC |  |
+| Xabregas | HC, NHC-T(FR), NHC-NT |  |  |  |  |
+| Peniche | PT PEN 1 | P |  | HC-T(FR)(3) |  |
+| Ponta Delgada (Açores) | PT PDL 4 | A |  | NHC-NT |  |
+| Ponta Delgada (Açores) | PT PDL 1 | P |  | HC-T(FR)(3), NHC-T(FR)(3) |  |
+| Porto | PT OPO 4 | A |  | HC-T(2), NHC-NT(2) | O |
+| Porto | PT OPO 1 | P |  | HC(2), NHC-NT |  |
+| Setúbal | PT SET 1 | P |  | HC(2), NHC |  |
+| Sines | PT SIE 1 | P |  | HC(2), NHC |  |
+| Viana do Castelo | PT VDC 1 | P |  | HC-T(FR)(3) |  |

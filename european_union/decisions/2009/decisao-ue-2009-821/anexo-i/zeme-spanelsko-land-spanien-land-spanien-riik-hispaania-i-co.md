@@ -1,0 +1,66 @@
+#### Страна: ИСПАНИЯ – Země: ŠPANĚLSKO – Land: SPANIEN – Land: SPANIEN – Riik: HISPAANIA – Χώρα: ΙΣΠΑΝIΑ – Country: SPAIN – País: ESPAÑA – Pays: ESPAGNE – Paese: SPAGNA – Valsts: SPĀNIJA – Šalis: ISPANIJA – Ország: SPANYOLORSZÁG – Pajjiż: SPANJA – Land: SPANJE – Kraj: HISZPANIA – País: ESPANHA – Țara: SPANIA – Krajina: ŠPANIELSKO – Država: ŠPANIJA – Maa: ESPANJA – Land: SPANIEN
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| A Coruña–Laxe | ES LCG 1 | P | A Coruña | HC, NHC |  |
+| Laxe | HC |  |  |  |  |
+| Algeciras | ES ALG 1 | P | Productos | HC, NHC |  |
+| Animales |  | U, E, O |  |  |  |
+| Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O |
+| Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
+| Almería (*) | ES LEI 4 | A |  | HC(2), NHC(2) (*) | O (*) |
+| Almería | ES LEI 1 | P |  | HC, NHC-NT |  |
+| Asturias | ES AST 4 | A |  | HC(2) |  |
+| Barcelona | ES BCN 4 | A | Iberia | HC(2), NHC-T(CH)(2), NHC-NT(2) | O |
+| Flightcare | HC(2), NHC(2) | O |  |  |  |
+| Barcelona | ES BCN 1 | P |  | HC, NHC |  |
+| Bilbao | ES BIO 4 | A |  | HC(2), NHC(2), | O |
+| Bilbao | ES BIO 1 | P |  | HC, NHC |  |
+| Cádiz | ES CAD 1 | P |  | HC, NHC |  |
+| Cartagena | ES CAR 1 | P |  | HC, NHC |  |
+| Castellón | ES CAS 1 | P |  | HC, NHC |  |
+| Ciudad Real | ES CQM 4 | A |  | HC(2), NHC(2) |  |
+| Gerona | ES GRO 4 | A |  | HC(2), NHC(2) |  |
+| Gijón | ES GIJ 1 | P |  | HC, NHC |  |
+| Gran Canaria | ES LPA 4 | A |  | HC(2), NHC-NT(2) | O |
+| Huelva | ES HUV 1 | P | Puerto Interior | HC-T(FR), HC-T(CH) |  |
+| Puerto Exterior | NHC-NT |  |  |  |  |
+| Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
+| Animales |  | U, E, O |  |  |  |
+| Madrid | ES MAD 4 | A | Iberia | HC(2), NHC(2) | U, E, O |
+| Flightcare | HC(2), NHC-T(CH)(2), NHC-NT(2) | U, E, O |  |  |  |
+| PER4 | HC-T(CH)(2) |  |  |  |  |
+| WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
+| Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
+| Málaga | ES AGP 1 | P |  | HC, NHC | U, E, O |
+| Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
+| Palma de Mallorca | ES PMI 4 | A |  | HC-NT(2), HC-T(CH)(2), HC-T(FR)(2) (*) NHC-NT(2), NHC-T(CH)(2), NHC-T(FR)(2) (*) | O |
+| Santa Cruz de Tenerife | ES SCT 1 | P | Dársena | HC |  |
+| Dique | NHC | U, E, O |  |  |  |
+| Santander | ES SDR 4 | A |  | HC(2), NHC(2) |  |
+| Santander | ES SDR 1 | P |  | HC, NHC |  |
+| Santiago de Compostela | ES SCQ 4 | A |  | HC(2), NHC(2) |  |
+| San Sebastián (*) | ES EAS 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| Sevilla | ES SVQ 4 | A |  | HC(2), NHC(2) | O |
+| Sevilla | ES SVQ 1 | P |  | HC, NHC |  |
+| Tarragona | ES TAR 1 | P |  | HC, NHC |  |
+| Tenerife Norte | ES TFN 4 | A |  | HC(2) |  |
+| Tenerife Sur | ES TFS 4 | A | Productos | HC(2), NHC(2) |  |
+| Animales |  | U, E, O |  |  |  |
+| Valencia (*) | ES VLC 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
+| Valencia | ES VLC 1 | P |  | HC, NHC |  |
+| Vigo | ES VGO 4 | A |  | HC(2), NHC(2) |  |
+| Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
+| Pantalan 3 | HC-T(FR)(2)(3) |  |  |  |  |
+| Frioya | HC-T(FR)(2)(3) |  |  |  |  |
+| Frigalsa | HC-T(FR)(2)(3) |  |  |  |  |
+| Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
+| Vieirasa | HC-T(FR)(3) |  |  |  |  |
+| Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
+| Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
+| Vilagarcía–Ribeira–Caramiñal | ES RIB 1 | P | Vilagarcía | HC(2), NHC(2)(11) |  |
+| Ribeira | HC |  |  |  |  |
+| Caramiñal | HC |  |  |  |  |
+| Vitoria | ES VIT 4 | A | Productos | HC(2), NHC-NT(2), NHC-T(CH) |  |
+| Animales |  | U, E, O |  |  |  |
+| Zaragoza | ES ZAZ 4 | A |  | HC(2) |  |

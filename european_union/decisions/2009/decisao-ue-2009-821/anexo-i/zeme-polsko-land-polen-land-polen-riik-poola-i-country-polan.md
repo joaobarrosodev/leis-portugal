@@ -1,0 +1,17 @@
+#### Страна: ПОЛША – Země: POLSKO – Land: POLEN – Land: POLEN – Riik: POOLA – Χώρα: ΠΟΛΩΝIΑ – Country: POLAND – País: POLONIA – Pays: POLOGNE – Paese: POLONIA – Valsts: POLIJA – Šalis: LENKIJA – Ország: LENGYELORSZÁG – Pajjiż: POLONJA – Land: POLEN – Kraj: POLSKA – País: POLÓNIA – Țara: POLONIA – Krajina: POĽSKO – Država: POLJSKA – Maa: PUOLA – Land: POLEN
+
+| 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- |
+| Bezledy(13) | PL BEZ 3 | R |  | HC, NHC | U, E, O |
+| Dorohusk | PL DOR 3 | R |  | HC, NHC-T(FR), NHC-NT | O |
+| Gdańsk | PL GDN 1 | P |  | HC(2), NHC(2) |  |
+| Gdynia | PL GDY 1 | P | IC 1 | HC, NHC | U, E, O |
+| IC 2 | HC-T(FR)(2) |  |  |  |  |
+| Hrebenne | PL HRE 3 | R |  | HC, NHC |  |
+| Korczowa | PL KOC 3 | R |  | HC, NHC | U, E, O |
+| Kukuryki–Koroszczyn | PL KOR 3 | R |  | HC, NHC | U, E, O |
+| Kuźnica Białostocka(13) | PL KUB 3 | R |  | HC, NHC | U, E, O |
+| Świnoujście | PL SWI 1 | P |  | HC, NHC |  |
+| Szczecin | PL SZZ 1 | P |  | HC, NHC |  |
+| Terespol–Kobylany | PL TKO 2 | F |  | HC, NHC |  |
+| Warszawa Okęcie | PL WAW 4 | A |  | HC(2), NHC(2) | U, E, O |
