@@ -1,0 +1,3 @@
+###### Artigo 20.º — Certificados relativos à capacidade financeira
+
+Um Estado-Membro que exija dos seus nacionais determinadas condições em matéria de capacidade financeira, em complemento das previstas no artigo 7.º, deve aceitar como prova suficiente, para os nacionais de outros Estados-Membros, um certificado emitido por uma autoridade administrativa competente do Estado-Membro em que o gestor de transportes ou quaisquer outras pessoas pertinentes residiam habitualmente, comprovativo de que tais condições foram satisfeitas. O certificado deve conter as informações específicas consideradas no novo Estado-Membro de estabelecimento.

@@ -1,0 +1,9 @@
+###### Artigo 12.º — Controlos
+
+1. As autoridades competentes verificam se as empresas que autorizaram a exercer a actividade de transportador rodoviário continuam a preencher os requisitos previstos no artigo 3.º Para esse efeito, os Estados-Membros procedem a controlos das empresas classificadas como apresentando maior risco. Para atingir esse objectivo, os Estados-Membros alargam o sistema de classificação dos riscos por eles criado nos termos do artigo 9.º da Directiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CEE) n.º 3820/85 e (CEE) n.º 3821/85 do Conselho, quanto às disposições sociais no domínio das actividades de transporte rodoviário [([^10])](http://publications.europa.eu/resource/cellar/7be1e9c2-c8f1-421f-acdc-3d7562495a7f.0019.03/DOC_1#ntr10-L_2009300PT.01005101-E0010), a todas as infracções identificadas no artigo 6.º do presente regulamento.
+
+2. Até 31 de Dezembro de 2014, os Estados-Membros procedem a controlos, pelo menos de cinco em cinco anos, para verificar se as empresas preenchem os requisitos previstos no artigo 3.º
+
+As medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, relativas a um adiamento das datas referidas no primeiro parágrafo são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 25.º
+
+3. Sempre que a Comissão o exija, e em casos devidamente justificados, os Estados-Membros procedem a controlos individuais para verificar se as empresas preenchem os requisitos de acesso à actividade de transportador rodoviário. Os Estados-Membros informam a Comissão dos resultados desses controlos, bem como das medidas tomadas caso se tenha verificado que uma empresa deixou de preencher os requisitos previstos no presente regulamento.
