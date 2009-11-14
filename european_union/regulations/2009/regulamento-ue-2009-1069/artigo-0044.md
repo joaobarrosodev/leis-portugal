@@ -1,0 +1,7 @@
+###### Artigo 44.º — Procedimento de aprovação
+
+1. A autoridade competente só pode aprovar os estabelecimentos ou instalações quando, antes do início das suas actividades, uma visita ao local tiver demonstrado que esses estabelecimentos ou instalações cumprem os requisitos relevantes estabelecidos nos termos do artigo 27.º.
+
+2. A autoridade competente pode conceder aprovação condicional se a visita ao local revelar que o estabelecimento ou instalação cumpre todos os requisitos em matéria de infra-estruturas e equipamento com vista a assegurar a aplicação dos procedimentos operacionais em conformidade com o presente regulamento. A aprovação final só pode ser concedida se uma nova visita ao local, realizada no prazo de três meses a contar da data de concessão da aprovação condicional, revelar que o estabelecimento ou instalação satisfaz os demais requisitos referidos no n.º 1. Se tiverem sido efectuados progressos nítidos, mas o estabelecimento ou instalação ainda não satisfizer todos os requisitos aplicáveis, a autoridade competente pode prorrogar a aprovação condicional. Esta não deve, todavia, ser válida por um período total superior a seis meses.
+
+3. Os operadores devem garantir que um estabelecimento ou instalação deixa de operar se a autoridade competente retirar a sua aprovação ou, em caso de aprovação condicional, se a não prorrogar ou não conceder a aprovação definitiva.
