@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Medidas de acompanhamento
 
-1. Para efeitos da presente directiva, os Estados-Membros e a Comissão devem cooperar, sempre que adequado, em estreita colaboração com a Agência Europeia da Segurança Marítima, tendo em conta o programa de acção relativo à poluição marinha acidental ou deliberada previsto na Decisão n.º 2850/2000/CE ([^7^](http://publications.europa.eu/resource/cellar/3a2c65be-15e2-4e91-986a-21a64a3b48c0.0017.03/DOC_1#E0007)), e, se for caso disso, a aplicação da Directiva 2000/59/CE, para:
+1. Para efeitos da presente directiva, os Estados-Membros e a Comissão devem cooperar, sempre que adequado, em estreita colaboração com a Agência Europeia da Segurança Marítima, tendo em conta o programa de acção relativo à poluição marinha acidental ou deliberada previsto na Decisão n.º 2850/2000/CE ([^7^](http://publications.europa.eu/resource/cellar/cb650ed9-d5df-41e5-8949-70fd543f4323.0018.03/DOC_1#E0007)), e, se for caso disso, a aplicação da Directiva 2000/59/CE, para:
 
 a) Desenvolver os sistemas de informação necessários à aplicação efectiva da presente directiva;
 
