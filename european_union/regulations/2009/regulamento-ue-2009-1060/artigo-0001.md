@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objecto
+
+O presente regulamento introduz uma abordagem regulamentar comum destinada a reforçar a integridade, a transparência, a responsabilidade, a boa governação e a fiabilidade das actividades das agências de notação de risco, contribuindo para a qualidade das notações de risco emitidas na Comunidade e dessa forma para o funcionamento eficiente do mercado interno e garantindo um elevado nível de protecção dos consumidores e dos investidores. O presente regulamento define as condições de emissão de notações de risco e regras aplicáveis à organização e conduta das agências de notação de risco, a fim de promover a sua independência e evitar conflitos de interesses.
