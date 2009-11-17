@@ -1,0 +1,7 @@
+###### Artigo 80.º
+
+1. Os Estados-Membros exigem que as sociedades de investimento e, para cada um dos fundos comuns de investimento por si geridos, as sociedades gestoras que vendam unidades de participação dos OICVM aos investidores directamente ou através de uma pessoa singular ou colectiva que actue em seu nome ou sob a sua plena e incondicional responsabilidade forneçam aos investidores informações fundamentais respeitantes a esses OICVM com suficiente antecedência relativamente à subscrição proposta de unidades de participação de tais OICVM.
+
+2. Os Estados-Membros exigem que as sociedades de investimento e, para cada um dos fundos comuns de investimento por si geridos, as sociedades gestoras que não vendam unidades de participação dos OICVM aos investidores, nem directamente nem através de pessoa singular ou colectiva que actue em seu nome ou sob a sua plena e incondicional responsabilidade prestem aos fabricantes de produtos e aos intermediários que vendam ou aconselhem investimentos nesses OICVM ou em produtos com exposição aos mesmos as informações fundamentais destinadas aos investidores, a pedido dos mesmos. Os Estados-Membros exigem que os intermediários que vendam ou aconselhem investimentos nesses OICVM prestem aos seus clientes ou potenciais clientes informações fundamentais destinadas aos investidores.
+
+3. As informações fundamentais destinadas aos investidores serão a estes prestadas gratuitamente.

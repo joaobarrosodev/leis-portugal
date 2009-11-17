@@ -1,0 +1,5 @@
+###### Artigo 67.º
+
+1. Se o OICVM de alimentação e o OICVM principal estiverem estabelecidos no mesmo Estado-Membro, as autoridades competentes informam de imediato o OICVM de alimentação de qualquer decisão, medida, observação relativa ao incumprimento das condições estabelecidas no presente capítulo ou informação comunicada por força do n.º 1 do artigo 106.º que diga respeito ao OICVM principal ou, se for caso disso, à sua sociedade gestora, depositário ou auditor.
+
+2. Se o OICVM principal e o OICVM de alimentação estiverem estabelecidos em Estados-Membros diferentes, as autoridades competentes do Estado-Membro de origem do OICVM principal comunicam de imediato às autoridades competentes do Estado-Membro de origem do OICVM de alimentação qualquer decisão, medida, observação relativa ao incumprimento das condições estabelecidas no presente capítulo ou informação comunicada por força do n.º 1 do artigo 106.º que diga respeito ao OICVM principal ou, se for caso disso, à sua sociedade gestora, depositário ou auditor. Estas últimas autoridades informam, por sua vez, de imediato o OICVM de alimentação.

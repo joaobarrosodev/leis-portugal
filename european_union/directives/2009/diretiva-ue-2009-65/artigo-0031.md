@@ -1,0 +1,5 @@
+###### Artigo 31.º
+
+O Estado-Membro de origem da sociedade de investimento estabelece as normas prudenciais que devem cumprir a todo o momento as sociedades de investimento que não tenham designado uma sociedade gestora autorizada nos termos da presente directiva.
+
+Em especial, e tendo também em conta a natureza da sociedade de investimento, as autoridades competentes do respectivo Estado-Membro de origem exigem que a sociedade possua uma boa organização administrativa e contabilística e disponha de mecanismos de controlo e segurança em matéria de tratamento electrónico de dados, bem como de procedimentos de controlo interno adequados, incluindo, em especial, regras relativas às transacções pessoais dos seus empregados ou à detenção ou gestão de investimentos em instrumentos financeiros, para investirem o seu capital inicial e que garantam, pelo menos, que cada transacção em que a sociedade participe possa ser reconstituída quanto à sua origem, às partes nela envolvidas, à sua natureza e ao momento e local em que foi efectuada, e que os activos da sociedade de investimento sejam investidos de acordo com os documentos constitutivos e com a legislação em vigor.
