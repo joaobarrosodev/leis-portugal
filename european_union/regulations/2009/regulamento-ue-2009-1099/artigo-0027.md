@@ -1,0 +1,9 @@
+###### Artigo 27.º — Relatórios
+
+1. Até 8 de Dezembro de 2014, a Comissão transmite ao Parlamento Europeu e ao Conselho um relatório sobre a possibilidade de introduzir determinados requisitos de protecção dos peixes no momento da occisão, tendo em conta os aspectos de bem-estar dos animais, assim como os impactos socioeconómicos e ambientais. Se necessário, o relatório é acompanhado de propostas legislativas destinadas a alterar o regulamento mediante a inclusão de regras específicas para a protecção dos peixes no momento da occisão.
+
+Na pendência da adopção dessas medidas, os Estados-Membros podem manter ou adoptar disposições nacionais de protecção dos peixes no momento do abate ou da occisão, informando a Comissão de tais disposições.
+
+2. Até 8 de Dezembro de 2012, a Comissão transmite ao Parlamento Europeu e ao Conselho um relatório sobre os sistemas de imobilização de bovinos por inversão ou outra posição não natural. Esse relatório baseia-se nos resultados de um estudo científico comparativo entre estes sistemas e os sistemas de imobilização em que os bovinos são mantidos na posição vertical e tem em conta os aspectos de bem-estar dos animais, assim como as implicações socioeconómicas, incluindo a aceitabilidade por parte das comunidades religiosas e a segurança dos operadores. Se necessário, o relatório é acompanhado de propostas legislativas destinadas a alterar o presente regulamento, relativas aos sistemas de imobilização por inversão ou outra posição não natural.
+
+3. Até 8 de Dezembro de 2013, a Comissão transmite ao Parlamento Europeu e ao Conselho um relatório sobre os diversos métodos de atordoamento de aves de capoeira e, em particular, os tanques de imersão múltiplos para aves, tendo em conta os aspectos de bem-estar dos animais, assim como os impactos socioeconómicos e ambientais.
