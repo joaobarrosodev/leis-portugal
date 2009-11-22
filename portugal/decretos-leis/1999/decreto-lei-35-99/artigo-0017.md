@@ -1,5 +1,7 @@
-###### Artigo 17.º — Serviços regionais
+###### Artigo 17.º — Serviços regionais de saúde mental da infância e da adolescência
 
-1 - Sem prejuízo do disposto no artigo 7.º, consideram-se serviços regionais de saúde mental os departamentos de pedopsiquiatria e de saúde mental infantil e juvenil dos Hospitais de D. Estefânia e Central e Especializado de Crianças Maria Pia e do Centro Hospitalar de Coimbra, bem como os Centros Regionais de Alcoologia de Lisboa, de Coimbra e do Porto.
+1 - Sem prejuízo do disposto no artigo 7.º e da reestruturação da rede hospitalar, consideram-se serviços regionais os departamentos ou serviços de saúde mental da infância e da adolescência dos Centros Hospitalares de Lisboa Central, de Coimbra e do Porto, aos quais compete garantir, para além das valências especializadas de âmbito regional, os cuidados de saúde mental à população de crianças e jovens das áreas geodemográficas em que eles não estão disponíveis e enquanto tal se verificar.
 
-2 - Aos departamentos hospitalares referidos no número anterior, bem como aos serviços regionais de saúde mental que venham a ser criados sob a forma de departamento hospitalar, é aplicável o disposto nos artigos 12.º a 14.º, com as necessárias adaptações.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2009-483170), em vigor a partir de 2009-11-22

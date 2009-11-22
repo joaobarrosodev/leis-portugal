@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Âmbito de aplicação](artigo-0001-a.md)
+
 [Artigo 2.º — Princípios gerais](artigo-0002.md)
 
 [Artigo 3.º — Conselho Nacional de Saúde Mental](artigo-0003.md)
@@ -26,7 +28,7 @@
 
 ### Capítulo III — Serviços locais
 
-[Artigo 10.º — Serviços locais](artigo-0010.md)
+[Artigo 10.º — Serviços locais de saúde mental](artigo-0010.md)
 
 [Artigo 11.º — Forma de organização](artigo-0011.md)
 
@@ -38,15 +40,19 @@
 
 [Artigo 15.º — Criação dos serviços locais de saúde mental](artigo-0015.md)
 
-### Capítulo IV — Hospitais psiquiátricos
+### Capítulo IV — Hospitais e centros hospitalares psiquiátricos
 
-[Artigo 16.º — Atribuições dos hospitais psiquiátricos](artigo-0016.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 304/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2009-483170), em vigor a partir de 2009-11-22
+
+[Artigo 16.º — Atribuições dos hospitais e centros hospitalares psiquiátricos](artigo-0016.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 17.º — Serviços regionais](artigo-0017.md)
+[Artigo 17.º — Serviços regionais de saúde mental da infância e da adolescência](artigo-0017.md)
 
 [Artigo 18.º — Integração da prestação de cuidados de saúde mental](artigo-0018.md)
+
+[Artigo 18.º-A — Articulação intersectorial](artigo-0018-a.md)
 
 [Artigo 19.º — Legislação subsidiária](artigo-0019.md)
 

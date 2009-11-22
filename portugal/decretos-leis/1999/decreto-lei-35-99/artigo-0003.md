@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Conselho Nacional de Saúde Mental
 
-1 - O Conselho Nacional de Saúde Mental é o órgão consultivo em matéria de saúde mental, ao qual compete emitir parecer e apresentar propostas e recomendações, a pedido do Ministro da Saúde ou por sua iniciativa, designadamente sobre:
+1 - O Conselho Nacional de Saúde Mental é o órgão consultivo em matéria de saúde mental, ao qual compete emitir pareceres e apresentar propostas e recomendações, a pedido do membro do Governo responsável pela área da saúde ou por sua iniciativa, designadamente sobre:
 
 a) Os princípios e objectivos em que deve assentar a definição da política de saúde mental;
 
@@ -14,28 +14,34 @@ e) A formação e investigação em saúde mental.
 
 2 - O Conselho Nacional de Saúde Mental tem a seguinte composição:
 
-a) Um presidente, designado pelo Ministro da Saúde;
+a) Um presidente, designado pelo membro do Governo responsável pela área da saúde;
 
-b) Um representante do Ministério da Justiça;
+b) Dois representantes designados pelo membro do Governo responsável pelas áreas do trabalho e da solidariedade social, sendo um representativo da área da segurança social e outro da área do emprego;
 
-c) Dois representantes do Ministério do Trabalho e da Solidariedade, sendo um da área da segurança social e outro do emprego;
+c) Um representante designado pelo membro do Governo responsável pela área da justiça;
 
-d) O director dos Serviços de Psiquiatria e Saúde Mental, da Direcção-Geral da Saúde;
+d) O coordenador nacional da Saúde Mental;
 
-e) Um representante do Serviço de Prevenção e Tratamento da Toxicodependência;
+e) Um representante da Administração Central do Sistema de Saúde, I. P.;
 
-f) Os presidentes dos conselhos regionais de saúde mental;
+f) Um representante do Instituto da Droga e da Toxicodependência, I. P.;
 
-g) Quatro enfermeiros, dois psicólogos, dois técnicos de serviço social e um representante dos restantes grupos profissionais, propostos pelos respectivos pares dos conselhos regionais de saúde mental e devendo pelo menos dois pertencer a serviços de saúde mental da infância e da adolescência;
+g) Dois representantes designados pelo membro do Governo responsável pela área da saúde, sendo um representativo da área dos cuidados de saúde primários e outro da área dos cuidados continuados integrados;
 
-h) Um representante do Colégio de Psiquiatria e outro do Colégio de Psiquiatria da Infância e da Adolescência, da Ordem dos Médicos;
+h) Os presidentes dos conselhos regionais de saúde mental;
 
-i) Cinco representantes de cinco sociedades científicas da área da saúde mental, propostas pela Direcção-Geral da Saúde, sendo pelo menos um do sector da infância e da adolescência;
+i) Quatro enfermeiros, dois psicólogos, dois técnicos de serviço social e um representante dos restantes grupos profissionais, propostos pelos respectivos pares dos conselhos regionais de saúde mental e devendo pelo menos dois pertencer a serviços de saúde mental da infância e da adolescência;
 
-j) Um representante das instituições particulares de solidariedade social com intervenção na área da saúde mental;
+j) Um representante do Colégio de Psiquiatria e outro do Colégio de Psiquiatria da Infância e da Adolescência, da Ordem dos Médicos;
 
-l) Dois representantes dos institutos religiosos com intervenção na área da saúde mental;
+l) Cinco representantes de cinco sociedades científicas da área da saúde mental, propostas pelo Alto Comissariado da Saúde/Coordenação Nacional da Saúde Mental (ACS/CNSM), sendo pelo menos um do sector da infância e da adolescência;
 
-m) Dois representantes das associações de familiares e utentes dos serviços de saúde mental.
+m) Um representante da Confederação Nacional das Instituições de Solidariedade Social, um representante da União das Misericórdias Portuguesas e um representante da União das Mutualidades Portuguesas;
+
+n) Dois representantes dos institutos religiosos com intervenção na área da saúde mental;
+
+o) Dois representantes das associações de familiares e utentes dos serviços de saúde mental.
 
 3 - O mandato dos membros do Conselho Nacional de Saúde Mental é de três anos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 304/2009 - Diário da República n.º 205/2009, Série I de 2009-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/304-2009-483170), em vigor a partir de 2009-11-22
