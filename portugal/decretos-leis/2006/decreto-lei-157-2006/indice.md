@@ -16,11 +16,19 @@
 
 [Artigo 4.º — Remodelação ou restauro profundos](artigo-0004.md)
 
-[Artigo 5.º — Denúncia ou suspensão para remodelação ou restauro](artigo-0005.md)
+[Artigo 5.º — Vicissitudes contratuais em caso de remodelação, restauro ou demolição do locado](artigo-0005.md)
 
 [Artigo 6.º — Denúncia para remodelação ou restauro](artigo-0006.md)
 
 [Artigo 7.º — Denúncia para demolição](artigo-0007.md)
+
+[Artigo 8.º — Efectivação da denúncia](artigo-0008.md)
+
+[Artigo 9.º — Suspensão](artigo-0009.md)
+
+[Artigo 10.º — Efectivação da suspensão](artigo-0010.md)
+
+[Artigo 11.º — Edificação em prédio rústico](artigo-0011.md)
 
 ##### Subsecção II — Iniciativa do município
 
@@ -119,3 +127,5 @@
 [Artigo 49.º — Norma revogatória](artigo-0049.md)
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
+
+[Assinatura](assinatura.md)

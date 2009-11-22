@@ -1,13 +1,17 @@
 ###### Artigo 25.º — Denúncia no arrendamento para habitação
 
-1 - Em caso de denúncia para realização de obras de remodelação ou restauro profundo ou para demolição do prédio, o arrendatário habitacional tem o direito de ser realojado, devendo na petição inicial da acção ser indicado o local destinado ao realojamento e a respectiva renda.
+1 - Em caso de denúncia do contrato de arrendamento para realização de obras de remodelação ou restauro profundo ou para demolição do prédio, que ocorre mediante acção judicial, o arrendatário habitacional tem o direito de ser realojado, devendo na petição inicial da acção ser indicado o local destinado ao realojamento e a respectiva renda.
 
-2 - O realojamento é feito no mesmo concelho e em condições análogas às que o arrendatário já detinha, não podendo o local a tal destinado encontrar-se em estado de conservação mau ou péssimo.
+2 - O direito ao realojamento do arrendatário referido no número anterior implica que o realojamento ocorra no mesmo concelho e em condições análogas às que o arrendatário já detinha, não podendo o local a tal destinado encontrar-se em estado de conservação mau ou péssimo.
 
-3 - A sentença fixa a renda a pagar pelo novo alojamento, a qual é determinada nos termos do artigo 31.º do NRAU, bem como o faseamento aplicável, nos termos dos artigos 38.º e seguintes da mesma lei.
+3 - Na contestação da acção judicial de denúncia do contrato de arrendamento, o arrendatário pode invocar as circunstâncias previstas nas alíneas a) e b) do n.º 3 do artigo 37.º do NRAU.
 
-4 - Na contestação da acção de denúncia, o arrendatário pode invocar as circunstâncias previstas nas alíneas a) e b) do n.º 3 do artigo 37.º do NRAU.
+4 - Na contestação da acção judicial de denúncia do contrato de arrendamento, o arrendatário pode igualmente optar entre o realojamento, nos termos do presente artigo, e o recebimento da indemnização prevista no n.º 2 do artigo 6.º, a qual tem por limite mínimo o valor correspondente a 24 vezes a retribuição mínima mensal garantida.
 
-5 - A morte do arrendatário realojado é causa de caducidade do arrendamento, devendo o locado ser restituído no prazo de seis meses a contar do decesso.
+5 - A sentença da acção judicial referida no n.º 1 fixa o prazo para a celebração de novo contrato de arrendamento, a renda a pagar pelo novo alojamento, a qual é determinada nos termos do artigo 31.º do NRAU, bem como o faseamento aplicável, nos termos dos artigos 38.º e seguintes do mesmo regime.
 
-6 - O arrendatário pode, na contestação, optar entre o realojamento nos termos dos números anteriores e o recebimento da indemnização prevista na alínea a) do n.º 1 do artigo 6.º, a qual tem por limite mínimo o valor correspondente a 24 vezes a retribuição mínima mensal garantida.
+6 - Após a sentença referida no número anterior deve ser celebrado novo contrato de arrendamento, nos termos do n.º 2.
+
+7 - A morte do arrendatário realojado é causa de caducidade do contrato de arrendamento referido no número anterior, devendo o locado ser restituído no prazo de seis meses a contar do decesso.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 306/2009 - Diário da República n.º 206/2009, Série I de 2009-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/306-2009-483154), em vigor a partir de 2009-11-22
