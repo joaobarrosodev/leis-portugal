@@ -1,0 +1,3 @@
+###### Artigo 26.º — Protectores de fitotoxicidade e agentes sinérgicos já presentes no mercado
+
+Até 14 de Dezembro de 2014, é aprovado, pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 79.º, um regulamento que estabeleça um programa de trabalho para a revisão progressiva dos agentes sinérgicos e dos protectores de fitotoxicidade existentes no mercado à data da entrada em vigor desse regulamento. Esse regulamento deve incluir os requisitos em matéria de dados, incluindo medidas para reduzir ao mínimo os ensaios em animais, e os procedimentos de notificação, avaliação e tomada de decisões. Deve exigir aos interessados que apresentem todos os dados necessários aos Estados-Membros, à Comissão e à Autoridade num prazo determinado.

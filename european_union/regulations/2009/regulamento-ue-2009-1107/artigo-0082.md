@@ -1,0 +1,3 @@
+###### Artigo 82.º — Cláusula de revisão
+
+Até 14 de Dezembro de 2014, a Comissão deve apresentar um relatório ao Parlamento Europeu e ao Conselho sobre o funcionamento do reconhecimento mútuo das autorizações e, em especial, sobre a aplicação pelos Estados-Membros do disposto no n.º 3 do artigo 36.º e no n.º 2 do artigo 50.º, a divisão da Comunidade em três zonas, a aplicação dos critérios de aprovação das substâncias activas, protectores de fitotoxicidade e agentes sinérgicos previstos no anexo II e o seu impacto na diversificação e competitividade da agricultura, bem como na saúde humana e no ambiente. O relatório pode ser acompanhado, se necessário, de propostas legislativas adequadas para alterar essas disposições.
