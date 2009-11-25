@@ -20,8 +20,8 @@ Para efeitos da presente directiva, entende-se por:
 
 9. Os termos «águas de superfície» e «águas subterrâneas» têm a mesma acepção que na Directiva 2000/60/CE;
 
-10. «Pesticida»: a) Produto fitofarmacêutico na acepção do Regulamento (CE) n.º 1107/2009; b) Um produto biocida tal como definido na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação no mercado de produtos biocidas [([^19])](http://publications.europa.eu/resource/cellar/7999c7a0-ec46-4e57-95e0-1d692de9d9a5.0018.02/DOC_1#ntr19-L_2009309PT.01007101-E0019).
+10. «Pesticida»:
 
 a) Produto fitofarmacêutico na acepção do Regulamento (CE) n.º 1107/2009;
 
-b) Um produto biocida tal como definido na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação no mercado de produtos biocidas [([^19])](http://publications.europa.eu/resource/cellar/7999c7a0-ec46-4e57-95e0-1d692de9d9a5.0018.02/DOC_1#ntr19-L_2009309PT.01007101-E0019).
+b) Um produto biocida tal como definido na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação no mercado de produtos biocidas ([^19^](http://publications.europa.eu/resource/cellar/251ab03c-e728-41d4-951b-0d0bb0b346c5.0018.03/DOC_1#E0019)).

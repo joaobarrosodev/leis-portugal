@@ -2,13 +2,13 @@
 
 1. Os Estados-Membros asseguram que os equipamentos de aplicação de pesticidas utilizados a título profissional sejam inspeccionados a intervalos regulares. Os intervalos entre as inspecções não devem exceder cinco anos até 2020 nem três anos após essa data.
 
-2. Até 14 de Dezembro de 2016, os Estados-Membros asseguram que tenha sido efectuada pelo menos uma inspecção dos equipamentos de aplicação de pesticidas. Após essa data, só os equipamentos de aplicação de pesticidas que tenham sido aprovados numa inspecção poderão ser utilizados a título profissional.
+[**►C1**](http://publications.europa.eu/resource/celex/32009L0128R%2801%29) 2. Até 26 de Novembro de 2016, os Estados-Membros asseguram**◄** que tenha sido efectuada pelo menos uma inspecção dos equipamentos de aplicação de pesticidas. Após essa data, só os equipamentos de aplicação de pesticidas que tenham sido aprovados numa inspecção poderão ser utilizados a título profissional.
 
 Os novos equipamentos devem ser inspeccionados pelo menos uma vez nos cinco anos subsequentes à sua aquisição.
 
 3. Em derrogação dos n.^os^ 1 e 2 e após uma avaliação de risco para a saúde humana e o ambiente, incluindo uma avaliação da escala de utilização dos equipamentos, os Estados-Membros podem:
 
-a) Aplicar diferentes prazos e intervalos entre inspecções aos equipamentos de aplicação de pesticidas não utilizados para pulverização, aos equipamentos de aplicação manual de pesticidas ou aos pulverizadores de dorso, e aos equipamentos de aplicação suplementares que tenham um nível de utilização reduzido, que devem constar dos planos de acção nacionais previstos no artigo 4.º; Em circunstância alguma podem os equipamentos de aplicação suplementares a seguir indicados ser considerados como tendo um nível de utilização reduzido: i) Equipamentos de pulverização acoplados em comboios ou aeronaves; ii) Pulverizadores com barra de pulverização com largura superior a 3 m, incluindo pulverizadores com barra acoplados a semeadores;
+a) Aplicar diferentes prazos e intervalos entre inspecções aos equipamentos de aplicação de pesticidas não utilizados para pulverização, aos equipamentos de aplicação manual de pesticidas ou aos pulverizadores de dorso, e aos equipamentos de aplicação suplementares que tenham um nível de utilização reduzido, que devem constar dos planos de acção nacionais previstos no artigo 4.º;
 
 i) Equipamentos de pulverização acoplados em comboios ou aeronaves;
 
