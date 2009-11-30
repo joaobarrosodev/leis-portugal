@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-12-23 | leis-portugal (ato por identificar) |
+| 2009-11-30 | DIRECTIVA 2006/112/CE DO CONSELHO de 28 de Novembro de 2006 e mais 1 ato |

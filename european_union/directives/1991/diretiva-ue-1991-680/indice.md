@@ -2,32 +2,20 @@
 
 [preambulo](preambulo.md)
 
-[Artigo 1.º](artigo-0001.md)
-
-[Artigo 28.oA — Âmbito de aplicação](artigo-0028-a.md)
-
-[Artigo 28.oB — Lugar das operações](artigo-0028-b.md)
-
-[Artigo 28.oC — Isenções](artigo-0028-c.md)
-
-[Artigo 28.oD — Facto gerador e exigibilidade do imposto](artigo-0028-d.md)
-
-[Artigo 28.oE — Matéria colectável e taxa aplicável](artigo-0028-e.md)
-
-[Artigo 28.oF — Direito à dedução](artigo-0028-f.md)
-
-[Artigo 28.oG — Devedores de imposto](artigo-0028-g.md)
-
-[Artigo 28.oH — Obrigações dos devedores](artigo-0028-h.md)
-
-[Artigo 28.oI — Regime especial para as pequenas empresas](artigo-0028-i.md)
-
-[Artigo 28.oJ — Regime comum forfetário para os ►C2:PT:NOT) produtores ◄ agrícolas](artigo-0028-j.md)
-
-[Artigo 28.oK — Disposições diversas](artigo-0028-k.md)
-
 [Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+## Notas
 
-[Artigo 4.º](artigo-0004.md)
+> ([^1^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0010)) JO n.º L 354 de 30.12.1974, p. 6.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0011)) JO n.º L 382 de 31.12.1988, p. 40.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0012)) JO n.º L 105 de 23.4.1983, p. 38.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0013)) JO n.º L 105 de 23.4.1983, p. 64.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0014)) JO n.º L 348 de 29.11.1989, p. 28.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0015)) JO n.º L 133 de 4.6.1969, p. 6.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/af09c14d-38e0-430b-bacf-c0d207ceaa52.0014.02/DOC_1#src.E0016)) JO n.º L 94 de 16.4.1991, p. 24.
