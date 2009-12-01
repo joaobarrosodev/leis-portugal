@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-07-22 | Regulamento (CE) n. o 690/2008 da Comissão, de 4 de Julho de 2008 |
+| 2009-12-01 | REGULAMENTO (CE) N. o 823/2009 |

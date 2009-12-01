@@ -8,13 +8,11 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade [([^1])](http://publications.europa.eu/resource/cellar/2b383d6d-0b68-4484-b174-45830f966ee1.0018.03/DOC_1#ntr1-L_2008193PT.01000101-E0001), nomeadamente o n.º 1, primeiro parágrafo da alínea h), do artigo 2.º,
+Tendo em conta a Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000, relativa às medidas de protecção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([^1^](http://publications.europa.eu/resource/cellar/dd1c16f9-71ad-416c-8f80-7440f18affc4.0018.03/DOC_1#E0001)), nomeadamente o n.º 1, primeiro parágrafo da alínea h), do artigo 2.º,
 
 Tendo em conta os pedidos apresentados pela Irlanda, Espanha, Itália, Chipre, Lituânia, Malta, Áustria, Portugal, Eslovénia e Eslováquia,
 
-Considerando o seguinte:
-
-(1) A Directiva 2001/32/CE da Comissão, de 8 de Maio de 2001, que reconhece zonas protegidas na Comunidade expostas a riscos fitossanitários específicos e que revoga a Directiva 92/76/CEE [([^2])](http://publications.europa.eu/resource/cellar/2b383d6d-0b68-4484-b174-45830f966ee1.0018.03/DOC_1#ntr2-L_2008193PT.01000101-E0002) foi por várias vezes alterada de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, com uma preocupação de clareza, proceder à reformulação da referida directiva.
+(1) A Directiva 2001/32/CE da Comissão, de 8 de Maio de 2001, que reconhece zonas protegidas na Comunidade expostas a riscos fitossanitários específicos e que revoga a Directiva 92/76/CEE ([^2^](http://publications.europa.eu/resource/cellar/dd1c16f9-71ad-416c-8f80-7440f18affc4.0018.03/DOC_1#E0002)) foi por várias vezes alterada de modo substancial. Devendo ser introduzidas novas alterações, é conveniente, com uma preocupação de clareza, proceder à reformulação da referida directiva.
 
 (2) Em conformidade com a Directiva 2000/29/CE, podem ser definidas «zonas protegidas» expostas a riscos fitossanitários específicos, que podem beneficiar de protecção especial, em condições compatíveis com o mercado interno. Essas zonas foram definidas pela Directiva 2001/32/CE da Comissão.
 
