@@ -1,6 +1,6 @@
 ### NORMAS DE BIOSSEGURANÇA APLICÁVEIS AOS LABORATÓRIOS E ESTABELECIMENTOS QUE MANIPULAM O VÍRUS DA FEBRE AFTOSA
 
-1. Os laboratórios e estabelecimentos que manipulam o vírus vivo da febre aftosa devem observar, pelo menos, os requisitos mínimos estabelecidos nas Normas mínimas aplicáveis aos laboratórios que manipulam o vírus da febre aftosa *in vitro* e *in vivo*, da Comissão Europeia de Luta contra a Febre Aftosa — 26.ª sessão, Roma, Abril de 1985, na sua versão de 1993.
+1. Os laboratórios e estabelecimentos que manipulam o vírus vivo da febre aftosa devem observar, pelo menos, os requisitos estabelecidos nas Normas mínimas aplicáveis aos laboratórios que manipulam o vírus da febre aftosa *in vitro* e *in vivo*, constantes do apêndice 10 do relatório adoptado pela 38.ª Sessão Geral da Comissão Europeia de Controlo da Febre Aftosa (EuFMD) em 29 de Abril de 2009, em Roma («normas de biossegurança»).
 
 2. Os laboratórios e estabelecimentos que manipulam o vírus vivo da febre aftosa devem ser sujeitos a, pelo menos, duas inspecções em cada cinco anos, uma das quais efectuada sem aviso prévio.
 

@@ -4,6 +4,8 @@
 | --- | --- | --- |
 | Código ISO | Nome |  |
 | DE | Alemanha | Intervet International GmbH, Köln |
-| FR | França | Merial, S.A.S., Laboratoire IFFA, Lyon |
+| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) ————— |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32006D0552) |  |  |
 | GB | Reino Unido | Merial, S.A.S., Pirbright Laboratory, Pirbright |
-| NL | Países Baixos | CIDC-Lelystad, Central Institute for Animal Disease Control, Lelystad |
+| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) |  |  |
+| NL | Países Baixos | Lelystad Biologicals BV, Lelystad |

@@ -2,7 +2,7 @@
 
 As funções e obrigações dos laboratórios nacionais a que se refere o artigo 68.º são, no que diz respeito à febre aftosa e a outras doenças vesiculosas, as seguintes:
 
-1. Todos os laboratórios nacionais que manipulam o vírus vivo da febre aftosa devem funcionar em condições de elevada segurança, estabelecidas nas Normas mínimas aplicáveis aos laboratórios que manipulam o vírus da febre aftosa *in vitro* e *in vivo*, da Comissão Europeia de Controlo da Febre Aftosa — 26.ª sessão, Roma, Abril de 1985, conforme alteradas pelo apêndice 6 (ii) do Relatório da 30.ª sessão, Roma, 1993.
+1. Todos os laboratórios nacionais que manipulam o vírus vivo da febre aftosa devem observar, pelo menos, os requisitos estabelecidos nas normas de biossegurança referidas no ponto 1 do anexo XII.
 
 2. Os laboratórios nacionais devem prestar um serviço contínuo de diagnóstico das doenças virais vesiculosas e dispor do equipamento e competências necessários para um diagnóstico inicial rápido.
 

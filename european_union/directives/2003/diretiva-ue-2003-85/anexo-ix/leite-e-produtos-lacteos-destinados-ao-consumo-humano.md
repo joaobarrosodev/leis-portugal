@@ -2,13 +2,13 @@
 
 Os tratamentos que se seguem são reconhecidos como dando garantias suficientes no que diz respeito à destruição do vírus da febre aftosa no leite e nos produtos lácteos destinados ao consumo humano. Devem ser sempre tomadas as precauções necessárias para evitar o contacto do leite e dos produtos lácteos com qualquer fonte potencial de vírus da febre aftosa após a transformação.
 
-1. O leite destinado ao consumo humano deve ser submetido a, pelo menos, um dos seguintes tratamentos: 1.1. Esterilização a um nível de pelo menos F03; 1.2. Tratamento UHT ([^42^](http://publications.europa.eu/resource/cellar/4be27419-17a4-4c57-8527-024b5245c089.0017.03/DOC_1#E0042)); 1.3. Tratamento HTST ([^43^](http://publications.europa.eu/resource/cellar/4be27419-17a4-4c57-8527-024b5245c089.0017.03/DOC_1#E0043)) aplicado duas vezes ao leite com pH igual ou superior a 7,0; 1.4. Tratamento HTST do leite com pH inferior a 7,0; 1.5. Tratamento HTST, associado a um dos seguintes tratamentos físicos: 1.5.1. Redução do pH para menos de 6 durante pelo menos uma hora, ou 1.5.2. Aquecimento adicional, a uma temperatura igual ou superior a 72 °C, associado a secagem.
+1. O leite destinado ao consumo humano deve ser submetido a, pelo menos, um dos seguintes tratamentos: 1.1. Esterilização a um nível de pelo menos F03; 1.2. Tratamento UHT ([^42^](http://publications.europa.eu/resource/cellar/a51eafca-a9ba-44b1-9ba8-512c20aabbb8.0018.03/DOC_1#E0042)); 1.3. Tratamento HTST ([^43^](http://publications.europa.eu/resource/cellar/a51eafca-a9ba-44b1-9ba8-512c20aabbb8.0018.03/DOC_1#E0043)) aplicado duas vezes ao leite com pH igual ou superior a 7,0; 1.4. Tratamento HTST do leite com pH inferior a 7,0; 1.5. Tratamento HTST, associado a um dos seguintes tratamentos físicos: 1.5.1. Redução do pH para menos de 6 durante pelo menos uma hora, ou 1.5.2. Aquecimento adicional, a uma temperatura igual ou superior a 72 °C, associado a secagem.
 
 1.1. Esterilização a um nível de pelo menos F03;
 
-1.2. Tratamento UHT ([^42^](http://publications.europa.eu/resource/cellar/4be27419-17a4-4c57-8527-024b5245c089.0017.03/DOC_1#E0042));
+1.2. Tratamento UHT ([^42^](http://publications.europa.eu/resource/cellar/a51eafca-a9ba-44b1-9ba8-512c20aabbb8.0018.03/DOC_1#E0042));
 
-1.3. Tratamento HTST ([^43^](http://publications.europa.eu/resource/cellar/4be27419-17a4-4c57-8527-024b5245c089.0017.03/DOC_1#E0043)) aplicado duas vezes ao leite com pH igual ou superior a 7,0;
+1.3. Tratamento HTST ([^43^](http://publications.europa.eu/resource/cellar/a51eafca-a9ba-44b1-9ba8-512c20aabbb8.0018.03/DOC_1#E0043)) aplicado duas vezes ao leite com pH igual ou superior a 7,0;
 
 1.4. Tratamento HTST do leite com pH inferior a 7,0;
 

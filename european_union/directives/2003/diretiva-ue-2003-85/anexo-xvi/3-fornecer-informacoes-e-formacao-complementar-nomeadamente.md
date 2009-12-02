@@ -14,6 +14,6 @@
 
 6. Cooperar com os laboratórios nacionais de referência dos países candidatos em conformidade com o presente anexo.
 
-7. Funcionar de acordo com condições reconhecidas de segurança estrita em relação à doença, tal como indicado nas Normas mínimas aplicáveis aos laboratórios que manipulam o vírus da febre aftosa in vitro e in vivo, referidas no anexo XII da presente directiva, da Comissão Europeia de Controlo da Febre Aftosa — 26.ª sessão, Roma, Abril de 1985, conforme alteradas pelo apêndice 6 (ii) do Relatório da 30.ª sessão, Roma, 1993.
+7. O Laboratório Nacional de Referência deve observar, pelo menos, os requisitos estabelecidos nas normas de biossegurança referidas no ponto 1 do anexo XII.
 
 8. Prestar a assistência necessária à Comissão em relação às medidas de segurança que os laboratórios nacionais devem adoptar no que respeita ao diagnóstico da febre aftosa.

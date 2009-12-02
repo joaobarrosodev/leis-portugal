@@ -11,11 +11,15 @@
 | DK | Dinamarca | Danmarks Tekniske Universitet, Veterinærinstituttet Afdeling for Virologi, Lindholm Danish Technical University, Veterinary Institute, Department of Virology, Lindholm | Dinamarca Finlândia Suécia |
 | EL | Grécia | Ινστιτούτο αφθώδους πυρετού, Αγία Παρασκευή Αττικής | Grécia |
 | ES | Espanha | Laboratorio Central de Sanidad Animal, Madrid | Espanha |
-| FR | França | Agence française de sécurité sanitaire des aliments (AFSSA) — Laboratoire d’études et de recherches en pathologie bovine et hygiène des viandes, Lyon — Laboratoire d’études et de recherches en pathologie animale et zoonoses, Maisons-Alfort | França |
+| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) |  |  |  |
+| FR | França | Agence française de sécurité sanitaire des aliments (AFSSA), Laboratoire d’études et de recherches en pathologie animale et zoonoses, Maisons-Alfort | França |
+| [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | HU | Hungria | Országos Állategészségügyi Intézet (OÁI), Budapest | Hungria |
 | IT | Itália | Istituto zooprofilattico sperimentale della Lombardia e dell'Emilia-Romagna, Brescia | Itália Chipre |
 | LT | Lituânia | Nacionalinė veterinarijos laboratorija, Vilnius | Lituânia |
-| NL | Países Baixos | Central Veterinary Institute of Wageningen UR, Lelystad | Países Baixos |
+| [▼M5](http://publications.europa.eu/resource/celex/32009D0869) |  |  |  |
+| NL | Países Baixos | Centraal Veterinair Instituut, Lelystad (CVI-Lelystad) | Países Baixos |
+| [▼M4](http://publications.europa.eu/resource/celex/32008D0339) |  |  |  |
 | PL | Polónia | Zakład Pryszczycy Państwowego Instytutu Weterynaryjnego – Państwowego Instytutu Badawczego, Zduńska Wola | Polónia |
 | RO | Roménia | Institutul de Diagnostic și Sănătate Animală, București | Roménia |
 | UK | Reino Unido | Institute for Animal Health, Pirbright | Reino Unido Estónia Finlândia Irlanda Letónia Malta Eslovénia Suécia |
