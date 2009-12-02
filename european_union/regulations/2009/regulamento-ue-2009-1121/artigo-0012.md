@@ -1,0 +1,5 @@
+###### Artigo 12.º — Pagamento
+
+1. Sem prejuízo do disposto no artigo 29.º do Regulamento (CE) n.º 73/2009, a ajuda à batata para fécula é paga, pelo Estado-Membro em cujo território esteja situada a exploração que entregue as batatas para o fabrico de fécula, aos agricultores que tenham entregado à fecularia todas as quantidades que tenham obtido na campanha de comercialização, no prazo máximo de quatro meses a contar da data de apresentação da prova referida no artigo 11.º do presente regulamento e desde que tenham sido respeitadas as condições referidas no artigo 10.º do presente regulamento.
+
+2. A partir do dia 1 de Dezembro da campanha de comercialização, os Estados-Membros podem efectuar adiantamentos com base nas diferentes partes da quantidade de batatas para fécula entregues por cada agricultor à fecularia a título da campanha de comercialização em causa. Os adiantamentos são efectuados para a quantidade de batatas para fécula entregue em relação à qual tenha sido apresentada a prova referida no artigo 11.º, desde que tenham sido respeitadas as condições referidas no artigo 10.º.

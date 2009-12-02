@@ -1,0 +1,5 @@
+###### Artigo 36.º — Zonas elegíveis para o prémio por cabra
+
+Os critérios referidos no artigo 101.º, n.º 2, do Regulamento (CE) n.º 73/2009 encontram-se preenchidos nas zonas indicadas no anexo III do presente regulamento.
+
+No entanto, os Estados-Membros devem verificar regularmente se esses critérios continuam a estar preenchidos em todas as zonas indicadas no anexo III que se situem nos respectivos territórios. Na sequência dessa verificação, os Estados-Membros comunicam à Comissão a necessidade de alterar o anexo III, se for caso disso, antes do dia 31 de Julho do ano anterior àquele a que a alteração se aplica. Essa comunicação deve, nomeadamente, precisar as zonas, ou partes de zonas, indicadas no anexo III que deixaram de satisfazer os critérios referidos no artigo 101.º, n.º 2, do Regulamento (CE) n.º 73/2009, bem como as zonas que satisfaçam esses critérios, mas não constem ainda do mesmo anexo III. Os Estados-Membros justificam pormenorizadamente à Comissão as propostas de novas zonas que apresentem.
