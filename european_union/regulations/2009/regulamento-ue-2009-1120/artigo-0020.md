@@ -1,0 +1,5 @@
+###### Artigo 20.º — Transferência de terras arrendadas
+
+1. Um agricultor que receba por transferência, seja por venda ou por arrendamento de seis ou mais anos, gratuitamente ou por um preço simbólico ou por herança ou herança antecipada, uma exploração ou parte de exploração que tenha estado arrendada a um terceiro durante o período de referência, da parte de um agricultor que se tenha reformado da actividade agrícola ou falecido antes da data para apresentação de pedidos a título do regime de pagamento único durante o primeiro ano de aplicação do regime, pode receber direitos ao pagamento, calculados dividindo um montante de referência, estabelecido pelo Estado-Membro de acordo com critérios objectivos e de modo a garantir igualdade de tratamento dos agricultores e a evitar distorções do mercado e da concorrência, por um número de hectares inferior ou igual ao número de hectares da exploração ou parte de exploração que recebeu.
+
+2. O agricultor referido no n.º 1 pode ser qualquer pessoa que receba, por herança ou herança antecipada, a exploração ou parte de exploração referida no n.º 1.

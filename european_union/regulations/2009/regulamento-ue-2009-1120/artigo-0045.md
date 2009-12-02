@@ -1,0 +1,5 @@
+###### Artigo 45.º — Desvantagens específicas que afectam os agricultores nos sectores dos produtos lácteos, da carne de bovino, das carnes de ovino e de caprino e do arroz
+
+1. Ao estabelecerem as condições de elegibilidade para o apoio específico destinado a compensar desvantagens específicas que afectem os agricultores nos sectores dos produtos lácteos, da carne de bovino, das carnes de ovino e de caprino e do arroz em zonas economicamente vulneráveis ou ambientalmente sensíveis ou, nesses mesmos sectores, relativas a tipos de agricultura economicamente vulneráveis, previsto no artigo 68.º, n.º 1, alínea b), do Regulamento (CE) n.º 73/2009, os Estados-Membros definem as zonas economicamente vulneráveis e/ou ambientalmente sensíveis e/ou os tipos de agricultura economicamente vulneráveis elegíveis para apoio, tendo nomeadamente em conta as estruturas e condições de produção correspondentes.
+
+2. O apoio específico não pode basear-se em flutuações dos preços de mercado nem ser equivalente a um sistema de pagamentos compensatórios.

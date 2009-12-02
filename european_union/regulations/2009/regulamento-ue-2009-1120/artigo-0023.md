@@ -1,0 +1,3 @@
+###### Artigo 23.º — Actos administrativos e decisões judiciais
+
+Quando uma decisão judicial definitiva ou um acto administrativo definitivo emanado da autoridade competente de um Estado-Membro reconheça a um agricultor direitos ao pagamento ou a um aumento de valor dos direitos existentes, o agricultor recebe o número e valor de direitos ao pagamento estabelecidos na decisão ou no acto administrativo em causa, numa data a fixar pelo Estado-Membro, não posterior ao último dia do prazo para a apresentação de pedidos a título do regime de pagamento único que se siga à data da decisão ou do acto, tendo em conta a aplicação dos artigos 34.º e/ou 35.º do Regulamento (CE) n.º 73/2009.
