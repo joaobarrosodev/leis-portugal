@@ -11,9 +11,14 @@
 | Hirtshals | DK HIR 1 | P | Centre 1 | HC-T(FR)(1)(2) |  |
 | Centre 2 | HC-T(FR)(1)(2) |  |  |  |  |
 | Billund | DK BLL 4 | A |  | HC-T(1)(2), NHC(2) | U, E, O |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | København | DK CPH 4 | A | Centre 1, SAS 1 (North) | HC(1)(2), NHC (*) |  |
 | Centre 2, SAS 2 (East) | HC (*), NHC(2) |  |  |  |  |
 | Centre 3 |  | U, E, O |  |  |  |
+| Centre 4 | HC(2) |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | København | DK CPH 1 | P |  | HC(1), NHC-T(FR), NHC-NT |  |
 | Kolding | DK KOL 1 | P |  | NHC(11) |  |
-| Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3), NHC(6) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

@@ -11,6 +11,7 @@
 | Swiss Port | HC-T(2) |  |  |  |  |
 | Gent Gand | BE GNE 1 | P |  | HC-NT(6), NHC-NT(6) |  |
 | Liège Luik | BE LGG 4 | A |  | HC, NHC-NT(2), NHC-T(FR) | U, E, O |
-| Oostende Ostende | BE OST 4 | A | IC-1 | HC(2) |  |
-| IC-2 |  | E |  |  |  |
-| Zeebrugge Zeebruges | BE ZEE 1 | P | OCHZ | HC(2), NHC(2) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Zeebrugge | BE ZEE 1 | P |  | HC(2), NHC(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

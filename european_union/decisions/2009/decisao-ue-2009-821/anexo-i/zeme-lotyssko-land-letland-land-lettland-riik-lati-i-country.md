@@ -9,6 +9,8 @@
 | Rēzekne(13) | LV REZ 2 | F |  | HC(2), NHC-NT(2) |  |
 | Rīga (*Riga port*) | LV RIX 1a | P | Kravu termināls | HC(2), NHC(2), HC-T(FR)(2), HC-NT(2) |  |
 | Rīga (*BFT*) | LV RIX 1b | P |  | HC-T(FR)(2) |  |
-| Rīga (*Baltmarine Terminal*) | LV BTM 1 | P |  | HC-T(FR)(2) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Riga (Baltmarine Terminal) (*) | LV BTM 1 | P |  | HC-T(FR)(2) (*) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Terehova(13) | LV TER 3 | R |  | HC, NHC-NT | E, O |
 | Ventspils | LV VNT 1 | P |  | HC(2), NHC(2) |  |

@@ -10,13 +10,17 @@
 | Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O |
 | Brescia Montichiari | IT MCH 4 | A |  | HC(2), NHC(2) |  |
 | Brindisi | IT BDS 1 | P |  | HC |  |
-| Civitavecchia | IT CVV 1 | P |  | HC-T(2) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Civitavecchia | IT CVV 1 | P |  | HC(2), NHC(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Genova | IT GOA 1 | P | Calata Sanità (terminal Sech) | HC(2), NHC-NT(2) |  |
 | Nino Ronco (terminal Messina) | NHC-NT(2) |  |  |  |  |
 | Porto di Voltri (Voltri) | HC(2), NHC-NT(2) |  |  |  |  |
 | Ponte Paleocapa | NHC-NT(6) |  |  |  |  |
 | Genova | IT GOA 4 | A |  | HC(2), NHC(2) | O |
-| Gioia Tauro | IT GIT 1 | P |  | HC, NHC |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Gioia Tauro | IT GIT 1 | P |  | HC(2), NHC-NT(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | La Spezia | IT SPE 1 | P |  | HC, NHC | U, E |
 | Livorno-Pisa | IT LIV 1 | P | Porto Commerciale | HC, NHC-NT |  |
 | Sintermar | HC, NHC |  |  |  |  |
@@ -50,4 +54,6 @@
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
 | Venezia | IT VCE 1 | P |  | HC-T, NHC-NT |  |
 | Verona | IT VRN 4 | A |  | HC(2), NHC(2) |  |
-| Vado Ligure Savona port | IT VDL 1 | P |  | HC(2), NHC-NT(2) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Vado Ligure Savona | IT VDL 1 | P |  | HC(2),NHC-NT(2) |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

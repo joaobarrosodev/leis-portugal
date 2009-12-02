@@ -7,7 +7,9 @@
 | Funchal (Madeira) | PT FNC 4 | A |  | HC(2) |  |
 | Caniçal (Madeira) | PT CNL 1 | P |  | HC-T(2) |  |
 | Horta (Açores) | PT HOR 1 | P |  | HC-T(FR)(3) |  |
-| Lisboa | PT LIS 4 | A | Centre 1 | HC(2) | O |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
+| Lisboa | PT LIS 4 | A |  | HC(2), NHC-NT(2) | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Lisboa | PT LIS 1 | P | Liscont | HC(2), NHC |  |
 | Xabregas | HC, NHC-T(FR), NHC-NT |  |  |  |  |
 | Peniche | PT PEN 1 | P |  | HC-T(FR)(3) |  |

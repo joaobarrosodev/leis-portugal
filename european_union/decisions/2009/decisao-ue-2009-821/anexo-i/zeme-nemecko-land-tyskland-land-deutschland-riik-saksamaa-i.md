@@ -16,12 +16,15 @@
 | Frigo Altenwerder | HC |  |  |  |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
 | Hannover–Langenhagen | DE HAJ 4 | A |  | HC(2), NHC(2) | O |
-| Kiel | DE KEL 1 | P |  | HC, NHC |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Köln | DE CGN 4 | A |  | HC(2), NHC(2) | O |
 | Leipzig-Halle Flughafen | DE LEJ 4 | A |  | HC(2), NHC(2) | U, E, O |
-| Lübeck | DE LBC 1 | P |  | HC, NHC | E(14) |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | München | DE MUC 4 | A |  | HC(2), NHC(2) | O |
 | Rostock | DE RSK 1 | P |  | HC, NHC | U, E, O |
-| Rügen | DE MUK 1 | P |  | HC(3) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Schönefeld | DE SXF 4 | A |  | HC(2), NHC(2) | U, E, O |
 | Stuttgart | DE STR 4 | A |  | HC(2), NHC(2) | O |
