@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-01-06 | Aviso do Banco de Portugal n.º 6/99 |
+| 2009-12-02 | Aviso do Banco de Portugal n.º 12/2009 |
