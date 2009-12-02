@@ -1,0 +1,7 @@
+###### Artigo 58.º — Reduções e exclusões nos casos de sobredeclaração
+
+Se, relativamente a um grupo de culturas, a superfície declarada para efeitos de um regime de ajuda «superfícies», com excepção das ajudas à batata para fécula e às sementes previstas no título IV, capítulo 1, secções 2 e 5, do Regulamento (CE) n.º 73/2009, exceder a superfície determinada em conformidade com o artigo 57.º do presente regulamento, a ajuda é calculada com base na superfície determinada, diminuída do dobro da diferença constatada se esta for superior a 3 % ou a 2 hectares, mas não superior a 20 % da superfície determinada.
+
+Se a diferença constatada for superior a 20 % da superfície determinada, não é concedida qualquer ajuda «superfícies» relativamente ao grupo de culturas em causa.
+
+Se a diferença for superior a 50 %, o agricultor é excluído uma vez mais da ajuda num montante correspondente à diferença entre a superfície declarada e a superfície determinada em conformidade com o artigo 57.º do presente regulamento. Esse montante é deduzido em conformidade com o artigo 5.º-B do Regulamento (CE) n.º 885/2006 do Conselho [([^20])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr20-L_2009316PT.01006501-E0020). Se o montante não puder ser totalmente deduzido em conformidade com esse artigo nos três anos civis seguintes ao ano em que a diferença seja constatada, o saldo é anulado.

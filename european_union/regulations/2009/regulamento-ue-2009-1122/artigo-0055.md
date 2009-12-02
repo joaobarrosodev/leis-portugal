@@ -1,0 +1,5 @@
+###### Artigo 55.º — Não declaração de todas as superfícies
+
+1. Se, relativamente a um determinado ano, um agricultor não declarar todas as superfícies a que se refere o artigo 13.º, n.º 8, e a diferença entre a superfície total declarada no pedido único, por um lado, e a soma da superfície declarada com a superfície total das parcelas não declaradas, por outro, exceder 3 % da superfície declarada, o montante total dos pagamentos directos a esse agricultor relativamente ao ano em causa é reduzido numa percentagem que pode ir até 3 %, dependendo da gravidade da omissão.
+
+2. O n.º 1 é igualmente aplicável aos pagamentos relativos aos regimes previstos nos artigos 85.º-P, 103.º-Q e 103.º-R do Regulamento (CE) n.º 1234/2007, se o agricultor estiver sujeito a obrigações de condicionalidade em conformidade com os artigos 85.º-T e 103.º-Z desse regulamento. A percentagem de redução é aplicada ao montante total a pagar, dividido pelo número de anos referido nos artigos 85.º-T e 103.º-Z do mesmo regulamento.

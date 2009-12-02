@@ -1,0 +1,5 @@
+###### Artigo 79.º — Base de cálculo das reduções decorrentes da modulação, da disciplina financeira e da condicionalidade
+
+1. As reduções decorrentes da modulação previstas nos artigos 7.º e 10.º do Regulamento (CE) n.º 73/2009 e, se for caso disso, no artigo 1.º do Regulamento (CE) n.º 378/2007 do Conselho [([^22])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr22-L_2009316PT.01006501-E0022), bem como a redução decorrente da disciplina financeira prevista no artigo 11.º do Regulamento (CE) n.º 73/2009 e a redução prevista no artigo 8.º, n.º 1, do mesmo regulamento, são aplicáveis à soma dos pagamentos a que o agricultor tenha direito ao abrigo dos diferentes regimes de apoio enumerados no anexo I do Regulamento (CE) n.º 73/2009, em conformidade com o procedimento previsto no artigo 78.º do presente regulamento.
+
+2. O montante do pagamento resultante da aplicação do n.º 1 serve de base para o cálculo de eventuais reduções a aplicar por incumprimento das obrigações decorrentes da condicionalidade, em conformidade com o título IV, capítulo III.

@@ -1,0 +1,17 @@
+###### Artigo 4.º — Manutenção das terras ocupadas por pastagens permanentes ao nível do agricultor
+
+1. Se se constatar que a proporção referida no artigo 3.º, n.º 1, do presente regulamento está a diminuir, o Estado-Membro em causa impõe, a nível nacional ou regional, aos agricultores que se candidatem a ajudas a título de qualquer dos regimes de pagamentos directos enumerados no anexo I do Regulamento (CE) n.º 73/2009, a obrigação de não reafectar a outras utilizações, sem autorização prévia, terras ocupadas com pastagens permanentes.
+
+Se a autorização referida no primeiro parágrafo ficar subordinada à condição de que uma determinada superfície de terras seja convertida em pastagens permanentes, essas terras, em derrogação da definição estabelecida no artigo 2.º, n.º 2, são consideradas pastagens permanentes a partir do primeiro dia da reafectação. Essas superfícies são ocupadas com erva ou outras forrageiras herbáceas durante cinco anos consecutivos após a data de conversão.
+
+2. Se se constatar que a obrigação referida no artigo 3.º, n.º 2, do presente regulamento não pode ser cumprida, o Estado-Membro em causa, para além das medidas tomadas em conformidade com o n.º 1 do presente artigo, impõe, a nível nacional ou regional, aos agricultores que se candidatem a ajudas a título de qualquer dos regimes de pagamentos directos enumerados no anexo I do Regulamento (CE) n.º 73/2009 e que disponham de terras, anteriormente ocupadas por pastagens permanentes, que tenham sido reafectadas a outras utilizações, a obrigação de reconverter terras em pastagens permanentes.
+
+A referida obrigação é aplicável no respeitante às terras reafectadas a outras utilizações desde o início do período de 24 meses que antecede a data-limite para a apresentação do pedido único no Estado-Membro em causa, nos termos do artigo 11.º, n.º 2, do presente regulamento.
+
+Nesse caso, os agricultores procedem à reconversão em pastagens permanentes de uma percentagem da superfície em causa, ou convertem em pastagens permanentes uma superfície de igual extensão. Essa percentagem é calculada com base na superfície reafectada pelo agricultor a outras utilizações e na superfície necessária para restabelecer o equilíbrio.
+
+Contudo, caso as terras em causa tenham sido objecto de cedência após terem sido reafectadas a outras utilizações, a obrigação só é aplicável se a cedência tiver sido posterior à entrada em vigor do Regulamento (CE) n.º 796/2004.
+
+Em derrogação do artigo 2, n.º 2, as superfícies convertidas ou reconvertidas em pastagens permanentes são consideradas como «pastagens permanentes» a partir do primeiro dia dessa conversão ou reconversão. Essas superfícies são ocupadas com erva ou outras forrageiras herbáceas durante cinco dias consecutivos após a data de conversão.
+
+3. As obrigações impostas aos agricultores nos termos dos n.^os^ 1 e 2 não são aplicáveis caso as terras tenham sido convertidas pelos agricultores em pastagens permanentes no quadro de programas criados no âmbito dos Regulamentos (CEE) n.º 2078/92 [([^14])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr14-L_2009316PT.01006501-E0014), (CE) n.º 1257/1999 [([^15])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr15-L_2009316PT.01006501-E0015) e (CE) n.º 1698/2005 do Conselho [([^16])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr16-L_2009316PT.01006501-E0016).

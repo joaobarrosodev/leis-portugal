@@ -1,0 +1,11 @@
+###### Artigo 23.º — Apresentação tardia
+
+1. Excepto em casos de força maior e circunstâncias excepcionais nos termos do artigo 75.º, a apresentação dos pedidos de ajuda a título do presente regulamento depois dos prazos correspondentes dá origem a uma redução, de 1 % por dia útil, dos montantes a que o agricultor teria direito no caso de apresentação atempada do pedido.
+
+Sem prejuízo de medidas específicas a tomar pelos Estados-Membros no que respeita à necessidade de apresentação de qualquer documento comprovativo em tempo útil para possibilitar a programação e execução de controlos efectivos, o primeiro parágrafo é também aplicável relativamente a qualquer documento, contrato ou declaração a apresentar à autoridade competente nos termos dos artigos 12.º e 13.º, sempre que tais documentos, contratos ou declarações sejam constitutivos da elegibilidade para a ajuda em questão. Nesse caso, a redução aplica-se ao montante pagável a título da ajuda em causa.
+
+Se o atraso for superior a 25 dias, o pedido não é admissível.
+
+2. Excepto em casos de força maior e circunstâncias excepcionais nos termos do artigo 75.º, a apresentação de uma alteração a um pedido único depois da última data prevista no artigo 14.º, n.º 2, dá origem a uma redução, de 1 % por dia útil, dos montantes relativos à utilização real das parcelas agrícolas em causa.
+
+Só são admissíveis alterações a um pedido único até à última data de apresentação tardia de um pedido único especificada no n.º 1, terceiro parágrafo. No entanto, sempre que essa data seja anterior ou idêntica à última data prevista no artigo 14.º, n.º 2, não são admissíveis as alterações a um pedido único depois da data prevista no artigo 14.º, n.º 2.

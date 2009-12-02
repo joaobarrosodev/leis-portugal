@@ -1,0 +1,5 @@
+###### Artigo 33.º — Elementos dos controlos in loco
+
+Os controlos *in loco* incidem em todas as parcelas agrícolas relativamente às quais sejam pedidas ajudas no âmbito dos regimes de ajuda enumerados no anexo I do Regulamento (CE) n.º 73/2009, com excepção das abrangidas por pedidos de ajuda às sementes nos termos do artigo 87.º do mesmo regulamento. No entanto, a determinação efectiva das superfícies como parte do controlo *in loco* pode limitar-se a uma amostra de, pelo menos, 50 % das parcelas agrícolas para as quais tenham sido apresentados pedidos ao abrigo dos regimes de ajuda estabelecidos nos títulos III, IV e V do Regulamento (CE) n.º 73/2009, desde que a amostra garanta um nível fiável e representativo do controlo, tanto quanto à superfície verificada como à ajuda pedida. Se este controlo da amostra revelar anomalias, é aumentada a amostra de parcelas agrícolas efectivamente inspeccionadas.
+
+Os Estados-Membros podem utilizar a teledetecção em conformidade com o artigo 35.º e, se possível, as técnicas utilizadas nos sistemas globais de navegação por satélite.

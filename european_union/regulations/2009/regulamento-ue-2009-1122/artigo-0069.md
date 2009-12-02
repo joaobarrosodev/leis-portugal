@@ -1,0 +1,5 @@
+###### Artigo 69.º — Constatações relativas ao apoio específico
+
+No que diz respeito aos pagamentos a conceder a título de o apoio específico, os Estados-Membros prevêm, para cada medida, reduções e exclusões essencialmente equivalentes às estabelecidas no presente título. Caso sejam concedidos pagamentos por superfície ou por animal, aplica-se, *mutatis mutantis*, o disposto no presente título. Além disso, se for caso disso, é aplicado, *mutatis mutandis*, o artigo 18.º do Regulamento (CE) n.º 1975/2006 da Comissão [([^21])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr21-L_2009316PT.01006501-E0021).
+
+No que diz respeito às provas fornecidas por serviços, organismos ou organizações a que se refere o artigo 29.º, n.º 2, do presente regulamento, se se constatar que foram fornecidas provas incorrectas por negligência grave ou deliberadamente, o Estado-Membro em causa aplica as sanções nacionais adequadas. Se tais irregularidades forem constatadas uma segunda vez, é retirado ao serviço, organismo ou organização em causa, pelo período de pelo menos um ano, o direito de fornecer provas para efeitos de prémio.

@@ -1,0 +1,3 @@
+###### Artigo 68.º — Declarações e certificados incorrectos emitidos por matadouros
+
+No que diz respeito às declarações ou certificados emitidos por matadouros em relação com o prémio especial para a carne de bovino previsto no artigo 110.º, n.º 6, do Regulamento (CE) n.º 73/2009, e o prémio ao abate previsto no artigo 116.º desse regulamento, se se constatar que um matadouro emitiu uma declaração ou um certificado incorrectos por negligência grave ou deliberadamente, o Estado-Membro aplica as sanções nacionais adequadas. Se tais irregularidades forem constatadas uma segunda vez, é retirado ao matadouro em causa, pelo período de pelo menos um ano, o direito de emitir declarações ou certificados para efeitos de prémio.

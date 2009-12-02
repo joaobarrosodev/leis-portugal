@@ -1,0 +1,3 @@
+###### Artigo 62.º — Reduções e exclusões relativas ao pagamento específico para o algodão
+
+Sem prejuízo das reduções ou exclusões que devam ser aplicadas em conformidade com os artigos 58.º ou 60.º do presente regulamento, se se constatar que um agricultor não respeitou as obrigações decorrentes do artigo 30.º, n.^os^ 1 e 2, do Regulamento (CE) n.º 1121/2009, esse agricultor perde o direito ao acréscimo da ajuda previsto no artigo 92.º, n.º 2, do Regulamento (CE) n.º 73/2009. Além disso, no que respeita ao agricultor em causa, a ajuda ao algodão por hectare elegível, em conformidade com o artigo 90.º do Regulamento (CE) n.º 73/2009, é diminuída do montante do acréscimo previsto no artigo 92.º, n.º 2, desse regulamento.
