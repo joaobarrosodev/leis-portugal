@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1969-06-28 | Regulamento (CEE) nº 1191/69 do Conselho, de 26 de Junho de 1969 |
+| 2009-12-03 | leis-portugal (ato por identificar) |
