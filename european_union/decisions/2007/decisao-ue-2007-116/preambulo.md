@@ -12,7 +12,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta a Directiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações electrónicas (Directiva-Quadro) ([^1^](http://publications.europa.eu/resource/cellar/38f4abb2-59a9-4752-96c9-7627d4f9d6f7.0017.03/DOC_1#E0001)), nomeadamente o n.º 4 do artigo 10.º,
+Tendo em conta a Directiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações electrónicas (Directiva-Quadro) ([^1^](http://publications.europa.eu/resource/cellar/049b6057-bac5-4187-94c2-086766d53f89.0019.03/DOC_1#E0001)), nomeadamente o n.º 4 do artigo 10.º,
 
 (1) É de toda a conveniência que os cidadãos dos Estados-Membros, incluindo os viajantes e os deficientes, possam aceder a certos serviços que possuem um valor social utilizando os mesmos números, reconhecíveis em todos os Estados-Membros. Neste momento existe uma manta de retalhos de regimes de numeração e marcação nos Estados-Membros, não estando em vigor qualquer regime comum de numeração que reserve os mesmos números de telefone para tais serviços na Comunidade. É necessária, pois, uma acção comunitária para suprir essa lacuna.
 
@@ -24,7 +24,7 @@ Tendo em conta a Directiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 
 
 (5) Pode ser necessário impor condições específicas no respeitante ao direito de utilização de um número harmonizado específico, por exemplo que o serviço associado a esse número seja oferecido 24 horas por dia, 7 dias por semana.
 
-(6) De acordo com a Directiva-Quadro, as autoridades reguladoras nacionais são responsáveis pela gestão dos planos nacionais de numeração e pelo controlo da atribuição de recursos de numeração nacionais a determinadas empresas. Nos termos do artigo 6.º e artigo 10.º da Directiva 2002/20/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa à autorização de redes e serviços de comunicações electrónicas (Directiva «Autorização») ([^2^](http://publications.europa.eu/resource/cellar/38f4abb2-59a9-4752-96c9-7627d4f9d6f7.0017.03/DOC_1#E0002)), podem ser impostas condições à utilização dos números e aplicadas sanções em caso de não cumprimento dessas condições.
+(6) De acordo com a Directiva-Quadro, as autoridades reguladoras nacionais são responsáveis pela gestão dos planos nacionais de numeração e pelo controlo da atribuição de recursos de numeração nacionais a determinadas empresas. Nos termos do artigo 6.º e artigo 10.º da Directiva 2002/20/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002, relativa à autorização de redes e serviços de comunicações electrónicas (Directiva «Autorização») ([^2^](http://publications.europa.eu/resource/cellar/049b6057-bac5-4187-94c2-086766d53f89.0019.03/DOC_1#E0002)), podem ser impostas condições à utilização dos números e aplicadas sanções em caso de não cumprimento dessas condições.
 
 (7) A lista de números específicos pertencentes à gama começada por «116» deve ser regularmente actualizada segundo o procedimento previsto no n.º 3 do artigo 22.º da Directiva-Quadro. Os Estados-Membros devem dar a conhecer a existência desses números de um modo que seja acessível a todas as partes interessadas, através, por exemplo, de sítios *web* governamentais.
 
