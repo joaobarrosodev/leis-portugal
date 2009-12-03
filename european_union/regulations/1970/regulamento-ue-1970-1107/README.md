@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1970-06-15 | Regulamento (CEE) nº 1107/70, de 4 de Junho de 1970 |
+| 2009-12-03 | leis-portugal (ato por identificar) |
