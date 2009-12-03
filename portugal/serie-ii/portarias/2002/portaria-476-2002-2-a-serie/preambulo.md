@@ -20,7 +20,9 @@ António Joaquim Ribeiro Cerqueira;
 
 António Augusto Gonçalves Santos.
 
-Representante das Associações de Defesa do Ambiente:
+Representante das associações de defesa do ambiente:
+
+> Alterado pelo/a [Portaria n.º 1278/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1278-2009-2581694), publicado em 2009-12-03.
 
 José António Peixoto Lima.
 
@@ -28,9 +30,11 @@ Autarca de freguesia:
 
 Avelino da Silva Campos.
 
-Representante da Direcção Regional de Agricultura de Entre Douro e Minho:
+Representante da Autoridade Florestal Nacional:
 
-José António da Costa Rodrigues Alves.
+Álvaro Manuel Vieira Gonçalves.
+
+> Alterado pelo/a [Portaria n.º 1278/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1278-2009-2581694), publicado em 2009-12-03.
 
 2.º Em caso de impedimento de qualquer dos vogais, pode o mesmo fazer-se representar por um substituto devidamente credenciado pela organização que representa.
 
