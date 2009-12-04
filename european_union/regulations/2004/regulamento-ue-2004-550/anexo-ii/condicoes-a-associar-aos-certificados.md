@@ -1,4 +1,4 @@
-## ANEXO II — CONDIÇÕES A ASSOCIAR AOS CERTIFICADOS
+### CONDIÇÕES A ASSOCIAR AOS CERTIFICADOS
 
 1. Os certificados especificarão:
 
@@ -8,7 +8,7 @@ b) O requerente (nome e endereço);
 
 c) Os serviços certificados;
 
-d) A declaração de conformidade do requerente com os requisitos comuns definidos no artigo 6.o do presente regulamento;
+d) A declaração de conformidade do requerente com os requisitos comuns definidos no artigo 6.º do presente regulamento;
 
 e) A data de emissão e período de validade do certificado.
 
@@ -29,3 +29,5 @@ f) Aos contratos, acordos ou outras medidas entre o(s) prestador(es) de serviço
 g) Ao fornecimento de informações que possam razoavelmente ser exigidas para o controlo da conformidade do(s) serviço(s) com os requisitos comuns, incluindo planos e dados financeiros e operacionais, bem como alterações importantes do tipo e/ou âmbito dos serviços de navegação aérea prestados;
 
 h) A outras exigências legais não específicas dos serviços de navegação aérea, tal como as condições relacionadas com a suspensão ou revogação do certificado.
+
+---

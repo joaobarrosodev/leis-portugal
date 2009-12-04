@@ -1,36 +1,30 @@
-**Regulamento (CE) n.° 550/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à prestação de serviços de navegação aérea no céu único europeu ("regulamento relativo à prestação de serviços") (Texto relevante para efeitos do EEE)** *Jornal Oficial nº L 096 de 31/03/2004 p. 0010 - 0019*
-
-Regulamento (CE) n.o 550/2004 do Parlamento Europeu e do Conselho
-
 de 10 de Março de 2004
 
 relativo à prestação de serviços de navegação aérea no céu único europeu
 
-("regulamento relativo à prestação de serviços")
+(«regulamento relativo à prestação de serviços»)
 
 (Texto relevante para efeitos do EEE)
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 80.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003(4),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003 ([^4^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0004)),
 
 (1) Os Estados-Membros reestruturaram, em diferentes graus, os seus prestadores de serviços de navegação aérea nacionais, aumentando o seu nível de autonomia e a liberdade de prestação de serviços. A necessidade de assegurar a satisfação de requisitos mínimos de interesse público torna-se cada vez mais premente neste novo cenário.
 
 (2) O relatório do grupo de alto nível sobre o céu único europeu, de Novembro de 2000, confirmou a necessidade de dispor de regras a nível comunitário para estabelecer a distinção entre regulação e prestação de serviços e para introduzir um sistema de certificação destinado a preservar os requisitos de interesse público, primordialmente em termos de segurança, e melhorar os mecanismos de tarifação.
 
-(3) O Regulamento (CE) n.o 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004(5), a seguir designado "regulamento-quadro", estabelece o quadro para a realização do céu único europeu.
+(3) O Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004 ([^5^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0005)), a seguir designado «regulamento-quadro», estabelece o quadro para a realização do céu único europeu.
 
-(4) Para criar o céu único europeu, deverão ser adoptadas medidas destinadas a garantir a prestação segura e eficiente de serviços de navegação aérea de forma coerente com a organização e utilização do espaço aéreo, tal como previsto no Regulamento (CE) n.o 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à organização e utilização do espaço aéreo no céu único europeu ("regulamento relativo ao espaço aéreo")(6). É importante organizar de forma harmonizada a prestação de tais serviços para responder adequadamente às necessidades dos utilizadores do espaço aéreo e regular a segurança e eficiência do tráfego aéreo.
+(4) Para criar o céu único europeu, deverão ser adoptadas medidas destinadas a garantir a prestação segura e eficiente de serviços de navegação aérea de forma coerente com a organização e utilização do espaço aéreo, tal como previsto no Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à organização e utilização do espaço aéreo no céu único europeu («regulamento relativo ao espaço aéreo») ([^6^](http://publications.europa.eu/resource/cellar/177d96fa-c5db-4d94-b10f-5c04bd306632.0019.03/DOC_1#E0006)). É importante organizar de forma harmonizada a prestação de tais serviços para responder adequadamente às necessidades dos utilizadores do espaço aéreo e regular a segurança e eficiência do tráfego aéreo.
 
 (5) A prestação de serviços de tráfego aéreo, tal como prevista no presente regulamento, está relacionada com o exercício de prerrogativas de poder público que não têm um carácter económico que justifique a aplicação das regras de concorrência do Tratado.
 
@@ -66,7 +60,7 @@ Considerando o seguinte:
 
 (21) Os utilizadores do espaço aéreo não deverão ser sujeitos a tratamento discriminatório na prestação de serviços equivalentes de navegação aérea.
 
-(22) Os prestadores de serviços de navegação aérea oferecem um determinado número de estruturas e serviços directamente relacionados com a exploração de aeronaves, cujos custos devem poder cobrir de acordo com o princípio do "utilizador-pagador", ou seja, o utilizador do espaço aéreo deve suportar os custos que ocasiona no local de utilização ou o mais perto possível deste.
+(22) Os prestadores de serviços de navegação aérea oferecem um determinado número de estruturas e serviços directamente relacionados com a exploração de aeronaves, cujos custos devem poder cobrir de acordo com o princípio do «utilizador-pagador», ou seja, o utilizador do espaço aéreo deve suportar os custos que ocasiona no local de utilização ou o mais perto possível deste.
 
 (23) É importante garantir a transparência dos custos inerentes a tais estruturas e serviços. Por conseguinte, todas as alterações do sistema ou do nível das taxas devem ser explicadas aos utilizadores do espaço aéreo. Essas alterações e os investimentos propostos pelos prestadores de serviços de navegação aérea devem ser explicados no quadro de intercâmbios de informação entre os seus organismos de gestão e os utilizadores do espaço aéreo.
 
