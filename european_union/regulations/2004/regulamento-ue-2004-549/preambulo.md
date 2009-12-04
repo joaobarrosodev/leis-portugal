@@ -1,28 +1,22 @@
-**Regulamento (CE) n.° 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, que estabelece o quadro para a realização do céu único europeu ("regulamento-quadro") (Texto relevante para efeitos do EEE) - Declaração dos Estados-Membros sobre questões militares relacionadas com o céu único europeu** *Jornal Oficial nº L 096 de 31/03/2004 p. 0001 - 0009*
-
-Regulamento (CE) n.o 549/2004 do Parlamento Europeu e do Conselho
-
 de 10 de Março de 2004
 
 que estabelece o quadro para a realização do céu único europeu
 
-("regulamento-quadro")
+(«regulamento-quadro»)
 
 (Texto relevante para efeitos do EEE)
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.o 2 do artigo 80.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 2 do artigo 80.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003(4),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003 ([^4^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0004)),
 
 (1) A realização da política comum dos transportes exige um sistema de transporte aéreo eficaz que permita o funcionamento seguro e regular dos serviços de transporte aéreo, facilitando, por conseguinte, a livre circulação de mercadorias, pessoas e serviços.
 
@@ -34,7 +28,7 @@ Considerando o seguinte:
 
 (5) As decisões que afectam o conteúdo, o alcance ou as condições de realização das operações e dos treinos militares não são da competência da Comunidade.
 
-(6) Os Estados-Membros adoptaram uma declaração geral sobre as questões militares relacionadas com o céu único europeu(5). De acordo com essa declaração, os Estados-Membros deverão nomeadamente reforçar a cooperação civil/militar e, na medida em que todos os Estados-Membros em causa o considerem necessário, facilitar a cooperação entre as suas forças armadas em todos os aspectos da gestão do tráfego aéreo.
+(6) Os Estados-Membros adoptaram uma declaração geral sobre as questões militares relacionadas com o céu único europeu ([^5^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0005)). De acordo com essa declaração, os Estados-Membros deverão nomeadamente reforçar a cooperação civil/militar e, na medida em que todos os Estados-Membros em causa o considerem necessário, facilitar a cooperação entre as suas forças armadas em todos os aspectos da gestão do tráfego aéreo.
 
 (7) O espaço aéreo constitui um recurso limitado, cuja melhor e mais eficaz utilização só poderá ser realizável se as necessidades de todos os utilizadores forem tidas em conta e, quando for caso disso, encontrarem representação em todo o processo de desenvolvimento, tomada de decisões e implementação do céu único europeu, inclusive no Comité do Céu Único.
 
@@ -56,13 +50,13 @@ Considerando o seguinte:
 
 (16) A elaboração das medidas necessárias à criação do céu único europeu requer consultas alargadas aos parceiros económicos e sociais.
 
-(17) Os parceiros sociais devem ser informados e consultados de maneira apropriada sobre todas as medidas com repercussões sociais importantes. O Comité de Diálogo Sectorial instituído com base na Decisão 1998/500/CE da Comissão, de 20 de Maio de 1998, relativa à criação de comités de diálogo sectorial para promover o diálogo entre os parceiros sociais a nível europeu(6), deverá igualmente ser consultado.
+(17) Os parceiros sociais devem ser informados e consultados de maneira apropriada sobre todas as medidas com repercussões sociais importantes. O Comité de Diálogo Sectorial instituído com base na Decisão 1998/500/CE da Comissão, de 20 de Maio de 1998, relativa à criação de comités de diálogo sectorial para promover o diálogo entre os parceiros sociais a nível europeu ([^6^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0006)), deverá igualmente ser consultado.
 
 (18) As partes interessadas, tais como os prestadores de serviços de navegação aérea, os utilizadores do espaço aéreo, os aeroportos, os fabricantes e os órgãos representantivos dos profissionais do sector deverão poder aconselhar a Comissão acerca dos aspectos técnicos da realização do céu único europeu.
 
 (19) O desempenho do sistema de serviços de navegação aérea no seu conjunto a nível europeu deve ser avaliado com regularidade, tendo devidamente em conta a necessidade de manter um nível elevado de segurança, a fim de verificar a eficácia das medidas adoptadas e de propor novas medidas.
 
-(20) As sanções a prever em caso de infracção ao disposto no presente regulamento e nas disposições a que se refere o artigo 3.o deverão ser efectivas, proporcionadas e dissuasivas, sem afectar a segurança.
+(20) As sanções a prever em caso de infracção ao disposto no presente regulamento e nas disposições a que se refere o artigo 3.º deverão ser efectivas, proporcionadas e dissuasivas, sem afectar a segurança.
 
 (21) O impacto das medidas adoptadas em aplicação do presente regulamento deve ser avaliado à luz dos relatórios a apresentar regularmente pela Comissão.
 
@@ -70,10 +64,10 @@ Considerando o seguinte:
 
 (23) Através de uma declaração conjunta dos respectivos ministros dos Negócios Estrangeiros feita em Londres em 2 de Dezembro de 1987, o Reino de Espanha e o Reino Unido chegaram a acordo sobre um regime destinado a reforçar a cooperação na utilização do aeroporto de Gibraltar, que ainda não começou a ser aplicado.
 
-(24) Atendendo a que o objectivo do presente regulamento, a saber, a criação do céu único europeu, não pode ser suficientemente realizado pelos Estados-Membros, devido à dimensão transnacional desta acção, e pode, por conseguinte, ser melhor alcançado a nível comunitário, assegurando simultaneamente a aprovação de regras de execução que tenham em conta as especificidades locais, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.o do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para alcançar aquele objectivo.
+(24) Atendendo a que o objectivo do presente regulamento, a saber, a criação do céu único europeu, não pode ser suficientemente realizado pelos Estados-Membros, devido à dimensão transnacional desta acção, e pode, por conseguinte, ser melhor alcançado a nível comunitário, assegurando simultaneamente a aprovação de regras de execução que tenham em conta as especificidades locais, a Comunidade pode tomar medidas em conformidade com o princípio da subsidiariedade consagrado no artigo 5.º do Tratado. Em conformidade com o princípio da proporcionalidade consagrado no mesmo artigo, o presente regulamento não excede o necessário para alcançar aquele objectivo.
 
-(25) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão(7).
+(25) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0007)).
 
-(26) O n.o 2 do artigo 8.o do Regulamento Interno-Tipo(8) aplicável aos comités criados em aplicação do n.o 1 do artigo 7.o da Decisão 1999/468/CE contém uma disposição-modelo segundo a qual o presidente de um comité pode decidir convidar terceiros para uma reunião desse comité. Se adequado, o presidente do Comité do Céu Único deverá convidar representantes do Eurocontrol para participarem nas reuniões como observadores ou como peritos,
+(26) O n.º 2 do artigo 8.º do Regulamento Interno-Tipo ([^8^](http://publications.europa.eu/resource/cellar/9a47837a-708b-4587-ab41-ac086bdb985a.0018.03/DOC_1#E0008)) aplicável aos comités criados em aplicação do n.º 1 do artigo 7.º da Decisão 1999/468/CE contém uma disposição-modelo segundo a qual o presidente de um comité pode decidir convidar terceiros para uma reunião desse comité. Se adequado, o presidente do Comité do Céu Único deverá convidar representantes do Eurocontrol para participarem nas reuniões como observadores ou como peritos,
 
 ADOPTARAM O PRESENTE REGULAMENTO:
