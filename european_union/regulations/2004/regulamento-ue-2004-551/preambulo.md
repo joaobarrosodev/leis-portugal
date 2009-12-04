@@ -1,28 +1,22 @@
-**Regulamento (CE) n.° 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à organização e utilização do espaço aéreo no céu único europeu ("regulamento relativo ao espaço aéreo") (Texto relevante para efeitos do EEE) - Declaração da Comissão** *Jornal Oficial nº L 096 de 31/03/2004 p. 0020 - 0025*
-
-Regulamento (CE) n.o 551/2004 do Parlamento Europeu e do Conselho
-
 de 10 de Março de 2004
 
 relativo à organização e utilização do espaço aéreo no céu único europeu
 
-("regulamento relativo ao espaço aéreo")
+(«regulamento relativo ao espaço aéreo»)
 
 (Texto relevante para efeitos do EEE)
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que estabelece a Comunidade Europeia, nomeadamente o n.o 2 do artigo 80.o,
+Tendo em conta o Tratado que estabelece a Comunidade Europeia, nomeadamente o n.º 2 do artigo 80.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ccca46aa-2dc7-4448-b2e0-c71c094226d4.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/ccca46aa-2dc7-4448-b2e0-c71c094226d4.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões(3),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/ccca46aa-2dc7-4448-b2e0-c71c094226d4.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.o do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003(4),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado, tendo em conta o projecto comum aprovado pelo Comité de Conciliação em 11 de Dezembro de 2003 ([^4^](http://publications.europa.eu/resource/cellar/ccca46aa-2dc7-4448-b2e0-c71c094226d4.0018.03/DOC_1#E0004)),
 
 (1) A criação do céu único europeu requer uma abordagem harmonizada para a regulação da organização e utilização do espaço aéreo.
 
@@ -30,19 +24,19 @@ Considerando o seguinte:
 
 (3) A comunicação da Comissão sobre a criação do céu único europeu, de 30 de Novembro de 2001, preconiza a realização de uma reforma estrutural que permita a criação do céu único europeu através de uma gestão progressivamente mais integrada do espaço aéreo e do desenvolvimento de novos conceitos e procedimentos de gestão do tráfego aéreo.
 
-(4) O Regulamento (CE) n.o 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004(5), a seguir designado "regulamento-quadro", estabelece o quadro para a realização do céu único europeu.
+(4) O Regulamento (CE) n.º 549/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004 ([^5^](http://publications.europa.eu/resource/cellar/ccca46aa-2dc7-4448-b2e0-c71c094226d4.0018.03/DOC_1#E0005)), a seguir designado «regulamento-quadro», estabelece o quadro para a realização do céu único europeu.
 
-(5) Nos termos do artigo 1.o da Convenção de Chicago de 1944 sobre a aviação civil internacional, os Estados contratantes reconhecem que "cada Estado tem a soberania completa e exclusiva sobre o espaço aéreo que cobre o seu território". É no quadro dessa soberania que os Estados-Membros da Comunidade, sob reserva do disposto nas convenções internacionais aplicáveis, exercem as prerrogativas de poder público quando controlam o tráfego aéreo.
+(5) Nos termos do artigo 1.º da Convenção de Chicago de 1944 sobre a aviação civil internacional, os Estados contratantes reconhecem que «cada Estado tem a soberania completa e exclusiva sobre o espaço aéreo que cobre o seu território». É no quadro dessa soberania que os Estados-Membros da Comunidade, sob reserva do disposto nas convenções internacionais aplicáveis, exercem as prerrogativas de poder público quando controlam o tráfego aéreo.
 
 (6) O espaço aéreo é um recurso comum para todas as categorias de utilizadores que deve ser utilizado de forma flexível por todos eles, garantindo um tratamento justo e transparente e tendo simultaneamente em conta as necessidade de segurança e defesa dos Estados-Membros, bem como os compromissos por estes assumidos em organizações internacionais.
 
 (7) A gestão eficiente do espaço aéreo é essencial para aumentar a capacidade do sistema de serviços de tráfego aéreo, optimizar a resposta às diversas necessidades dos utilizadores e assegurar a mais flexível utilização possível do espaço aéreo.
 
-(8) As actividades do Eurocontrol confirmam que a rede de rotas e a estrutura do espaço aéreo não podem, de forma realista, ser desenvolvidas isoladamente, já que cada Estado-Membro é parte integrante da rede europeia de gestão do tráfego aéreo, a seguir designada "REGTA", tanto no interior como fora do território da Comunidade.
+(8) As actividades do Eurocontrol confirmam que a rede de rotas e a estrutura do espaço aéreo não podem, de forma realista, ser desenvolvidas isoladamente, já que cada Estado-Membro é parte integrante da rede europeia de gestão do tráfego aéreo, a seguir designada «REGTA», tanto no interior como fora do território da Comunidade.
 
 (9) Deve ser estabelecido um espaço aéreo operacional progressivamente mais integrado para o tráfego aéreo geral em rota no espaço aéreo superior, devendo ser identificada em conformidade a interface entre os espaços aéreos superior e inferior.
 
-(10) Uma região europeia superior de informação de voo, a seguir designada "RESIV", abrangendo o espaço aéreo superior sob a responsabilidade dos Estados-Membros no âmbito do presente regulamento, deverá facilitar o planeamento comum e a publicação de informação aeronáutica a fim de superar os estrangulamentos regionais.
+(10) Uma região europeia superior de informação de voo, a seguir designada «RESIV», abrangendo o espaço aéreo superior sob a responsabilidade dos Estados-Membros no âmbito do presente regulamento, deverá facilitar o planeamento comum e a publicação de informação aeronáutica a fim de superar os estrangulamentos regionais.
 
 (11) Os utilizadores do espaço aéreo enfrentam condições díspares de acesso ao espaço aéreo comunitário e de liberdade de circulação nesse mesmo espaço. Tais disparidades devem-se à falta de harmonização da classificação do espaço aéreo.
 

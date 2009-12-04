@@ -1,5 +1,7 @@
-###### Artigo 4.º — Classificação do espaço aéreo
+###### Artigo 4.º — Regras do ar e classificação do espaço aéreo
 
-A Comissão e os Estados-Membros devem configurar a RESIV de acordo com uma harmonização progressiva da classificação do espaço aéreo, concebida para assegurar a prestação sem falhas de serviços de navegação aérea no quadro do céu único europeu. Esta abordagem comum baseia-se numa aplicação simplificada da classificação do espaço aéreo, tal como definida na estratégia relativa ao espaço aéreo do Eurocontrol para os Estados da Conferência Europeia da Aviação Civil em conformidade com as normas da OACI.
+A Comissão aprova, pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 5.º do regulamento-quadro, regras de execução para:
 
-As regras de execução necessárias nesta matéria são aprovadas nos termos do artigo 8.o do regulamento-quadro.
+a) Aprovar as disposições adequadas sobre regras do ar com base nas normas e práticas recomendadas da OACI;
+
+b) Harmonizar a aplicação da classificação do espaço aéreo da OACI, com as adaptações adequadas, para garantir a prestação uniforme de serviços seguros e eficientes de tráfego aéreo no céu único europeu.

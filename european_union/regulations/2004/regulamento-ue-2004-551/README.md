@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-03-31 | Regulamento (CE) n.° 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004 |
+| 2009-12-04 | REGULAMENTO (CE) N. o 1070/2009 |
