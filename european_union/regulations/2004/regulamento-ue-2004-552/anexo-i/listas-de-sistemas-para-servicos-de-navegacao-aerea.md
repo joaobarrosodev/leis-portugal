@@ -1,4 +1,4 @@
-## ANEXO I — LISTAS DE SISTEMAS PARA SERVIÇOS DE NAVEGAÇÃO AÉREA
+### LISTAS DE SISTEMAS PARA SERVIÇOS DE NAVEGAÇÃO AÉREA
 
 Para efeitos do disposto no presente regulamento, a REGTA é subdividida em oito sistemas.
 
