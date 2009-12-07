@@ -1,0 +1,9 @@
+### II. Obrigações adicionais relativas às notações de risco de instrumentos financeiros estruturados
+
+1. Caso procedam à notação de um instrumento financeiro estruturado, as agências de notação de risco devem fornecer, no quadro dessa notação, todas as informações sobre a análise efectuada, ou na qual se baseia, em relação às perdas e fluxos de caixa, bem como uma indicação de quaisquer alterações da notação de risco que eventualmente preveja.
+
+2. As agências de notação de risco devem declarar a que nível teve lugar a avaliação dos processos aplicados para garantir a diligência devida em relação aos instrumentos financeiros ou outros activos subjacentes a instrumentos financeiros estruturados. As agências de notação de risco devem divulgar se efectuaram alguma avaliação desses processos de garantia da diligência devida ou se se basearam numa avaliação de terceiros, indicando igualmente a forma como os resultados dessa avaliação influenciaram a notação de risco.
+
+3. Ao emitirem notações de risco de instrumentos financeiros estruturados, as agências de notação devem fazer acompanhar a divulgação das metodologias, modelos e principais pressupostos de notação de orientações que esclareçam os pressupostos, os parâmetros, os limites e as incertezas que rodeiam os seus modelos e metodologias de notação utilizados nessas notações, incluindo simulações de esforço efectuadas pela agência aquando da elaboração das notações. Essas orientações devem ser claras e de compreensão fácil.
+
+4. As agências de notação de risco devem divulgar de forma contínua informações sobre todos os produtos financeiros estruturados que lhes sejam submetidos para análise inicial ou avaliação preliminar. Esta divulgação deve ser efectuada independentemente de os emitentes celebrarem ou não um contrato com a agência de notação de risco tendo em vista uma notação final.

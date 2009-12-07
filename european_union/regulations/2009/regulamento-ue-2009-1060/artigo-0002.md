@@ -10,7 +10,7 @@ b) À classificação de créditos, aos sistemas de pontuação de crédito e a 
 
 c) Às notações de risco produzidas pelas agências de crédito à exportação nos termos do ponto 1.3 da parte I do anexo VI da Directiva 2006/48/CE;
 
-d) Às notações de risco produzidas por bancos centrais que: i) não sejam pagas pela entidade objecto de notação, ii) não sejam divulgadas ao público, iii) sejam emitidas de acordo com os princípios, padrões e procedimentos que asseguram a integridade e independência adequadas das actividades de notação de risco previstos no presente regulamento, e iv) não tenham relação com instrumentos financeiros emitidos pelos respectivos bancos centrais dos Estados-Membros.
+d) Às notações de risco produzidas por bancos centrais que:
 
 i) não sejam pagas pela entidade objecto de notação,
 

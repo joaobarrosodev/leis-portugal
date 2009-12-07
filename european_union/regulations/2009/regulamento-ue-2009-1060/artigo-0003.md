@@ -20,9 +20,9 @@ h) «Categoria de notação», um símbolo de notação, como uma letra ou um s�
 
 i) «Terceiro relacionado», o originador, intermediário, patrocinador, a entidade de gestão (*servicer*) ou qualquer outra parte que interage com uma agência de notação de risco em nome de uma entidade objecto de notação, incluindo qualquer pessoa directa ou indirectamente ligada a essa entidade por uma relação de controlo;
 
-j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas [([^16])](http://publications.europa.eu/resource/cellar/6e35c7f1-c976-4c9f-83d9-f5919e956de0.0019.03/DOC_1#ntr16-L_2009302PT.01000101-E0016), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
+j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^16^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0016)), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
 
-k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros [([^17])](http://publications.europa.eu/resource/cellar/6e35c7f1-c976-4c9f-83d9-f5919e956de0.0019.03/DOC_1#ntr17-L_2009302PT.01000101-E0017);
+k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^17^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0017));
 
 l) «Instrumento financeiro estruturado», um instrumento financeiro ou outro activo resultante de uma operação ou mecanismo de titularização referido no ponto 36 do artigo 4.º da Directiva 2006/48/CE;
 
@@ -34,8 +34,8 @@ o) «Actividades de notação de risco», a análise de dados e informações e 
 
 2. Para efeitos da alínea a) do n.º 1, não se consideram notações de risco:
 
-a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão [([^18])](http://publications.europa.eu/resource/cellar/6e35c7f1-c976-4c9f-83d9-f5919e956de0.0019.03/DOC_1#ntr18-L_2009302PT.01000101-E0018);
+a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0018));
 
-b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE [([^19])](http://publications.europa.eu/resource/cellar/6e35c7f1-c976-4c9f-83d9-f5919e956de0.0019.03/DOC_1#ntr19-L_2009302PT.01000101-E0019), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
+b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE ([^19^](http://publications.europa.eu/resource/cellar/29a60889-374f-49dd-91bd-1fd40ab5bb58.0019.03/DOC_1#E0019)), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
 
 c) Os pareceres relativos ao valor de um instrumento financeiro ou de uma obrigação financeira.
