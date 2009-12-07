@@ -2,7 +2,7 @@
 
 1. A presente directiva estabelece as regras de acordo com as quais os Estados-Membros devem distinguir as seguintes seis categorias de prestadores de serviços de pagamento:
 
-a) As instituições de crédito na acepção da alínea a) do ponto 1 do artigo 4.º da Directiva 2006/48/CE;
+a) As instituições de crédito na acepção da alínea a) do n.º 1 do artigo 4.º da Directiva 2006/48/CE, incluindo as sucursais na acepção do n.º 3 do artigo 4.º da mesma directiva, situadas na Comunidade, de instituições de crédito com sede na Comunidade ou, nos termos do artigo 38.º da mesma directiva, fora dela;
 
 b) As instituições de moeda electrónica na acepção da alínea a) do n.º 3 do artigo 1.º da Directiva 2000/46/CE;
 
