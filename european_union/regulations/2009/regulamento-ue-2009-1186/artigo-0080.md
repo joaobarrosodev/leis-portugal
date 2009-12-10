@@ -1,0 +1,7 @@
+###### Artigo 80.º
+
+1. Os organismos referidos no artigo 74.º que deixem de satisfazer as condições requeridas para beneficiarem da franquia, ou que tenham em vista a utilização das mercadorias admitidas com franquia para fins diferentes dos previstos pelo referido artigo, devem informar desse facto as autoridades competentes.
+
+2. No caso de mercadorias que permaneçam em poder organismos que deixaram de satisfazer as condições requeridas para beneficiarem da franquia, quando as mesmas forem cedidas a um organismo com direito a beneficiar da franquia nos termos do artigo 74.º ou, se for caso disso, a um organismo com direito a beneficiar da franquia nos termos da alínea a) do n.º 1 do artigo 61.º, a franquia mantém-se desde que o referido organismo utilize as mercadorias em causa para fins que confiram direito à concessão de tais franquias. Nos outros casos, as mercadorias ficam sujeitas aos respectivos direitos de importação segundo a taxa em vigor na data em que as referidas condições deixaram de estar satisfeitas, conforme a sua natureza e valor aduaneiro reconhecidos ou aceites nessa data pelas autoridades competentes.
+
+3. As mercadorias utilizadas pelo organismo beneficiária da franquia para fins diferentes dos previstos no artigo 74.º ficam sujeitas aos respectivos direitos de importação segundo a taxa em vigor na data em que tenham sido utilizadas para outros fins, conforme a sua natureza e valor aduaneiro reconhecidos ou aceites nessa data pelas autoridades competentes.
