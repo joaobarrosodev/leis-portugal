@@ -80,7 +80,7 @@
 
 [Artigo 30.º — Competências do presidente da direcção](anexo/artigo-0030.md)
 
-[Artigo 31.º — Competências dos vice-presidentes da direcção](anexo/artigo-0031.md)
+[Artigo 31.º — Competências dos vice-presidentes e vogais da direcção](anexo/artigo-0031.md)
 
 #### SECÇÃO IV — Fiscal único
 

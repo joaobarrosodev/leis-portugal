@@ -16,7 +16,7 @@ f) Suspender ou encerrar antecipadamente as reuniões quando circunstâncias exc
 
 g) Designar o vice-presidente que o substitui nas suas ausências, faltas ou impedimentos;
 
-h) Organizar e coordenar a actuação da direcção, nomeadamente através da subdelegação nos vice-presidentes de competências que lhe tenham sido delegadas pela direcção e da atribuição aos mesmos, como lhe aprouver, de funções e responsabilidades específicas;
+h) Organizar e coordenar a actuação da direcção, nomeadamente através da subdelegação nos membros da direcção em regime de permanência de competências que lhe tenham sido delegadas pela direcção e da atribuição aos mesmos, como lhe aprouver, de funções e responsabilidades específicas;
 
 i) Superintender o pessoal e serviços;
 
@@ -31,3 +31,5 @@ n) Executar e fazer executar as deliberações da direcção e da assembleia ger
 o) Assegurar o cumprimento das leis e a regularidade das deliberações.
 
 2 - Sempre que circunstâncias excepcionais e urgentes o exijam e não seja possível reunir extraordinariamente a direcção em tempo útil, o seu presidente pode praticar qualquer acto da competência desta, ficando o mesmo sujeito a ratificação, na primeira reunião realizada após a sua prática, sob pena de anulabilidade.
+
+> Alterado pelo/a [Aviso n.º 22359/2009](https://diariodarepublica.pt/dr/detalhe/aviso/22359-2009-2969667), publicado em 2009-12-14.

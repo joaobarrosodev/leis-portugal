@@ -26,7 +26,7 @@ f) Confederação Geral de Trabalhadores Portugueses, para a área de turismo;
 
 g) PRIVETUR - Associação Portuguesa de Turismo no Espaço Rural;
 
-h) APTA - Associação Portuguesa de Turismo Acessível;
+h) Associação de Turismo Acessível - Um Acesso para Todos
 
 i) CEC - Conselho Empresarial do Centro;
 
@@ -47,3 +47,5 @@ m) AHRDA - Associação de Hotelaria Regional do Distrito de Aveiro.
 7 - Se um membro da assembleia geral for eleito presidente da direcção da Turismo do Centro de Portugal, ou fizer parte da direcção, será substituído, na vaga deixada em aberto, pela entidade representada.
 
 8 - A representação de dois ou mais dos municípios referidos na alínea a) do n.º 1 do presente artigo pode ser assegurada pelo presidente da câmara municipal de um desses municípios, mediante deliberação dos órgãos autárquicos competentes nesse sentido.
+
+> Alterado pelo/a [Aviso n.º 22359/2009](https://diariodarepublica.pt/dr/detalhe/aviso/22359-2009-2969667), publicado em 2009-12-14.
