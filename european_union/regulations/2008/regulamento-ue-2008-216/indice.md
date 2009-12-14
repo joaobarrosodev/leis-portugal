@@ -26,6 +26,12 @@
 
 [Artigo 8.º — Operações aéreas](artigo-0008.md)
 
+[Artigo 8.ºA — Aeródromos](artigo-0008-a.md)
+
+[Artigo 8.ºB — ATM/ANS](artigo-0008-b.md)
+
+[Artigo 8.ºC — Controladores de tráfego aéreo](artigo-0008-c.md)
+
 [Artigo 9.º — Aeronaves utilizadas por operadores de países terceiros na Comunidade ou com partida ou destino na Comunidade](artigo-0009.md)
 
 [Artigo 10.º — Supervisão e repressão](artigo-0010.md)
@@ -61,6 +67,10 @@
 [Artigo 21.º — Certificação dos pilotos](artigo-0021.md)
 
 [Artigo 22.º — Certificação de operações aéreas](artigo-0022.md)
+
+[Artigo 22.ºA — ATM/ANS](artigo-0022-a.md)
+
+[Artigo 22.ºB — Certificação dos controladores de tráfego aéreo](artigo-0022-b.md)
 
 [Artigo 23.º — Operadores de países terceiros](artigo-0023.md)
 
@@ -164,6 +174,8 @@
 
 [Artigo 65.º — Comité](artigo-0065.md)
 
+[Artigo 65.ºA — Alterações](artigo-0065-a.md)
+
 [Artigo 66.º — Participação de países terceiros europeus](artigo-0066.md)
 
 [Artigo 67.º — Início da actividade da Agência](artigo-0067.md)
@@ -250,7 +262,99 @@
 
 ## ANEXO V
 
-[Critérios aplicáveis às entidades competentes a que se refere o artigo 13.º](anexo-v/criterios-aplicaveis-as-entidades-competentes-a-que-se-refer.md)
+[Critérios aplicáveis às entidades competentes referidas no artigo 13.º (entidade competente ou entidade)](anexo-v/criterios-aplicaveis-as-entidades-competentes-referidas-no-a.md)
+
+## ANEXO V-a
+
+### REQUISITOS ESSENCIAIS APLICÁVEIS AOS AERÓDROMOS
+
+### A — Características físicas, infra-estruturas e equipamentos
+
+[1. Área de movimento](anexo-v-a/1-area-de-movimento.md)
+
+[2. Separação de obstáculos](anexo-v-a/2-separacao-de-obstaculos.md)
+
+[3. Ajudas visuais e não visuais e equipamentos do aeródromo](anexo-v-a/3-ajudas-visuais-e-nao-visuais-e-equipamentos-do-aerodromo.md)
+
+[4. Dados do aeródromo](anexo-v-a/4-dados-do-aerodromo.md)
+
+### B — Operações e gestão
+
+[1. O operador de aeródromo é responsável pela sua exploração. As responsabilidades do operador de aeródromo são as seguintes:](anexo-v-a/1-o-operador-de-aerodromo-e-responsavel-pela-sua-exploracao.md)
+
+[2. Sistemas de gestão](anexo-v-a/2-sistemas-de-gestao.md)
+
+[C — Envolvente do aeródromo](anexo-v-a/c.md)
+
+[D — Diversos](anexo-v-a/d.md)
+
+## ANEXO V-b
+
+### REQUISITOS ESSENCIAIS APLICÁVEIS AOS ATM/ANS E AOS CONTROLADORES DE TRÁFEGO AÉREO
+
+[1. Utilização do espaço aéreo](anexo-v-b/1-utilizacao-do-espaco-aereo.md)
+
+### 2. Serviços
+
+[a) Informação aeronáutica e dados fornecidos aos utilizadores do espaço aéreo para efeitos de navegação aérea](anexo-v-b/a-informacao-aeronautica-e-dados-fornecidos-aos-utilizadores.md)
+
+[b) Informação meteorológica](anexo-v-b/b-informacao-meteorologica.md)
+
+[c) Serviços de tráfego aéreo](anexo-v-b/c-servicos-de-trafego-aereo.md)
+
+[d) Serviços de comunicação](anexo-v-b/d-servicos-de-comunicacao.md)
+
+[e) Serviços de navegação](anexo-v-b/e-servicos-de-navegacao.md)
+
+[f) Serviços de vigilância](anexo-v-b/f-servicos-de-vigilancia.md)
+
+[g) Gestão do fluxo de tráfego aéreo](anexo-v-b/g-gestao-do-fluxo-de-trafego-aereo.md)
+
+[h) Gestão do espaço aéreo](anexo-v-b/h-gestao-do-espaco-aereo.md)
+
+[i) Configuração do espaço aéreo](anexo-v-b/i-configuracao-do-espaco-aereo.md)
+
+### 3. Sistemas e componentes
+
+[a) Generalidades](anexo-v-b/a-generalidades.md)
+
+[b) Integridade, desempenho e fiabilidade dos sistemas e componentes](anexo-v-b/b-integridade-desempenho-e-fiabilidade-dos-sistemas-e-compon.md)
+
+[c) Concepção dos sistemas e componentes](anexo-v-b/c-concepcao-dos-sistemas-e-componentes.md)
+
+[d) Continuidade do nível de serviço](anexo-v-b/d-continuidade-do-nivel-de-servico.md)
+
+### 4. Qualificações dos controladores de tráfego aéreo
+
+[a) Generalidades](anexo-v-b/a-generalidades-2.md)
+
+[b) Conhecimentos teóricos](anexo-v-b/b-conhecimentos-teoricos.md)
+
+[c) Formação prática](anexo-v-b/c-formacao-pratica.md)
+
+[d) Proficiência linguística](anexo-v-b/d-proficiencia-linguistica.md)
+
+[e) Dispositivos de formação em simulador](anexo-v-b/e-dispositivos-de-formacao-em-simulador.md)
+
+[f) Programa de formação](anexo-v-b/f-programa-de-formacao.md)
+
+[g) Instrutores](anexo-v-b/g-instrutores.md)
+
+[h) Examinadores](anexo-v-b/h-examinadores.md)
+
+### i) Aptidão médica dos controladores de tráfego aéreo
+
+[i) Critérios médicos](anexo-v-b/i-criterios-medicos.md)
+
+### 5. Prestadores de serviços e organizações de formação
+
+[a) Os serviços só devem ser prestados se forem satisfeitas as seguintes condições:](anexo-v-b/a-os-servicos-so-devem-ser-prestados-se-forem-satisfeitas-as.md)
+
+[b) Os serviços de controlo de tráfego aéreo só devem ser prestados se forem satisfeitas as seguintes condições:](anexo-v-b/b-os-servicos-de-controlo-de-trafego-aereo-so-devem-ser-pres.md)
+
+[c) Os serviços de Comunicação (C), Navegação (N) e/ou Vigilância (S) só devem ser prestados se for satisfeita a seguinte condição:](anexo-v-b/c-os-servicos-de-comunicacao-c-navegacao-n-e-ou-vigilancia-s.md)
+
+[d) Organizações de formação](anexo-v-b/d-organizacoes-de-formacao.md)
 
 ## ANEXO VI
 
@@ -258,32 +362,44 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 106.
+> ([^1^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 106.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (JO C 301 E de 13.12.2007, p. 103), posição comum do Conselho de 15 de Outubro de 2007 (JO C 277 E de 20.11.2007, p. 8) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
+> ([^2^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (JO C 301 E de 13.12.2007, p. 103), posição comum do Conselho de 15 de Outubro de 2007 (JO C 277 E de 20.11.2007, p. 8) e posição do Parlamento Europeu de 12 de Dezembro de 2007. Decisão do Conselho de 31 de Janeiro de 2008.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0003)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora (JO L 344 de 27.12.2005, p. 15).
+> ([^3^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0003)) Regulamento (CE) n.º 2111/2005 do Parlamento Europeu e do Conselho, de 14 de Dezembro de 2005, relativo ao estabelecimento de uma lista comunitária das transportadoras aéreas que são objecto de uma proibição de operação na Comunidade e à informação dos passageiros do transporte aéreo sobre a identidade da transportadora aérea operadora (JO L 344 de 27.12.2005, p. 15).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0004)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 (JO L 88 de 29.3.2007, p. 39).
+> ([^4^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0004)) JO L 240 de 7.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 334/2007 (JO L 88 de 29.3.2007, p. 39).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão (JO L 10 de 12.1.2008, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 8/2008 da Comissão (JO L 10 de 12.1.2008, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0006)) JO L 373 de 31.12.1991, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0006)) JO L 373 de 31.12.1991, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0007)) JO L 143 de 30.4.2004, p. 76. Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
+> ([^7^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0007)) JO L 143 de 30.4.2004, p. 76. Directiva alterada pelo Regulamento (CE) n.º 2111/2005.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0008)) JO L 145 de 31.5.2001, p. 43.
+> ([^8^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0008)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0010)) JO L 377 de 27.12.2006, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0010)) JO L 96 de 31.3.2004, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0011)) JO L 8 de 12.1.2001, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0011)) JO L 96 de 31.3.2004, p. 20.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0012)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
+> ([^12^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0012)) JO L 377 de 27.12.2006, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0013)) JO L 136 de 31.5.1999, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0013)) JO L 96 de 31.3.2004, p. 10.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0014)) JO L 136 de 31.5.1999, p. 15.
+> ([^14^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0014)) JO L 96 de 31.3.2004, p. 26.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5760e02a-6a81-452f-b5cf-0753d61dd4bb.0018.03/DOC_1#src.E0015)) JO L 357 de 31.12.2002, p. 72.
+> ([^15^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0015)) JO L 114 de 27.4.2006, p. 22.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0016)) JO L 335 de 21.12.2005, p. 13.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0017)) JO L 8 de 12.1.2001, p. 1.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0018)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0019)) JO L 136 de 31.5.1999, p. 1.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0020)) JO L 136 de 31.5.1999, p. 15.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#src.E0021)) JO L 357 de 31.12.2002, p. 72.

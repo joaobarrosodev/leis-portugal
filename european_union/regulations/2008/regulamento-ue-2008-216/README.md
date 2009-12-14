@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-03-19 | Regulamento (CE) n.° 216/2008 do Parlamento Europeu e do Conselho, de 20 de Fevereiro de 2008 |
 | 2009-08-20 | REGULAMENTO (CE) N. o 690/2009 |
+| 2009-12-14 | REGULAMENTO (CE) N. o 1108/2009 |

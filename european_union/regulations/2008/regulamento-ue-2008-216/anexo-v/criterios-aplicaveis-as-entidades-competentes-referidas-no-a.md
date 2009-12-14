@@ -1,4 +1,4 @@
-### Critérios aplicáveis às entidades competentes a que se refere o artigo 13.º
+### Critérios aplicáveis às entidades competentes referidas no artigo 13.º (entidade competente ou entidade)
 
 1. A entidade, o seu director e o pessoal responsável pela realização das verificações não podem estar envolvidos, directamente ou enquanto representantes autorizados, na concepção, fabrico, comercialização ou manutenção dos produtos, peças, equipamentos, constituintes ou sistemas ou na sua operação, prestação de serviços ou utilização. Isto não exclui a possibilidade de intercâmbio de informações técnicas entre as organizações envolvidas e a entidade competente.
 

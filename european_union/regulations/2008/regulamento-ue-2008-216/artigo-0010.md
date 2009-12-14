@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Supervisão e repressão
 
-1. Os Estados-Membros, a Comissão e a Agência cooperam entre si a fim de assegurarem que todos os produtos, pessoas ou organizações a que é aplicável o presente regulamento cumprem as suas disposições e respectivas regras de execução.
+1. Os Estados-Membros, a Comissão e a Agência cooperam entre si para assegurar o cumprimento do disposto no presente regulamento e nas suas regras de execução.
 
 2. Para efeitos da aplicação do n.º 1, os Estados-Membros, para além da supervisão dos certificados que emitiram, efectuam investigações, incluindo inspecções nas plataformas de estacionamento, e tomam todas as medidas, incluindo a imobilização da aeronave, para evitar o prosseguimento da infracção.
 

@@ -1,6 +1,6 @@
 ###### Artigo 55.º — Investigação em empresas
 
-1. A Agência pode realizar ela própria, ou atribuir a autoridades aeronáuticas nacionais ou a entidades competentes, toda a investigação necessária das empresas em aplicação dos artigos 7.º, 20.º, 21.º, 22.º, 23.º e do n.º 2 do artigo 24.º Essa investigação deve ser efectuada de acordo com as disposições legais do Estado-Membro em que decorrem. Para o efeito, as pessoas autorizadas ao abrigo do presente regulamento estão habilitadas a:
+1. [**►M2**](http://publications.europa.eu/resource/celex/32009R1108) A Agência pode realizar ela própria, ou delegar nas autoridades aeronáuticas nacionais ou nas entidades competentes, todas as inspecções necessárias das empresas em aplicação dos artigos 7.º, 20.º, 21.º, 22.º, 22.º-A, 22.º-B e 23.º e do n.º 2 do artigo 24.º **◄** Essa investigação deve ser efectuada de acordo com as disposições legais do Estado-Membro em que decorrem. Para o efeito, as pessoas autorizadas ao abrigo do presente regulamento estão habilitadas a:
 
 a) Examinar os registos, dados e documentos, bem como qualquer material pertinente para o desempenho das missões da Agência;
 

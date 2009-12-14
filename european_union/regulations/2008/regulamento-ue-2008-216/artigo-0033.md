@@ -8,7 +8,7 @@ a) Nomeia o director executivo e igualmente, por proposta do director executivo,
 
 b) Aprova o relatório anual geral da actividade da Agência e envia-o, até 15 de Junho, ao Parlamento Europeu, ao Conselho, à Comissão, ao Tribunal de Contas e aos Estados-Membros; em nome da Agência, envia anualmente ao Parlamento Europeu e ao Conselho (a seguir designados «autoridade orçamental») quaisquer informações relevantes para o resultado dos procedimentos de avaliação, em particular, informações relativas aos efeitos ou consequências de modificações nas tarefas atribuídas à Agência;
 
-c) Adopta, antes de 30 de Setembro de cada ano e após parecer da Comissão, o programa de trabalho da Agência para o ano seguinte e envia-o ao Parlamento Europeu, ao Conselho, à Comissão e aos Estados-Membros; o programa de trabalho deve ser aprovado sem prejuízo do processo orçamental anual da Comunidade e do programa legislativo comunitário nas áreas pertinentes da segurança da aviação; o parecer da Comissão deve acompanhar em anexo o programa de trabalho;
+c) Adopta, antes de [**►M2**](http://publications.europa.eu/resource/celex/32009R1108) 30 de Novembro**◄** de cada ano e após parecer da Comissão, o programa de trabalho da Agência para o ano seguinte e envia-o ao Parlamento Europeu, ao Conselho, à Comissão e aos Estados-Membros; o programa de trabalho deve ser aprovado sem prejuízo do processo orçamental anual da Comunidade e do programa legislativo comunitário nas áreas pertinentes da segurança da aviação; o parecer da Comissão deve acompanhar em anexo o programa de trabalho;
 
 d) Adopta directrizes para a atribuição de tarefas de certificação às autoridades aeronáuticas nacionais e a entidades competentes, em concertação com a Comissão;
 

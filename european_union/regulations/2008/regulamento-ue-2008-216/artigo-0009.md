@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Aeronaves utilizadas por operadores de países terceiros na Comunidade ou com partida ou destino na Comunidade
 
-1. As aeronaves referidas na alínea d) do n.º 1 do artigo 4.º, bem como as respectivas tripulação e operações, devem respeitar as normas da OACI aplicáveis. Caso tais normas não existam, essas aeronaves e as suas operações devem cumprir os requisitos estabelecidos nos anexos I, III e IV, desde que esses requisitos não estejam em conflito com direitos de países terceiros ao abrigo de convenções internacionais.
+1. No que respeita às aeronaves referidas na alínea d) do n.º 1 do artigo 4.º, à sua tripulação e às suas operações, devem ser respeitadas as normas aplicáveis da OACI. Caso tais normas não existam, essas aeronaves e respectivas operações devem cumprir os requisitos previstos nos anexos I, III, IV e, se for caso disso, no anexo V-B, desde que esses requisitos não estejam em conflito com direitos de países terceiros ao abrigo de convenções internacionais.
 
 2. Os operadores envolvidos em operações comerciais utilizando aeronaves referidas no n.º 1 devem demonstrar que possuem capacidade e meios para cumprirem os requisitos referidos no n.º 1.
 
@@ -38,4 +38,6 @@ i) Os resultados do Programa Universal de Auditoria de Supervisão da Segurança
 
 ii) As informações sobre as inspecções na plataforma de estacionamento e registos do Programa de Avaliação da Segurança das Aeronaves Não Comunitárias; e
 
-iii) Outras informações reconhecidas sobre aspectos da segurança no que se refere ao operador em causa.
+iii) Outras informações reconhecidas sobre aspectos da segurança no que se refere ao operador em causa;
+
+e) São tidos em conta os aspectos de segurança relacionados com os ATM/ANS.

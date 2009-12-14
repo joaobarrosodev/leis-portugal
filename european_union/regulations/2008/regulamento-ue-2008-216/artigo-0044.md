@@ -1,6 +1,6 @@
 ###### Artigo 44.º — Decisões passíveis de recurso
 
-1. São passíveis de recurso as decisões da Agência tomadas nos termos dos artigos 20.º, 21.º, 22.º, 23.º, 55.º ou 64.º
+1. As decisões tomadas pela Agência nos termos dos artigos 20.º, 21.º, 22.º, 22.º-A, 22.º-B, 23.º, 55.º ou 64.º são passíveis de recurso.
 
 2. Os recursos interpostos nos termos do n.º 1 não têm efeito suspensivo. A Agência pode, no entanto, se considerar que as circunstâncias o permitem, suspender a aplicação da decisão objecto de recurso.
 

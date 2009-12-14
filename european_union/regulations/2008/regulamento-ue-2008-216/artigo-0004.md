@@ -16,6 +16,24 @@ devem obedecer ao disposto no presente regulamento.
 
 3. As actividades de operação das aeronaves referidas nas alíneas b), c) ou d) do n.º 1 devem obedecer ao disposto no presente regulamento.
 
+3A. Os aeródromos, incluindo os equipamentos, que estejam localizados no território abrangido pelas disposições do Tratado, de uso público, e que ofereçam serviços comerciais de transporte aéreo e permitam a realização de manobras utilizando um procedimento de aproximação ou de descolagem por instrumentos, e que:
+
+a) Disponham de uma pista pavimentada com uma extensão igual ou superior a 800 metros; ou
+
+b) Se destinem a ser exclusivamente operados por helicópteros,
+
+devem cumprir o disposto no presente regulamento. O pessoal e as organizações envolvidos na operação desses aeródromos devem, também, cumprir o disposto no presente regulamento.
+
+3B. Em derrogação do n.º 3A, os Estados-Membros podem decidir isentar da aplicação das disposições do presente regulamento um aeródromo que:
+
+— não registe mais de 10 000 movimentos anuais de passageiros, e
+
+— não registe mais de 850 movimentos anuais relativos a operações de carga.
+
+Se essa isenção concedida por um Estado-Membro não se coadunar com os objectivos gerais de segurança estabelecidos no presente regulamento ou em qualquer outra disposição do direito comunitário, a Comissão toma uma decisão, pelo procedimento de salvaguarda referido no n.º 7 do artigo 65.º, no sentido de não autorizar a isenção. Nesse caso, o Estado-Membro em causa revoga essa isenção.
+
+3C. Os ATM/ANS prestados no espaço aéreo do território a que se aplica o Tratado, bem como em qualquer outro espaço aéreo em que os Estados-Membros apliquem o Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004, relativo à organização e utilização do espaço aéreo, no céu único europeu («regulamento relativo ao espaço aéreo») ([^11^](http://publications.europa.eu/resource/cellar/c66d6076-411f-4962-9918-1be5b7e67c38.0018.03/DOC_1#E0011)) nos termos do disposto no n.º 3 do artigo 1.º desse regulamento, devem cumprir o disposto no presente regulamento. Os sistemas e componentes, o pessoal e as organizações envolvidos na prestação desses ATM/ANS devem também cumprir o disposto no presente regulamento.
+
 4. O n.º 1 não é aplicável às aeronaves referidas no anexo II.
 
 5. Os n.^os^ 2 e 3 não são aplicáveis às aeronaves referidas no anexo II, com excepção das aeronaves referidas na subalínea ii) da alínea a) e nas alíneas d) e h) desse anexo, quando são utilizadas para transporte aéreo comercial.

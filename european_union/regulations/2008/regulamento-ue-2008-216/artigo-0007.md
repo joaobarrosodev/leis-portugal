@@ -20,7 +20,7 @@ Para que uma organização que ministra formação a pilotos ou um centro de med
 
 As prerrogativas concedidas pelas homologações devem ser especificadas nas mesmas.
 
-4. Os dispositivos de treino de simulação de voo utilizados na formação de pilotos devem ser objecto de um certificado. Esse certificado é emitido quando for demonstrado que o dispositivo satisfaz as regras estabelecidas para garantir a conformidade com os requisitos essenciais pertinentes previstos no anexo III.
+4. É obrigatório um certificado para cada dispositivo de treino de simulação de voo utilizado na formação de pilotos. O certificado é emitido quando o requerente tiver demonstrado que o dispositivo satisfaz as regras estabelecidas para garantir a conformidade com os requisitos essenciais tal como previstos no anexo III.
 
 5. As pessoas responsáveis pela formação de voo ou pela formação em simuladores de voo ou pela avaliação das competências dos pilotos, e os examinadores médicos aeronáuticos devem possuir um certificado adequado. Esse certificado é emitido quando for demonstrado que a pessoa em causa cumpre as regras estabelecidas para garantir a conformidade com os requisitos essenciais pertinentes, previstos no anexo III.
 

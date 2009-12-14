@@ -4,7 +4,7 @@
 
 2. A Agência elabora, nos termos do artigo 52.º e das regras de execução aprovadas pela Comissão:
 
-a) Especificações de certificação, incluindo códigos de aeronavegabilidade e meios de conformidade aceitáveis; e
+a) Especificações de certificação e meios de conformidade aceitáveis; e
 
 b) Documentos de orientação,
 
