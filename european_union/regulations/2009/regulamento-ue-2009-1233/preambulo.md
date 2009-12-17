@@ -6,9 +6,7 @@ A COMISSÃO EUROPEIA,
 
 Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») [([^1])](http://publications.europa.eu/resource/cellar/2380f5cf-c80e-491f-8506-5745d268ff6b.0018.02/DOC_1#ntr1-L_2009330PT.01007001-E0001), nomeadamente o artigo 186.º e o artigo 188.º, n.º 2.º, em conjugação com o artigo 4.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») ([^1^](http://publications.europa.eu/resource/cellar/7837fa60-323a-4903-8581-cd27766379d9.0018.03/DOC_1#E0001)), nomeadamente o artigo 186.º e o artigo 188.º, n.º 2.º, em conjugação com o artigo 4.º,
 
 (1) Na sequência, nomeadamente, da redução da procura decorrente da crise financeira e económica, verificou-se uma queda dos preços dos produtos lácteos no mercado mundial. Os preços de mercado comunitários dos produtos lácteos baixaram também significativamente devido à crise e a alterações no fornecimento.
 
@@ -18,7 +16,7 @@ Considerando o seguinte:
 
 (4) A aplicação do regulamento deve obedecer às disposições institucionais de cada Estado-Membro.
 
-(5) O apoio aos produtores de leite deve revestir a forma de medida de intervenção destinada a regularizar os mercados agrícolas, na acepção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum [([^2])](http://publications.europa.eu/resource/cellar/2380f5cf-c80e-491f-8506-5745d268ff6b.0018.02/DOC_1#ntr2-L_2009330PT.01007001-E0002).
+(5) O apoio aos produtores de leite deve revestir a forma de medida de intervenção destinada a regularizar os mercados agrícolas, na acepção do artigo 3.º, n.º 1, alínea b), do Regulamento (CE) n.º 1290/2005 do Conselho, de 21 de Junho de 2005, relativo ao financiamento da política agrícola comum ([^2^](http://publications.europa.eu/resource/cellar/7837fa60-323a-4903-8581-cd27766379d9.0018.03/DOC_1#E0002)).
 
 (6) Por motivos orçamentais, a Comunidade financia as despesas de apoio financeiro dos Estados-Membros aos produtores de leite, desde que os pagamentos sejam efectuados dentro de prazos definidos.
 

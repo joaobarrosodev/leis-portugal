@@ -8,10 +8,16 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Artigo 3.º-A](artigo-0003-a.md)
+
 [Artigo 4.º](artigo-0004.md)
+
+[ANEXO (^3^)](anexo-3/anexo.md)
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/2380f5cf-c80e-491f-8506-5745d268ff6b.0018.02/DOC_1#ntc1-L_2009330PT.01007001-E0001) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/7837fa60-323a-4903-8581-cd27766379d9.0018.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/2380f5cf-c80e-491f-8506-5745d268ff6b.0018.02/DOC_1#ntc2-L_2009330PT.01007001-E0002) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/7837fa60-323a-4903-8581-cd27766379d9.0018.03/DOC_1#src.E0002)) JO L 209 de 11.8.2005, p. 1.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/7837fa60-323a-4903-8581-cd27766379d9.0018.03/DOC_1#src.E0003)) Com base na produção de leite de 2008/2009, no âmbito das quotas nacionais.
