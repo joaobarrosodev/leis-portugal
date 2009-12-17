@@ -1,0 +1,11 @@
+###### Artigo 60.º — Aquisição por organismos financeiros regulados
+
+1. As autoridades de supervisão consultam-se mutuamente ao procederem à avaliação, caso o adquirente potencial seja um dos seguintes tipos de entidades:
+
+a) Instituição de crédito, empresa de seguros ou resseguros, empresa de investimento ou sociedade de gestão na acepção do ponto 2 do artigo 1.º-A da Directiva 85/611/CEE («sociedade de gestão de OICVM») autorizada noutro Estado-Membro ou num sector diferente daquele em que a aquisição é proposta;
+
+b) Empresa-mãe de uma instituição de crédito, empresa de seguros ou resseguros, empresa de investimento ou sociedade de gestão de OICVM autorizada noutro Estado-Membro ou num sector diferente daquele em que a aquisição é proposta;
+
+c) Pessoa singular ou colectiva que controla uma instituição de crédito, empresa de seguros ou resseguros, empresa de investimento ou sociedade de gestão de OICVM autorizada noutro Estado-Membro ou num sector diferente daquele em que a aquisição é proposta.
+
+2. As autoridades de supervisão trocam entre si, sem demora injustificada, todas as informações essenciais ou relevantes para a avaliação. Para o efeito, as autoridades de supervisão comunicam entre si todas as informações relevantes, a pedido, e todas as informações essenciais, por iniciativa própria. Na decisão da autoridade de supervisão que autorizou a empresa de seguros ou resseguros objecto da proposta de aquisição são indicadas as eventuais observações ou reservas expressas pela autoridade de supervisão responsável pelo adquirente potencial.

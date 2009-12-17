@@ -1,0 +1,9 @@
+###### Artigo 226.º — Sociedades gestoras de participações no sector dos seguros intermédias
+
+1. No cálculo da solvência do grupo de uma empresa de seguros ou de resseguros detentora de uma participação numa empresa de seguros coligada, numa empresa de resseguros coligada ou numa empresa de seguros ou de resseguros de um país terceiro, através de uma sociedade gestora de participações no sector dos seguros, deve ser tida em consideração a situação dessa sociedade gestora de participações no sector dos seguros.
+
+Exclusivamente para efeitos deste cálculo, a sociedade gestora de participações no sector dos seguros intermédia é tratada como se fosse uma empresa de seguros ou de resseguros sujeita às regras estabelecidas no título I, Capítulo VI, Secção 4, Subsecções 1, 2 e 3 no que se refere ao requisito de capital de solvência, e como se estivesse sujeita às mesmas condições que as estabelecidas no título I, Capítulo VI, Secção 3, Subsecções 1, 2 e 3 no que se refere aos fundos próprios elegíveis para o requisito de capital de solvência.
+
+2. Caso uma sociedade gestora de participações no sector dos seguros intermédia detenha dívida subordinada ou outros fundos próprios elegíveis sujeitos a uma limitação nos termos do artigo 98.º, esses fundos são reconhecidos como fundos próprios elegíveis até aos montantes calculados por meio da aplicação dos limites fixados no artigo 98.º aos fundos próprios elegíveis totais existentes a nível do grupo, em comparação com o requisito de capital de solvência a nível do grupo.
+
+Os fundos próprios elegíveis de uma sociedade gestora de participações no sector dos seguros intermédia que requeressem autorização prévia da autoridade de supervisão ao abrigo do artigo 90.º caso fossem detidos por uma empresa de seguros ou de resseguros apenas podem ser incluídos no cálculo da solvência do grupo na medida em que tenham sido devidamente autorizados pelo supervisor do grupo.

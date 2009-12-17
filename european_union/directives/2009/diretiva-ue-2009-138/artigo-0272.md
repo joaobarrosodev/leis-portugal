@@ -1,0 +1,5 @@
+###### Artigo 272.º — Informação aos credores conhecidos – Direito à reclamação de créditos
+
+1. Caso a legislação do Estado-Membro de origem exija a reclamação dos créditos para efeitos do seu reconhecimento, ou preveja a notificação obrigatória da medida de saneamento aos credores que tenham residência habitual, domicílio ou sede nesse Estado-Membro, as autoridades competentes do Estado-Membro de origem ou o administrador devem informar também os credores conhecidos que tenham residência habitual, domicílio ou sede noutros Estados-Membros, nos termos do disposto no artigo 281.º e no n.º 1 do artigo 283.º.
+
+2. Caso a legislação do Estado-Membro de origem confira aos credores que tenham residência habitual, domicílio ou sede nesse Estado-Membro o direito de reclamarem os seus créditos ou de apresentarem observações relativas aos seus créditos, os credores que tenham residência habitual, domicílio ou sede noutros Estados-Membros beneficiam do mesmo direito, nos termos do disposto no artigo 282.º e no n.º 2 do artigo 283.º.

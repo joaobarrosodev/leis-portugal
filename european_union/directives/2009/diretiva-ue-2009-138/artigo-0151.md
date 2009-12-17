@@ -1,0 +1,3 @@
+###### Artigo 151.º — Não discriminação das pessoas que reclamam indemnizações
+
+O Estado-Membro de acolhimento exige que as empresas de seguros não vida assegurem que as pessoas que reclamam indemnizações decorrentes de acontecimentos verificados no seu território não sejam colocadas, em resultado do facto de a empresa cobrir um risco do ramo 10 da Parte A do anexo I, com exclusão da responsabilidade civil dos transportadores, em regime de prestação de serviços, numa situação menos favorável do que se essa cobertura fosse efectuada por intermédio de um estabelecimento situado nesse Estado-Membro.

@@ -1,0 +1,5 @@
+###### Artigo 69.º — Divulgação de informações aos órgãos da administração central responsáveis pela legislação financeira
+
+O disposto nos artigos 64.º e 67.º não impede os Estados-Membros de, ao abrigo de disposições legais, autorizarem a comunicação de certas informações a outros serviços das suas administrações centrais responsáveis pela legislação em matéria de supervisão das instituições de crédito, das instituições financeiras e das empresas de serviços de investimento, de seguros ou de resseguros, bem como aos inspectores mandatados por esses serviços.
+
+Essas informações só podem ser facultadas caso tal se revele necessário por razões de supervisão prudencial. Contudo, os Estados-Membros estabelecem que as informações recebidas ao abrigo do artigo 65.º e do n.º 1 do artigo 68.º, bem como as obtidas através das inspecções no local referidas no artigo 32.º, só possam ser divulgadas com o acordo expresso das autoridades de supervisão que tenham comunicado as informações ou das autoridades de supervisão do Estado-Membro em que tenha sido efectuada a inspecção no local.

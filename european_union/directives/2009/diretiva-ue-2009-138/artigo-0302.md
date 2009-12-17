@@ -1,0 +1,3 @@
+###### Artigo 302.º — Comunicações apresentadas antes da entrada em vigor das disposições legais, regulamentares eadministrativasnecessárias para dar cumprimento ao disposto nos artigos 57.º a 63.º
+
+O procedimento de avaliação aplicável às propostas de aquisição para as quais as notificações referidas no artigo 57.º tenham sido apresentadas às autoridades competentes, antes da entrada em vigor das disposições legais, regulamentares e administrativas necessárias para dar cumprimento ao disposto nos artigos 57.º a 63.º, deve ser executado de acordo com a legislação nacional dos Estados-Membros em vigor à data da notificação.
