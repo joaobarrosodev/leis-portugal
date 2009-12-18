@@ -1,0 +1,3 @@
+###### Artigo 25.º — Avaliação e reexame
+
+No prazo de três anos após o início efectivo das actividades do ORECE e do Gabinete, a Comissão publica um relatório de avaliação sobre a experiência adquirida com essas actividades. O relatório de avaliação incide nos resultados alcançados pelo ORECE e pelo Gabinete e nos seus métodos de trabalho, em relação aos respectivos objectivos, mandatos e funções definidos no presente regulamento, e nos seus programas de trabalho anuais. O relatório de avaliação tem em conta os pontos de vista dos interessados, tanto a nível comunitário como nacional, e é transmitido ao Parlamento Europeu e ao Conselho. O Parlamento Europeu emite parecer sobre o relatório de avaliação.
