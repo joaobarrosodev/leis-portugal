@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-04-30 | DIRECTIVA 2004/49/CE DO PARLAMENTO EUROPEU E DO CONSELHO de 29 de Abril de 2004 |
 | 2008-12-24 | DIRECTIVA 2008/57/CE e mais 1 ato |
+| 2009-12-18 | DIRECTIVA 2009/149/CE |
