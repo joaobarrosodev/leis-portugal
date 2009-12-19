@@ -1,35 +1,19 @@
-### Critérios a utilizar pelas autoridades reguladoras nacionais na avaliação de uma posição dominante conjunta nos termos do n.º 2, segundo parágrafo, do artigo 14.º
+### Critérios a utilizar pelas autoridades reguladoras nacionais na avaliação de uma posição dominante conjunta nos termos do segundo parágrafo do n.º 2 do artigo 14.º.
 
-Pode considerar-se que duas ou mais empresas gozam de uma posição dominante conjunta na acepção do artigo 14.º, mesmo na ausência de relações estruturais ou outras entre elas, se operarem num mercado cuja estrutura seja considerada como conducente a efeitos coordenados. Sem prejuízo da jurisprudência do Tribunal de Justiça sobre dominância conjunta, é provável que seja esse o caso sempre que o mercado satisfaça uma série de características adequadas, em especial em termos de concentração, transparência e outras características adiante referidas:
+Pode considerar-se que duas ou mais empresas gozam de uma posição dominante conjunta na acepção do artigo 14.º, mesmo na falta de relações estruturais ou outras entre elas, se operarem num mercado que se caracterize por uma falta de concorrência efectiva e no qual nenhuma empresa comum tenha poder de mercado significativo. Em conformidade com o direito comunitário e com a jurisprudência do Tribunal de Justiça das Comunidades Europeias sobre dominância conjunta, é provável que seja esse o caso sempre que o mercado seja concentrado e apresente uma série de características adequadas, de entre as quais as a seguir indicadas podem ser as mais relevantes no contexto das comunicações electrónicas:
 
-— Mercado plenamente desenvolvido
+— pouca elasticidade da procura,
 
-— Falta de crescimento ou crescimento moderado da procura
+— quotas de mercado semelhantes,
 
-— Pouca elasticidade da procura
+— elevadas barreiras legais ou económicas ao acesso,
 
-— Homogeneidade do produto
+— integração vertical com recusa colectiva de fornecimento,
 
-— Estruturas de custos semelhantes
+— falta de um contrapoder dos compradores,
 
-— Quotas de mercado semelhantes
+— falta de concorrência potencial.
 
-— Falta de inovação técnica, tecnologia plenamente desenvolvida
-
-— Ausência de excesso de capacidade
-
-— Barreiras elevadas ao acesso
-
-— Falta de um contrapoder dos compradores
-
-— Falta de concorrência potencial
-
-— Vários tipos de laços informais ou de outro tipo entre as empresas em questão
-
-— Mecanismos de retaliação
-
-— Falta de concorrência de preços ou pouca margem para essa concorrência
-
-A presente lista apresentada não é exaustiva e os critérios não são cumulativos. Esta lista destina-se unicamente a ilustrar os tipos de elementos que podem ser utilizados para fundamentar afirmações sobre a existência de uma posição dominante conjunta.
+Esta lista é indicativa e não exaustiva e os critérios não são cumulativos. Esta lista destina-se unicamente a ilustrar os tipos de elementos que podem ser utilizados para fundamentar afirmações sobre a existência de uma posição dominante conjunta.
 
 ---
