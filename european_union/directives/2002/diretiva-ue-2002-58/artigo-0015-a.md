@@ -1,0 +1,11 @@
+###### Artigo 15.º-A — Aplicação e execução
+
+1. Os EstadosMembros estabelecem as regras relativas às sanções, incluindo, se for esse o caso, as de natureza penal, aplicáveis às infracções de disposições nacionais aprovadas por força da presente directiva e tomam todas as medidas necessárias para garantir a sua aplicação. As sanções previstas devem ser eficazes, proporcionadas e dissuasivas e podem ser aplicadas para abranger a duração de qualquer infracção, mesmo que tenha posteriormente cessado. Os EstadosMembros notificam essas disposições à Comissão até 25 de Maio de 2011, devendo notificá-la imediatamente de quaisquer alterações subsequentes das mesmas.
+
+2. Sem prejuízo de qualquer solução judicial eventualmente disponível, os EstadosMembros asseguram que a autoridade nacional competente e, se for caso disso, outros organismos nacionais disponham de poderes para ordenar a cessação das infracções a que se refere o n.º 1.
+
+3. Os EstadosMembros asseguram que as autoridades nacionais competentes e, se for caso disso, outros organismos nacionais, disponham dos poderes e recursos de investigação necessários, nomeadamente o poder de obterem quaisquer informações relevantes de que necessitem para acompanhar e fazer cumprir as disposições nacionais aprovadas nos termos da presente directiva.
+
+4. As autoridades reguladoras nacionais competentes podem aprovar medidas para assegurar uma cooperação transfronteiriça eficaz na execução da legislação nacional aprovada nos termos da presente directiva e para criar condições harmonizadas na oferta de serviços que envolvem fluxos transfronteiriços de dados.
+
+As autoridades reguladoras nacionais apresentam à Comissão, em tempo útil antes da aprovação dessas medidas, um resumo dos motivos para a acção, os requisitos previstos e as acções propostas. A Comissão pode, depois de ter examinado essas informações e após consulta da ENISA e do Grupo de Protecção das Pessoas no que respeita ao Tratamento de Dados Pessoais criado nos termos do artigo 29.º da Directiva 95/46/CE, formular observações ou recomendações sobre aquelas, em especial para garantir que os requisitos não afectam negativamente o bom funcionamento do mercado interno. As autoridades reguladoras nacionais têm o mais possível em conta as observações ou recomendações da Comissão ao decidir sobre as medidas.

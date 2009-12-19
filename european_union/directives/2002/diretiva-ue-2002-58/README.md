@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2002-07-31 | Directiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de Julho de 2002 |
 | 2006-05-03 | DIRECTIVA 2006/24/CE |
+| 2009-12-19 | DIRECTIVA 2009/136/CE |
