@@ -1,3 +1,3 @@
-###### Artigo 35.º — Adaptação técnica
+###### Artigo 35.º — Adaptação dos anexos
 
-As alterações necessárias à adaptação dos anexos I, II, III, VI e VII ao progresso técnico ou às alterações da procura no mercado serão adoptadas pela Comissão de acordo com o procedimento previsto no n.o 2 do artigo 37.o
+As medidas que têm por objecto alterar elementos não essenciais da presente directiva e adaptar os anexos I, II, III e VI ao progresso técnico ou às alterações da procura no mercado são aprovadas pela Comissão pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 37.º.
