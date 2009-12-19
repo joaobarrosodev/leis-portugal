@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-04-24 | Directiva 2002/19/CE do Parlamento Europeu e do Conselho, de 7 de Março de 2002 |
+| 2009-12-19 | DIRECTIVA 2009/140/CE |
