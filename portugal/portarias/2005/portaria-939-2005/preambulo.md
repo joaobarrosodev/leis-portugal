@@ -8,7 +8,9 @@ Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pe
 
 1.º Pela presente portaria é criada a zona de caça municipal de Bodiosa (processo n.º 4149-DGRF), pelo período de seis anos, e transferida a sua gestão para o Clube dos Caçadores e Pescadores de Bodiosa, com o número de pessoa colectiva 506983323, com sede em Bodiosa, 3510 Viseu.
 
-2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Campo, Couto de Cima e Bodiosa, município de Viseu, com a área de 1347 ha.
+2.º Passam a integrar esta zona de caça os terrenos cinegéticos cujos limites constam da planta anexa à presente portaria e que dela faz parte integrante, sitos nas freguesias de Bodiosa, Campo, Couto de Cima, Ribafeita e Vil Souto, município de Viseu, com a área de 1347 ha.
+
+> Alterado pelo/a [Portaria n.º 1338/2009](https://diariodarepublica.pt/dr/detalhe/portaria/1338-2009-483174), publicado em 2009-10-22.
 
 3.º De acordo com o estabelecido no artigo 15.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, os critérios de proporcionalidade de acesso dos caçadores a esta zona de caça compreendem as seguintes percentagens:
 
