@@ -8,7 +8,7 @@
 
 4. O presente regulamento não prejudica o cumprimento, pelos Estados-Membros, de quaisquer obrigações adicionais de assistência mútua em matéria de defesa dos interesses económicos colectivos dos consumidores, designadamente em matéria penal, resultantes de outros textos legais, incluindo acordos bilaterais ou multilaterais.
 
-5. O presente regulamento não prejudica a aplicação da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^9^](http://publications.europa.eu/resource/cellar/44403442-3509-48cc-9eb7-012d85b7c528.0018.03/DOC_1#E0009)).
+5. O presente regulamento não prejudica a aplicação da Directiva 98/27/CE do Parlamento Europeu e do Conselho, de 19 de Maio de 1998, relativa às acções inibitórias em matéria de protecção dos interesses dos consumidores ([^9^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0009)).
 
 6. O presente regulamento não prejudica a legislação comunitária relativa ao mercado interno, em particular no que respeita às disposições em matéria de livre circulação de mercadorias e de serviços.
 

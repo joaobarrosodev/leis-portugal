@@ -1,4 +1,4 @@
-### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/44403442-3509-48cc-9eb7-012d85b7c528.0018.03/DOC_1#E0010))
+### Lista das directivas e regulamentos referidos na alínea a) do artigo 3.º ([^10^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0010))
 
 1. Directiva 84/450/CEE do Conselho, de 10 de Setembro de 1984, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de publicidade enganosa (JO L 250 de 19.9.1984, p. 17). Directiva com a última redacção que lhe foi dada pela Directiva 97/55/CE do Parlamento Europeu e do Conselho (JO L 290 de 23.10.1997, p. 18).
 
@@ -6,7 +6,7 @@
 
 3. Directiva 87/102/CEE do Conselho, de 22 de Dezembro de 1986, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros relativas ao crédito ao consumo (JO L 42 de 12.2.1987, p. 48). Directiva com a última redacção que lhe foi dada pela Directiva 98/7/CE do Parlamento Europeu e do Conselho (JO L 101 de 1.4.1998, p. 17).
 
-4. Directiva 89/552/CEE do Parlamento Europeu e do Conselho, de 3 de Outubro de 1989, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Directiva «Serviços de Comunicação Social Audiovisual») ([^11^](http://publications.europa.eu/resource/cellar/44403442-3509-48cc-9eb7-012d85b7c528.0018.03/DOC_1#E0011)): artigos 3.º-H e 3.º-I e artigos 10.º a 20.º. Directiva com a última redacção que lhe foi dada pela Directiva 2007/65/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/44403442-3509-48cc-9eb7-012d85b7c528.0018.03/DOC_1#E0012)).
+4. Directiva 89/552/CEE do Parlamento Europeu e do Conselho, de 3 de Outubro de 1989, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Directiva «Serviços de Comunicação Social Audiovisual») ([^11^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0011)): artigos 3.º-H e 3.º-I e artigos 10.º a 20.º. Directiva com a última redacção que lhe foi dada pela Directiva 2007/65/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8ed90879-cb96-4d30-8ea7-121db7f94617.0018.03/DOC_1#E0012)).
 
 5. Directiva 90/314/CEE do Conselho, de 13 de Junho de 1990, relativa às viagens organizadas, férias organizadas e circuitos organizados (JO L 158 de 23.6.1990, p. 59).
 
@@ -31,5 +31,7 @@
 15. Regulamento (CE) n.º 261/2004 do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, que estabelece regras comuns para a indemnização e a assistência aos passageiros dos transportes aéreos em caso de recusa de embarque e de cancelamento ou atraso considerável dos voos (JO L 46 de 17.2.2004, p. 1).
 
 16. Directiva 2005/29/CE do Parlamento Europeu e do Conselho, de 11 de Maio de 2005, relativa às práticas comerciais desleais das empresas face aos consumidores no mercado interno (JO L 149 de 11.6.2005, p. 22).
+
+17. Directiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de Julho de 2002, relativa ao tratamento de dados pessoais e à protecção da privacidade no sector das comunicações electrónicas (Directiva “Privacidade e Comunicações Electrónicas”): artigo 13.º (JO L 201 de 31.7.2002, p. 37).
 
 ---
