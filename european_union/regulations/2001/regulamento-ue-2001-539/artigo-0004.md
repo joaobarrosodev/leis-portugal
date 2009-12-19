@@ -2,7 +2,7 @@
 
 1. Um Estado-Membro pode prever excepções à obrigação de detenção de visto prevista no n.º 1 do artigo 1.º ou à isenção de visto prevista no n.º 2 do artigo 1.º no que diz respeito:
 
-a) Os titulares de passaportes diplomáticos, de passaportes de serviço/oficiais ou de passaportes especiais, de acordo com qualquer um dos procedimentos previstos no n.º 1 do artigo 1.º e no n.º 1 do artigo 2.º do Regulamento (CE) n.º 789/2001 do Conselho, de 24 de Abril de 2001, que reserva ao Conselho a competência de execução em relação a determinadas disposições de pormenor e procedimentos práticos de análise dos pedidos de vistos ([^7^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0007));
+a) Os titulares de passaportes diplomáticos, de passaportes de serviço/oficiais ou de passaportes especiais, de acordo com qualquer um dos procedimentos previstos no n.º 1 do artigo 1.º e no n.º 1 do artigo 2.º do Regulamento (CE) n.º 789/2001 do Conselho, de 24 de Abril de 2001, que reserva ao Conselho a competência de execução em relação a determinadas disposições de pormenor e procedimentos práticos de análise dos pedidos de vistos ([^7^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0007));
 
 b) À tripulação civil de aviões e navios;
 

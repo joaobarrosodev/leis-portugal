@@ -10,8 +10,6 @@ Albânia
 
 Angola
 
-Antiga República jugoslava da Macedónia
-
 Arábia Saudita
 
 Argélia
@@ -160,8 +158,6 @@ Moldávia
 
 Mongólia
 
-Montenegro
-
 Namíbia
 
 Nauru
@@ -207,8 +203,6 @@ São Tomé e Príncipe
 São Vicente e Granadinas
 
 Senegal
-
-Sérvia
 
 Serra Leoa
 
@@ -265,6 +259,8 @@ Zimbabué
 Autoridade Palestiniana
 
 Taiwan
+
+Kosovo, na acepção da Resolução 1244 do Conselho de Segurança das Nações Unidas, de 10 de Junho de 1999
 
 3. CIDADÃOS BRITÂNICOS QUE NÃO SEJAM NACIONAIS DO REINO UNIDO DA GRÃ-BRETANHA E DA IRLANDA DO NORTE NA ACEPÇÃO DO DIREITO COMUNITÁRIO:
 

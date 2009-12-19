@@ -1,6 +1,6 @@
 ###### Artigo 7.º
 
-1. O Regulamento (CE) n.º 574/1999 ([^8^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#E0008)) é substituído pelo presente regulamento.
+1. O Regulamento (CE) n.º 574/1999 ([^8^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#E0008)) é substituído pelo presente regulamento.
 
 2. As versões definitivas da Instrução Consular Comum (ICC) e do Manual Comum (MC), tal como resultam da decisão do Comité executivo de Schengen de 28 de Abril de 1999 [SCH/Com-ex(99) 13], são alteradas do seguinte modo:
 

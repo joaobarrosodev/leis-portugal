@@ -26,24 +26,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0001)) JO C 177 E de 27.6.2000, p. 66.
+> ([^1^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0001)) JO C 177 E de 27.6.2000, p. 66.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0002)) Parecer de 5.7.2000 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0002)) Parecer de 5.7.2000 (ainda não publicado no Jornal Oficial).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0003)) JO L 176 de 10.7.1999, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0003)) JO L 176 de 10.7.1999, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0004)) JO L 176 de 10.7.1999, p. 31.
+> ([^4^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0004)) JO L 176 de 10.7.1999, p. 31.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0005)) JO L 405 de 30.12.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0005)) JO L 405 de 30.12.2006, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0006)) JO L 327 de 19.12.1994, p. 1.;
+> ([^6^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0006)) JO L 327 de 19.12.1994, p. 1.;
 
-> ([^7^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0007)) JO L 116 de 26.4.2001, p. 2. Regulamento alterado pela Decisão 2004/927/CE (JO L 396 de 31.12.2004, p. 45);
+> ([^7^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0007)) JO L 116 de 26.4.2001, p. 2. Regulamento alterado pela Decisão 2004/927/CE (JO L 396 de 31.12.2004, p. 45);
 
-> ([^8^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0008)) JO L 72 de 18.3.1999, p. 2.
+> ([^8^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0008)) JO L 72 de 18.3.1999, p. 2.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0009)) A isenção da obrigação de visto aplicar-se-á a partir da data de entrada em vigor de um acordo sobre isenção de vistos que será celebrado com a Comunidade Europeia.
+> ([^9^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0009)) O requerimento de isenção de visto aplica-se unicamente aos titulares de passaportes biométricos.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0011)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Hong Kong Special Administrative Region».
+> ([^10^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0010)) A isenção da obrigação de visto aplicar-se-á a partir da data de entrada em vigor de um acordo sobre isenção de vistos que será celebrado com a Comunidade Europeia.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/97fbe904-9879-49f6-bf07-e6be28af6f9f.0018.03/DOC_1#src.E0012)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Região Administrativa Especial de Macau».
+> ([^11^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0012)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Hong Kong Special Administrative Region».
+
+> ([^12^](http://publications.europa.eu/resource/cellar/5c09597d-ffd2-4e95-8d56-1b83e416bb5f.0018.03/DOC_1#src.E0013)) A isenção da obrigação de visto aplica-se unicamente aos titulares do passaporte «Região Administrativa Especial de Macau».
