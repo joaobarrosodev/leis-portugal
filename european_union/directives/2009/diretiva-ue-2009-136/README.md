@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-18 | Directiva 2009/136/CE do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009 |
+| 2009-12-19 | leis-portugal (ato por identificar) |

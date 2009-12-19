@@ -14,40 +14,60 @@
 
 [Artigo 6.º — Destinatários](artigo-0006.md)
 
+## ANEXO I
+
+## «ANEXO I
+
+### DESCRIÇÃO DOS RECURSOS E SERVIÇOS A QUE SE REFEREM OS ARTIGOS 10.º (CONTROLO DAS DESPESAS), 29.º (RECURSOS ADICIONAIS) E 30.º (FACILIDADES NA MUDANÇA DE OPERADOR)
+
+### Parte A: Recursos e serviços referidos no artigo 10.º
+
+[a) Facturação discriminada](anexo-i/a-facturacao-discriminada.md)
+
+[b) Barramento selectivo e gratuito das chamadas de saída ou de SMS ou MMS majorados ou, sempre que viável, de outros tipos de aplicações análogas.](anexo-i/b-barramento-selectivo-e-gratuito-das-chamadas-de-saida-ou-d.md)
+
+[c) Sistemas de pré-pagamento](anexo-i/c-sistemas-de-pre-pagamento.md)
+
+[d) Pagamento escalonado das taxas de ligação](anexo-i/d-pagamento-escalonado-das-taxas-de-ligacao.md)
+
+[e) Não pagamento de facturas](anexo-i/e-nao-pagamento-de-facturas.md)
+
+[f) Aconselhamento tarifário](anexo-i/f-aconselhamento-tarifario.md)
+
+[g) Controlo dos custos](anexo-i/g-controlo-dos-custos.md)
+
+### Parte B: Recursos referidos no artigo 29.º
+
+[a) Marcação tonal ou DTMF (funcionamento bitonal multifrequências)](anexo-i/a-marcacao-tonal-ou-dtmf-funcionamento-bitonal-multifrequenc.md)
+
+[b) Identificação da linha chamadora](anexo-i/b-identificacao-da-linha-chamadora.md)
+
+[Parte C: Aplicação das disposições relativas à portabilidade dos números referidas no artigo 30.º](anexo-i/parte-c-aplicacao-das-disposicoes-relativas-a-portabilidade.md)
+
+## ANEXO II
+
+### INFORMAÇÕES A PUBLICAR EM CONFORMIDADE COM O ARTIGO 21.º
+
+[(TRANSPARÊNCIA E PUBLICAÇÃO DE INFORMAÇÕES)](anexo-ii/transparencia-e-publicacao-de-informacoes.md)
+
+## ANEXO III
+
+### PARÂMETROS DE QUALIDADE DO SERVIÇO
+
+[Parâmetros de qualidade do serviço, definições e métodos de medição referidos nos artigos 11.º e 22.º](anexo-iii/parametros-de-qualidade-do-servico-definicoes-e-metodos-de-m.md)
+
+## ANEXO II
+
+## «ANEXO VI
+
+### INTEROPERABILIDADE DOS EQUIPAMENTOS DIGITAIS DE CONSUMO REFERIDOS NO ARTIGO 24.º
+
+[1. Algoritmo de cifragem comum e recepção de emissões não cifradas](anexo-ii-2/1-algoritmo-de-cifragem-comum-e-recepcao-de-emissoes-nao-cif.md)
+
+[2. Interoperabilidade dos televisores analógicos e digitais](anexo-ii-2/2-interoperabilidade-dos-televisores-analogicos-e-digitais.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc1-L_2009337PT.01001101-E0001) [JO C 224 de 30.8.2008, p. 50](http://publications.europa.eu/resource/oj/JOC_2008_224_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/2641613e-032c-452f-8ace-64a0d5d506a2.0018.03/DOC_2#src.E0001)) JO L 201 de 31.7.2002, p. 37.»;
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc2-L_2009337PT.01001101-E0002) [JO C 257 de 9.10.2008, p. 51](http://publications.europa.eu/resource/oj/JOC_2008_257_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc3-L_2009337PT.01001101-E0003) [JO C 181 de 18.7.2008, p. 1](http://publications.europa.eu/resource/oj/JOC_2008_181_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc4-L_2009337PT.01001101-E0004) Parecer do Parlamento Europeu de 24 de Setembro de 2008 (ainda não publicado no Jornal Oficial), Posição Comum do Conselho de 16 de Fevereiro de 2009 ([JO C 103 E de 5.5.2009, p. 40](http://publications.europa.eu/resource/oj/JOC_2009_103_E_TOC)), Posição do Parlamento Europeu de 6 de Maio de 2009 e Decisão do Conselho de 26 de Outubro de 2009.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc5-L_2009337PT.01001101-E0005) [JO L 108 de 24.4.2002, p. 7](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc6-L_2009337PT.01001101-E0006) [JO L 108 de 24.4.2002, p. 21](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc7-L_2009337PT.01001101-E0007) [JO L 108 de 24.4.2002, p. 33](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc8-L_2009337PT.01001101-E0008) [JO L 108 de 24.4.2002, p. 51](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc9-L_2009337PT.01001101-E0009) [JO L 201 de 31.7.2002, p. 37](http://publications.europa.eu/resource/oj/JOL_2002_201_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc10-L_2009337PT.01001101-E0010) [JO L 91 de 7.4.1999, p. 10](http://publications.europa.eu/resource/oj/JOL_1999_091_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc11-L_2009337PT.01001101-E0011) [JO L 178 de 17.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_178_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc12-L_2009337PT.01001101-E0012) [JO L 249 de 17.9.2002, p. 21](http://publications.europa.eu/resource/oj/JOL_2002_249_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc13-L_2009337PT.01001101-E0013) [JO L 49 de 17.2.2007, p. 30](http://publications.europa.eu/resource/oj/JOL_2007_049_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc14-L_2009337PT.01001101-E0014) [JO L 36 de 7.2.1987, p. 31](http://publications.europa.eu/resource/oj/JOL_1987_036_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc15-L_2009337PT.01001101-E0015) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc16-L_2009337PT.01001101-E0016) [JO L 364 de 9.12.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_364_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc17-L_2009337PT.01001101-E0017) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/262eb3fa-5832-4990-9e21-a0924e8b1f7f.0018.02/DOC_1#ntc18-L_2009337PT.01001101-E0018) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^*2^](http://publications.europa.eu/resource/cellar/2641613e-032c-452f-8ace-64a0d5d506a2.0018.03/DOC_2#src.E0002)) JO L 49 de 17.2.2007, p. 30.»;
