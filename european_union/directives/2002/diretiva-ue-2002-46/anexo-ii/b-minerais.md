@@ -1,8 +1,16 @@
 ### B. Minerais
 
+acetato de cálcio
+
+L-ascorbato de cálcio
+
+bisglicinato de cálcio
+
 carbonato de cálcio
 
 cloreto de cálcio
+
+citrato malato de cálcio
 
 sais de cálcio do ácido cítrico
 
@@ -12,13 +20,31 @@ glicerofosfato de cálcio
 
 lactato de cálcio
 
+piruvato de cálcio
+
 sais de cálcio do ácido ortofosfórico
+
+succinato de cálcio
 
 hidróxido de cálcio
 
+L-lisinato de cálcio
+
+malato de cálcio
+
 óxido de cálcio
 
+L-pidolato de cálcio
+
+L-treonato de cálcio
+
+sulfato de cálcio
+
 acetato de magnésio
+
+L-ascorbato de magnésio
+
+bisglicinato de magnésio
 
 carbonato de magnésio
 
@@ -34,11 +60,27 @@ sais de magnésio do ácido ortofosfórico
 
 lactato de magnésio
 
+L-lisinato de magnésio
+
 hidróxido de magnésio
+
+malato de magnésio
 
 óxido de magnésio
 
+L-pidolato de magnésio
+
+citrato de magnésio e potássio
+
+piruvato de magnésio
+
+succinato de magnésio
+
 sulfato de magnésio
+
+taurato de magnésio
+
+acetiltaurato de magnésio
 
 carbonato ferroso
 
@@ -64,6 +106,12 @@ ferro elementar (resultante da redução por carbonilo, electrólise ou hidrogé
 
 bisglicinato ferroso
 
+L-pidolato ferroso
+
+fosfato ferroso
+
+taurato de ferro (II)
+
 carbonato cúprico
 
 citrato cúprico
@@ -72,7 +120,13 @@ gluconato cúprico
 
 sulfato cúprico
 
+L-aspartato de cobre
+
+bisglicinato de cobre
+
 complexo de cobre-lisina
+
+óxido de cobre (II)
 
 iodeto de sódio
 
@@ -84,6 +138,12 @@ iodato de potássio
 
 acetato de zinco
 
+L-ascorbato de zinco
+
+L-aspartato de zinco
+
+bisglicinato de zinco
+
 cloreto de zinco
 
 citrato de zinco
@@ -92,11 +152,27 @@ gluconato de zinco
 
 lactato de zinco
 
+L-lisinato de zinco
+
+malato de zinco
+
+mono-L-metionina-sulfato de zinco
+
 óxido de zinco
 
 carbonato de zinco
 
+L-pidolato de zinco
+
+picolinato de zinco
+
 sulfato de zinco
+
+ascorbato de manganês
+
+L-aspartato de manganês
+
+bisglicinato de manganês
 
 carbonato de manganês
 
@@ -107,6 +183,8 @@ citrato de manganês
 gluconato de manganês
 
 glicerofosfato de manganês
+
+pidolato de manganês
 
 sulfato de manganês
 
@@ -142,7 +220,17 @@ lactato de potássio
 
 hidróxido de potássio
 
+L-pidolato de potássio
+
+malato de potássio
+
 sais de potássio do ácido ortofosfórico
+
+L-selenometionina
+
+levedura enriquecida em selénio ([^14^](http://publications.europa.eu/resource/cellar/4296a99a-ecda-467e-a595-973c7c8a5480.0018.03/DOC_1#E0014))
+
+ácido selenioso
 
 selenato de sódio
 
@@ -152,14 +240,36 @@ selenito de sódio
 
 cloreto de crómio (III)
 
+lactato de crómio (III) tri-hidratado
+
+nitrato de crómio
+
+picolinato de crómio
+
 sulfato de crómio (III)
 
 molibdato de amónio [molibdénio (VI)]
 
+molibdato de potássio [molibdénio (VI)]
+
 molibdato de sódio [molibdénio (VI)]
+
+fluoreto de cálcio
 
 fluoreto de potássio
 
 fluoreto de sódio
+
+monofluorofosfato de sódio
+
+ácido bórico
+
+borato de sódio
+
+ácido ortossilícico estabilizado com colina
+
+dióxido de silício
+
+ácido silícico ([^15^](http://publications.europa.eu/resource/cellar/4296a99a-ecda-467e-a595-973c7c8a5480.0018.03/DOC_1#E0015))
 
 ---

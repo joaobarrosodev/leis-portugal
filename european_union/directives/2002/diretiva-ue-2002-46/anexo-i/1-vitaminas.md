@@ -4,7 +4,7 @@ Vitamina A (μg RE)
 
 Vitamina D (μg)
 
-Vitamina E (mg a-TE)
+Vitamina E (mg α-TE)
 
 Vitamina K (μg)
 
@@ -18,7 +18,7 @@ Niacina (mg NE)
 
 Vitamina B6 (mg)
 
-Ácido fólico (μg)
+Ácido fólico (μg) ([^9^](http://publications.europa.eu/resource/cellar/4296a99a-ecda-467e-a595-973c7c8a5480.0018.03/DOC_1#E0009))
 
 Vitamina B12 (μg)
 

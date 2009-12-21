@@ -2,4 +2,6 @@
 
 a) cloridrato de piridoxina
 
-b) piridoxina-5'-fosfato
+b) piridoxina-5′-fosfato
+
+c) piridoxal-5′-fosfato

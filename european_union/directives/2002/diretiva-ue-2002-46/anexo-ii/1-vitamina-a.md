@@ -2,8 +2,8 @@
 
 a) retinol
 
-b) acetato de retinol
+b) acetato de retinilo
 
-c) palmitato de retinol
+c) palmitato de retinilo
 
 d) beta-caroteno

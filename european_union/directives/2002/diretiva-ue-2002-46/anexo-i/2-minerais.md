@@ -29,3 +29,7 @@ Fluoreto (mg)
 Cloreto (mg)
 
 Fósforo (mg)
+
+Boro (mg)
+
+Silício (mg)

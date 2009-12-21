@@ -3,3 +3,7 @@
 a) cianocobalamina
 
 b) hidroxocobalamina
+
+c) 5′-desoxiadenosilcobalamina
+
+d) metilcobalamina
