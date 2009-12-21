@@ -10,7 +10,7 @@
 
 10.º Os requisitantes são informados pela INCM das quantidades de estampilhas fornecidas, consoante o caso, através de meio electrónico ou outra via expedita.
 
-11.º As estampilhas podem ser fornecidas:
+11.º As estampilhas podem ser fornecidas em papel, na versão autocolante ou não autocolante:
 
 a) Em maços de 500 unidades;
 
@@ -20,4 +20,4 @@ b) Em bobina de 30 000 unidades.
 
 13.º As requisições e restantes obrigações declarativas que, nos termos da presente portaria, se processem por transmissão electrónica de dados podem ser efectuadas pelo próprio operador ou por um representante devidamente habilitado para o efeito.
 
-> Nota: [Portaria n.º 53/2012 - Diário da República n.º 46/2012, Série I de 2012-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/53-2012-542398) O modelo de estampilha especial para a selagem dos produtos de tabaco manufaturado aprovado pelo artigo 2.º da Portaria n.º 1295/2007, de 1 de outubro, é alterado nos termos do anexo à presente portaria.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1415/2009 - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/1415-2009-482075), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17
