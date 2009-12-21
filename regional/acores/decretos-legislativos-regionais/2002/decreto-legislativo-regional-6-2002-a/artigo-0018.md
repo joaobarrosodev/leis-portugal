@@ -34,4 +34,8 @@ b) Na fase compreendida entre a decisão e a concretização do subsídio, a ext
 
 c) Após a concretização do subsídio, o reembolso do mesmo, acrescido de 10%.
 
-3 - O incumprimento de alguma das obrigações referidas no artigo 17.º bem como a prestação de falsas declarações implicarão, ainda, a impossibilidade do faltoso se candidatar a qualquer outro programa de apoio à habitação.
+3 - O incumprimento de alguma das obrigações referidas no artigo 17.º, com excepção da alínea j) do n.º 1 do artigo anterior, implicará a impossibilidade do faltoso se candidatar a qualquer outro programa de apoio à habitação pelo período de cinco anos.
+
+4 - A prestação de falsas declarações implicará, ainda, a impossibilidade do declarante se candidatar a qualquer outro programa de apoio à habitação.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 22/2009/A - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2009-481969), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17

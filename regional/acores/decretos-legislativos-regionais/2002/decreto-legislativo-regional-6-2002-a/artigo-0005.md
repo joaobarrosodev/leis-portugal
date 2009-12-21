@@ -2,7 +2,7 @@
 
 1 - Poderão aceder ao apoio previsto no presente diploma as pessoas singulares titulares do direito de propriedade sobre o imóvel candidatado, destinando-se este à habitação própria permanente do agregado familiar do candidato.
 
-2 - Excepcionalmente, poderão ter acesso aos apoios referidos no presente diploma comproprietários, usufrutuários, usuários e titulares do direito de habitação, que residam a título permanente na habitação degradada objecto do apoio e, quanto a esta, se posicionem nos termos seguintes:
+2 - Poderão, ainda, ter acesso aos apoios referidos no presente diploma comproprietários, usufrutuários, usuários e titulares do direito de habitação, que residam a título permanente na habitação degradada objecto do apoio e, quanto a esta, se posicionem nos termos seguintes:
 
 a) Os comproprietários, desde que algum elemento do seu agregado familiar a habite a título permanente há mais de cinco anos;
 
@@ -19,3 +19,5 @@ a) Da junção de documento comprovativo da autorização dos demais consortes d
 b) Da junção de documento comprovativo da autorização do proprietário da habitação a beneficiar, nos restantes.
 
 6 - São equiparadas às candidaturas de proprietários as candidaturas de comproprietários cuja totalidade dos consortes integre o respectivo agregado familiar.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 22/2009/A - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2009-481969), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17

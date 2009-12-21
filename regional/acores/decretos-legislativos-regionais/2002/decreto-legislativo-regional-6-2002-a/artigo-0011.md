@@ -1,11 +1,15 @@
 ###### Artigo 11.º — Determinação, atribuição e concretização do subsídio
 
-1 - O montante do apoio será determinado com base no orçamento das obras a executar, efectuado pelo serviço instrutor do processo, e em função da classe de apoio em que o agregado familiar se enquadra, nos termos do anexo II.
+1 - O montante do apoio será determinado com base no orçamento das obras a executar, efectuado pelo serviço instrutor do processo, e em função da classe de apoio em que o agregado familiar se enquadra, nos termos do anexo ii, não podendo, no entanto, ultrapassar um limite máximo a definir por diploma regulamentar.
 
-2 - A atribuição do apoio referido no número anterior assumirá, para a primeira candidatura, a forma de fundo perdido, salvo o disposto no número seguinte.
+2 - Para efeitos de determinação do apoio referido no n.º 1 serão, ainda, consideradas elegíveis as despesas comprovadamente realizadas e decorrentes do processo de regularização da titularidade do direito de propriedade do imóvel candidatado, assim como as despesas inerentes ao registo do ónus previsto no artigo 12.º
 
-3 - A atribuição do apoio referido no n.º 1 assumirá, para as candidaturas a que se reporta o artigo 7.º, a forma de fundo perdido, juro bonificado e fundo perdido, ou apenas juro bonificado, a definir em diploma regulamentar.
+3 - A atribuição do apoio referido no número anterior assumirá, para a primeira candidatura, a forma de fundo perdido, salvo o disposto no número seguinte.
 
-4 - A gestão dos apoios anteriores poderá ser feita pelo beneficiário, ou pelas autarquias locais, pelas instituições particulares de solidariedade social e por pessoas colectivas de utilidade pública administrativa que prossigam fins assistenciais.
+4 - A atribuição do apoio referido no n.º 1 assumirá, para as candidaturas a que se reporta o artigo 7.º, a forma de fundo perdido, juro bonificado e fundo perdido, ou apenas juro bonificado, a definir em diploma regulamentar.
 
-5 - As formas de concretização dos apoios serão definidas em diploma regulamentar, consoante as modalidades de gestão referidas no número anterior.
+5 - A gestão dos apoios anteriores poderá ser feita pelo beneficiário, ou pelas autarquias locais, pelas instituições particulares de solidariedade social e por pessoas colectivas de utilidade pública administrativa que prossigam fins assistenciais.
+
+6 - As formas de concretização dos apoios serão definidas em diploma regulamentar, consoante as modalidades de gestão referidas no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 22/2009/A - Diário da República n.º 242/2009, Série I de 2009-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2009-481969), em vigor a partir de 2009-12-21, produz efeitos a partir de 2009-12-17
