@@ -2,40 +2,36 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-1. «MARPOL 73/78», a Convenção Internacional para a Prevenção da Poluição por Navios, de 1973, tal como alterada pelo Protocolo de 1978, bem como as alterações que lhes tenham sido introduzidas, na redacção [**►M1**](http://publications.europa.eu/resource/celex/32002R2099) da versão actualizada**◄**;
+1. «Marpol 73/78», a Convenção Internacional para a Prevenção da Poluição por Navios, de 1973, tal como alterada pelo Protocolo de 1978, na sua versão actualizada;
 
-2. «Regra 13G revista do anexo I da MARPOL 73/78», as alterações da regra 13G do anexo I à MARPOL 73/78 e do Suplemento ao Certificado IOPP, tal como aprovadas pela [**►M3**](http://publications.europa.eu/resource/celex/32004R2172) Resolução MEPC 111(50) de 4 de Dezembro de 2003, que entra em vigor em 4 de Abril de 2005**◄**;
+2. «Navio petroleiro», um navio petroleiro conforme definido na regra 1.5 do anexo I da Marpol 73/78;
 
-3. «Navio petroleiro», um navio petroleiro conforme definido na regra 1(4) do anexo I da MARPOL 73/78;
+3. «Porte bruto», o porte bruto conforme definido na regra 1.23 do anexo I da Marpol 73/78;
 
-4. «Porte bruto», o porte bruto conforme definido na regra 1(22) do anexo I da MARPOL 73/78;
+4. «Petroleiro da categoria 1», um navio petroleiro de porte bruto igual ou superior a 20 000 toneladas, que transporta como carga petróleo bruto, fuelóleo, óleo diesel pesado ou óleo lubrificante, ou de porte bruto igual ou superior a 30 000 toneladas, que transporta outros hidrocarbonetos que não os acima referidos, e que não satisfaz as prescrições das regras 18.1 a 18.9, 18.12 a 18.15, 30.4, 33.1, 33.2, 33.3, 35.1, 35.2 e 35.3 do anexo I da Marpol 73/78;
 
-5. «Navio petroleiro novo», um navio petroleiro novo conforme definido na regra 1(26) do anexo I da MARPOL 73/78;
+5. «Petroleiro da categoria 2», um navio petroleiro de porte bruto igual ou superior a 20 000 toneladas, que transporta como carga petróleo bruto, fuelóleo, óleo diesel pesado ou óleo lubrificante, ou de porte bruto igual ou superior a 30 000 toneladas, que transporta outros hidrocarbonetos que não os acima referidos, e que satisfaz as prescrições das regras 18.1 a 18.9, 18.12 a 18.15, 30.4, 33.1, 33.2, 33.3, 35.1, 35.2 e 35.3 do anexo I da Marpol 73/78. Todos os navios petroleiros da categoria 2 devem estar equipados com tanques de lastro segregado em localizações de protecção (SBT/PL);
 
-6. «Petroleiro da categoria 1», um navio petroleiro de porte bruto igual ou superior a 20 000 toneladas que transporta como carga petróleo bruto, fuelóleo ou óleo diesel pesado, ou de porte bruto igual ou superior a 30 000 toneladas que transporta outros hidrocarbonetos que não os acima referidos, que não satisfaz os requisitos aplicáveis aos navios petroleiros novos, conforme definidos na regra 1(26) do anexo I da MARPOL 73/78;
+6. «Petroleiro da categoria 3», um navio petroleiro de porte bruto igual ou superior a 5 000 toneladas, mas inferior ao especificado nas definições 4 e 5;
 
-7. «Petroleiro da categoria 2», um navio petroleiro de porte bruto igual ou superior a 20 000 toneladas que transporta como carga petróleo bruto, fuelóleo ou óleo diesel pesado, ou de porte bruto igual ou superior a 30 000 toneladas que transporta outros hidrocarbonetos que não os acima referidos, que satisfaz os requisitos aplicáveis aos navios petroleiros novos, conforme definidos na regra 1(26) do anexo I da MARPOL 73/78.[**►M3**](http://publications.europa.eu/resource/celex/32004R2172) Os petroleiros da categoria 2 devem estar equipados com tanques de lastro segregado em localizações de protecção (SBT/PL);**◄**
+7. «Navio petroleiro de casco simples», um navio petroleiro que não satisfaz os requisitos de construção em casco duplo ou equivalente das regras 19 e 28.6 do anexo I da Marpol 73/78;
 
-8. «Petroleiro da categoria 3», um navio petroleiro de porte bruto igual ou superior a 5 000 toneladas, mas inferior aos especificados nas definições 6 e 7;
+8. «Navio petroleiro de casco duplo»:
 
-9. «Navio petroleiro de casco simples», um navio petroleiro que não satisfaz os requisitos de construção em casco duplo ou equivalente da regra 13F do anexo I da MARPOL 73/78;
+a) um navio petroleiro de porte bruto igual ou superior a 5 000 toneladas, que satisfaz os requisitos de construção em casco duplo ou equivalente das regras 19 e 28.6 do anexo I da Marpol 73/78 ou as prescrições da regra 20.1.3 do anexo I da Marpol 73/78; ou
 
-10. «Petroleiro de casco duplo»:
+b) um navio petroleiro de porte bruto igual ou superior a 600 toneladas e inferior a 5 000 toneladas, equipado com tanques ou espaços do duplo fundo que satisfaçam as disposições da regra 19.6.1 do anexo I da Marpol 73/78, e com tanques ou espaços laterais dispostos em conformidade com a regra 19.3.1, e que satisfaçam a condição relativa à distância *w* prescrita na regra 19.6.2 do anexo I da Marpol 73/78;
 
-a) Um navio petroleiro, de porte bruto igual ou superior a 5 000 toneladas, que preenche os requisitos de construção em casco duplo ou equivalente da regra 13F do anexo I da Convenção MARPOL 73/78 ou satisfaz o disposto no ponto 1, alínea c), da regra 13G revista do mesmo anexo; ou
+9. «Idade», a idade do navio, expressa em número de anos a contar da data da sua entrega;
 
-b) Um navio petroleiro, de porte bruto igual ou superior a 600 e inferior a 5 000 toneladas, equipado com tanques ou espaços do duplo fundo que satisfaçam as disposições do ponto 7, alínea a), da regra 13F do anexo I da Convenção MARPOL 73/78 e com tanques ou espaços laterais dispostos em conformidade com o prescrito no ponto 3, alínea a), da referida regra 13F e que satisfaçam a condição relativa à distância *w* prescrita no ponto 7, alínea b), da mesma regra;
+10. «Óleo diesel pesado», o óleo diesel definido na regra 20 do anexo I da Marpol 73/78;
 
-11. «Idade», a idade do navio, expressa no número de anos decorridos após a data da sua entrega;
+11. «Fuelóleo», os destilados pesados ou os resíduos de petróleo bruto, ou misturas destes produtos, definidos na regra 20 do anexo I da Marpol;
 
-12. «Óleo diesel pesado», o óleo diesel conforme definido na regra 13G do anexo I da MARPOL 73/78;
+12. «Petróleos e fracções petrolíferas pesados»:
 
-13. «Fuelóleo», os destilados pesados ou resíduos de petróleo bruto, ou misturas destes materiais, conforme definidos na regra 13G do anexo I da MARPOL 73/78;
+a) Petróleo bruto com uma densidade, a 15 °C, superior a 900 kg/m^3^ ([^9^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0009));
 
-14. «Petróleos e fracções petrolíferas pesados»;
+b) Fracções petrolíferas distintas do petróleo bruto, com uma densidade, a 15 °C, superior a 900 kg/m^3^ ou uma viscosidade cinemática, a 50 °C, superior a 180 mm^2^/s ([^10^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0010));
 
-a) Petróleo bruto com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ([^9^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0009));
-
-b) Fuelóleo com uma densidade, a 15 °C, superior a 900 Kg/m^3^ ou uma viscosidade cinemática, a 50 °C, superior a 180 mm^2^/s ([^10^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0010));
-
-c) betumes e alcatrões e respectivas emulsões.
+c) Betumes e alcatrões e respectivas emulsões.

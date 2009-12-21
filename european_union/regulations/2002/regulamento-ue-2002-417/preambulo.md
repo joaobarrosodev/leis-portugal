@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 80.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social ([^2^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité das Regiões ([^3^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0003)),
 
-Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0004)),
+Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0004)),
 
 (1) Devem ser tomadas novas medidas no quadro da política comum dos transportes, a fim de reforçar a segurança e prevenir a poluição no sector dos transportes marítimos.
 
@@ -20,9 +20,9 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (3) A Comissão assinalou, na sua comunicação «Uma política comum de segurança marítima», o apelo do Conselho extraordinário «Ambiente e Transportes», de 25 de Janeiro de 1993, no sentido de se apoiar a acção a nível da Organização Marítima Internacional (OMI), tendente a reduzir o diferencial de segurança entre os navios novos e os navios já existentes, modernizando e/ou retirando gradualmente de serviço os navios existentes.
 
-(4) O Parlamento Europeu, na sua Resolução sobre uma política comum de segurança marítima ([^5^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0005)), acolheu favoravelmente a comunicação da Comissão e apelou, em particular, para que fossem tomadas medidas destinadas a melhorar os padrões de segurança dos petroleiros.
+(4) O Parlamento Europeu, na sua Resolução sobre uma política comum de segurança marítima ([^5^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0005)), acolheu favoravelmente a comunicação da Comissão e apelou, em particular, para que fossem tomadas medidas destinadas a melhorar os padrões de segurança dos petroleiros.
 
-(5) O Conselho, na sua Resolução de 8 de Junho de 1993 sobre uma política comum de segurança marítima ([^6^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0006)), subscreveu inteiramente os objectivos da comunicação da Comissão.
+(5) O Conselho, na sua Resolução de 8 de Junho de 1993 sobre uma política comum de segurança marítima ([^6^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0006)), subscreveu inteiramente os objectivos da comunicação da Comissão.
 
 (6) O Parlamento Europeu, na sua Resolução sobre a maré negra ao largo da costa francesa, adoptada em 20 de Janeiro de 2000, acolheu favoravelmente os esforços da Comissão no sentido de antecipar a data a partir da qual todos os petroleiros serão obrigados a ter um casco duplo.
 
@@ -50,8 +50,8 @@ Deliberando nos termos do artigo 251.º do Tratado ([^4^](http://publications.eu
 
 (18) Os Estados-Membros poderão, para permitir que os estaleiros navais situados no seu território efectuem reparações em navios petroleiros de casco simples, autorizar, a título excepcional, a entrada desses navios nos seus portos, desde que não transportem qualquer carga.
 
-(19) Certas disposições do presente regulamento devem poder ser alteradas, tendo em vista a sua harmonização com instrumentos internacionais aprovados, alterados ou que entrem em vigor após a entrada em vigor do presente regulamento, sem alargamento do seu âmbito. Essas alterações devem ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0007)).
+(19) Certas disposições do presente regulamento devem poder ser alteradas, tendo em vista a sua harmonização com instrumentos internacionais aprovados, alterados ou que entrem em vigor após a entrada em vigor do presente regulamento, sem alargamento do seu âmbito. Essas alterações devem ser aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^7^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0007)).
 
-(20) Dada a aproximação do prazo-limite estabelecido para os navios petroleiros de casco simples que não satisfaçam as prescrições da MARPOL 73/78 relativas aos tanques de lastro segregado e sua localização de protecção, e dado que isso é mais relevante para os navios petroleiros da categoria 1, não há razão para manter o regime de taxas diferenciadas que o Regulamento (CE) n.º 2978/94 ([^8^](http://publications.europa.eu/resource/cellar/4ec99c0a-3b0a-418b-a8a1-7d2b266f4880.0017.03/DOC_1#E0008)) prevê para esses petroleiros e os petroleiros que satisfaçam aquelas prescrições, para além de 2007 e, sendo assim, o Regulamento (CE) n.º 2978/94 deve ser revogado,
+(20) Dada a aproximação do prazo-limite estabelecido para os navios petroleiros de casco simples que não satisfaçam as prescrições da MARPOL 73/78 relativas aos tanques de lastro segregado e sua localização de protecção, e dado que isso é mais relevante para os navios petroleiros da categoria 1, não há razão para manter o regime de taxas diferenciadas que o Regulamento (CE) n.º 2978/94 ([^8^](http://publications.europa.eu/resource/cellar/87813a45-85db-49f9-abce-5bb65c3e3631.0018.03/DOC_1#E0008)) prevê para esses petroleiros e os petroleiros que satisfaçam aquelas prescrições, para além de 2007 e, sendo assim, o Regulamento (CE) n.º 2978/94 deve ser revogado,
 
 ADOPTARAM O PRESENTE REGULAMENTO:

@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-07 | REGULAMENTO (CE) N. o 2099/2002 e mais 2 atos |
 | 2007-05-20 | REGULAMENTO (CE) N. o 457/2007 |
 | 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
+| 2009-12-21 | REGULAMENTO (CE) N. o 1163/2009 |
