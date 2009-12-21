@@ -4,6 +4,8 @@ carbonato de cálcio
 
 cloreto de cálcio
 
+citrato malato de cálcio
+
 sais de cálcio do ácido cítrico
 
 gluconato de cálcio
@@ -15,6 +17,8 @@ lactato de cálcio
 sais de cálcio do ácido ortofosfórico
 
 hidróxido de cálcio
+
+malato de cálcio
 
 óxido de cálcio
 
@@ -40,7 +44,11 @@ hidróxido de magnésio
 
 óxido de magnésio
 
+citrato de magnésio e potássio
+
 sulfato de magnésio
+
+bisglicinato ferroso
 
 carbonato ferroso
 
@@ -72,7 +80,7 @@ gluconato cúprico
 
 sulfato cúprico
 
-complexo de cobre de lisina
+complexo de cobre-lisina
 
 iodeto de sódio
 
@@ -83,6 +91,8 @@ iodeto de potássio
 iodato de potássio
 
 acetato de zinco
+
+bisglicinato de zinco
 
 cloreto de zinco
 
@@ -124,15 +134,17 @@ hidróxido de sódio
 
 sais de sódio do ácido ortofosfórico
 
+levedura enriquecida em selénio ([^11^](http://publications.europa.eu/resource/cellar/c444363f-de9a-4f14-8b86-e131c937693c.0018.03/DOC_1#E0011))
+
 selenato de sódio
 
 hidrogenosselenito de sódio
 
 selenito de sódio
 
-fluoreto de potássio
-
 fluoreto de sódio
+
+fluoreto de potássio
 
 bicarbonato de potássio
 
@@ -156,6 +168,10 @@ cloreto de crómio (III) e a sua forma hexa-hidratada
 
 sulfato de crómio (III) e a sua forma hexa-hidratada
 
-molibdato de amónio (molibdénio (VI))
+molibdato de amónio [molibdénio (VI)]
 
-molibdato de sódio (molibdénio (VI))
+molibdato de sódio [molibdénio (VI)]
+
+ácido bórico
+
+borato de sódio

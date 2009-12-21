@@ -1,5 +1,0 @@
-#### NIACINA
-
-ácido nicotínico
-
-nicotinamida

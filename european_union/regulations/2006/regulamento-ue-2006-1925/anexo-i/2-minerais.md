@@ -29,3 +29,5 @@ Fluoreto
 Cloreto
 
 Fósforo
+
+Boro

@@ -1,3 +1,0 @@
-#### VITAMINA K
-
-filoquinona (fitomenadiona)

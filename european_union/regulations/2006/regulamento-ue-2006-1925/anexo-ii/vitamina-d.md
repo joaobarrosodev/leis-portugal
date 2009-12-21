@@ -1,5 +1,0 @@
-#### VITAMINA D
-
-colecalciferol
-
-ergocalciferol
