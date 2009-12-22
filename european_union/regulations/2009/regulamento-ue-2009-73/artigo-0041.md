@@ -13,3 +13,11 @@ b) O valor total de todos os direitos ao pagamento atribuídos e dos limites má
 4. Os Estados-Membros utilizam a reserva nacional para atribuir, de acordo com critérios objectivos e de uma forma que assegure a igualdade de tratamento dos agricultores e evite distorções do mercado e da concorrência, direitos ao pagamento aos agricultores que se encontrem numa situação especial a definir pela Comissão nos termos do n.º 2 do artigo 141.º.
 
 5. Ao aplicarem o presente artigo, os Estados-Membros podem aumentar o valor unitário e/ou o número de direitos ao pagamento atribuídos aos agricultores.
+
+6. Quando aplicarem os artigos 59.º ou 63.º, os Estados-Membros, seguindo critérios objectivos, velando pela igualdade de tratamento entre agricultores e evitando distorções de mercado e de concorrência, poderão prever que, em caso de venda, cessão ou expiração de todo ou parte do aluguer de uma exploração, ou dos direitos ao prémio, alguns ou todos os direitos ao pagamento, ou todo ou parte do aumento do valor dos direitos ao pagamento, a atribuir ao agricultor em questão revertam para a reserva nacional caso a atribuição ou o aumento conduzam a lucros aleatórios em benefício do agricultor. Devem seguir-se, pelo menos, os seguintes critérios:
+
+a) Uma duração mínima do aluguer;
+
+b) O período em que se possa considerar que a venda, cessão ou expiração do aluguer conduzem a lucros aleatórios. Este período não pode começar antes da data de início do período de referência pertinente para a dissociação nem terminar após a data em que o agricultor em causa é informado da dissociação e das condições aplicáveis;
+
+c) A proporção do pagamento recebido que reverte para a reserva nacional.

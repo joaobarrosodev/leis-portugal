@@ -14,6 +14,14 @@ c) Decidir, até 1 de Agosto de 2009, conceder os pagamentos transitórios para 
 
 Os novos Estados-Membros que tiverem aplicado o regime de pagamento único por superfície, ao introduzirem o regime de pagamento único podem decidir conceder os pagamentos referidos no primeiro parágrafo nas condições previstas na presente secção. No caso do pagamento transitório para frutas e produtos hortícolas, os novos Estados-Membros que não tiverem aplicado o artigo 143.º –BC do Regulamento (CE) n.º 1782/2003 não podem aplicar o artigo 54.º do presente regulamento. Além disso, no caso do pagamento transitório para frutas e produtos hortícolas, os novos Estados-Membros devem ter em conta o n.º 3 do artigo 128.º do presente regulamento quando pertinente.
 
+Os Estados-Membros que tenham utilizado a opção de aplicar o regime de pagamento único a nível regional, prevista na Secção 2 do capítulo 5 do título III do Regulamento (CE) n.º 1782/2003, podem aplicar o disposto nos primeiro e segundo parágrafos ao mesmo nível regional.
+
 2. Com base na opção efectuada por cada Estado-Membro, a Comissão fixa, nos termos do n.º 2 do artigo 141.º, um limite máximo para cada um dos pagamentos directos referidos nos artigos 52.º, 53.º e 54.º, respectivamente.
 
 Esse limite máximo é igual à componente de cada tipo de pagamento directo nos limites máximos nacionais referidos no artigo 40.º, multiplicada pelas percentagens de redução aplicadas pelos Estados-Membros nos termos dos artigos 52.º, 53.º e 54.º.
+
+3. Qualquer Estado-Membro que aplique a possibilidade prevista no quinto parágrafo do n.º 1 deverá apresentar, até 1 de Dezembro de 2009, as seguintes informações à Comissão:
+
+a) A repartição por região dos montantes previstos para a medida ou medidas em questão para os anos 2010 a 2012, segundo critérios objectivos,
+
+b) Dados estatísticos e outros dados confirmativos utilizados para determinar os montantes referidos na alínea a).

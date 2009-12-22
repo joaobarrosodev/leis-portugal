@@ -14,6 +14,10 @@ ii) Em relação ao regime de pagamento único, o montante total das ajudas dire
 
 — o limite máximo nacional desse novo Estado-Membro indicado no Anexo VIII, ajustado, se necessário, nos termos do n.º 2 do artigo 51.º.
 
+Para cada pagamento directo em questão, o novo Estado-Membro pode escolher aplicar a alínea a) ou b) do primeiro parágrafo.
+
+O montante total da ajuda directa que pode ser concedido a um agricultor nos novos Estados-Membros após a adesão, a título do pagamento directo pertinente, incluindo todos os pagamentos directos nacionais complementares, não pode exceder o nível da ajuda directa que esse agricultor teria direito a receber a título do pagamento directo correspondente aplicável na data em causa nos Estados-Membros que não os novos Estados-Membros, [**►C1**](http://publications.europa.eu/resource/celex/32009R0073R%2803%29) tendo em conta, a partir de 2012**◄**, a aplicação do artigo 7.º em conjugação com o artigo 10.º.
+
 3. Chipre pode complementar a ajuda directa concedida a um agricultor ao abrigo de qualquer dos pagamentos directos a título dos regimes de apoio enumerados no Anexo I até ao nível total da ajuda que esse agricultor teria direito a receber em Chipre em 2001.
 
 As autoridades cipriotas garantem que o montante total da ajuda directa concedida a um agricultor em Chipre após a adesão, a título do pagamento directo pertinente, incluindo todos os pagamentos directos nacionais complementares, não exceda em caso algum o nível da ajuda directa que esse agricultor teria direito a receber a título desse pagamento directo no ano em causa nos Estados-Membros que não os novos Estados-Membros.

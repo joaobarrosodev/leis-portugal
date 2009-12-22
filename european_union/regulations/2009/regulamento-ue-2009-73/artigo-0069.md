@@ -2,6 +2,8 @@
 
 1. Até 1 de Agosto de 2009, 1 de Agosto de 2010 ou 1 de Agosto de 2011, os Estados-Membros podem decidir utilizar, a partir do ano seguinte a essa decisão, até 10 % dos seus limites máximos nacionais referidos no artigo 40.º ou, no caso de Malta, um montante de 2 000 000 EUR, para o apoio específico previsto no n.º 1 do artigo 68.º.
 
+O prazo de 1 de Agosto de 2009 referido no parágrafo anterior é substituído por 1 de Janeiro de 2010 para os novos Estados-Membros que decidam conceder, a partir de 2010, o apoio previsto na alínea b) do n.º 1 do artigo 68.º do presente regulamento a favor dos agricultores do sector do leite e dos produtos lácteos, desde que, em derrogação ao artigo 69.º, n.º 6, do presente regulamento, esse apoio seja financiado utilizando apenas os montantes da reserva nacional.
+
 2. Os Estados-Membros podem aplicar a retenção de 10 % numa base sectorial, retendo até 10 % da componente dos seus limites máximos nacionais referidos no artigo 41.º do Regulamento (CE) n.º 1782/2003 correspondente a qualquer sector mencionado no Anexo VI desse regulamento. Os fundos retidos só podem ser utilizados para a aplicação do apoio referido no n.º 1 do artigo 68.º do presente regulamento nos sectores abrangidos pela retenção.
 
 3. Em função da decisão tomada por cada Estado-Membro em aplicação do n.º 1 sobre o montante do limite máximo nacional a utilizar, a Comissão fixa, nos termos do n.º 2 do artigo 141.º, o limite máximo correspondente para esse apoio.
@@ -12,7 +14,7 @@ Com o objectivo exclusivo de assegurar o cumprimento dos limites máximos nacion
 
 Os Estados-Membros podem fixar sub-limites por medida.
 
-5. Em derrogação do n.º 4, durante os anos civis de 2010 a 2013, nos Estados-Membros que tenham concedido apoio às vacas em aleitamento de acordo com o artigo 69.º do Regulamento (CE) n.º 1782/2003 sem aplicar a opção prevista no artigo 68.º, n.º 2, alínea a), subalínea i) desse regulamento, o limite estabelecido no n.º 4 é fixado em 6 % do seu limite máximo nacional referido no artigo 40.º. Além disso, nos Estados-Membros em que mais de 60 % da produção de leite se realize a norte do paralelo 62, esse limite é fixado em 10 % do seu limite máximo nacional referido no artigo 40.º.
+Em derrogação do n.º 4, durante os anos civis de 2010 a 2013, quando um Estado-Membro tiver concedido apoio às vacas em aleitamento de acordo com o artigo 69.º do Regulamento (CE) n.º 1782/2003 sem aplicar a opção prevista no artigo 68.º, n.º 2, alínea a), subalínea i), desse regulamento e, nesse contexto, tiver utilizado no sector da carne de bovino mais de 50 % dos montantes fixados em conformidade com o artigo 69.º do mesmo regulamento, o limite estabelecido no n.º 4 é fixado em 6 % do limite máximo nacional desse Estado-Membro, referido no artigo 40.º do presente regulamento. Além disso, quando mais de 60 % da produção de leite de um Estado-Membro se realize a norte do paralelo 62, esse limite é fixado em 10 % do limite máximo nacional desse Estado-Membro, referido no artigo 40.º do presente regulamento.
 
 Todavia, qualquer apoio que exceda 3,5 % é utilizado exclusivamente para o financiamento das medidas referidas na alínea b) do n.º 1 do artigo 68.º do presente regulamento nos sectores dos produtos lácteos e da carne de bovino.
 
