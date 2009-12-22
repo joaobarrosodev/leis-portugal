@@ -106,6 +106,8 @@
 
 ### Capítulo XI — Áreas críticas de recuperação e reconversão urbanística
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 307/2009 - Diário da República n.º 206/2009, Série I de 2009-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/307-2009-483155), em vigor a partir de 2009-12-22
+
 [Artigo 41.º](artigo-0041.md)
 
 [Artigo 42.º](artigo-0042.md)
