@@ -1,0 +1,5 @@
+###### Artigo 65.º — Isenções das obrigações relativas às notas de venda
+
+1. A Comissão pode, nos termos do artigo 119.º, conceder uma derrogação da obrigação de apresentar às autoridades competentes ou a outros organismos autorizados do Estado-Membro a nota de venda de produtos da pesca desembarcados de certas categorias de navios de pesca comunitários com um comprimento de fora a fora inferior a 10 metros ou em relação a quantidades desembarcadas de produtos da pesca que não excedam 50 quilogramas de equivalente peso vivo por espécie. Estas derrogações só podem ser concedidas se o Estado-Membro em questão dispuser de um sistema de amostragem adequado, nos termos dos artigos 16.º e 25.º
+
+2. Os compradores que adquiram produtos que não excedam 30 kg e não sejam em seguida colocados no mercado, mas usados apenas para consumo privado, ficam isentos das disposições previstas nos artigos 62.º, 63.º e 64.º. Qualquer alteração deste valor-limite é adoptada de acordo com as regras de execução nos termos do artigo 119.º

@@ -1,0 +1,3 @@
+###### Artigo 11.º — Sistema de detecção dos navios
+
+Sempre que os Estados-Membros tenham provas claras da existência de uma vantagem económica em relação aos meios tradicionais de controlo usados na detecção de navios de pesca, devem utilizar um sistema de detecção de navios que lhes permita comparar as posições derivadas das imagens de teledetecção enviadas por satélites ou outros sistemas equivalentes com os dados do sistema de monitorização dos navios ou do sistema de identificação automática, por forma a estabelecer a presença de navios de pesca numa dada zona. Os Estados-Membros garantem que os seus centros de monitorização da pesca disponham da capacidade técnica necessária para utilizar um sistema de detecção dos navios.
