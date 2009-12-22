@@ -1,0 +1,3 @@
+###### Artigo 6.º — Responsabilidades dos fornecedores e dos distribuidores de veículos
+
+Sempre que seja oferecida aos utilizadores finais a escolha entre vários tipos de pneus para montagem num veículo novo que tencionem adquirir, os fornecedores e distribuidores de veículos devem, antes da venda e para cada pneu oferecido, prestar-lhes informações sobre a classe de eficiência energética, a classe e o valor medido do ruído exterior de rolamento e, se for esse o caso, a classe de aderência em pavimento molhado dos pneus C1, C2 e C3, nos termos do anexo I e na ordem especificada no anexo III. Essas informações devem ser incluídas, pelo menos, no material técnico promocional.
