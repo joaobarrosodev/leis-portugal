@@ -6,7 +6,7 @@
 
 a) Com oito anos de criação, para tornar exequível o ordenamento da exploração da cortiça, nomeadamente o afolhamento das tiragens e a supressão de meças;
 
-b) Com oito ou sete anos de criação, desde que se verifiquem todas as condições previstas em norma técnica elaborada pela Direcção-Geral das Florestas e sejam apresentadas a este organismo, acompanhando o requerimento, provas das condições exigidas, atestadas por laboratório reconhecido para o efeito;
+b) Com oito ou sete anos de criação, desde que se verifiquem todas as condições previstas em norma técnica elaborada pela Direcção-Geral das Florestas e sejam apresentadas a este organismo, acompanhando o requerimento, provas das condições exigidas, atestadas por laboratório reconhecido para o efeito.
 
 c) Com qualquer idade, no caso de sobreiros afectados por incêndio, após verificação da sua recuperação.
 
@@ -19,5 +19,7 @@ c) Com qualquer idade, no caso de sobreiros afectados por incêndio, após verif
 6 - A decisão relativa aos pedidos referidos no n.º 2 deste artigo é proferida no prazo de 30 dias, considerando-se os mesmos tacitamente indeferidos no caso de a decisão não ser comunicada nesse prazo.
 
 7 - É correspondentemente aplicável à extracção de cortiça o disposto nos n.os 6 e 7 do artigo 9.º
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2004 - Diário da República n.º 152/2004, Série I-A de 2004-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2004-517471), em vigor a partir de 2004-07-05

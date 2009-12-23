@@ -30,4 +30,6 @@ b) Verificar-se uma correcta gestão e um bom estado vegetativo e sanitário da 
 
 8 - A Direcção-Geral das Florestas e as direcções regionais de agricultura podem, desde que de forma devidamente fundamentada, alterar o critério e a intensidade dos cortes ou arranques ou adiar a sua execução.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 155/2004 - Diário da República n.º 152/2004, Série I-A de 2004-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/155-2004-517471), em vigor a partir de 2004-07-05

@@ -19,3 +19,5 @@ g) Infracções ao artigo 14.º, coima de 15000$00 a 500000$00;
 h) Por destruição da regeneração natural prevista na alínea a) do artigo 16.º e por infracção às alíneas b), c) e d) do mesmo artigo, coima de 10000$00 a 15000000$00, no caso do sobreiro, e de 10000$00 a 7500000$00, no caso da azinheira.
 
 2 - A tentativa e a negligência são puníveis.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23

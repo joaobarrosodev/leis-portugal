@@ -7,3 +7,5 @@
 3 - Para o efeito, é obrigatório o envio à Direcção-Geral das Florestas, até 31 de Dezembro do ano da extracção, do modelo de impresso denominado «Manifesto de produção suberícola» pelos produtores de cortiça em cru, destinada a venda ou autoconsumo, por cada prédio e concelho.
 
 4 - Fica a Direcção-Geral das Florestas responsável pela compilação, tratamento e respectiva divulgação da informação recolhida junto dos agentes interessados.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23

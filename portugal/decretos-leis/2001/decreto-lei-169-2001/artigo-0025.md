@@ -7,3 +7,5 @@
 3 - Nos sítios da Lista Nacional de Sítios, nos sítios de interesse comunitário, nas zonas especiais de conservação e nas zonas de protecção especial o exercício das competências previstas no n.º 4 do artigo 3.º e no artigo 23.º carece de parecer favorável do Instituto da Conservação da Natureza.
 
 4 - O parecer mencionado no número anterior deve ser emitido no prazo de 20 dias e dá lugar à suspensão dos prazos previstos no n.º 3 do artigo 9.º, interpretando-se como favorável a falta da sua emissão no referido prazo.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23
