@@ -38,6 +38,8 @@
 
 #### Secção III — Actividade da resinagem
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 254/2009 - Diário da República n.º 186/2009, Série I de 2009-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/254-2009-490450), em vigor a partir de 2009-12-23
+
 [Artigo 11.º — Alteração ao Decreto-Lei n.º 38630, de 2 de Fevereiro de 1952](artigo-0011.md)
 
 [Artigo 12.º — Aditamento ao Decreto-Lei n.º 38630, de 2 de Fevereiro de 1952](artigo-0012.md)
