@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Ficheiros informáticos em matéria de identificação criminal e de contumazes
 
-1 - No âmbito das suas atribuições em matéria de identificação criminal e de contumazes, a Direcção-Geral dos Serviços Judiciários dispõe dos seguintes ficheiros informáticos:
+1 - No âmbito das suas atribuições em matéria de identificação criminal e de contumazes, a Direcção-Geral da Administração da Justiça dispõe dos seguintes ficheiros informáticos:
 
 a) Ficheiro onomástico de identificação criminal e de contumazes;
 
@@ -10,6 +10,8 @@ c) Ficheiro de emissão de certificados do registo criminal;
 
 d) Ficheiro de emissão de certificados do registo de contumazes.
 
-2 - Os ficheiros informáticos referidos no número anterior estão localizados na Direcção-Geral dos Serviços de Informática, do Ministério da Justiça.
+2 - Os ficheiros informáticos referidos no número anterior estão localizados no Instituto das Tecnologias de Informação na Justiça, I. P.
 
-3 - Para os efeitos definidos na alínea d) do artigo 3.º da Lei n.º 67/98, 26 de Outubro, o responsável pelos ficheiros informáticos referidos nos números anteriores é o director-geral dos Serviços Judiciários.
+3 - Para os efeitos definidos na alínea d) do artigo 3.º da Lei n.º 67/98, de 26 de Outubro, o responsável pelos ficheiros informáticos referidos nos números anteriores é o director-geral da Administração da Justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23
