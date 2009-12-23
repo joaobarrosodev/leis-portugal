@@ -4,6 +4,8 @@
 
 2 - O disposto no número anterior só se aplica se o interessado se tiver comportado de forma que seja razoável supor encontrar-se readaptado e só tem lugar quando o requerente haja cumprido a obrigação de indemnizar o ofendido, justificado a sua extinção por qualquer meio legal ou se prove a impossibilidade do seu cumprimento.
 
-3 - O cancelamento previsto no n.º 1 é revogado automaticamente no caso de o interessado incorrer em nova condenação por crime doloso.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 114/2009 - Diário da República n.º 184/2009, Série I de 2009-09-22](https://diariodarepublica.pt/dr/detalhe/lei/114-2009-490401), em vigor a partir de 2009-12-23
