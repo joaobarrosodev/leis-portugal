@@ -10,4 +10,6 @@ b) Os números anteriores de identificação do processo, sempre que tal se just
 
 c) A data e a assinatura, devidamente autenticada, do responsável pelo preenchimento.
 
-3 - Os efeitos especiais da declaração de contumácia e a respectiva especificação devem constar do boletim de acordo com os códigos constantes de tabela aprovada por despacho do director-geral dos Serviços Judiciários.
+3 - Os efeitos especiais da declaração de contumácia e a respectiva especificação devem constar do boletim de acordo com os códigos constantes de tabela aprovada por despacho do director-geral da Administração da Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23

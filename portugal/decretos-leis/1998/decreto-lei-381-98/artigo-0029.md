@@ -14,10 +14,12 @@ e) A transmissão dos dados, para garantir que a sua utilização seja limitada 
 
 f) A introdução de dados pessoais nos sistemas de tratamento automatizado, de forma a verificar-se que todos foram introduzidos, quando e por quem.
 
-2 - Compete ao director-geral dos Serviços Judiciários garantir o respeito pelo disposto no número anterior.
+2 - Compete ao director-geral da Administração da Justiça garantir o respeito pelo disposto no número anterior.
 
-3 - O sector de informática e o ficheiro de identificação criminal são de acesso restrito, em termos a fixar pelo director-geral dos Serviços Judiciários.
+3 - O sector de informática e o ficheiro de identificação criminal são de acesso restrito, em termos a fixar pelo director-geral da Administração da Justiça.
 
 4 - O uso indevido da informação disponível nas bases de dados do registo criminal é punido nos termos previstos na lei de protecção de dados pessoais.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 20/2007 - Diário da República n.º 16/2007, Série I de 2007-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2007-522653), em vigor a partir de 2007-03-10

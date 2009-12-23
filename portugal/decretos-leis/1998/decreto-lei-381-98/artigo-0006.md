@@ -6,4 +6,6 @@
 
 3 - A remessa de boletins consta de nota lançada no processo e prova-se apenas pelos recibos respectivos.
 
-4 - Se depois da remessa do boletim se apurar que o indivíduo a quem o mesmo respeita forneceu uma identidade falsa, preenche-se outro boletim com a verdadeira identidade, que é remetido com a respectiva nota de referência, para a substituição do anterior.
+4 - Se depois da remessa do boletim se apurar que o arguido a quem o mesmo respeita forneceu uma identificação falsa, ou que não eram correctos os elementos de identificação, preenche-se outro boletim com a identificação correcta, que é remetido com a respectiva nota de referência, para a substituição do anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23

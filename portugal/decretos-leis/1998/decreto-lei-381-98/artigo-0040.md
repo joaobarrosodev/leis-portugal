@@ -1,7 +1,9 @@
 ###### Artigo 40.º — Impressos
 
-1 - Salvo o disposto no artigo 85.º do Decreto-Lei n.º 555/73, de 26 de Fevereiro, no que respeita aos impressos emitidos por computador, os modelos de impressos necessários ao exercício das competências dos serviços de identificação criminal são aprovados por despacho do Ministro da Justiça, sob proposta do director-geral dos Serviços Judiciários, constituindo modelos exclusivos dos serviços de identificação criminal.
+1 - Salvo o disposto no artigo 85.º do Decreto-Lei n.º 555/73, de 26 de Fevereiro, no que respeita aos impressos emitidos por computador, os modelos de impressos necessários ao exercício das competências dos serviços de identificação criminal são aprovados por despacho do Ministro da Justiça, sob proposta do director-geral da Administração da Justiça, constituindo modelos exclusivos dos serviços de identificação criminal.
 
 2 - O preço dos impressos referidos no número anterior é fixado por despacho do Ministro da Justiça.
 
-3 - Os impressos exclusivos dos serviços de identificação criminal a preencher pelo público são fornecidos nos locais de atendimento, podendo ser adquiridos nos estabelecimentos de venda de valores selados autorizados por despacho do director-geral dos Serviços Judiciários.
+3 - Os impressos exclusivos dos serviços de identificação criminal a preencher pelo público são fornecidos nos locais de atendimento, podendo ser adquiridos nos estabelecimentos de venda de valores selados autorizados por despacho do director-geral da Administração da Justiça.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23

@@ -2,4 +2,6 @@
 
 1 - Quem requerer certificado do registo criminal nos termos do n.º 2 do artigo 10.º deve comprovar a qualidade em que requer e declarar a situação que impede o próprio titular de requerer.
 
-2 - Os dados de identificação do requerente e do titular da informação devem ser confirmados nos termos do n.º 1 do artigo 11.º, sendo aplicável à emissão do certificado o disposto no n.º 2 do mesmo artigo.
+2 - Os dados de identificação do requerente e do titular da informação são confirmados nos termos do n.º 1 do artigo 11.º, sendo aplicável à emissão do certificado o disposto no n.º 3 do mesmo artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23

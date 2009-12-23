@@ -6,7 +6,7 @@
 
 a) Do tribunal que proferiu a decisão e do número e forma do processo;
 
-b) Da identificação civil do arguido;
+b) Da identificação do arguido;
 
 c) Da data e forma da decisão;
 
@@ -22,6 +22,12 @@ b) Aos números de identificação dos processos abrangidos pela decisão poster
 
 c) Ao número anterior de identificação do processo, sempre que, posteriormente à primeira comunicação, ocorra alteração daquele.
 
-5 - A identificação civil do arguido abrange o nome, filiação, naturalidade, data de nascimento, nacionalidade, estado civil, residência, número de bilhete de identidade ou, na sua falta, do passaporte ou de outro documento de identificação idóneo e, quando se trate de decisão condenatória, estando presente o arguido no julgamento, as suas impressões digitais e assinatura.
+5 - A identificação do arguido abrange:
+
+a) Tratando-se de pessoa singular, nome, sexo, filiação, naturalidade, data de nascimento, nacionalidade, estado civil, residência, número de identificação civil ou, na sua falta, do passaporte ou de outro documento de identificação idóneo e, quando se trate de decisão condenatória, estando presente o arguido no julgamento, as suas impressões digitais e assinatura;
+
+b) Tratando-se de pessoa colectiva ou entidade equiparada, denominação, sede e número de identificação de pessoa colectiva e, quando aquela tenha resultado da fusão ou cisão de outra pessoa colectiva ou equiparada, os dados correspectivos a esta atinentes.
 
 6 - As impressões digitais e a assinatura do arguido devem ser objecto de recolha no boletim do registo criminal respectivo imediatamente após o encerramento da audiência de julgamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23

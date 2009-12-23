@@ -2,7 +2,7 @@
 
 1 - O requerimento de certificado do registo criminal é formulado em impresso próprio, entregue nos serviços de identificação criminal, nas secretarias judiciais, nos serviços municipais de municípios que não sejam sede de comarca e nas representações diplomáticas ou consulares portuguesas no estrangeiro, sem prejuízo do disposto no número seguinte.
 
-2 - Os requerentes residentes no estrangeiro podem remeter o requerimento aos serviços de identificação criminal, desde que enviem fotocópia autenticada do seu bilhete de identidade ou de outro documento de identificação idóneo ou reconheçam a sua assinatura em serviços notariais ou consulares portugueses.
+2 - Os requerentes residentes no estrangeiro podem remeter o requerimento aos serviços de identificação criminal, desde que enviem fotocópia autenticada do seu documento de identificação civil ou de outro documento de identificação idóneo ou reconheçam a sua assinatura em serviços notariais ou consulares portugueses.
 
 3 - No âmbito da instrução de procedimentos administrativos dos quais dependa a concessão de emprego ou obtenção de licença, autorização ou registo de carácter público, quando seja legalmente exigida a apresentação de certificado do registo criminal, o requerimento para a emissão do certificado é apresentado junto das entidades públicas competentes para a instrução do procedimento administrativo respectivo.
 
@@ -19,5 +19,7 @@ b) As Regiões Autónomas e os municípios, mediante a celebração de protocolo
 7 - A utilização do impresso para requerimento de certificado do registo criminal pode ser dispensada nos serviços onde se processe a emissão, em condições a fixar por despacho do director-geral dos Serviços Judiciários, devendo os dados de identificação declarados e os demais requisitos do pedido ser confirmados nos termos dos artigos 11.º a 13.º, conforme o caso.
 
 8 - São indeferidos os requerimentos que não cumpram os requisitos estabelecidos nos números anteriores, relativamente aos quais não seja observado o disposto nos artigos 11.º a 13.º, ou que suscitem fundadas dúvidas quanto à veracidade ou à correcção dos elementos declarados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 20/2007 - Diário da República n.º 16/2007, Série I de 2007-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2007-522653), em vigor a partir de 2007-03-10

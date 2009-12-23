@@ -4,7 +4,7 @@
 
 2 - Os certificados do registo de contumazes são emitidos em impresso próprio.
 
-3 - O processamento automático da emissão de certificados nos tribunais é determinado por despacho do director-geral dos Serviços Judiciários.
+3 - O processamento automático da emissão de certificados nos tribunais é determinado por despacho do director-geral da Administração da Justiça.
 
 4 - O processamento automático da emissão de certificados em instalações de outras entidades é determinado por despacho do ministro da Justiça e, sempre que tal se justifique, do Ministro da tutela do serviço em causa.
 
@@ -13,5 +13,7 @@
 6 - Os certificados são válidos por três meses, a contar da data da sua emissão, exclusivamente para os fins solicitados no requerimento ou na requisição e indicados no próprio certificado.
 
 7 - A recepção de certificado do registo criminal por via electrónica, pelas entidades referidas no n.º 3 do artigo 14.º, está sujeita a despacho de autorização do director-geral da Administração da Justiça, valendo o certificado assim obtido apenas para os fins correspondentes à instrução dos processos que justificaram a sua emissão.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 20/2007 - Diário da República n.º 16/2007, Série I de 2007-01-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2007-522653), em vigor a partir de 2007-03-10

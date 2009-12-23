@@ -6,6 +6,8 @@
 
 3 - A requisição de certificados por entidades oficiais ou diplomáticas é feita pelo dirigente dos serviços ou pela entidade em que este delegue, devendo ser referido o despacho do Ministro da Justiça que autoriza a emissão do certificado.
 
-4 - Se a entidade requisitante dispuser de terminal de computador onde se processe a emissão de certificados do registo criminal, a respectiva requisição é feita de acordo com regras de procedimento aprovadas por despacho do director-geral dos Serviços Judiciários, sendo aplicável o disposto no n.º 3 do artigo 16.º
+4 - Se a entidade requisitante dispuser de terminal de computador onde se processe a emissão de certificados do registo criminal, a respectiva requisição é feita de acordo com regras de procedimento aprovadas por despacho do director-geral da Administração da Justiça, sendo aplicável o disposto no n.º 3 do artigo 16.º
 
 5 - Os termos e o conteúdo da emissão dos certificados do registo criminal requisitados ao abrigo de autorização do Ministro da Justiça são determinados no despacho de autorização.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 288/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/288-2009-491226), em vigor a partir de 2009-12-23
