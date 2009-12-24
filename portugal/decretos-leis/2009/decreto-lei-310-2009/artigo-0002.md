@@ -234,7 +234,7 @@ Artigo 16.º
 
 [...]
 
-1 - Os candidatos a técnico oficial de contas devem possuir a habilitação académica de licenciatura ou superior, ministrada por estabelecimento de ensino superior público, particular ou cooperativo, criado nos termos da lei e reconhecido pela Ordem como adequado para o exercício da profissão.
+1 - Os candidatos a técnico oficial de contas devem possuir a habilitação académica de licenciatura ou superior, ministrada por estabelecimento de ensino superior público, particular ou cooperativo, criada nos termos da lei e reconhecida pela Ordem como adequada para o exercício da profissão.
 
 2 - (Revogado.)
 
@@ -897,3 +897,5 @@ Notificação do acórdão
 1 - Os acórdãos finais são imediatamente notificados ao arguido e à entidade que haja participado a infracção, por carta registada com aviso de recepção, sendo dos mesmos enviada cópia ao conselho directivo.
 
 2 - ...»
+
+> Alterado pelo/a [Declaração de Rectificação n.º 94-A/2009](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/94-a-2009-332229), publicado em 2009-12-24.
