@@ -33,3 +33,5 @@
 [Artigo 15.º — Direito subsidiário](artigo-0015.md)
 
 [Artigo 16.º — Norma revogatória](artigo-0016.md)
+
+[Assinatura](assinatura.md)
