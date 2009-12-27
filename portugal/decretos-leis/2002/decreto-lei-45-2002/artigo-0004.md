@@ -24,7 +24,7 @@ j) Efectuar quaisquer trabalhos de pesquisa, prospecção ou exploração ou ain
 
 k) Instalar ou explorar quaisquer sistemas de produção de energia nas áreas de jurisdição da AMN sem a respectiva autorização, licenciamento ou concessão, ou em violação dos seus termos.
 
-l) Não observância das regras estabelecidas para zonas marítimas sujeitas a um serviço de tráfego marítimo (VTS), em infracção ao estabelecido no artigo 8.º do Decreto-Lei n.º 180/2004, de 27 de Julho;
+l) (Revogada);
 
 m) Não observância das recomendações ou determinações do capitão do porto no âmbito do estipulado na alínea b) do n.º 1 do artigo 17.º do Decreto-Lei n.º 180/2004, de 27 de Julho.
 
@@ -79,5 +79,7 @@ m) Não observar o disposto no artigo 120.º do Regulamento Geral das Capitanias
 n) Não possuir licença para a prática de outros actos na área de jurisdição marítima.
 
 4 - Caso a infracção seja praticada por pessoas colectivas, os montantes mínimos e máximos das coimas previstas nos n.os 1, 2 e 3 são elevados, respectivamente, para (euro) 10000 e (euro) 44000, (euro) 2500 e (euro) 30000 e (euro) 500 e (euro) 20000.
+
+> Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 263/2009 - Diário da República n.º 188/2009, Série I de 2009-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/263-2009-490689), em vigor a partir de 2009-12-27
 
 > Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 180/2004 - Diário da República n.º 175/2004, Série I-A de 2004-07-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2004-507225), em vigor a partir de 2004-08-01
