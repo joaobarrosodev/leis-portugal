@@ -4,6 +4,8 @@
 
 2 - O presidente do conselho directivo do Instituto Portuário e dos Transportes Marítimos, I. P. (IPTM, I. P.), é, por inerência, a ANCTM.
 
-3 - Nos casos de ausência ou impedimento do presidente do conselho directivo do IPTM, I. P., este é substituí-do nos mesmos termos previstos para o efeito na respectiva lei orgânica, aprovada pelo Decreto-Lei n.º 147/2007, de 27 de Abril.
+3 - Nos casos de ausência ou impedimento do presidente do conselho directivo do IPTM, I. P., este é substituído nos mesmos termos previstos para o efeito na respectiva Lei Orgânica, aprovada pelo Decreto-Lei n.º 146/2007, de 27 de Abril.
 
 4 - Compete aos órgãos e serviços do IPTM, I. P., de acordo com o disposto nos respectivos estatutos, apoiar a ANCTM na prossecução das suas atribuições.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 89/2009 - Diário da República n.º 229/2009, Série I de 2009-11-25](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/89-2009-482593), em vigor a partir de 2009-12-27
