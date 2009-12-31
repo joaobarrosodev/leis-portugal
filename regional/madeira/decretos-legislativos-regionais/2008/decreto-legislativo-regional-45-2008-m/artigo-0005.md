@@ -1,3 +1,5 @@
 ###### Artigo 5.º — Endividamento líquido
 
-Para fazer face às necessidades de financiamento do Orçamento da Região Autónoma da Madeira para 2009, fica o Governo Regional autorizado a aumentar o endividamento líquido regional até ao montante de 50 milhões de euros, resultante dos empréstimos destinados ao financiamento de projectos com comparticipação de fundos comunitários e nos termos definidos na proposta de lei que aprova o Orçamento do Estado para 2009.
+Fica o Governo Regional autorizado a aumentar o endividamento líquido regional até ao montante de 165 milhões de euros, destinado ao financiamento de projectos com comparticipação de fundos comunitários e para fazer face a outras necessidades de financiamento do Orçamento da Região Autónoma da Madeira.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 32/2009/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/32-2009-482141), publicado em 2009-12-30.
