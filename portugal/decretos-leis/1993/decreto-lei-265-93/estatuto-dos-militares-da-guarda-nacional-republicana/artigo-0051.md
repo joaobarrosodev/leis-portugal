@@ -19,3 +19,5 @@ c) Praças - formação escolar e profissional, a definir por portaria do Minist
 3 - As condições de progressão nas carreiras dos militares dos quadros da Guarda referidas no número anterior são as constantes deste Estatuto.
 
 4 - O militar dos quadros da Guarda desde que reúna as condições previstas neste Estatuto e legislação complementar aplicável pode candidatar-se à frequência de cursos que possibilitem o acesso à carreira de nível superior à sua.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

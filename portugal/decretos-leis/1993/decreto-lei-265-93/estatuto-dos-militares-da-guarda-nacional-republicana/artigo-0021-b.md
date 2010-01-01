@@ -12,4 +12,6 @@ d) For assegurado o transporte diário por conta do Estado entre a localidade da
 
 e) O afastamento do militar da sua residência habitual se ficar a dever a deslocação em serviço pela qual perceba ajudas de custo, nos termos da legislação respectiva.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 298/94 - Diário da República n.º 272/1994, Série I-A de 1994-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1994-546453), em vigor a partir de 1994-11-29

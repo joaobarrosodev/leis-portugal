@@ -19,3 +19,5 @@ f) À data em que, após terem cessado os motivos da preterição, ocorrer a vag
 3 - A data de abertura de vaga por incapacidade física ou psíquica de um militar dos quadros da Guarda é a da homologação do parecer da Junta Superior de Saúde.
 
 4 - A data da antiguidade do militar dos quadros da Guarda a quem seja alterada a colocação na lista de antiguidade do seu posto por efeito do n.º 1 do artigo 114.º é a do militar do seu quadro que, na nova posição, lhe fique imediatamente a seguir na ordem descendente, salvo se outra data for indicada no diploma que determina a alteração.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

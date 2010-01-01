@@ -9,3 +9,5 @@
 a) Repelir uma agressão iminente ou em execução, em defesa própria ou de terceiros;
 
 b) Vencer a resistência violenta à execução de um serviço no exercício das suas funções e manter a autoridade depois de ter feito aos resistentes intimação inequívoca de obediência, e após esgotados todos os outros meios possíveis para o conseguir.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

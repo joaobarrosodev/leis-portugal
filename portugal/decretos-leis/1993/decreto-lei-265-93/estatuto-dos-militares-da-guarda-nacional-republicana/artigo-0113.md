@@ -23,3 +23,5 @@ c) A prática, em campanha ou em acções de restabelecimento da ordem pública,
 8 - O processo para a promoção por distinção deve ser instruído com os documentos necessários para o perfeito conhecimento e prova dos factos praticados que fundamentam a promoção, podendo incluir inquérito com contraditório.
 
 9 - A promoção por distinção pode ter lugar a título póstumo.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

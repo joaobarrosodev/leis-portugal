@@ -13,3 +13,5 @@ c) Após sete anos de permanência no posto, os tenentes referidos na alínea an
 a) Ter habilitações académicas equivalentes, no mínimo, ao grau de bacharelato, em áreas a definir por despacho do comandante-geral;
 
 b) Frequentar, com aproveitamento, um curso de actualização e aperfeiçoamento, em condições a fixar por portaria do Ministro da Administração Interna.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

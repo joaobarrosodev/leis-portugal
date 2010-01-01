@@ -22,4 +22,6 @@ c) Reúna as condições estabelecidas no artigo seguinte para a reforma extraor
 
 3 - A decisão de passagem à situação de reforma a que se refere o número anterior é da competência do comandante-geral, com excepção da prevista nos n.os 2) e 3) da alínea a), que é da competência do Ministro da Administração Interna, sob proposta do comandante-geral, ouvido o Conselho Superior da Guarda.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01

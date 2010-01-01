@@ -22,4 +22,6 @@ c) Aquele que, nos termos da legislação disciplinar aplicável, seja considera
 
 4 - O tempo de serviço efectivo prestado na Guarda em situações estipuladas em legislação especial é aumentado da percentagem que for estabelecida para as Forças Armadas que actuem na mesma área, para efeitos de contagem de tempo de serviço militar.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01

@@ -20,6 +20,8 @@ g) Tenente ou alferes, a comandante de pelotão, a adjunto de comandante de subu
 
 3 - Os destacamentos a que corresponde o comando de major são definidos por despacho do comandante-geral.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 216/2006 - Diário da República n.º 209/2006, Série I de 2006-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2006-545633), em vigor a partir de 2006-10-31
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 188/99 - Diário da República n.º 128/1999, Série I-A de 1999-06-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/188-1999-316373), em vigor a partir de 1999-06-07

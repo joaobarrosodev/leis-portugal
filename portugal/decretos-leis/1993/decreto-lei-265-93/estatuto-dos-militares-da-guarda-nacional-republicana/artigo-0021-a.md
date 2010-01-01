@@ -16,4 +16,6 @@ c) 10%, nos restantes casos.
 
 5 - Em casos excepcionais, resultantes do elevado nível de preços correntes no mercado local de habitação, podem os Ministros da Administração Interna e das Finanças atribuir, por despacho conjunto, um valor de suplemento de residência superior ao fixado nos números anteriores.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 298/94 - Diário da República n.º 272/1994, Série I-A de 1994-11-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/298-1994-546453), em vigor a partir de 1994-11-29

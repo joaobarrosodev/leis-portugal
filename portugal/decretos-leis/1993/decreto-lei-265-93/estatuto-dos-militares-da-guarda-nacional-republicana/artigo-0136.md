@@ -17,3 +17,5 @@ e) Resultado da avaliação da aptidão física.
 3 - Os processos de graduação devem ser instruídos de forma idêntica ao disposto no n.º 1.
 
 4 - Os processos de promoção e graduação são confidenciais e a sua organização compete ao órgão de administração do pessoal, tendo o interessado direito à consulta do respectivo processo individual, desde que o requeira.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

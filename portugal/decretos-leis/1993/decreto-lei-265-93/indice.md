@@ -46,6 +46,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 1.º — Âmbito](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0001.md)
 
 [Artigo 2.º — Definição](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0002.md)
@@ -56,7 +58,11 @@
 
 ### Capítulo II — Deveres e direitos
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 #### Secção I — Deveres
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 5.º — Regime aplicável](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0005.md)
 
@@ -80,6 +86,8 @@
 
 #### Secção II — Direitos
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 15.º — Direitos, liberdades e garantias](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0015.md)
 
 [Artigo 16.º — Honras militares](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0016.md)
@@ -101,6 +109,8 @@
 [Artigo 22.º — Outros direitos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0022.md)
 
 ### Capítulo III — Hierarquia, cargos e funções
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 23.º — Finalidade](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0023.md)
 
@@ -150,6 +160,8 @@
 
 ### Capítulo IV — Carreiras profissionais
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 46.º — Carreira profissional](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0046.md)
 
 [Artigo 47.º — Princípios](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0047.md)
@@ -165,6 +177,8 @@
 [Artigo 52.º — Recrutamento e requisição](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0052.md)
 
 ### Capítulo V — Colocações
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 53.º — Princípios](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0053.md)
 
@@ -183,6 +197,8 @@
 ### Capítulo VI — Efectivos, situações e quadros
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 60.º — Efectivos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0060.md)
 
@@ -222,6 +238,8 @@
 
 #### Secção III — Reserva
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 77.º — Condições de passagem à reserva](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0077.md)
 
 [Artigo 78.º — Limites de idade](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0078.md)
@@ -240,6 +258,8 @@
 
 #### Secção IV — Reforma
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 85.º — Condições de passagem à reforma](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0085.md)
 
 [Artigo 86.º — Condições de passagem à reforma extraordinária](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0086.md)
@@ -251,6 +271,8 @@
 [Artigo 89.º — Aceitação em cargo público](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0089.md)
 
 #### Secção V — Quadros
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 90.º — Âmbito](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0090.md)
 
@@ -279,6 +301,8 @@
 [Artigo 102.º — Contagem de tempo de permanência no posto](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0102.md)
 
 ### Capítulo VII — Promoções e graduações
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 103.º — Promoções](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0103.md)
 
@@ -382,6 +406,8 @@
 
 ### Capítulo IX — Avaliação
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 152.º — Finalidade](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0152.md)
 
 [Artigo 153.º — Princípios fundamentais](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0153.md)
@@ -420,6 +446,8 @@
 
 ### Capítulo X — Licenças
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 170.º — Tipos de licenças](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0170.md)
 
 [Artigo 171.º — Licença de férias](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0171.md)
@@ -446,6 +474,8 @@
 
 ### Capítulo XI — Reclamações e recursos
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 182.º — Recurso em processo criminal militar](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0182.md)
 
 [Artigo 183.º — Reclamação e recurso em processo disciplinar](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0183.md)
@@ -468,6 +498,8 @@
 
 ### Capítulo I — Quadros e funções
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 191.º — Carta-patente](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0191.md)
 
 [Artigo 192.º — Quadros e postos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0192.md)
@@ -485,6 +517,8 @@
 [Artigo 197.º — Limites de idade](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0197.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 198.º — Modalidades de promoção](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0198.md)
 
@@ -518,6 +552,8 @@
 
 ### Capítulo IV — Formação e instrução
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 213.º — Recrutamento](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0213.md)
 
 [Artigo 214.º — Condições gerais de admissão](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0214.md)
@@ -544,6 +580,8 @@
 
 ### Capítulo I — Quadros e funções
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 224.º — Diploma de encarte](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0224.md)
 
 [Artigo 225.º — Quadros e postos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0225.md)
@@ -559,6 +597,8 @@
 [Artigo 229.º — Limites de idade](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0229.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 230.º — Modalidades de promoções](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0230.md)
 
@@ -587,6 +627,8 @@
 [Artigo 242.º — Forma de promoção e graduação](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0242.md)
 
 ### Capítulo IV — Formação e instrução
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 243.º — Condições de admissão ao curso de formação de sargentos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0243.md)
 
@@ -622,6 +664,8 @@
 
 ### Capítulo I — Quadros
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 [Artigo 258.º — Armas ou serviços e ramos](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0258.md)
 
 [Artigo 259.º — Funções](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0259.md)
@@ -635,6 +679,8 @@
 [Artigo 262.º — Tempo mínimo de serviço efectivo](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0262.md)
 
 ### Capítulo III — Promoções e graduações
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 263.º — Modalidades de promoção](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0263.md)
 
@@ -653,6 +699,8 @@
 [Artigo 270.º — Forma da promoção e graduação](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0270.md)
 
 ### Capítulo IV — Formação e instrução
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
 
 [Artigo 271.º — Recrutamento](estatuto-dos-militares-da-guarda-nacional-republicana/artigo-0271.md)
 

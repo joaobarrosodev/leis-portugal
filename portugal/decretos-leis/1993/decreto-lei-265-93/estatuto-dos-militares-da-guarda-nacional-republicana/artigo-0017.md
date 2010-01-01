@@ -16,4 +16,6 @@ c) Completar os 36 anos de serviço quando transitar para a reserva ao abrigo do
 
 5 - Sempre que a pensão de reforma extraordinária do militar da Guarda a que se refere o artigo 86.º, calculada de acordo com o Estatuto da Aposentação, resulte inferior à remuneração de reserva do correspondente posto e escalão do activo, ser-lhe-á abonado, a título de complemento de pensão, o diferencial verificado, sendo as verbas eventualmente necessárias para fazer face àquele abono anualmente inscritas no orçamento do Ministério da Administração Interna.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 159/2005 - Diário da República n.º 181/2005, Série I-A de 2005-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/159-2005-150713), em vigor a partir de 2006-01-01

@@ -42,4 +42,6 @@ g) A marcação das férias deve obedecer a um planeamento, tendo em vista asseg
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 15/2002 - Diário da República n.º 24/2002, Série I-A de 2002-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2002-276036) A aplicação do disposto no n.º 1 do presente artigo, na redacção que lhe foi dada pelo Decreto-Lei n.º 15/2002, faz-se de forma progressiva, até ao ano 2003, de acordo com o seguinte calendário: a) 23, 24 e 25 dias úteis de férias até completar 39 anos de idade, respectivamente nos anos 2001, 2002 e 2003; b) 24, 25 e 26 dias úteis de férias até completar 49 anos de idade, respectivamente nos anos 2001, 2002 e 2003; c) 25, 26 e 27 dias úteis de férias até completar 59 anos de idade, respectivamente nos anos 2001, 2002 e 2003; d) 26, 27 e 28 dias úteis de férias a partir dos 59 anos de idade, respectivamente nos anos 2001, 2002 e 2003.
 
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 15/2002 - Diário da República n.º 24/2002, Série I-A de 2002-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2002-276036), em vigor a partir de 2002-02-03

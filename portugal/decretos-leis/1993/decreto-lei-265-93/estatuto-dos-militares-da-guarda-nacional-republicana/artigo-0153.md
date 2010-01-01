@@ -11,3 +11,5 @@ c) É sempre fundamentada e deve estar subordinada a juízos de valor precisos e
 d) Quando desfavorável, é obrigatoriamente comunicada ao interessado; a avaliação individual favorável é também comunicada ao interessado quando este a requerer;
 
 e) É condicionada pelo tipo de prestação de serviço militar efectivo, categoria e especificidade do quadro.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01

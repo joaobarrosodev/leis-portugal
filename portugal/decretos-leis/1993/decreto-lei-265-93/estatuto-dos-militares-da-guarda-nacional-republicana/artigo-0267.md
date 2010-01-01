@@ -13,3 +13,5 @@ d) Ter o tempo mínimo de 12 anos de permanência no posto de cabo ou 8 anos de 
 e) Ter sido promovido a cabo por habilitação com curso adequado;
 
 f) Ser proposto pelo comandante da unidade onde presta serviço.
+
+> Revogado pelo/a Artigo 303.º do/a [Decreto-Lei n.º 297/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/297-2009-491440), em vigor a partir de 2010-01-01
