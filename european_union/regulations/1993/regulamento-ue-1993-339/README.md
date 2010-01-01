@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1993-02-17 | Regulamento (CEE) nº 339/93 do Conselho, de 8 de Fevereiro de 1993 |
 | 2007-01-01 | REGULAMENTO (CE) N. o 806/2003 e mais 3 atos |
+| 2010-01-01 | leis-portugal (ato por identificar) |
