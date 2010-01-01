@@ -19,3 +19,5 @@
 5 - ...
 
 6 - O disposto no n.º 1 não se aplica às sociedades cujos valores mobiliários sejam admitidos à negociação num mercado regulamentado de qualquer Estado membro na acepção do n.º 13 do artigo 1.º da Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>.»
+
+> Revogado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 158/2009 - Diário da República n.º 133/2009, Série I de 2009-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/158-2009-492428), em vigor a partir de 2010-01-01
