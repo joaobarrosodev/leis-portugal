@@ -2,7 +2,7 @@
 
 1. Através dos controlos *in loco*, os Estados-Membros esforçar-se-ão por verificar:
 
-a) Que os pagamentos efectuados aos beneficiários podem ser comprovados por documentos contabilísticos ou outros mantidos pelos organismos ou empresas que executam as operações objecto de apoio;
+a) Que os pedidos de pagamento apresentados pelos beneficiários podem ser comprovados por documentos contabilísticos ou outros mantidos pelos organismos ou empresas que executam as operações objecto de apoio;
 
 b) Em relação a um número adequado de rubricas de despesa, que a natureza e o período de realização da despesa em causa respeitam as disposições comunitárias e correspondem às especificações aprovadas da operação e aos trabalhos realmente executados ou serviços fornecidos;
 

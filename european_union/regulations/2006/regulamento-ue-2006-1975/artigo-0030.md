@@ -10,7 +10,7 @@ b) Verificar a realidade e a finalidade dos pagamentos efectuados pelo benefici�
 
 c) Assegurar que o mesmo investimento não foi financiado de forma irregular por diferentes fontes nacionais ou comunitárias.
 
-3. Os controlos *ex post* incidirão anualmente em, pelo menos, 1 % das despesas elegíveis respeitantes às operações referidas no n.º 1 relativamente às quais o pagamento final tenha sido efectuado. Esses controlos serão realizados nos 12 meses seguintes ao fim do exercício FEADER em causa.
+3. Os controlos *ex post* incidirão em cada ano civil em, pelo menos, 1 % das despesas públicas elegíveis respeitantes às operações referidas no n.º 1 relativamente às quais o FEADER tenha efectuado o pagamento final. Esses controlos serão realizados nos 12 meses seguintes ao fim do ano civil em causa.
 
 4. Os controlos *ex post* serão baseados numa análise dos riscos e do impacto financeiro das diferentes operações, grupos de operações ou medidas.
 

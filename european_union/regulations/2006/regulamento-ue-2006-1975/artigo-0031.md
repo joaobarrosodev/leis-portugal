@@ -10,8 +10,8 @@ b) O montante pagável ao beneficiário após um exame da elegibilidade do pedid
 
 Se o montante estabelecido nos termos da alínea a) exceder o montante estabelecido nos termos da alínea b) em mais de 3 %, o montante estabelecido nos termos da alínea b) será objecto de uma redução. Essa redução será igual à diferença entre os dois montantes.
 
-No entanto, não será aplicada qualquer redução se o beneficiário puder demonstrar que não cometeu qualquer infracção no que se refere à inclusão do montante não elegível. As reduções serão aplicadas, *mutatis mutandis*, às despesas não elegíveis identificadas durante os controlos a título dos artigos 28.º e 30.º
+No entanto, não será aplicada qualquer redução se o beneficiário puder demonstrar que não cometeu qualquer infracção no que se refere à inclusão do montante não elegível.
 
-2. Se se verificar que um beneficiário prestou intencionalmente uma falsa declaração, a operação em causa será excluída do apoio do FEADER e quaisquer montantes já pagos relativamente a essa operação serão recuperados. Além disso, o beneficiário será excluído do benefício do apoio a título da mesma medida no exercício FEADER em causa e no exercício FEADER seguinte.
+As reduções serão aplicadas, *mutatis mutandis*, às despesas não elegíveis identificadas durante os controlos a título dos artigos 27.º e 30.º
 
-3. As sanções previstas nos n.^os^ 2 e 3 são aplicáveis sem prejuízo de sanções adicionais previstas pela regulamentação nacional.
+2. Sempre que se verifique que um beneficiário prestou deliberadamente uma falsa declaração, a operação em causa será excluída de apoio do FEADER e quaisquer montantes já pagos relativamente a essa operação serão recuperados. Além disso, o beneficiário será excluído do benefício do apoio a título da mesma medida no ano civil em causa e no ano civil seguinte.

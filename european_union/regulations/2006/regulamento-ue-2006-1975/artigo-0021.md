@@ -1,7 +1,9 @@
 ###### Artigo 21.º — Selecção da amostra de controlo
 
-1. O n.º 1 do artigo 45.º do Regulamento (CE) n.º 796/2004 é aplicável no que respeita à selecção da amostra de controlo referida no artigo 20.º do presente regulamento.
+1. Os n.^os^ 1, 1A e 1B do artigo 45.º do Regulamento (CE) n.º 796/2004 são aplicáveis no que respeita à selecção da amostra de controlo para a realização dos controlos *in loco* referidos no artigo 20.º do presente regulamento.
 
-2. No que se refere aos requisitos ou normas por que é responsável, a autoridade de controlo competente seleccionará os beneficiários a controlar em conformidade com o artigo 20.º de entre os beneficiários já seleccionados nos termos do artigo 12.º e aos quais se aplicam os requisitos ou normas pertinentes.
+2. As amostras de beneficiários a controlar em conformidade com o artigo 20.º serão seleccionadas a partir da amostra de beneficiários já seleccionados nos termos do artigo 12.º a quem se apliquem os requisitos ou normas em questão.
 
-3. Em derrogação ao n.º 2, a autoridade de controlo competente pode, no que se refere aos requisitos ou normas por que é responsável, seleccionar uma amostra de controlo de 1 % de todos os beneficiários que apresentam pedidos de pagamento a título das alíneas a), subalíneas i) a v), e b), subalíneas i), iv) e v), do artigo 36.º do Regulamento (CE) n.º 1698/2005 e que têm a obrigação de respeitar, pelo menos, um dos requisitos ou normas.
+3. Contudo, as amostras de beneficiários a controlar em conformidade com o artigo 20.º do presente regulamento podem ser seleccionadas a partir do universo de beneficiários que apresentem pedidos de pagamento a título das alíneas a), subalíneas i) a v), e b), subalíneas i), iv) e v), do artigo 36.º do Regulamento (CE) n.º 1698/2005 e tenham a obrigação de respeitar os respectivos requisitos ou normas.
+
+4. Pode ser decidido combinar os procedimentos previstos nos n.^os^ 2 e 3 quando tal combinação aumentar a eficácia do sistema de controlo.

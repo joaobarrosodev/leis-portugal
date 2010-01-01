@@ -114,6 +114,8 @@
 
 [Artigo 28.º — Conteúdo dos controlos in loco](artigo-0028.md)
 
+[Artigo 28.º-A — Relatório de controlo](artigo-0028-a.md)
+
 [Artigo 29.º — Controlo das medidas relativas à reforma antecipada e à agricultura de semi-subsistência](artigo-0029.md)
 
 [Artigo 30.º — Controlos ex post](artigo-0030.md)
@@ -150,14 +152,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0001)) JO L 277 de 21.10.2005, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0001)) JO L 277 de 21.10.2005, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1405/2006 (JO L 265 de 26.9.2006, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0002)) JO L 270 de 21.10.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1405/2006 (JO L 265 de 26.9.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 659/2006 (JO L 116 de 29.4.2006, p. 20).
+> ([^3^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0003)) JO L 141 de 30.4.2004, p. 18. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 659/2006 (JO L 116 de 29.4.2006, p. 20).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0004)) JO L 209 de 11.8.2005, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 320/2006 (JO L 58 de 28.2.2006, p. 42).
+> ([^4^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0004)) JO L 209 de 11.8.2005, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 320/2006 (JO L 58 de 28.2.2006, p. 42).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0005)) Ver página 15 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0005)) Ver página 15 do presente Jornal Oficial.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a707cb1a-6d5b-4f20-b265-50ea22498f26.0018.03/DOC_1#src.E0006)) JO L 30 de 31.1.2009, p. 16.
+> ([^6^](http://publications.europa.eu/resource/cellar/82349d68-4a9a-4627-9c24-dad2dee065c6.0018.03/DOC_1#src.E0006)) JO L 30 de 31.1.2009, p. 16.
