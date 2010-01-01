@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-11-20 | Regulamento (CE) n.° 1973/2004 da Comissão, de 29 de Outubro de 2004 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
