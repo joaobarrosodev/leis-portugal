@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-12-27 | Oitava Directiva 79/1072/CEE do Conselho, de 6 de Dezembro de 1979 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
