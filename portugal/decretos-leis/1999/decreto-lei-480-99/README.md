@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-11-09 | Decreto-Lei n.º 480/99 |
 | 2001-12-22 | Decreto-Lei n.º 323/2001 |
 | 2003-09-15 | Decreto-Lei n.º 38/2003 |
+| 2010-01-01 | Declaração de Rectificação n.º 86/2009 e mais 1 ato |

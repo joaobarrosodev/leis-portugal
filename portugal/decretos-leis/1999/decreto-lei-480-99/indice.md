@@ -22,11 +22,15 @@
 
 [Artigo 2.º — Capacidade judiciária activa dos menores](anexo/artigo-0002.md)
 
+[Artigo 2.º-A — Capacidade judiciária das estruturas de representação colectiva dos trabalhadores](anexo/artigo-0002-a.md)
+
 [Artigo 3.º — Litisconsórcio](anexo/artigo-0003.md)
 
 [Artigo 4.º — Anulação e interpretação de cláusulas de convenções colectivas de trabalho](anexo/artigo-0004.md)
 
-[Artigo 5.º — Legitimidade das associações sindicais e patronais](anexo/artigo-0005.md)
+[Artigo 5.º — Legitimidade de estruturas de representação colectiva dos trabalhadores e de associações de empregadores](anexo/artigo-0005.md)
+
+[Artigo 5.º-A — Legitimidade do Ministério Público](anexo/artigo-0005-a.md)
 
 ### Capítulo II — Representação e patrocínio judiciário
 
@@ -64,7 +68,7 @@
 
 [Artigo 17.º — Processamento por apenso](anexo/artigo-0017.md)
 
-[Artigo 18.º — Acções de liquidação e partilha de bens de instituições de previdência e associações sindicais e outras em que sejam requeridas essas instituições ou associações.](anexo/artigo-0018.md)
+[Artigo 18.º — Acções de liquidação e partilha de bens de instituições de previdência, de associações sindicais, de associações de empregadores ou de comissões de trabalhadores e outras em que sejam requeridas essas instituições, associações ou comissões.](anexo/artigo-0018.md)
 
 [Artigo 19.º — Nulidade dos pactos de desaforamento](anexo/artigo-0019.md)
 
@@ -94,6 +98,8 @@
 
 [Artigo 27.º — Poderes do juiz](anexo/artigo-0027.md)
 
+[Artigo 27.º-A — Mediação](anexo/artigo-0027-a.md)
+
 [Artigo 28.º — Cumulação sucessiva de pedidos e de causas de pedir](anexo/artigo-0028.md)
 
 [Artigo 29.º — Modificações subjectivas da instância](anexo/artigo-0029.md)
@@ -112,7 +118,9 @@
 
 #### Secção II — Procedimentos cautelares especificados
 
-##### Subsecção I — Suspensão de despedimento individual
+##### Subsecção I — Suspensão de despedimento
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
 [Artigo 34.º — Requerimento](anexo/artigo-0034.md)
 
@@ -127,6 +135,8 @@
 [Artigo 39.º — Decisão final](anexo/artigo-0039.md)
 
 [Artigo 40.º — Recurso](anexo/artigo-0040.md)
+
+[Artigo 40.º-A — Caducidade da providência](anexo/artigo-0040-a.md)
 
 ##### Subsecção II — Suspensão de despedimento colectivo
 
@@ -184,6 +194,8 @@
 
 [Artigo 60.º — Resposta à contestação e articulados supervenientes](anexo/artigo-0060.md)
 
+[Artigo 60.º-A — Oposição à reintegração do trabalhador](anexo/artigo-0060-a.md)
+
 #### Secção III — Saneamento do processo e audiência preliminar
 
 [Artigo 61.º — Suprimento de excepções dilatórias e convite ao aperfeiçoamento dos articulados](anexo/artigo-0061.md)
@@ -200,7 +212,7 @@
 
 [Artigo 66.º — Notificação das testemunhas](anexo/artigo-0066.md)
 
-[Artigo 67.º — Inquirição por carta](anexo/artigo-0067.md)
+[Artigo 67.º — Inquirição de testemunhas](anexo/artigo-0067.md)
 
 #### Secção V — Discussão e julgamento da causa
 
@@ -220,6 +232,8 @@
 
 [Artigo 74.º — Condenação extra vel ultra petitum](anexo/artigo-0074.md)
 
+[Artigo 74.º-A — Condenação na reintegração do trabalhador](anexo/artigo-0074-a.md)
+
 [Artigo 75.º — Condenação no caso de obrigação pecuniária](anexo/artigo-0075.md)
 
 [Artigo 76.º — Documento comprovativo da extinção da dívida](anexo/artigo-0076.md)
@@ -230,7 +244,9 @@
 
 #### Secção VII — Recursos
 
-[Artigo 79.º — Decisões que admitem recurso](anexo/artigo-0079.md)
+[Artigo 79.º — Decisões que admitem sempre recurso](anexo/artigo-0079.md)
+
+[Artigo 79.º-A — Recurso de apelação](anexo/artigo-0079-a.md)
 
 [Artigo 80.º — Prazo de interposição](anexo/artigo-0080.md)
 
@@ -239,6 +255,8 @@
 [Artigo 82.º — Admissão, indeferimento ou retenção de recurso](anexo/artigo-0082.md)
 
 [Artigo 83.º — Efeito dos recursos](anexo/artigo-0083.md)
+
+[Artigo 83.º-A — Subida dos recursos](anexo/artigo-0083-a.md)
 
 [Artigo 84.º — Agravos que sobem imediatamente](anexo/artigo-0084.md)
 
@@ -258,7 +276,7 @@
 
 [Artigo 89.º — Notificação para nomeação de bens à penhora](anexo/artigo-0089.md)
 
-[Artigo 90.º — Nomeação de bens à penhora](anexo/artigo-0090.md)
+[Artigo 90.º — Execução de direitos irrenunciáveis](anexo/artigo-0090.md)
 
 [Artigo 91.º — Termos a seguir em caso de oposição](anexo/artigo-0091.md)
 
@@ -272,17 +290,49 @@
 
 [Artigo 96.º — Dispensa de publicação de anúncios](anexo/artigo-0096.md)
 
-### Capítulo II — Execução baseada em outros títulos
+### Capítulo III — Disposições finais
 
-[Artigo 97.º — Execução baseada em título diverso de sentença condenatória em quantia certa](anexo/artigo-0097.md)
-
-### Capítulo III — Disposição final
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
 [Artigo 98.º — Exclusão da reclamação de créditos](anexo/artigo-0098.md)
 
+[Artigo 98.º-A — Remissão](anexo/artigo-0098-a.md)
+
 ## Título VI — Processos especiais
 
-### Capítulo I — Processos emergentes de acidente de trabalho e de doença profissional
+### Capítulo I — Acção de impugnação judicial da regularidade e licitude do despedimento
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 98.º-B — Constituição obrigatória de advogado](anexo/artigo-0098-b.md)
+
+[Artigo 98.º-C — Início do processo](anexo/artigo-0098-c.md)
+
+[Artigo 98.º-D — Formulário](anexo/artigo-0098-d.md)
+
+[Artigo 98.º-E — Recusa do formulário pela secretaria](anexo/artigo-0098-e.md)
+
+[Artigo 98.º-F — Notificação para audiência de partes](anexo/artigo-0098-f.md)
+
+[Artigo 98.º-G — Efeitos da não comparência do empregador](anexo/artigo-0098-g.md)
+
+[Artigo 98.º-H — Efeitos da não comparência do trabalhador ou de ambas as partes](anexo/artigo-0098-h.md)
+
+[Artigo 98.º-I — Audiência de partes](anexo/artigo-0098-i.md)
+
+[Artigo 98.º-J — Articulado do empregador](anexo/artigo-0098-j.md)
+
+[Artigo 98.º-L — Contestação](anexo/artigo-0098-l.md)
+
+[Artigo 98.º-M — Termos posteriores aos articulados](anexo/artigo-0098-m.md)
+
+[Artigo 98.º-N — Pagamento de retribuições intercalares pelo Estado](anexo/artigo-0098-n.md)
+
+[Artigo 98.º-O — Deduções](anexo/artigo-0098-o.md)
+
+[Artigo 98.º-P — Valor da causa](anexo/artigo-0098-p.md)
+
+### Capítulo II — Processos emergentes de acidente de trabalho e de doença profissional
 
 #### Secção I — Processo para a efectivação de direitos resultantes de acidente de trabalho
 
@@ -294,7 +344,7 @@
 
 [Artigo 100.º — Processamento no caso de morte](anexo/artigo-0100.md)
 
-[Artigo 101.º — Processamento no caso de incapacidade permanente](anexo/artigo-0101.md)
+[Artigo 101.º — Processamento nos restantes casos de incapacidade permanente](anexo/artigo-0101.md)
 
 [Artigo 102.º — Processamento noutros casos](anexo/artigo-0102.md)
 
@@ -304,11 +354,11 @@
 
 ##### Divisão II — Exame médico
 
-[Artigo 105.º — Exame médico](anexo/artigo-0105.md)
+[Artigo 105.º — Perícia médica](anexo/artigo-0105.md)
 
 [Artigo 106.º — Formalismo](anexo/artigo-0106.md)
 
-[Artigo 107.º — Exame aos beneficiários legais](anexo/artigo-0107.md)
+[Artigo 107.º — Perícia aos beneficiários legais](anexo/artigo-0107.md)
 
 ##### Divisão III — Tentativa de conciliação
 
@@ -386,7 +436,7 @@
 
 [Artigo 138.º — Requerimento de junta médica](anexo/artigo-0138.md)
 
-[Artigo 139.º — Exames](anexo/artigo-0139.md)
+[Artigo 139.º — Perícias](anexo/artigo-0139.md)
 
 [Artigo 140.º — Decisão](anexo/artigo-0140.md)
 
@@ -432,7 +482,9 @@
 
 [Artigo 155.º — Doença profissional](anexo/artigo-0155.md)
 
-### Capítulo II — Processo de impugnação de despedimento colectivo
+### Capítulo III — Processo do contencioso de instituições de previdência, abono de família, associações sindicais, associações de empregadores ou comissões de trabalhadores
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
 [Artigo 156.º — Contestação](anexo/artigo-0156.md)
 
@@ -446,7 +498,7 @@
 
 [Artigo 161.º — Termos subsequentes](anexo/artigo-0161.md)
 
-### Capítulo III — Processo do contencioso das instituições de previdência, abono de família e associações sindicais
+### Capítulo IV — Processo do contencioso das instituições de previdência, abono de família e associações sindicais
 
 #### Secção I — Disposição geral
 
@@ -456,9 +508,15 @@
 
 [Artigo 163.º — Convocação](anexo/artigo-0163.md)
 
-#### Secção III — Impugnação das deliberações de assembleias gerais
+#### Secção III — Impugnação de estatutos, deliberações de assembleias gerais ou actos eleitorais
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
 [Artigo 164.º — Acção de declaração de nulidade](anexo/artigo-0164.md)
+
+[Artigo 164.º-A — Impugnação de estatutos](anexo/artigo-0164-a.md)
+
+[Artigo 164.º-B — Impugnação de actos eleitorais](anexo/artigo-0164-b.md)
 
 [Artigo 165.º — Citação e contestação](anexo/artigo-0165.md)
 
@@ -466,7 +524,7 @@
 
 [Artigo 167.º — Recurso](anexo/artigo-0167.md)
 
-[Artigo 168.º — Suspensão de deliberação](anexo/artigo-0168.md)
+[Artigo 168.º — Suspensão de eficácia](anexo/artigo-0168.md)
 
 [Artigo 169.º — Declaração de invalidade de actos de outros órgãos](anexo/artigo-0169.md)
 
@@ -478,7 +536,9 @@
 
 [Artigo 172.º — Decisão](anexo/artigo-0172.md)
 
-#### Secção V — Liquidação e partilha dos bens de instituições de previdência ou de associações sindicais
+#### Secção V — Liquidação e partilha dos bens de instituições de previdência, de associações sindicais, de associações de empregadores ou de comissões de trabalhadores
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
 [Artigo 173.º — Processo](anexo/artigo-0173.md)
 
@@ -510,11 +570,53 @@
 
 [Artigo 186.º — Valor do acórdão do Supremo Tribunal de Justiça](anexo/artigo-0186.md)
 
+### Capítulo V — Impugnação da confidencialidade de informações ou da recusa da sua prestação ou da realização de consultas
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 186.º-A — Requerimento](anexo/artigo-0186-a.md)
+
+[Artigo 186.º-B — Termos posteriores](anexo/artigo-0186-b.md)
+
+[Artigo 186.º-C — Decisão](anexo/artigo-0186-c.md)
+
+### Capítulo VI — Tutela da personalidade do trabalhador
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 186.º-D — Requerimento](anexo/artigo-0186-d.md)
+
+[Artigo 186.º-E — Termos posteriores](anexo/artigo-0186-e.md)
+
+[Artigo 186.º-F — Natureza urgente](anexo/artigo-0186-f.md)
+
+### Capítulo VII — Igualdade e não discriminação em função do sexo
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 186.º-G — Remissão](anexo/artigo-0186-g.md)
+
+[Artigo 186.º-H — Informação sobre decisões judiciais registadas](anexo/artigo-0186-h.md)
+
+[Artigo 186.º-I — Comunicação da decisão](anexo/artigo-0186-i.md)
+
+## Título VII — Processo de contra-ordenação
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 186.º-J — Remissão](anexo/artigo-0186-j.md)
+
 ## Livro II — Do processo penal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 ## Título I — Da acção
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
 ### Capítulo I — Acção penal
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 187.º — Natureza e exercício da acção penal](anexo/artigo-0187.md)
 
@@ -528,6 +630,8 @@
 
 ### Capítulo II — Acção cível em processo penal
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
 [Artigo 192.º — Acção](anexo/artigo-0192.md)
 
 [Artigo 193.º — Interrupção e suspensão da prescrição de obrigações pecuniárias](anexo/artigo-0193.md)
@@ -536,11 +640,17 @@
 
 ## Título II — Do processo
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
 ### Capítulo I — Distribuição
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 195.º — Espécies](anexo/artigo-0195.md)
 
 ### Capítulo II — Instrução e julgamento
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 196.º — Pagamento voluntário](anexo/artigo-0196.md)
 
