@@ -4,7 +4,11 @@
 
 ### Capítulo I — Dos acidentes de trabalho
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -17,6 +21,8 @@
 [Artigo 5.º — Contagem de prazos](artigo-0005.md)
 
 #### Secção II — Conceito e reparação do acidente de trabalho
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 6.º — Conceito de acidente de trabalho](artigo-0006.md)
 
@@ -32,11 +38,15 @@
 
 #### Secção III — Âmbito pessoal
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 12.º — Trabalhadores abrangidos](artigo-0012.md)
 
 [Artigo 13.º — Trabalhadores no estrangeiro](artigo-0013.md)
 
 ### Capítulo II — Participação do acidente de trabalho
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 14.º — Sinistrados e beneficiários](artigo-0014.md)
 
@@ -58,7 +68,11 @@
 
 ### Capítulo III — Reparação do acidente de trabalho
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 #### Secção I — Prestações em espécie
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 23.º — Modalidades das prestações](artigo-0023.md)
 
@@ -98,6 +112,8 @@
 
 #### Secção II — Prestações em dinheiro
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 41.º — Avaliação da incapacidade](artigo-0041.md)
 
 [Artigo 42.º — Conversão da incapacidade temporária em permanente](artigo-0042.md)
@@ -126,11 +142,15 @@
 
 ### Capítulo IV — Ocupação de trabalhadores sinistrados
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 54.º — Ocupação obrigatória](artigo-0054.md)
 
 [Artigo 55.º — Parecer técnico](artigo-0055.md)
 
 ### Capítulo V — Remição de pensões
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 56.º — Condições de remição](artigo-0056.md)
 
@@ -140,7 +160,11 @@
 
 ### Capítulo VI — Cobertura dos riscos
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 #### Secção I — Transferência de responsabilidades
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 59.º — Dispensa de transferência de responsabilidade](artigo-0059.md)
 
@@ -148,11 +172,15 @@
 
 #### Secção II — Caucionamento de pensões
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 61.º — Obrigação do caucionamento](artigo-0061.md)
 
 [Artigo 62.º — Intervenção do ISP](artigo-0062.md)
 
 ### Capítulo VII — Disposições complementares
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 63.º — Formulários obrigatórios](artigo-0063.md)
 
@@ -164,6 +192,8 @@
 
 ### Capítulo VIII — Disposições contra-ordenacionais
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 67.º — Contra-ordenações e coimas](artigo-0067.md)
 
 [Artigo 68.º — Cumulação de responsabilidades](artigo-0068.md)
@@ -173,6 +203,8 @@
 [Artigo 70.º — Produto das coimas](artigo-0070.md)
 
 ### Capítulo IX — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 71.º — Entrada em vigor](artigo-0071.md)
 

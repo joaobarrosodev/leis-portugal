@@ -29,3 +29,5 @@ b) Os adoptantes restritivamente;
 c) Os afins compreendidos na linha recta ascendente.
 
 4 - A pedido da entidade responsável, os beneficiários deverão fazer prova anual da manutenção dos requisitos que lhes conferem o direito à pensão, sob pena de o respectivo pagamento ser suspenso 60 dias após a data do pedido, sendo admitidos os tipos de prova que vierem a ser regulamentados por norma do ISP, cujos custos, caso existam, serão suportados pela entidade responsável.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

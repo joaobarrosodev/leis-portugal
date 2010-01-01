@@ -11,3 +11,5 @@ b) Não havendo internamento hospitalar, pelo perito médico do tribunal do trab
 3 - As resoluções dos médicos referidos nas alíneas do número anterior devem ficar a constar de documento escrito e delas podem os interessados reclamar, mediante requerimento fundamentado, para o juiz do mencionado tribunal do trabalho, que decidirá definitivamente.
 
 4 - Nos casos previstos na alínea b) do n.º 2 e no n.º 3, se vier a ter lugar processo emergente de acidente de trabalho, é o processado apenso a este.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

@@ -9,3 +9,5 @@
 4 - No prazo de 30 dias após a realização dos actos é entregue um exemplar do boletim ao sinistrado e remetido ao tribunal, se for caso disso, bem como enviado o terceiro exemplar do boletim de exame à entidade responsável.
 
 5 - Tratando-se, porém, de sinistrados a cargo de empresas de seguros ou de alguma das entidades mencionadas no artigo 59.º, a remessa do boletim a juízo apenas será efectuada quando haja de se proceder a exame médico, quando o tribunal o requisite ou tenha de acompanhar a participação do acidente.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

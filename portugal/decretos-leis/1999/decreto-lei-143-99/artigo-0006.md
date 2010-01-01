@@ -19,3 +19,5 @@ d) Entre o local onde por determinação da entidade empregadora presta qualquer
 a) No local do pagamento da retribuição, enquanto o trabalhador aí permanecer para tal efeito;
 
 b) No local onde ao trabalhador deva ser prestada qualquer forma de assistência ou tratamento por virtude de anterior acidente e enquanto aí permanecer para esses fins.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

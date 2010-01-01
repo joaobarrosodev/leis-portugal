@@ -11,3 +11,5 @@ b) Devidas a sinistrados, independentemente do valor da pensão anual, por incap
 a) A pensão sobrante não pode ser inferior a seis vezes a remuneração mínima mensal garantida mais elevada;
 
 b) O capital de remição não pode ser superior ao que resultaria de uma pensão calculada com base numa incapacidade de 30%.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

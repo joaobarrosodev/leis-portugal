@@ -13,3 +13,5 @@
 6 - Surgindo dúvidas sobre a incapacidade referida nos números antecedentes, será esta fixada pelo tribunal.
 
 7 - As pensões por morte começam a vencer-se no dia seguinte ao do falecimento do sinistrado, inclusive as referentes aos nascituros, e são cumulativas com quaisquer outras.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
