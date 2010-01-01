@@ -36,4 +36,10 @@ q) Das questões cíveis relativas à greve;
 
 r) Das questões entre comissões de trabalhadores e as respectivas comissões coordenadoras, a empresa ou trabalhadores desta;
 
-s) Das demais questões que por lei lhes sejam atribuídas.
+s) Das questões relativas ao controlo da legalidade da constituição e dos estatutos de associações sindicais, associações de empregadores e comissões de trabalhadores;
+
+t) Das questões relativas ao controlo da legalidade da constituição, dos estatutos e da actividade das associações sindicais, associações de empregadores e comissões de trabalhadores;
+
+> Retificado pelo/a [Declaração de Rectificação n.º 86/2009 - Diário da República n.º 227/2009, Série I de 2009-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/86-2009-482598), produz efeitos a partir de 2010-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01

@@ -314,13 +314,15 @@
 
 [Artigo 124.º — Competência](artigo-0124.md)
 
-[Artigo 125.º — Competência do juiz](artigo-0125.md)
+[Artigo 125.º — Extensão da competência](artigo-0125.md)
 
 ##### Subsecção VIII — Juízos de execução
 
 [Artigo 126.º — Competência](artigo-0126.md)
 
 #### Secção VI — Juízos de competência especializada em matéria cível e criminal
+
+[Artigo 127.º — Níveis de especialização](artigo-0127.md)
 
 ##### Subsecção I — Juízos de competência especializada cível
 
@@ -491,6 +493,8 @@
 [Artigo 186.º — Norma revogatória](artigo-0186.md)
 
 [Artigo 187.º — Entrada em vigor](artigo-0187.md)
+
+[Assinatura](assinatura.md)
 
 [MAPA I — Distritos judiciais](mapa-i/anexo.md)
 

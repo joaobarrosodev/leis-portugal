@@ -1,29 +1,55 @@
 ###### Artigo 124.º — Competência
 
-1 - Compete aos juízos de execução das penas exercer jurisdição em matéria de execução de pena de prisão, de pena relativamente indeterminada e de medida de segurança de internamento de inimputáveis.
+1 - Após o trânsito em julgado da sentença que determinou a aplicação de pena ou medida privativa da liberdade, compete ao tribunal de execução das penas acompanhar e fiscalizar a respectiva execução e decidir da sua modificação, substituição e extinção, sem prejuízo do disposto no artigo 371.º-A do Código de Processo Penal.
 
-2 - Compete especialmente aos juízos de execução das penas:
+2 - Compete ainda ao tribunal de execução das penas acompanhar e fiscalizar a execução da prisão e do internamento preventivos, devendo as respectivas decisões ser comunicadas ao tribunal à ordem do qual o arguido cumpre a medida de coacção.
 
-a) Conceder a liberdade condicional e decidir sobre a sua revogação;
+3 - Sem prejuízo de outras disposições legais, compete aos tribunais de execução das penas, em razão da matéria:
 
-b) Decidir o internamento ou a suspensão da execução da pena de prisão de imputáveis portadores de anomalia psíquica sobrevinda durante a execução da pena de prisão, bem como a respectiva revisão;
+a) Homologar os planos individuais de readaptação, bem como os planos terapêuticos e de reabilitação de inimputável e de imputável portador de anomalia psíquica internado em estabelecimento destinado a inimputáveis, e as respectivas alterações;
 
-c) Decidir sobre a modificação da execução da pena de prisão relativamente aos condenados que padeçam de doença grave e irreversível em fase terminal;
+b) Conceder e revogar licenças de saída jurisdicionais;
 
-d) Rever, prorrogar e reexaminar a medida de segurança de internamento de inimputáveis;
+c) Conceder e revogar a liberdade condicional, a adaptação à liberdade condicional e a liberdade para prova;
 
-e) Conceder a liberdade para prova e decidir sobre a sua revogação;
+d) Determinar a execução da pena acessória de expulsão, declarando extinta a pena de prisão, e determinar a execução antecipada da pena acessória de expulsão;
 
-f) Homologar o plano individual de readaptação do condenado em pena relativamente indeterminada e respectivas modificações;
+e) Convocar o conselho técnico sempre que o entenda necessário ou quando a lei o preveja;
 
-g) Proferir o despacho de declaração de contumácia e o decretamento do arresto relativamente a condenado que dolosamente se tiver eximido parcialmente à execução de uma pena de prisão, de uma pena relativamente indeterminada ou de uma medida de segurança de internamento;
+f) Decidir processos de impugnação de decisões dos serviços prisionais;
 
-h) Declarar a extinção da execução da pena de prisão, da pena relativamente indeterminada ou da medida de segurança de internamento;
+g) Definir o destino a dar à correspondência retida;
 
-i) Decidir sobre a prestação de trabalho a favor da comunidade ou sobre a sua revogação no caso de execução sucessiva de medida de segurança e pena privativas da liberdade;
+h) Declarar perdidos e dar destino aos objectos ou valores apreendidos aos reclusos;
 
-j) Decidir sobre o cancelamento provisório no registo criminal de factos ou decisões neste inscritos;
+i) Decidir sobre a modificação da execução da pena de prisão relativamente a reclusos portadores de doença grave, evolutiva e irreversível ou de deficiência grave e permanente ou de idade avançada;
 
-l) Emitir parecer sobre a concessão e decidir sobre a revogação de indulto, bem como fazer a sua aplicação, e aplicar a amnistia e o perdão genérico sempre que os respectivos processos se encontrem na secretaria, ainda que transitoriamente;
+j) Ordenar o cumprimento da prisão em regime contínuo em caso de faltas de entrada no estabelecimento prisional não consideradas justificadas por parte do condenado em prisão por dias livres ou em regime de semidetenção;
 
-m) Informar o ofendido da fuga ou libertação do recluso, nos casos previstos no n.º 3 do artigo 480.º, no n.º 2 do artigo 482.º e no artigo 506.º do Código de Processo Penal.
+l) Rever e prorrogar a medida de segurança de internamento de inimputáveis;
+
+m) Decidir sobre a prestação de trabalho a favor da comunidade e sobre a sua revogação, nos casos de execução sucessiva de medida de segurança e de pena privativas da liberdade;
+
+n) Determinar o internamento ou a suspensão da execução da pena de prisão em virtude de anomalia psíquica sobrevinda ao agente durante a execução da pena de prisão e proceder à sua revisão;
+
+o) Determinar o cumprimento do resto da pena ou a continuação do internamento pelo mesmo tempo, no caso de revogação da prestação de trabalho a favor da comunidade ou da liberdade condicional de indivíduo sujeito a execução sucessiva de medida de segurança e de pena privativas da liberdade;
+
+p) Declarar a caducidade das alterações ao regime normal de execução da pena, em caso de simulação de anomalia psíquica;
+
+q) Declarar cumprida a pena de prisão efectiva que concretamente caberia ao crime cometido por condenado em pena relativamente indeterminada, tendo sido recusada ou revogada a liberdade condicional;
+
+r) Declarar extinta a pena de prisão efectiva, a pena relativamente indeterminada e a medida de segurança de internamento;
+
+s) Emitir mandados de detenção, de captura e de libertação;
+
+t) Informar o ofendido da libertação ou da evasão do recluso, nos casos previstos nos artigos 23.º e 97.º do Código da Execução das Penas e Medidas Privativas da Liberdade;
+
+u) Instruir o processo de concessão e revogação do indulto e proceder à respectiva aplicação;
+
+v) Proferir a declaração de contumácia e decretar o arresto de bens, quanto a condenado que dolosamente se tiver eximido, total ou parcialmente, à execução de pena de prisão ou de medida de internamento;
+
+x) Decidir sobre o cancelamento provisório de factos ou decisões inscritos no registo criminal;
+
+z) Julgar o recurso sobre a legalidade da transcrição nos certificados do registo criminal.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10

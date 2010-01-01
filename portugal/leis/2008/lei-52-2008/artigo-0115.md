@@ -14,17 +14,19 @@ e) Fixar os alimentos devidos a menores e aos filhos maiores ou emancipados a qu
 
 f) Ordenar a confiança judicial de menores;
 
-g) Autorizar o representante legal dos menores a praticar certos actos, confirmar os que tenham sido praticados sem autorização e providenciar acerca da aceitação de liberalidades;
+g) Constituir a relação de apadrinhamento civil e decretar a sua revogação;
 
-h) Decidir acerca da caução que os pais devam prestar a favor dos filhos menores;
+h) Autorizar o representante legal dos menores a praticar certos actos, confirmar os que tenham sido praticados sem autorização e providenciar acerca da aceitação de liberalidades;
 
-i) Decretar a inibição, total ou parcial, e estabelecer limitações ao exercício do poder paternal, previstas no artigo 1920.º do Código Civil;
+i) Decidir acerca da caução que os pais devam prestar a favor dos filhos menores;
 
-j) Proceder à averiguação oficiosa de maternidade, de paternidade ou para impugnação da paternidade presumida;
+j) Decretar a inibição, total ou parcial, e estabelecer limitações ao exercício do poder paternal, previstas no artigo 1920.º do Código Civil;
 
-l) Preparar e julgar as acções de investigação e impugnação da maternidade e paternidade;
+l) Proceder à averiguação oficiosa de maternidade, de paternidade ou para impugnação da paternidade presumida;
 
-m) Decidir, em caso de desacordo dos pais, sobre o nome e apelidos do menor.
+m) Preparar e julgar as acções de investigação e impugnação da maternidade e paternidade;
+
+n) Decidir, em caso de desacordo dos pais, sobre o nome e apelidos do menor.
 
 2 - Compete ainda aos juízos de família e menores:
 
@@ -43,3 +45,5 @@ f) Conhecer de quaisquer outros incidentes nos processos referidos no número an
 3 - Nos casos em que a lei reserve a competência referida nos números anteriores a outras entidades, a competência dos juízos de família e menores respeita à reapreciação das decisões dessas entidades.
 
 > Nota: [Artigo 33.º, Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737) A alteração ao presente artigo entra em vigor no dia seguinte à publicação do decreto-lei regulamentador da habilitação dos padrinhos, prevista no artigo 12.º do presente diploma.
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 103/2009 - Diário da República n.º 177/2009, Série I de 2009-09-11](https://diariodarepublica.pt/dr/detalhe/lei/103-2009-489737)
