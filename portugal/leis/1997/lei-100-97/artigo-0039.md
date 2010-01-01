@@ -13,3 +13,5 @@
 6 - As responsabilidades referidas nos números anteriores, no que respeita às doenças profissionais, serão assumidas pelo Centro Nacional de Protecção contra os Riscos Profissionais.
 
 > Nota: [Artigo 97.º, Decreto-Lei n.º 248/99 - Diário da República n.º 152/1999, Série I-A de 1999-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/248-1999-372671) No período máximo de seis meses após a criação do fundo autónomo, previsto no presente artigo, cessam as responsabilidades do Fundo de Garantia e Actualização de Pensões constantes da base XLV da Lei n.º 2127, de 3 de Agosto de 1965.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

@@ -23,3 +23,5 @@ f) Fora do local ou do tempo de trabalho, quando verificado na execução de ser
 5 - Se a lesão corporal, perturbação ou doença for reconhecida a seguir a um acidente presume-se consequência deste.
 
 6 - Se a lesão corporal, perturbação ou doença não for reconhecida a seguir a um acidente, compete ao sinistrado ou aos beneficiários legais provar que foi consequência dele.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

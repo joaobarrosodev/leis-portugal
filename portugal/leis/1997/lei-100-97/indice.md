@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 1.º — Objecto da lei](artigo-0001.md)
 
 [Artigo 2.º — Âmbito da lei](artigo-0002.md)
@@ -15,6 +17,8 @@
 [Artigo 5.º — Trabalhadores no estrangeiro](artigo-0005.md)
 
 ### Capítulo II — Acidentes de trabalho
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 6.º — Conceito de acidente de trabalho](artigo-0006.md)
 
@@ -60,6 +64,8 @@
 
 ### Capítulo III — Doenças profissionais
 
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
+
 [Artigo 27.º — Lista das doenças profissionais](artigo-0027.md)
 
 [Artigo 28.º — Reparação das doenças profissionais](artigo-0028.md)
@@ -67,6 +73,8 @@
 [Artigo 29.º — Avaliação, graduação e reparação das doenças profissionais](artigo-0029.md)
 
 ### Capítulo IV — Disposições complementares
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
 
 [Artigo 30.º — Ocupação e despedimento durante a incapacidade temporária](artigo-0030.md)
 
@@ -93,3 +101,5 @@
 [Artigo 41.º — Produção de efeitos](artigo-0041.md)
 
 [Artigo 42.º — Disposição revogatória](artigo-0042.md)
+
+[Assinatura](assinatura.md)

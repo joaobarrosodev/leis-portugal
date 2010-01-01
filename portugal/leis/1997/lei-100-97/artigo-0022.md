@@ -9,3 +9,5 @@ b) Por inteiro ao cônjuge ou pessoa em união de facto, ou aos filhos previstos
 2 - Se o sinistrado não deixar beneficiários referidos no número anterior, não será devido subsídio por morte.
 
 3 - A reparação por despesas de funeral é igual a quatro vezes a remuneração mínima mensal garantida mais elevada, aumentada para o dobro, se houver trasladação.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

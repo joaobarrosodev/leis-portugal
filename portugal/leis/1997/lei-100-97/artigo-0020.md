@@ -19,3 +19,5 @@ d) Aos ascendentes e quaisquer parentes sucessíveis à data do acidente até pe
 5 - São equiparados aos filhos para efeito do disposto na alínea c) do n.º 1 os enteados do sinistrado, desde que este estivesse obrigado à prestação de alimentos, nos termos da alínea f) do n.º 1 do artigo 2009.º do Código Civil.
 
 6 - Se não houver beneficiários com direito a pensão reverte para o fundo a que se refere o artigo 39.º uma importância igual ao triplo da retribuição anual, salvo se tiver havido remição.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

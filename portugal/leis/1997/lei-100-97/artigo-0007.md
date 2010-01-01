@@ -13,3 +13,5 @@ d) Que provier de caso de força maior.
 2 - Só se considera caso de força maior o que, sendo devido a forças inevitáveis da natureza, independentes de intervenção humana, não constitua risco criado pelas condições de trabalho nem se produza ao executar serviço expressamente ordenado pela entidade empregadora em condições de perigo evidente.
 
 3 - A verificação das circunstâncias previstas neste artigo não dispensa as entidades empregadoras da prestação dos primeiros socorros aos trabalhadores e do seu transporte ao local onde possam ser clinicamente socorridos.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

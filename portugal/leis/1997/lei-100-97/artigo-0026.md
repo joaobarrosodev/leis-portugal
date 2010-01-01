@@ -19,3 +19,5 @@
 9 - O disposto no n.º 5 deste artigo é aplicável ao trabalho não regular e aos trabalhadores a tempo parcial vinculados a mais de uma entidade empregadora.
 
 10 - A ausência ao trabalho para efectuar quaisquer exames com o fim de caracterizar o acidente ou a doença, ou para o seu tratamento, ou ainda para a aquisição, substituição ou arranjo de próteses, não determina perda de retribuição.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

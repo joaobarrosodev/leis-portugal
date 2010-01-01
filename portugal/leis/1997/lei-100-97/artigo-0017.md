@@ -21,3 +21,5 @@ f) Na incapacidade temporária parcial: indemnização diária igual a 70% da re
 4 - As indemnizações por incapacidade temporária começam a vencer-se no dia seguinte ao do acidente e as pensões por incapacidade permanente no dia seguinte ao da alta.
 
 5 - Será estabelecida uma pensão provisória por incapacidade permanente entre o dia seguinte ao da alta e o momento de fixação da pensão definitiva, nos termos a regulamentar.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01

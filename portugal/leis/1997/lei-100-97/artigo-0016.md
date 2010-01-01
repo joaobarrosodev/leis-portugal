@@ -9,3 +9,5 @@ a) Após a atribuição ao sinistrado de nova baixa;
 b) Entre a data da alta e a da nova baixa seguinte, se esta última vier a ser dada no prazo de oito dias.
 
 3 - Para efeitos do disposto no número anterior, será considerado o valor da retribuição à data do acidente actualizado pelo aumento percentual da remuneração mínima mensal garantida mais elevada.
+
+> Revogado pelo/a Artigo 186.º do/a [Lei n.º 98/2009 - Diário da República n.º 172/2009, Série I de 2009-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2009-489505), em vigor a partir de 2010-01-01
