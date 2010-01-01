@@ -1,5 +1,5 @@
 ###### Artigo 29.º — Superintendente-chefe
 
-1 - O recrutamento para o posto de superintendente-chefe é feito, mediante concurso de avaliação curricular, de acordo com as vagas existentes, de entre superintendentes com um mínimo de três anos de efectividade de serviço no posto.
+(Revogado.)
 
-2 - Para o efeito do disposto no número anterior, a responsabilidade pelas operações de selecção competirá a uma comissão de avaliação, designada por despacho do director nacional, constituída por oficiais com o posto de superintendente-chefe.
+> Alterado pelo/a [Decreto-Lei n.º 228/2003](https://diariodarepublica.pt/dr/detalhe/decreto-lei/228-2003-493702), publicado em 2003-09-27.
