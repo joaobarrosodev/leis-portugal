@@ -58,4 +58,6 @@ Transferências para entidades externas, além das que constam do capítulo 50
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 118/2009 - Diário da República n.º 251/2009, Série I de 2009-12-30](https://diariodarepublica.pt/dr/detalhe/lei/118-2009-482134), em vigor a partir de 2010-01-04
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-03-11
