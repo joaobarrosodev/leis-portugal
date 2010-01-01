@@ -108,7 +108,7 @@
 
 [Artigo 29.º — Entrega da declaração periódica no regime de derrogação](anexo/artigo-0029.md)
 
-[Artigo 30.º — Anexo recapitulativo](anexo/artigo-0030.md)
+[Artigo 30.º — Declaração recapitulativa](anexo/artigo-0030.md)
 
 [Artigo 31.º — Obrigações de registo contabilístico](anexo/artigo-0031.md)
 
