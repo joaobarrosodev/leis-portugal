@@ -1,0 +1,5 @@
+### 1. Âmbito de aplicação
+
+1.1. O presente anexo é aplicável aos navios da União de comprimento de fora a fora igual ou superior a 10 metros, que tenham a bordo ou coloquem qualquer arte definida no ponto 3 e estejam presentes na divisão VIIe. Para efeitos do presente anexo, qualquer referência ao período de gestão de 2010 diz respeito ao período compreendido entre 1 de Fevereiro de 2010 e 31 de Janeiro de 2011.
+
+1.2. Os navios que pesquem com redes fixas de malhagem igual ou superior a 120 mm e tenham, de acordo com o diário de pesca, um registo, em 2004, de menos de 300 kg de linguado, em peso vivo, estão isentos do disposto no presente anexo, desde que: a) Esses navios capturem menos de 300 kg de linguado, em peso vivo, no período de gestão de 2010; b) Esses navios não transbordem nenhum pescado para outro navio no mar; e c) Cada Estado-Membro em questão comunique à Comissão, até 31 de Julho de 2010 e 31 de Janeiro de 2011, os registos de captura de linguado desses navios em 2004 e as suas capturas de linguado em 2010. Se não for preenchida uma destas condições, os navios em causa deixam imediatamente de estar isentos do disposto no presente anexo.

@@ -1,0 +1,7 @@
+### 5. Repartição do esforço de pesca
+
+5.1. Se o considerarem necessário para reforçar a aplicação sustentável do presente regime de gestão do esforço de pesca, os Estados-Membros proíbem, em qualquer das zonas geográficas a que se refere o presente anexo, a pesca com qualquer arte regulamentada por qualquer navio que arvore o seu pavilhão e não possua registo dessa actividade de pesca, salvo se assegurarem que um ou mais navios de pesca com uma capacidade global equivalente, medida em quilowatts, sejam impedidos de pescar na zona regulamentada.
+
+5.2. Os Estados-Membros podem estabelecer períodos de gestão para fins da repartição do conjunto ou de uma parte do esforço máximo autorizado pelos navios ou grupos de navios. Nesse caso, o número de dias ou horas em que um navio pode estar presente na zona durante um período de gestão é estabelecido pelo Estado-Membro em questão. Nesses períodos de gestão, o Estado-Membro pode reatribuir o esforço por navios ou grupos de navios.
+
+5.3. Nos casos em que autorizem navios a estar presentes numa zona numa base horária, os Estados-Membros continuam a medir a utilização dos dias em conformidade com as condições a que se refere o ponto 4. A pedido da Comissão, os Estados-Membros fornecem provas das medidas de precaução adoptadas para evitar uma utilização excessiva de esforço na zona devido ao facto de o termo da presença de um navio na zona não coincidir com o termo de um período de 24 horas.

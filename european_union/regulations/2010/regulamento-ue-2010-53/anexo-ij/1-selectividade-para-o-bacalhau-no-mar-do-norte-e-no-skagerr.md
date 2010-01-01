@@ -1,0 +1,15 @@
+### 1. Selectividade para o bacalhau no Mar do Norte e no Skagerrak
+
+1.1. Os Estados-Membros tomam medidas para repartir ao longo do ano de 2010 a utilização das quotas de bacalhau pelos navios que arvoram o seu pavilhão, operam no Mar do Norte e no Skagerrak e usam redes de arrasto pelo fundo, redes de cerco dinamarquesas e artes rebocadas similares, excepto redes de arrasto de vara, assim como para limitar as devoluções de bacalhau por esses navios, nas condições previstas nos pontos 1.2 a 1.6.
+
+1.2. Os Estados-Membros adaptam o uso das artes de pesca mencionadas no ponto 1.1 à utilização da sua quota de bacalhau. Para o efeito, estabelecem metas de utilização das suas quotas de bacalhau para o final de cada trimestre de 2010 e comunicam-nas à Comissão até 1 de Fevereiro de 2010.
+
+1.3. Se, no final de qualquer dos três primeiros trimestres de 2010, a utilização da quota de bacalhau ultrapassar em mais de 10 % a meta fixada, o Estado-Membro em causa instaura medidas destinadas a garantir que os seus navios referidos no ponto 1.1 introduzam alterações técnicas nas artes de pesca utilizadas que permitam reduzir as capturas acessórias de bacalhau em grau suficiente para cumprir a meta de utilização da quota no final do trimestre seguinte.
+
+1.4. No prazo de um mês a contar do final do trimestre em que a meta tenha sido ultrapassada, os Estados-Membros informam a Comissão das medidas a que se refere o ponto 1.3, indicando as alterações técnicas que devem ser introduzidas nas artes de pesca e os navios afectados e apresentando elementos de prova relativos ao efeito provável nas taxas de captura de bacalhau.
+
+1.5. Quando a quota de bacalhau de um Estado-Membro tenha sido utilizada até 90 % em qualquer altura antes de 15 de Outubro de 2010, todos os navios desse Estado-Membro referidos no ponto 1.1 que usem artes de pesca com uma malhagem igual ou superior a 80 mm, com excepção dos navios que usem redes de cerco dinamarquesas, ficam obrigados a usar no resto do ano a arte de pesca descrita no apêndice 4 do anexo III do Regulamento (CE) n.º 43/2009 ou qualquer outra arte cujos atributos técnicos resultem em taxas de captura de bacalhau semelhantes, como confirmado pelo CCTEP, ou, no caso dos navios que pesquem lagostim, a grelha separadora descrita no apêndice 3 desse anexo ou qualquer outra arte que ofereça demonstradamente possibilidades de fuga equivalentes.
+
+1.6. Não obstante o ponto 1.5, os Estados-Membros podem também aplicar as medidas a que se refere esse ponto a determinados navios ou grupos de navios que, em qualquer altura antes de 15 de Novembro de 2010, tenham utilizado 90 % da parte da quota nacional de bacalhau que lhes havia sido disponibilizada nos termos do método nacional de atribuição de possibilidades de pesca.
+
+1.7. Não obstante os pontos 1.3 e 1.5, os Estados-Membros podem também aplicar as medidas a que se referem esses pontos a determinados navios ou grupos de navios aos quais tenha sido disponibilizada uma parte da quota nacional de bacalhau, nos termos do método nacional de atribuição de possibilidades de pesca.

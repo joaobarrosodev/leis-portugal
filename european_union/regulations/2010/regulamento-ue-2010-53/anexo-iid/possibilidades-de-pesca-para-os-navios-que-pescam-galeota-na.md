@@ -1,0 +1,17 @@
+### POSSIBILIDADES DE PESCA PARA OS NAVIOS QUE PESCAM GALEOTA NAS ZONAS CIEM IIA, IIIA, IV
+
+1. As condições estabelecidas no presente anexo são aplicáveis aos navios da UE que pescam nas águas da UE das zonas CIEM IIa, IIIa, IV com redes de arrasto pelo fundo, redes envolventes-arrastantes ou artes rebocadas similares de malhagem inferior a 16 mm.
+
+2. As condições estabelecidas no presente anexo são aplicáveis aos navios de países terceiros autorizados a pescar galeota nas águas da UE da subzona CIEM IV, salvo disposição em contrário ou como consequência de consultas entre a União e a Noruega nos termos da Acta Aprovada das Conclusões das Consultas entre a União Europeia e a Noruega.
+
+3. Para efeitos do presente anexo, a definição de um dia de presença no porto é a seguinte: a) O período de 24 horas entre as 00h00 de um dia civil e as 24h00 do mesmo dia civil ou qualquer parte desse período; ou b) Qualquer período contínuo de 24 horas, registado no diário de pesca, entre a data e hora de saída do porto e a data e hora de chegada ou qualquer parte desse período.
+
+4. Cada Estado-Membro em causa deve manter uma base de dados que contenha, no respeitante às águas da UE das zonas CIEM IIa, IIIa e IV e a cada navio que arvora o seu pavilhão ou está registado na União e tenha pescado com redes de arrasto pelo fundo, redes envolventes-arrastantes ou artes rebocadas similares de malhagem inferior a 16 mm, as seguintes informações: a) O nome e o número de registo interno do navio; b) A potência do motor do navio em quilowatts, calculada em conformidade com o artigo 5.º do Regulamento (CEE) n.º 2930/86; c) O número de dias de presença na zona em que foi exercida a pesca com redes de arrasto pelo fundo, redes envolventes-arrastantes ou artes rebocadas similares de malhagem inferior a 16 mm; d) Os quilowatts-dias, como produto do número de dias de presença na zona pela potência do motor, expressa em quilowatts.
+
+5. A pesca exploratória relacionada com a abundância da galeota não deve começar antes de 1 de Abril de 2010 nem terminar depois de 6 de Maio de 2010. O limite global de esforço de pesca autorizado na pescaria exploratória relacionada com a abundância de galeota em 2010 é determinado com base no esforço de pesca total exercido pelos navios da UE em 2007, estabelecido em conformidade com o ponto 4, e repartido pelos Estados-Membros em conformidade com as repartições das quotas para este TAC.
+
+6. O TAC e as quotas para a galeota nas águas da UE das zonas CIEM IIa, IIIa e IV, fixados no anexo I, serão revistos pela Comissão o mais rapidamente possível com base no parecer do CIEM e do CCTEP sobre a abundância da classe anual de 2009 de galeota do mar do Norte, atendendo aos seguintes princípios, assim como a outros elementos dos pareceres científicos: O TAC para as águas da UE das zonas CIEM IIa e IV é estabelecido de acordo com a seguinte fórmula: TAC 2010 = – 333 + R1,2010*3,692 em que R1,2010 corresponde à dimensão da população de galeota de 1 ano em milhares de milhões em 1 de Janeiro de 2010 e o TAC é expresso em milhares de toneladas.
+
+7. Se o TAC calculado em conformidade com o ponto 6 exceder 400 000 toneladas, o TAC será fixado em 400 000 toneladas.
+
+8. É proibida a pesca comercial com redes de arrasto pelo fundo, redes envolventes-arrastantes ou artes rebocadas similares de malhagem inferior a 16 mm de 1 de Agosto de 2010 a 31 de Dezembro de 2010.
