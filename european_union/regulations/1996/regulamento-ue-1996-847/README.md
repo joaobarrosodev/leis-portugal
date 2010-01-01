@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-05-09 | Regulamento (CE) nº 847/96 do Conselho, de 6 de Maio de 1996 |
+| 2010-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
