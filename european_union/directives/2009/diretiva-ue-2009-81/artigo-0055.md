@@ -1,4 +1,4 @@
-###### Artigo 55.o — Âmbito de aplicação e acesso aos procedimentos de recurso
+###### Artigo 55.º — Âmbito de aplicação e acesso aos procedimentos de recurso
 
 1. Os procedimentos de recurso previstos no presente título são aplicáveis aos contratos a que se refere o artigo 2.º, sendo objecto das excepções previstas nos artigos 12.º e 13.º.
 
@@ -12,6 +12,6 @@
 
 6. Os Estados-Membros podem exigir que o interessado solicite previamente à autoridade/entidade adjudicante a alteração da sua decisão. Nesse caso, os Estados-Membros devem assegurar que a apresentação de tal pedido implique a suspensão imediata da possibilidade de celebrar o contrato.
 
-Os Estados-Membros decidem quais os meios de comunicação apropriados, designadamente a telecópia ou os meios electrónicos, que devem ser usados para apresentar o pedido a que se refere o primeiro parágrafo.
+6. Os Estados-Membros decidem quais os meios de comunicação apropriados, designadamente a telecópia ou os meios electrónicos, que devem ser usados para apresentar o pedido a que se refere o primeiro parágrafo.
 
-A suspensão referida no primeiro parágrafo não cessa antes do termo de um prazo mínimo de 10 dias consecutivos, a contar do dia seguinte à data em que a autoridade/entidade adjudicante tenha enviado uma resposta, em caso de utilização de telecópia ou de meios electrónicos, ou, em caso de utilização de outros meios de comunicação, alternativamente, um prazo mínimo de 15 dias consecutivos, a contar do dia seguinte à data em que a autoridade/entidade adjudicante tenha enviado uma resposta, ou de 10 dias consecutivos a contar do dia seguinte à data de recepção da resposta.
+6. A suspensão referida no primeiro parágrafo não cessa antes do termo de um prazo mínimo de 10 dias consecutivos, a contar do dia seguinte à data em que a autoridade/entidade adjudicante tenha enviado uma resposta, em caso de utilização de telecópia ou de meios electrónicos, ou, em caso de utilização de outros meios de comunicação, alternativamente, um prazo mínimo de 15 dias consecutivos, a contar do dia seguinte à data em que a autoridade/entidade adjudicante tenha enviado uma resposta, ou de 10 dias consecutivos a contar do dia seguinte à data de recepção da resposta.

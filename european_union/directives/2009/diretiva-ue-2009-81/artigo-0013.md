@@ -1,4 +1,4 @@
-###### Artigo 13.o — Exclusões específicas
+###### Artigo 13.º — Exclusões específicas
 
 A presente directiva não é aplicável aos seguintes casos:
 
@@ -12,7 +12,7 @@ d) Aos contratos celebrados num país terceiro, inclusive para efeitos de aquisi
 
 e) Aos contratos de serviços destinados à aquisição ou à locação, sejam quais forem as respectivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou que sejam relativos a direitos sobre esses bens;
 
-f) Aos contratos adjudicados por um governo a outro governo relativos a: i) Fornecimento de equipamento militar ou de equipamento sensível; ou ii) Obras e serviços directamente ligados a esse equipamento; ou iii) Obras e serviços especificamente para fins militares, ou obras e serviços sensíveis.
+f) Aos contratos adjudicados por um governo a outro governo relativos a:
 
 i) Fornecimento de equipamento militar ou de equipamento sensível; ou
 

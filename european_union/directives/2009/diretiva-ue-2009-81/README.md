@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-08-20 | Directiva 2009/81/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
+| 2010-01-01 | Regulamento (CE) n. o 1177/2009 |
