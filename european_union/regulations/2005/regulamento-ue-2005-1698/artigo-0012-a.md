@@ -1,5 +1,5 @@
 ###### Artigo 12.º-A — Revisão
 
-1. Os Estados-Membros que recebam a partir de 2010 os fundos suplementares resultantes da aplicação da modulação obrigatória prevista no n.º 4 do artigo 9.º e no n.º 4 do artigo 10.º do Regulamento (CE) n.º 73/2009 do Conselho, de 19 de Janeiro de 2009, que estabelece regras comuns para os regimes de apoio directo aos agricultores no âmbito da política agrícola comum e institui determinados regimes de apoio aos agricultores ([^16^](http://publications.europa.eu/resource/cellar/71fdd7b4-ad80-43b1-9ba2-0408e68d6483.0017.03/DOC_1#E0016)), juntamente com, a partir de 2011, os montantes gerados no âmbito do artigo 136.º desse mesmo regulamento, procedem à revisão do respectivo plano estratégico nacional, nos termos do n.º 1 do artigo 12.º do presente regulamento, na sequência da revisão das orientações estratégicas comunitárias a que se refere o artigo 10.º do presente regulamento.
+1. Os Estados-Membros revêem os seus planos estratégicos nacionais, nos termos do n.º 1 do artigo 12.º, na sequência da revisão das orientações estratégicas comunitárias a que se refere o artigo 10.º
 
-2. O plano estratégico nacional revisto a que se refere o n.º 1 é enviado à Comissão até 30 de Junho de 2009.
+2. O plano estratégico nacional revisto a que se refere o n.º 1 é enviado à Comissão até 15 de Julho de 2009.

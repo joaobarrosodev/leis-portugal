@@ -12,7 +12,7 @@ Elegibilidade das despesas
 
 3. Os custos a seguir indicados não são elegíveis para contribuição do FEADER:
 
-a) IVA, com excepção do IVA não recuperável sempre que este seja verdadeira e definitivamente suportado por beneficiários que não sejam os sujeitos não passivos a que se refere o primeiro parágrafo do n.º 5 do artigo 4.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^27^](http://publications.europa.eu/resource/cellar/71fdd7b4-ad80-43b1-9ba2-0408e68d6483.0017.03/DOC_1#E0027));
+a) IVA, com excepção do IVA não recuperável sempre que este seja verdadeira e definitivamente suportado por beneficiários que não sejam os sujeitos não passivos a que se refere o primeiro parágrafo do n.º 5 do artigo 4.º da Sexta Directiva 77/388/CEE do Conselho, de 17 de Maio de 1977, relativa à harmonização das legislações respeitantes aos impostos sobre o volume de negócios — sistema comum do imposto sobre o valor acrescentado: matéria colectável uniforme ([^29^](http://publications.europa.eu/resource/cellar/f9730b05-26cc-482a-8c3b-9e418884962f.0018.03/DOC_1#E0029));
 
 b) Juros da dívida, sem prejuízo do n.º 5;
 

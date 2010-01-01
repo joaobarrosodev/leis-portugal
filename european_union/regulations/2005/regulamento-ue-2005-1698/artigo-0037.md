@@ -2,7 +2,7 @@
 
 Pagamentos para compensação de desvantagens naturais em zonas de montanha e pagamentos para compensação de desvantagens noutras zonas
 
-1. Os pagamentos previstos nas subalíneas i) e ii) da alínea a) do artigo 36.º são concedidos anualmente por hectare de superfície agrícola utilizada (a seguir designada «SAU»), na acepção da Decisão 2000/115/CE da Comissão, de 24 de Novembro de 1999, relativa às definições das características, à lista dos produtos agrícolas, às excepções às definições e às regiões e circunscrições, tendo em vista os inquéritos sobre a estrutura das explorações agrícolas ([^19^](http://publications.europa.eu/resource/cellar/71fdd7b4-ad80-43b1-9ba2-0408e68d6483.0017.03/DOC_1#E0019)).
+1. Os pagamentos previstos nas subalíneas i) e ii) da alínea a) do artigo 36.º são concedidos anualmente por hectare de superfície agrícola utilizada (a seguir designada «SAU»), na acepção da Decisão 2000/115/CE da Comissão, de 24 de Novembro de 1999, relativa às definições das características, à lista dos produtos agrícolas, às excepções às definições e às regiões e circunscrições, tendo em vista os inquéritos sobre a estrutura das explorações agrícolas ([^19^](http://publications.europa.eu/resource/cellar/f9730b05-26cc-482a-8c3b-9e418884962f.0018.03/DOC_1#E0019)).
 
 1. Os pagamentos destinam-se a compensar os custos adicionais e a perda de rendimentos dos agricultores resultantes das desvantagens para a produção agrícola na zona em questão.
 

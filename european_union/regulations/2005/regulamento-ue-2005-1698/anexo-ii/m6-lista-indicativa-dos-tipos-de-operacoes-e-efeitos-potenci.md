@@ -1,4 +1,4 @@
-### Lista indicativa dos tipos de operações e efeitos potenciais relacionados com as prioridades a que se refere o artigo 16.º-A
+### [►M6](http://publications.europa.eu/resource/celex/309R0473) Lista indicativa dos tipos de operações e efeitos potenciais relacionados com as prioridades referidas nas alíneas a) a f) do n.º 1 do artigo 16.º-A.◄
 
 | Prioridade: Atenuação e adaptação às alterações climáticas |  |  |
 | --- | --- | --- |
@@ -47,5 +47,3 @@
 | Operações inovadoras para apoiar o desenvolvimento das energias renováveis | Artigo 29.º: cooperação com vista ao desenvolvimento de novos produtos, processos e tecnologias | Substituição dos combustíveis fósseis e redução dos gases com efeito de estufa |
 | Operações inovadoras para melhorar a gestão da água | Artigo 29.º: cooperação com vista ao desenvolvimento de novos produtos, processos e tecnologias | Melhoria da capacidade de utilização eficiente da água e da qualidade da água |
 | Operações inovadoras para apoiar a conservação da biodiversidade | Artigo 29.º: cooperação com vista ao desenvolvimento de novos produtos, processos e tecnologias | Travagem da perda de biodiversidade |
-
----
