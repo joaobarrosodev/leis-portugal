@@ -12,6 +12,6 @@ d) Um calendário de aplicação das medidas e um quadro financeiro global indic
 
 e) Uma justificação da compatibilidade e coerência das diversas medidas dos programas, bem como a definição dos critérios e indicadores quantitativos utilizados para o seguimento e a avaliação;
 
-f) As disposições adoptadas para assegurar uma execução eficaz e adequada dos programas, nomeadamente em matéria de publicidade, seguimento e avaliação, bem como a definição dos indicadores quantitativos utilizados para a avaliação e as disposições respeitantes a controlos e sanções;
+f) As disposições adoptadas para assegurar uma execução eficaz e adequada dos programas, nomeadamente em matéria de publicidade, seguimento e avaliação, bem como a definição dos indicadores quantitativos utilizados para a avaliação;
 
 g) A designação das autoridades competentes e dos organismos responsáveis pela execução do programa e a designação, aos níveis apropriados, das autoridades ou organismos associados e dos parceiros socioeconómicos, bem como os resultados das consultas efectuadas.

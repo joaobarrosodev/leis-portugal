@@ -1,6 +1,6 @@
 ###### Artigo 24.º-A
 
-1. Até 15 de Março de 2007, os Estados-Membros apresentam à Comissão os projectos de alterações dos seus programas globais, destinadas a repercutir as modificações introduzidas pelo Regulamento (CE) n.º 2013/2006 ([^31^](http://publications.europa.eu/resource/cellar/f48cc00e-70a9-4899-aec3-8b7ada69bba1.0017.03/DOC_1#E0031)).
+1. Até 15 de Março de 2007, os Estados-Membros apresentam à Comissão os projectos de alterações dos seus programas globais, destinadas a repercutir as modificações introduzidas pelo Regulamento (CE) n.º 2013/2006 ([^28^](http://publications.europa.eu/resource/cellar/fc9f236e-cbdc-4334-b218-364a50f450a9.0018.03/DOC_1#E0028)).
 
 2. A Comissão avalia as referidas alterações e decide sobre a sua aprovação o mais tardar no prazo de quatro meses a contar da respectiva apresentação, nos termos do n.º 2 do artigo 26.º
 

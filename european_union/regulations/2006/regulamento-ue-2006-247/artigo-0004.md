@@ -18,16 +18,19 @@ d) E sejam expedidos da Madeira para as ilhas Canárias ou vice-versa.
 
 Não será concedida qualquer restituição aquando da exportação desses produtos.
 
-3. Em derrogação da alínea a) do n.º 2, podem se expedidas dos Açores para o resto da Comunidade as seguintes quantidades máximas de açúcar (do código NC 1701) durante os seguinte anos:
+3. Em derrogação da alínea a) do n.º 2, podem ser expedidas anualmente dos Açores para o resto da União as seguintes quantidades máximas de açúcar (do código NC 1701) por um período de cinco anos:
 
-| em 2006 | : | 3 000 toneladas, |
+| em 2011 | : | 3 000 toneladas, |
 | --- | --- | --- |
 
-| em 2007 | : | 2 285 toneladas, |
+| em 2012 | : | 2 500 toneladas, |
 | --- | --- | --- |
 
-| em 2008 | : | 1 570 toneladas, |
+| em 2013 | : | 2 000 toneladas, |
 | --- | --- | --- |
 
-| em 2009 | : | 855 toneladas. |
+| em 2014 | : | 1 500 toneladas, |
+| --- | --- | --- |
+
+| em 2015 | : | 1 000 toneladas. |
 | --- | --- | --- |
