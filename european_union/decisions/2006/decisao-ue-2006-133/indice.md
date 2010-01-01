@@ -20,10 +20,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1c2162c2-36e9-4c66-bf20-45a13ce521df.0018.03/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/77/CE da Comissão (JO L 296 de 12.11.2005, p. 17).
+> ([^1^](http://publications.europa.eu/resource/cellar/09453e2e-059b-443c-9d8d-4d58cbbdda3b.0018.03/DOC_1#src.E0001)) JO L 169 de 10.7.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2005/77/CE da Comissão (JO L 296 de 12.11.2005, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1c2162c2-36e9-4c66-bf20-45a13ce521df.0018.03/DOC_1#src.E0002)) JO L 21 de 26.1.2000, p. 36.
+> ([^2^](http://publications.europa.eu/resource/cellar/09453e2e-059b-443c-9d8d-4d58cbbdda3b.0018.03/DOC_1#src.E0002)) JO L 21 de 26.1.2000, p. 36.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/1c2162c2-36e9-4c66-bf20-45a13ce521df.0018.03/DOC_1#src.E0003)) JO L 81 de 21.3.2001, p. 34. Decisão com a última redacção que lhe foi dada pela Decisão 2003/127/CE (JO L 50 de 25.3.2003, p. 27).
+> ([^3^](http://publications.europa.eu/resource/cellar/09453e2e-059b-443c-9d8d-4d58cbbdda3b.0018.03/DOC_1#src.E0003)) JO L 81 de 21.3.2001, p. 34. Decisão com a última redacção que lhe foi dada pela Decisão 2003/127/CE (JO L 50 de 25.3.2003, p. 27).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/1c2162c2-36e9-4c66-bf20-45a13ce521df.0018.03/DOC_1#src.E0004)) JO L 4 de 8.1.1993, p. 22.
+> ([^4^](http://publications.europa.eu/resource/cellar/09453e2e-059b-443c-9d8d-4d58cbbdda3b.0018.03/DOC_1#src.E0004)) JO L 4 de 8.1.1993, p. 22.

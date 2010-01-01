@@ -4,7 +4,7 @@
 
 1. Sem prejuízo das disposições referidas no ponto 2, em caso de transporte de zonas demarcadas para zonas que não sejam zonas demarcadas em Estados-Membros ou para países terceiros, bem como em caso de transporte a partir da parte das zonas demarcadas nas quais se conhece a ocorrência do NMP para a parte das zonas demarcadas designada como zona-tampão, de:
 
-a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/1c2162c2-36e9-4c66-bf20-45a13ce521df.0018.03/DOC_1#E0004)):
+a) Se o destino se situar na Comunidade, os vegetais susceptíveis serão acompanhados de um passaporte fitossanitário preparado e emitido em conformidade com as disposições da Directiva 92/105/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/09453e2e-059b-443c-9d8d-4d58cbbdda3b.0018.03/DOC_1#E0004)):
 
 — após terem sido oficialmente inspeccionados e considerados isentos de sinais ou sintomas do NMP, e
 

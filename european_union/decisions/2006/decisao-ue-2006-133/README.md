@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-10-11 | DECISÃO DA COMISSÃO de 7 de Outubro de 2008 |
 | 2008-12-17 | DECISÃO DA COMISSÃO de 15 de Dezembro de 2008 |
 | 2009-06-16 | DECISÃO DA COMISSÃO de 28 de Maio de 2009 |
+| 2010-01-01 | DECISÃO DA COMISSÃO de 17 de Dezembro de 2009 |
