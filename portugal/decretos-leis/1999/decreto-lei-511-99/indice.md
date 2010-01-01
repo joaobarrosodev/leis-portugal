@@ -70,6 +70,8 @@
 
 [Artigo 17.º — Regime](artigo-0017.md)
 
+[Artigo 17.º-A — Contingente em efectividade de serviço](artigo-0017-a.md)
+
 [Artigo 18.º — Limites de idade](artigo-0018.md)
 
 ##### SUBSECÇÃO IV — Aposentação
