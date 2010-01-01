@@ -1,4 +1,4 @@
-### LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE A ALÍNEA K) DO N.º 1 DO ARTIGO 56.º
+### LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE O ARTIGO 58.º E A ALÍNEA K) DO PRIMEIRO PARÁGRAFO DO ARTIGO 59.º
 
 1) Fornecimento de sítios informáticos, domiciliação de páginas *Web*, manutenção à distância de programas e equipamentos;
 

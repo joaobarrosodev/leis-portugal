@@ -4,6 +4,6 @@
 
 2. As taxas reduzidas aplicam-se apenas às entregas de bens e às prestações de serviços das categorias constantes do Anexo III.
 
-As taxas reduzidas não se aplicam aos serviços referidos na alínea k) do n.º 1 do artigo 56.º.
+As taxas reduzidas não se aplicam aos serviços prestados por via electrónica.
 
 3. Ao aplicarem as taxas reduzidas previstas no n.º 1 às categorias relativas a bens, os Estados-Membros podem utilizar a Nomenclatura Combinada para delimitar com exactidão cada categoria.

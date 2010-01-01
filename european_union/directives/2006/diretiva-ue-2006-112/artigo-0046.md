@@ -1,3 +1,3 @@
 ###### Artigo 46.º
 
-O lugar das prestações de serviços de transporte que não seja o transporte intracomunitário de bens é o lugar onde se efectua o transporte em função das distâncias percorridas.
+O lugar das prestações de serviços efectuadas por intermediários agindo em nome e por conta de outrem a pessoas que não sejam sujeitos passivos é o lugar onde, nos termos da presente directiva, se efectua a prestação da operação principal.

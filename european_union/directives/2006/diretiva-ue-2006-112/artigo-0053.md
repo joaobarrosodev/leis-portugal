@@ -1,3 +1,3 @@
 ###### Artigo 53.º
 
-Em derrogação do disposto na alínea b) do artigo 52.º, considera-se que o lugar das prestações de serviços que tenham por objecto actividades acessórias dos transportes intracomunitários de bens, efectuadas a destinatários registados para efeitos do IVA num Estado-Membro que não seja aquele em cujo território tais prestações são materialmente executadas, se situa no território do Estado-Membro que atribuiu ao destinatário o número de identificação IVA ao abrigo do qual lhe foi prestado o serviço.
+O lugar das prestações de serviços e das prestações de serviços acessórios, relativos a actividades culturais, artísticas, desportivas, científicas, educativas, recreativas ou similares, tais como feiras e exposições, incluindo as prestações de serviços dos organizadores dessas actividades, é o lugar onde essas actividades são materialmente executadas.

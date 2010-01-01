@@ -1,0 +1,3 @@
+###### Artigo 59.º-B
+
+Os Estados-Membros aplicam a alínea b) do artigo 59.º-A aos serviços de telecomunicações e aos serviços de radiodifusão e televisão a que se refere a alínea j) do primeiro parágrafo do artigo 59.º, prestados a pessoas que não sejam sujeitos passivos, estabelecidas ou com domicílio ou residência habitual num Estado-Membro, por sujeitos passivos cuja sede de actividade económica ou estabelecimento estável a partir do qual são prestados os serviços se situe fora da Comunidade ou que, na falta de sede ou de estabelecimento estável, tenham domicílio ou residência habitual fora da Comunidade.

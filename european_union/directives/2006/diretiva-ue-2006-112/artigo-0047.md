@@ -1,5 +1,3 @@
 ###### Artigo 47.º
 
-O lugar das prestações de serviços de transporte intracomunitário de bens é o lugar de partida do transporte.
-
-Todavia, quando sejam efectuadas prestações de serviços de transporte intracomunitário de bens a destinatários registados para efeitos do IVA num Estado-Membro que não seja o de partida do transporte, considera-se que o lugar das prestações se situa no território do Estado-Membro que atribuiu ao destinatário o número de identificação IVA ao abrigo do qual lhe foi prestado o serviço.
+O lugar das prestações de serviços relacionadas com bens imóveis, incluindo os serviços prestados por peritos e agentes imobiliários, a prestação de serviços de alojamento no sector hoteleiro ou em sectores com funções análogas, tais como campos de férias ou terrenos destinados a campismo, a concessão de direitos de utilização de bens imóveis e os serviços de preparação e de coordenação de obras em imóveis, tais como os serviços prestados por arquitectos e por empresas de fiscalização de obras, é o lugar onde está situado o bem imóvel.

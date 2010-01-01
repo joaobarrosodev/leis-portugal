@@ -1,9 +1,5 @@
 ###### Artigo 58.º
 
-A fim de evitar casos de dupla tributação, de não tributação ou de distorções de concorrência, os Estados-Membros podem, no que diz respeito às prestações de serviços referidas no n.º 1 do artigo 56.º, e também no que diz respeito à locação de meios de transporte, considerar:
+O lugar das prestações dos serviços prestados por via electrónica, nomeadamente os referidos no anexo II, quando efectuadas a pessoas que não sejam sujeitos passivos, estabelecidas ou com domicílio ou residência habitual num Estado-Membro, por um sujeito passivo que tenha a sede da sua actividade económica ou disponha de um estabelecimento estável a partir do qual é efectuada a prestação de serviços fora da Comunidade ou, na falta de sede ou de estabelecimento estável, tenha domicílio ou residência habitual fora da Comunidade, é o lugar onde as pessoas que não são sujeitos passivos estão estabelecidas ou têm domicílio ou residência habitual.
 
-a) O lugar da prestação desses serviços ou de alguns desses serviços situado no seu território como se estivesse situado fora da Comunidade, quando a utilização ou a exploração efectivas se realizem fora da Comunidade;
-
-b) O lugar da prestação desses serviços ou de alguns desses serviços situado fora da Comunidade como se estivesse situado no seu território, quando a utilização ou a exploração efectivas se realizem no seu território.
-
-Todavia, a presente disposição não é aplicável aos serviços referidos na alínea k) do n.º 1 do artigo 56.º quando esses serviços sejam fornecidos a pessoas que não sejam sujeitos passivos.
+O facto de o prestador de serviços e o destinatário comunicarem por correio electrónico não significa por si só que o serviço seja prestado por via electrónica.

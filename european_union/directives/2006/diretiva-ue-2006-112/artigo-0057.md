@@ -1,5 +1,11 @@
 ###### Artigo 57.º
 
-1. Quando as prestações de serviços referidas na alínea k) do n.º 1 do artigo 56.º forem efectuadas a pessoas que não sejam sujeitos passivos, estabelecidos ou com domicílio ou residência habitual num Estado-Membro, por um sujeito passivo que tenha a sede da sua actividade económica ou disponha de um estabelecimento estável a partir do qual é efectuada a prestação de serviços fora da Comunidade ou, na falta de sede ou de estabelecimento estável, tenha domicílio ou residência habitual fora da Comunidade, o lugar dessa prestação é o lugar onde a pessoa que não é sujeito passivo está estabelecida ou tem domicílio ou residência habitual.
+1. O lugar das prestações de serviços de restauração e de *catering* que sejam materialmente executadas a bordo de embarcações, aeronaves ou comboios durante a parte do transporte de passageiros efectuada no território da Comunidade é o ponto de partida do transporte de passageiros.
 
-2. O disposto no n.º 1 é aplicável até 31 de Dezembro de 2009.
+2. Para efeitos do n.º 1, entende-se por «parte de um transporte de passageiros efectuada no território da Comunidade» a parte de um transporte efectuada sem escala fora da Comunidade, entre o lugar de partida e o lugar de chegada do transporte de passageiros.
+
+Entende-se por «lugar de partida de um transporte de passageiros» o primeiro ponto previsto para o embarque de passageiros na Comunidade, eventualmente após uma escala fora da Comunidade.
+
+Entende-se por «lugar de chegada de um transporte de passageiros» o último ponto previsto para o desembarque na Comunidade de passageiros que tenham embarcado no território da Comunidade, eventualmente antes de uma escala fora da Comunidade.
+
+No caso de um transporte de ida e volta, o trajecto de volta é considerado um transporte distinto.

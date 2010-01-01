@@ -1,10 +1,10 @@
 ###### Artigo 143.º
 
-[**►M6**](http://publications.europa.eu/resource/celex/32009L0069) 1. Os Estados-Membros isentam as seguintes operações:**◄**
+1. Os Estados-Membros isentam as seguintes operações:
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/490e84d6-d09f-47e5-a74b-306dcc21bf2f.0018.03/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 

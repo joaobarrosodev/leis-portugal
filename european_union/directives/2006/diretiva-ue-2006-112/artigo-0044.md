@@ -1,5 +1,3 @@
 ###### Artigo 44.º
 
-O lugar das prestações de serviços efectuadas por um intermediário, agindo em nome e por conta de outrem, que não sejam as referidas nos artigos 50.º e 54.º e no n.º 1 do artigo 56.º, é o lugar onde se efectua a prestação da operação principal, em conformidade com o disposto na presente directiva.
-
-Todavia, quando o destinatário da prestação de serviços efectuada pelo intermediário esteja registado para efeitos do IVA num Estado-Membro diferente daquele em cujo território é efectuada a operação, considera-se que o lugar da prestação efectuada pelo intermediário se situa no território do Estado-Membro que atribuiu ao destinatário dessa prestação o número de identificação IVA ao abrigo do qual lhe foi prestado o serviço.
+O lugar das prestações de serviços efectuadas a um sujeito passivo agindo nessa qualidade é o lugar onde esse sujeito passivo tem a sede da sua actividade económica. Todavia, se esses serviços forem prestados a um estabelecimento estável do sujeito passivo situado num lugar diferente daquele onde este tem a sede da sua actividade económica, o lugar das prestações desses serviços é o lugar onde está situado o estabelecimento estável. Na falta de sede ou de estabelecimento estável, o lugar das prestações dos serviços é o lugar onde o sujeito passivo destinatário tem domicílio ou residência habitual.

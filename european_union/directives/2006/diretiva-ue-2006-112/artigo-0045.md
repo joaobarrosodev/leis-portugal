@@ -1,3 +1,3 @@
 ###### Artigo 45.º
 
-O lugar das prestações de serviços relacionadas com um bem imóvel, incluindo as prestações de agentes imobiliários e de peritos, e, bem assim, as prestações tendentes a preparar ou coordenar a execução de trabalhos em imóveis, como, por exemplo, as prestações de serviços de arquitectos e de gabinetes técnicos de fiscalização, é o lugar onde o bem está situado.
+O lugar das prestações de serviços efectuadas a uma pessoa que não seja sujeito passivo é o lugar onde o prestador tem a sede da sua actividade económica. Todavia, se esses serviços forem prestados a partir de um estabelecimento estável do prestador situado num lugar diferente daquele onde o prestador tem a sede da sua actividade económica, o lugar das prestações desses serviços é o lugar onde está situado o estabelecimento estável. Na falta de sede ou de estabelecimento estável, o lugar das prestações dos serviços é o lugar onde o prestador tem domicílio ou residência habitual.
