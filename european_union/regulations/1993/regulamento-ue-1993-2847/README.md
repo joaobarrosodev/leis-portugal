@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-29 | REGULAMENTO (CE) N. o 1967/2006 |
 | 2008-01-01 | REGULAMENTO (CE) N. o 1098/2007 |
 | 2008-11-18 | REGULAMENTO (CE) N. o 1006/2008 |
+| 2010-01-01 | REGULAMENTO (CE) N. o 1005/2008 |

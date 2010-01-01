@@ -6,13 +6,13 @@ O CONSELHO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/66ef2a11-0023-4e6d-bf32-da0da66ba8da.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Parlamento Europeu ([^2^](http://publications.europa.eu/resource/cellar/66ef2a11-0023-4e6d-bf32-da0da66ba8da.0018.03/DOC_1#E0002)),
 
-Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0003)),
+Tendo em conta o parecer do Comité Económico e Social ([^3^](http://publications.europa.eu/resource/cellar/66ef2a11-0023-4e6d-bf32-da0da66ba8da.0018.03/DOC_1#E0003)),
 
-Considerando que, nos termos do artigo 12º do Regulamento (CEE) nº 3760/92 do Conselho, de 20 de Dezembro de 1992, que institui um regime comunitário da pesca e da aquicultura ([^4^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0004)), o Conselho deve instituir um regime comunitário de controlo;
+Considerando que, nos termos do artigo 12º do Regulamento (CEE) nº 3760/92 do Conselho, de 20 de Dezembro de 1992, que institui um regime comunitário da pesca e da aquicultura ([^4^](http://publications.europa.eu/resource/cellar/66ef2a11-0023-4e6d-bf32-da0da66ba8da.0018.03/DOC_1#E0004)), o Conselho deve instituir um regime comunitário de controlo;
 
 Considerando que o êxito da política comum das pescas pressupõe a aplicação de um regime de controlo eficaz que abranja todos os aspectos dessa política;
 
@@ -22,7 +22,7 @@ Considerando que este regime só pode proporcionar os resultados pretendidos se 
 
 Considerando que o controlo é primordialmente da responsabilidade dos Estados-membros; que a Comissão também deve providenciar para que o controlo e a prevenção das infracções sejam efectuados equitativamente pelos Estados-membros; que convém, por consequência, permitir que a Comissão cumpra a sua missão nas melhores condições possíveis, concedendo-lhe para tal os meios financeiros, jurídicos e legislativos necessários;
 
-Considerando que a experiência da aplicação do Regulamento (CEE) nº 2241/87 do Conselho, de 23 de Julho de 1987, que estabelece certas medidas de controlo em relação às actividades piscatórias ([^5^](http://publications.europa.eu/resource/cellar/ce106fb9-a1a9-4701-aad5-a6609baa457b.0018.03/DOC_1#E0005)), revelou a necessidade de reforçar o controlo da aplicação das regras de conservação dos recursos haliêuticos;
+Considerando que a experiência da aplicação do Regulamento (CEE) nº 2241/87 do Conselho, de 23 de Julho de 1987, que estabelece certas medidas de controlo em relação às actividades piscatórias ([^5^](http://publications.europa.eu/resource/cellar/66ef2a11-0023-4e6d-bf32-da0da66ba8da.0018.03/DOC_1#E0005)), revelou a necessidade de reforçar o controlo da aplicação das regras de conservação dos recursos haliêuticos;
 
 Considerando que o respeito das medidas de conservação e de gestão dos recursos haliêuticos implica uma maior responsabilização de todos os operadores do sector das pescas;
 
