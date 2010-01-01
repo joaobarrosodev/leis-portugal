@@ -1,6 +1,6 @@
 ###### Artigo 68.º — Procedimento de comité
 
-1. A Comissão é assistida pelo comité instituído pela Decisão 71/306/CEE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/152e77dc-c3f9-40a7-8b02-42dbf520a9e7.0018.03/DOC_1#E0032)).
+1. A Comissão é assistida pelo comité instituído pela Decisão 71/306/CEE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/0a64600a-cda5-48f2-ba55-c3f62c2b8352.0018.03/DOC_1#E0032)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 3.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no artigo 8.º.
 

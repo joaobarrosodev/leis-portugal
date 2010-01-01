@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-01-01 | DECISÃO DA COMISSÃO de 9 de Dezembro de 2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2009-08-21 | DIRECTIVA 2009/81/CE |
+| 2010-01-01 | REGULAMENTO (CE) N. o 1177/2009 |
