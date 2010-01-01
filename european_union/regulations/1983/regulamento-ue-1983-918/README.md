@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1983-04-23 | Regulamento (CEE) nº 918/83 do Conselho, de 28 de Março de 1983 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
