@@ -1,3 +1,0 @@
-###### Artigo 1.º — Âmbito de aplicação
-
-O presente regulamento estabelece regras de execução relativas à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo (a seguir denominado «sistema integrado») estabelecidos no título II do Regulamento (CE) n.º 1782/2003, bem como à condicionalidade prevista nos artigos 20.º e 103.º do Regulamento (CE) n.º 479/2008 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/117fbc00-4e93-4115-83a1-5a2c5776170b.0017.03/DOC_1#E0006)), sem prejuízo de regras especiais adoptadas nos regulamentos respeitantes aos diferentes regimes de ajudas.

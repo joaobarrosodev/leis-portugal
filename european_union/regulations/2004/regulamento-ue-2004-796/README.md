@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-17 | REGULAMENTO (CE) N. o 1124/2008 |
 | 2009-01-01 | REGULAMENTO (CE) N. o 1266/2008 |
 | 2009-05-16 | REGULAMENTO (CE) N. o 380/2009 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
