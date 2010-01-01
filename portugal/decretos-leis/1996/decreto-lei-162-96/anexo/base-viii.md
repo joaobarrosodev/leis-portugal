@@ -6,6 +6,8 @@
 
 3 - Consideram-se ainda afectos à concessão, desde que directamente relacionados com a actividade objecto do contrato:
 
-a) Quaisquer fundos ou reservas consignados à garantia do cumprimento de obrigações da concessionária, designadamente o fundo de renovação previsto no n.º 2 da base XII;
+a) Quaisquer fundos ou reservas consignados à garantia do cumprimento de obrigações da concessionária;
 
 b) A totalidade das relações jurídicas que se encontrem em cada momento necessariamente conexionadas com a continuidade da exploração da concessão, nomeadamente laborais, de empreitada, de locação, de prestação de serviços, de aprovisionamento ou de fornecimento de materiais.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

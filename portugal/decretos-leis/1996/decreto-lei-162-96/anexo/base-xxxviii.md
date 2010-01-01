@@ -4,6 +4,8 @@
 
 2 - O consentimento referido no número anterior deverá ser expresso, sob pena de nulidade.
 
-3 - No caso de haver lugar a uma subconcessão devidamente autorizada, a concessionária mantém os direitos e continua sujeita às obrigações emergentes do contrato de concessão.
+3 - (Revogado).
 
 4 - A subconcessão não pode ser efectuada a entidade que não satisfaça as condições do n.º 3 do artigo 4.º da Lei n.º 46/77, de 8 de Julho, com a redacção dada pelo Decreto-Lei n.º 372/93, de 29 de Outubro.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

@@ -2,8 +2,10 @@
 
 1 - O contrato de concessão deverá fixar prazos em cujo termo todas as obras nele previstas deverão estar concluídas.
 
-2 - A concessionária é responsável pelo incumprimento dos prazos a que se refere o número anterior, salvo na hipótese de ocorrência de motivos de força maior, tal como previsto no n.º 2 da base IV, ou em situações especialmente previstas no contrato de concessão.
+2 - A concessionária é responsável pelo incumprimento dos prazos a que se refere o número anterior, salvo na hipótese de ocorrência de motivos de força maior, atendidos pelo concedente.
 
 3 - As obras complementares, determinadas especificamente no contrato de concessão, que correspondam à assunção pela concessionária de obrigações originariamente atribuídas aos utilizadores, com estes acordadas, poderão ficar sujeitas a um regime especial de prazo.
 
-4 - Durante toda a fase de construção das infra-estruturas a concessionária enviará trimestralmente ao Ministro do Ambiente um relatório sobre o estado de avanço das obras.
+4 - Durante toda a fase de construção das infra-estruturas, a concessionária envia semestralmente ao concedente e à entidade reguladora um relatório sobre o estado de avanço das obras.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

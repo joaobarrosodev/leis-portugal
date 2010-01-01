@@ -6,18 +6,22 @@ a) O poder de autorizar:
 
 i) A celebração ou a modificação dos contratos de recolha entre a concessionária e os utilizadores;
 
-ii) A aquisição e venda de bens de valor superior a 50000000$00;
+ii) A transmissão ou oneração de bens da propriedade da concessionária de valor líquido contabilístico superior a (euro) 250 000;
 
-iii) A aquisição e venda de bens imóveis de valor inferior a 50000000$00, quando as verbas correspondentes não estejam previstas nas rubricas respectivas do orçamento aprovado;
+iii) (Revogada.)
+
+iv) A realização de investimentos não previstos no âmbito do contrato de concessão;
 
 b) O poder de aprovar:
 
 i) As tarifas;
 
-ii) Os planos de actividades e financeiros plurianuais para um período de, pelo menos, cinco anos e suas eventuais alterações, devidamente certificados por auditor aceite pelo concedente;
+ii) Os orçamentos de exploração, de investimento e financeiros, devidamente certificados por auditor aceite pelo concedente.
 
-iii) Os orçamentos anuais de exploração, de investimentos e financeiros, bem como as respectivas actualizações que impliquem redução de resultados provisionais, acréscimo de despesas ou de necessidade de financiamento, devidamente certificados por auditor aceite pelo concedente.
+2 - (Revogado.)
 
-2 - O valor referido na alínea a) do número anterior é obrigatoriamente actualizado anualmente de acordo com a variação do índice de preços no consumidor no continente.
+3 - O auditor referido na alínea b) do n.º 1 não pode certificar os orçamentos da concessionária por um período superior a cinco exercícios económicos.
 
-3 - O contrato de concessão poderá ainda prever outros poderes de fiscalização do concedente, designadamente o poder de apreciar certos actos de gestão da concessionária mediante a respectiva suspensão, autorização ou aprovação.
+4 - O contrato de concessão poderá ainda prever outros poderes de fiscalização do concedente, designadamente o poder de apreciar certos actos de gestão da concessionária mediante a respectiva suspensão, autorização ou aprovação.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

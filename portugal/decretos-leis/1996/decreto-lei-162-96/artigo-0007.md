@@ -30,10 +30,12 @@ d) Controlar, sob a fiscalização das entidades competentes, os parâmetros san
 
 11 - Carecem, em especial, de aprovação do Ministro das Cidades, Ordenamento do Território e Ambiente:
 
-a) Os planos de actividade e financeiros plurianuais para um período de, pelo menos, cinco anos adoptados pelas entidades gestoras de sistemas multimunicipais de recolha, tratamento e rejeição de efluentes e suas eventuais alterações, devidamente certificados por auditor aceite pelo Ministro;
+a) Os orçamentos de exploração, de investimento e financeiros, devidamente certificados por auditor aceite pelo concedente;
 
-b) Os orçamentos anuais de exploração, de investimento e financeiros adoptados pelas entidades gestoras de sistemas multimunicipais de recolha, tratamento e rejeição de efluentes, bem como as respectivas actualizações que impliquem redução de resultados previsionais, acréscimo de despesas ou necessidade de financiamento, devidamente certificados por auditor aceite pelo Ministro;
+b) (Revogada.)
 
 c) As tarifas cobradas pelas entidades gestoras de sistemas multimunicipais de recolha, tratamento e rejeição de efluentes.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01
 
 > Aditado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 223/2003 - Diário da República n.º 218/2003, Série I-A de 2003-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/223-2003-500055), em vigor a partir de 2003-09-21

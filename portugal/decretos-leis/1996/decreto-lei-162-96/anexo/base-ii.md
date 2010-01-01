@@ -10,4 +10,6 @@ b) A aquisição, a manutenção e renovação de todos os equipamentos necessá
 
 c) O controlo dos parâmetros sanitários dos efluentes tratados e dos meios receptores em que os mesmos sejam descarregados.
 
-3 - A concessionária não poderá exercer actividades diferentes daquelas que constituem o objecto da concessão.
+3 - A concessionária pode exercer outras actividades para além daquelas que constituem o objecto da concessão desde que autorizadas pelo concedente, nos termos previstos nos n.os 8 e 9 do artigo 6.º do Decreto-Lei n.º 162/96, de 4 de Setembro, aditado pelo Decreto-Lei n.º 223/2003, de 20 de Setembro.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

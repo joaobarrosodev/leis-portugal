@@ -1,5 +1,9 @@
 ###### Base XXI — Aprovação dos projectos de construção
 
-1 - Os projectos de construção das infra-estruturas, bem como as respectivas alterações, deverão ser elaborados com respeito da regulamentação vigente em Portugal e exigem a aprovação prévia do Ministro do Ambiente.
+1 - Os projectos de construção das infra-estruturas, bem como as respectivas alterações, devem ser elaborados com respeito da regulamentação vigente e exigem a aprovação prévia da entidade reguladora e demais entidades competentes.
 
-2 - Sem prejuízo de prazos previstos em procedimentos especiais, a aprovação referida no número anterior considera-se concedida caso não seja expressamente recusada no prazo de 60 dias, devendo previamente ser submetida a parecer não vinculativo da câmara municipal territorialmente competente, a qual se deve pronunciar nos termos do n.º 3 do artigo 3.º do Decreto-Lei n.º 445/91, de 20 de Novembro, na redacção da Lei n.º 29/92, de 5 de Setembro, e do Decreto-Lei n.º 250/94, de 15 de Outubro.
+2 - Não estão sujeitos à aprovação por parte da entidade reguladora referida no número anterior os projectos de infra-estruturas que, cumulativamente, apresentem um valor orçamentado até (euro) 500 000 e não resultem de fraccionamento de projectos.
+
+3 - Sem prejuízo de prazos previstos em procedimentos especiais, a aprovação referida no n.º 1 considera-se concedida caso não seja expressamente recusada no prazo de 60 dias, devendo previamente ser submetida a parecer não vinculativo da câmara municipal territorialmente competente, a qual se poderá pronunciar nos termos do n.º 2 do artigo 7.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de Dezembro.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01
