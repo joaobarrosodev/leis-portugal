@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-15 | Lei n.º 1/2008 e mais 1 ato |
 | 2008-09-01 | Lei n.º 26/2008 |
 | 2009-01-01 | Lei n.º 59/2008 |
+| 2010-01-01 | Decreto-Lei n.º 166/2009 |

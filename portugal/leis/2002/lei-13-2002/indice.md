@@ -46,7 +46,9 @@
 
 [Artigo 8.º — Órgãos da jurisdição administrativa e fiscal](anexo/artigo-0008.md)
 
-[Artigo 9.º — Desdobramento e agregação dos tribunais e constituição de secções especializadas](anexo/artigo-0009.md)
+[Artigo 9.º — Constituição, desdobramento e agregação dos tribunais administrativos](anexo/artigo-0009.md)
+
+[Artigo 9.º-A — Desdobramento dos tribunais tributários](anexo/artigo-0009-a.md)
 
 [Artigo 10.º — Turnos](anexo/artigo-0010.md)
 
@@ -152,6 +154,8 @@
 
 [Artigo 49.º — Competência dos tribunais tributários](anexo/artigo-0049.md)
 
+[Artigo 49.º-A — Competência das instâncias especializadas](anexo/artigo-0049-a.md)
+
 [Artigo 50.º — Competência territorial](anexo/artigo-0050.md)
 
 ### Capítulo VII — Ministério Público
@@ -171,6 +175,8 @@
 ### Capítulo IX — Serviços administrativos
 
 [Artigo 56.º — Administração, serviços de apoio e assessores](anexo/artigo-0056.md)
+
+[Artigo 56.º-A — Gabinetes de apoio](anexo/artigo-0056-a.md)
 
 ## Título II — Estatuto dos juízes
 

@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Competência dos tribunais tributários
 
-1 - Compete aos tribunais tributários conhecer:
+1 - Sem prejuízo do disposto no artigo seguinte, compete aos tribunais tributários conhecer:
 
 a) Das acções de impugnação:
 
@@ -39,5 +39,7 @@ f) Das demais matérias que lhes sejam deferidas por lei.
 2 - Compete ainda aos tribunais tributários cumprir os mandatos emitidos pelo Supremo Tribunal Administrativo ou pelos tribunais centrais administrativos e satisfazer as diligências pedidas por carta, ofício ou outros meios de comunicação que lhe sejam dirigidos por outros tribunais tributários.
 
 3 - Sem prejuízo das competências próprias dos órgãos da administração tributária, nas execuções que sejam da competência dos tribunais tributários, as funções de agente de execução são desempenhadas por oficial de justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 166/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2009-493057), em vigor a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
