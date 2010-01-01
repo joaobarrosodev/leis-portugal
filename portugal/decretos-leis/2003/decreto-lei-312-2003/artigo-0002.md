@@ -29,3 +29,5 @@ d) «Detentor», qualquer pessoa, individual ou colectiva, que mantenha sob a su
 e) «Centro de recolha», qualquer alojamento oficial onde um animal é hospedado por um período determinado pela autoridade competente, nomeadamente os canis e os gatis municipais;
 
 f) «Autoridade competente», a Direcção-Geral de Veterinária (DGV), enquanto autoridade veterinária nacional, as direcções regionais de agricultura (DRA), enquanto autoridade veterinária regional, os médicos veterinários municipais, enquanto autoridade veterinária local, as câmaras municipais e as juntas de freguesia, a Guarda Nacional Republicana (GNR), a Polícia de Segurança Pública (PSP) e a Polícia Municipal (PM).
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01

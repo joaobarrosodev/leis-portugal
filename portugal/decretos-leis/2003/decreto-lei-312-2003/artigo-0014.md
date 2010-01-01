@@ -22,4 +22,6 @@ b) Não foi sujeito à esterilização, dentro do prazo determinado pela autorid
 
 5 - As câmaras municipais podem prestar toda a colaboração que vise a esterilização determinada nos termos do n.º 3 sempre que se prove por qualquer meio legalmente admitido que o detentor não pode suportar os encargos de tal intervenção.
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05

@@ -7,3 +7,5 @@
 3 - São excepcionados do disposto no número anterior os cães potencialmente perigosos usados como guarda, defesa e maneio do gado em explorações agro-pecuárias, bem como os usados durante provas de trabalho e desportivas e os detidos por organismos públicos ou privados que os usem com finalidade de profilaxia ou terapia social.
 
 4 - As câmaras municipais, no âmbito das suas competências, podem regular as condições de autorização de circulação e permanência de animais potencialmente perigosos e animais perigosos nas ruas, parques, jardins e outros locais públicos, podendo determinar, por razões de segurança e ordem pública, as zonas onde seja proibida a sua permanência e circulação e, no que se refere a cães, também as zonas e horas em que a circulação é permitida, estabelecendo as condições em que esta se pode fazer sem o uso de trela ou açaimo funcional.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01

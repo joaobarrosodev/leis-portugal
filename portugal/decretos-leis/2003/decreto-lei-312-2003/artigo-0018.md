@@ -11,3 +11,5 @@ c) Encerramento de estabelecimento cujo funcionamento esteja sujeito a autoriza�
 d) Suspensão de autorizações, licenças e alvarás.
 
 2 - As sanções acessórias referidas nas alíneas b) e seguintes do número anterior têm a duração máxima de dois anos, contados da decisão condenatória definitiva.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01

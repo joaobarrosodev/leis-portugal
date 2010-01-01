@@ -22,4 +22,6 @@ e) Documento que certifique a formalização de um seguro de responsabilidade ci
 
 3 - A licença pode ser solicitada pela autoridade competente, a qualquer momento, devendo o detentor, aquando das deslocações dos seus animais, estar sempre acompanhado da mesma.
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05

@@ -19,3 +19,5 @@ b) 10% para a entidade que instruiu o processo;
 c) 20% para a entidade que aplicou a coima;
 
 d) 60% para os cofres do Estado.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 315/2009 - Diário da República n.º 210/2009, Série I de 2009-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/315-2009-483402), em vigor a partir de 2010-01-01
