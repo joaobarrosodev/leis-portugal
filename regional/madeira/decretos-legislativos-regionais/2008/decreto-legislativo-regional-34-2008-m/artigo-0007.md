@@ -9,3 +9,7 @@ a) Anexo C da declaração periódica de rendimentos (modelo n.º 22);
 b) Declaração relativa a rendimentos e retenções de residentes (modelo n.º 10);
 
 c) Anexo Q da informação empresarial simplificada (IES).
+
+3 - Para além das causas de exclusão previstas no artigo 70.º, n.º 2, do Código dos Contratos Públicos, na Região Autónoma da Madeira, constitui igualmente causa de exclusão o incorrecto ou inadequado preenchimento das obrigações fiscais declarativas a apresentar pelo adjudicatário nos termos do número anterior.
+
+> Alterado pelo/a Artigo 24.º do/a [Decreto Legislativo Regional n.º 34/2009/M - Diário da República n.º 252/2009, Série I de 2009-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2009-482388), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
