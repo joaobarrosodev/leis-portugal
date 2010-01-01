@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-08-11 | M1 e mais 1 ato |
 | 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
 | 2009-06-25 | DIRECTIVA 2009/30/CE |
+| 2010-01-01 | leis-portugal (ato por identificar) |
