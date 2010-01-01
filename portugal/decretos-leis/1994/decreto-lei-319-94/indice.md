@@ -40,9 +40,9 @@
 
 [Base IX — Propriedade dos bens afectos à concessão](anexo/base-ix.md)
 
-[Base X — Redes de distribuição, estações de elevação e reservatórios de água pertencentes aos municípios](anexo/base-x.md)
+[Base X — Inventário e relatório técnico](anexo/base-x.md)
 
-[Base XI — Inventário](anexo/base-xi.md)
+[Base XI — Inventário e relatório técnico](anexo/base-xi.md)
 
 [Base XII — Manutenção dos bens e meios afectos à concessão](anexo/base-xii.md)
 
@@ -74,7 +74,7 @@
 
 [Base XXIII — Poderes do concedente](anexo/base-xxiii.md)
 
-[Base XXIV — Exercício dos poderes do concedente e comissão de acompanhamento da concessão](anexo/base-xxiv.md)
+[Base XXIV — Exercício dos poderes do concedente](anexo/base-xxiv.md)
 
 [Base XXV — Fiscalização](anexo/base-xxv.md)
 

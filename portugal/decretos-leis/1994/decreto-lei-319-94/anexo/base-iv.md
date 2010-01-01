@@ -1,7 +1,9 @@
 ###### Base IV — Prazo
 
-1 - A concessão terá uma duração de 10 a 50 anos contados da data da celebração do respectivo contrato, nele se incluindo o tempo despendido com a construção das infra-estruturas.
+1 - O contrato de concessão da gestão dos serviços de titularidade estatal tem uma duração máxima de 50 anos, incluindo eventuais prorrogações, a contar da data da sua celebração.
 
-2 - Não contarão no cômputo do prazo os atrasos na construção das infra-estruturas devidos a casos de força maior ou a outras razões não imputáveis à concessionária julgadas atendíveis pelo Ministro do Ambiente e Recursos Naturais.
+2 - (Revogado.)
 
-3 - Para efeitos do número anterior, serão considerados casos de força maior os factos de terceiro por que a concessionária não seja responsável e para os quais não haja contribuído e, bem assim, qualquer outro facto natural ou situação imprevisível ou inevitável cujos efeitos se produzam independentemente da vontade ou das circunstâncias pessoais da concessionária, tais como actos de guerra ou subversão, epidemias, ciclones, tremores de terra, fogo, raio, inundações e greves gerais ou sectoriais.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
