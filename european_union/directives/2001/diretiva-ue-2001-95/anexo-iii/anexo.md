@@ -1,5 +1,5 @@
-## ANEXO III — PRAZO DE TRANSPOSIÇÃO DE INÍCIO DA APLICAÇÃO DA DIRECTIVA REVOGADA
+## ANEXO III
 
-(REFERIDO NO PRIMEIRO PARÁGRAFO DO ARTIGO 22.o)
-
->POSIÇÃO NUMA TABELA>
+| Directiva | Prazo de transposição | Prazo de início da aplicação |
+| --- | --- | --- |
+| Directiva 92/59/CEE | 29 de Junho de 1994 | 29 de Junho de 1994 |

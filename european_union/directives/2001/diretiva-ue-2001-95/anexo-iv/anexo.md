@@ -1,5 +1,57 @@
-## ANEXO IV — TABELA DE CORRESPONDÊNCIA
+## ANEXO IV
 
-(REFERIDA NO SEGUNDO PARÁGRAFO DO ARTIGO 22.o)
+Presente directiva Directiva 92/59/CEE
 
->POSIÇÃO NUMA TABELA>
+Artigo 1.º Artigo 1.º
+
+Artigo 2.º Artigo 2.º
+
+Artigo 3.º Artigo 4.º
+
+Artigo 4.º —
+
+Artigo 5.º Artigo 3.º
+
+Artigo 6.º Artigo 5.º
+
+Artigo 7.º Artigo 5.º, n.º 2
+
+Artigo 8.º Artigo 6.º
+
+Artigo 9.º —
+
+Artigo 10.º —
+
+Artigo 11.º Artigo 7.º
+
+Artigo 12.º Artigo 8.º
+
+Artigo 13.º Artigo 9.º
+
+Artigo 14.º + 15.º Artigo 10.º
+
+Artigo 16.º Artigo 12.º
+
+Artigo 17.º Artigo 13.º
+
+Artigo 18.º Artigo 14.º
+
+Artigo 19.º Artigo 15.º
+
+Artigo 20.º —
+
+Artigo 21.º Artigo 17.º
+
+Artigo 22.º Artigo 18.º
+
+Artigo 23.º Artigo 19.º
+
+Anexo I —
+
+Anexo II Anexo
+
+Anexo III —
+
+Anexo IV —
+
+---

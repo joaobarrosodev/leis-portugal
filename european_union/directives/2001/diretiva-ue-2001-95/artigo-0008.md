@@ -34,13 +34,13 @@ i) ordenar ou organizar a sua retirada efectiva e imediata e a advertência dos 
 
 ii) ordenar ou coordenar ou, se necessário, organizar com os produtores e com os distribuidores a sua recolha junto dos consumidores e a sua destruição em condições adequadas.
 
-2. Quando as autoridades competentes dos Estados-Membros tomarem medidas do tipo das previstas no n.o 1, em especial as referidas nas alíneas d) a f), deverão agir, na observância do Tratado, designadamente dos artigos 28.o e 30.o, por forma a dar execução às medidas de forma proporcional à gravidade do risco e tendo em consideração o princípio da precaução.
+2. Quando as autoridades competentes dos Estados-Membros tomarem medidas do tipo das previstas no n.º 1, em especial as referidas nas alíneas d) a f), deverão agir, na observância do Tratado, designadamente dos artigos 28.º e 30.º, por forma a dar execução às medidas de forma proporcional à gravidade do risco e tendo em consideração o princípio da precaução.
 
 No contexto dessas medidas, deverão incentivar e favorecer as iniciativas voluntárias dos produtores e distribuidores, em cumprimento da obrigação que lhes incumbe por força da presente directiva, em especial do seu capítulo III, inclusive através do eventual desenvolvimento de códigos de boa conduta.
 
-Se necessário, organizarão ou ordenarão as medidas previstas na alínea f) do n.o 1, caso a acção empreendida pelos produtores e distribuidores a título das respectivas obrigações seja insatisfatória ou insuficiente. A recolha constitui o último recurso. Poderá ser efectuada no âmbito dos códigos de boa conduta na matéria no Estado-Membro em questão, quando existam.
+Se necessário, organizarão ou ordenarão as medidas previstas na alínea f) do n.º 1, caso a acção empreendida pelos produtores e distribuidores a título das respectivas obrigações seja insatisfatória ou insuficiente. A recolha constitui o último recurso. Poderá ser efectuada no âmbito dos códigos de boa conduta na matéria no Estado-Membro em questão, quando existam.
 
-3. As autoridades competentes devem concretamente dispor dos poderes necessários para tomar as iniciativas que se imponham a fim de levar à prática com a devida rapidez as medidas adequadas, como as mencionadas nas alíneas b) a f) do n.o 1, caso os produtos comportem um risco grave. Tais circunstâncias serão determinadas e ponderadas caso a caso, de acordo com as suas características intrínsecas, pelos Estados-Membros, tendo em conta as orientações a que se refere o ponto 8 do anexo II.
+3. No caso de os produtos apresentarem um risco grave, as autoridades competentes devem tomar com a devida rapidez as medidas adequadas mencionadas nas alíneas b) a f) do n.º 1. A existência de um risco grave é determinada e ponderada casuística e individualmente pelos Estados-Membros, tendo em conta as orientações a que se refere o ponto 8 do anexo II.
 
 4. As medidas a tomar pelas autoridades competentes por força do presente artigo dirigem-se, consoante os casos:
 

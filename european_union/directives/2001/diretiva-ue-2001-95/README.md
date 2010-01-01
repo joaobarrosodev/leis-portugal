@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-01-15 | Directiva 2001/95/CE do Parlamento Europeu e do Conselho, de 3 de Dezembro de 2001 |
+| 2010-01-01 | REGULAMENTO (CE) N. o 765/2008 e mais 1 ato |
