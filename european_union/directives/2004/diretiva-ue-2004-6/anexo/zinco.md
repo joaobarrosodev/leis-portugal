@@ -1,5 +1,0 @@
-#### ZINCO
-
-— Quelato com aminoácido
-
----

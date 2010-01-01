@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-01-22 | Directiva 2004/6/CE da Comissão, de 20 de Janeiro de 2004 |
 | 2007-05-09 | DIRECTIVA 2007/26/CE |
+| 2010-01-01 | leis-portugal (ato por identificar) |

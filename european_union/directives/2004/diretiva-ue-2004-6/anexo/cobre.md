@@ -1,3 +1,0 @@
-#### COBRE
-
-— Quelato com aminoácido

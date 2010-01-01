@@ -1,3 +1,0 @@
-#### CRÓMIO
-
-— Quelato com aminoácido

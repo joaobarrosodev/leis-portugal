@@ -1,3 +1,0 @@
-#### SELÉNIO
-
-— Levedura enriquecida

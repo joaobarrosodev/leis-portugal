@@ -1,3 +1,0 @@
-#### MANGANÊS
-
-— Quelato com aminoácido
