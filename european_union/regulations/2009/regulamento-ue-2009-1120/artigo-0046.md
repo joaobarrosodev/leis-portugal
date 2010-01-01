@@ -8,11 +8,11 @@ b) Estabelecer os programas de reestruturação e/ou de desenvolvimento e/ou as 
 
 2. Quando um agricultor que não possua qualquer direito ao pagamento solicitar o apoio referido no n.º 1, pode receber um número de direitos ao pagamento inferior ou igual ao número de hectares de que disponha (a título de propriedade ou de arrendamento) na altura.
 
-Quando um agricultor que possua direitos ao pagamento solicitar o apoio referido no n.º 1, pode receber um número de direitos ao pagamento inferior ou igual ao número de hectares de que disponha para os quais não possua qualquer direito ao pagamento.
+2. Quando um agricultor que possua direitos ao pagamento solicitar o apoio referido no n.º 1, pode receber um número de direitos ao pagamento inferior ou igual ao número de hectares de que disponha para os quais não possua qualquer direito ao pagamento.
 
-O valor unitário de cada direito ao pagamento que o agricultor já possua pode ser aumentado.
+2. O valor unitário de cada direito ao pagamento que o agricultor já possua pode ser aumentado.
 
-O valor de cada direito ao pagamento recebido em conformidade com o presente número, com exclusão do terceiro parágrafo, é calculado dividindo pelo número de direitos referido no segundo parágrafo o montante de referência individual estabelecido pelo Estado-Membro.
+2. O valor de cada direito ao pagamento recebido em conformidade com o presente número, com exclusão do terceiro parágrafo, é calculado dividindo pelo número de direitos referido no segundo parágrafo o montante de referência individual estabelecido pelo Estado-Membro.
 
 3. O aumento do montante por hectare ao abrigo do regime de pagamento único por superfície, referido no artigo 131.º, n.º 2, do Regulamento (CE) n.º 73/2009, é estabelecido dividindo o montante de referência do agricultor pelo número de hectares elegíveis que este declare para pagamento a título do regime de pagamento único por superfície.
 

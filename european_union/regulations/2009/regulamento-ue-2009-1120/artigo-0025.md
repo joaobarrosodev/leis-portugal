@@ -8,4 +8,4 @@
 
 4. Um Estado-Membro pode decidir fixar uma dimensão mínima da exploração, em termos de superfície agrícola, para a qual pode ser pedido o estabelecimento de direitos ao pagamento. No entanto, essa dimensão mínima não pode ser superior aos limites fixados em conformidade com o artigo 28.º, n.º 1, alínea b), do Regulamento (CE) n.º 73/2009.
 
-Não pode fixar-se uma dimensão mínima para o estabelecimento dos direitos especiais referidos nos artigos 60.º e 65.º do Regulamento (CE) n.º 73/2009, em conformidade com o artigo 28.º, n.º 1, desse regulamento.
+4. Não pode fixar-se uma dimensão mínima para o estabelecimento dos direitos especiais referidos nos artigos 60.º e 65.º do Regulamento (CE) n.º 73/2009, em conformidade com o artigo 28.º, n.º 1, desse regulamento.

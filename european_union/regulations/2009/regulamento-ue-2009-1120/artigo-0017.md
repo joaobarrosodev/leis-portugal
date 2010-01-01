@@ -6,6 +6,6 @@
 
 3. Quando um agricultor que possua direitos ao pagamento solicitar que lhe sejam atribuídos direitos ao pagamento provenientes da reserva nacional, pode receber um número de direitos ao pagamento inferior ou igual ao número de hectares de que disponha para os quais não possua qualquer direito ao pagamento.
 
-O valor unitário de cada direito ao pagamento que o agricultor já possua pode ser aumentado.
+3. O valor unitário de cada direito ao pagamento que o agricultor já possua pode ser aumentado.
 
 4. O valor de cada direito ao pagamento recebido em conformidade com os n.^os^ 2 ou 3, com exclusão do segundo parágrafo do n.º 3, é calculado dividindo pelo número de direitos a atribuir um montante de referência, estabelecido pelo Estado-Membro de acordo com critérios objectivos e de modo a garantir igualdade de tratamento dos agricultores e a evitar distorções do mercado e da concorrência.

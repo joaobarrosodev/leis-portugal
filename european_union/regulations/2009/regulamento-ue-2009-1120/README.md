@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-02 | Regulamento (CE) n. o 1120/2009 da Comissão de 29 de Outubro de 2009 |
+| 2010-01-01 | Regulamento (UE) n. o 730/2010 |

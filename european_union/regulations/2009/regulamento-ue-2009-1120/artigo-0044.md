@@ -10,6 +10,6 @@ b) O apoio eventualmente já concedido ao abrigo de outros instrumentos de apoio
 
 3. A Comissão avalia a conformidade com o Regulamento (CE) n.º 73/2009 e com o presente regulamento das propostas, que lhe sejam comunicadas pelos Estados-Membros, de medidas de apoio específico aos agricultores que exerçam actividades agrícolas específicas que resultem em benefícios agro-ambientais suplementares.
 
-Se considerar que as medidas propostas estão conformes, a Comissão aprova-as, nos termos do artigo 68.º, n.º 2, alínea a), subalínea ii), do Regulamento (CE) n.º 73/2009, no prazo máximo de quatro meses a contar da recepção das informações previstas no artigo 50.º, n.º 3, do presente regulamento.
+3. Se considerar que as medidas propostas estão conformes, a Comissão aprova-as, nos termos do artigo 68.º, n.º 2, alínea a), subalínea ii), do Regulamento (CE) n.º 73/2009, no prazo máximo de quatro meses a contar da recepção das informações previstas no artigo 50.º, n.º 3, do presente regulamento.
 
-Se considerar que as medidas propostas não estão conformes, a Comissão solicita aos Estados-Membros que as revejam em conformidade e lhe comuniquem as medidas revistas. Caso considere que foram adequadamente revistas, a Comissão aprova as medidas.
+3. Se considerar que as medidas propostas não estão conformes, a Comissão solicita aos Estados-Membros que as revejam em conformidade e lhe comuniquem as medidas revistas. Caso considere que foram adequadamente revistas, a Comissão aprova as medidas.

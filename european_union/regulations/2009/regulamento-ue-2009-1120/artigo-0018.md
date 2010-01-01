@@ -2,9 +2,9 @@
 
 1. Sempre que um Estado-Membro recorra à possibilidade prevista no artigo 41.º, n.º 3, do Regulamento (CE) n.º 73/2009, pode, nomeadamente, atribuir, mediante pedido nesse sentido, em conformidade com o presente artigo, direitos ao pagamento a agricultores, nas zonas em causa, que declarem menos hectares do que o número correspondente aos direitos ao pagamento que lhes tenham sido atribuídos em conformidade com os artigos 43.º e 59.º do Regulamento (CE) n.º 1782/2003.
 
-Nesse caso, o agricultor cede à reserva nacional todos os direitos ao pagamento que possua ou que lhe deveriam ter sido atribuídos, excepto os direitos ao pagamento subordinados às condições referidas no artigo 44.º do Regulamento (CE) n.º 73/2009.
+1. Nesse caso, o agricultor cede à reserva nacional todos os direitos ao pagamento que possua ou que lhe deveriam ter sido atribuídos, excepto os direitos ao pagamento subordinados às condições referidas no artigo 44.º do Regulamento (CE) n.º 73/2009.
 
-Para efeitos do presente artigo, entende-se por «direitos ao pagamento» unicamente os direitos ao pagamento atribuídos pelo Estado-Membro no primeiro ano de aplicação do regime de pagamento único, incluindo anos de integração de apoios associados.
+1. Para efeitos do presente artigo, entende-se por «direitos ao pagamento» unicamente os direitos ao pagamento atribuídos pelo Estado-Membro no primeiro ano de aplicação do regime de pagamento único, incluindo anos de integração de apoios associados.
 
 2. O número de direitos ao pagamento atribuídos, provenientes da reserva nacional, deve ser igual ao número de hectares declarados pelo agricultor no ano do pedido.
 

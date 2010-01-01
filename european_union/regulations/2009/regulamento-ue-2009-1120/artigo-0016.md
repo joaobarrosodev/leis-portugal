@@ -8,7 +8,7 @@ b) No caso da venda de direitos ao pagamento com terras, até 10 % do valor de c
 
 c) No caso da venda de direitos ao pagamento com a totalidade da exploração, até 5 % do valor de cada direito ao pagamento e/ou o montante equivalente, expresso em número de direitos ao pagamento.
 
-No caso da venda de direitos ao pagamento, com ou sem terras, a um agricultor que inicie a sua actividade agrícola e no caso de uma herança ou herança antecipada de direitos ao pagamento, não é efectuada qualquer retenção.
+1. No caso da venda de direitos ao pagamento, com ou sem terras, a um agricultor que inicie a sua actividade agrícola e no caso de uma herança ou herança antecipada de direitos ao pagamento, não é efectuada qualquer retenção.
 
 2. Ao fixar as percentagens referidas no n.º 1, o Estado-Membro pode diferenciar a percentagem aplicável em qualquer dos casos referidos no n.º 1, alíneas a), b) e c), de acordo com critérios objectivos e de modo a garantir igualdade de tratamento dos agricultores e a evitar distorções do mercado e da concorrência.
 
