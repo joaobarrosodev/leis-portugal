@@ -16,4 +16,10 @@ f) Contribuir para o trabalho dos Estados-Membros e da Comissão em matéria de 
 
 g) Contribuir para a coordenação das acções de formação de inspectores e para o intercâmbio de experiências entre Estados-Membros;
 
-h) Coordenar as operações de combate à pesca ilegal, não declarada e não regulamentada, em conformidade com as normas comunitárias.
+h) Coordenar as operações de combate à pesca ilegal, não declarada e não regulamentada, em conformidade com as normas comunitárias;
+
+i) Contribuir para a execução uniforme do regime de controlo da Política Comum das Pescas, incluindo, designadamente:
+
+— a organização da coordenação operacional das actividades de controlo dos Estados-Membros para a execução de programas específicos de controlo, programas de controlo da pesca ilegal não declarada e não regulamentada (INN) e programas internacionais de controlo,
+
+— as inspecções necessárias à realização das tarefas da Agência nos termos do artigo 17.º-A.
