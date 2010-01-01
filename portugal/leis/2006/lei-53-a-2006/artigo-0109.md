@@ -1,6 +1,6 @@
 ###### Artigo 109.º — Regularização de responsabilidades
 
-Fica o Governo autorizado, através do ministro responsável pela área das finanças, com a faculdade de delegação, a regularizar responsabilidades decorrentes de situações do passado, com sujeição ao limite estabelecido no n.º 2 do artigo 110.º, designadamente as seguintes:
+Fica o Governo autorizado, através do ministro responsável pela área das finanças, com a faculdade de delegação, a regularizar responsabilidades decorrentes de situações do passado, com sujeição ao limite estabelecido no no n.º 2 do artigo 119.º, designadamente as seguintes:
 
 a) Execução de contratos de garantia ou de outras obrigações assumidas por serviços e organismos dotados de autonomia administrativa e financeira extintos ou a extinguir em 2007;
 
@@ -31,3 +31,5 @@ n) Regularização de responsabilidades que tenham sido contraídas até 31 de D
 o) Regularização, perante a Parque Expo 98, S. A., de responsabilidades do Estado no âmbito das actividades dos comissariados de Portugal nas exposições internacionais de Taejon de 1993 e de Lisboa de 1998, até ao limite de 5,7 milhões de euros.
 
 p) Cumprimento das obrigações assumidas pelo Estado no âmbito do acordo de accionistas da PETROGAL, S. A., celebrado em 21 de Dezembro de 1998, até ao limite de 49,9 milhões euros.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13/2007 - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2007-518011), produz efeitos a partir de 2007-01-01

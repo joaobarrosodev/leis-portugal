@@ -122,6 +122,20 @@
 
 [Artigo 52.º — Alteração ao Código do Imposto sobre o Rendimento das Pessoas Colectivas](artigo-0052.md)
 
+[Artigo 53.º — Aditamento ao Código do IRC](artigo-0053.md)
+
+[Artigo 54.º — Incentivo à renovação de frotas](artigo-0054.md)
+
+[Artigo 55.º — Alteração a legislação complementar no âmbito do IRC](artigo-0055.md)
+
+[Artigo 56.º — Autorizações legislativas no âmbito do IRC](artigo-0056.md)
+
+[Artigo 57.º — Disposições transitórias no âmbito do IRC](artigo-0057.md)
+
+[Artigo 58.º — Revogação de normas no âmbito do IRC](artigo-0058.md)
+
+[Artigo 59.º — Regra especial de produção de efeitos no âmbito do IRC](artigo-0059.md)
+
 ### Capítulo VII — Impostos indirectos
 
 #### Secção I — Imposto sobre o valor acrescentado
@@ -187,6 +201,26 @@
 #### Secção II — Imposto municipal sobre as transmissões onerosas de imóveis
 
 [Artigo 80.º — Alteração ao Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis](artigo-0080.md)
+
+#### Secção III — Imposto municipal sobre veículos
+
+[Artigo 81.º — Alteração ao Regulamento do Imposto Municipal sobre Veículos](artigo-0081.md)
+
+### Capítulo X — Benefícios fiscais
+
+[Artigo 82.º — Alteração ao Estatuto dos Benefícios Fiscais](artigo-0082.md)
+
+[Artigo 83.º — Aditamento ao EBF](artigo-0083.md)
+
+[Artigo 84.º — Regime fiscal específico na transferência de património edificado do IGFSS e do IGAPHE](artigo-0084.md)
+
+[Artigo 85.º — Alteração a legislação complementar no âmbito dos benefícios fiscais](artigo-0085.md)
+
+[Artigo 86.º — Autorização legislativa no âmbito dos benefícios fiscais](artigo-0086.md)
+
+[Artigo 87.º — Revogação de normas no âmbito dos benefícios fiscais](artigo-0087.md)
+
+[Artigo 88.º — Disposições transitórias no âmbito dos benefícios fiscais](artigo-0088.md)
 
 ### Capítulo XI — Procedimento, processo e infracções tributárias
 
@@ -363,3 +397,7 @@
 [Artigo 162.º — Autorização legislativa no âmbito do cadastro do contribuinte](artigo-0162.md)
 
 [Artigo 163.º — Entrada em vigor](artigo-0163.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Quadro de alterações e transferências orçamentais (a que se refere o artigo 6.º)](anexo/anexo.md)

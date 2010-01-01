@@ -1,7 +1,9 @@
 ###### Artigo 108.º — Aquisição de activos e assunção de passivos e responsabilidades
 
-Fica o Governo autorizado, através do ministro responsável pela área das finanças, com a faculdade de delegação e sujeito ao limite estabelecido no n.º 2 do artigo 110.º:
+Fica o Governo autorizado, através do ministro responsável pela área das finanças, com a faculdade de delegação e sujeito ao limite estabelecidono n.º 2 do artigo 119.º;
 
 a) A adquirir créditos de empresas públicas, no contexto de planos estratégicos de reestruturação e de saneamento financeiro;
 
 b) A assumir passivos e responsabilidades de empresas públicas e de estabelecimentos fabris das Forças Armadas, no contexto de planos estratégicos de reestruturação e de saneamento financeiro ou no âmbito de processos de liquidação.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 13/2007 - Diário da República n.º 33/2007, Série I de 2007-02-15](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/13-2007-518011), produz efeitos a partir de 2007-01-01
