@@ -4,7 +4,7 @@
 
 2. Os Estados-Membros devem garantir que não sejam excedidos os níveis de referência em matéria de capacidades de pesca, expressos em GT e kW, estabelecidos em conformidade com o presente artigo e com o artigo 12.º
 
-3. Não é autorizada nenhuma saída da frota apoiada por auxílio público, excepto se for antecedida da retirada da licença de pesca, conforme definida no Regulamento (CE) n.º 1281/2005 ([^10^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0010)) e, se for caso disso, das autorizações de pesca definidas nos regulamentos pertinentes. Sem prejuízo do disposto no n.º 6, não podem ser substituídas as capacidades correspondentes à licença e, eventualmente, às autorizações para as pescarias em causa.
+3. Não é autorizada nenhuma saída da frota apoiada por auxílio público, excepto se for antecedida da retirada da licença de pesca, conforme definida no Regulamento (CE) n.º 1281/2005 ([^10^](http://publications.europa.eu/resource/cellar/f3904cae-0d85-467c-aab3-66032ba326df.0018.03/DOC_1#E0010)) e, se for caso disso, das autorizações de pesca definidas nos regulamentos pertinentes. Sem prejuízo do disposto no n.º 6, não podem ser substituídas as capacidades correspondentes à licença e, eventualmente, às autorizações para as pescarias em causa.
 
 4. Sempre que seja concedido um auxílio público para a retirada de capacidades de pesca superiores às reduções das capacidades necessárias para respeitar os níveis de referência, estabelecidos em conformidade com o presente artigo e com o artigo 12.º, as capacidades retiradas são automaticamente deduzidas dos níveis de referência. Os níveis de referência assim obtidos passam a ser os novos níveis de referência.
 
@@ -18,6 +18,6 @@
 
 Os níveis de referência, estabelecidos em conformidade com o presente artigo e com o artigo 12.º, devem ser adaptados nesse sentido. A capacidade correspondente não necessita de ser tomada em consideração para o estabelecimento do equilíbrio das entradas e saídas pelos Estados-Membros nos termos do artigo 13.º
 
-Na atribuição de capacidades de pesca ao abrigo do presente número, os Estados-Membros darão prioridade à pequena pesca costeira, na acepção do artigo 26.º do Regulamento (CE) n.º 1198/2006 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/bc8ad452-6c64-4541-854a-f7d94d86cec3.0018.03/DOC_1#E0011)).
+Na atribuição de capacidades de pesca ao abrigo do presente número, os Estados-Membros darão prioridade à pequena pesca costeira, na acepção do artigo 26.º do Regulamento (CE) n.º 1198/2006 do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f3904cae-0d85-467c-aab3-66032ba326df.0018.03/DOC_1#E0011)).
 
 7. As regras de execução do presente artigo podem ser adoptadas nos termos do n.º 2 do artigo 30.º

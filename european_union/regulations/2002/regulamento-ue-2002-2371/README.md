@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-12-31 | Regulamento (CE) n.° 2371/2002 do Conselho, de 20 de Dezembro de 2002 |
 | 2003-01-01 | leis-portugal (ato por identificar) |
 | 2007-07-27 | REGULAMENTO (CE) N. o 865/2007 |
+| 2010-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
