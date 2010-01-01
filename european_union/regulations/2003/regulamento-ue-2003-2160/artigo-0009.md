@@ -8,4 +8,4 @@ A autorização poderá ser retirada em conformidade com o mesmo procedimento.
 
 3. As medidas especiais relativas às salmonelas que eram aplicáveis aos animais vivos expedidos para a Finlândia e a Suécia antes da entrada em vigor do presente regulamento continuarão a ser aplicadas como se tivessem sido autorizadas nos termos do n.º 2.
 
-4. Sem prejuízo do disposto no n.º 6 do artigo 5.º, as disposições específicas relativas ao estabelecimento pelos Estados-Membros dos critérios referidos no n.º 5 do artigo 5.º e no n.º 2 do presente artigo podem ser definidas de acordo com o procedimento referido no n.º 2 do artigo 14.º
+4. Sem prejuízo do disposto no n.º 6 do artigo 5.º, as disposições específicas relativas ao estabelecimento pelos Estados-Membros dos critérios referidos no n.º 5 do artigo 5.º e no n.º 2 do presente artigo podem ser definidas pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.

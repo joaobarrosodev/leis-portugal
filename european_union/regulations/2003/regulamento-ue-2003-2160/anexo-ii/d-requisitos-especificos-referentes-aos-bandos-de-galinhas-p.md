@@ -4,7 +4,7 @@
 
 2. Os ovos originários de bandos com estatuto sanitário desconhecido, que sejam suspeitos de estarem infectados, ou que estejam infectados com serótipos de *Salmonella* para os quais tenha sido estabelecido um objectivo de redução, ou que tenham sido identificados como fonte de infecção num surto específico de origem alimentar nos seres humanos, só podem ser utilizados para consumo humano se forem tratados por forma a garantir a destruição de todos os serótipos de *Salmonella* significativos em termos de saúde pública, de acordo com a legislação comunitária em matéria de higiene alimentar.
 
-a) Ser considerados como ovos da classe B, na acepção do n.º 4 do artigo 2.º do Regulamento (CE) n.º 557/2007, de 23 de Maio de 2007, que estabelece as normas de execução do Regulamento (CE) n.º 1028/2006 do Conselho relativo às normas de comercialização dos ovos ([^22^](http://publications.europa.eu/resource/cellar/3d2af07e-c208-473e-9b12-950ca6be7a00.0018.03/DOC_1#E0024));
+a) Ser considerados como ovos da classe B, na acepção do n.º 4 do artigo 2.º do Regulamento (CE) n.º 557/2007, de 23 de Maio de 2007, que estabelece as normas de execução do Regulamento (CE) n.º 1028/2006 do Conselho relativo às normas de comercialização dos ovos ([^24^](http://publications.europa.eu/resource/cellar/be86a299-1d31-48df-9fb2-d548449a35c9.0018.03/DOC_1#E0026));
 
 b) Ser marcados com a indicação referida no artigo 10.º do Regulamento (CE) n.º 557/2007 da Comissão, que os distinga claramente dos ovos da classe A, antes de serem colocados no mercado;
 

@@ -6,7 +6,7 @@ a) A experiência adquirida com as medidas nacionais em vigor; e
 
 b) As informações transmitidas à Comissão ou à Autoridade Europeia para a Segurança dos Alimentos ao abrigo das exigências comunitárias existentes, nomeadamente no âmbito da informação prevista na Directiva 2003/99/CE, especialmente do seu artigo 5.º
 
-Os objectivos, e quaisquer alterações dos mesmos, serão estabelecidos em conformidade com o procedimento previsto no n.º 2 do artigo 14.º
+Os objectivos, e quaisquer alterações dos mesmos, são estabelecidos pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.
 
 2. Os objectivos referidos no n.º 1 serão, pelo menos, constituídos pelos seguintes elementos:
 
@@ -38,7 +38,7 @@ O objectivo comunitário estabelecido para esse período transitório no que se 
 
 O período transitório aplicar-se-á a cada um dos objectivos comunitários para a redução da prevalência de salmonelas nas aves de capoeira. Terá uma duração de três anos em cada caso, a contar da data referida na coluna 5 do quadro constante do anexo I.
 
-a) O anexo I pode ser alterado, em conformidade com o procedimento previsto no n.º 2 do artigo 14.º, para os fins enumerados na alínea b), depois de se terem tomado em consideração, principalmente, os critérios constantes da alínea c).
+[**►M5**](http://publications.europa.eu/resource/celex/32009R0596) a) O anexo I pode ser alterado pela Comissão para os fins enumerados na alínea b), depois de se terem tomado em consideração, principalmente, os critérios constantes da alínea c). Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.**◄**
 
 b) As alterações ao anexo I podem modificar o âmbito dos requisitos relativos ao estabelecimento de objectivos comunitários aditando, restringindo ou modificando:
 
@@ -64,7 +64,7 @@ vi) os progressos tecnológicos, nomeadamente no que se refere à exequibilidade
 
 vii) os requisitos e tendências em matéria de sistemas de criação e de métodos de produção.
 
-7. O anexo III pode ser alterado ou complementado de acordo com o procedimento referido no n.º 2 do artigo 14.º
+7. O anexo III pode ser alterado ou complementado pela Comissão. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 14.º.
 
 8. Ao propor novas metas, a Comissão deverá rever a implementação das metas comunitárias e tomar em consideração esta revisão.
 
