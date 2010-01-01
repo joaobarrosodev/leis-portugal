@@ -12,9 +12,15 @@ b) Tenham sede ou direcção efectiva noutra circunscrição e possuam sucursais
 
 c) Tenham sede ou direcção efectiva fora do território nacional e possuam estabelecimento estável na Região Autónoma da Madeira.
 
-3 - O imposto devido nos termos das alíneas b) e c) do número anterior é determinado pela proporção entre o volume anual correspondente às instalações situadas na Região Autónoma da Madeira e o volume anual, total, de negócios do exercício.
+3 - Incluem-se na noção de representação permanente, um local, ou estaleiro de construção, de instalação ou de montagem e as actividades de coordenação, fiscalização e supervisão em conexão com os mesmos, se a sua duração ou a duração da obra ou da actividade exceder seis meses.
 
-4 - Exceptuam-se do regime previsto no n.º 1 deste artigo as empresas que exerçam actividades financeiras, bem como do tipo 'serviço intragrupo' (centros de coordenação, de tesouraria ou de distribuição), as quais serão tributadas à taxa normal em vigor para a circunscrição fiscal do continente.
+4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
+
+5 - O imposto devido nos termos das alíneas b) e c) do n.º 2 do presente artigo é determinado pela proporção entre o volume anual correspondente às instalações situadas na Região Autónoma da Madeira e o volume anual, total, de negócios do exercício.
+
+6 - Exceptuam-se do regime previsto no n.º 1 deste artigo as empresas que exerçam actividades financeiras, bem como do tipo 'serviço intragrupo' (centros de coordenação, de tesouraria ou de distribuição), as quais serão tributadas à taxa normal em vigor para a circunscrição fiscal do continente.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto Legislativo Regional n.º 34/2009/M - Diário da República n.º 252/2009, Série I de 2009-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/34-2009-482388), em vigor a partir de 2010-01-01
 
 > Alterado pelo/a Artigo 14.º do/a [Decreto Legislativo Regional n.º 45/2008/M - Diário da República n.º 252/2008, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/45-2008-444240), em vigor a partir de 2009-01-01
 
