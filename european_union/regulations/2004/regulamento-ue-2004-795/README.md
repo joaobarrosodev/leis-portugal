@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-01-01 | REGULAMENTO (CE) N. o 1522/2007 |
 | 2008-04-11 | REGULAMENTO (CE) N. o 319/2008 |
 | 2008-11-17 | REGULAMENTO (CE) N. o 1124/2008 |
+| 2010-01-01 | leis-portugal (ato por identificar) |

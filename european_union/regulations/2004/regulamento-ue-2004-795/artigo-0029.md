@@ -1,3 +1,0 @@
-###### Artigo 29.º — Produção de cânhamo
-
-Para efeitos do artigo 52.º do Regulamento (CE) n.º 1782/2003, o pagamento dos direitos referentes às superfícies com cânhamo está sujeito à utilização de sementes das variedades que, em 15 de Março de cada ano relativamente ao qual o pagamento é concedido, constem do «Catálogo comum das variedades das espécies de plantas agrícolas» publicado em conformidade com o artigo 17.º da Directiva 2002/53/CE, com excepção das variedades *Finola* e *Tiborszallasi*. As sementes serão certificadas de acordo com a Directiva 2002/57/CE do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b5868f35-4487-4e19-9a8c-15ec66b330df.0017.03/DOC_1#E0005)).

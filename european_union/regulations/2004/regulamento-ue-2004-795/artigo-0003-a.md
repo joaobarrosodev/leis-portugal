@@ -1,3 +1,0 @@
-###### Artigo 3.ºA — Hectares determinados e animais verificados
-
-Sem prejuízo da aplicação do anexo VII do Regulamento (CE) n.º 1782/2003, o número de hectares ou de animais para os quais tenha sido ou deva ser concedido um pagamento directo no período de referência para ser tomado em consideração para efeitos de estabelecer o montante de referência referido no n.º 1 do artigo 37.º daquele regulamento será o número de hectares ou de animais determinado ou verificado, na acepção das alíneas r) e s) do artigo 2.º do Regulamento (CE) n.º 2419/2001, para cada um dos pagamentos directos referidos no anexo VI do Regulamento (CE) n.º 1782/2003.
