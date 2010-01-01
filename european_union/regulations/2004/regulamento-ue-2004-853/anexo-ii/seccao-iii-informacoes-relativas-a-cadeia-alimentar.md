@@ -36,14 +36,6 @@ b) As informações não precisam de ser fornecidas como excerto integral dos re
 
 6. A chegada ao matadouro de qualquer animal sem informações sobre a cadeia alimentar deve ser imediatamente notificada ao veterinário oficial. O animal só pode ser abatido depois de o veterinário oficial ter dado a sua autorização.
 
-7. Se a autoridade competente o permitir, as informações relativas à cadeia alimentar podem acompanhar os animais aos quais se referem, e não chegar com uma antecedência de 24 horas, quando se tratar de:
-
-a) Suínos, aves de capoeira ou caça de criação que tenham sido submetidos a uma inspecção *ante mortem* na exploração de proveniência, desde que acompanhados de um certificado assinado pelo veterinário declarando que examinou os animais na exploração e os considerou saudáveis;
-
-b) Solípedes domésticos;
-
-c) Animais que tenham sido submetidos a abate de emergência, desde que acompanhados de uma declaração assinada pelo veterinário que registe o resultado positivo da inspecção *ante mortem*;
-
-d) Animais que não tenham vindo directamente da exploração de proveniência para o matadouro.
+7. Se a autoridade competente o permitir e desde que não sejam postos em risco os objectivos do presente regulamento, as informações sobre a cadeia alimentar podem chegar ao matadouro num prazo inferior a 24 horas antes da chegada dos animais de todas as espécies a que se referem ou acompanhar os animais aquando da sua chegada ao matadouro.
 
 8. Os operadores das empresas do sector alimentar devem verificar os passaportes que acompanham os solípedes domésticos para assegurar que o animal se destina ao abate para o consumo humano. Se aceitarem o animal para o abate, devem entregar o passaporte ao veterinário oficial.

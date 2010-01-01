@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-10-28 | REGULAMENTO (CE) N. o 1020/2008 |
 | 2009-04-20 | REGULAMENTO (CE) n. o 219/2009 |
 | 2009-11-01 | leis-portugal (ato por identificar) |
+| 2010-01-01 | REGULAMENTO (CE) N. o 1161/2009 |
