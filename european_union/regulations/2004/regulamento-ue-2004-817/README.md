@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-01-01 | leis-portugal (ato por identificar) |
+| 2010-01-01 | leis-portugal (ato por identificar) |
