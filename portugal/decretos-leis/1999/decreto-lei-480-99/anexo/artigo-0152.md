@@ -2,6 +2,8 @@
 
 1 - Quando o direito a pensão caducar em razão da idade, morte, segundas núpcias ou união de facto, a entidade responsável deve requerer que seja declarada a caducidade, apresentando os respectivos meios de prova.
 
-2 - Em caso de morte, o processo vai com vista ao Ministério Público para os efeitos do disposto nos artigos 142.º e 144.º; nos demais casos, o juiz ouve a parte contrária e o Ministério Público.
+2 - Em caso de morte do sinistrado, o processo vai com vista ao Ministério Público para os efeitos do disposto nos artigos 142.º e 144.º; nos demais casos, o juiz ouve a parte contrária e o Ministério Público.
 
 3 - Produzida a prova requerida e realizadas as diligências oficiosamente ordenadas, se verificar que não há pensões, indemnizações ou quaisquer outras prestações a satisfazer, o juiz decide o incidente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01

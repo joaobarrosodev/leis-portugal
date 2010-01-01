@@ -17,3 +17,5 @@ f) Do despacho que, nos termos do n.º 2 do artigo 115.º, recuse a homologaçã
 g) Dos despachos proferidos depois da decisão final.
 
 2 - Sobem ainda imediatamente os agravos cuja retenção os tornaria absolutamente inúteis.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01

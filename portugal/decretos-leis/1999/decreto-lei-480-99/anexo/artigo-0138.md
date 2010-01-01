@@ -1,5 +1,7 @@
 ###### Artigo 138.º — Requerimento de junta médica
 
-1 - Quando não se conformar com o resultado do exame realizado na fase conciliatória do processo, a parte requer na petição inicial ou na contestação exame por junta médica.
+1 - Quando não se conformar com o resultado da perícia realizada na fase conciliatória do processo, a parte requer, na petição inicial ou na contestação, perícia por junta médica.
 
-2 - Se na tentativa de conciliação apenas tiver havido discordância quanto à questão da incapacidade, o pedido de junta médica é deduzido em requerimento a apresentar no prazo a que se refere o n.º 1 do artigo 119.º; se não for apresentado, o juiz profere decisão sobre o mérito, fixando a natureza e grau de desvalorização e o valor da causa, observando-se o disposto no n.º 3 do artigo 73.º
+2 - Se na tentativa de conciliação apenas tiver havido discordância quanto à questão da incapacidade, o pedido de junta médica é deduzido em requerimento a apresentar no prazo a que se refere o n.º 1 do artigo 119.º; se não for apresentado, o juiz profere decisão sobre o mérito, fixando a natureza e grau de incapacidade e o valor da causa, observando-se o disposto no n.º 3 do artigo 73.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01

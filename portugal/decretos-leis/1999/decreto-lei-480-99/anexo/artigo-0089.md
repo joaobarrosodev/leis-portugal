@@ -9,3 +9,5 @@ b) Opor-se o credor, expressamente e por escrito, a que o devedor seja executado
 c) Haver previamente o devedor nomeado bens à penhora, livres e desembaraçados, de valor suficiente para se obter o pagamento da dívida e das custas.
 
 2 - A execução inicia-se com a nomeação de bens à penhora ou com o requerimento previsto no n.º 2 do artigo seguinte.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
