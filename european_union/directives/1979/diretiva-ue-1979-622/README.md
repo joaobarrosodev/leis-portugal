@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1979-07-17 | Directiva 79/622/CEE do Conselho, de 25 de Junho de 1979 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
