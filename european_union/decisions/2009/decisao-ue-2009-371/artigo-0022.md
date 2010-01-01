@@ -4,15 +4,15 @@
 
 a) A Eurojust;
 
-b) O Organismo Europeu de Luta Antifraude (OLAF) [([^10])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr10-L_2009121PT.01003701-E0010);
+b) O Organismo Europeu de Luta Antifraude (OLAF) ([^10^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0010));
 
-c) A Agência Europeia de Gestão da Cooperação Operacional nas Fronteiras Externas dos Estados-Membros da União Europeia (Frontex) [([^11])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr11-L_2009121PT.01003701-E0011);
+c) A Agência Europeia de Gestão da Cooperação Operacional nas Fronteiras Externas dos Estados-Membros da União Europeia (Frontex) ([^11^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0011));
 
 d) A Academia Europeia de Polícia (AEP);
 
 e) O Banco Central Europeu;
 
-f) O Observatório Europeu da Droga e da Toxicodependência (OEDT) [([^12])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr12-L_2009121PT.01003701-E0012).
+f) O Observatório Europeu da Droga e da Toxicodependência (OEDT) ([^12^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0012)).
 
 2. A Europol celebra acordos ou convénios de ordem prática com as entidades referidas no n.º 1. Esses acordos ou convénios de ordem prática podem incidir sobre o intercâmbio de informações operacionais, estratégicas ou técnicas, incluindo dados pessoais e informações classificadas. Estes acordos ou convénios de ordem prática apenas podem ser celebrados após aprovação pelo Conselho de Administração, e, no que diz respeito ao intercâmbio de dados pessoais, após parecer da Instância Comum de Controlo.
 

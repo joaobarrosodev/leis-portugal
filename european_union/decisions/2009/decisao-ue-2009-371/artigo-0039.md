@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Pessoal
 
-1. O Estatuto dos funcionários das Comunidades Europeias e o Regime aplicável aos outros agentes das Comunidades Europeias (a seguir designado respectivamente «Estatuto dos funcionários» e «Regime aplicável aos outros agentes») estabelecido pelo Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho [([^14])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr14-L_2009121PT.01003701-E0014) e as regras de execução dessas disposições adoptadas conjuntamente pelas instituições das Comunidades Europeias são aplicáveis ao Director, aos Directores-Adjuntos e ao pessoal da Europol contratado depois da data de aplicação da presente decisão.
+1. O Estatuto dos funcionários das Comunidades Europeias e o Regime aplicável aos outros agentes das Comunidades Europeias (a seguir designado respectivamente «Estatuto dos funcionários» e «Regime aplicável aos outros agentes») estabelecido pelo Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0014)) e as regras de execução dessas disposições adoptadas conjuntamente pelas instituições das Comunidades Europeias são aplicáveis ao Director, aos Directores-Adjuntos e ao pessoal da Europol contratado depois da data de aplicação da presente decisão.
 
 2. Para efeitos da aplicação do Estatuto dos funcionários e do Regime aplicável aos outros agentes, a Europol é uma agência na acepção do n.º 2 do artigo 1.º-A do Estatuto dos funcionários.
 

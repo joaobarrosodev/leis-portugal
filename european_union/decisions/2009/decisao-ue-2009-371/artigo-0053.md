@@ -6,4 +6,4 @@
 
 3. A pessoa lesada tem o direito de exigir que a Europol se abstenha de exercer uma acção ou de a ela renunciar.
 
-4. Os tribunais nacionais dos Estados-Membros competentes para apreciar os litígios que impliquem a responsabilidade da Europol prevista no presente artigo são determinados por referência às disposições aplicáveis do Regulamento (CE) n.º 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial [([^22])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr22-L_2009121PT.01003701-E0022).
+4. Os tribunais nacionais dos Estados-Membros competentes para apreciar os litígios que impliquem a responsabilidade da Europol prevista no presente artigo são determinados por referência às disposições aplicáveis do Regulamento (CE) n.º 44/2001 do Conselho, de 22 de Dezembro de 2000, relativo à competência judiciária, ao reconhecimento e à execução de decisões em matéria civil e comercial ([^22^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0022)).

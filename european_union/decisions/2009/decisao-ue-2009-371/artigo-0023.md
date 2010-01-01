@@ -4,7 +4,7 @@
 
 a) Estados terceiros;
 
-b) Organizações, tais como: i) Organizações internacionais e organismos de direito público por elas tuteladas; ii) Outros organismos de direito público constituídos com base em acordos celebrados entre dois ou mais Estados; e iii) A Organização Internacional de Polícia Criminal (Interpol).
+b) Organizações, tais como:
 
 i) Organizações internacionais e organismos de direito público por elas tuteladas;
 

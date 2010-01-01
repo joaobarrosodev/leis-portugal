@@ -2,7 +2,7 @@
 
 1. O Director executa o orçamento da Europol.
 
-2. Até 28 de Fevereiro seguinte ao último exercício financeiro, o contabilista da Europol comunica ao contabilista da Comissão as contas provisórias, acompanhadas do relatório sobre a gestão orçamental e financeira desse exercício. O contabilista da Comissão consolida as contas provisórias das instituições e dos organismos descentralizados nos termos do artigo 128.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^16])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr16-L_2009121PT.01003701-E0016).
+2. Até 28 de Fevereiro seguinte ao último exercício financeiro, o contabilista da Europol comunica ao contabilista da Comissão as contas provisórias, acompanhadas do relatório sobre a gestão orçamental e financeira desse exercício. O contabilista da Comissão consolida as contas provisórias das instituições e dos organismos descentralizados nos termos do artigo 128.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^16^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0016)).
 
 3. Até 31 de Março seguinte ao último exercício financeiro, o contabilista da Comissão comunica ao Tribunal de Contas as contas provisórias da Europol, acompanhadas de um relatório sobre a gestão orçamental e financeira desse exercício. O relatório sobre a gestão orçamental e financeira do exercício é igualmente enviado ao Parlamento Europeu e ao Conselho.
 

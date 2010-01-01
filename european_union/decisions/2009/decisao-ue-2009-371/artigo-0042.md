@@ -1,6 +1,6 @@
 ###### Artigo 42.º — Orçamento
 
-1. Sem prejuízo de outro tipo de receitas, as receitas da Europol são constituídas por uma subvenção da Comunidade inscrita no orçamento geral da União Europeia (secção «Comissão») a partir da data de aplicação da presente decisão. O financiamento da Europol está sujeito a um acordo entre o Parlamento Europeu e o Conselho (a seguir designada «autoridade orçamental») previsto no Acordo Interinstitucional de 17 de Maio de 2006 entre o Parlamento Europeu, o Conselho e a Comissão sobre a disciplina orçamental e a boa gestão financeira [([^15])](http://publications.europa.eu/resource/cellar/be6f8698-9fe8-423e-8678-b347f1611d6a.0018.02/DOC_1#ntr15-L_2009121PT.01003701-E0015).
+1. Sem prejuízo de outro tipo de receitas, as receitas da Europol são constituídas por uma subvenção da Comunidade inscrita no orçamento geral da União Europeia (secção «Comissão») a partir da data de aplicação da presente decisão. O financiamento da Europol está sujeito a um acordo entre o Parlamento Europeu e o Conselho (a seguir designada «autoridade orçamental») previsto no Acordo Interinstitucional de 17 de Maio de 2006 entre o Parlamento Europeu, o Conselho e a Comissão sobre a disciplina orçamental e a boa gestão financeira ([^15^](http://publications.europa.eu/resource/cellar/fddb3291-fa69-439b-8491-0caa6294ad56.0001.03/DOC_1#E0015)).
 
 2. As despesas da Europol incluem as despesas de pessoal, administrativas, de infra-estruturas e de funcionamento.
 
