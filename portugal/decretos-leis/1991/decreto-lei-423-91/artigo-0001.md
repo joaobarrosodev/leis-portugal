@@ -18,4 +18,6 @@ c) Não terem obtido efectiva reparação do dano em execução de sentença con
 
 6 - Quando o acto intencional de violência configure um crime contra a liberdade e autodeterminação sexual, pode ser dispensada a verificação do requisito previsto na alínea a) do n.º 1 se circunstâncias excepcionais e devidamente fundamentadas assim o aconselharem.
 
+> Revogado pelo/a Artigo 25.º do/a [Lei n.º 104/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/104-2009-489757), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2006 - Diário da República n.º 140/2006, Série I de 2006-07-21](https://diariodarepublica.pt/dr/detalhe/lei/31-2006-539243), em vigor a partir de 2006-07-22

@@ -10,4 +10,6 @@
 
 5 - Em caso de urgência, pode ser requerida a concessão de uma provisão por conta da indemnização a fixar posteriormente, de montante não superior a um quarto do limite máximo.
 
+> Revogado pelo/a Artigo 25.º do/a [Lei n.º 104/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/104-2009-489757), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2006 - Diário da República n.º 140/2006, Série I de 2006-07-21](https://diariodarepublica.pt/dr/detalhe/lei/31-2006-539243), em vigor a partir de 2006-07-22

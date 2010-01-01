@@ -12,6 +12,8 @@
 
 7 - No caso de não ter sido concedida qualquer indemnização no processo penal ou fora dele por facto unicamente imputável ao requerente, nomeadamente por não ter deduzido pedido de indemnização cível ou por dele ter desistido, o limite máximo do montante da indemnização a conceder pelo Estado é reduzido para metade, salvo quando circunstâncias excepcionais e devidamente fundamentadas aconselhem o contrário.
 
+> Revogado pelo/a Artigo 25.º do/a [Lei n.º 104/2009 - Diário da República n.º 178/2009, Série I de 2009-09-14](https://diariodarepublica.pt/dr/detalhe/lei/104-2009-489757), em vigor a partir de 2010-01-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 303/2007 - Diário da República n.º 163/2007, Série I de 2007-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/303-2007-640911), em vigor a partir de 2008-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2006 - Diário da República n.º 140/2006, Série I de 2006-07-21](https://diariodarepublica.pt/dr/detalhe/lei/31-2006-539243), em vigor a partir de 2006-07-22
