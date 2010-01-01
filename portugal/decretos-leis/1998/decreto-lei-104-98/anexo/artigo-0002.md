@@ -8,10 +8,16 @@ a) A Secção Regional do Norte, com sede no Porto e área de actuação corresp
 
 b) A Secção Regional do Centro, com sede em Coimbra e área de actuação correspondente aos distritos de Aveiro, Castelo Branco, Coimbra Guarda, Leiria e Viseu;
 
-c) A Secção Regional do Sul, com sede em Lisboa e área de actuação correspondente aos distritos de Beja, Évora, Faro, Lisboa, Portalegre, Santarém e Setúbal.
+c) A Secção Regional do Sul, com sede em Lisboa e área de actuação correspondente aos distritos de Beja, Évora, Faro, Lisboa, Portalegre, Santarém e Setúbal;
 
-3 - As Regiões Autónomas dos Açores e da Madeira constituem, cada uma secção regional.
+d) A secção regional da Região Autónoma dos Açores;
+
+e) A secção regional da Região Autónoma da Madeira.
+
+3 - (Revogado.)
 
 4 - A Ordem pode criar, sempre que necessário, delegações ou outras formas de representação no território nacional.
 
-5 - Os enfermeiros que exercem a sua profissão no território de Macau devem estar inscritos na Secção Regional do Sul, em Lisboa, quando não estiverem inscritos noutra secção regional.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

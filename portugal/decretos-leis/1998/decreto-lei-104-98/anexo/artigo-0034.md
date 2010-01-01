@@ -16,20 +16,26 @@ e) Elaborar e apresentar à aprovação o plano de actividades e o orçamento pa
 
 f) Submeter à aprovação o relatório e contas relativos ao ano civil anterior até 31 de Março do seguinte;
 
-g) Receber e instruir os pedidos de inscrição e promover o registo dos membros;
+g) Deliberar sobre a aceitação e recusa de inscrição como membro efectivo da Ordem;
 
-h) Organizar e dirigir os serviços administrativos;
+h) Promover o registo dos membros efectivos, emitir as cédulas profissionais e proceder à respectiva revalidação;
 
-i) Acompanhar o exercício profissional na área da respectiva secção regional;
+i) Garantir as condições necessárias à efectivação do processo de certificação individual de competências;
 
-j) Promover acções disciplinares, através do conselho jurisdicional regional ou do conselho jurisdicional nacional;
+j) Organizar e dirigir os serviços administrativos;
 
-l) Enviar anualmente ao conselho directivo nacional um relatório sobre o exercício da enfermagem na respectiva região;
+l) Acompanhar o exercício profissional na área da respectiva secção regional;
 
-m) Pronunciar-se sobre todos os assuntos que lhe sejam cometidos;
+m) Promover acções disciplinares, através do conselho jurisdicional regional ou do conselho jurisdicional nacional;
 
-n) Cooperar com todos os órgãos regionais e nacionais na prossecução das atribuições da Ordem;
+n) Enviar anualmente ao conselho directivo nacional um relatório sobre o exercício da enfermagem na respectiva região;
 
-o) Velar pela dignidade dos enfermeiros e assegurar o respeito pelos seus direitos, liberdades e garantias a nível regional;
+o) Pronunciar-se sobre todos os assuntos que lhe sejam cometidos;
 
-p) Velar pela qualidade dos serviços de enfermagem prestados à população e promover as medidas que considere pertinentes a nível regional.
+p) Cooperar com todos os órgãos regionais e nacionais na prossecução das atribuições da Ordem;
+
+q) Velar pela dignidade dos enfermeiros e assegurar o respeito pelos seus direitos, liberdades e garantias a nível regional;
+
+r) Velar pela qualidade dos serviços de enfermagem prestados à população e promover as medidas que considere pertinentes a nível regional.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

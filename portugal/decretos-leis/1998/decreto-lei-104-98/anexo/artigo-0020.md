@@ -14,30 +14,34 @@ e) Executar as deliberações da assembleia geral;
 
 f) Elaborar e submeter à aprovação da assembleia geral o plano de actividades, o orçamento, o relatório e as contas anuais;
 
-g) Deliberar sobre os pedidos de inscrição na Ordem, emitir as cédulas profissionais e proceder à respectiva revalidação;
+g) Atribuir a qualidade de membro correspondente;
 
 h) Promover a cobrança das receitas e autorizar as despesas, aceitar doações e legados feitos à Ordem;
 
 i) Desenvolver as relações da Ordem com instituições nacionais ou estrangeiras da mesma natureza;
 
-j) Propor à aprovação da assembleia geral o valor das quotas, taxas e outros encargos a pagar pelos membros da Ordem;
+j) Propor à aprovação da assembleia geral a criação de novas especialidades;
 
-l) Elaborar e manter actualizados os ficheiros dos membros da Ordem;
+l) Propor à aprovação da assembleia geral o valor das quotas, taxas e outros encargos a pagar pelos membros da Ordem;
 
-m) Administrar o património da Ordem;
+m) Elaborar e manter actualizados os ficheiros dos membros da Ordem;
 
-n) Elaborar e propor, após audição dos conselhos regionais e parecer do conselho jurisdicional, os regulamentos necessários à execução do presente Estatuto e à prossecução das atribuições da Ordem, para aprovação pela assembleia geral;
+n) Administrar o património da Ordem;
 
-o) Elaborar e aprovar o seu regulamento interno;
+o) Elaborar e propor, após audição dos conselhos regionais e parecer do conselho jurisdicional, os regulamentos necessários à execução do presente Estatuto e à prossecução das atribuições da Ordem, para aprovação pela assembleia geral;
 
-p) Organizar e fazer publicar uma revista periódica como órgão informativo da Ordem;
+p) Elaborar e aprovar o seu regulamento interno;
 
-q) Promover a realização de congressos, conferências, seminários e outras actividades científicas que visem o desenvolvimento da enfermagem, em colaboração com os conselhos directivos regionais, podendo incluir outras organizações profissionais;
+q) Organizar e fazer publicar uma revista periódica como órgão informativo da Ordem;
 
-r) Designar enfermeiros que, em representação da Ordem, devem integrar comissões eventuais ou permanentes;
+r) Promover a realização de congressos, conferências, seminários e outras actividades científicas que visem o desenvolvimento da enfermagem, em colaboração com os conselhos directivos regionais, podendo incluir outras organizações profissionais;
 
-s) Constituir comissões para a execução de tarefas ou estudos sobre assuntos de interesse da Ordem;
+s) Designar enfermeiros que, em representação da Ordem, devem integrar comissões eventuais ou permanentes;
 
-t) Exercer as demais competências que a lei ou os regulamentos lhe atribuam.
+t) Constituir comissões para a execução de tarefas ou estudos sobre assuntos de interesse da Ordem;
+
+u) Exercer as demais competências que a lei ou os regulamentos lhe atribuam.
 
 2 - O conselho directivo pode delegar em alguns dos seus membros qualquer das competências indicadas no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

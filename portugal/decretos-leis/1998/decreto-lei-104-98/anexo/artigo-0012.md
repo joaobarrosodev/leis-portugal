@@ -26,4 +26,8 @@ l) Tomar posição sobre o exercício da profissão, estatuto e garantias dos en
 
 m) Pronunciar-se sobre questões de natureza científica, técnica e profissional;
 
-n) Deliberar sobre todos os assuntos que não estejam compreendidos nas competências específicas dos restantes órgãos da Ordem.
+n) Aprovar novas especialidades, mediante proposta do conselho directivo;
+
+o) Deliberar sobre todos os assuntos que não estejam compreendidos nas competências específicas dos restantes órgãos da Ordem.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

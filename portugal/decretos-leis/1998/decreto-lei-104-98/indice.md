@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DA ORDEM DOS ENFERMEIROS
 
 ### Capítulo I — Disposições gerais
@@ -40,6 +42,14 @@
 
 [Artigo 9.º — Suspensão e exclusão de membros](anexo/artigo-0009.md)
 
+### Capítulo III — Organização
+
+[Artigo 10.º — Órgãos](anexo/artigo-0010.md)
+
+#### Secção I — Órgãos nacionais da ordem
+
+##### Subsecção I — A assembleia geral
+
 [Artigo 11.º — Composição](anexo/artigo-0011.md)
 
 [Artigo 12.º — Competência](anexo/artigo-0012.md)
@@ -52,15 +62,11 @@
 
 [Artigo 16.º — Funcionamento e validade das deliberações](anexo/artigo-0016.md)
 
-### Capítulo III — Organização
-
 [Artigo 17.º — Mesa da assembleia geral](anexo/artigo-0017.md)
 
-#### Secção I — Órgãos nacionais da ordem
-
-##### Subsecção I — A assembleia geral
-
 [Artigo 18.º — Competência dos membros da mesa](anexo/artigo-0018.md)
+
+##### Subsecção II — Do conselho directivo
 
 [Artigo 19.º — Composição](anexo/artigo-0019.md)
 
@@ -68,49 +74,65 @@
 
 [Artigo 21.º — Funcionamento](anexo/artigo-0021.md)
 
+##### Subsecção III — Do bastonário
+
 [Artigo 22.º — Bastonário da Ordem](anexo/artigo-0022.md)
 
 [Artigo 23.º — Competência](anexo/artigo-0023.md)
+
+##### Subsecção IV — Conselho jurisdicional
 
 [Artigo 24.º — Composição](anexo/artigo-0024.md)
 
 [Artigo 25.º — Competência](anexo/artigo-0025.md)
 
-##### Subsecção II — Do conselho directivo
-
 [Artigo 26.º — Funcionamento](anexo/artigo-0026.md)
+
+##### Subsecção V — Conselho fiscal
 
 [Artigo 27.º — Composição](anexo/artigo-0027.md)
 
 [Artigo 28.º — Competência](anexo/artigo-0028.md)
 
-##### Subsecção III — Do bastonário
+##### Subsecção VI — Conselho de enfermagem
 
 [Artigo 29.º — Composição](anexo/artigo-0029.md)
 
 [Artigo 30.º — Competência](anexo/artigo-0030.md)
 
-##### Subsecção IV — Conselho jurisdicional
-
 [Artigo 31.º — Funcionamento](anexo/artigo-0031.md)
+
+[Artigo 31.º-A — Colégios das especialidades](anexo/artigo-0031-a.md)
+
+#### Secção II — Os órgãos regionais
+
+##### Subsecção I — A assembleia regional
 
 [Artigo 32.º — Composição e competência](anexo/artigo-0032.md)
 
 [Artigo 33.º — Funcionamento](anexo/artigo-0033.md)
 
-##### Subsecção V — Conselho fiscal
+##### Subsecção II — Conselho directivo regional
 
 [Artigo 34.º — Composição e competência](anexo/artigo-0034.md)
 
+##### Subsecção III — Conselho jurisdicional regional
+
 [Artigo 35.º — Composição e competência](anexo/artigo-0035.md)
 
-##### Subsecção VI — Conselho de enfermagem
+##### Subsecção IV — Conselho fiscal regional
 
 [Artigo 36.º — Composição e competência](anexo/artigo-0036.md)
 
+##### Subsecção V — Conselho de enfermagem regional
+
 [Artigo 37.º — Composição e competência](anexo/artigo-0037.md)
 
+##### Subsecção VI — Disposições gerais
+
 [Artigo 38.º — Funcionamento dos órgãos regionais](anexo/artigo-0038.md)
+
+### Capítulo IV — Eleições
 
 [Artigo 39.º — Eleições](anexo/artigo-0039.md)
 
@@ -120,39 +142,29 @@
 
 [Artigo 42.º — Data das eleições](anexo/artigo-0042.md)
 
-#### Secção II — Os órgãos regionais
-
-##### Subsecção I — A assembleia regional
+[Artigo 43.º — Organização do processo eleitoral](anexo/artigo-0043.md)
 
 [Artigo 44.º — Assembleia eleitoral](anexo/artigo-0044.md)
 
 [Artigo 45.º — Comissão de fiscalização](anexo/artigo-0045.md)
 
-##### Subsecção II — Conselho directivo regional
-
 [Artigo 46.º — Competência das comissões de fiscalização](anexo/artigo-0046.md)
-
-##### Subsecção III — Conselho jurisdicional regional
 
 [Artigo 47.º — Campanha eleitoral](anexo/artigo-0047.md)
 
-##### Subsecção IV — Conselho fiscal regional
-
 [Artigo 48.º — Recurso](anexo/artigo-0048.md)
-
-##### Subsecção V — Conselho de enfermagem regional
 
 [Artigo 49.º — Proclamação de resultados](anexo/artigo-0049.md)
 
-##### Subsecção VI — Disposições gerais
-
 [Artigo 50.º — Posse dos membros eleitos](anexo/artigo-0050.md)
-
-### Capítulo IV — Eleições
 
 [Artigo 51.º — Renúncia ao cargo](anexo/artigo-0051.md)
 
 [Artigo 52.º — Substituições](anexo/artigo-0052.md)
+
+### Capítulo V — Acção disciplinar
+
+#### Secção I — Disposições gerais
 
 [Artigo 53.º — Responsabilidade disciplinar](anexo/artigo-0053.md)
 
@@ -168,21 +180,23 @@
 
 [Artigo 59.º — Desistência](anexo/artigo-0059.md)
 
+#### Secção II — Das penas
+
 [Artigo 60.º — Penas disciplinares e acessórias](anexo/artigo-0060.md)
 
 [Artigo 61.º — Graduação das penas](anexo/artigo-0061.md)
 
 [Artigo 62.º — Aplicação das penas](anexo/artigo-0062.md)
 
+#### Secção III — Da instrução do processo disciplinar
+
 [Artigo 63.º — Competência e instrução](anexo/artigo-0063.md)
 
 [Artigo 64.º — Termo da instrução](anexo/artigo-0064.md)
 
+#### Secção IV — Acusação e defesa
+
 [Artigo 65.º — Despacho de acusação](anexo/artigo-0065.md)
-
-### Capítulo V — Acção disciplinar
-
-#### Secção I — Disposições gerais
 
 [Artigo 66.º — Notificação da acusação](anexo/artigo-0066.md)
 
@@ -194,23 +208,27 @@
 
 [Artigo 70.º — Decisão do conselho jurisdicional](anexo/artigo-0070.md)
 
-#### Secção II — Das penas
-
 [Artigo 71.º — Notificação da decisão](anexo/artigo-0071.md)
+
+#### Secção V — Execução das penas
 
 [Artigo 72.º — Competência](anexo/artigo-0072.md)
 
 [Artigo 73.º — Incumprimento da pena disciplinar](anexo/artigo-0073.md)
 
+### Capítulo VI — Da deontologia profissional
+
+#### Secção I — Direitos, deveres em geral e incompatibilidades
+
 [Artigo 74.º — Disposição geral](anexo/artigo-0074.md)
 
 [Artigo 75.º — Direitos dos membros](anexo/artigo-0075.md)
 
-#### Secção III — Da instrução do processo disciplinar
-
 [Artigo 76.º — Deveres em geral](anexo/artigo-0076.md)
 
 [Artigo 77.º — Incompatibilidades](anexo/artigo-0077.md)
+
+#### Secção II — Do código deontológico do enfermeiro
 
 [Artigo 78.º — Princípios gerais](anexo/artigo-0078.md)
 
@@ -232,8 +250,6 @@
 
 [Artigo 87.º — Do respeito pelo doente terminal](anexo/artigo-0087.md)
 
-#### Secção IV — Acusação e defesa
-
 [Artigo 88.º — Da excelência do exercício](anexo/artigo-0088.md)
 
 [Artigo 89.º — Da humanização dos cuidados](anexo/artigo-0089.md)
@@ -244,13 +260,11 @@
 
 [Artigo 92.º — Da objecção de consciência](anexo/artigo-0092.md)
 
-#### Secção V — Execução das penas
+### Capítulo VII — Receitas, despesas e fundos da Ordem
 
 [Artigo 93.º — Receitas da Ordem a nível nacional](anexo/artigo-0093.md)
 
 [Artigo 94.º — Receitas das secções regionais](anexo/artigo-0094.md)
-
-### Capítulo VI — Da deontologia profissional
 
 [Artigo 95.º — Despesas da Ordem](anexo/artigo-0095.md)
 
@@ -258,7 +272,9 @@
 
 [Artigo 97.º — Encerramento das contas](anexo/artigo-0097.md)
 
-[Artigo 98.º — Inscrição dos enfermeiros em exercício da profissão](anexo/artigo-0098.md)
+### Capítulo VIII — Disposições transitórias e finais
+
+[Artigo 98.º — Condições de exercício dos membros dos órgãos da Ordem](anexo/artigo-0098.md)
 
 [Artigo 99.º — Isenções](anexo/artigo-0099.md)
 
@@ -267,7 +283,3 @@
 [Artigo 101.º — Recurso contencioso](anexo/artigo-0101.md)
 
 [Artigo 102.º — Alterações ao Estatuto](anexo/artigo-0102.md)
-
-### Capítulo VII — Receitas, despesas e fundos da Ordem
-
-### Capítulo VIII — Disposições transitórias e finais

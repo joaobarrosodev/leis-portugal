@@ -10,4 +10,8 @@ c) Apresentar propostas ao conselho directivo que considere adequadas para melho
 
 d) Fiscalizar as actas lavradas nas reuniões do conselho directivo;
 
-e) Elaborar e aprovar o seu próprio regimento.
+e) Elaborar e aprovar o seu próprio regimento;
+
+f) Participar, sem direito a voto, nas reuniões do conselho directivo, sempre que este o considere conveniente.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01

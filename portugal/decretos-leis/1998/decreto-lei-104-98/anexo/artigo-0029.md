@@ -1,15 +1,15 @@
 ###### Artigo 29.º — Composição
 
-1 - O conselho de enfermagem é o órgão profissional da Ordem que representa os enfermeiros qualificados nos diferentes domínios da enfermagem, agrupados em comissões.
+1 - O conselho de enfermagem é composto por um presidente e 10 vogais e é o órgão profissional da Ordem.
 
-2 - O conselho de enfermagem é composto pelo conjunto dos presidentes das comissões de especialidade, da comissão de cuidados gerais e da comissão de formação em enfermagem.
+2 - O presidente e cinco vogais são eleitos por sufrágio directo e universal, correspondendo aos elementos da lista mais votada.
 
-3 - As comissões de especialidade, correspondentes às especialidades reconhecidas pela Ordem, são eleitas por sufrágio directo, em número de cinco elementos, pelos membros da respectiva especialidade, em lista única, o primeiro dos quais é o presidente.
+3 - Os presidentes dos conselhos de enfermagem regionais são, por inerência, os restantes cinco vogais do conselho de enfermagem.
 
-4 - O presidente de cada comissão de especialidade deve ter, pelo menos, cinco anos de exercício e titulação da respectiva especialidade.
+4 - Os membros do conselho de enfermagem têm de deter pelo menos cinco anos de exercício profissional.
 
-5 - A comissão de cuidados gerais é eleita por sufrágio directo, em número de cinco elementos, por todos os membros efectivos, em lista única, o primeiro dos quais é o presidente.
+5 - O presidente do conselho de enfermagem tem de deter pelo menos 10 anos de exercício profissional.
 
-6 - A comissão de formação em enfermagem é eleita por sufrágio directo, em número de cinco elementos, por todos os membros efectivos, em lista única, o primeiro dos quais é o presidente.
+6 - Os membros referidos no n.º 4, se forem especialistas, têm de ser titulares de diferentes especialidades.
 
-7 - O presidente do conselho de enfermagem é eleito de entre os presidentes das comissões na primeira reunião do quadriénio.
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 111/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/lei/111-2009-490239), em vigor a partir de 2010-01-01
