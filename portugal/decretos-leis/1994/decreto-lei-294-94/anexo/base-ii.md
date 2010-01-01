@@ -8,4 +8,6 @@ a) A concepção e construção de todas as instalações necessárias ao tratam
 
 b) A aquisição, manutenção e renovação de todos os equipamentos e meios de transporte necessários ao tratamento dos resíduos sólidos que deva receber.
 
-3 - A concessionária poderá, desde que para o efeito esteja habilitada, exercer outras actividades para além daquelas que constituem o objecto da concessão, desde que consideradas acessórias ou complementares e devidamente autorizadas pelo concedente.
+3 - A concessionária pode exercer outras actividades para além daquelas que constituem o objecto da concessão desde que autorizadas pelo concedente, nos termos previstos nos n.os 8 e 9 do artigo 6.º do Decreto-Lei n.º 294/94, de 16 de Novembro, aditado pelo Decreto-Lei n.º 221/2003, de 20 de Setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

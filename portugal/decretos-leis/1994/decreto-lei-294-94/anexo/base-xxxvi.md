@@ -1,5 +1,7 @@
 ###### Base XXXVI — Termo do prazo de concessão
 
-1 - No termo da concessão e sem prejuízo do disposto nas bases VIII e IX, o Estado entrará na posse dos bens da concessionária afectos à concessão, sem dependência de qualquer formalidade que não seja uma vistoria ad perpetuam rei memoriam, para a qual serão convocados os representantes da concessionária.
+1 - No termo da concessão e sem prejuízo do disposto no artigo 4.º do Decreto-Lei n.º 379/93, de 5 de Novembro, na redacção dada pelo Decreto-Lei n.º 14/2002, de 26 de Janeiro, e nas bases viii e ix das presentes bases, o Estado ou os municípios, conforme aplicável, entram na posse dos bens da concessionária afectos à concessão, sem dependência de qualquer formalidade que não seja uma vistoria ad perpetuam rei memoriam, para a qual serão convocados os representantes da concessionária.
 
 2 - Do auto de vistoria constará obrigatoriamente o inventário dos bens e equipamentos afectos à concessão, assim como a descrição do seu estado de conservação e da respectiva aptidão para o desempenho da sua função no sistema.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 195/2009 - Diário da República n.º 161/2009, Série I de 2009-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/195-2009-488136), em vigor a partir de 2010-01-01

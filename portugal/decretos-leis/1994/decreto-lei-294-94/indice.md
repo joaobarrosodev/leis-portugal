@@ -40,7 +40,7 @@
 
 [Base IX — Infra-estruturas pertencentes aos municípios ou a associações de municípios](anexo/base-ix.md)
 
-[Base X — Inventário](anexo/base-x.md)
+[Base X — Inventário e relatório técnico](anexo/base-x.md)
 
 [Base XI — Manutenção dos bens e meios afectos à concessão](anexo/base-xi.md)
 
@@ -56,7 +56,7 @@
 
 [Base XV — Poderes do concedente](anexo/base-xv.md)
 
-[Base XVI — Exercício dos poderes do concedente e comissão de acompanhamento da concessão](anexo/base-xvi.md)
+[Base XVI — Exercício dos poderes do concedente](anexo/base-xvi.md)
 
 [Base XVII — Fiscalização](anexo/base-xvii.md)
 
