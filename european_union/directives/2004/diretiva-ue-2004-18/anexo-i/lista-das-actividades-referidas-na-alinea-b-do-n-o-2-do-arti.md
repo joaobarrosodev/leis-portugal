@@ -1,6 +1,6 @@
-### LISTA DAS ACTIVIDADES REFERIDAS NA ALÍNEA B) DO N.º 2 DO ARTIGO 1.º ([^28^](http://publications.europa.eu/resource/cellar/6496b053-f565-4de9-97cd-f74dc8db365d.0018.03/DOC_1#E0028))
+### LISTA DAS ACTIVIDADES REFERIDAS NA ALÍNEA B) DO N.º 2 DO ARTIGO 1.º ([^28^](http://publications.europa.eu/resource/cellar/59e555e0-586e-458c-a142-c242613794ba.0018.03/DOC_1#E0028))
 
-| NACE [(^1^)](http://publications.europa.eu/resource/cellar/6496b053-f565-4de9-97cd-f74dc8db365d.0018.03/DOC_1#E0029) | Código CPV |  |  |  |  |
+| NACE [(^1^)](http://publications.europa.eu/resource/cellar/59e555e0-586e-458c-a142-c242613794ba.0018.03/DOC_1#E0029) | Código CPV |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | SECÇÃO F | CONSTRUÇÃO |  |  |  |  |
 | Divisão | Grupo | Classe | Descrição | Observações |  |
