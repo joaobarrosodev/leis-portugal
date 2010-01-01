@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1977-08-29 | Directiva 77/536/CEE do Conselho, de 28 de Junho de 1977 |
+| 2010-01-01 | leis-portugal (ato por identificar) |
