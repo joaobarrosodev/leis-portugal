@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2006-01-01 | REGULAMENTO (CE) N. o 2563/2000 e mais 5 atos |
 | 2007-05-16 | REGULAMENTO (CE) N. o 530/2007 |
 | 2008-05-11 | REGULAMENTO (CE) N. o 407/2008 |
+| 2010-01-04 | leis-portugal (ato por identificar) |
