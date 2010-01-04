@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — CÓDIGO DOS REGIMES CONTRIBUTIVOS DO SISTEMA PREVIDENCIAL DE SEGURANÇA SOCIAL
 
 ## Parte I — Disposições gerais e comuns
@@ -735,3 +737,5 @@
 [Artigo 283.º — Efeitos específicos no registo de remunerações](anexo/artigo-0283.md)
 
 [Artigo 284.º — Beneficiários de programas de estágios](anexo/artigo-0284.md)
+
+[Anexo I](anexo-i/anexo.md)
