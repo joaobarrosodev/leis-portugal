@@ -2,8 +2,10 @@
 
 1 - Podem ser estabelecidas convenções com profissionais ou grupos de profissionais de saúde para assegurarem, no âmbito do SRS, a prestação de cuidados de saúde em determinada área geográfica.
 
-2 - As condições em que a prestação de cuidados será entregue aos interessados serão definidas em portaria do secretário regional da tutela.
+2 - As condições em que a prestação de cuidados será entregue aos interessados serão definidas em portaria do membro do Governo Regional com competência em matéria de saúde.
 
 3 - O grupo de profissionais de saúde em regime de convenção que apenas assegure a prestação de cuidados de saúde no âmbito do SRS deve designar um de entre eles como representante comum para exercer os direitos e obrigações que derivem da aceitação, no caso de não se constituírem em pessoa colectiva para o efeito.
 
 4 - Os cuidados de saúde prestados nestas condições serão pagos nos termos do artigo 28.º, devendo ser fixadas contraprestações quando a convenção incluir a utilização de instalações ou de pessoal afecto ao SRS.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

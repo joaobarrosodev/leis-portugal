@@ -4,7 +4,7 @@
 
 2 - No exercício das suas atribuições, as USI são dotadas de autonomia administrativa e financeira, nos termos da lei, dispondo de um conselho de administração e de um conselho consultivo próprios.
 
-3 - As USI com hospital disporão ainda de um conselho técnico.
+3 - As USI disporão ainda de um conselho técnico.
 
 4 - A USI organiza-se como unidade funcional de prestação de cuidados de saúde, sendo constituída por todas as entidades prestadoras de cuidados de saúde do sector público da respectiva ilha, podendo integrar centros de saúde, hospitais e serviços especializados.
 
@@ -14,9 +14,9 @@
 
 a) A Unidade de Saúde de Santa Maria;
 
-b) A Unidade de Saúde de São Miguel, que compreenderá os Centros de Saúde de Lagoa, Nordeste, Ponta Delgada, Povoação, Ribeira Grande e Vila Franca do Campo e o Hospital de Ponta Delgada;
+b) A Unidade de Saúde de São Miguel, que compreenderá os Centros de Saúde de Lagoa, Nordeste, Ponta Delgada, Povoação, Ribeira Grande e Vila Franca do Campo;
 
-c) A Unidade de Saúde da Terceira, que compreenderá os Centros de Saúde de Angra do Heroísmo e da Praia da Vitória, o Hospital de Santo Espírito de Angra do Heroísmo e o Centro de Oncologia Professor José Conde;
+c) A Unidade de Saúde da Terceira, que compreenderá os Centros de Saúde de Angra do Heroísmo e Praia da Vitória;
 
 d) A Unidade de Saúde da Graciosa;
 
@@ -24,7 +24,7 @@ e) A Unidade de Saúde de São Jorge, que compreenderá os Centros de Saúde de 
 
 f) A Unidade de Saúde do Pico, que compreenderá os Centros de Saúde de Lajes, Madalena e São Roque;
 
-g) A Unidade de Saúde do Faial, que compreenderá o Centro de Saúde da Horta e o Hospital da Horta;
+g) A Unidade de Saúde do Faial;
 
 h) A Unidade de Saúde das Flores;
 
@@ -33,3 +33,5 @@ i) A Unidade de Saúde do Corvo.
 7 - Cada unidade de saúde disporá de orgânica própria, aprovada por decreto regulamentar regional, adequada à sua dimensão e às características da população a servir.
 
 8 - O diploma referido no número anterior definirá igualmente níveis adequados de autonomia administrativa e financeira às instituições de saúde que integram a USI.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

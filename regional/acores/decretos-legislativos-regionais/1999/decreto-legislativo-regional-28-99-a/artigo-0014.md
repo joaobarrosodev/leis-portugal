@@ -8,11 +8,11 @@ a) Presidente do conselho de administração da USI;
 
 b) Vogais do conselho de administração da USI;
 
-c) Administrador-delegado, quando existir, de acordo com o disposto no n.º 5 do artigo 11.º;
+c) (Revogada.)
 
-d) Director clínico do hospital;
+d) (Revogada.)
 
-e) Director de enfermagem do hospital;
+e) (Revogada.)
 
 f) Director clínico de cada um dos centros de saúde da USI;
 
@@ -26,4 +26,8 @@ j) Um representante dos técnicos de diagnóstico e terapêutica;
 
 l) Um representante dos técnicos superiores de serviço social;
 
-m) O delegado de saúde de ilha.
+m) (Revogada.)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 1/2010/A - Diário da República n.º 1/2010, Série I de 2010-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2010-459947), em vigor a partir de 2010-01-05
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

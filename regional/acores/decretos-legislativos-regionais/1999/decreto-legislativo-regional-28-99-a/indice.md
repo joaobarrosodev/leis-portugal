@@ -22,6 +22,18 @@
 
 [Artigo 8.º — Dos hospitais](artigo-0008.md)
 
+[Artigo 8.º-A — Princípios específicos da gestão hospitalar](artigo-0008-a.md)
+
+[Artigo 8.º-B — Articulação dos hospitais com outras entidades](artigo-0008-b.md)
+
+[Artigo 8.º-C — Modalidades de prestação de cuidados](artigo-0008-c.md)
+
+[Artigo 8.º-D — Regime de funcionamento dos serviços hospitalares prestadores de cuidados de saúde](artigo-0008-d.md)
+
+[Artigo 8.º-E — Exercício da actividade](artigo-0008-e.md)
+
+[Artigo 8.º-F — Natureza jurídica](artigo-0008-f.md)
+
 [Artigo 9.º — Competências dos órgãos de direcção técnica](artigo-0009.md)
 
 [Artigo 10.º — Dos serviços especializados](artigo-0010.md)
@@ -47,6 +59,8 @@
 [Artigo 19.º — Comissão de Coordenação Inter-Hospitalar](artigo-0019.md)
 
 [Artigo 20.º — Coordenação entre unidades de saúde de ilha](artigo-0020.md)
+
+[Artigo 20.º-A — Articulação entre a USI e o hospital](artigo-0020-a.md)
 
 ### Capítulo IV — Recursos humanos
 
@@ -114,7 +128,9 @@
 
 [Artigo 47.º — Nomeação](artigo-0047.md)
 
-[Artigo 48.º — Competências do delegado de saúde de ilha](artigo-0048.md)
+[Artigo 48.º — Coordenador regional de saúde pública](artigo-0048.md)
+
+[Artigo 48.º-A — Competências do coordenador regional de saúde pública](artigo-0048-a.md)
 
 ### Capítulo X — Plano regional de saúde
 
@@ -128,7 +144,7 @@
 
 [Artigo 52.º — Unidades de Saúde de ilha com hospital](artigo-0052.md)
 
-[Artigo 53.º — Centros de saúde e hospitais](artigo-0053.md)
+[Artigo 53.º — Centros de saúde](artigo-0053.md)
 
 [Artigo 54.º — Contratos e convenções](artigo-0054.md)
 

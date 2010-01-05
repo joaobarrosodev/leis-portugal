@@ -4,7 +4,7 @@
 
 2 - O Conselho terá a seguinte composição:
 
-a) O Secretário Regional da Educação e Assuntos Sociais, que presidirá;
+a) O membro do Governo Regional com competência em matéria de saúde, que presidirá;
 
 b) O director regional da Saúde;
 
@@ -31,3 +31,5 @@ m) Um representante de cada uma das escolas superiores de enfermagem da Região;
 n) Um representante da Associação Portuguesa dos Médicos de Clínica Geral - Delegação dos Açores.
 
 3 - As competências, o regime de funcionamento e o modo de designação dos membros do CRS serão estabelecidos por decreto regulamentar regional.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

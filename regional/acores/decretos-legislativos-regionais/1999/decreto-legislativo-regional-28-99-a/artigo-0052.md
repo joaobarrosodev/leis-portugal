@@ -15,3 +15,5 @@ b) Dois vogais, que serão o presidente e o vogal enfermeiro do conselho de admi
 c) Três vogais, que serão o presidente do conselho de administração, o director clínico e o enfermeiro-director do hospital.
 
 5 - Este regime de transição será desenvolvido, de forma adequada à dimensão da ilha, no diploma que aprovar a orgânica da USI.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

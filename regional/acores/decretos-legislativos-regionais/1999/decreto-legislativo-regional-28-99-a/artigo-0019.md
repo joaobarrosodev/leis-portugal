@@ -4,7 +4,7 @@
 
 a) O director regional de Saúde, que preside, ou quem ele designar;
 
-b) O presidente do conselho de administração das USI que incluam hospitais;
+b) O presidente do conselho de administração de cada hospital;
 
 c) O director clínico de cada um dos hospitais;
 
@@ -29,3 +29,5 @@ g) Propor e executar medidas de coordenação das actividades dos hospitais da R
 h) Dar parecer sobre as propostas de orçamento das unidades hospitalares;
 
 i) Manter actualizada, no que respeita aos hospitais, a carta sanitária da Região.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01

@@ -30,8 +30,10 @@ a) Do conselho de administração da USI de residência do doente, no caso de de
 
 b) Da direcção clínica do hospital responsável pelo encaminhamento para fora da Região, no caso de deslocação para outras regiões do País.
 
-3 - As deslocações para tratamento em serviços de saúde no estrangeiro serão autorizadas pelo secretário regional da tutela, ouvida a Direcção Regional de Saúde, sob proposta da direcção clínica do hospital responsável pela assistência ao doente, após parecer da respectiva junta médica.
+3 - As deslocações para tratamento em serviços de saúde no estrangeiro serão autorizadas pelo membro do Governo Regional com competência em matéria de saúde, ouvida a Direcção Regional de Saúde, sob proposta da direcção clínica do hospital responsável pela assistência ao doente, após parecer da respectiva junta médica.
 
-4 - O regulamento de deslocação de doentes será aprovado por portaria do secretário regional da tutela.
+4 - O regulamento de deslocação de doentes será aprovado por portaria do membro do Governo Regional com competência em matéria de saúde.
 
 5 - A responsabilidade dos encargos com a deslocação de doentes, enviados a unidades de saúde privadas, é estabelecida nos termos do artigo 28.º deste diploma.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2007/A - Diário da República n.º 17/2007, Série I de 2007-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2007-522648), em vigor a partir de 2007-01-01
