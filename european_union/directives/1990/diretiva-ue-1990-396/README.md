@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-07-26 | Directiva 90/396/CEE do Conselho, de 29 de Junho de 1990 |
+| 2010-01-05 | leis-portugal (ato por identificar) |
