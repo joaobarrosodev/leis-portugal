@@ -1,7 +1,5 @@
 ###### Artigo 5.º — Montante global de crédito
 
-A linha de crédito disponibiliza um montante máximo de crédito de (euro) 175 000 000, repartido do seguinte modo:
+A linha de crédito disponibiliza um montante máximo de crédito de (euro) 150 000 000, sendo (euro) 125 000 000 destinados ao sector florestal e agro-indústrias e (euro) 25 000 000 destinados ao sector agrícola e pecuário, podendo a repartição destes montantes, entre os sectores referidos, ser alterada por despacho do membro do Governo responsável pela área da agricultura.
 
-a) Sector agrícola e pecuário - (euro) 75 000 000, dirigidos às pequenas e médias empresas de produção agrícola e pecuária;
-
-b) Sector florestal e agro-indústrias - (euro) 100 000 000, dirigidos às pequenas e médias empresas do sector florestal e de transformação e comercialização de produtos agrícolas e pecuários.
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 1-A/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-a-2010-622293), publicado em 2010-01-04.
