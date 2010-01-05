@@ -23,3 +23,7 @@ c) Operações de risco moderado - 85 % de bonificação;
 d) Operações de risco elevado - 80 % de bonificação.
 
 8 - As percentagens anteriormente fixadas incidem sobre a taxa de referência para cálculo de bonificações, criada pelo Decreto-Lei n.º 359/89, de 18 de Outubro, em vigor no início de cada período de contagem de juros, excepto se a taxa contratual da operação for inferior à taxa de referência, caso em que aquela percentagem é aplicada sobre a taxa contratual.
+
+9 - Na situação em que os empréstimos referidos no n.º 1 sejam concedidos a beneficiários que desenvolvem actividades de produção e transformação do leite, o prazo máximo do empréstimo é de seis anos, a contar da data da celebração do contrato, e amortizável anualmente, em prestações de capital de igual montante, vencendo-se a primeira amortização, no máximo, três anos após a data prevista para a primeira utilização de crédito, permitindo dois anos de carência de capital.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 218/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/218-2009-489214), publicado em 2009-09-07.
