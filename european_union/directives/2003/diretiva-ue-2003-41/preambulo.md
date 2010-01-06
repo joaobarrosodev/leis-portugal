@@ -1,34 +1,28 @@
-**Directiva 2003/41/CE do Parlamento Europeu e do Conselho, de 3 de Junho de 2003, relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais** *Jornal Oficial nº L 235 de 23/09/2003 p. 0010 - 0021*
-
-Directiva 2003/41/CE do Parlamento Europeu e do Conselho
-
 de 3 de Junho de 2003
 
 relativa às actividades e à supervisão das instituições de realização de planos de pensões profissionais
 
 O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
-Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.o 2 do seu artigo 47.o, o seu artigo 55.o e o n.o 1 do seu artigo 95.o,
+Tendo em conta o Tratado que institui a Comunidade Europeia e, nomeadamente, o n.º 2 do seu artigo 47.º, o seu artigo 55.º e o n.º 1 do seu artigo 95.º,
 
-Tendo em conta a proposta da Comissão(1),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu(2),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0002)),
 
-Deliberando nos termos do artigo 251.o do Tratado(3),
-
-Considerando o seguinte:
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0003)),
 
 (1) Um verdadeiro mercado interno dos serviços financeiros é fundamental para o crescimento económico e a criação de emprego na Comunidade.
 
 (2) Já foram realizados importantes progressos no sentido da criação desse mercado interno, que permitem às instituições financeiras desenvolver actividades noutros Estados-Membros e assegurar um elevado nível de protecção dos consumidores de serviços financeiros.
 
-(3) A comunicação da Comissão, intitulada "Aplicação de um enquadramento para os mercados financeiros: plano de acção", identifica um conjunto de acções necessárias à realização do mercado único dos serviços financeiros. O Conselho Europeu de Lisboa, de 23 e 24 de Março de 2000, apelou à execução deste plano de acção até 2005.
+(3) A comunicação da Comissão, intitulada «Aplicação de um enquadramento para os mercados financeiros: plano de acção», identifica um conjunto de acções necessárias à realização do mercado único dos serviços financeiros. O Conselho Europeu de Lisboa, de 23 e 24 de Março de 2000, apelou à execução deste plano de acção até 2005.
 
 (4) O plano de acção para os Serviços Financeiros considera premente a elaboração de uma directiva relativa à supervisão prudencial das instituições de realização de planos de pensões profissionais, já que estas importantes instituições financeiras, que têm um papel-chave a desempenhar na integração, eficácia e liquidez dos mercados financeiros, não estão sujeitas a um quadro legislativo comunitário coerente que lhes permita tirar pleno partido das vantagens do mercado único.
 
 (5) Como os regimes de segurança social estão sob uma pressão crescente, os planos de pensões profissionais funcionarão, no futuro, cada vez mais como um complemento. Esses planos deverão pois ser desenvolvidos, sem contudo pôr em causa a importância dos regimes de pensões da segurança social em termos de protecção social segura, duradoura e efectiva, que deverá garantir um nível de vida decente na velhice e constituir, por conseguinte, o elemento central do objectivo de reforço do modelo social europeu.
 
-(6) A presente directiva representa assim um primeiro passo na direcção de um mercado interno de realização dos planos de pensões profissionais organizado à escala europeia. Ao definir-se o princípio do "gestor prudente" como princípio subjacente para o investimento de capitais e ao permitir que as instituições exerçam actividades transfronteiriças, encoraja-se a reorientação da poupança para o sector de realização dos planos de pensões profissionais, contribuindo-se assim para o progresso económico e social.
+(6) A presente directiva representa assim um primeiro passo na direcção de um mercado interno de realização dos planos de pensões profissionais organizado à escala europeia. Ao definir-se o princípio do «gestor prudente» como princípio subjacente para o investimento de capitais e ao permitir que as instituições exerçam actividades transfronteiriças, encoraja-se a reorientação da poupança para o sector de realização dos planos de pensões profissionais, contribuindo-se assim para o progresso económico e social.
 
 (7) As regras prudenciais enunciadas na presente directiva devem garantir um elevado nível de segurança para os futuros pensionistas, mediante a aplicação de normas de fiscalização estritas e, além disso, permitir uma gestão eficaz dos planos de pensões profissionais.
 
@@ -48,7 +42,7 @@ Considerando o seguinte:
 
 (15) A possibilidade de os Estados-Membros excluírem do âmbito de aplicação da legislação nacional as instituições responsáveis pela gestão de planos com menos de 100 membros pode facilitar a supervisão nalguns Estados-Membros sem comprometer o bom funcionamento do mercado interno neste domínio. Porém, tal não deverá prejudicar o direito de essas instituições nomearem, para a gestão da sua carteira de investimentos e a guarda dos seus activos investidos, gestores de investimentos e depositários estabelecidos noutro Estado-Membro e devidamente autorizados.
 
-(16) Deverão ser excluídas do âmbito de aplicação da presente directiva instituições como as "Unterstützungskassen", na Alemanha, cujos membros não têm direito legalmente a prestações de um montante determinado e nas quais os seus interesses são cobertos por um seguro obrigatório contra o risco de insolvência.
+(16) Deverão ser excluídas do âmbito de aplicação da presente directiva instituições como as «Unterstützungskassen», na Alemanha, cujos membros não têm direito legalmente a prestações de um montante determinado e nas quais os seus interesses são cobertos por um seguro obrigatório contra o risco de insolvência.
 
 (17) A protecção dos membros e beneficiários deve obrigar a que as actividades das instituições de realização de planos de pensões profissionais se circunscrevam às actividades previstas na presente directiva e às que delas decorrem.
 
@@ -74,11 +68,11 @@ Considerando o seguinte:
 
 (28) A existência de activos suficientes e adequados para a cobertura das provisões técnicas protege os interesses dos membros e beneficiários do plano de pensões, em caso de insolvência da empresa contribuinte. Concretamente, quando haja actividades transfronteiriças, o reconhecimento mútuo dos princípios de supervisão aplicados nos Estados-Membros implica o financiamento pleno e permanente das provisões técnicas.
 
-(29) Se a instituição não desenvolver actividades transfronteiriças, os Estados-Membros devem poder autorizar o subfinanciamento, desde que seja definido um plano adequado para o restabelecimento do pleno financiamento e sem prejuízo do disposto na Directiva 80/987/CEE do Conselho, de 20 de Outubro de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à protecção dos trabalhadores assalariados em caso de insolvência do empregador(4).
+(29) Se a instituição não desenvolver actividades transfronteiriças, os Estados-Membros devem poder autorizar o subfinanciamento, desde que seja definido um plano adequado para o restabelecimento do pleno financiamento e sem prejuízo do disposto na Directiva 80/987/CEE do Conselho, de 20 de Outubro de 1980, relativa à aproximação das legislações dos Estados-Membros respeitantes à protecção dos trabalhadores assalariados em caso de insolvência do empregador ([^4^](http://publications.europa.eu/resource/cellar/c8495299-07db-4560-a4f4-dbcc660e68eb.0018.03/DOC_1#E0004)).
 
 (30) Em muitos casos, poderá ser a empresa contribuinte e não a instituição em si a assegurar a cobertura de riscos biométricos ou a garantir determinadas prestações ou níveis de rendimento do investimento. Nalguns casos, no entanto, é a própria instituição que assegura essa cobertura ou que presta tais garantias, circunscrevendo-se normalmente as obrigações dos contribuintes ao pagamento das contribuições necessárias. Nesse caso, os produtos propostos são análogos aos das empresas de seguros de vida. Aquelas instituições deverão, por conseguinte, deter pelo menos os mesmos fundos próprios adicionais que as empresas de seguros de vida.
 
-(31) As instituições são investidores a muito longo prazo. Os activos detidos por estas instituições não podem, em geral, ser resgatados para outra finalidade que não seja o pagamento das prestações de reforma. Além disso e a fim de proteger devidamente os direitos dos membros e beneficiários, as instituições devem estar em condições de optar por uma afectação de activos adequada à precisa natureza e duração das suas responsabilidades. Estes aspectos apelam a uma supervisão eficaz e à adopção de uma abordagem em matéria de regras de investimento, que confira às instituições flexibilidade suficiente para decidirem sobre a política de investimento mais segura e eficiente e que as obrigue a agir de forma prudente. Por conseguinte, o respeito do princípio do "gestor prudente" implica uma política de investimentos adaptada à estrutura da filiação em cada uma das instituições de realização de planos de pensões profissionais.
+(31) As instituições são investidores a muito longo prazo. Os activos detidos por estas instituições não podem, em geral, ser resgatados para outra finalidade que não seja o pagamento das prestações de reforma. Além disso e a fim de proteger devidamente os direitos dos membros e beneficiários, as instituições devem estar em condições de optar por uma afectação de activos adequada à precisa natureza e duração das suas responsabilidades. Estes aspectos apelam a uma supervisão eficaz e à adopção de uma abordagem em matéria de regras de investimento, que confira às instituições flexibilidade suficiente para decidirem sobre a política de investimento mais segura e eficiente e que as obrigue a agir de forma prudente. Por conseguinte, o respeito do princípio do «gestor prudente» implica uma política de investimentos adaptada à estrutura da filiação em cada uma das instituições de realização de planos de pensões profissionais.
 
 (32) Os métodos e as práticas de supervisão divergem entre os Estados-Membros. Por conseguinte, os Estados-Membros devem dispor de certos poderes discricionários quanto às regras de investimento específicas que desejam impor às instituições situadas no seu território. Estas regras não devem, contudo, restringir a livre circulação de capitais, salvo se se justificarem por razões prudenciais.
 
@@ -96,6 +90,6 @@ Considerando o seguinte:
 
 (39) É importante prever a cooperação entre as autoridades competentes dos Estados-Membros, para fins de supervisão, e entre as referidas autoridades e a Comissão, para outros fins. A fim de cumprirem os seus deveres e contribuírem para uma aplicação coerente e atempada da presente directiva, as autoridades competentes trocarão as informações necessárias para aplicar as disposições da presente directiva. A Comissão manifestou a intenção de criar um comité de supervisores, a fim de encorajar a cooperação, a coordenação e a troca de opiniões entre as autoridades competentes nacionais e de promover a aplicação coerente da presente directiva.
 
-(40) Como o objectivo da acção proposta, ou seja, a criação de um quadro legislativo comunitário cobrindo as instituições de realização de planos de pensões profissionais, não pode ser suficientemente realizado pelos Estados-Membros e pode, devido ao alcance e aos efeitos da acção prevista, ser melhor alcançado a nível comunitário, a Comunidade pode adoptar medidas segundo o princípio da subsidiariedade previsto no artigo 5.o do Tratado. Segundo o princípio da proporcionalidade, previsto no mesmo artigo, a presente directiva não excede o necessário para alcançar aquele objectivo,
+(40) Como o objectivo da acção proposta, ou seja, a criação de um quadro legislativo comunitário cobrindo as instituições de realização de planos de pensões profissionais, não pode ser suficientemente realizado pelos Estados-Membros e pode, devido ao alcance e aos efeitos da acção prevista, ser melhor alcançado a nível comunitário, a Comunidade pode adoptar medidas segundo o princípio da subsidiariedade previsto no artigo 5.º do Tratado. Segundo o princípio da proporcionalidade, previsto no mesmo artigo, a presente directiva não excede o necessário para alcançar aquele objectivo,
 
 ADOPTARAM A PRESENTE DIRECTIVA:

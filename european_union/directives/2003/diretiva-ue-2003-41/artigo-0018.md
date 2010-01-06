@@ -1,12 +1,10 @@
 ###### Artigo 18.º — Regras de investimento
 
-1. Os Estados-Membros devem exigir que as instituições situadas no seu território invistam os seus activos de acordo com o princípio do "gestor prudente", e em especial de acordo com as seguintes regras:
+1. Os Estados-Membros devem exigir que as instituições situadas no seu território invistam os seus activos de acordo com o princípio do «gestor prudente», e em especial de acordo com as seguintes regras:
 
 a) Os activos devem ser investidos no melhor interesse dos membros e beneficiários. Em caso de potencial conflito de interesses, a instituição ou a entidade que gere a carteira, garante que o investimento seja efectuado no interesse exclusivo dos membros e beneficiários;
 
 b) Os activos devem ser investidos a fim de garantir a segurança, a qualidade, a liquidez e a rentabilidade da carteira no seu conjunto.
-
-Os activos representativos das provisões técnicas devem também ser investidos de forma adequada à natureza e à duração das futuras prestações de reforma previstas;
 
 c) Os activos devem ser predominantemente investidos em mercados regulamentados. O investimento em activos não admitidos à negociação num mercado regulamentado deve, em qualquer caso, manter-se em níveis prudentes;
 
@@ -14,11 +12,7 @@ d) Deve ser possível o investimento em produtos derivados na medida em que cont
 
 e) Os activos devem ser suficientemente diversificados de modo a evitar a dependência excessiva de qualquer activo, emitente ou grupo de empresas e a acumulação de riscos importantes na carteira como um todo.
 
-Os investimentos em activos emitidos pelo mesmo emitente ou por emitentes pertencentes ao mesmo grupo não devem expor a instituição a uma concentração excessiva de risco;
-
 f) Os investimentos efectuados na empresa contribuinte não devem ser superiores a 5 % da carteira no seu todo ou, quando esta fizer parte de um grupo, os investimentos nas empresas pertencentes ao mesmo grupo não serão superiores a 10 % da carteira.
-
-Quando a instituição recebe contribuições de várias empresas, o investimento nestas empresas contribuintes deve ser realizado de forma prudente, atendendo à necessidade de uma diversificação adequada.
 
 Os Estados-Membros podem decidir não aplicar os requisitos das alíneas e) e f) aos investimentos em obrigações do Estado.
 
@@ -26,9 +20,9 @@ Os Estados-Membros podem decidir não aplicar os requisitos das alíneas e) e f)
 
 3. Os Estados-Membros não devem exigir que as instituições situadas no seu território invistam em categorias específicas de activos.
 
-4. Sem prejuízo do disposto no artigo 12.o, os Estados-Membros não devem sujeitar as decisões de investimento de uma instituição situada no seu território ou da sua entidade gestora de investimento a qualquer tipo de autorização prévia ou a requisitos de notificação sistemáticos.
+4. Sem prejuízo do disposto no artigo 12.º, os Estados-Membros não devem sujeitar as decisões de investimento de uma instituição situada no seu território ou da sua entidade gestora de investimento a qualquer tipo de autorização prévia ou a requisitos de notificação sistemáticos.
 
-5. Nos termos dos n.os 1 a 4, os Estados-Membros podem, em relação às instituições situadas no seu território, prever regras mais pormenorizadas, incluindo regras quantitativas, desde que sejam prudencialmente justificadas, para reflectir a gama completa de planos de pensões geridos pelas referidas instituições.
+5. Nos termos dos n.^os^ 1 a 4, os Estados-Membros podem, em relação às instituições situadas no seu território, prever regras mais pormenorizadas, incluindo regras quantitativas, desde que sejam prudencialmente justificadas, para reflectir a gama completa de planos de pensões geridos pelas referidas instituições.
 
 Em especial, os Estados-Membros podem aplicar disposições relativas aos investimentos semelhantes às previstas na Directiva 2002/83/CE do Conselho.
 
@@ -40,9 +34,9 @@ b) Investir até 30 % dos activos representativos das suas provisões técnicas 
 
 c) Investir em mercados de capital de risco.
 
-6. O n.o 5 não exclui o direito de os Estados-Membros exigirem às instituições situadas no seu território a aplicação de regras de investimento mais rigorosas também numa base individual, desde que estas se justifiquem prudencialmente, nomeadamente em função das responsabilidades assumidas pela instituição.
+6. O n.º 5 não exclui o direito de os Estados-Membros exigirem às instituições situadas no seu território a aplicação de regras de investimento mais rigorosas também numa base individual, desde que estas se justifiquem prudencialmente, nomeadamente em função das responsabilidades assumidas pela instituição.
 
-7. No caso das actividades transfronteiriças referidas no artigo 20.o, as autoridades competentes do Estado-Membro de acolhimento podem exigir que as regras enunciadas no segundo parágrafo do presente número se apliquem à instituição, no Estado-Membro de origem. Nesse caso, as regras são aplicáveis apenas à parte dos activos da instituição que corresponde às actividades realizadas no Estado-Membro de acolhimento. Além disso, essas regras só serão aplicadas se se aplicarem regras idênticas ou mais rigorosas às instituições situadas no Estado-Membro de acolhimento.
+7. No caso das actividades transfronteiriças referidas no artigo 20.º, as autoridades competentes do Estado-Membro de acolhimento podem exigir que as regras enunciadas no segundo parágrafo do presente número se apliquem à instituição, no Estado-Membro de origem. Nesse caso, as regras são aplicáveis apenas à parte dos activos da instituição que corresponde às actividades realizadas no Estado-Membro de acolhimento. Além disso, essas regras só serão aplicadas se se aplicarem regras idênticas ou mais rigorosas às instituições situadas no Estado-Membro de acolhimento.
 
 As regras referidas no primeiro parágrafo são as seguintes:
 
