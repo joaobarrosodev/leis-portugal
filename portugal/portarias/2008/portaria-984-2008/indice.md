@@ -29,3 +29,5 @@
 [Artigo 10.º — Distribuição, venda e aplicação de produtos fitofarmacêuticos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Instrução e emissão de cartões de acesso](anexo/artigo-0011.md)
+
+[Artigo 12.º — Reconhecimento de técnicos](anexo/artigo-0012.md)

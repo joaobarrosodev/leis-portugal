@@ -15,3 +15,5 @@
 6 - As taxas fixadas na tabela são reduzidas em 50 % quando se trate de produção e certificação em modo de produção biológico.
 
 7 - As taxas fixadas incluem os custos decorrentes de actos de inspecção fitossanitária ou de emissão de passaporte fitossanitário, quando a eles haja lugar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 8/2010 - Diário da República n.º 3/2010, Série I de 2010-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/8-2010-460175), em vigor a partir de 2010-01-07
