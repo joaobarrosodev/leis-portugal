@@ -6,9 +6,9 @@ Cada membro dispõe de um voto.
 
 O disposto no artigo 4.º é aplicável, com as devidas adaptações, ao Comité de Gestão.
 
-2. O Comité de Gestão designa o Director-Geral. O Director-Geral não participa na preparação dessa decisão nem na sua votação.
+2. O Comité de Gestão designa o [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄**. O [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** não participa na preparação dessa decisão nem na sua votação.
 
-3. O Comité de Gestão fornece ao Director-Geral orientações para o desempenho das suas funções.
+3. O Comité de Gestão fornece ao [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** orientações para o desempenho das suas funções.
 
 4. O Comité de Gestão é responsável pela nomeação do pessoal.
 

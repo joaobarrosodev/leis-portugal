@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Estabelecimento do orçamento
 
-1. Até 15 de Fevereiro de cada ano, o Director-Geral coadjuva o Comité de Gestão na preparação de um anteprojecto de orçamento, que abrange as despesas previstas para o exercício seguinte, juntamente com uma lista dos efectivos previstos. Com base nesse anteprojecto, o Comité de Gestão elabora a previsão de receitas e despesas do Gabinete para o exercício seguinte. Essa previsão, que inclui um projecto de organigrama, é transmitida pelo Comité de Gestão à Comissão até 31 de Março.
+1. Até 15 de Fevereiro de cada ano, o [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** coadjuva o Comité de Gestão na preparação de um anteprojecto de orçamento, que abrange as despesas previstas para o exercício seguinte, juntamente com uma lista dos efectivos previstos. Com base nesse anteprojecto, o Comité de Gestão elabora a previsão de receitas e despesas do Gabinete para o exercício seguinte. Essa previsão, que inclui um projecto de organigrama, é transmitida pelo Comité de Gestão à Comissão até 31 de Março.
 
 2. A referida previsão é transmitida pela Comissão à autoridade orçamental juntamente com o anteprojecto de orçamento geral da União Europeia.
 

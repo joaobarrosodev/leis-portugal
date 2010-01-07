@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-18 | Regulamento (CE) n. o 1211/2009 do Parlamento Europeu e do Conselho, de 25 de Novembro de 2009 |
+| 2010-01-07 | leis-portugal (ato por identificar) |

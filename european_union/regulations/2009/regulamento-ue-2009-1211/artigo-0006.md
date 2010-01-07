@@ -18,8 +18,8 @@
 
 a) Um Comité de Gestão;
 
-b) Um Director-Geral.
+b) Um [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄**.
 
 4. Em todos os Estados-Membros, o Gabinete goza da máxima capacidade jurídica reconhecida às pessoas colectivas ao abrigo do direito nacional. O Gabinete pode, designadamente, adquirir e alienar bens móveis e imóveis e ser parte em processos judiciais.
 
-5. O Gabinete é gerido pelo Director-Geral e dispõe do pessoal estritamente necessário para desempenhar as suas atribuições. Os membros do Comité de Gestão e o Director-Geral propõem o número de efectivos nos termos do artigo 11.º. Eventuais propostas de aumento do quadro de efectivos têm de ser aprovadas por decisão unânime do Comité de Gestão.
+5. O Gabinete é gerido pelo [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** e dispõe do pessoal estritamente necessário para desempenhar as suas atribuições. Os membros do Comité de Gestão e o [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** propõem o número de efectivos nos termos do artigo 11.º. Eventuais propostas de aumento do quadro de efectivos têm de ser aprovadas por decisão unânime do Comité de Gestão.

@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Execução e controlo do orçamento
 
-1. O Director-Geral desempenha as funções de gestor orçamental e executa o orçamento do Gabinete sob a supervisão do Comité de Gestão.
+1. O [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** desempenha as funções de gestor orçamental e executa o orçamento do Gabinete sob a supervisão do Comité de Gestão.
 
 2. O Comité de Gestão elabora um relatório anual de actividades do Gabinete, conjuntamente com uma declaração de fiabilidade. Esses documentos são tornados públicos.
 
@@ -8,11 +8,11 @@
 
 4. Até ao dia 31 de Março que se segue ao encerramento do exercício, o contabilista da Comissão transmite as contas provisórias do Gabinete ao Tribunal de Contas, acompanhadas do relatório sobre a gestão orçamental e financeira do exercício. O relatório sobre a gestão orçamental e financeira do exercício é também transmitido ao Parlamento Europeu e ao Conselho.
 
-5. Após a recepção das observações do Tribunal de Contas sobre as contas provisórias do Gabinete, nos termos do artigo 129.º do Regulamento (CE, Euratom) n.º 1605/2002, o Director-Geral, agindo sob a sua própria responsabilidade, estabelece as contas definitivas do Gabinete e submete-as à apreciação do Comité de Gestão.
+5. Após a recepção das observações do Tribunal de Contas sobre as contas provisórias do Gabinete, nos termos do artigo 129.º do Regulamento (CE, Euratom) n.º 1605/2002, o [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄**, agindo sob a sua própria responsabilidade, estabelece as contas definitivas do Gabinete e submete-as à apreciação do Comité de Gestão.
 
 6. O Comité de Gestão emite um parecer sobre as contas definitivas do Gabinete.
 
-7. Até ao dia 1 de Julho que se segue ao encerramento do exercício, o Director-Geral transmite essas contas definitivas, acompanhadas do parecer do Comité de Gestão, ao Parlamento Europeu, ao Conselho, à Comissão e ao Tribunal de Contas.
+7. Até ao dia 1 de Julho que se segue ao encerramento do exercício, o [**►C1**](http://publications.europa.eu/resource/celex/32009R1211R%2801%29) Director Administrativo**◄** transmite essas contas definitivas, acompanhadas do parecer do Comité de Gestão, ao Parlamento Europeu, ao Conselho, à Comissão e ao Tribunal de Contas.
 
 8. As contas definitivas são objecto de publicação.
 
