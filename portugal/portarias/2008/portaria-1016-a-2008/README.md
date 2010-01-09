@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-20 | Portaria n.º 668/2009 |
 | 2009-09-16 | Portaria n.º 1047/2009 |
 | 2010-01-01 | Portaria n.º 1460-D/2009 |
+| 2010-01-09 | Portaria n.º 16/2010 |
