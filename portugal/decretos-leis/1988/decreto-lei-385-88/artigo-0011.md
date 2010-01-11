@@ -9,3 +9,5 @@
 4 - No caso de os contratantes, nos 30 dias seguintes à formulação do respectivo pedido, não chegarem a acordo sobre a redução de renda, poderão recorrer ao tribunal, o qual fixará, no despacho saneador, a renda a vigorar transitoriamente até decisão final do pleito.
 
 5 - Enquanto a decisão judicial não transitar em julgado, o senhorio não pode requerer a resolução do contrato com base em falta de pagamento de renda, salvo aquela que o arrendatário propôs no pedido de redução até ao saneador, sendo-lhe, porém, devida a importância correspondente ao complemento da renda que lhe vier a ser fixada por decisão judicial, acrescida dos respectivos juros.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

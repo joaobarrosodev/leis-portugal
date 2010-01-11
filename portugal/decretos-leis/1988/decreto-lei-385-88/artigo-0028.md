@@ -13,3 +13,5 @@
 6 - No caso de procedência do direito de preferência há isenção de sisa.
 
 7 - Ficam também isentas de sisa todas as transmissões onerosas de prédios a favor dos respectivos arrendatários rurais desde que exista contrato escrito há, pelo menos, três anos, com assinaturas reconhecidas notarialmente ou autenticadas pelo serviços oficiais competentes.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

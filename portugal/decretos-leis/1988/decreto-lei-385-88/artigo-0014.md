@@ -9,3 +9,5 @@
 4 - Quando as benfeitorias referidas no n.º 2, pedidas pelo senhorio, importem alteração sensível do regime de exploração do prédio ou o arrendatário se não conformar com o eventual acréscimo de renda, tem este a faculdade de proceder, no prazo de 30 dias, à denúncia do contrato, a qual só produz efeitos no fim do respectivo ano agrícola.
 
 5 - A decisão dos serviços regionais do Ministério da Agricultura, Pescas e Alimentação será obrigatoriamente comunicada ao senhorio e ao arrendatário.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

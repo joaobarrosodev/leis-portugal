@@ -13,3 +13,5 @@ c) À pessoa que vivia com o arrendatário há mais de cinco anos em condições
 3 - A transmissão a favor dos parentes ou afins do primitivo arrendatário, segundo a ordem constante do número anterior, também se verifica por morte do cônjuge sobrevivo quando, nos termos deste artigo, lhe tenha sido transmitido o direito ao arrendamento.
 
 4 - Pode haver duas transmissões mortis causa nos termos do número anterior ou apenas uma quando a primeira transmissão se operar a favor das pessoas referidas nas alíneas b) e c) do n.º 2.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

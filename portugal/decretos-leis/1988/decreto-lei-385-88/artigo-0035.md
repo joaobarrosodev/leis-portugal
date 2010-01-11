@@ -9,3 +9,5 @@
 4 - Nos casos previstos no n.º 4 do artigo 11.º aplica-se o processo previsto no artigo 1429.º do Código de Processo Civil, que reveste também carácter de urgência, não havendo recurso da decisão.
 
 5 - Nenhuma acção judicial pode ser recebida ou prosseguir, sob pena de extinção da instância, se não for acompanhada de um exemplar do contrato, quando exigível, a menos que logo se alegue que a falta é imputável à parte contrária.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

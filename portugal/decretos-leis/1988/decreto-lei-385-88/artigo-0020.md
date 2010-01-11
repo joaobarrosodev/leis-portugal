@@ -9,3 +9,5 @@
 4 - Em caso de inobservância do disposto no número anterior, o arrendatário cujo contrato foi denunciado tem direito a uma indemnização e à reocupação do prédio, se assim o desejar, iniciando-se outro contrato, sem prejuízo do disposto no artigo 27.º
 
 5 - A indemnização prevista no número anterior, a pagar pelo senhorio, será igual ao quíntuplo das rendas relativas ao período de tempo em que o arrendatário esteve ausente.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

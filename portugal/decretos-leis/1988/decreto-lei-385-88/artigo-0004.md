@@ -13,3 +13,5 @@ d) O arrendatário renuncie ao direito de renovação do contrato ou se obrigue 
 e) O arrendatário se obrigue por qualquer título a serviços que não revertam em benefício directo do prédio ou se sujeite a encargos extraordinários;
 
 f) As partes subordinem a eficácia ou validade do contrato a condição resolutiva ou suspensiva.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

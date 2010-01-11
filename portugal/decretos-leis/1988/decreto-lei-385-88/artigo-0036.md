@@ -11,3 +11,5 @@
 5 - Os contratos de arrendamento já renovados à data da entrada em vigor da presente lei não podem ser objecto de denúncia por parte do senhorio, para efeitos de exploração directa, nos primeiros quatro anos a contar do início da última renovação.
 
 6 - Até ao termo do prazo, em curso, dos contratos validamente celebrados ao abrigo do artigo 36.º da Lei n.º 76/77, de 29 de Setembro, não se aplica o disposto no artigo 13.º do presente diploma.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11

@@ -14,4 +14,6 @@ d) Quaisquer outros produtos e coisas que, existindo nos prédios locados, não 
 
 3 - A presente lei não se aplica a arrendamentos para fins florestais, os quais são objecto de legislação especial.
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11
+
 > Retificado pelo/a [Declaração - Diário da República n.º 277/1988, 4º Suplemento, Série I de 1988-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao/1988-519064), em vigor a partir de 1988-11-30

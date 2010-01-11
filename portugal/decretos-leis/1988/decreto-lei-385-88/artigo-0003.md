@@ -9,3 +9,5 @@
 4 - A nulidade do contrato não pode ser invocada pela parte que, após notificação, tenha recusado a sua redução a escrito.
 
 5 - Os contratos de arrendamento rural não estão sujeitos a registo e são isentos de selo e de qualquer outro imposto, taxa ou emolumento.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 294/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/294-2009-491733), em vigor a partir de 2010-01-11
