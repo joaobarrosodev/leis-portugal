@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-04-24 | Regulamento (CE) n.° 761/2001 do Parlamento Europeu e do Conselho, de 19 de Março de 2001 |
+| 2010-01-11 | leis-portugal (ato por identificar) |
