@@ -2,7 +2,7 @@
 
 | Nº CE | Denominação | Produtos alimentares | Doses máximas de utilização |
 | --- | --- | --- | --- |
-| E 420 | Sorbitol: | **Sobremesas e produtos similares** — Sobremesas aromatizadas à base de água com baixo valor energético ou sem adição de açúcares — Preparados à base de leite e produtos derivados, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de fruta e produtos hortícolas, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de ovos com baixo valor energético ou sem adição de açúcares — Sobremesas à base de cereais com baixo valor energético ou sem adição de açúcares — Cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de matérias gordas com baixo valor energético ou sem adição de açúcares — Gelados com baixo valor energético ou sem adição de açúcares [**►C2**](http://publications.europa.eu/resource/celex/31994L0035R%2802%29) — Compostas, geleias *marmelades* e frutas cristalizadas com baixo valor energético ou sem adição de açúcares**◄** — Preparados de fruta com baixo valor energético ou sem adição de açúcares, com exclusão dos destinados ao fabrico de bebidas à base de sumos de fruta | *quantum satis* |
+| E 420 | Sorbitol: | **Sobremesas e produtos similares** — Sobremesas aromatizadas à base de água com baixo valor energético ou sem adição de açúcares — Preparados à base de leite e produtos derivados, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de fruta e produtos hortícolas, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de ovos com baixo valor energético ou sem adição de açúcares — Sobremesas à base de cereais com baixo valor energético ou sem adição de açúcares — Cereais ou produtos à base de cereais para pequeno-almoço, com baixo valor energético ou sem adição de açúcares — Sobremesas à base de matérias gordas com baixo valor energético ou sem adição de açúcares — Gelados com baixo valor energético ou sem adição de açúcares — [**►C2**](http://publications.europa.eu/resource/celex/31994L0035R%2802%29) Compostas, geleias *marmelades* e frutas cristalizadas com baixo valor energético ou sem adição de açúcares**◄** — Preparados de fruta com baixo valor energético ou sem adição de açúcares, com exclusão dos destinados ao fabrico de bebidas à base de sumos de fruta | *quantum satis* |
 | i) Sorbitol |  |  |  |
 | ii) Xarope de sorbitol |  |  |  |
 | E 421 | Manitol |  |  |
@@ -56,9 +56,9 @@
 | — Molhos | 350 mg/kg |  |  |
 | — Mostarda | 350 mg/kg |  |  |
 | — Produtos de padaria fina para alimentação especial | 1 000 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0007) **◄** | 450 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0008) **◄** | 450 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0009) **◄** | 350 mg/l |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0007) **◄** | 450 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0008) **◄** | 450 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0009) **◄** | 350 mg/l |  |  |
 | — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE**◄** | 500 mg/kg |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/31996L0083) |  |  |  |
 | [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) **Suplementos alimentares à base de vitaminas e/ou elementos minerais em xarope ou para mastigar, como definidos na Directiva 2002/46/CE** **◄** | 200 mg/kg |  |  |
@@ -104,9 +104,9 @@
 | — Molhos | 350 mg/kg |  |  |
 | — Mostarda | 350 mg/kg |  |  |
 | — Produtos de padaria fina para alimentação especial | 1 700 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0007) **◄** | 800 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0008) **◄** | 1 000 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0009) **◄** | 600 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0007) **◄** | 800 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0008) **◄** | 1 000 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0009) **◄** | 600 mg/kg |  |  |
 | — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE**◄** | 2 000 mg/kg |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32003L0115) |  |  |  |
 | — *Essoblaten* | 1 000 mg/kg |  |  |
@@ -141,9 +141,9 @@
 | — Compotas, geleias e *marmelades* com baixo valor energético | 1 000 mg/kg |  |  |
 | — Preparados de fruta e produtos hortícolas com baixo valor energético | 250 mg/kg |  |  |
 | — Produtos de padaria fina destinados a uma alimentação especial | 1 600 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0007) **◄** | 400 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0008) **◄** | 400 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0009) **◄** | 400 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0007) **◄** | 400 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0008) **◄** | 400 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0009) **◄** | 400 mg/kg |  |  |
 | — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE**◄** | 500 mg/kg |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/31996L0083) |  |  |  |
 | — Bebidas constituídas por uma mistura de cerveja, cidra, perada, bebidas espirituosas ou vinho e de bebidas não alcoólicas | 250 mg/l |  |  |
@@ -184,9 +184,9 @@
 | — Molhos | 160 mg/kg |  |  |
 | — Mostarda | 320 mg/kg |  |  |
 | — Produtos de padaria fina para alimentação especial | 170 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0007) **◄** | 240 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0008) **◄** | 200 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0009) **◄** | 80 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0007) **◄** | 240 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0008) **◄** | 200 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0009) **◄** | 80 mg/kg |  |  |
 | — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE**◄** | 500 mg/kg |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/31996L0083) |  |  |  |
 | [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) **Suplementos alimentares à base de vitaminas e/ou elementos minerais em xarope ou para mastigar, como definidos na Directiva 2002/46/CE** **◄** | 1 200 mg/kg |  |  |
@@ -285,8 +285,8 @@
 | — Molhos | 50 mg/kg |  |  |
 | — Mostarda | 50 mg/kg |  |  |
 | — Produtos de padaria fina para uma alimentação especial | 150 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0007) **◄** | 100 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0009) **◄** | 50 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE [(^1^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0007) **◄** | 100 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE [(^3^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0009) **◄** | 50 mg/kg |  |  |
 | — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE**◄** | 100 mg/kg |  |  |
 | [▼M1](http://publications.europa.eu/resource/celex/31996L0083) |  |  |  |
 | — Cereais de pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcares | 50 mg/kg |  |  |
@@ -298,10 +298,59 @@
 | — Cornetos e bolachas sem açúcar para gelados | 50 mg/kg |  |  |
 | — *Feinkostsalat* | 50 mg/kg |  |  |
 | — Cerveja de baixo valor energético | 10 mg/kg |  |  |
-| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0008) **◄** | 100 mg/kg |  |  |
+| — [**►M3**](http://publications.europa.eu/resource/celex/32003L0115) Géneros alimentícios dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE [(^2^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0008) **◄** | 100 mg/kg |  |  |
 | — Aperitivos salgados e secos à base de amido ou de nozes e avelãs, pré-embalados e que contenham certos aromas | 50 mg/kg |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32009L0163) |  |  |  |
+| E 961 | Neotame | **Bebidas não alcoólicas** |  |
+| Bebidas aromatizadas à base de água, com baixo valor energético ou sem adição de açúcares | 20 mg/l |  |  |
+| Bebidas à base de leite e produtos derivados ou de sumos de fruta, com baixo valor energético ou sem adição de açúcares | 20 mg/l |  |  |
+| **Sobremesas e produtos similares** |  |  |  |
+| Sobremesas aromatizadas à base de água, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Preparados à base de leite e produtos derivados, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Sobremesas à base de fruta e produtos hortícolas, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Sobremesas à base de ovos, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Sobremesas à base de cereais, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Sobremesas à base de gorduras, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Snacks: aperitivos salgados e secos à base de amido ou de nozes e avelãs, pré-embalados e que contenham certos aromas | 18 mg/kg |  |  |
+| **Produtos de confeitaria** |  |  |  |
+| Produtos de confeitaria sem adição de açúcares | 32 mg/kg |  |  |
+| Produtos de confeitaria à base de cacau ou frutos secos, com baixo valor energético ou sem adição de açúcares | 65 mg/kg |  |  |
+| Produtos de confeitaria à base de amido, com baixo valor energético ou sem adição de açúcares | 65 mg/kg |  |  |
+| Cornetos e bolachas sem adição de açúcares para gelados | 60 mg/kg |  |  |
+| *Essoblaten* | 60 mg/kg |  |  |
+| Preparados para barrar pão à base de cacau, leite, frutos secos ou gorduras, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Cereais de pequeno-almoço com teor de fibras superior a 15 %, contendo pelo menos 20 % de farelo, de baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Produtos de microconfeitaria para refrescar o hálito sem adição de açúcares | 200 mg/kg |  |  |
+| Pastilhas refrescantes muito aromatizadas para a garganta, sem adição de açúcares | 65 mg/kg |  |  |
+| Pastilhas elásticas sem adição de açúcares | 250 mg/kg |  |  |
+| Produtos de confeitaria sob a forma de comprimido de baixo valor energético | 15 mg/kg |  |  |
+| Sidra e perada | 20 mg/l |  |  |
+| Bebidas constituídas por uma mistura de cerveja, sidra, perada, bebidas espirituosas ou vinho e bebidas não alcoólicas | 20 mg/l |  |  |
+| Bebidas espirituosas com um teor de álcool inferior a 15 % vol | 20 mg/l |  |  |
+| Cervejas sem álcool ou com um teor alcoólico não superior a 1,2 % vol. | 20 mg/l |  |  |
+| *Bière de table/Tafelbier/Table Beer* (com um teor original de mosto igual ou inferior a 6 %) com exclusão da *Obergäriges Einfachbier* | 20 mg/l |  |  |
+| Cervejas com uma acidez mínima de 30 miliequivalentes expressa em NaOH | 20 mg/l |  |  |
+| Cervejas pretas do tipo «*oud bruin*» | 20 mg/l |  |  |
+| Cerveja com baixo valor energético | 1 mg/l |  |  |
+| Gelados alimentares, com baixo valor energético ou sem adição de açúcares | 26 mg/kg |  |  |
+| Fruta em lata ou frasco, com baixo valor energético ou sem adição de açúcares | 32 mg/kg |  |  |
+| Compotas, geleias e marmeladas, com baixo valor energético | 32 mg/kg |  |  |
+| Preparados de fruta e de produtos hortícolas, com baixo valor energético | 32 mg/kg |  |  |
+| Conservas agridoces de fruta e de produtos hortícolas | 10 mg/kg |  |  |
+| *Feinkostsalat* | 12 mg/kg |  |  |
+| Conservas e semiconservas agridoces de peixe e marinadas de peixe, crustáceos e moluscos | 10 mg/kg |  |  |
+| Caldos de baixo valor energético | 5 mg/l |  |  |
+| Molhos | 12 mg/kg |  |  |
+| Mostarda | 12 mg/kg |  |  |
+| Produtos de padaria fina com baixo valor energético ou para alimentação especial | 55 mg/kg |  |  |
+| Géneros alimentícios destinados a serem utilizados em dietas de restrição calórica para redução do peso, como definidos na Directiva 1996/8/CE | 26 mg/kg |  |  |
+| Alimentos dietéticos destinados a fins medicinais específicos, como definidos na Directiva 1999/21/CE | 32 mg/kg |  |  |
+| Suplementos alimentares líquidos, como definidos na Directiva 2002/46/CE | 20 mg/kg |  |  |
+| Suplementos alimentares sólidos, como definidos na Directiva 2002/46/CE | 60 mg/kg |  |  |
+| Suplementos alimentares à base de vitaminas e/ou elementos minerais, em xarope ou para mastigar, como definidos na Directiva 2002/46/CE | 185 mg/kg |  |  |
+| Edulcorantes de mesa | *quantum satis* |  |  |
 | [▼M3](http://publications.europa.eu/resource/celex/32003L0115) |  |  |  |
-| E 962 | Sal de aspártamo e acessulfame [(^4^)](http://publications.europa.eu/resource/cellar/25c6061c-a993-42a7-8551-62ca4c7ea6fe.0018.03/DOC_1#E0010) | **Bebidas não alcoólicas** |  |
+| E 962 | Sal de aspártamo e acessulfame [(^4^)](http://publications.europa.eu/resource/cellar/7cd74726-4f24-4ecf-9e0e-ec99ce1b8a67.0014.02/DOC_1#E0010) | **Bebidas não alcoólicas** |  |
 | — Bebidas aromatizadas à base de água, com baixo valor energético ou sem adição de açúcares | 350 mg/l (a) |  |  |
 | — Bebidas à base de leite e produtos derivados ou de sumos de fruta, com baixo valor energético ou sem adição de açúcares | 350 mg/l (a) |  |  |
 | **Sobremesas e produtos similares** |  |  |  |
