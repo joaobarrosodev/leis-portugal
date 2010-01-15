@@ -4,7 +4,7 @@
 
 a) As importações definitivas de bens cuja entrega pelos sujeitos passivos esteja, em qualquer caso, isenta no respectivo território;
 
-b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0007)) do Conselho;
+b) As importações definitivas de bens abrangidas pelas Directivas 69/169/CEE ([^5^](http://publications.europa.eu/resource/cellar/13e87e1f-f710-4f87-8438-a6a91bbc42b0.0018.03/DOC_1#E0005)), 83/181/CEE ([^6^](http://publications.europa.eu/resource/cellar/13e87e1f-f710-4f87-8438-a6a91bbc42b0.0018.03/DOC_1#E0006)) e 2006/79/CE ([^7^](http://publications.europa.eu/resource/cellar/13e87e1f-f710-4f87-8438-a6a91bbc42b0.0018.03/DOC_1#E0007)) do Conselho;
 
 c) As importações definitivas de bens em livre prática, provenientes de um território terceiro que faça parte do território aduaneiro da Comunidade, susceptíveis de beneficiar da isenção prevista na alínea b) se importados na acepção do primeiro parágrafo do artigo 30.º;
 
@@ -14,7 +14,9 @@ e) As reimportações de bens no estado em que foram exportados, pela pessoa que
 
 f) As importações de bens efectuadas no âmbito das relações diplomáticas e consulares, e que beneficiem de uma franquia aduaneira;
 
-g) As importações de bens efectuadas por organismos internacionais reconhecidos como tal pelas autoridades públicas do Estado–Membro de acolhimento, e bem assim pelos membros desses organismos, nos limites e nas condições fixadas nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
+f-A) As importações de bens pela Comunidade Europeia, pela Comunidade Europeia da Energia Atómica, pelo Banco Central Europeu ou pelo Banco Europeu de Investimento, ou ainda pelos organismos instituídos pelas Comunidades Europeias a que é aplicável o Protocolo de 8 de Abril de 1965 relativo aos Privilégios e Imunidades das Comunidades Europeias, dentro dos limites e nas condições desse Protocolo e dos acordos relativos à sua aplicação ou dos acordos de sede, e em especial desde que daí não resultem distorções de concorrência;
+
+g) As importações de bens efectuadas por organismos internacionais diferentes dos referidos na alínea f-A) reconhecidos como tais pelas autoridades públicas do Estado–Membro de acolhimento, e bem assim pelos membros desses organismos, dentro dos limites e nas condições fixados nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
 
 h) As importações de bens efectuadas nos Estados-Membros partes no Tratado do Atlântico Norte pelas forças armadas dos outros Estados partes no referido Tratado, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afectas ao esforço comum de defesa;
 
@@ -24,7 +26,7 @@ j) As importações nos portos, efectuadas por empresas de pesca marítima, de p
 
 k) As importações de ouro efectuadas pelos bancos centrais;
 
-l) As importações de gás, através da rede de distribuição de gás natural, ou de electricidade.
+l) As importações de gás através de uma rede de gás natural ou de qualquer rede a ela ligada ou introduzidas por navio transportador de gás numa rede de gás natural ou numa rede de gasodutos a montante, de electricidade ou de calor ou frio através de redes de aquecimento ou de arrefecimento.
 
 2. A isenção prevista na alínea d) do n.º 1 só se aplica nos casos em que a importação de bens é seguida da entrega de bens isenta ao abrigo do n.º 1 e da alínea c) do n.º 2 do artigo 138.º se, no momento da importação, o importador tiver prestado às autoridades competentes do Estado-Membro de importação pelo menos as seguintes informações:
 

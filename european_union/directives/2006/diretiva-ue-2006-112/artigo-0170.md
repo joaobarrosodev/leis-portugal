@@ -1,6 +1,6 @@
 ###### Artigo 170.º
 
-Os sujeitos passivos que, na acepção do artigo 1.º da Directiva 86/560/CEE ([^8^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0008)), do ponto 1 do artigo 2.º e do artigo 3.º da Directiva 2008/9/CE ([^9^](http://publications.europa.eu/resource/cellar/52ba8e33-44e7-4df6-a6b0-e66e3e3f0f92.0018.03/DOC_1#E0009)) e do artigo 171.º da presente directiva, não estejam estabelecidos no Estado-Membro em que efectuam as aquisições de bens e de serviços ou as importações de bens sobre os quais incide o IVA têm direito a obter o seu reembolso, desde que os bens ou serviços sejam utilizados para as operações seguintes:
+Os sujeitos passivos que, na acepção do artigo 1.º da Directiva 86/560/CEE ([^8^](http://publications.europa.eu/resource/cellar/13e87e1f-f710-4f87-8438-a6a91bbc42b0.0018.03/DOC_1#E0008)), do ponto 1 do artigo 2.º e do artigo 3.º da Directiva 2008/9/CE ([^9^](http://publications.europa.eu/resource/cellar/13e87e1f-f710-4f87-8438-a6a91bbc42b0.0018.03/DOC_1#E0009)) e do artigo 171.º da presente directiva, não estejam estabelecidos no Estado-Membro em que efectuam as aquisições de bens e de serviços ou as importações de bens sobre os quais incide o IVA têm direito a obter o seu reembolso, desde que os bens ou serviços sejam utilizados para as operações seguintes:
 
 a) Operações a que se refere o artigo 169.º;
 

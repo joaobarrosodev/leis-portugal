@@ -1,6 +1,6 @@
 ###### Artigo 15.º
 
-1. São equiparados a «bens corpóreos» a electricidade, o gás, o calor, o frio e similares.
+1. São equiparados a «bens corpóreos» a electricidade, o gás, o calor ou o frio e similares.
 
 2. Os Estados-Membros podem considerar bens corpóreos:
 

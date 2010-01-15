@@ -32,4 +32,8 @@ Os Estados-Membros que tenham aderido depois de 1 de Janeiro de 1978 podem conce
 
 15) Eslovénia: EUR 25 000;
 
-16) Eslováquia: EUR 35 000.
+16) Eslováquia: EUR 35 000;
+
+17) Bulgária: 25 600 EUR;
+
+18) Roménia: 35 000 EUR.

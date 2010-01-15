@@ -6,4 +6,4 @@ Contudo, quando efectuarem essas actividades ou operações, devem ser considera
 
 Em qualquer caso, os organismos de direito público são considerados sujeitos passivos no que se refere às actividades referidas no Anexo I, na medida em que estas não sejam insignificantes.
 
-2. Os Estados-Membros podem considerar como actividades de autoridades públicas as actividades realizadas pelos organismos de direito público, quando estejam isentas por força do disposto nos artigos 132.º, 135.º, 136.º, 371.º, 374.º a 377.º, no n.º 2 do artigo 378.º, no n.º 2 do artigo 379.º e nos artigos 380.º a 390.º.
+2. Os Estados-Membros podem considerar como actividades de autoridades públicas as actividades realizadas pelos organismos de direito público, quando estejam isentas por força do disposto nos artigos 132.º, 135.º, 136.º e 371.º, nos artigos 374.º a 377.º, no n.º 2 do artigo 378.º, no n.º 2 do artigo 379.º e nos artigos 380.º a 390.º-B.

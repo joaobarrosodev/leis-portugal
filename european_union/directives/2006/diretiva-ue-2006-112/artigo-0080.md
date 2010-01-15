@@ -4,7 +4,7 @@
 
 a) Quando a contraprestação seja inferior ao valor normal e o destinatário da operação não tenha direito a deduzir totalmente o IVA ao abrigo dos artigos 167.º a 171.º e 173.º a 177.º;
 
-b) Quando a contraprestação seja inferior ao valor normal e o fornecedor dos bens ou prestador dos serviços não tenha direito a deduzir totalmente o IVA ao abrigo dos artigos 167.º a 171.º e 173.º a 177.º e a operação esteja isenta ao abrigo dos artigos 132.º, 135.º, 136.º, 371.º, 375.º, 376.º, 377.º, do n.º 2 do artigo 378.º, do n.º 2 do artigo 379.º ou dos artigos 380.º a 390.º;
+b) Quando a contraprestação seja inferior ao valor normal e o fornecedor dos bens ou prestador dos serviços não tenha direito a deduzir totalmente o IVA ao abrigo dos artigos 167.º a 171.º e 173.º a 177.º e a operação esteja isenta ao abrigo dos artigos 132.º, 135.º, 136.º, 371.º, 375.º, 376.º, 377.º, do n.º 2 do artigo 378.º, do n.º 2 do artigo 379.º ou dos [**►M7**](http://publications.europa.eu/resource/celex/32009L0162) artigos 380.º a 390.º-B**◄**;
 
 c) Quando a contraprestação seja superior ao valor normal e o fornecedor dos bens ou prestador dos serviços não tenha direito a deduzir totalmente o IVA ao abrigo dos artigos 167.º a 171.º e 173.º a 177.º.
 

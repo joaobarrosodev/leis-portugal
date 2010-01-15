@@ -4,7 +4,9 @@
 
 a) As entregas de bens e as prestações de serviços efectuadas no âmbito das relações diplomáticas e consulares;
 
-b) As entregas de bens e as prestações de serviços destinadas a organismos internacionais reconhecidos como tal pelas autoridades públicas do Estado-Membro de acolhimento, e bem assim aos membros desses organismos, nos limites e nas condições fixadas nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
+a-A) as entregas de bens e as prestações de serviços efectuadas à Comunidade Europeia, à Comunidade Europeia da Energia Atómica, ao Banco Central Europeu ou ao Banco Europeu de Investimento, ou ainda aos organismos instituídos pelas Comunidades Europeias a que é aplicável o Protocolo de 8 de Abril de 1965 relativo aos Privilégios e Imunidades das Comunidades Europeias, dentro dos limites e nas condições desse Protocolo e dos acordos relativos à sua aplicação ou dos acordos de sede, e em especial desde que daí não resultem distorções de concorrência;
+
+b) As entregas de bens e as prestações de serviços efectuadas a organismos internacionais diferentes dos referidos na alínea a-A) reconhecidos como tais pelas autoridades públicas dos Estados-Membros de acolhimento, e bem assim aos membros desses organismos, dentro dos limites e nas condições fixados nas convenções internacionais que instituem os referidos organismos ou nos acordos de sede;
 
 c) As entregas de bens e as prestações de serviços efectuadas nos Estados-Membros partes no Tratado do Atlântico Norte e destinadas às forças armadas dos outros Estados partes no referido Tratado, para uso dessas forças ou do elemento civil que as acompanha, ou para aprovisionamento das suas messes ou cantinas, quando as referidas forças armadas se encontrem afectas ao esforço comum de defesa;
 
