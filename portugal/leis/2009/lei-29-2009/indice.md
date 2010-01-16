@@ -203,3 +203,5 @@
 [Artigo 86.º — Norma revogatória](artigo-0086.md)
 
 [Artigo 87.º — Entrada em vigor](artigo-0087.md)
+
+[Assinatura](assinatura.md)
