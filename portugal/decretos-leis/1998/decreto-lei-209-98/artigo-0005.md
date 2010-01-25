@@ -11,3 +11,5 @@ b) Ter registado e comprovar, em relação ao ano civil anterior, uma percentage
 c) Não ter sido aplicada, nos últimos três anos civis, ao titular do respectivo alvará, ao director e ao subdirector qualquer sanção por prática de contra-ordenação à legislação sobre o ensino de condução.
 
 3 - A autorização referida nos números anteriores é concedida mediante requerimento do director da escola, a apresentar durante o mês de Janeiro de cada ano e tem a validade de um ano após a sua emissão.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 313/2009 - Diário da República n.º 208/2009, Série I de 2009-10-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/313-2009-483118), em vigor a partir de 2010-01-25
