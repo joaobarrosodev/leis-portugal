@@ -106,6 +106,8 @@
 
 ## Anexo II
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
@@ -124,6 +126,8 @@
 
 ## Anexo III
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
@@ -133,6 +137,8 @@
 [Parte B — Vegetais, produtos vegetais e outros objectos cuja introdução é proibida em determinadas zonas protegidas](anexo-iii/parte-b.md)
 
 ## Anexo IV
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
@@ -151,6 +157,8 @@
 [Parte B — Exigências específicas relativas aos vegetais, produtos vegetais e outros objectos e que deverão ser respeitadas para efeitos de introdução e circulação dos mesmos no interior de determinadas zonas protegidas](anexo-iv/parte-b.md)
 
 ## Anexo V — Vegetais, produtos vegetais e outros objectos que devem ser submetidos a inspecção fitossanitária no local de produção, se originários da Comunidade, antes de poderem circular na Comunidade ou no país de origem ou no país expedidor, se originários de países terceiros, antes de poderem entrar na Comunidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
