@@ -70,16 +70,16 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc1-L_2008015PT.01000501-E0001) [JO L 230 de 19.8.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_230_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/50/CE da Comissão ([JO L 202 de 3.8.2007, p. 15](http://publications.europa.eu/resource/oj/JOL_2007_202_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0001)) JO L 230 de 19.8.1991, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/50/CE da Comissão (JO L 202 de 3.8.2007, p. 15).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc2-L_2008015PT.01000501-E0002) [JO L 192 de 31.7.2003, p. 40](http://publications.europa.eu/resource/oj/JOL_2003_192_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0002)) JO L 192 de 31.7.2003, p. 40.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc3-L_2008015PT.01000501-E0003) [JO L 366 de 15.12.1992, p. 10](http://publications.europa.eu/resource/oj/JOL_1992_366_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2266/2000 ([JO L 259 de 13.7.2000, p. 27](http://publications.europa.eu/resource/oj/JOL_2000_259_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0003)) JO L 366 de 15.12.1992, p. 10. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2266/2000 (JO L 259 de 13.7.2000, p. 27).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc4-L_2008015PT.01000501-E0004) [JO L 55 de 29.2.2000, p. 25](http://publications.europa.eu/resource/oj/JOL_2000_055_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1044/2003 ([JO L 151 de 19.6.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_151_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0004)) JO L 55 de 29.2.2000, p. 25. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1044/2003 (JO L 151 de 19.6.2003, p. 32).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc5-L_2008015PT.01000501-E0005) [JO L 224 de 21.8.2002, p. 23](http://publications.europa.eu/resource/oj/JOL_2002_224_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1095/2007 ([JO L 246 de 21.9.2007, p. 19](http://publications.europa.eu/resource/oj/JOL_2007_246_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0005)) JO L 224 de 21.8.2002, p. 23. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1095/2007 (JO L 246 de 21.9.2007, p. 19).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc6-L_2008015PT.01000501-E0006) [JO L 379 de 24.12.2004, p. 13](http://publications.europa.eu/resource/oj/JOL_2004_379_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1095/2007.
+> ([^6^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0006)) JO L 379 de 24.12.2004, p. 13. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1095/2007.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntc7-L_2008015PT.01000501-E0007) [JO L 33 de 8.2.1979, p. 36](http://publications.europa.eu/resource/oj/JOL_1979_033_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#src.E0007)) JO L 33 de 8.2.1979, p. 36.

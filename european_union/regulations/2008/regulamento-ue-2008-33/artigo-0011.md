@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Apresentação de um projecto de directiva ou de um projecto de decisão
 
-1. Sem prejuízo das propostas que entenda apresentar com vista à alteração do anexo da Directiva 79/117/CEE do Conselho [([^7])](http://publications.europa.eu/resource/cellar/970b434f-9a2c-47e9-b413-96b4b07e68ad.0018.02/DOC_1#ntr7-L_2008015PT.01000501-E0007), o mais tardar seis meses após a recepção das conclusões da Autoridade ou de informação de que o requerente não apresentou os elementos em falta no processo, a Comissão apresentará ao Comité um projecto de relatório de revisão, a finalizar na sua reunião.
+1. Sem prejuízo das propostas que entenda apresentar com vista à alteração do anexo da Directiva 79/117/CEE do Conselho ([^7^](http://publications.europa.eu/resource/cellar/fa3080ea-b093-4bc7-b138-009749bb5866.0018.03/DOC_1#E0007)), o mais tardar seis meses após a recepção das conclusões da Autoridade ou de informação de que o requerente não apresentou os elementos em falta no processo, a Comissão apresentará ao Comité um projecto de relatório de revisão, a finalizar na sua reunião.
 
 O requerente terá a possibilidade de apresentar comentários sobre o relatório de revisão, dentro do prazo fixado pela Comissão.
 

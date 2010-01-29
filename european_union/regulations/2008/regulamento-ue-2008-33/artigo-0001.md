@@ -6,4 +6,4 @@ a) No que respeita às substâncias da primeira fase, até 31 de Dezembro de 200
 
 b) No que respeita às substâncias da segunda fase, até 30 de Setembro de 2007;
 
-c) No que respeita às substâncias da terceira e quarta fases, até 31 de Dezembro de 2008.
+c) No que respeita às substâncias da terceira e quarta fases, até 31 de Dezembro de 2009.
