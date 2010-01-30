@@ -1,0 +1,5 @@
+###### Artigo 2.º — Âmbito de aplicação
+
+1. O presente regulamento aplica-se aos bens e serviços fornecidos para distribuição, consumo ou utilização no mercado comunitário, a título oneroso ou gratuito (a seguir designados «produtos»).
+
+2. O presente regulamento não se aplica aos medicamentos para uso humano, tal como definidos na Directiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de Novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano [([^8])](http://publications.europa.eu/resource/cellar/9e09c530-b0c7-477c-944f-5bbfd7e42164.0019.02/DOC_1#ntr8-L_2010027PT.01000101-E0008), nem aos medicamentos veterinários, tal como definidos na Directiva 2001/82/CE do Parlamento Europeu e do Conselho de 6 de Novembro de 2001 que estabelece um código comunitário relativo aos medicamentos veterinários [([^9])](http://publications.europa.eu/resource/cellar/9e09c530-b0c7-477c-944f-5bbfd7e42164.0019.02/DOC_1#ntr9-L_2010027PT.01000101-E0009), nem a quaisquer tipos de dispositivos médicos.
