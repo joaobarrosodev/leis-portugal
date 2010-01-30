@@ -12,7 +12,7 @@
 
 6. Sempre que o limite referido no n.º 5 seja alcançado, o gestor orçamental nacional continua a transmitir à Comissão os mapas de despesas certificados e as informações sobre os montantes recuperados.
 
-7. Os montantes incluídos nos programas apresentados pelo país beneficiário, nos mapas de despesas certificados, nos pedidos de pagamento e os relativos às despesas mencionadas nos relatórios de aplicação são expressos em euros. Os países beneficiários convertem em euros os montantes de despesas incorridas em moeda nacional, com base na utilização da taxa contabilística mensal do euro estabelecida pela Comissão para o mês no qual as despesas foram registadas nas contas da estrutura operacional em causa.
+7. Os montantes incluídos no programa apresentado pelo país beneficiário, nos mapas de despesas certificados, nos pedidos de pagamento e os relativos às despesas mencionadas nos relatórios de aplicação são expressos em euros. Os países beneficiários convertem em euros os montantes de despesas incorridas em moeda nacional, com base na utilização da taxa contabilística mensal do euro estabelecida pela Comissão para o mês no qual as despesas foram registadas nas contas do fundo nacional ou da estrutura operacional em causa, consoante o caso.
 
 8. Os pagamentos da Comissão para o fundo nacional são efectuados para a conta em euros, de acordo com o disposto nos artigos 41.º, 42.º, 43.º, 44.º e 45.º e nos acordos-quadro, acordos sectoriais ou convenções de financiamento. Deve ser aberta uma conta em euros relativamente a todos os programas do IPA em causa ou, caso considerado adequado, a todos os componentes do IPA, a qual é utilizada exclusivamente para operações que se relacionam com esse programa ou componente.
 

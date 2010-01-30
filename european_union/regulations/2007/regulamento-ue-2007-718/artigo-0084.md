@@ -12,7 +12,7 @@ a) Elementos quantitativos e qualitativos sobre os progressos realizados a níve
 
 b) Informações pormenorizadas sobre a vertente financeira da execução do programa;
 
-c) Informações sobre as medidas tomadas pela estrutura operacional ou pelo comité ATDI, com o objectivo de assegurar a qualidade e a eficácia da execução, nomeadamente: i) as medidas de acompanhamento e de avaliação, incluindo os mecanismos de recolha de dados, ii) uma síntese de eventuais problemas significativos identificados a nível da aplicação do programa e eventuais medidas subsequentes tomadas, iii) a utilização dada à assistência técnica;
+c) Informações sobre as medidas tomadas pela estrutura operacional ou pelo comité ATDI, com o objectivo de assegurar a qualidade e a eficácia da execução, nomeadamente:
 
 i) as medidas de acompanhamento e de avaliação, incluindo os mecanismos de recolha de dados,
 

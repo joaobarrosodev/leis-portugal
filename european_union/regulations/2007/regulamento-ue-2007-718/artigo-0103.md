@@ -6,7 +6,7 @@ a) Assegurar que as acções sejam seleccionadas para financiamento em conformid
 
 b) Assegurar a existência um sistema de registo e armazenamento em suporte informático dos documentos contabilísticos de cada operação realizada a título do programa transfronteiriço, bem como uma recolha dos dados sobre a execução necessários para a gestão financeira, o controlo, as verificações, as auditorias e a avaliação;
 
-c) Verificar a regularidade das despesas. Para o efeito, a autoridade de gestão certifica-se de que a despesa de cada beneficiário final que participa numa acção foi validada pelo controlador a que se refere o artigo 108.º
+c) Verificar a regularidade das despesas. Para o efeito, são aplicáveis, *mutatis mutandis*, as disposições relevantes do artigo 13.º do Regulamento (CE) n.º 1828/2006. A autoridade de gestão certifica-se de que a despesa de cada beneficiário final que participa numa acção foi validada pelo controlador a que se refere o artigo 108.º;
 
 d) Assegurar que as operações sejam executadas em conformidade com as disposições em matéria de contratos públicos referidas no artigo 121.º;
 

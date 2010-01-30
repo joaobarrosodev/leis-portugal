@@ -16,13 +16,13 @@ f) Um eixo prioritário específico de assistência técnica que cubra as activi
 
 g) As informações sobre a complementaridade com as medidas financiadas por outras componentes do IPA ou outros instrumentos comunitários, consoante seja relevante;
 
-h) As disposições de execução relativas ao programa transfronteiriço, nomeadamente: i) a designação pelos países participantes das estruturas e autoridades previstas pelo artigo 102.º e, caso seja aplicável, pelo artigo 139.º, ii) uma descrição dos sistemas de acompanhamento e de avaliação, iii) na medida do aplicável, as informações sobre a entidade competente para receber os pagamentos efectuados pela Comissão e pelo organismo ou organismos responsáveis pelo pagamento aos beneficiários, iv) na medida do aplicável, uma definição dos procedimentos relativos à mobilização e circulação de fluxos financeiros, a fim de assegurar a respectiva transparência, v) os elementos destinados a assegurar a publicidade e a informação do programa transfronteiriço, tal como referido no artigo 62.º, vi) na medida do aplicável, uma descrição dos procedimentos acordados entre a Comissão e os países participantes quanto ao intercâmbio de dados informáticos.
+h) As disposições de execução relativas ao programa transfronteiriço, nomeadamente:
 
 i) a designação pelos países participantes das estruturas e autoridades previstas pelo artigo 102.º e, caso seja aplicável, pelo artigo 139.º,
 
 ii) uma descrição dos sistemas de acompanhamento e de avaliação,
 
-iii) na medida do aplicável, as informações sobre a entidade competente para receber os pagamentos efectuados pela Comissão e pelo organismo ou organismos responsáveis pelo pagamento aos beneficiários,
+iii) na medida do aplicável, as informações sobre a entidade competente para receber os pagamentos efectuados pela Comissão e pelo organismo ou organismos responsáveis pelo pagamento aos beneficiários finais,
 
 iv) na medida do aplicável, uma definição dos procedimentos relativos à mobilização e circulação de fluxos financeiros, a fim de assegurar a respectiva transparência,
 
@@ -32,4 +32,4 @@ vi) na medida do aplicável, uma descrição dos procedimentos acordados entre a
 
 2. Além disso, os programas transfronteiriços relativos à cooperação referida no n.º 1, alínea a), do artigo 86.º contêm um único plano financeiro baseado no quadro financeiro indicativo plurianual, sem qualquer repartição por países participantes, que inclui um quadro que especificará, relativamente a cada exercício abrangido pelo quadro financeiro indicativo plurianual e a cada eixo prioritário, o montante da contribuição comunitária e respectiva taxa, bem como o montante financiado pelas partes nacionais.
 
-Os programas transfronteiriços relativos à cooperação referida no n.º 1, alínea b), do artigo 86.º contêm um plano financeiro baseado no quadro financeiro indicativo plurianual, que inclui um quadro para cada país participante que especificará, relativamente a cada exercício abrangido pelo quadro financeiro indicativo plurianual e a cada eixo prioritário, o montante da contribuição comunitária e respectiva taxa, bem como, se adequado, o montante financiado pelas partes nacionais.
+2. Os programas transfronteiriços relativos à cooperação referida no n.º 1, alínea b), do artigo 86.º contêm um plano financeiro baseado no quadro financeiro indicativo plurianual, que inclui um quadro para cada país participante que especificará, relativamente a cada exercício abrangido pelo quadro financeiro indicativo plurianual e a cada eixo prioritário, o montante da contribuição comunitária e respectiva taxa, bem como, se adequado, o montante financiado pelas partes nacionais.

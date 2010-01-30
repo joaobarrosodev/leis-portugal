@@ -18,7 +18,7 @@ f) Uma descrição das operações de assistência técnica a realizar no âmbit
 
 g) Uma identificação, relativamente a cada medida, dos beneficiários finais pretendidos, das regras de selecção previstas e dos eventuais critérios de selecção específicos;
 
-h) Um quadro financeiro que especifique, para cada ano abrangido pelos quadros financeiros indicativos plurianuais aplicáveis, para cada eixo prioritário e, a título indicativo, para cada medida: i) o montante total da contribuição comunitária, ii) a contribuição nacional, identificando, se for caso disso, as outras contribuições externas. Sempre que a contribuição comunitária, no âmbito da componente de desenvolvimento dos recursos humanos, seja calculada com referência às despesas totais, o quadro deve fornecer a repartição indicativa da contribuição nacional entre as suas componentes pública e privada, iii) a taxa da contribuição comunitária daí resultante;
+h) Um quadro financeiro que especifique, para cada ano abrangido pelos quadros financeiros indicativos plurianuais aplicáveis, para cada eixo prioritário e, a título indicativo, para cada medida:
 
 i) o montante total da contribuição comunitária,
 

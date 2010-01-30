@@ -16,6 +16,6 @@ f) A avaliação intercalar do programa;
 
 g) A criação e a gestão de uma rede nacional de coordenação das actividades desenvolvidas ao abrigo do artigo 178.º, assim como de uma futura rede nacional de desenvolvimento rural em conformidade com o artigo 68.º do Regulamento (CE) n.º 1698/2005 do Conselho.
 
-2. O comité de controlo sectorial para esta componente é consultado no que respeita às actividades de assistência técnica. Cada actividade é aprovada pelo presidente do comité de controlo sectorial antes da sua execução.
+2. O comité de controlo sectorial para esta componente é consultado no que respeita às actividades de assistência técnica. Aprova anualmente um plano de acção anual para a execução das actividades de assistência técnica.
 
 3. As visitas e os seminários referidos na alínea d) do n.º 1, que não tenham sido organizados pela Comissão requerem a apresentação de um relatório escrito ao comité de controlo sectorial para este componente.

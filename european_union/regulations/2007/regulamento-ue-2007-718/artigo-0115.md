@@ -14,7 +14,7 @@ b) O organigrama do órgão, a distribuição das tarefas entre os seus departam
 
 c) Os procedimentos para a selecção e aprovação das operações;
 
-d) Os procedimentos através dos quais os pedidos de reembolso dos beneficiários são recebidos, verificados e validados, bem como os procedimentos através dos quais os pagamentos aos beneficiários são autorizados, executados e registados nas contas;
+d) Os procedimentos através dos quais os pedidos de reembolso dos beneficiários finais são recebidos, verificados e validados, bem como os procedimentos através dos quais os pagamentos aos beneficiários finais são autorizados, executados e registados nas contas;
 
 e) Os procedimentos pelos quais os mapas de despesas são redigidos, certificados e apresentados à Comissão;
 

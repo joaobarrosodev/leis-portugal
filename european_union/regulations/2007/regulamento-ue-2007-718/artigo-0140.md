@@ -2,7 +2,7 @@
 
 1. Caso se trate de uma gestão centralizada, a Comissão:
 
-a) Aprova os critérios de selecção das operações financiadas pelo programa transfronteiriço;
+a) Aprova os critérios de selecção das operações financiadas pelo programa transfronteiriço, incluindo as operações não abrangidas pelos convites à apresentação de propostas referidos no n.º 1 do artigo 95.º;
 
 b) Apoia os convites para a apresentação de propostas e respectivas pastas de candidatura (orientações aos candidatos) antes da sua publicação;
 

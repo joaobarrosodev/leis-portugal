@@ -12,4 +12,4 @@ a) Disposições em virtude das quais o país beneficiário aceita a assistênci
 
 b) As modalidades de gestão da assistência concedida, incluindo os métodos e as responsabilidades assumidas no que respeita à execução dos programas e/ou operações anuais ou plurianuais;
 
-c) Disposições relativas ao estabelecimento e à actualização periódica pelo país beneficiário de um roteiro com parâmetros de referência e prazos indicativos, para alcançar a descentralização sem a realização de controlos *ex ante* pela Comissão, tal como previsto nos artigos 14.º e 18.º
+c) Disposições relativas ao estabelecimento e à actualização periódica pelo país beneficiário de um roteiro com parâmetros de referência e prazos indicativos, para alcançar a descentralização sem a realização de controlos *ex ante* pela Comissão, tal como previsto nos artigos 14.º e 18.º; estas disposições aplicam-se unicamente às componentes ou aos programas relativamente aos quais a Decisão da Comissão relativa à delegação de competências em matéria de gestão referida no artigo 14.º prevê controlos *ex ante* a executar pela Comissão.

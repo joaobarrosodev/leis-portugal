@@ -316,7 +316,7 @@
 
 [Artigo 95.º — Selecção das operações](artigo-0095.md)
 
-[Artigo 96.º — Responsabilidades do principal beneficiário e dos outros beneficiários](artigo-0096.md)
+[Artigo 96.º — Responsabilidades do principal beneficiário e dos outros beneficiários finais](artigo-0096.md)
 
 [Artigo 97.º — Condições especiais que regem a localização das operações](artigo-0097.md)
 
@@ -404,7 +404,7 @@
 
 [Artigo 125.º — Acumulação de pré-financiamentos e de pagamentos intermédios](artigo-0125.md)
 
-[Artigo 126.º — Pagamento integral aos beneficiários](artigo-0126.md)
+[Artigo 126.º — Pagamento integral aos beneficiários finais](artigo-0126.md)
 
 [Artigo 127.º — Utilização do euro](artigo-0127.md)
 
@@ -648,36 +648,52 @@
 
 [Artigo 195.º — Entrada em vigor](artigo-0195.md)
 
+## ANEXO
+
+### CRITÉRIOS DE ACREDITAÇÃO
+
+### Lista normalizada dos domínios e respectivos requisitos referidos no n.º 2 do artigo 11.º
+
+[1. Quadro de controlo (instituição e gestão da organização e do seu pessoal)](anexo/1-quadro-de-controlo-instituicao-e-gestao-da-organizacao-e-d.md)
+
+[2. Planeamento/gestão dos riscos (planeamento das intervenções)](anexo/2-planeamento-gestao-dos-riscos-planeamento-das-intervencoes.md)
+
+[3. Actividades de controlo (execução das intervenções)](anexo/3-actividades-de-controlo-execucao-das-intervencoes.md)
+
+[4. Actividades de controlo (supervisão das intervenções)](anexo/4-actividades-de-controlo-supervisao-das-intervencoes.md)
+
+[5. Comunicação (para assegurar que todos os intervenientes recebam as informações necessárias para o desempenho das suas funções)](anexo/5-comunicacao-para-assegurar-que-todos-os-intervenientes-rec.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc1-L_2007170PT.01000101-E0001) [JO L 210 de 31.7.2006, p. 82](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0001)) JO L 210 de 31.7.2006, p. 82.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc2-L_2007170PT.01000101-E0002) [JO L 248 de 16.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_248_R_TOC). Regulamento alterado pelo Regulamento (CE, Euratom) n.º 1995/2006 ([JO L 390 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_390_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0002)) JO L 248 de 16.9.2002, p. 1. Regulamento alterado pelo Regulamento (CE, Euratom) n.º 1995/2006 (JO L 390 de 30.12.2006, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc3-L_2007170PT.01000101-E0003) [JO L 375 de 23.12.1989, p. 11](http://publications.europa.eu/resource/oj/JOL_1989_375_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0003)) JO L 375 de 23.12.1989, p. 11.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc4-L_2007170PT.01000101-E0004) [JO L 161 de 26.6.1999, p. 73](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0004)) JO L 161 de 26.6.1999, p. 73.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc5-L_2007170PT.01000101-E0005) [JO L 161 de 26.6.1999, p. 87](http://publications.europa.eu/resource/oj/JOL_1999_161_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0005)) JO L 161 de 26.6.1999, p. 87.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc6-L_2007170PT.01000101-E0006) [JO L 342 de 27.12.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_342_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0006)) JO L 342 de 27.12.2001, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc7-L_2007170PT.01000101-E0007) [JO L 306 de 7.12.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_306_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0007)) JO L 306 de 7.12.2000, p. 1.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc8-L_2007170PT.01000101-E0008) [JO L 357 de 31.12.2002 p. 1](http://publications.europa.eu/resource/oj/JOL_2002_357_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0008)) JO L 357 de 31.12.2002 p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc9-L_2007170PT.01000101-E0009) [JO L 371 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_371_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0009)) JO L 371 de 27.12.2006, p. 1.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc10-L_2007170PT.01000101-E0010) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc11-L_2007170PT.01000101-E0011) [JO L 310 de 9.11.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_310_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0011)) JO L 310 de 9.11.2006, p. 1.
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc12-L_2007170PT.01000101-E0012) [JO L 210 de 31.7.2006, p. 25](http://publications.europa.eu/resource/oj/JOL_2006_210_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0012)) JO L 210 de 31.7.2006, p. 25.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc13-L_2007170PT.01000101-E0013) [JO L 371 de 27.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_371_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0013)) JO L 371 de 27.12.2006, p. 1.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc14-L_2007170PT.01000101-E0014) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0014)) JO L 277 de 21.10.2005, p. 1.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc15-L_2007170PT.01000101-E0015) [JO L 375 de 31.12.1991, p. 1](http://publications.europa.eu/resource/oj/JOL_1991_375_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0015)) JO L 375 de 31.12.1991, p. 1.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntc16-L_2007170PT.01000101-E0016) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#src.E0016)) JO L 209 de 11.8.2005, p. 1.

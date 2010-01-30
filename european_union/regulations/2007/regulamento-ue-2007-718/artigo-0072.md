@@ -4,7 +4,7 @@
 
 2. Os programas regionais e horizontais são concebidos com o objectivo de fomentar a cooperação regional e de reforçar o intercâmbio multilateral entre os vários países beneficiários, bem como com vista a apoiar as iniciativas que incentivam os países beneficiários a cooperar em domínios de interesse comum.
 
-3. O programa regional abrange os países beneficiários nos Balcãs Ocidentais. O programa visa, em especial, a reconciliação, a reconstrução e a cooperação política nessa região, com vista a apoiar a aplicação do Pacto de Estabilidade para a Europa do Sudeste.
+3. Os programas regionais abrangem os países beneficiários nos Balcãs Ocidentais. Os programas visam, em especial, a reconciliação, a reconstrução e a cooperação política nessa região.
 
 4. Os programas horizontais abrangem a totalidade ou uma parte dos países beneficiários em domínios de interesse comum, em que a assistência pode ser aplicada de um modo mais eficaz e com menores custos com base nesses programas do que através dos programas nacionais.
 

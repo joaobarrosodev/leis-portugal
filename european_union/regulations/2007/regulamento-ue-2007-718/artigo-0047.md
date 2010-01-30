@@ -6,7 +6,7 @@
 
 — emissão de uma ordem de recuperação por parte da Comissão,
 
-— anulação de dotações por parte da Comissão.
+— anulação do saldo final da autorização orçamental pela Comissão.
 
 2. O encerramento dos programas não prejudica o direito da Comissão de realizar uma correcção financeira numa fase posterior.
 

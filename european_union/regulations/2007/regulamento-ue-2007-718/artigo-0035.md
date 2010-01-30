@@ -14,4 +14,4 @@ c) As eventuais contribuições do sector privado para o co-financiamento das op
 
 — à componente de desenvolvimento rural,
 
-— às infra-estruturas geradoras de receitas, na acepção do artigo 150.º
+— a componente de desenvolvimento regional.

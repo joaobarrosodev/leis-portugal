@@ -1,6 +1,6 @@
 ###### Artigo 68.º — Quadro de programação
 
-A assistência assume, em princípio, a forma de:
+Em princípio, a assistência ao abrigo desta componente revestirá a forma de:
 
 — programas nacionais,
 

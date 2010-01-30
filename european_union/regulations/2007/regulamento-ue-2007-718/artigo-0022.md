@@ -6,7 +6,7 @@
 
 a) Assegurar a parceria entre a Comissão e o país beneficiário, assim como uma estreita relação entre o processo geral de adesão e a utilização da ajuda concedida ao abrigo do Regulamento IPA;
 
-b) Assumir plena responsabilidade: — pela coerência e a coordenação dos programas previstos no presente regulamento, — pela programação anual, a nível nacional, da componente de assistência à transição e desenvolvimento institucional, — pela coordenação da participação do país beneficiário nos programas transfronteiriços pertinentes, tanto com os Estados-Membros como com os outros países beneficiários, assim como nos programas transnacionais, inter-regionais ou relativos a bacias marítimas nos termos de outros instrumentos comunitários. O coordenador nacional do IPA pode delegar as funções relativas à coordenação num coordenador da cooperação transfronteiriça;
+b) Assumir plena responsabilidade:
 
 — pela coerência e a coordenação dos programas previstos no presente regulamento,
 

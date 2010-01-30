@@ -10,7 +10,7 @@ c) Definição de regras comuns em matéria de informação sobre a produção, 
 
 2. A assistência no âmbito da presente medida não deve ser concedida a agrupamentos de produtores que tenham sido oficialmente reconhecidos pela autoridade nacional competente do país beneficiário antes de 1 de Janeiro de 2007 e/ou antes da aprovação do programa mencionado no artigo 184.º
 
-As organizações profissionais e/ou interprofissionais que representam um ou vários sectores não são consideradas agrupamentos de produtores.
+2. As organizações profissionais e/ou interprofissionais que representam um ou vários sectores não são consideradas agrupamentos de produtores.
 
 3. A assistência é concedida sob a forma de um auxílio fixo pago em parcelas anuais durante os primeiros cinco anos após a data em que o agrupamento de produtores foi reconhecido. O cálculo será efectuado com base na produção comercializada anualmente pelo agrupamento e deve cumprir os seguintes requisitos:
 
@@ -18,7 +18,7 @@ a) Elevar-se no primeiro, segundo, terceiro, quarto e quinto anos a, respectivam
 
 b) Elevar-se no primeiro, segundo, terceiro, quarto e quinto anos a, respectivamente, 2,5 %, 2,5 %, 2,0 %, 1,5 % e 1,5 % dos valores da produção comercializada superior a 1 milhão de EUR;
 
-c) Estar sujeito a um limite máximo para cada organização de produtores: — 100 000 EUR durante o primeiro ano, — 100 000 EUR durante o segundo ano, — 80 000 EUR durante o terceiro ano, — 60 000 EUR durante o quarto ano, — 50 000 EUR durante o quinto ano.
+c) Estar sujeito a um limite máximo para cada organização de produtores:
 
 — 100 000 EUR durante o primeiro ano,
 

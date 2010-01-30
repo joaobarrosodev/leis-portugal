@@ -2,13 +2,13 @@
 
 1. No caso da gestão descentralizada, sempre que, de acordo com o n.º 2, alínea b), do artigo 22.º, o coordenador nacional do IPA assume a responsabilidade relativamente à programação desta componente a nível nacional, assegurará as seguintes funções:
 
-a) Organiza a elaboração das propostas de projectos, tal como referido no artigo 69.º;
+a) Organiza a elaboração das propostas, tal como referido no artigo 69.º;
 
 b) Elabora e apresenta à Comissão as fichas de projectos referidas no artigo 69.º;
 
 c) Acompanha a execução técnica dos programas nacionais.
 
-2. De acordo com o artigo 31.º, a estrutura operacional consiste numa ou mais agências de execução, estabelecidas no âmbito da administração nacional do país beneficiário ou sob o seu controlo directo.
+De acordo com o artigo 28.º, a estrutura operacional inclui uma ou mais agências de execução, estabelecidas no âmbito da administração nacional do país beneficiário ou sob o seu controlo directo.
 
 O gestor orçamental nacional designa, após consulta do coordenador nacional do IPA, os gestores orçamentais dos programas que irão dirigir as agências de aplicação.
 

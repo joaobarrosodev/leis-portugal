@@ -2,181 +2,70 @@ de 12 de Junho de 2007
 
 que dá aplicação ao Regulamento (CE) n.º 1085/2006 do Conselho que institui um Instrumento de Assistência de Pré-Adesão (IPA)
 
-| Parte I | Disposições comuns | 4 |
-| --- | --- | --- |
-
-| Título I | Princípios e quadro geral para a prestação de assistência | 4 |
-| --- | --- | --- |
-
-| Capítulo I | Objecto e princípios | 4 |
-| --- | --- | --- |
-
-| Capítulo II | Quadro geral para a prestação da assistência | 5 |
-| --- | --- | --- |
-
-| Título II | Regime comum aplicável à prestação da assistência | 7 |
-| --- | --- | --- |
-
-| Capítulo I | Princípios | 7 |
-| --- | --- | --- |
-
-| Capítulo II | Sistemas de gestão e de controlo | 8 |
-| --- | --- | --- |
-
-| Secção 1 | Gestão descentralizada | 8 |
-| --- | --- | --- |
-
-| Secção 2 | Outras formas de gestão | 14 |
-| --- | --- | --- |
-
-| Capítulo III | Contribuição financeira da Comunidade Europeia | 15 |
-| --- | --- | --- |
-
-| Capítulo IV | Gestão financeira | 16 |
-| --- | --- | --- |
-
-| Secção 1 | Autorizações orçamentais | 16 |
-| --- | --- | --- |
-
-| Secção 2 | Regras em matéria de gestão descentralizada | 16 |
-| --- | --- | --- |
-
-| Secção 3 | Regras em matéria de gestão centralizada e conjunta | 19 |
-| --- | --- | --- |
-
-| Capítulo V | Avaliação e acompanhamento | 20 |
-| --- | --- | --- |
-
-| Capítulo VI | Publicidade e visibilidade | 21 |
-| --- | --- | --- |
-
-| Parte II | Disposições específicas | 22 |
-| --- | --- | --- |
-
-| Título I | Componente assistência à transição e desenvolvimento institucional | 22 |
-| --- | --- | --- |
-
-| Capítulo I | Objecto da assistência e elegibilidade | 22 |
-| --- | --- | --- |
-
-| Capítulo II | Programação | 24 |
-| --- | --- | --- |
-
-| Capítulo III | Execução | 25 |
-| --- | --- | --- |
-
-| Secção 1 | Quadro de execução e princípios | 25 |
-| --- | --- | --- |
-
-| Secção 2 | Gestão financeira | 26 |
-| --- | --- | --- |
-
-| Secção 3 | Avaliação e acompanhamento | 27 |
-| --- | --- | --- |
-
-| Título II | Componente de cooperação transfronteiriça | 28 |
-| --- | --- | --- |
-
-| Capítulo I | Objecto da assistência e elegibilidade | 28 |
-| --- | --- | --- |
-
-| Capítulo II | Programação | 30 |
-| --- | --- | --- |
-
-| Secção 1 | Programas | 30 |
-| --- | --- | --- |
-
-| Secção 2 | Operações | 32 |
-| --- | --- | --- |
-
-| Capítulo III | Execução | 33 |
-| --- | --- | --- |
-
-| Secção 1 | Disposições gerais | 33 |
-| --- | --- | --- |
-
-| Secção 2 | Programas transfronteiriços entre países beneficiários e Estados-Membros | 34 |
-| --- | --- | --- |
-
-| Secção 3 | Programas transfronteiriços entre países beneficiários | 46 |
-| --- | --- | --- |
-
-| Título III | Desenvolvimento regional e desenvolvimento dos recursos humanos | 48 |
-| --- | --- | --- |
-
-| Capítulo I | Objecto da assistência e elegibilidade | 48 |
-| --- | --- | --- |
-
-| Secção 1 | Componente «desenvolvimento regional» | 48 |
-| --- | --- | --- |
-
-| Secção 2 | Componente «desenvolvimento dos recursos humanos» | 49 |
-| --- | --- | --- |
-
-| Capítulo II | Programação | 51 |
-| --- | --- | --- |
-
-| Capítulo III | Execução | 53 |
-| --- | --- | --- |
-
-| Secção 1 | Regras gerais | 53 |
-| --- | --- | --- |
-
-| Secção 2 | Gestão financeira | 53 |
-| --- | --- | --- |
-
-| Secção 3 | Avaliação e controlo | 54 |
-| --- | --- | --- |
-
-| Título IV | Componente de desenvolvimento rural | 56 |
-| --- | --- | --- |
-
-| Capítulo I | Objecto da assistência e elegibilidade | 56 |
-| --- | --- | --- |
-
-| Secção 1 | Objecto da assistência | 56 |
-| --- | --- | --- |
-
-| Secção 2 | Requisitos gerais em matéria de elegibilidade e de intensidade da assistência | 57 |
-| --- | --- | --- |
-
-| Secção 3 | Elegibilidade e requisitos específicos para a assistência ao abrigo do eixo prioritário 1 | 58 |
-| --- | --- | --- |
-
-| Secção 4 | Elegibilidade e requisitos específicos ao abrigo do eixo prioritário 2 | 59 |
-| --- | --- | --- |
-
-| Secção 5 | Elegibilidade e requisitos específicos ao abrigo do eixo prioritário 3 | 60 |
-| --- | --- | --- |
-
-| Secção 6 | Assistência técnica | 60 |
-| --- | --- | --- |
-
-| Capítulo II | Programação | 61 |
-| --- | --- | --- |
-
-| Capítulo III | Execução | 62 |
-| --- | --- | --- |
-
-| Secção 1 | Princípios e gestão financeira | 62 |
-| --- | --- | --- |
-
-| Secção 2 | Avaliação e controlo | 62 |
-| --- | --- | --- |
-
-| Parte III | Disposições finais | 63 |
-| --- | --- | --- |
-
-| Anexo | Critérios de acreditação | 64 |
-| --- | --- | --- |
+| ÍNDICE |  |
+| --- | --- |
+| Parte I | Disposições comuns |
+| Título I | Princípios e quadro geral para a prestação de assistência |
+| Capítulo I | Objecto e princípios |
+| Capítulo II | Quadro geral para a prestação da assistência |
+| Título II | Regime comum aplicável à prestação da assistência |
+| Capítulo I | Princípios |
+| Capítulo II | Sistemas de gestão e de controlo |
+| Secção 1 | Gestão descentralizada |
+| Secção 2 | Outras formas de gestão |
+| Capítulo III | Contribuição financeira da Comunidade Europeia |
+| Capítulo IV | Gestão financeira |
+| Secção 1 | Autorizações orçamentais |
+| Secção 2 | Regras em matéria de gestão descentralizada |
+| Secção 3 | Regras em matéria de gestão centralizada e conjunta |
+| Capítulo V | Avaliação e acompanhamento |
+| Capítulo VI | Publicidade e visibilidade |
+| Parte II | Disposições específicas |
+| Título I | Componente assistência à transição e desenvolvimento institucional |
+| Capítulo I | Objecto da assistência e elegibilidade |
+| Capítulo II | Programação |
+| Capítulo III | Execução |
+| Secção 1 | Quadro de execução e princípios |
+| Secção 2 | Gestão financeira |
+| Secção 3 | Avaliação e acompanhamento |
+| Título II | Componente de cooperação transfronteiriça |
+| Capítulo I | Objecto da assistência e elegibilidade |
+| Capítulo II | Programação |
+| Secção 1 | Programas |
+| Secção 2 | Operações |
+| Capítulo III | Execução |
+| Secção 1 | Disposições gerais |
+| Secção 2 | Programas transfronteiriços entre países beneficiários e Estados-Membros |
+| Secção 3 | Programas transfronteiriços entre países beneficiários |
+| Título III | Desenvolvimento regional e desenvolvimento dos recursos humanos |
+| Capítulo I | Objecto da assistência e elegibilidade |
+| Secção 1 | Componente «desenvolvimento regional» |
+| Secção 2 | Componente «desenvolvimento dos recursos humanos» |
+| Capítulo II | Programação |
+| Capítulo III | Execução |
+| Secção 1 | Regras gerais |
+| Secção 2 | Gestão financeira |
+| Secção 3 | Avaliação e controlo |
+| Título IV | Componente de desenvolvimento rural |
+| Capítulo I | Objecto da assistência e elegibilidade |
+| Secção 1 | Objecto da assistência |
+| Secção 2 | Requisitos gerais em matéria de elegibilidade e de intensidade da assistência |
+| Secção 3 | Elegibilidade e requisitos específicos para a assistência ao abrigo do eixo prioritário 1 |
+| Secção 4 | Elegibilidade e requisitos específicos ao abrigo do eixo prioritário 2 |
+| Secção 5 | Elegibilidade e requisitos específicos ao abrigo do eixo prioritário 3 |
+| Secção 6 | Assistência técnica |
+| Capítulo II | Programação |
+| Capítulo III | Execução |
+| Secção 1 | Princípios e gestão financeira |
+| Secção 2 | Avaliação e controlo |
+| Parte III | Disposições finais |
+| Anexo | Critérios de acreditação |
 
 A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) [([^1])](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntr1-L_2007170PT.01000101-E0001), nomeadamente o n.º 3 do artigo 3.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 1085/2006 do Conselho, de 17 de Julho de 2006, que institui um Instrumento de Assistência de Pré-Adesão (IPA) ([^1^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#E0001)), nomeadamente o n.º 3 do artigo 3.º,
 
 (1) O objectivo do Regulamento (CE) n.º 1085/2006 (a seguir designado «Regulamento IPA») consiste em prestar assistência de pré-adesão aos países beneficiários, apoiando-os na sua transição do anexo II para o anexo I do referido regulamento, até a adesão destes países à União Europeia.
 
@@ -198,7 +87,7 @@ Considerando o seguinte:
 
 (10) A Comissão e os países beneficiários devem assinar acordos-quadro que estabeleçam os princípios que regem a sua cooperação ao abrigo do presente regulamento.
 
-(11) Importa especificar qual dos métodos de gestão previstos no Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias [([^2])](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntr2-L_2007170PT.01000101-E0002), será aplicado em relação a cada uma das componentes previstas no Regulamento IPA.
+(11) Importa especificar qual dos métodos de gestão previstos no Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^2^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#E0002)), será aplicado em relação a cada uma das componentes previstas no Regulamento IPA.
 
 (12) Na medida em que o Regulamento IPA prevê a concessão de assistência no contexto do processo de pré-adesão, deve ser adoptada, no âmbito da sua aplicação e sempre que possível, a gestão de fundos descentralizada, de modo a reforçar a apropriação da gestão da assistência por parte dos países beneficiários. Todavia, sempre que necessário, deve ser possível aplicar a gestão centralizada, a gestão conjunta ou a gestão partilhada.
 

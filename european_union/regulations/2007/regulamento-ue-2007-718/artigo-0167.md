@@ -6,7 +6,7 @@
 
 3. O comité de controlo sectorial é co-presidido pelo responsável pela estrutura operacional e pela Comissão. A sua composição é decidida pela estrutura operacional, com o acordo da Comissão.
 
-O comité de controlo sectorial compreende a Comissão, o coordenador nacional do IPA, o coordenador estratégico para as componentes de desenvolvimento regional e de desenvolvimento dos recursos humanos e a estrutura operacional do programa. Se oportuno, o comité pode incluir também os representantes da sociedade civil e dos parceiros socioeconómicos. Pode participar, a título consultivo, um representante do Banco Europeu de Investimento para os programas operacionais em que o BEI participa.
+3. O comité de controlo sectorial compreende a Comissão, o coordenador nacional do IPA, o coordenador estratégico para as componentes de desenvolvimento regional e de desenvolvimento dos recursos humanos e a estrutura operacional do programa. Se oportuno, o comité pode incluir também os representantes da sociedade civil e dos parceiros socioeconómicos. Pode participar, a título consultivo, um representante do Banco Europeu de Investimento para os programas operacionais em que o BEI participa.
 
 4. O comité de controlo sectorial deve:
 
@@ -14,7 +14,7 @@ a) Examinar e aprovar os critérios gerais de selecção das operações, em con
 
 b) Analisar em cada reunião os progressos realizados na consecução dos objectivos específicos do programa operacional com base nos documentos apresentados pela estrutura operacional;
 
-c) Examinar em cada reunião os resultados da execução, designadamente a realização dos objectivos fixados para cada eixo prioritário e para cada medida, bem como as avaliações intercalares referidas no n.º 5 do artigo 57.º; este controlo deve ser efectuado, tomando como referência os indicadores referidos no n.º 2, alínea d), do artigo 155.º;
+c) Examinar em cada reunião os resultados da execução, designadamente a realização dos objectivos fixados para cada eixo prioritário e para cada medida, bem como as avaliações intercalares referidas no artigo 57.º; este controlo deve ser efectuado tomando como referência os indicadores referidos no n.º 2, alínea d), do artigo 155.º;
 
 d) Examinar os relatórios sectoriais anuais e finais sobre a execução, previstos no artigo 169.º;
 

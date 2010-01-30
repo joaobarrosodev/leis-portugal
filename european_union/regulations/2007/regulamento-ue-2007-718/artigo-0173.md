@@ -10,7 +10,7 @@ b) 60 % no caso dos investimentos em explorações agrícolas em zonas de montan
 
 c) 65 % no caso dos investimentos em explorações agrícolas em zonas de montanha efectuados por jovens agricultores;
 
-d) 75 % no caso dos investimentos referidos na alínea d) do n.º 4 e dos investimentos em explorações agrícolas tendo em vista a aplicação da Directiva 91/676/CEE do Conselho [([^15])](http://publications.europa.eu/resource/cellar/1f98920c-851e-4091-b0cd-60348c5d38fe.0018.02/DOC_1#ntr15-L_2007170PT.01000101-E0015), desde que exista uma estratégia nacional de execução da mesma;
+d) 75 % no caso dos investimentos referidos na alínea d) do n.º 4 e dos investimentos em explorações agrícolas tendo em vista a aplicação da Directiva 91/676/CEE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/656a2ebf-2a31-4bde-b7e7-0ad98960dd29.0018.03/DOC_1#E0015)), desde que exista uma estratégia nacional de execução da mesma;
 
 e) 100 % no caso dos investimentos em infra-estruturas que não sejam susceptíveis de gerar rendimentos líquidos importantes;
 

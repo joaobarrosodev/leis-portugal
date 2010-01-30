@@ -4,4 +4,4 @@ O disposto no artigo 109.º é aplicável *mutatis mutandis*. Contudo, no caso d
 
 No caso dos programas transfronteiriços entre países beneficiários, a Comissão decide, com o acordo dos países beneficiários participantes, da necessidade de proceder à avaliação *ex ante* referida no n.º 2 do artigo 109.º, tomando em consideração os fundos comunitários afectados ao programa e de acordo com o princípio da proporcionalidade. A avaliação *ex ante* pode ser realizada com o apoio da Comissão.
 
-Caso se trate de uma gestão descentralizada, a Comissão pode efectuar as avaliações intermédias *ad hoc* dos programas transfronteiriços que considerar necessárias.
+Caso se trate de gestão descentralizada, a Comissão pode efectuar as avaliações *ad hoc* que considerar necessárias.

@@ -45,3 +45,5 @@ e) Melhoria do acesso às redes de transportes, de informação, de energia e ou
 f) Reforma dos sistemas de saúde;
 
 g) Melhoria dos sistemas de informação e de comunicação.
+
+A Comissão pode decidir numa base casuística que, nos domínios acima referidos, pode ser concedida assistência ao abrigo desta componente aos países beneficiários constantes do anexo I do Regulamento IPA aos quais não tenham ainda sido delegadas competências em matéria de gestão nos termos do artigo 14.º

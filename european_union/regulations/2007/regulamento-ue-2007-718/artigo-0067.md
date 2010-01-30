@@ -4,7 +4,7 @@
 
 2. No caso da gestão descentralizada, para além das regras gerais previstas nos artigos 37.º e 38.º, o presente número é aplicado à assistência prestada ao abrigo desta componente.
 
-No caso de subvenções, pode requerer-se aos beneficiários finais que contribuam para os custos elegíveis da operação. No caso de uma operação de investimento, a contribuição comunitária não deve ultrapassar 75 % da despesa pública, sendo os restantes 25 % assegurados com base nos fundos públicos do país beneficiário. Em casos excepcionais e devidamente justificados, a contribuição comunitária pode contudo ultrapassar 75 % da despesa pública.
+No caso de subvenções, pode requerer-se aos beneficiários finais que contribuam para os custos elegíveis da operação. No caso de uma operação de investimento, a contribuição comunitária não deve ultrapassar [**►M1**](http://publications.europa.eu/resource/celex/32010R0080) 85 %**◄** da despesa pública, sendo os restantes [**►M1**](http://publications.europa.eu/resource/celex/32010R0080) 15 %**◄** assegurados com base nos fundos públicos do país beneficiário. Em casos excepcionais e devidamente justificados, a contribuição comunitária pode contudo ultrapassar [**►M1**](http://publications.europa.eu/resource/celex/32010R0080) 85 %**◄** da despesa pública.
 
 As actividades que visam o reforço institucional requerem um grau de co-financiamento por parte do beneficiário final e/ou de fundos públicos do país beneficiário. Em casos devidamente justificados, as actividades de reforço institucional podem todavia ser financiadas até ao limite de 100 % com base em fundos comunitários.
 

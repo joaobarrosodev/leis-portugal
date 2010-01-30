@@ -6,7 +6,7 @@ a) Na sequência de alterações socioeconómicas significativas;
 
 b) A fim de reforçar ou adoptar a tomada em consideração das alterações importantes nas prioridades comunitárias ou nacionais;
 
-c) Na sequência da revisão anual do documento indicativo de planeamento plurianual;
+c) Na sequência da revisão do documento indicativo de planeamento plurianual;
 
 d) À luz das avaliações referidas no n.º 2 do artigo 166.º;
 

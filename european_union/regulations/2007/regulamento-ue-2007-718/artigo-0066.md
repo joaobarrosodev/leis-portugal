@@ -12,10 +12,12 @@ b) Os custos de amortização.
 
 a) Os custos operacionais, incluindo os custos com rendas, exclusivamente relacionados com o período de co-financiamento da operação;
 
-b) Os montantes pagos a título de imposto sobre o valor acrescentado, caso sejam respeitadas as seguintes condições: i) não são recuperáveis por qualquer via, ii) está estabelecido que são suportados pelo beneficiário final, iii) estão claramente identificados na proposta de projecto.
+b) Os montantes pagos a título de imposto sobre o valor acrescentado, caso sejam respeitadas as seguintes condições:
 
 i) não são recuperáveis por qualquer via,
 
 ii) está estabelecido que são suportados pelo beneficiário final,
 
-iii) estão claramente identificados na proposta de projecto.
+iii) estão claramente identificados na proposta de projecto;
+
+c) Custos relativos a uma garantia bancária ou garantia equivalente a ser prestada pelo beneficiário final de uma subvenção.
