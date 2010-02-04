@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-01-22 | Decreto do Presidente da República n.º 8/2010 |
+| 2010-02-04 | Decreto do Presidente da República n.º 13/2010 |
