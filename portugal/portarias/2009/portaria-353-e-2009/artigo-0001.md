@@ -8,7 +8,7 @@ em que:
 
 A = index FAME + isenção ISP;
 
-B = index gasóleo + isenção ISP - desconto logístico + 10/(percentagem da obrigação);
+B = index gasóleo + isenção de ISP - desconto logístico + 148
 
 C = index mix óleos + index frete + index metanol + custos variáveis prod. + outros custos prod.
 
@@ -49,3 +49,5 @@ em que os termos «index mix óleos», «index frete», «index metanol» e «cu
 6 - Nos termos e para os efeitos do disposto na alínea a) do n.º 1 do artigo 5.º do [Decreto-Lei n.º 49/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2009-604599), de 26 de Fevereiro, não é exigida a obrigação em causa às entidades referidas na alínea b) do n.º 1 do artigo 2.º do citado decreto-lei, quando, comprovadamente e por razões que não lhes sejam imputáveis, se verifique a sua impossibilidade, por não conseguirem adquirir biocombustíveis a qualquer produtor, aos quais seja reconhecido o fundamento de incumprimento nos termos dos números anteriores.
 
 7 - As situações a que se referem os n.os 1 e 6, por parte de uma entidade referida na alínea b) do n.º 1 do artigo 2.º do [Decreto-Lei n.º 49/2009](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2009-604599), de 26 de Fevereiro, aplica-se, em qualquer mês, às quantidades de biocombustíveis correspondentes às que, no mês anterior, essa entidade não tenha conseguido adquirir a qualquer a qualquer produtor referido na alínea a) do n.º 1 do artigo 2.º do aludido decreto-lei, com fundamento em qualquer das situações previstas na presente portaria.
+
+> Alterado pelo/a [Portaria n.º 69/2010](https://diariodarepublica.pt/dr/detalhe/portaria/69-2010-617110), publicado em 2010-02-04.
