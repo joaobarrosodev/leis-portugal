@@ -1,5 +1,0 @@
-### CAPRIMULGIFORMES
-
-Caprimulgidae
-
-*Caprimulgus europaeus*

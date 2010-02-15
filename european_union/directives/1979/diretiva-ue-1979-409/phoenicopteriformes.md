@@ -1,5 +1,0 @@
-### PHOENICOPTERIFORMES
-
-Phoenicopteridae
-
-*Phoenicopterus ruber*

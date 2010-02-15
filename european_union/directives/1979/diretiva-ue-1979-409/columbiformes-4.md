@@ -1,5 +1,0 @@
-### COLUMBIFORMES
-
-Columbidae
-
-*Columba palumbus*

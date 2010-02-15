@@ -1,5 +1,0 @@
-### ANSERIFORMES
-
-Anatidae
-
-*Anas platyrhynchos*

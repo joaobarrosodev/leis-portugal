@@ -1,5 +1,0 @@
-### GRUIFORMES
-
-Rallidae
-
-Fulica atra
