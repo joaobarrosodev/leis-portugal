@@ -1,6 +1,6 @@
 ## ANEXO III — (a que se referem os artigos 5.º e 6.º)
 
-1 - Os requisitos técnicos são os previstos nos n.os 2, 5 e 6 nos anexos n.os3 a 9 do Regulamento UNECE n.º 48 (*).
+1 - Os requisitos técnicos são os previstos nos n.os 2, 5 e 6 e nos anexos 3 a 11 do Regulamento UNECE n.º 48.
 
 2 - Para efeitos da aplicação das disposições constantes do n.º 1, é aplicável o seguinte:
 
@@ -22,4 +22,4 @@ g) No anexo n.º 5, a nota de rodapé 1 passa a ter a seguinte redacção:
 
 3 - Sem prejuízo do disposto nos artigos 24.º e 25.º do Regulamento referido na alínea g) do número anterior, dos requisitos constantes no presente anexo e de quaisquer outros requisitos de qualquer das directivas específicas, é proibida a instalação de qualquer outro dispositivo de iluminação ou sinalização luminosa para além dos definidos no n.º 2.7 do Regulamento UNECE n.º 48.
 
-(*) JO, n.º L 137, de 30 de Maio de 2007, p. 1.
+> Alterado pelo/a [Decreto-Lei n.º 11/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2010-610216), publicado em 2010-02-12.
