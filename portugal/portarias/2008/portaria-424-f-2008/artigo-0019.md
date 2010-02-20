@@ -12,4 +12,6 @@ d) Assegurar as demais componentes do financiamento, cumprindo, pontualmente, as
 
 e) Manter integralmente os requisitos da atribuição dos apoios, designadamente os constantes do projecto, não alterando, nem modificando o mesmo, sem prévia autorização do gestor;
 
-f) Constituir, até à data da conclusão material do projecto, contado da data da última factura, e manter válido pelo prazo de cinco anos, um seguro marítimo de casco com cobertura extensível a doca seca no montante mínimo do valor do apoio público.
+f) Comprovar até à data de apresentação do último pedido de pagamento a existência de seguro marítimo de casco com cobertura extensível a doca seca no montante mínimo do valor do apoio público, à excepção das embarcações de pesca local.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 4/2010 - Diário da República n.º 1/2010, Série I de 2010-01-04](https://diariodarepublica.pt/dr/detalhe/portaria/4-2010-459942), produz efeitos a partir de 2008-06-14
