@@ -1,9 +1,17 @@
 ###### Artigo 38.º — Normas transitórias
 
-1 - Em derrogação do disposto nos artigos 11.º, 16.º e 22.º, relativamente aos produtos químicos destinados a tornar inofensivos ou a destruir os organismos nocivos, com excepção dos que atacam as plantas e os organismos indesejáveis, ou a evitar a sua acção, mantêm-se aplicáveis até 14 de Maio de 2010 a Portaria n.º 17980, de 30 de Setembro de 1960, e o Decreto-Lei n.º 294/88, de 24 de Agosto, com as alterações introduzidas pelos Decretos-Leis n.os 303/91, de 16 de Agosto, e 385/93, de 18 de Novembro, sem prejuízo da revisão das autorizações concedidas a que se deve proceder ou da concessão de autorizações anteriormente recusadas, em resultado de decisão comunitária da inclusão ou não inclusão de uma substância activa presente num produto biocida nos anexos I, I-A ou I-B.
+1 - Para além da autorização de colocação no mercado dos produtos químicos biocidas prevista nos termos do presente decreto-lei, podem ser aplicados, até 14 de Maio de 2014, outros sistemas ou métodos vigentes à data da sua publicação, sem prejuízo da revisão das autorizações concedidas na sequência da inclusão ou não das substâncias activas presentes num produto.
 
-2 - Até à mesma data, de 14 de Maio de 2010, e igualmente em derrogação das disposições citadas no número anterior e nas mesmas condições, é autorizada, nomeadamente, a colocação no mercado de produtos biocidas que contenham substâncias activas não constantes dos anexos I ou I-A desde que já nele se encontrassem em 14 de Maio de 2000 como substâncias activas de um produto biocida para fins que não fossem os de investigação e desenvolvimento científicos ou da produção.
+2 - Para efeitos do disposto no número anterior, consideram-se sistemas ou métodos:
 
-3 - Até 16 de Fevereiro de 2008 continua a aplicar-se o disposto na Resolução do Conselho de Ministros n.º 95/95, publicada no Diário da República, 1.ª série-B, n.º 229, de 13 de Outubro, quanto aos produtos abrangidos pelo presente diploma.
+a) O procedimento previsto na Portaria n.º 17 980, de 30 de Setembro de 1960; e
 
-> Nota: [Artigo 19.º, Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787) Sem prejuízo da revogação promovida pelo Decreto-Lei n.º 140/2017, de 10 de novembro, o presente artigo mantém-se transitoriamente em vigor, no aplicável às situações previstas nos artigos 86.º, 89.º a 93.º e 95.º do Regulamento, até à conclusão do programa de trabalho relativo à análise sistemática de todas as substâncias ativas existentes, da Comissão Europeia.
+b) O regime e regulamentos para a classificação, embalagem, rotulagem e fichas de dados de segurança de substâncias e preparações perigosas, nos termos do Decreto-Lei n.º 82/2003, de 23 de Abril.
+
+3 - Se a data de inclusão de uma substância activa nos anexos i ou i-A for posterior a 14 de Maio de 2014, a aplicação do disposto no n.º 1 estende-se até à data fixada para a sua inclusão.
+
+4 - O disposto no n.º 1 aplica-se ainda à autorização de colocação no mercado de produtos biocidas que contenham substâncias activas colocadas no mercado até 14 de Maio de 2000 e não incluídas nos anexos i ou i-A, para esse tipo de produto, para fins que não sejam os de investigação e desenvolvimento científicos ou da produção.
+
+5 - Até 16 de Fevereiro de 2008 continua a aplicar-se o disposto na Resolução do Conselho de Ministros n.º 95/95, publicada no Diário da República, 1.ª série-B, n.º 229, de 13 de Outubro, quanto aos produtos abrangidos pelo presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2010 - Diário da República n.º 38/2010, Série I de 2010-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2010-609369), em vigor a partir de 2010-02-25
