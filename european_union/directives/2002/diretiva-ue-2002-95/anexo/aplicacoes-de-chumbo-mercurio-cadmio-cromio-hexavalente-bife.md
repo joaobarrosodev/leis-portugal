@@ -20,7 +20,7 @@
 
 7. — Chumbo em soldas com alta temperatura de fusão (isto é, ligas à base de chumbo com um teor de chumbo igual ou superior a 85 % em massa); — Chumbo em soldas para servidores, sistemas de armazenamento de dados, incluindo sistemas matriciais, equipamento de infra-estrutura de rede para comutação, sinalização e transmissão e para gestão de redes de telecomunicações; — Chumbo em componentes electrónicos de cerâmica (por exemplo, dispositivos piezoelectrónicos).
 
-8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0011)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0012)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
+8. Cádmio e seus compostos em pontos de contacto eléctrico e para cadmiagem, excepto para aplicações proibidas ao abrigo da Directiva 91/338/CEE do Conselho ([^11^](http://publications.europa.eu/resource/cellar/477f60e9-dd34-4fd2-93f7-cb583c3590fa.0018.03/DOC_1#E0011)) que altera a Directiva 76/769/CEE ([^12^](http://publications.europa.eu/resource/cellar/477f60e9-dd34-4fd2-93f7-cb583c3590fa.0018.03/DOC_1#E0012)) relativa à limitação da colocação no mercado e da utilização de algumas substâncias e preparações perigosas.
 
 9. Crómio hexavalente como anticorrosivo de sistemas de arrefecimento de aço ao carbono em frigoríficos de absorção
 
@@ -66,7 +66,7 @@
 
 28. Crómio hexavalente em revestimentos anticorrosivos de chapas e fixações metálicas não pintadas, utilizados para protecção contra a corrosão e contra interferências electromagnéticas em equipamentos da categoria 3 da Directiva 2002/96/CE (Equipamentos informáticos e de telecomunicações). Isenção concedida até 1 de Julho de 2007.
 
-29. O teor de chumbo do vidro cristal conforme definido no anexo 1 (Categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/45b9f82b-d715-4a42-a140-ee09f8b1649e.0017.03/DOC_1#E0013)).
+29. O teor de chumbo do vidro cristal conforme definido no anexo 1 (Categorias 1, 2, 3 e 4) da Directiva 69/493/CEE do Conselho ([^13^](http://publications.europa.eu/resource/cellar/477f60e9-dd34-4fd2-93f7-cb583c3590fa.0018.03/DOC_1#E0013)).
 
 Para os fins do n.º 1, alínea a), do artigo 5.º, é tolerada uma concentração máxima de 0,1 %, em massa, de chumbo, mercúrio, crómio hexavalente, bifenilos polibromados (PBB) e éteres difenílicos polibromados (PBDE) em materiais homogéneos, bem como uma concentração máxima de 0,01 %, em massa, de cádmio em materiais homogéneos.
 
@@ -87,5 +87,7 @@ Para os fins do n.º 1, alínea a), do artigo 5.º, é tolerada uma concentraç�
 37. Chumbo na camada de revestimento de díodos de alta tensão de vidro de borato de zinco.
 
 38. Cádmio e óxido de cádmio em pastas de película espessa aplicadas sobre ligas de óxido de berílio e alumínio.
+
+39. Cádmio presente nos LED II-VI de conversão de cor (< 10 μg de Cd por mm^2^ de superfície de emissão de luz) para utilização em sistemas de iluminação de estado sólido ou de visualização, até 1 de Julho de 2014.
 
 ---
