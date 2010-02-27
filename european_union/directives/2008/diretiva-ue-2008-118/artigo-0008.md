@@ -2,7 +2,7 @@
 
 1. O imposto especial de consumo que se tenha tornado exigível é devido:
 
-a) Relativamente à saída de produtos sujeitos a impostos especiais de consumo de um regime de suspensão do imposto a que se refere a alínea a) do n.º 2 do artigo 7.º: i) pelo depositário autorizado, pelo destinatário registado ou por qualquer outra pessoa que retire ou por conta da qual sejam retirados os produtos sujeitos a impostos especiais de consumo do regime de suspensão do imposto ou, em caso de saída irregular do entreposto fiscal, por qualquer outra pessoa envolvida nessa saída, ii) em caso de irregularidade durante a circulação de produtos sujeitos a impostos especiais de consumo em regime de suspensão do imposto, tal como definida nos n.^os^ 1, 2 e 4 do artigo 10.º, pelo depositário autorizado, pelo expedidor registado ou por qualquer outra pessoa que se tenha constituído garante do pagamento nos termos dos n.^os^ 1 e 2 do artigo 18.º, ou por todas as pessoas que tenham participado na saída irregular e que tenham tido ou devam razoavelmente ter tido conhecimento da natureza irregular dessa saída,
+a) Relativamente à saída de produtos sujeitos a impostos especiais de consumo de um regime de suspensão do imposto a que se refere a alínea a) do n.º 2 do artigo 7.º:
 
 i) pelo depositário autorizado, pelo destinatário registado ou por qualquer outra pessoa que retire ou por conta da qual sejam retirados os produtos sujeitos a impostos especiais de consumo do regime de suspensão do imposto ou, em caso de saída irregular do entreposto fiscal, por qualquer outra pessoa envolvida nessa saída,
 

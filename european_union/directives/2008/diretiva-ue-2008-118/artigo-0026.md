@@ -4,7 +4,7 @@
 
 a) Os produtos sejam acompanhados de um documento em suporte papel contendo os mesmos dados que o projecto de documento administrativo electrónico a que se refere o n.º 2 do artigo 21.º;
 
-b) Informe as autoridades competentes do Estado-Membro de expedição antes do início da circulação. O Estado-Membro de expedição pode ainda exigir uma cópia do documento a que se refere a alínea a), a verificação da data constante nessa cópia e, se a indisponibilidade for imputável ao expedidor, informações adequadas sobre as razões dessa indisponibilidade antes do início da circulação.
+b) Informe as autoridades competentes do Estado-Membro de expedição antes do início da circulação.
 
 2. Quando o sistema informatizado voltar a estar disponível, o expedidor apresenta um projecto de documento administrativo electrónico, nos termos do n.º 2 do artigo 21.º
 

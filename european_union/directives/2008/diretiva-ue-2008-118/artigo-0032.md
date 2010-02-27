@@ -16,7 +16,7 @@ e) A quantidade dos produtos.
 
 3. Para efeitos da aplicação da alínea e) do n.º 2, os Estados-Membros podem, apenas como elemento de prova, estabelecer níveis indicativos. Esses níveis indicativos não podem ser inferiores a:
 
-a) Relativamente aos tabacos manufacturados: — Cigarros: 800 unidades, — Cigarrilhas (charutos com um preso máximo de 3 g/unidade): 400 unidades, — Charutos: 200 unidades, — Tabaco para fumar: 1,0 kg;
+a) Relativamente aos tabacos manufacturados:
 
 — Cigarros: 800 unidades,
 
@@ -26,7 +26,7 @@ a) Relativamente aos tabacos manufacturados: — Cigarros: 800 unidades, — Cig
 
 — Tabaco para fumar: 1,0 kg;
 
-b) Relativamente às bebidas alcoólicas: — bebidas espirituosas: 10 l, — produtos intermédios: 20 l, — vinhos: 90 l (dos quais 60 l, no máximo, de vinhos espumantes), — cervejas: 110 l.
+b) Relativamente às bebidas alcoólicas:
 
 — bebidas espirituosas: 10 l,
 
