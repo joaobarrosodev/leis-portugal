@@ -8,7 +8,9 @@ Assim:
 
 Com fundamento no disposto no artigo 11.º e na alínea a) do artigo 40.º do [Decreto-Lei n.º 202/2004](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2004-480704), de 18 de Agosto, com a actual redacção, e ouvido o Conselho Cinegético Municipal, manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, o seguinte:
 
-1.º São anexados à presente zona de caça vários prédios rústicos sitos na freguesia de Penamacor, município de Idanha-a-Nova, com a área de 80 ha, ficando a mesma com a área total de 1050 ha, conforme planta anexa à presente portaria e que dela faz parte integrante.
+1.º São anexados à zona de caça associativa de Abrunheiros e Aravil (processo n.º 2676-AFN) os prédios rústicos sitos na freguesia de Ladoeiro, município de Idanha-a-Nova, com a área de 80 ha, ficando a mesma com a área total de 1050 ha, conforme planta anexa a esta Portaria e que dela faz parte integrante.
+
+> Alterado pelo/a [Portaria n.º 111/2010](https://diariodarepublica.pt/dr/detalhe/portaria/111-2010-609619), publicado em 2010-02-23.
 
 2.º A presente anexação só produz efeitos relativamente a terceiros com a instalação da respectiva sinalização.
 
