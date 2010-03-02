@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-25 | DIRECTIVA 2009/84/CE e mais 13 atos |
 | 2009-10-26 | DIRECTIVA 2009/107/CE |
 | 2009-12-18 | DIRECTIVA 2009/150/CE e mais 1 ato |
+| 2010-03-02 | DIRECTIVA 2010/5/UE e mais 5 atos |
