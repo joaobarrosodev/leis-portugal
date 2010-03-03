@@ -6,7 +6,7 @@ a) Todas as informações necessárias para identificar as parcelas semeadas com
 
 b) A indicação das quantidades de sementes utilizadas (quilogramas por hectare);
 
-c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho [([^17])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr17-L_2009316PT.01006501-E0017), nomeadamente o seu artigo 12.º, ou qualquer outro documento reconhecido como equivalente pelo Estado-Membro.
+c) Os rótulos oficiais utilizados nas embalagens das sementes em conformidade com a Directiva 2002/57/CE do Conselho ([^17^](http://publications.europa.eu/resource/cellar/b33a8c07-0267-42f5-8a78-d127e9c0ae85.0018.03/DOC_1#E0017)), nomeadamente o seu artigo 12.º, ou qualquer outro documento reconhecido como equivalente pelo Estado-Membro.
 
 Em derrogação à alínea c) do primeiro parágrafo, caso a sementeira tenha lugar após a data-limite de apresentação do pedido único, os rótulos devem ser apresentados até 30 de Junho. Caso os rótulos devam também ser apresentados a outras autoridades nacionais, os Estados-Membros podem determinar que sejam devolvidos ao agricultor, após terem sido apresentados em conformidade com essa alínea. Os rótulos devolvidos contêm uma menção de que foram utilizados para um pedido.
 

@@ -6,7 +6,7 @@ São igualmente aplicáveis as seguintes definições:
 
 1. «Parcela agrícola»: uma superfície contínua de terras, declarada por um único agricultor, com um único grupo de culturas; contudo, se, no âmbito do presente regulamento, for exigida uma declaração separada da utilização de uma superfície num grupo de culturas, essa utilização específica limita, se for caso disso, a parcela agrícola; os Estados-Membros podem estabelecer critérios suplementares para delimitação de uma parcela agrícola;
 
-2. «Pastagens permanentes»: uma pastagem permanente conforme definida no artigo 2.º, alínea c), do Regulamento (CE) n.º 1120/2009 [([^10])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr10-L_2009316PT.01006501-E0010);
+2. «Pastagens permanentes»: uma pastagem permanente conforme definida no artigo 2.º, alínea c), do Regulamento (CE) n.º 1120/2009 ([^10^](http://publications.europa.eu/resource/cellar/b33a8c07-0267-42f5-8a78-d127e9c0ae85.0018.03/DOC_1#E0010));
 
 3. «Sistema de identificação e registo de bovinos»: o sistema de identificação e registo de bovinos a que se refere o Regulamento (CE) n.º 1760/2000;
 
@@ -44,7 +44,7 @@ São igualmente aplicáveis as seguintes definições:
 
 20. «Animal potencialmente elegível»: um animal que, *a priori*, poderia satisfazer os critérios de elegibilidade para beneficiar da ajuda no ano do pedido em questão;
 
-21. «Período de retenção»: o período durante o qual um animal objecto de um pedido de ajuda tem de ser mantido na exploração por força das seguintes disposições do Regulamento (CE) n.º 1121/2009 [([^11])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr11-L_2009316PT.01006501-E0011): a) Artigos 53.º e 57.º, no respeitante ao prémio especial para bovinos machos; b) Artigo 61.º, no respeitante ao prémio por vaca em aleitamento; c) Artigo 80.º, no respeitante ao prémio ao abate; d) Artigo 35.º, n.º 3, no respeitante às ajudas pagas relativamente aos ovinos e caprinos;
+21. «Período de retenção»: o período durante o qual um animal objecto de um pedido de ajuda tem de ser mantido na exploração por força das seguintes disposições do Regulamento (CE) n.º 1121/2009 ([^11^](http://publications.europa.eu/resource/cellar/b33a8c07-0267-42f5-8a78-d127e9c0ae85.0018.03/DOC_1#E0011)):
 
 a) Artigos 53.º e 57.º, no respeitante ao prémio especial para bovinos machos;
 
@@ -68,7 +68,7 @@ d) Artigo 35.º, n.º 3, no respeitante às ajudas pagas relativamente aos ovino
 
 28. «Material geográfico»: os mapas e outra documentação utilizados na comunicação do conteúdo do SIG entre os requerentes de ajuda e os Estados-Membros;
 
-29. «Sistema geodésico de referência nacional»: um sistema definido na Directiva 2007/2/CE do Parlamento Europeu e do Conselho [([^12])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr12-L_2009316PT.01006501-E0012) que permite a medição normalizada e a identificação única das parcelas agrícolas do Estado-Membro em questão;
+29. «Sistema geodésico de referência nacional»: um sistema definido na Directiva 2007/2/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/b33a8c07-0267-42f5-8a78-d127e9c0ae85.0018.03/DOC_1#E0012)) que permite a medição normalizada e a identificação única das parcelas agrícolas do Estado-Membro em questão;
 
 30. «Organismo pagador»: os serviços e organismos referidos no artigo 8.º, n.º 1, do Regulamento (CE) n.º 1290/2005;
 

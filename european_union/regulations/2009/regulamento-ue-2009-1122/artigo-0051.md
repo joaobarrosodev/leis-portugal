@@ -8,6 +8,10 @@ a) A participação de um agricultor no sistema de aconselhamento agrícola prev
 
 b) A participação de um agricultor num sistema de certificação, se este for pertinente para os requisitos e normas em questão.
 
+O Estado-Membro pode decidir, com base numa análise do risco, excluir da amostra de controlo constituída por análise do risco agricultores que participem no sistema de certificação a que se refere o segundo parágrafo, alínea b). Todavia, se o sistema de certificação só abranger parte dos requisitos e normas de condicionalidade que o agricultor deva respeitar, devem ser aplicados factores de risco adequados no que respeita aos requisitos e normas não abrangidos pelo sistema de certificação.
+
+Quando a análise dos resultados do controlo revelar uma frequência significativa de incumprimento dos requisitos ou normas incluídos no sistema de certificação a que se refere o segundo parágrafo, alínea b), devem reavaliar-se e, se for caso disso, aumentar-se os factores de risco associados aos requisitos ou normas em causa.
+
 Sem prejuízo do artigo 50.º, n.º 1, um Estado-Membro pode decidir seleccionar agricultores beneficiários de pagamentos directos e agricultores sujeitos a obrigações de condicionalidade em conformidade com os artigos 85.º-T e 103.º-Z do Regulamento (CE) n.º 1234/2007 no âmbito da mesma análise de risco.
 
 2. Para garantir o elemento de representatividade, entre 20 % e 25 % do número mínimo de agricultores a submeter a controlos *in loco*, conforme previsto no artigo 50.º, n.º 1, são seleccionados aleatoriamente.

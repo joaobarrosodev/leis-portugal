@@ -4,7 +4,7 @@
 
 Os Estados-Membros verificam, nomeadamente:
 
-a) Quando controlam os pedidos de pagamentos dos fundos mutualistas, ao abrigo do artigo 68.º, n.º 1, alínea e), do Regulamento (CE) n.º 73/2009, se: i) os agricultores eram efectivamente elegíveis para a compensação paga pelo fundo, ii) a compensação foi efectivamente paga aos agricultores filiados, em conformidade com o artigo 71.º do Regulamento (CE) n.º 73/2009;
+a) Quando controlam os pedidos de pagamentos dos fundos mutualistas, ao abrigo do artigo 68.º, n.º 1, alínea e), do Regulamento (CE) n.º 73/2009, se:
 
 i) os agricultores eram efectivamente elegíveis para a compensação paga pelo fundo,
 

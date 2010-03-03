@@ -10,25 +10,25 @@ A obrigação definida no artigo 6.º, n.º 2, primeiro parágrafo, do Regulamen
 
 4. No que respeita aos Estados-Membros que não os novos Estados-Membros, a proporção de referência é estabelecida do seguinte modo:
 
-a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2003, acrescidas das terras ocupadas com pastagens permanentes declaradas em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004, para as quais não tenha sido declarada em 2003 qualquer utilização, excepto como prados, salvo se o agricultor puder demonstrar que as referidas terras não se encontravam ocupadas com pastagens permanentes em 2003. As terras declaradas em 2005 como ocupadas por pastagens permanentes e que, em 2003, eram elegíveis a título do pagamento por superfície para as culturas arvenses, nos termos do artigo 1.º, n.º 3, do Regulamento (CE) n.º 1251/1999 do Conselho [([^13])](http://publications.europa.eu/resource/cellar/b740c99b-1890-413a-9664-766f2f27da67.0018.02/DOC_1#ntr13-L_2009316PT.01006501-E0013), são descontadas. As terras ocupadas em 2003 com pastagens permanentes, arborizadas em conformidade com o artigo 6.º, n.º 2, terceiro parágrafo, do Regulamento (CE) n.º 73/2009, são descontadas;
+a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2003, acrescidas das terras ocupadas com pastagens permanentes declaradas em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004, para as quais não tenha sido declarada em 2003 qualquer utilização, excepto como prados, salvo se o agricultor puder demonstrar que as referidas terras não se encontravam ocupadas com pastagens permanentes em 2003.
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2005.
 
 5. No que respeita aos novos Estados-Membros que não tenham aplicado, em relação ao ano de 2004, o regime de pagamento único por superfície referido no artigo 143.º-B do Regulamento (CE) n.º 1782/2003, a proporção de referência é estabelecida do seguinte modo:
 
-a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2004, acrescidas das terras ocupadas com pastagens permanentes declaradas em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004, para as quais não tenha sido declarada em 2004 qualquer utilização, excepto como prados, salvo se o agricultor puder demonstrar que as referidas terras não se encontravam ocupadas com pastagens permanentes em 2004. As terras declaradas em 2005 como ocupadas com pastagens permanentes e que, em 2004, eram elegíveis a título do pagamento por superfície para as culturas arvenses, nos termos do artigo 1.º, n.º 3, do Regulamento (CE) n.º 1251/1999, são descontadas. As terras ocupadas em 2004 com pastagens permanentes, arborizadas em conformidade com o artigo 6.º, n.º 2, terceiro parágrafo, do Regulamento (CE) n.º 73/2009, são descontadas;
+a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2004, acrescidas das terras ocupadas com pastagens permanentes declaradas em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004, para as quais não tenha sido declarada em 2004 qualquer utilização, excepto como prados, salvo se o agricultor puder demonstrar que as referidas terras não se encontravam ocupadas com pastagens permanentes em 2004.
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2005.
 
 6. No que respeita aos novos Estados-Membros que tenham aplicado, em relação ao ano de 2004, o regime de pagamento único por superfície referido no artigo 143.º-B do Regulamento (CE) n.º 1782/2003, a proporção de referência é estabelecida do seguinte modo:
 
-a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004. As terras ocupadas em 2005 com pastagens permanentes, arborizadas em conformidade com o artigo 6.º, n.º 2, terceiro parágrafo, do Regulamento (CE) n.º 73/2009, são descontadas;
+a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2005, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004.
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2005.
 
 7. No que respeita à Bulgária e à Roménia, a proporção de referência é estabelecida do seguinte modo:
 
-a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2007, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004. As terras ocupadas em 2005 com pastagens permanentes, arborizadas em conformidade com o artigo 6.º, n.º 2, terceiro parágrafo, do Regulamento (CE) n.º 73/2009, são descontadas;
+a) As terras ocupadas com pastagens permanentes são as terras declaradas como tal pelos agricultores em 2007, em conformidade com o artigo 14.º, n.º 1, do Regulamento (CE) n.º 796/2004.
 
 b) A superfície agrícola total é a superfície agrícola total declarada pelos agricultores em 2007.
 

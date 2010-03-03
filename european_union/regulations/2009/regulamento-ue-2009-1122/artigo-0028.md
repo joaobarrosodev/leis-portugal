@@ -2,7 +2,7 @@
 
 1. Os controlos administrativos previstos no artigo 20.º do Regulamento (CE) n.º 73/2009 devem permitir a detecção de irregularidades, nomeadamente a detecção automática através de meios informáticos, incluindo controlos cruzados:
 
-a) Dos direitos ao pagamento e parcelas declarados, respectivamente, a fim de evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil ou campanha de comercialização e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» referidos nos anexos I e IV do Regulamento (CE) n.º 73/2009;
+a) Dos direitos ao pagamento e parcelas declarados, respectivamente, a fim de evitar que a mesma ajuda seja concedida mais que uma vez relativamente ao mesmo ano civil ou campanha de comercialização e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» referidos nos [**►M1**](http://publications.europa.eu/resource/celex/32010R0146) anexos I e VI**◄** do Regulamento (CE) n.º 73/2009;
 
 b) Dos direitos ao pagamento, para verificar a sua existência e a elegibilidade para a ajuda;
 
