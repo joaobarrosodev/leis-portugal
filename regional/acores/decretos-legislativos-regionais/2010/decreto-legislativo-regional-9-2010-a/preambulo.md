@@ -1,0 +1,13 @@
+Regime jurídico de extracção de inertes na faixa costeira e no mar territorial
+
+A extracção de inertes para construção e aterro ao longo da costa, em particular de areias, constitui nos Açores, para além da sua relevância económica e social, uma preocupação de ordem técnica e ecológica, com sérias implicações na protecção da orla costeira e na segurança das obras portuárias.
+
+Nos Açores são praticamente inexistentes os depósitos de areia emersos e os depósitos de areias submersas são escassos devido a um conjunto de factores geomorfológicos, geológicos e hidrodinâmicos adversos que obrigam a uma permanente monitorização e procura de novas origens para aquele material. Acresce não existir, na maior parte das ilhas, sucedâneo desta matéria-prima para o abastecimento ao mercado da construção civil.
+
+Neste contexto, torna-se necessário acautelar a defesa do litoral e avaliar os impactes sobre o ambiente marinho, acautelando as suas componentes físicas e biológica. Esta preocupação ganha particular acuidade nas operações de extracção de areia, porque se conhecem mal os efeitos a médio e longo prazos das alterações batimétricas dos fundos sobre a orla costeira.
+
+Nesse sentido, os planos de ordenamento da orla costeira das diferentes ilhas introduziram regras que visam uma protecção do património e a conservação, uso e valorização dos recursos naturais ao longo das costas. Face a essas regras, torna-se necessário redefinir os mecanismos de controlo da extracção de inertes, em particular a extracção comercial de areias, o que se faz pelo presente diploma.
+
+Tendo em conta que o n.º 2 do artigo 28.º da Lei n.º 54/2005, de 15 de Novembro, que estabelece a titularidade dos recursos hídricos, atribui a jurisdição do domínio público marítimo aos departamentos do Governo Regional dos Açores e que o artigo 5.º da Lei n.º 49/2006, de 29 de Agosto, que estabelece medidas de protecção da orla costeira, atribui especificamente às Regiões Autónomas a competência para fixar o regime jurídico de protecção da orla costeira e de extracção de areias, matéria que foi reforçada pelo disposto no n.º 2 do artigo 8.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, aprovado pela Lei n.º 2/2009, de 12 de Janeiro, pelo presente diploma estabelece-se o regime jurídico do licenciamento de extracção de inertes no âmbito da utilização privativa de bens do domínio público marítimo do Estado.
+
+Assim, a Assembleia Legislativa da Região Autónoma dos Açores, nos termos das disposições conjugadas dos artigos 112.º, n.º 4, e 227.º, n.º 1, alínea a), da Constituição da República Portuguesa e dos artigos 8.º, n.º 2, 37.º e 57.º, n.os 1 e 2, alínea a), do Estatuto Político-Administrativo da Região Autónoma dos Açores, decreta o seguinte:
