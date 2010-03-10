@@ -24,7 +24,9 @@ d) Uma equipa de saúde militar para integrar a estrutura hospitalar do KAIA - A
 
 2.º A equipa de apoio à formação do exército afegão referida no n.º 1.º, alínea a), é constituída por 11 elementos dos três ramos das Forças Armadas.
 
-3.º A equipa de apoio à formação do exército afegão referida no n.º 1.º, alínea b), é constituída por 16 elementos do Exército.
+3.º A equipa de apoio à formação do exército afegão referida no n.º 1.º, alínea b), é constituída por 20 elementos do Exército.
+
+> Alterado pelo/a [Portaria n.º 175/2010](https://diariodarepublica.pt/dr/detalhe/portaria/175-2010-3054339), publicado em 2010-03-10.
 
 4.º O módulo de apoio referido no n.º 1.º, alínea c), é constituído por 56 elementos dos três ramos das Forças Armadas, sendo 16 de apoio logístico-administrativo e 40 de segurança/protecção da força.
 
