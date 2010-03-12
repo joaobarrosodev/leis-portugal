@@ -6,7 +6,7 @@ a) «DMF», o produto químico fumarato de dimetilo, com a denominação IUPAC (
 
 b) «Produto», qualquer produto tal como definido na alínea a) do artigo 2.º da Directiva 2001/95/CE;
 
-c) «Produto que contenha DMF», qualquer produto ou qualquer parte de um produto no qual: i) esteja declarada a presença de DMF, por exemplo num ou mais saquinhos, ou ii) a concentração de DMF seja superior a 0,1 mg/kg do produto ou de parte do produto;
+c) «Produto que contenha DMF», qualquer produto ou qualquer parte de um produto no qual:
 
 i) esteja declarada a presença de DMF, por exemplo num ou mais saquinhos, ou
 
