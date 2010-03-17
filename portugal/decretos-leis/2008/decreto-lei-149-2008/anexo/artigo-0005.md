@@ -21,3 +21,21 @@ f) Marcar os componentes feitos de polímeros ou elastómeros de acordo com a De
 g) Verificar que nenhum componente descrito no artigo seguinte é reutilizado no fabrico de novos veículos.
 
 4 - O fabricante deve fornecer ao organismo competente todas as informações pertinentes, sob forma documental, sendo em particular correctamente documentadas a reciclagem e a valorização dos materiais.
+
+5 - Para efeitos da avaliação preliminar a que se refere o presente Regulamento, o fabricante de veículos deve demonstrar que assegura o cumprimento do disposto nos n.os 1 e 2 do artigo 6.º do Decreto-Lei n.º 196/2003, de 23 de Agosto, na sua última redacção, através de disposições contratuais com os seus fornecedores.
+
+6 - Para efeitos da referida avaliação preliminar, o fabricante de veículos deve adoptar procedimentos com vista a:
+
+a) Informar o pessoal e todos os fornecedores dos requisitos aplicáveis;
+
+b) Assegurar que os fornecedores cumprem os requisitos referidos na alínea anterior, exercendo a vigilância necessária para esse efeito;
+
+c) Recolher as informações adequadas ao longo de toda a cadeia de abastecimento;
+
+d) Verificar a informação recebida por parte dos fornecedores;
+
+e) Reagir adequadamente sempre que as informações recebidas dos fornecedores apontem para o incumprimento dos requisitos previstos no n.º 2 do artigo 6.º do decreto-lei referido no número anterior.
+
+7 - Para efeitos do disposto nos n.os 5 e 6 anteriores, o fabricante de veículos deve aplicar, com o acordo do organismo competente, a norma ISO 9000/14000 ou outro programa de garantia da qualidade normalizado.»
+
+> Alterado pelo/a [Decreto-Lei n.º 16/2010](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2010-611962), publicado em 2010-03-12.
