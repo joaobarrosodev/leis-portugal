@@ -4,11 +4,11 @@
 
 2 - A protecção contra a falsificação do certificado de matrícula é realizada por meio da utilização de:
 
-a) Papel de 120 g/m2 com fibras invisíveis reactivas à luz ultravioleta, com tratamento químico anti-rasura física e protegido contra ataques químicos de ácidos ou bases fortes e tratamento laserguard para melhor aderência da impressão através de toner;
+a) Papel sintético especifico com elevada adesividade de impressão através de toner e com elementos (spots) invisíveis e reactivos a luz ultravioleta;
 
-b) Impressão em offset húmido, nos pantones 293 (azul), 348 (verde escuro) e 368 (verde claro), com a utilização de guilhoches e microtexto;
+b) Impressão em offset húmido, nos pantones 293 (azul) e 368 (verde claro), com a utilização de guilhoches e microtexto;
 
-c) Impressão em tinta invisível reactiva à luz ultravioleta de símbolo alusivo ao documento único automóvel;
+c) (Revogado.)
 
 d) Estampagem a quente de elemento opticamente variável (holograma), na frente do documento, com formato circular e um diâmetro até 25 mm.
 
@@ -22,9 +22,13 @@ A menção «República Portuguesa»;
 
 A letra «P», como sinal distintivo de Portugal, rodeada por 12 estrelas;
 
-A menção «Ministério da Administração Interna» e, em caracteres de menor dimensão, a menção «Direcção-Geral de Viação»;
+A menção «Ministério da Justiça» e, em caracteres de menor dimensão, a menção «Instituto dos Registos e Notariado, I. P.»;
 
-A menção «Ministério da Justiça» e, em caracteres de menor dimensão, a menção «Direcção-Geral dos Registos e do Notariado»;
+A menção «Ministério das Obras Públicas, Transportes e Comunicações» e, em caracteres de menor dimensão, a menção «Instituto da Mobilidade e dos Transportes Terrestres, I. P.»;
+
+A menção «Governo Regional dos Açores» e, em caracteres de menor dimensão, a menção «Direcção Regional dos Equipamentos e Transportes Terrestres»;
+
+A menção «Governo Regional da Madeira» e, em caracteres de menor dimensão, as menções «Direcção Regional dos Transportes Terrestres» e «Direcção Regional da Administração da Justiça»;
 
 A menção «Certificado de Matrícula» e, em caracteres de menor dimensão, as menções «Registration Certificate», «Certificat d'immatriculation», «Zulassungsbescheinigung» e «Permiso de circulación»;
 
@@ -34,7 +38,7 @@ O número do certificado de matrícula;
 
 A data de emissão do certificado de matrícula;
 
-O holograma;
+O holograma.
 
 3.2 - Página 2 - as informações específicas, precedidas dos respectivos códigos comunitários harmonizados:
 
@@ -128,13 +132,13 @@ O holograma;
 
 (C.4.2) Reserva de propriedade (nome ou denominação e residência ou sede);
 
-(C.4.3) É usufrutuário - duração do usufruto, sendo determinada;
+(C.4.3) É usufrutuário (duração do usufruto, sendo determinada);
 
 (C.4.4.1) É locatário em regime de locação financeira (início e termo da locação);
 
 (C.4.4.2) É locatário por prazo superior a um ano (início e termo do aluguer);
 
-(C.4.5) Existem outros registos (facto registado, nome ou denominação e residência ou sede);
+(C.4.5) Existem outros registos (facto registado, nome ou denominação e residência ou sede do sujeito activo);
 
 (C.4.6) Ónus fiscais (prazo e diplomas legais);
 
@@ -156,7 +160,7 @@ O holograma;
 
 (C.2.4) Quota-parte;
 
-(C.2.5) Número total de comproprietários;
+(C.2.5) Número total de co-proprietários;
 
 (C.3.1) Apelido(s) ou denominação comercial (utilizador não proprietário);
 
@@ -172,6 +176,8 @@ Código de barras a duas dimensões (2D), em formato «QR Code», contendo a seg
 
 Informação específica, precedida do respectivo código comunitário harmonizado:
 
-(C.4.8) segunda via, por destruição/extravio do original.
+(C.4.8) 2.ª via, por (destruição/extravio do original).
 
 4 - Se o veículo estiver sujeito ao regime da compropriedade, apenas se inscrevem no certificado de matrícula os dados relativos ao comproprietário que tiver a maior quota e, no caso de existirem várias quotas nesta situação, inscrevem-se no certificado de matrícula os dados relativos ao comproprietário cujo nome ou firma surja em primeiro lugar, de acordo com o critério da ordem alfabética.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 165-A/2010 - Diário da República n.º 52/2010, 1º Suplemento, Série I de 2010-03-16](https://diariodarepublica.pt/dr/detalhe/portaria/165-a-2010-233152), em vigor a partir de 2010-03-17, produz efeitos a partir de 2010-03-15

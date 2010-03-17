@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo de certificado de matrícula](anexo/anexo.md)
 
 [Anexo — Modelo de certificado de matrícula](anexo-2/anexo.md)
