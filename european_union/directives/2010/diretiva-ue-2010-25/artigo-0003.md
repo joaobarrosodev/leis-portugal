@@ -1,0 +1,11 @@
+###### Artigo 3.º
+
+1. Em conformidade com a Directiva 91/414/CEE, até 31 de Janeiro de 2011, os Estados-Membros devem alterar ou retirar, se necessário, as autorizações existentes de produtos fitofarmacêuticos que contenham as substâncias activas penoxsulame, proquinazide ou espirodiclofena. Até essa data, devem verificar, em especial, que as condições do anexo I dessa directiva respeitantes ao penoxsulame, ao proquinazide e à espirodiclofena são cumpridas, com excepção das identificadas na parte B da entrada relativa à substância activa em questão, e que o titular da autorização detém ou tem acesso a um processo que cumpra os requisitos do anexo II da directiva, em conformidade com as condições do artigo 13.º, n.º 2, da mesma.
+
+2. Em derrogação ao n.º 1, os Estados-Membros devem reavaliar cada produto fitofarmacêutico autorizado que contenha penoxsulame, proquinazide ou espirodiclofena como única substância activa ou com outras substâncias activas, todas elas incluídas no anexo I da Directiva 91/414/CEE, até 31 de Julho de 2010, em conformidade com os princípios uniformes estabelecidos no anexo VI da Directiva 91/414/CEE, com base num processo que cumpra os requisitos do anexo III da mesma directiva e tendo em conta a parte B da entrada no seu anexo I respeitante ao penoxsulame, ao proquinazide ou à espirodiclofena. A partir dessa avaliação, os Estados-Membros determinarão se o produto satisfaz as condições estabelecidas no artigo 4.º, n.º 1, alíneas b), c), d) e e), da Directiva 91/414/CEE.
+
+Na sequência dessa determinação, os Estados-Membros devem:
+
+a) no caso de um produto que contenha penoxsulame, proquinazide ou espirodiclofena como única substância activa, alterar ou retirar a autorização, se necessário, o mais tardar até 31 de Janeiro de 2012; ou
+
+b) no caso de um produto que contenha penoxsulame, proquinazide ou espirodiclofena como uma de várias substâncias activas, alterar ou retirar a autorização, se necessário, até 31 de Janeiro de 2012 ou até à data fixada para essa alteração ou retirada na respectiva directiva ou directivas que tiverem acrescentado a substância ou as substâncias em causa ao anexo I da Directiva 91/414/CEE, caso esta última data seja posterior.
