@@ -14,7 +14,7 @@ e) Apresente uma estrutura financeira desequilibrada, mas demonstre que, corrigi
 
 1.ª Desenvolva a sua actividade em sector ou subsector com relevância económica e social, atendendo, designadamente, ao volume de emprego e à contribuição para a economia e desenvolvimento regionais;
 
-2.ª Tenha retomado e mantenha o pagamento das contribuições mensais há, pelo menos, três meses ou proceda ao seu pagamento acrescido de juros de mora, calculados à taxa estabelecida para as dívidas de impostos ao Estado e aplicada da mesma forma.
+2.ª (Revogada.)
 
 2 - A autorização a que se refere o número anterior é feita por despacho do membro do Governo Regional que tiver a seu cargo a área da segurança social.
 
@@ -27,3 +27,5 @@ e) Apresente uma estrutura financeira desequilibrada, mas demonstre que, corrigi
 6 - Por resolução do Conselho do Governo Regional, poderão ser aprovadas medidas excepcionais de regularização de dívidas à segurança social, por parte de pessoas colectivas de utilidade pública e organismos públicos da administração regional e local, quando estejam em causa relevantes interesses regionais.
 
 7 - A aprovação das medidas excepcionais referidas no número anterior será sempre precedida de parecer do secretário regional da tutela do respectivo sector.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 3/2010/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2010-611495), publicado em 2010-03-19.

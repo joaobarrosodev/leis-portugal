@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-03-20 | Decreto Legislativo Regional n.º 5/92/M |
+| 2010-03-20 | Decreto Legislativo Regional n.º 3/2010/M |
