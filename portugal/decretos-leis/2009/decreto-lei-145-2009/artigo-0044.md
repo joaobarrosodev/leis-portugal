@@ -12,4 +12,6 @@ d) Às informações relativas à saúde humana ou a doenças humanas, desde que
 
 2 - Consideram-se listas de preços e catálogos de vendas, os devidamente identificados como tal e que apenas contenham o nome, imagem simples, classificação, dimensão da embalagem e preço dos dispositivos médicos.
 
-3 - As listas e catálogos referidos no número anterior que incluam os dispositivos referidos no n.º 2 do artigo 45.º só podem ser divulgados junto dos profissionais de saúde, distribuidores por grosso e utilizadores de dispositivos médicos.
+3 - As listas e catálogos referidos no número anterior que incluam os dispositivos referidos no n.º 2 do artigo 45.º só podem ser divulgados junto dos profissionais de saúde e distribuidores por grosso de dispositivos médicos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

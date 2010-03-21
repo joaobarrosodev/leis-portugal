@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Marcação CE
 
-1 - Os dispositivos, com excepção dos feitos por medida e dos destinados a investigações clínicas, que estejam conformes com os requisitos essenciais referidos no artigo 5.º devem ostentar a marcação CE, a qual obedece aos requisitos previstos no anexo xvii do presente decreto-lei, do qual faz parte integrante.
+1 - Os dispositivos, com excepção dos feitos por medida e dos destinados a investigações clínicas, que estejam conformes com os requisitos essenciais referidos no artigo 5.º devem ostentar a marcação CE, a qual obedece aos requisitos previstos no anexo xviii do presente decreto-lei, do qual faz parte integrante.
 
 2 - A marcação CE deve ser aposta pelo fabricante de modo visível, legível e indelével no dispositivo ou embalagem que assegura a esterilização, se praticável e adequado, bem como nas instruções de utilização e na embalagem comercial.
 
@@ -23,3 +23,5 @@
 11 - A autoridade competente notifica o fabricante ou o seu representante legal das irregularidades detectadas.
 
 12 - O disposto nos n.os 9 e 10 aplica-se igualmente nos casos em que a aposição da marcação CE tiver sido efectuada indevidamente, embora de acordo com os procedimentos estabelecidos no presente decreto-lei, mas em produtos por ele não abrangidos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

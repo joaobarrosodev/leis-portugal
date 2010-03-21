@@ -20,8 +20,10 @@ f) Permitir a partilha de informação, no âmbito da segurança, entre a autori
 
 4 - A autoridade competente é a entidade responsável pelo acompanhamento, coordenação e aplicação do Sistema, nos termos previstos no presente decreto-lei e no seu regulamento interno.
 
-5 - As competências da autoridade competente, as obrigações dos fabricantes, dos mandatários, dos distribuidores, dos profissionais de saúde, de outros utilizadores profissionais de dispositivos médicos e de outros interessados na segurança dos dispositivos médicos e a estrutura do sistema constam do no anexo xx do presente decreto-lei, do qual parte integrante.
+5 - As competências da autoridade competente, as obrigações dos fabricantes, dos mandatários, dos distribuidores, dos profissionais de saúde, de outros utilizadores profissionais de dispositivos médicos e de outros interessados na segurança dos dispositivos médicos e a estrutura do sistema constam do anexo xx do presente decreto-lei, do qual faz parte integrante.
 
 6 - A autoridade competente elabora e divulga as normas, orientações técnicas e instrumentos necessários à actividade da vigilância de dispositivos médicos, assegurando a integração das directrizes sobre esta matéria emitidas pelas várias instituições internacionais relevantes, sem prejuízo da adaptação às especificidades nacionais.
 
 7 - De acordo com a evolução do sistema, podem integrá-lo as unidades de farmacovigilância, previstas no n.º 4 do anexo ii do Decreto-Lei n.º 176/2006, de 30 de Agosto, bem como os delegados de farmacovigilância previstos no n.º 5 do mesmo anexo.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

@@ -6,9 +6,9 @@
 
 3 - Presumem-se em conformidade com os critérios enunciados no anexo xvii do presente decreto-lei, do qual faz parte integrante, os organismos notificados acreditados pelo Instituto Português de Acreditação, I. P. (IPAC, I. P.), que satisfaçam os critérios estabelecidos nas normas nacionais que transpõem as normas harmonizadas aplicáveis ou os organismos notificados que cumpram os critérios estabelecidos nas normas publicadas pela Comissão Europeia relativas à designação e monitorização da actuação dos organismos notificados.
 
-4 - A autoridade competente deve exercer uma fiscalização permanente sobre os organismos notificados de modo a garantir o cumprimento constante dos critérios estabelecidos no anexo xvii do presente decreto-lei, do qual faz parte integrante.
+4 - O INFARMED, I. P., deve exercer uma fiscalização permanente sobre os organismos notificados de modo a garantir o cumprimento constante dos critérios estabelecidos no anexo xvii do presente decreto-lei, do qual faz parte integrante.
 
-5 - Se a autoridade competente verificar que um organismo notificado deixou de satisfazer os critérios enunciados no anexo xvii do presente decreto-lei, do qual faz parte integrante, deve anular ou restringir a notificação, informando de imediato a Comissão Europeia e os Estados membros.
+5 - Se o INFARMED, I. P., verificar que um organismo notificado deixou de satisfazer os critérios enunciados no anexo xvii do presente decreto-lei, do qual faz parte integrante, deve anular ou restringir a notificação, informando de imediato a Comissão Europeia e os Estados membros.
 
 6 - A designação dos organismos notificados, incluindo o número de identificação que lhes for atribuído pela Comissão, é objecto de publicação na 2.ª série do Diário da República.
 
@@ -18,12 +18,14 @@
 
 9 - O organismo notificado deve informar:
 
-a) A respectiva autoridade competente de todos os certificados emitidos, modificados, completados, suspensos, retirados ou recusados e, a pedido, toda a informação adicional relevante;
+a) O INFARMED, I. P., de todos os certificados emitidos, modificados, completados, suspensos, retirados ou recusados e, a pedido, toda a informação adicional relevante;
 
-b) Os outros organismos notificados abrangidos pelo presente decreto-lei dos certificados suspensos, retirados ou recusados, e, a pedido, dos certificados emitidos.
+b) Os outros organismos notificados abrangidos pelas Directivas n.os 90/385/CEE e 93/42/CEE dos certificados suspensos, retirados ou recusados e, a pedido, dos certificados emitidos.
 
 10 - O organismo notificado deve, segundo o princípio da proporcionalidade, suspender, retirar ou impor qualquer restrição ao certificado emitido, se verificar que um fabricante não cumpre ou deixou de cumprir os requisitos estabelecidos no presente decreto-lei ou que o certificado não deveria ter sido emitido, a não ser que o fabricante garanta o cumprimento desses requisitos através da aplicação de medidas correctivas adequadas.
 
-11 - Nos casos referidos no número anterior, e sempre que a intervenção da autoridade competente seja necessária, o organismo notificado informa a respectiva autoridade competente, que, por sua vez, deve informar a Comissão Europeia e os Estados membros.
+11 - Nos casos referidos no número anterior, e sempre que a intervenção da INFARMED, I. P., seja necessária, o organismo notificado informa o INFARMED, I. P., que, por sua vez, deve informar a Comissão Europeia e os Estados membros.
 
 12 - O organismo notificado fornece, a pedido, todas as informações e documentação, incluindo os documentos orçamentais, necessárias para permitir à autoridade competente verificar o cumprimento dos requisitos enunciados no anexo xvii do presente decreto-lei, do qual faz parte integrante.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

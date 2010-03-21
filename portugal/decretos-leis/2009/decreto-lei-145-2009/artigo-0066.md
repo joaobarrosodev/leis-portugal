@@ -18,6 +18,6 @@ g) O artigo 64.º, relativo ao custo dos actos e serviços que devam ser prestad
 
 h) O artigo 65.º;
 
-i) O artigo 69.º, relativo aos estabelecimentos onde são exercidas das actividades referidas no n.º 1 do artigo 30.º e as de distribuição por grosso de dispositivos que se encontrem em funcionamento à data da entrada em vigor do presente decreto-lei.
+i) O artigo 70.º, relativo aos estabelecimentos onde são exercidas as actividades referidas no n.º 1 do artigo 30.º e as de distribuição por grosso de dispositivos que se encontrem em funcionamento à data da entrada em vigor do presente decreto-lei.
 
-> Nota: [Artigo 52.º, Decreto-Lei n.º 29/2024 - Diário da República n.º 68/2024, Série I de 2024-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2024-859517101) Até à publicação do ato legislativo que assegure a execução, na ordem jurídica interna, do Regulamento (UE) 2017/746, do Parlamento Europeu e do Conselho, de 5 de abril de 2017, relativo aos dispositivos médicos para diagnóstico in vitro, mantêm-se em vigor o presente artigo.
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

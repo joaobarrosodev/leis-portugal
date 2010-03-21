@@ -1,4 +1,4 @@
-## Anexo VII — [a que se refere a subalínea ii) da alínea c) do n.º 1 do artigo 8.º]
+## Anexo VII — [a que se refere a subalínea i) da alínea c) do n.º 1 do artigo 8.º]
 
 Declaração CE de conformidade
 
@@ -41,3 +41,5 @@ Declaração CE de conformidade
 6 - O presente anexo aplica-se aos produtos da classe iia, nos termos da alínea c) do n.º 1 do artigo 8.º do decreto-lei de que o presente anexo é parte integrante, com a seguinte derrogação:
 
 6.1 - Caso o presente anexo seja aplicado com o procedimento referido nos anexos iv, v ou vi do presente decreto-lei, a declaração CE de conformidade, referida nos citados anexos, deve constituir uma declaração única e, no que respeita à declaração baseada no presente anexo, o fabricante deve assegurar e declarar que a concepção dos produtos obedece às disposições do presente decreto-lei que lhes são aplicáveis.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21

@@ -186,6 +186,8 @@
 
 [Artigo 73.º — Entrada em vigor](artigo-0073.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 4 do artigo 2.º)](anexo-i/anexo.md)
 
 [Anexo II — [a que se refere a subalínea i) da alínea a) do n.º 1 do artigo 8.º]](anexo-ii/anexo.md)
@@ -198,7 +200,7 @@
 
 [Anexo VI — [a que se refere a subalínea ii) da alínea b) do n.º 1 do artigo 8.º]](anexo-vi/anexo.md)
 
-[Anexo VII — [a que se refere a subalínea ii) da alínea c) do n.º 1 do artigo 8.º]](anexo-vii/anexo.md)
+[Anexo VII — [a que se refere a subalínea i) da alínea c) do n.º 1 do artigo 8.º]](anexo-vii/anexo.md)
 
 [Anexo VIII — (a que se refere o n.º 4 do artigo 5.º)](anexo-viii/anexo.md)
 

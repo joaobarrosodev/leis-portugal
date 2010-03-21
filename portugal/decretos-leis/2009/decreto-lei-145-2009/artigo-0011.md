@@ -28,6 +28,8 @@ h) Quaisquer certificados ou alterações significativas introduzidas, incluindo
 
 4 - Caso coloque os dispositivos no mercado em seu próprio nome e não disponha de domicílio ou sede social num Estado membro da União Europeia, o fabricante deve designar um mandatário único na União Europeia para cada dispositivo, que fica sujeito ao cumprimento das obrigações referidas nos números anteriores e, se tratar de dispositivos pertencentes à classe i ou de dispositivos feitos por medida, o mandatário deve notificar à autoridade competente do Estado membro em que tenha a sua sede social os dados referidos no n.º 1.
 
-5 - Devem ser notificadas à autoridade competentes as alterações dos elementos de notificação obrigatória nos termos dos números anteriores.
+5 - Devem ser notificadas à autoridade competente as alterações dos elementos de notificação obrigatória nos termos dos números anteriores.
 
 6 - Os dados referidos no n.º 1, notificados pelo fabricante ou pelo mandatário, e as suas alterações, devem ser comunicados pela autoridade competente à Comissão Europeia e aos outros Estados membros, mediante pedido.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 60-A/2009 - Diário da República n.º 157/2009, Suplemento n.º 1, Série I de 2009-08-14](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/60-a-2009-293320), em vigor a partir de 2010-03-21
