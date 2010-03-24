@@ -16,34 +16,38 @@ c) Os fundos depositados em contas bancárias, na medida necessária para a liqu
 
 d) Os fundos depositados em contas bancárias, na medida necessária para a liquidação de operações de aquisição ou de subscrição de valores mobiliários ou de outros instrumentos financeiros a estes equiparados por lei, desde que o intermediário financeiro tenha comunicado à instituição de crédito depositária a realização da operação, no caso de ter sido esta a receber a ordem do cliente.
 
-3 - Para efeitos do disposto na alínea b) do n.º 1, consideram-se instrumentos financeiros:
+e) Os fundos correspondentes às garantias de reembolso de montantes determinados ou determináveis a que, nos termos das condições contratuais das operações de investimento, a entidade participante se tenha vinculado perante os investidores, na medida em que o valor dos montantes garantidos exceda o valor líquido do património afecto às operações de investimento que garantem o reembolso em causa.
 
-a) Valores mobiliários, incluindo unidades de participação em organismos de investimento colectivo;
+3 - Para efeitos do disposto na alínea b) do n.º 1, consideram-se instrumentos financeiros os activos referidos na Secção C, do Anexo 1, da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros.
 
-b) Instrumentos do mercado monetário;
+4 - No apuramento do valor dos fundos e dos instrumentos financeiros, referidos nos números anteriores, na data de referência da informação, as entidades participantes procedem da seguinte forma:
 
-c) Futuros sobre instrumentos financeiros, incluindo instrumentos equivalentes que dêem origem a uma liquidação financeira;
+a) Os valores dos fundos são convertidos para euros às respectivas taxas de câmbio;
 
-d) Contratos a prazo relativos a taxas de juro (FRA);
+b) Os valores mobiliários são avaliados com base no último preço do mercado mais líquido, devendo os montantes ser convertidos para euros às respectivas taxas de câmbio, ou, na ausência de preço de mercado nos últimos 30 dias:
 
-e) Swaps de taxas de juro, de divisas ou relativos a um índice sobre acções (equity swaps);
+i) As unidades de participação em instituições de investimento colectivo são avaliadas pelo último valor patrimonial divulgado pela entidade gestora;
 
-f) Opções destinadas à compra ou à venda de qualquer instrumento financeiro referido nas alíneas anteriores, incluindo os instrumentos equivalentes que dêem origem a uma liquidação financeira, nomeadamente as opções sobre divisas e sobre taxas de juro.
+ii) Os restantes valores mobiliários são avaliados pelo valor médio das últimas melhores ofertas de compra e de venda, difundidas através de entidades especializadas, ou, na sua falta, com base no preço de aquisição ou, não existindo os anteriores, no valor nominal;
 
-4 - No apuramento do valor dos fundos e instrumentos financeiros referidos nos números anteriores:
+iii) As entidades participantes podem, em substituição do critério referido na alínea ii), utilizar o valor teórico obtido através de modelos de avaliação utilizados e reconhecidos universalmente nos mercados financeiros, assegurando que os pressupostos utilizados na avaliação têm aderência às condições de mercado verificadas;
 
-a) Os fundos são convertidos para euros às taxas de câmbio da data de referência da informação;
+c) Os instrumentos do mercado monetário são avaliados segundo os critérios de valorização extrapatrimonial constantes do Plano de Contas para o Sistema Bancário, definido pelo Banco de Portugal, devendo os montantes ser convertidos para euros às respectivas taxas de câmbio;
 
-b) Os valores mobiliários são avaliados com base no preço de mercado verificado na data de referência da informação, devendo os montantes ser convertidos para euros às taxas de câmbio da mesma data, ou, na ausência de preço de mercado:
+d) Os instrumentos financeiros derivados são avaliados com base nas margens constituídas por cada cliente junto da entidade participante, bem como, sendo o caso, no saldo dos ajustes diários de ganhos e perdas, ou, na ausência de margens, com base no resultado positivo que o cliente obteria caso o contrato fosse liquidado, devendo, em qualquer dos casos, os montantes apurados ser convertidos para euros às respectivas taxas de câmbio.
 
-i) Os valores mobiliários de rendimento variável são avaliados pelo valor de aquisição ou, na sua falta, pelo valor nominal;
+5 - O Sistema pode solicitar parecer sobre o método de avaliação dos instrumentos financeiros aplicado ou a aplicar pela entidade participante, a expensas desta, a outra entidade especializada, para efeitos de avaliação dos instrumentos financeiros em causa.
 
-ii) As unidades de participação em organismos de investimento colectivo são avaliadas pelo valor patrimonial;
+6 - A informação referida nos números anteriores é prestada, de forma desagregada, para cada cliente elegível, indicando:
 
-iii) Os restantes valores mobiliários são avaliados com base no valor nominal ou valor teórico.
+a) O número de identificação fiscal do cliente;
 
-c) Os instrumentos do mercado monetário são avaliados segundo os critérios de valorização extrapatrimonial constantes do plano de contas para o sistema bancário, definido pelo Banco de Portugal, devendo os montantes ser convertidos para euros às taxas de câmbio da data de referência da informação;
+b) O número de cada conta em que o cliente é titular ou contitular;
 
-d) Os contratos a prazo relativos a taxas de juro (FRA) e os swaps de taxas de juro, de divisas ou relativos a um índice devem ser avaliados com base no proveito que o cliente obteria caso o contrato fosse liquidado na data de referência da informação, devendo os montantes apurados ser convertidos para euros às taxas de câmbio da data de referência da informação;
+c) Os instrumentos financeiros registados em cada conta;
 
-e) Os instrumentos financeiros referidos nas alíneas c) e f) do número anterior são avaliados com base nas margens constituídas por cada cliente junto da entidade participante, bem como, sendo o caso, do saldo dos ajustes diários de ganhos e perdas, na data de referência da informação.
+d) A quantidade e o valor dos instrumentos financeiros registados em cada conta, na proporção da contitularidade do cliente;
+
+e) O valor dos fundos afectos a operações de investimento, a que se refere o n.º 2 anterior, incluindo os correspondentes às garantias de reembolso, na medida prevista na parte final da alínea e) do mesmo número, respeitantes a cada conta, na proporção da contitularidade do cliente.
+
+> Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2010 - Diário da República n.º 57/2010, Série II de 2010-03-23](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2010-3153070), em vigor a partir de 2010-03-24
