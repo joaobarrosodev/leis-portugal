@@ -4,14 +4,16 @@
 
 2 - É concedido o direito de acesso à infra-estrutura ferroviária nacional às empresas nacionais de transporte ferroviário para prestação do serviço de transporte ferroviário de mercadorias no território nacional.
 
-3 - São concedidos os direitos de acesso e trânsito na infra-estrutura ferroviária nacional a agrupamentos internacionais cuja composição integre uma empresa estabelecida em Portugal para prestação de serviços de transporte ferroviário internacional.
+3 - (Revogado).
 
-4 - É concedido o direito de trânsito na infra-estrutura ferroviária nacional a agrupamentos internacionais para a prestação de serviços de transporte ferroviário internacional entre Estados membros da União Europeia em que se encontrem estabelecidas as empresas que os constituam.
+4 - (Revogado).
 
 5 - É concedido o direito de acesso à infra-estrutura ferroviária nacional às empresas de transporte ferroviário para prestação de serviços de transporte combinado internacional de mercadorias.
 
 6 - São concedidos, em condições equitativas, direitos de acesso e trânsito na infra-estrutura ferroviária nacional às empresas de transporte ferroviário, para prestação de serviços de transporte ferroviário internacional de mercadorias.
 
 7 - Depois de 1 de Janeiro de 2007 os direitos previstos no n.º 2 são concedidos a todas as empresas de transporte ferroviário estabelecidas num Estado membro.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 20/2010 - Diário da República n.º 58/2010, Série I de 2010-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2010-611311), em vigor a partir de 2010-03-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2007 - Diário da República n.º 113/2007, Série I de 2007-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2007-639146), em vigor a partir de 2007-06-15
