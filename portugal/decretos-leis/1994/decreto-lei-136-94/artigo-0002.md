@@ -15,3 +15,5 @@ d) Os fogões e os aparelhos concebidos para aquecer principalmente o local onde
 e) Os aparelhos de potência útil inferior a 6 kW concebidos unicamente para alimentação de um sistema de acumulação de água quente sanitária de circulação por gravidade;
 
 f) As caldeiras produzidas à unidade.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 23/2010 - Diário da República n.º 59/2010, Série I de 2010-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2010-611330), em vigor a partir de 2010-03-30
