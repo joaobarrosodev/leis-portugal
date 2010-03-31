@@ -1,6 +1,6 @@
 ###### Artigo 77.º — Delegado municipal
 
-1 - A câmara municipal nomeia um delegado municipal por cada tourada, por sorteio com garantia de rotatividade, mediante a organização prévia de uma lista de pessoas idóneas.
+1 - A câmara municipal nomeia um delegado municipal por cada tourada, por sorteio com garantia de rotatividade, mediante a organização prévia de uma lista de pessoas idóneas, com reconhecida competência na matéria.
 
 2 - O delegado municipal comunica à Polícia de Segurança Pública e à câmara municipal respectiva todas as infracções a este diploma que venham a verificar-se e orienta a execução da tourada, nomeadamente quanto aos seguintes aspectos:
 
@@ -17,3 +17,5 @@ c) Mandar executar os sinais da saída dos touros previstos no artigo 56.º
 5 - Para efeitos do disposto no número anterior, deve o ganadeiro ou seu representante possuir, durante a tourada, os documentos de identificação dos animais que são corridos e apresentá-los ao delegado municipal ou ao veterinário municipal sempre que para tal seja solicitado.
 
 6 - O delegado deve registar no documento de identificação do bovino a conferência da data afixada pelo ganadeiro como sendo a da corrida do touro para efeitos da contagem do período de descanso imposto pelo n.º 3 do artigo 64.º
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2010/A - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2010-612624), em vigor a partir de 2010-03-31

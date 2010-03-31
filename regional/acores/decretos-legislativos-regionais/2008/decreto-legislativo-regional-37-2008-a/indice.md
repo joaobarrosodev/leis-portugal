@@ -116,6 +116,10 @@
 
 #### Secção I — Disposições gerais
 
+[Artigo 42.º — Objecto](artigo-0042.md)
+
+[Artigo 43.º — Definições](artigo-0043.md)
+
 ##### Subsecção I — Licenciamento
 
 [Artigo 44.º — Condições de realização](artigo-0044.md)
@@ -213,6 +217,8 @@
 [Artigo 84.º — Norma transitória](artigo-0084.md)
 
 [Artigo 85.º — Entrada em vigor](artigo-0085.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Mapa das touradas consideradas tradicionais previsto no n.º 1 do artigo 45.º](anexo-i/anexo.md)
 
