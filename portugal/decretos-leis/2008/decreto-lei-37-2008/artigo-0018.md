@@ -1,3 +1,5 @@
 ###### Artigo 18.º — Júri do mestrado
 
-O júri a que se refere o artigo 22.º do Decreto-Lei n.º 74/2006, de 24 de Março, é nomeado pelo comandante ou director do estabelecimento de ensino superior público militar, sob proposta do conselho científico-pedagógico.
+O júri a que se refere o artigo 22.º do Decreto-Lei n.º 74/2006, de 24 de Março, é nomeado pelo comandante ou director do estabelecimento de ensino superior público militar, sob proposta do conselho científico ou técnico-científico e do conselho pedagógico.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2010 - Diário da República n.º 63/2010, Série I de 2010-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2010-612663), em vigor a partir de 2010-04-01

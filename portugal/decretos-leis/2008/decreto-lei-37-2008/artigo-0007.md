@@ -4,6 +4,12 @@
 
 2 - Os professores e instrutores militares são especialistas de reconhecida experiência e competência profissional e detentores dos atributos curriculares específicos imprescindíveis para o exercício das funções educativas e de formação que lhes estão cometidas.
 
-3 - Em cada um dos estabelecimentos de ensino superior público militar funciona um conselho científico-pedagógico e um conselho disciplinar, cujas finalidade, composição e competências constam dos respectivos estatutos e regulamentos.
+3 - Os estabelecimentos de ensino superior público militar devem ter os seguintes órgãos:
+
+a) No ensino universitário, um conselho científico, um conselho pedagógico e um conselho disciplinar;
+
+b) No ensino politécnico, um conselho técnico-científico, um conselho pedagógico e um conselho disciplinar.
 
 4 - O comandante ou director de cada um dos estabelecimentos de ensino superior público militar poderá presidir a qualquer dos órgãos de conselho sempre que, face à natureza dos assuntos a tratar, considere conveniente tal procedimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2010 - Diário da República n.º 63/2010, Série I de 2010-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2010-612663), em vigor a partir de 2010-04-01

@@ -30,7 +30,7 @@ d) Pedidos de registo de adequação de cursos em funcionamento;
 
 e) Especialidades e áreas de formação em que os estabelecimentos de ensino superior público militar conferem os graus de licenciado e de mestre;
 
-f) Ramos do conhecimento e especialidades em que o IESM pode associar-se com universidades públicas nacionais para a realização de ciclos de estudos conducentes ao grau de doutor;
+f) Ramos do conhecimento e especialidades em que os estabelecimentos de ensino superior público universitário militar se podem associar com universidades para a realização de ciclos de estudos conducentes ao grau de doutor;
 
 g) Actos de acreditação ou de recusa de acreditação;
 
@@ -45,3 +45,5 @@ l) Avaliação e acompanhamento da fiscalização do ensino superior público mi
 m) Relatórios e planos anuais e plurianuais de actividades.
 
 4 - Compete, em particular, ao Conselho do Ensino Superior Militar acompanhar a aplicação e o desenvolvimento do disposto na Lei de Bases do Sistema Educativo, e na demais legislação aplicável ao ensino superior em geral.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 27/2010 - Diário da República n.º 63/2010, Série I de 2010-03-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/27-2010-612663), em vigor a partir de 2010-04-01
