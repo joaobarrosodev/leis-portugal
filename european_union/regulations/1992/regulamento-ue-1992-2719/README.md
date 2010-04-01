@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1992-09-19 | Regulamento (CEE) nº 2719/92 da Comissão, de 11 de Setembro de 1992 |
+| 2010-04-01 | leis-portugal (ato por identificar) |
