@@ -10,7 +10,7 @@ c) Modernização da infra-estrutura tecnológica - Redes Banda Larga de Nova Ge
 
 d) Reabilitação urbana.
 
-2 - O procedimento de ajuste directo apenas pode ser adoptado para a celebração de contratos destinados à modernização do parque escolar ou à melhoria da eficiência energética de edifícios públicos, nos termos do artigo 5.º
+2 - O procedimento de ajuste directo apenas pode ser adoptado para a celebração de contratos destinados à modernização do parque escolar, nos termos do artigo 5.º
 
 3 - Encontram-se abrangidos pelo presente decreto-lei o Estado, as Regiões Autónomas ou os municípios, directamente ou através de institutos públicos ou empresas públicas que sejam consideradas entidades adjudicantes nos termos das alíneas a) e b) do n.º 2 do artigo 2.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de Janeiro.
 
@@ -22,4 +22,4 @@ d) Reabilitação urbana.
 
 7 - A adopção do procedimento de ajuste directo referido no n.º 2 deve constar do despacho ou da deliberação a que se referem os números anteriores.
 
-> Nota: [Resolução da Assembleia da República n.º 52/2010 - Diário da República n.º 109/2010, Série I de 2010-06-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2010-332747) Em virtude da cessação de vigência do Decreto-Lei n.º 29/2010, de 4 de abril, operada pela Resolução da Assembleia da República n.º 52/2010, de 7 de junho, é repristinado o artigo 1.º na redação do Decreto-Lei n.º 34/2009, de 6 de fevereiro.
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 29/2010 - Diário da República n.º 64/2010, Série I de 2010-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2010-612653), em vigor a partir de 2010-04-02, produz efeitos a partir de 2010-01-01

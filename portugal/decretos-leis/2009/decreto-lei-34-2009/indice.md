@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo de ficha de publicitação](anexo/anexo.md)
