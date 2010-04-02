@@ -1,7 +1,7 @@
 #### LIETUVA
 
-— įmonės restruktūrizavimo byla
+— Imonės restruktūrizavimo byla
 
-— įmonės bankroto byla
+— Imonės bankroto byla
 
-— įmonės bankroto procesas ne teismo tvarka
+— Imonės bankroto procesas ne teismo tvarka

@@ -1,3 +1,3 @@
 #### ČESKÁ REPUBLIKA
 
-— Konkurz
+— Konkurs

@@ -2,7 +2,9 @@
 
 — Het faillissement/La faillite
 
-— Het gerechtelijk akkoord/Le concordat judiciaire
+— De gerechtelijke reorganisatie door een collectief akkoord/La réorganisation judiciaire par accord collectif
+
+— De gerechtelijke reorganisatie door overdracht onder gerechtelijk gezag/La réorganisation judiciaire par transfert sous autorité de justice
 
 — De collectieve schuldenregeling/Le règlement collectif de dettes
 

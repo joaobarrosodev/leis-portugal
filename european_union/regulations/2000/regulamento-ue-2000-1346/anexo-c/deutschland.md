@@ -4,13 +4,13 @@
 
 — Vergleichsverwalter
 
-— Sachverwalter (nach der Vergleichsordnung)
+— Sachwalter (nach der Vergleichsordnung)
 
 — Verwalter
 
 — Insolvenzverwalter
 
-— Sachverwalter (nach der Insolvenzordnung)
+— Sachwalter (nach der Insolvenzordnung)
 
 — Treuhänder
 
