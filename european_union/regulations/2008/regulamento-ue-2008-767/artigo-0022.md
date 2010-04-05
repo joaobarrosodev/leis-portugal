@@ -12,7 +12,7 @@ b) Os dados extraídos do formulário de pedido, referidos nas alíneas a), b) e
 
 c) Fotografias;
 
-d) Os dados introduzidos relativos a qualquer visto emitido, anulado, revogado ou cuja validade foi prorrogada ou reduzida, referidos nos artigos 10.º, 13.º e 14.º;
+d) Os dados introduzidos relativos a qualquer visto emitido, anulado, revogado ou cuja validade foi prorrogada[**►M1**](http://publications.europa.eu/resource/celex/32009R0810) —————**◄**, referidos nos artigos 10.º, 13.º e 14.º;
 
 e) Os dados referidos nas alíneas a) e b) do ponto 4 do artigo 9.º do(s) processo(s) de requerimento de visto associado(s), relativos ao cônjuge e filhos.
 

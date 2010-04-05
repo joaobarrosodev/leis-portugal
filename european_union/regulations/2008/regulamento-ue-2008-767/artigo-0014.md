@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Dados a acrescentar em caso de prorrogação de um visto
 
-1. Caso tenha sido tomada a decisão de prorrogar um visto, a autoridade responsável pelos vistos que prorrogou o visto acrescenta os seguintes dados ao processo de requerimento de visto:
+1. Caso tenha sido tomada a decisão de prorrogar o prazo de validade e/ou a duração da estada de um visto emitido, a autoridade responsável pelos vistos que prorrogou o visto acrescenta os seguintes dados ao processo de requerimento de visto:
 
 a) Informação relativa ao estatuto do pedido, indicando que o visto foi prorrogado;
 
@@ -8,13 +8,13 @@ b) Autoridade que prorrogou o visto, incluindo a sua localização;
 
 c) Local e data da decisão;
 
-d) Número da vinheta autocolante, caso a prorrogação do visto assuma a forma de um novo visto;
+d) O número da vinheta do visto prorrogado;
 
 e) Datas de início e de termo do período de prorrogação;
 
 f) Período de prorrogação do período autorizado da estada.
 
-g) Território em que o titular do visto está autorizado a viajar, nos termos das disposições aplicáveis das Instruções Consulares Comuns;
+g) Território em que o titular do visto está autorizado a viajar, se a validade territorial do visto prorrogado for diferente da do visto inicial;
 
 h) Tipo de visto prorrogado.
 
@@ -23,7 +23,5 @@ h) Tipo de visto prorrogado.
 a) Força maior;
 
 b) Razões humanitárias;
-
-c) Razões profissionais imperiosas;
 
 d) Razões pessoais imperiosas.

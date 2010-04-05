@@ -12,6 +12,6 @@ b) Os dados extraídos do formulário de pedido, referidos no ponto 4 do artigo 
 
 c) Fotografias;
 
-d) Os dados introduzidos relativos a qualquer visto emitido, recusado, anulado, revogado ou cuja validade tenha sido prorrogada ou reduzida, ou relativos a pedidos cuja análise foi sobrestada, referidos nos artigos 10.º a 14.º
+d) Os dados introduzidos relativos a qualquer visto emitido, recusado, anulado, revogado ou cuja validade tenha sido prorrogada[**►M1**](http://publications.europa.eu/resource/celex/32009R0810) —————**◄**, ou relativos a pedidos cuja análise foi sobrestada, referidos nos artigos 10.º a 14.º
 
 3. Caso a pessoa seja titular de um visto, as autoridades competentes têm acesso ao VIS em primeiro lugar nos termos dos artigos 18.º ou 19.º

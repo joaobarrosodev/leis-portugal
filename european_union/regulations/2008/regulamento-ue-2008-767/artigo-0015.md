@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Utilização do VIS para efeitos da análise dos pedidos
 
-1. A autoridade responsável pelos vistos competente consulta o VIS para efeitos da análise dos pedidos e das decisões relativas aos mesmos, incluindo as decisões de anular, revogar, prorrogar ou reduzir a validade do visto, nos termos das disposições aplicáveis.
+1. A autoridade responsável pelos vistos competente consulta o VIS para efeitos da análise dos pedidos e das decisões relativas aos mesmos, incluindo as decisões de anular, revogar[**►M1**](http://publications.europa.eu/resource/celex/32009R0810) ou prorrogar o visto**◄**, nos termos das disposições aplicáveis.
 
 2. Na prossecução dos objectivos referidos no n.º 1, a autoridade responsável pelos vistos competente é autorizada a efectuar pesquisas com um ou mais dos seguintes dados:
 

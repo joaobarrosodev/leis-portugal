@@ -1,4 +1,4 @@
-###### Artigo 9.º — Dados a introduzir aquando da apresentação do pedido
+###### Artigo 9.º — [►M1](http://publications.europa.eu/resource/celex/32009R0810) Dados a introduzir aquando do pedido◄
 
 A autoridade responsável pelos vistos introduz os seguintes dados no processo de requerimento de visto:
 
@@ -8,9 +8,9 @@ A autoridade responsável pelos vistos introduz os seguintes dados no processo d
 
 3. A autoridade à qual foi apresentado o pedido, incluindo a sua localização, e se o pedido foi apresentado a essa autoridade na sua qualidade de representante de outro Estado-Membro;
 
-4. Os seguintes dados extraídos do formulário de pedido: a) Apelido, apelido de nascimento [anterior(es) apelido(s)]; nome(s) próprio(s); sexo; data, local e país de nascimento; b) Nacionalidade actual e nacionalidade de nascimento; c) Tipo e número do documento de viagem, autoridade que o emitiu e datas de emissão e de termo de validade; d) Local e data do pedido; e) Tipo de visto solicitado; f) Dados da pessoa que envia um convite e/ou é responsável pelos meios de subsistência do requerente durante a sua estada: i) No caso de uma pessoa singular, o apelido e o nome próprio e o endereço; ii) No caso de uma empresa ou outra organização, o nome e endereço da empresa/organização e apelido e nome próprio da pessoa de contacto nessa empresa/organização; g) Destino principal e duração prevista da estada; h) Objectivo da viagem; i) Datas previstas de chegada e de partida; j) Fronteira prevista da primeira entrada ou itinerário de trânsito; k) Residência; l) Ocupação actual e empregador; para os estudantes: nome do estabelecimento de ensino; m) No caso dos menores, o apelido e o(s) nome(s) próprio(s) do pai e da mãe do requerente;
+4. Os seguintes dados extraídos do formulário de pedido:
 
-a) Apelido, apelido de nascimento [anterior(es) apelido(s)]; nome(s) próprio(s); sexo; data, local e país de nascimento;
+a) Apelido, apelido de nascimento [anterior(es) apelido(s)], nome(s) próprio(s); data de nascimento, local de nascimento, país de nascimento, sexo;
 
 b) Nacionalidade actual e nacionalidade de nascimento;
 
@@ -18,27 +18,25 @@ c) Tipo e número do documento de viagem, autoridade que o emitiu e datas de emi
 
 d) Local e data do pedido;
 
-e) Tipo de visto solicitado;
-
-f) Dados da pessoa que envia um convite e/ou é responsável pelos meios de subsistência do requerente durante a sua estada: i) No caso de uma pessoa singular, o apelido e o nome próprio e o endereço; ii) No caso de uma empresa ou outra organização, o nome e endereço da empresa/organização e apelido e nome próprio da pessoa de contacto nessa empresa/organização;
+f) Dados da pessoa que envia um convite e/ou é responsável pelos meios de subsistência do requerente durante a sua estada:
 
 i) No caso de uma pessoa singular, o apelido e o nome próprio e o endereço;
 
 ii) No caso de uma empresa ou outra organização, o nome e endereço da empresa/organização e apelido e nome próprio da pessoa de contacto nessa empresa/organização;
 
-g) Destino principal e duração prevista da estada;
+g) Estado(s)-Membro(s) de destino e duração da estada ou trânsito previstos;
 
-h) Objectivo da viagem;
+h) Principal ou principais objectivos da viagem;
 
-i) Datas previstas de chegada e de partida;
+i) Data prevista de chegada ao espaço Schengen e data prevista de partida do espaço Schengen;
 
-j) Fronteira prevista da primeira entrada ou itinerário de trânsito;
+j) Estado-Membro da primeira entrada;
 
-k) Residência;
+k) Endereço do domicílio do requerente;
 
 l) Ocupação actual e empregador; para os estudantes: nome do estabelecimento de ensino;
 
-m) No caso dos menores, o apelido e o(s) nome(s) próprio(s) do pai e da mãe do requerente;
+m) No caso dos menores, o apelido e o(s) nome(s) próprio(s) [**►M1**](http://publications.europa.eu/resource/celex/32009R0810) da pessoa que exerce o poder paternal ou a tutela**◄** do requerente;
 
 5. Uma fotografia do requerente, nos termos do Regulamento (CE) n.º 1683/95;
 

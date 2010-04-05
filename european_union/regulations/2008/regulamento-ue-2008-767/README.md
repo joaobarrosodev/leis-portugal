@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-08-13 | Regulamento (CE) n. o 767/2008 do Parlamento Europeu e do Conselho, de 9 de Julho de 2008 |
+| 2010-04-05 | REGULAMENTO (CE) N. o 810/2009 |

@@ -8,11 +8,11 @@ As autoridades responsáveis pelos vistos competentes têm acesso ao sistema par
 
 3. Nacionalidade actual do requerente;
 
-4. Fronteira da primeira entrada;
+4. Estado-Membro da primeira entrada;
 
 5. Data e local do pedido ou da decisão relativa ao visto;
 
-6. Tipo de visto solicitado ou emitido;
+6. Tipo de visto emitido;
 
 7. Tipo de documento de viagem;
 
@@ -22,7 +22,7 @@ As autoridades responsáveis pelos vistos competentes têm acesso ao sistema par
 
 10. Casos em que o mesmo requerente tenha apresentado um pedido de visto a mais do que uma autoridade responsável pelo visto, indicando as autoridades responsáveis pelos vistos, a sua localização e as datas das recusas;
 
-11. Objectivo da viagem;
+11. Principal(ais) objectivo(s) da viagem;
 
 12. Casos em que a comunicação dos dados referidos no ponto 6 do artigo 9.º não for factualmente possível, ao abrigo da segunda frase do n.º 5 do artigo 8.º;
 

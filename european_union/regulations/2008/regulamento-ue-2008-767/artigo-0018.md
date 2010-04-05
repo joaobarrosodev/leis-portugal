@@ -12,6 +12,6 @@ a) As informações relativas ao estatuto do pedido e os dados extraídos do for
 
 b) Fotografias;
 
-c) Os dados introduzidos sobre o(s) visto(s) emitido(s), anulado(s), revogado(s) ou cuja validade foi prorrogada ou reduzida, referidos nos artigos 10.º, 13.º e 14.º
+c) Os dados introduzidos sobre o(s) visto(s) emitido(s), anulado(s), revogado(s) ou cuja validade foi prorrogada[**►M1**](http://publications.europa.eu/resource/celex/32009R0810) —————**◄**, referidos nos artigos 10.º, 13.º e 14.º
 
 5. No caso de falhar a verificação do titular do visto ou do visto, ou de haver dúvidas quanto à identidade do titular do visto, à autenticidade do visto e/ou ao documento de viagem, o pessoal devidamente autorizado destas autoridades competentes tem acesso aos dados nos termos dos n.^os^ 1 e 2 do artigo 20.º

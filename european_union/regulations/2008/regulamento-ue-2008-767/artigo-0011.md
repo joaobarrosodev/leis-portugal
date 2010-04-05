@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Dados a acrescentar caso a análise do pedido seja abandonada
 
-No caso de a autoridade responsável pelos vistos que representa outro Estado-Membro ser forçada a abandonar a análise do pedido, acrescenta os seguintes dados ao processo de requerimento de visto:
+Se a autoridade responsável pelos vistos que representa outro Estado-Membro abandonar a análise do pedido, deve acrescentar ao processo de requerimento de visto os seguintes dados:
 
 1. Informação relativa ao estatuto do pedido, indicando que foi abandonada a análise do pedido;
 

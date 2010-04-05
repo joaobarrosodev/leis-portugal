@@ -4,7 +4,7 @@
 
 2. As medidas necessárias à execução técnica do VIS Central, da Interface Nacional de cada Estado-Membro e da infra-estrutura de comunicação entre o Sistema Central e as Interfaces Nacionais são aprovadas nos termos do n.º 2 do artigo 49.º, designadamente:
 
-a) Para introduzir os dados e ligar as aplicações nos termos do artigo 8.º;
+a) Para introduzir os dados e [**►C1**](http://publications.europa.eu/resource/celex/32008R0767R%2802%29) proceder à ligação dos pedidos**◄** nos termos do artigo 8.º;
 
 b) Para ter acesso aos dados nos termos do artigo 15.º e dos artigos 17.º a 22.º;
 

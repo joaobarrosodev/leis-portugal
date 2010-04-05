@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Procedimentos para a introdução de dados aquando da apresentação de um pedido
 
-1. Aquando da recepção de um pedido, a autoridade responsável pelos vistos cria sem demora o processo de requerimento de visto, introduzindo no VIS os dados referidos no artigo 9.º, na medida em que estes dados sejam exigíveis aos requerentes.
+1. [**►M1**](http://publications.europa.eu/resource/celex/32009R0810) Se o pedido for admissível nos termos do artigo 19.º do Regulamento (CE) n.º 810/2009**◄**, a autoridade responsável pelos vistos cria sem demora o processo de requerimento de visto, introduzindo no VIS os dados referidos no artigo 9.º, na medida em que estes dados sejam exigíveis aos requerentes.
 
 2. Ao criar o processo de requerimento de visto, a autoridade responsável pelos vistos verifica no VIS, de acordo com o artigo 15.º, se outro Estado-Membro já registou um pedido anterior do requerente em questão.
 
