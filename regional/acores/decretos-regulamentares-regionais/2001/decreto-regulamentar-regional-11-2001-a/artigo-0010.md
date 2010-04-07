@@ -1,11 +1,13 @@
 ###### Artigo 10.º — Situações especiais
 
-1 - Pela dimensão demográfica dos concelhos de Angra do Heroísmo e Ponta Delgada, o secretário regional da tutela poderá nomear mais de um delegado de saúde concelhio para cada um deles.
+1 - Sempre que a dimensão demográfica o justifique, poderá o membro do Governo Regional com competência em matéria de saúde nomear mais de um delegado de saúde no mesmo concelho, bem como agrupar concelhos sob a mesma autoridade de saúde.
 
-2 - Quando a evolução demográfica de outros concelhos o justifique, o secretário regional da tutela poderá, igualmente, nomear para os mesmos mais de um delegado de saúde.
+2 - (Revogado.)
 
-3 - No caso previsto nos números anteriores, caberá ao delegado de saúde de ilha a definição do âmbito de actuação de cada um dos delegados de saúde.
+3 - No caso previsto no número anterior, a definição do âmbito de actuação de cada um dos delegados de saúde cabe à autoridade de saúde regional, através de despacho.
 
-4 - Havendo falta de entendimento na definição do respectivo âmbito de actuação, caberá à autoridade de saúde regional, através de despacho, dirimir o conflito.
+4 - Os concelhos de Santa Cruz e das Lajes, na ilha das Flores, são agrupados sob o mesmo delegado de saúde concelhio.
 
-5 - Os concelhos de Santa Cruz e das Lages, na ilha das Flores, são agrupados sob o mesmo delegado de saúde concelhio.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2010/A - Diário da República n.º 66/2010, Série I de 2010-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2010-612248), em vigor a partir de 2010-04-07

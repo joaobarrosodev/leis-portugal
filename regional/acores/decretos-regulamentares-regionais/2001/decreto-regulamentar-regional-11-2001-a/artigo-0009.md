@@ -1,9 +1,13 @@
-###### Artigo 9.º — Provimento
+###### Artigo 9.º — Provimento do delegado de saúde concelhio
 
-1 - Os delegados de saúde de ilha e concelhios são nomeados por despacho do secretário regional da tutela, sob proposta do director regional de Saúde, pelo período de três anos, renovável, de entre médicos da carreira de saúde pública ou, se tal não for possível, de entre médicos de outras carreiras.
+1 - Os delegados de saúde concelhios são nomeados, em regime de comissão de serviço, por despacho do membro do Governo Regional com competência em matéria de saúde, sob proposta do director regional da Saúde, de entre médicos da carreira médica de saúde pública ou de entre médicos de outras carreiras, em função do seu perfil, currículo ou experiência adequada.
 
-2 - O delegado de saúde de ilha é nomeado de entre os delegados de saúde concelhios da respectiva ilha.
+2 - A nomeação referida no número anterior efectua-se pelo período de três anos, renovável por iguais períodos.
 
-3 - O delegado de saúde concelhio nomeado para delegado de saúde de ilha será substituído nos termos do artigo 12.º
+3 - É aplicável à comissão de serviço o regime constante da Lei n.º 12-A/2008, de 27 de Fevereiro, adaptada à Região Autónoma dos Açores através do Decreto Legislativo Regional n.º 26/2008/A, de 24 de Julho, com as especialidades previstas nos números seguintes.
 
-4 - O provimento nos cargos de delegado de saúde de ilha e concelhio obedecerá às normas previstas nos artigos 18.º e 20.º da Lei n.º 49/99, de 22 de Junho.
+4 - Compete ao director regional da Saúde propor a eventual renovação da comissão de serviço referida no n.º 1 do presente artigo, até 90 dias antes do seu termo.
+
+5 - Em caso de vacatura do cargo por não renovação da comissão de serviço, as funções são asseguradas em regime de gestão corrente, até ao máximo de 90 dias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2010/A - Diário da República n.º 66/2010, Série I de 2010-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2010-612248), em vigor a partir de 2010-04-07

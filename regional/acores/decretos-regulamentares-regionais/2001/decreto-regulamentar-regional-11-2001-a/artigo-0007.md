@@ -2,24 +2,28 @@
 
 Aos delegados de saúde concelhios compete, nomeadamente:
 
-a) Elaborar o relatório anual sobre o estado sanitário do concelho e actividades desenvolvidas, que enviarão até 15 de Fevereiro à autoridade de saúde de ilha, conjuntamente com a programação para o ano em curso;
+a) Elaborar o relatório anual de análise epidemiológica sobre o estado sanitário do concelho e actividades desenvolvidas, a enviar até 15 de Fevereiro, ao coordenador regional de Saúde Pública, para posterior apresentação à autoridade de saúde regional;
 
-b) Fazer cumprir as normas que tenham por objecto a defesa da saúde pública;
+b) Propor, até 30 de Outubro de cada ano, à autoridade de saúde regional o plano de actividades a ser desenvolvido no concelho, para o ano seguinte;
 
-c) Levantar autos relativos às infracções, instruir os respectivos processos e aplicar coimas de acordo com a lei, solicitando, quando necessário, o concurso das autoridades administrativas e policiais para o bom desempenho das suas funções;
+c) Fazer cumprir nos termos da legislação aplicável a cada caso concreto, as normas que tenham por objecto a defesa da saúde pública, requerendo, quando necessário, o apoio das autoridades administrativas e policiais;
 
-d) Determinar a suspensão do trabalho e o encerramento dos respectivos locais, no todo ou em parte, quando houver grave risco para a saúde pública;
+d) Levantar autos relativos às infracções, instruir os respectivos processos e aplicar coimas de acordo com a lei, solicitando, quando necessário, o concurso das autoridades administrativas e policiais para o bom desempenho das suas funções;
 
-e) Participar em acções de informação, esclarecimento e prevenção;
+e) Determinar a suspensão do trabalho e o encerramento dos respectivos locais, no todo ou em parte, quando houver risco para a saúde pública nos termos da legislação em vigor;
 
-f) Efectuar as inspecções médicas determinadas por lei ou regulamento e passar os respectivos atestados;
+f) Participar em acções de informação, esclarecimento e prevenção;
 
-g) Verificar os óbitos ocorridos no concelho, de acordo com as disposições legais, emitir atestados médico-sanitários referentes às trasladações e fiscalizar a observância das leis e regulamentos sobre inumações e exumações;
+g) Efectuar as inspecções médicas determinadas por lei ou regulamento e passar os respectivos atestados;
 
-h) Fazer cumprir as normas sobre doenças transmissíveis, incluindo a evicção dos locais de trabalho e dos estabelecimentos escolares, mantendo actualizado o registo das doenças de notificação obrigatória, e coordenar as acções em caso de epidemia;
+h) Verificar os óbitos ocorridos no concelho, de acordo com as disposições legais, emitir atestados médico-sanitários referentes às trasladações e fiscalizar a observância das leis e regulamentos sobre inumações e exumações;
 
-i) Dar parecer sobre o pedido de licenciamento e fiscalizar as instituições e serviços privados prestadores de cuidados de saúde, sem prejuízo das competências legalmente atribuídas a outras entidades;
+i) Fazer cumprir as normas sobre doenças transmissíveis, incluindo a evicção dos locais de trabalho e dos estabelecimentos escolares, mantendo actualizado o registo das doenças de notificação obrigatória, e coordenar as acções em caso de epidemia;
 
-j) Exercer a vigilância sanitária da qualidade da água para consumo humano, das zonas balneares e das águas para utilização recreativa;
+j) Dar parecer sobre o pedido de licenciamento e fiscalizar as instituições e serviços privados prestadores de cuidados de saúde, sem prejuízo das competências legalmente atribuídas a outras entidades;
 
-k) Exercer os demais poderes que lhes sejam atribuídos por lei, regulamento ou lhes hajam sido delegados ou subdelegados.
+k) Exercer a vigilância sanitária da qualidade da água para consumo humano, das zonas balneares e das águas para utilização recreativa;
+
+l) Exercer os demais poderes que lhes sejam atribuídos por lei, regulamento ou lhes hajam sido delegados ou subdelegados.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2010/A - Diário da República n.º 66/2010, Série I de 2010-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2010-612248), em vigor a partir de 2010-04-07
