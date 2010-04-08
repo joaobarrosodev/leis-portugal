@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Procedimento de comité
 
-1. A Comissão será assistida pelo comité instituído no artigo 11.º do Regulamento (CEE) n.º 2408/92, de 23 de Julho de 2003, relativo ao acesso das transportadoras aéreas comunitárias às rotas aéreas intracomunitárias ([^7^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0007)).
+1. A Comissão será assistida pelo comité instituído no artigo 11.º do Regulamento (CEE) n.º 2408/92, de 23 de Julho de 2003, relativo ao acesso das transportadoras aéreas comunitárias às rotas aéreas intracomunitárias ([^7^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0007)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º
 

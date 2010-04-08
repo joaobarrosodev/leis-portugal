@@ -6,13 +6,13 @@ O PARLAMENTO EUROPEU E O CONSELHO DA UNIÃO EUROPEIA,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia, nomeadamente o n.º 2 do artigo 80.º,
 
-Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0001)),
+Tendo em conta a proposta da Comissão ([^1^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0001)),
 
-Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0002)),
+Tendo em conta o parecer do Comité Económico e Social Europeu ([^2^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0002)),
 
 Após consulta ao Comité das Regiões,
 
-Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0003)),
+Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0003)),
 
 (1) No quadro da política comum de transportes, e a fim de promover a protecção dos consumidores, é importante garantir um nível mínimo de seguro adequado para cobrir a responsabilidade das transportadoras aéreas em relação a passageiros, bagagens, carga e terceiros.
 
@@ -22,11 +22,11 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (4) Na sua comunicação de 10 de Outubro de 2001 relativa às consequências para o sector do transporte aéreo dos atentados terroristas nos Estados Unidos, a Comissão anunciou a sua intenção de analisar os montantes e as condições de seguro exigidos para a concessão de licenças de exploração por parte dos Estados-Membros, com o objectivo de assegurar uma abordagem harmonizada. A Comissão declarou igualmente, na sua comunicação de 2 de Julho de 2002, sobre os seguros no sector do transporte aéreo, na sequência dos atentados terroristas de 11 de Setembro de 2001 nos Estados Unidos, que iria continuar a acompanhar a evolução no mercado dos seguros da aviação no que se refere à revisão dos montantes e das condições do seguro exigidos para a concessão de licenças de exploração por parte dos Estados-Membros.
 
-(5) Pela sua Decisão 2001/539/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0004)), a Comunidade assinou a Convenção de Montreal para a unificação de certas regras relativas ao transporte aéreo internacional, aprovada em 28 de Maio de 1999, em Montreal, («Convenção de Montreal»), que estabeleceu novas regras relativas à responsabilidade em caso de acidente no transporte aéreo internacional de pessoas, bagagens e carga. Espera-se que tais regras substituam as estabelecidas na Convenção de Varsóvia de 1929 e subsequentes alterações.
+(5) Pela sua Decisão 2001/539/CE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0004)), a Comunidade assinou a Convenção de Montreal para a unificação de certas regras relativas ao transporte aéreo internacional, aprovada em 28 de Maio de 1999, em Montreal, («Convenção de Montreal»), que estabeleceu novas regras relativas à responsabilidade em caso de acidente no transporte aéreo internacional de pessoas, bagagens e carga. Espera-se que tais regras substituam as estabelecidas na Convenção de Varsóvia de 1929 e subsequentes alterações.
 
 (6) O artigo 50.º da Convenção de Montreal impõe às partes a obrigação de garantir que as transportadoras aéreas disponham de um seguro adequado para cobrir as responsabilidades decorrentes dessa convenção. A Convenção de Varsóvia de 1929 e suas subsequentes alterações continuarão em vigor a par da Convenção de Montreal por um prazo indeterminado; ambas as convenções prevêem a possibilidade de responsabilidade ilimitada.
 
-(7) O artigo 7.º do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^5^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0005)) impõe a estas a subscrição de um seguro que cubra a responsabilidade em caso de acidente, em especial relativamente a passageiros, bagagens, carga, correio e terceiros sem, no entanto, especificar montantes mínimos nem condições de seguro.
+(7) O artigo 7.º do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^5^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0005)) impõe a estas a subscrição de um seguro que cubra a responsabilidade em caso de acidente, em especial relativamente a passageiros, bagagens, carga, correio e terceiros sem, no entanto, especificar montantes mínimos nem condições de seguro.
 
 (8) Convém ter em conta que a Conferência Europeia da Aviação Civil adoptou, em 13 de Dezembro de 2000, a resolução CEAC/25-1 sobre os níveis mínimos da cobertura do seguro de responsabilidade civil relativamente a passageiros e a terceiros, que foi alterada em 27 de Novembro de 2002.
 
@@ -54,7 +54,7 @@ Deliberando nos termos do artigo 251.º do Tratado ([^3^](http://publications.eu
 
 (20) Os procedimentos de controlo da aplicação dos requisitos mínimos de seguro devem ser transparentes e nãodiscriminatórios, não devendo impedir, de forma alguma, a livre circulação de mercadorias, pessoas, serviços e capitais.
 
-(21) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras do exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/55a552e2-62fe-4609-bff9-d4ab440ee7b8.0018.03/DOC_1#E0006)).
+(21) As medidas necessárias à execução do presente regulamento serão aprovadas nos termos da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras do exercício das competências de execução atribuídas à Comissão ([^6^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#E0006)).
 
 (22) Os Estados-Membros devem dispor da faculdade de introduzir novas regras para estabelecer uma cobertura adequada da responsabilidade específica da aviação relativamente a pontos não abrangidos pelo presente regulamento, sempre que essas regras se afigurem necessárias.
 
