@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1991-04-23 | Directiva 91/226/CEE do Conselho, de 27 de Março de 1991 |
+| 2010-04-09 | leis-portugal (ato por identificar) |
