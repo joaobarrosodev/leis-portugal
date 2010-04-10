@@ -18,6 +18,8 @@ b) Decorridos dois anos sobre o início da continuação do cumprimento da pena 
 
 7 - O despacho de revogação da liberdade condicional ou de revogação da liberdade para prova é notificado ao recluso e são remetidas cópias ao director do estabelecimento e aos serviços de reinserção social.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01

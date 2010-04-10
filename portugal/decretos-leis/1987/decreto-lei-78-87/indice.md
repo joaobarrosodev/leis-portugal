@@ -1208,6 +1208,8 @@
 
 ### Capítulo II — Da liberdade condicional
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10
+
 [Artigo 484.º — Início do processo da liberdade condicional](codigo-de-processo-penal/artigo-0484.md)
 
 [Artigo 485.º — Decisão](codigo-de-processo-penal/artigo-0485.md)
@@ -1231,6 +1233,8 @@
 [Artigo 490.º — Substituição da multa por dias de trabalho](codigo-de-processo-penal/artigo-0490.md)
 
 [Artigo 491.º — Não pagamento da multa](codigo-de-processo-penal/artigo-0491.md)
+
+[Artigo 491.º-A — Pagamento da multa a outras entidades](codigo-de-processo-penal/artigo-0491-a.md)
 
 ### Capítulo II — Da execução da pena suspensa
 
@@ -1276,13 +1280,15 @@
 
 [Artigo 503.º — Processo individual](codigo-de-processo-penal/artigo-0503.md)
 
-[Artigo 504.º — Revisão, prorrogação e reexame do internamento](codigo-de-processo-penal/artigo-0504.md)
+[Artigo 504.º — Reexame do internamento](codigo-de-processo-penal/artigo-0504.md)
 
 [Artigo 505.º — Revogação da liberdade para prova](codigo-de-processo-penal/artigo-0505.md)
 
 [Artigo 506.º — (Disposições aplicáveis)](codigo-de-processo-penal/artigo-0506.md)
 
 ### Capítulo II — Da execução de pena e da medida de segurança privativa de liberdade
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
@@ -1295,6 +1301,8 @@
 [Artigo 508.º — Medidas de segurança não privativas da liberdade](codigo-de-processo-penal/artigo-0508.md)
 
 ## Título V — Da execução da pena relativamente indeterminada
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 115/2009 - Diário da República n.º 197/2009, Série I de 2009-10-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2009-491690), em vigor a partir de 2010-04-10
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 317/95 - Diário da República n.º 275/1995, Série I-A de 1995-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/317-1995-626590), em vigor a partir de 1995-12-03
 
