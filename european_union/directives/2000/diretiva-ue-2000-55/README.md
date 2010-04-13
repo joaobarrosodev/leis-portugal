@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-11-01 | Directiva 2000/55/CE do Parlamento Europeu e do Conselho, de 18 de Setembro de 2000 |
+| 2010-04-13 | leis-portugal (ato por identificar) |
