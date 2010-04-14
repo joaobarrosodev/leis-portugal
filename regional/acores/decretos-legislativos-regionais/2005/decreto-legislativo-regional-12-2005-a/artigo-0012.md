@@ -10,4 +10,6 @@ a) Promover a elaboração do primeiro regulamento interno a aprovar até ao ter
 
 b) Assegurar o processo eleitoral e a instalação dos órgãos previstos no presente diploma;
 
-c) Nomear, nos termos da lei, o chefe dos serviços de administração escolar, quando não exista, de entre os funcionários administrativos a exercer funções na unidade orgânica.
+c) Nomear, nos termos da lei, o coordenador técnico, quando não exista, de entre os assistentes técnicos a exercer funções na unidade orgânica.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

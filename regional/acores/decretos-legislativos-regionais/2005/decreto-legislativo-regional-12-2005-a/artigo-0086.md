@@ -19,3 +19,5 @@ g) Propor ao conselho pedagógico o desenvolvimento de experiências de inovaç�
 2 - O presidente da comissão pedagógica para o ensino artístico integra o conselho pedagógico da unidade orgânica.
 
 3 - Ao presidente da comissão pedagógica para o ensino artístico compete exercer as funções que pelo regulamento interno ou pelo conselho pedagógico lhe sejam cometidas.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

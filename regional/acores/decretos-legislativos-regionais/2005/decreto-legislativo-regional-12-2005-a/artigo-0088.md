@@ -1,12 +1,14 @@
 ###### Artigo 88.º — Articulação curricular
 
-1 - Na educação pré-escolar e nos ensinos básico e secundário, a articulação curricular é assegurada por departamentos curriculares, nos quais se encontram representados os agrupamentos de disciplinas e áreas disciplinares, de acordo com os cursos leccionados, o número de docentes por nível, ciclo ou disciplina e as dinâmicas a desenvolver pela unidade orgânica.
+1 - A articulação e gestão curricular devem promover a cooperação entre os docentes da unidade orgânica, procurando adequar o currículo às necessidades específicas dos alunos.
 
-2 - Os departamentos curriculares são coordenados por docentes profissionalizados, eleitos de entre aqueles que os integram.
+2 - Na educação pré-escolar e nos ensinos básico e secundário, a articulação curricular é assegurada por departamentos curriculares, nos quais se encontram representados os agrupamentos de disciplinas e áreas disciplinares, de acordo com os cursos leccionados, o número de docentes por nível, ciclo ou disciplina e as dinâmicas a desenvolver pela unidade orgânica.
 
-3 - O regulamento interno determina o número e composição dos departamentos curriculares, não podendo, contudo, estabelecer um número superior a oito.
+3 - Os departamentos curriculares são coordenados por docentes profissionalizados, preferencialmente do quadro de nomeação definitiva da unidade orgânica, e que exerçam funções na mesma, eleitos de entre aqueles que os integram, sendo os respectivos mandatos de três anos.
 
-4 - Sem prejuízo de outras competências a fixar no regulamento interno, cabe ao departamento curricular:
+4 - O regulamento interno determina o número e composição dos departamentos curriculares, não podendo, contudo, estabelecer um número superior a oito.
+
+5 - Sem prejuízo de outras competências a fixar no regulamento interno, cabe ao departamento curricular:
 
 a) Executar as tarefas de articulação curricular, nomeadamente promovendo a cooperação entre os docentes que integram o departamento e deste com os restantes departamentos da unidade orgânica;
 
@@ -29,3 +31,5 @@ i) Identificar as necessidades de formação dos docentes e promover as acções
 j) Organizar conferências, debates, actividades de enriquecimento curricular e outras actividades curriculares, no âmbito das disciplinas e áreas curriculares do departamento;
 
 l) Acompanhar o funcionamento de clubes e o desenvolvimento de outras actividades de enriquecimento curricular, nas áreas disciplinares do departamento e afins.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

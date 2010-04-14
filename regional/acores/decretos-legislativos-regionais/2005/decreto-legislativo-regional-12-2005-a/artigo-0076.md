@@ -10,7 +10,7 @@ c) Grande dimensão - mais de 1500 alunos inscritos nos ensinos regular, especia
 
 2 - O presidente do conselho executivo goza de dispensa total da componente lectiva, sem prejuízo de, querendo, poder assumir a leccionação de qualquer disciplina ou área disciplinar para a qual detenha habilitação profissional.
 
-3 - Nas unidades orgânicas de média e grande dimensão os vice-presidentes do conselho executivo beneficiam igualmente de dispensa total da componente lectiva.
+3 - Nas unidades orgânicas de média e de grande dimensão os vice-presidentes do conselho executivo beneficiam igualmente de dispensa total da componente lectiva, sem prejuízo de, querendo, poderem assumir a leccionação de qualquer disciplina ou área disciplinar para a qual detenham habilitação profissional.
 
 4 - Nas unidades orgânicas de pequena dimensão em que seja ministrado conjuntamente o ensino secundário regular com outros níveis de ensino, um dos vice-presidentes, mediante autorização do director regional competente em matéria de administração escolar, poderá beneficiar igualmente de dispensa total da componente lectiva.
 
@@ -19,3 +19,5 @@ c) Grande dimensão - mais de 1500 alunos inscritos nos ensinos regular, especia
 6 - O exercício dos cargos de presidente ou vice-presidente do conselho executivo por educador de infância ou professor do 1.º ciclo do ensino básico é considerado para todos os efeitos como serviço docente em regime de monodocência.
 
 7 - Cada assessor beneficia de 50% de redução da componente lectiva.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

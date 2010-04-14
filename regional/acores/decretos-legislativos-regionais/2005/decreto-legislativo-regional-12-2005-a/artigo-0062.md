@@ -16,7 +16,7 @@ d) O coordenador do núcleo de educação especial;
 
 e) Os coordenadores de departamento curricular;
 
-f) O presidente da comissão pedagógica do ensino artístico prevista no artigo 85.º do presente regime jurídico;
+f) Um docente do ensino artístico, eleito pelos respectivos docentes, quando não houver um departamento específico;
 
 g) Quando a unidade orgânica inclua ensino secundário, pelo menos um representante dos estudantes, por eles eleito nos termos que forem fixados no regulamento interno, e um representante da associação de estudantes, designado pela respectiva direcção.
 
@@ -24,6 +24,8 @@ g) Quando a unidade orgânica inclua ensino secundário, pelo menos um represent
 
 5 - O regulamento interno poderá ainda determinar a inclusão no conselho pedagógico de outros membros, até ao máximo de dois elementos.
 
-6 - Nas reuniões em que sejam tratados assuntos que envolvam sigilo, no respeitante designadamente a provas de exame ou de avaliação global, apenas participam os membros docentes.
+6 - Nas reuniões em que sejam tratados assuntos que envolvam sigilo, designadamente a provas de exame, avaliação global dos alunos e avaliação do desempenho do pessoal docente, apenas participam os membros docentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 35/2006/A - Diário da República n.º 172/2006, Série I de 2006-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/35-2006-539978), em vigor a partir de 2006-09-07

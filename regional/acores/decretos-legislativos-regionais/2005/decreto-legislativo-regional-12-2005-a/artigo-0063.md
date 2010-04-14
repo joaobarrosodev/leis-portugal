@@ -2,7 +2,7 @@
 
 1 - Ao conselho pedagógico compete:
 
-a) Eleger o respectivo presidente de entre os seus membros docentes;
+a) Eleger o respectivo presidente de entre os seus membros docentes, cujo mandato terá a duração de três anos;
 
 b) Elaborar a proposta de projecto educativo e de projecto curricular;
 
@@ -41,3 +41,5 @@ s) Exercer as demais competências que lhe forem atribuídas pela lei e pelo reg
 2 - Quando o parecer previsto nas alíneas c), d) e e) do número anterior seja negativo, deve o conselho executivo rever o documento e voltar a submetê-lo a parecer do conselho pedagógico no prazo máximo de 30 dias.
 
 3 - Quando, após o procedimento previsto no número anterior, persistam objecções à aprovação, deve a proposta, acompanhada de parecer fundamentado do conselho pedagógico, ser submetida à assembleia.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

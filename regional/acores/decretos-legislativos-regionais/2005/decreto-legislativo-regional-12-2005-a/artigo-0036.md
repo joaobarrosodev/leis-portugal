@@ -2,7 +2,7 @@
 
 Em matéria de gestão do pessoal não docente, compete à unidade orgânica:
 
-a) Inventariar as necessidades quanto ao número e qualificação do pessoal técnico, técnico-profissional, administrativo, operário e auxiliar;
+a) Inventariar as necessidades quanto ao número e qualificação do pessoal técnico superior, assistente técnico e operacional;
 
 b) Definir critérios de distribuição de serviço ao pessoal não docente;
 
@@ -21,3 +21,5 @@ h) Proceder à avaliação do desempenho;
 i) Dar parecer sobre os pedidos de colocação do pessoal não docente em regime especial;
 
 j) Organizar mapas de férias e conceder licença para férias.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

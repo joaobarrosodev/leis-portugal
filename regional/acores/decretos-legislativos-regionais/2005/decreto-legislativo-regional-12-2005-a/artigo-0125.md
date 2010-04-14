@@ -6,9 +6,11 @@ a) O presidente do conselho executivo da unidade orgânica sede;
 
 b) O presidente do conselho pedagógico de cada uma das unidades orgânicas associadas;
 
-c) Até três personalidades com reconhecida competência em matéria de formação contínua na área da educação, cooptados pelos restantes membros;
+c) Pelo menos um representante dos estabelecimentos de educação particulares, cooperativos e solidários associados;
 
-d) O director do centro de formação.
+d) Até três personalidades com reconhecida competência em matéria de formação contínua na área da educação, cooptados pelos restantes membros;
+
+e) O director do centro de formação.
 
 2 - À comissão pedagógica compete:
 
@@ -31,3 +33,5 @@ g) Aprovar o seu regulamento interno de funcionamento e exercer as demais funç�
 4 - O mandato das personalidades a que se refere a alínea c) do n.º 1 do presente artigo é trienal e renovável.
 
 5 - A comissão pedagógica reúne, ordinariamente, uma vez por ano escolar e, extraordinariamente, sempre que convocada pelo seu presidente, por sua iniciativa, a requerimento de um terço dos seus membros ou a pedido da assembleia geral.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

@@ -26,7 +26,7 @@ i) Organizar e executar programas de pré-profissionalização e formação prof
 
 a) Os psicólogos que prestem serviço na escola;
 
-b) Os docentes especializados e não especializados, colocados nos lugares afectos ao núcleo de educação especial;
+b) Os docentes especializados colocados nos lugares afectos ao núcleo de educação especial;
 
 c) Outros docentes afectos pelo conselho executivo, total ou parcialmente, ao apoio dos alunos com necessidades educativas especiais;
 
@@ -39,3 +39,5 @@ d) Os técnicos e o restante pessoal não docente que lhe seja afecto pelo conse
 6 - Quando o coordenador de núcleo de educação especial não seja docente terá direito à gratificação mensal que, nos termos do número anterior, lhe corresponderia caso fosse docente.
 
 7 - O pessoal que integra o núcleo de educação especial participa nas reuniões do conselho de núcleo dos estabelecimentos onde presta serviço, devendo, sempre que solicitado pelo conselho executivo ou pelo presidente do conselho pedagógico, participar, sem direito a voto, nas reuniões do conselho pedagógico.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

@@ -10,6 +10,8 @@ c) Definir critérios para a elaboração de horários de professores e alunos e
 
 d) Organizar as cargas horárias semanais das diferentes disciplinas, incluindo as do currículo nacional e regional, segundo agrupamentos flexíveis de tempos lectivos semanais;
 
-e) Gerir globalmente o crédito de horário lectivo semanal atribuído ao corpo docente para o exercício de cargos ou de actividades educativas;
+e) (Revogada.)
 
 f) Estabelecer e organizar os tempos escolares destinados a actividades de complemento curricular, de compensação pedagógica e de outras actividades educativas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

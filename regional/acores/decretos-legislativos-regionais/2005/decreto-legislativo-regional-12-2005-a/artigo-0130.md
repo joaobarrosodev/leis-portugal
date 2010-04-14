@@ -4,13 +4,13 @@
 
 a) O membro do Governo Regional competente em matéria de educação, que preside;
 
-b) Os directores regionais competentes em matéria de educação, desporto e formação profissional;
+b) Os directores regionais competentes em matéria de educação, formação, emprego e desporto;
 
 c) O inspector regional de Educação;
 
 d) O representante da Região no Conselho Nacional de Educação;
 
-e) Os directores de serviços das direcções regionais competentes em matéria de educação, desporto e de formação profissional com relação directa com o sistema educativo regional;
+e) Os directores de serviços da direcção regional competente em matéria de educação;
 
 f) Os presidentes do conselho executivo de todas as unidades orgânicas do sistema educativo público, incluindo as escolas profissionais públicas;
 
@@ -27,3 +27,5 @@ l) Um representante de cada uma das associações sindicais do pessoal docente e
 m) O presidente da Federação das Associações de Estudantes dos Açores.
 
 2 - Podem ainda participar no Conselho, sem direito a voto, os técnicos e pessoal não docente que o presidente considere necessário em função das matérias a debater e o coordenador da pastoral escolar de qualquer confissão religiosa da qual exista em funcionamento a disciplina de Educação Moral e Religiosa nas escolas públicas.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

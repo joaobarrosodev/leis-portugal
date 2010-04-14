@@ -10,8 +10,10 @@ c) Exercer o poder hierárquico, designadamente em matéria disciplinar, em rela
 
 d) Exercer o poder disciplinar em relação aos alunos;
 
-e) Proceder à avaliação do pessoal docente e não docente.
+e) Proceder à avaliação do desempenho do pessoal docente e não docente.
 
 2 - O presidente do conselho executivo é substituído nas suas faltas e impedimentos pelo vice-presidente que estiver indicado no respectivo regimento e, na ausência deste, pelo vice-presidente por si indicado.
 
 3 - O presidente do conselho executivo pode delegar competências nos vice-presidentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

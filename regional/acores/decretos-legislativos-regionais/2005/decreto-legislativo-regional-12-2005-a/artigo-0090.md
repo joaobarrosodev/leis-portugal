@@ -48,12 +48,14 @@ g) Contactar com os pais e encarregados de educação, mantendo-os constantement
 
 h) Proceder ao controlo periódico da assiduidade dos alunos e comunicar os seus resultados aos pais e encarregados de educação;
 
-i) Coordenar com o conselho executivo o desenvolvimento e a ocupação da actividade lectiva dos alunos, promovendo a substituição dos docentes nas suas faltas e impedimentos e a execução do programa de apoio educativo à turma;
+i) Coordenar com o conselho executivo o desenvolvimento e a ocupação da actividade lectiva dos alunos, a substituição dos docentes nas suas faltas e impedimentos e a execução do programa de apoio educativo à turma;
 
 j) Executar todas as outras actividades que por lei, regulamento ou pelo regulamento interno da escola lhe sejam cometidas.
 
-5 - O director de turma ou tutor designado nos termos do artigo seguinte dispõe de voto de qualidade nas decisões e deliberações do conselho de turma.
+5 - O director de turma designado nos termos do artigo seguinte dispõe de voto de qualidade nas decisões e deliberações do conselho de turma.
 
-6 - A leccionação da área curricular não disciplinar de formação cívica será sempre atribuída ao director de turma ou tutor, excepto quando ponderosas razões, ouvido o conselho pedagógico, obriguem a diferente distribuição de serviço.
+6 - A leccionação da área curricular não disciplinar de formação cívica é sempre atribuída ao director de turma, excepto quando ponderosas razões, ouvido o conselho pedagógico, obriguem a diferente distribuição de serviço.
 
 7 - Nas reuniões do conselho de turma previstas na alínea c) do artigo anterior, quando destinadas à avaliação sumativa dos alunos, apenas participam os membros docentes.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

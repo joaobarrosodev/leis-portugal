@@ -1,7 +1,9 @@
 ###### Artigo 9.º — Princípios gerais dos agrupamentos de escolas
 
-1 - A constituição de agrupamentos de escolas considera, entre outros, critérios relativos à existência de projectos pedagógicos comuns, à construção de percursos escolares integrados, à articulação curricular entre níveis e ciclos educativos, à proximidade geográfica, à expansão da educação pré-escolar e à reorganização da rede educativa.
+1 - A constituição de agrupamentos de escolas considera, entre outros, critérios relativos à existência de projectos pedagógicos comuns, à construção de percursos escolares integrados, à articulação curricular entre níveis e ciclos educativos, à proximidade geográfica e à reorganização da rede educativa dos ensinos básico e secundário e da educação pré-escolar.
 
 2 - Cada um dos estabelecimentos que integra o agrupamento de escolas mantém a sua identidade e denominação próprias, recebendo o agrupamento uma designação que o identifique, nos termos do presente regime jurídico.
 
 3 - No processo de constituição de um agrupamento de escolas deve garantir-se que nenhum estabelecimento fique em condições de isolamento que dificultem uma prática pedagógica de qualidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14

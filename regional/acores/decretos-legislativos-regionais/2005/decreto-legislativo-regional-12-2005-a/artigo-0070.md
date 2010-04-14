@@ -10,7 +10,7 @@ b) No ensino secundário, o direito à participação de um aluno por cada 25 al
 
 c) No ensino recorrente o direito à participação de pelo menos um aluno por cada 25 alunos inscritos, ou fracção.
 
-3 - Os candidatos a presidente do conselho executivo são obrigatoriamente docentes dos quadros de nomeação definitiva, em exercício de funções na unidade orgânica, com pelo menos cinco anos de serviço e qualificação para o exercício de funções de administração e gestão escolar, nos termos do número seguinte.
+3 - Os candidatos a presidente do conselho executivo são obrigatoriamente docentes do quadro de nomeação definitiva da unidade orgânica a que se candidatam, em exercício de funções na mesma, com pelo menos cinco anos de serviço e qualificação para o exercício de funções de administração e gestão escolar, nos termos do número seguinte.
 
 4 - Consideram-se qualificados para o exercício de funções de administração e gestão escolar os docentes que preencham uma das seguintes condições:
 
@@ -18,6 +18,8 @@ a) Sejam detentores de habilitação específica para o efeito, nos termos legal
 
 b) Possuam experiência correspondente a um mandato completo no exercício de cargos de administração e gestão escolar previstos no artigo 51.º do presente regime jurídico.
 
-5 - Os candidatos a vice-presidente devem ser docentes dos quadros de nomeação definitiva, em exercício de funções na unidade orgânica a cujo conselho executivo se candidatam, com pelo menos três anos de serviço.
+5 - Os candidatos a vice-presidente são obrigatoriamente docentes do quadro de nomeação definitiva da unidade orgânica a que se candidatam, em exercício de funções na mesma, com pelo menos três anos de serviço.
 
 6 - Quando numa unidade orgânica não existam pelo menos seis docentes que satisfaçam as condições estabelecidas nos n.os 3 e 5 do presente artigo, são elegíveis para os cargos de presidente ou vice-presidente os docentes profissionalizados em exercício de funções na unidade orgânica, qualquer que seja o quadro a que pertençam e tempo de serviço de que sejam detentores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 17/2010/A - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2010-613402), em vigor a partir de 2010-04-14
