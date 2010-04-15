@@ -29,3 +29,5 @@ i) À execução coerciva das demais decisões de autoridade, incluindo o recurs
 5 - A partir da entrada em vigor do presente diploma, todos os direitos e faculdades relativos ao licenciamento do uso privativo do domínio público aeroportuário e correspondentes taxas, conferidos à ANA, E. P., pelo Decreto-Lei n.º 102/90, de 21 de Março, e pelo Decreto Regulamentar n.º 38/91, de 29 de Julho, são transmitidos para a ANA, S. A.
 
 6 - Exceptuam-se do disposto no número anterior todos os direitos e faculdades relativos à taxa de controlo terminal prevista no artigo 5.º do Decreto Regulamentar n.º 38/91, de 29 de Julho, os quais, a partir da entrada em vigor do presente diploma, são transferidos para a NAV, E. P.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2010 - Diário da República n.º 72/2010, Série I de 2010-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2010-613468), em vigor a partir de 2010-04-15

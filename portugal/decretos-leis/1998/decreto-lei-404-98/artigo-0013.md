@@ -15,3 +15,5 @@ d) Cumprir e fazer observar as normas, recomendações e orientações aplicáve
 3 - A ANA, S. A., é a responsável única e exclusiva por quaisquer danos e prejuízos que cause a terceiros no exercício das actividades concedidas.
 
 4 - Até à celebração do contrato de concessão do serviço público aeroportuário, os Ministros das Finanças e do Equipamento, do Planeamento e da Administração do Território mantêm relativamente à ANA, S. A., os poderes tutelares que detinham sobre a ANA, E. P.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2010 - Diário da República n.º 72/2010, Série I de 2010-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2010-613468), em vigor a partir de 2010-04-15

@@ -11,3 +11,5 @@ b) A manutenção e desenvolvimento das infra-estruturas aeroportuárias dos aer
 c) O estudo, planeamento, construção, exploração e desenvolvimento de novas infra-estruturas civis aeroportuárias quando tais actividades lhe forem cometidas pelo Governo.
 
 3 - Até à celebração do respectivo contrato de concessão, a ANA, S. A., prestará o serviço público referido no n.º 1, nos mesmos termos em que aquele serviço público vinha a ser prestado pela ANA, E. P.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 33/2010 - Diário da República n.º 72/2010, Série I de 2010-04-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2010-613468), em vigor a partir de 2010-04-15
