@@ -48,7 +48,9 @@ viii) Direcção Regional de Agricultura e Pescas do Algarve;
 
 ix) Direcção-Geral de Veterinária;
 
-x) Inspecção-Geral de Agricultura e Pescas;
+x) (Revogada.)
+
+> Revogado pelo/a [Despacho n.º 7808/2010](https://diariodarepublica.pt/dr/detalhe/despacho/7808-2010-2336893), publicado em 2010-05-04, com efeitos a partir de 2010-04-16.
 
 xi) Companhia das Lezírias, S. A., em matérias de gestão corrente;
 
@@ -140,7 +142,9 @@ h) Autorizar a concessão de bolsas de investigação, mediante a celebração d
 
 i) Despachar requerimentos sobre reclamações e recursos apresentados pelo pessoal dos serviços e institutos do Ministério, nomeadamente em processos de concurso de pessoal;
 
-7 - As competências delegadas em cada um dos Secretários de Estado compreendem os poderes necessários para decidirem sobre os procedimentos instruídos nos serviços e organismos mencionados nos n.os 3 e 4, bem como as competências para a prática de actos decisórios ou de aprovação tutelar.
+7 - As competências delegadas em cada um dos Secretários de Estado compreendem os poderes necessários para decidirem sobre os procedimentos instruídos nos serviços e organismos mencionados, respectivamente, nos n.os 3 e 4, bem como as competências para a prática de actos decisórios ou de aprovação tutelar, incluindo as decisões relativas ao reconhecimento ou declaração de interesse público, de utilidade pública, de interesse geral ou similar, no âmbito das suas competências.
+
+> Alterado pelo/a [Despacho n.º 1950/2010](https://diariodarepublica.pt/dr/detalhe/despacho/1950-2010-2857486), publicado em 2010-01-28.
 
 8 - Os assuntos referentes à gestão de recursos humanos, financeiros e patrimoniais deverão ser remetidos à Secretaria-Geral para análise prévia, à excepção dos oriundos das entidades referidas neste despacho dotadas de personalidade jurídica, autonomia administrativa e financeira e património próprio.
 

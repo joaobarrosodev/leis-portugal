@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-01-05 | Despacho n.º 78/2010 |
+| 2010-04-16 | Despacho n.º 1950/2010 e mais 1 ato |
