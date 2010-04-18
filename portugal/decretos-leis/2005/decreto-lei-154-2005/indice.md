@@ -106,6 +106,8 @@
 
 ## Anexo II
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
@@ -126,6 +128,8 @@
 
 ## Anexo III
 
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 4/2009 - Diário da República n.º 2/2009, Série I de 2009-01-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/4-2009-396957), em vigor a partir de 2009-01-06
@@ -137,6 +141,8 @@
 [Parte B — Vegetais, produtos vegetais e outros objectos cuja introdução é proibida em determinadas zonas protegidas](anexo-iii/parte-b.md)
 
 ## Anexo IV
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2010 - Diário da República n.º 16/2010, Série I de 2010-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2010-616805), em vigor a partir de 2010-01-26
 

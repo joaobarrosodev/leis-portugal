@@ -12,9 +12,13 @@ d) Os operadores económicos referidos na Portaria n.º 553-B/2008, de 27 de Jun
 
 e) Os operadores económicos referidos na Portaria n.º 1339-A/2008, de 20 de Novembro, alterada pela Portaria n.º 230-B/2009, de 27 de Fevereiro, que estabelece os termos da aplicação das medidas aprovadas pela Norma Internacional para as Medidas Fitossanitárias n.º 15, da FAO, relativas a material de embalagem de madeira não processada, estabelece as exigências a que as empresas transformadoras se devem sujeitar, e as competências de fiscalização da actividade e do cumprimento das medidas de protecção fitossanitária.
 
+f) Os operadores económicos referidos na Portaria n.º 1339-A/2008, de 20 de Novembro, alterada pelas Portarias n.os 230-B/2009, de 27 de Fevereiro, e 1460/2009, de 31 de Dezembro, que estabelece os termos da aplicação das medidas aprovadas pela Norma Internacional para as Medidas Fitossanitárias n.º 15 da FAO, relativas a material de embalagem de madeira não processada, estabelece as exigências a que as empresas transformadoras se devem sujeitar, e as competências de fiscalização da actividade e do cumprimento das medidas de protecção fitossanitária.
+
 2 - O registo oficial compreende as e está condicionado às actividades específicas que os operadores económicos podem realizar no exercício da sua actividade, as quais são expressamente autorizadas, caso a caso, mediante comunicação escrita aos requerentes.
 
 3 - O registo oficial dos operadores económicos pode ser suspenso ou cancelado quando se verifique que aqueles agentes não cumprem as medidas de protecção fitossanitária em vigor ou exerçam actividades para as quais não detenham as autorizações oficiais específicas referidas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
