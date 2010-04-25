@@ -10,6 +10,8 @@ c) Nos grupos de acção costeira, para os projectos apresentados no âmbito do 
 
 2 - O pagamento dos apoios públicos é efectuado pelas entidades contratantes, após autorização de despesa emitida pelo gestor da autoridade de gestão, mediante transferência para a conta bancária do beneficiário, identificada no contrato.
 
-3 - Os regimes de apoio podem prever mecanismos de adiantamento do apoio, mediante a constituição de garantias a favor das entidades contratantes.
+3 - Sem prejuízo do disposto quanto às candidaturas a que se refere a alínea c) do n.º 2 do artigo 4.º e da autorização para a consulta por meios informáticos nos termos do Decreto-Lei n.º 114/2007, de 19 de Abril, o promotor deve comprovar a regularidade da sua situação contributiva e fiscal com a apresentação dos pedidos de pagamento, sob pena de resolução do contrato de atribuição do apoio.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 37/2010 - Diário da República n.º 76/2010, Série I de 2010-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2010-613243), em vigor a partir de 2010-04-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2009 - Diário da República n.º 103/2009, Série I de 2009-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2009-494218), em vigor a partir de 2009-05-29

@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Regras de transição](artigo-0017.md)
 
+[Artigo 17.º-A — Regras de transição no âmbito da Portaria n.º 165-B/2009, de 13 de Fevereiro](artigo-0017-a.md)
+
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
 [Assinatura](assinatura.md)
