@@ -30,7 +30,9 @@ Nas Artes e Expressões;
 
 Nas Ciências Experimentais;
 
-Na educação pré-escolar e no 1.º ciclo do ensino básico.
+Na educação pré-escolar e no 1.º ciclo do ensino básico;
+
+Na educação especial.
 
 Avaliação das aprendizagens com TIC.
 
@@ -65,3 +67,5 @@ Portefólios educativos digitais.
 Liderança e modernização tecnológica das escolas.
 
 Coordenação de projectos TIC.
+
+> Alterado pelo/a Anexo I do/a [Portaria n.º 224/2010 - Diário da República n.º 76/2010, Série I de 2010-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/224-2010-613247), em vigor a partir de 2010-04-25

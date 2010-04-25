@@ -36,4 +36,6 @@
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 4.º)](anexo-i/anexo.md)
