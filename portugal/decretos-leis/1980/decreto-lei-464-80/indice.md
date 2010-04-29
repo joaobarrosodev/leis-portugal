@@ -55,3 +55,5 @@
 [Artigo 23.º — (Entrada em vigor)](artigo-0023.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo I — Limites da acumulação da pensão social de invalidez com rendimentos](anexo-i/anexo.md)
