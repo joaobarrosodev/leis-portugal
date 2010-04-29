@@ -344,7 +344,7 @@
 
 [Artigo 127.º — Impressão de documentos por tipografias não autorizadas](anexo/artigo-0127.md)
 
-[Artigo 128.º — Falsidade informática](anexo/artigo-0128.md)
+[Artigo 128.º — Falsidade informática e software certificado](anexo/artigo-0128.md)
 
 [Artigo 129.º — Violação da obrigação de possuir e movimentar contas bancárias](anexo/artigo-0129.md)
 
