@@ -4,7 +4,7 @@
 
 2 - A taxa de justiça é paga integralmente e de uma só vez por cada parte ou sujeito processual, salvo disposição em contrário resultante da legislação relativa ao apoio judiciário.
 
-3 - Nas acções propostas por sociedades comerciais que tenham dado entrada em qualquer tribunal, no ano anterior, a 200 ou mais acções, procedimentos ou execuções, a taxa de justiça é fixada, para a sociedade, de acordo com a tabela i-C.
+3 - Quando o responsável passivo da taxa de justiça seja uma sociedade comercial que tenha dado entrada em qualquer tribunal, no ano anterior, a 200 ou mais acções, procedimentos ou execuções, a taxa de justiça é fixada, para a sociedade, de acordo com a tabela i-C, salvo os casos expressamente referidos na tabela ii, em que a taxa de justiça é fixada de acordo com a tabela ii-B.
 
 4 - O volume de pendências referido no número anterior é correspondente ao número de acções, procedimentos ou execuções entradas até 31 de Dezembro do ano anterior.
 
@@ -17,5 +17,7 @@ a) As partes coligadas;
 b) O interveniente que faça seus os articulados da parte a que se associe;
 
 c) Os assistentes em processo civil, administrativo e tributário.
+
+> Alterado pelo/a Artigo 163.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 22/2008 - Diário da República n.º 81/2008, Série I de 2008-04-24](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2008-249558), em vigor a partir de 2009-04-20
