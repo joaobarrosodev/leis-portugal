@@ -6,6 +6,8 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
+[Artigo 1.º-A — Recenseamento Nacional dos Bombeiros Portugueses](artigo-0001-a.md)
+
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Dos bombeiros
@@ -129,3 +131,5 @@
 [Artigo 50.º — Norma revogatória](artigo-0050.md)
 
 [Artigo 51.º — Entrada em vigor](artigo-0051.md)
+
+[Assinatura](assinatura.md)

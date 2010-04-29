@@ -15,3 +15,5 @@ Foram, ainda, cumpridos os procedimentos de negociação e participação dos tr
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 48/2009 - Diário da República n.º 149/2009, Série I de 2009-08-04](https://diariodarepublica.pt/dr/detalhe/lei/48-2009-493012), em vigor a partir de 2010-04-29
