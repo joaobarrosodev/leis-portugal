@@ -38,6 +38,8 @@
 
 ### Capítulo III — Intervenção pública na recuperação e saneamento
 
+[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
+
 ### Capítulo IV — Disposições finais
 
 [Artigo 17.º — Financiamento](artigo-0017.md)
@@ -60,4 +62,4 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
-[Artigo 16.º — Âmbito da intervenção](artigo-0016.md)
+[Assinatura](assinatura.md)
