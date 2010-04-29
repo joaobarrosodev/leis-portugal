@@ -20,4 +20,8 @@ h) Outras receitas legalmente previstas.
 
 2 - As receitas referidas na alínea a) do número anterior correspondem ao produto da taxa contributiva global ou de outra, quando aplicável, pela base de incidência, destinada a compensar a ocorrência das eventualidades integradas no sistema previdencial e, bem assim, as despesas com as políticas activas de emprego e formação profissional, nos termos legalmente previstos.
 
-3 - Sem prejuízo do disposto no n.º 1, pode haver lugar a transferências do Orçamento do Estado e, bem assim, a transferências do Fundo de Estabilização Financeira da Segurança Social quando a situação financeira do sistema previdencial o justifique.
+3 - Os encargos correspondentes ao diferencial entre a actualização das pensões regulamentares de invalidez e de velhice do regime geral de segurança social e demais pensões, subsídios e complementos, nos termos do artigo 4.º do Decreto-Lei n.º 323/2009, de 24 de Dezembro, e a actualização que resultaria da aplicação da Lei n.º 53-B/2006, de 29 de Dezembro, são financiados por transferências do Orçamento do Estado.
+
+4 - Sem prejuízo do disposto no n.º 1, pode haver lugar a transferências do Orçamento do Estado e, bem assim, a transferências do Fundo de Estabilização Financeira da Segurança Social quando a situação financeira do sistema previdencial o justifique.
+
+> Alterado pelo/a Artigo 53.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
