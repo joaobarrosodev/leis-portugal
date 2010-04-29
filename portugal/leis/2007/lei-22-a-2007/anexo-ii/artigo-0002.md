@@ -18,4 +18,8 @@ g) Categoria G: Aeronaves de uso particular.
 
 2 - Presumem-se afectos ao transporte particular de mercadorias ou ao transporte por conta própria os veículos relativamente aos quais se não comprove a afectação ao transporte público de mercadorias ou ao transporte por conta de outrem.
 
+3 - Nos casos de veículos das categorias F e G, entende-se por uso particular o uso de uma embarcação ou de uma aeronave pelo seu proprietário ou por uma pessoa singular ou colectiva que a utilize, mediante aluguer ou a outro título, para fins não comerciais, designadamente para fins que não sejam o transporte de pessoas, de mercadorias ou a prestação de serviços, a título oneroso ou no interesse das autoridades públicas.
+
+> Alterado pelo/a Artigo 107.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
+
 > Alterado pelo/a Artigo 68.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

@@ -2,7 +2,7 @@
 
 1 - Estão isentos de imposto os seguintes veículos:
 
-a) Veículos da administração central, regional, local e das forças militares e militarizadas, bem como os veículos propriedade de corporações de bombeiros que se destinem ao combate ao fogo;
+a) Veículos da administração central, regional, local e das forças militares e de segurança, bem como os veículos adquiridos pelas associações humanitárias de bombeiros ou câmaras municipais para o cumprimento das missões de protecção, socorro, assistência, apoio e combate a incêndios, atribuídas aos seus corpos de bombeiros;
 
 b) Automóveis e motociclos da propriedade de Estados estrangeiros, de missões diplomáticas e consulares, de organizações internacionais e de agências europeias especializadas, bem como dos respectivos funcionários, quando o seu reconhecimento seja obrigatório em virtude de instrumento de direito internacional;
 
@@ -31,5 +31,7 @@ b) Pessoas colectivas de utilidade pública e instituições particulares de sol
 a) Os veículos da categoria D, quando autorizados ou licenciados para o transporte de grandes objectos;
 
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
+
+> Alterado pelo/a Artigo 107.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 68.º do/a [Lei n.º 67-A/2007 - Diário da República n.º 251/2007, 1º Suplemento, Série I de 2007-12-31](https://diariodarepublica.pt/dr/detalhe/lei/67-a-2007-529450), em vigor a partir de 2008-01-01

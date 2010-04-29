@@ -4,6 +4,10 @@ As taxas de imposto aplicáveis aos motociclos, triciclos e quadriciclos são as
 
 TABELA C
 
+Componente cilindrada
+
 (ver documento original)
+
+> Alterado pelo/a Artigo 104.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 89.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

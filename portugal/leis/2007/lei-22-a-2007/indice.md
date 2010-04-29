@@ -126,7 +126,7 @@
 
 [Artigo 38.º — Exposições e demonstrações](anexo-i/artigo-0038.md)
 
-[Artigo 39.º — Uso comercial](anexo-i/artigo-0039.md)
+[Artigo 39.º — Uso profissional](anexo-i/artigo-0039.md)
 
 [Artigo 40.º — Condições de circulação](anexo-i/artigo-0040.md)
 
