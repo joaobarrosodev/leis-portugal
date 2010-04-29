@@ -8,16 +8,20 @@ b) Aquando da aprovação em curso de formação específico ou da aquisição d
 
 2 - Para os efeitos do disposto na alínea d) do n.º 1 do artigo anterior, a negociação com os candidatos colocados em situação de mobilidade especial antecede a que tenha lugar com os restantes candidatos.
 
-3 - Sem prejuízo de contactos informais que possam e devam ter lugar, a negociação entre a entidade empregadora pública e cada um dos candidatos, pela ordem em que figurem na ordenação final, efectua-se por escrito.
+3 - Sem prejuízo de contactos informais que possam e devam ter lugar, a negociação entre a entidade empregadora pública e cada um dos candidatos, pela ordem em que figurem na ordenação final, efectua-se por escrito, devendo os trabalhadores com relação jurídica de emprego público informar previamente essa entidade da carreira, da categoria e da posição remuneratória que detém nessa data.
 
 4 - Em casos excepcionais, devidamente fundamentados, designadamente quando o número de candidatos seja de tal modo elevado que a negociação se torne impraticável, a entidade empregadora pública pode tomar a iniciativa de a consubstanciar numa proposta de adesão a um determinado posicionamento remuneratório enviada a todos os candidatos.
 
 5 - O eventual acordo obtido ou a proposta de adesão são objecto de fundamentação escrita pela entidade empregadora pública.
 
-6 - Em cada um dos universos de candidatos referidos na alínea d) do n.º 1 do artigo anterior, bem como relativamente à ordenação de todos os candidatos, a falta de acordo com determinado candidato determina a negociação com o que se lhe siga na ordenação, ao qual, em caso algum, pode ser proposto posicionamento remuneratório superior ao máximo que tenha sido proposto a, e não aceite por, qualquer dos candidatos que o antecedam naquela ordenação.
+6 - Sem prejuízo do disposto no n.º 10, em cada um dos universos de candidatos referidos na alínea d) do n.º 1 do artigo anterior, bem como relativamente à ordenação de todos os candidatos, a falta de acordo com determinado candidato determina a negociação com o que se lhe siga na ordenação, ao qual, em caso algum, pode ser proposto posicionamento remuneratório superior ao máximo que tenha sido proposto a, e não aceite por, qualquer dos candidatos que o antecedam naquela ordenação.
 
 7 - Após o seu encerramento, a documentação relativa aos processos negociais em causa é pública e de livre acesso.
 
 8 - Quando esteja em causa posto de trabalho relativamente ao qual a modalidade da relação jurídica de emprego público seja a nomeação, lei especial pode tornar-lhe aplicável o disposto nos números anteriores.
 
 9 - Não usando da faculdade prevista no número anterior, o posicionamento do trabalhador recrutado tem lugar na ou numa das posições remuneratórias da categoria que tenham sido publicitadas conjuntamente com os elementos referidos no n.º 3 do artigo 50.º
+
+10 - Quando esteja em causa o recrutamento de trabalhadores necessários à ocupação de postos de trabalho caracterizados por corresponderem à carreira geral de técnico superior, a entidade empregadora pública não pode propor a primeira posição remuneratória ao candidato que seja titular de licenciatura ou de grau académico superior a ela.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29

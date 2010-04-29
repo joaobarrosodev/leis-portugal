@@ -12,4 +12,8 @@
 
 6 - O decreto-lei referido no n.º 4 pode prever uma categoria de carreira geral por cuja integração os trabalhadores que devessem manter-se integrados nas carreiras ou titulares das categorias que subsistam podem optar nos termos que nele sejam fixados.
 
+7 - Os procedimentos concursais para as carreiras e ou categorias a que se reporta o presente artigo regem-se pelas disposições normativas aplicáveis em 31 de Dezembro de 2008 e pelo disposto na alínea d) do n.º 1 do artigo 54.º, bem como no n.º 11 do artigo 28.º da Portaria n.º 83-A/2009, de 22 de Janeiro, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
+
 > Alterado pelo/a Artigo 37.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

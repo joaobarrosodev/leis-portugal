@@ -12,4 +12,8 @@ c) Dentro de cada carreira e, ou, categoria, quando imprescindível, da área de
 
 3 - Os mapas de pessoal são aprovados, mantidos ou alterados pela entidade competente para a aprovação da proposta de orçamento e tornados públicos por afixação no órgão ou serviço e inserção em página electrónica, assim devendo permanecer.
 
-4 - A alteração dos mapas de pessoal que implique redução de postos de trabalho fundamenta-se em reorganização do órgão ou serviço nos termos legalmente previstos.
+4 - As alterações aos mapas de pessoal que impliquem um aumento de postos de trabalho carecem de autorização prévia fundamentada do membro do Governo de que dependa o órgão ou o serviço, desde que devidamente comprovado o seu cabimento orçamental, e do reconhecimento da sua sustentabilidade futura pelo membro do Governo responsável pela área das finanças, sem prejuízo do direito de ocupação de posto de trabalho no órgão ou serviço pelo trabalhador que, nos termos legais, a estes deva regressar.
+
+5 - A alteração dos mapas de pessoal que implique redução de postos de trabalho fundamenta-se em reorganização do órgão ou serviço nos termos legalmente previstos.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
