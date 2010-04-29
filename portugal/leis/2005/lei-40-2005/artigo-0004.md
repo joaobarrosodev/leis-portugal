@@ -12,6 +12,10 @@ b) Taxa incremental - 50 % do acréscimo das despesas realizadas naquele períod
 
 4 - Para efeitos do disposto nos números anteriores, quando no ano de início de usufruição do benefício ocorrer mudança do período de tributação, deve ser considerado o período anual que se inicie naquele ano.
 
+5 - A taxa incremental prevista na alínea b) do n.º 1 é acrescida em 20 pontos percentuais para as despesas relativas à contratação de doutorados pelas empresas para actividades de investigação e desenvolvimento passando o limite previsto na mesma alínea a ser de (euro) 1 800 000.
+
 > Nota: [Artigo 18.º, Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822) A redacção dada pela presente lei ao artigo 4.º aplica-se apenas às despesas realizadas no período de tributação que se inicia em 1 de Janeiro de 2009.
+
+> Alterado pelo/a Artigo 114.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-03-11, produz efeitos a partir de 2009-01-01
