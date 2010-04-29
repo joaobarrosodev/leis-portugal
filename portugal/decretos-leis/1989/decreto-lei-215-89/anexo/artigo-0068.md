@@ -14,6 +14,8 @@ d) Que a factura de aquisição contenha o número de identificação fiscal do 
 
 3 - A utilização da dedução prevista no n.º 1 impede, para efeitos fiscais, a afectação dos equipamentos aí referidos para uso profissional.
 
+> Revogado pelo/a Artigo 111.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
+
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-01-01
 
 > Alterado pelo/a Artigo 98.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
