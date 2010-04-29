@@ -3,3 +3,7 @@
 1 - Os termos e condições da afectação de veículos aos serviços e entidades utilizadores constam de contrato a celebrar entre estes e a ANCP, nos termos do disposto no artigo 6.º do Decreto-Lei n.º 37/2007, de 19 de Fevereiro.
 
 2 - A assunção de compromissos e encargos relativos à utilização de veículos pelos serviços e entidades referidos no n.º 1 do artigo 2.º está sujeita, para todos os efeitos, ao regime de realização de despesas públicas.
+
+3 - Às despesas com seguros de viaturas que integrem o parque de veículos do Estado e adquiridas ao abrigo de acordo quadro celebrado pela ANCP é aplicável o disposto no artigo 17.º do Decreto-Lei n.º 197/99, de 8 de Junho.
+
+> Alterado pelo/a Artigo 145.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
