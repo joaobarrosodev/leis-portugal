@@ -28,4 +28,10 @@ b) Aos actos de instituição de fundações, uma vez inscritas como pessoas col
 
 7 - As verbas a entregar às entidades referidas nos n.os 4 e 6 devem ser inscritas em rubrica própria no Orçamento do Estado.
 
+8 - A administração fiscal publica, na página das declarações electrónicas, até ao 1.º dia do prazo de entrega das declarações, previsto no artigo 60.º, todas as entidades que se encontram em condições de beneficiar das consignações fiscais previstas nos n.os 4 e 6.
+
+9 - Da nota demonstrativa da liquidação de IRS deve constar a identificação da entidade beneficiada, bem como o montante consignado nos termos dos n.os 4 e 6.
+
+> Alterado pelo/a Artigo 173.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2009 - Diário da República n.º 168/2009, Série I de 2009-08-31](https://diariodarepublica.pt/dr/detalhe/lei/91-2009-488488), em vigor a partir de 2009-09-01
