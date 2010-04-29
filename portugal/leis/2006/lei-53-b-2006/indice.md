@@ -22,6 +22,8 @@
 
 [Artigo 7.º — Fixação do valor das prestações](artigo-0007.md)
 
+[Artigo 7.º-A — Cláusula de salvaguarda](artigo-0007-a.md)
+
 ### Capítulo IV — Disposições complementar, transitórias e finais
 
 #### Secção I — Disposição complementar
@@ -41,5 +43,7 @@
 [Artigo 12.º — Reavaliação dos critérios de actualização das pensões](artigo-0012.md)
 
 [Artigo 13.º — Produção de efeitos](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Indexação ao IAS das pensões e de outras prestações sociais, a que se refere o artigo 7.º](anexo/anexo.md)
