@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Incentivo fiscal](artigo-0002.md)
+[Artigo 2.º — Conteúdo e condições do incentivo](artigo-0002.md)
 
 [Artigo 3.º — Controlo de documentação](artigo-0003.md)
 
