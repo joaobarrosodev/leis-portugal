@@ -14,7 +14,7 @@
 
 7 - Os sujeitos passivos podem deduzir ainda o imposto respeitante a créditos considerados incobráveis:
 
-a) Em processo de execução após o registo da suspensão de instância, a que se refere a alínea c) do n.º 2 do artigo 806.º do Código do Processo Civil;
+a) Em processo de execução, após o registo a que se refere a alínea c) do n.º 2 do artigo 806.º do Código do Processo Civil;
 
 b) Em processo de insolvência quando a mesma seja decretada.
 
@@ -24,7 +24,7 @@ a) O valor do crédito não seja superior a (euro) 750, IVA incluído, a mora do
 
 b) Os créditos sejam superiores a (euro) 750 e inferiores a (euro) 8000, IVA incluído, quando o devedor, sendo um particular ou um sujeito passivo que realize exclusivamente operações isentas que não conferem o direito à dedução, conste no registo informático de execuções como executado contra quem foi movido processo de execução anterior entretanto suspenso ou extinto por não terem sido encontrados bens penhoráveis;
 
-c) Os créditos sejam superiores a (euro) 750 e inferiores a (euro) 8000, IVA incluído, tenha havido aposição de fórmula executória em processo de injunção ou reconhecimento em acção de condenação e o devedor seja particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito a dedução;
+c) Nos termos de acordo obtido em procedimento extrajudicial de conciliação, em conformidade com o Decreto-Lei n.º 316/98, de 20 de Outubro, alterado pelo Decreto-Lei n.º 201/2004, de 18 de Agosto.
 
 d) Os créditos sejam inferiores a (euro) 6000, IVA incluído, deles sendo devedor sujeito passivo com direito à dedução e tenham sido reconhecidos em acção de condenação ou reclamados em processo de execução e o devedor tenha sido citado editalmente.
 
@@ -47,5 +47,7 @@ e) Os créditos sejam superiores a (euro) 750 e inferiores a (euro) 8000, IVA in
 16 - Os documentos, certificados e comunicações a que se referem os n.os 8 a 11 do presente artigo devem integrar o processo de documentação fiscal previsto nos artigos 121.º do Código do IRC e 129.º do Código do IRS.
 
 17 - O disposto no n.º 8 não é aplicável quando estejam em causa transmissões de bens ou prestações de serviços cujo adquirente ou destinatário constasse, no momento da realização da operação, da lista de acesso público de execuções extintas com pagamento parcial ou por não terem sido encontrados bens penhoráveis.
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 75.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

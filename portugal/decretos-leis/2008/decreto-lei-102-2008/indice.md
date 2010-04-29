@@ -248,7 +248,7 @@
 
 [Artigo 91.º — Liquidação do imposto](anexo-iv/artigo-0091.md)
 
-[Artigo 92.º — Notificação das liquidações adicionais](anexo-iv/artigo-0092.md)
+[Artigo 92.º — Notificação de liquidações adicionais e de juros compensatórios](anexo-iv/artigo-0092.md)
 
 [Artigo 93.º — Notificação da compensação](anexo-iv/artigo-0093.md)
 

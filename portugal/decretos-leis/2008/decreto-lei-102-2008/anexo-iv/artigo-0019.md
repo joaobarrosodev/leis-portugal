@@ -6,7 +6,7 @@ a) O imposto devido ou pago pela aquisição de bens e serviços a outros sujeit
 
 b) O imposto devido pela importação de bens;
 
-c) O imposto pago pelas aquisições de bens ou serviços abrangidas pelas alíneas e), h), i) e j) do n.º 1 do artigo 2.º;
+c) O imposto pago pelas aquisições de bens ou serviços abrangidas pelas alíneas e), h), i), j) e l) do n.º 1 do artigo 2.º;
 
 d) O imposto pago como destinatário de operações tributáveis efectuadas por sujeitos passivos estabelecidos no estrangeiro, quando estes não tenham no território nacional um representante legalmente acreditado e não tenham facturado o imposto;
 
@@ -25,5 +25,7 @@ b) No recibo de pagamento de IVA que faz parte das declarações de importação
 5 - No caso de facturas ou documentos equivalentes emitidos pelos próprios adquirentes dos bens ou serviços, o exercício do direito à dedução fica condicionado à verificação das condições previstas no n.º 11 do artigo 36.º
 
 6 - Para efeitos do exercício do direito à dedução, consideram-se passados em forma legal as facturas ou documentos equivalentes que contenham os elementos previstos no artigo 36.º
+
+> Alterado pelo/a Artigo 93.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 186/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2009-493507), em vigor a partir de 2010-01-01
