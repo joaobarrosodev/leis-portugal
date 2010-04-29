@@ -16,9 +16,15 @@
 
 8 - A presunção referida no número anterior poderá ser ilidida por informação do operador sobre o conteúdo e data da emissão.
 
-9 - O acto de notificação será nulo no caso de falta de indicação do autor do acto e, no caso de este o ter praticado no uso de delegação ou subdelegação de competências, da qualidade em que decidiu, do seu sentido e da sua data.
+9 - As notificações efectuadas por transmissão electrónica de dados consideram-se feitas no momento em que o destinatário aceda à caixa postal electrónica.
 
-10 - O presente artigo não prejudica a aplicação do disposto no n.º 6 do artigo 45.º da Lei Geral Tributária.
+10 - Em caso de ausência de acesso à caixa postal electrónica, deve ser efectuada nova transmissão electrónica de dados, no prazo de 15 dias seguintes ao respectivo conhecimento por parte do serviço que tenha procedido à emissão da notificação, aplicando-se com as necessárias adaptações a presunção prevista no n.º 6, caso, no prazo de 10 dias, se verifique de novo o não acesso à caixa postal electrónica.
+
+11 - O acto de notificação será nulo no caso de falta de indicação do autor do acto e, no caso de este o ter praticado no uso de delegação ou subdelegação de competências, da qualidade em que decidiu, do seu sentido e da sua data.
+
+12 - O presente artigo não prejudica a aplicação do disposto no n.º 6 do artigo 45.º da Lei Geral Tributária.
+
+> Alterado pelo/a Artigo 120.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 

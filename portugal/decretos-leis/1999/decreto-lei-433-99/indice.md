@@ -254,7 +254,9 @@
 
 [Artigo 89.º — Compensação de dívidas de tributos por iniciativa da administração tributária](anexo/artigo-0089.md)
 
-[Artigo 90.º — Compensação por iniciativa do contribuinte](anexo/artigo-0090.md)
+[Artigo 90.º — Compensação com créditos tributários por iniciativa do contribuinte](anexo/artigo-0090.md)
+
+[Artigo 90.º-A — Compensação com créditos não tributários por iniciativa do contribuinte](anexo/artigo-0090-a.md)
 
 #### Secção IV — Das formas e meios de pagamento
 
