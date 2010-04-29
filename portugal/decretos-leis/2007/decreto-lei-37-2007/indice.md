@@ -42,6 +42,8 @@
 
 [Artigo 16.º — Regulamentação](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTOS DA AGÊNCIA NACIONAL DE COMPRAS PÚBLICAS, E. P. E.](anexo/anexo.md)
 
 ### Capítulo I — Natureza, sede e capital estatutário
