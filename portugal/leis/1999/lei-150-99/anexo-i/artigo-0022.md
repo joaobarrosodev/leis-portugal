@@ -6,7 +6,9 @@
 
 3 - Quando mais de uma taxa estiver prevista, aplica-se a maior.
 
-4 - O disposto nos n.os 2 e 3 não se aplica às situações previstas nas verbas n.os 1.1 e 1.2 da Tabela anexa.
+4 - O disposto nos n.os 2 e 3 não se aplica aos factos previstos nas verbas n.os 1.1, 1.2 e 11.2 da Tabela Geral.
+
+> Alterado pelo/a Artigo 97.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01
 
