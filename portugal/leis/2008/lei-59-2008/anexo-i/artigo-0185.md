@@ -32,6 +32,8 @@ n) As dadas por candidatos a eleições para cargos públicos, durante o períod
 
 o) As que por lei forem como tal qualificadas, designadamente as previstas nos Decretos-Leis n.os 220/84, de 4 de Julho, 272/88, de 3 de Agosto, 282/89, de 23 de Agosto, e 190/99, de 5 de Junho.
 
-3 - O disposto na alínea f) do número anterior é extensivo à assistência ao cônjuge ou equiparado, ascendentes, descendentes, adoptandos, adoptados e enteados, menores ou deficientes, em regime de tratamento ambulatório, quando comprovadamente o trabalhador seja a pessoa mais adequada para o fazer.
+3 - O disposto na alínea f) do número anterior é extensivo ao acompanhamento de cônjuge ou equiparado, ascendentes, descendentes, adoptandos, adoptados e enteados, menores ou deficientes, quando comprovadamente o trabalhador seja a pessoa mais adequada para o fazer.
 
 4 - São consideradas injustificadas as faltas não previstas nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 26.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, Suplemento n.º 1, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
