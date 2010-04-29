@@ -4,6 +4,8 @@
 
 [Artigo 1.º — Taxa](artigo-0001.md)
 
-[Artigo 2.º — Cobrança](artigo-0002.md)
+[Artigo 2.º — Cobrança e contra-ordenações](artigo-0002.md)
 
 [Artigo 3.º — Actividades do INFARMED](artigo-0003.md)
+
+[Assinatura](assinatura.md)
