@@ -1,27 +1,31 @@
 ###### Artigo 2.º — Composição
 
-O Conselho Interministerial é presidido pelo Primeiro-Ministro e tem a seguinte composição:
+O Conselho Interministerial é presidido pelo Primeiro-Ministro e é composto pelo Coordenador Nacional para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool e pelos membros do Governo responsáveis pelas seguintes áreas:
 
-a) Ministro das Finanças;
+a) Dos negócios estrangeiros;
 
-b) Ministro da Defesa Nacional;
+b) Das finanças;
 
-c) Ministro dos Negócios Estrangeiros;
+c) Da defesa nacional;
 
-d) Ministro da Administração Interna;
+d) Da administração interna;
 
-e) Ministro da Justiça;
+e) Da justiça;
 
-f) Ministro Adjunto do Primeiro-Ministro;
+f) Da economia;
 
-g) Ministro da Educação;
+g) Da agricultura;
 
-h) Ministro da Ciência e do Ensino Superior;
+h) Do ambiente;
 
-i) Ministro da Saúde;
+i) Do trabalho;
 
-j) Ministro da Segurança Social e do Trabalho;
+j) Da segurança social;
 
-l) Ministro das Cidades, Ordenamento do Território e Ambiente;
+l) Da saúde;
 
-m) Coordenador Nacional do Combate à Droga e à Toxicodependência.
+m) Da educação;
+
+n) Da ciência e do ensino superior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29

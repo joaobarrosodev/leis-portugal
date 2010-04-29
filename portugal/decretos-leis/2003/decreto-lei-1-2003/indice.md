@@ -2,7 +2,9 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Conselho Interministerial do Combate à Droga e à Toxicodependência
+### Capítulo I — Conselho Interministerial para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
@@ -18,7 +20,9 @@
 
 [Artigo 6.º — Competências](artigo-0006.md)
 
-### Capítulo III — Coordenador nacional do Combate à Droga e à Toxicodependência
+### Capítulo III — Coordenador Nacional para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
 [Artigo 7.º — Objecto](artigo-0007.md)
 
@@ -28,7 +32,9 @@
 
 [Artigo 10.º — Funcionamento](artigo-0010.md)
 
-### Capítulo IV — Conselho Nacional do Combate à Droga e à Toxicodependência
+### Capítulo IV — Conselho Nacional para os Problemas da Droga, das Toxicodependências e do Uso Nocivo do Álcool
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
 
 [Artigo 11.º — Objecto](artigo-0011.md)
 
@@ -47,3 +53,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)

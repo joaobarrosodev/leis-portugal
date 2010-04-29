@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Composição
 
-1 - O Conselho Nacional é presidido pelo Primeiro-Ministro, com faculdade de delegação no membro do Governo responsável pela coordenação da política de combate à droga e à toxicodependência, e integra, para além do presidente do conselho de administração do IDT, os representantes das seguintes instituições, entidades e organizações:
+1 - O Conselho Nacional é presidido pelo Primeiro-Ministro, com faculdade de delegação no membro do Governo responsável pela coordenação das políticas relacionadas com a droga, as toxicodependências e o uso nocivo do álcool, e integra, para além do presidente do conselho directivo do IDT, os representantes das seguintes instituições, entidades e organizações:
 
 a) Governos das Regiões Autónomas dos Açores e da Madeira;
 
@@ -44,4 +44,10 @@ u) Confederação Nacional das Associações de Famílias;
 
 v) Sindicato dos Jornalistas.
 
+x) Federação Nacional das Associações Juvenis Locais;
+
+z) Representantes da indústria e comércio de bebidas contendo álcool.
+
 2 - O Conselho Nacional integra ainda cinco personalidades a designar pelo Primeiro-Ministro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 40/2010 - Diário da República n.º 82/2010, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2010-614165), em vigor a partir de 2010-04-29
