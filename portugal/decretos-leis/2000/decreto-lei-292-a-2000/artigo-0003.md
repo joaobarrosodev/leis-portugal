@@ -1,9 +1,23 @@
 ###### Artigo 3.º — Controlo de documentação
 
-1 - O proprietário de automóvel ligeiro que pretenda beneficiar da redução do imposto automóvel deverá entregar o veículo a destruir, com os respectivos documentos, num dos centros de inspecção de veículos (CIV) constantes da lista divulgada pela Direcção-Geral de Viação (DGV), bem como o requerimento para cancelamento da matrícula, acompanhado de fotocópia do bilhete de identidade do requerente e a quantia correspondente ao valor fixado para uma inspecção obrigatória.
+1 - O proprietário de automóvel ligeiro que pretenda beneficiar da redução do imposto automóvel deve entregar o veículo a destruir num dos centros de recepção ou operadores de desmantelamento licenciados nos termos do Decreto-Lei n.º 196/2003, de 23 de Agosto, ou, alternativamente, num dos centros de inspecção de veículos (CIV) constantes da lista divulgada pelo Instituto da Mobilidade e dos Transportes Terrestres, I. P. (IMTT).
 
-2 - O CIV que receber o veículo deverá proceder à sua identificação e registo fotográfico, conferir a documentação a ele relativa e remetê-lo ao serviço regional da DGV da sua área.
+2 - Nos casos em que o veículo a destruir seja entregue num dos centros de recepção ou operadores de desmantelamento referidos no número anterior, o seu proprietário deve:
 
-3 - A DGV procederá ao cancelamento da matrícula e emitirá uma autorização de destruição, que remeterá ao CIV referido no número anterior.
+a) Entregar o documento de identificação do veículo e o título de registo de propriedade ou, em alternativa, o certificado de matrícula;
 
-4 - Recebida a autorização no CIV e comunicada por este ao operador autorizado, na área, para a destruição, deverá este proceder ao levantamento do veículo no prazo máximo de oito dias.
+b) Requerer o cancelamento da respectiva matrícula, através do preenchimento de impresso de modelo legal, que é disponibilizado pelo operador.
+
+3 - Nos casos em que o veículo a destruir seja entregue num dos CIV referidos no n.º 1, o seu proprietário deve:
+
+a) Entregar o documento de identificação do veículo e o título de registo de propriedade ou, em alternativa, o certificado de matrícula;
+
+b) Requerer o cancelamento da respectiva matrícula, através do preenchimento de impresso de modelo legal, que deve ser adquirido no IMTT;
+
+c) Entregar a quantia correspondente ao valor fixado para uma inspecção obrigatória.
+
+4 - O CIV que receber o veículo deve proceder à sua identificação e registo fotográfico, conferir a documentação a ele relativa e comunicar a um operador de desmantelamento para que proceda ao seu levantamento.
+
+5 - Aos CIV encontra-se vedada a comercialização dos veículos entregues ou dos seus componentes.
+
+> Alterado pelo/a [Decreto-Lei n.º 33/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2007-518010), publicado em 2007-02-15.
