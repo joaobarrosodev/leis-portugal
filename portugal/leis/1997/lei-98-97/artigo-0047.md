@@ -12,8 +12,12 @@ d) Os contratos adicionais aos contratos visados;
 
 e) Os contratos destinados a estabelecer condições de recuperação de créditos do Estado;
 
-f) Outros actos, diplomas, despachos ou contratos já especialmente previstos na lei.
+f) Contratos de aquisição de serviços celebrados com instituições sem fins lucrativos que tenham por objecto os serviços de saúde e de carácter social mencionados no anexo ii-B da Directiva n.º 2004/18/CE, do Parlamento Europeu e do Conselho, de 31 de Março, bem como os contratos de aquisição de serviços celebrados com instituições sem fins lucrativos que tenham por objecto os serviços de educação e formação profissional mencionados no referido anexo, que confiram certificação escolar ou certificação profissional;
+
+g) Outros actos, diplomas, despachos ou contratos já especialmente previstos na lei.
 
 2 - Os contratos referidos na alínea d) do número anterior são remetidos ao Tribunal de Contas no prazo de 15 dias a contar do início da sua execução.
+
+> Alterado pelo/a Artigo 140.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2006 - Diário da República n.º 166/2006, Série I de 2006-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2006-540821), em vigor a partir de 2006-09-03
