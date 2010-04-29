@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1. «Provisões do aeroporto», todos os artigos destinados a serem vendidos, utilizados ou disponibilizados nas zonas restritas de segurança de um aeroporto.
 
-2. «Provisões de bordo», todos os artigos excepto: a) bagagem de cabina; b) artigos transportados por outras pessoas que não os passageiros; e c) correio e materiais da transportadora aérea, destinados a serem levados para bordo de uma aeronave para serem utilizados, consumidos ou comprados pelos passageiros ou pela tripulação durante um voo.
+2. «Provisões de bordo», todos os artigos excepto:
 
 a) bagagem de cabina;
 

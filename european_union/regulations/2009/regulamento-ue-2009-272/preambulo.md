@@ -6,9 +6,7 @@ A COMISSÃO DAS COMUNIDADES EUROPEIAS,
 
 Tendo em conta o Tratado que institui a Comunidade Europeia,
 
-Tendo em conta o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de Março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil, que revoga o Regulamento (CE) n.º 2320/2002 [([^1])](http://publications.europa.eu/resource/cellar/a77186fb-7773-465f-85c4-eebde6d0a00a.0018.03/DOC_1#ntr1-L_2009091PT.01000701-E0001), nomeadamente o n.º 2 do artigo 4.º,
-
-Considerando o seguinte:
+Tendo em conta o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de Março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil, que revoga o Regulamento (CE) n.º 2320/2002 ([^1^](http://publications.europa.eu/resource/cellar/aabcbb97-bf8a-444c-b261-c9dfaa24ae79.0018.03/DOC_1#E0001)), nomeadamente o n.º 2 do artigo 4.º,
 
 (1) Nos termos do n.º 2 do artigo 4.º do Regulamento (CE) n.º 300/2008, a Comissão deve adoptar medidas gerais destinadas a alterar elementos não essenciais das normas de base para a protecção da aviação civil definidas no anexo a esse regulamento, complementando-as.
 
@@ -16,7 +14,7 @@ Considerando o seguinte:
 
 (3) Devem, por conseguinte, ser adoptadas medidas gerais que complementem as normas de base comuns para a protecção da aviação civil nos domínios do rastreio, do controlo do acesso e outros controlos de segurança, dos artigos proibidos, do reconhecimento da equivalência por países terceiros, do recrutamento e da formação do pessoal, dos procedimentos especiais de segurança e das isenções dos controlos de segurança.
 
-(4) Estas medidas gerais são necessárias para estabelecer na União Europeia um nível de segurança na aviação civil equivalente ao exigido pelo Regulamento (CE) n.º 2320/2002 [([^2])](http://publications.europa.eu/resource/cellar/a77186fb-7773-465f-85c4-eebde6d0a00a.0018.03/DOC_1#ntr2-L_2009091PT.01000701-E0002), que foi revogado pelo Regulamento (CE) n.º 300/2008.
+(4) Estas medidas gerais são necessárias para estabelecer na União Europeia um nível de segurança na aviação civil equivalente ao exigido pelo Regulamento (CE) n.º 2320/2002 ([^2^](http://publications.europa.eu/resource/cellar/aabcbb97-bf8a-444c-b261-c9dfaa24ae79.0018.03/DOC_1#E0002)), que foi revogado pelo Regulamento (CE) n.º 300/2008.
 
 (5) De acordo com o artigo 24.º do Regulamento (CE) n.º 300/2008, o seu anexo aplica-se a partir da data a especificar nas normas de execução, mas o mais tardar 24 meses após a entrada em vigor do Regulamento (CE) n.º 300/2008. Por conseguinte, a aplicação das medidas gerais adoptadas em conformidade com o n.º 2 do artigo 4.º do Regulamento (CE) n.º 300/2008 deve ser adiada até à adopção das medidas de execução previstas no n.º 3 do artigo 4.º, mas não para além de 29 de Abril de 2010.
 
