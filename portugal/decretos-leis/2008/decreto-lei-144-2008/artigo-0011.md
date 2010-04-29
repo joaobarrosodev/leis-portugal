@@ -16,8 +16,10 @@ e) Outras expressões artísticas e actividades que incidam nos domínios identi
 
 3 - São transferidas para os municípios as dotações inscritas no orçamento do Ministério da Educação para pagamento das despesas a que se refere o n.º 1.
 
-4 - Em 2009, a transferência de recursos para pagamento das despesas a que se refere o presente artigo são actualizadas nos termos equivalentes à inflação prevista.
+4 - Em 2010, as transferências de recursos para pagamento das despesas a que se refere o presente artigo são actualizadas nos termos equivalentes à inflação prevista.
 
-5 - A partir de 2010, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no fundo social municipal e actualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+5 - A partir de 2011, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e actualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
 
 6 - O regime que define as normas sobre as actividades de enriquecimento curricular é desenvolvido em diploma próprio.
+
+> Alterado pelo/a Artigo 41.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
