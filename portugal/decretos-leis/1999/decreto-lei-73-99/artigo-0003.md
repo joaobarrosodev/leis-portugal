@@ -1,14 +1,16 @@
 ###### Artigo 3.º — Taxa
 
-1 - A taxa de juros de mora é de 1%, se o pagamento se fizer dentro do mês de calendário em que se verificou a sujeição aos mesmos juros, aumentando-se uma unidade por cada mês de calendário ou fracção se o pagamento se fizer posteriormente.
+1 - A taxa de juros de mora tem vigência anual com início em 1 de Janeiro de cada ano, sendo apurada e publicitada pelo Instituto de Gestão da Tesouraria e do Crédito Público, I. P. (IGCP, I. P.), através de aviso a publicar no Diário da República, até ao dia 31 de Dezembro do ano anterior.
 
-2 - Sobre os juros de mora não recaem quaisquer adicionais quer para o Estado quer para outras entidades públicas.
+2 - Para apuramento da taxa de juros de mora utiliza-se a média das médias mensais das taxas EURIBOR a 12 meses, verificadas nos últimos 12 meses, acrescida de um diferencial de cinco pontos percentuais.
 
-3 - A taxa referida no n.º 1 é reduzida a 0,5% para as dívidas cobertas por garantias reais constituídas por iniciativa da entidade credora ou por ela aceites e para as dívidas cobertas por garantia bancária.
+3 - Sobre os juros de mora não recaem quaisquer adicionais quer para o Estado quer para outras entidades públicas.
 
-4 - O montante coberto por garantias reais é determinado por diferença entre o valor atribuído ao bem pela entidade credora e o valor das garantias constituídas a favor de terceiros, quando gozem de prioridade.
+4 - A taxa referida no n.º 1 é reduzida a metade para as dívidas cobertas por garantias reais constituídas por iniciativa da entidade credora ou por ela aceites e para as dívidas cobertas por garantia bancária.
 
-5 - A taxa referida no n.º 1 pode ser reduzida por despacho do ministro de que dependa a entidade credora, no âmbito de procedimento conducente à celebração de contrato de consolidação financeira e reestruturação empresarial ou de processo especial de recuperação de empresas, desde que, cumulativamente:
+5 - O montante coberto por garantias reais é determinado por diferença entre o valor atribuído ao bem pela entidade credora e o valor das garantias constituídas a favor de terceiros, quando gozem de prioridade.
+
+6 - A taxa referida no n.º 1 pode ser reduzida por despacho do ministro de que dependa a entidade credora, no âmbito de procedimento conducente à celebração de contrato de consolidação financeira e reestruturação empresarial ou de processo especial de recuperação de empresas, desde que, cumulativamente:
 
 a) Seja apresentado plano de recuperação económica considerado exequível;
 
@@ -18,4 +20,6 @@ c) Os créditos detidos por sócios ou membros de órgãos de administração do
 
 d) As medidas adoptadas fiquem sujeitas à cláusula «salvo regresso de melhor fortuna», segundo formulação que preveja mecanismos de efectivação dessa cláusula.
 
-6 - A faculdade prevista no n.º 5 é extensiva, com as devidas adaptações, às situações em que o devedor, pela sua natureza jurídica, não tenha acesso a procedimento conducente à celebração de contrato de consolidação financeira e reestruturação empresarial ou a processo especial de recuperação de empresas.
+7 - A faculdade prevista no n.º 5 é extensiva, com as devidas adaptações, às situações em que o devedor, pela sua natureza jurídica, não tenha acesso a procedimento conducente à celebração de contrato de consolidação financeira e reestruturação empresarial ou a processo especial de recuperação de empresas.
+
+> Alterado pelo/a Artigo 165.º do/a [Lei n.º 3-B/2010 - Diário da República n.º 82/2010, 1º Suplemento, Série I de 2010-04-28](https://diariodarepublica.pt/dr/detalhe/lei/3-b-2010-609990), em vigor a partir de 2010-04-29
