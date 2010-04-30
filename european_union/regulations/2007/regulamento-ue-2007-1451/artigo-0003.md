@@ -6,7 +6,7 @@
 
 Essa lista inclui as seguintes substâncias activas:
 
-a) Substâncias activas existentes notificadas em conformidade com o n.º 1 do artigo 4.º do Regulamento (CE) n.º 1896/2000 ou com o n.º 2 do artigo 4.º do Regulamento (CE) n.º 1687/2002 da Comissão [([^6])](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntr6-L_2007325PT.01000301-E0006);
+a) Substâncias activas existentes notificadas em conformidade com o n.º 1 do artigo 4.º do Regulamento (CE) n.º 1896/2000 ou com o n.º 2 do artigo 4.º do Regulamento (CE) n.º 1687/2002 da Comissão ([^6^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#E0006));
 
 b) Substâncias activas existentes que não foram notificadas, mas relativamente às quais um Estado-Membro manifestou interesse em sustentar a inclusão das mesmas no anexo I, IA ou IB da Directiva 98/8/CE;
 

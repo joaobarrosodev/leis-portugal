@@ -8,7 +8,7 @@ Os pedidos serão acompanhados de um documento que indique os motivos e a justif
 
 Os Estados-Membros ou qualquer pessoa interessada podem apresentar observações por escrito à Comissão durante um período de 60 dias a contar da data de recepção de um pedido.
 
-3. A Comissão, tendo em conta as observações recebidas, pode conceder uma derrogação do n.º 1 do artigo 4.º que autorize a colocação da substância no mercado dos Estados-Membros requerentes o mais tardar até 14 de Maio de 2010, na condição de os Estados-Membros:
+3. A Comissão, tendo em conta as observações recebidas, pode conceder uma derrogação do artigo 4.º, n.º 1, que autorize a colocação da substância no mercado dos Estados-Membros requerentes o mais tardar até à data mencionada no artigo 16.º, n.º 2, primeiro parágrafo, da Directiva 98/8/CE, na condição de os Estados-Membros:
 
 a) Garantirem que a utilização continuada da substância em causa apenas seja possível se os produtos que a contiverem forem aprovados para a utilização essencial prevista;
 
@@ -16,9 +16,9 @@ b) Concluírem, atendendo às informações disponíveis, ser legítimo admitir 
 
 c) Adoptarem as medidas adequadas de redução dos riscos sempre que concedam uma aprovação;
 
-d) Garantirem que os produtos biocidas aprovados nessas condições que permaneçam no mercado após 1 de Setembro de 2006 sejam rotulados de novo de uma forma que reflicta as condições de utilização estabelecidas pelos Estados-Membros em conformidade com o presente número;
+d) Garantirem que os produtos biocidas aprovados nessas condições que permaneçam no mercado após 1 de Setembro de 2006 sejam rotulados de novo de uma forma que reflicta as condições de utilização estabelecidas pelos Estados-Membros em conformidade com o presente número; e
 
-e) Assegurarem, consoante o caso, que os titulares das aprovações ou os Estados-Membros em causa procurem alternativas às utilizações em questão ou que seja elaborado um processo para apresentação, o mais tardar em 14 de Maio de 2008, em conformidade com o procedimento estabelecido no artigo 11.º da Directiva 98/8/CE.
+e) Assegurarem, consoante o caso, que os titulares das aprovações ou os Estados-Membros em causa procurem alternativas às utilizações em questão ou que seja elaborado um processo a apresentar em conformidade com o procedimento estabelecido no artigo 11.º da Directiva 98/8/CE, o mais tardar dois anos antes da data mencionada no artigo 16.º, n.º 2, primeiro parágrafo, da Directiva 98/8/CE.
 
 4. Os Estados-Membros em causa informarão anualmente a Comissão da aplicação do n.º 3, nomeadamente sobre as medidas tomadas em observância da alínea e).
 

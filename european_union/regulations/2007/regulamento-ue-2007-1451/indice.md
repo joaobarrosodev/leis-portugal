@@ -40,16 +40,26 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## ANEXO III
+
+[Requisitos aplicáveis ao processo completo e ao resumo do processo](anexo-iii/requisitos-aplicaveis-ao-processo-completo-e-ao-resumo-do-pr.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc1-L_2007325PT.01000301-E0001) [JO L 123 de 24.4.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_123_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE ([JO L 247 de 21.9.2007, p. 21](http://publications.europa.eu/resource/oj/JOL_2007_247_R_TOC)).
+> ([^1^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/47/CE (JO L 247 de 21.9.2007, p. 21).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc2-L_2007325PT.01000301-E0002) [JO L 228 de 8.9.2000, p. 6](http://publications.europa.eu/resource/oj/JOL_2000_228_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 2032/2003 ([JO L 307 de 24.11.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_307_R_TOC)).
+> ([^2^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0002)) JO L 228 de 8.9.2000, p. 6. Regulamento alterado pelo Regulamento (CE) n.º 2032/2003 (JO L 307 de 24.11.2003, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc3-L_2007325PT.01000301-E0003) [JO L 307 de 24.11.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_307_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 ([JO L 355 de 15.12.2006, p. 63](http://publications.europa.eu/resource/oj/JOL_2006_355_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0003)) JO L 307 de 24.11.2003, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc4-L_2007325PT.01000301-E0004) [JO L 262 de 27.9.1976, p. 201](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC). Directiva com a última redacção que lhe foi dada pela Directiva 2007/51/CE do Parlamento Europeu e do Conselho ([JO L 257 de 3.10.2007, p. 13](http://publications.europa.eu/resource/oj/JOL_2007_257_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0004)) JO L 262 de 27.9.1976, p. 201. Directiva com a última redacção que lhe foi dada pela Directiva 2007/51/CE do Parlamento Europeu e do Conselho (JO L 257 de 3.10.2007, p. 13).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc5-L_2007325PT.01000301-E0005) Pelo Regulamento (CE) n.º 1048/2005 ([JO L 178 de 9.7.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_178_R_TOC)) e pelo Regulamento (CE) n.º 1849/2006 ([JO L 355 de 15.12.2006, p. 63](http://publications.europa.eu/resource/oj/JOL_2006_355_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0005)) Pelo Regulamento (CE) n.º 1048/2005 (JO L 178 de 9.7.2005, p. 1) e pelo Regulamento (CE) n.º 1849/2006 (JO L 355 de 15.12.2006, p. 63).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/8d3763ee-7b02-4c80-a715-9d561497851b.0018.03/DOC_1#ntc6-L_2007325PT.01000301-E0006) [JO L 258 de 26.9.2002, p. 15](http://publications.europa.eu/resource/oj/JOL_2002_258_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0006)) JO L 258 de 26.9.2002, p. 15.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/8401e396-1c72-4e04-aaac-6145d33f3311.0018.03/DOC_1#src.E0011)) JO L 230 de 19.8.1991, p. 1.
