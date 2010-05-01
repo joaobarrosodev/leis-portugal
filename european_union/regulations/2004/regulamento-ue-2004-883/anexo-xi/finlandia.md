@@ -1,0 +1,5 @@
+### FINLÂNDIA
+
+1. Para efeitos da determinação de direitos e do cálculo do montante da pensão nacional finlandesa ao abrigo dos artigos 52.º a 54.º do presente regulamento, as pensões adquiridas ao abrigo da legislação de outro Estado-Membro são tratadas do mesmo modo que as pensões adquiridas ao abrigo da legislação finlandesa.
+
+2. Para efeitos da subalínea i) da alínea b) do n.º 1 do artigo 52.º do presente regulamento e do cálculo da remuneração relativa ao período creditado ao abrigo da legislação finlandesa sobre pensões em função da remuneração, sempre que uma pessoa tenha cumprido períodos de seguro de pensão com base no exercício de uma actividade por conta de outrem ou por conta própria noutro Estado-Membro em relação a uma parte do período de referência previsto pela legislação finlandesa, as remunerações relativas ao período creditado são equivalentes à soma das remunerações obtidas durante a parte do período de referência passado na Finlândia, dividido pelo número de meses do período de referência em que foram cumpridos períodos de seguro na Finlândia.

@@ -1,0 +1,5 @@
+### IRLANDA
+
+1. Não obstante o disposto no n.º 2 do artigo 21.º e no artigo 62.º do presente regulamento, para efeitos de cálculo do salário semanal reconhecido de uma pessoa segurada para a concessão da prestação de doença ou de desemprego prevista na legislação irlandesa, é creditado a essa pessoa segurada, por cada semana de actividade cumprida na qualidade de trabalhador por conta de outrem ao abrigo da legislação de outro Estado-Membro durante o ano de referência, um montante equivalente ao salário semanal médio dos trabalhadores por conta de outrem durante esse ano.
+
+2. Nos casos abrangidos pelo artigo 46.º do presente regulamento, se o interessado vier a sofrer uma incapacidade de trabalho seguida de invalidez enquanto sujeito à legislação de outro Estado-Membro, a Irlanda, para efeitos da alínea a) do n.º 1 da Secção 118 da Lei da Protecção Social consolidada de 2005 (Social Welfare Consolidation Act), terá em conta todos os períodos durante os quais, no que se refere à invalidez subsequente a essa incapacidade de trabalho, o interessado foi reconhecido como incapaz de trabalhar ao abrigo da legislação irlandesa.

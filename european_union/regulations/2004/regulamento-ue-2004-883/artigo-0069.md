@@ -1,0 +1,5 @@
+###### Artigo 69.º — Disposições complementares
+
+1. Se, ao abrigo da legislação determinada nos termos dos artigos 67.º e 68.º, não tiver sido adquirido nenhum direito ao pagamento de prestações familiares complementares ou especiais em favor dos órfãos, essas prestações são concedidas por defeito e como complemento das outras prestações familiares adquiridas ao abrigo da legislação acima referida, pela legislação do Estado-Membro a que o trabalhador falecido tenha estado sujeito durante mais tempo, desde que o direito tenha sido adquirido ao abrigo dessa legislação. Se não tiver sido adquirido nenhum direito ao abrigo dessa legislação, são examinadas as condições de aquisição do direito ao abrigo das legislações dos outros Estados-Membros em causa, sendo as prestações concedidas por ordem decrescente da duração dos períodos de seguro ou de residência cumpridos ao abrigo da legislação desses Estados-Membros.
+
+2. As prestações pagas sob a forma de pensões ou de complementos de pensão são concedidas e calculadas em conformidade com o capítulo 5.

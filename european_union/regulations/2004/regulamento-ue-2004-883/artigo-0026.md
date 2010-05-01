@@ -1,0 +1,3 @@
+###### Artigo 26.º — Residência dos familiares num Estado-Membro que não seja aquele em que reside o titular de pensão
+
+Os familiares da pessoa que recebe uma pensão ou pensões ao abrigo da legislação de um ou mais Estados-Membros, que residam num Estado-Membro que não seja aquele em que reside o titular de pensão, têm direito a receber prestações em espécie da instituição do lugar da sua residência nos termos da legislação por ela aplicada, na medida em que o titular de pensão tenha direito a prestações em espécie nos termos da legislação de um Estado-Membro. Os encargos devem ser suportados pela instituição competente responsável pelos encargos das prestações em espécie concedidas ao titular de pensão no Estado-Membro da sua residência.

@@ -1,0 +1,7 @@
+###### Artigo 34.º — Cumulação de prestações para cuidados de longa duração
+
+1. Se o beneficiário de prestações pecuniárias para cuidados de longa duração, que têm que ser tratadas como prestações por doença e são, por conseguinte, concedidas pelo Estado-Membro competente no que respeita às prestações pecuniárias nos termos dos artigos 21.º ou 29.º, tiver, simultaneamente ao abrigo do presente capítulo, direito a requerer prestações em espécie para o mesmo efeito à instituição do lugar de residência ou de estada de outro Estado-Membro, e uma instituição do primeiro Estado-Membro for também obrigada a reembolsar o encargo dessas prestações em espécie nos termos do artigo 35.º, a disposição geral de não cumulação de prestações prevista no artigo 10.º aplica-se, unicamente com a seguinte restrição: se o interessado requerer e receber a prestação em espécie, o montante da prestação pecuniária é reduzido do montante da prestação em espécie que é ou pode ser requerida à instituição do primeiro Estado-Membro obrigada a reembolsar o encargo.
+
+2. Compete à Comissão Administrativa estabelecer a lista das prestações pecuniárias e das prestações em espécie abrangidas pelo n.º 1.
+
+3. Dois ou mais Estados-Membros, ou as respectivas autoridades competentes, podem acordar outras medidas ou medidas complementares que não devem ser menos favoráveis para os interessados do que os princípios estabelecidos no n.º 1.

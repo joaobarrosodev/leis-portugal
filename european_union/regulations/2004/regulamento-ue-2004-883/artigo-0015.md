@@ -1,0 +1,3 @@
+###### Artigo 15.º — [►M1](http://publications.europa.eu/resource/celex/32009R0988) Agentes contratuais◄ das Comunidades Europeias
+
+O [**►M1**](http://publications.europa.eu/resource/celex/32009R0988) agentes contratuais**◄** das Comunidades Europeias pode optar entre a aplicação da legislação do Estado-Membro em que trabalha, da legislação do Estado-Membro a que tenha estado sujeito em último lugar ou da legislação do Estado-Membro de que é nacional, excepto quanto às disposições relativas aos abonos de família concedidos nos termos do regime aplicável àqueles membros do pessoal. Esse direito de opção, que só pode ser exercido uma vez, produz efeitos a partir da data de entrada ao serviço.

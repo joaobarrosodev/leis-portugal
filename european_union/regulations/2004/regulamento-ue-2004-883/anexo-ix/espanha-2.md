@@ -1,0 +1,3 @@
+#### ESPANHA
+
+As pensões por reforma ou a cessação de actividade por incapacidade permanente (invalidez) ao abrigo do regime especial dos funcionários públicos devidas nos termos do título I do texto consolidado da Lei relativa aos reformados e pensionistas do Estado, se no momento da ocorrência do risco que abre direito à pensão em causa o beneficiário era um funcionário no activo ou em situação equiparada; as pensões por morte e por sobrevivência (pensões pagas aos viúvos/viúvas, aos órfãos ou aos pais) devidas nos termos do título I do texto consolidado da Lei relativa aos reformados e pensionistas do Estado se, no momento da morte, o funcionário estava no activo ou em situação equiparada

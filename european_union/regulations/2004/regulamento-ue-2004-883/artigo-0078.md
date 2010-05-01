@@ -1,0 +1,9 @@
+###### Artigo 78.º — Tratamento da informação
+
+1. Os Estados-Membros utilizam progressivamente as novas tecnologias para o intercâmbio, o acesso e o tratamento dos dados necessários para a aplicação do presente regulamento e do regulamento de aplicação. A Comissão das Comunidades Europeias apoia as actividades de interesse comum logo que os Estados-Membros tenham criado esses serviços de tratamento da informação.
+
+2. Cada Estado-Membro é responsável pela gestão da sua parte dos serviços de tratamento da informação em conformidade com as disposições comunitárias em matéria de protecção das pessoas singulares no que respeita ao tratamento e à livre circulação de dados pessoais.
+
+3. Um documento electrónico enviado ou emitido por uma instituição em conformidade com o presente regulamento e com o regulamento de aplicação não pode ser recusado por uma autoridade ou instituição de outro Estado-Membro pelo facto de ter sido recebido por via electrónica uma vez que a instituição destinatária tenha declarado estar em condições de receber documentos electrónicos. A reprodução e gravação de documentos desta natureza será considerada uma reprodução correcta e fiel do documento original ou uma representação da informação correspondente, a menos que seja provado o contrário.
+
+4. Um documento electrónico é considerado válido se o sistema informático no qual o documento é gravado contiver os elementos de protecção necessários a fim de evitar toda e qualquer alteração ou comunicação da gravação ou o acesso não autorizado à referida gravação. Deve ser sempre possível reproduzir a informação registada numa forma imediatamente legível. Quando um documento electrónico seja transferido de uma instituição de segurança social para outra, devem ser tomadas as medidas de segurança apropriadas segundo as disposições comunitárias aplicáveis em matéria de protecção das pessoas singulares no que respeita ao tratamento e à livre circulação de dados pessoais.

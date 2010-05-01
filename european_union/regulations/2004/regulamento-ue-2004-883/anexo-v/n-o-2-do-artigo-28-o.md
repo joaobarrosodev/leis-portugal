@@ -1,0 +1,15 @@
+### (N.º 2 do artigo 28.º)
+
+BÉLGICA
+
+ALEMANHA
+
+ESPANHA
+
+FRANÇA
+
+LUXEMBURGO
+
+ÁUSTRIA
+
+PORTUGAL
