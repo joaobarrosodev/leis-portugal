@@ -34,11 +34,13 @@
 
 [Artigo 13.º — Apoio financeiro adicional](artigo-0013.md)
 
-### Capítulo IV — Renovações
+### Capítulo IV — Candidaturas subsequentes
 
-[Artigo 14.º — Condições de renovação](artigo-0014.md)
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 43/2010 - Diário da República n.º 84/2010, Série I de 2010-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2010-614285), em vigor a partir de 2010-05-01
 
-[Artigo 15.º — Procedimentos](artigo-0015.md)
+[Artigo 14.º — Condições das candidaturas subsequentes](artigo-0014.md)
+
+[Artigo 15.º — Procedimento](artigo-0015.md)
 
 [Artigo 16.º — Mudança de escalão](artigo-0016.md)
 
