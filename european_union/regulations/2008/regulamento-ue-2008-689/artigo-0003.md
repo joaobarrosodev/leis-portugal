@@ -14,9 +14,9 @@ b) Produtos químicos industriais;
 
 4. «Pesticida», um produto químico de uma das subcategorias seguintes:
 
-a) Pesticidas utilizados enquanto produtos fitofarmacêuticos abrangidos pela Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^21^](http://publications.europa.eu/resource/cellar/a4774f32-d8d7-481e-9b14-4886bf59119a.0018.03/DOC_1#E0021));
+a) Pesticidas utilizados enquanto produtos fitofarmacêuticos abrangidos pela Directiva 91/414/CEE do Conselho, de 15 de Julho de 1991, relativa à colocação dos produtos fitofarmacêuticos no mercado ([^21^](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0021));
 
-b) Outros pesticidas, tais como produtos biocidas abrangidos pela Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^22^](http://publications.europa.eu/resource/cellar/a4774f32-d8d7-481e-9b14-4886bf59119a.0018.03/DOC_1#E0022)), e desinfectantes, insecticidas e parasiticidas abrangidos pelas Directivas 2001/82/CE e 2001/83/CE;
+b) Outros pesticidas, tais como produtos biocidas abrangidos pela Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação de produtos biocidas no mercado ([^22^](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0022)), e desinfectantes, insecticidas e parasiticidas abrangidos pelas Directivas 2001/82/CE e 2001/83/CE;
 
 5. «Produto químico industrial», um produto químico de uma das subcategorias seguintes:
 

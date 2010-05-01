@@ -10,7 +10,7 @@ b) O fornecimento de informações a outras partes e a outros países, directame
 
 2. A Comissão e os Estados-Membros protegem as informações confidenciais recebidas de outras partes ou países, conforme seja mutuamente acordado.
 
-3. No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^25^](http://publications.europa.eu/resource/cellar/a4774f32-d8d7-481e-9b14-4886bf59119a.0018.03/DOC_1#E0025)), não são consideradas confidenciais pelo menos as seguintes informações:
+3. No respeitante à transmissão de informações nos termos do presente regulamento, e sem prejuízo da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^25^](http://publications.europa.eu/resource/cellar/b5810af9-910a-4e31-9850-f0cce9ceae03.0018.03/DOC_1#E0025)), não são consideradas confidenciais pelo menos as seguintes informações:
 
 a) Informações previstas nos anexos II e IV;
 

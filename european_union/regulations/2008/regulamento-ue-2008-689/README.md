@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-07-31 | Regulamento (CE) n. o 689/2008 do Parlamento Europeu e do Conselho, de 17 de Junho de 2008 |
 | 2010-01-29 | REGULAMENTO (UE) N. o 15/2010 |
+| 2010-05-01 | REGULAMENTO (UE) N. o 196/2010 |
