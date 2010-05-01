@@ -1,6 +1,6 @@
 ###### Artigo 34.º — Sinais de informação
 
-Os sinais de informação representados no quadro XXIX, em anexo, indicam a existência de locais com interesse e dão outras indicações úteis e são os seguintes:
+Os sinais de informação representados no quadro xxix, em anexo, indicam a existência de locais com interesse e dão outras indicações úteis e são os seguintes:
 
 H1a - estacionamento autorizado: indicação do local em que o estacionamento é autorizado;
 
@@ -31,6 +31,10 @@ H12 - telefone: indicação da existência de um telefone público;
 H13a - posto de abastecimento de combustível: indicação da existência de um posto de abastecimento de combustível, situado à distância, em metros, indicada no sinal;
 
 H13b - posto de abastecimento de combustível com GPL: indicação da existência de um posto de abastecimento de combustível com gás de petróleo liquefeito, situado à distância, em metros, indicada no sinal;
+
+H13c - Posto de abastecimento de combustível com serviço a veículos eléctricos: indicação da existência de posto de abastecimento de combustível e de um ponto de carregamento para veículos eléctricos, situados à distância, em metros, indicada no sinal;
+
+H13d - Posto de abastecimento de combustível com GPL e com serviço a veículos eléctricos: indicação da existência de posto de abastecimento de combustível com gás de petróleo liquefeito e de um ponto de carregamento para veículos eléctricos, situados à distância, em metros, indicada no sinal;
 
 H14a - parque de campismo: indicação da existência de local em que é permitida a prática de campismo, situado à distância, em metros, indicada no sinal;
 
@@ -103,5 +107,7 @@ H40 - fim de estacionamento autorizado: indicação de que terminou o local em q
 H41 - fim de túnel: indicação de que terminou o túnel.
 
 H42 - velocidade média: indicação de via sujeita a controlo de velocidade, através do cálculo da velocidade média.
+
+> Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 39/2010 - Diário da República n.º 80/2010, Série I de 2010-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2010-614137), em vigor a partir de 2010-05-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25
