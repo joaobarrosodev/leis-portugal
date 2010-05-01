@@ -1,3 +1,0 @@
-### T. POLÓNIA
-
-Pagamento directo.

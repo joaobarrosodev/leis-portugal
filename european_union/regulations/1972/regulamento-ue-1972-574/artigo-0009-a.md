@@ -1,3 +1,0 @@
-###### Artigo 9.ºA — Regras aplicáveis em caso de cumulação de direitos às prestações de desemprego
-
-Quando um trabalhador assalariado ou não assalariado, que tenha direito às prestações de desemprego por força da legislação de um Estado-membro à qual esteve sujeito durante o último emprego ou actividade não assalariada nos termos do artigo 69.º do Regulamento, se deslocar à Grécia, onde tem igualmente direito às prestações de desemprego com base num período de seguro, de emprego ou de actividade não assalariada anteriormente cumprido nos termos da legislação helénica, o direito às prestações ao abrigo da legislação helénica fica suspenso durante o período previsto no n.º 1, alínea c), do artigo 69.º do Regulamento.

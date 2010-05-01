@@ -1,3 +1,0 @@
-###### Artigo 19.º — Disposições especiais relativas aos trabalhadores fronteiriços e aos membros da sua família
-
-Se se tratar de trabalhadores fronteiriços ou dos membros da sua família, os medicamentos, ligaduras, óculos, pequenas aparelhagens, análises e exames de laboratório apenas podem ser concedidos ou efectuados no território do Estado-membro em que tenham sido prescritos, em conformidade com as disposições da legislação deste Estado-membro, salvo se a legislação aplicada pela instituição competente ou um acordo celebrado entre os Estados-membros em causa ou as autoridades competentes destes Estados-membros forem mais favoráveis.

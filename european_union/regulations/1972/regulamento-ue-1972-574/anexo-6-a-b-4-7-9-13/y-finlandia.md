@@ -1,3 +1,0 @@
-### Y. FINLÂNDIA
-
-Pagamento directo.

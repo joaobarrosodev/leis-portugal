@@ -1,3 +1,0 @@
-### S. ÁUSTRIA
-
-Pagamento directo.

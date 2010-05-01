@@ -1,3 +1,0 @@
-### W. ESLOVÉNIA
-
-Pagamento directo.

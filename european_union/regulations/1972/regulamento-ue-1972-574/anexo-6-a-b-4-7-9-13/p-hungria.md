@@ -1,3 +1,0 @@
-### P. HUNGRIA
-
-Pagamento directo.

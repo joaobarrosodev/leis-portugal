@@ -1,3 +1,0 @@
-### Q. MALTA
-
-Pagamento directo.

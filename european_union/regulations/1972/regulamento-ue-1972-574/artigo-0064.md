@@ -1,3 +1,0 @@
-###### Artigo 64.º — Prestações pecuniárias que não sejam as rendas em caso de estada num Estado-membro que não seja o Estado competente
-
-Para beneficiar das prestações pecuniárias que não sejam as rendas nostermos do n.º 1, alínea a), subalínea ii), do artigo 55.º do Regulamento, aplica-se por analogia o disposto no artigo 61.º do Regulamento de execução. Todavia, sem prejuízo da obrigação de apresentar um certificado de incapacidade de trabalho, o trabalhador assalariado ou não assalariado que tenha estada no território de um Estado-membro sem nele exercer uma actividade profissional não é obrigado a apresentar a declaração de suspensão de trabalho prevista no n.º 1 do artigo 61.º do Regulamento de execução.

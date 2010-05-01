@@ -1,3 +1,0 @@
-### X. ESLOVÁQUIA
-
-Pagamento directo.

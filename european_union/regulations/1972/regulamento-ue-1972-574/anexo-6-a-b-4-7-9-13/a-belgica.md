@@ -1,3 +1,0 @@
-### A. BÉLGICA
-
-Pagamento directo.

@@ -1,5 +1,0 @@
-###### Artigo 12.º — Disposições especiais relativas à inscrição dos trabalhadores assalariados no regime alemão de segurança social
-
-Se, nos termos do n.º 2, alínea a), do artigo 13.º, dos n.^os^ 1 e 2 do artigo 14.º ou do n.º 1 do artigo 14.ºB do Regulamento, ou nos termos de um acordo celebrado em aplicação do artigo 17.º do Regulamento, a legislação alemã for aplicável a um trabalhador assalariado empregado por uma empresa ou por uma entidade patronal cuja sede ou domicílio não se situem no território da Alemanha e se o trabalhador assalariado não tiver um posto de trabalho fixo no território da Alemanha, aquela legislação é aplicada como se o trabalhador assalariado estivesse empregado no lugar da sua residência no território da Alemanha.
-
-Se o trabalhador assalariado não tiver residência no território da Alemanha, a legislação alemã é aplicada como se aquele estivesse empregado num lugar em relação ao qual é competente a Allgemeine Ortskrankenkasse Bonn (Caixa Geral Local de Doença) Bona.

@@ -1,3 +1,0 @@
-### V. ROMÉNIA
-
-Pagamento directo.

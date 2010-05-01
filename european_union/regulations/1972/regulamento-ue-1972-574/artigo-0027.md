@@ -1,3 +1,0 @@
-###### Artigo 27.º — Prestações em espécie aos membros da família de desempregados em caso de residência num Estado-membro que não seja o Estado competente
-
-O disposto no artigo 17.º do Regulamento de execução é aplicável, por analogia, à concessão das prestações em espécie aos membros da família dos desempregados, quando esses membros da família residem no território de um Estado-membro que não seja o Estado competente. Aquando da inscrição dos membros de família de desempregados que beneficiem de prestações nos termos do n.º 1 do artigo 69.º do Regulamento, o atestado referido no n.º 1 do artigo 26.º do Regulamento de execução deve ser apresentado. Esse atestado é válido durante o período da concessão das prestações previstas no n.º 1 do artigo 69.º do Regulamento.
