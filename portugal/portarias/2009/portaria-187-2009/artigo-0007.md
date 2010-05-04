@@ -7,3 +7,5 @@
 3 - Caso, à data de entrada em vigor do presente diploma, alguma embarcação já tenha ultrapassado a quota individual atribuída, fica imediatamente proibida de pescar pescada branca do Sul, aplicando-se-lhe o disposto no n.º 3 do artigo 5.º
 
 4 - Excepcionalmente, no ano de 2009, é permitida a transferência de quotas antes de 1 de Maio.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 246/2010 - Diário da República n.º 85/2010, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/246-2010-614301), em vigor a partir de 2010-05-04

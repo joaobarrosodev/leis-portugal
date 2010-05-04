@@ -16,9 +16,9 @@ a) Não estar licenciada para redes de emalhar de um pano da classe de malhagem 
 
 b) Ter capturado 3 t da espécie pescada branca ou, alternativamente, já se encontrar encerrada a pesca para o conjunto de embarcações referidas na alínea b) do n.º 1 do artigo 1.º, registadas na zona respectiva.
 
-5 - As autorizações a que se refere o número anterior estão ainda sujeitas às seguintes condicionantes:
+5 - As autorizações a que se refere o número anterior estão ainda sujeitas aos seguintes condicionalismos:
 
-a) A quantidade mínima de pescada passível de transferência é de 1 t;
+a) Apenas podem ser autorizadas duas transferências em cada ano civil;
 
 b) A quantidade máxima de pescada que cada embarcação pode pescar, em cada ano, em resultado da transferência de quotas e da utilização das possibilidades de pesca nela previstas, é de 5 t;
 
@@ -29,5 +29,7 @@ c) As quantidades de pescada a ser transferidas apenas podem ser capturadas a pa
 7 - A transferência de quantidade de pescada branca do Sul que a embarcação cedente já não possui em virtude de a ter utilizado determina que as quantidades capturadas são contabilizadas na embarcação que efectivamente as pescou, considerando-se, se esse for o caso, como pesca proibida, nos termos do artigo 5.º
 
 8 - As capturas efectuadas ao abrigo de transferência de quotas não são consideradas para futura repartição das quotas disponíveis, nem constituem direitos para os efeitos de alterações à chave de repartição.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 246/2010 - Diário da República n.º 85/2010, Série I de 2010-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/246-2010-614301), em vigor a partir de 2010-05-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 678-A/2009 - Diário da República n.º 119/2009, 1º Suplemento, Série I de 2009-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/678-a-2009-629987), em vigor a partir de 2009-06-24
